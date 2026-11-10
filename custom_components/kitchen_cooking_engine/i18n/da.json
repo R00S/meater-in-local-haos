@@ -204,6 +204,7 @@
     "notes_label": "📝 Noter",
     "modify_in_builder": "🛠️ Rediger i opskriftsbyggeren",
     "steam_enabled": "💨 Damp aktiveret",
+    "steam_no_temp": "♨️ Damp: ingen temperaturindstilling – kun tid",
     "builder_heading": "🛠️ Opskriftsbygger",
     "builder_desc": "Opret brugerdefinerede Combi-Meal-opskrifter med automatisk justering af parametre",
     "all_recipes_btn": "📖 Alle opskrifter",

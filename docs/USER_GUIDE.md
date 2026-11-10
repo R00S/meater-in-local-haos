@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.10.3.4 · Home Assistant 2024.1.0+
+> **Version:** 0.10.3.5 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -196,7 +196,7 @@ The probe appliance creates a `sensor.kitchen_cooking_engine_*_cooking_session` 
 ### 3.2 Ninja Combi SFP700EU
 
 Select **Ninja Combi SFP700EU**. No extra configuration is needed. KCE includes a database
-of 31 built-in Ninja Combi programmes as well as a recipe builder and AI integration.
+of 32 built-in Ninja Combi programmes as well as a recipe builder and AI integration.
 
 ### 3.3 De'Longhi MultiFry FH1394
 
@@ -865,13 +865,13 @@ Tap your **Ninja Combi** appliance card to enter the Ninja Combi path.
 
 ### 6.1 Built-in Recipes
 
-Tap **📖 Built-in Recipes** to browse 31 pre-configured Ninja Combi programmes. Each card shows:
+Tap **📖 Built-in Recipes** to browse 32 pre-configured Ninja Combi programmes. Each card shows:
 
 - Recipe name and description
 - Serving size, prep time, and cook time
 - Difficulty level
 - Required ingredients (summary)
-- Ninja Combi mode, temperature, and time
+- Ninja Combi mode, temperature (except STEAM, which is time-only), and time
 - Whether steam is enabled
 - Optional MEATER+ probe target (see [Section 6.3](#63-using-the-meater-probe-with-ninja-combi))
 
@@ -882,6 +882,12 @@ You can also tap **🛠️ Modify in Builder** to open the recipe in the Recipe 
 pre-filled settings.
 
 Filter by keyword using the search bar at the top.
+
+The **Kåldolmar (Swedish Cabbage Rolls)** programme shows the multi-phase pattern:
+STEAM is time-only — there is no temperature setting on that mode — Combi-Crisp browns
+one side, and a gentle **150 °C** bake finishes the rolls in a cabbage-stem jus. Steam
+15 minutes if the leaves are loosened first, or 45–60 minutes for a whole head, checking
+as the outer leaves soften.
 
 ### 6.2 Recipe Builder
 

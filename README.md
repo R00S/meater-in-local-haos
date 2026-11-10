@@ -400,7 +400,7 @@ The Kitchen Cooking Engine includes comprehensive support for the **Ninja Combi 
 - **Modified Modes** (adapted recipes): Searing, Grilling, Rice/Pasta, Slow Cook
 - **Combi Modes** (signature features): Combi-Crisp, Combi-Bake, Combi-Roast, Combi-Meal
 
-### 17 Built-in Recipes
+### 32 Built-in Recipes
 Including Combi-Crisp Chicken Thighs, Combi-Crisp Roasted Potatoes (better than traditional roasting!), Artisan Bread, Whole Chicken, Salmon Complete Meal, and more.
 
 ### MEATER+ Probe Integration
@@ -861,7 +861,7 @@ Both the sidebar panel and the `type: custom:kitchen-cooking-card` Lovelace card
 ### Core Features (all versions)
 - ✅ **MEATER+ BLE integration** — Real-time temperature monitoring via ESPHome
 - ✅ **189+ international cuts** (USDA) + **198+ Swedish cuts** (Livsmedelsverket)
-- ✅ **31 built-in Ninja Combi recipes** with 12 cooking modes
+- ✅ **32 built-in Ninja Combi recipes** with 12 cooking modes
 - ✅ **Multi-appliance support** — Ninja Combi, MultiFry, Standard Oven, Stovetop, Microwave, Custom appliances
 - ✅ **Dynamic ETA** — Time-to-target based on temperature rise rate
 - ✅ **Notifications** — Mobile push, TTS voice, persistent, indicator light (blue→red→white)

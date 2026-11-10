@@ -204,6 +204,7 @@
     "notes_label": "📝 Notes",
     "modify_in_builder": "🛠️ Modify in Builder",
     "steam_enabled": "💨 Steam enabled",
+    "steam_no_temp": "♨️ Steam: no temperature setting — time only",
     "builder_heading": "🛠️ Recipe Builder",
     "builder_desc": "Build custom Combi-Meal recipes with automatic parameter adjustment",
     "all_recipes_btn": "📖 All Recipes",
