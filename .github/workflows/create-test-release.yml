@@ -58,23 +58,31 @@ jobs:
           fi
           
           RELEASE_TYPE="${{ github.event.inputs.release_type }}"
-          TIMESTAMP=$(date +%Y%m%d-%H%M%S)
+          RUN_NUMBER="${{ github.run_number }}"
+          TIMESTAMP=$(date +%Y%m%d%H%M%S)
           
+          # Home Assistant only loads a custom integration whose manifest version parses as
+          # CalVer, SemVer, SimpleVer, BuildVer or PEP 440. Verified on 2026.12: a version
+          # like "0.10.3.6-test.<branch>.<timestamp>" is rejected with
+          # "does not have a valid version key ... and was blocked from loading", so the
+          # build silently never appears in Home Assistant. Keep the manifest version
+          # PEP 440 and put the branch identity in the release name instead.
           case "$RELEASE_TYPE" in
             test)
-              TEST_VERSION="${VERSION}-test.${SUFFIX}.${TIMESTAMP}"
+              TEST_VERSION="${VERSION}.dev${TIMESTAMP}"
               ;;
             beta)
-              TEST_VERSION="${VERSION}-beta.${SUFFIX}"
+              TEST_VERSION="${VERSION}b${RUN_NUMBER}"
               ;;
             rc)
-              TEST_VERSION="${VERSION}-rc.${SUFFIX}"
+              TEST_VERSION="${VERSION}rc${RUN_NUMBER}"
               ;;
             *)
-              TEST_VERSION="${VERSION}-test.${SUFFIX}.${TIMESTAMP}"
+              TEST_VERSION="${VERSION}.dev${TIMESTAMP}"
               ;;
           esac
           
+          echo "name=${TEST_VERSION}-${SUFFIX}" >> $GITHUB_OUTPUT
           echo "test=$TEST_VERSION" >> $GITHUB_OUTPUT
           echo "tag=v${TEST_VERSION}" >> $GITHUB_OUTPUT
       
@@ -156,7 +164,7 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.version.outputs.tag }}
-          name: "Test Release ${{ steps.version.outputs.test }}"
+          name: "Test Release ${{ steps.version.outputs.name }}"
           body_path: release_notes.md
           files: kitchen-cooking-engine-${{ steps.version.outputs.test }}.zip
           draft: false
@@ -171,6 +179,7 @@ jobs:
           echo "## 🎉 Test Release Created!" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "**Version:** \`${{ steps.version.outputs.test }}\`" >> $GITHUB_STEP_SUMMARY
+          echo "**Release name:** \`${{ steps.version.outputs.name }}\`" >> $GITHUB_STEP_SUMMARY
           echo "**Tag:** \`${{ steps.version.outputs.tag }}\`" >> $GITHUB_STEP_SUMMARY
           echo "**Branch:** \`${{ steps.branch.outputs.name }}\`" >> $GITHUB_STEP_SUMMARY
           echo "**Release Type:** \`${{ github.event.inputs.release_type }}\`" >> $GITHUB_STEP_SUMMARY
