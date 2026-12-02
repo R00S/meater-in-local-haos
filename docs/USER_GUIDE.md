@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.10.4.1 · Home Assistant 2024.1.0+
+> **Version:** 0.10.4.2 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -1482,6 +1482,20 @@ instead of a generic failure. What the message means:
   and check the log line named in the message.
 - **Unsupported appliance type** — this version cannot create the appliance the entry
   records. Remove the entry and add the appliance again.
+
+### A service call fails with "Unknown cut_id" or "Cooking method … is not available"
+
+`start_cook` validates what it is given and answers with the reason instead of quietly doing
+nothing:
+
+- **Unknown cut_id** — the slug must exist in the recipe library, for example `ribeye_steak`.
+- **Cooking method … is not available** — the message lists the methods that cut supports;
+  pass one of them (they come from the cut's own recipe file).
+- **No cooking session sensor found** — the `entity_id` must be a Kitchen Cooking Engine
+  cooking-session sensor; check the entity you target from the automation.
+
+Correct the value and call the service again. A valid call returns success and the session
+entity changes to `cooking`.
 
 ### MEATER probe shows `--` temperature (no reading)
 

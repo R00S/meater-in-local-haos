@@ -12,6 +12,7 @@ on:
           - test
           - beta
           - rc
+          - stable
         default: 'test'
       version_suffix:
         description: 'Version suffix (e.g., branch name or identifier)'
@@ -77,14 +78,37 @@ jobs:
             rc)
               TEST_VERSION="${VERSION}rc${RUN_NUMBER}"
               ;;
+            stable)
+              TEST_VERSION="${VERSION}"
+              ;;
             *)
               TEST_VERSION="${VERSION}.dev${TIMESTAMP}"
               ;;
           esac
           
+          # A stable release uses the version already in the manifest, so the tag, the
+          # release and the installed integration all agree. Test builds get a suffix and
+          # are published as prereleases unless make_latest asks otherwise.
+          if [ "$RELEASE_TYPE" = "stable" ]; then
+            TITLE="Release ${TEST_VERSION}"
+            PRERELEASE="false"
+            LATEST="true"
+          else
+            TITLE="Test Release ${TEST_VERSION}-${SUFFIX}"
+            PRERELEASE="true"
+            LATEST="false"
+            if [ "${{ github.event.inputs.make_latest }}" = "true" ]; then
+              PRERELEASE="false"
+              LATEST="true"
+            fi
+          fi
+          
           echo "name=${TEST_VERSION}-${SUFFIX}" >> $GITHUB_OUTPUT
           echo "test=$TEST_VERSION" >> $GITHUB_OUTPUT
           echo "tag=v${TEST_VERSION}" >> $GITHUB_OUTPUT
+          echo "title=${TITLE}" >> $GITHUB_OUTPUT
+          echo "prerelease=${PRERELEASE}" >> $GITHUB_OUTPUT
+          echo "make_latest=${LATEST}" >> $GITHUB_OUTPUT
       
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -114,6 +138,25 @@ jobs:
       - name: Generate release notes
         id: release_notes
         run: |
+          if [ "${{ github.event.inputs.release_type }}" = "stable" ]; then
+          cat > release_notes.md << 'EOF'
+          # 🚀 Kitchen Cooking Engine ${{ steps.version.outputs.test }}
+
+          Production release from `main`.
+
+          ## Installation
+
+          - **Marketplace** (Home Assistant 2026.11+): update Kitchen Cooking Engine, then restart Home Assistant.
+          - **HACS** (2026.10 and older): add `https://github.com/${{ github.repository }}` as a custom repository (category Integration), install `${{ steps.version.outputs.test }}`, restart.
+          - **Manual**: `kitchen-cooking-engine-${{ steps.version.outputs.test }}.zip` extracts into `config/custom_components/`.
+
+          ## Commits
+
+          ```
+          $(git log --oneline -10)
+          ```
+          EOF
+          else
           cat > release_notes.md << 'EOF'
           # 🧪 Test Release: ${{ steps.version.outputs.test }}
           
@@ -157,6 +200,7 @@ jobs:
           
           **Note:** Once testing is complete and issues are resolved, these changes will be merged to main and a production release will be created.
           EOF
+          fi
           
           cat release_notes.md
       
@@ -164,19 +208,19 @@ jobs:
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.version.outputs.tag }}
-          name: "Test Release ${{ steps.version.outputs.name }}"
+          name: ${{ steps.version.outputs.title }}
           body_path: release_notes.md
           files: kitchen-cooking-engine-${{ steps.version.outputs.test }}.zip
           draft: false
-          prerelease: ${{ github.event.inputs.make_latest != 'true' }}
-          make_latest: ${{ github.event.inputs.make_latest == 'true' }}
+          prerelease: ${{ steps.version.outputs.prerelease }}
+          make_latest: ${{ steps.version.outputs.make_latest }}
           target_commitish: ${{ github.sha }}
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       
       - name: Summary
         run: |
-          echo "## 🎉 Test Release Created!" >> $GITHUB_STEP_SUMMARY
+          echo "## 🎉 Release Created!" >> $GITHUB_STEP_SUMMARY
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "**Version:** \`${{ steps.version.outputs.test }}\`" >> $GITHUB_STEP_SUMMARY
           echo "**Release name:** \`${{ steps.version.outputs.name }}\`" >> $GITHUB_STEP_SUMMARY

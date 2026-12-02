@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 2 Dec 2026
-Last Change: v0.10.4.1 - Invalid service calls raise an error instead of silently doing nothing
+Last Change: v0.10.4.2 - Assembly line: stable releases through the release workflow, service errors documented
 """
 
 DOMAIN = "kitchen_cooking_engine"
