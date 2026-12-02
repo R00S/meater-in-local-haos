@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 2 Dec 2026
-Last Change: v0.10.3.6 - Setup retries with a cause instead of loading without a panel or appliance
+Last Change: v0.10.4.0 - Setup retries or fails with a stated reason instead of loading a broken panel or unknown appliance
 """
 
 DOMAIN = "kitchen_cooking_engine"
