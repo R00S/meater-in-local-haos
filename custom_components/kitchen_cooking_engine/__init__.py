@@ -1,7 +1,7 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
 Last Updated: 2 Dec 2026
-Last Change: v0.10.4.0 - Setup retries or fails with a stated reason instead of loading a broken panel or unknown appliance
+Last Change: v0.10.4.1 - Invalid service calls raise an error instead of silently doing nothing
 
 A HACS-compatible integration that provides guided cooking functionality
 for Home Assistant, working with any temperature sensor.
@@ -37,7 +37,11 @@ from homeassistant.components.http import StaticPathConfig
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import ATTR_ENTITY_ID, Platform
 from homeassistant.core import HomeAssistant, ServiceCall
-from homeassistant.exceptions import ConfigEntryError, ConfigEntryNotReady
+from homeassistant.exceptions import (
+    ConfigEntryError,
+    ConfigEntryNotReady,
+    ServiceValidationError,
+)
 from homeassistant.helpers import config_validation as cv
 from homeassistant.helpers import entity_registry as er
 
@@ -171,11 +175,11 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 
 # ⚠️ VERSION — must match in ALL 3 locations on every release:
 #   1. manifest.json        → "version": "..."
-#   2. HERE (__init__.py)    → __version__ = "0.10.4.0"
+#   2. HERE (__init__.py)    → __version__ = "0.10.4.1"
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.10.4.0"
+__version__ = "0.10.4.1"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"
@@ -563,8 +567,7 @@ async def _async_register_services(hass: HomeAssistant) -> None:
         # Get entity IDs from service call
         entity_ids = call.data.get(ATTR_ENTITY_ID)
         if entity_ids is None:
-            _LOGGER.error("No entity_id specified for start_cook service")
-            return
+            raise ServiceValidationError("start_cook needs an entity_id.")
         
         # Ensure entity_ids is a list
         if isinstance(entity_ids, str):
@@ -580,23 +583,20 @@ async def _async_register_services(hass: HomeAssistant) -> None:
             _get_exp_cut_data, cut_id, cooking_method
         )
         if not exp_data:
-            _LOGGER.error(
-                "EXP_TREE cut slug '%s' not found in recipe files. "
-                "Check the cut_id and ensure it matches a slug in the recipe library.",
-                cut_id,
+            raise ServiceValidationError(
+                f"Unknown cut_id '{cut_id}': it does not match a slug in the recipe library."
             )
-            return
         if cooking_method not in exp_data["methods"]:
-            _LOGGER.error(
-                "Cooking method '%s' is not listed for cut '%s' in its recipe file "
-                "(methods: %s).",
-                cooking_method, cut_id, ", ".join(exp_data["methods"]),
+            raise ServiceValidationError(
+                f"Cooking method '{cooking_method}' is not available for '{cut_id}'. "
+                f"Use one of: {', '.join(exp_data['methods'])}."
             )
-            return
         doneness_info = exp_data["doneness_temps"].get(doneness)
         if not doneness_info:
-            _LOGGER.error("Doneness '%s' not valid for cut '%s'", doneness, cut_id)
-            return
+            raise ServiceValidationError(
+                f"Doneness '{doneness}' is not defined for '{cut_id}'. "
+                f"Use one of: {', '.join(exp_data['doneness_temps'])}."
+            )
 
         target_temp_c = custom_target_temp_c if custom_target_temp_c else doneness_info["target_c"]
         target_temp_f = int(target_temp_c * 9 / 5 + 32) if custom_target_temp_c else doneness_info["target_f"]
@@ -608,10 +608,9 @@ async def _async_register_services(hass: HomeAssistant) -> None:
 
         entities = _get_cooking_session_entities(hass, entity_ids)
         if not entities:
-            _LOGGER.error(
-                "No cooking session entities found for %s.", entity_ids,
+            raise ServiceValidationError(
+                f"No cooking session sensor found for {entity_ids}."
             )
-            return
 
         for entity in entities:
             entity.start_cook(
@@ -641,8 +640,7 @@ async def _async_register_services(hass: HomeAssistant) -> None:
         
         entity_ids = call.data.get(ATTR_ENTITY_ID)
         if entity_ids is None:
-            _LOGGER.error("No entity_id specified for stop_cook service")
-            return
+            raise ServiceValidationError("stop_cook needs an entity_id.")
         
         if isinstance(entity_ids, str):
             entity_ids = [entity_ids]
@@ -657,8 +655,7 @@ async def _async_register_services(hass: HomeAssistant) -> None:
         
         entity_ids = call.data.get(ATTR_ENTITY_ID)
         if entity_ids is None:
-            _LOGGER.error("No entity_id specified for start_rest service")
-            return
+            raise ServiceValidationError("start_rest needs an entity_id.")
         
         if isinstance(entity_ids, str):
             entity_ids = [entity_ids]
@@ -673,8 +670,7 @@ async def _async_register_services(hass: HomeAssistant) -> None:
         
         entity_ids = call.data.get(ATTR_ENTITY_ID)
         if entity_ids is None:
-            _LOGGER.error("No entity_id specified for complete_session service")
-            return
+            raise ServiceValidationError("complete_session needs an entity_id.")
         
         if isinstance(entity_ids, str):
             entity_ids = [entity_ids]
@@ -691,8 +687,7 @@ async def _async_register_services(hass: HomeAssistant) -> None:
         notes = call.data.get("notes", "")
         
         if entity_ids is None:
-            _LOGGER.error("No entity_id specified for set_notes service")
-            return
+            raise ServiceValidationError("set_notes needs an entity_id.")
         
         if isinstance(entity_ids, str):
             entity_ids = [entity_ids]
@@ -709,8 +704,7 @@ async def _async_register_services(hass: HomeAssistant) -> None:
         target_temp = call.data.get("target_temp")
 
         if entity_ids is None:
-            _LOGGER.error("No entity_id specified for set_target service")
-            return
+            raise ServiceValidationError("set_target needs an entity_id.")
 
         if isinstance(entity_ids, str):
             entity_ids = [entity_ids]
@@ -836,8 +830,7 @@ async def _async_register_services(hass: HomeAssistant) -> None:
         # Get entity IDs from service call
         entity_ids = call.data.get(ATTR_ENTITY_ID)
         if entity_ids is None:
-            _LOGGER.error("No entity_id specified for start_simple_probe_cook service")
-            return
+            raise ServiceValidationError("start_simple_probe_cook needs an entity_id.")
         
         # Ensure entity_ids is a list
         if isinstance(entity_ids, str):
@@ -859,12 +852,10 @@ async def _async_register_services(hass: HomeAssistant) -> None:
         # Find and update the target entities
         entities = _get_cooking_session_entities(hass, entity_ids)
         if not entities:
-            _LOGGER.error(
-                "No cooking session entities found for %s. "
-                "Make sure the entity exists and the integration is properly set up.",
-                entity_ids,
+            raise ServiceValidationError(
+                f"No cooking session sensor found for {entity_ids}. "
+                "Make sure it exists and the integration is set up."
             )
-            return
             
         for entity in entities:
             # Start a simple cook with minimal info

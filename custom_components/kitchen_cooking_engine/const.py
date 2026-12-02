@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 2 Dec 2026
-Last Change: v0.10.4.0 - Setup retries or fails with a stated reason instead of loading a broken panel or unknown appliance
+Last Change: v0.10.4.1 - Invalid service calls raise an error instead of silently doing nothing
 """
 
 DOMAIN = "kitchen_cooking_engine"
