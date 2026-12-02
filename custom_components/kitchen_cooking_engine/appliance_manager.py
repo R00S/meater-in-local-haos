@@ -14,6 +14,7 @@ from typing import TYPE_CHECKING, Any, Dict, List, Optional, Set
 
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.core import HomeAssistant
+from homeassistant.exceptions import ConfigEntryNotReady
 from homeassistant.helpers import entity_registry as er
 
 from .appliances.registry import ApplianceRegistry, get_registry
@@ -114,10 +115,9 @@ class ApplianceManager:
             )
             
             if appliance is None:
-                _LOGGER.error(
-                    "Failed to create appliance of type: %s",
-                    appliance_type
-                )
+                # Unsupported appliance type. The caller turns this into a
+                # ConfigEntryError naming the type and what to do about it,
+                # so nothing is logged twice here.
                 return None
             
             # Register in global registry
@@ -135,13 +135,12 @@ class ApplianceManager:
             return appliance
             
         except Exception as ex:
-            _LOGGER.error(
-                "Error setting up appliance %s: %s",
-                config_entry.title,
-                ex,
-                exc_info=True
-            )
-            return None
+            # Recoverable: let Home Assistant retry with backoff and show the
+            # cause in the Health dialog, instead of loading an entry that has
+            # no appliance and logging the same error on every start.
+            raise ConfigEntryNotReady(
+                f"Could not set up appliance '{config_entry.title}': {ex}"
+            ) from ex
     
     async def async_unload_appliance(self, entry_id: str) -> bool:
         """Unload an appliance.
@@ -223,7 +222,7 @@ class ApplianceManager:
             return self._create_custom_appliance(config_entry)
         
         else:
-            _LOGGER.error("Unknown appliance type: %s", appliance_type)
+            _LOGGER.debug("Unknown appliance type: %s", appliance_type)
             return None
     
     async def _create_meater_plus_appliance(

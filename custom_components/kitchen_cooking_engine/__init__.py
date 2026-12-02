@@ -1,7 +1,7 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
-Last Updated: 10 Nov 2026
-Last Change: v0.10.3.5 - Cooking sessions survive Home Assistant restarts (issue #126)
+Last Updated: 2 Dec 2026
+Last Change: v0.10.3.6 - Setup retries with a cause instead of loading without a panel or appliance
 
 A HACS-compatible integration that provides guided cooking functionality
 for Home Assistant, working with any temperature sensor.
@@ -37,6 +37,7 @@ from homeassistant.components.http import StaticPathConfig
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import ATTR_ENTITY_ID, Platform
 from homeassistant.core import HomeAssistant, ServiceCall
+from homeassistant.exceptions import ConfigEntryError, ConfigEntryNotReady
 from homeassistant.helpers import config_validation as cv
 from homeassistant.helpers import entity_registry as er
 
@@ -170,11 +171,11 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 
 # ⚠️ VERSION — must match in ALL 3 locations on every release:
 #   1. manifest.json        → "version": "..."
-#   2. HERE (__init__.py)    → __version__ = "0.10.3.5"
+#   2. HERE (__init__.py)    → __version__ = "0.10.3.6"
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.10.3.5"
+__version__ = "0.10.3.6"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"
@@ -322,11 +323,20 @@ async def _async_regenerate_frontend_data(hass: HomeAssistant) -> bool:
         if result:
             _LOGGER.info("Kitchen Cooking Engine: Frontend data regenerated from backend")
         else:
-            _LOGGER.warning("Kitchen Cooking Engine: Failed to regenerate frontend data")
+            # Degraded but usually still functional: the previously generated
+            # panel keeps being served. One warning per setup, naming the likely
+            # cause, instead of a bare "failed" line the Health dialog counts.
+            _LOGGER.warning(
+                "Kitchen Cooking Engine: frontend data could not be regenerated; "
+                "serving the existing panel. www/panel-class-template.js is missing "
+                "or unreadable - reinstall the integration if the panel looks stale."
+            )
         
         return result
     except Exception as e:
-        _LOGGER.error("Kitchen Cooking Engine: Error regenerating frontend data: %s", e)
+        _LOGGER.warning(
+            "Kitchen Cooking Engine: frontend data could not be regenerated: %s", e
+        )
         return False
 
 
@@ -357,8 +367,10 @@ async def _async_register_panel(hass: HomeAssistant) -> None:
         panel_js_path = www_path / "kitchen-cooking-panel.js"
         
         if not panel_js_path.exists():
-            _LOGGER.warning("Kitchen Cooking Engine: Panel JS file not found at %s", panel_js_path)
-            return
+            raise ConfigEntryNotReady(
+                f"Panel asset is missing: {panel_js_path} does not exist and could not "
+                "be regenerated. Reinstall the integration; Home Assistant will retry."
+            )
         
         # Register static path to serve the panel JS
         try:
@@ -370,8 +382,10 @@ async def _async_register_panel(hass: HomeAssistant) -> None:
                 )
             ])
         except Exception as e:
-            _LOGGER.warning("Kitchen Cooking Engine: Could not register static path: %s", e)
-            return
+            raise ConfigEntryNotReady(
+                "Could not register the panel static path "
+                f"/kitchen_cooking_engine_panel: {e}"
+            ) from e
         
         # Register the custom panel in the sidebar.
         # Cache-busting is done via ?v=panel_version on the URL.
@@ -410,11 +424,17 @@ async def _async_register_panel(hass: HomeAssistant) -> None:
         _LOGGER.info(
             "Kitchen Cooking Engine: Registered extra module URL: %s", resource_url
         )
-    except Exception as e:
-        _LOGGER.error("Kitchen Cooking Engine: Failed to register panel: %s", e, exc_info=True)
-        # Clear flag on failure so it can be retried
+    except ConfigEntryNotReady:
+        # Clear the flag so the retry can register the panel again.
         hass.data[DOMAIN]["panel_registered"] = False
         raise
+    except Exception as e:
+        # Panel registration is not permanent misconfiguration, so the entry must
+        # retry instead of sitting at a generic setup_error with no message.
+        # Home Assistant backs off between attempts and the Health dialog shows
+        # this cause.
+        hass.data[DOMAIN]["panel_registered"] = False
+        raise ConfigEntryNotReady(f"Panel registration failed: {e}") from e
 
 
 async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
@@ -446,8 +466,16 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     
     # Phase 3.1: Setup appliance from this config entry
     appliance = await manager.async_setup_appliance(entry)
-    if appliance:
-        _LOGGER.info("Appliance registered: %s", appliance.name)
+    if appliance is None:
+        # Permanent misconfiguration: the entry names an appliance type this
+        # version cannot build, so retrying cannot help. Fail with an actionable
+        # message instead of loading an entry that silently has no appliance.
+        appliance_type = entry.data.get("appliance_type", "meater_plus")
+        raise ConfigEntryError(
+            f"Unsupported appliance type '{appliance_type}'. Remove this entry and "
+            "add the appliance again from the Kitchen Cooking Engine integration."
+        )
+    _LOGGER.info("Appliance registered: %s", appliance.name)
 
     # Clean up any duplicate sensor entities from old versions
     await _cleanup_old_entities(hass, entry)

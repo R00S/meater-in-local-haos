@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
-Last Updated: 10 Nov 2026
-Last Change: v0.10.3.5 - Cooking sessions survive Home Assistant restarts (issue #126)
+Last Updated: 2 Dec 2026
+Last Change: v0.10.3.6 - Setup retries with a cause instead of loading without a panel or appliance
 """
 
 DOMAIN = "kitchen_cooking_engine"

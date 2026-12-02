@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.10.3.5 · Home Assistant 2024.1.0+
+> **Version:** 0.10.3.6 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -1468,6 +1468,20 @@ console (F12) for error messages. Common causes:
 
 Go to **Settings → Devices & Services** and confirm at least one Kitchen Cooking Engine
 entry exists. If not, add one (see [Section 3](#3-adding-appliances-first-time-setup)).
+
+### The entry says "Retrying" or "Failed to set up"
+
+Home Assistant retries a failed start on its own, and the entry card now gives the reason
+instead of a generic failure. What the message means:
+
+- **Panel asset is missing** — the panel file could not be regenerated, usually because a
+  Marketplace or HACS update was interrupted. Reinstall the integration, then restart Home
+  Assistant; the entry loads again on the next retry.
+- **Panel registration failed** or **frontend data could not be regenerated** — normally
+  temporary during startup. Let the retry run; if it persists, restart Home Assistant once
+  and check the log line named in the message.
+- **Unsupported appliance type** — this version cannot create the appliance the entry
+  records. Remove the entry and add the appliance again.
 
 ### MEATER probe shows `--` temperature (no reading)
 
