@@ -172,7 +172,8 @@
     "ai_for_cut_hint": "Låt AI föreslå recept för denna styckdel och tillagningsmetod",
     "occasion_today": "Passar nu",
     "cuisine_filter": "Sortera styckena efter ett kök (valfritt)",
-    "cuisine_filter_none": "Inget kök — katalogens ordning"
+    "cuisine_filter_none": "Inget kök — katalogens ordning",
+    "related_cuts": "Andra delar från samma kök"
   },
   "ninja": {
     "title": "🥷 Ninja Combi",

@@ -32,6 +32,7 @@ from homeassistant.components import conversation
 
 from .ai_cut_context import allowed_method, cut_context_directive, cut_target_band, normalize_cut_context
 from .ai_method_digest import method_digest_directive
+from .ai_prompt_context import cuisine_focus_lines, ingredient_note_lines
 from .ai_prompt_context import cuisine_focus_lines
 from .temperature_units import celsius_to_fahrenheit
 from .recipes.models import (
@@ -258,6 +259,7 @@ class AIRecipeBuilder:
         shelf_items: Optional[List[str]] = None,
         cuisine_context: Optional[List[Dict[str, Any]]] = None,
         dish_seed: Optional[str] = None,
+        ingredient_notes: Optional[List[Dict[str, Any]]] = None,
     ) -> List[AIRecipeSuggestion]:
         """Generate 4 recipe suggestions from AI.
         
@@ -304,6 +306,7 @@ class AIRecipeBuilder:
             shelf_items=shelf_items or [],
             cuisine_context=cuisine_context,
             dish_seed=dish_seed,
+            ingredient_notes=ingredient_notes,
         )
         
         # Call OpenAI via conversation integration
@@ -533,6 +536,7 @@ class AIRecipeBuilder:
         shelf_items: Optional[List[str]] = None,
         cuisine_context: Optional[List[Dict[str, Any]]] = None,
         dish_seed: Optional[str] = None,
+        ingredient_notes: Optional[List[Dict[str, Any]]] = None,
     ) -> str:
         """Build prompt for recipe suggestions.
         
@@ -666,6 +670,16 @@ class AIRecipeBuilder:
                 + "\n".join(cuisine_context_lines)
             )
 
+        # C2: what the cuisine rows say about the picked ingredients. Context
+        # only — the notes never override compulsory ingredients.
+        ingredient_notes_directive = ""
+        note_lines = ingredient_note_lines(ingredient_notes)
+        if note_lines:
+            ingredient_notes_directive = (
+                "\nINGREDIENT NOTES (from the cuisine files — background, not rules):\n"
+                + "\n".join(note_lines)
+            )
+
         # C3: a named dish is a seed, not a requirement — it steers the
         # suggestion towards something recognisable without overriding the
         # compulsory ingredients or a dietary restriction.
@@ -731,7 +745,7 @@ Available ingredients: {', '.join(all_ingredients)}
 Also assume basic staples are available: cooking oil, butter, salt, black pepper, sugar, vinegar.
 Cooking style: {cooking_style.replace('_', ' ')}
 Servings: {servings}
-Complexity level: {complexity_desc}{cuisine_hint}{cuisine_context_directive}{dish_seed_directive}{restrictions}{time_constraint}
+Complexity level: {complexity_desc}{cuisine_hint}{cuisine_context_directive}{dish_seed_directive}{ingredient_notes_directive}{restrictions}{time_constraint}
 {ingredient_ceiling_rule}
 {cooking_time_honesty_rule}
 Available kitchen equipment:

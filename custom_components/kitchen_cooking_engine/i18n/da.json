@@ -172,7 +172,8 @@
     "ai_for_cut_hint": "Lad AI foreslå opskrifter til denne udskæring og tilberedningsmetode",
     "occasion_today": "Passer nu",
     "cuisine_filter": "Sortér udskæringerne efter et køkken (valgfrit)",
-    "cuisine_filter_none": "Intet køkken — katalogets rækkefølge"
+    "cuisine_filter_none": "Intet køkken — katalogets rækkefølge",
+    "related_cuts": "Andre udskæringer fra samme køkkener"
   },
   "ninja": {
     "title": "🥷 Ninja Combi",

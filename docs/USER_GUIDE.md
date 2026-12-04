@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.10.6.8 · Home Assistant 2024.1.0+
+> **Version:** 0.10.6.9 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -661,7 +661,14 @@ Tap the back button on the suggestions screen to return to the MEATER cut select
 
 ---
 
-### 5.9.1 Occasions on the cut card
+### 5.9.1 Occasions and related cuts on the cut card
+
+Under the cuisine chips the card lists **other cuts from these cuisines** — the cuts those same
+kitchens actually cook. Each one opens that cut's own research overview, so you can read before
+you switch. When a cuisine keeps a fixed-date occasion and today is inside its window the card
+also shows it — *Midsommar · Svensk* in late June, *Kräftskiva* in August, *Jul* in December.
+The cuisine file decides that it keeps the occasion; `catalog_metadata.json` holds only the
+label and the dates. Moveable feasts (Ramadan, Eid, Easter) are deliberately not included.
 
 When a cuisine that the cut belongs to keeps a fixed-date occasion and today is inside its
 window, the cut card shows it — *Midsommar · Svensk* in late June, *Kräftskiva* in August,

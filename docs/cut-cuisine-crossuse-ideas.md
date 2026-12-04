@@ -19,7 +19,10 @@ plan grew out of is kept as the scoring table at the end of Part 3.
 | B3 | cuisine order select in front of the cut tree (sort + description, no new step) | 0.10.6.7 |
 | A6 (picker) | optional cut step in the AI wizard, feeding the same `cut_context` slice | 0.10.6.7 |
 | D1–D4, E2, E3 | the rules every slice follows; the repo-level checks are in `tests/test_catalogue_rules.py` | 0.10.6.7 |
-| B6, C2, C4, C5, E1 | still open — content or placement, not mechanics | — |
+| B6 | "Other cuts from these cuisines" under the chips, opening each cut's own overview | 0.10.6.9 |
+| C2 | the picked ingredients' notes from the cuisine rows go into the suggestion prompt | 0.10.6.9 |
+| C4 | covered by C1: the signatures are sorted by rating and capped at six before they are sent | 0.10.6.2 |
+| C5, E1 | still open — they need written Swedish/Danish content, never machine translation | — |
 Companion to the audit in `docs/22f5f8cd174ece44c9d712fd-0.10.5.x.md` (v0.10.5.4).
 
 ---

@@ -4679,6 +4679,7 @@ class KitchenCookingPanel extends LitElement {
             rating > existing.rating);
         if (better) {
           matches[cuisineId] = {
+            cuisineId: cuisineId,
             cuisine: meta.cuisine,
             regionId: meta.region.id,
             icon: meta.cuisine.icon || meta.region.icon || '',
@@ -4834,6 +4835,69 @@ class KitchenCookingPanel extends LitElement {
   }
 
   /**
+   * B6: other cuts the same kitchens actually cook, from the same cuisine rows
+   * that light up the chips. Opens each cut's own research overview.
+   */
+  _relatedCutsFromCuisines(cut, cuisineMatches) {
+    if (!cut || typeof AI_CUISINE_INGREDIENTS === 'undefined') return [];
+    const current = String(cut.recipe_slug || cut.slug || cut.id || '');
+    const related = new Map();
+    for (const match of (cuisineMatches || []).slice(0, 3)) {
+      const rows = AI_CUISINE_INGREDIENTS[match.cuisineId] || [];
+      for (const row of rows) {
+        if (!row || row.cat !== 'p') continue;
+        const base = String(row.base_id || '');
+        if (!base) continue;
+        for (const [slug, leaves] of Object.entries(this._getRecipeIndex ? this._getRecipeIndex() : {})) {
+          if (slug === current) continue;
+          const hit = slug === base || slug.startsWith(base + '_') || slug.split('_').includes(base);
+          if (!hit) continue;
+          if (related.has(slug)) continue;
+          const leavesForCut = leaves || {};
+          const overview = leavesForCut.overview;
+          if (!overview) continue;
+          related.set(slug, {
+            slug: slug,
+            name: slug.replace(/_/g, ' '),
+            cuisine: match.cuisine ? this._localizedField(match.cuisine, 'name') : '',
+            url: overview,
+          });
+          if (related.size >= 6) break;
+        }
+        if (related.size >= 6) break;
+      }
+      if (related.size >= 6) break;
+    }
+    return [...related.values()];
+  }
+
+  /**
+   * C2: the cuisine rows' own notes for the ingredients the user picked.
+   */
+  _buildIngredientNotes() {
+    const selected = this._selectedIngredients || [];
+    const cuisines = this._aiSelectedCuisines || [];
+    if (!selected.length || !cuisines.length || typeof AI_CUISINE_INGREDIENTS === 'undefined') return null;
+    const wanted = new Set(selected.map(i => String(i.name || '').toLowerCase().trim()).filter(Boolean));
+    if (!wanted.size) return null;
+    const notes = [];
+    for (const cuisineId of cuisines) {
+      for (const row of (AI_CUISINE_INGREDIENTS[cuisineId] || [])) {
+        if (!row || row.cat !== 'p' || !row.notes) continue;
+        const name = String(this._localizedField(row, 'name') || '').toLowerCase().trim();
+        if (!wanted.has(name)) continue;
+        if (notes.some(n => n.name.toLowerCase() === name)) continue;
+        notes.push({
+          name: this._localizedField(row, 'name'),
+          note: " ".join(String(row.notes).split()).slice(0, 240),
+        });
+        if (notes.length >= 3) return notes;
+      }
+    }
+    return notes.length ? notes : null;
+  }
+
+  /**
    * B5: occasions the matched cuisines name that are inside their window today.
    * The cuisine file says it cooks for the occasion; catalog_metadata.json owns
    * only the label and the fixed dates. No lunar holidays, by design.
@@ -4919,6 +4983,19 @@ class KitchenCookingPanel extends LitElement {
                   </span>
                 `)}
               </div>
+              ${this._relatedCutsFromCuisines(cut, cuisineMatches).length > 0 ? html`
+                <div style="margin-top:10px;">
+                  <span style="font-size:0.78em;color:var(--secondary-text-color);">${this._t('meater.related_cuts')}</span>
+                  <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">
+                    ${this._relatedCutsFromCuisines(cut, cuisineMatches).map(related => html`
+                      <button class="secondary-btn" style="padding:3px 9px;font-size:0.78em;"
+                              @click=${() => this._openRecipeFile(related.url, 0)}>
+                        ${related.name}
+                      </button>
+                    `)}
+                  </div>
+                </div>
+              ` : ''}
             </div>
           ` : ''}
 
@@ -8124,6 +8201,12 @@ class KitchenCookingPanel extends LitElement {
       // C3: the dish the user seeded the request with (a hint, not a rule).
       if (this._aiDishSeed) {
         requestBody.dish_seed = this._aiDishSeed;
+      }
+
+      // C2: the cuisine rows' own notes for the ingredients the user picked.
+      const ingredientNotes = this._buildIngredientNotes();
+      if (ingredientNotes) {
+        requestBody.ingredient_notes = ingredientNotes;
       }
 
       // Call AI recipe generation API

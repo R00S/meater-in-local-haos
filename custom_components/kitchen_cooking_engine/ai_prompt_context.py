@@ -1,7 +1,7 @@
 """Prompt context the server builds from the catalogue, not from the model.
 
 Last Updated: 04 Dec 2026, 20:40 CET
-Last Change: v0.10.6.2 - the cuisine files' description and signature rows reach the prompt
+Last Change: v0.10.6.9 - the picked ingredients' own cuisine notes reach the prompt (C2)
 """
 
 from __future__ import annotations
@@ -10,6 +10,8 @@ from typing import Any, Dict, Iterable, List, Optional
 
 MAX_CHARS_PER_CUISINE = 600
 MAX_SIGNATURES = 6
+MAX_NOTES = 3
+MAX_CHARS_PER_NOTE = 240
 
 
 def cuisine_focus_lines(
@@ -55,4 +57,26 @@ def cuisine_focus_lines(
         if len(line) > max_chars:
             line = line[: max_chars - 1].rstrip() + "…"
         lines.append(line)
+    return lines
+
+
+def ingredient_note_lines(notes: Optional[Iterable[Dict[str, Any]]]) -> List[str]:
+    """One prompt line per picked ingredient that the cuisine rows describe.
+
+    Plan C2: the note explains why the ingredient belongs to the cuisine, so the
+    model stops treating a chip as a bare word. Empty input means no block.
+    """
+    lines: List[str] = []
+    for entry in notes or []:
+        if not isinstance(entry, dict):
+            continue
+        name = " ".join(str(entry.get("name") or "").split())
+        note = " ".join(str(entry.get("note") or "").split())
+        if not name or not note:
+            continue
+        if len(note) > MAX_CHARS_PER_NOTE:
+            note = note[: MAX_CHARS_PER_NOTE - 1].rstrip() + "…"
+        lines.append(f"- {name}: {note}")
+        if len(lines) >= MAX_NOTES:
+            break
     return lines

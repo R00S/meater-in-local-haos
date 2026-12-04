@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.6.8 - the user guide documents the new shortcuts, cuisine order and occasions
+Last Change: v0.10.6.9 - related cuts on the card and the picked ingredients' notes in the prompt (B6/C2)
 """
 
 DOMAIN = "kitchen_cooking_engine"
@@ -17,7 +17,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "be33321f03"
+PANEL_VERSION = "c176ee2823"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

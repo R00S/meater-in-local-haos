@@ -172,7 +172,8 @@
     "ai_for_cut_hint": "Let AI suggest recipes for this cut and cooking method",
     "occasion_today": "In season now",
     "cuisine_filter": "Order the cuts by a cuisine (optional)",
-    "cuisine_filter_none": "No cuisine — catalogue order"
+    "cuisine_filter_none": "No cuisine — catalogue order",
+    "related_cuts": "Other cuts from these cuisines"
   },
   "ninja": {
     "title": "🥷 Ninja Combi",
