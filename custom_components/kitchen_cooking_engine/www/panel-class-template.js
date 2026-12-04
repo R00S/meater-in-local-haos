@@ -7959,6 +7959,11 @@ class KitchenCookingPanel extends LitElement {
         fullRecipe.prep_time_minutes = detail.prep_time_minutes || 0;
         fullRecipe.phases = detail.phases || [];
         fullRecipe.use_probe = detail.use_probe || false;
+        // A4: the cut the recipe was generated for, so it can be cooked
+        // on the probe at the cut's own band.
+        fullRecipe.cut_slug = detail.cut_slug || null;
+        fullRecipe.doneness = detail.doneness || null;
+        fullRecipe.cooking_method = detail.method || fullRecipe.cooking_method || null;
         fullRecipe.target_temp_c = detail.target_temp_c;
         fullRecipe.target_temp_f = detail.target_temp_f;
       } else {
@@ -8253,6 +8258,11 @@ class KitchenCookingPanel extends LitElement {
         recipe.prep_time_minutes = detail.prep_time_minutes || 0;
         recipe.phases = detail.phases || [];
         recipe.use_probe = detail.use_probe || false;
+        // A4: the cut the recipe was generated for, so it can be cooked
+        // on the probe at the cut's own band.
+        recipe.cut_slug = detail.cut_slug || null;
+        recipe.doneness = detail.doneness || null;
+        recipe.cooking_method = detail.method || recipe.cooking_method || null;
         recipe.target_temp_c = detail.target_temp_c;
         recipe.target_temp_f = detail.target_temp_f;
       } else {
@@ -8527,12 +8537,31 @@ class KitchenCookingPanel extends LitElement {
     }
 
     try {
-      await this.hass.callService('kitchen_cooking_engine', 'start_simple_probe_cook', {
-        entity_id: meaterEntity,
-        target_temp_c: targetTempC,
-        session_name: recipe.name || 'Recipe Probe',
-      });
-      state.meaterSubprocess = { entityId: meaterEntity, targetTempC };
+      // A4: when the recipe knows its cut, cook it exactly like the MEATER
+      // path does — the cut file resolves the band, and the session shows the
+      // recipe's own cut and doneness. Without a cut it stays a simple probe
+      // cook at the recipe's target.
+      if (recipe.cut_slug && recipe.doneness && recipe.cooking_method) {
+        await this.hass.callService('kitchen_cooking_engine', 'start_cook', {
+          entity_id: meaterEntity,
+          cut_id: recipe.cut_slug,
+          doneness: recipe.doneness,
+          cooking_method: recipe.cooking_method,
+          data_source: this._dataSource,
+        });
+        const cutTemps = this._getTargetTempForDoneness(recipe.doneness);
+        state.meaterSubprocess = {
+          entityId: meaterEntity,
+          targetTempC: cutTemps ? cutTemps.c : targetTempC,
+        };
+      } else {
+        await this.hass.callService('kitchen_cooking_engine', 'start_simple_probe_cook', {
+          entity_id: meaterEntity,
+          target_temp_c: targetTempC,
+          session_name: recipe.name || 'Recipe Probe',
+        });
+        state.meaterSubprocess = { entityId: meaterEntity, targetTempC };
+      }
       this._persistActiveRecipeCooks();
       this.requestUpdate();
     } catch (e) {

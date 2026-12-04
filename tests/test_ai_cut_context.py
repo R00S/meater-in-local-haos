@@ -117,5 +117,21 @@ class ParserSignatureTests(unittest.TestCase):
         )
 
 
+class CookWithMeaterTests(unittest.TestCase):
+    """A4: a recipe with a cut cooks on the probe at the cut's band."""
+
+    def test_panel_cooks_with_the_cut(self):
+        panel = (
+            ROOT / "custom_components" / "kitchen_cooking_engine"
+            / "www" / "panel-class-template.js"
+        ).read_text(encoding="utf-8")
+        self.assertIn("recipe.cut_slug && recipe.doneness && recipe.cooking_method", panel)
+        self.assertIn("cut_id: recipe.cut_slug,", panel)
+        self.assertIn("doneness: recipe.doneness,", panel)
+        self.assertIn("cooking_method: recipe.cooking_method,", panel)
+        # without a cut the old simple probe cook is still the fallback
+        self.assertIn("start_simple_probe_cook", panel)
+
+
 if __name__ == "__main__":
     unittest.main()

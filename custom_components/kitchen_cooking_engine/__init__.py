@@ -1,7 +1,7 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.6.5 - the cut's doneness and validated method reach the API response
+Last Change: v0.10.6.6 - an AI recipe with a cut cooks on the probe at the cut's band (A4)
 
 A HACS-compatible integration that provides guided cooking functionality
 for Home Assistant, working with any temperature sensor.
@@ -188,7 +188,7 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.10.6.5"
+__version__ = "0.10.6.6"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"

@@ -143,6 +143,7 @@ class AIRecipeDetail:
     target_temp_f: Optional[int] = None
     doneness: Optional[str] = None
     cooking_method: Optional[str] = None
+    cut_slug: Optional[str] = None
     servings: int = 4
     prep_time_minutes: int = 0
 
@@ -1690,6 +1691,7 @@ temperature fields numeric. Translate only human-facing strings, including phase
             # A1: the cut's own band wins over the model's number.
             # A5: a method id the cut's files do not publish is dropped.
             doneness = None
+            cut_slug = cut_context.get("slug") if cut_context else None
             band = cut_target_band(cut_context)
             if band:
                 target_temp_c = band["target_temp_c"]
@@ -1709,6 +1711,7 @@ temperature fields numeric. Translate only human-facing strings, including phase
                 target_temp_f=target_temp_f,
                 doneness=doneness,
                 cooking_method=cooking_method,
+                cut_slug=cut_slug,
                 servings=data.get("servings", 4),
                 prep_time_minutes=data.get("prep_time_minutes", 0),
             )
