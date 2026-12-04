@@ -17,7 +17,7 @@ The onion-liver interaction is important: onions going into the pan before the l
 
 ## Styckesprofil
 
-Stekning av lever i panna är den klassiska europeiska beredningen — och den karameliserade löken är inte ett komplement utan en smakbalans: leverns järnrika bitterhet möter löksötman. Lever är ett körtelvävnadsorgan med hög vatteninnehåll och lågt fettinnehåll; vid pannstek karameliseras ytan snabbt i direkt kontakt med en het panna. Tillagning ska vara snabb — 2–3 minuter per sida vid hög värme — och innertemperaturen ska nå 71 °C. Överkokad lever blir grynig och torr; underkokad lever har en järnig, blodig smak som avskräcker många. Eftertillagning är liten på grund av organets tunna geometri.
+Pannstekt lever med lök är den svenska husmanskostversionen — stekt nötlever i gräddsås, med bacon, kapris eller lingon som balans till den järnrika smaken. Lägg löken i pannan först och låt den bli gyllene på måttlig värme; höj sedan värmen och stek leverskivorna 2–3 minuter per sida så att ytan bryns utan att kärnan torkar. Skivorna är tunna, 6–10 mm, så värmen går snabbt in: mät från sidan och ta levern vid 60–63 °C om du vill ha rosa kärna, eller 70 °C om den ska vara genomstekt. Eftervärmningen är 1–2 °C, och levern fortsätter att steka på tallriken — servera den därför direkt.
 
 ## Source recipes
 

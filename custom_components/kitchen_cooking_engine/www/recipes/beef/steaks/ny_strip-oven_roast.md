@@ -19,11 +19,8 @@ MEATER probe enters from the thin end of the strip, aimed at the geometric centr
 
 ## Styckesprofil
 
-Ugnsrostning av New York strip fungerar bäst som reverse sear för tjock-cut biffar (3 cm+): lägg den kryddade stripen på ett galler över en plåt i 120–135 °C ugn tills innertemperaturen är 45–47 °C (20–30 min), överför sedan direkt till en rykande het gjutjärnspanna och bryna 60–90 sekunder per sida plus fettkappkanten. Det ger en biff med noll grått band, kant-till-kant tillagning och djup Maillard-skorpa.
+Ugnsstekning av New York strip (ryggbiff) fungerar bäst som omvänd stekning för tjocka biffar: 120–135 °C ugn till 45–47 °C i kärnan, sedan en snabb avslutning i rykande het panna, 60–90 sekunder per sida plus fettlisten. Metoden ger en jämn rosa kärna utan grått band, vilket är särskilt värdefullt här eftersom ryggbiffen är fast och magrare än entrecôte och inte har något fett som döljer en överstekt kant. För tunnare skivor går det bra att ugnssteka vid 220–230 °C efter en kort bryning, men då behövs en klick smör eller talg i slutet eftersom marmoreringen inte räcker till självbasning. Sonden går in från den tunna änden mot mitten, bort från fettlisten. Eftervärmen är 4–6 °C från låg ugn och 5–7 °C från het ugn. Innertemperatur: 54–57 °C medium-rare.
 
-För tunnare strips fungerar en vanlig ugnsrost vid 220–230 °C efter kort spisbryning bra. NY stripens måttliga marmorering ger mindre självbasning än ribeye i ugnen – en skvätt smör eller talg i slutet kompenserar.
-
-Sonden går in från den tunna änden, riktad mot det geometriska centrumet, bort från fettkappkanten. Eftervärme från 120 °C ugn: 4–6 °C; från 220 °C ugn: 5–7 °C.
 ## Source recipes
 
 ### 1. Reverse-Sear New York Strip (inspired by J. Kenji López-Alt)

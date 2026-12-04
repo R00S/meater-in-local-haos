@@ -15,7 +15,7 @@ Pan-frying skirt steak is common in Mexican home cooking (on a flat *comal*), Ch
 
 ## Styckesprofil
 
-Stekning av skirt steak i panna är vanligt i mexikansk hemlagning (på flat *comal*), kinesiska kök (wokad) och brasiliansk *churrascaria*-förarbete. Pannsteksmetoden passar skirtens tunna profil: en stekpanna, gjutjärnspanna eller wok värms upp till extremt hög temperatur innan biffen läggs i, vilket ger omedelbar Maillard-bryning vid kontakt. Till skillnad från grillning leder den massiva metallpannan värme mer effektivt än ett öppet galler och ger en tätare, krispigare yta med mindre risk för uppflammor. Tillaga utan lock, med lite eller inget olja — fettlocket smälter omedelbart. Total tillagningstid 4–6 minuter för en standard 1–1,5 cm biff. Innertemperatur: 52–57 °C medium-rare. Skär alltid tvärs mot fibern.
+I panna är mellangärdet vanligt i mexikansk hemlagning på flat *comal*, i kinesiska kök som wokad rätt och som förarbete i brasiliansk *churrascaria*. Den platta, massiva pannan leder värme effektivare än ett öppet galler och ger därför en tätare yta med mindre risk för uppflammor, vilket passar den tunna biffen. Stek utan lock och med lite eller ingen olja — fettet i köttet smälter direkt — eftersom instängd ånga hindrar bryningen; total tid är 4–6 minuter för en biff på 1–1,5 cm. Eftervärmningen från en het pannbotten är 3–4 °C: dra vid 49–52 °C och skär alltid tvärs över fibrerna.
 
 ## Source recipes
 

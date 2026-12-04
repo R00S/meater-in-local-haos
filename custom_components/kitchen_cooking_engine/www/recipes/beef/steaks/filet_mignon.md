@@ -75,7 +75,9 @@ Filet mignon is cut from the narrow end (small end) of the beef tenderloin — t
 
 ## Styckesprofil
 
-Filet mignon skärs från den smala änden (lilla änden) av nötfilén — den minst belastade muskeln i djurkroppen och den absolut möraste biten av nötkött. Luftfryer-tillagning av filet mignon utsätter den för intensivt cirkulerad het luft — praktiskt taget en kompakt konvektionsugn. Filetens extrema mörhet och låga fettinnehåll gör den känslig för överkokad: eftertillagning (2–4 °C) måste beaktas, och sonden bör tas ut vid 3–4 °C under slutmålet. Maillardytan från airfryern är sämre än från pansearing; ett snabbt avslutande i smörpanna efter airfryer-tillagning förbättrar resultatet väsentligt.
+Oxfilé är den möraste detaljen på nötkreaturet och sitter på insidan av ryggraden; muskeln (psoas major) arbetar i stort sett inte alls under djurets liv. En hel oxfilé delas i tre delar: huvudet (den tjocka änden med något grövre fibrer), mittpartiet som kallas chateaubriand och den smala svansen. Filet mignon skärs från den smala änden eller från huvudet och säljs som tunna skivor eller medaljonger — i svensk butik ofta bara märkt oxfilé.
+
+Filén har varken marmorering eller nämnvärd bindväv, vilket ger en nästan smörig mörhet men också gör den känslig: över medium torkar fibrerna ut snabbt och smaken blir platt. I luftfryer cirkulerar het luft kring den lilla medaljongen och ger en hygglig yta utan rök, men eftersom det inte finns något fett som bastar blir ytan mattare än vid stekning i panna. Den lilla, runda formen håller dåligt kvar värme, så eftervärmningen är måttlig men ska räknas in; sonden hör hemma i medaljongens mitt.
 
 ## Research files by cooking method
 

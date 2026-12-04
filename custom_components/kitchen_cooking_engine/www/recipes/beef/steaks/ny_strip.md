@@ -77,9 +77,7 @@ The strip is leaner than the ribeye but more forgiving than the tenderloin; its 
 
 ## Styckesprofil
 
-New York strip-biffen (även kallad strip loin, sirloin strip, Kansas City strip, eller *contre-filet* på franska) skärs från den korta länden på nötkroppens — *longissimus dorsi*-muskeln på ryggradens bakre sida, bakom entrecôteprimalen och framför entrecôten. Det är en enmuskel-biff med måttlig marmorering, fastare konsistens än entrecôte (muskeln arbetar något mer), och uttalad nötssmak.
-
-Fettlisten längs ena kanten är ett definierande drag och smakkälla — den smälter under höghets-tillagning och ska inte trimmas före tillagning. Stripen är magrare än entrecôte men mer förlåtande än filén; dess måttliga marmorering ger tillräcklig självbastning för att förhindra uttorkning i de flesta tillagningsmetoder. Eftertillagning är 3–5 °C för en tjock-skivad strip steak. Innertemperatur: 54–57 °C medium-rare.
+New York strip är handelsnamnet på en biff av **ryggbiff** — närmare bestämt den främre delen av ryggbiffen, strip loin, som i svensk styckning ligger mellan entrecôten och den bakre sirloin-delen ovanför filén. Det är en enmuskelbiff av *longissimus dorsi* med fast, lite grövre konsistens än entrecôte och en tydlig fettkappa eller fettlist längs ena sidan som ska sitta kvar under tillagningen. Marmoreringen är måttlig: mindre självbasning än entrecôte, men betydligt mer förlåtande än filén, och smaken är tydligt nötig. I svenska butiker säljs detaljen ofta som ryggbiff eller som skivad biff med kappa. Skär bort den grova hinnan på fettlisten om den är seg, men lämna fettet. Innertemperatur: 54–57 °C medium-rare.
 
 ## Research files by cooking method
 

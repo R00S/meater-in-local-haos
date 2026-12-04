@@ -23,13 +23,10 @@ The sirloin roast (top sirloin roast in North American butchery) is a boneless o
 
 ## Styckesprofil
 
-Sirloinrosten (top sirloin roast i nordamerikansk styckning) är en benfri eller ben-in joint från short loin eller top sirloin – den bakre delen av länden, bakom revbenet och framför round. Den är betydligt magrare än rib roast och prime rib, med måttligt intramuskulårt fett och en fettkappa på en sida. Bindvävsinnehållet är modest: till skillnad från chuck eller round behöver den inte kollagenupplösande temperaturer. Det gör ugnsrostning vid måttliga temperaturer (inte bräsering) till den dominerande metoden världen över.
+Ugnsstekning är ryggbiffsstekens metod: den är mager men mört nog att bli klar av jämn, torr ugnsvärme och behöver inga kollagenlösande temperaturer. Vanligast är två steg — en kort fas på 200–220 °C, eller en bryning i panna, som ger färg på ytan, följt av 160–180 °C tills kärnan är framme. Alternativen är reverse sear (låg ugn först, hård avslutning) och den mycket låga metoden på 70–80 °C under flera timmar.
 
-Vad ugnsrostning gör med sirloin: ugnen ger omgivande torr värme som dehydrerar ytan (uppmuntrar Maillard-bryning vid hög start) medan insidan värms långsamt mot målet. De flesta moderna recept använder två faser – hög värme (200–220 °C) eller brynpanna för ytfärg, sedan måttlig värme (160–180 °C) för kärnan. Alternativt är reverse-sear (låg ugn först, högvärmeavslut) och ultra-låg metod (70–80 °C i flera timmar) båda väldokumenterade.
+En hel stek på 1–2 kg får 4–8 °C eftervärmning; franska och australiska recept drar den därför redan vid 44–47 °C för att landa på 50–55 °C, medan lågtemperaturmetoden knappt ger någon eftervärmning alls eftersom temperaturen är så jämn i köttet. Vänd fettkappan uppåt så att den smälter ned över ytan, och lägg sonden från änden in mot mitten av den magra muskelmassan — inte i fettkappan.
 
-Eftervärme: en hel sirloin-joint (1–2 kg) får 4–8 °C eftervärme beroende på ugnstemperatur och viloförhållanden. Både franska och australiska källor noterar att dra vid 44–47 °C och vila 20–30 minuter är nödvändigt för att nå 50–55 °C medium-rare. Den danska lågtemperaturmetoden (57 °C i 80 °C ugn) ger nästan noll eftervärme eftersom det knappt finns någon temperaturgradient i köttet.
-
-Sondplacering: från änden, vinklad mot det geometriska centrumet av den magra muskeln. Undvik fettkappan (ger falskt låga värden eftersom fett leder värme dåligt). På ben-in sirloin håll spetsen minst 1,5 cm från benytan.
 ## Source recipes
 
 ### 1. Rôti de Boeuf (inspired by Chef Simon)

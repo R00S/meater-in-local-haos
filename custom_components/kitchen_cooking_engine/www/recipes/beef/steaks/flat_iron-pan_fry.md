@@ -15,9 +15,7 @@ The flat iron steak, taken from the infraspinatus of the shoulder blade, brings 
 
 ## Styckesprofil
 
-Flat iron-biffen, tagen från *infraspinatus* i skulderbladspartiet, har ett rikt smörigt fettinnehåll som belönar pannstekning: marmoreringen bastar köttet inifrån under tillagningen medan fettet i kontakt med en het panna bidrar till den smakrika lagen som utgör grunden för klassiska såser.
-
-Pannstekning, i europeisk kulinarisk tradition, innebär vanligtvis en måttligt het panna — lättare än en fullständig searing — vilket tillåter kocken att basta upprepade gånger i smör, aromater och vin när insidan närmar sig måltemperaturen. Individuella flat iron-biffar med 2–3 cm tjocklek tillagas på 8–12 minuter i en panna, vilket gör dem väl lämpade för à la minute bistro-servering. Eftertillagning efter att ha tagits bort från pannan är måttlig vid 2–4 °C, vilket kräver en dragtemperatur på 53–54 °C för att landa vid medium-rare. Innertemperatur: 54–57 °C medium-rare.
+Pannstekning av fjäderbladsbogen (flat iron/luffarbiff) sker på medelhög till hög värme i smör och olja, och detaljens insprängda fett smälter ut i pannan och blir basen för en sky eller en enkel rödvinssås. Den platta, jämna biten ligger an mot hela pannbottnen, vilket ger en jämn yta utan att kanterna bränns, och på 2–3 cm tjocklek är biffen klar på 8–12 minuter med ett par ösningar av det skummande fettet. Salta och peppra före stekning och torka gärna ytan torr så att den bryns i stället för att koka. Vila köttet på galler så att undersidan inte ångar. Eftervärmen är 2–4 °C, så dra vid 53–54 °C för att landa på medium-rare. Innertemperatur: 54–57 °C medium-rare.
 
 ## Source recipes
 

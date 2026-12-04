@@ -72,9 +72,9 @@ slicing direction the primary determinant of tenderness in the finished roast.
 
 ## Styckesprofil
 
-Övre innanlårsstek är den enda stora inre lårmuskeln i rundbottenprimalen — höftpartiet i bakkvarteret. I brittisk styckningsnomenklatur är den anatomiska motsvarigheten **topside**. Det är det magraste av rundbottendelprimalerna (övre innanlår, nedre innanlår, runda innanlår), med en plan, enhetlig fiber och minimalt intramuskulärt fett. Denna magra profil innebär att det inte tolererar höga temperaturer väl: ovanför ~68 °C drar muskelfibrerna ihop sig och steket blir torrt. Snittet gynnas av ugnsstekning vid måttliga temperaturer (120–190 °C) till 54–65 °C inre temperatur.
+Innanlårstek är en stek från innanlåret — muskeln på insidan av baklåret, som i brittisk och amerikansk styckning kallas topside respektive top round. Det är samma muskel som i skivad form säljs som lövbiff: mild, rund nötsmak, korta parallella fibrer och ingen hinnbildning.
 
-**Skärning**: Skär alltid tvärs mot fibern — det platta, täta fibrermönstret i övre innanlår gör skärriktningen till den primära avgöraren för mörhet i det färdiga steket. Innertemperatur: 54–60 °C. Eftertillagning: 3–5 °C.
+Innanlår är ett av de magraste styckena på djuret, med lite marmorering och lågt bindvävsinnehåll. Det tål därför inte hög värme: över cirka 68 °C drar fibrerna ihop sig och steken blir torr och kritig, medan jämn ugnsvärme kring 120–160 °C ger en rosa, saftig kärna utan att köttet behöver bräseras. Skär alltid tvärs över muskeltrådarna — fiberriktningen är avgörande för hur mör steken känns. Sonden sticks in från stekens ände mot mitten, och eftervärmningen är 3–5 °C.
 
 ## Research files by cooking method
 

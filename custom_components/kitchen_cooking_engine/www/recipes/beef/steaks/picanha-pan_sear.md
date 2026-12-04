@@ -15,7 +15,7 @@ Picanha (*alcatra de capa* in Portuguese; *coulotte* in French; sirloin cap or r
 
 ## Styckesprofil
 
-Picanha (*alcatra de capa* på portugisiska; *coulotte* på franska; sirloin cap eller rump cap på engelska) skärs från toppen av rumpprimalen och består av *biceps femoris*-muskeln täckt av ett tjockt subcutant fettlager. Det är det mest uppskattade snittet i brasiliansk *churrasco*-kultur. Fettlisten är extremt viktig: den hålls intakt (aldrig bortskuren) och smälter under tillagningen för att basta köttet. Pannsearing ger utmärkt karamelisering av fettlisten. Innertemperatur: 52–57 °C medium-rare. Eftertillagning: 2–3 °C.
+Pannsearing är det snabbaste sättet att få picanhas fettkappa karamelliserad: lägg skivor på 2–3 cm med kappan nedåt i en het panna först och låt fettet smälta ut i 2–3 minuter, vänd sedan och ge den magra sidan 1–2 minuter medan du öser skivorna med det renderade fettet. Kappan fungerar här som både smaksättare och stekmedium, så någon extra olja behövs inte. Eftersom detaljen är mager innanför kappan är marginalen kort — dra vid 50–52 °C och låt vilan göra resten. Skär tvärs fibrerna och lämna en remsa kappa på varje skiva. Eftervärmen är 2–3 °C. Innertemperatur: 52–57 °C medium-rare.
 
 ## Source recipes
 

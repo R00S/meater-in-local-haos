@@ -15,9 +15,7 @@ Pan frying a sirloin steak uses a moderate-to-high heat with a small amount of f
 
 ## Styckesprofil
 
-Pannstekning av entrecôtebiff använder måttlig till hög värme med en liten mängd fett (olja eller smör) i pannan. Jämfört med pannsearing är pannstekning något varsam — fettet fungerar som värmeöverföringsbuffert och bastar köttet, vilket hjälper den magra entrecôten att behålla mer fuktighet. Biffen vänds var 1–2 minut för att bygga jämn skorputveckling och förhindra lokaliserad överkokning.
-
-Att tillsätta smör, vitlök och timjan under de sista 2 minuterna och basta kontinuerligt är den franska bistro-standarden (*beurre monté*-teknik) och kompenserar för snittets lägre intramuskulära fett. Eftertillagning är 4–5 °C från en het panna. Innertemperatur: 54–57 °C medium-rare. Dra vid 50–52 °C.
+Pannstekning av ryggbiff sker på måttlig till hög värme med lite fett i pannan och är något mildare än pannsearing: fettet fungerar som buffert i värmeöverföringen, bastar ytan och hjälper det magra köttet att behålla saftighet. Biffen vänds med ett par minuters mellanrum så att skorpan blir jämn och ingen del hinner bli överkokt. De sista två minuterna tillsätts smör, vitlök och timjan och köttet öses kontinuerligt — den franska bistrostandarden som kompenserar för det låga intramuskulära fettet. Eftervärmningen från en het panna är 4–5 °C, så dra vid 50–52 °C för medium-rare.
 
 ## Source recipes
 

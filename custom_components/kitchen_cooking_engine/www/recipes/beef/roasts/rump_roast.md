@@ -80,7 +80,7 @@ round/rump cuts makes slicing direction critical.
 
 ## Styckesprofil
 
-Rumpbiffstek skärs från primalen **rundbotten** — höftpartiet vid bakkvarteret. I Nordamerika är "rump roast" ett snitt från övre bakkvarteret med måttlig mörhet, inte jämförbart med de mörare brittiska/australiensiska rumpsnitten. Det är ett magrare, tät muskelverk med viss intramuskulär fettinlagring. Lång, långsam ugnsstekning till antingen medium (60–63 °C) eller pull-apart-mörhet (88–95 °C vid brässering) ger bäst resultat. Eftertillagning: 3–5 °C vid normal ugnsstekning.
+Det amerikanska *rump roast* skärs ur bakdelen och motsvarar närmast svensk rulle eller rostbiff — inte den svenska rumpsteken, som är spetsen av ytterlåret och en helt annan, mörare detalj. Köttet är magert och tätfibrigt med måttligt insprängt fett och bara lite bindväv, så det behöver ingen lång bräsering för att bli mört. Ugnsstek det hellre i torr värme, antingen med hög start på 200–240 °C och sedan 160–190 °C, eller lågt på 120–130 °C hela tiden, till 55–65 °C i mitten. Vill du ha en grytstek som faller sönder går det bra att bräsera den, men då är det en annan rätt. Eftervärmen är 3–5 °C, och steken ska alltid skäras tvärs över fibrerna.
 
 ## Research files by cooking method
 

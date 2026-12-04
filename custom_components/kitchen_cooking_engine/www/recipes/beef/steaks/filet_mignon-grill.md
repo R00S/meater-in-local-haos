@@ -14,7 +14,9 @@ Filet mignon (from the narrow end of the psoas major) is the most tender, least-
 
 ## Styckesprofil
 
-Filet mignon (från den smala änden av *psoas major*) är den möraste, magraste och mest delikata biffen i vilket djur som helst. På grillen kräver fileten kortast exponeringstid av alla biffar — hög direkt värme i 2–3 minuter per sida för standardtjocklek (4–5 cm). Utan det intramuskulära fettet som ger skydd i ribeye och entrecôte torkar fileten ut snabbt om den överkokas; precision är allt. Innertemperatur: 52–55 °C rare, 55–58 °C medium-rare. Eftertillagning: 3–5 °C.
+På grill tar oxfilén kortast tid av alla biffar — den är mör redan från början och ska bara få yta och precis lagom kärna. Gasolgrillen ger jämn, reglerbar värme och därmed bättre kontroll än kol, men också mindre rök; salt och smör gör mer för smaken än glöden.
+
+Eftersom filén saknar marmorering som skyddar mot värme torkar den ut snabbt över medium, så precision är viktigare än metod. Grilla på hög direktvärme, vänd ofta och flytta medaljongen åt sidan om ytan tar färg för fort. Eftervärmen är liten men snabb i slutet — sonden sitter i mitten och biffen tas av några grader före målet.
 
 ## Source recipes
 

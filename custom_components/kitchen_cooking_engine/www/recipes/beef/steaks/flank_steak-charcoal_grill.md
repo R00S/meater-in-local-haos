@@ -14,7 +14,10 @@ Flank steak is a flat, thin muscle cut from the abdominal wall of the animal (th
 
 ## Styckesprofil
 
-Flank steak är en flat, tunn muskel från bukväggen (flank-primalen), med långa, grova fibrer som löper synligt längs hela längden. Snittet är magert, relativt tufft och har lite intramuskulårt fett – det saknar ribeyens marmorering men kompenserar med kraftig, nötig smak. Kolgrillning är den klassiska metoden för flank steak: den höga, direkta strålningsvärmen från glödande kol ger en snabb, intensiv Maillard-skorpa över den breda ytan innan insidan hinner överkokas. Flank steak måste tillagas snabbt över mycket hög värme och skivas tunt mot ådringen för att bli mör – långsam tillagning motverkar syftet. Eftervärmen är minimal i en tunn flank steak, men eftersom den oftast tillagas över extrem värme kan den korta temperaturökningen efter uttag föra biffen från medium-rare till medium om man inte är uppmärksam.
+Flankstek och glödande kol hör ihop: den höga strålningsvärmen bryner den breda, flata ytan snabbt medan insidan fortfarande är rosa, och kolröken passar den kraftiga nötsmaken. Eftersom steken är tunn finns ingen tid att spela med — den ska ligga kort över het glöd, inte länge över svag.
+
+Lägg den över direktvärmen, vänd en gång och flytta den åt sidan om ytan bränns innan kärnan är framme. Eftervärmen är liten i en tunn stek, men glöden är så het att de sista graderna går fort; ta av den tidigt. Skiva alltid tunt och tvärs över fibern — det syns tydligt var fibrerna löper.
+
 ## Source recipes
 
 ### 1. Argentine Flank on Charcoal (*Vacio a la parrilla*) (inspired by Francis Mallmann)

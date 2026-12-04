@@ -15,7 +15,7 @@ Pan searing uses a dry, very hot pan — cast iron or stainless steel — with m
 
 ## Styckesprofil
 
-Pannsearing använder en torr, riktigt het panna — gjutjärn eller rostfritt stål — med minimal olja för att uppnå snabb, intensiv Maillard-brynning på entrecôteytan. Till skillnad från pannstekning läggs biffen i en nästan rykande panna med bara en tunn film av fett med hög rökpunkt; den intensiva ledningsvärmen producerar en djup, mahognybrun krusta snabbt. Innertemperatur: 54–57 °C medium-rare. Eftertillagning: 2–3 °C.
+Pannsearing kräver en torr, mycket het panna av gjutjärn eller rostfritt stål med bara en tunn film olja med hög rökpunkt. För ryggbiffen är den intensiva kontaktvärmen avgörande: skorpan är det enda som tillför fett och djup smak till en mager muskel, och den blir mörkare och kraftigare än vid vanlig pannstekning. Biffen pressas mot pannbotten i början för maximal anläggningsyta och öses med smör de sista 60–90 sekunderna. Sonden i mitten, dra vid 50–52 °C och räkna med 4–5 °C eftervärmning.
 
 ## Source recipes
 

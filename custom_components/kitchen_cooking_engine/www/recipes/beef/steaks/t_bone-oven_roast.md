@@ -17,9 +17,8 @@ The two-muscle geometry (striploin + tenderloin) is actually *helped* by the rev
 
 ## Styckesprofil
 
-Ugnsrostning av en T-bone är mest effektiv som en reverse-sear: börja vid 120–135 °C för att föra hela biffen till inom 10 °C av måltemperaturen med noll gradient, bryna sedan i en gjutjärnspanna eller under broiler vid maximal värme i 60–90 sekunder per sida för att forma skorpan. Detta eliminerar det överkokta grå ring som konventionella högvärme-bryn-sedan-ugn-metoder lämnar.
+Ugnsstekning av T-benstek fungerar bäst som omvänd searing: först 120–135 °C tills hela skivan ligger inom 10 °C från målet utan temperaturgradient, sedan 60–90 sekunder per sida i glödhet panna eller under maximal grill för skorpan. Det tar bort den grå, överkokta rand som blir kvar när man bryner först och steker sedan. Den långsamma fasen jämnar dessutom ut skillnaden mellan de två musklerna, eftersom båda värms lika långsamt. Benet isolerar fortfarande, så köttet intill benet ligger 3–5 °C efter — vilket passar den som vill ha filén råare än ryggbiffen. Eftervärmningen efter ugnsfasen är 4–6 °C och efter den avslutande bryningen 2–3 °C; mät i ryggbiffen, bort från benet.
 
-Den tvåmuskelgeometrin (striploin + filé) *hjälps* faktiskt av reverse sear: den långsamma låga ugnen equilibrerar temperaturen över båda musklerna, vilket minimerar differentialen. Det isolerande benet orsakar fortfarande att köttet närmast benet ligger 3–5 °C efter — detta är önskvärt för alla som föredrar filén något rareare än stripen. MEATER-sond i striploin-sidan, bort från benet. Eftervärme efter ugnsfasen är 4–6 °C; efter den slutliga högvärmebryningen, 2–3 °C.
 ## Source recipes
 
 ### 1. Reverse-Sear T-Bone (inspired by America's Test Kitchen)

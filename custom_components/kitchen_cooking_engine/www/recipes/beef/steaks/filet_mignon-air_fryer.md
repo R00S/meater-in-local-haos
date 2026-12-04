@@ -14,7 +14,9 @@ Filet mignon is cut from the narrow end (small end) of the beef tenderloin — t
 
 ## Styckesprofil
 
-Filet mignon skärs från den smala änden (lilla änden) av nötfilén — den minst belastade muskeln i djurkroppen och den absolut möraste biten av nötkött. Luftfryer-tillagning av filet mignon utsätter den för intensivt cirkulerad het luft — praktiskt taget en kompakt konvektionsugn. Filetens extrema mörhet och låga fettinnehåll gör den känslig för överkokad: eftertillagning (2–4 °C) måste beaktas, och sonden bör tas ut vid 3–4 °C under slutmålet. Maillardytan från airfryern är sämre än från pansearing; ett snabbt avslutande i smörpanna efter airfryer-tillagning förbättrar resultatet väsentligt.
+Oxfilé i luftfryer betyder snabb, cirkulerande het luft kring en liten medaljong — i praktiken en kompakt konvektionsugn. Ytan torkar och bryns av luftströmmen, men eftersom filén varken har fett att rendera eller kappa som bastar blir ytan mattare än vid stekning i panna; ett par minuter i smörpanna efteråt ger den skorpa som saknas.
+
+Filéns mörhet gör den förlåtande mot metoden, men den tål inte överhettning: över medium torkar fibrerna ut. Håll koll på den lilla, runda formen — den tappar värme snabbt efter korgen, så eftervärmningen är måttlig men måste räknas in, och sonden ska sitta i medaljongens mitt.
 
 ## Source recipes
 

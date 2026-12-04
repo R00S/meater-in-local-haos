@@ -15,7 +15,8 @@ The flat iron steak originates from the infraspinatus muscle of the shoulder bla
 
 ## Styckesprofil
 
-Flat iron steak kommer från infraspinatus i skulderbladet, en position som kräver lite rörelse, vilket låter betydande intramuskulärt fett utvecklas trots att det är ett framkroppssnitt. Gas- och elektriska grillar ger jämn, kontrollerbar strålnings- och ledande värme i 200–260 °C, vilket passar flat iron's 2–3 cm tjocklek perfekt: tillräckligt hög för en bra Maillard-skorpa, tillräckligt kontrollerbar för att inte bränna ytan innan insidan är klar. Till skillnad från kol tillåter gasgrillar exakta tvåzonssetups för tjockare bitar eller snabba justeringar. Eftervärmen är måttlig vid 2–4 °C – mindre än över levande kol eftersom strålningsenergin stängs av direkt när biffen lämnar gallret; dra vid 54 °C ger pålitligt 57 °C slutlig serveringstemperatur.
+På gas- eller elgrill får fjäderbladsbogen (flat iron/luffarbiff) en jämn och kontrollerbar värme som passar den platta, 2–3 cm tjocka biffen: gallret ger brynmärken och den höga yttemperaturen driver Maillardreaktionen utan att kanterna hinner bli genomstekta. Håll gallret vid 200–260 °C och vänd en gång, ungefär halvvägs; detaljens jämna tjocklek gör att en tvåzonsuppställning sällan behövs, men den hjälper om biffarna är tjockare än 3 cm. Eftersom värmen stängs av direkt när biffen lyfts är eftervärmen måttlig, 2–4 °C — en dragning vid 54 °C landar normalt på 57 °C. Innertemperatur: 54–57 °C medium-rare.
+
 ## Source recipes
 
 ### 1. Grilled Flat Iron with Blue Cheese Butter (inspired by Bobby Flay)

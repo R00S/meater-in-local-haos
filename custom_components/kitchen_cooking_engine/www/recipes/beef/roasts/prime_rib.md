@@ -69,7 +69,7 @@ Prime rib (also called standing rib roast) is cut from the rib primal (ribs 6–
 
 ## Styckesprofil
 
-Prime rib (även kallat stående revbenstek) skärs från ribprimalen (revben 6–12), den mest marmorerade delen av nötdjuret. Den "primala" beteckningen syftar på den anatomiska klassificeringen av ribprimalen — inte på USDA:s betygssystem (Prime-köttet är ett separat begrepp). Prime rib säljs med benen fästade (stående revbenstek) eller urbenad (ribbyfé); benfasta stekar är mer smakrika eftersom benet leder värme och skyddar angränsande kött. Det primära muskelet — *longissimus dorsi* — är en stor, relativt lite belastad muskel med regelbunden marmorering och en skyddande fettlins. *Spinalis dorsi* (den "Scotch cap" som löper längs krönet) är ännu mer marmorerad och är den mest eftertraktade biten.
+Entrecôtestek är den svenska detaljen för det amerikanerna kallar prime rib eller standing rib roast: en hel entrecôte från nötdjurets främre ryggparti, revben 6–12, benfri eller med benen kvar. Det är en av de mest marmorerade delarna på djuret — musklerna här arbetar lite och det insprängda fettet gör att steken bastar sig själv i ugnen. Detaljen består av två muskler, den möra entrecôtekärnan (*longissimus dorsi*) och den mer strukturerade entrecôtekappan (*spinalis dorsi*) som löper längs ena sidan, åtskilda av en tydlig fettkärna eller *kappa*. En hel entrecôtestek väger oftast 2,5–5 kg och säljs benfri, med ben eller som tomahawk när revbenet lämnats kvar, och ugnsstekning är den självklara metoden. Eftervärmen är stor i en så massiv stek: räkna med 3–6 °C under en kvart till en halvtimme efter uttag, så dra den ur ugnen i tid.
 
 ## Research files by cooking method
 

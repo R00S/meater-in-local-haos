@@ -15,9 +15,7 @@ The flat iron, cut from the infraspinatus of the shoulder blade, is an excellent
 
 ## Styckesprofil
 
-Flat iron, skärd från *infraspinatus* i skulderbladspartiet, är en utmärkt kandidat för höghets pannsearing: dess kraftiga intramuskulära fett motverkar uttorkning vid searingtemperaturer, dess 2–3 cm tjocklek ger ett gynnsamt yta/volym-förhållande för skorpbildning, och dess plana, jämna profil gör full yta-kontakt med en het panna okomplicerad.
-
-Pannsearing vid högsta möjliga spishetstemperatur (240–280 °C i en kolstål- eller gjutjärnspanna) driver Maillardreaktionen nästan omedelbart och producerar den karakteristiska mörka, krispiga skorpan som är kännetecknet för restaurangstelkokning. På grund av den extremt höga ytemperaturen är eftertillagning bland de mest uttalade av alla metoder — typiskt 4–5 °C — och att dra vid 52–53 °C krävs för att landa vid en medium-rare serveringstemperatur. Innertemperatur: 54–57 °C medium-rare.
+Pannsearing på hög värme, 240–280 °C i gjutjärn eller kolstål, är den metod som bäst utnyttjar fjäderbladsbogens (flat iron/luffarbiffs) egenskaper: den platta ytan ligger an mot hela pannbottnen, det insprängda fettet hindrar den magra ytan från att torka ut, och biffen får en mörk skorpa på 60–90 sekunder per sida. Vänd bara en gång och håll biffen i rörelse mot pannbottnen den första halvan av varje sida så att anläggningen blir jämn. Eftersom ytan blir mycket het är eftervärmen stor, 4–5 °C, och biffen ska därför dras redan vid 52–53 °C. Vila på galler i 5–10 minuter och skär tvärs fibrerna. Innertemperatur: 54–57 °C medium-rare.
 
 ## Source recipes
 

@@ -18,9 +18,7 @@ The flat iron steak, from the infraspinatus of the shoulder blade, is exceptiona
 
 ## Styckesprofil
 
-Flat iron-biffen, från *infraspinatus* i skulderbladspartiet, passar utomordentligt väl för sous vide: dess kraftiga marmorering förhindrar att snittet torkar ut under förlängda låg-temperatursbad, och dess tunna, jämna profil (2–3 cm) innebär att det når termisk jämvikt med cirkulationsvattnet snabbt.
-
-Sous vide producerar jämn tillagning från kant till kant som ingen annan metod kan matcha — inget grått band, ingen överkokning vid kanterna — och den fuktiga, förseglade miljön behåller varje gram juicer som andra metoder förlorar till avdunstning. **Viktigt sous vide-notat:** sonden kan inte sättas in i biffen under den förseglade påsen-tillagningsfasen; cirkulationstemperaturen i sig är måltemperaturen. En sond kan användas efter badet för att bekräfta innertemperaturen efter att biffen tagits ur påsen, och är användbar för att bekräfta temperaturen före den avslutande searing. Typiska tillagningstider för en 2–3 cm flat iron är 1–4 timmar vid 55–57 °C; bortom 4 timmar kan texturen börja försämras. Eftertillagning under den avslutande searing lägger till 2–4 °C. Innertemperatur: 54–57 °C medium-rare.
+Sous vide passar fjäderbladsbogen (flat iron/luffarbiff) eftersom den jämna, tunna biten snabbt får samma temperatur som vattnet, och eftersom den är så mör blir resultatet mört utan att tappa saftighet under ett par timmar i bad. Lägg biffarna i påsen med lite fett och örter och håll 55–57 °C i 1–4 timmar; längre badtid än så börjar den redan möra strukturen kännas lös. Under själva badet kan sonden inte sitta i köttet — vattentemperaturen är måltemperaturen — men efter badet kan sonden bekräfta innertemperaturen innan den korta avslutningen i het panna. Avslutningen tillför 2–4 °C på ytan medan kärnan stannar på badtemperaturen. Innertemperatur: 54–57 °C medium-rare.
 
 ## Source recipes
 

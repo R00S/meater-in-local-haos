@@ -17,7 +17,7 @@ Ground beef (minced beef) is made by grinding beef, most commonly from the chuck
 
 ## Styckesprofil
 
-Malet nötkött (köttfärs) framställs av nötmalning, vanligast från fransyska, bringa eller blandningar av dessa, och innehåller 15–30 % fett. Till skillnad från hela muskelstycken saknar köttfärs inre bindvävsstruktur — malningen har redan söndrat muskelfibrerna — så "brässering" av malet nötkött innebär att man kokar det i vätska för att mjuka smöret, absorbera smaker och eventuellt tjockna en sås snarare än att omvandla kollagen. Fuktigt tillagad köttfärs producerar ett mjukt, grynigt resultat; den interna temperaturen bör nå 74 °C av livsmedelssäkerhetsskäl (inte av texturskäl som för hela muskler).
+Bräserad nötfärs är grunden i köttfärssås, ragù och tacofyllning, och metoden skiljer sig principiellt från att bräsera en hel stek: färsen har ingen bindväv att bryta ner, så den långa tiden handlar om att vätskan ska ta smak av kött och kryddor, inte om att kollagen ska smälta. Resultatet blir därför sämre, inte bättre, av att låta färsen sjuda för länge — den faller sönder i smulor och tappar saftighet. Bryn färsen i omgångar på hög värme först, så att den får stekyta i stället för att koka i sin egen vätska, och tillsätt sedan vätskan och låt sjuda bara tills såsen har rätt konsistens. Temperaturen ska upp i 70 °C (USDA 71 °C) av livsmedelssäkerhetsskäl; eftervärmningen är bara omkring 2 °C eftersom färsen är finmalen och värmen fördelas snabbt.
 
 ## Source recipes
 

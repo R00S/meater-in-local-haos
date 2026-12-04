@@ -15,7 +15,7 @@ New York strip steak cooked in an air fryer is exposed to intense circulated hot
 
 ## Styckesprofil
 
-New York strip tillagad i airfryer exponeras för intensivt cirkulerat het luft i en kompakt korg — resultatet liknar ugnsstekning men snabbare, med het luft som ger en lätt knaprig yta. För en biff ger airfryern inte ett substitut för en skrikande het gjutjärn; den producerar en jämnare, rundare värme snarare än en stark konduktionskontaktsear. Airfryer-tillagad strip är ett praktiskt kompromissresultat. Innertemperatur: 54–57 °C medium-rare. Eftertillagning: 2–3 °C.
+Airfryern ger en New York strip (ryggbiff) jämn, cirkulerande hetta i en liten kammare: biffen blir genomvarm snabbt och ytan får färg, men utan den hårda kontakten mot en het panna blir skorpan tunnare och mer jämnt brun än krispig. En biff på 2–3 cm tar oftast 8–12 minuter vid 200 °C, och den fasta muskelstrukturen gör att den tål den här behandlingen bättre än en mör och tunn detalj. Lägg biffen så att fettlisten inte ligger dold under den — fettet ska rendera, inte koka i sin egen vätska. Eftervärmen är 2–3 °C. Innertemperatur: 54–57 °C medium-rare.
 
 ## Source recipes
 

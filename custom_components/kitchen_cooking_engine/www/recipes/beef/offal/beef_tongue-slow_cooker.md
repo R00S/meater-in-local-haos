@@ -17,7 +17,7 @@ Beef tongue cooked in an electric slow cooker is the same long-collagen-conversi
 
 ## Styckesprofil
 
-Nöttungue tillagad i elektrisk slow cooker genomgår samma långa kollagenomvandling som en brässering på spisen eller i ugn, men i en ångfylld, förseglad miljö som håller vätskan vid stabil 85–95 °C utan bevakning. Det grova yttre skinnet behåller sin form under hela tillagningen och avlägsnas enkelt efter det att tungan är klar och fortfarande varm. Searing före slow-cooker-tillagnaden tillsätter Maillard-smaker som apparaten själv inte kan producera. Eftertillagning: noll — innertemperaturen stabiliseras i slow cookerns fuktighetsmiljö.
+Slow cooker är väl lämpad för tunga: den håller vätskan stadigt på 85–95 °C på låg värme och sköter ett 6–10 timmars långkok utan bevakning, vilket är precis vad som krävs för att bindväven ska omvandlas till gelatin. Tungan ska ligga under vätska hela tiden — fyll på med buljong eller vatten och krydda som till en vanlig bräseringslag — och det finns ingen risk att den kokar torrt eller kokar över. Skinnet ska fortfarande dras av medan tungan är varm, inom 5–10 minuter efter att den lyfts ur grytan, innan det svalnar och stramar. Eftervärmningen är noll; tungan håller grytans temperatur tills den tas upp.
 
 ## Source recipes
 

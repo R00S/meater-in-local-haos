@@ -19,11 +19,8 @@ Score the fat cap in a crosshatch pattern (cuts through fat, not into muscle) be
 
 ## Styckesprofil
 
-Ugnsrostning av picanha är väl lämpad för hela muskeln och särskilt effektiv med en reverse-sear-metod: börja vid låg temperatur (120–140 °C) för att föra hela stycket till inom 10 °C av måltemperaturen, bryna sedan i en mycket het stekpanna eller under broiler i 90 sekunder per sida för att utveckla skorpan. Fettkappan renderar långsamt i den låga ugnen och basar kontinuerligt det magra köttet uppifrån, vilket håller det fuktigt utan någon manuell basning.
+Ugnsstekning passar hel picanha särskilt bra som omvänd stekning: 120–140 °C tills kärnan ligger omkring 10 °C under målet, sedan 90 sekunder per sida i mycket het panna eller under grill-elementet. I den låga ugnen renderar fettkappan långsamt och bastar köttet uppifrån utan att någon behöver ösa det, och den jämna ugnsvärmen ger en smal grå rand i stället för en bred. Skåra kappan i rutmönster före rostning — snitten ska gå genom fettet men inte in i muskeln — så renderar den jämnare och krullar sig inte. Sonden går in längs med fibern i den tjockaste delen av det magra köttet, inte i kappan. Eftervärmen är 4–6 °C från låg ugn och 5–7 °C från 200 °C. Innertemperatur: 52–57 °C medium-rare.
 
-För hel picanha utan skärning rostar ugnsrostning vid 180–200 °C hela stycket på 25–45 min beroende på storlek, men producerar en större gradient mellan den yttre kanten (mer tillagad) och centrumet. Reverse sear eliminerar denna gradient.
-
-Skåra fettkappan i ett rutmönster (snitt genom fett, inte in i muskel) före rostning för att hjälpa den att rendera jämnare och förhindra att den krullar sig. MEATER-sond går längs i den tjockaste delen av muskeln, undvikande fettkappan. Eftervärme från en 120–140 °C ugn är 4–6 °C; från en 200 °C ugn, 5–7 °C.
 ## Source recipes
 
 ### 1. Oven-Roasted Picanha (inspired by America's Test Kitchen)

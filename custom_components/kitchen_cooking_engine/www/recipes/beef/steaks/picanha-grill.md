@@ -19,9 +19,7 @@ The MEATER probe should be placed lengthwise in the thickest part of the lean mu
 
 ## Styckesprofil
 
-Tillagning av picanha på gassgrill skiljer sig från träkol på två viktiga sätt: gas saknar rökföreningarna och levande glöd-strålningsvärmen som definierar *churrasco*, men ger mer precis temperaturkontroll och större repeterbarhet. Fettlisten smälter fortfarande och bastar det magra köttet, och en het gassgrill (250–280 °C vid gallret) kan producera en god Maillard-skorpa på fettlockets yta.
-
-Standardmässig hemmaapproach är en tvåzonsinställning: sear fettlockets sida över direkt hög värme i 3–5 minuter för att smälta och kola fettlocket, vänd sedan och sear den magra sidan i 2–3 minuter, flytta sedan till den indirekta zonen för att avsluta till måltemperatur med locket stängt. Alternativt kan hela picanhan skäras tvärs mot fibern i tjocka biffar (2–3 cm) och varje bit grillas individuellt. Sonden placeras längsvis i den tjockaste delen av den magra muskeln, borta från fettlocket. Eftertillagning: 4–5 °C. Innertemperatur: 52–57 °C medium-rare.
+På gasgrill blir picanha enklare att styra men tappar kolets rök: den jämna värmen låter dig bryna fettkappan hårt först och sedan avsluta indirekt, vilket ger en kappa som är knaprig och ett kött som är rosa ända in. Lägg biten med kappan nedåt över direkt värme i 3–5 minuter så att fettet börjar rendera, vänd och ge den magra sidan 2–3 minuter, flytta sedan till indirekt zon med locket stängt till måltemperaturen. Har du skurit den i skivor grillas varje skiva något kortare, men fortfarande med kappan mot gallret först. Sonden placeras längs med fibern i den tjockaste delen av det magra köttet, borta från kappan. Eftervärmen är 4–5 °C. Innertemperatur: 52–57 °C medium-rare.
 
 ## Source recipes
 

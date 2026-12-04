@@ -18,7 +18,8 @@ New York strip cooked sous vide is precision-cooked in a sealed bag at the targe
 
 ## Styckesprofil
 
-New York strip sous vide är precisionstillagad i förseglad påse vid måltemperatur, sedan given en snabb högvärmebryning för skorpa. Stripens fasta, måttligt marmorerade muskel är en utmärkt kandidat för sous vide eftersom den långa, jämna tiden (1–4 timmar) fullt ut slappnar av fibrerna och ger ett mörare resultat än pan-searing ensam, medan den exakta temperaturkontrollen eliminerar den breda gradienten från yta till kärna som uppstår vid vanlig bryning. Post-bad-bryningen är kort – max 60–90 sekunder per sida – eftersom biffen redan är vid intern måltemperatur. Eftervärmen från post-bad-bryningen ger 2–3 °C på ytan men kärnan stannar på badtemperaturen. Badtemperaturen är den interna måltemperaturen.
+Sous vide ger New York strip (ryggbiff) en kärna som är rosa från kant till kant: 55–57 °C i 1–4 timmar gör den fasta muskeln märkbart mörare än enbart pannstekning, utan att saften försvinner. Den måttliga marmoreringen räcker inte för att bära upp en lång badtid — efter ungefär fyra timmar börjar texturen kännas lös — så håll tiden kort. Under badet sitter ingen sond i köttet; vattentemperaturen är måltemperaturen, och sonden används efteråt för att bekräfta innertemperaturen före avslutningen. Avslutningen i het panna tar 60–90 sekunder per sida inklusive fettlisten och tillför 2–3 °C på ytan. Innertemperatur: 54–57 °C medium-rare.
+
 ## Source recipes
 
 ### 1. Sous Vide New York Strip (inspired by J. Kenji López-Alt)

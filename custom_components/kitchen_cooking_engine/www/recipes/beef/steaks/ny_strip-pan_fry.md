@@ -15,7 +15,7 @@ The New York strip steak (also called strip loin, sirloin strip, Kansas City str
 
 ## Styckesprofil
 
-New York strip (även kallad strip loin, sirloin strip, Kansas City strip eller *contre-filet* på franska) skärs från nötdjurets shortkotlett-primerzon — *longissimus dorsi*-muskeln på ryggradens bakre sida, bakom ribprimalen och framför entrecôteprimalen. Det är en enmuskel-biff med fast konsistens, måttlig marmorering och en tydlig fettlist längs ena kanten. Pannstek ger utmärkt maillardyta; den fasta strukturen tål hög direkt värme utan att deformeras. Innertemperatur: 54–57 °C medium-rare. Eftertillagning: 2–3 °C.
+Pannstekning av New York strip (ryggbiff) på medelhög till hög värme passar den fasta muskelstrukturen: biffen håller formen, ytan bryns jämnt och fettlisten kan hållas mot pannbottnen så att den renderar och krispar. Stek 2–3 minuter per sida för 2–3 cm, ös med smör och eventuell vitlök och timjan mot slutet, och låt fettlisten få ett par extra sekunder stående mot pannan. Dra vid 52–54 °C och vila 5–10 minuter på galler så att skorpan inte ångar. Innertemperatur: 54–57 °C medium-rare.
 
 ## Source recipes
 

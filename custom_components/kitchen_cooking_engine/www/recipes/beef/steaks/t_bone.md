@@ -75,9 +75,7 @@ T-bone is cut from the short loin, anterior to the sirloin. Thickness is typical
 
 ## Styckesprofil
 
-T-bone-biffen definieras av det T-formade ländkotan som separerar två anatomiskt distinkta muskler: det större *striploin* (*longissimus dorsi*) på benets långa sida, och det mindre *filén* (*psoas major*) på den korta sidan. Detta är T-bonens definierande strukturella drag — den levererar två olika matupplevelser i en biff, men skapar en tillagningsutmaning: filén tillagas snabbare och torkar ut ovanför 60 °C, medan stripen tål något högre temperaturer. Benet i sig fungerar som en termisk isolator, vilket innebär att köttet omedelbart intill benet ligger 3–5 °C efter den öppna muskeln.
-
-T-bone skärs från den korta länden, framför entrecôten. Tjockleken är typiskt 2,5–4 cm; en *porterhouse* skärs från samma region men tjockare och med en större filéandel. MEATER-sonden placeras alltid i striploin-portionen, borta från benet, för den mest tillförlitliga temperaturavläsningen. Innertemperatur: 54–57 °C (striploin). Eftertillagning: 4–5 °C.
+T-benstek är en skiva av biffraden där ryggbiffen sitter kvar på benets ena sida och oxfilén på den andra, åtskilda av det T-formade kotbenet. Det ger två helt olika köttbitar i samma skiva: ryggbiffen är fastare och magrare och tål något högre temperatur, medan filén är mörast på djuret och torkar ut redan över 60 °C. Benet isolerar, så köttet närmast benet ligger alltid 3–5 °C efter den fria muskeln. En porterhouse skärs längre bak i biffraden och har därför större filédel; skivas biffraden med ben men utan filé kallas den i svensk styckning klubbstek eller enkelbiff. Tjockleken är oftast 2,5–4 cm, och sonden placeras alltid i ryggbiffen, bort från benet. Räkna med 4–5 °C eftervärmning.
 
 ## Research files by cooking method
 

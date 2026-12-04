@@ -19,11 +19,7 @@ Two structural consequences follow from the appliance. First, nothing browns: th
 
 ## Styckesprofil
 
-En slow cooker gör en enda sak med revbensspjäll: den håller dem i en fuktig, knappt rörlig miljö strax över kollagenets smältpunkt i timmar, utan den avdunstning en öppen ugn ger. Keramikgrytan värms långsamt och vätskan lägger sig en bit under kokpunkten, så köttet tillbringar tiden mellan ungefär 80 °C och 95 °C — det intervall där kollagenhöljet runt varje fiberknippa hydrolyseras till gelatin och knipporna separeras. Det är därför varje källa i den här filen bedömer revbenet efter gaffelmörhet och tid, inte med sond: apparaten ger ingen kontroll som är fin nog för ett mål på 3 °C, och ingen av de fyra recepten anger någon innertemperatur alls.
-
-Styckdelen delas i två format här. Tjocka engelskt snittade revben med ben behöver de fulla 6–10 timmarna och är klara när köttet släpper från benet. Tunt skurna flanken-/LA-skivor är inte slow cooker-material i någon av dessa källor — de skulle falla sönder — så en slow cooker-fil på den här styckdelen är en benfast fil.
-
-Två strukturella följder kommer av apparaten. För det första brunas ingenting: de koreanska källorna hoppar uttryckligen över den traditionella förvällningen och bryningen och får ett blekare, mjukare resultat, medan de västerländska källorna bryner först i stekpanna och anger den brynta smaken som skälet. För det andra reduceras såsen inte, så varje källa silar och skummar antingen kokvätskan eller redigerar den med stärkelse; vätskan revbenen avger är såsen.
+Slowcookern håller revbenssteken i en fuktig, knappt rörlig miljö strax över kollagenets smältpunkt i timmar, utan den avdunstning en öppen ugn ger. Keramikgrytan värms långsamt och vätskan ligger en bit under kokpunkten, så köttet tillbringar tiden mellan ungefär 80 och 95 °C — intervallet där kollagenet runt varje fiberknippa hydrolyseras och knipporna separeras. Det är därför källorna i filen bedömer revbenet efter gaffelmörhet och tid i stället för med sond; apparaten ger ingen kontroll som är fin nog för ett mål på några få grader. Tjocka, benfasta bitar behöver sex till tio timmar och är klara när köttet släpper från benet, medan tunt skurna flanken- eller LA-skivor inte passar alls — de faller sönder. Ingenting bruns i en slowcooker, så bryningen i panna före är avgörande för smaken, och eftersom såsen inte reduceras silas eller reds kokvätskan till sås.
 
 ## Source recipes
 

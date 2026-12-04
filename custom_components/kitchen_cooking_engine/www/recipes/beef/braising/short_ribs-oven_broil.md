@@ -19,11 +19,7 @@ Sugar is the other constraint. Two of the three sources use a sweetened soy mari
 
 ## Styckesprofil
 
-Grillning ovanifrån är strålningsvärme, och på den här styckdelen gör den två motsatta saker beroende på vilket format som ligger på plåten. Tunt skurna flanken- eller LA-skivor — den koreanska *galbi*-geometrin, med ben i tvärsnitt varje centimeter — är så tunna att en hushållsgrill tillagar dem på den tid det tar att karamellisera marinaden, fem till tio minuter totalt, och grillen är då hela metoden. Tjocka engelskt snittade block är det omvända: grillen kan inte tillaga dem genom innan ytan förkolnar, så den används som avslutning efter en lång fuktig tillagning, fem minuter på högsta värme för att sätta en glasyr.
-
-Den uppdelningen är filens centrala ärlighetspunkt. En grill värmer genom strålning, så ytan når karamelliseringstemperatur långt innan innertemperaturen närmar sig kollagenintervallet; på ett tjockt revben ligger innertemperaturen fortfarande i 60-talen när sockret i marinaden börjar svartna. Allt källorna säger om tid beror därför på tjocklek, och ingen av dem anger någon innertemperatur — tillagningssignalen i alla tre är visuell: ytan karamelliseras, kanterna knaprar.
-
-Socker är den andra begränsningen. Två av de tre källorna använder en sötad sojamarinad, och socker bränns före nötköttets yta; den koreanska källan i filen säger rakt ut att ett tunt snitt behöver ungefär halva tiden mot ett tjockt och att marinaden penslas på efter den första ytstekningen just därför. Ett grillat revbensspjäll är en glaserad yta över antingen en mycket tunn skiva eller ett redan mört block, aldrig ett tjockt revben tillagat från rå.
+Grillning ovanifrån gör två helt olika saker med revbensstek beroende på format. Tunt skurna flanken- eller LA-skivor är så tunna att en hushållsgrill tillagar dem på fem till tio minuter, ungefär lika lång tid som det tar att karamellisera marinaden — där är grillen hela metoden. Tjocka, benfasta bitar kan däremot inte tillagas genom av övervärmen innan ytan förkolnar; där används grillen som avslutning efter ett långt fuktigt långkok, några minuter på högsta värme för att sätta en glasyr. Strålningsvärmen når ytan långt före mitten, så sockret i en sötad sojamarinad bränns innan innertemperaturen ens närmar sig kollagenintervallet. Källorna i filen bedömer därför resultatet visuellt — karamelliserad yta och knapriga kanter — och penslar på marinaden först efter den första ytstekningen.
 
 ## Source recipes
 

@@ -23,7 +23,7 @@ Target internal temperatures:
 
 ## Styckesprofil
 
-Ugnsstekning passar entrecôten utmärkt eftersom den kraftiga marmoreringen fungerar som värmebuffert — även i en het ugn (220–230 °C) bromsar det likviderande fettet den hastighet med vilken insidan värms, vilket ger kocken ett bredare fönster innan överkokad. Omvänd searing-metoden (låg ugn vid 120–135 °C till 5–8 °C under slutmålet, sedan snabb avslutningssearing) ger bäst resultat. Innertemperatur: 54–57 °C medium-rare. Eftertillagning: 3–5 °C.
+Ugnsstekning av entrecôte fungerar eftersom marmoreringen är en inbyggd termisk buffert: även i en het ugn, 220–230 °C, bromsar det smältande fettet hur snabbt insidan värms, vilket ger ett bredare fönster innan köttet blir överstekt. Bäst resultat ger omvänd stekning — 120–135 °C ugn till 5–8 °C under målet och sedan en snabb avslutning i het panna — då blir kärnan jämn och ytan får skorpa utan att kanterna blir grå. Lägg skivan på galler över plåt så att den inte ligger i sitt eget fett. Sonden går in från sidan mot ögats mitt, inte i fettvalken. Eftervärmen är 3–5 °C. Innertemperatur: 54–57 °C medium-rare.
 
 ## Source recipes
 

@@ -15,9 +15,8 @@ A T-bone steak over live charcoal is one of the iconic preparations of American 
 
 ## Styckesprofil
 
-T-bone-biffen definieras av det T-formade ländkotbenet som separerar två anatomiskt distinkta muskler: den större striploin (longissimus dorsi) på den långa sidan av benet, och den mindre filén (psoas major) på den korta sidan. Detta är T-bones definierande strukturella egenskap – den ger två olika ätupplevelser i en biff, men skapar en tillagningsutmaning: filén tillagas snabbare och torkar ut över 60 °C, medan stripen kan tolerera något högre temperaturer. Benet fungerar som termisk isolator, så kött närmast benet ligger alltid 3–5 °C efter den öppna muskeln.
+Över levande träkol är T-bensteken en av de klassiska beredningarna i amerikansk BBQ och argentinsk *parrilla*, men kolelden är svårare att styra än gasol och de två musklerna kräver aktiv hantering. Först bryns båda sidorna över den hetaste glöden, sedan flyttas skivan till den svalare sidan med benet mot värmen. Argentinska *parrilleros* reser steken på benkanten en stund så att benet leder värme in i köttet och filén inte går förbi — och den bryning som bildas längs benet ger några av skivans bästa bitar. Från en mycket het kolbädd är eftervärmningen 5–7 °C, så mät i ryggbiffen och dra tidigt.
 
-T-bone skärs från short loin, framför sirloin. Tjocklek är vanligtvis 2,5–4 cm; en porterhouse är tjockare och med större filéportion från samma region. Sonden placeras alltid i striploin-delen, bort från benet, för den mest pålitliga avläsningen.
 ## Source recipes
 
 ### 1. T-Bone over Charcoal Embers (inspired by Francis Mallmann)

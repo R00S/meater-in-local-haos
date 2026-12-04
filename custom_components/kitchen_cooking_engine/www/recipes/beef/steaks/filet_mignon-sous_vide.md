@@ -17,7 +17,9 @@ Filet mignon (psoas major, small end) is the most tender, leanest, and most deli
 
 ## Styckesprofil
 
-Filet mignon (*psoas major*, smal ände) är den möraste, magraste och mest delikata av alla biffar. Sous vide-tillagning är perfekt anpassad för filet mignon: det exakta temperaturkontrollen undanröjer risken för överkokad och säkerställer jämn mörhet från kant till kant. Filetens brist på intramuskulärt fett innebär att den torkar ut snabbt om den tillagas vid fel temperatur; sous vide håller den vid exakt rätt temperatur i exakt rätt tid. Avsluta alltid med snabb searing i het panna direkt efter sous vide för maillardyta. Innertemperatur: 52–55 °C rare, 55–58 °C medium-rare.
+Sous vide passar oxfilé nästan bättre än någon annan detalj: vattenbadet håller exakt temperatur under hela tiden, så risken att gå förbi medium försvinner, och det förseglade påset behåller all saft som annars gått förlorad i panna eller grill. Filén har ingen bindväv att bryta ned, så tiden handlar bara om att temperaturen ska jämnas ut — en medaljong på 4 cm är klar på 45–60 minuter.
+
+Eftersom inget vatten avdunstar blir ytan blek, och en snabb bryning i het panna efter badet är obligatorisk för smak och färg. Eftervärmningen från vattenbadet är i praktiken noll; bryningen värmer bara det yttersta lagret. Sonden behövs egentligen inte, men om den används ska den sitta i mitten av medaljongen.
 
 ## Source recipes
 

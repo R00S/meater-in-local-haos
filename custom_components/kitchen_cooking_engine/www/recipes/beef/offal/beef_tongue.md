@@ -38,7 +38,7 @@ Beef tongue (*Bos taurus* lingual muscle) is a single dense cylindrical muscle w
 
 ## Styckesprofil
 
-Nöttungue (*Bos taurus* lingvalmuskel) är en enda tät cylindrisk muskel som arbetar konstant under djurets liv — ungefär lika belastad som hjärtmuskeln, men strukturellt mer lik en benmuskel. Den är tätt insvept i ett tjockt, grovt hudlager som måste avlägsnas efter tillagning; det underliggande köttet är fint fibrerat, marmorerat och extremt kollagenrikt. Korrekt tillagad (bräserad i 3–4 timmar tills innertemperaturen når 85–90 °C) är tungan silkeslent mör med en smak som liknar nötkindsmuskeln. Det yttre skinnet skalar lätt av strax efter kokning medan tungan fortfarande är varm.
+Oxtunga räknas till inälvsmaten och är en del av den klassiska svenska husmanskosten — kokt tunga serveras varm med kokt potatis eller potatismos och en vit sås smaksatt med senap eller pepparrot, och kall tunnskivad tunga är pålägg och julbordsmat. Tungan är en enda tät muskel med rikligt med bindväv och fett, inpackad i ett tjockt skinn som inte går att äta; den måste därför långkokas tills kollagenet omvandlats till gelatin och skinnet dras av medan tungan fortfarande är varm. En normalstor tunga kokar eller bräseras i omkring 2 och en halv timme, och i vätska på 85–95 °C når den en innertemperatur kring 90 °C — men det är texturen, inte temperaturen, som avgör när den är klar: en udd ska glida in utan motstånd. Eftervärmningen är i praktiken noll eftersom vätskan buffrar temperaturen, men tungan ska skinnas inom några minuter efter att den lyfts upp, innan den svalnar och stramar.
 
 ## Research files by cooking method
 

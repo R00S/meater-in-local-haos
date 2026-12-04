@@ -24,7 +24,8 @@ Target sous vide bath temperatures (ribeye):
 
 ## Styckesprofil
 
-Ribeye-biffen skärs från longissimus dorsi i revbensprimalen (revben 6–12), en muskel som arbetar lite och därför utvecklar exceptionellt intramuskulärt fett (marmorering) genom hela ådringen. Marmoreringen är det som definierar ribeye: fettfickorna flyter under värme och basar muskeln inifrån, vilket ger en rikedom och självbasande karaktär som inget annat vanligt biffsnitt kan matcha. Pan-searing är en naturlig partner för ribeye eftersom den höga ledande värmen från gjutjärns- eller kolstålspanna driver snabb Maillard-bryning av den fettrika ytan, ger en djupt karamelliserad skorpa och håller insidan saftig även om kocken överskjuter något. Den ben-in-versionen (côte de bœuf / cowboy ribeye) behåller mer smak under tillagningen men kräver mer exakt sondplacering för att läsa ögat snarare än området nära benet. Eftervärmen i en pan-searad ribeye är måttlig – vanligtvis 3–5 °C – eftersom den heta metallpannan ger intensiv ytvär me som försvinner när biffen tas upp, men fettinnehållet saktar ner kärntemperaturequilibreringen.
+Sous vide ger entrecôte en kärna som är exakt rosa från kant till kant, och marmoreringen smälter långsamt ut i köttet under badet: 55–57 °C i 1–4 timmar räcker för en skiva på 2,5–3 cm. Den långa, jämna värmen mjukar upp fiberstrukturen något, men detaljen är redan mör — vinsten ligger framför allt i precisionen och i att inget grått band bildas. Under badet kan sonden inte sitta i köttet; badtemperaturen är måltemperaturen, och sonden används efteråt för att bekräfta temperaturen före avslutningen. Avslutningen i het panna tar 60–90 sekunder per sida och tillför 2–3 °C på ytan medan kärnan stannar på badtemperaturen. Innertemperatur: 54–57 °C medium-rare.
+
 ## Source recipes
 
 ### 1. Ribeye sous vide (inspired by Madens Verden)

@@ -15,9 +15,7 @@ The New York strip over live hardwood charcoal benefits from the distinctive smo
 
 ## Styckesprofil
 
-New York strip över levande hardwood-träkol drar nytta av de karakteristiska rökföreningarna — guajakol, syringol och besläktade fenoler — som gasgrillning inte kan replikera. Den intensiva strålningsvärmen från en välskött träkolseld searar stripens fasta muskel snabbt och ger fettlisten en djupt smakrik skorpa. Träkolsmetoden tillåter också kocken att modulera elden genom att justera luftventiler och kolarrangemang.
-
-En tvåzons eld (direkta kolar på ena sidan, indirekt på den andra) möjliggör initial searing och sedan varsam avslutning med indirekt värme för tjockt skivade strips. Eftertillagning från en mycket het träkolseld är 5–6 °C för en tjock biff; detta måste beaktas i dragtemperaturen. Skär alltid tvärs mot fibern vid servering. Innertemperatur: 54–57 °C medium-rare. Dra vid 50–52 °C.
+Över träkol får New York strip (ryggbiff) både den hårda strålningsvärmen och röken som gasgrillen saknar, och den fasta muskelstrukturen tål en het direkthet utan att deformeras. Fettlisten ska ligga mot gallret en stund så att den renderar och krispar; vänd sedan och avsluta över direkt värme, eller flytta till indirekt zon om biffen är tjockare än 3 cm. Eftervärmen från en riktigt het kolbädd är 5–6 °C för en tjock biff, så dra vid 50–52 °C. Skär tvärs fibrerna och lämna fettlisten kvar på skivorna. Innertemperatur: 54–57 °C medium-rare.
 
 ## Source recipes
 

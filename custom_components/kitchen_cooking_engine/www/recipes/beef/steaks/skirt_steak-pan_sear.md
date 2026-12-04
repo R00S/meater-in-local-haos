@@ -15,7 +15,7 @@ Pan-searing skirt steak in a cast-iron or stainless steel skillet produces the m
 
 ## Styckesprofil
 
-Pannsekning av skirt steak i gjutjärnspanna eller rostfri stekpanna ger den mest koncentrerade ytan av alla spishällsmetoder — pannans termiska massa håller kvar värmen även när den kalla biffen läggs i, vilket möjliggör en ihållande bryning snarare än ångning. Till skillnad från stekning (som använder mer olja och ibland en *comal*) används en torr eller nästan torr panna förvärmd till maximum, med en kort kraftig bryning på varje sida. Skirt steak's tunna profil (1–1,5 cm) innebär att bryningsfönstret är 2–3 minuter per sida. Snittet innehåller högt fettinnehåll som smälter snabbt och självbastar under bryningen. Innertemperatur: 52–57 °C medium-rare. Skär alltid tvärs mot fibern.
+Pannsearing i gjutjärn eller rostfritt stål ger mellangärdet den mest koncentrerade ytan av alla spishällsmetoder: pannans termiska massa håller värmen även när den kalla biffen läggs i, så ytan bryns i stället för att ångas. Till skillnad från vanlig stekning används en torr eller nästan torr panna som förvärmts maximalt, med en kort och hård bryning på varje sida. Den tunna profilen (1–1,5 cm) ger ett fönster på 2–3 minuter per sida; därefter passerar insidan medium-rare, och det rikliga fettet smälter snabbt ut och bastar köttet under tiden. Sonden sticks in från änden mot den tjockaste delen, dra vid 49–52 °C och räkna med 3–5 °C eftervärmning. Vila kort och skär tvärs över fibrerna.
 
 ## Source recipes
 

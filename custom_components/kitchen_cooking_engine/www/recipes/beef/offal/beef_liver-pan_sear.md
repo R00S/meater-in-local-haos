@@ -17,7 +17,7 @@ MEATER probe inserted sideways through the thickest point of the slice. Pull at 
 
 ## Styckesprofil
 
-Pannstek av lever (utan lök) är den snabbare, mer minimalistiska metoden — och den elegantare om råvaran är av hög kvalitet. Utan löksötman som motbalans kräver metoden välkontrollerad värme och tidprecision: en riktigt het panna, smör + olja, hög direkt värme, 60–70 sekunder per sida för tunna skivor (8–10 mm), 90 sekunder för tjockare (12–15 mm). Maillardytan bildas snabbt på grund av leverns höga proteininnehåll och lägre fett; varje sekund för länge leder till överkokad, grynig konsistens. Innertemperatur: 71 °C. Eftertillagning är 1–2 °C.
+Pannstek utan lök är den snabbare varianten: bara het panna, smör eller olja och leverskivarna, utan lök och utan avglasning. Den passar när levern är av god kvalitet och ska smaka av sig själv, och den ställer högre krav på värmen — pannan ska vara riktigt het så att ytan bryns på 60–90 sekunder per sida för tunna skivor, annars hinner kärnan bli grå innan skorpan bildats. Mät från sidan och ta levern vid 60–63 °C för rosa kärna, 70 °C för genomstekt. Det finns inget att låta vila — skivorna är för tunna för att temperaturen ska hinna jämna ut sig, och eftervärmningen stannar på 1–2 °C.
 
 ## Source recipes
 

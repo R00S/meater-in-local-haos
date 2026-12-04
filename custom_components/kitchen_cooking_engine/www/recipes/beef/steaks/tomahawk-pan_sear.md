@@ -18,11 +18,8 @@ Target internal temperatures:
 
 ## Styckesprofil
 
-Tomahawk (även kallad cowboy ribeye eller bone-in ribeye) är en ribeye med det fulla revbenet intakt, vilket ger den dess signatur "yxa"-utseende. Den är typiskt 5–8 cm tjock och väger 1,2–1,8 kg — för stor för de flesta hemgrillar utan en dedicated rotisserie eller tvåzonssetup. Den bästa hemmametoden är reverse sear i ugn: låg temperatur (120–135 °C) för att föra kärnan till strax under target, sedan en skrikande het gjutjärnspanna eller broiler för skorpan. Benet fungerar som en värmesänka under den långsamma fasen och en naturlig basningspinne under vila.
+Tomahawken är för stor för en vanlig stekpanna, så pannsearing handlar om att bryna på en stor gjutjärnspanna eller plåthäll — ofta i kombination med ugnen — med det 30–40 cm långa benet utanför pannan. Ytan får sin Maillard-skorpa i pannan och den tjocka kärnan går klart i ugnen utan att utsidan bränns, alltså bryning först och ugn sedan. Sonden i den tjockaste delen av köttet, bort från benet. Dra från ugnen vid 55 °C och låt vilan föra steken till 57–58 °C för medium-rare, eller dra vid 55–57 °C och vila till 62–63 °C för medium.
 
-Målinterna temperaturer:
-- Medium-rare: **dra från ugn vid 50 °C (122 °F)**, vila 10–15 min, sedan bryna till **55–57 °C (131–135 °F)**
-- Medium: **dra från ugn vid 55–57 °C (131–135 °F)**, vila till **62–63 °C (144–145 °F)**
 ## Source recipes
 
 ### 1. Tomahawk Steak (inspired by ichkoche.at)

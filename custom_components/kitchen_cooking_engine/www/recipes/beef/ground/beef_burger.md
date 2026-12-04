@@ -40,7 +40,7 @@ Ground beef burgers are formed patties of minced beef, most commonly from a blen
 
 ## Styckesprofil
 
-Köttburgare är formade biffar av malet nötkött, vanligast från en blandning av fransyska (för smak) och innanlår eller bringa (för bindning), med ett fettinnehåll på typiskt 15–25 % av vikten. Till skillnad från hela muskelstycken har en burgarbiff ingen inre bindvävsstruktur — malningen har redan brutit upp muskelfibrerna — så utmaningen vid tillagningen är värmepenetration genom biffens tvärsnitt snarare än kollagenomvandling. Direkt värme på grillen skapar en kraftig maillardyta på båda platta sidorna, vilket är den primära smakmekanismen; fettinnehållet håller insidan saftig även vid högre innertemperaturer. Eftertillagning i en burgarbiff är minimal — den tunna geometrin avger värme snabbt när den tas från grillen — men genuint carryover sker i tjockare restaurangformats-biffar, vilket gör det lämpligt att ta av från grillen något innan slutmålet.
+Nötburgare görs på nötfärs, i svensk butik oftast malen på högrev för smakens skull och blandad med ryggbiff eller bringa för bindningens; fetthalten ligger typiskt på 15–25 %. Till skillnad från en hel muskel har en burgare ingen inre bindvävsstruktur — malningen har redan brutit fibrerna — så det som styr tillagningen är värmegenomträngningen i den tunna formen, inte kollagenomvandling. Direkt värme ger Maillard-bryning på båda plansidorna, och det är där smaken bildas; fettet håller insidan saftig även vid högre innertemperatur. Eftervärmningen är liten i en tunn biff men märkbar i tjocka restaurangburgare, så där tas den av värmen några grader före målet. Nötfärs ska alltid tillagas helt genomstekt — 71 °C är den säkra temperaturen.
 
 ## Research files by cooking method
 

@@ -18,9 +18,7 @@ Top sirloin cooked sous vide benefits especially from the method because its lea
 
 ## Styckesprofil
 
-Entrecôte tillagad sous vide drar nytta av metoden framför allt eftersom dess magra, fastare muskel svarar dramatiskt på förlängd lågtemperaturtillagning: kollagenet i den något segare entrecôtemuskeln har tid att mjukna utan att överskrida måltemperaturen och ger ett mörare resultat än en snabb pannstekssearing vid samma sluttemperatur. Vid 54–57 °C i 2–4 timmar uppnår entrecôte mörheten hos ett mycket dyrare snitt.
-
-Badtemperaturen är måltemperaturen — sonden kan inte användas under det förseglade badsteget; den är istället tillämpbar efter badet för att bekräfta temperatur. Eftertillagning från den efterföljande searing vid ytan är 2–3 °C, men kärntemperaturen förblir på badtemperaturen fram till searing börjar. Innertemperatur: 54–57 °C medium-rare.
+Sous vide passar ryggbiffen särskilt bra eftersom den fasta, magra muskeln svarar tydligt på lång lågtemperaturtillagning: bindväven i det något segare partiet mjuknar utan att köttet någonsin går över måltemperaturen, och resultatet blir mörare än en snabb pannstekning till samma sluttemperatur. Vid 54–57 °C i 2–4 timmar får ryggbiffen en mörhet som påminner om betydligt dyrare snitt. Badets temperatur är måltemperaturen; sonden kan inte användas genom påsen utan används efter badet för att bekräfta temperaturen. Eftervärmningen från den avslutande bryningen är bara 2–3 °C i ytan, medan kärnan ligger kvar på badtemperaturen.
 
 ## Source recipes
 

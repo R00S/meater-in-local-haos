@@ -22,7 +22,7 @@ Target sous vide bath temperatures (tri-tip):
 
 ## Styckesprofil
 
-Tri-tip (även känd som triangelbiff, Santa Maria-biff eller *culotte de bœuf* på franska) är en triangelformad muskel tagen från nedre entrecôteprimalen — specifikt *tensor fasciae latae*. Den väger 400–900 g och fibern löper i två riktningar, vilket gör skärningsdirektionen kritisk. Sous vide är idealisk för tri-tip: lång koktid vid exakt temperatur ger jämn mörhet och mjukar upp det lätt sega snittet. Avsluta med searing. Innertemperatur: 54–57 °C medium-rare.
+Sous vide passar tri-tip eftersom den långa, exakta temperaturen jämnar ut ett snitt som annars lätt blir ojämnt i den avsmalnande formen, och det lätta segheten i muskeln mjuknar utan att köttet går över målet. Vid 56–57 °C i 1,5–3 timmar blir kärnan jämn ända ut i kanterna, och en kort hård bryning efteråt ger skorpan. Vikten är 400–900 g och fibern löper i två riktningar, så skärriktningen kontrolleras före servering — annars blir skivorna sega trots perfekt temperatur. Eftervärmningen från bryningen är 3–5 °C.
 
 ## Source recipes
 

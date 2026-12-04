@@ -77,13 +77,9 @@ The sirloin roast (top sirloin roast in North American butchery) is a boneless o
 
 ## Styckesprofil
 
-Entrecôtestek (övre entrecôtestek i nordamerikansk styckningsnomenklatur) är ett benfritt eller benfritt stycke från den korta länden eller övre entrecôten — den bakre delen av ryggen, bakom revbensprimalen och framför bakkvarteret. Viktsintervall: typiskt 1–2,5 kg för ett helt stycke; större restaurangsnitts kan nå 4–5 kg.
+Ryggbiffsstek är en stek av ryggbiffen — nötkreaturets långa ryggmuskel — tagen ur biffradens bakre del, ovanför filén och framför rostbiffen. Det är samma detalj som i amerikansk styckning kallas sirloin eller top sirloin roast, medan den främre delen av samma muskel säljs som strip loin. Entrecôte är revpartiet framför ryggbiffen med en helt annan fettkärna; ryggbiffssteken är magrare, med måttlig marmorering och en tunn fettkappa som ger smak vid stekning.
 
-**Anatomi**: Stycket består primärt av den övre entrecôtekapsmuskeln (*gluteus medius*) med fettlocket på den dorsala sidan. Det är avsevärt magrare än revbenstek: intramuskulärt fett är måttligt snarare än kraftigt, och bindvävsinnehållet är blygsamt. Det är inte ett kollagenrikt snitt — bräsering till kollagenosande temperaturer (88+ °C) skulle överkoka och torka ut de magra fibrerna. Den dominerande kulinariska metoden världen över är ugnsstekning till medium-rare (50–57 °C).
-
-**Tillagningsbeteende**: De magra muskelfibrerna drar ihop sig snabbt ovanför 60 °C; fettlocket smälter och bastar utsidan under stekning när stycket är placerat med fettlocket uppåt. Eftertillagning är 4–8 °C med standardmetoden (initial searing + måttlig ugn), och nära noll med ultra-lågtemperaturmetoder (70–80 °C ugn i flera timmar).
-
-**Sondplacering**: Stick in från styckets ände till den geometriska mitten av den magra muskeln, undvik fettlocket (fett är en dålig värmledare och ger falskt låga avläsningar) och håll minst 1,5 cm från eventuellt ben.
+Bindvävsinnehållet är lågt, så steken ska ugnsstekas och inte bräseras — kollagenlösande temperaturer skulle bara torka ut de magra fibrerna. Vikten ligger oftast på 1–2,5 kg för en hel bit; större restaurangstycken kan nå 4–5 kg. Fettkappan ska sitta kvar och vändas uppåt, så att den smälter ned över ytan medan kärnan värms långsamt. Lägg sonden från stekens ände in mot mitten av den magra muskelmassan — inte i fettkappan, som leder värme dåligt och ger falskt låga värden. Räkna med 4–8 °C eftervärmning i en stek av den här storleken.
 
 ## Research files by cooking method
 

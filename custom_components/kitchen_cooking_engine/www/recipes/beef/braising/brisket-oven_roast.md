@@ -17,9 +17,7 @@ At 150–160 °C, brisket reaches the target internal temperature (90–96 °C f
 
 ## Styckesprofil
 
-Ugnsbräsering av bringa är den mest lättillgängliga metoden för lång tillagning och kan ta två former: (1) en förseglad gjutjärnsgryta med vätska (rödvin, fond, lök, tomat — i praktiken en brässering i ugnen) vid 150–160 °C i 3–5 timmar, eller (2) ett äkta torrt ugnsstek (judisk stil, tätt insvept i folie eller i täckt långpanna) där bringan ångas i sin egna frislappade fukt. Båda metoderna fungerar eftersom den stängda ugnsmiljön behåller fuktigheten som avgår från köttet och hindrar ytan från att torka ut under den långa tillagningen.
-
-Vid 150–160 °C når bringan måltemperaturen (90–96 °C för mörhet som faller isär) på 4–6 timmar beroende på storlek och om den är förseglad. MEATER-sonden bör placeras i det platta stycket (*flat*), vid tjockaste punkten, och undvika det inre fettlagret. Eftertillagning är försumbar — det höga fuktinnehållet och den täta massan absorberar och avger värme långsamt; innertemperaturen rör sig knappt efter att bringan tagits ut.
+Ugnen är den mest tillgängliga metoden för bringa och används i två former: en täckt gryta med vätska — vin, fond, lök — i 150–160 °C i tre till fem timmar, eller en torr ugnsstek där bringan paketas tätt i folie eller under lock och ångas i sin egen fukt. Båda fungerar av samma skäl: den slutna miljön håller kvar den fukt köttet avger, så ytan inte torkar ut under de många timmarna. Vid 150–160 °C nås 90–96 °C innertemperatur på fyra till sex timmar beroende på storlek och hur tätt stycket är slutet. Sonden sätts i den platta muskelns tjockaste del, fritt från fettselet mellan musklerna. Eftervärmningen är försumbar — den täta massan och den höga fukthalten gör att temperaturen knappt rör sig efteråt.
 
 ## Source recipes
 

@@ -56,7 +56,7 @@ Hanger steak over live charcoal adds an important dimension to this already inte
 
 ## Styckesprofil
 
-Hängarbiff över levande träkol tillsätter en viktig dimension till detta redan intensivt smakrika snitt. Fettet och smakdroppar från den hängande muskeln träffar de heta kolarna och antänds till korta uppflammor som deponerar förkolnade aromatiska föreningar på biffytan. Denna kombination av djup nötsmak och rökig träkolskaraktär är skälet till att onglet är så firat i franska bistro-köket. Det är kritiskt att skära tvärs mot fibern — snittet har en grov, oregelbunden fiberstruktur som kräver rätt skärning för att bli mört i munnen. Innertemperatur: 52–57 °C. Eftertillagning: 2–3 °C.
+Njurtapp är den svenska beteckningen på den muskel som på franska heter *onglet* och på engelska hanger steak eller butcher's steak — slaktaren höll den gärna för sig själv. Den sitter djupt vid mellangärdet, mellan lungorna, och håller ihop de inre organen; till skillnad från de flesta andra detaljer finns det bara en per djur, och den är V-formad eller något triangelformad. Muskeln arbetar hela tiden med andningen, vilket ger grova fibrer och en kraftig, lite söt smak som drar åt vilt — Svenskt Kött rankar smakrikedomen högst av detaljens egenskaper. Mitt i muskeln löper en grov sena som slaktaren oftast tar bort; är den kvar delas njurtappen längs hinnan efter vilan och de två platta bitarna skivas upp. Den är förhållandevis ovanlig i svenska butikshyllor och får ofta beställas, och den ska inte tillagas förbi medium — då blir den seg och torr. Skär alltid tvärs fibrerna vid servering. Innertemperatur: 52–57 °C medium-rare (mål 54 °C).
 
 ## Research files by cooking method
 

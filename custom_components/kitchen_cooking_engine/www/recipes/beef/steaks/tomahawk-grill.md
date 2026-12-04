@@ -19,11 +19,8 @@ Target internal temperatures:
 
 ## Styckesprofil
 
-Tomahawk-biffen är en tjock-cut ribeye (typiskt 5–8 cm tjock, 1,2–1,8 kg) med det fulla revbenet fortfarande fäst, vilket ger den dess distinkta yx-liknande utseende. På grund av dess enorma tjocklek kan den inte tillagas på grillen ensam utan risk för ett tjockt band av grått överkokt kött runt ett rått centrum. Den bästa metoden är reverse sear: låg ugn eller indirekt värme först, sedan hög direkt grillvärme för skorpan. Benet bidrar till smak under den långsamma tillagningsfasen.
+På grill är tomahawken en tjock skiva entrecôte, 5–8 cm och 1,2–1,8 kg, med hela revbenet kvar. Tjockleken gör att den inte kan tillagas enbart över direkt värme utan att få ett brett grått band runt en rå kärna, så omvänd searing är den metod som fungerar: låg ugn eller indirekt värme först och därefter hög direkt grillvärme för skorpan. Benet bidrar med smak under den långsamma fasen och gör steken lätt att vända och ställa upp. Dra från ugnen vid 50 °C, vila 10 minuter och grilla sedan till 55–57 °C; kärntemperaturen vid bordet blir 57–60 °C.
 
-Målinterna temperaturer:
-- Medium-rare: **dra från ugn vid 50 °C (122 °F)**, vila 10 min, sedan grilla till **55–57 °C (131–135 °F)**
-- Kärntemperatur vid bord: **57–60 °C (135–140 °F)**
 ## Source recipes
 
 ### 1. Tomahawk alla griglia (inspired by GialloZafferano)

@@ -15,9 +15,8 @@ Air-frying a T-bone steak is practical for steaks up to 3 cm thick and 700 g —
 
 ## Styckesprofil
 
-T-bone-biffen definieras av det T-formade kotbenet som separerar två anatomiskt distinkta muskler: den större striploin (longissimus dorsi) på den långa sidan av benet, och den mindre filén (psoas major) på den korta sidan. Detta är T-bones definierande strukturella egenskap – den ger två olika ätupplevelser i en biff, men skapar en tillagningsutmaning: filén tillagas snabbare och torkar ut över 60 °C, medan stripen kan tolerera något högre temperaturer. Benet fungerar som termisk isolator, så kött närmast benet ligger alltid 3–5 °C efter den öppna muskeln.
+Airfryer fungerar för T-benstek upp till ungefär 3 cm och 700 g — benet gör skivan skrymmande, så den måste rymmas i korgen. Varm luft på 200–220 °C ger en brynt, lätt krispig yta som mer påminner om ugnsstekt än pannstekt kött, utan fettsprut. Eftersom de två musklerna beter sig olika mäts temperaturen alltid i ryggbiffen, bort från benet, och filén blir klar tidigare hur man än gör. Resultatet blir enklare i skorpan än vid gjutjärnsstekning men betydligt smidigare en vardagskväll. Eftervärmningen från korgen är 3–5 °C.
 
-T-bone skärs från short loin, framför sirloin. Tjocklek är vanligtvis 2,5–4 cm; en porterhouse är tjockare och med större filéportion från samma region. Sonden placeras alltid i striploin-delen, bort från benet, för den mest pålitliga avläsningen.
 ## Source recipes
 
 ### 1. Air Fryer T-Bone Steak (inspired by America's Test Kitchen)

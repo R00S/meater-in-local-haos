@@ -20,7 +20,7 @@ Target internal temperatures (charcoal grill):
 
 ## Styckesprofil
 
-Entrecôte på träkol är den ultimata grillupplevelsen — träkol ger både strålningsvärme och träkolsröksmak som gassgrillar inte kan matcha. I Italien är den tjockt skurna *Bistecca alla Fiorentina* (typiskt en T-bone eller Chianina entrecôte) den definitiva träkolsgrillade nötbiff: yttre välbryntat, insida rare. Träkolsrök sätter sig i den intensivt marmorerade ribeyeytan och förstärker den redan komplexa smaken. Innertemperatur: 52–55 °C rare, 55–57 °C medium-rare. Eftertillagning: 3–5 °C.
+Över träkol får entrecôte både den hårda strålningsvärmen och röken, och det är den kombinationen som gör den tjockt skurna bisteccan till en klassiker: ytan bryns hårt medan marmoreringen håller insidan saftig, och fett som droppar på glöden lägger en rökig ton ovanpå den redan fylliga smaken. Grilla över direkt glöd, vänd en gång, och flytta till indirekt zon om skivan är tjockare än 3 cm så att ytan inte bränns före mitten. Fettet gör detaljen förlåtande mot ojämn värme men ger också uppflammor — håll en ledig indirekt zon. Eftervärmen är 3–5 °C. Innertemperatur: 52–55 °C rare, 55–57 °C medium-rare.
 
 ## Source recipes
 

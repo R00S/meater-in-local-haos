@@ -17,7 +17,7 @@ Beef shank is the lower portion of the front (foreshank) or hind (hindshank) leg
 
 ## Styckesprofil
 
-Oxlägg är den nedre delen av framlägget (foreshank) eller baklägget (hindshank), en av slaktkroppens mest bearbetade muskler: det ständiga rörelsearbetet vid gång och stående bygger täta muskelfiberbuntar inbäddade i tjocka lager bindväv, med ett markant märgben centralt i tvärsnittsbiffen (*osso buco*-snittet). Rått oxlägg är en av djurets segaste styckningsdetaljer; brässeras det långsamt i 3–4 timmar vid 85–95 °C löser sig bindväven till rik gelatin, märgen smälter ner i såsen och muskelköttet blir mjukt och trådigt. Den benskivade formen håller ihop under tillagningen tack vare bindvävsringen kring muskelköttet. Temperaturstegringen efter tillagning är försumbar — den omgivande vätskan buffrar temperatursvängningar.
+Brässering är metoden som förvandlar oxlägget: fuktig värme vid 85–95 °C i tre till fyra timmar ger bindväven tid att hydrolyseras till gelatin utan att ytan torkar ut. Lägget ligger delvis nedsänkt i vätska, och eftersom både bindväv och ben leder värme långsamt stiger temperaturen jämnt genom hela skivan. Bryn skivorna före brässeringen — den bryningen är den enda ytbryning lägget får, resten sker i vätskan. Sonden sätts i det magra muskelpartiet vid sidan av märgbenet, aldrig i märgen. Eftervärmningen är i praktiken noll; vätskan buffrar.
 
 ## Source recipes
 

@@ -79,7 +79,7 @@ slow cooker.
 
 ## Styckesprofil
 
-"Rundbitsstek" är ett generiskt begrepp för ugnstek skärd från rundbotten — nötdjurets bakkvartersprimerområde. Det är en mager, tät muskelgrupp med lite intramuskulärt fett; hårt arbete under djurets hela liv ger tät fiberstruktur. Överkokad rundbitsteks torkar ut snabbt. Tillagning till rare eller medium-rare (54–60 °C) med omvänd searing (låg ugn, hög avslutningsvärme) ger bäst resultat. Eftertillagning är 3–5 °C beroende på stekets storlek.
+Rundstek är inget fast namn i svensk styckning; det amerikanska *round* avser övre delen av bakbenet, och en rundstek kan därför vara vilken av baklårets magra detaljer som helst — innanlår, ytterlår eller rulle av innanlår. I svensk butik säljs samma kött oftast som nötstek eller oxstek, och den som vill ha en mörare bit frågar efter rostbiff eller rostas, som sitter strax ovanför. Musklerna är hårt arbetade med lite insprängt fett och tät, jämn fiberstruktur, vilket gör dem lättlagade men känsliga: mellan 54 och 65 °C är köttet saftigt och skärbart, medan det över cirka 68 °C blir torrt. Tillaga därför vid låg temperatur och skär alltid tvärs över fibrerna. Eftervärmen är måttlig, 3–5 °C beroende på stekens storlek.
 
 ## Research files by cooking method
 

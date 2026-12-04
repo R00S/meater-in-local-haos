@@ -15,7 +15,8 @@ The hanger steak (onglet in French, lombatello in Italian, nierenzapfen in Germa
 
 ## Styckesprofil
 
-Hanger steak (onglet på franska, lombatello på italienska, nierenzapfen på tyska) hänger från djurets diafragma mellan det sista revbenet och länden, fäst vid ryggraden med en enda tjock central sena som löper längs hela muskeln och brukar tas bort av slaktaren före försäljning. Eftersom det bara finns en hanger per djur och muskeln utför kontinuerligt andningsarbete är fibrerna grova och löst alignade, vilket ger en öppen, eftergivande textur som tar upp kryddning exceptionellt väl och frigör rikliga juicer vid skärning. Smaken är den mest mineraliska och intensivt nötiga av alla vanliga snabba tillagningssnitt. Pan-searing är idealiskt för hanger eftersom den direkta ledande värmen från gjutjärns- eller kolstålspanna driver den Maillard-reaktion som snittet behöver innan den magra insidan överkokas; den lösa ådringsstrukturen driver ut fukt snabbt över 60 °C, vilket gör temperaturprecision viktigare här än med en mer förlåtande ribeye. Eftervärmen är måttlig – vanligtvis 3–5 °C – och eftersom biffen ofta är tunnare och mindre regelbunden än ribeye är sondplacering i den tjockaste magra delen kritisk.
+Vid hög searing, 220–250 °C i gjutjärn eller kolstål, får njurtappen en mörk skorpa nästan omedelbart, och den grova fibern klarar värmen utan att torka ut så länge kärnan stannar vid medium-rare. Biffen är tunn, så räkna 60–90 sekunder per sida för de platta bitarna och vänd bara en gång; lägg dem i pannan när den är ordentligt varm och rör dem inte förrän de släpper. Dra vid 51–52 °C eftersom eftervärmen från en het panna är 3–5 °C på den här tjockleken. Skär tvärs fibrerna och servera direkt. Innertemperatur: 52–57 °C medium-rare (mål 54 °C).
+
 ## Source recipes
 
 ### 1. Butter-Basted Pan-Seared Hanger Steak (inspired by J. Kenji López-Alt)

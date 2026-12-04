@@ -19,11 +19,7 @@ Two formats diverge and must not be pooled. English-cut plate ribs are cooked as
 
 ## Styckesprofil
 
-Rökens uppgift på den här styckdelen är inte att tillaga köttet utan att hålla det inom det kollagenlösande intervallet tillräckligt länge för att mellangärdesmuskeln och serratus ventralis ska ge upp. Vid 107 °C rök torkar ytan långsamt och tar upp rök medan innertemperaturen stiger från 60 °C mot 80 °C; under den sträckan är köttet spänt och fettet mellan musklerna har inte smält ut. Fönstret som avgör resultatet är 85–95 °C: kollagenhöljet runt varje fiberknippa hydrolyseras till gelatin, knipporna separeras och revbenet går från "segt men säkert" till att lossna från benet. Under 85 °C är revbenet säkert — 63 °C är den säkra temperaturen för hel muskel — men fortfarande segt, vilket är fällan för den som tillagar det som en stek. Över 98 °C torkar köttet och skorpan kan bli bitter, så källorna tar ut inom ett intervall snarare än vid ett enda tal.
-
-Fettrenderingen följer samma kurva med eftersläpning. Fettet mellan musklerna mjuknar vid 70–80 °C men rinner först fritt över 85 °C, vilket är varför ett revben taget vid 75 °C smakar fett och ett taget vid 95 °C smakar rikt. Eftervärmen är liten eftersom massan är stor och ytan redan torr, men 10–30 minuters vila är standard: skorpan sätter sig och saften fördelas.
-
-Två format skiljer sig och får inte slås ihop. Engelskt snittade revbensspjäll tillagas som block till 93–98 °C. Flanken-snittade revben, tunt skurna tvärs benen, röks bara till 52 °C och grillas sedan — en annan geometri med ett annat mål.
+Rökens uppgift med revbensstek är inte att tillaga köttet snabbt utan att hålla det inom kollagenintervallet tillräckligt länge. Vid cirka 107 °C i kammaren torkar ytan långsamt och tar upp rök medan innertemperaturen klättrar; det avgörande fönstret är 85–95 °C, där kollagenhöljet runt varje fiberknippa hydrolyseras, knipporna separeras och revbenet går från segt till att släppa från benet. Under 85 °C är köttet säkert — 63 °C är den säkra temperaturen för hel muskel — men fortfarande tuggigt, vilket är fällan för den som tillagar det som en biff. Över 98 °C torkar muskeln och skorpan kan bli bitter, så källorna drar inom ett intervall snarare än vid ett enda tal. Fettet mellan musklerna mjuknar vid 70–80 °C men rinner först fritt över 85 °C: ett revben taget vid 75 °C smakar fett, ett taget vid 95 °C smakar rikt. Tjocka, benfasta bitar röks till 93–98 °C, tunt skurna flankenbitar bara till omkring 52 °C och grillas sedan.
 
 ## Source recipes
 

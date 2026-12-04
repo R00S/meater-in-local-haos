@@ -39,11 +39,8 @@ Chuck roast is cut from the shoulder region of the animal (the chuck primal, rou
 
 ## Styckesprofil
 
-Chuck roast kommer från axelpartiet på djuret (revben 1–5 och nacken). Musklerna i detta område är ständigt i rörelse under djurets liv, vilket ger täta muskelfibrer som är inlindade i kraftiga bindvävslager och rikligt med intermuskulärt fett. Det är just därför snittet blir så tufft vid snabb tillagning, men samtidigt så fantastiskt mört och smakrikt efter långsam tillagning.
+Grytbiff skärs ur högrev, det vill säga bogpartiet på nötdjuret, revben 1–5 och ned mot halsen. Högrevsmusklerna — bland andra triceps brachii, supraspinatus och infraspinatus — arbetar hela djurets liv, vilket ger täta fiberknippen med kraftiga bindvävssömmar och rikligt med fett emellan. Det gör detaljen seg vid snabb tillagning och extra smakrik efter långsam tillagning. Klassikern är därför gryta eller långkok i ugn eller slowcooker vid 85–95 °C i tre till fyra timmar, då bindväven löses till gelatin och köttet faller isär. Sonden sätts i den tjockaste muskeldelen, fritt från fettvalkar och ben, och eftervärmningen är försumbar eftersom vätskan buffrar.
 
-Chuck roast innehåller flera olika muskler (främst triceps brachii, supraspinatus och infraspinatus), de flesta av dem är kraftigt arbetade och därför olämpliga för snabb tillagning som pan-searing eller grillning. Den klassiska metoden är bräsering eller långkok i ugn eller slow cooker vid låg temperatur (85–95 °C) i 3–4 timmar. Då löses bindväven upp till gelatin, fettet renderas ut och köttet blir mört och faller isär med djup smak.
-
-Eftervärmen är försumbar tack vare den omgivande vätskan som buffrar temperaturen. Sonden ska sättas in i den tjockaste delen av muskeln, undvikande stora fettvalk och ben.
 ## Research files by cooking method
 
 - [Braise](./chuck_roast-braise.md)

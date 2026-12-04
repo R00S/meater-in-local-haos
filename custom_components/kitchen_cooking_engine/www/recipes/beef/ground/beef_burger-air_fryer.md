@@ -14,7 +14,7 @@ The beef burger patty cooked in an air fryer is a relatively recent home-kitchen
 
 ## Styckesprofil
 
-Nötburgaren tillagad i airfryer är en relativt ny hushållsvariant av samma grundläggande styckdel — grovmalet nötkött med ungefär 80/20 fett/magert-förhållande, format till en biff 1,5–2,5 cm tjock. Airfryern är i grunden en liten konvektionsugn med hög lufthastighet; den koncentrerar strålningsvärme från ett övre värmeelement medan en fläkt cirkulerar 175–205 °C varm luft runt biffens yta. Den cirkulationen ger jämnt brynt yta utan vändning i vissa modeller, men en vändning mitt under tillagningen förbättrar jämnheten. Kompromissen jämfört med stekning i panna är att det saknas en pöl av utsmält fett att basta i, och jämfört med grillning saknas rök — men konvektionen möjliggör ytbryning vid lägre utrustningstemperaturer än direktstrålningsvärme. Eftertillagning är liten (2–3 °C) eftersom biffen är tunn och tillagningen kort.
+Airfryern tillagar nötburgaren som en liten konvektionsugn: ett överelement strålar och en fläkt blåser 175–205 °C luft över biffens yta, vilket ger jämn bryning även utan vändning — en vändning halvvägs förbättrar ändå jämnheten. Jämfört med stekpanna saknas pölen av utsmält fett att ösa med, och jämfört med grill saknas röken, men konvektionen ger ytbryning vid lägre temperatur än direkt strålningsvärme kräver. Biffen bör vara 1,5–2,5 cm tjock; tunnare torkar ut innan ytan fått färg. Eftervärmningen är liten, 2–3 °C, eftersom både biffen och tillagningstiden är kort, och nötfärs ska ändå alltid upp i 71 °C.
 
 ## Source recipes
 

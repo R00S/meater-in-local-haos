@@ -77,9 +77,8 @@ The ribeye is composed of the eye muscle (*longissimus*), the rib cap (*spinalis
 
 ## Styckesprofil
 
-Ribeye-biffen skärs från longissimus dorsi i revbensprimalen (revben 6–12), en muskel som arbetar lite och därför utvecklar exceptionellt intramuskulärt fett (marmorering) genom hela ådringen. Marmoreringen är det som definierar ribeye – fettfickorna flyter under värme och basar muskeln inifrån, vilket ger en rikedom och självbasande karaktär som inget annat vanligt biffsnitt kan matcha. Den ben-in-versionen (côte de bœuf / cowboy ribeye) behåller mer smak under tillagningen och kräver mer exakt sondplacering för att läsa ögat snarare än området nära benet.
+Entrecôte är den svenska beteckningen på ribeye: en detalj från revbenspartiet, revben 6–12, där muskeln *longissimus dorsi* arbetar så lite att den bygger upp ett tätt insprängt fett genom hela ådringen. Marmoreringen är det som definierar detaljen — fettet smälter under värmen och bastar köttet inifrån, vilket ger djupare smak och en saftighet som magrare biffar inte når, och Svenskt Kött lyfter just det marmorerade fettet som skälet till att entrecôte passar så bra att grilla utan tillsatt fett. Benämningen rib eye avser ibland bara entrecôtens kärna, ögat, medan hela detaljen också rymmer kappmuskeln *spinalis dorsi* — den fetaste och mest eftertraktade delen — som skiljs från ögat av en fettvalk och blir klar något tidigare. Entrecôte säljs benfri eller som entrecôte med ben, vilket på engelska är prime rib och vanligen tillagas hel. Sonden ska in från sidan mot ögats mitt och undvika både fettvalken och benet, eftersom fett leder värme sämre och ger falskt låga värden. Innertemperatur: 54–57 °C medium-rare.
 
-Ribeye består av ögat (longissimus), rib cap (spinalis dorsi, den rikaste och mest eftertraktade delen) och rib intercostal (fingerkött). Rib cap, separerad av ett internt fettvalk, tillagas något snabbare än ögat. Sonden bör gå in från sidan och nå ögats centrum, undvikande det interna fettvalket och eventuellt ben.
 ## Research files by cooking method
 
 - [Air Fryer](./ribeye_steak-air_fryer.md)

@@ -22,7 +22,7 @@ Target sous vide bath temperatures (tomahawk):
 
 ## Styckesprofil
 
-Tomahawken är en benfri entrecôte skärd från ribprimalen (revben 6–12) med hela revbenet kvar och intakt — typiskt 30–45 cm långt. Det långa benet är för visuell presentation; köttets och smakens egenskaper är identiska med en standardbenfri ribeye. På grund av tjockleken (5–8 cm) kräver sous vide-tillagning omtanke: cirkulera vid måltemperaturen (54 °C för medium-rare) i 2–4 timmar, ta sedan ur påsen och sear kraftigt i het gjutjärnspanna eller med gasbrännare. Innertemperatur: 54–57 °C medium-rare. Eftertillagning: minimal efter sous vide — searing ger 1–2 °C extra.
+Tomahawken är en entrecôte med hela revbenet kvar, 30–45 cm långt, och det är samma muskel och samma smak som i en benfri entrecôte. Det långa benet är presentation; det som skiljer är tjockleken på 5–8 cm, som gör att bara hög värme ger ojämnt resultat. Sous vide löser det: cirkulera vid måltemperaturen i 3–4 timmar så blir kärnan jämn, och bryt sedan ytan hårt i gjutjärnspanna eller med gasbrännare. Vikten är 900 g–1,5 kg med ben och 500–800 g rent kött, och eftervärmningen är 3–5 °C. Badtemperaturen är måltemperaturen: 54–57 °C för medium-rare, 60–62 °C för medium.
 
 ## Source recipes
 

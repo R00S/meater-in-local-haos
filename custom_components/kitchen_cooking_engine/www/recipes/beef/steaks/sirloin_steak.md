@@ -75,7 +75,8 @@ The sirloin steak is cut from the sirloin primal, which sits between the short l
 
 ## Styckesprofil
 
-Sirloin-biffen skärs från sirloin-primalen, som ligger mellan short loin (där NY strip kommer ifrån) och round. Top sirloin är det vanligaste biffsnittet från detta primal – en fast, relativt mager biff med kraftig nötig smak från den högre muskelaktiviteten i denna del av slaktkroppen. Jämfört med NY strip har top sirloin mindre marmorering och grövre ådring, vilket gör den mindre förlåtande för överkokning; jämfört med round är den tydligt mörare. Pan-searing passar sirloin väl eftersom den höga värmen kompenserar för den lägre marmoreringen genom att ge en smakrik skorpa – Maillard-reaktionen är det huvudsakliga smakbidraget till en searad top sirloin. Cap-muskeln (picanha-regionen av sirloin cap) separeras ibland och ses som ett eget snitt; detta blad avser den huvudsakliga top sirloin-biffen. Eftervärmen är 4–5 °C.
+Ryggbiffen är den långa ryggmuskeln (*longissimus dorsi*) som sitter mellan entrecôten och rostbiffen, på utsidan av ryggraden. Det som i amerikansk styckning kallas *sirloin* är den bakre delen av samma muskel, ovanför filén, medan *strip loin* är den främre delen — svensk handel säljer hela stycket som biffrad eller utskuren biff. Jämfört med entrecôten är ryggbiffen fastare och betydligt magrare, med grövre fiber och sparsamt insprängt fett, vilket gör den mindre förlåtande för överkokning men klart mörare än bakdelsköttet. Fibrerna löper snett genom biten, så både stek och skivor ska skäras tvärs över dem. Vid stekning blir den brynta ytan det viktigaste smaktillskottet eftersom det intramuskulära fettet är så sparsamt, och köttet bör inte tillagas förbi medium. Räkna med 3–5 °C eftervärmning.
+
 ## Research files by cooking method
 
 - [Air Fryer](./sirloin_steak-air_fryer.md)

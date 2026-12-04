@@ -14,9 +14,9 @@ Flank steak is a wide, flat cut from the abdominal muscles with visible long fib
 
 ## Styckesprofil
 
-Flank steak är ett brett, platt snitt från bukmusklerna med synliga långa fibrer längs dess längd, minimalt fett och kraftig nötssmak. Pannstekning i en het stekpanna med en liten mängd olja eller fett är en utmärkt hushållsmetod: den fullkontakts-Maillard-brynning över biffens breda platta yta skapar en smakrik skorpa utan att kräva en utomhusgrill.
+Pannstekning är det enklaste sättet att ge flanksteken en jämn, mörk yta: full kontakt mellan den breda, flata sidan och het panna ger Maillardbryning utan grill. Eftersom steken är bred kan den vara svår att hantera i en vanlig panna — dela den i två bitar om det behövs, men behåll tjockleken.
 
-Eftersom snittet är tunt och brett kan en flank steak vara svår att hantera i en stekpanna — många recept skär den i portioner för enklare hantering. Den magra, fibrosa strukturen gör timingen kritisk vid pannstekning: ovanför medium drar fibrerna ihop sig och pressar ut fuktighet snabbt, vilket gör biffen seg. Eftertillagning efter pannstekning är minimal — att ta bort från den varma pannkontakten omedelbart stoppar den primära ledningsvärmeöverföringen. Skär alltid tvärs mot fibern. Innertemperatur: 52–57 °C medium-rare. Eftertillagning: 2–3 °C.
+Flanksteken är mager och långfibrig, så tiden är kritisk: över medium drar fibrerna ihop sig och pressar ut vätskan, och då blir steken seg oavsett hur fint den skivas. Eftervärmen är liten eftersom kontakten med pannan upphör direkt vid uttag. Låt steken vila kort och skiva den tunt och tvärs över fibern.
 
 ## Source recipes
 
