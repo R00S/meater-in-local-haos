@@ -1,8 +1,9 @@
 # Cross-use plan: cut files ↔ cuisine files
 
-Status: plan, nothing built. Supersedes the idea catalogue in
-`docs/cut-cuisine-crossuse-ideas.md` (that file's scoring table is kept at the end of Part 3).
-Companion to the audit in `docs/22f5f8cd174ece44c9d712fd-0.10.5.x.md` (v0.10.5.2).
+Status: plan. Only **P1** (per-cut doneness targets and the per-method leaf overlay) is built,
+as of v0.10.5.4; every other item below is unbuilt. The idea catalogue this plan grew out of is
+kept as the scoring table at the end of Part 3.
+Companion to the audit in `docs/22f5f8cd174ece44c9d712fd-0.10.5.x.md` (v0.10.5.4).
 
 ---
 
@@ -47,7 +48,7 @@ problem**: the panel already has welcome → MEATER → protein → cut type →
 cuisine dimension means deciding whether it filters, sorts or merely annotates — and that
 decision is the whole task. That is why it is in the future list, not in this plan.
 
-## B4 — Dish → cut mapping (and why it is rejected)
+## B4 — Dish → cut mapping (and the only form of it that is allowed)
 
 The cuisine files name dishes as if they were ingredients: `sv_kottbullar` ("Köttbullar"),
 `sv_gravlax` ("Gravlax"), `sv_sill` ("Inlagd sill"). The tempting next step is a table that
@@ -56,9 +57,13 @@ gravlax is a *method* applied to salmon, not a cut. Every row of that table woul
 invention — exactly the class of data that `CUISINE_TO_REGION`, `INGREDIENT_CATEGORIES` and
 `INGREDIENT_NAMES_SV` were removed for in 0.10.4.9.
 
-**What we do instead:** C3 uses dish names as *prompt seeds* (the model may cook köttbullar
-from the word "köttbullar"), and A3/B2 surface recipes that already exist in the cut files.
-No dish is ever claimed to belong to a cut unless a cut file says so itself.
+**The only acceptable form:** the cuisine file that already names the dish may state the cut in
+its own row (`cuts: [pork_ground]`), because that is the file that owns the fact. Nothing is
+derived, inferred or filled in from a table; a row without `cuts:` simply has no mapping, and a
+test rejects any slug that is not in `EXP_TREE`. C3 uses dish names as *prompt seeds* (the model
+may cook köttbullar from the word "köttbullar"), A3/B2 surface recipes that already exist in the
+cut files, and B4's field is a seed hint — never a temperature authority. The rejected version
+was the table; the planned version (§2.13) is one optional field in the file that owns the dish.
 
 ## D — The four shared seams, concretely
 
@@ -412,7 +417,8 @@ line and its test. Content is added cuisine by cuisine, never bulk machine-trans
 
 | Slice | Contains | Why this order | Estimate |
 |---|---|---|---|
-| 1 | P1 + B1 | **Done:** v0.10.5.3 fixed the global doneness table (P1) and B1 still carries the cuisine join | shipped |
+| 1a | P1 | **Shipped** in v0.10.5.3/4: per-cut `doneness_targets`, no temperatures left in the global table, per-method leaf overlay | shipped |
+| 1b | B1 | "Common in these cuisines" on the cut card — the same join the rest of the plan uses | 1 release |
 | 2 | C1 + A7 | Pure prompt context, no new UI, immediately visible quality change | 1 release |
 | 3 | P2 + A2 | Digest builder is the biggest generator change; lands with the prompt block that uses it | 1–2 releases |
 | 4 | A1 + P5 + A4 + A5 | The correctness core: model stops inventing temperatures, recipe becomes cookable; A5 is the same prompt rework | 1–2 releases |
@@ -432,7 +438,7 @@ line and its test. Content is added cuisine by cuisine, never bulk machine-trans
 ## 2.17 Verification per slice
 
 Existing: `python3 scripts/check_swedish_profiles.py` (0 errors) and
-`python3 -m unittest discover -s tests` (35 today) on every slice, plus a live install on the
+`python3 -m unittest discover -s tests` (38 today) on every slice, plus a live install on the
 owner's instance with the usual panel/`system_log`/`start_cook` checks.
 New tests by slice: P1 per-cut targets (pork 63 ≠ beef 60) + `test_doneness_overrides.py` (leaf inherit/restate) — both live, P2 digest values appear verbatim
 in their leaf, C1/A7 prompt block present only when the data is sent, A1 override + flagged
@@ -471,13 +477,10 @@ E3's test are in place so the gap stays visible.
 **E1 — `notes_sv` backlog.** Start with the signature rows of the ten most-used cuisines if it
 is done at all; never bulk machine translation.
 
-**E2 — citations in AI recipes.** Follows A2/A3: once the digest and the "known" strip carry a
-source, the detail view can print it.
-
-**E3 — the regression checks.** One done (`notes_sv`), two planned: cuisine rows must have
-`cat`, and a repo check that no Python module owns data a markdown file already owns.
-
-**E4 — one owner per fact.** The acceptance rule for everything above.
+**E2, E3, E4** are no longer future ideas: they are the rules every slice follows, in §2.14
+(citations, one regression check per slice, one owner per fact). E3's remaining concrete check
+— "cuisine rows must have `cat`" and the repo-level "no Python module owns data a markdown file
+already owns" — is still to be written when the first slice that needs it lands.
 
 ---
 
@@ -485,7 +488,7 @@ source, the detail view can print it.
 
 | # | Idea | Value | Effort | Second source of truth |
 |---|---|---|---|---|
-| A1 | Cut-file target temperature in AI recipes | high | M | none (P1 shipped in 0.10.5.3) |
+| A1 | Cut-file target temperature in AI recipes | high | M | none (P1 shipped in 0.10.5.3/4) |
 | A2 | Method research digest in the prompt | high | M–L | none |
 | A3 | Researched recipes as known suggestions | medium | S–M | none |
 | A4 | AI recipe → MEATER cook loop | high | M | none |
