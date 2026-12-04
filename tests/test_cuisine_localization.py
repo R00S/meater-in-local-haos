@@ -165,5 +165,32 @@ class CuisineLocalizationTests(unittest.TestCase):
             self.assertIn("this._localizedField(d, 'description')", source)
 
 
+    def test_localized_cuisine_note_flows_into_generated_data(self) -> None:
+        """A file's notes_sv must survive build_cuisine_data, not just be looked for."""
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            base = Path(tmp_dir)
+            cuisine_dir = base / "www" / "cuisines"
+            cuisine_dir.mkdir(parents=True)
+            (cuisine_dir / "testland.md").write_text(
+                "---\n"
+                "KCE: CUISINE\n"
+                "id: testland\n"
+                "name: Testland\n"
+                "region: nordic\n"
+                "region_name: Nordic\n"
+                "---\n"
+                "\n"
+                "## Proteins\n"
+                "- {id: test_fish, grade: signature, rating: 9, name: Fish, "
+                "name_sv: \"Fisk\", notes: \"English note.\", notes_sv: \"Svensk not.\"}\n",
+                encoding="utf-8",
+            )
+            ingredients, _, _, _ = self.generator.build_cuisine_data(str(base))
+
+        row = ingredients["testland"][0]
+        self.assertEqual(row["notes"], "English note.")
+        self.assertEqual(row["notes_sv"], "Svensk not.")
+
+
 if __name__ == "__main__":
     unittest.main()

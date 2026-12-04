@@ -279,6 +279,14 @@ def build_cuisine_data(base_dir):
         The top 3 per grade per category are shown by default; the rest are hidden under "More".
         Default: 5 if not specified.
 
+    Ingredient notes (both optional, both passed through to the panel):
+        notes     — the research note shown in the ingredient tooltip. English by convention;
+                    a few older files (e.g. swedish.md) were written in Swedish.
+        notes_sv  — Swedish version of the note; the panel shows it when the UI is Swedish and
+                    falls back to `notes` when it is absent. No cuisine file supplies it yet, so
+                    Swedish tooltips currently fall back to whatever `notes` holds — see the
+                    "Cuisine notes" coverage line printed by regenerate_panel().
+
     Returns (cuisine_ingredients, cuisine_to_region, cuisine_regions, cuisine_descriptions) where:
         cuisine_ingredients:  {cuisine_id: [{id, name, name_sv?, cat, grade, rating}, ...]}
         cuisine_to_region:    {cuisine_id: region_str}
@@ -1002,9 +1010,19 @@ def generate_js_data():
         ai_cuisine_to_region = {cid: r for cid, r in _file_cuisine_to_region.items() if r}
         ai_cuisine_regions = _file_cuisine_regions
         ai_cuisine_descriptions = _file_cuisine_descriptions
+        _all_cuisine_rows = [row for rows in ai_cuisine_ingredients.values() for row in rows]
+        _rows_with_notes = sum(1 for row in _all_cuisine_rows if row.get("notes"))
+        _rows_with_sv = sum(1 for row in _all_cuisine_rows if row.get("notes_sv"))
         print(
             f"  Cuisines: {len(ai_cuisine_ingredients)} cuisine file(s) loaded "
-            f"({sum(len(v) for v in ai_cuisine_ingredients.values())} ingredients total)"
+            f"({len(_all_cuisine_rows)} ingredients total)"
+        )
+        # Visible on every build: the localized-note path is only live where a file supplies
+        # notes_sv. English research notes are never machine-translated into it.
+        print(
+            f"  Cuisine notes: {_rows_with_notes} with notes, {_rows_with_sv} with notes_sv "
+            f"(Swedish tooltips fall back to notes for the other "
+            f"{_rows_with_notes - _rows_with_sv})"
         )
     else:
         print("  Cuisines: no www/cuisines/*.md files found — AI_CUISINE_INGREDIENTS will be empty")

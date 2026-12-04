@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.5.1 - The empty CUISINE_INGREDIENTS stub is gone
+Last Change: v0.10.5.2 - Cuisine notes_sv is documented, printed and tested
 """
 
 DOMAIN = "kitchen_cooking_engine"

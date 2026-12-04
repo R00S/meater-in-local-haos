@@ -218,25 +218,6 @@ CATEGORY_LABELS_DA = {
 CATEGORY_ORDER = ["p", "v", "g", "d", "s"]
 
 # ---------------------------------------------------------------------------
-# Cuisine-specific ingredients
-#
-# Keys can be either a region ID or an individual cuisine ID.
-# Lookup order: individual cuisine ID -> parent region ID -> COMMON_INGREDIENTS
-#
-# Staples (oil, butter, salt, pepper, sugar, vinegar) are assumed available
-# and NOT listed — freeing slots for more distinctive ingredients & proteins.
-# ---------------------------------------------------------------------------
-
-def _ing(id_str, name):
-    """Common ingredient — shown by default in this cuisine's ingredient panel."""
-    return {"id": id_str, "name": name, "featured": True}
-
-def _inge(id_str, name):
-    """Extended ingredient — hidden behind 'More' in this cuisine's ingredient panel.
-    The same ingredient can be _ing() in one cuisine and _inge() in another."""
-    return {"id": id_str, "name": name, "featured": False}
-
-# ---------------------------------------------------------------------------
 # Protein subcategory mapping — maps ingredient ID → dropdown subcategory.
 #
 # Used by the frontend to:

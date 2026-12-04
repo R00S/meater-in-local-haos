@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.10.5.1 · Home Assistant 2024.1.0+
+> **Version:** 0.10.5.2 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -1001,8 +1001,10 @@ The ingredient screen has several sections:
 - **Ingredient tooltips** — hover over any ingredient chip (desktop) or long-press it
   (touch/mobile) to see a brief note about that ingredient — for example its flavour
   profile, typical use in the cuisine, or a usage tip. The tooltip appears after a
-  short delay and disappears when you move away or release. A localized note is used when
-  the cuisine source supplies one; otherwise the source note is shown as a fallback.
+  short delay and disappears when you move away or release. The tooltip shows the
+  research note from the cuisine file; a Swedish note (`notes_sv`) is used when that
+  file supplies one, otherwise the file's note is shown as it is written (research
+  notes are English by convention).
   - Swedish ingredient names are read from the cuisine file that lists the ingredient
     (`name_sv`), so they always agree with the cuisine data; the same names are used for
     the shared ingredient list shown without a cuisine filter.
