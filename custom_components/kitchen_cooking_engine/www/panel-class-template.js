@@ -7700,6 +7700,39 @@ class KitchenCookingPanel extends LitElement {
   }
 
   /**
+   * Plan C1: the slice the server needs for a cuisine's prompt context.
+   *
+   * A pure join over data the generator already emits — the cuisine's own
+   * localized description (AI_CUISINE_DESCRIPTIONS) and its strongest protein
+   * rows (AI_CUISINE_INGREDIENTS, grade 'signature'), at most six, with the
+   * localized name and the grade. Nothing is hand-mapped: a cuisine appears
+   * only because its own file says so.
+   */
+  _buildCuisineContext() {
+    const selected = this._aiSelectedCuisines || [];
+    if (selected.length === 0) return null;
+    const index = this._cuisineIndex();
+    const descMap = (typeof AI_CUISINE_DESCRIPTIONS !== 'undefined') ? AI_CUISINE_DESCRIPTIONS : {};
+    const ingMap = (typeof AI_CUISINE_INGREDIENTS !== 'undefined') ? AI_CUISINE_INGREDIENTS : {};
+    return selected.map(cuisineId => {
+      const meta = index[cuisineId] || {};
+      const desc = descMap[cuisineId] || {};
+      const rows = ingMap[cuisineId] || [];
+      const signatures = rows
+        .filter(r => r && r.cat === 'p' && r.grade === 'signature')
+        .sort((a, b) => (b.rating || 0) - (a.rating || 0))
+        .slice(0, 6)
+        .map(r => ({ name: this._localizedField(r, 'name'), grade: r.grade }));
+      return {
+        id: cuisineId,
+        name: meta.cuisine ? this._localizedField(meta.cuisine, 'name') : cuisineId,
+        description: desc && desc.description ? this._localizedField(desc, 'description') : '',
+        signatures: signatures,
+      };
+    });
+  }
+
+  /**
    * Phase 6: Generate AI recipes based on selections
    */
   async _generateAIRecipes() {
@@ -7749,6 +7782,13 @@ class KitchenCookingPanel extends LitElement {
       // Add cuisines if selected
       if (this._aiSelectedCuisines && this._aiSelectedCuisines.length > 0) {
         requestBody.cuisines = this._aiSelectedCuisines;
+      }
+
+      // Plan C1: hand the prompt the cuisine files' own description and
+      // signature rows, so the model stops reducing a cuisine to its name.
+      const cuisineContext = this._buildCuisineContext();
+      if (cuisineContext) {
+        requestBody.cuisine_context = cuisineContext;
       }
 
       // Call AI recipe generation API

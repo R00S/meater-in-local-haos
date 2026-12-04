@@ -30,6 +30,7 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.components import conversation
 
+from .ai_prompt_context import cuisine_focus_lines
 from .temperature_units import celsius_to_fahrenheit
 from .recipes.models import (
     UnifiedRecipe,
@@ -250,6 +251,7 @@ class AIRecipeBuilder:
         compulsory_ingredients: Optional[List[str]] = None,
         cooking_mode: str = "A",
         shelf_items: Optional[List[str]] = None,
+        cuisine_context: Optional[List[Dict[str, Any]]] = None,
     ) -> List[AIRecipeSuggestion]:
         """Generate 4 recipe suggestions from AI.
         
@@ -269,6 +271,8 @@ class AIRecipeBuilder:
             cooking_mode: 'A' (ignore shelf), 'B' (cook now — shelf only),
                           'C' (cook later — add shopping list step)
             shelf_items: Items currently on the user's shelf (used for modes B & C)
+            cuisine_context: The selected cuisines' own description and signature
+                rows, sent by the panel from the cuisine files (C1)
         
         Returns:
             List of 4 recipe suggestions
@@ -292,6 +296,7 @@ class AIRecipeBuilder:
             compulsory_ingredients=compulsory_ingredients or [],
             cooking_mode=cooking_mode,
             shelf_items=shelf_items or [],
+            cuisine_context=cuisine_context,
         )
         
         # Call OpenAI via conversation integration
@@ -514,6 +519,7 @@ class AIRecipeBuilder:
         compulsory_ingredients: Optional[List[str]] = None,
         cooking_mode: str = "A",
         shelf_items: Optional[List[str]] = None,
+        cuisine_context: Optional[List[Dict[str, Any]]] = None,
     ) -> str:
         """Build prompt for recipe suggestions.
         
@@ -637,6 +643,16 @@ class AIRecipeBuilder:
             else:
                 cuisine_hint = f"\nCuisine fusion: combine elements from {', '.join(cuisine_names)} — blend authentic local traditions from each cuisine. Each cuisine's contribution should reflect how it is cooked in its home country, not Westernized versions."
         
+        # --- C1: the cuisine files' description and signature rows ---
+        cuisine_context_directive = ""
+        cuisine_context_lines = cuisine_focus_lines(cuisine_context)
+        if cuisine_context_lines:
+            cuisine_context_directive = (
+                "\nCUISINE CONTEXT (from the cuisine files — use its terminology and\n"
+                "signature ingredients; do NOT quote it as a block):\n"
+                + "\n".join(cuisine_context_lines)
+            )
+        
         # --- Phase 8a: Compulsory ingredients directive ---
         compulsory_directive = ""
         if compulsory_ingredients:
@@ -690,7 +706,7 @@ Available ingredients: {', '.join(all_ingredients)}
 Also assume basic staples are available: cooking oil, butter, salt, black pepper, sugar, vinegar.
 Cooking style: {cooking_style.replace('_', ' ')}
 Servings: {servings}
-Complexity level: {complexity_desc}{cuisine_hint}{restrictions}{time_constraint}
+Complexity level: {complexity_desc}{cuisine_hint}{cuisine_context_directive}{restrictions}{time_constraint}
 {ingredient_ceiling_rule}
 {cooking_time_honesty_rule}
 Available kitchen equipment:

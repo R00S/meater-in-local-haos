@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.6.1 - AI phase and probe Fahrenheit derived from Celsius, not taken from the model
+Last Change: v0.10.6.2 - the selected cuisines' description and signature rows reach the AI prompt (C1)
 """
 
 DOMAIN = "kitchen_cooking_engine"
@@ -17,7 +17,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "45a4e856bf"
+PANEL_VERSION = "49ee9211b2"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

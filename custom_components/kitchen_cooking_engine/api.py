@@ -765,6 +765,7 @@ class AIRecipeGenerateView(HomeAssistantView):
                 max_time_minutes=data.get("max_time_minutes"),
                 complexity=data.get("complexity", 3),
                 cuisines=data.get("cuisines"),
+                cuisine_context=data.get("cuisine_context"),
                 language=data.get("language", "en"),
                 measurement_system=data.get("measurement_system", "us"),
                 compulsory_ingredients=data.get("compulsory_ingredients", []),
