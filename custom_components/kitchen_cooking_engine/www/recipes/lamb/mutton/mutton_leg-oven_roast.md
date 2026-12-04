@@ -3,9 +3,9 @@ type: cut_method
 slug: mutton_leg
 method: oven_roast
 name: Mutton Leg Roast × Oven Roast
-category: game
+category: lamb
 meat: mutton
-cut_type: Mutton
+cut_type: Roasts
 -->
 # Mutton Leg × Oven Roast — Recipe Temperature Research
 
@@ -18,7 +18,7 @@ cut_type: Mutton
 | Cut slug | `mutton_leg` |
 | Method slug | `oven_roast` |
 | File | `mutton_leg-oven_roast.md` |
-| Full path | `docs/recipe_research/game/mutton/mutton_leg-oven_roast.md` |
+| Full path | `docs/recipe_research/lamb/mutton/mutton_leg-oven_roast.md` |
 
 ## Cut profile
 

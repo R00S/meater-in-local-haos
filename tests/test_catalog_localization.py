@@ -97,8 +97,11 @@ class CatalogLocalizationTests(unittest.TestCase):
 
         self.assertEqual(len(categories), 7)
         self.assertEqual(len(meats), 35)
-        self.assertEqual(len(cut_types), 48)
-        self.assertEqual(len({cut_type["name"] for cut_type in cut_types}), 42)
+        # 49 since mutton (får) moved from the one "Mutton" group to Kotletter/Stekar,
+        # matching how the lamb cuts are grouped.
+        self.assertEqual(len(cut_types), 49)
+        # 41: "Mutton" is no longer a live grouping (får uses Kotletter/Stekar).
+        self.assertEqual(len({cut_type["name"] for cut_type in cut_types}), 41)
         # 187 after ground_moose (Minced Moose) was added on 2026-10-26.
         self.assertEqual(len(cuts), 187)
 

@@ -3,9 +3,9 @@ type: cut_method
 slug: mutton_chop
 method: pan_sear
 name: Mutton Chop × Pan Sear
-category: game
+category: lamb
 meat: mutton
-cut_type: Mutton
+cut_type: Chops
 -->
 # Mutton Chop × Pan Sear — Recipe Temperature Research
 
@@ -18,7 +18,7 @@ cut_type: Mutton
 | Cut slug | `mutton_chop` |
 | Method slug | `pan_sear` |
 | File | `mutton_chop-pan_sear.md` |
-| Full path | `docs/recipe_research/game/mutton/mutton_chop-pan_sear.md` |
+| Full path | `docs/recipe_research/lamb/mutton/mutton_chop-pan_sear.md` |
 
 ## Cut profile
 

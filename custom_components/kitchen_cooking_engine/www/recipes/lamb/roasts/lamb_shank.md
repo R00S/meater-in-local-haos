@@ -6,7 +6,7 @@ name_sv: Lammlägg
 name_da: Lammeskank
 category: lamb
 meat: lamb
-cut_type: Ground
+cut_type: Roasts
 usda_safe_c: 63
 usda_safe_f: 145
 recommended_doneness: pulled

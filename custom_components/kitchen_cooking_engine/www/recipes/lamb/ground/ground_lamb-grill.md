@@ -4,7 +4,7 @@ slug: ground_lamb
 method: grill
 name: Ground Lamb × Grill
 category: lamb
-meat: ground
+meat: lamb
 cut_type: Ground
 -->
 # Ground Lamb × Grill — Recipe Temperature Research

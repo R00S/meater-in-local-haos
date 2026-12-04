@@ -3,6 +3,7 @@ type: cut
 slug: tjocka_revben
 name: Tjocka Revben
 name_sv: Tjocka revben
+name_da: Tykke ribben
 category: pork
 meat: pig
 cut_type: Ribs

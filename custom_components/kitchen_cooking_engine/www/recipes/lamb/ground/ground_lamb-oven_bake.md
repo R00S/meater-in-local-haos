@@ -4,7 +4,7 @@ slug: ground_lamb
 method: oven_bake
 name: Ground Lamb × Oven Bake
 category: lamb
-meat: ground
+meat: lamb
 cut_type: Ground
 -->
 # Ground Lamb × Oven Bake — Recipe Temperature Research

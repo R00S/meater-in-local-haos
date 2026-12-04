@@ -3,9 +3,9 @@ type: cut_method
 slug: mutton_shoulder
 method: braise
 name: Mutton Shoulder × Braise
-category: game
+category: lamb
 meat: mutton
-cut_type: Mutton
+cut_type: Roasts
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 2
@@ -21,7 +21,7 @@ carryover_temp_c: 2
 | Cut slug | `mutton_shoulder` |
 | Method slug | `braise` |
 | File | `mutton_shoulder-braise.md` |
-| Full path | `docs/recipe_research/game/mutton/mutton_shoulder-braise.md` |
+| Full path | `docs/recipe_research/lamb/mutton/mutton_shoulder-braise.md` |
 
 ## Cut profile
 

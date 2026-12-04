@@ -4,9 +4,9 @@ slug: mutton_shoulder
 name: Mutton Shoulder
 name_sv: Fårskuldra
 name_da: Fårebov
-category: game
+category: lamb
 meat: mutton
-cut_type: Mutton
+cut_type: Roasts
 usda_safe_c: 63
 usda_safe_f: 145
 recommended_doneness: pulled

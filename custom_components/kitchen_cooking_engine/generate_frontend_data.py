@@ -709,7 +709,6 @@ _CUT_TYPE_NAME_DA = {
     "Bison":               "Bison",
     "Reindeer":            "Rensdyr",
     "Moose":               "Elg",
-    "Mutton":              "Fårekød",
     "Ostrich":             "Struds",
     "Kangaroo":            "Kænguru",
     "Rabbit":              "Kanin",

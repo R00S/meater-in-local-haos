@@ -4,7 +4,7 @@ slug: ground_lamb
 method: pan_fry
 name: Ground Lamb × Pan Fry
 category: lamb
-meat: ground
+meat: lamb
 cut_type: Ground
 -->
 # Ground Lamb × Pan Fry — Recipe Temperature Research

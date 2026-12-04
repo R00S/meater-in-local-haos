@@ -3,9 +3,9 @@ type: cut_method
 slug: mutton_chop
 method: grill
 name: Mutton Chop × Grill
-category: game
+category: lamb
 meat: mutton
-cut_type: Mutton
+cut_type: Chops
 -->
 # Mutton Chop × Grill — Recipe Temperature Research
 
@@ -18,7 +18,7 @@ cut_type: Mutton
 | Cut slug | `mutton_chop` |
 | Method slug | `grill` |
 | File | `mutton_chop-grill.md` |
-| Full path | `docs/recipe_research/game/mutton/mutton_chop-grill.md` |
+| Full path | `docs/recipe_research/lamb/mutton/mutton_chop-grill.md` |
 
 ## Cut profile
 

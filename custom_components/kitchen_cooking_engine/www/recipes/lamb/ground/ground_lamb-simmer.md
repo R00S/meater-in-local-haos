@@ -4,7 +4,7 @@ slug: ground_lamb
 method: simmer
 name: Ground Lamb × Simmer
 category: lamb
-meat: ground
+meat: lamb
 cut_type: Ground
 -->
 # Ground Lamb × Simmer — Recipe Temperature Research

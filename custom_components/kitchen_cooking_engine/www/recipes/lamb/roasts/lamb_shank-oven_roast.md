@@ -5,7 +5,7 @@ method: oven_roast
 name: Shank × Oven Roast
 category: lamb
 meat: lamb
-cut_type: Ground
+cut_type: Roasts
 -->
 # Lamb Shank × Oven Roast — Recipe Temperature Research
 

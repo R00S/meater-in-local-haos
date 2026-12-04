@@ -4,9 +4,9 @@ slug: mutton_chop
 name: Mutton Chop
 name_sv: Fårkotlett
 name_da: Fårekotelet
-category: game
+category: lamb
 meat: mutton
-cut_type: Mutton
+cut_type: Chops
 usda_safe_c: 63
 usda_safe_f: 145
 recommended_doneness: medium_rare

@@ -20,7 +20,7 @@
  * ║                                                                              ║
  * ╚══════════════════════════════════════════════════════════════════════════════╝
  * 
- * AUTO-GENERATED: 04 Dec 2026, 15:16 CET
+ * AUTO-GENERATED: 04 Dec 2026, 17:09 CET
  * Data generated from www/recipes/ KCE:CUT files and ninja_combi_data.py
  * UI class from panel-class-template.js
  * 
@@ -42,7 +42,7 @@ const DATA_SOURCE_SWEDISH = "swedish";
 // AUTO-GENERATED DATA - DO NOT EDIT
 // Generated from www/recipes/ KCE:CUT files, ninja_combi_data.py,
 // measurements.py, and i18n/*.json
-// Last generated: 04 Dec 2026, 15:16 CET
+// Last generated: 04 Dec 2026, 17:09 CET
 
 // Ninja Combi recipes
 const NINJA_COMBI_RECIPES = [
@@ -3304,7 +3304,8 @@ const AI_PROTEIN_SUBCATS = {
       "id": "tjocka_revben",
       "name": "Tjocka Revben",
       "cat": "p",
-      "name_sv": "Tjocka revben"
+      "name_sv": "Tjocka revben",
+      "name_da": "Tykke ribben"
     }
   ],
   "fish": [
@@ -3577,34 +3578,6 @@ const AI_PROTEIN_SUBCATS = {
       "name_da": "Bisonbøf"
     },
     {
-      "id": "mutton_chop",
-      "name": "Mutton Chop",
-      "cat": "p",
-      "name_sv": "Fårkotlett",
-      "name_da": "Fårekotelet"
-    },
-    {
-      "id": "mutton_leg",
-      "name": "Mutton Leg Roast",
-      "cat": "p",
-      "name_sv": "Fårlår",
-      "name_da": "Fårekølle"
-    },
-    {
-      "id": "mutton_shoulder",
-      "name": "Mutton Shoulder",
-      "cat": "p",
-      "name_sv": "Fårskuldra",
-      "name_da": "Fårebov"
-    },
-    {
-      "id": "mutton_shoulder_alt",
-      "name": "Shoulder",
-      "cat": "p",
-      "name_sv": "Fårbog",
-      "name_da": "Bov"
-    },
-    {
       "id": "venison_leg",
       "name": "Leg",
       "cat": "p",
@@ -3789,6 +3762,27 @@ const AI_PROTEIN_SUBCATS = {
   ],
   "lamb": [
     {
+      "id": "mutton_chop",
+      "name": "Mutton Chop",
+      "cat": "p",
+      "name_sv": "Fårkotlett",
+      "name_da": "Fårekotelet"
+    },
+    {
+      "id": "mutton_leg",
+      "name": "Mutton Leg Roast",
+      "cat": "p",
+      "name_sv": "Fårlår",
+      "name_da": "Fårekølle"
+    },
+    {
+      "id": "mutton_shoulder",
+      "name": "Mutton Shoulder",
+      "cat": "p",
+      "name_sv": "Fårskuldra",
+      "name_da": "Fårebov"
+    },
+    {
       "id": "lamb_chops",
       "name": "Lamb Chops",
       "cat": "p",
@@ -3838,20 +3832,6 @@ const AI_PROTEIN_SUBCATS = {
       "name_da": "Lamme-kofta"
     },
     {
-      "id": "lamb_shank",
-      "name": "Shank",
-      "cat": "p",
-      "name_sv": "Lammlägg",
-      "name_da": "Lammeskank"
-    },
-    {
-      "id": "lamb_shoulder",
-      "name": "Shoulder",
-      "cat": "p",
-      "name_sv": "Lammbog",
-      "name_da": "Lammebov"
-    },
-    {
       "id": "lamb_brisket",
       "name": "Lamb Brisket",
       "cat": "p",
@@ -3885,6 +3865,20 @@ const AI_PROTEIN_SUBCATS = {
       "cat": "p",
       "name_sv": "Lammrumstek",
       "name_da": "Lammeculotte"
+    },
+    {
+      "id": "lamb_shank",
+      "name": "Shank",
+      "cat": "p",
+      "name_sv": "Lammlägg",
+      "name_da": "Lammeskank"
+    },
+    {
+      "id": "lamb_shoulder",
+      "name": "Shoulder",
+      "cat": "p",
+      "name_sv": "Lammbog",
+      "name_da": "Lammebov"
     },
     {
       "id": "leg_of_lamb",
@@ -129292,24 +129286,6 @@ const RECIPE_INDEX = {
     "sous_vide": "/kitchen_cooking_engine_panel/recipes/game/bison/bison_steak-sous_vide.md",
     "overview": "/kitchen_cooking_engine_panel/recipes/game/bison/bison_steak.md"
   },
-  "mutton_chop": {
-    "grill": "/kitchen_cooking_engine_panel/recipes/game/mutton/mutton_chop-grill.md",
-    "pan_sear": "/kitchen_cooking_engine_panel/recipes/game/mutton/mutton_chop-pan_sear.md",
-    "overview": "/kitchen_cooking_engine_panel/recipes/game/mutton/mutton_chop.md"
-  },
-  "mutton_leg": {
-    "oven_roast": "/kitchen_cooking_engine_panel/recipes/game/mutton/mutton_leg-oven_roast.md",
-    "overview": "/kitchen_cooking_engine_panel/recipes/game/mutton/mutton_leg.md"
-  },
-  "mutton_shoulder": {
-    "braise": "/kitchen_cooking_engine_panel/recipes/game/mutton/mutton_shoulder-braise.md",
-    "oven_roast": "/kitchen_cooking_engine_panel/recipes/game/mutton/mutton_shoulder-oven_roast.md",
-    "slow_cooker": "/kitchen_cooking_engine_panel/recipes/game/mutton/mutton_shoulder-slow_cooker.md",
-    "overview": "/kitchen_cooking_engine_panel/recipes/game/mutton/mutton_shoulder.md"
-  },
-  "mutton_shoulder_alt": {
-    "overview": "/kitchen_cooking_engine_panel/recipes/game/mutton/mutton_shoulder_alt.md"
-  },
   "venison_leg": {
     "braise": "/kitchen_cooking_engine_panel/recipes/game/venison/venison_leg-braise.md",
     "oven_roast": "/kitchen_cooking_engine_panel/recipes/game/venison/venison_leg-oven_roast.md",
@@ -129452,6 +129428,21 @@ const RECIPE_INDEX = {
     "oven_roast": "/kitchen_cooking_engine_panel/recipes/game/goat/goat_shoulder-oven_roast.md",
     "slow_cooker": "/kitchen_cooking_engine_panel/recipes/game/goat/goat_shoulder-slow_cooker.md",
     "overview": "/kitchen_cooking_engine_panel/recipes/game/goat/goat_shoulder.md"
+  },
+  "mutton_chop": {
+    "grill": "/kitchen_cooking_engine_panel/recipes/lamb/mutton/mutton_chop-grill.md",
+    "pan_sear": "/kitchen_cooking_engine_panel/recipes/lamb/mutton/mutton_chop-pan_sear.md",
+    "overview": "/kitchen_cooking_engine_panel/recipes/lamb/mutton/mutton_chop.md"
+  },
+  "mutton_leg": {
+    "oven_roast": "/kitchen_cooking_engine_panel/recipes/lamb/mutton/mutton_leg-oven_roast.md",
+    "overview": "/kitchen_cooking_engine_panel/recipes/lamb/mutton/mutton_leg.md"
+  },
+  "mutton_shoulder": {
+    "braise": "/kitchen_cooking_engine_panel/recipes/lamb/mutton/mutton_shoulder-braise.md",
+    "oven_roast": "/kitchen_cooking_engine_panel/recipes/lamb/mutton/mutton_shoulder-oven_roast.md",
+    "slow_cooker": "/kitchen_cooking_engine_panel/recipes/lamb/mutton/mutton_shoulder-slow_cooker.md",
+    "overview": "/kitchen_cooking_engine_panel/recipes/lamb/mutton/mutton_shoulder.md"
   },
   "lamb_chops": {
     "grill": "/kitchen_cooking_engine_panel/recipes/lamb/chops/lamb_chops-grill.md",
@@ -130091,10 +130082,6 @@ const CUT_PROFILES = {
   "bison_burger": "Bison burger patties are made from ground bison meat, typically sourced from the shoulder, chuck, or round — the same primal cuts used for beef hamburgers. Bison is notably leaner than beef, often containing only 2–7% fat depending on the grind, compared to 15–20% in a typical beef burger blend. This leanness is both the appeal and the challenge: bison has a clean, slightly sweet, mineral-forward flavour but is prone to drying out if overcooked or if insufficient fat is present.\n\nBecause ground bison is so lean, fat management is critical. Many cooks either blend pure ground bison with a fattier cut (e.g., bison back fat or beef suet) to reach roughly 10–15% total fat, or they compensate with binding ingredients such as egg, mustard, and ketchup that add moisture and help hold the patty together. Cooking over high direct heat — whether on charcoal, a gas grill, or a cast-iron pan — is the preferred method, as it quickly builds a crust that seals in juices before the lean meat has time to dry out.\n\nFood safety regulations in most countries classify ground meat as a high-risk product requiring thorough cooking: the USDA standard for ground meat is 71 °C / 160 °F internal temperature. BBC Good Food echoes this at 70 °C. However, gourmet and restaurant preparations for trusted-source ground bison sometimes target 63–65 °C for a medium result with a pink centre. The appropriate pull temperature depends on the intended doneness, the diners' preferences, and local food safety guidelines.\n\nA MEATER probe inserted sideways into a patty gives reliable internal readings even for thin cuts, provided it is placed horizontally through the thickest part of the patty, keeping the tip and ambient sensor both clear of the grill grates.\n\n**Swedish practice**: Livsmedelsverket requires ground meat to reach 70 °C core temperature before it is considered cooked through, because grinding distributes surface bacteria through the whole mass ([köttfärs](https://www.livsmedelsverket.se/matvanor-halsa--miljo/matsvinn/svinnkoll/kottfars)); the USDA figure for ground meat is 71 °C.",
   "bison_roast": "Bison roast cuts are drawn from the same primals as beef roasting joints — most commonly the\nshoulder (chuck/Schulter), topside (Oberschale), silverside (Unterschale), or loin (Rücken).\nThe fillet roast (whole tenderloin) is also used in high-end German preparations. Like bison\nsteak, bison roast is substantially leaner than equivalent beef cuts: the marbling is sparse\nand the outer fat layer thin, which has two important consequences. First, a bison roast dries\nout faster in a hot oven than a comparably sized beef joint, making temperature monitoring with\na probe essential. Second, without intramuscular fat to buffer heat and provide moisture, the\noff-flavour threshold at which overcooked meat tastes \"liver-like\" is reached earlier — roughly\n65–68 °C for a roast compared to around 63 °C for a steak.\n\nThe two dominant German cooking traditions for bison roast diverge sharply in oven temperature\nbut agree on a pull temperature of approximately 60–63 °C (medium). The high-heat tradition\n(200 °C, 45–60 minutes for a 1 kg joint) produces a crisper exterior but requires careful\nattention because the meat approaches the pull temperature quickly. The low-heat tradition\n(80–90 °C, 90–120 minutes) relies on the oven temperature being close to the desired internal\ntemperature, preventing overshoot and producing an evenly pink interior across the full\ncross-section. Both traditions use an initial sharp sear to develop a Maillard crust before\nthe oven phase, since at low oven temperatures browning will not occur.\n\nUnlike bison steak, a large roast does carry some collagen from the connective tissue that\nsurrounds muscle groups — particularly in shoulder or topside cuts. However, bison roast is\nnot a braise candidate: the collagen content is insufficient to benefit from the 85–95 °C\nsustained-hold window required for full collagen conversion, and the lean muscle would be\nruined at those temperatures. The correct window is medium (60–65 °C), where the muscle is\nstill moist and pink throughout. Resting is critical for roasts: a minimum of 10 minutes\nallows the thermal gradient within the joint to equalise and the muscle fibres to reabsorb\njuices. A mozzarella-mustard herb crust, applied before the oven phase, is a distinctive\nGerman preparation that acts as an insulating layer and baste, partially compensating for\nthe low fat content.\n\n65–68 °C for a roast compared to around 63 °C for a steak.\nbut agree on a pull temperature of approximately 60–63 °C (medium). The high-heat tradition\n(200 °C, 45–60 minutes for a 1 kg joint) produces a crisper exterior but requires careful\nattention because the meat approaches the pull temperature quickly. The low-heat tradition\n(80–90 °C, 90–120 minutes) relies on the oven temperature being close to the desired internal\nnot a braise candidate: the collagen content is insufficient to benefit from the 85–95 °C\nruined at those temperatures. The correct window is medium (60–65 °C), where the muscle is",
   "bison_steak": "Bison (American buffalo, *Bison bison*) is a large North American bovine raised primarily on\nopen pasture. Its steaks — most commonly cut from the loin (fillet/tenderloin), rib (entrecôte/\nribeye), or striploin (sirloin) — are structurally similar to beef cuts from the same primal\npositions but differ decisively in fat content and flavour chemistry. Bison carries significantly\nless intramuscular fat than commercial beef: its marbling score is typically very low, and the\nexternal fat cap is thin. This leanness means there is very little insulating fat to slow heat\npenetration, so bison steaks cook faster than their beef equivalents and have a narrower\nwindow between perfectly cooked and overdone.\n\nThe critical temperature rule for bison steak is the most frequently repeated piece of culinary\nconsensus in all traditions: bison must always be served rare to medium-rare and must never be\ntaken past medium. The lean muscle fibres of bison, deprived of intramuscular fat that would\nlubricate the texture, become dry, chalky, and develop a distinctly unpleasant liver-like\noff-flavour when cooked slowly at low temperature — a warning stated in its own words by the\nfetched German source (DasKochrezept.de: bison cooked too long at too low a temperature \"takes\non a liver-like taste\") and echoed across the US corpus as \"do not overcook\" and \"will get\ntough and gamey\". The measured pull temperatures for a grilled or seared bison steak therefore\ncluster at **49–57 °C (120–135 °F)** depending on whether the source counts carryover (the\nlow-pull school) or measures the finished steak (the 57 °C school), with an absolute ceiling\nat 63 °C / 145 °F / \"medium\".\n\nBecause of the leanness, technique compensations recur across traditions: seasoning hours to\ndays ahead, tempering (or, dissentingly, not tempering and dry-brining instead), butter-basting\nthe sear, and a real 5–10 minute rest. Slow low-temperature cooking (*Niedrigtemperatur*) is\nexplicitly warned against for the whole steak; the pan-sear + 80 °C oven hold of the German\n\"80-Grad-Methode\" is the one exception its sources allow, because the hold never takes the\nmeat above its target.",
-  "mutton_chop": "Mutton refers to the meat of a sheep older than one year (typically 2–4 years), with a stronger, more pronounced flavour than lamb. Mutton chops (loin or shoulder chops) are popular in Germany, the UK, the Middle East, and South Asia. The stronger flavour benefits from aromatic seasoning (garlic, onion, thyme, cumin) and the meat is typically cooked through — medium to well-done — rather than pink.\n\nTarget internal temperature: **70–74 °C (158–165 °F)**.",
-  "mutton_leg": "A whole mutton leg (bone-in, 2–3 kg) is a festive cut in the Middle East, Pakistan, Afghanistan, UK, and parts of Europe. Its strong, mature flavour benefits from marinating and long, slow oven roasting. Most traditions roast at 160–180 °C for 2.5–4 hours, covered for the majority of the time to prevent drying.\n\nTarget internal temperature: **75–80 °C (167–176 °F)** for fully cooked, still juicy. Some Pakistani and Indian recipes cook to 85 °C for fall-apart texture.",
-  "mutton_shoulder": "Mutton shoulder is a heavily worked, intensely flavoured cut from an older animal (12 months or more). The extra age means deeper flavour but also denser connective tissue, requiring longer braising times than lamb — typically 2.5–3.5 hours on the stovetop or 3–4 hours in the oven. When braised low and slow, the shoulder yields incredibly rich, yielding meat that is the centrepiece of Indian korma, Turkish tandır, and Italian stuffed shoulder (spalla) traditions. Mutton benefits from full-bodied braising liquids — wine, yoghurt, spiced stocks — that can stand up to its assertive flavour. The MEATER probe is inserted through the thickest muscle of the shoulder, well away from the shoulder blade bone.\n\nTarget internal temperature: **85–90 °C (185–194 °F)** for fall-off-the-bone; mutton shoulder may need 90–95 °C due to the older animal's denser tissue.",
-  "mutton_shoulder_alt": "This entry (`mutton_shoulder_alt`, `name_long: \"Shoulder\"`) is a system-duplicate of `mutton_shoulder` introduced during a frontend data merge. The cut is identical to the mutton shoulder: the heavily worked forelimb muscle mass of mature sheep (12 months+), characterised by deep flavour, high collagen content, and a large central blade bone. All culinary properties — deep, assertive flavour; dense connective tissue requiring long low-temperature cooking; suitability for braising, slow roasting, and slow cooker methods to reach pulled/fall-off-bone doneness at 88–96°C (190–205°F) — are described in the primary entry.\n\nSee the primary research documentation at `docs/recipe_research/game/mutton/mutton_shoulder.md` and its method leaf files:\n- [mutton_shoulder-braise.md](./mutton_shoulder-braise.md)\n- [mutton_shoulder-oven_roast.md](./mutton_shoulder-oven_roast.md)\n- [mutton_shoulder-slow_cooker.md](./mutton_shoulder-slow_cooker.md)",
   "venison_leg": "The venison leg (also called haunch, *Keule* in German, *cuisse* in French) is the entire hindquarter of the deer — a large primal that includes the rump, topside, silverside, and leg bone. It is the largest single cut from a deer carcass, typically weighing 2–4 kg for roe deer (*Capreolus capreolus*) or 4–8 kg for red deer (*Cervus elaphus*). Like all venison cuts, the leg is very lean (2–4% fat) and deeply flavoured, with a mildly gamey taste that varies by species, age of animal, and season. The leg has significant connective tissue between muscle groups, especially around the femur and in the seam between the topside and silverside — this makes it suitable for both oven roasting (where the connective tissue is kept tight, producing a firm, sliceable roast) and braising (where the collagen converts to gelatin, producing a richer, more tender result). Whole-leg oven roasting is a British, French, and Central European festive tradition. Braising (covered pot, oven, 160–180°C) is common in Germany (*Rehkeule geschmort*) and France (*cuisse braisée*). For oven roasting without braising liquid, the leg should be barded (wrapped in bacon) to compensate for the lack of fat. Target internal temperature for medium-rare: **54–57°C / 130–135°F** for oven-roasted leg; well-done braised leg reaches 80–90°C / 176–194°F.",
   "venison_loin": "Venison loin (also: backstrap, saddle, or haunch steak — depending on country) from roe deer (*Capreolus capreolus*) or red deer (*Cervus elaphus*) is the premium lean cut from the back muscle running alongside the spine. The meat is very lean, deep red-brown, and has a rich, gamey flavour prized throughout European and South Asian cooking. It has negligible fat or connective tissue, which means it cooks quickly and must be pulled early (medium-rare to medium) to avoid drying out. It is structurally comparable to beef tenderloin but with a more pronounced flavour.\n\nPan-searing 2–3 minutes per side over high heat is the most common technique. Oven-roasting (sear + finish in oven) is used for whole loins and for larger restaurant presentations. Sous vide at 54–57 °C gives excellent control for the medium-rare target. The USDA safe temperature is 63 °C (145 °F); most culinary sources recommend serving below this for optimal texture.\n\nTemperature guide (from Köket.se, Sweden — accessed 2026-04-27):\n- Rådjur/hjort ytterfilé & filé: rare 52 °C, medium 57 °C, well done 65 °C\n- Stekdetaljer: 55/62/68 °C",
   "venison_roast": "Venison roast refers primarily to the haunch (hind leg, *femur* and surrounding muscles: *biceps femoris*, *semimembranosus*, *semitendinosus*, and *quadriceps*) and the saddle (*longissimus dorsi* and *psoas* muscles, bone-in). Both are the premium roasting joints of the red and roe deer carcass, prized for festive cooking across British, German, French, and Scandinavian traditions.\n\nThe muscles are very lean — even less marbled than beef from the same primal positions — with a deep red colour (high myoglobin), and a characteristic earthy, slightly sweet game flavour. The lack of intramuscular fat means venison dries out more readily than beef at equivalent temperatures; the optimal internal temperature range (55–60 °C for a pink result) is lower than most other roasts.",
@@ -130121,6 +130108,9 @@ const CUT_PROFILES = {
   "goat_leg": "Whole goat leg (*Capra hircus*) is the hind limb, comprising the femur and the major muscles: *biceps femoris*, *semimembranosus*, *semitendinosus*, and *quadriceps femoris*. Unlike lamb leg — which can be served pink at 60–65 °C — goat leg has more connective tissue and a more assertive, gamey fat profile; most culinary traditions prefer it cooked to 75–82 °C where the connective tissue has softened and the stronger flavour compounds have mellowed. Marinating in acid (yoghurt, wine, buttermilk, citrus) before cooking is strongly recommended to reduce gaminess and tenderise the outer muscle layers.\n\nGoat leg is a defining ingredient in Caribbean (curried goat), West African (pepper soup, oven-roasted), Greek (katsiki sto fourno), and Middle Eastern (whole roast with spices) festive cooking.",
   "goat_shank": "The goat shank (*getlägg*, Swedish; *jarrete de cabra*, Spanish; *kuzu kolu*, Turkish; *paaya*, Urdu) is the lower portion of the leg — the *radius/ulna* (fore) or *tibia/fibula* (hind) segments and the surrounding musculature. The shank muscles are among the most heavily worked in the carcass; they are dense, tight-fibred, and packed with collagen-rich connective tissue and bone marrow. Goat shank is leaner than lamb shank but has the same collagen density and braise requirement: prolonged moist heat at 88–93 °C internal for 1.5–2 hours to fully convert collagen to gelatin. A single shank serves one person. The bone marrow enriches braising liquid significantly. MEATER probe horizontally through the thickest part of the muscle, parallel to the bone.",
   "goat_shoulder": "Goat shoulder (Swedish *getskuldra* / *getbog*) is the upper foreleg — heavily worked, dense with collagen and intramuscular fat. Like the lamb shoulder, it is a quintessentially low-and-slow cut: tough beyond chewing if cooked to medium-rare, but transformed by long, wet cooking into fork-tender, gelatin-rich meat that pulls in long strands. Internal temperature is necessary but insufficient: the cut needs time at 88–93 °C internal for 2–3 hours after reaching that temperature. Probe horizontally through the thickest part of the muscle, away from bone or large connective sheets.",
+  "mutton_chop": "Mutton refers to the meat of a sheep older than one year (typically 2–4 years), with a stronger, more pronounced flavour than lamb. Mutton chops (loin or shoulder chops) are popular in Germany, the UK, the Middle East, and South Asia. The stronger flavour benefits from aromatic seasoning (garlic, onion, thyme, cumin) and the meat is typically cooked through — medium to well-done — rather than pink.\n\nTarget internal temperature: **70–74 °C (158–165 °F)**.",
+  "mutton_leg": "A whole mutton leg (bone-in, 2–3 kg) is a festive cut in the Middle East, Pakistan, Afghanistan, UK, and parts of Europe. Its strong, mature flavour benefits from marinating and long, slow oven roasting. Most traditions roast at 160–180 °C for 2.5–4 hours, covered for the majority of the time to prevent drying.\n\nTarget internal temperature: **75–80 °C (167–176 °F)** for fully cooked, still juicy. Some Pakistani and Indian recipes cook to 85 °C for fall-apart texture.",
+  "mutton_shoulder": "Mutton shoulder is a heavily worked, intensely flavoured cut from an older animal (12 months or more). The extra age means deeper flavour but also denser connective tissue, requiring longer braising times than lamb — typically 2.5–3.5 hours on the stovetop or 3–4 hours in the oven. When braised low and slow, the shoulder yields incredibly rich, yielding meat that is the centrepiece of Indian korma, Turkish tandır, and Italian stuffed shoulder (spalla) traditions. Mutton benefits from full-bodied braising liquids — wine, yoghurt, spiced stocks — that can stand up to its assertive flavour. The MEATER probe is inserted through the thickest muscle of the shoulder, well away from the shoulder blade bone.\n\nTarget internal temperature: **85–90 °C (185–194 °F)** for fall-off-the-bone; mutton shoulder may need 90–95 °C due to the older animal's denser tissue.",
   "lamb_chops": "Lamb rib chops and loin chops are the classic cuts for grilling, popular worldwide from Australia and New Zealand (the world's largest lamb exporters) to the UK, Mediterranean, Middle East, and West Africa. Rib chops are smaller, leaner, and more delicate; loin chops are larger and fattier. Both benefit from high direct heat on a barbecue or grill pan. The rib or 'rack' end is typically served slightly pink (medium-rare to medium).\n\nTarget internal temperatures (from Africanbites.com):\n- Rib chops: **55 °C (131 °F)** for medium-rare\n- Loin chops: **57–60 °C (135–140 °F)** for medium",
   "lamb_cutlet": "Lamb cutlets (thin, Frenched rib chops) are the most refined lamb cut — a single rib bone with the meat formed into a small medallion. They are a bistro classic in France and the UK, a restaurant staple in Australia and New Zealand, and are popular as party food throughout the Middle East and South Asia. Cooking time is very brief — 2–3 minutes per side — making them ideal for a pan with butter basting.\n\nTarget: **52–57 °C (126–135 °F)** for medium-rare. They overcook rapidly given their thin cross-section.",
   "lamb_loin_chops": "Lamb loin chops are the T-bone of lamb — cut from the saddle, containing both the loin and the small section of tenderloin. They are larger and meatier than rib chops, with a characteristic T-shaped bone. In the UK they are sold as \"lamb chump chops\" (slightly different cut, from the rump). They are pan-seared 4–5 minutes per side to medium.\n\nTarget: **57–62 °C (135–144 °F)** for medium (slightly pink). Africanbites.com: 135–140°F (57–60°C).",
@@ -130283,10 +130273,6 @@ const CUT_PROFILES_SV = {
   "bison_burger": "Bisonburgare mals av bisonkött från bog, bringa eller bakdel och är lika mager som den låter: mellan 2 och 7 procent fett beroende på malning, mot 15–25 procent i vanlig nötfärs. Den magra färsen binder sämre, så den torkar ut och faller lätt sönder — blanda in ägg, ströbröd, riven lök eller lite fläskfett och håll biffarna 1,5–2 cm tjocka med en grop i mitten. Malet kött ska vara genomstekt: Livsmedelsverket anger 70 °C för köttfärs, eftersom malningen fördelar ytans bakterier genom hela massan. Eftervärmningen är liten, omkring 2 °C, eftersom en tunn biff överför värme snabbt — stek på het yta, vänd en gång och ta av biffen i tid, för bison blir torr om den får ligga kvar.",
   "bison_roast": "Bisonstek är en hel muskel från bakdelen eller bogen, oftast 1–2 kg, och skiljer sig från en nötstek genom att det nästan inte finns något intramuskulärt fett: under 3 procent, mot 10 procent eller mer i nötkött. Utan marmorering som smälter inifrån och utan fettlock som bastar ytan torkar steken snabbt, så den ska gå lågt och långsamt och gärna med fukt i formen. Behandla den som ett magert nötköttsnitt och lägg måltemperaturen i det lägre registret — bison blir besk och leverartad om den dras för långt. Sonden sätts i den tjockaste muskeldelen, och eftervärmningen är stor i en hel stek: räkna med omkring 5 °C och vila innan du skär.",
   "bison_steak": "Bisonbiff skärs av ryggfilén, entrecôten eller strip loin och är strukturellt samma snitt som en nötbiff, men med under 3 procent intramuskulärt fett och praktiskt taget ingen fettkappa. Den mörka röda färgen kommer av hög myoglobinhalt, och köttet är finfibrigt och straffar överkokning hårt. Het panna eller grill, kort tid, och sonden i den tjockaste delen borta från ben; dra hellre tidigt och låt biffen vila, för eftervärmningen är omkring 3 °C. Långsam tillagning på låg värme ger den leverartade smak som snittet är känt för att avslöja.",
-  "mutton_chop": "Fårkotlett skärs av ryggen eller revbenen på ett får som är äldre än ett år och är mindre och grövre i fibern än lammkotletten. Köttet är mörkare och smaken kraftigare och mer aromatisk, vilket tål rejäl kryddning — vitlök, timjan, spiskummin och svartpeppar. Kotletten steks i smör på medelhög värme, 4–5 minuter per sida, och kan ätas rosa till medium; den tätare fibern tål mer värme än lammets. Sond i den tjockaste muskeldelen borta från benet, eftervärmning omkring 3 °C.",
-  "mutton_leg": "Fårlår är bakdelen på ett äldre får — ofta hel, med ben, 2–3 kg — och feststeken i brittisk, mellanösternsk och centralasiatisk matlagning. Köttet är mörkt, tätfibrigt och starkt i smaken, så det vinner på marinad med yoghurt, spiskummin, kardemumma och vitlök och på lång, låg ugnsvärme. Stek det under lock eller i sluten form med vätska och låt det vila täckt länge efteråt. Sond i den tjockaste delen borta från benet; eftervärmningen är stor i en hel stek — räkna med omkring 8 °C.",
-  "mutton_shoulder": "Fårskuldra är den hårt arbetade framdelen på ett äldre får, med tät bindväv och kraftig smak. Den är för seg för att stekas till rosa kärna och ska i stället bräseras lågt och länge, eller dras i slow cooker, tills bindväven lösts upp och köttet faller från benet. Kraftfulla vätskor med rödvin, yoghurt eller kryddad fond passar smaken, och kryddningen tål att vara generös. Sond i den tjockaste muskeldelen borta från skulderbladsbenet; detaljen är mör först när den nått 93 °C och fått tid där.",
-  "mutton_shoulder_alt": "Fårbog är samma detalj som fårskuldran — framdelen med skulderbladet — och posten finns som ett systemduplikat av primärfilen. Köttet är mörkt, tätt och kraftigt i smaken, med mycket bindväv som kräver lång, fuktig värme. Bräsera den eller dra den i slow cooker tills den faller från benet, och krydda rejält med vitlök, spiskummin, timjan och lök. Sond i den tjockaste muskeldelen borta från skulderbladet.",
   "venison_leg": "Hjortlåret är bakdelen av rådjur, kronhjort eller dovhjort: hela låret med rumpa, innanlår, fransyska, ytterlår, rulle och lårben, det största enskilda stycket på kroppen — oftast 2–4 kg från rådjur och upp till 8 kg från kronhjort. Köttet är mycket magert med tät fiber och tydlig viltsmak, och hur länge djuret hängt efter jakten avgör hur mört det blir. Dela låret längs hinnorna: innanlår och fransyska blir stek eller skivor, ytterlår och rulle grytbitar, och lägget kokas eller sågas i skivor. Sond i den tjockaste muskeln; dra vid 54 °C för rosa kärna eller 60 °C för medium, och räkna med omkring 5 °C eftervärmning vid ugnsstekning. Bräserade delar får gå tills bindväven gett upp.",
   "venison_loin": "Hjortfilén är ryggens möraste del och består av två delar: ytterfilén (*longissimus dorsi*) längs ryggraden och den mindre innerfilén (*psoas major*) på insidan. Sitter båda kvar med ryggraden kallas stycket sadel, och det är den festdetalj som svenska vilthandlare tar bäst betalt för. Köttet är mycket magert, djupt rödbrunt och har en rik, något söt viltsmak som blir bitter om det steks för länge. Pannstekning vid hög värme är den vanligaste metoden i Sverige: 3–4 minuter per sida ger en brynt yta och rosa kärna. Dra filén vid 54 °C, räkna med omkring 4 °C eftervärmning och låt den aldrig gå över 60 °C, då torkar den.",
   "venison_roast": "Hjortstek görs av ett sammanhängande stycke från bakdelen — innanlår, fransyska, ytterlår eller rulle — eller av sadeln, och det är den stora feststeken i svensk jaktmatlagning. Eftersom köttet är magert och saknar fettkappa ska det brynas runt om och stekas i låg ugn, gärna med späcka av fläsk eller ister som smälter ned över ytan. Dra steken vid 54 °C för rosa mitt, som är den skandinaviska preferensen, eller 60 °C för en fastare kärna. Räkna med omkring 5 °C eftervärmning och vila steken täckt 15–20 minuter. Klassiska tillbehör är gräddsås eller viltsås, rönnbärsgelé, rödkål och ugnspotatis.",
@@ -130313,6 +130299,9 @@ const CUT_PROFILES_SV = {
   "goat_leg": "Getlår är baklemmen på geten, med lårbenet och de stora musklerna kring det, och säljs som hel stek eller delad — i Sverige främst hos specialhandlare och gårdsbutiker. Geten slaktas oftare vid högre ålder än lammet, så bindväven är tätare och smaken kraftigare och mer viltig; detaljen tål därför längre tid i ugn eller gryta än lammet. Vid låg värme och fukt i formen mjuknar bindväven och den viltiga tonen mildras, medan köttet behåller struktur. Sonden sätts i den tjockaste muskeldelen borta från benet, och eftervärmningen är stor i en hel stek: räkna med omkring 8 °C.",
   "goat_shank": "Getlägg är den nedre delen av benet — underarm eller underben — med sin täta, hårt arbetade muskulatur och mycket kollagenrik bindväv. Det är en klassisk grytdetalj i Mellanöstern, Nordafrika och Sydasien, och i Sverige säljs den främst hos specialhandlare och gårdsbutiker. Geten är äldre vid slakt än lammet, så läggen behöver längre tid: bräsering i vätska tills köttet lättar från benet. Sondens värde är underordnat gaffelprovet — detaljen är mör först när bindväven gett upp.",
   "goat_shoulder": "Getskuldra är den övre framdelen med skulderbladet, hårt arbetad och rik på kollagen och intramuskulärt fett. Som lammbogen är den för seg att äta som stek till medium-rare men förvandlas av lång, fuktig värme till gaffelmör, gelatinrik mat. Bräsera eller ugnsstek den lågt med vätska i formen tills köttet lättar från benet. Sonden behövs men räcker inte: detaljen kräver tid efter att den nått temperaturen, och sonden sätts i den tjockaste muskeldelen borta från ben och stora bindvävsark.",
+  "mutton_chop": "Fårkotlett skärs av ryggen eller revbenen på ett får som är äldre än ett år och är mindre och grövre i fibern än lammkotletten. Köttet är mörkare och smaken kraftigare och mer aromatisk, vilket tål rejäl kryddning — vitlök, timjan, spiskummin och svartpeppar. Kotletten steks i smör på medelhög värme, 4–5 minuter per sida, och kan ätas rosa till medium; den tätare fibern tål mer värme än lammets. Sond i den tjockaste muskeldelen borta från benet, eftervärmning omkring 3 °C.",
+  "mutton_leg": "Fårlår är bakdelen på ett äldre får — ofta hel, med ben, 2–3 kg — och feststeken i brittisk, mellanösternsk och centralasiatisk matlagning. Köttet är mörkt, tätfibrigt och starkt i smaken, så det vinner på marinad med yoghurt, spiskummin, kardemumma och vitlök och på lång, låg ugnsvärme. Stek det under lock eller i sluten form med vätska och låt det vila täckt länge efteråt. Sond i den tjockaste delen borta från benet; eftervärmningen är stor i en hel stek — räkna med omkring 8 °C.",
+  "mutton_shoulder": "Fårskuldra är den hårt arbetade framdelen på ett äldre får, med tät bindväv och kraftig smak. Den är för seg för att stekas till rosa kärna och ska i stället bräseras lågt och länge, eller dras i slow cooker, tills bindväven lösts upp och köttet faller från benet. Kraftfulla vätskor med rödvin, yoghurt eller kryddad fond passar smaken, och kryddningen tål att vara generös. Sond i den tjockaste muskeldelen borta från skulderbladsbenet; detaljen är mör först när den nått 93 °C och fått tid där.",
   "lamb_chops": "Höstens grillkväll börjar ofta med lammkotletter: skivor skurna rakt över kotlettraden på lammets rygg, så att varje kotlett består av filé med ben. Svenskt Kött skiljer på enkla kotletter, som delats mitt itu längs ryggbenet, och dubbla, så kallade parkotletter; de enkla är små, och man räknar tre till fyra per person. Benet och fettet kring filén gör köttet saftigt och smakrikt, så varken fettkappa eller ben ska skäras bort före tillagning. Pannstek eller grilla hastigt på hög värme och mät i den tjockaste delen av filén och dra den vid medium-rare — rosa kärna — eller medium om du vill ha den fastare. Vila tre minuter — eftervärmen tar kotletten 3 °C till.",
   "lamb_cutlet": "En franskad lammkotlett är en enkel revbens­kotlett där benet skrapats fritt från kött och fett och köttet formats till en liten medaljong; det är samma kotlett som på svenska menyer ofta kallas lammkotlett på revben. Den tas från den främre delen av kotlettraden, där revbenen sitter tätt, och andelen kött per ben är mindre än på en parkotlett. I svensk butik säljs den färdigfranskad, oftast i paket om fyra eller sex, och franseningen är hantverk — därför kostar de mer än vanliga kotletter. Stek dem hastigt i het panna, ett par minuter per sida, och håll koll på den tunna medaljongen och dra den vid medium-rare, så att kärnan är rosa. Vila några minuter; eftervärmen är bara 2 °C i en så tunn bit.",
   "lamb_loin_chops": "Parkotlett är den dubbla lammkotletten: kotlettraden skuren rakt över så att skivan innehåller filé, ben och en rejäl köttkudde på båda sidor om ryggbenet — det som i amerikansk styckning kallas loin chop eller T-benkotlett. Den sitter i lammsadeln, ryggpartiet mellan revbenen och låret, och är köttigare och fetare än en enkel kotlett. Eftersom biten är tjockare behöver den lite mer tid: grilla eller stek på medelhög värme och vänd en gång, och mät borta från benet — medium-rare ger rosa kärna, medium en fastare. Låt den vila tre minuter, eftervärmen är omkring 3 °C.",
@@ -130952,24 +130941,6 @@ const CUT_METHOD_PROFILES = {
     "sous_vide": "Sous vide is the method that solves bison's single biggest problem — the narrow window between\nperfect and ruined — by removing the window entirely, and it is the only method for this cut\nwhere every fetched source publishes its bath setting. The four sources span **120–132 °F\n(49–55 °C)** for 1.5–4 hours plus one deliberately exotic two-stage low-temperature \"warm\naging\" cook (1 h at 39.5 °C then 1 h at 49.5 °C, aiming at the meat's own enzymes rather than\nat pasteurisation). The US blog cluster wants the meat rare: the Great Range-sponsored post\nholds the bath at **120 °F** and lifts it to **128 °F** only for the last hour (\"the secret to\nperfect bison was 120 °F\"), the homestead blog from Maine holds **131 °F** for medium-rare,\nand the Texas ranch guide offers 130 °F with a stated house preference of 132 °F. All four\nfinish the same way: pat dry, then a hard sear of 60–120 seconds per side in a very hot pan,\ngrill pan or with a torch. The consensus underneath the spread is unanimous and is really the\nsame rule the whole cut obeys: **bison above ~135–140 °F / 57–60 °C is a mistake** — one\nsource puts \"Please, do not do this with Bison!\" on its medium-well row, another calls well\ndone \"DEFINITELY NOT RECOMMENDED\" for lean pastured animals.",
     "sous_vide_sv": "Sous vide är metoden som löser bisons enda stora problem — det smala fönstret mellan perfekt\noch förstört — genom att ta bort fönstret helt, och det är den enda metoden för detta snitt\ndär varje hämtad sida anger sin badinställning. De fyra källorna spänner över **120–132 °F\n(49–55 °C)** i 1,5–4 timmar plus en medvetet exotisk tvåstegs lågtemperatur-\"warm aging\"-kok\n(1 h vid 39,5 °C sedan 1 h vid 49,5 °C, riktad mot köttets egna enzymer snarare än mot\npasteurisering). Den amerikanska bloggklustret vill ha köttet rått: det Great Range-sponsrade\ninlägget håller badet på **120 °F** och lyfter det till **128 °F** bara sista timmen (\"hemligheten\nmed perfekt bison var 120 °F\"), hemstad-bloggen från Maine håller **131 °F** för medium-rare,\noch texasguiden erbjuder 130 °F med ett angivet huspreferens på 132 °F. Alla fyra avslutar\nlika: torka torrt, sedan en hård stekning på 60–120 sekunder per sida i mycket het panna,\ngrillpanna eller med brännare. Samstämmigheten under spridningen är enhällig och är egentligen\nsamma regel som hela snittet lyder: **bison över ca 135–140 °F / 57–60 °C är ett misstag** —\nen källa sätter \"Gör absolut inte detta med bison!\" på sin medium-well-rad, en annan kallar\nvälkokt \"DEFINITIVT INTE REKOMMENDERAT\" för magra betade djur."
   },
-  "mutton_chop": {
-    "grill": "Mutton refers to the meat of a sheep older than one year (typically 2–4 years), with a stronger, more pronounced flavour than lamb. Mutton chops (loin or shoulder chops) are popular in Germany, the UK, the Middle East, and South Asia. The stronger flavour benefits from aromatic seasoning (garlic, onion, thyme, cumin) and the meat is typically cooked through — medium to well-done — rather than pink.\n\nTarget internal temperature: **70–74 °C (158–165 °F)**.",
-    "grill_sv": "Fårkotlett på grill ska ha medelhög, direkt värme: den tätare fibern tål mer än lammkotletten och blir inte torr lika snabbt. Salta och krydda strax före, grilla några minuter per sida och vänd en gång. Sond i den tjockaste muskeldelen borta från benet, och låt kotletten vila kort på tallrik.",
-    "pan_sear": "Mutton refers to the meat of a sheep older than one year (typically 2–4 years), with a stronger, more pronounced flavour than lamb. Mutton chops (loin or shoulder chops) are popular in Germany, the UK, the Middle East, and South Asia. The stronger flavour benefits from aromatic seasoning (garlic, onion, thyme, cumin) and the meat is typically cooked through — medium to well-done — rather than pink.\n\nTarget internal temperature: **70–75 °C (158–167 °F)** — cooked through with some pink. Fully cooked traditional: 75–80 °C.",
-    "pan_sear_sv": "Pan searing ger fårkotletten en brynt yta och rosa kärna: het panna, smör och kryddor, och kotletten ligger still tills den släpper. Vänd en gång och ös med smöret. Köttet är tåligare än lamm, men låt det ändå vila kort efter stekningen så att saften hinner sätta sig."
-  },
-  "mutton_leg": {
-    "oven_roast": "A whole mutton leg (bone-in, 2–3 kg) is a festive cut in the Middle East, Pakistan, Afghanistan, UK, and parts of Europe. Its strong, mature flavour benefits from marinating and long, slow oven roasting. Most traditions roast at 160–180 °C for 2.5–4 hours, covered for the majority of the time to prevent drying.\n\nTarget internal temperature: **75–80 °C (167–176 °F)** for fully cooked, still juicy. Some Pakistani and Indian recipes cook to 85 °C for fall-apart texture.",
-    "oven_roast_sv": "Ugnsstekt fårlår ska gå länge på låg värme, gärna under lock eller i sluten form med vätska, eftersom den täta fibern behöver tid. Salta och marinera i god tid, bryn ytan och lägg steken på galler över en långpanna med buljong och rotfrukter. Sond i den tjockaste delen borta från benet, och vila steken länge — en hel stek fortsätter stiga."
-  },
-  "mutton_shoulder": {
-    "braise": "Mutton shoulder is a heavily worked, intensely flavoured cut from an older animal (12 months or more). The extra age means deeper flavour but also denser connective tissue, requiring longer braising times than lamb — typically 2.5–3.5 hours on the stovetop or 3–4 hours in the oven. When braised low and slow, the shoulder yields incredibly rich, yielding meat that is the centrepiece of Indian korma, Turkish tandır, and Italian stuffed shoulder (spalla) traditions. Mutton benefits from full-bodied braising liquids — wine, yoghurt, spiced stocks — that can stand up to its assertive flavour. The MEATER probe is inserted through the thickest muscle of the shoulder, well away from the shoulder blade bone.\n\nTarget internal temperature: **85–90 °C (185–194 °F)** for fall-off-the-bone; mutton shoulder may need 90–95 °C due to the older animal's denser tissue.",
-    "braise_sv": "Fåraxel är ett hårt arbetat, intensivt smakfull snitt från ett äldre djur (12+ månader). Den extra åldern innebär djupare smak men också tätare bindväv, vilket kräver längre braiseringstider än lamm — typiskt 2,5–3,5 timmar på spisen eller 3–4 timmar i ugnen.\n\nBräserat lågt och långsamt ger axeln otroligt rikt kött centralt i indisk korma, turkisk *tandır* och italiensk *spalla*. Fårkött gynnas av kraftfulla braiseringsvätskor — vin, yoghurt, kryddade fonder. MEATER-sonden stickas in genom den tjockaste muskeln i axeln, väl borta från skulderbladsben. Innertemperatur: **85–90 °C (185–194 °F)**. Kan behöva 90–95 °C för äldre djur.",
-    "oven_roast": "Mutton shoulder is a fatty, well-worked cut with pronounced flavour and good collagen content. It benefits from long, slow roasting (4–5 hours at 150–160 °C) to break down connective tissue and achieve pull-apart texture. It is the cut used for slow-roasted Sunday lunch mutton in the UK, and for the Turkish/Middle Eastern *kelle-paça* and *tandır* traditions.\n\nTarget internal temperature: **82–90 °C (180–194 °F)** for pull-apart. Minimum food-safe for fully cooked: 70 °C.",
-    "oven_roast_sv": "Fåraxel är ett fett, välarbetat snitt med uttalad smak och bra kollageninnehåll. Det gynnas av lång, långsam ugnsstekning (4–5 timmar vid 150–160 °C) för att bryta ned bindväven och uppnå pull-apart-textur. Det är snittet som används för långsamt ugnsrostad söndagsstek i Storbritannien, och för turkiska/mellanösternska *kelle-paça*- och *tandır*-traditioner.\n\nInnertemperatur: **82–90 °C (180–194 °F)** för pull-apart. Minimum livsmedelssäkert för fullt genomstekt: 70 °C. Eftertillagning: försumbar. Sond i tjockaste muskeldelen, borta från skulderbladsben.",
-    "slow_cooker": "Mutton shoulder from an older animal (12 months or more) is one of the best possible cuts for the slow cooker. The denser connective tissue and stronger flavour that make mutton challenging by quick methods become assets in the slow cooker: over 7–9 hours on LOW, the collagen fully dissolves, the fat renders into a rich braising liquid, and the shoulder yields an extraordinarily deep, concentrated flavour that younger lamb cannot match. Indian, Turkish, and Greek traditions all have centuries-old equivalents of the slow-cooked mutton shoulder dish; the slow cooker is simply the modern implementation. The MEATER probe is inserted into the thickest muscle of the shoulder, away from the shoulder blade.\n\nTarget internal temperature: **88–95 °C (190–203 °F)** — mutton requires higher temperatures than lamb due to denser, older muscle fibres.",
-    "slow_cooker_sv": "Fåraxel från ett äldre djur (12+ månader) är ett av de bästa möjliga snitten för slow cooker. Den tätare bindväven och den starkare smaken som gör fårkött utmanande med snabba metoder blir tillgångar i slow cooker: under 7–9 timmar på LÅG löses kollagenet fullständigt, fettet smälter ned i en rik braiseringsvätska och axeln ger en extraordinärt djup, koncentrerad smak som yngre lamm inte kan matcha.\n\nMEATER-sonden stickas in i den tjockaste muskeln i axeln, borta från skulderbladsben. Innertemperatur: **88–95 °C (190–203 °F)** — fårkött kräver högre temperaturer än lamm på grund av tätare, äldre muskelfibrer. Eftertillagning: noll."
-  },
   "venison_leg": {
     "braise": "Braising the venison leg (haunch) results in a deeply flavoured, fall-apart tender dish — the European equivalent of a pot roast or Sunday joint. Unlike oven roasting, braising uses a significant volume of liquid (wine, stock, or a combination) in a covered pot, which creates a steam environment that prevents the lean venison from drying out and converts the connective tissue (sinews, silver skin) between muscle groups into gelatin. This technique is central to German *Wildschmorbraten* cooking, French *civet de chevreuil*, and British game cookery for older stags or strong-flavoured venison. Braising liquid is strained and reduced after cooking to produce the sauce. The whole leg is typically browned in hot fat first to develop Maillard flavour, then braised at 150–180°C / 300–355°F for 1.5–3 hours (depending on size and animal age) until the meat is falling off the bone. No probe temperature target applies to fully braised venison — tenderness is the indicator; internal temperature is well above 85°C / 185°F throughout.",
     "braise_sv": "Bräserat hjortlår tar hand om de grövre delarna av bakdelen: bryn bitarna runt om, lägg dem i en gryta med rödvin, viltsås eller fond, lök, enbär och timjan och låt dem småputtra under lock. Köttet är magert men bindväven i ytterlår och rulle behöver tid innan den mjuknar, så rör inte om i onödan. Sonden visar framsteg; gaffeln avgör när köttet faller isär.",
@@ -131143,6 +131114,24 @@ const CUT_METHOD_PROFILES = {
     "oven_roast_sv": "Getaxel innehåller mer bindväv än benet och belönar längre, långsammare tillagning. Det är det traditionella snittet för jamaicansk *curry goat*, indiska *roganjosh*-beredningar, karibiska slow-roasts och marockansk *mechoui*. Axeln tillagas tills den är gaffelömt vid 85–90 °C internt.\n\nInnertemperatur: **82–88 °C (180–190 °F)** för pull-apart. Eftertillagning: försumbar. Sond i den tjockaste muskelmassadelen, borta från skulderbladsben. Marinering 24 timmar i kryddad yoghurt eller citrusbaserad lag mörnar köttet och tillsätter fuktighetsbevaring under lång tillagning.",
     "slow_cooker": "Slow-cooker goat shoulder (Swedish *getskuldra* / *getbog*) takes the same braising principles but uses a 6–8 hour low-temperature cycle in a sealed countertop crock-pot at ~88–93 °C. The lower-and-slower environment is gentler than oven-braising and tolerates inattention, but the lid traps all the steam, so the surface never browns; chefs always sear the shoulder first in a separate pan. Internal target is the same collagen-melt band: 88–93 °C, sustained for 4–5 hours. Probe horizontally through the thickest part of the muscle, away from bone.",
     "slow_cooker_sv": "Slow cooker-getaxel (*getskuldra* / *getbog*, svenska) tillämpar braiseringsprinciperna men använder en 6–8 timmars lågtemperaturcykel i en förseglad bordspanna vid ~88–93 °C. Den lägre-och-långsammare miljön är varsam och tolererar inaktivitet, men locket fångar all ånga — ytan bryns inte; kockar steker alltid axeln i en separat panna först för att skapa Maillard-arom.\n\nInternmålet är kollagensmeltsband: 88–93 °C, hållet i 4–5 timmar. Sond horisontellt genom den tjockaste delen av muskeln, borta från ben. Innertemperatur: **88–93 °C** (190–199 °F). Eftertillagning: noll."
+  },
+  "mutton_chop": {
+    "grill": "Mutton refers to the meat of a sheep older than one year (typically 2–4 years), with a stronger, more pronounced flavour than lamb. Mutton chops (loin or shoulder chops) are popular in Germany, the UK, the Middle East, and South Asia. The stronger flavour benefits from aromatic seasoning (garlic, onion, thyme, cumin) and the meat is typically cooked through — medium to well-done — rather than pink.\n\nTarget internal temperature: **70–74 °C (158–165 °F)**.",
+    "grill_sv": "Fårkotlett på grill ska ha medelhög, direkt värme: den tätare fibern tål mer än lammkotletten och blir inte torr lika snabbt. Salta och krydda strax före, grilla några minuter per sida och vänd en gång. Sond i den tjockaste muskeldelen borta från benet, och låt kotletten vila kort på tallrik.",
+    "pan_sear": "Mutton refers to the meat of a sheep older than one year (typically 2–4 years), with a stronger, more pronounced flavour than lamb. Mutton chops (loin or shoulder chops) are popular in Germany, the UK, the Middle East, and South Asia. The stronger flavour benefits from aromatic seasoning (garlic, onion, thyme, cumin) and the meat is typically cooked through — medium to well-done — rather than pink.\n\nTarget internal temperature: **70–75 °C (158–167 °F)** — cooked through with some pink. Fully cooked traditional: 75–80 °C.",
+    "pan_sear_sv": "Pan searing ger fårkotletten en brynt yta och rosa kärna: het panna, smör och kryddor, och kotletten ligger still tills den släpper. Vänd en gång och ös med smöret. Köttet är tåligare än lamm, men låt det ändå vila kort efter stekningen så att saften hinner sätta sig."
+  },
+  "mutton_leg": {
+    "oven_roast": "A whole mutton leg (bone-in, 2–3 kg) is a festive cut in the Middle East, Pakistan, Afghanistan, UK, and parts of Europe. Its strong, mature flavour benefits from marinating and long, slow oven roasting. Most traditions roast at 160–180 °C for 2.5–4 hours, covered for the majority of the time to prevent drying.\n\nTarget internal temperature: **75–80 °C (167–176 °F)** for fully cooked, still juicy. Some Pakistani and Indian recipes cook to 85 °C for fall-apart texture.",
+    "oven_roast_sv": "Ugnsstekt fårlår ska gå länge på låg värme, gärna under lock eller i sluten form med vätska, eftersom den täta fibern behöver tid. Salta och marinera i god tid, bryn ytan och lägg steken på galler över en långpanna med buljong och rotfrukter. Sond i den tjockaste delen borta från benet, och vila steken länge — en hel stek fortsätter stiga."
+  },
+  "mutton_shoulder": {
+    "braise": "Mutton shoulder is a heavily worked, intensely flavoured cut from an older animal (12 months or more). The extra age means deeper flavour but also denser connective tissue, requiring longer braising times than lamb — typically 2.5–3.5 hours on the stovetop or 3–4 hours in the oven. When braised low and slow, the shoulder yields incredibly rich, yielding meat that is the centrepiece of Indian korma, Turkish tandır, and Italian stuffed shoulder (spalla) traditions. Mutton benefits from full-bodied braising liquids — wine, yoghurt, spiced stocks — that can stand up to its assertive flavour. The MEATER probe is inserted through the thickest muscle of the shoulder, well away from the shoulder blade bone.\n\nTarget internal temperature: **85–90 °C (185–194 °F)** for fall-off-the-bone; mutton shoulder may need 90–95 °C due to the older animal's denser tissue.",
+    "braise_sv": "Fåraxel är ett hårt arbetat, intensivt smakfull snitt från ett äldre djur (12+ månader). Den extra åldern innebär djupare smak men också tätare bindväv, vilket kräver längre braiseringstider än lamm — typiskt 2,5–3,5 timmar på spisen eller 3–4 timmar i ugnen.\n\nBräserat lågt och långsamt ger axeln otroligt rikt kött centralt i indisk korma, turkisk *tandır* och italiensk *spalla*. Fårkött gynnas av kraftfulla braiseringsvätskor — vin, yoghurt, kryddade fonder. MEATER-sonden stickas in genom den tjockaste muskeln i axeln, väl borta från skulderbladsben. Innertemperatur: **85–90 °C (185–194 °F)**. Kan behöva 90–95 °C för äldre djur.",
+    "oven_roast": "Mutton shoulder is a fatty, well-worked cut with pronounced flavour and good collagen content. It benefits from long, slow roasting (4–5 hours at 150–160 °C) to break down connective tissue and achieve pull-apart texture. It is the cut used for slow-roasted Sunday lunch mutton in the UK, and for the Turkish/Middle Eastern *kelle-paça* and *tandır* traditions.\n\nTarget internal temperature: **82–90 °C (180–194 °F)** for pull-apart. Minimum food-safe for fully cooked: 70 °C.",
+    "oven_roast_sv": "Fåraxel är ett fett, välarbetat snitt med uttalad smak och bra kollageninnehåll. Det gynnas av lång, långsam ugnsstekning (4–5 timmar vid 150–160 °C) för att bryta ned bindväven och uppnå pull-apart-textur. Det är snittet som används för långsamt ugnsrostad söndagsstek i Storbritannien, och för turkiska/mellanösternska *kelle-paça*- och *tandır*-traditioner.\n\nInnertemperatur: **82–90 °C (180–194 °F)** för pull-apart. Minimum livsmedelssäkert för fullt genomstekt: 70 °C. Eftertillagning: försumbar. Sond i tjockaste muskeldelen, borta från skulderbladsben.",
+    "slow_cooker": "Mutton shoulder from an older animal (12 months or more) is one of the best possible cuts for the slow cooker. The denser connective tissue and stronger flavour that make mutton challenging by quick methods become assets in the slow cooker: over 7–9 hours on LOW, the collagen fully dissolves, the fat renders into a rich braising liquid, and the shoulder yields an extraordinarily deep, concentrated flavour that younger lamb cannot match. Indian, Turkish, and Greek traditions all have centuries-old equivalents of the slow-cooked mutton shoulder dish; the slow cooker is simply the modern implementation. The MEATER probe is inserted into the thickest muscle of the shoulder, away from the shoulder blade.\n\nTarget internal temperature: **88–95 °C (190–203 °F)** — mutton requires higher temperatures than lamb due to denser, older muscle fibres.",
+    "slow_cooker_sv": "Fåraxel från ett äldre djur (12+ månader) är ett av de bästa möjliga snitten för slow cooker. Den tätare bindväven och den starkare smaken som gör fårkött utmanande med snabba metoder blir tillgångar i slow cooker: under 7–9 timmar på LÅG löses kollagenet fullständigt, fettet smälter ned i en rik braiseringsvätska och axeln ger en extraordinärt djup, koncentrerad smak som yngre lamm inte kan matcha.\n\nMEATER-sonden stickas in i den tjockaste muskeln i axeln, borta från skulderbladsben. Innertemperatur: **88–95 °C (190–203 °F)** — fårkött kräver högre temperaturer än lamm på grund av tätare, äldre muskelfibrer. Eftertillagning: noll."
   },
   "lamb_chops": {
     "grill": "Lamb rib chops and loin chops are the classic cuts for grilling, popular worldwide from Australia and New Zealand (the world's largest lamb exporters) to the UK, Mediterranean, Middle East, and West Africa. Rib chops are smaller, leaner, and more delicate; loin chops are larger and fattier. Both benefit from high direct heat on a barbecue or grill pan. The rib or 'rack' end is typically served slightly pink (medium-rare to medium).\n\nTarget internal temperatures (from Africanbites.com):\n- Rib chops: **55 °C (131 °F)** for medium-rare\n- Loin chops: **57–60 °C (135–140 °F)** for medium",
@@ -133213,44 +133202,6 @@ const RECIPE_TITLES_INDEX = {
       "Of Goats and Greens — Sous Vide Boneless Bison New York Sirloin Steak (United States)"
     ]
   },
-  "mutton_chop": {
-    "grill": [
-      "Mutton Chops Seekh (grilled marinated) (inspired by Pakistani tradition)",
-      "Grillede lammekotelet (inspired by Madensverden.dk)",
-      "West African Grilled Mutton Chops (inspired by African Bites)"
-    ],
-    "pan_sear": [
-      "Hammelkoteletts (inspired by Chefkoch.de)",
-      "Mutton Chops with Spiced Onions (inspired by BBC Good Food)",
-      "Mutton Chops Masala (inspired by IndianHealthyRecipes.com)"
-    ]
-  },
-  "mutton_leg": {
-    "oven_roast": [
-      "Hammel aus dem Ofen (inspired by Chefkoch.de)",
-      "Raan Musallam (inspired by IndianHealthyRecipes.com)",
-      "Lammelår i ovnen (inspired by Madensverden.dk)"
-    ]
-  },
-  "mutton_shoulder": {
-    "braise": [
-      "Mutton Korma / Gosht Korma (inspired by Indian Healthy Recipes)",
-      "Fırında Kuzu Kol Tandır (inspired by Nefis Yemek Tarifleri)",
-      "Spalla d'agnello farcita alla toscana (inspired by Giallo Zafferano)",
-      "Geschmorter Lammhals (shoulder adaptation) (inspired by Chefkoch.de)"
-    ],
-    "oven_roast": [
-      "Slow-roasted Mutton Shoulder (inspired by BBC Good Food)",
-      "Fırında Kuzu Kol (Turkish oven-roasted lamb/mutton shoulder) (inspired by Nefisyemektarifleri.com)",
-      "Шашлык из баранины (Russian / Central Asian slow-roasted mutton) (inspired by Povarenok.ru)"
-    ],
-    "slow_cooker": [
-      "Mutton Korma (slow cooker adaptation) (inspired by Indian Healthy Recipes)",
-      "Kuzu Kol Tandır (slow cooker adaptation) (inspired by Nefis Yemek Tarifleri)",
-      "Lammhaxen aus dem Slowcooker (shoulder adaptation) (inspired by Chefkoch.de)",
-      "Αρνάκι στο ταψί (slow cooker adaptation) (inspired by Argiro.gr)"
-    ]
-  },
   "venison_leg": {
     "braise": [
       "Rehkeule geschmort (Braised Venison Leg) (inspired by Chefkoch.de)"
@@ -133574,6 +133525,44 @@ const RECIPE_TITLES_INDEX = {
       "Långkokt Getskuldra i Crock-Pot (inspired by Tina Nordström)",
       "Slow-Cooker Goat Shoulder with Cider (inspired by Hugh Fearnley-Whittingstall)",
       "Slow-Cooker Cabrito en Salsa Verde (inspired by Maricel Presilla)"
+    ]
+  },
+  "mutton_chop": {
+    "grill": [
+      "Mutton Chops Seekh (grilled marinated) (inspired by Pakistani tradition)",
+      "Grillede lammekotelet (inspired by Madensverden.dk)",
+      "West African Grilled Mutton Chops (inspired by African Bites)"
+    ],
+    "pan_sear": [
+      "Hammelkoteletts (inspired by Chefkoch.de)",
+      "Mutton Chops with Spiced Onions (inspired by BBC Good Food)",
+      "Mutton Chops Masala (inspired by IndianHealthyRecipes.com)"
+    ]
+  },
+  "mutton_leg": {
+    "oven_roast": [
+      "Hammel aus dem Ofen (inspired by Chefkoch.de)",
+      "Raan Musallam (inspired by IndianHealthyRecipes.com)",
+      "Lammelår i ovnen (inspired by Madensverden.dk)"
+    ]
+  },
+  "mutton_shoulder": {
+    "braise": [
+      "Mutton Korma / Gosht Korma (inspired by Indian Healthy Recipes)",
+      "Fırında Kuzu Kol Tandır (inspired by Nefis Yemek Tarifleri)",
+      "Spalla d'agnello farcita alla toscana (inspired by Giallo Zafferano)",
+      "Geschmorter Lammhals (shoulder adaptation) (inspired by Chefkoch.de)"
+    ],
+    "oven_roast": [
+      "Slow-roasted Mutton Shoulder (inspired by BBC Good Food)",
+      "Fırında Kuzu Kol (Turkish oven-roasted lamb/mutton shoulder) (inspired by Nefisyemektarifleri.com)",
+      "Шашлык из баранины (Russian / Central Asian slow-roasted mutton) (inspired by Povarenok.ru)"
+    ],
+    "slow_cooker": [
+      "Mutton Korma (slow cooker adaptation) (inspired by Indian Healthy Recipes)",
+      "Kuzu Kol Tandır (slow cooker adaptation) (inspired by Nefis Yemek Tarifleri)",
+      "Lammhaxen aus dem Slowcooker (shoulder adaptation) (inspired by Chefkoch.de)",
+      "Αρνάκι στο ταψί (slow cooker adaptation) (inspired by Argiro.gr)"
     ]
   },
   "lamb_chops": {
@@ -136098,6 +136087,7 @@ const EXP_TREE = {
                   "pulled"
                 ],
                 "name_sv": "Tjocka revben",
+                "name_da": "Tykke ribben",
                 "recommended_doneness": "pulled",
                 "supported_methods": [
                   "oven_roast",
@@ -137152,121 +137142,6 @@ const EXP_TREE = {
         "name_da": "Bison"
       },
       {
-        "id": "mutton",
-        "name": "Mutton",
-        "cutTypes": [
-          {
-            "id": "mutton",
-            "name": "Mutton",
-            "cuts": [
-              {
-                "id": "mutton_chop",
-                "name": "Mutton Chop",
-                "slug": "mutton_chop",
-                "doneness": [
-                  "rare",
-                  "medium_rare",
-                  "medium",
-                  "medium_well",
-                  "well_done"
-                ],
-                "name_sv": "Fårkotlett",
-                "name_da": "Fårekotelet",
-                "recommended_doneness": "medium_rare",
-                "supported_methods": [
-                  "grill",
-                  "pan_sear"
-                ],
-                "usda_safe_c": 63,
-                "usda_safe_f": 145,
-                "rest_time_min": 5,
-                "rest_time_max": 10,
-                "carryover_temp_c": 3
-              },
-              {
-                "id": "mutton_leg",
-                "name": "Mutton Leg Roast",
-                "slug": "mutton_leg",
-                "doneness": [
-                  "medium_rare",
-                  "medium",
-                  "medium_well",
-                  "well_done"
-                ],
-                "name_sv": "Fårlår",
-                "name_da": "Fårekølle",
-                "recommended_doneness": "medium",
-                "supported_methods": [
-                  "oven_roast"
-                ],
-                "usda_safe_c": 63,
-                "usda_safe_f": 145,
-                "rest_time_min": 15,
-                "rest_time_max": 30,
-                "carryover_temp_c": 8
-              },
-              {
-                "id": "mutton_shoulder",
-                "name": "Mutton Shoulder",
-                "slug": "mutton_shoulder",
-                "doneness": [
-                  "pulled"
-                ],
-                "name_sv": "Fårskuldra",
-                "name_da": "Fårebov",
-                "recommended_doneness": "pulled",
-                "supported_methods": [
-                  "braise",
-                  "oven_roast",
-                  "slow_cooker"
-                ],
-                "usda_safe_c": 63,
-                "usda_safe_f": 145,
-                "rest_time_min": 15,
-                "rest_time_max": 30,
-                "carryover_temp_c": 5,
-                "method_overrides": {
-                  "braise": {
-                    "rest_time_min": 5,
-                    "rest_time_max": 15,
-                    "carryover_temp_c": 2
-                  },
-                  "slow_cooker": {
-                    "rest_time_min": 5,
-                    "rest_time_max": 15,
-                    "carryover_temp_c": 2
-                  }
-                }
-              },
-              {
-                "id": "mutton_shoulder_alt",
-                "name": "Shoulder",
-                "slug": "mutton_shoulder_alt",
-                "doneness": [
-                  "pulled"
-                ],
-                "name_sv": "Fårbog",
-                "name_da": "Bov",
-                "recommended_doneness": "pulled",
-                "supported_methods": [
-                  "braise",
-                  "oven_roast",
-                  "slow_cooker"
-                ],
-                "usda_safe_c": 63,
-                "usda_safe_f": 145,
-                "rest_time_min": 15,
-                "rest_time_max": 30,
-                "carryover_temp_c": 5
-              }
-            ],
-            "name_da": "Fårekød"
-          }
-        ],
-        "name_sv": "Får",
-        "name_da": "Fårekød"
-      },
-      {
         "id": "venison",
         "name": "Venison",
         "cutTypes": [
@@ -138076,6 +137951,109 @@ const EXP_TREE = {
     "color": "#800020",
     "meats": [
       {
+        "id": "mutton",
+        "name": "Mutton",
+        "cutTypes": [
+          {
+            "id": "chops",
+            "name": "Chops",
+            "cuts": [
+              {
+                "id": "mutton_chop",
+                "name": "Mutton Chop",
+                "slug": "mutton_chop",
+                "doneness": [
+                  "rare",
+                  "medium_rare",
+                  "medium",
+                  "medium_well",
+                  "well_done"
+                ],
+                "name_sv": "Fårkotlett",
+                "name_da": "Fårekotelet",
+                "recommended_doneness": "medium_rare",
+                "supported_methods": [
+                  "grill",
+                  "pan_sear"
+                ],
+                "usda_safe_c": 63,
+                "usda_safe_f": 145,
+                "rest_time_min": 5,
+                "rest_time_max": 10,
+                "carryover_temp_c": 3
+              }
+            ],
+            "name_sv": "Kotletter",
+            "name_da": "Koteletter"
+          },
+          {
+            "id": "roasts",
+            "name": "Roasts",
+            "cuts": [
+              {
+                "id": "mutton_leg",
+                "name": "Mutton Leg Roast",
+                "slug": "mutton_leg",
+                "doneness": [
+                  "medium_rare",
+                  "medium",
+                  "medium_well",
+                  "well_done"
+                ],
+                "name_sv": "Fårlår",
+                "name_da": "Fårekølle",
+                "recommended_doneness": "medium",
+                "supported_methods": [
+                  "oven_roast"
+                ],
+                "usda_safe_c": 63,
+                "usda_safe_f": 145,
+                "rest_time_min": 15,
+                "rest_time_max": 30,
+                "carryover_temp_c": 8
+              },
+              {
+                "id": "mutton_shoulder",
+                "name": "Mutton Shoulder",
+                "slug": "mutton_shoulder",
+                "doneness": [
+                  "pulled"
+                ],
+                "name_sv": "Fårskuldra",
+                "name_da": "Fårebov",
+                "recommended_doneness": "pulled",
+                "supported_methods": [
+                  "braise",
+                  "oven_roast",
+                  "slow_cooker"
+                ],
+                "usda_safe_c": 63,
+                "usda_safe_f": 145,
+                "rest_time_min": 15,
+                "rest_time_max": 30,
+                "carryover_temp_c": 5,
+                "method_overrides": {
+                  "braise": {
+                    "rest_time_min": 5,
+                    "rest_time_max": 15,
+                    "carryover_temp_c": 2
+                  },
+                  "slow_cooker": {
+                    "rest_time_min": 5,
+                    "rest_time_max": 15,
+                    "carryover_temp_c": 2
+                  }
+                }
+              }
+            ],
+            "name_sv": "Stekar",
+            "name_da": "Stege"
+          }
+        ],
+        "name_sv": "Får",
+        "name_da": "Fårekød"
+      },
+      {
         "id": "lamb",
         "name": "Lamb",
         "cutTypes": [
@@ -138258,60 +138236,6 @@ const EXP_TREE = {
                 "rest_time_min": 2,
                 "rest_time_max": 3,
                 "carryover_temp_c": 2
-              },
-              {
-                "id": "lamb_shank",
-                "name": "Shank",
-                "slug": "lamb_shank",
-                "doneness": [
-                  "pulled"
-                ],
-                "name_sv": "Lammlägg",
-                "name_da": "Lammeskank",
-                "recommended_doneness": "pulled",
-                "supported_methods": [
-                  "braise",
-                  "oven_roast",
-                  "slow_cooker"
-                ],
-                "usda_safe_c": 63,
-                "usda_safe_f": 145,
-                "rest_time_min": 10,
-                "rest_time_max": 20,
-                "carryover_temp_c": 5,
-                "method_overrides": {
-                  "braise": {
-                    "rest_time_min": 5,
-                    "rest_time_max": 15,
-                    "carryover_temp_c": 2
-                  },
-                  "slow_cooker": {
-                    "rest_time_min": 5,
-                    "rest_time_max": 15,
-                    "carryover_temp_c": 2
-                  }
-                }
-              },
-              {
-                "id": "lamb_shoulder",
-                "name": "Shoulder",
-                "slug": "lamb_shoulder",
-                "doneness": [
-                  "pulled"
-                ],
-                "name_sv": "Lammbog",
-                "name_da": "Lammebov",
-                "recommended_doneness": "pulled",
-                "supported_methods": [
-                  "braise",
-                  "oven_roast",
-                  "slow_cooker"
-                ],
-                "usda_safe_c": 63,
-                "usda_safe_f": 145,
-                "rest_time_min": 15,
-                "rest_time_max": 30,
-                "carryover_temp_c": 5
               }
             ],
             "name_sv": "Färs",
@@ -138450,6 +138374,60 @@ const EXP_TREE = {
                 "usda_safe_f": 145,
                 "rest_time_min": 10,
                 "rest_time_max": 20,
+                "carryover_temp_c": 5
+              },
+              {
+                "id": "lamb_shank",
+                "name": "Shank",
+                "slug": "lamb_shank",
+                "doneness": [
+                  "pulled"
+                ],
+                "name_sv": "Lammlägg",
+                "name_da": "Lammeskank",
+                "recommended_doneness": "pulled",
+                "supported_methods": [
+                  "braise",
+                  "oven_roast",
+                  "slow_cooker"
+                ],
+                "usda_safe_c": 63,
+                "usda_safe_f": 145,
+                "rest_time_min": 10,
+                "rest_time_max": 20,
+                "carryover_temp_c": 5,
+                "method_overrides": {
+                  "braise": {
+                    "rest_time_min": 5,
+                    "rest_time_max": 15,
+                    "carryover_temp_c": 2
+                  },
+                  "slow_cooker": {
+                    "rest_time_min": 5,
+                    "rest_time_max": 15,
+                    "carryover_temp_c": 2
+                  }
+                }
+              },
+              {
+                "id": "lamb_shoulder",
+                "name": "Shoulder",
+                "slug": "lamb_shoulder",
+                "doneness": [
+                  "pulled"
+                ],
+                "name_sv": "Lammbog",
+                "name_da": "Lammebov",
+                "recommended_doneness": "pulled",
+                "supported_methods": [
+                  "braise",
+                  "oven_roast",
+                  "slow_cooker"
+                ],
+                "usda_safe_c": 63,
+                "usda_safe_f": 145,
+                "rest_time_min": 15,
+                "rest_time_max": 30,
                 "carryover_temp_c": 5
               },
               {
@@ -141282,16 +141260,6 @@ const EXP_RECIPE_INDEX = {
   "moose_steak-grill": "game/moose/moose_steak-grill.md",
   "moose_steak-pan_sear": "game/moose/moose_steak-pan_sear.md",
   "moose_steak": "game/moose/moose_steak.md",
-  "mutton_chop-grill": "game/mutton/mutton_chop-grill.md",
-  "mutton_chop-pan_sear": "game/mutton/mutton_chop-pan_sear.md",
-  "mutton_chop": "game/mutton/mutton_chop.md",
-  "mutton_leg-oven_roast": "game/mutton/mutton_leg-oven_roast.md",
-  "mutton_leg": "game/mutton/mutton_leg.md",
-  "mutton_shoulder-braise": "game/mutton/mutton_shoulder-braise.md",
-  "mutton_shoulder-oven_roast": "game/mutton/mutton_shoulder-oven_roast.md",
-  "mutton_shoulder-slow_cooker": "game/mutton/mutton_shoulder-slow_cooker.md",
-  "mutton_shoulder": "game/mutton/mutton_shoulder.md",
-  "mutton_shoulder_alt": "game/mutton/mutton_shoulder_alt.md",
   "ostrich_fillet-braise": "game/ostrich/ostrich_fillet-braise.md",
   "ostrich_fillet": "game/ostrich/ostrich_fillet.md",
   "ostrich_steak-grill": "game/ostrich/ostrich_steak-grill.md",
@@ -141350,6 +141318,15 @@ const EXP_RECIPE_INDEX = {
   "lamb_burger": "lamb/ground/lamb_burger.md",
   "lamb_kofta-grill": "lamb/ground/lamb_kofta-grill.md",
   "lamb_kofta": "lamb/ground/lamb_kofta.md",
+  "mutton_chop-grill": "lamb/mutton/mutton_chop-grill.md",
+  "mutton_chop-pan_sear": "lamb/mutton/mutton_chop-pan_sear.md",
+  "mutton_chop": "lamb/mutton/mutton_chop.md",
+  "mutton_leg-oven_roast": "lamb/mutton/mutton_leg-oven_roast.md",
+  "mutton_leg": "lamb/mutton/mutton_leg.md",
+  "mutton_shoulder-braise": "lamb/mutton/mutton_shoulder-braise.md",
+  "mutton_shoulder-oven_roast": "lamb/mutton/mutton_shoulder-oven_roast.md",
+  "mutton_shoulder-slow_cooker": "lamb/mutton/mutton_shoulder-slow_cooker.md",
+  "mutton_shoulder": "lamb/mutton/mutton_shoulder.md",
   "lamb_brisket-braise": "lamb/roasts/lamb_brisket-braise.md",
   "lamb_brisket": "lamb/roasts/lamb_brisket.md",
   "lamb_loin_roast-oven_roast": "lamb/roasts/lamb_loin_roast-oven_roast.md",
@@ -153312,7 +153289,7 @@ class KitchenCookingPanel extends LitElement {
 // not by a versioned element name.  Registering the same class under two
 // different names triggers "this constructor has already been used with this
 // registry" in HA's @webcomponents/scoped-custom-element-registry polyfill.
-const PANEL_VERSION = "694";
+const PANEL_VERSION = "697";
 
 if (!customElements.get('kitchen-cooking-card')) {
   customElements.define('kitchen-cooking-card', KitchenCookingPanel);

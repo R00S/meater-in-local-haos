@@ -5,7 +5,7 @@ method: oven_roast
 name: Shoulder × Oven Roast
 category: lamb
 meat: lamb
-cut_type: Ground
+cut_type: Roasts
 -->
 # Lamb Shoulder × Oven Roast — Recipe Temperature Research
 

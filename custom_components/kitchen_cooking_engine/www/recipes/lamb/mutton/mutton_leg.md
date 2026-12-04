@@ -4,9 +4,9 @@ slug: mutton_leg
 name: Mutton Leg Roast
 name_sv: Fårlår
 name_da: Fårekølle
-category: game
+category: lamb
 meat: mutton
-cut_type: Mutton
+cut_type: Roasts
 usda_safe_c: 63
 usda_safe_f: 145
 recommended_doneness: medium
