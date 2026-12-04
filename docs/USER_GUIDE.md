@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.10.4.8 · Home Assistant 2024.1.0+
+> **Version:** 0.10.5.0 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -556,15 +556,19 @@ cut-type heading, cut, doneness option, and cooking method:
 
 | Element | Localization source |
 |---------|---------------------|
-| Category, meat, and cut-type names | Built-in language maps in the frontend generator |
+| Category, meat, and cut-type names | `catalog_metadata.json` (labels, icons and colours only — no cooking data) |
 | Cut names | `name_sv:` / `name_da:` fields in the cut's `<!-- KCE:CUT … -->` tag |
-| Doneness names | Built-in global language maps in the frontend generator |
+| Doneness names | Swedish names and bands in the cut files; Danish display names in `catalog_metadata.json` |
 | UI labels (headings, buttons, messages) | Loaded from `i18n/<language>.json` |
 | Swedish cut-profile body text | `## Styckesprofil` in the cut overview (falls back to English if absent) |
 | Danish cut-profile body text | English fallback until Danish profile content is added |
 | Method descriptions | Localized profile section when available, otherwise English |
 
 As of v0.10.2.11, **all 186 MEATER+ cut overview files** carry a `## Styckesprofil` section, so Swedish users see a Swedish cut description for every cut. Method files fall back to English where no `## Styckesprofil` has been added yet.
+
+Every live category, meat group and cut-type heading carries a Swedish name, including the
+game species (Vilt → Älg, Rådjur, Vildsvin …), so a Swedish tree never shows an English
+group heading above a Swedish cut name.
 
 Any cut without a localized name field falls back to its English name.
 
@@ -574,6 +578,8 @@ no separate Python table needs editing. Each file carries a `<!-- KCE:CUT … --
 describes its position in the meat hierarchy, cooking temperatures, and supported methods.
 A `## Cut profile` body section provides the English cut description; a sibling
 `## Styckesprofil` section provides the Swedish translation shown when the UI is set to Svenska.
+The panel JavaScript itself is generated from these files when Home Assistant starts (and by the
+release workflow), so it is a build artifact and is not stored in the repository.
 
 At release time the **create-test-release** GitHub Actions workflow automatically runs
 `generate_frontend_data.py`, which scans the recipe library and bakes `RECIPE_INDEX`,
@@ -997,6 +1003,9 @@ The ingredient screen has several sections:
   profile, typical use in the cuisine, or a usage tip. The tooltip appears after a
   short delay and disappears when you move away or release. A localized note is used when
   the cuisine source supplies one; otherwise the source note is shown as a fallback.
+  - Swedish ingredient names are read from the cuisine file that lists the ingredient
+    (`name_sv`), so they always agree with the cuisine data; the same names are used for
+    the shared ingredient list shown without a cuisine filter.
 
 Staple ingredients (salt, pepper, oil, etc.) are assumed available and listed below the grid
 for reference.

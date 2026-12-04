@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.4.9 - AI recipe data has a single source
+Last Change: v0.10.5.0 - CHORES: 0.10.4.x closed, 0.10.5.x opened
 """
 
 DOMAIN = "kitchen_cooking_engine"
