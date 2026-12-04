@@ -154,6 +154,37 @@ changes were committed but version numbers were left stale or inconsistent.
 
 ---
 
+## Live instance (the owner's HAOS)
+
+The owner's supervised Home Assistant **is reachable from the workspace** and is the place to verify
+releases. Do not report it as inaccessible; use it.
+
+| | |
+|---|---|
+| URL | `https://hemmapaj.svenskamuskler.com` |
+| Core | 2026.12.x, supervised; **no HACS** — the core **Marketplace** integration tracks this repo (repository id `1092072247`) |
+| Auth | the admin long-lived token is already in the environment as `freebufff_web_kce` — use it, never print it, never commit it, never copy its value into a file or a release |
+| This integration | `kitchen_cooking_engine`, 7 config entries; MEATER+ session sensor `sensor.kitchen_cooking_engine_bt_proxy_meater_tip_temperature_cooking_session` |
+
+Working against it:
+
+- REST: `Authorization: Bearer $freebufff_web_kce` on `/api/...` (`/api/config` returning 200 with
+  `state: RUNNING` means the instance is up).
+- WebSocket `wss://hemmapaj.svenskamuskler.com/api/websocket` for what REST cannot do:
+  `manifest/get` (needs `"integration": "kitchen_cooking_engine"`), `config_entries/get`, and
+  `system_log/list` — **`/api/error_log` answers 404 on this instance**, so `system_log/list` is the
+  only log source.
+- Install a published release: `POST /api/services/homeassistant/reload_config_entry` with the
+  Marketplace entry (`0064c3585edc4212a665a59963ddf614`) so it re-reads GitHub, then
+  `homeassistant.update_entity` on `update.kitchen_cooking_engine_update` (its `state` must become
+  `on` with the new `latest_version`), then `update/install` on the same entity, then
+  `homeassistant.restart` and poll `/api/config` until `state` is `RUNNING` again.
+- Verify after the restart: `manifest/get` version, the panel asset
+  `/kitchen_cooking_engine_panel/kitchen-cooking-panel.js` (200, `text/javascript`, the expected
+  content and `PANEL_VERSION`), one `start_cook` → `stop_cook` cycle on the session sensor, and
+  `system_log/list` filtered for `kitchen_cooking_engine` — expect **zero** entries. Other
+  integrations on this instance log warnings of their own; that is not this integration's noise.
+
 ## Testing
 
 User tests via HACS:
