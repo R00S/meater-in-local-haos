@@ -30,6 +30,7 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.components import conversation
 
+from .temperature_units import celsius_to_fahrenheit
 from .recipes.models import (
     UnifiedRecipe,
     CookingPhase,
@@ -1607,10 +1608,18 @@ temperature fields numeric. Translate only human-facing strings, including phase
             for phase_data in data.get("phases", []):
                 if not isinstance(phase_data, dict):
                     continue
+                # Server owns the Celsius→Fahrenheit conversion. The model's
+                # temperature_f is ignored: it echoed the example's 392 °F
+                # (200 °C) into a 90 °C phase, which the panel then showed
+                # as "90°C (392°F)".
+                try:
+                    temperature_c = int(round(float(phase_data.get("temperature_c", 200))))
+                except (TypeError, ValueError):
+                    temperature_c = 200
                 phase = CookingPhase(
                     mode=phase_data.get("mode", "oven"),
-                    temperature_c=phase_data.get("temperature_c", 200),
-                    temperature_f=phase_data.get("temperature_f", 392),
+                    temperature_c=temperature_c,
+                    temperature_f=celsius_to_fahrenheit(temperature_c),
                     duration_minutes=phase_data.get("duration_minutes", 30),
                     description=phase_data.get("description", ""),
                 )
@@ -1635,6 +1644,21 @@ temperature fields numeric. Translate only human-facing strings, including phase
                 step_ingredients.append([])
             step_ingredients = step_ingredients[:len(instructions_list)]
 
+            # Same rule for the probe target: keep the model's Celsius,
+            # derive Fahrenheit. A null target_temp_f (the observed recipe)
+            # still gets its Fahrenheit from the Celsius here.
+            target_temp_c = data.get("target_temp_c")
+            if target_temp_c is not None:
+                try:
+                    target_temp_c = int(round(float(target_temp_c)))
+                except (TypeError, ValueError):
+                    target_temp_c = None
+            target_temp_f = (
+                celsius_to_fahrenheit(target_temp_c)
+                if target_temp_c is not None
+                else data.get("target_temp_f")
+            )
+
             detail = AIRecipeDetail(
                 suggestion=suggestion,
                 ingredients=data.get("ingredients", []),
@@ -1643,8 +1667,8 @@ temperature fields numeric. Translate only human-facing strings, including phase
                 phases=phases,
                 step_ingredients=step_ingredients,
                 use_probe=data.get("use_probe", False),
-                target_temp_c=data.get("target_temp_c"),
-                target_temp_f=data.get("target_temp_f"),
+                target_temp_c=target_temp_c,
+                target_temp_f=target_temp_f,
                 servings=data.get("servings", 4),
                 prep_time_minutes=data.get("prep_time_minutes", 0),
             )

@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.6.0 - CHORES for the 0.10.6.x line; per-method doneness overrides live
+Last Change: v0.10.6.1 - AI phase and probe Fahrenheit derived from Celsius, not taken from the model
 """
 
 DOMAIN = "kitchen_cooking_engine"
