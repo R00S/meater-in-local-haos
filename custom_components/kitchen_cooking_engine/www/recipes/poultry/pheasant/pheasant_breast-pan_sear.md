@@ -3,7 +3,7 @@ type: cut_method
 slug: pheasant_breast
 method: pan_sear
 name: Pheasant Breast × Pan Sear
-category: game
+category: poultry
 meat: pheasant
 cut_type: Pheasant
 rest_time_min: 3
@@ -16,12 +16,12 @@ carryover_temp_c: 3
 
 | Field | Value |
 |-------|-------|
-| Category | `game` |
+| Category | `poultry` |
 | Cut type folder | `pheasant/` |
 | Cut slug | `pheasant_breast` |
 | Method slug | `pan_sear` |
 | File | `pheasant_breast-pan_sear.md` |
-| Full path | `custom_components/kitchen_cooking_engine/www/recipes/game/pheasant/pheasant_breast-pan_sear.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/poultry/pheasant/pheasant_breast-pan_sear.md` |
 
 ## Cut profile
 

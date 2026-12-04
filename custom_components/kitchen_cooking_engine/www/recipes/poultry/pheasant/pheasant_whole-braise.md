@@ -3,7 +3,7 @@ type: cut_method
 slug: pheasant_whole
 method: braise
 name: Whole Pheasant × Braise
-category: game
+category: poultry
 meat: pheasant
 cut_type: Pheasant
 rest_time_min: 10
@@ -16,12 +16,12 @@ carryover_temp_c: 2
 
 | Field | Value |
 |-------|-------|
-| Category | `game` |
+| Category | `poultry` |
 | Cut type folder | `pheasant/` |
 | Cut slug | `pheasant_whole` |
 | Method slug | `braise` |
 | File | `pheasant_whole-braise.md` |
-| Full path | `custom_components/kitchen_cooking_engine/www/recipes/game/pheasant/pheasant_whole-braise.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/poultry/pheasant/pheasant_whole-braise.md` |
 
 ## Cut profile
 

@@ -4,7 +4,7 @@ slug: pheasant_whole
 name: Whole Pheasant
 name_sv: Hel fasan
 name_da: Hel fasan
-category: game
+category: poultry
 meat: pheasant
 cut_type: Pheasant
 usda_safe_c: 74

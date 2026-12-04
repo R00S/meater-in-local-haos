@@ -4,7 +4,7 @@ slug: pheasant_breast
 name: Pheasant Breast
 name_sv: Fasanbröst
 name_da: Fasanbryst
-category: game
+category: poultry
 meat: pheasant
 cut_type: Pheasant
 usda_safe_c: 74

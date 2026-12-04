@@ -288,10 +288,10 @@ The setup form has five steps:
 |----------|---------|
 | Beef | Steak, roast, brisket |
 | Pork | Chop, tenderloin, shoulder |
-| Poultry | Chicken, turkey, duck, quail |
+| Poultry | Chicken, turkey, duck, quail, pheasant |
 | Fish | Salmon, tuna, white fish (cod, haddock, perch, pike, pikeperch, arctic char, whitefish, flounder, plaice, pollock, turbot, sole, redfish, monkfish, gilt head bream, and more), oily fish (herring, Baltic herring, mackerel, eel), shellfish (langoustine, scallops, shrimp) |
 | Lamb | Rack, leg, shoulder |
-| Game | Venison, roe deer, pheasant, wild boar, bison |
+| Game | Venison, roe deer, wild boar, bison |
 | Vegetables | Root veg, green veg, alliums |
 
 There is also **🎯 Custom Temperature Cook** (see [Section 5.4](#54-custom-temperature-cook)).
