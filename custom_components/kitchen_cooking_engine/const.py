@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.6.4 - A1/A5/A7 parse the cut slice without a signature mismatch
+Last Change: v0.10.6.5 - the cut's doneness and validated method reach the API response
 """
 
 DOMAIN = "kitchen_cooking_engine"

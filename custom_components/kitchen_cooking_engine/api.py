@@ -912,6 +912,8 @@ class AIRecipeDetailView(HomeAssistantView):
                 "use_probe": detail.use_probe,
                 "target_temp_c": detail.target_temp_c,
                 "target_temp_f": detail.target_temp_f,
+                "doneness": detail.doneness,
+                "method": detail.cooking_method,
                 "servings": detail.servings,
                 "prep_time_minutes": detail.prep_time_minutes,
             }
