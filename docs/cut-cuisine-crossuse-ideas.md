@@ -1,258 +1,436 @@
-# Cross-using the two data sets: cut files ↔ cuisine files
+# Cross-use plan: cut files ↔ cuisine files
 
-Status: idea catalogue, nothing implemented. Companion to the audit in
-`docs/22f5f8cd174ece44c9d712fd-0.10.5.x.md` (v0.10.5.2).
-
----
-
-## 0. Where the line actually runs (corrected audit)
-
-The two data sets are both in the repository, both generated into the same panel, and both
-under-used in the *other* direction.
-
-**Cut files** — `www/recipes/**/*.md` (187 cuts, 191 tree nodes, 755 files):
-
-| Data | Present | Who reads it today |
-|---|---|---|
-| `KCE:CUT` frontmatter: `category`, `meat`, `cut_type`, `methods`, `doneness` bands (`target/min/max`, `usda_safe`), `recommended_doneness`, `name_sv/da` | yes | panel tree, `start_cook`, temperature model |
-| `## Cut profile` / `## Styckesprofil` | yes, all cuts | cut profile card (5.9) |
-| `KCE:CUT_METHOD` leaves: pull/rest temperatures, technique notes, `## Source recipes` with citations, `## Temperature consensus` | yes | panel via lazy fetch of the markdown (`RECIPE_INDEX`) |
-| Anything at all in the **AI recipe path** | — | only the 160 cut names in `AI_PROTEIN_SUBCATS`, used as badges |
-
-**Cuisine files** — `www/cuisines/*.md` (103 cuisines, 12 863 ingredient rows):
-
-| Data | Present | Who reads it today |
-|---|---|---|
-| Frontmatter: `region`, `region_name/icon`, `description`, `description_sv/da`, `icon`, `name_sv/da` | yes (103/103 sv+da descriptions) | AI wizard picker + description panel |
-| Ingredient rows: `id`, `name`, `name_sv`, `cat`, `grade` (signature/bulk/local), `rating` (1–10), `notes` | yes (all rows) | AI wizard ingredient grid, ordering, badges, tooltips |
-| `notes_sv` | **0 rows** | panel supports it; nothing to show (v0.10.5.2 made the gap visible) |
-| Cuisine *knowledge* (what the cuisine cooks, its signature dishes, its statistics) in the **AI prompt** | — | only the cuisine id turned into a display name |
-
-So: the cut tree is fully exploited inside MEATER and inert inside the AI builder; the
-cuisine inventory is fully exploited inside the AI wizard's picker and inert everywhere
-else, while the cuisine *content* never reaches the model at all.
+Status: plan, nothing built. Supersedes the idea catalogue in
+`docs/cut-cuisine-crossuse-ideas.md` (that file's scoring table is kept at the end of Part 3).
+Companion to the audit in `docs/22f5f8cd174ece44c9d712fd-0.10.5.x.md` (v0.10.5.2).
 
 ---
 
-## A. Cut files → AI recipe path
+# Part 1 — The six items you asked to have explained
 
-### A1. Let the cut file own the probe temperature
-Today `_build_detail_prompt` asks the model for `"use_probe": true, "target_temp_c": 74` and
-tells it to verify temperatures with web search, while `ribeye_steak.md` already states
-`medium_rare: 54 °C` and `ribeye_steak-grill.md` states "pull at 52–54 °C, rest to 57 °C".
-Send the cuts of the chosen protein (20–40, not 187) with their doneness bands, require
-`cut_slug` + `doneness` in the answer, and resolve the served target from the file.
-**Gives:** no more invented doneness for meat; the AI recipe becomes cookable on the probe.
-**Needs:** two fields on `AIRecipeDetail`, a lookup, a prompt block. No new data, no new table.
-**Risk:** model picks a cut that does not exist → validate against the sent list and fall back.
+## A5 — Canonical method ids in the prompt
 
-### A2. Prompt the method research, not just the name
-Per protein/cuisine, send a compact digest from the method leaves: pull/rest temperatures,
-one-line technique notes ("turn every 30 s", "salt 2 h ahead", "two zones for thick cuts"),
-one source citation per method. **Gives:** generated recipes inherit real technique.
-**Needs:** a digest builder in the generator (top-k per protein), a token budget cap.
-**Risk:** prompt size; must stay a digest, never whole files.
+Today the AI is free to write "grilling", "BBQ", "barbecue" or "charcoal grilled" in its
+`phases[].mode` and `required_appliances`. The appliance layer only understands the ids the
+rest of the panel uses: `grill`, `charcoal_grill`, `pan_sear`, `pan_fry`, `oven_roast`,
+`sous_vide`, `air_fryer`, `smoker`, `braise`, `boil`, `steam`, … Every cut file lists exactly
+which of those it supports in `methods:`.
 
-### A3. Offer researched recipes as "known" suggestions
-The leaves already hold attributed recipes (the ribeye grill leaf has Danish, Spanish and
-Chinese-American sources with URLs). Show them next to the model's four ideas, with
-attribution and `recipe_origin: known`. **Gives:** grounded alternatives, zero invention.
-**Needs:** a `sources` field on the suggestion and a small retrieval step.
-**Risk:** duplication of the MEATER recipe links — same files, different entry point; keep one
-renderer.
+**What it means in practice:** send the cut's `methods:` list with the prompt and tell the
+model "for `mode`, use one of these ids, nothing else". Then a generated recipe's phases can
+be matched to a real appliance program instead of being free text that nothing can act on.
+It is a five-line prompt block plus a validation list, no new data.
 
-### A4. Close the loop: AI recipe → MEATER cook
-Attach `cut_slug`, `doneness` and `method` to the AI recipe and offer "cook with MEATER"
-through the same `start_cook` call the MEATER path uses. Conversely, list an AI recipe under
-its cut in the MEATER recipe links. **Gives:** one recipe, both paths.
-**Needs:** A1 first; a storage key so the recipe survives a reload.
-**Risk:** two recipe stores (session recipes are in-memory today) — decide the owner before building.
+## A6 — Cut picker in the AI wizard
 
-### A5. Method names from the file, not from the model
-`methods:` in each cut lists `grill`, `sous_vide`, `air_fryer`, `oven_roast`, `pan_sear` …
-Pass those canonical ids so the AI names a method the appliance layer understands, instead of
-free text ("grilling", "BBQ"). **Gives:** phases and appliances line up; the recipe can pick
-real programs. **Needs:** prompt block plus a validation list. **Risk:** low.
+Today the wizard asks for **ingredients** ("pork", "potato", "dill") and never for a **cut**,
+even though the picker already draws the whole cut tree for its protein drill-down (the same
+`AI_PROTEIN_SUBCATS` that lights up the ★ badges). So the model invents "pork chops" or
+"pork shoulder" from the word "pork".
 
-### A6. Pick the cut, not just the protein
-The wizard today asks for free-text ingredients. Let the protein drill-down be the cut tree
-(same `AI_PROTEIN_SUBCATS` the badges already use), so the chosen protein is a real cut id.
-**Gives:** A1 falls out for free; recipes are tied to a catalog entry from the start.
-**Needs:** UI step in the wizard, reuse of the existing subcat data.
-**Risk:** UX addition — decide whether it is mandatory or an "advanced" toggle.
+**What it means in practice:** one extra step (or an optional selector) where the user taps
+*Fläsk → Kotletter → Fläskkotlett*, so the request carries a real cut id. It is the difference
+between "a recipe with pork" and "a recipe for this cut, cooked at this cut's temperatures".
+It is also the cheapest way to give A1 a cut to resolve against — without it, A1 has to let
+the model choose a cut from a list (which is the fallback in the plan below).
 
-### A7. Swedish prose from the Swedish profile
-When the UI is Swedish, pass the cut's `## Styckesprofil` as context so the generated recipe
-uses the same terminology as the picker (entrecôte, inte ribeye). **Gives:** consistent
-Swedish, no "ryggbiffsstek = entrecôtestek" class of error.
-**Needs:** the Swedish profile text in the prompt (short — one paragraph per cut).
-**Risk:** token budget again; one cut only, which A1/A6 already narrows.
+## B3 — Cuisine filter in the MEATER tree
 
-### A8. Validate phase temperatures against the file
-The detail prompt asks for phases with temperatures; compare them with the cut's bands and
-the method's pull range, and flag a mismatch in the UI ("model says 74 °C, entrecôte × grill
-research says 52–54 °C pull"). **Gives:** a visible, honest disagreement instead of a silent one.
-**Needs:** a small comparison function; no new data. **Risk:** false positives when the phase
-temperature is an oven temperature, not a core temperature — compare only probe targets.
+Today the MEATER path knows cuts, methods and temperatures, and nothing about cuisines. A
+cuisine filter would sit in front of the cut tree (or beside it): pick *Svensk* and the tree
+is ordered by what that kitchen actually cooks — pork and salmon first, with the cuisine's
+description above it. It reuses region, icon, `description_sv` and the grade/rating data that
+are already generated for the AI wizard.
 
----
+**What it means in practice:** not a data problem (the data exists) but a **navigation design
+problem**: the panel already has welcome → MEATER → protein → cut type → cut → cook. Adding a
+cuisine dimension means deciding whether it filters, sorts or merely annotates — and that
+decision is the whole task. That is why it is in the future list, not in this plan.
 
-## B. Cuisine files → MEATER path
+## B4 — Dish → cut mapping (and why it is rejected)
 
-### B1. "Common in these cuisines" on the cut card
-Cuisine rows already carry `subcat` and `base_id` (prefixed to cut slugs) plus `grade` and
-`rating`; the panel already prefix-matches cut ids for badges. Join in the panel and show e.g.
-Entrecôte → Argentinian, French, American (signature). **Gives:** discovery, and an explanation
-for why the AI wizard highlights a cut. **Needs:** nothing new — `_renderCutProfileCard` reads
-constants already in the panel. **Risk:** very low. Best value/effort in the whole list.
+The cuisine files name dishes as if they were ingredients: `sv_kottbullar` ("Köttbullar"),
+`sv_gravlax` ("Gravlax"), `sv_sill` ("Inlagd sill"). The tempting next step is a table that
+says "Köttbullar → ground_pork". But which cut is a meatball? Blandfärs? Fläskfärs? And
+gravlax is a *method* applied to salmon, not a cut. Every row of that table would be an
+invention — exactly the class of data that `CUISINE_TO_REGION`, `INGREDIENT_CATEGORIES` and
+`INGREDIENT_NAMES_SV` were removed for in 0.10.4.9.
 
-### B2. Tag source recipes with a cuisine
-Each `## Source recipes` entry is from a specific tradition (the ribeye leaf: Danish, Spanish,
-Chinese-American). One `cuisine:` line per source recipe, written in the cut file that owns it.
-**Gives:** a cuisine filter in 5.9 — "show me only the Spanish takes on this cut".
-**Needs:** one line per recipe (755 files, incremental). **Risk:** low, and the fact lands in
-the file that owns it instead of a side table.
+**What we do instead:** C3 uses dish names as *prompt seeds* (the model may cook köttbullar
+from the word "köttbullar"), and A3/B2 surface recipes that already exist in the cut files.
+No dish is ever claimed to belong to a cut unless a cut file says so itself.
 
-### B3. A cuisine filter in the MEATER tree
-Region/icon/`description_sv` are already generated. A cuisine filter before the cut tree could
-reuse B1 to rank cuts, and B2 to rank recipes. **Gives:** "what do I cook tonight, Swedish?"
-**Needs:** UX design; the data is there. **Risk:** a new navigation layer in a panel that is
-already deep — needs a real design pass, not a bolt-on.
+## D — The four shared seams, concretely
 
-### B4. Signature dishes per cut
-Cuisine files do contain dishes (Gravlax, Köttbullar, Inlagd sill, Surströmming), but as
-*ingredient rows*, not linked to cuts. A dish→cut table would be invented data, which is the
-defect this repository just spent three releases removing. Only viable if the cut file itself
-names the dish (its profile or source recipes already do). **Verdict:** do not build a mapping.
+- **D1 — one join key.** The two data sets share no ids: a cuisine row is `sv_lamb_bulk`, a cut
+  is `leg_of_lamb`. But the generator already derives `subcat` (protein group) and `base_id`
+  (species keyword, e.g. `lamb`, `cod`) from the cuisine row's *name*, and every cut has a
+  slug. `lamb` prefix-matches `leg_of_lamb`, `lamb_shank`, `lamb_loin_chops`. That is the join:
+  `(cat == 'p') → subcat/base_id → cut slug prefix`. D1 means: build every future cross-use on
+  this key instead of inventing a new mapping.
+- **D2 — never a hand-kept mapping table.** A `cut → cuisine` JSON would be a fourth copy of a
+  fact the files already state. Derive it (D1), or write the fact into the file that owns it
+  (B2 adds `cuisine:` to a source recipe, in that recipe's own cut file).
+- **D3 — generated, never committed.** If a cross-use needs a precomputed constant (e.g.
+  `AI_CUT_CUISINES`), it is emitted by `generate_frontend_data.py` like `AI_CUISINE_TO_REGION`
+  is today. `www/kitchen-cooking-panel.js` stays a git-ignored build artifact; nothing new is
+  checked in that can drift from the markdown.
+- **D4 — the artifact boundary.** The panel is 7.9 MB and recipes are fetched lazily per cut
+  file (`RECIPE_INDEX`). Cross-use may add *summaries* to the panel (a few hundred KB at most)
+  but long text — full profiles, full recipes — must stay behind the existing lazy fetch or be
+  sent per request, never embedded for all 187 cuts × 755 files.
 
-### B5. Seasonality and holidays from the notes
-Cuisine `notes` often carry occasions (midsummer, jul, påsk, kräftskiva). A "seasonal" flag
-could highlight cuts around those dates — but the occasions are prose, not fields.
-**Needs:** an explicit field per row (content work). **Risk:** string-scraping prose is fragile.
+## E — Quality items, concretely
 
-### B6. "Try another cut from the same cuisine"
-On the cut card, suggest sibling cuts in the same subcat that the same cuisine rates highly.
-**Gives:** a natural next step from B1. **Needs:** B1. **Risk:** low.
+- **E1 — `notes_sv` coverage.** 12 863 cuisine notes, all English, none with a Swedish
+  counterpart. v0.10.5.2 made the gap visible (coverage line) and covered the mechanism (test)
+  instead of machine-translating research prose. Filling it is content work, cuisine by cuisine.
+- **E2 — citations in AI recipes.** Once A2/A3 land, a generated recipe can name the file its
+  technique came from ("pull 52–54 °C, from `ribeye_steak-grill.md`"). It is the difference
+  between "the AI says 54 °C" and a claim the user can check.
+- **E3 — tests that would have caught the last three defects.** A test for `notes_sv`
+  (done in 0.10.5.2), a test that every cuisine row has `cat` (the `INGREDIENT_CATEGORIES`
+  fallback was dead for months), and a repo-level check that no Python module defines a
+  constant whose data a markdown file already owns (would have flagged `CUISINE_TO_REGION`).
+- **E4 — one owner per fact.** Every item in this plan is scored by that rule. A1/A2/A7 read
+  the cut files, C1/C3/B5 read the cuisine files, B1 is derived, B2 puts the cuisine into the
+  cut file. Nothing gets a second home.
 
 ---
 
-## C. Cuisine files → AI path (the half-used direction)
+# Part 2 — The plan: A1, A2, A3, A4, A7, B1, B5, C1, C3
 
-### C1. Send the cuisine's content, not its name
-`ai_recipe_builder.py:632` reduces the selection to `c.replace('_',' ').title()`. Sending the
-cuisine description (already localized) plus its signature proteins/dish names would anchor
-the model in the actual tradition rather than in a Wikipedia-level idea of it.
-**Needs:** pass ids through `api.py` (already there) and resolve them server-side from the
-generated data — or better, from the cuisine files directly, so the prompt never depends on
-the panel artifact. **Risk:** prompt size (one paragraph + ~10 names per cuisine).
+## 2.0 Architecture decision (applies to everything below)
 
-### C2. Send the selected ingredients' research notes
-The user's chosen chips come from cuisine rows that have `notes` with usage tips and sources.
-Those notes explain *how* the ingredient is used in that kitchen — exactly the context the
-model lacks. **Needs:** ids or names → notes lookup; cap at the selected ingredients.
-**Risk:** notes are English; Swedish output then mixes languages in the prompt only, which is fine.
+**No new runtime reader.** No Python module in the integration reads `www/recipes/**` or
+`www/cuisines/**` today — only the generator does. Adding a second parser inside the AI
+builder would create two readers of the same files that can disagree (D2 in code form).
 
-### C3. Dish names as seeds
-"Köttbullar", "Gravlax", "Jansson" are already in the files as named entries. Offer them as
-one-tap seeds: "suggest a recipe for this dish" instead of "invent something with pork and
-potato". **Gives:** recognisable dishes rather than generic AI food.
-**Needs:** distinguish dish rows from ingredient rows (they are currently mixed, e.g. `sv_gravlax`
-next to `sv_fask`); one flag or a naming convention. **Risk:** the flag itself is new data —
-keep it in the cuisine file, not a side list.
+Instead: **the generator emits every cross-use dataset into the panel, the panel sends only the
+slice that belongs to the current request, and the server validates and injects it.** The
+servers' payloads are small (one cut's targets, one cuisine's description), the files stay the
+only source, and the request/response path is the same one that already carries ingredients
+and cuisine ids.
 
-### C4. Grade and rating as prompt priorities
-Signature ingredients are the cuisine's identity; bulk is what people actually cook; local is
-regional pride. Telling the model "these three are the cuisine's signature, build around them"
-is free ranking information the prompt currently ignores.
-**Needs:** pass grade/rating with the ingredient names. **Risk:** none material.
+Consequence: all nine items are *generator + panel + builder* changes, no new file format
+except the two small optional fields in the cuisine files (P3, P4).
 
-### C5. Localized notes and names for the output language
-`name_sv` exists on every row; `notes_sv` does not (v0.10.5.2). For Danish output there is no
-`name_da` on cuisine rows at all. **Verdict:** worth doing as content, not as code.
+## 2.1 Prerequisites (shared work, in this order)
+
+**P1 — per-cut doneness targets in `EXP_TREE`** (fixes a real bug on the way)
+`build_experimental_tree()` currently keeps doneness *names* per cut but the temperatures land
+in the global `EXP_DONENESS_OPTIONS` on a first-seen-wins basis: `pork_chop.md` says
+`medium: 63 °C`, `ribeye_steak.md` says `medium: 60 °C`, and whichever file is parsed first
+wins for all cuts in the generated tree. (`_getAvailableDoneness()` prefers a live API
+`temperature_ranges` when the loaded cut carries one, but the tree path has no such data.) Emit `doneness_targets: {medium: 63, well_done: 71}` on each cut object
+(from that cut's own file) and let the panel prefer it over the global table.
+*Files:* `generate_frontend_data.py` (`build_experimental_tree`, the `cut_obj` block),
+`www/panel-class-template.js` (`_getAvailableDoneness`, the doneness label lookup).
+*Acceptance:* pork chop shows 63 °C medium, ribeye 60 °C, and the existing gate/tests stay green.
+
+**P2 — `AI_CUT_DIGESTS`** (bounded digest per cut × method)
+For each cut method leaf, emit `{pull_c, rest_c, technique: [≤3 short sentences], source:
+{title, url}}` — extracted from the leaf's own text (`## Cut profile` sentences that contain a
+temperature or a technique keyword, and the first `## Source recipes` entry). Size cap: keep it
+under ~300 KB total for 187 cuts × ~7 methods; drop methods without a temperature or technique.
+*Files:* generator (new function next to `build_recipe_index`), panel constant.
+*Acceptance:* a test asserts every emitted digest value appears in the source leaf file
+(the same guarantee the Swedish gate makes for profiles).
+
+**P3 — `kind: dish` on cuisine rows** (for C3)
+A cuisine row is either an ingredient or a dish today, distinguished only by its name.
+Add an optional `kind: dish` to the row (e.g. `{id: sv_kottbullar, kind: dish, …}`) and pass
+it through `build_cuisine_data()` into `AI_CUISINE_INGREDIENTS`.
+*Files:* `generate_frontend_data.py` (`build_cuisine_data`), cuisine files (incremental).
+*Acceptance:* flagged rows reach the panel; unflagged files are unchanged.
+
+**P4 — `occasions:` in cuisine frontmatter** (for B5)
+`occasions: [midsummer, christmas]` on the cuisine, localized through `i18n/*.json`
+(`occasions.midsummer`), emitted as `AI_CUISINE_OCCASIONS`.
+No prose scraping: the notes already mention holidays, but prose is not a field.
+*Files:* generator, `i18n/{en,sv,da}.json`, ~10 cuisine files to start (swedish, danish,
+norwegian, american, british, mexican, italian, french, greek, turkish).
+*Acceptance:* the constant contains only ids that exist in all three i18n files (test).
+
+**P5 — payload additions** (server plumbing for A1, A2, A4, A7 and C1)
+`AIRecipeSuggestion` / `AIRecipeDetail` gain `cut_slug: str|None`, `doneness: str|None`,
+`method: str|None`, `target_source: str|None`; `api.py` passes `cut_context` (the panel's
+slice: cut list with targets, digest, cuisine text) from `/ai_recipes/generate` into the
+builder, which validates every id against the slice it was given.
+*Acceptance:* a request without `cut_context` behaves exactly as today.
+
+## 2.2 A1 — the cut file owns the probe temperature
+
+**Goal.** No AI-generated meat temperature that the cut files do not support.
+
+**Flow.** The wizard sends the chosen protein's cuts (id, `name_sv/da`, `doneness_targets`,
+`supported_methods`) — or, once A6 exists, the single chosen cut. The detail prompt lists
+those cuts and asks for `cut_slug` + `doneness` from the list. The server validates: unknown
+cut or doneness → the field is dropped and the model's temperature is shown as
+"AI estimate, not catalogued". Known → `target_temp_c` is **overwritten** with the cut file's
+value, `target_source` is set to `<slug>.md`, and the UI says where it came from.
+
+**Files.** `generate_frontend_data.py` (P1), `ai_recipe_builder.py`
+(`_build_detail_prompt`, `_parse_response`, `AIRecipeDetail`), `api.py` (pass-through),
+`www/panel-class-template.js` (send the slice, render the source line).
+
+**Acceptance.** For a beef steak recipe the served target equals the cut's `target_c` for the
+returned doneness; a test feeds a fake response with `target_temp_c: 74` + `cut_slug:
+ribeye_steak, doneness: medium_rare` and asserts the detail comes back with 54 and
+`target_source` set. A recipe whose cut is not in the list keeps the model value, flagged.
+
+**Effort** M. **Risk** low; the only visible change is a number that can now be traced.
+
+## 2.3 A2 — method research in the prompt
+
+**Goal.** Generated recipes inherit technique that was actually researched, not averaged.
+
+**Flow.** The detail request carries P2's digest for the selected cut × method (or the top
+three methods of the cut when none is chosen). The prompt gets a short block:
+
+```
+Catalogued technique for ribeye_steak × grill (from the cut's research file):
+- pull 52–54 °C, rest to 57 °C
+- turn every 30 s; 200–250 g per steak; salt 2 h ahead
+- source: Madens Verden, madensverden.dk
+Use it where it applies; do not invent temperatures that contradict it.
+```
+
+**Files.** generator (P2), builder (`_build_detail_prompt`), panel (send digest).
+
+**Acceptance.** With the block present the response mentions the pull range in `tips` or a
+phase (assert on a mocked response containing it); no digest → prompt identical to today.
+
+**Effort** M. **Risk** prompt growth — cap at three bullets and 400 characters per digest.
+
+## 2.4 A3 — researched recipes as "known" suggestions
+
+**Goal.** Offer what already exists before offering invention.
+
+**Flow.** On the suggestions step, when the user has picked a protein (and optionally a
+cuisine), show a small **"Already researched"** strip: the cut files' source recipes that match,
+with title, method, cuisine if known (B2) and a link. Clicking opens the existing renderer
+(`_openRecipeFile`, 5.9). No AI call, no new endpoint — `RECIPE_INDEX` and
+`RECIPE_TITLES_INDEX` are already in the panel; matching uses the same `base_id` prefix join
+as B1.
+
+**Files.** `www/panel-class-template.js` only (`_renderAIRecipeSuggestions` + a helper).
+
+**Acceptance.** With `ribeye_steak` matched, the strip lists the grill leaf's recipes and each
+opens; with no protein match the strip is absent.
+
+**Effort** S–M. **Risk** low; it is a view over existing data, and it must stay visually
+distinct from the model's four cards so nobody mistakes research for generation.
+
+## 2.5 A4 — an AI recipe can be cooked on the probe
+
+**Goal.** One recipe, both paths: generate in the wizard, cook it with MEATER at the cut's
+temperatures.
+
+**Flow.** Detail now carries `cut_slug`, `doneness`, `method` (from A1/A5). The detail view
+gets **"Cook with MEATER"**, enabled when all three are known and the probe is available. It
+resolves the target from P1's `doneness_targets` and calls the existing `start_cook` service
+with `cut_id`, `doneness`, `cooking_method`, `data_source` — the exact call the MEATER path
+makes (line 4772). The MEATER session then shows the AI recipe's name as the cook's context.
+Persistence is **out of scope for the first slice**: AI recipes live in `_session_recipes`
+(memory) today, and choosing a store is a separate decision.
+
+**Files.** panel (a handler beside the existing `start_cook` call at line 4772, plus the
+button in the detail view), `api.py` (nothing new if the panel resolves the target), `services.yaml` (only if a new field is required).
+
+**Acceptance.** On the live instance: generate a steak recipe, press Cook with MEATER, session
+sensor goes `cooking` with the cut's target (54 °C for medium-rare ribeye), `stop_cook` 200.
+Without a cut id the button is disabled with a one-line explanation.
+
+**Effort** M. **Risk** medium: two cooking flows meet here; the button must not appear when the
+generated recipe is not a probe cook (vegetarian, oven-only phases).
+
+## 2.6 A7 — Swedish profile as context for Swedish output
+
+**Goal.** A Swedish AI recipe uses the same vocabulary as the Swedish picker.
+
+**Flow.** When `language == "sv"` and a cut is known, send that cut's `## Styckesprofil`
+(already generated into `AI_CUT_PROFILES_SV`) and ask the model to use the cut's Swedish name
+and terminology. One paragraph, one cut — token cost is negligible.
+
+**Files.** builder (`_build_detail_prompt`), panel (send profile when `sv`).
+
+**Acceptance.** A Swedish detail for `ribeye_steak` says *entrecôte*, not *ribeye*; the term
+appears in `ingredients` or `instructions`. English output unchanged.
+
+**Effort** S. **Risk** low; watch that the profile does not leak into the recipe as a block of
+prose — instruct "terminology only, do not quote".
+
+## 2.7 B1 — "Common in these cuisines" on the cut card
+
+**Goal.** The cut card explains the cut's place in the world's kitchens — and why the AI
+wizard highlights it.
+
+**Flow.** Pure panel join (D1), no generator change needed: for the open cut, find cuisine rows
+whose `base_id`/`subcat` match the cut slug, keep the strongest grade (signature > bulk >
+local), sort by rating, show up to six with icon + localized cuisine name, grouped by region.
+A cut with no match shows nothing.
+
+**Files.** `www/panel-class-template.js` (`_renderCutProfileCard`, ~4572).
+
+**Acceptance.** Entrecôte lists Argentinian/French/American as signature; a cut with no
+signature match (e.g. an offal cut) either shows bulk/local or nothing; Swedish labels used in
+Swedish mode.
+
+**Effort** S. **Risk** low. This is the best value/effort item in the plan.
+
+## 2.8 B5 — occasions on the cut card
+
+**Goal.** "It is midsummer — here is what this kitchen cooks" without inventing seasonality.
+
+**Flow.** P4 gives each cuisine an `occasions` list. The cut card (and the cuisine chip in the
+AI wizard) shows a small note when today's date is inside an occasion window; the windows live
+in `catalog_metadata.json` (`occasions: {midsummer: {month: 6, day: 20..26}}`) as labels and
+dates only — no cooking data.
+**Files.** cuisine frontmatter (P4), generator, `catalog_metadata.json`, i18n, panel card.
+
+**Acceptance.** On 24 June, Swedish cuts show *Midsommar*; outside the window nothing is shown;
+a cuisine without `occasions` is unaffected. **Effort** M (content + UI). **Risk** medium:
+date logic is easy to get wrong across cultures (lunar holidays — Ramadan, Eid — are
+deliberately **not** in scope; only fixed-date occasions).
+
+## 2.9 C1 — the cuisine's content reaches the model
+
+**Goal.** Stop reducing a cuisine to its name.
+
+**Flow.** The generate request already carries cuisine ids. Add the selected cuisines'
+`description` (localized) and their **top signature rows** (≤6 names + grade) from
+`AI_CUISINE_DESCRIPTIONS` / `AI_CUISINE_INGREDIENTS`, and put them in
+`_build_suggestion_prompt` next to the existing `cuisine_hint`:
+
+```
+Cuisine focus: Swedish — husmanskost, built on pork, salmon, herring, potato and dill.
+Its signature ingredients: Gravad lax (signature), Köttbullar (signature), Inlagd sill (signature) …
+```
+
+**Files.** builder (`_build_suggestion_prompt`, ~631), panel (send the slices), api.py
+(pass-through). **Acceptance.** A Swedish-cuisine request mentions at least one signature
+ingredient or the cuisine's character; a request with no cuisine is byte-identical to today.
+**Effort** S. **Risk** low; cap at ~600 characters per cuisine.
+
+## 2.10 C3 — dish names as seeds
+
+**Goal.** Recognisable dishes instead of generic AI food.
+
+**Flow.** With P3, the wizard can show a **"Dish from this cuisine"** row (Köttbullar, Gravad
+lax, Jansson…) beside the ingredient grid; tapping one adds a seed line to the request
+("the user wants to cook: köttbullar"). The model then follows the dish instead of inventing.
+**Files.** generator (P3), panel (row + payload), builder (seed line in `_build_suggestion_prompt`).
+**Acceptance.** A seeded request names the dish in all four suggestions' `name` or
+`description`; unseeded requests unchanged. **Effort** M. **Risk** medium: seeds must not
+override compulsory ingredients or dietary restrictions — they are a hint, not a requirement.
+
+## 2.11 Sequence
+
+| Slice | Contains | Why this order | Estimate |
+|---|---|---|---|
+| 1 | P1 + B1 | Both are small, both fix/stop a real problem (global doneness table, cuisines invisible outside the wizard) | 1 release |
+| 2 | C1 + A7 | Pure prompt context, no new UI, immediately visible quality change | 1 release |
+| 3 | P2 + A2 | Digest builder is the biggest generator change; lands with the prompt block that uses it | 1–2 releases |
+| 4 | A1 + P5 + A4 | The correctness core: model stops inventing temperatures, recipe becomes cookable | 1–2 releases |
+| 5 | P3 + C3, then A3 | Dish seeds, then the "already researched" strip that reuses the same join | 1–2 releases |
+| 6 | P4 + B5 | Occasions, last, because it is content- and calendar-heavy | 1 release |
+
+## 2.12 What this plan deliberately does not change
+
+- No cut file, doneness band or Swedish profile is edited; the files stay the only source.
+- No new committed data file; every new constant is generated (D3).
+- No second parser at runtime (2.0), no `cut → cuisine` table (D2), no dish→cut claim (B4).
+- The panel stays a git-ignored artifact; only summaries are embedded (D4).
+- USDA/Livsmedelsverket rules are untouched: A1 resolves to *the cut file's* number, never to a
+  number the model or the prompt invents.
+
+## 2.13 Verification per slice
+
+Existing: `python3 scripts/check_swedish_profiles.py` (0 errors) and
+`python3 -m unittest discover -s tests` (30 today) on every slice, plus a live install on the
+owner's instance with the usual panel/`system_log`/`start_cook` checks.
+New tests by slice: P1 per-cut targets (pork 63 ≠ beef 60), P2 digest values appear verbatim
+in their leaf, C1/A7 prompt block present only when the data is sent, A1 override + flagged
+unknown cut, A4 disabled button without a cut, B1 join result for a known cut, P4 occasion ids
+exist in all three i18n files.
 
 ---
 
-## D. Shared seams worth formalising
+# Part 3 — Documented as future possibilities (not planned now)
 
-### D1. One join key
-`PROTEIN_TO_SUBCAT` (ingredient id → protein group) plus `subcat`/`base_id` (inferred from the
-ingredient name) plus the cut's `meat`/`category` are enough to join the two sets without a
-single new table. Any future cross-use should go through this key.
+Each entry: what it is, what it needs, why it waits.
 
-### D2. Never a hand-kept mapping table
-`CUISINE_TO_REGION`, `INGREDIENT_CATEGORIES` and `INGREDIENT_NAMES_SV` were removed in 0.10.4.9
-because they restated the files. A `cut → cuisine` or `dish → cut` table would be the same
-mistake. Derive it, or put the fact in the file that owns it (B2), never in a third place.
+**A5 — canonical method ids.** Prompt block + validation list. Waits for slice 4, where the
+detail prompt is already being reworked for A1 (do them together).
 
-### D3. Generated, not committed
-If a cross-use needs a precomputed constant (e.g. `AI_CUT_CUISINES` for B1), it belongs in the
-generator's output, like `AI_CUISINE_TO_REGION` today — never as a checked-in JSON that can
-drift from the markdown.
+**A6 — cut picker in the wizard.** New wizard step reusing `AI_PROTEIN_SUBCATS`. Waits because
+A1 can work without it (model picks from a list), and the UI decision — mandatory step or an
+"advanced" toggle — should be made with the wizard's north star in hand, not in a data release.
 
-### D4. Respect the artifact boundary
-The panel is 7.9 MB and already fetches recipe markdown lazily per cut. Cross-use that adds
-text to the panel must stay a summary; anything long stays behind the existing fetch.
+**A8 — flag temperature contradictions.** Compare the model's probe target with the cut's band
+and show the disagreement. Depends on A1 (same lookup); a natural follow-up once A1 exists.
+
+**B2 — `cuisine:` per source recipe.** One line per recipe in the cut file, then a cuisine
+filter in 5.9. Content work across 755 files; lands after A3, which needs the same annotation
+to label the "already researched" strip.
+
+**B3 — cuisine filter in the MEATER tree.** Needs navigation design, not data. Biggest UX
+decision in the catalogue; revisit when the MEATER path gets its next redesign.
+
+**B4 — dish → cut mapping.** Rejected on principle. Kept here only so it is not re-proposed:
+the fact does not exist in any source file, and inventing it is the defect this repository has
+spent three releases removing.
+
+**B6 — related cuts from the same cuisine.** Trivial once B1 exists (same join, different
+query); waiting only for a place to put it that is not clutter.
+
+**C2 — selected ingredients' notes in the prompt.** Send the `notes` of the chips the user
+picked. Small, but it overlaps C1; do it in the same release if C1 lands cleanly.
+
+**C4 — grade/rating as prompt priorities.** Part of C1's block ("these are the signatures, build
+around them"); no separate work.
+
+**C5 — `notes_sv` / `name_da` coverage.** Content, cuisine by cuisine. E1's coverage line and
+E3's test are in place so the gap stays visible.
+
+**D1–D4.** Not work items but rules for every future slice: one join key, no hand-kept mapping,
+generated not committed, respect the artifact boundary.
+
+**E1 — `notes_sv` backlog.** Start with the signature rows of the ten most-used cuisines if it
+is done at all; never bulk machine translation.
+
+**E2 — citations in AI recipes.** Follows A2/A3: once the digest and the "known" strip carry a
+source, the detail view can print it.
+
+**E3 — the regression checks.** One done (`notes_sv`), two planned: cuisine rows must have
+`cat`, and a repo check that no Python module owns data a markdown file already owns.
+
+**E4 — one owner per fact.** The acceptance rule for everything above.
 
 ---
 
-## E. Quality and maintenance
+## Scoring (from the catalogue, kept for reference)
 
-### E1. `notes_sv` coverage
-12 863 English research notes, 0 Swedish. Content backlog, never machine-translated in bulk
-(that is what produced the v0.10.4.4 profile incident). Start with signature rows if it is done
-at all; v0.10.5.2 prints the coverage on every build.
-
-### E2. Citations in AI recipes
-If A2/A3 land, an AI recipe can name the file its technique came from. Cheap once the digest
-exists, and it makes the difference between "the AI says 54 °C" and "the entrecôte × grill
-research says 54 °C" visible to the user.
-
-### E3. Tests that would have caught the last three defects
-- `notes_sv` flowing through the generator (added in v0.10.5.2);
-- every cuisine row's `cat` present (the `INGREDIENT_CATEGORIES` dead fallback was invisible);
-- no Python module containing a constant that a markdown file already owns (a grep-level check
-  with an allowlist would have flagged `CUISINE_TO_REGION`).
-
-### E4. One owner per fact
-The recurring failure in this repository is a fact with two homes. Every idea above is scored
-by that rule: A1, A2, A6, A7, A8, B1, B2, B6, C1–C4 and D1 reuse existing owners; B4, B5 and
-C3 need a new field *inside the owning file*; anything requiring a new cross-reference table
-is rejected.
-
----
-
-## F. Scoring
-
-| # | Idea | Value | Effort | Risk of a second source of truth |
+| # | Idea | Value | Effort | Second source of truth |
 |---|---|---|---|---|
 | A1 | Cut-file target temperature in AI recipes | high | M | none |
 | A2 | Method research digest in the prompt | high | M–L | none |
-| A3 | Researched recipes as known suggestions | medium | M | none (reuse) |
-| A4 | AI recipe → MEATER cook loop | high | M | none (storage design needed) |
-| A5 | Canonical method ids in the prompt | medium | S | none |
-| A6 | Cut picker in the AI wizard | high | M | none (reuse tree) |
+| A3 | Researched recipes as known suggestions | medium | S–M | none |
+| A4 | AI recipe → MEATER cook loop | high | M | none |
 | A7 | Swedish profile as prompt context | medium | S | none |
-| A8 | Flag phase/target temperature mismatch | medium | S | none |
-| B1 | "Common in these cuisines" on the cut card | high | S | none (derived join) |
-| B2 | `cuisine:` per source recipe | medium | M (content) | none (fact in the file) |
-| B3 | Cuisine filter in the MEATER tree | medium | L (design) | none |
-| B4 | Dish → cut mapping | low | — | **high — rejected** |
-| B5 | Seasonality from notes | low | M (content) | medium |
-| B6 | Related cuts from the same cuisine | medium | S | none |
-| C1 | Cuisine description in the prompt | high | S | none |
-| C2 | Selected ingredients' notes in the prompt | high | S | none |
-| C3 | Dish names as seeds | medium | M | medium (needs a flag) |
-| C4 | Grade/rating as prompt priorities | medium | S | none |
-| C5 | `notes_sv` / `name_da` coverage | medium | L (content) | none |
-| E3 | Regression checks | high | S | none |
-
-S ≈ a sitting, M ≈ a release or two, L ≈ a design pass or deliberate content work.
-
----
-
-## G. If a first slice is picked
-
-The cheapest honest value is **B1 + C1 + C4** (all read data that already exists, no new
-fields), followed by **A1 + A5** (the correctness fix: the model stops inventing the
-temperature and the method vocabulary). A6 and A4 are the bigger product moves; B2, C3 and C5
-are content work with a clear owner per fact.
+| B1 | "Common in these cuisines" | high | S | none |
+| B5 | Occasions | medium | M | none (field in the file) |
+| C1 | Cuisine content in the prompt | high | S | none |
+| C3 | Dish names as seeds | medium | M | low (flag in the file) |
+| A5 | Canonical method ids | medium | S | none |
+| A6 | Cut picker in the wizard | high | M | none |
+| A8 | Flag contradictions | medium | S | none |
+| B2 | `cuisine:` per source recipe | medium | M (content) | none |
+| B3 | Cuisine filter in MEATER | medium | L (design) | none |
+| B4 | Dish → cut mapping | — | — | **rejected** |
+| B6 | Related cuts | medium | S | none |
+| C2 | Ingredient notes in the prompt | high | S | none |
+| C4 | Grade/rating as prompt priority | medium | S | none |
+| C5 | `notes_sv` / `name_da` | medium | L (content) | none |
+| E1–E4 | Coverage, citations, checks, rule | high | S–M | none |
