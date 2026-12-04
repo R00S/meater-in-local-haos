@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.10.5.4 · Home Assistant 2024.1.0+
+> **Version:** 0.10.6.0 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -498,6 +498,14 @@ appears immediately below the cut selector — before you choose a doneness leve
 **Cut Profile text** — a brief description of the cut: where on the animal it comes from,
 its connective-tissue and fat content, why the selected cooking method suits it, and what
 internal temperature behaviour to expect.
+
+**🌍 Common in these cuisines** — up to six cuisine chips under the profile text. A cuisine
+appears when its own protein research names this cut, or lists the cut's protein group
+(beef, pork, poultry, fish, lamb, game) as a signature or bulk ingredient. A row whose
+research note names the cut ranks first, then the cut-specific match, then the protein
+group; grade and rating break the remaining ties. Nothing is hand-mapped: the join runs on
+the cuisine data the generator already emits, so a cuisine appears only because its file
+says so, and cuisines without a match are simply not shown.
 
 **📄 Cut Overview** — a toggle button that opens the cut's overview research file. After
 opening, the file's **description paragraph** is shown, followed by a list of **individual

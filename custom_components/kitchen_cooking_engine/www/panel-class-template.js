@@ -4601,6 +4601,98 @@ class KitchenCookingPanel extends LitElement {
   }
 
   /**
+   * Cuisine lookup for the cut card (cross-use plan B1).
+   *
+   * A pure join on data the generator already emits — no new constant and no
+   * hand-kept mapping (D1/D2). AI_CUISINE_REGIONS supplies the icon and the
+   * localized cuisine name, AI_CUISINE_INGREDIENTS the protein rows.
+   */
+  _cuisineIndex() {
+    const regions = (typeof AI_CUISINE_REGIONS !== 'undefined') ? AI_CUISINE_REGIONS : [];
+    const byId = {};
+    for (const region of regions) {
+      for (const cuisine of (region.cuisines || [])) {
+        byId[cuisine.id] = { region, cuisine };
+      }
+    }
+    return byId;
+  }
+
+  /**
+   * Which cuisines actually cook this cut.
+   *
+   * A cuisine row matches when its own `base_id` is a word of the cut slug, or
+   * when the row's `base_id`/`subcat` is the cut's protein group (the category
+   * id, or AI_PROTEIN_TO_SUBCAT for the meat id). Ranking prefers, in order: a
+   * row whose research note names this cut (the cuisine actually talks about
+   * it), then the cut-specific match, then the protein group; grade and rating
+   * break the remaining ties, and the card shows six.
+   */
+  _cutCuisineMatches(cut) {
+    if (!cut) return [];
+    const data = (typeof AI_CUISINE_INGREDIENTS !== 'undefined') ? AI_CUISINE_INGREDIENTS : {};
+    const index = this._cuisineIndex();
+    const categoryId = (this._getCategory() || {}).id || '';
+    const meatId = (this._getMeat() || {}).id || '';
+    const proteinToSubcat = (typeof AI_PROTEIN_TO_SUBCAT !== 'undefined') ? AI_PROTEIN_TO_SUBCAT : {};
+    const subcats = new Set([categoryId, proteinToSubcat[meatId]].filter(Boolean));
+    const slug = String(cut.recipe_slug || cut.slug || cut.id || '');
+    const words = new Set(slug.split('_'));
+    const nameWords = new Set(
+      String(cut.name || '').toLowerCase().split(/[^a-zåäöéèü]+/).filter(w => w.length >= 4)
+    );
+    const gradePriority = { signature: 3, bulk: 2, local: 1 };
+    const matches = {};
+
+    for (const [cuisineId, rows] of Object.entries(data)) {
+      const meta = index[cuisineId];
+      if (!meta || !Array.isArray(rows)) continue;
+      for (const row of rows) {
+        if (row.cat !== 'p') continue;
+        const base = row.base_id || '';
+        const rowId = row.id || '';
+        const slugHit =
+          (base !== '' && (words.has(base) || slug === base || slug.startsWith(base + '_') || slug.endsWith('_' + base))) ||
+          (rowId !== '' && (slug === rowId || slug.startsWith(rowId + '_')));
+        const subcatHit =
+          (base !== '' && subcats.has(base)) || Boolean(row.subcat && subcats.has(row.subcat));
+        if (!slugHit && !subcatHit) continue;
+        const note = String(row.notes || '').toLowerCase();
+        const noteHit = nameWords.size > 0 && [...nameWords].some(w => note.includes(w));
+        const score = (noteHit ? 4 : 0) + (slugHit ? 2 : 0) + (subcatHit ? 1 : 0);
+        const grade = row.grade || 'local';
+        const rating = row.rating || 0;
+        const existing = matches[cuisineId];
+        const better =
+          !existing ||
+          score > existing.score ||
+          (score === existing.score && (gradePriority[grade] || 0) > (gradePriority[existing.grade] || 0)) ||
+          (score === existing.score &&
+            (gradePriority[grade] || 0) === (gradePriority[existing.grade] || 0) &&
+            rating > existing.rating);
+        if (better) {
+          matches[cuisineId] = {
+            cuisine: meta.cuisine,
+            regionId: meta.region.id,
+            icon: meta.cuisine.icon || meta.region.icon || '',
+            grade,
+            rating,
+            score,
+          };
+        }
+      }
+    }
+
+    return Object.values(matches)
+      .sort((a, b) =>
+        b.score - a.score ||
+        (gradePriority[b.grade] || 0) - (gradePriority[a.grade] || 0) ||
+        b.rating - a.rating ||
+        this._localizedField(a.cuisine, 'name').localeCompare(this._localizedField(b.cuisine, 'name'), this._locale()))
+      .slice(0, 6);
+  }
+
+  /**
    * Render a cut-profile card.
    *
    * Descriptions and recipe titles come from JS constants (CUT_METHOD_PROFILES,
@@ -4616,7 +4708,8 @@ class KitchenCookingPanel extends LitElement {
 
     const profile = this._getCutProfiles(this._language)[slug] || this._getCutProfiles('en')[slug];
     const recipes = this._getRecipeIndex()[slug];
-    if (!profile && !recipes) return html``;
+    const cuisineMatches = this._cutCuisineMatches(cut);
+    if (!profile && !recipes && cuisineMatches.length === 0) return html``;
 
     const methodEntries = recipes
       ? Object.entries(recipes).filter(([m]) => m !== 'overview')
@@ -4650,6 +4743,22 @@ class KitchenCookingPanel extends LitElement {
             <p style="font-size:0.88em;line-height:1.55;color:var(--secondary-text-color);margin:0 0 12px 0;">
               ${profile}
             </p>
+          ` : ''}
+
+          ${cuisineMatches.length > 0 ? html`
+            <div style="margin:4px 0 14px 0;">
+              <span style="font-size:0.82em;font-weight:600;color:var(--secondary-text-color);">
+                ${this._t('meater.common_in_cuisines')}
+              </span>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;">
+                ${cuisineMatches.map(m => html`
+                  <span
+                    style="font-size:0.78em;padding:3px 9px;border:1px solid var(--divider-color);border-radius:10px;background:var(--secondary-background-color);">
+                    ${m.icon || '🍽️'} ${this._localizedField(m.cuisine, 'name')}
+                  </span>
+                `)}
+              </div>
+            </div>
           ` : ''}
 
           ${methodEntries.length > 0 ? html`
