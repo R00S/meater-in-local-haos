@@ -6,6 +6,21 @@ name: Tri-Tip × Oven Roast
 category: beef
 meat: cow
 cut_type: Steaks
+# Method pull targets from this leaf's own research (below). They are lower than the
+# cut's served band because an oven-roasted tri-tip rests 20–30 min and rises 8–10 °C;
+# the panel/HA/Android use these as this method's probe target and the rest brings the
+# core into the cut's medium-rare / medium band. Do not copy them to the cut file.
+doneness:
+- name: medium_rare
+  target_c: 50
+  target_f: 122
+  min_c: 44
+  min_f: 111
+- name: medium
+  target_c: 57
+  target_f: 135
+  min_c: 55
+  min_f: 131
 -->
 # Tri Tip × Oven Roast — Recipe Temperature Research
 

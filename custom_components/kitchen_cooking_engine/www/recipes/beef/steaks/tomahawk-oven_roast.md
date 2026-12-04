@@ -6,6 +6,15 @@ name: Tomahawk Steak × Oven Roast
 category: beef
 meat: cow
 cut_type: Steaks
+# Reverse-sear pull target from this leaf's research (below): out of the oven at
+# 50 °C, sear to 55 °C, rest to 57 °C. The probe's goal for this method is the oven
+# pull, not the cut's served medium-rare band; the sear and rest finish the job.
+doneness:
+- name: medium_rare
+  target_c: 50
+  target_f: 122
+  min_c: 50
+  min_f: 122
 -->
 # Tomahawk × Oven Roast — Recipe Temperature Research
 
