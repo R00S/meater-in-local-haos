@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.10.6.10 · Home Assistant 2024.1.0+
+> **Version:** 0.10.6.11 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -291,7 +291,7 @@ The setup form has five steps:
 | Poultry | Chicken, turkey, duck, quail |
 | Fish | Salmon, tuna, white fish (cod, haddock, perch, pike, pikeperch, arctic char, whitefish, flounder, plaice, pollock, turbot, sole, redfish, monkfish, gilt head bream, and more), oily fish (herring, Baltic herring, mackerel, eel), shellfish (langoustine, scallops, shrimp) |
 | Lamb | Rack, leg, shoulder |
-| Game | Venison, wild boar, bison |
+| Game | Venison, roe deer, pheasant, wild boar, bison |
 | Vegetables | Root veg, green veg, alliums |
 
 There is also **🎯 Custom Temperature Cook** (see [Section 5.4](#54-custom-temperature-cook)).
@@ -313,7 +313,7 @@ from USDA or Livsmedelsverket data depending on your data source setting.
 
 ⚠️ Doneness values shown for beef steaks as an example. Each cut has its own calibrated
 ranges from the selected data source. A cut only offers the doneness levels its research
-file defines, and **55 of the 186 cuts define a single one** — mackerel is Well-Done only,
+file defines, and **57 of the 192 cuts define a single one** — mackerel is Well-Done only,
 shanks and brisket are Pulled only — so the selector shows just that one button. Where a cut
 offers several, the level its research file marks as preferred is preselected and carries
 the ⭐. The ranges are not comparable across cuts: 63 °C is Well-Done for mackerel and

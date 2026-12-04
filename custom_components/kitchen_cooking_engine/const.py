@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.6.10 - Swedish notes and Danish names for the ten biggest cuisines (C5/E1)
+Last Change: v0.10.6.11 - Rådjur and fasan added as game cuts with method leaves
 """
 
 DOMAIN = "kitchen_cooking_engine"
@@ -17,7 +17,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "015bd8489c"
+PANEL_VERSION = "efff8b92fb"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

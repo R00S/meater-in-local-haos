@@ -129,6 +129,10 @@
       "sv": "Paprika",
       "da": "Peberfrugter"
     },
+    "pheasant": {
+      "sv": "Fasan",
+      "da": "Fasan"
+    },
     "pig": {
       "sv": "Gris",
       "da": "Gris"
@@ -144,6 +148,10 @@
     "reindeer": {
       "sv": "Ren",
       "da": "Rensdyr"
+    },
+    "roe_deer": {
+      "sv": "Rådjur",
+      "da": "Rådyr"
     },
     "root_vegetables": {
       "sv": "Rotfrukter",
@@ -289,6 +297,10 @@
       "sv": "Paprika",
       "da": "Peberfrugter"
     },
+    "Pheasant": {
+      "sv": "Fasan",
+      "da": "Fasan"
+    },
     "Quail": {
       "sv": "Vaktel",
       "da": "Vagtel"
@@ -308,6 +320,10 @@
     "Roasts": {
       "sv": "Stekar",
       "da": "Stege"
+    },
+    "Roe Deer": {
+      "sv": "Rådjur",
+      "da": "Rådyr"
     },
     "Root Vegetables": {
       "sv": "Rotfrukter",
