@@ -98,5 +98,24 @@ class CutContextTests(unittest.TestCase):
         self.assertEqual(self.m.cut_context_directive(None, "sv"), "")
 
 
+class ParserSignatureTests(unittest.TestCase):
+    """The parser must accept the cut slice its call site passes."""
+
+    def test_call_site_and_signature_agree(self):
+        builder = (
+            ROOT / "custom_components" / "kitchen_cooking_engine" / "ai_recipe_builder.py"
+        ).read_text(encoding="utf-8")
+        self.assertIn(
+            'cut_context: Optional[Dict[str, Any]] = None,\n    ) -> AIRecipeDetail:',
+            builder,
+        )
+        self.assertIn(
+            "self._parse_recipe_detail(\n"
+            "                response, suggestion, normalize_cut_context(cut_context)\n"
+            "            )",
+            builder,
+        )
+
+
 if __name__ == "__main__":
     unittest.main()

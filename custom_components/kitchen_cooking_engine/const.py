@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.6.3 - the cut file owns the AI probe target, methods and Swedish profile (A1/A5/A7, A6 slice)
+Last Change: v0.10.6.4 - A1/A5/A7 parse the cut slice without a signature mismatch
 """
 
 DOMAIN = "kitchen_cooking_engine"

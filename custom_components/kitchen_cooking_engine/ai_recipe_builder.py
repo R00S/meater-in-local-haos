@@ -1570,7 +1570,8 @@ temperature fields numeric. Translate only human-facing strings, including phase
     def _parse_recipe_detail(
         self,
         response: str,
-        suggestion: AIRecipeSuggestion
+        suggestion: AIRecipeSuggestion,
+        cut_context: Optional[Dict[str, Any]] = None,
     ) -> AIRecipeDetail:
         """Parse detailed recipe from AI response.
         
