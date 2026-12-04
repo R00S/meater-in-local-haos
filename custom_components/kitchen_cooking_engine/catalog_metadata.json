@@ -1,5 +1,5 @@
 {
-  "_comment": "Hand-maintained catalog metadata. Cuts, methods, doneness options and temperatures live in www/recipes/**/*.md; this file only carries the labels, icons and colours that no cut file states. English labels are the canonical names from the cut files, so they are not repeated here: 'sv' and 'da' are translations, 'icon'/'color' are presentation.",
+  "_comment": "Hand-maintained catalog metadata. Cuts, methods, doneness options and temperatures live in www/recipes/**/*.md; this file only carries the labels, icons and colours that no cut file states. English labels are the canonical names from the cut files, so they are not repeated here: 'sv' and 'da' are translations, 'icon'/'color' are presentation. 'occasions' carries fixed-date occasion labels and windows only (no cooking data); lunar holidays are deliberately out of scope.",
   "categories": {
     "beef": {
       "icon": "🥩",
@@ -453,6 +453,47 @@
     "well_done": {
       "da": "Gennemstegt",
       "icon": "⚪"
+    }
+  },
+  "occasions": {
+    "midsummer": {
+      "name": "Midsummer",
+      "sv": "Midsommar",
+      "da": "Sankthans",
+      "start": {
+        "month": 6,
+        "day": 19
+      },
+      "end": {
+        "month": 6,
+        "day": 26
+      }
+    },
+    "crayfish": {
+      "name": "Crayfish party",
+      "sv": "Kräftskiva",
+      "da": "Krebsfest",
+      "start": {
+        "month": 8,
+        "day": 1
+      },
+      "end": {
+        "month": 8,
+        "day": 31
+      }
+    },
+    "christmas": {
+      "name": "Christmas",
+      "sv": "Jul",
+      "da": "Jul",
+      "start": {
+        "month": 12,
+        "day": 20
+      },
+      "end": {
+        "month": 12,
+        "day": 26
+      }
     }
   }
 }

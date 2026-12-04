@@ -484,6 +484,14 @@ def build_cuisine_data(base_dir):
                     entry["notes"] = item["notes"]
                 if item.get("notes_sv"):
                     entry["notes_sv"] = item["notes_sv"]
+                # B4: a dish row may name the cuts it is made from. The fact
+                # belongs to the cuisine file that owns the dish, so it is
+                # passed through verbatim — never inferred here.
+                cuts = item.get("cuts")
+                if isinstance(cuts, list) and cuts:
+                    cleaned = [str(cut).strip() for cut in cuts if str(cut).strip()]
+                    if cleaned:
+                        entry["cuts"] = cleaned
                 # For protein entries, infer the protein-tree subcat from the
                 # ingredient name so the JS can exclude these items from the
                 # badge area and light up the correct tree button — even when
@@ -1017,6 +1025,45 @@ def build_ai_protein_subcategories(exp_tree):
     return protein_subcats, labels, labels_sv, labels_da
 
 
+
+def build_cuisine_occasions(base_dir):
+    """B5: which fixed-date occasions each cuisine file names.
+
+    The cuisine file owns the claim ("this kitchen cooks for midsummer");
+    catalog_metadata.json owns the label and the date window. Nothing here
+    holds cooking data, and moveable feasts are deliberately out of scope.
+    """
+    occasions = {}
+    cuisine_dir = os.path.join(base_dir, "www", "cuisines")
+    if not os.path.isdir(cuisine_dir):
+        return occasions
+    for filename in sorted(os.listdir(cuisine_dir)):
+        if not filename.endswith(".md"):
+            continue
+        path = os.path.join(cuisine_dir, filename)
+        try:
+            with open(path, encoding="utf-8") as handle:
+                head = handle.read(4000)
+        except OSError:
+            continue
+        if not head.startswith("---"):
+            continue
+        end = head.find("\n---", 3)
+        if end < 0:
+            continue
+        try:
+            front = yaml.safe_load(head[3:end])
+        except yaml.YAMLError:
+            continue
+        if not isinstance(front, dict):
+            continue
+        cuisine_id = front.get("id")
+        named = front.get("occasions")
+        if cuisine_id and isinstance(named, list) and named:
+            occasions[cuisine_id] = [str(item).strip() for item in named if str(item).strip()]
+    return occasions
+
+
 def generate_js_data():
     """Generate the JavaScript data section."""
     base_dir = os.path.dirname(os.path.abspath(__file__))
@@ -1222,6 +1269,19 @@ def generate_js_data():
     lines.append("")
     lines.append("// AI Recipe Builder - Cuisine-specific ingredients")
     lines.append(f"const AI_CUISINE_INGREDIENTS = {json.dumps(ai_cuisine_ingredients, indent=2, ensure_ascii=False)};")
+    # B5: fixed-date occasions, named by the cuisine files and windowed here.
+    _cuisine_occasions = build_cuisine_occasions(base_dir)
+    lines.append("// B5: occasions each cuisine file names (labels and windows only)")
+    lines.append(f"const AI_CUISINE_OCCASIONS = {json.dumps(_cuisine_occasions, indent=2, ensure_ascii=False)};")
+    lines.append(f"const OCCASION_WINDOWS = {json.dumps(_CATALOG_METADATA.get('occasions', {}), indent=2, ensure_ascii=False)};")
+    # B4: dish → cut, stated by the cuisine file and nowhere else.
+    dish_cuts = {}
+    for _cid, _rows in (ai_cuisine_ingredients or {}).items():
+        stated = {row["id"]: row["cuts"] for row in _rows if row.get("cuts")}
+        if stated:
+            dish_cuts[_cid] = stated
+    lines.append("// B4: dishes whose cuisine file states the cuts they are made from")
+    lines.append(f"const AI_CUISINE_DISH_CUTS = {json.dumps(dish_cuts, indent=2, ensure_ascii=False)};")
     lines.append("")
     lines.append("// AI Recipe Builder - Cuisine to Region mapping")
     lines.append(f"const AI_CUISINE_TO_REGION = {json.dumps(ai_cuisine_to_region, indent=2, ensure_ascii=False)};")

@@ -1,8 +1,25 @@
 # Cross-use plan: cut files ↔ cuisine files
 
-Status: plan. **P1** (per-cut doneness targets and the per-method leaf overlay, v0.10.5.4) and
-**B1** (the cut card's cuisine join, v0.10.6.0) are built; every other item below is unbuilt. The idea catalogue this plan grew out of is
-kept as the scoring table at the end of Part 3.
+Status: **built in v0.10.6.x** except where a row says otherwise. The idea catalogue this
+plan grew out of is kept as the scoring table at the end of Part 3.
+
+| Item | What shipped | Version |
+|---|---|---|
+| P1 | per-cut `doneness_targets`, temperatures out of the global table, sparse per-method leaf overlay | 0.10.5.4 |
+| B1 | "Common in these cuisines" on the cut card (pure panel join) | 0.10.6.0 |
+| C1 | the cuisine's own description and signature rows in the suggestion prompt | 0.10.6.2 |
+| A1/A5/A7 | the cut file owns the probe target; canonical method ids; Swedish profile as terminology | 0.10.6.3 |
+| A6 (payload) | `cut_context` reaches the detail prompt; the API returns `cut_slug`, `doneness`, `method` | 0.10.6.3–.5 |
+| A4 | an AI recipe with a cut cooks on the probe via `start_cook`, at the cut's band | 0.10.6.6 |
+| A2 | the cut × method leaf's researched temperatures and its own citation go into the detail prompt | 0.10.6.7 |
+| A3 | "Already researched" strip above the model's cards, opening the existing renderer | 0.10.6.7 |
+| B4 | `cuts:` on a dish row in the cuisine file, emitted as `AI_CUISINE_DISH_CUTS` | 0.10.6.7 |
+| C3 | "Dish from this cuisine" seeds the request (a hint, never a rule) | 0.10.6.7 |
+| B5 | fixed-date occasions named by the cuisine files, windowed in `catalog_metadata.json` | 0.10.6.7 |
+| B3 | cuisine order select in front of the cut tree (sort + description, no new step) | 0.10.6.7 |
+| A6 (picker) | optional cut step in the AI wizard, feeding the same `cut_context` slice | 0.10.6.7 |
+| D1–D4, E2, E3 | the rules every slice follows; the repo-level checks are in `tests/test_catalogue_rules.py` | 0.10.6.7 |
+| B6, C2, C4, C5, E1 | still open — content or placement, not mechanics | — |
 Companion to the audit in `docs/22f5f8cd174ece44c9d712fd-0.10.5.x.md` (v0.10.5.4).
 
 ---

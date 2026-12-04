@@ -169,7 +169,10 @@
     "ai_for_cut": "🤖 Hämta AI-receptförslag",
     "ai_weight_label": "Vikt (valfritt):",
     "ai_weight_placeholder": "T.ex. 500g eller 1 kg",
-    "ai_for_cut_hint": "Låt AI föreslå recept för denna styckdel och tillagningsmetod"
+    "ai_for_cut_hint": "Låt AI föreslå recept för denna styckdel och tillagningsmetod",
+    "occasion_today": "Passar nu",
+    "cuisine_filter": "Sortera styckena efter ett kök (valfritt)",
+    "cuisine_filter_none": "Inget kök — katalogens ordning"
   },
   "ninja": {
     "title": "🥷 Ninja Combi",
@@ -312,7 +315,17 @@
     "more_ingredients": "Fler",
     "show_less": "Visa färre",
     "from_shelf": "Från ditt skafferi",
-    "from_recipe_files": "från receptbiblioteket"
+    "from_recipe_files": "från receptbiblioteket",
+    "already_researched": "Redan utforskat",
+    "already_researched_hint": "Cutens egna recept — inte AI",
+    "recipes_count": "recept",
+    "dish_from_cuisine": "Rätt från detta kök",
+    "dish_seed_hint": "Välj en så följer recepten den rätten",
+    "dish_seed_chosen": "Vald rätt",
+    "cut_picker": "Styckesdel (valfritt)",
+    "cut_picker_hint": "Välj en del så använder AI:n dess egna temperaturer och metoder",
+    "cut_picker_none": "Ingen del — låt AI:n välja",
+    "cut_picker_chosen": "Vald del"
   },
   "recipe_cook": {
     "overview_title": "📋 Receptöversikt",

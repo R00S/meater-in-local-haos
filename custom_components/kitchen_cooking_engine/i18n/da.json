@@ -169,7 +169,10 @@
     "ai_for_cut": "🤖 Få AI-opskriftsforslag",
     "ai_weight_label": "Vægt (valgfrit):",
     "ai_weight_placeholder": "f.eks. 500g eller 2 lbs",
-    "ai_for_cut_hint": "Lad AI foreslå opskrifter til denne udskæring og tilberedningsmetode"
+    "ai_for_cut_hint": "Lad AI foreslå opskrifter til denne udskæring og tilberedningsmetode",
+    "occasion_today": "Passer nu",
+    "cuisine_filter": "Sortér udskæringerne efter et køkken (valgfrit)",
+    "cuisine_filter_none": "Intet køkken — katalogets rækkefølge"
   },
   "ninja": {
     "title": "🥷 Ninja Combi",
@@ -312,7 +315,17 @@
     "more_ingredients": "Flere",
     "show_less": "Vis færre",
     "from_shelf": "Fra dit madlager",
-    "from_recipe_files": "fra opskriftsbiblioteket"
+    "from_recipe_files": "fra opskriftsbiblioteket",
+    "already_researched": "Allerede undersøgt",
+    "already_researched_hint": "Cuttets egne opskrifter — ikke AI",
+    "recipes_count": "opskrifter",
+    "dish_from_cuisine": "Ret fra dette køkken",
+    "dish_seed_hint": "Vælg en, så følger opskrifterne den ret",
+    "dish_seed_chosen": "Valgt ret",
+    "cut_picker": "Udskæring (valgfrit)",
+    "cut_picker_hint": "Vælg en udskæring, så bruger AI'en dens egne temperaturer og metoder",
+    "cut_picker_none": "Ingen udskæring — lad AI'en vælge",
+    "cut_picker_chosen": "Valgt udskæring"
   },
   "recipe_cook": {
     "overview_title": "📋 Opskriftsoversigt",

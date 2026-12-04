@@ -31,6 +31,7 @@ from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.components import conversation
 
 from .ai_cut_context import allowed_method, cut_context_directive, cut_target_band, normalize_cut_context
+from .ai_method_digest import method_digest_directive
 from .ai_prompt_context import cuisine_focus_lines
 from .temperature_units import celsius_to_fahrenheit
 from .recipes.models import (
@@ -256,6 +257,7 @@ class AIRecipeBuilder:
         cooking_mode: str = "A",
         shelf_items: Optional[List[str]] = None,
         cuisine_context: Optional[List[Dict[str, Any]]] = None,
+        dish_seed: Optional[str] = None,
     ) -> List[AIRecipeSuggestion]:
         """Generate 4 recipe suggestions from AI.
         
@@ -301,6 +303,7 @@ class AIRecipeBuilder:
             cooking_mode=cooking_mode,
             shelf_items=shelf_items or [],
             cuisine_context=cuisine_context,
+            dish_seed=dish_seed,
         )
         
         # Call OpenAI via conversation integration
@@ -529,6 +532,7 @@ class AIRecipeBuilder:
         cooking_mode: str = "A",
         shelf_items: Optional[List[str]] = None,
         cuisine_context: Optional[List[Dict[str, Any]]] = None,
+        dish_seed: Optional[str] = None,
     ) -> str:
         """Build prompt for recipe suggestions.
         
@@ -661,6 +665,18 @@ class AIRecipeBuilder:
                 "signature ingredients; do NOT quote it as a block):\n"
                 + "\n".join(cuisine_context_lines)
             )
+
+        # C3: a named dish is a seed, not a requirement — it steers the
+        # suggestion towards something recognisable without overriding the
+        # compulsory ingredients or a dietary restriction.
+        dish_seed_directive = ""
+        if dish_seed:
+            seed = " ".join(str(dish_seed).split())[:120]
+            dish_seed_directive = (
+                f"\nDISH SEED: the user wants to cook: {seed}. Follow that dish's own "
+                "character in the name and the ingredients. It is a hint, not a rule — "
+                "compulsory ingredients and dietary restrictions still win."
+            )
         
         # --- Phase 8a: Compulsory ingredients directive ---
         compulsory_directive = ""
@@ -715,7 +731,7 @@ Available ingredients: {', '.join(all_ingredients)}
 Also assume basic staples are available: cooking oil, butter, salt, black pepper, sugar, vinegar.
 Cooking style: {cooking_style.replace('_', ' ')}
 Servings: {servings}
-Complexity level: {complexity_desc}{cuisine_hint}{cuisine_context_directive}{restrictions}{time_constraint}
+Complexity level: {complexity_desc}{cuisine_hint}{cuisine_context_directive}{dish_seed_directive}{restrictions}{time_constraint}
 {ingredient_ceiling_rule}
 {cooking_time_honesty_rule}
 Available kitchen equipment:
@@ -858,6 +874,8 @@ Make the recipes diverse in cooking methods, flavors, and cuisines.
         language_directive = self._build_language_directive(language, measurement_system)
 
         cut_directive = cut_context_directive(cut_context, language)
+        if cut_directive:
+            cut_directive += method_digest_directive(cut_context)
         prompt = f"""You are a professional chef. Please provide the complete, detailed recipe for:
 {primary_appliance_directive}{language_directive}{cut_directive}
 Recipe Name: {suggestion.name}

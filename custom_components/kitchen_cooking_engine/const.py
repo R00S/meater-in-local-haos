@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.6.6 - an AI recipe with a cut cooks on the probe at the cut's band (A4)
+Last Change: v0.10.6.7 - method research, researched recipes, dish seeds, occasions, cuisine order (A2/A3/B3/B4/B5/C3)
 """
 
 DOMAIN = "kitchen_cooking_engine"
@@ -17,7 +17,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "42f1c8d666"
+PANEL_VERSION = "be33321f03"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"
