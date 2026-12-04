@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.5.2 - Cuisine notes_sv is documented, printed and tested
+Last Change: v0.10.5.3 - Doneness temps are per cut + per method leaf override
 """
 
 DOMAIN = "kitchen_cooking_engine"
@@ -17,7 +17,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "2c466b002f"
+PANEL_VERSION = "53871c8439"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

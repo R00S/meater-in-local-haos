@@ -1,7 +1,7 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.5.2 - Cuisine notes_sv is documented, printed and tested
+Last Change: v0.10.5.3 - Doneness temps are per cut + per method leaf override
 
 A HACS-compatible integration that provides guided cooking functionality
 for Home Assistant, working with any temperature sensor.
@@ -57,6 +57,7 @@ from .const import (
     SERVICE_START_SIMPLE_PROBE_COOK,
 )
 from .api import async_register_api
+from .generate_frontend_data import merge_doneness_targets
 
 _LOGGER = logging.getLogger(__name__)
 
@@ -168,6 +169,14 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
                         result["rest_time_max"] = mdata["rest_time_max"]
                     if mdata.get("carryover_temp_c") is not None:
                         result["carryover_temp_c"] = mdata["carryover_temp_c"]
+                    # Doneness bands: the cut file states the served target, the
+                    # leaf may restate only the levels where this method differs.
+                    leaf_doneness = mdata.get("doneness")
+                    if leaf_doneness:
+                        doneness_temps = merge_doneness_targets(
+                            doneness_temps, leaf_doneness
+                        )
+                        result["doneness_temps"] = doneness_temps
             except OSError:
                 pass
 
@@ -179,7 +188,7 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.10.5.2"
+__version__ = "0.10.5.3"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"

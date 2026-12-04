@@ -262,5 +262,29 @@ class CatalogLocalizationTests(unittest.TestCase):
                 self.assertEqual(methods - set(translations["cooking_methods"]), set())
 
 
+    def test_doneness_temperatures_are_per_cut(self) -> None:
+        """Pork "medium" is 63 °C, beef "medium" 60 °C — one global table cannot hold both."""
+        cuts = {}
+        for category in self.tree.values():
+            for meat in category.get("meats", []):
+                for cut_type in meat.get("cutTypes", []):
+                    for cut in cut_type.get("cuts", []):
+                        cuts[cut["id"]] = cut
+
+        self.assertEqual(
+            cuts["pork_chop"]["doneness_targets"]["medium"]["target_c"], 63
+        )
+        self.assertEqual(
+            cuts["ribeye_steak"]["doneness_targets"]["medium"]["target_c"], 60
+        )
+
+        # The global table keeps labels/icons only: no temperature may live there,
+        # otherwise the first cut parsed would win for every other cut.
+        for name, option in self.doneness.items():
+            with self.subTest(doneness=name):
+                self.assertNotIn("temp_c", option)
+                self.assertNotIn("temp_f", option)
+
+
 if __name__ == "__main__":
     unittest.main()

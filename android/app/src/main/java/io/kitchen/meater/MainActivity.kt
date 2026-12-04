@@ -84,9 +84,11 @@ class MainActivity : ComponentActivity() {
                                 // names and rest time from CookingDataRepository.
                                 val cut = cookingRepo.findCutById(cutId)
                                 val category = cookingRepo.findCategoryIdByCutId(cutId)
-                                val donenessOption = cookingRepo.doneness[doneness]
+                                // The cut's own band, never a global per-doneness table:
+                                // pork "medium" (63 °C) and beef "medium" (60 °C) differ.
                                 val targetTempC = customTempC
-                                    ?: donenessOption?.tempC
+                                    ?: cut?.methodOverrides?.get(cookingMethod)?.get(doneness)?.tempC
+                                    ?: cut?.donenessTargets?.get(doneness)?.tempC
                                     ?: cut?.usdaSafeC
                                     ?: 70
                                 viewModel.startCooking(

@@ -1221,12 +1221,32 @@ class KitchenCookingPanel extends LitElement {
       }));
     }
     
-    // Fall back to doneness array with lookup from donenessOptions
+    // Fall back to doneness array, merging the global label/icon table with this cut's
+    // own temperature bands. The temperatures live per cut (doneness_targets) because the
+    // global table has a single entry per doneness name — pork "medium" is 63 °C, beef 60 °C.
     if (!cut.doneness) return [];
     const donenessOptions = this._getDonenessOptions();
     return cut.doneness.map(d => {
-      const opt = donenessOptions[d];
-      return opt ? { ...opt, value: d } : null;
+      const base = donenessOptions[d];
+      const target = this._methodDonenessTarget(d);
+      if (!base && !target) return null;
+      const option = base
+        ? { ...base }
+        : {
+            value: d,
+            name: d.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase()),
+            icon: this._getDonenessIcon(d),
+          };
+      if (target) {
+        option.temp_c = target.target_c;
+        option.temp_f = target.target_f;
+        option.min_c = target.min_c;
+        option.min_f = target.min_f;
+        option.max_c = target.max_c;
+        option.max_f = target.max_f;
+        option.usda_safe = target.usda_safe;
+      }
+      return { ...option, value: d };
     }).filter(Boolean);
   }
 
@@ -1289,10 +1309,29 @@ class KitchenCookingPanel extends LitElement {
       }
     }
     
-    // Fall back to global doneness options
-    const donenessOptions = this._getDonenessOptions();
-    const option = donenessOptions[donenessValue];
-    return option ? { c: option.temp_c, f: option.temp_f } : null;
+    // The cut's own band wins over anything global; the selected method's
+    // leaf may restate the levels where that method differs.
+    const perCut = this._methodDonenessTarget(donenessValue);
+    if (perCut && perCut.target_c !== null && perCut.target_c !== undefined) {
+      return { c: perCut.target_c, f: perCut.target_f };
+    }
+
+    return null;
+  }
+
+  _methodDonenessTarget(donenessName) {
+    // Inheritance model: the cut file states the served band for the cut, and the
+    // method leaf (method_overrides[method].doneness) only restates what differs
+    // for that method. Values the leaf omits come from the cut unchanged.
+    const cut = this._getSelectedCutData();
+    if (!cut) return null;
+    const base = cut.doneness_targets && cut.doneness_targets[donenessName];
+    const methodOverrides = cut.method_overrides && this._selectedMethod &&
+      cut.method_overrides[this._selectedMethod];
+    const override = methodOverrides && methodOverrides.doneness &&
+      methodOverrides.doneness[donenessName];
+    if (!base && !override) return null;
+    return { ...(base || {}), ...(override || {}) };
   }
 
   _switchDataSource(source) {

@@ -98,7 +98,7 @@ No dish is ever claimed to belong to a cut unless a cut file says so itself.
 
 ---
 
-# Part 2 — The plan: A1, A2, A3, A4, A7, B1, B5, C1, C3
+# Part 2 — The plan: A1, A2, A3, A4, A5, A6, A7, B1, B4, B5, C1, C3
 
 ## 2.0 Architecture decision (applies to everything below)
 
@@ -117,16 +117,37 @@ except the two small optional fields in the cuisine files (P3, P4).
 
 ## 2.1 Prerequisites (shared work, in this order)
 
-**P1 — per-cut doneness targets in `EXP_TREE`** (fixes a real bug on the way)
-`build_experimental_tree()` currently keeps doneness *names* per cut but the temperatures land
-in the global `EXP_DONENESS_OPTIONS` on a first-seen-wins basis: `pork_chop.md` says
-`medium: 63 °C`, `ribeye_steak.md` says `medium: 60 °C`, and whichever file is parsed first
-wins for all cuts in the generated tree. (`_getAvailableDoneness()` prefers a live API
-`temperature_ranges` when the loaded cut carries one, but the tree path has no such data.) Emit `doneness_targets: {medium: 63, well_done: 71}` on each cut object
-(from that cut's own file) and let the panel prefer it over the global table.
-*Files:* `generate_frontend_data.py` (`build_experimental_tree`, the `cut_obj` block),
-`www/panel-class-template.js` (`_getAvailableDoneness`, the doneness label lookup).
-*Acceptance:* pork chop shows 63 °C medium, ribeye 60 °C, and the existing gate/tests stay green.
+**P1 — per-cut doneness targets + per-method leaf overrides** — **done in v0.10.5.3**
+
+`build_experimental_tree()` kept doneness *names* per cut while the temperatures landed in the
+global `EXP_DONENESS_OPTIONS` first-seen-wins: `pork_chop.md` says `medium: 63 °C`,
+`ribeye_steak.md` says `medium: 60 °C`, and whichever file was parsed first won for every other
+cut in the generated tree. That collapse reached the panel's doneness list and cook target **and**
+the Android app's cook target; HA's `start_cook` path reads the cut file per cut, so the two paths
+disagreed.
+
+The fix keeps one owner per value and layers inheritance on top — the model this plan now assumes:
+
+1. every cut in `EXP_TREE` carries `doneness_targets` built from **that cut's own file**; the
+   global `EXP_DONENESS_OPTIONS` no longer carries temperatures at all (labels, icons and the
+   safety level only), so nothing can win "first seen";
+2. a method leaf may restate the levels where **that method** differs, as a sparse `doneness:`
+   list in its `KCE:CUT_METHOD` tag (a pull temperature rather than the served target). The
+   generator emits only those restated levels as `method_overrides[method].doneness`, and the
+   panel, HA and Android merge them over the cut's band
+   (`_methodDonenessTarget()` / `merge_doneness_targets()` / `Cut.methodOverrides`). Everything
+   the leaf omits is inherited unchanged. No leaf states one today (0 of 555), so this layer is
+   inert until research justifies it — but the seam exists and is tested.
+
+*Files:* `generate_frontend_data.py` (`build_experimental_tree`, `merge_doneness_targets`),
+`__init__.py` (`_get_exp_cut_data`), `www/panel-class-template.js` (`_getAvailableDoneness`,
+`_getTargetTempForDoneness`, `_methodDonenessTarget`), `CookingDataRepository.kt`
+(`Cut.donenessTargets`, `Cut.methodOverrides`), `MainActivity.kt`, `CutSelectionScreen.kt`,
+`docs/USER_GUIDE.md`.
+
+*Acceptance:* pork chop shows 63 °C medium, ribeye 60 °C; `tests/test_doneness_overrides.py`
+proves inheritance + sparse overlay; `test_catalog_localization.py` asserts no temperature in the
+global table; panel, HA and Android all resolve the same number.
 
 **P2 — `AI_CUT_DIGESTS`** (bounded digest per cut × method)
 For each cut method leaf, emit `{pull_c, rest_c, technique: [≤3 short sentences], source:
@@ -325,48 +346,105 @@ lax, Jansson…) beside the ingredient grid; tapping one adds a seed line to the
 `description`; unseeded requests unchanged. **Effort** M. **Risk** medium: seeds must not
 override compulsory ingredients or dietary restrictions — they are a hint, not a requirement.
 
-## 2.11 Sequence
+## 2.11 A5 — canonical method ids in the prompt
+
+**Goal.** The model names a method id the catalogue actually supports.
+
+**Flow.** A1's cut slice already carries `supported_methods`. Send that list in the detail prompt
+and ask for `method` from it; the server drops an unknown id (leaves the field empty) exactly like
+an unknown cut. The canonical list is the slice itself — no hand-kept method registry anywhere.
+
+**Files.** panel (send `supported_methods` with the cut slice), builder
+(`_build_detail_prompt`), `api.py` (pass-through).
+
+**Acceptance.** A `pan_sear` returned for a cut whose `methods:` does not list it is dropped and
+the UI says "not in the catalogue"; a listed method passes through unchanged. A request without
+the slice behaves exactly as today. **Effort** S. **Risk** low.
+
+## 2.12 A6 — cut picker in the AI wizard
+
+**Goal.** The user can name the cut even when a cuisine is the focus.
+
+**Flow.** A wizard step reusing `AI_PROTEIN_SUBCATS`: category → species → cut, with a
+"skip / let the AI choose" option so nothing is forced. A chosen cut fills A1's `cut_slug`
+directly; the protein pills stay as the quick path. No generator change.
+
+**Files.** `www/panel-class-template.js` (the AI wizard render), `P5` payload field.
+
+**Acceptance.** Skipping the step produces the same request as today; picking ribeye sends
+`cut_slug: ribeye_steak` and the detail resolves its targets. **Effort** M. **Risk** medium:
+the wizard grows a step, and it must stay optional.
+
+## 2.13 B4 — dish → cut, owned by the cuisine file
+
+**Goal.** Let a cuisine say "köttbullar is made from ground pork" without anyone inventing it.
+
+**Flow.** *Not a table.* The fact lives in the cuisine file that owns the dish, as an optional
+`cuts:` list on the dish row (`{id: sv_kottbullar, kind: dish, cuts: [pork_ground]}`), and only
+rows that already state it carry it. `build_cuisine_data()` passes it through as
+`AI_CUISINE_DISH_CUTS`; a new test asserts every slug exists in `EXP_TREE` and that no row gains
+a cut the file did not state. The AI wizard may use it as a seed hint (C3), never as validation
+of a temperature.
+
+**Files.** cuisine files (content, incremental), generator (`build_cuisine_data`),
+`tests/test_cuisine_cut_refs.py` (new).
+
+**Acceptance.** With no `cuts:` in the files the constant is empty and nothing changes; an invalid
+slug fails the new test. **Effort** M. **Risk** medium — this is the one item that could recreate
+a second source of truth if the data were ever written outside the cuisine files, hence D2/D4.
+
+## 2.14 Rules from D and E that every slice follows
+
+| Rule | What it means concretely |
+|---|---|
+| **D1 — one join key** | Joins stay generator-only: `(cat == 'p') → subcat/base_id → cut slug prefix`, cut ids from `EXP_TREE`. |
+| **D2 — no hand-kept tables** | No `cuisine → cut` table, no dish→cut table outside the cuisine files, no duplicated temperature list outside the cut/leaf files. |
+| **D3 — generated, not committed** | Every new constant is emitted by the generator; the panel stays a build artifact. |
+| **D4 — the artifact boundary** | Adapters (panel, HA, Android) sit on generated constants; data never points the other way. |
+| **E2 — citations** | A2/A3 carry the leaf's own source into the prompt and the detail view, as each lands. |
+| **E3 — regression checks** | The gate plus one new test per slice; listed under Verification. |
+| **E4 — one owner per fact** | Cut files own cuts, doneness bands and methods; cuisine files own cuisine content and dish→cut facts; `i18n/*.json` owns labels; `catalog_metadata.json` owns icons and occasions. |
+
+**E1** (`notes_sv` coverage) is **not** a plan item: it is content work tracked by the coverage
+line and its test. Content is added cuisine by cuisine, never bulk machine-translated.
+
+## 2.15 Sequence
 
 | Slice | Contains | Why this order | Estimate |
 |---|---|---|---|
-| 1 | P1 + B1 | Both are small, both fix/stop a real problem (global doneness table, cuisines invisible outside the wizard) | 1 release |
+| 1 | P1 + B1 | **Done:** v0.10.5.3 fixed the global doneness table (P1) and B1 still carries the cuisine join | shipped |
 | 2 | C1 + A7 | Pure prompt context, no new UI, immediately visible quality change | 1 release |
 | 3 | P2 + A2 | Digest builder is the biggest generator change; lands with the prompt block that uses it | 1–2 releases |
-| 4 | A1 + P5 + A4 | The correctness core: model stops inventing temperatures, recipe becomes cookable | 1–2 releases |
+| 4 | A1 + P5 + A4 + A5 | The correctness core: model stops inventing temperatures, recipe becomes cookable; A5 is the same prompt rework | 1–2 releases |
 | 5 | P3 + C3, then A3 | Dish seeds, then the "already researched" strip that reuses the same join | 1–2 releases |
 | 6 | P4 + B5 | Occasions, last, because it is content- and calendar-heavy | 1 release |
+| 7 | A6 + B4 | Both extend what the wizard knows about the chosen cut; A6 is UI-only, B4 content + a new test | 1–2 releases |
 
-## 2.12 What this plan deliberately does not change
+## 2.16 What this plan deliberately does not change
 
-- No cut file, doneness band or Swedish profile is edited; the files stay the only source.
+- No cut file, doneness band or Swedish profile is edited; the files stay the only source (B4 only adds an optional field to cuisine files that state a dish).
 - No new committed data file; every new constant is generated (D3).
-- No second parser at runtime (2.0), no `cut → cuisine` table (D2), no dish→cut claim (B4).
+- No second parser at runtime (2.0), no `cut → cuisine` table (D2), and no dish→cut claim outside the cuisine file that owns it (B4, D2/D4).
 - The panel stays a git-ignored artifact; only summaries are embedded (D4).
 - USDA/Livsmedelsverket rules are untouched: A1 resolves to *the cut file's* number, never to a
   number the model or the prompt invents.
 
-## 2.13 Verification per slice
+## 2.17 Verification per slice
 
 Existing: `python3 scripts/check_swedish_profiles.py` (0 errors) and
-`python3 -m unittest discover -s tests` (30 today) on every slice, plus a live install on the
+`python3 -m unittest discover -s tests` (35 today) on every slice, plus a live install on the
 owner's instance with the usual panel/`system_log`/`start_cook` checks.
-New tests by slice: P1 per-cut targets (pork 63 ≠ beef 60), P2 digest values appear verbatim
+New tests by slice: P1 per-cut targets (pork 63 ≠ beef 60) + `test_doneness_overrides.py` (leaf inherit/restate) — both live, P2 digest values appear verbatim
 in their leaf, C1/A7 prompt block present only when the data is sent, A1 override + flagged
 unknown cut, A4 disabled button without a cut, B1 join result for a known cut, P4 occasion ids
-exist in all three i18n files.
+exist in all three i18n files; A5 unknown method dropped; A6 skip leaves the request unchanged; B4 every
+`cuts:` slug exists in `EXP_TREE`.
 
 ---
 
 # Part 3 — Documented as future possibilities (not planned now)
 
 Each entry: what it is, what it needs, why it waits.
-
-**A5 — canonical method ids.** Prompt block + validation list. Waits for slice 4, where the
-detail prompt is already being reworked for A1 (do them together).
-
-**A6 — cut picker in the wizard.** New wizard step reusing `AI_PROTEIN_SUBCATS`. Waits because
-A1 can work without it (model picks from a list), and the UI decision — mandatory step or an
-"advanced" toggle — should be made with the wizard's north star in hand, not in a data release.
 
 **A8 — flag temperature contradictions.** Compare the model's probe target with the cut's band
 and show the disagreement. Depends on A1 (same lookup); a natural follow-up once A1 exists.
@@ -377,10 +455,6 @@ to label the "already researched" strip.
 
 **B3 — cuisine filter in the MEATER tree.** Needs navigation design, not data. Biggest UX
 decision in the catalogue; revisit when the MEATER path gets its next redesign.
-
-**B4 — dish → cut mapping.** Rejected on principle. Kept here only so it is not re-proposed:
-the fact does not exist in any source file, and inventing it is the defect this repository has
-spent three releases removing.
 
 **B6 — related cuts from the same cuisine.** Trivial once B1 exists (same join, different
 query); waiting only for a place to put it that is not clutter.
@@ -393,9 +467,6 @@ around them"); no separate work.
 
 **C5 — `notes_sv` / `name_da` coverage.** Content, cuisine by cuisine. E1's coverage line and
 E3's test are in place so the gap stays visible.
-
-**D1–D4.** Not work items but rules for every future slice: one join key, no hand-kept mapping,
-generated not committed, respect the artifact boundary.
 
 **E1 — `notes_sv` backlog.** Start with the signature rows of the ten most-used cuisines if it
 is done at all; never bulk machine translation.
@@ -414,7 +485,7 @@ source, the detail view can print it.
 
 | # | Idea | Value | Effort | Second source of truth |
 |---|---|---|---|---|
-| A1 | Cut-file target temperature in AI recipes | high | M | none |
+| A1 | Cut-file target temperature in AI recipes | high | M | none (P1 shipped in 0.10.5.3) |
 | A2 | Method research digest in the prompt | high | M–L | none |
 | A3 | Researched recipes as known suggestions | medium | S–M | none |
 | A4 | AI recipe → MEATER cook loop | high | M | none |
@@ -423,12 +494,12 @@ source, the detail view can print it.
 | B5 | Occasions | medium | M | none (field in the file) |
 | C1 | Cuisine content in the prompt | high | S | none |
 | C3 | Dish names as seeds | medium | M | low (flag in the file) |
-| A5 | Canonical method ids | medium | S | none |
-| A6 | Cut picker in the wizard | high | M | none |
+| A5 | Canonical method ids | medium | S | none (planned §2.11) |
+| A6 | Cut picker in the wizard | high | M | none (planned §2.12) |
 | A8 | Flag contradictions | medium | S | none |
 | B2 | `cuisine:` per source recipe | medium | M (content) | none |
 | B3 | Cuisine filter in MEATER | medium | L (design) | none |
-| B4 | Dish → cut mapping | — | — | **rejected** |
+| B4 | Dish → cut mapping | medium | M | low (owned by the cuisine file; planned §2.13) |
 | B6 | Related cuts | medium | S | none |
 | C2 | Ingredient notes in the prompt | high | S | none |
 | C4 | Grade/rating as prompt priority | medium | S | none |

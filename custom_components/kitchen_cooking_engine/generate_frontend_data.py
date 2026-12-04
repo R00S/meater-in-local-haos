@@ -38,6 +38,57 @@ def get_cet_timestamp():
     return now_cet.strftime("%d %b %Y, %H:%M CET")
 
 
+def _iter_doneness_overrides(overrides):
+    """Yield doneness override entries as dicts.
+
+    A method leaf states its overrides as a list of dicts (the same shape as the
+    cut's ``doneness:`` list). Generated data stores the same sparse overlay as a
+    ``{doneness_name: {fields}}`` map, so accept both.
+    """
+    if isinstance(overrides, dict):
+        for name, fields in overrides.items():
+            if isinstance(fields, dict):
+                yield {"name": name, **fields}
+    elif isinstance(overrides, list):
+        for entry in overrides:
+            if isinstance(entry, dict):
+                yield entry
+
+
+_DONENESS_OVERRIDE_FIELDS = (
+    ("target_c", "target_c"),
+    ("target_f", "target_f"),
+    ("min_c", "min_c"),
+    ("min_f", "min_f"),
+    ("max_c", "max_c"),
+    ("max_f", "max_f"),
+)
+
+
+def merge_doneness_targets(base: dict, overrides) -> dict:
+    """Layer a method leaf's sparse ``doneness`` list over the cut's own bands.
+
+    The cut file is the single home for the values it states. A method leaf
+    inherits them and only restates the doneness levels/fields where *this* method
+    differs (e.g. a grill pull temperature instead of the served target). Values
+    the leaf omits stay exactly as the cut states them.
+    """
+    if not overrides:
+        return base
+    merged = {name: dict(band) for name, band in base.items()}
+    for entry in _iter_doneness_overrides(overrides):
+        d_name = entry.get("name")
+        if not d_name:
+            continue
+        band = merged.setdefault(d_name, {})
+        for src, dst in _DONENESS_OVERRIDE_FIELDS:
+            if entry.get(src) is not None:
+                band[dst] = entry[src]
+        if entry.get("usda_safe") is not None:
+            band["usda_safe"] = bool(entry["usda_safe"])
+    return merged
+
+
 def recipe_to_js(recipe):
     """Convert a NinjaCombiRecipe to JS object format."""
     phases_js = []
@@ -706,8 +757,12 @@ def build_experimental_tree(base_dir):
             if not (category and meat and cut_type_name):
                 continue
 
-            # Collect doneness option definitions
+            # Collect doneness option definitions.
+            # Temperatures are per cut: each cut file states its own target/min/max bands,
+            # so they are emitted on the cut (doneness_targets) and NOT in the global table
+            # below — the global table keeps only labels, icons and the safety level.
             doneness_keys = []
+            cut_doneness = {}
             for d in doneness_list:
                 if not isinstance(d, dict):
                     continue
@@ -715,8 +770,17 @@ def build_experimental_tree(base_dir):
                 if not d_name:
                     continue
                 doneness_keys.append(d_name)
+                target_c = d.get("target_c")
+                cut_doneness[d_name] = {
+                    "target_c": target_c,
+                    "target_f": d.get("target_f"),
+                    "min_c": d.get("min_c"),
+                    "min_f": d.get("min_f"),
+                    "max_c": d.get("max_c"),
+                    "max_f": d.get("max_f"),
+                    "usda_safe": bool(d.get("usda_safe", False)),
+                }
                 if d_name not in exp_doneness:
-                    target_c = d.get("target_c")
                     if d.get("usda_safe"):
                         safety_level = "safe"
                     elif target_c is not None and target_c < 52:
@@ -730,8 +794,6 @@ def build_experimental_tree(base_dir):
                         "name": d_name.replace("_", " ").title(),
                         "icon": _DONENESS_ICONS.get(d_name, "🔥"),
                         "description": None,
-                        "temp_c": target_c,
-                        "temp_f": d.get("target_f"),
                         "safety_level": safety_level,
                     }
                     if d.get("name_sv"):
@@ -793,6 +855,8 @@ def build_experimental_tree(base_dir):
                 "slug": slug,
                 "doneness": doneness_keys,
             }
+            if cut_doneness:
+                cut_obj["doneness_targets"] = cut_doneness
             if name_sv:
                 cut_obj["name_sv"] = name_sv
             if name_da:
@@ -879,6 +943,26 @@ def build_experimental_tree(base_dir):
                 override["rest_time_max"] = mdata["rest_time_max"]
             if mdata.get("carryover_temp_c") is not None:
                 override["carryover_temp_c"] = mdata["carryover_temp_c"]
+            leaf_doneness = mdata.get("doneness")
+            if isinstance(leaf_doneness, list) and leaf_doneness:
+                # Sparse by design: a leaf only lists the levels/fields where this
+                # method differs. Everything else is inherited from the cut file,
+                # which stays the single home for the values it states.
+                doneness_override = {}
+                for d_entry in leaf_doneness:
+                    if not isinstance(d_entry, dict) or not d_entry.get("name"):
+                        continue
+                    fields = {
+                        src: d_entry[src]
+                        for src, _dst in _DONENESS_OVERRIDE_FIELDS
+                        if d_entry.get(src) is not None
+                    }
+                    if d_entry.get("usda_safe") is not None:
+                        fields["usda_safe"] = bool(d_entry["usda_safe"])
+                    if fields:
+                        doneness_override[d_entry["name"]] = fields
+                if doneness_override:
+                    override["doneness"] = doneness_override
             if override:
                 method_override_map.setdefault(m_slug, {})[m_method] = override
 

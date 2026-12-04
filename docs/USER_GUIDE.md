@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.10.5.2 · Home Assistant 2024.1.0+
+> **Version:** 0.10.5.3 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -797,8 +797,23 @@ The required fields (`type`, `slug`, `method`, `name`, `category`, `meat`, `cut_
 | `rest_time_min` | *(optional)* Minimum resting time in minutes for this method (overrides the cut default). |
 | `rest_time_max` | *(optional)* Maximum resting time in minutes for this method (overrides the cut default). |
 | `carryover_temp_c` | *(optional)* Expected carryover rise in °C for this method (e.g. braising has less carryover than high-heat pan sear). |
+| `doneness` | *(optional)* Doneness levels where **this method** differs from the cut (sparse overlay, same fields as the cut's `doneness:` list). Anything omitted is inherited from the cut file. |
 
 For example, a braise file might set `rest_time_min: 0` and `carryover_temp_c: 1` because slow-cooked meat rests in the braising liquid and carries over very little. A hot pan-sear might set `carryover_temp_c: 4`.
+
+Doneness bands follow the same inheritance rule. The cut file states the served target and its
+min/max band per level; a method leaf only lists the levels where that method differs — typically
+a pull temperature, because the cut's target is what is served after carryover. For example:
+
+```markdown
+doneness:
+  - name: medium_rare
+    target_c: 52
+    target_f: 126
+```
+
+The panel and the Android app merge that over the cut's own `medium_rare` band, so the values the
+leaf does not restate keep the cut's numbers. HA's `start_cook` service does the same.
 
 The remaining file structure:
 
