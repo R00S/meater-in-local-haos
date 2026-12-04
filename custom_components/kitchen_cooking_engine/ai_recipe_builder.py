@@ -30,6 +30,7 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.components import conversation
 
+from .ai_cut_context import allowed_method, cut_context_directive, cut_target_band, normalize_cut_context
 from .ai_prompt_context import cuisine_focus_lines
 from .temperature_units import celsius_to_fahrenheit
 from .recipes.models import (
@@ -140,6 +141,8 @@ class AIRecipeDetail:
     use_probe: bool = False
     target_temp_c: Optional[int] = None
     target_temp_f: Optional[int] = None
+    doneness: Optional[str] = None
+    cooking_method: Optional[str] = None
     servings: int = 4
     prep_time_minutes: int = 0
 
@@ -332,6 +335,7 @@ class AIRecipeBuilder:
         servings: int = 4,
         language: str = "en",
         measurement_system: str = "us",
+        cut_context: Optional[Dict[str, Any]] = None,
     ) -> Optional[AIRecipeDetail]:
         """Get detailed recipe for a suggestion.
         
@@ -346,6 +350,7 @@ class AIRecipeBuilder:
             servings: Number of servings requested by the user
             language: UI language code ('en', 'sv', 'da')
             measurement_system: Measurement system ('se', 'dk', 'uk', 'us')
+            cut_context: The selected cut's own slice (A1/A5/A7)
         
         Returns:
             Detailed recipe with instructions
@@ -368,6 +373,7 @@ class AIRecipeBuilder:
             servings=servings,
             language=language,
             measurement_system=measurement_system,
+            cut_context=normalize_cut_context(cut_context),
         )
         
         # Call OpenAI
@@ -375,7 +381,9 @@ class AIRecipeBuilder:
             self._set_status("")  # clear any stale status from a previous call
             response = await self._call_openai(prompt, language)
             self._set_status("✅ Recipe details received — processing...")
-            detail = self._parse_recipe_detail(response, suggestion)
+            detail = self._parse_recipe_detail(
+                response, suggestion, normalize_cut_context(cut_context)
+            )
             
             # Cache the detail
             self._session_recipes[suggestion_id] = detail
@@ -787,6 +795,7 @@ Make the recipes diverse in cooking methods, flavors, and cuisines.
         servings: int = 4,
         language: str = "en",
         measurement_system: str = "us",
+        cut_context: Optional[Dict[str, Any]] = None,
     ) -> str:
         """Build prompt for detailed recipe.
         
@@ -847,8 +856,9 @@ Make the recipes diverse in cooking methods, flavors, and cuisines.
         # Phase 7: Language and measurement system directives for AI
         language_directive = self._build_language_directive(language, measurement_system)
 
+        cut_directive = cut_context_directive(cut_context, language)
         prompt = f"""You are a professional chef. Please provide the complete, detailed recipe for:
-{primary_appliance_directive}{language_directive}
+{primary_appliance_directive}{language_directive}{cut_directive}
 Recipe Name: {suggestion.name}
 Description: {suggestion.description}
 Main Ingredients: {', '.join(suggestion.main_ingredients)}
@@ -909,6 +919,7 @@ Format your response as JSON:
     }}
   ],
   "use_probe": true,
+  "method": "one of the cut's own method ids",
   "target_temp_c": 74,
   "target_temp_f": 165,
   "prep_time_minutes": 15,
@@ -1675,6 +1686,16 @@ temperature fields numeric. Translate only human-facing strings, including phase
                 else data.get("target_temp_f")
             )
 
+            # A1: the cut's own band wins over the model's number.
+            # A5: a method id the cut's files do not publish is dropped.
+            doneness = None
+            band = cut_target_band(cut_context)
+            if band:
+                target_temp_c = band["target_temp_c"]
+                target_temp_f = band["target_temp_f"]
+                doneness = band.get("doneness")
+            cooking_method = allowed_method(cut_context, data.get("method"))
+
             detail = AIRecipeDetail(
                 suggestion=suggestion,
                 ingredients=data.get("ingredients", []),
@@ -1685,6 +1706,8 @@ temperature fields numeric. Translate only human-facing strings, including phase
                 use_probe=data.get("use_probe", False),
                 target_temp_c=target_temp_c,
                 target_temp_f=target_temp_f,
+                doneness=doneness,
+                cooking_method=cooking_method,
                 servings=data.get("servings", 4),
                 prep_time_minutes=data.get("prep_time_minutes", 0),
             )

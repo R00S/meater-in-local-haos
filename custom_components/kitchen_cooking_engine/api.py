@@ -874,6 +874,7 @@ class AIRecipeDetailView(HomeAssistantView):
                 servings=data.get("servings", 4),
                 language=data.get("language", "en"),
                 measurement_system=data.get("measurement_system", "us"),
+                cut_context=data.get("cut_context"),
             )
             
             if not detail:

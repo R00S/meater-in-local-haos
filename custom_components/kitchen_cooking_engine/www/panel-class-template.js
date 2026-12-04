@@ -7733,6 +7733,45 @@ class KitchenCookingPanel extends LitElement {
   }
 
   /**
+   * Plan A6 (lite): the slice the server needs to pin a recipe to a cut.
+   *
+   * A pure join over data the generator already emits — the cut's slug and
+   * name, the selected doneness's band (the cut file owns it, A1), the method
+   * ids the cut's own recipe files publish (RECIPE_INDEX, A5) and, for Swedish
+   * output, the cut's own Swedish profile (CUT_PROFILES_SV, A7). No new
+   * constant and no hand-kept mapping; no cut selected returns null.
+   */
+  _buildCutContext() {
+    const cut = this._getSelectedCutData ? this._getSelectedCutData() : null;
+    if (!cut) return null;
+    const slug = cut.recipe_slug || cut.slug || cut.id || '';
+    if (!slug) return null;
+
+    const doneness = this._selectedDoneness || cut.recommended_doneness || cut.recommendedDoneness || null;
+    const temps = doneness ? this._getTargetTempForDoneness(doneness) : null;
+
+    let methods = [];
+    if (typeof RECIPE_INDEX !== 'undefined' && RECIPE_INDEX[slug]) {
+      methods = Object.keys(RECIPE_INDEX[slug]).filter(m => m !== 'overview');
+    }
+
+    let profile = '';
+    if (this._language === 'sv' && typeof CUT_PROFILES_SV !== 'undefined') {
+      profile = CUT_PROFILES_SV[slug] || '';
+    }
+
+    return {
+      slug: slug,
+      name: this._localizedField(cut, 'name', '', cut.name),
+      doneness: doneness,
+      target_temp_c: temps ? temps.c : null,
+      target_temp_f: temps ? temps.f : null,
+      methods: methods,
+      profile_sv: profile,
+    };
+  }
+
+  /**
    * Phase 6: Generate AI recipes based on selections
    */
   async _generateAIRecipes() {
@@ -7898,6 +7937,7 @@ class KitchenCookingPanel extends LitElement {
           required_appliances: fullRecipe.required_appliances || []
         },
         appliance_ids: this._selectedAppliance ? [this._selectedAppliance.id] : [],
+        cut_context: this._buildCutContext(),
         main_appliance_id: this._selectedAppliance ? this._selectedAppliance.id : null,
         cooking_style: this._selectedCookingStyle || 'quick_and_easy',
         complexity: this._aiComplexity || 3,
@@ -8191,6 +8231,7 @@ class KitchenCookingPanel extends LitElement {
           required_appliances: recipe.required_appliances || []
         },
         appliance_ids: this._selectedAppliance ? [this._selectedAppliance.id] : [],
+        cut_context: this._buildCutContext(),
         main_appliance_id: this._selectedAppliance ? this._selectedAppliance.id : null,
         cooking_style: this._selectedCookingStyle || 'quick_and_easy',
         complexity: this._aiComplexity || 3,
