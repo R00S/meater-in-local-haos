@@ -282,7 +282,3 @@ GENERIC_PROTEIN_IDS = {
     "beef", "chicken", "pork", "fish", "lamb",
     "turkey", "duck", "goat", "veal", "venison", "rabbit",
 }
-
-# Cuisine-specific ingredient data has moved to www/cuisines/*.md (KCE:CUISINE files).
-# This dict is kept only for backward compatibility; the generator reads the markdown files.
-CUISINE_INGREDIENTS = {}

@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.5.0 - CHORES: 0.10.4.x closed, 0.10.5.x opened
+Last Change: v0.10.5.1 - The empty CUISINE_INGREDIENTS stub is gone
 """
 
 DOMAIN = "kitchen_cooking_engine"
