@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.7.0 - Rådjur and fasan in the game tree; new version line
+Last Change: v0.10.7.1 - Pheasant moved from game to poultry
 """
 
 DOMAIN = "kitchen_cooking_engine"
@@ -17,7 +17,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "efff8b92fb"
+PANEL_VERSION = "fa681ccf10"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"
