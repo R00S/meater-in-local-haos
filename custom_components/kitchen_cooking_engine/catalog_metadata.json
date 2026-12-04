@@ -1,0 +1,458 @@
+{
+  "_comment": "Hand-maintained catalog metadata. Cuts, methods, doneness options and temperatures live in www/recipes/**/*.md; this file only carries the labels, icons and colours that no cut file states. English labels are the canonical names from the cut files, so they are not repeated here: 'sv' and 'da' are translations, 'icon'/'color' are presentation.",
+  "categories": {
+    "beef": {
+      "icon": "🥩",
+      "color": "#8B0000",
+      "sv": "Nötkött",
+      "da": "Oksekød"
+    },
+    "pork": {
+      "icon": "🐷",
+      "color": "#FFB6C1",
+      "sv": "Fläskkött",
+      "da": "Svinekød"
+    },
+    "poultry": {
+      "icon": "🍗",
+      "color": "#FFD700",
+      "sv": "Fågel",
+      "da": "Fjerkræ"
+    },
+    "fish": {
+      "icon": "🐟",
+      "color": "#4682B4",
+      "sv": "Fisk",
+      "da": "Fisk"
+    },
+    "lamb": {
+      "icon": "🐑",
+      "color": "#800020",
+      "sv": "Lamm",
+      "da": "Lammekød"
+    },
+    "game": {
+      "icon": "🦌",
+      "color": "#2F4F4F",
+      "sv": "Vilt",
+      "da": "Vildt"
+    },
+    "vegetables": {
+      "icon": "🥬",
+      "color": "#228B22",
+      "sv": "Grönsaker",
+      "da": "Grøntsager"
+    }
+  },
+  "meats": {
+    "alliums": {
+      "sv": "Lökväxter",
+      "da": "Løgfamilien"
+    },
+    "bison": {
+      "sv": "Bison",
+      "da": "Bison"
+    },
+    "buffalo": {
+      "sv": "Buffel",
+      "da": "Bøffel"
+    },
+    "chicken": {
+      "sv": "Kyckling",
+      "da": "Kylling"
+    },
+    "corn": {
+      "sv": "Majs",
+      "da": "Majs"
+    },
+    "cow": {
+      "sv": "Nöt",
+      "da": "Okse"
+    },
+    "cruciferous": {
+      "sv": "Kålväxter",
+      "da": "Kål"
+    },
+    "duck": {
+      "sv": "And",
+      "da": "And"
+    },
+    "eggplant": {
+      "sv": "Aubergine",
+      "da": "Aubergine"
+    },
+    "goat": {
+      "sv": "Get",
+      "da": "Ged"
+    },
+    "goose": {
+      "sv": "Gås",
+      "da": "Gås"
+    },
+    "green_vegetables": {
+      "sv": "Gröna grönsaker",
+      "da": "Grønne grøntsager"
+    },
+    "ground_poultry": {
+      "sv": "Fågelfärs",
+      "da": "Hakket fjerkræ"
+    },
+    "kangaroo": {
+      "sv": "Känguru",
+      "da": "Kænguru"
+    },
+    "lamb": {
+      "sv": "Lamm",
+      "da": "Lam"
+    },
+    "moose": {
+      "sv": "Älg",
+      "da": "Elg"
+    },
+    "mushrooms": {
+      "sv": "Svamp",
+      "da": "Svampe"
+    },
+    "mutton": {
+      "sv": "Får",
+      "da": "Fårekød"
+    },
+    "oily_fish": {
+      "sv": "Fet fisk",
+      "da": "Fed fisk"
+    },
+    "ostrich": {
+      "sv": "Struts",
+      "da": "Struds"
+    },
+    "peppers": {
+      "sv": "Paprika",
+      "da": "Peberfrugter"
+    },
+    "pig": {
+      "sv": "Gris",
+      "da": "Gris"
+    },
+    "quail": {
+      "sv": "Vaktel",
+      "da": "Vagtel"
+    },
+    "rabbit": {
+      "sv": "Kanin",
+      "da": "Kanin"
+    },
+    "reindeer": {
+      "sv": "Ren",
+      "da": "Rensdyr"
+    },
+    "root_vegetables": {
+      "sv": "Rotfrukter",
+      "da": "Rodfrugter"
+    },
+    "salmon": {
+      "sv": "Lax",
+      "da": "Laks"
+    },
+    "shellfish": {
+      "sv": "Skaldjur",
+      "da": "Skaldyr"
+    },
+    "squash": {
+      "sv": "Squash",
+      "da": "Squash"
+    },
+    "tomatoes": {
+      "sv": "Tomater",
+      "da": "Tomater"
+    },
+    "tuna": {
+      "sv": "Tonfisk",
+      "da": "Tun"
+    },
+    "turkey": {
+      "sv": "Kalkon",
+      "da": "Kalkun"
+    },
+    "venison": {
+      "sv": "Hjort",
+      "da": "Hjort"
+    },
+    "white_fish": {
+      "sv": "Vit fisk",
+      "da": "Hvid fisk"
+    },
+    "wild_boar": {
+      "sv": "Vildsvin",
+      "da": "Vildsvin"
+    }
+  },
+  "cut_types": {
+    "Alliums": {
+      "sv": "Lökväxter",
+      "da": "Løgfamilien"
+    },
+    "Bison": {
+      "sv": "Bison",
+      "da": "Bison"
+    },
+    "Braising Cuts": {
+      "sv": "Grytbitar",
+      "da": "Udskæringer til braisering"
+    },
+    "Breast": {
+      "sv": "Bröst",
+      "da": "Bryst"
+    },
+    "Buffalo": {
+      "sv": "Buffel",
+      "da": "Bøffel"
+    },
+    "Chops": {
+      "sv": "Kotletter",
+      "da": "Koteletter"
+    },
+    "Chops & Tenderloin": {
+      "sv": "Kotletter & Filé",
+      "da": "Koteletter og mørbrad"
+    },
+    "Corn": {
+      "sv": "Majs",
+      "da": "Majs"
+    },
+    "Cruciferous": {
+      "sv": "Kålväxter",
+      "da": "Kål"
+    },
+    "Dark Meat": {
+      "sv": "Mörkt kött",
+      "da": "Mørkt kød"
+    },
+    "Duck": {
+      "sv": "And",
+      "da": "And"
+    },
+    "Eggplant": {
+      "sv": "Aubergine",
+      "da": "Aubergine"
+    },
+    "Goat": {
+      "sv": "Get",
+      "da": "Ged"
+    },
+    "Goose": {
+      "sv": "Gås",
+      "da": "Gås"
+    },
+    "Green Vegetables": {
+      "sv": "Grönsaker",
+      "da": "Grønne grøntsager"
+    },
+    "Ground": {
+      "sv": "Färs",
+      "da": "Hakket kød"
+    },
+    "Ham": {
+      "sv": "Skinka",
+      "da": "Skinke"
+    },
+    "Kangaroo": {
+      "sv": "Känguru",
+      "da": "Kænguru"
+    },
+    "Legs": {
+      "sv": "Ben"
+    },
+    "Moose": {
+      "sv": "Älg",
+      "da": "Elg"
+    },
+    "Mushrooms": {
+      "sv": "Svamp",
+      "da": "Svampe"
+    },
+    "Offal": {
+      "sv": "Innanmäte"
+    },
+    "Oily Fish": {
+      "sv": "Fet fisk",
+      "da": "Fed fisk"
+    },
+    "Ostrich": {
+      "sv": "Struts",
+      "da": "Struds"
+    },
+    "Other / Offal": {
+      "sv": "Övrigt / Innanmäte",
+      "da": "Andet / indmad"
+    },
+    "Peppers": {
+      "sv": "Paprika",
+      "da": "Peberfrugter"
+    },
+    "Quail": {
+      "sv": "Vaktel",
+      "da": "Vagtel"
+    },
+    "Rabbit": {
+      "sv": "Kanin",
+      "da": "Kanin"
+    },
+    "Reindeer": {
+      "sv": "Ren",
+      "da": "Rensdyr"
+    },
+    "Ribs": {
+      "sv": "Revben",
+      "da": "Ribben"
+    },
+    "Roasts": {
+      "sv": "Stekar",
+      "da": "Stege"
+    },
+    "Root Vegetables": {
+      "sv": "Rotfrukter",
+      "da": "Rodfrugter"
+    },
+    "Salmon": {
+      "sv": "Lax",
+      "da": "Laks"
+    },
+    "Shellfish": {
+      "sv": "Skaldjur",
+      "da": "Skaldyr"
+    },
+    "Squash": {
+      "sv": "Squash",
+      "da": "Squash"
+    },
+    "Steaks": {
+      "sv": "Biffar",
+      "da": "Bøffer"
+    },
+    "Tomatoes": {
+      "sv": "Tomater",
+      "da": "Tomater"
+    },
+    "Tuna": {
+      "sv": "Tonfisk",
+      "da": "Tun"
+    },
+    "Turkey": {
+      "sv": "Kalkon",
+      "da": "Kalkun"
+    },
+    "Venison": {
+      "sv": "Hjort",
+      "da": "Hjort"
+    },
+    "White Fish": {
+      "sv": "Vit fisk",
+      "da": "Hvid fisk"
+    },
+    "Whole": {
+      "sv": "Hel",
+      "da": "Hel"
+    },
+    "Wild Boar": {
+      "sv": "Vildsvin",
+      "da": "Vildsvin"
+    }
+  },
+  "doneness": {
+    "blodig": {
+      "icon": "🔴"
+    },
+    "braised_tender": {
+      "icon": "🐙"
+    },
+    "caramelized": {
+      "da": "Karamelliseret",
+      "icon": "🧅"
+    },
+    "charred": {
+      "da": "Let forkullet",
+      "icon": "🔥"
+    },
+    "confit": {
+      "da": "Confiteret",
+      "icon": "🦆"
+    },
+    "crisp_tender": {
+      "da": "Mør med bid",
+      "icon": "🥦"
+    },
+    "crispy": {
+      "da": "Sprød",
+      "icon": "🥓"
+    },
+    "dark_meat_optimal": {
+      "da": "Mørt mørkt kød",
+      "icon": "🍗"
+    },
+    "done": {
+      "da": "Færdigtilberedt",
+      "icon": "✓"
+    },
+    "genomstekt": {
+      "icon": "⚪"
+    },
+    "heated_through": {
+      "da": "Gennemvarmet",
+      "icon": "♨️"
+    },
+    "just_cooked": {
+      "da": "Netop tilberedt",
+      "icon": "🦐"
+    },
+    "leg_rendered": {
+      "da": "Lår med afsmeltet fedt",
+      "icon": "🦆"
+    },
+    "långkokt": {
+      "icon": "🍖"
+    },
+    "medium": {
+      "da": "Medium",
+      "icon": "🟡"
+    },
+    "medium_rare": {
+      "da": "Medium rare",
+      "icon": "🟠"
+    },
+    "medium_well": {
+      "da": "Medium well",
+      "icon": "🟤"
+    },
+    "pulled": {
+      "da": "Trevlemør",
+      "icon": "🍖"
+    },
+    "quick_sear": {
+      "icon": "⚡"
+    },
+    "rare": {
+      "da": "Rød",
+      "icon": "🔴"
+    },
+    "safe": {
+      "da": "Gennemstegt",
+      "icon": "✅"
+    },
+    "tender": {
+      "da": "Mør",
+      "icon": "🥔"
+    },
+    "thigh_optimal": {
+      "da": "Mørt lårkød",
+      "icon": "🍗"
+    },
+    "thigh_rendered": {
+      "da": "Lår med afsmeltet fedt",
+      "icon": "🦢"
+    },
+    "well_done": {
+      "da": "Gennemstegt",
+      "icon": "⚪"
+    }
+  }
+}

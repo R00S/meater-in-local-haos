@@ -6,6 +6,7 @@ import importlib.util
 import json
 import re
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -14,7 +15,6 @@ ROOT = Path(__file__).resolve().parents[1]
 COMPONENT_DIR = ROOT / "custom_components" / "kitchen_cooking_engine"
 RECIPE_DIR = COMPONENT_DIR / "www" / "recipes"
 I18N_DIR = COMPONENT_DIR / "i18n"
-GENERATED_PANEL = COMPONENT_DIR / "www" / "kitchen-cooking-panel.js"
 PANEL_TEMPLATE = COMPONENT_DIR / "www" / "panel-class-template.js"
 METHOD_STYLE_MAP_RE = re.compile(
     r"const MEATER_METHOD_TO_AI_STYLE = \{(.*?)\n\};",
@@ -77,7 +77,16 @@ class CatalogLocalizationTests(unittest.TestCase):
             cls.protein_labels_sv,
             cls.protein_labels_da,
         ) = cls.generator.build_ai_protein_subcategories(cls.tree)
-        cls.generated_panel = GENERATED_PANEL.read_text(encoding="utf-8")
+        # The panel JS is a build artifact, not a committed file: build it from
+        # the same sources the release does, into a temporary path.
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            panel_path = Path(tmp_dir) / "kitchen-cooking-panel.js"
+            assert cls.generator.regenerate_panel(
+                output_path=str(panel_path),
+                copy_android=False,
+                update_const_version=False,
+            )
+            cls.generated_panel = panel_path.read_text(encoding="utf-8")
 
     def test_canonical_cut_names_have_danish_parity(self) -> None:
         # 187 after ground_moose (Minced Moose) was added on 2026-10-26.
@@ -144,7 +153,7 @@ class CatalogLocalizationTests(unittest.TestCase):
         self.assertEqual(set(self.protein_labels_da), set(self.protein_subcats))
         self.assertTrue(all(self.protein_labels_da.values()))
 
-    def test_checked_in_panel_matches_catalog_sources(self) -> None:
+    def test_generated_panel_matches_catalog_sources(self) -> None:
         self.assertEqual(
             parse_generated_constant(self.generated_panel, "EXP_TREE"),
             self.tree,

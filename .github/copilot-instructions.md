@@ -16,15 +16,15 @@
 █       them, and do not add a Python copy of recipe data anywhere.            █
 █     → NEVER put cooking data in the JS template!                             █
 █                                                                              █
-█   AUTO-GENERATED (combines UI + data):                                       █
-█     → www/kitchen-cooking-panel.js ← DO NOT EDIT THIS DIRECTLY               █
+█   BUILD ARTIFACT (combines UI + data, NOT committed, git-ignored):          █
+█     → www/kitchen-cooking-panel.js ← generated, never edit, never commit    █
 █                                                                              █
 █   WORKFLOW:                                                                  █
 █   □ 1. Edit the appropriate SOURCE file (template.js OR www/recipes/*.md)   █
 █   □ 2. Run: python3 generate_frontend_data.py                                █
-█   □ 3. Commit ALL changed files                                              █
+█   □ 3. Commit the SOURCE files only (the panel is rebuilt, not committed)   █
 █                                                                              █
-█   The generator automatically keeps PANEL_VERSION in sync!                   █
+█   PANEL_VERSION is a hash of the generated panel, kept in const.py          █
 █                                                                              █
 ████████████████████████████████████████████████████████████████████████████████
 ```
@@ -114,9 +114,31 @@ This is a Home Assistant custom integration for kitchen temperature cooking (MEA
 | File | Purpose |
 |------|---------|
 | `www/panel-class-template.js` | **SOURCE OF TRUTH** - UI class code ONLY |
-| `www/kitchen-cooking-panel.js` | **AUTO-GENERATED** - DO NOT EDIT |
+| `catalog_metadata.json` | **SOURCE OF TRUTH** - the labels, icons and colours no cut file states (cut-type/meat/category names in sv/da). Cooking data never lives here |
+| `www/kitchen-cooking-panel.js` | **BUILD ARTIFACT** - generated, git-ignored, never committed |
 
 ---
+
+## Where data lives — and what is never committed
+
+`www/recipes/**/*.md` (cuts, methods, doneness, temperatures, recipes) and the
+cuisine files (AI cuisine and ingredient data) are the only places cooking data may
+exist. Everything below that is produced from them:
+
+| Artifact | Produced by | Committed? |
+|---|---|---|
+| `www/kitchen-cooking-panel.js` | `python3 generate_frontend_data.py` | **no** — git-ignored; CI builds it for the release zip, Home Assistant rebuilds it at startup |
+| `android/app/src/main/assets/kitchen-cooking-panel.js` and `.../recipes/` | same generator | **no** — git-ignored |
+| `PANEL_VERSION` in `const.py` | same generator (content hash) | yes — it is a cache-busting token, not data |
+
+`catalog_metadata.json` is the one hand-maintained catalogue file outside the recipe
+tree: it holds only the labels, icons and colours that no cut file states (category,
+meat and cut-type names in `sv`/`da`). English names come from the cut files, so they
+are not repeated there. Do not move catalog data into it.
+
+`python3 generate_frontend_data.py --clean` removes the generated artifacts again.
+The tests build the panel into a temporary directory, so a clean checkout passes
+without the artifact ever being written into the repo.
 
 ## Version Numbering
 
@@ -137,7 +159,7 @@ When bumping the version (e.g. from `0.5.1.0` to `0.5.1.1`):
 □ 2. __init__.py           → __version__ = "0.5.1.1"
 □ 3. __init__.py           → Last Change: v0.5.1.1 - <description>
 □ 4. const.py              → Last Change: v0.5.1.1 - <description>
-     (PANEL_VERSION is auto-incremented by generate_frontend_data.py)
+     (PANEL_VERSION is a hash of the generated panel, written by the generator)
 ```
 
 **Quick verification command:**
@@ -201,10 +223,13 @@ No automated tests exist - all testing is manual on real HAOS.
 1. ❌ Editing kitchen-cooking-panel.js directly (it gets overwritten!)
 2. ❌ Putting cooking data in panel-class-template.js (causes duplicates!)
 3. ❌ Forgetting to run generate_frontend_data.py after editing
-4. ❌ Forgetting to commit ALL changed files (template + generated + data)
-5. ❌ Using deprecated HA APIs (check HA 2024.1.0+ compatibility)
-6. ❌ **FABRICATING method/property names instead of reading the source code** (see Rule 1 below)
-7. ❌ **FABRICATING data mappings — mapping cuts to wrong species/cuts** (see Rule 2 below)
+4. ❌ Committing the generated panel — it is a build artifact; commit the sources
+   (`www/recipes/**/*.md`, `www/panel-class-template.js`, `catalog_metadata.json`)
+5. ❌ Adding a second copy of cooking data anywhere (a Python module, a JSON dump,
+   the panel itself); `www/recipes/**/*.md` is the only place for it
+6. ❌ Using deprecated HA APIs (check HA 2024.1.0+ compatibility)
+7. ❌ **FABRICATING method/property names instead of reading the source code** (see Rule 1 below)
+8. ❌ **FABRICATING data mappings — mapping cuts to wrong species/cuts** (see Rule 2 below)
 
 ---
 

@@ -38,3 +38,15 @@ comes first:
 - Before committing anything that touches a cut file, run
   `python3 scripts/check_swedish_profiles.py` (optionally with a category) and get 0 errors. Do not
   weaken the checker to pass it.
+
+## Generated files are not in the repo
+
+`www/kitchen-cooking-panel.js` is a build artifact and is git-ignored. Do not look for
+cooking data there and never commit it: `www/recipes/**/*.md` (cuts, methods, doneness,
+temperatures, recipes) and the cuisine files are the only sources. The generator builds
+the panel from them for the release zip, and the integration rebuilds it when Home
+Assistant starts; `python3 generate_frontend_data.py --clean` removes it again.
+
+`catalog_metadata.json` holds only the labels, icons and colours no cut file states
+(category, meat and cut-type names in Swedish and Danish). Cooking data must never be
+added there, and no data may be added to `generate_frontend_data.py`.

@@ -21,6 +21,7 @@ Usage:
 This will regenerate www/kitchen-cooking-panel.js with data from the backend.
 """
 
+import hashlib
 import json
 import re
 import sys
@@ -575,208 +576,62 @@ def build_recipe_index(base_dir, *, recipe_dir=None, url_prefix="recipes"):
     return recipe_index, cut_profiles, cut_profiles_sv, cut_method_profiles, recipe_titles
 
 
-# Category display data (icons/colours/translations). Which categories exist comes
-# from the KCE:CUT recipe files; this only adds display metadata.
+# Catalog labels, icons and colours. The domain data (cuts, methods, doneness
+# options, temperatures) lives in www/recipes/**/*.md; the strings and styling that
+# no cut file states live in catalog_metadata.json next to this module, so nothing
+# in this generator has to be edited to translate or re-group the catalog.
+_CATALOG_METADATA_FILE = os.path.join(
+    os.path.dirname(os.path.abspath(__file__)), "catalog_metadata.json"
+)
+
+
+def load_catalog_metadata():
+    """Read the hand-maintained catalog metadata (labels, icons, colours)."""
+    with open(_CATALOG_METADATA_FILE, encoding="utf-8") as handle:
+        return json.load(handle)
+
+
+_CATALOG_METADATA = load_catalog_metadata()
+
 _CATEGORY_META = {
-    "beef":       {"icon": "🥩", "color": "#8B0000", "name_sv": "Nötkött", "name_da": "Oksekød"},
-    "pork":       {"icon": "🐷", "color": "#FFB6C1", "name_sv": "Fläskkött", "name_da": "Svinekød"},
-    "poultry":    {"icon": "🍗", "color": "#FFD700", "name_sv": "Fågel", "name_da": "Fjerkræ"},
-    "fish":       {"icon": "🐟", "color": "#4682B4", "name_sv": "Fisk", "name_da": "Fisk"},
-    "lamb":       {"icon": "🐑", "color": "#800020", "name_sv": "Lamm", "name_da": "Lammekød"},
-    "game":       {"icon": "🦌", "color": "#2F4F4F", "name_sv": "Vilt", "name_da": "Vildt"},
-    "vegetables": {"icon": "🥬", "color": "#228B22", "name_sv": "Grönsaker", "name_da": "Grøntsager"},
+    category_id: {
+        "icon": entry["icon"],
+        "color": entry["color"],
+        "name_sv": entry.get("sv"),
+        "name_da": entry.get("da"),
+    }
+    for category_id, entry in _CATALOG_METADATA["categories"].items()
 }
-
-# Swedish names for meat-level groupings (meat id → Swedish name)
 _MEAT_NAME_SV = {
-    "cow":            "Nöt",
-    "pig":            "Gris",
-    "chicken":        "Kyckling",
-    "turkey":         "Kalkon",
-    "duck":           "And",
-    "goose":          "Gås",
-    "lamb":           "Lamm",
-    "salmon":         "Lax",
-    "white_fish":     "Vit fisk",
-    "tuna":           "Tonfisk",
-    "shellfish":      "Skaldjur",
-    "oily_fish":      "Fet fisk",
-    "venison":        "Hjort",
-    "reindeer":       "Ren",
-    "moose":          "Älg",
-    "wild_boar":      "Vildsvin",
-    "rabbit":         "Kanin",
-    "ostrich":        "Struts",
-    "kangaroo":       "Känguru",
-    "bison":          "Bison",
-    "buffalo":        "Buffel",
-    "mutton":         "Får",
-    "goat":           "Get",
-    "root_vegetables":"Rotfrukter",
-    "green_vegetables":"Gröna grönsaker",
-    "alliums":        "Lökväxter",
-    "mushrooms":      "Svamp",
-    "squash":         "Squash",
-    "peppers":        "Paprika",
-    "eggplant":       "Aubergine",
-    "cruciferous":    "Kålväxter",
-    "tomatoes":       "Tomater",
-    "corn":           "Majs",
-    "quail":          "Vaktel",
+    meat_id: entry["sv"]
+    for meat_id, entry in _CATALOG_METADATA["meats"].items()
+    if entry.get("sv")
 }
-
-# Danish names for meat-level groupings (meat id → Danish name)
 _MEAT_NAME_DA = {
-    "cow":              "Okse",
-    "pig":              "Gris",
-    "chicken":          "Kylling",
-    "turkey":           "Kalkun",
-    "duck":             "And",
-    "goose":            "Gås",
-    "ground_poultry":   "Hakket fjerkræ",
-    "lamb":             "Lam",
-    "salmon":           "Laks",
-    "white_fish":       "Hvid fisk",
-    "tuna":             "Tun",
-    "shellfish":        "Skaldyr",
-    "oily_fish":        "Fed fisk",
-    "venison":          "Hjort",
-    "reindeer":         "Rensdyr",
-    "moose":            "Elg",
-    "wild_boar":        "Vildsvin",
-    "rabbit":           "Kanin",
-    "ostrich":          "Struds",
-    "kangaroo":         "Kænguru",
-    "bison":            "Bison",
-    "buffalo":          "Bøffel",
-    "mutton":           "Fårekød",
-    "goat":             "Ged",
-    "root_vegetables":  "Rodfrugter",
-    "green_vegetables": "Grønne grøntsager",
-    "alliums":          "Løgfamilien",
-    "mushrooms":        "Svampe",
-    "squash":           "Squash",
-    "peppers":          "Peberfrugter",
-    "eggplant":         "Aubergine",
-    "cruciferous":      "Kål",
-    "tomatoes":         "Tomater",
-    "corn":             "Majs",
-    "quail":            "Vagtel",
+    meat_id: entry["da"]
+    for meat_id, entry in _CATALOG_METADATA["meats"].items()
+    if entry.get("da")
 }
-
-# Swedish names for cut_type-level groupings (cut_type display name → Swedish name)
 _CUT_TYPE_NAME_SV = {
-    "Steaks":           "Biffar",
-    "Roasts":           "Stekar",
-    "Braising Cuts":    "Grytbitar",
-    "Ground":           "Färs",
-    "Offal":            "Innanmäte",
-    "Other / Offal":    "Övrigt / Innanmäte",
-    "Chops":            "Kotletter",
-    "Chops & Tenderloin":"Kotletter & Filé",
-    "Ribs":             "Revben",
-    "Ham":              "Skinka",
-    "Dark Meat":        "Mörkt kött",
-    "Whole":            "Hel",
-    "Breast":           "Bröst",
-    "Legs":             "Ben",
-    "Oily Fish":        "Fet fisk",
-    "Quail":            "Vaktel",
+    name: entry["sv"]
+    for name, entry in _CATALOG_METADATA["cut_types"].items()
+    if entry.get("sv")
 }
-
-# Danish names for every live cut_type-level grouping
 _CUT_TYPE_NAME_DA = {
-    "Steaks":              "Bøffer",
-    "Roasts":              "Stege",
-    "Braising Cuts":       "Udskæringer til braisering",
-    "Ground":              "Hakket kød",
-    "Other / Offal":       "Andet / indmad",
-    "Chops":               "Koteletter",
-    "Chops & Tenderloin":  "Koteletter og mørbrad",
-    "Ribs":                "Ribben",
-    "Ham":                 "Skinke",
-    "Dark Meat":           "Mørkt kød",
-    "Whole":               "Hel",
-    "Breast":              "Bryst",
-    "Oily Fish":           "Fed fisk",
-    "Quail":               "Vagtel",
-    "Tuna":                "Tun",
-    "White Fish":          "Hvid fisk",
-    "Salmon":              "Laks",
-    "Shellfish":           "Skaldyr",
-    "Venison":             "Hjort",
-    "Buffalo":             "Bøffel",
-    "Bison":               "Bison",
-    "Reindeer":            "Rensdyr",
-    "Moose":               "Elg",
-    "Ostrich":             "Struds",
-    "Kangaroo":            "Kænguru",
-    "Rabbit":              "Kanin",
-    "Goat":                "Ged",
-    "Wild Boar":           "Vildsvin",
-    "Goose":               "Gås",
-    "Duck":                "And",
-    "Turkey":              "Kalkun",
-    "Mushrooms":           "Svampe",
-    "Green Vegetables":    "Grønne grøntsager",
-    "Tomatoes":            "Tomater",
-    "Corn":                "Majs",
-    "Alliums":             "Løgfamilien",
-    "Cruciferous":         "Kål",
-    "Peppers":             "Peberfrugter",
-    "Root Vegetables":     "Rodfrugter",
-    "Eggplant":            "Aubergine",
-    "Squash":              "Squash",
+    name: entry["da"]
+    for name, entry in _CATALOG_METADATA["cut_types"].items()
+    if entry.get("da")
 }
-
 _DONENESS_NAME_DA = {
-    "rare": "Rød",
-    "medium_rare": "Medium rare",
-    "medium": "Medium",
-    "medium_well": "Medium well",
-    "well_done": "Gennemstegt",
-    "pulled": "Trevlemør",
-    "safe": "Gennemstegt",
-    "tender": "Mør",
-    "just_cooked": "Netop tilberedt",
-    "done": "Færdigtilberedt",
-    "heated_through": "Gennemvarmet",
-    "crispy": "Sprød",
-    "dark_meat_optimal": "Mørt mørkt kød",
-    "thigh_optimal": "Mørt lårkød",
-    "thigh_rendered": "Lår med afsmeltet fedt",
-    "leg_rendered": "Lår med afsmeltet fedt",
-    "confit": "Confiteret",
-    "caramelized": "Karamelliseret",
-    "crisp_tender": "Mør med bid",
-    "charred": "Let forkullet",
+    key: entry["da"]
+    for key, entry in _CATALOG_METADATA["doneness"].items()
+    if entry.get("da")
 }
-
 _DONENESS_ICONS = {
-    "rare": "🔴", "blodig": "🔴",
-    "medium_rare": "🟠",
-    "medium": "🟡",
-    "medium_well": "🟤",
-    "well_done": "⚪", "genomstekt": "⚪",
-    "pulled": "🍖", "långkokt": "🍖",
-    "safe": "✅",
-    "dark_meat_optimal": "🍗",
-    "thigh_optimal": "🍗",
-    "thigh_rendered": "🦢",
-    "leg_rendered": "🦆",
-    "confit": "🦆",
-    "crispy": "🥓",
-    "heated_through": "♨️",
-    "done": "✓",
-    "tender": "🥔",
-    "crisp_tender": "🥦",
-    "caramelized": "🧅",
-    "charred": "🔥",
-    "just_cooked": "🦐",
-    "braised_tender": "🐙",
-    "quick_sear": "⚡",
+    key: entry["icon"]
+    for key, entry in _CATALOG_METADATA["doneness"].items()
+    if entry.get("icon")
 }
-
 
 def build_experimental_tree(base_dir):
     """Build the EXP_TREE and EXP_DONENESS_OPTIONS from KCE:CUT tags.
@@ -1393,7 +1248,7 @@ def collect_cooking_methods(base_dir):
     return sorted(found)
 
 
-def regenerate_panel():
+def regenerate_panel(output_path=None, copy_android=True, update_const_version=True):
     """Regenerate the panel JS file with fresh data from backend.
     
     This function:
@@ -1405,7 +1260,9 @@ def regenerate_panel():
     The data constants are generated from www/recipes/ recipe markdown files.
     """
     base_dir = os.path.dirname(os.path.abspath(__file__))
-    panel_file = os.path.join(base_dir, "www", "kitchen-cooking-panel.js")
+    panel_file = output_path or os.path.join(
+        base_dir, "www", "kitchen-cooking-panel.js"
+    )
     template_file = os.path.join(base_dir, "www", "panel-class-template.js")
     
     # Read the class template (source of truth for UI code)
@@ -1475,52 +1332,55 @@ import {{
     ) + ";\n"
     new_content += class_code
 
-    # Update panel version in JS - increment from const.py version
-    # Read current version from const.py first
-    const_file = os.path.join(base_dir, "const.py")
-    current_version = "55"  # Default fallback
-    if os.path.exists(const_file):
-        with open(const_file, "r", encoding="utf-8") as f:
-            const_content = f.read()
-        
-        const_version_line = 'PANEL_VERSION = "'
-        const_idx = const_content.find(const_version_line)
-        if const_idx != -1:
-            const_end = const_content.find('"', const_idx + len(const_version_line))
-            current_version = const_content[const_idx + len(const_version_line):const_end]
-    
-    # Increment version for cache busting
-    new_version = str(int(current_version) + 1)
-    
+    # PANEL_VERSION is a hash of the generated content, not a counter: the same
+    # sources always produce the same version, so regenerating at runtime does not
+    # bump it on every Home Assistant restart. The generation timestamp is excluded
+    # from the hash so unchanged sources regenerate to the same version.
+    digest_source = re.sub(
+        r"(?m)^.*(?:AUTO-GENERATED:|Last generated:).*$", "", new_content
+    )
+    new_version = hashlib.sha1(digest_source.encode("utf-8")).hexdigest()[:10]
+
     old_version_line = 'const PANEL_VERSION = "'
     version_idx = new_content.find(old_version_line)
     if version_idx != -1:
         version_end = new_content.find('"', version_idx + len(old_version_line))
         old_version = new_content[version_idx + len(old_version_line):version_end]
-        new_content = new_content[:version_idx + len(old_version_line)] + new_version + new_content[version_end:]
-        print(f"Updated PANEL_VERSION in JS: {old_version} -> {new_version}")
-    
-    # Write new panel
+        new_content = (
+            new_content[:version_idx + len(old_version_line)]
+            + new_version
+            + new_content[version_end:]
+        )
+        print(f"PANEL_VERSION: {old_version} -> {new_version}")
+
+    # Write the generated panel
     with open(panel_file, "w", encoding="utf-8") as f:
         f.write(new_content)
-    
-    # Also update const.py to keep PANEL_VERSION in sync
-    if os.path.exists(const_file):
+    print(f"Regenerated {panel_file}")
+
+    # Keep PANEL_VERSION in const.py in sync, touching the file only on a change.
+    const_file = os.path.join(base_dir, "const.py")
+    if update_const_version and os.path.exists(const_file):
         with open(const_file, "r", encoding="utf-8") as f:
             const_content = f.read()
-        
+
         const_version_line = 'PANEL_VERSION = "'
         const_idx = const_content.find(const_version_line)
         if const_idx != -1:
             const_end = const_content.find('"', const_idx + len(const_version_line))
             old_const_version = const_content[const_idx + len(const_version_line):const_end]
-            const_content = const_content[:const_idx + len(const_version_line)] + new_version + const_content[const_end:]
-            
-            with open(const_file, "w", encoding="utf-8") as f:
-                f.write(const_content)
-            print(f"Updated PANEL_VERSION in const.py: {old_const_version} -> {new_version}")
-    
-    print(f"Regenerated {panel_file}")
+            if old_const_version != new_version:
+                const_content = (
+                    const_content[:const_idx + len(const_version_line)]
+                    + new_version
+                    + const_content[const_end:]
+                )
+                with open(const_file, "w", encoding="utf-8") as f:
+                    f.write(const_content)
+                print(
+                    "Updated PANEL_VERSION in const.py: "
+                    f"{old_const_version} -> {new_version}"
+                )
 
     # Copy the generated panel JS to the Android assets directory so the Android
     # app (CookingDataRepository) can read EXP_TREE / EXP_DONENESS_OPTIONS from it.
@@ -1530,7 +1390,7 @@ import {{
     android_assets = os.path.normpath(
         os.path.join(base_dir, "..", "..", "android", "app", "src", "main", "assets")
     )
-    if os.path.isdir(android_assets):
+    if copy_android and os.path.isdir(android_assets):
         # Write Android-specific copy with CDN import replaced by local asset.
         # kitchen-cooking-panel.js imports LitElement from https://unpkg.com/…
         # which requires internet access and is forbidden per ToR §4.2.
@@ -1574,9 +1434,46 @@ import {{
     return True
 
 
+def clean_generated_artifacts():
+    """Delete the generated panel and its Android copies.
+
+    The panel JS is a build artifact: it is produced from www/recipes/**/*.md and
+    www/panel-class-template.js when it is needed (release packaging, a Home
+    Assistant start, a test run) and never committed. This removes it again.
+    """
+    import shutil as _shutil
+
+    base_dir = os.path.dirname(os.path.abspath(__file__))
+    removed = []
+    panel_file = os.path.join(base_dir, "www", "kitchen-cooking-panel.js")
+    if os.path.exists(panel_file):
+        os.remove(panel_file)
+        removed.append(panel_file)
+
+    android_assets = os.path.normpath(
+        os.path.join(base_dir, "..", "..", "android", "app", "src", "main", "assets")
+    )
+    android_panel = os.path.join(android_assets, "kitchen-cooking-panel.js")
+    if os.path.exists(android_panel):
+        os.remove(android_panel)
+        removed.append(android_panel)
+    android_recipes = os.path.join(android_assets, "recipes")
+    if os.path.isdir(android_recipes):
+        _shutil.rmtree(android_recipes)
+        removed.append(android_recipes)
+
+    for path in removed:
+        print(f"Removed generated artifact: {path}")
+    if not removed:
+        print("No generated artifacts to remove.")
+    return True
+
+
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "--data-only":
         print(generate_js_data())
+    elif len(sys.argv) > 1 and sys.argv[1] == "--clean":
+        sys.exit(0 if clean_generated_artifacts() else 1)
     else:
         success = regenerate_panel()
         sys.exit(0 if success else 1)

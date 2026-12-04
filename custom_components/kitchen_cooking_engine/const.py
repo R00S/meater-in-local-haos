@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.4.6 - Lammlägg/Lammbog grouped as roasts and får moved out of Vilt, all from the cut files
+Last Change: v0.10.4.7 - Swedish group names for every cut type; the generated panel left the repo
 """
 
 DOMAIN = "kitchen_cooking_engine"
@@ -17,7 +17,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "697"
+PANEL_VERSION = "50bc5a62d0"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

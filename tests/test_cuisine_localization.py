@@ -6,6 +6,7 @@ import importlib.util
 import json
 import re
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -15,7 +16,6 @@ COMPONENT_DIR = ROOT / "custom_components" / "kitchen_cooking_engine"
 CUISINE_DIR = COMPONENT_DIR / "www" / "cuisines"
 I18N_DIR = COMPONENT_DIR / "i18n"
 PANEL_TEMPLATE = COMPONENT_DIR / "www" / "panel-class-template.js"
-GENERATED_PANEL = COMPONENT_DIR / "www" / "kitchen-cooking-panel.js"
 REGION_IDS = {
     "african",
     "caribbean_region",
@@ -76,7 +76,16 @@ class CuisineLocalizationTests(unittest.TestCase):
             cls.regions,
             cls.descriptions,
         ) = cls.generator.build_cuisine_data(str(COMPONENT_DIR))
-        cls.generated_panel = GENERATED_PANEL.read_text(encoding="utf-8")
+        # The panel JS is a build artifact, not a committed file: build it from
+        # the same sources the release does, into a temporary path.
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            panel_path = Path(tmp_dir) / "kitchen-cooking-panel.js"
+            assert cls.generator.regenerate_panel(
+                output_path=str(panel_path),
+                copy_android=False,
+                update_const_version=False,
+            )
+            cls.generated_panel = panel_path.read_text(encoding="utf-8")
 
     def test_canonical_cuisine_metadata_has_danish_parity(self) -> None:
         cuisine_ids = set()
@@ -122,7 +131,7 @@ class CuisineLocalizationTests(unittest.TestCase):
             with self.subTest(language=path.stem):
                 self.assertEqual(REGION_IDS - set(translations["cuisines"]), set())
 
-    def test_checked_in_panel_matches_cuisine_sources(self) -> None:
+    def test_generated_panel_matches_cuisine_sources(self) -> None:
         self.assertEqual(
             parse_generated_constant(self.generated_panel, "AI_CUISINE_INGREDIENTS"),
             self.ingredients,
