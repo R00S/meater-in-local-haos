@@ -2,7 +2,7 @@
 type: cut
 slug: hanger_steak
 name: Hanger Steak
-name_sv: Hängare
+name_sv: Njurtapp
 name_da: Nyretapper
 category: beef
 meat: cow

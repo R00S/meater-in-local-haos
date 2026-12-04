@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
-Last Updated: 2 Dec 2026
-Last Change: v0.10.4.2 - Assembly line: stable releases through the release workflow, service errors documented
+Last Updated: 4 Dec 2026
+Last Change: v0.10.4.3 - Hanger steak labelled Njurtapp in the Swedish cut list
 """
 
 DOMAIN = "kitchen_cooking_engine"
@@ -17,7 +17,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "690"
+PANEL_VERSION = "692"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"
