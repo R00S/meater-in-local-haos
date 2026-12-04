@@ -40,9 +40,7 @@ Pork cheek (*carrillera de cerdo*, *guanciale di maiale*, *griskind*) is the sma
 
 ## Styckesprofil
 
-Fläskkind (*carrillera de cerdo*, *guanciale di maiale*, *griskind*) är den täta käkmuskeln på ca 80–120 g sammansatt av tätt sammanflätade fibrer genomsyrade av ett kollagennät. Det är det mest kollagenrika snittet av fläsk.
-
-Bräsering (160–170 °C, 2–3 timmar) är den definitiva metoden: kollagen smälter till gelatin och ger spoon-tender textur. Innertemperatur: **85–90 °C (185–194 °F)** för bräserad; **68–72 °C** för pannstekt. Eftertillagning: försumbar (bräsering). Sond in i tjockaste köttmassan.
+Fläskkind — spanskt *carrillera*, och *guanciale* när den saltats — är den lilla täta käkmuskeln som genomkorsas av ett tätt kollagennät. Det gör kinden till en av de segaste musklerna på grisen i rå form och en av de mest givande efter lång tillagning, då kollagenet blir gelatin och fettet smälter inifrån. Bräserad eller långkokt blir den skedmör, medan en fjärilad kind som steks snabbt i panna serveras rosa inuti, där fibrerna är spänstiga i stället för gummiartade.
 
 ## Research files by cooking method
 

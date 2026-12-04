@@ -32,6 +32,12 @@ is standard in grilling traditions worldwide because the femur keeps the thigh i
 fire and shields the joint meat from overcooking; the fetched sources span US barbecue, Indian
 tandoori-style, Greek and Jamaican jerk treatment.
 
+## Styckesprofil
+
+Grillning ger torr hög värme och en brynt yta. För den här detaljen betyder det att benet håller igen värmen och skinnet ska bli krispigt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Vänd ofta och lägg över på indirekt värme om ytan får färg först. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipes
 
 ### 1. Michael Symon / Food Network Magazine — Grilled Chicken Thighs with Blackberry BBQ Sauce

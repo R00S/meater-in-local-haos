@@ -15,7 +15,7 @@ The hanger steak (onglet in French, lombatello in Italian, nierenzapfen in Germa
 
 ## Styckesprofil
 
-Vid hög searing, 220–250 °C i gjutjärn eller kolstål, får njurtappen en mörk skorpa nästan omedelbart, och den grova fibern klarar värmen utan att torka ut så länge kärnan stannar vid medium-rare. Biffen är tunn, så räkna 60–90 sekunder per sida för de platta bitarna och vänd bara en gång; lägg dem i pannan när den är ordentligt varm och rör dem inte förrän de släpper. Dra vid 51–52 °C eftersom eftervärmen från en het panna är 3–5 °C på den här tjockleken. Skär tvärs fibrerna och servera direkt. Innertemperatur: 52–57 °C medium-rare (mål 54 °C).
+Vid hög searing i gjutjärn eller kolstål, får njurtappen en mörk skorpa nästan omedelbart, och den grova fibern klarar värmen utan att torka ut så länge kärnan stannar vid medium-rare. Biffen är tunn, så räkna 60–90 sekunder per sida för de platta bitarna och vänd bara en gång; lägg dem i pannan när den är ordentligt varm och rör dem inte förrän de släpper. Dra vid 52 °C eftersom eftervärmen från en het panna är 3–5 °C på den här tjockleken. Skär tvärs fibrerna och servera direkt. Innertemperatur: 52–57 °C medium-rare (mål 54 °C).
 
 ## Source recipes
 

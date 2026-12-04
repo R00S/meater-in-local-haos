@@ -88,24 +88,7 @@ premium roasts at 52–54 °C and takes only the driest sub-cut to 63 °C.
 
 ## Styckesprofil
 
-En bisonstek är en hel muskel från bog, sirloin tip, runt eller revben, ungefär 1–2 kg, och skiljer
-sig från sin nötköttsekvivalent i ett avgörande strukturellt faktum: **det finns nästan inget
-intramuskulärt fett**. Bison har cirka 2,4 g fett per 100 g kokt kött mot 10 g eller mer för
-jämförbara nötköttsnitt, och det yttre fettlagret är tunt eller saknas. Det som bygger saftighet i
-nötkött — marmorering som smälter inifrån och ett fettlock som bastar ytan — finns inte här. Det
-som finns är **kollagen**: tätt använda bog- och rundmuskler är omgivna av bindvävshinnor, och de
-två stora metoderna för snittet definieras av vad de gör med dem.
-
-Det ger snittet en tydlig metodgaffel: **premiumdelar** (revben, sirloin tip) behandlas som en mager
-biff i storformat — låg ugn (107 °C), kort hög värme för skorpa och **52–57 °C** vid bordet.
-**Arbetsdelar** (bog, runt) tillagas **förbi** alla doneness-band till **91–99 °C**, antingen
-bräserade vid 120–150 °C eller rökta och inlindade vid 74 °C. Sonden mäter där framsteg, inte
-önskemål; den verkliga signalen är en gaffel.
-
-Eftertillagning är den största i snittets material och är uppmätt, inte antagen: en stek dras vid
-**52 °C och vilar till 57 °C** (5 °C på 20 minuter). Vila 10–30 minuter. Innertemperatur:
-**54 °C (130 °F)** för premiumdelar, **93 °C (199 °F)** för bräserade/rökta arbetsdelar. Sond i
-den tjockaste muskeldelen, borta från ben och fettfickor.
+Buffelstek är en hel muskel från bog, bringa eller bakdel av vattenbuffel, oftast 1–2 kg, och den är magrare än nötstek: fettet sitter i tunna hinnor snarare än som marmorering, och bindväven är tätare. Premiumdelar som revben och rostlock behandlas som en mager biff i storformat — låg ugn, kort hög värme i slutet och en måltemperatur i det lägre registret. Arbetsdelar från bog och bringa blir bara möra om de får gå förbi alla biffgrader och bräseras länge, tills bindväven lösts upp och köttet faller isär. Eftervärmningen är den största i snittets material: räkna med omkring 5 °C och vila 10–30 minuter.
 
 ## Research files by cooking method
 

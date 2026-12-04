@@ -13,6 +13,10 @@ cut_type: White Fish
 
 European grayling (*Thymallus thymallus*; Swedish *harr*) is a small, lean salmonid with fine, fragile flesh. The court-bouillon preparation documented by Mats Sjöstrand gently cooks the whole fish in a strained, seasoned aromatic liquid after it has nearly returned to a boil. The technique suits delicate fish because it avoids direct pan contact and browning; the source gives no internal temperature or measured final endpoint. A whole small fish may have modest carryover, but the recipe does not quantify it and this leaf assigns no numeric carryover value.
 
+## Styckesprofil
+
+Pochering är det skonsammaste sättet att tillaga harr: den hela eller fileade fisken läggs i sjudande, lätt saltad buljong eller vatten med dill och citron och får dra tills köttet precis blivit ogenomskinligt. Harrens tymianlika arom är flyktig, så håll tiden kort och servera direkt.
+
 ## Source recipes
 
 ### 1. Mats Sjöstrand / Flugfiskemagasinet Rackelhanen — harr i court-bouillon

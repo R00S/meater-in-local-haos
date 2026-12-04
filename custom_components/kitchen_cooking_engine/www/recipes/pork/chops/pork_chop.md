@@ -52,9 +52,7 @@ Target internal temperatures (air fryer):
 
 ## Styckesprofil
 
-En fläskkotlett är ett tvärsnitt av fläskloinen. Sous vide-metod för fläskkotlett: 58–60 °C i 1–4 timmar (beroende på tjocklek), sedan snabb searing i het panna för yta. Ger perfekt jämnt rosa resultat från kant till kant.
-
-Innertemperatur: **58–63 °C (136–145 °F)** för sous vide. Med pasteurisering vid 58 °C hållen i 65 minuter är fläskkotletten helt säker med lätt rosa mitt. USDA-standard: 63 °C, 3 minuters vila. Eftertillagning: försumbar (sous vide). Sond insatt horisontellt in till mitten.
+Fläskkotlett är ett tvärsnitt genom kotlettraden, grisens rygg mellan bog och bakdel, och säljs benfri eller med ben. Skuren nära nacken blir den en karrékotlett med mer fett och grövre fibrer, mitt på radan en vanlig kotlett med ett revben, och längst bak biffkotletten. Det magra kotlettköttet torkar snabbt, så dra kotletten medan den fortfarande är lätt rosa inuti och låt den vila täckt några minuter; benet gör den saftigare eftersom det leder värme långsammare än köttet. Fläskkotletten är den vanligaste vardagsdetaljen i svensk butik och steks i panna eller på grill med salt, peppar och en klick smör.
 
 ## Research files by cooking method
 

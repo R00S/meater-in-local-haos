@@ -33,6 +33,10 @@ ginger and scallion, and a soy/rice-wine dressing.
 Four fetched sources (Cantonese, Chinese-Malaysian, Thai, US-Asian-inspired). None publishes an
 internal temperature; every source uses time plus a physical test.
 
+## Styckesprofil
+
+Ångad hälleflundra är mild och saftig och passar när fisken ska smaka så lite som möjligt: filén ångas över sjudande vatten med citron och dill tills köttet är ogenomskinligt och lättar i stora flagor. Den tjocka filén behöver lite längre tid än tunn vitfisk, men ångan gör den svår att torka ut.
+
 ## Source recipes
 
 ### 1. Steamed Halibut with Ginger and Scallions — Sally Ling

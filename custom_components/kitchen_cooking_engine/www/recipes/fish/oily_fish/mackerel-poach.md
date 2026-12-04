@@ -13,6 +13,10 @@ cut_type: Oily Fish
 
 Poaching mackerel submerges whole fish or fillets in liquid held just below a simmer, or cooks the fish gently in a shallow amount of liquid in a warm oven. The low agitation protects the oily fish's tender flesh from breaking apart; sources vary from a brief court-bouillon poach to oil poaching and a covered oven method. Most pages do not state internal temperature, and a generic article's separate temperature advice is not treated as a recipe-specific target.
 
+## Styckesprofil
+
+Att pocheras är ett milt sätt att tillaga makrill: filéerna läggs i sjudande, lätt saltat vatten eller fiskbuljong i några minuter, och fettet gör att köttet håller sig saftigt. Fisken är klar när den är ogenomskinlig och lättar från benet; pochering passar till kall rätt, sallad eller som fyllning.
+
 ## Source recipes
 
 ### 1. Donna Deane / Los Angeles Times — Poached Mackerel with Ginger-Soy Sauce and Soba Noodles

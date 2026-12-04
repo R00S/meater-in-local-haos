@@ -29,6 +29,10 @@ structure typical of pepes. Indian mackerel (ikan kembung) is the canonical fish
 preparation; the high fat content keeps the steamed flesh succulent, and no source states an
 internal temperature.
 
+## Styckesprofil
+
+Ångad makrill är mild och saftig: filéerna läggs på ånginsats över sjudande vatten med dill, citron och lagerblad och är klara på några minuter. Ångan bevarar fettet och smaken, och fisken är klar när köttet precis blivit ogenomskinligt och lättar från benet.
+
 ## Source recipes
 
 ### 1. Pepes Ikan Kembung (Steamed & Grilled Mackerel in Banana Leaves) — Nunuk Sri Rahayu / Cook Me Indonesian

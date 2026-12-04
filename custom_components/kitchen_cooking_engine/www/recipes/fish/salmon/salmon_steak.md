@@ -76,11 +76,7 @@ side — too thin.
 
 ## Styckesprofil
 
-En laxbiff är ett tvärssnitt genom hela fisken, vinkelrätt mot ryggraden. Den resulterande formen är ett ungefärligt hästskoformat tvärsnitt: den tjockaste ryggköttsektionen sitter ovanför och runt det centrala ryggradsbendet, medan två magliskelober kurvar inåt nedanför. Skinn finns på alla yttre kanter. Till skillnad från en filé (sidsnitt) behåller en laxbiff det centrala ryggradsbendet plus de böjda revbenen, som leder värme mot insidan — något accelererat tillagning runt benet jämfört med den sanna mitten.
-
-Ryggköttsektionen innehåller samma skiktade myotom- och myokommat-struktur som en filé; tillagningstemperaturmålen är identiska. Magliskorna är väsentligt tunnare och överkokkar relativt ryggavsnittet om biffen läggs platt; erfarna kockar antingen viker och säkrar liskorna inåt eller accepterar att de blir välgenomstkta.
-
-**Temperaturmål**: USDA säkert minimum: 63 °C. Kulinarisk preferens: **54 °C** (varm, precis ogenomskinlig, fuktig mitt). Medium-rare: 49 °C (lätt genomskinlig, inte USDA-säker). Sondplacering: stick in från yttre ryggköttkanten mot tvärsnittets geometriska mitt, minst 1 cm från ryggradsbendet.
+En laxbiff är ett tvärsnitt genom hela fisken, vinkelrätt mot ryggraden: ryggköttet runt det centrala benet, magliskorna under och skinnet runt hela kanten. Till skillnad från en filé behåller biffen ryggradsbenet och de böjda revbenen, som leder värme inåt, så köttet närmast benet blir färdigt något före mitten. Magliskorna är tunnare och blir lätt genomstekta medan ryggköttet fortfarande är saftigt — vik in dem och fäst med kökssnöre om du vill ha jämn tillagning. Laxbiffen steks eller grillas som en biff och är klar när köttet lättar i flagor och benet släpper. Sonden sticks in från ryggköttets ytterkant mot tvärsnittets mitt, minst en centimeter från benet.
 
 ## Research files by cooking method
 

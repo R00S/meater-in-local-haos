@@ -31,6 +31,12 @@ arrangement and preheating vary by source, and so — dramatically — does the 
 the four fetched sources range from "juices run clear" with no temperature at all to a
 195 °F (91 °C) target aimed at tandoori-style tender texture.
 
+## Styckesprofil
+
+Air fryer är en liten varmluftsugn med hög lufthastighet. För den här detaljen betyder det att benet håller igen värmen och skinnet ska bli krispigt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Förvärm och lägg i ett lager, annars blir ytan ångad i stället för brynt. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipes
 
 ### 1. Emily Teel (reviewed by Suzy Karadsheh) / The Mediterranean Dish — Air Fryer Chicken Thighs with Ras el Hanout

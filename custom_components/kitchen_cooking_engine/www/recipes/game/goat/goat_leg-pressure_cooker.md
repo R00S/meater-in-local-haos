@@ -30,6 +30,10 @@ it fits the cut exactly: goat leg's toughness is a time problem that pressure so
 drying the meat. The one fetched source uses cubed bone-in goat and states no internal
 temperature; the endpoint is the pressure program plus a final reduction.
 
+## Styckesprofil
+
+Tryckkokaren är effektiv för getlår: trycket höjer kokpunkten så att bindväven mjuknar på en bråkdel av tiden, vilket passar ett segt och kollagenrikt snitt. Bryn steken i grytan först, tillsätt vätska och kryddor och kör under tryck tills köttet lättar från benet. Släpp trycket naturligt, annars pressas köttet ihop.
+
 ## Source recipes
 
 ### 1. Instant Pot Curry Goat — The Sophisticated Caveman

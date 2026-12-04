@@ -19,7 +19,7 @@ Target internal temperatures (charcoal grill):
 
 ## Styckesprofil
 
-Över träkol blir tomahawken en av de starkaste utomhusupplevelserna: det långa benet gör att steken kan ställas upprätt mot glöden när den vilar. Metoden är densamma som på gasol — indirekt värme för att föra kärnan upp säkert, sedan direkt hög värme för skorpan — men kolelden ger en bryning på fettkappan som gasol inte kan matcha. Använd hård vedkol av ek, stenek eller bok för bästa smak. Kärnan ska nå 55–57 °C och dragtemperaturen ligga på 52–54 °C för medium-rare, med 4–6 °C eftervärmning för ett exemplar på 1,5–2 kg.
+Över träkol blir tomahawken en av de starkaste utomhusupplevelserna: det långa benet gör att steken kan ställas upprätt mot glöden när den vilar. Metoden är densamma som på gasol — indirekt värme för att föra kärnan upp säkert, sedan direkt hög värme för skorpan — men kolelden ger en bryning på fettkappan som gasol inte kan matcha. Använd hård vedkol av ek, stenek eller bok för bästa smak. Kärnan ska nå 55–57 °C och dragtemperaturen ligga på 52–54 °C för medium-rare, med märkbar eftervärmning för ett exemplar på 1,5–2 kg.
 
 ## Source recipes
 

@@ -29,7 +29,7 @@ The defining characteristic shared by all roasting joint cuts is their size (typ
 
 ## Styckesprofil
 
-Ugnsstekning i torr värme är själva definitionen av en stekbit: ytan ska brynas till Maillard-skorpor medan insidan förblir rosa, och ingen vätska ska i formen — då blir det en grytstek i stället. Vad som händer i ugnen beror helt på vilken detalj du lagt in. En mager bit som innanlår, ytterlår eller fransyska blir torr strax över 60 °C och kräver låg ugn och noggrann mätning, medan entrecôtestek och revbensstek har fett som buffrar och tål några grader mer. Börja högt, 200–240 °C, i 15–20 minuter för skorpan och sänk sedan till 160–190 °C, eller kör lågt hela vägen på 120–130 °C för maximal saftighet. Dra ur steken 3–6 °C före målet, låt den vila 15–30 minuter och håll sonden minst 2 cm från benet om biten är benfast.
+Ugnsstekning i torr värme är själva definitionen av en stekbit: ytan ska brynas till Maillard-skorpor medan insidan förblir rosa, och ingen vätska ska i formen — då blir det en grytstek i stället. Vad som händer i ugnen beror helt på vilken detalj du lagt in. En mager bit som innanlår, ytterlår eller fransyska blir torr strax över 60 °C och kräver låg ugn och noggrann mätning, medan entrecôtestek och revbensstek har fett som buffrar och tål några grader mer. Börja högt i 15–20 minuter för skorpan och sänk sedan, eller kör lågt hela vägen för maximal saftighet. Dra ur steken några grader före målet, låt den vila 15–30 minuter och håll sonden minst 2 cm från benet om biten är benfast.
 
 ## Source recipes
 

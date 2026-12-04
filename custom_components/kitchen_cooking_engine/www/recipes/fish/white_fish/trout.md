@@ -65,7 +65,7 @@ thickest edge (lateral insertion) in thin fillets, or through the shoulder of a 
 
 ## Styckesprofil
 
-Regnbågsforell (*Oncorhynchus mykiss*) och brun öring (*Salmo trutta*, svenska: forell, norska: ørret, tyska: Forelle, italienska: trota) är bland de mest kokta sötvattensfiskarna i norra Europa och Nordamerika. Köttet är delikat, med ett milt sötvattensmak och en rosa till vit kötttjäll. Pannsearing av forell — hela fisken eller filé med skinn — ger knaprig yta och saftig insida. Skinnsidan ned i het smörpanna i 3–4 minuter; vänd för 2 minuter. Innertemperatur: 58–62 °C.
+Forell är den odlade regnbågsforellen (*Oncorhynchus mykiss*), den vanligaste forellen i svensk fiskdisk, medan den vilda släktingen i havet heter öring (*Salmo trutta*) — samma familj, olika fisk. Köttet är milt, ljust rosa till vitt och finflagigt, med en frisk sötvattensmak som klarar både smör och citron. Forellen säljs hel och rensad eller som filé med skinn, och den är tacksam att steka och grilla eftersom den är lagom fet. Pannstekning av filé: skinnsidan ned i het panna med smör i några minuter, vänd och låt eftervärmen göra resten — den är klar när köttet lättar i flagor och skinnet är krispigt. Sonden sätts i den tjockaste delen bakom huvudet på hel fisk, i filéns mitt om den är filéad.
 
 ## Research files by cooking method
 

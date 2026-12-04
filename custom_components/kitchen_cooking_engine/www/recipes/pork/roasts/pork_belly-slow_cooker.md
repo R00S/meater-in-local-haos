@@ -24,9 +24,7 @@ Target internal temperatures (slow cook method):
 
 ## Styckesprofil
 
-Fläskbuk (*svinekam* / *Schweinebauch* / *pancetta fresca*) är ett av de rikaste snitten för låg-och-långsam tillagning. Det tjocka fettlocket smälter ned under långa tillagningstider och gör köttet exceptionellt fuktigt.
-
-Slow cooker-metod: LÅG i 7–8 timmar med fond och aromater. Ugnsrostnig lågt: 140–150 °C i 3–4 timmar. Innertemperatur: **80–88 °C (176–190 °F)** för genomstekt, saftig. Eftertillagning: försumbar (fuktig metod). Sond in i tjockaste köttmassan, borta från revbensben.
+Slow cooker passar sidfläsk när det ska bli mört utan att torka: den fuktiga, jämna värmen renderar fettet långsamt. Lägg biten med svålen upp i grytan med lite vätska och låt den gå på låg värme i många timmar. Svålen blir inte krispig, så avsluta i ugn eller panna om du vill ha det.
 
 ## Source recipes
 

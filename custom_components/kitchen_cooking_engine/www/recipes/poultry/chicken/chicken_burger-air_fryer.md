@@ -28,9 +28,9 @@ Target internal temperature: **165 °F (74 °C)** — USDA minimum for ground po
 
 ## Styckesprofil
 
-Kycklingburgarbiffar är formade biffar av malet kyckling, typiskt 85–93% magert. Eftersom malt fjäderfä måste tillagas till en högre innertemperatur än hel muskel, och eftersom köttet är magert och benäget att torka ut, behöver kycklingburgare extra fukttillsats.
+Air fryer är en liten varmluftsugn med hög lufthastighet. För den här detaljen betyder det att hela biffen måste upp i temperatur, eftersom färs är blandad rakt igenom, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
 
-Binda med ägg och panko, forma biffar 150–180 g, tillaga vid 180–200 °C (air fryer) eller pannsteka vid medel-hög värme. Innertemperatur: **74 °C (165 °F)** USDA. Eftertillagning: 2–3 °C. Sond horisontellt från sidan in till biffens mitt.
+Förvärm och lägg i ett lager, annars blir ytan ångad i stället för brynt. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

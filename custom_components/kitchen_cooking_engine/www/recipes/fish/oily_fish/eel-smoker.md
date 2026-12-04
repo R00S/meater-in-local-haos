@@ -15,7 +15,7 @@ Eel is one of the fattiest fish in the cooking engine, with collagen-rich flesh 
 
 ## Styckesprofil
 
-Ål är en av de fetaste fiskarna i hela cooking engine, med kollagenrikt kött och tjockt skinn som förändras kraftigt av rökning. Varmrökning passar ål särskilt väl eftersom den långa, milda värmen smälter ut fett, sätter köttet och gör skinnet lättare att dra av eller tugga beroende på tradition. Till skillnad från mager vit fisk tjänar ål på en tydlig tork- och rökfas innan den räknas som färdig. Eftervärmen efter rökningen är måttlig, men köttet mjuknar vidare under vilan efteråt.
+Varmrökt ål är en av ålens bästa former: den långa, milda värmen renderar fettet, gör köttet fast och gör skinnet lätt att dra av eller krispa upp efteråt. Ålen saltas lätt och röks tills den är gyllene och fast; den feta ytan tar upp röken djupt i köttet. Rökt ål äts kall i skivor på julbordet eller varm med potatis och pepparrot.
 
 ## Source recipes
 

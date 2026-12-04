@@ -66,9 +66,7 @@ Target internal temperature: **52–57 °C (126–135 °F)** for medium-rare (th
 
 ## Styckesprofil
 
-Rack of lamb (rev-sektionen med 7–8 frenserade revbensben) är ett av de mest prestigefyllda rostningsstycken. En Frenchad rack, belagd med örtkorpa, är ett imponerande festmåltidsstycke. Ugnsrostning ger mest kontrollerade resultat.
-
-Sear all om i het panna (1–2 minuter per sida), belägg med senap och örtkorpa (*persillade*), rosta i ugn vid 200–220 °C tills sonden visar måltemperaturen. Innertemperatur: **57–63 °C (135–145 °F)** för medium-rare. Eftertillagning: 4–5 °C. Sond in i *longissimus dorsi*-muskeln borta från benet. Vila 5–8 minuter täckt.
+Lammracks är halva lammsadeln i bit eller skivad: en kotlettrad med långa ben, tagen från främre delen av kotlettraden, och det mest prestigefyllda snittet på lammet. Benen lämnas extra långa och rensas så att de kan användas som handtag när man äter, och på svenska menyer syns ibland det engelska namnet frenched rack. En bit väger cirka 400 gram och räcker till två personer; två racks kan bindas ihop till en lammkrona. Bryn ytan i het panna och avsluta i ugn, och mät i kotlettradens muskel borta från benet: medium-rare ger rosa kärna, medium en fastare.
 
 ## Research files by cooking method
 

@@ -26,6 +26,12 @@ number. Two of them publish a band: **75–79 °C for pink (rosa) and 80–85 °
 which is the point — for this cut, 74 °C is safe but still chewy, and 80 °C+ is what makes the
 thigh tender. The low-temperature variants (80 °C oven for two hours) exist for the same reason.
 
+## Styckesprofil
+
+Bräsering kombinerar bryning med fuktig värme. För den här detaljen betyder det att det feta, bindvävsrika låret blir mörare av att gå över målet, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Vätskan håller temperaturen under kokpunkten och blir en sås av det som löser sig ur köttet. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipes
 
 ### 1. eat.de (Germany) — Garzeit der Gänsekeule

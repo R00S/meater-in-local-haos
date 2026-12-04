@@ -13,6 +13,10 @@ cut_type: Oily Fish
 
 Pressure cooking is documented for mackerel from quick fillet cooking to long pressure processing intended to soften bones. Unlike a conventional simmer, the cooker is sealed and the method pages explicitly use pressure-cook settings or pressure-pan whistles; their cook times therefore cannot be treated as one texture target. Most do not state an internal fish temperature or pressure level. Species is often unspecified; the Big Fat Tummy source explicitly names Bangda/Bangde, Indian mackerel.
 
+## Styckesprofil
+
+Tryckkokaren är snabb men hårdhänt mot en så mör fisk som makrill — ångan och trycket gör att filén lätt faller sönder. Använd den främst till hel fisk eller buljong, lägg fisken på ånginsats och håll tiden kort; den är klar när köttet precis släpper från benet.
+
 ## Source recipes
 
 ### 1. Noemie / Pressure Cooker Recipes — Mackerel Mix Up

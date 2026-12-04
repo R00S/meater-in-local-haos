@@ -26,17 +26,7 @@ the centre.
 
 ## Styckesprofil
 
-Sous vide tar bort varje gradient: steaken ligger i ett bad som hålls vid en temperatur, så
-kollagenet i bogen konverterar i en känd, konstant takt och fettet smälter utan att någon
-del av köttet någonsin överstiger vattnet. De hämtade källorna använder två regimer — ett
-långt, lågt amerikanskt par (24–38 timmar vid 66–71 °C) som siktar på skivbar bog som
-ännu håller ihop, och en kortare, hetare tysk körning (omkring 4 timmar vid 61 °C) som
-siktar på maximal mörhet med grillavslut för skorpans skull. Delningen är verklig och
-strukturell: de amerikanska källorna vill ha köttet skivbart efter ett och ett halvt dygn,
-den tyska källan vill ha det "nästan upplöst" efter fyra timmar, och de publicerade
-badtserna skiljer sig upp till 10 °C på grund av det. Ingen av de tre publicerar ett
-mått för köttets kärntemperatur — varje siffra på dessa sidor är en badinställning, och
-det är precis den distinktion detta blad måste hålla: vattnet är inte köttet.
+Sous vide tar bort varje gradient: skivan ligger i ett bad som hålls vid en fast temperatur, så bindväven i bogen omvandlas i jämn takt och fettet smälter utan att någon del av köttet överstiger vattnet. En bogskiva behöver lång tid på låg temperatur för att bli skivbar utan att falla sönder, och sedan en snabb ytsearing i panna eller på grill. Salta och vila kort före servering.
 
 ## Source recipes
 

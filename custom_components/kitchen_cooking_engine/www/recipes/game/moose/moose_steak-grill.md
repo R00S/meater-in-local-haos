@@ -28,9 +28,7 @@ Target internal temperature: **57–62 °C (135–144 °F)** for medium-rare to 
 
 ## Styckesprofil
 
-Älgstek (*Elchsteak* / älgbiff) skärs från rygg eller haunch. Det är mycket magert med en rik, jordig smak. Grillning vid hög värme under kort tid är det traditionella nordiska tillvägagångssättet; köttet ska sears snabbt och dras vid medium-rare för att förhindra torrhet.
-
-Marinering i olja och sura komponenter (vin, vinäger, citron) före grillning är standardpraxis. Tillagningstid: 3–4 minuter per sida vid direkt hög värme (230–260 °C). Innertemperatur: **57–62 °C (135–144 °F)** för medium-rare till medium. Eftertillagning: 3–4 °C. Dra vid 54–58 °C.
+Grillad älgbiff är det traditionella sättet att laga rygg- och lårsnitten och förutsätter en riktigt het grill, så att ytan bryns innan mitten hinner torka. Pensla biffen med olja och salta strax före grillning; en kort marinad i olja, rödvin eller citron är vanlig, men lägg inte köttet i syra över natten. Grilla 3–4 minuter per sida vid direkt värme och vänd en enda gång. Sond i den tjockaste delen och vila kort — älgbiff blir torr och besk om den får gå för långt.
 
 ## Source recipes
 

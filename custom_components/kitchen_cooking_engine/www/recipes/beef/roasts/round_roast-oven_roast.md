@@ -31,7 +31,7 @@ confirmed-reachable South Asian, East Asian, or South-East Asian recipe sources.
 
 ## Styckesprofil
 
-Ugnsstekning är det snällaste sättet att hantera baklårets magra muskler, men metoden avslöjar också deras svaghet: det finns nästan inget insprängt fett som kan buffra värmen, så skillnaden mellan saftigt och torrt är bara några grader. Vid 54–65 °C håller fibrerna ihop och steken går att skära i tunna skivor; över cirka 68 °C pressas vätskan ut och resultatet blir grått och strävt. Kör därför en låg ugn, 120–150 °C, och avsluta med en kort stund hög värme för ytan — eller bryn biten i panna först och låt den gå färdigt lågt. Bindväven i rulle och innanlår räcker för att må bra av långsam värme, men inte för att kräva bräseringstemperaturer. Sonden placeras i den tjockaste magra muskeln, och steken skivas tvärs över fibrerna efter 15–20 minuters vila.
+Ugnsstekning är det snällaste sättet att hantera baklårets magra muskler, men metoden avslöjar också deras svaghet: det finns nästan inget insprängt fett som kan buffra värmen, så skillnaden mellan saftigt och torrt är bara några grader. Vid 54–65 °C håller fibrerna ihop och steken går att skära i tunna skivor; över cirka 68 °C pressas vätskan ut och resultatet blir grått och strävt. Kör därför en låg ugn och avsluta med en kort stund hög värme för ytan — eller bryn biten i panna först och låt den gå färdigt lågt. Bindväven i rulle och innanlår räcker för att må bra av långsam värme, men inte för att kräva bräseringstemperaturer. Sonden placeras i den tjockaste magra muskeln, och steken skivas tvärs över fibrerna efter 15–20 minuters vila.
 
 ## Source recipes
 

@@ -18,9 +18,7 @@ Target internal temperatures:
 
 ## Styckesprofil
 
-Pannstekning av fläskkotlett betonar skorpan snarare än vändningen. En skrikhet torr panna (eller minimal olja), lång oavbruten kontakt på en sida för att bygga en Maillard-skorpa innan vändning.
-
-Metoden: het torr panna (180–200 °C); lägger kotletten med lite smör; 4–5 minuter per sida oavbrutet; basta med smör och vitlök i sista minuten. Innertemperatur: **63–65 °C (145–149 °F)** USDA (med 3 minuters vila). Eftertillagning: 3–4 °C. Sond horisontellt in till mitten borta från benet. Vila 5 minuter.
+Pan searing handlar om skorpan: en torr, mycket het panna ger kotletten en jämn, mörk yta innan mitten hinner bli klar, och det är där smaken sitter. Lägg kotletten i pannan när fettet precis börjar ryka, låt den ligga orörd, vänd en gång och ös den med smör och vitlök i slutet. Dra den tidigare än du tror — eftervärmen gör resten — och vila den täckt.
 
 ## Source recipes
 

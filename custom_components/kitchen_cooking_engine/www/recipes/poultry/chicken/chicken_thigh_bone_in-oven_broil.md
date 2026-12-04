@@ -13,6 +13,12 @@ cut_type: Dark Meat
 
 Broiling places bone-in thighs close to a high radiant heat source, browning and crisping the skin without a prolonged oven roast. Because the skin can char before the thick joint meat finishes, the recipes use a set distance and turn the thighs or monitor internal temperature. The documented times and endpoints vary; internal targets are quoted only when the recipe page states them.
 
+## Styckesprofil
+
+Grillning i ugn ger intensiv strålningsvärme ovanifrån. För den här detaljen betyder det att benet håller igen värmen och skinnet ska bli krispigt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Håll kort avstånd till elementet och vänd när ytan fått färg. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipes
 
 ### 1. Laura Denby / Kelley French / Taste of Home Test Kitchen — Crispy Garlic-Broiled Chicken Thighs

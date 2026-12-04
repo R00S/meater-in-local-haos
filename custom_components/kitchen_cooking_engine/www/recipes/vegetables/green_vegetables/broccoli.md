@@ -45,7 +45,7 @@ Broccoli (*Brassica oleracea* var. *italica*) sautéed in a hot pan — or stir-
 
 ## Styckesprofil
 
-Broccoli (*Brassica oleracea* var. *italica*) sauterad i het panna — eller wokad — ger guldblåsiga buketter med karameliserad stjälk. Sautera i het olja i 6–8 minuter. Klar när lätt bränd i punkter och genomstekt men fortfarande krispig.
+Broccoli är en kålväxt odlad för sina gröna blomknoppar på en köttig stjälk, och den säljs i svensk butik som helt huvud med stjälk, i buketter och fryst — importerad större delen av året, med svensk och europeisk säsong under sommaren. Huvudet är fast och knaprigt och stjälken mörare och sötare än man tror; skala den grova ytan på stjälken och skär den i skivor, så går den att använda hela vägen upp. Broccolin mår bäst av snabb värme: ångad eller stekt i het panna med olja och vitlök behåller den färg och tuggmotstånd, medan lång kokning gör den grågrön och mjuk. I svenskt kök serveras den till fisk och kyckling, i gratäng med ost och i wok, och stjälkarna blir goda i soppa.
 
 ## Research files by cooking method
 

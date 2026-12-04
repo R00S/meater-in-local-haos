@@ -17,7 +17,7 @@ The onion-liver interaction is important: onions going into the pan before the l
 
 ## Styckesprofil
 
-Pannstekt lever med lök är den svenska husmanskostversionen — stekt nötlever i gräddsås, med bacon, kapris eller lingon som balans till den järnrika smaken. Lägg löken i pannan först och låt den bli gyllene på måttlig värme; höj sedan värmen och stek leverskivorna 2–3 minuter per sida så att ytan bryns utan att kärnan torkar. Skivorna är tunna, 6–10 mm, så värmen går snabbt in: mät från sidan och ta levern vid 60–63 °C om du vill ha rosa kärna, eller 70 °C om den ska vara genomstekt. Eftervärmningen är 1–2 °C, och levern fortsätter att steka på tallriken — servera den därför direkt.
+Pannstekt lever med lök är den svenska husmanskostversionen — stekt nötlever i gräddsås, med bacon, kapris eller lingon som balans till den järnrika smaken. Lägg löken i pannan först och låt den bli gyllene på måttlig värme; höj sedan värmen och stek leverskivorna 2–3 minuter per sida så att ytan bryns utan att kärnan torkar. Skivorna är tunna, 6–10 mm, så värmen går snabbt in: mät från sidan och ta levern medan kärnan fortfarande är rosa, eller låt den gå längre om den ska vara genomstekt — men inte längre än att den fortfarande är saftig. Eftervärmningen är 1–2 °C, och levern fortsätter att steka på tallriken — servera den därför direkt.
 
 ## Source recipes
 

@@ -77,7 +77,7 @@ Target internal temperatures (charcoal grill):
 
 ## Styckesprofil
 
-Svenskt Kött beskriver tomahawk som en skiva entrecôte med ett extra långt ben utstyckat, och namnet kommer från den amerikanska stridsyxan. Det är alltså samma möra, djupt marmorerade entrecôtekött som i en vanlig entrecôte, men skuret 5–8 cm tjockt och 1,2–1,8 kg, vilket gör att bara hög värme ger bränd yta och rå kärna. Det långa revbenet är framför allt en presentationseffekt; köttet och smaken är entrecôtens. Metoden som fungerar är därför omvänd searing: indirekt värme tills kärnan ligger nära målet och sedan en hård bryning för skorpan. Sonden placeras i den tjockaste delen av köttet, bort från benet, och eftervärmningen är 4–6 °C för ett exemplar i den här storleken.
+Svenskt Kött beskriver tomahawk som en skiva entrecôte med ett extra långt ben utstyckat, och namnet kommer från den amerikanska stridsyxan. Det är alltså samma möra, djupt marmorerade entrecôtekött som i en vanlig entrecôte, men skuret 5–8 cm tjockt och 1,2–1,8 kg, vilket gör att bara hög värme ger bränd yta och rå kärna. Det långa revbenet är framför allt en presentationseffekt; köttet och smaken är entrecôtens. Metoden som fungerar är därför omvänd searing: indirekt värme tills kärnan ligger nära målet och sedan en hård bryning för skorpan. Sonden placeras i den tjockaste delen av köttet, bort från benet, och eftervärmningen är omkring 5 °C för ett exemplar i den här storleken.
 
 ## Research files by cooking method
 

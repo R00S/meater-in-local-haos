@@ -25,6 +25,10 @@ for a whole smoked fillet). The one number that would matter — the pull temper
 which is why the cut's band has to be carried by the pan-sear leaf's 50–52 °C citation and by
 generic game guidance.
 
+## Styckesprofil
+
+Kängurubiff på grill kräver riktigt het yta och kort tid: pensla med olja, salta strax före och grilla ett par minuter per sida. Köttet är extremt magert och tål inte att ligga kvar — det går från rosa till torrt på nolltid. Vänd en gång, ta av biffen tidigt och låt den vila innan den skivas tvärs fibrerna.
+
 ## Source recipes
 
 ### 1. Grillhound (Australia) — Kangaroo on a BBQ

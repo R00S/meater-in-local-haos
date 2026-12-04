@@ -2,7 +2,7 @@
 type: cut
 slug: rump
 name: Rump
-name_sv: Rumstek
+name_sv: Rumpstek
 name_da: Rumpsteak
 category: beef
 meat: cow
@@ -77,7 +77,7 @@ Not typically braised in Western traditions.
 
 ## Styckesprofil
 
-Rumpstek är i svensk styckning spetsen av ytterlåret — den del som hänger samman med ytterlåret men är betydligt mörare, ibland kallad rostbifflock. Det är inte samma detalj som det brittiska och australiska *rump steak*, som snarare motsvarar svensk rostbiff; den svenska rumpsteken är en långsmal bit av den yttre lårmuskeln (*biceps femoris*) med en tunn fettrand. Köttet har tydlig nötsmak och fin fiber, och eftersom det är mörare än resten av ytterlåret klarar det snabb tillagning i panna eller på grill utan att bli segt. Den kan också ugnsstekas som hel bit, men ska då dras tidigt: sikta på 54–57 °C för medium-rare, för över 60 °C torkar det magra köttet. Skiva alltid tvärs över fibrerna och räkna med liten eftervärme, 2–3 °C.
+Rumpstek är i svensk styckning spetsen av ytterlåret — den del som hänger samman med ytterlåret men är betydligt mörare, ibland kallad rostbifflock. Det är inte samma detalj som det brittiska och australiska *rump steak*, som snarare motsvarar svensk rostbiff; den svenska rumpsteken är en långsmal bit av den yttre lårmuskeln (*biceps femoris*) med en tunn fettrand. Köttet har tydlig nötsmak och fin fiber, och eftersom det är mörare än resten av ytterlåret klarar det snabb tillagning i panna eller på grill utan att bli segt. Den kan också ugnsstekas som hel bit, men ska då dras tidigt: sikta på 54–57 °C för medium-rare, för över 60 °C torkar det magra köttet. Skiva alltid tvärs över fibrerna och räkna med en eftervärme på omkring 5 °C.
 
 ## Research files by cooking method
 

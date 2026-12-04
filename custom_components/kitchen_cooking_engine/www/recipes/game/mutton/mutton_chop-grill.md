@@ -28,9 +28,7 @@ Target internal temperature: **70–74 °C (158–165 °F)**.
 
 ## Styckesprofil
 
-Fårkött avser köttet från ett får äldre än ett år (typiskt 2–4 år), med en starkare, mer uttalad smak än lamm. Fårköttkotletter (rygg- eller axelkotletter) är populära i Tyskland, Storbritannien, Mellanöstern och Sydasien. Den starkare smaken gynnas av aromatisk kryddning (vitlök, lök, timjan, spiskummin) och köttet tillagas typiskt genomstekt — medium till välgenomstekt — snarare än rosa.
-
-Innertemperatur: **70–74 °C (158–165 °F)** för genomstekt med lite saftighet kvar. Eftertillagning: 3–4 °C. Sond insatt i den tjockaste muskeldelen, borta från revbensbenet.
+Fårkotlett på grill ska ha medelhög, direkt värme: den tätare fibern tål mer än lammkotletten och blir inte torr lika snabbt. Salta och krydda strax före, grilla några minuter per sida och vänd en gång. Sond i den tjockaste muskeldelen borta från benet, och låt kotletten vila kort på tallrik.
 
 ## Source recipes
 

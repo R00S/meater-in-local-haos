@@ -44,7 +44,7 @@ Carrots (*Daucus carota*) sautéed in a hot pan — whether as Chinese stir-frie
 
 ## Styckesprofil
 
-Morötter (*Daucus carota*) sauterade i het panna — kinesiska wokade matchsticks, japanska *kimpira gobo*-glassade rundlar, indisk tempering eller franska *carottes glacées* — ger karameliserade, söta morötter. Sautera i 6–10 minuter. Klar när gyllenbrun och genomstekt.
+Morötter säljs i svensk butik året runt, med svensk skörd från sensommaren och hösten, och de kommer i två typer: den vanliga grova vintermoroten och den späda sommarmoroten med blast, som är sötare och bara behöver skrapas. Sockret i moroten ökar när den lagras och när den rostas — värmen driver ut vatten och karamelliserar sockerarterna, och kanterna blir mörkt gyllene medan kärnan mjuknar. I svenskt kök rostas de i ugnen till stekt kött, glaseras i smör och socker till högtider och rivs till morotskaka, och de kokas i rotmos tillsammans med kålrot. Skär dem i jämna bitar så att de blir färdiga samtidigt, och lägg dem inte för tätt på plåten — då ångas de i stället för att rosta.
 
 ## Research files by cooking method
 

@@ -22,9 +22,7 @@ Target sous vide bath temperatures (pork tenderloin):
 
 ## Styckesprofil
 
-Fläskfilé är en idealisk kandidat för sous vide: det magra köttet har ingen fettbuffert, varför även lätt överkokning i en konventionell panna märks, medan ett 58 °C bad ger jämna, perfekt rosa resultat från kant till kant.
-
-Sous vide-parametrar: **58–60 °C** i 1–2 timmar (hel filé); sear sedan snabbt i skrikhet panna 1 minut per sida för yta. Innertemperatur: **58–60 °C** med pasteurisering via tid och temperatur. USDA-standard: **63 °C**, 3 minuters vila. Eftertillagning: försumbar (sous vide). Sond insatt längsvis.
+Fläskfilé är en idealisk kandidat för sous vide: det magra köttet har ingen fettbuffert, så även en lätt överkokning i pannan märks, medan ett vattenbad ger jämnt rosa resultat från kant till kant. Bada filén på låg temperatur i en till två timmar och seara den sedan snabbt i en skrikhet panna för ytan. Salta före eller efter badet och servera genast.
 
 ## Source recipes
 

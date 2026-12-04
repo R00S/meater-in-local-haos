@@ -14,7 +14,7 @@ Onions (*Allium cepa*) sautéed as a roasted-style preparation — thick wedges,
 
 ## Styckesprofil
 
-Lökar (*Allium cepa*) sauterade som en ugnsrostningsstil — tjocka klyftor, stora rundlar eller kvartsade halvor sauterade vid medel-hög värme — befinner sig i territoriet mellan karameliserad lök och ugnsrostad lök. 10–15 minuter vid hög värme ger gyllenbrun yta och halvmjuk insida.
+Sauterad lök i rostningsstil — tjocka klyftor, stora rundlar eller kvartsade halvor i medelhög värme — är mellanformen mellan karamelliserad lök och grillad hel lök. Målet är bitar som bryns djupt och får en karamelliserad skorpa medan insidan mjuknar och sötas, och det skiljer sig från den långsamma karamelliseringen som använder tunna skivor och låg värme. 10–15 minuter i het panna med lite olja eller smör räcker, men vänd bitarna så att alla sidor får färg. Färdig när klyftan har skorpa och mjuk insida vid 86–92 °C; mät horisontellt i den tjockaste klyftan.
 
 ## Source recipes
 

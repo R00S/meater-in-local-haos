@@ -31,7 +31,9 @@ sources. This gap is legitimate.
 
 ## Styckesprofil
 
-Kalkonstjälken inkluderar trumpinnen (undre benet, nedanför knäleden) och ibland låret (fäst ovanför knäleden). Ugnsstekning: höga ugnstemperaturer (180–200 °C) i 1,5–2 timmar. Innertemperatur: 80 °C. Eftertillagning: 4–5 °C. Basteras regelbundet för saftig konsistens.
+Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att det arbetade, bindvävsrika köttet behöver tid för att bli mört, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

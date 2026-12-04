@@ -15,7 +15,7 @@ Picanha over live charcoal is the definitive Brazilian *churrasco* preparation �
 
 ## Styckesprofil
 
-Över levande träkol blir picanha den brasilianska *churrasco*-klassikern: hela biten träs på spett med fettkappan utåt och roteras över glöden, så att kappan smälter långsamt och bastar det magra köttet under hela tillagningen. Hemma går det att göra samma sak på rotisserie i en kettle- eller kamadogrill, eller att skära biten i 3–4 cm tjocka skivor tvärs fibrerna och grilla dem direkt över glöden med kappan nedåt först. Kappan ska skåras i ett rutmönster innan den möter värmen, annars krullar den sig och bränns i kanterna. Rökigheten från kolet sätter sig i fettet och är en del av smaken. Eftervärmen är 5–7 °C över het glöd — dra tidigt. Innertemperatur: 52–57 °C medium-rare.
+Över levande träkol blir picanha den brasilianska *churrasco*-klassikern: hela biten träs på spett med fettkappan utåt och roteras över glöden, så att kappan smälter långsamt och bastar det magra köttet under hela tillagningen. Hemma går det att göra samma sak på rotisserie i en kettle- eller kamadogrill, eller att skära biten i 3–4 cm tjocka skivor tvärs fibrerna och grilla dem direkt över glöden med kappan nedåt först. Kappan ska skåras i ett rutmönster innan den möter värmen, annars krullar den sig och bränns i kanterna. Rökigheten från kolet sätter sig i fettet och är en del av smaken. Eftervärmen är 5–7 °C över het glöd — dra tidigt. Innertemperatur: 52 °C medium-rare.
 
 ## Source recipes
 

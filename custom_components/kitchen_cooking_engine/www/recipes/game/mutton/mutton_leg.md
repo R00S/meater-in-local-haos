@@ -63,9 +63,7 @@ Target internal temperature: **75–80 °C (167–176 °F)** for fully cooked, s
 
 ## Styckesprofil
 
-Ett helt fårben (med ben, 2–3 kg) är ett festsnitt i Mellanöstern, Pakistan, Afghanistan, Storbritannien och delar av Europa. Den starka, mogna smaken gynnas av marinering och lång, långsam ugnsstekning vid 160–180 °C i 2,5–4 timmar, täckt för majoriteten av tiden.
-
-Fårbenets starka smak kräver kraftfull kryddning — spiskummin, kardemumma, ingefära, vitlök och yoghurt är gemensamma marinadelement. Vila 15–20 minuter täckt före skärning. Innertemperatur: **75–80 °C (167–176 °F)** för fullt genomstekt, fortfarande saftigt. 85 °C för fall-apart. Eftertillagning: 3–5 °C. Sond i tjockaste köttdelen borta från lårbenet.
+Fårlår är bakdelen på ett äldre får — ofta hel, med ben, 2–3 kg — och feststeken i brittisk, mellanösternsk och centralasiatisk matlagning. Köttet är mörkt, tätfibrigt och starkt i smaken, så det vinner på marinad med yoghurt, spiskummin, kardemumma och vitlök och på lång, låg ugnsvärme. Stek det under lock eller i sluten form med vätska och låt det vila täckt länge efteråt. Sond i den tjockaste delen borta från benet; eftervärmningen är stor i en hel stek — räkna med omkring 8 °C.
 
 ## Research files by cooking method
 

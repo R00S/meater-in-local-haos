@@ -15,9 +15,7 @@ Salmon fillet in the air fryer is cooked by rapid convective circulation of supe
 
 ## Styckesprofil
 
-Laxfilé i airfryern tillagas av snabb konvektionscirkulation av superupphettat luft runt fisken i en kompakt sluten korg, vilket simulerar ugnsstekning i förhöjd hastighet och producerar en yta som bryns snabbare än en konventionell ugnsbakning medan insidan förblir fuktig. Skinnet krispar bra om ytan torkas ordentligt innan tillagning.
-
-Den kompakta geometrin hos de flesta airfryer-korgar innebär att portioner måste dimensioneras för att passa utan överlappning; enskilda filéer på 150–200 g är ideala. Eftertillagning från en airfryer är 3–5 °C — resthärmen från korgen fortsätter att tillaga fisken kort efter uttag. Den snabba tillagningstiden — typiskt 8–12 minuter — innebär att soja-, honung- eller sockerbaserade glasyr karameliseras bra utan att brännas om de appliceras mitt i tillagningen eller precis innan de sista 2 minuterna. Innertemperatur: 60–63 °C.
+Laxfilén blir bra i airfryer: den snabba varmluftscirkulationen i en liten korg torkar ytan och bryner den fortare än en vanlig ugn, medan insidan håller sig saftig. Skinnet krispar om filén torkas ordentligt innan den läggs i korgen, och korgen rymmer en portion på 150–200 g utan överlappning — lägg aldrig filéer på varandra. Eftervärmen är 3–5 °C, eftersom korgen håller värmen kvar en stund efter uttag. Glasyrer med soja, honung eller socker tar färg snabbt; pensla dem mot slutet så att de inte bränns. Filén är klar när köttet precis blivit ogenomskinligt i mitten och lättar i flagor.
 
 ## Source recipes
 

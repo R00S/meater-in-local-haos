@@ -13,6 +13,12 @@ cut_type: Dark Meat
 
 Poaching submerges chicken in hot liquid held below a simmer or lets it finish off heat, with less agitation than a soup simmer. Bone-in thighs can be poached whole or deboned while retaining the bones in the broth; skin and dark meat tolerate the moist method, and aromatics flavour both meat and cooking liquid. The sources vary between residual-heat cooking and a very gentle simmer; only one gives an internal endpoint.
 
+## Styckesprofil
+
+Pochering sjuder köttet försiktigt i vätska. För den här detaljen betyder det att benet håller igen värmen och skinnet ska bli krispigt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Håll vätskan under kokpunkten så att köttet blir mört utan att tråda sig. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipes
 
 ### 1. Connie Veneracion / Umami Days — Poached Chicken Hainanese-Style

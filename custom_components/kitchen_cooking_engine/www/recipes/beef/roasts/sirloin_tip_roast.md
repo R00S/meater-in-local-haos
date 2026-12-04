@@ -2,7 +2,7 @@
 type: cut
 slug: sirloin_tip_roast
 name: Sirloin Tip Roast
-name_sv: Spetsrumstek
+name_sv: Fransyska
 name_da: Klumpsteg
 category: beef
 meat: cow
@@ -62,7 +62,7 @@ The sirloin tip roast (known as the "knuckle" in UK/Australian butchery, "pointe
 
 ## Styckesprofil
 
-Spetsrumstek är en mager, benfri stek från lårets övre del — quadricepsgruppen alldeles under ryggbiffen och ovanför läggen. I svensk butik säljs samma detalj oftast som fransyska; utomlands kallas den beef knuckle, sirloin tip eller Rinderknolle, och det är först när knäskivan och ytterhinnan putsats bort som den blir så mager som den är här.
+Fransyska är en mager, benfri stek från lårets övre del — quadricepsgruppen alldeles under ryggbiffen och ovanför läggen — och den detalj som på engelska kallas *beef knuckle*, i USA även *sirloin tip*. Det är först när knäskivan och ytterhinnan putsats bort som den blir så mager som den är här, och i butik säljs den ofta som hel stek under namnet oxstek eller nötstek.
 
 Muskeln har arbetat mycket och har därför täta, korta fibrer och nästan ingen marmorering — motsatsen till entrecôten. Det gör den beroende av teknik: långsam ugnsstekning vid låg temperatur håller den saftig, medan några graders överkokning gör den torr och trådig. Skivad tunt tvärs över fibrerna ger den ren, tydlig nötsmak och fungerar lika bra kall som varm. Eftervärmningen är 3–5 °C vid vanlig ugnsstekning och uppåt 8 °C om steken gått länge på låg värme, eftersom den magra massan saknar fettlager som håller kvar värmen.
 

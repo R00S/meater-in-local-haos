@@ -50,7 +50,7 @@ Herring (Clupea harengus) is a small, highly oily pelagic fish found widely in t
 
 ## Styckesprofil
 
-Sill (Clupea harengus) är en liten, mycket fet pelagisk fisk utbredd i Nordatlanten och Östersjön. Vid varmtillagning används fisken typiskt hel (rensad, fjällad) eller som flundra (fjärilsöppnad filé) — de tunna benen och det höga fettinnehållet gör den till en snabb fisk att tillaga. Det höga fettinnehållet (upp till 15–20 g per 100 g beroende på säsong och ursprung) självbastar under stekning och grillning, vilket ger krispigt skinn och saftigt kött vid måttliga temperaturer. Överstekning över ca 68 °C ger torrt, smulande kött. Sond placeras i tjockaste partiet bakom skuldran, fri från ryggbenet. Eftervärme är låg (1–2 °C) pga liten massa. Sill är central i nordiska, tyska, holländska och östeuropeiska kök och bär distinkta smakidentiteter i olika kulinariska traditioner.
+Sill (*Clupea harengus*) är havets syster till strömmingen: samma art, men fångad i Nordsjön och Atlanten, större och fetare (10–20 g fett per 100 g beroende på säsong). Svensk fiskdisk skiljer strikt på sill och strömming — sillen är havets fisk och säljs filéad, som dubbelfilé, inlagd (matjes, senapssill, löksill) eller saltad, medan strömmingen hör Östersjön till. Färsk sill är snabb att tillaga: fettet gör att den bastar sig själv i pannan eller på grillen och får krispigt skinn vid måttlig värme. Stek den kort och ta av den medan mitten fortfarande är saftig — blir den för varm blir köttet torrt och smuligt. Sonden sätts i det tjockaste partiet bakom skuldran, fritt från ryggraden.
 
 ## Research files by cooking method
 

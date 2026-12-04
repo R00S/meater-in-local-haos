@@ -876,3 +876,44 @@ and update the reading under the new system.
 **Use high numbers as a work queue.** Assess the cuts under the new system before
 sorting `improvement_potential` descending. Former 0–20 readings are not
 comparable and must not be mixed into that queue.
+
+---
+
+## Swedish temperatures are not USDA temperatures
+
+**The rule: a Swedish profile never states an American safety figure as if it were
+the Swedish recommendation.** The cut files carry USDA values in the frontmatter
+(`usda_safe_c`, `usda_safe_f`) because the temperature model is built on them.
+That is a data contract, not a translation licence: the Swedish
+`## Styckesprofil` is read by a Swedish cook who will follow Livsmedelsverket.
+
+What differs, from Livsmedelsverket itself:
+
+- **Köttfärs — 70 °C.** "För att vara genomstekt ska köttfärs ha nått 70 graders
+  innertemperatur" ([köttfärs](https://www.livsmedelsverket.se/matvanor-halsa--miljo/matsvinn/svinnkoll/kottfars)).
+  USDA's figure for ground meat is 71 °C. When the Swedish text gives the
+  ground-meat safety temperature, it is 70 °C, never 71.
+- **Helt kött — ytan, inte kärnan.**
+  "Det är vanligt att värmebehandlingen av helt kött av sensoriska skäl avbryts
+  innan köttet genomstekts. Det innebär inte några säkerhetsproblem, eftersom
+  bakterierna ursprungligen bara finns på ytan … Detta resonemang gäller alla
+  köttslag, även fläskkött och fågelkött"
+  ([Kontrollwiki, temperatur](https://kontrollwiki.livsmedelsverket.se/artikel/349)).
+  So for a whole muscle — beef, pork or poultry — the Swedish position is that
+  the surface must be properly cooked and the interior temperature is a *sensory*
+  choice. USDA's 63 °C (whole cuts, with rest) and 74 °C (poultry) are not
+  Swedish figures and must not be introduced as such.
+- **Vildsvin — genomstekt om det inte är trikintestat.** "Genomstek … vildsvin som
+  inte testats för trikiner"
+  ([grilla säkert](https://www.livsmedelsverket.se/livsmedel-och-innehall/tillagning-forvaring-hallbarhet/tillagning/grilla-sakert)).
+  No degree is given for it, so the text says *genomstekt*, not a number.
+- **Industrins 70 °C.** Where a single core figure is needed as a safety margin,
+  the trade practice Livsmedelsverket records is 70 °C
+  ([Kontrollwiki](https://kontrollwiki.livsmedelsverket.se/artikel/349)).
+
+How this is enforced: `scripts/check_swedish_profiles.py` fails any Swedish body
+that puts 63, 71 or 74 °C in a sentence about safety, "genomstekt",
+"Livsmedelsverket", a recommendation or "tillräckligt varm", and fails any degree
+the file does not already state somewhere else. If a number genuinely belongs in
+the file, it is added to the **English** research section with its citation — the
+Swedish text is never the only place a figure exists.

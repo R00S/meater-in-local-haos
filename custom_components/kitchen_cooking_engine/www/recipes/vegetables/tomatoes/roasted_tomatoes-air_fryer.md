@@ -30,7 +30,7 @@ negligible because the mass is small and the water content high.
 
 ## Styckesprofil
 
-Tomater (*Solanum lycopersicum*) i airfryern rostas på 8–15 minuter beroende på storlek och mål: körsbärstomater brister och karameliseras på 8–10 minuter vid 200 °C; halverade plomtomater i 12–15 minuter. Klar när karameliserade och mjuka med koncentrerad smak.
+Airfryern är en liten ugn med hård luftcirkulation: den blåser bort gränsskiktet från maten, så tomaternas snittyta tappar sitt ytvatten på minuter i stället för att ligga och ånga. Det är hela poängen här — hinnan torkar och sockret koncentreras innan det inre gelélagret hinner koka ut, vilket ger en sötare och mer formhållen tomat än samma halva i en vanlig varmluftsugn. Fönstret är kort och ensidigt: den blottade ytan kan svartna medan skalet undertill fortfarande är fast, så håll koll mot slutet. Körsbärstomater spricker och karamelliserar snabbt, halverade plommontomater behöver längre tid, och de ska ätas direkt när de är glansiga och mjuka.
 
 ## Source recipes
 

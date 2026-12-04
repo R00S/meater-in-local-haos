@@ -28,17 +28,7 @@ through before turning it.
 
 ## Styckesprofil
 
-Grillning gynnar *secreto*s enda strukturella fördel: det är ett tunt, brett, mycket
-marmorerat blad, så direkt låga renderar de grova fettstrimlorna under de första minuterna
-och krispkanterna innan insidan hinner bli torr. De fyra hämtade källorna är eniga om värmen
-och delar sig om slutpunkten. Den amerikanska leverantörens guide grillar över medelhög värme
-(400–450 °F) direkt i 2–3 minuter per sida och plockar vid **135–140 °F**, vilar till en angiven
-**145 °F** — den enda numeriska instruktionen i materialet. Den belgiska källan kör gasgrill på
-180 °C, 2–3 minuter per sida plus 5 minuter indirekt, och kallar målet *à point* (medium). Den
-norska källan grillar 5–6 minuter och vill ha det "medium / lätt rosa i mitten". Den spanska
-källan — snittets hemmatradition — tillagar det "tills det är väl genomstekt" och säger det
-uttryckligen: gris ska ätas väl tillagat. Det alla fyra delar är processen snarare än
-temperaturen: hög direkt värma, en vändning med tång, kort vila och tunna skivor mot fiber.
+Grillning gynnar seketos enda strukturella fördel: det är ett tunt, brett och mycket marmorerat blad, så direkt värme renderar fettstrimlorna under de första minuterna och ger krispiga kanter innan insidan hinner bli torr. Grilla över medelhög till hög direktvärme och vänd en gång. Skär tvärs fibrerna och salta efter grillningen.
 
 ## Source recipes
 

@@ -15,7 +15,7 @@ Braised eel is one of the great underrepresented culinary traditions: *paling in
 
 ## Styckesprofil
 
-Brässerad ål är en av de stora underrepresenterade kulinariska traditionerna: *paling in 't groen* (ål brässerad i grön örtsås) är Flanderns nationalrätt; *matelote d'anguille* är en hörnsten i det klassiska franska Bourgogneköket; 红烧鳗鱼 (*hóngshāo mán yú*, rödbrässerad ål) är ett celebrerat kinesiskt familjerecept; och *anguille en matelote* har italienska, polska och tyska varianter. Brässering passar ål särskilt väl eftersom det fettrika, kollagenrika köttet svarar på fuktig värme genom att avge kollagen till omgivande vätska och skapa en naturligt gelatinös sås, medan fettet samtidigt berikar brässeringsvätskan. Ålens sondplaceras längsvis från snittytan på en sektion in i centrum av den tjockaste köttdelen. Eftervärmen i en brässeringsvätska är försumbar — den omgivande vätskan buffertar temperaturförändringar.
+Bräserad ål är en av de stora bortglömda traditionerna: belgisk *paling in 't groen* med syrlig örtsås, fransk *matelote d'anguille* på rödvin och den kinesiska *hóngshāo mán yú* med soja och ingefära bygger alla på samma sak — det feta ålköttet får sjuda i en smakrik vätska tills skinnet mjuknar och fettet går ut i såsen. Ålen behöver längre tid än de flesta fiskar; räkna med 20–30 minuters försiktig sjudning och vänd den inte i onödan, den är mjuk redan innan den är klar.
 
 ## Source recipes
 

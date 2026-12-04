@@ -33,22 +33,7 @@ rack height and appearance, and this leaf records them as the evidence they are.
 
 ## Styckesprofil
 
-Grillning i ugn är den enda tomatmetoden i den här filen som värmer från ett håll. Halvorna ligger med
-snittytan uppåt 8–15 cm under ett glödande element, och det som händer är nästan helt en ythändelse:
-paneringen eller osten bryns av strålningsvärme, skalet på undersidan blåsas upp och insidan värms genom
-ledning på minuter i stället för timmar. Därför anger ingen tradition någon innertemperatur för metoden —
-det finns ingen säkerhetsfråga att svara på (en tomat äts rå), och den användbara signalen är visuell:
-ögonblicket då paneringen blir gyllene innan den blir svart.
-
-Strukturen som avgör är tomatens egen: ett tunt yttre skal över en tjock perikarpvägg, med de fröbärande
-facken och deras gel i mitten. Strålningsvärme driver ut vatten ur den blottade snittytan snabbt,
-koncentrerar socker i perikarpen och får fackens gel att kollapsa; skalet, som är mycket mindre
-genomsläppligt, håller kvar ånga på undersidan och är det som reser sig och spricker om halvan ligger för
-länge. En bifftomat behöver hela 10–15 minuter, en plommonhalva 8–12, en körsbärstomat 4–6 och då brister den.
-
-Sond är opraktisk och ingen av de hämtade källorna försöker: massan är för liten och gradienterna i en 3 cm
-halva är större än toleransen. Det källorna faktiskt använder är tid, gallerhöjd och utseende, och det är
-vad det här bladet redovisar som evidens.
+Grillning i ugn är den enda tomatmetoden här som värmer från ett håll: halvorna står med snittytan upp 8–15 cm under ett glödande element, och tillagningen sker nästan helt i ytan. Ströbrödet eller osten bryns av strålningsvärmen, hinnan undertill blåser upp och innandömet värms långsamt genom ledning. Därför tidmäter ingen tradition den här metoden efter innertemperatur — tomaten äts rå och det finns ingen säkerhetsfråga att svara på. Det användbara tecknet är i stället visuellt: ögonblicket då gratängen fått färg och tomaten pyst ut lite saft. Håll koll på avståndet till elementet, det avgör allt.
 
 ## Source recipes
 

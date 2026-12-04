@@ -17,7 +17,9 @@ Duck leg confit cooked in the oven is the definitive application of the confit m
 
 ## Styckesprofil
 
-Anklägg confit tillagad i ugnen är den definitiva tillämpningen av confit-metoden: anklägg med ben och skinn torrmarineras först i salt, örter och kryddor i 12–24 timmar för att krydda köttet djupt, sedan tillagas det nedsänkt i ankfett (eller olivolja) vid 100–140 °C i 2–4 timmar. Innertemperatur: 82–85 °C (mjukt, genomstekt, faller lätt från benet).
+Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att låret behöver lång tid i fett för att bindväven ska brytas ner, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

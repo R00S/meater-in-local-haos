@@ -18,9 +18,7 @@ Target internal temperatures (grill):
 
 ## Styckesprofil
 
-Fläskfilé (*svinemørbrad* / *Schweinefilet* / *solomillo de cerdo*) är det magraste snittet av fläsk och det mest förlåtande för pannstekning — den kokar snabbt (hel filé: 12–15 min totalt; medaljonger: 2 min per sida) och serveras bäst lätt rosa till genomstekt.
-
-Pannstekning: sear hel filé i smör vid hög värme 2–3 minuter per sida för att brynna; avsluta eventuellt i 160–180 °C ugn. Innertemperatur: **63 °C (145 °F)** USDA (med 3 min vila); **68 °C** för lätt rosa mitt. Eftertillagning: 2–3 °C. Sond insatt längsvis in till mitten av filén.
+Fläskfilén (*svinemørbrad* på danska, *Schweinefilet* på tyska, *solomillo de cerdo* på spanska) är det magraste snittet av fläsk och det snabbaste att grilla: hel filé eller medaljonger, hög direkt värme och kort tid. Bryn filén runt om först och flytta den sedan till indirekt värme så att den blir jämnt rosa hela vägen. Låt den vila täckt en stund — den är så smal att eftervärmen fortsätter länge.
 
 ## Source recipes
 

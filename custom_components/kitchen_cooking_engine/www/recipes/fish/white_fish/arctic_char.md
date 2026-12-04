@@ -93,15 +93,7 @@ corpus publishes a char served at 60–63 °C except as a smoke product.
 
 ## Styckesprofil
 
-Röding (*Salvelinus alpinus*; tyska: Saibling; franska: omble chevalier) är en kallvattensalmonid nära besläktad med lax och öring, med fast, fjälligt rosa-orange kött och måttlig fetthalt (5–10 g/100 g). Röding är en premiumfisk i Skandinavien, Island, Kanada och Alperna (Österrike, Schweiz) och anses ha en renare, något sötare smak än lax. Den lämpar sig väl för pannstekning (skinnsida ned i smör), grillning, ugnsbakning, varmrökning i röklåda (abu-röken) och sous vide. Sond placeras i tjockaste delen av filén, fri från pinbenen.
-
-De 22 källorna bakom bladen fördelar sig så här: **19 anger en innertemperatur för fisken, 3 gör det
-inte** — två av dem anger bara ugns- eller rök temperatur, en anger ingen temperatur alls — och siffrorna
-klustrar i två register snarare än i en enda glidande skala. Filémetoderna drar lågt (ugn 42–52 °C,
-panna 54–61 °C, grillad filé 45 °C) medan helfiskmetoderna går högre (50–54 °C på grill, 55/60 °C i den
-tyska källan, 61 °C i den österrikiska pannan). De tre källorna utan innertemperatur är de som lagas på känn: japansk
-kolgrillad saltfisk, kanadensisk ugnsbakning bedömd på flakighet, och den svenska röklådsartikeln som anger
-60–80 °C i röken och tio minuter men ingen innertemperatur.
+Röding (*Salvelinus alpinus*) är en kallvattenslaxfisk nära släkt med lax och öring, med fast, rosa-orange kött och måttlig fetthalt (5–10 g fett per 100 g). I Sverige kommer den från fjällsjöar och odlingar i Norrland och säljs hel, som filé med skinn eller rökt — rökt röding är en norrländsk specialitet. Fettet gör den tåligare än mager vitfisk, och den passar både i panna och i ugn där skinnet krispar vackert. Röding är klar när köttet lättar i flagor och ryggfenan släpper, och den blir torr om den steks igenom. Sonden sätts i den tjockaste delen bakom huvudet.
 
 ## Research files by cooking method
 

@@ -2,7 +2,7 @@
 type: cut
 slug: leg_of_lamb
 name: Leg of Lamb
-name_sv: Lammlår
+name_sv: Lammstek
 name_da: Lammekølle
 category: lamb
 meat: lamb
@@ -84,9 +84,7 @@ Leg of lamb is the quintessential festive roast throughout the Mediterranean, Mi
 
 ## Styckesprofil
 
-Lammben är den quintessentiella festrostningen globalt. Ugnsrostning vid 160–175 °C med vitlöks-örtmarinad, antingen till medium-rosa eller genomstekt beroende på kulinarisk tradition. Spetsa köttet med vitlöksklyftor och ingnid ytan med rosmarin-olja-salt är standardteknik.
-
-Innertemperatur: **57–65 °C (135–149 °F)** för medium-rare till medium; **70–74 °C** för genomstekt (mellanösternsk). Eftertillagning: 4–6 °C. Sond in i tjockaste köttmassan, borta från lårbenet. Vila täckt 15–20 minuter. Tillagningstid: 20–25 minuter per 500 g + 20 minuter extra.
+Lammstek är lammets bakdel, oftast benfri i butik och sammansatt av flera muskler: innanlår, ytterlår, fransyska, rostbiff och rulle. Det är påskens och söndagens stek — finmarmorerad, förlåtande och lika god varm som kall — och den säljs också torrmarinerad eller färdigstekt. Räkna 125–175 gram kött per person och ugnsstek den hel: en rosa kärna för den som vill ha steken saftig, en fastare rosa till medium och helt genomstekt för den som ska skära den kall. Vikten gör eftervärmen stor, upp till 8 °C, så dra steken i tid och låt den vila täckt i minst en kvart.
 
 ## Research files by cooking method
 

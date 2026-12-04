@@ -2,7 +2,7 @@
 type: cut
 slug: chuck_roast
 name: Chuck Roast / Pot Roast
-name_sv: Grytbiff
+name_sv: Högrev
 name_da: Oksetykkam
 category: beef
 meat: cow
@@ -39,7 +39,7 @@ Chuck roast is cut from the shoulder region of the animal (the chuck primal, rou
 
 ## Styckesprofil
 
-Grytbiff skärs ur högrev, det vill säga bogpartiet på nötdjuret, revben 1–5 och ned mot halsen. Högrevsmusklerna — bland andra triceps brachii, supraspinatus och infraspinatus — arbetar hela djurets liv, vilket ger täta fiberknippen med kraftiga bindvävssömmar och rikligt med fett emellan. Det gör detaljen seg vid snabb tillagning och extra smakrik efter långsam tillagning. Klassikern är därför gryta eller långkok i ugn eller slowcooker vid 85–95 °C i tre till fyra timmar, då bindväven löses till gelatin och köttet faller isär. Sonden sätts i den tjockaste muskeldelen, fritt från fettvalkar och ben, och eftervärmningen är försumbar eftersom vätskan buffrar.
+Högrev är bogpartiet på nötdjuret, revben 1–5 och ned mot halsen, och en chuck roast skärs just ur den detaljen. Högrevsmusklerna — bland andra triceps brachii, supraspinatus och infraspinatus — arbetar hela djurets liv, vilket ger täta fiberknippen med kraftiga bindvävssömmar och rikligt med fett emellan. Det gör detaljen seg vid snabb tillagning och extra smakrik efter långsam tillagning. Klassikern är därför gryta eller långkok i ugn eller slowcooker vid låg värme, där vätskan knappt sjuder, i tre till fyra timmar, då bindväven löses till gelatin och köttet faller isär. Sonden sätts i den tjockaste muskeldelen, fritt från fettvalkar och ben, och eftervärmningen är försumbar eftersom vätskan buffrar.
 
 ## Research files by cooking method
 

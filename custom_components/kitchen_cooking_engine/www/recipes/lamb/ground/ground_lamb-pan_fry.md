@@ -40,6 +40,10 @@ recipe, not the transcribed peas curry; and the BBC Good Food moussaka page is
 subscription-walled and its recipe text unverifiable. All three records and their invented
 temperatures were removed; the two sources below replace them.
 
+## Styckesprofil
+
+I pannan gäller det att inte fylla för mycket: malet lamm släpper mycket fett och om pannan blir full kokar köttet i sitt eget fett i stället för att brynas. Stek i omgångar på medelhög värme, tryck sönder klumparna och låt vätskan ånga bort innan du rör om nästa gång. Färsen ska värmas helt igenom, så mät i den tjockaste delen och kontrollera att köttsaften är ofärgad. Häll av överskottsfettet men spara en skvätt till smaken.
+
 ## Source recipes
 
 ### 1. Котлеты из баранины и говядины (Lamb and beef cutlets) — Нина Минина-Р / iamcook.ru

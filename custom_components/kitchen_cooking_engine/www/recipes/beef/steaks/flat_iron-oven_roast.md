@@ -15,7 +15,7 @@ The flat iron steak is cut from the infraspinatus muscle of the shoulder blade, 
 
 ## Styckesprofil
 
-Ugnsstekning av fjäderbladsbogen (flat iron/luffarbiff) görs med fördel som omvänd stekning: biffarna går i låg ugn, 100–130 °C, till strax under måltemperaturen och får sedan en snabb avslutning i het panna eller under grill-elementet. Metoden passar den platta detaljen särskilt bra eftersom den jämna tjockleken ger en smal grå rand och en kärna som är rosa från kant till kant — den stora ytan gör att en konventionell het ugnsstekning annars lätt ger ett brett genomstekt band. Eftervärmen i låg ugn är liten, 1–2 °C, men avslutningen i panna tillför 2–4 °C; dra därför 3–4 °C under målet. Innertemperatur: 54–57 °C medium-rare.
+Ugnsstekning av fjäderbladsbogen (flat iron/luffarbiff) görs med fördel som omvänd stekning: biffarna går i låg ugn till strax under måltemperaturen och får sedan en snabb avslutning i het panna eller under grill-elementet. Metoden passar den platta detaljen särskilt bra eftersom den jämna tjockleken ger en smal grå rand och en kärna som är rosa från kant till kant — den stora ytan gör att en konventionell het ugnsstekning annars lätt ger ett brett genomstekt band. Eftervärmen i låg ugn är liten, 1–2 °C, men avslutningen i panna tillför 2–4 °C; dra därför 3–4 °C under målet. Innertemperatur: 54–57 °C medium-rare.
 
 ## Source recipes
 

@@ -13,6 +13,10 @@ cut_type: White Fish
 
 European grayling (*Thymallus thymallus*; Swedish *harr*) is a lean freshwater salmonid with delicate flesh and small whole-fish portions. Pelles Fiske's recipe cuts cleaned, scaled fish into thick pieces and boils them in seasoned water, a direct preparation suited to lakeside cooking when equipment and ingredients are limited. The source gives a qualitative endpoint—flesh releasing from the bones—but no water temperature, cooking duration, thermometer target, or resting guidance. As small pieces are removed from boiling liquid, carryover is likely limited, but the source does not measure it; no numerical value is assigned.
 
+## Styckesprofil
+
+Kokt harr är ovanligt men fungerar: fisken läggs hel och rensad i lätt saltat vatten med kryddpeppar och lagerblad och får sjuda försiktigt tills köttet släpper från benet. Harr är mager och fin i strukturen, så vattnet ska bara sjuda — ett hårt kok river sönder köttet. Serveras med smält smör och potatis.
+
 ## Source recipes
 
 ### 1. Pelles Fiske — Kokt harr i bit

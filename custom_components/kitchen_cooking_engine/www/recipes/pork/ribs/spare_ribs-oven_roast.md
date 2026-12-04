@@ -19,9 +19,7 @@ Both methods target **88–95 °C (190–203 °F)** internal — the temperature
 
 ## Styckesprofil
 
-Ugnsrostning är den vanligaste hemmetoden för spareribs med två distinkta tillvägagångssätt: (1) **låg-och-långsam folinrad** (120–140 °C i 3–4 timmar, folien förseglad för att fånga fukt, sedan öppnad och glaserad vid 220 °C i 15–20 min); (2) **direkt högrösteri** (220–230 °C i 45–60 min, ständigt pensling).
-
-Innertemperatur: **88–95 °C (190–203 °F)** för fall-från-benet. Eftertillagning: försumbar. Sond längs benets riktning in till köttmassan. Vila 5–10 minuter täckt.
+Ugnen är ett bekvämt sätt att laga tunna revbensspjäll: lägg dem på en plåt med lite vätska, täck med folie och låt dem gå länge på låg värme så att hinnan och bindväven mjuknar. Ta av folien mot slutet och glasera eller krydda ytan så att den får färg. Dra av hinnan på insidan först — annars blir revbenen sega.
 
 ## Source recipes
 

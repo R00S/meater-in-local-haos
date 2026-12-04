@@ -30,21 +30,7 @@ juice rather than food safety.
 
 ## Styckesprofil
 
-Planchastekning — *a la plancha* på snittets eget språk — är den metod de spanska källorna
-behandlar som standard för detta stycke: ett tunt, oregelbundet blad av mycket marmorerad
-skulder-buk-muskel på en mycket het plancha eller grillplatta ett par minuter per sida, vänd
-exakt en gång, vilat kort och saltat **efter** stekningen. De fem hämtade källorna är eniga om
-fysiken men oeniga om slutpunkten. De spanska plancharecepten nämner aldrig någon
-innertemperatur: Directo al Paladar bedömer biten på dess kant (*canto*) och tar bort den "när
-den är som vi vill ha den, saftig och krispig", medan Corens vermouthrecept vänder tunna fileer
-i knappt 90 sekunder per sida. Den schweizisk-tyska källan är den enda som anger ett tal, och
-det är medvetet lågt: **55–60 °C** "rosa / medium rare", stekt 2–4 minuter per sida i gjutjärn
-och färdig med citrus i stället för salt. Den tyska källan skär köttet i bitar, bryner det i
-rykande het olja och vilar det i 80 °C ugn; den schweizisk-franska bryner 3–3½ minuter per
-sida och vilar fem minuter på galler. Den strukturella konstanten i alla fem: salta sent
-(eller inte alls under tillagningen), hög värme kort, en vändning bara, vila före uppskärning
-mot fiber — fettstrimlorna renderas i första minuten, och varje minut därefter kostar saft
-snarare än livsmedelssäkerhet.
+Planchastekning — *a la plancha* på snittets eget språk — är den metod de spanska källorna behandlar som standard för seketo: ett tunt, oregelbundet blad av marmorerad skulder-buk-muskel på en mycket het plancha eller gjutjärnsplatta, ett par minuter per sida och exakt en vändning. Salta efter stekningen, inte före, och låt biten vila kort. Skär den tvärs fibrerna.
 
 ## Source recipes
 

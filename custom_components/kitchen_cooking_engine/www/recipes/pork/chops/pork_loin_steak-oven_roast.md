@@ -24,15 +24,7 @@ oven heat instead. Carryover of 2–4 °C applies as with every method for this 
 
 ## Styckesprofil
 
-Ugnsrostning omger steaken med stilla eller varmluftsdriven het luft: ingen pannkontakt, ingen
-vätska, ingen vändning, och en jämn uppvärmning från alla ytor samtidigt. De hämtade källorna
-kör 200–228 °C i 15–20 minuter, två av dem kryddar rå steaken direkt på en bakplåt och två
-bygger ett bädd (potatis eller grönsaksspread) under köttet. För en mager, enhetlig
-2,5–3,5 cm loin-steke är fördelen passiviteten — det platta stycket ligger plant, tillagas
-utan heta punkter och kräver ingen hantering — medan risken är den bekanta: torr luft
-transporterar fuktighet bort från ytan snabbare än pannans fettfilm, så fönstret mellan
-rostat och uttorkat är metodens eget. Eftervärmen på 2–4 °C gäller som för varje metod för
-detta stycke.
+Ugnsrostning omger skivan med varm luft: ingen pannkontakt, ingen vändning och en jämn uppvärmning från alla håll samtidigt, vilket passar en jämntjock och mager skiva. Lägg skivan på plåt eller i form, gärna på en bädd av rotfrukter som tar upp fettet, och låt den gå klart utan att öppna ugnen i onödan. Vila den täckt så att saften hinner tillbaka.
 
 ## Source recipes
 

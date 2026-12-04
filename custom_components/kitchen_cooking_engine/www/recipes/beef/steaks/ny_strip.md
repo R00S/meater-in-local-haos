@@ -2,7 +2,7 @@
 type: cut
 slug: ny_strip
 name: New York Strip
-name_sv: New York Strip
+name_sv: Ryggbiff, främre delen
 name_da: New York strip
 category: beef
 meat: cow
@@ -77,7 +77,7 @@ The strip is leaner than the ribeye but more forgiving than the tenderloin; its 
 
 ## Styckesprofil
 
-New York strip är handelsnamnet på en biff av **ryggbiff** — närmare bestämt den främre delen av ryggbiffen, strip loin, som i svensk styckning ligger mellan entrecôten och den bakre sirloin-delen ovanför filén. Det är en enmuskelbiff av *longissimus dorsi* med fast, lite grövre konsistens än entrecôte och en tydlig fettkappa eller fettlist längs ena sidan som ska sitta kvar under tillagningen. Marmoreringen är måttlig: mindre självbasning än entrecôte, men betydligt mer förlåtande än filén, och smaken är tydligt nötig. I svenska butiker säljs detaljen ofta som ryggbiff eller som skivad biff med kappa. Skär bort den grova hinnan på fettlisten om den är seg, men lämna fettet. Innertemperatur: 54–57 °C medium-rare.
+Ryggbiff, främre delen — *strip loin* i amerikansk styckning, som biff ofta såld under handelsnamnet **New York strip** — ligger mellan entrecôten och den bakre delen av ryggbiffen ovanför filén. Det är en enmuskelbiff av *longissimus dorsi* med fast, lite grövre konsistens än entrecôte och en tydlig fettkappa eller fettlist längs ena sidan som ska sitta kvar under tillagningen. Marmoreringen är måttlig: mindre självbasning än entrecôte, men betydligt mer förlåtande än filén, och smaken är tydligt nötig. I svenska butiker säljs detaljen ofta som ryggbiff eller som skivad biff med kappa. Skär bort den grova hinnan på fettlisten om den är seg, men lämna fettet. Innertemperatur: 54–57 °C medium-rare.
 
 ## Research files by cooking method
 

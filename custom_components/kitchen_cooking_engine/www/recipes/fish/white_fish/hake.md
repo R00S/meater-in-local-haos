@@ -50,9 +50,7 @@ Hake (*Merluccius merluccius*, European hake; *Merluccius capensis/paradoxus*, C
 
 ## Styckesprofil
 
-Hake (*Merluccius merluccius*, europeisk hake; *Merluccius capensis/paradoxus*, kapsk hake; *Merluccius productus*, stillahavshake) är en slank, utsträckt fisk av familjen Merlucciidae. Filén är skärd från flankerna och löper från bakom bröstfenorna till stjärten; köttet är magert (< 1% fett), fast rått och ger stora rena fjäll när kokt.
-
-Sidans muskler är sammansatta av W-formade myotomer separerade av kollagenrika myosepta; denna struktur ger hake sin karakteristiska stora fjällning och innebär att den separerar rent vid de naturliga sömmarna när kokt. Köttet är något mjukare än torsk rått men hårdnar till en liknande textur under värme. Det är den dominerande matfisken i iberisk cuisine (*merluza* på spanska, *pescada* på portugisiska) och viktig i marockanska, västafrikanska och brittiska traditioner. Eftertillagning är minimal (2–3 °C); dra vid 60–63 °C för fuktiga fjäll. Innertemperatur: 60–63 °C.
+Kummel (*Merluccius merluccius*) är en slank torskfisk från nordöstra Atlanten och Medelhavet, där den är den viktigaste matfisken i spansk och portugisisk matlagning (*merluza*, *pescada*). Filén skärs från flankerna och är mager, med fast kött som delar sig i stora, rena flagor när det är klart. Det är just flagorna som kännetecknar kummel: köttet hänger ihop i långa segment som släpper rent vid de naturliga sömmarna, vilket gör fisken lätt att servera men också känslig — den tål inte att ligga kvar i pannan. Kummel är något mjukare än torsk rått och blir fastare vid värme; ta den av värmen när flagorna precis blivit ogenomskinliga och släpper från benet. Sonden sätts i den tjockaste delen av filén, från sidan.
 
 ## Research files by cooking method
 

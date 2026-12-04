@@ -17,7 +17,7 @@ cut_type: Roasts
 
 ## Styckesprofil
 
-*Väntar på källinsamling.*
+Lammsteken kan rökas som en feststek om du håller temperaturen jämn och låg: röken ger ytan en mörk krusta medan steken långsamt blir rosa inuti. Krydda med rosmarin, vitlök och peppar, låt den ligga i rök och mät i den tjockaste muskeldelen borta från benet. Dra den vid rosa kärna och räkna med eftervärme i den stora biten. Låt steken vila täckt innan den skivas, och spara skyn till såsen.
 
 ## Source recipes
 

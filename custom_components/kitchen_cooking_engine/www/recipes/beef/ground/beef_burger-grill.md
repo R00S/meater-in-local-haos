@@ -14,7 +14,17 @@ Ground beef burgers are formed patties of minced beef, most commonly from a blen
 
 ## Styckesprofil
 
-På grillen tillagas nötburgaren av direkt värme över glöd eller gas: de två plansidorna får kraftig Maillard-bryning och fettet som smälter ut droppar ner och ger den rökiga grillarom som pannstekning inte kan ge. Biffen formas två till två och en halv centimeter tjock med en liten fördjupning i mitten så att den inte kupar sig, och vänds en gång. Direktvärme över het glöd bränner ytan snabbt, så en tjock burgare kan behöva flyttas till indirekt värme för att bli genomstekt utan att ytan blir vidbränd. Eftervärmningen är liten i den tunna formen men märkbar i tjocka restaurangburgare, där den tas av några grader före målet. Nötfärs ska alltid upp i 71 °C — medium eller rare är inte säkert för malet kött.
+På grillen tillagas nötburgaren av direkt värme över glöd eller gas: de två plansidorna får kraftig Maillard-bryning och fettet som smälter ut droppar ner och ger den rökiga grillarom som pannstekning inte kan ge. Biffen formas två till två och en halv centimeter tjock med en liten fördjupning i mitten så att den inte kupar sig, och vänds en gång. Direktvärme över het glöd bränner ytan snabbt, så en tjock burgare kan behöva flyttas till indirekt värme för att bli genomstekt utan att ytan blir vidbränd. Eftervärmningen är liten i den tunna formen men märkbar i tjocka restaurangburgare, där den tas av några grader före målet. Nötfärs ska alltid upp i 70 °C enligt Livsmedelsverket — medium eller rare är inte säkert för malet kött.
+
+
+## Swedish safety temperature — Livsmedelsverket
+
+Livsmedelsverket: "För att vara genomstekt ska köttfärs ha nått 70 graders
+innertemperatur" — the colour of the meat is not a safe guide
+([köttfärs](https://www.livsmedelsverket.se/matvanor-halsa--miljo/matsvinn/svinnkoll/kottfars)).
+The frontmatter keeps USDA's 71 °C because the temperature model is built on it;
+the Swedish `## Styckesprofil` states the Swedish 70 °C, as a Swedish cook will
+follow Livsmedelsverket rather than USDA.
 
 ## Source recipes
 

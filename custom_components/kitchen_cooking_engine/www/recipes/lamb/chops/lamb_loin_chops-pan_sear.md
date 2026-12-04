@@ -28,9 +28,7 @@ Target: **57–62 °C (135–144 °F)** for medium (slightly pink). Africanbites
 
 ## Styckesprofil
 
-Lammryggstek (lumbarsnitt, T-ben) är lammets T-ben — innehåller både loin och en liten del av filén. De är större och köttigare än ryggkotletter. I UK säljs de som "lamb chump chops" (något annorlunda snitt, från rumpen). 
-
-Het gjutjärns- eller tung panna, 4–5 minuter per sida, sedan vila. Sond in i den tjockaste loin-muskeldelen borta från benet. Innertemperatur: **57–63 °C (135–145 °F)** för medium-rare till medium. Eftertillagning: 3–4 °C. Basta med rosmarin-vitlökssmör under de sista minuterna.
+Parkotletten är tjockare än de enkla kotletterna och mår bäst av att startas på fettkanten i en het, torr panna så att fettet renderar innan köttet bränns. Lägg den sedan ned och vänd en gång; i en gjutjärnspanna kan du ösa med smör och vitlök de sista minuterna. Mät borta från benet, i den tjockaste köttdelen — benet leder värme och ger för höga värden om sonden ligger för nära. Vila några minuter, den dubbla kotletten har mer eftervärme än en enkel.
 
 ## Source recipes
 

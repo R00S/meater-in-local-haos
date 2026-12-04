@@ -15,7 +15,7 @@ Braising/stewing Baltic herring (Russian *salaka* тушёная, Latvian *reņ�
 
 ## Styckesprofil
 
-Bräsering/stuvning av strömming (ryska *салака тушёная*, lettiska *reņģes sautētas*) är Östersjöns östra fuktmetod: rensad fisk läggs över en säng av stuvade grönsaker eller lök, lite vätska eller grädde tillsätts och fisken tillagas täckt eller i sås på mild värme tills köttet lossnar. Metoden passar den lilla fisken eftersom den är förlåtande — ingen yta att skydda, ingen filé att riva sönder, och såsen skyddar det magra köttet. De två ryska källorna är stuvningar i kastrull med lock; den lettiska källan namnger sin rätt *sautētas* (stuvad) och utför bräseringen i ugn vid 200 °C i grädde. Ingen källa anger innertemperatur; alla använder tid och textur som slutpunkt.
+Bräsering är den östra Östersjöns metod — rysk *salaka* och lettisk *reņģes sautētas* — där rensad strömming läggs på en bädd av långkokt lök och grönsaker med lite vätska eller grädde och får bli klar under lock. Fisken ångas ovanför bädden i stället för att koka sönder, och den feta smaken går ut i såsen. Håll grytan på svag sjudning; strömmingens tunna ben och lösa kött tål inget kraftigt kok.
 
 ## Source recipes
 

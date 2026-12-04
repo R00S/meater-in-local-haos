@@ -14,7 +14,7 @@ Sweet potato (*Ipomoea batatas*) in the air fryer achieves crispy, caramelised s
 
 ## Styckesprofil
 
-Sötpotatis (*Ipomoea batatas*) i airfryern uppnår knaprig, karameliserad yta och mjuk, söt insida på 35–45 minuter (hel) eller 20–25 minuter (halverad eller i tärningar). Sötpotatisens höga sockerhalt gör den naturligt benägen till karamelisering. Klar när insidan är 98–100 °C.
+Sötpotatis i airfryer blir snabbt mjuk inuti och karamelliserad runt kanterna, eftersom den varma luften träffar alla sidor samtidigt. Skär den i jämna klyftor eller tärningar, blanda med olja och salt och lägg dem i ett lager i korgen — ligger de på varandra blir de ångade och sladdriga. Skaka korgen någon gång under tiden så att bitarna får färg runtom. Känn med en gaffel: den ska gå igenom utan motstånd och kanterna ska vara mörkt gyllene.
 
 ## Source recipes
 

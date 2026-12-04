@@ -2,7 +2,7 @@
 type: cut
 slug: skirt_steak
 name: Skirt Steak
-name_sv: Skirt
+name_sv: Mellangärde
 name_da: Skirt steak
 category: beef
 meat: cow
@@ -56,7 +56,7 @@ Skirt steak is cut from the plate section of the beef carcass, comprising two di
 
 ## Styckesprofil
 
-Skirt steak heter mellangärde i svensk styckning och är en tunn muskel som sitter strax under revbenen, strax bakom frambenen. Svenskt Kött delar den i yttre bringfästet (*outside skirt*), som sitter närmast bringan och är den tjockare och saftigare delen, och inre bringfästet (*inside skirt*), som övergår i flanksteken. Båda har långa, grova muskelfibrer med tydliga fettstråk mellan fiberbuntarna och en tunn hinna som ska tas bort före tillagning. Köttet är smakrikt men blir segt om det skivas längs fibrerna, så det ska alltid skäras tvärs över dem efter vila. Detaljen är grunden i mexikansk *arrachera* och fajitas, argentinsk *entraña* och brasiliansk *fraldinha*, och är som bäst vid 52–57 °C, innan fibrerna drar ihop sig.
+Mellangärde — *skirt steak* på engelska — är en tunn muskel som sitter strax under revbenen, strax bakom frambenen. Svenskt Kött delar den i yttre bringfästet (*outside skirt*), som sitter närmast bringan och är den tjockare och saftigare delen, och inre bringfästet (*inside skirt*), som övergår i flanksteken. Båda har långa, grova muskelfibrer med tydliga fettstråk mellan fiberbuntarna och en tunn hinna som ska tas bort före tillagning. Köttet är smakrikt men blir segt om det skivas längs fibrerna, så det ska alltid skäras tvärs över dem efter vila. Detaljen är grunden i mexikansk *arrachera* och fajitas, argentinsk *entraña* och brasiliansk *fraldinha*, och är som bäst vid 52–57 °C, innan fibrerna drar ihop sig.
 
 ## Research files by cooking method
 

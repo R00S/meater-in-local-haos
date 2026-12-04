@@ -2,7 +2,7 @@
 type: cut
 slug: whole_duck
 name: Whole Duck
-name_sv: Hel and
+name_sv: Hel anka
 name_da: Hel and
 category: poultry
 meat: duck
@@ -48,7 +48,7 @@ Target internal temperature: **165 °F (74 °C) in the thigh** — USDA minimum 
 
 ## Styckesprofil
 
-En hel anka presenterar en tillagningsutmaning: bröstet är bäst vid 57–63 °C medan benen och låren behöver 74–80 °C. Innertemperatur: 63 °C (mäts i bröstet). Eftertillagning: 4–6 °C. Tillagnings tid: 2–2,5 timmar totalt för en 2–3 kg anka.
+En hel anka är fetare än någon annan stekfågel i vanlig handel, och större delen av fettet ligger under skinnet och måste renderas ut för att ytan ska bli krispig. Samtidigt vill bröstet ha lägre temperatur än låren, som är sega och bindvävsrika: antingen accepterar man ett välstekt bröst, eller så tar man fågeln långsamt och lågt och låter fettet rinna av efter hand. Pricka skinnet, salta och torka ytan före rostning, och häll av fettet ur formen med jämna mellanrum. Måltemperatur i appen är 74 °C i låret och 82 °C om du vill ha benen riktigt möra. I svensk handel säljs anka oftast fryst.
 
 ## Research files by cooking method
 

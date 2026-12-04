@@ -2,7 +2,7 @@
 type: cut
 slug: duck_breast
 name: Duck Breast
-name_sv: Andbröst
+name_sv: Ankbröst
 name_da: Andebryst
 category: poultry
 meat: duck
@@ -58,7 +58,7 @@ Target internal temperature: **135–145 °F (57–63 °C)** — medium-rare, pu
 
 ## Styckesprofil
 
-Ankbröst är ett mörkt, rikt snitt med tjockt subcutant fett. Till skillnad från kycklingbröst tillagas det bäst till medium-rare (57–63 °C). Innertemperatur: 57–60 °C. Eftertillagning: 3–4 °C. Alltid börja med kallt panna (skinnsidan ned) för att smälta fettet långsamt.
+Ankbröst är ett mörkt, rikt snitt med ett tjockt fettlager under det ristade skinnet — och det är fettet som bestämmer tillagningen. Skinnsidan ska ner i en kall eller svagt uppvärmd panna så att fettet smälter långsamt och skinnet blir krispigt, innan bröstet går vidare i ugnen och precis når målet. Köttet är bäst rosa: måltemperatur i appen är 54 °C för rare och 60 °C för medium, och eftervärmen tar det sista. Skär bröstet i skivor tvärs fibrerna och servera skinnet först. Enligt Livsmedelsverket är det för helt kött ytan som avgör säkerheten; innertemperaturen är en smakfråga.
 
 ## Research files by cooking method
 

@@ -43,7 +43,7 @@ Parsnips (*Pastinaca sativa*) in the air fryer become golden, caramelised and cr
 
 ## Styckesprofil
 
-Palsternacka (*Pastinaca sativa*) i airfryern blir gyllenbrun, karameliserad och krispig vid topparna på 16–20 minuter vid 190–200 °C — snabbare än ugnsstekning. Skär i klyftor, olja. Klar när gyllenbrun och genomstekt med karameliserade kanter.
+Palsternackan är en rotfrukt som i Sverige är som bäst under hösten och vintern, då kylan omvandlar stärkelse till socker och roten blir sötare; den säljs i butik året runt men är billigast på hösten. Roten är vit, fast och har en söt, nötig smak som påminner om morot men är djupare, och den passar därför både i rotmos och som egen rätt. Skär den i klyftor eller stavar och rosta i ugn eller airfryer med olja, salt och gärna honung — kanterna karamelliserar och insidan blir mjuk. Den grova kärnan i stora rötter kan vara träig och ska skäras bort, och palsternackan behöver lika lång tid som moroten eller lite längre.
 
 ## Research files by cooking method
 

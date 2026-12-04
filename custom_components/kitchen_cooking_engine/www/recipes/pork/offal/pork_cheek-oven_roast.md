@@ -14,9 +14,7 @@ Oven roasting pork cheeks is a hybrid method: the cheeks sit in a small amount o
 
 ## Styckesprofil
 
-Ugnsrostning av fläskkind är en hybridmetod: kinden sitter i lite vätska (sherry, vin eller fond, ca 1 cm djupt) så att den submergeradeundersidan sakta bräseras medan den exponerade toppen karameliserar i torr ugnsvarme. Detta ger en dubbel textur.
-
-Ugn 180–200 °C, 1,5–2 timmar. Innertemperatur: **82–88 °C (180–190 °F)** för karameliserad yta med gelatinöst inre. Eftertillagning: 2–3 °C. Sond in i tjockaste köttmassan. Spanska *carrilleras al vino de Jerez* och *carrilleras a la sevillana* är representativa recept.
+Ugnsrostning av fläskkind är en hybridmetod: kinderna ligger i lite vätska — sherry, vin eller fond — så att undersidan sakta bräseras medan den exponerade toppen karamelliserar i torr ugnsvärme. Det ger en dubbel textur, mjuk inuti och brynt utanpå. Spanska *carrilleras al vino de Jerez* är förebilden; håll koll på vätskan så att den inte kokar torrt.
 
 ## Source recipes
 

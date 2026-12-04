@@ -69,24 +69,7 @@ evidence here. This hub covers the cured, pre-cooked, rind-on joint.
 
 ## Styckesprofil
 
-En härdad skinka är grisens **bakben** — muskelgruppen kring lårbenet (*biceps femoris*,
-*semitendinosus*, *semimembranosus*), hel, saltad eller lagad i saltlake, vanligen rökt och såld
-med **svål och underhudsfett** kvar. Härdningen definierar snittet strukturellt: saltet har dragit
-ut vatten, proteinerna är delvis denaturerade och köttet är **redan tillagat och säkert** innan
-det når köket. I den spiral-skurna form som dominerar materialet är benet sedan skuret i en
-sammanhängande spiral, så det är på samma gång en hel stek och en stapel skivor.
-
-Det gör detta till projektets enda snitt där sonden bekräftar en **uppvärmning** i stället för att
-mäta doneness. Varje hämtat recept i båda bladen siktar på samma platå, **60 °C (140 °F)**, som
-också är registrets `usda_safe_c`; den enda källan som drar lägre (49 °C, smoking-meat.com) gör det
-eftersom skinkan redan är färdig och slutpunkten den bedömer är den yttre skivans krispighet.
-Eftertillagning: 5 °C över 10–20 minuters vila; en källa drar vid 57 °C just för att landa på
-60 °C.
-
-Svålen och fettlagret är metodens arbetsdelar: de isolerar mot ugns- eller rökluft, de håller
-rutmönstret som glasyren fäster i, och de är där kryddnejlikorna trycks in. Innertemperatur:
-**60 °C (140 °F)**. Sond i den tjockaste köttmassan, borta från lårbenets kärna. Vila 10–20
-minuter täckt.
+Rökt skinka är grisens bakben som saltats och rökts, och den är oftast färdigkokt när den köps — i svensk butik som hel julskinka eller som skivad påläggsskinka. Eftersom den redan är tillagad handlar värmningen om att få den genomvarm utan att torka ut den. Värm den långsamt i ugn under folie eller i vattenbad och glasera först mot slutet. Sond i den tjockaste delen, borta från benet.
 
 ## Research files by cooking method
 

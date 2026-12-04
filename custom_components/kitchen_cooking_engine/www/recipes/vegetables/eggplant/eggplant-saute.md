@@ -14,7 +14,7 @@ Eggplant (*Solanum melongena*) sautéed in a hot, well-oiled pan produces intens
 
 ## Styckesprofil
 
-Aubergine (*Solanum melongena*) sauterad i en het, väl-oljad panna ger intensivt brynnade, djupt smakrika bitar på bråkdelen av den tid som krävs för ugnsstekning. Sautera i 8–10 minuter vid hög värme. Klar när djupt gyllenbrun och mjuk.
+Sauterad aubergine i het, väloljad panna ger intensivt brynta och smakrika bitar på en bråkdel av tiden som ugnsrostning kräver. Den kompakta fruktkroppen suger först upp fett innan ytan blir tillräckligt varm för Maillardbryning — hemligheten bakom jämn färg utan fettighet är en riktigt het panna och tillräckligt med olja, så att ytan förseglas innan absorptionen blir mättande. Skivor, tärningar eller stavar på 1–1,5 cm är lagom; tjockare bitar riskerar att vara råa i mitten när ytan redan är mörk. Innertemperaturen för färdig sauterad aubergine är 78–85 °C, då innandömet är krämigt men biten håller formen.
 
 ## Source recipes
 

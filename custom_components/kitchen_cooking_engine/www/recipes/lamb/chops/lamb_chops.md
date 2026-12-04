@@ -2,7 +2,7 @@
 type: cut
 slug: lamb_chops
 name: Lamb Chops
-name_sv: Lammkotlett
+name_sv: Lammkotletter
 name_da: Lammekoteletter
 category: lamb
 meat: lamb
@@ -74,9 +74,7 @@ Target internal temperatures (from Africanbites.com):
 
 ## Styckesprofil
 
-Lammkotletter (rygg- och lumbarkotletter) är de klassiska grillningssnitten. Ryggkotletter är mindre och magrare; lumbarkotletter är större och fetare. Grilla vid direkt medel-hög värme, 4–5 minuter per sida.
-
-Fettet behöver tid att smälta ned — att placera kotletterna på sidan för att renda fettlisten är ett professionellt trick som förhindrar flammor. Sond in i den tjockaste muskeldelen borta från benet. Innertemperatur: **57–63 °C (135–145 °F)** för medium-rare till medium. Eftertillagning: 3–4 °C.
+Höstens grillkväll börjar ofta med lammkotletter: skivor skurna rakt över kotlettraden på lammets rygg, så att varje kotlett består av filé med ben. Svenskt Kött skiljer på enkla kotletter, som delats mitt itu längs ryggbenet, och dubbla, så kallade parkotletter; de enkla är små, och man räknar tre till fyra per person. Benet och fettet kring filén gör köttet saftigt och smakrikt, så varken fettkappa eller ben ska skäras bort före tillagning. Pannstek eller grilla hastigt på hög värme och mät i den tjockaste delen av filén och dra den vid medium-rare — rosa kärna — eller medium om du vill ha den fastare. Vila tre minuter — eftervärmen tar kotletten 3 °C till.
 
 ## Research files by cooking method
 

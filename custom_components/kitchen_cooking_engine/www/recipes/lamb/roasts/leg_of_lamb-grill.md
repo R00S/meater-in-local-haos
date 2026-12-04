@@ -26,9 +26,7 @@ Leg of lamb on the grill is typically prepared as a butterflied leg — bone rem
 
 ## Styckesprofil
 
-Lammbenstek på grillen tillagas typiskt som ett fjärilat ben — benet borttaget, utslaget och grillat över hög värme. Det är tillvägagångssättet i Australien, Sydafrika, Grekland och i Mellanöstern. Hela ben kan också spetstegas (rotisserie).
-
-Grilla det fjärilade benet vid medel-hög direkt värme, 6–8 minuter per sida, sedan indirekt till färdig temperatur. Innertemperatur: **57–65 °C (135–149 °F)** för medium-rare till medium (rosa mitt); **70–74 °C** för genomstekt. Eftertillagning: 4–6 °C. Sond in i tjockaste köttmassan, borta från lårbenet.
+En hel lammstek på grillen ska inte ligga över direkt glöd — då bränns ytan långt innan mitten är klar. Grilla den indirekt, med locket på och glöden på ena sidan, eller på roterande spett, och mät i den tjockaste muskeldelen borta från benet. Dra den vid rosa kärna och låt den vila länge; den stora steken har rejäl eftervärme. Skyn som samlas när steken vilar är en färdig sås.
 
 ## Source recipes
 

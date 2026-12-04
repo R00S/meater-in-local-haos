@@ -72,9 +72,7 @@ Target internal temperature: **70–74 °C (158–165 °F)**.
 
 ## Styckesprofil
 
-Fårkött avser köttet från ett får äldre än ett år (typiskt 2–4 år), med starkare, mer uttalad smak än lamm. Fårköttkotletter är populära i tyska, brittiska, mellanösternska och sydasiatiska traditioner. Den starkare smaken gynnas av aromatisk kryddning (vitlök, lök, timjan, spiskummin) och köttet tillagas typiskt genomstekt.
-
-Fårköttets röda fiber och täta muskelstruktur tål höga temperaturer utan att bli torrt i samma utsträckning som lamm. Pannsteka i smör med rosmarin och vitlök tills genomstekt — 4–5 minuter per sida. Innertemperatur: **70–74 °C (158–165 °F)**. Eftertillagning: 3–4 °C.
+Fårkotlett skärs av ryggen eller revbenen på ett får som är äldre än ett år och är mindre och grövre i fibern än lammkotletten. Köttet är mörkare och smaken kraftigare och mer aromatisk, vilket tål rejäl kryddning — vitlök, timjan, spiskummin och svartpeppar. Kotletten steks i smör på medelhög värme, 4–5 minuter per sida, och kan ätas rosa till medium; den tätare fibern tål mer värme än lammets. Sond i den tjockaste muskeldelen borta från benet, eftervärmning omkring 3 °C.
 
 ## Research files by cooking method
 

@@ -31,7 +31,7 @@ Target internal temperature: **85–90 °C (185–194 °F)** for full braised te
 
 ## Styckesprofil
 
-Bräsering av lammhals på spis eller i låg ugn omvandlar ett av de mest kollagenrika snitten till djupt smakrika, gelatinösa, möra skivor i en unctuous sås. Processen: bryn halsbitarna hårt i olja, deglasera med vin/buljong/tomat, sjud sedan täckt i 160–170 °C ugn eller på spis i 1,5–2,5 timmar. Innertemperatur: **85–90 °C (185–194 °F)** för fall-från-benet-resultat — tid vid temperatur är lika viktigt som temperaturen i sig. Sond in i tjockaste köttmassan, borta från halskotor.
+Halsen skärs i tjocka rundlar eller läggs i som hel bit, och bräsering är det som gör den rättvisa: köttet runt halskotorna är fullt av bindväv och behöver tid i vätska för att bli mört. Bryn rundlarna först, lägg dem i en gryta med lök, morot, lagerblad och kryddpeppar och häll på fond så att det når halvvägs upp. Låt puttra under lock tills köttet lossnar från kotorna, och smaka av skyn med en skvätt vin eller ättika. Servera med potatismos eller rotmos.
 
 ## Source recipes
 

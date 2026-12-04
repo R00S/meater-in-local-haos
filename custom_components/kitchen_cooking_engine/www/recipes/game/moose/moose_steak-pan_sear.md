@@ -28,9 +28,7 @@ Target internal temperature: **58–63 °C (136–145 °F)** for medium-rare to 
 
 ## Styckesprofil
 
-Pannstekning av älgstek (rygg, ryggsträng eller haunch-skiva) är standardmetoden för inomhustillagning i hela Skandinavien, Finland och norra Kanada. Det magra köttet sears hett och snabbt i smör eller klarat smör — 3–5 minuter per sida — dras sedan väl före välgenomstekt.
-
-Vissa skandinaviska recept avslutar i en 125–140 °C ugn efter searing för mer kontrollerad genomkokning. Innertemperatur: **58–63 °C (136–145 °F)** för medium-rare till medium. Överskrid inte 68 °C — köttet torkar snabbt ovanför denna punkt. Eftertillagning: 3–4 °C. Sond insatt parallellt med skivans yta in till mitten.
+Pan searing är den nordiska vardagsmetoden för älgbiff: het panna med smör, biffen i 2–3 cm skivor och 3–4 minuter per sida. Salta strax före och vänd bara en gång, så att ytan hinner brynas. Sond i den tjockaste delen och vila kort på varm tallrik; det magra köttet fortsätter stiga och tål ingen extra minut.
 
 ## Source recipes
 

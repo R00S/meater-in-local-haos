@@ -14,7 +14,7 @@ Leeks (*Allium ampeloprasum* var. *porrum*) sautéed in a pan deliver the most v
 
 ## Styckesprofil
 
-Purjolök (*Allium ampeloprasum* var. *porrum*) sauterad i panna ger den mest mångsidiga vardagsberedningen av purjolök: skivad i rundlar eller stavar, tillagas i smör eller olja vid medelvärme tills mjuk och lätt gyllenbrun. Innertemperatur: inte relevant — serveras när mjuk och genomkokt.
+Sauterad purjolök är vardagsvarianten och den mest mångsidiga: skivad i rundlar eller stavar, stekt i smör eller olja på medelvärme tills den råa skärpan viker för en mjuk, milt skarp sötma. Till skillnad från bräseringen tar den 8–15 minuter och ska bli mjuk men fortfarande hålla ihop, med lätt brynta kanter. Dela och skölj noga först — sanden förstör hela rätten — och lägg purjolöken i pannan när smöret har tystnat. Vid perfekt sauteringsgrad, mjuk och genomskinlig med aningen karamelliserade kanter, håller purjolöken 80–86 °C; mät horisontellt i den tjockaste rundeln mitt i pannan.
 
 ## Source recipes
 

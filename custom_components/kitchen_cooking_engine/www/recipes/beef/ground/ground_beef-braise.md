@@ -17,7 +17,17 @@ Ground beef (minced beef) is made by grinding beef, most commonly from the chuck
 
 ## Styckesprofil
 
-Bräserad nötfärs är grunden i köttfärssås, ragù och tacofyllning, och metoden skiljer sig principiellt från att bräsera en hel stek: färsen har ingen bindväv att bryta ner, så den långa tiden handlar om att vätskan ska ta smak av kött och kryddor, inte om att kollagen ska smälta. Resultatet blir därför sämre, inte bättre, av att låta färsen sjuda för länge — den faller sönder i smulor och tappar saftighet. Bryn färsen i omgångar på hög värme först, så att den får stekyta i stället för att koka i sin egen vätska, och tillsätt sedan vätskan och låt sjuda bara tills såsen har rätt konsistens. Temperaturen ska upp i 70 °C (USDA 71 °C) av livsmedelssäkerhetsskäl; eftervärmningen är bara omkring 2 °C eftersom färsen är finmalen och värmen fördelas snabbt.
+Bräserad nötfärs är grunden i köttfärssås, ragù och tacofyllning, och metoden skiljer sig principiellt från att bräsera en hel stek: färsen har ingen bindväv att bryta ner, så den långa tiden handlar om att vätskan ska ta smak av kött och kryddor, inte om att kollagen ska smälta. Resultatet blir därför sämre, inte bättre, av att låta färsen sjuda för länge — den faller sönder i smulor och tappar saftighet. Bryn färsen i omgångar på hög värme först, så att den får stekyta i stället för att koka i sin egen vätska, och tillsätt sedan vätskan och låt sjuda bara tills såsen har rätt konsistens. Temperaturen ska upp i 70 °C enligt Livsmedelsverket av livsmedelssäkerhetsskäl; eftervärmningen är bara omkring 2 °C eftersom färsen är finmalen och värmen fördelas snabbt.
+
+
+## Swedish safety temperature — Livsmedelsverket
+
+Livsmedelsverket: "För att vara genomstekt ska köttfärs ha nått 70 graders
+innertemperatur" — the colour of the meat is not a safe guide
+([köttfärs](https://www.livsmedelsverket.se/matvanor-halsa--miljo/matsvinn/svinnkoll/kottfars)).
+The frontmatter keeps USDA's 71 °C because the temperature model is built on it;
+the Swedish `## Styckesprofil` states the Swedish 70 °C, as a Swedish cook will
+follow Livsmedelsverket rather than USDA.
 
 ## Source recipes
 

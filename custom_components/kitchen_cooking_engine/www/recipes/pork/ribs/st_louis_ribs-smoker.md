@@ -17,7 +17,7 @@ cut_type: Ribs
 
 ## Styckesprofil
 
-*Väntar på källinsamling.*
+Rökning är den metod St. Louis-trimningen är gjord för: den jämna biten tar emot rök jämnt och blir mör och glansig under lång tid på låg värme. Håll kammaren jämn, lägg revbenen med köttsidan upp och glasera först när köttet börjar dra sig tillbaka från benen.
 
 ## Source recipes
 

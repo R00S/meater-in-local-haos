@@ -2,7 +2,7 @@
 type: cut
 slug: lamb_rib
 name: Lamb Rib
-name_sv: Lammrev
+name_sv: Lammrevben
 name_da: Lammeribben
 category: lamb
 meat: lamb
@@ -72,9 +72,7 @@ Lamb rib covers two related but culinarily distinct cuts: (1) **rack of lamb** �
 
 ## Styckesprofil
 
-Lammrev täcker två relaterade men kulinariskt distinkt snitt: (1) **rack of lamb** — frenserade rev-sektionen (revben 6–13, ögon av revben = *longissimus dorsi*), såld hel (6–8 ben, 750–900 g) eller som individuella kotletter (80–120 g vardera); och (2) **lammspjäll / bröst** — den nedre, fetare rev-sektionen med mer bindväv.
-
-Rack: **57–63 °C** för medium-rare; bröst: **88–95 °C** för fall-från-benet. Sond i loin-muskeln borta från benet. Eftertillagning: 3–4 °C (rack); försumbar (bröst). Vila rack täckt 5–8 minuter före skärning.
+Lammrevben täcker två snitt som beter sig helt olika: racks, den frenserade revsektionen från främre kotlettraden, och tunnbringa, den nedre och fetare revsektionen med mer bindväv. Racken ugnsstekas eller grillas som den är och skärs i skivor per revben — mät i kotlettradens muskel borta från benet och dra den vid medium-rare, rosa kärna. Tunnbringan ska i stället ha lång tid: bräsera eller ugnsrosta tills köttet faller från benen. Svenskt Kött kallar tunnbringan för slaksida och säljer de tunna revbenen separat.
 
 ## Research files by cooking method
 

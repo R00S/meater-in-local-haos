@@ -38,7 +38,7 @@ marocmama.com, or africanbites.com after URL probing.
 
 ## Styckesprofil
 
-Pannstekning passar rumpsteken bäst: den är mör nog att klara hög direkt värme, och den tunna fettranden smälter i pannan och hjälper till att bryna ytan. Het panna, 2–3 minuter per sida för en skiva på 2–3 cm, och gärna smör som skummas över mot slutet. Dra vid 54–57 °C för medium-rare och absolut senast vid 60 °C — köttet är magert och blir markant segare om det går längre. Sonden sticks in från den smala sidan till mitten av den tjockaste muskeln, och skivan ska vila några minuter och skäras tvärs över fibrerna. Eftervärmen är liten, 2–3 °C.
+Pannstekning passar rumpsteken bäst: den är mör nog att klara hög direkt värme, och den tunna fettranden smälter i pannan och hjälper till att bryna ytan. Het panna, 2–3 minuter per sida för en skiva på 2–3 cm, och gärna smör som skummas över mot slutet. Dra vid 54 °C för medium-rare och absolut inte förbi 60 °C — köttet är magert och blir markant segare om det går längre. Sonden sticks in från den smala sidan till mitten av den tjockaste muskeln, och skivan ska vila några minuter och skäras tvärs över fibrerna. Eftervärmen är 2–4 °C.
 
 ## Source recipes
 

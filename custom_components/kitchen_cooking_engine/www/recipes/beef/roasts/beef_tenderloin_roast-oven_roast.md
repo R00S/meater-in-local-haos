@@ -14,7 +14,7 @@ The beef tenderloin (psoas major) runs along the interior of the spine and does 
 
 ## Styckesprofil
 
-Ugnsstekning passar oxfilén eftersom den jämna värmen skonar de magra fibrerna: en hel filé bryns runt om på hög värme, 200–230 °C, och efterstekes sedan i lägre ugnsvärme till önskad innertemperatur — eller steks helt i ugnen och bryns efteråt. Lägg termometern i den tjockaste delen och inte i den smala änden, som blir klar långt tidigare. Dra steken 3–5 °C under målet, 49–52 °C för rare och 52–57 °C för medium-rare, eftersom en hel filé har märkbar eftervärmning, och låt den vila 10–15 minuter före skärning så att saften stannar i skivorna. Steken ska skäras i ganska tjocka skivor; tunna skivor av filé torkar ut fort på tallriken.
+Ugnsstekning passar oxfilén eftersom den jämna värmen skonar de magra fibrerna: en hel filé bryns runt om på hög värme, 200–230 °C, och efterstekes sedan i lägre ugnsvärme till önskad innertemperatur — eller steks helt i ugnen och bryns efteråt. Lägg termometern i den tjockaste delen och inte i den smala änden, som blir klar långt tidigare. Dra steken några grader under målet, 49–52 °C för rare och 52–57 °C för medium-rare, eftersom en hel filé har märkbar eftervärmning, och låt den vila 10–15 minuter före skärning så att saften stannar i skivorna. Steken ska skäras i ganska tjocka skivor; tunna skivor av filé torkar ut fort på tallriken.
 
 ## Source recipes
 

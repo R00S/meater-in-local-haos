@@ -32,6 +32,10 @@ temperature: in every tradition the endpoint is "very tender", which for this cu
 well above the poultry-style safe line, in the 80+ °C region where collagen has fully
 melted. No numeric endpoint is invented here.
 
+## Styckesprofil
+
+Bräserat getlår är den säkraste vägen till ett mört resultat: bryn steken runt om, lägg den i gryta med vätska, lök och kryddor och låt den gå länge på låg värme. Den tätare bindväven hos äldre get kräver längre tid än lamm, och köttet är färdigt när det lättar från benet. Sonden visar framsteg; gaffeln avgör.
+
 ## Source recipes
 
 ### 1. Jamaican Curry Goat — Chris De La Rosa / CaribbeanPot.com

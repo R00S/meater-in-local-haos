@@ -15,7 +15,7 @@ The flat iron steak, cut from the infraspinatus of the shoulder blade, is one of
 
 ## Styckesprofil
 
-Fjäderbladsbogen (flat iron/luffarbiff) har ett insprängt fett som klarar den hårda strålningsvärmen över glöd, och den platta formen ger en jämn, mörk yta på kort tid. Lägg biffarna över direkthet i 3–4 minuter per sida; den tunna profilen gör att de är klara innan en tvåzonsuppställning hinner behövas. Fett som droppar på kolbädden kan ge uppflammor — håll en indirekt zon ledig och flytta dit vid behov i stället för att låta ytan brännas. Eftervärmen över levande kol är 3–5 °C eftersom strålningsvärmen fortsätter en bit in i vilan, så dra 4–5 °C under målet. Skär tvärs fibrerna vid servering. Innertemperatur: 54–57 °C medium-rare.
+Fjäderbladsbogen (flat iron/luffarbiff) har ett insprängt fett som klarar den hårda strålningsvärmen över glöd, och den platta formen ger en jämn, mörk yta på kort tid. Lägg biffarna över direkthet i 3–4 minuter per sida; den tunna profilen gör att de är klara innan en tvåzonsuppställning hinner behövas. Fett som droppar på kolbädden kan ge uppflammor — håll en indirekt zon ledig och flytta dit vid behov i stället för att låta ytan brännas. Eftervärmen över levande kol är 3–5 °C eftersom strålningsvärmen fortsätter en bit in i vilan, så dra 4–5 °C under målet. Skär tvärs fibrerna vid servering. Innertemperatur: 57 °C, det vill säga övre kanten av medium-rare.
 
 ## Source recipes
 

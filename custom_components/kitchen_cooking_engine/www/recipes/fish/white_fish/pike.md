@@ -49,7 +49,7 @@ Northern pike (*Esox lucius*, Swedish: gädda, German: Hecht, French: brochet, F
 
 ## Styckesprofil
 
-Gädda (*Esox lucius*; tyska: Hecht; franska: brochet; finska: hauki) är en stor, mager sötvattensrovfisk med mycket låg fetthalt (1–2 g/100 g) och fast, vitt, milt kött. Det stora utmaningen är gäddans y-bensstruktur (intermuskulära ben som grenar sig i Y-form genom filén); traditionell beredning antingen röker eller bakar fisken hel så att benen mjuknar och kan ätas, eller urbenar filén med speciell skärteknik. Varmrökning av hel gädda i röklåda (abu-röken) är en klassisk skandinavisk och osteuropeisk metod — fisken rensas, lämnas hel på benet och röks 15–25 min tills benen blivit tuggbara. Ugnsbakad gädda fylld med örter är tradition i fransk matlagning (*brochet au beurre blanc*). Sond placeras längs ryggen in i tjockaste axelmuskel (hel fisk) eller i tjockaste del av filén.
+Gädda (*Esox lucius*) är en stor, mager sötvattensrovfisk med mycket låg fetthalt (1–2 g fett per 100 g) och fast, vitt, milt kött. Den stora utmaningen är gäddans y-bensstruktur — små ben som grenar sig inne i muskeln — och därför filéas den traditionellt till benfria filéer eller males till färs, gäddbullar och gäddfärs. I Sverige är gädda både husmanskost och sportfiske, och köttet är bäst under vinter och tidig vår. Det är magert och blir torrt snabbt, så stek eller ugnsbaka kort och ta av filén när den precis blivit ogenomskinlig. Sonden sätts i den tjockaste delen av filén, från sidan.
 
 ## Research files by cooking method
 

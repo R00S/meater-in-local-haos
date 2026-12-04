@@ -13,6 +13,10 @@ cut_type: Ribs
 
 Oven roasting exposes the meat-covered front pork ribs to enclosed heat. The exact-cut Swedish recipe uses a hot oven and turns the slab before separating the ribs; other retained recipes use related ribs whose cutting lines are not established. Covering and glazing differ among those comparisons. Carryover after roasting is not measured by the cited sources.
 
+## Styckesprofil
+
+Ugnen är den svenska standardmetoden för tjocka revben: en lång tid på låg värme i täckt form eller under folie, så att köttet ångas mört innan ytan får färg. Mot slutet tas folien av och revbenen får glaseras och brynas. Det här är samma förlopp som på julbordet — först långsamt genomstekta, sedan brynta med glasyr eller bara salt och peppar.
+
 ## Source recipes
 
 ### 1. Swedish (Svenskt Kött) — Tjocka revbensspjäll i ugn

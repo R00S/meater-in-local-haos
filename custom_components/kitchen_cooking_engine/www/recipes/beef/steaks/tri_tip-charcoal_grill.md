@@ -18,7 +18,7 @@ Target internal temperatures (charcoal grill):
 
 ## Styckesprofil
 
-Över träkol är tri-tip centrum i den kaliforniska Santa Maria-traditionen, och nyckeln är två zoner: först bryning direkt över glöden för skorpan, sedan indirekt värme tills kärnan är framme. Den avsmalnande formen gör att den tunna änden alltid blir mer genomstekt än mitten, så sonden ska sitta i den tjockaste delen. Rödek är det traditionella träslaget i Santa Maria; hickory och mesquite fungerar som alternativ men ger kraftigare rök. Dra vid 54–57 °C, räkna med 3–5 °C eftervärmning och skär tvärs över fibern.
+Över träkol är tri-tip centrum i den kaliforniska Santa Maria-traditionen, och nyckeln är två zoner: först bryning direkt över glöden för skorpan, sedan indirekt värme tills kärnan är framme. Den avsmalnande formen gör att den tunna änden alltid blir mer genomstekt än mitten, så sonden ska sitta i den tjockaste delen. Rödek är det traditionella träslaget i Santa Maria; hickory och mesquite fungerar som alternativ men ger kraftigare rök. Dra vid 54–57 °C, räkna med märkbar eftervärmning och skär tvärs över fibern.
 
 ## Source recipes
 

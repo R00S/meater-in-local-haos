@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.4.4 - Swedish cut profiles rewritten from Swedish butchery for all 30 beef cuts
+Last Change: v0.10.4.5 - All 188 cuts: Swedish profiles, labels and temperatures verified against Swedish butchery sources
 """
 
 DOMAIN = "kitchen_cooking_engine"
@@ -17,7 +17,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "693"
+PANEL_VERSION = "694"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

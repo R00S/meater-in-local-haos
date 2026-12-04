@@ -29,6 +29,10 @@ blend flavours and drive off moisture to the desired consistency, and to guarant
 mince's centre is completely cooked. The fetched source cooks covered 30–60 minutes and
 finishes uncovered to thicken; it states no internal temperature.
 
+## Styckesprofil
+
+När malet lamm får puttra i sås — som i en lammfärssås eller i en gryta med tomat och kanel — är det fettet och den söta lammsmaken som bygger rätten. Bryn färsen först i omgångar så att den får färg, häll sedan på tomater eller fond och låt allt sjuda samman; färsen ska vara helt igenom värmd och såsen ofärgad av köttsaft. Låt grytan reducera tills den är blank och smaka av med salt, peppar och kanske lite citron. Servera med ris, bröd eller pasta.
+
 ## Source recipes
 
 ### 1. Lamb Keema Matar (Minced Meat Curry with Peas) — Shari / My Fancy Pantry

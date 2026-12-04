@@ -14,7 +14,7 @@ Eggplant (*Solanum melongena*; UK aubergine) achieves its most dramatic transfor
 
 ## Styckesprofil
 
-Aubergine (*Solanum melongena*) uppnår sin mest dramatiska transformation på levande låga eller riktigt het grill. Ytterskinnet förkolnas till ett sprött svart skal, insidan smälter till rökig, silkeslen pasta. Grilla hel direkt på flamman i 20–30 minuter, vändandes regelbundet.
+Aubergine på öppen låga eller het grill genomgår sin mest dramatiska förvandling: skalet bränns till ett sprött svart hölje, innandömet mjuknar och kollapsar och fruktköttet tar upp en djup, oersättlig rökighet från ämnena som frigörs när skalet förkolnas. Helgrillad aubergine är grunden i baba ganoush och baingan bharta och i otaliga mosade dippar från Sydasien, Mellanöstern och Medelhavet; halverad och grillad är den japansk dengaku eller ett tillbehör till grillat. Grilla hel tills skalet är svart runt om och fruktköttet ger efter, och låt den ånga i en skål en stund så att skalet lossnar lättare. Sonden genom sidan visar övergången från fast och ogenomskinlig vid cirka 60 °C till helt kollapsad och silkig vid 90–95 °C för hel aubergine, 82–88 °C för halverad.
 
 ## Source recipes
 

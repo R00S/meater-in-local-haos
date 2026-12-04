@@ -28,9 +28,7 @@ Target internal temperature: **55–60 °C (131–140 °F)** for a pink, moist r
 
 ## Styckesprofil
 
-Vilthaunche eller sadel-stek är en klassisk brittisk, tysk, fransk och skandinavisk festrätt. Standardmetod: torrlagra om möjligt, sedan sear all om i en het panna och avsluta i ugnen (180–200 °C för medium/well, eller lågt 120–140 °C för precision med sond). Sadeln är särskilt lämpad för ugnsrostning: lärningsmetoden — sear i panna, sedan lång lågtemperaturugn — ger utmärkt kontroll.
-
-Innertemperatur: **60–65 °C (140–149 °F)** för medium (skandinavisk preferens); **70–75 °C** för genomstekt (brittisk/tysk preferens). Eftertillagning: 4–6 °C. Sond i tjockaste köttmassan, borta från ben.
+Ugnsstekt hjortstek ska brynas runt om och sedan gå långsamt i låg ugn, gärna med en späcka av fläsk eller ister över ytan som smälter ned och skyddar det magra köttet. Lägg steken på galler över en långpanna med vätska och rotfrukter och ös den då och då. Sond i den tjockaste muskeldelen, och vila steken täckt länge — eftervärmningen är stor i en hel stek.
 
 ## Source recipes
 

@@ -46,9 +46,7 @@ Lobster tail is the tail segment of a lobster (*Homarus americanus* — American
 
 ## Styckesprofil
 
-Hummersvans är svanssegmentet av en hummer (*Homarus americanus* — amerikansk/Maine-hummer; *Homarus gammarus* — europeisk/bretonsk hummer; eller *Panulirus argus* — karibisk spinhummer) separerat från kroppen och klorna. Det ätliga köttet är den stora svansmuskeln (*pleopod*- och *telson*-muskulatur), som är fast, vit till blekrosa, söt och rik på naturliga glutamater.
-
-Det segmenterade ytterskalet (skalet) är ett inbyggt värmeskydd som skyddar köttet från överkokning och fungerar som en smakförstärkande behållare. Standardmåtten för tillagning: 170–280 g (6–10 oz) spinhummersvansen, 3–5 cm tjockt vid den bredaste tvärsnittsprofilen. Överkokning är den primära risken — muskelproteinerna stramar kraftigt ovanför 62 °C; dragfönstret för fuktigt, sött kött är 58–62 °C. USDA-minimum för hummer är 63 °C (145 °F). Innertemperatur: 58–62 °C.
+Hummersvans är svansen från en hummer — amerikansk (*Homarus americanus*), europeisk (*Homarus gammarus*) eller karibisk spinhummer (*Panulirus argus*) — skild från kropp och klor. Det ätbara är den stora svansmuskeln: fast, vit till blekrosa, söt och rik på naturliga glutamater. Det segmenterade skalet skyddar köttet mot värmen och fungerar som ett eget kärl, vilket är skälet till att svansen tål mer än krabbkött. Vanliga storlekar är 170–280 g med 3–5 cm över den bredaste delen. Överkokning är den stora risken: proteinerna drar ihop sig kraftigt och köttet blir segt och torrt, så ta svansen av värmen när köttet precis blivit fast och ogenomskinligt och låt eftervärmen göra resten.
 
 ## Research files by cooking method
 

@@ -50,9 +50,7 @@ traditions) creates a protective crust that helps moisture retention and even br
 
 ## Styckesprofil
 
-Kolja (*Melanogrammus aeglefinus*, norska: hyse/kolje, tyska: Schellfisch, svenska: kolja) är en mager vitfärgad kallvattens gadid-fisk nära besläktad med torsk. Den har en mild, lätt söt smak och fast men finskiktad kött med en ren fjällig struktur när kokt. Filéerna är typiskt 1–2 cm tjocka med en karakteristisk laterallinje och fina pinnben som vanligtvis tas bort i detaljhandelsfiléer.
-
-Köttet är mycket magert (under 1% fett), vitt genomgående, och mer delikat än torsk — det faller sönder i mindre, finare fjäll. Den tunna filékroppssektionen innebär att den tillagas mycket snabbt och måste dras innan mitten blir ogenomskinligt vit genomgående annars torkar det ut. USDA säkert minimumt: 63 °C (145 °F) för finfisk. MEATER-sonden måste stickas in lateralt (från den tjocka kanten) i tunna filéer. Att mjöla filéerna innan fritering (som i den tyska och brittiska traditionen) skapar ett skyddande ytskikt som hjälper fuktighetsbevaring och jämn brynning. Innertemperatur: 60–63 °C.
+Kolja (*Melanogrammus aeglefinus*) är en mager torskfisk från Nordatlanten, nära släkt med torsken och i svensk fiskdisk en av de vanligaste vita fiskarna vid sidan av den — i Norge heter den hyse. Köttet är vitt, fast men finskiktat, med mild, lätt söt smak och ren, flagig struktur; det är finare i flagorna än torsken och faller därför lättare sönder. Filéerna är 1–2 cm tjocka med en tydlig sidolinje, och pinnbenen är oftast borta i butikens filéer. Kolja är mycket mager (under 1 % fett), så den blir torr snabbt: stek eller ugnsbaka den kort, mjöla den gärna för att skydda ytan, och ta av den när flagorna precis blivit ogenomskinliga. Sonden sticks in från den tjocka kanten, lateralt, eftersom filén är tunn.
 
 ## Research files by cooking method
 

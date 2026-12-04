@@ -14,7 +14,7 @@ Bell peppers (*Capsicum annuum*) on the grill transform dramatically: the skin b
 
 ## Styckesprofil
 
-Paprika (*Capsicum annuum*) på grillen transformeras dramatiskt: skinnet blåser och förkolnas, insidan mjuknar från krispig till silkeslen, och de naturliga sockerarterna koncentreras. Grilla hel direkt på flamman i 20–30 minuter tills helt förkolnad. Klar när fullständigt mjuk och skinnet lätt avlägsnas efter ångning i påse.
+Grillad paprika förändras dramatiskt: huden blåser upp och bränns, innanmätet mjuknar från krispigt till silkigt och sockret koncentreras till en djup sötma. Tekniken är tvåstegs — först direkt hög värme så att huden bränns, sedan ångning i en skål eller påse så att huden lossnar och det rökiga, möra fruktköttet kommer fram. Det är grunden i spansk pimientos asados, turkisk közlenmiş biber, marockansk paprikasallad och italiensk peperoni arrostiti, och i Sverige i den grillade paprikasalladen. Vänd paprikan så att huden bränns jämnt, men låt den inte ligga så länge att fruktköttet kokar sönder. Sonden i paprikans skuldra visar när fruktköttet når 88–95 °C, då det är helt mjukt och huden släpper lätt.
 
 ## Source recipes
 

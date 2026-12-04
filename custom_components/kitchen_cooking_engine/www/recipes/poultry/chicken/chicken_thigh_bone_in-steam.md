@@ -13,6 +13,12 @@ cut_type: Dark Meat
 
 Steaming cooks the thigh above boiling water without submerging it, allowing the piece to retain its juices and drip them into a dish or broth below. Bone-in, skin-on thighs are explicitly used or permitted in the fetched Hainanese-style, Chinese, and Hawaiian home recipes. The sources' cooking times vary with whether thighs are whole, cut or deboned, and none states an internal temperature in the retrieved recipe text.
 
+## Styckesprofil
+
+Ångkokning överför värme snabbare än luft och torkar inte ut ytan. För den här detaljen betyder det att benet håller igen värmen och skinnet ska bli krispigt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Håll locket på och kontrollera tidigt — ångan tillagar fort. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipes
 
 ### 1. Ms Shi and Mr He — Hainanese Chicken Rice (Steamed Chicken)

@@ -22,6 +22,10 @@ finishes under the broiler, four minutes a side. Carryover is brief — the chop
 oven and go straight to a warm plate — and both records rest between five minutes and the time it
 takes to steam a vegetable.
 
+## Styckesprofil
+
+Grillning i ugn ger getkotletten en brynt yta från elementet ovanför och passar de tjockare revbenskotletterna, där grillgallret annars bränner för hårt. Lägg kotletterna på en plåt nära elementet, salta och vänd en gång. Håll dem under uppsikt — den magra kotletten går från rosa till torr snabbt — och mät i den tjockaste delen borta från benet.
+
 ## Source recipes
 
 ### 1. My Heart Beets (Ashley, US/Indian-American) — Broiled Goat Loin Chops

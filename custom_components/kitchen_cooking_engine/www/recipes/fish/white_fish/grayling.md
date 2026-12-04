@@ -50,7 +50,7 @@ European grayling (*Thymallus thymallus*, Swedish: harr, German: Äsche, French:
 
 ## Styckesprofil
 
-Harr (*Thymallus thymallus*; tyska: Äsche; franska: ombre commun; finska: harjus) är en salmonid sötvattenfisk i snabba, klara, kalla åar och floder. Köttet är magert (1–2 g fett/100 g), vitt, finstrukturerat och exceptionellt delikat. Färsk harr har en karakteristisk svag timjanliknande arom — denna försvinner snabbt efter döden, vilket gör att harr måste tillagas helst samma dag som den fångats. Pannstekning hel (rensad, fjällad) i smör är klassisk beredning i Alpregionerna och Skandinavien. Varmrökning hel i röklåda (abu-röken) är traditionell i Skandinavien — den lilla storleken (200–400 g) gör den perfekt för en hel röktning. Sond placeras i tjockaste tvärsnittet bakom huvudet.
+Harr (*Thymallus thymallus*) är en laxfisk som lever i snabba, klara och kalla åar och älvar, och i Sverige fiskas den framför allt i Norrlands och Dalarnas strömmande vatten. Köttet är magert (1–2 g fett per 100 g), vitt, finstrukturerat och mycket delikat, och den färska harren har en svag, tymianliknande arom som försvinner snabbt — därför ska den tillagas samma dag den fångats. Klassisk beredning är att steka den hel, rensad och fjällad, i smör, eller att varmröka den hel i röklåda; den lilla storleken (200–400 g) gör den perfekt för en hel rökning. Harr är känslig för värme och blir torr snabbt, så hellre kort tid och vila än lång tid i pannan. Sonden sätts i det tjockaste tvärsnittet bakom huvudet.
 
 ## Research files by cooking method
 

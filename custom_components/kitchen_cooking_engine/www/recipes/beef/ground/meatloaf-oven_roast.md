@@ -14,7 +14,17 @@ Meatloaf is a free-formed loaf of seasoned, bound ground meat (typically beef al
 
 ## Styckesprofil
 
-Ugnsgräddning är den metod köttfärslimpan är byggd för: en måttlig ugn på 175–190 °C ger tid för kärnan att bli genomstekt innan ytan torkar ut eller bränns. Grädda limpan i form eller fri på plåt — i form håller den formen och samlar sky till brunsåsen, fri får den mer brynt yta runtom. Sätt termometern i mitten av limpan och ta ut den vid 70 °C (USDA 71 °C); eftervärmningen är 5–8 °C i en normalstor limpa, så mät hellre en gång för mycket än gissa på tiden. Låt limpan vila 5–10 minuter före skärning, både för eftervärmningens skull och för att saften ska stanna i skivorna.
+Ugnsgräddning är den metod köttfärslimpan är byggd för: en måttlig ugn på 175–190 °C ger tid för kärnan att bli genomstekt innan ytan torkar ut eller bränns. Grädda limpan i form eller fri på plåt — i form håller den formen och samlar sky till brunsåsen, fri får den mer brynt yta runtom. Sätt termometern i mitten av limpan och ta ut den vid 70 °C enligt Livsmedelsverket; eftervärmningen är 5–8 °C i en normalstor limpa, så mät hellre en gång för mycket än gissa på tiden. Låt limpan vila 5–10 minuter före skärning, både för eftervärmningens skull och för att saften ska stanna i skivorna.
+
+
+## Swedish safety temperature — Livsmedelsverket
+
+Livsmedelsverket: "För att vara genomstekt ska köttfärs ha nått 70 graders
+innertemperatur" — the colour of the meat is not a safe guide
+([köttfärs](https://www.livsmedelsverket.se/matvanor-halsa--miljo/matsvinn/svinnkoll/kottfars)).
+The frontmatter keeps USDA's 71 °C because the temperature model is built on it;
+the Swedish `## Styckesprofil` states the Swedish 70 °C, as a Swedish cook will
+follow Livsmedelsverket rather than USDA.
 
 ## Source recipes
 

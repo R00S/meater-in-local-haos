@@ -2,7 +2,7 @@
 type: cut
 slug: round_roast
 name: Round Roast
-name_sv: Rundstek
+name_sv: Nötstek
 name_da: Lårsteg
 category: beef
 meat: cow
@@ -79,7 +79,7 @@ slow cooker.
 
 ## Styckesprofil
 
-Rundstek är inget fast namn i svensk styckning; det amerikanska *round* avser övre delen av bakbenet, och en rundstek kan därför vara vilken av baklårets magra detaljer som helst — innanlår, ytterlår eller rulle av innanlår. I svensk butik säljs samma kött oftast som nötstek eller oxstek, och den som vill ha en mörare bit frågar efter rostbiff eller rostas, som sitter strax ovanför. Musklerna är hårt arbetade med lite insprängt fett och tät, jämn fiberstruktur, vilket gör dem lättlagade men känsliga: mellan 54 och 65 °C är köttet saftigt och skärbart, medan det över cirka 68 °C blir torrt. Tillaga därför vid låg temperatur och skär alltid tvärs över fibrerna. Eftervärmen är måttlig, 3–5 °C beroende på stekens storlek.
+Nötstek är samlingsnamnet i svensk butik för en stek ur baklåret — oftast innanlår, ytterlår, rulle eller fransyska, ibland rostbiff — och den svenska motsvarigheten till amerikansk *round roast*, som kan tas ur vilken av baklårets magra detaljer som helst. Den som vill ha en mörare bit frågar efter rostbiff eller rostas, som sitter strax ovanför. Musklerna är hårt arbetade med lite insprängt fett och tät, jämn fiberstruktur, vilket gör dem lättlagade men känsliga: mellan 54 och 65 °C är köttet saftigt och skärbart, medan det blir torrt och kritigt om det går längre. Tillaga därför vid låg temperatur och skär alltid tvärs över fibrerna. Eftervärmen är måttlig, omkring 5 °C beroende på stekens storlek.
 
 ## Research files by cooking method
 

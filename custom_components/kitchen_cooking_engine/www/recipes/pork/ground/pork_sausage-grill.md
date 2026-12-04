@@ -17,9 +17,7 @@ For fresh sausages over 3 cm diameter, use a two-zone grill: start indirect heat
 
 ## Styckesprofil
 
-Grillning av fläskkorv över direkt värme är den klassiska beredningen för sommargrill, *braai* och gatukök globalt. Nyckelutmaningen är att förhindra att höljet brister innan insidan når säker temperatur: ett uppflammande eller för hög värme förkolnar höljet.
-
-Metod: medel indirekt värme (ca 180 °C) eller tvåzonsupplägg med grillocket stängt. Tillagningstid: 15–20 minuter med regelbunden vändning. Innertemperatur: **72–75 °C (162–167 °F)**. Eftertillagning: 2–3 °C. Sond insatt längsvis från änden in till mitten av korven. Vila 3–5 minuter.
+Korv på grillen ska värmas genom utan att fjälstret spricker: lägg den över medelhög direktvärme och vänd ofta, så att fettet smälter jämnt och ytan blir jämnt brynt. Rå korv behöver längre tid än färdigkokt, och tjock korv mår bra av ett par snitt i fjälstret så att den inte sprängs. Servera med senap eller inlagd gurka.
 
 ## Source recipes
 

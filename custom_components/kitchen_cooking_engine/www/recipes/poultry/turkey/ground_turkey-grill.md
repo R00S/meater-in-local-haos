@@ -28,7 +28,9 @@ Target internal temperature: **74 °C (165 °F)** — the USDA minimum for all g
 
 ## Styckesprofil
 
-Malt kalkon (hindi kıyması/Putenhackfleisch/tacchino macinato) är ett magert alternativ till nötkött i grillbiffar och köfte. Kalkonfärs torkar ut lättare än nötkött eller till och med kycklingfärs, så fuktighetsbevarare är viktiga. Innertemperatur: 74 °C. Eftertillagning: 2–3 °C.
+Grillning ger torr hög värme och en brynt yta. För den här detaljen betyder det att hela massan måste upp i temperatur, eftersom färs är blandad rakt igenom, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Vänd ofta och lägg över på indirekt värme om ytan får färg först. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

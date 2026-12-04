@@ -15,7 +15,7 @@ The hanger steak (onglet in French, lombatello in Italian, nierenzapfen in Germa
 
 ## Styckesprofil
 
-I panna steks njurtappen på medelhög värme i smör, gärna med en krossad vitlöksklyfta och timjan, och den grova fibern tar upp både fett och kryddor snabbt. Eftersom detaljen är tunn och mör i sin struktur räcker 2–3 minuter per sida; ös köttet med det skummande smöret mot slutet så att ytan blir blank och jämnt brynt, men låt inte pannan bli så het att smöret bränns. Skär upp den tvärs fibrerna i tunna skivor och häll skyn från pannan över — det är den klassiska bistroserveringen av onglet. Eftervärmen är 2–3 °C. Innertemperatur: 52–57 °C medium-rare (mål 54 °C).
+I panna steks njurtappen på medelhög värme i smör, gärna med en krossad vitlöksklyfta och timjan, och den grova fibern tar upp både fett och kryddor snabbt. Eftersom detaljen är tunn och mör i sin struktur räcker 2–3 minuter per sida; ös köttet med det skummande smöret mot slutet så att ytan blir blank och jämnt brynt, men låt inte pannan bli så het att smöret bränns. Skär upp den tvärs fibrerna i tunna skivor och häll skyn från pannan över — det är den klassiska bistroserveringen av onglet. Eftervärmen är 3–4 °C. Innertemperatur: 52–57 °C medium-rare (mål 54 °C).
 
 ## Source recipes
 

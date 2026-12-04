@@ -18,7 +18,7 @@ Target internal temperatures (oven pull temps before sear):
 
 ## Styckesprofil
 
-Ugnsstekning av tomahawk är omvänd searing i sin renaste form: låg ugn först så att den 5–8 cm tjocka kärnan blir jämnt genomvärmd, sedan en hård bryning på spisen eller under grill för skorpan. Att försöka tillaga den helt på spisen går inte — ytan skulle vara vidbränd långt innan mitten är säker. Vid 90 °C tar steken cirka 90 minuter till medium och vid 140 °C med varmluft 40–45 minuter, båda med litet grått band. Dra vid 48–50 °C, vila och bryn till 55–57 °C för medium-rare, eller dra vid 55–57 °C och låt vilan föra den till 62–63 °C för medium.
+Ugnsstekning av tomahawk är omvänd searing i sin renaste form: låg ugn först så att den 5–8 cm tjocka kärnan blir jämnt genomvärmd, sedan en hård bryning på spisen eller under grill för skorpan. Att försöka tillaga den helt på spisen går inte — ytan skulle vara vidbränd långt innan mitten är säker. Vid 90 °C tar steken cirka 90 minuter till medium och vid 140 °C med varmluft 40–45 minuter, båda med litet grått band. Dra vid 50 °C, vila och bryn till 55–57 °C för medium-rare, eller dra vid 55–57 °C och låt vilan föra den till medium.
 
 ## Source recipes
 

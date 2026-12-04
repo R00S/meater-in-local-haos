@@ -36,11 +36,11 @@ carryover_temp_c: 2
 
 Lamb burger is a patty made from ground (minced) lamb — primarily shoulder and neck trimmings — with a typical fat content of 15–25%, noticeably higher than ground beef. The higher fat content produces a very juicy patty that is more forgiving of slight overcooking, but also causes more fat drip on the grill. Ground lamb has a characteristic sweet-gamey flavour that pairs well with bold aromatics: garlic, cumin, harissa, mint, za'atar, feta. Because grinding distributes surface bacteria throughout the mass, the USDA minimum safe temperature is 71 °C (160 °F) for all ground meat including lamb.
 
+Livsmedelsverket recommends 70 °C core temperature for köttfärs ([köttfärs](https://www.livsmedelsverket.se/matvanor-halsa--miljo/matsvinn/svinnkoll/kottfars)); USDA's 71 °C is the American figure recorded above.
+
 ## Styckesprofil
 
-Lammburgare är en biff gjord av malet lamm — primärt skuldra och hals-trimmings — med typiskt fettinnehåll på 15–25 %, märkbart högre än malet nötkött. Det höga fettinnehållet ger en mycket saftig biff som är mer tolerant mot lätt överkokning, men orsakar också mer fettdroppning på grillen.
-
-Vid grillning eller pannstekning kräver USDA-standarden att malet lamm tillagas till 72 °C (160 °F) för livsmedelssäkerhet. Innertemperatur: **72–75 °C (162–167 °F)**. Eftertillagning: 2–3 °C. Sond horisontellt från sidan in mot biffens mitt.
+Lammburgaren är gjord på malet lamm, oftast bog och hals, med en fetthalt som ligger högre än nötfärsens — det är därför biffen blir saftig och tål att grillas utan att torka. I svensk grillmat har den blivit vanlig som alternativ till nötburgaren, och malet lamm passar också för kryddning åt Medelhavet och Nordafrika: spiskummin, koriander, mynta och paprika. Malet kött ska alltid värmas igenom, och Livsmedelsverket rekommenderar 70 °C innertemperatur för köttfärs. Mät horisontellt in mot biffens mitt, där temperaturen är lägst, och låt biffen vila ett par minuter.
 
 ## Research files by cooking method
 

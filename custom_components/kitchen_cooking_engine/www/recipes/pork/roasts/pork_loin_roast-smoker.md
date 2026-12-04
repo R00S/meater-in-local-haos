@@ -17,7 +17,7 @@ cut_type: Roasts
 
 ## Styckesprofil
 
-*Väntar på källinsamling.*
+Rökning av kotlettrad ger en mörk yta och rökig smak, men steken är mager och tål inte lång tid i torr värme utan att torka. Håll kammaren låg och jämn, lägg steken med svålen upp och glasera mot slutet. Mät i den magra kärnan.
 
 ## Source recipes
 

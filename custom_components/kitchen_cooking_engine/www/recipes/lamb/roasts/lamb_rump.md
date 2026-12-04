@@ -77,9 +77,7 @@ Lamb rump is the triangular rear-end muscle mass — primarily the biceps femori
 
 ## Styckesprofil
 
-Lamprumpa är den triangulära bakre muskelmassan ovanför bakbenet med ett generöst fettlock på ena sidan. Det är ett måttligt arbetat snitt: mörare än axeln men med mer smak och fett än loinen.
-
-Standardmetod: sear fettlocket nedåt i het torr panna tills renderat, sedan sear alla sidor, avsluta i 190–200 °C ugn. Innertemperatur: **57–63 °C (135–145 °F)** för medium-rare till medium. Eftertillagning: 3–4 °C. Sond insatt horisontellt in till mitten av rumpsektionen. Vila täckt 5–8 minuter.
+Lammrumstek är den triangulära muskelmassan högst upp på bakdelen, med ett fettlock på ena sidan — i brittisk styckning lamb rump. Muskeln arbetar måttligt och är mörare än bogen men har mer smak och fett än ytterfilén. Bryn fettlocket först så att det renderar, vänd och bryt ytan runt om och avsluta i ugn; mät i mitten — rosa kärna för medium-rare, fastare för medium. Låt den vila tio minuter så att saften hinner sätta sig innan den skivas.
 
 ## Research files by cooking method
 

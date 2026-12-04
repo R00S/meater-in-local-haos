@@ -61,9 +61,7 @@ Per-method application of the temperature evidence (each leaf carries its own co
 
 ## Styckesprofil
 
-Svärdsfisk (*Xiphias gladius*, italienska: *pesce spada*, turkiska: *kılıçbalığı*, svenska: svärdfisk, spanska: *pez espada*) är en stor topprovdjur-havsfisk från tropiska och tempererade hav. Köttet är unikt tätt, kompakt och icke-flaggande — organiserat i grova köttiga segment liknande tonfisk eller kalvkött, vilket gör det till ett av de få fisksnitt som verkligen kan behandlas som en köttstek.
-
-Svärdsfisk tolererar direkt hög grillvärme utan att falla isär och har en hög temperaturtolerans jämfört med vanlig vitfisk. Skär alltid tvärs mot fibern. Innertemperatur: **57–63 °C (135–145 °F)**. Eftertillagning: 2–3 °C. Dra vid 54–60 °C. Sondplacering: stick in horisontellt i den tjockaste sektionen.
+Svärdfisk (*Xiphias gladius*) är en stor rovfisk från tropiska och tempererade hav, i Sverige vanligast som frysta biffar. Köttet är unikt tätt och kompakt, delat i grova köttiga segment som liknar tonfisk eller kalvkött snarare än vit fisk — det flagar inte och är ett av få fiskstycken som kan behandlas som en köttstek. Skär alltid tvärs mot fibern och grilla eller stek den på hög värme; den tål direkt grillvärme utan att falla isär och har högre temperaturtolerans än vanlig vitfisk. Är biffen för tunn blir den torr, så välj tjocka skivor och ta dem av värmen medan mitten fortfarande är glansig. Sonden sticks horisontellt in i den tjockaste delen.
 
 ## Research files by cooking method
 

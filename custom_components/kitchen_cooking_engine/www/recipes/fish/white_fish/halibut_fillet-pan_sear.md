@@ -38,6 +38,10 @@ target reading — 145 °F (Momsdish) and 130–135 °F for medium (Fountain Ave
 Table) — which bracket a wide divergence, from well-done to just-set; both are recorded as
 published, neither is reconciled.
 
+## Styckesprofil
+
+Pannsearing är hälleflundrans bästa metod: torr filé i het panna med smör, några minuter per sida, och en sked smör som skedas över mot slutet. Köttet är fast och vitt och klarar hög värme utan att falla sönder, men det blir torrt om det får gå för långt — ta av filén när flagorna precis börjar släppa.
+
 ## Source recipes
 
 ### 1. Pan-Seared Halibut (Only 4 Ingredients) — Momsdish

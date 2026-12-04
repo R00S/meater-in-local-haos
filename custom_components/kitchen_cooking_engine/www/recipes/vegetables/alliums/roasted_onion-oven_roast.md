@@ -14,7 +14,7 @@ Whole or halved onions (*Allium cepa*) oven-roasted concentrate the natural suga
 
 ## Styckesprofil
 
-Hela eller halverade lökar (*Allium cepa*) ugnsrostade koncentrerar de naturliga sockerarterna, mjukar de fibrosa lagren och karameliserar snittytan. Vid 180–200 °C i 40–60 minuter halverade, eller 60–80 minuter hela. Klar när genomgående mjuk och djupt gyllenbrun.
+Ugnsrostning av hel eller halverad lök koncentrerar sockret och mjukar upp de fibrösa lagren utan grillens kolsmak. Vid 190–220 °C fungerar skalet som isolering: insidan når 90–95 °C ungefär när skalet är papperstorrt och innandömet har fallit ihop till en syltig massa. Halverade lökar läggs med snittytan nedåt på en oljad plåt och karamelliserar kraftigt på just den ytan medan de yttre lagren ångar inifrån. Räkna 40–60 minuter för halvor och 60–80 minuter för hela lökar, och mät genom sidan mellan skikten in i mitten.
 
 ## Source recipes
 

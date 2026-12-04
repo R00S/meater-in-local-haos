@@ -56,7 +56,7 @@ Target internal temperature: **165 °F (74 °C)** minimum — **170–175 °F (7
 
 ## Styckesprofil
 
-Kalkontlår är den övre benets mörka köttssektion av kalkon, från höften till knäleden. Det säljs benfritt med skinn på eller benfritt skinnat. Innertemperatur: 80 °C. Eftertillagning: 4–5 °C. Mer saftigt och förlåtande än kalkonbröst.
+Kalkonlåret är överlåret från höften till knäleden, och till skillnad från bröstet är det fett och bindvävsrikt — cirka 5–8 % fett mot bröstets 1–2 %. Det gör låret förlåtande: det håller sig saftigt över ett bredare temperaturspann och blir mörare, inte torrare, när bindväven omvandlas till gelé ovanför måltemperaturen. Det säljs med ben och skinn eller benfritt och skinnat, och tar längre tid än bröstet i samma ugn. Måltemperatur i appen är 74 °C som lägsta nivå, 77 °C för bästa konsistens. Sond i den tjockaste muskeldelen.
 
 ## Research files by cooking method
 

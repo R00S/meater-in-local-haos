@@ -18,9 +18,7 @@ Lamb neck fillet braised in aromatic liquid becomes remarkably tender. The neck 
 
 ## Styckesprofil
 
-Lammhalsfilé bräserad i aromatisk vätska blir anmärkningsvärt mör. Halsmusklerna, tätt packade med bindväv, kräver 2–3 timmars skonsam fuktig tillagning för att omvandla kollagen till gelatin.
-
-Den resulterande bräseringen är intensivt välsmakande och perfekt för tagines, grytor och nordiska vardagsrätter. Innertemperatur: **85–90 °C (185–194 °F)** för pull-apart. Eftertillagning: försumbar (braiseringsvätska). Sond in i den tjockaste delen av halsmuskeln. Täckt i ugn vid 160–170 °C, 2–3 timmar.
+Halsfilén är smal och full av bindväv, och i vätska mjuknar den till något helt annat än den är rå: bräsera den i fond eller vin med lök, morot och kryddpeppar och låt den puttra tills fibrerna ger efter. Vätskan ska nå ungefär halvvägs upp på köttet, och locket ska sitta på så att den inte kokar torrt. Mät i den tjockaste delen — målet är att bindväven smält och att köttet går att dra isär med gaffel. Red skyn till en sås med lite grädde eller smör.
 
 ## Source recipes
 

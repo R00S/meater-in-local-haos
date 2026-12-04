@@ -54,7 +54,7 @@ Tuna steak — most commonly bluefin (*Thunnus thynnus*, Japanese *hon maguro*),
 
 ## Styckesprofil
 
-Tonfiskbiff — vanligast blåfenad (*Thunnus thynnus*, japansk *hon maguro*), gulfenig (*Thunnus albacares*, hawaiiansk *ahi*) eller storöjad (*Thunnus obesus*, *mebachi*) — skärs tvärs igenom de cylindriska lårmusklerna hos en stor, pelagisk, högt aktiv fisk. Tonfiskkött är mörkrött, tätt och nästan helt benfritt — mer likt en biff i konsistens än flinkat vitt fisk. Det är mycket magert med lite intramuskulärt fett. Innertemperatur: 43–49 °C (rare) för sushikvalitet.
+Tonfiskbiff skärs tvärs igenom de stora musklerna hos en pelagisk fisk — oftast blåfenad (*Thunnus thynnus*), gulfenig (*Thunnus albacares*, ahi) eller storögd (*Thunnus obesus*). Köttet är mörkrött, tätt och nästan benfritt, mer likt en biff i konsistens än vit fisk, och magert med lite intramuskulärt fett. I svensk fiskdisk säljs den som frysta biffar av sushikvalitet eller färsk hos fiskhandlaren, och den ska behandlas som kött: rumstempereras kort, torkas, saltas och steks hastigt på hög värme. Tonfisk är godast rare, varm rakt igenom men fortfarande röd i mitten, och blir torr och tråig om den steks genom. Sonden sätts i mitten av biffen.
 
 ## Research files by cooking method
 

@@ -17,9 +17,7 @@ Pork tongue is the smaller, more delicate sibling of beef tongue — typically 2
 
 ## Styckesprofil
 
-Fläsktunga är den lille, mer delikate syskon till nöttunga — typiskt 250–400 g per tunga jämfört med 1,5–2 kg för nötkött. Strukturen är identisk: en enda tät lingual muskel lindad i ett tjockt, papill-täckt skin som måste skalas av efter tillagning.
-
-Koka i kryddad vätska 1,5–2 timmar; skala sedan skinnet av. Innertemperatur: **85–92 °C (185–198 °F)** för fullt genomstekt med mjuk konsistens. Eftertillagning: försumbar (kokt). Sond in i den tjockaste mittdelen av tungan. Kan sedan pannstekas, pressas eller kalls som pålägg.
+Fläsktunga är den mindre och mildare släktingen till nöttungan, men strukturen är densamma: en enda tät tungmuskel i ett tjockt skinn som måste dras av efter tillagning. Koka den i kryddat spad med lök, lagerblad och kryddpeppar tills skinnet lossnar lätt, och dra av det medan tungan är varm. Därefter kan den skivas, pressas eller brynas i panna. Sonden sitter i tungans tjockaste mittdel medan den kokar.
 
 ## Source recipes
 

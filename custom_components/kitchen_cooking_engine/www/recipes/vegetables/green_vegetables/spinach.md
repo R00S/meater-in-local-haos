@@ -35,7 +35,7 @@ Spinach (*Spinacia oleracea*) sautéed wilts dramatically in 1–3 minutes in a 
 
 ## Styckesprofil
 
-Spenat (*Spinacia oleracea*) sauterad vissnar dramatiskt på 1–3 minuter i het panna med lite olja eller smör — färsk spenat förlorar ungefär 90 % av volymen vid tillagning. Klar när fullständigt vissnad och ljusgrön. Salta efter vissning för att undvika för mycket vätska.
+Spenat är en snabbväxande bladgrönsak som i svensk butik säljs färsk i påse, fryst i portioner och som späda babyspenatblad; den färska är säsongsbetonad och dyrast, den frysta är året runt och billig. Bladen består till största delen av vatten och faller därför ihop dramatiskt när de värms — en hel påse blir några matskedar tillagad spenat. I svenskt kök blir den stuvad till fisk, i spenatsoppa med ägg, i paj med ost och i sallad rå som späda blad; den ska bara precis vissna i smör eller olja och saltas efteråt, eftersom saltet drar ut vätska. Fryst spenat är redan förvälld och behöver bara värmas och pressas torr.
 
 ## Research files by cooking method
 

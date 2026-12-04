@@ -32,6 +32,12 @@ finish — while diverging in cuisine and in whether anyone measures the endpoin
 internal temperatures (both US-page Caribbean/African-diaspora sources) and two cook by time
 and feel alone.
 
+## Styckesprofil
+
+Bräsering kombinerar bryning med fuktig värme. För den här detaljen betyder det att benet håller igen värmen och skinnet ska bli krispigt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Vätskan håller temperaturen under kokpunkten och blir en sås av det som löser sig ur köttet. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipes
 
 ### 1. Audrey Le Goff / Pardon Your French — Braised Chicken Thighs with Garlic and Onion

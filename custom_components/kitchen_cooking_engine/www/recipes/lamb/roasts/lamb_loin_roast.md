@@ -2,7 +2,7 @@
 type: cut
 slug: lamb_loin_roast
 name: Lamb Loin Roast
-name_sv: Lammlårstek
+name_sv: Ytterfilé
 name_da: Lammeryg
 category: lamb
 meat: lamb
@@ -63,9 +63,7 @@ Lamb loin roast is the boneless, cylindrical muscle removed from the saddle — 
 
 ## Styckesprofil
 
-Lammloin-stek är den benfria, cylindriska muskeln löst från sadeln — sektionen mellan sista revbenet och höften. Det är bland de möraste snitten på djuret, ekvivalent med filén i nötkött: magert, finkornigt, med liten bindväv och snabbtillagat.
-
-Ugnsrostning: sear i en het panna, sedan avsluta i 180–200 °C ugn. Vid 2–3 cm tjocklek: 8–12 minuter i ugnen. Innertemperatur: **57–63 °C (135–145 °F)** för medium-rare till medium. Eftertillagning: 3–4 °C. Dra vid 53–58 °C. Sond insatt längsvis in till mitten av loinen. Vila täckt 5 minuter.
+Ytterfilé är den benfria kotlettraden — lammets motsvarighet till ryggbiffen — tagen ur sadeln mellan sista revbenet och låret. Den är en av de möraste detaljerna på djuret: finkornig, mager och med lite bindväv, och därför snabbtillagad. Svenskt Kött säljer den som ytterfilé i bit och rekommenderar samma tillbehör som till filén, till exempel potatis, rotfrukter och kål. Bryn den i panna och avsluta i ugn eller grilla den hel; mät i mitten — rosa kärna för medium-rare, fastare för medium — och vila tio minuter.
 
 ## Research files by cooking method
 

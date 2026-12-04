@@ -35,7 +35,7 @@ Spaghetti squash (*Cucurbita pepo*) is baked whole or halved at 180–200 °C un
 
 ## Styckesprofil
 
-Spagetti-squash (*Cucurbita pepo*) bakas hel eller halverad vid 180–200 °C tills köttet separeras i nudellika strängar när man skrapar med gaffel. Halverad bakas med snittytan ned i 40–50 minuter. Klar när strängarna separerar lätt.
+Spagettipumpan är en avlång vinterpumpa vars kött faller isär i nudelliknande strängar när det är färdigt — därav namnet; den säljs i svensk butik som importerad höst- och vintergrönsak, oftast hel och ganska stor. Skalet är hårt och måste skäras igenom med en stadig kniv, och köttet runt kärnhuset är det som bildar strängarna. Baka den hel eller halverad med snittytan nedåt tills en gaffel enkelt drar loss strängarna, och gröp ur dem med gaffel — kärnhuset med fröna lämnas kvar. Strängarna är milda i smak och används som ett lättare alternativ till pasta, med tomatsås, ost eller örter, och de ska rinna av väl så att de inte blir vattniga.
 
 ## Research files by cooking method
 

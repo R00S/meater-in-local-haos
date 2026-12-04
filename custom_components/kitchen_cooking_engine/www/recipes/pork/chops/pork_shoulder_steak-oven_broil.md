@@ -25,15 +25,7 @@ the side at the halfway point if the steak is over 2 cm.
 
 ## Styckesprofil
 
-Grillning i ugnen är pannans gradient levererad uppifrån: elementet strålar intensiv värme
-på ena sidan av steaken åt gången, så ytan bränns och bilden medan mitten hänger efter —
-samma fysik som grillns direktzonen, men med steaken vänd under ett fast element i stället
-för förlagd över rörlig kol. De hämtade källorna använder en konfiguration: galler placerat
-nära elementet (6 tum under i en källa, översta gallet i den andra), steaken vänd en gång
-vid ungefär mitten av en 4–6 minuters-per-sida-schema. För en halssteak är det en fungerande
-matchning — fettkanten på toppen bastar nedåt när den smälter under elementet — men båda
-källorna håller fönstret kort (12–15 minuter totalt), vilket betyder att mitten av en tjock
-halssteak inte blir färdig när ytan är det. Endast en källa publicerar sondmål.
+Grillning i ugnen är pannans gradient uppifrån: elementet strålar intensiv värme mot ena sidan åt gången, så ytan bränns medan mitten halkar efter — samma fysik som grillens direktzon men med skivan vänd under ett fast element. Lägg gallret nära elementet, vänd skivan en gång och håll fönstret kort; en tjock bogskiva hinner inte bli klar bara för att ytan är det. Låt den vila täckt.
 
 ## Source recipes
 

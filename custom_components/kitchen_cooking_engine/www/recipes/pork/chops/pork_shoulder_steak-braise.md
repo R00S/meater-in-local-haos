@@ -26,17 +26,7 @@ part after the covered phase; the steak should meet no resistance at the target.
 
 ## Styckesprofil
 
-Bräsering är metoden detta snitt nästan är gjort för: bogskivans kollagen behöver fuktig,
-ihållande värme för att bli gelatin, och en halssteak har precis tillräckligt med kollagen
-för att belönas av två timmar i vätska utan att upplösas som en hel bog. De hämtade
-källorna använder sex konfigurationer: brödbetäckt stek begravd i svamp-gräddsås (tysk),
-brunad stek över potatis och lök i täckt gryta med buljong (italo-amerikansk), lagerblad-
-och-allekryddubrasering förtjockad med mjöl, soja och senap (polsk), citron-honung-
-oreganomarinad braserad under folie och karamelliserad obektäckt (grekisk), stout-och-
-chipotlebräsering avslutad torrt för skorpans skull (amerikansk) och dansk brun-och-täckt-
-ugnning i balsamico och fond. Alla arbetar i 150–200 °C ugn i 1½–2 timmar, täckt. Endast en
-källa publicerar temperatur, och den är medvetet hög — 195–200 °F — eftersom metodens
-slutpunkt är mörhet, inte säkerhet. Sond vertikalt in i tjockast del efter den täckta fasen.
+Bräsering är metoden bogskivan nästan är gjord för: bindväven behöver fuktig, ihållande värme för att bli gelatin, och skivan har precis tillräckligt mycket av den för att belönas av ett par timmar i vätska utan att falla sönder som en hel bog. Bryn skivan hårt först, lägg den i en grund sås av fond, lök och rotfrukter och låt den sjuda under lock. Resultatet är en skiva som kan skäras med sked.
 
 ## Source recipes
 

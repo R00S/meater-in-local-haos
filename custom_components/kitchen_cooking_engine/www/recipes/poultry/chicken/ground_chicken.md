@@ -39,11 +39,11 @@ Ground chicken braised in liquid is a moist-heat method that keeps the lean meat
 
 Target internal temperature: **165 °F (74 °C)** — USDA minimum for ground poultry; visual: no pink inside
 
+Livsmedelsverket, the Swedish food authority, treats minced meat as cooked through at 70 °C; the USDA threshold for ground poultry is 74 °C (165 °F). The Swedish profile quotes the Swedish figure and keeps the file's 74 °C as the app's target.
+
 ## Styckesprofil
 
-Malet kyckling bräserat i vätska (fond, kokosmjölk, tomat, vin) är en fuktig-värme-metod som håller det magra köttet från att torka ut. Eftersom malt fjäderfä blandas genomgående med bakterier kräver det fullständig genomkokning till 74 °C.
-
-Tillaga vid spissimmer eller ugn 160–170 °C, rör om regelbundet. Innertemperatur: **74 °C (165 °F)** USDA. Eftertillagning: 2–3 °C. Sond in i tjockaste delen av köttfärsen. Används i keema matar, picadillo, mapo-stil asiatiska rätter.
+Kycklingfärs är mald kyckling — oftast av lår och skinn, eftersom bröstfärs blir torr — och säljs färsk eller fryst i svenska butiker. Färs är blandad rakt igenom, till skillnad från en hel bit, så hela massan måste upp i temperatur; det gör färsen till den del av kycklingen där temperaturen är minst förhandlingsbar. Bräserad i vätska hålls den under kokpunkten och blir saftig, medan pannan kräver omrörning och korta steg. Livsmedelsverket räknar färs som genomstekt vid 70 °C. Appens måltemperatur är 74 °C.
 
 ## Research files by cooking method
 

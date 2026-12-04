@@ -18,9 +18,7 @@ Braising is the defining cooking method for lamb brisket — it is the only tech
 
 ## Styckesprofil
 
-Lammbrisket (UK: *lamb breast*) är lammets mage — anatomiskt ekvivalent med fläskbuk. Det består av skiktade interkostalsmuskler, revbensben och substansiella intramuskulära och yttre fettdepåer bundna av tät bindväv. Magemusklerna arbetar konstant vid andning.
-
-För att nå ätbar konsistens kräver lammbrisket låg-och-långsam tillagning: bräsering (160–170 °C, 2–3 timmar täckt), ugnsrostning (150 °C, 3–4 timmar). Innertemperatur: **88–95 °C (190–203 °F)** för fall-från-benet-möra resultat. Eftertillagning: försumbar (braiseringsvätska). Sond in i tjockaste köttmassan, borta från revbenslben.
+Bringan är byggd för fuktig värme: skiktad muskulatur, tunna revben och gott om bindväv som behöver lång tid för att bli mjuk. Koka den som dillkött med ättika, kryddpeppar och dillkronor, eller bräsera den i fond med rotfrukter tills köttet lossnar från benen. Urbenad och fylld med kryddad färs blir den en rullad som kan bräseras eller ugnsstekas som feststek. Mät i den tjockaste muskeldelen och låt bringan vila innan den skivas.
 
 ## Source recipes
 

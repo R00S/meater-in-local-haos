@@ -13,6 +13,10 @@ cut_type: White Fish
 
 Hake's lean, tender flakes cook quickly in moist heat; steaming avoids a browned crust and limits direct handling of the delicate flesh. The sealed steam environment cooks the surface and centre gently, but the thin fillets can become dry or tough if left too long. The sources give time and visual endpoints, not an internal pull temperature or carryover measurement. Probe placement is best attempted from the side into the thickest portion, avoiding the tapered tail; these sources do not prescribe a probe.
 
+## Styckesprofil
+
+Ångad kummel är mild och mager och passar när man vill hålla fisken ren: filéerna ångas över sjudande vatten med dill och citron tills köttet precis blivit ogenomskinligt och lättar i flagor. Ångan bevarar saftigheten bättre än pannan, men fisken är känslig — ta av den i tid.
+
 ## Source recipes
 
 ### 1. Charo Val — Steamed Hake and Vegetables

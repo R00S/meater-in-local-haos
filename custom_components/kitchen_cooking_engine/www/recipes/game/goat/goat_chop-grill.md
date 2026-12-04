@@ -23,6 +23,10 @@ which lets a small chop build a crust without its centre overshooting. Carryover
 modest on a thin chop; the pulling temperatures in this leaf are deliberately below the target
 because the rest adds a few degrees.
 
+## Styckesprofil
+
+Getkotlett på grill ska ha hög direkt värme och kort tid: kotletten är liten och mager, så ytan bryns medan insidan fortfarande är rosa. Salta strax före, pensla med olja och vänd en gång. Sond i den tjockaste muskeldelen borta från benet, och låt kotletten vila kort — den fortsätter stiga efter grillen.
+
 ## Source recipes
 
 ### 1. The Splendid Table (Lynne Rossetto Kasper, Italy/Puglia) — Grilled Goat Chops with Garlic, Oregano and Lemon

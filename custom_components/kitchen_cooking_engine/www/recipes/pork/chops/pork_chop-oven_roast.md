@@ -21,9 +21,7 @@ Target internal temperatures (oven roast):
 
 ## Styckesprofil
 
-En fläskkotlett är ett tvärsnitt av fläskloinen från grisens rygg. Ugnsrostning fungerar bäst för tjockare kotletter (3+ cm): sear i het panna, avsluta i 180–200 °C ugn tills sonden visar måltemperatur.
-
-Innertemperatur: **63–65 °C (145–149 °F)** USDA-minimum (med 3 minuters vila); **70 °C** för genomstekt utan rosa. Eftertillagning: 3–4 °C. Sond insatt horisontellt från sidan in till mitten, borta från benet. Vila täckt 5 minuter. Omvänd searing (låg ugn sedan snabb searing) ger utmärkta resultat för tjocka kotletter.
+Ugnen passar tjocka kotletter bäst: ingen pannkontakt, ingen vändning och jämn värme från alla håll ger ett jämnt rosa inre. Bryn kotletten i panna först om du vill ha skorpa, lägg den sedan i form med en klick smör och ett par vitlöksklyftor och låt den gå klart i ugnen. Vila kotletten täckt en stund så att saften hinner tillbaka i köttet.
 
 ## Source recipes
 

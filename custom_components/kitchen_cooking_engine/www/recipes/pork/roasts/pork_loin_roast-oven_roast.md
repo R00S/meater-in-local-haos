@@ -19,9 +19,7 @@ Target internal temperatures (oven roast):
 
 ## Styckesprofil
 
-Fläskloin-stek (*svinekam* danska; *Schweinerücken* / *Kotelettstrang* tyska) med svål är den quintessentiella skandinaviska och tyska söndagsmiddagen. Loinen är magrare än magen, varför den behöver noggrannare temperaturkontroll för att förbli saftig.
-
-Standardteknik: djup ritsning av svålen, salt i ritsorna, ugn 180–200 °C i 1–1,5 timmar, avsluta under grillelementet för knäppande svål. Innertemperatur: **68–72 °C (154–162 °F)** för genomstekt, saftig loin. Eftertillagning: 3–4 °C. Sond in i tjockaste köttmassan, borta från benet och svålen. Vila 15 minuter täckt.
+Ugnsstekt kotlettrad är den svenska söndagssteken: ritsa svålen, salta ordentligt och stek på låg värme så att köttet blir jämnt rosa och svålen krispig. Lägg steken med svålen upp och mät i den magra kärnan, inte i fettkappan eller benet. Låt den vila täckt innan den skärs i skivor.
 
 ## Source recipes
 

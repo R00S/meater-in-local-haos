@@ -15,7 +15,7 @@ Oven-baking Baltic herring (strömming) centers on the "strömmingslåda" — th
 
 ## Styckesprofil
 
-Ugnsbakning av strömming kretsar kring strömmingslådan — fjärilsöppnade flundror med örtfyllning i smord form, täckta med smaksatt grädde (senaps- eller kaviargrädde) och gräddade vid 225 °C i 15–30 minuter tills toppen är gyllenbrun och grädden satt. Den fuktiga, gräddtäckta miljön skyddar det magra, fina köttet. En enklare variant gräddar nakna flundror i ugn vid 225 °C ca 10 minuter. Alla hämtade källor anger ugnstemperatur, tid och visuella slutpunkter; ingen anger innertemperatur.
+Ugnsbakad strömming är i Sverige liktydigt med **strömmingslåda**: fjärilsöppnade strömmingar viks runt en fyllning av persilja och purjolök, läggs i smord form och täcks av grädde smaksatt med senap eller kaviar, varefter formen gräddas till gyllene yta. Grädden tar upp fiskens fett och blir till såsen, och fisken blir klar samtidigt som formen får färg. 200 °C räcker; gräddar man längre blir filéerna torra trots grädden.
 
 ## Source recipes
 

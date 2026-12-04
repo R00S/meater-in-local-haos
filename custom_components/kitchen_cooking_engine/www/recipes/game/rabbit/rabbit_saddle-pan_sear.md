@@ -25,9 +25,7 @@ temperature; nevertheless, a 3–5 minute rest redistributes juices before slici
 
 ## Styckesprofil
 
-Kaninryggen (*sadelstycket*) är den magraste, mest möra delen av kaninen — det är den flikiga loinsektionen längs ryggraden och tillagas snabbast av alla snitt. Ryggen saknar praktiskt taget bindväv och kokar på minuter vid hög värme.
-
-Sear i smör 2–3 minuter per sida i en het panna, sedan vila 5 minuter. Innertemperatur: **65–70 °C (149–158 °F)** för saftig genomstekthet. Aldrig bortom 72 °C — snittet torkar omedelbart. Eftertillagning: 2–3 °C. Sond insatt längsvis i den tjockaste delen av ländryggen, parallellt med ryggraden.
+Pan searing passar kaninsadeln: het panna, smör och en sadel som bryns runt om och sedan får några minuter i ugnen om den är tjock. Ös den med smöret under tiden. Ta av den när köttet är genomstekt, låt den vila täckt och skär längs ryggraden — det magra köttet tål ingen extra värme.
 
 ## Source recipes
 

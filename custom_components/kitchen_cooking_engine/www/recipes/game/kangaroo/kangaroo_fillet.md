@@ -54,9 +54,7 @@ The kangaroo fillet (also called backstrap or loin fillet) is the longissimus do
 
 ## Styckesprofil
 
-Känguru-filé (ryggsträng eller *loin fillet*) är *longissimus dorsi*-muskeln längs var sida av ryggraden på *Macropus*-arterna. Det är det mest uppskattade känguru-snittet: konsekvent mörast tack vare låg belastning, fin fiber och djup karmosinröd färg från förhöjt myoglobin- och järninnehåll. Fettinnehållet är exceptionellt lågt (under 1,5 %).
-
-Denna magerhet kräver mycket korta tillagningstider vid hög värme — 2–3 minuter per sida i en mycket het panna eller grill — för att producera en karameliserad yta och hålla insidan rare till medium-rare. Utöver medium låser de täta fibrerna och köttet blir torrt. Innertemperatur: **52–55 °C** (126–131 °F). Eftertillagning: 2–4 °C.
+Kängurufilé är ryggmuskeln längs var sida av ryggraden och det mest uppskattade snittet på kängurun: finfibrig, djupt karmosinröd av hög myoglobin- och järnhalt och med under 1,5 procent fett. Den magra muskulaturen kräver hög värme och kort tid — 2–3 minuter per sida i het panna eller på grill — så att ytan bryns innan mitten hinner torka. Utöver medium blir de täta fibrerna torra och sträva. Sond i den tjockaste delen, vila kort — eftervärmningen är omkring 3 °C — och skär alltid tvärs fibrerna.
 
 ## Research files by cooking method
 

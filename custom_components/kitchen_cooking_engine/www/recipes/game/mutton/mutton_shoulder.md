@@ -41,9 +41,7 @@ Target internal temperature: **85–90 °C (185–194 °F)** for fall-off-the-bo
 
 ## Styckesprofil
 
-Fåraxel är ett hårt arbetat, intensivt smakfull snitt från ett äldre djur (12+ månader). Den extra åldern innebär djupare smak men också tätare bindväv, vilket kräver längre braiseringstider än lamm. Bräsering lågt och långsamt ger axeln otroligt rikt, givande kött centralt i indisk korma, turkisk *tandır* och italiensk *spalla*.
-
-Fårkött gynnas av kraftfulla braiseringsvätskor som vin, yoghurt och kryddade fonder. MEATER-sonden stickas in genom den tjockaste muskeln i axeln, väl borta från skulderbladsben. Innertemperatur: **85–90 °C (185–194 °F)** för fall-från-benet; kan behöva 90–95 °C för äldre djur.
+Fårskuldra är den hårt arbetade framdelen på ett äldre får, med tät bindväv och kraftig smak. Den är för seg för att stekas till rosa kärna och ska i stället bräseras lågt och länge, eller dras i slow cooker, tills bindväven lösts upp och köttet faller från benet. Kraftfulla vätskor med rödvin, yoghurt eller kryddad fond passar smaken, och kryddningen tål att vara generös. Sond i den tjockaste muskeldelen borta från skulderbladsbenet; detaljen är mör först när den nått 93 °C och fått tid där.
 
 ## Research files by cooking method
 

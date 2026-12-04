@@ -28,9 +28,7 @@ Target internal temperature: **75–85 °C (167–185 °F)** as explicitly state
 
 ## Styckesprofil
 
-Fläsklåg och lägg (*Schweinshaxe* / *stinco di maiale* / *kuzu incik*) är ett kollagenrikt snitt med tjock bindväv, benmärg och hårt arbetad muskulatur. Ugnsrostningsmetod: börja vid hög temperatur (220 °C) för att brynna ytan, sänk sedan till 160 °C för 2–3 timmars långsam tillagning.
-
-Klassiska beredningar: bayrisk *Schweinshaxe* (krisp svål), italiensk *stinco di maiale* (med vin och rosmarintomater). Innertemperatur: **85–90 °C (185–194 °F)** för pull-apart. Eftertillagning: 3–4 °C. Sond in i tjockaste köttmassan, borta från benet.
+Ugnsstekt fläsklägg är en svensk klassiker: lägget rimmas eller saltas, ritsas i svålen och steks länge på låg värme så att köttet möras och svålen blir krispig. Lägg det på ett galler med vätska under så att det inte torkar, och mät i den tjockaste delen borta från benet. Servera med rotmos.
 
 ## Source recipes
 

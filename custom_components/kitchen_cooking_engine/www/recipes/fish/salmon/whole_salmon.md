@@ -55,7 +55,7 @@ Whole salmon means the intact fish body: both sides still connected by the backb
 
 ## Styckesprofil
 
-Hel lax betyder en intakt fiskkropp: båda sidorna sitter ihop via ryggrad och revben, med skinn kvar, och med eller utan huvud. Till skillnad från filé eller hel laxsida ingår ben och bukhåla, vilket påverkar värmeflödet tydligt — den tjocka skulderdelen går långsammare medan stjärt och buk blir klara tidigare. Hel fisk används ofta för bättre saftighet och servering då skinn, ben och aromater i bukhålan minskar uttorkning. Sond bör placeras i tjockaste skulder/ryggdelen utan kontakt med ben. Eftervärme är måttlig, cirka 2–4 °C.
+Hel lax är en hel fiskkropp med skinn, ryggrad och revben kvar, med eller utan huvud. Till skillnad från en filé sitter benen kvar i köttet, och det ändrar värmeflödet: den tjocka skulderdelen tar längst tid medan stjärt och buk blir klara tidigare. Skinnet, benen och fyllningen i bukhålan håller fisken saftig under ugnsstekning, och hel fisk är därför det tacksammaste sättet att servera lax till många. Sonden sätts i den tjockaste delen vid skuldran eller ryggen utan att röra ben. Eftervärmen är måttlig, cirka 2–4 °C, så ta ut fisken innan den är helt klar i mitten.
 
 ## Research files by cooking method
 

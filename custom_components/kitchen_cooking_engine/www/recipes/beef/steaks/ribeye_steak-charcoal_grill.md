@@ -20,7 +20,7 @@ Target internal temperatures (charcoal grill):
 
 ## Styckesprofil
 
-Över träkol får entrecôte både den hårda strålningsvärmen och röken, och det är den kombinationen som gör den tjockt skurna bisteccan till en klassiker: ytan bryns hårt medan marmoreringen håller insidan saftig, och fett som droppar på glöden lägger en rökig ton ovanpå den redan fylliga smaken. Grilla över direkt glöd, vänd en gång, och flytta till indirekt zon om skivan är tjockare än 3 cm så att ytan inte bränns före mitten. Fettet gör detaljen förlåtande mot ojämn värme men ger också uppflammor — håll en ledig indirekt zon. Eftervärmen är 3–5 °C. Innertemperatur: 52–55 °C rare, 55–57 °C medium-rare.
+Över träkol får entrecôte både den hårda strålningsvärmen och röken, och det är den kombinationen som gör den tjockt skurna bisteccan till en klassiker: ytan bryns hårt medan marmoreringen håller insidan saftig, och fett som droppar på glöden lägger en rökig ton ovanpå den redan fylliga smaken. Grilla över direkt glöd, vänd en gång, och flytta till indirekt zon om skivan är tjockare än 3 cm så att ytan inte bränns före mitten. Fettet gör detaljen förlåtande mot ojämn värme men ger också uppflammor — håll en ledig indirekt zon. Eftervärmen är liten men märkbar. Innertemperatur: 52–55 °C rare, 55–57 °C medium-rare.
 
 ## Source recipes
 

@@ -14,7 +14,7 @@ Slow-caramelised onions via sauté are one of the most fundamental flavour-build
 
 ## Styckesprofil
 
-Långsamt karameliserade lökar via sauté är en av de mest grundläggande smaksättningstekniker i global matlagning. Skivad lök sauterad vid medel-låg värme förlorar 60–70 % av sin vattenhalt under 30–45 minuter och omvandlas till en söt, djupbrun massa. Nyckeln är tid och tålamod — inte hög värme. Innertemperatur: inte relevant — lök är klara när de är djupt gyllenbruna och silkeslena.
+Sautering är den långsamma varianten: skivad lök som får ligga på medel-låg värme i 30–60 minuter förlorar 60–70 % av sitt vatten och koncentrerar sockret tills Maillardreaktion och karamellisering ger en djupt bärnstensbrun, syltig massa med komplex söt, köttig och lätt bitter smak. Tålamodet är hela poängen — lök som steks snabbt på hög värme bryns av Maillardreaktionen utan att sockret hinner karamellisera, och då blir resultatet ett annat. Måltemperaturen 90–96 °C motsvarar punkten där nästan allt fritt vatten har dunstat och sockret koncentrerats. Rör om då och då och lös upp stekytan med lite vatten eller vin så att smaken hamnar i löken i stället för i pannan.
 
 ## Source recipes
 

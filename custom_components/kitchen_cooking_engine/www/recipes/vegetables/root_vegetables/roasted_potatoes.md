@@ -34,7 +34,7 @@ Roasting potatoes (*Solanum tuberosum*) converts raw starch to a crisp, carameli
 
 ## Styckesprofil
 
-Rostning av potatis (*Solanum tuberosum*) omvandlar rå stärkelse till en krispig, karameliserad exteriör och fluffig insida. Potatisens cellstruktur avgör rostningsframgång: hög-stärkelsepotatis (Russet, King Edward) ger bäst resultat. Klar när 98–100 °C inuti och gyllenknaprig utanpå.
+Rostad potatis är den svenska söndags- och grillpotatisen: klyftor eller halvor som får färg i ugnen med olja, salt och gärna rosmarin eller timjan. Det är stärkelsen som avgör resultatet — mjöliga sorter som King Edward och Asterix ger en fluffig insida och knaprig yta, medan fasta sorter som Mandelpotatis håller ihop men blir mindre luftiga. Koka potatisen nästan färdig först och skaka den i grytan så att ytan blir lite ruggad; då fäster oljan bättre och klyftorna får en jämn, krispig skorpa. Lägg dem inte för tätt på plåten, då ångar de i stället för att rostas, och salta först när de är klara.
 
 ## Research files by cooking method
 

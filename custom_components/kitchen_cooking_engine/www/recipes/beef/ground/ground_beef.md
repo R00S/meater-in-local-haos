@@ -38,7 +38,17 @@ Ground beef (minced beef) is made by grinding beef, most commonly from the chuck
 
 ## Styckesprofil
 
-Nötfärs är i svensk butik en egen styckdetalj och märks efter fetthalt — vanligast 5, 12, 15 eller 20 % fett. Den mals av sådant som inte blir stek eller biff, i praktiken framdelskött som bog, bringa, lägg och nacke, och svensk färs omfattas dessutom av kravet att förhållandet mellan kollagen och köttprotein ska ligga under 15 %, vilket begränsar hur mycket senor och puts som får följa med i malen. Fetthalten styr användningen: 12 % är standarden för köttfärssås, köttbullar och tacos, 15–20 % ger saftigare burgare medan 5 % kräver att man tillsätter fett i pannan. Eftersom malningen fördelar bakterierna från köttets yta genom hela massan måste nötfärs vara genomstekt, till 70 °C i kärnan enligt svensk rekommendation (USDA anger 71 °C) — till skillnad från en hel biff, som kan serveras rosa. Eftervärmningen är liten, 1–2 °C, eftersom den fint malda massan snabbt tar upp och avger värme.
+Nötfärs är i svensk butik en egen styckdetalj och märks efter fetthalt — vanligast 5, 12, 15 eller 20 % fett. Den mals av sådant som inte blir stek eller biff, i praktiken framdelskött som bog, bringa, lägg och nacke, och svensk färs omfattas dessutom av kravet att förhållandet mellan kollagen och köttprotein ska ligga under 15 %, vilket begränsar hur mycket senor och puts som får följa med i malen. Fetthalten styr användningen: 12 % är standarden för köttfärssås, köttbullar och tacos, 15–20 % ger saftigare burgare medan 5 % kräver att man tillsätter fett i pannan. Eftersom malningen fördelar bakterierna från köttets yta genom hela massan måste nötfärs vara genomstekt, till 70 °C i kärnan enligt Livsmedelsverket — till skillnad från en hel biff, som kan serveras rosa. Eftervärmningen är liten, 1–2 °C, eftersom den fint malda massan snabbt tar upp och avger värme.
+
+
+## Swedish safety temperature — Livsmedelsverket
+
+Livsmedelsverket: "För att vara genomstekt ska köttfärs ha nått 70 graders
+innertemperatur" — the colour of the meat is not a safe guide
+([köttfärs](https://www.livsmedelsverket.se/matvanor-halsa--miljo/matsvinn/svinnkoll/kottfars)).
+The frontmatter keeps USDA's 71 °C because the temperature model is built on it;
+the Swedish `## Styckesprofil` states the Swedish 70 °C, as a Swedish cook will
+follow Livsmedelsverket rather than USDA.
 
 ## Research files by cooking method
 

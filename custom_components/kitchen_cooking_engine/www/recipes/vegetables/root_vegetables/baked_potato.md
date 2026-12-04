@@ -35,7 +35,7 @@ Whole baked potato (*Solanum tuberosum*) in the conventional oven is the archety
 
 ## Styckesprofil
 
-Hel bakad potatis (*Solanum tuberosum*) i konventionell ugn är arketypen av lång, långsam torrvärme-tillagning: 60–80 minuter vid 200–220 °C, vilket ger ett djupt knaprig, saltinkrustat skinn och en helt fluffig, ångande insida. Klar när insidan är 98–100 °C.
+Bakad potatis är en hel potatis som får sin tid i ugnen, och i svensk butik är det de mjöliga sorterna som gäller — King Edward, Asterix och Bintje — medan fasta sorter som Mandelpotatis hellre kokas. Skillnaden ligger i stärkelsen: mjölig potatis spränger cellerna när den bakas och blir fluffig inuti medan skalet torkar och blir knaprigt, medan fast potatis håller formen och blir kompakt. I svenskt kök serveras den med smör, gräddfil, räkor och dill eller som tillbehör till grillat, och den bakas helst direkt på plåten utan folie så att skalet kan torka. Stick några hål i skalet och välj jämnstora potatisar, så blir de färdiga samtidigt.
 
 ## Research files by cooking method
 

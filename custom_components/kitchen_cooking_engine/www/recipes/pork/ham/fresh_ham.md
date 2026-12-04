@@ -45,9 +45,7 @@ A fresh (uncured, unsmoked) ham is the entire hind leg of a pig — bone-in, ski
 
 ## Styckesprofil
 
-En färsk (ej härdad, ej rökt) skinka är grisens hela bakben — med ben, skinnet kvar, med lårben och bäckenlben genom mitten och ett tjockt lager subcutant fett under svålen. Anatomiskt distinkt från härdad (julskinka) eller rökt skinka.
-
-Tillaga i ugn vid 160–175 °C, ca 20–25 min per 500 g. Innertemperatur: **75–80 °C (167–176 °F)** för fullt genomstekt. Eftertillagning: 4–5 °C. Sond in i tjockaste köttmassan (*biceps femoris*), borta från lårbenets kärna. Vila täckt 15–20 minuter.
+Färsk skinka är grisens hela bakben, orimmad, med ben, svål och fettkappa kvar. Den är magrare och mildare än den rimmade skinkan och används till stora stekar som ska skivas eller ätas kall. Fettkappan skyddar köttet under den långa ugnstiden, och svålen blir krispig om den ritsas och saltas. Sond i den tjockaste delen borta från benet, och lång vila före skärning.
 
 ## Research files by cooking method
 

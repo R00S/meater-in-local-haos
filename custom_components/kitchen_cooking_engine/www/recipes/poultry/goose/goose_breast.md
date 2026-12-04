@@ -57,7 +57,7 @@ Target internal temperature: **145–155 °F (63–68 °C)** — medium; pull at
 
 ## Styckesprofil
 
-Gåsbröst är ett rikt, djupt smakrikt mörkt kött med ett kraftigt fettlager. Innertemperatur: 57–63 °C. Eftertillagning: 3–5 °C. Serveras medium-rare för bäst konsistens och smak.
+Gåsbröst är fetare och kraftigare i smaken än ankbröst, med ett tjockt fettlager under skinnet och mörkt kött. Det tillagas som ankbröstet: skinnsidan ner i kall panna så att fettet smälter ut, sedan måttlig ugnsvärme tills köttet precis når målet — hög ugnstemperatur torkar ut gåsbröstet. Måltemperatur i appen är 54 °C till 60 °C beroende på hur rosa du vill ha det, med eftervärmen inräknad. Skär tunna skivor tvärs fibrerna. Enligt Livsmedelsverket är det för helt kött ytan som avgör säkerheten; innertemperaturen är en smakfråga.
 
 ## Research files by cooking method
 

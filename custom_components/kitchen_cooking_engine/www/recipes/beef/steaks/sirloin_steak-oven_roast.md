@@ -15,7 +15,7 @@ Oven roasting a sirloin steak typically uses the reverse-sear method: the steak 
 
 ## Styckesprofil
 
-Ugnsstekning av ryggbiff sker bäst som omvänd searing: biffen går först i låg ugn (95–120 °C) tills insidan ligger strax under måltemperaturen och avslutas sedan med en kort, hård bryning i glödhet panna. Den långsamma fasen ger exakt kontroll över ett magert kött som annars lätt får en bred grå rand, medan den snabba bryningen ger den skorpa som är snittets viktigaste smakkälla. Eftervärmningen efter ugnsfasen är bara 2–3 °C, eftersom köttet redan ligger nära sluttemperaturen innan bryningen. Räkna med 3–4 °C totalt efter den avslutande bryningen och dra vid 51–53 °C.
+Ugnsstekning av ryggbiff sker bäst som omvänd searing: biffen går först i låg ugn (95–120 °C) tills insidan ligger strax under måltemperaturen och avslutas sedan med en kort, hård bryning i glödhet panna. Den långsamma fasen ger exakt kontroll över ett magert kött som annars lätt får en bred grå rand, medan den snabba bryningen ger den skorpa som är snittets viktigaste smakkälla. Eftervärmningen efter ugnsfasen är bara 2–3 °C, eftersom köttet redan ligger nära sluttemperaturen innan bryningen. Räkna med några graders eftervärme efter den avslutande bryningen och dra vid 52 °C.
 
 ## Source recipes
 

@@ -39,6 +39,10 @@ chivo stovetop braise misfiled under oven roast. The fabricated asun record is r
 real page is recorded as a lead for a different method); seco de chivo has moved to
 `goat_leg-braise.md`.
 
+## Styckesprofil
+
+Ugnsstekt getlår ska gå lågt och länge med vätska i formen: den tätare bindväven behöver tid att mjukna och det magra köttet tål inte hög värme. Salta i god tid, bryn ytan och lägg steken på galler över en långpanna med buljong. Sond i den tjockaste delen borta från benet, och vila steken länge — eftervärmningen är stor i en hel stek.
+
 ## Source recipes
 
 ### 1. Ziegenkeule im Römertopf — Chefkoch.de community recipe

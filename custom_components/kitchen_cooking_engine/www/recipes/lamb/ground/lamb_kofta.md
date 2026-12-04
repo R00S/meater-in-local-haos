@@ -38,11 +38,11 @@ Lamb kofta (also spelled köfte, kefta, kafta, kufta) is a preparation of ground
 
 Kofta is widespread across Turkish, Iranian, Levantine, North African, Pakistani, and Afghan culinary traditions. Because it is ground meat, the USDA minimum safe temperature is 71 °C (160 °F). At this temperature, well-made kofta is still juicy from the fat content.
 
+Livsmedelsverket recommends 70 °C core temperature for köttfärs ([köttfärs](https://www.livsmedelsverket.se/matvanor-halsa--miljo/matsvinn/svinnkoll/kottfars)); USDA's 71 °C is the American figure recorded above.
+
 ## Styckesprofil
 
-Lammköfte (även stavat *köfte*, *kefta*, *kafta*, *kufta*) är en beredning av malet lamm blandat med finhackat lök, färska örter (persilja, mynta, koriander) och varma kryddor (spiskummin, korianderfrö, kanel, kryddpeppar, svartpeppar). Det formas på platta metallspett.
-
-Tillagas alltid till fullt genomstekt för säkerhet och optimal smak. Innertemperatur: **72–75 °C (162–167 °F)**. Eftertillagning: 2–3 °C. Sond insatt längsvis från änden in till mitten av spettet. Vila 3–5 minuter täckt. Tjocklek 3–4 cm; grilltid 3–4 minuter per sida.
+Lammkofta — köfte, kefta eller kufta beroende på språk och land — är malet lamm kryddat med finhackad lök, färska örter och varma kryddor som spiskummin, korianderfrö och kanel, format kring platta spett eller till avlånga biffar. Rätten finns från Marocko till Indien och är ett av de vanligaste sätten att äta lammfärs i Sverige. Färsen ska värmas helt igenom, och Livsmedelsverket rekommenderar 70 °C innertemperatur för köttfärs; mät längs spettet in mot mitten. Låt koftan vila ett par minuter täckt innan den serveras, så att fettet hinner sätta sig.
 
 ## Research files by cooking method
 

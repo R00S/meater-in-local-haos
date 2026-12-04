@@ -13,6 +13,10 @@ cut_type: Oily Fish
 
 Sous vide cooks mackerel in a sealed bag in a controlled water bath, followed in these recipes by a short skin-side sear. Mackerel fillets are thin and oily, so the bath gives a repeatable texture while limiting direct heat exposure; the brief sear restores crisp skin. The published bath setpoints vary from 50°C to 122°F (about 50°C), and these sources do not state a fish internal temperature distinct from the bath.
 
+## Styckesprofil
+
+Sous vide ger makrillen exakt kontroll: filén försluts med lite salt och olja och hålls i vattenbad vid den temperatur du vill ha, vilket ger en jämnt tillagad, saftig fisk utan gradient. Fettet gör den tåligare i badet än mager fisk, men makrillens fett härsknar snabbt — tillaga och ät samma dag. Ge filén färg i het panna efteråt om du vill ha skinn.
+
 ## Source recipes
 
 ### 1. Sharon Chen / StreetSmart Kitchen — Sous Vide Mackerel with Spicy Cilantro Lime Dressing

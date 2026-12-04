@@ -25,6 +25,10 @@ cook the bare patty and rely on a shorter time. Carryover is minimal — the pat
 cook is short, and the basket is already cooling as it comes out — so the reading at removal is
 close to the reading at the table.
 
+## Styckesprofil
+
+Buffelburgare i airfryer fungerar eftersom korgen ger snabb ytvärmning runt en tunn biff: förvärm på hög värme och lägg biffarna med mellanrum så att luften kommer åt runt om. Vänd en gång. Malet kött ska vara genomstekt, och den magra färsen torkar ut om den får ligga kvar efter att den nått målet.
+
 ## Source recipes
 
 ### 1. The Top Meal (US) — Juicy Air Fryer Bison Burgers

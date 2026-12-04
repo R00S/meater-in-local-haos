@@ -28,9 +28,9 @@ Target internal temperature: **165 °F (74 °C)** — USDA minimum for poultry
 
 ## Styckesprofil
 
-Benfritt kycklingbröst är *pectoralis major*-muskeln — den största muskeln hos fågeln. Eftersom domesticerade kycklingar sällan flaxa kraftigt, har denna muskel nästan ingen bindväv eller intramuskulärt fett, vilket gör den extremt mager (< 2 % fett), mör och snabbkokad.
+Bryning i het panna ger en mörk skorpa på kort tid. För den här detaljen betyder det att det magra bröstköttet inte får gå över målet, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
 
-Eftersom köttet är magert torkar det ut lätt vid överkokning. Sond är avgörande. Innertemperatur: **74 °C (165 °F)** USDA-minimum. Eftertillagning: 2–3 °C. Sond insatt längsmed bröstets tjockaste del för noggrannaste mätning.
+Torka ytan noga före, och lägg köttet ifrån dig i pannan. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

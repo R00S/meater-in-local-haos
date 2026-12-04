@@ -80,32 +80,11 @@ at 160 °F after the rest).
 | Air fryer | [air_fryer](./buffalo_burger-air_fryer.md) | 4 (US ×4) | 160 °F ×2; 145–160 °F range; 145 °F preferred | 71 °C / 160 °F | ⚠️ distinct row open (US ×4) |
 | Smoker | [smoker](./buffalo_burger-smoker.md) | 2 (US, CA) | 140 °F held 12 min (pasteurisation); 150 °F (CA) | 71 °C / 160 °F, hold protocol recorded | ⚠️ count below 4 |
 
+**Swedish practice**: Livsmedelsverket requires ground meat to reach 70 °C core temperature before it is considered cooked through, because grinding distributes surface bacteria through the whole mass ([köttfärs](https://www.livsmedelsverket.se/matvanor-halsa--miljo/matsvinn/svinnkoll/kottfars)); the USDA figure for ground meat is 71 °C.
+
 ## Styckesprofil
 
-"Buffelburgare" är inte ett djur. Bruket omfattar amerikansk bison, vattenbuffel (carabeef,
-*carabao* på Filippinerna) och beefalo; de hämtade amerikanska recepten är alla bison, medan
-sydayasisk och italiensk vattenbuffel är ett annat kött med annan fetthalt. Det här snittets
-material är bisonlett, och ett av de fyra bladen dokumenterar en **svensk produkt med 60 %
-bison och 40 % fläsk** — flaggad på plats i stället för bortputsad.
-
-Anatomiskt har snittet ingen enskild muskel. En burgare är **malet** kött, oftast från bog,
-runt eller en trimmblandning, och malningen förstör den muskelstruktur som alla andra
-styckesprofiler i projektet bygger på: det finns ingen fiberriktning att skära emot, inget
-fettlock att rendera och ingen bindväv att lösa upp. Det som ersätter de variablerna är
-**partikelstorlek och fettkvot**. Bison är magrare än vanligt nötkött — recepten anger **90/10**,
-**94 % magert** och en producent tillsätter fläsk för att nå en arbetsbar fetthalt — så biffen
-har mycket lite internt fett att smörja sig med eller isolera sig med. Därför går bisonburgare
-snabbare än nötburgare, torkar tidigare och kan falla sönder, eftersom magert kött binder
-sämre. Materialet svarar med tre tekniker: **bindemedel** (ägg med panko eller ströbröd; riven
-lök, örter och tio minuters kyla), **fyllning** (bacon, cheddar och chipotle genom mitten) och
-**fart** (tunna biffar på mycket het yta).
-
-Malet kött ändrar också säkerhetsfrågan: malningen fördelar ytbakterier genom hela massan, så
-USDA kräver **71 °C / 160 °F** för malet kött utan undantag för hela muskler, och registret har
-därför `well_done` som enda band. Innertemperatur: **71 °C (160 °F)**. Eftertillagning: 2 °C
-över 2–5 minuters vila — ett källbelagt mått, en källa drar vid 155 °F just för att landa på
-160 °F. Sond horisontellt från sidan in mot biffens geometriska mitt, inte genom kanten. Forma
-**1,5–2 cm tjocka** biffar på 115–170 g och tryck en grop i mitten så att de inte kupar sig.
+Buffelburgare mals av vattenbuffel — carabeef — och är ett magert, mörkt och fast kött som i smak ligger nära magert nötkött men är något sötare. Fettinnehållet är lågt, så färsen behöver hjälp att hålla ihop: ägg, ströbröd, riven lök eller lite fläskfett, och biffar på 1,5–2 cm med en grop i mitten. Malet kött ska vara genomstekt — Livsmedelsverket anger 70 °C för köttfärs — och eftervärmningen i en tunn biff är bara omkring 2 °C. Stek på het yta, vänd en gång och låt biffen vila kort.
 
 ## Research files by cooking method
 

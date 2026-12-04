@@ -2,7 +2,7 @@
 type: cut
 slug: pork_jowl
 name: Pork Jowl / Guanciale
-name_sv: Kindkött
+name_sv: Griskind
 name_da: Guanciale / svinekæbe
 category: pork
 meat: pig
@@ -47,9 +47,7 @@ Pork jowl is the cheek and jaw area of the pig, encompassing both the buccinator
 
 ## Styckesprofil
 
-Fläskkäk / fläskkind är kind- och käkpartiet av grisen, som inkluderar både *buccinator* (samma muskel som `cheek`/`pork_cheek`) och det omgivande subcutana fettet och skinnet. Det tillagas vanligast på ett av två sätt: (1) **härdad som guanciale** — saltad och torkad in 3–4 veckor; (2) **tillagad färsk** — bräserad, pannstekt eller ugnsrostad.
-
-Färsk fläskkäk bräseras som fläskkind, till **85–90 °C (185–194 °F)** för spoon-tender. Eftertillagning: försumbar. Sond in i tjockaste köttmassan. Bryn i panna innan bräsering för optimal smakutveckling.
+Griskind är grisens kind- och käkparti med svål och underhudsfett kvar, och det är av den italienska traditionen saltar och torkar *guanciale*. Färsk griskind består mest av fett och svål med inslag av tuggmuskel och blir osannolikt rik och mjuk av långsam tillagning; i svensk butik säljs den ofta rimmad, och då är den redan saltad och behöver bara kokas eller bräseras mör. För färsk griskind krävs lång tid så att fettet renderar och svålen mjuknar — avbryts tillagningen för tidigt är fettet vaxartat och svålen seg. Skuren i tunna skivor och grillad över glöden är den färdig när fettet smält och kanterna fått färg.
 
 ## Research files by cooking method
 

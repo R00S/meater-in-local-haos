@@ -26,6 +26,10 @@ none of them measures a final internal temperature, because the doneness signal 
 pot is a sealed thermal mass, the liquid buffers swings, and the roast comes out at a temperature
 it has already held for an hour.
 
+## Styckesprofil
+
+Bräserad buffelstek använder de delar som inte blir möra av stekning: bog, bringa eller bakdel med tät bindväv. Bryn steken runt om, lägg den i en gryta med vätska och låt den gå länge på låg värme, tills kollagenet lösts upp och köttet faller isär. Sonden mäter framsteg snarare än önskemål — ta inte av steken förrän en gaffel går lätt in.
+
 ## Source recipes
 
 ### 1. Jackson Hole Buffalo Meat (Pamela Sinclair, US) — Simple Braised Buffalo Pot Roast

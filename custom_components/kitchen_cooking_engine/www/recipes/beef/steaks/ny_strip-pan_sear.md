@@ -15,7 +15,7 @@ The New York strip steak (also called strip loin, sirloin strip, Kansas City str
 
 ## Styckesprofil
 
-Hög searing i gjutjärn eller kolstål ger New York strip (ryggbiff) en mörk, krispig yta på kort tid, och till skillnad från entrecôte behöver pannan inte sänkas för att fettet ska slippa brännas — den måttliga marmoreringen och den fasta fibern tål 240–260 °C. Lägg biffen i en ordentligt varm panna, vänd en gång efter 60–90 sekunder per sida och håll fettlisten mot pannbottnen den sista halvminuten. Eftersom ytan är mycket het är eftervärmen 4–6 °C, så dra vid 51–52 °C. Skär tvärs fibrerna. Innertemperatur: 54–57 °C medium-rare.
+Hög searing i gjutjärn eller kolstål ger New York strip (ryggbiff) en mörk, krispig yta på kort tid, och till skillnad från entrecôte behöver pannan inte sänkas för att fettet ska slippa brännas — den måttliga marmoreringen och den fasta fibern tål en riktigt het panna. Lägg biffen i en ordentligt varm panna, vänd en gång efter 60–90 sekunder per sida och håll fettlisten mot pannbottnen den sista halvminuten. Eftersom ytan är mycket het är eftervärmen 3–5 °C, så dra vid 51–52 °C. Skär tvärs fibrerna. Innertemperatur: 54–57 °C medium-rare.
 
 ## Source recipes
 

@@ -30,9 +30,7 @@ Swedish temperature guide (köket.se):
 
 ## Styckesprofil
 
-Ren (*Rangifer tarandus*) är det traditionella viltköttet i Sápmi (Lappland), norra Finland, Norge och Sverige. Filén (renfilé) och sadelryggen är de bästa snitten för pannstekning. Renkött är mycket magert, djupt rött med en delikat sötjordsmak mildare än älg.
-
-Pannstekas i smör vid hög värme — 3–4 minuter per sida — sedan kort vila. Dra 3–5 °C under mål för att kompensera eftertillagning. Innertemperatur: **52–57 °C (126–135 °F)** för medium-rare. Eftertillagning: 3–4 °C. Sond insatt parallellt med stekens yta in till mitten. Välgenomstekt avråds starkt.
+Pan searing passar renbiffen: het panna med smör, biffen ska ligga still tills den släpper och bara vändas en gång. Ös den med smöret de sista sekunderna och salta efter stekningen. Ta av biffen tidigt och låt den vila — den magra renfilén fortsätter stiga och blir tråig om den får en extra minut.
 
 ## Source recipes
 

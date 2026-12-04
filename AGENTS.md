@@ -18,3 +18,23 @@ reachable from the workspace, and releases of this integration are installed and
 
 Full details, including the verification checklist, are in
 `.github/copilot-instructions.md` under "Live instance (the owner's HAOS)".
+
+## Swedish cut profiles have a mechanical gate
+
+`## Styckesprofil` is the text a Swedish user reads in the panel for a cut or a cut × method. It is
+written from the Swedish cut's identity, never translated from the English profile, and the label
+comes first:
+
+- Verify `name_sv` against Svenskt Kött's *styckdetaljer*, *"Amerikanska styckningsdetaljer på
+  svenska"* and köttskola, or Scan/HKScan, ICA, Coop, Kunskapskokboken and Martin & Servera. A label
+  that is misspelled, foreign, a dish instead of a cut, or a duplicate inside the same `cut_type`
+  gets fixed; a name that cannot be verified is never invented.
+- Then write the Swedish body from what that cut *is* in the Swedish scheme, saying so in one clause
+  where the American cut differs.
+- Swedish temperatures are not USDA temperatures. Read the section of that name in
+  `custom_components/kitchen_cooking_engine/www/recipes/RECIPE_COLLECTION_TOR.md`: Livsmedelsverket
+  gives 70 °C for köttfärs, and for whole muscle the surface is the safety point while the interior
+  is a sensory choice. A degree may appear in Swedish only if the same file already states it.
+- Before committing anything that touches a cut file, run
+  `python3 scripts/check_swedish_profiles.py` (optionally with a category) and get 0 errors. Do not
+  weaken the checker to pass it.

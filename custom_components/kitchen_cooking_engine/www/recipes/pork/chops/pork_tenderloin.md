@@ -52,9 +52,7 @@ Target internal temperatures (grill):
 
 ## Styckesprofil
 
-Fläskfilé (*svinemørbrad* danska/norska; *Schweinefilet* tyska; *solomillo de cerdo* spanska; *filet mignon de porc* franska) är *psoas major* — den långa, avsmalnande loin-muskeln längs insidan av ländkotorna. Det är det mest möra snittet av fläsk och extremt magert (< 2 % fett).
-
-Pannstekning, grillning, ugnsrostning och sous vide ger alla bra resultat. Alla metoder kräver noggrann temperaturkontroll. Innertemperatur: **63 °C (145 °F)** USDA (med 3 min vila); **68 °C** för lätt rosa mitt. Eftertillagning: 2–3 °C. Sond längsvis in till mitten av filén. Vila 5 minuter täckt.
+Fläskfilé är den långa, avsmalnande innerfilén som ligger längs insidan av ländkotorna — *psoas major* — och väger ett par hekto per filé. Muskeln arbetar nästan inte alls, vilket gör den till det möraste och magraste snittet på grisen: nästan inget fett och ingen bindväv, men också minst marginal för värme. Den tunna hinnan på utsidan ska skäras bort före tillagning, annars drar filén ihop sig och blir ojämnt tillagad. Bryn den hårt och låt den gå klart på svagare värme — blir den för varm blir den torr och grå.
 
 ## Research files by cooking method
 

@@ -69,9 +69,7 @@ Target internal temperature: pull at **54–57°C (130–135°F)** for medium-ra
 
 ## Styckesprofil
 
-Viltsteak avser vanligen snittet från haunchen (bakbenet), loin eller ryggsträng av hjort. Ryggsträngen och loin-medaljonger är de bästa pannstekssnitten: magra, finkorniga och snabbkokade.
-
-Sear i smör eller klarat smör vid hög värme — 3–4 minuter per sida — sedan avsluta kort i ugn om nödvändigt för tjockare snitt. Vila täckt 5 minuter. Innertemperatur: **57–63 °C (135–145 °F)** för medium-rare till medium. Välgenomstekt avråds starkt. Eftertillagning: 3–4 °C. Sond insatt parallellt med stekens yta in till mitten.
+Hjortbiff är en skiva av filén eller sadeln — inte av låret, som är för grovfibrigt för att stekas som biff. Skivan skärs 2–3 cm tjock, gärna på tvären så att fiberriktningen syns, och bör vara rumstempererad innan den går i pannan. Bryn i smör eller klarat smör vid hög värme, 3–4 minuter per sida, och ös gärna med smöret; tjockare skivor kan efterstekas någon minut i ugn. Dra biffen vid 54 °C, räkna med omkring 3 °C eftervärmning, låt den vila täckt 5 minuter och salta först efter stekning.
 
 ## Research files by cooking method
 

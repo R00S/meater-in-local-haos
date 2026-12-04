@@ -68,7 +68,7 @@ Flank steak is a flat, thin muscle cut from the abdominal wall of the animal (th
 
 Flankstek är en platt, avlång muskel från bukväggen, närmare bestämt från kållappen (slaksidan) vid djurets ljumske. I Sverige tas i praktiken bara flanksteken tillvara ur kållappen — resten går till färs och chark — medan andra länder skär ut till exempel bavette ur samma muskelgrupp. Det är ett magert snitt med långa, grova fibrer och tydlig nötsmak, helt utan marmorering.
 
-Formen är jämntjock och flat, vilket gör den lätt att få jämnt tillagad och lämpad för snabb tillagning över hög värme: en het panna eller glödande kol ger Maillardyta på den stora kontaktytan innan insidan hinner gå för långt. Över medium drar de långa fibrerna ihop sig och pressar ut vätska, och då hjälper ingen vila. Skiva alltid tunt och tvärs över fibern — riktningen syns tydligt och är avgörande för mörheten. Eftervärmen är liten, 2–3 °C, eftersom den tunna skivan snabbt tappar värme.
+Formen är jämntjock och flat, vilket gör den lätt att få jämnt tillagad och lämpad för snabb tillagning över hög värme: en het panna eller glödande kol ger Maillardyta på den stora kontaktytan innan insidan hinner gå för långt. Över medium drar de långa fibrerna ihop sig och pressar ut vätska, och då hjälper ingen vila. Skiva alltid tunt och tvärs över fibern — riktningen syns tydligt och är avgörande för mörheten. Eftervärmen är liten, omkring 2 °C, eftersom den tunna skivan snabbt tappar värme.
 
 ## Research files by cooking method
 

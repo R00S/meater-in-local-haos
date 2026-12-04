@@ -49,7 +49,7 @@ Redfish, also called ocean perch or Norway haddock (*Sebastes norvegicus* / *Seb
 
 ## Styckesprofil
 
-Uer (*Sebastes norvegicus* / *S. mentella*; tyska: Rotbarsch; norska: uer) är en djuphavsfisk utbredd i Nordatlanten och en av de mest kommersiellt viktiga fiskarna i Skandinavien och Tyskland — säljs året runt som filé i fiskkiskar. Köttet är rosa till vitt, måttligt fast och milt smaksatt med fetthalt 3–5 g/100 g. Filén är tunn (10–20 mm) och tillagas snabbt. Pannstekning i smör eller olja med lätt panering är klassisk beredning i skandinaviska och tyska hem. Ugnsbakning (*Rotbarschfilet im Ofen*) är också populärt i Tyskland. Varmrökning i röklåda (abu-röken) är traditionellt. Sond placeras i tjockaste tvärsnittet av filén.
+Uer (*Sebastes norvegicus* och *S. mentella*) är en djuphavsfisk från Nordatlanten och en av de kommersiellt viktigaste fiskarna i Skandinavien, där den säljs året runt som filé — i Tyskland som Rotbarsch. Köttet är rosa till vitt, fast och grovt i fibern med en tydlig, sötaktig smak, och även om fetthalten är låg håller det sig saftigt tack vare den täta strukturen. I Sverige säljs den oftast fryst som filé och passar i ugn, panna och gratäng. Ueren är klar när köttet lättar i stora flagor; den tål lite mer värme än torsk men blir torr om den får gå för långt. Sonden sätts i den tjockaste delen av filén.
 
 ## Research files by cooking method
 

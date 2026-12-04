@@ -17,9 +17,7 @@ An alternative: start over medium-low heat in a thin film of oil, turning every 
 
 ## Styckesprofil
 
-Pannstekning av fläskkorv ger en mer kontrollerad miljö än grillning: ett täckt lock fångar ånga under den inledande tillagningsfasen och hjälper insidan nå säker temperatur utan att bränna höljets utsida.
-
-Standardteknik: lägg korvar i kall panna med lite vatten (3–4 msk), täck och koka 8–10 minuter tills vätskan avdunstar; ta bort locket och brun vid medel värme ytterligare 5–8 minuter. Innertemperatur: **72–75 °C (162–167 °F)**. Eftertillagning: 2–3 °C. Sond längsvis in till mitten.
+Pannstekning av fläskkorv sker på medelhög värme med lite fett i pannan: korven ska brynas runtom och värmas genom utan att fjälstret spricker. Vänd den ofta och sänk värmen mot slutet om den får färg för snabbt. Rå korv tar längre tid än färdigkokt och ska alltid vara genomstekt enligt Livsmedelsverket.
 
 ## Source recipes
 

@@ -2,7 +2,7 @@
 type: cut
 slug: short_ribs
 name: Short Ribs
-name_sv: Korta revben
+name_sv: Revbensstek
 name_da: Oksetværreb
 category: beef
 meat: cow
@@ -45,7 +45,7 @@ Korean short rib preparations (galbi-jjim for braising, galbi for grilling) cook
 
 ## Styckesprofil
 
-Korta revben — i svensk styckning oftast kallade revbensstek — är de köttiga revbenen från nöt, skurna ur den nedre delen av revbenskorgen. Svenskt Kött förtecknar detaljen som revbensstek och översätter short ribs till just det namnet; revbensspjäll däremot är gris. Köttet mellan revbenen, mellangärdes- och serratusmusklerna, hör till de mest arbetade i djuret och är oätligt vid snabb tillagning men blir mört och smakrikt vid långsam tillagning, när kollagenet löses till gelatin och fettet smälter ut. Det finns två format: tjocka, benfasta bitar för brässering och långkok, och tunt skurna flanken- eller LA-skivor — den koreanska galbi-geometrin — som grillas snabbt. Benfria revbensstekar säljs ibland som nötspareribs och blir klara något snabbare, eftersom benet annars fungerar som värmebuffert.
+Revbensstek är de köttiga revbenen från nöt, skurna ur den nedre delen av revbenskorgen — det Svenskt Kött förtecknar som revbensstek och översätter det engelska *short ribs* till. Revbensspjäll däremot är gris. Köttet mellan revbenen, mellangärdes- och serratusmusklerna, hör till de mest arbetade i djuret och är oätligt vid snabb tillagning men blir mört och smakrikt vid långsam tillagning, när kollagenet löses till gelatin och fettet smälter ut. Det finns två format: tjocka, benfasta bitar för brässering och långkok, och tunt skurna flanken- eller LA-skivor — den koreanska galbi-geometrin — som grillas snabbt. Benfria revbensstekar säljs ibland som nötspareribs och blir klara något snabbare, eftersom benet annars fungerar som värmebuffert.
 
 ## Research files by cooking method
 

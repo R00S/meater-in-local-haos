@@ -17,9 +17,7 @@ Braising is the classic match for pork cheek. The dense collagen network — bui
 
 ## Styckesprofil
 
-Bräsering är det klassiska alternativet för fläskkind. Det täta kollagennätet — byggt upp av käkens konstanta tuggande rörelse — omvandlas fullständigt till gelatin under förlängd fuktig värme (150–160 °C ugn, 2–3 timmar), vilket ger ett spoon-tender, gelatinöst resultat.
-
-Bryn kinden i het panna, lägg i braiseringskärl med fond, sherry, vin och aromater, täck och koka vid 160 °C i 2–3 timmar. Innertemperatur: **85–90 °C (185–194 °F)** för spoon-tender. Eftertillagning: försumbar. Sond in i tjockaste köttmassan.
+Bräsering är det klassiska alternativet för fläskkind. Det täta kollagennätet — byggt upp av käkens ständiga tuggande — omvandlas till gelatin under lång fuktig värme, vilket ger ett skedmört, gelatinöst resultat. Bryn kinderna i het panna, lägg dem i en gryta med fond, sherry eller vin och aromater, täck och låt dem sjuda tills de ger efter. Sond i den tjockaste kinden, och smaka av såsen mot slutet.
 
 ## Source recipes
 

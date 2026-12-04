@@ -33,9 +33,7 @@ Target internal temperature: **74–77 °C (165–175 °F)** — rabbit, like ch
 
 ## Styckesprofil
 
-Kanin (*Oryctolagus cuniculus*) lår (fram och bak) är det vanligaste bräserade snittet. Bakbenen bär mer kött och är det primära braiseringsnittet; frambenen inkluderas ofta för smak. Kanin är mager, fettfattig och benägen att torka ut om överkokad — bräsering i vin, fond eller grädde håller köttet fuktigt.
-
-Bräsera på spis eller i ugn vid 160–170 °C i 1–2 timmar, tills köttet lätt faller från benet. Innertemperatur: **75–80 °C (167–176 °F)** för fullt genomstekt. Eftertillagning: försumbar (bräseringsvätska dämpar temperaturvariationer). Sond i den tjockaste köttmassan bakom lårets bakre muskel.
+Bräserade kaninlår är detaljens huvudmetod: bryn benen runt om, lägg dem i en gryta med vin, fond, lök, morötter, rosmarin och vitlök och låt dem småputtra under lock tills köttet lättar från benet. Kaninen är mager och torkar ut om den kokar för hårt, så håll vätskan sjudande och vänd benen då och då. Sonden visar när köttet är genomstekt; eftervärmningen är liten, omkring 2 °C.
 
 ## Source recipes
 

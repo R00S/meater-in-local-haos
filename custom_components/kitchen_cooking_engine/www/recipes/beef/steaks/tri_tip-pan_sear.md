@@ -18,7 +18,7 @@ Target internal temperatures (pan sear):
 
 ## Styckesprofil
 
-Pannsearing av tri-tip kan göras på två sätt: hel stek som bryns runtom och går klart i ugnen, vilket passar en hel bit på 700 g eller mer, eller skivad i biffar på cirka 2 cm som steks direkt i pannan och är det snabbaste. Vid hel stek ger ständig vändning, ungefär en gång i minuten, jämnare yta än om den ligger still. De magra partierna blir klara före den marmorerade mitten, så sonden i den tjockaste delen är avgörande. Dra vid 54–57 °C, räkna med 3–5 °C eftervärmning och skär tvärs över fibern — den byter riktning vid mittsömmen.
+Pannsearing av tri-tip kan göras på två sätt: hel stek som bryns runtom och går klart i ugnen, vilket passar en hel bit på 700 g eller mer, eller skivad i biffar på cirka 2 cm som steks direkt i pannan och är det snabbaste. Vid hel stek ger ständig vändning, ungefär en gång i minuten, jämnare yta än om den ligger still. De magra partierna blir klara före den marmorerade mitten, så sonden i den tjockaste delen är avgörande. Dra vid 54–57 °C, räkna med märkbar eftervärmning och skär tvärs över fibern — den byter riktning vid mittsömmen.
 
 ## Source recipes
 

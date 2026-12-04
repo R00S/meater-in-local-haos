@@ -46,7 +46,7 @@ Corn on the cob (*Zea mays*) boiled is the simplest and most globally common coo
 
 ## Styckesprofil
 
-Majs på kolven (*Zea mays*) kokt är den enklaste och mest globalt vanliga tillagningsmetoden. Kokning uppnår jämn värmedistribution som mjukar alla kärnor på en gång. Koka i osaltat vatten 5–8 minuter. Klar när kärnorna är mjuka och söta.
+Majskolv är i svensk handel nästan alltid sötmajs, importerad större delen av året men med europeisk och svensk säsong från juli till september, då den säljs med blasten kvar och är som sötast. Kärnorna består till 70–75 % av vatten och innehåller socker som börjar omvandlas till stärkelse så snart kolven är skördad — därför smakar en nyplockad kolv sötare än en som legat några dagar, och därför kortas koktiden för färsk majs. Den vanligaste svenska serveringen är enkel: kokt eller grillad kolv med smör och salt, gärna till grillat på sommaren. Blasten kan vara kvar som skydd vid grillning och ugnsrostning, men ska tas bort vid kokning.
 
 ## Research files by cooking method
 

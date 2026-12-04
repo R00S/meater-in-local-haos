@@ -31,9 +31,7 @@ Target internal temperature: **85–90 °C (185–194 °F)** pull-apart. The slo
 
 ## Styckesprofil
 
-Fläsklåg och lägg (*Schweinshaxe* / *Stelze*) är ett idealiskt slow cooker-snitt. Den täta bindväven och benmärgen kräver lång, låg fuktig värme — exakt vad slow cooker levererar.
-
-Slow cooker-metod: LÅG i 8–10 timmar med aromatiska grönsaker, fond och öl (för bayrisk stil) eller vin och örter (för italien-stil). Innertemperatur: **85–92 °C (185–198 °F)**. Eftertillagning: noll (slow cooker). Sond in i tjockaste köttmassan, borta från benet.
+Slow cooker gör rimmad fläsklägg mört utan tillsyn: den fuktiga, jämna värmen löser upp bindväven kring skenbenet under några timmar. Lägg lägget i grytan med lite vatten och kryddor och låt det gå tills köttet lossnar från benet. Ytan blir inte krispig, så avsluta i ugn om du vill ha det.
 
 ## Source recipes
 

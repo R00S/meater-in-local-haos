@@ -17,7 +17,7 @@ cut_type: Ribs
 
 ## Styckesprofil
 
-*Väntar på källinsamling.*
+Rökning är den klassiska metoden för tunna revbensspjäll: låg värme och rök under lång tid ger både mört kött och en mörk, glansig yta. Håll kammaren jämn, lägg revbenen med köttsidan upp och glasera först när köttet börjar dra sig tillbaka från benen. Dra av hinnan på insidan före rökning så att kryddan och röken tränger in.
 
 ## Source recipes
 

@@ -51,9 +51,7 @@ Primary cooking methods across culinary traditions: grilling (split or whole), o
 
 ## Styckesprofil
 
-Havskräfta (*Nephrops norvegicus*) — även kallad sjøkreps (norska), jomfruhummer (danska), langoustine (franska) eller scampi (italienska) — är ett litet hummerliknande kräftdjur som lever i nordöstra Atlanten (från Island och Norge söderut till Marocko) och västra Medelhavet. Skottland svarar för mer än 60 % av den europeiska fångsten; Irland, Norge och Danmark är de övriga huvudproducenterna. De ätliga delarna är svansmuskeln (primär) och det lilla kököttet (sekundärt). Total kroppslängd inklusive klor är typiskt 10–25 cm; svansen ensam 5–12 cm. Färgen levande är blekrosa-orange; skalet övergår till klarorange-rött vid upphettning.
-
-Svansmuskeln är fast, vit till blekrosa, söt och delikat salt — rikare på naturliga glutamater än räkor men mildare än hummer. Det segmenterade skalet fungerar som ett smakbevarande kärl och värmeskydd. Muskelproteinerna denaturerar snabbt: det söta fönstret är smalt, ungefär 52–57 °C. Ovanför 58 °C stramar köttet märkbart; ovanför 63 °C blir det gummiartat och torrt. Eftertillagning efter att ha lyfts från värmen är ungefär 2 °C. USDA-minimum för skaldjur är 63 °C (145 °F). Innertemperatur: 52–57 °C (tender/mör); 63 °C (well done/USDA).
+Havskräfta (*Nephrops norvegicus*) kallas också sjøkreps i Norge, jomfruhummer i Danmark och scampi i Italien — en liten hummerliknande kräfta från nordöstra Atlanten och västra Medelhavet, med svansmuskeln som den ätbara huvuddelen och det lilla kököttet som bonus. Kroppen är 10–25 cm med klor, svansen ensam 5–12 cm, och skalet skiftar från blekrosa till klarrött när den kokas. Köttet är fast, vitt till blekrosa, sötare och saltare än räka men mildare än hummer. Det smala fönstret är hela poängen: muskelproteinerna sätter sig snabbt, och en havskräfta som får gå för länge blir gummig och torr — ta den av värmen när köttet precis blivit fast och skalet rött, eftervärmen är ungefär 2 °C.
 
 ## Research files by cooking method
 

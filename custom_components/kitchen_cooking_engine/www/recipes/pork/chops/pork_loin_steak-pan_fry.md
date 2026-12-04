@@ -23,12 +23,7 @@ edge to edge.
 
 ## Styckesprofil
 
-Pannstekning är den ursprungliga metoden för detta stycke: ett mager, enhetligt tvärsnitt från
-*longissimus dorsi* saknar bindväv att bryta ner och ben som leder värma ojämnt, så allt som
-krävs är direkt värmetransfer snabb nog att bruna ytan innan centran torkar. De hämtade
-källorna kör 1,5–4 minuter per sida i smör eller olja på medelhög till hög värme, tre av fem
-bastar med smör, och den observerade urtagsspännvidden är 62–65 °C. Metoden passar styckets
-form: en platt 2,5–3,5 cm steke ligger platt i pannan och färgas jämnt från kant till kant.
+Pannstekning är den ursprungliga metoden för den här skivan: ett magert, jämnt tvärsnitt från ryggmuskeln har ingen bindväv att bryta ner och inget ben som leder värme ojämnt, så det som krävs är direkt värme nog att bruna ytan innan mitten torkar. Het panna med smör eller olja, skivan liggande stilla, vänd en gång och ös den mot slutet. Låt den vila täckt innan den skärs.
 
 ## Source recipes
 

@@ -49,7 +49,7 @@ Monkfish (*Lophius piscatorius*, Swedish: marulk / havsfisk, German: Seeteufel /
 
 ## Styckesprofil
 
-Marulk (*Lophius piscatorius*; tyska: Seeteufel; franska: lotte/baudroie; spanska: rape) är en stor bottenfisk i familjen Lophiidae — endast stjärtdelen säljs, rensad på det tjocka skinnet till fast, kritvitt, benfritt kött med ett centralt ryggben. Kallas ibland "fattigmans hummer" på grund av sin fasta, söta textur påminnande om hummersvans. Fetthalt under 1 g/100 g. De tjocka, köttiga stjärtskivorna och filéerna lämpar sig som kött: pannsteks i smör med gyllenbrun skorpa, ugnssteks på benet, grillas. En av de få fiskar som klarar bräsering väl. Sond placeras längsvis in i tjockaste delen av stjärtfilén, fri från ryggraden.
+Marulk (*Lophius piscatorius*) är en stor bottenfisk där bara stjärtdelen säljs: rensad på det tjocka skinnet ger den fast, kritvitt och benfritt kött med ett centralt ryggben. I svensk fiskdisk säljs den som marulkfilé eller i skivor, ofta fryst, och den kallas ibland havets hummer för sin täta, sötaktiga konsistens. Köttet påminner mer om hummer eller kyckling än om fisk och tål bryning och grillning utan att falla sönder, men det blir segt om det steks för hårt. Marulken är klar när köttet precis blir ogenomskinligt och fast. Sonden sätts i den tjockaste delen av stjärten, parallellt med ryggbenet.
 
 ## Research files by cooking method
 

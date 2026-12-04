@@ -18,7 +18,7 @@ Target internal temperatures:
 
 ## Styckesprofil
 
-Tomahawken är för stor för en vanlig stekpanna, så pannsearing handlar om att bryna på en stor gjutjärnspanna eller plåthäll — ofta i kombination med ugnen — med det 30–40 cm långa benet utanför pannan. Ytan får sin Maillard-skorpa i pannan och den tjocka kärnan går klart i ugnen utan att utsidan bränns, alltså bryning först och ugn sedan. Sonden i den tjockaste delen av köttet, bort från benet. Dra från ugnen vid 55 °C och låt vilan föra steken till 57–58 °C för medium-rare, eller dra vid 55–57 °C och vila till 62–63 °C för medium.
+Tomahawken är för stor för en vanlig stekpanna, så pannsearing handlar om att bryna på en stor gjutjärnspanna eller plåthäll — ofta i kombination med ugnen — med det 30–40 cm långa benet utanför pannan. Ytan får sin Maillard-skorpa i pannan och den tjocka kärnan går klart i ugnen utan att utsidan bränns, alltså bryning först och ugn sedan. Sonden i den tjockaste delen av köttet, bort från benet. Dra från ugnen vid 55 °C och låt vilan föra steken till 57–58 °C för medium-rare, eller dra vid 55–57 °C och vila till medium.
 
 ## Source recipes
 

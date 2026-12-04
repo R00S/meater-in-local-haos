@@ -2,7 +2,7 @@
 type: cut
 slug: tri_tip
 name: Tri-Tip
-name_sv: Tri-tip
+name_sv: Rostlock med kappa
 name_da: Tri-tip
 category: beef
 meat: cow
@@ -77,7 +77,7 @@ Target internal temperatures (charcoal grill):
 
 ## Styckesprofil
 
-Tri-tip heter rostlock med kappa i svensk styckning och är en triangelformad muskel som sitter högt uppe på bakdelen, under biffraden. Köttet är ganska magert med en tydlig fettkappa på utsidan — behåll kappan under tillagningen, annars torkar det lätt ut — och det är mörare och smakrikare än övrigt bakdelskött, men utan entrecôtens marmorering. Fibern löper i två riktningar med ett byte mitt på biten, så den måste skivas tvärs över fibern, i två riktningar. I Kalifornien är den centrum i Santa Maria-grillningen, och i svensk handel blandas den ofta ihop med picanha, som dock skärs från rumpsteken. Vikten är 400 g–1,5 kg och medium-rare ligger vid 54–57 °C.
+Rostlock med kappa, i USA känt som *tri-tip*, är en triangelformad muskel som sitter högt uppe på bakdelen, under biffraden. Köttet är ganska magert med en tydlig fettkappa på utsidan — behåll kappan under tillagningen, annars torkar det lätt ut — och det är mörare och smakrikare än övrigt bakdelskött, men utan entrecôtens marmorering. Fibern löper i två riktningar med ett byte mitt på biten, så den måste skivas tvärs över fibern, i två riktningar. I Kalifornien är den centrum i Santa Maria-grillningen, och i svensk handel blandas den ofta ihop med picanha, som dock skärs från rumpsteken. Vikten är 400 g–1,5 kg och medium-rare ligger vid 54–57 °C.
 
 ## Research files by cooking method
 

@@ -17,7 +17,7 @@ cut_type: Roasts
 
 ## Styckesprofil
 
-*Väntar på källinsamling.*
+Bogen är tacksam i rök: den är fet, stor och tål lång exponering, och röken tränger in i ytan medan bindväven långsamt mjuknar under locket. Krydda med en torr rub av salt, peppar, spiskummin och paprika, låt bogen ligga i rök vid jämn värme och vänd den någon gång. Mät i den tjockaste muskeldelen och kontrollera att köttet går att dra isär; täck med folie när ytan fått tillräckligt med färg. Låt den vila innan den rivs.
 
 ## Source recipes
 

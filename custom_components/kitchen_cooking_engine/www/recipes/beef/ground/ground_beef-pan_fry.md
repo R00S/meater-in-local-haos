@@ -14,7 +14,17 @@ Ground beef (minced beef) is made by grinding beef, most commonly from the chuck
 
 ## Styckesprofil
 
-Pannstekt nötfärs — färsbiffar, köttbullar eller brynt färs till sås — kräver en panna som är ordentligt het innan färsen läggs i, annars kokar den i sitt eget vatten och blir grå i stället för brynt. Stek i omgångar och lägg inte i mer än att pannan håller värmen; då bildas den brynta yta som ger smak, och färsen behåller saftigheten. Färsbiffar och köttbullar ska vara genomstekta till 70 °C i kärnan (USDA 71 °C), och eftersom massan är finmalen är eftervärmningen bara 1–2 °C — mät mitt i biffen och ta den av värmen strax innan. Nötfärs som förpackats i skyddande atmosfär kan se brun ut inuti utan att ha nått temperaturen, så termometern är säkrare än färgen.
+Pannstekt nötfärs — färsbiffar, köttbullar eller brynt färs till sås — kräver en panna som är ordentligt het innan färsen läggs i, annars kokar den i sitt eget vatten och blir grå i stället för brynt. Stek i omgångar och lägg inte i mer än att pannan håller värmen; då bildas den brynta yta som ger smak, och färsen behåller saftigheten. Färsbiffar och köttbullar ska vara genomstekta till 70 °C i kärnan enligt Livsmedelsverket, och eftersom massan är finmalen är eftervärmningen bara 1–2 °C — mät mitt i biffen och ta den av värmen strax innan. Nötfärs som förpackats i skyddande atmosfär kan se brun ut inuti utan att ha nått temperaturen, så termometern är säkrare än färgen.
+
+
+## Swedish safety temperature — Livsmedelsverket
+
+Livsmedelsverket: "För att vara genomstekt ska köttfärs ha nått 70 graders
+innertemperatur" — the colour of the meat is not a safe guide
+([köttfärs](https://www.livsmedelsverket.se/matvanor-halsa--miljo/matsvinn/svinnkoll/kottfars)).
+The frontmatter keeps USDA's 71 °C because the temperature model is built on it;
+the Swedish `## Styckesprofil` states the Swedish 70 °C, as a Swedish cook will
+follow Livsmedelsverket rather than USDA.
 
 ## Source recipes
 

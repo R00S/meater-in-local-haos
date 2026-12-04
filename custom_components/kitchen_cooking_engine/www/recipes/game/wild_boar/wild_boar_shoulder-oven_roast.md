@@ -28,9 +28,7 @@ Target internal temperature: **80–90 °C (176–194 °F)** for fall-apart text
 
 ## Styckesprofil
 
-Vildsvinsbog är en stor, hårt arbetat muskel med betydande bindväv. Den gynnas av lång, långsam rostning (3–4 timmar) vid måttlig temperatur (160–200 °C) i braiseringsvätska för att uppnå pull-apart-mörhet. Den tyska traditionen använder vin, vildfond, enbär och rotvinstgrönsaker.
-
-Innertemperatur: **85–95 °C (185–203 °F)** för pull-apart. Eftertillagning: försumbar (bräserat i vätska). Sond in i tjockaste köttmassan, borta från skulderbladsben. Marinering 24–48 timmar med rödvin, rosmarin, enbär och lagerblad förbättrar smak och mörnhet avsevärt.
+Ugnsstekt vildsvinsskuldra tillagas i täckt form med vätska, eftersom den täta bindväven behöver både tid och fukt. Bryn skuldan runt om, lägg den i formen med rödvin eller fond, lök, enbär och rosmarin och låt den gå länge på låg värme. Vildsvin som inte trikintestats ska vara genomstekt, men gaffelprovet avgör när bindväven gett upp.
 
 ## Source recipes
 

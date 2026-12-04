@@ -33,6 +33,10 @@ the only hake format thick enough to sear this way without overcooking.
 The leaf is thin: three fetched sources, one of which uses the sear only as the first stage of a
 stew. None publishes an internal temperature, so no pull temperature is stated.
 
+## Styckesprofil
+
+Hård searing ger kummel en brynt yta som står emot den mjuka insidan: torr filé, het panna och lite fett, och fisken får ligga stilla tills ytan släpper av sig själv. Stek kort på båda sidor och ta upp filén när flagorna precis blivit ogenomskinliga; eftervärmen gör resten.
+
 ## Source recipes
 
 ### 1. Lemon-Herb Wild Cape Hake Loin Steaks — The Fish Society

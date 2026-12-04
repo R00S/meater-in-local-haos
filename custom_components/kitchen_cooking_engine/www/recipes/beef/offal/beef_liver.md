@@ -46,7 +46,7 @@ Beef liver is the hepatic organ — a large, lobed, dark-chocolate-coloured mass
 
 ## Styckesprofil
 
-Nötlever är en klassiker i svensk husmanskost och en av de mest näringstäta styckdetaljerna, med höga halter av järn, vitamin A och B-vitaminer och mycket låg fetthalt. Konsistensen är mycket mör, nästan som smör, och smaken är särpräglad — ju yngre djur, desto ljusare lever och mildare smak, och den ljusa levern är den man helst väljer. Putsa bort alla hinnor före tillagning, annars bågnar skivorna i pannan och drar ihop sig. Stek eller grilla levern hårt för en smakrik yta men kort, så att kärnan fortfarande är rosa; en optimal innertemperatur ligger kring 60 °C, och vid 70 °C är levern genomstekt men börjar bli torr. Eftersom skivorna är tunna är eftervärmningen bara 1–2 °C.
+Nötlever är en klassiker i svensk husmanskost och en av de mest näringstäta styckdetaljerna, med höga halter av järn, vitamin A och B-vitaminer och mycket låg fetthalt. Konsistensen är mycket mör, nästan som smör, och smaken är särpräglad — ju yngre djur, desto ljusare lever och mildare smak, och den ljusa levern är den man helst väljer. Putsa bort alla hinnor före tillagning, annars bågnar skivorna i pannan och drar ihop sig. Stek eller grilla levern hårt för en smakrik yta men kort, så att kärnan fortfarande är rosa; den bästa levern har fortfarande rosa kärna, och när den är genomstekt har den redan börjat bli torr. Eftersom skivorna är tunna är eftervärmningen bara 1–2 °C.
 
 ## Research files by cooking method
 

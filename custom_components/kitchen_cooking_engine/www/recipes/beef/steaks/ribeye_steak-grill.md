@@ -19,7 +19,7 @@ Target internal temperatures (grill, pull temps):
 
 ## Styckesprofil
 
-På gasgrill är entrecôte tacksam: marmoreringen smälter och bastar köttet inifrån medan den direkta strålningsvärmen karamelliserar ytan, och den höga fetthalten gör detaljen förlåtande mot ojämn värme. Använd hög direkthet hela vägen och vänd ofta, ungefär var 30:e sekund, för den jämnaste skorpbildningen — eller lägg upp två zoner och avsluta indirekt om skivan är tjock. Räkna minst 200–250 g per biff; mindre bitar torkar ut innan skorpan hunnit bildas. Eftervärmen är 3–5 °C från het grill. Innertemperatur: 54–57 °C medium-rare.
+På gasgrill är entrecôte tacksam: marmoreringen smälter och bastar köttet inifrån medan den direkta strålningsvärmen karamelliserar ytan, och den höga fetthalten gör detaljen förlåtande mot ojämn värme. Använd hög direkthet hela vägen och vänd ofta, ungefär var 30:e sekund, för den jämnaste skorpbildningen — eller lägg upp två zoner och avsluta indirekt om skivan är tjock. Räkna minst 200–250 g per biff; mindre bitar torkar ut innan skorpan hunnit bildas. Eftervärmen är liten men märkbar även här. Innertemperatur: 54–57 °C medium-rare.
 
 ## Source recipes
 

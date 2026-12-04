@@ -45,7 +45,7 @@ Brussels sprouts (*Brassica oleracea* var. *gemmifera*) pan-fried (halved, cut-f
 
 ## Styckesprofil
 
-Brysselkål (*Brassica oleracea* var. *gemmifera*) pannstekta (halverade, snittytan ned i het panna) är den snabbaste tekniken för intensivt karameliserade resultat: 8–12 minuter i het olja. Klar när snittytan är djupt gyllenbrun och kärnan genomstekt.
+Brysselkål är kålväxtens små, fasta huvuden som växer längs en hög stjälk, och i svensk butik säljs de lösa i nät eller på stjälk under hösten och vintern, med import resten av året. Huvudena är täta som mini-vitkål och har en tydlig, lätt bitter kålsmak som mildras när de får färg: halverade och stekta med snittytan nedåt karamelliserar de och blir söta, medan kokta blir mjuka och beskare. I svenskt kök rostas de i ugnen med olja och salt, steks i panna med bacon eller smör och serveras till höstens och julens kött. Skär bort den torra rotänden och ta av eventuella ytterblad, men behåll kärnan som håller huvudet samman.
 
 ## Research files by cooking method
 

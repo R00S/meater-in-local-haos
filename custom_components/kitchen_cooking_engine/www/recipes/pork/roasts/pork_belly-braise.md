@@ -22,9 +22,7 @@ Target internal temperatures (braise):
 
 ## Styckesprofil
 
-Fläskbuk (*svinekam*/*flæskesteg* danska; *Schweinebauch* tyska) är den klassiska nordiska och tyska festrostningen. Svålen (*svær* / *Kruste*) är nyckeln: ritsas djupt med en vass kniv, saltas, och placeras plant i ugnen för jämn värmepenetration.
-
-Ugnsrostning med svål: 180–200 °C, 1,5–2 timmar, avsluta under grillelementet för knäppande-kris svål. Innertemperatur: **80–88 °C (176–190 °F)** för genomstekt, saftig. Eftertillagning: 3–4 °C. Sond in i tjockaste köttmassan utan svål, borta från revbenslben.
+Bräsering är den klassiska svenska metoden för sidfläsk: bitar av rimmad eller färsk buk får sjuda med lök, lagerblad och kryddpeppar tills fettet mjuknat och köttet är mört. Det är samma princip som i ärtsoppan och i stekt fläsk med löksås. Spara spadet — det är salt och smakrikt och blir bra sås.
 
 ## Source recipes
 

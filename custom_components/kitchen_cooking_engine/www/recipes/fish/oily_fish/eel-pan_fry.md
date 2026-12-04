@@ -15,7 +15,7 @@ Pan frying eel means cooking gutted, skinned sections or fillets in a pan with a
 
 ## Styckesprofil
 
-Pannfritering av ål innebär tillagning av gutted, skinnad ålen i sektioner eller filéer i en panna med en liten mängd smör, olja eller renderat fett på medel till medelhög värme. Eftersom ål är starkt självbastar — det subkutana fettlagret vätskas och bastar köttet inifrån när det hettas upp — kräver pannfritering inte mycket tillsatt fett och risken för att fastna är lägre än för mager fisk. Metoden ger en brynt, lätt krispad yta med rikt, saftigt inre. Ålsektioner är typiskt 6–10 cm långa och 2–3 cm i diameter; de är tjockare och mer cylindriska än en fiskfilé, så värmeträngning till centrum tar längre tid än ytans bryning antyder. De flesta europeiska traditioner mjölar ålsektionerna lätt innan pannfritering för att kontrollera bryning och absorbera överskottsfett. Eftervärmen är måttlig (2–3 °C). Sonden placeras längsvis från snittytan på en sektion mot centrum; i tjockare avlånga snitt fungerar också en lateral insättning från mittpunkten.
+Pannstekt ål skivas eller filéas och steks i smör eller i det egna fettet på medelhög värme. Ålen bastar sig själv — fettlagret under skinnet smälter och håller köttet saftigt — så den behöver ingen panering eller extra fett, bara tid att få skinnet krispigt. Lägg skinnsidan ned först och låt den få färg innan du vänder; fisken är mjuk och går lätt sönder.
 
 ## Source recipes
 

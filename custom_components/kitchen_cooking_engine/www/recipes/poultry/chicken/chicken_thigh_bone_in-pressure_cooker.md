@@ -35,6 +35,12 @@ This leaf records one fetched Korean source; pressure-cooker bone-in thigh recip
 other traditions (e.g. Indian and Caribbean pressure-cooker chicken), but no second
 qualifying recipe was fetched this session, so this is partial research.
 
+## Styckesprofil
+
+Tryckkokning höjer kokpunkten och förkortar tiden kraftigt. För den här detaljen betyder det att benet håller igen värmen och skinnet ska bli krispigt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Släpp trycket naturligt en stund efteråt, annars drar köttet ihop sig. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipes
 
 ### 1. Korean Bapsang — Pressure Cooker Dak Bokkeumtang (Korean Spicy Chicken Stew)

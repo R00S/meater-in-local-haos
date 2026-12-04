@@ -34,6 +34,12 @@ This leaf records one fetched American barbecue source. Smoking traditions for b
 thighs also exist elsewhere (e.g. European poultry smoking), but no other qualifying
 recipe was fetched this session, so this is partial research.
 
+## Styckesprofil
+
+Rökning ger låg, jämn värme och rökaromer under lång tid. För den här detaljen betyder det att benet håller igen värmen och skinnet ska bli krispigt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Håll temperaturen stabil och räkna med längre tid än i ugnen. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipes
 
 ### 1. Susie Bulloch / Hey Grill Hey — Smoked Chicken Thighs

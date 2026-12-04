@@ -28,9 +28,9 @@ Target internal temperature: **165 °F (74 °C)** — USDA minimum for ground po
 
 ## Styckesprofil
 
-En kycklingburgerbiff är gjord av malet kyckling — typiskt en blandning av mörkt kött (lår och lägg) för smak och fett, eller vitt kött (bröst) för ett magrare alternativ. Malet kyckling är magrare och klibbigare än nötkött, varför binda med ägg och panko är avgörande.
+Grillning ger torr hög värme och en brynt yta. För den här detaljen betyder det att hela biffen måste upp i temperatur, eftersom färs är blandad rakt igenom, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
 
-Tillaga alltid malet kyckling till 74 °C (165 °F) internt. Innertemperatur: **74 °C (165 °F)** USDA. Eftertillagning: 2–3 °C. Sond horisontellt från sidan in till biffens mitt. Vila 3–5 minuter.
+Vänd ofta och lägg över på indirekt värme om ytan får färg först. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

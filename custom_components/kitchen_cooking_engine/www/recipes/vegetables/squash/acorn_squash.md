@@ -2,7 +2,7 @@
 type: cut
 slug: acorn_squash
 name: Acorn Squash
-name_sv: Ekolonpumpa
+name_sv: Ekollonpumpa
 name_da: Agernsquash
 category: vegetables
 meat: squash
@@ -35,7 +35,7 @@ Acorn squash (*Cucurbita pepo* var. *turbinata*) oven-baked whole or halved at 1
 
 ## Styckesprofil
 
-Ekollon-squash (*Cucurbita pepo* var. *turbinata*) ugnsbakas hel eller halverad vid 180–200 °C. Halverad och urholkad, sedan bakad med snittytan ned. 40–50 minuter. Klar när köttet är genomstekt och lätt brynt vid kanterna.
+Ekollonpumpa är den lilla, ekollonformade vinterpumpan med mörkgrönt eller orange skal och fast, gulrött kött; den säljs i svensk butik som importerad höst- och vintergrönsak, oftast styckvis och ibland i nät. Skalet är hårt och fungerar som form — halvera den tvärs över, gröp ur kärnhuset och baka halvorna med snittytan nedåt så att köttet ångas i sitt eget skal. Köttet är sött och lätt sönderfallande och påminner om pumpa men är fastare; det passar att mosa med smör eller grädde, att fylla med färs och ost eller att skära i klyftor och rosta. Kärnhuset är trådigt och ska alltid tas ur, och skalet äts inte men lossnar lätt efter tillagning.
 
 ## Research files by cooking method
 

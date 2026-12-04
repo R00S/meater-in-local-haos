@@ -2,7 +2,7 @@
 type: cut
 slug: secreto
 name: Secreto (Ibérico Pork)
-name_sv: Secreto
+name_sv: Sekreto
 name_da: Secreto af iberisk gris
 category: pork
 meat: pig
@@ -61,9 +61,7 @@ The *secreto* (Spanish: "secret") is cut from the junction between the shoulder 
 
 ## Styckesprofil
 
-*Secreto* (spanska: "hemlighet") skärs från korsningen mellan skulderblad och magen på det iberiska grisen — *serratus ventralis*- och *subscapularis*-musklerna i det djupaste lagret av skuldern. Det kallas "hemligt" snitt eftersom det traditionellt förbehölls slaktaren.
-
-Köttet är extremt marmorerat med distinkt intramuskulärt fett och en unik fjärillad form. Det är en delikatess i den iberiska *bellota*-traditionen och tillagas i traditionell *plancha*-teknik. Innertemperatur: **60–65 °C (140–149 °F)** för medium. Eftertillagning: 2–3 °C. Sond insatt längsvis in till mitten av det tunnaste snittet.
+Sekreto — av spanska *secreto*, hemlighet — är en tunn, grovt marmorerad muskel från korsningen mellan skulderblad och buk, och svensk butik säljer samma detalj som halsbit. Namnet kommer av att biten låg gömd under bogpartiet och därför länge behölls av slaktaren själv. Fettet är grovt och rikligt, vilket gör den nästan omöjlig att torka ut; den steks snabbt på hög värme som en biff eller bräseras i tjockare bitar. Servera den skuren tvärs fibrerna med bara salt och något syrligt.
 
 ## Research files by cooking method
 

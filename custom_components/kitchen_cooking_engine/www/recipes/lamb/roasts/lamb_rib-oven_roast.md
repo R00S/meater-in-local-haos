@@ -23,9 +23,7 @@ Lamb rib covers two distinct but related cuts: (1) **rack of lamb** — the Fren
 
 ## Styckesprofil
 
-Lammrev täcker två distinkta men relaterade snitt: (1) **rack of lamb** — den frenserade rev-sektionen (ben 6–13), såld som ett komplett rack på 6–8 ben eller som individuella revkotletter (lollipops); och (2) **lammspjäll / bröstrev** — den nedre, fetare rev-sektionen. Dessa snitt har dramatiskt olika tillagningstider.
-
-Rack: 200–220 °C, 15–25 minuter, innertemperatur **57–63 °C** för medium-rare. Bröstrev: 150 °C, 2–3 timmar, innertemperatur **88–95 °C**. Sond i tjockaste loin-muskeln borta från benet (rack); eller i tjockaste köttmassan borta från revbenslben (bröstrev).
+Racken och tunnbringan vill helt olika saker i ugnen: racken är en mör detalj som ska ha kort tid och rosa kärna, medan tunnbringan är fet och bindvävsrik och behöver lång tid i fuktig värme tills köttet faller från benen. Bryn racken i panna, lägg den i ugnen och mät i kotlettradens muskel borta från benet; ta ut den vid rosa kärna. Tunnbringan bräseras i stället i en gryta med lock och rotfrukter. Låt racken vila innan den skärs i skivor per revben.
 
 ## Source recipes
 

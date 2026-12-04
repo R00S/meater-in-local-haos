@@ -39,11 +39,11 @@ Ground chicken burgers are formed patties made from minced chicken, typically 85
 
 Target internal temperature: **165 °F (74 °C)** — USDA minimum for ground poultry
 
+Livsmedelsverket, the Swedish food authority, treats minced meat as cooked through at 70 °C; the USDA threshold for ground poultry is 74 °C (165 °F). The Swedish profile quotes the Swedish figure and keeps the file's 74 °C as the app's target.
+
 ## Styckesprofil
 
-Kycklingburgarbiffar (formade biffar av malet kyckling) är typiskt 85–93% magert. Malt fjäderfä måste tillagas till en högre innertemperatur än hel muskel för livsmedelssäkerhet.
-
-Grill, ugn, air fryer eller panna — alla metoder kräver minst 74 °C (165 °F) internt. Innertemperatur: **74 °C (165 °F)** USDA. Eftertillagning: 2–3 °C. Sond horisontellt från sidan in till biffens mitt. Binda alltid med ägg och panko för att hålla biffarna ihop under tillagning.
+Kycklingburgare görs på mald kyckling, oftast 85–93 % mager. Malet kött är blandat rakt igenom, så hela biffen måste upp i temperatur; samtidigt torkar det magra köttet fort, och bindemedel som ägg eller ströbröd hjälper biffen att hålla ihop. Livsmedelsverket räknar färs som genomstekt vid 70 °C. Appens måltemperatur är 74 °C, vilket är USDA:s nivå för malet fjäderfä. Mät i mitten av den tjockaste biffen och vänd en gång.
 
 ## Research files by cooking method
 

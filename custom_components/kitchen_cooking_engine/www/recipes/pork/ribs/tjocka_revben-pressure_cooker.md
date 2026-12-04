@@ -17,6 +17,10 @@ cut_type: Ribs
 
 Tjocka revben are meat-covered front pork ribs, sold bone-in. A pressure cooker uses moist heat under pressure, followed in this recipe by an oven glaze; the source specifies the cut but not the internal temperature. The ribs can be whole and cracked or cut into pieces. Carryover after pressure release and oven finishing is not measured by the recipe.
 
+## Styckesprofil
+
+Tryckkokaren är den snabbaste vägen till möra tjocka revben: övertrycket driver upp temperaturen i vätskan så att bindväven löses upp på en bråkdel av ugnstiden. Lägg revbenen på kant i en grund vätska med kryddor och släpp trycket naturligt, så att köttet inte slits sönder. Avsluta i ugn eller panna för yta och glasyr.
+
 ## Source recipes
 
 ### 1. Swedish (Åse, 56kilo) — Honung- och ananasglaserade tjocka revben

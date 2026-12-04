@@ -14,7 +14,7 @@ Corn on the cob (*Zea mays*) in the air fryer achieves results similar to oven-r
 
 ## Styckesprofil
 
-Majs på kolven (*Zea mays*) i airfryern uppnår resultat liknande ugnsstekning men på 12–16 minuter snarare än 25–30, med den cirkulerande heta luften som krisprnar de yttre kärnorna. Pensla med smör och salt. Klar när kärnorna är lätt gyllenbruna och köttiga.
+I airfryer rostas majskolven snabbare än i ugn: den cirkulerande heta luften krispar de yttre kärnraderna på 12–16 minuter medan kolven blir genomvarm. En standardkolv är för lång för korgen, så dela den på mitten och lägg halvorna med snittytan utåt. Metoden är särskilt bra på att ge de yttre kärnorna färg utan levande eld, vilket passar när grillen inte är framme. Dra kolven vid 86–92 °C; för in sonden genom kärnraderna in i kolvens kärna mitt på halvan.
 
 ## Source recipes
 

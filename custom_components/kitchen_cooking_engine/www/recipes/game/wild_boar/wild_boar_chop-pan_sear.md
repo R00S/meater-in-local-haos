@@ -30,9 +30,7 @@ Target internal temperature: **70–72 °C (158–162 °F)** (safe). Some chefs 
 
 ## Styckesprofil
 
-Vildsvinskotletter (*Sus scrofa*; *Wildschwein-Koteletts* / *côtelettes de sanglier*) tas från djurets rygg med revbenslben kvar. Köttet är mörkare, tätare och mer viltartat än vanlig fläsk. Panntekningsmetod: het gjutjärn, medel-hög värme, 4–5 minuter per sida.
-
-Kraftfull kryddning krävs — enbär, rosmarin, rödvin marinad, senap och svamp är klassiska smakkompanjoner. Innertemperatur: **65–70 °C (149–158 °F)** för genomstekt rosa. Eftertillagning: 3–4 °C. Sond i tjockaste muskeldelen borta från benet. Kryddor och marinad kan appliceras 24 timmar i förväg.
+Pan searing passar vildsvinskotletten: het panna, lite fett och en kotlett som bryns runt om, inklusive fettkanten. Vänd en gång och ös den med smöret. Köttet är tätare än tamgrisens, så låt det vila efter stekningen; vildsvin som inte trikintestats ska vara genomstekt, vilket sonden vid benet visar.
 
 ## Source recipes
 

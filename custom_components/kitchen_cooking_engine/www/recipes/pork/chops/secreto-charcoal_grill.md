@@ -28,18 +28,7 @@ with an instant-read thermometer.
 
 ## Styckesprofil
 
-Kol är där *secreto* förtjänar sitt rykte som "grisens wagyu": det grova fettet renderas på
-levande kol och kommer tillbaka som rök, och snittets tunna geometri gör att hela tillagningen
-mäts i vändningar snarare än minuter på en sida. De tre hämtade källorna delar en regel och
-är oeniga om allt annat. Regeln är värme­hanteringen — kolen måste vara etablerade och lågfria
-innan köttet läggs på (vitaktig aska, galler högt över elden), eftersom droppande fett orsakar
-flare-ups som bränner skorpan innan insidan är klar. Oenigheten gäller slutpunkt och takt: den
-amerikanska kolkällan jobbar vid cirka 450 °F och vänder **varje minut**, fyra till fem minuter
-totalt, fem minuters vila till medium; den spanska slaktarbloggen ger sitt iberiska gris "cirka
-10 minuter per sida" över vitaktiga kol på gallerhöjd och saltar **efter**; den nederländska
-öppen-eld-källan bränner kort över direkt glöd, blir klar över indirekt värme "till önskad
-grad", vilar och rivar hårdost över det skivade köttet. Bara en av de tre anger innertemperatur,
-och det är kamado-källan: **65 °C** i kärnan, kontrollerad med snabbläsande termometer.
+Kol är där seketo förtjänar sitt rykte: det grova fettet renderas på levande glöd och kommer tillbaka som rök, och den tunna geometrin gör att hela tillagningen mäts i vändningar snarare än i minuter per sida. Kolen måste vara etablerade och lågfria innan köttet läggs på, eftersom droppande fett annars flammar upp och bränner ytan. Grilla nära glöden, vänd ofta och salta efteråt.
 
 ## Source recipes
 

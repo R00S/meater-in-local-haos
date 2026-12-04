@@ -15,7 +15,7 @@ Oven-baking herring is well-suited to the "rolled" preparation where butterflied
 
 ## Styckesprofil
 
-Ugnsbakning av sill passar för den rullade beredningen där flundrade filéer fylls med smaksättning (senap, örter, pancetta) och rullas, sedan gräddas i het ugn. Den höga ugnstemperaturen (200–220 °C) krispar ytan medan insidan ångas i sitt eget fett; tiden är kort (15–20 minuter). Ugnsbakning är mindre vanlig än stekning för sill i nordiska kök men är den praktiska rullade metoden i brittisk och skandinavisk hemlagning. Fyra hämtade källor täcker nu metoden: den brittiska rullade pancettafilén, rysk hel fisk ugnsbakad i vin med örter och vitlök, en amerikanskt publicerad kryddad vinbakad fisk som svalnar i sin lag, och den svenska *ugnsstekta sillen* — sill gräddad i grädde under ett lager brynt lök, gjord på urvattnad saltsill. Alla anger ugn, tid och visuella slutpunkter; ingen anger innertemperatur.
+Ugnsbakad sill passar den rullade formen: fjärilsfiléer fylls med senap, örter eller pancetta, rullas ihop och bakas i het ugn (200–220 °C). Den höga temperaturen ger ytan färg medan insidan hinner bli precis genomvarm, och fettet håller fisken saftig. Rullarna ska stå trångt i formen så att de inte faller upp, och de ska inte bakas längre än att köttet just blivit ogenomskinligt.
 
 ## Source recipes
 

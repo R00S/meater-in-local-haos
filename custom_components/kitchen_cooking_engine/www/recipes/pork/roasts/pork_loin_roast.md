@@ -2,7 +2,7 @@
 type: cut
 slug: pork_loin_roast
 name: Pork Loin Roast
-name_sv: Karréstek
+name_sv: Kotlettrad
 name_da: Svinekam / flæskesteg
 category: pork
 meat: pig
@@ -50,9 +50,7 @@ Target internal temperatures (oven roast):
 
 ## Styckesprofil
 
-Fläskloin-stek (*svinekam* danska; *Schweinerücken* / *Kotelettstrang* tyska) med svål är den nordiska och tyska söndagsmiddagens kärna. Djup ritsning av svålen, salt i ritsorna, ugnsrostning vid 180–200 °C.
-
-Innertemperatur: **68–72 °C (154–162 °F)** för genomstekt, saftig loin. USDA-minimum: **63 °C** med 3 min vila. Eftertillagning: 3–4 °C. Sond in i tjockaste köttmassan, borta från benet och svålen. Vila täckt 15 minuter. Avsluta alltid under grillelementet för knäppande svål.
+Kotlettrad är den benfria kotlettraden med svål och fettkappa kvar — grisens rygg mellan bog och bakdel — och säljs i svensk butik som hel bit att skära själv eller som färdig stek. Det är samma muskel som kotletterna skärs ur, så steken har samma magra kött med en jämn fettkappa ovanpå. Karré är ett närliggande parti längre fram med mer fett, och namnen blandas ofta i butik. Steken ska ugnsstekas till skivbar stek, och svålen blir krispig om den ritsas och saltas.
 
 ## Research files by cooking method
 

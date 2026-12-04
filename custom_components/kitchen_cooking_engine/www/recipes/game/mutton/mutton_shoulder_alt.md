@@ -2,7 +2,7 @@
 type: cut
 slug: mutton_shoulder_alt
 name: Shoulder
-name_sv: Fårskuldra
+name_sv: Fårbog
 name_da: Bov
 category: game
 meat: mutton
@@ -44,9 +44,7 @@ See the primary research documentation at `docs/recipe_research/game/mutton/mutt
 
 ## Styckesprofil
 
-Fåraxel (systemduplicat av primärfil) är den hårt arbetade framlemmsmuskelmassan hos mogna får (12+ månader), karakteriserad av djup kraftfull smak, högt kollageninnehåll och en stor central skulderbladsben. Alla kulinariska egenskaper — djup smak; tät bindväv som kräver lång lågtemperaturtillagning; lämplighet för bräsering, långsam ugnsstekning och slow cooker för att nå pull-apart-mörhet vid 88–96 °C — är identiska med primärposten.
-
-Se primär dokumentation i `docs/recipe_research/game/mutton/mutton_shoulder.md`. Innertemperatur: **88–96 °C** (190–205 °F) för pull-apart.
+Fårbog är samma detalj som fårskuldran — framdelen med skulderbladet — och posten finns som ett systemduplikat av primärfilen. Köttet är mörkt, tätt och kraftigt i smaken, med mycket bindväv som kräver lång, fuktig värme. Bräsera den eller dra den i slow cooker tills den faller från benet, och krydda rejält med vitlök, spiskummin, timjan och lök. Sond i den tjockaste muskeldelen borta från skulderbladet.
 
 ## Research files by cooking method
 

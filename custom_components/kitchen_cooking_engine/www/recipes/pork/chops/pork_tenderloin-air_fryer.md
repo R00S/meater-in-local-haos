@@ -18,9 +18,7 @@ Target internal temperatures (air fryer):
 
 ## Styckesprofil
 
-Fläskfilé i air fryer är snabbt (20 minuter totalt) och ger saftiga resultat eftersom den cirkulerande varma luften tätar utsidan snabbt. Den spanska metoden (directoalpaladar.com) använder baconlindning som tillsätter smak och fett till det magra köttet.
-
-Air fryer-metod: 180–200 °C, 20–22 minuter med vändning halvvägs. Innertemperatur: **63 °C (145 °F)** USDA (med 3 minuters vila) till **68 °C** för lite rosa kvar. Eftertillagning: 2–3 °C. Sond insatt längsvis in till mitten av filén. Vila 5 minuter täckt.
+Airfryern är snabb för fläskfilén och ger saftiga resultat eftersom den cirkulerande heta luften tätar utsidan snabbt. Eftersom filén är så mager och smal är risken ytorkning, inte undertillagning: förvärm korgen, pensla filén med olja eller linda den i bacon och vänd den en gång. Mät i den tjockaste delen och låt filén vila täckt innan den skärs i skivor.
 
 ## Source recipes
 

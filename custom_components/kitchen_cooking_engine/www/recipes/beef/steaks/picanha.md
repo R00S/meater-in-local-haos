@@ -78,7 +78,7 @@ Picanha is the most prized cut in Brazilian *churrasco* culture, where it is oft
 - [Pan Sear](./picanha-pan_sear.md)
 ## Styckesprofil
 
-Picanha är det portugisiska namnet på den detalj som i svensk butik oftast säljs just som picanha, medan Svenskt Kött beskriver den som ungefär samma detalj som **rostlock med kappa** eller tri-tip: en triangelformad bit högt upp på bakdelen, under biffraden. Den består av *biceps femoris* med ett tjockt lager fettkappa utanpå, och kappan är det definierande draget — den ska sitta kvar, skåras lätt så att den renderar jämnt och aldrig skäras bort före tillagning. Köttet innanför är förhållandevis magert men mört och smakrikt, och i Brasilien grillas hela biten på spett med fettkappan utåt och skivas sedan i tunna skivor. I Sverige är detaljen lättast att hitta hos välsorterade slaktare och i butiker med sydamerikansk inriktning. Innertemperatur: 52–57 °C medium-rare, eftervärmning 2–4 °C.
+Picanha är det portugisiska namnet på den detalj som i svensk butik oftast säljs just som picanha, medan Svenskt Kött beskriver den som ungefär samma detalj som **rostlock med kappa** eller tri-tip: en triangelformad bit högt upp på bakdelen, under biffraden. Den består av *biceps femoris* med ett tjockt lager fettkappa utanpå, och kappan är det definierande draget — den ska sitta kvar, skåras lätt så att den renderar jämnt och aldrig skäras bort före tillagning. Köttet innanför är förhållandevis magert men mört och smakrikt, och i Brasilien grillas hela biten på spett med fettkappan utåt och skivas sedan i tunna skivor. I Sverige är detaljen lättast att hitta hos välsorterade slaktare och i butiker med sydamerikansk inriktning. Innertemperatur: 52–57 °C medium-rare, eftervärmning omkring 5 °C.
 
 ## Improvement potential
 

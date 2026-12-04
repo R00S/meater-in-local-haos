@@ -11,6 +11,10 @@ cut_type: Oily Fish
 
 > **Method classification:** Charcoal is a fuel/setup variant of `grill`, not a separate CookingMethod for this cut. Keep this research with the grill inventory; do not add duplicate charcoal_grill unless product semantics require equipment-specific method classification.
 
+## Styckesprofil
+
+Makrill över glöd är en klassiker: det feta köttet tar upp rök, och skinnet krispar när det ligger mot den starka strålningsvärmen. Grilla hel eller som filé med skinnet nedåt först, vänd en gång och ta av fisken när köttet lättar i flagor — den är klar på minuter och tål inte lång grillning.
+
 ## Source recipes
 
 ### 1. Imma / Immaculate Bites — Whole Grilled Mackerel

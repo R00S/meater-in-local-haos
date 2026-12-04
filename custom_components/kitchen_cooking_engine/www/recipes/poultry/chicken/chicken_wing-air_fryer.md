@@ -30,9 +30,9 @@ Carryover is minimal for wings (1–2 °C) because the thin bones and high surfa
 
 ## Styckesprofil
 
-Air fryern fungerar genom att cirkulera mycket varm, torr luft med hög hastighet runt maten i ett kompakt kammare. För kycklingvingar skapar detta förhållanden liknande en konvektionsugn men mer intensiva.
+Air fryer är en liten varmluftsugn med hög lufthastighet. För den här detaljen betyder det att skinnet ska renderas och bli krispigt utan att köttet torkar, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
 
-Air fryer: 190–200 °C, 20–25 minuter med vändning halvvägs, ger krispiga vingar utan djupfritt. Innertemperatur: **74 °C (165 °F)** USDA-minimum. Eftertillagning: 2–3 °C. Sond insatt längsmed trommelstockens tjockaste del, borta från benet.
+Förvärm och lägg i ett lager, annars blir ytan ångad i stället för brynt. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

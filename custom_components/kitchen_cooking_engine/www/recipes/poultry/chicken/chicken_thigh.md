@@ -52,9 +52,7 @@ Target internal temperature: **165 °F (74 °C)** minimum — **175 °F (79 °C)
 
 ## Styckesprofil
 
-Kycklinglår är ett förlåtande, smakramt mörkt köttsnitt. Air fryer: 180–200 °C, 22–28 minuter med vändning halvvägs, ger krisp skinn och saftig insida.
-
-Innertemperatur: **74 °C (165 °F)** USDA-minimum. Eftertillagning: 2–3 °C. Sond längsmed lårets tjockaste del, borta från femurbenet. Vila 5 minuter täckt. Lår tolererar överkokning bättre än bröst — vid 82–85 °C är de fortfarande saftiga, till skillnad från bröst som torkar snabbt ovanför 74 °C.
+Kycklinglår är överlåret på kycklingen — en förlåtande, smakrik detalj av mörkt kött med fett insprängt i muskulaturen. Fettet gör att låret tål högre temperatur än bröstet utan att torka, och bindväven blir mörare ju längre temperaturen hålls kring målet. Det säljs benfritt eller med ben, med skinn, och passar lika bra i air fryer som i ugn eller panna — skinnet behöver torr värme för att bli krispigt. Måltemperatur i appen är 74 °C som lägsta nivå, 79 °C för den möraste texturen. Sond i den tjockaste delen av muskulaturen, borta från benet.
 
 ## Research files by cooking method
 

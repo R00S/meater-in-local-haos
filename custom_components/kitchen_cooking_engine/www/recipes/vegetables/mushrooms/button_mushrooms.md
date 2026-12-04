@@ -36,7 +36,7 @@ Button mushrooms (*Agaricus bisporus*, immature white form) are roughly 92 % wat
 
 ## Styckesprofil
 
-Champinjoner (*Agaricus bisporus*, omogen vit form) på het grill: ytvattnet avdunstar snabbt och de naturliga sockerarterna och proteinerna karameliseras i Maillard-reaktion. Grilla hela eller halverade i 4–6 minuter per sida. Klar när gyllenbrun med grillränder.
+Champinjonen är den vanligaste odlade svampen i Sverige och säljs i butik i olika storlekar — från små knappchampinjoner till stora, öppnade — samt skivad på burk och fryst. Den är *Agaricus bisporus*, samma art som portabellon, och odlas inomhus året runt, vilket gör den till en av de få svampar som alltid finns färsk. Svampen består till stor del av vatten och svamparnas egna aromämnen; i en het panna ska den först släppa vätskan och sedan brynas i fettet, och först då får den den nötiga stekyta som ger smak. I svenskt kök blir den champinjonsås till köttbullar, stuvning på toast, fyllning i paj och tillbehör till stekt kött — och den ska inte sköljas mer än nödvändigt, eftersom den suger vatten.
 
 ## Research files by cooking method
 

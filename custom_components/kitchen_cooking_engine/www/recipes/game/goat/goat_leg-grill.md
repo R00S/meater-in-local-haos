@@ -31,6 +31,10 @@ Caribbean source cooks to tenderness with no stated temperature, while a US sour
 butterflied leg at **135–140 °F (57–60 °C) for medium rare** — below the cut file's 63 °C
 safe line. That divergence is the leaf's central finding.
 
+## Styckesprofil
+
+Getlår på grill fungerar bäst indirekt: en hel stek över direkt glöd bränns utanpå innan mitten är klar. Bryn den först över direkt värme, flytta den sedan till indirekt värme med lock och vänd då och då. Get är magert, så pensla med olja eller marinad och ta av steken när sonden i den tjockaste delen visar att den är klar — den fortsätter stiga under vilan.
+
 ## Source recipes
 
 ### 1. Succulent Grilled Leg of Goat — Chris De La Rosa / CaribbeanPot.com

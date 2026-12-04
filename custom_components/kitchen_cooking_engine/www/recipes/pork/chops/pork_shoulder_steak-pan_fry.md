@@ -27,18 +27,7 @@ the middle is.
 
 ## Styckesprofil
 
-Pannstekning smälter bogskivans fettssömmar snabbast: en varm stekpanna (medel-hög värme,
-panyta klart över 180 °C) träffar halssteakens ojämna, marmorerade yta och de första två
-till fyra minuterna per sida gör det stycket behöver mest — skorpa utanpå medan det
-intramuskulära fettet smälter in i köttet. De hämtade källorna använder en konfiguration
-med lokala variationer: en snabb enkelvändning avslutad på lägre värme (tysk), stegvis
-stekning av marinerade 1-tumskålar i gjutjärn (amerikansk), högvärms-glasyr där honung-
-senfspasset läggs på senare (norsk) och en koreansk variant med gochujang-päronmarinad.
-Alla landar i ett 4+4 minutersfönster per sida. Sticketets fett gör metoden säker för
-detta snitt: till skillnad från en loin-kotlett tål bogskivan en försvunnen minut utan
-att torka, varför pannstekning tål de högre slutvärdena (65 °C och uppåt) som källorna
-faktiskt publicerar. Sond insatt horisontellt från sidan in i steakens mitt. Efter-
-tillagning 3–5 minuter täckt.
+Pannstekning smälter bogskivans fettsömmar snabbast: en varm panna träffar den ojämna, marmorerade ytan och de första minuterna per sida ger det skivan behöver mest — skorpa utanpå medan det insprängda fettet smälter in i köttet. Stek på medelhög till hög värme, vänd en gång och sänk värmen mot slutet så att bindväven hinner mjukna. Vila skivan täckt.
 
 ## Source recipes
 

@@ -26,16 +26,7 @@ top is browned long before its middle arrives.
 
 ## Styckesprofil
 
-Grillning är där bogskivans marmorering gör sitt bästa: fettet som smälter över elden
-bastar muskeln och droppar, så flambreaktioner bränner ytan utan att torka ut mitten — det
-motsatta felmodet till en mager kotlett. De hämtade källorna spänner fyra eldkonfigura-
-tioner: tysk direktgrillning vid 200–220 °C med enkelvändning (10–16 minuter totalt),
-sydafrikansk *caveman*-braai där steaken läggs direkt på hårdträkol (4–5 minuter per sida,
-flyttad varje minut), amerikansk St Louis-stil långsamt på kol med BBQ-sås (20–25 minuter
-per sida indirekt, sedan 3–4 minuter direkt) och asiatiska källor som grillar steaken
-helt kort och skär den tunt före servering. Tyska och amerikanska källorna publicerar
-kärntemperatur; de sydafrikanska och asiatiska bedömer tid och kännedom. Sond insatt
-horisontellt från sidan in i mitten. Eftertillagning 3–5 minuter täckt.
+Grillning är där bogskivans marmorering gör sitt bästa: fettet smälter över elden, bastar muskeln och droppar ner i glöden, så ytan får färg utan att mitten torkar ut — motsatsen till en mager kotlett. Grilla över direkt värme och vänd en gång; flytta skivan till indirekt värme om den är tjock. Låt den vila täckt och skär den tvärs fibrerna.
 
 ## Source recipes
 

@@ -23,9 +23,7 @@ Lamb rump (also called lamb rump steak or rump roast) is the rear-end, triangula
 
 ## Styckesprofil
 
-Lamprumpa (även kallad lamprumpstek) är den bakre, triangulära muskelmassan — *biceps femoris* och tillhörande glutealsmuskler — sittande precis ovanför bakbenet. Varje portion väger 150–280 g och har ett generöst fettlock längs en sida som självbastar köttet under rostning.
-
-Sear fettlocket nedåt i het torr panna tills rendat och gyllene, sedan sear alla sidor. Avsluta i 190–200 °C ugn. Innertemperatur: **57–63 °C (135–145 °F)** för medium-rare till medium. Eftertillagning: 3–4 °C. Dra vid 53–58 °C. Sond insatt horisontellt in till mitten. Vila 5–8 minuter.
+Lammrumsteken ska börja med fettlocket nedåt i en het panna så att fettet renderar och ytan får färg, och sedan gå vidare i ugnen där den stora muskelmassan värms jämnt. Vänd den en gång och mät i mitten — rosa kärna för medium-rare, fastare för medium — och kom ihåg att eftervärmen är påtaglig i en hel bit. Låt den vila täckt innan den skivas, så stannar saften i köttet. Skyn i pannan ger en fyllig sås.
 
 ## Source recipes
 

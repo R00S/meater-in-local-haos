@@ -21,7 +21,7 @@ Target internal temperatures (pan fry, resting temp):
 
 ## Styckesprofil
 
-Pannstekning är den klassiska svenska serveringen av entrecôte: en skiva på 1,5–2 cm steks 2–3 minuter per sida i smör eller olja på strax under plattans högsta värme, och det insprängda fettet smälter ut och blir grunden till en sky eller ett kryddsmör. Salta skivan en stund i förväg och torka ytan, så bryns den i stället för att koka i sitt eget fett. Det marmorerade fettet gör detaljen förlåtande — några graders överstekning döljs av fettet — men en riktigt blodig entrecôte kan bli väl seg. Låt köttet vila 5–10 minuter före uppskärning. Eftervärmen är 3–4 °C. Innertemperatur: 54–57 °C medium-rare.
+Pannstekning är den klassiska svenska serveringen av entrecôte: en skiva på 1,5–2 cm steks 2–3 minuter per sida i smör eller olja på strax under plattans högsta värme, och det insprängda fettet smälter ut och blir grunden till en sky eller ett kryddsmör. Salta skivan en stund i förväg och torka ytan, så bryns den i stället för att koka i sitt eget fett. Det marmorerade fettet gör detaljen förlåtande — några graders överstekning döljs av fettet — men en riktigt blodig entrecôte kan bli väl seg. Låt köttet vila 5–10 minuter före uppskärning. Eftervärmen är liten men märkbar. Innertemperatur: 54–57 °C medium-rare.
 
 ## Source recipes
 

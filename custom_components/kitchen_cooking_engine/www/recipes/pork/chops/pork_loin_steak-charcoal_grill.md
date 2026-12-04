@@ -24,14 +24,7 @@ countermeasure. Carryover of 2–4 °C applies after the rest.
 
 ## Styckesprofil
 
-En kolgrill tillför två saker som gaslåga eller panna inte kan ge detta stycke: rök, och en
-zonindelad eld som skiljer direkt värme för skorpan från indirekt avslutning. Den hämtade
-receptet — en exakt träff för stycket, uttryckligen benfria loin-kotletter en tum tjocka,
-lagade — arbetar med medium kol med locket öppet, steks i 45-gradersvinkel för
-rutmönster och avslutas över indirekt värme mot målet 60 °C före 10 minuters vila; den
-hämtade Kingsford-teknikguiden kompletterar med kammarvärden 375–400 °F och son-mål på
-63 °C. För en mager, enhetlig 2,5–3,5 cm steke betyder lagningen mer här än i någon inomhus-
-metod: rök och torr, rörig luft drar fukt snabbt, och saltsockerlakningen är motmedlet.
+En kolgrill ger skivan två saker som panna och gasol inte kan: rök, och en zonindelad eld där ena sidan bränner ytan och den andra låter skivan gå klart. Grilla skivan över direkt glöd för färgen, vänd en gång och flytta den sedan till indirekt värme om den är tjock. Dra den tidigare än du tror och låt den vila täckt, så hinner eftervärmen göra resten.
 
 ## Source recipes
 

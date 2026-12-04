@@ -28,9 +28,9 @@ Target internal temperature: **165 °F (74 °C)** — USDA minimum for ground po
 
 ## Styckesprofil
 
-Malet kyckling tillagat genom pannstekning täcker två relaterade tillämpningar: formade biffar (burgare, köttbullar) brynnade i en stekpanna, och löst kokat malet kyckling. Malet kyckling är mycket magert och klibbigt.
+Pannstekning ger kontaktvärme och snabb ytbränning. För den här detaljen betyder det att hela massan måste upp i temperatur, eftersom färs är blandad rakt igenom, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
 
-Binda formade biffar med ägg och panko. Pannsteka vid medel-hög värme tills genomstekt och lätt brynnat. Innertemperatur: **74 °C (165 °F)** USDA. Eftertillagning: 2–3 °C. Sond in i tjockaste delen av biff eller formblandning. Vila 3–5 minuter.
+Stek i omgångar — för mycket i pannan sänker värmen och då kokar köttet i sitt eget vatten. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

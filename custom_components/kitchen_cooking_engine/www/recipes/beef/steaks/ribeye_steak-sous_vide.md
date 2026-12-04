@@ -24,7 +24,7 @@ Target sous vide bath temperatures (ribeye):
 
 ## Styckesprofil
 
-Sous vide ger entrecôte en kärna som är exakt rosa från kant till kant, och marmoreringen smälter långsamt ut i köttet under badet: 55–57 °C i 1–4 timmar räcker för en skiva på 2,5–3 cm. Den långa, jämna värmen mjukar upp fiberstrukturen något, men detaljen är redan mör — vinsten ligger framför allt i precisionen och i att inget grått band bildas. Under badet kan sonden inte sitta i köttet; badtemperaturen är måltemperaturen, och sonden används efteråt för att bekräfta temperaturen före avslutningen. Avslutningen i het panna tar 60–90 sekunder per sida och tillför 2–3 °C på ytan medan kärnan stannar på badtemperaturen. Innertemperatur: 54–57 °C medium-rare.
+Sous vide ger entrecôte en kärna som är exakt rosa från kant till kant, och marmoreringen smälter långsamt ut i köttet under badet: 55–57 °C i 1–4 timmar räcker för en skiva på 2,5–3 cm. Den långa, jämna värmen mjukar upp fiberstrukturen något, men detaljen är redan mör — vinsten ligger framför allt i precisionen och i att inget grått band bildas. Under badet kan sonden inte sitta i köttet; badtemperaturen är måltemperaturen, och sonden används efteråt för att bekräfta temperaturen före avslutningen. Avslutningen i het panna tar 60–90 sekunder per sida och tillför ett par grader på ytan medan kärnan stannar på badtemperaturen. Innertemperatur: 54–57 °C medium-rare.
 
 ## Source recipes
 

@@ -14,7 +14,7 @@ Eggplant (*Solanum melongena*) oven-roasted develops rich, caramelised surfaces 
 
 ## Styckesprofil
 
-Aubergine (*Solanum melongena*) ugnsrostad utvecklar rika, karameliserade ytor längs snittytor på skivor, halvor eller tärningar, medan insidan omvandlas från tät och svampig till silkeslen. Ugn vid 200–220 °C i 25–35 minuter. Klar när gyllenbrun och mjuk.
+Ugnsrostad aubergine får rika, karamelliserade ytor på skivornas, halvornas eller tärningarnas snittytor medan innandömet går från fast och svampigt till silkigt och nästan smältande. Till skillnad från pannstekning drar den torra ugnsvärmen ut fukten utan att fruktköttet ligger i olja, vilket ger ett mindre fett resultat — priset är långsammare och mindre intensiv bryning. Metoden passar hel aubergine som ska mosas, bakad vid 200–220 °C tills skalet bränns och fruktköttet kollapsar, liksom tjocka skivor och halvor som rostas tills de fått färg. En sond i den tjockaste delen visar innertemperaturen: 85–90 °C för skivor och tärningar, 90–95 °C för hel aubergine som ska mosas.
 
 ## Source recipes
 

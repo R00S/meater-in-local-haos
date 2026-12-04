@@ -24,6 +24,10 @@ the other with breadcrumbs, egg and onion. Carryover is meaningfully different f
 methods here: the cook is an hour at 107–120 °C, the patty is thick, and it comes off the heat
 as a whole mass, so the rest is where the last degrees arrive.
 
+## Styckesprofil
+
+Buffelburgare i rök är en långsam variant: låg temperatur och rök ger smak, men den magra färsen torkar ut, så biffarna bör vara tjocka och tas av så snart de är genomstekta. Malet kött ska vara genomstekt och serveras direkt — det vinner inget på att ligga varmt.
+
 ## Source recipes
 
 ### 1. With the Woodruffs (Mason Woodruff, US) — Chipotle Cheddar Smoked Bison Burgers

@@ -13,6 +13,11 @@ cut_type: Oily Fish
 
 Published recipes use the label “boiled mackerel,” but their actual instructions span slowly boiling a whole fish, gently bringing liquid near boiling, and bringing a fish stew to a boil before reducing it to a lively simmer. The modern Korean mackerel stew explicitly uses the last sequence, so it is classified as braise/simmer rather than sustained boiling. Historical recipes establish boiled mackerel as a culinary method, though they do not identify Atlantic or Indian species or specify an internal temperature.
 
+
+## Styckesprofil
+
+Kokning av makrill förekommer i recept från flera håll, men instruktionerna varierar: hel fisk som får sjuda sakta, filéer som precis hålls under kokpunkten och grytor som kokas upp och sedan får sjuda. Gemensamt är att fisken aldrig ska koka hårt — det feta, lösa köttet faller sönder och fettet kokar ur. Sjud försiktigt och ta upp fisken så snart köttet är ogenomskinligt.
+
 ## Source recipes and method evidence
 
 ### 1. Eliza Leslie / Directions for Cookery (1851) — Boiled Mackerel

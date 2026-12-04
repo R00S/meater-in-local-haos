@@ -17,9 +17,7 @@ Pork tongue cooked in an electric slow cooker is the same long-braise preparatio
 
 ## Styckesprofil
 
-Fläsktunga tillagad i en elektrisk slow cooker är samma lång-bräseringsmetod som spis-metoden, utförd i en förseglad miljö som håller tillagningsvätskan stabil vid 85–95 °C utan tillsyn.
-
-Slow cooker: LÅG i 6–7 timmar med kryddad fond och aromater. Innertemperatur: **85–92 °C (185–198 °F)** för fullt genomstekt. Eftertillagning: noll (slow cooker). Sond in i den tjockaste mittdelen av tungan. Skala skinnet av genast medan tungan fortfarande är varm.
+Fläsktunga i slow cooker är samma långkok som på spisen, men i en förseglad miljö där vätskan håller jämn temperatur utan tillsyn. Lägg tungan i kryddat spad med lök och kryddpeppar, kör på låg värme i många timmar och dra av skinnet medan tungan fortfarande är varm. Tungan är klar när den ger efter för en sticka — den ska inte koka sönder.
 
 ## Source recipes
 

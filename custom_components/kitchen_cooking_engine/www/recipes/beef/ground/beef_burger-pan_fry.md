@@ -14,7 +14,17 @@ Ground beef burger patties pan-fried in a skillet are the indoor standard for do
 
 ## Styckesprofil
 
-Stekning i panna ger nötburgaren den jämnaste bryningen: en tung gjutjärns- eller kolstålspanna ger kontakt över hela plansidan och en maillardyta som är bredare men mindre rökig än grillens. Fettet som smälter ut samlar sig i pannan och steker biffen i sitt eget fett, vilket håller ytan saftig. Pannan behåller värme, så biffen fortsätter steka på undersidan en stund efter att den lyfts ur — lägg den därför på tallrik eller galler, inte kvar i pannan. Eftervärmningen är liten i tunna biffar, 1,5–2 cm, men märkbar, 3–4 °C, i tjocka restaurangburgare; mät strax innan och vila kort. Nötfärs ska alltid upp i 71 °C.
+Stekning i panna ger nötburgaren den jämnaste bryningen: en tung gjutjärns- eller kolstålspanna ger kontakt över hela plansidan och en maillardyta som är bredare men mindre rökig än grillens. Fettet som smälter ut samlar sig i pannan och steker biffen i sitt eget fett, vilket håller ytan saftig. Pannan behåller värme, så biffen fortsätter steka på undersidan en stund efter att den lyfts ur — lägg den därför på tallrik eller galler, inte kvar i pannan. Eftervärmningen är liten i tunna biffar, 1,5–2 cm, men märkbar i tjocka restaurangburgare; mät strax innan och vila kort. Nötfärs ska alltid upp i 70 °C enligt Livsmedelsverket.
+
+
+## Swedish safety temperature — Livsmedelsverket
+
+Livsmedelsverket: "För att vara genomstekt ska köttfärs ha nått 70 graders
+innertemperatur" — the colour of the meat is not a safe guide
+([köttfärs](https://www.livsmedelsverket.se/matvanor-halsa--miljo/matsvinn/svinnkoll/kottfars)).
+The frontmatter keeps USDA's 71 °C because the temperature model is built on it;
+the Swedish `## Styckesprofil` states the Swedish 70 °C, as a Swedish cook will
+follow Livsmedelsverket rather than USDA.
 
 ## Source recipes
 

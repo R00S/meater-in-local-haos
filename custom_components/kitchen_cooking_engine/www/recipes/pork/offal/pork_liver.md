@@ -2,7 +2,7 @@
 type: cut
 slug: pork_liver
 name: Pork Liver
-name_sv: Fläsklever
+name_sv: Grislever
 name_da: Svinelever
 category: pork
 meat: pig
@@ -38,9 +38,7 @@ Pork liver is a large, bilobed organ weighing 1–1.5 kg whole (commonly pre-sli
 
 ## Styckesprofil
 
-Fläsklever är ett stort, tvålobs organ som väger 1–1,5 kg hel (vanligtvis förskuret i 6–12 mm portioner). Det är mildare, lite sötare och mer delikat i textur än nötlever — en ljusare kastanjebrun snarare än djup mahogny, med en tunnare kapsel.
-
-Pannstekning i smör vid hög värme är standardmetoden. Innertemperatur: **70–75 °C (158–167 °F)** för genomstekt. Eftertillagning: 2–3 °C. Sond insatt horisontellt in till mitten av skivan. Servera omedelbart. Klassiska beredningar: brittisk *liver and onions*, tysk *Leber Berliner Art*, nordisk *leverpannkaka*.
+Grislever är ett tvålovat organ som säljs helt eller färdigskuret i tunna skivor. Den är ljusare och sötare än nötlever, med finare cellstruktur och tunnare hölje, och den låga järnhalten gör att den klarar kraftiga kryddor som lök, salvia, enbär och kapris utan att smaken dränks. Levern har varken fett eller bindväv, så den tillagas helt av ytvärme: snabb och hård bryning som karamelliserar ytan medan mitten förblir rosa. Den klassiska metoden — kort mjölkbad, vänd i mjöl, bryn i fett — gäller i svensk husmanskost likaväl som i fransk och italiensk.
 
 ## Research files by cooking method
 

@@ -14,7 +14,9 @@ Ground turkey (minced turkey) is made by grinding dark meat (thigh and leg), whi
 
 ## Styckesprofil
 
-Malt kalkon (malt kykling) tillverkas av malning av mörkt kött (lår och ben), vitt kött (bröst) eller en blandning. En blandning med mörkt kött (typiskt 93/7 mager/fett) har märkbart bättre smak och fuktighet. Brässering håller det magra köttet saftigt. Innertemperatur: 74 °C. Eftertillagning: minimal.
+Pannstekning ger kontaktvärme och snabb ytbränning. För den här detaljen betyder det att hela massan måste upp i temperatur, eftersom färs är blandad rakt igenom, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Stek i omgångar — för mycket i pannan sänker värmen och då kokar köttet i sitt eget vatten. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

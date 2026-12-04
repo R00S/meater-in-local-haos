@@ -61,9 +61,7 @@ Temperature guide (from Köket.se, Sweden — accessed 2026-04-27):
 
 ## Styckesprofil
 
-Viltrygghbiff (ryggsträng, sadel eller haunche-stek) från rådjur eller kronhjort är det magra snittet från ryggsmuskulaturen längs ryggraden. Köttet är mycket magert, djupt rödbrunt och har en rik viltartig smak uppskattad i hela europeisk matlagning.
-
-Pannstekning vid hög värme är den viktigaste metoden: 3–4 minuter per sida ger en karameliserad yta med ett rosa inre. Sond insatt från sidan in till mitten. Innertemperatur: **57–63 °C (135–145 °F)** för medium-rare till medium. Välgenomstekt avråds starkt. Eftertillagning: 3–4 °C.
+Hjortfilén är ryggens möraste del och består av två delar: ytterfilén (*longissimus dorsi*) längs ryggraden och den mindre innerfilén (*psoas major*) på insidan. Sitter båda kvar med ryggraden kallas stycket sadel, och det är den festdetalj som svenska vilthandlare tar bäst betalt för. Köttet är mycket magert, djupt rödbrunt och har en rik, något söt viltsmak som blir bitter om det steks för länge. Pannstekning vid hög värme är den vanligaste metoden i Sverige: 3–4 minuter per sida ger en brynt yta och rosa kärna. Dra filén vid 54 °C, räkna med omkring 4 °C eftervärmning och låt den aldrig gå över 60 °C, då torkar den.
 
 ## Research files by cooking method
 

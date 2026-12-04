@@ -29,14 +29,7 @@ after saucing.
 
 ## Styckesprofil
 
-Rökning är metoden där tjocka revben har sin BBQ-tradition: de knäckta, köttrika framre spjälten tål
-länge i tunn blå rök betre än de tynna svenska detaljhandelsspjälten, eftersom det tjocka köttlagret
-bär röksmaken djupt och renderar långsamt vid gropstemperatur. Samtliga tre hämtade källor arbetar
-lågt och långsamt — 107–130 °C — med fruktträ (äpple, hickory, ek). Ojämna tjockleken hanteras genom
-placering i förhållande till elden, inte genom att vända. Sond in från sidan i tjockaste köttmassan,
-borta från ben och knäckta benändar; observera den amerikanska källans varning att ben stör
-sondavläsningen på ribben — böjtestet är den riktiga instrumentet. Eftervärmen är liten till måttlig;
-den svenska källan vilar30 minuter.
+Rökning ger tjocka revben både smak och den långa tid de behöver: låg värme och rök under flera timmar löser upp bindväven samtidigt som ytan får färg. Håll temperaturen jämn i kammaren, lägg revbenen med köttsidan upp och glasera först när köttet börjar dra sig tillbaka från benen. En vattenpanna i rökaren hjälper mot uttorkning.
 
 ## Source recipes
 

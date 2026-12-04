@@ -18,9 +18,7 @@ The lamb neck fillet is ideally suited to the slow cooker. The constant low heat
 
 ## Styckesprofil
 
-Lammhalsfilé (*lammhalsfilé*, svenska) lämpar sig idealiskt för slow cooker. Den konstanta låga värmen (80–95 °C / 176–203 °F) under 6–8 timmar låter de kollagenrika halshuskelerna bryta ned fullständigt, vilket ger silkig, pull-apart-mört resultat utan risk för att vätskan kokar och hårdnar köttet.
-
-Typisk tillvägagångssätt: bryn filén i panna, lägg sedan i slow cooker med fond, vin, lök, morot, timjan och rosmarin. Innertemperatur: **85–90 °C (185–194 °F)** för pull-apart. Eftertillagning: noll (slow cooker). Sond in i den tjockaste halsmuskeln.
+Slow cookern passar halsfilén bättre än nästan någon annan lammdetalj: den långa, fuktiga värmen löser upp bindväven utan att köttet kokar sönder, och du kan låta den ligga i fond med lök och kryddor medan dagen går. Bryn filén i panna före om du vill ha djupare smak, men det är inte nödvändigt — det är bindväven, inte ytan, som avgör resultatet här. Mät i den tjockaste delen och kontrollera att köttet går att dra isär. Skyn blir fyllig och behöver bara smakas av.
 
 ## Source recipes
 

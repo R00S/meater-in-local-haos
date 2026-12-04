@@ -17,7 +17,7 @@ Leeks (*Allium ampeloprasum* var. *porrum*) braised are one of the most refined 
 
 ## Styckesprofil
 
-Purjolök (*Allium ampeloprasum* var. *porrum*) bräserad är en av de mest raffinerade av alla grönsaksberedningar. De långa vita stjälkarna mjuknar under 20–40 minuter av varsam sjudning i fond, vin eller smör-vatten. Innertemperatur: inte relevant — serveras när mjuk och genomkokt (kärnan vid 70–75 °C).
+Bräserad purjolök är en av de mest raffinerade grönsaksberedningarna: de långa vita delarna mjuknar under 20–40 minuters varsam sjudning i fond, vin eller smörblandad vätska, och den stickande råa skärpan mildras till en fin sötma. Täck med lock eller ett smörat papper så att vätskan knappt rör sig — det är den klassiska franska tekniken som också finns i brittisk och flamländsk matlagning. Dela purjolöken på längden före eller efter tillagning. En färdigbräserad purjolök håller 82–88 °C, där cellväggarna har mjuknat och den ger efter för en kniv men inte har fallit ihop; mät längs axeln i den tjockaste vita delen, så långt från snittytorna som möjligt.
 
 ## Source recipes
 

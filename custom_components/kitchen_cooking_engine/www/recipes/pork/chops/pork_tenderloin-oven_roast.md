@@ -20,9 +20,7 @@ Target internal temperatures (oven roast):
 
 ## Styckesprofil
 
-Fläskfilé (*svinemørbrad* / *Schweinefilet* / *solomillo de cerdo* / 猪里脊) är det magraste snittet av fläsk — en lång, smal muskel längs ländryggen innanför revbenskorgret. Den är extremt mager (< 2 % fett), mör och snabbkokad.
-
-Strukturen är lämpad för alla snabbkokningsmetoder: pannstekning, grillning, ugnsrostning, air fryer och sous vide. Alla kräver noggrann temperaturkontroll på grund av magreten. Innertemperatur: **63 °C (145 °F)** USDA (med 3 min vila) till **68 °C** för lite rosa. Eftertillagning: 2–3 °C. Sond insatt längsvis in till mitten.
+Fläskfilé är en lång, smal muskel längs ländryggen innanför revbenen, extremt mager och snabbkokad. Strukturen passar alla snabba metoder, men just ugnsrostning kräver noggrannhet: filén är så smal att den går från rosa till torr på kort tid. Bryn den runt om i panna, lägg den i form och låt den gå klart på måttlig värme; täck med folie och vila innan den skärs.
 
 ## Source recipes
 

@@ -47,9 +47,7 @@ Bone-in, skin-on chicken breast is the largest section of the bird — the split
 
 ## Styckesprofil
 
-Benbibehållet, skinnklätt kycklingbröst (*split* eller halverat bröst) är bröstets storsta sektionen av fågeln — med bröstben, revben och ibland önskekilsbenet kvar, täckt av skinnet. Det är distinkt från benfritt skinnfritt bröst: fetare, saftigare och mer smakrikt.
-
-Ugnsrostning: 200–220 °C, 35–45 minuter. Innertemperatur: **74 °C (165 °F)** USDA. Eftertillagning: 2–3 °C. Sond längsmed bröstets tjockaste del, borta från benet. Vila 5–10 minuter täckt.
+Kycklingfilé med ben — det halverade bröstet med bröstben, revben och skinn kvar — är samma muskel som den benfria filén, men ben och skinn ändrar tillagningen. Benet leder värme inifrån och bromsar samtidigt värmen utifrån, och skinnet skyddar ytan så att köttet inte torkar ut. Det gör detaljen mer förlåtande än den benfria filén, till priset av längre tid i ugnen. Måltemperatur i appen är 74 °C, mätt i den tjocka änden en dryg centimeter från benet — aldrig mot bröstbenet, som läser för lågt. Enligt Livsmedelsverket är det för helt kött ytan som avgör säkerheten; innertemperaturen är en smakfråga.
 
 ## Research files by cooking method
 

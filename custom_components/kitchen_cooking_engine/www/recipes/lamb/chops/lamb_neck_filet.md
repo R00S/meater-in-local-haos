@@ -63,9 +63,7 @@ Lamb neck fillet (*lammhalsfilé* in Swedish, *Lammhalsfilet* in German) is the 
 
 ## Styckesprofil
 
-Lammhalsfilé (*lammhalsfilé*, svenska; *Lammhalsfilet*, tyska) är den urbenade, rensade filén från lammets hals. Till skillnad från benhalssnitt — som skärs i tjocka rundlar — är filén en lång, cylindrisk muskelstrimla löst från halsryggraden. Halshuskelerna är de mest hårt arbetade i slaktkroppen med tätast kollagen och djupast smak av alla lammsnitt.
-
-Kokar långsamt till mörhet (85–90 °C) via bräsering eller slow cooker; pannsteks snabbt till medium (65–70 °C) om skuren tunn. Innertemperatur: **65–70 °C** (pannstekning); **85–90 °C** (bräsering/slow cooker). Eftertillagning: 2–3 °C (pannstekning). Sond in längsvis in till mitten av filén.
+Lammhalsfilé är den urbenade, rensade muskeln från lammets hals, en lång och smal strimla som lossas från halskotorna när halsen styckas. Halsen är en av de mest arbetade delarna på djuret, med tät bindväv och djup smak, och filén är det möraste man kan ta ut ur den. Skuren i tunna skivor går den snabbt att steka i panna, men som hel bit blir den bäst bräserad eller tillagad i slow cooker tills bindväven lösts upp: målet är att bindväven ska ha smält och köttet gå att dra isär. Mät längs filén och låt den vila fem minuter.
 
 ## Research files by cooking method
 

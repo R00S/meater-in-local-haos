@@ -31,9 +31,7 @@ Target internal temperature: **75–80 °C (167–176 °F)** for sliceable, tend
 
 ## Styckesprofil
 
-Fläsklåg och lägg (*Schweinshaxe* / *stinco di maiale* / *kuzu incik*) är ett kollagenrikt snitt med tjock bindväv, benmärg och hårt arbetad muskulatur. Bräsering frigör snittets fulla potential: 2–3 timmars fuktig värme förvandlar seghet till pull-apart-mörhet.
-
-Bryn i panna, bräsera sedan täckt i ugn vid 160–170 °C med fond, vin, lök och aromater i 2–3 timmar. Innertemperatur: **85–90 °C (185–194 °F)** för pull-apart. Eftertillagning: försumbar. Sond in i tjockaste köttmassan, borta från benet.
+Bräsering är en klassisk metod för rimmad fläsklägg: lägget får sjuda i vatten med lök, lagerblad och kryddpeppar tills köttet lossnar från benet. Det är samma förlopp som när lägget kokas till rotmos, men i en gryta med mindre vätska och mer smak. Skumma spadet och använd det till sås.
 
 ## Source recipes
 

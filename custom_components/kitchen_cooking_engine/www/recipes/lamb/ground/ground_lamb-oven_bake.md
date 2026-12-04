@@ -31,6 +31,10 @@ measures the meat's internal temperature — by the time the casserole bakes, th
 long passed every safe threshold. The one fetched source is Greek moussaka; a Turkish
 kıymalı patates record (previously misfiled under pan_fry) is retained below as a lead.
 
+## Styckesprofil
+
+I ugnen är malet lamm lättast att hantera som formad massa: en färslimpa, ett bröd av kofta eller en fylld aubergine, där den jämna värmen gör att hela formen blir genomstekt utan att ytan bränns. Lägg formen i en ugnsfast form med lite fond eller tomatsås under, så att fettet som rinner av hamnar i såsen i stället för på plåten. Mät i mitten av den tjockaste delen — färs ska vara helt igenom värmd — och låt formen stå en stund innan den skärs. Skyn och fettet i formen blir en färdig sås.
+
 ## Source recipes
 
 ### 1. Traditional Greek Moussaka with Eggplant — Suzy Karadsheh / The Mediterranean Dish

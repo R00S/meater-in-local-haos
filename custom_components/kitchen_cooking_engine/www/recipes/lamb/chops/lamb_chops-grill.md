@@ -30,9 +30,7 @@ Target internal temperatures (from Africanbites.com):
 
 ## Styckesprofil
 
-Lammkotletter (rygg- och lumbarkotletter) är de klassiska grillningssnitten, populära globalt från Australien och Nya Zeeland till UK, Medelhavet, Mellanöstern och Västafrika. Ryggkotletter är mindre, magrare och mer delikatta; lumbarkotletter är större och fetare.
-
-Grilla vid direkt medel-hög värme (200–230 °C), 4–5 minuter per sida. Sond in i den tjockaste muskeldelen borta från benet. Innertemperatur: **57–63 °C (135–145 °F)** för medium-rare till medium (rosa mitt, internationell standard); **70 °C** för genomstekt (mellanösternsk preferens). Eftertillagning: 3–4 °C.
+På grillen är lammkotletten en av de snabbaste bitarna: den tunna filén med ben blir klar på några minuter över direkt glöd. Fettet kring filén smälter och droppar ned i glöden, så lägg kotletterna på säkert avstånd och flytta dem hellre än att låta dem brännas av uppflammor. Vänd en gång och mät i filén borta från benet — medium-rare med rosa kärna är den svenska favoriten, medium om du vill ha fastare kött. Låt kotletterna vila kort så att saften stannar i köttet.
 
 ## Source recipes
 

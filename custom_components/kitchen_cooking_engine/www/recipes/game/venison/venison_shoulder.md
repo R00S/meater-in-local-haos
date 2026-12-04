@@ -2,7 +2,7 @@
 type: cut
 slug: venison_shoulder
 name: Shoulder
-name_sv: Hjortskuldra
+name_sv: Hjortbog
 name_da: Hjortebov
 category: game
 meat: venison
@@ -39,9 +39,7 @@ The venison shoulder (forequarter; *Rehschulter* in German, *épaule de chevreui
 
 ## Styckesprofil
 
-Viltbogen (frambenet; *Rehschulter* på tyska, *épaule de chevreuil* på franska) är frambenet från skulderblad till knäled. Det är ett hårt arbetat, muskulöst snitt med tätare bindväv än loin eller benet, och med en mer uttalad viltsmak.
-
-Dessa egenskaper gör bogen idealisk för bräsering och slow cooking — metoderna som omvandlar segheten till mört, gelatinöst kött med koncentrerad smak. Innertempemål för pull-apart mörhet: **88–95 °C (190–203 °F)**. Eftertillagning: försumbar (fuktig bräsering). Sond i tjockaste muskeldelen, borta från skulderbladsben.
+Hjortbogen är framdelen från skulderbladet ned till armbågen och består av två bogstekar — den stora och den lilla — precis som på älg och vildsvin. Det är ett hårt arbetat stycke med tät bindväv och mer uttalad viltsmak än filén och låret, och därför den detalj som passar bäst för långkok och gryta. Skär ut de två bogstekarna och följ hinnorna; resten blir grytbitar eller färs. Bräsera täckt med rödvin eller viltsås till 93 °C, då bindväven smälter och köttet faller sönder. Sondsätt i den tjockaste muskeln, borta från skulderbladsbenet.
 
 ## Research files by cooking method
 

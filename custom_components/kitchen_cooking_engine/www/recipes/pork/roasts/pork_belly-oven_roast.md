@@ -20,9 +20,7 @@ Target internal temperatures (oven roast):
 
 ## Styckesprofil
 
-Fläskbuk (*svinekam* / *Schweinebauch*) med svål är en quintessentiell nordisk och tysk söndagsstek. Svålen ritsas djupt, saltas generöst. Ugnsrostning: 180–200 °C, 1,5–2 timmar, med buljong och grönsaker i botten av formen.
-
-Avsluta under grillelementet för knäppande svål. Innertemperatur: **80–88 °C (176–190 °F)** för genomstekt, saftig fläskbuk. Eftertillagning: 3–4 °C. Sond in i tjockaste köttmassan, borta från revbensben och svål. Vila täckt 10–15 minuter.
+Ugnsstekt sidfläsk med svålen kvar är en av de mest klassiska tillagningarna: låg värme under lång tid så att fettet renderar och köttet blir mört, och sedan högre värme mot slutet så att svålen krispar. Ritsa svålen i rutor och salta ordentligt, och låt biten vila på ett galler så att fettet kan rinna av. Sond i den magra kärnan, inte i fettet.
 
 ## Source recipes
 

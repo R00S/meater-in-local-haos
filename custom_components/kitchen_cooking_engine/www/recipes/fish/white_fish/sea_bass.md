@@ -73,16 +73,7 @@ behind the head, never into the belly cavity.
 
 ## Styckesprofil
 
-Europeisk havsabborre (*Dicentrarchus labrax*, italiensk: branzino/spigola, turkisk: levrek,
-svenska: havsabborre) är en uppskattad mager vitfisk med måttligt fast, flakigt vitt kött och
-ett tunt men distinkt smakande skinn. Fisken är byggd för tillagning av hel fisk: en slank,
-torpedformad kropp med tunn buk och en betydligt tjockare bog bakom huvudet, så en och samma
-fisk har en verklig temperaturgradient — bogen är den enda platsen där en sond visar den
-riktiga kärntemperaturen. Fettinnehållet är lågt (klart under 5 %), vilket är anledningen till
-att alla traditioner här antingen skyddar ytan (saltcrusta, ångning, stekning med skinnet kvar)
-eller tillagar snabbt; det finns nästan inget intramuskulärt fett som bastar fisken inifrån.
-Filéer steks skinnsida ned under press i 3–4 minuter och vänds för 1–2 minuter. Innertemperatur
-58–63 °C. Skinnet ger det bästa smakdraget på denna fisk.
+Europeisk havsabborre (*Dicentrarchus labrax*), branzino på italienska och levrek på turkiska, är en uppskattad vitfisk med måttligt fast, flagigt vitt kött och en ren, lätt söt smak. I Sverige säljs den mest som odlad hel fisk eller filé, och den är en av de vanligaste restaurangfiskarna i Medelhavsköken. Klassisk beredning är hel, rensad och grillad eller ugnsbakad med citron, olivolja och fänkål, eller filé i panna med krispigt skinn. Havsabborren är klar när köttet släpper från benet och skinnet är krispigt, och den är känslig för överstekning eftersom den är mager. Sonden sätts i den tjockaste delen bakom huvudet.
 
 ## Per-method temperature application
 

@@ -14,7 +14,9 @@ A grilled turkey burger is a 150–180 g shaped patty made from coarsely-ground 
 
 ## Styckesprofil
 
-En grillad kalkonburger är en 150–180 g formad biff gjord av grovmalt kalkontlår — standarden för fuktighet och smak eftersom kalkonbröst (1–4 % fett) torkar ut på grillens höga värme. Innertemperatur: 74 °C. Eftertillagning: 2–3 °C. Tillagnings tid: 5–6 minuter per sida.
+Grillning ger torr hög värme och en brynt yta. För den här detaljen betyder det att hela biffen måste upp i temperatur, eftersom färs är blandad rakt igenom, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Vänd ofta och lägg över på indirekt värme om ytan får färg först. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

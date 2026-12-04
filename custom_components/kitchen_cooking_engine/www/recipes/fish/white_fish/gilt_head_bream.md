@@ -2,7 +2,7 @@
 type: cut
 slug: gilt_head_bream
 name: Gilt-Head Bream
-name_sv: Guldspirad
+name_sv: Guldsparid
 name_da: Guldbrasen
 category: fish
 meat: white_fish
@@ -49,7 +49,7 @@ Gilt-head bream (*Sparus aurata*, Swedish: guldspirad / havsruda, Spanish/Italia
 
 ## Styckesprofil
 
-Guldspirad (*Sparus aurata*; spanska/italienska: dorada/orata; franska: daurade royale; tyska: Goldbrasse) är en premiummedelhavsfisk av familjen Sparidae, odlad i stor skala i Grekland, Turkiet, Spanien och Italien och säljs i svenska och europeiska supermarknader året runt. Köttet är vitt, fast, fuktigt och delikat sött med fetthalt 3–5 g/100 g. Säljs hel (300–600 g) eller som filé; tillagning hel bevarar fuktigheten bäst. Pannstekning skinnsida ned i olivolja är klassisk italiensk metod. Ugnsbakning hel med örter och olivolja (*orata al forno*) och saltskorstsbakning (*dorada a la sal*) är ikoniska mediterrana beredningar. Grillning hel över kol är tradition runt Medelhavet. Sond placeras i tjockaste delen av filén eller, för hel fisk, bakom huvudet in i axelmuskeln.
+Guldsparid (*Sparus aurata*), dorada på spanska och orata på italienska, är en premiumfisk från Medelhavet som odlas i stor skala i Grekland, Turkiet, Spanien och Italien och säljs i svenska fiskdiskar som hel fisk eller filé. Köttet är vitt, fast och milt sött med en tydlig, nötig ton av skal och ben, och fetthalten är måttlig. Den klassiska beredningen är hel, rensad och fjällad, grillad eller ugnsbakad med citron, olivolja och örter, där benen och huvudet ger smak åt köttet. Guldspariden är klar när köttet släpper från benet vid ryggfenan. Sonden sätts i den tjockaste delen bakom huvudet.
 
 ## Research files by cooking method
 

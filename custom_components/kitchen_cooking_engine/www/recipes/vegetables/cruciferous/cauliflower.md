@@ -46,7 +46,7 @@ Cauliflower (*Brassica oleracea* var. *botrytis*) is a tightly clustered head of
 
 ## Styckesprofil
 
-Blomkål (*Brassica oleracea* var. *botrytis*) är ett tätt klustring av omogna blomknoppar fästa på en tjock fibrös stam. Sauteras i het olja-smord panna i 8–12 minuter. Klar när gyllenbrun och genomstekt.
+Blomkål är samma art som vitkålen men odlad för sina täta, vita blomknoppar på en köttig stam; i svensk butik säljs den som helt huvud med blast, ibland delad i buketter och allt oftare i färgerna lila och grön. Huvudet är fast och knaprigt rått och mjuknar snabbt när det kokas eller ångas — buketterna är färdiga när en kniv går igenom stjälken utan motstånd, medan de fortfarande har lite tuggmotstånd kvar. I svenskt kök blir den kokt med smör och ströbröd, gratäng med ost och grädde, eller ugnsrostad i klyftor där kanterna får färg och smaken blir nötig och söt. Koka den i rikligt saltat vatten eller salta i ugnen — blomkål behöver mer salt än man tror.
 
 ## Research files by cooking method
 

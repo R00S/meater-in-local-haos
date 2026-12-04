@@ -28,9 +28,7 @@ At 2.5–3 cm thickness: 2–3 minutes per side in a smoking-hot pan achieves me
 
 ## Styckesprofil
 
-Pannstekning är den mest kontrollerade metoden för strutsfilé eftersom den konduktiva värmen från en het gjutjärns- eller kolfpanna kan justeras genom att lyfta pannan från brännaren — något som inte kan göras på en grill. Den totala avsaknaden av fett i strutsfilé innebär att pannan måste tillhandahålla tillagningsfettet — använd tillräckligt med smör eller rapsolja.
-
-Tillagningstid: 2–3 minuter per sida. Sond insatt parallellt med stekens yta in till mitten. Innertemperatur: **60–63 °C (140–145 °F)** för medium. Välgenomstekt avråds starkt. Eftertillagning: 2–3 °C. Vila täckt 5 minuter.
+Pan searing passar strutsbiffen: het panna, lite fett och en biff som ligger still tills den släpper. Vänd en gång och ös den med smör de sista sekunderna. Det magra köttet tål ingen extra minut — ta av biffen tidigt, låt den vila och skär tvärs fibrerna.
 
 ## Source recipes
 

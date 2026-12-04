@@ -28,9 +28,9 @@ Target internal temperature: **74 °C (165 °F)** — the USDA minimum for all g
 
 ## Styckesprofil
 
-Malet kyckling (*tavuk kıyması* / *poulet haché* / *Hühnerhackfleisch*) grillas som köfte (avlånga köttbullar), biffar eller platta burgare. Eftersom malet kyckling är ljust och magert krävs smaktillsats (lök, örter, kryddor) och fuktbindare (ägg, brödsmulor) för att hålla formen och förhindra uttorkning.
+Grillning ger torr hög värme och en brynt yta. För den här detaljen betyder det att hela massan måste upp i temperatur, eftersom färs är blandad rakt igenom, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
 
-Grilla vid medel-hög direkt värme, 3–4 minuter per sida för köfte/biffar. Innertemperatur: **74 °C (165 °F)** USDA. Eftertillagning: 2–3 °C. Sond längsmed köfte-spettet in till mitten. Vila 3–5 minuter täckt.
+Vänd ofta och lägg över på indirekt värme om ytan får färg först. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

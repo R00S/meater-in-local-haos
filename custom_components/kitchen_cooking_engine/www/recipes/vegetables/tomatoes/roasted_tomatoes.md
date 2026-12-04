@@ -56,7 +56,7 @@ is thermally irrelevant.
 
 ## Styckesprofil
 
-Tomater (*Solanum lycopersicum*) i airfryern rostas på 8–15 minuter beroende på storlek och mål: körsbärstomater brister och karameliseras på 8–10 minuter vid 200 °C; halverade plomtomater i 12–15 minuter. Klar när karameliserade och mjuka med koncentrerad smak.
+Rostade tomater är en beredning av tomater, och i svensk handel är det oftast kvisttomater, plommontomater eller körsbärstomater som gäller — svenskodlade frilandstomater från Gotland och Öland finns på sensommaren, resten av året importeras de, mest från Holland och Spanien. Tomaten består till runt 94 % av vatten och är rik på glutamat, vilket är förklaringen till att den smakar så mycket mer när vattnet drivits bort: ugnsrostning koncentrerar både sötma och umami. I svenskt kök hamnar de på bröd, i pasta, i ugnsplåten med fetaost och oliver och som tillbehör till grillat. I airfryer går det snabbt — körsbärstomater spricker och karamelliserar på 8–10 minuter vid 200 °C, halverade plommontomater tar 12–15 minuter.
 
 ## Research files by cooking method
 

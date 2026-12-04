@@ -30,7 +30,9 @@ Target internal temperature: **135–145 °F (57–63 °C)** — medium-rare, pu
 
 ## Styckesprofil
 
-Ankbröst är ett mörkt, rikt snitt med ett tjockt lager subcutant fett under ett inristat skinn. Till skillnad från kycklingbröst tillagas ankbröst bäst till medium-rare (57–63 °C), där köttet förblir rosa och saftigt. Ugnsstekning efter initial pannsearing: ugn vid 180–200 °C i 6–10 minuter. Innertemperatur: 57–60 °C. Eftertillagning: 3–4 °C.
+Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att fettlagret under skinnet ska smältas ut utan att köttet torkar, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

@@ -18,9 +18,7 @@ Target internal temperatures (pan sear):
 
 ## Styckesprofil
 
-Fläskfilé (*svinemørbrad* / *Schweinefilet* / *solomillo de cerdo*) grillas idealiskt hel vid hög direkt värme (230–250 °C), 2–3 minuter per sida för en karameliserad yta och sedan indirekt avslutning.
-
-Pensla med olja och marinad innan grillning. Tillagningstid: 12–15 minuter totalt. Innertemperatur: **63 °C (145 °F)** USDA (med 3 min vila); **68 °C** för lite rosa mitt. Eftertillagning: 2–3 °C. Sond insatt längsvis in till mitten av filén. Vila 5 minuter täckt.
+Fläskfilén steks idealiskt hel vid hög direkt värme: en het panna ger karamelliserad yta på några minuter per sida, och sedan får den gå klart på svagare värme eller i ugn. Pensla med olja och krydda före stekning, och ös filén med smöret i pannan mot slutet. Mät längs filéns mitt, låt den vila täckt och skär den i tjocka skivor.
 
 ## Source recipes
 

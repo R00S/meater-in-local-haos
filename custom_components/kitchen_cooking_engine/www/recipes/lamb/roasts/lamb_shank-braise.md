@@ -31,9 +31,7 @@ Target internal temperature: **82–88 °C (180–190 °F)** for fall-off-the-bo
 
 ## Styckesprofil
 
-Lammlägg (underbenet, bak eller fram) är ett av de mest uppskattade braiseringsnittten i världen. Den täta bindväven, benmärgen och de rika muskelfibrerna omvandlas genom 2–3 timmars fuktig värme till fall-från-benet-mört, gelatinöst, djupt smakfullt kött. Det är flaggskeppsrätten i medelhavs-, mellanösternsk, nordafrikansk och brittisk festmatlagning.
-
-Innertemperatur: **88–95 °C (190–203 °F)** för fall-från-benet. Eftertillagning: försumbar. Sond in i tjockaste köttmassan, borta från benet. Täckt bräsering: 160–170 °C i ugn 2–3 timmar, eller spissimmer.
+Lammlägget är den klassiska braiseringsdetaljen: tät bindväv, märgben och en köttmassa som blir gelatinöst mör av lång tid i vätska. Bryn lägget runt om, lägg det i en gryta med lök, vitlök, tomat och fond och låt det puttra under lock tills köttet släpper benet. Mät i den tjockaste köttmassan — målet är att bindväven smält — och vänd lägget någon gång så att det blir jämnt tillagat. Skyn reduceras till en blank sås.
 
 ## Source recipes
 

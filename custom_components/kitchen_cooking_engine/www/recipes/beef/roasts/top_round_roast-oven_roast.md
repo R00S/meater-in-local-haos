@@ -40,7 +40,7 @@ noted.
 
 Innanlårstek är en enda plattfibrig, mycket mager muskel, och ugnen passar den just för att den inte behöver några kollagenlösande temperaturer — bara jämn värme till 54–60 °C. Två strategier fungerar: hög start och lägre avslut (200–240 °C för skorpan, sedan 160–190 °C) eller låg och långsam värme hela vägen på 120–130 °C i en till två timmar.
 
-Över cirka 68–70 °C blir innanlåret torrt och kritigt, så marginalen är liten; lägg sonden längs med stekens ände in till mitten. Det finns ingen fettseam att undvika, men den tunna fettkant som finns på ytan ska sonden inte in i. Skiva alltid tvärs över fibern efter vilan — det platta fibermönstret gör skärriktningen till den enskilt viktigaste faktorn för hur mör steken upplevs.
+Går innanlåret för långt blir det torrt och kritigt, så marginalen är liten; lägg sonden längs med stekens ände in till mitten. Det finns ingen fettseam att undvika, men den tunna fettkant som finns på ytan ska sonden inte in i. Skiva alltid tvärs över fibern efter vilan — det platta fibermönstret gör skärriktningen till den enskilt viktigaste faktorn för hur mör steken upplevs.
 
 ## Source recipes
 

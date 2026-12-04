@@ -14,7 +14,7 @@ Whole onions (*Allium cepa*) on the grill are a traditional technique in culture
 
 ## Styckesprofil
 
-Hela lökar (*Allium cepa*) på grillen är en traditionell teknik i kulturer så skilda som Argentina (Mallmanns *cebollas enteras a las brasas*), Mexiko och Japan. Löken placeras direkt på glöden i 30–40 minuter, ytterskinnet förkolnas men insidan mjuknar till en söt, silkeslen massa. Serveras direkt från skalet.
+Hel lök på grill eller glöd är en teknik som finns från Argentina och Mexiko till Indien och Turkiet: skalet lämnas kvar som isolering, ytterlagren förkolnas och insidan ångas till en silkig, syltsöt massa. Hel lök behöver 30–50 minuter på måttlig grillvärme, medan halvor som läggs med snittytan nedåt på gallret får en djupt karamelliserad yta på 15–20 minuter. Lägg löken direkt på glöden eller i indirekt värme beroende på hur mycket yta du vill ha, och vänd den någon gång. Dra hel lök vid 88–95 °C när den är mjuk rakt igenom; mät genom sidan mellan ytterlagren in i mitten.
 
 ## Source recipes
 

@@ -23,6 +23,10 @@ it with cloves. Carryover is modest but deliberate — one US source pulls at **
 the same 140 °F plateau, except the Danish record, which publishes no internal temperature at all
 and judges the ham by whether the glaze has gone golden.
 
+## Styckesprofil
+
+Färdigkokt rökt skinka värms bäst långsamt i ugnen: folie över det mesta av tiden håller den saftig, och den sista tiden utan folie ger glaserad yta. Pensla med senap och ströbröd om du vill ha julskinkans griljering. Mät i den tjockaste delen borta från benet och låt skinkan vila innan den skärs.
+
 ## Source recipes
 
 ### 1. Madens Verden (Holger Rørby Madsen, Denmark) — Glaseret skinke med sennep og brun farin

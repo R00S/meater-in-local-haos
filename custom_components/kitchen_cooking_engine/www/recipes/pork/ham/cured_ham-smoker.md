@@ -21,6 +21,10 @@ surfaces that would otherwise be interior, and the glaze runs down between them.
 small and the sources treat it as such: two pull at 140 °F and one calls 120 °F its finish, and
 none of them is chasing a doneness — they are chasing a surface.
 
+## Styckesprofil
+
+Rökt skinka i rökare ska bara värmas, inte tillagas: den är redan färdig och tar smak av röken på kort tid. Håll kammaren låg och jämn så att ytan inte torkar, och mät i den tjockaste delen borta från benet. Glasyr eller griljering läggs på mot slutet.
+
 ## Source recipes
 
 ### 1. Meat Church (Matt Pittman, US) — Glazed Double Smoked Ham with Apple Cherry Habanero Bourbon Glaze

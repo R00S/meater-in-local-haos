@@ -31,6 +31,10 @@ cooked-through rule of ground meat applies. **Boundary note:** grilled lamb *bur
 named *kofta* preparations have their own cut files (`lamb_burger`, `lamb_kofta`) in this
 dataset; this leaf covers skewered grilled lamb mince as such.
 
+## Styckesprofil
+
+Malet lamm på grillen beter sig annorlunda än nötfärs: fetthalten är högre, dropparna tänder lättare och biffarna krymper mer. Forma biffarna lite tjockare än du vill ha dem och gör en fördjupning i mitten så att de håller formen, och grilla över jämn medelvärme med locket på. Färs måste värmas helt igenom — mät i mitten av biffen, där temperaturen är lägst, och kontrollera att köttsaften är ofärgad. Låt biffarna vila en stund innan de serveras.
+
 ## Source recipes
 
 ### 1. Adana Kebab (Turkish Ground Lamb Kebabs) — Faith Gorsky / An Edible Mosaic

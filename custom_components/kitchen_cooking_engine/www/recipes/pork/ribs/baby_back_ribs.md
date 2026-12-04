@@ -2,7 +2,7 @@
 type: cut
 slug: baby_back_ribs
 name: Baby Back Ribs
-name_sv: Revbensspjäll
+name_sv: Kamben
 name_da: Kamben
 category: pork
 meat: pig
@@ -44,9 +44,7 @@ Target internal temperatures (air fryer):
 
 ## Styckesprofil
 
-Baby back ribs (*loin ribs* / *kamben*) är de övre revbenen från fläskloin-området. De är magrare och mer delikatta än spareribs. Air fryer-metod ger lätt rökigt resultat i 30–40 min vid 180–200 °C med vändning halvvägs.
-
-Innertemperatur: **88–95 °C (190–203 °F)** för fall-från-benet. Eftertillagning: försumbar (fuktig miljö). Sond insatt längs benets längsriktning in till tjockaste köttmassan, borta från benet. Applicera BBQ-sås under de sista 10 minuterna för glasering.
+Kamben sitter högst upp på revbenen, vid kotlettraden, och är de minsta och möraste revbenen på grisen — samma stycke som i amerikansk styckning kallas baby back ribs. De är kortare och har mindre kött än tunna revbensspjäll men blir snabbt möra, och de ska inte förväxlas med dem som sitter längre ner i buken. Kamben blir bäst med kortare tid på låg, indirekt värme än tunna revben.
 
 ## Research files by cooking method
 

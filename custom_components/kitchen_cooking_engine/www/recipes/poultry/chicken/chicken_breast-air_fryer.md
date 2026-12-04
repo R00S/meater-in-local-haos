@@ -28,9 +28,9 @@ The critical technique is achieving an even cross-section: pound the thick end o
 
 ## Styckesprofil
 
-Air frying av kycklingbröst är bland de mest praktiska metoderna för en snabb vardagsrätt. Air fryern cirkulerar mycket varm luft vid 180–200 °C runt brösten och ger en lätt krispig, gyllene yta.
+Air fryer är en liten varmluftsugn med hög lufthastighet. För den här detaljen betyder det att det magra bröstköttet inte får gå över målet, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
 
-Tillagningstid: 18–22 minuter vid 180–200 °C för ett 150–200 g benfritt bröst. Innertemperatur: **74 °C (165 °F)** USDA-minimum. Eftertillagning: 2–3 °C. Sond insatt längsmed bröstets tjockaste del. Vila 5 minuter täckt.
+Förvärm och lägg i ett lager, annars blir ytan ångad i stället för brynt. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

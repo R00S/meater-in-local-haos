@@ -15,7 +15,9 @@ Quail's small size and low fat make it a natural hot-smoking subject in Asian wo
 
 ## Styckesprofil
 
-Vaktelns lilla storlek och låga fett halt gör den till ett naturligt ämne för varmrökning i asiatisk wok- och teröknings-tradition — fågeln röks igenom på 15–20 minuter, långt kortare än rött kött, och det milda köttet tar te-, ris- och sockerrökaromat väl. Rökning passar eftersom den fuktiga, måttliga värmen (i motsats till grillens strålning) tillagar det magra bröstet mjukt samtidigt som det kryddas; den klassiska kinesiska bankettberedningen (茶熏鹌鹑) förkokar före rökning, medan västerländska anpassningar slutför i ugn eller på grill. Den hämtade källan anger tider och ugnstemperatur för slutfasen men ingen innertemperatur.
+Rökning ger låg, jämn värme och rökaromer under lång tid. För den här detaljen betyder det att den lilla fågeln hinner knappt bli varm innan den är klar, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Håll temperaturen stabil och räkna med längre tid än i ugnen. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

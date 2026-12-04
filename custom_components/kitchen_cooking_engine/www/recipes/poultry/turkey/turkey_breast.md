@@ -38,7 +38,7 @@ Turkey breast can be purchased bone-in (half breast on the rib rack, 1.5–2.5 k
 
 ## Styckesprofil
 
-Kalkonbröst kan köpas med ben (halvbröst på revbensstål, 1,5–2,5 kg) eller benfritt (rullat och bundet, 1–2 kg). Båda har dramatiskt lägre fett än mörkt kalkonkött och torkar ut lätt. Ugnsstekning: 160–180 °C i 1,5–2,5 timmar beroende på storlek. Innertemperatur: 74 °C. Eftertillagning: 4–6 °C. Basteras regelbundet.
+Kalkonfilé säljs med ben — halva bröstet på revben — eller benfri och ihoprullad, och båda varianterna är mycket magra. Det gör filén känslig: den torkar snabbt strax över måltemperaturen, och den ihoprullade varianten tillagas jämnare än bröstet med ben. Måltemperatur i appen är 74 °C i den tjockaste delen; ta hellre ut den något tidigare och låt den vila under folie, eftersom eftervärmen fortsätter. Enligt Livsmedelsverket är det för helt kött ytan som avgör säkerheten; innertemperaturen är en smakfråga.
 
 ## Research files by cooking method
 

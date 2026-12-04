@@ -26,7 +26,9 @@ Oven-roasting is the standard North American method for turkey thighs cooked as 
 
 ## Styckesprofil
 
-Kalkontlår (*biceps femoris* och tillhörande muskler i övre benet) är ett mörkt köttstycke med högre fett och bindväv än bröstet. Fettinnehåll ≈ 5–8 % vs ≈ 1–2 % för bröst; det innebär att det tål högre temperaturer och längre tillagning utan att torka ut. Innertemperatur: 80 °C. Eftertillagning: 4–5 °C. Tillagnings tid: 45–60 minuter vid 190–210 °C.
+Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att det feta låret tål att gå en bit över målet utan att torka, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

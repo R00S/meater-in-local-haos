@@ -31,7 +31,9 @@ Target internal temperature: **175–185 °F (79–85 °C)** — well above USDA
 
 ## Styckesprofil
 
-Gåsben är stora, sega, intensivt smakrika snitt rika på bindväv och intramuskulärt fett. Brässering — bryning i fett, sedan tillagning nedsänkt eller delvis nedsänkt i aromatisk vätska — är den idealiska metoden. Innertemperatur: 80–85 °C (mört, faller lätt från benet). Tillagnings tid: 2–3 timmar bräserad.
+Bräsering kombinerar bryning med fuktig värme. För den här detaljen betyder det att bindväven i det stora benet behöver lång tid på låg värme, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Vätskan håller temperaturen under kokpunkten och blir en sås av det som löser sig ur köttet. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

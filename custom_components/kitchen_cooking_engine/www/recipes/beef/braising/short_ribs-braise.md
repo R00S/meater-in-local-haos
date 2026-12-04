@@ -22,7 +22,7 @@ Probe placement for braised short ribs is straightforward but requires inserting
 
 ## Styckesprofil
 
-Brässering är den metod revbenssteken är gjord för: i fuktig värme vid 88–96 °C i tre timmar eller mer hydrolyseras kollagenet till gelatin, fettet smälter ner i vätskan och fibrerna som är sega vid 60 °C blir isärfallande möra. Vätskan håller ytan nära 100 °C samtidigt som mitten långsamt utjämnas — kollagen och fett leder värme dåligt, så en benfast bit tar tid på sig. Det är 30–40 °C över serveringstemperaturen för en biff och möjligt utan uttorkning just för att vätskan ersätter den fukt avdunstningen annars tar. Sätt sonden innan köttet läggs i vätskan: in från den skurna ändan mot mitten av den största muskeldelen, omgiven av magert kött — inte mot benet och inte i en fettficka, som båda läser för lågt.
+Brässering är den metod revbenssteken är gjord för: i fuktig värme strax under kokpunkten i tre timmar eller mer hydrolyseras kollagenet till gelatin, fettet smälter ner i vätskan och de sega fibrerna blir isärfallande möra. Vätskan håller ytan nära 100 °C samtidigt som mitten långsamt utjämnas — kollagen och fett leder värme dåligt, så en benfast bit tar tid på sig. Det är 30–40 °C över serveringstemperaturen för en biff och möjligt utan uttorkning just för att vätskan ersätter den fukt avdunstningen annars tar. Sätt sonden innan köttet läggs i vätskan: in från den skurna ändan mot mitten av den största muskeldelen, omgiven av magert kött — inte mot benet och inte i en fettficka, som båda läser för lågt.
 
 ## Source recipes
 

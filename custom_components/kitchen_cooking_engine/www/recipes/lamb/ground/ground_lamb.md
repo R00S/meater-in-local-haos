@@ -42,11 +42,11 @@ Ground (minced) lamb is used in countless traditions — from Middle Eastern kib
 
 **Temperature targets**: USDA safe internal for ground meats is **71 °C / 160 °F** — the value registered in this file's frontmatter and in `cooking_data.py`. (The earlier claim here of "74 °C (165 °F) for food-safe ground lamb" contradicted both and has been corrected 2026-10-24.) The single measured source in this collection cooks its keema filling to **72 °C / 161 °F**, just above the safe line. No fetched source treats ground lamb as a pink-cooking meat; `well_done` (71 °C target) is the only doneness target supported by evidence.
 
+Livsmedelsverket recommends 70 °C core temperature for köttfärs ([köttfärs](https://www.livsmedelsverket.se/matvanor-halsa--miljo/matsvinn/svinnkoll/kottfars)); USDA's 71 °C is the American figure recorded above.
+
 ## Styckesprofil
 
-Malet lamm används i otaliga traditioner — kibbeh, merguez, moussaka, keema, köfte. Pannstekning kräver fullständig genomkokning. Det höga fettinnehållet i malet lamm (15–25 %) gör beredningen mer smakrik och fuktig men ökar stänk i pannan.
-
-Tillagning tills köttet är helt genomstekt och lätt brynnat. Innertemperatur: **71 °C (160 °F)** enligt USDA för malet kött (det tidigare påstådda 72–75 °C stämde inte med filens eget data och rättades 2026-10-24). Eftertillagning: 2–3 °C. Sond in i tjockaste delen av biff eller köttfärsklump. Gäller för alla former av malet lamm (löst, biffar, köfte).
+Lammfärs mals oftast på bog och hals och har därför högre fetthalt än nötfärs, vilket ger saftiga biffar men också mer fett i pannan. I Sverige används den till köfte, kibbeh, moussaka och lammburgare, och malet lamm är vanligt i merguez och i grytor från Mellanöstern och Nordafrika. Färs är den enda lammdetaljen där hela köttet måste värmas igenom — ytan räcker inte — och Livsmedelsverket rekommenderar 70 °C innertemperatur för köttfärs. Mät i mitten av biffen eller i färsklumpen och räkna med att temperaturen stiger en aning efter att pannan lämnats.
 
 ## Research files by cooking method
 

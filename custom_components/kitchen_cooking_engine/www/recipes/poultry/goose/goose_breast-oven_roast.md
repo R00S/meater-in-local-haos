@@ -28,7 +28,9 @@ Target internal temperature: **145–155 °F (63–68 °C)** — medium; pull at
 
 ## Styckesprofil
 
-Gåsbröst är ett rikt, djupt smakrikt mörkt kött med ett kraftigt fettlager, liknande ankbröst i karaktär men större och mer uttalad smak. Liksom ankbröst serveras det ofta medium-rare. Ugnsstekning efter pannsearing: ugn vid 180 °C i 8–12 minuter. Innertemperatur: 57–63 °C. Eftertillagning: 3–5 °C.
+Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att det tjocka fettlagret ska smältas ut utan att det mörka köttet torkar, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

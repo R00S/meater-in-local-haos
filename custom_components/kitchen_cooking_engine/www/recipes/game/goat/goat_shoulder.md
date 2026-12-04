@@ -39,9 +39,7 @@ Goat shoulder (Swedish *getskuldra* / *getbog*) is the upper foreleg — heavily
 
 ## Styckesprofil
 
-Getaxel (*getskuldra* / *getbog*, svenska) är den övre frambenet — hårt arbetat, tätt med kollagen och intramuskulärt fett. Som lammaxeln är det ett quintessentiellt lågt-och-långsamt-snitt: för segt att äta om det tillagas till medium-rare, men förvandlat av lång, fuktig tillagning till gaffelömt, gelatin-rikt kött.
-
-Innertemperaturen är nödvändig men otillräcklig: snittet behöver tid vid 88–93 °C i 2–3 timmar efter att ha nått den temperaturen. Sond horisontellt genom den tjockaste delen av muskeln, borta från ben eller stora bindvävsark. Innertemperatur: **88–93 °C** (190–199 °F). Eftertillagning: försumbar.
+Getskuldra är den övre framdelen med skulderbladet, hårt arbetad och rik på kollagen och intramuskulärt fett. Som lammbogen är den för seg att äta som stek till medium-rare men förvandlas av lång, fuktig värme till gaffelmör, gelatinrik mat. Bräsera eller ugnsstek den lågt med vätska i formen tills köttet lättar från benet. Sonden behövs men räcker inte: detaljen kräver tid efter att den nått temperaturen, och sonden sätts i den tjockaste muskeldelen borta från ben och stora bindvävsark.
 
 ## Research files by cooking method
 

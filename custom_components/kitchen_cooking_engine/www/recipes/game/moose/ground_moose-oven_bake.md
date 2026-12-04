@@ -28,6 +28,10 @@ because ground meat has no surface-only safety margin, and records the 150 °F i
 divergence rather than adopting it. The two Nordic records publish no internal temperature at
 all.
 
+## Styckesprofil
+
+Älgfärs i ugn används till köttfärslimpa, pannbiff i form eller gratänger och behöver fett och vätska i smeten för att inte bli torr. Blanda färsen med ströbröd och grädde eller mjölk, forma och baka tills den är genomstekt. Mät i mitten av formen — ytan blir brun långt innan färsen är klar.
+
 ## Source recipes
 
 ### 1. All-About-Moose.com (Canada) — Yummiest of Moose Meatloaf

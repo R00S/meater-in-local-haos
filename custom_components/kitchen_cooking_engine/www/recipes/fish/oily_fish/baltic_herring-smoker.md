@@ -15,7 +15,7 @@ Smoking Baltic herring (strömming) has its own Swedish name: the product is *b�
 
 ## Styckesprofil
 
-Varmrökt strömming har ett eget svenskt namn: *böckling* (namnet är lånat från nederländska, "liten bock"). Större strömming är det traditionella valet för rökning — små sommarströmmingar steks i stället. Rökningen är framför allt smakförhöjande och konserverande: svensk matkulturdokumentation anger kallrökning vid ca 20 °C i 8–10 dagar (äldsta metoden) och varmrökning vid 75–85 °C under några timmar, i båda fallen kombinerat med saltning eller torkning; estniskt arkiv anger 70–80 °C under några timmar efter 10% saltlake och torkning, och ryskt recept skiljer kallrökning (35–45 °C, 2 h) från varmrökning (90–110 °C, 30 min). Varmrökning koagulerar proteinet och ger fisken kokt karaktär. Ingen hämtad källa anger innertemperatur för fisken; process-temperaturerna är källornas egna angivna rökningstemperaturer.
+Varmrökt strömming heter **böckling** — ordet är inlånat från nederländskan och betyder "liten bock" — och till rökning väljs de större sommarfiskarna; de små äts hellre stekta. Fisken saltas lätt eller vattnas ur om den är saltsaltad, hängs eller läggs på galler och får rökas tills skinnet är fast och köttet ljust och saftigt. Ät böcklingen varm med potatis eller kall på knäckebröd; den håller sig bara några dagar i kyl.
 
 ## Source recipes
 

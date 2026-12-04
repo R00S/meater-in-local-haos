@@ -2,7 +2,7 @@
 type: cut
 slug: flat_iron
 name: Flat Iron Steak
-name_sv: Flat Iron
+name_sv: Fjäderbladsbog
 name_da: Flat iron-steak
 category: beef
 meat: cow
@@ -75,7 +75,7 @@ The flat iron steak is taken from the infraspinatus muscle of the beef shoulder 
 
 ## Styckesprofil
 
-Flat Iron är den engelska handelsbeteckningen på den styckdetalj som Svenskt Kött kallar **fjäderbladsbog** och som i svenska butiker ofta säljs som **luffarbiff**. Detaljen sitter på skulderbladet och består av muskeln *infraspinatus*; den avlånga, platta biten delas längs den grova sena som löper genom mitten, och de två senfria halvorna är det som i USA kallas flat iron steak. Eftersom muskeln arbetar förhållandevis lite är den påfallande mör — mörheten brukar jämföras med filé — samtidigt som det tätt insprängda fettet ger kraftigare nötssmak än de flesta andra framdelsdetaljer. Biffarna väger vanligen 200–350 g och är 2–3 cm tjocka, och de passar lika bra på grill som i panna eller ugn. Skär bort eventuella senrester före tillagning; de drar ihop sig och gör skivorna sega. Innertemperatur: 54–57 °C medium-rare.
+Fjäderbladsbog, i svenska butiker ofta såld som **luffarbiff** och internationellt känd som *flat iron steak*, sitter på skulderbladet och består av muskeln *infraspinatus*. Den avlånga, platta biten delas längs den grova sena som löper genom mitten, och de två senfria halvorna är det som i USA säljs som flat iron steak. Eftersom muskeln arbetar förhållandevis lite är den påfallande mör — mörheten brukar jämföras med filé — samtidigt som det tätt insprängda fettet ger kraftigare nötssmak än de flesta andra framdelsdetaljer. Biffarna väger vanligen 200–350 g och är 2–3 cm tjocka, och de passar lika bra på grill som i panna eller ugn. Skär bort eventuella senrester före tillagning; de drar ihop sig och gör skivorna sega. Innertemperatur: 54–57 °C medium-rare.
 
 ## Research files by cooking method
 

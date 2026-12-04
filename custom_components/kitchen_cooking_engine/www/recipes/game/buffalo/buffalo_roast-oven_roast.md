@@ -26,6 +26,10 @@ in this cut's corpus, and the sources say so in numbers — one measures a **10 
 135 °F) over a 20-minute rest, another runs a two-stage oven (roast at 225 °F to 110 °F, then
 450 °F to 130 °F) that does its final climb in the oven rather than on the bench.
 
+## Styckesprofil
+
+Ugnsstekt buffelstek kräver låg ugn och en premiumdel som revben eller rostlock, eftersom det nästan inte finns något fett som skyddar. Salta i god tid, bryn ytan i het panna och låt steken gå färdigt på låg värme; lite vätska i formen hjälper mot uttorkning. Vila länge efteråt — eftervärmningen är stor i en hel stek.
+
 ## Source recipes
 
 ### 1. Bison Basics (US) — Roast Bison Sirloin Tip

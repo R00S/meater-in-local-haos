@@ -15,7 +15,7 @@ Hanger steak over live charcoal adds an important dimension to this already inte
 
 ## Styckesprofil
 
-Över levande träkol kommer njurtappens grova fibrer och kraftiga smak bäst till sin rätt: glöden ger hög strålningsvärme och rök, och fett och köttsaft som droppar ner förångas och lägger en rökig, mineralisk ton ovanpå den söta, viltiga nötsmaken. Grilla de platta bitarna 2–3 minuter per sida över direkt glöd — detaljen är tunn och blir klar snabbt — och håll en indirekt zon ledig eftersom fettdropparna gärna flammar upp. Dela den längs hinnan efter vilan om senan sitter kvar, och skär tvärs fibrerna. Eftervärmen över glöd är 2–3 °C, så dra strax under målet. Innertemperatur: 52–57 °C medium-rare (mål 54 °C).
+Över levande träkol kommer njurtappens grova fibrer och kraftiga smak bäst till sin rätt: glöden ger hög strålningsvärme och rök, och fett och köttsaft som droppar ner förångas och lägger en rökig, mineralisk ton ovanpå den söta, viltiga nötsmaken. Grilla de platta bitarna 2–3 minuter per sida över direkt glöd — detaljen är tunn och blir klar snabbt — och håll en indirekt zon ledig eftersom fettdropparna gärna flammar upp. Dela den längs hinnan efter vilan om senan sitter kvar, och skär tvärs fibrerna. Eftervärmen över glöd är 5–7 °C, så dra strax under målet. Innertemperatur: 52–57 °C medium-rare (mål 54 °C).
 
 ## Source recipes
 

@@ -19,9 +19,7 @@ Target internal temperatures (air fryer):
 
 ## Styckesprofil
 
-Baby back ribs (även kallad *loin ribs* eller *kamben* på danska; *Rippchen* tyska) är de övre revbenen från fläskloin-området — magrare, mer krökta och mindre än spareribs. I air fryer ger den höghastighets varma luften ett lätt rökigt resultat i 30–40 minuter vid 180–200 °C.
-
-Innertemperatur: **88–95 °C (190–203 °F)** för fall-från-benet (USDA-standard för revben). Eftertillagning: försumbar. Sond insatt horisontellt längs benets längsriktning in till mitten av köttmassan, borta från benet.
+Airfryern fungerar för kamben eftersom de är så pass små och möra: den heta, cirkulerande luften ger ytan färg samtidigt som köttet blir genomstekt på kort tid. Lägg dem i ett lager, pensla med glasyr och vänd dem en gång. Vill du ha extra mört kött kan de förkokas eller ångas först.
 
 ## Source recipes
 

@@ -25,6 +25,10 @@ rows and the most useful disagreement in the leaf. Carryover is a couple of degr
 short rest: the patty is thin and the pan is hot, so the gradient inside is steep and
 short-lived.
 
+## Styckesprofil
+
+Buffelburgare i panna steks på hög värme i lite fett; lägg inte för många åt gången, då sjunker temperaturen och biffen kokar i stället för att brynas. Vänd en gång och låt den vila kort på tallrik. Den magra färsen behöver bindemedel för att inte smula sönder.
+
 ## Source recipes
 
 ### 1. Amanda's Cookin' (Chef Antoine Davis, US) — Buffalo Burger (skillet)

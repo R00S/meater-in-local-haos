@@ -30,7 +30,9 @@ The MEATER probe is placed in the thigh, from the cavity side, directed towards 
 
 ## Styckesprofil
 
-Ugnsstekning är den vanligaste metoden för hel kyckling världen över och bäst lämpad för att producera det gyllenbruna, knapriga skinnet som de flesta recept siktar på. Ugnen omger fågeln med cirkulerande varm luft. Innertemperatur: 74 °C (bröst), 80 °C (lår). Eftertillagning: 4–6 °C för hel fågel. Tillagnings tid: 1–1,5 timmar vid 190–210 °C.
+Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att bröst och lår vill olika mycket, så temperaturen mäts i den långsammaste delen, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

@@ -15,9 +15,7 @@ Shrimp (called prawns in British, Australian, and much of Asian-English usage) a
 
 ## Styckesprofil
 
-Räkor (kallade *prawns* i brittisk, australiensisk och stor del av asiatisk-engelsk användning) är de mest konsumerade skaldjuren globalt; de arter som vanligast används för pannstekning inkluderar tigergarnaler (*Penaeus monodon*), vitbensräkor (*Litopenaeus vannamei*), prickräkor (*Pandalus platyceros*) och gulfräkor (*Farfantepenaeus aztecus*).
-
-Det ätliga köttet är svansmuskeln, som drar ihop sig snabbt under värme och curlar svansen från den karakteristiska C-formen hos en levande räka till en tightare O-form när de är genomkokta. Pannstekning över hög värme producerar en karameliserad yta på de naturliga sockerarterna i skalet eller köttet, och i skal-på-beredningar fungerar skalet som ett skyddslager. Proteinet i räkor börjar denaturera runt 50 °C och är fullständigt satt vid 60 °C; det kulinariska fönstret för fuktiga, möra räkor är extremt smalt — typiskt 3–4 minuter total tillagningstid för medelstora räkor i en mycket het panna. Eftertillagning: 2–3 °C. Innertemperatur: 60 °C (USDA 63 °C).
+Räkor är färdiga på ett par minuter i en het panna, och det är hela utmaningen: svansmuskeln drar ihop sig snabbt, kröker sig till en tydlig C och går från genomskinlig till fast och vit nästan direkt. Pannstekning på hög värme ger en karamelliserad yta på de naturliga sockerarterna, och i skal-på-rätter skyddar skalet köttet och ger smak åt fettet. Håll räkorna torra och lägg dem i ett lager, inte på hög — ångar de blir de gummiga. Ta dem av värmen när de är fasta och ogenomskinliga rakt igenom; eftervärmen är 2–3 °C, så hellre en aning tidigt.
 
 ## Source recipes
 

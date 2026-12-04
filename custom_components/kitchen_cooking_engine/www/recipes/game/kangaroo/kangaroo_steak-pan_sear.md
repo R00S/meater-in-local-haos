@@ -26,6 +26,10 @@ side) and judge by feel. That 50–52 °C figure is also *below* the 52–57 °C
 calls medium-rare, which is a real discrepancy worth recording rather than reconciling by fiat:
 Australian kangaroo guidance pulls lower than the project's generic game bands.
 
+## Styckesprofil
+
+Pan searing passar kängurubiffen eftersom gjutjärnspannan ger en het, jämn yta: biffen ska ligga still tills den släpper och bara vändas en gång. Håll temperaturen hög och tiden kort och ös den med smör de sista sekunderna. Ta av den tidigt och låt den vila — det magra köttet straffar varje extra minut.
+
 ## Source recipes
 
 ### 1. HelloFresh Australia — How to cook kangaroo steak

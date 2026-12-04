@@ -27,18 +27,7 @@ the tray with white wine at the end. No source in this leaf publishes an interna
 
 ## Styckesprofil
 
-Ugnen är där *secreto* slutar vara en biff och blir en stek: de tre hämtade källorna använder
-alla tjockare bitar än planchabladet i pan_sear-bladet — de spanska ugnsformerna använder 1 kg
-skuret i 3–4 bitar (cirka 250–330 g vardera), och den japanska källan fjärilar upp snittet och
-bygger om det som en uppbunden roulade — och ger dem sedan 50–60 minuters torrvärme vid
-180–200 °C. Det är en helt annan slutpunkt än tvåminutersplanchan: varje källa i materialet
-landar köttet väl genomstekt, bedömt på färg ("gyllene men inte bränt") och genom att skära i
-det tjockaste stycket — aldrig med sond. De spanska källorna lägger köttet på en säng av
-potatis och lök som gör rostningens termiska arbete — den lyfter secreto från plåten, fångar
-det renderade fettet och skyddar de tunna bukkantarna — och en av dem deglaserar plåten med
-öl. Den japanska källan fyller i stället det uppskurna bladet med juliennade grönsaker och
-jamón ibérico, binder det och rostar det i ny geometri, med vindeglasering sist. Ingen källa i
-detta blad anger innertemperatur.
+Ugnen är där seketo slutar vara en biff och blir en stek: källorna använder tjockare bitar — skurna i stora stycken eller uppbundna som en roulade — och ger dem torr värme tills fettet renderat och ytan karamelliserat. Det är en helt annan slutpunkt än den tunna planchasteken: här får biten tid att bli genomvarm utan att torka. Låt den vila och skär den i skivor.
 
 ## Source recipes
 

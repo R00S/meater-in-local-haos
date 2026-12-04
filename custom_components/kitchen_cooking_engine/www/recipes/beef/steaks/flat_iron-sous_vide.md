@@ -18,7 +18,7 @@ The flat iron steak, from the infraspinatus of the shoulder blade, is exceptiona
 
 ## Styckesprofil
 
-Sous vide passar fjäderbladsbogen (flat iron/luffarbiff) eftersom den jämna, tunna biten snabbt får samma temperatur som vattnet, och eftersom den är så mör blir resultatet mört utan att tappa saftighet under ett par timmar i bad. Lägg biffarna i påsen med lite fett och örter och håll 55–57 °C i 1–4 timmar; längre badtid än så börjar den redan möra strukturen kännas lös. Under själva badet kan sonden inte sitta i köttet — vattentemperaturen är måltemperaturen — men efter badet kan sonden bekräfta innertemperaturen innan den korta avslutningen i het panna. Avslutningen tillför 2–4 °C på ytan medan kärnan stannar på badtemperaturen. Innertemperatur: 54–57 °C medium-rare.
+Sous vide passar fjäderbladsbogen (flat iron/luffarbiff) eftersom den jämna, tunna biten snabbt får samma temperatur som vattnet, och eftersom den är så mör blir resultatet mört utan att tappa saftighet under ett par timmar i bad. Lägg biffarna i påsen med lite fett och örter och håll 55–57 °C i 1–4 timmar; längre badtid än så börjar den redan möra strukturen kännas lös. Under själva badet kan sonden inte sitta i köttet — vattentemperaturen är måltemperaturen — men efter badet kan sonden bekräfta innertemperaturen innan den korta avslutningen i het panna. Avslutningen tillför 2–4 °C på ytan medan kärnan stannar på badtemperaturen. Innertemperatur: 57 °C, det vill säga övre kanten av medium-rare.
 
 ## Source recipes
 

@@ -46,7 +46,7 @@ Eggplant (*Solanum melongena*; UK aubergine) achieves its most dramatic transfor
 
 ## Styckesprofil
 
-Aubergine (*Solanum melongena*) uppnår sin mest dramatiska transformation på levande låga eller riktigt het grill. Ytterskinnet förkolnas till ett sprött svart skal, insidan smälter till rökig, silkeslen pasta. Grilla hel direkt på flamman i 20–30 minuter, vändandes regelbundet.
+Aubergine är den mörkt violetta frukten av spanskpepparsläktingen *Solanum melongena* och säljs i svensk butik året runt, mest importerad från Holland och Spanien men också svenskodlad i växthus under sommaren. Fruktköttet är uppbyggt av luftfyllda celler kring en kärna med frön, och rå suger det åt sig fett aggressivt — därför saltar och pressar man den ofta en stund före stekning, så att vatten dras ut och cellerna faller ihop. Vid tillagning kollapsar cellväggarna och texturen blir silkig, nästan krämig. I svenskt kök går den i moussaka, ratatouille, ugnsrostade grönsaksfat och i baba ganoush, och den är godast när den får rejält med färg. Skalet är ätbart men blir bittert om det bränns hårt.
 
 ## Research files by cooking method
 

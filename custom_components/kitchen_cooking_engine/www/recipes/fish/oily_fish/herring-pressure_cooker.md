@@ -15,7 +15,7 @@ Pressure cooking herring is done for one reason above all: to soften bone. A sea
 
 ## Styckesprofil
 
-Tryckkokning av sill görs framför allt för att mjuka upp benen. En sluten kokare håller innehållet över den atmosfäriska kokpunkten, så de små benen och ryggradens kollagen bryts ner mycket snabbare än i en öppen gryta, och en fisk som är besvärlig att äta med ben blir mjuk och skedbar. De hämtade källorna visar fyra nationella traditioner med metoden för fyra olika syften: en japansk kryddad tryckkokning (煮付け) som mjukar upp de fina benen men lämnar de grövre fasta; en rysk konservering i tryckkokare (консервы в скороварке) där fisken benas ur först och processas för hållbarhet; en koreansk "konservstil" i tryckkokare (압력밥솥 통조림) som blir klar på 15 minuter till veckans banchan; och en amerikansk västkusttradition med hemkonservering av stillahavssill på 12 oz-glas. Ingen av de fyra anger innertemperatur, och ingen sådan antas här.
+Tryckkokning av sill görs av en enda anledning: att mjuka upp benen. I en sluten kokare stiger temperaturen över vattnets kokpunkt, så de små benen och ryggradens kollagen bryts ned långt snabbare än i en öppen gryta, och fisken kan ätas med benen kvar. Metoden kräver vätska och kort tid — sillen är liten, och tryckkokarens övertryck gör att den lätt blir överkokt om man lämnar den för länge.
 
 ## Source recipes
 

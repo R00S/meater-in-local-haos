@@ -13,6 +13,10 @@ cut_type: Buffalo
 
 Grill heat is the reference method for this cut in its home continent, and the fetched sources are unanimous about why: a ground patty has no fat cap and no connective tissue to protect it, so the only variables are patty thickness, fire temperature and how long you leave it. The patty is built from lean ground bison — the Traeger recipe names **94 % lean** explicitly — and two of the four sources bind it before it ever reaches the grate, one with egg and panko, which is a structural fix rather than a flavour one: lean bison mince has so little fat that a bare patty can crumble on the turn. Carryover is small but real and both numeric sources measure it: the meat is thin, the fire is hot, and the observed rise is a few degrees over a short rest, which is why one source deliberately pulls early and lets the rest finish the job. The method's characteristic failure is not burning but drying — the fire is the least forgiving place for a meat with this little internal fat.
 
+## Styckesprofil
+
+Buffelburgare över direkt glöd: forma 1,5–2 cm tjocka biffar med en grop i mitten, pensla lätt med olja och grilla några minuter per sida. Vattenbuffel är mager, så ytan bryns snabbt medan insidan lätt blir torr — vänd en gång och ta av tidigt. Malet kött ska vara genomstekt.
+
 ## Source recipes
 
 ### 1. Simply Whisked (Melissa Belanger, US) — Grilled Bison Burgers

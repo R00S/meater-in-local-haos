@@ -35,3 +35,8 @@ Searches for “mackerel slow cooker recipe,” “slow cooker mackerel fillets,
 ## Summary
 
 The strongest accessible recipe lead uses a slow cooker for tomato sauce but grills the mackerel separately. Because method assignment is to the cut’s actual cook stage, it is not evidence for a mackerel × slow_cooker leaf. Search remains a documented negative result, not a claim of impossibility.
+
+## Styckesprofil
+
+Slow cooker passar egentligen bättre för kött än för makrill; den långa, fuktiga värmen gör att den möra fisken faller sönder helt. Vill du ändå använda den, lägg fisken i en form ovanpå en bädd av grönsaker, håll tiden kort och ta upp filéerna så snart de är ogenomskinliga.
+

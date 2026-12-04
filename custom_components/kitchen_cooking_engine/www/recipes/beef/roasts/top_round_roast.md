@@ -74,7 +74,7 @@ slicing direction the primary determinant of tenderness in the finished roast.
 
 Innanlårstek är en stek från innanlåret — muskeln på insidan av baklåret, som i brittisk och amerikansk styckning kallas topside respektive top round. Det är samma muskel som i skivad form säljs som lövbiff: mild, rund nötsmak, korta parallella fibrer och ingen hinnbildning.
 
-Innanlår är ett av de magraste styckena på djuret, med lite marmorering och lågt bindvävsinnehåll. Det tål därför inte hög värme: över cirka 68 °C drar fibrerna ihop sig och steken blir torr och kritig, medan jämn ugnsvärme kring 120–160 °C ger en rosa, saftig kärna utan att köttet behöver bräseras. Skär alltid tvärs över muskeltrådarna — fiberriktningen är avgörande för hur mör steken känns. Sonden sticks in från stekens ände mot mitten, och eftervärmningen är 3–5 °C.
+Innanlår är ett av de magraste styckena på djuret, med lite marmorering och lågt bindvävsinnehåll. Det tål därför inte hög värme: blir den för varm drar fibrerna ihop sig och steken blir torr och kritig, medan jämn, låg ugnsvärme ger en rosa, saftig kärna utan att köttet behöver bräseras. Skär alltid tvärs över muskeltrådarna — fiberriktningen är avgörande för hur mör steken känns. Sonden sticks in från stekens ände mot mitten, och eftervärmningen är omkring 5 °C.
 
 ## Research files by cooking method
 
