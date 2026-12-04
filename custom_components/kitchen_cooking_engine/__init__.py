@@ -1,7 +1,7 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.4.7 - Swedish group names for every cut type; the generated panel left the repo
+Last Change: v0.10.4.8 - The generator is imported and run off the event loop
 
 A HACS-compatible integration that provides guided cooking functionality
 for Home Assistant, working with any temperature sensor.
@@ -179,7 +179,7 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.10.4.7"
+__version__ = "0.10.4.8"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"
@@ -318,11 +318,15 @@ async def _async_regenerate_frontend_data(hass: HomeAssistant) -> bool:
     eliminating discrepancies between frontend and backend.
     """
     try:
-        # Import the generator module
-        from .generate_frontend_data import regenerate_panel
-        
-        # Run in executor to avoid blocking the event loop
-        result = await hass.async_add_executor_job(regenerate_panel)
+        # Import *and* run inside the executor: the generator reads
+        # catalog_metadata.json at import time and reads the whole recipe tree when
+        # it rebuilds the panel, so neither may happen on the event loop.
+        def _regenerate() -> bool:
+            from .generate_frontend_data import regenerate_panel
+
+            return regenerate_panel()
+
+        result = await hass.async_add_executor_job(_regenerate)
         
         if result:
             _LOGGER.info("Kitchen Cooking Engine: Frontend data regenerated from backend")

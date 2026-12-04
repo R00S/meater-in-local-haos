@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.4.7 - Swedish group names for every cut type; the generated panel left the repo
+Last Change: v0.10.4.8 - The generator is imported and run off the event loop
 """
 
 DOMAIN = "kitchen_cooking_engine"
