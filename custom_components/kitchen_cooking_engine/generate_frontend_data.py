@@ -952,7 +952,6 @@ def generate_js_data():
     ai_cuisine_to_region = {}
     ai_cuisine_regions = []
     ai_cuisine_descriptions = {}
-    ai_ingredient_categories = {}
     ai_category_labels = {}
     ai_category_labels_sv = {}
     ai_category_labels_da = {}
@@ -973,14 +972,20 @@ def generate_js_data():
         
         ai_cooking_styles = ai_data_module.COOKING_STYLES
         ai_ingredients = ai_data_module.COMMON_INGREDIENTS
-        ai_ingredient_categories = getattr(ai_data_module, 'INGREDIENT_CATEGORIES', {})
         ai_category_labels = getattr(ai_data_module, 'CATEGORY_LABELS', {})
         ai_category_labels_sv = getattr(ai_data_module, 'CATEGORY_LABELS_SV', {})
         ai_category_labels_da = getattr(ai_data_module, 'CATEGORY_LABELS_DA', {})
         ai_category_order = getattr(ai_data_module, 'CATEGORY_ORDER', [])
         ai_assumed_staples = getattr(ai_data_module, 'ASSUMED_STAPLES', [])
         ai_assumed_staples_sv = getattr(ai_data_module, 'ASSUMED_STAPLES_SV', [])
-        ai_ingredient_names_sv = getattr(ai_data_module, 'INGREDIENT_NAMES_SV', {})
+        # Swedish names travel with the common ingredients themselves; this table is
+        # only the id → name projection the panel reads.
+        ai_ingredient_names_sv = {
+            item["id"]: item["name_sv"]
+            for items in ai_ingredients.values()
+            for item in items
+            if item.get("name_sv")
+        }
         ai_protein_to_subcat = getattr(ai_data_module, 'PROTEIN_TO_SUBCAT', {})
         ai_generic_protein_ids = sorted(getattr(ai_data_module, 'GENERIC_PROTEIN_IDS', set()))
     except Exception as e:
@@ -1004,27 +1009,6 @@ def generate_js_data():
     else:
         print("  Cuisines: no www/cuisines/*.md files found — AI_CUISINE_INGREDIENTS will be empty")
 
-    # Enrich cuisine ingredients with category from INGREDIENT_CATEGORIES map
-    # (only for legacy entries without a cat field already set by build_cuisine_data)
-    if ai_ingredient_categories:
-        enriched_cuisine = {}
-        for cuisine_id, ings in ai_cuisine_ingredients.items():
-            enriched = []
-            for ing in ings:
-                # Skip enrichment if cat is already set (e.g. from KCE:CUISINE file)
-                if "cat" in ing:
-                    enriched.append(ing)
-                    continue
-                cat = ai_ingredient_categories.get(ing["id"], "s")  # default to spices
-                item = {"id": ing["id"], "name": ing["name"], "cat": cat}
-                if "grade" in ing:
-                    item["grade"] = ing["grade"]
-                if "rating" in ing:
-                    item["rating"] = ing["rating"]
-                enriched.append(item)
-            enriched_cuisine[cuisine_id] = enriched
-        ai_cuisine_ingredients = enriched_cuisine
-
     # Build AI_COMMON_INGREDIENTS — a flat array with {id, name, cat, featured} per item.
     # Maps the category-dict structure of COMMON_INGREDIENTS into category codes used by the UI.
     # Note: these items have no grade/rating (they are not cuisine-specific).
@@ -1043,9 +1027,11 @@ def generate_js_data():
                 enriched_item = {
                     "id": ing["id"],
                     "name": ing["name"],
-                    "cat": ai_ingredient_categories.get(ing["id"], cat_code),
+                    "cat": cat_code,
                     "featured": ing.get("featured", True),
                 }
+                if ing.get("name_sv"):
+                    enriched_item["name_sv"] = ing["name_sv"]
                 ai_common_ingredients_flat.append(enriched_item)
 
     # Load measurement systems from measurements.py

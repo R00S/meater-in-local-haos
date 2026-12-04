@@ -6278,13 +6278,14 @@ class KitchenCookingPanel extends LitElement {
   _ingDisplayName(ingredient) {
     if (!ingredient || typeof ingredient === 'string') return ingredient || '';
     if (this._language === 'sv') {
-      // Check AI_INGREDIENT_NAMES_SV lookup table first
-      if (ingredient.id && typeof AI_INGREDIENT_NAMES_SV !== 'undefined') {
+      // The ingredient's own name_sv (from the cuisine/cut file) always wins; the
+      // generated lookup table is only a fallback for ids that carry no translation.
+      if (!ingredient.name_sv && ingredient.id && typeof AI_INGREDIENT_NAMES_SV !== 'undefined') {
         const sv = AI_INGREDIENT_NAMES_SV[ingredient.id];
         if (sv) return sv;
       }
     } else if (this._language === 'da') {
-      if (ingredient.id && typeof AI_INGREDIENT_NAMES_DA !== 'undefined') {
+      if (!ingredient.name_da && ingredient.id && typeof AI_INGREDIENT_NAMES_DA !== 'undefined') {
         const da = AI_INGREDIENT_NAMES_DA[ingredient.id];
         if (da) return da;
       }

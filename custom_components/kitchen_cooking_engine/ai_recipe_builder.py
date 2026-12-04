@@ -142,49 +142,6 @@ class AIRecipeDetail:
     prep_time_minutes: int = 0
 
 
-# Common ingredients database for UI selection
-COMMON_INGREDIENTS = [
-    # Proteins
-    Ingredient("chicken_breast", "Chicken Breast", IngredientCategory.PROTEINS),
-    Ingredient("chicken_thigh", "Chicken Thighs", IngredientCategory.PROTEINS),
-    Ingredient("ground_beef", "Ground Beef", IngredientCategory.PROTEINS),
-    Ingredient("steak", "Steak (Beef)", IngredientCategory.PROTEINS),
-    Ingredient("pork_chop", "Pork Chops", IngredientCategory.PROTEINS),
-    Ingredient("salmon", "Salmon", IngredientCategory.PROTEINS),
-    Ingredient("shrimp", "Shrimp", IngredientCategory.PROTEINS),
-    Ingredient("tofu", "Tofu", IngredientCategory.PROTEINS),
-    Ingredient("eggs", "Eggs", IngredientCategory.PROTEINS),
-    
-    # Vegetables
-    Ingredient("broccoli", "Broccoli", IngredientCategory.VEGETABLES),
-    Ingredient("carrots", "Carrots", IngredientCategory.VEGETABLES),
-    Ingredient("bell_peppers", "Bell Peppers", IngredientCategory.VEGETABLES),
-    Ingredient("onions", "Onions", IngredientCategory.VEGETABLES),
-    Ingredient("garlic", "Garlic", IngredientCategory.VEGETABLES),
-    Ingredient("tomatoes", "Tomatoes", IngredientCategory.VEGETABLES),
-    Ingredient("spinach", "Spinach", IngredientCategory.VEGETABLES),
-    Ingredient("potatoes", "Potatoes", IngredientCategory.VEGETABLES),
-    Ingredient("sweet_potatoes", "Sweet Potatoes", IngredientCategory.VEGETABLES),
-    Ingredient("zucchini", "Zucchini", IngredientCategory.VEGETABLES),
-    Ingredient("cauliflower", "Cauliflower", IngredientCategory.VEGETABLES),
-    Ingredient("green_beans", "Green Beans", IngredientCategory.VEGETABLES),
-    
-    # Grains
-    Ingredient("rice", "Rice", IngredientCategory.GRAINS),
-    Ingredient("pasta", "Pasta", IngredientCategory.GRAINS),
-    Ingredient("quinoa", "Quinoa", IngredientCategory.GRAINS),
-    Ingredient("bread", "Bread", IngredientCategory.GRAINS),
-    Ingredient("tortillas", "Tortillas", IngredientCategory.GRAINS),
-    
-    # Dairy
-    Ingredient("cheese", "Cheese", IngredientCategory.DAIRY),
-    Ingredient("milk", "Milk", IngredientCategory.DAIRY),
-    Ingredient("butter", "Butter", IngredientCategory.DAIRY),
-    Ingredient("cream", "Cream", IngredientCategory.DAIRY),
-    Ingredient("yogurt", "Yogurt", IngredientCategory.DAIRY),
-]
-
-
 class AIRecipeBuilder:
     """AI-powered recipe builder using OpenAI integration."""
     
