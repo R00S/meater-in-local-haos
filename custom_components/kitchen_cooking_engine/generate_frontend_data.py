@@ -480,6 +480,10 @@ def build_cuisine_data(base_dir):
                 }
                 if item.get("name_sv"):
                     entry["name_sv"] = item["name_sv"]
+                # C5: the Danish display name travels with the row when the
+                # cuisine file states one (the panel picks name_da for da).
+                if item.get("name_da"):
+                    entry["name_da"] = item["name_da"]
                 if item.get("notes"):
                     entry["notes"] = item["notes"]
                 if item.get("notes_sv"):

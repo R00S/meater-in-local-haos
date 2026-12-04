@@ -22,7 +22,7 @@ plan grew out of is kept as the scoring table at the end of Part 3.
 | B6 | "Other cuts from these cuisines" under the chips, opening each cut's own overview | 0.10.6.9 |
 | C2 | the picked ingredients' notes from the cuisine rows go into the suggestion prompt | 0.10.6.9 |
 | C4 | covered by C1: the signatures are sorted by rating and capped at six before they are sent | 0.10.6.2 |
-| C5, E1 | still open — they need written Swedish/Danish content, never machine translation | — |
+| C5/E1 | handwritten `notes_sv` and `name_da` on the signature rows of the ten biggest cuisines (60 rows), coverage printed on every build | 0.10.6.10 |
 Companion to the audit in `docs/22f5f8cd174ece44c9d712fd-0.10.5.x.md` (v0.10.5.4).
 
 ---

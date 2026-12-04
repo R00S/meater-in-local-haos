@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.10.6.9 · Home Assistant 2024.1.0+
+> **Version:** 0.10.6.10 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -1080,7 +1080,10 @@ Tap **Generate Recipes 🤖** to submit to the AI.
 
 ### 7.3.1 Cut, dish and already-researched shortcuts
 
-Three optional aids sit between the style and the four suggestions:
+Three optional aids sit between the style and the four suggestions. The ingredient chips and
+tooltips are in Swedish or Danish wherever the cuisine file states a Swedish note or a Danish
+name — currently the ten biggest cuisines' signature ingredients, and growing cuisine by
+cuisine; elsewhere the research note is shown as written.
 
 - **Cut (optional)** — pick the actual cut (entrecôte, fläskkotlett, laxfilé …) and the recipe
   is generated against that cut's own probe temperature, doneness levels and cooking methods.
