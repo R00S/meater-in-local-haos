@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.6.11 - Rådjur and fasan added as game cuts with method leaves
+Last Change: v0.10.7.0 - Rådjur and fasan in the game tree; new version line
 """
 
 DOMAIN = "kitchen_cooking_engine"
