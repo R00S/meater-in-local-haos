@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.6.7 - method research, researched recipes, dish seeds, occasions, cuisine order (A2/A3/B3/B4/B5/C3)
+Last Change: v0.10.6.8 - the user guide documents the new shortcuts, cuisine order and occasions
 """
 
 DOMAIN = "kitchen_cooking_engine"

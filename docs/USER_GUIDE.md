@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.10.6.7 · Home Assistant 2024.1.0+
+> **Version:** 0.10.6.8 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -25,6 +25,7 @@
 5. [MEATER Probe Cooking](#5-meater-probe-cooking)
    - 5.1 [Starting a Cook](#51-starting-a-cook)
    - 5.2 [Selecting Protein, Cut, and Doneness](#52-selecting-protein-cut-and-doneness)
+   - 5.2.1 [Ordering the cuts by a cuisine](#521-ordering-the-cuts-by-a-cuisine)
    - 5.3 [Temperature Data Sources](#53-temperature-data-sources)
    - 5.4 [Custom Temperature Cook](#54-custom-temperature-cook)
    - 5.5 [Monitoring an Active Cook](#55-monitoring-an-active-cook)
@@ -42,6 +43,7 @@
    - 7.1 [Setting Up an AI Agent](#71-setting-up-an-ai-agent)
    - 7.2 [Selecting Ingredients](#72-selecting-ingredients)
    - 7.3 [Choosing a Cooking Style](#73-choosing-a-cooking-style)
+   - 7.3.1 [Cut, dish and already-researched shortcuts](#731-cut-dish-and-already-researched-shortcuts)
    - 7.4 [Reading AI Recipe Suggestions](#74-reading-ai-recipe-suggestions)
    - 7.5 [Starting an AI Recipe Cook](#75-starting-an-ai-recipe-cook)
 8. [Recipe Cook Flow](#8-recipe-cook-flow)
@@ -344,6 +346,13 @@ The methods offered for a given cut are limited to those listed in that cut's re
 so most cuts show only a handful of the rows above.
 
 After selecting all five, a **Review and Start** summary appears. Confirm to begin monitoring.
+
+### 5.2.1 Ordering the cuts by a cuisine
+
+Above the cut buttons there is an optional **Order the cuts by a cuisine** selector. Pick
+*Svensk* and the cuts are re-ordered by what that kitchen actually cooks — the cuisine's
+signature proteins first — with the cuisine's own description underneath. With no cuisine
+selected the catalogue order is untouched, and nothing about the steps changes.
 
 ### 5.3 Temperature Data Sources
 
@@ -651,6 +660,14 @@ Recipe Builder's suggestions stage.
 Tap the back button on the suggestions screen to return to the MEATER cut selection.
 
 ---
+
+### 5.9.1 Occasions on the cut card
+
+When a cuisine that the cut belongs to keeps a fixed-date occasion and today is inside its
+window, the cut card shows it — *Midsommar · Svensk* in late June, *Kräftskiva* in August,
+*Jul* in December. The cuisine file decides that it keeps the occasion; `catalog_metadata.json`
+holds only the label and the dates. Moveable feasts (Ramadan, Eid, Easter) are deliberately
+not included.
 
 ### 5.10 Contributing Recipe Files
 
@@ -1054,6 +1071,20 @@ Adjust the three sliders:
 
 Tap **Generate Recipes 🤖** to submit to the AI.
 
+### 7.3.1 Cut, dish and already-researched shortcuts
+
+Three optional aids sit between the style and the four suggestions:
+
+- **Cut (optional)** — pick the actual cut (entrecôte, fläskkotlett, laxfilé …) and the recipe
+  is generated against that cut's own probe temperature, doneness levels and cooking methods.
+  Leave it empty and the AI chooses freely.
+- **Dish from this cuisine** — one tap seeds the request with a named dish from the cuisines you
+  selected (*Köttbullar*, *Gravad lax*, *Inlagd sill* …). The dish steers the name and the
+  ingredients; compulsory ingredients and dietary rules still win. Tap it again to clear it.
+- **Already researched** — above the model's four cards, the cut's own researched recipes appear
+  as chips with the method they were researched for. They open in the normal recipe viewer and
+  cost no AI call. This is research, not generation, which is why it is styled apart.
+
 ### 7.4 Reading AI Recipe Suggestions
 
 KCE sends your selection to the AI agent and returns up to three recipe suggestions. Each
@@ -1071,6 +1102,14 @@ live status message. You can cancel at any time.
 Tap **🔄 Generate Different Recipes** to try a fresh set with the same settings.
 
 ### 7.5 Starting an AI Recipe Cook
+
+When the recipe was generated for a cut, **the probe cook uses that cut's own band**: the
+session starts with the cut, the doneness and the validated method, exactly like the MEATER
+path, so the target is the cut file's number (63 °C for a medium pork chop, 54 °C for a
+medium-rare entrecôte) rather than a number the model invented. A recipe without a cut still
+starts a simple probe cook at the recipe's own target.
+
+
 
 Tap **Start Cooking This Recipe** on any suggestion card. KCE fetches the full recipe
 detail from the AI (instructions, step-by-step ingredients, tips, total time, probe
