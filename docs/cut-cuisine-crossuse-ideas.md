@@ -1,7 +1,7 @@
 # Cross-use plan: cut files ↔ cuisine files
 
-Status: plan. Only **P1** (per-cut doneness targets and the per-method leaf overlay) is built,
-as of v0.10.5.4; every other item below is unbuilt. The idea catalogue this plan grew out of is
+Status: plan. **P1** (per-cut doneness targets and the per-method leaf overlay, v0.10.5.4) and
+**B1** (the cut card's cuisine join, v0.10.6.0) are built; every other item below is unbuilt. The idea catalogue this plan grew out of is
 kept as the scoring table at the end of Part 3.
 Companion to the audit in `docs/22f5f8cd174ece44c9d712fd-0.10.5.x.md` (v0.10.5.4).
 
@@ -287,23 +287,33 @@ appears in `ingredients` or `instructions`. English output unchanged.
 **Effort** S. **Risk** low; watch that the profile does not leak into the recipe as a block of
 prose — instruct "terminology only, do not quote".
 
-## 2.7 B1 — "Common in these cuisines" on the cut card
+## 2.7 B1 — "Common in these cuisines" on the cut card — **shipped in v0.10.6.0**
 
 **Goal.** The cut card explains the cut's place in the world's kitchens — and why the AI
 wizard highlights it.
 
-**Flow.** Pure panel join (D1), no generator change needed: for the open cut, find cuisine rows
-whose `base_id`/`subcat` match the cut slug, keep the strongest grade (signature > bulk >
-local), sort by rating, show up to six with icon + localized cuisine name, grouped by region.
-A cut with no match shows nothing.
+**Flow (as built).** Pure panel join (D1), no generator change: `_cutCuisineMatches(cut)` walks
+`AI_CUISINE_INGREDIENTS` and keeps protein rows (`cat === 'p'`) whose `base_id` is a word of the
+cut slug **or** whose `base_id`/`subcat` is the cut's protein group (the category id, or
+`AI_PROTEIN_TO_SUBCAT[meat.id]`). Ranking is derived, not hand-tuned: a row whose research note
+names the cut scores highest, then the cut-specific match, then the protein group; grade
+(signature > bulk > local) and rating break ties. Up to six are shown as chips with the
+cuisine's own icon and localized name. A cut with no match shows nothing.
 
-**Files.** `www/panel-class-template.js` (`_renderCutProfileCard`, ~4572).
+That ranking replaced the original idea of "sort by rating" because almost every protein is
+signature 9 in dozens of cuisines, which made the six arbitrary and alphabetical. The note match
+surfaces the cuisines that actually talk about the cut (salmon → Finnish, Japanese, Norwegian;
+pork chop → Danish, Chinese, Brazilian), while the protein-group fallback still lists beef
+cuisines for a beef cut whose specific name no note mentions.
 
-**Acceptance.** Entrecôte lists Argentinian/French/American as signature; a cut with no
-signature match (e.g. an offal cut) either shows bulk/local or nothing; Swedish labels used in
-Swedish mode.
+**Files.** `www/panel-class-template.js` (`_cutCuisineMatches`, `_cuisineIndex`,
+`_renderCutProfileCard`), `i18n/{en,sv,da}.json` (`meater.common_in_cuisines`),
+`tests/test_cut_cuisine_join.py` (runs the real method under node against the generated data).
 
-**Effort** S. **Risk** low. This is the best value/effort item in the plan.
+**Acceptance (met).** The test asserts six-or-fewer chips, sorted scores, salmon → Finnish /
+Japanese / Norwegian, pork chop → Danish, an unknown cut with no protein group → nothing, and
+the i18n key in all three languages. Swedish/Danish names come from the cuisine's own
+`name_sv`/`name_da`. **Effort** S–M. **Risk** low.
 
 ## 2.8 B5 — occasions on the cut card
 
@@ -418,7 +428,7 @@ line and its test. Content is added cuisine by cuisine, never bulk machine-trans
 | Slice | Contains | Why this order | Estimate |
 |---|---|---|---|
 | 1a | P1 | **Shipped** in v0.10.5.3/4: per-cut `doneness_targets`, no temperatures left in the global table, per-method leaf overlay | shipped |
-| 1b | B1 | "Common in these cuisines" on the cut card — the same join the rest of the plan uses | 1 release |
+| 1b | B1 | **Shipped** in v0.10.6.0: "Common in these cuisines" on the cut card, the same join the rest of the plan uses | shipped |
 | 2 | C1 + A7 | Pure prompt context, no new UI, immediately visible quality change | 1 release |
 | 3 | P2 + A2 | Digest builder is the biggest generator change; lands with the prompt block that uses it | 1–2 releases |
 | 4 | A1 + P5 + A4 + A5 | The correctness core: model stops inventing temperatures, recipe becomes cookable; A5 is the same prompt rework | 1–2 releases |
@@ -442,7 +452,7 @@ Existing: `python3 scripts/check_swedish_profiles.py` (0 errors) and
 owner's instance with the usual panel/`system_log`/`start_cook` checks.
 New tests by slice: P1 per-cut targets (pork 63 ≠ beef 60) + `test_doneness_overrides.py` (leaf inherit/restate) — both live, P2 digest values appear verbatim
 in their leaf, C1/A7 prompt block present only when the data is sent, A1 override + flagged
-unknown cut, A4 disabled button without a cut, B1 join result for a known cut, P4 occasion ids
+unknown cut, A4 disabled button without a cut, B1 join result for a known cut (`test_cut_cuisine_join.py`, live), P4 occasion ids
 exist in all three i18n files; A5 unknown method dropped; A6 skip leaves the request unchanged; B4 every
 `cuts:` slug exists in `EXP_TREE`.
 
@@ -493,7 +503,7 @@ already owns" — is still to be written when the first slice that needs it land
 | A3 | Researched recipes as known suggestions | medium | S–M | none |
 | A4 | AI recipe → MEATER cook loop | high | M | none |
 | A7 | Swedish profile as prompt context | medium | S | none |
-| B1 | "Common in these cuisines" | high | S | none |
+| B1 | "Common in these cuisines" | high | S | none (shipped 0.10.6.0) |
 | B5 | Occasions | medium | M | none (field in the file) |
 | C1 | Cuisine content in the prompt | high | S | none |
 | C3 | Dish names as seeds | medium | M | low (flag in the file) |
