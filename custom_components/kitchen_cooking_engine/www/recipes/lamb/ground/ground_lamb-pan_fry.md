@@ -18,122 +18,192 @@ cut_type: Ground
 | Cut slug | `ground_lamb` |
 | Method slug | `pan_fry` |
 | File | `ground_lamb-pan_fry.md` |
-| Full path | `docs/recipe_research/lamb/ground/ground_lamb-pan_fry.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/lamb/ground/ground_lamb-pan_fry.md` |
 
 ## Cut profile
 
-Pan-frying ground lamb is a two-beat technique in both fetched sources: a hard sear to brown
-the mince (or shaped cutlets) and drive off surface moisture — the Maillard step that
-separates grey mince from savoury mince — followed by a gentler covered phase to cook the
-interior through. Because grinding distributes surface bacteria through the meat, both the
-food-safety logic and the sources demand the mince be cooked *completely*, not pink. The
-fetched sources differ in form (Russian shaped cutlets of home-ground lamb-and-beef vs Indian
-keema filling browned loose) but share the sear-then-cover architecture, and one of them
-publishes the collection's only stated internal endpoint for this cut.
-
-**Source-integrity note (2026-10-24):** the previous version of this leaf recorded three
-recipes "via web search 2026-04-24" with invented probe steps ("Insert probe … Verify 74 °C
-(165 °F)", "Final temperature: 74–76 °C"). Re-fetching showed: the Nefisyemektarifleri page
-is an **oven-baked** layered potato-and-mince dish with mince of unspecified species (not a
-pan-fry, not verified lamb); the IndianHealthyRecipes URL now resolves to a **keema naan**
-recipe, not the transcribed peas curry; and the BBC Good Food moussaka page is
-subscription-walled and its recipe text unverifiable. All three records and their invented
-temperatures were removed; the two sources below replace them.
+Pan-frying is the default way the world cooks minced lamb: the flat pan gives the mince
+contact with hot metal across an enormous surface, and because grinding has already burst the
+muscle cells, the Maillard browning that would take a whole roast half an hour happens in
+minutes. The two forms this takes are *loose* mince broken up with a spoon (keema, kıymalı,
+the base of a ragù) and *shaped* mince — cutlets, keftedes, kofta — where the pan sets a crust
+on the outside while the inside steams through. Fat content decides the result: 15–25 % fat
+renders enough to fry the aromatics in lamb fat, while lean mince needs added fat and a shorter
+time or it turns dry and crumbly. Because grinding distributes surface bacteria through the
+whole mass, every tradition below cooks the mince completely rather than pink, and the pan is
+where that completeness is decided — a covered phase after the sear is the common solution.
+Carryover is small but real in shaped mince (2–3 °C as the crust equalises), negligible in
+loose mince, which is stirred and served straight from the pan.
 
 ## Styckesprofil
 
-I pannan gäller det att inte fylla för mycket: malet lamm släpper mycket fett och om pannan blir full kokar köttet i sitt eget fett i stället för att brynas. Stek i omgångar på medelhög värme, tryck sönder klumparna och låt vätskan ånga bort innan du rör om nästa gång. Färsen ska värmas helt igenom, så mät i den tjockaste delen och kontrollera att köttsaften är ofärgad. Häll av överskottsfettet men spara en skvätt till smaken.
+Lammfärs i panna ska brynas i omgångar — fyller man hela pannan kokar köttet i sitt eget fett i
+stället för att få färg. Tryck sönder klumparna med en träsked, låt vätskan ånga bort innan du
+rör om nästa gång och salta först när ytan är brynt, annars drar färsen ur sig vätska. Formade
+biffar och köttbullar får en hård yta först och eftersteks sedan under lock på lägre värme så att
+de blir genomvärmda utan att torka; lösfärs behöver inget lock utan bara tid tills all vätska är
+borta. Malet lamm måste vara helt igenom tillagat, så mät i mitten av den tjockaste biffen eller
+kontrollera att köttsaften är ofärgad, och häll av överskottsfettet men spara en skvätt till
+såsen.
 
 ## Source recipes
 
-### 1. Котлеты из баранины и говядины (Lamb and beef cutlets) — Нина Минина-Р / iamcook.ru
-**Inspired by**: https://www.iamcook.ru/showrecipe/27040 (fetched 2026-10-24). Nina Minina-R, iamcook.ru; Russian tradition. Note as published: the mince is home-ground from boneless lamb (300 g) and beef (200 g) — mixed-meat cutlets, not package lamb mince.
+### 1. Keema Curry — Swasthi Shreekanth / Swasthi's Recipes
+**Inspired by**: https://www.indianhealthyrecipes.com/keema-recipe-mutton-keema-curry (fetched 2026-12-05, HTTP 200). Swasthi Shreekanth, Swasthi's Recipes; Indian tradition. Ingredient line: "300 grams keema (minced meat)"; the author states keema in India comes from goat, sheep, lamb and chicken and that lamb is a normal choice.
+**Serves**: 3 · **Prep**: 5 min · **Cook**: 25 min · **Rest**: none stated
 
-**Serves**: not stated · **Prep**: not stated · **Cook**: 20 min stated (1–2 min/side sear + ~15 min covered) · **Rest**: not stated
+**Ingredients**
+- 2 tbsp oil or ghee
+- 1 small bay leaf (or 1 sprig curry leaves)
+- 1–2 inch piece cinnamon (*dalchini*)
+- 2–3 cloves (*laung*)
+- 2–3 green cardamoms (*elaichi*)
+- 1 green chilli, deseeded and chopped (optional)
+- 1 cup onions, finely chopped (2 medium)
+- 1 tbsp ginger-garlic paste
+- 300 g keema (minced lamb)
+- ¼ tsp turmeric (*haldi*)
+- ¾–1 tsp Kashmiri red chilli powder
+- 1–1½ tsp garam masala (or mutton masala)
+- ⅓ tsp salt
+- 2 tbsp mint leaves (*pudina*), finely chopped
+- ¼–½ cup tomato purée (or 1 medium tomato, finely chopped)
+- ¼ cup hot water
+- 2 tbsp coriander leaves, finely chopped
+
+**Method**
+1. Heat the oil in a pan and add the whole spices — bay leaf, cinnamon, cloves, cardamoms.
+2. When they sizzle, add the green chilli and onions; sauté on a medium flame until evenly golden.
+3. Add the ginger-garlic paste and sauté for a minute, until the raw smell goes.
+4. Add the keema, breaking down any lumps, and sauté 3–4 minutes on low to medium heat.
+5. Sprinkle over the salt and ground spices — turmeric, chilli powder, garam masala — and add the mint.
+6. Sauté a further 3–4 minutes on a low heat.
+7. Cover and cook 8–10 minutes on the lowest heat; moisture is released and the keema turns slightly tender.
+8. Add the tomato and sauté until it blends in completely, about 5–6 minutes, until the raw smell is gone.
+9. Pour in the hot water, stir, and cook covered until the keema is completely tender and cooked.
+10. Taste, adjust salt and garam masala, then open the lid and evaporate the excess liquid (the author prefers a semi-dry keema).
+11. Keep covered until serving; garnish with coriander and sprinkle lemon juice over just before serving.
+12. Probe: insert a probe into the centre of the thickest cluster of mince, not into a hollow or against the pan base, once the water has been added and the pan is simmering.
+
+**Pull temperature: not stated by source.** The endpoint is the source's own cue — "cook covered until the keema is completely tender meaning it's cooked", then evaporate the liquid.
+Final serving temperature: **not stated by source**
+
+---
+
+### 2. Greek Meatballs (Keftedes) — Nagi / RecipeTin Eats
+**Inspired by**: https://www.recipetineats.com/greek-meatballs (fetched 2026-12-05, HTTP 200). Nagi, RecipeTin Eats; Greek tradition (the author credits My Greek Dish and adapts it lightly). Ingredient line: "500g / 1 lb beef mince (ground beef) (or lamb!)"; the recipe is written for lamb as the traditional option.
+**Serves**: 5 (32–35 small meatballs) · **Prep**: 20 min (+1 h chilling, optional) · **Cook**: 12 min · **Rest**: none stated
+
+**Ingredients**
+- 1 red onion, grated
+- 500 g lamb mince
+- 200 g pork mince (or more lamb)
+- 2 garlic cloves, minced
+- 1 cup / 60 g panko breadcrumbs
+- 1 egg
+- ¼ cup fresh parsley, finely chopped
+- 6 large mint leaves, finely chopped (spearmint if available)
+- ½ tsp dried oregano
+- 1 tbsp extra virgin olive oil
+- ¾ tsp salt
+- Black pepper
+- ½ cup flour, for dredging
+- 3 tbsp olive oil, for frying
+- Tzatziki or Greek yoghurt, to serve
+
+**Method**
+1. Grate the onion straight into a large bowl, add the remaining meatball ingredients and mix by hand for a few minutes until smooth and very well combined.
+2. Optional: refrigerate 1 hour — the mixture firms and holds its round shape while frying.
+3. Measure heaped tablespoons onto a work surface (32–35 portions) and roll into balls.
+4. Heat most of the oil in a large skillet over medium-high heat (medium on a strong gas stove), enough to cover the surface.
+5. Cook in 2–3 batches: dredge each ball lightly in flour, shake off the excess and place in the skillet.
+6. Roll them around and cook 5–6 minutes until nicely browned all over; remove to a plate, cover and repeat.
+7. Probe: insert a probe into the centre of one meatball from the second batch, approaching from the side rather than through the browned crust, and check one of the largest balls in the pan.
+8. Serve as a mezze starter with pita and tzatziki, or as a dinner plate with a Greek salad.
+
+**Pull temperature: not stated by source.** The source's cue is "cook for 5–6 minutes, until nicely browned all over"; it also offers a baking alternative of 180 °C for 20 minutes, noting the pan-fried version is the traditional one and stays juicier.
+Final serving temperature: **not stated by source**
+
+---
+
+### 3. Котлеты из баранины и говядины (lamb and beef cutlets) — Нина Минина-Р / iamcook.ru
+**Inspired by**: https://www.iamcook.ru/showrecipe/27040 (fetched 2026-12-05, HTTP 200). Nina Minina-R, iamcook.ru; Russian tradition. The mince is home-ground from boneless lamb shoulder (300 g) and beef shoulder (200 g), with no bread and no egg — the author says so explicitly.
+**Serves**: not stated · **Prep**: not stated · **Cook**: about 20 min (1–2 min per side sear + ~15 min covered) · **Rest**: not stated
 
 **Ingredients**
 - Boneless lamb (б/к) — 300 g
 - Boneless beef (б/к) — 200 g
 - Onion — about 50 g
 - Garlic — 1–2 cloves
-- Salt — up to 1/2 teaspoon
-- Black pepper — 0.3 teaspoon
-- Dried herbs — to taste
-- Oil — for frying
+- Salt — up to ½ tsp
+- Black pepper — 0.3 tsp
+- Dried herbs (thyme or khmeli-suneli) — to taste
+- Oil (butter or vegetable) — for frying
 
-**Method** *(translated faithfully)*
-1. Cut the lamb and beef into pieces, then grind them in a meat grinder.
+**Method**
+1. Cut the lamb and beef into pieces and grind them through a coarse or medium plate.
 2. Grind the onion into the mince; add the chopped garlic, black pepper and salt.
-3. Knead the mixture until uniform and sticky; the author also recommends beating the mince by throwing it against the work surface or bowl.
-4. Divide into equal portions. With wet hands, shape oval or round cutlets about 2 cm thick.
-5. Heat oil in a frying pan. Fry both sides over **high heat** until browned, **1–2 minutes per side**.
-6. Reduce the heat to moderate or low, **cover the pan**, and fry until done, about **15 minutes**, turning 2–4 more times.
+3. Knead the mixture to a uniform, sticky state; the author also recommends beating it against the table or the bowl.
+4. Divide into equal portions and, with wet hands, shape oval or round cutlets about 2 cm thick.
+5. Heat oil in a frying pan and brown both sides over **high heat**, 1–2 minutes per side.
+6. Reduce the heat to moderate or low, **cover the pan** and fry until done, about 15 minutes, turning 2–4 more times.
+7. Probe: insert a probe into the centre of the thickest cutlet, from the side and away from the pan base, after the covered phase begins.
+8. Serve with mashed potato and the pan butter, or with a vegetable stew of aubergine and peppers.
 
-**Probe and endpoint**: no probe step. **no internal temperature stated** — the endpoint is "until done" after the covered phase.
-
----
-
-### 2. Keema Naan filling — Swasthi Shreekanth / Indian Healthy Recipes
-**Inspired by**: https://www.indianhealthyrecipes.com/keema-naan/ (fetched 2026-10-24; the URL redirects from the previously recorded /keema/ address). Swasthi Shreekanth, Indian Healthy Recipes; Indian tradition. The page says "I use lamb keema here"; filling: "250 grams (or ½ lb) keema (minced or ground meat lamb/goat)". The pan-cooked keema filling is the ground-lamb preparation of record here.
-
-**Serves**: 6 naans (filling) · **Prep**: 15 min (+2 h dough fermentation) · **Cook**: 35 min total · **Rest**: not stated
-
-**Ingredients** *(filling only)*
-- 250 g (1/2 lb) keema (minced/ground lamb or goat)
-- 2 tbsp oil
-- 1/2 cup chopped onion (1 small onion)
-- 1 chopped green chili
-- 1 1/2 tsp ginger-garlic paste
-- 1/4 tsp turmeric
-- 1/2 tsp Kashmiri red chili powder
-- 1/2 tsp garam masala
-- 1 tsp coriander powder (optional)
-- 1 tsp cumin powder
-- 1 tsp tomato paste (or 1/2 tsp amchur/chaat masala/lemon juice, optional)
-- 1/2 tsp sea salt
-- 1 tsp kasuri methi (optional)
-- 1/4 cup finely chopped coriander leaves
-
-**Method** *(filling phase)*
-1. Heat the oil in a pan; add the onions and green chilies. Sauté until light golden, **6–7 minutes**.
-2. Add the ginger and garlic; sauté a minute. Add the ground spices.
-3. Deglaze with 2 tbsp water; add the keema and **sauté 4–5 minutes over medium-high heat**.
-4. Add 1/4 cup hot water and **cook covered** until tender and fully cooked, adjusting the hot water as needed.
-5. If using tomato paste, dilute it with 2 tbsp water and add it with the salt and kasuri methi. Cook until the moisture evaporates.
-6. Turn off the heat; cool completely and mix in the coriander leaves.
-
-**Probe and endpoint**: the page gives a doneness figure for the filling — the keema is cooked when it reaches **161 ℉ / 72 ℃**.
-Final serving temperature: **72 °C / 161 °F** (as stated by the source; no separate carryover figure given).
+**Pull temperature: not stated by source.** The endpoint is "fry until done" after roughly 15 covered minutes.
+Final serving temperature: **not stated by source**
 
 ---
 
-## Temperature consensus
+### 4. Kıymalı Yumurta (Turkish mince with eggs) — Ayla Clulee / Cooking Gorgeous
+**Inspired by**: https://cookingorgeous.com/blog/kiymali-yumurta-turkish-ground-beef-and-eggs (fetched 2026-12-05, HTTP 200). Ayla Clulee, Cooking Gorgeous; Turkish tradition. Ingredient line: "5⅓ oz ground meat (beef or lamb) (150 g)"; the author notes lamb may be used instead, or half and half.
+**Serves**: 2 · **Prep**: 5 min · **Cook**: 15 min · **Rest**: none stated
 
-| Tradition | Preferred doneness name | Final serving temp |
-|-----------|------------------------|--------------------|
-| Russian (iamcook / Nina Minina-R, lamb-beef cutlets) | "fry until done" — 15 min covered | Not stated |
-| Indian (Indian Healthy Recipes / Swasthi, keema filling) | "cooked when it reaches 161 ℉ or 72 ℃" | 72 °C / 161 °F |
+**Ingredients**
+- 150 g ground lamb (the source says beef or lamb)
+- 1 tbsp butter (optional)
+- 1 medium onion, sliced
+- 1 red chilli, chopped, or ½ tsp chilli flakes
+- 2 medium tomatoes, diced
+- ½ tbsp tomato paste
+- ½ tsp salt
+- ¼ tsp freshly ground black pepper
+- ½ cup water
+- 4 medium eggs
+- Bread, to serve
 
-The full observed range across the fetched sources where temperatures are stated is a single
-value — **72 °C / 161 °F** — with one source silent and cooking to "done". The stated figure
-sits just above the cut file's `well_done` target (71 °C / 160 °F, the ground-meat safe line)
-and is the collection's only measured ground-lamb endpoint. The divergence in this method is
-about form and fat, not doneness: shaped cutlets of mixed home-ground meats stay juicy through
-a covered fry, while loose keema is browned hard and finished covered to drive off moisture.
-Both sources require complete cooking — no source treats ground lamb as a pink-cooking meat.
+**Method**
+1. Put the mince in a skillet over medium-high heat and break it up with a spoon as it browns.
+2. Add the butter and cook 2 more minutes, or skip it if the meat released enough fat.
+3. When the meat is nearly cooked through, add the sliced onion and cook until soft.
+4. Stir in the tomatoes, tomato paste, chilli, salt and pepper; cook a couple of minutes until the tomatoes break down.
+5. Pour in the water and cook a minute or two, until the sauce is loose.
+6. Turn the heat to low, make four wells in the mince with the back of a spoon and crack an egg into each; season the eggs.
+7. Cover and cook on low: 2–3 minutes for runny yolks with set whites, 5–7 minutes for fully set eggs. Take the pan off the heat just before they look done — they keep cooking.
+8. Probe: insert a probe into the thickest part of the mince between two wells, not into an egg yolk, at the moment the eggs go in.
+9. Serve straight away, from the pan, with bread.
+
+**Pull temperature: not stated by source.** The source's cues are the egg times above; the mince is "nearly cooked through" before the eggs go in and finishes under the lid.
+Final serving temperature: **not stated by source**
+
+---
+
+## Collection status and search log
+
+- **Search languages and terms**: English (lamb mince, keftedes, shepherd's pie), Turkish (*kıymalı yumurta*, *kıyma*, *kuzu kıyma*), Russian (*котлеты из баранины*), Greek (*keftedes*, *κιμάς*), Hindi/Urdu (*keema*, *कीमा*), plus *ragù di agnello* and *lammfärs* for leads not used here. Fetches were made with the pages' own language versions where a Turkish or Russian term was the search key.
+- **Collected**: 4 sources, one per culinary group — A (India), B (Greece), C (Turkey), D (Russia). All four are human-written recipes with full ingredient quantities and numbered steps; all four are for this cut and this method (mince cooked in a pan).
+- **Numeric sources: 0.** Not one of the four fetched recipes states an internal temperature for the mince; each gives a sensory cue instead ("until completely tender", "browned all over", "until done"). The Indian keema-naan filling previously recorded in this leaf (72 °C / 161 °F) belongs to the naan filling, not to this pan-fry leaf, and has not been carried over.
+- **Because the leaf holds fewer than 3 numeric sources, `## Temperature consensus` is deliberately not opened** (`RECIPE_ANALYSIS_TOR.md`, Purpose). The numeric gap is a corpus fact for pan-fried ground lamb, not a way around the gate. What would open it: three fetched pan-fry recipes from three traditions that state a pull or serving temperature. Searches for such sources in Turkish, Russian and Greek returned only sensory cues.
+- **Leads recorded, not counted**: Anna Jones / BBC Good Food lamb keema shepherd's pie (page body not retrievable past the ingredient block without a subscription); Nefis Yemek Tarifleri *kıymalı patates* (mince species not stated — "kıyma" defaults to beef in Turkish usage, so it cannot be counted as a lamb source); Ayla Clulee's recipe is the only Turkish source used and it is written for beef *or* lamb, as published.
+- **Correction carried forward**: the earlier version of this leaf's three "web search 2026-04-24" records and their invented probe and final temperatures were removed on 2026-10-24; nothing from them is reinstated here.
 
 ## What makes this method special
 
-Pan-frying is where ground lamb earns its flavour: the sear generates Maillard products across
-the enormous surface area of the mince, and the fat (typically 15–25 %) fries the aromatics —
-onion, garlic, cumin — in rendered lamb fat rather than neutral oil. The grinding that makes
-the cut versatile also makes it the least tolerant of undercooking in the lamb family, which
-is why both fetched sources finish covered: the lid holds steam that cooks every particle
-through while the browning already happened. For shaped cutlets the sear sets the crust before
-the covered phase; for loose mince it is simply stirred and browned in batches.
+Pan-frying is where ground lamb earns its flavour: the sear generates Maillard products across the mince's enormous surface area, and the 15–25 % fat fries the aromatics — onion, garlic, cumin, mint — in rendered lamb fat rather than neutral oil. The two shapes behave differently in the same pan: loose mince must be spread and left alone long enough to brown before it is stirred, while shaped mince needs a crust set on all sides first so that the covered phase steams the interior without the ball collapsing. The grinding that makes the cut versatile is also what makes it the least tolerant of undercooking in the lamb family, which is why all four sources finish the meat completely — the Russian cutlets under a lid, the keema covered on the lowest heat, the keftedes until browned through, the Turkish mince before the eggs are added.
 
 ## Summary
 
-Pan-frying ground lamb is a sear-and-cover operation that builds savoury browned crust while guaranteeing the mince cooks completely — the one absolute this cut demands. Russian cutlets and Indian keema show the same architecture in two forms, and the keema source supplies the collection's only measured endpoint at 72 °C. The method is the cut's default for good reason: maximum browning, minimum risk.
+Pan-frying turns minced lamb into either a savoury crumble or a crusted ball, and it is the method most of the world reaches for first. It suits the cut's fat and its ground texture superbly, and the cost is that the meat must be cooked right through — no pink centre. The four sources here show the same logic in four shapes: brown hard, then finish gently, and let the rendered fat carry the spices.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Two fetched recipes (Groups A and D) with full ingredients and methods; the 4–6-source threshold is not met. The three previous records (Nefisyemektarifleri — actually an oven-baked dish with mince of unspecified species; IndianHealthyRecipes /keema/ — now a different recipe; BBC Good Food moussaka — subscription-walled) and their invented probe/final temperatures were removed on 2026-10-24 as source-integrity violations.
+> ⚠️ **PARTIAL — COLLECTION GATE MET, NUMERIC GATE NOT MET.** Four fetched sources from four culinary groups (A, B, C, D), all with full ingredients, numbered steps, probe placement and an explicit endpoint; the leaf therefore meets the collection standard but holds 0 numeric sources, so the temperature consensus is deliberately unopened and no `CONFORMS TO TOR` marker is claimed. Rewritten 2026-12-05.
+

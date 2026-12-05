@@ -6,6 +6,9 @@ name: Moose Steak × Pan Sear
 category: game
 meat: moose
 cut_type: Moose
+rest_time_min: 5
+rest_time_max: 10
+carryover_temp_c: 3
 -->
 # Moose Steak × Pan Sear — Recipe Temperature Research
 
@@ -18,97 +21,151 @@ cut_type: Moose
 | Cut slug | `moose_steak` |
 | Method slug | `pan_sear` |
 | File | `moose_steak-pan_sear.md` |
-| Full path | `docs/recipe_research/game/moose/moose_steak-pan_sear.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/game/moose/moose_steak-pan_sear.md` |
 
 ## Cut profile
 
-Pan-searing moose steak (loin, backstrap, or haunch slice) is the standard indoor cooking method across Scandinavia, Finland, and northern Canada. The lean meat is seared hot and fast in butter or clarified butter — 3–5 minutes per side — then pulled well before well-done. Some Scandinavian recipes finish in a 125–140 °C oven after searing for more controlled doneness.
-
-Target internal temperature: **58–63 °C (136–145 °F)** for medium-rare to medium. Do not exceed 68 °C.
+Pan-searing is the everyday method in all four source traditions, and it is the one that exposes
+the cut's real failure mode: the pan keeps a constant, hard heat under a piece of meat that has no
+internal fat to absorb it, so the window between browned and dry is short and does not forgive a
+second look. A steak 2–3 cm thick takes three to four minutes a side in butter or lard; because the
+meat is at room temperature and the pan is at 180–220 °C, the core climbs fast at the end and slows
+only when the steak is pulled — 54 °C at the pull becomes 57 °C after five minutes on a plate, which
+is exactly one doneness step. In the Norwegian and Swedish sources the cue is not a number at all but
+beads of juice rising on the uncooked face; in the American source it is 120–125 °F for the same
+result. The Finnish source shows what the pan does when the cook does not stop: the slices go on to
+simmer in cream for half an hour and the dish shifts from steak to stew, which is a real use of this
+cut and a real warning about how quickly the muscle gives up its water. A heavy pan that holds heat
+matters more here than in beef, because there is so little mass in a moose steak to carry the sear.
 
 ## Styckesprofil
 
-Pan searing är den nordiska vardagsmetoden för älgbiff: het panna med smör, biffen i 2–3 cm skivor och 3–4 minuter per sida. Salta strax före och vänd bara en gång, så att ytan hinner brynas. Sond i den tjockaste delen och vila kort på varm tallrik; det magra köttet fortsätter stiga och tål ingen extra minut.
+Stekning i panna är vardagsmetoden i alla fyra källtraditionerna och den som tydligast visar
+älgbiffens svaghet: pannan håller en jämn, hård värme under ett kött som saknar eget fett, och
+fönstret mellan brynt och torrt är kort. En biff på 2–3 cm tar tre till fyra minuter per sida i smör
+eller ister; eftersom köttet är rumstempererat och pannan het stiger kärnan snabbt på slutet och
+stannar först när biffen lämnar pannan — 54 grader vid avtagandet blir 57 grader efter fem minuters
+vila, vilket är exakt ett steg i stekgrad. I de norska och svenska källorna är tecknet inte en siffra
+utan köttsaft som pärlar sig på den ostekta sidan; i den amerikanska källan är det 120–125 °F för
+samma resultat. Den finska källan visar vad pannan gör när kocken inte slutar: skivorna får sedan
+sjuda i grädde en halvtimme och rätten glider från biff till gryta, vilket är en verklig användning
+av detaljen och en verklig påminnelse om hur snabbt muskeln ger ifrån sig vatten. En tung panna som
+håller värmen betyder mer här än för nötkött, eftersom det finns så lite massa i en älgbiff som kan
+bära bryningen. Sonden sätts i mitten av den tjockaste muskeldelen, inte i fett eller ben.
 
 ## Source recipes
 
-### 1. Elchsteaks (Canadian recipe, German source) (inspired by Chefkoch.de)
-**Inspired by**: Chefkoch.de; https://www.chefkoch.de/rezepte/46421015693274/Elchsteaks.html (fetched 2026-04-24). *Described as "Recipe from Canada."*
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 2 hours (slow oven)
-
-*Translation: Moose steaks — Canadian style. Honey-glazed and slow-roasted in the oven after initial searing.*
+### 1. Elgbiff med bacon (Norwegian, MatPrat)
+**Inspired by**: MatPrat, the Norwegian egg and meat information office (*Opplysningskontoret for egg og kjøtt*); https://www.matprat.no/oppskrifter/gjester/elgbiff-med-bacon (fetched 2026-12-05, HTTP 200)
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 20 min · **Rest**: a few minutes
 
 **Ingredients**
-- 4 moose steaks
-- ¼ cup (60 ml) butter
-- ¼ cup (60 ml) honey
-- ½ cup (120 ml) sour cream
-- ½ tsp salt
-- ½ tsp black pepper
-- ¼ cup (30 g) plain flour (for dusting)
+- About 800 g moose tenderloin (*indrefilet av elg*), cut into steaks
+- 8 slices bacon
+- 1 tsp salt
+- ½ tsp pepper
+- 2 tbsp margarine
+- *Orange sauce*: 20 pearl onions, 5 dl orange juice, 1 tbsp lemon juice, 2 tbsp brown sugar, 2 tbsp butter, 1 tbsp chopped parsley
+- 8 carrots, to serve
 
 **Method**
-1. Melt butter in a heavy frying pan. Dust steaks with flour and brown in the butter on both sides until golden (3–4 min per side). Transfer to a baking sheet.
-2. Preheat oven to 160 °C.
-3. Mix honey with salt and pepper. Brush generously over both sides of the steaks.
-4. Bake in the oven for approximately 2 hours (low and slow method) — this is a Canadian home-style technique.
-5. Insert probe. Check **65–68 °C (149–154 °F)** for fully cooked but still moist.
-6. Warm the pan drippings, add 2 tbsp flour and the sour cream to make a gravy. Serve with baked potato and salad.
-*Final resting temperature: 67–70 °C (153–158 °F).*
+1. Peel the pearl onions and simmer them with the orange juice, lemon juice and sugar, uncovered, for about 20 minutes until the sauce thickens; stir in butter and parsley.
+2. Season the steaks with salt and pepper and wrap two slices of bacon tightly around each one, fixing with a toothpick.
+3. Brown the steaks on the bacon side first over good heat, then fry the cut face until meat juice begins to bead on the surface, turn, and fry the second face until juice appears again — the source's own cue that the steak is medium.
+4. Insert the probe from the side into the centre of the thickest muscle, clear of the bacon wrap and the tenderloin's tapered end.
+5. **Pull temperature: not stated by source.** The source judges by the juice beading, not by a number.
+6. Serve with potato purée and the glazed carrots, and the orange sauce on the side.
+
+*Final serving temperature: **not stated by source** (the source says "then the steak is medium").*
 
 ---
 
-### 2. Reh oder Hirschsteaks (adapted for moose — German venison/deer steak with marinades) (inspired by Chefkoch.de)
-**Inspired by**: Chefkoch.de; https://www.chefkoch.de/rezepte/1520541257290915/Reh-oder-Hirschsteaks-mit-verschiedenen-Marinaden.html (fetched 2026-04-24; applies equally to moose loin)
-**Serves**: 4 · **Prep**: 12 hrs · **Cook**: 15 min
-
-*Translation: Venison/deer steaks with various marinades — applicable to moose loin. Three marinade options.*
-
-**Ingredients** *(Marinade 1 — herb oil)*
-- 4 moose loin steaks (or venison), approx. 180 g each
-- 4 tbsp olive oil
-- 2 garlic cloves, crushed
-- 1 sprig rosemary, needles stripped
-- 1 sprig thyme
-- Salt and pepper
-
-**Method**
-1. Mix marinade ingredients. Coat steaks. Marinate overnight.
-2. Bring to room temperature 30 minutes before cooking.
-3. Heat a heavy iron pan over high heat. Sear steaks 3–4 minutes per side.
-4. Insert probe. **Pull at 58–60 °C (136–140 °F)** for medium-rare.
-5. Rest 5–7 minutes before serving.
-*Final resting temperature: 61–64 °C (142–147 °F).*
-
----
-
-### 3. Älgbiff i smör (Swedish butter-seared moose steak) (inspired by Tasteline.com)
-**Inspired by**: Tasteline.com; https://www.tasteline.com/ingrediens/alg/ (fetched 2026-04-24)
-**Serves**: 2 · **Prep**: 10 min · **Cook**: 10 min
-
-*The classic Swedish home-kitchen approach: butter, heat, thyme.*
+### 2. Elk backstrap with red wine mushrooms (American, Annie Weisz / Peak to Plate)
+**Inspired by**: Annie Weisz, Peak to Plate; https://peaktoplate.com/elk-backstrap-with-mushrooms (fetched 2026-12-05, HTTP 200). *Elk is a named comparator; the source itself lists moose as an alternative.*
+**Serves**: 2 · **Prep**: 10 min · **Cook**: 8–10 min · **Rest**: 10 min
 
 **Ingredients**
-- 2 moose loin steaks, 160–200 g each
-- 2 tbsp clarified butter (or regular butter)
-- 1 sprig fresh thyme
-- 1 garlic clove, crushed
+- 12 oz (340 g) elk backstrap (or venison, moose, antelope)
 - Salt and pepper
+- 1 tbsp pork lard
+- 8 oz (225 g) cremini mushrooms, sliced
+- 1 tbsp salted butter
+- 2 sprigs fresh rosemary
+- ½ cup (1.2 dl) red wine
 
 **Method**
-1. Season steaks with salt and pepper. Heat clarified butter in a heavy pan until very hot.
-2. Sear steaks 3 minutes first side, without moving. Add thyme and garlic to the pan.
-3. Flip and cook 3 minutes. Baste continuously with the butter.
-4. Insert probe. **Pull at 58–60 °C (136–140 °F)** for medium-rare.
-5. Rest 5 minutes. Serve with boiled potatoes, lingonberry jam, and pickled cucumber.
-*Final resting temperature: 61–63 °C (142–145 °F).*
+1. Pat the steak dry and season it all over with salt and pepper.
+2. Heat a cast-iron skillet over medium-high heat; when it is hot but not smoking, add the lard and swirl to coat.
+3. Sear 2–3 minutes, until the underside has a crust without overcooking the lower half of the steak, then flip and sear 2–3 minutes more.
+4. Keep flipping in 30-second to one-minute intervals, checking the temperature after the second flip; if the sides still look raw, sear each side for 20–30 seconds.
+5. Insert the probe from the side into the centre, not through the seared face.
+6. **Pull at 52 °C (125 °F)** — the source gives 120–125 °F for medium-rare.
+7. Rest at least 10 minutes, then cook the mushrooms in the same pan with butter, rosemary and the red wine, and slice the steak into ½-inch slices.
+
+*Final serving temperature: **not stated by source**.*
 
 ---
 
-## Temperature summary
+### 3. Hirvipihvi kermakastikkeessa (Finnish, Kotikokki)
+**Inspired by**: Kotikokki.net recipe by user *piia58*; https://www.kotikokki.net/reseptit/nayta/85960/Hirvipihvi%20kermakastikkeessa/ (fetched 2026-12-05, HTTP 200)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 40 min · **Rest**: none
 
-| Doneness | Pull temp | Final |
-|----------|-----------|-------|
-| Rare | 52–55 °C (126–131 °F) | 55–58 °C (131–136 °F) |
-| Medium-rare | 57–60 °C (135–140 °F) | 60–63 °C (140–145 °F) |
-| Medium | 63–65 °C (145–149 °F) | 65–68 °C (149–154 °F) |
+**Ingredients**
+- ½ kg moose meat (*hirvenlihaa*)
+- 1–2 tsp cracked pepper mix
+- 1–2 tsp cracked green pepper
+- 1–2 tsp grill seasoning
+- 1–2 tbsp butter, for frying
+- *Cream sauce*: 2 dl whipping cream, 1 tbsp strong mustard, ½ tbsp blackcurrant jelly, 1 tbsp plain cream cheese, a pinch of chilli, pepper and salt
+
+**Method**
+1. Cut the room-temperature meat across the grain into slices about 1 cm thick.
+2. Season one face of each slice with the pepper mix; heat the pan and add the butter.
+3. Put the slices in the pan and turn each one as soon as meat juice beads on the uncooked face, seasoning the turned face with the grill seasoning.
+4. When the slices are browned, add the cream and cream cheese, bring to a brief boil, then add the mustard, blackcurrant jelly and the remaining seasoning.
+5. Cover and simmer gently for a good half hour, then serve with fried or sliced potatoes.
+6. No probe is used in this source. **Pull temperature: not stated by source.** If an endpoint is wanted, insert the probe into the centre of the thickest slice once the cream goes in; the source gives no target and the half-hour simmer takes the meat well past steak doneness on purpose.
+
+*Final serving temperature: **not stated by source**.*
+
+---
+
+### 4. Älgbiff med viltsås (Swedish, Dan Strandqvist / Göteborgs-Posten)
+**Inspired by**: Dan Strandqvist, Göteborgs-Posten; https://www.gp.se/kultur-noje/recept/algbiff-med-viltsas.bccc5a94-a384-4ce6-865e-6918dc8a4df6 (fetched 2026-12-05, HTTP 200)
+**Serves**: 4 · **Prep**: 25 min · **Cook**: 8 min · **Rest**: a few minutes
+
+**Ingredients**
+- 4 generous moose steaks (*älgbiffar*)
+- Salt and black pepper
+- Butter and rapeseed oil, for frying
+- *Game sauce*: 2 tbsp chopped parsley stalks, 1 small yellow onion, 1 small carrot, any trimmings from the steaks, 1 tbsp butter + 1 tbsp rapeseed oil, 1 bay leaf, 1 pinch coarsely cracked black pepper, ½ tbsp tomato purée, 1 dl water, 2 dl red wine, 2 dl cream, 1 tbsp concentrated game or veal fond, 1 tsp soy sauce, 3 tbsp redcurrant jelly, 1 tbsp cornstarch + 2 tbsp water
+
+**Method**
+1. Trim the meat, and fry the trimmings with the parsley stalks, onion and carrot in butter and rapeseed oil; add bay leaf, pepper and tomato purée and let it take colour.
+2. Add water, red wine, cream, fond, soy and jelly, bring to the boil and thicken with the cornstarch slurry; simmer 10 minutes, strain into a clean pan and season.
+3. Flatten the steaks with a meat mallet.
+4. Fry them in equal parts butter and rapeseed oil for about 3–4 minutes per side, seasoning with salt and pepper towards the end.
+5. No probe is used in this source. **Pull temperature: not stated by source.** The source's only cue is the 3–4 minutes per side on a pounded steak.
+6. Serve immediately with the sauce.
+
+*Final serving temperature: **not stated by source**.*
+
+---
+
+## Collection status and search log
+
+- **Sources saved**: 4 — Norwegian (MatPrat), American (Peak to Plate), Finnish (Kotikokki), Swedish (Göteborgs-Posten). Four different traditions.
+- **Numeric sources**: 1 (American, 120–125 °F). The Nordic sources in this leaf judge doneness by beading juice, by time, or by a deliberate simmer, and state no internal figure. **Three numeric sources are required to open `## Temperature consensus`** (`RECIPE_ANALYSIS_TOR.md`, Purpose), so that section and the analysis sections after it are not written; the count is logged here instead.
+- **Culinary groups represented**: B (American) and D (Norwegian, Finnish, Swedish).
+- **Searches run** (2026-12-05, curl, HTTP status recorded):
+  - Norwegian: `elgbiff oppskrift` — matprat.no `Elgbiff med bacon` (200) is a pan recipe; `Elgspyd` (200) turned out on reading to be pan-fried skewers with grilling only as an option, so it was not used as a grill source.
+  - Swedish: `stekt älgbiff i panna`, `älgbiff recept stekpanna` — gp.se (200), koket.se (200), arla.se (200, beef recipes only), gardssallskapet.se (200, a cut guide without quantities, not used as a recipe).
+  - Finnish: `hirvipihvi resepti pannulla` — kotikokki.net (200). viinilehti.fi (200) and wotkins.fi (200) both sear and then finish at 175–180 °C, so they belong to the oven-roast leaf.
+  - American: `elk steak pan sear temperature` — peaktoplate.com (200), outdooredge.com (200, same tradition, not added), hildaskitchenblog.com (403).
+  - Russian: `лосятина стейк на сковороде` returned stews, canned meat and whole baked pieces, no pan-fried steak with a doneness figure, so no Russian source is recorded here.
+
+## What this leaf still needs
+
+1. Numeric sources from two more traditions — the Swedish and Norwegian pan recipes both judge by eye, and a Nordic source that states a pan-sear pull temperature would open the consensus section.
+2. A Group A or Group C pan-seared treatment of this cut, if one exists in-language; the Japanese and Chinese searches run for the grill leaf found none.
+3. A Swedish pan-only recipe with quantities and a probe step; the best Swedish candidate (koket.se, Ayla Canpunar) sears in the pan but finishes at 120 °C in the oven and therefore belongs to the oven-roast leaf.

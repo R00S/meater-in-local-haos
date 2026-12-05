@@ -1,0 +1,132 @@
+<!-- KCE:CUT_METHOD
+type: cut_method
+slug: moose_steak
+method: smoker
+name: Moose Steak × Smoker
+category: game
+meat: moose
+cut_type: Moose
+rest_time_min: 15
+rest_time_max: 20
+carryover_temp_c: 4
+-->
+# Moose Steak × Smoker — Recipe Temperature Research
+
+> **Partial leaf.** Two verified sources, one of them numeric. The method is real and is cooked on
+> both sides of the Atlantic, but the leaf does not yet meet the 4–6 source-recipe gate in
+> `RECIPE_COLLECTION_TOR.md`, and no consensus below should be read as settled.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `game` |
+| Cut type folder | `moose/` |
+| Cut slug | `moose_steak` |
+| Method slug | `smoker` |
+| File | `moose_steak-smoker.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/game/moose/moose_steak-smoker.md` |
+
+## Cut profile
+
+Smoking treats a moose steak as if it were a much fatter piece of meat, and the whole method is
+built around that mismatch. Smoke at 107–120 °C transfers heat slowly and dries the surface, so a lean
+moose or elk backstrap can spend an hour or two in the smoke and still be juicier than it would be
+after six minutes on a grill — but only because the pit temperature is below the point where the
+muscle fibres contract hard. The American source smokes at 225 °F (107 °C) and pulls at 130 °F
+(54 °C); the Finnish tradition cures the fillet in salt, juniper and sugar first and then cold-smokes
+it for about half an hour, which is a preserving method that never intends to cook the meat through at
+all. Those are two different endpoints in the same method: one is a hot-smoked steak that still needs
+a rest and a sear to be a steak, the other is a cold-smoked, salt-cured fillet sliced thin like
+gravlax. Nothing in between is documented here. Because the muscle has 1–3 % fat, the smoke does not
+need to render anything — there is no fat cap to break down — and the surface can dry into a firm
+"bark" long before the centre is warm, which is why the numeric source wraps the meat in foil for the
+rest instead of leaving it on the grate.
+
+## Styckesprofil
+
+Rökning behandlar en älgbiff som om den vore en mycket fetare detalj, och hela metoden är byggd kring
+den skillnaden. Rök vid 107–120 grader flyttar värme långsamt och torkar ytan, så en mager älgrygg kan
+ligga en eller två timmar i röken och ändå bli saftigare än efter sex minuter på en grill — men bara
+därför att ugnstemperaturen ligger under den punkt där fibrerna drar ihop sig hårt. Den amerikanska
+källan röker vid 225 °F (107 grader) och tar av vid 130 °F (54 grader); den finska traditionen saltar
+först fileen med enbär och socker och varmröker den sedan ungefär en halvtimme, vilket är en
+konserveringsmetod som inte alls syftar till att genomsteka köttet. Det är två olika slutpunkter i
+samma metod: den ena är en varmrökt biff som fortfarande behöver vila och en yta för att bli en biff,
+den andra är en kallrökt, saltad file som skivas tunt som gravlax. Ingenting däremellan finns
+dokumenterat här. Eftersom muskeln bara har ett par procent fett behöver röken inte rendera något, och
+ytan kan torka till en fast yta långt innan kärnan är varm — därför lindar den källa som anger
+temperatur in köttet i folie under vilan i stället för att låta det ligga kvar på gallret. Sonden
+sätts i mitten av den tjockaste muskeldelen.
+
+## Source recipes
+
+### 1. Smoked Elk Backstrap (American, Matt Burgess / The Dude Blog)
+**Inspired by**: Matt Burgess, The Dude Blog; https://thedudeblog.com/smoked-elk (fetched 2026-12-05, HTTP 200). *Elk is a named comparator; the source's cut is the backstrap, the same muscle as moose ytterfilé.*
+**Serves**: 8–10 · **Prep**: 20 min · **Cook**: about 2 h 30 min · **Rest**: 15 min
+
+**Ingredients**
+- 5 lb (2.3 kg) elk backstrap (or tenderloin, or steak)
+- Mustard, as a binder (mayonnaise or honey may be substituted)
+- 1 tbsp onion powder
+- 1 tbsp garlic powder
+- 3 tbsp rosemary
+- 2 tbsp paprika
+- 2 tbsp salt
+- 2 tbsp black pepper
+- Optional: 2 tbsp Traeger Saskatchewan rub
+- Applewood pellets
+
+**Method**
+1. Add applewood pellets and preheat the smoker to 225 °F (107 °C).
+2. Rub mustard generously over the meat, then mix all the seasonings and coat every side, working the rub in so it forms a paste.
+3. Place the meat on the smoker, close the lid, and smoke until the internal temperature reaches 130 °F.
+4. Insert the probe lengthwise into the centre of the thickest part of the backstrap, away from the tapered end, and leave it in — the source uses a wireless probe so the lid stays closed.
+5. **Pull at 54 °C (130 °F)**. The source reports about 2.5 hours to reach it.
+6. Wrap the meat in aluminium foil and rest 15 minutes; the source says this gives "a nice medium temperature".
+
+*Final serving temperature: **not stated by source** (the source describes the rested result as medium).*
+
+---
+
+### 2. Riimisuolattua hirven fileetä kevyesti savustettuna (Finnish, Markus Maulavirta / Jahti & Kalastus)
+**Inspired by**: Markus Maulavirta, Jahti & Kalastus (jahtimedia.fi); https://jahtimedia.fi/riistaruoka/riimisuolattua-hirven-fileeta-kevyesti-savustettuna (fetched 2026-12-05, HTTP 200)
+**Serves**: 4 · **Prep**: 2–3 days curing + 2 h airing · **Cook**: about 30 min smoking · **Rest**: chilled
+
+**Ingredients**
+- ½ l coarse salt
+- 2–3 tbsp crushed juniper berries
+- 1 sprig rosemary (or 2 tsp dried)
+- 1 tbsp crushed black pepper
+- 4–5 tbsp sugar
+- Moose fillet (*hirven filee*)
+- *Pickle, to serve*: 1 l funnel chanterelles, 2 tbsp sugar, 1 tsp salt, juice of 1 lemon
+
+**Method**
+1. Mix the cure ingredients, roll the piece of meat in them and press the mixture firmly onto the meat.
+2. Wrap the meat in cling film and keep it in the fridge for two to three days, turning it in between.
+3. Take it out of the film, scrape the cure off, dry the meat thoroughly and let it air at room temperature for a couple of hours.
+4. Heat the smoke box (*savupönttö*) and lay the meat on the rack; smoke for about half an hour.
+5. No probe is used in this cold-smoking source and no internal temperature is given. **Pull temperature: not stated by source.** The cue is the half hour in light smoke, after which the fillet is cooled and sliced, not served hot.
+6. Cool and cut into thin slices; serve with the pickled funnel chanterelles.
+
+*Final serving temperature: **not stated by source** (the meat is served cold, as a cured product).*
+
+---
+
+## Collection status and search log
+
+- **Sources saved**: 2 — American (The Dude Blog, hot-smoked elk backstrap) and Finnish (Jahti & Kalastus, cold-smoked cured moose fillet). Two different traditions, and two different methods inside "smoker": hot smoke to a steak endpoint, and cold smoke as curing.
+- **Numeric sources**: 1 (American, 130 °F). **Two more are needed before `## Temperature consensus` may be opened** (`RECIPE_ANALYSIS_TOR.md`, Purpose); the leaf is therefore recorded as partial and the analysis sections are not written.
+- **Culinary groups represented**: B (American) and D (Finnish).
+- **Searches run** (2026-12-05, curl, HTTP status recorded):
+  - American: `smoked elk backstrap`, `smoked moose steak` — thedudeblog.com (200) was kept; bbqhero.com (403) states a 225 °F pit and a 125 → 135 °F two-stage pull in the search index but could not be read, so it is not cited; arteflame.com rejected as AI-assisted.
+  - Finnish: `savustettu hirvenliha`, `savuhirvi` — jahtimedia.fi (200) kept; meillakotona.fi (200) is a smoking guide with temperatures rather than a recipe, and was not counted; yle.fi (200) is a news article quoting a smokehouse master at 72 °C, also not a recipe.
+  - Norwegian: `røkt elg` — matprat.no `Røkt elgstek` (200) smokes a whole roast (*elgstek*) in a covered pot, a different cut, so it was not used for this leaf.
+  - Swedish: `rökt älgfilé`, `varmrökt älg` — no Swedish recipe for a smoked moose steak was found in this pass.
+
+## What this leaf still needs
+
+1. Two more sources from different traditions, at least one numeric: a Norwegian hot-smoked `elgbiff` or a Swedish `varmrökt älgfilé` would fill it.
+2. A decision on whether the Finnish cold-smoked, cured fillet belongs in this leaf or deserves its own method register; it is recorded here because the source calls the process smoking and because no other leaf covers curing.
+3. A Group A or C smoked treatment, if one exists in-language.

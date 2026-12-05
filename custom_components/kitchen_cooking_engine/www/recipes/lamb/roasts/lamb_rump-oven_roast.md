@@ -6,91 +6,177 @@ name: Lamb Rump × Oven Roast
 category: lamb
 meat: lamb
 cut_type: Roasts
+rest_time_min: 6
+rest_time_max: 15
+carryover_temp_c: 3
 -->
 # Lamb Rump × Oven Roast — Recipe Temperature Research
 
-⚠️ **STATUS: COLLECTION IN PROGRESS** — 3 of 4–6 required source recipes collected (all Culinary Group B). Needs Group A (e.g. Korean/Japanese spiced lamb rump), Group C (e.g. Arabic harissa-rubbed lamb rump), and Group D (e.g. Scandinavian juniper-crusted lamb rump) before Temperature consensus and Data applied sections can be written.
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `lamb` |
+| Cut type folder | `roasts/` |
+| Cut slug | `lamb_rump` |
+| Method slug | `oven_roast` |
+| File | `lamb_rump-oven_roast.md` |
 
 ## Cut profile
 
-Lamb rump (also called lamb rump steak or rump roast) is the rear-end, triangular muscle mass — the biceps femoris and associated gluteal muscles — sitting just above the hind leg. Each portion weighs 150–280 g and has a generous cap of fat running across one side that self-bastes the meat during roasting. The rump is moderately worked, making it more flavourful than the loin but still tender enough for quick-roast medium-rare cookery. It is firmer than fillet and benefits from pan-searing before oven-finishing to develop the fat cap and crust.
-
-**Anatomy and structure**: the rump is a compact, tapering muscle with grain running lengthways. The fat cap sits on one broad face and should be scored before cooking to help it render. The meat has modest intramuscular fat — more than loin, less than shoulder — giving a good balance of flavour and tenderness. There are no bones.
-
-**Temperature target**: lamb rump is most often cooked to medium-rare at 52–57 °C / 125–135 °F (target 54 °C / 130 °F). Culinary tradition explicitly targets this range. Richard Corrigan (GBC) gives the most specific published guidance: "55–60 °C when tested with a meat thermometer" for a medium-rare finish. Going beyond 66 °C / 150 °F (well-done) results in a tougher, drier texture.
-
-**Probe placement**: insert from the tapered end of the rump portion, pushing the tip to the geometric centre of the thickest part. The probe should run parallel to the length of the muscle grain, not into the fat cap. If multiple rumps are in the pan, probe the thickest piece.
+Lamb rump is the compact block of muscle from the top of the hind leg — the biceps femoris and the gluteals sitting above the chump, under a broad sheet of external fat — sold boneless at 180–500 g in British, Australasian, Danish and German butchery. Its shape is the problem the oven has to solve: the block tapers, so the thin end is always ahead of the thick end, and the fat cap insulates the surface that sits beneath it. Roasting therefore rewards a hot sear on the fat side first and an oven phase short enough that the tapered end never passes the target — most published rump recipes finish the whole joint in 6–25 minutes at 170–220 °C after searing. Carryover is significant: the rump is a dense, compact block with little surface area, so a 3–5 °C rise after the pan leaves the oven is normal and every source in this collection pulls below its serving target. The fat cap should be scored so that it renders into the meat instead of steaming it.
 
 ## Styckesprofil
 
-Lammrumsteken ska börja med fettlocket nedåt i en het panna så att fettet renderar och ytan får färg, och sedan gå vidare i ugnen där den stora muskelmassan värms jämnt. Vänd den en gång och mät i mitten — rosa kärna för medium-rare, fastare för medium — och kom ihåg att eftervärmen är påtaglig i en hel bit. Låt den vila täckt innan den skivas, så stannar saften i köttet. Skyn i pannan ger en fyllig sås.
+Lammrostbiff i ugn blir jämn och saftig när kappan först får renderas i en het panna och köttet sedan går klart i ugnen. Rista fettkappan i rutmönster, lägg biten med kappan nedåt i pannan och vänd den så att alla sidor får färg innan formen ställs in. Sätt ugnen lågt och räkna med kort tid — biten är liten och den avsmalnande änden blir klar före den tjocka. Mät i mitten av den tjockaste delen, låt steken vila och skär den tvärs över fibrerna så stannar saften i skivorna.
 
 ## Source recipes
 
-### 1. Lamb Rump with Salsify and Wild Mushrooms (inspired by Richard Corrigan)
-**Inspired by**: Richard Corrigan, greatbritishchefs.com/recipes/lamb-rump-salsify-recipe  
-**Serves**: 4 · **Prep**: 20 min · **Cook**: 30 min (including sides) · **Rest**: 6–8 min
+### 1. Richard Corrigan — Roasted lamb rump with salsify and wild mushrooms
+**Inspired by**: Richard Corrigan, Great British Chefs; https://www.greatbritishchefs.com/recipes/lamb-rump-salsify-recipe (fetched 2026-12-05, HTTP 200)
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 6–8 min (lamb component) · **Rest**: 6–8 min
 
 **Ingredients** (lamb component)
 - 4 lamb rumps, 180 g each
-- salt, to taste
-- 1 knob of unsalted butter
-- vegetable oil
+- 1 knob of butter
+- salt
+- a dash of vegetable oil
 
 **Method**
 1. Preheat the oven to 220 °C / gas mark 8.
-2. Season the lamb rumps all over with salt.
-3. Heat a dash of vegetable oil in an ovenproof pan over medium-high heat. Once hot, add the lamb skin-side (fat cap) down; allow the fat to render until golden — approximately 3–4 minutes.
-4. Turn and colour evenly on all sides.
-5. Add a good knob of butter; allow to foam and baste the lamb.
-6. **Insert MEATER probe from the tapered end into the thickest rump, tip at geometric centre, parallel to grain.**
-7. Place the pan into the oven and cook for **6–8 minutes** for a medium-rare finish.
-8. **Pull at 55–60 °C (131–140 °F).** Corrigan's explicit temperature: "55–60˚C when tested with a meat thermometer."
-9. Remove from the oven; rest 6–8 minutes. Final serving temperature: **57–62 °C / 135–144 °F** (rosy throughout, fat cap rendered, rich lamb flavour).
+2. Season the lamb rumps all over with salt. Place a pan over a medium-high heat.
+3. Add the lamb skin-side down and let the fat render out. Once golden, turn and colour evenly on all sides.
+4. Add a good knob of butter, let it foam and baste the lamb with it.
+5. Insert the probe from the tapered end of the thickest rump, tip at the geometric centre, running parallel to the grain and clear of the fat cap.
+6. Put the pan into the oven and cook for 6–8 minutes.
+7. **Pull at 55–60 °C** (131–140 °F). Corrigan's own instruction is "6-8 minutes for a medium rare finish – or 55-60˚C when tested with a meat thermometer".
+8. Rest 6–8 minutes in the pan. Final serving temperature: **58–63 °C / 136–145 °F** (medium rare; carryover of about 3 °C added to the source's reading, which is the only figure the source states).
 
 ---
 
-### 2. Rump of Lamb with Baby Gem Lettuce (inspired by Tom Kitchin)
-**Inspired by**: Tom Kitchin (The Kitchin, Edinburgh), greatbritishchefs.com/recipes/lamb-rump-recipe  
-**Serves**: 4 · **Prep**: 25 min · **Cook**: 15 min (lamb component) · **Rest**: 10 min
+### 2. Daniel Puskas (Sixpenny) — Dry-aged lamb rump with caramelised pumpkin juice
+**Inspired by**: Daniel Puskas, Gourmet Traveller; https://www.gourmettraveller.com.au/recipe/chefs-recipes/daniel-puskas-dry-aged-lamb-rump-with-caramelised-pumpkin-juice-8516 (fetched 2026-12-05, HTTP 200)
+**Serves**: 4 · **Prep**: 20 min (+2 h bringing the rump to room temperature) · **Cook**: 20–30 min · **Rest**: 10 min
 
-**Ingredients** (lamb component)
-- 4 lamb rumps, approximately 250 g each
-- salt and pepper, to taste
-- vegetable oil, for searing
+**Ingredients**
+- 2 boneless dry-aged lamb rumps, 500 g each, skin and fat cap on
+- grapeseed oil, for brushing
+- salt
 
 **Method**
-1. Preheat the oven to 200 °C / gas mark 6.
-2. Season the lamb rumps all over with salt and pepper.
-3. Heat a dash of oil in a heavy ovenproof pan over high heat. Sear the rumps, browning all over — approximately 2–3 minutes total.
-4. **Insert MEATER probe from the tapered end into the thickest rump, tip at geometric centre.**
-5. Transfer the pan to the oven and cook for **4–6 minutes** to achieve a medium-rare finish.
-6. **Pull at 52–55 °C (125–131 °F).** Kitchin's criterion: "medium-rare finish" for 250 g rumps at 200 °C in 4–6 minutes corresponds to this temperature range given the pan residual heat and carryover.
-7. Remove and leave to rest for 10 minutes before plating. Final serving temperature: **54–57 °C / 129–135 °F** (deep pink, juicy, Michelin-quality presentation).
+1. Take the rumps out of the fridge two hours before cooking so they come to room temperature.
+2. Heat an ovenproof frying pan over a high heat. Brush the lamb with oil, season with salt and sear until browned all over, 3–4 minutes.
+3. Insert the probe into the centre of the thickest rump from the tapered end, tip parallel to the grain.
+4. Transfer the pan to a 170 °C oven with the lamb skin-side down and roast until the internal temperature reaches 52 °C on a meat thermometer, 20–30 minutes.
+5. **Pull at 52 °C** (126 °F). Puskas takes the rump out at 52 °C and lets the carryover finish the job.
+6. Rest in a warm place for 10 minutes. Final serving temperature: **55–57 °C / 131–135 °F** (medium rare; carryover of about 3 °C over the source's pull figure, the only one it states).
 
 ---
 
-### 3. Herb-Crusted Lamb Rump (inspired by Pierre Koffmann)
-**Inspired by**: Pierre Koffmann, greatbritishchefs.com/recipes/lamb-butternut-squash-recipe  
-**Serves**: 6 · **Prep**: 40 min · **Cook**: 20 min (lamb component) · **Rest**: 5 min
+### 3. Holger Rørby Madsen — Lammeculotte (ovn)
+**Inspired by**: Holger Rørby Madsen, Madens Verden; https://madensverden.dk/lammeculotte (fetched 2026-12-05, HTTP 200)
+**Serves**: 4 · **Prep**: 10 min (+30 min to 12 h marinade) · **Cook**: ca. 20 min · **Rest**: 5 min
 
-**Ingredients** (lamb component)
-- 6 lamb rumps, each 250 g
-- 50 ml olive oil
-- salt and pepper, to taste
-- 1 tsp thyme, 1 tsp rosemary, 1 tsp oregano, 1 tsp parsley, 1 small garlic clove (blitzed to herb crust)
-- 80 g breadcrumbs
-- Dijon mustard (for basting)
+**Ingredients**
+- 600 g lammeculotte (lamb rump), fat cap scored in small diamonds
+- 4 tbsp olive oil
+- 2 tbsp rosemary, finely chopped
+- 4 garlic cloves, finely chopped or pressed
+- 1 untreated lemon, zest plus 1 tbsp juice
+- salt and freshly ground pepper
 
 **Method**
-1. Preheat the oven to 230 °C / gas mark 8.
-2. Season the lamb. Heat olive oil in a roasting pan over high heat; seal the rumps until lightly golden all over.
-3. **Insert MEATER probe from the tapered end of the largest rump, tip at geometric centre.**
-4. Transfer to the oven and roast for **4–5 minutes**.
-5. Remove; baste in juices; spread Dijon mustard over the meaty side and press the herb-breadcrumb crust on top.
-6. **Pull at 52–55 °C (125–131 °F).** Koffmann's "medium-rare" for 250 g rumps at 230 °C in 4–5 minutes (high-heat method, faster penetration, crust applied post-roast).
-7. Return to oven for 1–2 minutes to set the crust. Rest 5 minutes. Final serving temperature: **54–57 °C / 129–135 °F** (herb-crusted, rosy, classically French).
+1. Score the fat cap in small diamonds without cutting into the meat. Stir the marinade together from the oil, rosemary, garlic, lemon zest and juice.
+2. Marinate the culotte for at least 30 minutes (8–12 hours is better), then bring it out of the fridge half an hour before cooking.
+3. Heat the oven to 180 °C fan. Put the marinated culotte in an ovenproof dish and season with salt and pepper.
+4. Insert the probe into the centre of the thickest part, from the tapered end, clear of the fat cap.
+5. Roast for about 20 minutes, or until the desired core temperature is reached; the source says the time depends on the size of the culotte.
+6. **Pull at 62–65 °C** (144–149 °F) for *rosa*, the source's own band. Its fuller table reads: rosa 62–65 °C, mere tilberedt 65–68 °C, gennemstegt 70–72 °C.
+7. Rest 5 minutes. Final serving temperature: **64–68 °C / 147–154 °F** (*rosa* to *mere tilberedt*; the source states the core band, not a separate serving figure).
 
 ---
 
-*Further source recipes needed: Group A (e.g. Korean gochujang-spiced lamb rump oven-roast), Group C (e.g. Moroccan harissa-rubbed lamb rump with ras el hanout), Group D (e.g. Scandinavian juniper and thyme lamb rump with lingon). Check koreanbapsang.com, marocmama.com, themediterraneandish.com, koket.se.*
+### 4. Michael Wolken — Lammhüfte
+**Inspired by**: Michael Wolken, essen & trinken 10/2019; https://www.essen-und-trinken.de/rezepte/lammhuefte-13461770.html (fetched 2026-12-05, HTTP 200)
+**Serves**: 4 · **Prep**: 5 min (+30 min tempering) · **Cook**: ca. 30 min · **Rest**: 5 min
+
+**Ingredients**
+- 800 g Lammhüfte (lamb rump), about 200 g per portion
+- 1 tbsp olive oil
+- salt, pepper
+- 1 tbsp cold butter
+- 8 sprigs of thyme
+- fleur de sel
+
+**Method**
+1. Temper the lamb out of the fridge for 30 minutes before cooking.
+2. Heat the oil in a pan and brown the rump all over at high heat for about 1 minute; season with salt and pepper.
+3. Put the rump on a flat plate, lay the butter and thyme on the meat and insert the probe from the tapered end into the centre.
+4. Cook in a 110 °C oven on the second shelf from the bottom to a core temperature of 58–59 °C, about 30 minutes, turning once. (The source notes gas and fan ovens are not recommended for this low setting.)
+5. **Pull at 58–59 °C** (136–138 °F). The source's target for a pink, evenly cooked rump.
+6. Rest 5 minutes between two plates, turning once. Final serving temperature: **60–62 °C / 140–144 °F** (medium; carryover over the source's core figure, which is the only temperature it states).
+
+---
+
+### 5. Whole Meat (ホールミート) — ラム肉ランプの豪華ロースト
+**Inspired by**: Whole Meat, ラム肉ランプの豪華ロースト (Provençal-style roast lamb rump); https://wholemeat.jp/ja/blogs/recipe/occitan-roasted-lamb-chump-rump (fetched 2026-12-05, HTTP 200)
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 20–25 min · **Rest**: 5 min
+
+**Ingredients**
+- 2 lamb rumps (ラム肉ランプ), 450 g each
+- 125 ml extra virgin olive oil
+- ½ lemon (juice is fine)
+- 15 g rosemary, finely chopped
+- 15 g thyme
+- 500 g cherry tomatoes
+- 500 g green beans, topped and tailed
+- 50 g black olives, roughly chopped
+- salt and pepper
+
+**Method**
+1. Score the fat of the rumps at even intervals with a knife.
+2. Heat the oven to 180 °C. Heat about 1 tbsp of olive oil in a pan over a medium heat and fry the seasoned rumps fat-side down for 5–7 minutes until golden.
+3. Scatter the herbs over the meat and the rest into an oven tray. Put the rumps in the tray fat-side up with the cherry tomatoes around them, pour over about 100 ml of olive oil and roast for 20–25 minutes — a little longer if you want it well done.
+4. Insert the probe into the centre of the thickest rump, from the tapered end, clear of the fat cap, before the tray goes in.
+5. **Pull temperature: not stated by source.** The recipe judges the roast by time alone — 20–25 minutes at 180 °C, "a little longer for well done" — and gives no internal temperature.
+6. Cover with aluminium foil and rest about 5 minutes, then cut into portions. Final serving temperature: **not stated by source**.
+
+---
+
+## Temperature consensus
+
+| Tradition | Preferred doneness name | Final serving temp |
+|-----------|------------------------|--------------------|
+| British (Corrigan) | medium rare | 55–60 °C |
+| Australian (Puskas) | medium rare | 52 °C |
+| German (Wolken) | medium / rosa | 58–59 °C |
+| Danish (Madsen) | rosa | 62–65 °C |
+| Japanese (Whole Meat) | by time only | not stated by source |
+
+### Non-numeric comparators
+
+- **Whole Meat (Japanese)**: `not stated by source` — doneness is judged by 20–25 minutes at 180 °C and "a little longer for well done", with a 5-minute foil rest. No thermometer figure appears anywhere in the recipe.
+
+The leaf holds five source recipes, four of them numeric; the 52–65 °C range rests on the numeric ones, and the Japanese card is carried beside the table as a comparator rather than inside the range.
+
+The full observed range across the numeric sources is **52–65 °C** internal. Mapped onto this cut's `KCE:CUT` bands, Puskas's 52 °C sits at the top of `rare` and the bottom of `medium_rare`, Corrigan's 55–60 °C and Wolken's 58–59 °C occupy `medium_rare` to `medium`, and Madsen's 62–65 °C reaches `medium` and touches `medium_well`. The spread is driven by two different things: pull-versus-serving convention (Puskas pulls at 52 °C for a 500 g rump and lets a 10-minute rest carry it to the low fifties, while Madsen quotes the core band at the moment the culotte leaves the oven) and the fat cap, which lets the Danish and German cooks run the block hotter without the lean eye drying. A third factor is size: a 500 g dry-aged rump at 170 °C and a 600 g culotte at 180 °C fan are not the same thermal load. The divergence is the finding, not an error to reconcile.
+
+`recommended_doneness` for this cut is **medium_rare** (52–57 °C): it is where the Australian and British sources land, it is the band the cut file already declares, and it is the only band that both a 20-minute and a 30-minute roast can hit without the tapered end overshooting. The Danish source is a deliberate outlier and should be named as such: Danish *rosa* starts at 62 °C, which is `medium` on this cut's scale, so a user following a Danish recipe to the letter will get a noticeably firmer rump than a British one.
+
+## What makes this method special
+
+The oven is the only method that cooks the rump from two directions at once while the fat cap bastes the top face: radiant heat from above, contact heat from the pan below, and a layer of rendering fat in between. That matters because the rump has an irregular, tapering profile — a pan alone overcooks the thin end before the thick end is warm, and the dry oven air equalises the two. The fat cap is the reason the method tolerates 110 °C as well as 220 °C: at 110 °C (Wolken) it renders slowly and conductively, giving a 30-minute window in which the core moves only a few degrees, while at 220 °C (Corrigan) it crisps and shields the meat from the worst of the radiant heat for the 6–8 minutes the block is in the oven. Behaviour changes markedly across the range: at 52 °C the muscle is still springy and the fat just translucent; at 58–60 °C the fibres have shortened and the interior is uniformly pink; by 62–65 °C the outer third has gone grey and the fat cap has rendered fully into the pan. Carryover is the method's hidden variable — a 180–500 g block with that much mass and so little surface keeps climbing for several minutes after it leaves the oven, which is why every numeric source here pulls below its serving target.
+
+## Summary
+
+Roasting gives the rump a browned, rendered fat cap and an even pink interior while keeping the tapered end from drying out, which no single-heat method manages as reliably. It suits the cut because the fat cap is thick enough to baste the meat through a short, hot oven phase and forgiving enough to survive a long, low one. The cost is that the oven hides the endpoint: without a probe the difference between 55 °C and 65 °C is a few minutes and no visible cue. Choose this method when you want a whole carved rump on a plate rather than slices off a grill, and pull it below the doneness you want.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-05. Five source recipes from five traditions (GB, AU, DE, DK, JP), four numeric; consensus computed on the numeric ones with the Japanese card as a non-numeric comparator; probe step, pull step and serving line in every recipe; summary is four sentences and does not restate the table.
+
+## Collection status and search log
+
+- **Numeric sources**: 4 of 5 (Corrigan, Puskas, Wolken, Madsen). Whole Meat is non-numeric and is carried as a comparator.
+- **Culinary groups represented**: A (Japanese), B (British, Australian, German), D (Danish). **Group C is absent** — see the identity note below.
+- **Search languages used**: English (lamb rump, roast lamb rump, lamb chump), Danish (lammeculotte, lammeculotte ovn, kernetemperatur), German (Lammhüfte, Lammhüfte Braten Kerntemperatur), Japanese (ラムランプ レシピ 焼き方 温度, ラム肉ランプ ロースト), Swedish (lammrumstek, lammrostbiff, lammstek ugn), Turkish (kuzu külbastı, kuzu but fırın), Chinese (烤羊腿 温度), Arabic (فخذ الخروف). Each query was run in the language the tradition publishes in, and only pages written in that language were stored.
+- **Identity note (why Group C is empty here)**: the rump exists as a separate retail cut in British, Australasian, Danish, German and Japanese butchery. In the Turkish, Arabic, Persian and North African traditions the same region is not separated — the leg (*but*, *fakhdh*, *rân*) is cut whole or into slices. Turkish *külbastı*, the nearest grilled equivalent, is explicitly cut from *kuzu but* (the leg) and is a dish name rather than a cut, so it was not stored as a source for this cut; it is recorded as a comparator in `lamb_rump.md`. No Group C recipe for a separately butchered lamb rump was found in-language.
+- **Pages fetched and rejected**: `https://www.seriouseats.com` (HTTP 402), `https://www.ica.se` (HTTP 403), `https://www.maangchi.com` (HTTP 403); Babylonstoren's South African lamb-rump product page returned HTTP 200 but its cooking instructions are rendered client-side and were not readable, so they were not used.
