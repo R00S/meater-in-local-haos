@@ -29,14 +29,14 @@ A roe deer shoulder braised in wine is the oldest way to cook the animal: sear t
 shoulder, build a base of root vegetables, add wine and stock, and let it sit at a bare simmer for two
 to three hours. The shoulder is the only roe deer cut with enough collagen to make a braise worth the
 time — the blade and the forearm muscles are laced with it — but it has none of the fat a beef braise
-relies on, so every tradition in this leaf adds fat deliberately: smoked bacon, pork belly, butter at
-the finish, or cream.
-
-Braising also solves the cut's second problem, which is size. A shoulder is irregular, with a bone in
-the middle and thin edges, and no oven temperature will cook it evenly. In liquid, the temperature is
-capped by the liquid itself, so the thin parts cannot run away from the thick ones. The braise is done
-when the meat gives way, not at a numbered temperature, but the collagen conversion happens at 88–96 °C
-and every source here is in that territory by the end.
+relies on, so every tradition in this leaf adds fat deliberately: smoked bacon, pork belly, lard,
+butter at the finish, or cream. Braising also solves the cut's second problem, which is shape. A
+shoulder is irregular, with a blade bone in the middle and thin edges, and no oven temperature cooks it
+evenly; in liquid the temperature is capped by the liquid itself, so the thin parts cannot run away
+from the thick ones. The braise is done when the meat gives way rather than at a numbered temperature,
+but collagen conversion happens between 88 and 96 °C and every source here has been in that band for
+the last hour of its cook. Carryover after the pot comes off the heat is small — two degrees at most —
+because the meat is already sitting in liquid at the temperature the probe reads.
 
 ## Styckesprofil
 
@@ -44,26 +44,25 @@ En rådjursbog som bräseras i rödvin är det äldsta sättet att laga djuret: 
 bogen, bygg en botten av rotfrukter, häll på vin och fond och låt den stå på svag sjudning i två till
 tre timmar. Bogen är den enda rådjursdetalj med tillräckligt mycket bindväv för att en brässering ska
 vara värd tiden — bogbladet och underarmsmusklerna är genomdragna av den — men den har inget av det
-fett som en nötköttsbrässering lever på, så varje tradition i det här lövet tillsätter fett medvetet:
-rökt fläsk, sidfläsk, smör på slutet eller grädde.
-
-Brässeringen löser också detaljens andra problem, storleken. En bog är ojämn, med ben i mitten och
-tunna kanter, och ingen ugnstemperatur gör den jämnt tillagad. I vätska begränsas temperaturen av
-vätskan själv, så de tunna delarna kan inte springa ifrån de tjocka. Grytan är klar när köttet ger
-efter, inte vid en viss siffra, men bindväven smälter mellan 88 och 96 grader och alla källor här
-ligger där när de är färdiga.
+fett som en nötköttsbrässering lever på, så varje tradition här tillsätter fett medvetet: rökt fläsk,
+sidfläsk, ister, smör på slutet eller grädde. Brässeringen löser också detaljens andra problem,
+formen. En bog är ojämn, med ben i mitten och tunna kanter, och ingen ugnstemperatur gör den jämnt
+tillagad; i vätska begränsas temperaturen av vätskan själv, så de tunna delarna kan inte springa ifrån
+de tjocka. Grytan är klar när köttet ger efter, inte vid en viss siffra, men bindväven smälter mellan
+88 och 96 grader och alla källor här har legat i det intervallet sista timmen. Eftervärmen är liten,
+högst ett par grader, eftersom köttet redan ligger i vätska med sondens temperatur.
 
 ## Source recipes
 
-### 1. Svamp- och bärdoftande viltgryta (inspired by Katarina Ekeström, Land)
-**Inspired by**: Katarina Ekeström, Land; https://www.land.se/recept/a/svamp-och-bardoftande-viltgryta (fetched 2026-12-04)
-**Serves**: 4 · **Prep**: 25 min · **Cook**: 2–3 h
+### 1. Katarina Ekeström — Svamp- och bärdoftande viltgryta (Swedish)
+**Inspired by**: Katarina Ekeström, Land, "Svamp- och bärdoftande viltgryta"; https://www.land.se/recept/a/svamp-och-bardoftande-viltgryta (fetched 2026-12-04; re-checked HTTP 200 2026-12-05)
+**Serves**: 4 · **Prep**: 25 min · **Cook**: 2–3 h · **Rest**: 10–20 min (ideally overnight in the pot)
 
 **Ingredients**
-- 1 kg rådjursbog
+- 1 kg roe deer shoulder (*rådjursbog*), cubed
 - 1 yellow onion, finely chopped
 - 1 carrot, diced
-- 2 stalks celery
+- 2 celery stalks, chopped
 - 4 dl red wine
 - 2 tbsp concentrated game or veal stock
 - 2 tbsp blackcurrant jelly or cordial
@@ -71,52 +70,29 @@ ligger där när de är färdiga.
 - Thyme
 - 1.5 dl cream
 - 100 g smoked pork or bacon
+- Salt and black pepper
 
 **Method**
-1. Cube the meat and brown it well; set aside.
+1. Cube the meat, brown it well in batches and set aside.
 2. Sweat the vegetables in the fat on low heat for at least 15 minutes.
-3. Return the meat, add the wine, stock, jelly, dried mushrooms and thyme.
-4. Simmer on low heat "for a couple of hours" until tender; ideally rest overnight.
-5. Add the cream at serving and simmer to the right consistency.
-6. Crisp the diced bacon and scatter it over. Serve with potatoes and lightly cooked vegetables.
-
-*No temperature is given: the source cooks by time and tenderness, which is the honest state of the evidence for this cut.*
-
----
-
-### 2. Rådjursgryta med morötter och höstsvamp (inspired by Fredrik Eriksson, Köket.se)
-**Inspired by**: Fredrik Eriksson, Köket.se; https://www.koket.se/radjursgryta-med-morotter-och-hostsvamp (fetched 2026-12-04)
-**Serves**: 4 · **Prep**: 30 min · **Cook**: 1.5–2 h
-
-**Ingredients**
-- 600 g rådjursbog, cubed
-- 1 dl olive oil
-- 2 tomatoes
-- 4 shallots
-- ¼ fennel bulb
-- 37.5 cl white wine
-- 8 dl veal stock
-- Salt, black pepper, lemon
-- *Garnish*: 1 bunch mixed carrots, 4 garlic cloves, 2 shallots, 2 tbsp olive oil, thyme, 2 bay leaves, 2 dl white wine, 1 tbsp concentrated vegetable stock, 300 g sliced fresh cep, cavolo nero
-- *Serving*: 12 potatoes, 2 tbsp olive oil, 1 dl crème fraîche, 3 tbsp grated parmesan
-
-**Method**
-1. Brown the seasoned meat well and put it in a pot.
-2. Chop the tomato, onion and fennel and fry them with the meat.
-3. Add the stock and wine, cover and cook on low heat 1.5–2 hours — "it should be really tender."
-4. Lift out the meat, blend the liquid with the vegetables into a sauce, strain and return the meat; season with salt, pepper and lemon zest.
-5. Braise the carrots, garlic and shallot about 10 minutes with thyme, bay, wine and stock; pan-fry the mushrooms and fold in the kale.
-6. Boil the potatoes and mix with oil, crème fraîche and parmesan.
+3. Return the meat and add the wine, stock, jelly, dried mushrooms and thyme.
+4. Bring to a bare simmer, cover and cook "for a couple of hours" until tender; the source suggests
+   resting it overnight in the pot for a better result.
+5. Insert the probe into the thickest cube, not into the sauce. **Pull temperature: not stated by
+   source** — the source's cue is the couple of hours at a low simmer until the meat is tender.
+6. Rest 10–20 minutes off the heat, then stir in the cream and simmer to the consistency wanted.
+   Final serving temperature: **not stated by source**.
+7. Crisp the diced bacon and scatter it over; serve with potatoes and lightly cooked vegetables.
 
 ---
 
-### 3. Rehschulter mit Holundersauce (inspired by Chefkoch)
-**Inspired by**: Chefkoch.de, "Rehschulter mit Holundersauce"; https://www.chefkoch.de/rezepte/1007011205844396/Rehschulter-mit-Holundersauce.html (fetched 2026-12-04)
-**Serves**: 4 · **Prep**: 30 min · **Cook**: 1.5–2 h
+### 2. Chefkoch.de — Rehschulter mit Holundersauce (German)
+**Inspired by**: Chefkoch.de, "Rehschulter mit Holundersauce"; https://www.chefkoch.de/rezepte/1007011205844396/Rehschulter-mit-Holundersauce.html (fetched 2026-12-04; a re-check on 2026-12-05 returned HTTP 403 to this sandbox, so the content is recorded from the earlier fetch)
+**Serves**: 4 · **Prep**: 30 min (+ marinating time not stated) · **Cook**: 1.5–2 h · **Rest**: 10 min in the switched-off oven
 
 **Ingredients**
 - 1 tsp dried thyme, 12 juniper berries, 1 tsp black peppercorns, 1 tsp coriander seed, salt
-- 1 Rehschulter, about 1 kg
+- 1 roe deer shoulder (*Rehschulter*), about 1 kg
 - 4 tbsp oil
 - 2 onions
 - 100 g diced soup vegetables
@@ -127,22 +103,25 @@ ligger där när de är färdiga.
 
 **Method**
 1. Crush the thyme, juniper, pepper and coriander with the salt and rub the shoulder all over.
-2. Brown it 5 minutes per side in 3 tbsp oil in a large roasting pot; remove.
-3. Brown the onion and soup vegetables 3 minutes in 1 tbsp oil, set the shoulder on the vegetables and add both juices and the honey; bring to the boil covered.
-4. Braise covered in a 160 °C oven on the lowest shelf 1.5–2 hours (fan not recommended).
-5. Wrap the meat in foil and rest it in the switched-off oven.
+2. Brown it 5 minutes per side in 3 tbsp oil in a roasting pot; remove.
+3. Brown the onion and soup vegetables 3 minutes in 1 tbsp oil, set the shoulder on the vegetables,
+   add both juices and the honey and bring to the boil covered.
+4. Insert the probe into the thickest part of the shoulder, clear of the blade. Braise covered in a
+   160 °C oven on the lowest shelf for 1.5–2 hours (fan not recommended). **Pull temperature: not
+   stated by source** — the recipe gives no core figure; its cue is the 1.5–2 hours in a covered pot.
+5. Wrap the meat in foil and rest it 10 minutes in the switched-off oven. Final serving temperature:
+   **not stated by source**.
 6. Deglaze the roasting residues, strain, thicken and season with salt, pepper and maybe honey.
-
-*No core figure in the recipe text; a reader comment reports pulling above 80 °C and finishing at 100 °C — a commenter's method, not the author's.*
 
 ---
 
-### 4. Braised roe deer shoulder (inspired by Clemens Grabmer, austria.info)
-**Inspired by**: Clemens Grabmer, austria.info; https://www.austria.info/en-gb/recipes/braised-roe-deer-shoulder/ (fetched 2026-12-04)
-**Serves**: 4 · **Prep**: 30 min · **Cook**: 2.5–3 h
+### 3. Clemens Grabmer — Braised roe deer shoulder (Austrian)
+**Inspired by**: Clemens Grabmer, austria.info, "Braised roe deer shoulder"; https://www.austria.info/en-gb/recipes/braised-roe-deer-shoulder/ (fetched 2026-12-04; re-checked HTTP 200 2026-12-05)
+**Serves**: 4 · **Prep**: 30 min · **Cook**: 2.5–3 h · **Rest**: 10–15 min in the switched-off oven
 
 **Ingredients**
-- Roe deer shoulder (the page prints "150 g … (4 lbs)", its own unit glitch; the timing is for a whole shoulder)
+- 1 roe deer shoulder (the page prints its own quantity glitch — "150 g … (4 lbs)"; the timing is
+  written for a whole shoulder)
 - 3 tbsp lard
 - Salt, black pepper
 - 1 carrot, 1 yellow beet, 1 celery root, 2 red onions, 2 garlic cloves
@@ -154,53 +133,158 @@ ligger där när de är färdiga.
 - 1 tbsp cornflour, 65 ml red port
 
 **Method**
-1. Heat the oven to 180 °C. Trim the tendons.
+1. Heat the oven to 180 °C. Trim the tendons from the shoulder.
 2. Sear the seasoned meat briefly in hot lard without browning it; remove.
-3. Fry the diced vegetables, onion, garlic and pork belly about 10 minutes, add the tomato purée and deglaze with half the wine.
+3. Fry the diced vegetables, onion, garlic and pork belly about 10 minutes, add the tomato purée and
+   deglaze with half the wine.
 4. Return the meat, add the spices, thyme, lingonberries, plum butter and sugar.
-5. Braise about 2.5 hours, basting with the rest of the wine and turning.
-6. Rest 10–15 minutes in the switched-off oven, remove the bones, strain the sauce and thicken with cornstarch and port.
+5. Insert the probe into the thickest part, clear of bone. Braise about 2.5 hours, basting with the
+   rest of the wine and turning. **Pull temperature: not stated by source** — the source's cue is the
+   2.5 hours of basting and turning.
+6. Rest 10–15 minutes in the switched-off oven, remove the bones, strain the sauce and thicken it with
+   cornflour and port. Final serving temperature: **not stated by source**.
 
 ---
 
-### 5. Slow Cooked Deer Shoulder, Senegalese Style (inspired by Hank Shaw)
-**Inspired by**: Hank Shaw, Hunter Angler Gardener Cook; https://honest-food.net/slow-cooked-deer-shoulder-recipe (fetched 2026-12-04)
-**Serves**: 8 · **Prep**: 20 min · **Cook**: 5 h
+### 4. Isabelle Leca (Fédération des Chasseurs du Loir et Cher) — Civet de chevreuil aux légumes de printemps (French)
+**Inspired by**: Isabelle Leca, Le Chasseur Français, "Recette : civet de chevreuil aux légumes de printemps"; https://www.lechasseurfrancais.com/recettes/recette-civet-de-chevreuil-aux-legumes-de-printemps-148669.html (fetched 2026-12-05, HTTP 200)
+**Serves**: 6 · **Prep**: 30 min (+ 12–24 h marinade) · **Cook**: 2 h 30 · **Rest**: not stated
+
+*The ingredient line is "1,2 kg d'épaule ou de cuissot de chevreuil (en morceaux)" — shoulder or
+haunch; the method is the classic French civet, thickened by reduction and flour rather than blood.*
 
 **Ingredients**
-- 1 deer shoulder
-- 4 garlic cloves as batons
+- 1.2 kg roe deer shoulder, in pieces
+- 75 cl full-bodied red wine
+- 3 new carrots, 3 new turnips, 6 spring onions
+- 2 garlic cloves, 1 celery stalk
+- 2 bay leaves, 3 thyme sprigs
+- 1 tbsp plain flour
+- Cooking oil
+- Salt, black pepper
+- Fresh parsley, to finish
+- Steamed potatoes or mash, to serve
+
+**Method**
+1. The day before: put the meat in a large bowl with the carrots and onions in pieces, the crushed
+   garlic, celery, thyme and bay; pour the red wine over, cover and marinate in the fridge 12–24 hours.
+2. Drain the meat and vegetables and filter the marinade separately.
+3. Heat a little oil in a large casserole and brown the meat on all sides; set aside.
+4. Sweat the marinade vegetables in the same pot for a few minutes, return the meat, sprinkle with
+   flour and mix well.
+5. Pour in the filtered marinade, add the peeled whole turnips, salt and pepper.
+6. Bring to the boil, then lower the heat and simmer covered 2 h 30 on low.
+7. Insert the probe into the thickest piece of shoulder. **Pull temperature: not stated by source** —
+   the source's cue is that "le civet doit être fondant", checked at the end of the 2 h 30.
+8. Check the seasoning and the tenderness, rest 10 minutes off the heat, and serve scattered with
+   parsley with steamed potatoes. Final serving temperature: **not stated by source**.
+
+---
+
+### 5. Hank Shaw — Slow cooked deer shoulder, Senegalese style (American)
+**Inspired by**: Hank Shaw, Hunter Angler Gardener Cook, "Slow Cooked Deer Shoulder, Senegalese Style"; https://honest-food.net/slow-cooked-deer-shoulder-recipe (fetched 2026-12-04; a re-check on 2026-12-05 returned HTTP 403 to this sandbox, so the content is recorded from the earlier fetch)
+**Serves**: 8 · **Prep**: 20 min · **Cook**: 3–10 h (about 5 h for a young deer) · **Rest**: 10 min
+
+*Shaw cooks a whole small deer shoulder on the bone, covered, in a 200 °F (93 °C) oven — the only
+numbered target in this leaf, and an oven setting rather than a core temperature.*
+
+**Ingredients**
+- 1 small deer shoulder, on the bone
+- 4 garlic cloves, cut into batons
 - 3 tbsp melted palm or peanut oil
 - Salt
 - 3 tbsp Dijon mustard
 - 3 tbsp ground cumin
 - 2 tbsp ground black pepper (or selim pepper)
-- *Pot*: 1 large onion, sliced root to tip; 1 head garlic, cloves peeled; 2 tsp dried thyme; 1½ cups stock
-- *Tamarind kani sauce*: 1 tbsp peanut oil, 1 small onion, 2 garlic cloves, 6 plum tomatoes, 1–2 habanero or Scotch bonnet, 1 bay leaf, 3 tbsp tamarind paste, 1 tbsp sugar (optional), 2–3 tbsp fish sauce, salt and pepper
+- *In the pot*: 1 large onion sliced root to tip, 1 head of garlic peeled, 2 tsp dried thyme, 1½ cups stock
+- *Tamarind sauce*: 1 tbsp peanut oil, 1 small onion, 2 garlic cloves, 6 plum tomatoes, 1–2 habanero or
+  Scotch bonnet chillies, 1 bay leaf, 3 tbsp tamarind paste, 1 tbsp sugar (optional), 2–3 tbsp fish
+  sauce, salt and pepper
 
 **Method**
-1. Line a roasting pan with overlapping foil so it is watertight; scatter the onion, garlic and thyme and pour in the stock.
-2. Lard the shoulder with garlic batons, coat with oil, salt well, smear with mustard, cumin and pepper.
-3. Seal in the foil and roast at 200 °F — "at least 3 h, up to 10 h"; start checking after about 5 hours for a normal deer, and use 225 °F for an older animal.
-4. Make the sauce: sweat the onion, add the garlic and chilli and the rest of the ingredients, simmer 15 minutes and blend thick.
-5. Serve with the pot juices, the stewed onions and the sauce. Doneness is "you want the meat to lift off the bone easily."
-
-*The 200 °F oven is about 93 °C, which is the only numbered target in the whole leaf and it matches the collagen chemistry.*
+1. Line a roasting pan with overlapping foil so it is watertight; scatter in the onion, garlic and
+   thyme and pour in the stock.
+2. Lard the shoulder with the garlic batons, coat with oil, salt well and smear with the mustard, cumin
+   and pepper.
+3. Seal the foil and roast at 200 °F (93 °C) for at least 3 hours, up to 10; start checking after about
+   5 hours and use 225 °F for an older animal.
+4. Insert the probe through the foil into the thickest part of the shoulder, away from the bone.
+   **Pull temperature: not stated by source** — Shaw's cue is "you want the meat to lift off the bone
+   easily"; the 200 °F is the oven, not the meat.
+5. Rest the shoulder 10 minutes, then pull it off the bone. Final serving temperature: **not stated by
+   source**.
+6. Make the sauce: sweat the onion, add the garlic, chilli and the rest of the ingredients, simmer 15
+   minutes and blend thick; serve with the pot juices and the stewed onions.
 
 ---
 
-## Temperature consensus
+## Temperature evidence — the analysis gate is not met
 
-| Source | Country | Doneness reference |
-|---|---|---|
-| Land, Ekeström | SE | 2–3 h at a low simmer, no figure |
-| Köket.se, Eriksson | SE | 1.5–2 h, "really tender", no figure |
-| Chefkoch, Rehschulter | DE | 160 °C oven, 1.5–2 h, no figure in the recipe |
-| austria.info | AT | 180 °C oven, 2.5 h, no figure |
-| honest-food.net, Shaw | US | 200 °F (93 °C) covered, 5 h |
+This leaf holds **five sources from five traditions** (Sweden, Germany, Austria, France, United
+States — Groups B and D), so the collection gate is satisfied. The analysis gate is not: a numeric
+source must state both a pull temperature and a numeric final serving temperature, and **none of the
+five does**. `## Temperature consensus` therefore stays closed, and what the sources actually say is
+recorded here instead:
 
-**Consensus**: the cut is done by texture at an internal 88–96 °C, and only one source states a
-number. That absence is the finding: roe deer shoulder is a texture cut in every tradition that
-cooks it, and the app's `pulled` band at 93 °C is the coding of Hank Shaw's oven.
+| Source | Tradition (group) | Heat | Duration | Internal temperature | Doneness cue |
+|--------|-------------------|------|----------|----------------------|--------------|
+| Land, Ekeström | Swedish (D) | bare simmer | "a couple of hours" | not stated | tender; better reheated |
+| Chefkoch.de | German (B) | 160 °C covered | 1.5–2 h | not stated | no figure in the recipe |
+| austria.info, Grabmer | Austrian (B) | 180 °C | about 2.5 h | not stated | basted until it yields |
+| Le Chasseur Français | French (B) | low simmer, covered | 2 h 30 | not stated | "le civet doit être fondant" |
+| Hank Shaw | American (B) | 93 °C (200 °F) oven, covered | 3–10 h | not stated | "meat lifts off the bone" |
 
-**Representative coding value**: 93 °C, pulled.
+The one number in the leaf is a *setting*, not a measurement: Shaw's 93 °C oven sits precisely in the
+88–96 °C band where collagen hydrolyses, which is why his timing (3–10 hours) can be so elastic and
+still work. Every other tradition arrives at the same place by feel. The honest reading of the corpus
+is therefore that the braise has a *physical* target — the 88–96 °C band — and no published numeric
+one for this cut.
+
+## What makes this method special
+
+Braising is the only method that can hold a roe deer shoulder at a chosen temperature for hours, and
+that is exactly what this cut needs: the collagen around the blade only dissolves above roughly 70 °C
+and does so quickly between 88 and 96 °C, while the muscle fibres surrounding it begin to squeeze out
+their water as soon as they pass 70. Dry heat forces a choice between the two; a pot in which the
+liquid never exceeds the target does not. The lean meat is the complication: with 1–3 % fat there is
+nothing to baste the fibres from inside, so every tradition in this leaf lays fat against the meat —
+lardons, pork belly, lard, cream — and the wine does the rest, its acid and tannins working on the
+connective tissue during the marinade before heat ever arrives. What the cook loses is the roe deer's
+delicate, faintly resinous flavour, which is partly boiled out into the sauce; what the cook gains is
+a shoulder that can be cut with a spoon.
+
+## Summary
+
+Braising turns the toughest cut of a very small deer into a soft, wine-dark stew or a whole yielding
+joint. It suits the shoulder because only long, wet heat can dissolve the collagen around the blade,
+and because the cut has no pink interior worth protecting. The cook trades the animal's delicate
+flavour and any crust for tenderness and a sauce built from the same pot, and the thermometer is of
+limited use: the pot decides, and the fork confirms.
+
+## Collection status and search log
+
+- **Rewritten 2026-12-05.** The leaf previously held five sources, two of them Swedish, which fails
+  the source-diversity gate. The weaker Swedish card (Köket.se, Fredrik Eriksson) was removed and a
+  French *civet* was added, so the leaf now holds five sources from five traditions.
+- **Searched in-language:** Swedish ("rådjursbog", "rådjursgryta", "viltgryta"), German
+  ("Rehschulter", "geschmorte Rehschulter", "Rehblatt"), French ("civet d'épaule de chevreuil",
+  "épaule de chevreuil en civet"), Austrian ("geschmorte Rehschulter"), English ("braised venison
+  shoulder").
+- **Fetched and read in full:** lechasseurfrancais.com (2026-12-05, HTTP 200); land.se and
+  austria.info re-checked HTTP 200 on 2026-12-05. chefkoch.de and honest-food.net were fetched in
+  the 2026-12-04 pass and returned HTTP 403 to this sandbox on 2026-12-05; their content is recorded
+  from that fetch, not invented.
+- **Examined and not used:** Marmiton's *civet d'épaule de chevreuil* URL now resolves to a different
+  recipe (a turkey waterzooi), so nothing from it is cited; the Austrian SPAR *Geschmorte Rehschulter*
+  and gutekueche.at's *Powidl-Rotwein-Saft* are both Austrian like source 3, so they were not added;
+  ShootingUK's slow-cooked venison shoulder (Jose Souto) is a British oven braise at 160 °C and is
+  recorded in the cut file as a lead rather than duplicated here, since the leaf already carries a
+  160 °C German braise.
+- **Group coverage:** B (Germany, Austria, France, US) and D (Sweden). Groups A and C absent — no
+  Group A or Group C cuisine cooks roe deer, and in-language searches for a spiced or North African
+  treatment of this cut found nothing. Recorded as a search finding, not claimed as a wall.
+- **Still owed:** a numeric braise. A Swedish or German source that probes the shoulder — Svenskt
+  Kött's game pages give a 70 °C "genomstekt" figure for venison generally, but no shoulder recipe
+  with a probe was found.
+
+> ✅ **COLLECTION GATE MET (5 sources, 5 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-05.

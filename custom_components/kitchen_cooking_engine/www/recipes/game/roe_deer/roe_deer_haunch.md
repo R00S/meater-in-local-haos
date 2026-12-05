@@ -47,7 +47,7 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 2423
+improvement_potential: 2015
 cooking_methods_researched: 1
 quality_assessed: 2026-12-04
 rest_time_min: 10
@@ -148,18 +148,45 @@ sauce built on the reduced marinade and hot chestnuts.
 | German | Reh Schlögel (boned) | Fleisch24 — https://www.fleisch24.at/wild/reh/ |
 | Danish | kølle ("Rådyr kølle m/ben") | Klosterhedens Vildt — https://klosterhedensvildt.dk/produkt/raadyr-koelle-m-ben |
 | French | cuissot; gigue | Académie du Goût — "le cuissot, aussi appelé « gigue »"; https://www.academiedugout.fr/ingredients/chevreuil_546 |
+| Czech | srnčí kýta | Potten & Pannen – Staněk, Liběna Rochová's recipe — "700 g srnčí kýty" braised as a whole haunch; https://www.pottenpannen.cz/recepty-a-rady/srnci-kyta-na-cervenem-vine-podle-libeny-rochove |
+| Swedish (Finland) | viltstek; rådjursstek i lergryta | Svenska Yle, Tina Nordström — "1.5 kilogram (kg) viltstek", titled *Enbärsmarinerad rådjursstek i lergryta*; https://yle.fi/a/7-557938 |
+| German (Austria) | Rehschlögel; Schale, Frikandeau, Huft | LT1 — "600g Rehschlögel (Schale, Frikandeau oder Huft)", the Austrian name for the haunch and its three boneless muscles; https://www.lt1.at/rezept/rosa-gebratenes-reh-mit-herbstlicher-kuerbis-maroni |
 
 ## Research files by cooking method
 
-- [Oven Roast](./roe_deer_haunch-oven_roast.md)
-- [Braise](./roe_deer_haunch-braise.md) *(stub — see improvement priorities)*
+| Method | Leaf file | Status |
+|--------|-----------|--------|
+| Oven Roast | `roe_deer_haunch-oven_roast.md` | 5 sources (SE ×2, DE, FR, AT) — tradition-diversity row and the numeric gate both unmet |
+| Braise | `roe_deer_haunch-braise.md` | ✅ Collection gate met — 6 sources (DE, FR, IT, SE, CZ, UK), 0 numeric |
+
+## Method survey (2026-12-05)
+
+Two methods are confirmed with published recipes for this cut and both have leaves: **oven_roast**
+and **braise**. Searched and not registered: **grill** (the only grilled haunch recipes found in this
+pass are personal blogs, e.g. a Swedish low-and-slow "grillad rådjursstek" at 56 °C, with no named
+chef, cookbook or food-media source behind them), **smoker** (no source for this cut), **sous_vide**
+(German sous-vide pages publish Rehrücken — the saddle — not the haunch, and that leaf would belong
+to `roe_deer_saddle`), **slow_cooker** (published crock-pot recipes for this cut were not found; the
+German overnight oven at 75–80 °C is the same idea and is already in the oven leaf).
 
 ## Improvement potential
 
+2015
+
 ### Improvement priorities
 
-1. The braise leaf is a stub with one verified source (Big Green Egg's damson-braised venison
-   haunch). It needs more German and French braised-haunch sources before it can be called finished.
-2. No verified Norwegian or Finnish roe deer haunch recipe; the Norwegian sources in this pass were
-   rate-limited.
-3. Groups A and C absent for this cut as well.
+1. **Open the numeric gate in both leaves.** No source in either leaf states a rested serving
+   temperature, so neither consensus table may be opened. A source that gives both a pull point and
+   a final rested temperature for a roasted or braised haunch is the single most valuable addition.
+2. **The oven leaf carries two Swedish sources.** Both are the country's own published recipes for
+   its national dish, so neither is deleted to satisfy the diversity row; a third tradition's oven
+   roast (Norwegian, Danish, Czech or Polish) would let the row be met without losing heartland
+   evidence.
+3. **Groups A and C are empty.** Roe deer is not cooked in South, Southeast or East Asian cuisines,
+   and North African and Levantine traditions braise lamb or goat rather than roe deer. Searches were
+   run in Japanese, Chinese, Turkish and Arabic in this pass; the rows stay empty rather than being
+   declared a wall.
+4. **Norwegian and Finnish haunch recipes** are still missing: the Finnish source found (Svenska Yle
+   is Finland-Swedish) is a Swedish-language one, and no Norwegian `rådyrstek` recipe could be read.
+5. **A safe-temperature authority that recognises this cut** has not been found — USDA's lamb and
+   venison tables do not carry roe deer — so the safe-temperature row is not claimed in the reading.

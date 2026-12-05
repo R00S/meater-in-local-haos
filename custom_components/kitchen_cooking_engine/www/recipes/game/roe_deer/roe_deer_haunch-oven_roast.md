@@ -71,8 +71,8 @@ vila under folie i 15–20 minuter.
 2. Cut pockets in the roast, push in garlic and rosemary, oil and season the outside with salt and crushed juniper.
 3. Brown onion and garlic in butter and layer with the potato, thyme, bay, sugar, salt and pepper in a buttered roasting tin; pour over the stock, wine and beer.
 4. Put the roast on a rack above the potatoes and roast with a thermometer in the thickest part, not touching bone.
-5. **The core should be about 55 °C for pink, 45–50 minutes.**
-6. Rest under foil 20–30 minutes; bake the potatoes until completely soft; carve and serve with salad.
+5. **Pull at 55 °C** (131 °F) for a pink centre — the source gives 45–50 minutes for the 2 kg roast, with the probe in the thickest part clear of the bone.
+6. Rest under foil 20–30 minutes; bake the potatoes until completely soft; carve and serve with salad. Final serving temperature: **not stated by source**.
 
 ---
 
@@ -89,10 +89,10 @@ vila under folie i 15–20 minuter.
 **Method**
 1. Heat the oven to 150 °C.
 2. Salt and pepper the roast and brown it all over.
-3. Put it in a dish with the thermometer tip in the thickest part.
-4. **Take it out when the core reaches 57 °C** and rest it.
+3. Put it in a dish with the thermometer tip in the thickest part, away from the tapered end.
+4. **Pull at 57 °C** (135 °F) and rest it.
 5. Blend the herbs, heat the oil to 50 °C, blend it in and season with lemon and salt.
-6. Raise the oven to 225 °C and roast the vegetables about 15 minutes. Slice the meat very thinly and spoon the oil over.
+6. Raise the oven to 225 °C and roast the vegetables about 15 minutes. Slice the meat very thinly and spoon the oil over. Final serving temperature: **not stated by source**.
 
 ---
 
@@ -112,9 +112,9 @@ vila under folie i 15–20 minuter.
 **Method**
 1. Marinate the leg for 1.5 days in the spices and oil in a sealed bag, turning it now and then.
 2. Heat the oven to 250 °C. The evening before serving, unwrap the leg (keep the oil and herbs) and brown it 30–50 minutes on all sides.
-3. Turn the oven down to 75–80 °C, return the herbs and oil, salt and pepper, and let it cook overnight; watch the oven for the first hour.
-4. **The page aims for a core of about 70 °C.**
-5. The next day, remove and keep warm; deglaze the roasting juices through a sieve, dilute with wine and water, add the jelly and thicken with cornflour or mount with cold butter; finish with cream.
+3. Turn the oven down to 75–80 °C, return the herbs and oil, salt and pepper, push the probe into the middle of the leg away from the bone, and let it cook overnight; watch the oven for the first hour.
+4. **Pull at 70 °C** (158 °F) — the page's target core for the overnight cook.
+5. The next day, remove and keep warm; deglaze the roasting juices through a sieve, dilute with wine and water, add the jelly and thicken with cornflour or mount with cold butter; finish with cream. Final serving temperature: **not stated by source**.
 
 *This is the German low-and-slow school: a firm, sliceable result rather than a pink centre.*
 
@@ -136,26 +136,104 @@ vila under folie i 15–20 minuter.
 1. Boil the wine with the vinegar, spices and sugar for 2 minutes; add the cognac and flambé; cool.
 2. Pour the marinade over the leg and leave it to marinate.
 3. Drain, season and coat with butter.
-4. Roast in a hot oven (thermostat 8, about 260 °C), basting throughout.
+4. Roast in a hot oven (thermostat 8, about 260 °C), basting throughout. **Pull temperature: not stated by source** — the page times it (about 40 minutes for a 3 kg haunch) and judges by the juices; the probe goes into the thickest part of the leg, clear of the bone.
 5. Reduce the marinade by half and keep a glass of it; make a blond roux with butter and flour, moisten with the rest of the marinade and simmer.
 6. Rest the meat 5 minutes under a terrine; deglaze the roasting dish with the reserved reduction and add it to the sauce.
-7. Slice and nap with the sauce, surrounded by hot chestnuts.
+7. Slice and nap with the sauce, surrounded by hot chestnuts. Final serving temperature: **not stated by source**.
 
 *No thermometer figure on the page — the French classical school times it and judges by the juices.*
 
 ---
 
-## Temperature consensus
+### 5. Rosa gebratenes Reh — Rehschlögel bei 90 °C (inspired by LT1, Oberösterreich)
+**Inspired by**: LT1 (Oberösterreichs größter Privatsender), "Rosa gebratenes Reh mit herbstlicher Kürbis-Maroni"; https://www.lt1.at/rezept/rosa-gebratenes-reh-mit-herbstlicher-kuerbis-maroni (fetched 2026-12-05, HTTP 200)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: about 1 h 30 min at 90 °C (the source gives no clock, only the core) · **Rest**: brief
 
-| Source | Country | Pull temperature | Oven |
+*The Austrian school inverts the Swedish one: the leg goes into a 90 °C oven wrapped in foil until it is already pink, and only then is it seared in foaming butter with garlic and thyme to get its crust. The source's cut is "Schale, Frikandeau oder Huft" of the Rehschlögel — inside round, knuckle or rump of the haunch.*
+
+**Ingredients**
+- 600 g roe deer haunch (*Rehschlögel*: Schale, Frikandeau or Huft)
+- Salt, pepper, thyme
+- Butter for searing
+- 1 garlic clove
+- The rest of the plate (Hokkaido, chestnuts, pasta bake, plum-and-onion confit) as in the source
+
+**Method**
+1. Season the meat and wrap it in aluminium foil.
+2. Cook it in a 90 °C fan oven to a core temperature of 52–56 °C.
+3. Insert the probe into the centre of the thickest part of the piece before it goes into the oven; the source states the core as the whole endpoint.
+4. **Pull at 52–56 °C** (126–133 °F). The low oven brings the leg up slowly enough that the whole piece is uniformly pink.
+5. Rest only briefly — "nur kurz rasten lassen" — then brown it in foaming butter with the garlic and thyme just before serving, to reach the wanted temperature and crust.
+6. Slice and serve. Final serving temperature: **not stated by source**.
+
+---
+
+## Temperature evidence — the consensus gate is not met
+
+This leaf holds **5 source recipes** (Swedish ×2, German, French, Austrian) and all five are oven
+roasts of the haunch. `RECIPE_ANALYSIS_TOR.md` opens `## Temperature consensus` only with at least
+three *numeric* sources, and a numeric source must state a bolded pull temperature **and** a numeric
+final serving temperature after resting. **No source in this leaf states a rested serving
+temperature**, so the gate stays closed; what the sources do state is recorded here in their own
+terms:
+
+| Source | Country | Pull / core temperature | Oven |
 |---|---|---|---|
-| Köket.se, Mannerström | SE | ca 55 °C | 175 °C, 45–50 min for 2 kg |
+| Köket.se, Mannerström | SE | ca 55 °C for pink | 175 °C, 45–50 min for 2 kg |
 | Land, Ekeström | SE | 57 °C | 150 °C |
 | Chefkoch, Rehkeule | DE | ca 70 °C | 250 °C sear, then 75–80 °C overnight |
-| Marmiton, gigue | FR | no figure | 260 °C, basted |
+| LT1, Rehschlögel | AT | 52–56 °C | 90 °C fan, then seared in butter |
 
-**Consensus pull** for a pink haunch: 55–57 °C. The German overnight method at 70 °C is a different
-dish by design — long, low heat for a firm slice — and the two schools are recorded separately rather
-than averaged.
+### Non-numeric comparators
+
+- **Marmiton (FR), gigue de chevreuil** — no thermometer figure at all; the source roasts at about
+  260 °C, bastes throughout and rests 5 minutes under a terrine. Cue: the juices and the time.
+
+**The finding**: pull temperatures for a pink haunch sit between **52 and 57 °C**, and the Austrian
+low-oven method lands inside that band from below while the Swedish 150–175 °C roasts land at its
+top. The German 70 °C is a different dish by design — a long, low cook for a firm slice — and the two
+schools are recorded separately rather than averaged. The gap of nearly 20 °C between the pink
+school and the German one is the real disagreement in this leaf, and it is a disagreement about what
+the dish is for, not about food safety: the haunch is a whole muscle, where the surface is the safety
+point and the interior is the cook's choice.
 
 **Representative coding value**: 57 °C, medium-rare.
+
+## What makes this method special
+
+Roasting a whole haunch is a race between a cone-shaped piece of very lean meat and the oven air: the
+rump end has to reach 55 °C before the shank end has dried out at 70 °C. Oven air heats the surface,
+the surface conducts inward, and because roe deer carries almost no fat to insulate or baste, the
+gradient is steep and unforgiving. Hence the three strategies in this leaf: choose a boneless roast
+of even thickness (Land's 600 g), accept the gradient and carve around it (Mannerström's 2 kg), or
+step the oven down so far that the gradient collapses (Chefkoch's 75–80 °C overnight, LT1's 90 °C).
+The sear is where the flavour is made, and it is also where the timing is lost, which is why the
+Austrian source sears *after* the oven rather than before.
+
+## Summary
+
+Roasting gives a roe deer haunch a browned outside and a pink, juicy centre, and it is the method
+the Nordic kitchens use for the Sunday roast. It suits a boned roast of even thickness best and
+punishes an uneven bone-in leg, which dries at the thin end while the thick end is still climbing.
+The cook gains crust and a rosy centre and gives up margin: the window is a few degrees wide, so the
+probe and the rest, not the clock, decide the result.
+
+## Collection status and search log
+
+- **Rebuilt 2026-12-05** by adding the Austrian low-oven source and by separating the pull
+  temperatures from a consensus the leaf cannot support.
+- **Searched in-language (2026-12-05):** German (`Rehkeule im Ofen`, `Rehschlögel`, `Kerntemperatur`),
+  Austrian (`Rehschlögel im Rohr`), Czech (`srnčí kýta pečená`), Danish (`rådyrkølle i ovn`),
+  Norwegian (`rådyrstek`), French (`gigue de chevreuil`), Swedish (`rådjursstek ugn`).
+- **Fetched in full (HTTP 200):** koket.se, land.se, chefkoch.de, marmiton.org (2026-12-04);
+  lt1.at (2026-12-05).
+- **Examined and not used:** fleisch24.at's *Rehschlögel* (a shop page with 56–58 °C guidance rather
+  than a recipe), oelmuehle-solling.de (producer page), pottenpannen.cz's Czech haunch (a covered
+  braise, stored in the braise leaf).
+- **Unresolved gate item:** the leaf carries **two Swedish sources**. Both are the country's own
+  published recipes for its own national dish and deleting either to satisfy the one-source-per-
+  tradition row would remove valid heartland evidence; the row is recorded as not met rather than
+  declared passed.
+- **Numeric sources:** 0 (no source states a rested serving temperature).
+
+> ⚠️ **5 SOURCES — TRADITION-DIVERSITY ROW NOT MET (two Swedish) AND ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-05.
