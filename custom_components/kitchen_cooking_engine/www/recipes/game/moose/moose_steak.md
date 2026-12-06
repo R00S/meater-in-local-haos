@@ -120,7 +120,7 @@ source that cooks this cut sous vide, with a table the author credits to Moderni
 |--------|-----------|--------|
 | Grill | `moose_steak-grill.md` | 5 sources (SE, FI, US, DE, CA); 2 numeric — consensus gate not open |
 | Pan Sear | `moose_steak-pan_sear.md` | 4 sources (NO, US, FI, SE); 1 numeric — consensus gate not open |
-| Oven Roast | `moose_steak-oven_roast.md` | 5 sources (SE, FI, CA, NO, EE); **3 numeric — count gate met, blocked on a served figure** |
+| Oven Roast | `moose_steak-oven_roast.md` | 5 sources (SE, FI, CA, NO, EE); **1 numeric in the strict sense — the cut's only source with both a pull (55 °C) and a served figure (56 °C)** |
 | Smoker | `moose_steak-smoker.md` | ⚠️ partial by evidence: 2 sources (US, FI), 1 numeric — see below |
 | Sous Vide | `moose_steak-sous_vide.md` | ⚠️ 5 sources, **2 of the animal itself** (NO, FI) + 3 named venison/elk comparators (US); 2 groups, 0 numeric |
 
@@ -210,11 +210,12 @@ unfinished leaves.*
 
 ### Improvement priorities
 
-1. Open the temperature consensus in the grill, pan-sear and oven-roast leaves. The **oven-roast leaf
-   reached three numeric sources on 2026-12-06** (Swedish, Finnish, Estonian) and is now blocked only
-   by the served figure the rule also requires; the grill and pan-sear leaves still need a numeric
-   source from a tradition they do not already hold. In every case the missing piece is a source that
-   states both a pull and a **served** figure. The German *Elchsteak* pages give times and oven settings but no core reading,
+1. Open the temperature consensus in the grill, pan-sear and oven-roast leaves. **A served figure now
+   exists in the cut, once**: Gladkokken's Norwegian tenderloin card (oven roast) probes at 55 °C, rests
+   ten minutes and states that it reaches **56 °C**, which is what it serves. That makes it the cut's
+   only numeric source under the strict rule, so the oven-roast leaf needs **two more** sources that
+   state both figures, and the grill and pan-sear leaves need numeric sources at all — no in with two
+   is what the gate asks for. The German *Elchsteak* pages give times and oven settings but no core reading,
    and the Swedish producer pages give a pull (53 °C at Swedish Wild) with a served range (56–58 °C)
    only for a 2 kg roast, which is the `moose_roast` cut.
 2. **Smoker — closed by evidence, not by neglect.** Four more smoked-moose recipes were read on

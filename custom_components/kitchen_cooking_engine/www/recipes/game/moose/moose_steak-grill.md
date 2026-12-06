@@ -175,6 +175,61 @@ den tjockaste muskeldelen, aldrig i fettkappa eller ben.
 
 ---
 
+## Temperature evidence — the consensus gate is not met
+
+Five sources, five traditions, and **two of them are numeric** in the sense `RECIPE_ANALYSIS_TOR.md`
+uses: a bolded pull figure *and* a served figure. The pull figures are there; the served figures are
+not. Three numeric sources are the analysis gate, so `## Temperature consensus` stays closed and the
+figures that do exist are set out here instead.
+
+| Source | Tradition (group) | Pull figure | Doneness convention | Served figure |
+|---|---|---|---|---|
+| Feeders | Swedish (D) | **55 °C** (131 °F) | 55–60 °C working band; over 62–63 °C ruined | not stated |
+| Jenn Danella | American (B) | **54 °C** (130 °F) | rare 125–130 °F, medium-rare 130–135 °F, above that overcooked | not stated |
+| Maaseudun Tulevaisuus | Finnish (D) | not stated by source | 15 minutes of turning, then a foil-and-newspaper wrap for 20 min | not stated |
+| GuteKueche | German (B) | not stated by source | 5–7 minutes a side, then a few minutes' rest | not stated |
+| Western Living | Canadian (B) | not stated by source | the chef's note not to take wild game past medium-rare | not stated |
+
+The two numeric sources sit **one degree apart** — 54 °C and 55 °C — which is not agreement so much as
+the same convention arrived at independently in two traditions: both call the band above it overcooked
+and both describe carryover as the thing that finishes the steak. What the leaf does not hold is a
+single source that probes the steak, rests it and then states what temperature it reaches the table at,
+which is the figure the consensus row asks for. The Finnish, German and Canadian sources are collected
+in full and marked `not stated by source`; they are the majority of the leaf and they cook by time and
+by eye, which is what the Nordic and Canadian game literature does with this cut outside the two
+numeric cards.
+
+### Non-numeric comparators
+
+- **Finnish (Maaseudun Tulevaisuus):** "no thermometer is used in this source — the cue is the 15
+  minutes of turning, followed by a tight wrap"; the fillet rests 20 minutes in foil and newspaper.
+- **German (GuteKueche):** 5–7 minutes a side, "a few minutes' rest", no internal figure anywhere on
+  the page.
+- **Canadian (Western Living):** grills over hot coals turning only once; the source's own guidance is
+  not to cook wild game beyond medium-rare, with no number attached.
+
+## What makes this method special
+
+A grill is the only method in this cut that dries the surface *before* it browns it. Radiant heat at
+several hundred degrees drives water off the outside of a 2–4 cm steak in under a minute, and the
+Maillard reactions that follow need that dry surface — which is why every source here builds a hot
+fire and none of them starts in a cold pan. The cost is that the same heat is crossing the steak: at
+1–3 % intramuscular fat there is no rendering to buffer the rise, so the core moves through the last
+ten degrees in about ninety seconds and the difference between the Swedish 55 °C and a ruined steak is
+one turn of the tongs. That is also why the sources argue about turning more than about temperature:
+Feeders turns often and brushes butter at 50 °C to keep the outside from drying while the inside
+finishes, while the Canadian source turns once and relies on the fire being hot enough that one turn
+is enough. Smoke is a variable here rather than a method — the fuel changes the flavour, not the
+physics.
+
+## Summary
+
+Grilling gives the moose steak the hard, dry crust that its lack of fat otherwise denies it, and it is
+the method the Swedish, Finnish and German sources reach for on a weekday. It is a good match for a
+thick backstrap slice and a poor one for a thin one, because the whole cook happens in the same minutes
+the crust forms and carryover finishes the steak after it leaves the fire. The cook trades margin for
+crust: probe early, turn often, and rest longer than the grill time suggests.
+
 ## Collection status and search log
 
 - **Sources saved**: 5 — Swedish (Feeders), Finnish (Maaseudun Tulevaisuus), American (Jenn Danella), German (GuteKueche), Canadian (Vanessa Vineyard / Western Living). Five different traditions; no two share one.
@@ -192,3 +247,5 @@ den tjockaste muskeldelen, aldrig i fettkappa eller ben.
 1. A third source that states a numeric pull temperature in a tradition other than Swedish or American — the gate for `## Temperature consensus` cannot open without it. **Searched again 2026-12-06** in Estonian (`põdraliha grillil`, `põdraliha steik`), Russian (`лосятина на гриле`), Norwegian (`elgbiff grill oppskrift`), German (`Elchsteak Kerntemperatur grillen`) and English: Estonian returned the Rimi oven recipe (filed in the oven-roast leaf), Russian returned stews and canned moose, Norwegian returned nothing grilled, and the German hits are a Kerntemperatur article rather than a recipe and the same GuteKueche card the leaf already holds. **One candidate was read and deliberately not filed:** Hank's True BBQ, "Topside Moose on the Grill" — a British barbecue page with a real numeric schedule (dry brine overnight, indirect at 240–265 °F to 122 °F, then sear over high direct heat to **56 °C / 133 °F**, rest 10 minutes). It is not filed because the piece is a **2.2 lb topside cooked whole** and carved, which is the roast shape of the top round rather than one of this leaf's steaks; it belongs to `moose_roast` if that cut's grill leaf ever wants a British source. The grill is therefore still British-tradition-free, and the leaf stays at five sources.
 2. A Group A source: a Japanese, Korean or Chinese-language treatment of moose (or of the nearest deer cut) with stated doneness, if one exists.
 3. A Norwegian grilled `elgbiff`: matprat.no has `Elgbiff med bacon` (pan) and `Elgspyd` (pan-fried skewers) but no grilled steak recipe at the URLs tested (both `/oppskrifter/gjester/grillet-elgbiff` variants return 404).
+
+> ⚠️ **COLLECTION GATE MET (5 sources, 5 traditions) — ANALYSIS GATE NOT MET (2 numeric sources, no served figure).** Verified 2026-12-06. Consensus closed by rule; evidence, method analysis and summary written above.

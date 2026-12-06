@@ -9,7 +9,9 @@ meat: mushrooms
 cut_type: Mushrooms
 methods:
 - air_fryer
+- braise
 - grill
+- oven_bake
 - oven_roast
 - saute
 - simmer
@@ -22,8 +24,8 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: 1394
-cooking_methods_researched: 1 # Surveyed 2026-12-06 in Swedish, Danish, Polish, German, Italian, Turkish, Indian and English; five methods registered with a leaf each (air_fryer, grill, oven_roast, saute, simmer). Still unresearched as methods of their own: braise/pot-stew (Polish pieczarki duszone, French fricassée), deep-fry of breaded mushrooms, and steam — all seen in passing, none collected.
+improvement_potential: 1106
+cooking_methods_researched: 1 # Surveyed 2026-12-06 in Swedish, Danish, Polish, German, Italian, Turkish, Indian, English, Greek, Hungarian and Russian; seven methods registered with a leaf each (air_fryer, braise, grill, oven_bake, oven_roast, saute, simmer). The braise and the stuffed oven bake were collected in the 2026-12-06 pass from Greek, Hungarian, Polish, Russian, Italian and Turkish sources. Still uncollected as methods of their own: deep-frying of breaded or battered mushrooms (no slug in the tree; Polish pieczarki panierowane, Italian funghi fritti) and steaming (Japanese sakamushi and chawanmushi, Chinese steamed 口蘑 — real, but not yet fetched to the leaf standard).
 quality_assessed: 2026-12-06
 rest_time_min: 0
 rest_time_max: 1
@@ -48,6 +50,8 @@ Champinjonen är den omogna, stängda fruktkroppen av *Agaricus bisporus* — sa
 | Oven roast | [oven_roast](./button_mushrooms-oven_roast.md) | Single layer on a tray at high heat, or stuffed and gratinated |
 | Air fryer | [air_fryer](./button_mushrooms-air_fryer.md) | The same dry convection in a basket, faster and with less heat to the room |
 | Simmer | [simmer](./button_mushrooms-simmer.md) | Sliced into stock or milk and simmered briefly, then creamed — the soup method |
+| Braise | [braise](./button_mushrooms-braise.md) | Browned, a little liquid in, lid on — pörkölt, stifado, duszone pieczarki: the mushroom finished in a sauce |
+| Oven bake | [oven_bake](./button_mushrooms-oven_bake.md) | Stems pulled, hollow stuffed, cap baked as a container at 180–200 °C until the filling browns |
 
 ## Safety
 
@@ -71,9 +75,12 @@ foraged mushroom, so the safety question here is spoilage and grit, not toxins.
 | B | English | button mushroom; white mushroom; cremini (brown); chestnut mushroom (UK, brown) | America's Test Kitchen, *Grilled Button Mushrooms* — "2 pounds white mushrooms"; RecipeTin Eats distinguishes "white button" from "Swiss Brown / Cremini" | this cut |
 | C | Turkish | mantar | Nefis Yemek Tarifleri, *Mangalda Mantar* — "1 paket mantar", the cultivated mushroom sold by the pack | generic only |
 | A | Indian (English-language South Indian) | mushroom; kalan (Tamil, in the dish name *kalan milagu varuval*) | Green Bowl 2 Soul, *Mushroom pepper fry – Kerala style* — "500 grams button mushroom" | this cut, in the English form the source uses |
+| D | Russian | шампиньон (шампиньоны) | Gastronom.ru, *Тушёные шампиньоны в сметане* — "Шампиньоны свежие 400 г"; and *Фаршированные шампиньоны* — "Шампиньоны королевские 16 шт." | this cut |
+| B | Hungarian | csiperke; gomba | Sóbors, *Klasszikus gombapörkölt* — "700 g csiperke felszeletelve", the cultivated button mushroom named by species | this cut |
+| B | Greek | μανιτάρια champignon | Άκης Πετρετζίκης, *Μανιτάρια στιφάδο* — "1 κιλό μανιτάρια champignon", the Greek word followed by the French loan the market uses | this cut |
 
-The index records only what a fetched page printed. Names for this cut in Japanese, Chinese,
-French and Russian were **not** looked up in this pass and are therefore absent rather than
+The index records only what a fetched page printed. Names for this cut in Japanese, Chinese and
+French **were not** looked up in a fetched source in this pass and are therefore absent rather than
 guessed.
 
 ## Behaviour across treatments
@@ -85,6 +92,8 @@ guessed.
 | Hot oven, single layer | The whole cap dehydrates; the tray side browns hardest where it touches |
 | Direct grill or griddle | Contact lines char while the rest of the cap steams gently in its own moisture |
 | Simmered in stock or milk | It gives its water and its savour to the liquid within minutes and softens without browning at all |
+| Braised under a lid | It browns first, then keeps enough water to stay plump while the sauce reduces around it |
+| Stuffed and baked | The cap dries from outside while the filling keeps it wet; juices collect in the hollow and must be absorbed by the stuffing |
 
 ## Prominent recipes
 
@@ -109,27 +118,46 @@ Caps peeled rather than washed, grilled whole over the coals and dressed afterwa
 lemon, garlic and pul biber; the source gives no time and no temperature, only that they are cooked
 through.
 
+### Μανιτάρια στιφάδο (Akis Petretzikis, Greece)
+**Source**: akispetretzikis.com; https://akispetretzikis.com/recipe/manitaria-stifado (fetched 2026-12-06) · **Serves** 4–6
+A kilo of champignons quartered and browned after the pearl onions, then covered with wine, chopped
+tomato and a spice bundle and cooked low for 30–40 minutes — the Greek stifado built on this mushroom
+instead of on meat.
+
+### Pieczarki faszerowane z piekarnika (Anna Gaik / Magazyn Kuchnia, Poland)
+**Source**: magazyn-kuchnia.pl; https://magazyn-kuchnia.pl/magazyn-kuchnia/7,137782,31667401,pieczarki-faszerowane-z-piekarnika.html (fetched 2026-12-06) · **Serves** 2–4
+Sixteen caps stuffed with their own fried stems, onion, garlic and breadcrumb, baked at 180 °C and
+topped with cheese for the last five to seven minutes — the Polish party version, with the warning
+that large caps stay watery if they are not pre-baked empty.
+
 ## Research files by cooking method
 
 - [Air Fryer](./button_mushrooms-air_fryer.md)
+- [Braise](./button_mushrooms-braise.md)
 - [Grill](./button_mushrooms-grill.md)
+- [Oven Bake](./button_mushrooms-oven_bake.md)
 - [Oven Roast](./button_mushrooms-oven_roast.md)
 - [Sauté](./button_mushrooms-saute.md)
 - [Simmer](./button_mushrooms-simmer.md)
 
 ## Improvement potential
 
-1394
+1106
 
 ### Improvement priorities
 
-1. Braise/pot-stew and deep-fried breaded mushrooms were found in passing (Polish *pieczarki duszone*,
-   French *fricassée de champignons*, breaded mushrooms in several traditions) and are not yet
-   collected as leaves; steam was never searched.
-2. Group A rests on a single South Indian source inside the sauté leaf; no East Asian, Southeast
-   Asian or Chinese-language source for this cut has been fetched.
+1. Two methods are confirmed and still have no leaf: **deep-frying** of breaded or battered mushrooms
+   (Polish *pieczarki panierowane*, Italian *funghi fritti*, the Russian batter version) has no slug in
+   the tree at all — that is a question for the method list, not for this file — and **steam**, which
+   Japanese *sakamushi*/*chawanmushi* and Chinese steamed garlic mushroom dishes genuinely use, has not
+   yet been fetched to the leaf standard. Steam is the next leaf owed here.
+2. Group A rests on a single South Indian source inside the sauté leaf, and the braise and oven-bake
+   leaves added on 2026-12-06 are Group A-free too: the East Asian dishes found for this cut name the
+   mushroom 口蘑 or マッシュルーム and are steamed, stir-fried or simmered in soups, so the honest next step
+   is a Group A leaf that exists (steam, or a second sauté source) rather than an import into these.
 3. The air-fryer leaf is the only one with a single culinary group (B, four sources from the US, the
-   UK, Germany and Italy); it meets the collection floor in count but not in diversity.
+   UK, Germany and Italy); it meets the collection floor in count but not in diversity. The braise leaf
+   reaches only Groups B and D and the oven-bake leaf B, C and D, for the same reason.
 4. Every leaf carries zero numeric sources, which is a fact about how vegetable cookery is written
    rather than a gap to be filled by converting a time into a degree. No source read states a
    preferred core temperature, which is why this cut takes no preferred-temperature or safety

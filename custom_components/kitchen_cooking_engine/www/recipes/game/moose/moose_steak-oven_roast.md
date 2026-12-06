@@ -141,27 +141,27 @@ tjockaste muskeldelen, aldrig i fett eller ben.
 
 ---
 
-### 4. Plankebiff av elg (Norwegian, MatPrat)
-**Inspired by**: MatPrat, the Norwegian egg and meat information office (*Opplysningskontoret for egg og kjøtt*); https://www.matprat.no/oppskrifter/kos/plankebiff-av-elg (fetched 2026-12-05, HTTP 200)
-**Serves**: 4 · **Prep**: 2 h (soaking the plank) · **Cook**: 8 min · **Rest**: 8 min
+### 4. Ytrefilet av elg med soppstuing og tyttebærsmør (Norwegian, Gladkokken)
+**Inspired by**: Gladkokken; https://gladkokken.no/en/recipes/tenderloin-of-elk-with-mushroom-stew-and-cranberry-butter (published 2022-09-04, fetched 2026-12-06, HTTP 200). The page states no individual author; Gladkokken is a Norwegian recipe publication.
+**Serves**: not stated by source · **Prep**: not stated · **Cook**: browning, then oven at 120 °C until the core reads 55 °C (time not stated) · **Rest**: 10 min
 
 **Ingredients**
-- 800 g moose outer fillet (*ytrefilet av elg*), cut into steaks
-- 1 tsp salt
-- 1 tsp pepper
-- 2 tbsp margarine, for frying
-- *Baked potatoes*: 4 baking potatoes, 100 g seasoned butter
-- Soured cream and a salad, to serve
+- 900 g moose tenderloin (*ytrefilet av elg*)
+- 20 small potatoes
+- 4 tbsp lingonberries, to serve
+- A few sprigs of fresh thyme
+- Butter for frying, salt and pepper
+- *Cranberry butter*: 200 g butter, 2 tbsp cranberries, 1 tbsp dried thyme, 1 tsp dry mustard, 1 shallot, 10 juniper berries
+- *Mushroom stew*: 200 g chanterelles, 300 g aroma mushrooms, 300 g button mushrooms, 1 shallot, 1 garlic clove, 2 tbsp butter, 2 tsp red wine vinegar, 3 dl cream, 1 tsp Dijon mustard, salt and pepper
 
 **Method**
-1. Soak the wooden planks in water for at least two hours.
-2. Season the steaks and brown them nicely on both sides in a frying pan.
-3. Lay the steaks on the soaked plank and put it into the oven at 200 °C for 8 minutes.
-4. Let them rest for 8 minutes — the source's cue that the steaks are then medium.
-5. No thermometer is used in this source. **Pull temperature: not stated by source.**
-6. Top with seasoned butter and serve with baked potatoes, soured cream and salad.
+1. Season the tenderloin generously with salt and pepper. Brown it quickly on all sides in butter at medium-high heat, then move it to an ovenproof dish with the parboiled potatoes, the frying fat and the thyme.
+2. Roast in a **120 °C** oven. No time is given: the source's instruction is to roast until the core reads **55 °C (131 °F)**, so insert the probe into the thickest part of the tenderloin before it goes in.
+3. **Pull at 55 °C (131 °F)** — the source's own core figure, taken with a thermometer because "core temperature is extremely important" on meat this lean.
+4. Rest **10 minutes**. The source states that the core then **reaches 56 °C**, "which I think is perfect for moose meat".
+5. Slice in 1–2 cm slices, plate with the potatoes, the mushroom stew and the cranberry butter, and finish with lingonberries and fresh thyme.
 
-*Final serving temperature: **not stated by source** (the source says the steaks are medium after the rest).*
+*Final serving temperature: **56 °C (133 °F)** — the source's own post-rest figure and the temperature at which it serves this cut.*
 
 ---
 
@@ -188,10 +188,67 @@ tjockaste muskeldelen, aldrig i fett eller ben.
 
 ---
 
+## Temperature evidence — the consensus gate is not met
+
+Five sources, five traditions. **Four of them give a pull figure** (Swedish 57 °C, Finnish 55 °C,
+Estonian 65 °C, Norwegian 55 °C) and **one states a served figure as well** (Norwegian, 56 °C after the
+rest) — so by the strict definition in `RECIPE_ANALYSIS_TOR.md` this leaf holds **one** numeric source
+where the analysis gate wants three. `## Temperature consensus` therefore stays closed, and every figure
+the leaf does hold is set out here.
+
+| Source | Tradition (group) | Pull figure | What the oven does | Served figure |
+|---|---|---|---|---|
+| Foodfolder | Swedish (D) | **57 °C** (135 °F) for medium | 20–40 min roast, then a 10 min rest | not stated |
+| Meillä kotona | Finnish (D) | **55 °C** (131 °F) for medium | fillet roasted and rested | not stated |
+| Rimi | Estonian (D) | **65 °C** core | 90 °C for about 6 h, then a hot brine overnight | not stated (served cold) |
+| Taste of Home | Canadian (B) | not stated by source | roasted until tender, judged by feel | not stated |
+| Gladkokken | Norwegian (D) | **55 °C** (131 °F) | 120 °C oven until the core reads 55 °C, then a 10 min rest | **56 °C** (133 °F) after the rest |
+
+**This leaf now holds the first source in the whole cut that states a served figure.** The Norwegian
+tenderloin card probes at 55 °C, rests ten minutes and says plainly that the core then reaches 56 °C and
+that this is the temperature at which it serves the meat. That is exactly the pair the consensus row
+asks for — and it is one source, where the rule wants three, so the section stays closed and the figure
+is recorded here as what it is: the cut's first measured serving point, one degree above the pull, which
+is also the smallest carryover figure any source in this cut implies.
+
+The four pull figures span **55–65 °C**, and that range is wide for a reason that is not disagreement about doneness:
+the two fillet sources roast a small piece fast and pull in the medium band, while the Estonian card
+roasts a frozen piece for six hours at 90 °C to a core high enough to slice cold the next day. The two
+are different products — a hot roast and a brined cold cut — and the leaf keeps both rather than
+averaging them into a number that describes neither. The Canadian card is collected in full and marked
+`not stated by source`; it judges the roast by tenderness, which the rest of the North American game
+literature does too.
+
+### Non-numeric comparators
+
+- **Canadian (Taste of Home, Chris Mountain):** roasts until the meat is tender and gives no internal
+  figure; a probe, if used, goes into the centre of the thickest piece.
+
+## What makes this method special
+
+An oven surrounds the steak with moving hot air instead of touching it with a hot surface, and that
+changes what this cut loses. A pan or a grill pulls water out of the surface in one direction; an oven
+does it from every side at once, so a 3 cm steak browns on all faces without being turned and reaches
+its core more slowly and more evenly than a pan-seared one of the same thickness. For a muscle with
+1–3 % fat, the slower rise is the advantage: there is more time between medium-rare and grey, and the
+Swedish and Finnish sources both use exactly that margin, one searing first and finishing at a low
+oven, the other roasting straight through. The Estonian source shows the far end of the same
+behaviour — an oven low enough (90 °C) that the core is reached in hours rather than minutes and the
+meat can be brined and eaten cold. What the oven cannot do is give the steak a crust; the sources that
+want one either sear before or broil after.
+
+## Summary
+
+The oven is the forgiving version of this cut: it browns a steak on every face without a pan and gives
+the cook a wider window between medium-rare and dry than any direct-heat method. It suits a fillet or a
+backstrap piece thick enough to survive a slow rise and rewards a probe, since the sources that use one
+pull ten degrees apart. What it gives up is the crust and the speed, and the low-oven Estonian route
+shows how far that can be taken when the slice is thin and eaten cold.
+
 ## Collection status and search log
 
-- **Sources saved**: 5 — Swedish (Foodfolder), Finnish (Meillä kotona), Canadian (Taste of Home, recipe by Chris Mountain of Innisfail, Alberta), Norwegian (MatPrat) and Estonian (Rimi). Five different traditions.
-- **Numeric sources**: **3** (Swedish 52/57/65 °C; Finnish 55 °C and 60–65 °C; Estonian 65 °C core). The Canadian and Norwegian sources roast by time and say when the meat is tender or medium, without a figure. **Three numeric sources are required to open `## Temperature consensus`** (`RECIPE_ANALYSIS_TOR.md`, Purpose), and the count is now met — but the section still cannot be opened, because **not one of the five sources states a served temperature**, which the same rule requires alongside the pull. The gate is blocked by a missing served figure rather than by a missing source, and that is recorded here instead of being papered over.
+- **Sources saved**: 5 — Swedish (Foodfolder), Finnish (Meillä kotona), Canadian (Taste of Home, recipe by Chris Mountain of Innisfail, Alberta), Norwegian (Gladkokken) and Estonian (Rimi). Five different traditions.
+- **Numeric sources**: **1** in the strict sense of `RECIPE_ANALYSIS_TOR.md` — Gladkokken (Norwegian), which states a pull of 55 °C **and** a served figure of 56 °C after the rest. Four sources give a pull without a served figure (Swedish 57 °C, Finnish 55 °C, Estonian 65 °C core; the Canadian card gives none at all). **Three numeric sources are the analysis gate**, so `## Temperature consensus` remains closed; the difference from the previous reading of this leaf is that the missing served figure now exists in the corpus, in one tradition, and the leaf stops describing it as absent.
 - **Culinary groups represented**: B (Canadian) and D (Swedish, Finnish, Norwegian, Estonian).
 - **Searches run** (2026-12-05, curl, HTTP status recorded; the Estonian and German searches on 2026-12-06 are listed below):
   - Swedish: `älgfilé ugn`, `älgryggbiff ugn`, `älgstek i ugn` — foodfolder.se (200), koket.se (200, two oven recipes; one sears and finishes at 120 °C to 55–57 °C and was left out to keep one Swedish source per leaf), arla.se (200, roast rather than steak), swedishwild.se (200, a 2 kg roast rather than a steak).
@@ -203,6 +260,8 @@ tjockaste muskeldelen, aldrig i fett eller ben.
 
 ## What this leaf still needs
 
-1. **A served temperature.** The leaf now holds three numeric sources and could open `## Temperature consensus` on count alone, but none of the five says at what temperature the meat is served. One source that probes and then states a serving figure would close it, and it is the most valuable single addition left to this cut.
+1. **Two more sources with a served figure.** Gladkokken (Norwegian) now states both a pull of 55 °C and a served figure of 56 °C, so the wall is no longer "no served figure exists" but "only one source gives one". Two more — a Finnish, Swedish or German card that probes and then says what it serves at — would open `## Temperature consensus`; that is the most valuable single addition left to this cut.
 2. A Group A or C oven treatment, if one exists in-language; Chinese, Japanese, Turkish and Arabic searches have returned nothing for this cut.
 3. A German oven steak: the German sources found roast a whole `Elchbraten` from the leg, which is the `moose_roast` cut and is already documented there, and the one German-language steak card found is Canadian and disputed by its own commenters.
+
+> ⚠️ **COLLECTION GATE MET (5 sources, 5 traditions) — ANALYSIS GATE NOT MET (1 numeric source: pull *and* served figure; four further sources give a pull only).** Verified 2026-12-06. Consensus closed by the three-numeric-source rule; evidence, method analysis and summary written above.

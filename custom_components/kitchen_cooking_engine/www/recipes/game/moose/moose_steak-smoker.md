@@ -116,6 +116,47 @@ sätts i mitten av den tjockaste muskeldelen.
 
 ---
 
+## Temperature evidence — the consensus gate is not met
+
+Two sources in two traditions, **one of them numeric**: the American card pulls at 54 °C. This leaf is a
+documented partial — every further smoked-moose recipe read so far smokes a joint and belongs to the
+`moose_roast` cut — so `## Temperature consensus` is not opened and the figures are recorded here.
+
+| Source | Tradition (group) | Pull figure | What the smoke does | Served figure |
+|---|---|---|---|---|
+| The Dude Blog | American (B) | **54 °C** (130 °F), about 2.5 h | hot smoke on a backstrap | not stated (the source calls the rested result medium) |
+| Jahtimedia | Finnish (D) | not stated by source | half an hour of light smoke on a salt-cured fillet, then cooled | not stated (served cold, cured) |
+
+The numeric figure is a single point, and the Finnish source is not a hot-smoke cook at all: it cures a
+fillet, gives it half an hour of light smoke and serves it cold, which is a different product from the
+American backstrap. Two sources that are not making the same thing cannot produce a range, and this
+leaf says so rather than manufacturing one.
+
+### Non-numeric comparators
+
+- **Finnish (Jahtimedia):** the cue is the half hour in light smoke, after which the fillet is cooled
+  and served as a cured product; no internal temperature is stated.
+
+## What makes this method special
+
+Smoke is heat plus chemistry, and on a cut this lean the chemistry is the part that shows. The heat
+dries the surface and sets the crust the same way any dry oven does, but slowly — a smoker runs at
+100–150 °C, so the steak spends half an hour or more in air that is also depositing phenols on it, and
+the smoke has time to stick in a way it cannot on a grill that browns the surface in four minutes. For
+moose that slow rise is welcome, because a 1–3 % fat steak cannot be held at a safe margin over direct
+heat without drying. The catch is that the same slow air dries the outside before the inside is done,
+which is why the American source pulls at the low end of the cut's bands and why the one other source
+in this leaf smokes a cured fillet cold instead: at these temperatures the smoke is a seasoning as much
+as a cooking method.
+
+## Summary
+
+Hot-smoking gives the moose steak the crust a grill gives it plus a flavour no other method here adds,
+at the cost of time and of a dry surface. It suits a thick backstrap that can take half an hour in
+moving smoke and be pulled early, and it is a poor fit for a thin steak that would dry before it
+coloured. The leaf is thin because the sources are: most published smoked moose is a roast, and that is
+a different cut with its own file.
+
 ## Collection status and search log
 
 - **Sources saved**: 2 — American (The Dude Blog, hot-smoked elk backstrap) and Finnish (Jahti & Kalastus, cold-smoked cured moose fillet). Two different traditions, and two different methods inside "smoker": hot smoke to a steak endpoint, and cold smoke as curing.
@@ -157,3 +198,5 @@ sätts i mitten av den tjockaste muskeldelen.
 4. **The pointer that matters more than this leaf:** the three roast-shaped sources logged above belong
    in `moose_roast-smoker.md`, which is a stub. That is the higher-value collection, and it is the
    sibling cut's file, so it was reported rather than written here.
+
+> ⚠️ **PARTIAL LEAF (2 sources, 2 traditions) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-06. Every further smoked-moose recipe in print cooks a joint, which is `moose_roast`; evidence, method analysis and summary written above.

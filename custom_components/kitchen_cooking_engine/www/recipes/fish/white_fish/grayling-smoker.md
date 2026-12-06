@@ -65,7 +65,7 @@ Europeisk harr (*Thymallus thymallus*) är en mager, ömtålig flodlaxfisk. Det 
 
 ---
 
-## Temperature consensus
+## Temperature evidence — the consensus gate is not met
 
 | Source | Stated doneness evidence | Internal/pull temperature |
 |---|---|---|
@@ -80,6 +80,11 @@ The second source, added 2026-11-01, is the Russian field account above: a full 
 | Source | Stated doneness evidence | Internal/pull temperature |
 |---|---|---|
 | Рыболовный клуб «Тугун» (Russia) | Dorsal fin separates easily; judged by eye after about 30 min of smoke | not stated by source |
+
+### Collection status and search log (2026-12-06)
+
+- **Searched this pass with nothing usable found:** Finnish (*savustettu harjus*, *savuharjus*, *harjus savustus*) — every smoked-fish recipe fetched is bream, perch, whitefish or salmon, and grayling appears only in species pages that name *savustus* as one of several uses; Swedish (*rökt harr*, *harr i röklåda*) — the box-smoker articles fetched (MatMalin, Yle, Receptfavoriter, Browin) smoke salmon, char, perch or trout and never name harr; Estonian (*suitsutatud harjus*, *harjus suitsutamine*) — species pages only; Norwegian (*røkt harr*) — nothing; German (*Äsche räuchern*) — the smoking guides name trout, char, eel, herring and mackerel and explicitly advise against lean fish, and none names Äsche.
+- **One further Russian recipe was read and left unbanked:** cook-nature.ru, «Копченый хариус» — it is usable in shape (about ten fish, one tablespoon of salt, a 20–40 minute cure, a foil smoker over alder), but it is Russian and the leaf already holds a Russian source, so it cannot move the tradition count.
 
 ### Collection status and search log (2026-11-01)
 
@@ -102,4 +107,4 @@ Hot smoking on a cedar plank cooks grayling with convective heat and wood smoke 
 
 Smoking grayling on a cedar plank seasons the mild flesh with wood smoke while a short cook keeps it moist — a good match for a lean fish that dries quickly under harsher heat. The one verified professional source pulls at 55 °C, below the recorded safe-temperature line, which makes the method promising for the temperature model but under-evidenced today.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** One fetched UK source (Group B) documents cedar-plank hot smoking with an explicit 55 °C core; the 4–6-source, four-distinct-tradition gate is not met. Scandinavian box-smoker (*abu-röken*) practice is referenced in the cut overview but no fetched species-specific recipe with quantities has been located yet. Continue collection before drawing analysis conclusions or calling this leaf complete.
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Two fetched sources — one UK (Group B) with an explicit 55 °C core and one Russian field account (Group D) with no figure — document hot smoking of this species. The 4–6-source, four-distinct-tradition gate is not met, and six in-language searches on 2026-12-06 found no third tradition; see the search log. Scandinavian box-smoker (*abu-röken*) practice is referenced in the cut overview but no fetched species-specific recipe with quantities has been located yet. Continue collection before drawing analysis conclusions or calling this leaf complete.

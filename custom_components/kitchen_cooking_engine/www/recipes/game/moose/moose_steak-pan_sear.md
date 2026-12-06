@@ -152,6 +152,54 @@ bära bryningen. Sonden sätts i mitten av den tjockaste muskeldelen, inte i fet
 
 ---
 
+## Temperature evidence — the consensus gate is not met
+
+Four sources, four traditions, and **one of them is numeric**: the American card pulls at 52 °C and
+gives no served figure either. The analysis gate is three numeric sources, so `## Temperature
+consensus` stays closed and the figures are recorded here.
+
+| Source | Tradition (group) | Pull figure | Doneness convention | Served figure |
+|---|---|---|---|---|
+| Peak to Plate | American (B) | **52 °C** (125 °F), the source's 120–125 °F band | medium-rare, butter-basted in the pan | not stated |
+| MatPrat | Norwegian (D) | not stated by source | judged by the juice beading on the surface; "then the steak is medium" | not stated |
+| Kotikokki | Finnish (D) | not stated by source | pan-fried, then a cream sauce built in the same pan | not stated |
+| Göteborgs-Posten | Swedish (D) | not stated by source | 3–4 minutes a side on a pounded steak | not stated |
+
+The single numeric figure sits at the low end of the cut's own bands, and the three Nordic sources —
+the tradition that actually cooks this cut most often — give no number at all: they judge by beading
+juice, by the colour of the crust, or by the clock, and the Norwegian source explicitly describes the
+result as medium without ever saying at what temperature. That is the finding, not a gap to be filled
+with an estimate: a pan-seared moose steak in the Nordic literature is a visual skill, and the one
+American card that probes it pulls earlier than any grill or oven source in this cut.
+
+### Non-numeric comparators
+
+- **Norwegian (MatPrat, elgbiff med bacon):** "the source judges by the juice beading, not by a
+  number", and describes the finished steak as medium.
+- **Finnish (Kotikokki, hirvipihvi kermakastikkeessa):** pan-fried steak finished with a cream sauce;
+  no internal figure is given anywhere.
+- **Swedish (Göteborgs-Posten, Dan Strandqvist):** pounded steaks, 3–4 minutes a side, sauce from the
+  trimmings; the source's only cue is the clock.
+
+## What makes this method special
+
+A pan is the only method here that keeps everything the steak gives up. The fond that forms on the
+metal is this cut's whole flavour budget — a moose steak has almost no intramuscular fat to carry
+aroma, so the browned crust and the sauce built on the pan residues are doing the work that fat does in
+beef, which is why all three Nordic sources finish with a sauce made in the same pan. Contact heat also
+means the cook controls the surface: a pounded steak browns in three to four minutes a side and can be
+watched, where an oven or a grill hides the moment. The trade is that a lean steak in butter and oil
+keeps cooking after it leaves the heat, and no Nordic source in this leaf probes it, so the margin is
+carried by the cook's eye rather than by a number.
+
+## Summary
+
+Pan-searing is the weekday method for this cut in the Nordic kitchen and the one that produces a sauce
+as a by-product. It suits a pounded or a thick steak equally well because the cook can see the surface,
+and it rewards a hot pan and a short time more than any particular internal figure. What it demands is
+attention at the end, since the same lean muscle that browns quickly also overshoots quickly once it is
+off the heat.
+
 ## Collection status and search log
 
 - **Sources saved**: 4 — Norwegian (MatPrat), American (Peak to Plate), Finnish (Kotikokki), Swedish (Göteborgs-Posten). Four different traditions.
@@ -169,3 +217,5 @@ bära bryningen. Sonden sätts i mitten av den tjockaste muskeldelen, inte i fet
 1. Numeric sources from two more traditions — the Swedish and Norwegian pan recipes both judge by eye, and a Nordic source that states a pan-sear pull temperature would open the consensus section. **Searched again 2026-12-06** in Danish (`elgkød pande bøf`, `elgkød bøf opskrift`), Estonian (`põdraliha pannil`), Swedish (`älgbiff vattenbad`, `biff rydberg på älg`) and English: the only Danish moose pan recipe found (webopskrifter.dk, *Elgbøffer*) is **minced moose patties around a cheese stick**, which is not this cut; the Swedish hits are pan recipes in the tradition the leaf already has (Taffel, Norma's butter-fried top round) and a *Biff Rydberg* that dices the meat; and the English hits are two American pages (Venison for Dinner's Blackstone griddle card, Hobby Farms' buttermilk-dredged steaks), a tradition the leaf already holds — a second American source adds a source but not a tradition, which is the diversity the gate measures. The leaf stays at four sources by choice rather than by oversight.
 2. A Group A or Group C pan-seared treatment of this cut, if one exists in-language; the Japanese and Chinese searches run for the grill leaf found none.
 3. A Swedish pan-only recipe with quantities and a probe step; the best Swedish candidate (koket.se, Ayla Canpunar) sears in the pan but finishes at 120 °C in the oven and therefore belongs to the oven-roast leaf.
+
+> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-06. Consensus closed by rule; evidence, method analysis and summary written above.

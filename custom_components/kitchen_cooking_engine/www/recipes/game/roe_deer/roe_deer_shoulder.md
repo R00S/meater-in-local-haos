@@ -15,6 +15,7 @@ methods:
 - oven_roast
 - pressure_cooker
 - slow_cooker
+- sous_vide
 doneness:
 - name: pulled
   target_c: 93
@@ -25,8 +26,8 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 1407
-cooking_methods_researched: 1 # Surveyed 2026-12-05 and again 2026-12-06 in Swedish, German, French, Austrian, Czech, English, Danish and Norwegian. braise, slow_cooker, oven_roast and (since 2026-12-06) pressure_cooker are registered with a leaf each; the pressure-cooker gap the first survey recorded was closed by the French Cookeo corpus. grill was searched again in-language and still has no citable shoulder recipe; smoker likewise. Neither is registered.
+improvement_potential: 1175
+cooking_methods_researched: 1 # Surveyed 2026-12-05 and again 2026-12-06 in Swedish, German, French, Austrian, Czech, English, Danish, Norwegian, Italian, Spanish and Turkish. braise, slow_cooker, oven_roast and (since 2026-12-06) pressure_cooker are registered with a leaf each; the pressure-cooker gap the first survey recorded was closed by the French Cookeo corpus. sous_vide was confirmed on 2026-12-06 by a German recipe that cooks this cut by name at 86 °C for twelve hours, and registered. grill was searched again in-language and still has no citable shoulder recipe; smoker, confit and oven_broil likewise. None of the three is registered.
 quality_assessed: 2026-12-06
 rest_time_min: 10
 rest_time_max: 20
@@ -61,7 +62,19 @@ same card, Fissler at 20–25 minutes for 3 cm cubes and Diener at 8–10 minute
 that needs three hours at a simmer is gone inside the hour; what it costs is the crust and the
 reduction, since nothing browns after the lid goes on and nothing evaporates while it is on.
 
+The fifth came out of a German hunting kitchen rather than a restaurant: **sous vide**, which does not
+compete with the other four so much as split the cut in two. Held at 83–86 °C for eight to twelve hours
+the shoulder goes the way the braise does and falls into strands; held at 60–65 °C for the same time it
+stays sliceable and keeps the chewiness the animal is known for. No other method here offers that
+choice — a pot or a crock decides for you.
+
 ## Styckesprofil
+
+Den femte kom ur ett tyskt jaktkök snarare än en restaurang: **sous vide**, som inte konkurrerar med
+de fyra andra utan klyver cuten i två. Vid 83–86 grader i åtta till tolv timmar går bogen samma väg som
+brässeringen och faller i strimlor; vid 60–65 grader i samma tid blir den skivbar och behåller den
+seghet djuret är känt för. Ingen annan metod här ger det valet — en gryta eller en slow cooker bestämmer
+åt en.
 
 Rådjursbogen är frambenets övre del — bogbladet med sitt kött, hel eller urbenad och tärnad. Det är
 den mest arbetade muskelgruppen på ett litet djur och den segaste detaljen: täta fiberbuntar med
@@ -115,6 +128,29 @@ does not allow one to be written. What the fetched sources state is this:
 | JagdGenuss Franken (DE) | 150 °C covered, bacon on top, about 4 h | **about 90 °C**, then pulled |
 | Appetitt, Arntzen (NO) | 160 °C, whole bone-in shoulder, dry-brined overnight | **54 °C**, served pink |
 | Fissler (DE), Diener (AT) | 20–25 min / 8–10 min at pressure | no figure; time at pressure instead |
+| JustWild (DE) | Sous vide 86 °C, 12 h, boned shoulder in 2 cm strips | bath setting only; "schmelzend zartes Schmorfleisch" |
+| Great British Chefs (UK) | Sous vide 85 °C, 8 h, 1.5 kg venison shoulder (species not named) | bath setting only |
+| The British Larder (UK) | Sous vide 83 °C, 8 h, boned shoulder (species not named) | bath setting only; flaked warm |
+| Weston, Prewett (US) | Sous vide 165 °F / 74 °C, 16–24 h (species not named) | bath setting only; shredded |
+| 61°Degrés (FR) | Sous vide 60 °C, 8 h — **wild boar** shoulder | bath setting only; seared and sliced |
+| grillfuerst.de (DE) | guidance page, no recipe: braise 150 °C ≈2 h, indirect grill 120 °C 2.5–3 h | **80–85 °C** for tenderness; 65 °C is cooked but still tough and fibrous |
+| mf58.de (DE) | retailer guidance, no recipe | the shoulder must reach **80–84 °C** |
+| weidewild.de (DE) | guidance table, no recipe | shoulder **78–82 °C**, marked as a braising cut |
+
+**A band the recipes never state.** Three German pages that publish no recipe at all — grillfuerst.de's
+*Kerntemperatur Rehschulter*, the retailer mf58.de and weidewild.de — agree that this cut is only tender
+at **78–85 °C** core and that 65 °C, though cooked, is still tough and fibrous. That is a lower band than
+the 88–96 °C the behaviour table above describes for a fork-tender pull, and the difference is real
+rather than contradictory: 80–85 °C is where the collagen lets go in a covered, moist cook, while the
+braises that are actually pulled run higher. None of the three is a recipe, so none is counted as a
+source here; they are recorded because they are the only published figures that name this cut's
+tenderness threshold directly.
+
+**The served figure was searched for again, and is still missing.** German ("Rehschulter
+Kerntemperatur servieren"), Swedish ("rådjursbog innertemperatur serveras") and French ("température à
+cœur servir") searches in this pass returned guidance pages, restaurant menus and braises, but not one
+source that probes the shoulder and then says at what temperature it is served. The analysis gate stays
+closed for that reason, not for want of sources.
 
 **Representative coding value**: 93 °C, pulled. The measured figures now span the whole method rather
 than one family of ovens: 54 °C for the Norwegian whole-shoulder roast, 55/65 °C for the German low dry
@@ -176,10 +212,11 @@ therefore not written down.
 | Oven Roast | `roe_deer_shoulder-oven_roast.md` | ✅ 5 sources, 5 traditions (DE, US, NO, FR-CA, CZ), **3 numeric** (55/65 °C, 70 °C, 54 °C) — no served figure, so no consensus (2026-12-06) |
 | Pressure Cooker | `roe_deer_shoulder-pressure_cooker.md` | ✅ 6 sources, 4 traditions (FR ×3, US, DE, AT), 0 numeric — diversity gate now met, group coverage still B only (2026-12-06) |
 | Slow Cooker | `roe_deer_shoulder-slow_cooker.md` | ✅ 4 sources (US, UK, NZ), 1 numeric — analysis gate not met (2026-12-06) |
+| Sous Vide | `roe_deer_shoulder-sous_vide.md` | ⚠️ 5 sources, 4 traditions (DE, UK, US, FR) but **Group B only** and only **one** cooks roe deer; 0 numeric sources with a served figure (2026-12-06) |
 
 ## Improvement potential
 
-1407
+1175
 
 ### Improvement priorities
 
@@ -193,16 +230,20 @@ therefore not written down.
    pressure-cooker source found is Western or Central European. A Nordic, Slavic or Italian pressure
    cooker card for this cut — Czech `srnec plec tlakový hrnec`, Danish `rådyrbov trykkoger`, Italian
    `capriolo in pentola a pressione` — is what remains, and all three were searched without result.
-3. **Methods searched and still not registered:** `grill` (no tradition fetched grills a shoulder as a
+3. **`sous_vide` is now registered but rests on one roe-deer source.** The German JustWild card cooks
+   this cut by name at 86 °C for twelve hours; the other four sources in that leaf cook a generic
+   "venison" shoulder or wild boar and are labelled as comparators. A second source that names *Reh*,
+   *rådjur* or *chevreuil* is what would stop the leaf leaning on one card.
+4. **Methods searched and still not registered:** `grill` (no tradition fetched grills a shoulder as a
    recipe; grillfuerst.de publishes only an indirect-grill *time* for the cut, 120 °C for 2,5–3 h, and
    a temperature guide is not a source recipe) and `smoker` (nothing for this cut, in German, Swedish,
    English or French). `confit` was examined on 2026-12-06 and left out for the same reason: the only
    citable material is Harvesting Nature's general guide to confitting big-game shoulder, which gives
    a 5–8 h range without a single named shoulder recipe. None of the three is guessed into `methods:`.
-4. **Groups A and C are absent** from every leaf. Roe deer is a European species, and in-language
+5. **Groups A and C are absent** from every leaf. Roe deer is a European species, and in-language
    searches in Japanese, Chinese, Arabic and Turkish found no treatment of this cut — recorded as a
    search finding, not claimed as a wall.
-5. **Group D is no longer thin, but Group A and C are still empty.** On 2026-12-06 the braise gained a
+6. **Group D is no longer thin, but Group A and C are still empty.** On 2026-12-06 the braise gained a
    Danish card (Altomjagt) and the oven-roast a Norwegian one (Appetitt, 54 °C core), so Group D now
    stands on Sweden, Denmark, Norway and the Czech card in the oven leaf. No Finnish shoulder recipe
    was verified (`metsäkauriin lapa` returns nothing publishable) and no Group A or Group C treatment

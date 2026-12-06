@@ -35,7 +35,7 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 1414
+improvement_potential: 1382
 cooking_methods_researched: 1
 quality_assessed: 2026-11-01
 rest_time_min: 0
@@ -103,13 +103,21 @@ same coals — the only British source in the tree that smokes this species.
 - [Grill](./grayling-grill.md) — 3 fetched sources (UK, Swedish, Czech); no stated pull temperatures.
 - [Smoker](./grayling-smoker.md) — 2 fetched sources (UK Group B, numeric 55 °C core; RU Group D, non-numeric).
 - [Oven Bake](./grayling-oven_bake.md) — 5 fetched sources from four distinct traditions (Czech, English, Swedish, Russian = Groups B and D); oven settings and times only, no internal target.
-- [Boil](./grayling-boil.md) — 3 fetched sources (Swedish ×2, Norwegian); one states a ten-minute draw, none states an internal target.
+- [Boil](./grayling-boil.md) — 4 fetched sources on three traditions (Swedish ×2, Norwegian, Russian); two state a duration, none states an internal target.
 - [Poach](./grayling-poach.md) — 3 fetched sources (Swedish ×2, Norwegian = Group D); one states 55 °C, two qualitative.
 
-All six declared methods have a leaf file. `pan_fry` and `oven_bake` now meet both the 4–6-source count
-and the no-two-sources-from-one-tradition rule; `grill`, `boil`, `poach` and `smoker` still fall short of
-it, so every leaf keeps its explicit partial-research marker. Groups A and C remain absent from the whole
-cut — a finding with in-language searches behind it in every leaf, now recorded in each leaf's search log.
+All six declared methods have a leaf file. `pan_fry` and `oven_bake` meet both the 4–6-source count and
+the no-two-sources-from-one-tradition rule; `boil` now meets the count but sits on three traditions;
+`grill`, `poach` and `smoker` still fall short of it, so every leaf keeps its explicit partial-research
+marker. Groups A and C remain absent from the whole cut — a finding with in-language searches behind it in
+every leaf, now recorded in each leaf's search log.
+
+The four leaves that hold no served-temperature figure now title their analysis section
+`## Temperature evidence` rather than `## Temperature consensus`, because the consensus gate in
+`RECIPE_ANALYSIS_TOR.md` asks for a range of final serving temperatures and not one source in this cut
+states one. A table that looked like a consensus while resting on pull figures alone was the trap an
+earlier pass had to demote elsewhere in the tree; this cut is demoted the same way on 2026-12-06, before
+anyone reads it as settled.
 
 ## Method survey (2026-12-06)
 
@@ -128,12 +136,22 @@ and found these, none of which is registered:
 - **Sous vide, pressure cooker, air fryer, confit.** Searched in Swedish, Norwegian, Finnish, German,
   Czech and Russian; no fetched page cooks grayling this way. Absence of evidence only — the searches
   are logged in the leaves that would host them.
+- **Ember grilling as a separate `charcoal_grill` leaf — investigated and not separable (2026-12-06).**
+  The tree keeps `charcoal_grill` apart from `grill` for cuts where a tradition publishes a coal
+  technique with its own schedule. For grayling it does not: the Finnish `hiillostus`/`loimu` material
+  names grayling as a fish suited to ember cooking without giving a schedule (Kideve's Lapland food
+  glossary lists `hiillostettu siika` — grilled whitefish — as the example, and suomenkalat.fi says only
+  that harjus is excellent `loimutettuna` and on a campfire), and the Swedish and Russian ember recipes
+  already in `grayling-grill.md` treat the fuel as a variable inside one grill method rather than a
+  separate technique. A `charcoal_grill` leaf here would re-file the grill leaf's own sources under a
+  second fuel name, so none was created. That is a recorded finding, not an assumption — a later pass
+  should not search the same ground again.
 
-So no new method slug is introduced in this pass.
+So no new method slug is introduced in this pass, and no method leaf was added.
 
 ## Improvement potential
 
-1414
+1382
 
 | Row | Applied | Deduction |
 |---|---|---|
@@ -160,7 +178,7 @@ inside the threshold.
 
 ### Improvement priorities
 
-1. **Four leaves sit at two sources each** — `grill`, `boil`, `poach` and `smoker` — and each needs two more from traditions it does not hold. `pan_fry` (6) and `oven_bake` (4) have the count but not the diversity, so adding to them first buys the least.
+1. **Three leaves are still short of the source floor** — `grill` (3), `poach` (3) and `smoker` (2) — and each needs sources from traditions it does not hold. `boil` reached four sources on 2026-12-06 but sits on three traditions, and `pan_fry` (6) and `oven_bake` (5) have the count without the diversity, so adding to those first buys the least.
 2. **`grayling-pan_fry.md` holds two Swedish sources.** Replace one with a distinct tradition, or add a fifth source from a new one; the count gate is met and the diversity gate is not.
 3. **Culinary Group A** — absent from every leaf. This pass added a Chinese search (茴鱼, the character
    pair used for the *Thymallus* genus) and it returned no kitchen recipe; the hits were Czech and
@@ -170,9 +188,11 @@ inside the threshold.
    which is Hungarian and led only to Hungarian species pages), a Slovenian search (*lipan na žaru*,
    which returned sea-bass and sea-bream recipes) and a Bosnian/Croatian/Serbian one (*lipljen recept*,
    which returned a species profile and no recipe). Same status: documented absence, no wall claimed.
-5. **`smoker`, `boil` and `poach` still sit at two to three sources.** The Norwegian sheet added in this
-   pass gives one recipe to each of the latter two; the smoker leaf gained nothing because the only new
-   hot-smoking recipe found (cook-nature.ru) is Russian, and the leaf already holds a Russian source.
-   A fourth distinct tradition for each of those three is the next pass's first task.
+5. **`smoker` and `poach` are the two hardest leaves left, and both were searched hard on 2026-12-06.**
+   The smoker leaf found no third tradition in six languages: Scandinavian box-smoker practice is real
+   but every published recipe fetched smokes trout, char, perch or whitefish, and the German guides
+   actively advise against lean fish. The poach leaf is a restaurant technique for a 300 g river fish,
+   and the traditions that publish court-bouillon publish it for trout and carp. A French or German
+   professional source that names *ombre* or *Äsche* explicitly is the single best lead for either.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

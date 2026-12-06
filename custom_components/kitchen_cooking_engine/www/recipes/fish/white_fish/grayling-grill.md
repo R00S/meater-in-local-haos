@@ -84,7 +84,7 @@ Europeisk harr (*Thymallus thymallus*) är en mager, finstrukturerad flodlaxfisk
 
 ---
 
-## Temperature consensus
+## Temperature evidence — the consensus gate is not met
 
 | Source | Stated doneness evidence | Internal/pull temperature |
 |---|---|---|
@@ -94,6 +94,12 @@ Europeisk harr (*Thymallus thymallus*) är en mager, finstrukturerad flodlaxfisk
 
 The three fetched sources give times and visual/qualitative endpoints only. No internal or final serving temperature is stated, so no temperature range, doneness band, or recommended doneness key can be derived from this leaf. The one measured-temperature grayling grill precedent located during the wider survey (Andrej Cooks Fish Part 1, recorded in the smoker leaf) belongs to a different method and is not imported here. This leaf records recipe evidence only and justifies no temperature change.
 
+### Collection status and search log (2026-12-06)
+
+- **Have:** 3 fetched sources — UK (plancha), Swedish (whole fish over *glöd*), Czech (breadcrumbed on a grate). Numeric sources: 0, so the section above is temperature **evidence**, not a consensus.
+- **Searched this pass and not found:** German and Austrian (`Äsche grillen`, `Äsche vom Grill`) — the German-language pages that mention Äsche give a fish-lexicon rule of thumb (six to seven minutes per side) or a pan recipe, not a grilled recipe with quantities, and the Austrian `Gegrillte Ährenfische` on ichkoche.at is *Atherina* (sand smelt), a different species, so it was rejected rather than used; Finnish (`harjus grillissä`, `hiillostettu harjus`) — the sources describe ember grilling of whitefish and salmon and name grayling only as suited to `nuotiokala`, without a recipe; Polish (`lipień z grilla`), Hungarian (`pénzes pér grillezve`) and French (`ombre grillé`) — species pages and one cured-fillet dish, no grilled recipe; Russian (`хариус на решётке`) — the hits were a VK social post and a forum thread on a fishing site, neither of which is a named-author source.
+- **Counted and not filed:** one Russian recipe for grayling roasted on a stick over taiga coals (Алексей Пестов, cookingman.ru) describes the operation but gives no quantities and no time; the page could not be fetched in full this pass, so it is logged here as a lead rather than used.
+
 ## What makes this method special
 
 Grilling exposes grayling to intense radiant heat, crisping the skin and adding smoke-adjacent flavour while the interior stays moist for only a narrow time window — the delicate, lean flesh dries quickly once overcooked. The plancha variant deliberately finishes skin-side up after the skin is set and scorched, protecting the flesh from direct contact; the Swedish ember variant grills the whole fish and flakes it immediately onto crispbread. Neither source quantifies internal temperature, so stated times remain source-specific and must not be converted into a common probe target.
@@ -102,4 +108,4 @@ Grilling exposes grayling to intense radiant heat, crisping the skin and adding 
 
 Grilling grayling gives crisp, scorched skin and a short, high-heat cook that flatters the delicate flesh if it is watched minute by minute. One British professional-kitchen source and one Swedish ember tradition confirm the method's culinary relevance, but neither states a probe target, so this leaf supports method coverage rather than a temperature recommendation.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Three fetched sources (UK, Sweden, Czech — Groups B and D) document grayling grilled on a plancha, over embers and breadcrumbed on a grate. The 4–6-source gate is not met, Groups A and C are absent, and no source gives an internal pull temperature. Continue collection before drawing analysis conclusions or calling this leaf complete.
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Three fetched sources (UK, Sweden, Czech — Groups B and D) document grayling grilled on a plancha, over embers and breadcrumbed on a grate. The 4–6-source gate is not met, Groups A and C are absent, and no source gives an internal pull temperature. Five in-language searches were run on 2026-12-06 and produced no fourth tradition; see the search log. Continue collection before drawing analysis conclusions or calling this leaf complete.

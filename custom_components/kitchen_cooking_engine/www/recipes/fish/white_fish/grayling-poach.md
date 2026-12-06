@@ -89,7 +89,7 @@ Pochering är det skonsammaste sättet att tillaga harr: den hela eller fileade 
 
 ---
 
-## Temperature consensus
+## Temperature evidence — the consensus gate is not met
 
 | Source | Stated doneness evidence | Internal temperature |
 |---|---|---|
@@ -114,3 +114,9 @@ Poaching cooks grayling in a gently moving aromatic liquid rather than by direct
 Court-bouillon poaching lets grayling cook in an aromatic liquid without the browned crust of frying or grilling. It suits the fish's delicate flesh, but the available recipe documents only a qualitative simmering endpoint, not a probe target.
 
 > ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Three fetched sources — two Swedish court-bouillon preparations and one Norwegian cream-and-mustard simmer — describe harr poached in liquid; one states 55 °C at the thickest point and the other two give no temperature. All three are Group D, so the 4–6-source and four-distinct-tradition gates are unmet. Continue collection before drawing analysis conclusions.
+
+### Collection status and search log (2026-12-06)
+
+- **Have:** 3 fetched sources — Swedish (Sjöstrand court-bouillon), Swedish (Köket.se spiced *spad*, 55 °C), Norwegian (cream and mustard). Numeric sources: 1, and no served figure, so the table above is temperature **evidence** rather than a consensus.
+- **Searched this pass and not found:** German and Austrian (`Äsche blau`, `Äsche pochiert`) — the *blau* tradition is published for trout, carp, tench and pike, never for Äsche in any page fetched; French (`ombre commun court-bouillon`) — the only grayling recipe found is a cured fillet with courgettes (a salt-sugar cure, not a poach), and `truite au court-bouillon` pages are a different species; Czech (`lipan v rosolu`, `lipan vařený`) — no recipe, and the Czech atlas only states that lipan *can* be boiled; Finnish (`harjus keitetty`) and Hungarian (`főtt pénzes pér`) — species pages only.
+- **Why this leaf is the hardest of the six:** poaching a 300 g river fish is a restaurant-technique question, and the traditions that publish court-bouillon (French, German) publish it for trout and carp. The lead worth a future pass is a French or German professional source that names *ombre* explicitly.
