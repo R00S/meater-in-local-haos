@@ -12,7 +12,10 @@ usda_safe_f: 145
 recommended_doneness: medium_rare
 methods:
 - braise
+- grill
 - oven_roast
+- smoker
+- sous_vide
 doneness:
 - name: rare
   target_c: 49
@@ -47,9 +50,9 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 2015
-cooking_methods_researched: 1
-quality_assessed: 2026-12-04
+improvement_potential: 1423
+cooking_methods_researched: 1 # Surveyed 2026-12-04 and again 2026-12-06 in German, Austrian, French, Italian, Swedish, Danish, Norwegian, Czech and Polish. Five methods registered with a leaf each (braise, grill, oven_roast, smoker, sous_vide); grill, smoker and sous_vide were searched-and-absent in the first pass and found on the second. Pressure cooker was searched on 2026-12-06 in German, Danish, Norwegian and Swedish and no published recipe for a roe deer haunch was found; it is not registered rather than guessed at.
+quality_assessed: 2026-12-06
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 4
@@ -140,6 +143,13 @@ A haunch marinated in red wine, cognac, cloves, nutmeg and cinnamon, then coated
 roasted at about 260 °C, basted throughout, and rested 5 minutes under a terrine. Served with a roux
 sauce built on the reduced marinade and hot chestnuts.
 
+### Rehkeule im Ganzen vom Grill (Martin Ksoll, Austria)
+**Source**: Jagdfakten.at; https://www.jagdfakten.at/wir-grillen-wild (fetched 2026-12-06) · **Serves** 4
+A bone-in haunch rubbed with a butter, apple-vinegar, green-pepper, honey and apple-juice paste and
+grilled indirectly at 160 °C in a roasting basket, glazed several times, **pulled at 53 °C and rested
+15 minutes to 57 °C** — the only recipe in this cut that states both the pull and the temperature
+the rest produces.
+
 ## Names for this cut in other languages
 
 | Language | Term | Source |
@@ -150,43 +160,65 @@ sauce built on the reduced marinade and hot chestnuts.
 | French | cuissot; gigue | Académie du Goût — "le cuissot, aussi appelé « gigue »"; https://www.academiedugout.fr/ingredients/chevreuil_546 |
 | Czech | srnčí kýta | Potten & Pannen – Staněk, Liběna Rochová's recipe — "700 g srnčí kýty" braised as a whole haunch; https://www.pottenpannen.cz/recepty-a-rady/srnci-kyta-na-cervenem-vine-podle-libeny-rochove |
 | Swedish (Finland) | viltstek; rådjursstek i lergryta | Svenska Yle, Tina Nordström — "1.5 kilogram (kg) viltstek", titled *Enbärsmarinerad rådjursstek i lergryta*; https://yle.fi/a/7-557938 |
+| Norwegian | rådyrstek; surret rådyrlår | NJFF (Norges Jeger- og Fiskerforbund) — "1 kg surret rådyrlår" for *Rådyrstek*; https://www.njff.no/mat/radyrstek |
+| Danish | rådyrkølle | Altomjagt.dk — "Rådyrkølle er baglåret fra rådyret", "en kølle med ben på cirka 1,3 kg"; https://altomjagt.dk/opskrifter-og-tilberedning/raadyrkoelle |
 | German (Austria) | Rehschlögel; Schale, Frikandeau, Huft | LT1 — "600g Rehschlögel (Schale, Frikandeau oder Huft)", the Austrian name for the haunch and its three boneless muscles; https://www.lt1.at/rezept/rosa-gebratenes-reh-mit-herbstlicher-kuerbis-maroni |
 
 ## Research files by cooking method
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Oven Roast | `roe_deer_haunch-oven_roast.md` | 5 sources (SE ×2, DE, FR, AT) — tradition-diversity row and the numeric gate both unmet |
+| Oven Roast | `roe_deer_haunch-oven_roast.md` | 7 sources, six countries (SE ×2, DE, FR, AT, DK, NO) — collection and diversity rows met, numeric gate open |
 | Braise | `roe_deer_haunch-braise.md` | ✅ Collection gate met — 6 sources (DE, FR, IT, SE, CZ, UK), 0 numeric |
+| Grill | `roe_deer_haunch-grill.md` | 5 sources (AT ×2, DE ×3) — count met, Group B only, 1 numeric |
+| Smoker | `roe_deer_haunch-smoker.md` | ⚠️ Partial — 2 sources (DE ×2), below the collection floor |
+| Sous Vide | `roe_deer_haunch-sous_vide.md` | ⚠️ Partial — 2 source recipes + 3 guidance sources (DE) |
 
-## Method survey (2026-12-05)
+## Method survey (2026-12-06)
 
-Two methods are confirmed with published recipes for this cut and both have leaves: **oven_roast**
-and **braise**. Searched and not registered: **grill** (the only grilled haunch recipes found in this
-pass are personal blogs, e.g. a Swedish low-and-slow "grillad rådjursstek" at 56 °C, with no named
-chef, cookbook or food-media source behind them), **smoker** (no source for this cut), **sous_vide**
-(German sous-vide pages publish Rehrücken — the saddle — not the haunch, and that leaf would belong
-to `roe_deer_saddle`), **slow_cooker** (published crock-pot recipes for this cut were not found; the
-German overnight oven at 75–80 °C is the same idea and is already in the oven leaf).
+Five methods are now confirmed with published recipes for this cut and each has a leaf:
+**oven_roast**, **braise**, **grill**, **smoker** and **sous_vide**. The three last were recorded as
+searched-and-absent in the first pass on 2026-12-05; the second pass found them, which is why the
+survey is repeated here rather than left as it stood.
+
+- **Grill** was dismissed in the first pass because the only recipes then found were anonymous
+  blogs. They exist in named sources: a master butcher interviewed by Jagdfakten.at, the German
+  hunting association (DJV), Grillfürst's tested recipe, eat.de and GuteKüche.at. Group D is thin
+  here — Altomjagt.dk describes the grill method for a rådyrkølle (brown direct, finish indirect,
+  measure in several muscles) without publishing figures, so it is cited as the Danish note on the
+  method rather than counted as a recipe.
+- **Smoker** has two German sources and no others; the leaf is a partial and says so.
+- **Sous vide** has two German recipes for the haunch itself plus three guidance sources, including
+  Gamecooling's band of 56–58 °C for 4–6 hours. The Nordic sous-vide pages found (Stefan's Gourmet
+  Blog, Bara Riktig Mat) are saddle and fillet recipes and belong to `roe_deer_saddle`.
+- **Pressure cooker** was searched on 2026-12-06 in German (`Rehkeule Schnellkochtopf`), Danish,
+  Norwegian and Swedish and returned no published recipe for this cut; it stays unregistered.
+- **Slow cooker** remains unregistered: no published recipe for this cut was found, and the German
+  75–80 °C overnight oven is the same idea, already in the oven leaf.
 
 ## Improvement potential
 
-2015
+1423
 
 ### Improvement priorities
 
-1. **Open the numeric gate in both leaves.** No source in either leaf states a rested serving
-   temperature, so neither consensus table may be opened. A source that gives both a pull point and
-   a final rested temperature for a roasted or braised haunch is the single most valuable addition.
-2. **The oven leaf carries two Swedish sources.** Both are the country's own published recipes for
-   its national dish, so neither is deleted to satisfy the diversity row; a third tradition's oven
-   roast (Norwegian, Danish, Czech or Polish) would let the row be met without losing heartland
-   evidence.
-3. **Groups A and C are empty.** Roe deer is not cooked in South, Southeast or East Asian cuisines,
-   and North African and Levantine traditions braise lamb or goat rather than roe deer. Searches were
-   run in Japanese, Chinese, Turkish and Arabic in this pass; the rows stay empty rather than being
-   declared a wall.
-4. **Norwegian and Finnish haunch recipes** are still missing: the Finnish source found (Svenska Yle
-   is Finland-Swedish) is a Swedish-language one, and no Norwegian `rådyrstek` recipe could be read.
-5. **A safe-temperature authority that recognises this cut** has not been found — USDA's lamb and
-   venison tables do not carry roe deer — so the safe-temperature row is not claimed in the reading.
+1. **The numeric gate is open in one leaf only.** The grill leaf's Austrian source states both the
+   pull (53 °C) and the temperature after resting (57 °C); no other leaf has a source that does, so no
+   `## Temperature consensus` is opened anywhere. Two more sources written that way — most likely in
+   the German oven school — would let the first table be built.
+2. **Resolved 2026-12-06:** the oven leaf's diversity row. It kept both Swedish recipes and gained a
+   Danish (Altomjagt.dk) and a Norwegian (NJFF) one, giving seven sources from six countries.
+3. **Resolved 2026-12-06:** the missing Norwegian recipe. NJFF publishes a `rådyrstek` with a
+   four-level core scale. Finnish haunch recipes are still missing — the Finnish source here (Svenska
+   Yle) is Finland-Swedish.
+4. **Groups A and C are empty in every leaf.** Roe deer is not cooked in South, Southeast or East
+   Asian cuisines, and North African and Levantine traditions braise lamb or goat rather than roe
+   deer. Searches were run in Japanese, Chinese, Turkish and Arabic across two passes; the rows stay
+   empty rather than being declared a wall.
+5. **Safety reference partly resolved.** USDA's tables do not carry roe deer, but the Danish page
+   supplies the BfR framing used for game — 70 °C throughout for two minutes — which is now recorded
+   in the oven leaf. The cut's own `usda_safe_c` of 63 °C remains the app's convention, not a
+   published figure for this species.
+6. **Two leaves are partial and are the next real work here:** the smoker leaf (2 German sources)
+   and the sous-vide leaf (2 recipes plus 3 guidance sources). Both need Nordic or Central European
+   sources to reach the collection floor.

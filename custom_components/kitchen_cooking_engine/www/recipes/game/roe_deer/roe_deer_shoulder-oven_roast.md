@@ -7,14 +7,10 @@ category: game
 meat: roe_deer
 cut_type: Roe Deer
 rest_time_min: 5
-rest_time_max: 15
+rest_time_max: 30
 carryover_temp_c: 3
 -->
 # Roe Deer Shoulder × Oven Roast — Recipe Temperature Research
-
-> **Stub leaf.** One verified source. The method is real — a boned shoulder roasted dry on a rack at
-> a very low oven temperature — but the leaf does not yet meet the 4–6 source gate and nothing below
-> should be treated as settled.
 
 ## Tree position
 
@@ -29,37 +25,49 @@ carryover_temp_c: 3
 
 ## Cut profile
 
-Roasting a roe deer shoulder dry is the exception rather than the rule, and the reason is structural:
-the shoulder is a bundle of separately-sheathed blade and forearm muscles wrapped around a blade bone,
-so a normal 180–200 °C oven sets the thin outer muscles long before heat reaches the middle. The one
-way this method works is the German low-oven route: bone the shoulder out, sear it for colour, and
-roast it on a rack at 75–85 °C for hours, so the air temperature never rises far above the core
-temperature wanted and the joint cannot overshoot. What the shoulder loses in that trade is the sauce
-built in the pot — a dry roast leaves nothing to deglaze but the drips, which is why the source here
-builds a separate sauce from the roasted bone and vegetables. Because the joint is boned and lean, the
-carryover is modest but not negligible, two to four degrees in the first ten minutes, and the resting
-time is what separates a rosy slice from a grey one at these temperatures.
+Roasting the shoulder in the oven is the method the German, American, French and Czech kitchens use
+when the joint is to be served whole rather than as a stew, and the four sources here split into the
+two answers the oven allows. Two of them roast the meat in dry air — the German one bones the
+shoulder out and gives it three hours at 80 °C on a rack, the American one sears it in an oven-safe
+pan and finishes it uncovered at 190 °C — and both stop the joint by core temperature (55 or 65 °C
+German, 70 °C American). The other two sear hard first and then put a lid on: the French-Canadian one
+browns a two-kilo bone-in shoulder at 230 °C for half an hour, drops the oven to 150 °C and roasts it
+half-submerged in red wine for three to four hours before twenty minutes uncovered at 220 °C for a
+crust; the Czech one gives it twenty minutes at 220 °C, then a covered hour with spiced wine poured
+over it, and rests it half an hour. The difference between the two families is what the oven is doing:
+in the dry one it is a slow, even heat that must not overshoot a pink core, and in the covered one it
+is simply a gentler hob under a pot that has already been deglazed — the second family is a braise with
+the oven as the heat source, and the braise leaf of this cut collects the stovetop versions of the same
+idea. What no source here does is roast a shoulder uncovered at a normal 180–200 °C to well done; the
+joint is either protected by very low air or by liquid and a lid. Carryover is modest because the
+joint is lean, two to four degrees in the first ten minutes, but the rest is what keeps a 55 °C roast
+from going grey at the outside while the middle is still cool.
 
 ## Styckesprofil
 
-Att ugnssteka en rådjursbog helt torrt är undantaget snarare än regeln, och skälet är strukturellt:
-bogen består av flera separata muskler kring bogbladet, så en vanlig ugn på 180 till 200 grader sätter
-de tunna yttersta musklerna långt innan värmen når mitten. Det enda sättet som fungerar är den tyska
-lågtempsvägen: bena ur bogen, bryn den för färg och stek den på galler i svag ugnsvärme i timmar, så
-att ugnens temperatur aldrig ligger långt över den kärntemperatur man vill ha och steken inte kan springa
-iväg. Det man förlorar är såsen som byggs i grytan — en torr stek lämnar bara dropparna kvar, och
-därför kokar källan här en separat sås på det rostade benet och grönsakerna. Eftersom bogen är urbenad
-och mager är eftervärmen måttlig men inte försumbar, ett par grader de första tio minuterna, och vilan
-är det som skiljer den rosa skivan från den grå vid de här temperaturerna.
+Att ugnssteka rådjursbogen är metoden de tyska, amerikanska, franska och tjeckiska köken tar till när
+hela detaljen ska serveras i ett stycke i stället för som gryta, och de fyra källorna här delar sig i
+ugnen två svar. Två av dem steker i torr luft — den tyska benar ur bogen och ger den tre timmar på
+galler i 80 grader, den amerikanska bryner den i en ugnsfast panna och avslutar utan lock i 190 grader —
+och båda stoppar steken på kärntemperatur. De andra två bryner hårt först och lägger sedan på locket:
+den fransk-kanadensiska bryner en bogen på två kilo med ben i 230 grader en halvtimme, sänker ugnen
+till 150 grader och låter den gå halvt nedsänkt i rödvin i tre till fyra timmar innan tjugo minuter
+utan lock i 220 grader ger skorpa, och den tjeckiska ger den tjugo minuter i 220 grader och sedan en
+täckt timme med kryddat vin över. Skillnaden mellan familjerna är vad ugnen gör: i den torra är den en
+långsam, jämn värme som inte får springa förbi en rosa kärna, och i den täckta är den bara en mildare
+platta under en gryta som redan fått sin stekyta — den familjen är en brässering med ugnen som
+värmekälla. Ingen källa här ugnssteker bogen utan lock i normal ugnsvärme till genomstekt; detaljen
+skyddas antingen av mycket svag luft eller av vätska och lock. Eftervärmen är måttlig eftersom bogen är
+mager, ett par grader de första tio minuterna, men vilan är det som hindrar en stek på 55 grader från
+att bli grå utanpå medan mitten fortfarande är sval.
 
 ## Source recipes
 
 ### 1. Christopher / Louis — Rehschulter im Backofen (German)
-**Inspired by**: eat.de, "Rehschulter im Backofen", recipe developed and cooked by Christopher, written by Louis; https://eat.de/rezept/rehschulter-im-backofen (fetched 2026-12-05, HTTP 200)
+**Inspired by**: eat.de, "Rehschulter im Backofen", recipe developed and cooked by Christopher, written by Louis; https://eat.de/rezept/rehschulter-im-backofen (fetched 2026-12-05, HTTP 200; re-checked 2026-12-06)
 **Serves**: 4 · **Prep**: 30 min · **Cook**: 3 h for the meat + 2 h for the sauce · **Rest**: 2 min (as printed) or 5–15 min
 
-*The source bones the shoulder out, roasts it dry on a rack at 80 °C fan for three hours and cooks the
-bone and vegetables into a separate sauce. Its own doneness table gives the core temperatures below.*
+*The only source in the corpus that roasts the shoulder in dry air at a temperature close to its own core: boned, on a rack, 80 °C fan for three hours, with the bone cooked into a separate sauce.*
 
 **Ingredients**
 - 1 roe deer shoulder
@@ -82,74 +90,167 @@ bone and vegetables into a separate sauce. Its own doneness table gives the core
 2. Crush the juniper berries with the salt and peppercorns and rub the mixture into the shoulder.
 3. Heat the oil in a roasting pan and brown the shoulder about 5 minutes on all sides.
 4. Put the meat on a rack over a tray so it can drip, and roast 3 hours.
-5. Meanwhile peel and roughly cut the onion, carrot and celeriac and slice the leek; roast them in the
-   same pan on the hob for 3 minutes.
-6. Add the tomato paste and the reserved bone, deglaze with the red wine, add the stock and bay leaf
-   and simmer 2 hours.
-7. Insert the probe into the thickest part of the boned shoulder, to its centre — the source says
-   exactly this. **Pull at 55 °C (131 °F)** for medium/rosa, or 65 °C (149 °F) for well done/durch,
-   following the source's own Kerntemperatur table. The page does not distinguish a pull figure from a
-   rested one, so these are its serving-core temperatures.
-8. Rest the roast 2 minutes as printed, then slice. Final serving temperature: **not stated separately
-   by source** beyond the 55 °C / 65 °C core table above.
-9. Strain the sauce, bring it back to the boil, season and stir in the lingonberry jam; serve with the
-   sliced shoulder.
+5. Meanwhile peel and roughly cut the onion, carrot and celeriac and slice the leek; roast them in the same pan on the hob for 3 minutes.
+6. Add the tomato paste and the reserved bone, deglaze with the red wine, add the stock and bay leaf and simmer 2 hours.
+7. Insert the probe into the thickest part of the boned shoulder, to its centre — the source says exactly this. **Pull at 55 °C (131 °F)** for medium/rosa, or 65 °C (149 °F) for well done/durch, following the source's own Kerntemperatur table. The page does not separate a pull figure from a rested one.
+8. Rest the roast 2 minutes as printed, then slice. Final serving temperature: **55 °C / 65 °C core, as in the source's table; no separate rested figure is given**.
+9. Strain the sauce, bring it back to the boil, season and stir in the lingonberry jam; serve with the sliced shoulder.
+
+---
+
+### 2. Tea Girl — Roast Venison Shoulder (American)
+**Inspired by**: Tea Girl, Food.com, "Roast Venison Shoulder"; https://www.food.com/recipe/roast-venison-shoulder-491176 (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 (700–900 g joint) · **Prep**: 10 min · **Cook**: 45–50 min · **Rest**: not stated
+
+*The counter-example to the German low oven: a small shoulder seared on the hob, finished uncovered in an oven-safe pan at 190 °C with port and crème de cassis, and pulled at 70 °C — a roast for a small, young animal.*
+
+**Ingredients**
+- 700–900 g venison shoulder
+- 2 tbsp olive oil
+- Salt and pepper
+- 2 dashes ground caraway
+- 2 dashes ground rosemary
+- 2 dashes ground allspice
+- 2 dashes ground coriander
+- 1 dash ground cinnamon
+- 1 dash ground nutmeg
+- 1 ground bay leaf
+- 14 juniper berries, chopped
+- ½ tsp dried thyme
+- 150 ml port wine
+- 2 tbsp crème de cassis
+- ½ tsp beef bouillon granules
+
+**Method**
+1. Preheat the oven to 190 °C.
+2. Heat the olive oil on medium-high heat in an oven-safe pan and salt and pepper the meat.
+3. Mix the ground spices with the juniper and thyme and rub the mixture into the meat.
+4. Sear the meat on both sides, pour in the port and the crème de cassis and add the bouillon granules.
+5. Bring to a boil, then put the pan in the oven for 45–50 minutes. Insert the probe into the thickest part: **Pull at 70 °C (158 °F)** — the source's only doneness figure.
+6. Final serving temperature: **not stated separately by source**; the 70 °C is taken as the roast comes out.
+7. Serve from the pan with the port juices spooned over.
+
+---
+
+### 3. ChasseBête — Épaule de chevreuil braisé lentement (French, Québec)
+**Inspired by**: ChasseBête, "Chevreuil au four : épaule braisé lentement"; https://www.chassebete.com/chevreuil-au-four-epaule-braise-lentement (fetched 2026-12-06, HTTP 200)
+**Serves**: 6–8 · **Prep**: 25 min · **Cook**: 4 h · **Rest**: not stated
+
+*The French-Canadian reading: the shoulder is browned in a hot oven and then roasted half-submerged in red wine and stock under a lid, with a final twenty minutes uncovered to build a crust.*
+
+**Ingredients**
+- 1 bone-in roe deer shoulder, about 2 kg
+- Olive oil
+- 1 bottle red wine
+- 500 ml hot beef stock (or home-made game stock)
+- 1 tbsp sage, chopped
+- 3 tbsp rosemary
+- 2 sprigs fresh thyme
+- Salt and pepper
+
+**Method**
+1. Preheat the oven to 230 °C (450 °F).
+2. Rub the shoulder generously with olive oil, salt and pepper, put it in the oven and brown it 30–40 minutes until well coloured; lift it out onto a plate.
+3. Lower the oven to 150 °C (300 °F).
+4. Pour the wine into a casserole and scrape the bottom with a wooden spoon to lift the browned bits.
+5. Stir the herbs and a little salt into the wine, put the shoulder back in and bring the liquid to half the height of the meat, adding a little water if needed.
+6. Roast 3 hours; a further hour gives meat that pulls apart with a fork. Insert the probe into the thickest part away from the bone: **Pull temperature: not stated by source** — the cue is the fork, and the source's own division between "slices after 3 h" and "shreds after 4 h".
+7. Raise the oven to 220 °C (425 °F), take the lid off and put the meat back about 20 minutes to give it a crust. Final serving temperature: **not stated by source**.
+8. Serve with plenty of the sauce over it and a potato purée.
+
+---
+
+### 4. Redakce — Srnčí plec na červeném víně (Czech)
+**Inspired by**: České nápady, "Srnčí plecko" (section *Srnčí plec na červeném víně*); https://www.ceskenapady.cz/srnci-plecko-cnp-1110-9674.html (fetched 2026-12-06, HTTP 200)
+**Serves**: 6–8 (2 kg shoulder) · **Prep**: 20 min + larding · **Cook**: about 1 h 20 min · **Rest**: 30 min
+
+*The Czech version lards a 2 kg shoulder with bacon, seals it at 220 °C for twenty minutes, then pours a bottle of spiced wine over it and lets it finish covered; the source's own doneness test is that the bone twists free, and it explicitly says not to pierce the meat.*
+
+**Ingredients**
+- 2 kg roe deer shoulder, parcelled to fit the roasting pan
+- 300 g English bacon, in strips, for larding
+- Whole black peppercorns
+- Rosemary
+- Salt
+- Juniper berries
+- Onion
+- Butter
+- 0.7 l red wine, spiced (the source suggests a Chilean Frankovka)
+
+**Method**
+1. Cut the shoulder so it fits the pan, membrane it carefully, and lard it with strips of bacon.
+2. Butter the bottom of the roasting pan and scatter the remaining bacon over it; lay the shoulder on top and dot with more butter, then salt it and sprinkle with peppercorns, juniper and rosemary.
+3. Put the pan into an oven heated to 220 °C and leave it about 20 minutes so the meat seals.
+4. Pour the bottle of spiced wine over it, put the lid on and let it braise in the oven about 1 hour; the time can be lengthened for an older animal.
+5. Do not pierce the meat — the source says it loses its juice. Its test is that the bone twists out easily. **Pull temperature: not stated by source**, and the source explicitly prefers the bone test to a probe.
+6. Take the pan out and let the meat rest half an hour so it draws its juice back in. Final serving temperature: **not stated by source**.
+7. Serve with bread dumplings with onion and red cabbage.
 
 ---
 
 ## Temperature evidence — the analysis gate is not met
 
-This leaf holds **one source**, and it is a partial numeric source: it gives core temperatures
-(55 °C medium, 65 °C well done) but no separate rested final temperature, and no second tradition
-states anything. `## Temperature consensus` cannot open, and it needs two more numeric sources even
-before the 4–6 collection gate is met.
+This leaf holds **four source recipes from four traditions** (German, American, French-Canadian,
+Czech), so the collection gate is satisfied. Two of them are numeric, and they point in opposite
+directions because they belong to the leaf's two families: `RECIPE_ANALYSIS_TOR.md` opens
+`## Temperature consensus` only with three numeric sources, so none is opened.
 
-| Source | Tradition (group) | Oven | Core temperature given | Rested figure |
-|--------|-------------------|------|------------------------|---------------|
-| eat.de | German (B) | 80 °C fan, 3 h, on a rack | 55 °C medium / 65 °C well done | not stated |
+| Source | Tradition (group) | Oven | Core temperature given | Rest |
+|--------|-------------------|------|------------------------|------|
+| eat.de | German (B) | 80 °C fan, 3 h, on a rack, boned | 55 °C medium / 65 °C well done | 2 min as printed |
+| Food.com (Tea Girl) | American (B) | 190 °C, 45–50 min, uncovered pan | 70 °C | not stated |
+| ChasseBête | French (B) | 230 °C 30–40 min → 150 °C covered 3–4 h → 220 °C 20 min | not stated | not stated |
+| České nápady | Czech (D) | 220 °C 20 min → covered ~1 h | not stated; bone must twist free | 30 min |
 
-The number is worth recording all the same, because it is the only place in this cut where a shoulder
-is given a *medium* target at all: a dry roast of 80 °C air lets the cook stop the joint at 55 °C,
-which no braise can do because a pot in liquid never gets below the 88–96 °C band that dissolves the
-collagen. The two methods are therefore not interchangeable — they produce different dishes from the
-same cut, and this leaf documents the rarer one.
+The split is the finding. The two dry roasts are the only ones that can be stopped at a core
+temperature at all — 55 °C in an 80 °C oven, 70 °C in a 190 °C one — and the two covered roasts cannot,
+because a pot in liquid never gets below the boil and the meat is done when its collagen has gone. A
+cook reading only "roast the shoulder to 60 °C" would be reading the German method and applying it to
+the French one; this leaf therefore records which figure belongs to which oven rather than averaging
+them.
 
 ## What makes this method special
 
-A dry oven at 80 °C is the closest thing to a water bath that an oven can do: the air is only a few
-degrees above the target core, so heat creeps in slowly enough that the outside of the shoulder is
-never much hotter than its centre, and the muscle fibres — which start contracting hard above about
-60 °C — never get the chance to squeeze the joint dry. That is the only way a shoulder can be served
-rosy. The cost is that there is no liquid to carry flavour into the meat and no pot to build a sauce
-in, so the source here compensates twice: a juniper-and-salt crust pressed into the surface before
-roasting, and a separate two-hour sauce made from the roasted bone, the vegetables and the wine. The
-method is also unforgiving about the bone: left in, it insulates the middle and slows the cook enough
-that the outer muscles dry before the centre is warm, which is why the source removes it first.
+An oven does one thing a pot cannot: it holds a steady air temperature just above the target, so a
+shoulder can be brought to 55 °C slowly enough that the outside never dries while the inside warms —
+which is what the German source exploits at 80 °C. Push the air to 190 °C, as the American source
+does, and the same joint works only because it is small enough (under a kilo) to come up to
+temperature before the surface gives up its moisture. Beyond that, the oven's advantage is
+convenience: it frees the hob, browns a whole joint evenly, and — in the covered versions — gives the
+long, unattended hours that a shoulder needs without the pot being watched. The cost is control: once
+a shoulder is in a covered pot in the oven the cook has no instrument left but the fork and the bone,
+and both of the traditions that do it say so.
 
 ## Summary
 
-Roasting a roe deer shoulder dry only works at a very low oven temperature, and only boned: an 80 °C
-oven and a 55 °C core give a rosy, sliceable joint from a cut that is otherwise braised to shreds. It
-is a niche method with one documented source, and the cook needs a separate sauce built from the bone
-to replace what a braise would have made in the pot. For anyone without a probe, the braise is the
-safer choice; for a cook who wants the shoulder pink, this is the only route in the corpus.
+Roasting a roe deer shoulder in the oven splits into a dry roast stopped on a probe, and a covered
+roast stopped by time and texture. The dry version needs either a very low oven (80 °C for the German,
+55 °C core) or a very small joint (190 °C, 70 °C core); the covered version is a braise with the oven
+as its heat source and is finished when the meat comes away from the bone. The cook chooses between a
+rosy, sliceable joint that needs a separate sauce built from the bone, and a falling-apart joint that
+makes its own.
 
 ## Collection status and search log
 
-- **Created 2026-12-05.** `oven_roast` is newly registered for this cut on the strength of a real,
-  fetched recipe; before this pass the cut's `methods:` list had only braise and slow cooker.
-- **Searched in-language:** German ("Rehschulter im Backofen", "Rehschulter im Ganzen braten",
-  "Rehschulter Niedergarmethode"), Swedish ("rådjursbog i ugn", "helstekt rådjursbog"), English
-  ("roast venison shoulder").
-- **Fetched and read in full (HTTP 200, 2026-12-05):** eat.de.
-- **Examined and not used:** EAT SMARTER's *Rehschulter mit Johannisbeersauce* (200 °C, 1 h 45 in a
-  roasting pan with marinade — a roast-braise hybrid, and German like source 1, so it would duplicate
-  the tradition); heimatschwarzwald.de and wild-jaeger.de (both German, both covered braises at
-  160 °C); the Austrian gutekueche.at *Powidl-Rotwein-Saft* shoulder (a pot braise, Austrian, and
-  already represented in the braise leaf).
-- **Group coverage:** B only (German). Group D is the obvious gap — a Swedish or Danish low-oven
-  shoulder would fill it.
-- **Still owed:** three more sources from three more traditions, at least two of them numeric, before
-  this leaf can leave stub status.
+- **Rebuilt 2026-12-06.** The leaf was a one-source stub (eat.de). It now holds four sources from four
+  traditions, two of them numeric.
+- **Searched in-language (2026-12-06):** German (`Rehschulter im Ofen`, `Rehschulter im Ganzen
+  braten`, `Rehschulter Niedergarmethode`), Swedish (`rådjursbog i ugn`, `helstekt rådjursbog`,
+  `rådjursstek i ugn`), Danish and Norwegian (`rådyrbov i ovn`, `rådyrskulder`), French (`épaule de
+  chevreuil au four`, `épaule de chevreuil rôtie`), Czech (`srnčí plec pečená`, `srnčí plecko`),
+  Polish (`łopatka sarny pieczona`), English (`roast venison shoulder`, `venison shoulder oven`).
+- **Fetched and read in full (HTTP 200, 2026-12-06):** eat.de, food.com, chassebete.com,
+  ceskenapady.cz.
+- **Examined and not used:** genussla.de's *Rehschulter am Stück im Ofen gegart* names a shoulder in
+  its title but lists a **haunch** ("Rehkeule mit Knochen") in its ingredients, so it cannot be cited
+  for this cut; sportingchef.com and killernoms.com roast a shoulder then cover it in liquid and are
+  American duplicates of source 3's technique with no temperature; scottish-venison.com and
+  marchedici.fr are oven-braising guides rather than recipes; the Swedish and Danish searches returned
+  saddle and haunch roasts only, which belong to their own cuts.
+- **Culinary groups represented:** B (German, American, French-Canadian) and D (Czech is Slavic under
+  the project's own definition). **Groups A and C are empty**: roe deer is a European species and the
+  in-language searches in Japanese, Chinese, Arabic and Turkish returned nothing for this cut — a
+  search finding, not a claim about the world.
+- **Numeric sources:** 2. **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION INCOMPLETE — 1 of 4–6 sources; one partial numeric source, so the analysis gate is not met.** Verified 2026-12-05.
+> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (2 numeric sources).** Verified 2026-12-06.

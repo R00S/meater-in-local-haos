@@ -13,6 +13,7 @@ recommended_doneness: pulled
 methods:
 - braise
 - oven_roast
+- pressure_cooker
 - slow_cooker
 doneness:
 - name: pulled
@@ -24,9 +25,9 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 2095
-cooking_methods_researched: 1 # Surveyed 2026-12-05 in Swedish, German, French, Austrian, English, Danish and Norwegian. braise, slow_cooker and oven_roast are registered with a leaf each; pressure cooking and grilling were searched in-language and produced no citable recipe, so neither is registered.
-quality_assessed: 2026-12-05
+improvement_potential: 1599
+cooking_methods_researched: 1 # Surveyed 2026-12-05 and again 2026-12-06 in Swedish, German, French, Austrian, Czech, English, Danish and Norwegian. braise, slow_cooker, oven_roast and (since 2026-12-06) pressure_cooker are registered with a leaf each; the pressure-cooker gap the first survey recorded was closed by the French Cookeo corpus. grill was searched again in-language and still has no citable shoulder recipe; smoker likewise. Neither is registered.
+quality_assessed: 2026-12-06
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 2
@@ -53,6 +54,12 @@ the joint just under a simmer for seven to nine hours. The one thing the sources
 shoulder is never served pink **unless it is that low, dry oven** — everywhere else it is cooked until
 the collagen has gone, by time and texture rather than by a medium-rare band.
 
+The fourth method is the youngest: a pressure cooker finishes the same joint in 35 to 55 minutes, and
+it is a French domestic habit rather than a hunting one — Moulinex publishes a roe deer shoulder for
+its Cookeo, and French cooking sites follow it. The sealed pot reaches about 120 °C, so the collagen
+that needs three hours at a simmer is gone inside the hour; what it costs is the crust and the
+reduction, since nothing browns after the lid goes on and nothing evaporates while it is on.
+
 ## Styckesprofil
 
 Rådjursbogen är frambenets övre del — bogbladet med sitt kött, hel eller urbenad och tärnad. Det är
@@ -65,10 +72,15 @@ Alla traditioner som lagar bogen ger den lång, fuktig värme. Svensk hemma-mat 
 torkad karljohan, svarta vinbärsgelé och grädde, tyskarna bräserar i fläder- och päronjuice,
 österrikarna i en liter rödvin med enbär, fläsk och plommonmos, och den franska varianten marineras i
 vin och blir en civet. Undantagen finns i löven: en urbenad bog som ugnssteks torrt i svag ugnsvärme,
-och den amerikanska slow cookern som håller bogen strax under sjudning i sju till nio timmar. Bogen
-serveras aldrig rosa utom vid den låga, torra ugnsstekningen — annars ska den koka tills bindväven har
+och den amerikanska slow cookern som håller bogen strax under sjudning i sju till nio timmar. Bogen serveras aldrig rosa utom vid den låga, torra ugnsstekningen — annars ska den koka tills bindväven har
 smält, vilket man känner på att köttet faller isär, inte mäter sig till i en rosa temperatur. Låt
 grytan stå 10–20 minuter innan servering så att fettet lägger sig och skyen samlar sig.
+
+Den fjärde metoden är den yngsta: en tryckkokare blir klar med samma stek på 35 till 55 minuter, och
+det är en fransk vardagssed snarare än en jaktlig — Moulinex publicerar en rådjursbog för sin Cookeo,
+och franska matlagningssidor följer den. Den slutna grytan når ungefär 120 grader, så den bindväv som
+behöver tre timmar vid sjudning är borta inom timmen; det man betalar är skorpan och reduceringen,
+eftersom ingenting bryns sedan locket kommit på och ingenting avdunstar medan det sitter där.
 
 ## Behaviour across temperatures
 
@@ -91,12 +103,19 @@ does not allow one to be written. What the fetched sources state is this:
 | austria.info (AT) | Braised roe deer shoulder, 180 °C | 2.5 h — no temperature |
 | Le Chasseur Français (FR) | 1.2 kg shoulder, civet, simmered covered | 2 h 30 — no temperature, "le civet doit être fondant" |
 | eat.de (DE) | Boned shoulder, dry roast at 80 °C fan | 55 °C medium / 65 °C well done |
+| Food.com, Tea Girl (US) | 190 °C oven-safe pan, uncovered, 45–50 min | 70 °C |
+| Our Everyday Life (US) | Slow cooker, HIGH 1 h + LOW 7–8 h | at least 160 °F (71 °C) |
 | honest-food.net, Hank Shaw (US) | Slow-cooked deer shoulder, Senegalese style | 93 °C oven, 3–10 h, "meat lifts off the bone" |
 | The Wild Game Gourmet (US) | Slow cooker, LOW 7–9 h | fork-tender, no figure |
+| ChasseBête (FR-CA) | 230 °C → 150 °C covered → 220 °C uncovered | no figure; fork at 3 h, shreds at 4 h |
+| České nápady (CZ) | 220 °C, then covered with spiced wine | no figure; the bone must twist free |
+| Moulinex Cookeo, Recettes Cookeo, Chef Cookéo (FR) | 35–45 min at high pressure | no figure; time at pressure instead |
 
-**Representative coding value**: 93 °C, pulled. The single measured figure in the corpus belongs to the
-exception, not the rule — the low dry oven's 55 °C — and it is recorded in the oven-roast leaf rather
-than folded into the `pulled` band the app uses.
+**Representative coding value**: 93 °C, pulled. The three measured figures in the corpus belong to
+three different ovens — 55/65 °C for the low dry roast, 70 °C for a small hot one, 160 °F as a slow
+cooker's floor — and the pressure cooker offers no figure at all because it cannot be opened. The 93 °C
+`pulled` band the app uses is Hank Shaw's covered oven, which is the treatment the majority of these
+sources recognise.
 
 ## Prominent recipes
 
@@ -147,31 +166,32 @@ therefore not written down.
 | Method | Leaf file | Status |
 |--------|-----------|--------|
 | Braise | `roe_deer_shoulder-braise.md` | ✅ 5 sources, 5 traditions (SE, DE, AT, FR, US), 0 numeric — analysis gate not met (2026-12-05) |
-| Slow Cooker | `roe_deer_shoulder-slow_cooker.md` | ⚠️ 3 sources (US, UK, NZ), 0 numeric — one short of the collection gate (2026-12-05) |
-| Oven Roast | `roe_deer_shoulder-oven_roast.md` | ⚠️ stub — 1 source (DE), one partial numeric figure; **new method 2026-12-05** |
+| Oven Roast | `roe_deer_shoulder-oven_roast.md` | ✅ 4 sources, 4 traditions (DE, US, FR-CA, CZ), 2 numeric — analysis gate not met (2026-12-06) |
+| Pressure Cooker | `roe_deer_shoulder-pressure_cooker.md` | ⚠️ 4 sources but 2 traditions (FR ×3, US), 0 numeric — collection floor met in count, not in diversity (2026-12-06) |
+| Slow Cooker | `roe_deer_shoulder-slow_cooker.md` | ✅ 4 sources (US, UK, NZ), 1 numeric — analysis gate not met (2026-12-06) |
 
 ## Improvement potential
 
-2095
+1599
 
 ### Improvement priorities
 
-1. **No leaf has three numeric sources.** The whole cut has exactly one measured figure — eat.de's
-   55 °C/65 °C core table for the low dry oven. The braise and the slow cooker are cooked by texture
-   in every tradition fetched, which is the finding, but a Swedish or German source that probes a
-   braised shoulder would let the braise leaf open its consensus.
-2. **Fill the oven-roast and slow-cooker leaves.** Oven roast needs three more traditions (a Swedish or
-   Danish low-oven shoulder is the likeliest); slow cooker needs one more, and a German or Scandinavian
-   crock-pot source from an edited site — the forum recipes on wunderkessel.de and slowcooker.de are
-   real cooking but not citable.
-3. **Methods searched and not registered:** `pressure_cooker` (no citable roe deer or venison shoulder
-   recipe found in German or English), `grill` (the shoulder is never grilled in any tradition fetched)
-   and `smoker` (nothing for this cut). They stay out of `methods:` rather than being guessed in.
+1. **No leaf has three numeric sources.** The cut holds three measured figures in total — eat.de's
+   55 °C/65 °C for the low dry oven, Food.com's 70 °C for a small hot roast and Our Everyday Life's
+   160 °F floor in the slow cooker — and they belong to three different ovens, so none of them can be
+   averaged. The braise is cooked by texture in every tradition fetched, which is the finding; a
+   Swedish or German source that probes a braised shoulder would let that leaf open its consensus.
+2. **The pressure-cooker leaf is one tradition deep.** Three French sources and one American, all
+   Group B, because the appliance is a French domestic one. A German Schnellkochtopf or a Nordic pressure
+   cooker source for this cut would be the most valuable single addition to the cut.
+3. **Methods searched and still not registered:** `grill` (no tradition fetched grills a shoulder) and
+   `smoker` (nothing for this cut, in German, Swedish, English or French). They stay out of `methods:`
+   rather than being guessed in.
 4. **Groups A and C are absent** from every leaf. Roe deer is a European species, and in-language
    searches in Japanese, Chinese, Arabic and Turkish found no treatment of this cut — recorded as a
    search finding, not claimed as a wall.
 5. **Group D is thin.** Swedish sources appear in the braise leaf and in this file's prominent recipes,
-   but no Norwegian or Finnish shoulder recipe was verified; the Norwegian pages consulted were
-   rate-limited.
+   and the oven-roast leaf gained a Czech one, but no Norwegian or Finnish shoulder recipe was
+   verified; the Norwegian pages consulted were rate-limited.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

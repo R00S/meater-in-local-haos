@@ -13,6 +13,9 @@ recommended_doneness: well_done
 methods:
 - braise
 - confit
+- oven_roast
+- pressure_cooker
+- sous_vide
 doneness:
 - name: medium
   target_c: 63
@@ -47,8 +50,8 @@ doneness:
   max_f: 187
   usda_safe: true
   recommended: true
-improvement_potential: 2166
-cooking_methods_researched: 1 # Surveyed 2026-12-06 in English, Swedish, Danish, French, German, Italian and Hungarian; two methods registered with a leaf each (confit, braise). Roasting and pan-frying the leg alone were searched and not registered: the sources that cook the leg dry cook it as part of the whole bird, which is the whole-bird cut's business.
+improvement_potential: 1702
+cooking_methods_researched: 1 # Surveyed 2026-12-06 in English, Swedish, Danish, French, German, Austrian, Italian, Hungarian, Japanese and Chinese; five methods registered with a leaf each (braise, confit, oven_roast, pressure_cooker, sous_vide). Searched and not registered: smoker (every smoking recipe found is for the whole bird and belongs to pheasant_whole), grill (one recipe-database entry for stuffed grilled legs, no named author or publication), pan_fry (the Swedish Fasan Provençale and the Italian cosce di fagiano sources pan-fry the leg but were not collected as a leaf in this pass).
 quality_assessed: 2026-12-06
 rest_time_min: 10
 rest_time_max: 15
@@ -117,11 +120,12 @@ one.
 | French | cuisses de faisan | Radio-Canada Mordu (ITHQ), "Cuisses de faisan façon coq au vin"; https://ici.radio-canada.ca/mordu/recettes/3756/cuisses-faisan-facon-coq-vin |
 | German / Austrian | Keulen (die Keulen) | frankfurt-tipp.de, "Fasan aus dem Ofen" — "Zuerst die Brust servieren, die Keulen derweil im abgeschalteten Ofen nachgaren lassen"; https://www.frankfurt-tipp.de/rezepte/s/rezept/fasan-aus-dem-ofen.html |
 | English | pheasant legs | Forager Chef, "Braised Pheasant Legs in Morel Sauce"; https://foragerchef.com/braised-pheasant-legs-with-morels-and-asparagus/ |
+| Swedish | fasanlår | Mat & Vänner, "Bräserad bröstfilé och lår av fasan med varm sallad" — "4 fasanbröst på skrov / **4 fasanlår**" in the ingredient list; https://matochvanner.se/recept/braserad-brostfile-och-lar-av-fasan-med-varm-sallad · Svensk Jakt, "Fasan Provençale" — "2 fasaner, utskurna lår och bröst", with *lårbitarna med ben* in the method; https://svenskjakt.se/viltsmak/fasan-provencale | this cut |
 
-The **Swedish** compound *fasanlår* was **not** found in any Swedish source read in this pass: the
-Swedish pages fetched name the bird (*fasan*) and speak of *låren* in prose, and the Danish
-*fasanlår* above is the attested compound. The label is therefore flagged as unverified rather than
-presented as a Swedish retail term; what the index records is the word the sources actually use.
+The Swedish compound **fasanlår** is attested: Mat & Vänner writes it as an ingredient quantity (*4
+fasanlår*) and Svensk Jakt uses *lårbitarna med ben* for the same piece. The earlier note that no
+Swedish source used the word was true of the pages read then and is superseded by these two; the
+label is no longer flagged.
 
 ## Prominent recipes
 
@@ -134,22 +138,46 @@ breast. https://madentusiasten.dk/fasan-med-portvinssauce (fetched 2026-12-06)
 Legs salted three hours, braised at about 70 °C for four hours in a pheasant stock, then grilled
 briefly for crisp skin. https://bergholts.dk/fasan (fetched 2026-12-06)
 
+### Cuisses de faisan rôties (Cailles de Chanteloup, France)
+Four legs rubbed with olive oil and seasoned, coloured skin-side down in a pan, then roasted at
+180 °C for 20–30 minutes in a dish with two spoonfuls of water, basted with their own juices.
+https://caillesdechanteloup.fr/nos-recettes/recettes-de-faisan/cuisses-de-faisan-roties (fetched
+2026-12-06)
+
+### Fasan Provençale (Christer Eklund, Svensk Jakt, Sweden)
+Two pheasants parted into legs and breasts, browned in oil and butter and finished in the pan —
+breasts about five minutes a side, the bone-in legs longer — judged by clear juices rather than by a
+probe, then one minute at 170 °C under sliced garlic butter so that it melts over the meat.
+https://svenskjakt.se/viltsmak/fasan-provencale/ (fetched 2026-12-06)
+
 ## Research files by cooking method
 
 - [Braise](./pheasant_leg-braise.md)
 - [Confit](./pheasant_leg-confit.md)
+- [Oven Roast](./pheasant_leg-oven_roast.md)
+- [Pressure Cooker](./pheasant_leg-pressure_cooker.md)
+- [Sous Vide](./pheasant_leg-sous_vide.md)
 
 ## Improvement potential
 
-2166
+1702
 
 ### Improvement priorities
 
-1. The registered methods are confit and braise, two leaves for a cut that German, Austrian and
-   French sources also smoke, pot-roast and grill; the next pass should test whether any of those is
-   published as a method of its own for the leg rather than for the whole bird.
-2. Neither leaf states a numeric source that gives both a pull temperature and a serving
-   temperature, so neither has a `## Temperature consensus`; the gap is a corpus fact about how
-   confit and braise are written, recorded in each leaf.
-3. Culinary Groups A and C are empty for this cut; the in-language searches and what they returned
-   are logged in each leaf rather than left as an assumption.
+1. Five methods now have leaves and two of them are partials by design: the smoker was searched and
+   found only for whole birds (Project Upland, Hank Shaw, The Online Grill — all whole birds, so it is
+   `pheasant_whole`'s method, not this cut's), and the pressure-cooker leaf holds three sources from
+   two traditions.
+2. Grill is the open lead: a recipe-database entry for pancetta-wrapped grilled legs exists, but it
+   names no author or publication, so it is recorded rather than registered.
+3. No leaf of the five states a numeric source that gives both a pull temperature and a numeric
+   serving temperature, so no `## Temperature consensus` is open anywhere in the cut; the sous-vide
+   leaf comes closest, with bath temperatures but no internal ones. The gap is a corpus fact about how
+   game-bird legs are written, recorded in each leaf.
+4. Culinary Group A is represented in the pressure-cooker leaf only (the Japanese hunter's guide) and
+   Group C is empty in all five; the in-language searches and what they returned are logged in each
+   leaf rather than left as an assumption.
+5. No separate pheasant-thigh cut is warranted: every source read treats leg and thigh as one piece
+   (*legs and thighs*, *cuisses*, *fasanlår*), and the only split any source makes is the Austrian one
+   between the upper leg used for roasting and the lower leg that goes into the fond — which is a
+   butchery instruction for this cut, not a cut of its own.

@@ -149,24 +149,47 @@ temperaturen stiger några grader medan bogen vilar i sin egen sky.
 
 ---
 
+### 4. Caryn Anderson — How to Cook Venison Shoulder Roast in a Slow Cooker (American)
+**Inspired by**: Caryn Anderson, Our Everyday Life, "How to Cook Venison Shoulder Roast in a Slow Cooker"; https://oureverydaylife.com/cook-venison-shoulder-roast-slow-cooker-35312.html (fetched 2026-12-06, HTTP 200)
+**Serves**: not stated · **Prep**: not stated · **Cook**: 1 h on high + 7–8 h on low · **Rest**: not stated
+
+*A how-to rather than a cook's recipe, and the only source in this leaf that states a target temperature at all: an hour on high, seven to eight on low, and a thermometer at 160 °F.*
+
+**Ingredients**
+- 1 venison shoulder roast
+- Salt, black pepper and chopped thyme and sage, or a dry rub of garlic powder, onion powder, brown sugar, cayenne and dry mustard
+- Cooking liquid: stock, wine or beer (or a sauce of equal parts ketchup, brown sugar and cider vinegar with mustard and cayenne)
+- Optional vegetables: acorn squash, carrots, Brussels sprouts
+**Method**
+1. Trim the visible fat and connective tissue from the outside of the roast and pat it dry.
+2. Season it simply with salt, pepper and herbs, or with the dry rub.
+3. Put the roast in the slow cooker with the cooking liquid — enough to cook it in a moist environment — and any vegetables underneath.
+4. Cook on high 1 hour, then turn to low and cook 7–8 hours. Insert the probe at the end: **Pull at 160 °F (71 °C)** — the source's only figure, given as the minimum the shoulder must read.
+5. Final serving temperature: **not stated separately by source**; the 160 °F is read at the end of the cook.
+6. The source adds that a shoulder too big for the pot should be cut into uniform pieces, and that an overnight acidic marinade reduces gaminess.
+
+---
+
 ## Temperature evidence — the analysis gate is not met
 
-This leaf holds **3 of the 4–6 sources** the collection gate asks for, from three national traditions
-(US, UK, NZ — all Group B). None of the three states an internal temperature, so under
-`RECIPE_ANALYSIS_TOR.md` the leaf holds **zero numeric sources** and `## Temperature consensus` stays
-closed. What the sources do say, in their own terms:
+This leaf holds **4 of the 4–6 sources** the collection gate asks for, from three national traditions
+(US, UK, NZ — all Group B). One of the four states an internal temperature (Our Everyday Life's
+160 °F), so under `RECIPE_ANALYSIS_TOR.md` the leaf holds **one numeric source** and
+`## Temperature consensus` stays closed. What the sources do say, in their own terms:
 
 | Source | Tradition | Time and setting | Internal temperature | Doneness cue |
 |--------|-----------|------------------|----------------------|--------------|
 | The Wild Game Gourmet | US | LOW 7–9 h | not stated | "a fork slides into the meat easily … begins to pull apart" |
 | Supergolden Bakes | UK | LOW 8–9 h | not stated | "until the meat is tender" |
 | NZ Herald (Delaney Mes) | NZ | low 6–8 h, or overnight | not stated | shreds with two forks |
+| Our Everyday Life | US | HIGH 1 h, then LOW 7–8 h | 160 °F (71 °C) | fork-tender and at least that figure |
 
-The finding is a genuine one: every slow-cooker source for this cut cooks by time and fork, and none
-probes. That is consistent with the appliance's physics — a crock pot on LOW cycles the crock between
-roughly 88 and 96 °C, the band where collagen converts — but the leaf cannot claim a measured figure
-it has not got, so the cut file's `pulled` band at 93 °C remains the coding of Hank Shaw's covered
-oven in the braise leaf, not of anything measured here.
+The finding is a genuine one: three of the four sources cook by time and fork, and only the
+American how-to gives a figure at all — and its 160 °F is a floor, not a texture target. That is
+consistent with the appliance's physics — a crock pot on LOW cycles the crock between roughly 88 and
+96 °C, the band where collagen converts — but the leaf cannot claim a measured figure it has not got,
+so the cut file's `pulled` band at 93 °C remains the coding of Hank Shaw's covered oven in the braise
+leaf, not of anything measured here.
 
 ## What makes this method special
 
@@ -191,15 +214,16 @@ crust, control and any useful temperature reading — the fork decides, not the 
 
 ## Collection status and search log
 
-- **Rebuilt 2026-12-05** from a one-source stub; the leaf now holds three sources from three
-  national traditions.
+- **Rebuilt 2026-12-05** from a one-source stub; the leaf then held three sources. **Extended
+  2026-12-06** with a fourth, the American how-to that states 160 °F — the leaf's only numeric source.
 - **Searched in-language:** English ("slow cooker venison shoulder", "crockpot deer roast", "slow
   cooked venison shoulder"), Swedish ("rådjursbog slow cooker", "rådjursgryta slowcooker"), German
   ("Rehschulter Slow Cooker", "Schongarer Reh", "Rehgulasch aus dem Crock Pot"), Danish and
   Norwegian equivalents.
-- **Fetched and read in full (HTTP 200, 2026-12-05):** supergoldenbakes.com, nzherald.co.nz (recipe
-  card including the ingredient list). thewildgamegourmet.com was fetched in the 2026-12-04 pass and
-  returned HTTP 403 to this sandbox on 2026-12-05; its content is recorded from that fetch.
+- **Fetched and read in full (HTTP 200, 2026-12-06):** oureverydaylife.com. Previously fetched:
+  supergoldenbakes.com, nzherald.co.nz (recipe card including the ingredient list).
+  thewildgamegourmet.com was fetched in the 2026-12-04 pass and returned HTTP 403 to this sandbox on
+  2026-12-05; its content is recorded from that fetch.
 - **Examined and not used:** Miss Allie's Kitchen and The Magical Slow Cooker (US, same tradition as
   source 1); a German crock-pot *Rehgulasch* on the wunderkessel.de forum and a *Rehlasagne* reader
   recipe on slowcooker.de — both community posts with no named author or editorial authority, so
@@ -209,6 +233,7 @@ crust, control and any useful temperature reading — the fork decides, not the 
   German, French, Arabic or Asian slow-cooker recipe for this cut was found in-language, and no
   Group A/C cuisine cooks roe deer at all. That is a search finding recorded here, not a wall.
 - **Still owed:** a fourth tradition. A Swedish or German crock-pot shoulder recipe from an edited
-  source is the likeliest way to get it.
+  source is the likeliest way to get it; the 2026-12-06 search found a German slow-cooker **haunch**
+  (kuechenlatein.com) and none for the shoulder, so the tradition gap remains.
 
-> ⚠️ **COLLECTION INCOMPLETE — 3 of 4–6 sources, all Group B; 0 numeric sources, so the analysis gate is not met.** Verified 2026-12-05.
+> ⚠️ **COLLECTION FLOOR MET (4 sources) — Group B only, 1 numeric source, so the analysis gate is not met.** Verified 2026-12-06.

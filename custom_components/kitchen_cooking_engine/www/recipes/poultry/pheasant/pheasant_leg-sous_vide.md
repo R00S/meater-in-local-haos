@@ -1,0 +1,213 @@
+<!-- KCE:CUT_METHOD
+type: cut_method
+slug: pheasant_leg
+method: sous_vide
+name: Pheasant Leg × Sous Vide
+category: poultry
+meat: pheasant
+cut_type: Pheasant
+rest_time_min: 5
+rest_time_max: 10
+carryover_temp_c: 1
+-->
+# Pheasant Leg × Sous Vide — Recipe Temperature Research
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `poultry` |
+| Cut type folder | `pheasant/` |
+| Cut slug | `pheasant_leg` |
+| Method slug | `sous_vide` |
+| File | `pheasant_leg-sous_vide.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/poultry/pheasant/pheasant_leg-sous_vide.md` |
+
+## Cut profile
+
+Sous vide gives the pheasant leg the one thing no oven can: a fixed temperature held for as long as
+the tendons need. Every source here seals the leg with fat, thyme or a cure and parks it between 68
+and 90 °C — a band that spans "still sliceable" at one end and "spoonable" at the other — and the
+choice of where in that band to sit is the whole recipe. The method also solves the shape problem
+that makes the leg awkward to roast: a bag holds the thin ankle and the thick thigh at the same
+temperature, so the leg cooks evenly and the juices that leave it stay in the bag and can go back
+into a sauce. What sous vide does not do is brown, so every source finishes the leg in a pan, under a
+grill or in hot fat for a few minutes, and the skin is the reason. Times run from one hour in the
+fastest restaurant-style version to eighteen or twenty-four hours in the versions that want the meat
+to leave the bone.
+
+## Styckesprofil
+
+Sous vide ger fasanlåret det ingen ugn kan ge: en fast temperatur som hålls så länge senorna behöver.
+Alla källor här försluter låret med fett, timjan eller en saltning och lägger det mellan 68 och 90
+grader — ett spann som rymmer både "fortfarande skärbart" i ena änden och "ätbart med sked" i den
+andra — och var i spannet man lägger sig är hela receptet. Metoden löser också formproblemet som gör
+låret besvärligt att ugnssteka: en påse håller den smala vristen och det tjocka låret vid samma
+temperatur, så detaljen blir jämnt genomvärmd och saften som lämnar den stannar i påsen och kan gå
+tillbaka i en sås. Det sous vide inte gör är att bryna, så varje källa avslutar i panna, under grill
+eller i hett fett några minuter, och skinnet är skälet. Tiderna går från en timme i den snabbaste
+restaurangvarianten till arton eller tjugofyra timmar i de versioner som vill att köttet ska släppa
+benet.
+
+## Source recipes
+
+### 1. Stefan's Gourmet Blog — Pheasant Sous-Vide: leg confit and its own jus (Dutch)
+**Inspired by**: Stefan's Gourmet Blog, "Pheasant Sous-Vide (Breast, Leg Confit And Its Own Jus)"; https://stefangourmet.com/2016/12/14/pheasant-sous-vide-breast-leg-confit-and-its-own-jus (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: not stated by source · **Cook**: 18 h · **Rest**: not stated
+
+*The source's own comparison is the useful part: the breast needs an hour at 55 °C but the legs need eighteen hours at 74 °C to become tender — the same bird, two cuts, two entirely different schedules.*
+
+**Ingredients**
+- 4 pheasants, parted (legs and thighs for this preparation)
+- Salt and freshly ground black pepper
+- Fresh thyme
+- 1 carrot, 1 onion, 2 sticks celery (for the stock)
+- 2 bay leaves, some juniper berries
+- Pheasant fat, for searing
+
+**Method**
+1. Season the legs and thighs with salt and pepper and vacuum seal them with fresh thyme.
+2. Cook sous vide **18 hours at 74 °C (165 °F)**.
+3. Meanwhile roast the carcasses with the carrot, onion and celery at 190 °C for 30 minutes and make a stock; reduce it to a jus.
+4. Take the legs out, pat them dry and sear them in pheasant fat.
+5. Insert the probe into the thickest part of a leg after the water bath. **Pull temperature: not stated by source** — the bath is 74 °C and the source judges by the meat coming away from the bone. Final serving temperature: **not stated by source**.
+6. Serve with the jus and sauerkraut, as the source does.
+
+---
+
+### 2. Campbell Brothers — Roasted pheasant breast, confit leg (British)
+**Inspired by**: Campbell Brothers (UK game supplier), "Roasted pheasant breast, confit leg, creamed sprouts, chestnuts, pheasant and port jus with blackberries"; https://www.campbellbrothers.co.uk/recipes/pheasant-recipe (fetched 2026-12-06, HTTP 200)
+**Serves**: 2 · **Prep**: within the 1 h 30 min total · **Cook**: 4–6 h · **Rest**: chilled before the bone is pulled
+
+*A chef's preparation written for a game supplier: the legs go in a bag with butter at 90 °C, and the source says plainly that old wild birds take much longer than young farmed ones because they use their legs.*
+
+**Ingredients**
+- Legs from 1 oven-ready game bird, skin on (the source's list says partridge; the method is its pheasant-leg preparation)
+- 50 g unsalted butter
+- Salt
+- 1 clove garlic, 2 sprigs thyme (for the jus)
+- 100 ml port, 50 ml white wine, 1.2 l reduced golden chicken stock, 100 ml double cream
+- 300 g sprouts, 150 g chestnuts, 6 blackberries (to serve)
+
+**Method**
+1. Place the legs in a vacuum bag with 50 g butter and salt, vacuum, and put in a water bath at **90 °C for about 4–6 hours** — longer for an old wild bird, shorter for a young farmed one.
+2. Without a water bath, salt the legs 2 hours, wash them and submerge them in vegetable oil held at around 90 °C for about the same time.
+3. Chill the cooked legs, then remove the thigh bone by twisting and pulling it out of the socket.
+4. Make the jus from the garlic, thyme, port, stock and roasted carcass; finish the creamed sprouts with the chestnuts.
+5. Insert the probe into the thickest part of a leg when it comes out of the bath. **Pull temperature: not stated by source** — the bath is 90 °C and the cue is the bone pulling free. Final serving temperature: **not stated by source**.
+6. Serve the confit leg with the roasted breast, the sprouts and the jus.
+
+---
+
+### 3. Anova Culinary (Emily Farris and Jeff Akin) — Sous Vide Pheasant Confit (American)
+**Inspired by**: Emily Farris and Jeff Akin, Anova Culinary, "Sous Vide Pheasant Confit"; https://recipes.anovaculinary.com/recipe/sous-vide-pheasant-confit (fetched 2026-12-06, HTTP 200)
+**Serves**: 2 · **Prep**: 24 h cure + 25 min · **Cook**: 12 h · **Rest**: not stated
+
+*The consumer-machine version, and the only source here that gives the bath temperature as a hard number on the appliance: 170 °F for twelve hours with duck fat and bay, then a five-minute sear.*
+
+**Ingredients**
+- 2 whole pheasant legs
+- 3 sprigs fresh thyme
+- 1 tbsp kosher salt
+- 1 tbsp whole black peppercorns
+- ½ cup duck fat
+- 2 dried bay leaves
+
+**Method**
+1. Rub the legs with the thyme, salt and peppercorns, cover and refrigerate 24 hours.
+2. Set the circulator to **170 °F (76.7 °C)**.
+3. Rinse the cure off, pat dry, and bag the legs with the duck fat and bay leaves.
+4. Cook **12 hours**, keeping the bag submerged.
+5. Take the legs out, pat dry, season, and sear in a hot non-stick pan about 5 minutes until golden.
+6. Insert the probe into the thickest part of a leg after the bath. **Pull temperature: not stated by source** — the bath is 76.7 °C and the cue is the sear. Final serving temperature: **not stated by source**.
+7. Serve at once, or chill in an ice bath and keep up to two weeks.
+
+---
+
+### 4. SOUS-VIDE Magazine — Pheasant à l'Orange (American)
+**Inspired by**: SOUS-VIDE Magazine, "Pheasant A L'Orange With Saffron Fennel Purée and Sake-Infused Asian Pear"; https://www.sousvidemagazine.com/recipes/poultry/sous-vide-pheasant (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 1 h · **Cook**: 1 h for the legs (10 min of it at the stove) · **Rest**: "a few minutes"
+
+*The fastest leg in the leaf and the exception that proves the rule: stuffed with a mousse and cooked one hour at 74 °C, the leg is treated as a tender cut rather than a collagen one — a restaurant portion, not a pot.*
+
+**Ingredients**
+- 2 whole pheasants, breasts and legs removed; trimmings reserved
+- 3 tsp kosher salt, divided; ¼ tsp ground pepper
+- 3 tbsp heavy cream
+- 4 sprigs thyme, divided
+- 4 tbsp unsalted butter, divided
+- 1 tbsp olive oil
+- Orange, sake, ginger, rice vinegar, Shaoxing wine, sugar and Oolong tea (for the sauce)
+
+**Method**
+1. Debone the thighs. Blend ½ cup of the trimmings with 1 tsp salt, a pinch of pepper and the cream into a mousse.
+2. Set the circulator to **165.2 °F (74 °C)**.
+3. Stuff the four legs with the mousse, tie them if needed, bag with 1 tbsp butter and 2 sprigs thyme and seal.
+4. Cook the legs **one hour** in the water bath.
+5. Pat dry and sear skin-side down in 2 tbsp butter and 1 tbsp oil about 3 minutes, then rest a few minutes.
+6. Insert the probe into the centre of a stuffed leg after the bath. **Pull temperature: not stated by source** — the bath is 74 °C and the cue is the sear. Final serving temperature: **not stated by source**.
+7. Serve with the saffron fennel purée, the sake pear and the orange sauce.
+
+---
+
+## Temperature evidence — the consensus gate is not met
+
+This leaf holds **four source recipes** but only **three traditions** (Dutch, British, American twice),
+so the collection floor is met in count and not in diversity. The analysis gate is not met either:
+none of the four states an internal temperature or a final serving temperature, only a bath:
+
+| Source | Tradition | Bath | Time | Internal temperature | Done cue the source gives |
+|--------|-----------|------|------|----------------------|---------------------------|
+| Stefan's Gourmet Blog | Dutch | 74 °C (165 °F) | 18 h | not stated | the leg becomes tender; meat leaves the bone |
+| Campbell Brothers | British | 90 °C | 4–6 h | not stated | the thigh bone pulls free of the socket |
+| Anova Culinary | American | 76.7 °C (170 °F) | 12 h | not stated | the sear after the bath |
+| SOUS-VIDE Magazine | American | 74 °C (165.2 °F) | 1 h | not stated | the sear after the bath |
+
+The disagreement in this leaf is not about doneness but about what the leg is for: 74 °C for one hour
+makes a firm leg that can be stuffed and sliced, while 90 °C for four to six hours and 76.7 °C for
+twelve both break the tendons down until the bone comes away. The bath temperature explains only part
+of that; time at temperature explains the rest, and the British source says so outright. That is why
+this leaf carries no `## Temperature consensus`.
+
+## What makes this method special
+
+Sous vide separates the two jobs a leg has to do — holding a temperature low enough not to squeeze the
+meat dry and long enough to hydrolyse the seams between its muscles — and lets the cook choose them
+independently, which no oven or pot allows. The bag also traps the small amount of moisture and fat
+the leg gives up, so the juices can be reduced into a sauce instead of evaporating. Because the leg
+never browns in the bath, the finish is a separate step: a hard sear in fat supplies the Maillard
+crust the skin needs, and it is short enough not to undo the tenderness the bath produced. The
+method's cost is time and equipment, and its risk is that a leg cooked at a low bath for a short time
+is tender by modern standards but still has the tendons every pheasant leg has.
+
+## Summary
+
+Sous vide turns a pheasant leg into evenly cooked, very tender dark meat with the tendons softened to
+whatever degree the cook chose, and leaves the skin to be crisped in a pan at the end. It is the best
+match for an old bird, a large batch or a cook who wants a repeatable result, and the worst for
+someone without a circulator or in a hurry. The cook trades an hour of attention for many hours of
+waiting and gains a leg that can be eaten off the bone or shredded with the fingers.
+
+## Collection status and search log
+
+- **Created 2026-12-06** with the cut's fourth method, from four fetched recipes.
+- **Searched in-language (2026-12-06):** English (`sous vide pheasant legs`, `sous vide pheasant
+  confit`), Dutch (`fazant sous vide`, Stefan's blog found directly), Danish (`sous vide fasanlår`),
+  Swedish (`sous vide fasanlår`), French (`cuisses de faisan sous vide`, `cuisses confites basse
+  température`).
+- **Fetched and read in full (HTTP 200, 2026-12-06):** stefangourmet.com, campbellbrothers.co.uk,
+  recipes.anovaculinary.com, sousvidemagazine.com.
+- **Examined and not used:** passion-cuisine.blog (French, *cuisses de faisan confites*) — the legs are
+  confited in goose fat at 80 °C in the oven and the sous-vide step is for the breasts at 62 °C, so it
+  is a confit source, not a sous-vide one, and it is not cited here; sousvidetools.com (Chris Holland,
+  twenty-five legs, 8½ h at 74 °C) — a UK professional terrine component behind the same method as
+  the two UK/US sources already here, kept as a duplicate rather than a fourth tradition;
+  honest-food.net, outdoors-international.com and sportingroad.com all reproduce Hank Shaw's
+  sous-vide-bag confit, which is the confit leaf's business and not a second tradition.
+- **Culinary groups represented:** B (Dutch, British, American). **Group A and Group C are empty** —
+  no South, Southeast or East Asian and no African, Caribbean, Levantine or Iranian sous-vide pheasant
+  leg recipe was found; the Japanese pheasant material located is hot-pot and pressure-cooker based.
+- **Numeric sources:** 0 — the bath temperatures are numeric, the internal ones are not stated.
+  **No `## Temperature consensus` is opened.**
+
+> ⚠️ **COLLECTION GATE MET IN COUNT (4 sources, 3 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.

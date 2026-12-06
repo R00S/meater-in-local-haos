@@ -168,10 +168,56 @@ vila under folie i 15–20 minuter.
 
 ---
 
+### 6. Mikkel / Altomjagt.dk — Rådyrkølle i ovn (Danish)
+**Inspired by**: Mikkel, "Rådyrkølle i ovn: opskrift, stegetid og tilbehør", Altomjagt.dk; https://altomjagt.dk/opskrifter-og-tilberedning/raadyrkoelle (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 20 min · **Cook**: about 100 min · **Rest**: 20 min
+
+*The Danish page is the only source in this leaf that refuses the pink school outright: it names 55–60 °C as "kulinariske" figures seen in recipes, then requires the leg to be heated through to at least 70 °C for two minutes, and explicitly says the rest's temperature rise may not be used as a substitute for that. It is a food-authority framing (BfR), not a chef's.*
+
+**Ingredients**
+- 1 bone-in roe deer haunch (*rådyrkølle*), about 1.3 kg
+- 1 tbsp neutral oil, 30 g butter
+- 2 garlic cloves, lightly crushed
+- 4 thyme sprigs or 2 rosemary sprigs
+- Salt, freshly ground pepper
+- 2 onions in wedges, 2 carrots in coarse pieces
+- 3 dl game stock, 1 dl cream, 1 tsp redcurrant jelly (optional)
+
+**Method**
+1. Heat the oven to 150 °C conventional. Dry the haunch and trim coarse tendons and silverskin; the source says not to pierce deep holes for the garlic.
+2. Season and brown it in the oil on all sides, adding the butter and herbs at the end.
+3. Put the onions and carrots in an ovenproof dish with the stock, lay the haunch on top with the garlic and herbs, and set the probe in the thickest muscle without touching bone.
+4. Roast at 150 °C, checking from about 60 minutes; the leg may take 60–100 minutes after browning. **Pull temperature: not stated by source** — the page requires the leg to be heated through to at least 70 °C (158 °F) in several places for at least two minutes, which is a safety requirement rather than a pull for a pink centre.
+5. Rest about 20 minutes, loosely covered, then carve along the muscle seams. Final serving temperature: **not stated by source**, and the page says explicitly that an unknown rise during the rest is not a substitute for the required heat treatment.
+
+---
+
+### 7. Norges Jeger- og Fiskerforbund — Rådyrstek (Norwegian)
+**Inspired by**: NJFF (Norges Jeger- og Fiskerforbund), "Rådyrstek"; https://www.njff.no/mat/radyrstek (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 2–3 h · **Rest**: not stated
+
+*The Norwegian hunters' association gives the cut a scale rather than a single figure: 55 °C lite stekt, 56–65 °C medium, 70 °C medium pluss, 75 °C gjennomstekt. That is the same national spread the Swedish sources show, written out as four levels.*
+
+**Ingredients**
+- 1 kg tied roe deer haunch (*surret rådyrlår*)
+- 1 tbsp sunflower oil, salt, pepper
+- Butter for browning
+- *Sauce*: 2 tbsp butter, 2 tbsp wheat flour, 5 dl game stock, 3 dl cream, 1 tbsp blackcurrant syrup, 4 slices brown cheese
+- *Baked root vegetables*: beetroot, celeriac, parsnip, carrot, small potatoes, thyme, olive oil, lemon juice
+
+**Method**
+1. Heat the oven to 125 °C.
+2. Season the roast and brown it on all sides in butter over medium-high heat.
+3. Put it on an oiled roasting tray, set the probe in the thickest part and roast on the middle shelf to the wanted core — about 2–3 hours.
+4. **Pull at 55 °C for rare, 56–65 °C for medium, 70 °C for medium plus, 75 °C for well done.** The source gives the scale as the endpoint and no time per degree.
+5. Make the sauce from the roasting juices, flour, stock, cream, blackcurrant syrup and brown cheese; serve with the baked roots. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **5 source recipes** (Swedish ×2, German, French, Austrian) and all five are oven
-roasts of the haunch. `RECIPE_ANALYSIS_TOR.md` opens `## Temperature consensus` only with at least
+This leaf holds **7 source recipes from six countries** (Swedish ×2, German, French, Austrian, Danish,
+Norwegian) and all seven are oven roasts of the haunch. `RECIPE_ANALYSIS_TOR.md` opens `## Temperature consensus` only with at least
 three *numeric* sources, and a numeric source must state a bolded pull temperature **and** a numeric
 final serving temperature after resting. **No source in this leaf states a rested serving
 temperature**, so the gate stays closed; what the sources do state is recorded here in their own
@@ -183,11 +229,17 @@ terms:
 | Land, Ekeström | SE | 57 °C | 150 °C |
 | Chefkoch, Rehkeule | DE | ca 70 °C | 250 °C sear, then 75–80 °C overnight |
 | LT1, Rehschlögel | AT | 52–56 °C | 90 °C fan, then seared in butter |
+| Altomjagt.dk, rådyrkølle | DK | at least 70 °C throughout, held 2 min | 150 °C |
+| NJFF, rådyrstek | NO | 55 / 56–65 / 70 / 75 °C scale | 125 °C, 2–3 h |
 
 ### Non-numeric comparators
 
 - **Marmiton (FR), gigue de chevreuil** — no thermometer figure at all; the source roasts at about
   260 °C, bastes throughout and rests 5 minutes under a terrine. Cue: the juices and the time.
+- **Altomjagt.dk (DK)** — the inverse of the comparator row: figures, but a safety requirement
+  rather than a cuisson. Its 70 °C-for-two-minutes rule is the Danish food-authority reading of
+  game, and the page says in as many words that the pink 55–60 °C figures circulating in recipes are
+  a culinary result and not the same guarantee.
 
 **The finding**: pull temperatures for a pink haunch sit between **52 and 57 °C**, and the Austrian
 low-oven method lands inside that band from below while the Swedish 150–175 °C roasts land at its
@@ -195,7 +247,12 @@ top. The German 70 °C is a different dish by design — a long, low cook for a 
 schools are recorded separately rather than averaged. The gap of nearly 20 °C between the pink
 school and the German one is the real disagreement in this leaf, and it is a disagreement about what
 the dish is for, not about food safety: the haunch is a whole muscle, where the surface is the safety
-point and the interior is the cook's choice.
+point and the interior is the cook's choice. The two sources added on 2026-12-06 sharpen that line
+from both ends. The Norwegian association writes the whole spectrum out as four levels (55 / 56–65 /
+70 / 75 °C) and lets the cook choose, while the Danish page rejects the spectrum for safety reasons
+and requires 70 °C held for two minutes. Danish and Norwegian published advice for the same cut
+and the same animal therefore point at opposite ends of the band, and neither is a mistake — they
+answer different questions.
 
 **Representative coding value**: 57 °C, medium-rare.
 
@@ -222,18 +279,20 @@ probe and the rest, not the clock, decide the result.
 
 - **Rebuilt 2026-12-05** by adding the Austrian low-oven source and by separating the pull
   temperatures from a consensus the leaf cannot support.
-- **Searched in-language (2026-12-05):** German (`Rehkeule im Ofen`, `Rehschlögel`, `Kerntemperatur`),
-  Austrian (`Rehschlögel im Rohr`), Czech (`srnčí kýta pečená`), Danish (`rådyrkølle i ovn`),
-  Norwegian (`rådyrstek`), French (`gigue de chevreuil`), Swedish (`rådjursstek ugn`).
+- **Searched in-language (2026-12-05 and again 2026-12-06):** German (`Rehkeule im Ofen`,
+  `Rehschlögel`, `Kerntemperatur`), Austrian (`Rehschlögel im Rohr`), Czech (`srnčí kýta pečená`),
+  Danish (`rådyrkølle i ovn`), Norwegian (`rådyrstek`, `rådyrstek oppskrift ovn`), French (`gigue de
+  chevreuil`), Swedish (`rådjursstek ugn`).
 - **Fetched in full (HTTP 200):** koket.se, land.se, chefkoch.de, marmiton.org (2026-12-04);
-  lt1.at (2026-12-05).
+  lt1.at (2026-12-05); altomjagt.dk, njff.no (2026-12-06).
 - **Examined and not used:** fleisch24.at's *Rehschlögel* (a shop page with 56–58 °C guidance rather
   than a recipe), oelmuehle-solling.de (producer page), pottenpannen.cz's Czech haunch (a covered
   braise, stored in the braise leaf).
-- **Unresolved gate item:** the leaf carries **two Swedish sources**. Both are the country's own
-  published recipes for its own national dish and deleting either to satisfy the one-source-per-
-  tradition row would remove valid heartland evidence; the row is recorded as not met rather than
-  declared passed.
+- **Diversity resolved 2026-12-06:** the leaf kept its two Swedish sources and gained a Danish one
+  (altomjagt.dk) and a Norwegian one (NJFF), so the one-source-per-tradition row is now met by six
+  countries rather than by deleting heartland evidence.
+- **Unresolved gate item:** no source states a rested serving temperature, so the numeric set is
+  still empty — and the Danish source makes that a considered position rather than an omission.
 - **Numeric sources:** 0 (no source states a rested serving temperature).
 
-> ⚠️ **5 SOURCES — TRADITION-DIVERSITY ROW NOT MET (two Swedish) AND ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-05.
+> ⚠️ **7 SOURCES FROM SIX COUNTRIES — COLLECTION AND DIVERSITY ROWS MET; ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
