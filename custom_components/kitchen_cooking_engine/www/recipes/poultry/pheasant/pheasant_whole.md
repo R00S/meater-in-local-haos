@@ -12,6 +12,7 @@ usda_safe_f: 165
 recommended_doneness: safe
 methods:
 - braise
+- grill
 - oven_roast
 - smoker
 doneness:
@@ -48,8 +49,8 @@ doneness:
   max_c: 86
   max_f: 187
   usda_safe: true
-improvement_potential: 1838
-cooking_methods_researched: 1 # Surveyed 2026-12-04 and again 2026-12-06 in English, German, Austrian, Swedish, Danish, French and Italian. Leaves: braise, oven_roast, smoker (added 2026-12-06). Pan sear and grill belong to the breast cut; confit belongs to the new pheasant_leg cut, which was split out of this one.
+improvement_potential: 1414
+cooking_methods_researched: 1 # Surveyed 2026-12-04 and again 2026-12-06 in English, German, Austrian, Swedish, Danish, French, Italian, Greek, Czech, Hungarian and Finnish. Leaves: braise, oven_roast, smoker (2026-12-06) and grill (2026-12-06). Pan sear belongs to the breast cut and confit to pheasant_leg, which was split out of this one. Searched and not registered: poach/steam (no published recipe found in any language) and slow_cooker (only how-to guides that mention it in passing, no recipe with quantities).
 quality_assessed: 2026-12-06
 rest_time_min: 10
 rest_time_max: 15
@@ -107,6 +108,8 @@ pull temperature and a numeric final serving temperature, so the analysis gate i
 |---|---|---|---|
 | BBC Food, roast pheasant | UK | breast 63 °C cock / 60 °C hen; leg 80–82 °C | 190 °C roast |
 | Hank Shaw, roast | US | thigh 68–71 °C | Brined, 260 → 175 °C roast |
+| OÖ Landesjagdverband, grilled | AT | breast 60 °C, a stated maximum | indirect grill, finished in foil |
+| FIRE&FOOD, grilled | DE | core 72 °C | 160 °C indirect, beer-can stand |
 | Project Upland, smoked | US | breast 160 °F; legs 180–190 °F | 180 → 275 °F smoker |
 | Hank Shaw, smoked | US | thigh 160 °F | 200–250 °F smoker |
 | Waldemar Thomas, roast | DE | no figure; fixed 10 + 10 + 20 minutes | 220 °C roast |
@@ -144,6 +147,12 @@ breast**; finished with a Marsala gravy.
 2 birds brined 4–8 hours, dried in the fridge, roasted 15 minutes at 260 °C and then 30–45 minutes at
 175 °C, **to a thigh temperature of about 68–71 °C** with clear juices; rested 10–15 minutes.
 
+### Ausgelöster Fasan vom Grill (Rupert J. Pferzinger / OÖ Landesjagdverband, Austria)
+**Source**: OÖ Landesjagdverband; https://www.ooeljv.at/home/rund-um-die-jagd/wildbret-rezepte/rezepte-von-fasan-rebhuhn/ausgeloester-fasan-vom-grill (fetched 2026-12-06) · **Serves** 4
+Boned like a chicken, brined one hour (60 g salt and 30 g sugar per litre), seared hard and finished
+wrapped in foil over indirect heat with thyme, garlic and butter, to a core the source caps at
+**60 °C**; legs sliced thin, breasts halved lengthways.
+
 ### Grydestegt fasan med bacon og vildtsovs (Madens Verden, Denmark)
 **Source**: Madens Verden; https://madensverden.dk/grydestegt-fasan/ (fetched 2026-12-04) · **Serves** 4
 2 birds filled with parsley butter, wrapped in bacon and browned, then simmered covered about an hour
@@ -157,28 +166,40 @@ a little apple vinegar.
 | German | Fasan im Ganzen | Wald-Gut — "Fasan im Ganzen pro Stück"; https://wald-gut.at/fasan |
 | Danish | hel fugl; "Fasan plukket" (whole, plucked) | Alt om Jagt — "Fasan kan tilberedes som hel fugl, som bryst eller med lårene"; https://altomjagt.dk/opskrifter-og-tilberedning/fasan-opskrift-efteraar-laekker |
 | French | faisan entier | Avigros — "son faisan entier ou en découpe"; https://www.avigros.fr/details-le+faisan-109 |
+| Greek | φασιανός; *fasianos sti skhara* (φασιανός στη σχάρα), grilled pheasant | Greek Boston — "Greek Grilled Pheasant (Fasianos sti Skhara)"; https://www.greekboston.com/food/grilled-pheasant-recipe |
 | Swedish | helstekt fylld fasan (whole, stuffed) | slimminge.eu — "Helstekt fylld Fasan"; http://www.slimminge.eu/jakt/recept/r_fasan1.html |
 
 The exact Danish retail string "hel fasan" was **not** verified; the sources say "hel fugl" and
-"Fasan plukket", so those are what is recorded.
+"Fasan plukket", so those are what is recorded. That Danish reference is also weaker than it looks:
+Alt om Jagt discloses that its texts are largely written with AI, so it is used here only as a
+statement of the Danish wording and never as a recipe source.
 
 ## Research files by cooking method
 
 - [Braise](./pheasant_whole-braise.md)
+- [Grill](./pheasant_whole-grill.md)
 - [Oven Roast](./pheasant_whole-oven_roast.md)
 - [Smoker](./pheasant_whole-smoker.md)
 
 ## Improvement potential
 
-1838
+1414
 
 ### Improvement priorities
 
-1. The smoker leaf is a partial: four sources from three traditions, two of them American, so the
-   collection floor is not met in diversity. The Online Grill was examined and rejected — it gives
-   63/80 °C for one and the same bird as 145/165 °F in another passage — and is not cited.
-2. No leaf states a numeric source that gives both a pull temperature and a numeric serving
-   temperature, so none opens a `## Temperature consensus`; the two American smoker sources are the
-   nearest miss and state pulls only.
-3. Culinary Groups A and C are empty in all three leaves, with the in-language searches that found
+1. The smoker leaf now holds five entries from four traditions, but it is still not what the rule
+   intends: two of them are American, the British one smokes breasts rather than a whole bird and the
+   Swedish one only shows that the ingredient exists. A continental whole-bird hot-smoke with
+   trustworthy quantities would finish the leaf; two candidates were read and rejected on
+   2026-12-06 (a French page whose quantities are machine-mangled, and a German cold-smoke product
+   that is a cure rather than this method).
+2. The grill leaf holds four traditions and **all four are Group B** — Austrian, German, American and
+   Greek, the last listed in Group B by the project's own definition. Groups A, C and D were searched
+   in Swedish, Danish, Czech, Hungarian and Finnish and returned no grilled whole bird.
+3. No leaf states a numeric source that gives both a pull temperature and a numeric serving
+   temperature, so none opens a `## Temperature consensus`. The measured figures the cut does hold —
+   60 °C for a boned grilled bird, 72 °C for a German beer-can bird, 160/180 °F in the American
+   smoker and 68–71 °C in Hank Shaw's thigh — are pulls, not serving temperatures, and are not
+   averaged here.
+4. Culinary Groups A and C are empty in all four leaves, with the in-language searches that found
    nothing logged in each rather than presented as a wall.

@@ -65,9 +65,9 @@ inlindat bröst är 2–3 grader, och vilan är 5–10 minuter med skinnsidan up
 **Method**
 1. Heat the oven to 150 °C. Dry the breasts and season them.
 2. Brown them all round in butter.
-3. Put them in an ovenproof dish and roast about 15 minutes, **or until the core reaches 70 °C**.
+3. Put them in an ovenproof dish and roast about 15 minutes. **Pull at 70 °C.**
 4. Cover with foil and rest 10 minutes before slicing.
-5. Roast the beet and chèvre salad at 175 °C for 4–5 minutes; reduce the fig sauce 10 minutes and strain it.
+5. Roast the beet and chèvre salad at 175 °C for 4–5 minutes; reduce the fig sauce 10 minutes and strain it. Final serving temperature: **not stated by source.**
 
 ---
 
@@ -87,9 +87,9 @@ inlindat bröst är 2–3 grader, och vilan är 5–10 minuter med skinnsidan up
 1. Heat the oven to 150 °C.
 2. Season the breasts all round, wrap them in pancetta or bacon and pin with toothpicks.
 3. Brown them all over in butter and oil over medium-high heat.
-4. Put them in an ovenproof dish, insert a thermometer and finish in the oven — **63–65 °C core, about 10 minutes**. Rest.
+4. Put them in an ovenproof dish, insert a thermometer and finish in the oven about 10 minutes. **Pull at 63–65 °C.** Then rest.
 5. Make the wine sauce from the shallot, garlic, tomato purée, wine and stock, finished with cornflour.
-6. Serve on the parmesan and artichoke purée with the jus.
+6. Serve on the parmesan and artichoke purée with the jus. Final serving temperature: **not stated by source** — the source gives the pull only.
 
 *The magazine's own line on the cut: "The pheasant has a reputation for drying out, but if it is cooked carefully wrapped in pancetta or bacon the juiciness is kept."*
 
@@ -111,8 +111,8 @@ inlindat bröst är 2–3 grader, och vilan är 5–10 minuter med skinnsidan up
 1. Heat the oven to 200 °C.
 2. Wrap each breast in a slice of Serrano ham and pepper it.
 3. Sear hard on all sides, starting with the ham seam down.
-4. Finish in the oven **3–5 minutes**, brush with pumpkin-seed oil and rest in foil.
-5. Serve with the porcini mash and savoy cabbage.
+4. Finish in the oven 3–5 minutes, brush with pumpkin-seed oil and rest in foil. **Pull temperature: not stated by source** — the card gives the oven and the minutes only.
+5. Serve with the porcini mash and savoy cabbage. Final serving temperature: **not stated by source**.
 
 *No internal temperature on the page; it is included because the 200 °C oven and the 3–5 minute finish is the German restaurant version of the same technique.*
 
@@ -133,22 +133,41 @@ inlindat bröst är 2–3 grader, och vilan är 5–10 minuter med skinnsidan up
 1. Heat the oven to 180 °C (160 °C fan).
 2. Wrap each breast in four slices of pancetta.
 3. Fry them in foaming butter 2–3 minutes, turn and fry 2 minutes more, then put the pan in the oven 4–5 minutes.
-4. **Check with a thermometer in the thickest part: it should read 63 °C.**
-5. Make the whisky-cream sauce from the mushrooms and shallots and the rösti from the grated vegetables.
+4. **Pull at 63 °C** — the source's instruction is to check with a thermometer in the thickest part.
+5. Make the whisky-cream sauce from the mushrooms and shallots and the rösti from the grated vegetables. Final serving temperature: **not stated by source**.
 
 ---
 
-## Temperature consensus
+## Temperature evidence — the analysis gate is not met
 
-| Source | Country | Pull temperature | Oven |
+This leaf holds **four source recipes from four traditions** (Swedish ×2, German, British), so the
+collection gate is satisfied. The analysis gate is not: **no source states both a bolded pull
+temperature and a numeric final serving temperature** — three give a pull and the German card gives no
+figure at all — so a `## Temperature consensus` table cannot be opened over three numeric sources.
+
+| Source | Country | Figure the source states | Oven |
 |---|---|---|---|
-| Tasteline | SE | 70 °C | 150 °C, 15 min |
-| Jakt & Jägare | SE | 63–65 °C | 150 °C, about 10 min |
-| Chefkoch (Serrano) | DE | no figure | 200 °C, 3–5 min after searing |
-| BBC Food, Rick Stein | UK | 63 °C | 180 °C, 4–5 min after searing |
+| Tasteline | SE | pull 70 °C | 150 °C, 15 min |
+| Jakt & Jägare | SE | pull 63–65 °C | 150 °C, about 10 min |
+| BBC Food, Rick Stein | UK | pull 63 °C | 180 °C, 4–5 min after searing |
+| Chefkoch (Serrano) | DE | none | 200 °C, 3–5 min after searing |
 
-**Consensus pull**: 63–65 °C for a moist breast, with the Swedish magazine and the BBC agreeing
-exactly. Tasteline's 70 °C is the higher Swedish home figure, and the German restaurant recipe gives no
-number at all.
+Read against the cut's bands the pulls land at `medium` for the magazine and the BBC (63–65 °C) and at
+`medium_well` for Tasteline (70 °C); the German restaurant card is cooked by time and feel. The spread
+is not a disagreement about technique — all four sear first and finish hot under a wrap — but about how
+far the cook is willing to push the centre while the bacon or ham browns.
 
-**Representative coding value**: 64 °C, medium.
+## Collection status and search log
+
+- **Re-checked 2026-12-06.** The four sources were fetched on 2026-12-04 and are unchanged; the section
+  that called itself `## Temperature consensus` was converted to the evidence table above, because none
+  of the sources states both a pull temperature and a numeric serving temperature.
+- **Searched in-language for a fifth tradition (2026-12-06):** Danish (`fasanbryst i ovn`), Dutch
+  (`fazantenborst oven`), Italian (`petto di fagiano al forno`). The Danish and Italian cards read were
+  wrapped-in-bacon oven roasts already represented by the Swedish and German sources, so they were not
+  added rather than padded in.
+- **Culinary groups represented**: B (German, British) and D (Swedish). **Groups A and C are empty**;
+  no East Asian or North African oven-roasted pheasant breast card was found.
+- **Numeric sources:** 0. **No `## Temperature consensus` is opened.**
+
+> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.

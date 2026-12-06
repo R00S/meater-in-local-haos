@@ -11,8 +11,10 @@ usda_safe_c: 74
 usda_safe_f: 165
 recommended_doneness: safe
 methods:
+- grill
 - oven_roast
 - pan_sear
+- sous_vide
 doneness:
 - name: medium
   target_c: 63
@@ -47,9 +49,9 @@ doneness:
   max_c: 82
   max_f: 180
   usda_safe: true
-improvement_potential: 1910
-cooking_methods_researched: 1
-quality_assessed: 2026-12-04
+improvement_potential: 1222
+cooking_methods_researched: 1 # Surveyed 2026-12-06 in English, French, German, Austrian, Swedish, Danish, Dutch, Italian and Japanese. Four methods registered with a leaf each (grill, oven_roast, pan_sear, sous_vide). Searched and not registered: poach/steam (the poached cards found were all sous vide in a bag), confit of the breast (the Danish confit source cooks the legs and stuffs this breast instead), and smoker (every smoked pheasant found is a whole bird, which belongs to pheasant_whole).
+quality_assessed: 2026-12-06
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
@@ -72,6 +74,12 @@ British and American sources land between 60 and 68 °C, the Swedish retailer Sw
 for a pink centre, and food-safety guidance asks for 74 °C — and those are genuinely different dishes,
 not a disagreement about technique.
 
+Two methods make the range explicit at its ends. Over a grill at 200–260 °C the breast has a four-to-six
+minute window and a surface that browns before the centre is warm, which is why every grilled version
+here is either brined, rubbed or glazed first. In a water bath at 55–62 °C the window disappears
+entirely, because the meat cannot pass the temperature the cook chose; what is left to get wrong is the
+two-minute sear that puts the colour on afterwards.
+
 ## Styckesprofil
 
 Fasanbröstet är bröstmusklerna på en fågel som väger ett till ett och ett halvt kilo: varje filé 75–150
@@ -88,6 +96,12 @@ detalj i katalogen — svenska, brittiska och amerikanska källor landar mellan 
 uppfödaren Swedish Wild säger 55 grader för rosa kärna, och livsmedelsrådgivningen begär 74 grader —
 och det är faktiskt olika rätter, inte oenighet om tekniken.
 
+Två metoder gör spannet tydligt i sina ändar. Över en glöd på 200–260 grader har bröstet ett fönster på
+fyra till sex minuter och en yta som bryns innan mitten är varm, och därför är varje grillad variant här
+antingen saltad i lag, gniden med rub eller glaserad först. I ett vattenbad på 55–62 grader försvinner
+fönstret helt, eftersom köttet inte kan gå förbi den temperatur kocken valt; kvar att göra fel är den
+två minuter långa bryningen som ger färgen efteråt.
+
 ## Behaviour across temperatures
 
 | Core temperature | What the meat does |
@@ -101,25 +115,38 @@ The skin browns well before the meat is done, which is why the wrapped versions 
 Serrano) are so common: the wrap insulates the surface just enough to let the breast reach temperature
 without the skin burning.
 
-## Temperature consensus
+## Temperature evidence — the analysis gate is not met
 
-| Source | Country | Pull temperature | Method |
+Ten sources state a figure for this cut, but **none states both a bolded pull temperature and a
+numeric final serving temperature**, which is what `RECIPE_ANALYSIS_TOR.md` requires before a
+`## Temperature consensus` may be opened. What follows is therefore the evidence, not a consensus.
+
+| Source | Country | Figure the source states | Method |
 |---|---|---|---|
-| BBC Food, Rick Stein | UK | 63 °C | Pancetta, pan then 180 °C oven |
-| BBC Food, roast pheasant | UK | 63 °C cock / 60 °C hen breast | 190 °C roast |
-| delicious. magazine | UK | 65 °C breast | Brined, 200 °C roast |
-| Campbells Meat | UK | 63–65 °C medium, 74 °C well done | Pan or 200 °C oven |
-| honest-food.net, Hank Shaw | US | no hotter than 68 °C after resting, 63 °C acceptable | Skin-side sear, basted |
-| Project Upland | US | 71 °C (160 °F) | General guidance |
-| Jakt & Jägare | SE | 63–65 °C | Pancetta, 150 °C oven |
-| Tasteline | SE | 70 °C | 150 °C oven |
+| BBC Food, Rick Stein | UK | pull 63 °C | Pancetta, pan then 180 °C oven |
+| BBC Food, roast pheasant | UK | pull 63 °C cock / 60 °C hen breast | 190 °C roast |
+| delicious. magazine | UK | pull 65 °C | Brined, 200 °C roast |
+| Campbells Meat | UK | pull 63–65 °C medium, 74 °C well done | Pan or 200 °C oven |
+| honest-food.net, Hank Shaw | US | pull 60–63 °C, no hotter than 68 °C after resting | Skin-side sear, basted |
+| Project Upland | US | pull 71 °C (160 °F) | General guidance |
+| ShootingUK (yakitori) | UK | 75 °C at the end of the skewer cook | Grill |
+| OÖ LJV, grilled | AT | core never above 60 °C | Brined, grilled, foiled at indirect heat |
+| Jakt & Jägare | SE | pull 63–65 °C | Pancetta, 150 °C oven |
+| Tasteline | SE | pull 70 °C | 150 °C oven |
+| Anova Culinary | US | bath 62 °C for 45 min | Sous vide |
+| Great British Chefs | UK | bath 62 °C for 35 min | Sous vide |
+| gastromad.dk | DK | bath 58 °C for 2 h | Sous vide |
+| Stefan's Gourmet Blog | NL | bath 55 °C for 3 h | Sous vide |
 | Swedish Wild | SE | about 55 °C, pink | Pan, or 150 °C oven |
 | USDA FSIS | US | 74 °C (165 °F) for poultry and game birds | Safety minimum |
 
-**Consensus pull** for a moist breast: 63–65 °C, which is where three countries' sources meet. The
-74 °C safety figure is kept as the app's recommended band because pheasant is poultry and the owner's
-household should be able to choose it, but the recipe evidence says the eating quality peaks a full
-ten degrees below it.
+The pulls cluster at 63–65 °C wherever a cook is aiming for a moist breast — the BBC, the British
+butcher, the Swedish hunting magazine and Hank Shaw all meet there — while the sous-vide baths spread
+from 55 °C (Dutch, three-hour pasteurisation) to 62 °C (the American and British main-course
+versions). Read against the frontmatter bands, 55–58 °C sits below `medium`, 63–65 °C is `medium`,
+70 °C is `medium_well` and 74 °C is `safe`, which the app keeps as its recommended band because
+pheasant is poultry; the recipe evidence says eating quality peaks about ten degrees below it, and the
+Austrian grill card puts a hard ceiling at 60 °C.
 
 ## Safety
 
@@ -154,6 +181,16 @@ Two whole breasts salted 30 minutes, seared skin-side down in oil 2 minutes, the
 8–10 minutes in total and rested skin-side up — **no hotter than 68 °C after resting, 63 °C is fine**.
 Served on a blanched parsley and chive sauce finished with butter.
 
+### Sous Vide Pheasant Breast (Emily Farris & Jeff Akin, Anova Culinary, US)
+**Source**: Anova Culinary; https://recipes.anovaculinary.com/recipe/sous-vide-pheasant-breast (fetched 2026-12-06) · **Serves** 2
+Two bone-in breasts bagged with butter and thyme and cooked **45 minutes at 145 °F (62 °C)**, then
+seared skin-side down about two minutes.
+
+### Fasanbröst med rub och glaze (Weber, Sweden)
+**Source**: Weber Sverige; https://www.weber.com/SE/sv/grillrecept/fasanbröst-med-rub-och-glaze/weber-72646.html (fetched 2026-12-06) · **Serves** 2
+Two 100 g breasts rubbed with a peppery spice mix, smoked about 5 minutes at a 150 °C grill with wood
+chips, glazed with honey and Dijon and finished **1 minute a side over direct heat**.
+
 ## Names for this cut in other languages
 
 | Language | Term | Source |
@@ -162,19 +199,28 @@ Served on a blanched parsley and chive sauce finished with butter.
 | Danish | fasanbryst | Klosterhedens Vildt — "Fasanbryst (10 stk./1 kg)"; https://klosterhedensvildt.dk/intro/produkliste |
 | French | poitrine; suprême | Avigros — "Poitrine de faisan sans peau"; https://www.avigros.fr/details-le+faisan-109 |
 | French | suprême | Atelier du Loup — "nous préparons poitrines/suprêmes, cuisses"; https://atelierduloup.com/gibier/faisan |
+| Japanese | キジ胸肉 (kiji muneniku); 胸肉 (muneniku) | お料理ダイスキ！ — "キジ胸肉のソテー"; https://cookingloverskitchen.com/2014/01/25/キジ胸肉のソテー · けもの道の狩猟ノート — "胸肉の和風ハム"; https://note.com/kemono_hunters/n/nb91f720db1d9 |
 
 ## Research files by cooking method
 
+- [Grill](./pheasant_breast-grill.md)
 - [Oven Roast](./pheasant_breast-oven_roast.md)
 - [Pan Sear](./pheasant_breast-pan_sear.md)
+- [Sous Vide](./pheasant_breast-sous_vide.md)
 
 ## Improvement potential
 
+1222
+
 ### Improvement priorities
 
-1. Grill: Weber Sweden publishes a grilled pheasant breast with a rub and glaze but gives no internal
-   temperature; a second and third grilled source would justify a `grill` leaf.
-2. Sous vide: The Field's 65 °C water-bath method is a genuine technique but the only one found; the
-   method is not registered until more sources exist.
-3. Groups A and C absent — no verified pheasant breast recipe from an Asian, Middle Eastern or African
-   tradition was found in English, and searching in those languages is the next step.
+1. Groups A and C are still the weak rows: Group A is now carried by a Japanese pan-sear card and a
+   Japanese low-temperature ham, but no Chinese, Turkish or North African pheasant breast recipe has
+   been found in any language; the searches are logged in each leaf rather than assumed.
+2. No leaf reaches three numeric sources, so no `## Temperature consensus` is open anywhere in the
+   cut. The sous-vide leaf is the closest to a defensible table: four baths from four countries, but
+   no source states a serving figure after the sear.
+3. Methods searched and left unregistered: `poach` and `steam` (the poached cards turned out to be
+   sous vide in a bag), `confit` of the breast (the Danish confit source cooks the legs and stuffs
+   this breast), and `smoker` (every smoked pheasant found is a whole bird, which belongs to
+   `pheasant_whole`).

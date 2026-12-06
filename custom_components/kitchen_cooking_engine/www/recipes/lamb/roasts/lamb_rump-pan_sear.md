@@ -12,7 +12,7 @@ carryover_temp_c: 3
 -->
 # Lamb Rump × Pan Sear — Recipe Temperature Research
 
-⚠️ **STATUS: COLLECTION IN PROGRESS** — four source recipes from four traditions (DE, DK, JP, GB), but only two of them state a thermometer figure. The analysis gate needs three numeric sources before `## Temperature consensus` may be opened, so that section is deliberately absent; see `## Collection status and search log`.
+⚠️ **STATUS: COLLECTION COMPLETE, ANALYSIS GATE NOT MET** — six source recipes from six traditions (DE, DK, JP, GB, SE, US), but only two of them state both a pull temperature and a served figure. The analysis gate needs three numeric sources before `## Temperature consensus` may be opened, so that section is deliberately absent; see `## Collection status and search log`.
 
 ## Cut profile
 
@@ -107,9 +107,51 @@ Lammrostbiff i panna är den snabbaste vägen till en knaprig kappa, men också 
 
 ---
 
+### 5. Svenskt Kött — Helstekt lammrostbiff med potatisgratäng (Swedish)
+**Inspired by**: Svenskt Kött, "Helstekt lammrostbiff med potatisgratäng"; https://svensktkott.se/recept/helstekt-lammrostbiff-med-potatisgratang (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: not stated · **Cook**: 10–40 min (the source's own range) · **Rest**: 15 min
+
+*The Swedish industry body's own grundrecept, and the card the Swedish cut name comes from: 600 g of rump browned in butter with the fat side down, then finished in the same pan under a lid on low heat — the third pan-only variant here, and the one that avoids the oven entirely.*
+
+**Ingredients**
+- 600 g lammrostbiff
+- Salt and ground white pepper
+- Butter for frying
+- *Potato gratin*: 700 g floury potatoes, 150 ml cream, 150 ml milk, ½ tsp salt, 1 pinch coarsely ground black pepper, 1 tsp butter
+
+**Method**
+1. Season the meat with salt and pepper. Heat butter in a frying pan until it stops sizzling, then put the meat in.
+2. Brown it on all sides, then put a lid on, lower the heat and finish it in the pan; the source allows 10 to 40 minutes depending on the size of the piece and the doneness wanted. (Its tip adds that the oven at 175 °C works for the finishing step too.)
+3. Insert the probe into the thickest part, tip at the centre, before the lid goes on.
+4. **Pull at 57 °C** (135 °F) for red meat, **65 °C** (149 °F) for pink or **75 °C** (167 °F) for fully cooked through — the source's own scale.
+5. Rest 15 minutes before carving, then slice and serve with the gratin, baked garlic and buttered white beans. Final serving temperature: **not stated by source**.
+
+---
+
+### 6. Caro Jensen — Lamb Rump Roast (American)
+**Inspired by**: Caro Jensen, "Lamb Rump Roast", Foodtalk; https://www.foodtalkdaily.com/recipes/meat/lamb/lamb-rump-roast-44728474 (fetched 2026-12-06, HTTP 200)
+**Serves**: 3 · **Prep**: 5 min · **Cook**: 20 min · **Rest**: 10 min
+
+*The American cast-iron version: a 450 g rump seared two minutes a side and then finished in the same pan in a 180 °C oven, with a doneness table in Fahrenheit and the clearest statement in this collection that the temperature keeps climbing during the rest.*
+
+**Ingredients**
+- 450 g lamb rump
+- 1 tsp salt
+- ½ tsp ground black pepper
+- 1 tbsp heat-resistant vegetable oil
+
+**Method**
+1. Take the rump out of the refrigerator 30 minutes before cooking and heat the oven to 180 °C.
+2. Pat it dry, season it on all sides, and sear it in a hot cast-iron pan for 2 minutes a side.
+3. Transfer the pan to the oven and roast 15 minutes. **Pull at 130–140 °F (55–60 °C)** for medium rare or **140–150 °F (60–65 °C)** for medium.
+4. Probe the thickest part of the rump; the source's tips give 150–160 °F (65–70 °C) for medium well and 160 °F (70 °C) and above for well done.
+5. Rest at least 10 minutes before slicing against the grain. Final serving temperature: **not stated by source** — the source only notes that the internal temperature "will continue to rise slightly during this time (carryover cooking)".
+
+---
+
 ## What makes this method special
 
-Pan-searing the rump is a fat-management method before it is a browning method. The cap is thick and covers one broad face, so the pan is used as a rendering surface: cold-pan starts (GBC Kitchen) and low-heat fat-side phases (Arla) both exist precisely to melt the fat out slowly, and only after that does the heat go up. That is why the pan-only recipes in this collection are written for thin pieces — a 20 mm Japanese steak cooked 2 + 2 minutes, a 450 g Danish culotte cooked 21 minutes in total — while the thick German and British pieces are seared and then finished in a 120–180 °C oven, because a 4 cm block cannot conduct heat to its centre in the time the crust needs. The behaviour across the range is visible: at 54–56 °C the meat is springy and the fat has only just turned translucent; at 58–60 °C the fibres have firmed and the cap has rendered fully into the pan, which is the point at which both numeric sources stop. Browning also stops the surface drying, so a seared rump loses less weight in the oven than one that goes in raw, but the same crust keeps the probe from reading the true centre if it is pushed in from the seared face — hence the tapered-end insertion in every card above.
+Pan-searing the rump is a fat-management method before it is a browning method. The cap is thick and covers one broad face, so the pan is used as a rendering surface: cold-pan starts (GBC Kitchen) and low-heat fat-side phases (Arla) both exist precisely to melt the fat out slowly, and only after that does the heat go up. That is why the pan-only recipes in this collection are written for thin pieces — a 20 mm Japanese steak cooked 2 + 2 minutes, a 450 g Danish culotte cooked 21 minutes in total — the Swedish national recipe puts a lid on the pan and finishes over low heat, and the thick German, British and American pieces are seared and then finished in a 120–180 °C oven, because a 4 cm block cannot conduct heat to its centre in the time the crust needs. The behaviour across the range is visible: at 54–56 °C the meat is springy and the fat has only just turned translucent; at 58–60 °C the fibres have firmed and the cap has rendered fully into the pan, which is the point at which both numeric sources stop. Browning also stops the surface drying, so a seared rump loses less weight in the oven than one that goes in raw, but the same crust keeps the probe from reading the true centre if it is pushed in from the seared face — hence the tapered-end insertion in every card above.
 
 ## Summary
 
@@ -117,8 +159,9 @@ A pan gives the rump the one thing the oven cannot: a dark, crisp fat cap and a 
 
 ## Collection status and search log
 
-- **Sources**: 4 (German, Danish, Japanese, British) — the 4–6 collection floor is met.
-- **Numeric sources**: 2 of 4 (Marieneck, GBC Kitchen). **The three-numeric gate is not met**, so `## Temperature consensus` is not opened and no `✅ CONFORMS TO TOR` marker is claimed; the leaf stays in collection.
-- **Culinary groups**: A (Japanese), B (German, British), D (Danish). Group C absent — same identity reason as the oven-roast leaf: the traditions that do not separate a rump cut the leg whole or in slices.
-- **Search languages used**: German (Lammhüfte Rezept, Lammhüfte braten Kerntemperatur), Danish (lammeculotte pande, lammeculotte stegetid), Japanese (ラムランプ ステーキ 焼き方, ラムランプ フライパン), English (lamb rump pan sear, pan-fried lamb rump temperature), Swedish (lammrostbiff panna), Turkish (kuzu külbastı tava).
+- **Sources**: 6 (German, Danish, Japanese, British, Swedish, American) — the 4–6 collection floor is met, and the Swedish and American cards were added on 2026-12-06.
+- **Numeric sources**: 2 of 6 (Marieneck, GBC Kitchen). **The three-numeric gate is still not met**, so `## Temperature consensus` is not opened and no `✅ CONFORMS TO TOR` marker is claimed. The two new cards state a pull figure but no served figure — Svenskt Kött's scale (57/65/75 °C) and Caro Jensen's range (55–60 °C medium rare) are both targets, not servings — so they add traditions without adding a numeric source.
+- **Culinary groups**: A (Japanese), B (German, British, American), D (Danish, Swedish). Group C absent — same identity reason as the oven-roast leaf: the traditions that do not separate a rump cut the leg whole or in slices.
+- **Search languages used**: German (Lammhüfte Rezept, Lammhüfte braten Kerntemperatur), Danish (lammeculotte pande, lammeculotte stegetid), Japanese (ラムランプ ステーキ 焼き方, ラムランプ フライパン), English (lamb rump pan sear, pan-fried lamb rump temperature, seared lamb rump internal temperature), Swedish (lammrostbiff panna, lammrostbiff stek i panna innertemperatur), Turkish (kuzu külbastı tava). Re-run and extended 2026-12-06.
+- **Fetched and read in full (HTTP 200, 2026-12-06)**: svensktkott.se/recept/helstekt-lammrostbiff-med-potatisgratang, foodtalkdaily.com/recipes/meat/lamb/lamb-rump-roast-44728474. **Examined and not used:** coop.se's two lammrostbiff cards and recept.se's (both sear then oven to 58 °C, but neither states a served figure and the tradition is already held by Svenskt Kött); rosannaetc.com and bunnyeatsdesign.com (blog cards at 55 °C and time-based, same British-tradition slot already occupied).
 - **Why the numeric count is low**: the two pan-only traditions here (Danish retail, Japanese importer) publish timed, cue-based instructions and no thermometer figures at all — Arla gives a minute sequence, ANZCO a thickness-based time. The numeric cards come from a German cooking school and a British test kitchen, both of which sear and then finish in the oven. More numeric pan-only sources are what this leaf needs next; no figure was invented to fill the gap.

@@ -188,11 +188,45 @@ Final serving temperature: **not stated by source**
 
 ---
 
+### 5. Greek Ground Lamb with Whipped Ricotta — Girl Carnivore (American)
+**Inspired by**: Girl Carnivore (Danielle), "Easy Greek Ground Lamb Recipe (on the table in 20 minutes)"; https://girlcarnivore.com/greek-ground-lamb-recipe (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 15 min · **Rest**: none stated
+
+*The only source in this leaf that states a number, and the only American one: the mince is broken up in a skillet, seasoned with the Greek quartet of cumin, cinnamon, cloves and oregano, and finished with a splash of water that is cooked away rather than into a sauce.*
+
+**Ingredients**
+- 1 tsp avocado oil or another neutral oil
+- ½ white onion, diced
+- ¾ cup diced bell peppers
+- 1 lb (450 g) ground lamb
+- ½ tsp kosher salt
+- ½ tsp ground cumin
+- ½ tsp paprika
+- ¼ tsp ground cinnamon
+- ⅛ tsp ground cloves
+- 1 tbsp fresh mint, chopped
+- 1 tbsp fresh parsley, minced
+- ½ tbsp fresh oregano
+- Freshly ground black pepper
+- *To serve*: tomatoes, cucumber, red onion, olives, parsley, garlic naan or pita, whipped ricotta
+
+**Method**
+1. Preheat a large skillet over medium-high heat and add the oil.
+2. Add the onion with a pinch of salt and sauté 3–5 minutes until softened.
+3. Stir in the peppers and cook 2–3 minutes more.
+4. Add the ground lamb and break it up with a wooden spoon; drain excess fat if there is a lot.
+5. Stir in the cumin, paprika, cinnamon, cloves, mint, parsley, oregano and salt.
+6. Add ¼ cup water and cook until the lamb is browned and the liquid has been absorbed, 5–7 minutes.
+7. Probe the thickest clump of mince in the pan: **Pull at 160 °F (71 °C)** — the author's note is explicit that ground lamb is "best at 160 °F internal (USDA safe and still juicy)" and that going past it dries the meat out.
+8. Taste, season with pepper, and pile onto the whipped ricotta with the vegetables and warm bread. Final serving temperature: **160 °F / 71 °C** (the same figure, served straight from the pan).
+
+---
+
 ## Collection status and search log
 
 - **Search languages and terms**: English (lamb mince, keftedes, shepherd's pie), Turkish (*kıymalı yumurta*, *kıyma*, *kuzu kıyma*), Russian (*котлеты из баранины*), Greek (*keftedes*, *κιμάς*), Hindi/Urdu (*keema*, *कीमा*), plus *ragù di agnello* and *lammfärs* for leads not used here. Fetches were made with the pages' own language versions where a Turkish or Russian term was the search key.
-- **Collected**: 4 sources, one per culinary group — A (India), B (Greece), C (Turkey), D (Russia). All four are human-written recipes with full ingredient quantities and numbered steps; all four are for this cut and this method (mince cooked in a pan).
-- **Numeric sources: 0.** Not one of the four fetched recipes states an internal temperature for the mince; each gives a sensory cue instead ("until completely tender", "browned all over", "until done"). The Indian keema-naan filling previously recorded in this leaf (72 °C / 161 °F) belongs to the naan filling, not to this pan-fry leaf, and has not been carried over.
+- **Collected**: 5 sources across four culinary groups — A (India), B (Greece and the United States), C (Turkey), D (Russia). All five are human-written recipes with full ingredient quantities and numbered steps; all five are for this cut and this method (mince cooked in a pan). The American source was added on 2026-12-06 to give the leaf a numeric reading without dropping any of the four traditions already recorded.
+- **Numeric sources: 1.** The American source states 160 °F (71 °C) both as the pull and as the serving temperature; the other four give sensory cues instead ("until completely tender", "browned all over", "until done"). The Indian keema-naan filling previously recorded in this leaf (72 °C / 161 °F) belongs to the naan filling, not to this pan-fry leaf, and has not been carried over.
 - **Because the leaf holds fewer than 3 numeric sources, `## Temperature consensus` is deliberately not opened** (`RECIPE_ANALYSIS_TOR.md`, Purpose). The numeric gap is a corpus fact for pan-fried ground lamb, not a way around the gate. What would open it: three fetched pan-fry recipes from three traditions that state a pull or serving temperature. Searches for such sources in Turkish, Russian and Greek returned only sensory cues.
 - **Leads recorded, not counted**: Anna Jones / BBC Good Food lamb keema shepherd's pie (page body not retrievable past the ingredient block without a subscription); Nefis Yemek Tarifleri *kıymalı patates* (mince species not stated — "kıyma" defaults to beef in Turkish usage, so it cannot be counted as a lamb source); Ayla Clulee's recipe is the only Turkish source used and it is written for beef *or* lamb, as published.
 - **Correction carried forward**: the earlier version of this leaf's three "web search 2026-04-24" records and their invented probe and final temperatures were removed on 2026-10-24; nothing from them is reinstated here.
@@ -205,5 +239,5 @@ Pan-frying is where ground lamb earns its flavour: the sear generates Maillard p
 
 Pan-frying turns minced lamb into either a savoury crumble or a crusted ball, and it is the method most of the world reaches for first. It suits the cut's fat and its ground texture superbly, and the cost is that the meat must be cooked right through — no pink centre. The four sources here show the same logic in four shapes: brown hard, then finish gently, and let the rendered fat carry the spices.
 
-> ⚠️ **PARTIAL — COLLECTION GATE MET, NUMERIC GATE NOT MET.** Four fetched sources from four culinary groups (A, B, C, D), all with full ingredients, numbered steps, probe placement and an explicit endpoint; the leaf therefore meets the collection standard but holds 0 numeric sources, so the temperature consensus is deliberately unopened and no `CONFORMS TO TOR` marker is claimed. Rewritten 2026-12-05.
+> ⚠️ **PARTIAL — COLLECTION GATE MET, NUMERIC GATE NOT MET.** Five fetched sources across four culinary groups (A, B, C, D), all with full ingredients, numbered steps, probe placement and an explicit endpoint; the leaf meets the collection standard and now holds **one** numeric source (160 °F / 71 °C), which is still below the three the analysis gate needs, so the temperature consensus stays unopened and no `CONFORMS TO TOR` marker is claimed. Rewritten 2026-12-05; fifth source added 2026-12-06.
 

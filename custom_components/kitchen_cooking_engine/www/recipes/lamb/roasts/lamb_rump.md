@@ -57,9 +57,9 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 1775
-cooking_methods_researched: 1 # Surveyed 2026-12-05 in English, Danish, German, Japanese, Swedish and Turkish; four methods registered with a leaf each (grill, oven_roast, pan_sear, sous_vide). No further credible method found for this cut.
-quality_assessed: 2026-12-05
+improvement_potential: 1343
+cooking_methods_researched: 1 # Surveyed 2026-12-05 in English, Danish, German, Japanese, Swedish and Turkish, and re-surveyed 2026-12-06 in Swedish, Danish, English and German; four methods registered with a leaf each (grill, oven_roast, pan_sear, sous_vide). Braise and slow cooker re-rejected on the corpus (searches return shoulder and shank, never a rump); air fryer documented as a five-card lead held back by the tradition-diversity rule; smoker not registered.
+quality_assessed: 2026-12-06
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 3
@@ -80,18 +80,47 @@ Lamb rump is the compact roast from the top of the hind leg: the biceps femoris 
 
 Lammrostbiffen är en liten stek från bakdelen på lammet — den finaste lilla stek man kan tänka sig, enligt Svenskt Kött — och säljs med eller utan fettkappa. Kappan är det som gör detaljen: den ska ristas i rutmönster och börja i het panna med fettsidan nedåt så att den renderar och blir knaprig, medan köttet innanför håller sig saftigt. Det är en liten detalj som räcker till en eller två personer, och den blir bäst helstekt och skuren tvärs över fibrerna efter en stunds vila. Både grill med indirekt värme och en kort stund i ugn fungerar; långkok är fel metod, eftersom köttet blir torrt och tråigt när det går för långt.
 
+## Prominent recipes
+
+### Roasted lamb rump with salsify (British, Richard Corrigan / Great British Chefs)
+**Source**: greatbritishchefs.com; https://www.greatbritishchefs.com/recipes/lamb-rump-salsify-recipe (fetched 2026-12-05) · **Serves** 4
+Four 180 g rumps rendered fat-side down, coloured all over and finished 6–8 minutes in a 220 °C oven,
+then rested 6–8 minutes — **55–60 °C** internal, the British restaurant reading of the cut.
+
+### Grilled lamb rump (Australian, Andy Cooks)
+**Source**: andy-cooks.com; https://www.andy-cooks.com/blogs/recipes/grilled-lamb-rump (fetched 2026-12-05) · **Serves** 4
+Rumps marinated up to two hours in lemon, oregano and oil, the fat cap scored in a diamond and grilled
+15–25 minutes over two zones, rested 8–10 minutes — **pulled at 48 °C** and carried into the low fifties
+by the rest.
+
+### Helstekt lammrostbiff med potatisgratäng (Swedish, Svenskt Kött)
+**Source**: svensktkott.se; https://svensktkott.se/recept/helstekt-lammrostbiff-med-potatisgratang (fetched 2026-12-06) · **Serves** 4
+600 g rump browned in butter fat-side down and finished in the same pan under a lid on low heat for
+10–40 minutes, rested 15 minutes — the Swedish industry body's own recipe, and the one the Swedish cut
+name comes from, with **57 °C rött / 65 °C rosa / 75 °C genomstekt**.
+
+### ラム肉ランプの豪華ロースト, Provençal-style roast rump (Japanese, Whole Meat)
+**Source**: wholemeat.jp; https://wholemeat.jp/ja/blogs/recipe/occitan-roasted-lamb-chump-rump (fetched 2026-12-05) · **Serves** 4
+Two 450 g rumps roasted 20–25 minutes at 180 °C with rosemary, thyme, cherry tomatoes, green beans and
+olives, rested 5 minutes — the leaf's Group A card, and the one that gives no thermometer figure at all
+and judges by time.
+
 ## Research files by cooking method
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
 | Oven Roast | `lamb_rump-oven_roast.md` | ✅ 5 sources (GB, AU, DE, DK, JP), 4 numeric, consensus written |
 | Grill | `lamb_rump-grill.md` | ✅ 4 sources (AU, SE, DK, ZA), 3 numeric, consensus written |
-| Pan Sear | `lamb_rump-pan_sear.md` | ⚠️ 4 sources (DE, DK, JP, GB), only 2 numeric — consensus not open |
-| Sous Vide | `lamb_rump-sous_vide.md` | ⚠️ 3 sources (GB, DK, AU), all numeric — one short of the collection floor |
+| Pan Sear | `lamb_rump-pan_sear.md` | ⚠️ 6 sources (DE, DK, JP, GB, SE, US), 2 numeric — consensus not open |
+| Sous Vide | `lamb_rump-sous_vide.md` | ⚠️ 4 sources (GB, DK, AU, SE), 0 numeric — no served temperature in any card |
 
 ## Method survey (2026-12-05)
 
-Four methods are confirmed with real published recipes for this cut and all four now have leaves: **grill**, **oven_roast**, **pan_sear** and **sous_vide** (`sous_vide` is newly discovered and registered in this pass). Searched and rejected as methods for this cut: braise and slow_cooker (no published recipe — the rump is a fast-cook cut and every tradition consulted roasts, grills, pans or bags it); air_fryer (German Arla publishes an air-fryer *Lammhüfte* at 180 °C to 62 °C core, but it is a single brand recipe and its method is an oven roast in a different box — recorded here as a lead rather than registered); smoker (the South African kamado card is stored in the grill leaf because it finishes over coals).
+Four methods are confirmed with real published recipes for this cut and all four now have leaves: **grill**, **oven_roast**, **pan_sear** and **sous_vide**. Re-surveyed 2026-12-06 in Swedish, Danish, English and German:
+
+- **braise and slow_cooker — rejected again.** The in-language searches return shoulder and shank cards, never a rump: the cut is 180–500 g of tender muscle with no collagen to dissolve, and no tradition consulted braises it. This is a corpus finding, not an untried guess.
+- **air_fryer — still a lead, now better documented.** Five real cards exist: Arla UK's *Air fryer roast lamb* (lamb rump 450 g, 180 °C about 25 min to a 62 °C core; https://www.arlafoods.co.uk/recipes/air-fryer-roast-lamb), Feast Glorious Feast's *Air Fryer Lamb Rump Steaks* (200 °C, 10 min, no temperature; https://feastgloriousfeast.com/air-fryer-lamb-rump-steaks), Salter's 190 °C steak card, a CyCookery how-to (US) and a broadcast recipe PDF at 56 °C. Four of the five are British retail or appliance pages and the rest are one how-to and one PDF, so the tradition-diversity rule (no two sources from the same tradition in a leaf) cannot be met from them; the method is recorded as a lead a future pass can collect properly, not registered on a single tradition.
+- **smoker — not registered.** The South African kamado card stays in the grill leaf because it finishes over coals; the searches found no smoked rump of its own.
 
 ## Names for this cut in other languages — reference index
 
@@ -113,14 +142,14 @@ Four methods are confirmed with real published recipes for this cut and all four
 
 ## Improvement potential
 
-1775
+1343
 
 ### Improvement priorities
 
-1. **Pan sear needs a third numeric source.** Four cards are stored but only the German and British ones state a figure; the Danish (Arla) and Japanese (ANZCO) cards are timed and cue-based. One more numeric pan-only rump recipe from any fourth tradition opens the consensus section.
-2. **Sous vide is one source short of the collection floor.** Three numeric cards from three traditions are stored; the fourth is most likely another British chef card, which the one-source-per-tradition rule blocks, so it needs a rump sous-vide recipe in a fourth tradition (Japanese 低温調理 or Swedish *lammrostbiff* sous vide).
-3. **Group C and Group A coverage outside the oven-roast and grill leaves.** Every leaf should eventually carry at least one Group A and one Group C card; today only oven roast (A) and grill (C) do.
-4. **Swedish sources are missing from the research leaves** even though the panel label is now the Swedish cut name. Svenskt Kött's *helstekt lammrostbiff* (57 °C red, 65 °C pink, 75 °C through) and Martin Moses's grilled card are the obvious additions; the Swedish grill card is already stored, a Swedish oven card would let the Swedish and Danish traditions be compared directly.
-5. **No verified safe-temperature authority for this cut.** The frontmatter carries USDA's 63 °C as a data contract; no USDA page for lamb rump was fetched in this pass, so the safe-temperature reduction is not claimed in the reading below.
+1. **Pan sear still needs a third numeric source — and the gap is now precisely defined.** Six cards are stored and only the German and British ones state both a pull temperature and a served figure. The Swedish (Svenskt Kött 57/65/75 °C) and American (55–60 °C) cards added on 2026-12-06 state the target and then leave the serving figure to the cook. What this leaf needs is a card that writes both, not another target.
+2. **Sous vide's collection floor is met but its numeric count is zero**, because no rump sous-vide card states a served temperature. An earlier pass had converted the bath setting into a bolded serving figure by adding "a degree or two for the sear"; that was an inference and is corrected in the leaf. The consensus table therefore stays closed until a card states both figures.
+3. **Group C coverage outside the grill leaf.** Group A sits in the oven-roast and pan-sear leaves, Group C only in the grill leaf; the identity gap (the top of the leg is not sold as a separate roast in Turkish, Arabic or North African butchery) is why, and it is recorded rather than worked around.
+4. **Swedish coverage is now in place** — Svenskt Kött's grundrecept (pan sear, 57/65/75 °C) and Gårdssällskapet's sous-vide card (58/60/70 °C, 2.5 h) both entered the leaves on 2026-12-06, so the panel label and the research now come from the same tradition.
+5. **No verified safe-temperature authority for this cut.** The frontmatter carries USDA's 63 °C as a data contract; no USDA page for lamb rump has been fetched, so the safe-temperature reduction is not claimed in the reading below.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

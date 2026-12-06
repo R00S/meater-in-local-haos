@@ -25,16 +25,19 @@ carryover_temp_c: 3
 ## Cut profile
 
 Smoking a whole pheasant is a two-stage cook on a live-fire cooker: an hour or more of low heat
-with smoke, then a short spell at a higher temperature to finish the bird and crisp the skin. The
-method is North American in its published form, and every source here answers the bird's structural
-problem — a breast that is done long before the legs — with the same trick: keep the breast colder
-than the legs on the way in. One source lays an ice pack on the breast for two hours before the
-smoke; another trusses the bird and lets the legs, which sit nearer the heat and the bone, run
-ahead. Because a pheasant has almost no fat under the skin, the smoke flavour rides on the skin and
-on whatever fat the cook adds, and a bird that is skinned is not worth smoking at all — Hank Shaw
-says so in as many words. Brining, wet or dry, is the other half of the method: it is what keeps a
-lean bird moist through three or four hours of moving air, and the sources brine for between eight
-hours and a day.
+with smoke, then a short spell at a higher temperature to finish the bird and crisp the skin. Its
+published heart is North American barbecue, but the same treatment is written down in French and
+Austrian kitchens, where the bird is cured briefly and smoked hot before it is glazed or finished in
+butter — so the traditions here agree on the smoke and divide on how the two halves of the bird are
+kept together. The American sources answer the structural problem — a breast done long before the
+legs — by keeping the breast colder on the way in: one lays an ice pack on it for two hours, another
+trusses the bird so the legs, nearer the heat and the bone, run ahead. The French recipe instead
+brines for a day, dries the skin and glazes with reduced maple every half hour, and the Austrian one
+bones the bird and gives it half an hour of smoke before it is ever heated through. Because a
+pheasant has almost no fat under the skin, the smoke flavour rides on the skin and on whatever fat
+the cook adds, and a bird that is skinned is not worth smoking at all — Hank Shaw says so in as many
+words. Brining, wet or dry, is the other half of the method: it is what keeps a lean bird moist
+through hours of moving air, and the sources brine for between one hour and a day.
 
 ## Styckesprofil
 
@@ -42,10 +45,12 @@ Att röka en hel fasan är att laga fågeln i två steg på en grill eller i en 
 eller mer med låg värme och rök, sedan en kort stund med högre värme så att skinnet blir knaprigt.
 Fasanen har nästan inget fett under skinnet, så röksmaken sitter i skinnet och i det fett kocken
 tillsätter — och en flådd fågel ska inte rökas alls. Bröstet blir klart långt före låren, och
-därför kyler källorna bröstet före rökningen eller binder upp fågeln så att låren, som sitter
-närmare värmen och benet, får ett försprång. En saltlag — blöt eller torr — är den andra halvan av
-metoden: den är det som håller en mager fågel saftig genom flera timmars varmluft, och källorna
-lägger fågeln i lag mellan åtta timmar och ett dygn. Fasanen kan ätas varm direkt från röken eller
+därför kyler de amerikanska källorna bröstet före rökningen eller binder upp fågeln så att låren, som
+sitter närmare värmen och benet, får ett försprång; den franska källan lagar i stället in fågeln ett
+helt dygn och glaserar den med reducerad lönnsirap varje halvtimme, och den österrikiska benet ut
+fågeln och ger den en halvtimmes rök innan den hettas igenom. En saltlag — blöt eller torr — är den
+andra halvan av metoden: den är det som håller en mager fågel saftig genom timmar av varmluft, och
+källorna lägger fågeln i lag mellan en timme och ett dygn. Fasanen kan ätas varm direkt från röken eller
 kall, skivad, och det är den kalla varianten som gör den till matlåda och smörgåspålägg.
 
 ## Source recipes
@@ -141,15 +146,39 @@ served cold.
 
 ---
 
+### 5. Fasan geräuchert und gebraten (Viktoria Toff / OÖ Landesjagdverband, Austria)
+**Inspired by**: Viktoria Toff, "Fasan geräuchert und gebraten", WILD ÖSTERREICH, with the Oberösterreichischer Landesjagdverband; https://www.wild-oesterreich.at/portfolio-items/fasan-geraeuchert-und-gebraten (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: not stated by source (about 120 minutes total, the source's own figure) · **Cook**: 30 min in the smoke, then a few minutes in butter · **Rest**: not stated
+
+*The Austrian kitchen version, and the one that treats smoke as a cure rather than a cook: the boned bird is brined an hour, smoked half an hour in a roasting pan turned into a makeshift smoker, and only then finished pink in foaming butter. The source gives no temperature and warns twice not to salt it again after the brine.*
+
+**Ingredients**
+- 2 pheasants, boned
+- 1 l water
+- 60 g salt
+- 30 g sugar
+- Butter, for frying
+- Fresh herbs
+- Wood or sawdust for smoking
+
+**Method**
+1. Bone the pheasant and put it in the brine for one hour.
+2. Rinse it cold and lay it on a fireproof sieve.
+3. Build a smoker out of a roasting pan: put the sieve with the bird over it, add the burning pieces of wood, cover, and leave it for half an hour.
+4. Fry the breast and the leg gently pink in foaming butter with a little pepper — the source's emphatic note is not to salt again after the brine.
+5. Insert the probe into the thickest part of a breast piece. **Pull temperature: not stated by source** — the cue is "zart rosa" in the butter. Final serving temperature: **not stated by source**.
+
 ---
 
-## Temperature evidence — the consensus gate is not met, and neither is the collection floor
+## Temperature evidence — the consensus gate is not met, and the collection floor is met only in count
 
-This leaf holds **four sources from three traditions** (US twice — Project Upland and Hank Shaw —
-plus UK and Sweden), and the Swedish one is not a smoking recipe at all: it documents that the
-ingredient exists in Sweden, not how to smoke it. The collection floor of 4–6 *recipes* is
-therefore **not met**, and the diversity rule is broken by the two American sources; both facts are
-recorded rather than papered over.
+This leaf holds **five sources from four traditions** (US twice — Project Upland and Hank Shaw —
+plus UK, Sweden and Austria). The Swedish one is not a smoking recipe at all: it documents that the
+smoke-and-serve ingredient exists in Sweden, not how to smoke it; the Austrian one bones the bird
+and finishes it in butter; the British one smokes breasts rather than a whole bird. The collection
+floor of 4–6 *recipes* is therefore met in count but not in the shape the rule intends, and the
+diversity row is still broken by the two American sources. All of that is recorded rather than
+papered over.
 
 The analysis gate fails for a different reason. `RECIPE_ANALYSIS_TOR.md` opens
 `## Temperature consensus` only with at least three numeric sources, and a numeric source must state
@@ -163,6 +192,7 @@ figure at all:
 | Hank Shaw | US | thigh 160 °F | not stated | 200–250 °F, 3–5 h |
 | ShootingUK | UK | not stated | not stated | hot smoker, 8–12 min |
 | Jakt & Jägare | SE | not stated (no method) | not stated | bought smoked |
+| WILD ÖSTERREICH (Toff) | AT | not stated | not stated | pan smoker, 30 min, then butter |
 
 **What the sources do agree on**, in their own terms: the breast is taken out around 160 °F while
 the legs are pushed to 180 °F or more, and that 20-degree spread is the whole reason the method
@@ -202,18 +232,27 @@ several hours of fire, for a bird that a hot oven will cook in half an hour.
 - **Searched in-language (2026-12-06):** English (`smoked pheasant`, `pellet grill pheasant`,
   `hot smoked pheasant`), German (`Räucherfasan`, `Fasan räuchern`), Swedish (`rökt fasan`,
   `varmrökt fasan`), Danish (`røget fasan`). The German and Nordic searches returned cold-smoking
-  and cured products or no recipe at all — the only Swedish hit is the salad above — so the method
-  is documented here as a North American barbecue tradition with a British kitchen-scale variant.
+  and cured products or no recipe at all — the only Swedish hit is the salad above — so at that point
+  the method was recorded as a North American barbecue tradition with a British kitchen-scale
+  variant. The second pass below added the Austrian kitchen version.
+- **Extended 2026-12-06 (second pass).** The leaf was a partial with three traditions; the Austrian
+  recipe from WILD ÖSTERREICH (with the Oberösterreichischer Landesjagdverband) was added as source 5,
+  which brings the leaf to four traditions. Two further candidates were read and rejected rather than
+  used: Huntrexia's German-language *Heiß geräucherter Fasan mit Ahornsirup* (a French whole-bird
+  smoke) is not cited because its automatic portion scaler has mangled its quantity column — the
+  method text names brown sugar the ingredient list does not contain — and Bradley Smoker's *P10
+  Geräucherter ganzer Fasan* is a **cold** smoke without heat, which is a cure rather than this
+  method.
 - **Fetched and read in full (HTTP 200, 2026-12-06):** projectupland.com, honest-food.net,
-  shootinguk.co.uk, jaktojagare.se. Also read and not used: theonlinegrill.com (internal
+  shootinguk.co.uk, jaktojagare.se, wild-oesterreich.at. Also read and not used: theonlinegrill.com (internal
   contradiction, above), projectupland.com's maple-smoked and Kansas mesquite variants (same
   author and tradition as source 1), zgrills.com, agrillforallseasons.com and kitchenlaughter.com
   (retailer and hobby pages, all US, none adding a tradition).
-- **Culinary groups represented:** B (US, UK). **Group A and Group C are empty** — no South,
+- **Culinary groups represented:** B (US, UK, Austria). **Group A and Group C are empty** — no South,
   Southeast or East Asian and no African, Caribbean, Levantine or Iranian tradition smokes
   pheasant, and the in-language searches returned nothing there. **Group D is represented only by
   the Swedish ingredient evidence**, which carries no method; it is not counted as a recipe.
 - **Numeric sources:** 0 (no source states a serving temperature). **No `## Temperature consensus`
   is opened.**
 
-> ⚠️ **COLLECTION GATE NOT MET (4 sources, 3 traditions, one of them without a method; two US sources share a tradition) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ⚠️ **COLLECTION FLOOR MET IN COUNT (5 sources, 4 traditions, one without a method and two US sources sharing a tradition) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
