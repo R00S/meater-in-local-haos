@@ -8158,9 +8158,15 @@ class KitchenCookingPanel extends LitElement {
       // Get appliance IDs (main + selected secondaries)
       const applianceIds = [this._selectedAppliance.id, ...this._selectedSecondaryAppliances];
 
-      // Phase 8a: extract ingredient names + compulsory list
-      const ingredientNames = this._selectedIngredients.map(i => i.name);
-      const compulsoryIngredients = this._selectedIngredients.filter(i => i.compulsory).map(i => i.name);
+      // Phase 8a: extract ingredient names + compulsory list.
+      // The AI is sent the name the user actually sees, not the English
+      // catalogue key: otherwise a Swedish request comes back with "Moose
+      // Roast" in every ingredient list and inside the dish names themselves.
+      const aiIngredientLabel = (name) => this._lookupIngDisplayName(name) || name;
+      const ingredientNames = this._selectedIngredients.map(i => aiIngredientLabel(i.name));
+      const compulsoryIngredients = this._selectedIngredients
+        .filter(i => i.compulsory)
+        .map(i => aiIngredientLabel(i.name));
 
       // Build request with new parameters
       const requestBody = {
@@ -8175,6 +8181,14 @@ class KitchenCookingPanel extends LitElement {
         compulsory_ingredients: compulsoryIngredients,
         cooking_mode: this._cookingMode || 'A',
       };
+
+      // A1/A5/A7: pin the suggestions to the selected cut, the same slice the
+      // detail request already carries. Without it the four suggestions are
+      // generic dishes that merely mention the cut instead of cooking it.
+      const cutContext = this._buildCutContext();
+      if (cutContext) {
+        requestBody.cut_context = cutContext;
+      }
 
       // Phase 8c: If shelf enabled & mode B or C, include shelf items
       if (this._shelfEnabled && (this._cookingMode === 'B' || this._cookingMode === 'C')) {

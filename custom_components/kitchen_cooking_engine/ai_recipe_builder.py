@@ -260,6 +260,7 @@ class AIRecipeBuilder:
         cuisine_context: Optional[List[Dict[str, Any]]] = None,
         dish_seed: Optional[str] = None,
         ingredient_notes: Optional[List[Dict[str, Any]]] = None,
+        cut_context: Optional[Dict[str, Any]] = None,
     ) -> List[AIRecipeSuggestion]:
         """Generate 4 recipe suggestions from AI.
         
@@ -307,6 +308,7 @@ class AIRecipeBuilder:
             cuisine_context=cuisine_context,
             dish_seed=dish_seed,
             ingredient_notes=ingredient_notes,
+            cut_context=normalize_cut_context(cut_context),
         )
         
         # Call OpenAI via conversation integration
@@ -537,6 +539,7 @@ class AIRecipeBuilder:
         cuisine_context: Optional[List[Dict[str, Any]]] = None,
         dish_seed: Optional[str] = None,
         ingredient_notes: Optional[List[Dict[str, Any]]] = None,
+        cut_context: Optional[Dict[str, Any]] = None,
     ) -> str:
         """Build prompt for recipe suggestions.
         
@@ -700,7 +703,10 @@ class AIRecipeBuilder:
                 f"The recipe MUST use ALL of the following ingredients: "
                 f"{', '.join(compulsory_ingredients)}. "
                 f"Every single one of these ingredients MUST appear in every suggested recipe. "
-                f"This is a hard requirement — do NOT omit any of them."
+                f"This is a hard requirement — do NOT omit any of them. "
+                f"Write each one's name in the recipe language even when the list gives "
+                f"it in another language; never echo a foreign label into the recipe "
+                f"text or into the dish name."
             )
 
         # --- Phase 8c: Cooking mode directives ---
@@ -739,8 +745,15 @@ class AIRecipeBuilder:
         # Phase 7: Language and measurement system directives for AI
         language_directive = self._build_language_directive(language, measurement_system)
 
+        # A1/A5/A7: the cut's own slice pins the suggestions to the cut — the
+        # cut's name in the user's language, the probe band its file owns and
+        # only the cooking methods its own recipe files publish. The detail
+        # prompt has carried this since v0.10.6.3; the suggestion list did not,
+        # so four generic dishes could answer a request that named one cut.
+        cut_directive = cut_context_directive(cut_context, language)
+
         prompt = f"""You are a professional chef creating recipes for a home kitchen.
-{primary_appliance_directive}{language_directive}{compulsory_directive}{mode_directive}
+{primary_appliance_directive}{language_directive}{cut_directive}{compulsory_directive}{mode_directive}
 Available ingredients: {', '.join(all_ingredients)}
 Also assume basic staples are available: cooking oil, butter, salt, black pepper, sugar, vinegar.
 Cooking style: {cooking_style.replace('_', ' ')}

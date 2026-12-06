@@ -768,6 +768,7 @@ class AIRecipeGenerateView(HomeAssistantView):
                 cuisine_context=data.get("cuisine_context"),
                 dish_seed=data.get("dish_seed"),
                 ingredient_notes=data.get("ingredient_notes"),
+                cut_context=data.get("cut_context"),
                 language=data.get("language", "en"),
                 measurement_system=data.get("measurement_system", "us"),
                 compulsory_ingredients=data.get("compulsory_ingredients", []),
