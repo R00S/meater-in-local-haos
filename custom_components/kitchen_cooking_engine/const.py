@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.8.1 - Cut research: moose steak, grayling, lamb rump, roasted carrots
+Last Change: v0.10.8.2 - Cuisine data: Faroese, Greenlandic and Åland
 """
 
 DOMAIN = "kitchen_cooking_engine"
@@ -17,7 +17,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "e78c3f3f49"
+PANEL_VERSION = "cd109b51b3"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"
