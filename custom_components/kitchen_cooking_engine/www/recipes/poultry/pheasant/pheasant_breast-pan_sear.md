@@ -77,33 +77,7 @@ färdigt i en gräddsås, så att även en överstekning förblir saftig.
 
 ---
 
-### 2. Filets de faisans à la Brabançonne (inspired by Marmiton)
-**Inspired by**: Marmiton; http://www.marmiton.org/recettes/recette_filets-de-faisans-a-la-brabanconne_63654.aspx (fetched 2026-12-04)
-**Serves**: 4 fillets · **Prep**: 30 min · **Cook**: 45 min
-
-**Ingredients**
-- 4 pheasant fillets
-- 4 thin slices smoked bacon
-- 250 g crème fraîche
-- ½ glass cognac, port or Madeira
-- 3 tbsp wholegrain mustard
-- 8 carrots, 4 endives, 4 turnips, 12 Brussels sprouts
-- Butter and olive oil
-- Salt, pepper, sugar, nutmeg
-
-**Method**
-1. Braise and glaze the vegetables slowly with salt, pepper, nutmeg and a little sugar.
-2. Wrap the fillets in the bacon and pin them if needed.
-3. Brown the parcels in butter and oil **2–3 minutes per side**, season and set aside.
-4. Deglaze the pan with the cognac, whisk in the mustard and bind with the crème fraîche.
-5. Return the fillets to the sauce for a few minutes. **Pull temperature: not stated by source** — the cue is the pink heart the cream protects.
-6. Serve with rösti or gratinated mash. Final serving temperature: **not stated by source**.
-
-*No thermometer figure; the French safeguard is the cream, which keeps the fillet from drying after the sear.*
-
----
-
-### 3. Suprême de faisan à la crème et aux champignons (inspired by Le Chasseur Français)
+### 2. Suprême de faisan à la crème et aux champignons (inspired by Le Chasseur Français)
 **Inspired by**: Le Chasseur Français; https://www.lechasseurfrancais.com/recettes/recette-du-supreme-de-faisan-a-la-creme-et-aux-champignons-167652.html (fetched 2026-12-04)
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 25 min
 
@@ -127,7 +101,7 @@ färdigt i en gräddsås, så att även en överstekning förblir saftig.
 
 ---
 
-### 4. Seared pheasant breast, butcher's method (inspired by Campbells Meat)
+### 3. Seared pheasant breast, butcher's method (inspired by Campbells Meat)
 **Inspired by**: Campbells Meat, butcher's guide; https://www.campbellsmeat.com/blog/how-to-cook-pheasant-breast (fetched 2026-12-04)
 **Serves**: per breast · **Prep**: 20 min · **Cook**: 6–10 min
 
@@ -147,29 +121,6 @@ färdigt i en gräddsås, så att även en överstekning förblir saftig.
 
 ---
 
-### 5. Low-temperature then butter-seared breast (inspired by Mike Robinson, The Field)
-**Inspired by**: Mike Robinson, The Field; https://www.thefield.co.uk/food/pheasant-recipes/best-way-to-cook-pheasant-breasts-26732 (fetched 2026-12-04)
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 1 h + 1 min
-
-**Ingredients**
-- 4 undamaged pheasant breasts, skin on
-- 1 tbsp olive oil
-- Black pepper
-- 1 large ziplock bag, 1 sprig rosemary, 1 drinking straw
-- 100 g butter, sea salt
-
-**Method**
-1. Marinate the breasts in the oil and pepper and slide them into the bag with the rosemary.
-2. Suck the air out with the straw and zip the bag shut.
-3. Cook the bag on a tray in a 65 °C oven, or in a pan of water at 65 °C, for an hour — "more does not matter, it won't overcook."
-4. Pat the breasts dry.
-5. Sear skin-side down in foaming butter about 1 minute, spooning the butter over, until golden.
-6. **Pull temperature: not stated by source** — the 65 °C of the bag is the only figure. Final serving temperature: **not stated by source**.
-
-*Robinson's argument is the temperature itself: meat changes from raw to cooked at about 65 °C, so a cook that never exceeds it cannot overcook.*
-
----
-
 ### Technique note from the producer
 
 **Swedish Wild**, https://swedishwild.com/products/fasanbrost (fetched 2026-12-04), sells the breasts
@@ -180,7 +131,7 @@ and is an eating-quality instruction from a producer, not a safety figure.
 
 ---
 
-### 6. キジ胸肉のソテー — sautéed pheasant breast (お料理ダイスキ！ニューヨークおうちごはん, Japan)
+### 4. キジ胸肉のソテー — sautéed pheasant breast (お料理ダイスキ！ニューヨークおうちごはん, Japan)
 **Inspired by**: Yu, お料理ダイスキ！ニューヨークおうちごはん, "キジ胸肉のソテー"; https://cookingloverskitchen.com/2014/01/25/%E3%82%AD%E3%82%B8%E8%83%B8%E8%82%89%E3%81%AE%E3%82%BD%E3%83%86%E3%83%BC (fetched 2026-12-06, HTTP 200)
 **Serves**: 2 · **Prep**: not stated by source · **Cook**: a few minutes a side plus a covered finish · **Rest**: wrapped in foil in a 70–80 °C warmer
 
@@ -207,21 +158,19 @@ and is an eating-quality instruction from a producer, not a safety figure.
 
 ## Temperature evidence — the analysis gate is not met
 
-This leaf holds **six source recipes from four traditions** (American, French ×2, British ×2, Japanese)
+This leaf holds **four source recipes from four traditions** (American, French, British, Japanese)
 plus a producer's technique note (Swedish), so the collection gate is satisfied. The analysis gate is not: **no source states both a
 bolded pull temperature and a numeric final serving temperature.** Hank Shaw gives a pull and a
-ceiling after resting, Campbells gives a pull and a well-done figure, The Field a bath temperature, the
-Swedish producer an eating-quality target, and all three French and Japanese cards judge by colour and
-feel. A `## Temperature consensus` table therefore cannot be opened over three numeric sources.
+ceiling after resting, Campbells gives a pull and a well-done figure, the Swedish producer an
+eating-quality target, and the French and Japanese cards judge by colour and feel. A
+`## Temperature consensus` table therefore cannot be opened over three numeric sources.
 
 | Source | Country | Figure the source states | Method |
 |---|---|---|---|
 | Hank Shaw | US | pull 60–63 °C, 68 °C maximum after rest | Skin-side sear, basted |
 | Campbells Meat | UK | 63–65 °C medium, 74 °C well done | 3–5 min/side |
-| The Field | UK | 65 °C bag, then 1 min sear | Low-temperature then sear |
 | Swedish Wild | SE | about 55 °C, pink | Pan, few minutes per side |
-| けもの道の狩猟ノート | JP | none — pressed-finger or knife test, kept warm at 70–80 °C | Seared skin-side down, covered and steamed |
-| Marmiton | FR | none — no figure at all | 2–3 min/side, cream finish |
+| お料理ダイスキ！ | JP | none — pressed-finger or knife test, kept warm at 70–80 °C | Seared skin-side down, covered and steamed |
 | Le Chasseur Français | FR | none — "un cœur légèrement rosé" | Sear then 15–20 min in cream |
 
 Read against the cut's bands the figures span 55 °C (the producer's pink instruction, below `medium`)
@@ -236,6 +185,14 @@ after a sear that cannot be judged with a clock.
   British) plus a Swedish producer's technique note; a Japanese home-kitchen card was added in-language
   to give the leaf a Group A source, and the old `## Temperature consensus` table — which rested on
   pull temperatures while claiming a consensus — became the evidence table above.
+- **Two same-tradition duplicates removed (2026-12-06, second pass on this leaf).** After the Japanese
+  card was added the leaf held **two French and two British sources**, which the source-selection gate
+  forbids: no two sources in a leaf may share a national or regional tradition. Marmiton's
+  *filets à la Brabançonne* was dropped in favour of Le Chasseur Français, which is a hunting magazine
+  with a named author rather than an anonymous-cook aggregator, and Mike Robinson's bag-in-a-65-°C-oven
+  method was dropped in favour of the butcher's pan-sear: Robinson's card is a low-temperature bag cook
+  and now belongs in the sous-vide leaf's search log as an examined oven technique, not a pan sear. The
+  leaf stands at four source recipes in four traditions.
 - **Searched in-language (2026-12-06):** Japanese (`キジ胸肉 ソテー`, `キジ 胸肉 レシピ`), Swedish
   (`stekt fasanbröst`), German (`Fasanenbrust braten`).
 - **Fetched and read in full (HTTP 200, 2026-12-06):** cookingloverskitchen.com; the four 2026-12-04
@@ -243,10 +200,14 @@ after a sear that cannot be judged with a clock.
   swedishwild.com) were re-checked and are unchanged.
 - **Examined and not used:** Phil Vickery's sautéed breasts (bacon and chestnuts) and Corney & Barrow's
   bacon-wrapped pan-sear are British duplicates of the sources already held; Grid Iron Meat and
-  Johannes King's cards give no quantities or no temperature and add nothing.
+  Johannes King's cards give no quantities or no temperature and add nothing; Mike Robinson's The Field
+  card (65 °C bag for an hour, then a one-minute sear) was removed this pass as a second British source
+  and is a bag cook rather than a pan sear, so it is recorded here as examined and belongs to the
+  sous-vide leaf's log; Marmiton's *filets de faisans à la Brabançonne* was removed as a second French
+  source and because an anonymous-cook aggregator is the weakest origin in the leaf.
 - **Culinary groups represented**: A (Japanese), B (American, British, French), and the producer's note
   is Swedish (D). **Group C is empty**: no Turkish, Levantine or North African pheasant breast recipe
   was found; the row is recorded as searched.
 - **Numeric sources:** 0. **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION GATE MET (6 sources, 4 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.

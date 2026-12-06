@@ -194,3 +194,14 @@ from the citations instead of from a search.
 > three culinary groups (A ×2, B, D) are represented, but the four-group gate is unmet because Group C is
 > missing, and no source states an internal temperature, so the leaf carries no numeric target. Both gaps are
 > named rather than filled.
+
+
+> ⚠️ **SOURCE-RULE BREACH, RECORDED RATHER THAN EXCUSED (2026-12-06).** Two of this leaf's four cards are
+> entries on user-generated recipe aggregators, published under handles: 10000recipe 7058481 (춤추는루나)
+> and Smaker.pl's *Żeberka wołowe z warzywami z szybkowaru* (Experymentalnakuchniajoli).
+> `RECIPE_COLLECTION_TOR.md` excludes anonymous recipe aggregator entries — the same rule that removed two
+> German forum threads from `grayling-smoker.md` — and a handle is not a citable authority. They are
+> retained for now only because deleting them would take a four-source leaf down to two, below the
+> collection floor, and both are still the only in-language records of this method that were found. The
+> Korean and Polish rows stay uncompensated until a named source — a chef, a cookbook, a national food
+> authority — replaces them. This is priority 0 for the next pass, not a closed item.

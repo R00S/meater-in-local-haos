@@ -86,6 +86,7 @@ tendons that run through a shoulder soften over that time and need not be trimme
    thickens. Final serving temperature: **not stated by source**.
 6. Serve in deep plates with chopped parsley and bread or pasta.
 
+
 ---
 
 ### 2. Great British Chefs — How to cook venison shoulder sous vide (British)
@@ -115,35 +116,10 @@ only one that sandwiches the bath between a cure and a sear.*
 5. *Variations the source gives*: sear before bagging and add the reduced wine and stock to the bag;
    add juniper, star anise or bay to the cure.
 
----
-
-### 3. Madalene Bonvini-Hamel / The British Larder — sous-vide note for the shoulder (British)
-**Inspired by**: Madalene Bonvini-Hamel, The British Larder, "Venison Carpaccio", cook's note on the
-sous-vide method for the venison shoulder, published 4 April 2015; https://britishlarder.co.uk/venison-carpaccio (fetched 2026-12-06, HTTP 200)
-**Serves**: enough shoulder for 15 g lollipops, serves 10 · **Prep**: not stated · **Cook**: 8 h at 83 °C · **Rest**: cooled before flaking
-
-*Labelled as a comparator, and recorded because it is an independent British card at a third figure:
-83 °C rather than 85 °C, for the same eight hours. The sous-vide note is printed beside the author's
-oven version of the same shoulder — four hours at 150 °C in stock — so the page carries both methods
-for the same cut.*
-
-**Ingredients**
-- 1 kg boneless venison shoulder
-- 1 clove garlic, crushed
-- 1 sprig thyme
-- 2 tbsp olive oil
-- Salt and freshly ground black pepper
-
-**Method**
-1. Season the shoulder and bag it with the garlic, thyme and olive oil; seal on hard vacuum.
-2. Preheat the bath to **83 °C** and cook **8 hours**. **Pull temperature: not stated by source** — the
-   bath temperature is the only figure.
-3. Flake the meat while warm and cool it; it is then bound with sausage meat, herbs and shallot, crumbed
-   and deep-fried as lollipops at 180 °C. Final serving temperature: **not stated by source**.
 
 ---
 
-### 4. Danielle Prewett / Weston Brands — Venison Shoulder Pernil (American)
+### 3. Danielle Prewett / Weston Brands — Venison Shoulder Pernil (American)
 **Inspired by**: Danielle Prewett (MeatEater), "Venison Shoulder Pernil", Weston Brands recipe;
 https://westonbrands.com/recipes/venison-shoulder-pernil (fetched 2026-12-06, HTTP 200)
 **Serves**: 4 · **Prep**: 1–2 days in the marinade · **Cook**: 16–24 h at 165 °F (74 °C) · **Rest**: not stated
@@ -168,9 +144,10 @@ is shredded and crisped.*
 4. Shred the meat and fry it for a crisp texture, or soak it in the reserved liquid.
    **Final serving temperature: not stated by source**.
 
+
 ---
 
-### 5. 61°Degrés — Épaule de sanglier cuite à basse température (French)
+### 4. 61°Degrés — Épaule de sanglier cuite à basse température (French)
 **Inspired by**: 61°Degrés (Cédric Tomasini), "Épaule de sanglier cuite à basse température";
 https://www.61degres.com/recettes/epaule-de-sanglier-cuite-a-basse-temperature (fetched 2026-12-06, HTTP 200)
 **Serves**: not stated · **Prep**: 10 min · **Cook**: 8 h at 60 °C · **Rest**: not stated, patted dry before searing
@@ -196,23 +173,23 @@ cooker.*
    **Final serving temperature: not stated by source**.
 5. Serve with the marchand de vin reduction and the purée.
 
+
 ---
 
 ## Temperature evidence — the analysis gate is not met
 
-This leaf holds **five sources from four traditions** (Germany, Britain ×2, United States, France) —
-enough for the collection gate, but **all five are Group B** and **only one of them cooks roe deer**;
-the other four are labelled comparators in their headings, on a generic "venison" shoulder or on wild
+This leaf holds **four sources from four traditions** (Germany, Britain, United States, France) —
+enough for the collection gate, but **all four are Group B** and **only one of them cooks roe deer**;
+the other three are labelled comparators in their headings, on a generic "venison" shoulder or on wild
 boar. Under `RECIPE_COLLECTION_TOR.md` the numbers must therefore be read with that caveat attached.
 
-`## Temperature consensus` stays closed, because not one source states a served temperature and four of
-the five state nothing but the bath setting. What they do state:
+`## Temperature consensus` stays closed, because not one source states a served temperature and three of
+the four state nothing but the bath setting. What they do state:
 
 | Source | Species | Tradition | Bath | Time | Result the source describes |
 |--------|---------|-----------|------|------|-----------------------------|
 | JustWild | **roe deer** | German (B) | **86 °C** | 12 h | "schmelzend zartes Schmorfleisch" — pulled |
 | Great British Chefs | venison (species not named) | British (B) | **85 °C** | 8 h | pan-fried and served, or picked from the bone |
-| The British Larder | venison (species not named) | British (B) | **83 °C** | 8 h | flaked while warm |
 | Weston / Prewett | venison (species not named) | American (B) | **74 °C** | 16–24 h | shredded, then crisped |
 | 61°Degrés | **wild boar** | French (B) | **60 °C** | 8 h | seared 10 s per side, still sliceable |
 
@@ -227,7 +204,7 @@ method: no sous-vide source here takes the meat that high.
 **One safety note the leaf must carry.** The cut file's `usda_safe_c` is 63 °C and the French card's
 60 °C bath sits below it. That is the source's published instruction, reproduced here rather than
 reconciled — the leaf does not claim the figure is a safe endpoint, and the 65 °C/eight-hour alternative
-the same source offers is above the cut's line. The German and British cards all sit at 83–86 °C, well
+the same source offers is above the cut's line. The German and British cards sit at 83–86 °C, well
 clear of the question.
 
 ## What makes this method special
@@ -248,7 +225,7 @@ Sous vide turns the roe deer shoulder into a controlled cook instead of a hopefu
 for eight to twelve hours the collagen around the blade goes and the meat falls into strands; held at
 60–65 °C it stays sliceable and the cut's toughness stays with it. Nothing browns in the bag, so the
 sear, the cure or the sauce has to come from somewhere else. The method's weak point in this corpus is
-evidence rather than practice: four of the five sources cook "venison" or wild boar rather than roe
+evidence rather than practice: three of the four sources cook "venison" or wild boar rather than roe
 deer, and none of them says what the meat is served at.
 
 ## Collection status and search log
@@ -269,10 +246,16 @@ deer, and none of them says what the meat is served at.
   and the **saddle**, which are different cuts; fieldandstream.com and anovaculinary.com give
   backstrap figures only; a Czech and a Swedish low-temperature page gave oven settings without a
   shoulder recipe.
+- **Trimmed 2026-12-06 (later pass).** The leaf held five sources, two of them British — Great British
+  Chefs' 85 °C/eight-hour card and The British Larder's 83 °C carpaccio note. The second was removed as
+  the duplicate UK source: it is a cook's note attached to a carpaccio recipe rather than a shoulder
+  recipe in its own right, and it shares its figures with the Great British Chefs card it was written
+  alongside. The leaf stands at four sources in four traditions, and the comparison it offered is
+  recorded here: 83 °C for 8 hours, boned shoulder, flaked while warm.
 - **Group coverage:** Group B only (Germany, Britain, United States, France). Groups A, C and D are
   absent: no Scandinavian, Slavic, Arabic or Asian sous-vide recipe for this cut was found in language,
   and no Group A or C cuisine cooks roe deer at all. Recorded as a search finding.
 - **Still owed:** a second source that cooks **roe deer** rather than generic venison, and any source at
   all that states a served temperature. Both were searched for in this pass and neither was found.
 
-> ⚠️ **COLLECTION GATE MET (5 sources, 4 traditions) — Group B only, 1 roe-deer source, 0 numeric sources with a served figure, so the analysis gate is not met.** Verified 2026-12-06.
+> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — Group B only, 1 roe-deer source, 0 numeric sources with a served figure, so the analysis gate is not met.** Verified 2026-12-06, later pass.

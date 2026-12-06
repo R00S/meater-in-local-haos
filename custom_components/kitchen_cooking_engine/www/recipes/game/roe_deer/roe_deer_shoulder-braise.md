@@ -84,38 +84,10 @@ högst ett par grader, eftersom köttet redan ligger i vätska med sondens tempe
    Final serving temperature: **not stated by source**.
 7. Crisp the diced bacon and scatter it over; serve with potatoes and lightly cooked vegetables.
 
----
-
-### 2. Chefkoch.de — Rehschulter mit Holundersauce (German)
-**Inspired by**: Chefkoch.de, "Rehschulter mit Holundersauce"; https://www.chefkoch.de/rezepte/1007011205844396/Rehschulter-mit-Holundersauce.html (fetched 2026-12-04; a re-check on 2026-12-05 returned HTTP 403 to this sandbox, so the content is recorded from the earlier fetch)
-**Serves**: 4 · **Prep**: 30 min (+ marinating time not stated) · **Cook**: 1.5–2 h · **Rest**: 10 min in the switched-off oven
-
-**Ingredients**
-- 1 tsp dried thyme, 12 juniper berries, 1 tsp black peppercorns, 1 tsp coriander seed, salt
-- 1 roe deer shoulder (*Rehschulter*), about 1 kg
-- 4 tbsp oil
-- 2 onions
-- 100 g diced soup vegetables
-- 150 ml elderflower juice
-- 150 ml pear juice
-- 1 tsp runny honey
-- Dark sauce thickener
-
-**Method**
-1. Crush the thyme, juniper, pepper and coriander with the salt and rub the shoulder all over.
-2. Brown it 5 minutes per side in 3 tbsp oil in a roasting pot; remove.
-3. Brown the onion and soup vegetables 3 minutes in 1 tbsp oil, set the shoulder on the vegetables,
-   add both juices and the honey and bring to the boil covered.
-4. Insert the probe into the thickest part of the shoulder, clear of the blade. Braise covered in a
-   160 °C oven on the lowest shelf for 1.5–2 hours (fan not recommended). **Pull temperature: not
-   stated by source** — the recipe gives no core figure; its cue is the 1.5–2 hours in a covered pot.
-5. Wrap the meat in foil and rest it 10 minutes in the switched-off oven. Final serving temperature:
-   **not stated by source**.
-6. Deglaze the roasting residues, strain, thicken and season with salt, pepper and maybe honey.
 
 ---
 
-### 3. Clemens Grabmer — Braised roe deer shoulder (Austrian)
+### 2. Clemens Grabmer — Braised roe deer shoulder (Austrian)
 **Inspired by**: Clemens Grabmer, austria.info, "Braised roe deer shoulder"; https://www.austria.info/en-gb/recipes/braised-roe-deer-shoulder/ (fetched 2026-12-04; re-checked HTTP 200 2026-12-05)
 **Serves**: 4 · **Prep**: 30 min · **Cook**: 2.5–3 h · **Rest**: 10–15 min in the switched-off oven
 
@@ -144,9 +116,10 @@ högst ett par grader, eftersom köttet redan ligger i vätska med sondens tempe
 6. Rest 10–15 minutes in the switched-off oven, remove the bones, strain the sauce and thicken it with
    cornflour and port. Final serving temperature: **not stated by source**.
 
+
 ---
 
-### 4. Isabelle Leca (Fédération des Chasseurs du Loir et Cher) — Civet de chevreuil aux légumes de printemps (French)
+### 3. Isabelle Leca (Fédération des Chasseurs du Loir et Cher) — Civet de chevreuil aux légumes de printemps (French)
 **Inspired by**: Isabelle Leca, Le Chasseur Français, "Recette : civet de chevreuil aux légumes de printemps"; https://www.lechasseurfrancais.com/recettes/recette-civet-de-chevreuil-aux-legumes-de-printemps-148669.html (fetched 2026-12-05, HTTP 200)
 **Serves**: 6 · **Prep**: 30 min (+ 12–24 h marinade) · **Cook**: 2 h 30 · **Rest**: not stated
 
@@ -179,9 +152,10 @@ haunch; the method is the classic French civet, thickened by reduction and flour
 8. Check the seasoning and the tenderness, rest 10 minutes off the heat, and serve scattered with
    parsley with steamed potatoes. Final serving temperature: **not stated by source**.
 
+
 ---
 
-### 5. Hank Shaw — Slow cooked deer shoulder, Senegalese style (American)
+### 4. Hank Shaw — Slow cooked deer shoulder, Senegalese style (American)
 **Inspired by**: Hank Shaw, Hunter Angler Gardener Cook, "Slow Cooked Deer Shoulder, Senegalese Style"; https://honest-food.net/slow-cooked-deer-shoulder-recipe (fetched 2026-12-04; a re-check on 2026-12-05 returned HTTP 403 to this sandbox, so the content is recorded from the earlier fetch)
 **Serves**: 8 · **Prep**: 20 min · **Cook**: 3–10 h (about 5 h for a young deer) · **Rest**: 10 min
 
@@ -216,9 +190,10 @@ numbered target in this leaf, and an oven setting rather than a core temperature
 6. Make the sauce: sweat the onion, add the garlic, chilli and the rest of the ingredients, simmer 15
    minutes and blend thick; serve with the pot juices and the stewed onions.
 
+
 ---
 
-### 6. Altomjagt — Braiseret rådyrbov med løg og sauce (Danish)
+### 5. Altomjagt — Braiseret rådyrbov med løg og sauce (Danish)
 **Inspired by**: Altomjagt.dk, "Rådyrbov i ovn: opskrift på braiseret bov med sauce"; https://altomjagt.dk/opskrifter-og-tilberedning/raadyrbov-opskrift/ (fetched 2026-12-06, HTTP 200)
 **Serves**: 4 · **Prep**: 25 min · **Cook**: 2 h 30–3 h 30 at 150 °C, covered · **Rest**: 10 min
 
@@ -243,9 +218,10 @@ numbered target in this leaf, and an oven setting rather than a core temperature
 7. Rest 10 min, reduce the braising liquid on the hob, add cream and bind with cornflour if wanted; pull the meat into coarse pieces and return it to the sauce.
 8. Final serving temperature: **not stated by source** beyond the 70 °C heat-treatment figure. Serve with the vegetables from the pot and mashed potato.
 
+
 ---
 
-### 7. JagdGenuss Franken — Wildes Pulled Deer (German, Franconia)
+### 6. JagdGenuss Franken — Wildes Pulled Deer (German, Franconia)
 **Inspired by**: JagdGenuss.de (Burgbernheim, Middle Franconia), *Wildes Pulled Deer — Rehschulter, geschmort und gezupft*, recipe 26 of 26; http://jagdgenuss.de/assets/rezepte/wildes-pulleddeer.pdf (fetched 2026-12-06, HTTP 200)
 **Serves**: 4 · **Prep**: overnight dry rub + 30 min · **Cook**: about 4 h at 150 °C, covered · **Rest**: none stated
 
@@ -267,14 +243,15 @@ numbered target in this leaf, and an oven setting rather than a core temperature
 6. Pull the meat off the bone, chop the bacon and fold it through; strain the braising liquid, reduce it by half, whisk in the cold butter and fold enough of it into the meat to make it glossy.
 7. Final serving temperature: **not stated by source**. Serve on lye rolls with lingonberry sour cream and apple red cabbage, or with fried potatoes.
 
+
 ---
 
 ## Temperature evidence — the analysis gate is not met
 
-This leaf holds **seven sources from six traditions** (Sweden, Denmark, Germany, Austria, France, United
+This leaf holds **six sources from six traditions** (Sweden, Denmark, Germany, Austria, France, United
 States — Groups B and D), so the collection gate is satisfied. The analysis gate is not: a numeric
 source must state both a pull temperature and a numeric final serving temperature, and **none of the
-seven does**. Two are now numeric — the Danish card's 70 °C heat-treatment floor and the Franconian
+six does**. Two are now numeric — the Danish card's 70 °C heat-treatment floor and the Franconian
 card's "about 90 °C" pulled shoulder — and both belong to the pulled end of the method. `##
 Temperature consensus` therefore stays closed, and what the sources actually say is recorded here
 instead:
@@ -282,7 +259,6 @@ instead:
 | Source | Tradition (group) | Heat | Duration | Internal temperature | Doneness cue |
 |--------|-------------------|------|----------|----------------------|--------------|
 | Land, Ekeström | Swedish (D) | bare simmer | "a couple of hours" | not stated | tender; better reheated |
-| Chefkoch.de | German (B) | 160 °C covered | 1.5–2 h | not stated | no figure in the recipe |
 | austria.info, Grabmer | Austrian (B) | 180 °C | about 2.5 h | not stated | basted until it yields |
 | Le Chasseur Français | French (B) | low simmer, covered | 2 h 30 | not stated | "le civet doit être fondant" |
 | Hank Shaw | American (B) | 93 °C (200 °F) oven, covered | 3–10 h | not stated | "meat lifts off the bone" |
@@ -352,8 +328,16 @@ limited use: the pot decides, and the fork confirms.
 - **Group coverage:** B (Germany, Austria, France, US) and D (Sweden, Denmark). Groups A and C absent —
   no Group A or Group C cuisine cooks roe deer, and in-language searches for a spiced or North African
   treatment of this cut found nothing. Recorded as a search finding, not claimed as a wall.
+- **Trimmed 2026-12-06 (third pass the same day).** The leaf had reached seven sources, one over the
+  4–6 the collection section allows, and two of them were German. The Chefkoch.de card was removed: it
+  was the duplicate German source, it states no internal figure, and it is a community recipe portal
+  whose card carries no named authority behind it. Its recipe — 1 kg shoulder, thyme/juniper/pepper/
+  coriander rub, 5 min per side, 1.5–2 h covered at 160 °C on onion and soup vegetables with
+  elderflower and pear juice and a teaspoon of honey — is recorded here so the treatment is not lost
+  from the tree, and the cut overview no longer promotes it. The leaf stands at six sources in six
+  traditions.
 - **Still owed:** a third numeric source and, with it, a served figure. The two new numbers are a
   safety floor and a pulled target; a source that probes a braised shoulder and then states what it
   serves at would let `## Temperature consensus` open.
 
-> ✅ **COLLECTION GATE MET (7 sources, 6 traditions) — ANALYSIS GATE NOT MET (2 numeric sources, no served figure).** Verified 2026-12-06, second pass.
+> ✅ **COLLECTION GATE MET (6 sources, 6 traditions) — ANALYSIS GATE NOT MET (2 numeric sources, no served figure).** Verified 2026-12-06, third pass.

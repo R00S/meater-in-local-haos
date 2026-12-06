@@ -49,9 +49,9 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 1183
+improvement_potential: 1407
 cooking_methods_researched: 1
-quality_assessed: 2026-12-04
+quality_assessed: 2026-12-06
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
@@ -117,6 +117,9 @@ the band.
 | Grillfürst (DE) | Rehrücken, boned/bone-in | 56–58 °C | Pan sear + 140 °C oven |
 | JustWild (DE) | Rehrücken | max 54 °C | Grill |
 | Grillschule (AT) | Rehrücken | 50–55 °C, max 60 °C after rest | Grill |
+| Gastromand (DK) | Dyreryg, roe deer back | 55 °C | Hot grill, 4 min per side, 15 min rest |
+| SalzburgerLand (AT) | Comber z sarny, boned | 56–58 °C | Pan, then 80 °C oven, 10 min |
+| Selgros (PL) | Comber z sarny, portions | 55 °C | 150 °C oven, 7–10 min |
 | eat.de (DE) | Rehrücken Landfrauen-Art | 54 °C | 120 °C oven |
 | Brotwein (DE) | Rehrücken on the bone | 58–62 °C | 120 °C oven |
 | Stefan's Gourmet Blog (NL) | Roe deer loin | 53 °C | Sous vide 1.5–2 h |
@@ -129,6 +132,10 @@ the band.
 correct. The Norwegian home-cook page is the outlier at 70–75 °C — a genuinely different national
 expectation, recorded rather than smoothed away — and the Italian sous-vide figure of 64 °C is a
 chef's choice for a plated dish, not the consensus.
+
+Rows in this table come from the wider survey the cut has gathered across passes; the leaf tables list
+only the sources each leaf currently holds. Where the two differ it is because a page was removed from a
+leaf for duplicating another source's tradition — its figure stays here so the number is not lost.
 
 **Representative coding value**: 55 °C, medium-rare.
 
@@ -181,9 +188,36 @@ Looked up, not guessed. Each row carries the source that states the term.
 | Danish | ryg (retail: "Rådyr ryg", "Rådyr Ryg m. ben") | Klosterhedens Vildt — https://klosterhedensvildt.dk/produkt-kategori/raadyr |
 | French | selle; cimier | Académie du Goût, chevreuil — https://www.academiedugout.fr/ingredients/chevreuil_546; Le guide culinaire, "Selle ou cimier" |
 | French | filet (boned loin) | Avigros, chevreuil — "Dos : avec os / sans os (filet)"; https://www.avigros.fr/details-le+chevreuil-106 |
+| Polish | comber (z sarny) | Selgros recipe sheet — "ok. 800 g Comber z sarny"; CANAL+ Kuchnia, Amaro — "1 comber z sarny z kością"; https://www.selgros.pl/sites/default/files/recipe_simple_pdf/159_comber_z_sarny_z_konfitowana_dynia_i_z_sosem_z_aromatem_orzechow_laskowych.pdf |
+| Danish | dyreryg (a roe deer back) | Gastromand — "1 dyreryg rådyr", "Trim dyreryggen"; https://gastromand.dk/grillet-dyreryg/ |
+| Hungarian | őzgerinc | Vadkonyha — "1 csomag Vadkonyha őzgerinc"; https://vadkonyha.hu/ozgerinc-sult-fuszeres-szilvamartassal-es-rosztivel |
+| Italian | sella di capriolo | Dolomiti.it, "Roast Roe Deer Saddle Recipe", illustration captioned *sella di capriolo al forno*; https://www.dolomiti.it/en/recipes/roast-roe-deer-saddle |
 
 Norwegian cut names were **not** verified in this pass: only reindeer cut terms (Matprat) were
 retrievable, and reindeer vocabulary is not transferred to rådyr here.
+
+The Hungarian row needs a warning attached: **őzgerinc** is also the name of the ribbed, saddle-shaped
+baking mould, and Hungarian searches for the word return mostly cake recipes ("csirkemell
+őzgerincformában sütve" and the like). The meat sense was confirmed on Vadkonyha's own page, where the
+ingredient is a vacuum-packed saddle from the brand. A later pass searching Hungarian should add
+`filé`, `sült` or `vad` to the query.
+
+## What this pass changed (2026-12-06)
+
+Three of the four leaves were carrying duplicate traditions — the grill leaf held **four German sources**
+and the pan-sear leaf four German and two Swedish — which breaks the rule that no two sources may share
+a tradition. They were rebuilt rather than excused: duplicate cards were removed, and verified sources
+from Poland, Denmark, Hungary, Austria and Italy were added, all fetched and read on 2026-12-06. The
+oven-roast leaf gained the Polish Selgros card (55 °C at 150 °C for portions), the sous-vide leaf gained
+Wojciech Modest Amaro's 56 °C/45-minute bone-in saddle, the grill leaf gained Gastromand's Danish back
+(55 °C), and the pan-sear leaf gained an Austrian card (56–58 °C from an 80 °C finish), a Hungarian one
+and an Italian one. Groups now stand at B (Germany, Switzerland/French, Belgium, Britain, Austria,
+Italy) and D (Sweden, Norway, Denmark, Poland, Hungary); **A and C remain empty**, which is a search
+finding about the species rather than a decision.
+
+No method slug was added or removed: the four registered methods are the four the research confirms.
+`smoker` was searched again (German "Rehrücken smoken", Swedish "rådjursrygg rökt", Polish and Danish
+equivalents) and still returns no citable saddle recipe — as before, that is why it is not registered.
 
 ## Research files by cooking method
 
@@ -194,7 +228,7 @@ retrievable, and reindeer vocabulary is not transferred to rådyr here.
 
 ## Improvement potential
 
-**Reading under the new system: 1183.** Base 3455 minus the reductions this file earns: four finished leaves (grill, pan sear, oven roast, sous vide), 26 verified recipes, groups B and D. The largest remaining reductions are the stubs, the missing culinary groups A and C, and the absence of a second language's behaviour text.
+1407
 
 ### Improvement priorities
 

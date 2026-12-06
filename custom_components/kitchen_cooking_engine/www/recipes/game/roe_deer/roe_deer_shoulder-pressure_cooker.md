@@ -78,68 +78,10 @@ gör det — trycksteget bryner ingenting, det mjukar bara upp.
 5. Release the pressure, open and check the sauce. Insert the probe into the thickest piece: **Pull temperature: not stated by source** — the source gives only the 40 minutes at high pressure and no core figure.
 6. Final serving temperature: **not stated by source**. Serve with the carrots and the sauce.
 
----
-
-### 2. Frédéric — Épaule de chevreuil façon bourguignon au vin blanc (French)
-**Inspired by**: Frédéric, Recettes Cookeo, "Épaule de chevreuil façon bourguignon au vin blanc"; https://recettescookeo.com/recette/epaule-de-chevreuil-facon-bourguignon-au-vin-blanc (fetched 2026-12-06, HTTP 200)
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 45 min under pressure · **Rest**: none stated
-
-*The same idea with white wine: 750 g of shoulder cut into pieces, a stock cube and a little water instead of a long braise, and 45 minutes under pressure.*
-
-**Ingredients**
-- 750 g roe deer shoulder, in pieces
-- 1 onion, sliced
-- 2 garlic cloves
-- 2 carrots, in rounds
-- Button mushrooms
-- 1 stock cube (Kub Or)
-- 25 cl white wine
-- 10 cl water
-- 1 tbsp flour (optional)
-- Salt, pepper
-
-**Method**
-1. Slice the onion finely, crush the garlic and cut the carrots into rounds; clean and slice the mushrooms if needed.
-2. Switch on the browning mode. When it has preheated, soften the onion and garlic until lightly coloured, add the shoulder pieces and brown them on all sides, stirring so the juices catch.
-3. If the sauce is to be bound, sprinkle the flour over the meat and stir it in well.
-4. Add the carrots, mushrooms, crumbled stock cube, white wine and water; season generously and stir until the stock has dissolved.
-5. Close the lid and cook under pressure 45 minutes.
-6. Release the pressure carefully, taste and correct the seasoning. Insert the probe into the largest piece: **Pull temperature: not stated by source** — only the 45 minutes under pressure is given.
-7. Final serving temperature: **not stated by source**. Serve in hot bowls with fresh tagliatelle, steamed potatoes or mash.
 
 ---
 
-### 3. Chef Cookéo — Ragoût de chevreuil au Cookeo (French)
-**Inspired by**: Chef Cookéo, "Ragoût de chevreuil au Cookeo"; https://www.chefcookeo.fr/ragout-de-chevreuil-au-cookeo (fetched 2026-12-06, HTTP 200)
-**Serves**: 4 · **Prep**: 15 min · **Cook**: 35 min under pressure · **Rest**: none
-
-*The shortest of the four: 800 g of shoulder or neck, no wine at all, a vegetable stock and 35 minutes, with potatoes cooked in the same pot.*
-
-**Ingredients**
-- 800 g roe deer (shoulder or neck), in pieces
-- 2 onions, sliced
-- 3 carrots, in rounds
-- 2 potatoes, cubed
-- 2 garlic cloves, chopped
-- 2 tbsp olive oil
-- 1 tbsp flour
-- 1 tsp thyme
-- 1 bay leaf
-- 500 ml vegetable stock (or meat stock without wine)
-- Salt, pepper from the mill
-
-**Method**
-1. In the pot, in browning mode, soften the onions in the olive oil 2–3 minutes.
-2. Add the venison pieces and brown them on all sides.
-3. Stir in the flour to coat the meat, which thickens the sauce naturally.
-4. Add the garlic, carrots, potatoes, thyme and bay leaf; pour in the hot stock and season.
-5. Switch to pressure cooking and run 35 minutes.
-6. At the end, take out the bay leaf and correct the seasoning. Insert the probe into the largest piece: **Pull temperature: not stated by source** — the source trusts the 35 minutes.
-7. Final serving temperature: **not stated by source**. Serve with fresh pasta, polenta or country bread.
-
----
-
-### 4. J. Townsend / Harvesting Nature — Wild Venison Roast, Pressure Cooker Style (American)
+### 2. J. Townsend / Harvesting Nature — Wild Venison Roast, Pressure Cooker Style (American)
 **Inspired by**: Harvesting Nature, "Wild Venison Roast Pressure Cooker Style"; https://harvestingnature.com/2014/09/23/venison-roast (fetched 2026-12-06, HTTP 200)
 **Serves**: 6 · **Prep**: 10 min · **Cook**: 55 min at high pressure · **Rest**: not stated
 
@@ -162,9 +104,10 @@ gör det — trycksteget bryner ingenting, det mjukar bara upp.
 5. Insert the probe into the centre of the roast once it is open: **Pull temperature: not stated by source** — the source gives the 55 minutes and no figure, and advises following beef's pressure-cooking times for venison.
 6. Final serving temperature: **not stated by source**. Slice, or pull it apart with two forks, and spoon the broth over.
 
+
 ---
 
-### 5. Fissler — Rehragout mit Preiselbeerbirnen (German)
+### 3. Fissler — Rehragout mit Preiselbeerbirnen (German)
 **Inspired by**: Fissler, "Rehragout mit Preiselbeerbirnen", recipe blog of the German cookware maker; https://fissler.com/blogs/rezepte/rehragout-mit-preiselbeerbirnen (fetched 2026-12-06, HTTP 200)
 **Serves**: 4 · **Prep**: 1 h 5 min (incl. soaking the ceps and the pear garnish) · **Cook**: 20–25 min at pressure + 6–8 min for the pears · **Rest**: none stated
 
@@ -190,9 +133,10 @@ gör det — trycksteget bryner ingenting, det mjukar bara upp.
 5. Insert the probe into the largest cube once the pot is open: **Pull temperature: not stated by source** — the source gives the 20–25 minutes and no core figure.
 6. Final serving temperature: **not stated by source**. Serve with the pears, the mushrooms fried in butter and the lingonberries.
 
+
 ---
 
-### 6. Helmut Diener — Rehragout mit Steinpilzen aus dem Schnellkochtopf (Austrian)
+### 4. Helmut Diener — Rehragout mit Steinpilzen aus dem Schnellkochtopf (Austrian)
 **Inspired by**: Helmut Diener, Diener.cc (Voitsberg, Styria), "Rehragout mit Steinpilzen aus dem Schnellkochtopf"; https://www.diener.cc/rezepte/rehragout-mit-steinpilzen-aus-dem-schnellkochtopf (fetched 2026-12-06, HTTP 200)
 **Serves**: 4 · **Prep**: not stated · **Cook**: 8–10 min at pressure (level 2) · **Rest**: none stated
 
@@ -216,11 +160,14 @@ gör det — trycksteget bryner ingenting, det mjukar bara upp.
 6. Insert the probe into the largest piece: **Pull temperature: not stated by source** — only the 8–10 minutes at level 2 is given.
 7. Final serving temperature: **not stated by source**. Serve with the usual dumplings or potatoes.
 
+
 ---
 
 ## Temperature evidence — the analysis gate is not met
 
-This leaf holds **six source recipes from four national traditions** (three French, one American, one German, one Austrian), so the collection floor is met in both count and diversity — the gap this leaf carried when it was created is closed. **Groups are still B only**, because every one of those four traditions is Western or Central European; no Nordic, Slavic, Asian, Arabic or African pressure-cooked roe deer shoulder was found. None of the six states a core temperature: a pressure cooker cannot be opened mid-cook, and all six therefore give a time at pressure instead. `## Temperature consensus` cannot open, and there is nothing numeric to put in it.
+This leaf holds **four source recipes from four national traditions** (one French, one American, one German, one Austrian), so the collection floor is met in both count and diversity. **Groups are still B only**, because every one of those four traditions is Western or Central European; no Nordic, Slavic, Asian, Arabic or African pressure-cooked roe deer shoulder was found. None of the four states a core temperature: a pressure cooker cannot be opened mid-cook, and all four therefore give a time at pressure instead. `## Temperature consensus` cannot open, and there is nothing numeric to put in it.
+
+The leaf was at six sources until 2026-12-06 and three of those were French — the Moulinex Cookeo card, a second Cookeo card from recettescookeo.com and a third from chefcookeo.fr. Three publishers of the same French domestic tradition is exactly the duplication the analysis checklist forbids, so the two subsidiary Cookeo cards were removed and the Moulinex card kept as the tradition's representative (it is the appliance maker's own publication and the one the others follow). Their timings are recorded here so the figures stay in the tree: Recettes Cookeo's *épaule façon bourguignon au vin blanc* gives 45 minutes at pressure and Chef Cookéo's *ragoût de chevreuil* gives 35.
 
 | Source | Tradition (group) | Pressure time | Piece | Core temperature given |
 |--------|-------------------|---------------|-------|------------------------|
@@ -267,8 +214,12 @@ gains a weeknight dish and loses the crust, the reduction, and any temperature t
   nothing citable; this pass found the French domestic corpus that the earlier English and German
   searches had missed, and the method is registered on the strength of four fetched recipes.
 - **Extended 2026-12-06 (second pass the same day).** Two German-language cards were added — Fissler
-  (DE) and Diener (AT) — which takes the leaf from four sources in two traditions to six in four. The
+  (DE) and Diener (AT) — which took the leaf from four sources in two traditions to six in four. The
   diversity gap this leaf was created with is closed; the group gap (B only) is not.
+- **Trimmed 2026-12-06 (third pass the same day).** The leaf was one over the 4–6 collection maximum
+  and carried three French cards, which breaks the one-source-per-tradition rule. The two subsidiary
+  Cookeo cards were removed and the Moulinex original kept, so the leaf now holds four sources in four
+  traditions — at the floor, with the same group spread as before.
 - **Searched in-language (2026-12-06):** French (`épaule de chevreuil Cookeo`, `épaule de chevreuil
   cocotte minute`, `ragoût de chevreuil cookeo`), German (`Rehschulter Schnellkochtopf`, `Rehschulter
   Dampfkochtopf`, `Rehschulter Drucktopf`), Austrian, Swedish (`rådjursbog tryckkokare`), Danish
@@ -291,4 +242,4 @@ gains a weeknight dish and loses the crust, the reduction, and any temperature t
   spread does not, and that is the leaf's remaining open gap.
 - **Numeric sources:** 0. **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION GATE MET (6 sources, 4 traditions, Group B only) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06, second pass.
+> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions, Group B only) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06, third pass.

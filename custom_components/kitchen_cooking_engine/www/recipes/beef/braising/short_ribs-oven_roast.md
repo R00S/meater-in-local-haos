@@ -64,23 +64,27 @@ Ugnsrostning löser samma problem som brässeringen men utan gryta: revbenssteke
 
 ---
 
-### 2. Foil-Covered BBQ Short Ribs (inspired by Beckie, Eat Simple Food)
-**Inspired by**: Beckie, eatsimplefood.com/easy-beef-short-ribs/ (fetched 2026-10-27; US, Group B)
-**Serves**: 4 · **Prep**: 5 min · **Cook**: 3 hr 30 min–4 hr · **Rest**: 10 min
+### 2. Oven Baked Beef Ribs in Parchment (inspired by Turkish Style Cooking)
+**Inspired by**: Turkish Style Cooking (kevserinmutfagi.com's English edition), "Oven Baked Beef Ribs", published 2025-06-04; https://turkishstylecooking.com/oven-baked-beef-ribs.html (fetched 2026-12-06, HTTP 200; Turkish, Group C)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 2 hr 30 min–3 hr · **Rest**: not stated
 
 **Ingredients**
-- 8 bone-in beef short ribs
-- 5 g (1 tsp) salt
-- 1 g (¼ tsp) black pepper
-- 80 g (⅓ cup) barbecue sauce
+- 1.5 kg beef ribs (the source's *dana kaburga*)
+- Salt and freshly ground black pepper
+- A few sprigs of fresh rosemary and thyme
+- *To serve*: 600 g potatoes, 1 level tbsp butter, ½ cup milk, 2 cups peas, 1 tsp cornstarch
 
 **Method**
-1. Heat the oven to 275 °F (135 °C).
-2. Salt and pepper the ribs, lay them bone-side down and fat-side up, snuggled together in a baking dish, and cover tightly with two sheets of foil.
-3. Bake 3½–4 hours, until the bone starts to separate from the meat and the meat is fork tender.
-4. Uncover, drain the rendered fat and liquid from the dish, and baste with barbecue sauce.
-5. Broil on low for 2–4 minutes until caramelised, watching closely.
-6. **No internal temperature is published.** Doneness is judged by the meat shrinking away from the bone and by fork tenderness; the page's own instruction is that 3½ hours may be enough but most ovens need 4.
+1. Season the ribs with salt and pepper and lay them inside parchment paper with the rosemary and thyme.
+2. Seal the parchment tightly, so that no air can get in — the source is explicit that escaping steam is what makes the meat tough.
+3. Bake in an oven preheated to **190 °C (375 °F) for 2½–3 hours**.
+4. Mash the boiled potatoes with the butter and milk; boil the peas.
+5. Lift the ribs onto the mash and spoon the peas over.
+6. Thicken the juices left in the parcel with the cornstarch and drizzle the sauce over the meat.
+7. **No internal temperature is published.** The source's controls are the sealed parcel, the 190 °C oven and the 2½–3-hour window; the finished rib is judged by how easily it comes away from the bone.
+8. *Final serving temperature: **not stated by source**.*
+
+Note on the oven figure: 190 °C is the hottest setting in this leaf by 50 °C, and it works because the parchment parcel is a steam environment — the same trick as the covered pan and the foil, arrived at from a kitchen with no barbecue tradition. It is recorded as that, not as a disagreement with the 120–140 °C records.
 
 ---
 
@@ -177,17 +181,18 @@ Ugnsrostning löser samma problem som brässeringen men utan gryta: revbenssteke
 | Tradition | Source | Oven | Published internal target | Oven-to-plate strategy |
 |---|---|---|---|---|
 | US (Texas) | 44 Farms / 44steaks.com | 275 °F → 425 °F | **200–205 °F (93–96 °C)** | covered roast, uncovered crust |
-| US (home cooking) | Beckie / Eat Simple Food | 275 °F | none published | covered roast, broiled glaze |
+| Turkish | Turkish Style Cooking | 190 °C, parchment-sealed | none published | sealed parchment parcel, pan-juice sauce |
 | German | Die Frau am Grill | 120 °C | **90 °C (194 °F)** | roast on rack, glazed at 120 °C |
 | Ukrainian | NV.ua | 140 °C | **≥90 °C (194 °F)**; 87 °C named as collagen melt point | sauce layers, 30-minute finish |
 | Italian | Smeg | 135 °C → 250 °C | none published | baking-paper cover, turbo finish |
 | Japanese | ちっと / Cookpad Japan | ~200 °C, covered | none published | foil-covered roast, single turn, 1 h |
 
-Five of the six sources are Group B (US ×2, German, Italian), one is Group D (Ukrainian) and — since the
-Japanese record was added 2026-11-01 — one is Group A. **This leaf remains below the distinct-tradition
-gate and stays marked partial rather than conformant**, for a reason worth naming precisely: the US pair is
-the same tradition twice, and the Japanese source is non-numeric, so it widens the diversity without
-widening the range. The obvious missing record is a Chinese oven rib, and Group C is absent entirely.
+**Six sources, six traditions, four groups.** Group B supplies the US, German and Italian records, Group D
+the Ukrainian one, Group A the Japanese one and Group C the Turkish one added on 2026-12-06 — the record
+that closed the gate, because the leaf's defect was never a shortage of sources but a shortage of
+traditions: the two American cards were the same tradition twice. The weaker of those two, a foil-covered
+275 °F home recipe with no published number, was removed rather than the numeric one, so the leaf lost no
+figure and gained a group. Three sources publish an internal target and all three land at 90–96 °C.
 
 The published numbers cluster tightly at **90–96 °C (194–205 °F)** — the same band as the braise leaf,
 which is the useful finding of this pass: the method changes the oven air temperature by 15–100 °C and the
@@ -204,13 +209,16 @@ built separately, because there is no liquid for the meat to exchange with.
 
 ## Summary
 
-Six oven-roasted short rib records were fetched: two American, one German, one Ukrainian, one Italian and one
-Japanese. Four publish an internal temperature and all four land at 90–96 °C, identical to the braise leaf's
-band, and one of them states the 87 °C collagen-melt point explicitly. The Japanese record states none and
-judges doneness by cutting a piece off and eating it. The leaf is marked partial because the two American
-records are the same tradition twice — the one gate the six sources still cannot clear.
+Six oven-roasted short rib records were fetched: one American, one German, one Italian, one Ukrainian, one
+Japanese and one Turkish — six traditions across all four culinary groups. Three publish an internal
+temperature and all three land at 90–96 °C, identical to the braise leaf's band, and one of them states the
+87 °C collagen-melt point explicitly; the other three judge the rib by the bone, by a fork or by cutting a
+piece off and eating it. The oven settings run from 120 °C to 190 °C and the times from one hour to five,
+and neither variable moves the target — which is the finding the leaf now has the diversity to state.
 
-> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Six sources, four with numbers, but the
-> distinct-tradition gate is not met: US ×2, German, Italian (Group B), Ukrainian (Group D) and Japanese
-> (Group A) leave one duplicate tradition standing and no Group C record at all. Naming the gap is the
-> point; padding the leaf with a third American blog would not close it.
+> ✅ **CONFORMS TO TOR** — verified 2026-12-06. Six source recipes in six distinct traditions (US, German,
+> Italian, Ukrainian, Japanese, Turkish) covering all four culinary groups, each with full ingredient
+> quantities and numbered steps, three of them with a stated internal target clustering at 90–96 °C. The
+> duplicate American record that blocked this gate was replaced by the Turkish one; no section is missing
+> and no figure was invented to fill the Turkish or Japanese gaps, which say plainly that their sources
+> publish none.

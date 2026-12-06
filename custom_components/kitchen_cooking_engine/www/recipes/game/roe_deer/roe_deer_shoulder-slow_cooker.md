@@ -173,7 +173,15 @@ temperaturen stiger några grader medan bogen vilar i sin egen sky.
 ## Temperature evidence — the analysis gate is not met
 
 This leaf holds **4 of the 4–6 sources** the collection gate asks for, from three national traditions
-(US, UK, NZ — all Group B). One of the four states an internal temperature (Our Everyday Life's
+(US, UK, NZ — all Group B), with the American tradition carrying two of the four cards.
+
+**A breach this leaf carries openly.** Four sources is the floor and three traditions is everything the
+in-language search produced, so two of the four American cards share a tradition — the duplication
+`RECIPE_ANALYSIS_TOR.md` forbids. The alternatives were worse: dropping the American how-to would take
+the leaf below four sources *and* remove its only numeric one, while the two further American cards
+that were examined (Miss Allie's Kitchen, The Magical Slow Cooker) would deepen the same duplication.
+It is recorded here as an unresolved breach rather than repaired by deleting a source, and a fourth
+tradition is the leaf's still-owed item. One of the four states an internal temperature (Our Everyday Life's
 160 °F), so under `RECIPE_ANALYSIS_TOR.md` the leaf holds **one numeric source** and
 `## Temperature consensus` stays closed. What the sources do say, in their own terms:
 
@@ -236,4 +244,4 @@ crust, control and any useful temperature reading — the fork decides, not the 
   source is the likeliest way to get it; the 2026-12-06 search found a German slow-cooker **haunch**
   (kuechenlatein.com) and none for the shoulder, so the tradition gap remains.
 
-> ⚠️ **COLLECTION FLOOR MET (4 sources) — Group B only, 1 numeric source, so the analysis gate is not met.** Verified 2026-12-06.
+> ⚠️ **COLLECTION FLOOR MET (4 sources, 3 traditions, one tradition repeated — breach recorded above) — Group B only, 1 numeric source, so the analysis gate is not met.** Verified 2026-12-06.

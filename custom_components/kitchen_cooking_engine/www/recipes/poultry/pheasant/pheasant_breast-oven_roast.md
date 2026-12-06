@@ -32,9 +32,12 @@ the oven stage is short — 4–15 minutes depending on the temperature — and 
 juicy breast and a dry one is two or three degrees at the pull.
 
 The wrap is not decoration. Pheasant skin is thin, tears easily and carries little fat, so bacon or ham
-does the basting. Every Swedish and German recipe below wraps the breast; the British BBC recipe wraps
-in pancetta; only the plain oven versions rely on butter alone. Carry-over is 2–3 °C on a wrapped
-breast, and the rest is 5–10 minutes, skin-side up so the crust does not steam.
+does the basting. Three of the four sources below wrap the breast — the Austrian in bacon, the German in
+Serrano ham and the British in pancetta — while the Swedish card browns it in butter and roasts it bare,
+and the Austrian author warns from experience that a hotter oven than his own dries the meat out.
+Carry-over is 2–3 °C on a wrapped breast, and the rest is 5–10 minutes, skin-side up so the crust does
+not steam; the Austrian card rests ten to twenty minutes and then re-sears the breast in foaming butter
+so that it comes to the table at what the source calls "the right serving temperature".
 
 ## Styckesprofil
 
@@ -45,9 +48,12 @@ så ugnssteget är kort — fyra till femton minuter beroende på temperatur —
 och torrt bröst är två eller tre grader vid uttaget.
 
 Inlindningen är inte dekoration. Fasanskinnet är tunt, spricker lätt och bär lite fett, så bacon eller
-skinka sköter ösningen. Alla svenska och tyska recept nedan lindar in bröstet, det brittiska BBC-receptet
-använder pancetta, och bara de enkla ugnsvarianterna förlitar sig på enbart smör. Eftervärmningen i ett
-inlindat bröst är 2–3 grader, och vilan är 5–10 minuter med skinnsidan upp så att skorpan inte ångas.
+skinka sköter ösningen. Tre av de fyra källorna nedan lindar in bröstet — den österrikiska i bacon, den
+tyska i serranoskinka och den brittiska i pancetta — medan det svenska receptet bryner det i smör och
+steker det bart, och den österrikiska författaren varnar själv för att en varmare ugn torkar ut köttet.
+Eftervärmningen i ett inlindat bröst är 2–3 grader, och vilan är 5–10 minuter med skinnsidan upp så att
+skorpan inte ångas; det österrikiska kortet vilar tio till tjugo minuter och bryner sedan bröstet en gång
+till i skummande smör så att det kommer till bords vid det som källan kallar rätt serveringstemperatur.
 
 ## Source recipes
 
@@ -71,27 +77,26 @@ inlindat bröst är 2–3 grader, och vilan är 5–10 minuter med skinnsidan up
 
 ---
 
-### 2. Fasan i pancetta med italiensk potatispuré (inspired by Catarina Bennetoft, Jakt & Jägare)
-**Inspired by**: Catarina Bennetoft, Jakt & Jägare; https://www.jaktojagare.se/mat/fasan-i-pancetta-med-italiensk-potatispure (fetched 2026-12-04)
-**Serves**: 4 · **Prep**: 20 min · **Cook**: 10 min
+### 2. feinste Fasanenbrust im Speckmantel (Rupert J. Pferzinger, OÖ Landesjagdverband, Austria)
+**Inspired by**: Rupert J. Pferzinger, Schlosskoch des OÖ Landesjagdverbandes, "feinste Fasanenbrust im Speckmantel"; https://www.ooeljv.at/home/rund-um-die-jagd/wildbret-rezepte/rezepte-von-fasan-rebhuhn/fasan-im-speckmantel (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: about 30 min · **Cook**: about 20 min at 90 °C fan · **Rest**: 10–20 min
+
+*The Austrian hunting-kitchen version, and the lowest core temperature in the whole cut: a bacon-wrapped breast cooked at 90 °C fan to 50 °C, rested on the counter, then seared again in foaming butter just before serving.*
 
 **Ingredients**
-- 4 pheasant breasts, about 600 g
-- 8 slices pancetta or bacon, about 100 g
-- 2 pinches salt, 2 pinches freshly ground black pepper
-- 1 tbsp butter + 1 tbsp olive oil
-- *Wine sauce*: 1 shallot, 1 garlic clove, 1 tsp tomato purée, 1 tbsp butter, 2 dl white wine, 3 dl chicken stock, salt, pepper, 1 tbsp cornflour + water
-- *Potato purée*: 800 g firm potatoes, 75 g room-temperature butter, ½ dl olive oil, 1 dl grated parmesan, zest of 1 lemon, 2 artichoke bottoms, 1 dl chives, 1 dl basil, ½ tsp salt, 2 pinches pepper
+- 4 large or 8 small pheasant breasts
+- Thin slices of belly bacon, as needed; salt, pepper, butter, thyme
+- *Porcini filling*: 250 g porcini, 1 onion, butter, parsley, salt, pepper, 250 g cream cheese, 2 egg yolks
+- *Porcini–potato buchteln*: 250 g cooked floury potatoes, 250 g coarse wheat flour, 50 g butter, 1 packet dried yeast, 2 egg yolks, 200 ml lukewarm milk
+- *Port shallots*: 500 g shallots, 250 ml red wine, 250 ml red port, 250 ml dark balsamic vinegar, 250 g sugar, salt, pepper, thyme, juniper
+- *Game sauce* from the carcasses, soup vegetables, red wine and red port
 
 **Method**
-1. Heat the oven to 150 °C.
-2. Season the breasts all round, wrap them in pancetta or bacon and pin with toothpicks.
-3. Brown them all over in butter and oil over medium-high heat.
-4. Put them in an ovenproof dish, insert a thermometer and finish in the oven about 10 minutes. **Pull at 63–65 °C.** Then rest.
-5. Make the wine sauce from the shallot, garlic, tomato purée, wine and stock, finished with cornflour.
-6. Serve on the parmesan and artichoke purée with the jus. Final serving temperature: **not stated by source** — the source gives the pull only.
-
-*The magazine's own line on the cut: "The pheasant has a reputation for drying out, but if it is cooked carefully wrapped in pancetta or bacon the juiciness is kept."*
+1. Take the meat out of the refrigerator at least an hour before cooking.
+2. Season the breasts hard, wrap them firmly in the bacon and sear them on all sides.
+3. Cook them in a **90 °C fan** oven. **Pull at 50 °C** (122 °F) — the source calls this core "medium-well" and adds that at higher temperatures the meat becomes dry.
+4. Rest 10–20 minutes at room temperature, lightly covered. Keep them warm and, just before serving, sear them again briefly in foaming butter with thyme so that the meat regains its texture and reaches "the right serving temperature"; it should still be delicately pink inside. Final serving temperature: **not stated by source** — the re-sear is described as restoring the serving temperature but no figure is given.
+5. Serve with the porcini buchteln, the port shallots and the game sauce.
 
 ---
 
@@ -140,34 +145,46 @@ inlindat bröst är 2–3 grader, och vilan är 5–10 minuter med skinnsidan up
 
 ## Temperature evidence — the analysis gate is not met
 
-This leaf holds **four source recipes from four traditions** (Swedish ×2, German, British), so the
-collection gate is satisfied. The analysis gate is not: **no source states both a bolded pull
+This leaf holds **four source recipes from four traditions** (Swedish, Austrian, German, British), so
+the collection gate is satisfied. The analysis gate is not: **no source states both a bolded pull
 temperature and a numeric final serving temperature** — three give a pull and the German card gives no
 figure at all — so a `## Temperature consensus` table cannot be opened over three numeric sources.
 
 | Source | Country | Figure the source states | Oven |
 |---|---|---|---|
 | Tasteline | SE | pull 70 °C | 150 °C, 15 min |
-| Jakt & Jägare | SE | pull 63–65 °C | 150 °C, about 10 min |
+| OÖ LJV, Pferzinger | AT | pull 50 °C, called "medium-well" by the source | 90 °C fan, then re-seared |
 | BBC Food, Rick Stein | UK | pull 63 °C | 180 °C, 4–5 min after searing |
 | Chefkoch (Serrano) | DE | none | 200 °C, 3–5 min after searing |
 
-Read against the cut's bands the pulls land at `medium` for the magazine and the BBC (63–65 °C) and at
-`medium_well` for Tasteline (70 °C); the German restaurant card is cooked by time and feel. The spread
+Read against the cut's bands the pulls span from `medium` at the BBC's 63 °C through the German card's
+time-and-feel method to Tasteline's 70 °C (`medium_well`), with the Austrian 50 °C sitting below the
+cut's `medium` band even though the source itself calls it medium-well — a reminder that a hunting
+association and this catalogue are measuring the same bird against different expectations. The spread
 is not a disagreement about technique — all four sear first and finish hot under a wrap — but about how
-far the cook is willing to push the centre while the bacon or ham browns.
+far the cook is willing to push the centre while the bacon or ham browns, and how long the breast is
+allowed to rest before it goes back into the pan.
 
 ## Collection status and search log
 
-- **Re-checked 2026-12-06.** The four sources were fetched on 2026-12-04 and are unchanged; the section
-  that called itself `## Temperature consensus` was converted to the evidence table above, because none
-  of the sources states both a pull temperature and a numeric serving temperature.
+- **Re-checked and rebuilt 2026-12-06.** Three sources were fetched on 2026-12-04 and are unchanged;
+  the section that called itself `## Temperature consensus` was converted to the evidence table above,
+  because none of the sources states both a pull temperature and a numeric serving temperature.
+- **Austrian source added, Swedish duplicate removed (2026-12-06).** The leaf held **two Swedish
+  sources** (Tasteline and Jakt & Jägare, both 150 °C oven, both wrapped), which the source-selection
+  gate forbids: no two sources in a leaf may share a national or regional tradition. The Austrian
+  hunting association's card was fetched today and replaces the magazine, so the leaf now holds four
+  sources in four traditions (SE, AT, DE, UK). Jakt & Jägare's 63–65 °C pull is not lost to the project
+  — the cut file still cites it in its prominent recipes and in its behaviour table — but the leaf
+  itself has to hold one source per tradition, and Tasteline's 70 °C is the figure that widens this
+  leaf's range.
 - **Searched in-language for a fifth tradition (2026-12-06):** Danish (`fasanbryst i ovn`), Dutch
   (`fazantenborst oven`), Italian (`petto di fagiano al forno`). The Danish and Italian cards read were
   wrapped-in-bacon oven roasts already represented by the Swedish and German sources, so they were not
   added rather than padded in.
-- **Culinary groups represented**: B (German, British) and D (Swedish). **Groups A and C are empty**;
-  no East Asian or North African oven-roasted pheasant breast card was found.
+- **Culinary groups represented**: B (Austrian, German, British) and D (Swedish, Austrian). **Groups A
+  and C are empty**; no East Asian or North African oven-roasted pheasant breast card was found, and the
+  Chinese and Turkish searches are logged above rather than assumed.
 - **Numeric sources:** 0. **No `## Temperature consensus` is opened.**
 
 > ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.

@@ -58,8 +58,8 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 991
-cooking_methods_researched: 1 # Surveyed 2026-12-05 and again 2026-12-06 in English, French, Danish, Norwegian, Swedish, Turkish, Moroccan French, Hindi/Urdu, Tamil and Georgian. Five methods registered with a leaf each (braise, grill, oven_roast, pan_sear, sous_vide). Confirmed but unregistered: charcoal/braai (South African braai culture; no fetched recipe), and pressure-cooking, which is stored inside the braise leaf because both Indian sources use a pressure cooker for the chop rather than as a separate method.
+improvement_potential: 1271
+cooking_methods_researched: 1 # Surveyed 2026-12-05, again 2026-12-06, and a third time 2026-12-06 in English, French, Danish, Norwegian, Swedish, Turkish, Moroccan French, Hindi/Urdu, Tamil, Georgian, Finnish, Russian and Icelandic. Five methods registered with a leaf each (braise, grill, oven_roast, pan_sear, sous_vide); the third pass added no method, only sources: a Swedish industry card in pan_sear and an Italian card in oven_roast. Confirmed but unregistered: charcoal/braai (South African braai culture; no fetched recipe), and pressure-cooking, which is stored inside the braise leaf because both Indian sources use a pressure cooker for the chop rather than as a separate method. Swedish *bräsera* is confirmed for this cut by Svenskt Kött's cutting page ("kan även bräseras i vin") but no published Swedish braised-chop recipe exists in what those searches returned, so the braise leaf's Group D row stays open.
 quality_assessed: 2026-12-05
 rest_time_min: 5
 rest_time_max: 10
@@ -108,9 +108,9 @@ dressing — the pan method the cut's British tradition keeps.
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Pan Sear | `mutton_chop-pan_sear.md` | 4 sources — GB, AU, IN (Tamil Nadu), NO; groups A, B, D; no numeric source |
+| Pan Sear | `mutton_chop-pan_sear.md` | 5 sources — GB, AU, IN (Tamil Nadu), NO, SE; groups A, B, D; one numeric source (the Australian table); the Swedish card adds the publisher's cut-temperature convention, not a figure of its own |
 | Grill | `mutton_chop-grill.md` | 5 sources — LK (Sri Lankan Tamil), US, MA, DK, NO; groups A, B, C, D; no numeric source |
-| Oven Roast | `mutton_chop-oven_roast.md` | 4 sources — US, TR, SE, IN; groups A, B, C, D; 1 numeric source |
+| Oven Roast | `mutton_chop-oven_roast.md` | 5 sources — US, TR, SE, IN, IT; groups A, B, C, D; 1 numeric source (pull-and-served pair) |
 | Braise | `mutton_chop-braise.md` | 4 sources — IN (Mughlai), PK, IE, MA; groups A, B, C; Group D still absent, no numeric source |
 | Sous Vide | `mutton_chop-sous_vide.md` | 4 sources — US, FR, GB, DK; groups B, D; no numeric source (a bath is not a pull-and-served pair) |
 
@@ -120,6 +120,7 @@ dressing — the pan method the cut's British tradition keeps.
 |-------|-------------------|------|----------------------------|--------|
 | B | English / Britain | mutton chop | BBC Food, Matt Tebbutt: "French-trimmed mutton loin chops, taken from the rack", fried 3–4 minutes a side to medium | this cut |
 | B | English / America | mutton chop | Food52, Tom Mylan: "a mutton or lamb saddle chop as long as it is wide", the New York steakhouse presentation | named comparator |
+| D | Swedish | lammkotlett; *parkotlett* (the double chop) | Svenskt Kött's cutting detail: "På lammets rygg sitter den så kallade lammsadeln … När kotlettraden skivas rakt över får vi lammkotletter, vilka består av filé med ben" — the chop of the same position, cut from a lamb, and named as an anatomy term rather than a dish (read 2026-12-06) | named comparator |
 | D | Norwegian | lammekotelett | MatPrat's own recipe asks for "8 stk. doble lammekotelett" for four portions and links the term to its cutting guide under *lammesadel* (lamb saddle) — the chop of the same position, cut for a younger animal (read 2026-12-06) | named comparator |
 | D | Danish | lammekotelet | Madens Verden, FAQ: "Lammekoteletter sidder på ryggen af lammet … de skæres typisk fra sadelstykket … nemlig rygkoteletter og koteletter af lammekam" (read 2026-12-06) | comparator |
 | D | Danish | lammekotelet | Lurpak recipe title "Lammekoteletter", chops about 2.5 cm thick fried 3 minutes a side until pink in the middle | comparator |
@@ -130,12 +131,28 @@ The index is the search key for the next pass, not a claim of anatomical equival
 
 ## Improvement potential
 
-991
+1271
 
 ### Improvement priorities
 
-1. **No leaf holds three numeric sources**, so no temperature consensus table can be opened on this cut. What the leaves need is a tradition whose recipe states both a pull and a rested serving temperature; five of the six traditions fetched so far state one or the other, never both.
-2. **Group D in the braise leaf is the thinnest row left.** Danish and Norwegian braised chops are published as oven bakes with vegetables, and the one covered-pot Nordic card that was fetchable sits on an anonymous community site, which the source rules exclude. A Swedish or Norwegian printed chop braise would close it.
+1. **No leaf holds three numeric sources**, so no temperature consensus table can be opened on this
+   cut. What the leaves need is a tradition whose recipe states both a pull and a rested serving
+   temperature; of the twelve traditions now fetched across the five leaves, exactly one (the
+   American steakhouse card in `oven_roast`, 120 → 132 °F) states both. The French-language
+   candidates found in the 2026-12-06 pass were a rack rather than a chop (Viande Suisse, 54 →
+   60 °C), an unattributed site with the right numbers (recettescarnees.com, 57 → 60 °C — rejected
+   because nobody is named behind it) and a magazine recipe with no figure at all (Cuisine
+   Actuelle). A named French or Swiss **chop** card carrying both figures is the highest-value
+   document this cut could gain, and it is a specific enough target to search for again.
+2. **Group D in the braise leaf is the thinnest row left, and three more languages have now been
+   tried for it.** Danish and Norwegian braised chops are published as oven bakes with vegetables;
+   the one covered-pot Nordic card that was fetchable sits on an anonymous community site, which
+   the source rules exclude. The 2026-12-06 pass added Finnish (Yhteishyvä's *Karitsanpotkat
+   padassa*, Maku's *Haudutetut karitsanpotkat* — both **shanks**), Russian (arborio.ru's braised
+   **ribs**, gastronom.ru's Uzbek kazan-kabob of rib meat, vkusnyblog's **shanks**) and Icelandic
+   searches, and every one of them braises a different piece of the animal. Svenskt Kött confirms
+   in print that this cut *can* be braised in wine, which makes the gap a publishing gap rather
+   than a culinary one: the tradition braises the chop, it just does not put it on a recipe page.
 3. **Confirmed but unregistered: charcoal/braai chop.** South African braai culture is documented in editorial surveys but no fetched recipe exists yet; a real one would add Group C to the grill leaf and settle whether `charcoal_grill` deserves its own method rather than being stored under `grill`.
 4. **Pressure-cooked chop is stored inside the braise leaf**, not as its own method: both Indian sources reach the braise by pressure cooker, and a separate leaf would have to draw four sources from one national tradition.
 5. The Swedish profile states no degree, which is correct: no fetched source gives a Swedish recommendation for mutton, and the frontmatter's USDA values are not Swedish figures.

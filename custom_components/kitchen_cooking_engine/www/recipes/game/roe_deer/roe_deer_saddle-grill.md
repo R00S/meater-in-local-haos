@@ -90,6 +90,7 @@ bryns i stället för att ångas.
 
 *The source's own warning: "roe deer loin becomes dry already at 62 °C. Never go above 58 °C."*
 
+
 ---
 
 ### 2. Rehrücken vom Grill, rosa mit Kräuterbutter (inspired by WEIDEWILD)
@@ -122,29 +123,10 @@ bryns i stället för att ångas.
 
 *Sous-vide variant on the same page: 56 °C for one hour in the bag, then 30 seconds per side on a blazing grill for the crust.*
 
----
-
-### 3. Gegrillter Rehrücken auf Auberginen (inspired by JustWild)
-**Inspired by**: JustWild; https://justwild.de/gegrillter-rehruecken-auf-auberginen (fetched 2026-12-04)
-**Serves**: not stated on the page · **Prep**: 10 min · **Cook**: 10 min
-
-**Ingredients**
-- 1 Rehrücken
-- 1 aubergine
-- 1–2 garlic cloves
-- Olive oil
-- Salt, pepper
-
-**Method**
-1. Take the meat out of the fridge at least an hour before grilling and rub it with olive oil and a little salt just before it goes on.
-2. Slice the aubergine 0.5 cm thick, oil generously and grill over high direct heat, turning once; brush the layers with garlic oil.
-3. Grill the saddle briefly on both sides over direct heat, then finish in the indirect zone with a thermometer in the thickest part.
-4. **Pull at 48–50 °C** — the page's target is "a core temperature of at most 54 °C", and it says to take the meat off at 48–50 °C and let it rest.
-5. Rest a few minutes, slice into tranches onto the aubergine and finish with fleur de sel.
 
 ---
 
-### 4. Reh Rücken (inspired by Grillschule Adi Matzek)
+### 3. Reh Rücken (inspired by Grillschule Adi Matzek)
 **Inspired by**: Grillschule; https://grillschule.at/rezepte/reh-ruecken (fetched 2026-12-04)
 **Serves**: 4 · **Prep**: 5 min · **Cook**: 6 min
 
@@ -163,59 +145,26 @@ bryns i stället för att ångas.
 5. Bring the meat to **50–55 °C** with a thermometer, then wrap it in foil lined with baking paper and let it carry over to **at most 60 °C**.
 6. Cut into large pieces and serve.
 
----
-
-### 5. Rehrücken mit Gin-Marinade im Pancakemantel (inspired by SizzleBrothers)
-**Inspired by**: SizzleBrothers; https://sizzlebrothers.de/blogs/rezepte/rehruecken-grillen (fetched 2026-12-04)
-**Serves**: 2 · **Prep**: 10 min · **Cook**: 20 min
-
-**Ingredients**
-- 200–300 g Rehrücken
-- 1–2 pancakes
-- 150 g Leberkäsebrät
-- 5 tbsp gin
-- 1 organic orange
-- 4 tbsp honey
-- 1 handful flaked almonds
-- Freshly ground pepper
-- 1 tsp seasoned salt
-
-**Method**
-1. Simmer the gin with a little water, honey, seasoned salt, pepper and the zest and juice of half the orange for 3–4 minutes to make the gin marinade.
-2. Heat the grill to about 250–300 °C at the grate. Toast the almonds in a dry cast-iron pan for no more than 3 minutes.
-3. Grill the saddle about 4 minutes per side, brushing with the gin marinade.
-4. **Take it off at 50–53 °C.**
-5. Spread the Leberkäsebrät about 4 mm thick on the pancakes, add the almonds and roll them around the loin; pin with toothpicks.
-6. Finish about 8 minutes indirect at about 200 °C until the core reads **58–60 °C**. The page's own scale: medium-rare 50 °C, medium 56–60 °C.
 
 ---
 
-### 6. Gegrillter Rehrücken mit Rotwein-Marinade (inspired by eat.de)
-**Inspired by**: eat.de; https://eat.de/rezept/gegrillter-rehruecken (fetched 2026-12-04)
-**Serves**: 4 · **Prep**: 15 min + 12 h marinade · **Cook**: 20 min
+### 4. Jægerindens grillet dyreryg i mørk øl (inspired by Gastromand)
+**Inspired by**: Gastromand.dk, "Jægerindens grillet dyreryg i mørk øl", 2 October 2019; https://gastromand.dk/grillet-dyreryg/ (fetched 2026-12-06)
+**Serves**: 4 · **Prep**: 20 min + 6 h in the marinade · **Cook**: about 8 min on the grill, 15 min rest
 
 **Ingredients**
-- 1000 g Rehrücken
-- 5 juniper berries
-- 2 allspice berries
-- 1 tsp whole black pepper
-- 2 garlic cloves
-- 200 g onions
-- 2 marjoram sprigs
-- 1 organic lemon
-- 400 ml dry red wine
-- 2 tbsp olive oil
-- Salt
+- 1 dyreryg (a roe deer back, i.e. the saddle)
+- 1 dl olive oil, 3 dl dark beer, 2 crushed garlic cloves
+- Fresh thyme, 1 tbsp of a crushed mixture of juniper, chilli and dried thyme
+- Salt, pepper, butter
 
 **Method**
-1. Trim sinews and fat from the saddle.
-2. Toast the juniper, allspice and pepper for 3–5 minutes, cool and crush.
-3. Chop the garlic and onion, pick the marjoram over the meat, grate the lemon zest, add the wine and oil and marinate the saddle overnight.
-4. Pat dry and heat the grill to 250 °C.
-5. Salt one side and grill direct 6–7 minutes; turn, salt and grill 6–7 minutes more.
-6. Cover the grill, reduce to 180 °C and finish 3–5 minutes.
-
-*This page gives no internal figure; its editor reply to readers says the sure method is to watch the core temperature. It is included because the marinade and the two-stage grill are the German home method, but it carries no temperature evidence.*
+1. Trim the back and take off the silver skin.
+2. Whisk the garlic, spices, thyme, oil and beer into a marinade and leave the back in it, covered, in the fridge — the source's own was left 6 hours.
+3. **Grill 4 minutes on each side** over a hot grill, then wrap the back in foil and a tea towel.
+4. Rest **15 minutes** before carving and serving.
+5. The same page gives an oven route as well: a 200 °C oven, a very hot buttered pan, 15 seconds per side for a light crust, then 10 minutes in an ovenproof dish, wrapped and rested 15 minutes.
+6. **Pull at 55 °C (131 °F)** — the writer says she does not use a thermometer herself ("jeg benytter ikke termometer, og har indtil videre været heldig"), and then states the figure for anyone who does: "tag dyreryggen ud ved en kernetemperatur på 55 ℃". It is a pull, with the 15-minute rest carrying it further; no served figure is given.
 
 ---
 
@@ -225,13 +174,23 @@ bryns i stället för att ångas.
 |---|---|---|---|
 | Tendy | SE | 55 °C, never above 58 °C | 250–300 °C direct, then indirect |
 | WEIDEWILD | DE | 54–56 °C | 230–250 °C, direct then indirect |
-| JustWild | DE | off at 48–50 °C, max 54 °C | Direct then indirect |
 | Grillschule | AT | 50–55 °C, max 60 °C after carry-over | 180 °C direct, 120 °C indirect |
-| SizzleBrothers | DE | off at 50–53 °C, served 58–60 °C | 250–300 °C direct, 200 °C indirect |
-| eat.de | DE | no figure given | 250 °C direct, 180 °C indirect |
+| Gastromand | DK | 55 °C | Hot grill, 4 min per side, 15 min rest |
 
-**Consensus pull**: 50–56 °C, with the German and Austrian sources pulling earlier than the Swedish
-one because they build in a longer carry-over under foil. None of the grill sources goes above 58 °C
-at the pull, and the Swedish page states the reason plainly: roe deer loin is dry at 62 °C.
+**Consensus pull**: 50–56 °C, from four sources in four traditions (Sweden, Germany, Austria, Denmark),
+all four of them numeric. The German and Austrian pages pull earlier than the Swedish and Danish ones
+because they build in a longer, hotter carry-over: the Germans finish indirect at 200 °C and wrap, and
+the Austrian school expects up to five degrees after the meat leaves the grill. None of the four goes
+above 58 °C at the pull, and the Swedish page states the reason plainly: roe deer loin is dry at 62 °C.
+The Danish card is the leaf's first Group D source outside Sweden, and it agrees with the Swedish one on
+the figure (55 °C) while disagreeing on the rest — fifteen minutes wrapped in foil and a tea towel,
+where the Swedish page rests eight to ten under loose foil.
+
+**Repair, 2026-12-06.** This leaf held six sources, four of them German, which breaks the rule that no
+two sources share a national tradition. Three German cards were removed — JustWild, SizzleBrothers and
+eat.de — and the Danish Gastromand card replaced them, leaving four sources in four traditions. Their
+figures are recorded here so the numbers are not lost from the tree: JustWild pulled at 48–50 °C with a
+stated maximum of 54 °C, SizzleBrothers pulled at 50–53 °C and served 58–60 °C, and eat.de gave no
+internal figure at all, relying on its editor's advice to watch the core.
 
 **Representative coding value**: 54 °C, medium-rare after a 3 °C carry-over.

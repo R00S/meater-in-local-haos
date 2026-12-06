@@ -26,8 +26,8 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 1070
-cooking_methods_researched: 1 # Surveyed 2026-12-06 in Swedish, Danish, Turkish, Italian, British, American, Canadian, Australian and (second pass) Chinese and Taiwanese sources. Five methods registered with a leaf each: air_fryer (added this pass, four American sources, single tradition — diversity gate not met and stated in the leaf), braise, grill, oven_bake, pan_fry. Group A is now represented in the braise leaf by a Taiwanese card. Searched and not registered: slow_cooker and pressure_cooker (turkey chili is a one-pot bean dish rather than a cook of this cut), steam (the Chinese-language *火鸡肉包子* steamed bun exists but is a single Group A source and was not fetched to leaf level), poach, confit and deep_fry (no source read; deep_fry has no slug in the tree).
+improvement_potential: 1214
+cooking_methods_researched: 1 # Surveyed 2026-12-06 in Swedish, Danish, Turkish, Italian, British, American, Canadian, Australian and Chinese (both character sets), and re-surveyed on the same date for the Group A gap. Five methods registered with a leaf each: air_fryer (four American cards plus, from the second pass, a British one — the one-source-per-tradition breach is stated in the leaf, not hidden), braise, grill, oven_bake (its Group A row was closed by a Chinese-language Lee Kum Kee card), pan_fry. Searched and not registered: slow_cooker and pressure_cooker (turkey chili is a one-pot bean dish rather than a cook of this cut), steam (the Chinese-language *火鸡肉包子* steamed bun exists but is a single Group A source and was not fetched to leaf level), poach, confit and deep_fry (no source read; deep_fry has no slug in the tree).
 quality_assessed: 2026-12-06
 rest_time_min: 2
 rest_time_max: 3
@@ -56,6 +56,7 @@ Kalkonfärs mals av mörkt kött, vitt kött eller en blandning, och blandningen
 | B | American English | ground turkey; *93/7 lean ground turkey* (lean/fat ratio) | Once Upon a Chef: "1¼ lb 93% lean ground turkey" | this cut |
 | C | Turkish | hindi (the bird); *hindi göğüs* (breast, ground in the recipe) | Yemek.com: "500 gram hindi göğüs … Kıyma haline gelen hindi eti" — the bird and the breast, not a mince term | comparator |
 | A | Chinese (Taiwan) | 火鸡肉绞肉 (ground turkey mince) | Cookpad 台灣, *萝卜炖·火鸡肉丸* by 一安妈妈的乡间厨房, ingredient list: "火 鸡肉绞肉 450克" — the mince term itself | this cut |
+| A | Chinese (traditional characters, HK/US) | 火雞肉末 (ground turkey mince) | Lee Kum Kee USA, *火雞肉丸*: "火雞肉末 1 磅" — the same mince under its traditional-character form, which is the form a Hong Kong or Taiwanese cook would search with | this cut |
 
 The Italian (*tacchino macinato*), German (*Putenhackfleisch*), Danish (*hakket kalkunkød*)
 and Norwegian names are **not** recorded here: the Danish spelling in this file's frontmatter and
@@ -95,24 +96,30 @@ recipe here that states both figures.
 - [Pan Fry](./ground_turkey-pan_fry.md)
 ## Improvement potential
 
-1070
+1214
 
 ### Improvement priorities
 
-1. **Group A is now present, in one leaf only.** A Taiwanese card (Cookpad 台灣, *萝卜炖·火鸡肉丸*)
-   closed the row in `braise` on 2026-12-06, and the cut's language index gained its first Chinese
-   row (火鸡肉绞肉). Grill, oven bake, pan fry and air fryer still carry no Group A source, and no
-   Chinese, Japanese or Korean search has been made for those methods. The steam line
-   (*火鸡肉包子*, steamed turkey buns) is the most obvious unworked Group A method and is recorded
-   rather than registered, because one unfetched lead is not a leaf.
+1. **Group A is present in two leaves, and no more.** A Taiwanese card (Cookpad 台灣,
+   *萝卜炖·火鸡肉丸*) closed the row in `braise`, and a Chinese-language Lee Kum Kee card
+   (火雞肉丸) closed it in `oven_bake`, both on 2026-12-06; the language index now carries the
+   mince in both character sets (火鸡肉绞肉 / 火雞肉末). `grill`, `pan_fry` and `air_fryer` still
+   carry no Group A source, and no Japanese or Korean search has been made for any method — the
+   Group A work done so far is entirely Chinese, which is one tradition out of the group's
+   twenty-odd. The steam line (*火鸡肉包子*, steamed turkey buns) is the most obvious unworked
+   Group A method and is recorded rather than registered, because one unfetched lead is not a
+   leaf.
 2. **Two leaves now open a `## Temperature consensus`** — grill (three pull-and-served pairs) and
    air fryer (three pairs) — and both are American-only on the numeric side. `pan_fry` has one
    numeric card (Once Upon a Chef, 160 °F pull, no served figure) and `oven_bake` none, so those
    two are the leaves to look at next; a British, Swedish or Turkish source that states both figures
    would give either leaf a consensus that is not single-tradition.
-3. **The air fryer leaf is a single-tradition partial** (four American sources, Group B only). It was
-   written because the cut file had recorded it as owed, and it says plainly that its collection gate
-   is met while its diversity gate is not.
+3. **The air fryer leaf still breaks the one-source-per-tradition rule** — four American cards
+   against one British one added on the second pass. The pass reduced the breach from four
+   American cards in a leaf of four to four in a leaf of five, and wrote down why it could not go
+   further: dropping to one American card would leave the leaf under the four-source floor, and no
+   Group A, C or D air-fryer source for this cut exists in anything searched. That is a rule
+   decision for the owner, not a research gap that more searching closes.
 4. Methods seen and deliberately not registered: slow cooker and pressure cooker (the slow-cooked
    dishes found are bean pots that contain turkey rather than cookings of the cut), poach, confit and
    deep frying (no source read; `deep_fry` has no slug in the tree).

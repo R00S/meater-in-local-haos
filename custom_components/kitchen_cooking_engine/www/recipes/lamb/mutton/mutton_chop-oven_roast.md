@@ -165,9 +165,39 @@ Fårkotlett i ugn passar när kotletterna ska bli klara på samma gång som till
 
 ---
 
+### 5. GialloZafferano — Côtelettes d'agneau au four (Italian)
+**Inspired by**: GialloZafferano (Italian recipe publisher; the French edition was the one read), "Côtelettes d'agneau au four"; https://www.giallozafferano.fr/recettes/cotelettes-d-agneau-au-four.html (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 20 min + 2 hr marinade · **Cook**: 50 min · **Rest**: none — served straight from the tin
+
+*The slowest oven in the leaf by a factor of three, and the only source that wraps the bone tips in foil: the chops stand among potato wedges for the whole fifty minutes at 200 °C static heat, and the page advises against a fan oven for exactly this dish because the chops would dry out. No internal temperature is given; the cue is the clock and the potatoes.*
+
+**Ingredients**
+- 800 g lamb chops (côtes d'agneau)
+- 2 sprigs rosemary, 2 sprigs thyme
+- 1 garlic clove, halved
+- Zest of 1 lemon
+- 20 g extra-virgin olive oil, divided
+- Salt, black peppercorns and ground black pepper
+- *Potatoes*: 600 g potatoes, 1 garlic clove, 1 rosemary sprig, 20 g extra-virgin olive oil, salt
+
+**Method**
+1. Trim the excess fat from the chops, make an incision between each rib and push the meat down with your fingers to bare the bone as far as possible.
+2. Put the chops in a roasting tin, season with salt and pepper, add the rosemary, thyme, peppercorns, about 10 g of the oil, the grated lemon zest and the halved garlic. Cover with film and marinate about 2 hours in the fridge.
+3. Peel the potatoes, cut them into wedges, season with the remaining garlic, the rosemary needles, salt and about 20 g of oil.
+4. Lay the chops in a lightly oiled tin and arrange the seasoned potatoes around them.
+5. Wrap the exposed bones in strips of foil so they do not burn during the cook.
+6. Bake in a static oven preheated to 200 °C for 50 minutes. Insert the probe from the side into the centre of the eye, away from the bone, at about the fortieth minute: **Pull temperature: not stated by source** — the cue is the fifty minutes and the potatoes. Final serving temperature: **not stated by source**.
+7. Take the tin out and serve the chops immediately with the potatoes.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **4 source recipes** from four national traditions, and it is the strongest temperature record on this cut so far — but it still does not clear the gate. Only the American source states both a pull temperature and a numeric rested temperature (120 °F → 132 °F). The Turkish source states two pull temperatures and no final figure; the Swedish and Indian sources state neither.
+This leaf holds **5 source recipes** from five national traditions, and it is the strongest
+temperature record on this cut so far — but it still does not clear the gate. Only the American
+source states both a pull temperature and a numeric rested temperature (120 °F → 132 °F). The
+Turkish source states two pull temperatures and no final figure; the Swedish, Indian and Italian
+sources state neither.
 
 Under `RECIPE_ANALYSIS_TOR.md` a numeric source needs a bolded pull **and** a numeric final serving temperature, so this leaf holds **one numeric source** and the `## Temperature consensus` table stays closed (the gate opens at three).
 
@@ -177,8 +207,16 @@ Under `RECIPE_ANALYSIS_TOR.md` a numeric source needs a bolded pull **and** a nu
 | Clulee | Turkish (Group C) | 57 °C medium rare / 60 °C medium | not stated |
 | Coop | Swedish (Group D) | not stated — 225 °C, 15–20 min | not stated |
 | Singh | Indian (Group A) | not stated — 220 °C, 12 min | not stated |
+| GialloZafferano | Italian (Group B) | not stated — 200 °C static, 50 min | not stated |
 
 The one complete record is also the most useful: it shows a **7 °C rise across the rest** (49 → 56 °C) on a thick double chop, which is larger than the cut file's `carryover_temp_c: 3`. The source attributes that to the heat still stored in the two-bone mass. A thin single chop, as in the Swedish and Turkish recipes, will not carry over as far.
+
+The Italian card makes the leaf's third oven family explicit, and it is the one that treats the
+chop as a roasting-cut vegetable partner rather than as a piece of meat to be timed: twelve
+minutes at 220 °C (Indian), fifteen to twenty at 225 °C on a gratin (Swedish), fifty at 200 °C
+surrounded by potatoes (Italian). Only the American card stops the cook on a number. That spread
+is not a disagreement about doneness — it is what the chop is plated with and how thick it is cut,
+and it is the reason this leaf can hold five sources and still count one numeric record.
 
 ## What makes this method special
 
@@ -193,8 +231,16 @@ Oven roasting is the most controllable way to bring a mutton chop to a chosen do
 - **Searched 2026-12-05.** Languages and terms: English ("roasted lamb chops", "tandoori lamb chops oven", "baked lamb chops"), Turkish ("fırında kuzu pirzola"), Swedish ("lammkotletter i ugn", "lammkotletter ugnsbakade grönsaker"), Norwegian ("lammekoteletter i ovn"), Danish ("lammekoteletter i ovn"), Greek ("paidakia sto fourno").
 - **Fetched and read in full**: ThermoWorks (Chef Martin), Cooking Gorgeous (Clulee), Coop, BBC Food (Singh).
 - **Examined and rejected**: Arla's lammkotletter recipes (read — the chops are pan-fried, only the tomatoes are baked), Koket.se's lammkotletter (pan-fried by Tom Sjöstedt and Thomas Sjögren), My Greek Dish paidakia (found in search, not read in full in this pass, so not cited), Maangchi/ICA/Serious Eats (HTTP 403/403/402).
-- **Culinary groups present**: A (Indian), B (American), C (Turkish), D (Swedish) — the only leaf on this cut with all four groups.
+- **Second pass 2026-12-06.** Added the Italian card (GialloZafferano, read in full today) after
+  an in-language search for a French-language oven chop; the French-language results were a
+  Swiss *rack* recipe (Viande Suisse, 54 → 60 °C — the wrong cut, so not collected), Cuisine
+  Actuelle's pan-then-oven chops (no figure, not read to leaf level), and recettescarnees.com,
+  which gives a 57 → 60 °C pull-and-rest pair but publishes no named author, so it was rejected.
+  A French or Swiss *chop* card with both figures is still the single most valuable thing this
+  leaf could gain.
+- **Culinary groups present**: A (Indian), B (American, Italian), C (Turkish), D (Swedish) — the
+  only leaf on this cut with all four groups.
 - **Mutton vs lamb**: all four sources are written for lamb; none names mutton. The cut's oven behaviour is recorded from lamb chops of the same anatomical position, and the longer times the Turkish recipe allows for thick chops are the closest thing to mutton guidance in the corpus.
 - **Not found**: a German Hammelkotelett oven recipe from an editorial source (the German-language results were user-generated recipe databases, which the collection ToR excludes), and a Greek oven chop read in full.
 
-> ⚠️ **COLLECTION COMPLETE (4 sources, 4 groups) — analysis gate not met (1 numeric source).** Verified 2026-12-05.
+> ⚠️ **COLLECTION COMPLETE (5 sources, 5 traditions, 4 groups) — analysis gate not met (1 numeric source).** Verified 2026-12-06.

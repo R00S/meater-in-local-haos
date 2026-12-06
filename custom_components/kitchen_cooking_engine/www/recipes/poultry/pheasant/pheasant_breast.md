@@ -14,6 +14,7 @@ methods:
 - grill
 - oven_roast
 - pan_sear
+- poach
 - sous_vide
 doneness:
 - name: medium
@@ -49,8 +50,8 @@ doneness:
   max_c: 82
   max_f: 180
   usda_safe: true
-improvement_potential: 1222
-cooking_methods_researched: 1 # Surveyed 2026-12-06 in English, French, German, Austrian, Swedish, Danish, Dutch, Italian and Japanese. Four methods registered with a leaf each (grill, oven_roast, pan_sear, sous_vide). Searched and not registered: poach/steam (the poached cards found were all sous vide in a bag), confit of the breast (the Danish confit source cooks the legs and stuffs this breast instead), and smoker (every smoked pheasant found is a whole bird, which belongs to pheasant_whole).
+improvement_potential: 1422
+cooking_methods_researched: 1 # Surveyed 2026-12-06 in English, French, German, Austrian, Swedish, Danish, Dutch, Italian, Turkish and Japanese, and re-surveyed the same day in German, Austrian, British, American, French, Swedish, Danish and Japanese. Five methods registered with a leaf each (grill, oven_roast, pan_sear, poach, sous_vide); poach was re-opened after an earlier pass mistook sous-vide-in-a-bag cards for poaching, and four open-medium poaches were found. Searched and not registered: confit of the breast (a Swedish olive-oil confit and an Austrian butter poach exist and the butter one is registered under poach; a French confit de faisan was not found), braise (British breasts-in-cider cards exist in four publications but all from one tradition, so the leaf would break the one-source-per-tradition gate), deep-fry/schnitzel (German and British breaded cards exist and are a pan-fry variant not yet written), and smoker (every smoked pheasant found is a whole bird, which belongs to pheasant_whole).
 quality_assessed: 2026-12-06
 rest_time_min: 5
 rest_time_max: 10
@@ -69,7 +70,10 @@ why every serious source treats the two halves of the bird separately and takes 
 The breast's failure mode is dryness, and every tradition has its own defence. British and Swedish
 cooks wrap it in pancetta or bacon; German cooks wrap it in Serrano ham and finish it 3–5 minutes in a
 200 °C oven; American cooks sear it skin-side down and baste it with butter; French cooks slide it into
-cream after browning. The temperatures diverge more than for any other cut in this catalogue — Swedish,
+cream after browning. Austrian and German cooks take the opposite route and poach it instead — in
+clarified butter held at 70 °C until the breast is completely submerged, or in a soy-and-spice stock
+that has been boiled and then allowed to fall to 70–80 °C — and that is the only family of methods
+here that leaves the meat with no crust at all. The temperatures diverge more than for any other cut in this catalogue — Swedish,
 British and American sources land between 60 and 68 °C, the Swedish retailer Swedish Wild says 55 °C
 for a pink centre, and food-safety guidance asks for 74 °C — and those are genuinely different dishes,
 not a disagreement about technique.
@@ -91,7 +95,10 @@ seriös källa brösten ur fågeln först och behandlar dem separat.
 Bröstets svaghet är torrhet, och varje tradition har sitt försvar. Brittiska och svenska kockar lindar
 in det i pancetta eller bacon, tyska kockar i serranoskinka och låter det gå färdigt tre till fem
 minuter i 200 graders ugn, amerikanska kockar bryner det med skinnsidan ned och öser med smör, och
-franska kockar lägger det i grädde efter bryningen. Temperaturerna skiljer sig mer än för någon annan
+franska kockar lägger det i grädde efter bryningen. Österrikiska och tyska kockar går motsatt väg och
+pocherar bröstet i stället — i klarnat smör som hålls strax under kokpunkten tills bröstet ligger helt
+täckt, eller i en buljong på soja och kryddor som först kokats upp och sedan fått falla — och det är
+den enda metodfamiljen här som lämnar köttet helt utan skorpa. Temperaturerna skiljer sig mer än för någon annan
 detalj i katalogen — svenska, brittiska och amerikanska källor landar mellan 60 och 68 grader,
 uppfödaren Swedish Wild säger 55 grader för rosa kärna, och livsmedelsrådgivningen begär 74 grader —
 och det är faktiskt olika rätter, inte oenighet om tekniken.
@@ -206,21 +213,28 @@ chips, glazed with honey and Dijon and finished **1 minute a side over direct he
 - [Grill](./pheasant_breast-grill.md)
 - [Oven Roast](./pheasant_breast-oven_roast.md)
 - [Pan Sear](./pheasant_breast-pan_sear.md)
+- [Poach](./pheasant_breast-poach.md)
 - [Sous Vide](./pheasant_breast-sous_vide.md)
 
 ## Improvement potential
 
-1222
+1422
 
 ### Improvement priorities
 
-1. Groups A and C are still the weak rows: Group A is now carried by a Japanese pan-sear card and a
-   Japanese low-temperature ham, but no Chinese, Turkish or North African pheasant breast recipe has
-   been found in any language; the searches are logged in each leaf rather than assumed.
+1. Groups A and C are still the weak rows: Group A is carried by a Japanese pan-sear card and a
+   Japanese low-temperature ham and by nothing else, and Group C is empty in all five leaves — no
+   Turkish (*sülün*), Levantine, North African or Persian pheasant breast recipe has been found in any
+   language, and the Turkish dictionary entry read today describes the bird without giving a recipe.
+   The searches are logged in each leaf rather than assumed.
 2. No leaf reaches three numeric sources, so no `## Temperature consensus` is open anywhere in the
-   cut. The sous-vide leaf is the closest to a defensible table: four baths from four countries, but
-   no source states a serving figure after the sear.
-3. Methods searched and left unregistered: `poach` and `steam` (the poached cards turned out to be
-   sous vide in a bag), `confit` of the breast (the Danish confit source cooks the legs and stuffs
-   this breast), and `smoker` (every smoked pheasant found is a whole bird, which belongs to
+   cut. The sous-vide leaf is the closest to a defensible table: five baths from five countries, but
+   no source states a serving figure after the sear. The oven leaf now holds a genuine Austrian pull
+   of 50 °C, which widens the cut's observed spread to 50–70 °C.
+3. Methods searched and left unregistered: `braise` (the British breasts-braised-in-cider cards — BBC
+   Food, ShootingUK, Countryside Alliance and South Yorkshire Food — are all one tradition, so no leaf
+   can pass the source gate), `confit` of the breast (a Swedish olive-oil confit at 100 °C and an
+   Austrian butter poach exist; the butter one is registered under `poach`), the breaded
+   schnitzel/Kiev pan-fry variant (German and British cards exist, none fetched to recipe standard
+   yet), and `smoker` (every smoked pheasant found is a whole bird, which belongs to
    `pheasant_whole`).

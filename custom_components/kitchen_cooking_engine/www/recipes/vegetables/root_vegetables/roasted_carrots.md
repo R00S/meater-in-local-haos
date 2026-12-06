@@ -32,7 +32,7 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: 970
+improvement_potential: 594
 cooking_methods_researched: 1 # Complete as of 2026-12-06. Six leaves: oven_roast, air_fryer, saute, grill, simmer and steam. The last open row was the steam/boil family: the butter-steam the third batch found in one American card is now a leaf of its own with six sources in five traditions (Madens Verden DK, Coop SE, A Couple Cooks US, Référentiel Restauration Collective FR with an 85 °C probe, and two Henan 蒸菜 cards from 下厨房 and 美食天下), which is why the flag is finally 1. Plain `boil` is deliberately not a separate leaf: no fetched source boils carrots as a dish in its own right — the boiling that appears in this cut is a parboiling step inside the grill and oven cards, and the glaze family already has `simmer`.
 quality_assessed: 2026-12-06
 rest_time_min: 0
@@ -110,7 +110,7 @@ innertemperatur att sikta på finns i praktiken inte i källorna — en kniv, en
 | Method | Leaf file | Status |
 |--------|-----------|--------|
 | Oven Roast | `roasted_carrots-oven_roast.md` | ✅ 4 sources (SE, DE, TR, NO) — groups B/C/D, 0 numeric (rebuilt 2026-12-05) |
-| Air Fryer | `roasted_carrots-air_fryer.md` | ⚠️ 4 sources (FR, UK, CA, NO) — groups B/D only, 0 numeric (rebuilt 2026-12-05) |
+| Air Fryer | `roasted_carrots-air_fryer.md` | ✅ 5 sources (FR, UK, CA, NO, TR) — groups B/C/D, 0 numeric (TR added 2026-12-06) |
 | Sauté | `roasted_carrots-saute.md` | ✅ 4 sources (IN, TR, SE, UK) — groups A/B/C/D, 0 numeric (rebuilt 2026-12-05) |
 | Grill | `roasted_carrots-grill.md` | ✅ 4 sources (IN, US, LB, SE) — groups A/B/C/D, 0 numeric (new 2026-12-06) |
 | Simmer | `roasted_carrots-simmer.md` | ✅ 4 sources (FR, AU, DK, UK) — groups B/D, 0 numeric (new 2026-12-06) |
@@ -201,15 +201,18 @@ recipe vocabulary is about the cut shape (halves, batons, diagonals) rather than
 
 ## Improvement potential
 
-970
+594
 
 ### Improvement priorities
 
-1. **Culinary Groups A and C in the air-fryer leaf.** That leaf is B and D only and is the one leaf
-   left with missing groups. Air-fryer carrot recipes in Turkish, Moroccan, Indian or Chinese food
-   media are the obvious targets. One Indian-American card (Piping Pot Curry) was read on 2026-12-06
-   and **not used**: the page gives 12–15 minutes but states no air-fryer temperature at all, and a
-   card without a setting cannot be compared with the four that have one.
+1. **Culinary Group A in the air-fryer leaf.** Group C was closed on 2026-12-06 by a Turkish card
+   (HavaFritözü, 190 °C, 15 minutes, honey and cumin on before the basket), so that leaf now holds B,
+   C and D. Group A is what remains, and the one candidate read — Piping Pot Curry's Indian-American
+   card, 2026-12-05 — was **not used**: the page gives 12–15 minutes but states no air-fryer
+   temperature at all, and a card without a setting cannot be compared with the five that have one.
+   The Turkish card also sharpened a disagreement the leaf now records: four sources glaze after the
+   basket because honey scorches in fast air, and this one glazes before and is unharmed, which is a
+   difference of quantity rather than of temperature.
 2. **Numeric sources: one, in the steam leaf.** The French catering manual that étuves roots to
    85 °C core is the only measured figure in the cut, which is why that leaf alone has something to
    argue from. The other five leaves stay time-plus-colour, and that is the corpus fact rather than a

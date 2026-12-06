@@ -79,6 +79,7 @@ Eftervärmningen är den största av alla rådjursdetaljer: 3–5 grader under f
 
 *This is the Norwegian home-cooking expectation and it is far higher than the Swedish and German band. It is recorded as the outlier it is, not averaged into the other sources.*
 
+
 ---
 
 ### 2. Selle de chevreuil (inspired by Betty Bossi)
@@ -101,6 +102,7 @@ Eftervärmningen är den största av alla rådjursdetaljer: 3–5 grader under f
 5. Pour hot butter over the saddle and roast about 8 minutes; add the small fillets, roast about 2 minutes more and turn them.
 6. **The core should reach about 50 °C.** Switch the oven off and rest about 5 minutes with the door ajar.
 7. Wrap in foil, then slice 2 cm medallions along the ribs. Finish the sauce with the shallot, cassis, fumet and cream.
+
 
 ---
 
@@ -125,6 +127,7 @@ Eftervärmningen är den största av alla rådjursdetaljer: 3–5 grader under f
 
 *No internal temperature is given on the page — a genuinely temperature-less classical recipe, included because it shows the high-heat French school and because the timing only makes sense for a large red-deer-sized saddle.*
 
+
 ---
 
 ### 4. Roast saddle of deer chasseur (inspired by Mark Hix)
@@ -146,6 +149,7 @@ Eftervärmningen är den största av alla rådjursdetaljer: 3–5 grader under f
 
 *Again no core figure; the British classical school times the roast instead.*
 
+
 ---
 
 ### 5. Ganzer Rehrücken am Knochen bei 120 °C (inspired by Grillfürst)
@@ -164,6 +168,26 @@ Eftervärmningen är den största av alla rådjursdetaljer: 3–5 grader under f
 4. Roast in the oven — **a whole 1.5 kg saddle on the bone takes about 35–45 minutes at 120 °C**.
 5. **Pull at 56–58 °C**, wrap and rest 8 minutes.
 
+
+---
+
+### 6. Comber z sarny z konfitowaną dynią (inspired by Selgros)
+**Inspired by**: Selgros (Polish cash-and-carry), recipe sheet "Comber z sarny z konfitowaną dynią i z sosem z aromatem orzechów laskowych", dated 14.11.2023; https://www.selgros.pl/sites/default/files/recipe_simple_pdf/159_comber_z_sarny_z_konfitowana_dynia_i_z_sosem_z_aromatem_orzechow_laskowych.pdf (fetched 2026-12-06)
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 7–10 min at 150 °C
+
+**Ingredients**
+- About 800 g comber z sarny (boned roe deer saddle), salted and peppered, cut into portions
+- 1 butternut squash, 1 bunch soup vegetables (włoszczyzna), 2 cups duck fat
+- 1 cup demi-glace, ½ cup red wine, 2 tbsp honey, ⅓ tablet dark chocolate
+- 5 tbsp butter, 12 button mushrooms, 1 pot fresh thyme, a handful of hazelnuts
+
+**Method**
+1. Peel and quarter the squash, cut the soup vegetables into large pieces, pour the duck fat over, add thyme and seasoning and roast at 140 °C for 50 minutes.
+2. Reduce the red wine and honey by two thirds, add the demi-glace and cook down to a sauce; finish with chocolate, butter and seasoning.
+3. Cut the saddle into portions, season with salt and pepper, sear it on every side and finish it in the oven at **150 °C for about 7–10 minutes**. **Pull at 55 °C (131 °F)** — the sheet's own instruction is "mięso w środku powinno mieć 55°C", the meat inside should read 55 °C. No rested or served figure is separated from it.
+4. Plate the confit vegetables, slice the saddle and lay it alongside, and spoon the sauce over.
+5. Finish with toasted hazelnuts and mushroom sliced paper-thin.
+
 ---
 
 ## Temperature consensus
@@ -175,10 +199,15 @@ Eftervärmningen är den största av alla rådjursdetaljer: 3–5 grader under f
 | Matoppskrift | NO | 70–75 °C | 175 °C, 1–1.5 h |
 | Epicurien | BE | no figure | 250 → 225 °C, 1 h 45 |
 | Mark Hix | UK | no figure | 220 °C, 35–45 min |
+| Selgros | PL | 55 °C | 150 °C, 7–10 min, portions |
 
 **Consensus**: where a source states a figure, it is 50–58 °C — the French chef's 50 °C plus carry-over
-lands at the same pink result the German low oven reaches at 56–58 °C. The Norwegian 70–75 °C is the
-documented national divergence. The two British/Belgian recipes show the older time-based school and
-carry no number at all.
+lands at the same pink result the German low oven reaches at 56–58 °C, and the Polish card's 55 °C sits
+between them. That is four numeric sources in six traditions (Switzerland/French, Germany, Norway,
+Belgium, Britain, Poland). The Norwegian 70–75 °C is the documented national divergence. The two
+British/Belgian recipes show the older time-based school and carry no number at all. The Polish card is
+the leaf's first Group D source and the only one that portions the saddle before roasting it: 7–10
+minutes at 150 °C for pieces rather than 35–45 minutes at 120 °C for a whole bone-in back, which is the
+same result reached from the opposite end of the cut.
 
 **Representative coding value**: 55 °C, medium-rare.

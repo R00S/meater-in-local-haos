@@ -145,13 +145,35 @@ tjockaste biten; ytan säger inget om kärnan.
 
 ---
 
+### 5. HavaFritözü (Turkey) — Airfryer'da Ballı Baharatlı Havuç (Turkish)
+**Inspired by**: HavaFritözü.com (Turkish air-fryer recipe guide), "Airfryer'da Ballı Baharatlı Havuç", uses 190 °C; https://havafritozu.com/tarifler/baharatli-havuc/ (fetched 2026-12-06, HTTP 200)
+**Serves**: 3 · **Prep**: 8 min · **Cook**: 15 min · **Rest**: none
+
+*The Turkish card is the one source in this leaf that puts the honey on before the basket rather than after, and states why its version survives it: one teaspoon of honey to four carrots and a tablespoon of oil, tossed cold, then fifteen minutes with a shake halfway — so the sugar is diluted enough to glaze rather than to scorch. It is also the only card here that fixes a shaking point at the midpoint.*
+
+**Ingredients**
+- Carrots 4, cut into finger-thick sticks
+- Olive oil 1 tbsp
+- Honey 1 tsp
+- Cumin ½ tsp
+- Salt
+
+**Method**
+1. Cut the carrots into finger-thick sticks — the source's note is that equal thickness gives equal cooking.
+2. Toss them with the oil, the honey and the spices.
+3. **Air fry at 190 °C for 15 minutes, shaking the basket halfway.**
+4. Serve as soon as a caramelised surface has formed. **Pull temperature: not stated by source** — the cue is the caramelised surface at 15 minutes. **Final serving temperature: not stated by source**.
+5. The source's own caveat is worth keeping: the times are written for a 5–6 litre basket and a machine may be 10–15 °C out, so watch the last minutes on the first attempt.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **4 source recipes from four national traditions** (French, British, Canadian,
-Norwegian) — but **all four are Culinary Group B except the Norwegian card, which is Group D**.
-That is not a defect of the search: the air fryer is a Group B and Group D domestic appliance, and
-the recipes written for it come from food media in those countries. The analysis gate is not met
-either: none of the four states a pull temperature or a numeric final serving temperature.
+This leaf holds **5 source recipes from five national traditions** (French, British, Canadian,
+Norwegian, Turkish) and **three culinary groups** (B, C, D). Group C arrived on 2026-12-06 with the
+Turkish card, which is the first air-fryer carrot recipe found in that tradition at all. The analysis
+gate is still not met: none of the five states a pull temperature or a numeric final serving
+temperature, and the 190–205 °C in the table are basket settings, not readings of the carrot.
 
 | Source | Tradition (group) | Air-fryer temperature | Time | Pull stated | Final temperature |
 |--------|-------------------|----------------------|------|-------------|-------------------|
@@ -159,12 +181,17 @@ either: none of the four states a pull temperature or a numeric final serving te
 | Kitchen Mason | British (B) | 180 °C | 13–18 min by shape | not stated | not stated |
 | always use butter | Canadian (B) | 200 °C | 8 min | not stated | not stated |
 | Bama | Norwegian (D) | 205 °C | about 15 min | not stated | not stated |
+| HavaFritözü | Turkish (C) | 190 °C | 15 min | not stated | not stated |
 
-Two things the leaf does establish. First, the temperature spread is narrow (180–205 °C) while the
+Three things the leaf does establish. First, the temperature spread is narrow (180–205 °C) while the
 time spread is wide (8–18 minutes), and the time spread tracks the cut — 8 minutes for baby carrots,
 16 for 1 cm batons, 18 for halves — not the cook's preference. Second, the Norwegian card is a
 controlled comparison: the identical dressing takes about 25 minutes at 200 °C in an oven and about
-15 minutes at 205 °C in an air fryer.
+15 minutes at 205 °C in an air fryer. Third, and new with the Turkish card, the leaf now contains
+both answers to the honey problem: four sources put the glaze on after the basket because sugar
+scorches in fast-moving air, and one puts it on before and is unharmed — the difference is quantity
+(1 tsp of honey to 4 carrots) rather than temperature. The leaf records the disagreement instead of
+resolving it, because that is what the sources say.
 
 ## What makes this method special
 
@@ -193,18 +220,19 @@ batch; glaze after the basket, not before.
   publishes an air-fryer method. Replaced entirely with fetched air-fryer recipes.
 - **Languages and terms searched**: English (`air fryer carrots`), French (`carottes air fryer`),
   Norwegian (`airfryer gulrøtter`, found inside the Bama card), German (`Airfryer Möhren`), Swedish
-  (`airfryer morötter`).
-- **Fetched and read in full (HTTP 200, 2026-12-05)**: airfryer-recette.fr, kitchenmason.com,
-  alwaysusebutter.com, bama.no.
+  (`airfryer morötter`), Turkish (`airfryer havuç`, `airfryer havuç tarifi`).
+- **Fetched and read in full (HTTP 200)**: airfryer-recette.fr, kitchenmason.com,
+  alwaysusebutter.com, bama.no (all 2026-12-05); havafritozu.com (2026-12-06).
 - **Examined and rejected**: thecookful.com, sweetpeasandsaffron.com and foodnetwork.com (HTTP 403 /
   access denied — could not be read, so not cited), gzrecipes.com (Italian air-fryer carrots, HTTP
   200, but a duplicate Group B card without quantities), downshiftology.com, nomnompaleo.com,
   culinaryhill.com and airfried.com (all US, duplicate tradition and no quantities needed here).
-- **Culinary groups represented**: B (French, British, Canadian), D (Norwegian).
-  **Groups A and C are absent**: air-fryer carrot recipes in Chinese, Japanese, Indian, Turkish or
-  Moroccan sources were searched for and none was read in this pass. That is recorded as an open
-  search, not as a wall.
+- **Culinary groups represented**: B (French, British, Canadian), C (Turkish), D (Norwegian).
+  **Group A is absent**: air-fryer carrot recipes in Chinese, Japanese, Indian or Moroccan sources
+  were searched for and none was read — Piping Pot Curry's Indian-American card was read on
+  2026-12-05 and rejected because it states no air-fryer temperature at all. That is recorded as an
+  open search, not as a wall. Group C was closed on 2026-12-06 by the Turkish card.
 - **Numeric sources**: 0 — no source states an internal temperature, so the consensus table stays
   closed.
 
-> ⚠️ **COLLECTION COMPLETE (4 sources, four national traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-05.
+> ⚠️ **COLLECTION COMPLETE (5 sources, five national traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.

@@ -81,6 +81,7 @@ den övre kanten av intervallet just för att vilan höjer temperaturen.
 
 *The page's scale: "Rosa heißt beim Reh 56 bis 58 °C. Bei 60 °C wird das Fleisch fester, ab 62 °C ist es durch und trocken."*
 
+
 ---
 
 ### 2. Rådjurssadel (inspired by ICA)
@@ -105,93 +106,68 @@ den övre kanten av intervallet just för att vilan höjer temperaturen.
 
 *A reader comment on the page adds the practical detail: cut out the inner fillet and fry it briefly on its own, "otherwise it ends up completely cooked through."*
 
----
-
-### 3. Rehrücken rosa gebraten (inspired by WEIDEWILD)
-**Inspired by**: WEIDEWILD; https://weidewild.de/blogs/rezepte/rehruecken-rosa-gebraten (fetched 2026-12-04)
-**Serves**: 2–3 · **Prep**: 15 min · **Cook**: 20 min
-
-**Ingredients**
-- 400–500 g Rehrücken
-- 2 tbsp clarified butter or oil
-- 2 tbsp butter
-- 2 rosemary sprigs
-- 3 thyme sprigs
-- 2 garlic cloves, crushed
-- Salt, black pepper
-
-**Method**
-1. Take the meat out an hour ahead, pat dry, remove the silverskin and season.
-2. Heat the oven to 180 °C for the side dish, then drop it to 120 °C (100 °C fan) when the meat goes in.
-3. Sear all sides 2–3 minutes per side in an ovenproof cast-iron pan.
-4. In the last minute add butter, rosemary, thyme and garlic and baste.
-5. Put the pan in the oven until the core is **54–56 °C**, checking every 5 minutes from minute 10.
-6. Rest 5–8 minutes in foil — the page notes it rises 2–3 °C. Slice 1.5 cm medallions.
-
-*The page's scale: 52 °C rare, 54–56 °C medium-rare "Perfekt!", over 62 °C well done.*
 
 ---
 
-### 4. Rehrücken nach Landfrauen-Art (inspired by eat.de)
-**Inspired by**: eat.de; https://eat.de/rezept/rehruecken-landfrauen-art (fetched 2026-12-04)
-**Serves**: 6 · **Prep**: 30 min · **Cook**: 25 min (+ 2 h stock)
+### 3. Comber z sarny ze szpeclami orkiszowymi (inspired by SalzburgerLand)
+**Inspired by**: SalzburgerLand Tourismus, "Comber z sarny ze szpeclami orkiszowymi, dynią i karmelizowanymi gruszkami", recipe from Verwöhnhotel Berghof, 12 July 2024; https://www.salzburgerland.com/pl/przepis-comber-z-sarny-z-karmelizowanymi-gruszkami (fetched 2026-12-06)
+
+*This is the Austrian tourism board's Polish-language edition, so the tradition is Austrian, not Polish. The page is cited in Polish because that is the version that was read.*
+
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 10 min in an 80 °C oven
 
 **Ingredients**
-- 1700 g Rehrücken on the bone
-- 1 tbsp game seasoning
-- 1 tbsp sunflower oil
-- 200 g carrots, 100 g celeriac, 200 g onions, 1 garlic clove
-- 1 tbsp tomato purée
-- 200 ml red wine, 2000 ml water
-- 1 rosemary sprig, 3 thyme sprigs, 1 tsp juniper, 1 tsp black pepper, 1 tsp allspice, 1 bay leaf
-- 2 tbsp lingonberries
-- Cornflour, oil for frying, salt, pepper
+- 350 g boned comber z sarny
+- 10 g butter, a few sprigs of thyme
+- Salt, pepper, oil for frying
+- *To serve*: spelt dumplings, roast pumpkin, caramelised pear
 
 **Method**
-1. Remove the loin and fillets from the bone and keep the bones. Trim the meat, rub with oil and game seasoning, wrap in foil and chill.
-2. Roast the bones and trimmings, add the vegetables, tomato purée, wine and water and the spices; simmer about 2 hours, strain, thicken and add lingonberries.
-3. Temper the meat 30 minutes; heat the oven to 120 °C fan.
-4. Sear all sides golden in oil with a little salt, put on a tray and into the oven.
-5. **Roast 8–11 minutes to a core of 54 °C**; the page also says to take it out at 54–58 °C.
-6. Sear the small fillets in the same pan — they reach core quickly. Rest under a pan, then slice against the grain.
+1. Season the saddle with salt and pepper, heat the oil in a pan and sear it on all sides.
+2. Lower the heat, add the thyme and the butter and spoon the foaming butter over the meat several times.
+3. Lift the saddle onto a baking tray, cover it with foil and put it in an oven heated to **80 °C for 10 minutes**.
+4. **Pull at 56–58 °C (133–136 °F)** — "Mięso powinno być jeszcze różowe, a temperatura wewnątrz mięsa wynosić 56-58 stopni": the meat should still be pink and read 56–58 degrees inside. The page gives no separate served figure, and its 80 °C oven is the lowest finishing heat in this leaf.
 
 ---
 
-### 5. Rehrücken mit Rotweinsauce (inspired by Brotwein)
-**Inspired by**: Brotwein; https://brotwein.net/rehruecken-mit-rotweinsauce-rezept-6199 (fetched 2026-12-04)
-**Serves**: 4 · **Prep**: 30 min · **Cook**: 30 min
+### 4. Sült őzgerinc fűszeres szilvamártással (inspired by Vadkonyha)
+**Inspired by**: Vadkonyha (Hungarian game-meat brand), "Sült őzgerinc, fűszeres szilvamártással és rösztivel"; https://vadkonyha.hu/ozgerinc-sult-fuszeres-szilvamartassal-es-rosztivel (fetched 2026-12-06)
+**Serves**: 4 · **Prep**: 10 min + 1 h at room temperature · **Cook**: about 8 min
 
 **Ingredients**
-- 1.0–1.5 kg Rehrücken on the bone
-- 3 tbsp clarified butter or oil
-- 6 juniper berries, 2 tbsp peppercorns
-- *Jus*: 2 onions, 2 carrots, 1 piece celeriac, 1 leek, 1 garlic clove, 3 tbsp fat, 1 tbsp tomato purée, 300 ml red wine, 750 ml game stock, 4 tbsp redcurrant jelly, 6 bay leaves, 4 juniper berries, salt, pepper, 1–2 tbsp starch
+- 1 pack Vadkonyha őzgerinc
+- 2 dkg butter, 1 tbsp olive oil, salt, pepper
+- *Plum sauce*: 5 dkg butter, 2 tbsp brown sugar, 20 dkg halved plums, 1 cinnamon stick, 1 star anise
+- *Röszti*: 50 dkg potato, 3 eggs, 2 tbsp flour, 1 tbsp grated parmesan, oil, salt, pepper, nutmeg
 
 **Method**
-1. Split the meat along the middle bone so it cooks evenly; rub with crushed pepper and juniper.
-2. Build the jus: sweat the vegetables, add tomato purée, wine, stock, spices and jelly, reduce at least 20 minutes, strain and thicken.
-3. Heat the oven to 120 °C.
-4. Sear the saddle all round in a roasting pan.
-5. Roast 10–15 minutes on the bone, 5–10 minutes boneless. **It is pink at 58–62 °C and done at about 65 °C.**
-6. Rest 5 minutes, carve off the bone and slice.
+1. Take the saddle out of the fridge an hour before cooking and let it come to room temperature.
+2. Heat the oil in a pan and **fry the seasoned meat for 4 minutes on every side**; at the end melt the butter into the pan so that it coats the meat on all sides.
+3. Take the pan off the heat, cover it with foil and **rest the roast 5–10 minutes** that way.
+4. For the sauce, caramelise the sugar in butter, add the plums and 1 dl water, the cinnamon and star anise, and cook down until the sugar has dissolved and the liquid has thickened.
+5. For the röszti, grate the raw potato, mix with eggs, flour and parmesan, and fry spoonfuls golden on both sides.
+6. **Pull temperature: not stated by source.** The page gives only the 4 minutes per side and the rest, and its doneness cue is the coated, rested surface — it is the only Hungarian card in this leaf and one of the few that cooks this cut entirely in a pan.
 
 ---
 
-### 6. Rådjursfilé med primörer och ramslökskräm (inspired by Jakt & Jägare)
-**Inspired by**: Jakt & Jägare no. 5.2023; https://www.jaktojagare.se/mat/radjursfile-med-primorer-och-ramslokskram (fetched 2026-12-04)
-**Serves**: 4 · **Prep**: 20 min · **Cook**: 10 min
+### 5. Sella di capriolo al forno (inspired by Dolomiti.it)
+**Inspired by**: Dolomiti.it (South Tyrol tourism board), "Roast Roe Deer Saddle Recipe", published 14 October 2026; https://www.dolomiti.it/en/recipes/roast-roe-deer-saddle (fetched 2026-12-06)
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 50 min
 
 **Ingredients**
-- 600 g rådjursfilé or ytterfilé
-- 25 g butter
-- 1 tsp salt
-- ½ tsp freshly ground black pepper
-- Spring vegetables and a wild garlic cream, per the magazine
+- 1 kg roe deer saddle
+- Vegetable oil, 1 dl dry white wine, 1 bay leaf
+- Seasonal mushrooms, juniper berries, garlic, parsley
+- 1 glass of gin
+- Salt, pepper
 
 **Method**
-1. Trim the fillet and season it.
-2. Brown it all round in butter, then lower the heat and let it finish to **58 °C core**.
-3. Rest 10 minutes before slicing.
+1. Clean the saddle and brown it slowly in a pan with the oil and the bay leaf, sprinkling it with a splash of dry white wine.
+2. Roast it at a moderate temperature, turning and adding more wine, water or broth so that the meat does not stick to the bottom — the page's total cooking time is 50 minutes.
+3. Sauté the mushrooms with juniper berries, garlic and parsley while the saddle roasts.
+4. Halfway through the cooking, sprinkle the saddle with the gin.
+5. Cut the saddle into medallions and lay them on the bed of mushrooms.
+6. **Pull temperature: not stated by source.** There is no oven figure either — "a moderate temperature" is all the page says — and no served temperature, which makes this the leaf's only card that gives neither a heat setting nor a core figure. It is kept because it is the only Italian source found for this cut and the only one that builds the whole dish around gin and juniper.
 
 ---
 
@@ -201,14 +177,26 @@ den övre kanten av intervallet just för att vilan höjer temperaturen.
 |---|---|---|---|
 | Grillfürst | DE | 56–58 °C | 140 °C oven, bacon on top |
 | ICA | SE | 58 °C | 150 °C oven, 20–25 min |
-| WEIDEWILD | DE | 54–56 °C | 120 °C oven |
-| eat.de (Landfrauen-Art) | DE | 54 °C, out at 54–58 °C | 120 °C fan oven |
-| Brotwein | DE | 58–62 °C pink, 65 °C done | 120 °C oven |
-| Jakt & Jägare | SE | 58 °C | Pan only, no oven |
+| SalzburgerLand | AT | 56–58 °C | 80 °C oven, 10 min, covered |
+| Vadkonyha | HU | no figure given | Pan only, 4 min per side, 5–10 min rest |
+| Dolomiti.it | IT | no figure given | Pan, then a "moderate" oven, 50 min |
 
-**Consensus pull**: 54–58 °C. The Swedish sources sit at the top of the band (58 °C) and the German
-oven-based ones at the bottom (54–56 °C), which is explained by the rest: the Germans wrap and rest
-8 minutes and rely on 2–3 °C of carry-over, while the Swedish fillet is pulled and rested 10 minutes
-without an oven stage.
+**Consensus pull**: 56–58 °C, from three numeric sources in three traditions and two more that cook the
+same way without a probe. The Swedish card sits at the top of the band (58 °C) and the German and
+Austrian ones just below it, which the rest explains: the Germans wrap and rest 8 minutes and rely on
+2–3 °C of carry-over, and the Austrian card finishes at only 80 °C, the lowest oven in this leaf, so it
+needs the full 56–58 °C in the meat before it comes out. The Hungarian card is the leaf's first Group D
+source outside Sweden and the only one that never uses an oven at all; the Italian card is the leaf's
+only Group B source from outside the German-speaking Alps and the only one that gives no heat setting
+whatsoever.
+
+**Repair, 2026-12-06.** The leaf held six sources, four German (Grillfürst, WEIDEWILD, eat.de,
+Brotwein) and two Swedish (ICA, Jakt & Jägare) — a breach of the one-source-per-tradition rule in both
+directions. Three German cards and the second Swedish one were removed and replaced with an Austrian
+card and a Hungarian one, leaving four sources in four traditions; a fifth, Italian, was added in the
+same pass after it was fetched, so the leaf now stands at five sources in five traditions. Their figures are recorded here so
+the numbers stay in the tree: WEIDEWILD pulled at 54–56 °C from a 120 °C oven, eat.de at 54 °C ("take
+it out at 54–58 °C") from a 120 °C fan oven, Brotwein at 58–62 °C for pink and 65 °C for done, and Jakt
+& Jägare at 58 °C from a pan with no oven stage.
 
 **Representative coding value**: 56 °C, medium-rare.

@@ -98,6 +98,7 @@ att bli grå utanpå medan mitten fortfarande är sval.
 8. Rest the roast 2 minutes as printed, then slice. Final serving temperature: **55 °C / 65 °C core, as in the source's table; no separate rested figure is given**.
 9. Strain the sauce, bring it back to the boil, season and stir in the lingonberry jam; serve with the sliced shoulder.
 
+
 ---
 
 ### 2. Tea Girl — Roast Venison Shoulder (American)
@@ -132,6 +133,7 @@ att bli grå utanpå medan mitten fortfarande är sval.
 6. Final serving temperature: **not stated separately by source**; the 70 °C is taken as the roast comes out.
 7. Serve from the pan with the port juices spooned over.
 
+
 ---
 
 ### 3. ChasseBête — Épaule de chevreuil braisé lentement (French, Québec)
@@ -159,6 +161,7 @@ att bli grå utanpå medan mitten fortfarande är sval.
 6. Roast 3 hours; a further hour gives meat that pulls apart with a fork. Insert the probe into the thickest part away from the bone: **Pull temperature: not stated by source** — the cue is the fork, and the source's own division between "slices after 3 h" and "shreds after 4 h".
 7. Raise the oven to 220 °C (425 °F), take the lid off and put the meat back about 20 minutes to give it a crust. Final serving temperature: **not stated by source**.
 8. Serve with plenty of the sauce over it and a potato purée.
+
 
 ---
 
@@ -188,6 +191,7 @@ att bli grå utanpå medan mitten fortfarande är sval.
 6. Take the pan out and let the meat rest half an hour so it draws its juice back in. Final serving temperature: **not stated by source**.
 7. Serve with bread dumplings with onion and red cabbage.
 
+
 ---
 
 ### 5. Jonatan Bukkøy Arntzen — Rådyrbog med gulrotpuré (Norwegian)
@@ -214,12 +218,32 @@ att bli grå utanpå medan mitten fortfarande är sval.
 7. Keep all the juices and season them with salt, pepper and a little lemon for the sauce.
 8. Final serving temperature: **not stated by source**. Carve the shoulder at the table and serve with the carrot purée, the pickled onions and the mushroom gel named in the source.
 
+
+---
+
+### 6. Rådyr, pulled (inspired by e-fri.dk)
+**Inspired by**: e-fri.dk, "Rådyr, pulled", in the site's wild-game recipe section; http://www.e-fri.dk/opskrifter/hovedretter/vildt/raadyr-pulled (fetched 2026-12-06)
+**Serves**: 8 · **Prep**: 20 min · **Cook**: 5–6 h
+
+**Ingredients**
+- About 2.5 kg rådyrbov (a whole roe deer shoulder)
+- 100 g butter, salt, pepper
+- 1 l whipping cream, 3 dl vegetable bouillon, 2 dl sherry
+
+**Method**
+1. Heat the butter on a large pan and brown the meat well on all sides.
+2. Move the meat to a roasting tin with a lid, pour the pan juices over it and season with salt and pepper.
+3. Pour in the bouillon, the sherry and the cream, put the lid on and **roast at 100 °C for 5–6 hours** — the source's own aside is "ja det er lang tid, og det hele værd" (yes, that is a long time, and worth all of it).
+4. Pull the meat apart into strands with two forks.
+5. Serve it as a filling in pita or a burger with salad and a homemade BBQ dressing; it freezes well.
+6. **Pull temperature: not stated by source.** The cue is that two forks pull it into strands; the 100 °C oven and the 5–6 hours are the only figures, and the cream-and-sherry liquid is what keeps a lean shoulder moist for that long.
+
 ---
 
 ## Temperature evidence — the analysis gate is not met
 
-This leaf holds **five source recipes from five traditions** (German, American, Norwegian,
-French-Canadian, Czech), so the collection gate is satisfied. **Three of them are numeric**, and they
+This leaf holds **six source recipes from six traditions** (German, American, Norwegian,
+French-Canadian, Czech, Danish), so the collection gate is satisfied. **Three of them are numeric**, and they
 point in different directions because they belong to the leaf's two families: `RECIPE_ANALYSIS_TOR.md`
 opens `## Temperature consensus` only with three numeric sources that state a pull *and* a served
 figure, so none is opened — the Norwegian card gives 54 °C as the pull and says nothing about the
@@ -232,6 +256,7 @@ serving temperature, exactly like the other two.
 | ChasseBête | French (B) | 230 °C 30–40 min → 150 °C covered 3–4 h → 220 °C 20 min | not stated | not stated |
 | České nápady | Czech (D) | 220 °C 20 min → covered ~1 h | not stated; bone must twist free | 30 min |
 | Appetitt (Arntzen) | Norwegian (D) | 160 °C, whole shoulder on the bone, dry-brined overnight | 54 °C | not stated |
+| e-fri.dk | Danish (D) | 100 °C, covered tin, cream, sherry and bouillon | not stated | 5–6 h; two forks pull it into strands |
 
 The split is the finding. The three dry roasts are the only ones that can be stopped at a core
 temperature at all — 55 °C in an 80 °C oven, 70 °C in a 190 °C one, 54 °C in a 160 °C one — and the two
@@ -264,8 +289,12 @@ makes its own.
 
 ## Collection status and search log
 
-- **Rebuilt 2026-12-06.** The leaf was a one-source stub (eat.de). It now holds four sources from four
-  traditions, two of them numeric.
+- **Rebuilt 2026-12-06.** The leaf was a one-source stub (eat.de). It now holds six sources from six
+  traditions, three of them numeric.
+- **Extended 2026-12-06 (later pass).** A sixth source was added — e-fri.dk's Danish pulled shoulder —
+  which is the leaf's third Group D country (Norway, Czech, Denmark) and its lowest oven by far: a
+  covered tin at 100 °C for five to six hours, with cream and sherry in the liquid. It states no core
+  figure, so the numeric count stays at three and the analysis gate stays shut.
 - **Searched in-language (2026-12-06):** German (`Rehschulter im Ofen`, `Rehschulter im Ganzen
   braten`, `Rehschulter Niedergarmethode`), Swedish (`rådjursbog i ugn`, `helstekt rådjursbog`,
   `rådjursstek i ugn`), Danish and Norwegian (`rådyrbov i ovn`, `rådyrskulder`), French (`épaule de
@@ -293,4 +322,4 @@ makes its own.
 - **Numeric sources:** 3. **No `## Temperature consensus` is opened**, because none of the three
   states a served figure alongside its pull.
 
-> ⚠️ **COLLECTION GATE MET (5 sources, 5 traditions) — ANALYSIS GATE NOT MET (3 numeric sources, no served figure).** Verified 2026-12-06, second pass.
+> ⚠️ **COLLECTION GATE MET (6 sources, 6 traditions) — ANALYSIS GATE NOT MET (3 numeric sources, no served figure).** Verified 2026-12-06, later pass.

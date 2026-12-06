@@ -26,7 +26,7 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 1175
+improvement_potential: 1199
 cooking_methods_researched: 1 # Surveyed 2026-12-05 and again 2026-12-06 in Swedish, German, French, Austrian, Czech, English, Danish, Norwegian, Italian, Spanish and Turkish. braise, slow_cooker, oven_roast and (since 2026-12-06) pressure_cooker are registered with a leaf each; the pressure-cooker gap the first survey recorded was closed by the French Cookeo corpus. sous_vide was confirmed on 2026-12-06 by a German recipe that cooks this cut by name at 86 °C for twelve hours, and registered. grill was searched again in-language and still has no citable shoulder recipe; smoker, confit and oven_broil likewise. None of the three is registered.
 quality_assessed: 2026-12-06
 rest_time_min: 10
@@ -46,7 +46,8 @@ stewing pieces without ceremony — Jägareförbundet's own cutting instruction 
 cut the shoulders off and use them for a hearty stew.
 
 Every tradition that cooks it gives it long, wet heat. The Swedish versions use red wine, dried
-mushrooms, blackcurrant jelly and cream; the German version braises it in elderflower and pear juice;
+mushrooms, blackcurrant jelly and cream; the Franconian German version braises it covered at 150 °C
+for about four hours with bacon laid on top and then pulls the meat into strands;
 the Austrian one in a litre of red wine with juniper, pork belly and plum butter; the French one
 marinates it in wine and turns it into a *civet*; and Hank Shaw's Senegalese treatment roasts it
 covered at 93 °C for five hours with tamarind and chilli. Two exceptions exist and both are in the
@@ -83,7 +84,8 @@ grytbitar — Jägareförbundets egen styckningsbeskrivning för rådjur säger 
 skärs bort och används till en mustig gryta.
 
 Alla traditioner som lagar bogen ger den lång, fuktig värme. Svensk hemma-mat lagar den i rödvin med
-torkad karljohan, svarta vinbärsgelé och grädde, tyskarna bräserar i fläder- och päronjuice,
+torkad karljohan, svarta vinbärsgelé och grädde, den frankiska tyska varianten bräserar den under
+lock med bacon ovanpå i omkring fyra timmar och drar sedan isär köttet,
 österrikarna i en liter rödvin med enbär, fläsk och plommonmos, och den franska varianten marineras i
 vin och blir en civet. Undantagen finns i löven: en urbenad bog som ugnssteks torrt i svag ugnsvärme,
 och den amerikanska slow cookern som håller bogen strax under sjudning i sju till nio timmar. Bogen serveras aldrig rosa utom vid den låga, torra ugnsstekningen — annars ska den koka tills bindväven har
@@ -113,7 +115,7 @@ does not allow one to be written. What the fetched sources state is this:
 | Source | Treatment | Doneness reference |
 |---|---|---|
 | Land, Katarina Ekeström (SE) | Rådjursbog 1 kg, red wine, mushrooms, cream | "puttra på låg värme i ett par timmar" — no temperature |
-| Chefkoch.de, Rehschulter mit Holundersauce (DE) | 1 kg shoulder, 160 °C, covered | 1.5–2 h — no temperature in the recipe |
+| e-fri.dk (DK) | 2.5 kg whole shoulder, 100 °C covered, cream and sherry | 5–6 h — no temperature in the recipe |
 | austria.info (AT) | Braised roe deer shoulder, 180 °C | 2.5 h — no temperature |
 | Le Chasseur Français (FR) | 1.2 kg shoulder, civet, simmered covered | 2 h 30 — no temperature, "le civet doit être fondant" |
 | eat.de (DE) | Boned shoulder, dry roast at 80 °C fan | 55 °C medium / 65 °C well done |
@@ -168,11 +170,12 @@ figure and the 96 °C at which the meat starts to shred.
 game stock, blackcurrant jelly, dried cep and thyme; simmered low "a couple of hours", ideally rested
 overnight, finished with cream and crisp bacon.
 
-### Rehschulter mit Holundersauce (Chefkoch, Germany)
-**Source**: Chefkoch.de; https://www.chefkoch.de/rezepte/1007011205844396/Rehschulter-mit-Holundersauce.html (fetched 2026-12-04) · **Serves** 4
-1 kg shoulder rubbed with thyme, juniper, pepper, coriander and salt, browned 5 minutes per side,
-braised covered at 160 °C for 1.5–2 hours on a bed of onion and soup vegetables with elderflower and
-pear juice and a teaspoon of honey; the sauce is thickened from the roasting residues.
+### Rådyr, pulled (e-fri.dk, Denmark)
+**Source**: e-fri.dk; http://www.e-fri.dk/opskrifter/hovedretter/vildt/raadyr-pulled (fetched 2026-12-06) · **Serves** 8
+2½ kg whole rådyrbov browned in 100 g butter, moved to a lidded roasting tin with the pan juices, salt
+and pepper, then 1 l whipping cream, 3 dl vegetable bouillon and 2 dl sherry; roasted covered at 100 °C
+for 5–6 hours and pulled into strands with two forks. Served in pita or a burger with salad and a
+homemade BBQ dressing, and it freezes well.
 
 ### Braised roe deer shoulder (Clemens Grabmer, Austria)
 **Source**: austria.info; https://www.austria.info/en-gb/recipes/braised-roe-deer-shoulder/ (fetched 2026-12-04; re-checked HTTP 200 2026-12-05) · **Serves** 4
@@ -196,27 +199,50 @@ new turnips; finished with parsley and served with steamed potatoes. "Le civet d
 | Danish | bov ("Rådyr bov m/ben") | Klosterhedens Vildt — https://klosterhedensvildt.dk/intro/produkliste |
 | French | épaule | Académie du Goût — "le cuissot ou l'épaule peuvent être préparés en civet"; https://www.academiedugout.fr/ingredients/chevreuil_546 |
 | French | épaule (recipe) | Le Chasseur Français — "1,2 kg d'épaule ou de cuissot de chevreuil (en morceaux)" |
+| Czech | srnčí plec; plec | Český rozhlas Karlovy Vary, Mirka Kuntzmannová, "Srnčí plec se šípkovou omáčkou" — ingredient line "1 kg srnčí plece"; https://vary.rozhlas.cz/srnci-plec-se-sipkovou-omackou-zpestrete-si-podzim-zverinou-9351642 (fetched 2026-12-06) |
 
 **Evidence and caveats.** The Swedish row is taken from the ingredient line of a fetched recipe, not
 from a butchery chart: no fetched Swedish source defines *rådjursbog* with cutting lines, so the row
 records the word as the trade uses it rather than as a styckdetalj definition. German *Blatt* is the
 shoulder blade proper and *Schulter* the retail joint; Danish *bov* and French *épaule* are the
-butchers' names on the pages cited. Norwegian and Finnish names were not verified in this pass and are
-therefore not written down.
+butchers' names on the pages cited. The Czech row was added on 2026-12-06 from Czech Radio's own recipe
+page, which uses *srnčí plec* in its title and *srnčí plece* in the ingredient line.
+
+Polish **łopatka sarny** and Hungarian **őz lapocka** were seen repeatedly in the 2026-12-06 search
+results — Polish butchers and recipe sites use *łopatka z sarny* for this cut on every page that sells
+or cooks it — but no fetched Polish or Hungarian page was read in full in this pass, so neither is
+written into the index. Norwegian and Finnish names remain unverified and are likewise not written down.
 
 ## Research files by cooking method
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Braise | `roe_deer_shoulder-braise.md` | ✅ 7 sources, 6 traditions (SE, DK, DE, AT, FR, US), **2 numeric** (70 °C BfR floor, 90 °C pulled) — no served figure, so no consensus (2026-12-06) |
-| Oven Roast | `roe_deer_shoulder-oven_roast.md` | ✅ 5 sources, 5 traditions (DE, US, NO, FR-CA, CZ), **3 numeric** (55/65 °C, 70 °C, 54 °C) — no served figure, so no consensus (2026-12-06) |
-| Pressure Cooker | `roe_deer_shoulder-pressure_cooker.md` | ✅ 6 sources, 4 traditions (FR ×3, US, DE, AT), 0 numeric — diversity gate now met, group coverage still B only (2026-12-06) |
-| Slow Cooker | `roe_deer_shoulder-slow_cooker.md` | ✅ 4 sources (US, UK, NZ), 1 numeric — analysis gate not met (2026-12-06) |
-| Sous Vide | `roe_deer_shoulder-sous_vide.md` | ⚠️ 5 sources, 4 traditions (DE, UK, US, FR) but **Group B only** and only **one** cooks roe deer; 0 numeric sources with a served figure (2026-12-06) |
+| Braise | `roe_deer_shoulder-braise.md` | ✅ 6 sources, 6 traditions (SE, DK, DE, AT, FR, US), **2 numeric** (70 °C BfR floor, 90 °C pulled) — no served figure, so no consensus (2026-12-06) |
+| Oven Roast | `roe_deer_shoulder-oven_roast.md` | ✅ 6 sources, 6 traditions (DE, US, NO, FR-CA, CZ, DK), **3 numeric** (55/65 °C, 70 °C, 54 °C) — no served figure, so no consensus (2026-12-06) |
+| Pressure Cooker | `roe_deer_shoulder-pressure_cooker.md` | ✅ 4 sources, 4 traditions (FR, US, DE, AT), 0 numeric — at the collection floor, group coverage still B only (2026-12-06) |
+| Slow Cooker | `roe_deer_shoulder-slow_cooker.md` | ⚠️ 4 sources, 3 traditions (US ×2, UK, NZ), 1 numeric — the repeated US tradition is a recorded breach and the analysis gate is not met (2026-12-06) |
+| Sous Vide | `roe_deer_shoulder-sous_vide.md` | ⚠️ 4 sources, 4 traditions (DE, UK, US, FR) but **Group B only** and only **one** cooks roe deer; 0 numeric sources with a served figure (2026-12-06) |
+
+## What this pass changed (2026-12-06)
+
+Two leaves were over the rules. The braise leaf had reached **seven sources, one above the 4–6 the
+collection section allows**, and two of them were German; the Chefkoch.de card was removed, which also
+ended its promotion on this page. The pressure-cooker leaf held **three French cards** — three
+publishers of the same domestic Cookeo tradition — so two were removed and the Moulinex original kept;
+the leaf is now at the four-source floor. The sous-vide leaf carried two British cards and lost the
+weaker one. The oven-roast leaf gained e-fri.dk's Danish pulled shoulder, a covered 100 °C tin for five
+to six hours, which is the cut's third Group D country.
+
+Searched in-language for this pass without result: Polish (`łopatka z sarny szybkowar`, `łopatka sarny
+duszona`, `comber z sarny`), Hungarian (`őz lapocka`, `őzgerinc`), Slovak (`srnčia plec`), Czech
+(`srnec plec tlakový hrnec`), Italian (`spalla di capriolo in pentola a pressione`) and Danish
+(`rådyrbov trykkoger`). The Czech braise card that was read (Czech Radio, above) is real and would fit
+the oven-roast leaf, but that leaf already carries a Czech source and the braise leaf is full, so it is
+recorded here as the strongest lead for a later pass rather than forced in.
 
 ## Improvement potential
 
-1175
+1199
 
 ### Improvement priorities
 

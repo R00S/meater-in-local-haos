@@ -169,13 +169,39 @@ minuter för en biff till tio för en limpa på nästan ett kilo. Ställ formen 
 
 ---
 
+### 5. Lee Kum Kee test kitchen — 火雞肉丸 (Turkey Meatballs) (Chinese-language)
+**Inspired by**: Lee Kum Kee USA recipe collection, "火雞肉丸 / Turkey Meatballs", tagged 無國界料理 ("cuisine without borders"); https://usa.lkk.com/zh-hk/recipes/turkey-meatballs (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 15 min · **Rest**: none
+
+*The leaf's first Group A card: a Chinese-language brand kitchen bakes ten to twelve oyster-sauce meatballs on parchment at 400 °F and rolls them in a soy-and-brown-sugar glaze, served in butter lettuce. The page states no internal temperature — "直至完全熟透", until completely cooked — and carries its own fusion tag, so it is recorded as a Group A language source rather than as evidence about a regional Chinese tradition.*
+
+**Ingredients**
+- 1 lb (450 g) ground turkey (火雞肉末)
+- ¾ cup breadcrumbs (麵包碎)
+- 2 cloves garlic, chopped
+- 1 large egg
+- *Seasoning*: 1 tsp Lee Kum Kee Panda Brand oyster sauce, ½ tsp pure sesame oil, ¼ tsp salt, Tapatio chilli sauce to taste, plus light soy sauce — named in the mixing step but missing from the page's own seasoning list
+- *Glaze*: ¼ cup Panda Brand oyster sauce, 2 tsp Premium light soy sauce, 3 tbsp brown sugar, 1 tsp water, 1 tsp sesame oil
+- *To serve*: scallion, sesame seeds and butter lettuce
+
+**Method**
+1. Heat the oven to 400 °F (204 °C). Mix the turkey, breadcrumbs, garlic, egg, sesame oil, light soy and the seasoning until combined.
+2. Line a tray with baking paper, shape 10–12 medium meatballs and bake about 15 minutes, until completely cooked through.
+3. While they bake, stir the oyster sauce, soy, brown sugar, water and sesame oil together for the glaze.
+4. Take the meatballs out and roll them in the glaze.
+5. Insert the probe into the centre of a meatball before glazing. **Pull temperature: not stated by source** — the cue is "直至完全熟透". Final serving temperature: **not stated by source**.
+6. Serve in lettuce cups with scallion, sesame seeds and chilli sauce.
+
+---
+
 ## Temperature evidence — the analysis gate is not met
 
-This leaf holds **four source recipes from four traditions** (American, British, Turkish,
-Swedish), so the collection gate is satisfied. The analysis gate is not: **one** source
-(The Modern Proper) states an internal temperature, and it gives a pull figure with no numeric
-serving temperature. `RECIPE_ANALYSIS_TOR.md` opens `## Temperature consensus` only with three
-numeric sources, so none is opened here.
+This leaf holds **five source recipes from five traditions** (American, British, Turkish,
+Swedish, Chinese-language), so the collection gate is satisfied and **all four culinary groups
+are now represented**. The analysis gate is not: **one** source (The Modern Proper) states an
+internal temperature, and it gives a pull figure with no numeric serving temperature.
+`RECIPE_ANALYSIS_TOR.md` opens `## Temperature consensus` only with three numeric sources, so
+none is opened here.
 
 | Source | Tradition | Internal temperature | Done cue the source gives |
 |--------|-----------|----------------------|---------------------------|
@@ -183,12 +209,22 @@ numeric sources, so none is opened here.
 | Tom Kerridge / BBC Food | British | not stated | about 12 min at 240 °C, "golden-brown and cooked through" |
 | Lezzet | Turkish | not stated | 10–15 min on the rack after frying, oven at 180 °C |
 | Linas Matkasse | Swedish | not stated | about 8 min at 200 °C, "helt genomstekta" |
+| Lee Kum Kee | Chinese-language (Group A) | not stated | about 15 min at 400 °F (204 °C), "直至完全熟透" |
 
-What the four agree on is that the oven is never asked to do the whole job alone except for the
+What the five agree on is that the oven is never asked to do the whole job alone except for the
 loaf: the burgers and köfte are either rested in the fridge first or browned in a pan first, and
-the oven finishes them. The oven temperatures span 175–240 °C and the times 8–50 minutes, which
-is the spread between a two-centimetre biff and a two-pound loaf rather than a disagreement
-about doneness.
+the oven finishes them — while the Chinese-language card and the American loaf both bake from raw.
+The oven temperatures span 175–240 °C and the times 8–50 minutes, which is the spread between a
+two-centimetre biff and a two-pound loaf rather than a disagreement about doneness, and the
+Chinese-language card sits in the middle of both ranges at 204 °C and 15 minutes.
+
+A second finding is worth recording: four of the five sources state a time range and an
+appearance cue and nothing else, and the one that states a figure (165 °F) gives it as the
+*served* temperature with no pull below it. In an oven that is the opposite of the air-fryer and
+grill leaves, where the American sources pull at 160 °F and let the rest finish the job; a loaf
+or a tray of meatballs has enough thermal mass for the two-stage trick to pay, and a thin patty
+browned in a pan first does not. No source in this leaf budgets carryover at all, which is why
+the cut file's 2 °C allowance is the only thing said about it here.
 
 ## What makes this method special
 
@@ -222,17 +258,28 @@ and its resting time for the impression of richness.
 - **Fetched and read in full (HTTP 200, 2026-12-06):** themodernproper.com/turkey-meatloaf,
   bbc.co.uk/food/recipes/turkey_and_courgette_65781,
   lezzet.com.tr/yemek-tarifleri/et-yemekleri/hindi-yemekleri-tarifleri/hindi-koftesi,
-  linasmatkasse.se/recept/53299/kalkonfarsbiffar-med-loksky-och-kokt-potatis.
+  linasmatkasse.se/recept/53299/kalkonfarsbiffar-med-loksky-och-kokt-potatis,
+  usa.lkk.com/zh-hk/recipes/turkey-meatballs.
+- **Searched in-language on 2026-12-06 for the open Group A row:** Chinese (`火鸡肉丸`,
+  `火雞肉丸 烤`, `火鸡肉末 食谱`). Examined and not used: Nutrola's Swedish-language
+  *kalkonfärslimpa* is an AI app reproducing USDA MyPlate's American meatloaf (74 °C) — the
+  American tradition is already held by The Modern Proper, so the original is the source and the
+  reproduction is not; braberg.se and nyttigmatskavaragod.wordpress.com both publish Swedish
+  kalkonfärslimpa with a 72–74 °C target, but they are personal blogs citing a third blog, and a
+  blog citing a blog is not a publisher.
 - **Examined and not used:** Arla's *Köttfärslimpa* is beef, and no Swedish *kalkonfärslimpa*
   was found on koket.se, arla.se or ICA's recipe index within the searches logged here, so the
   Swedish record is a baked biff rather than a loaf. Akis Petretzikis' Greek turkey burgers
   (180 °C) appeared in the search results, but the page was not fetched, so no Greek record is
   claimed here.
-- **Culinary groups represented:** B (American, British), C (Turkish), D (Swedish).
-  **Group A is empty and its absence is not demonstrated**: the searches logged above were in
-  Swedish, Turkish, British/American English and Danish; no in-language Group A search
-  (Japanese, Chinese, Indian) was made for this method, so the row is an open gap and not a
-  wall.
+- **Culinary groups represented:** A (Chinese-language), B (American, British), C (Turkish),
+  D (Swedish) — **all four groups present**, because the Group A row the first pass left open was
+  closed on 2026-12-06 with an in-language search (`火鸡肉丸` / `火雞肉丸` + 烤) that led to the
+  Lee Kum Kee card the braise leaf's log had already flagged as belonging to this method.
+- **The Group A record is a brand kitchen, and is labelled as one.** The Lee Kum Kee page tags
+  itself 無國界料理, "cuisine without borders"; it is a Chinese-language recipe by a Chinese sauce
+  house, which is why it counts as a Group A language record, but it is not evidence of how a
+  regional Chinese kitchen treats ground turkey, and the leaf says so rather than implying it.
 - **Numeric sources:** 1. **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-06.
+> ⚠️ **COLLECTION GATE MET (5 sources, 5 traditions, all four groups) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-06.

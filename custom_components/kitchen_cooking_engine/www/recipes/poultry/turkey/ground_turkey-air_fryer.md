@@ -159,13 +159,45 @@ land, inte korgen.
 
 ---
 
+### 5. Mimi Harrison / Beat the Budget — Air Fryer Turkey Burgers (British)
+**Inspired by**: Mimi Harrison, Beat the Budget, "Air Fryer Turkey Burgers (Healthy & Easy to Make)", filed by the site as British; https://beatthebudget.com/recipe/air-fryer-turkey-burgers (fetched 2026-12-06, HTTP 200)
+**Serves**: 6 · **Prep**: 10 min · **Cook**: 12–15 min · **Rest**: not stated
+
+*The leaf's first non-American card, and the only one that cooks the patties in two batches: grated courgette squeezed dry in a tea-towel, panko and an egg, 200 °C for 12–15 minutes, and a single 165 °F (74 °C) figure taken in the basket with no pull-and-rest pair.*
+
+**Ingredients**
+- 1 courgette, grated
+- 500 g turkey mince
+- 1 egg
+- 35 g panko breadcrumbs
+- 1 tsp Italian seasoning
+- 1 tsp onion powder
+- 1 tsp garlic powder
+- 1 tsp cayenne pepper
+- Salt and black pepper
+- Oil spray, for the basket
+- *To serve*: 6 burger buns, 2 beef tomatoes, 2 little gem lettuces, 2 red onions, 1 tsp mayonnaise per person
+
+**Method**
+1. Put the grated courgette in a bowl lined with a tea-towel, salt it lightly to draw the water out and squeeze the towel until the courgette is fairly dry.
+2. Mix the turkey mince, egg, panko, Italian seasoning, onion powder, garlic powder, cayenne and the courgette with salt and pepper, then form 6 patties.
+3. Preheat the air fryer to 390 °F (200 °C) for 5 minutes.
+4. Spray the basket, space the patties so they do not steam and spray a little oil over each; the source cooks them in two batches.
+5. Air fry 12–15 minutes at 390 °F (200 °C), flipping once when the patties start to colour.
+6. Probe the centre of a patty. **Pull at 165 °F (74 °C)** — the source's only figure, given as the internal temperature that means done, with the warning that cooking longer dries the burgers out. Final serving temperature: **not stated by source**; no rest is given.
+7. Toast the buns in a dry griddle pan and serve with tomato, lettuce, onion and mayonnaise.
+
+---
+
 ## Temperature consensus
 
-Three of the four sources state both a pull figure and a served figure, and they agree exactly:
-pull at **160 °F (71 °C)**, rest, serve at **165 °F (74 °C)**. The fourth (JZ Eats) cooks to
-165 °F in the basket and mentions the 160 °F pull only as an option. That is the three-source
-gate met inside one leaf, so the consensus is opened — with the caveat that all four sources are
-American, which is a collection-gate matter and is recorded in the collection status below.
+Three of the five sources state both a pull figure and a served figure, and they agree exactly:
+pull at **160 °F (71 °C)**, rest, serve at **165 °F (74 °C)**. The other two take the patty to
+165 °F in the basket: JZ Eats mentions the 160 °F pull only as an option, and Beat the Budget —
+the leaf's British card — prints 165 °F as its single figure and no rest at all. That is the
+three-source gate met inside one leaf, so the consensus is opened, with the caveat that the three
+agreeing sources are all American; that is a collection-gate matter, recorded in the collection
+status below.
 
 | Source | Tradition | Pull | Served | Rest |
 |--------|-----------|------|--------|------|
@@ -173,6 +205,7 @@ American, which is a collection-gate matter and is recorded in the collection st
 | The Simple Parent | American | 160 °F (71 °C) | 165 °F (74 °C) | a few minutes |
 | Nourish and Nestle | American | 160 °F (71 °C) | 165 °F (74 °C) | 5 min under foil |
 | JZ Eats | American | 165 °F (74 °C) at the basket | not stated (160 °F pull noted as an option) | a few minutes |
+| Beat the Budget | British | 165 °F (74 °C) at the basket | not stated — no rest given | — |
 
 The four degrees of carryover the sources rely on is larger than the 2 °C this cut's frontmatter
 allows for a roast, and that is not an inconsistency to smooth over: a 2 cm patty in a basket
@@ -185,10 +218,12 @@ case; the pull figure is a cooking instruction, not a safety claim.
 The air fryer is the only method here where the heat is dry, fast and pointed at one face of the
 food while the food sits in its own drippings. For lean turkey mince that is a narrow advantage:
 the machine browns a patty in ten minutes without a pan of oil, but the window between cooked and
-dry is one or two minutes, and the basket gives no sauce to rescue it. All four sources answer
-that the same way — pull early, rest under foil, let carryover finish — which is a temperature
-strategy rather than a recipe one, and it is why this leaf reaches a consensus where the pan and
-grill leaves do not. The moisture tricks that separate the sources (corn and peppers, feta and
+dry is one or two minutes, and the basket gives no sauce to rescue it. Three of the four American sources answer that same
+way — pull early, rest under foil, let carryover finish — which is a temperature strategy rather
+than a recipe one, and it is why this leaf reaches a consensus where the pan and grill leaves do
+not. The British card is the exception that shows what the strategy is for: it
+cooks straight to 74 °C and warns against a minute more, which leaves the patty no margin above
+the safety figure. The moisture tricks that separate the sources (corn and peppers, feta and
 spinach, grated onion with mayonnaise and milk-soaked panko) are all attempts to give the crumb
 something to hold on to while the fan strips water from it.
 
@@ -207,20 +242,29 @@ punishes lean mince packed too firmly or cooked in an overcrowded basket.
   burger 165`), British (`air fryer turkey burger`), Swedish (`kalkonfärs airfryer`,
   `kalkonburgare varmluftsfritös`), German (`Putenhackfleisch Airfryer`), Danish (`hakket
   kalkunkød airfryer`).
+- **Reopened 2026-12-06 (second pass on this leaf).** The first pass recorded that no British
+  air-fryer turkey recipe had been found; an English-language search for **British** air fryer
+  turkey burgers (`air fryer turkey burgers UK`) returned Beat the Budget, whose recipe card the
+  site files as British, and it is now the leaf's fifth source. The corrective matters: the
+  first pass's own claim ("no British … recipe was found") was wrong, and the rule that a
+  tradition is searched in its own language applies to British English too.
 - **Fetched and read in full (HTTP 200, 2026-12-06):** thesaltedpepper.com/southwest-turkey-burgers,
   thesimpleparent.com/air-fryer-turkey-burgers, jz-eats.com/air-fryer-turkey-burgers,
-  nourishandnestle.com/turkey-burgers-moist-flavorful.
-- **Examined and not used:** Airfried.com and Bucket List Tummy both publish air-fryer turkey
-  burgers with a single figure (165 °F, no pull-and-rest pair) and would add a fifth and sixth
-  American card without adding a tradition; they are left for a pass that has a non-American
-  source to pair them with. No British, Swedish, German or Danish air-fryer turkey mince recipe
-  was found: the Swedish and German pages that exist are for whole joints or for chicken mince.
-- **Culinary groups represented:** B (American) only. **Group A, C and D are empty and their
-  absence is not demonstrated for this method** — the Swedish, German and Danish searches above
-  were run and returned nothing, but no Turkish, Chinese or Japanese air-fryer search has been
-  made yet, so the rows are recorded as open gaps rather than walls.
-- **Numeric sources:** 3 with a pull-and-served pair, 1 with a single figure.
+  nourishandnestle.com/turkey-burgers-moist-flavorful, beatthebudget.com/recipe/air-fryer-turkey-burgers.
+- **Examined and not used:** Airfried.com, Bucket List Tummy and Feels Like Home all publish
+  air-fryer turkey burgers with a single figure (165 °F, no pull-and-rest pair) and are American,
+  where this leaf already holds four cards; they are left out. No Swedish, German or Danish
+  air-fryer recipe for this cut exists in what those searches returned — the Swedish and German
+  pages found are for whole joints or for chicken mince.
+- **Culinary groups represented:** B only, but now **two traditions, American and British**.
+  The leaf still holds four American cards, which is a **stated breach of the one-source-per-
+  tradition rule** inherited from the first pass and reduced — not fixed — here; dropping three
+  American cards would take the leaf under the four-source floor, and no Group A, C or D
+  air-fryer source for this cut has been found in any language searched so far. **Group A, C and
+  D are empty and their absence is not demonstrated for this method**: no Turkish, Chinese or
+  Japanese air-fryer search has been made yet, so the rows are open gaps rather than walls.
+- **Numeric sources:** 3 with a pull-and-served pair, 2 with a single figure.
 - **`## Temperature consensus` is open** on those three, with the single-tradition caveat stated
   above.
 
-> ⚠️ **COLLECTION GATE MET (4 sources) — DIVERSITY GATE NOT MET (1 tradition, Group B only); ANALYSIS GATE MET (3 numeric pairs).** Verified 2026-12-06.
+> ⚠️ **COLLECTION GATE MET (5 sources, 2 traditions) — ONE-SOURCE-PER-TRADITION STILL BREACHED (4 American cards); ANALYSIS GATE MET (3 numeric pull-and-served pairs).** Verified 2026-12-06.

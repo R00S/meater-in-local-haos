@@ -170,11 +170,34 @@ eftervärmen är liten, omkring två grader.
 
 ---
 
+### 5. Big Green Egg Deutschland — Chicken Burger mit knusprig gebratenem Speck (German)
+**Inspired by**: Big Green Egg Deutschland, "Gegrillter Chicken Burger mit gebratenem Speck", published 24 May 2023; https://www.biggreenegg.eu/de/inspirationen/rezepte/chicken-burger-mit-knusprig-gebratenem-speck (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 70 min (including 60 min chilling) · **Cook**: 45 min · **Rest**: not stated
+
+*The leaf's second numeric card and its only kamado one: 800 g of minced chicken thigh bound with panko, egg and Sambal Badjak, chilled an hour, then grilled on a cast-iron grid over a half-direct, half-indirect fire with a quarter-turn halfway through each side to lay grill bars. The manufacturer's own instruction is to probe and, if short, to pull the indirect half of the convEGGtor and finish the patties over the direct side until the figure is reached.*
+
+**Ingredients**
+- *Patties*: 1 shallot, 1 garlic clove, 1 tbsp sun-dried tomatoes, 800 g minced chicken (*Gehacktes vom Huhn*, best from the thigh), 2 tbsp panko, 1 egg, 1 tbsp Sambal Badjak, 1 tsp Dijon mustard, 1 tsp Madras curry powder, 1 tsp smoked paprika, sea salt and freshly ground white pepper, 2 tbsp olive oil
+- *To serve*: 4 slices Coppa di Parma or breakfast bacon, 1 white onion, 1 tbsp olive oil, 4 brioche buns, 2 pickled cucumbers, 8 frisée leaves, 4 slices cheddar, 2 tbsp BBQ sauce, 2 tbsp mayonnaise
+
+**Method**
+1. Peel and finely chop the shallot and garlic; finely cut the sun-dried tomatoes.
+2. Mix the mince with all the patty ingredients except the oil, divide into four and shape burgers. Cover and chill at least 60 minutes.
+3. Light the charcoal and set the EGG up half indirect (convEGGtor stone) and half direct (cast-iron grid), and bring it to 180 °C.
+4. Brush the patties with oil, lay them on the cast-iron grid and grill about 3 minutes, turn them 90° and grill 3 minutes more for a grill-bar pattern; then flip and give the second side the same two times 3 minutes.
+5. **Pull at 70 °C (158 °F) minimum** — the manufacturer's stated core temperature, checked with an instant-read thermometer; if the patties are below it, finish them on the indirect side until they reach it.
+6. Build the burgers with the grilled onion, cheddar, sauces and the crisped Coppa.
+
+*Final serving temperature: **not stated by source** — the patties go from the grill into the bun.*
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **four source recipes from four culinary groups** (A Japan, B North America, C Turkey, D Sweden),
-so the collection gate is satisfied. The analysis gate is not: only one source states a core temperature,
-and **`## Temperature consensus` needs three numeric sources**, so it stays closed.
+This leaf holds **five source recipes from five national traditions in four culinary groups** (A Japan,
+B North America and Germany, C Turkey, D Sweden), so the collection gate is satisfied. The analysis gate
+is not: two sources state a core temperature, and **`## Temperature consensus` needs three numeric
+sources**, so it stays closed.
 
 | Source | Tradition (group) | Stated core temperature | Endpoint cue instead |
 |--------|-------------------|------------------------|----------------------|
@@ -182,13 +205,16 @@ and **`## Temperature consensus` needs three numeric sources**, so it stays clos
 | Salt & Lavender | North American (B) | **165 °F / 74 °C minimum** | 5 min + 4 min on a gas barbecue |
 | Sabah | Turkish (C) | none | 4–5 min a side until golden |
 | Nadia | Japanese (A) | none | colour, then tare brushed and grilled 2–3 times |
+| Big Green Egg | German (B) | **70 °C / 158 °F minimum**, finished indirectly if short | 2 × 3 min a side with a quarter-turn |
 
-The one number is also the finding: the only tradition in this leaf that probes is the North American
-one, and what it states is the *safety* endpoint for poultry rather than a doneness preference — the
-same figure the cut file carries as its app target. The Swedish and Japanese sources cook sliders and
-small patties by colour in one to four minutes, which is only safe because the pieces are small; the
-Turkish source's 4–5 minutes a side is the closest thing in the corpus to a timing rule for a full-size
-patty, and it assumes a moderate fire.
+The numbers are the finding, and they are two different ideas of the same safety endpoint: the North
+American card states the USDA figure (165 °F) as a floor, while the German one states 70 °C and —
+more usefully for this app — tells the cook what to do when the patty is under it, which is to move it
+to the indirect side rather than to raise the fire. The three silent sources cook by colour and time:
+the Swedish and Japanese ones on sliders and small patties in one to four minutes, which is only safe
+because the pieces are small, and the Turkish one at 4–5 minutes a side, the closest thing in the
+corpus to a timing rule for a full-size patty, assuming a moderate fire. None of the five states a
+served figure, because a burger goes from the grate into the bun.
 
 ## What makes this method special
 
@@ -211,11 +237,12 @@ moment rather than the clock.
 
 ## Collection status and search log
 
-- **Rebuilt 2026-12-05.** The previous leaf held three sources; one was a whole flattened chicken breast rather than ground chicken, two were American blogs that also appeared in the other leaves, and none was in the ToR recipe format.
-- **Searched in-language.** Swedish (`kycklingburgare grill`, `kycklingsliders`), English (`grilled ground chicken burgers`), Turkish (`ızgara tavuk köfte`, `mangalda tavuk köfte`), Japanese (`炭火 焼き つくね`, `焼き鳥 つくね`).
-- **Fetched and read in full (HTTP 200, 2026-12-05)**: arla.se, saltandlavender.com, sabah.com.tr, oceans-nadia.com.
+- **Rebuilt 2026-12-05**, and given a fifth source — the German kamado card — on 2026-12-06. The previous leaf held three sources; one was a whole flattened chicken breast rather than ground chicken, two were American blogs that also appeared in the other leaves, and none was in the ToR recipe format.
+- **Searched in-language.** Swedish (`kycklingburgare grill`, `kycklingsliders`), English (`grilled ground chicken burgers`), Turkish (`ızgara tavuk köfte`, `mangalda tavuk köfte`), Japanese (`炭火 焼き つくね`, `焼き鳥 つくね`), German (`Hähnchenhackbällchen Kerntemperatur`, `Chicken Burger Kerntemperatur 70 Grad`).
+- **Fetched and read in full (HTTP 200)**: arla.se, saltandlavender.com, sabah.com.tr, oceans-nadia.com (2026-12-05); biggreenegg.eu (2026-12-06).
+- **Examined and rejected on 2026-12-06**: Arla Deutschland's *Gegrillter Hähnchen Burger* — its 75 °C tip and its 70 °C-then-grill-5-minutes instruction are exactly the pull-and-serve pair this leaf needs, but the patties are halved breast fillets, not ground chicken, so it is not this cut; DasKochrezept's *Niedertemperaturburger* (pork mett, 75 °C in a 95 °C oven); Jules' Menu's *Hackbällchen im Ofen* (mixed pork/beef, and its 74 °C note is for poultry mince in general rather than this recipe).
 - **Examined and rejected**: Arla's *Grillad kycklingburgare med ädelost* and *Kycklingburgare med rökt paprika* (both thin-sliced breast fillet, not ground chicken); Great British Chefs' lamb-rump and chicken pages (no ground-chicken grill recipe); yemek.com's *Izgara Tavuk Köftesi* kept as a second Turkish source but not stored, since one tradition may appear only once in a leaf.
 - **Culinary groups represented**: A (Japanese), B (North American), C (Turkish), D (Swedish) — all four.
-- **Numeric sources**: 1 (Salt & Lavender, 165 °F). Two more are needed before the consensus table may open.
+- **Numeric sources**: 2 (Salt & Lavender 165 °F; Big Green Egg 70 °C minimum with an indirect finish). One more numeric source with a pull *and* a served figure is needed before the consensus table may open.
 
-> ⚠️ **COLLECTION COMPLETE (4 sources, four groups) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-05.
+> ⚠️ **COLLECTION COMPLETE (5 sources, four groups) — ANALYSIS GATE NOT MET (2 numeric sources).** Verified 2026-12-06.

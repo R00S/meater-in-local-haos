@@ -51,31 +51,7 @@ källor nedan håller badet under två timmar, och de tyska säger rent ut att t
 
 ## Source recipes
 
-### 1. Rehrücken sous vide im Dampfgarer (inspired by eat.de)
-**Inspired by**: eat.de; https://eat.de/rezept/rehruecken-sous-vide (fetched 2026-12-04)
-**Serves**: 2 · **Prep**: 10 min · **Cook**: 51 min
-
-**Ingredients**
-- 400 g Rehrücken, boned
-- 2 garlic cloves
-- 2 rosemary sprigs, 2 thyme sprigs
-- ½ tsp juniper, ½ tsp allspice, ½ tsp peppercorns
-- Salt
-- 2 tbsp sunflower oil, plus oil for searing
-
-**Method**
-1. Trim the sinews and preheat the steamer to **55 °C**.
-2. Grate the garlic, chop the herbs, toast the spices and pound everything with salt and oil into a paste.
-3. Rub the meat with the paste and vacuum-seal it.
-4. Cook 50 minutes sous vide.
-5. Sear 30 seconds per side in hot oil.
-6. Rest briefly and slice against the grain.
-
-*The site's own table recommends 54 °C as "wonderfully juicy" for roe deer.*
-
----
-
-### 2. Roe Deer Venison sous-vide with Roe Deer Jus (inspired by Stefan's Gourmet Blog)
+### 1. Roe Deer Venison sous-vide with Roe Deer Jus (inspired by Stefan's Gourmet Blog)
 **Inspired by**: Stefan's Gourmet Blog; https://stefangourmet.com/2012/06/10/roe-deer-venison-sous-vide-with-roe-deer-jus/ (fetched 2026-12-04)
 **Serves**: 4 · **Prep**: 30 min · **Cook**: 4 h stock + 2 h bath
 
@@ -93,9 +69,10 @@ källor nedan håller badet under två timmar, och de tyska säger rent ut att t
 5. **Cook sous vide 1.5–2 hours at 53 °C.** The author cites Modernist Cuisine for the temperature.
 6. Strain and reduce the stock and mount it with cold butter. Slice the loin thick and season lightly.
 
+
 ---
 
-### 3. Sous Vide Venison Loin with Basil, Plum and Rue (inspired by Franchi Food Academy)
+### 2. Sous Vide Venison Loin with Basil, Plum and Rue (inspired by Franchi Food Academy)
 **Inspired by**: Matteo Carassai, Franchi Food Academy; https://www.franchifoodacademy.com/en/recipies/sous-vide-venison-loin-with-basil-plum-and-rue (fetched 2026-12-04)
 **Serves**: 4 · **Prep**: 30 min · **Cook**: 1 h 20 min
 
@@ -117,9 +94,10 @@ källor nedan håller badet under två timmar, och de tyska säger rent ut att t
 
 *The Italian chef's 64 °C is the highest sous-vide figure found and is a plated-dish choice, not the consensus.*
 
+
 ---
 
-### 4. Rehrücken sous-vide mit Wurzelgemüse (inspired by Handelshof)
+### 3. Rehrücken sous-vide mit Wurzelgemüse (inspired by Handelshof)
 **Inspired by**: Handelshof, "Köstliches Wild: Rehrücken sous-vide"; https://www.handelshof.de/dam/jcr:bd689e3f-5ec3-4b4d-a989-355cf611cdeb/koestliches-wild-rehruecken-sous-vide.pdf (fetched 2026-12-04)
 **Serves**: 6 · **Prep**: 30 min · **Cook**: 1 h 55 min
 
@@ -141,22 +119,27 @@ källor nedan håller badet under två timmar, och de tyska säger rent ut att t
 5. Sear the carrots, then the meat, about 30 seconds on all sides.
 6. Rest briefly and slice.
 
+
 ---
 
-### 5. Sous-vide then grill finish (inspired by WEIDEWILD and Grillfürst)
-**Inspired by**: WEIDEWILD; https://weidewild.de/blogs/rezepte/rehruecken-vom-grill-rosa-kraeuterbutter and Grillfürst; https://www.grillfuerst.de/magazin/bbq-guides/rehruecken-rezept (fetched 2026-12-04)
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 1–1.5 h bath + 1 min sear
+### 4. Comber z sarny, konfitura z jarzębiny i moreli (inspired by Wojciech Modest Amaro)
+**Inspired by**: Wojciech Modest Amaro, CANAL+ KUCHNIA, series "Natura kuchni polskiej" (episode 3); https://www.canalpluskuchnia.pl/przepisy/comber-z-sarny-konfitura-z-jarzebiny-i-moreli-kurki-w-pianie-z-palonego-masla-i-rosa-z-natki-pietruszki (fetched 2026-12-06)
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 45 min in the bath + 5 min rest
 
 **Ingredients**
-- 1 Rehrücken, boned, 400–800 g
-- Salt, pepper, juniper, rosemary
-- Butter or oil for the finish
+- 1 bone-in comber z sarny (roe deer saddle)
+- Flaky sea salt, black pepper, 15 ml game stock, 5 g butter, ½ sprig of rosemary
+- 10 g clarified butter for the finish
+- *Rowan-and-apricot conserve*: 1 kg apricots, 900 g frozen rowan berries, 500 ml carrot juice, 650 g sugar, 50 ml lemon juice, rosemary sprigs and flowers
+- *To serve*: chanterelles finished in butter and chicken stock, parsley oil, burnt-butter foam
 
 **Method**
-1. Season the loin and vacuum-seal it with butter or a herb rub.
-2. **WEIDEWILD: 56 °C for exactly one hour.** Then 30 seconds per side on a blazing grill for the crust.
-3. **Grillfürst: 56 °C for 90 minutes, or 58 °C for a slightly firmer result.** Pat dry and flame 45 seconds per side in a hot pan or with a torch.
-4. Slice across the grain and season with flaky salt.
+1. Season the saddle with flaky salt and vacuum-seal it with the game stock, butter, rosemary and pepper.
+2. **Cook it in a water bath at 56 °C for 45 minutes.**
+3. Cut the meat off the bone, sear it on all sides in clarified butter and rest it 5 minutes on kitchen paper.
+4. Cut it lengthwise through the middle so the meat opens out, and plate it.
+5. The conserve is cooked in the same bath — 85 °C for 2 hours, cooled for 8 hours, then 85 °C again for 2 hours — and kept cold.
+6. **Pull temperature: not stated by source.** The 56 °C bath is the only figure on the page; the chef gives no probe reading and no served temperature, and the 5-minute rest after the sear is the only carry-over the recipe allows for.
 
 ---
 
@@ -164,15 +147,23 @@ källor nedan håller badet under två timmar, och de tyska säger rent ut att t
 
 | Source | Country | Bath temperature | Time |
 |---|---|---|---|
-| eat.de | DE | 55 °C (site table: 54 °C) | 50 min |
 | Stefan's Gourmet Blog | NL | 53 °C | 1.5–2 h |
 | Franchi Food Academy | IT | 64 °C | 1 h 20 min |
 | Handelshof | DE | 58 °C, "for roe even 54 °C" | 55 min |
-| WEIDEWILD | DE | 56 °C | 1 h |
-| Grillfürst | DE | 56 °C / 58 °C | 90 min |
+| CANAL+ Kuchnia (Amaro) | PL | 56 °C | 45 min |
 
-**Consensus bath**: 54–56 °C, with 53 °C (Modernist Cuisine) and 58 °C as the ends of the range and
-the Italian 64 °C as an outlier for a breaded, seared medallion dish. The Swedish warning against
-long low-temperature holds is respected by every source here: none exceeds two hours.
+**Consensus bath**: 53–58 °C, with the Dutch home cook's 53 °C and the German retailer's 58 °C as the
+ends of the band and the Italian 64 °C as an outlier for a plated, seared medallion dish. The Polish
+chef's 56 °C for a whole bone-in saddle sits exactly inside it and is the shortest cook in the leaf at
+45 minutes — the bone is the reason: it is the only source here that cooks the cut on the bone, and it
+comes out of the bath, off the bone, seared and rested five minutes. The Swedish warning against long
+low-temperature holds is respected by every source: none exceeds two hours.
+
+**Repair, 2026-12-06.** The leaf held six source entries, four of them German, and one of them was a
+composite card citing two German pages at once. The eat.de card and the composite WEIDEWILD/Grillfürst
+card were removed and a Polish chef's card was added, so the leaf now holds four sources in four
+traditions (Netherlands, Italy, Germany, Poland). The removed entries' figures are kept here: eat.de
+55 °C for 50 minutes (54 °C in its own site table), WEIDEWILD 56 °C for exactly one hour, Grillfürst
+56 °C for 90 minutes or 58 °C for a firmer result.
 
 **Representative coding value**: 55 °C.

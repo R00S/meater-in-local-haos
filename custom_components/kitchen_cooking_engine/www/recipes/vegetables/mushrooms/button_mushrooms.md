@@ -15,6 +15,7 @@ methods:
 - oven_roast
 - saute
 - simmer
+- steam
 doneness:
 - name: caramelized
   target_c: 160
@@ -24,8 +25,8 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: 1106
-cooking_methods_researched: 1 # Surveyed 2026-12-06 in Swedish, Danish, Polish, German, Italian, Turkish, Indian, English, Greek, Hungarian and Russian; seven methods registered with a leaf each (air_fryer, braise, grill, oven_bake, oven_roast, saute, simmer). The braise and the stuffed oven bake were collected in the 2026-12-06 pass from Greek, Hungarian, Polish, Russian, Italian and Turkish sources. Still uncollected as methods of their own: deep-frying of breaded or battered mushrooms (no slug in the tree; Polish pieczarki panierowane, Italian funghi fritti) and steaming (Japanese sakamushi and chawanmushi, Chinese steamed 口蘑 — real, but not yet fetched to the leaf standard).
+improvement_potential: 818
+cooking_methods_researched: 1 # Surveyed 2026-12-06 in Swedish, Danish, Polish, German, Italian, Turkish, Indian, English, Greek, Hungarian, Russian, Japanese, Chinese, Korean and Thai; eight methods registered with a leaf each (air_fryer, braise, grill, oven_bake, oven_roast, saute, simmer, steam). The braise and the stuffed oven bake came from Greek, Hungarian, Polish, Russian, Italian and Turkish sources; the steam leaf, written in the 2026-12-06 pass, rests on a Kyoto shōjin kitchen, a French cooking school, a southern-Italian card and a Russian editor's steamer guidance. Still uncollected as a method of its own: deep-frying of breaded or battered mushrooms (Polish pieczarki panierowane, Italian funghi fritti, the Russian batter version) — there is no `deep_fry` slug in the tree, so it is a question for the method list, not for this file. Chinese steamed 口蘑 is real (a 下厨房 card steams 口蘑 with quail egg) but that page could not be read past HTTP 429 and a slider captcha, so it is a recorded open gap, not a source.
 quality_assessed: 2026-12-06
 rest_time_min: 0
 rest_time_max: 1
@@ -35,11 +36,11 @@ carryover_temp_c: 1
 
 ## Cut profile
 
-A button mushroom is the immature, unopened fruiting body of *Agaricus bisporus* — the same species sold brown as cremini and mature and open as portobello — and it is not a piece of an animal but a fungal structure grown from a network of hyphae. It has no muscle, no fat and no collagen; what it does have is water, roughly nine tenths of its weight, held inside cells whose walls are built of chitin rather than the cellulose of a plant or the connective tissue of meat. That single fact decides every method on this cut: heat must first drive the water out through the cell walls, and only then can the surface reach the temperatures at which its sugars and amino acids brown. A crowded pan, a lukewarm oven or a wet mushroom therefore steams instead of roasting, which is why nearly every source in this cut insists on dry caps, one layer and a hot surface. Because the cap collapses as it loses water, the piece shrinks visibly and its texture goes from spongy to firm to leathery, and doneness is a texture and a colour rather than an internal temperature.
+A button mushroom is the immature, unopened fruiting body of *Agaricus bisporus* — the same species sold brown as cremini and mature and open as portobello — and it is not a piece of an animal but a fungal structure grown from a network of hyphae. It has no muscle, no fat and no collagen; what it does have is water, roughly nine tenths of its weight, held inside cells whose walls are built of chitin rather than the cellulose of a plant or the connective tissue of meat. That single fact decides every method on this cut: heat must first drive the water out through the cell walls, and only then can the surface reach the temperatures at which its sugars and amino acids brown. A crowded pan, a lukewarm oven or a wet mushroom therefore steams instead of roasting, which is why nearly every source in this cut insists on dry caps, one layer and a hot surface. Because the cap collapses as it loses water, the piece shrinks visibly and its texture goes from spongy to firm to leathery, and doneness is a texture and a colour rather than an internal temperature. Steaming is the one deliberate exception: it never drives the water off, so it never browns the cap either, and its whole craft is a clock measured in half-minutes.
 
 ## Styckesprofil
 
-Champinjonen är den omogna, stängda fruktkroppen av *Agaricus bisporus* — samma art som säljs brun som kastanjechampinjon och som fullt utvecklad, öppnad portabello. Den är ingen muskel och inget styckningsdetalj av ett djur utan en svampkropp uppbyggd av hyfer, och den innehåller varken fett eller bindväv. Det som avgör hur den ska tillagas är i stället vattnet, ungefär nio tiondelar av vikten, som hålls inne i celler med kitin i väggarna. Värmen måste först driva ut vattnet genom cellväggarna, och först därefter kan ytan bli så varm att sockerarterna och aminosyrorna bryns. Därför steker alla källor i den här filen på torr svamp, i ett lager och på het yta — en trång panna eller en ljum ugn ger ångad, grå svamp i stället för brynt. I svenskt kök används champinjonen framför allt till champinjonsås och stuvning, till toast och paj, som tillbehör till stekt kött och i sallader, och den ska inte sköljas mer än nödvändigt eftersom den suger vatten som sedan måste kokas bort igen.
+Champinjonen är den omogna, stängda fruktkroppen av *Agaricus bisporus* — samma art som säljs brun som kastanjechampinjon och som fullt utvecklad, öppnad portabello. Den är ingen muskel och inget styckningsdetalj av ett djur utan en svampkropp uppbyggd av hyfer, och den innehåller varken fett eller bindväv. Det som avgör hur den ska tillagas är i stället vattnet, ungefär nio tiondelar av vikten, som hålls inne i celler med kitin i väggarna. Värmen måste först driva ut vattnet genom cellväggarna, och först därefter kan ytan bli så varm att sockerarterna och aminosyrorna bryns. Därför steker alla källor i den här filen på torr svamp, i ett lager och på het yta — en trång panna eller en ljum ugn ger ångad, grå svamp i stället för brynt. Att ånga svampen är det medvetna undantaget, och då är det ingen färg som gäller utan en klocka i halva minuter: hatten ska bli fast och blek, inte mjuk och vattnig. I svenskt kök används champinjonen framför allt till champinjonsås och stuvning, till toast och paj, som tillbehör till stekt kött och i sallader, och den ska inte sköljas mer än nödvändigt eftersom den suger vatten som sedan måste kokas bort igen.
 
 ## Cooking methods
 
@@ -52,6 +53,7 @@ Champinjonen är den omogna, stängda fruktkroppen av *Agaricus bisporus* — sa
 | Simmer | [simmer](./button_mushrooms-simmer.md) | Sliced into stock or milk and simmered briefly, then creamed — the soup method |
 | Braise | [braise](./button_mushrooms-braise.md) | Browned, a little liquid in, lid on — pörkölt, stifado, duszone pieczarki: the mushroom finished in a sauce |
 | Oven bake | [oven_bake](./button_mushrooms-oven_bake.md) | Stems pulled, hollow stuffed, cap baked as a container at 180–200 °C until the filling browns |
+| Steam | [steam](./button_mushrooms-steam.md) | Halved, parcelled or whole in vapour, 30 seconds to 10 minutes: no browning at all, the cap stays plump and pale — the Japanese shōjin finish, the French and Italian wrapped versions, the Russian basket |
 
 ## Safety
 
@@ -78,10 +80,11 @@ foraged mushroom, so the safety question here is spoilage and grit, not toxins.
 | D | Russian | шампиньон (шампиньоны) | Gastronom.ru, *Тушёные шампиньоны в сметане* — "Шампиньоны свежие 400 г"; and *Фаршированные шампиньоны* — "Шампиньоны королевские 16 шт." | this cut |
 | B | Hungarian | csiperke; gomba | Sóbors, *Klasszikus gombapörkölt* — "700 g csiperke felszeletelve", the cultivated button mushroom named by species | this cut |
 | B | Greek | μανιτάρια champignon | Άκης Πετρετζίκης, *Μανιτάρια στιφάδο* — "1 κιλό μανιτάρια champignon", the Greek word followed by the French loan the market uses | this cut |
+| A | Japanese | マッシュルーム (mashurūmu) | 精進料理 阿じろ, *マッシュルームの酒蒸し* — "マッシュルーム 8個", the cultivated mushroom written in katakana as the loanword Japanese cooks use | this cut |
 
-The index records only what a fetched page printed. Names for this cut in Japanese, Chinese and
-French **were not** looked up in a fetched source in this pass and are therefore absent rather than
-guessed.
+The index records only what a fetched page printed. Names for this cut in Chinese and French
+**were not** looked up in a fetched source and are therefore absent rather than guessed; the
+Japanese row was added on 2026-12-06 from the Kyoto shōjin card cited in the steam leaf.
 
 ## Behaviour across treatments
 
@@ -94,6 +97,7 @@ guessed.
 | Simmered in stock or milk | It gives its water and its savour to the liquid within minutes and softens without browning at all |
 | Braised under a lid | It browns first, then keeps enough water to stay plump while the sauce reduces around it |
 | Stuffed and baked | The cap dries from outside while the filling keeps it wet; juices collect in the hollow and must be absorbed by the stuffing |
+| Steamed, or finished under a lid | Nothing browns and nothing dries; the cap softens in minutes, keeps its shape and goes watery-soft if it is left a few minutes too long |
 
 ## Prominent recipes
 
@@ -139,22 +143,26 @@ that large caps stay watery if they are not pre-baked empty.
 - [Oven Roast](./button_mushrooms-oven_roast.md)
 - [Sauté](./button_mushrooms-saute.md)
 - [Simmer](./button_mushrooms-simmer.md)
+- [Steam](./button_mushrooms-steam.md)
 
 ## Improvement potential
 
-1106
+818
 
 ### Improvement priorities
 
-1. Two methods are confirmed and still have no leaf: **deep-frying** of breaded or battered mushrooms
-   (Polish *pieczarki panierowane*, Italian *funghi fritti*, the Russian batter version) has no slug in
-   the tree at all — that is a question for the method list, not for this file — and **steam**, which
-   Japanese *sakamushi*/*chawanmushi* and Chinese steamed garlic mushroom dishes genuinely use, has not
-   yet been fetched to the leaf standard. Steam is the next leaf owed here.
-2. Group A rests on a single South Indian source inside the sauté leaf, and the braise and oven-bake
-   leaves added on 2026-12-06 are Group A-free too: the East Asian dishes found for this cut name the
-   mushroom 口蘑 or マッシュルーム and are steamed, stir-fried or simmered in soups, so the honest next step
-   is a Group A leaf that exists (steam, or a second sauté source) rather than an import into these.
+1. One confirmed method still has no leaf: **deep-frying** of breaded or battered mushrooms (Polish
+   *pieczarki panierowane*, Italian *funghi fritti*, the Russian batter version). There is no
+   `deep_fry` slug in the tree, so that is a question for the method list, not for this file. **Steam**
+   was the leaf owed here and was written on 2026-12-06 — four sources in four traditions (Japanese,
+   French, Italian, Russian; groups A, B, D). One gap inside it is recorded rather than filled: the
+   下厨房 card that steams 口蘑 with quail egg (Chinese, a genuine Group A recipe for this exact mushroom)
+   answered HTTP 429 and then a slider captcha, so it is not cited.
+2. Group A now rests on the Japanese shōjin card in the steam leaf and the South Indian card in sauté,
+   and the braise and oven-bake leaves added on 2026-12-06 are still Group A-free: the East Asian dishes
+   found for this cut name the mushroom 口蘑 or マッシュルーム and are steamed, stir-fried or simmered in
+   soups, so the honest next step is a Group A source read in full (a Chinese steamed 口蘑 card, or a
+   second stir-fry), not an import into the braise.
 3. The air-fryer leaf is the only one with a single culinary group (B, four sources from the US, the
    UK, Germany and Italy); it meets the collection floor in count but not in diversity. The braise leaf
    reaches only Groups B and D and the oven-bake leaf B, C and D, for the same reason.

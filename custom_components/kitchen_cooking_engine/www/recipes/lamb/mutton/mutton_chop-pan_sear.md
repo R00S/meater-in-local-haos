@@ -152,9 +152,36 @@ Fårkotlett i panna ska stekas hårt och snabbt: lägg kotletten på fettkanten 
 
 ---
 
+### 5. Svenskt Kött — Rosmarinmarinerade lammkotletter på potatiskompott (Swedish)
+**Inspired by**: Svenskt Kött (the Swedish meat industry's own body), "Rosmarinmarinerade lammkotletter på potatiskompott"; https://svensktkott.se/recept/rosmarinmarinerade-lammkotletter-p-potatiskompott/ (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 2 hr marinade · **Cook**: 2–3 min per side · **Rest**: not stated
+
+*The leaf's first Swedish card and its first from an industry body rather than a cook: 700 g of single bone-in chops marinated two hours in lime, rosemary and Dijon, then fried in butter two to three minutes a side and served on a warm potato salad. The recipe states no temperature — but the same publisher prints the cut's own innertemperatur table on its cutting-detail page (rare 54–56 °C, medium 56–58 °C, well done 70 °C), which is recorded below as a publisher convention, not as a figure this recipe gives.*
+
+**Ingredients**
+- 700 g single lamb chops, bone in (enkla lammkotletter, med ben)
+- Salt and ground black pepper
+- Butter, for frying
+- *Marinade*: 3 tbsp lemon olive oil, 1½ dl lime juice, ¾ dl chopped fresh rosemary or thyme, 1½ tbsp French mustard, 1 small red onion, finely chopped
+- *Potato compote*: 500 g small firm potatoes, 2 tbsp lemon olive oil, 2 tsp honey, 1½ dl sun-dried tomatoes in oil, sliced, 2 tbsp capers, roughly chopped, ½ dl caper berries, 2 dl scallions, thinly sliced
+
+**Method**
+1. Put the chops in double freezer bags, whisk the marinade together, pour it over and make sure it covers the chops all round. Refrigerate 2 hours.
+2. Boil the potatoes soft in salted water. Stir the olive oil and honey together, mix with the tomatoes, capers, caper berries and scallion and fold into the potatoes. Put a lid on and set aside.
+3. Drain the chops and season with salt and pepper.
+4. Heat butter in a frying pan and fry the chops 2–3 minutes a side.
+5. Insert the probe from the side into the centre of the eye, clear of the bone, before the second side is turned. **Pull temperature: not stated by source** — the recipe's cue is 2–3 minutes a side, and its publisher's cutting page gives 54–56 °C for rare and 56–58 °C for medium on this cut.
+6. Serve the chops freshly fried on the potato compote. Final serving temperature: **not stated by source**; the recipe gives no rest.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **4 source recipes** from four national traditions. Only one of them states an internal temperature at all (the Australian table, 50–75 °C by doneness), and **none states a numeric final serving temperature after resting**. Under `RECIPE_ANALYSIS_TOR.md` a numeric source needs both, so this leaf holds **zero numeric sources** and the `## Temperature consensus` table stays closed.
+This leaf holds **5 source recipes** from five national traditions. Only one of them states an
+internal temperature in its own recipe (the Australian table, 50–75 °C by doneness), and **none
+states a numeric final serving temperature after resting**. Under `RECIPE_ANALYSIS_TOR.md` a
+numeric source needs both, so this leaf holds **zero numeric sources** and the
+`## Temperature consensus` table stays closed.
 
 | Source | Tradition | Pull stated | Final serving temperature |
 |--------|-----------|-------------|---------------------------|
@@ -162,6 +189,18 @@ This leaf holds **4 source recipes** from four national traditions. Only one of 
 | Maehashi | Australian (Group B) | 62 °C / 145 °F for medium rare (table 50–75 °C) | not stated |
 | Vinodh | Indian, Tamil Nadu (Group A) | not stated — "well done", falling off the bone | not stated |
 | MatPrat | Norwegian (Group D) | not stated — colour plus 2–3 min under a lid | not stated |
+| Svenskt Kött | Swedish (Group D) | not stated in the recipe — publisher's cutting page gives 54–56 °C rare, 56–58 °C medium, 70 °C well done | not stated |
+
+The Swedish row is the one that has to be read carefully. **Svenskt Kött's recipe gives no
+number**; the numbers above come from the same publisher's cutting-detail page for
+*lammkotletter*, which prints a three-row innertemperatur table and the advice to take the meat
+off the heat before it reaches the target because the core keeps rising — 1–2 °C on small pieces,
+3–5 °C on large ones. That is a national industry body publishing a cut-temperature convention,
+which is a different kind of evidence from a recipe that tells you what to probe for, and it is
+counted as neither a pull nor a served figure here. Its numbers are nonetheless the closest thing
+the leaf has to a Group D benchmark, and they sit two degrees under the Australian card's
+62 °C-for-medium-rare and four under this project's own 54 °C medium-rare target at the top of
+the rare band.
 
 The one number that does exist is worth recording against the cut file: the Australian source marks **62 °C as medium rare**, while this project's cut file puts medium rare at 54 °C and treats 60 °C as medium. Two traditions, one pan, four degrees apart in what they call the same word — the divergence is the finding, and it is why the cut file's `recommended_doneness` should not be read as a universal.
 
@@ -178,8 +217,20 @@ Pan searing is the fastest way to get a mutton chop browned on both faces with a
 - **Searched 2026-12-05.** Languages and terms: English ("fried mutton chops", "lamb chops pan fry", "mutton chops masala"), Norwegian ("lammekoteletter", "lammekoteletter sennepsmør"), Swedish ("fårkotlett", "lammkotletter panna"), Danish ("lammekoteletter"), German ("Hammelkotelett"), Tamil/Indian terms ("mutton chops masala", "Arcot mutton chops").
 - **Fetched and read in full**: BBC Food (Tebbutt), RecipeTin Eats (Maehashi), Kannamma Cooks (Vinodh), MatPrat.
 - **Examined and rejected**: ICA (HTTP 403), Maangchi (HTTP 403), Serious Eats (HTTP 402), Lurpak's Danish lammekoteletter (read, but it is a butter-brand serving suggestion with three steps and no separate method research to add).
-- **Culinary groups present**: A (Indian), B (British, Australian), D (Norwegian). Group C is absent from this leaf — the Moroccan and Turkish chop traditions are grilled and oven-baked respectively, and are stored in the sibling leaves.
+- **Second pass 2026-12-06.** Added the Swedish industry card (Svenskt Kött,
+  *Rosmarinmarinerade lammkotletter på potatiskompott*, read in full today) after Swedish-language
+  searches (`lammkotletter`, `fårkotlett`, `lammkotletter panna`) that the first pass had run only
+  as terms, without landing a publisher. Two further Svenskt Kött chop recipes were read and not
+  used: *Citronmarinerade dubbla lammkotletter* (8 double chops, grilled **or** fried, 3 minutes a
+  side) duplicates this leaf's method and its sibling grill leaf, and *Dubbla lammkotletter med
+  myntasås* belongs to the oven-roast leaf. Also examined and not used: receptfavoriter.se's
+  lammkotletter (63 °C medium / 68 °C well done) is a user-facing recipe site without a named
+  author, and its figures are cooking targets rather than a pull-and-rest pair.
+- **Culinary groups present**: A (Indian), B (British, Australian), D (Norwegian, Swedish).
+  Group C is absent from this leaf — the Moroccan and Turkish chop traditions are grilled and
+  oven-baked respectively, and are stored in the sibling leaves — and no Moroccan, Turkish or
+  West African pan-seared chop has been found in any language searched so far.
 - **Mutton vs lamb**: only the British source names mutton; the Australian, Indian and Norwegian sources are written for lamb or goat chops of the same position. They are stored as their traditions' pan-seared chop, not as mutton-specific recipes.
 - **Not found**: any pan-sear source that states both a pull and a final serving temperature, which is what keeps this leaf's consensus table closed.
 
-> ⚠️ **COLLECTION COMPLETE (4 sources, 4 traditions) — analysis gate not met (0 numeric sources).** Verified 2026-12-05.
+> ⚠️ **COLLECTION COMPLETE (5 sources, 5 traditions) — analysis gate not met (0 numeric sources).** Verified 2026-12-06.
