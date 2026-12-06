@@ -25,8 +25,8 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 1710
-cooking_methods_researched: 1 # Surveyed 2026-12-05 in Swedish, Danish, Turkish, Japanese and English; four methods registered with a leaf each (air_fryer, grill, oven_bake, pan_fry). Deep-frying of a breaded patty is real but is a breaded whole-fillet preparation in the Nordic sources read, not this cut.
+improvement_potential: 1174
+cooking_methods_researched: 1 # Surveyed 2026-12-05 and re-surveyed 2026-12-06 in Swedish, Danish, Turkish, Japanese and English; four methods registered with a leaf each (air_fryer, grill, oven_bake, pan_fry). Deep-frying of a breaded patty is real but is a breaded whole-fillet preparation in the Nordic sources read, not this cut. Smoking is real but published only by American pellet-grill sites (BBQ Hero, TopShelf), one tradition, so no smoker leaf was created; sous vide and steam/poach still have no published ground-poultry patty in any language searched.
 quality_assessed: 2026-12-05
 rest_time_min: 2
 rest_time_max: 5
@@ -72,26 +72,52 @@ runt om i ugnen. Livsmedelsverket räknar färs som genomstekt vid 70 °C. Appen
 74 °C enligt USDA:s tabell. Mät alltid i mitten av den tjockaste biffen, från sidan, och lita mer på
 termometern än på tiden — ytan kan se färdig ut långt innan kärnan är det.
 
+## Prominent recipes
+
+### Kycklingsliders med chilidipp och tomatsalsa (Swedish, Christian Hellberg / Arla)
+**Source**: arla.se; https://www.arla.se/recept/kycklingsliders-med-chilidipp-och-tomatsalsa (fetched 2026-12-05) · **Serves** 4 (16 sliders)
+Sixteen small patties of minced chicken bound with egg yolk and cream, grilled about a minute a side and
+finished with cheddar — the Swedish answer to the cut's leanness, and its most-cooked shape.
+
+### Kyllingefrikadeller, ovnsbagt (Danish, Madens Verden)
+**Source**: madensverden.dk; https://madensverden.dk/kyllingefrikadeller/ (fetched 2026-12-06) · **Serves** 12 frikadeller
+Chicken patties baked 15–18 minutes at 180 °C fan to a core of **75 °C** — the page publishes the same
+mixture for pan and oven, and this is the oven version.
+
+### Kycklingburgare (Swedish, Anders Levén / Köket.se)
+**Source**: koket.se; https://www.koket.se/anders_leven/huvudratter/kyckling_och_fagel/kycklingburgare (fetched 2026-12-05) · **Serves** 4
+Minced chicken with chèvre, curry and mint, fried 10 minutes "ordentligt" in oil or butter and rested 2 —
+the weekday pan burger, and the source states no core temperature.
+
+### ノンフライヤーつくね (Japanese, Nakashi)
+**Source**: nakashisama.com; https://nakashisama.com/airfryer-tsukune-recipe (fetched 2026-12-05) · **Serves** 2–3
+300 g minced chicken shaped into tsukune and air-fried 10–12 minutes, turned once — the leaf's Group A
+card and the only one that states a hold time: **75 °C core held for at least a minute**.
+
 ## Research files by cooking method
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Pan Fry | `chicken_burger-pan_fry.md` | ✅ 4 sources (SE, AU, TR, JP), all four groups, 0 numeric — consensus not open (2026-12-05) |
+| Pan Fry | `chicken_burger-pan_fry.md` | ✅ 5 sources (SE, AU, TR, JP, US), all four groups, 1 numeric (165 °F) — consensus not open (2026-12-06) |
 | Grill | `chicken_burger-grill.md` | ✅ 4 sources (SE, US, TR, JP), all four groups, 1 numeric at 74 °C — consensus not open (2026-12-05) |
 | Air Fryer | `chicken_burger-air_fryer.md` | ✅ 4 sources (JP, DK, TR, US), all four groups, 2 numeric (75 °C held, 74 °C) — consensus not open (2026-12-05) |
-| Oven Bake | `chicken_burger-oven_bake.md` | ⚠️ partial — 1 source (TR), **new method 2026-12-05** |
+| Oven Bake | `chicken_burger-oven_bake.md` | ✅ 5 sources (TR, DK, JP, US, SE), all four groups, 2 numeric (75 °C core, 165 °F) — consensus not open (2026-12-06) |
 
-## Method survey (2026-12-05)
+## Method survey (2026-12-05, re-surveyed 2026-12-06)
 
-Four methods are confirmed with real published recipes for this cut and all four have leaves. `oven_bake`
-was discovered in this pass — a Turkish oven-baked chicken köfte at 180 °C on parchment — and registered
-with a partial leaf. Rejected after search: **deep-fry** (the Nordic breaded-chicken burger recipes found,
-Köket.se and Cervera, bread a whole thigh fillet rather than this cut, and the one ground-chicken
-deep-fry source, Turkish *tavuk köftesi* fried in oil, is the same pan method at a higher heat, already
-covered by the pan-fry leaf); **steam/poach** (no published recipe for a burger patty, though Japanese
-tsukune are boiled before grilling in some sources, which is a preparation step rather than a serving
-method); **sous vide** (no credible published recipe for ground poultry patties was found in any of the
-five languages searched).
+Four methods are confirmed with real published recipes for this cut and all four now have complete
+leaves. `oven_bake` was discovered on 2026-12-05 and was a one-source stub until 2026-12-06, when it was
+rebuilt to five sources from four groups. Rejected after search: **deep-fry** (the Nordic
+breaded-chicken burger recipes found, Köket.se and Arla, bread a whole thigh fillet rather than this cut,
+and the one ground-chicken deep-fry source, Turkish *tavuk köftesi* fried in oil, is the same pan method
+at a higher heat, already covered by the pan-fry leaf); **smoker** (real — BBQ Hero smokes patties at
+350 °F to 165 °F and TopShelf glazes them — but every source found is an American pellet-grill site, one
+tradition, which cannot carry a leaf under the diversity rule; recorded here so the next pass does not
+search for it again from scratch); **steam/poach** (no published recipe for a burger patty, though
+Japanese tsukune are boiled before grilling in some sources, which is a preparation step rather than a
+serving method); **sous vide** (no credible published recipe for ground poultry patties was found in any
+of the five languages searched, and the safety literature for ground poultry makes a 74 °C bath the same
+as cooking it).
 
 ## Names for this cut in other languages — reference index
 
@@ -120,17 +146,18 @@ pass defined them, and a name without a source is not a name.
 
 ## Improvement potential
 
-1710
+1174
 
 ### Improvement priorities
 
-1. **Finish the oven-bake leaf** — it has one source and no numeric one. A Swedish or Danish oven-baked
-   ground-chicken patty and a UK or US baked patty would close both the diversity and the count.
-2. **Open a consensus somewhere.** Every leaf has four sources and every leaf is short of the three
-   numeric sources the analysis gate needs; the whole cut currently holds three numbers (74 °C twice,
-   75 °C held once). A fourth numeric source in any leaf is the single highest-value addition.
-3. **Groups A and C now appear in every finished leaf**, which was the cut's largest documented gap
-   before this pass; keep that when adding sources rather than replacing one tradition with another.
+1. **Open a consensus somewhere.** Four leaves now hold 4–5 sources each, but the whole cut holds only
+   five numbers (74 °C three times, 75 °C once, and the air-fryer leaf's two), and none of them is a
+   pull-and-serve pair. A source that states both — a test-kitchen card written that way — is the single
+   highest-value addition in any leaf.
+2. **Groups A and C appear in every finished leaf** now, including the rebuilt oven-bake leaf; keep that
+   when adding sources rather than replacing one tradition with another.
+3. **Smoker is rejected on diversity, not on existence.** Two American pellet-grill recipes are in the
+   search log; a non-American smoked ground-chicken recipe would turn it into a registerable method.
 4. **Deep-fry and steam remain unregistered** on purpose. If a real ground-chicken deep-fry recipe is
    found (a breaded minced patty, not a breaded fillet), it needs its own method and leaf.
 

@@ -12,9 +12,11 @@ carryover_temp_c: 4
 -->
 # Moose Steak × Smoker — Recipe Temperature Research
 
-> **Partial leaf.** Two verified sources, one of them numeric. The method is real and is cooked on
-> both sides of the Atlantic, but the leaf does not yet meet the 4–6 source-recipe gate in
-> `RECIPE_COLLECTION_TOR.md`, and no consensus below should be read as settled.
+> **Partial leaf — and the survey says why.** Two verified sources, one of them numeric. A second
+> search on 2026-12-06 looked for the four smoked moose records the collection needs and found them
+> all **roast-shaped**: the published smoked moose recipes are whole joints (`moose_roast`), not
+> steaks, and they belong to that cut's stub leaf rather than here. Filling this leaf would mean
+> filing another cut's recipes, so it stays at two sources and says so.
 
 ## Tree position
 
@@ -119,6 +121,22 @@ sätts i mitten av den tjockaste muskeldelen.
 - **Sources saved**: 2 — American (The Dude Blog, hot-smoked elk backstrap) and Finnish (Jahti & Kalastus, cold-smoked cured moose fillet). Two different traditions, and two different methods inside "smoker": hot smoke to a steak endpoint, and cold smoke as curing.
 - **Numeric sources**: 1 (American, 130 °F). **Two more are needed before `## Temperature consensus` may be opened** (`RECIPE_ANALYSIS_TOR.md`, Purpose); the leaf is therefore recorded as partial and the analysis sections are not written.
 - **Culinary groups represented**: B (American) and D (Finnish).
+- **Second search, 2026-12-06 — the finding that closes this leaf at two sources.** Four more written
+  smoked-moose recipes were read today and **all four smoke a whole joint, not a steak**:
+  - **Bowhunter** (US, Jenny Nguyen-Wheatley, 2019): 2½ lb moose loin or tender roast, seared, smoked
+    at 275 °F to **125 °F** and carried over to **135 °F** under foil, 1 h 15 min, rest 10–15 min;
+    https://www.bowhunter.com/editorial/smoked-moose-roast-cranberry-mint-sauce-recipe/363542 (200).
+  - **Ontario OUT OF DOORS** (Canada, Susan Kane-Doyle): a 7-lb moose roast marinated up to 72 h,
+    smoked to **160 °F**, tented 30 min; https://oodmag.com/smoked-moose-roast (200).
+  - **MatPrat** (Norway): *Røkt elgstek* — brined overnight, smoked in a covered pot in a 100–110 °C
+    oven, about 1 h per kilo, core **65 °C**, rest at least 15 min;
+    https://www.matprat.no/oppskrifter/gjester/rokt-elgstek (200).
+  - **bbqhero.com** (US): a "Smoked Moose Steak" page stating a 225 °F pit and a 125 °F pull before a
+    direct sear, but the page names no author and no publication, so it is not cited.
+  The first three are `moose_roast` recipes and are recorded here only as a pointer: that cut's
+  `moose_roast-smoker.md` is a stub, and these three would fill it. They are **not** filed in this
+  leaf, because a joint smoked to 125–135 °F or to 160 °F is not a steak cook and the project's rule
+  is one cut per file. Filling the steak leaf with them would have made a partial look finished.
 - **Searches run** (2026-12-05, curl, HTTP status recorded):
   - American: `smoked elk backstrap`, `smoked moose steak` — thedudeblog.com (200) was kept; bbqhero.com (403) states a 225 °F pit and a 125 → 135 °F two-stage pull in the search index but could not be read, so it is not cited; arteflame.com rejected as AI-assisted.
   - Finnish: `savustettu hirvenliha`, `savuhirvi` — jahtimedia.fi (200) kept; meillakotona.fi (200) is a smoking guide with temperatures rather than a recipe, and was not counted; yle.fi (200) is a news article quoting a smokehouse master at 72 °C, also not a recipe.
@@ -127,6 +145,15 @@ sätts i mitten av den tjockaste muskeldelen.
 
 ## What this leaf still needs
 
-1. Two more sources from different traditions, at least one numeric: a Norwegian hot-smoked `elgbiff` or a Swedish `varmrökt älgfilé` would fill it.
-2. A decision on whether the Finnish cold-smoked, cured fillet belongs in this leaf or deserves its own method register; it is recorded here because the source calls the process smoking and because no other leaf covers curing.
-3. A Group A or C smoked treatment, if one exists in-language.
+1. Two more **steak-shaped** sources from different traditions, at least one numeric. The 2026-12-06
+   search found none: every further smoked-moose recipe in print smokes a joint. A Norwegian
+   hot-smoked `elgbiff` or a Swedish `varmrökt älgfilé` would still fill it, and neither exists in the
+   sources read so far.
+2. A decision on whether the Finnish cold-smoked, cured fillet belongs in this leaf or deserves its own
+   method register; it is recorded here because the source calls the process smoking and because no
+   other leaf covers curing. If a curing method is ever registered, this source moves there.
+3. A Group A or C smoked treatment, if one exists in-language; none was found, and no Group A or C
+   cuisine cooks *Alces alces*.
+4. **The pointer that matters more than this leaf:** the three roast-shaped sources logged above belong
+   in `moose_roast-smoker.md`, which is a stub. That is the higher-value collection, and it is the
+   sibling cut's file, so it was reported rather than written here.

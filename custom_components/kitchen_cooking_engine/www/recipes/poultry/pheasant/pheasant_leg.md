@@ -14,6 +14,7 @@ methods:
 - braise
 - confit
 - oven_roast
+- pan_fry
 - pressure_cooker
 - sous_vide
 doneness:
@@ -50,8 +51,8 @@ doneness:
   max_f: 187
   usda_safe: true
   recommended: true
-improvement_potential: 1702
-cooking_methods_researched: 1 # Surveyed 2026-12-06 in English, Swedish, Danish, French, German, Austrian, Italian, Hungarian, Japanese and Chinese; five methods registered with a leaf each (braise, confit, oven_roast, pressure_cooker, sous_vide). Searched and not registered: smoker (every smoking recipe found is for the whole bird and belongs to pheasant_whole), grill (one recipe-database entry for stuffed grilled legs, no named author or publication), pan_fry (the Swedish Fasan Provençale and the Italian cosce di fagiano sources pan-fry the leg but were not collected as a leaf in this pass).
+improvement_potential: 966
+cooking_methods_researched: 1 # Surveyed 2026-12-06 in English, Swedish, Danish, French, German, Austrian, Italian, Turkish, Hungarian, Japanese and Chinese; six methods registered with a leaf each (braise, confit, oven_roast, pan_fry, pressure_cooker, sous_vide). Searched and not registered: smoker (every smoking recipe found is for the whole bird and belongs to pheasant_whole), grill (one recipe-database entry for stuffed grilled legs, no named author or publication, and no second grill source), and boiling/steaming (no pheasant-leg recipe found outside the pressure cooker).
 quality_assessed: 2026-12-06
 rest_time_min: 10
 rest_time_max: 15
@@ -65,10 +66,11 @@ The pheasant leg is the dark half of the bird: the drumstick and the thigh, take
 leg-and-thigh piece, with a thin skin, almost no fat under it, and a set of long tendons running the
 length of the drumstick. It is the part of a pheasant that does not respond to fast heat. Where the
 breast is done in half an hour and punished by a minute too long, the leg is still chewy at that
-point and only becomes pleasant when its collagen and tendons have been given time — which is why
-every tradition in the two leaves here either buries the leg in fat (confit) or simmers it in liquid
-(braise), and why both of those leaves are ends in themselves rather than ways to cook a whole bird
-faster.
+point and only becomes pleasant when its collagen and tendons have been given time. That single fact
+organises the six leaves: confit buries the leg in fat, braise and the pressure cooker simmer it in
+liquid, sous vide holds it at one temperature for hours, and only the oven and the frying pan put it
+on a plate inside an hour — which is why those two are for young birds and the pale, sliceable leg,
+and the other four for old ones and the shreddable one.
 
 A pheasant works for a living, and an old cock bird's legs are tougher and more flavourful than a
 pen-reared hen's; both traditions here scale their time to the bird's age rather than to its weight.
@@ -84,9 +86,10 @@ Fasanens lår är fågelns mörka halva: klubban och låret, tagna av i ett styc
 klubba, med tunt skinn, nästan inget fett under skinnet och långa senor som löper genom klubban. Det
 är den del av fasanen som inte svarar på snabb värme. Bröstet är klart på en halvtimme och straffas
 av en minut för mycket, medan låret fortfarande är segt då och bara blir trevligt när bindväv och
-senor fått tid — och därför lägger varje tradition i de två metodfilerna antingen låret i fett
-(confit) eller låter det sjuda i vätska (brässering), och därför är båda metoderna mål i sig och
-inte sätt att laga en hel fågel snabbare.
+senor fått tid. Det enda faktumet organiserar de sex metodfilerna: confit lägger låret i fett,
+brässering och tryckkokaren låter det sjuda i vätska, sous vide håller det på en temperatur i timmar,
+och bara ugnen och stekpannan lägger det på tallriken inom en timme — därför är de två för unga
+fåglar och det skärbara låret, och de fyra andra för gamla fåglar och det trådiga.
 
 En fasan arbetar för sin föda, och en gammal tupp har segare och smakrikare lår än en uppfödd höna;
 båda traditionerna skalar tiden efter fågelns ålder snarare än efter vikten. En gräns är värd att
@@ -107,10 +110,10 @@ en kock kan tänkas sticka termometern i låret, inte en samstämmighet som käl
 ## Safety
 
 USDA treats pheasant as poultry: 74 °C in the innermost part of the thigh and the thickest part of
-the breast. The confit and braise sources reach and pass that figure by cooking for hours in fat at
-80–90 °C or in liquid at a bare simmer, so the safety point is met long before the texture point —
-the two leaves record the sources' own cues rather than a probe figure, because none of them states
-one.
+the breast. The confit, braise, sous-vide and pressure-cooker sources reach and pass that figure by cooking
+for hours in fat at 80–90 °C, in liquid at a bare simmer or under pressure, so the safety point is
+met long before the texture point — the leaves here record the sources' own cues rather than a
+probe figure, because none of them states one.
 
 ## Names for this cut in other languages
 
@@ -150,33 +153,41 @@ breasts about five minutes a side, the bone-in legs longer — judged by clear j
 probe, then one minute at 170 °C under sliced garlic butter so that it melts over the meat.
 https://svenskjakt.se/viltsmak/fasan-provencale/ (fetched 2026-12-06)
 
+### Cuban mojo pheasant legs (Roger Seddon, Countryside Alliance)
+Four legs marinated overnight in a mojo of orange, lime, garlic, cumin, oregano, mint and coriander,
+then baked skin down for 15 minutes at 180 °C fan, turned, basted and baked 15 minutes more — the
+cut's only Group C recipe, and the one that shows the leg taking a Caribbean marinade without any
+of the fat or liquid the northern methods add.
+http://www.countryside-alliance.org/library/cuban-mojo-pheasant-legs (fetched 2026-12-06)
+
 ## Research files by cooking method
 
 - [Braise](./pheasant_leg-braise.md)
 - [Confit](./pheasant_leg-confit.md)
 - [Oven Roast](./pheasant_leg-oven_roast.md)
+- [Pan Fry](./pheasant_leg-pan_fry.md)
 - [Pressure Cooker](./pheasant_leg-pressure_cooker.md)
 - [Sous Vide](./pheasant_leg-sous_vide.md)
 
 ## Improvement potential
 
-1702
+966
 
 ### Improvement priorities
 
-1. Five methods now have leaves and two of them are partials by design: the smoker was searched and
-   found only for whole birds (Project Upland, Hank Shaw, The Online Grill — all whole birds, so it is
-   `pheasant_whole`'s method, not this cut's), and the pressure-cooker leaf holds three sources from
-   two traditions.
-2. Grill is the open lead: a recipe-database entry for pancetta-wrapped grilled legs exists, but it
-   names no author or publication, so it is recorded rather than registered.
-3. No leaf of the five states a numeric source that gives both a pull temperature and a numeric
+1. Six methods now have leaves. Two are still short: `pan_fry` has three sources from three
+   traditions and `pressure_cooker` has four sources from three, so both miss the four-tradition row
+   and say so. Neither was padded to reach it.
+2. Grill is still the open lead: a recipe-database entry for pancetta-wrapped grilled legs exists and
+   the Swedish and Danish magazines describe grilling the bird, but no authored grilled-leg recipe
+   with quantities has been fetched, so it is recorded rather than registered.
+3. No leaf of the six states a numeric source that gives both a pull temperature and a numeric
    serving temperature, so no `## Temperature consensus` is open anywhere in the cut; the sous-vide
    leaf comes closest, with bath temperatures but no internal ones. The gap is a corpus fact about how
-   game-bird legs are written, recorded in each leaf.
+game-bird legs are written, recorded in each leaf.
 4. Culinary Group A is represented in the pressure-cooker leaf only (the Japanese hunter's guide) and
-   Group C is empty in all five; the in-language searches and what they returned are logged in each
-   leaf rather than left as an assumption.
+   Group C now has one source, the Cuban mojo legs in `oven_roast`; the in-language searches and what
+   they returned are logged in each leaf rather than left as an assumption.
 5. No separate pheasant-thigh cut is warranted: every source read treats leg and thigh as one piece
    (*legs and thighs*, *cuisses*, *fasanlår*), and the only split any source makes is the Austrian one
    between the upper leg used for roasting and the lower leg that goes into the fond — which is a

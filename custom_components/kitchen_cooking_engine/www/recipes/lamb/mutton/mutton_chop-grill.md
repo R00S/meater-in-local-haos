@@ -108,17 +108,64 @@ Fårkotlett på grill ska ha stark direkt värme och kort tid, för den grövre 
 
 ---
 
+### 4. Holger Rørby Madsen — Grillede lammekoteletter (Danish)
+**Inspired by**: Madens Verden, Holger Rørby Madsen, "Grillede lammekoteletter (sådan griller du en lammekotelet)"; https://madensverden.dk/grillede-lammekoteletter (fetched 2026-12-06)
+**Serves**: 2 · **Prep**: 10 min (+ 6–8 h marinade) · **Cook**: 10 min · **Rest**: 5–10 min
+
+*The Danish home-cooking site of a cookbook author, and the only source in this leaf that prints a core-temperature table for the cut itself: rosa 58–62 °C, gennemstegt 70+ °C, with the note that the core rises two to three degrees while the chop rests. The chop is marinated in rosemary and garlic and turned every ninety seconds.*
+
+**Ingredients**
+- 2 lamb chops, about 250 g each
+- 0.5 dl rapeseed oil
+- 2 tbsp fresh rosemary, chopped
+- 3 garlic cloves
+- 1 tsp salt
+
+**Method**
+1. Stir the oil and the salt together, chop the rosemary and crush the garlic into the same bowl.
+2. Dry the chops, rub the marinade well in, put them in a bag and leave 6–8 hours in the refrigerator.
+3. Grill over direct heat, hot but not fierce, 3–4 minutes a side, turning every 1½ minutes so the chop stays juicy.
+4. Insert the probe from the side into the centre of the eye at the first turn, clear of the bone. **Pull at 58–62 °C** (136–144 °F) — the source's own core-temperature table for *rosa*, printed on the same page.
+5. Rest 5–10 minutes covered with foil, the rest the source's FAQ gives, and its note is that the core rises 2–3 degrees in that time. Final serving temperature: **not stated by source**.
+6. Season again, lay a slice of butter on each chop and serve.
+
+---
+
+### 5. MatPrat (Norwegian egg and meat council) — Grillede lammekoteletter med kryddermiks (Norwegian)
+**Inspired by**: MatPrat, "Grillede lammekoteletter med kryddermiks"; https://www.matprat.no/oppskrifter/kos/grillede-lammekoteletter-med-kryddermiks (fetched 2026-12-06)
+**Serves**: 4 · **Prep**: 30 min (+ 1 h at room temperature) · **Cook**: 6 min · **Rest**: not stated by source
+
+*The Norwegian industry body's recipe: two spice mixes — one toasted whole-seed mix, one a wet paste — rubbed into eight double chops and grilled in a ridged pan for two to three minutes a side. It states no core temperature at all, which makes it the counterweight to the Danish table above.*
+
+**Ingredients**
+- 8 double lamb chops
+- 2 tbsp neutral oil, for the pan
+- *Spice mix 1*: 2 tbsp coriander seeds, 1 tbsp cumin seeds, 2 tsp mustard seeds, 1 tsp whole cardamom, 1 tbsp salt, 2 tsp ground ginger, 1 tsp ground cinnamon
+- *Spice mix 2*: 2 tsp dried oregano, 1 tsp finely chopped fresh rosemary, 3 tsp caraway, 2 tbsp salt, 1 tsp cumin seeds, ½ tsp turmeric, 1 red chilli, 1 clove garlic, 1 dl olive oil
+
+**Method**
+1. Toast the coriander, cumin, mustard seeds and cardamom in a dry pan about 3 minutes, cool, then grind with the salt, ginger and cinnamon.
+2. Blitz the second mix to a fine paste and loosen it with the olive oil.
+3. Rub the spice mix into both sides of the chops, about 2 tbsp per double chop, and leave them at room temperature about 1 hour.
+4. Oil a hot grill pan and grill the chops 2–3 minutes a side.
+5. Insert the probe into the thickest part of the eye from the side after the first turn, clear of the bone and the fat edge. **Pull temperature: not stated by source** — the source's only cue is the 2–3 minutes a side.
+6. Serve with root mash or roast potatoes and a salad. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **3 source recipes**. Two of them state an internal pull temperature (49–52 °C for the American chop; 52–62 °C by preference for the Moroccan chops) and one states none at all (Sri Lankan Tamil). **No source states a numeric final serving temperature after resting**, so under `RECIPE_ANALYSIS_TOR.md` this leaf holds **zero numeric sources** (a numeric source states both a bolded pull temperature and a numeric final serving temperature) and the `## Temperature consensus` table stays closed. What the sources do say is recorded here instead, in their own terms:
+This leaf holds **5 source recipes from four culinary groups and five traditions** (Sri Lankan Tamil, American, Moroccan, Danish, Norwegian), so the collection gate is met in count and in diversity. The analysis gate is not: three sources state an internal pull or core figure (49–52 °C for the American chop, 52–62 °C by preference for the Moroccan, 58–62 °C for the Danish), two state none at all, and **no source states a numeric final serving temperature after resting**. Under `RECIPE_ANALYSIS_TOR.md` a numeric source needs both lines, so this leaf holds **zero numeric sources** and the `## Temperature consensus` table stays closed. What the sources do say is recorded here instead, in their own terms:
 
 | Source | Tradition | Pull stated | Final serving temperature |
 |--------|-----------|-------------|---------------------------|
 | Shanmugalingam | Sri Lankan Tamil (Group A) | not stated — 3–4 min/side, browned | not stated |
 | Mylan | American (Group B) | 49–52 °C / 120–125 °F | not stated |
 | Benkhalti | Moroccan (Group C) | 52–62 °C / 125–145 °F by preference | not stated |
+| Madsen | Danish (Group D) | 58–62 °C / 136–144 °F for *rosa*, the page's own core table | not stated — the page says the core rises 2–3° while resting |
+| MatPrat | Norwegian (Group D) | not stated — 2–3 min/side | not stated |
 
-Two findings survive the missing gate: the American steakhouse source pulls **below** the 54 °C the cut file marks as `recommended_doneness: medium_rare`, while the Moroccan street source pulls **through** the whole range from 52 to 62 °C and treats the top of it as ordinary. The divergence is a genuine difference in what the chop is for — a thick saddle chop served rosy, versus thin street chops cooked to the guest's preference.
+Three findings survive the missing gate. First, the American steakhouse source pulls **below** the 54 °C the cut file marks as `recommended_doneness: medium_rare`, while the Moroccan street source pulls **through** the whole range from 52 to 62 °C and treats the top of it as ordinary. Second, the Danish source is the only one that puts a number on the cut's *rosa* band as a table — 58–62 °C — which is four to six degrees above the American pull for the same word, a divergence that is convention (pull versus served, thin chop versus thick) rather than disagreement about meat. Third, the Norwegian industry recipe states no figure at all and judges by two to three minutes a side: the two Nordic sources for the same cut and the same method sit on opposite sides of the numeric line, which is exactly why this leaf cannot open a consensus table. The divergence is a genuine difference in what the chop is for — a thick saddle chop served rosy, versus thin street chops cooked to the guest's preference.
 
 ## What makes this method special
 
@@ -133,8 +180,11 @@ Grilling gives a mutton chop a charred, fat-crisped surface and a still-rosy cen
 - **Searched 2026-12-05.** Languages and terms: English ("mutton chop recipe", "grilled mutton chop", "mutton chops grilled"), German ("Hammelkotelett"), Swedish/Norwegian/Danish ("fårkotlett", "lammekoteletter", "fårekoteletter"), Arabic and South Asian terms via the cut file's language index.
 - **Fetched and read in full** (all HTTP content returned, no paywall, no redirect): Great British Chefs (Shanmugalingam), Food52 (Mylan), Salima's Kitchen (Benkhalti).
 - **Examined and rejected**: Serious Eats grilled lamb chops (HTTP 402 paywall — could not read, so not cited), Maangchi (HTTP 403), ICA (HTTP 403).
-- **Culinary groups present**: A (Sri Lankan Tamil), B (American), C (Moroccan). Group D is absent: Norwegian and Swedish sources found for this cut are pan-fried or oven-roasted (see the sibling leaves), not grilled, and no Nordic grilled *mutton* chop recipe was confirmed.
-- **Not found**: a fourth tradition for this leaf. The leaf holds 3 of the 4–6 sources the collection gate asks for; a fourth grilled mutton-chop recipe from a fourth tradition is still owed.
+- **Culinary groups present (after the 2026-12-06 pass)**: A (Sri Lankan Tamil), B (American), C (Moroccan), D (Danish, Norwegian) — all four.
+- **Searched 2026-12-06** in the languages the Nordic traditions publish in, to close the Group D row that the first pass left open: Norwegian ("grillet lammekotelett", "grillede lammekoteletter kryddermiks"), Danish ("grillede lammekoteletter", "lammekoteletter grill kernetemperatur") and Swedish ("grillad fårkotlett").
+- **Fetched and read in full on 2026-12-06**: madensverden.dk (Holger Rørby Madsen) and matprat.no (the Norwegian egg and meat council). Both are named-authority sources; the Danish one prints a core-temperature table, the Norwegian one none.
+- **Examined and not used on 2026-12-06**: rema.no, oda.com and kiwi.no (retailer recipe pages with quantities but no named author), bobedre.dk (a magazine card that grills a whole *lammekrone* cut into chops — a different cut x method), nrk.no (Tareq Taylor's grilled lamb, written for entrecôte rather than the chop).
+- **Still owed**: a grilled mutton-chop source that states both a pull and a served temperature. Neither Nordic source does, and the three earlier ones do not either.
 - **Mutton vs lamb**: only the Sri Lankan and American sources name mutton itself; the Moroccan source is written for lamb chops of the same rib/loin position. It is stored here as the tradition's grilled chop and is not claimed to be a mutton-specific recipe.
 
-> ⚠️ **COLLECTION INCOMPLETE — 3 of 4–6 sources, consensus gate not met (0 numeric sources).** Verified 2026-12-05.
+> ⚠️ **COLLECTION GATE MET IN COUNT AND DIVERSITY (5 sources, 4 groups) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.

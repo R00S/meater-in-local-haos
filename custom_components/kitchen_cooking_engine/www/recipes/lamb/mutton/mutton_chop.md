@@ -15,6 +15,7 @@ methods:
 - grill
 - oven_roast
 - pan_sear
+- sous_vide
 doneness:
 - name: rare
   target_c: 49
@@ -57,8 +58,8 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 1727
-cooking_methods_researched: 1
+improvement_potential: 991
+cooking_methods_researched: 1 # Surveyed 2026-12-05 and again 2026-12-06 in English, French, Danish, Norwegian, Swedish, Turkish, Moroccan French, Hindi/Urdu, Tamil and Georgian. Five methods registered with a leaf each (braise, grill, oven_roast, pan_sear, sous_vide). Confirmed but unregistered: charcoal/braai (South African braai culture; no fetched recipe), and pressure-cooking, which is stored inside the braise leaf because both Indian sources use a pressure cooker for the chop rather than as a separate method.
 quality_assessed: 2026-12-05
 rest_time_min: 5
 rest_time_max: 10
@@ -80,14 +81,38 @@ A mutton chop is a rib or loin chop from a sheep older than about a year — in 
 
 Fårkotlett skärs av revbenen eller ryggen på ett får som är äldre än ett år och är samma detalj som lammkotletten, men med grövre fiber, mörkare kött och hårdare fettkant. Köttet har starkare och mer aromatisk smak än lamm och tål därför kryddning och hård värme, men den magra muskeln i mitten har nästan inget eget fett — därför ska fettkanten ligga mot värmen och ytan brynas ordentligt, annars blir kotletten torr innan den blir genomstekt. Stekt i panna eller på grill blir den klar på några minuter och ska då vara rosa i mitten; ligger den längre tappar den saften snabbt. I ugn kan den ligga på en bädd av potatis och lök och bli klar samtidigt som tillbehöret. Bräserad i gryta med lock blir den möteslös och släpper från benet, och det är den metoden som passar de grövsta kotletterna och äldre djur bäst. Sond från sidan i mitten av muskeln, borta från ben och fettkant, och mät igen efter vilan eftersom temperaturen stiger en aning.
 
+## Prominent recipes
+
+### Jaffna-style grilled mutton chops (Sri Lankan Tamil, Cynthia Shanmugalingam)
+**Source**: Great British Chefs; https://www.greatbritishchefs.com/recipes/jaffna-grilled-mutton-chops-recipe (fetched 2026-12-05) · **Serves** 2
+Chops rubbed with a house-roasted Jaffna curry powder and grilled 10 minutes under radiant heat, rested
+10 minutes — the northern Tamil reading of the cut, and the only Group A card among these four.
+
+### Mutton chaap (Mughlai, Ruby Pathak / Archana's Kitchen)
+**Source**: archanaskitchen.com; https://www.archanaskitchen.com/recipe/mutton-chaap-recipe (fetched 2026-12-05) · **Serves** 2–3
+Ribs marinated two hours in curd and warm spices, then pressure-cooked with browned onions until the
+meat leaves the bone — restaurant Mughlai cooking, where the chop is braised rather than grilled.
+
+### Double-cut roasted lamb chops (American, Chef Martin / ThermoWorks)
+**Source**: thermoworks.com; https://www.thermoworks.com/blogs/thermoblog/lamb-chops-recipe (fetched 2026-12-05) · **Serves** 4
+A two-stage oven cook on two-bone chops: roasted to **43 °C**, rested until the carryover peaks, then
+finished under the broiler and **pulled at 49 °C**, with 57 °C medium rare and 60 °C medium given as the
+final targets.
+
+### Fried mutton chops with griddled baby leeks (British, Matt Tebbutt / BBC Food)
+**Source**: bbc.co.uk/food; https://www.bbc.co.uk/food/recipes/fried_mutton_chops_77734 (fetched 2026-12-05) · **Serves** 2
+French-trimmed mutton loin chops fried hard for 10 minutes and rested 5, served with a cavolo nero
+dressing — the pan method the cut's British tradition keeps.
+
 ## Research files by cooking method
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
 | Pan Sear | `mutton_chop-pan_sear.md` | 4 sources — GB, AU, IN (Tamil Nadu), NO; groups A, B, D; no numeric source |
-| Grill | `mutton_chop-grill.md` | 3 sources — LK (Sri Lankan Tamil), US, MA; groups A, B, C; 1 source short of the gate |
+| Grill | `mutton_chop-grill.md` | 5 sources — LK (Sri Lankan Tamil), US, MA, DK, NO; groups A, B, C, D; no numeric source |
 | Oven Roast | `mutton_chop-oven_roast.md` | 4 sources — US, TR, SE, IN; groups A, B, C, D; 1 numeric source |
-| Braise | `mutton_chop-braise.md` | 3 sources — IN (Mughlai), PK, IE; groups A, B; 1 source short, no numeric source |
+| Braise | `mutton_chop-braise.md` | 4 sources — IN (Mughlai), PK, IE, MA; groups A, B, C; Group D still absent, no numeric source |
+| Sous Vide | `mutton_chop-sous_vide.md` | 4 sources — US, FR, GB, DK; groups B, D; no numeric source (a bath is not a pull-and-served pair) |
 
 ## Names for this cut in other languages — reference index
 
@@ -95,7 +120,8 @@ Fårkotlett skärs av revbenen eller ryggen på ett får som är äldre än ett 
 |-------|-------------------|------|----------------------------|--------|
 | B | English / Britain | mutton chop | BBC Food, Matt Tebbutt: "French-trimmed mutton loin chops, taken from the rack", fried 3–4 minutes a side to medium | this cut |
 | B | English / America | mutton chop | Food52, Tom Mylan: "a mutton or lamb saddle chop as long as it is wide", the New York steakhouse presentation | named comparator |
-| D | Norwegian | lammekotelett | MatPrat lists the cut under *lammesadel* (lamb saddle) and sells 8 chops for four portions | named comparator |
+| D | Norwegian | lammekotelett | MatPrat's own recipe asks for "8 stk. doble lammekotelett" for four portions and links the term to its cutting guide under *lammesadel* (lamb saddle) — the chop of the same position, cut for a younger animal (read 2026-12-06) | named comparator |
+| D | Danish | lammekotelet | Madens Verden, FAQ: "Lammekoteletter sidder på ryggen af lammet … de skæres typisk fra sadelstykket … nemlig rygkoteletter og koteletter af lammekam" (read 2026-12-06) | comparator |
 | D | Danish | lammekotelet | Lurpak recipe title "Lammekoteletter", chops about 2.5 cm thick fried 3 minutes a side until pink in the middle | comparator |
 | C | Turkish | kuzu pirzola | Cooking Gorgeous: "Pirzola is the Turkish word for a chop, usually a lamb rib chop… Firinda means in the oven" | named comparator |
 | B | Greek | paidakia | My Greek Dish recipe title "Greek Lamb Chops with Roast Potatoes (Paidakia)" — the page was not read in full in this pass | unverified |
@@ -104,13 +130,14 @@ The index is the search key for the next pass, not a claim of anatomical equival
 
 ## Improvement potential
 
-1727
+991
 
 ### Improvement priorities
 
-1. Grill and braise each hold 3 of the 4–6 sources the collection gate asks for. A fourth grilled mutton chop from a Group D tradition (Swedish or Norwegian grill) and a fourth braised chop from Group C or D (a Turkish or Georgian chop braise, not a shoulder stew) are the clearest gaps.
-2. No leaf holds three numeric sources, so no temperature consensus table can be opened on this cut. A tradition whose recipes state both a pull and a rested serving temperature is what would open one.
-3. `cooking_methods_researched` is set to 1 on the strength of this pass, but two methods were confirmed and left without leaves for lack of a source: **pressure-cooked chop** (now folded into braise, as both Indian sources use it) and **charcoal/braai chop** (South African braai culture, seen in an editorial survey but no fetched recipe). A South African source would add Group C to the grill leaf and settle whether `charcoal_grill` deserves its own method.
-4. The Swedish profile states no degree, which is correct for this pass: no fetched source gives a Swedish recommendation for mutton, and the frontmatter's USDA values are not Swedish figures.
+1. **No leaf holds three numeric sources**, so no temperature consensus table can be opened on this cut. What the leaves need is a tradition whose recipe states both a pull and a rested serving temperature; five of the six traditions fetched so far state one or the other, never both.
+2. **Group D in the braise leaf is the thinnest row left.** Danish and Norwegian braised chops are published as oven bakes with vegetables, and the one covered-pot Nordic card that was fetchable sits on an anonymous community site, which the source rules exclude. A Swedish or Norwegian printed chop braise would close it.
+3. **Confirmed but unregistered: charcoal/braai chop.** South African braai culture is documented in editorial surveys but no fetched recipe exists yet; a real one would add Group C to the grill leaf and settle whether `charcoal_grill` deserves its own method rather than being stored under `grill`.
+4. **Pressure-cooked chop is stored inside the braise leaf**, not as its own method: both Indian sources reach the braise by pressure cooker, and a separate leaf would have to draw four sources from one national tradition.
+5. The Swedish profile states no degree, which is correct: no fetched source gives a Swedish recommendation for mutton, and the frontmatter's USDA values are not Swedish figures.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

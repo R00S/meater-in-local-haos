@@ -131,17 +131,49 @@ Fårkotlett som bräseras ska ligga i en tjockbottnad gryta med lock och bara li
 
 ---
 
+### 4. La Cuisine Marocaine — Côtelettes d'agneaux aux poivrons (Moroccan)
+**Inspired by**: La Cuisine Marocaine, "Côtelettes d'agneaux aux poivrons"; https://www.la-cuisine-marocaine.com/recettes/viandes-700.html (fetched 2026-12-06)
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 20 min · **Rest**: not stated by source
+
+*A Moroccan home treatment of the chop rather than of the shoulder: the chops are seared first, then laid on a bed of peppers, tomato and onion with a little mutton stock and cooked down until the juice has gone — a shallow braise that ends dry, the opposite pole to the Irish stew in this leaf.*
+
+**Ingredients**
+- 8 lamb chops
+- ½ green, ½ yellow and ½ red pepper
+- 2 tomatoes
+- 2 large onions
+- 1 garlic clove, crushed
+- 4 tbsp olive oil
+- 1 tsp paprika
+- 1 tsp cumin
+- ½ bunch parsley, chopped
+- Salt and black pepper
+- 25 cl mutton stock
+- Mint sprigs and a lemon wedge, to serve
+
+**Method**
+1. Season the chops, sear them on both sides in a hot pan, lift them out and keep them warm.
+2. In another pan, soften the two sliced onions in the olive oil.
+3. Add the peppers, the chopped tomatoes, the paprika, cumin, salt, pepper and parsley, and let them cook down.
+4. When the vegetables are well cooked, add the crushed garlic and the stock.
+5. Lay the chops in the sauce and cook until the meat is done and the juice has completely evaporated — about 20 minutes in total.
+6. Insert the probe into the centre of the eye of the thickest chop, away from the bone, once the chops go into the sauce. **Pull temperature: not stated by source** — the source's endpoint is the meat cooked and the juice gone.
+7. Serve with mint sprigs and lemon wedges. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **3 source recipes** and **none of them states an internal temperature**, in either direction — which is normal for braises in these traditions, where doneness is judged by the meat leaving the bone and by the sauce, not by a probe. Under `RECIPE_ANALYSIS_TOR.md` this leaf therefore holds **zero numeric sources**, and the `## Temperature consensus` table stays closed.
+This leaf holds **4 source recipes from three culinary groups and four traditions** (Indian Mughlai, Pakistani, Irish, Moroccan), and **none of them states an internal temperature**, in either direction — which is normal for braises in these traditions, where doneness is judged by the meat leaving the bone and by the sauce, not by a probe. Under `RECIPE_ANALYSIS_TOR.md` this leaf therefore holds **zero numeric sources**, and the `## Temperature consensus` table stays closed.
 
 | Source | Tradition | Pull stated | Final serving temperature |
 |--------|-----------|-------------|---------------------------|
 | Pathak | Indian, Mughlai (Group A) | not stated — 5 whistles, tender to the bone | not stated |
 | Usmani | Pakistani (Group A) | not stated — sauce thick and dry, oil separating | not stated |
 | Keef Cooks | Irish (Group B) | not stated — 2 hours simmering, meat tender | not stated |
+| La Cuisine Marocaine | Moroccan (Group C) | not stated — 20 min, meat done and juice evaporated | not stated |
 
-What the leaf records instead is the agreement about the *state* the chop must reach: every source describes meat that has given up its grip on the bone, which for mutton on the rib is the point where the seam around the eye has converted — well above the 54 °C the cut file marks as the recommended doneness, and the reason braise is a different cooking problem from grill or pan sear on the same cut.
+What the leaf records instead is the agreement about the *state* the chop must reach, and the disagreement about how long it takes to get there. Three of the four sources want the meat to give up its grip on the bone — the two South Asian pots and the Irish stew, all of them an hour or more — which for mutton on the rib is the point where the seam around the eye has converted, well above the 54 °C the cut file marks as the recommended doneness. The Moroccan source is the outlier and worth carrying: twenty minutes in a shallow vegetable sauce leaves a chop that is cooked but not converted, a braise of the *sauce* rather than of the collagen. That is the same cut and the same covered-pan family producing two different dishes, and it is why braise is not one cooking problem but two.
 
 ## What makes this method special
 
@@ -156,8 +188,11 @@ Braising is the method that makes a mutton chop tender rather than merely cooked
 - **Searched 2026-12-05.** Languages and terms: English ("mutton chaap", "mutton chops curry", "Irish stew mutton chops", "Lancashire hotpot"), Urdu/Pakistani terms ("mutton karhai", "bhuna gosht"), Hindi/Indian terms ("mutton chaap", "mutton chops masala"), Turkish ("kuzu kapama"), Georgian ("chanakhi").
 - **Fetched and read in full**: Archana's Kitchen (Pathak), Great British Chefs (Usmani), Keef Cooks.
 - **Examined and rejected**: America's Test Kitchen Irish stew and NYT Irish stew (both written for shoulder, not chops; ATK paywalled), Donal Skehan's Irish stew (shoulder chunks, not chops), MatPrat's Irish stew (shoulder slices), the Georgian chanakhi recipes found (shoulder or leg meat, not chops).
-- **Culinary groups present**: A (Indian Mughlai, Pakistani) and B (Irish). **Groups C and D are absent** — the Turkish kapama and the Georgian chanakhi found in search are built on shoulder or leg, not on chops, so they are not stored under this cut.
-- **Not found**: a fourth tradition for this leaf and any numeric endpoint in a braised chop recipe. Both gaps are real work still owed, not research conclusions.
+- **Culinary groups present (after the 2026-12-06 pass)**: A (Indian Mughlai, Pakistani), B (Irish), C (Moroccan). **Group D is still absent**: the Danish and Norwegian braised-chop recipes found write the dish as an oven bake with vegetables ("lammekoteletter i ovn"), and the only Nordic covered-pot chop card that was fetchable came from an anonymous community site, which the ToR's source rules exclude.
+- **Searched 2026-12-06** in-language for the missing Group C and D rows: Moroccan French ("côtelettes d'agneau mijoté", "tagine côtelettes d'agneau", "côtelettes d'agneaux aux poivrons"), Danish ("lammekoteletter i gryde", "brasede lammekoteletter"), Norwegian ("lammekoteletter gryte"), Turkish ("kuzu pirzola tencere").
+- **Fetched and read in full on 2026-12-06**: la-cuisine-marocaine.com (Côtelettes d'agneaux aux poivrons).
+- **Examined and not used**: dk-kogebogen.dk's "lammekoteletter i ovn" (anonymous community site, oven bake rather than a braise), gocook.dk and madformadelskere.dk (oven bakes), kisikatesakademi.com.tr's fırında kuzu pirzola (oven roast), seriouseats.com's Bruce Aidells Turkish pomegranate lamb shoulder chops (correct cut, but the page returned only the ingredient list to this sandbox, so no method steps could be verified and it is not cited).
+- **Still owed**: any numeric endpoint in a braised chop recipe — no tradition fetched states one — and a Group D source.
 - **Mutton vs lamb**: the Irish source prefers mutton and names chops explicitly; the Indian and Pakistani sources are written for mutton (goat/sheep) ribs and chops.
 
-> ⚠️ **COLLECTION INCOMPLETE — 3 of 4–6 sources, no Group C or D source, consensus gate not met (0 numeric sources).** Verified 2026-12-05.
+> ⚠️ **COLLECTION GATE MET (4 sources, three groups; Group D still absent) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.

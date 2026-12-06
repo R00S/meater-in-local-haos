@@ -150,11 +150,38 @@ benet.
 
 ---
 
+### 5. Mikkel Bækgaard — Fasan med jordskokkepure (Danish)
+**Inspired by**: Mikkel Bækgaards Madblog, "Fasan med jorskokke-asparges-pure, grønne asparges og ærter"; https://www.mikkelsmadblog.dk/fasan-med-jorskokke-asparges-pure-groenne-asparges-og-aerter (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: not stated by source · **Cook**: 4–5 h at 75 °C · **Rest**: chilled if not served at once
+
+*The Danish home-cook version, and the clearest statement in the leaf of why the two halves of the
+bird are cooked apart: the legs and wings go in one bag with butter, salt and thyme, the breasts in
+another at a much lower temperature, and the cook says outright that the leg needs four to five hours
+at 75 °C where the breast needs three quarters of an hour at 60 °C.*
+
+**Ingredients**
+- 2 whole pheasants, parted into legs, wings and breasts
+- 4 tbsp butter
+- 3–4 stalks fresh thyme
+- Salt
+- Oil, for the final browning
+
+**Method**
+1. Part the pheasants; cut the legs out and divide them into upper and lower legs. Keep the carcass for the sauce.
+2. Put the legs and wings in a vacuum bag with the butter, salt and fresh thyme; seal and cook **4–5 hours at 75 °C**.
+3. Bag the breasts separately and cook 45 minutes at 60 °C (the cook's own note: 58 °C next time for a pinker breast).
+4. Open the bags, strain the liquid into the sauce and chill the meat if it is not to be served at once.
+5. Brown both legs and breasts in oil on a very hot pan a few minutes on each side just before serving.
+6. Insert the probe into the thickest part of a leg after the bath. **Pull temperature: not stated by source** — the bath is 75 °C and the cue is the browning. Final serving temperature: **not stated by source**.
+7. Serve with the reduced sauce, the purée and the peas, as the source does. The source's own tip for cooks without a circulator: braise the legs about 45 minutes in a pot with a little water and herbs, and that liquid goes into the sauce too.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **four source recipes** but only **three traditions** (Dutch, British, American twice),
-so the collection floor is met in count and not in diversity. The analysis gate is not met either:
-none of the four states an internal temperature or a final serving temperature, only a bath:
+This leaf holds **five source recipes from four traditions** (Dutch, British, Danish, American twice),
+so the collection floor and the diversity rule are satisfied. The analysis gate is not met either:
+none of the five states an internal temperature or a final serving temperature, only a bath:
 
 | Source | Tradition | Bath | Time | Internal temperature | Done cue the source gives |
 |--------|-----------|------|------|----------------------|---------------------------|
@@ -162,6 +189,7 @@ none of the four states an internal temperature or a final serving temperature, 
 | Campbell Brothers | British | 90 °C | 4–6 h | not stated | the thigh bone pulls free of the socket |
 | Anova Culinary | American | 76.7 °C (170 °F) | 12 h | not stated | the sear after the bath |
 | SOUS-VIDE Magazine | American | 74 °C (165.2 °F) | 1 h | not stated | the sear after the bath |
+| Mikkel Bækgaards Madblog | Danish | 75 °C | 4–5 h | not stated | very hot pan a few minutes a side before serving |
 
 The disagreement in this leaf is not about doneness but about what the leg is for: 74 °C for one hour
 makes a firm leg that can be stuffed and sliced, while 90 °C for four to six hours and 76.7 °C for
@@ -191,6 +219,8 @@ waiting and gains a leg that can be eaten off the bone or shredded with the fing
 ## Collection status and search log
 
 - **Created 2026-12-06** with the cut's fourth method, from four fetched recipes.
+- **Lifted 2026-12-06:** Mikkel Bækgaards Madblog added as the fifth source and the first Danish one,
+  so the leaf now meets the diversity rule (four traditions, two groups) rather than only the count.
 - **Searched in-language (2026-12-06):** English (`sous vide pheasant legs`, `sous vide pheasant
   confit`), Dutch (`fazant sous vide`, Stefan's blog found directly), Danish (`sous vide fasanlår`),
   Swedish (`sous vide fasanlår`), French (`cuisses de faisan sous vide`, `cuisses confites basse
@@ -204,10 +234,12 @@ waiting and gains a leg that can be eaten off the bone or shredded with the fing
   the two UK/US sources already here, kept as a duplicate rather than a fourth tradition;
   honest-food.net, outdoors-international.com and sportingroad.com all reproduce Hank Shaw's
   sous-vide-bag confit, which is the confit leaf's business and not a second tradition.
-- **Culinary groups represented:** B (Dutch, British, American). **Group A and Group C are empty** —
-  no South, Southeast or East Asian and no African, Caribbean, Levantine or Iranian sous-vide pheasant
-  leg recipe was found; the Japanese pheasant material located is hot-pot and pressure-cooker based.
+- **Culinary groups represented:** B (Dutch, British, Danish, American). **Group A and Group C are
+  empty** — no South, Southeast or East Asian and no African, Caribbean, Levantine or Iranian
+  sous-vide pheasant leg recipe was found; the Japanese pheasant material located is hot-pot and
+  pressure-cooker based, and note that Denmark is Group D by the project's definition, so this leaf's
+  row is **B + D**: the Danish card is the leaf's only Group D source.
 - **Numeric sources:** 0 — the bath temperatures are numeric, the internal ones are not stated.
   **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION GATE MET IN COUNT (4 sources, 3 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ⚠️ **COLLECTION GATE MET (5 sources, 4 traditions, Groups B + D) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.

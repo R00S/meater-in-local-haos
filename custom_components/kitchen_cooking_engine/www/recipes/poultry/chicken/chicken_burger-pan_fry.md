@@ -31,7 +31,7 @@ sticky and will not hold a shape on its own. Pan-frying cooks it by contact: the
 through one face at a time while the patty's own moisture escapes as steam. That is the method's
 central problem, because ground poultry is majority water and the patty has no fat cap or bone to
 protect it — a dry pan at high heat sets a crust in ninety seconds and leaves the centre raw, while a
-low pan steams the surface grey. The four traditions in this leaf solve it in the same two ways: a
+low pan steams the surface grey. The five traditions in this leaf solve it in the same two ways: a
 starchy binder (panko, *galeta unu*, *katakuriko*, breadcrumbs) to hold the water, and a lid. Covering
 the pan after the flip traps the steam that would otherwise be lost and finishes the interior by
 convection while the contact face keeps browning. Carryover is small, about 2 °C, because a 1.5 cm
@@ -173,9 +173,33 @@ tjockaste biffen, från sidan, och vänd bara en gång.
 
 ---
 
+### 5. Julie Andrews / Taste of Home — Ground Chicken Burgers (North American)
+**Inspired by**: Julie Andrews (Rockford, Michigan), tested by the Taste of Home Test Kitchen, "Ground Chicken Burgers", updated 1 August 2024; https://www.tasteofhome.com/recipes/ground-chicken-burgers/ (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 10 min · **Rest**: not stated
+
+*A bare-bones quarter-pound patty — mince, dry breadcrumbs and three dry seasonings, nothing wet — cooked in a nonstick skillet over medium heat. It is the leaf's only source that gives both a time and a temperature, and the only one that states plainly that the figure is a food-safety requirement rather than a preference.*
+
+**Ingredients**
+- 1 lb (450 g) ground chicken
+- ¼ cup dry bread crumbs
+- 1 tsp dried minced onion
+- ½ tsp garlic powder
+- ½ tsp salt
+- ¼ tsp pepper
+- 4 hamburger buns, split
+- Optional toppings: sliced tomatoes, lettuce, avocado, red onion, mayonnaise, ketchup, mustard
+
+**Method**
+1. Combine the breadcrumbs, onion, garlic, salt and pepper in a large bowl, then add the chicken and mix lightly but thoroughly without squeezing the meat.
+2. Shape into four ½-inch patties.
+3. Cook in a large nonstick skillet coated with cooking spray or a drizzle of oil over medium heat. Probe the centre of the thickest patty from the side. **Pull at 165 °F (74 °C)** — the source's stated figure, with the note that ground chicken must be cooked through and checked, and that it is all the more important for mince than for whole pieces.
+4. The source's timing is about five to seven minutes a side. Serve on the buns with toppings. Final serving temperature: **not stated by source** (served straight from the pan).
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **four source recipes from four culinary groups** (A Japan, B Australia, C Turkey, D Sweden), so the collection gate is satisfied. The analysis gate is not: **no source states an internal temperature at all**, so `## Temperature consensus` stays closed. What each source uses instead:
+This leaf holds **five source recipes from five national traditions in four culinary groups** (A Japan, B Australia and North America, C Turkey, D Sweden), so the collection gate is satisfied. The analysis gate is not: **one** source states a core temperature, and it states the safety endpoint rather than a pull-and-serve pair, so `## Temperature consensus` stays closed. What each source uses instead:
 
 | Source | Tradition (group) | Endpoint cue | Core temperature |
 |--------|-------------------|--------------|------------------|
@@ -183,8 +207,9 @@ This leaf holds **four source recipes from four culinary groups** (A Japan, B Au
 | RecipeTin Eats | Australian (B) | 2 min + flip + 1 min under a lid | not stated |
 | Yemek.com | Turkish (C) | 20 min total, or 180 °C / 30 min in an oven | not stated |
 | Delish Kitchen | Japanese (A) | 2 min + 4 min covered on low | not stated |
+| Taste of Home | North American (B) | 5–7 min a side over medium heat | **165 °F / 74 °C** |
 
-The finding is the same one the cut file records for every method here: the pan tradition times and looks, and the one number that matters — the safety endpoint for ground poultry — is left to the cook. The divergence worth noting is structural rather than thermal: two of the four sources (Japanese, Australian) finish the patty under a lid, one (Swedish) does not and relies on a thin patty, and one (Turkish) uses a ridged pan and a rested, chilled mixture.
+The finding is the same one the cut file records for every method here: the pan tradition times and looks, and the one number that matters — the safety endpoint for ground poultry — is left to the cook, except in the American test-kitchen card, which states it as a requirement and says so explicitly. The divergence worth noting is structural rather than thermal: two of the five sources (Japanese, Australian) finish the patty under a lid, one (Swedish) does not and relies on a thin patty, one (Turkish) uses a ridged pan and a rested, chilled mixture, and the American one uses a dry-crumb patty and no lid at all.
 
 ## What makes this method special
 
@@ -196,11 +221,11 @@ Pan-frying gives a chicken burger the one thing the cut cannot otherwise get: a 
 
 ## Collection status and search log
 
-- **Rebuilt 2026-12-05.** The previous leaf held three sources, two of them the same American blogs repeated in the other leaves, one a whole chicken breast rather than ground chicken, and no source met the ToR recipe format.
-- **Searched in-language.** Swedish (`kycklingburgare`, `kycklingfärs biffar`), English (`ground chicken burger`, `chicken mince burger`), Turkish (`tavuk köftesi`, `tavuk kıyması`), Japanese (`鶏つくね`, `鶏ひき肉`).
-- **Fetched and read in full (HTTP 200, 2026-12-05)**: koket.se, recipetineats.com, yemek.com, delishkitchen.tv.
+- **Rebuilt 2026-12-05**, and given a fifth source on 2026-12-06. The 2026-12-05 rebuild replaced three sources: two were the same American blogs repeated in the other leaves, one a whole chicken breast rather than ground chicken, and none met the ToR recipe format.
+- **Searched in-language.** Swedish (`kycklingburgare`, `kycklingfärs biffar`), English (`ground chicken burger`, `chicken mince burger`, `pan fried chicken patties 165`), Turkish (`tavuk köftesi`, `tavuk kıyması`), Japanese (`鶏つくね`, `鶏ひき肉`).
+- **Fetched and read in full (2026-12-06 for the new card)**: koket.se, recipetineats.com, yemek.com, delishkitchen.tv (all 2026-12-05), tasteofhome.com (2026-12-06, HTTP 200; the structured recipe data was read from the page).
 - **Examined and rejected**: Arla's *Kycklingburgare* and *Kycklingburgare med currycoleslaw* — the first is breaded whole thigh fillet, the second uses kycklingfärs but is grilled rather than pan-fried (stored in the grill leaf); ICA (HTTP 403), Serious Eats (HTTP 402).
-- **Culinary groups represented**: A (Japanese), B (Australian), C (Turkish), D (Swedish) — all four.
-- **Numeric sources**: 0. No consensus table is opened; the leaf records each source's own endpoint cue instead.
+- **Culinary groups represented**: A (Japanese), B (Australian, North American), C (Turkish), D (Swedish) — all four.
+- **Numeric sources**: 1 (Taste of Home, 165 °F / 74 °C). This is the cut's first numeric source in this leaf; two more are needed before the consensus table may open, and the leaf records each source's own endpoint cue instead.
 
-> ⚠️ **COLLECTION COMPLETE (4 sources, four groups) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-05.
+> ⚠️ **COLLECTION COMPLETE (5 sources, four groups) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-06.

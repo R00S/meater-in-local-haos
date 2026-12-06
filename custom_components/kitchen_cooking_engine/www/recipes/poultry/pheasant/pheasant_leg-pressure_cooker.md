@@ -124,17 +124,49 @@ med en gryta på spisen.
 
 ---
 
+### 4. Noélie / Supertoinette — Faisan en salmis (French)
+**Inspired by**: Noélie, "Faisan en salmis", Supertoinette; http://www.supertoinette.com/recette/113/faisan-en-salmis.html (fetched 2026-12-06, HTTP 200)
+**Serves**: 6 · **Prep**: 50 min · **Cook**: 1 h under pressure (the source's own cooking field says 1 h 45 min in total) · **Rest**: not stated
+
+*The French salmis done in the autocuiseur: the bird is cut up, browned in oil, returned to the pot
+with a bacon-and-armagnac hash and flamed red wine, then cooked covered for an hour at a very low
+flame — the pressure cooker used as a braising pot rather than as a fast appliance.*
+
+**Ingredients**
+- 1 kg oven-ready pheasant, cut into pieces
+- 35 g oil
+- 50 g ventrèche or lard, 30 g Bayonne ham
+- 80 g onion, 15 g garlic, 2 g parsley
+- 50 ml armagnac
+- 12 g flour
+- 500 g red wine, 500 g water, 5 g beef stock cube
+- Salt, pepper
+- Croutons fried in butter and oil, and plain rice, to serve
+
+**Method**
+1. Brown the pheasant pieces in the oil on all sides, then lift them out and keep them warm.
+2. Cut the ham and ventrèche into small lardons and sweat them with the onion, garlic and parsley in the pheasant's oil, then flambé with the armagnac.
+3. Return the pheasant, sprinkle with the flour, season and mix.
+4. Heat the wine and flambé it, then pour it over the pheasant with the water and the stock cube.
+5. Cover and simmer **1 hour at a very low flame** until the pheasant is cooked — the source's own header gives 1 h 45 min as the cooking time, and the step itself says one hour.
+6. Insert the probe into the thickest leg piece once the lid is off. **Pull temperature: not stated by source** — the cue is the hour at a very low flame. Final serving temperature: **not stated by source**.
+7. Check the seasoning and serve with the croutons and rice.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **three source recipes from two traditions** (American twice, Japanese), so the
-collection floor is **not** met and the leaf is recorded as a partial. The analysis gate is not met
-either: one source states a safety figure, none states a pull temperature or a serving temperature.
+This leaf holds **four source recipes from three traditions** (American twice, Japanese, French), so the
+collection floor is met in count and the four-tradition row is short by one. The analysis gate is not
+met either: one source states a safety figure, none states a pull temperature or a serving
+temperature.
 
 | Source | Tradition | Pressure time | Internal temperature | Done cue the source gives |
 |--------|-----------|---------------|----------------------|---------------------------|
 | The Art of Cooking Wild Game | American | 1 h 30 min | not stated | legs "fall apart"; 20 min natural release |
 | マイナビ農業 | Japanese | about 20 min | 75 °C for at least 1 minute (the national guideline the source cites, not a measured target) | meat cooked through and tender; broth for the pot |
 | The Rocky Mountain Woman | American | 25 min | not stated | 25 minutes at full pressure, natural release |
+| Supertoinette | French | 1 h at a very low flame | not stated | the hour in the covered autocuiseur |
 
 The three disagree about time by a factor of four — twenty minutes for a Japanese stovetop pot against
 ninety for an American electric one — and the difference is the bird and the pot, not the doneness:
@@ -163,6 +195,9 @@ control: the window between tender and mush is short, and nothing can be watched
 ## Collection status and search log
 
 - **Created 2026-12-06** as a clearly marked **partial**: three sources, two traditions.
+- **Lifted 2026-12-06:** the French Supertoinette salmis added as the fourth source and third
+  tradition; the leaf is no longer below the collection floor in count, but it still misses the
+  four-tradition row and is recorded as such.
 - **Searched in-language (2026-12-06):** English (`pressure cooker pheasant legs`, `Instant Pot
   pheasant`), Japanese (`きじ もも肉 レシピ`, `圧力鍋 キジ`), Chinese (`雉鸡 腿 做法`), Korean
   (`꿩 요리`).
@@ -171,10 +206,13 @@ control: the window between tender and mush is short, and nothing can be watched
 - **Examined and not used:** projectupland.com and honest-food.net (no pressure-cooker leg recipe);
   Korean sources found (a literature review of 꿩 recipes and a restaurant feature) describe the
   cuisine but publish no pressure-cooker recipe with quantities.
-- **Culinary groups represented:** A (Japanese), B (American). **Group C and Group D are empty** —
-  the Nordic, Polish and French searches for this method earlier in the cut's research returned
-  braises, not pressure cooks.
+- **Culinary groups represented:** A (Japanese) and B (American, French). **Group C and Group D are
+  empty** — the Nordic and Polish searches for this method returned braises, not pressure cooks, and
+  no Turkish, Levantine or North African pressure-cooked pheasant leg was found.
+- **Added 2026-12-06:** Supertoinette's *Faisan en salmis*, filed by its own tags under *cuisson à
+  l'autocuiseur*, is the leaf's third tradition and the source of the one-hour, very-low-flame
+  reading.
 - **Numeric sources:** 0 (the Japanese 75 °C is a quoted safety guideline, not a pull or serving
   temperature). **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION GATE NOT MET (3 sources, 2 traditions) — PARTIAL LEAF, recorded as such.** Verified 2026-12-06.
+> ⚠️ **COLLECTION FLOOR MET IN COUNT (4 sources, 3 traditions) — THE FOUR-TRADITION ROW IS SHORT BY ONE, ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.

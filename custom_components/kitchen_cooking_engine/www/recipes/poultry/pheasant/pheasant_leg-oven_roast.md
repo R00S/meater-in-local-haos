@@ -158,11 +158,40 @@ går till fond — och alla källor dömer efter skinnet och efter köttsaften, 
 
 ---
 
+### 5. Roger Seddon / Countryside Alliance — Cuban Mojo Pheasant Legs (Cuban)
+**Inspired by**: Roger Seddon, Countryside Alliance, "Cuban Mojo Pheasant Legs"; http://www.countryside-alliance.org/library/cuban-mojo-pheasant-legs (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 15 min + at least 3 h marinating (overnight is better) · **Cook**: 30 min · **Rest**: not stated
+
+*The leaf's only source from outside Europe and its only Group C one: a mojo of orange, lime, garlic,
+cumin and oregano blitzed with oil and herbs, in which the legs marinate overnight and then bake
+skin-down, are turned, basted and finished skin-up.*
+
+**Ingredients**
+- 4 pheasant legs, skin left on
+- 1 orange — half cut into thin half-moon slices, half zested and juiced
+- Juice of ½ a lime
+- 80 ml olive oil
+- A handful of fresh coriander, 2 tbsp fresh mint
+- 3 garlic cloves
+- 1 tsp ground cumin, 1 tsp dried oregano
+- Salt, a good pinch; pepper, about ten grinds
+
+**Method**
+1. Blitz the mint, three quarters of the coriander, the oil, the orange juice and zest, the garlic, cumin, oregano, lime juice, salt and pepper until green and fairly smooth.
+2. Coat the legs well in the marinade, cover and refrigerate at least 3 hours — overnight is better.
+3. Heat the oven to 180 °C fan. Lay the legs skin-side down in a baking tray, cover with the marinade and tuck the orange slices among them.
+4. Bake 15 minutes, turn the legs skin-side up, baste with the tray juices and bake 15 minutes more.
+5. Insert the probe into the thickest part of a thigh, away from the bone. **Pull temperature: not stated by source** — the cue is the two fifteen-minute stages and the basting. Final serving temperature: **not stated by source**.
+6. Spoon the herbaceous juices over the legs, garnish with the orange and the rest of the coriander, and serve with rice and seasonal greens.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **four source recipes from four traditions** (French, Austrian, British, German), so
-the collection floor and the diversity rule are satisfied. The analysis gate is not: **none** of the
-four states an internal temperature at all. What they state is oven heat and time:
+This leaf holds **five source recipes from five traditions** (French, Austrian, British, German and a
+Cuban-tradition recipe published by a British shooting body), so the collection floor and the
+diversity rule are satisfied and Group C is no longer empty. The analysis gate is not: **none** of
+the five states an internal temperature at all. What they state is oven heat and time:
 
 | Source | Tradition | Oven | Time | Internal temperature | Done cue the source gives |
 |--------|-----------|------|------|----------------------|---------------------------|
@@ -170,8 +199,9 @@ four states an internal temperature at all. What they state is oven heat and tim
 | GUSTO | Austrian | 160 °C | 30–35 min | not stated | the time, then rested in the sauce |
 | The British Larder | British | 180 °C | 25–30 min | not stated | "skin golden brown and crisp and the meat soft, flaky and cooked" |
 | DasKochrezept | German | 160 °C | about 20 min | not stated | the time; breast 10 min, legs 20 min |
+| Countryside Alliance | Cuban (published in the UK) | 180 °C fan | 2 × 15 min | not stated | the two stages and the basting |
 
-The four agree on the shape of the cook and disagree on nothing measurable: two roast at 180 °C for
+The five agree on the shape of the cook and disagree on nothing measurable: two roast at 180 °C for
 twenty to thirty minutes, two at 160 °C for twenty to thirty-five, and all four brown the leg in a
 pan first. The Austrian source is the only one that separates the upper leg from the lower and roasts
 only the upper, which is the one structural variation in the leaf. That is why this leaf carries no
@@ -204,16 +234,19 @@ that the leg stays slightly chewy at the ankle and cannot be carved cleanly off 
   (`fasanlår ugn`, `fasan i ugn lår`), Danish (`fasanlår ovn`), Italian (`cosce di fagiano al forno`),
   Hungarian (`fácáncomb sütőben`), English (`roast pheasant legs`).
 - **Fetched and read in full (HTTP 200, 2026-12-06):** caillesdechanteloup.fr, gusto.at,
-  britishlarder.co.uk, daskochrezept.de.
+  britishlarder.co.uk, daskochrezept.de, countryside-alliance.org.
+- **Added 2026-12-06:** the Countryside Alliance's Cuban mojo legs, which gives this leaf its first
+  Group C source. The tradition is Cuban (*mojo* is the Cuban sour-orange and garlic marinade); the
+  page publishing it is British, and that is recorded here rather than passed off as a Cuban
+  publication.
 - **Examined and not used:** thomassixt.de (whole bird in a bräter, not the leg as a cut);
   feinschmecker.de's *Fasan in zwei Gängen* (whole bird); edouard-artzner.com (legs seared only, no
   oven stage); Svensk Jakt's *Fasan Provençale* (Christer Eklund) — the legs are pan-fried, with the
   oven used for one minute at 170 °C to melt a garlic butter, so it belongs to the pan-fry family and
   is recorded in the cut file's prominent recipes instead of here.
-- **Culinary groups represented:** B (French, Austrian, British, German). **Group A and Group C are
-  empty**: pheasant is not roasted in the South, Southeast or East Asian sources searched (the
-  Japanese material found is 鍋, hot-pot, and pressure-cooked), and no African, Caribbean, Levantine
-  or Iranian leg roast was found.
+- **Culinary groups represented:** B (French, Austrian, British, German) and **C** (the Cuban mojo
+  card). **Group A is empty**: pheasant is not roasted in the South, Southeast or East Asian sources
+  searched (the Japanese material found is 鍋, hot-pot, and pressure-cooked).
 - **Numeric sources:** 0. **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ⚠️ **COLLECTION GATE MET (5 sources, 5 traditions, Groups B + C) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
