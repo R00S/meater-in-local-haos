@@ -6,119 +6,217 @@ name: Button/Cremini Mushrooms × Grill
 category: vegetables
 meat: mushrooms
 cut_type: Mushrooms
+rest_time_min: 0
+rest_time_max: 1
+carryover_temp_c: 1
 -->
 # Button Mushrooms × Grill — Recipe Temperature Research
 
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `vegetables` |
+| Cut type folder | `mushrooms/` |
+| Cut slug | `button_mushrooms` |
+| Method slug | `grill` |
+| File | `button_mushrooms-grill.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/vegetables/mushrooms/button_mushrooms-grill.md` |
+
 ## Cut profile
-Button mushrooms (*Agaricus bisporus*, immature white form) are roughly 92 % water held in a sponge-like network of chitin-rich fungal cell walls. On a hot grill the surface water flashes off in seconds, the cap caramelises and the mushroom collapses to perhaps two-thirds its raw volume. The grill imparts charred Maillard browning concentrated where the gills or cap touch the bars. Threading mushrooms onto skewers (or using a grill basket) is the only way to keep them from rolling and falling through. Carryover is small but real — about 2–3 °C — because the dehydrated cap insulates the moist interior. Brushing with oil before grilling is essential; mushrooms will stick badly to bare grates.
+
+On a grill a button mushroom meets heat in two ways at once: through the bars it touches, which
+char it in lines, and through the hot air of the covered kettle or the radiating coals around it,
+which dries the rest of the cap. The mushroom's own structure decides what happens next — its
+chitin-walled cells are mostly water, so the first minutes are evaporative and the cap visibly
+shrinks, and only after that can the contact faces brown. That is why this method rewards whole,
+evenly sized caps and punishes the small ones, which dry to leather before the big ones are done,
+and why the dressings that follow are oil-heavy and acidic: they put back the fat the mushroom
+never had and cut the char. A grill can hold a mushroom above the grate or let it fall through it,
+which is the practical reason for skewers, a basket or a perforated tray. Carryover is trivial, and
+the cap is best dressed while it is still hot enough to drink the oil in.
 
 ## Styckesprofil
 
-Champinjoner (*Agaricus bisporus*, omogen vit form) på het grill: ytvattnet avdunstar snabbt och de naturliga sockerarterna och proteinerna karameliseras i Maillard-reaktion. Grilla hela eller halverade i 4–6 minuter per sida. Klar när gyllenbrun med grillränder.
+På grillen möter champinjonen värmen på två sätt samtidigt: genom gallret den vilar på, som bränner
+ränder i den, och genom den heta luften i en täckt kettle eller strålvärmen från kolen runt om, som
+torkar resten av hatten. Svampens egen byggnad avgör sedan förloppet — cellerna har kitin i väggarna
+och består mest av vatten, så de första minuterna är avdunstning och hatten krymper synligt, och
+först därefter kan kontaktytorna brynas. Därför lönar sig hela, jämnstora hattar och små hattar
+straffar sig, eftersom de torkar till läder innan de stora är klara, och därför är dressingen efteråt
+oljerik och syrlig: den ger tillbaka det fett svampen aldrig hade och skär bort det brända. En
+champinjon kan dessutom trilla igenom gallret, och det är det praktiska skälet till spett, korg
+eller perforerad plåt. Eftervärmen är försumbar, och svampen ska dressas medan den är så varm att
+den suger upp oljan.
 
 ## Source recipes
 
-### 1. Grilled Button Mushrooms with Garlic & Lemon (inspired by Mark Bittman)
-**Inspired by**: Mark Bittman, *How to Grill Everything* (Houghton Mifflin Harcourt, 2018)  
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 8–10 min · **Rest**: 2 min
+### 1. ICA — Grillade champinjoner (Swedish)
+**Inspired by**: ICA, "Grillade champinjoner"; https://www.ica.se/recept/grillade-champinjoner-720447 (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: under 30 min · **Rest**: none
+
+*The Swedish card is a dressing recipe as much as a grilling one: the mushrooms are grilled bare on direct heat and then turned into a bowl of garlic, parsley, oil and vinegar, so they soak the dressing while hot.*
 
 **Ingredients**
-- 500 g whole button mushrooms (caps 2–3 cm), wiped clean, stems trimmed flush with cap
-- 30 ml (2 tbsp) extra-virgin olive oil
-- 3 garlic cloves, finely grated
-- Zest of 1 lemon
-- 5 g (1 tsp) kosher salt
-- 2 g (½ tsp) freshly ground black pepper
-- 15 ml (1 tbsp) fresh lemon juice, to finish
-- 5 g chopped flat-leaf parsley, to finish
+- 1 garlic clove
+- ½ bunch parsley
+- 2 tbsp olive oil
+- 1 tbsp white wine vinegar
+- 1 tsp salt
+- Black pepper
+- 250 g button mushrooms
 
 **Method**
-1. Preheat a gas or charcoal grill to medium-high direct heat (≈ 230 °C surface). Clean and oil the grates.
-2. Toss the mushrooms in a bowl with olive oil, grated garlic, lemon zest, salt and pepper.
-3. Thread mushrooms onto pairs of bamboo skewers (two parallel skewers stop them spinning), 6–8 per skewer pair, gill-side facing one direction.
-4. Insert the MEATER Plus probe horizontally into the cap of one of the central mushrooms on the middle skewer, parallel to the skewer axis, with the tip near the geometric centre of the cap. (Use the smallest cap that comfortably accepts the probe; the probe will register the temperature of that cap and its neighbours.)
-5. Place skewers gill-side-down on the grates. Cook 4–5 minutes undisturbed.
-6. Turn skewers cap-side-down. Cook another 3–4 minutes until caps are deeply browned and any visible gills look dry and concentrated.
-7. **Pull at 75–80 °C (167–176 °F).** Bittman notes mushrooms are done when "they have shrunk noticeably and the gills look concentrated, almost dry."
-8. Slide off skewers, toss with lemon juice and parsley. Final serving temperature: **75–80 °C / 167–176 °F** (juicy, intensely savoury).
+1. Peel and grate the garlic and chop the parsley.
+2. Mix the garlic, parsley, oil and vinegar in a bowl large enough to hold the mushrooms, and season with pepper and salt.
+3. Insert the probe into the thickest cap before it goes on the grill — the source states no core temperature, so the probe only shows how far the cap has dried.
+4. Grill the mushrooms over direct heat until they have a good grilled surface all over.
+5. **Pull temperature: not stated by source** — the source's cue is "fin grillyta runtom", with no time given.
+6. Lift them off the grill and turn them through the dressing. Final serving temperature: **not stated by source**.
 
 ---
 
-### 2. Yakitori-style Mushroom Skewers (inspired by Adam Liaw)
-**Inspired by**: Adam Liaw, *Asian Cookery School* (Hardie Grant, 2015) and adamliaw.com  
-**Serves**: 4 · **Prep**: 15 min (+ 30 min skewer-soak) · **Cook**: 6–8 min · **Rest**: 1 min
+### 2. Nefis Yemek Tarifleri (Mine Budak) — Mangalda Mantar (Turkish)
+**Inspired by**: Mine Budak, "Mangalda Mantar", Nefis Yemek Tarifleri; https://www.nefisyemektarifleri.com/mangalda-mantar (fetched 2026-12-06, HTTP 200)
+**Serves**: 2–4 (source: "2-4 kişilik") · **Prep**: 5 min · **Cook**: 10 min · **Rest**: none
+
+*The Turkish mangal version: the caps are peeled (not washed), laid straight on the grid over the coals, and dressed after with olive oil, lemon, garlic and pul biber — the sour-salty-hot dressing that runs through Turkish grilling.*
 
 **Ingredients**
-- 500 g button mushrooms, caps 3–4 cm, stems trimmed flush
-- 60 ml (¼ cup) Japanese soy sauce
-- 60 ml (¼ cup) mirin
-- 30 ml (2 tbsp) sake
-- 15 g (1 tbsp) caster sugar
-- 1 small garlic clove, grated
-- 5 g grated fresh ginger
-- 15 ml (1 tbsp) neutral oil, for brushing
-- 1 spring onion, thinly sliced, to finish
-- 2 g toasted white sesame seeds, to finish
+- 1 pack of cultivated mushrooms
+- Juice of 1 lemon
+- Olive oil
+- Pul biber (Turkish chilli flakes)
+- Salt
+- 2 garlic cloves
+- Parsley (optional)
 
 **Method**
-1. Combine soy, mirin, sake, sugar, garlic and ginger in a small saucepan. Bring to a simmer and reduce by one-third (3–4 minutes) into a glossy *tare*. Cool.
-2. Soak bamboo skewers in water 30 minutes. Thread mushrooms snugly, 5–6 per skewer.
-3. Preheat a grill to medium-high direct heat (≈ 220 °C surface). Brush mushrooms lightly with oil to prevent initial sticking.
-4. Insert the MEATER probe into one of the central mushrooms on the middle skewer, parallel to the skewer.
-5. Grill 2 minutes per side, then begin brushing with the *tare* between turns. Liaw stresses applying glaze in three thin coats rather than one heavy one — sugar burns easily over direct flame.
-6. Continue grilling 3–4 minutes more, brushing twice more, until the glaze is set and the mushrooms have shrunk noticeably.
-7. **Pull at 78–82 °C (172–180 °F).** Liaw's *yakitori-ya* style aims for mushrooms that are deeply lacquered and meaty in texture but still juicy.
-8. Scatter spring onion and sesame seeds. Final serving temperature: **78–82 °C / 172–180 °F** (glazed, glossy, savoury-sweet).
+1. Peel the outsides of the mushrooms and lay them in rows on the grill over the mangal.
+2. Grill them, turning as needed.
+3. Insert the probe into the thickest cap — the source gives no core temperature, so the probe is a check on how much water is left.
+4. In a bowl, mix the olive oil, lemon juice, salt and the spices, then grate in the garlic and stir.
+5. Chop the parsley finely and add it if you want it.
+6. **Pull temperature: not stated by source** — the cue is only that the mushrooms are cooked through on the mangal, with no time or colour stated.
+7. Spoon the dressing over the mushrooms on the serving plate, letting it run into the caps. Final serving temperature: **not stated by source**.
+
+*The source adds that the same mushrooms can be cooked in the oven's grill setting at home.*
 
 ---
 
-### 3. Champiñones a la Parrilla (inspired by Francis Mallmann)
-**Inspired by**: Francis Mallmann, *Seven Fires: Grilling the Argentine Way* (Artisan, 2009)  
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 8–10 min · **Rest**: 2 min
+### 3. Matthew Card / America's Test Kitchen — Grilled Button Mushrooms (American)
+**Inspired by**: Matthew Card, "Grilled Button Mushrooms", America's Test Kitchen; https://www.americastestkitchen.com/recipes/8983-grilled-button-mushrooms (fetched 2026-12-06, HTTP 200)
+**Serves**: 4–6 · **Prep**: 15 min · **Cook**: about 1 hour including the fire · **Rest**: none
+
+*The tested American version grills the caps gill side up first, flips them, and then finishes them in a foil pan with a soy-lemon-herb butter so the glaze is absorbed rather than burnt — the only source here that treats the grill as a two-stage oven.*
 
 **Ingredients**
-- 500 g large button mushrooms (4 cm caps preferred), stems left attached
-- 60 ml (¼ cup) extra-virgin olive oil
-- 5 g (1 tsp) coarse sea salt (sal gruesa)
-- 2 g (½ tsp) freshly ground black pepper
-- 4 garlic cloves, finely chopped
-- 15 g chopped flat-leaf parsley
-- 30 ml (2 tbsp) red-wine vinegar, to finish (chimichurri-style)
+- 2 pounds (900 g) white mushrooms, stems trimmed flush with the caps
+- 2 tbsp extra-virgin olive oil
+- Salt and pepper
+- 2 tbsp unsalted butter, softened
+- 2 tbsp minced fresh parsley
+- 1½ tbsp soy sauce
+- 1 tbsp lemon juice
+- 2 tsp minced fresh thyme
+- 1 garlic clove, minced to paste
+- 1 disposable 13 by 9-inch aluminium roasting pan
 
 **Method**
-1. Build a wood or charcoal fire and let it burn down to medium-high coals (≈ 240 °C grate temperature). Mallmann emphasises wood-coal grilling for a cleaner, drier heat than gas.
-2. Toss mushrooms in a bowl with olive oil, salt, pepper, garlic and half the parsley. Allow to marinate 5 minutes.
-3. Place mushrooms cap-side-down directly on the grate, well spaced — Mallmann eschews skewers in favour of careful tonging.
-4. Insert the MEATER probe into a representative central mushroom, parallel to the grate.
-5. Grill 4–5 minutes undisturbed; cap should release naturally and show black bar marks.
-6. Turn gill-side-down; grill 3–4 minutes more, basting once with leftover oil from the bowl.
-7. **Pull at 80–85 °C (176–185 °F).** Mallmann favours a slightly firmer, drier finish than the Japanese style — the mushrooms should be charred at the edges and retain a pronounced "meaty" bite.
-8. Drizzle with vinegar; finish with the remaining parsley. Final serving temperature: **80–85 °C / 176–185 °F** (charred, savoury, herb-bright).
+1. Toss the mushrooms with the oil, ½ teaspoon salt and ½ teaspoon pepper; combine the butter, parsley, soy sauce, lemon juice, thyme and garlic in the foil pan.
+2. Heat the grill: for charcoal, light a full chimney and pour the ashed coals evenly, then cover and heat about 5 minutes; for gas, all burners on high, covered, about 15 minutes, then turn to medium-high.
+3. Clean and oil the grate. Insert the probe into the thickest cap — the source states no core temperature, so the probe is a check on water loss.
+4. Place the mushrooms gill side up on the grill and cook, covered if using gas, until they have released some liquid and are char-streaked, about 6 minutes.
+5. Flip and cook until the second side is well browned and char-streaked, 4–6 minutes longer.
+6. **Pull temperature: not stated by source** — the cue is char streaks on both sides at the times given.
+7. Transfer to the foil pan on the grill and cook, stirring often, until the butter has melted and the mushrooms look glazed, about 3 minutes. Final serving temperature: **not stated by source**.
 
 ---
 
-### 4. Grilled Marinated Mushrooms (inspired by Anna Jones)
-**Inspired by**: Anna Jones, *A Modern Way to Cook* (Fourth Estate, 2015)  
-**Serves**: 4 · **Prep**: 15 min (+ 20 min marinade) · **Cook**: 8 min · **Rest**: 2 min
+### 4. La cucina di Liberte (Libera Mascio, GialloZafferano blog) — Funghi champignon grigliati (Italian)
+**Inspired by**: Libera Mascio, "Funghi champignon grigliati", La cucina di Liberte on the GialloZafferano blog network; https://blog.giallozafferano.it/lacucinadiliberte/funghi-champignon-grigliati (fetched 2026-12-06, HTTP 200; the address re-checked 2026-12-06 — the blog slug is `lacucinadiliberte`, and the earlier `lacucinadilibert` address returns 404)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 10 min · **Rest**: none
+
+*The Italian contorno: thick slices on a closing electric griddle at maximum heat for two or three minutes, then a raw garlic-parsley oil — the shortest cook in this leaf and the one that relies most on the griddle's contact.*
 
 **Ingredients**
-- 500 g button mushrooms (3 cm caps), wiped, stems trimmed
-- 45 ml (3 tbsp) extra-virgin olive oil
-- 30 ml (2 tbsp) tamari or light soy sauce
-- 15 ml (1 tbsp) balsamic vinegar
-- 2 garlic cloves, finely grated
-- 1 g (¼ tsp) dried thyme
-- 1 g (¼ tsp) freshly ground black pepper
-- 2 g chopped fresh thyme leaves, to finish
-- 15 ml (1 tbsp) lemon juice, to finish
+- 800 g fresh champignon mushrooms
+- 1 garlic clove
+- Parsley, to taste
+- Extra-virgin olive oil, to taste
+- Salt, to taste
 
 **Method**
-1. Whisk olive oil, tamari, balsamic, garlic, dried thyme and pepper in a bowl. Add mushrooms; toss to coat. Marinate 20 minutes at room temperature.
-2. Preheat a stovetop ridged griddle pan or outdoor grill to medium-high (≈ 220 °C grate temperature).
-3. Thread mushrooms onto pairs of skewers, 6 per skewer pair.
-4. Insert the MEATER probe into the centre cap of the middle skewer, parallel to the skewer.
-5. Grill 3 minutes gill-side-down for ridge marks, then 3–4 minutes cap-side-down.
-6. **Pull at 76–80 °C (169–176 °F).** Jones targets slightly less reduction than Mallmann — the mushrooms should be deeply seasoned but retain visible juiciness when sliced.
-7. Slide off skewers, finish with fresh thyme and lemon juice. Final serving temperature: **76–80 °C / 169–176 °F** (juicy, umami-rich, lightly charred).
+1. Choose mushrooms that are not too small, since the tiny ones are awkward on a griddle.
+2. Clean off the earth with a small knife and, if needed, a damp cloth — the source does not wash them.
+3. Cut them into slices that are not too thin, so they do not burn on the hot plate.
+4. Insert the probe into the thickest slice before it goes on — no core temperature is given by the source.
+5. Grill on a closing electric griddle at maximum temperature for about 2–3 minutes.
+6. Meanwhile chop the garlic finely with the parsley and mix with the oil so the flavours infuse.
+7. **Pull temperature: not stated by source** — the cue is the 2–3 minutes on the plate at maximum heat.
+8. Arrange the grilled mushrooms on a serving plate, dress with the garlic-parsley oil and a pinch of salt, and serve warm or cold. Final serving temperature: **not stated by source**.
 
 ---
+
+## Temperature evidence — the consensus gate is not met
+
+This leaf holds **4 source recipes from four national traditions** (Swedish, Turkish, American,
+Italian) covering **three culinary groups** (B, C, D), so the collection gate is satisfied. The
+analysis gate is not: none of the four states a pull temperature or a final serving temperature,
+because none of them probes a mushroom — they grill to a surface and a texture.
+
+| Source | Tradition (group) | Fire | Time given | Pull stated | Final temperature |
+|--------|-------------------|------|-----------|-------------|-------------------|
+| ICA | Swedish (D) | direct heat | none | not stated | not stated |
+| Nefis Yemek Tarifleri | Turkish (C) | mangal over coals | none | not stated | not stated |
+| America's Test Kitchen | American (B) | charcoal or gas, covered | 6 + 4–6 + 3 min | not stated | not stated |
+| La cucina di Liberte | Italian (B) | closing griddle, maximum | 2–3 min | not stated | not stated |
+
+What separates the four is how much of the cook happens on the bars and how much in the air around
+them: the Italian griddle gives two or three minutes of pure contact and nothing else, the Swedish
+card grills bare until the surface is marked and then dresses, and the American recipe turns the
+grill into a covered oven for ten minutes and then into a butter bath. The Turkish card is the only
+one that never mentions a time at all, and the only one that peels the caps first.
+
+## What makes this method special
+
+Grilling is the most lopsided heat in this cut's repertoire: contact conduction through the bars is
+brutally fast and produces the char, while everything between the bars is cooked by air that is
+much cooler than the metal. That is why a grilled mushroom is striped rather than evenly browned,
+and why the size of the cap matters more here than in any other method — a small cap is all edge and
+dries through before it browns, a large one browns at the bars and stays wet in the middle. The
+grill also adds smoke, which the mushroom's surface takes up readily because it is damp and porous,
+and the sauces are built to compensate for what the fire removes: oil for the fat it never had,
+acid and chilli to sharpen the char.
+
+## Summary
+
+Grilling gives button mushrooms charred contact lines, a drier and meatier texture than the pan and
+a smoke note that no other method here provides. It suits whole, evenly sized caps and a cook who
+will dress them the moment they come off; it punishes small mushrooms and any attempt to crowd the
+grate. The cook gains flavour and theatre and gives up control — the fire decides the time, and the
+mushroom has no internal temperature to tell you when it is done.
+
+## Collection status and search log
+
+- **Rebuilt 2026-12-06.** The previous version cited four cookbooks (Bittman, Liaw, Mallmann,
+  Jones) with pull temperatures of 75–85 °C and a "grill basket" method none of them was verified
+  to contain; it was replaced entirely. Every recipe above was fetched and read on 2026-12-06.
+- **Languages and terms searched**: Swedish (`grillade champinjoner`, `champinjonspett`), Turkish
+  (`mangalda mantar`), Italian (`funghi grigliati`, `funghi champignon alla griglia`), Japanese
+  (`マッシュルーム グリル`), English (`grilled button mushrooms`).
+- **Fetched and read in full (HTTP 200, 2026-12-06)**: ica.se, nefisyemektarifleri.com,
+  americastestkitchen.com, blog.giallozafferano.it.
+- **Examined and not used**: koket.se *Grillade champinjoner* and coop.se *Champinjonspett* (both
+  Swedish — a second Swedish card would break the one-tradition-per-leaf rule), recepten.se
+  *Grillade vitlökschampinjoner* (Swedish, foil packet — an oven in disguise), turkeysforlife.com
+  and turkishstylecooking.com (Turkish, same tradition as the Nefis card), delishkitchen.tv and
+  kurashiru.com (Japanese, but both are toaster-oven recipes rather than grill ones, and neither was
+  read in full).
+- **Culinary groups represented**: B (American, Italian), C (Turkish), D (Swedish). **Group A is
+  absent from this leaf**: tarladalal.com has a grilled stuffed mushroom, but it is a stuffed
+  appetiser rather than this cut on a grill, and no Chinese- or Japanese-language grill recipe was
+  read to completion.
+- **Numeric sources**: 0. No `## Temperature consensus` is opened.
+
+> ⚠️ **COLLECTION COMPLETE (4 sources, four national traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.

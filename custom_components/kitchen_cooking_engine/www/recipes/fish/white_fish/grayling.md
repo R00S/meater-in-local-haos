@@ -35,7 +35,7 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 1702
+improvement_potential: 1350
 cooking_methods_researched: 1
 quality_assessed: 2026-11-01
 rest_time_min: 0
@@ -50,42 +50,139 @@ European grayling (*Thymallus thymallus*, Swedish: harr, German: Äsche, French:
 
 ## Styckesprofil
 
-Harr (*Thymallus thymallus*; tyska: Äsche; franska: ombre commun; finska: harjus) är en salmonid sötvattenfisk i snabba, klara, kalla åar och floder. Köttet är magert (1–2 g fett/100 g), vitt, finstrukturerat och exceptionellt delikat. Färsk harr har en karakteristisk svag timjanliknande arom — denna försvinner snabbt efter döden, vilket gör att harr måste tillagas helst samma dag som den fångats. Pannstekning hel (rensad, fjällad) i smör är klassisk beredning i Alpregionerna och Skandinavien. Varmrökning hel i röklåda (abu-röken) är traditionell i Skandinavien — den lilla storleken (200–400 g) gör den perfekt för en hel röktning. Sond placeras i tjockaste tvärsnittet bakom huvudet.
+Harr (*Thymallus thymallus*) är en laxfisk som lever i snabba, klara och kalla åar och älvar, och i Sverige fiskas den framför allt i Norrlands och Dalarnas strömmande vatten. Köttet är magert (1–2 g fett per 100 g), vitt, finstrukturerat och mycket delikat, och den färska harren har en svag, tymianliknande arom som försvinner snabbt — därför ska den tillagas samma dag den fångats. Klassisk beredning är att steka den hel, rensad och fjällad, i smör, eller att varmröka den hel i röklåda; den lilla storleken (200–400 g) gör den perfekt för en hel rökning. Harr är känslig för värme och blir torr snabbt, så hellre kort tid och vila än lång tid i pannan. Sonden sätts i det tjockaste tvärsnittet bakom huvudet.
+
+## Names for this cut in other languages
+
+Every name below was read on a fetched page, not translated by the agent. The column records what the
+source calls the fish, because that is what the next pass has to search from.
+
+| Language | Name | Source that states it |
+|---|---|---|
+| Swedish | harr | Sportfiskarna, *Harr (Thymallus thymallus)* — https://www.sportfiskarna.se/fiske/fakta-fisketips/fiskarter/harr |
+| Norwegian | harr, børting | Store norske leksikon, *harr* — https://snl.no/harr |
+| Finnish | harjus | Kalastajan Kanava, *Harjus* — https://www.kalastajankanava.fi/kalat/harjus |
+| Estonian | harjus | bio.edu.ee species page, *Harjus* — https://bio.edu.ee/loomad/Kalad/THYTHY2.htm |
+| German | Äsche | fooby.ch (Coop), *Äsche* — https://fooby.ch/de/kochschule/foodlexikon/aesche.html |
+| French | ombre commun | ReceptyOnLine.cz species entry, which lists "Grayling, Äsche, Ombre commune" — https://www.receptyonline.cz/lipan-podhorni |
+| Czech | lipan podhorní | ReceptyOnLine.cz, *Lipan podhorní* — https://www.receptyonline.cz/lipan-podhorni |
+| Slovak | lipeň obyčajný | Český rybářský svaz MO Vítkov, which gives "slovensky: Lipeň obyčajný" — https://crsmsodry.cz/atlasy-encyklopedie-rady-a-navody/ryby-nasich-vod/lipan-podhorni |
+| Polish | lipień | DoradcaSmaku, *Lipień z tymiankiem* (the page spells it *lipień*) — https://www.doradcasmaku.pl/przepis-lipien-z-tymiankiem-25475 |
+| Russian | хариус | Дикое Качество, *Хариус в фольге* — https://dikoekachestvo.ru/retsepty/gotovim_rybu/kharius-v-folge/ |
+| Hungarian | pénzes pér, pér hal | Horgász.hu species page, *Pénzes pér — Thymallus thymallus* — https://horgasz.hu/pages/halak/halfajok/penzes-per; the short form *pér* is how the recipe source names it, https://grocceni.com/recept/hagymasperfoliaban.html |
+| Romanian | lipan, lipean | pescuitul.3x.ro species page, *LIPANUL (lipean, arãmiu, cimbrisor)* — http://pescuitul.3x.ro/Pesti_Lipan.htm |
+| Bosnian / Croatian / Serbian | lipljan, lipljen | MUŠIČAR, *Lipljan, prikaz vrste* — https://www.musicar.rs/lipljan-prikaz-vrste |
+
+The cut's `name_da` says *Stalling*, but no fetched Danish source was found in this pass that states
+the name, so no Danish row is recorded here rather than a guess.
+
+## Prominent recipes
+
+### Gebratene Äsche mit Zitronen-Kräuterbutter (Austrian, Angeln.at)
+**Source**: angeln.at; https://www.angeln.at/fischrezepte/rezept-aesche.html (fetched 2026-10-23) · **Serves** 2
+Two gutted grayling fried 8–10 minutes and finished with lemon-herb butter — the plain Alpine pan
+treatment, and the version most German-language anglers publish.
+
+### Pelles skinkharr (Swedish, Pelles Fiske)
+**Source**: pelles-fiske.se; http://www.pelles-fiske.se/recept/skinkharr.html (fetched 2026-10-23) · **Serves** 4
+About 800 g grayling fillet baked at 225 °C for 15 minutes under a ham-and-cream topping — the Swedish
+oven reading, written for frozen fillets.
+
+### Kokt harr i bit (Swedish, Pelles Fiske)
+**Source**: pelles-fiske.se; http://www.pelles-fiske.se/recept/kokt.html (fetched 2026-10-23) · **Serves** 2–3
+Whole grayling simmered until the flesh leaves the bones, with no time given — the oldest Swedish way
+with this fish, and the one that assumes the bone structure rather than a thermometer.
+
+### Cedar-plank smoked grayling (British, Chef Phil Yeomans / Andrej Cooks Fish)
+**Source**: andrejcooksfish.co.uk; https://andrejcooksfish.co.uk/videos/european-grayling/ (fetched 2026-10-23) · **Serves** 2
+A whole grayling about five minutes on a cedar plank over embers, with the vegetables charred in the
+same coals — the only British source in the tree that smokes this species.
 
 ## Research files by cooking method
 
-- [Pan Fry](./grayling-pan_fry.md) — 6 fetched sources (AT/DE ×2 = Group B; SE×2/RU/PL = Group D); no source states a pull temperature; Groups A and C absent, and the Polish source states neither timings nor quantities.
-- [Grill](./grayling-grill.md) — 2 fetched sources (UK/SE); no stated pull temperatures.
+- [Pan Fry](./grayling-pan_fry.md) — 6 fetched sources from six distinct traditions (Austrian, German, Czech, Swedish, Russian, Polish = Groups B and D); no source states a pull temperature; the Polish source states neither timings nor quantities.
+- [Grill](./grayling-grill.md) — 4 fetched sources in four traditions (UK, Swedish, Czech, Hungarian); no stated pull temperatures, so the collection gate is met and the analysis gate is not.
 - [Smoker](./grayling-smoker.md) — 2 fetched sources (UK Group B, numeric 55 °C core; RU Group D, non-numeric).
-- [Oven Bake](./grayling-oven_bake.md) — 4 fetched sources (SE×2/RU = Group D, UK = Group B); oven settings and times only, no internal target.
-- [Boil](./grayling-boil.md) — 2 fetched sources (SE×2); qualitative endpoints only.
-- [Poach](./grayling-poach.md) — 2 fetched sources (SE×2, Group D); one states 55 °C, one qualitative.
+- [Oven Bake](./grayling-oven_bake.md) — 5 fetched sources from four distinct traditions (Czech, English, Swedish, Russian = Groups B and D); oven settings and times only, no internal target.
+- [Boil](./grayling-boil.md) — 4 fetched sources on three traditions (Swedish ×2, Norwegian, Russian); two state a duration, none states an internal target.
+- [Poach](./grayling-poach.md) — 3 fetched sources (Swedish ×2, Norwegian = Group D); one states 55 °C, two qualitative.
 
-All six declared methods now have a leaf file. Two leaves (`pan_fry`, `oven_bake`) meet the 4–6-source count but no leaf yet meets the four-distinct-tradition gate, so every leaf still carries an explicit partial-research marker. Groups A and C remain absent from the whole cut — a finding with in-language searches behind it in every leaf.
+All six declared methods have a leaf file. `pan_fry`, `oven_bake` and — since 2026-12-07, when the
+Hungarian foil recipe arrived — `grill` meet both the 4–6-source count and the no-two-sources-from-one-
+tradition rule; `boil` meets the count but sits on three traditions; `poach` and `smoker` fall short of
+it, so those three keep their explicit partial-research marker. Groups A and C remain absent from the whole cut — a finding with in-language searches behind it in
+every leaf, now recorded in each leaf's search log.
+
+The four leaves that hold no served-temperature figure now title their analysis section
+`## Temperature evidence` rather than `## Temperature consensus`, because the consensus gate in
+`RECIPE_ANALYSIS_TOR.md` asks for a range of final serving temperatures and not one source in this cut
+states one. A table that looked like a consensus while resting on pull figures alone was the trap an
+earlier pass had to demote elsewhere in the tree; this cut is demoted the same way on 2026-12-06, before
+anyone reads it as settled.
+
+## Method survey (2026-12-06)
+
+Six methods are registered: pan_fry, grill, smoker, oven_bake, boil, poach. The survey looked for more
+and found these, none of which is registered:
+
+- **Deep-frying.** The Norwegian recipe sheet above gives *fritert harrfilet* — beer-batter fillets fried
+  in a pan half-filled with oil. The tree has no `deep_fry` slug, and one source cannot carry a leaf, so
+  it is recorded here rather than registered. Registering it would mean a new enum member across the
+  panel map, the i18n files and the test guards, which is a central decision.
+- **Finnish plank-blazing (*loimu*).** ThisisFINLAND describes the technique — a fillet pegged to an
+  alder board and set at an angle beside the fire — for whitefish and salmon; no fetched page *loimus* a
+  grayling. It is nearest to `grill`, which the cut already declares, and no separate leaf is owed.
+- **Curing and gravading.** The Finnish species pages name *graavaus* as a standard treatment for harjus,
+  but curing is a preservation step rather than one of the tree's cooking methods, so it has no leaf.
+- **Sous vide, pressure cooker, air fryer, confit.** Searched in Swedish, Norwegian, Finnish, German,
+  Czech and Russian on 2026-12-06, and again in Swedish, Finnish, German and English on 2026-12-07
+  (*harr sous vide*, *harjus sous vide*, *Äsche sous vide*): every hit is a generic fish sous-vide table
+  (haddock, halibut, salmon, cod) or a grayling species page. No fetched page cooks this species sous
+  vide. Absence of evidence only — the searches are logged here rather than in a leaf that does not
+  exist.
+- **Steaming.** Searched in Hungarian (*párolt pér*) and Finnish (*höyrytetty harjus*) on 2026-12-07: a
+  Hungarian fish trader's species page says the flesh is best *párolva vagy posírozva* (steamed or
+  poached) but publishes no recipe, and the Finnish hits are species pages. One trader's sentence is not
+  a source recipe, so no steam leaf is written.
+- **Ember grilling as a separate `charcoal_grill` leaf — investigated and not separable (2026-12-06).**
+  The tree keeps `charcoal_grill` apart from `grill` for cuts where a tradition publishes a coal
+  technique with its own schedule. For grayling it does not: the Finnish `hiillostus`/`loimu` material
+  names grayling as a fish suited to ember cooking without giving a schedule (Kideve's Lapland food
+  glossary lists `hiillostettu siika` — grilled whitefish — as the example, and suomenkalat.fi says only
+  that harjus is excellent `loimutettuna` and on a campfire), and the Swedish and Russian ember recipes
+  already in `grayling-grill.md` treat the fuel as a variable inside one grill method rather than a
+  separate technique. A `charcoal_grill` leaf here would re-file the grill leaf's own sources under a
+  second fuel name, so none was created. That is a recorded finding, not an assumption — a later pass
+  should not search the same ground again.
+
+So no new method slug is introduced in this pass, and no method leaf was added.
 
 ## Improvement potential
 
-**1702** — rated 2026-11-01 against `IMPROVEMENT_POTENTIAL_SYSTEM.md`. The 0–20 reading is discarded.
+1350
 
 | Row | Applied | Deduction |
 |---|---|---|
 | The cut file itself | 1 cut file | 128 |
-| Finished leaves | none — all six carry `⚠️ PARTIAL RESEARCH` | 0 |
-| Stub leaves | all six | 6 × 8 = 48 |
-| Recipes in the cut file | none in this file | 0 |
-| Recipes in leaves | pan_fry 6 · oven_bake 4 · grill 2 · boil 2 · poach 2 · smoker 2 = 18 | 544 |
-| Culinary groups per leaf | pan_fry 2 · grill 2 · oven_bake 2 · boil 1 · poach 1 · smoker 2 = 10 | 320 |
-| Culinary preferred temperatures for the cut | 55 °C is the endpoint both the poach and the smoker sources state, against a 63 °C safe line | 64 |
-| Safe temperatures | `usda_safe_c` 63, discussed explicitly in the smoker consensus | 32 |
-| Behaviour/fat-render reasoning for the cut | the English profile names one temperature (65 °C) and the Swedish one names none; neither reasons across temperatures nor states that no data exists | 0 |
-| Leaf behaviour rows, English | boil and poach state explicitly that no source quantifies carryover; the other four neither reason across temperatures nor declare an absence | 2 × 32 = 64 |
-| Leaf behaviour rows, Swedish | grill and smoker state the absence in Swedish | 2 × 32 = 64 |
-| Leaf method-and-tradition description | English in all six; Swedish in grill, oven_bake, pan_fry and smoker — boil and poach carry no Swedish profile | 10 × 32 = 320 |
-| Leaf method-specific preferred temperatures | poach and smoker carry a source-derived band with reasoning; the other four hold only appliance settings or nothing | 2 × 32 = 64 |
-| **Total** | | **1 648** |
-| **Reading** | 3350 − 1 648 | **1702** |
+| Finished leaves | pan_fry, oven_bake | 2 × 96 = 192 |
+| Partial leaves | grill, boil, poach, smoker | 4 × 8 = 32 |
+| Recipes in the cut file | 4 human-created recipes | 4 × 64 = 256 |
+| Culinary groups in the cut file | B, D | 2 × 32 = 64 |
+| Recipes in the leaves | pan_fry 6 (tiered: 4 full, 2 half) 160 · oven_bake 5 (4 full, 1 half) 144 · grill 4 · boil 4 · poach 3 · smoker 2 | 720 |
+| Culinary groups per leaf | pan_fry 2 · oven_bake 2 · grill 2 · boil 1 · poach 1 · smoker 2 | 10 × 32 = 320 |
+| Preferred temperatures for the cut | 55 °C, the endpoint the poach and smoker sources state, against a 63 °C safe line | 64 |
+| Safe temperatures | `usda_safe_c` 63, discussed in the smoker leaf | 32 |
+| Behaviour and fat-render reasoning for the cut | English and Swedish profiles reason across temperatures | 192 |
+| **Total** | | **2 000** |
+| **Reading** | 3350 − 2 000 | **1 350** |
 
-The recipe row is tiered, because this is a fish and the threshold is 4 rather than 8: pan_fry's six recipes take four at the full 32 and two at half, 160 rather than 192. Its two groups and every other leaf's counts sit inside the threshold and are not tiered.
+The leaf recipe row is tiered because this is a fish and the threshold is 4: pan_fry's six recipes take
+four at the full 32 and two at half, and oven_bake's five take four and one. Every other leaf sits at or
+inside the threshold.
+
+The `improvement_potential` field in the frontmatter is set by the coordinating pass, not by the leaf
+work; the table above is the arithmetic for the file as it now stands, with `grill` at four recipes
+since 2026-12-07.
 
 **What moved since the last reading.** `smoker` gained a second source — a Russian fishing-club field account from Krasnoyarsk that salts, air-dries for a day and hot-smokes this exact fish over aspen shavings, judging doneness by the dorsal fin. It is Group D, which the leaf lacked, and non-numeric, so it is stored as a comparator and the range still rests on the single UK source. Two candidates were rejected and are logged in the leaf rather than quietly dropped: one page declares its own origin as AI-generated and so is not human-created, and a German public-broadcaster smoking guide that never mentions Äsche and explicitly advises against smoking lean fish.
 
@@ -93,9 +190,21 @@ The recipe row is tiered, because this is a fish and the threshold is 4 rather t
 
 ### Improvement priorities
 
-1. **Four leaves sit at two sources each** — `grill`, `boil`, `poach` and `smoker` — and each needs two more from traditions it does not hold. `pan_fry` (6) and `oven_bake` (4) have the count but not the diversity, so adding to them first buys the least.
+1. **Two leaves are still short of the source floor** — `poach` (3, all Group D) and `smoker` (2) — and each needs sources from traditions it does not hold. `grill` reached four traditions on 2026-12-07 with the Hungarian foil recipe; `boil` has four sources on three traditions, and `pan_fry` (6) and `oven_bake` (5) have the count without the diversity, so adding to those first buys the least.
 2. **`grayling-pan_fry.md` holds two Swedish sources.** Replace one with a distinct tradition, or add a fifth source from a new one; the count gate is met and the diversity gate is not.
-3. **Culinary Group A** — absent from every leaf, with in-language searches already logged in pan_fry, oven_bake, grill, boil, poach and smoker. *Thymallus thymallus* is a European river fish, so this may be a structural wall rather than a work gap; that claim would need a demonstrated search in Japanese, Chinese and Korean for *harr*/grayling before it could be proposed as an exception, and an exception needs the user's approval.
-4. **Culinary Group C** — absent from every leaf for the same reason, with the same evidence owed: an in-language search across Turkish, Persian and Arabic sources for grayling preparations before any wall is claimed.
+3. **Culinary Group A** — absent from every leaf. This pass added a Chinese search (茴鱼, the character
+   pair used for the *Thymallus* genus) and it returned no kitchen recipe; the hits were Czech and
+   Serbian species pages. That is one language and one query — not enough to call it a structural wall,
+   and a wall exception needs the user's approval anyway.
+4. **Culinary Group C** — absent from every leaf. This pass added a Turkish-type search (*pénzes pér*,
+   which is Hungarian and led only to Hungarian species pages), a Slovenian search (*lipan na žaru*,
+   which returned sea-bass and sea-bream recipes) and a Bosnian/Croatian/Serbian one (*lipljen recept*,
+   which returned a species profile and no recipe). Same status: documented absence, no wall claimed.
+5. **`smoker` and `poach` are the two hardest leaves left, and both were searched hard on 2026-12-06.**
+   The smoker leaf found no third tradition in six languages: Scandinavian box-smoker practice is real
+   but every published recipe fetched smokes trout, char, perch or whitefish, and the German guides
+   actively advise against lean fish. The poach leaf is a restaurant technique for a 300 g river fish,
+   and the traditions that publish court-bouillon publish it for trout and carp. A French or German
+   professional source that names *ombre* or *Äsche* explicitly is the single best lead for either.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

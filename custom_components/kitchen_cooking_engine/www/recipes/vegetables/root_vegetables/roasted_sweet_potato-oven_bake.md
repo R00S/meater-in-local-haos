@@ -14,7 +14,7 @@ Whole baked sweet potato (*Ipomoea batatas*) in the conventional oven at 190–2
 
 ## Styckesprofil
 
-Hel bakad sötpotatis (*Ipomoea batatas*) i konventionell ugn vid 190–200 °C uppnår en djupt karameliserad, lätt skrumpna yta och mjuk, syltliknande insida på 50–70 minuter. Klar när insidan är 98–100 °C och sötpotatisskalet är knaprig och karameliserad.
+Hel sötpotatis i ugn blir mjuk och nästan syltig inuti medan skalet drar ihop sig och karamelliserar; den behöver längre tid än potatisen på grund av sin täthet. Lägg den direkt på plåten, stick några hål i skalet och vänd den någon gång så att den blir jämnt mjuk. Den är klar när en sticka går igenom utan motstånd och skalet känns mjukt; skrapa ur köttet med en sked eller skär den i klyftor. Salta och smaksätt efter tillagning, gärna med smör och en gnutta kanel eller chili.
 
 ## Source recipes
 

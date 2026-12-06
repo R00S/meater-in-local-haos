@@ -18,9 +18,7 @@ Ostrich fillet (loin fillet / fan fillet) braises well when cut into cubes or th
 
 ## Styckesprofil
 
-Strutsfett (*Struthio camelus*, loin-filé/fan-filé) bräseras väl när det skärs i kuber eller tjocka remsor. Trots att det kommer från loin kan kubad struts bräseras kortfattat i vätska (20–40 minuter vid en mild simmer) eftersom muskelfibrerna är finkorniga och snittet har försumbar bindväv att lösa upp.
-
-Bräsering ger ett fuktigt, välkryddat resultat och passar väl för servering med couscous, bulgur eller grönsaker. Innertemperatur: **68–72 °C (154–162 °F)** för fullt genomstekt med saftighet kvar. Eftertillagning: 2–3 °C. Sond insatt i den tjockaste kubbitens mitt.
+Strutsfilé bräseras sällan, eftersom det magra köttet blir torrt av lång tillagning — men i en kryddstark, syrlig gryta kan den användas om den läggs i sent och bara får dra med. Bryn filén runt om, lägg den i vätskan och ta upp den så snart köttet är genomstekt. Lök, tomat och kryddor i grytan bygger smaken som filén annars inte bidrar med.
 
 ## Source recipes
 

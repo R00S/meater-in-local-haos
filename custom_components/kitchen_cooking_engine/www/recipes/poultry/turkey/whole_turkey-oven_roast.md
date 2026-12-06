@@ -28,7 +28,9 @@ Typical roasting time at 190 °C (375 °F): ~13–15 minutes per 450 g (1 lb) un
 
 ## Styckesprofil
 
-En hel kalkon presenterar samma grundläggande utmaning som en hel kyckling men i större skala och med mer extrema skillnader mellan bröst och ben/lår: bröstkötet är magert och kan torka ut snabbt, medan benen och låren behöver mer värme för att bryta ner deras tuffare bindväv. Innertemperatur: 74 °C (bröst), 80 °C (lår). Eftertillagning: 6–10 °C för hela fågeln. Tillagnings tid: 3–4 timmar vid 160–180 °C för en 5–7 kg kalkon.
+Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att bröst och lår vill olika mycket, så temperaturen mäts i låret, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

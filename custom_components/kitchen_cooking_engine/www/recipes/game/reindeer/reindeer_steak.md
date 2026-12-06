@@ -2,7 +2,7 @@
 type: cut
 slug: reindeer_steak
 name: Reindeer Steak
-name_sv: Renfilé
+name_sv: Renbiff
 name_da: Rensdyrbøf
 category: game
 meat: reindeer
@@ -62,9 +62,7 @@ Reindeer (*Rangifer tarandus*) is the traditional game meat of Sápmi (Lapland),
 
 ## Styckesprofil
 
-Ren (*Rangifer tarandus*) är det traditionella viltköttet i Sápmi (Lappland), norra Finland, Norge och Sverige. Filén (renfilé) och sadelryggen är de bästa steaksnitten — strukturellt ekvivalenta med nötbiff respektive striploin, skurna från *psoas major* och *longissimus*.
-
-Pannstekning är den vanligaste metoden i det skandinaviska hemmaköket: smör, hög värme, 3–4 minuter per sida, kort vila. Sonden är avgörande — renkött är extremt magert och kan inte bedömas visuellt (det är alltid djupt rött). Innertemperatur: **52–57 °C (126–135 °F)** för medium-rare. Eftertillagning: 3–4 °C. Välgenomstekt avråds starkt.
+Renbiff är en skiva av renfilén eller av sadelryggen, de två snitt som lämpar sig för snabb stekning — filén är mörast, sadeln något grövre men smakrikare. Köttet är mycket magert och djupt rött rakt igenom, så det går inte att bedöma på färgen: sonden är avgörande. Pannstek i smör på hög värme, 3–4 minuter per sida, och vila kort på varm tallrik. Dra biffen vid 54 °C, räkna med omkring 3 °C eftervärmning, och servera den inte genomstekt — då blir fibrerna torra och tråiga.
 
 ## Research files by cooking method
 

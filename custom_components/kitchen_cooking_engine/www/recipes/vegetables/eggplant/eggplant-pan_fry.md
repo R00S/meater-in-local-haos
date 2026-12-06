@@ -14,7 +14,7 @@ Eggplant (*Solanum melongena*; UK aubergine) is a sponge-textured fruit of the n
 
 ## Styckesprofil
 
-Aubergine (*Solanum melongena*) är en svampstrukturerad frukt av nattskuggfamiljen. Pannsteks i rikligt het olja vid medel-hög värme i 4–5 minuter per sida. Klar när djupt gyllenbrun och genomstekt. Kräver mer olja än de flesta grönsaker.
+Pannstekt aubergine koncentrerar tillagningen till snittytorna: vid 180–200 °C i 5–8 mm olja karamelliserar de till djupt mahognybrun färg medan mitten går från kornig till mör. Fruktköttet är svampigt och suger fett innan ytan hunnit bli tillräckligt varm för Maillardreaktion, så hettan och mängden olja avgör om resultatet blir brynt eller genomdränkt. Salta och pressa skivorna en stund före stekning — då dras vatten ut, cellerna faller ihop och de tar upp mindre fett. Stek i omgångar med luft i pannan så att temperaturen inte faller, och lägg de färdiga skivorna på hushållspapper.
 
 ## Source recipes
 

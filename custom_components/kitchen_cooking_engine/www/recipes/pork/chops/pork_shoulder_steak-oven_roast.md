@@ -26,17 +26,7 @@ centre and the edge arrive close together.
 
 ## Styckesprofil
 
-Ugnssteking omger steaken med luft i stället för pannans yta, och för en halssteak innebär
-det att fettet smälter långsamt in i köttet i stället för att drivas av mot het metall —
-bogskivans marmorering fungerar som inre bastning under hela 20–60 minuter. De hämtade
-källorna använder fyra konfigurationer: enkel plåtbakning av marinerade ¾-tumssteaks
-(amerikansk), plåtbakning där steaks ligger mellan rotfrukter och vänds en gång (tysk),
-lågtempererad bakning i tomat och buljong (dansk) och snabb plåtbakning av 1 cm hals-
-skivor som görs hetare mot slutet för färg (polsk). Ugnstemperaturerna ligger trängt vid
-175–200 °C (med ett danskt undantag på 125 °C varmluft); tiden varierar från 20–25 minuter
-till en hel timme beroende på om vätska finns i formen. Endast en källa publicerar siffror,
-och den publicerar ett intervall: 145 °F minimum, upp till 170 °F accepterat. Sond från
-sidan in i mitten.
+Ugnsstekning omger skivan med luft i stället för pannans yta, och för en bogskiva innebär det att fettet smälter långsamt in i köttet under längre tid — marmoreringen fungerar som inre bastning. Lägg skivan på en bädd av lök och rotfrukter så att den inte ligger torrt, och låt den gå klart utan att öppna ugnen i onödan. Vila den täckt och skär den tvärs fibrerna.
 
 ## Source recipes
 

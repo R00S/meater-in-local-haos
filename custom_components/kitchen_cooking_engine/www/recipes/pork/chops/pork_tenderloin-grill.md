@@ -11,16 +11,16 @@ cut_type: Chops & Tenderloin
 
 ## Cut profile
 
-Pork tenderloin (svinemørbrad / Schweinefilet / solomillo de cerdo) is the leanest cut of pork and the most forgiving for pan searing — it cooks quickly (whole tenderloin: 12–15 min total; medallions: 2 min per side) and is best served slightly pink at 63–65 °C. Remove silverskin before cooking. Two main approaches: (1) slice into medallions and sear each side 2 minutes — fastest; (2) sear the whole tenderloin on all sides then finish in the oven at 200 °C × 15 min.
+Pork tenderloin (svinemørbrad / Schweinefilet / solomillo de cerdo) is the leanest cut on the pig and the one a grill can ruin fastest: a 400–600 g fillet has no fat cover to insulate it and no connective tissue to slow it down, so the whole cook is a race between the crust and the centre. Grilling suits it because direct heat gives the surface a crust in the two or three minutes the inside needs to come up to temperature, which no other method does so cheaply.
+
+The constraint is that the same direct heat will dry the tapered tip before the thick end is warm. Every source in this leaf solves it one of two ways: sear hard over the coals and then move the meat to an indirect zone with the lid down (the German and Danish recipes), or cut the fillet into medallions and skewers so that every piece is the same thickness (the Spanish, Thai and Chinese ones). Carryover is modest but real — 62 °C at the pull becomes 65 °C after ten minutes under foil — because the piece is thin and its surface is very hot.
 
 Target internal temperatures (grill):
 - Juicy/slightly pink: **63–65 °C (145–149 °F)**
 
 ## Styckesprofil
 
-Fläskfilé (*svinemørbrad* / *Schweinefilet* / *solomillo de cerdo*) är det magraste snittet av fläsk och det mest förlåtande för pannstekning — den kokar snabbt (hel filé: 12–15 min totalt; medaljonger: 2 min per sida) och serveras bäst lätt rosa till genomstekt.
-
-Pannstekning: sear hel filé i smör vid hög värme 2–3 minuter per sida för att brynna; avsluta eventuellt i 160–180 °C ugn. Innertemperatur: **63 °C (145 °F)** USDA (med 3 min vila); **68 °C** för lätt rosa mitt. Eftertillagning: 2–3 °C. Sond insatt längsvis in till mitten av filén.
+Fläskfilén (*svinemørbrad* på danska, *Schweinefilet* på tyska, *solomillo de cerdo* på spanska) är det magraste snittet av fläsk och det snabbaste att grilla: hel filé eller medaljonger, hög direkt värme och kort tid. Bryn filén runt om först och flytta den sedan till indirekt värme så att den blir jämnt rosa hela vägen. Låt den vila täckt en stund — den är så smal att eftervärmen fortsätter länge.
 
 ## Source recipes
 
@@ -46,7 +46,7 @@ Pannstekning: sear hel filé i smör vid hög värme 2–3 minuter per sida för
 6. Insert MEATER probe. **Pull at 63–65 °C (145–149 °F)**.
 7. Rest on a chopping board **10–15 minutes** uncovered — do not cover.
 8. Slice diagonally; serve with grilled potatoes and coleslaw.
-*Final resting temperature: 65–68 °C (149–154 °F).*
+**Final serving temperature: 65–68 °C (149–154 °F).**.
 
 ---
 
@@ -76,7 +76,7 @@ Pannstekning: sear hel filé i smör vid hög värme 2–3 minuter per sida för
 5. Move to indirect zone in the **centre of the grill rack**. Close lid. Grill at **180 °C for 25–30 minutes**.
 6. Insert MEATER probe before indirect phase. **Pull at 63–65 °C (145–149 °F)**.
 7. Rest briefly; slice and serve.
-*Final temperature: 65–68 °C (149–154 °F).*
+**Final serving temperature: 65–68 °C (149–154 °F).**.
 
 ---
 
@@ -97,9 +97,9 @@ Pannstekning: sear hel filé i smör vid hög värme 2–3 minuter per sida för
 2. Heat grill to medium-high.
 3. Cook medallions **2 minutes per side** without moving.
 4. Remove. Season with flaked salt and pepper.
-5. Insert MEATER probe. **Core: 63–65 °C (145–149 °F)**.
+5. Insert MEATER probe. **Pull at 63–65 °C (145–149 °F)**.
 6. Serve with grilled vegetables.
-*Final temperature: 63–65 °C (145–149 °F).*
+**Final serving temperature: 63–65 °C (145–149 °F).**.
 
 ---
 
@@ -109,7 +109,7 @@ Pannstekning: sear hel filé i smör vid hög värme 2–3 minuter per sida för
 
 *Context: "Moo" means pork, "ping" means to grill. Traditionally a fatty pork collar is used; the recipe notes that pork tenderloin is a leaner option that still works with this marinade.*
 
-**Temperature guidance (from recipe)**: Grill over medium to medium-high heat, 1.5–2 minutes per side. Pork is done when caramelised and cooked through. Insert MEATER probe into the thickest skewer piece or grill the full tenderloin: **pull at 63–65 °C (145–149 °F)**.
+**Temperature guidance (from recipe)**: Grill over medium to medium-high heat, 1.5–2 minutes per side. Pork is done when caramelised and cooked through. Insert MEATER probe into the thickest skewer piece, or grill the whole tenderloin to a core of 63–65 °C (145–149 °F).
 
 **Ingredients**
 - 1½ lb (680 g) pork collar butt or pork tenderloin
@@ -135,9 +135,9 @@ Pannstekning: sear hel filé i smör vid hög värme 2–3 minuter per sida för
 4. After marinating, sprinkle cornstarch over pork; mix well. This helps texture and adhesion.
 5. Thread pork onto soaked bamboo skewers (4–5 pieces per skewer), laying pieces flat and shingled. Let skewers rest in fridge 1 hour to set shape if time allows.
 6. Place a folded strip of foil on the grill under the exposed skewer ends to prevent burning.
-7. Grill over **medium to medium-high heat**, 1.5–2 minutes per side. For a whole tenderloin: insert MEATER probe and **pull at 63–65 °C (145–149 °F)**.
+7. Grill over **medium to medium-high heat**, 1.5–2 minutes per side. For a whole tenderloin: insert MEATER probe and **Pull at 63–65 °C (145–149 °F)**.
 8. Serve hot with sticky rice.
-*Final temperature: 63–65 °C (145–149 °F).*
+**Final serving temperature: 63–65 °C (145–149 °F).**.
 
 ---
 
@@ -170,4 +170,4 @@ Pannstekning: sear hel filé i smör vid hög värme 2–3 minuter per sida för
 5. Continue for 20–30 minutes total (15–20 min for tenderloin — leaner, cooks faster). Stop basting a few minutes before pulling.
 6. Insert MEATER probe into the thickest piece. **Pull at 63 °C (145 °F)**.
 7. Rest 5 minutes. Slice thinly. Serve with steamed rice or inside baozi buns.
-*Final temperature: 63–65 °C (145–149 °F).*
+**Final serving temperature: 63–65 °C (145–149 °F).**.

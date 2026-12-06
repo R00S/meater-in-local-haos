@@ -37,6 +37,10 @@ method for raw/cured joints after the oven.
 **Tradition note:** all four sources are British gammon recipes. Their agreement is therefore not
 cross-tradition evidence, and this is recorded as a limitation rather than presented as consensus.
 
+## Styckesprofil
+
+Slow cooker passar mindre skinkstycken: fuktig, jämn värme under lång tid gör köttet mört utan att det torkar, och spadet tar upp sältan från rimmad skinka. Lägg stycket i grytan med lite vätska och kryddor och låt det gå på låg värme tills det är genomstekt. Ytan blir inte brynt, så avsluta i ugn om du vill ha glaserad skorpa.
+
 ## Source recipes
 
 ### 1. Slow Cooker Honey Roast Ham — Justine Pattison

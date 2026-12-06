@@ -28,9 +28,7 @@ Cook 4–5 minutes per side at medium-high heat (about 200 °C at grate), flippi
 
 ## Styckesprofil
 
-Grillning av lammburgare kräver hantering av det höga fettinnehållet: lammfettet droppar på grillen och orsakar uppflammningar som kan förbränna utsidan innan insidan är genomkokt. Använd en tvåzonsgrill eller medel-direkt värme (inte maximum), med grillocket stängt mellan vändningar.
-
-Biffar ska vara 150–180 g, 2,5–3 cm tjocka. Innertemperatur: **72–75 °C (162–167 °F)** för USDA-säkert malet lamm. Eftertillagning: 2–3 °C. Sond insatt horisontellt från sidan in till biffens mitt. Vila 3–5 minuter.
+Lammburgaren på grillen ska hanteras varsamt: formen den får när du lägger den på gallret behåller den, så platta inte till den med stekspaden. Fettet droppar och kan flamma upp, så grilla över jämn medelvärme eller med indirekt värme och locket på, och vänd en gång. Malet lamm ska värmas helt igenom — mät horisontellt in mot mitten och kontrollera att köttsaften är ofärgad. Låt biffen vila kort; den är saftigast när den fått stå en stund.
 
 ## Source recipes
 

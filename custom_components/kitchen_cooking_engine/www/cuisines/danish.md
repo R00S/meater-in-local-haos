@@ -12,6 +12,7 @@ description: "Danish cuisine is defined by smørrebrød — open-faced rye bread
 description_sv: "Danskt kök präglas av smørrebrød — öppna rågbrödsmackor — en djup fläskkultur med stegt flæsk som nationalrätt och en lång tradition av inläggning, rökning och saltning av kallvattenfisk. Den Nya Nordiska rörelsen har lyft forageade örter, rotfrukter och nordiska mejeriprodukter till internationell berömmelse."
 description_da: "Dansk madkultur er kendetegnet ved smørrebrød, en stærk tradition for svinekød med stegt flæsk som nationalret og århundreders syltning, røgning og saltning af fisk fra kolde farvande. Det nye nordiske køkken har gjort sankede urter, rodfrugter og nordiske mejeriprodukter verdenskendte."
 research_done: 1
+occasions: [midsummer, christmas]
 ---
 
 ## Research notes

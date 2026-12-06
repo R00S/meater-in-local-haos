@@ -5,7 +5,7 @@ method: oven_roast
 name: Shoulder × Oven Roast
 category: lamb
 meat: lamb
-cut_type: Ground
+cut_type: Roasts
 -->
 # Lamb Shoulder × Oven Roast — Recipe Temperature Research
 
@@ -28,9 +28,7 @@ The bone-in shoulder is particularly suited to oven roasting because the bone co
 
 ## Styckesprofil
 
-Ugnsrostning är den klassiska metoden för lammaxel globalt. Låg-och-långsam rostning vid 130–160 °C i 4–8 timmar omvandlar axelns täta kollagen till gelatin, vilket ger fall-apart-mört kött med en djupt karameliserad yta.
-
-Täckt i ugn (med vin, fond eller vatten) under 3–4 timmar, sedan avtäckt för karamelisering. Vila 15–20 minuter täckt. Innertemperatur: **88–95 °C (190–203 °F)** för pull-apart. Eftertillagning: försumbar. Sond in i tjockaste muskeldelen, borta från skulderbladsben.
+Bogen är fet och full av bindväv, och ugnen ska arbeta långsamt med den: lägg den i en gryta eller långpanna med lite fond, krydda med rosmarin, vitlök och salt och låt den stå länge på låg värme. Bindväven behöver tid innan köttet går att dra isär, så räkna med timmar snarare än minuter och mät i den tjockaste muskeldelen. Täck med folie eller lock mot slutet om ytan blir för mörk. Skyn blir en fyllig sås, och köttet kan också rivas till pulled lamb.
 
 ## Source recipes
 

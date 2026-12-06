@@ -14,7 +14,10 @@ Filet mignon is the small, round, lean medallion cut from the narrow end of the 
 
 ## Styckesprofil
 
-Filet mignon är det lilla, runda, magra medaljongsnittet från den smala änden av psoas major (nötköttsfilén). Den har ingen marmorering att tala om och ingen bindväv, vilket gör den extraordinärt mör men samtidigt lätt att torka ut över medium. Ugnsrostning av filet mignon är oftast en tvåstegsprocess: en spisbryning ger den Maillard-skorpa som den magra ytan inte kan skapa i ugnen ensam, följt av överföring till ugnen för att försiktigt föra insidan till måltemperatur utan att bränna skorpan. Reverse-sear-varianten (låg ugn först, högvärmebryning sist) ger den jämnaste temperaturgradienten genom det lilla, runda tvärsnittet. Eftervärmen är tydlig – en 4–5 cm filet mignon stiger efter uttag, så pull-temperaturen måste ligga tydligt under serveringstemperaturen.
+Ugnsstekning av oxfilé är en tvåstegsmetod: först en bryning i panna som ger den Maillardyta den magra ytan aldrig får i ugnen, sedan ugnsvärme som för kärnan till mål utan att skorpan bränns. Reverse sear — låg ugn först och hård bryning sist — ger den jämnaste temperaturen genom den lilla, runda medaljongen.
+
+Filén har ingen marmorering och ingen bindväv att smälta, så ugnen tillför inget annat än jämn värme; därför är tiden i ugnen kort och temperaturen avgörande. En medaljong på 4–5 cm stiger märkbart efter uttag, så dra den tydligt under serveringstemperaturen. Sonden i mitten, och vila några minuter så att saften hinner fördela sig.
+
 ## Source recipes
 
 ### 1. Pan-Seared Oven-Finished Filet Mignon (inspired by Ina Garten)

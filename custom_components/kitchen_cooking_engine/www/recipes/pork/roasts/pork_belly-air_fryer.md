@@ -19,7 +19,7 @@ At 200 °C: strips reach 70–75 °C internal in approximately 25 min; increase 
 
 ## Styckesprofil
 
-Air fryer-tillagning av fläskbuk ger svål på 25–35 minuter — snabbare än ugn och utan stänk från fritering. Den inringade varmluften (190–205 °C) driver bort fukt ur svålen och blåser upp fettcellerna till karaktäristisk krispig svål. Nyckeln är att skåra svålen djupt, salta generöst och torka i kylskåp 1 timme innan tillagning. Klipp fläskbuken i 5–8 cm breda remsor för att passa i korgen. Innertemperatur: **68–75 °C** för saftig, skivbar buk; **80–85 °C** för mjuk, smältande textur. Eftertillagning: 1–2 °C.
+Airfryern ger sidfläsk en snabb och krispig yta: skär svålen i rutor, salta och lägg biten med svålen upp i korgen så att luftströmmen torkar ytan. Fettet smälter underifrån och håller köttet saftigt medan svålen blir krispig. Håll koll mot slutet så att svålen inte bränns.
 
 ## Source recipes
 

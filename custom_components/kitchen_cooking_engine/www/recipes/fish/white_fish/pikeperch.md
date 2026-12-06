@@ -50,7 +50,7 @@ Pikeperch, also called zander (*Sander lucioperca*, Swedish: gös, German: Zande
 
 ## Styckesprofil
 
-Gös (*Sander lucioperca*; tyska: Zander; franska: sandre; finska: kuha) är en stor sötvattens- och brackvattensrovfisk och anses vara en av de finaste matfiskarna i Central- och Nordeuropa. Köttet är magert (1–2 g fett/100 g), fast, vitt, nästan benfritt och flintskarpt med mild, ren smak — ibland kallat "sötvattnets piggvar". Gösfilén är tjocksidig och håller ihop väl. Pannstekning skinnsida ned i smör är den mest hyllade beredningen i skandinavisk och tysk matlagning. Varmrökning av hel gös eller storfilé i röklåda (abu-röken / Tischräucherofen) är utbredd i Skandinavien och Tyskland. Sond placeras i tjockaste delen av filén, bakom skuldran.
+Gös (*Sander lucioperca*) är en stor rovfisk i sjöar och brackvatten och räknas som en av de finaste matfiskarna i Central- och Nordeuropa. Köttet är magert (1–2 g fett per 100 g), fast, vitt och nästan benfritt, med en ren, mild smak som gör den lätt att kombinera. I Sverige säljs den hel, som filé och ibland rökt, och gösfisket är reglerat med minimimått eftersom arten växer långsamt. Den klassiska beredningen är filé i panna med smör och citron eller hel i ugn med dill. Gösen är klar när köttet lättar i stora flagor och skinnet släpper. Sonden sätts i den tjockaste delen av filén.
 
 ## Research files by cooking method
 

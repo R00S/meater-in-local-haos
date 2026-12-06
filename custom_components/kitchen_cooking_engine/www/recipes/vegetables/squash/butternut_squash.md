@@ -44,7 +44,7 @@ Butternut squash (*Cucurbita moschata*) in a pressure cooker cooks in 8–12 min
 
 ## Styckesprofil
 
-Butternut-squash (*Cucurbita moschata*) i tryckkokare tillagas på 8–12 minuter vid högtryck (tärnad), vilket ger mycket mjukt, fullt tillagat kött lämpat för soppor och pureer. Klar när fullständigt genomstekt och lätt att mosa.
+Butternutpumpan är den päronformade vinterpumpan med slätt, beige skal och djupt orange, sött kött; den säljs i svensk butik året runt som importerad grönsak, ofta i halvor eller kuber när hela är för stora. Köttet är fastare och sötare än ekollonpumpans och innehåller mindre vatten, vilket gör den tacksam att rosta: tärnad i ugn med olja och salt karamelliserar kanterna medan mitten blir mjuk. Den passar till soppa och puré, i gratäng, i curry och som tillbehör till det mesta under hösten. Skalet är hårt men kan skäras bort med kniv, och kärnhuset med fröna gröps ur innan tillagning.
 
 ## Research files by cooking method
 

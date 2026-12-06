@@ -13,6 +13,10 @@ cut_type: Oily Fish
 
 Whole mackerel roasted in an oven is cooked by dry convective heat, often with herbs and vegetables or wrapped in foil. The fish's oil helps protect the flesh, but recipes emphasize avoiding overcooking and rely on opacity, flaking or a timed roast. Species varies in the sources: Atlantic mackerel, unspecified mackerel and Spanish mackerel are not interchangeable claims, so each is named as published.
 
+## Styckesprofil
+
+Ugnsbakad makrill är det mildaste sättet att tillaga den feta fisken: filéerna läggs med skinnsidan upp, gärna på en bädd av potatis, lök och citron, och får gå i het ugn tills skinnet är fast och köttet flagar. Fettet smälter ut i formen och smaksätter tillbehöret.
+
 ## Source recipes
 
 ### 1. Camilla Lombard / Sea Forager — Roasted Mackerel with Garlic and Paprika

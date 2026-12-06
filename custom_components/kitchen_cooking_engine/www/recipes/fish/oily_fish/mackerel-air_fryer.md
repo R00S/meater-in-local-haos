@@ -32,6 +32,11 @@ and times (8–20 min). Only the Nigerian/American source states an internal tem
 (145 °F / 63 °C); the others trust time and appearance, and that absence is recorded here
 rather than filled in.
 
+
+## Styckesprofil
+
+Airfryer är en förenklad pannstekning för makrill: den heta, snabba luften renderar skinnet och krispar det utan att fisken fastnar eller stänker, vilket det feta köttet annars gärna gör i panna. Lägg filéerna med skinnsidan upp i ett lager och håll tiden kort — åtta till tio minuter på hög värme — och kontrollera hellre tidigt än sent. Makrillen är tunn och blir torr av en enda extra minut; den är klar när köttet börjar flaga och skinnet är krispigt.
+
 ## Source recipes
 
 ### 1. 3 Ingredient Mess-Free CRISPY Air Fryer Mackerel — Tiffy / Tiffy Cooks

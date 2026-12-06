@@ -15,7 +15,7 @@ Oven baking eel is a gentler alternative to grilling and pan frying, and is part
 
 ## Styckesprofil
 
-Ugnsstekning av ål är ett mildare alternativ till grillning och pannfritering, och är särskilt väl representerat i det italienska köket — där ål (*anguilla*) bakad eller rostad i ugn är en central del av de sju fiskarnas middag (la Vigilia di Natale) julafton. I italiensk tradition trädas hel gutted ål på spett med lagerblad och rostas i varm ugn; i tyskt och belgiskt kök bakas stora ålsektioner i en örtvinsås. Metoden gynnas av ugnens jämna värmefördelning, som långsamt renderar ålens rejäla fettlager utan flammor eller kolning som vid direkt grillning. Ugnsstekning möjliggör också tillsats av aromater och vätska som blir en sås. Eftervärmen vid konventionella ugnstemperaturer (180–200 °C) är måttlig (2–3 °C). Sonden placeras längsvis från stjärtänden i en hel gutted ål, eller från snittytan i en sektion, riktad mot det tjockaste tvärsnitt bakom ryggfenans bas.
+Ugnsbakad ål är det mildare alternativet till grill och panna och är starkast förankrad i Italien, där *anguilla* bakas eller rostas till julaftonens *la Vigilia di Natale*. Ålen läggs i form med vitlök, lagerblad och lite vitt vin eller tomat och får gå i ugn tills skinnet är fast och fettet har runnit ut i formen. Eftersom köttet är så fett tål det ugnsvärme bra, men det ska inte torka ut — håll koll på att köttet precis släpper från benet snarare än på klockan.
 
 ## Source recipes
 

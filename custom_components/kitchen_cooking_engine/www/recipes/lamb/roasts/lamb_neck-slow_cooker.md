@@ -31,9 +31,7 @@ Target internal temperature: **85–90 °C (185–194 °F)** for full fall-off-t
 
 ## Styckesprofil
 
-Lammhals är ett utmärkt snitt för slow cooker. Tät marmorering, bindväv och halskotsben gynnas alla av 7–8 timmar på LÅG fuktig värme — halsen blir gelatinös och rikt smakrik och lämnar all seghet bakom sig vid slutet av den långa tillagningen.
-
-Slow cooker-metod: bryn snitt i panna, lägg i med fond, lök, morot, rosmarin, timjan. Koka på LÅG 7–8 timmar. Innertemperatur: **85–90 °C (185–194 °F)**. Eftertillagning: noll (slow cooker). Sond in i tjockaste köttmassan, borta från halskotor.
+Slow cookern är ett bekvämt sätt att få halsen mör: lägg den i grytan med fond, lök, morot och kryddpeppar och låt den sköta sig själv i många timmar på låg värme. Bindväven behöver både fukt och tid, så snåla inte med vätskan även om locket sitter på. Mät i den tjockaste delen och kontrollera att köttet faller från kotorna innan du tar upp det. Skyn kan reduceras till en sås och smakas av med salt och en gnutta ättika.
 
 ## Source recipes
 

@@ -20,9 +20,7 @@ Target internal temperatures (grill):
 
 ## Styckesprofil
 
-En fläskkotlett är ett tvärsnitt av fläskloinen från grisens rygg. Pannstekning är den klassiska inomhusmetoden: hög direkt värme, 3–4 minuter per sida, sedan kort vila.
-
-Innertemperatur: **63–65 °C (145–149 °F)** USDA-rekommendation (med 3 minuters vila); **70 °C** för genomstekt utan rosa kvar. Eftertillagning: 3–4 °C. Sond insatt horisontellt från sidan in till mitten av kotletten, borta från benet. Vila täckt 5 minuter innan skärning.
+Grillen ger kotletten strålningsvärme underifrån och rök, och där gör fettkanten och benet mest nytta: fettet renderar ner i glöden och benet leder värme långsammare än köttet, så kotletten blir saftigare än i pannan. Grilla över direkt värme och vänd en gång; lägg tjocka kotletter på indirekt värme en stund om ytan får färg före mitten. Låt kotletten vila täckt innan den skärs.
 
 ## Source recipes
 

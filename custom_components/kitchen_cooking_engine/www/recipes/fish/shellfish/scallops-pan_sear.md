@@ -15,7 +15,7 @@ Sea scallops (*Pecten maximus* in Europe; *Placopecten magellanicus*, the Atlant
 
 ## Styckesprofil
 
-Kammusslor (*Pecten maximus* i Europa; *Placopecten magellanicus*, Atlantisk kamussla, i Nordamerika) är den stora adduktormuskeln som öppnar och stänger den tvåklaffiga skalen. Köttet är krämvitt, sött och extremt mört med nästan obefintlig bindväv. Pannsearing är den enda rätta metoden: extremt het torr gjutjärnspanna, liten mängd smör + neutralt fett, 90 sekunder per sida utan rörelse. Innertemperatur: 54–57 °C. Eftertillagning: 1–2 °C. Torka av och salta precis innan searingen — fukt dödar krustabilningen.
+Pilgrimsmusslan är gjord för stekpannan: muskeln är nästan helt fri från bindväv och behöver bara en het yta och kort tid. Het torr gjutjärnspanna, lite smör och neutralt fett som tål värmen, och muskeln läggs i och får ligga stilla tills ytan är gyllenbrun — rör du den kokar den i sitt eget vatten i stället för att få skorpa. Eftervärmen är bara ett par grader, så stek på hög värme och ta upp musslorna medan mitten fortfarande är genomskinlig; de blir sega om de får ligga kvar. Torka av och salta precis innan stekning.
 
 ## Source recipes
 

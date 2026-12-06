@@ -24,6 +24,12 @@ muscle but serving flabby skin. The one numeric target published in this leaf is
 of the same bird (55 °C in the Raymond Blanc record), which is a reminder that legs and breast are
 cooked separately for exactly this reason.
 
+## Styckesprofil
+
+Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att det feta, bindvävsrika låret blir mörare av att gå över målet, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipes
 
 ### 1. Raymond Blanc (UK) — Roast goose

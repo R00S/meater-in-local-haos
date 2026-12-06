@@ -27,15 +27,7 @@ and finished by sear, broil, smoke or oven, which is where any residual climb ha
 
 ## Styckesprofil
 
-Sous vide är den metod som den svenska köttbranschens egen styckessida namnger uttryckligen
-(*Sous-vide*), och efter den engångs-språkliga genomgången 2026-11-01 har reseptkorpusen följt med:
-fyra hämtade källor ur dim sum-, modernistisk BBQ-, svensk och tysk tradition, samtliga med angivet
-badtemperatur. De är eniga om tekniken och skiljer sig i användningen: ett tillagar korsskurna
-ribbitar vid 75 °C i fem timmar i dim sum-stil, de andra håller hela spjäll ner till 63 °C i upp
-till 36 timmar för BBQ-avslut. Ett förseglat bad håller det tjocka magköttlagret på exakt
-temperatur hur länge som helst utan ytattorkning. Sond placering enligt ToRs sous vide-undantag: ingen sond under det
-förseglade badet — cirkulatorns temperatur är målet. Eftervärmen gäller inte; påsningen öppnas vid
-målet och avslutas med sotning, grillpanna, rök eller ugn.
+Sous vide är det mest förutsägbara sättet att få tjocka revben möra: i vattenbadet hålls en jämn temperatur under lång tid, så bindväven löses upp utan att någon del av köttet torkar. Krydda revbenen, försegla dem och låt dem gå länge, och avsluta sedan i ugn eller på grill för yta och glasyr. Spadet i påsen är färdig smaksatt fond.
 
 ## Source recipes
 

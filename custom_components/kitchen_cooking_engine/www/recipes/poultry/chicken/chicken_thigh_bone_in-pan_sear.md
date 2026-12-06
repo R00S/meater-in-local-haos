@@ -13,6 +13,12 @@ cut_type: Dark Meat
 
 Pan-searing bone-in thighs uses high skillet heat to crisp and brown skin, then continues cooking covered in the same pan with a small amount of broth. Unlike the pan-roast leaf, this fetched recipe remains on the stovetop throughout; unlike a quick pan-fry, it includes a covered moist finish for the bone-in centre. The method is a hybrid sear-and-pan-braise, with the source relying on a thermometer rather than time alone.
 
+## Styckesprofil
+
+Bryning i het panna ger en mörk skorpa på kort tid. För den här detaljen betyder det att benet håller igen värmen och skinnet ska bli krispigt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Torka ytan noga före, och lägg köttet ifrån dig i pannan. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipe
 
 ### Julie Maestre / Cooked by Julie — Pan-Seared Chicken Thighs

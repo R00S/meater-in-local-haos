@@ -19,9 +19,7 @@ Target internal temperatures (grill):
 
 ## Styckesprofil
 
-Baby back ribs på grillen: den populäraste metoden är indirekt värme vid ca 150 °C i 1 timme inlindat i folie (utan förkokning), sedan ta bort foliet och avsluta 5–7 min per sida med BBQ-sås.
-
-Alternativt: förkoka 40–50 min sedan 20–25 min vid 220 °C indirekt. Innertemperatur: **88–95 °C (190–203 °F)** för fall-från-benet. Eftertillagning: försumbar. Sond längs benets riktning in till köttmassan. Vila 5 minuter täckt. BBQ-sås appliceras de sista 5 minuterna för att karamelisera.
+Kamben på grillen ska ligga på indirekt värme det mesta av tiden, eftersom de är små och lätt bränns över direkt glöd. Lägg dem på den kalla sidan med locket på, vänd dem ett par gånger och flytta dem över glöden först mot slutet för färg och glasyr. Dra av hinnan på insidan före grillning.
 
 ## Source recipes
 

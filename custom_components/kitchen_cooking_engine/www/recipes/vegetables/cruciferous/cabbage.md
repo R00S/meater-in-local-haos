@@ -2,7 +2,7 @@
 type: cut
 slug: cabbage
 name: Cabbage
-name_sv: Kål
+name_sv: Vitkål
 name_da: Kål
 category: vegetables
 meat: cruciferous
@@ -45,7 +45,7 @@ Cabbage (*Brassica oleracea* var. *capitata*) braised is one of the most globall
 
 ## Styckesprofil
 
-Kål (*Brassica oleracea* var. *capitata*) bräserad är en av de mest globalt spridda grönsaksberedningarna: tyskt Rotkohl, franskt *chou braisé*, polskt *kapusta duszona*, indisk *patta gobi ki sabzi*. Tillagas i vätska (vin, fond, ättika) vid 85–95 °C i 1–2 timmar. Klar när mjuk och genomsmakad.
+Vitkål är det stora, runda huvudet av *Brassica oleracea* som svensk handel säljer året runt, med svensk skörd från sensommaren och hösten och import under våren. Huvudet är tätt packat av blad kring en kort stam, och det är stammen och de grova bladnerverna som avgör hur länge kålen behöver — strimlad mjuknar den snabbt, i klyftor tar den betydligt längre tid. I svenskt kök blir den kåldolmar, långkål till julskinkan, surkål och coleslaw, och den kokas eller bräseras med smör, ättika och sirap så att sötman balanserar kålens svavel. Skär bort stammen och de grövsta nerverna, och salta gärna strimlorna en stund före tillagning om du vill att de ska falla ihop snabbare.
 
 ## Research files by cooking method
 

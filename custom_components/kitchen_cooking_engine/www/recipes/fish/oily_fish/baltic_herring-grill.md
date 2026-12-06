@@ -15,7 +15,7 @@ Grilling Baltic herring (strömming, Finnish *silakka*) is documented in Swedish
 
 ## Styckesprofil
 
-Grillning av strömming dokumenteras i svensk matkultur som två arkivtekniker: *glödstekt* — fisken lades helt enkelt på glöden (i senare tid ibland insvept i tidningspapper) — och *halstrad*, små nyfångade fiskar på pinne över öppen eld. Moderna recept behåller samma geometri: hel rensad fisk med ryggbenet kvar, kort saltad, på oljad halster över hög värme eller glöd, vänd en gång. Den lilla fisken (40–80 g) tål den heta strålningen bara för att tiden mäts i minuter; de historiska metoderna använde ingen termometer. Metoden fanns inte i den automatiska `methods:`-listan; den läggs till på grundval av det hämtade materialet. Ingen källa anger innertemperatur.
+Grillad strömming har två äldre svenska former: *glödstekt*, där fisken läggs direkt på glöden (i äldre tid ibland inlindad i tidningspapper), och *halstrad*, där små färska fiskar grillas över öppen eld och vänds en gång. Strömmingen är så fet att den sköter sig själv — salta den strax före grillning och vänd varsamt med en stekspade så att filéerna inte faller isär. Den är klar när skinnet släpper från gallret och köttet är ogenomskinligt hela vägen in till benet.
 
 ## Source recipes
 

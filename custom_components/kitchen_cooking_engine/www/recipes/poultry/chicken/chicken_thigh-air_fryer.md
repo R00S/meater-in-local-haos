@@ -30,9 +30,9 @@ Target internal temperature: **165 °F (74 °C)** minimum — **175 °F (79 °C)
 
 ## Styckesprofil
 
-Kycklinglår är ett förlåtande, smakramt mörkt köttsnitt. Deras högre fettinnehåll (6–10 % vs 1–2 % för bröst) gör dem lämpliga för air fryerns snabba cirkulerande värme, som smälter ned fettet och krispar skinnet. Benbibehållna skinnklädda lår ger bäst resultat — skinnet hindrar uttorkning under tillagning.
+Air fryer är en liten varmluftsugn med hög lufthastighet. För den här detaljen betyder det att det mörka köttet har fett och bindväv som tål lite mer värme, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
 
-Air fryer: 180–200 °C, 22–28 minuter med vändning halvvägs. Innertemperatur: **74 °C (165 °F)** USDA-minimum. Eftertillagning: 2–3 °C. Sond längsmed lårets tjockaste del, borta från femurbenet. Vila 5 minuter täckt.
+Förvärm och lägg i ett lager, annars blir ytan ångad i stället för brynt. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

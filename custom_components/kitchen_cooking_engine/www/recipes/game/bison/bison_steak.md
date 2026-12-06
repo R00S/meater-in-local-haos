@@ -99,9 +99,7 @@ meat above its target.
 
 ## Styckesprofil
 
-Bison (amerikansk buffel, *Bison bison*) är ett stort nordamerikanskt nötdjur uppfött primärt på öppet bete. Dess steaks — vanligast från rygg (filé), revben (entrecôte) eller striploin — är strukturellt likartade med nötköttsnitt men skiljer sig avgörande i fettinnehåll och smakkemi. Bison bär under 3 % intramuskulärt fett (jämfört med 10–25 % för nötkött) och har praktiskt taget inget yttre fettlock.
-
-Den mörka röda färgen speglar hög myoglobinhalt. Behandla som ett extremt magert nötkött: bison överkokkas snabbare och straffar hårt för det — aldrig förbi medium, och lågtemperaturkok ger en leberartad smak (den tyska källans egen varning). Dra alltid 5 °C lägre än för nötkött och förvänta 3–5 °C eftertillagning. Innertemperatur: **52–57 °C (126–135 °F)** för medium-rare beroende på om källan räknar eftertillagning. Sond i tjockaste delen, borta från ben. Vila 5–10 minuter.
+Bisonbiff skärs av ryggfilén, entrecôten eller strip loin och är strukturellt samma snitt som en nötbiff, men med under 3 procent intramuskulärt fett och praktiskt taget ingen fettkappa. Den mörka röda färgen kommer av hög myoglobinhalt, och köttet är finfibrigt och straffar överkokning hårt. Het panna eller grill, kort tid, och sonden i den tjockaste delen borta från ben; dra hellre tidigt och låt biffen vila, för eftervärmningen är omkring 3 °C. Långsam tillagning på låg värme ger den leverartade smak som snittet är känt för att avslöja.
 
 ## Research files by cooking method
 

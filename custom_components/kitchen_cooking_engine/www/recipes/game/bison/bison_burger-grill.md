@@ -32,7 +32,7 @@ A MEATER probe inserted sideways into a patty gives reliable internal readings e
 
 ## Styckesprofil
 
-Bisonburgerbiffar är gjorda av malet bisonkött, vanligtvis från skulder, fransyska eller bakkvarter — samma primärsnitt som används för nöthamburgare. Bison är märkbart magrare än nötkött, ofta med bara 2–7 % fett beroende på malning, jämfört med 15–25 % för standard hamburgerfärs. Den lägre fetthalten innebär att bisonburgare kokar fortare och torkar ut vid lägre temperatur. Innertemperatur: 71 °C (för säkerhet). Tillagnings tid: kortare än nötkött.
+Bisonburgare på grill blir bäst över direkt värme med lock eller en indirekt zon, eftersom den magra färsen torkar ut om den ligger länge över öppen glöd. Forma biffarna 1,5–2 cm tjocka, tryck en grop i mitten och grilla några minuter per sida — vänd en gång. Malet kött ska vara genomstekt enligt Livsmedelsverket, och eftersom biffen är tunn är eftervärmningen kort: ta av den när den är klar.
 
 ## Source recipes
 

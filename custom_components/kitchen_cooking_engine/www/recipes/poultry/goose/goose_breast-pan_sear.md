@@ -28,7 +28,9 @@ Target internal temperature: **145–155 °F (63–68 °C)** — medium; pull at
 
 ## Styckesprofil
 
-Gåsbröst delar samma kall-panna fettsmeltningsteknik som ankbröst. Skinnsidan läggs i en kall torr stekpanna och det tjocka fettkappan smälts långsamt vid medel-låg värme innan bröstet steks färdigt. Innertemperatur: 57–63 °C. Eftertillagning: 3–5 °C.
+Bryning i het panna ger en mörk skorpa på kort tid. För den här detaljen betyder det att det tjocka fettlagret ska smältas ut utan att det mörka köttet torkar, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Torka ytan noga före, och lägg köttet ifrån dig i pannan. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

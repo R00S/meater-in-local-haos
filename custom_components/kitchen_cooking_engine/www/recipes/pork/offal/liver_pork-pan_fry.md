@@ -23,9 +23,7 @@ Pork liver is a large, smooth, mahogany-brown organ weighing 1–1.5 kg in a who
 
 ## Styckesprofil
 
-Fläsklever är ett stort, blankt, mahognyfärgat organ som väger 1–1,5 kg hel, vanligtvis sålt förskuren i 6–12 mm tjocka portioner. Det är mildare och mindre intensivt mineralt än nötlever, med en finare textur och tunnare kapsel.
-
-Pannsteka i smör vid hög värme, 2–3 minuter per sida; lever är fardig vid 70–75 °C. Innertemperatur: **70–75 °C (158–167 °F)** för genomstekt (standard); **65 °C** för lite rosa mitt (EFSA-godkänd om frisk källa). Eftertillagning: 2–3 °C. Sond insatt horisontellt in till mitten av skivan. Servera omedelbart — liver överkokkas snabbt och förlorar sin mjuka konsistens.
+Pannstekning med mjölhölje är den klassiska svenska metoden: skivorna vänds i mjöl och steks i smör på hög värme några minuter per sida, så att höljet blir knaprigt medan levern fortfarande är rosa inuti. Stek i omgångar och håll pannan het — lägger du för mycket i pannan sjunker värmen och levern blir grå i stället för brynt. Servera genast med lingon eller stekt lök.
 
 ## Source recipes
 

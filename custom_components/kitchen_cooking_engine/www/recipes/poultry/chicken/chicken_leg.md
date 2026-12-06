@@ -50,9 +50,7 @@ The drumstick has a single bone (tibia/fibula) with a club-shaped muscle mass ar
 
 ## Styckesprofil
 
-Kycklinglägg består av låret (lårben och omgivande muskel) och trommelstocken (skenben och omgivande muskel). I detaljhandeln avser *trommelstock* specifikt den nedre sektionen nedan knäleden.
-
-Ugnsrostning: 200–220 °C, 35–45 minuter med vändning. Innertemperatur: **74 °C (165 °F)** USDA-minimum (mörk kyckling kräver alltid 74 °C; rosa kött vid benet vid 74 °C är okej pga myoglobin). Eftertillagning: 2–3 °C. Sond längsmed trommelstockens tjockaste del, borta från tibiabenet.
+Kycklingklubban är hela benet — låret kring lårbenet och den smalare underdelen kring skenbenet — och räknas som mörkt kött. Det har mer myoglobin, mer fett och betydligt mer bindväv än bröstet, vilket gör klubban till den mest förlåtande delen av kycklingen: den torkar inte vid måltemperaturen och blir mörare, inte sämre, när temperaturen stiger och bindväven övergår till gelé. I svensk butik säljs den färsk eller fryst, ofta marinerad, och skinnet ska sitta kvar — det är där fettet och krispet finns. Måltemperatur i appen är 74 °C som lägsta nivå, 79 °C om du vill ha den riktigt mör. Sond i den köttigaste delen, längs benet men inte emot det.
 
 ## Research files by cooking method
 

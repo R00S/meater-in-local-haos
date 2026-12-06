@@ -14,7 +14,7 @@ Whole garlic heads (*Allium sativum*) oven-roasted are entirely transformed: the
 
 ## Styckesprofil
 
-Hela vitlökshuvuden (*Allium sativum*) ugnsrostade transformeras fullständigt: den skarpa, stickande råa allicinsmaken mjuknar under 35–50 minuter vid 180–200 °C till en söt, nötig, spredbar pasta. Skär toppen av huvudet, ringla olivolja, linda i folie. Klar när kärnan är djupt gyllenbrun och mjuk. Innertemperatur: 90–95 °C i kärnorna.
+Helstekta vitlökshuvuden i ugn är den enklaste vägen till den söta, nötiga pastan: 35–50 minuter vid 180–200 °C, med toppen avskuren och olivolja i snittytan. Skalet fungerar som skydd — klyftorna ångar i sina egna hinnor, sockret koncentreras och den skarpa allicinsmaken försvinner nästan helt. Folie ger jämnast och fuktigast värme, medan en liten form utan folie ger lite mer brynt och karamelliserad yta. Klyftorna är färdiga vid 90–96 °C, alltså helt mjuka rakt igenom; för in sonden från huvudets topp, mellan två mittersta klyftor, till mitten av huvudet.
 
 ## Source recipes
 

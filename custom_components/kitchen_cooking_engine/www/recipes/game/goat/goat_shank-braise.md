@@ -20,9 +20,7 @@ Target: 88–93 °C internal AND sustained time at that temperature — temperat
 
 ## Styckesprofil
 
-Bräsering är den definitiva metoden för getlägg — den enda metoden som tillförlitligt omvandlar dess täta kollagen till gelatin. Skaftet läggs i ett bräseringskärl med aromatiska grönsaker, vätska (fond, vin, öl eller vatten) och kryddor.
-
-Täckt, låg ugn (160–170 °C / 325 °F) i 2,5–3 timmar; eller spissimmer; eller slow cooker på LÅG i 6–8 timmar. Innertemperatur: **88–95 °C (190–203 °F)** för fall-från-benet-möra resultat. Sond i den tjockaste köttmassan, borta från benet. Eftertillagning: försumbar (omgivande vätska dämpar temperatursvängningar).
+Bräserat getlägg är detaljens huvudmetod: bryn läggen runt om, lägg dem i en gryta med vätska, lök och kryddor och låt dem småputtra länge på låg värme. Getens tätare bindväv kräver längre tid än lammlägg, och köttet är färdigt först när det lättar från benet. Sonden visar hur långt det kommit, men gaffelprovet avgör.
 
 ## Source recipes
 

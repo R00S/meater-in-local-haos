@@ -30,9 +30,7 @@ Temperature precision is essential. Pull at **54–57°C (130–135°F)** for me
 
 ## Styckesprofil
 
-Viltbiff, loin eller haunche-steak är utmärkt på grillen. Den magra, täta muskeln gynnas av direkt hög värmegrillning — den searas snabbt och utvecklar en rökig, karameliserad yta medan mitten förblir rosa och saftig.
-
-Grillen måste förvärmas till max (230–260 °C). Köttet bör oljeborsttas och gärna marineras 1–2 timmar i rödvin, olja och vitlök. Tillagningstid: 3–4 minuter per sida. Innertemperatur: **57–63 °C (135–145 °F)** för medium-rare till medium. Välgenomstekt avråds starkt. Eftertillagning: 3–4 °C. Dra vid 53–58 °C.
+Grillad hjortbiff kräver riktigt het grill, så att ytan bryns innan mitten hinner torka. Pensla biffen med olja och salta strax före grillning; en kort marinad i rödvin, olja och vitlök fungerar också, men köttet ska inte ligga länge i syra. Grilla några minuter per sida och vänd en gång. Dra biffen tidigt och låt den vila — välgenomstekt hjortbiff blir torr och besk och avråds.
 
 ## Source recipes
 

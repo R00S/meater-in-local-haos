@@ -2,7 +2,7 @@
 type: cut
 slug: lamb_loin_chops
 name: Lamb Loin Chops
-name_sv: Lammlårkotlett
+name_sv: Parkotlett
 name_da: Lammerygkoteletter
 category: lamb
 meat: lamb
@@ -64,9 +64,7 @@ Target: **57–62 °C (135–144 °F)** for medium (slightly pink). Africanbites
 
 ## Styckesprofil
 
-Lammryggstek (lumbarsnitt, T-ben) är lammets T-ben — innehåller både loin och en liten del av filén. De är större och köttigare än ryggkotletter. I UK säljs de som "lamb chump chops" (något annorlunda snitt, från rumpen). 
-
-Het gjutjärns- eller tung panna, 4–5 minuter per sida, sedan vila. Sond in i den tjockaste loin-muskeldelen borta från benet. Innertemperatur: **57–63 °C (135–145 °F)** för medium-rare till medium. Eftertillagning: 3–4 °C. Basta med rosmarin-vitlökssmör under de sista minuterna.
+Parkotlett är den dubbla lammkotletten: kotlettraden skuren rakt över så att skivan innehåller filé, ben och en rejäl köttkudde på båda sidor om ryggbenet — det som i amerikansk styckning kallas loin chop eller T-benkotlett. Den sitter i lammsadeln, ryggpartiet mellan revbenen och låret, och är köttigare och fetare än en enkel kotlett. Eftersom biten är tjockare behöver den lite mer tid: grilla eller stek på medelhög värme och vänd en gång, och mät borta från benet — medium-rare ger rosa kärna, medium en fastare. Låt den vila tre minuter, eftervärmen är omkring 3 °C.
 
 ## Research files by cooking method
 

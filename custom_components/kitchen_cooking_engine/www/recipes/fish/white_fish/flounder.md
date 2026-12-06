@@ -49,7 +49,7 @@ European flounder (*Platichthys flesus*, Swedish: flundra, German: Flunder, Finn
 
 ## Styckesprofil
 
-Flundra (*Platichthys flesus*; tyska: Flunder; finska: kampela) är en plattfisk utbredd i Nordsjön, Östersjön och Atlantkusten. Fetthalten är låg (1–2 g/100 g) med vitt, milt, lätt sött kött. Fisken tillagas typiskt hel (rensad, fjällad) med båda sidor intakta. Den platta formen gör den ideal för röklådan (abu-röken) — fisken lägger sig plant och röks jämnt. Stekning hel i smör med mjölpanering (*Müllerin*-metoden) är klassisk i tysk och skandinavisk matlagning. Sond placeras från kanten in i tjockaste del av överfilén, fri från mittenbenet.
+Flundra (*Platichthys flesus*), också kallad skrubbskädda, är en plattfisk från Nordsjön, Östersjön och Atlantkusten. Fetthalten är låg (1–2 g fett per 100 g) och köttet vitt, milt och lätt sött. Fisken tillagas oftast hel, rensad och fjällad, med båda sidor i pannan i smör, eller som filé med skinn — skinnsidan blir krispig och skyddar det möra köttet. I Östersjön är den en vanlig husmanskostfisk, ofta panerad och stekt med potatis. Flundran är klar när köttet lättar från benen; den är mager och tål inte lång stekning. Sonden sätts i den tjockaste delen ovanför ryggraden.
 
 ## Research files by cooking method
 

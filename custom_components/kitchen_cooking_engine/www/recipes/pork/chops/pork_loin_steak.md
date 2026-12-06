@@ -2,7 +2,7 @@
 type: cut
 slug: pork_loin_steak
 name: Pork Loin Steak
-name_sv: Karré
+name_sv: Benfri fläskkotlett
 name_da: Kotelet uden ben
 category: pork
 meat: pig
@@ -63,9 +63,7 @@ Pork loin steak (*koteletsteg* in Danish, *Lendensteak vom Schwein* in German) i
 
 ## Styckesprofil
 
-Fläskloin-stek (*koteletsteg* danska, *Lendensteak vom Schwein* tyska) är skuren från *longissimus dorsi*-muskeln i fläskloinen — samma muskel som en benfri fläskkotlett men utan revbensbenet. Den är mager, enhetlig i tvärsnitt (typiskt 2,5–3,5 cm tjockt) och behöver kortare tillagningstid än kotletter.
-
-Pannstekning: 3–4 minuter per sida i smör vid hög värme. Innertemperatur: **63–65 °C (145–149 °F)** USDA (med 3 minuters vila); **70 °C** genomstekt. Eftertillagning: 3–4 °C. Sond insatt horisontellt från sidan in till mitten. Vila 5 minuter täckt.
+Benfri fläskkotlett är en skiva av kotlettraden utan revben — samma muskel som i en kotlett med ben, men jämnare i tvärsnittet och därför lättare att steka jämnt. Svensk butik säljer den som benfri kotlett eller som benfri kotlettrad i bit, oftast skuren i ett par centimeters skivor. Karré är ett annat parti, längre fram mot nacken, med mer fett och grövre fibrer, och ska inte förväxlas med kotlettraden. Det magra köttet torkar snabbt, så dra skivan medan den är lätt rosa inuti och låt den vila täckt innan den skärs.
 
 ## Research files by cooking method
 

@@ -14,7 +14,7 @@ Whole baked potato (*Solanum tuberosum*) in the air fryer achieves a crispy, sal
 
 ## Styckesprofil
 
-Hel bakad potatis (*Solanum tuberosum*) i airfryern uppnår knaprig, salt yta och fluffig insida på 35–45 minuter vid 200 °C — väsentligt snabbare än konventionell ugn. Stick hål, olja, salt. Klar när skinnet är knaprig och insidan 98–100 °C.
+Airfryern bakar potatisen snabbare än ugnen eftersom den varma luften cirkulerar tätt runt den: skalet torkar och blir knaprigt medan insidan ångas mjuk. Välj jämnstora, mjöliga potatisar, stick några hål i skalet och gnid in dem med olja och salt så fäster skorpan. Lägg dem inte ovanpå varandra i korgen — då blir de ångade i stället för knapriga. Känn med en sticka i mitten: den ska gå igenom utan motstånd och insidan ska vara fluffig, inte fast.
 
 ## Source recipes
 

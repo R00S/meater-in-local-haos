@@ -41,3 +41,8 @@ The single fetched named-chef source establishes pan-searing as a technique for 
 ## Summary
 
 A James Beard Foundation chef recipe documents a short hot-pan sear for Spanish mackerel, but it does not state an internal temperature and species is not the Atlantic/Indian mackerel used by the current cut profile. **PARTIAL RESEARCH**: one lead only; do not overstate cross-species generalization.
+
+## Styckesprofil
+
+Pannsearing ger makrillen den snabbaste och krispigaste ytan: het panna, skinnsidan nedåt först och filén lätt pressad mot pannan så att skinnet ligger an. Vänd efter ett par minuter och ta av filén nästan direkt — makrill är tunn och klar när köttet börjar flaga, och eftervärmen gör resten.
+

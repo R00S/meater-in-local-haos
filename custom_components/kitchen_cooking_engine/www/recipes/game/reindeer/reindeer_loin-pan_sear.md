@@ -8,9 +8,8 @@ The reindeer loin requires the same pan sear approach: sear in butter or neutral
 
 ## Styckesprofil
 
-Renfilé (*renfilé*) kan också pannstekas, i enlighet med klassiska skandinaviska metoder. Se primär pannsteksresearch för `reindeer_steak-pan_sear.md`. Kokt.se-recept använder 600 g renfilé, pannstekat och ugnsavslutat vid 125 °C till 52 °C internt.
+Renfilén pannsteks med fördel, och metoden är densamma som för hjortfilé: rumsvarma, torra medaljonger i smör eller klarat smör på hög värme, 3–4 minuter per sida, med skummande smör som öses över köttet sista minuten. Ett vanligt svenskt upplägg är att bryna filén hel och sedan avsluta den i 125 °C ugn till 52 °C i kärnan, och skära den i skivor först efter vilan. Innertemperatur: **52–56 °C** för medium-rare, eftervärmning 3–4 °C. Sond längs med fibern in i filéns tjockaste del, och vila täckt minst 5 minuter — den skandinaviska traditionen föredrar rosa framför genomstekt.
 
-Pannstekningstiden: 3–4 minuter per sida i smör vid hög värme; vila täckt minst 5 minuter. Innertemperatur: **52–56 °C (126–133 °F)** för medium-rare. Eftertillagning: 3–4 °C. Sond insatt längsvis i den tjockaste delen av filén. Skandinavisk tradition föredrar rosa/medium-rare för maximum saftighet.
 
 ## Source recipes
 

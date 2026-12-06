@@ -50,9 +50,7 @@ Because dark-meat chicken is safe at 165 °F (74 °C) but more palatable (less c
 
 ## Styckesprofil
 
-Kycklingvingar består av tre sektioner: trommelstocken (enkelbenet övre sektionen, anatomiskt humerus), plattingen/vingetten (tvåbenets mittsektion, radius och ulna) och spetsen (distal vingspets). Trommelstockar och plattar är de ätbara sektionerna; spetsen kastas vanligtvis men kan användas för buljong.
-
-Alla tillagningsmetoder (air fryer, grill, ugn, fritering) kräver minst 74 °C (165 °F) internt. Innertemperatur: **74 °C (165 °F)** USDA-minimum. Eftertillagning: 2–3 °C. Sond insatt i trommelstockens tjockaste del, borta från humerusbenet.
+Kycklingvingen består av tre delar: den övre enkelbenade delen, mittendelen med två ben och den köttfattiga spetsen som oftast går till buljong. I svensk butik säljs vingar hela eller delade, färska eller frysta, och det som avgör resultatet är skinnet — vingen har mer skinn per gram kött än någon annan del av kycklingen, och skinnet ska renderas och bli krispigt utan att köttet torkar. Mörkt kött och hög värme hör ihop här: grill, air fryer och het ugn passar bättre än låg temperatur. Måltemperatur i appen är 74 °C som lägsta nivå, 77 °C om du vill ha dem riktigt möra. Sond i den köttigaste delen, borta från benet.
 
 ## Research files by cooking method
 

@@ -30,7 +30,7 @@ const MEATER_METHOD_TO_AI_STYLE = {
   grill: 'barbeque', charcoal_grill: 'barbeque', smoker: 'barbeque',
   pan_fry: 'quick_and_easy', pan_sear: 'quick_and_easy', saute: 'quick_and_easy',
   air_fryer: 'quick_and_easy', oven_broil: 'quick_and_easy',
-  slow_cooker: 'slow_cook', braise: 'slow_cook',
+  slow_cooker: 'slow_cook', braise: 'slow_cook', confit: 'slow_cook',
   sous_vide: 'gourmet',
   steam: 'healthy', poach: 'healthy',
   simmer: 'one_pot', boil: 'one_pot', pressure_cooker: 'one_pot',
@@ -125,6 +125,9 @@ class KitchenCookingPanel extends LitElement {
       // AI Recipe Builder - style page enhancements
       _aiComplexity: { type: Number },
       _aiPortions: { type: Number },
+      _aiDishSeed: { type: String },
+      _meaterCuisine: { type: String },
+      _aiPickedCutSlug: { type: String },
       _aiMaxTime: { type: Number },
       _aiSelectedCuisines: { type: Array },
       _aiExpandedRegions: { type: Array },
@@ -281,6 +284,9 @@ class KitchenCookingPanel extends LitElement {
     // AI Recipe Builder style enhancements
     this._aiComplexity = 3; // 1-5 scale, 3 = medium
     this._aiPortions = 4; // Default 4 portions
+    this._aiDishSeed = null; // C3: a named dish the user tapped
+    this._meaterCuisine = null; // B3: cuisine the cut tree is ordered by
+    this._aiPickedCutSlug = null; // A6: the cut the AI wizard was given
     this._aiMaxTime = 0;  // 0 = no limit; otherwise max minutes (step 15, up to 240)
     this._aiSelectedCuisines = []; // Multi-select cuisine/region list
     this._aiExpandedRegions = []; // Which region dropdowns are open
@@ -1221,12 +1227,32 @@ class KitchenCookingPanel extends LitElement {
       }));
     }
     
-    // Fall back to doneness array with lookup from donenessOptions
+    // Fall back to doneness array, merging the global label/icon table with this cut's
+    // own temperature bands. The temperatures live per cut (doneness_targets) because the
+    // global table has a single entry per doneness name — pork "medium" is 63 °C, beef 60 °C.
     if (!cut.doneness) return [];
     const donenessOptions = this._getDonenessOptions();
     return cut.doneness.map(d => {
-      const opt = donenessOptions[d];
-      return opt ? { ...opt, value: d } : null;
+      const base = donenessOptions[d];
+      const target = this._methodDonenessTarget(d);
+      if (!base && !target) return null;
+      const option = base
+        ? { ...base }
+        : {
+            value: d,
+            name: d.replace(/_/g, ' ').replace(/\b\w/g, c => c.toUpperCase()),
+            icon: this._getDonenessIcon(d),
+          };
+      if (target) {
+        option.temp_c = target.target_c;
+        option.temp_f = target.target_f;
+        option.min_c = target.min_c;
+        option.min_f = target.min_f;
+        option.max_c = target.max_c;
+        option.max_f = target.max_f;
+        option.usda_safe = target.usda_safe;
+      }
+      return { ...option, value: d };
     }).filter(Boolean);
   }
 
@@ -1289,10 +1315,29 @@ class KitchenCookingPanel extends LitElement {
       }
     }
     
-    // Fall back to global doneness options
-    const donenessOptions = this._getDonenessOptions();
-    const option = donenessOptions[donenessValue];
-    return option ? { c: option.temp_c, f: option.temp_f } : null;
+    // The cut's own band wins over anything global; the selected method's
+    // leaf may restate the levels where that method differs.
+    const perCut = this._methodDonenessTarget(donenessValue);
+    if (perCut && perCut.target_c !== null && perCut.target_c !== undefined) {
+      return { c: perCut.target_c, f: perCut.target_f };
+    }
+
+    return null;
+  }
+
+  _methodDonenessTarget(donenessName) {
+    // Inheritance model: the cut file states the served band for the cut, and the
+    // method leaf (method_overrides[method].doneness) only restates what differs
+    // for that method. Values the leaf omits come from the cut unchanged.
+    const cut = this._getSelectedCutData();
+    if (!cut) return null;
+    const base = cut.doneness_targets && cut.doneness_targets[donenessName];
+    const methodOverrides = cut.method_overrides && this._selectedMethod &&
+      cut.method_overrides[this._selectedMethod];
+    const override = methodOverrides && methodOverrides.doneness &&
+      methodOverrides.doneness[donenessName];
+    if (!base && !override) return null;
+    return { ...(base || {}), ...(override || {}) };
   }
 
   _switchDataSource(source) {
@@ -4172,7 +4217,7 @@ class KitchenCookingPanel extends LitElement {
     const category = this._getCategory();
     const meats = this._getMeats();
     const cutTypes = this._getCutTypes();
-    const cuts = this._getCuts();
+    const cuts = this._cuisineSortedCuts(this._getCuts());
     const showMeatSelector = meats.length > 1;
     const showCutTypeSelector = cutTypes.length > 1 || (cutTypes.length === 1 && this._selectedMeat);
     const recommendedDoneness = this._getRecommendedDoneness();
@@ -4350,6 +4395,7 @@ class KitchenCookingPanel extends LitElement {
         <ha-card>
           <div class="card-content">
             <h3>${showMeatSelector ? '4️⃣' : '3️⃣'} ${this._t('meater.select_cut')}</h3>
+            ${this._renderCuisineSorter()}
             <div class="button-group">
               ${cuts.map(cut => html`
                 <button
@@ -4562,6 +4608,99 @@ class KitchenCookingPanel extends LitElement {
   }
 
   /**
+   * Cuisine lookup for the cut card (cross-use plan B1).
+   *
+   * A pure join on data the generator already emits — no new constant and no
+   * hand-kept mapping (D1/D2). AI_CUISINE_REGIONS supplies the icon and the
+   * localized cuisine name, AI_CUISINE_INGREDIENTS the protein rows.
+   */
+  _cuisineIndex() {
+    const regions = (typeof AI_CUISINE_REGIONS !== 'undefined') ? AI_CUISINE_REGIONS : [];
+    const byId = {};
+    for (const region of regions) {
+      for (const cuisine of (region.cuisines || [])) {
+        byId[cuisine.id] = { region, cuisine };
+      }
+    }
+    return byId;
+  }
+
+  /**
+   * Which cuisines actually cook this cut.
+   *
+   * A cuisine row matches when its own `base_id` is a word of the cut slug, or
+   * when the row's `base_id`/`subcat` is the cut's protein group (the category
+   * id, or AI_PROTEIN_TO_SUBCAT for the meat id). Ranking prefers, in order: a
+   * row whose research note names this cut (the cuisine actually talks about
+   * it), then the cut-specific match, then the protein group; grade and rating
+   * break the remaining ties, and the card shows six.
+   */
+  _cutCuisineMatches(cut) {
+    if (!cut) return [];
+    const data = (typeof AI_CUISINE_INGREDIENTS !== 'undefined') ? AI_CUISINE_INGREDIENTS : {};
+    const index = this._cuisineIndex();
+    const categoryId = (this._getCategory() || {}).id || '';
+    const meatId = (this._getMeat() || {}).id || '';
+    const proteinToSubcat = (typeof AI_PROTEIN_TO_SUBCAT !== 'undefined') ? AI_PROTEIN_TO_SUBCAT : {};
+    const subcats = new Set([categoryId, proteinToSubcat[meatId]].filter(Boolean));
+    const slug = String(cut.recipe_slug || cut.slug || cut.id || '');
+    const words = new Set(slug.split('_'));
+    const nameWords = new Set(
+      String(cut.name || '').toLowerCase().split(/[^a-zåäöéèü]+/).filter(w => w.length >= 4)
+    );
+    const gradePriority = { signature: 3, bulk: 2, local: 1 };
+    const matches = {};
+
+    for (const [cuisineId, rows] of Object.entries(data)) {
+      const meta = index[cuisineId];
+      if (!meta || !Array.isArray(rows)) continue;
+      for (const row of rows) {
+        if (row.cat !== 'p') continue;
+        const base = row.base_id || '';
+        const rowId = row.id || '';
+        const slugHit =
+          (base !== '' && (words.has(base) || slug === base || slug.startsWith(base + '_') || slug.endsWith('_' + base))) ||
+          (rowId !== '' && (slug === rowId || slug.startsWith(rowId + '_')));
+        const subcatHit =
+          (base !== '' && subcats.has(base)) || Boolean(row.subcat && subcats.has(row.subcat));
+        if (!slugHit && !subcatHit) continue;
+        const note = String(row.notes || '').toLowerCase();
+        const noteHit = nameWords.size > 0 && [...nameWords].some(w => note.includes(w));
+        const score = (noteHit ? 4 : 0) + (slugHit ? 2 : 0) + (subcatHit ? 1 : 0);
+        const grade = row.grade || 'local';
+        const rating = row.rating || 0;
+        const existing = matches[cuisineId];
+        const better =
+          !existing ||
+          score > existing.score ||
+          (score === existing.score && (gradePriority[grade] || 0) > (gradePriority[existing.grade] || 0)) ||
+          (score === existing.score &&
+            (gradePriority[grade] || 0) === (gradePriority[existing.grade] || 0) &&
+            rating > existing.rating);
+        if (better) {
+          matches[cuisineId] = {
+            cuisineId: cuisineId,
+            cuisine: meta.cuisine,
+            regionId: meta.region.id,
+            icon: meta.cuisine.icon || meta.region.icon || '',
+            grade,
+            rating,
+            score,
+          };
+        }
+      }
+    }
+
+    return Object.values(matches)
+      .sort((a, b) =>
+        b.score - a.score ||
+        (gradePriority[b.grade] || 0) - (gradePriority[a.grade] || 0) ||
+        b.rating - a.rating ||
+        this._localizedField(a.cuisine, 'name').localeCompare(this._localizedField(b.cuisine, 'name'), this._locale()))
+      .slice(0, 6);
+  }
+
+  /**
    * Render a cut-profile card.
    *
    * Descriptions and recipe titles come from JS constants (CUT_METHOD_PROFILES,
@@ -4569,6 +4708,223 @@ class KitchenCookingPanel extends LitElement {
    * A file is only fetched when the user opens a specific recipe, and the recipe
    * block is isolated with a plain split('\n### '), no regex.
    */
+  /**
+   * B3: how strongly a cuisine's own rows name this cut. Sorting only — the
+   * MEATER path keeps its steps, the cuisine merely re-orders what is there.
+   */
+  _cuisineScore(cuisineId, cut) {
+    if (!cuisineId || typeof AI_CUISINE_INGREDIENTS === 'undefined') return 0;
+    const rows = AI_CUISINE_INGREDIENTS[cuisineId] || [];
+    const slug = String(cut.recipe_slug || cut.slug || cut.id || '');
+    const words = new Set(slug.split('_'));
+    let best = 0;
+    for (const row of rows) {
+      if (!row || row.cat !== 'p') continue;
+      const base = row.base_id || '';
+      const hit =
+        (base && (words.has(base) || slug === base || slug.startsWith(base + '_'))) ||
+        (row.id && slug === row.id);
+      if (!hit) continue;
+      const grade = row.grade === 'signature' ? 3 : row.grade === 'bulk' ? 2 : 1;
+      best = Math.max(best, grade * 10 + (row.rating || 0));
+    }
+    return best;
+  }
+
+  /**
+   * B3: the cut list, ordered by the chosen cuisine (undisturbed without one).
+   */
+  _cuisineSortedCuts(cuts) {
+    const cuisineId = this._meaterCuisine;
+    if (!cuisineId || typeof AI_CUISINE_INGREDIENTS === 'undefined') return cuts;
+    return [...cuts].sort((a, b) => {
+      const diff = this._cuisineScore(cuisineId, b) - this._cuisineScore(cuisineId, a);
+      if (diff !== 0) return diff;
+      return String(this._localizedField(a, 'name'))
+        .localeCompare(String(this._localizedField(b, 'name')));
+    });
+  }
+
+  /**
+   * B3: the cuisine selector above the cut list.
+   */
+  _renderCuisineSorter() {
+    if (typeof AI_CUISINE_INGREDIENTS === 'undefined') return html``;
+    const index = this._cuisineIndex();
+    const ids = Object.keys(AI_CUISINE_INGREDIENTS).sort((a, b) => {
+      const an = index[a] ? this._localizedField(index[a].cuisine, 'name') : a;
+      const bn = index[b] ? this._localizedField(index[b].cuisine, 'name') : b;
+      return String(an).localeCompare(String(bn));
+    });
+    if (!ids.length) return html``;
+    const description = this._meaterCuisine && index[this._meaterCuisine] && index[this._meaterCuisine].cuisine
+      ? this._localizedField(index[this._meaterCuisine].cuisine, 'description')
+      : '';
+    return html`
+      <div style="margin-bottom:10px;">
+        <label style="font-size:0.82em;color:var(--secondary-text-color);">${this._t('meater.cuisine_filter')}</label>
+        <select
+          style="display:block;width:100%;margin-top:4px;padding:6px;border-radius:8px;border:1px solid var(--divider-color);background:var(--primary-background-color);color:var(--primary-text-color);"
+          .value=${this._meaterCuisine || ''}
+          @change=${(e) => { this._meaterCuisine = e.target.value || null; this.requestUpdate(); }}>
+          <option value="">${this._t('meater.cuisine_filter_none')}</option>
+          ${ids.map(id => html`
+            <option value="${id}" ?selected=${this._meaterCuisine === id}>
+              ${index[id] && index[id].cuisine ? (index[id].cuisine.icon || '') + ' ' : ''}${index[id] && index[id].cuisine ? this._localizedField(index[id].cuisine, 'name') : id}
+            </option>
+          `)}
+        </select>
+        ${description ? html`
+          <p style="font-size:0.82em;line-height:1.5;color:var(--secondary-text-color);margin:6px 0 0 0;">${description}</p>
+        ` : ''}
+      </div>
+    `;
+  }
+
+  /**
+   * A6: every cut in the catalogue, so the AI wizard can be given one.
+   */
+  _aiCutOptions() {
+    if (typeof EXP_TREE === 'undefined') return [];
+    const out = [];
+    for (const category of Object.values(EXP_TREE)) {
+      for (const meat of category.meats || []) {
+        for (const cutType of meat.cutTypes || []) {
+          for (const cut of cutType.cuts || []) {
+            out.push({
+              slug: cut.slug || cut.id,
+              label: (category.icon || '') + ' ' + this._localizedField(cut, 'name') + ' · ' + this._localizedField(cutType, 'name'),
+              cut: cut,
+            });
+          }
+        }
+      }
+    }
+    return out;
+  }
+
+  /**
+   * A6: optional cut step in the wizard — skipping it changes nothing.
+   */
+  _renderAICutPicker() {
+    const options = this._aiCutOptions();
+    if (!options.length) return html``;
+    const picked = options.find(o => o.slug === this._aiPickedCutSlug);
+    return html`
+      <ha-card>
+        <div class="card-content">
+          <h3 style="margin:0 0 4px 0;">${this._t('ai_recipe.cut_picker')}</h3>
+          <p style="margin:0 0 8px 0;font-size:0.85em;color:var(--secondary-text-color);">${this._t('ai_recipe.cut_picker_hint')}</p>
+          <select
+            style="width:100%;padding:8px;border-radius:8px;border:1px solid var(--divider-color);background:var(--primary-background-color);color:var(--primary-text-color);"
+            .value=${this._aiPickedCutSlug || ''}
+            @change=${(e) => { this._aiPickedCutSlug = e.target.value || null; this.requestUpdate(); }}>
+            <option value="">${this._t('ai_recipe.cut_picker_none')}</option>
+            ${options.map(option => html`
+              <option value="${option.slug}" ?selected=${this._aiPickedCutSlug === option.slug}>${option.label}</option>
+            `)}
+          </select>
+          ${picked ? html`
+            <p style="margin:8px 0 0 0;font-size:0.82em;color:var(--secondary-text-color);">
+              ${this._t('ai_recipe.cut_picker_chosen')}: <strong>${this._localizedField(picked.cut, 'name')}</strong>
+            </p>
+          ` : ''}
+        </div>
+      </ha-card>
+    `;
+  }
+
+  /**
+   * B6: other cuts the same kitchens actually cook, from the same cuisine rows
+   * that light up the chips. Opens each cut's own research overview.
+   */
+  _relatedCutsFromCuisines(cut, cuisineMatches) {
+    if (!cut || typeof AI_CUISINE_INGREDIENTS === 'undefined') return [];
+    const current = String(cut.recipe_slug || cut.slug || cut.id || '');
+    const related = new Map();
+    for (const match of (cuisineMatches || []).slice(0, 3)) {
+      const rows = AI_CUISINE_INGREDIENTS[match.cuisineId] || [];
+      for (const row of rows) {
+        if (!row || row.cat !== 'p') continue;
+        const base = String(row.base_id || '');
+        if (!base) continue;
+        for (const [slug, leaves] of Object.entries(this._getRecipeIndex ? this._getRecipeIndex() : {})) {
+          if (slug === current) continue;
+          const hit = slug === base || slug.startsWith(base + '_') || slug.split('_').includes(base);
+          if (!hit) continue;
+          if (related.has(slug)) continue;
+          const leavesForCut = leaves || {};
+          const overview = leavesForCut.overview;
+          if (!overview) continue;
+          related.set(slug, {
+            slug: slug,
+            name: slug.replace(/_/g, ' '),
+            cuisine: match.cuisine ? this._localizedField(match.cuisine, 'name') : '',
+            url: overview,
+          });
+          if (related.size >= 6) break;
+        }
+        if (related.size >= 6) break;
+      }
+      if (related.size >= 6) break;
+    }
+    return [...related.values()];
+  }
+
+  /**
+   * C2: the cuisine rows' own notes for the ingredients the user picked.
+   */
+  _buildIngredientNotes() {
+    const selected = this._selectedIngredients || [];
+    const cuisines = this._aiSelectedCuisines || [];
+    if (!selected.length || !cuisines.length || typeof AI_CUISINE_INGREDIENTS === 'undefined') return null;
+    const wanted = new Set(selected.map(i => String(i.name || '').toLowerCase().trim()).filter(Boolean));
+    if (!wanted.size) return null;
+    const notes = [];
+    for (const cuisineId of cuisines) {
+      for (const row of (AI_CUISINE_INGREDIENTS[cuisineId] || [])) {
+        if (!row || row.cat !== 'p' || !row.notes) continue;
+        const name = String(this._localizedField(row, 'name') || '').toLowerCase().trim();
+        if (!wanted.has(name)) continue;
+        if (notes.some(n => n.name.toLowerCase() === name)) continue;
+        notes.push({
+          name: this._localizedField(row, 'name'),
+          note: " ".join(String(row.notes).split()).slice(0, 240),
+        });
+        if (notes.length >= 3) return notes;
+      }
+    }
+    return notes.length ? notes : null;
+  }
+
+  /**
+   * B5: occasions the matched cuisines name that are inside their window today.
+   * The cuisine file says it cooks for the occasion; catalog_metadata.json owns
+   * only the label and the fixed dates. No lunar holidays, by design.
+   */
+  _activeOccasionsForCuisines(cuisineMatches) {
+    if (typeof OCCASION_WINDOWS === 'undefined' || typeof AI_CUISINE_OCCASIONS === 'undefined') return [];
+    const now = new Date();
+    const today = (now.getMonth() + 1) * 100 + now.getDate();
+    const out = [];
+    for (const match of cuisineMatches || []) {
+      const cuisineId = match.cuisineId || match.id || (match.cuisine && (match.cuisine.id || match.cuisine.cuisine_id));
+      if (!cuisineId) continue;
+      for (const occasionId of (AI_CUISINE_OCCASIONS[cuisineId] || [])) {
+        const window = OCCASION_WINDOWS[occasionId];
+        if (!window || !window.start || !window.end) continue;
+        const start = window.start.month * 100 + window.start.day;
+        const end = window.end.month * 100 + window.end.day;
+        if (today < start || today > end) continue;
+        const label = this._language === 'sv' ? (window.sv || window.name)
+          : this._language === 'da' ? (window.da || window.name)
+          : window.name;
+        out.push({ id: occasionId, label: label, cuisine: this._localizedField(match.cuisine, 'name') });
+      }
+    }
+    return out;
+  }
+
   _renderCutProfileCard() {
     const cut = this._getCuts().find(c => c.id === this._selectedCut);
     if (!cut) return html``;
@@ -4577,7 +4933,8 @@ class KitchenCookingPanel extends LitElement {
 
     const profile = this._getCutProfiles(this._language)[slug] || this._getCutProfiles('en')[slug];
     const recipes = this._getRecipeIndex()[slug];
-    if (!profile && !recipes) return html``;
+    const cuisineMatches = this._cutCuisineMatches(cut);
+    if (!profile && !recipes && cuisineMatches.length === 0) return html``;
 
     const methodEntries = recipes
       ? Object.entries(recipes).filter(([m]) => m !== 'overview')
@@ -4611,6 +4968,50 @@ class KitchenCookingPanel extends LitElement {
             <p style="font-size:0.88em;line-height:1.55;color:var(--secondary-text-color);margin:0 0 12px 0;">
               ${profile}
             </p>
+          ` : ''}
+
+          ${cuisineMatches.length > 0 ? html`
+            <div style="margin:4px 0 14px 0;">
+              <span style="font-size:0.82em;font-weight:600;color:var(--secondary-text-color);">
+                ${this._t('meater.common_in_cuisines')}
+              </span>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:8px;">
+                ${cuisineMatches.map(m => html`
+                  <span
+                    style="font-size:0.78em;padding:3px 9px;border:1px solid var(--divider-color);border-radius:10px;background:var(--secondary-background-color);">
+                    ${m.icon || '🍽️'} ${this._localizedField(m.cuisine, 'name')}
+                  </span>
+                `)}
+              </div>
+              ${this._relatedCutsFromCuisines(cut, cuisineMatches).length > 0 ? html`
+                <div style="margin-top:10px;">
+                  <span style="font-size:0.78em;color:var(--secondary-text-color);">${this._t('meater.related_cuts')}</span>
+                  <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">
+                    ${this._relatedCutsFromCuisines(cut, cuisineMatches).map(related => html`
+                      <button class="secondary-btn" style="padding:3px 9px;font-size:0.78em;"
+                              @click=${() => this._openRecipeFile(related.url, 0)}>
+                        ${related.name}
+                      </button>
+                    `)}
+                  </div>
+                </div>
+              ` : ''}
+            </div>
+          ` : ''}
+
+          ${this._activeOccasionsForCuisines(cuisineMatches).length > 0 ? html`
+            <div style="margin:0 0 12px 0;padding:8px 12px;border-left:3px solid #2e7d32;background:var(--secondary-background-color);border-radius:6px;">
+              <span style="font-size:0.82em;font-weight:600;color:var(--secondary-text-color);">
+                ${this._t('meater.occasion_today')}
+              </span>
+              <div style="display:flex;flex-wrap:wrap;gap:6px;margin-top:6px;">
+                ${this._activeOccasionsForCuisines(cuisineMatches).map(occasion => html`
+                  <span style="font-size:0.8em;">🎉 ${occasion.label}
+                    <span style="color:var(--secondary-text-color);">· ${occasion.cuisine}</span>
+                  </span>
+                `)}
+              </div>
+            </div>
           ` : ''}
 
           ${methodEntries.length > 0 ? html`
@@ -6278,13 +6679,14 @@ class KitchenCookingPanel extends LitElement {
   _ingDisplayName(ingredient) {
     if (!ingredient || typeof ingredient === 'string') return ingredient || '';
     if (this._language === 'sv') {
-      // Check AI_INGREDIENT_NAMES_SV lookup table first
-      if (ingredient.id && typeof AI_INGREDIENT_NAMES_SV !== 'undefined') {
+      // The ingredient's own name_sv (from the cuisine/cut file) always wins; the
+      // generated lookup table is only a fallback for ids that carry no translation.
+      if (!ingredient.name_sv && ingredient.id && typeof AI_INGREDIENT_NAMES_SV !== 'undefined') {
         const sv = AI_INGREDIENT_NAMES_SV[ingredient.id];
         if (sv) return sv;
       }
     } else if (this._language === 'da') {
-      if (ingredient.id && typeof AI_INGREDIENT_NAMES_DA !== 'undefined') {
+      if (!ingredient.name_da && ingredient.id && typeof AI_INGREDIENT_NAMES_DA !== 'undefined') {
         const da = AI_INGREDIENT_NAMES_DA[ingredient.id];
         if (da) return da;
       }
@@ -6562,6 +6964,10 @@ class KitchenCookingPanel extends LitElement {
         </div>
       </ha-card>
 
+      ${this._renderAICutPicker()}
+
+      ${this._renderAIDishSeeds()}
+
       <div style="padding: 16px;">
         <button 
           class="primary-btn"
@@ -6577,6 +6983,107 @@ class KitchenCookingPanel extends LitElement {
   /**
    * Phase 6: Render AI recipe suggestions
    */
+  /**
+   * C3: dishes the selected cuisines actually name, offered as seeds.
+   * The data is the cuisine files' own rows (signature proteins and rows
+   * whose file states the cuts it is made from) — nothing is invented here.
+   */
+  _aiDishSeedOptions() {
+    const selected = this._aiSelectedCuisines || [];
+    if (!selected.length || typeof AI_CUISINE_INGREDIENTS === 'undefined') return [];
+    const out = [];
+    for (const cuisineId of selected) {
+      const rows = AI_CUISINE_INGREDIENTS[cuisineId] || [];
+      const dishes = rows.filter(r => r && r.cat === 'p' && (r.cuts || r.grade === 'signature'));
+      for (const row of dishes.slice(0, 8)) {
+        out.push({ id: cuisineId + ':' + row.id, name: this._localizedField(row, 'name') });
+      }
+    }
+    return out.slice(0, 10);
+  }
+
+  /**
+   * C3: one tap seeds the request with a recognisable dish name.
+   */
+  _renderAIDishSeeds() {
+    const options = this._aiDishSeedOptions();
+    if (!options.length) return html``;
+    return html`
+      <ha-card>
+        <div class="card-content">
+          <h3 style="margin:0 0 4px 0;">${this._t('ai_recipe.dish_from_cuisine')}</h3>
+          <p style="margin:0 0 8px 0;font-size:0.85em;color:var(--secondary-text-color);">${this._t('ai_recipe.dish_seed_hint')}</p>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;">
+            ${options.map(option => html`
+              <button class="secondary-btn ${this._aiDishSeed === option.name ? 'selected' : ''}"
+                      style="padding:6px 12px;font-size:0.85em;${this._aiDishSeed === option.name ? 'border-color:#2e7d32;' : ''}"
+                      @click=${() => { this._aiDishSeed = this._aiDishSeed === option.name ? null : option.name; this.requestUpdate(); }}>
+                ${option.name}
+              </button>
+            `)}
+          </div>
+          ${this._aiDishSeed ? html`
+            <p style="margin:8px 0 0 0;font-size:0.85em;">${this._t('ai_recipe.dish_seed_chosen')}: <strong>${this._aiDishSeed}</strong></p>
+          ` : ''}
+        </div>
+      </ha-card>
+    `;
+  }
+
+  /**
+   * A3: the cut's own researched recipes, straight from the leaf files.
+   * No AI call and no new endpoint — RECIPE_INDEX and RECIPE_TITLES_INDEX are
+   * already in the panel, so this is a view over the catalogue.
+   */
+  _researchedRecipeLeaves() {
+    if (typeof RECIPE_INDEX === 'undefined') return [];
+    const cut = this._getSelectedCutData ? this._getSelectedCutData() : null;
+    const slug = (cut && (cut.recipe_slug || cut.slug || cut.id)) || this._selectedCut;
+    const leaves = slug ? RECIPE_INDEX[slug] : null;
+    if (!leaves) return [];
+    const titles = (typeof RECIPE_TITLES_INDEX !== 'undefined' && RECIPE_TITLES_INDEX[slug]) || {};
+    const out = [];
+    for (const [method, url] of Object.entries(leaves)) {
+      if (method === 'overview' || !url) continue;
+      const list = titles[method] || [];
+      out.push({
+        method: method,
+        url: url,
+        title: list[0] || method,
+        count: list.length,
+      });
+    }
+    return out;
+  }
+
+  /**
+   * A3: rendered above the model's four cards, visually distinct from them.
+   */
+  _renderResearchedRecipeStrip() {
+    const leaves = this._researchedRecipeLeaves();
+    if (!leaves.length) return html``;
+    return html`
+      <ha-card class="researched-strip" style="border-left:4px solid #2e7d32;background:var(--secondary-background-color);">
+        <div class="card-content">
+          <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;">
+            <h3 style="margin:0;">${this._t('ai_recipe.already_researched')}</h3>
+            <span style="font-size:0.8em;color:var(--secondary-text-color);">${this._t('ai_recipe.already_researched_hint')}</span>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:8px;">
+            ${leaves.map(leaf => html`
+              <button class="secondary-btn" style="padding:6px 12px;font-size:0.85em;text-align:left;"
+                      title="${leaf.count} ${this._t('ai_recipe.recipes_count')}"
+                      @click=${() => this._openRecipeFile(leaf.url, 0)}>
+                📖 ${leaf.title}
+                <span style="color:var(--secondary-text-color);">· ${leaf.method}</span>
+              </button>
+            `)}
+          </div>
+        </div>
+      </ha-card>
+    `;
+  }
+
   _renderAIRecipeSuggestions() {
     return html`
       <div class="path-header">
@@ -6596,6 +7103,8 @@ class KitchenCookingPanel extends LitElement {
         </button>
         <h2>${this._t('ai_recipe.suggestions_title')}</h2>
       </div>
+
+      ${this._renderResearchedRecipeStrip()}
 
       ${this._aiRecipeSuggestions.length === 0 ? html`
         <ha-card>
@@ -7551,6 +8060,86 @@ class KitchenCookingPanel extends LitElement {
   }
 
   /**
+   * Plan C1: the slice the server needs for a cuisine's prompt context.
+   *
+   * A pure join over data the generator already emits — the cuisine's own
+   * localized description (AI_CUISINE_DESCRIPTIONS) and its strongest protein
+   * rows (AI_CUISINE_INGREDIENTS, grade 'signature'), at most six, with the
+   * localized name and the grade. Nothing is hand-mapped: a cuisine appears
+   * only because its own file says so.
+   */
+  _buildCuisineContext() {
+    const selected = this._aiSelectedCuisines || [];
+    if (selected.length === 0) return null;
+    const index = this._cuisineIndex();
+    const descMap = (typeof AI_CUISINE_DESCRIPTIONS !== 'undefined') ? AI_CUISINE_DESCRIPTIONS : {};
+    const ingMap = (typeof AI_CUISINE_INGREDIENTS !== 'undefined') ? AI_CUISINE_INGREDIENTS : {};
+    return selected.map(cuisineId => {
+      const meta = index[cuisineId] || {};
+      const desc = descMap[cuisineId] || {};
+      const rows = ingMap[cuisineId] || [];
+      const signatures = rows
+        .filter(r => r && r.cat === 'p' && r.grade === 'signature')
+        .sort((a, b) => (b.rating || 0) - (a.rating || 0))
+        .slice(0, 6)
+        .map(r => ({ name: this._localizedField(r, 'name'), grade: r.grade }));
+      return {
+        id: cuisineId,
+        name: meta.cuisine ? this._localizedField(meta.cuisine, 'name') : cuisineId,
+        description: desc && desc.description ? this._localizedField(desc, 'description') : '',
+        signatures: signatures,
+      };
+    });
+  }
+
+  /**
+   * Plan A6 (lite): the slice the server needs to pin a recipe to a cut.
+   *
+   * A pure join over data the generator already emits — the cut's slug and
+   * name, the selected doneness's band (the cut file owns it, A1), the method
+   * ids the cut's own recipe files publish (RECIPE_INDEX, A5) and, for Swedish
+   * output, the cut's own Swedish profile (CUT_PROFILES_SV, A7). No new
+   * constant and no hand-kept mapping; no cut selected returns null.
+   */
+  _buildCutContext() {
+    let cut = this._getSelectedCutData ? this._getSelectedCutData() : null;
+    // A6: a cut picked inside the wizard wins over the MEATER selection.
+    if (!cut && this._aiPickedCutSlug && typeof EXP_TREE !== 'undefined') {
+      const picked = this._aiCutOptions().find(o => o.slug === this._aiPickedCutSlug);
+      cut = picked ? picked.cut : null;
+    }
+    if (!cut) return null;
+    const slug = cut.recipe_slug || cut.slug || cut.id || '';
+    if (!slug) return null;
+
+    const doneness = this._selectedDoneness || cut.recommended_doneness || cut.recommendedDoneness || null;
+    const temps = doneness ? this._getTargetTempForDoneness(doneness) : null;
+
+    let methods = [];
+    if (typeof RECIPE_INDEX !== 'undefined' && RECIPE_INDEX[slug]) {
+      methods = Object.keys(RECIPE_INDEX[slug]).filter(m => m !== 'overview');
+    }
+
+    let profile = '';
+    if (this._language === 'sv' && typeof CUT_PROFILES_SV !== 'undefined') {
+      profile = CUT_PROFILES_SV[slug] || '';
+    }
+
+    return {
+      slug: slug,
+      name: this._localizedField(cut, 'name', '', cut.name),
+      doneness: doneness,
+      target_temp_c: temps ? temps.c : null,
+      target_temp_f: temps ? temps.f : null,
+      methods: methods,
+      // A2: the method the request is about, so its research file can be
+      // quoted in the prompt (only when the cut itself publishes it).
+      method: methods.includes(this._selectedMethod) ? this._selectedMethod : null,
+      profile_sv: profile,
+    };
+  }
+
+  /**
    * Phase 6: Generate AI recipes based on selections
    */
   async _generateAIRecipes() {
@@ -7600,6 +8189,24 @@ class KitchenCookingPanel extends LitElement {
       // Add cuisines if selected
       if (this._aiSelectedCuisines && this._aiSelectedCuisines.length > 0) {
         requestBody.cuisines = this._aiSelectedCuisines;
+      }
+
+      // Plan C1: hand the prompt the cuisine files' own description and
+      // signature rows, so the model stops reducing a cuisine to its name.
+      const cuisineContext = this._buildCuisineContext();
+      if (cuisineContext) {
+        requestBody.cuisine_context = cuisineContext;
+      }
+
+      // C3: the dish the user seeded the request with (a hint, not a rule).
+      if (this._aiDishSeed) {
+        requestBody.dish_seed = this._aiDishSeed;
+      }
+
+      // C2: the cuisine rows' own notes for the ingredients the user picked.
+      const ingredientNotes = this._buildIngredientNotes();
+      if (ingredientNotes) {
+        requestBody.ingredient_notes = ingredientNotes;
       }
 
       // Call AI recipe generation API
@@ -7709,6 +8316,7 @@ class KitchenCookingPanel extends LitElement {
           required_appliances: fullRecipe.required_appliances || []
         },
         appliance_ids: this._selectedAppliance ? [this._selectedAppliance.id] : [],
+        cut_context: this._buildCutContext(),
         main_appliance_id: this._selectedAppliance ? this._selectedAppliance.id : null,
         cooking_style: this._selectedCookingStyle || 'quick_and_easy',
         complexity: this._aiComplexity || 3,
@@ -7730,6 +8338,11 @@ class KitchenCookingPanel extends LitElement {
         fullRecipe.prep_time_minutes = detail.prep_time_minutes || 0;
         fullRecipe.phases = detail.phases || [];
         fullRecipe.use_probe = detail.use_probe || false;
+        // A4: the cut the recipe was generated for, so it can be cooked
+        // on the probe at the cut's own band.
+        fullRecipe.cut_slug = detail.cut_slug || null;
+        fullRecipe.doneness = detail.doneness || null;
+        fullRecipe.cooking_method = detail.method || fullRecipe.cooking_method || null;
         fullRecipe.target_temp_c = detail.target_temp_c;
         fullRecipe.target_temp_f = detail.target_temp_f;
       } else {
@@ -8002,6 +8615,7 @@ class KitchenCookingPanel extends LitElement {
           required_appliances: recipe.required_appliances || []
         },
         appliance_ids: this._selectedAppliance ? [this._selectedAppliance.id] : [],
+        cut_context: this._buildCutContext(),
         main_appliance_id: this._selectedAppliance ? this._selectedAppliance.id : null,
         cooking_style: this._selectedCookingStyle || 'quick_and_easy',
         complexity: this._aiComplexity || 3,
@@ -8023,6 +8637,11 @@ class KitchenCookingPanel extends LitElement {
         recipe.prep_time_minutes = detail.prep_time_minutes || 0;
         recipe.phases = detail.phases || [];
         recipe.use_probe = detail.use_probe || false;
+        // A4: the cut the recipe was generated for, so it can be cooked
+        // on the probe at the cut's own band.
+        recipe.cut_slug = detail.cut_slug || null;
+        recipe.doneness = detail.doneness || null;
+        recipe.cooking_method = detail.method || recipe.cooking_method || null;
         recipe.target_temp_c = detail.target_temp_c;
         recipe.target_temp_f = detail.target_temp_f;
       } else {
@@ -8297,12 +8916,31 @@ class KitchenCookingPanel extends LitElement {
     }
 
     try {
-      await this.hass.callService('kitchen_cooking_engine', 'start_simple_probe_cook', {
-        entity_id: meaterEntity,
-        target_temp_c: targetTempC,
-        session_name: recipe.name || 'Recipe Probe',
-      });
-      state.meaterSubprocess = { entityId: meaterEntity, targetTempC };
+      // A4: when the recipe knows its cut, cook it exactly like the MEATER
+      // path does — the cut file resolves the band, and the session shows the
+      // recipe's own cut and doneness. Without a cut it stays a simple probe
+      // cook at the recipe's target.
+      if (recipe.cut_slug && recipe.doneness && recipe.cooking_method) {
+        await this.hass.callService('kitchen_cooking_engine', 'start_cook', {
+          entity_id: meaterEntity,
+          cut_id: recipe.cut_slug,
+          doneness: recipe.doneness,
+          cooking_method: recipe.cooking_method,
+          data_source: this._dataSource,
+        });
+        const cutTemps = this._getTargetTempForDoneness(recipe.doneness);
+        state.meaterSubprocess = {
+          entityId: meaterEntity,
+          targetTempC: cutTemps ? cutTemps.c : targetTempC,
+        };
+      } else {
+        await this.hass.callService('kitchen_cooking_engine', 'start_simple_probe_cook', {
+          entity_id: meaterEntity,
+          target_temp_c: targetTempC,
+          session_name: recipe.name || 'Recipe Probe',
+        });
+        state.meaterSubprocess = { entityId: meaterEntity, targetTempC };
+      }
       this._persistActiveRecipeCooks();
       this.requestUpdate();
     } catch (e) {

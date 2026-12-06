@@ -17,9 +17,8 @@ Marinating before grilling is highly recommended: 30 minutes to 2 hours in citru
 
 ## Styckesprofil
 
-Gas-grill skirt steak kräver maximal direkt värme – alla brännare på hög, locket stängt för att förvärma gallret till 260–280 °C yttemperatur. Biffen läggs på den hetaste delen av gallret; målet är en mörk, mahogny-brun bryning på båda ytorna på så kort tid som möjligt så att insidan stannar rare-till-medium-rare. Eftersom skirt steak är tunn (1–1,5 cm) är total tid 2–3 minuter per sida – längre betyder överkokt insida.
+På gasolgrill kräver mellangärdet maximal direkt värme: alla brännare på hög och lock stängt under förvärmningen så att gallret blir 260–280 °C. Biffen läggs på gallrets hetaste del och målet är en mörk, mahognybrun yta på båda sidor på så få minuter som möjligt, så att insidan stannar rare till medium-rare. Eftersom den bara är 1–1,5 cm tjock tar den 2–3 minuter per sida — varje extra minut kostar innertemperatur. En marinad på citrus eller annan syra, olja och vitlök i 30 minuter till 2 timmar mörar de grova fibrerna och är standard i fajita-köket. Sonden sticks in från änden mot den tjockaste delen, dra vid 49–54 °C och räkna med 4–5 °C eftervärmning; vila 5 minuter och skär tvärs över fibrerna.
 
-Marinering före grillning rekommenderas starkt: 30 minuter till 2 timmar i citrus/syra + olja + vitlök/kryddor (fajita-marinad) mörar de grova fibrerna och ger smak. Sonden sticks in från änden, vinklad mot tjockaste delen. Dra vid 49–54 °C; eftervärme från hett galler är 4–5 °C, vilket ger 52–57 °C (medium-rare). Vila alltid 5 minuter och skär mot ådringen.
 ## Source recipes
 
 ### 1. Grilled Skirt Steak Fajitas (inspired by Bobby Flay)

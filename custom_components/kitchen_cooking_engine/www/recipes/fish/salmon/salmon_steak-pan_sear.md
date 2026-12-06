@@ -30,9 +30,7 @@ temperature for the back-flesh.
 
 ## Styckesprofil
 
-En laxbiff är ett tvärssnitt genom hela fisken, vinkelrätt mot ryggraden, och behåller det centrala ryggradsbendet, de böjda revbenen och skinnet runt hela yttre kanten. Pannstekning passar hemmakök eftersom det täta, platta ryggköttet sitter stabilt på pannan och smälter det omgivande fettbandet under skinnet till en karameliserad skorpa, medan benen i mitten leder värme något snabbare än köttet — för den geometriska mitten till temperatur lite före motsvarande filéer av samma tjocklek.
-
-De tunna magliskorna överkokkar om de inte viks inåt och säkras med kökssnöre eller tandpetare innan biffen läggs i pannan; kockar som inte viker liskorna accepterar att dessa tunna delar når välgenomstekt medan ryggköttet är vid måltemperaturen. Sondplacering: stick in från yttre kanten av ryggköttet horisontellt mot tvärsnittets geometriska mitt — håll spetsen minst 1 cm från ryggradsbendet. Stick aldrig in från magliskesidan. Innertemperatur: 52–60 °C.
+Laxbiffen ligger stadigt i pannan och är tacksam att steka: det platta ryggköttet får en jämn yta, och fettbandet under skinnet smälter och ger en karamelliserad skorpa. Benen i mitten leder värme snabbare än köttet, så kärnan närmast ryggraden blir färdig något före motsvarande punkt i en filé av samma tjocklek. De tunna magliskorna blir lätt genomstekta medan ryggköttet fortfarande är saftigt — vik in dem och fäst med snöre, eller acceptera att de blir mer genomstekta. Stek först på skinnsidan, vänd en gång och ta biffen av värmen när köttet lättar i flagor. Sonden sticks in från ryggköttets ytterkant, minst en centimeter från benet.
 
 ## Source recipes
 

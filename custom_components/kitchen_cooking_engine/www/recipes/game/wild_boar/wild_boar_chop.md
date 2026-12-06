@@ -40,9 +40,7 @@ Target internal temperature: **70–72 °C (158–162 °F)** for safe consumptio
 
 ## Styckesprofil
 
-Vildsvinskotletter (*Sus scrofa*) tas från ryggens bakre del med revbenslben kvar. Köttet är mörkare, tätare och mer viltartat än tamsvins fläsk. Tillagningstid: 4–5 minuter per sida vid medel-hög värme (panna) eller 20–25 minuter i ugn vid 180 °C.
-
-USDA rekommenderar vildfångad vildsvin till 70 °C (160 °F) internt på grund av risk för trikinella. Marinering 24 timmar i rödvin och kryddor mjukar upp den täta muskeln och minskar viltsmaken. Innertemperatur: **70 °C (160 °F)** USDA-minimum. Eftertillagning: 3–4 °C. Sond i tjockaste muskeldelen borta från benet.
+Vildsvinskotlett skärs av ryggens bakre del med revbenen kvar och är mörkare, tätare och mer viltartad än tamgrisens fläsk. Köttet är magert och tål hög värme, men ska inte bli torrt: bryn kotletten i panna eller på grill och låt den vila. Vildsvin som inte testats för trikiner ska enligt Livsmedelsverket vara genomstekt, så kotletten serveras inte rosa. En marinad i rödvin och kryddor mjukar upp den täta muskeln och dämpar viltsmaken.
 
 ## Research files by cooking method
 

@@ -17,9 +17,7 @@ Standard liver and onions: caramelise sliced onions first (10–15 min in butter
 
 ## Styckesprofil
 
-Pannstekning av fläsklever följer samma kärntekniken som nötlever: het fett, hög direkt värme, minimal tid. Skillnaden mot pannstekning (pan sear) är närvaron av ett stärkelsehölje (mjöl, fina brödsmulor eller majsstärkelse) och användning av tillräckligt fett.
-
-Mjölhölje + smör + hög värme: 2–3 minuter per sida. Innertemperatur: **70–75 °C (158–167 °F)** för genomstekt. Eftertillagning: 2–3 °C. Sond insatt horisontellt in till mitten av skivan. Servera omedelbart — lever överkokkas snabbt och förlorar sin mjuka konsistens.
+Pannstekning av fläsklever följer samma grundteknik som nötlever: het fett, hög direkt värme och kort tid. Skillnaden mot ren searing är stärkelsehöljet — mjöl, fina brödsmulor eller majsstärkelse — som ger en knaprig yta och skyddar levern från att brännas vid. Stek i omgångar i rikligt med fett, vänd en gång och servera genast; levern blir torr och grynig om den ligger kvar i pannan.
 
 ## Source recipes
 

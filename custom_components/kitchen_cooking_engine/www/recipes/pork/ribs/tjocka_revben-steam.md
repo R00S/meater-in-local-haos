@@ -15,7 +15,7 @@ Steaming cooks these ribs in vapour at atmospheric pressure, in a covered pot or
 
 ## Styckesprofil
 
-Ånga lagar de här revbenen med vattenånga i en täckt korg ovanför vattnet — köttet får värme genom kondensation, så fuktigheten stannar i stycket och kollagenet i det tjocka köttlagret mjuknar utan att kokbuljongen spädar ut kryddningen. Metoden och stycket möts i det kinesiska köket, där främre spjäll är just det man ångar: en av källorna är skriven för 猪前排 (främre revben), och namnresearchen för det här stycket anger 前排 som förstahandsval vid ångning. Fyra traditioner är representerade — kinesisk, japansk, thailändsk och vietnamesisk — och alla avgör mognaden efter tid och efter hur köttet släpper från benet, inte efter sond. Källorna mäter inte eftervärme; en tallrik ur ångaren svalnar snabbt, så eftervärmen bör vara liten, men ingen källa anger något.
+Ångkokning är en skonsam förkoking för tjocka revben: fuktig värme tränger in i köttet och mjukar upp bindväven utan att smaken lakas ur. Ånga dem i en ånggryta eller över kokande vatten tills köttet börjar ge efter, och avsluta sedan i ugn eller på grill med krydda och glasyr. Metoden passar bra när revbenen ska bli klara men inte brynta.
 
 ## Source recipes
 

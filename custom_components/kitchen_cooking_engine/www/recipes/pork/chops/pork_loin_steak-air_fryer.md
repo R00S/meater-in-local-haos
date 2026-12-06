@@ -25,14 +25,7 @@ moisture from the lean fibres, so an extra cycle past the probe reading dries it
 
 ## Styckesprofil
 
-En airfryer är en liten konventionsugn: en fläkt driver het luft runt alla ytor samtidigt, så
-ytan torkar och brunas snabbare än i en stilla ugn medan centran klättrar stadigt. För en
-mager, enhetlig 2,5–3,5 cm loin-steke är fördelen att ingen förstekning och ingen vändning
-krävs: fyra av fem källor lagar i ett enda avbrottsfri korgscykel (en vänder en gång), vid
-200–204 °C korgstemperatur, i 8–14 minuter beroende på tjocklek. De observerade slutpunkterna
-är smala — 60,4–63 °C — eftersom apparatens snabba luft är obarmhärtig och dess användare
-sondar: de två källor som anger temperatur drar bort lite under USDA-linjen och låter
-eftervärmen klara resten.
+Airfryern är en liten konvektionsugn, och för en jämntjock, mager kotlettradsskiva betyder det snabb och jämn ytvärme utan att skivan behöver vändas många gånger. Förvärm korgen, lägg skivan i ett lager och vänd den en gång halvvägs så att båda ytorna får färg. Det magra köttet tål inte mycket värme, så håll koll mot slutet och låt skivan vila täckt.
 
 ## Source recipes
 

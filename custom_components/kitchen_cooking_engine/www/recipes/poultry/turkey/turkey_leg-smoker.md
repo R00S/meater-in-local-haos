@@ -66,4 +66,10 @@ Sources still needed: Groups A, B (British/Australian), D (Scandinavian/Baltic).
   - Group D: koket.se (swedish smoked turkey), soppa365.fi
   - Group A: No primary tradition expected — turkey is not native to Asia
 
+## Styckesprofil
+
+Rökning ger låg, jämn värme och rökaromer under lång tid. För den här detaljen betyder det att det arbetade, bindvävsrika köttet behöver tid för att bli mört, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Håll temperaturen stabil och räkna med längre tid än i ugnen. Mät i den tjockaste delen och låt köttet vila före servering.
+
 > ⬜ INCOMPLETE LEAF — DO NOT PROMOTE TO SYSTEM DATA

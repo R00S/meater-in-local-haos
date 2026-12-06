@@ -17,7 +17,9 @@ cut_type: Duck
 
 ## Styckesprofil
 
-*Väntar på källinsamling.*
+Rökning ger låg, jämn värme och rökaromer under lång tid. För den här detaljen betyder det att fettet under skinnet ska rinna av medan bröstet hålls rosa, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Håll temperaturen stabil och räkna med längre tid än i ugnen. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

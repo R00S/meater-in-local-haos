@@ -94,20 +94,7 @@ this leaf-level research.
 
 ## Styckesprofil
 
-Kängurubiff (*kængurubøf*; även såld som kängurufilé) kommer från rygg och bakdel av
-*Macropus*-arter, uppfödda och vilt skördade i Australien inom en reglerad industri. Det är
-**projektets magraste röda kött**: ungefär 1–2 g fett per 100 g — en källa anger 2,6 % fett och
-23,2 % protein mot nötköttets 15,8 % fett och 19,0 % protein. Köttet är djuprött, järnrikt och har
-en ren, viltig smak, och det beter sig inte som nötkött över värme: utan marmorering som bromsar
-värmen och utan fettlock som öser det finns ett smalt fönster mellan brynt och torrt — och det
-stängs snabbt.
-
-Alla sju hämtade australiska recept säger samma sak med olika ord: **het yta, kort tid, ordentlig
-vila, skär mot fibrerna**. Flera säger det som en varning: behandla den inte som nötkött, och
-"kangaroo should be cooked to medium-rare at most". Innertemperatur: dra vid **50–52 °C** enligt
-den enda källan som anger ett mått (andrahandsciterat), vilket ligger 2–5 °C under projektets
-medium-rare-band (52–57 °C) — en verklig avvikelse som är dokumenterad, inte bortförklarad. Vila
-**4–10 minuter** och skär mot fibrerna. Eftertillagning: 2–3 °C.
+Kängurubiff skärs av rygg och bakdel och är projektets magraste röda kött: ungefär 1–2 procent fett, djuprött och järnrikt med en ren, viltig smak. Utan marmorering som bromsar värmen och utan fettlock som öser finns ett smalt fönster mellan brynt och torrt, så heta ytor, kort tid och ordentlig vila är hela metoden. Dra biffen tidigt — eftervärmningen är bara omkring 2 °C — och skär den alltid tvärs fibrerna.
 
 ## Research files by cooking method
 

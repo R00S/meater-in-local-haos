@@ -40,7 +40,7 @@ Beef brisket is taken from the breast and lower chest of the animal, comprising 
 
 ## Styckesprofil
 
-Nötbringa tas från bröstet och nedre delen av djurets bröstkorg och består av två muskler — det platta stycket (*pectoralis profundus*) och spetsen (*pectoralis superficialis*) — som tillsammans bär en stor del av djurets vikt. Det platta stycket är en stor, mager och tät muskelskiva; spetsen (även kallad *deckle*) ligger ovanpå och över det platta stycket, separerade av ett fettlager, och är kraftigare marmorerad. Båda musklerna är extremt kollagenrika efter ett liv av att bära djurets tyngd. Kollagen börjar mjukna vid ungefär 70 °C men omvandlas fullständigt till gelatin först efter lång tillagning vid 85–90 °C eller högre. Vid gelatinomvandlingen förvandlas bringan från en seg, tuggig skiva till ett silkeslent mästerverk som faller isär.
+Bringa, eller oxbringa, är nötdjurets bröstmuskler och räknas som framdelskött: mycket bindväv, hög fetthalt och en grov fiberstruktur som kräver lång tillagning. I svensk styckning delas bringan i flera detaljer — bringspets, bringfäste och bringa med ben — medan den amerikanska brisket är en större, sammanhängande detalj med de två musklerna flat (den undre) och point (den övre, fetare). Vanligast i svensk butik är rimmad bringa, men färsk bringa är densamma som används till pulled beef och BBQ. Bindväven mjuknar kring 70 °C men omvandlas till gelatin först vid 85–90 °C under lång tid, och först då blir bringan silkeslen och faller isär.
 
 ## Research files by cooking method
 

@@ -14,7 +14,10 @@ Flank steak (bavette d'aloyau in French bistro tradition, matambre in South Amer
 
 ## Styckesprofil
 
-Flank steak (bavette d'aloyau i fransk bistrotradition, matambre i Sydamerika) skärs från bukväggsmusklerna – magert, intensivt nötigt, med långa parallella fibrer längs hela längden. Till skillnad från marmorerade biffar har flank nästan inget intramuskulärt fett, så hög värme från en mycket het panna skapar skorpa genom Maillard-reaktionen enbart istället för fett-renderande. Pan-searing passar flank väl eftersom den flata, breda skivan täcker en stor kontaktyta på en gång och ger snabb, jämn bryning på båda ytorna. Den magra strukturen gör temperaturdisciplin avgörande: över 60 °C stramar de långa fibrerna ihop och biffen blir torr och strängig oavsett vila. Eftervärmen är minimal – högst 2–3 °C – eftersom det tunna tvärsnittet förlorar värme snabbt efter att ha lämnat pannan.
+Pan searing utnyttjar flankstekens form: den flata, breda skivan täcker en stor kontaktyta på en gång och får en snabb, jämn bryning på båda sidor. Eftersom snittet saknar marmorering kommer skorpan uteslutande från Maillardreaktionen, inte från fett som smälter ut — därför behövs en riktigt het panna och bara lite fett.
+
+Över cirka 60 °C stramar de långa fibrerna och steken blir torr och trådig, oavsett vila, så temperaturdisciplinen är avgörande. Eftervärmen är liten, högst 2–3 °C, eftersom det tunna tvärsnittet snabbt tappar värme. Skiva tunt tvärs över fibern och lägg upp skivorna i sin egen saft.
+
 ## Source recipes
 
 ### 1. Pan-Seared Flank Steak (Serious Eats) (inspired by J. Kenji López-Alt)

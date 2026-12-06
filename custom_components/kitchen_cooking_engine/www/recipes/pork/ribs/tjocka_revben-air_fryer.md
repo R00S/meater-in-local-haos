@@ -15,7 +15,7 @@ An air fryer is a small convection oven: violently moving dry heat browns the su
 
 ## Styckesprofil
 
-En airfryer är en liten varmluftsugn: kraftigt rörig, torr värme bräner ytan och smälter fettet i ett kötrikt spjäll snabbare än en ugn gör, och just därför hanterar varje källa det tjocka köttlagret genom att svepa in eller sänka tempot halvvägs — ingen håller ett enda program hela tiden. Styckets ojämna tjocklek är risken: den tyska källan varnar för att airfryer-ribben inte lossar från benet, och den kinesiska källans råd är att lägga till tid när spjället har ett tjockt lager kött. Fyra traditioner är representerade — kinesisk, tysk, brasiliansk och koreansk — och den koreanska källan är den enda som namnger stycket exakt (쪽갈비). Ingen källa anger kärntemperatur på något språk; varje °C-figur nedan är ett maskinprogram, och de fyra programmen skiljer sig (180, 190, 200 °C) — det är den egentliga iakttagelsen för metoden. Eftervärmen mäts inte av någon källa.
+Airfryern kan användas för tjocka revben om de först är förkokta eller ångade, eftersom korgen inte ger den långa, fuktiga värme som bindväven kräver. Koka eller ånga dem möra först, pensla med glasyr och kör dem sedan i korgen tills ytan fått färg och glasyren karamelliserat. Lägg dem i ett lager och vänd dem en gång.
 
 ## Source recipes
 

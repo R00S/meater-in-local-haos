@@ -89,9 +89,7 @@ ruined at those temperatures. The correct window is medium (60–65 °C), where 
 
 ## Styckesprofil
 
-Bison-ugnsstekar kräver extra omsorg på grund av bisonens extrema magerhet (< 3 % intramuskulärt fett jämfört med 10 %+ för nötkött). Utan fett som självbastar torkar bison-ugnsstekar ut snabbt ovanför 65 °C.
-
-Nyckeln: låg ugnstemperatur (max 135 °C), fuktskyddande marinad eller pensling, och omvänd searing. De flesta kockar rekommenderar att dra bison vid 54–57 °C (medium-rare) och aldrig ovanför 63 °C. Behandla det som ett ultra-magert nötköttsnitt. Innertemperatur: **54–57 °C (130–135 °F)**. Eftertillagning: 4–5 °C. Sond i den tjockaste muskeldelen.
+Bisonstek är en hel muskel från bakdelen eller bogen, oftast 1–2 kg, och skiljer sig från en nötstek genom att det nästan inte finns något intramuskulärt fett: under 3 procent, mot 10 procent eller mer i nötkött. Utan marmorering som smälter inifrån och utan fettlock som bastar ytan torkar steken snabbt, så den ska gå lågt och långsamt och gärna med fukt i formen. Behandla den som ett magert nötköttsnitt och lägg måltemperaturen i det lägre registret — bison blir besk och leverartad om den dras för långt. Sonden sätts i den tjockaste muskeldelen, och eftervärmningen är stor i en hel stek: räkna med omkring 5 °C och vila innan du skär.
 
 ## Research files by cooking method
 

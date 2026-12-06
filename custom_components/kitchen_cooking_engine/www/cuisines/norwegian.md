@@ -12,6 +12,7 @@ description: "Norwegian cuisine is shaped by the sea and the cold — Atlantic s
 description_sv: "Norskt kök formas av havet och kylan — atlantlax, saltad torsk, inlagd sill och pinnekjøtt (torkade lammrevbensspjäll) vittnar om en lång bevaringstradition. Brunost (brun ost), tjock rømme (gräddfil) och vilda bär kompletterar ett skafferi byggt av fjord, gård och skog."
 description_da: "Det norske køkken er formet af havet og kulden — atlantisk laks, saltet torsk, syltede sild og pinnekjøtt (saltede og tørrede lammeribben) vidner om en lang tradition for konservering. Brunost (brun ost), tyk rømme (syrnet fløde) og vilde bær fuldender et spisekammer baseret på råvarer fra fjord, gård og skov."
 research_done: 1
+occasions: [midsummer, christmas]
 ---
 
 ## Research notes

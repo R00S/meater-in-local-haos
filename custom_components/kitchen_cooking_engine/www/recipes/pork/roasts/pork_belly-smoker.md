@@ -21,9 +21,7 @@ Target internal temperatures (smoker method):
 
 ## Styckesprofil
 
-Fläskbuk med svål är den quintessentiella nordiska och tyska söndagssteken. BBQ-grill-versionen: grilla buken indirekt vid 150–160 °C i 2–3 timmar med svålen uppåt, sedan avsluta direkt hög värme för att blästra svålen till kris. Tänds alltid upp grillens direkt-zon med ett stekkap av järn för optimalt resultat.
-
-Innertemperatur: **80–88 °C (176–190 °F)** för genomstekt, saftig fläskbuk. Eftertillagning: 3–4 °C. Sond insatt in i tjockaste köttmassan, borta från revbensben och svål. Vila täckt 10–15 minuter.
+Rökning ger sidfläsk både smak och krispig yta: låg värme och rök under lång tid renderar fettet medan svålen torkar och till slut krispar. Ritsa svålen, salta och lägg biten med svålen upp. Håll kammaren jämn och låt biten vila på ett galler efteråt.
 
 ## Source recipes
 

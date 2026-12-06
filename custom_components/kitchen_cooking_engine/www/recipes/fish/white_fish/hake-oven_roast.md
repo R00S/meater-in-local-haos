@@ -13,6 +13,10 @@ cut_type: White Fish
 
 The MSC recipe uses skin-on hake fillets briefly browned in an ovenproof frying pan and then finished in a hot oven. This hybrid treatment gives the skin contact heat before the enclosed oven cooks the delicate white flesh through, while the sauce Romesco adds richness to lean hake. The published oven endpoint is “just cooked through”; no internal temperature or resting period is stated, so this leaf does not infer one.
 
+## Styckesprofil
+
+Ugnsrostning passar kummel när man vill ha en mild, saftig filé utan att stå vid spisen: filén läggs i smord form, gärna med citron och lök, och får gå i het ugn tills flagorna precis blivit ogenomskinliga. Kummel är mager och tål inte att översteka — hellre kortare tid och eftervärme.
+
 ## Source recipes
 
 ### 1. Mitch Tonks / Marine Stewardship Council — Basque-style Hake with Garlic and Sauce Romesco

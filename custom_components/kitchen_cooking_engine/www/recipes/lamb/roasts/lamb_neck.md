@@ -41,9 +41,7 @@ Target internal temperature: **85–90 °C (185–194 °F)** for full braised te
 
 ## Styckesprofil
 
-Lammhals är ett av de kollagenrikaste snitten på djuret — de cervikala kotsmusklerna är konstant belastade, tätt genomträngda med bindvävsark och intramuskulärt fett. Det är det mest smakrika snittet för bräsering och slow cooking.
-
-Det kulinariska målet är kollagensmältning: 85–90 °C, hållet i 2–3 timmar (bräsering) eller 7–8 timmar (slow cooker). Innertemperatur: **85–90 °C (185–194 °F)** för pull-apart och gelatinös konsistens. Eftertillagning: försumbar. Sond in i tjockaste köttmassan, borta från halskotor.
+Lammhals skärs som rundlar eller som hel bit med ben och är en av de mest bindvävsrika delarna på lammet: muskulaturen runt halskotorna arbetar hela tiden och ger djup smak. Det är därför en långsam detalj — bräsera eller koka den tills bindväven smält, kring 93 °C, gärna med kryddpeppar, lagerblad och rotfrukter som i en svensk lammgryta. Köttet lossnar från kotorna när det är färdigt och skyn blir fyllig av ben och bindväv. Mät i den tjockaste köttmassan, inte mot benet.
 
 ## Research files by cooking method
 

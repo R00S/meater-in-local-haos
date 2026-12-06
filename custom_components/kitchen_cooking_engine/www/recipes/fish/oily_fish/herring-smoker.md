@@ -15,7 +15,7 @@ Herring's high fat content (10–20% by season) makes it one of the classic hot-
 
 ## Styckesprofil
 
-Sills höga fettinnehåll (10–20 % beroende på säsong) gör den till en klassisk varmrökningsfisk: fettet skyddar köttet genom långa, låga rökfaser och bär rökaromat in i köttet. Den hämtade källan dokumenterar en trefasig skåprotokoll — torkfas, lång kallrökningsfas, och het slutfas till mättad innertemperatur — och är en av de få receptfamiljerna i samlingen som anger en uttrycklig dragtemperatur. Den svenska röklåde-traditionen (ABU-röken) är kulturellt väldokumenterad men ingen hämtbar kvantifierad receptkälla kunde hittas i denna session; den tidigare versionen av detta blad bar på ett påhittat ABU-röken-recept med fabricerade tider och 63 °C dragning. De osourcade siffrorna har tagits bort — traditionen är riktig, detaljerna gick inte att citera.
+Varmrökt sill hör till de klassiska rökfiskarna tack vare sitt höga fettinnehåll (10–20 % beroende på säsong): fettet skyddar köttet genom de långa, svala rökfaserna och bär rökaromen in i muskulaturen. Sillen saltas lätt, hängs på galler och röks i stigande temperatur — först torkande, sedan varmrök — tills skinnet är fast och köttet ljust gult. Resultatet äts varmt med potatis eller kallt som rökt fisk på smörgåsbordet.
 
 ## Source recipes
 

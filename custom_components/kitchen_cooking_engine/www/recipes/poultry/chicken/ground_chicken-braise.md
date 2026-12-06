@@ -31,9 +31,9 @@ Target internal temperature: **165 °F (74 °C)** — USDA minimum for ground po
 
 ## Styckesprofil
 
-Malet kyckling bräserat i vätska är en fuktig-värme-metod som håller det magra köttet från att torka ut och utvecklar en smakfull sås samtidigt. Eftersom malt fjäderfä är blandat genomgående med bakterier kräver det fullständig genomkokning.
+Bräsering kombinerar bryning med fuktig värme. För den här detaljen betyder det att hela massan måste upp i temperatur, eftersom färs är blandad rakt igenom, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
 
-Tillaga till 74 °C (165 °F) internt, rör om regelbundet för att säkerställa jämn tillagning. Innertemperatur: **74 °C (165 °F)** USDA. Eftertillagning: 2–3 °C. Sond in i tjockaste delen av köttfärsblandningen. Används i asiatiska mapo-stilrätter, indisk keema matar och mexicansk picadillo.
+Vätskan håller temperaturen under kokpunkten och blir en sås av det som löser sig ur köttet. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

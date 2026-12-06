@@ -30,9 +30,9 @@ The MEATER probe should be inserted along the bone axis from the meatier end, di
 
 ## Styckesprofil
 
-Högtempersugnsrostning är den mest tillgängliga hemmetoden för kycklingtrommelstockar. Den heta ugnen (200–230 °C) smälter ned subcutant fett under skinnet, driver av ytfukt och brynner exteriören. Trommelstocken är ett mycket förlåtande snitt på grund av sin mörkare, fetare muskulatur — de torkar inte ut lika lätt som bröst.
+Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att det mörka köttets fett och bindväv gör klubban förlåtande, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
 
-Tillagningstid: 35–45 minuter vid 200–220 °C med vändning halvvägs. Innertemperatur: **74 °C (165 °F)** USDA-minimum. Eftertillagning: 2–3 °C. Sond insatt längsmed trommelstockens tjockaste del, borta från tibiabenet. Vila 5 minuter täckt.
+Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

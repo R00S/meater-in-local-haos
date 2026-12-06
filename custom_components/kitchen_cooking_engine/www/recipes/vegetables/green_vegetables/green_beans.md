@@ -45,7 +45,7 @@ Green beans (*Phaseolus vulgaris* and *Vigna unguiculata* — runner beans, Fren
 
 ## Styckesprofil
 
-Gröna bönor (*Phaseolus vulgaris* och *Vigna unguiculata* — brytbönor, franska haricots verts, långa bönor) kokade är den klassiska beredningen i fransk haute cuisine, amerikansk husmanskost och asiatisk matlagning. Koka i saltat vatten i 3–6 minuter. Klar när genomstekta men fortfarande krispiga.
+Haricots verts är den späda, gröna brytbönan som i svensk butik säljs färsk i påse, fryst och ibland som bredare vaxbönor; den är en omogen balja av *Phaseolus vulgaris* med tunna, ätbara skal och små bönor inuti. Bönorna är fasta och knapriga råa och mjuknar snabbt av värme — de ska koka eller ångas kort och vara genomvarma men fortfarande spänstiga, annars tappar de både färg och tuggmotstånd. I svenskt kök kokas de till stekt kött och till högtidsbord, steks i smör med vitlök eller rostas i ugn med olja och salt. Skölj dem i kallt vatten efter kokning om de ska serveras senare, så stannar den gröna färgen och krispigheten.
 
 ## Research files by cooking method
 

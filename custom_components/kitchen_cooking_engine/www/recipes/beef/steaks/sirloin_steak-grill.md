@@ -15,9 +15,7 @@ Top sirloin on the grill is a very widely prepared cut across American BBQ, Sout
 
 ## Styckesprofil
 
-Entrecôte på grillen är ett mycket vanligt tillagat snitt i amerikanskt BBQ, sydamerikansk asado och koreansk bulgogi-tradition. Den magra, fasta muskelstrukturen sears bra över direkt hög värme och producerar förkolnade grillränder på ytan, medan det måttliga fettinnehållet förhindrar de överdrivna uppflammor som är förknippade med entrecôte.
-
-För biffar under 3 cm tjocklek är direktvärme-enbart grillning standard; för tjockare snitt ger ett tvåzons-tillvägagångssätt (sear sedan indirekt avslutning) bättre resultat. Entrecôtens magra sammansättning innebär att den inte bör tillagas bortom medium utan avsevärd kvalitetsförlust. Eftertillagning från en het grill är 4–6 °C. Innertemperatur: 54–57 °C medium-rare.
+På grill är ryggbiffen ett av de vanligaste snitten i amerikansk BBQ, sydamerikansk asado och koreansk bulgogi, och den fasta, magra strukturen bryns fint över direkt hög värme utan att fettet flammar upp. Biffar under 3 cm tillagas med fördel enbart över direkt värme; tjockare bitar mår bättre av två zoner, där de först får färg och sedan går klart på indirekt värme. Eftersom fettet är sparsamt tål ryggbiffen inte att tillagas förbi medium — då tappar den saftighet och smak. Eftervärmningen från en het grill är 4–6 °C, så lägg målet några grader under önskad innertemperatur. Sonden i den tjockaste delen, bort från ben och kanter.
 
 ## Source recipes
 

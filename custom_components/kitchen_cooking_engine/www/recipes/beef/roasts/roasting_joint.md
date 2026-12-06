@@ -2,7 +2,7 @@
 type: cut
 slug: roasting_joint
 name: Roasting Joint
-name_sv: Stekkött
+name_sv: Ugnsstek
 name_da: Oksesteg
 category: beef
 meat: cow
@@ -77,7 +77,7 @@ carryover_temp_c: 8
 
 ## Styckesprofil
 
-"Stekbit" är en brittisk och australiensisk samlingsterm för vilken som helst stor nötstycke lämpad för ugnsstekning: övre innanlår, innanlår, yttersida, fransyska, revbensspjäll, entrecôte, nötrygg. Termen indikerar tillagningsmetod, inte ett specifikt anatomiskt snitt. Magra, hårt arbetade muskler (innanlår, yttersida) kräver lägre innertemperaturer (54–57 °C rare/medium-rare) för att behålla sin saftighet; mer marmorerade snitt (entrecôte, revbensstycken) tål högre temperaturer bättre. Eftertillagning varierar med stekens massa och ugnstemperatur: 3–6 °C i en hel stekbit på 1–2 kg är vanligt.
+Ugnsstek är inget eget snitt i det svenska styckningsschemat, utan ett samlingsord för stora bitar som passar att ugnssteka — ungefär det brittiska och australiska *roasting joint*. I svensk butik heter bitarna i stället efter detalj: rostbiff, fransyska (som ofta säljs just som oxstek eller nötstek), innanlår, ytterlår, rulle, ryggbiffsstek, entrecôtestek, revbensstek eller liten bogstek. Det de har gemensamt är storleken, oftast 1–3 kg, och att de tillagas i torr värme utan vätska så att ytan bryns medan insidan förblir rosa. Magra detaljer som innanlår, ytterlår och fransyska tål inte mycket över 60 °C innan de torkar, medan entrecôte och revbensstek är mer förlåtande tack vare fettet. Eftervärmen växer med steken — räkna med omkring 8 °C för en stor bit och något mindre för en liten — och biten ska vila 15–30 minuter innan den skivas.
 
 ## Research files by cooking method
 

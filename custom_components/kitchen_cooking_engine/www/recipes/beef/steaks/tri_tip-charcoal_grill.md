@@ -18,7 +18,7 @@ Target internal temperatures (charcoal grill):
 
 ## Styckesprofil
 
-Tri-tip på träkol drar nytta av den klassiska Santa Maria-grilltraditionen — den ursprungliga kaliforniska beredningen. Nyckeln är en tvåzons träkolsuppställning: sear direkt över kolorna först för en krusta, avsluta sedan på den indirekta sidan för att föra insidan till rätt temperatur. Det oregelbundna triangulära snittet kräver uppmärksamhet: den tunna spetsen kokar fortare. Innertemperatur: 54–60 °C. Eftertillagning: 3–5 °C. Skär alltid tvärs mot fibern.
+Över träkol är tri-tip centrum i den kaliforniska Santa Maria-traditionen, och nyckeln är två zoner: först bryning direkt över glöden för skorpan, sedan indirekt värme tills kärnan är framme. Den avsmalnande formen gör att den tunna änden alltid blir mer genomstekt än mitten, så sonden ska sitta i den tjockaste delen. Rödek är det traditionella träslaget i Santa Maria; hickory och mesquite fungerar som alternativ men ger kraftigare rök. Dra vid 54–57 °C, räkna med märkbar eftervärmning och skär tvärs över fibern.
 
 ## Source recipes
 

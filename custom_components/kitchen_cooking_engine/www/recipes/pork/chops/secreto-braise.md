@@ -27,18 +27,7 @@ endpoint in all three is a thickened sauce and cooked-through small pieces.
 
 ## Styckesprofil
 
-Braisering är undantagsmetoden för *secreto*, och varje hämtad källa vet det: ingen av de tre
-brasar hel bit som biff. De spanska källorna skär först i strimlar eller tärningar och gör därmed
-det tunna marmorerade bladet till grytbitar som tål vätska — en *guiso* med stroganoffssås
-(strimlor brynas, sedan tio minuter täckt i buljong, brandy, senap och tomat innan grädden
-går i) och en *guisado* med ärtor och paprika (tärningar brunas med såfritton, femton minuter
-täckt i buljong och vin, sedan ärtorna kokas utan lock). Den tredje källan — en internationell
-matblogg — håller biten närmare hel men ändå filé-tunn, bryner den en minut eller två per sida
-och blir klar på två till tre minuter i en puttrande apelsin-brandysås. Den gemensamma logiken
-är att secreto:s grova fett ger kropp åt såsen medan den magra muskeln bara tål en *kort* våt
-fas: den spanska grytans egen författare noterar att snittet "är mört kött som kan lagas i
-gryta på vanligt sätt" och använde tryckkokare bara för hastighets skull. Ingen källa i detta
-blad anger innertemperatur; slutpunkten i alla tre är en tjocknande sås och genomkokta småbitar.
+Bräsering är undantagsmetoden för seketo, och de spanska källorna skär först biten i strimlor eller tärningar — det tunna, marmorerade bladet blir grytbitar som tål vätska. En *guiso* med strimlor som bryns och sedan får sjuda kort i buljong, brandy, senap och tomat innan grädden går i, eller en gryta med ärtor och paprika. Kort tid räcker; seketo ska inte koka sönder.
 
 ## Source recipes
 

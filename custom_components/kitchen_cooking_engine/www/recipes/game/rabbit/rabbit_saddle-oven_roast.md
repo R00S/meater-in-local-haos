@@ -27,9 +27,7 @@ time because the stuffing moderates heat transfer into the loin.
 
 ## Styckesprofil
 
-Kaninryggen är ryggradens sektion med två benfria ländryggar och, om den lämnas med ben, tunna bukflikar som skyddar lårryggarna under rostning. Ugnsrostning passar ryggen särskilt bra när den är fylld, knuten eller tillagad hel med ben.
-
-Ryggen är ett delikat, magert snitt som tillagas snabbt — för- och ugnsstekning: 5–7 minuter per sida, sedan 15–20 minuter vid 160–180 °C. Innertemperatur: **65–72 °C (149–162 °F)** för fullt genomstekt, saftig. Undvik överkokad (75+ °C) — den magra muskeln torkar snabbt. Eftertillagning: 2–3 °C. Sond i den tjockaste ländryggsmassan.
+Ugnsrostad kaninsadel är en snabb rätt: sadeln är liten och mager och blir klar på kort tid i en varm ugn. Bryn den först i panna, lägg den sedan i ugnen och ta av den så snart köttet är genomstekt — hellre lite tidigare, eftersom eftervärmningen gör resten. Låt sadeln vila täckt före skärning, så stannar saften i köttet.
 
 ## Source recipes
 

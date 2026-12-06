@@ -48,7 +48,7 @@ European perch (*Perca fluviatilis*, Swedish: abborre, German: Barsch / Flussbar
 
 ## Styckesprofil
 
-Abborre (*Perca fluviatilis*; tyska: Barsch; franska: perche) är en mager sötvattenfisk med fast, vitt kött och mild, lätt söt smak. Fetthalten är låg (1–2 g/100 g). Abborre tillagas vanligtvis hel (rensad, fjällad) eller som skinnsida-på-filé; skinnet krispas vackert vid stekning eller grillning. Den är snabblagad (3–5 min per sida) och torkar lätt ut över 65 °C. I Sverige är abborre en av de viktigaste sötvattens-spetsfiskarna och röks ofta i röklåda (abu-röken) med al eller bok — en klassisk skandinavisk beredning. Sond placeras i tjockaste delen av filén bakom skuldran, fri från ryggraden.
+Abborre (*Perca fluviatilis*) är en mager sötvattenfisk med fast, vitt kött och mild, lätt söt smak, och fetthalten är låg (1–2 g fett per 100 g). I Sverige är den en av de vanligaste fiskarna i insjöar och skärgård, och den säljs hel, rensad och fjällad, eller som filé med skinn. Den klassiska rätten är stekt abborre i smör med citron och dill, gärna med potatis, och benen i den hela fisken ger smak åt köttet. Abborren är klar när köttet lättar från benen och skinnet är krispigt; den är mager och blir torr av för lång stekning. Sonden sätts i den tjockaste delen bakom huvudet.
 
 ## Research files by cooking method
 

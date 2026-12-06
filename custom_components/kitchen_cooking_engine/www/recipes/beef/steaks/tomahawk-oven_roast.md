@@ -6,6 +6,15 @@ name: Tomahawk Steak × Oven Roast
 category: beef
 meat: cow
 cut_type: Steaks
+# Reverse-sear pull target from this leaf's research (below): out of the oven at
+# 50 °C, sear to 55 °C, rest to 57 °C. The probe's goal for this method is the oven
+# pull, not the cut's served medium-rare band; the sear and rest finish the job.
+doneness:
+- name: medium_rare
+  target_c: 50
+  target_f: 122
+  min_c: 50
+  min_f: 122
 -->
 # Tomahawk × Oven Roast — Recipe Temperature Research
 
@@ -18,11 +27,8 @@ Target internal temperatures (oven pull temps before sear):
 
 ## Styckesprofil
 
-Tomahawk ugnsrost använder reverse-sear-metoden: långsam ugn först vid låg temperatur för att tillaga insidan jämnt, sedan en het bryning (på spisen eller under grillen) för skorpan. På grund av 5–8 cm tjockleken är det omöjligt att tillaga den helt på spisen — ytan skulle kremeras innan centrumet når temperatur. Ugnen ger den nödvändiga milda, jämna värmen för kärnan medan den avslutande bryningen ger den karamelliserade skorpan. Benet fungerar som en naturlig basningspinne under vila.
+Ugnsstekning av tomahawk är omvänd searing i sin renaste form: låg ugn först så att den 5–8 cm tjocka kärnan blir jämnt genomvärmd, sedan en hård bryning på spisen eller under grill för skorpan. Att försöka tillaga den helt på spisen går inte — ytan skulle vara vidbränd långt innan mitten är säker. Vid 90 °C tar steken cirka 90 minuter till medium och vid 140 °C med varmluft 40–45 minuter, båda med litet grått band. Dra vid 50 °C, vila och bryn till 55–57 °C för medium-rare, eller dra vid 55–57 °C och låt vilan föra den till medium.
 
-Målinterna temperaturer:
-- Medium-rare: **dra från ugn vid 48–50 °C (118–122 °F)**, vila 15 min, sedan bryna till **55–57 °C (131–135 °F)**
-- Medium: **dra från ugn vid 55–57 °C (131–135 °F)**, vila till **62–63 °C (144–145 °F)**
 ## Source recipes
 
 ### 1. Tomahawk-Steak im Backofen, rückwärts gegart (inspired by Chefkoch.de)

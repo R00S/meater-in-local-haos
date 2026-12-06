@@ -13,6 +13,12 @@ cut_type: Dark Meat
 
 Oven-baked bone-in thighs use steady dry oven heat, usually on a sheet pan or rack, without a stovetop sear. Several sources add a brief broiler finish to crisp skin; that finishing step is noted but the main cook remains oven baking. Bone-in thighs cook longer than boneless pieces, and the collected recipes use either a thermometer endpoint or visual cues.
 
+## Styckesprofil
+
+Ugnsbakning ger jämn omgivningsvärme runt hela detaljen. För den här detaljen betyder det att benet håller igen värmen och skinnet ska bli krispigt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Ställ formen mitt i ugnen och vänd en gång så att allt blir jämnt. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipes
 
 ### 1. Holly / Spend With Pennies — Crispy Baked Chicken Thighs

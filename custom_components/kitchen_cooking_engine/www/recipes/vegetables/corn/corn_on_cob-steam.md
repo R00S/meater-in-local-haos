@@ -14,7 +14,7 @@ Sweet corn on the cob (*Zea mays saccharata*, husked or husk-on) is a dense rack
 
 ## Styckesprofil
 
-Söt majs på kolven (*Zea mays saccharata*, skalad eller med skal) ångkokas i 8–12 minuter ovanför kokande vatten. Ångkokning bevarar fler vattenlösliga vitaminer och den naturliga sötan jämfört med kokning. Klar när kärnorna är möra och söta.
+Ångning är den varsammaste metoden för majskolv och bevarar mer av sötman än kokning, eftersom kärnorna inte lakas ur i vattnet. Kolven hålls i ånga kring 100 °C utan omrörning, och både skalad och oskalad majs fungerar — blasten ger då ett extra skydd. Kärnornas hinnor går från grumligt vita till genomskinligt glansiga när de är genomvärmda, och det är det tydligaste tecknet på att kolven är klar. Ånga i 8–12 minuter beroende på kolvens storlek och färskhet, och lägg kolven i ångan först när den är riktigt het.
 
 ## Source recipes
 

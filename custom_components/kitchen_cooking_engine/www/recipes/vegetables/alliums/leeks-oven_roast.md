@@ -14,7 +14,7 @@ Leeks (*Allium ampeloprasum* var. *porrum*) oven-roasted achieve a caramelised s
 
 ## Styckesprofil
 
-Purjolök (*Allium ampeloprasum* var. *porrum*) ugnsrostad uppnår en karameliserad sötma och förkolnad ytterlager som den bräserade versionen saknar. Vid 200–220 °C skrumpnar de yttre lagren och blåshärdar medan de inre mjuknar. Innertemperatur: inte relevant — serveras när mjuk med karameliserade kanter.
+Ugnsrostad purjolök får en karamelliserad sötma och en brynt, nästan pappersaktig yta som den bräserade saknar. Vid 200–220 °C torkar de yttre lagren, blåser upp och bryns medan den inre vita delen ångas i sin egen fukt, vilket ger två konsistenser i samma bit: knaprigt ytterst och silkigt inuti. Dela purjolöken på längden och lägg den med snittytan nedåt, eller uppåt om du vill behålla mer fukt, och räkna 25–35 minuter i ugnen. En genomrostad purjolök håller 86–92 °C, där de inre lagren är helt mjuka och söta. Sätt sonden längs axeln i den tjockaste vita basen redan före ugnen så att den sitter från start.
 
 ## Source recipes
 

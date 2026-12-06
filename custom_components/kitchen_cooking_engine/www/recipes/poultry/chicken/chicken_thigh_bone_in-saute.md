@@ -13,6 +13,12 @@ cut_type: Dark Meat
 
 Sautéing bone-in thighs uses an uncovered hot-fat start to brown the skin, then the source recipe lowers heat and covers the pan for a slower finish. Although the technique begins with a dry-heat sauté, the final covered stage makes this a hybrid sauté-and-pan-braise, not a pure quick sauté. This distinction is preserved rather than collapsing it into the separate pan-fry leaf.
 
+## Styckesprofil
+
+Sautering ger snabb, jämn bryning med lite fett. För den här detaljen betyder det att benet håller igen värmen och skinnet ska bli krispigt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Håll pannan i rörelse och lägg i köttet först när fettet är varmt. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipe
 
 ### Susan S. Bradley / LunaCafe — Sautéed Chicken Thighs with Savory Herbs & Garlic à la Julia Child

@@ -15,7 +15,9 @@ Quail are small (100–200 g), lean game birds whose thin breast meat and thin b
 
 ## Styckesprofil
 
-Vaktel är en liten (100–200 g) mager spel fågel där tunt bröstkött och tunna ben gör direkt strålvärme både snabbast och riskfylldast: glöd bränner skinnet på minuter men fönstret mellan saftigt och torrt är smalt. Grillning passar fågeln när den är fjärilsöppnad (amerikansk sydvästberedning) eller hel över glöd (turkisk tradition), eftersom utplattning utjämnar fågelns extremt olika bröst- och lårgeometri. Källorna använder visuella och taktila slutpunkter — skinnfärg, att lårlederna lossnar — och en anger innertemperatur.
+Grillning ger torr hög värme och en brynt yta. För den här detaljen betyder det att den lilla fågeln hinner knappt bli varm innan den är klar, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Vänd ofta och lägg över på indirekt värme om ytan får färg först. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

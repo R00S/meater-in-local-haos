@@ -14,7 +14,9 @@ Flank steak is a flat, boneless cut from the abdominal wall, with prominent, lon
 
 ## Styckesprofil
 
-Flank steak är ett platt, benfritt snitt från bukväggen med tydliga, långa fibrer längs hela stycket. Fibermönstret bestämmer skärningsdirektionen: alltid tvärs mot fibern efter tillagning — annars är steken seg och svårtuggad oavsett tillagningsnivå. Direkt grill vid hög värme (230–260 °C) ger bäst resultat: 3–5 minuter per sida för medium-rare. Marinering ökar smaken och mörheten. Innertemperatur: 52–57 °C. Eftertillagning: 2–3 °C.
+Gasolgrillen ger jämn och reglerbar värme, vilket är precis vad en tunn, bred flankstek behöver: en het direktyta för skorpan och en indirekt sida att flytta steken till när den breda ytan fått färg. Tvåzonsupplägg är därför standard för det här snittet — över direktvärme går kärnan annars förbi medium-rare på ett par minuter.
+
+Flanksteken är mager och grovfibrig, och en marinad med syra gör mer nytta än på marmorerade biffar eftersom den mjukar upp ytan och ger smak åt ett kött som annars bara smakar nöt. Eftervärmen är liten men verklig, så ta av steken strax före målet och låt den vila kort. Skiva tunt tvärs över fibrerna.
 
 ## Source recipes
 

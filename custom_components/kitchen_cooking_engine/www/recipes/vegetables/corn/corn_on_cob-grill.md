@@ -14,7 +14,7 @@ Corn on the cob (*Zea mays*) grilled develops a deeply caramelised, smoky exteri
 
 ## Styckesprofil
 
-Majs på kolven (*Zea mays*) grillad utvecklar en djupt karameliserad, rökig exteriör när skalen avlägsnas och den bara kolven kontaktar grillgallret. De naturliga sockerarterna karameliseras på 10–15 minuter vid hög direktvärme med vändning var 2:a minut.
+Majskolven på grillen är sommarsvensk i sin enklaste form: kolven grills med blasten på eller av, vrids några varv över glöden och äts med smör och salt. Med blasten kvar ångas kärnorna och blir saftiga, men blasten bränns och ska tas av mot slutet så att kärnorna får lite färg; utan blast måste kolven vändas oftare så att den inte torkar. Kärnorna är färdiga när de är mjuka och genomskinligt gula, och en del blir mörka fläckar — det är önskvärt. Pensla med smör och krydda efter grillningen, inte före, så bränns inte smöret.
 
 ## Source recipes
 

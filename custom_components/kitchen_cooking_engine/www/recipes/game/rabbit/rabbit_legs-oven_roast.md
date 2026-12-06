@@ -28,9 +28,7 @@ Target internal temperature: **74–77 °C (165–175 °F)** — cooked through,
 
 ## Styckesprofil
 
-Kanin (*Oryctolagus cuniculus*) lår (fram och bak) är det vanligaste bräserade snittet. Bakbenen bär mer kött och är det primära braiseringsnittet. Kanin är mager, fettfattig och benägen att torka ut om överkokad — bräsering i vin, fond eller grädde håller köttet fuktigt under lång tillagning.
-
-Bräsera på spis eller i ugn vid 160–170 °C i 1–2 timmar. Traditionella beredningar: fransk *lapin à la moutarde* (senap, crème fraîche), italiensk *coniglio alla cacciatora* (tomater, oliver, vitlök). Innertemperatur: **75–80 °C (167–176 °F)**. Sond i den tjockaste köttmassan i bakbenet.
+Ugnsrostade kaninlår tillagas i sluten form med vätska och rotfrukter, eftersom det magra köttet annars torkar ut. Bryn benen först, lägg dem i formen med buljong eller vin och låt dem gå på låg värme under lock tills köttet lättar från benet. Ös då och då. Sond i den tjockaste köttmassan — kaninen är genomstekt långt innan den faller sönder.
 
 ## Source recipes
 

@@ -37,7 +37,17 @@ Meatloaf is a free-formed loaf of seasoned, bound ground meat (typically beef al
 
 ## Styckesprofil
 
-Köttfärslimpa är en fritt formad limpa av kryddad, bunden malet kött (vanligtvis nötkött alternativt blandningar med fläsk eller kalv) bakad i ugn. Bindningen — ägg, ströbröd, mjölk — håller loafen sammanhållen under tillagningen och bevarar fukt. Till skillnad från hela musklar har köttfärslimpa ingen kollagenstruktur att bryta ner; målet är att värma igenom till 74 °C för livsmedelssäkerhet medan ytan glaseras eller karameliseras. Eftertillagning är måttlig (3–5 °C) beroende på limpans tjocklek och ugnstemperatur.
+Köttfärslimpa är en klassiker i svensk husmanskost, serverad med brunsås, kokt potatis, gröna ärtor och lingonsylt. Limpan binds av ströbröd som svällts i mjölk och ett ägg — motsvarigheten till den panade som används internationellt — och bindningen är avgörande: den håller kvar vätska under gräddningen och ger en saftig limpa i stället för en torr och kompakt. Färsen har ingen kollagenstruktur att bryta ner, så målet är att få igenom värmen till 70 °C enligt Livsmedelsverket utan att ytan torkar ut; en medelvarm ugn i 45–60 minuter är den vanliga svenska modellen. Eftervärmningen är betydande, 5–8 °C i en limpa på omkring ett kilo, och limpan behöver vila 5–10 minuter innan den skärs så att köttsaften hinner sugas tillbaka.
+
+
+## Swedish safety temperature — Livsmedelsverket
+
+Livsmedelsverket: "För att vara genomstekt ska köttfärs ha nått 70 graders
+innertemperatur" — the colour of the meat is not a safe guide
+([köttfärs](https://www.livsmedelsverket.se/matvanor-halsa--miljo/matsvinn/svinnkoll/kottfars)).
+The frontmatter keeps USDA's 71 °C because the temperature model is built on it;
+the Swedish `## Styckesprofil` states the Swedish 70 °C, as a Swedish cook will
+follow Livsmedelsverket rather than USDA.
 
 ## Research files by cooking method
 

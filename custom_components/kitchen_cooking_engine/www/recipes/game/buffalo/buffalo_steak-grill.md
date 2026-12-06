@@ -32,11 +32,7 @@ Target internal temperature: **57–63 °C (135–145 °F)** for medium-rare to 
 
 ## Styckesprofil
 
-> **Kontextanmärkning**: I detta projekt avser *buffalo* **vattenbuffel** (*Bubalus bubalis*). Se modersnittsfilen för anatomi.
-
-Grillning av vattenbuffelsteak (carabeef) är den vanligaste metoden på Filippinerna, i Indien och Vietnam. Köttet är magert — marinering i syra före grillning rekommenderas starkt för att mjuka upp ytan och tillföra fuktighet. En marinad av sojasås, calamansi (eller lime), vitlök och olja i 1–2 timmar förbättrar resultaten dramatiskt.
-
-Direkt hög värme, 2–3 minuter per sida, dra vid 60–63 °C (Filippinerna föredrar genomstekt men fortfarande saftigt). Skär alltid tvärs mot fibern. Innertemperatur: **60–65 °C** (140–149 °F). Eftertillagning: 3–4 °C.
+Buffelbiff på grill ska ha hög, direkt värme och kort tid: ytan ska brynas innan mitten hinner torka. Pensla med olja, salta strax före och vänd en enda gång. Vattenbuffel är mager, så dra biffen tidigt och låt den vila — väntar du tills den känns färdig är den redan torr.
 
 ## Source recipes
 

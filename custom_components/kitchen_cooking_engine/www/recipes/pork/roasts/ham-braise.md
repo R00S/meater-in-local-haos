@@ -37,6 +37,10 @@ tenderness cue, and the two German sources give none at all beyond "turn it now 
 **Tradition note:** all five are British or German, i.e. one culinary group. The leaf records that
 plainly instead of treating five pages as five traditions.
 
+## Styckesprofil
+
+Bräsering används främst för mindre skinkstycken och för rimmad skinka som ska bli mör: stycket får sjuda eller bräseras i vätska under lock tills köttet är genomstekt och skivbart. Skinkan är mager och tål inte torr värme någon längre stund, så vätskan gör jobbet. Skär tvärs fibrerna och använd spadet till sås.
+
 ## Source recipes
 
 ### 1. Glazed Gammon — James Mackenzie

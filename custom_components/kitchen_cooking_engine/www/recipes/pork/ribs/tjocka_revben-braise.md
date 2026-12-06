@@ -13,6 +13,10 @@ cut_type: Ribs
 
 Braising cooks pork ribs in liquid in a covered vessel. Related rib recipes below use different-sized pieces and different liquids; they do not establish the exact Swedish front cutting line. Moist heat and time can soften connective tissue, but neither identical cooking times nor identical results for a thicker cut are established. Carryover is not measured in these sources.
 
+## Styckesprofil
+
+Bräsering är ett säkert sätt att få tjocka revben möra: de läggs i en grund vätska med lök, lagerblad och kryddpeppar och får sjuda under lock tills bindväven lösts upp. Det är samma princip som förkokingen före julbordets ugnsbakning, och resultatet blir mört utan att torka. Spara spadet och koka ihop det till sås eller glasyr.
+
 ## Source recipes
 
 ### 1. Chinese-American (The Woks of Life) — 1-2-3-4-5 Ribs

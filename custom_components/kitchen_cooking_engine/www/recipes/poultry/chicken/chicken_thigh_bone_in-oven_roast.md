@@ -43,6 +43,12 @@ keeping the tip in the geometric centre of the thickest part of the thigh, paral
 the femur and at least 1 cm from the bone surface. The bone heats slower than meat and
 reads false-low if the probe tip contacts it.
 
+## Styckesprofil
+
+Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att benet håller igen värmen och skinnet ska bli krispigt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipes
 
 ### 1. Crispy Herb Baked Chicken with Gravy (inspired by RecipeTin Eats)

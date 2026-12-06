@@ -14,9 +14,7 @@ Pan frying pork cheeks requires butterflying each cheek to ~1 cm thickness to ex
 
 ## Styckesprofil
 
-Pannstekning av fläskkind kräver fjärilning av varje kind till ca 1 cm tjocklek för att exponera det inre muskelfibern. Målet är snabb ytkorpsbildning med ett centrum under full kollagenomvandlingstemperatur — den resulterande texturen är firmare men mörar än råkind.
-
-Het gjutjärnspanna, olja och smör, 3–4 minuter per sida. Innertemperatur: **68–72 °C (154–162 °F)** för genomstekt, snabbpannstekt stil. Eftertillagning: 2–3 °C. Sond insatt horisontellt in till mitten av den fjärilade kinden. Servera omedelbart.
+Pannstekning av fläskkind kräver att varje kind fjärilas till ungefär en centimeters tjocklek så att den inre muskelstrukturen exponeras. Målet är snabb ytskorpa med ett centrum som ännu inte fått kollagenet att smälta — texturen blir fastare men ändå mörare än rå kind. Het gjutjärnspanna med olja och smör, ett par minuter per sida, och servera direkt.
 
 ## Source recipes
 

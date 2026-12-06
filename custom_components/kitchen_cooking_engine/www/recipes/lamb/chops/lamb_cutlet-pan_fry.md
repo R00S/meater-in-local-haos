@@ -43,6 +43,10 @@ previous version's cut profile was a verbatim copy of the parent cut file. Both 
 repaired: the sources below were fetched and read on 2026-10-24, and the profile above is
 method-specific.
 
+## Styckesprofil
+
+I pannan blir den franskade kotletten klar på minuter: smör som skummar, hög värme och ett par minuter per sida räcker för en rosa medaljong. Håll i det rensade benet när du vänder, så att du inte trycker ut köttsaften, och ös kotletten med smöret mot slutet. Krydda först efter stekningen — salt drar ut vätska ur den tunna biten. Mät i mitten och ta upp den i tid; den tunna medaljongen fortsätter att stiga i temperatur på tallriken.
+
 ## Source recipes
 
 ### 1. Tandoori Lamb Chops — Tanvi Srivastava

@@ -58,9 +58,7 @@ Target internal temperature: **74–77 °C (165–175 °F)** — rabbit, like ch
 
 ## Styckesprofil
 
-Kanin (*Oryctolagus cuniculus*) lår (fram och bak) är det vanligaste bräserade snittet. Bakbenen bär mer kött och är det primära braiseringsnittet. Slow cooker-metoden — LÅG i 6–7 timmar — ger identiska resultat med minimal tillsyn. Tillsätt vin, fond, lök, morötter, rosmarin och vitlök.
-
-Kanin är mager, fettfattig och benägen att torka ut om överkokad — braiseringsvätska är avgörande för att förhindra uttorkning. Innertemperatur: **75–82 °C (167–180 °F)** för fullt genomstekt. Eftertillagning: noll (slow cooker). Sond i den tjockaste köttmassan i bakbenet.
+Kaninlår är fram- och bakbenen på kaninen, och bakbenen bär mest kött och är det snitt som används mest. Kaninen är mycket mager och torkar ut lätt, så benen blir bäst bräserade i vätska med vin, fond, lök, morötter, rosmarin och vitlök. Sonden visar 71 °C när köttet är färdigt, och eftervärmningen är omkring 3 °C — mät i den tjockaste köttmassan i bakbenet. En slow cooker kan låta benen stå på låg värme i flera timmar med minimal tillsyn.
 
 ## Research files by cooking method
 

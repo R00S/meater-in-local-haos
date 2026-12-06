@@ -15,7 +15,7 @@ Pan-frying is the defining stovetop method for Baltic herring (*strömming*, *si
 
 ## Styckesprofil
 
-Pannstekning är den definierande stekmetoden för strömming: filéer eller strömmingsflundror (filépar vikta kring fyllning) dredgas i grovt rågmjöl eller ströbröd och steks snabbt i smör. Fisken är liten (40–80 g hel) och magrare än sill; det klassiska misslyckandet är att fisken fastnar och går sönder, inte att den torkar. Rågmjölspanering är traditionell. I hela materialet använder alla hämtade källor tids- och visuella slutpunkter; ingen anger innertemperatur och ingen sådan härleds.
+Pannstekt strömming är den mest svenska av alla tillagningar: filéer eller flundror vänds i grovt rågmjöl eller ströbröd och steks snabbt i smör på medelhög värme, några minuter per sida. Paneringen skyddar det tunna köttet och ger en krispig yta som står emot den feta fisken, och smöret får ta färg men inte brännas. Stek få fiskar i taget — lägger man för många i pannan sjunker värmen och paneringen suger fett i stället för att bli knaprig.
 
 ## Source recipes
 

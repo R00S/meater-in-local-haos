@@ -5,7 +5,7 @@ method: slow_cooker
 name: Shank × Slow Cooker
 category: lamb
 meat: lamb
-cut_type: Ground
+cut_type: Roasts
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 2
@@ -31,9 +31,7 @@ Target internal temperature: **85–90 °C (185–194 °F)** for full fall-off-t
 
 ## Styckesprofil
 
-Lammlägg är ett naturligt lämpat slow cooker-snitt. Den täta, kollagenrika underbenet kräver 6–8 timmar på LÅG för att fullständigt lösa upp bindväven till rik gelatin. Den långa fuktiga miljön i slow cooker replicerar effekten av en traditionell bräseringskruka eller lerugn — lägre temperatur, längre tid, likvärdiga resultat.
-
-Bryn alltid lägget i en het panna med olja och smör innan det läggs i slow cooker för att skapa arom. Innertemperatur: **85–92 °C (185–198 °F)** i slow cooker. Eftertillagning: noll. Sond in i tjockaste köttmassan, borta från benet.
+Slow cookern gör lägget nästan av sig självt: bindväven behöver lång, jämn fuktig värme, och det är precis vad grytan ger. Bryn lägget i panna före om du vill ha färg och smak, lägg det sedan i grytan med fond, lök, vitlök och kryddor. Mät i den tjockaste köttmassan och kontrollera att köttet lossnar från benet innan servering. Skyn är fyllig nog att servera som den är, kanske med lite skyflott avsilat.
 
 ## Source recipes
 

@@ -20,9 +20,7 @@ Target internal temperatures (oven roast):
 
 ## Styckesprofil
 
-Fläskfilé (*svinemørbrad* / *Schweinefilet* / *solomillo de cerdo* / 猪里脊) är det magraste snittet av fläsk — en lång, smal muskel längs ländryggen innanför revbenskorgret. Den är extremt mager (< 2 % fett), mör och snabbkokad.
-
-Strukturen är lämpad för alla snabbkokningsmetoder: pannstekning, grillning, ugnsrostning, air fryer och sous vide. Alla kräver noggrann temperaturkontroll på grund av magreten. Innertemperatur: **63 °C (145 °F)** USDA (med 3 min vila) till **68 °C** för lite rosa. Eftertillagning: 2–3 °C. Sond insatt längsvis in till mitten.
+Fläskfilé är en lång, smal muskel längs ländryggen innanför revbenen, extremt mager och snabbkokad. Strukturen passar alla snabba metoder, men just ugnsrostning kräver noggrannhet: filén är så smal att den går från rosa till torr på kort tid. Bryn den runt om i panna, lägg den i form och låt den gå klart på måttlig värme; täck med folie och vila innan den skärs.
 
 ## Source recipes
 
@@ -51,7 +49,7 @@ Strukturen är lämpad för alla snabbkokningsmetoder: pannstekning, grillning, 
 7. Insert MEATER probe. **Pull at 63–65 °C (145–149 °F)**.
 8. Cover with foil; rest **5 minutes**.
 9. Slice tenderloin; serve with the potato and wine pan juices.
-*Final temperature: 65–68 °C (149–154 °F).*
+**Final serving temperature: 65–68 °C (149–154 °F).**.
 
 ---
 
@@ -78,7 +76,7 @@ Strukturen är lämpad för alla snabbkokningsmetoder: pannstekning, grillning, 
 4. Transfer to oven at **200 °C × 15 minutes**.
 5. Insert MEATER probe. **Pull at 63–65 °C (145–149 °F)**.
 6. Remove string. Finish sauce with cold butter stirred in. Slice; serve.
-*Final temperature: 63–67 °C (145–153 °F).*
+**Final serving temperature: 63–67 °C (145–153 °F).**.
 
 ---
 
@@ -101,7 +99,7 @@ Strukturen är lämpad för alla snabbkokningsmetoder: pannstekning, grillning, 
 5. Insert MEATER probe. **Pull at 63–65 °C (145–149 °F)**.
 6. Rest **5 minutes** uncovered.
 7. Slice on the diagonal. Serve with grilled potatoes or coleslaw.
-*Final resting temperature: 65–68 °C (149–154 °F).*
+**Final serving temperature: 65–68 °C (149–154 °F).**.
 
 ---
 
@@ -130,7 +128,7 @@ Strukturen är lämpad för alla snabbkokningsmetoder: pannstekning, grillning, 
 6. Roast at **400 °F (205 °C)** for **13–15 minutes**, turning it over halfway through to ensure even cooking.
 7. Cook until probe reads **145 °F (63 °C)** in the thickest part. Transfer to a cutting board.
 8. Rest **5–10 minutes** before slicing. Serve with roasted potatoes, steamed vegetables, or salad.
-*Final resting temperature: 150–155 °F (65–68 °C).*
+**Final serving temperature: 150–155 °F (65–68 °C).**.
 
 ---
 

@@ -6,75 +6,11 @@ name: Roasted Carrots × Oven Roast
 category: vegetables
 meat: root_vegetables
 cut_type: Root Vegetables
+rest_time_min: 0
+rest_time_max: 2
+carryover_temp_c: 1
 -->
 # Roasted Carrots × Oven Roast — Recipe Temperature Research
-
-## Cut profile
-Carrots (*Daucus carota*) oven-roasted at 200–220 °C develop intensely caramelised, golden surfaces in 25–35 minutes. The natural sugars (6–8 g/100 g — higher than most vegetables) caramelise readily at these temperatures, producing a characteristic sweetness and amber colour. Carrots can be roasted whole (small/medium), halved lengthwise, cut into batons or large coins. Pull temperature: 88–92 °C (190–198 °F) for caramelised, fully tender carrots. MEATER probe inserted along the long axis of the thickest piece.
-
-## Styckesprofil
-
-Morötter (*Daucus carota*) ugnsrostade vid 200–220 °C utvecklar intensivt karameliserade, gyllenbruna ytor på 25–35 minuter. De naturliga sockerarterna (6–8 g/100 g — högre än de flesta grönsaker) reagerar kraftigt med Maillard-reaktion. Klar när gyllenbrun och genomstekt.
-
-## Source recipes
-
-### 1. Carottes Rôties à la Marocaine (inspired by Claudia Roden)
-**Inspired by**: Claudia Roden, *Arabesque: A Taste of Morocco, Turkey and Lebanon* (Alfred A. Knopf, 2005)
-**Serves**: 4–6 · **Prep**: 15 min · **Cook**: 30–35 min · **Rest**: 5 min
-
-**Ingredients**
-- 600 g medium carrots, peeled and halved lengthwise; *chermoula:* 3 tbsp extra-virgin olive oil; 2 garlic cloves (minced); 1 tsp ground cumin; 1 tsp sweet paprika; ½ tsp ground coriander; 2 tbsp lemon juice; 15 g fresh coriander (chopped); 1 tsp fine salt; pinch of cayenne; optional: 3–4 saffron threads dissolved in 1 tbsp warm water
-
-**Method**
-1. Preheat oven to 210 °C. Mix chermoula; toss carrots in it; spread cut-face-down on a foil-lined sheet pan.
-2. Insert MEATER probe along the long axis of the thickest half-carrot.
-3. Roast 30–35 minutes until cut faces are deeply caramelised and golden.
-4. **Pull at 90–94 °C (194–201 °F).** Scatter additional fresh coriander. Serve as a *meze* salad, warm or at room temperature. Final serving: **warm to room temperature** (spiced, golden, intensely sweet — classic North African meze).
-
----
-
-### 2. Gajar Roast (inspired by Madhur Jaffrey)
-**Inspired by**: Madhur Jaffrey, *Curry Easy* (Ebury Press, 2010)
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 28–32 min · **Rest**: 3 min
-
-**Ingredients**
-- 600 g carrots, cut into 4 cm batons; 3 tbsp sunflower oil; 1 tsp cumin seeds; ½ tsp turmeric; 1 tsp ground coriander; ½ tsp Kashmiri chilli; 1 tsp fine salt; 1 tbsp lemon juice; 15 g fresh coriander; ½ tsp garam masala
-
-**Method**
-1. Preheat oven to 210 °C. Toss carrots with oil and spices; spread on sheet pan. Insert MEATER probe along thickest baton axis.
-2. Roast 28–32 min, turning once at 15 min.
-3. **Pull at 88–92 °C (190–198 °F).** Dust with garam masala; squeeze lemon; scatter coriander. Final serving: **88–92 °C / 190–198 °F** (spiced, golden, fragrant).
-
----
-
-### 3. Roasted Carrots with Harissa and Yoghurt (inspired by Yotam Ottolenghi)
-**Inspired by**: Yotam Ottolenghi, *Plenty More* (Ebury Press, 2014)
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 30–35 min · **Rest**: 5 min
-
-**Ingredients**
-- 600 g carrots, halved lengthwise; 3 tbsp olive oil; 1 tbsp harissa paste; 1 tsp honey; ½ tsp cumin; salt; *yoghurt:* 150 g Greek yoghurt; 1 garlic clove grated; 1 tbsp lemon juice; salt; pomegranate seeds and fresh herbs to finish
-
-**Method**
-1. Preheat oven to 210 °C. Mix oil, harissa, honey, cumin, salt; toss carrots; place cut-face-down on sheet pan.
-2. Insert MEATER probe along thickest carrot axis.
-3. Roast 30–35 min. **Pull at 90–94 °C (194–201 °F).**
-4. Spread yoghurt on platter; pile carrots; scatter pomegranate and herbs. Final serving: **warm to room temperature** (golden, harissa-spiced, pomegranate-jewelled).
-
----
-
-### 4. Carote Arrosto con Erbe e Aglio (inspired by Marcella Hazan)
-**Inspired by**: Marcella Hazan, *Essentials of Classic Italian Cooking* (Alfred A. Knopf, 1992)
-**Serves**: 4 · **Prep**: 5 min · **Cook**: 28–32 min · **Rest**: 3 min
-
-**Ingredients**
-- 600 g medium carrots, halved lengthwise; 4 tbsp extra-virgin olive oil; 3 garlic cloves, thinly sliced; 1 tsp fresh thyme leaves; ½ tsp fine sea salt; black pepper; 1 tbsp flat-leaf parsley, to finish; optional: 2 tbsp freshly grated Parmesan
-
-**Method**
-1. Preheat oven to 200 °C. Toss carrots with 3 tbsp oil, salt and pepper; spread cut-face-down. Insert MEATER probe.
-2. Roast 25 min; add garlic and thyme; return 3–5 more minutes.
-3. **Pull at 88–92 °C (190–198 °F).** Scatter parsley and optional Parmesan. Final serving: **88–92 °C / 190–198 °F** (caramelised, garlic-fragrant, Italian).
-
----
 
 ## Tree position
 
@@ -85,4 +21,196 @@ Morötter (*Daucus carota*) ugnsrostade vid 200–220 °C utvecklar intensivt ka
 | Cut slug | `roasted_carrots` |
 | Method slug | `oven_roast` |
 | File | `roasted_carrots-oven_roast.md` |
-| Full path | `docs/recipe_research/vegetables/root_vegetables/roasted_carrots-oven_roast.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/vegetables/root_vegetables/roasted_carrots-oven_roast.md` |
+
+## Cut profile
+
+A carrot is a taproot with two tissues that cook at different speeds: the pale core (xylem) is denser and starchy, the surrounding cortex is wetter, sweeter and carries most of the carotenoid colour. In a hot oven the pan-side face loses water first and its surface sugars brown, while heat has to travel through the cortex to soften the core — which is why a thick carrot left whole browns outside and stays crunchy at the centre, and why every source here either halves, quarters, cuts into sticks or uses small carrots. Roasting is dry heat with one hot contact face, so the method's whole character is on that face: it dehydrates, caramelises and eventually chars, and the rest of the piece cooks by conduction from it and by the oven air around it. Fat matters mechanically as well as for flavour — it carries heat to the surface, keeps the cut face from drying to leather, and dissolves the fat-soluble pigments and spices. There is almost no carryover: a carrot has little thermal mass and no muscle to contract, so it stops cooking when it leaves the oven, and its doneness is read from a knife, not from a resting curve.
+
+## Styckesprofil
+
+Moroten är en pålrot med en tät, blek kärna och en saftigare, sötare ytterdel, och de två delarna blir färdiga olika fort. I ugnen torkar plåtsidan först, sockret på ytan bryns och karamelliseras, medan värmen måste vandra in genom ytterdelen för att mjuka upp kärnan — därför delar alla källor moroten på längden eller skär den i stavar, och därför blir en hel, grov morot mörk utanpå och hård inuti. Fettet på plåten gör två saker: det leder värme till ytan och hindrar den från att torka till skorpa, och det löser upp kryddornas smakämnen. Eftervärmen är i praktiken ingen — en morot har liten massa och ingen muskel som drar ihop sig, så den slutar tillagas när den lämnar ugnen. Känn med en kniv i den tjockaste biten i stället för att räkna minuter.
+
+## Source recipes
+
+### 1. Karolina Sparring / Arla Mat — Rostade morötter med tahiniyoghurt (Swedish)
+**Inspired by**: Karolina Sparring, "Rostade morötter med tahiniyoghurt", Arla Mat; https://www.arla.se/recept/rostade-morotter-med-tahiniyoghurt (fetched 2026-12-05, HTTP 200)
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 20–25 min · **Rest**: none
+
+*The Swedish home-economy version: maple syrup and butter instead of honey and oil, finished with a tahini yoghurt rather than a glaze.*
+
+**Ingredients**
+- 500 g carrots, ideally in mixed colours
+- 50 g Swedish butter
+- 2 tbsp maple syrup
+- 1 tsp flaked salt
+
+*Tahini yoghurt*
+- 1 garlic clove
+- 5 tbsp light tahini
+- 2 tbsp pressed lemon juice
+- 2 dl Turkish-style yoghurt (10 % fat)
+- 1 pinch salt
+
+*To serve*
+- ½ dl pomegranate seeds
+- 50 g roasted pistachios
+- Dill fronds, mint or coriander
+- Chilli flakes
+
+**Method**
+1. Set the oven to 250 °C, or 225 °C fan.
+2. Scrub the carrots, halve them lengthways and put them in an ovenproof dish.
+3. Melt the butter in a small pan, stir in the maple syrup and salt, and drizzle over the carrots.
+4. Roast in the middle of the oven for 20–25 minutes, until soft and lightly coloured.
+5. Insert the probe lengthways into the thickest carrot half, tip at its centre and clear of the dish — the source gives no core temperature, so the probe is a check that the centre is as soft as the outside.
+6. **Pull temperature: not stated by source** — the source's cue is 20–25 minutes, "tills de är mjuka och har fått lite färg".
+7. Peel and slice the garlic, blitz it with the tahini and lemon juice, add the yoghurt and blitz smooth.
+8. Plate the carrots, spoon over the tahini yoghurt and top with pomegranate, pistachios, herbs and chilli flakes. Final serving temperature: **not stated by source**.
+
+---
+
+### 2. Simonetta Zieger / Einfach Kochen — Ofen-Karotten (German)
+**Inspired by**: Simonetta Zieger, "Ofen-Karotten – soo aromatisch & lecker", Einfach Kochen; https://www.einfachkochen.de/rezepte/ofen-karotten-soo-aromatisch-lecker (fetched 2026-12-05, HTTP 200)
+**Serves**: 2 (recipe given per portion, 1 kg of carrots) · **Prep**: 15 min · **Cook**: 30–35 min · **Rest**: none
+
+*The German magazine treatment is a lower oven and a longer time than the Swedish one, with the carrots cut into lengthwise sticks and finished with feta and parsley.*
+
+**Ingredients**
+- 1 kg carrots
+- 2 tbsp olive oil
+- 1 tsp honey
+- 1 tsp lemon juice
+- Salt
+- Pepper
+- ½ bunch parsley
+- 80 g reduced-fat feta (or a vegetarian/vegan alternative)
+- 100 g flatbread, to serve
+
+**Method**
+1. Wash the carrots, peel them if needed and cut them lengthways into sticks. Heat the oven to 180 °C.
+2. Mix the olive oil, honey and lemon juice into a marinade in a large bowl and season with salt and pepper.
+3. Turn the carrots in the marinade and spread them on a baking tray lined with parchment.
+4. Bake 30–35 minutes, until they brown.
+5. Meanwhile rinse, dry and chop the parsley and crumble the feta into it.
+6. Insert the probe into the centre of the thickest stick. **Pull temperature: not stated by source** — the source's cue is 30–35 minutes "bis sie bräunen".
+7. Divide the carrots between plates, top with the feta and parsley and serve with the flatbread. Final serving temperature: **not stated by source**.
+
+---
+
+### 3. Kevser / Kevserin Mutfağı — Fırında Havuç Kızartması (Turkish)
+**Inspired by**: Kevser, "Fırında Havuç Kızartması Tarifi", Kevserin Mutfağı; https://www.kevserinmutfagi.com/firinda-havuc-kizartmasi-tarifi.html (fetched 2026-12-05, HTTP 200)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: until browned, about 20–25 min · **Rest**: none
+
+*Turkish "fırında havuç kızartması" is oven-fried carrot: long thin batons, olive oil and salt only, tied into little bundles with blanched parsley stems and served as a meze — the sparsest source in this leaf and the one that shows how much of the method is the cut, not the seasoning.*
+
+**Ingredients**
+- 4 medium carrots
+- 1 tbsp olive oil
+- Salt
+- Parsley stems, to tie
+
+**Method**
+1. Cut the carrots into thin, long batons.
+2. Toss them in a bowl with the olive oil and salt until evenly coated.
+3. Arrange them on a tray lined with baking parchment, not touching each other.
+4. Bake at 190 °C until browned (*kızarana kadar*).
+5. Soften the parsley stems in boiling water for a few minutes, then tie a small bundle of carrot batons with one stem.
+6. Probe one baton at its thickest point. **Pull temperature: not stated by source** — the source's cue is browning at 190 °C with no time given.
+7. Serve as a meze. Final serving temperature: **not stated by source**.
+
+---
+
+### 4. Bama — Ovnsbakte gulrøtter (Norwegian)
+**Inspired by**: Bama, "Ovnsbakte gulrøtter", bama.no; https://www.bama.no/oppskrifter/halvparten-gront/ovnsbakte-gulrotter (fetched 2026-12-05, HTTP 200)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: about 25 min · **Rest**: none
+
+*The Norwegian producer's card gives both an oven and an air-fryer version of the same dish; the oven version is used here and the air-fryer steps belong to the air-fryer leaf. Honey and lemon rather than syrup, hazelnuts and cress to finish.*
+
+**Ingredients**
+- 600 g carrots
+- 3 tbsp olive oil
+- 1 tbsp runny honey
+- 2 tbsp pressed lemon juice
+- Salt and pepper
+- 3 tbsp roasted hazelnuts
+- Cress, to finish
+
+**Method**
+1. Heat the oven to 200 °C.
+2. Peel the carrots and halve or quarter them lengthways, or cut them into even sticks, depending on size.
+3. Put them in an ovenproof dish or on a tray with baking parchment.
+4. Drizzle over the olive oil, honey and lemon juice, season with salt and ground pepper and turn everything together.
+5. Bake in the middle of the oven for about 25 minutes, until the carrots are tender and golden, turning them once or twice.
+6. Insert the probe into the thickest piece. **Pull temperature: not stated by source** — the cue is "møre og gylne" after about 25 minutes.
+7. Sprinkle with cress and hazelnuts before serving. Final serving temperature: **not stated by source**.
+
+---
+
+## Temperature evidence — the consensus gate is not met
+
+This leaf holds **4 source recipes from four national traditions** (Swedish, German, Turkish,
+Norwegian) covering **three culinary groups** (B, C, D), so the collection gate is satisfied. The
+analysis gate is not: a source counts as numeric only if it states both a pull temperature and a
+numeric final serving temperature, and **not one of these four states either**. Every one of them
+ends on a time plus a sensory cue — soft, golden, browned — which is how vegetable cookery is
+normally written.
+
+| Source | Tradition (group) | Oven | Time given | Pull stated | Final temperature |
+|--------|-------------------|------|-----------|-------------|-------------------|
+| Arla (Sparring) | Swedish (D) | 250 °C / 225 °C fan | 20–25 min | not stated | not stated |
+| Einfach Kochen (Zieger) | German (B) | 180 °C | 30–35 min | not stated | not stated |
+| Kevserin Mutfağı | Turkish (C) | 190 °C | "until browned" | not stated | not stated |
+| Bama | Norwegian (D) | 200 °C | about 25 min | not stated | not stated |
+
+The one real divergence in the leaf is the oven itself: 180 °C for half an hour against 250 °C for
+twenty minutes is a difference of method, not of preference — the lower oven dries the sticks more
+slowly and browns them through their length, the higher one wants the carrot halved so its cut face
+can take the heat before the middle dries. The Turkish card sits between them at 190 °C and gives no
+time at all, because a thin baton browns when it browns.
+
+## What makes this method special
+
+Oven roasting is the only method here where the air around the carrot does as much work as the
+surface it touches: the oven both dehydrates the whole piece and drives the browning reaction on the
+exposed face, so a halved carrot ends with a caramelised flat side and a soft, steamed interior on
+the rounded side. That asymmetry is the point. The dry heat concentrates sugars by removing water —
+which is why a roasted carrot tastes sweeter than a boiled one of the same sugar content without any
+sugar being added — and the fat on the tray dissolves the carotenoids and the spices so they are
+carried onto the surface rather than sitting on it. Nothing in the method builds structure: there is
+no protein to set and no collagen to break down, so the only failure modes are drying out (too long,
+too hot, pieces too small) and burning the sugar before the core softens (too hot, pieces too thick).
+
+## Summary
+
+Oven roasting gives carrots a browned, sticky outside and a soft centre, with sweetness that comes
+from their own sugar concentrating rather than from the honey or syrup most recipes add. It is the
+best method for a mixed-size bunch because the tray, not the cook, holds the pieces at a steady heat,
+and the worst for whole thick carrots, which brown before they soften. The cook gains depth and hands
+-off time and gives up the speed and the continuous control of the pan.
+
+## Collection status and search log
+
+- **Rebuilt 2026-12-05.** The previous version attributed four recipes to named cookbooks
+  (Roden, Jaffrey, Ottolenghi, Hazan) with pull temperatures of 88–94 °C that no source states; it
+  was not sourced and is replaced entirely.
+- **Languages and terms searched**: Swedish (`rostade morötter`, `ugnsrostade morötter`,
+  `ugnsstekta morötter`), Norwegian (`ovnsbakte gulrøtter`), Danish (`bagte gulerødder`), German
+  (`Ofenmöhren`, `Ofenkarotten`, `Möhren aus dem Ofen`), Turkish (`fırında havuç`), Chinese
+  (`烤胡萝卜`), Japanese (`にんじん オーブン焼き`), English (`roasted carrots`).
+- **Fetched and read in full (HTTP 200, 2026-12-05)**: arla.se, einfachkochen.de,
+  kevserinmutfagi.com, bama.no.
+- **Examined and rejected**: oma-kocht.de and home.meishichina.com (HTTP 403 — could not be read, so
+  not cited), coop.se *Rostade morötter med örtolja* and ekoladan.se *Ugnsstekta morötter* (both
+  Swedish — a second Swedish card in the same leaf would break the one-tradition-per-leaf rule),
+  gingerwithspice.com and silkroadrecipes.com (Moroccan-spiced carrots written from outside Morocco,
+  which would not represent Culinary Group C), americastestkitchen.com and themediterraneandish.com
+  (paywall/blocked or duplicate Group B).
+- **Culinary groups represented**: B (German), C (Turkish), D (Swedish, Norwegian).
+  **Group A is absent**: the Chinese-language search returned meishichina, which blocks this
+  sandbox, and no Japanese oven-roasted carrot recipe was read. That is an unfinished search, not a
+  declared wall.
+- **Numeric sources**: 0. The consensus table therefore stays closed, as `RECIPE_ANALYSIS_TOR.md`
+  requires.
+
+> ⚠️ **COLLECTION COMPLETE (4 sources, four national traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-05.

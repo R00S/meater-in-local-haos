@@ -22,6 +22,10 @@ oven or a butter baste. Carryover is small but worth counting on a chop this siz
 pulls 5 °F under target by rule, another rests 5–10 minutes, and the same chef notes the rise can
 be "several degrees" after a hard sear.
 
+## Styckesprofil
+
+Pan searing är getkotlettens bästa metod: het panna, lite fett och en kotlett som ligger still tills den släpper, så att ytan bryns utan att köttet torkar. Vänd en gång och ös den med smöret de sista sekunderna. Sond i den tjockaste delen borta från benet, och vila kort på varm tallrik.
+
 ## Source recipes
 
 ### 1. Forager Chef (Alan Bergo, US) — Rosemary Crusted Goat Chops

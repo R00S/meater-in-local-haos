@@ -38,7 +38,7 @@ marocmama.com, or africanbites.com after URL probing.
 
 ## Styckesprofil
 
-Nötrumpa i biffform skärs från rumpprimalen — det område vid korsningen av bakkvarteret och ryggen, bakåt om entrecôten. Rumpsbiffen är mager med minimal marmorering men en tydlig, intensiv nötköttssmak från det lite hårt arbetade köttet. Den karakteristiska yttre fettlisten, om den lämnas kvar, smälter och bidrar med smak under tillagning vid hög värme. Pansearing ger bästa resultat för rumpsbiffen: en het panna skapar en maillardyta och sätter smaken snabbt. Innertemperatur: 54–57 °C för medium-rare, max 60 °C för medium — vid 63 °C och över torkar det magra köttet snabbt. Eftertillagning: 2–3 °C.
+Pannstekning passar rumpsteken bäst: den är mör nog att klara hög direkt värme, och den tunna fettranden smälter i pannan och hjälper till att bryna ytan. Het panna, 2–3 minuter per sida för en skiva på 2–3 cm, och gärna smör som skummas över mot slutet. Dra vid 54 °C för medium-rare och absolut inte förbi 60 °C — köttet är magert och blir markant segare om det går längre. Sonden sticks in från den smala sidan till mitten av den tjockaste muskeln, och skivan ska vila några minuter och skäras tvärs över fibrerna. Eftervärmen är 2–4 °C.
 
 ## Source recipes
 

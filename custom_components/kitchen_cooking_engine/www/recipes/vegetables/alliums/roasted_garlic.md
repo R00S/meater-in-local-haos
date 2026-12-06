@@ -42,7 +42,7 @@ Whole garlic heads (*Allium sativum*) oven-roasted are entirely transformed: the
 
 ## Styckesprofil
 
-Hela vitlökshuvuden (*Allium sativum*) ugnsrostade transformeras fullständigt: den skarpa, stickande råa allicinsmaken mjuknar under 35–50 minuter vid 180–200 °C till en söt, nötig, spredbar pasta. Skär toppen av huvudet, ringla olivolja, linda i folie. Klar när kärnan är djupt gyllenbrun och mjuk. Innertemperatur: 90–95 °C i kärnorna.
+Rostad vitlök är en beredning av hela vitlökshuvuden, och det är samma vitlök som svensk handel säljer i nät eller lös — oftast importerad från Spanien eller Argentina, eftersom svenskodlad vitlök är en liten och säsongsbunden post. Rå vitlök smakar skarpt av allicin, men under 35–50 minuter i ugn vid 180–200 °C mjuknar den till en söt, nötig pasta som går att breda på bröd och röra ned i aioli, dressingar och smör. Skalet skyddar klyftorna, som karamelliserar i sina egna hinnor, medan det pappersaktiga ytterskalet får lite färg. Skär av toppen på huvudet, ringla över olivolja och linda in det i folie eller ställ det i en liten form med snittytan uppåt.
 
 ## Research files by cooking method
 

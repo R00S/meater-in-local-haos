@@ -6,6 +6,9 @@ name: Chicken Burger × Grill
 category: poultry
 meat: ground_poultry
 cut_type: Ground
+rest_time_min: 3
+rest_time_max: 5
+carryover_temp_c: 2
 -->
 # Chicken Burger × Grill — Recipe Temperature Research
 
@@ -18,178 +21,201 @@ cut_type: Ground
 | Cut slug | `chicken_burger` |
 | Method slug | `grill` |
 | File | `chicken_burger-grill.md` |
-| Full path | `docs/recipe_research/poultry/chicken/chicken_burger-grill.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/poultry/chicken/chicken_burger-grill.md` |
 
 ## Cut profile
 
-A chicken burger patty is made from ground chicken — typically a blend of dark meat (thigh and leg) for flavour and fat content, or white meat (breast) for a leaner product. Ground chicken is leaner than beef and more prone to drying out. Commercial chicken patties are typically 100–150 g; homemade patties often include a binder (egg, breadcrumbs) because the lower fat content makes the patty fragile. As a poultry product, the USDA minimum safe internal temperature is 74°C (165°F). Carryover is 2–3°C.
-
-Target internal temperature: **165 °F (74 °C)** — USDA minimum for ground poultry
+A chicken burger patty is minced chicken — thigh, breast or a blend — bound with egg, breadcrumb or
+starch and pressed into a disc; on a grill it is cooked from below by radiation and rising hot air, with
+no pan to hold its juices and nothing but the grate between it and the fire. That makes the grill the
+harshest of this cut's methods: the mince is 70–75 % water and 3–15 % fat, so the fat that would baste a
+beef burger is barely there, and the water that leaves the patty simply drips into the coals. What the
+grill gives in return is the only true dry-heat crust the cut can get at home, and the smoke that
+sticks to it. The two failure modes are opposite and both common: a lean patty on a hot direct grate
+dries before the centre is safe, and a wet patty on an unoiled grate tears when turned. Every tradition
+here answers with the same three moves — bind the mixture so it survives the grate, chill or rest it so
+it holds shape, and cook it over moderate heat long enough for the centre to catch up. Carryover is
+around 2 °C on a 1.5–2 cm patty, and since ground poultry has no pink window there is nothing to gain by
+pulling early.
 
 ## Styckesprofil
 
-En kycklingburgerbiff är gjord av malet kyckling — typiskt en blandning av mörkt kött (lår och lägg) för smak och fett, eller vitt kött (bröst) för ett magrare alternativ. Malet kyckling är magrare och klibbigare än nötkött, varför binda med ägg och panko är avgörande.
-
-Tillaga alltid malet kyckling till 74 °C (165 °F) internt. Innertemperatur: **74 °C (165 °F)** USDA. Eftertillagning: 2–3 °C. Sond horisontellt från sidan in till biffens mitt. Vila 3–5 minuter.
+Kycklingburgare på grill är mald kyckling formad till en biff och lagad över glöd eller gas, utan panna
+som håller kvar saften. Färsen är mager och blöt, så bindemedlet — ägg, ströbröd, potatismjöl eller
+grädde — är det som gör att biffen håller ihop på gallret, och blandningen bör vila kall en stund före
+grillningen. Grilla på måttlig värme och vänd en gång: för het glöd torkar ut biffen innan mitten är
+klar, och en blöt biff fastnar på ett dåligt smort galler. Pensla gallret, inte köttet, och lägg inte på
+locket förrän ytan har fått färg. Mät i mitten av den tjockaste biffen och låt den vila några minuter —
+eftervärmen är liten, omkring två grader.
 
 ## Source recipes
 
-### 1. Grilled Turkey / Chicken Cheeseburger (Juicy Lucy) (inspired by Skinnytaste)
-**Inspired by**: Gina Homolka, Skinnytaste; https://www.skinnytaste.com/turkey-burgers/ (fetched 2025-07-15).
-**Serves**: 4 · **Prep**: 10 min + 30 min chill · **Cook**: 12 min · **Rest**: 3 min
+### 1. Christian Hellberg / Arla — Kycklingsliders med chilidipp och tomatsalsa (Swedish)
+**Inspired by**: Christian Hellberg (Årets Kock 2001), "Kycklingsliders med chilidipp och tomatsalsa", Arla Mat, published 9 May 2015, updated 20 August 2026; https://www.arla.se/recept/kycklingsliders-med-chilidipp-och-tomatsalsa (fetched 2026-12-05, HTTP 200)
+**Serves**: 4 (16 sliders) · **Prep**: 30 min · **Rest**: not stated · **Cook**: about 2 min
 
-**Temperature guidance**:
-- Grill temp: medium heat
-- Internal target: 165 °F (74 °C)
-- Time: 6 min per side = 12 min total
+*Sliders rather than full-size burgers: 16 small patties of minced chicken bound with egg yolk and cream, grilled for about a minute a side and finished with cheddar. The cream is the Swedish answer to the cut's leanness.*
 
 **Ingredients**
-- 1 lb ground chicken (or turkey)
-- Kosher salt and black pepper to taste
-- 2 oz cheese (cheddar or provolone), cut into 4 small portions
-- 4 burger buns
-- Preferred toppings (lettuce, tomato, onion, condiments)
+- 500 g ground chicken (*kycklingfärs*)
+- 1 tsp salt
+- 1 tsp sriracha
+- 2 egg yolks
+- 2 tbsp fresh parsley
+- 1 dl whipping cream
+- 4 slices cheddar
+- ½ tsp chilli flakes
+- Salad leaves, 16 small burger buns
+- *Chilli dip*: 2 green chillies, 1 shallot, 2 tbsp pickled ginger (*gari*), 1 dl mayonnaise, 1 tsp sriracha, 2 tbsp chilli sauce, juice of 1 lime
+- *Tomato salsa*: 4 tomatoes, 1 red onion, ½ dl coriander, ½ dl olive oil, salt, pepper
 
 **Method**
-1. Divide ground chicken into 8 thin patties of equal size.
-2. Season both sides of each patty generously with salt and pepper.
-3. Place a small portion of cheese in the centre of 4 patties.
-4. Place a second patty on top of each and press edges firmly together to seal — cheese must be fully enclosed.
-5. Refrigerate stuffed patties 30 minutes to firm them up before grilling (prevents falling apart on grates).
-6. Preheat grill to medium heat. Oil grates generously.
-7. Place patties on grill. Do not press down with a spatula (squeezes out juices and cheese).
-8. Cook undisturbed for 6 minutes on the first side.
-9. Carefully flip once. Cook another 6 minutes.
-10. Use an instant-read thermometer — check the centre of the patty for 165 °F (74 °C).
-11. Rest 3 minutes off the grill before serving on buns with toppings.
+1. Mix the mince with the salt, then add the remaining ingredients and work into a mixture. Shape 16 small burgers.
+2. Make the chilli dip and the tomato salsa and set both aside.
+3. Cut the cheese into 16 pieces. Grill the burgers for about 1 minute, turn them, put a piece of cheese on each and let it melt. Scatter with chilli flakes.
+4. Probe the centre of one slider from the side before it leaves the grill. **Pull temperature: not stated by source** — the source's cue is about 1 minute a side for a small slider, with the cheese melted on top.
+5. Grill the buns and assemble with the chilli mayonnaise, salad leaves and tomato salsa.
+
+*Final serving temperature: **not stated by source**.*
 
 ---
 
-### 2. BBQ Chicken Thighs Technique (adapted for burgers) (inspired by Natasha's Kitchen)
-**Inspired by**: Natasha Kravchuk, Natasha's Kitchen; https://natashaskitchen.com/juicy-barbecued-chicken-thighs-recipe/ (fetched 2025-07-15).
-**Serves**: 4 · **Prep**: 10 min · **Cook**: ~24–30 min · **Rest**: 5–10 min
+### 2. Natasha Bull / Salt & Lavender — The Best Ground Chicken Burgers (North American)
+**Inspired by**: Natasha Bull, "The Best Ground Chicken Burgers", Salt & Lavender, published 18 August 2020; https://www.saltandlavender.com/ultimate-chicken-burger (fetched 2026-12-05, HTTP 200)
+**Serves**: 6 · **Prep**: 15 min · **Cook**: 10 min · **Rest**: 5 min
 
-**Temperature guidance**:
-- Grill temp: preheat generously, reduce to low when food goes on
-- Internal target: juices run clear and centre is cooked through; use thermometer to confirm 165 °F (74 °C)
-- Time: 12–15 min per side on low heat
+*Gas barbecue, a depression pressed into each patty so it cooks evenly, and the only source in this leaf that states a number: "at least 165F", with a note that chicken is safe at 165 °F.*
 
 **Ingredients**
-- 1 lb ground chicken, formed into 4 patties
-- Sea salt and black pepper
-- Seasoning blend of choice (garlic powder, paprika, onion powder)
-- 1 tbsp mayonnaise (mixed into meat to add moisture)
-- BBQ sauce for basting
-
-**Method**
-1. Combine ground chicken, mayonnaise, seasoning blend, salt, and pepper.
-2. Form into 4 patties about 1/2–3/4 inch thick. Chill 30 minutes.
-3. Oil grill grates thoroughly. Preheat to medium-high, then reduce to low before adding patties.
-4. Place patties on the cooler side of grate.
-5. Cook 12–15 minutes on first side without moving.
-6. Brush top with BBQ sauce, then flip.
-7. Brush the cooked side with additional BBQ sauce.
-8. Cook another 12–15 minutes on low until internal temp reaches 165 °F (74 °C).
-9. Rest 5–10 minutes before serving — residual heat continues cooking slightly.
-
----
-
-### 3. Cajun Chicken Burgers (inspired by BBC Good Food)
-
-**Inspired by**: Barney Desmazery, BBC Good Food magazine (February 2009); https://www.bbcgoodfood.com/recipes/fully-loaded-cajun-chicken-burgers (archived: https://web.archive.org/web/20240916023446/https://www.bbcgoodfood.com/recipes/fully-loaded-cajun-chicken-burgers, fetched 2026-04-24).
-**Serves**: 4 · **Prep**: 20 min · **Cook**: 15 min
-
-**Temperature guidance**:
-- Cook on griddle/grill: heat grill to high; pan-fry chicken 5 min each side
-- Internal target: 165 °F (74 °C) — cooked through / firm to touch
-- Buns toasted on grill until cheese melted
-
-**Ingredients**
-- 4 skinless chicken breasts
-- 2 tbsp olive oil
-- 4 rashers smoked bacon
-- 2 avocados
-- 4 ciabatta rolls, split
-- 4 thin slices cheese
-- 4 small handfuls baby spinach leaves
-- Mayonnaise, to serve (optional)
-
-*For the Cajun seasoning:*
-- 1 tbsp ground cumin
-- 1 tbsp ground coriander
-- 1 tbsp paprika
+- 450 g (1 lb) ground chicken
+- 2 tbsp mayonnaise
+- Juice of ½ lemon
+- ½ cup Italian seasoned breadcrumbs
+- 2 tbsp fresh oregano, chopped
+- 1 tbsp fresh chives, chopped
+- 1 large garlic clove, minced
 - Salt and black pepper
+- *Burger sauce*: 1 cup mayonnaise, 2 tsp lemon juice, 1 tsp Dijon mustard, ½ tsp smoked paprika, salt and pepper
+- Buns, butter lettuce, tomato, avocado, red onion, to serve
 
 **Method**
-1. Mix the seasoning ingredients together with a good grinding of black pepper and a sprinkling of salt, then set aside in a large dish. Heat grill to high. On a board, flatten out the chicken slightly, then drizzle half the oil over and toss in the seasoning until completely coated. Heat the remaining oil in a large frying pan, sizzle the chicken for 5 mins on each side until firm, push to one side of the pan, then fry the bacon for a few mins until cooked.
-2. While the chicken is cooking, halve, stone, peel and slice the avocados, and toast the cut sides of the buns. Cover the tops of the buns with cheese, then grill until melted.
-3. To assemble the burgers, spread the buns with mayonnaise if you want, top with a handful of spinach, then a rasher of bacon. Slice the chicken, then alternate between a slice of chicken and avocado. Top with the bun, press down lightly and serve.
+1. Stir the burger sauce ingredients together and taste.
+2. Oil and preheat the grill to medium-high.
+3. Mix the burger ingredients gently with your hands, taking care not to over-handle them, and form six average or four large patties on wax paper. Press a depression in the centre of each with your thumb.
+4. Grill until the internal temperature is at least 165 °F — the source's own timing on a gas barbecue is 5 minutes on the first side and 4 on the second.
+5. Probe the centre of the thickest patty from the side, level with the grate. **Pull at 74 °C (165 °F)** — the source's stated minimum for chicken, with no rest needed for safety.
+6. Toast the buns on the grill about 30 seconds if wanted, then assemble.
+
+*Final serving temperature: **not stated by source** (the source gives 165 °F as the cooking endpoint and serves immediately).*
 
 ---
 
-## Temperature summary
+### 3. Aybike Şahin / Sabah — Izgara tavuk köfte (Turkish)
+**Inspired by**: Aybike Şahin, "Izgara tavuk köfte tarifi", Sabah (Roza), published 29 July 2025; https://www.sabah.com.tr/roza/yemek-tarifleri/tavuk-yemekleri/izgara-tavuk-kofte-tarifi-hem-lezzet-hem-sifa-deposu (fetched 2026-12-05, HTTP 200)
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 8–10 min · **Rest**: not stated
 
-| Source | Country | Method temp | Thickness/Weight | Time | Target internal |
-|--------|---------|-------------|-----------------|------|-----------------|
-| Skinnytaste | USA | Medium grill | ~1/2 in stuffed patty | 12 min total | 165 °F (74 °C) |
-| Natasha's Kitchen | USA | Low grill (after preheat) | ~1/2–3/4 in patty | 24–30 min total | 165 °F (74 °C) |
-| BBC Good Food | UK | High grill/griddle pan | Standard breast | ~10 min total | 165 °F (74 °C) |
+*Turkish chicken köfte for the grill pan or the mangal — the source says "Izgara tavanızı veya mangalınızı önceden ısıtın", preheat your grill pan or your charcoal grill — with the mixture kneaded about five minutes so it holds.*
 
-**Recommended MEATER settings**:
-- Set alert at **160 °F (71 °C)** → pull and rest
-- Rest 5 minutes
+**Ingredients**
+- 500 g ground chicken (*tavuk kıyması*), breast or thigh
+- 1 small onion, grated
+- 2 garlic cloves, crushed
+- ½ cup dried breadcrumbs (*galeta unu*) or crumbled stale bread
+- 1 egg
+- 1 dessertspoon salt
+- 1 tsp black pepper
+- 1 tsp ground cumin
+- 1 tsp mild red pepper flakes (optional)
+- ¼ bunch flat-leaf parsley, finely chopped
+- 2 tbsp olive oil or cooking oil
+
+**Method**
+1. Put the mince in a deep bowl and add the grated onion, crushed garlic, breadcrumbs, egg, spices, parsley and oil.
+2. Knead everything well — about 5 minutes of kneading is what makes the köfte hold.
+3. Take walnut-sized pieces and flatten them in the palm of your hand.
+4. Preheat your grill pan or your charcoal grill. Cook the köfte about 4–5 minutes a side, until golden on both sides.
+5. Probe the centre of the thickest köfte from the side. **Pull temperature: not stated by source** — the source's cue is golden colour on both sides and 4–5 minutes per side.
+6. Serve hot with yoghurt, salad or lavash.
+
+*Final serving temperature: **not stated by source**.*
 
 ---
 
-## Practical tips
+### 4. レシピサイトNadia — 炭火の香り 鶏つくねバーグ (Japanese)
+**Inspired by**: Recipe site Nadia (Oceans), "炭火の香り♪あこがれの焼き鳥☆鶏つくねバーグ☆", posted 16 January 2023; https://oceans-nadia.com/user/743048/recipe/451425 (fetched 2026-12-05, HTTP 200)
+**Serves**: 2 · **Prep**: 15 min (+ chilling) · **Cook**: about 8 min · **Rest**: not stated
 
-### Preventing ground chicken from sticking to grill grates
-- Ground chicken contains less fat than beef and will stick aggressively to poorly oiled grates.
-- Oil grates generously with a paper towel soaked in vegetable oil using long-handled tongs just before adding patties.
-- Do not attempt to flip a patty before 6 minutes — it will stick and tear. A ready patty releases itself from the grate when the crust has formed.
+*The source gives a pan version as its main method and a charcoal-grill version as step 5, which is the one stored here: "強火の遠火" — a hot fire, used from a distance — with the tare brushed on and grilled two or three times. Minced thigh with chopped cartilage for the crunch that makes tsukune tsukune.*
 
-### Chilling patties before grilling
-- Form patties, place on a plate, cover with plastic wrap, refrigerate 30 minutes minimum.
-- Cold patties hold together better during the first 2–3 minutes on the grate before the crust sets.
-- Do not freeze — frozen patties take too long to cook through and the exterior burns before the centre is safe.
+**Ingredients**
+- 250 g ground chicken (*鶏ひき肉*), thigh
+- 50 g chicken cartilage (*ヤゲン軟骨*), finely chopped
+- 50 g leek (⅓ stem), finely chopped
+- 5–6 shiso leaves, finely chopped
+- 1 piece ginger, grated
+- ½ tsp salt
+- 4 shakes of pepper, 1 egg white, 1 tbsp potato starch, 1 tbsp lard (if available), 1 tsp powdered kelp dashi
+- *Tare*: 1 tbsp each soy sauce, mirin and sugar, a splash of vinegar
+- Salad oil, egg yolk to serve
 
-### Handling delicate ground chicken patties on the grill
-- Use a wide, thin metal spatula rather than tongs.
-- Flip once only — repeated flipping breaks apart ground chicken patties.
-- Do not press down — pressing squeezes out moisture and can cause the patty to crumble.
+**Method**
+1. Knead the mince with the salt until sticky, then work in the leek, shiso, ginger, cartilage, pepper, egg white, potato starch, lard and dashi.
+2. With oiled hands, divide into 6, press out the air and shape into balls; chill on an oiled tray under cling film.
+3. For the charcoal grill: set enough charcoal for a strong fire and raise the grid 10–15 cm above the coals, so the patties cook by radiant heat — hot fire, far away.
+4. Grill until both faces are coloured, then brush with the tare and grill again; repeat two or three times until glossy.
+5. Probe the centre of the thickest patty from the side, away from the coals. **Pull temperature: not stated by source** — the source's cue is colour on both faces plus two or three rounds of tare-and-grill.
+6. Serve with an egg yolk, as the source does.
 
-### Safe internal temperature for grilled ground poultry
-- Unlike whole-muscle beef burgers that may be served medium-rare, ground poultry must always reach **165 °F (74 °C)** throughout.
-- Use an instant-read thermometer through the side of the patty to reach the geometric centre.
-- Visual cues (no pink, juices run clear) are secondary indicators — always confirm with thermometer.
+*Final serving temperature: **not stated by source**.*
 
-### Common mix-in flavour profiles
-| Style | Key additions to ground chicken |
-|-------|---------------------------------|
-| Classic diner | Salt, pepper, mayo (for moisture), cheddar |
-| Smoky BBQ | Smoked paprika, Worcestershire, BBQ sauce baste |
-| Mediterranean | Sun-dried tomato, feta, oregano |
-| Spicy | Jalapeño, chipotle powder, pepper jack stuffed |
+---
 
-### Storage and reheating
-- Cooked grilled patties: refrigerate up to 3 days in an airtight container.
-- Reheat on a covered skillet over medium-low with 1 tbsp water, or in a 350 °F oven for 8–10 min.
-- Avoid microwaving — it makes ground chicken rubbery and unappealing.
+## Temperature evidence — the consensus gate is not met
 
-### MEATER note
-- Ground chicken patties on the grill are typically thin (1/2 inch) — difficult to probe reliably.
-- Use MEATER for thicker stuffed burgers (3/4 inch or more). Insert probe horizontally through the side into the geometric centre.
-- For standard thin patties, a quick-read thermometer is faster and more accurate.
+This leaf holds **four source recipes from four culinary groups** (A Japan, B North America, C Turkey, D Sweden),
+so the collection gate is satisfied. The analysis gate is not: only one source states a core temperature,
+and **`## Temperature consensus` needs three numeric sources**, so it stays closed.
 
-### MEATER probe guidance for burgers
-- Only suitable for patties 3/4 inch or thicker; insert through the side to reach the geometric centre.
-- For thinner patties (1/2 inch or less) use an instant-read thermometer instead.
-- Target: **160 °F (71 °C)** pull temperature — rest 3–5 min for carryover to 165 °F.
+| Source | Tradition (group) | Stated core temperature | Endpoint cue instead |
+|--------|-------------------|------------------------|----------------------|
+| Arla / Hellberg | Swedish (D) | none | about 1 min a side, cheese melted on top |
+| Salt & Lavender | North American (B) | **165 °F / 74 °C minimum** | 5 min + 4 min on a gas barbecue |
+| Sabah | Turkish (C) | none | 4–5 min a side until golden |
+| Nadia | Japanese (A) | none | colour, then tare brushed and grilled 2–3 times |
 
-### Scaling and batch grilling
-- For 8+ patties, use a two-zone setup: sear over direct heat, finish over indirect heat.
-- Keep finished patties warm on the indirect side, tent loosely with foil.
-- Do not stack cooked patties — stacking creates steam that softens the exterior.
+The one number is also the finding: the only tradition in this leaf that probes is the North American
+one, and what it states is the *safety* endpoint for poultry rather than a doneness preference — the
+same figure the cut file carries as its app target. The Swedish and Japanese sources cook sliders and
+small patties by colour in one to four minutes, which is only safe because the pieces are small; the
+Turkish source's 4–5 minutes a side is the closest thing in the corpus to a timing rule for a full-size
+patty, and it assumes a moderate fire.
 
-> **Summary**: Oil grates; medium heat; 6 min per side (12 min total); flip once only.
-> Centre must reach 165 °F (74 °C). Rest 3–5 min before serving.
+## What makes this method special
+
+A grill heats the patty from one face at a time by radiation, and the air above it carries heat away, so
+the exposed face stays cooler than the face over the fire — the opposite of an oven. Ground chicken
+punishes that asymmetry: with 3–15 % fat there is almost no rendering fat to baste the upper face, and
+the water driven out of the lower face drips away instead of frying the surface. What remains is
+Maillard browning on the underside and smoke deposition on both, which is the flavour the method buys.
+The structural constraint is the grate: a bound patty holds, an unbound one tears, and the moment of
+turning is when a wet mixture fails. Because the patty is thin and lean, the window between safe and
+dry is only a few degrees wide, and the grill gives the cook no pan juices as a signal.
+
+## Summary
+
+Grilling gives a chicken burger a charred, smoky crust and a firmer bite than a pan or an air fryer, at
+the cost of the moisture those methods keep. It suits a bound, chilled patty of thigh meat cooked over
+moderate heat and turned once; it punishes lean breast mince and a hot direct fire. The cook gains
+flavour and loses margin, and since ground poultry has no pink stage to aim for, the probe decides the
+moment rather than the clock.
+
+## Collection status and search log
+
+- **Rebuilt 2026-12-05.** The previous leaf held three sources; one was a whole flattened chicken breast rather than ground chicken, two were American blogs that also appeared in the other leaves, and none was in the ToR recipe format.
+- **Searched in-language.** Swedish (`kycklingburgare grill`, `kycklingsliders`), English (`grilled ground chicken burgers`), Turkish (`ızgara tavuk köfte`, `mangalda tavuk köfte`), Japanese (`炭火 焼き つくね`, `焼き鳥 つくね`).
+- **Fetched and read in full (HTTP 200, 2026-12-05)**: arla.se, saltandlavender.com, sabah.com.tr, oceans-nadia.com.
+- **Examined and rejected**: Arla's *Grillad kycklingburgare med ädelost* and *Kycklingburgare med rökt paprika* (both thin-sliced breast fillet, not ground chicken); Great British Chefs' lamb-rump and chicken pages (no ground-chicken grill recipe); yemek.com's *Izgara Tavuk Köftesi* kept as a second Turkish source but not stored, since one tradition may appear only once in a leaf.
+- **Culinary groups represented**: A (Japanese), B (North American), C (Turkish), D (Swedish) — all four.
+- **Numeric sources**: 1 (Salt & Lavender, 165 °F). Two more are needed before the consensus table may open.
+
+> ⚠️ **COLLECTION COMPLETE (4 sources, four groups) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-05.

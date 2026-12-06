@@ -35,6 +35,12 @@ This leaf records one fetched Korean source; slow-cooker bone-in thigh recipes e
 other traditions (e.g. Caribbean brown stew), but no second qualifying recipe was fetched
 this session, so this is partial research.
 
+## Styckesprofil
+
+Slow cooker ger lång, låg fuktig värme. För den här detaljen betyder det att benet håller igen värmen och skinnet ska bli krispigt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Lägg köttet i botten med vätska runt om och rör inte förrän det är dags att mäta. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipes
 
 ### 1. Korean Bapsang — Slow Cooker Dakjjim (Korean Braised Chicken)

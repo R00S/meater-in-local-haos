@@ -15,9 +15,7 @@ Sirloin steak over live charcoal acquires the distinctive smokiness and char fla
 
 ## Styckesprofil
 
-Entrecôtebiff över levande träkol får den karakteristiska rökigheten och bryningssmaken som bara träkolsförbränningsprodukter kan ge. Den magra, fasta entrecôtemuskeln — fastare och mindre marmorerad än entrecôte eller NY strip — bildar en särskilt tillfredsställande skorpa över riktigt heta kolar eftersom den torra ytan knappt fastnar i glöden.
-
-Koreanska BBQ-traditioner innehåller tunt skivad entrecôte grillad direkt över träkol (*charcoal-grillad bulgogi*); sydamerikanska asado-traditioner använder tjock, benfri entrecôte; amerikanskt tävlings-BBQ använder direkt hög värme. Eftertillagning från en mycket het träkolseld är 5–7 °C, vilket gör tidig dragning avgörande. Innertemperatur: 54–57 °C medium-rare. Dra vid 48–52 °C beroende på grillhetta.
+Över levande träkol får ryggbiffen den torra yta och den rökiga bryning som bara riktig kolglöd ger, och den magra, fasta muskeln tål hög direkt värme utan de våldsamma uppflammor som entrecôtens fett orsakar. Skorpan är hela smakbidraget här, så ytan ska vara torr och glöden riktigt het innan biffen läggs på. Tunnskivad ryggbiff grillas direkt över glöden i koreansk bulgogi, medan sydamerikansk asado och amerikansk tävlingsgrillning använder tjockare bitar. Från en mycket het kolbädd är eftervärmningen 5–7 °C, så dra tidigt: 48–52 °C beroende på glödens hetta. Sonden sticks in från sidan mot mitten, och köttet ska inte gå förbi medium.
 
 ## Source recipes
 

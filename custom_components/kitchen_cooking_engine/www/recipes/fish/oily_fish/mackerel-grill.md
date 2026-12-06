@@ -21,6 +21,10 @@ the skin is the deliverable — the sources consistently grill skin-side down fi
 it. Charcoal is a fuel/setup variant of this method, not a separate one: two of the five
 sources specify coals and the rest use gas or a grill pan.
 
+## Styckesprofil
+
+På gasolgrill blir makrillen jämnt tillagad utan uppflammor, men utan glödens rök; krydda därför före och lägg filén med skinnet nedåt på hög direktvärme. Skinnet skyddar köttet, och fisken är klar nästan direkt — vänd en gång och ta av den när köttet börjar släppa i flagor.
+
 ## Source recipes
 
 ### 1. Imma / Immaculate Bites — Whole Grilled Mackerel

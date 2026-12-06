@@ -37,6 +37,10 @@ a page or passage that was actually read, and the book attributions could not be
 were removed under the project's source-integrity rule rather than left in place. What follows is
 what could be fetched and read; the leaf is now partial where it previously looked complete.
 
+## Styckesprofil
+
+Pannstekt kummel är vardagsmat i Spanien och Portugal: filén mjölas lätt och steks i olja eller smör på medelhög värme tills ytan är gyllenbrun och köttet delar sig i stora flagor. Vänd försiktigt en gång — flagorna hänger ihop men är ömtåliga — och salta efter stekning.
+
 ## Source recipes
 
 ### 1. Merluza a la Plancha (Pan-Fried Hake) — Pilar Hernández

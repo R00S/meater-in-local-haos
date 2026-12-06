@@ -14,9 +14,9 @@ Flank steak, from the abdominal wall, is a wide, flat, and relatively thin cut w
 
 ## Styckesprofil
 
-Flank steak, från bukväggen, är ett brett, platt och relativt tunt snitt med långa, synliga muskelfibrer. Ugnsstekning är en okonventionell men väl dokumenterad metod — traditionellt känd som "London Broil" i den amerikanska traditionen, där biffen marineras och sedan tillagas under en ugnsbroiler eller i en mycket het ugn. Ugnsomgivningen eliminerar rök- och flamvariabeln från utomhusgrillning medan ändå uppnår en rimligt brynnad yta genom konvektion och strålningsvärme från ugnsväggarna.
+Ugnsstekning av flankstek är ovanligt men väl belagt — i amerikansk tradition som London broil, där steken marineras och sedan avslutas under ugnens grillelement eller i mycket het ugn. Ugnen tar bort rök och lågor från grillningen men ger ändå yta genom konvektion och strålning från ugnsväggarna, och eftersom värmen kommer från flera håll blir den breda steken jämnare tillagad än under en ensidig grillflamma.
 
-Eftersom ugnens konvektionsvärme angriper från alla sidor kokar en flank steak i ugnen jämnare över sin breda yta än under en ensriktad grillflamma. Eftertillagning i en ugnsrostad flank steak är blygsam — ugnsvärmen är mindre intensiv än en grill, så biffen bär inte mycket resthärme efter att den tagits ut. Skär alltid tvärs mot fibern för maximal mörhet. Innertemperatur: 52–57 °C medium-rare. Eftertillagning: 2–3 °C.
+Metoden är skonsammare än glöden, så eftervärmningen är måttlig och steken behöver inte tas av långt före målet. Håll temperaturen hög men tiden kort, annars torkar den tunna steken ut. Skiva alltid tunt och tvärs över fibern — det är där mörheten sitter.
 
 ## Source recipes
 

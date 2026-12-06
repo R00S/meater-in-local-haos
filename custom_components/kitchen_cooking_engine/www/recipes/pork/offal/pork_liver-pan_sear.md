@@ -17,9 +17,7 @@ At 6–12 mm thickness, sear 60–90 seconds per side. The interior must remain 
 
 ## Styckesprofil
 
-Pannstekning av fläsklever (utan hölje) syftar till en ren, ohöljd searing direkt på leverköttytan, vilket producerar en djupt karameliserad skorpa vid direkt kontakt med den heta, nästan torra pannan.
-
-Het gjutjärnspanna med minimal olja, max värme, 2–3 minuter per sida. Innertemperatur: **70–75 °C (158–167 °F)** för genomstekt. Eftertillagning: 2–3 °C. Sond insatt horisontellt in till mitten av leverbitens tjockaste del. Servera omedelbart. Undvik överkokad (> 78 °C) — lever härdnar snabbt.
+Pannstekning av fläsklever utan hölje syftar till en ren searing direkt mot leverköttets yta, vilket ger en djupt karamelliserad skorpa vid kontakt med den heta, nästan torra pannan. Använd gjutjärnspanna med minimal mängd olja och hög värme, och vänd bara en gång. Ta upp skivorna så fort ytan är klar — överkokt lever härdnar snabbt och tappar sin mjuka konsistens.
 
 ## Source recipes
 

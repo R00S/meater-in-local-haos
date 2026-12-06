@@ -29,20 +29,7 @@ Ibérico."
 
 ## Styckesprofil
 
-Sous vide är *secreto*s enda helt mätta metod: alla tre hämtade källor anger badtemperatur och
-tid, och ingen av dem vill ha snittet genomstekt. Spridningen är **55–62 °C (131–144 °F) i
-2–24 timmar** — den amerikanska leverantörens snittspecifika inställning 131 °F i 2 timmar, den
-nederländska bloggens medvetna långkok på 57 °C i 24 timmar ("köttet blir helt pasteuriserat…
-rosa gris är fullständigt i ordning"), och den italienska matskolans recept på 62 °C i 3
-timmar. Eftersom dessa hålltider är långa jämfört med snittets 1–2 cm bladgeometri *är*
-badinställningen kärntemperaturen: ingen meningsfull gradient kvar att hantera, och precis
-därför kräver två av de tre källorna en hård avslutande stekning — en minut per sida i rykande
-panna eller på grill — för att lägga tillbaka skorpan baggen inte kan ge. Snittets geometri är
-det dolda argumentet för metoden: ett tunt, brett, mycket marmorerat blad är det svåraste att
-jämna tillaga i panna (dess tvåminutersfönster) och det lättaste i bad (inget fönster alls),
-och fettstrimlorna som fladdrar över kol renderas varsamt i påsen i stället. En av de tre
-källorna avvisar uttryckligen snittets traditionella slutpunkt: "vi tog inte med information
-för välkokt gris, eftersom vi inte rekommenderar det för ibérico."
+Sous vide är seketos mest mätta metod: alla källor anger badtemperatur och tid, och ingen av dem vill ha snittet genomstekt. Fettet smälter långsamt i badet och biten blir jämnt rosa, men den tunna strukturen vinner på att searas hårt efteråt. Salta efter badet och servera genast.
 
 ## Source recipes
 

@@ -15,7 +15,7 @@ The T-bone steak is defined by the T-shaped vertebral bone that separates two di
 
 ## Styckesprofil
 
-T-bonebiffen definieras av det T-formade ryggkotsbenet som separerar två distinkta muskler: den större striplouinen (*longissimus dorsi*) på benets långa sida och den mindre filén (*psoas major*) på den kortare sidan. Detta skapar en unik tillagningsutmaning: de två musklerna har olika kötningstjocklekar, fettinnehåll och värmeledningsförmåga, vilket innebär att de når sina respektive ideala innertemperaturer vid olika tidpunkter. Pannsearing av T-bone kräver benetorientering: ben mot pannytan hjälper till att leda värme jämnt till båda musklerna. Innertemperatur: 54–57 °C (striploin). Eftertillagning: 3–5 °C.
+Pannsearing av T-benstek kräver en panna som rymmer hela skivan plant, en mycket hög värme och eftertanke vid sondplaceringen, eftersom de två musklerna har olika ideal: filén är bäst vid 52–54 °C och ryggbiffen vid 55–57 °C. Benet leder och isolerar värme annorlunda än muskel, så köttet närmast benet ligger alltid 3–5 °C efter det fria köttet. Sonden sätts i ryggbiffen, den större delen och den man mäter mot, bort från benet. Bryn båda sidorna hårt och håll skivan i rörelse längs kanterna så att fettet renderar jämnt. Räkna med 4–5 °C eftervärmning och lägg målet strax under önskad temperatur.
 
 ## Source recipes
 

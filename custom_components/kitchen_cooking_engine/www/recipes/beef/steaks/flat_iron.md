@@ -2,7 +2,7 @@
 type: cut
 slug: flat_iron
 name: Flat Iron Steak
-name_sv: Flat Iron
+name_sv: Fjäderbladsbog
 name_da: Flat iron-steak
 category: beef
 meat: cow
@@ -75,7 +75,8 @@ The flat iron steak is taken from the infraspinatus muscle of the beef shoulder 
 
 ## Styckesprofil
 
-Flat iron steak tas från infraspinatus i skulderbladet, separerad från det centrala gristle-bandet som löper genom top blade. Eftersom infraspinatus arbetar lite behåller den enastående intramuskulärt fett för ett icke-ländsnitt, vilket ger djup nötig, något smörig smak jämförbar med ribeye till en bråkdel av priset. Individuella biffar är typiskt 200–350 g och 2–3 cm tjocka – en storlek som passar air fryerns kompakta varmluftsskåp väl. Air fryerns hög-hastighetskonvektion vid 200–205 °C torkar ytan snabbt och driver Maillard-reaktionen utan dedikerad grill eller spis. Eftervärmen är måttlig, vanligtvis 2–3 °C efter uttag från korgen, så att dra 3 °C under avsedd serveringstemperatur är standard.
+Fjäderbladsbog, i svenska butiker ofta såld som **luffarbiff** och internationellt känd som *flat iron steak*, sitter på skulderbladet och består av muskeln *infraspinatus*. Den avlånga, platta biten delas längs den grova sena som löper genom mitten, och de två senfria halvorna är det som i USA säljs som flat iron steak. Eftersom muskeln arbetar förhållandevis lite är den påfallande mör — mörheten brukar jämföras med filé — samtidigt som det tätt insprängda fettet ger kraftigare nötssmak än de flesta andra framdelsdetaljer. Biffarna väger vanligen 200–350 g och är 2–3 cm tjocka, och de passar lika bra på grill som i panna eller ugn. Skär bort eventuella senrester före tillagning; de drar ihop sig och gör skivorna sega. Innertemperatur: 54–57 °C medium-rare.
+
 ## Research files by cooking method
 
 - [Air Fryer](./flat_iron-air_fryer.md)

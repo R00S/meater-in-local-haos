@@ -15,7 +15,7 @@ Grilling herring exploits the fish's naturally high fat content — the oil self
 
 ## Styckesprofil
 
-Grillning av sill utnyttjar fiskens höga fettinnehåll — oljan bastar köttet under direktvärmen och ger aromatisk rök åt skinnet. Sill grillas hel (rensad), snittad 2–3 gånger per sida för att förhindra böjning, eller som flundra. De hämtade källorna dokumenterar fyra grillformer: den brittiska heta grillen med senaps-smör efter tillagning, den japanska saltsgrillade hela fisken (*shioyaki*, 塩焼き), rysk kolgrillning av färsk eller tinad fisk, och den egyptiska *rangah* — rökt sill som grillas igen på torr panna eller under ugnens grill. Alla använder visuella slutpunkter; ingen anger innertemperatur.
+Grillad sill utnyttjar fettet: oljan bastar köttet över direkt värme och droppar ned och ger aromatisk rök som sätter sig i skinnet. Fisken grillas hel och rensad, gärna med ett par snitt i var sida så att värmen går in och skinnet inte spricker, och vänds en gång. Salta efter grillning — salt i förväg drar ut vätska ur den feta fisken och gör den torr.
 
 ## Source recipes
 

@@ -42,9 +42,11 @@ Food safety regulations in most countries classify ground meat as a high-risk pr
 
 A MEATER probe inserted sideways into a patty gives reliable internal readings even for thin cuts, provided it is placed horizontally through the thickest part of the patty, keeping the tip and ambient sensor both clear of the grill grates.
 
+**Swedish practice**: Livsmedelsverket requires ground meat to reach 70 °C core temperature before it is considered cooked through, because grinding distributes surface bacteria through the whole mass ([köttfärs](https://www.livsmedelsverket.se/matvanor-halsa--miljo/matsvinn/svinnkoll/kottfars)); the USDA figure for ground meat is 71 °C.
+
 ## Styckesprofil
 
-Bisonburgerbiffar är gjorda av malet bisonkött, vanligtvis från skulder, fransyska eller bakkvarter — samma primärsnitt som används för nöthamburgare. Bison är märkbart magrare än nötkött, ofta med bara 2–7 % fett beroende på malning, jämfört med 15–25 % för standard hamburgerfärs. Den lägre fetthalten innebär att bisonburgare kokar fortare och torkar ut vid lägre temperatur. Innertemperatur: 71 °C (för säkerhet). Tillagnings tid: kortare än nötkött.
+Bisonburgare mals av bisonkött från bog, bringa eller bakdel och är lika mager som den låter: mellan 2 och 7 procent fett beroende på malning, mot 15–25 procent i vanlig nötfärs. Den magra färsen binder sämre, så den torkar ut och faller lätt sönder — blanda in ägg, ströbröd, riven lök eller lite fläskfett och håll biffarna 1,5–2 cm tjocka med en grop i mitten. Malet kött ska vara genomstekt: Livsmedelsverket anger 70 °C för köttfärs, eftersom malningen fördelar ytans bakterier genom hela massan. Eftervärmningen är liten, omkring 2 °C, eftersom en tunn biff överför värme snabbt — stek på het yta, vänd en gång och ta av biffen i tid, för bison blir torr om den får ligga kvar.
 
 ## Research files by cooking method
 

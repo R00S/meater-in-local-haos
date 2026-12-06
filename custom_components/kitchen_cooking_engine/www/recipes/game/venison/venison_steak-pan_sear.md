@@ -32,9 +32,7 @@ Target internal temperature: pull at **54–57°C (130–135°F)** for medium-ra
 
 ## Styckesprofil
 
-Viltstek avser vanligen snittet från haunchen (bakbenet), loin eller ryggsträng av hjort — typiskt rådjur (*Capreolus capreolus*), kronhjort (*Cervus elaphus*) eller dovhjort (*Dama dama*). Ryggsträngen och loin-medaljonger föredras för pannstekning: de är finkorniga, magra och snabbkokade.
-
-Pannsteksningstiden: 3–4 minuter per sida i smör vid hög värme. Sond insatt från sidan in till mitten. Innertemperatur: **57–63 °C (135–145 °F)** för medium-rare till medium. Välgenomstekt avråds starkt. Eftertillagning: 3–4 °C.
+Pan searing är den vanligaste metoden för hjortbiff i Sverige: het panna med smör eller klarat smör, biffen i 2–3 cm skivor och några minuter per sida. Salta efter stekningen och ös biffen med smöret. Ta av den tidigt, låt den vila täckt och skär tvärs fibrerna — det magra köttet fortsätter stiga och blir torrt om det får ligga kvar.
 
 ## Source recipes
 

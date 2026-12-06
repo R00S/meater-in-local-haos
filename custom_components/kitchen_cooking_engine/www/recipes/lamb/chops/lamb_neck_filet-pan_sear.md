@@ -6,9 +6,7 @@ Pan-searing lamb neck fillet is a quick cooking method when the fillet is sliced
 
 ## Styckesprofil
 
-Pannstekning av lammhalsfilé är en snabb tillagningstid när filén skärs tunn (ca 1–2 cm tjocklek) och marineras i förväg för att mörna de täta muskelfibrerna. Halsen är inte naturligt mör som en lamm-loin eller rack, så hög värme och noggrann timing är nyckeln.
-
-I Skandinavien säljs lammhalsfilé som ett vardagsnitt — marineras i olja, vitlök, rosmarin och paprika, sedan pannsteks i 3–4 minuter per sida. Innertemperatur: **65–70 °C (149–158 °F)** för fullt genomstekt, saftigt. Eftertillagning: 2–3 °C. Sond insatt längsvis parallellt med filén.
+Skuren i tunna skivor är halsfilén en snabb pannrätt: hög värme, lite smör och ett par minuter per sida, så har den färg utan att torka. Lägg inte för många skivor i pannan samtidigt — då sjunker temperaturen och köttet kokar i stället för att brynas. Mät i den tjockaste skivan och servera den rosa; halsfilén blir torr om den får gå för långt. Skyn i pannan, med lite fond och smör, är halva rätten.
 
 ## Source recipes
 

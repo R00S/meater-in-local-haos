@@ -30,6 +30,10 @@ into pieces (Caribbean curry goat; Indian goat curry where the author notes "typ
 goat leg cut into pieces"), both season heavily and cook to tenderness, and neither states an
 internal temperature. The result is braise-equivalent: fall-apart meat in a spiced sauce.
 
+## Styckesprofil
+
+Slow cooker passar getlår eftersom den håller en jämn, låg värme länge — precis vad den täta bindväven behöver. Bryn steken för smak, lägg den i grytan med lite vätska och låt den gå på låg värme tills den faller isär. Lägg inte för mycket vätska: den egna saften räcker, och köttet ska inte koka.
+
 ## Source recipes
 
 ### 1. Ultimate Slow Cooker (CrockPot) Curry Goat — Chris De La Rosa / CaribbeanPot.com

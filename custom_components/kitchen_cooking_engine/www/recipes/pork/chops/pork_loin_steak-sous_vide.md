@@ -24,14 +24,7 @@ mushy, which is why the sources pair short-to-moderate times with their lower ba
 
 ## Styckesprofil
 
-Sous vide tar bort värmen som variabel: steaken förseglas och hålls i ett vattenbad på fast
-temperatur hela vägen till exakt målgrad, sedan bränns den i hett panna i sekunder för att
-bygga en skorpa badet aldrig kan ge. För en mager, enhetlig loin-steke är detta den mest
-styrbara metoden som finns — badfönstren i de hämtade källorna klusterar vid 57–64 °C i 45
-minuter till 4 timmar, och eftersom inget kan gå över badtemperaturen finns den torkningsrisk
-som definierar alla snabba metoder för detta stycke inte förrän stekningen. Eftervärmen är
-försumbar, så stekningen måste vara kort: varje källa begränsar den till 30–60 sekunder per
-sida.
+Sous vide tar bort värmen som variabel: skivan förseglas och hålls i ett vattenbad på fast temperatur hela vägen, och bränns sedan snabbt i het panna för att få en skorpa badet aldrig kan ge. För en mager och jämntjock kotlettradsskiva är det den mest styrbara metoden som finns, eftersom inget kan gå över badtemperaturen. Salta före eller efter badet, torka ytan noga och seara snabbt.
 
 ## Source recipes
 

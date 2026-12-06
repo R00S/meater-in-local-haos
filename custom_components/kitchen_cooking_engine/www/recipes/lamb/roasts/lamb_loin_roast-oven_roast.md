@@ -30,7 +30,7 @@ Lamb loin roast is the boneless, cylindrical muscle removed from the saddle (the
 
 ## Styckesprofil
 
-Lammryggstek är den benfria, cylindriska muskeln borttagen från sadeln (avsnittet mellan sista revbenet och höften). Det är lammets ekvivalent av en nötfilé vad gäller mörhet — mager, finkornig, låg i kollagen. Ugnsstekning ger bäst resultat. Innertemperatur: 57–60 °C (medium-rare). Eftertillagning: 3–4 °C.
+Ytterfilén är mager och finkornig, och ugnen ska bara avsluta det pannan börjat: bryn den runt om i het panna, lägg den i ugnen och mät i mitten. Dra den tidigt — den är smal och eftervärmen tar den vidare — och sikta på rosa kärna för medium-rare. Låt den vila täckt så att saften hinner sätta sig innan den skivas i tjocka skivor. Stekskyn i pannan, med lite fond, räcker som sås.
 
 ## Source recipes
 

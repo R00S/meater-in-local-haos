@@ -6,7 +6,10 @@ The sirloin tip roast (also called "knuckle" in UK/Australian butchery, "pointe 
 
 ## Styckesprofil
 
-Sirloin tip roast (kallas "knuckle" i UK/australisk styckning, "pointe de culotte" på franska och "Rinderknolle" på tyska) är en mager, benfri rost från quadriceps femoris på framsidan av round, strax under sirloin. Eftersom quadriceps är kraftigt arbetade muskler har köttet låg marmorering och täta, tighta fibrer – den strukturella motsatsen till den marmorerade ribeye. Magert är både utmaning och fördel: tillagad rätt till medium-rare och skivad tunt mot ådringen ger den ren, nötig smak med lite spill; överkokt ens lite blir den torr och seg. Ugnsrostning passar sirloin tip på två sätt: mild låg-temperatursrostning (93–120 °C) låter enzymatisk mörning arbeta på de täta fibrerna utan att de drar ihop sig, medan en högvärme blast eller reverse-sear ger den Maillard-skorpa som en mager yta behöver. Eftervärmen är modest – cirka 3–5 °C i en standard ugnsrost – eftersom den magra massan saknar fettlager som behåller värme; eftervärmen är större (upp till 8 °C) efter en långsam låg-temp-rost där ugnen svalnar ytan långsamt.
+Spetsrumsteken är mager och tätfibrig, och ugnen är det skonsammaste sättet att få den mört utan bräsering: låg temperatur, 90–120 °C, låter de täta fibrerna mjukna utan att dra ihop sig, medan en kort högvärmestart eller reverse sear ger den yta ett magert kött behöver för smaken.
+
+Eftervärmningen ligger kring 3–5 °C vid vanlig ugnsstekning men kan nå uppåt 8 °C om steken gått länge på låg värme, eftersom ytan då svalnar långsamt och värmen fortsätter inåt. Skär steken tunt tvärs över fibrerna — det är där mörheten sitter, inte i temperaturen. Lägg sonden mitt i den tjockaste delen och undvik att sticka genom ytterhinnan.
+
 ## Source recipes
 
 ### 1. Marinated Roast Beef (inspired by Nagi)

@@ -22,9 +22,7 @@ Target internal temperatures (slow cooker / very-low oven):
 
 ## Styckesprofil
 
-Fläskbog (*Schweinenacken* / *Schweineschulter* tyska; *nakkefilet* / *svinenakke* danska/norska) slow-kokad vid mycket låga temperaturer ger den ultimata pulled pork — smält-i-munnen kött med rik, koncentrerad smak och gelatinös konsistens. Sous vide (74–85 °C, 24–48 timmar) eller slow cooker (LÅG, 8–10 timmar) uppnår pull-apart-mörhet med ett minimum av tillsyn.
-
-Sond in i tjockaste köttmassan, borta från skulderbladsben. Innertemperatur: **85–95 °C (185–203 °F)** för pull-apart. Eftertillagning: noll (fuktig metod). Bryn bogen hårt i het panna efter slow cooking för att skapa Maillard-arom och krispig yta.
+Slow cooker passar fläskbogen utmärkt: den fuktiga, jämna värmen löser upp bindväven under många timmar och köttet blir så mört att det kan rivas. Lägg bogen i grytan med lite vätska och kryddor och rör inte om i onödan. Avsluta i ugn om du vill ha brynt yta.
 
 ## Source recipes
 

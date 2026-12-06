@@ -39,7 +39,7 @@ Europeisk harr (*Thymallus thymallus*) är en mager, ömtålig flodlaxfisk. Det 
 2. Char the leeks in the embers, peel and cut them into chunks; slice the lemon and char the slices on the hot grill.
 3. Arrange the vegetables on a cedar plank and place it in the smoker until the plank starts developing a light smoke. Season the fish fillet and place it on the cedar plank skin-side down. Insert the probe into the thickest part of the fillet, from the flesh side, avoiding the skin and any thin tapering edge. Smoke at 200–250 °C for about 5 minutes.
 4. **Pull at 55 °C** (131 °F) core temperature — the source's stated endpoint for the smoked fillet.
-5. Herb butter: combine the butter, thyme, pink peppercorns, sumac, smoked paprika and lemon juice; roll into a sausage and chill until hardened. Slice over the hot fish and melt with hot embers. The source states no final serving temperature after the butter melts.
+5. Herb butter: combine the butter, thyme, pink peppercorns, sumac, smoked paprika and lemon juice; roll into a sausage and chill until hardened. Slice over the hot fish and melt with hot embers. **Final serving temperature: not stated by source** — the source stops when the butter melts.
 
 ---
 
@@ -61,11 +61,11 @@ Europeisk harr (*Thymallus thymallus*) är en mager, ömtålig flodlaxfisk. Det 
 5. Close the lid and light the gas. The source warns against too much flame — the fish would bake rather than smoke. Thirty minutes in, open the lid: if it is full of smoke and steam the process is running; let the pressure escape five seconds and close again.
 6. Check after another half hour. The source judges doneness by eye, or by pulling the dorsal fin — if it separates easily the fish is done. **Pull temperature: not stated by source.**
 7. Switch off the heat, let the fish cool in the smoker ten minutes, then lift the racks out, transfer to parchment and cool completely before wrapping and refrigerating.
-8. Final serving temperature: **not stated by source**.
+8. **Final serving temperature: not stated by source**.
 
 ---
 
-## Temperature consensus
+## Temperature evidence — the consensus gate is not met
 
 | Source | Stated doneness evidence | Internal/pull temperature |
 |---|---|---|
@@ -81,12 +81,24 @@ The second source, added 2026-11-01, is the Russian field account above: a full 
 |---|---|---|
 | Рыболовный клуб «Тугун» (Russia) | Dorsal fin separates easily; judged by eye after about 30 min of smoke | not stated by source |
 
+### Collection status and search log (2026-12-06)
+
+- **Searched this pass with nothing usable found:** Finnish (*savustettu harjus*, *savuharjus*, *harjus savustus*) — every smoked-fish recipe fetched is bream, perch, whitefish or salmon, and grayling appears only in species pages that name *savustus* as one of several uses; Swedish (*rökt harr*, *harr i röklåda*) — the box-smoker articles fetched (MatMalin, Yle, Receptfavoriter, Browin) smoke salmon, char, perch or trout and never name harr; Estonian (*suitsutatud harjus*, *harjus suitsutamine*) — species pages only; Norwegian (*røkt harr*) — nothing; German (*Äsche räuchern*) — the smoking guides name trout, char, eel, herring and mackerel and explicitly advise against lean fish, and none names Äsche.
+- **Searched again 2026-12-07 with nothing usable found:** Hungarian (*füstölt pér*, *pér füstölése*) — pig-killing and sausage smoking pages, no fish and no pér; Polish (*lipień wędzony*), Slovak (*údený lipeň*) and Czech (*lipan uzený*) — species pages and one recipe bank that gives only fried and baked lipan; Latvian (*kūpināta alata*) and Lithuanian (*rūkytas kiršlys*) — no recipe in either language; Finnish (*harjuksen savustus*, *savuharjus*) — box-smoker advice for bream, perch, whitefish and salmon, with grayling named only as suitable for *savustus* in species pages; a Finnish smoker manufacturer's recipe book (Helia) lists trout, carp, pike, zander, flounder, halibut, haddock, redfish, mackerel and herring and does not list grayling at all. Two more English-language smoking guides (Oregon State extension, a general "how to smoke fish" article) give technique and safety figures for oily fish and name no grayling. This leaf's two sources remain the whole corpus in eight languages over two passes.
+- **One further Russian recipe was read and left unbanked:** cook-nature.ru, «Копченый хариус» — it is usable in shape (about ten fish, one tablespoon of salt, a 20–40 minute cure, a foil smoker over alder), but it is Russian and the leaf already holds a Russian source, so it cannot move the tradition count.
+
 ### Collection status and search log (2026-11-01)
 
 - **Have:** 2 fetched sources — UK (chef, numeric 55 °C) and Russia (field account, non-numeric). Numeric: 1. Both collection and analysis gates remain open; the leaf needs four to six sources and three numeric ones.
 - **Rejected candidate, logged rather than used:** stalkerfish.com, «Хариус горячего копчения» — the page itself links its origin as «Рецепт от ИИ Chat GPT». A source that declares itself AI-generated is not human-created and fails source selection outright; it was not saved as a recipe.
 - **Rejected candidate, wrong cut:** ndr.de «Fisch räuchern im Tischräucherofen» — a general public-broadcaster guide that names trout, char, salmon, eel, herring, mackerel, plaice and flatfish, and explicitly advises against smoking lean fish such as perch and zander. It never mentions Äsche, so it does not use this method for this cut.
 - **Searched:** Russian (хариус горячего копчения) — found the two pages above; German (Äsche räuchern Tischräucherofen) — trout-focused results only; both searches run in-language per `RECIPE_COLLECTION_TOR.md`.
+- **Examined and not used (2026-12-06):** cook-nature.ru, «Копченый хариус» — a full hot-smoking recipe
+  (about ten fish, one tablespoon of salt, 20–40 min cure, disposable foil smoker over alder chips). It is
+  a usable recipe but it is Russian, and this leaf already holds a Russian source; adding a second one
+  would not move the tradition count, so it is logged for a future pass rather than banked as coverage.
+  Also searched this pass with nothing found: Norwegian (*røkt harr*), Finnish (*savustettu harjus*,
+  *savuharjus*) and Swedish (*rökt harr*) — every hit was trout, char or whitefish.
 
 ## What makes this method special
 
@@ -96,4 +108,4 @@ Hot smoking on a cedar plank cooks grayling with convective heat and wood smoke 
 
 Smoking grayling on a cedar plank seasons the mild flesh with wood smoke while a short cook keeps it moist — a good match for a lean fish that dries quickly under harsher heat. The one verified professional source pulls at 55 °C, below the recorded safe-temperature line, which makes the method promising for the temperature model but under-evidenced today.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** One fetched UK source (Group B) documents cedar-plank hot smoking with an explicit 55 °C core; the 4–6-source, four-distinct-tradition gate is not met. Scandinavian box-smoker (*abu-röken*) practice is referenced in the cut overview but no fetched species-specific recipe with quantities has been located yet. Continue collection before drawing analysis conclusions or calling this leaf complete.
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Two fetched sources — one UK (Group B) with an explicit 55 °C core and one Russian field account (Group D) with no figure — document hot smoking of this species. The 4–6-source, four-distinct-tradition gate is not met, and in-language searches in eight languages across two passes found no third tradition; see the search log. Scandinavian box-smoker (*abu-röken*) practice is referenced in the cut overview but no fetched species-specific recipe with quantities has been located yet. Continue collection before drawing analysis conclusions or calling this leaf complete.

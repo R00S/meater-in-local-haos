@@ -15,7 +15,9 @@ Quail (Japanese quail *Coturnix japonica* and common quail *Coturnix coturnix*) 
 
 ## Styckesprofil
 
-Vaktel (*Coturnix japonica* / *Coturnix coturnix*) är en liten spel fågel på 100–200 g med tunt bröstkött och tunna ben. Ugnstekning är den mest universellt dokumenterade metoden: fågeln blir klar på 20–50 minuter beroende på fyllning och glasyr, medan hög värme (180–200 °C i källorna) ger yta på ett skinn med lite underhudsfett. Metoden passar eftersom hel fågel serveras individuellt och ugnen frigör kocken från ständig uppsikt; risken är att den magra fågeln torkar. Ingen källa anger innertemperatur — slutpunkterna är glasyrfärg, klar saft eller angiven tid.
+Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att den lilla fågeln hinner knappt bli varm innan den är klar, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

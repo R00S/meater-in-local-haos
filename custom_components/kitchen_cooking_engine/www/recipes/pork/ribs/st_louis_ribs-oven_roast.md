@@ -23,9 +23,7 @@ The MEATER probe must be inserted lengthwise along the widest bone in the centre
 
 ## Styckesprofil
 
-Ugnsrostning är den mest tillgängliga metoden för St. Louis-style ribs och ger resultat jämförbara med BBQ-grill eller smoker med standardutrustning. St. Louis ribs är tjocka, fettskiktade spareribs (snitt från revben 3–12 med bröstben och broskbitar borttagna) som kräver lång, långsam tillagning.
-
-Innertemperatur: **88–95 °C (190–203 °F)** för fall-från-benet. Eftertillagning: försumbar. Sond längs benets riktning in till köttmassan. Metod: folinrad vid 150 °C i 3–4 timmar, sedan öppnad och glaserad vid 220 °C.
+Ugnsrostning av St. Louis-revben följer samma förlopp som tunna revbensspjäll: lång tid på låg värme under folie, sedan glasering och bryning utan folie. Den jämna, rektangulära formen gör att de värms jämnt och blir lätta att skära i portioner. Dra av hinnan på insidan före tillagning.
 
 ## Source recipes
 

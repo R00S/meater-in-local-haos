@@ -2,7 +2,7 @@
 type: cut
 slug: goose_leg
 name: Goose Leg
-name_sv: Gåslår
+name_sv: Gåsklubba
 name_da: Gåseunderlår
 category: poultry
 meat: goose
@@ -49,7 +49,7 @@ Target internal temperature: **175–185 °F (79–85 °C)** — well above USDA
 
 ## Styckesprofil
 
-Gåsben är stora, sega, intensivt smakrika snitt rika på bindväv. Innertemperatur: 80–85 °C (mört, faller lätt från benet). Eftertillagning: försumbar. Bräsering eller confit är de klassiska metoderna.
+Gåsklubban — hela benet med lår och underben — är ett stort, segt och mycket smakrikt snitt med tjock bindväv och rejält med fett, och det blir aldrig mört av snabb tillagning. Bräsering är den klassiska metoden: brynt i fett, sedan några timmar i aromatisk vätska på låg värme, där bindväven bryts ner och vätskan blir en gelérik sås. Skinnet kan krispas separat mot slutet. Måltemperatur i appen är 74 °C som lägsta nivå, 77 °C om du vill att köttet ska släppa benet. Mät i den köttigaste delen, inte mot benet.
 
 ## Research files by cooking method
 

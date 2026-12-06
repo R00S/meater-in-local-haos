@@ -8,9 +8,8 @@ See also: [`reindeer_roast-oven_roast.md`](./reindeer_roast-oven_roast.md) for t
 
 ## Styckesprofil
 
-Renfilé (*renfilé*, svenska; *poron filee/sisäfilé*, finska; *reinsdyrsindrefilet*, norska) är *longissimus dorsi* — den möra, magra muskeln längs var sida av renens ryggrad. Det är det mest uppskattade rennätsnittet.
+Hel renfilé, oftast 300–700 g per stycke, ugnsrostas bäst med den skandinaviska lågtemperaturmetoden: bryn först i het panna så att ytan får färg, stick sonden längs med fibern in i den tjockaste delen och avsluta i 100–125 °C ugn tills målet är nått. Den låga ugnsvärmen är hela poängen — filén är så liten och mager att en varm ugn skulle steka ytterkanterna grå långt innan kärnan är klar. Innertemperatur: **54–58 °C** för medium-rare, vilket är den skandinaviska preferensen. Eftervärmning 3–4 °C, så dra några grader under målet och vila täckt 5–10 minuter.
 
-Ugnsrostning av hel renfilé (typiskt 300–700 g per stycke) med den skandinaviska lågtemperaturmetoden: sear i en het panna för att utveckla färg, sedan avsluta i ugnen vid 100–125 °C med sonden insatt tills måltemperaturen nås. Den låga ugnstemperaturen förhindrar att eftertillagning överskyts. Innertemperatur: **54–58 °C (130–136 °F)** för medium-rare (skandinavisk preferens). Eftertillagning: 3–4 °C.
 
 ## Source recipes
 

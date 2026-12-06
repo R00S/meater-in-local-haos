@@ -14,7 +14,9 @@ Filet mignon (psoas major, small end of the tenderloin) is the leanest and most 
 
 ## Styckesprofil
 
-Filet mignon (*psoas major*, liten ände av filén) är den magraste och möraste biffen i vilket slakteri som helst — med minimalt intramuskulärt fett och utan bindvävsinslag. Pannsearing ger den förtjänad maillardyta utan överkokad risk om värmen och timingen är rätt. Het panna, smör + neutralt fett, hög värme, 2–3 minuter per sida för standardtjocklek (4–5 cm). Innertemperatur: 52–55 °C rare, 55–58 °C medium-rare. Eftertillagning: 3–5 °C — ta av från pannan tidigt.
+Pan searing är oxfiléns mest direkta metod: mycket het panna och bara en aning fett, så att ytan bryns av Maillardreaktionen i kontaktytan i stället för att köttet ligger i fett. Resultatet är en torrare och mer intensiv yta än vid pannstekning, men utan den bastning fettet ger — därför avslutas den ofta med kryddsmör eller glasyr.
+
+Filén behöver ingen tid för mörhet, bara för temperatur, och den är mör redan vid 52–55 °C. Skorpan kan bli klar innan kärnan är det, så håll pannan het men kort: vänd ofta och kontrollera med sond i mitten. När biffen lyfts från pannan stannar värmeöverföringen nästan omedelbart, och avläsningen vid uttag ligger mycket nära serveringstemperaturen.
 
 ## Source recipes
 

@@ -21,6 +21,11 @@ it late, and why the liquid is measured to come part-way up the fish rather than
 Sources come from three traditions here (Korean ×2, Italian, Vietnamese); the Italian source is a
 shallow covered sauce-cook rather than a true submerge-braise, and is recorded as such.
 
+
+## Styckesprofil
+
+Bräsering tillagar makrillen i lite vätska under lock, så att fisken blir klar av värmen från såsen i stället för av strålningsvärme eller vattenbad. Det passar den här fisken av tre skäl: fettet går ut i såsen och smaksätter den, fisken ligger still och faller inte sönder, och salt och syra kan balansera den feta smaken. Håll sjudningen svag och lyft fisken försiktigt.
+
 ## Source recipes
 
 ### 1. Imsun and Emily Miller / Fishful Future — Korean Spicy Braised Mackerel

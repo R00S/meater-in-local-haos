@@ -2,7 +2,7 @@
 type: cut
 slug: spare_ribs
 name: Spare Ribs
-name_sv: Spareribs
+name_sv: Tunna revbensspjäll
 name_da: Revelsben
 category: pork
 meat: pig
@@ -39,9 +39,7 @@ Spare ribs (*revelsben*/*kamben* in Danish; *Spareribs* in German/Austrian; *cos
 
 ## Styckesprofil
 
-Spareribs (*revelsben*/*kamben* danska; *Spareribs* tyska/österrikiska; *costillas* spanska) är de nedre magerevbenen (sternum-angränsande), större och plattare än baby back ribs, med avsevärt mer intramuskulärt fett och bindväv.
-
-De kräver längre tillagningstid än baby back ribs (3–5 timmar låg-och-långsamt). Innertemperatur: **88–95 °C (190–203 °F)** för fall-från-benet. Eftertillagning: försumbar. Sond längs benets riktning in till köttmassan, borta från benet. BBQ-glasering appliceras de sista 15–20 minuterna.
+Tunna revbensspjäll — spareribs — sitter på den bakre delen av bröstkorgen och i buken och är längre och plattare än de tjocka revbenen framtill. De har en hinna på insidan som ska dras av så att kryddan tränger in, och köttet är ojämnt fördelat över benen, vilket gör dem lite knepigare än kamben. De ska tillagas länge på låg, indirekt värme — i ugn eller på grill — tills köttet drar sig tillbaka från benen.
 
 ## Research files by cooking method
 

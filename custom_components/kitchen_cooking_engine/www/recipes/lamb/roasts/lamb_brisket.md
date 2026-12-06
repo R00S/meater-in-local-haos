@@ -39,9 +39,7 @@ Lamb brisket (UK: lamb breast) comes from the belly of the lamb — anatomically
 
 ## Styckesprofil
 
-Lammbrisket (UK: *lamb breast*) är från lammets mage — anatomiskt ekvivalent med fläskbuk, sammansatt av skiktade interkostalsmuskler, revbensben och substansiella intramuskulära och yttre fettdepåer bundna av tät bindväv.
-
-Låg-och-långsam tillagning transformerar snittet: 3–4 timmar i ugn vid 150 °C, eller 7–8 timmar i slow cooker. Innertemperatur: **88–95 °C (190–203 °F)** för fall-från-benet-möra resultat. Eftertillagning: försumbar. Sond in i tjockaste köttmassan, borta från revbenslben. Alternativt: rulla med fyllning och stek i ugn för ett mer presentabelt festsnitt.
+Lammbringa är buken, nedre delen av bröstkorgen, med tunna revben och skiktad muskulatur; i svensk handel säljs den både som tunnbringa och som bringa med ben. Den är fet och bindvävsrik och passar därför bäst för fuktig värme: koka den till dillkött med ättika och dillkronor, eller bräsera långsamt tills köttet faller från revbenen, kring 93 °C. Urbenad kan den fyllas med kryddad färs, rullas och bindas ihop och sedan ugnsstekas som feststek. Mät i den tjockaste muskeldelen, borta från revbenen.
 
 ## Research files by cooking method
 

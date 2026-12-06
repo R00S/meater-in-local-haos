@@ -14,7 +14,7 @@ Bell peppers (*Capsicum annuum*) sautéed in strips or rings are one of the most
 
 ## Styckesprofil
 
-Paprika (*Capsicum annuum*) sauterade i strimlor eller ringar är en av de mest globalt mångsidiga grönsaksberedningarna. Sautera i het olja i 8–12 minuter. Klar när mjuka och lätt gyllenbruna med karameliserade kanter.
+Sauterad paprika i strimlor eller ringar är en av de mest användbara grönsaksberedningarna och finns i kinesisk wok, indisk sabzi, spansk pisto, fransk ratatouille och koreansk bokkeum. Det saftiga fruktköttet mjuknar snabbt i het, oljad panna; vid 180–200 °C kontaktvärme karamelliserar snittytorna medan insidan förblir krispig till mjuk beroende på tid. Måltemperaturen för en mjuk men intakt sautering är 80–88 °C: vid 80–82 °C är strimlorna krispiga med lite tuggmotstånd, vid 85–88 °C helt mjuka men formhållna. Mät horisontellt i den tjockaste delen av en strimla eller i väggen på en halverad paprika; eftervärmen är försumbar tack vare vattenhalten.
 
 ## Source recipes
 

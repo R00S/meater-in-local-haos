@@ -15,9 +15,7 @@ Salmon fillet on the grill is exposed to intense radiant and convective heat fro
 
 ## Styckesprofil
 
-Laxfilé på grillen exponeras för intensiv strålnings- och konvektionsvärme underifrån; om skinnet är på fungerar det som ett skyddande buffertlager mellan den direkta flamman och det känsliga köttet. Fettinnehållet — särskilt högt i odlad atlantlax — orsakar uppflammor när det smälter och droppar på heta kolar eller brännarelement, varför värmehantering är kritisk. Vild lax (sockeye, chinook) är magrare och mer förlåtande mot måttlig värme men känsligare mot överkokning.
-
-Den viktigaste strukturella utmaningen vid grillning av lax är övergången från fasta, råa myotomer till den karakteristiska fjälliga texturen: detta sker snabbt ovanför 60 °C, varför koktiden är smal mellan underkokad och överkokad. Eftertillagning: 2–3 °C från en glödhet grillyta. Skinnsidan-ned-tillagning ger en buffert och tillåter visuell övervakning (den genomskinlighetslinjen som rör sig uppåt i filén). Innertemperatur: 52–60 °C beroende på preferens.
+På grillen träffas laxfilén av intensiv strålnings- och konvektionsvärme underifrån, och om skinnet sitter kvar fungerar det som en buffert mellan glöden och det känsliga köttet. Odlad atlantlax är fet, och fett som smälter och droppar på glöden ger uppflammor, så lägg filén med skinnsidan nedåt och håll värmen under kontroll. Vild lax som sockeye och chinook är magrare, tål måttlig värme bättre men torkar lättare ut. Det kritiska är övergången från rå och fast till flagig, för den sker snabbt — eftervärmen från en glödhet grillyta är 2–3 °C, så ta av filén innan den är helt klar. Följ den ljusa linjen som rör sig uppåt i filén: när den når mitten är fisken klar. Sonden sätts i den tjockaste delen.
 
 ## Source recipes
 

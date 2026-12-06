@@ -2,7 +2,7 @@
 type: cut
 slug: round_roast
 name: Round Roast
-name_sv: Rundstek
+name_sv: Nötstek
 name_da: Lårsteg
 category: beef
 meat: cow
@@ -79,7 +79,7 @@ slow cooker.
 
 ## Styckesprofil
 
-"Rundbitsstek" är ett generiskt begrepp för ugnstek skärd från rundbotten — nötdjurets bakkvartersprimerområde. Det är en mager, tät muskelgrupp med lite intramuskulärt fett; hårt arbete under djurets hela liv ger tät fiberstruktur. Överkokad rundbitsteks torkar ut snabbt. Tillagning till rare eller medium-rare (54–60 °C) med omvänd searing (låg ugn, hög avslutningsvärme) ger bäst resultat. Eftertillagning är 3–5 °C beroende på stekets storlek.
+Nötstek är samlingsnamnet i svensk butik för en stek ur baklåret — oftast innanlår, ytterlår, rulle eller fransyska, ibland rostbiff — och den svenska motsvarigheten till amerikansk *round roast*, som kan tas ur vilken av baklårets magra detaljer som helst. Den som vill ha en mörare bit frågar efter rostbiff eller rostas, som sitter strax ovanför. Musklerna är hårt arbetade med lite insprängt fett och tät, jämn fiberstruktur, vilket gör dem lättlagade men känsliga: mellan 54 och 65 °C är köttet saftigt och skärbart, medan det blir torrt och kritigt om det går längre. Tillaga därför vid låg temperatur och skär alltid tvärs över fibrerna. Eftervärmen är måttlig, omkring 5 °C beroende på stekens storlek.
 
 ## Research files by cooking method
 

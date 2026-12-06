@@ -61,7 +61,7 @@ The beef tenderloin (psoas major) runs along the interior of the spine and does 
 
 ## Styckesprofil
 
-Nötfilé (*psoas major*) löper längs ryggradens insida och utför minimalt arbete under djurets liv — det är den muskel som minst belastas i hela kroppen, vilket är anledningen till dess exceptionella mörhet. Hel nötfilé är en avlång, konisk muskel som väger 2–3 kg; den delas vanligtvis i tre delar: huvud (tjock ände), mittbiten och svansen (smalaste delen). Filén saknar i stort sett kollagen men har lite intramuskulärt fett — precis tillräckligt för att hålla den mör under en snabb ugnsstekning. Drar man den till för hög temperatur uttorkar den snabbt. Laga den till 52–55 °C (rare) eller 55–58 °C (medium-rare) för bästa resultat. Eftertillagning är märkbar (3–5 °C) och måste beaktas.
+Oxfilén sitter på insidan av ryggraden och är den muskel som arbetar minst i djuret, vilket gör den till den möraste och mest eftertraktade detaljen. En hel oxfilé delas i tre delar — huvudet (den tjocka änden), mittpartiet som kallas filéns hjärta eller Chateaubriand, och den smala biten som blir filet mignon — och ett oxfiléstek görs på hela filén, på mittpartiet eller på den tjocka änden, ofta nätat så att det håller ihop. Filén är mycket mager med liten marmorering, och fönstret mellan rosa och torrt är kort: värmen måste komma jämnt och sakta, och en snabb bryning före eller efter ugnen ger den stekyta som det magra ytskiktet inte klarar själv. Dra steken vid 49–52 °C för rare eller 52–57 °C för medium-rare, och räkna med en eftervärmning på omkring 6 °C i en hel stek — den koncentrerade magra massan håller kvar värmen i flera minuter.
 
 ## Research files by cooking method
 

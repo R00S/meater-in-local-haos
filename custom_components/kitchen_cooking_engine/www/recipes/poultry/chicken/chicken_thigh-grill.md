@@ -30,9 +30,9 @@ Target internal temperature: **165 °F (74 °C)** minimum — **170 °F (77 °C)
 
 ## Styckesprofil
 
-Kycklinglår är det ideala grillningssnittet: deras högre fettinnehåll innebär att de förblir fuktiga även över hög, direkt värme och är avsevärt mer förlåtande än bröst vid lätt överkokning.
+Grillning ger torr hög värme och en brynt yta. För den här detaljen betyder det att det mörka köttet har fett och bindväv som tål lite mer värme, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
 
-Grilla benbibehållna skinnklädda lår vid medel-hög värme, 6–8 minuter per sida. Innertemperatur: **74 °C (165 °F)** USDA-minimum. Eftertillagning: 2–3 °C. Sond längsmed lårets tjockaste del, borta från femurbenet. Vila 5 minuter täckt.
+Vänd ofta och lägg över på indirekt värme om ytan får färg först. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

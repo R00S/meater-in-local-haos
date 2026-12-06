@@ -2,7 +2,7 @@
 type: cut
 slug: duck_leg_confit
 name: Duck Leg Confit
-name_sv: Andlår confit
+name_sv: Anklår confit
 name_da: Confiteret andelår
 category: poultry
 meat: duck
@@ -45,7 +45,7 @@ Duck leg confit (_confit de canard_) refers specifically to the bone-in, skin-on
 
 ## Styckesprofil
 
-Anklägg confit (*confit de canard*) avser specifikt anklägg med ben och skinn (lår + trumpinne, känd som *maryland*-snittet i Australien) tillagad med den traditionella franska confit-metoden. Innertemperatur: 82–85 °C. Confit-beredda anklägg är sedan krispiga i het panna eller ugn vid 220 °C i 15 minuter för knaprig skinnyta.
+Anklår confit är det klassiska franska sättet att ta vara på ankans ben: först en torr saltning, sedan lång och långsam tillagning helt täckt av smält ankfett. Låret är ett hårt arbetat, bindvävsrikt snitt som aldrig blir mört av snabb värme — i fettbadet bryts bindväven ner under flera timmar, och fettet gör att köttet inte torkar. Efteråt är skinnet mjukt och fett, och det krispas i het ugn eller panna strax före servering. Måltemperatur i appen är 88 °C, mätt i lårets tjockaste muskel och inte i fettfickan. I svensk butik säljs confiterade anklår färdiga på burk eller i glas, och de behöver bara värmas och krispas.
 
 ## Research files by cooking method
 

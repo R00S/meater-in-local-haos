@@ -28,6 +28,10 @@ gives us technique and ingredient ratios but **no measurement at all**. The 71 �
 ground-meat target used by this cut therefore comes from the USDA rule and from the two
 North American records in the `oven_bake` and `grill` leaves, not from these pages.
 
+## Styckesprofil
+
+Älgfärs i panna steks på medelhög värme i smör, gärna i omgångar så att temperaturen hålls uppe. Blanda in bindemedel och lite fett i smeten, rör inte förrän biffen släpper och vänd en gång. Färsen ska vara genomstekt; mager viltfärs blir torr om den står kvar.
+
 ## Source recipes
 
 ### 1. ICA (Sweden) — Älgfärspannbiff i gräddsås med ostronskivling

@@ -17,9 +17,9 @@ Flank steak is a lean, flat, long-fibred abdominal muscle with almost no intramu
 
 ## Styckesprofil
 
-Flank steak är en mager, platt, långfibrig bukmuskel med nästan inget intramuskulärt fett. Sous vide lämpar sig särskilt väl för flank eftersom den förlängda tiden i vattenbadet vid en exakt temperatur varsamt relaxar de grova, parallella muskelfibrerna utan risken för ytöverkokning som plågar detta snitt på en grill eller i en panna.
+Sous vide passar flanksteken av en annan anledning än de marmorerade biffarna: här är vinsten inte jämn tillagning från kant till kant, utan tid. Vid exakt temperatur mjuknar de grova, parallella fibrerna under en till tre timmar utan att ytan hinner bli överkokt, vilket är precis vad som annars händer på grill och i panna.
 
-Till skillnad från välmarmorerade snitt där sous vide:s fördel primärt handlar om jämn tillagning från kant till kant, är det för flank steak det tidsaktiverade fiberrelaxationen som är det huvudsakliga värdet — att hålla vid måltemperaturen i en till tre timmar ger ett märkbart mörare resultat än en snabb searing-metod. Eftersom påsen är förseglad sker ingen fuktförlust under badet. Den efterföljande searingen är kort och tjänar bara till att utveckla en skorpa; kärntemperaturen vid det här laget är redan vid målet, så eftertillagning är försumbar. Skär alltid tvärs mot fibern efter badet och searing. Innertemperatur: 52–57 °C medium-rare.
+I det förseglade påset avdunstar ingenting, så steken behåller sin saft. Efter badet behövs bara en kort, hård bryning för färg och smak — kärnan är redan vid mål och eftervärmningen är försumbar. Skiva alltid tunt tvärs över fibern, även efter sous vide.
 
 ## Source recipes
 

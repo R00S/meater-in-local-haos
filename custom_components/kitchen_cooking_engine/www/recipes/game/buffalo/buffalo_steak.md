@@ -65,9 +65,7 @@ Water buffalo steak is cut from the same primal positions as beef (loin, rib, ru
 
 ## Styckesprofil
 
-> **Kontextanmärkning**: I detta projekt avser *buffalo* **vattenbuffel** (*Bubalus bubalis* — carabao på Filippinerna, bhaisa i Indien) snarare än amerikansk bison. Vattenbuffel är det mest ätna stora idisslaren i Asien med mycket stor produktion i Indien, Kina, Pakistan, Filippinerna och Vietnam.
-
-Köttet (*carabeef*) är magert, mörkrött och fast, med en smak liknande magert nötkött men något sötare och med lägre fettinnehåll. Det används i alla kulinariska tillämpningar som nötkött — bräsering, ugnsstekning, grillning, pannstekning — men kräver kortare tillagningstider på grund av magreten. Innertemperatur: **60–65 °C** (medium till genomstekt). Eftertillagning: 3–4 °C.
+Buffelbiff skärs av rygg och bakdel från vattenbuffel och påminner om magert nötkött: mörkt, fast och sparsamt fettat, men något sötare i smaken. Eftersom fettet är så sparsamt går köttet snabbt från rosa till torrt, så det ska stekas eller grillas snabbt på hög värme och dras tidigt. Sonden sätts i den tjockaste muskeldelen borta från ben, och eftervärmningen är omkring 3 °C — låt biffen vila innan den skivas. Bräserade delar av samma djur blir däremot möra först långt över biffgraderna.
 
 ## Research files by cooking method
 

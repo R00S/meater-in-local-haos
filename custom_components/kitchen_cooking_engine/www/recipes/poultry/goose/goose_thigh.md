@@ -79,22 +79,11 @@ durch**, which brackets both registry bands and justifies recommending the upper
 
 ## Styckesprofil
 
-Gåslår (*Gåseoverlår*; *Gänseschenkel*; *cuisse d'oie*; *gęsie nogi*) är den övre delen av benet —
-*biceps femoris*, *semitendinosus*, *semimembranosus* och *gracilis* kring lårbenet. Det är
-betydligt fetare och mörkare än kyckling- och kalkonlår: gåsens fett är rikare på oljesyra, vilket
-ger en silkeslenare textur när det renderar, och fettlagret under skinnet är det som gör att låret
-tål en lång ugnstillagning utan att torka.
+Gåslår är den övre delen av benet — musklerna kring lårbenet — och det fetaste och mörkaste partiet på gåsen. Fettet under skinnet är rikare på oljesyra än kycklingens och kalkonens, vilket ger en silkigare textur när det renderar, och det är just fettlagret som gör att låret tål en lång ugnstillagning utan att torka.
 
-Åtta hämtade recept i de två bladen ger samma svar: gåslåret är klart vid **75–85 °C**, och **80
-°C** är siffran tre oberoende tyska källor anger. Det ligger 6 °C över USDA:s minimitemperatur för
-fågel (74 °C) och är avsiktligt: vid 74 °C är köttet säkert men segt och skinnet har inte renderat
-färdigt; vid 80 °C har bindväven blivit gelé och låret släpper från benet. Dra därför vid
-**77 °C** och räkna med 3–4 °C eftertillagning, eller gå till 80 °C om du vill ha det
-genomstekt och skinet knaprigt. Vila 10–15 minuter.
+De hämtade recepten i de två bladen pekar åt samma håll: gåslåret behöver mer värme än fågel i allmänhet, eftersom bindväven först då blir gelé och låret släpper från benet. Filen räknar därför med två nivåer — den lägre där köttet är färdigt men fortfarande segt, och den högre där skinnet har renderat och köttet mört. Dra i den övre delen av spannet och räkna med eftervärmning, eller gå hela vägen om du vill ha skinnet knaprigt. Vila tio till femton minuter före servering.
 
-**Metodskillnad:** bräserat lår (150–180 °C i Bräter, 1–1,5 timme, gärna med vin eller fond) ger
-såsen på köpet; ugnsrostade lår (150–200 °C på bädd av frukt eller ben, 2,5–3 timmar, eller
-kortare med grill-final) kräver i stället att skinnet prickas, torkas och saltas före rostning.
+**Metodskillnad:** bräserat lår i Bräter med vin eller fond ger såsen på köpet; ugnsrostade lår på bädd av frukt eller ben kräver i stället att skinnet prickas, torkas och saltas före rostning.
 
 ## Research files by cooking method
 

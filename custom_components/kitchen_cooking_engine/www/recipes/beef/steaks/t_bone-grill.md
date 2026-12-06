@@ -17,9 +17,7 @@ Grill marks are primarily decorative; the even Maillard crust achieved by full s
 
 ## Styckesprofil
 
-Grillning av T-bone på gassgrill kräver hantering av tvåmuskelgeometrin och det isolerande benet. Standardtekniken är en het tvåzonsinställning: sear över direkt hög värme (250–280 °C) i 2–3 minuter per sida för att utveckla skorpan på båda ytorna, flytta sedan till den indirekta zonen (lock stängt, 150–180 °C) för att föra stryplånet till måltemperaturen utan att överkoka filén.
-
-Att rotera biffen på benets kant under den indirekta fasen är ett argentinskt *parrilla*-knep som låter benet leda värme till det innersta köttet utan direkt flamkontakt. Grillränder är primärt dekorativa; den jämna Maillard-skorpan från en gjutjärnspanna kan inte replikeras på grillgallret, men den öppna flamröksmaken kompenserar mer än väl. Håll koll på uppflammor från fettet. MEATER-sond i stryplånssidan, borta från benet. Eftertillagning: 4–5 °C från en het gassgrill. Innertemperatur: 54–57 °C (striploin).
+På gasolgrill kräver T-bensteken att man hanterar både tvåmuskelgeometrin och det isolerande benet. Standardmetoden är två zoner: först bryning över direkt hög värme (250–280 °C) i 2–3 minuter per sida, sedan indirekt värme med locket stängt (150–180 °C) tills ryggbiffen når måltemperaturen utan att filén hinner torka ut. Att resa steken på benkanten under den indirekta fasen är ett argentinskt knep som låter benet leda värme in i det innersta köttet utan direkt flamma. Grillränder är mest dekoration — den jämna ytan från en gjutjärnspanna går inte att få på ett galler, men röksmaken väger upp. Håll koll på uppflammor från fettkanterna, mät i ryggbiffen och räkna med 4–5 °C eftervärmning.
 
 ## Source recipes
 

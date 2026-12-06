@@ -56,7 +56,7 @@ Pacific halibut (*Hippoglossus stenolepis*) and Atlantic halibut (*Hippoglossus 
 
 ## Styckesprofil
 
-Hellefisk (*Hippoglossus stenolepis*, Stillahavshellefisk; *Hippoglossus hippoglossus*, Atlantisk hellefisk) är de största flatfiskarna; fileten — skärd från de köttstarka övre eller undre sidorna av fisken — är tjock, fast, klart vit och mager med stora, täta muskelknippen. Det är ett av de absolut renaste, mest delikata vitköttade fiskarterna. Pannsearing ger bäst resultat: het panna, smör, 3–4 minuter per sida. Innertemperatur: 58–60 °C.
+Hälleflundra (*Hippoglossus hippoglossus* i Atlanten, *Hippoglossus stenolepis* i Stilla havet) är den största flatfisken, och filén skärs från de köttiga sidorna: tjock, fast, klart vit och mager med stora, täta muskelknippen. Det är en av de renaste och finaste vitfiskarna i disken, och i Sverige säljs den färsk som skivor eller portionsbitar och rökt som en uppskattad delikat. Pannsearing passar: het panna, smör och några minuter per sida ger gyllenbrun yta medan den tjocka mitten förblir saftig. Filén är fast och faller inte sönder, men den blir torr om den får gå för långt — den är klar när köttet precis släpper i stora flagor. Sonden sticks in från sidan till mitten av den tjockaste delen.
 
 ## Research files by cooking method
 

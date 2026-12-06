@@ -14,7 +14,7 @@ Corn on the cob (*Zea mays*) oven-roasted in its husk, or stripped and oven-roas
 
 ## Styckesprofil
 
-Majs på kolven (*Zea mays*) ugnsrostad i sina skal, eller skalad och ugnsrostad vid hög värme, ger ett varsamt resultat än grillning men koncentrerar fortfarande de naturliga sockerarterna. Ugn vid 200–220 °C i 20–25 minuter. Klar när kärnorna är lätt gyllenbruna.
+Ugnsrostad majskolv ger ett mildare resultat än grillning men koncentrerar ändå sockret när fukten dunstar. Vid 200–220 °C tar en skalad kolv 25–30 minuter på en plåt, och de yttre kärnraderna får färg medan kolven blir genomvarm. Rostas kolven i blasten blir det i stället en ångningseffekt: kärnorna håller sig saftiga och blir jämnt genomvärmda till 90–96 °C på 30–35 minuter. Dra kolven vid 88–92 °C oavsett variant, och för in sonden genom kärnraderna in i kolvens kärna mitt på kolven.
 
 ## Source recipes
 

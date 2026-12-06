@@ -41,7 +41,7 @@ Quail — primarily Japanese quail (*Coturnix japonica*, the main farmed species
 
 ## Styckesprofil
 
-Vaktel — främst japansk vaktel (*Coturnix japonica*, huvudsaklig odlad art globalt) och europeisk vaktel (*Coturnix coturnix*) — är en liten, smakrik fågel på 100–200 g hel, serveras en till två per person. Köttet är mörkt, smakfullt och lite viltigt, med fetthalt och textur jämförbar med en liten kyckling. Benen är tunna och enkla att tugga igenom, varför fåglarna klassiskt serveras hela (fjärilsöppnade eller intakta). USDA-säker temperatur är 74 °C (165 °F) liksom för övrig fjäderfä. Vaktel rostas i ugn (*caille rôtie*), grillas, steks i panna och röks — kinesisk wok-rökning och te-rökning (*茶熏鹌鹑*) är klassiska bankettberedningar som är direkt parallella med skandinavisk röklåde-rökning (abu-röken). Kina är världens största producent. Sond placeras i tjockaste delen av bröstet, fri från bröstbenet.
+Vaktel är en liten fågel på 100–200 gram som serveras en eller två per person, och köttet är mörkt, smakrikt och lätt viltigt. Benen är tunna och går att tugga igenom, så fågeln serveras hel — grillad, ugnsrostad eller fjärilsöppnad i panna — och tillagningstiden räknas i minuter snarare än timmar. Eftersom fågeln är så liten stiger temperaturen snabbt; mät i bröstet och var beredd att ta ut den tidigt. Måltemperatur i appen är 74 °C. I svensk handel säljs vaktel fryst, oftast hel och rensad.
 
 ## Research files by cooking method
 

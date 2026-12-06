@@ -14,7 +14,7 @@ Eggplant (*Solanum melongena*) in the air fryer follows the same principle as ov
 
 ## Styckesprofil
 
-Aubergine (*Solanum melongena*) i airfryern följer samma princip som ugnsstekning men i en mindre, snabbare miljö: konvektionsvärmen vid 200–210 °C dehydrerar svampstrukturen på 12–15 minuter. Skiv i 2 cm skivor, olja, krydda. Klar när gyllenbrun och mjuk.
+Airfryern följer samma princip som ugnsrostning men i en mindre och snabbare kammare: vid 200–210 °C torkar den varma luften ytan snabbt och ger färg på 15–20 minuter i stället för 25–30. Metoden passar särskilt bra för skivor, tärningar och halvor, eftersom luften når alla ytor samtidigt och du slipper vända. Det stora hotet är trängsel — bitarna måste ha luft mellan sig, annars ångar de i stället för att rostas. Innertemperaturen ska vara 82–88 °C, då fruktköttet är mjukt och silkeslent; sätt sonden i den tjockaste delen före tillagningen.
 
 ## Source recipes
 

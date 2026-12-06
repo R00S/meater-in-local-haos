@@ -35,6 +35,10 @@ No fetched source in this leaf publishes an internal temperature. Times range fr
 minutes once the fish goes in, with visual cues ("flaky", "tender", "cooked") doing the work of a
 thermometer.
 
+## Styckesprofil
+
+Kummel i en sjudande sås är klassiskt i Baskien och Portugal: filéerna läggs i en sås av vitlök, olja och vitt vin (eller tomatsås) och får dra några minuter utan att koka. Fisken är klar när flagorna blir vita och släpper, och såsen tar smak av fisken.
+
 ## Source recipes
 
 ### 1. Hake in Green Sauce (Merluza en salsa verde) — Alba Luna Meyer

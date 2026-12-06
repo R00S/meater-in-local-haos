@@ -33,9 +33,7 @@ Leg of lamb is the quintessential festive roast throughout the Mediterranean, Mi
 
 ## Styckesprofil
 
-Lammben är den quintessentiella festrostningen i Medelhavsregionen, Mellanöstern, Brittiska öarna, Australien och Nya Zeeland. Ett lammbenstek med ben väger typiskt 2–3 kg och rostas vid 160–175 °C med en vitlöks-örtmarinad, antingen till medium-rosa (brittisk/australisk) eller genomstekt (mellanösternsk/sydasiatisk preferens).
-
-Innertemperatur: **57–65 °C (135–149 °F)** för medium-rare till medium; **70–74 °C** för genomstekt. Eftertillagning: 4–6 °C. Sond in i tjockaste köttmassan (lårens kärna), borta från lårbenet. Vila täckt 15–20 minuter.
+Påskens lammstek görs helst i ugn: krydda den med rosmarin, vitlök och salt, stick in vitlöksklyftor om du vill och låt den steka på måttlig värme tills kärnan är rosa. Mät i den tjockaste muskeldelen, borta från benet, och dra steken i tid — en stek av den här storleken fortsätter att stiga flera grader efter att den lämnat ugnen. Låt den vila täckt i minst en kvart innan den skivas, så att saften stannar i köttet. Skyn späds med fond till en sås.
 
 ## Source recipes
 

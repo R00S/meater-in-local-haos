@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.10.3.3 · Home Assistant 2024.1.0+
+> **Version:** 0.10.8.0 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -25,6 +25,7 @@
 5. [MEATER Probe Cooking](#5-meater-probe-cooking)
    - 5.1 [Starting a Cook](#51-starting-a-cook)
    - 5.2 [Selecting Protein, Cut, and Doneness](#52-selecting-protein-cut-and-doneness)
+   - 5.2.1 [Ordering the cuts by a cuisine](#521-ordering-the-cuts-by-a-cuisine)
    - 5.3 [Temperature Data Sources](#53-temperature-data-sources)
    - 5.4 [Custom Temperature Cook](#54-custom-temperature-cook)
    - 5.5 [Monitoring an Active Cook](#55-monitoring-an-active-cook)
@@ -42,6 +43,7 @@
    - 7.1 [Setting Up an AI Agent](#71-setting-up-an-ai-agent)
    - 7.2 [Selecting Ingredients](#72-selecting-ingredients)
    - 7.3 [Choosing a Cooking Style](#73-choosing-a-cooking-style)
+   - 7.3.1 [Cut, dish and already-researched shortcuts](#731-cut-dish-and-already-researched-shortcuts)
    - 7.4 [Reading AI Recipe Suggestions](#74-reading-ai-recipe-suggestions)
    - 7.5 [Starting an AI Recipe Cook](#75-starting-an-ai-recipe-cook)
 8. [Recipe Cook Flow](#8-recipe-cook-flow)
@@ -100,7 +102,29 @@ generation, which uses whichever conversation agent you have configured in Home 
 
 ## 2. Installation
 
-### Via HACS (recommended)
+### Via the Marketplace (Home Assistant 2026.11 and newer, recommended)
+
+[![Open your Home Assistant instance and open a repository in the Marketplace.](https://my.home-assistant.io/badges/marketplace_repository.svg)](https://my.home-assistant.io/redirect/marketplace_repository/?owner=R00S&repository=meater-in-local-haos&category=integration)
+
+If the badge does not open the repository because your Marketplace does not list it yet, use **Add from link** below, then select **Install**.
+
+1. Go to **Settings → Marketplace**. The first time, accept the community-content notice.
+2. Search for **Kitchen Cooking Engine** and select **Install** if it is listed.
+3. If it is not listed, select **Add from link** in the upper-right corner, enter
+   `https://github.com/R00S/meater-in-local-haos`, and select **Add**. This needs a GitHub
+   connection; the Marketplace walks you through GitHub device sign-in the first time.
+4. Open the **Kitchen Cooking Engine** repository and select **Install**.
+5. When Home Assistant can load the integration immediately, its setup page opens. Otherwise
+   restart Home Assistant — a repair under **Settings → System → Repairs** offers to do it —
+   then go to **Settings → Devices & Services → Add Integration**.
+
+Updates appear under **Settings → Updates**. Restart Home Assistant after installing one.
+
+### Via HACS (Home Assistant 2026.10 and older)
+
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=R00S&repository=meater-in-local-haos&category=integration)
+
+Home Assistant 2026.11 replaced HACS with the built-in Marketplace. On 2026.10 and older:
 
 1. In HACS, go to **Integrations** → **⋮ menu** → **Custom repositories**.
 2. Add `https://github.com/R00S/meater-in-local-haos` with category **Integration**.
@@ -115,8 +139,8 @@ generation, which uses whichever conversation agent you have configured in Home 
 
 ### First run
 
-After restarting, go to **Settings → Devices & Services → Add Integration** and search for
-**Kitchen Cooking Engine**. Add at least one appliance (see [Section 3](#3-adding-appliances-first-time-setup)).
+After the integration is installed (and Home Assistant restarted, if it asked for one), go to
+**Settings → Devices & Services → Add Integration** and search for **Kitchen Cooking Engine**. Add at least one appliance (see [Section 3](#3-adding-appliances-first-time-setup)).
 
 The panel is automatically registered in the HA sidebar as **Kitchen Cooking Engine**.
 The JS resource is also auto-registered as a Lovelace module, so you can embed the panel
@@ -145,13 +169,13 @@ Select **Temperature Probe** when you have any wireless meat thermometer whose s
 | Probe / Brand | How it connects to HA | Tip entity (enter this) | Ambient entity | Battery entity |
 |--------------|----------------------|------------------------|----------------|----------------|
 | **MEATER / MEATER+** | [MEATER](https://www.home-assistant.io/integrations/meater/) integration (cloud) | `sensor.*_internal` | `sensor.*_ambient` | ❌ |
-| **MEATER / MEATER+ (local BLE)** | [homeassistant-meater](https://github.com/Emkraan/homeassistant-meater) HACS (local BLE) | `sensor.*_tip_temp` | `sensor.*_ambient_temp` | ✅ `sensor.*_battery` |
+| **MEATER / MEATER+ (local BLE)** | [homeassistant-meater](https://github.com/Emkraan/homeassistant-meater) Marketplace/HACS (local BLE) | `sensor.*_tip_temp` | `sensor.*_ambient_temp` | ✅ `sensor.*_battery` |
 | **INKBIRD IBT-2X / 4XS / 6XS** | [INKBIRD](https://www.home-assistant.io/integrations/inkbird/) integration (local BLE) | `sensor.*_probe_1` … `_probe_N` | ❌ | ⚠️ model-dependent |
 | **Rubicson / ToGrill OEM rebrands** | [ToGrill](https://www.home-assistant.io/integrations/togrill/) integration (local BLE) | `sensor.*_temperature` | ❌ | ✅ `sensor.*_battery` |
 | **Govee H5191 / 5181–5198** | [Govee BLE](https://www.home-assistant.io/integrations/govee_ble/) integration (local BLE) | `sensor.*_probe_N_temperature` | ❌ | ✅ |
 | **ThermoWorks Smoke** | [ThermoWorks Smoke](https://www.home-assistant.io/integrations/thermoworks_smoke/) (WiFi, °F only) | `sensor.*_probe_1/2` | ❌ | ❌ |
 | **ThermoPro TempSpike (TP960 / TP962 / TP970)** | [ThermoPro](https://www.home-assistant.io/integrations/thermopro/) integration (local BLE) | `sensor.*_temperature` — check HA device page after discovery | ❌ | ✅ |
-| **Combustion Inc** | [homeassistant-combustion](https://github.com/legrego/homeassistant-combustion) HACS (local BLE) | `sensor.*_core_temperature` | `sensor.*_ambient_temperature` | ❌ binary |
+| **Combustion Inc** | [homeassistant-combustion](https://github.com/legrego/homeassistant-combustion) Marketplace/HACS (local BLE) | `sensor.*_core_temperature` | `sensor.*_ambient_temperature` | ❌ binary |
 | **iGrill / Weber Pulse** | [esphome-igrill](https://github.com/bendikwa/esphome-igrill) via ESP32 | `sensor.*_temp_probe_1` … `_4` | ❌ | ✅ `sensor.*_battery` |
 | **Unbranded / generic BLE probes** | ESPHome `ble_client` via ESP32 | Custom sensor name | Custom sensor name | Optional |
 
@@ -264,10 +288,10 @@ The setup form has five steps:
 |----------|---------|
 | Beef | Steak, roast, brisket |
 | Pork | Chop, tenderloin, shoulder |
-| Poultry | Chicken, turkey, duck, quail |
+| Poultry | Chicken, turkey, duck, quail, pheasant |
 | Fish | Salmon, tuna, white fish (cod, haddock, perch, pike, pikeperch, arctic char, whitefish, flounder, plaice, pollock, turbot, sole, redfish, monkfish, gilt head bream, and more), oily fish (herring, Baltic herring, mackerel, eel), shellfish (langoustine, scallops, shrimp) |
 | Lamb | Rack, leg, shoulder |
-| Game | Venison, wild boar, bison |
+| Game | Venison, roe deer, wild boar, bison |
 | Vegetables | Root veg, green veg, alliums |
 
 There is also **🎯 Custom Temperature Cook** (see [Section 5.4](#54-custom-temperature-cook)).
@@ -289,7 +313,7 @@ from USDA or Livsmedelsverket data depending on your data source setting.
 
 ⚠️ Doneness values shown for beef steaks as an example. Each cut has its own calibrated
 ranges from the selected data source. A cut only offers the doneness levels its research
-file defines, and **55 of the 186 cuts define a single one** — mackerel is Well-Done only,
+file defines, and **57 of the 192 cuts define a single one** — mackerel is Well-Done only,
 shanks and brisket are Pulled only — so the selector shows just that one button. Where a cut
 offers several, the level its research file marks as preferred is preselected and carries
 the ⭐. The ranges are not comparable across cuts: 63 °C is Well-Done for mackerel and
@@ -322,6 +346,13 @@ The methods offered for a given cut are limited to those listed in that cut's re
 so most cuts show only a handful of the rows above.
 
 After selecting all five, a **Review and Start** summary appears. Confirm to begin monitoring.
+
+### 5.2.1 Ordering the cuts by a cuisine
+
+Above the cut buttons there is an optional **Order the cuts by a cuisine** selector. Pick
+*Svensk* and the cuts are re-ordered by what that kitchen actually cooks — the cuisine's
+signature proteins first — with the cuisine's own description underneath. With no cuisine
+selected the catalogue order is untouched, and nothing about the steps changes.
 
 ### 5.3 Temperature Data Sources
 
@@ -374,6 +405,13 @@ Once a cook is started:
 - **ETA** — dynamically recalculated based on the temperature curve.
 - **🏠** — minimise to welcome screen (cook keeps running in the background).
 - **⏹** — stop the cook without completing or saving.
+
+**Surviving a Home Assistant restart**
+
+An active probe cook is restored when Home Assistant restarts: the session, start time,
+target, notes, temperature history and a running rest timer all come back. Home Assistant
+saves this data at shutdown and every 15 minutes, so a graceful restart resumes exactly,
+while a hard crash can lose up to 15 minutes of session timing.
 
 **Adjust Temperature on the Fly**
 
@@ -470,6 +508,14 @@ appears immediately below the cut selector — before you choose a doneness leve
 its connective-tissue and fat content, why the selected cooking method suits it, and what
 internal temperature behaviour to expect.
 
+**🌍 Common in these cuisines** — up to six cuisine chips under the profile text. A cuisine
+appears when its own protein research names this cut, or lists the cut's protein group
+(beef, pork, poultry, fish, lamb, game) as a signature or bulk ingredient. A row whose
+research note names the cut ranks first, then the cut-specific match, then the protein
+group; grade and rating break the remaining ties. Nothing is hand-mapped: the join runs on
+the cuisine data the generator already emits, so a cuisine appears only because its file
+says so, and cuisines without a match are simply not shown.
+
 **📄 Cut Overview** — a toggle button that opens the cut's overview research file. After
 opening, the file's **description paragraph** is shown, followed by a list of **individual
 recipe titles** as clickable buttons. Tapping a recipe title opens just that recipe in a
@@ -527,15 +573,19 @@ cut-type heading, cut, doneness option, and cooking method:
 
 | Element | Localization source |
 |---------|---------------------|
-| Category, meat, and cut-type names | Built-in language maps in the frontend generator |
+| Category, meat, and cut-type names | `catalog_metadata.json` (labels, icons and colours only — no cooking data) |
 | Cut names | `name_sv:` / `name_da:` fields in the cut's `<!-- KCE:CUT … -->` tag |
-| Doneness names | Built-in global language maps in the frontend generator |
+| Doneness names | Swedish names and bands in the cut files; Danish display names in `catalog_metadata.json` |
 | UI labels (headings, buttons, messages) | Loaded from `i18n/<language>.json` |
 | Swedish cut-profile body text | `## Styckesprofil` in the cut overview (falls back to English if absent) |
 | Danish cut-profile body text | English fallback until Danish profile content is added |
 | Method descriptions | Localized profile section when available, otherwise English |
 
-As of v0.10.2.11, **all 186 MEATER+ cut overview files** carry a `## Styckesprofil` section, so Swedish users see a Swedish cut description for every cut. Method files fall back to English where no `## Styckesprofil` has been added yet.
+As of v0.10.7.4, **all 193 MEATER+ cut overview files** carry a `## Styckesprofil` section, so Swedish users see a Swedish cut description for every cut. Method files fall back to English where no `## Styckesprofil` has been added yet.
+
+Every live category, meat group and cut-type heading carries a Swedish name, including the
+game species (Vilt → Älg, Rådjur, Vildsvin …), so a Swedish tree never shows an English
+group heading above a Swedish cut name.
 
 Any cut without a localized name field falls back to its English name.
 
@@ -545,6 +595,8 @@ no separate Python table needs editing. Each file carries a `<!-- KCE:CUT … --
 describes its position in the meat hierarchy, cooking temperatures, and supported methods.
 A `## Cut profile` body section provides the English cut description; a sibling
 `## Styckesprofil` section provides the Swedish translation shown when the UI is set to Svenska.
+The panel JavaScript itself is generated from these files when Home Assistant starts (and by the
+release workflow), so it is a build artifact and is not stored in the repository.
 
 At release time the **create-test-release** GitHub Actions workflow automatically runs
 `generate_frontend_data.py`, which scans the recipe library and bakes `RECIPE_INDEX`,
@@ -608,6 +660,21 @@ Recipe Builder's suggestions stage.
 Tap the back button on the suggestions screen to return to the MEATER cut selection.
 
 ---
+
+### 5.9.1 Occasions and related cuts on the cut card
+
+Under the cuisine chips the card lists **other cuts from these cuisines** — the cuts those same
+kitchens actually cook. Each one opens that cut's own research overview, so you can read before
+you switch. When a cuisine keeps a fixed-date occasion and today is inside its window the card
+also shows it — *Midsommar · Svensk* in late June, *Kräftskiva* in August, *Jul* in December.
+The cuisine file decides that it keeps the occasion; `catalog_metadata.json` holds only the
+label and the dates. Moveable feasts (Ramadan, Eid, Easter) are deliberately not included.
+
+When a cuisine that the cut belongs to keeps a fixed-date occasion and today is inside its
+window, the cut card shows it — *Midsommar · Svensk* in late June, *Kräftskiva* in August,
+*Jul* in December. The cuisine file decides that it keeps the occasion; `catalog_metadata.json`
+holds only the label and the dates. Moveable feasts (Ramadan, Eid, Easter) are deliberately
+not included.
 
 ### 5.10 Contributing Recipe Files
 
@@ -762,8 +829,23 @@ The required fields (`type`, `slug`, `method`, `name`, `category`, `meat`, `cut_
 | `rest_time_min` | *(optional)* Minimum resting time in minutes for this method (overrides the cut default). |
 | `rest_time_max` | *(optional)* Maximum resting time in minutes for this method (overrides the cut default). |
 | `carryover_temp_c` | *(optional)* Expected carryover rise in °C for this method (e.g. braising has less carryover than high-heat pan sear). |
+| `doneness` | *(optional)* Doneness levels where **this method** differs from the cut (sparse overlay, same fields as the cut's `doneness:` list). Anything omitted is inherited from the cut file. |
 
 For example, a braise file might set `rest_time_min: 0` and `carryover_temp_c: 1` because slow-cooked meat rests in the braising liquid and carries over very little. A hot pan-sear might set `carryover_temp_c: 4`.
+
+Doneness bands follow the same inheritance rule. The cut file states the served target and its
+min/max band per level; a method leaf only lists the levels where that method differs — typically
+a pull temperature, because the cut's target is what is served after carryover. For example:
+
+```markdown
+doneness:
+  - name: medium_rare
+    target_c: 52
+    target_f: 126
+```
+
+The panel and the Android app merge that over the cut's own `medium_rare` band, so the values the
+leaf does not restate keep the cut's numbers. HA's `start_cook` service does the same.
 
 The remaining file structure:
 
@@ -966,8 +1048,13 @@ The ingredient screen has several sections:
 - **Ingredient tooltips** — hover over any ingredient chip (desktop) or long-press it
   (touch/mobile) to see a brief note about that ingredient — for example its flavour
   profile, typical use in the cuisine, or a usage tip. The tooltip appears after a
-  short delay and disappears when you move away or release. A localized note is used when
-  the cuisine source supplies one; otherwise the source note is shown as a fallback.
+  short delay and disappears when you move away or release. The tooltip shows the
+  research note from the cuisine file; a Swedish note (`notes_sv`) is used when that
+  file supplies one, otherwise the file's note is shown as it is written (research
+  notes are English by convention).
+  - Swedish ingredient names are read from the cuisine file that lists the ingredient
+    (`name_sv`), so they always agree with the cuisine data; the same names are used for
+    the shared ingredient list shown without a cuisine filter.
 
 Staple ingredients (salt, pepper, oil, etc.) are assumed available and listed below the grid
 for reference.
@@ -991,6 +1078,23 @@ Adjust the three sliders:
 
 Tap **Generate Recipes 🤖** to submit to the AI.
 
+### 7.3.1 Cut, dish and already-researched shortcuts
+
+Three optional aids sit between the style and the four suggestions. The ingredient chips and
+tooltips are in Swedish or Danish wherever the cuisine file states a Swedish note or a Danish
+name — currently the ten biggest cuisines' signature ingredients, and growing cuisine by
+cuisine; elsewhere the research note is shown as written.
+
+- **Cut (optional)** — pick the actual cut (entrecôte, fläskkotlett, laxfilé …) and the recipe
+  is generated against that cut's own probe temperature, doneness levels and cooking methods.
+  Leave it empty and the AI chooses freely.
+- **Dish from this cuisine** — one tap seeds the request with a named dish from the cuisines you
+  selected (*Köttbullar*, *Gravad lax*, *Inlagd sill* …). The dish steers the name and the
+  ingredients; compulsory ingredients and dietary rules still win. Tap it again to clear it.
+- **Already researched** — above the model's four cards, the cut's own researched recipes appear
+  as chips with the method they were researched for. They open in the normal recipe viewer and
+  cost no AI call. This is research, not generation, which is why it is styled apart.
+
 ### 7.4 Reading AI Recipe Suggestions
 
 KCE sends your selection to the AI agent and returns up to three recipe suggestions. Each
@@ -1008,6 +1112,14 @@ live status message. You can cancel at any time.
 Tap **🔄 Generate Different Recipes** to try a fresh set with the same settings.
 
 ### 7.5 Starting an AI Recipe Cook
+
+When the recipe was generated for a cut, **the probe cook uses that cut's own band**: the
+session starts with the cut, the doneness and the validated method, exactly like the MEATER
+path, so the target is the cut file's number (63 °C for a medium pork chop, 54 °C for a
+medium-rare entrecôte) rather than a number the model invented. A recipe without a cut still
+starts a simple probe cook at the recipe's own target.
+
+
 
 Tap **Start Cooking This Recipe** on any suggestion card. KCE fetches the full recipe
 detail from the AI (instructions, step-by-step ingredients, tips, total time, probe
@@ -1413,7 +1525,7 @@ This means the JS module failed to load or a JavaScript error crashed the LitEle
 Steps to fix:
 
 1. **Hard-reload** — Ctrl+Shift+R (Windows/Linux) or Cmd+Shift+R (Mac) to clear the browser cache.
-2. **Restart Home Assistant** — a HACS update may not have applied fully.
+2. **Restart Home Assistant** — a Marketplace or HACS update may not have applied fully.
 3. **Check browser console** (F12 → Console) for error messages and report them as a GitHub issue.
 4. **Clear site data** — DevTools → Application → Storage → Clear site data (clears `sessionStorage`).
 
@@ -1432,13 +1544,41 @@ This usually means a JavaScript error crashed the LitElement render. Check the b
 console (F12) for error messages. Common causes:
 
 - Stale cache — hard-reload with Ctrl+Shift+R / Cmd+Shift+R.
-- HACS update not fully applied — restart Home Assistant.
+- Marketplace/HACS update not fully applied — restart Home Assistant.
 - Corrupt `sessionStorage` — open browser DevTools → Application → Storage → Clear site data.
 
 ### No appliances shown on the welcome screen
 
 Go to **Settings → Devices & Services** and confirm at least one Kitchen Cooking Engine
 entry exists. If not, add one (see [Section 3](#3-adding-appliances-first-time-setup)).
+
+### The entry says "Retrying" or "Failed to set up"
+
+Home Assistant retries a failed start on its own, and the entry card now gives the reason
+instead of a generic failure. What the message means:
+
+- **Panel asset is missing** — the panel file could not be regenerated, usually because a
+  Marketplace or HACS update was interrupted. Reinstall the integration, then restart Home
+  Assistant; the entry loads again on the next retry.
+- **Panel registration failed** or **frontend data could not be regenerated** — normally
+  temporary during startup. Let the retry run; if it persists, restart Home Assistant once
+  and check the log line named in the message.
+- **Unsupported appliance type** — this version cannot create the appliance the entry
+  records. Remove the entry and add the appliance again.
+
+### A service call fails with "Unknown cut_id" or "Cooking method … is not available"
+
+`start_cook` validates what it is given and answers with the reason instead of quietly doing
+nothing:
+
+- **Unknown cut_id** — the slug must exist in the recipe library, for example `ribeye_steak`.
+- **Cooking method … is not available** — the message lists the methods that cut supports;
+  pass one of them (they come from the cut's own recipe file).
+- **No cooking session sensor found** — the `entity_id` must be a Kitchen Cooking Engine
+  cooking-session sensor; check the entity you target from the automation.
+
+Correct the value and call the service again. A valid call returns success and the session
+entity changes to `cooking`.
 
 ### MEATER probe shows `--` temperature (no reading)
 

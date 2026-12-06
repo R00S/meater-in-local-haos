@@ -15,9 +15,7 @@ The New York strip on the grill benefits from the direct radiant and convective 
 
 ## Styckesprofil
 
-New York strip på grillen drar nytta av direkt strålnings- och konvektionsvärme från gas- eller träkolsgrill för att producera uttalade grillränder och en lätt rökig yta medan den måttliga marmoreringen håller insidan saftig. Stripens fasta, enmuskel-sammansättning gör den mer förlåtande mot högre direkt värme än entrecôte — den kan tillagas över glödande kolar utan de fettuppflammor som entrecôtens kraftigare marmorering skapar.
-
-Fettlisten, smält mot grillgallret, krispar och tillager smak på utsidan. Indirekt värme-avslutning efter initial direktsearing gör det möjligt för tjockt skivade strip steaks att nå medium-rare temperatur jämnt. Eftertillagning från en mycket het träkolsgrill är 4–6 °C; från en gassgrill något mindre. Innertemperatur: 54–57 °C medium-rare.
+På gasgrill ger den direkta, kontrollerbara värmen en New York strip (ryggbiff) med tydliga grillränder och en yta som bryns jämnt medan den måttliga marmoreringen håller insidan saftig. Eftersom detaljen är fast och enmusklig kan den ligga kvar över hög direkt värme längre än entrecôten utan att fettet flammar upp; vänd en gång och flytta till indirekt värme om biffen är tjock. Fettlisten ska ligga an mot gallret en stund så att den mjuknar och krispar. Eftervärmen är 4–6 °C från en het grill, något mindre från gas. Innertemperatur: 54–57 °C medium-rare.
 
 ## Source recipes
 

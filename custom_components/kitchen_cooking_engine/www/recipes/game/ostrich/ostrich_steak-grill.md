@@ -28,9 +28,7 @@ South African *braai* tradition (charcoal) is the indigenous method for ostrich;
 
 ## Styckesprofil
 
-Grillning av strutsfilé kräver avsevärt mer uppmärksamhet än nötkött på grund av den totala avsaknaden av intramuskulärt fett. Direkt hög värme (230–260 °C / 450–500 °F vid gallernivå) med grillen föruppvärmd och gallret olját och strutsens yta penslade med olja.
-
-Vid 2,5–3 cm tjocklek ger 2–3 minuter per sida en brynnad skorpa och ett rosa inre. Dra vid 57 °C — eftertillagning tar struts snabbt från perfekt medium-rare till torr och överkokad på under ett minut. Innertemperatur: **60–63 °C (140–145 °F)** för medium. Välgenomstekt avråds starkt. Eftertillagning: 2–3 °C.
+Strutsbiff på grill ska ha hög direkt värme och kort tid: pensla med olja, salta strax före och grilla ett par minuter per sida. Köttet är mycket magert och blir torrt och strävt om det får gå för långt, så ta av biffen tidigt och låt den vila. Vänd en gång och skär tvärs fibrerna.
 
 ## Source recipes
 

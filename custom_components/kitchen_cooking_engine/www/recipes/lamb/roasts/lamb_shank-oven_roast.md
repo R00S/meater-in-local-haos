@@ -5,7 +5,7 @@ method: oven_roast
 name: Shank × Oven Roast
 category: lamb
 meat: lamb
-cut_type: Ground
+cut_type: Roasts
 -->
 # Lamb Shank × Oven Roast — Recipe Temperature Research
 
@@ -28,9 +28,7 @@ Target internal temperature: **85–90 °C (185–194 °F)** for fall-off-the-bo
 
 ## Styckesprofil
 
-Lammlägg (underbenet, bak eller fram) är ett av de mest uppskattade braiseringsnittten i världen. Den täta bindväven, benmärgen och de rika muskelfibrerna omvandlas under 2–3 timmars fuktig värme till fall-från-benet-mört, gelatinöst kött. Det är flaggskeppsrätten i medelhavs-, mellanösternsk och nordafrikansk matlagning.
-
-Innertemperatur: **88–95 °C (190–203 °F)** för fall-från-benet. Eftertillagning: försumbar. Sond in i tjockaste köttmassan, borta från benet. Klassiska beredningar: *osso buco* (Italian), *braised lamb shank* (brittisk), *kuzu incik* (turkisk), *gjarret me speca* (albansk).
+I ugnen blir lägget bäst i en gryta med lock, där fuktig värme får bindväven att smälta utan att köttet torkar. Bryn lägget först i panna, lägg det i grytan med rotfrukter, lök och fond och låt det stå tills köttet faller från benet. Mät i den tjockaste köttmassan och kontrollera med en gaffel att bindväven gett efter. Lyft upp lägget och koka ihop skyn till en sås.
 
 ## Source recipes
 

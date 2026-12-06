@@ -29,6 +29,10 @@ boil (Japanese drop-lid simmering; covered Indian curry pot), and neither sears 
 first — which is why this is filed as `simmer` rather than `braise`. Both cook the fish
 completely; neither states an internal temperature.
 
+## Styckesprofil
+
+Att sjuda makrill i en mustig sås eller tomatsås är vanligt i Medelhavsköken: fisken läggs i den varma såsen och får dra några minuter utan att koka, så att fettet smälter ut och smaksätter såsen. Lägg filéerna ovanpå och rör inte — de faller lätt sönder, och de är klara när köttet är ogenomskinligt.
+
 ## Source recipes
 
 ### 1. Saba Misoni (Mackerel Simmered in Miso) — Just One Cookbook

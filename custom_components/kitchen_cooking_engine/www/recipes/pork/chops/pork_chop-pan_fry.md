@@ -21,9 +21,7 @@ Target internal temperatures (pan fry):
 
 ## Styckesprofil
 
-En fläskkotlett är ett tvärsnitt av fläskloinen — rygg-kotlett (ett ben), lumbar-kotlett (T-ben), eller benfritt loin-öga. Air-fryer-metod: 180–200 °C, 12–16 minuter med vändning halvvägs, ger en lätt krispig yta med saftig insida.
-
-Innertemperatur: **63–65 °C (145–149 °F)** USDA-rekommendation (med 3 minuters vila); **70 °C** för genomstekt. Eftertillagning: 3–4 °C. Sond insatt horisontellt från sidan in till mitten av kotletten, borta från eventuellt ben. Vila täckt 5 minuter.
+Pannstekning är den svenska vardagsmetoden för fläskkotlett: het panna, smör eller olja, och en kotlett som ligger stilla tills undersidan fått färg. Vänd en gång, sänk värmen mot slutet och ös kotletten med fettet från pannan så att ytan blir blank och saftig. Benet tar längre tid än köttet, så mät vid sidan av benet och låt kotletten vila täckt.
 
 ## Source recipes
 

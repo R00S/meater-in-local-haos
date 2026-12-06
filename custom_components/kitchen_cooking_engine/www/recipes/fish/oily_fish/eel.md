@@ -49,7 +49,7 @@ Eel (primarily European eel *Anguilla anguilla* and Japanese eel *Anguilla japon
 
 ## Styckesprofil
 
-Ål (*Anguilla anguilla* — europeisk ål; *Anguilla japonica* — japansk ål) är en avlång, mycket fet sötvattensfisk (fetthalt 15–25 g/100 g) som lagas gutted och skinnad hel eller fjärilsöppnad (ryggraden borttagd). Det tjocka, fettrika köttet är självbastar och förlåtande mot hög värme, men behöver nå minst 63 °C för att kollagenet ska brytas ned och fettet smälta. Råålblod innehåller ichthyotoxin som bryts ned vid tillagning. Skinnet är segt och gummiartat om det inte krispas upp — varmrökning och grillning ger behaglig tuggighet. Å är central i japansk matlagning (*unagi kabayaki* — fjärilsöppnad, grillad med söt sojaglasyr), holländsk matlagning (varmrökt paling), tysk och polsk matlagning samt det ikoniska valet för skandinavisk lådbrökning (*abu-röken* / *röklåda*). Rökt ål var signaturprodukten för ABU:s röklåda. I Belgien är *paling in 't groen* (ål i grön örtsås) ett klassiskt flamländskt recept. Sond placeras längsvis in i kroppen till tjockaste tvärsnittet bakom huvudet.
+Ål (*Anguilla anguilla*) är en lång, slemmig och extremt fet fisk — 15–25 g fett per 100 g, bland det fetaste som finns i fiskdisken — med tjockt skinn och kött som bastar sig självt. I Sverige säljs den i praktiken nästan bara rökt, gravad eller fryst, eftersom ålen är fridlyst för fritidsfiske sedan 2007 och yrkesfisket är hårt reglerat. Rått ålblod är giftigt, så fisken serveras alltid tillagad; köttet ska vara fast och skinnet ha släppt från det. Skinnet blir segt och gummiartat om det inte krispas upp i hög värme. Klassikerna är rökt ål på julbordet och ålagillets kokta ål med dill och äggsås.
 
 ## Research files by cooking method
 

@@ -48,7 +48,7 @@ European sole (*Solea solea*, Swedish: sjötunga / tunga, German: Seezunge, Fren
 
 ## Styckesprofil
 
-Sjötunga (*Solea solea*; tyska: Seezunge; franska: sole; holländska: tong) är en flatfisk i familjen Soleidae och en av de mest hyllade och dyra matfiskarna i europeisk finmatlagning ("Dover sole"). Köttet är kritvitt, ytterst delikat, milt sött och magert (1–2 g/100 g). Pannstekning hel i klarat smör med citron (*sole meunière*) är den mest kända beredningen — en hörnsten i det franska köket. Grillning hel på het grill med smör och örter är tradition i Normandiet och Belgien. Ugnsbakad med smör och vitt vin (*sole bonne femme*) är ytterligare en klassisk fransk metod. Sond placeras från tjockaste kanten in i överfilén, fri från mittenbenet.
+Sjötunga (*Solea solea*) är en flatfisk i familjen Soleidae och en av de mest hyllade och dyraste matfiskarna i europeisk finmatlagning, känd som Dover sole. Köttet är kritvitt, ytterst fint, milt sött och magert, med en struktur som är mjukare än de flesta plattfiskar. I Sverige säljs den färsk eller fryst, hel eller filéad, och den klassiska beredningen är stekt i smör med citron eller pocherat i vitt vin — filén är tunn och behöver bara några minuter. Sjötungan är klar när köttet lättar från benet, och den faller lätt sönder, så vänd den försiktigt. Sonden sätts i den tjockaste delen ovanför ryggraden.
 
 ## Research files by cooking method
 

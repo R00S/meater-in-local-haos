@@ -51,7 +51,7 @@ A medium goose (4.5 kg / 10 lb) typically takes 2.5–3 hours at 190 °C (375 °
 
 ## Styckesprofil
 
-En hel gås (typiskt 4–6 kg) är den fetaste av de vanliga stekfåglarna. Innertemperatur: 80 °C (mäts i låret). Eftertillagning: 5–8 °C. Tillagnings tid: 3–4 timmar totalt vid 160–180 °C. Avfetta varannan timme.
+En hel gås är den fetaste av de vanliga stekfåglarna: en stor del av vikten är underhudsfett som ska renderas bort under tillagningen. Uppgiften är därför den omvända mot kyckling — inte att undvika torrhet, utan att få ut fettet utan att det mörka, smakrika köttet blir segt. Pricka skinnet, börja med bröstsidan upp och häll av fettet ur formen med jämna mellanrum, annars bränner det i ugnen. Måltemperatur i appen är 74 °C i låret och 84 °C om du vill ha benen riktigt möra. En gås på omkring 4–5 kg tar ett par timmar.
 
 ## Research files by cooking method
 

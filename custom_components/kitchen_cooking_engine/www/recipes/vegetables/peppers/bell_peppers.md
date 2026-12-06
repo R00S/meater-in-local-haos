@@ -44,7 +44,7 @@ Bell peppers (*Capsicum annuum*) sautéed in strips or rings are one of the most
 
 ## Styckesprofil
 
-Paprika (*Capsicum annuum*) sauterade i strimlor eller ringar är en av de mest globalt mångsidiga grönsaksberedningarna. Sautera i het olja i 8–12 minuter. Klar när mjuka och lätt gyllenbruna med karameliserade kanter.
+Paprika är i svensk handel den stora, milda och söta arten av spanskpeppar, såld röd, gul, orange och grön — den gröna är samma frukt som den röda men skördad tidigare, innan sockret hunnit bildas. Svenskodlad paprika finns från växthus i Skåne och Västergötland under sommaren, men merparten importeras från Holland och Spanien året runt. Frukten är mestadels vatten med en tunn, glansig hud som lossnar lätt när den bränns, och den innehåller mer C-vitamin än citrus. I svenskt kök går den i wok, i ratatouille, i ugnsrostade grönsaksfat och som grillad och skalad paprikasallad; paprikapulver är däremot mald torkad paprika av en annan typ och smakar helt annat. Kärnhuset och de vita hinnorna är beska och tas bort.
 
 ## Research files by cooking method
 

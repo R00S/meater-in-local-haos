@@ -28,9 +28,7 @@ Target internal temperature: **70–72 °C (158–162 °F)** for safe consumptio
 
 ## Styckesprofil
 
-Vildsvinskotletter (*Sus scrofa*; *Wildschwein-Koteletts* / *côtelettes de sanglier*) tas från djurets rygg och inkluderar ett revbenslben, liknande fläskkotletter men med mörkare, tätare kött och en uttalad vildarom. Fettinnehållet varierar beroende på årstid — höstens vildsvin bär mer fett.
-
-Det mörkare köttet och starka smaken gynnas av kraftfull kryddning: enbär, rosmarin, timjan, rödvin, senap. Grilla eller steka i gjutjärnspanna vid medel-hög värme, 4–5 minuter per sida. Innertemperatur: **65–70 °C (149–158 °F)** för genomstekt rosa till genomstekt. Eftertillagning: 3–4 °C. Sond i tjockaste muskeldelen borta från revbensbenet.
+Vildsvinskotlett på grill ska ha medelhög, direkt värme: köttet är tätare än tamgrisens och bränns lätt på ytan innan mitten är klar. Salta och pensla med olja, grilla några minuter per sida och vänd en gång. Vildsvin som inte trikintestats ska vara genomstekt — kontrollera vid benet med sond.
 
 ## Source recipes
 

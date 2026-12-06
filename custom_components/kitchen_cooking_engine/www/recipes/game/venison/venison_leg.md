@@ -54,9 +54,7 @@ The venison leg (also called haunch, *Keule* in German, *cuisse* in French) is t
 
 ## Styckesprofil
 
-Viltbenet (haunche) är hela bakkvartetet av hjorten — ett stort primärsnitt inkluderande rumpen, innanlåret, utvändiga låret och lårbenad. Det är det största enskilda snittet från ett hjortkroppp, typiskt 2–4 kg för rådjur (*Capreolus capreolus*) och upp till 8 kg för kronhjort (*Cervus elaphus*).
-
-Möra muskler (innanlår) lämpar sig för ugnsrostning och mer öm tillagning; hårt arbetade muskler (bog, skank) gynnas av bräsering. Innertemperatur: **60–65 °C** för medium (rosa); **70–75 °C** för genomstekt utan bräsering; **88–95 °C** vid bräsering för fall-från-benet. Eftertillagning: 4–6 °C (ugnsrostning).
+Hjortlåret är bakdelen av rådjur, kronhjort eller dovhjort: hela låret med rumpa, innanlår, fransyska, ytterlår, rulle och lårben, det största enskilda stycket på kroppen — oftast 2–4 kg från rådjur och upp till 8 kg från kronhjort. Köttet är mycket magert med tät fiber och tydlig viltsmak, och hur länge djuret hängt efter jakten avgör hur mört det blir. Dela låret längs hinnorna: innanlår och fransyska blir stek eller skivor, ytterlår och rulle grytbitar, och lägget kokas eller sågas i skivor. Sond i den tjockaste muskeln; dra vid 54 °C för rosa kärna eller 60 °C för medium, och räkna med omkring 5 °C eftervärmning vid ugnsstekning. Bräserade delar får gå tills bindväven gett upp.
 
 ## Research files by cooking method
 

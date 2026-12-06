@@ -30,6 +30,10 @@ possible for a moose-mince ragù and is kept as a queued lead, not as a declared
 probes. They judge by time and by the sauce. As in the pan-fry leaf, this corpus supplies
 technique and ratios only; the 71 °C / 160 °F floor comes from the USDA ground-meat rule.
 
+## Styckesprofil
+
+Älgfärs i gryta — till köttfärssås, grytor och köttbullar i buljong — drar nytta av att färsen är mager: den tar upp vätska och smak utan att fett flyter upp. Bryn färsen först i omgångar och tillsätt sedan vätskan. Låt grytan koka upp ordentligt så att färsen blir genomstekt.
+
 ## Source recipes
 
 ### 1. Svenska Jägareförbundet — Viltmat (Sweden) — Spagetti med viltfärssås

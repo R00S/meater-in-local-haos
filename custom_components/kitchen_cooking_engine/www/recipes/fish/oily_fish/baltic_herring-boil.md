@@ -15,7 +15,7 @@ Boiling/simmering Baltic herring in liquid is the documented everyday method on 
 
 ## Styckesprofil
 
-Kokning/sjudning av strömming i vätska är den dokumenterade vardagsmetoden på båda sidor om Bottenviken: svensk tradition kokar *salt strömming* (fatlagd fisk) i spadet, som aldrig slängs — ofta blandas mjölk i spadet och dracks till maten, eller så görs en redning av kornmjöl och mjölk ("smältning"); finländsk tradition lagar färsk *silakka* till *silakkakeitto*, en klar eller mjölksjuden soppa där potatis, lanttu eller grönsaker kokar i samma kastrull och fisken läggs i mot slutet. Salt-steget (i svensk praxis och i vissa finska soppor) ger köttet konsistens så det håller ihop i vätskan. Ingen källa anger innertemperatur.
+Kokning är den vardagliga metoden på båda sidor Bottenviken: salt strömming kokas sakta i lätt saltat vatten, ibland med en skvätt mjölk, och spadet tas till vara som sky till potatisen. Fisken ska bara sjuda — ett hårt uppkok gör filéerna mosiga och drar ur sältan ojämnt. Salt strömming vattnas ur först om den är hårt saltad; färsk strömming saltas lätt i stället.
 
 ## Source recipes
 

@@ -6,6 +6,21 @@ name: Tri-Tip × Oven Roast
 category: beef
 meat: cow
 cut_type: Steaks
+# Method pull targets from this leaf's own research (below). They are lower than the
+# cut's served band because an oven-roasted tri-tip rests 20–30 min and rises 8–10 °C;
+# the panel/HA/Android use these as this method's probe target and the rest brings the
+# core into the cut's medium-rare / medium band. Do not copy them to the cut file.
+doneness:
+- name: medium_rare
+  target_c: 50
+  target_f: 122
+  min_c: 44
+  min_f: 111
+- name: medium
+  target_c: 57
+  target_f: 135
+  min_c: 55
+  min_f: 131
 -->
 # Tri Tip × Oven Roast — Recipe Temperature Research
 
@@ -19,9 +34,7 @@ Target internal temperatures (oven roast):
 
 ## Styckesprofil
 
-Tri-tip (även känd som triangelbiff, Santa Maria-biff, bottom sirloin, och på tyska Bürgermeisterstück eller ball tip) är ett triangelformat snitt från den nedre entrecôten. Det är magert med måttlig marmorering, vilket gör det idealiskt för ugnsstekning med marinad för att tillföra saftighet. Typisk vikt: 700 g–1,5 kg. Det måste skäras tvärs mot fibern (fibern byter riktning i mitten) för mörhet.
-
-Tri-tip är ett centralt snitt i den californiska Santa Maria BBQ-traditionen och har spridits till restauranger i hela Nordamerika och Europa. Ugnsstekning antingen med omvänd searing (låg ugn sedan het pannsearing för skorpa) eller direkt hög ugnstemperatur fungerar båda. Sonden placeras i den tjockaste delen. Innertemperatur: 54–57 °C (medium-rare). Eftertillagning (ugn, låg metod): dra vid 44–50 °C och vila 20–30 minuter.
+Ugnsstekning passar tri-tip eftersom biten är mager med måttlig marmorering: en marinad och en inte alltför het ugn håller den saftig, och fettkappan ska sitta kvar. Vänd den gärna med jämna mellanrum så att den ojämna formen värms någorlunda jämnt, och mät alltid i den tjockaste delen. Antingen omvänd searing — låg ugn och hård bryning mot slutet — eller direkt hög ugnstemperatur fungerar, men den låga vägen ger jämnare kärna. Dra vid 44–50 °C och låt vilan på 20–30 minuter föra den till 52–57 °C för medium-rare, eller dra vid 55–57 °C och vila till 63 °C för medium. Skär tvärs över fibern, som byter riktning mitt på biten.
 
 ## Source recipes
 

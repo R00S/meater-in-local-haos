@@ -15,7 +15,7 @@ Pan-frying herring spans several forms: rye- or breadcrumb-coated paired fillets
 
 ## Styckesprofil
 
-Stekning av sill använder en tunn beläggning av kryddad rågmjöl eller vanligt mjöl för att skydda skinnet och skapa en krispig yta. Sillens höga fettinnehåll innebär att pannan behöver minimalt tillsatt fett — en liten klick smör eller ett tunt lager olja räcker. Fisken är typiskt flundrad (fjärilsöppnad) eller används hel (rensad), och tillagar på 3–4 minuter per sida vid medelhög värme. Det klassiska nordiska tillbehöret är inlagd rödbeta och lök. De hämtade recepten anger inga termometeravläsningar. Deras visuella slutpunkter hålls skilda från USDA:s separata säkerhetsråd; härled inga temperaturer från utseendet.
+Pannstekt sill förekommer i flera skepnader: i Sverige som rågpanerade, ihoplagda filéer som steks i smör, i den japanska vardagsmaten som mjölad hel fisk i het panna och i saltad form där fisken först vattnas ur. Den lilla, feta fisken blir klar på ett par minuter per sida på medelhög värme, och paneringen ska bara precis sätta färg — bränns smöret blir fisken besk. Salta efter stekning, av samma skäl som på grillen.
 
 ## Source recipes
 

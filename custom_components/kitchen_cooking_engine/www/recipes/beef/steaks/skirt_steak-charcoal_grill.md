@@ -15,7 +15,7 @@ Skirt steak over live charcoal is arguably its highest form — in taquero tradi
 
 ## Styckesprofil
 
-Skirt steak över levande träkol är snittet i sin högsta form — i taquero-tradition betyder *arrachera asada* (bokstavligen "grillad skirt steak") skirt steak tillagad över mesquite eller hardwood träkol, där fettdropparna antänder kolarna till korta smakdepositione uppflammor. Rökig träkolsnot, direkt glödstrålning och den taqueria-karaktär som bara mesquite kan ge gör träkol till den absolut bästa grillmetoden för detta snitt. Innertemperatur: 52–57 °C. Skär alltid tvärs mot fibern. Eftertillagning: 2–3 °C.
+Över levande träkol blir mellangärdet som bäst: fettdropparna från de grova fibrerna träffar glöden, flammar upp kort och lägger rökiga, brynta aromer på ytan som passar den intensiva nötsmaken. I taquero-traditionen betyder *arrachera asada* just mellangärde grillat över mesquite eller annan hård ved, och argentinsk *parrilla* använder glödbädd av quebracho. Biffen är tunn (1–1,5 cm), så den ska ligga direkt över den hetaste glöden några minuter per sida — längre tid ger bara överkokt insida. Eftervärmningen från en het kolbädd är 5–7 °C, så dra vid 49–52 °C, vila kort och skär tvärs över fibrerna.
 
 ## Source recipes
 

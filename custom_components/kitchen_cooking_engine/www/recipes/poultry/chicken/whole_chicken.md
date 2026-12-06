@@ -50,7 +50,7 @@ Techniques to manage this differential include: starting the bird breast-side do
 
 ## Styckesprofil
 
-En hel kyckling är en komplett fågel — bestående av bröstködet (vitt, magert *pectoralis major*), låren (*biceps femoris* och omgivande mörkt kött), trumpinnarna, vingarna och ryggraden, alla förbundna av skinn. Innertemperatur: 74 °C (bröst), 80 °C (lår). Eftertillagning: 4–6 °C.
+En hel kyckling rymmer två helt olika köttslag: det magra, vita bröstet som torkar strax över måltemperaturen, och de feta, bindvävsrika låren som tvärtom blir bättre av att gå lite längre. Skillnaden brukar ligga på fem till femton grader när fågeln tas ut, och hela hantverket går ut på att hantera den: bröstsidan nedåt första delen av tiden, sammanbunden fågel och sonden i låret i stället för i bröstet. En kyckling på omkring 2 kg tar oftast en dryg timme i ugn. Måltemperatur i appen är 74 °C i bröstet och 79 °C i låret — mät i låret, det är den långsammaste delen. Enligt Livsmedelsverket är det för helt kött ytan som avgör säkerheten; innertemperaturen är en smakfråga.
 
 ## Research files by cooking method
 

@@ -37,9 +37,11 @@ carryover_temp_c: 2
 
 A grilled turkey burger is a 150–180 g shaped patty made from coarsely-ground turkey thigh — the standard for moisture and flavour because turkey breast (1–4 % fat) dries out on the high heat of a grill before reaching the food-safety threshold for ground poultry. Ground thigh carries 8–14 % fat plus the gelatinous connective tissue that holds patties together without binders. The cooking goal: drive the centre past 74 °C (165 °F) — the FDA/USDA threshold for ground poultry — while developing crisp, lacquered grill marks. Turkey patties tolerate slightly more aggressive aromatics than chicken because the meat is somewhat blander; sage, rosemary, mustard, paprika and lemon all carry well. Probe the geometric centre of the largest patty horizontally; carryover is small (1–2 °C).
 
+Livsmedelsverket, the Swedish food authority, treats minced meat as cooked through at 70 °C; the USDA threshold for ground poultry is 74 °C (165 °F). The Swedish profile quotes the Swedish figure and keeps the file's 74 °C as the app's target.
+
 ## Styckesprofil
 
-En grillad kalkonburger är en 150–180 g formad biff gjord av grovmalt kalkontlår — standarden för fuktighet och smak eftersom kalkonbröst (1–4 % fett) torkar ut på grillens höga värme. Innertemperatur: 74 °C. Eftertillagning: 2–3 °C. Tillagnings tid: 5–6 minuter per sida.
+Kalkonburgare görs med fördel på grovmalt kalkonlår, som har mer fett och bindväv än bröstet och därför håller ihop utan bindemedel. Bröstfärs blir torr redan innan biffen fått färg på grillen, så välj lårfärs om du kan. Biffen formas till 150–180 gram, trycks lite tunnare i mitten och vänds en gång. Livsmedelsverket räknar färs som genomstekt vid 70 °C. Appens måltemperatur är 74 °C.
 
 ## Research files by cooking method
 

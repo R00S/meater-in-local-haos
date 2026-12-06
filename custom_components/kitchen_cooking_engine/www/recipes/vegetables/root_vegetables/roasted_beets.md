@@ -34,7 +34,7 @@ Whole beetroot (*Beta vulgaris*) oven-roasted, still in the skin, at 190–200 �
 
 ## Styckesprofil
 
-Hel rödbeta (*Beta vulgaris*) ugnsrostad fortfarande i skalet vid 190–200 °C är den mest smakbevarande tekniken: skalet skyddar köttet från direkt värme, förhindrar fuktförlust och koncentrerar den naturliga sötan. 50–70 minuter beroende på storlek. Klar när genomstekt och lätt skrumpna; skalet avlägsnas enkelt efter tillagning.
+Rödbetan säljs i svensk butik hela året, med svensk skörd från sensommaren, och kommer både som röd, gul och randig sort — den röda är den vanliga, med hög sockerhalt och kraftig jordig smak. Den rostas bäst hel och oskalad, eftersom skalet skyddar mot direkt värme och håller kvar både sötma och den djupa röda färgen; när den är mjuk går skalet lätt att skrapa bort med händerna. I svenskt kök blir den inlagd till sillsallad och smörgåsbord, rödbetssallad med äpple och grädde, och rostade klyftor till getost och honung. Färgen färgar allt den kommer i kontakt med, så använd handskar när du skalar och skär den på egen skärbräda.
 
 ## Research files by cooking method
 

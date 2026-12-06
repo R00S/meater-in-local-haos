@@ -35,22 +35,7 @@ read low and lag the lean fibres that actually determine doneness.
 
 ## Styckesprofil
 
-Ugnsrostning löser ett verkligt problem: revbensspjäll behöver en innertemperatur som vid brässering
-(88–96 °C), men alla kök har inte rök, grill eller en tung gryta. Ugnen ger samma ihållande värme från
-stilla luft och en täckt form. Skillnaden mot [brässering](./short_ribs-braise.md) är mekanisk, inte
-temperament: här ligger revbenen på formens botten, oftast med benet nedåt och ibland på galler, med högst
-en skvätt buljong, och den fukt som annars kom från bräseringsvätskan stängs inne av folie eller lock.
-Köttet rostas i sitt eget fett och sin egen ånga — torr värme vid ytan, mättad luft runt om.
-
-Därför samlas alla källor som publicerar en siffra kring **90 °C eller mer**, och ugnstemperaturen blir en
-tidskontroll snarare än en mörhetskontroll: 120 °C ger tre till fem timmar, 140 °C cirka tre och en halv,
-275 °F (135 °C) tre och en halv till fyra och en halv timme. Avslutningen är det motsatta — en kort, het,
-otäckt passage vid 250–425 °F för att karamellisera en glasyr eller bygga skorpa, vilket är en ythändelse
-och aldrig får användas för att bedöma mjukhet.
-
-Sond: sticks in från den skurna ändan mot det geometriska centret i den tjockaste muskeldelen, fritt från
-benet och från fettfickan ovanför tallriksrevbenen. Både ben och fett läser lågt och släpar efter de magra
-fibrer som avgör mörheten.
+Ugnsrostning löser samma problem som brässeringen men utan gryta: revbenssteken behöver 88–96 °C innertemperatur, och ugnen ger den ihållande värmen med folie eller lock i stället för bräseringsvätska. Här ligger revbenen på formens botten, oftast med benet nedåt, med högst en skvätt buljong; fukten köttet avger stängs inne och köttet rostas i sitt eget fett och sin egen ånga. Ugnstemperaturen blir därför en tidskontroll snarare än en mörhetskontroll: 120 °C ger tre till fem timmar, 140 °C omkring tre och en halv. Avslutningen — en kort, het, otäckt passage för att sätta glasyr eller skorpa — är en ythändelse och får aldrig användas för att bedöma mörheten. Sonden sticks in från den skurna ändan mot mitten av den tjockaste muskeldelen, fritt från benet och från fettfickan ovanför tallriksrevbenen.
 
 ## Source recipes
 

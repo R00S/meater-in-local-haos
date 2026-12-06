@@ -46,9 +46,7 @@ Pork cheek (also catalogued as `pork_cheek` in this system) is the small, intens
 
 ## Styckesprofil
 
-Fläskkind (*carrillera de cerdo*, *guanciale di maiale*, *griskind*) är den lilla täta käkmuskeln — ungefär 80–120 g — sammansatt av tätt sammanflätade snabbrycksfibrer genomsyrade av ett tätt kollagennät byggt upp genom djurets livstids tuggande.
-
-Denna intensiva muskelaktivitet skapar den djupaste smak och högsta kollageninnehållet av alla fläsksnitt. Bräsering är den definitiva metoden: kollagen smälter till gelatin vid 88–90 °C, vilket ger en spoon-tender, silkig textur. Innertemperatur: **85–90 °C (185–194 °F)**. Eftertillagning: försumbar (braiseringsvätska).
+Kindkött från gris är den lilla, hårt arbetade käkmuskeln — under ett hekto per kind — med tätt packade, kollagenrika fibrer och tunna fett skikt. Eftersom käken är i ständig rörelse blir bindväven tätare än i andra detaljer av samma storlek, och kinden passar därför inte för snabb torr värme. Bräserad eller långkokt blir den silkeslen och nästan självbastande: kollagenet behöver lång tid strax under kokpunkten, och det är tiden som ger rätt textur. I svensk butik säljs kinden ofta rimmad eller som del av griskinden.
 
 ## Research files by cooking method
 

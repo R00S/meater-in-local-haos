@@ -82,26 +82,11 @@ whose doneness advice is unsafe. That is written down here rather than smoothed 
 | Oven bake | [oven_bake](./ground_moose-oven_bake.md) | 4 (CA, US, FI, SE) | 160 °F minimum stated (US); **150 °F** (CA); 2 silent | 65.6–71 °C | ✅ count + distinct met |
 | Simmer | [simmer](./ground_moose-simmer.md) | 4 (SE ×3, FI) | **no source publishes a temperature**; 10 min to 6 h cooks | none published | ⚠️ distinct row open (Nordic ×4) |
 
+**Swedish practice**: Livsmedelsverket requires ground meat to reach 70 °C core temperature before it is considered cooked through, because grinding distributes surface bacteria through the whole mass ([köttfärs](https://www.livsmedelsverket.se/matvanor-halsa--miljo/matsvinn/svinnkoll/kottfars)); the USDA figure for ground meat is 71 °C.
+
 ## Styckesprofil
 
-Älgfärs (*hakket elgkød*, *hirven jauheliha*, *лосятина*) är motsvarigheten till nötfärs: rygg,
-bakdel och bog körda genom kvarn, sålda lösa eller formade till biffar, köttbullar och burgare.
-Färsen är ännu magrare än hela musklerna — älg har nästan inget intramuskulärt fett — så den
-blandas typiskt med fläskfett, bacon, grädde eller buljong för att inte smula sönder, vilket är
-varför nordiska färsrecept så ofta kombinerar den med grädde, ägg och potatismjöl.
-
-**Detta är malet kött, inte en hel muskel, och temperaturregeln ändras med det.**
-Helmuskelsnitten i projektet siktar på 63 °C / 145 °F eftersom bakterierna sitter på ytan av en
-intakt stek. Malningen fördelar ytan genom hela massan, så USDA:s gräns för malet kött gäller:
-**71 °C / 160 °F**, och det finns ingen rare- eller medium-rare-möjlighet här på samma sätt som
-för en älgbiff. Eftertillagningen är liten (1–2 °C) eftersom en tunn biff eller lös färs i panna
-överför värme snabbt — dra vid måltemperaturen, inte under den.
-
-Mager viltfärs torkar dessutom fort när den passerat säkerhetspunkten: samma regel som gör
-älgbiffen god vid rare gör älgfärsen torr vid well done, så fett eller vätska måste byggas in i
-smeten i stället för att förväntas komma från köttet. I det hämtade materialet syns det som tre
-återkommande knep: panad av ströbröd och grädde (svenskt), bacon malet in i färsen 80/20
-(kanadensiskt/amerikanskt) och fläskfett eller grädde i såsen (ryskt och finskt).
+Älgfärs mals av bog, bringa och bakdel och är ännu magrare än helmuskelsnitten, eftersom älgen har nästan inget intramuskulärt fett. Därför blandas den ofta med fläskfett, grädde, ägg eller ströbröd — annars smular färsen sönder i pannan. Malet kött måste vara genomstekt: Livsmedelsverket anger 70 °C för köttfärs, eftersom malningen fördelar ytans bakterier genom hela massan. Eftervärmningen är liten, omkring 2 °C, så dra inte färsen under målet; mager viltfärs torkar dessutom fort när den passerat.
 
 ## Research files by cooking method
 

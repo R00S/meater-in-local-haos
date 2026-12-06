@@ -19,7 +19,7 @@ Target internal temperatures (air fryer ribeye):
 
 ## Styckesprofil
 
-Airfryern tillagar en entrecôte med snabb varmluftscirkulation — effektivt en kompakt konvektionsugn som körs 20–30 °C varmare än en standardugn. För en entrecôte (2 cm tjock) ger 190–200 °C × 10 minuter ett resultat mellan medium-rare och medium, med en måttlig ytterkrusta. För biffkvalitet är en riktig het gjutjärnssearing överlägsen airfryern; airfryern passar bäst som snabb nödfallmetod eller för tunnare bitar. Innertemperatur: 54–57 °C medium-rare. Eftertillagning: 2–3 °C.
+Airfryern är en liten konvektionsugn, och för entrecôte innebär det torr, cirkulerande hetta som bryner ytan utan att fettet samlas i en panna: vid 190–200 °C tar en 2 cm tjock skiva omkring 10 minuter och landar mellan medium-rare och medium. Marmoreringen hjälper — fettet smälter och håller köttet saftigt även om tiden drar över — men skorpan blir tunnare och mer jämnt brun än vid stekning i gjutjärn. Metoden passar därför bäst som snabb vardagslösning eller för tunnare skivor; en tjock entrecôte blir lätt gråare i kanterna än i mitten. Eftervärmen är 2–3 °C. Innertemperatur: 54–57 °C medium-rare.
 
 ## Source recipes
 

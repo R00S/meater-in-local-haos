@@ -31,6 +31,12 @@ pattern is itself the finding for this cut: pan-frying bone-in thighs is typical
 sear-plus-gentle-finish method, not a full dry-heat cook. No fetched source measures the
 pan temperature; they speak in heat levels and minutes per side.
 
+## Styckesprofil
+
+Pannstekning ger kontaktvärme och snabb ytbränning. För den här detaljen betyder det att benet håller igen värmen och skinnet ska bli krispigt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Stek i omgångar — för mycket i pannan sänker värmen och då kokar köttet i sitt eget vatten. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipes
 
 ### 1. Daddy Lau / Made With Lau — Dad's Pan-Fried Chicken Thighs

@@ -15,7 +15,7 @@ Hanger steak (*onglet* in French, *bavette de flanchet* regionally, *butcher's s
 
 ## Styckesprofil
 
-Hängarbiff (*onglet* på franska, *bavette de flanchet* regionalt, *butcher's secret* i amerikansk tradition — så kallad eftersom den "hänger" från mellangärdet mellan kotletten och revbenen) är en enda grovfibrigt, djupt nötsmakig muskel skärd från tallrikspartiet. Det finns bara en per djur. Dess höga halt myoglobin ger en intensiv järnig smak; den grova fiberstrukturen kräver att man alltid skär tvärs mot fibern för möra skivor. Innertemperatur: 52–57 °C medium-rare. Eftertillagning: 2–3 °C. Butikarna håller den ibland för sig själva — därav namnet.
+På gas- eller elgrill ger den jämna, kontrollerbara värmen en njurtapp som bryns jämnt utan de uppflammor som kol ofta ger; det passar en detalj som är tunn nog att gå från rå till genomstekt på ett par minuter. Lägg de platta bitarna på ett väl rengjort, hett galler och vänd en gång efter halva tiden, 2–3 minuter per sida, så att ytan hinner sätta sig utan att mitten går förbi medium-rare. Rökigheten uteblir jämfört med kol, så krydda hellre upp med svartpeppar, vitlök och örter före grillning än att försöka kompensera i efterhand. Eftervärmen är 4–5 °C. Innertemperatur: 52–57 °C medium-rare (mål 54 °C).
 
 ## Source recipes
 

@@ -32,9 +32,7 @@ Target internal temperature: **52–54 °C** for rare · **54–57 °C** for med
 
 ## Styckesprofil
 
-Ugnsrostning av viltrygghbiff (loin-filé, sadel eller större loin-sektioner) kräver sear-och-rosta-tekniken. Standardteknik: krydda → sear alla sidor i en het ugnsfast panna tills gyllenbrun → överför till en 180–200 °C ugn tills sonden når målet.
-
-Innertemperatur: **57–63 °C (135–145 °F)** för medium-rare till medium. Eftertillagning: 4–6 °C. Dra vid 52–57 °C. Sond insatt längsvis i den tjockaste muskeldelen. Vila täckt 10–15 minuter. Välgenomstekt avråds starkt — viltrygghbiff torkar snabbt ovanför 65 °C.
+Ugnsrostad hjortfilé ska brynas snabbt i panna och sedan gå färdigt kort tid i hög ugn, eftersom muskulaturen är mager och kortfibrig. Lägg filén på galler eller i form med lite smör, ös den en gång och ta av den tidigt. Låt den vila täckt en stund före skärning — eftervärmningen gör resten av arbetet, och filén blir torr om den stannar i ugnen.
 
 ## Source recipes
 

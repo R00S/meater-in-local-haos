@@ -28,7 +28,9 @@ Target internal temperature: **165 °F (74 °C) in the thigh** — USDA minimum 
 
 ## Styckesprofil
 
-En hel anka presenterar en signifikant tillagningsutmaning: bröstkötten är bäst vid medium-rare (57–63 °C) medan benen och låren behöver högre temperaturer (74–80 °C) för att bryta ner deras tuffare kollagen. Ugnsstekning: starta vid 160 °C i 1–1,5 timmar, avsluta vid 220–230 °C för knaprig hud. Innertemperatur: 63 °C (bröst). Eftertillagning: 4–6 °C.
+Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att fettet under skinnet ska rinna av medan bröstet hålls rosa, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

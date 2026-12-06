@@ -30,9 +30,9 @@ Target internal temperature: **165 °F (74 °C)** minimum — **175 °F (79 °C)
 
 ## Styckesprofil
 
-Kycklinglår (*biceps femoris* och liknande muskler i övre benet) är ett mörkt köttsnitt med avsevärt högre fett och bindväv än bröst. Högre fett (6–10% vs 1–2% för bröst) innebär att lår är mer förlåtande och förblir fuktiga vid tillagning till 74 °C.
+Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att det mörka köttet har fett och bindväv som tål lite mer värme, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
 
-Alla metoder (grill, ugn, panna, air fryer) ger utmärkta resultat. Innertemperatur: **74 °C (165 °F)** USDA-minimum. Eftertillagning: 2–3 °C. Sond längsmed lårets tjockaste del, borta från femurbenet. Vila 5 minuter täckt.
+Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

@@ -26,7 +26,9 @@ Turkey breast can be purchased bone-in (half breast on the rib rack, 1.5–2.5 k
 
 ## Styckesprofil
 
-Kalkonbröst kan köpas med ben (halvbröst på revbensstål, 1,5–2,5 kg) eller benfritt (rullat och bundet, 1–2 kg). Båda har dramatiskt lägre fett än mörkt kalkonkött och torkar ut lätt. Ugnsstekning: 160–180 °C i 1,5–2,5 timmar beroende på storlek. Innertemperatur: 74 °C. Eftertillagning: 4–6 °C. Basteras regelbundet.
+Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att det magra bröstköttet torkar fort strax över målet, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

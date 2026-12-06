@@ -19,9 +19,7 @@ Target internal temperatures (oven roast):
 
 ## Styckesprofil
 
-Baby back ribs ugnsrostade tillagas typiskt lågt och långsamt inlindade i folie vid 150 °C i 1–2 timmar (beroende på om de förkokt), sedan öppnade och avslutade vid högre värme med BBQ-sås för en glaserad, karameliserad yta.
-
-Innertemperatur: **88–95 °C (190–203 °F)** för fall-från-benet. Eftertillagning: försumbar. Sond längs revbenets riktning in till tjockaste köttmassan borta från benet. Foliepackning: sluten i 1,5 timmar, sedan öppen i 20–30 min vid 220 °C med BBQ-glasering.
+Ugnen passar kamben bra: de är små nog att bli möra på kortare tid än tunna revben, och en plåt med lite vätska under dem håller köttet saftigt. Täck med folie den första tiden, ta av folien mot slutet och glasera ytan. Dra av hinnan på insidan först.
 
 ## Source recipes
 

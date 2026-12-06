@@ -3,6 +3,7 @@ type: cut
 slug: tjocka_revben
 name: Tjocka Revben
 name_sv: Tjocka revben
+name_da: Tykke ribben
 category: pork
 meat: pig
 cut_type: Ribs
@@ -116,9 +117,7 @@ The same question pays off unevenly here. In East Asia the front rib carrying a 
 
 ## Styckesprofil
 
-Tjocka revben är den främre delen av grisens revbenkorg: de tjocka framre revbenen med ett kraftigt lager magkött kvar, ben-in och **utan hud**, oftast "knäckta" så spjället portjoneras lätt (Svenskt Kött; SV Wikipedia). Det är ett eget stycke, skilt från det som sitter bakom: de bakre revbenen blir tunna revben ("även kallade 'spare ribs'"), medan kamben/baby back sitter uppe mot länden. Amerikanska spare ribs kommer från sidan, men styckningsgräns och mängden kvarlämnat kött kan skilja sig; de är inte automatiskt samma detalj. Strukturen är fett, kollagen och knäckta ben: mörhet3/3, marmorering3/3 på Svenskt Köts egen skala. Erstattningsdetalj: bogblad.
-
-**Temperaturbeteende (verifierat2026-10-31):** den svenska vägledningen för detta stycke säger emot sig själv, och motsägelsen registreras i stället för att slås samman. Svenskt Kött anger70 °C som genomstekt innertemperatur (traditionellt hög värme med salvia/torkad ingefära, eller förkok45 min i buljong till70 °C före glasering, eller långsam stekning tills köttet "hopfallande"); deras eget ugnssrek drar vid80 °C. Den svenska BBQ-skolan (Grilltips) anger att stycket är "klara redan vid75 °C, men först vid90 °C smälter fettet" och lagar till90–95 °C, med dokumenterad kommentarsstrid (dra vid70 °C kontra90–93 °C), medan amerikansk låg-och-långsam-vägledning (Meathead) arbetar vid107 °C grop och accepterar~93 °C som kollagensignal hellre än termometer. Källorna beskriver olika tillagningsmål; uppgiften om fett vid 90 °C är inte en generell smältpunkt eller en garanti för en viss konsistens. USDA-säkerhet för fläsk (63 °C /145 °F) ligger under alla kulinariska ändpunkter för detta stycke, precis som för syskonstycena.
+Tjocka revben är den främre delen av grisens revbenkorg — de tjocka revbenen med ett rejält köttlager, som sitter under och framtill på grisen, till skillnad från tunna revben längre bak och kamben uppe vid kotlettraden. Det är en svensk tradition: de här revbenen är julbordets revbensspjäll, och de säljs ofta *knäckta* så att de går lättare att dela. Köttet är grovt med mycket bindväv och behöver lång, fuktig värme för att bli mört, och de ska inte tillagas som tunna revben — de kräver betydligt längre tid. Salta och peppra eller rimma lätt, och låt dem gå länge på låg värme tills benen nästan släpper.
 
 ## Research files by cooking method
 

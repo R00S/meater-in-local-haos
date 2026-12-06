@@ -47,7 +47,7 @@ recipe sources. The gap is noted and will remain open until a verified source is
 
 ## Styckesprofil
 
-Rumpbiffstek (nordamerikanskt begrepp) skärs från rundbotten-primalen — höftpartiet. I Nordamerika betecknar "rump roast" ofta ett snitt från det övre bakkvarteret med måttlig mörhet; i brittisk och australiensisk nomenklatur kan "rump" referera till ett mörnare, mer värdefullt snitt. Nordamerikansk rumpbiffstek är måttligt mager med viss intramuskulär fettinlagring. Lång ugnsstekning vid låg temperatur (120–150 °C) till 60–65 °C innerltemperatur för medium ger bäst resultat; tillagning till pull-apart (88–95 °C) fungerar också om steken bräseras. Eftertillagning: 3–5 °C.
+Ugnsstekning av en rumpstek i amerikansk mening — alltså en bit av rullens eller rostbiffens typ — handlar om att nå 55–65 °C i mitten utan att torka ut det magra köttet. Två upplägg fungerar: hög start på 200–240 °C i 15–20 minuter för skorpans skull och sedan 160–190 °C, eller låg ugn på 120–130 °C hela tiden med bättre vätskehållning men blekare yta. Bindväven är måttlig och köttet behöver ingen kollagenurlakning, så någon bräseringstemperatur är inte poängen här. Steken är fastare i fibern än en entrecôtestek och fortsätter stiga 4–7 °C efter uttag i en varm ugn — lägg sonden från änden mot mitten av den magra muskeln och dra ur den i tid. Låt steken vila 20–30 minuter och skär den tvärs över fibrerna.
 
 ## Source recipes
 

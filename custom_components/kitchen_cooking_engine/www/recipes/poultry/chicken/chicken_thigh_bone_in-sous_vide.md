@@ -35,6 +35,12 @@ than by a high endpoint, which is why bath charts substitute for pull temperatur
 This leaf records one fetched source (Anova / J. Kenji López-Alt). Sous-vide thigh recipes
 from other traditions were not fetched this session, so this is partial research.
 
+## Styckesprofil
+
+Sous vide håller vattnet på exakt temperatur, så köttet når målet jämnt. För den här detaljen betyder det att benet håller igen värmen och skinnet ska bli krispigt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Avsluta med en snabb bryning i panna eller på grill för yta och smak. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipes
 
 ### 1. J. Kenji López-Alt / Anova Culinary Recipes — Chicken Thigh

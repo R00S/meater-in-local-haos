@@ -13,6 +13,11 @@ cut_type: Oily Fish
 
 This Caribbean preparation braises already-smoked, salted herring flakes briefly in a tomato, onion, pepper and herb sauce after rehydration. The source uses the traditional *red herring* form, so this leaf records a cooked smoked-fish preparation rather than implying that it applies to fresh herring. The fish needs only a short simmer to take on the sauce; the recipe does not state a core temperature or a measured endpoint. The title method is supported by an award-winning Caribbean food writer's published recipe, though more sources are needed before making broader claims.
 
+
+## Styckesprofil
+
+Den här bräseringen är karibisk: redan rökt och saltad sill (*red herring*) flisas, vattnas ur och får sedan sjuda kort i en sås på tomat, lök, paprika och örter. Det är alltså en tillagning av färdigrök fisk, inte av färsk sill, och sältan måste smakas av innan såsen saltas. Rätten visar hur långt den rökta sillen rest — från Nordsjön till Västindien — och hur salt fisk används som smaksättare snarare än som huvudråvara.
+
 ## Source recipes
 
 ### 1. Chris De La Rosa / CaribbeanPot.com — Stewed Red Herrings (smoked herring)

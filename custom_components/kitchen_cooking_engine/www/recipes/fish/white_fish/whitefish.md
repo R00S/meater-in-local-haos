@@ -48,7 +48,7 @@ Whitefish (*Coregonus* spp., Swedish: sik, Finnish: siika, German: Felchen / Ren
 
 ## Styckesprofil
 
-Sik (*Coregonus* spp.; finska: siika; tyska: Felchen / Renke; franska: corégone) är en grupp magra, finstrukturerade sötvattens- och brackvattenslaxfiskar. Viktiga arter är europeisk sik (*Coregonus lavaretus*), siklöja (*Coregonus albula* / finska: muikku) och nordamerikansk lake whitefish (*Coregonus clupeaformis*). Sik har mild, ren smak, låg fetthalt (2–5 g/100 g) och delikat vitt kött. Skinnet krispas fint i panna. Sik är en högt uppskattad matfisk i Skandinavien, särskilt i Finland och Sverige, där den pannstekas (*sikafilé*), varmröks i röklåda (abu-röken), grillas hel eller ugnsbakas. Kall- och varmrökt sik är en finsk specialitet. I tyska Alpregioner steks och röks Felchen/Renke från Bodensjön. Sond placeras i tjockaste tvärsnittet av filén eller, för hel fisk, bakom skuldran.
+Sik (*Coregonus* spp.) är en grupp magra, finstrukturerade laxartade fiskar i sjöar och brackvatten, med europeisk sik (*Coregonus lavaretus*) som den viktigaste arten. Siklöjan (*Coregonus albula*), som i Finland heter muikku, är en mindre släkting som ofta äts hel och stekt. I Sverige fiskas sik i Bottenviken och i norrländska sjöar, och den säljs hel, som filé och som rom, där sikromen är en uppskattad råvara. Köttet är vitt, fint och milt med en svag sötma, och fetthalten är låg. Sik är känslig för värme och blir torr snabbt: ugnsbaka eller stek den kort, eller rök den hel. Sonden sätts i den tjockaste delen bakom huvudet.
 
 ## Research files by cooking method
 

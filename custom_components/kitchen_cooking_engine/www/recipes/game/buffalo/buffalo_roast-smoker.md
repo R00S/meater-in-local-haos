@@ -25,6 +25,10 @@ internal temperature, usually 165 °F. Carryover is negligible at these temperat
 comes off at 95 °C or above and gets cubed and rested, so the last degrees are irrelevant and no
 source relies on them.
 
+## Styckesprofil
+
+Rökt buffelstek tillagas indirekt på låg värme med rök och passar bäst för de grövre delarna, som ska dras långt förbi biffgraderna tills bindväven gett upp. Håll en jämn temperatur, linda steken när ytan är tillräckligt mörk och mät i den tjockaste muskeldelen. Låt den vila länge före skärning.
+
 ## Source recipes
 
 ### 1. Benjamin Lee Bison (US) — Smoked Pulled BBQ Bison

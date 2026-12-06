@@ -52,9 +52,7 @@ Pork belly (*svinekam* / *flæskesteg*, Danish; *Schweinebauch*, German; *pancet
 
 ## Styckesprofil
 
-Fläskbuk (*svinekam* / *flæskesteg* danska; *Schweinebauch* tyska; *pancetta tesa* italienska) är den ventrala bröstkorgsväggen — den skiktade strukturen av hud, subcutant fett, interkostalsmuskler och intramuskulärt fett. Det är det fetaste snittet av grisen.
-
-Denna fettrikedom gör det idealisk för långsam tillagning (sous vide, bräsering, rök) som smälter ned fettet och bindväven till silkig textur, men också för hög-temperatur-rosting där svålen karameliserar till kris. Innertemperatur: **80–88 °C** för genomstekt (ugn/grill); **72–78 °C** för sous vide.
+Sidfläsk är grisens buksida — skiktet av fett och magert kött mellan bringan och skinkan — och säljs i svensk butik med svål, rimmad eller torkad. Det är samma detalj som i amerikansk styckning kallas pork belly, medan bacon är sidfläsk som saltats och rökts. Fettet gör den nästan omöjlig att torka ut, men svålen kräver lång tid för att bli mjuk eller krispig. I svensk matlagning används sidfläsk i ärtsoppa, stekt med lök och som stekfläsk, och som hel bit ugnsstekt med svålen kvar.
 
 ## Research files by cooking method
 

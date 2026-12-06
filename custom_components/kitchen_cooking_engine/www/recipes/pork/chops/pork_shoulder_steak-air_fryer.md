@@ -26,17 +26,7 @@ time, not at the end.
 
 ## Styckesprofil
 
-Airfryer är en liten konvektionsugn, och för en halssteak betyder det samma omgivande
-värme som `oven_roast` levererad med högre hastighet i en mindre kammare: fettet smälter
-snabbare, ytorkningen är risken, och luftströmmen bränner alla ytor utan att vända. De
-hämtade källorna använder en konfiguration med lokala variationer: förvärmning sedan en
-enkel 8–15 minuters gol vid 180–200 °C, med en vändning eller ingen, och enkel kryddning
-(torrrubb, vitlök-salt-paprika eller koreansk sojapastemarinad). Tiderna ligger trängt —
-8 minuter för tunna amerikanska steaks, 13–15 minuter för tjocka brittiska eller tyska —
-och två av fyra källor publicerar sondmål medan de två andra bedömer "genomstekt". Metodens
-fysik för detta snitt speglar pannans gradient i miniatyr: korgen steker utsidan hårt
-medan mitten hänger efter, så tjocklek styr tiden mer än klockan. Sond i mitten av den
-tjockaste steaken vid källornas tidigaste kontrolltid, inte i slutet.
+Airfryern är en liten konvektionsugn, och för en bogskiva betyder det samma omgivande värme som i ugnen men med högre lufthastighet: fettet smälter snabbare, ytan torkar snabbare och luftströmmen bränner alla sidor utan att skivan behöver vändas många gånger. Förvärm korgen och lägg skivan i ett lager. Bogskivan är förlåtande och blir saftig även om den får några grader för mycket.
 
 ## Source recipes
 

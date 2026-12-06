@@ -16,9 +16,7 @@ Pork belly (svinekam/flæskesteg in Danish; Schweinebauch in German/Austrian) is
 
 ## Styckesprofil
 
-Fläskbuk (*svinekam*/*flæskesteg* danska; *Schweinebauch* tyska) är den quintessentiella nordiska och tyska söndagssteken. Nyckeln är svål/svört (*svær* / *Kruste*): svålen måste ritsas djupt, saltas generöst och placeras plant för att uppnå jämn knäppande-kris.
-
-Standardteknik: förkoka svålen ned i salt vatten för att öppna porerna, börja med svålen nedåt i het panna, sedan tillsätt buljong och koka täckt vid 150–160 °C i 2–3 timmar; avsluta med svålen uppåt under grillelementet. Innertemperatur: **80–88 °C (176–190 °F)** för genomstekt, saftig buksteak. Eftertillagning: 3–4 °C.
+Sidfläsk på grillen ska skäras i skivor eller bitar och grillas på medelhög direktvärme så att fettet renderar utan att flamma upp. Vänd ofta och flytta bitarna bort från glöden om det flammar. Svålen blir krispig om den skärs i rutor och saltas före grillning.
 
 ## Source recipes
 

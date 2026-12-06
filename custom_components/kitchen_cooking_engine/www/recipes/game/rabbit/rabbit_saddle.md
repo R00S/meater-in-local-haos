@@ -59,9 +59,7 @@ and carryover is 2–3°C, so the cut demands close monitoring. Stuffed or rolle
 
 ## Styckesprofil
 
-Kaninryggen (sadelstycket) är ryggradens sektion med de mest möra, magraste musklerna. Ugnsrostning passar ryggen bra — speciellt hel med ben, fylld eller knuten. Stekningstid är kort: 20–25 minuter vid 180 °C för en hel rygg.
-
-Innertemperatur: **65–72 °C (149–162 °F)** för fullt genomstekt och saftig. Överskrid inte 75 °C — den magra muskeln torkar snabbt. Eftertillagning: 2–3 °C. Sond insatt längsvis i den tjockaste ländryggen, parallellt med ryggraden. Vila 5–8 minuter täckt före skärning.
+Kaninsadel är ryggens sektion med de möraste och magraste musklerna, och den rostas hel, fylld eller ihopbunden. Stektiden är kort — en hel sadel är klar på omkring 20–25 minuter i ugn — och köttet är färdigt vid 71 °C men saftigast om det tas av vid 63 °C och får vila. Låt sadeln aldrig gå långt över 71 °C, då torkar den magra muskeln. Sond längs med ryggraden, vila täckt före skärning, eftervärmning omkring 2 °C.
 
 ## Research files by cooking method
 

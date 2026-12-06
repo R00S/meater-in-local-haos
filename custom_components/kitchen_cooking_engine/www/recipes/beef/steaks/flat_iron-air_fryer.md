@@ -15,7 +15,8 @@ The flat iron steak is taken from the infraspinatus muscle of the beef shoulder 
 
 ## Styckesprofil
 
-Flat iron steak tas från infraspinatus i skulderbladet, separerad från det centrala gristle-bandet som löper genom top blade. Eftersom infraspinatus arbetar lite behåller den enastående intramuskulärt fett för ett icke-ländsnitt, vilket ger djup nötig, något smörig smak jämförbar med ribeye till en bråkdel av priset. Individuella biffar är typiskt 200–350 g och 2–3 cm tjocka – en storlek som passar air fryerns kompakta varmluftsskåp väl. Air fryerns hög-hastighetskonvektion vid 200–205 °C torkar ytan snabbt och driver Maillard-reaktionen utan dedikerad grill eller spis. Eftervärmen är måttlig, vanligtvis 2–3 °C efter uttag från korgen, så att dra 3 °C under avsedd serveringstemperatur är standard.
+Airfryern är i praktiken en liten varmluftsugn, och för fjäderbladsbogen (flat iron/luffarbiff) innebär det att den jämna, platta formen på 2–3 cm får god kontakt med den cirkulerande heta luften: ytan torkar snabbt och får färg utan att biffen behöver vändas många gånger. Vid 200–205 °C tar en biff av den här storleken oftast 8–12 minuter, beroende på airfryerns effekt och hur full korgen är. Eftersom detaljen är så pass mör blir den genomvarm utan att torka ut, men den tunna profilen gör marginalen mellan medium-rare och genomstekt kort — kontrollera med sond tidigt i stället för att gå på klockan. Eftervärmen är måttlig, 2–3 °C, så dra 3 °C under målet. Innertemperatur: 54–57 °C medium-rare.
+
 ## Source recipes
 
 ### 1. Air-Fryer Flat Iron with Herb Butter (inspired by J. Kenji López-Alt / Serious Eats)

@@ -36,6 +36,10 @@ None of the six fetched sources states an internal temperature. Every one of the
 and a visual cue only, so this leaf records no pull temperature and draws no temperature
 consensus.
 
+## Styckesprofil
+
+Pochering är skonsamt mot kummelns lösa flagor: filén läggs i sjudande saltad buljong eller mjölk med lagerblad och får dra tills köttet är ogenomskinligt och lättar från benet. Metoden passar till kall fisk, sallad och fisksoppa, där flagorna inte behöver hålla ihop.
+
 ## Source recipes
 
 ### 1. Poached Hake with Honey and Soy Vinaigrette and Quick-Pickled Mushrooms — Michael Caines

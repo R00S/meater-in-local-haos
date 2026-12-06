@@ -13,6 +13,10 @@ cut_type: Ribs
 
 Grilling exposes the meat-covered front pork ribs to direct or indirect heat. The cut-exact Swedish recipe grills individual ribs with a coconut marinade; the other retained recipes use ribs whose exact correspondence is uncertain. Thick and thin sections can cook differently, and fat dripping over fire can cause flare-ups. The sources do not quantify carryover.
 
+## Styckesprofil
+
+Tjocka revben på grillen kräver indirekt värme: de är för köttrika för att klara direkt glöd hela vägen utan att ytan bränns före mitten. Lägg dem på den kalla sidan med locket på och låt dem gå länge, och flytta dem över glöden först mot slutet för färg och glasyr. Vänd dem med jämna mellanrum och håll koll på temperaturen i locket.
+
 ## Source recipes
 
 ### 1. Swedish (Svenskt Kött) — Grillade tjocka spjäll med jordnötssås

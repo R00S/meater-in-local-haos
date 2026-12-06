@@ -30,9 +30,9 @@ Target internal temperature: **165 °F (74 °C)** — USDA minimum for poultry, 
 
 ## Styckesprofil
 
-Benfritt, skinnfritt kycklingbröst är ett extremt magert snitt som kokar snabbt och kan torka ut lätt. Nyckeltekniker: banka till jämn tjocklek; använd het ugn (200–220 °C); marinera eller brina för fuktighet; sond.
+Ugnsbakning ger jämn omgivningsvärme runt hela detaljen. För den här detaljen betyder det att det magra bröstköttet inte får gå över målet, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
 
-Tillagningstid: 18–22 min vid 200–220 °C. Innertemperatur: **74 °C (165 °F)** USDA-minimum. Eftertillagning: 2–3 °C. Sond längsmed bröstets tjockaste del. Vila täckt 5 minuter. Överkokning är det vanligaste problemet — sonden löser det definitivt.
+Ställ formen mitt i ugnen och vänd en gång så att allt blir jämnt. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

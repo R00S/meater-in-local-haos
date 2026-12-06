@@ -13,6 +13,10 @@ cut_type: Oily Fish
 
 Oven broiling applies strong radiant heat from above and cooks mackerel quickly, usually skin-side down on a tray close to the element. The fish's oil and skin tolerate high top heat, while the short cook helps preserve moist flesh; recipe endpoints are opaque or flaky rather than measured internal temperatures. This is a distinct oven method in the enum, not outdoor grilling.
 
+## Styckesprofil
+
+Grillning i ugn ger makrillen brynt yta ovanifrån utan galler: filén läggs på plåt med skinnsidan upp nära elementet tills skinnet bubblar och får färg. Vänd den inte i onödan — fisken är mör och faller lätt sönder — och ta ut den när köttet precis blivit ogenomskinligt.
+
 ## Source recipes
 
 ### 1. Bon Appétit — Broiled Mackerel with Scallions and Lemon

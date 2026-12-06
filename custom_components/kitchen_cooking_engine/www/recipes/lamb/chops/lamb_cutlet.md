@@ -2,7 +2,7 @@
 type: cut
 slug: lamb_cutlet
 name: Lamb Cutlet
-name_sv: Lammkotlett
+name_sv: Franskad lammkotlett
 name_da: Lammekotelet
 category: lamb
 meat: lamb
@@ -64,9 +64,7 @@ Target: **52–57 °C (126–135 °F)** for medium-rare. They overcook rapidly g
 
 ## Styckesprofil
 
-Lammfilékotletter (tunna, Frenchade ryggkotletter) är det mest förfinade lammskivesnittet — ett enskilt revbenslben med köttet format till en liten medaljon. De är ett bistroklassiker i Frankrike och UK, ett restaurangmärke i Australien och Nya Zeeland, och populärt festmat i Mellanöstern och Sydasien.
-
-Sear vid hög värme, 2–3 minuter per sida. Sond in i den tjockaste muskeldelen borta från benet. Innertemperatur: **57–63 °C (135–145 °F)** för medium-rare till medium. Eftertillagning: 2–3 °C. Vila täckt 3–5 minuter. Tunnare snitt (< 2 cm) kokar mer sällan än tjockare snitt.
+En franskad lammkotlett är en enkel revbens­kotlett där benet skrapats fritt från kött och fett och köttet formats till en liten medaljong; det är samma kotlett som på svenska menyer ofta kallas lammkotlett på revben. Den tas från den främre delen av kotlettraden, där revbenen sitter tätt, och andelen kött per ben är mindre än på en parkotlett. I svensk butik säljs den färdigfranskad, oftast i paket om fyra eller sex, och franseningen är hantverk — därför kostar de mer än vanliga kotletter. Stek dem hastigt i het panna, ett par minuter per sida, och håll koll på den tunna medaljongen och dra den vid medium-rare, så att kärnan är rosa. Vila några minuter; eftervärmen är bara 2 °C i en så tunn bit.
 
 ## Research files by cooking method
 

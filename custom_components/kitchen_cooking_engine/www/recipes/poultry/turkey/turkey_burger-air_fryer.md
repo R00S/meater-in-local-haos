@@ -14,7 +14,9 @@ An air-fried turkey burger is the same 150–180 g ground-thigh patty as the gri
 
 ## Styckesprofil
 
-En airfryer-tillagad kalkonburger är samma 150–180 g malt-lårbiff som grill- eller pannsearing-beredningen, tillagad i konvektionsfläkt-miljön av en airfryer vid 190–200 °C. Den höga lufthastigheten ger en jämt krispig yta utan olja. Innertemperatur: 74 °C. Eftertillagning: 2–3 °C. Tillagnings tid: 12–15 minuter.
+Air fryer är en liten varmluftsugn med hög lufthastighet. För den här detaljen betyder det att hela biffen måste upp i temperatur, eftersom färs är blandad rakt igenom, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Förvärm och lägg i ett lager, annars blir ytan ångad i stället för brynt. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

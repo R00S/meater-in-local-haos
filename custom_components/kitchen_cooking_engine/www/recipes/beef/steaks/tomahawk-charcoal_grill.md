@@ -19,7 +19,7 @@ Target internal temperatures (charcoal grill):
 
 ## Styckesprofil
 
-Tomahawk-biffen på träkol är den ultimata utomhustillagningsupplevelsen — det enorma benhantaget gör det möjligt att ställa den upprätt bredvid kolorna för vila. Träkol-grillad tomahawk kräver samma omvänd searing-princip som gassgrill: indirekt värme för att föra kärnan upp säkert, sedan direkt hög värme för karamelisering. Träkolsröken sätter sig i det tjockskurna ribeyets djupa fettmarmorering. Innertemperatur: 54–57 °C medium-rare. Eftertillagning: 4–6 °C för ett 1,5–2 kg exemplar.
+Över träkol blir tomahawken en av de starkaste utomhusupplevelserna: det långa benet gör att steken kan ställas upprätt mot glöden när den vilar. Metoden är densamma som på gasol — indirekt värme för att föra kärnan upp säkert, sedan direkt hög värme för skorpan — men kolelden ger en bryning på fettkappan som gasol inte kan matcha. Använd hård vedkol av ek, stenek eller bok för bästa smak. Kärnan ska nå 55–57 °C och dragtemperaturen ligga på 52–54 °C för medium-rare, med märkbar eftervärmning för ett exemplar på 1,5–2 kg.
 
 ## Source recipes
 

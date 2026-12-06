@@ -28,7 +28,7 @@ MEATER probe inserted through the thick end of the loin muscle (*longissimus dor
 
 ## Styckesprofil
 
-Ugnsstekning av frenchad rack of lamb är en tvåstegsmetod: sear fettkappan och köttytorna i het ugnsfast panna (2–3 min per sida), lägg sedan racket bensidan ned i 200–220 °C ugn i 15–20 minuter. En örtkorpa (*persillade* — senap + ströbröd + örter) appliceras innan ugnen för ett aromrikt ytskikt. Innertemperatur: **52–57 °C (126–135 °F)** för medium-rare. Eftertillagning: 4–6 °C. Dra vid 50–52 °C. Sond längs loin-muskeln (*longissimus dorsi*) borta från benet. Vila 5–8 minuter täckt.
+Racken ska ha kort tid och hög värme: bryn den runt om i het panna, stryk på senap och en örtkorpa av persilja, vitlök och ströbröd och sätt in den i ugnen tills korpan fått färg och kärnan är rosa. Mät i kotlettradens muskel, borta från benet — benen leder värme och ger missvisande värden om sonden ligger för nära. Låt racken vila en stund innan den skärs i skivor per revben, så att saften hinner sätta sig. Servera med skyn från pannan.
 
 ## Source recipes
 

@@ -2,7 +2,7 @@
 type: cut
 slug: pollock
 name: Pollock
-name_sv: Sei
+name_sv: Sej
 name_da: Sej
 category: fish
 meat: white_fish
@@ -49,7 +49,7 @@ Pollock / saithe (*Pollachius virens*, Swedish: sei / gråsej, German: Seelachs 
 
 ## Styckesprofil
 
-Sei (*Pollachius virens*; tyska: Seelachs/Köhler; norska/danska: sei/sej; franska: lieu noir) är en stor atlantisk torskfamiljesfisk och en av de mest sålda matfiskarna i Skandinavien och Nordeuropa. Trots det svenska supermarknadsnamnet *Seelachs* (som är en tysk marknadsföringsterm) är sei inte relaterad till lax utan en äkta torskfamiljesfisk. Fetthalt mycket låg (1–2 g/100 g), köttet grå-beige men vitnar vid tillagning, milt smaksatt med lätt fastare textur än torsk. Vanliga beredningar: pannstekning med mjöl-/ströbrödsbeläggning, ugnsbakning, luftfrys. Varmrökning av seifilé i röklåda är tradition i Norge och Skottland. Sond placeras i tjockaste tvärsnittet av filén.
+Sej (*Pollachius virens*) är en stor torskfisk från Nordatlanten och en av de mest sålda matfiskarna i Skandinavien — i Norge och Danmark heter den sei, i Tyskland Seelachs och i Frankrike lieu noir. Köttet är vitt till lätt grårosa, fastare och grövre i fibern än torsk, med en tydligare, lite sötare smak, och det håller ihop bra i grytor och panna. Därför går den igen i allt från fiskpinnar och fiskgratäng till fiskburgare, och i Sverige säljs den färsk som filé, fryst och rökt. Sejen är mager och blir torr om den steks igenom, så håll tiden kort och ta av den när flagorna precis blivit ogenomskinliga. Sonden sätts i den tjockaste delen av filén.
 
 ## Research files by cooking method
 

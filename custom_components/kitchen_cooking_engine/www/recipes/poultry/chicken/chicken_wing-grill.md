@@ -30,9 +30,9 @@ Wings are dark meat and can tolerate slight overcooking; pulling them at 165–1
 
 ## Styckesprofil
 
-Grillning av kycklingvingar över direkt värme skapar en kombination av strålnings- och konvektionsvärme som ingen annan metod replicerar. Skinnet smälter ned mer gradvis på grillen jämfört med air fryern, men den direkta kontakten med het järngaller ger den karakteristiska karameliserade grillytan.
+Grillning ger torr hög värme och en brynt yta. För den här detaljen betyder det att skinnet ska renderas och bli krispigt utan att köttet torkar, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
 
-Grilla vid medel-direkt värme, 20–25 minuter med regelbunden vändning var 5:e minut. Innertemperatur: **74 °C (165 °F)** USDA-minimum. Eftertillagning: 2–3 °C. Sond insatt i trommelstockens tjockaste del, borta från humerusbenet.
+Vänd ofta och lägg över på indirekt värme om ytan får färg först. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

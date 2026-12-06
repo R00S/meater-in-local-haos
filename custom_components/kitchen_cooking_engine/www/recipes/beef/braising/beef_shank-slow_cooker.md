@@ -17,7 +17,7 @@ Beef shank cooked in an electric slow cooker is the same long-collagen-conversio
 
 ## Styckesprofil
 
-Oxlägg tillagat i en elektrisk slowcooker är samma långsamma kollagenomvandling som en brässering i gjutjärnsgryta, men utförd i en försluten miljö som håller tillagningsvätskan på jämn 85–95 °C (låg inställning) utan bevakning. Styckningsdetaljens kombination av tät bindväv och centralt märgben gör den idealisk för slowcooker — den långa, obevakade tillagningen omvandlar kollagenet fullständigt till gelatin, märgen smälter ner i såsen och den ångförseglande miljön håller köttet nedsänkt i sin berikade vätska under hela tillagningen. Att bryna köttet i stekpanna innan det läggs i slowcookern är avgörande för djup smak; slowcookern i sig bidrar ingen av den Maillard-bryning som en stekpanna eller ugnsrostning ger. Temperaturstegringen efter tillagning är obefintlig.
+Slowcookern gör samma sak som grytbrässeringen men utan tillsyn: den håller vätskan strax under kokpunkten, 85–95 °C på låg inställning, i många timmar, och den slutna keramikgrytan behåller den fukt som annars avdunstar. Oxlägget hör till de tacksammaste styckena för apparaten just för att det kräver tid snarare än precision. Bryn skivorna i panna först — slowcookern ger ingen ytbryning alls, och utan bryning blir såsen tunn. Lägg märgbenen i vätskan, de bidrar med fett och smak. Eftervärmningen är noll.
 
 ## Source recipes
 

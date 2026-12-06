@@ -27,6 +27,10 @@ not overcook)", the other says "grill or pan-fry to medium doneness, about 4–5
 side". Those are whole-muscle habits applied to ground meat, and they are exactly the mistake
 the USDA 160 °F rule exists to prevent. They are recorded here as divergence, not as guidance.
 
+## Styckesprofil
+
+Älgfärs på grill formas till biffar med bindemedel — ströbröd, ägg, riven lök eller lite fläskfett — eftersom den magra färsen annars smular sönder. Grilla över direkt värme, vänd en gång och ta av när färsen är genomstekt. Lägg inte biffarna på eftervärme; de torkar fort.
+
 ## Source recipes
 
 ### 1. Reader's Digest Canada — The Ultimate Moose Burger (chef Katie Hayes, Newfoundland)

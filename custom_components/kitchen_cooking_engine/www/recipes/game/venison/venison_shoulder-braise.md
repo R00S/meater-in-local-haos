@@ -18,9 +18,8 @@ Venison shoulder braised low and slow becomes fall-apart tender as the substanti
 
 ## Styckesprofil
 
-Viltbog bräserad lågt och långsamt blir fall-från-benet-mört då det betydande kollageninnehållet (högre än i benet eller loin) omvandlas till gelatin under 1,5–3 timmar av skonsam fuktig tillagning. Europeisk standardmetod: sear all om i het olja för att utveckla färg och Maillard-aromer, sedan braisera täckt i ugn vid 160–170 °C.
+Bräserad hjortbog är den mest smakrika delen av djuret och den som belönar lång tillagning bäst: bindväven i den hårt arbetade framdelen omvandlas till gelatin under 1,5–3 timmar vid 160–170 °C i täckt gryta. Bryn bogen runt om i het olja först, så att Maillard-aromer och färg byggs upp, och bräsera sedan med rödvin, viltfond, lök, morot, enbär och rosmarin. Innertemperatur: **88–95 °C** när köttet faller av benet. Sond i den tjockaste muskeln, borta från skulderbladsbenet, och eftervärmning är försumbar eftersom köttet ligger i vätska.
 
-Innertemperatur: **88–95 °C (190–203 °F)** för fall-från-benet. Eftertillagning: försumbar (braiseringsvätska). Sond i tjockaste köttmassan, borta från skulderbladsben.
 
 ## Source recipes
 

@@ -19,9 +19,7 @@ Target internal temperatures (pan fry):
 
 ## Styckesprofil
 
-Fläskbuk med svål — den nordiska och tyska söndagssteken — tillagas med djupt ritsad, saltad svål för optimal knäppande-kris. Air fryer-metoden: 200 °C, 30–40 min med svålen uppåt, ger intensivt krispig svål snabbare än konventionell ugn.
-
-Innertemperatur: **80–88 °C (176–190 °F)** för genomstekt, saftig fläskbuk. Eftertillagning: 3–4 °C. Sond in i tjockaste köttmassan, borta från revbensben och svål. Vila täckt 10 minuter.
+Pannstekning av sidfläsk är vardagsmat: tärnat eller skivat fläsk steks på medelhög värme så att fettet smälter ut och bitarna blir gyllene och krispiga. Ta upp fläsket och använd fettet i pannan till lök eller sås. Rimmad sidfläsk behöver inget extra salt.
 
 ## Source recipes
 

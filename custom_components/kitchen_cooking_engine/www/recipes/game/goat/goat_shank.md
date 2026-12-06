@@ -39,9 +39,7 @@ The goat shank (*getlägg*, Swedish; *jarrete de cabra*, Spanish; *kuzu kolu*, T
 
 ## Styckesprofil
 
-Getlägg (*getlägg*, svenska; *jarrete de cabra*, spanska; *kuzu kolu*, turkiska; *paaya*, urdu) är den nedre delen av benet — *radius/ulna* (fram) eller *tibia/fibula* (bak) och omgivande muskulatur. Skaftmusklerna är bland de mest hårt arbetade i slaktkroppen: täta, hårt fibriga och packade med kollagenrik bindväv och benmärg.
-
-Getlägg skiljer sig från lammlägg i att get i allmänhet slaktas vid äldre ålder (6–18 månader), vilket innebär tätare kollagen och starkare smak med längre braiseringsperiod (2,5–3 timmar). Innertemperatur: **88–95 °C** för fall-från-benet-möra resultat. Eftertillagning: försumbar.
+Getlägg är den nedre delen av benet — underarm eller underben — med sin täta, hårt arbetade muskulatur och mycket kollagenrik bindväv. Det är en klassisk grytdetalj i Mellanöstern, Nordafrika och Sydasien, och i Sverige säljs den främst hos specialhandlare och gårdsbutiker. Geten är äldre vid slakt än lammet, så läggen behöver längre tid: bräsering i vätska tills köttet lättar från benet. Sondens värde är underordnat gaffelprovet — detaljen är mör först när bindväven gett upp.
 
 ## Research files by cooking method
 

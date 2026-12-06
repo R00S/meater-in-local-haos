@@ -20,9 +20,7 @@ Target internal temperatures (smoker):
 
 ## Styckesprofil
 
-Rökning av tri-tip lågt och långsamt vid 107–120 °C (225–250 °F) ger exceptionella resultat: det magra köttet absorberar trädröksmak djupt, och den låga temperaturen förhindrar de magra delarna från att torka ut. Hickory är det traditionella trädet för nötkött; mesquite fungerar men är mer aggressivt. Pelletrökar är idealiska (konsekvent temperatur, ingen övervakning); kolgrill-rökar ger mer autentisk smak.
-
-Dragtemperaturen är 57–60 °C (135–140 °F) för medium, sedan en kort searing för skorpan. Tri-tipens triangelform innebär att den tunna änden alltid blir mer genomstekt — sonden ska placeras i den tjockaste sektionen. Tillagningstid: ungefär 30 minuter per pund (65 min/kg) vid 107 °C. Innertemperatur: 57–63 °C (medium). Skär alltid tvärs mot fibern — fibern byter riktning i mitten av snittet.
+Långsam rökning vid 107–120 °C passar tri-tip utmärkt: det magra köttet tar upp röksmak djupt och den låga temperaturen hindrar de magra partierna från att torka ut. Hickory är det klassiska träslaget till nötkött, medan mesquite fungerar men är aggressivare. Pelletrök ger jämn temperatur utan passning, medan kolgrill med röklock ger mer autentisk smak. Den avsmalnande formen gör att den tunna änden blir mer genomstekt — mät i den tjockaste delen. Dra vid 54–57 °C för medium-rare (57–63 °C vid bordet) eller 57–60 °C för medium, räkna cirka 65 minuter per kilo vid 107 °C och avsluta med en kort bryning för skorpan.
 
 ## Source recipes
 

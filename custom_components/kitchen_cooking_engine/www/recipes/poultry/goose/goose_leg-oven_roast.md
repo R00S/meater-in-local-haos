@@ -28,7 +28,9 @@ Target internal temperature: **175–185 °F (79–85 °C)** — best texture; U
 
 ## Styckesprofil
 
-Gåsben är stora, kollagenrika snitt som gynnas av måttliga till låga ugnstemperaturer och förlängda stekningstider. Till skillnad från bröstet torkar gåsben inte ut av värme — de behöver ihållande värme för att bryta ner bindväven. Innertemperatur: 80–85 °C. Tillagnings tid: 2–3 timmar vid 160–170 °C.
+Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att bindväven i det stora benet behöver lång tid på låg värme, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

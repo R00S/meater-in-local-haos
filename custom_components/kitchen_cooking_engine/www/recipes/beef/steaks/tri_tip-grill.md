@@ -18,7 +18,7 @@ Target internal temperatures (grill):
 
 ## Styckesprofil
 
-Tri-tip på grillen drar nytta av tvåzonsuppställning (direkt för krusta, indirekt för insida). Eftersom det är ett oregelbundet triangelformat snitt (tjockare i mitten, avsmalnande i ändarna) kokar den tunna änden fortare. Hantera formen genom att lägga den tunna spetsen mot den svalare kanten av indirekt zon. Innertemperatur: 54–60 °C. Eftertillagning: 3–5 °C. Skär alltid tvärs mot fibern för möra skivor.
+På grill mår tri-tip bäst av två zoner: direkt värme för skorpan och indirekt värme för insidan. Eftersom biten är ojämnt triangelformad — tjock i mitten, avsmalnande mot ändarna — blir den tunna änden klar långt före den tjocka om allt sker över direkt värme. Lägg därför den smala änden mot den svalare kanten av den indirekta zonen: 20–30 minuter på cirka 175 °C och en kort avslutande bryning ger jämnast resultat. Marinaden som används vid ugnsstekning fungerar lika bra här, och de brynta kanterna tillför ytterligare en smakdimension. Dra vid 54–57 °C, vila 10–15 minuter till 57–60 °C och skär tvärs över fibern.
 
 ## Source recipes
 

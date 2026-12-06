@@ -18,9 +18,7 @@ Braising the venison leg (haunch) results in a deeply flavoured, fall-apart tend
 
 ## Styckesprofil
 
-Bräsering av viltstekslägg (haunche) resulterar i ett djupt smakratt, fall-från-benet-mört kött — det europeiska ekvivalenten till en köttgryta. Till skillnad från ugnsstekning använder bräsering en avsevärd mängd vätska (vin, fond eller en kombination) i ett täckt kärl, vilket skapar en ångmiljö.
-
-Innertemperaturen är nödvändig men inte tillräcklig: lagg behöver hålla vid 88–95 °C i 2–3 timmar för fall-från-benet-resultat. Eftertillagning: försumbar (omgivande vätska). Sond i tjockaste köttmassan, borta från ben. Klassiska beredningar: *Wildschäufer*, fransk *daube de chevreuil*, brittisk *braised venison haunch*.
+Bräserat hjortlår tar hand om de grövre delarna av bakdelen: bryn bitarna runt om, lägg dem i en gryta med rödvin, viltsås eller fond, lök, enbär och timjan och låt dem småputtra under lock. Köttet är magert men bindväven i ytterlår och rulle behöver tid innan den mjuknar, så rör inte om i onödan. Sonden visar framsteg; gaffeln avgör när köttet faller isär.
 
 ## Source recipes
 

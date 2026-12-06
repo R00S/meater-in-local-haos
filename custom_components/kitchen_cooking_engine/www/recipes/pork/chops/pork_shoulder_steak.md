@@ -63,9 +63,7 @@ Pork shoulder steak (*nakkesteak* in Danish, *Schweinenackensteak* / *Schopfstea
 
 ## Styckesprofil
 
-Bogskiva (*nakkesteak* danska, *Schweinenackensteak* / *Schopfsteak* tyska/österrikiska, *karkówka* polska) är skuren från halssektionen av fläskbogen. Denna muskel är tätare marmorerad än loin-snitten — typiskt 8–15 % intramuskulärt fett — vilket gör bogskivan saftigare och mer förlåtande vid hög värme.
-
-Pannstekning: medel-hög värme, 3–4 minuter per sida. Innertemperatur: **70–74 °C (158–165 °F)** för genomstekt med saftighet kvar; **63 °C** USDA-minimum. Eftertillagning: 3–4 °C. Sond insatt horisontellt från sidan in till mitten av steaken. Inte lika känslig för överkokning som magra snitten.
+Bogskiva, eller halskotlett, skärs av grisens bog och nacke — det svenska framdelsköttet mellan karrén och bringan, som i amerikansk styckning kallas pork shoulder steak eller blade steak. Här sitter mer insprängt fett och mer bindväv än i kotlettraden, vilket gör skivan förlåtande: den tål hård värme utan att torka och blir smältande mjuk av längre tid i vätska. I svensk butik säljs den som bogskiva eller skivas ur fläskbogen, ibland rimmad. Skär den tvärs fibrerna vid servering.
 
 ## Research files by cooking method
 

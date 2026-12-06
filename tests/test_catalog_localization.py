@@ -6,6 +6,7 @@ import importlib.util
 import json
 import re
 import sys
+import tempfile
 import unittest
 from pathlib import Path
 
@@ -14,7 +15,6 @@ ROOT = Path(__file__).resolve().parents[1]
 COMPONENT_DIR = ROOT / "custom_components" / "kitchen_cooking_engine"
 RECIPE_DIR = COMPONENT_DIR / "www" / "recipes"
 I18N_DIR = COMPONENT_DIR / "i18n"
-GENERATED_PANEL = COMPONENT_DIR / "www" / "kitchen-cooking-panel.js"
 PANEL_TEMPLATE = COMPONENT_DIR / "www" / "panel-class-template.js"
 METHOD_STYLE_MAP_RE = re.compile(
     r"const MEATER_METHOD_TO_AI_STYLE = \{(.*?)\n\};",
@@ -77,11 +77,21 @@ class CatalogLocalizationTests(unittest.TestCase):
             cls.protein_labels_sv,
             cls.protein_labels_da,
         ) = cls.generator.build_ai_protein_subcategories(cls.tree)
-        cls.generated_panel = GENERATED_PANEL.read_text(encoding="utf-8")
+        # The panel JS is a build artifact, not a committed file: build it from
+        # the same sources the release does, into a temporary path.
+        with tempfile.TemporaryDirectory() as tmp_dir:
+            panel_path = Path(tmp_dir) / "kitchen-cooking-panel.js"
+            assert cls.generator.regenerate_panel(
+                output_path=str(panel_path),
+                copy_android=False,
+                update_const_version=False,
+            )
+            cls.generated_panel = panel_path.read_text(encoding="utf-8")
 
     def test_canonical_cut_names_have_danish_parity(self) -> None:
-        # 187 after ground_moose (Minced Moose) was added on 2026-10-26.
-        self.assertEqual(len(self.overviews), 187)
+        # 193 after roe deer (3 cuts) and pheasant (2 cuts) were added on 2026-12-04,
+        # and pheasant_leg in the 0.10.7.4 research pass on 2026-12-06.
+        self.assertEqual(len(self.overviews), 193)
         missing = [
             str(path.relative_to(ROOT))
             for path, data in self.overviews
@@ -96,11 +106,14 @@ class CatalogLocalizationTests(unittest.TestCase):
         cuts = [cut for cut_type in cut_types for cut in cut_type["cuts"]]
 
         self.assertEqual(len(categories), 7)
-        self.assertEqual(len(meats), 35)
-        self.assertEqual(len(cut_types), 48)
-        self.assertEqual(len({cut_type["name"] for cut_type in cut_types}), 42)
-        # 187 after ground_moose (Minced Moose) was added on 2026-10-26.
-        self.assertEqual(len(cuts), 187)
+        self.assertEqual(len(meats), 37)
+        # 49 since mutton (får) moved from the one "Mutton" group to Kotletter/Stekar,
+        # matching how the lamb cuts are grouped.
+        self.assertEqual(len(cut_types), 51)
+        # 41: "Mutton" is no longer a live grouping (får uses Kotletter/Stekar).
+        self.assertEqual(len({cut_type["name"] for cut_type in cut_types}), 43)
+        # 193 after roe deer and pheasant were added on 2026-12-04, and pheasant_leg on 2026-12-06.
+        self.assertEqual(len(cuts), 193)
 
         for collection in (categories, meats, cut_types, cuts):
             self.assertTrue(all(item.get("name_da") for item in collection))
@@ -135,13 +148,13 @@ class CatalogLocalizationTests(unittest.TestCase):
         )
 
         protein_cuts = [cut for cuts in self.protein_subcats.values() for cut in cuts]
-        # 160 after ground_moose (Minced Moose) was added on 2026-10-26.
-        self.assertEqual(len(protein_cuts), 160)
+        # 166 after roe deer and pheasant were added on 2026-12-04, and pheasant_leg on 2026-12-06.
+        self.assertEqual(len(protein_cuts), 166)
         self.assertTrue(all(cut.get("name_da") for cut in protein_cuts))
         self.assertEqual(set(self.protein_labels_da), set(self.protein_subcats))
         self.assertTrue(all(self.protein_labels_da.values()))
 
-    def test_checked_in_panel_matches_catalog_sources(self) -> None:
+    def test_generated_panel_matches_catalog_sources(self) -> None:
         self.assertEqual(
             parse_generated_constant(self.generated_panel, "EXP_TREE"),
             self.tree,
@@ -243,11 +256,35 @@ class CatalogLocalizationTests(unittest.TestCase):
         # registered `poach` and `simmer` on real cuts (hake, mackerel and others), and
         # both were added to all three i18n files with this bump — keep this in step with
         # the cut files rather than letting an untranslated method reach the panel.
-        self.assertEqual(len(methods), 19)
+        self.assertEqual(len(methods), 20)
         for path in sorted(I18N_DIR.glob("*.json")):
             translations = json.loads(path.read_text(encoding="utf-8"))
             with self.subTest(language=path.stem):
                 self.assertEqual(methods - set(translations["cooking_methods"]), set())
+
+
+    def test_doneness_temperatures_are_per_cut(self) -> None:
+        """Pork "medium" is 63 °C, beef "medium" 60 °C — one global table cannot hold both."""
+        cuts = {}
+        for category in self.tree.values():
+            for meat in category.get("meats", []):
+                for cut_type in meat.get("cutTypes", []):
+                    for cut in cut_type.get("cuts", []):
+                        cuts[cut["id"]] = cut
+
+        self.assertEqual(
+            cuts["pork_chop"]["doneness_targets"]["medium"]["target_c"], 63
+        )
+        self.assertEqual(
+            cuts["ribeye_steak"]["doneness_targets"]["medium"]["target_c"], 60
+        )
+
+        # The global table keeps labels/icons only: no temperature may live there,
+        # otherwise the first cut parsed would win for every other cut.
+        for name, option in self.doneness.items():
+            with self.subTest(doneness=name):
+                self.assertNotIn("temp_c", option)
+                self.assertNotIn("temp_f", option)
 
 
 if __name__ == "__main__":

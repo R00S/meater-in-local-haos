@@ -49,9 +49,7 @@ Atlantic cod (*Gadus morhua*) fillet is cut from the sides of the fish; the fles
 
 ## Styckesprofil
 
-Atlantisk torsk (*Gadus morhua*) är skärd från fisksidorna; köttet är fast, klart vitt rått och mjölkvitt kokt, med stora fuktiga fjäll separerade av tunna lager bindväv. Torsk är mager (under 1% fett), vilket innebär att den inte har internt fett för att ge självbastande skydd under höghets-tillagning; den naturliga fuktigheten och gelatinet i bindväven är de primära källorna till upplevd saftighet.
-
-Pannstekning är en mycket vanlig beredning — den höga ledningsvärmen i pannan producerar en gyllenbrun skorpa på den tunna, mjöl- eller ströbrödsbelagda ytan medan insidan tillagar varsamt. Battrerad torsk (fish and chips) använder battern som isolering; enkel pannstekt torsk förlitar sig på en lätt beläggning av kryddad mjöl eller det nakna köttet. Eftertillagning är minimal (2–3 °C) given den magra sammansättningen; köttet övergår snabbt från fuktigt-och-fjälligt till torrt-och-smulande ovanför 65 °C. Innertemperatur: 60–63 °C.
+Torskfilén skärs från sidorna av atlantisk torsk (*Gadus morhua*): fast, klart vitt kött som kokt delar sig i stora, saftiga flagor åtskilda av tunna bindvävshinnor. Torsken är mager (under 1 % fett), så den har inget eget fett som bastar den vid hög värme — saftigheten kommer från vattnet i köttet och från gelatinet i bindväven. Pannstekning är den vanligaste svenska beredningen: en het panna ger gyllenbrun yta på den mjölade eller panerade filén medan insidan blir klar varsamt, och en panering fungerar som isolering precis som i panerad fisk. Filén går snabbt från saftig och flagig till torr och smulig, så ta den av värmen i tid och lita på att den fortsätter uppåt ett par grader. Sonden sätts i den tjockaste delen, från sidan.
 
 ## Research files by cooking method
 

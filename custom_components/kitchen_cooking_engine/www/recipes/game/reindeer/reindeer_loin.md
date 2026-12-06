@@ -54,9 +54,7 @@ The reindeer loin (Swedish: *renfilé*; Finnish: *poron filee/sisäfilé*; Norwe
 
 ## Styckesprofil
 
-Renfilén (*renfilé*; finska *poron filee/sisäfilé*; norska *reinsdyrsindrefilet*) är *longissimus dorsi* — den möra, magra muskeln längs var sida av renens ryggrad. Det är det mest uppskattade rensnittet: konsekvent mört oavsett djurets ålder, finkornigt och med djup sötjordaktigt smak mildare än älg.
-
-Renkött är mycket magert (typiskt under 2 % intramuskulärt fett) och djupt rött från hög myoglobin- och järnhalt. Tillagas exakt som en mager nöt- eller hjortsteak: hett och snabbt, draget vid medium-rare. Innertemperatur: **52–56 °C (126–133 °F)** för medium-rare. Eftertillagning: 3–4 °C. Överskrid inte 63 °C.
+Renfilén är den möra, magra muskeln längs var sida av renens ryggrad — *longissimus dorsi* — och det mest uppskattade snittet av renen, konsekvent mört oavsett djurets ålder. Köttet är mycket magert, ofta under 2 procent intramuskulärt fett, och djupt rött av hög myoglobin- och järnhalt, med en mild, lätt söt viltsmak som är mindre kraftig än älgens. Tillaga det som en mager nöt- eller hjortfilé: hett och snabbt, draget väl innan det blir genomstekt. Sond i den tjockaste delen, eftervärmning omkring 3 °C — går filén över 60 °C torkar den.
 
 ## Research files by cooking method
 

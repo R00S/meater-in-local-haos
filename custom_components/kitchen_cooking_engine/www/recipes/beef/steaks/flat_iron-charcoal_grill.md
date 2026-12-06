@@ -15,9 +15,7 @@ The flat iron steak, cut from the infraspinatus of the shoulder blade, is one of
 
 ## Styckesprofil
 
-Flat iron-biffen, skärd från *infraspinatus* i skulderbladspartiet, är ett av de mest välmarmorerade icke-ryggbiffsskivorna på slaktkroppen, vilket gör den utomordentligt väl lämpad för den aggressiva torra värmen från träkol. Träkol producerar strålningsvärme i 230–300 °C-intervallet vid sidan av aromatisk rök från förbränning av trädflytande ämnen och smälande fett som droppar på glöden, vilket skapar ett mineraliskt, rökigt karaktärsdrag till snittets naturliga nötssmak.
-
-Individuella flat iron-biffar med 2–3 cm tjocklek är idealiska för direkt träkol: tillräckligt tjocka för att utveckla en djupt förkolnad yta medan mitten förblir rosenröd, men tillräckligt tunna för att tillagas på 8–12 minuter utan en tvåzonsinställning. Eftertillagning över levande kolar är mer uttalad än i ugn — förvänta 3–5 °C stigning — eftersom tät strålningsvärme fortsätter driva ytenergini mot centrum under den första vilominuten; att dra 4–5 °C under målet rekommenderas. Innertemperatur: 54–57 °C medium-rare.
+Fjäderbladsbogen (flat iron/luffarbiff) har ett insprängt fett som klarar den hårda strålningsvärmen över glöd, och den platta formen ger en jämn, mörk yta på kort tid. Lägg biffarna över direkthet i 3–4 minuter per sida; den tunna profilen gör att de är klara innan en tvåzonsuppställning hinner behövas. Fett som droppar på kolbädden kan ge uppflammor — håll en indirekt zon ledig och flytta dit vid behov i stället för att låta ytan brännas. Eftervärmen över levande kol är 3–5 °C eftersom strålningsvärmen fortsätter en bit in i vilan, så dra 4–5 °C under målet. Skär tvärs fibrerna vid servering. Innertemperatur: 57 °C, det vill säga övre kanten av medium-rare.
 
 ## Source recipes
 

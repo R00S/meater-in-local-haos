@@ -67,9 +67,7 @@ and basted repeatedly to build a lacquered crust over the scored fat.
 
 ## Styckesprofil
 
-Skinka är grisens bakben — *biceps femoris* och omgivande muskler i det övre bakbenet — härdad med salt, rökning eller båda. Till skillnad från alla andra fläsksnitt anländer härdad skinka inte rå: härdning omvandlar den till en hållbar produkt med karakteristisk salt-söt smakprofil.
-
-Tillagningstemperaturer: **68–72 °C** för genomvarm, saftig; **60–65 °C** för varm men fortfarande djupt rosa (tunnare skärning). Eftertillagning: 3–4 °C. Sond in i tjockaste köttmassan, borta från lårbenets kärna. Vila 15 minuter täckt.
+Skinka är grisens bakben — musklerna kring lårbenet — och säljs i svensk butik färsk, rimmad eller som färdigrökt julskinka. Hela benet väger flera kilo och är den stora steken på julbordet; den kan kokas eller ugnsbakas, och ytan griljeras med senap och ströbröd mot slutet. Färsk skinka är mörare och mildare än den rimmade och passar att ugnssteka till skivbar stek. Köttet är magert men segt om det får för hård värme, så det ska stekas länge på låg temperatur.
 
 ## Research files by cooking method
 

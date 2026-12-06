@@ -28,9 +28,7 @@ Target internal temperature: **85–90 °C (185–194 °F)** for fall-off-the-bo
 
 ## Styckesprofil
 
-Lammhals (*Lammhals* / *collo di agnello* / *kuzu gerdan* / *lammehals*) är ett av de mest underskattade braiseringsnittten. Det är rikt marmerat, hårt arbetat och packat med bindväv och djup smak. Skuret i tvärsnitt eller bräserat hel, mjuknar det magnifikt under 1,5–2,5 timmars skonsam bräsering.
-
-Täckt bräsering: spissimmer eller 160–170 °C ugn i 1,5–2,5 timmar. Innertemperatur: **85–90 °C (185–194 °F)** för fall-från-benet. Eftertillagning: försumbar (braiseringsvätska). Sond in i tjockaste köttmassan, borta från halskotor. Användes i *Irish stew*, *navarin de mouton* och nordafrikanska tagines.
+Hel hals med ben kan ugnsrostas i en gryta med lock, där den egna vätskan och fettet sköter det mesta av arbetet. Bryn halsen runt om först, häll i lite fond och lägg i rotfrukter och kryddor, sätt på locket och låt den stå tills köttet släpper benet. Mät i den tjockaste köttmassan och kontrollera att en gaffel enkelt går genom bindväven. Skyn blir fyllig av ben och märg och kan serveras som den är.
 
 ## Source recipes
 

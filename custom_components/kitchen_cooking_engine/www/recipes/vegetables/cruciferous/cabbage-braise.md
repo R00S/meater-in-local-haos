@@ -17,7 +17,7 @@ Cabbage (*Brassica oleracea* var. *capitata*) braised is one of the most globall
 
 ## Styckesprofil
 
-Kål (*Brassica oleracea* var. *capitata*) bräserad är en av de mest globalt spridda grönsaksberedningarna: tyskt Rotkohl, franskt *chou braisé*, polskt *kapusta duszona*, indisk *patta gobi ki sabzi*. Tillagas i vätska (vin, fond, ättika) vid 85–95 °C i 1–2 timmar. Klar när mjuk och genomsmakad.
+Bräserad vitkål är en av de mest spridda grönsaksberedningarna i Europa: tysk Rotkohl, fransk *chou braisé*, polsk *kapusta duszona* och indisk *patta gobi ki sabzi* bygger alla på samma sak — kål som får mjukna långsamt i vätska med fett och syra. Kålen tappar sin fasthet gradvis, och det är stammen och de grova bladnerverna som tar längst tid; strimla den fint så går det snabbare och jämnare. Vätskan ska bara nå en bit upp i grytan, locket ska sitta på, och syran — vin, ättika eller citron — håller kålen ljus och balanserar sötman. Kålen är klar när den är mjuk och har tagit smak av vätskan; smaka av med salt och en klick smör mot slutet.
 
 ## Source recipes
 

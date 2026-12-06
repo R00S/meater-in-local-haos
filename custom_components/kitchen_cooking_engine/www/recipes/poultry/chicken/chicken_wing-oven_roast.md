@@ -30,9 +30,9 @@ Wings come out with golden-brown, crispy skin and fully cooked dark meat. The th
 
 ## Styckesprofil
 
-Ugnsrostning av kycklingvingar vid hög värme (200–230 °C / 390–445 °F) är den mest tillgängliga hemmetoden för krispiga resultat utan specialutrustning. Ugnen omger vingarna med konvektionsvärme som smälter ned subcutant fett och brynnar skinnet.
+Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att skinnet ska renderas och bli krispigt utan att köttet torkar, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
 
-Tillagningstid: 40–45 minuter vid 200–220 °C med vändning halvvägs. Innertemperatur: **74 °C (165 °F)** USDA-minimum. Eftertillagning: 2–3 °C. Sond in i trommelstockens tjockaste del, borta från benet.
+Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

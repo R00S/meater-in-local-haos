@@ -19,9 +19,7 @@ Target internal temperatures (smoker):
 
 ## Styckesprofil
 
-Fläskbog / nacke (*Schweinenacken* / *Schweineschulter* tyska; *nakkefilet* / *svinekam* danska/norska) är det populäraste snittet för rökt pulled pork. Högt fettinnehåll och generös marmorering gör det utmärkt för 10–14 timmars rök vid 110–120 °C.
-
-Innertemperatur: **88–95 °C (190–203 °F)** för pull-apart. Eftertillagning: försumbar (lång fuktig rök). Sond in i tjockaste köttmassan, borta från skulderbladsben. Slå in i folie vid 74 °C (Texas Crutch) för att passera "stall" och minska total tillagningstid.
+Rökning av fläskbog är grunden i pulled pork: låg värme och rök under lång tid gör att bindväven smälter och köttet kan rivas i trådar. Låt bogen gå tills den ger efter utan motstånd när den vrids, och vila den länge insvept innan den rivs. Krydda rikligt före rökning.
 
 ## Source recipes
 

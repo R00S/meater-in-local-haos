@@ -35,6 +35,10 @@ publish a reading: **125 °F (52 °C)** for medium-rare in the Moroccan source a
 while resting. All three sit at or below the cut's 63 °C safe line except the top of the Indian
 range, so the divergence is recorded rather than resolved.
 
+## Styckesprofil
+
+Den franskade kotletten är byggd för grillen: det rensade benet fungerar som handtag och medaljongen av filé är så tunn att den knappt behöver mer än ett par minuter per sida över glöden. Lägg den inte direkt över kraftig låga — fettet droppar och flammar upp — utan över jämn medelvärme och vänd oftare än du tror behövs. Mät i medaljongens mitt; den ska vara rosa, för den är för liten för att räddas om den blir genomstekt. Servera direkt, gärna med ett par droppar citron.
+
 ## Source recipes
 
 ### 1. Indian Lamb Chops — Jennifer Pallian

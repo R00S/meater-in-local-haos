@@ -2,7 +2,7 @@
 type: cut
 slug: rump_roast
 name: Rump Roast
-name_sv: Rumpstek
+name_sv: Rostbiff
 name_da: Rumpsteg
 category: beef
 meat: cow
@@ -80,7 +80,7 @@ round/rump cuts makes slicing direction critical.
 
 ## Styckesprofil
 
-Rumpbiffstek skärs från primalen **rundbotten** — höftpartiet vid bakkvarteret. I Nordamerika är "rump roast" ett snitt från övre bakkvarteret med måttlig mörhet, inte jämförbart med de mörare brittiska/australiensiska rumpsnitten. Det är ett magrare, tät muskelverk med viss intramuskulär fettinlagring. Lång, långsam ugnsstekning till antingen medium (60–63 °C) eller pull-apart-mörhet (88–95 °C vid brässering) ger bäst resultat. Eftertillagning: 3–5 °C vid normal ugnsstekning.
+Rostbiff är den svenska motsvarigheten till amerikansk *rump roast* — ett stycke ur bakdelen som i svensk butik också kan säljas som rulle. Det är inte rumpstek, som är spetsen av ytterlåret och en helt annan, mörare detalj. Köttet är magert och tätfibrigt med måttligt insprängt fett och bara lite bindväv, så det behöver ingen lång bräsering för att bli mört. Ugnsstek det hellre i torr värme, antingen med hög start och sedan sänkt värme, eller lågt hela tiden, till en kärna kring 65 °C. Vill du ha en grytstek som faller sönder går det bra att bräsera den, men då är det en annan rätt. Eftervärmen är omkring 5 °C, och steken ska alltid skäras tvärs över fibrerna.
 
 ## Research files by cooking method
 

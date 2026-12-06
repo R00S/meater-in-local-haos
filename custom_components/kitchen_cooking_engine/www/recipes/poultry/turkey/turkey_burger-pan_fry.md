@@ -14,7 +14,9 @@ A pan-fried turkey burger is the same 150–180 g shaped patty as the grilled ve
 
 ## Styckesprofil
 
-En pannstekt kalkonburger är samma 150–180 g formade biff som den grillvarianten, tillagad i en tung panna vid medel-hög värme med en film av olja och smör. Innertemperatur: 74 °C. Eftertillagning: 2–3 °C. Tillagnings tid: 5–6 minuter per sida.
+Pannstekning ger kontaktvärme och snabb ytbränning. För den här detaljen betyder det att hela biffen måste upp i temperatur, eftersom färs är blandad rakt igenom, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Stek i omgångar — för mycket i pannan sänker värmen och då kokar köttet i sitt eget vatten. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

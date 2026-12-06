@@ -6,9 +6,8 @@ Venison shoulder can be oven-roasted whole (bone-in or bone-out, tied), though i
 
 ## Styckesprofil
 
-Viltbog kan ugnsrostas hel (med ben eller benfri, knuten), men det är mindre vanligt än bräsering på grund av det höga bindvävsinnehållet. Utan braiseringsvätska ska bogen barderas med remsor av ister eller bacon för att förhindra att det magra yttre torkar.
+Hel ugnsstekt hjortbog — med ben eller urbenad och ihoprullad — förekommer, men är mindre vanlig än bräserad eftersom framdelen har mycket bindväv. Steks bogen i torr ugn ska den späckas med remsor av ister eller fläsk så att det magra yttre lagret inte torkar, och den ska stekas lågt: 130–150 °C med pensling då och då. Vill du ha rosa skivor drar du vid **60–65 °C**, men de flesta föredrar att låta bogen gå vidare till 85–90 °C så att den blir mör och kan dras isär. Eftervärmning 4–6 °C; sond i tjockaste muskeln borta från skulderbladsbenet.
 
-Låg ugnstemperatur (130–150 °C) med regelbunden pensling är standardmetoden. Innertemperatur: **60–65 °C** för medium, men de flesta kockar föredrar att fortsätta bräsera till 85–90 °C för pull-apart. Sond in i den tjockaste köttmassan, borta från skulderbladsben. Eftertillagning: 4–6 °C (ugnsrostning).
 
 ## Source recipes
 

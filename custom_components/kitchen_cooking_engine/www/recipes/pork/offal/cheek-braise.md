@@ -20,9 +20,7 @@ Pork cheek braised in a covered vessel with liquid (wine, stock, aromatics) is o
 
 ## Styckesprofil
 
-Fläskkind bräserat i ett täckt kärl med vätska (vin, fond, aromater) är en av de mest givande beredningarna i modern restaurang- och hemmatlagning. Den täta, kollagenrika käkmuskeln — ungefär 80–120 g — gynnas av lång, skonsam ugns- eller spisbräsering.
-
-Bräsera: het panna för att brynna, sedan 160–170 °C ugn 2–3 timmar i täckt form med fond, vin, mirepoix, timjan och lagerblad. Innertemperatur: **85–90 °C (185–194 °F)** för spoon-tender, gelatinös konsistens. Eftertillagning: försumbar (braiseringsvätska). Sond in i tjockaste köttmassan.
+Bräsering i täckt kärl med vätska — vin, fond, aromater — är en av de mest givande beredningarna för griskind. Det täta kollagennätet omvandlas till gelatin under lång, skonsam fuktig värme, och resultatet blir skedmört. Bryn kinden hårt först, lägg den i form med fond, lök och timjan och låt den sjuda under lock tills den ger efter. Sonden kan sitta kvar i den tjockaste delen medan den sjuder.
 
 ## Source recipes
 

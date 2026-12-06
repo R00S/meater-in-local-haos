@@ -17,9 +17,7 @@ Oven at 180 °C (350 °F); initial uncovered roast 20–30 min for browning; add
 
 ## Styckesprofil
 
-Ugnsstekning av getlägg (utan täckning eller lätt övertäckt) används primärt i mellanösternska, medelhavska och sydasiatiska traditioner. Det är en hybridmetod: skaftet börjar vanligtvis utan täckning för att bryna, sedan tillsätts vätska och det fortsätter täckt — vilket i praktiken övergår till bräsering mot slutet.
-
-Sond i den tjockaste köttmassan borta från benet. Innertemperatur: **82–88 °C (180–190 °F)** för möra skaft med lite struktur kvar. Eftertillagning: försumbar. Glöm inte att spetsa skinnet med vitlöksklyftor för smakpenetrering — standard i turkisk och nordafrikansk tradition.
+Ugnsstekt getlägg tillagas i sluten form med vätska, eftersom detaljen annars torkar ut innan bindväven mjuknat. Salta och bryn först, lägg den sedan i formen med buljong och rotfrukter och låt den gå länge på låg värme. Kontrollera med gaffel i stället för klocka — det är kollagenet, inte temperaturen, som avgör när den är klar.
 
 ## Source recipes
 

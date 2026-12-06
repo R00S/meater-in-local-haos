@@ -60,7 +60,7 @@ tibia bone, which conducts heat faster than the surrounding meat and gives false
 
 ## Styckesprofil
 
-Kalkonstjälken (trumpinnen) är det nedre segmentet av fågelns bakre extremitet — *tibia* och *fibula* med omgivande mörkt-kötts-muskler från knäleden till ankeln. Det är det mest träningsintensiva partiet. Innertemperatur: 80 °C. Eftertillagning: 4–5 °C.
+Kalkonklubban är den nedre delen av benet — skenbenet med omgivande mörkt kött — och det mest arbetade partiet på fågeln. Köttet är djupt rött, fibrigt och rikt på bindväv, och klubban är stor: ofta ett halvt kilo per styck. Den blir bäst av långsam värmebehandling där bindväven hinner brytas ner, och den tål att gå över måltemperaturen utan att torka. Måltemperatur i appen är 74 °C som lägsta nivå, 77 °C för mörare kött. Sond från sidan in mot mitten av den köttigaste delen, minst en centimeter från benet.
 
 ## Research files by cooking method
 

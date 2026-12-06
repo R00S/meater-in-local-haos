@@ -28,9 +28,7 @@ Target: rib chops **55 °C (131 °F)** medium-rare; loin chops **57–60 °C (13
 
 ## Styckesprofil
 
-Pannstekning av lammkotletter är den vanliga inomhusmetoden i UK, Europa, Sydasien och Mellanöstern. En mycket het gjutjärns- eller tung rostfri panna, 3–4 minuter per sida, sedan vilning — fettet som smälter ned i pannan skapar en naturlig sausbas.
-
-Rosmarin-vitlökssmör-basting är den franska och brittiska standardmetoden. Sond in i den tjockaste muskeldelen borta från benet. Innertemperatur: **57–63 °C (135–145 °F)** för medium-rare till medium. Eftertillagning: 3–4 °C. Vila täckt 5 minuter.
+Pannstekning ger lammkotletten en jämn, mörk yta som grillen har svårt att matcha, och i en gjutjärnspanna kan du ösa kotletterna med smör, vitlök och rosmarin under de sista minuterna. Hetta upp pannan ordentligt först, lägg i kotletterna och vänd en gång; fettkanten kan hållas mot pannan en stund så att den renderar. Mät i filén borta från benet och dra kotletten vid rosa kärna — den är tunn och går snabbt förbi. Vila kort på varm tallrik.
 
 ## Source recipes
 

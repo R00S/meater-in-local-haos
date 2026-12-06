@@ -18,9 +18,7 @@ Target internal temperatures (air fryer):
 
 ## Styckesprofil
 
-Fläskfilé i air fryer är snabbt (20 minuter totalt) och ger saftiga resultat eftersom den cirkulerande varma luften tätar utsidan snabbt. Den spanska metoden (directoalpaladar.com) använder baconlindning som tillsätter smak och fett till det magra köttet.
-
-Air fryer-metod: 180–200 °C, 20–22 minuter med vändning halvvägs. Innertemperatur: **63 °C (145 °F)** USDA (med 3 minuters vila) till **68 °C** för lite rosa kvar. Eftertillagning: 2–3 °C. Sond insatt längsvis in till mitten av filén. Vila 5 minuter täckt.
+Airfryern är snabb för fläskfilén och ger saftiga resultat eftersom den cirkulerande heta luften tätar utsidan snabbt. Eftersom filén är så mager och smal är risken ytorkning, inte undertillagning: förvärm korgen, pensla filén med olja eller linda den i bacon och vänd den en gång. Mät i den tjockaste delen och låt filén vila täckt innan den skärs i skivor.
 
 ## Source recipes
 
@@ -46,9 +44,9 @@ Air fryer-metod: 180–200 °C, 20–22 minuter med vändning halvvägs. Innerte
 5. Spray oil lightly on the two pieces. Place greased side down in the basket.
 6. Cook **10 minutes at 200 °C**.
 7. Turn pieces over; spray again with oil. Cook **10 more minutes at 200 °C**.
-8. Remove from air fryer. Insert MEATER probe. **Core: 63–65 °C (145–149 °F)**.
+8. Remove from air fryer. Insert MEATER probe. **Pull at 63–65 °C (145–149 °F)**.
 9. Rest **5 minutes**. Slice into 2 cm fillets. Serve with cherry tomatoes or grilled peppers.
-*Final temperature: 65–68 °C (149–154 °F).*
+**Final serving temperature: 65–68 °C (149–154 °F).**.
 
 ---
 
@@ -69,9 +67,9 @@ Air fryer-metod: 180–200 °C, 20–22 minuter med vändning halvvägs. Innerte
 1. Mix marinade. Coat tenderloin; marinate 30 minutes.
 2. Place in air fryer.
 3. Cook at **190 °C × 10 minutes**, flipping once at 5 minutes.
-4. Insert MEATER probe. **Core: 63–65 °C (145–149 °F)**.
+4. Insert MEATER probe. **Pull at 63–65 °C (145–149 °F)**.
 5. Rest 3–5 minutes. Serve with Bratkartoffeln.
-*Final temperature: 63–65 °C (145–149 °F).*
+**Final serving temperature: 63–65 °C (145–149 °F).**.
 
 ---
 
@@ -92,9 +90,9 @@ Air fryer-metod: 180–200 °C, 20–22 minuter med vändning halvvägs. Innerte
 3. Cook at **200 °C × 10 minutes**.
 4. Turn over. Cook **10 more minutes at 200 °C**.
 5. Season with salt and pepper.
-6. Insert MEATER probe. **Core: 63–65 °C (145–149 °F)**.
+6. Insert MEATER probe. **Pull at 63–65 °C (145–149 °F)**.
 7. Rest **10 minutes**. Slice; serve.
-*Final temperature: 65–68 °C (149–154 °F).*
+**Final serving temperature: 65–68 °C (149–154 °F).**.
 
 ---
 
@@ -122,7 +120,7 @@ Air fryer-metod: 180–200 °C, 20–22 minuter med vändning halvvägs. Innerte
 3. Coat tenderloin on all sides with the marinade. (If time allows, rest 15–30 minutes or up to overnight in the fridge.)
 4. Place tenderloin in a **single layer** in the air fryer basket (no stacking).
 5. Air fry at **400 °F / 200 °C** for **10 minutes**.
-6. Flip tenderloin. Air fry a further **5–10 minutes**, until an instant-read thermometer (or MEATER probe) inserted into the thickest part reads **63 °C (145 °F)**.
+6. Flip tenderloin. Air fry a further **5–10 minutes**, until an instant-read thermometer (or MEATER probe) inserted into the thickest part reads **63 °C (145 °F)** — **Pull at 63 °C (145 °F)**.
 7. Rest **10 minutes** before slicing (this redistributes the juices).
 8. Serve with asparagus, garlic mashed potatoes, or collard greens.
-*Final resting temperature: 63–65 °C (145–149 °F).*
+**Final serving temperature: 63–65 °C (145–149 °F).**.

@@ -13,6 +13,12 @@ cut_type: Dark Meat
 
 Boiling bone-in thighs appears in recipe titles and instructions, but many soup recipes bring liquid to a boil and then reduce to a simmer; those are better categorized as simmering. One named-author chicken-stock soup explicitly directs a “simmering rolling boil” for a long cook, while a second bone-in thigh recipe says “allow to boil” after reducing the heat without describing a rolling boil. This evidence supports recording the method boundary, not treating every soup as a sustained-boil recipe.
 
+## Styckesprofil
+
+Kokning ger fuktig värme kring kokpunkten. För den här detaljen betyder det att benet håller igen värmen och skinnet ska bli krispigt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Sjud hellre än stormkoka, då blir köttet mörare och buljongen klarare. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipes and method evidence
 
 ### 1. Ally / Ally’s Kitchen — Bone Stock Chicken Soup

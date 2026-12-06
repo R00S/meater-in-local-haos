@@ -18,9 +18,7 @@ Salmon fillet cooked sous vide is sealed in a vacuum bag and submerged in a prec
 
 ## Styckesprofil
 
-Laxfilé tillagad sous vide förseglas i vacuumpåse och sänks ned i ett precisionsvattenbad under lång tid; badtemperaturen är tillagningstemperaturen och fisken jämnar ut sig till den temperaturen genomgående med tillräcklig tid. Denna metod ger radikalt annorlunda texturer jämfört med pannstekning eller ugnsstekning — vid badtemperaturer under 50 °C förblir bindväven mellan muskelsegmenten (myokommat) mjuk men proteinerna i myotomerna i ett halvflytande, puddingliknande tillstånd; vid 52–54 °C sätter sig laxen helt till en fast men fuktig textur.
-
-Den stora strukturella fördelen med sous vide är elimineringen av det svårkontrollerade temperaturgradienten från yta till kärna: hela filén hålls vid en temperatur. Eftertillagning är i princip noll — fisken lämnar badet vid exakt måltemperatur och påsen isolerar den — men ett snabbt searing- eller glasyr-steg efter badet tillför 2–3 °C vid ytan. Innertemperatur: 52–60 °C beroende på preferens.
+Sous vide ger laxfilén mest kontroll: filén försluts i vakuumpåse och hålls i ett vattenbad vid exakt den temperatur du vill ha, och eftersom hela filén ligger på samma temperatur finns ingen gradient från yta till kärna. Under 50 °C blir bindväven mellan muskelsegmenten mjuk medan proteinerna fortfarande är lösa och nästan puddinglika; vid 52–54 °C sätter sig laxen till en fast men fuktig textur. Eftervärmen är i praktiken noll — fisken lämnar badet vid måltemperaturen — men ett snabbt stek- eller glasyrsteg efteråt höjer ytan ett par grader. Torka filén väl innan du ger den färg, annars kokar ytan i stället för att brynas.
 
 ## Source recipes
 

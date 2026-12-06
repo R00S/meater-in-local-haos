@@ -35,6 +35,10 @@ Six fetched recipes, across Asian-style, French-style, Indian, Italian-style, US
 Moroccan-style treatments. **None of the six states an internal temperature**: each gives an oven
 setting, a time and a visual cue instead (see evidence limits).
 
+## Styckesprofil
+
+Ugnsrostad hälleflundra är enkel och pålitlig: filén läggs i smord form med smör, citron och vitpeppar och får gå i het ugn tills köttet precis släpper i stora flagor. Den tjocka filén håller värmen länge, så ta ut formen innan mitten är helt klar och låt eftervärmen avsluta.
+
 ## Source recipes
 
 ### 1. Asian Baked Halibut — A Pinch of Salt Lake

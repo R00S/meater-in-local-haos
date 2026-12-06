@@ -14,7 +14,7 @@ Corn on the cob (*Zea mays*) boiled is the simplest and most globally common coo
 
 ## Styckesprofil
 
-Majs på kolven (*Zea mays*) kokt är den enklaste och mest globalt vanliga tillagningsmetoden. Kokning uppnår jämn värmedistribution som mjukar alla kärnor på en gång. Koka i osaltat vatten 5–8 minuter. Klar när kärnorna är mjuka och söta.
+Kokning är den enklaste och mest spridda metoden för majskolv, och den ger jämn värme från alla håll eftersom vattnet omsluter kolven helt. Tiden beror på hur färsk majsen är: 3–5 minuter för en nyplockad kolv där sockret ännu inte hunnit bli stärkelse, 5–10 minuter för en som legat några dagar. Koka i lättsaltat vatten utan att koka sönder kärnorna, och lägg inte i majsen förrän vattnet kokar. Eftersom vattnet håller nära 100 °C är det sonden som avgör när kärnorna är genomvarma — för in den genom kärnorna in i kolvens kärna.
 
 ## Source recipes
 

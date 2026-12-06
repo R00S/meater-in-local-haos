@@ -15,9 +15,7 @@ Oven roasting a sirloin steak typically uses the reverse-sear method: the steak 
 
 ## Styckesprofil
 
-Ugnsstekning av entrecôtebiff använder vanligtvis omvänd searing-metoden: biffen läggs i en låg ugn (95–120 °C) först och för varsamt insidan till strax under måltemperaturen, sedan searas kort i en glödhet panna för skorpa. Detta tillvägagångssätt utnyttjar den magra entrecôtens tendens att överkoka — den långsamma ugns-fasen ger precis kontroll och lämnar ett mindre grått band, medan den snabba searing ger Maillard-skorpan som är snittets primära smakkälla.
-
-Eftertillagning efter den låg-ugns-fasen är reducerad till 2–3 °C (jämfört med 4–5 °C för heta metoder) eftersom sonden är nära sluttemperaturen före searing. Totalt eftertillagning efter den avslutande searing är 3–4 °C. Innertemperatur: 54–57 °C medium-rare. Dra vid 51–53 °C beroende på searing-intensitet.
+Ugnsstekning av ryggbiff sker bäst som omvänd searing: biffen går först i låg ugn (95–120 °C) tills insidan ligger strax under måltemperaturen och avslutas sedan med en kort, hård bryning i glödhet panna. Den långsamma fasen ger exakt kontroll över ett magert kött som annars lätt får en bred grå rand, medan den snabba bryningen ger den skorpa som är snittets viktigaste smakkälla. Eftervärmningen efter ugnsfasen är bara 2–3 °C, eftersom köttet redan ligger nära sluttemperaturen innan bryningen. Räkna med några graders eftervärme efter den avslutande bryningen och dra vid 52 °C.
 
 ## Source recipes
 

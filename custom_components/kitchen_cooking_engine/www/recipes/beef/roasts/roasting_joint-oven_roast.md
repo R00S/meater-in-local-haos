@@ -29,15 +29,8 @@ The defining characteristic shared by all roasting joint cuts is their size (typ
 
 ## Styckesprofil
 
-"Roasting joint" är ett brittiskt och australiskt samlingsbegrepp för stora nötköttsstycken som passar för ugnsrostning som söndagsrost eller festens mittpunkt. Begreppet syftar inte på ett enda anatomiskt snitt; beroende på slaktare och budget kan det vara:
+Ugnsstekning i torr värme är själva definitionen av en stekbit: ytan ska brynas till Maillard-skorpor medan insidan förblir rosa, och ingen vätska ska i formen — då blir det en grytstek i stället. Vad som händer i ugnen beror helt på vilken detalj du lagt in. En mager bit som innanlår, ytterlår eller fransyska blir torr strax över 60 °C och kräver låg ugn och noggrann mätning, medan entrecôtestek och revbensstek har fett som buffrar och tål några grader mer. Börja högt i 15–20 minuter för skorpan och sänk sedan, eller kör lågt hela vägen för maximal saftighet. Dra ur steken några grader före målet, låt den vila 15–30 minuter och håll sonden minst 2 cm från benet om biten är benfast.
 
-- **Topside** (UK/Aus) / Top Round (US) – mycket magert, tight ådring, prisvärt; kräver noggrann temperaturkontroll för att inte torka ut
-- **Silverside** (UK/Aus) / Bottom Round (US) – magert, lite tuffare än topside, traditionellt för långsam rostning eller kokning (corned beef)
-- **Bolar Blade** (Aus/NZ) – axelstycke, relativt mört med bra smak
-- **Rib of Beef** (UK) / Standing Rib Roast (US) – premium, ben-in eller benfritt, kraftigt marmorerat; det finaste söndagsrost-alternativet
-- **Sirloin of Beef** (UK) – benfri länd med måttlig fettkappa; har egen snittfil (sirloin_roast)
-
-Gemensamt för alla roasting joints är storleken (1–3 kg) och att de är gjorda för torr ugnsrostning utan vätska – en brynt yta och en rosa, vilad insida. Alla kommer från primal med relativt lågt kollageninnehåll jämfört med bräseringssnitt (brisket, chuck, bog).
 ## Source recipes
 
 ### 1. Marinated Roast Beef (inspired by Nagi Maehashi)

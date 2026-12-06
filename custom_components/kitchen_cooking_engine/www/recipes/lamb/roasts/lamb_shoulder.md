@@ -2,11 +2,11 @@
 type: cut
 slug: lamb_shoulder
 name: Shoulder
-name_sv: Lammskuldra
+name_sv: Lammbog
 name_da: Lammebov
 category: lamb
 meat: lamb
-cut_type: Ground
+cut_type: Roasts
 usda_safe_c: 63
 usda_safe_f: 145
 recommended_doneness: pulled
@@ -39,9 +39,7 @@ Lamb shoulder comprises the scapula, humerus, and associated muscles — primari
 
 ## Styckesprofil
 
-Lammaxel är *supraspinatus*, *infraspinatus*, *triceps brachii* och *deltoideus*-musklerna — hårt arbetade, fettare och med mer bindväv än benet. Det är ett quintessentiellt lågt-och-långsamt-snitt: kollagenrik, smakrik och bäst bräserat eller ugnsrostat till pull-apart-mörhet.
-
-Innertemperatur: **88–95 °C (190–203 °F)** för pull-apart. Eftertillagning: försumbar (fuktig bräsering). Sond in i tjockaste muskeldelen, borta från skulderbladsben. Populära beredningar: australisk pulled lamb, mexicansk barbacoa-stil, brittisk slow-roast shoulder med rosmarin och vitlök.
+Lammbog är lammets framdel — en av de fetaste och mest smakrika detaljerna, med kraftig muskulatur och rikligt med bindväv. I svensk styckning säljs den hel eller halv, ofta med ben, och den passar för långsam tillagning: ugnsstekt med rosmarin och vitlök, bräserad i gryta eller riven till pulled lamb. Bindväven behöver tid och fukt — räkna med innertemperatur kring 93 °C och gott om tid i ugnen innan köttet går att dra isär. Mät i den tjockaste muskeldelen, en bit från skulderbladsbenet.
 
 ## Research files by cooking method
 

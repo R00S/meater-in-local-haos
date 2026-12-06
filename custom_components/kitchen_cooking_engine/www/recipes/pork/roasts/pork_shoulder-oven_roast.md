@@ -19,9 +19,7 @@ Target internal temperatures (oven roast):
 
 ## Styckesprofil
 
-Fläskbog / nacke (*nakkefilet* / *nakkekam* / *svinekølle* danska; *Schweinenacken* / *Schweineschulter* tyska) är ett av de mest förlåtande snitten för ugnen — fettmarmorering förhindrar uttorkning och det utvecklar komplex smak vid höga temperaturer.
-
-Ugnsrostning: 160–200 °C i 2–4 timmar. Innertemperatur: **75–80 °C (167–176 °F)** för genomstekt, saftig bog; **88–95 °C** för pull-apart pulled pork. Eftertillagning: 3–5 °C. Sond in i tjockaste köttmassan, borta från skulderbladsben. Vila täckt 15–20 minuter.
+Ugnsstekt fläskbog är en klassisk svensk stek: lång tid på låg värme gör bindväven mjuk och fettet smälter in i köttet. Lägg steken i form med lök och lite vätska, ritsa svålen om den sitter kvar och salta. Låt den vila länge och skär den i skivor.
 
 ## Source recipes
 

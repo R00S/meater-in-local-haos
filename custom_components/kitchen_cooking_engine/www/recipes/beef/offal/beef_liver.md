@@ -46,7 +46,7 @@ Beef liver is the hepatic organ — a large, lobed, dark-chocolate-coloured mass
 
 ## Styckesprofil
 
-Nötlever är det hepatiska organet — en stor, lobformad, mörk chokladfärgad massa som filtrerar blod och lagrar glykogen. Strukturellt är det en kompakt körtelvävnad med tätt packade celler, liten mängd fett och hög halt järn, A-vitamin och B12. Smaken är kraftig, järnig och djup — karaktäristisk för organkött och uppskattad i europeisk husmanskost men otillgänglig för dem som inte är vana vid den. Nötlever är tunnare och mildare än kalvlever (det föredragna valet i fin matlagning) och kräver snabb, hög värme för att undvika övertillagning. Skär bort alla synliga ådror och membran före tillagning.
+Nötlever är en klassiker i svensk husmanskost och en av de mest näringstäta styckdetaljerna, med höga halter av järn, vitamin A och B-vitaminer och mycket låg fetthalt. Konsistensen är mycket mör, nästan som smör, och smaken är särpräglad — ju yngre djur, desto ljusare lever och mildare smak, och den ljusa levern är den man helst väljer. Putsa bort alla hinnor före tillagning, annars bågnar skivorna i pannan och drar ihop sig. Stek eller grilla levern hårt för en smakrik yta men kort, så att kärnan fortfarande är rosa; den bästa levern har fortfarande rosa kärna, och när den är genomstekt har den redan börjat bli torr. Eftersom skivorna är tunna är eftervärmningen bara 1–2 °C.
 
 ## Research files by cooking method
 

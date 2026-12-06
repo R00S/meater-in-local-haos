@@ -45,7 +45,7 @@ Asparagus (*Asparagus officinalis*) sautéed in a hot pan is the fastest prepara
 
 ## Styckesprofil
 
-Sparris (*Asparagus officinalis*) sauterad i het panna är den snabbaste beredningen: 4–6 minuter vid medel-hög till hög värme, vilket ger tender-crispy sparrisar med lätt brynnad yta. Klar när knäcks rent vid böjning och lätt gyllenbrun.
+Sparris är en vårgrönsak som i Sverige är som bäst i maj och juni, och som säljs både grön och vit — den vita är samma skott men odlad under jord, mörare och mildare i smak. Stjälken är fast och träig vid basen och mör men knaprig i toppen, och den bryts enklast där den naturligt ger efter, ungefär en tredjedel upp. Grön sparris behöver bara några minuter i panna, ugn eller på grill — den ska vara genomvarm men fortfarande ha tuggmotstånd, och blir mjuk och tråkig om den får gå för långt. I svenskt kök serveras den med smör och parmesan, i ugnsplåt med citron eller som tillbehör till påskens fisk; den vita sparriseen kokas och serveras med smörsås eller hollandaise.
 
 ## Research files by cooking method
 

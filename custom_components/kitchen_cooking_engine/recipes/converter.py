@@ -6,6 +6,7 @@ Converts existing recipes to unified format with automatic feature detection.
 from typing import Dict, List, Set, Optional, Any
 from .models import UnifiedRecipe, CookingPhase
 from ..appliances import FeatureType
+from ..temperature_units import celsius_to_fahrenheit
 
 
 class RecipeConverter:
@@ -255,6 +256,4 @@ class RecipeConverter:
     @staticmethod
     def _c_to_f(celsius: Optional[int]) -> Optional[int]:
         """Convert Celsius to Fahrenheit."""
-        if celsius is None:
-            return None
-        return int(celsius * 9/5 + 32)
+        return celsius_to_fahrenheit(celsius)

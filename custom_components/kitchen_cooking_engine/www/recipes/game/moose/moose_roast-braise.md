@@ -34,12 +34,7 @@ clear of the bone and of the silvery seam that separates the topside from the si
 
 ## Styckesprofil
 
-Älgstek är det magraste röda köttet i den här katalogen — 1–3 % fett och nästan inget mellan musklerna — så
-det finns inget fettlager som skyddar mot ugnsluften. Bräsering i sluten gryta med vin och buljong ersätter
-den ytvattenförlust som annars ger en grå, torr rand runt en underkokt kärna. Skillnaden mot nötkött är
-strukturell: en älgstek har lite kollagen och fina fibrer, så den ska inte upp till 90 °C som ett revbensspjäll
-utan dras vid 63–70 °C. Eftervärme i gryta: 3–5 °C. Sond i den tjockaste muskeln, borta från ben och
-silversena.
+Bräserad älgstek tar hand om de grövre delarna av bakdelen och bogen: bryn steken runt om, lägg den i gryta med vätska, lök och enbär och låt den gå länge på låg värme. Älgens fina bindväv löses upp långsamt men utan att köttet blir grötigt, och den jordiga viltsmaken förstärks av en kryddig, lite syrlig vätska. Sonden visar framsteg; gaffeln avgör när steken är klar.
 
 ## Source recipes
 

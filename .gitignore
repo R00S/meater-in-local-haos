@@ -24,3 +24,6 @@ meater_app/
 # NOT stored in the repo; produced from www/kitchen-cooking-panel.js and www/recipes/.
 android/app/src/main/assets/kitchen-cooking-panel.js
 android/app/src/main/assets/recipes/
+
+# Generated panel JS — a build artifact, never committed.
+custom_components/kitchen_cooking_engine/www/kitchen-cooking-panel.js

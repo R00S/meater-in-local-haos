@@ -49,7 +49,7 @@ European plaice (*Pleuronectes platessa*, Swedish: rödspätta / spätta, German
 
 ## Styckesprofil
 
-Rödspätta (*Pleuronectes platessa*; tyska: Scholle; danska: rødspætte; holländska: schol) är en premiumplattfisk och ett av de mest konsurmerade fisken i Nordeuropa. Igenkänd på de orange-röda fläckarna på ovansidan. Fetthalten är låg (1–2 g/100 g), köttet vitt, milt och delikat. Pannstekning (mjölpanerad i smör, *Finkenwerder Scholle*) är dominerande beredning. Varmrökning hel i röklåda (*Räucherscholle*) är tradition i Skandinavien och Tyskland. Sond placeras från tjockaste kanten in i överfilén, fri från mittenbenet.
+Rödspätta (*Pleuronectes platessa*) är en plattfisk och en av de mest köpta fiskarna i Nordeuropa, lätt att känna igen på de orange-röda fläckarna på ovansidan. Fetthalten är låg (1–2 g fett per 100 g) och köttet vitt, milt och fast med en fin, söt smak. I svensk fiskdisk säljs den hel eller som filé, och klassikern är panerad och stekt rödspätta med remouladsås, citron och kokt potatis; den är också vanlig rökt och inlagd. Rödspättan är klar när köttet lättar från benet och ytan är gyllene, och den blir torr av för lång tid i pannan. Sonden sätts i den tjockaste delen ovanför ryggraden.
 
 ## Research files by cooking method
 

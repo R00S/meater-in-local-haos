@@ -188,14 +188,19 @@ fun CutSelectionScreen(
 
                         cut.doneness.forEach { donenessId ->
                             val opt = donenessMap[donenessId]
+                            // Temperatures come from this cut, not from the shared
+                            // doneness table: the same doneness name can differ per cut.
+                            val cutTempC = selectedMethod
+                                ?.let { cut.methodOverrides[it]?.get(donenessId)?.tempC }
+                                ?: cut.donenessTargets[donenessId]?.tempC
                             val isSelected = selectedDoneness == donenessId
                             val isRecom = donenessId == cut.recommendedDoneness
                             val label = when {
                                 opt == null -> donenessId
                                 useSv && opt.nameSv.isNotBlank() ->
-                                    "${opt.icon} ${opt.nameSv} (${opt.tempC}°C)"
+                                    "${opt.icon} ${opt.nameSv} (${cutTempC ?: "?"}°C)"
                                 else ->
-                                    "${opt.icon} ${opt.name} (${opt.tempC}°C)"
+                                    "${opt.icon} ${opt.name} (${cutTempC ?: "?"}°C)"
                             }
                             Card(
                                 modifier = Modifier
@@ -229,8 +234,10 @@ fun CutSelectionScreen(
 
                         // ── Step 5: Temperature fine-tuning (after doneness chosen) ──
                         if (selectedDoneness != null) {
-                            val donenessOpt = donenessMap[selectedDoneness!!]
-                            val defaultTempC = donenessOpt?.tempC ?: 57
+                            val defaultTempC = selectedMethod
+                                ?.let { cut.methodOverrides[it]?.get(selectedDoneness!!)?.tempC }
+                                ?: cut.donenessTargets[selectedDoneness!!]?.tempC
+                                ?: 57
                             val effectiveTempC = customTempC ?: defaultTempC
                             val showSafetyWarning = cut.usdaSafeC > 0 &&
                                 effectiveTempC < cut.usdaSafeC

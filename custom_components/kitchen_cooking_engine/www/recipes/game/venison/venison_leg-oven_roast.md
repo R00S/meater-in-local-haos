@@ -11,9 +11,8 @@ For the venison leg specifically:
 
 ## Styckesprofil
 
-Viltstekslägg (haunchen) lämpar sig utmärkt för slow cooker: 7–9 timmar på LÅG ger fall-apart-mört resultat liknande ugnsbraisering. Sörja alltid lagg i en het panna med olja och smör innan det läggs i slow cooker — slow cookern brynner inte köttet.
+Ugnsstekt hjortlår är den klassiska svenska söndagssteken: innanlår eller fransyska, helst med en späcka av fläsk som håller ytan saftig. Bryn stycket runt om i het panna eller form, stick in sonden från änden in i mitten av den tjockaste muskeln och stek vid 125–150 °C — låg temperatur ger jämn rosa kärna ända ut i kanterna. Dra stycket vid **55–60 °C** om du siktar på 60–65 °C efter vila, eller vid 65–70 °C för genomstekt. Eftervärmningen är 4–6 °C i ett lår av den här storleken, så vila täckt 15–20 minuter före skärning.
 
-Lägg i med rödvin, vildfond, lök, rotselleri, morötter, enbär och rosmarin. Täck och koka på LÅG i 7–9 timmar. Innertemperatur: **88–95 °C (190–203 °F)** för fall-från-benet. Eftertillagning: noll (slow cooker). Sond in i tjockaste köttmassan, borta från ben.
 
 ## Source recipes
 

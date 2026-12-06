@@ -42,9 +42,7 @@ Chicken breast is the *pectoralis major* muscle — the largest muscle of the bi
 
 ## Styckesprofil
 
-Kycklingbröst är *pectoralis major*-muskeln — den största muskeln hos fågeln, positionerad på bröstet. Extremt magert (< 2 % fett), mört och snabbkokat, men benäget att torka ut om överkokat.
-
-Pannstekning: het panna, 5–7 minuter per sida; ugnsrostning: 200–220 °C, 18–22 minuter. Innertemperatur: **74 °C (165 °F)** USDA-minimum. Eftertillagning: 2–3 °C. Sond längsmed bröstets tjockaste del. Vila 5 minuter täckt. Torra kycklingsbröstet är alltid följden av överkokad temperatur.
+Kycklingfilé är bröstmuskeln (*pectoralis major*) på kycklingen — den stora, vita muskel som ligger på bröstbenet. Den har varken bindväv eller insprängt fett att tala om, vilket är både dess styrka och dess svaghet: filén är mild och mör, men tål knappt någon överkokning. I svensk butik säljs den benfri och skinnfri, oftast i bitar på 170–280 gram, och den tjocka änden blir lätt torr innan den tunna är färdig. Måltemperatur i appen är 74 °C, mätt i den tjockaste delen — ta ut filén där och låt eftervärmen ta det sista. Enligt Livsmedelsverket är det för helt kött ytan som avgör säkerheten, medan innertemperaturen är en smakfråga.
 
 ## Research files by cooking method
 

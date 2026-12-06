@@ -56,7 +56,7 @@ Turbot (*Scophthalmus maximus*, Swedish: piggvar, German: Steinbutt, French: tur
 
 ## Styckesprofil
 
-Piggvar (*Scophthalmus maximus*; tyska: Steinbutt; franska: turbot; norska: piggvar) är en stor, diamantformad plattfisk och ett av Europas dyraste och mest uppskattade matfiskar. Köttet är kritvitt, mycket fast, magert (1–2 g fett/100 g) och rikt smaksatt — anses av många kockar vara den finaste europeiska plattfisken. Pannstekning av tjock filé eller biff i smör (*turbot meunière*) är klassisk restaurangberedning. Ugnsstekt hel eller portionerad på benet med smör är tradition i fransk och brittisk finmatlagning. Sous vide vid 52–54 °C ger lyxigt silkig textur. Sond placeras från tjockaste kanten av filén in till mitten, undviker mittenbenet på hel fisk.
+Piggvar (*Scophthalmus maximus*) är en stor, diamantformad plattfisk och en av Europas dyraste och mest uppskattade matfiskar, med odling i Spanien, Portugal och Frankrike. Köttet är kritvitt, mycket fast, magert (1–2 g fett per 100 g) och rikt på smak, med tjocka muskelknippen som håller ihop vid tillagning. Den klassiska beredningen är hel, ugnsbakad eller grillad på benet, eller som tjocka filéer i panna med smör — köttet tål hög värme utan att falla sönder. Piggvaren är klar när köttet släpper från benet och är ogenomskinligt ända in. Sonden sätts i den tjockaste delen ovanför ryggraden.
 
 ## Research files by cooking method
 

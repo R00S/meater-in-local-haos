@@ -14,7 +14,7 @@ Tomatoes (*Solanum lycopersicum*) oven-roasted undergo a profound transformation
 
 ## Styckesprofil
 
-Tomater (*Solanum lycopersicum*) ugnsrostade genomgår en djupgående transformation: det höga vatteninnehållet (≈ 94 %) avdunstar i ugns-värmen, vilket koncentrerar de glutamat-rika köttet, karameliserar sockerarterna och intensifierar smaken avsevärt. 160–200 °C i 45–90 minuter beroende på storlek och metod. Klar när skrumpna, karameliserade och intensivt smakrika.
+Ugnsrostade tomater genomgår en påtaglig förvandling: vattnet i den saftiga frukten dunstar och det glutamatrika fruktköttet koncentreras till en intensivt söt, umamirik massa. Lång och låg rostning vid 120–150 °C i 1–3 timmar ger nästan torkade, syltiga tomater med djup smak, medan hög värme vid 200–230 °C i 20–35 minuter ger blåsiga, karamelliserade kanter med saftigt inre. Körsbärstomater, halverade plommontomater och hela stora tomater fungerar alla, men tiden skiljer kraftigt. En sond genom väggen på en plommontomat visar när hinnan är blåsig och innandömet börjar falla ihop vid 82–88 °C, och när tomaten är helt kollapsad och släpper koncentrerad saft vid 88–95 °C.
 
 ## Source recipes
 

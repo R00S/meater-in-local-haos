@@ -14,7 +14,7 @@ Caramelised onions via pan-frying refers to the style in which sliced or halved 
 
 ## Styckesprofil
 
-Karameliserade lökar via pannstekning avser stilen där skivad eller halvad lök tillagas i rikligt hett fett vid medel till hög värme, med medveten bryning som primärt mål. Löken mjuknar och sötar sig under 15–25 minuter. Sötman från Maillard-reaktion och sockerkaramellisering skapar djupa, komplexa smaker. Innertemperatur: inte relevant — stek tills djupt guldenbrun och mjuk.
+Pannstekning är den snabba vägen till karamelliserad lök: skivad eller halverad lök steks i rikligt med smör eller olja vid 170–190 °C pannvärme, med bryningen som uttalat mål snarare än som bieffekt. Sockret karamelliserar och Maillardreaktionen ger mörkt gyllenbruna kanter med tydlig bittersöt balans, samma mekanism som ligger bakom indisk birista och den brynta löken på en Zwiebelkuchen. Håll värmen hög men inte så hög att smöret bränns, och rör om med jämna mellanrum så att löken bryns jämnt i stället för att ånga. En sond i en tjock halv lök mitt i pannan visar övergången från fast och krispig, runt 60 °C, till helt mjuk vid 85–92 °C.
 
 ## Source recipes
 

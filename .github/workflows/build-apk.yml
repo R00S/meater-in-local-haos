@@ -31,9 +31,17 @@ jobs:
           VERSION=$(grep 'versionName' android/app/build.gradle.kts | grep -oP '"\K[^"]+')
           echo "name=$VERSION" >> $GITHUB_OUTPUT
 
+      - name: Build the panel from its sources
+        run: |
+          # kitchen-cooking-panel.js is a build artifact and is not committed.
+          python3 -m pip install --quiet pyyaml
+          cd custom_components/kitchen_cooking_engine
+          python3 generate_frontend_data.py
+
       - name: Copy panel JS to Android assets
         run: |
           mkdir -p android/app/src/main/assets
+          test -f custom_components/kitchen_cooking_engine/www/kitchen-cooking-panel.js
           cp custom_components/kitchen_cooking_engine/www/kitchen-cooking-panel.js android/app/src/main/assets/kitchen-cooking-panel.js
           # Rewrite the CDN LitElement import to the bundled local asset so the panel
           # works inside the APK WebView with no network access (mirrors the rewrite

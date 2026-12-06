@@ -42,9 +42,7 @@ Target internal temperatures (grill):
 
 ## Styckesprofil
 
-Fläskkorv är en förädlad köttprodukt gjord av finhackat eller grovmalet fläsk, kryddat med salt, peppar, örter och kryddor, och inneslutet i naturliga svinintestiner eller syntetiska kollagenhöljen. Fettinnehållet är typiskt 20–30 %, nödvändigt för saftighet.
-
-Grillning, pannstekning och ugnsrostning är de vanligaste metoderna. Alla kräver att korven når minst 72 °C (160 °F) internt. Innertemperatur: **72–75 °C (162–167 °F)**. Eftertillagning: 2–3 °C. Sond insatt längsvis från änden in till mitten. Vila 3–5 minuter täckt.
+Fläskkorv är en förädlad produkt av finhackat eller grovmalet fläsk, kryddad och stoppad i fjälster eller formad till stång. I svensk butik är den en husmanskostklassiker: falukorv, prinskorv, isterband och grillkorv bygger alla på fläsk, och många av dem på bindemedel som mjöl eller potatis. Eftersom korven är malen och ofta rimmad ska den alltid värmas genomgående — rå korv ska genomstekas enligt Livsmedelsverket, medan färdigkokt korv bara behöver bli varm.
 
 ## Research files by cooking method
 

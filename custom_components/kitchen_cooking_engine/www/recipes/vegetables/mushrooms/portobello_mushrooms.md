@@ -45,7 +45,7 @@ Portobello mushrooms (*Agaricus bisporus* — the same species as button mushroo
 
 ## Styckesprofil
 
-Portabello-svampar (*Agaricus bisporus* — samma art som champinjoner, odlade till mognad) i airfryern tillagas på 12–16 minuter vid 190–200 °C. Deras stora hattar (8–15 cm) kräver lite mer tid. Klar när gyllenbrun och skrumpna med koncentrerad umami-smak.
+Portobellosvampen är den mogna formen av samma art som champinjonen — *Agaricus bisporus* — och säljs i svensk butik som stora, öppna hattar med mörkt, fast kött och bruna lameller under. Den skiljer sig från champinjonen genom storleken och den kraftigare, mer köttiga smaken, och den används ofta som ett vegetariskt alternativ till kött eftersom hattens kött är så pass fast. Grilla, rosta eller stek hattarna hela, gärna med olja, vitlök och örter — de tål hög värme och drar åt sig smak, och lamellerna ska skrapas ur om man vill ha en renare hatt att fylla. I svenskt kök blir de burgare, fyllda med ost och örter, eller skivade i grytor och på smörgås.
 
 ## Research files by cooking method
 

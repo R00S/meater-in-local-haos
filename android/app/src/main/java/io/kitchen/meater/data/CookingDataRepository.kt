@@ -54,16 +54,46 @@ class CookingDataRepository(private val context: Context) {
         val usdaSafeC: Int,
         val restTimeMin: Int,
         val restTimeMax: Int,
-        val carryoverTempC: Int
+        val carryoverTempC: Int,
+        // Temperatures belong to the cut, not to the doneness name: pork "medium" is 63 °C
+        // while beef "medium" is 60 °C. The cut file is the only place they are stated.
+        val donenessTargets: Map<String, DonenessTarget> = emptyMap(),
+        // Per-method leaf overrides: sparse, only the levels where that cooking
+        // method differs from the cut's own band (e.g. a grill pull temperature).
+        val methodOverrides: Map<String, Map<String, DonenessTarget>> = emptyMap()
     )
+
+    data class DonenessTarget(
+        val tempC: Int,
+        val tempF: Int,
+        val minC: Int,
+        val maxC: Int,
+        val usdaSafe: Boolean
+    )
+
+    companion object {
+        private fun parseDonenessTargets(obj: JSONObject?): Map<String, DonenessTarget> {
+            if (obj == null) return emptyMap()
+            val parsed = mutableMapOf<String, DonenessTarget>()
+            for (name in obj.keys()) {
+                val t = obj.optJSONObject(name) ?: continue
+                parsed[name] = DonenessTarget(
+                    tempC = t.optInt("target_c"),
+                    tempF = t.optInt("target_f"),
+                    minC = t.optInt("min_c"),
+                    maxC = t.optInt("max_c"),
+                    usdaSafe = t.optBoolean("usda_safe", false)
+                )
+            }
+            return parsed
+        }
+    }
 
     data class DonenessOption(
         val value: String,
         val name: String,
         val nameSv: String,
         val icon: String,
-        val tempC: Int,
-        val tempF: Int,
         val safetyLevel: String
     )
 
@@ -144,6 +174,22 @@ class CookingDataRepository(private val context: Context) {
                             (0 until methodsArr.length()).map { methodsArr.getString(it) }
                         } else emptyList()
 
+                        val targetsObj = cut.optJSONObject("doneness_targets")
+                        val donenessTargets = parseDonenessTargets(targetsObj)
+
+                        val methodOverridesObj = cut.optJSONObject("method_overrides")
+                        val methodOverrides = mutableMapOf<String, Map<String, DonenessTarget>>()
+                        if (methodOverridesObj != null) {
+                            for (methodName in methodOverridesObj.keys()) {
+                                val m = methodOverridesObj.optJSONObject(methodName)
+                                val donenessObj = m?.optJSONObject("doneness")
+                                val parsed = parseDonenessTargets(donenessObj)
+                                if (parsed.isNotEmpty()) {
+                                    methodOverrides[methodName] = parsed
+                                }
+                            }
+                        }
+
                         cuts.add(Cut(
                             id = cut.optString("id"),
                             name = cut.optString("name"),
@@ -155,7 +201,9 @@ class CookingDataRepository(private val context: Context) {
                             usdaSafeC = cut.optInt("usda_safe_c", 0),
                             restTimeMin = cut.optInt("rest_time_min", 0),
                             restTimeMax = cut.optInt("rest_time_max", 0),
-                            carryoverTempC = cut.optInt("carryover_temp_c", 0)
+                            carryoverTempC = cut.optInt("carryover_temp_c", 0),
+                            donenessTargets = donenessTargets,
+                            methodOverrides = methodOverrides
                         ))
                     }
 
@@ -193,8 +241,6 @@ class CookingDataRepository(private val context: Context) {
                 name = d.optString("name"),
                 nameSv = d.optString("name_sv", d.optString("name")),
                 icon = d.optString("icon", "\uD83C\uDF21\uFE0F"),
-                tempC = d.optInt("temp_c"),
-                tempF = d.optInt("temp_f"),
                 safetyLevel = d.optString("safety_level", "")
             )
         }

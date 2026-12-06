@@ -14,7 +14,7 @@ Bell peppers (*Capsicum annuum*) in the air fryer roast beautifully in 12–18 m
 
 ## Styckesprofil
 
-Paprika (*Capsicum annuum*) i airfryern rostas vackert på 12–18 minuter utan behov av högtrycksugnsförvärmning. Luften blåsar skinnet och karameliserar de naturliga sockerarterna. Skuren i strimlor eller hel, lite olja. Klar när skinnet är blåst och paprikapjäserna mjuka.
+I airfryer rostas paprikan på 12–18 minuter utan att ugnen behöver förvärmas till max, och den cirkulerande luften blåser upp huden och karamelliserar sockret snabbare än en vanlig ugn. Hela paprikor kan köras för att sedan skalas, medan halvor och strimlor som ska ätas som de är blir klara på 12–15 minuter vid 200 °C. Lägg inte bitarna för tätt — då ångar de i stället för att rostas. Halvor och strimlor är färdiga vid 82–90 °C, då fruktköttet är mört och saftigt med lätt blåsig hud; för in sonden genom sidoväggen på en hel paprika eller horisontellt i en tjock strimla.
 
 ## Source recipes
 

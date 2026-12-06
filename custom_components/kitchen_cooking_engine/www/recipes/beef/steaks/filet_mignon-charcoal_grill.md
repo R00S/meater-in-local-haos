@@ -14,7 +14,9 @@ Filet mignon is cut from the narrow end of the beef tenderloin (psoas major), th
 
 ## Styckesprofil
 
-Filet mignon skärs från den smala änden av nötfilén (*psoas major*), den mest delikata och kostavlöna muskeln i djurkroppen — dess exceptionella mörhet är en direkt följd av att den gör minimalt arbete. Träkol ger filet mignon tillgång till ett smakdjup som gasgrillning inte kan matcha: träkolsröken och det irregulära värmemönstret sätter sig på det magra köttet och tillsätter en subtil rökighet till den annars milda filéten. Innertemperatur: 52–55 °C rare, 55–58 °C medium-rare. Eftertillagning: 3–5 °C — ta av från grillen tidigt.
+Träkol ger oxfilén något gasolgrillen inte kan: strålningsvärme från glöden som bryner ytan snabbt och rök från kolet som lägger sig kring den milda filésmaken. Eftersom filén är så mager och mör behöver den bara några minuter per sida över glöden — längre tid ger ingen mörhet, bara torr kärna.
+
+Lägg medaljongen över direktvärme, vänd ofta och håll den borta från de hetaste lågorna, som ger sotig yta innan insidan är klar. Den lilla, runda formen gör att värmen fortsätter stiga snabbt även efter att biffen lämnat gallret, så ta av den tidigare än du tror och vila kort. Sonden i mitten, aldrig i sidan där den kan glida ut.
 
 ## Source recipes
 

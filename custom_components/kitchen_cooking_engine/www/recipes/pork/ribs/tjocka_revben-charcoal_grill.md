@@ -15,7 +15,7 @@ Charcoal grilling gives these ribs two things at once: a dry, radiant heat that 
 
 ## Styckesprofil
 
-Kolgrillning ger de här revbenen två saker samtidigt: en torr, strålande värme som sätter ytan, och röken från bränslet självt, som det tjocka köttlagret absorberar snabbare än det tynna detaljhandelsspjället. Alla tre källor lägger kolen åt ett håll och tillagar indirekt — det praktiska svaret på styckets ojämna tjocklek, eftersom ett tjockt främre spjäll över direkt glöd torkar i den tunna änden innan den tjocka är klar. Metoden med det här stycket är dokumenterad i tre traditioner: tysk *Dicke Rippe* på briketter (den enda källan som namnger stycket och anger kärntemperatur), den sydafrikanska *braai:n* och koreansk koldgrillad *돼지갈비*. Bränslet är det som skiljer det här bladet från `grill`-bladet: de källorna anger oftast gasol eller ospecificerad utegrill, medan allt här namnger kol, briketter eller ved. Eftervärmen är liten vid dessa ändpunkter och mäts inte.
+Kolgrillen ger tjocka revben rök och en tvåzonseld: en sida med glöd för färg, en utan för den långa genomstekningen. Lägg revbenen på den indirekta sidan med locket på, låt dem gå tills köttet drar sig tillbaka från benen och avsluta över glöden med glasyr. Droppande fett kan flamma upp, så håll en vattenpanna eller en tom zon till hands.
 
 ## Source recipes
 

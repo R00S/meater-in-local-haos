@@ -2,7 +2,7 @@
 type: cut
 slug: ostrich_steak
 name: Ostrich Steak
-name_sv: Strutsfilé
+name_sv: Strutsbiff
 name_da: Strudsebøf
 category: game
 meat: ostrich
@@ -56,9 +56,7 @@ Target internal temperature: **54–57 °C (129–135 °F)** for medium-rare. Pu
 
 ## Styckesprofil
 
-Struts (*Struthio camelus*) stek produceras primärt i Sydafrika, Namibia och allt mer i Frankrike, Belgien och Tyskland. Trots att det är en fågel är strutsköttret rött, mycket fettfattigt och behandlas kulinärt exakt som nötkött eller viltkött. Fan-filén (outerfilé) och top-loin är de viktigaste steksnitten.
-
-Köttet är extremt magert och får inte tillagas bortom medium (63 °C) — ovanför denna punkt förvandlas de magra, täta fibrerna snabbt till en torr, seg textur. Sond in till mitten av snittet, parallellt med stekens yta. Innertemperatur: **57–63 °C (135–145 °F)** för medium-rare till medium. Välgenomstekt avråds starkt.
+Strutsbiff skärs av strutsens ytterfilé och top loin och är, trots att strutsen är en fågel, ett rött och mycket fettfattigt kött som kulinariskt behandlas som nöt- eller viltkött. Det kommer främst från Sydafrika och Namibia, med växande produktion i Europa. Fibrerna är täta och magra, så biffen ska stekas snabbt på hög värme och inte dras förbi medium — då blir den torr och seg. Sond i mitten av snittet, eftervärmning omkring 2 °C, och skär alltid tvärs fibrerna.
 
 ## Research files by cooking method
 

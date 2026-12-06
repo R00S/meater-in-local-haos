@@ -45,7 +45,7 @@ Zucchini (*Cucurbita pepo* var. *cylindrica*) cut into 1–2 cm rounds, half-moo
 
 ## Styckesprofil
 
-Zucchini (*Cucurbita pepo* var. *cylindrica*) skuren i 1–2 cm rundlar, halvmånar eller stavar airfryed vid 190–200 °C i 8–12 minuter ger gyllenbrun, lätt knaprig exteriör med mör insida. Klar när gyllenbrun och genomstekt.
+Zucchini — även kallad squash — är den unga frukten av *Cucurbita pepo* och en av de vanligaste grönsakerna i svensk butik, importerad större delen av året och svenskodlad i växthus under sommaren. Frukten skördas omogen, då skalet är tunt och ätbart och kärnhuset fortfarande mjukt; en stor zucchini har grövre kärnhus och mer vatten och blir lätt sladdrig. Den består till större delen av vatten, vilket är hela poängen och hela problemet: skuren i skivor eller klyftor och stekt på hög värme tappar den vätska snabbt och får färg innan den blir mjuk, och saltar man den en stund före stekning blir resultatet fastare. I svenskt kök går den i ratatouille, i ugnsrostade grönsaksfat, i sallad och på grillen, och blommorna kan friteras.
 
 ## Research files by cooking method
 

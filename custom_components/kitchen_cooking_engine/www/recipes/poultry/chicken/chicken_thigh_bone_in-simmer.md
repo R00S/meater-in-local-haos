@@ -13,6 +13,12 @@ cut_type: Dark Meat
 
 Bone-in thighs simmered in soup or broth cook by gentle convection rather than direct pan contact. The femur and dark meat tolerate extended moist heat and enrich the cooking liquid, while low agitation helps keep the pieces intact. The soup sources bring broth up before reducing to a simmer; the stovetop source maintains a covered gentle simmer and finishes with a brief reduction and sear. Four sources use time or tenderness, while the Tea for Turmeric recipe also publishes a 165°F internal endpoint.
 
+## Styckesprofil
+
+Sjudning håller vätskan strax under kokpunkten. För den här detaljen betyder det att benet håller igen värmen och skinnet ska bli krispigt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Låt det puttra under lock och skumma av ytan med jämna mellanrum. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Source recipes
 
 ### 1. Nagi / RecipeTin Eats — Vietnamese Chicken Pho (Pho Ga)

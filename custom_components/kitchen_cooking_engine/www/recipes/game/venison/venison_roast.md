@@ -56,9 +56,7 @@ The muscles are very lean — even less marbled than beef from the same primal p
 
 ## Styckesprofil
 
-Viltstek avser primärt haunchen (bakbenet, *femur* och omgivande muskler: *biceps femoris*, *semimembranosus*, *semitendinosus* och *quadriceps*) och sadeln (*longissimus dorsi* och *psoas*-musklerna, med ben). Båda är de bästa ugnsrostningsstyckena från rå- och kronhjort.
-
-Innertemperatur: **60–65 °C** (140–149 °F) för medium (rosa mitt) — skandinavisk preferens; **70–75 °C** för genomstekt (brittisk/tysk preferens). Eftertillagning: 4–6 °C. Sond i tjockaste köttmassan, borta från ben. Vila täckt 15–20 minuter. Traditionella tillbehör: rönnbärsgele, knödel, rödkål.
+Hjortstek görs av ett sammanhängande stycke från bakdelen — innanlår, fransyska, ytterlår eller rulle — eller av sadeln, och det är den stora feststeken i svensk jaktmatlagning. Eftersom köttet är magert och saknar fettkappa ska det brynas runt om och stekas i låg ugn, gärna med späcka av fläsk eller ister som smälter ned över ytan. Dra steken vid 54 °C för rosa mitt, som är den skandinaviska preferensen, eller 60 °C för en fastare kärna. Räkna med omkring 5 °C eftervärmning och vila steken täckt 15–20 minuter. Klassiska tillbehör är gräddsås eller viltsås, rönnbärsgelé, rödkål och ugnspotatis.
 
 ## Research files by cooking method
 

@@ -18,9 +18,7 @@ Target internal temperatures (pan sear):
 
 ## Styckesprofil
 
-Fläskfilé (*svinemørbrad* / *Schweinefilet* / *solomillo de cerdo*) grillas idealiskt hel vid hög direkt värme (230–250 °C), 2–3 minuter per sida för en karameliserad yta och sedan indirekt avslutning.
-
-Pensla med olja och marinad innan grillning. Tillagningstid: 12–15 minuter totalt. Innertemperatur: **63 °C (145 °F)** USDA (med 3 min vila); **68 °C** för lite rosa mitt. Eftertillagning: 2–3 °C. Sond insatt längsvis in till mitten av filén. Vila 5 minuter täckt.
+Fläskfilén steks idealiskt hel vid hög direkt värme: en het panna ger karamelliserad yta på några minuter per sida, och sedan får den gå klart på svagare värme eller i ugn. Pensla med olja och krydda före stekning, och ös filén med smöret i pannan mot slutet. Mät längs filéns mitt, låt den vila täckt och skär den i tjocka skivor.
 
 ## Source recipes
 
@@ -40,8 +38,8 @@ Pensla med olja och marinad innan grillning. Tillagningstid: 12–15 minuter tot
 2. Heat a griddle pan (sartén tipo grill) with a thread of olive oil over high heat.
 3. When hot, add medallions. Cook **2 minutes per side** without moving.
 4. Remove. Serve immediately with broccoli and mashed potatoes.
-5. Insert MEATER probe. **Core: 63–65 °C (145–149 °F)**.
-*Final temperature: 63–65 °C (145–149 °F).*
+5. Insert MEATER probe. **Pull at 63–65 °C (145–149 °F)**.
+**Final serving temperature: 63–65 °C (145–149 °F).**.
 
 ---
 
@@ -72,10 +70,10 @@ Pensla med olja och marinad innan grillning. Tillagningstid: 12–15 minuter tot
 4. Return to pan; brown bacon wrap on all sides briefly. Add shallots; cook 1 minute.
 5. Add beef stock; bring to boil.
 6. Transfer to oven at **200 °C × 15 minutes**.
-7. Remove. Insert MEATER probe. **Core: 63–65 °C (145–149 °F)**.
+7. Remove. Insert MEATER probe. **Pull at 63–65 °C (145–149 °F)**.
 8. Remove string. Stir cold butter in small pieces into the pan juices for the sauce.
 9. Slice and serve with sauce.
-*Final temperature: 63–67 °C (145–153 °F).*
+**Final serving temperature: 63–67 °C (145–153 °F).**.
 
 ---
 
@@ -98,7 +96,7 @@ Pensla med olja och marinad innan grillning. Tillagningstid: 12–15 minuter tot
 5. Season with salt and pepper.
 6. Insert MEATER probe. **Pull at 63–65 °C (145–149 °F)**.
 7. Rest 5–10 minutes uncovered. Slice on the diagonal; serve with grilled potatoes and coleslaw.
-*Final resting temperature: 65–68 °C (149–154 °F).*
+**Final serving temperature: 65–68 °C (149–154 °F).**.
 
 ---
 
@@ -133,6 +131,6 @@ Pensla med olja och marinad innan grillning. Tillagningstid: 12–15 minuter tot
 4. Add another 1 tbsp oil to the wok. Over medium-high heat, add ginger, garlic, and peppers. Fry 30 seconds to 1 minute until peppers begin to blister.
 5. Add Shaoxing wine to deglaze — stir 10 seconds.
 6. Return pork to wok. Add sugar and dark soy sauce. Stir-fry a few seconds over high heat to combine and glaze.
-7. Insert MEATER probe (if cooking a whole tenderloin section): **pull at 63–65 °C (145–149 °F)**. For thin strips, serve immediately once browned.
+7. Insert MEATER probe (if cooking a whole tenderloin section): **Pull at 63–65 °C (145–149 °F)**. For thin strips, serve immediately once browned.
 8. Serve over plain steamed rice or noodle soup.
-*Final temperature: 63–65 °C (145–149 °F).*
+**Final serving temperature: 63–65 °C (145–149 °F).**.

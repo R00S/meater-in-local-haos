@@ -38,13 +38,9 @@ noted.
 
 ## Styckesprofil
 
-Övre innanlårsstek kommer från lårrets insida — det översta lagret av rundbottenprimalen. I amerikansk styckningsnomenklatur är "top round" ett distinkt delprimal från bakkvarteret; i brittisk styckningsnomenklatur är den närmaste motsvarigheten **topside** (samma inre lårmuskeln, lika mager). I finsk styckningsnomenklatur kallas bakkvartets stek **paahtopaisti**, vilket kan inkludera övre innanlår.
+Innanlårstek är en enda plattfibrig, mycket mager muskel, och ugnen passar den just för att den inte behöver några kollagenlösande temperaturer — bara jämn värme till 54–60 °C. Två strategier fungerar: hög start och lägre avslut (200–240 °C för skorpan, sedan 160–190 °C) eller låg och långsam värme hela vägen på 120–130 °C i en till två timmar.
 
-**Anatomi och tillagningsbeteende**: Övre innanlår är en enda plattfibrig, mycket mager muskel. Den har mindre intramuskulärt fett än entrecôte eller ryggbiff, och lägre bindvävsinnehåll än bogpartiet. Det gör den väl lämpad för torr ugnsvärme: den behöver inte kollagenosande temperaturer, bara varsam värme till 54–65 °C för att bli mör. Överkokad övre innanlår (ovanför ~70 °C) blir torr och kritaktig.
-
-**Temperaturstrategier**: De två huvudstrategierna är (1) hög start/lågt avslut (200–240 °C för skorpa, sedan 160–190 °C tills klar) och (2) lågt och långsamt genomgående (120–130 °C i 1–2 timmar). Maillardkorpsen från searing eller hög-start förbättrar smaken avsevärt för detta magra snitt.
-
-**Sondplacering**: Stick in längs styckets ände till den geometriska mitten. Skär alltid tvärs mot fibern — det är avgörande för mörhet i det färdiga steket. Innertemperatur: 54–60 °C. Eftertillagning: 3–5 °C.
+Går innanlåret för långt blir det torrt och kritigt, så marginalen är liten; lägg sonden längs med stekens ände in till mitten. Det finns ingen fettseam att undvika, men den tunna fettkant som finns på ytan ska sonden inte in i. Skiva alltid tvärs över fibern efter vilan — det platta fibermönstret gör skärriktningen till den enskilt viktigaste faktorn för hur mör steken upplevs.
 
 ## Source recipes
 

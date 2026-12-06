@@ -17,9 +17,9 @@ Oven roasting bone-in, skin-on chicken breast uses dry convective heat to cook t
 
 ## Styckesprofil
 
-Ugnsrostning av benbibehållet, skinnklätt kycklingbröst (*split breast*) använder torr konvektiv värme för att tillaga brösten utifrån medan skinnet krispar och bastar köttet. Den benbibehållna varianten ger mer smakfull, saftigare bröst än benfri version — benet isolerar och saktar temperaturstegringen, vilket minskar risken för överkokning.
+Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att benet bromsar värmen och skinnet skyddar ytan, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
 
-Ugn 200–220 °C, 35–45 minuter. Innertemperatur: **74 °C (165 °F)** USDA-minimum. Eftertillagning: 2–3 °C. Sond längsmed bröstets tjockaste del, borta från benet. Vila 5–10 minuter täckt.
+Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

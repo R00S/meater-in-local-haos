@@ -30,6 +30,11 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.components import conversation
 
+from .ai_cut_context import allowed_method, cut_context_directive, cut_target_band, normalize_cut_context
+from .ai_method_digest import method_digest_directive
+from .ai_prompt_context import cuisine_focus_lines, ingredient_note_lines
+from .ai_prompt_context import cuisine_focus_lines
+from .temperature_units import celsius_to_fahrenheit
 from .recipes.models import (
     UnifiedRecipe,
     CookingPhase,
@@ -138,51 +143,11 @@ class AIRecipeDetail:
     use_probe: bool = False
     target_temp_c: Optional[int] = None
     target_temp_f: Optional[int] = None
+    doneness: Optional[str] = None
+    cooking_method: Optional[str] = None
+    cut_slug: Optional[str] = None
     servings: int = 4
     prep_time_minutes: int = 0
-
-
-# Common ingredients database for UI selection
-COMMON_INGREDIENTS = [
-    # Proteins
-    Ingredient("chicken_breast", "Chicken Breast", IngredientCategory.PROTEINS),
-    Ingredient("chicken_thigh", "Chicken Thighs", IngredientCategory.PROTEINS),
-    Ingredient("ground_beef", "Ground Beef", IngredientCategory.PROTEINS),
-    Ingredient("steak", "Steak (Beef)", IngredientCategory.PROTEINS),
-    Ingredient("pork_chop", "Pork Chops", IngredientCategory.PROTEINS),
-    Ingredient("salmon", "Salmon", IngredientCategory.PROTEINS),
-    Ingredient("shrimp", "Shrimp", IngredientCategory.PROTEINS),
-    Ingredient("tofu", "Tofu", IngredientCategory.PROTEINS),
-    Ingredient("eggs", "Eggs", IngredientCategory.PROTEINS),
-    
-    # Vegetables
-    Ingredient("broccoli", "Broccoli", IngredientCategory.VEGETABLES),
-    Ingredient("carrots", "Carrots", IngredientCategory.VEGETABLES),
-    Ingredient("bell_peppers", "Bell Peppers", IngredientCategory.VEGETABLES),
-    Ingredient("onions", "Onions", IngredientCategory.VEGETABLES),
-    Ingredient("garlic", "Garlic", IngredientCategory.VEGETABLES),
-    Ingredient("tomatoes", "Tomatoes", IngredientCategory.VEGETABLES),
-    Ingredient("spinach", "Spinach", IngredientCategory.VEGETABLES),
-    Ingredient("potatoes", "Potatoes", IngredientCategory.VEGETABLES),
-    Ingredient("sweet_potatoes", "Sweet Potatoes", IngredientCategory.VEGETABLES),
-    Ingredient("zucchini", "Zucchini", IngredientCategory.VEGETABLES),
-    Ingredient("cauliflower", "Cauliflower", IngredientCategory.VEGETABLES),
-    Ingredient("green_beans", "Green Beans", IngredientCategory.VEGETABLES),
-    
-    # Grains
-    Ingredient("rice", "Rice", IngredientCategory.GRAINS),
-    Ingredient("pasta", "Pasta", IngredientCategory.GRAINS),
-    Ingredient("quinoa", "Quinoa", IngredientCategory.GRAINS),
-    Ingredient("bread", "Bread", IngredientCategory.GRAINS),
-    Ingredient("tortillas", "Tortillas", IngredientCategory.GRAINS),
-    
-    # Dairy
-    Ingredient("cheese", "Cheese", IngredientCategory.DAIRY),
-    Ingredient("milk", "Milk", IngredientCategory.DAIRY),
-    Ingredient("butter", "Butter", IngredientCategory.DAIRY),
-    Ingredient("cream", "Cream", IngredientCategory.DAIRY),
-    Ingredient("yogurt", "Yogurt", IngredientCategory.DAIRY),
-]
 
 
 class AIRecipeBuilder:
@@ -292,6 +257,9 @@ class AIRecipeBuilder:
         compulsory_ingredients: Optional[List[str]] = None,
         cooking_mode: str = "A",
         shelf_items: Optional[List[str]] = None,
+        cuisine_context: Optional[List[Dict[str, Any]]] = None,
+        dish_seed: Optional[str] = None,
+        ingredient_notes: Optional[List[Dict[str, Any]]] = None,
     ) -> List[AIRecipeSuggestion]:
         """Generate 4 recipe suggestions from AI.
         
@@ -311,6 +279,8 @@ class AIRecipeBuilder:
             cooking_mode: 'A' (ignore shelf), 'B' (cook now — shelf only),
                           'C' (cook later — add shopping list step)
             shelf_items: Items currently on the user's shelf (used for modes B & C)
+            cuisine_context: The selected cuisines' own description and signature
+                rows, sent by the panel from the cuisine files (C1)
         
         Returns:
             List of 4 recipe suggestions
@@ -334,6 +304,9 @@ class AIRecipeBuilder:
             compulsory_ingredients=compulsory_ingredients or [],
             cooking_mode=cooking_mode,
             shelf_items=shelf_items or [],
+            cuisine_context=cuisine_context,
+            dish_seed=dish_seed,
+            ingredient_notes=ingredient_notes,
         )
         
         # Call OpenAI via conversation integration
@@ -369,6 +342,7 @@ class AIRecipeBuilder:
         servings: int = 4,
         language: str = "en",
         measurement_system: str = "us",
+        cut_context: Optional[Dict[str, Any]] = None,
     ) -> Optional[AIRecipeDetail]:
         """Get detailed recipe for a suggestion.
         
@@ -383,6 +357,7 @@ class AIRecipeBuilder:
             servings: Number of servings requested by the user
             language: UI language code ('en', 'sv', 'da')
             measurement_system: Measurement system ('se', 'dk', 'uk', 'us')
+            cut_context: The selected cut's own slice (A1/A5/A7)
         
         Returns:
             Detailed recipe with instructions
@@ -405,6 +380,7 @@ class AIRecipeBuilder:
             servings=servings,
             language=language,
             measurement_system=measurement_system,
+            cut_context=normalize_cut_context(cut_context),
         )
         
         # Call OpenAI
@@ -412,7 +388,9 @@ class AIRecipeBuilder:
             self._set_status("")  # clear any stale status from a previous call
             response = await self._call_openai(prompt, language)
             self._set_status("✅ Recipe details received — processing...")
-            detail = self._parse_recipe_detail(response, suggestion)
+            detail = self._parse_recipe_detail(
+                response, suggestion, normalize_cut_context(cut_context)
+            )
             
             # Cache the detail
             self._session_recipes[suggestion_id] = detail
@@ -556,6 +534,9 @@ class AIRecipeBuilder:
         compulsory_ingredients: Optional[List[str]] = None,
         cooking_mode: str = "A",
         shelf_items: Optional[List[str]] = None,
+        cuisine_context: Optional[List[Dict[str, Any]]] = None,
+        dish_seed: Optional[str] = None,
+        ingredient_notes: Optional[List[Dict[str, Any]]] = None,
     ) -> str:
         """Build prompt for recipe suggestions.
         
@@ -679,6 +660,38 @@ class AIRecipeBuilder:
             else:
                 cuisine_hint = f"\nCuisine fusion: combine elements from {', '.join(cuisine_names)} — blend authentic local traditions from each cuisine. Each cuisine's contribution should reflect how it is cooked in its home country, not Westernized versions."
         
+        # --- C1: the cuisine files' description and signature rows ---
+        cuisine_context_directive = ""
+        cuisine_context_lines = cuisine_focus_lines(cuisine_context)
+        if cuisine_context_lines:
+            cuisine_context_directive = (
+                "\nCUISINE CONTEXT (from the cuisine files — use its terminology and\n"
+                "signature ingredients; do NOT quote it as a block):\n"
+                + "\n".join(cuisine_context_lines)
+            )
+
+        # C2: what the cuisine rows say about the picked ingredients. Context
+        # only — the notes never override compulsory ingredients.
+        ingredient_notes_directive = ""
+        note_lines = ingredient_note_lines(ingredient_notes)
+        if note_lines:
+            ingredient_notes_directive = (
+                "\nINGREDIENT NOTES (from the cuisine files — background, not rules):\n"
+                + "\n".join(note_lines)
+            )
+
+        # C3: a named dish is a seed, not a requirement — it steers the
+        # suggestion towards something recognisable without overriding the
+        # compulsory ingredients or a dietary restriction.
+        dish_seed_directive = ""
+        if dish_seed:
+            seed = " ".join(str(dish_seed).split())[:120]
+            dish_seed_directive = (
+                f"\nDISH SEED: the user wants to cook: {seed}. Follow that dish's own "
+                "character in the name and the ingredients. It is a hint, not a rule — "
+                "compulsory ingredients and dietary restrictions still win."
+            )
+        
         # --- Phase 8a: Compulsory ingredients directive ---
         compulsory_directive = ""
         if compulsory_ingredients:
@@ -732,7 +745,7 @@ Available ingredients: {', '.join(all_ingredients)}
 Also assume basic staples are available: cooking oil, butter, salt, black pepper, sugar, vinegar.
 Cooking style: {cooking_style.replace('_', ' ')}
 Servings: {servings}
-Complexity level: {complexity_desc}{cuisine_hint}{restrictions}{time_constraint}
+Complexity level: {complexity_desc}{cuisine_hint}{cuisine_context_directive}{dish_seed_directive}{ingredient_notes_directive}{restrictions}{time_constraint}
 {ingredient_ceiling_rule}
 {cooking_time_honesty_rule}
 Available kitchen equipment:
@@ -813,6 +826,7 @@ Make the recipes diverse in cooking methods, flavors, and cuisines.
         servings: int = 4,
         language: str = "en",
         measurement_system: str = "us",
+        cut_context: Optional[Dict[str, Any]] = None,
     ) -> str:
         """Build prompt for detailed recipe.
         
@@ -873,8 +887,11 @@ Make the recipes diverse in cooking methods, flavors, and cuisines.
         # Phase 7: Language and measurement system directives for AI
         language_directive = self._build_language_directive(language, measurement_system)
 
+        cut_directive = cut_context_directive(cut_context, language)
+        if cut_directive:
+            cut_directive += method_digest_directive(cut_context)
         prompt = f"""You are a professional chef. Please provide the complete, detailed recipe for:
-{primary_appliance_directive}{language_directive}
+{primary_appliance_directive}{language_directive}{cut_directive}
 Recipe Name: {suggestion.name}
 Description: {suggestion.description}
 Main Ingredients: {', '.join(suggestion.main_ingredients)}
@@ -935,6 +952,7 @@ Format your response as JSON:
     }}
   ],
   "use_probe": true,
+  "method": "one of the cut's own method ids",
   "target_temp_c": 74,
   "target_temp_f": 165,
   "prep_time_minutes": 15,
@@ -1585,7 +1603,8 @@ temperature fields numeric. Translate only human-facing strings, including phase
     def _parse_recipe_detail(
         self,
         response: str,
-        suggestion: AIRecipeSuggestion
+        suggestion: AIRecipeSuggestion,
+        cut_context: Optional[Dict[str, Any]] = None,
     ) -> AIRecipeDetail:
         """Parse detailed recipe from AI response.
         
@@ -1650,10 +1669,18 @@ temperature fields numeric. Translate only human-facing strings, including phase
             for phase_data in data.get("phases", []):
                 if not isinstance(phase_data, dict):
                     continue
+                # Server owns the Celsius→Fahrenheit conversion. The model's
+                # temperature_f is ignored: it echoed the example's 392 °F
+                # (200 °C) into a 90 °C phase, which the panel then showed
+                # as "90°C (392°F)".
+                try:
+                    temperature_c = int(round(float(phase_data.get("temperature_c", 200))))
+                except (TypeError, ValueError):
+                    temperature_c = 200
                 phase = CookingPhase(
                     mode=phase_data.get("mode", "oven"),
-                    temperature_c=phase_data.get("temperature_c", 200),
-                    temperature_f=phase_data.get("temperature_f", 392),
+                    temperature_c=temperature_c,
+                    temperature_f=celsius_to_fahrenheit(temperature_c),
                     duration_minutes=phase_data.get("duration_minutes", 30),
                     description=phase_data.get("description", ""),
                 )
@@ -1678,6 +1705,32 @@ temperature fields numeric. Translate only human-facing strings, including phase
                 step_ingredients.append([])
             step_ingredients = step_ingredients[:len(instructions_list)]
 
+            # Same rule for the probe target: keep the model's Celsius,
+            # derive Fahrenheit. A null target_temp_f (the observed recipe)
+            # still gets its Fahrenheit from the Celsius here.
+            target_temp_c = data.get("target_temp_c")
+            if target_temp_c is not None:
+                try:
+                    target_temp_c = int(round(float(target_temp_c)))
+                except (TypeError, ValueError):
+                    target_temp_c = None
+            target_temp_f = (
+                celsius_to_fahrenheit(target_temp_c)
+                if target_temp_c is not None
+                else data.get("target_temp_f")
+            )
+
+            # A1: the cut's own band wins over the model's number.
+            # A5: a method id the cut's files do not publish is dropped.
+            doneness = None
+            cut_slug = cut_context.get("slug") if cut_context else None
+            band = cut_target_band(cut_context)
+            if band:
+                target_temp_c = band["target_temp_c"]
+                target_temp_f = band["target_temp_f"]
+                doneness = band.get("doneness")
+            cooking_method = allowed_method(cut_context, data.get("method"))
+
             detail = AIRecipeDetail(
                 suggestion=suggestion,
                 ingredients=data.get("ingredients", []),
@@ -1686,8 +1739,11 @@ temperature fields numeric. Translate only human-facing strings, including phase
                 phases=phases,
                 step_ingredients=step_ingredients,
                 use_probe=data.get("use_probe", False),
-                target_temp_c=data.get("target_temp_c"),
-                target_temp_f=data.get("target_temp_f"),
+                target_temp_c=target_temp_c,
+                target_temp_f=target_temp_f,
+                doneness=doneness,
+                cooking_method=cooking_method,
+                cut_slug=cut_slug,
                 servings=data.get("servings", 4),
                 prep_time_minutes=data.get("prep_time_minutes", 0),
             )

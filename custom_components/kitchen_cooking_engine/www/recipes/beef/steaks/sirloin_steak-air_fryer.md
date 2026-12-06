@@ -14,9 +14,7 @@ Air frying a sirloin steak circulates intense hot air at high speed around the m
 
 ## Styckesprofil
 
-Airfryer-tillagning av entrecôtebiff cirkulerar intensiv het luft vid hög hastighet runt köttet och ger ytan torkad och Maillard-brynning utan direkt ledningsvärme. Resultatet är en fastare, lättare skorpa än en gjutjärnsearing — mindre kontaktbrynning men jämnare rundad färg.
-
-Eftersom entrecôten är mager lämpar sig airfryer bäst för biffar med 2–3 cm tjocklek; tunnare snitt torkar ut innan insidan når måltemperaturen. Eftertillagning är 4–5 °C. Måltemperaturinställningar speglar pannstekning (rare 49 °C → medium-rare 54 °C), med airfryer typiskt körs vid 200–220 °C i 8–12 minuter beroende på tjocklek. Sonden placeras i den geometriska mitten av biffen, längs den långa axeln. Innertemperatur: 54–57 °C medium-rare.
+Airfryern tillagar ryggbiffen med snabb, het luftcirkulation — i praktiken en liten varmluftsugn — så ytan torkar och bryns utan att köttet ligger i fett. Skorpan blir ljusare och jämnare runt om än vid gjutjärnsstekning men aldrig lika djup, och eftersom ryggbiffen är mager passar metoden bara för biffar på 2–3 cm; tunnare skivor torkar ut innan kärnan nått måltemperaturen. Kör 200–220 °C i 8–12 minuter beroende på tjocklek och vänd med fördel halvvägs. Sonden sätts i biffens geometriska mitt, och eftervärmningen är 4–5 °C när korgen öppnas.
 
 ## Source recipes
 

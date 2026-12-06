@@ -14,9 +14,7 @@ A pan-fried bison burger is a 150–180 g shaped patty made from coarsely-ground
 
 ## Styckesprofil
 
-En pannstekt bisonburgare är en 150–180 g formad biff av grovmalt bison — typiskt en blandning av bog och axel med ungefär 10–14 % fett, avsevärt magrare än malet nötkött (15–25 %). Det lägre fettinnehållet innebär att bison överkokkas lättare än nötkött och gynnas av en något svalare panntemperatur och kortare tillagning.
-
-Bison är fullt säkert vid 71 °C / 160 °F (USDA-tröskel för malet viltkött). Innertemperatur: **71 °C (160 °F)**. Eftertillagning: 2–3 °C. Tillagningstid: 3–4 minuter per sida vid medel-hög värme. Använd sond för att verifiera att hela biffens inre når måltemperaturen.
+Bisonburgare i panna steks på medelhög till hög värme i lite fett, i en panna som inte är överfull så att ytan bryns i stället för att ångas. Den magra färsen binder sämre, så rör inte biffen förrän den släpper och vänd den bara en gång. Malet kött ska vara genomstekt enligt Livsmedelsverket; eftersom biffen är tunn är eftervärmningen liten och den ska inte ligga på eftervärme.
 
 ## Source recipes
 

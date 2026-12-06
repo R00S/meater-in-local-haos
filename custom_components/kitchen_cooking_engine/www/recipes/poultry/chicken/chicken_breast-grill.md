@@ -30,9 +30,9 @@ Target internal temperature: **165 °F (74 °C)** — USDA minimum for poultry
 
 ## Styckesprofil
 
-Benfritt kycklingbröst utan skinn är ett av de mest populära grillningssnitten. Eftersom det är mycket magert gynnas det enormt av marinering som tillsätter fukt och smak före den höga, torra grillvärmen.
+Grillning ger torr hög värme och en brynt yta. För den här detaljen betyder det att det magra bröstköttet inte får gå över målet, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
 
-Skivning eller kilning av brösten till jämn tjocklek säkerställer jämn tillagning. Grilla vid direkt medel-hög värme, 5–7 minuter per sida. Innertemperatur: **74 °C (165 °F)** USDA-minimum. Eftertillagning: 2–3 °C. Sond längsmed bröstets tjockaste del. Vila 5 minuter täckt.
+Vänd ofta och lägg över på indirekt värme om ytan får färg först. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

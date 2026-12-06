@@ -11,6 +11,12 @@ cut_type: Dark Meat
 
 > **Method classification:** Charcoal is a grill fuel/setup variant, not a distinct `CookingMethod` enum from `grill`. This leaf records charcoal-specific evidence for the existing `grill` method and should not be registered as a separate `charcoal_grill` leaf unless the data model explicitly distinguishes the equipment variant.
 
+## Styckesprofil
+
+Kolgrillning ger strålningsvärme och rök som sätter sig i ytan. För den här detaljen betyder det att benet håller igen värmen och skinnet ska bli krispigt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Använd två zoner: direkt över glöden för färg, vid sidan om för att bli klar. Mät i den tjockaste delen och låt köttet vila före servering.
+
 ## Charcoal source recipes
 
 ### 1. Nichole / The Salty Marshmallow — Perfect Grilled Chicken Thighs

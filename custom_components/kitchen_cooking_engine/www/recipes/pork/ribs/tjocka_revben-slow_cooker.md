@@ -21,6 +21,10 @@ cut_type: Ribs
 
 Slow cooking applies long, enclosed moist heat to this bone-in, meat-covered front-rib cut. The Swedish Christmas source finishes the ribs under the oven grill for colour; the British recipe uses meaty pork ribs but does not specify which part of the rack, so it is an anatomical lead rather than proof of an exact match. Check doneness in the thick meat away from bone; the sources give times, not measured internal endpoints. Carryover after the cooking and finishing stages is not documented.
 
+## Styckesprofil
+
+Slow cooker passar tjocka revben väl: fuktig, jämn värme under lång tid löser upp bindväven utan att köttet torkar. Lägg revbenen på kant i grytan med lite vätska och kryddor, och låt dem gå på låg värme tills benen nästan släpper. Ytan blir inte brynt, så avsluta i ugn eller panna om du vill ha färg och glasyr.
+
 ## Source recipes
 
 ### 1. British (BBC Good Food, Good Food team) — Slow cooker ribs

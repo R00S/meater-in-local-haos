@@ -15,9 +15,7 @@ Salmon fillet comes from the side of the fish, running the full length of the bo
 
 ## Styckesprofil
 
-Laxfilé kommer från sidan av fisken, längs hela kroppens längd från bakom huvudet till stjärten, med pinnbenen borttagna. Köttet är indelat i distinkta fettskiktade muskelsegment (myotomer) separerade av bindväv (myokommat); den bindväven mjuknar och ger den karakteristiska fjälliga texturen när proteinet når sin sättningspunkt.
-
-Atlantisk och stillahavslax skiljer sig åt i fettfördelning — odlad atlantlax är jämnt rik, medan vild sockeye och kung-lax har tätare, mer mineraliskt kött. Pannstekning passar lax eftersom den höga ledningsvärmen i en rostfri eller gjutjärnspanna snabbt krispar skinnet (om skinnet är på) och karameliserar det exponerade köttet, vilket skapar texturkontrast mellan skorpa och insida. Eftertillagning är blygsam — 2–3 °C — eftersom den tunna geometrin sprider värme snabbt, varför exakt dragtidpunkt är avgörande för att undvika överkokning. Innertemperatur: 52–60 °C.
+Pannstekning är laxfiléns bästa vardagsmetod: en het gjutjärns- eller kolstålspanna ger krispig skinnsida och en saftig, precis ogenomskinlig insida på några minuter. Lägg filén med skinnsidan nedåt i fett som precis börjat ryka, pressa den lätt mot pannan de första sekunderna så att skinnet inte krullar sig, och vänd först när skinnet släpper av sig självt. Filén är tunn, så värmen går snabbt in — eftervärmen är bara ett par grader och fisken fortsätter uppåt efter att den lämnat pannan. Ta den av värmen när mitten precis blivit ogenomskinlig; hellre en aning för tidigt än en aning för sent.
 
 ## Source recipes
 

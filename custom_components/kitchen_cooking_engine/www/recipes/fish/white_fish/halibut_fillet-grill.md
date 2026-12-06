@@ -33,6 +33,10 @@ is judged by opacity, by flake, or by time per side.
 The five sources in this leaf span Moroccan-style chermoula, Thai, Korean, Cambodian and Jamaican
 jerk treatments, so this is the cut's strongest culinary-group coverage of any method.
 
+## Styckesprofil
+
+Hälleflundran är fast nog att grillas som en stek: pensla filén med olja, lägg den på medelhög direktvärme och vänd en gång, så att ytan får färg medan den tjocka mitten förblir saftig. Filén faller inte sönder, men den torkar snabbt — ta av den när köttet börjar släppa i stora flagor.
+
 ## Source recipes
 
 ### 1. Grilled Halibut with Chermoula over Moroccan-spiced Couscous — Erin Berdan

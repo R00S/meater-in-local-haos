@@ -33,9 +33,7 @@ papillote, route the probe lead so the parcel can still be sealed.
 
 ## Styckesprofil
 
-En laxbiff är ett tvärssnitt igenom hela fisken, vinkelrätt mot ryggraden, och behåller det centrala ryggradsbendet, de böjda revbenen och skinnet runt hela yttre kanten. Ugnsbakning passar detta snitt eftersom den allrunt-strålningsvärme arbetar på varje yta på en gång — tvärsnittsprofilen är ett ungefärligt hästskoformat utan platt botten, varför en panna är onödig men en ugnsform eller foliepaket omger biffen med het luft och ånga.
-
-De centrala benen leder varsamt värme mot den geometriska mitten, vilket något accelererar tillagningen jämfört med en fillet av samma tjocklek ugnsrostad på samma sätt. De tunna magliskorna överkokkar relativt ryggköttet om biffen läggs platt; att vika och säkra dem inåt, eller linda hela biffen i folie/bakplåtspapper med lite vätska (*en papillote*), är standardlösningen. Sondplacering: stick in från yttre kanten av ryggköttet horisontellt mot den geometriska mitten — håll spetsen minst 1 cm från ryggradsbendet. Eftertillagning: 1–2 °C. Innertemperatur: 52–60 °C.
+En laxbiff är ett tvärsnitt genom hela fisken, vinkelrätt mot ryggraden, med ryggradsbenet, de böjda revbenen och skinnet runt hela kanten kvar. Ugnsbakning passar det här snittet eftersom värmen kommer från alla håll samtidigt: tvärsnittet har ingen platt botten att lägga mot en panna, men i en ugnsform eller ett foliepaket omges biffen av het luft och ånga. Benen i mitten leder värmen inåt, så kärnan blir klar något före motsvarande punkt i en filé av samma tjocklek. De tunna magliskorna blir lätt genomstekta medan ryggköttet fortfarande är saftigt — vik in dem och fäst med snöre, eller baka biffen *en papillote* med lite vätska så att ångan jämnar ut värmen. Sonden sticks in från ryggköttets ytterkant, minst en centimeter från benet, och biffen tas ut när köttet precis lättar i flagor.
 
 ## Source recipes
 

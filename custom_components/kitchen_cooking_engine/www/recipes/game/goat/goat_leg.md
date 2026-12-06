@@ -67,9 +67,7 @@ Goat leg is a defining ingredient in Caribbean (curried goat), West African (pep
 
 ## Styckesprofil
 
-Hel getlägg (*Capra hircus*) är baklemmen, bestående av lårbenet och de stora musklerna: *biceps femoris*, *semimembranosus*, *semitendinosus* och *quadriceps femoris*. Till skillnad från lammbenet — som kan serveras rosa vid 60–65 °C — har getbenet mer bindväv och en mer kraftfull, viltig fettprofil.
-
-De flesta kulinariska traditioner föredrar getbenet tillagat till 75–82 °C där bindväven har mjuknat och smakens viltighet mildrats. Vid dessa temperaturer har köttet fortfarande struktur — det är inte fall-från-benet-mörat om det inte tillagas ännu längre (88+ °C). Innertemperatur: **75–82 °C** (167–180 °F). Eftertillagning: 3–5 °C.
+Getlår är baklemmen på geten, med lårbenet och de stora musklerna kring det, och säljs som hel stek eller delad — i Sverige främst hos specialhandlare och gårdsbutiker. Geten slaktas oftare vid högre ålder än lammet, så bindväven är tätare och smaken kraftigare och mer viltig; detaljen tål därför längre tid i ugn eller gryta än lammet. Vid låg värme och fukt i formen mjuknar bindväven och den viltiga tonen mildras, medan köttet behåller struktur. Sonden sätts i den tjockaste muskeldelen borta från benet, och eftervärmningen är stor i en hel stek: räkna med omkring 8 °C.
 
 ## Research files by cooking method
 

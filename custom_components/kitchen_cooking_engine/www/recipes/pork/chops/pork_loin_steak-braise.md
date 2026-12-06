@@ -25,13 +25,7 @@ judged. Carryover is negligible in liquid.
 
 ## Styckesprofil
 
-Bräsering omger steaken med en grund, sjudande vätska: köttet steks först för skorpans skull
-och hålls sedan under kokning i sås tills bindväv — som detta stycke har mycket lite av — och
-tiden gör det torra värme inte kan. De hämtade källorna använder två konfigurationer: en
-amerikansk pannbräsering där kotletterna simmar 45–60 minuter i en buljong-socker-balsamico-
-sås (täckt spis, eller ugn 163 °C), och en kinesisk *hóngshāo* där tunt skivade stycken
-stärks, friteras vid 160 °C och sjuds 1–2 minuter i en soja-ingefärssås. Metoden är atypisk
-för en mager loin-steke; ingen källa anger innertemperatur.
+Bräsering är ovanligt för en kotlettradsskiva, eftersom skivan har mycket lite bindväv att lösa upp: det som vinner på metoden är ytan och såsen, inte mörandet. Skivan bryns först hårt och får sedan sjuda i en grund, smakrik vätska — en svensk variant med grädde och lök, en sydeuropeisk med vin och tomat. Korta tider räcker; ligger skivan för länge blir den torr och trådig i stället för mör.
 
 ## Source recipes
 

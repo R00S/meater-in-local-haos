@@ -15,7 +15,9 @@ Quail is a lean white-meat game bird, and unlike collagen-rich cuts it is usuall
 
 ## Styckesprofil
 
-Vaktel är en mager vitmässig spel fågel och anses ofta olämplig för lång våttillagning — men stekning/braisering är dokumenterat i medelhavs- och europeisk tradition, där fåglarna brunas först och sedan sjuds mjukt i vin, buljong eller grönsaker. Metoden passar när målet är smakrik, såsig fågel snarare än krispigt skinn: den korta braisen (15–90 minuter beroende på vild eller tam) skyddar bröstet om den inte överkokas. Metoden fanns inte i den automatiska `methods:`-listan; den läggs till på grundval av de hämtade källorna. Ingen källa anger innertemperatur.
+Bräsering kombinerar bryning med fuktig värme. För den här detaljen betyder det att den lilla fågeln hinner knappt bli varm innan den är klar, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Vätskan håller temperaturen under kokpunkten och blir en sås av det som löser sig ur köttet. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 

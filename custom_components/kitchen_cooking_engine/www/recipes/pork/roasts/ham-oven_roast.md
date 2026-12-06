@@ -27,9 +27,7 @@ which gives a lagging reading.
 
 ## Styckesprofil
 
-Skinka är grisens bakben, härdad med salt, rökning eller båda. Till skillnad från alla andra fläsksnitt anländer den till ugnen redan transformerad: härdning har dragit ihop proteinerna, expellerat fukt och byggt en tät, samarig struktur.
-
-Uppvärmning till servering: 160 °C ugn, 15 min per 500 g. Innertemperatur: **68–72 °C (154–162 °F)** för genomvarm med saftighet kvar. Eftertillagning: 3–4 °C. Sond in i tjockaste köttmassan, borta från benet. Glaseringen appliceras de sista 20 minuterna.
+Ugnsstekning är den vanliga metoden för hel skinka och julskinka: lång tid på låg värme ger jämn genomstekning, och de sista minuterna på högre värme ger glaserad yta. Sätt sonden i den tjockaste delen utan att röra benet, och låt skinkan vila täckt innan den skärs. Julskinkan kokas ofta först och griljeras sedan i ugn.
 
 ## Source recipes
 

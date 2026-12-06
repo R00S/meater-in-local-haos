@@ -28,9 +28,7 @@ Pork jowl / pork cheeks braised in a covered vessel with aromatic liquid (wine, 
 
 ## Styckesprofil
 
-Fläskkind / fläskkäk bräserat i ett täckt kärl med aromatisk vätska (vin, fond, sojasås, mirin) är en av de mest givande beredningarna i modern matlagning. Den täta, kollagenrika *buccinator*-muskeln — ca 80–120 g per kind — gynnas av lång, skonsam bräsering.
-
-Bryn kinden, lägg i braiseringskärl med fond, vin eller sojasås-mirin, täck och koka vid 160 °C i 2–3 timmar. Innertemperatur: **85–90 °C (185–194 °F)** för spoon-tender, gelatinöst resultat. Eftertillagning: försumbar (braiseringsvätska). Sond in i tjockaste köttmassan.
+Rimmad eller färsk griskind bräserad i täckt kärl med aromatisk vätska — vin, fond, soja och mirin — är en av de mest givande beredningarna i modern matlagning. Det täta fettet och svålen behöver lång, skonsam värme för att bli mjuka, och resultatet blir gelatinöst. Bryn kinden först, lägg den i form med vätska, täck och låt den sjuda tills svålen ger efter.
 
 ## Source recipes
 

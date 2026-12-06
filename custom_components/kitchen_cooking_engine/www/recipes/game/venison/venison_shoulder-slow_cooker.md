@@ -18,9 +18,7 @@ The venison shoulder is well-suited to slow cooker (crockpot) cooking: its colla
 
 ## Styckesprofil
 
-Viltbogen lämpar sig idealiskt för slow cooker (*crockpot*): dess kollagenrika muskelstruktur bryter ned vackert under 6–10 timmar vid LÅG värme (≈85–95 °C / 185–203 °F), vilket ger pull-apart-mört resultat liknande pulled pork.
-
-Sear alltid bogen i en het panna med olja och smör först — slow cooker brynner inte köttet. Lägg sedan i slow cooker med vin, fond, lök, morötter, rosmarin och timjan. Innertemperatur: **88–95 °C (190–203 °F)** för pull-apart. Eftertillagning: noll (slow cooker). Sond in i tjockaste muskeln, borta från skulderbladsben.
+Slow cooker passar hjortbogen: den långa, jämna värmen löser upp den täta bindväven utan att det magra köttet torkar. Bryn bogstekarna först för smak, lägg dem i grytan med rödvin eller fond, lök, enbär och timjan och låt dem gå på låg värme tills de faller isär. Lyft upp köttet och sila vätskan till sås.
 
 ## Source recipes
 

@@ -41,9 +41,7 @@ The flavour of wild boar shoulder is more intense and gamey than farmed pork, wi
 
 ## Styckesprofil
 
-Vildsvinsbog (*Sus scrofa*) är frambenet och associerade muskler med täta bindvävsskikt och intramuskulärt fett. Vildsvin utvecklar avsevärt mer bindväv än tamgris på grund av aktivt liv i det vilda; detta kräver längre braiseringstider.
-
-Bräsera med rödvin, vildfond, enbär, rosmarin, lök och morötter i täckt ugnsform vid 160–175 °C i 3–4 timmar. Innertemperatur: **88–95 °C (190–203 °F)** för fall-från-benet. Eftertillagning: försumbar. Sond i tjockaste muskeldelen, borta från skulderbladsben.
+Vildsvinsskuldra är framdelen med skulderbladet och tät bindväv; vildsvinet rör sig mer än tamgrisen och bygger därför mer bindväv, vilket kräver längre bräserings tid. Bräsera den i rödvin, vildfond, enbär, rosmarin, lök och morötter i täckt form tills köttet faller från benet. Vildsvin ska vara genomstekt om det inte trikintestats, men det är bindväven, inte temperaturen, som avgör när skuldan är klar. Sond i den tjockaste muskeldelen borta från skulderbladsbenet.
 
 ## Research files by cooking method
 

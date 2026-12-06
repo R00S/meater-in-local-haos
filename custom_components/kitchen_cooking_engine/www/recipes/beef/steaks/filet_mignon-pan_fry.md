@@ -14,7 +14,10 @@ Filet mignon (psoas major, narrow end) is the most tender, leanest steak in any 
 
 ## Styckesprofil
 
-Filet mignon (psoas major, smal ände) är det magraste och mjukaste biffsnittet i slaktkroppen – muskeln utför nästan inget arbete under djurets liv, vilket ger en finådrad, nästan fettfri textur. Pan-frying i lite olja eller fett över hög värme är en klassisk fransk bistro-metod för filébiff: den ger fullkontakt Maillard-skorpa på båda ytorna medan den magra insidan värms försiktigt genom ledning genom skorpan. Eftersom filet mignon inte har fett att rendera och basa själv måste man använda tillsatt fett (smör, olja eller benmärg) för att efterlikna basningsfunktionen. Eftervärmen är minimal för en liten, tät medaljong i panna – när biffen tas från den heta metallytan stoppas den ledande värmeöverföringen nästan omedelbart.
+Pannstekning är den klassiska bistro-metoden för oxfilé: full kontakt med hett fett ger skorpa på båda sidor medan den magra kärnan värms långsamt genom skorpan. Eftersom filén inte har något fett som smälter och bastar sig själv måste smöret, oljan eller benmärgen i pannan göra det jobbet — ös köttet med fettet under stekningen.
+
+Till skillnad från pan searing används här mer fett och något lägre värme, vilket ger en mjukare och rundare yta. Eftervärmningen är liten, för när medaljongen lyfts från metallytan upphör värmetillförseln nästan direkt — men filén är mör redan vid låg kärntemperatur och blir torr om den får stå kvar. Lägg sonden i mitten och ta av den i tid.
+
 ## Source recipes
 
 ### 1. Pan-Fried Filet de Bœuf (inspired by Julia Child)

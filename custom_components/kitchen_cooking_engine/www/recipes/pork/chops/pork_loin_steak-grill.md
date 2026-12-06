@@ -23,13 +23,7 @@ exposure, since nothing shields the surface once the fat cap renders.
 
 ## Styckesprofil
 
-Grilling blottlägger steaken för strål- och konvektionsvärme underifrån, utan pannvägg och
-utan vätska: källorna steks över direkt värme (flat-top, öppen grill, kol) och fyra av fem
-avslutar genom att flytta köttet till indirekt värme eller sänka lågan, eftersom en 2,5–3,5 cm
-mager loin-steke färgas snabbt och torkar snabbt om lågan står kvar. De observerade
-slutpunkterna löper 60–71 °C — den bredaste spännvidden av alla blad för detta stycke.
-Styckets enhetliga tvärsnitt ligger platt på risten utan de heta punkter ett ben ger; risken
-är blottläggning, inget skyddar ytan när fettkanten har renderats.
+Grillning ger skivan direkt strålningsvärme utan pannvägg och utan vätska, och eftersom skivan är mager och jämntjock färgas ytan snabbt — det är där grillen är som bäst. Grilla över direkt värme, vänd en gång och flytta skivan till indirekt värme eller sänk lågan om ytan blir klar före mitten. Salta, peppra och låt skivan vila täckt en stund.
 
 ## Source recipes
 

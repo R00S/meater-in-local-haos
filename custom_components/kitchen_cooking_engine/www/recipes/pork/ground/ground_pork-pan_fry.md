@@ -19,9 +19,7 @@ Target internal temperatures (pan fry):
 
 ## Styckesprofil
 
-Malet fläsk (malet fläskkött) görs av bogfläsk, mage eller blandade primär-trimmings med 20–30 % fett. Det höga fettinnehållet ger saftig konsistens och gör malet fläsk tolerant mot lätt överkokning.
-
-USDA kräver att malet fläsk tillagas till 72 °C (160 °F) internt. Innertemperatur: **72–75 °C (162–167 °F)** för USDA-säkert malet fläsk. Eftertillagning: 2–3 °C. Sond in i tjockaste delen av biff, köttbullar eller köttfärskula. Pannstekning: 4–5 minuter per sida vid medel-hög värme tills genomstekt.
+Pannstekning är det vanligaste sättet att tillaga fläskfärs: het panna utan lock, färsen bryts sönder i jämna bitar och steks tills den fått färg runtom. Stek i omgångar om du har mycket färs — lägger du allt på en gång sjunker värmen och färsen kokar i sitt eget fett i stället för att brynas. Fläskfärs ska vara genomstekt enligt Livsmedelsverket, så låt den gå klart i pannan och mät i den tjockaste biffen.
 
 ## Source recipes
 

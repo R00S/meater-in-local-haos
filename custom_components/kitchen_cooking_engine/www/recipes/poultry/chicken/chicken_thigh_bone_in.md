@@ -70,9 +70,7 @@ Bone-in, skin-on chicken thigh is a dark-meat cut taken from the upper leg of th
 
 ## Styckesprofil
 
-Kycklinglår med ben är ett mörkt köttsnitt från fågelns överlår, med lårbenet kvar och skinnet intakt. Det höga fettinnehållet och kollagenet gör snittet förlåtande och smakrikt — temperaturen kan gå betydligt över USDA:s minimum utan att köttet torkar ut.
-
-Innertemperatur: **74 °C (165 °F)** USDA-minimum, **79 °C (175 °F)** rekommenderat för mörkt kött. Eftertillagning: 2–3 °C. Ben-in lår kräver 20–30 % längre tillagningstid än benfria. Sond längsmed lårets tjockaste del, parallell med lårbenet, minst 1 cm från benet. Vila 5–10 minuter täckt.
+Kycklinglår med ben är överlåret med lårbenet kvar och skinnet intakt — ett mörkt, fett och bindvävsrikt snitt som är det mest förlåtande på hela kycklingen. Bindväven i låret övergår till gelé först en bit över måltemperaturen, så låret blir mörare av att gå längre än bröstet: vid 74 °C är det färdigt, kring 79 °C är det som bäst. Benet bromsar värmen och gör att köttet närmast benet ligger efter — mät i den tjockaste muskeldelen, parallellt med benet och minst en centimeter ifrån det. I svensk butik säljs det färskt eller fryst, ofta i familjeförpackningar.
 
 ## Research files by cooking method
 

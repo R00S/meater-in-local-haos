@@ -765,6 +765,9 @@ class AIRecipeGenerateView(HomeAssistantView):
                 max_time_minutes=data.get("max_time_minutes"),
                 complexity=data.get("complexity", 3),
                 cuisines=data.get("cuisines"),
+                cuisine_context=data.get("cuisine_context"),
+                dish_seed=data.get("dish_seed"),
+                ingredient_notes=data.get("ingredient_notes"),
                 language=data.get("language", "en"),
                 measurement_system=data.get("measurement_system", "us"),
                 compulsory_ingredients=data.get("compulsory_ingredients", []),
@@ -873,6 +876,7 @@ class AIRecipeDetailView(HomeAssistantView):
                 servings=data.get("servings", 4),
                 language=data.get("language", "en"),
                 measurement_system=data.get("measurement_system", "us"),
+                cut_context=data.get("cut_context"),
             )
             
             if not detail:
@@ -910,6 +914,9 @@ class AIRecipeDetailView(HomeAssistantView):
                 "use_probe": detail.use_probe,
                 "target_temp_c": detail.target_temp_c,
                 "target_temp_f": detail.target_temp_f,
+                "doneness": detail.doneness,
+                "method": detail.cooking_method,
+                "cut_slug": detail.cut_slug,
                 "servings": detail.servings,
                 "prep_time_minutes": detail.prep_time_minutes,
             }

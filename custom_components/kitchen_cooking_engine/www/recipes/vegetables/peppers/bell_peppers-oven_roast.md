@@ -14,7 +14,7 @@ Bell peppers (*Capsicum annuum*) oven-roasted at 220–230 °C follow the same s
 
 ## Styckesprofil
 
-Paprika (*Capsicum annuum*) ugnsrostad vid 220–230 °C följer samma skin-blåsningsförlopp som grillad paprika men med långsammare, jämnare värmedistribution. 30–40 minuter hel. Klar när skinnet blåst och paprikapjäserna genommjuka. Skinn avlägsnas lätt efter ångning i förseglad påse.
+Ugnsrostad paprika vid 220–230 °C följer samma väg som den grillade — huden blåser upp och bränns — men värmen tränger in långsammare och jämnare, och strimlor kan rostas vid lägre värme för ett mört men intakt resultat. Hela paprikor som ska skalas rostas tills huden är svart och ångas sedan under lock eller i en påse. Skivad paprika vid 200–220 °C karamelliserar på snittytorna när sockret koncentreras, och blir sötare än man tror. En hel paprika som är helt mjuk och släpper huden håller 88–95 °C, medan skivad paprika som ska ätas som rätt är klar vid 82–90 °C. För in sonden genom skuldran på en hel paprika eller i den tjockaste delen av en skiva.
 
 ## Source recipes
 

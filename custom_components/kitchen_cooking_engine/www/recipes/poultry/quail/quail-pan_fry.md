@@ -15,7 +15,9 @@ Quail's tiny 100–200 g frame and thin breast make stovetop cooking a study in 
 
 ## Styckesprofil
 
-Vaktelns lilla (100–200 g) ram och tunna bröst gör stekningen till en övning i värmehantering: en tung panna ger snabb, jämn yta, följt av mjuk täckt tillagning som bär igenom innertemperaturen utan att uttorka. Pannstekning passar eftersom den ger det brunade skinn och steksky som den magra fågeln saknar fett till själv, och eftersom kocken kan reglera värmen minut för minuta. De hämtade turkiska och italienska källorna använder båda tvåstegsformen — hård stekning, sedan mjuk tillagning — och anger tider och visuella slutpunkter, inte innertemperatur.
+Pannstekning ger kontaktvärme och snabb ytbränning. För den här detaljen betyder det att den lilla fågeln hinner knappt bli varm innan den är klar, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
+
+Stek i omgångar — för mycket i pannan sänker värmen och då kokar köttet i sitt eget vatten. Mät i den tjockaste delen och låt köttet vila före servering.
 
 ## Source recipes
 
