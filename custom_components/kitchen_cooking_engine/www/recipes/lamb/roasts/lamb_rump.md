@@ -57,8 +57,8 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 1295
-cooking_methods_researched: 1 # Surveyed 2026-12-05 in English, Danish, German, Japanese, Swedish and Turkish, and re-surveyed 2026-12-06 in Swedish, Danish, English, German, French, Japanese and Finnish; four methods registered with a leaf each (grill, oven_roast, pan_sear, sous_vide). The 2026-12-06 serving-temperature re-test added a Finnish pair to the oven leaf (see `## Serving-temperature search`). Braise has one published Australian counter-example (a covered 150 °C braise) recorded as a lead but not registered, since one tradition cannot carry a leaf; slow cooker and pressure cooker re-rejected; air fryer documented as a lead with a second tradition found on 2026-12-06 (NZ) and still blocked by the diversity rule; smoker has two smoke-then-grill cards (NZ, ZA) and no leaf; confit searched and found only for leg and shoulder.
+improvement_potential: 1263
+cooking_methods_researched: 1 # Surveyed 2026-12-05 in English, Danish, German, Japanese, Swedish and Turkish, and re-surveyed 2026-12-06 in Swedish, Danish, English, German, French, Japanese and Finnish; four methods registered with a leaf each (grill, oven_roast, pan_sear, sous_vide). The 2026-12-06 serving-temperature re-test added a Finnish pair to the oven leaf (see `## Serving-temperature search`). Braise has one published Australian counter-example (a covered 150 °C braise) recorded as a lead but not registered, since one tradition cannot carry a leaf; slow cooker and pressure cooker re-rejected; air fryer documented as a lead with a second tradition found on 2026-12-06 (NZ) and still blocked by the diversity rule; smoker has two smoke-then-grill cards (NZ, ZA) and no leaf; confit searched and found only for leg and shoulder. A third German-language round on 2026-12-06 added the grill leaf's second pull-plus-served pair (Zeitler, Lammhüfte 57 → 58 °C) and the finding that its *rosa* column is measured after the rest; no new method was confirmed by it.
 quality_assessed: 2026-12-06
 rest_time_min: 5
 rest_time_max: 15
@@ -110,7 +110,7 @@ and judges by time.
 | Method | Leaf file | Status |
 |--------|-----------|--------|
 | Oven Roast | `lamb_rump-oven_roast.md` | ⚠️ 6 sources (GB, AU, DE, DK, JP, FI), **2 numeric** — the Danish culotte states 58 °C pulled and about 60 °C served, the Finnish guidance section 58 °C into 60–64 °C |
-| Grill | `lamb_rump-grill.md` | ⚠️ 5 sources (AU, NZ, SE, DK, ZA), **1 numeric** — Beef + Lamb NZ states pull 52 °C, finishes at 55 °C |
+| Grill | `lamb_rump-grill.md` | ⚠️ 6 sources (AU, NZ, SE, DK, ZA, DE), **2 numeric** — Beef + Lamb NZ states pull 52 °C finishing at 55 °C, Zeitler off the grill at 57 °C drawing up to 58 °C |
 | Pan Sear | `lamb_rump-pan_sear.md` | ⚠️ 6 sources (DE, DK, JP, GB, SE, US), 0 numeric — evidence only |
 | Sous Vide | `lamb_rump-sous_vide.md` | ⚠️ 4 sources (GB, DK, AU, SE), 0 numeric — no served temperature in any card |
 
@@ -136,7 +136,13 @@ Run because every leaf had recorded 0 numeric sources: the gate wants three sour
 
 ### Re-tested 2026-12-06 — one new pair, no consensus
 
-A later pass treated the conclusion above as a claim to be tested rather than repeated, searching the bodies that publish both figures for a joint rather than only recipe sites. **It found one more pair:** Anna.fi's Finnish guide to `karitsan paahtopaisti` — brown in butter, 180 °C oven, **out at 58 °C**, "täydellinen lämpötila on 60–64 astetta, jolloin kypsyysaste on medium+", rested about 10 minutes in foil (https://anna.fi/ruoka/lammaspaisti-kruunaa-paasiaispoydan-nain-onnistut, fetched 2026-12-06). It is now the sixth source in the oven-roast leaf, which is the collection ceiling, so that leaf holds **2 numeric sources of 6**. Everything else checked gave nothing: Svenskt Kött, Coop (four cards), Gårdssällskapet, Scan, Smak av Gotland, Köket.se and Norrmejerier in Swedish; Matprat and Godt.no in Norwegian; the Organic Butchery and Thermapen's Kenny Tutt card in English; LivingBBQ, mein-rezept-der-woche, Oberpfalz Beef and kochen-mit-genuss in German; Caro Jensen and Foodtalk in American. The American Lamb Board's pull→final table (135 → 145 °F) is real but written for lamb generally, with no rump among its cuts, so it is not stored here. The consensus gate needs three numeric sources **in one leaf**, and the leaf that is closest now has two.
+A later pass treated the conclusion above as a claim to be tested rather than repeated, searching the bodies that publish both figures for a joint rather than only recipe sites. **It found one more pair:** Anna.fi's Finnish guide to `karitsan paahtopaisti` — brown in butter, 180 °C oven, **out at 58 °C**, "täydellinen lämpötila on 60–64 astetta, jolloin kypsyysaste on medium+", rested about 10 minutes in foil (https://anna.fi/ruoka/lammaspaisti-kruunaa-paasiaispoydan-nain-onnistut, fetched 2026-12-06). It is now the sixth source in the oven-roast leaf, which is the collection ceiling, so that leaf holds **2 numeric sources of 6**. Everything else checked gave nothing: Svenskt Kött, Coop (four cards), Gårdssällskapet, Scan, Smak av Gotland, Köket.se and Norrmejerier in Swedish; Matprat and Godt.no in Norwegian; the Organic Butchery and Thermapen's Kenny Tutt card in English; LivingBBQ, mein-rezept-der-woche, Oberpfalz Beef and kochen-mit-genuss in German; Caro Jensen and Foodtalk in American. The American Lamb Board's pull→final table (135 → 145 °F) is real but written for lamb generally, with no rump among its cuts, so it is not stored here.
+
+### Re-tested again 2026-12-06 — the German pair, and why a third one cannot be housed
+
+A third pass re-opened the question from the grill side, where the leaf still had one free slot, and found the cut's **second** pair in German: Peter Zeitler's grillmaster guide to *Kerntemperatur Lamm* takes **Lammhüfte** off the grill at **57 °C** and draws it up to **58 °C** with the lid closed, gives the pair outright in his carryover table ("57 °C für 58 °C", "ca. +1 °C"), and adds the one statement this collection had been missing — that the figures he publishes under *rosa* are **always measured after the rest**, not at the grill (https://peterzeitler.de/kerntemperatur-lamm, fetched 2026-12-06). That settles why the same 58 °C looks like a pull figure in one Danish card and a served figure in another: the traditions are publishing different ends of the same curve. The page also measures the carryover on this exact piece at about +1 °C, the smallest figure any source here gives and a caution against reading the project's 3 °C working value as a law for a grilled rump.
+
+The grill leaf is now full at six sources with two pairs, so this pair cannot be accompanied by a third. That is not bad luck in the search; it is arithmetic, and it is worked out per leaf in `## Improvement priorities` below.
 
 ## Names for this cut in other languages — reference index
 
@@ -159,24 +165,41 @@ A later pass treated the conclusion above as a claim to be tested rather than re
 
 ## Improvement potential
 
-1295
+1263
+
+**Reading set 2026-12-06:** 1 295 → **1 263**. One scored change: `lamb_rump-grill.md` gained a sixth
+human-created source, Peter Zeitler's German *Lammhüfte* guide, which adds 32 to that leaf's recipe row
+(threshold 8 for meat, so no tiering applies). No group, temperature, behaviour or description row moved,
+and the tradition added is German, i.e. Group B, which the leaf already held.
 
 ### Improvement priorities
 
-1. **Three leaves still cannot open consensus, and the reason is now tested rather than assumed.** The
-   pairs held today are Beef + Lamb New Zealand's grill page (**pull 52 °C → 55 °C after resting**, in the
-   grill leaf), Rasmus Juul Møller's Danish culotte (**58 °C → about 60 °C**, and 67–68 °C → 70 °C fully
-   cooked, in the oven-roast leaf) and — new on 2026-12-06 — Anna.fi's Finnish `paahtopaisti`
-   (**58 °C → 60–64 °C**, in the oven-roast leaf). The oven leaf therefore stands at **2 numeric of 6
-   sources**, one short of the three the analysis gate asks for, and it cannot take a seventh source.
-   The tradition that writes both figures most often is Danish: `madenimitliv.dk` (pull 60–61 °C for a
-   65 °C result), `muttionline.dk` (58 °C, + ca. 5° → 63 °C), `hurtigmums.dk` (take it out about 5 °C
-   below the target), `spisbedre.dk` (58 °C for a 60 °C pink) and `ztove.com` (44–47 °C, + 10–12 °C
-   while resting) each write a pair — but `RECIPE_COLLECTION_TOR.md` allows no two sources from the same
-   tradition in a leaf, so that whole corpus can contribute exactly one numeric source per leaf. What
-   would close the oven leaf is a **third tradition** that states both numbers: the Swedish, Norwegian,
-   British, German and American bodies checked on 2026-12-06 all state one figure each, and that list is
-   written out in the leaf so the next pass starts from it instead of repeating it.
+1. **The consensus gate is closed by arithmetic, not by a thin corpus — and that is now proved rather
+   than assumed.** Every leaf of this cut is blocked by the same three rules acting together: a leaf may
+   hold at most **six** sources (`RECIPE_COLLECTION_TOR.md` verification checklist), no two sources may
+   come from the same tradition, and a source counts as numeric only when it states **both** a pull and a
+   numeric served figure — while a non-numeric source "is never dropped to make the leaf pass". With that
+   fixed, the ceiling on numeric sources per leaf is the number of free slots, and no leaf has three:
+
+   | Leaf | Sources | Non-numeric | Free slots | Max numeric reachable | Now |
+   |------|---------|-------------|-----------|----------------------|-----|
+   | `oven_roast` | 6 | 4 | 0 | 2 of 6 | **2** |
+   | `grill` | 6 | 4 | 0 | 2 of 6 | **2** |
+   | `pan_sear` | 6 | 6 | 0 | 0 of 6 | **0** |
+   | `sous_vide` | 4 | 4 | 2 | 2 of 6 | **0** |
+
+   So the wall is not "one pair short" in the oven leaf, as the previous pass wrote: a seventh source is
+   forbidden by the checklist and a fourth non-numeric source may not be dropped. Two pairs is the most
+   any leaf of this cut can ever hold under the present rules, and the gate wants three. The two pairs
+   found are Beef + Lamb New Zealand's grill page (**52 → 55 °C**), Rasmus Juul Møller's Danish culotte
+   (**58 → about 60 °C**, plus 67–68 → 70 °C fully cooked), Anna.fi's Finnish `paahtopaisti`
+   (**58 → 60–64 °C**) and Peter Zeitler's German *Lammhüfte* (**57 → 58 °C**). What would break the wall
+   is a rule decision, not more searching: either the checklist's six becomes a floor, or a leaf may be
+   rebuilt around numeric sources, or the gate counts a pull-plus-served pair anywhere in the cut instead
+   of within one leaf. None of those is mine to change, so the finding is recorded for the owner.
+   The tradition that writes both figures most often remains Danish (`madenimitliv.dk`, `muttionline.dk`,
+   `hurtigmums.dk`, `spisbedre.dk`, `ztove.com`), and the same-tradition rule lets that whole corpus
+   supply one numeric source per leaf.
 2. **The four leaves are at or near their collection ceiling** — 5, 6, 6 and 4 sources, each from as many
    traditions; the oven leaf is full at six. Their remaining gap is the numeric pair above, and adding
    another British or Swedish card that states one figure changes nothing.
@@ -192,5 +215,15 @@ A later pass treated the conclusion above as a claim to be tested rather than re
    Arabic or North African butchery) explains it and it is recorded rather than worked around.
 6. **No verified safe-temperature authority for this cut.** The frontmatter carries USDA's 63 °C as a data
    contract; no USDA page for lamb rump has been fetched, so the safe-temperature reduction is not claimed.
+
+### State of the cut — 2026-12-06 (third pass this session)
+
+Certified and extended rather than assumed: one new German source with a genuine pull-plus-served pair
+(Zeitler, 57 → 58 °C), one correction of the previous pass's own claim (the oven leaf is not "one short"
+with a seventh source available — it is at the ceiling), and the arithmetic that closes `## Temperature
+consensus` for all four leaves written out above. The carryover measurement on this exact piece (+1 °C
+grilled) is recorded as a divergence from the project's 3 °C working value, not applied to the data
+contract. Nothing further can be won by searching: the next value in this cut is either an owner decision
+on the gate, or a new leaf written around numeric sources if that decision allows it.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

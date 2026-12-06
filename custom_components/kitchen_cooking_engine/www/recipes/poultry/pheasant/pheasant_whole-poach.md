@@ -28,21 +28,43 @@ carryover_temp_c: 1
 Poaching is the gentlest thing that can be done to a whole pheasant, and it exists for a reason the
 roasting traditions never solve: a pot of stock held just under a simmer cannot take the breast past
 the liquid's own temperature, so the bird that dries in an oven comes out moist by construction. The
-meat is then pulled from the bones and used as cooked poultry, or carved into a broth. Delia Smith's English version simmers the
-bird in a celery stock and turns the poaching liquid into a cream sauce; the American game-cook
-version, from Janie Hibler's *Wild about Game*, brings the pot to the boil for two minutes and then
-lets the bird sit in the cooling stock, so it finishes cooking with the heat switched off.
+meat is then pulled from the bones and used as cooked poultry, or carved into a broth. Delia Smith's
+English version simmers the bird in a celery stock and turns the poaching liquid into a cream sauce;
+the American game-cook version, from Janie Hibler's *Wild about Game*, brings the pot to the boil for
+two minutes and then lets the bird sit in the cooling stock, so it finishes cooking with the heat
+switched off; the French *faisan au pot* lowers a whole bird into a pot-au-feu bouillon for half an
+hour and mounts the reduced broth with the same volume of cream; and the Hungarian *fácánleves* goes
+the other way entirely — the bird is one ingredient in a three-hour vegetable broth, lifted out at the
+end and served with it.
 
 Because nothing browns, the method trades the skin for the broth: the skin gives its fat and colour to
 the liquid, which is why every source here reduces that liquid into the sauce rather than discarding
 it. An old cock bird is the best candidate. The breast is done well before the legs are tender, and
-that is the tension of this leaf.
+that is the tension of this leaf — the English and French versions answer it with half an hour to
+fifty minutes of heat and a bird that is sliced rather than pulled, the American one by never letting
+the pot boil for more than two minutes, and the Hungarian one by cooking the bird three times as long
+as the others and accepting that the meat will be served as broth-meat rather than as a joint.
 
 ## Styckesprofil
 
-Pochering är det mildaste man kan göra med en hel fasan, och den finns för ett problem som rostningstraditionerna aldrig löser: en gryta fond som hålls strax under sjudning kan inte dra bröstet över vätskans egen temperatur, så den fågel som torkar i ugnen blir saftig per konstruktion. Köttet plockas sedan från benen och används som tillagad fågel, eller skivas ner i en buljong. Delia Smiths engelska version sjuder fågeln i en sellerifond och gör om sjudningsvätskan till en gräddsås; den amerikanska viltkokboken *Wild about Game* låter grytan koka upp i två minuter och sedan stå med värmen avstängd, så fågeln blir klar i den svalnande fonden.
+Pochering är det mildaste man kan göra med en hel fasan, och den finns för ett problem som
+rostningstraditionerna aldrig löser: en gryta fond som hålls strax under sjudning kan inte dra bröstet
+över vätskans egen temperatur, så den fågel som torkar i ugnen blir saftig per konstruktion. Köttet
+plockas sedan från benen och används som tillagad fågel, eller skivas ner i en buljong. Delia Smiths
+engelska version sjuder fågeln i en sellerifond och gör om sjudningsvätskan till en gräddsås; den
+amerikanska viltkokboken *Wild about Game* låter grytan koka upp i två minuter och sedan stå med värmen
+avstängd, så fågeln blir klar i den svalnande fonden; den franska *faisan au pot* sänker ner en hel
+fågel i en pot-au-feu-buljong i en halvtimme och rör ner samma mängd grädde i den reducerade fonden;
+och den ungerska *fácánleves* går åt andra hållet — fågeln är en av ingredienserna i en tre timmar lång
+grönsaksbuljong, lyfts upp på slutet och serveras till den.
 
-Eftersom inget bryns byter metoden bort skinnet mot buljongen: skinnet ger sitt fett och sin färg till vätskan, och därför reducerar varje källa här vätskan till sås i stället för att hälla bort den. En gammal tupp är den bästa kandidaten. Bröstet är klart långt innan låren är möra, och det är det som är den här metodens spänning.
+Eftersom inget bryns byter metoden bort skinnet mot buljongen: skinnet ger sitt fett och sin färg till
+vätskan, och därför reducerar varje källa här vätskan till sås i stället för att hälla bort den. En
+gammal tupp är den bästa kandidaten. Bröstet är klart långt innan låren är möra, och det är det som är
+den här metodens spänning — den engelska och den franska varianten löser den med en halvtimme till
+femtio minuter i grytan och en fågel som skivas, den amerikanska genom att aldrig låta grytan koka mer
+än två minuter, och den ungerska genom att koka fågeln tre gånger så länge och acceptera att köttet
+serveras som buljongkött snarare än som stek.
 
 ## Source recipes
 
@@ -87,54 +109,125 @@ Eftersom inget bryns byter metoden bort skinnet mot buljongen: skinnet ger sitt 
 
 ---
 
+### 3. Faisan au pot (Les recettes de l'Épicurien, published by the Fédération des chasseurs des Deux-Sèvres, France)
+**Inspired by**: "Faisan au pot", Les recettes de l'Épicurien (epicurien.be), published as a recipe card by the Fédération Départementale des Chasseurs des Deux-Sèvres; https://www.chasse-79.com/recettes-autour-du-gibier/faisan-au-pot (fetched 2026-12-06, HTTP 200)
+**Serves**: 2 · **Prep**: 15 min · **Cook**: 25–30 min · **Rest**: none stated — the bird is carved straight away
+
+*The French pot-au-feu answer to the whole bird: no browning, no aromatics beyond the bouillon itself, and a sauce made of the cooking liquid and an equal volume of cream. It is the shortest cook in this leaf and the one that treats the pheasant as a small boiling fowl.*
+
+**Ingredients**
+- 1 pheasant, plucked and drawn
+- 1.5 l pot-au-feu bouillon
+- 12 cl cream
+
+**Method**
+1. Degrease the bouillon, bring it to the boil, then lower the heat and skim it until it is clear.
+2. Put the pheasant in and cook it **à petits bouillons** — a bare simmer, never a rolling boil — for 25–30 minutes.
+3. Lift the bird out. Reduce the bouillon down to 12 cl, which is the sauce.
+4. While it reduces, carve the pheasant and keep it warm.
+5. **Pull temperature: not stated by source.** The source's only cue is the 25–30 minutes at a bare simmer.
+6. Off the heat, stir the same quantity of cream into the reduced bouillon, mix and pour into a sauceboat.
+7. Serve the pieces immediately, coated with the sauce; the source suggests fresh pasta alongside. Final serving temperature: **not stated by source**.
+
+---
+
+### 4. Fácánleves — pheasant broth with the whole birds poached in it (Street Kitchen, Hungary)
+**Inspired by**: Hidegh András, "Fácánleves", Street Kitchen; https://streetkitchen.hu/receptek/facanleves (fetched 2026-12-06, HTTP 200)
+**Serves**: 6 · **Prep**: not stated by source (the page's total is 3 h 20 min) · **Cook**: at least 3 h at a bare simmer · **Rest**: none — the birds come out and are served with the broth
+
+*The Hungarian answer, and the longest cook in the leaf: the birds are not the dish but one ingredient in a broth, simmered whole until the meat gives itself to the liquid. The source offers an optional blanch — pour off the first water and start again — to blunt the strong game aroma, and says explicitly that pheasant makes a better broth than a hen because it is more savoury and less fatty.*
+
+**Ingredients**
+- 2 whole pheasants, cleaned
+- 3.5 l water (in a 6-litre pot)
+- 1 head garlic
+- 2 onions, 130 g each, left in their skins and halved
+- 1/2 celeriac, about 250 g
+- 3 carrots, about 200 g each
+- 2 parsnips, about 100 g each
+- 1 kohlrabi
+- 2 potatoes, about 200 g each
+- Salt, 1 tsp whole black peppercorns, 2 juniper berries
+- 1 bunch parsley
+
+**Method**
+1. Put the pheasants in a 6-litre pot, cover with cold water and bring to the boil. Optionally pour that water off and start again with fresh water to reduce the game aroma.
+2. Lower the heat and cook at a **bare simmer** (*gyöngyözve*), skimming the foam and coagulated protein with a sieve, repeating in the first half of the cook as needed.
+3. Add the garlic, the halved onions, the celeriac in large pieces, the carrots and parsnips halved across, the kohlrabi in quarters and the whole potatoes. Season with salt, whole peppercorns and juniper.
+4. Simmer at least 3 hours. Add the parsley in the last 30 minutes.
+5. Lift out the vegetables and the pheasants, then strain the broth, taking care not to cloud it.
+6. **Pull temperature: not stated by source** — the birds are judged by three hours at a bare simmer. Final serving temperature: **not stated by source**. Serve the meat and vegetables in bowls under the broth.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **two source recipes from two traditions** (UK, US). That is below the 4–6 recipe
-collection floor, so the leaf is a **partial**, not a finished one, and the analysis gate is not met in
-any case: neither source states a pull temperature or a numeric serving temperature, so the leaf holds
-**zero numeric sources** and no `## Temperature consensus` is opened.
+This leaf holds **four source recipes from four traditions** (UK, US, France, Hungary), which meets the
+4–6 recipe collection floor and the rule that no two sources share a national tradition. It also puts
+**Culinary Group D** into the leaf for the first time, through the Hungarian broth. The analysis gate
+is still not met: **none of the four sources states a pull temperature**, and none states a numeric
+serving temperature, so the leaf holds **zero numeric sources** and no `## Temperature consensus` is
+opened.
 
 | Source | Tradition | Liquid temperature | Time | Internal temperature | Done cue the source gives |
 |--------|-----------|--------------------|------|----------------------|---------------------------|
 | Delia Smith | UK | a bare simmer, "very gently" | 50 min total | not stated | the sequence 20 + 15 + 15 minutes |
 | Janie Hibler | US | a 2-minute boil, then heat off | 2 min at heat, then hours of cooling | not stated | the pot coming back to room temperature |
+| Les recettes de l'Épicurien | FR | bouillon at a bare simmer (*à petits bouillons*) | 25–30 min | not stated | the clock, then the reduction to 12 cl |
+| Street Kitchen | HU | water at a bare simmer (*gyöngyözve*) | at least 3 h | not stated | the clock and a clear broth |
 
-The disagreement worth recording is the shape of the cook, not a number: the British source holds the
-bird at a simmer for fifty minutes, the American one gives it two minutes of heat and lets the mass of
-stock carry it through. Both are deliberate ways of keeping a lean bird under 100 °C.
+The disagreement worth recording is the shape of the cook, not a number: the French source gives the
+bird half an hour and treats it as the whole dish, the British one fifty minutes with the vegetables
+added in stages, the American one two minutes of heat and hours of cooling in the mass of stock, and
+the Hungarian one three hours, after which the bird has become an ingredient in something else. All
+four are deliberate ways of keeping a lean bird under 100 °C, and the spread between them is the data
+this leaf has to offer.
 
 ## What makes this method special
 
 A covered pot of stock is a thermostat that cannot overshoot much: the liquid's own boiling point caps
 the bird, and the thermal mass of several litres of stock falls slowly, which is what the American
 two-minute boil exploits. Nothing browns, so there is no Maillard layer — the colour and flavour of
-this dish come from the stock and from what is added afterwards, which is why both sources reduce the
-poaching liquid into a sauce instead of discarding it. The method also dissolves skin collagen into the
-broth, so the liquid gels slightly and coats a spoon. It is the one method in this file that can make
-an old, tough cock bird pleasant without a long braise.
+this dish come from the stock and from what is added afterwards, which is why the English and French
+sources reduce the poaching liquid into a sauce instead of discarding it. The method also dissolves
+skin collagen into the broth, so the liquid gels slightly and coats a spoon. It is the one method in
+this file that can make an old, tough cock bird pleasant without a long braise, and the Hungarian
+source turns that property into the dish itself: three hours of gentle heat extracts what a roasting
+bird would leave on the bone.
 
 ## Summary
 
 Poaching is the whole-bird method for the cook who wants moist meat and a broth rather than crisp skin:
-the bird sits in liquid that cannot dry it, and the liquid becomes the sauce. It is documented in the
-English country-house tradition and in American game cookery, and both sources judge the bird by time
-rather than by a thermometer — which is why this leaf cannot open a consensus and says so.
+the bird sits in liquid that cannot dry it, and the liquid becomes the sauce — or, in the Hungarian
+version, the dish. It is documented in the English country-house tradition, in American game cookery,
+in the French pot-au-feu kitchen and in the Hungarian soup pot, and all four sources judge the bird by
+time rather than by a thermometer — which is why this leaf cannot open a consensus and says so.
 
 ## Collection status and search log
 
-- **New leaf, written 2026-12-06.** Two sources, both fetched and read in full today.
-- **Searched in-language** and found nothing usable for a third and fourth tradition: French
-  (`faisan poché`, `faisan au bouillon`), German (`Fasan pochieren`, `Fasan im Sud`), Swedish
-  (`kokt fasan`, `fasan sjuda`), Danish (`kogt fasan`), Italian (`fagiano lesso`), Czech
+- **New leaf, written 2026-12-06.** Two sources, both fetched and read in full in that pass.
+- **Extended 2026-12-06 (second pass).** The leaf was a partial with two sources; two more were found
+  and fetched today, which takes it to four sources and four traditions and clears the collection
+  floor. **(a)** The French *Faisan au pot* from Les recettes de l'Épicurien, read on the recipe card
+  of the Fédération Départementale des Chasseurs des Deux-Sèvres, which names the original in its own
+  source field: a whole pheasant in 1.5 l of pot-au-feu bouillon for 25–30 minutes, the bouillon
+  reduced to 12 cl and mounted with cream. **(b)** The Hungarian *fácánleves* from Street Kitchen
+  (Hidegh András): two whole pheasants simmered at least three hours in 3.5 l of water with weighed
+  vegetables, the birds lifted out and served with the strained broth — the leaf's first Group D
+  source and its only cook measured in hours.
+- **Searched in-language in the first pass** and found nothing usable for a third and fourth
+  tradition: French (`faisan poché`, `faisan au bouillon`), German (`Fasan pochieren`, `Fasan im Sud`),
+  Swedish (`kokt fasan`, `fasan sjuda`), Danish (`kogt fasan`), Italian (`fagiano lesso`), Czech
   (`bažant vařený`) and Japanese (`キジ鍋`, `キジ 煮る`). The Japanese hot pot (*kiji-nabe*) is a real
   simmered whole-bird tradition, but the pages that publish it — jingisu.com (a Shinshu butcher's blog)
   and a note.com hunter's recipe collection — give no quantities, so neither is used as a source here;
-  they are logged instead.
+  they are logged instead. That French search is what the second pass then answered with
+  `faisan au pot`, which is the dish's French name and the reason the first search missed it.
 - **Read and not used:** The Field / Philippa Davis, "Poached pheasant with ginger, garlic, chilli and
   lime" and House & Garden's poached pheasant broth (both British, duplicate tradition); Great British
   Chefs' "poached and roasted pheasant" (crowns, not a whole bird, and a different method).
-- **Culinary groups represented:** B only (UK, US). **Groups A, C and D are empty** for this method, and
-  the in-language searches above are the evidence behind that rather than an assumption.
-- **Why the leaf is partial:** two sources where the collection rule wants four to six, because no
-  third tradition publishes a poachable whole pheasant with quantities. It is left marked rather than
-  padded with a second British or a second American page.
+- **Culinary groups represented:** B (UK, US, France) + D (Hungary). **Group A and Group C are empty**
+  for this method, and the in-language searches above are the evidence behind that rather than an
+  assumption.
+- **Why the leaf is still short of a numeric source:** every source judges the bird by time or by the
+  broth, which is what a poached bird is. The collection floor is met; the analysis gate is not.

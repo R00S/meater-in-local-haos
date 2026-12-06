@@ -41,26 +41,7 @@ Europeisk harr (*Thymallus thymallus*) är en mager, ömtålig flodlaxfisk som t
 
 ---
 
-### 2. Pernilla Persson / Pelles Fiske — Pernillas vitlöksharr
-**Inspired by**: http://www.pelles-fiske.se/recept/garlic.html (fetched 2026-10-23). Swedish recipe site contribution credited to Pernilla Persson.
-**Serves**: 4 · **Prep**: not stated · **Cook**: until cooked through; duration and oven setting not stated · **Rest**: not stated
-
-**Ingredients**
-- 4 scaled grayling, about 400 g each
-- 16 garlic cloves
-- Dill and parsley, quantities not stated
-- Salt and white pepper, to taste
-- Rice and dill sauce, for serving
-
-**Method**
-1. Remove the heads and fins from the grayling; season inside and out with salt and white pepper.
-2. Put dill, parsley and at least four garlic cloves inside each fish.
-3. Bake in the oven (*stek i ugnen*) until the fish is cooked through. **Pull temperature: not stated by source** — the source gives the oven setting and time only.
-4. Serve with rice and dill sauce. **Final serving temperature: not stated by source**.
-
----
-
-### 3. The Big Fat Mushroom Hunter — Salt Baked Grayling
+### 2. The Big Fat Mushroom Hunter — Salt Baked Grayling
 **Serves**: not stated · **Prep**: salt-crust mixing and stuffing · **Cook**: 35–40 min at 220 °C · **Rest**: not stated
 
 **Ingredients**
@@ -81,7 +62,7 @@ Europeisk harr (*Thymallus thymallus*) är en mager, ömtålig flodlaxfisk som t
 
 ---
 
-### 4. Russian (Дикое Качество, Yekaterinburg) — Хариус в фолие
+### 3. Russian (Дикое Качество, Yekaterinburg) — Хариус в фолие
 **Inspired by**: https://dikoekachestvo.ru/retsepty/gotovim_rybu/kharius-v-folge/ (fetched 2026-11-01). A fish supplier's recipe page: whole grayling in a double layer of foil with lemon, bay and olive oil, baked at 170 °C and then flashed under the grill for a crust.
 **Serves**: not stated (2 fish) · **Prep**: 30 min marinade · **Cook**: about 20 min at 170 °C + 5–6 min grill · **Rest**: not stated
 
@@ -110,7 +91,7 @@ Notes: the page gives an oven temperature and a separate grill stage but no inte
 
 ---
 
-### 5. Lipani na másle pečení v alobalu — Rybářský rozcestník (Czech)
+### 4. Lipani na másle pečení v alobalu — Rybářský rozcestník (Czech)
 **Inspired by**: https://www.rybarskyrozcestnik.cz/recepty/lipani-na-masle-peceni-v-alobalu/ (fetched 2026-12-06). Czech angling magazine's recipe page; author shown as *george*. The page bakes the parcels on a hot grill and adds that the same parcels can be baked in the oven.
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 20 min · **Rest**: not stated
 
@@ -132,17 +113,16 @@ Notes: the page gives an oven temperature and a separate grill stage but no inte
 
 ---
 
-## Temperature consensus
+## Temperature evidence — the consensus gate is not met
 
 | Source | Stated doneness evidence | Internal/pull temperature |
 |---|---|---|
 | Pelles Fiske (skinkharr) | 225 °C, about 15 min; ham crisp and fish done | Not stated |
-| Pernilla Persson / Pelles Fiske (vitlöksharr) | Baked until cooked through; no setting or time | Not stated |
 | The Big Fat Mushroom Hunter | 220 °C, 35–40 min in a packed salt crust | Not stated |
 | Дикое Качество (RU) | 170 °C, about 20 min in foil, then 5–6 min under the grill | Not stated |
 | Rybářský rozcestník (CZ) | About 20 min in individual buttered foil parcels, oven or grill | Not stated |
 
-The fetched sources give oven settings and times only. Five sources now cover four distinct traditions — Czech, English, Swedish and Russian — inside Groups B and D, so both the 4–6-source count and the no-two-from-one-tradition rule are met while Groups A and C remain absent. No internal or final serving temperature is stated anywhere in the collection, so no temperature range, doneness band, or recommended doneness key can be derived from this leaf. The salt-crust variant belongs to `oven_bake` and is not a separate enum method.
+The fetched sources give oven settings and times only. Four sources now cover four distinct traditions — Czech, English, Swedish and Russian — inside Groups B and D, so both the 4–6-source count and the no-two-from-one-tradition rule are met while Groups A and C remain absent. Until 2026-12-06 the leaf held five sources and failed the second rule, because two of them were Swedish cards on Pelles Fiske; the weaker of the pair was removed and is described in the search log below rather than dropped silently. No internal or final serving temperature is stated anywhere in the collection, so no temperature range, doneness band, or recommended doneness key can be derived from this leaf. The salt-crust variant belongs to `oven_bake` and is not a separate enum method.
 
 ## What makes this method special
 
@@ -152,4 +132,35 @@ Oven baking surrounds grayling with moderate dry heat, which suits a lean fish o
 
 Oven baking suits grayling when the fish is shielded — ham, garlic-and-herb stuffing, or a fennel salt crust keep the lean flesh moist while the oven does the work for a crowd. The verified Swedish and British sources confirm the method's culinary relevance but supply only oven settings and times, so this leaf supports method coverage, not a probe target.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Five fetched sources from four distinct traditions (Czech, English, Swedish, Russian — Groups B and D) document grayling baked wrapped in ham, garlic-stuffed, in a fennel salt crust, in foil with a grill finish and in buttered foil parcels. Groups A and C are absent and no source gives an internal pull temperature, so the leaf still cannot support a consensus table.
+> ✅ **COLLECTION GATE MET — ANALYSIS GATE NOT MET.** Four fetched sources in four distinct traditions (Czech, English, Swedish, Russian — Groups B and D) document grayling baked wrapped in ham, in a fennel salt crust, in foil with a grill finish and in buttered foil parcels. The two-source Swedish duplication that the 2026-12-06 audit found has been removed, so the count and diversity rules are both met. Groups A and C are absent and no source gives an internal pull temperature or a served figure, so the leaf cannot support a consensus table.
+
+### Collection status and search log (2026-12-06) — the duplicate, and the hunt for a fifth tradition
+
+- **Why a source was removed.** The leaf held five sources, two of them Swedish: Pelles Fiske's *Pelles
+  skinkharr* and Pernilla Persson's *Pernillas vitlöksharr* on the same site. `RECIPE_COLLECTION_TOR.md`
+  forbids two sources from one tradition in a leaf, so the weaker of the two was taken out rather than the
+  rule left broken. The vitlöksharr card gave no oven setting, no time and no herb quantities, and its
+  content is summarised here so nothing is lost: four whole grayling of about 400 g, heads and fins removed,
+  salted and peppered inside and out, each stuffed with dill, parsley and at least four garlic cloves, baked
+  *tills harren är genomstekt* and served with rice and dill sauce (pelles-fiske.se/recept/garlic.html,
+  fetched 2026-10-23). A future pass that finds a fifth tradition may bring it back, and the leaf then sits at
+  five sources.
+- **Searched for a replacement tradition and not found:** Finnish (*harjus uunissa*, *uuniharjus*, *harjus
+  uunivuoka*, *harjus uuniin foliossa*) — every oven-fish card fetched is salmon, whitefish, perch or pike, and
+  Meillakotona's oven fish are *siika* and *lohi*. German and Austrian (*Äsche im Ofen*, *Äsche überbacken*,
+  *Äsche im Rohr*, *Äsche im Backrohr*, *Äsche Salzstock*, *Äsche gebacken*) — no Äsche oven recipe exists in
+  any fetched page; gutekueche.at's *Äsche* encyclopedia entry says that a salt crust at 200 °C is "eine
+  köstliche Zubereitungsmethode" but publishes neither quantities nor a time, so it is a sentence in an
+  article and not a source recipe. Hungarian (*sütőben sült pér*, *pér hal sütőben*, *pénzes pér tepsi*) —
+  species pages and generic oven cards written for sea bream. Polish (*lipień pieczony w piekarniku*) — press
+  articles about the fish. Danish (*stalling*, *blåmand opskrift*) — species pages only, with no cooking
+  recipe of any kind.
+- **Found, read and rejected:** Labužník.cz, *Lipan na kmíně* (labuznik.cz/recept/lipan-na-kmine/) — four
+  lipani with crushed caraway, salt, plain flour, butter and lemon, laid in a roasting dish on knobs of butter
+  and baked at **180 °C for about 30 minutes**, served with the pan juices and lemon slices. That is a real
+  Czech oven recipe for this species with an oven setting and a time, and it was not banked for exactly one
+  reason: the leaf already holds a Czech source, so adding it would recreate the duplication this pass
+  removed. It is recorded here so the next pass need not find it again — it is the best candidate if the
+  Czech foil-parcel card ever needs replacing.
+- **Where the leaf stands:** four sources, four traditions, Groups B and D, no numeric source. Both
+  collection rules are met for the first time; the analysis gate stays shut.

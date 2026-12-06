@@ -84,10 +84,10 @@ The second source, added 2026-11-01, is the Russian field account above: a full 
 ### Collection status and search log (2026-12-06)
 
 - **Searched this pass with nothing usable found:** Finnish (*savustettu harjus*, *savuharjus*, *harjus savustus*) — every smoked-fish recipe fetched is bream, perch, whitefish or salmon, and grayling appears only in species pages that name *savustus* as one of several uses; Swedish (*rökt harr*, *harr i röklåda*) — the box-smoker articles fetched (MatMalin, Yle, Receptfavoriter, Browin) smoke salmon, char, perch or trout and never name harr; Estonian (*suitsutatud harjus*, *harjus suitsutamine*) — species pages only; Norwegian (*røkt harr*) — nothing; German (*Äsche räuchern*) — the smoking guides name trout, char, eel, herring and mackerel and explicitly advise against lean fish, and none names Äsche.
-- **Searched again 2026-12-07 with nothing usable found:** Hungarian (*füstölt pér*, *pér füstölése*) — pig-killing and sausage smoking pages, no fish and no pér; Polish (*lipień wędzony*), Slovak (*údený lipeň*) and Czech (*lipan uzený*) — species pages and one recipe bank that gives only fried and baked lipan; Latvian (*kūpināta alata*) and Lithuanian (*rūkytas kiršlys*) — no recipe in either language; Finnish (*harjuksen savustus*, *savuharjus*) — box-smoker advice for bream, perch, whitefish and salmon, with grayling named only as suitable for *savustus* in species pages; a Finnish smoker manufacturer's recipe book (Helia) lists trout, carp, pike, zander, flounder, halibut, haddock, redfish, mackerel and herring and does not list grayling at all. Two more English-language smoking guides (Oregon State extension, a general "how to smoke fish" article) give technique and safety figures for oily fish and name no grayling. This leaf's two sources remain the whole corpus in eight languages over two passes.
+- **Searched again 2026-12-06 with nothing usable found:** Hungarian (*füstölt pér*, *pér füstölése*) — pig-killing and sausage smoking pages, no fish and no pér; Polish (*lipień wędzony*), Slovak (*údený lipeň*) and Czech (*lipan uzený*) — species pages and one recipe bank that gives only fried and baked lipan; Latvian (*kūpināta alata*) and Lithuanian (*rūkytas kiršlys*) — no recipe in either language; Finnish (*harjuksen savustus*, *savuharjus*) — box-smoker advice for bream, perch, whitefish and salmon, with grayling named only as suitable for *savustus* in species pages; a Finnish smoker manufacturer's recipe book (Helia) lists trout, carp, pike, zander, flounder, halibut, haddock, redfish, mackerel and herring and does not list grayling at all. Two more English-language smoking guides (Oregon State extension, a general "how to smoke fish" article) give technique and safety figures for oily fish and name no grayling. This leaf's two sources remain the whole corpus in eight languages over two passes.
 - **One further Russian recipe was read and left unbanked:** cook-nature.ru, «Копченый хариус» — it is usable in shape (about ten fish, one tablespoon of salt, a 20–40 minute cure, a foil smoker over alder), but it is Russian and the leaf already holds a Russian source, so it cannot move the tradition count.
 
-### Collection status and search log (2026-12-07) — the non-recipe sources pass
+### Collection status and search log (2026-12-06) — the non-recipe sources pass
 
 This pass deliberately left the recipe sites and searched the places a protected species is actually
 written about: angling magazines, club publications and regional food archives.
@@ -99,7 +99,7 @@ written about: angling magazines, club publications and regional food archives.
   *Äsche: Rezept für Winterfänge* turned out to be a winter-fishing article with no kitchen recipe at
   all, which is worth recording because its title reads like one.
 - **Finnish regional food archive, a technique page with no species:** Itä-Lapin kuntayhtymä's
-  *Lämminsavustettu kala* — https://italappi.fi/reseptit/lamminsavustettu-kala/ (fetched 2026-12-07) — is
+  *Lämminsavustettu kala* — https://italappi.fi/reseptit/lamminsavustettu-kala/ (fetched 2026-12-06) — is
   the best-written hot-smoking card found in any language: 100 g coarse salt per litre for a 9.1 % brine
   and 15 minutes in it, alder chips with a sugar cube or juniper, 20–40 minutes for fillets and 40–60 for
   a whole 1 kg fish, done when the dorsal fin pulls free or the core reads about **60 °C**. It is a real
@@ -115,28 +115,28 @@ written about: angling magazines, club publications and regional food archives.
   and in no other language found. The leaf stays a documented two-source partial, and the honest next
   step is not another search but a Scandinavian box-smoker manual in print.
 
-### Collection status and search log (2026-12-07, second pass — the box-smoker manuals)
+### Collection status and search log (2026-12-06, second pass — the box-smoker manuals)
 
 This pass went at the practice rather than the recipe sites: the manuals and field guides for the
 stovetop box smoker the cut overview names, plus the question of whether smoked grayling is a product
 anyone actually sells.
 
 - **Swedish box-smoker material, no species:** Svenskt Fiske, *Varmröka fisk, enkelt och gott* —
-  https://svensktfiske.se/varmroka-fisk-enkelt-och-gott (fetched 2026-12-07) — gives 60–80 °C and about
+  https://svensktfiske.se/varmroka-fisk-enkelt-och-gott (fetched 2026-12-06) — gives 60–80 °C and about
   ten minutes in a *röklåda* and names no fish; Receptfavoriter's *Hemrökt fisk* —
   https://receptfavoriter.se/recept/hemroekt-fisk.html — lists what is good to smoke as salmon, trout,
   mackerel, fat herring, perch, pike, zander, cod, prawns and flounder, and **not** harr; the ABU-style
   box-smoker manual that turns up in the same searches gives 30–40 minutes for trout and perch and
   12–15 for herring, judged by the dorsal fin, and names no grayling.
 - **Finnish, the closest thing yet:** Ravintola Backas publishes a *Savuharjusmousse* —
-  https://ravintolabackas.fi/wp-content/uploads/2021/01/Savuharjusmousse.pdf (fetched 2026-12-07) —
+  https://ravintolabackas.fi/wp-content/uploads/2021/01/Savuharjusmousse.pdf (fetched 2026-12-06) —
   whose first ingredient is one whole *savuharjus*, a hot-smoked grayling, skinned and boned into a
   mousse with sour cream, dill and chives. It proves hot-smoked grayling is a real Finnish product sold
   to kitchens, and it is **not banked**: it is a dish made from a fish somebody else smoked, with no
   brine, no wood, no time and no temperature.
 - **German and Austrian angling retail, no species:** Fisherman's Partner's *Forellen heiß räuchern*,
   Axtschlag's *So geht Räuchern* (trout, char, salmon trout, eel) and BLINKER's four-step guide — all
-  fetched 2026-12-07 — smoke trout and char and never name Äsche, which is the same result the angling
+  fetched 2026-12-06 — smoke trout and char and never name Äsche, which is the same result the angling
   press gave in the previous pass.
 - **Conclusion unchanged:** two sources, eight languages, four passes. The lead that would move this
   leaf is a Scandinavian box-smoker manual **in print** (the ABU-rök booklet or a Swedish/Finnish
@@ -156,6 +156,32 @@ anyone actually sells.
   Also searched this pass with nothing found: Norwegian (*røkt harr*), Finnish (*savustettu harjus*,
   *savuharjus*) and Swedish (*rökt harr*) — every hit was trout, char or whitefish.
 
+### Collection status and search log (2026-12-06, third pass — German-speaking anglers and the Norwegian sheet)
+
+- **German-language field accounts found, read and rejected under source criterion 2.** Two independent
+  anglers describe hot-smoking this exact species. A Grillsportverein thread (grillsportverein.de, 2012) puts
+  four brown trout and one Äsche into a brine of **50 g salt per litre overnight** and then over pure beech
+  wood; a Fliegenfischer-Forum thread on *Äschen räuchern* gives **4 % brine (40 g salt per litre) for 8–12
+  hours**, the fish then dried inside and out until the skin is dry. Both corroborate the claim this leaf
+  could never verify — that German-speaking anglers do smoke grayling — and both are forum posts published
+  under a handle. `RECIPE_COLLECTION_TOR.md` accepts only a named cookbook, a named chef, a named food-media
+  outlet or a named authority of the tradition, so they are recorded here at that strength rather than
+  banked. The distinction is the finding: the practice is attested, a citable source is not.
+- **Danish, searched for the first time.** *Stalling*, also called *blåmand*, is thoroughly documented as a
+  fish — Naturporten, fiskepleje.dk, arter.dk, fiskefoto.dk and ulnits.dk — and not once as a smoked one. No
+  Danish smoking recipe for it exists in any fetched page.
+- **Finnish, again.** reseptivihko.net's *Harjus* entry lists *savustaminen* among the treatments the fish
+  suits and publishes no method; Kalastajan Kanava and Suomenkalat say the same. Species pages only.
+- **The Norwegian sheet cited by this cut's boil and poach leaves was read in full** and contains exactly
+  three recipes — *Kokt harr*, *Fritert harrfilet* and *Harr med sennep og rødløk* — with no smoked recipe and
+  no oven recipe. That closes the most promising unexamined document this cut had.
+- **Swedish, re-checked.** Köket.se's *Rökt lapplandsharr i hembakad stomp* still **buys** its 200 g of rökt
+  harr and never smokes one; Gustavs Kitchen's *harr* page lists *Rökt* among uses and gives no method.
+- **Conclusion after five passes and thirteen languages:** the leaf's two sources are the whole corpus. The
+  smoking literature is written for oily fish and says so, the one culture that publishes a grayling smoking
+  recipe is Russian, and the German-speaking world smokes Äsche without writing it up anywhere citable. The
+  lead that would move this leaf remains a Scandinavian box-smoker manual in print, not a web search.
+
 ## What makes this method special
 
 Hot smoking on a cedar plank cooks grayling with convective heat and wood smoke simultaneously, so the flesh takes on aromatic compounds while barely exceeding a gentle poach in thermal severity — a 55 °C core keeps the lean, fine-textured flesh moist where a dry-heat method would already risk flaking it dry. Pre-charring the leeks and lemon adds bitter-sweet contrast to the smoke. Because the plank buffers direct heat, the cook window is wider than grilling, but the lean flesh still has little tolerance for overshoot.
@@ -164,4 +190,4 @@ Hot smoking on a cedar plank cooks grayling with convective heat and wood smoke 
 
 Smoking grayling on a cedar plank seasons the mild flesh with wood smoke while a short cook keeps it moist — a good match for a lean fish that dries quickly under harsher heat. The one verified professional source pulls at 55 °C, below the recorded safe-temperature line, which makes the method promising for the temperature model but under-evidenced today.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Two fetched sources — one UK (Group B) with an explicit 55 °C core and one Russian field account (Group D) with no figure — document hot smoking of this species. The 4–6-source, four-distinct-tradition gate is not met, and in-language searches in twelve languages across three passes, including the angling press and regional food archives, found no third tradition; see the search logs. Scandinavian box-smoker (*abu-röken*) practice is referenced in the cut overview but no fetched species-specific recipe with quantities has been located yet. Continue collection before drawing analysis conclusions or calling this leaf complete.
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Two fetched sources — one UK (Group B) with an explicit 55 °C core and one Russian field account (Group D) with no figure — document hot smoking of this species. The 4–6-source, four-distinct-tradition gate is not met, and in-language searches in thirteen languages across five passes — including the angling press, regional food archives, box-smoker manuals and, in this pass, two German-language angler forums that do smoke Äsche but are not citable under the source criteria — found no third tradition; see the search logs. Scandinavian box-smoker (*abu-röken*) practice is referenced in the cut overview but no fetched species-specific recipe with quantities has been located. Continue collection before drawing analysis conclusions or calling this leaf complete.

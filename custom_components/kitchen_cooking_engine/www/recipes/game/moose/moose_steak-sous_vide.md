@@ -12,11 +12,12 @@ carryover_temp_c: 1
 -->
 # Moose Steak × Sous Vide — Recipe Temperature Research
 
-> **Weak in breadth, stated openly.** Five source recipes, and **two** of them cook this cut — a
-> Norwegian `elgbiff` and a Finnish `hirven sisäfile`; the other three are **named comparators** —
-> venison and elk backstrap, the same muscle in another species — because no third moose-steak
-> sous-vide recipe could be fetched. Two culinary groups (B, D), **0 numeric sources** under the
-> strict definition, so no `## Temperature consensus` is opened.
+> **Two sources for the animal itself, stated openly.** Five source recipes in five traditions, and
+> **two** of them cook this cut — a Norwegian `elgbiff` and a Finnish `hirven sisäfile`; the other
+> three are **named comparators**, one per tradition (American venison backstrap, French roe deer
+> ribs, Swiss roe deer fillet), because no third moose-steak sous-vide recipe could be fetched. Two
+> culinary groups (B, D), **0 numeric sources** under the strict definition, so no
+> `## Temperature consensus` is opened.
 
 ## Tree position
 
@@ -112,43 +113,48 @@ eftersom köttet kommer uppvärmt och stekningen bara hettar ytan. Sonden behöv
 
 ---
 
-### 3. Sous Vide Elk Backstrap with Morels and Broccolini (American, Anova Culinary)
-**Inspired by**: Anova Culinary recipe library (credited to the Huckberry Journal); https://recipes.anovaculinary.com/recipe/sous-vide-elk-backstrap-with-morels-and-broccolini (read 2026-12-06, HTTP 200). *Named comparator: elk backstrap.*
-**Serves**: 8 · **Prep**: 30 min · **Cook**: 2 h (the source's own time) · **Rest**: not stated
+### 3. Chevreuil à basse température (French, 61°Degrés)
+**Inspired by**: 61°Degrés, a French low-temperature cooking publication whose legal notice names Cédric Tomasini as the site's owner; the page itself names no individual author for the recipe; https://www.61degres.com/recettes/chevreuil-a-basse-temperature/ (fetched 2026-12-06, HTTP 200). *Named comparator: roe deer ribs (*côtes de chevreuil*), the same back-and-rib section of a much smaller deer.*
+**Serves**: not stated by source (the card's own total weight is 1000 g) · **Prep**: 5 min active · **Cook**: 4 h in the bath · **Rest**: 5 min in an ice bath, then seared
 
 **Ingredients**
-- 2–3 lb elk backstrap
-- ½ cup (227 g) unsalted butter at room temperature
-- 2 tbsp minced parsley, 2 tbsp minced dill
-- Fresh rosemary and thyme sprigs
-- 2 tbsp neutral oil
-- 1 cup fresh morels (or ½ cup dried), 1 bunch broccolini
+- 1000 g roe deer ribs (*côtes de chevreuil*)
+- 100 g *shôyu kôji* (the site's own preparation, linked from the card)
+- Very hot oil, or a blowtorch, for the sear
+- *To serve, as the card gives them*: a reduction of Chianti and light soy sauce, caramelised onions, breaded parasol mushroom caps (*chapeaux de coulemelle panés*), and potatoes cooked sous vide in a fruity olive oil
 
 **Method**
-1. Set the bath to **130 °F (54 °C)**.
-2. Beat the butter with the parsley and dill, seal the seasoned backstrap with the compound butter and the herb sprigs.
-3. Cook **2 hours**, then pat dry and sear in a ripping-hot cast iron with the bag butter — "don't exceed 1 minute on each side".
-4. **Pull temperature: not stated by source** — the 54 °C bath is the control and the source gives no separate core reading.
+1. Set a water bath to **54 °C**.
+2. Put the ribs and the shôyu kôji into a vacuum bag and spread the kôji evenly — the site's own tip is to roll the bag's opening and shake it — then vacuum and seal.
+3. Cook **4 hours at 54 °C**. The card explains the deliberately short time: on game, the 24–48 h cooks used elsewhere produce strong enzymatic activity and a pasty texture in roe deer.
+4. Plunge the bag into an ice bath for **5 minutes** immediately after the bath, to shock the meat.
+5. Dry the ribs and sear them in very hot oil, or with a blowtorch.
+6. Serve with the wine-and-soy reduction, the onions, the breaded mushroom caps and the potatoes.
+7. No probe goes into a sealed bag: the circulator temperature is the cook target, and what gets checked afterwards is the surface after the sear.
 
 *Final serving temperature: **not stated by source**.*
 
 ---
 
-### 4. Elk Backstrap Sous Vide with Creamy Horseradish Sauce (American, Realtree)
-**Inspired by**: Realtree, "Timber 2 Table" wild-game recipes; https://realtree.com/timber-2-table-wild-game-recipes/elk-backstrap-sous-vide-with-creamy-horseradish-sauce (read 2026-12-06, HTTP 200). *Named comparator: elk backstrap; the source is explicit that the bath sets the finished doneness.*
-**Serves**: 4 · **Prep**: 15 min · **Cook**: 2 h · **Rest**: not stated
+### 4. Roe deer fillet with a red wine reduction (Swiss, Markus Ries / Saastal Tourismus)
+**Inspired by**: Markus Ries, star chef at the Hotel Wellness Spa Pirmin Zurbriggen in Saas-Almagell, published by Saastal Tourismus AG as a Saastal recipe; https://www.saas-fee.ch/en/culinary/recipes/roe-deer-fillet (fetched 2026-12-06, HTTP 200). *Named comparator: roe deer fillet, the loin of the small European deer.*
+**Serves**: 4 (600 g of trimmed fillet) · **Prep**: not stated by source · **Cook**: about 45 min in the bath · **Rest**: not stated by source
 
 **Ingredients**
-- Elk backstrap steaks
-- Salt, freshly ground black pepper
-- A pat of butter and a sprig of rosemary per steak
-- *Horseradish sauce*: sour cream, mayonnaise, prepared horseradish, lemon juice, Dijon, salt, pepper, chives
+- 600 g roe deer fillet, trimmed
+- 25 ml rapeseed oil
+- 5 dl red wine, for the reduction
+- Juniper, thyme and rosemary, to taste
+- *Brussels sprout purée*: 300 g Brussels sprouts, 2 dl cream, salt and pepper
+- *Gnocchi*: 500 g floury potatoes, 2 egg yolks, 40 g potato starch, 40 g semolina, salt
 
 **Method**
-1. Season the steaks, top each with butter and rosemary, and vacuum-seal.
-2. Set the bath for the doneness wanted — the source's own scale: **125 °F rare, 130–135 °F medium rare, 135–140 °F medium** — and cook **2 hours**.
-3. Pat dry and sear in a cast-iron pan over high heat — the source gives **20 seconds per side**, just enough for a crust.
-4. **Pull temperature: not stated by source** — "the meat will be cooked to that exact temperature, all the way through".
+1. Put the fillet with the juniper, thyme and rosemary into a vacuum bag and seal it.
+2. Cook it sous vide in a **54 °C** water bath for **about 45 minutes**.
+3. Take the venison out of the bag, dry it with kitchen paper, season it with salt and fry it in a hot pan until it is well sealed on all sides, then slice it.
+4. For the sauce, reduce the red wine and stir in the meat juices.
+5. Serve with the Brussels sprout purée and the gnocchi, both of which the same card gives in full.
+6. The source uses no probe: its controls are the 54 °C bath and the 45 minutes. If the fillet is checked at all, the probe goes into the centre of the thickest part after the sear.
 
 *Final serving temperature: **not stated by source**.*
 
@@ -182,28 +188,31 @@ eftersom köttet kommer uppvärmt och stekningen bara hettar ytan. Sonden behöv
 
 ## Temperature evidence — the consensus gate is not met
 
-The collection floor is met in **count** (five sources) and not in **diversity**: two sources cook the
-cut — Norwegian and Finnish — and three American sources cook the same muscle in venison and elk. Under
-`RECIPE_ANALYSIS_TOR.md` a numeric source must state both a pull and a numeric serving temperature;
-**none of the four does** — every figure here is a bath temperature, which is the cook target rather
-than a measurement of the meat — so `## Temperature consensus` is not opened.
+The collection floor is met in **count and in diversity**: five sources in five traditions, two of them
+cooking this animal (Norwegian, Finnish) and three named comparators, one per tradition (American
+venison, French roe deer ribs, Swiss roe deer fillet). Under `RECIPE_ANALYSIS_TOR.md` a numeric source
+must state both a pull and a numeric serving temperature; **none of the five does** — every figure here
+is a bath temperature, which is the cook target rather than a measurement of the meat — so
+`## Temperature consensus` is not opened.
 
 | Source | Tradition (group) | Bath temperature | Time | Searing | Served figure |
 |---|---|---|---|---|---|
 | CremaCafe (moose) | Norwegian (D) | 52 / 54 / 58 / 60 °C by doneness | 90 min | 20 s per side | not stated |
 | Kettunet (moose) | Finnish (D) | 56 °C | about 2 h | quick sear in herb butter | not stated |
 | Field & Stream (venison) | American (B) | 115 °F (46 °C) | 2–3½ h | 1 min per side at 600 °F | not stated |
-| Anova (elk) | American (B) | 130 °F (54 °C) | 2 h | 1 min per side | not stated |
-| Realtree (elk) | American (B) | 125–140 °F (52–60 °C) | 2 h | hot cast iron | not stated |
+| 61°Degrés (roe deer) | French (B) | 54 °C | 4 h | ice bath 5 min, then very hot oil or a blowtorch | not stated |
+| Markus Ries (roe deer) | Swiss (B) | 54 °C | about 45 min | hot pan until well sealed | not stated |
 
 The two sources written for this animal disagree by four degrees and both land inside the cut's own
 bands: the Norwegian table's four levels run 52 °C (`rare` to the top of `medium_rare`) to 58–60 °C
 (`medium`), while the Finnish cook sets the bath at a single 56 °C and gives about two hours for it —
 which is `medium` to the top of `medium_rare`. The Norwegian's 90 minutes and the Finn's two hours are
-not a disagreement about doneness so much as about the size of the piece. The American
-comparators cluster lower and longer (46 °C for two to three hours is a venison convention, and the
-two elk recipes sit at 54 °C for two hours), which is what a different species with a different
-fat content and a different safety framing produces. The disagreement is real and is not averaged
+not a disagreement about doneness so much as about the size of the piece. The three
+comparators do not cluster: the American card sets 46 °C for two to three and a half hours, which is
+the long-and-low convention of the North American game press, while the French publication and the
+Swiss chef both choose **54 °C** and differ only in time — four hours for ribs against three quarters
+of an hour for a trimmed fillet. That is the size of the piece again, and in the French case an
+explicit argument against long cooks on game. The disagreement is real and is not averaged
 here.
 
 ## What makes this method special
@@ -242,7 +251,8 @@ the numbers, and the two written for moose come from one Norwegian and one Finni
   (`elgbiff sous vide`, `elg sous vide temperatur`), Finnish (`hirvenfilee sous vide`), German
   (`Elch sous vide`), English (`moose steak sous vide`, `elk backstrap sous vide`).
 - **Fetched and read (HTTP 200, 2026-12-06):** cremacafe.no, fieldandstream.com,
-  recipes.anovaculinary.com, realtree.com, kettunet.com.
+  61degres.com, saas-fee.ch, kettunet.com. Two further American cards were read the same day
+  (recipes.anovaculinary.com, realtree.com) and were cited in this leaf until the fourth pass below.
 - **Examined and not used:** hemmanytt.se (*Älgstek sous vide*, 58 °C / 2 h 20), feeders.se
   (*Tjälknöl på älg*, 63 °C / 3–5 h) and ekomatvin.se (*Lågtempererad sous-vide älg*, 65 °C / 2–3 h) —
   all three cook **älgstek**, the roast cut, which has its own file (`moose_roast`) and does not
@@ -266,10 +276,22 @@ the numbers, and the two written for moose come from one Norwegian and one Finni
   *Biff Rydberg på älg*, which dices the meat and pan-fries it; and feeders.se's *Tjälknöl på älg*, which
   is a **roast** at 63 °C. Two sessions of search have now produced two moose sources and no third, so
   the three named comparators stay and the leaf keeps saying what they are.
-- **Culinary groups represented:** B (American comparators) and D (Norwegian, Finnish). **Groups A
+- **Fourth pass, 2026-12-06 — a tradition breach in this leaf, found and fixed.** Checked against
+  the source-selection gate rather than against its figures, the leaf failed it: three of its five
+  sources were **American** (Field & Stream, Anova Culinary's elk backstrap, Realtree's elk
+  backstrap), and `RECIPE_COLLECTION_TOR.md` allows **one source per national or regional tradition
+  in a leaf**. The two duplicate American cards were removed and replaced with the **French**
+  61°Degrés card (*côtes de chevreuil*, 54 °C / 4 h, ice bath, blowtorch or very hot oil) and the
+  **Swiss** star chef Markus Ries's roe deer fillet (54 °C / about 45 min, hot-pan sear), both
+  fetched and read today. Field & Stream stays as the leaf's single American source; nothing unique
+  was lost with the two removed cards, whose figures were 54 °C for 2 h (Anova) and 125–140 °F with
+  a 20-second sear (Realtree) — the first is now carried by the French and Swiss cards at the same
+  54 °C and the second by the Norwegian card's 20-second sear. The leaf holds **five sources in five
+  traditions** and needs no exception row.
+- **Culinary groups represented:** B (American, French, Swiss) and D (Norwegian, Finnish). **Groups A
   and C are empty**; Japanese and Chinese searches return venison (鹿肉) rather than moose, and no
   Group C cuisine cooks *Alces alces*.
 - **Numeric sources:** **0** (bath temperatures are cook targets, and no source states a served
   figure). **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION FLOOR MET IN COUNT (5 sources) — DIVERSITY AND ANALYSIS GATES NOT MET (2 groups, 0 numeric sources, 2 sources for the animal itself).** Verified 2026-12-06.
+> ⚠️ **COLLECTION GATE MET (5 sources, 5 traditions) — ANALYSIS GATE NOT MET (2 groups, 0 numeric sources, 2 sources for the animal itself, 3 named comparators).** Verified 2026-12-06; the tradition duplication that this line used to report was removed in the fourth pass the same day.

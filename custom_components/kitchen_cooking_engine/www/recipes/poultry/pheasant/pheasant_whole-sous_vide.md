@@ -133,8 +133,20 @@ it is marked partial and its searches are logged below.
   this cut.
 - **Read and not used:** sousvidemagazine.com's "Pheasant à l'orange" (breast and leg, separate bags)
   and Peak to Plate's cranberry pheasant (breasts only).
+- **Searched again 2026-12-06 (third pass), for a third whole-bird source, and found none:** Danish
+  (`hel fasan sous vide`, `fasan sous vide`) returned Forsmag's *Fasanbryst i sous vide* and
+  gastromad.dk's and sousvide20.dk's breast pages — all single breasts at 54–58 °C; Swedish
+  (`fasan sous vide`) returned Feeders' prosciutto-wrapped breast; Dutch (stefangourmet.com) bags
+  breast and leg separately at 55 °C and 74 °C; Polish (bażant sous vide) and Hungarian (fácán sous
+  vide) returned nothing. **Food Perestroika's *Pheasant Galitzin* was read in full and is not
+  counted:** it does use two whole birds, but boned, stuffed with a truffle forcemeat and rolled into
+  a ballotine, so it answers a question about a boned bird rather than about a whole one, and the dish
+  itself is Escoffier's, published on a Russian-cuisine blog. It is a real and careful source, and it
+  is logged here rather than dressed up as a third tradition.
 - **Culinary groups represented:** B (US) + B (DE). By the project's own definitions both are Group B,
   so this leaf is **B only**. **Groups A, C and D are empty**, and the searches above are the evidence.
-- **Why the leaf is partial:** two sources where the collection rule wants four to six. The whole-bird
-  sous-vide corpus is genuinely thin — most published pheasant sous-vide work is done on separated
-  breasts and legs, which is a different cut — so the leaf is marked rather than padded.
+- **Why the leaf is still partial:** two sources where the collection rule wants four to six, after two
+  passes of searching. The whole-bird sous-vide corpus is genuinely thin — almost every published
+  pheasant sous-vide recipe is done on separated breasts and legs, which is `pheasant_breast` or
+  `pheasant_leg` — so the leaf is marked rather than padded. It is now the only leaf on this cut below
+  the floor.
