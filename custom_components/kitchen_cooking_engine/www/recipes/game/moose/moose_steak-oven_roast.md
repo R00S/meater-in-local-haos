@@ -88,9 +88,9 @@ tjockaste muskeldelen, aldrig i fett eller ben.
 
 ---
 
-### 2. Pääministerin hirvenfilee (Finnish, Mari Moilanen / Meillä kotona)
-**Inspired by**: Mari Moilanen, Meillä kotona (Otavamedia); https://www.meillakotona.fi/reseptit/paaministerin-hirvenfilee (fetched 2026-12-05, HTTP 200)
-**Serves**: 6 · **Prep**: 20 min · **Cook**: 10–20 min · **Rest**: 10 min
+### 2. Pääministerin hirvenfilee (Finnish, Kati Pohja / Meillä kotona)
+**Inspired by**: Kati Pohja (the page's stated text author), Meillä kotona (Otavamedia); https://www.meillakotona.fi/reseptit/paaministerin-hirvenfilee (fetched 2026-12-05, HTTP 200)
+**Serves**: 6 · **Prep**: 25 min active (45 min total) · **Cook**: 10–20 min in the oven · **Rest**: 10 min
 
 **Ingredients**
 - 1 kg moose outer fillet (*hirven ulkofilee*)

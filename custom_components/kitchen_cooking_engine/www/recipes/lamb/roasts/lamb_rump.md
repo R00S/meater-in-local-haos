@@ -57,8 +57,8 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 1311
-cooking_methods_researched: 1 # Surveyed 2026-12-05 in English, Danish, German, Japanese, Swedish and Turkish, and re-surveyed 2026-12-06 in Swedish, Danish, English, German, French and Japanese; four methods registered with a leaf each (grill, oven_roast, pan_sear, sous_vide). Braise has one published Australian counter-example (a covered 150 °C braise) recorded as a lead but not registered, since one tradition cannot carry a leaf; slow cooker and pressure cooker re-rejected; air fryer documented as a lead with a second tradition found on 2026-12-06 (NZ) and still blocked by the diversity rule; smoker has two smoke-then-grill cards (NZ, ZA) and no leaf; confit searched and found only for leg and shoulder.
+improvement_potential: 1295
+cooking_methods_researched: 1 # Surveyed 2026-12-05 in English, Danish, German, Japanese, Swedish and Turkish, and re-surveyed 2026-12-06 in Swedish, Danish, English, German, French, Japanese and Finnish; four methods registered with a leaf each (grill, oven_roast, pan_sear, sous_vide). The 2026-12-06 serving-temperature re-test added a Finnish pair to the oven leaf (see `## Serving-temperature search`). Braise has one published Australian counter-example (a covered 150 °C braise) recorded as a lead but not registered, since one tradition cannot carry a leaf; slow cooker and pressure cooker re-rejected; air fryer documented as a lead with a second tradition found on 2026-12-06 (NZ) and still blocked by the diversity rule; smoker has two smoke-then-grill cards (NZ, ZA) and no leaf; confit searched and found only for leg and shoulder.
 quality_assessed: 2026-12-06
 rest_time_min: 5
 rest_time_max: 15
@@ -109,7 +109,7 @@ and judges by time.
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Oven Roast | `lamb_rump-oven_roast.md` | ⚠️ 5 sources (GB, AU, DE, DK, JP), **1 numeric** — the Danish culotte card states 58 °C pulled and about 60 °C served |
+| Oven Roast | `lamb_rump-oven_roast.md` | ⚠️ 6 sources (GB, AU, DE, DK, JP, FI), **2 numeric** — the Danish culotte states 58 °C pulled and about 60 °C served, the Finnish guidance section 58 °C into 60–64 °C |
 | Grill | `lamb_rump-grill.md` | ⚠️ 5 sources (AU, NZ, SE, DK, ZA), **1 numeric** — Beef + Lamb NZ states pull 52 °C, finishes at 55 °C |
 | Pan Sear | `lamb_rump-pan_sear.md` | ⚠️ 6 sources (DE, DK, JP, GB, SE, US), 0 numeric — evidence only |
 | Sous Vide | `lamb_rump-sous_vide.md` | ⚠️ 4 sources (GB, DK, AU, SE), 0 numeric — no served temperature in any card |
@@ -134,6 +134,10 @@ Run because every leaf had recorded 0 numeric sources: the gate wants three sour
 - **Nothing for this cut** — French sources: *selle d'agneau* is the loin, not the rump, so the French pair-style recipes found (Chef Simon, Papilles et Pupilles, CuisineAZ) are a different cut and were not imported; no *gîte/culotte d'agneau* page stated two figures. German *Lammhüfte* pages state one core target each (essen & trinken 58–59 °C; Chefkoch cards 60–70 °C).
 - **Conclusion** — the pair-writing tradition for this cut is Danish (five cards) plus one New Zealand national method page. Under the same-tradition rule each leaf can take only one of them, which is why the leaves now hold **one numeric source each in two leaves** and the consensus gate stays shut.
 
+### Re-tested 2026-12-06 — one new pair, no consensus
+
+A later pass treated the conclusion above as a claim to be tested rather than repeated, searching the bodies that publish both figures for a joint rather than only recipe sites. **It found one more pair:** Anna.fi's Finnish guide to `karitsan paahtopaisti` — brown in butter, 180 °C oven, **out at 58 °C**, "täydellinen lämpötila on 60–64 astetta, jolloin kypsyysaste on medium+", rested about 10 minutes in foil (https://anna.fi/ruoka/lammaspaisti-kruunaa-paasiaispoydan-nain-onnistut, fetched 2026-12-06). It is now the sixth source in the oven-roast leaf, which is the collection ceiling, so that leaf holds **2 numeric sources of 6**. Everything else checked gave nothing: Svenskt Kött, Coop (four cards), Gårdssällskapet, Scan, Smak av Gotland, Köket.se and Norrmejerier in Swedish; Matprat and Godt.no in Norwegian; the Organic Butchery and Thermapen's Kenny Tutt card in English; LivingBBQ, mein-rezept-der-woche, Oberpfalz Beef and kochen-mit-genuss in German; Caro Jensen and Foodtalk in American. The American Lamb Board's pull→final table (135 → 145 °F) is real but written for lamb generally, with no rump among its cuts, so it is not stored here. The consensus gate needs three numeric sources **in one leaf**, and the leaf that is closest now has two.
+
 ## Names for this cut in other languages — reference index
 
 | Group | Language / region | Name | What the source says it is | Status |
@@ -143,36 +147,39 @@ Run because every leaf had recorded 0 numeric sources: the gate wants three sour
 | D | Danish | lammeculotte | Madens Verden: "Lammeculotten sidder på den øverste del af lammets baglår, og den indeholder lidt mere fedt end andre udskæringer fra lammet" | this cut |
 | D | Swedish | lammrostbiff | Svenskt Kött: "Rostbiff av lamm är en underskattad styckningsdetalj ... som en liten ministek ... kommer från bakdelen på lammet" and "säljs antingen med eller utan kappa" | this cut |
 | A | Japanese | ラムランプ | ANZCO Foods: "ラムランプ肉またはもも肉（ステーキ用）"; Whole Meat: "骨無しのラム肉", "ラム肉ランプ450g 2枚" | this cut |
+| D | Finnish | paahtopaisti (karitsan paahtopaisti) | Anna.fi: "Karitsan paahtopaisti on pienikokoinen ja niinpä se kypsyy paistia nopeammin", sold as 150–200 g portions and browned in butter then finished in a 180 °C oven; Meillä Kotona: "Lampaan paahtopaisti on lampaan paistin osista ainoa, jota saa helposti valmiiksi leikattuna" and "paino on yleensä vain 150–250 g" | this cut |
 | D | Swedish | lammstek | Svenskt Kött: "Steken är lammets bakdel ... består av flera olika muskler: innanlår, ytterlår, fransyska, rostbiff och rulle" | named comparator, the whole hindquarter roast that contains this muscle |
 | D | Norwegian | lammestek, lammelår | Matprat: "du får også en benfri lammestek ved å bene ut et helt lammelår" | generic only, leg roast; no separate rump detail is sold |
 | C | Turkish | kuzu but | İbrahimin Yeri: "Kuzu külbastı tarifi için en ideal parça kuzu butunun iç kısmıdır" — the leg, sliced | named comparator |
 | C | Turkish | külbastı | a dish of grilled or pan-fried slices cut from the leg, not a butchery detail | not a match |
 
-**Evidence and caveats.** The English, German, Danish, Swedish and Japanese rows are taken from pages fetched on 2026-12-05 (`greatbritishchefs.com`, `kochkurs-koeln.de`, `madensverden.dk`, `svensktkott.se/om-kott/styckdetaljer/lamm/rostbiff`, `anzco.co.jp`, `wholemeat.jp`). The Swedish row is the reason `name_sv` changed from the unverifiable *Lammrumstek* to **Lammrostbiff**: Svenskt Kött lists *Lammrostbiff* as a styckdetalj from the bakdel, sold with or without kappa, best roasted whole and rested about ten minutes — the same piece the Danish and British sources describe, and a name no Swedish source uses for *rumstek* of lamb (Swedish *rumstek* is beef). *Lammstek* is the whole boned hindquarter and contains the rostbiff among five named muscles, so it is recorded as a named comparator rather than as this cut.
+**Evidence and caveats.** The English, German, Danish, Swedish, Japanese and Finnish rows are taken from pages fetched on 2026-12-05 and 2026-12-06 (`greatbritishchefs.com`, `kochkurs-koeln.de`, `madensverden.dk`, `svensktkott.se/om-kott/styckdetaljer/lamm/rostbiff`, `anzco.co.jp`, `wholemeat.jp`, `anna.fi`, `meillakotona.fi`). The Finnish row matters for the identity question below: `paahtopaisti` **is** the lamb rump sold as a small piece, which is why Finland can supply a source where the Turkish, Arabic and North African traditions cannot. The Swedish row is the reason `name_sv` changed from the unverifiable *Lammrumstek* to **Lammrostbiff**: Svenskt Kött lists *Lammrostbiff* as a styckdetalj from the bakdel, sold with or without kappa, best roasted whole and rested about ten minutes — the same piece the Danish and British sources describe, and a name no Swedish source uses for *rumstek* of lamb (Swedish *rumstek* is beef). *Lammstek* is the whole boned hindquarter and contains the rostbiff among five named muscles, so it is recorded as a named comparator rather than as this cut.
 
 **The identity gap that explains the missing traditions.** In Turkish, Arabic, Persian and North African butchery the top of the leg is not sold as a separate small roast: the leg (*but*, *fakhdh*) is cooked whole or sliced, and the nearest grilled equivalent — Turkish *külbastı* — is a dish name for slices of *kuzu but*. Chinese-language searches for the equivalent (烤羊腿, 羊排) return whole-leg and rib dishes for the same reason. That is why the leaves carry Groups A, B, C and D unevenly: the Japanese rump roast supplies Group A in the oven-roast leaf, the Karoo lamb card supplies Group C in the grill leaf, and no Group C or Group A source exists for pan sear or sous vide. This is documented as a search finding, not claimed as a wall exception.
 
 ## Improvement potential
 
-1311
+1295
 
 ### Improvement priorities
 
-1. **Two cards now state a served temperature, and the gate still needs three per leaf — because of a
-   structural rule, not a thin corpus.** The pairs found on 2026-12-06 are Beef + Lamb New Zealand's
-   method page (**pull 52 °C → 55 °C after resting**, in the grill leaf) and Rasmus Juul Møller's Danish
-   culotte (**58 °C → about 60 °C**, and 67–68 °C → 70 °C fully cooked, in the oven-roast leaf). The
-   tradition that writes both figures most often is Danish: `madenimitliv.dk` (pull 60–61 °C for a
-   65 °C result), `muttionline.dk` (58 °C, + ca. 5° → 63 °C), `hurtigmums.dk` (take it out about 5 °C
-   below the target), `spisbedre.dk` (58 °C for a 60 °C pink) and `ztove.com` (44–47 °C, + 10–12 °C
-   while resting) each write a pair. **But `RECIPE_COLLECTION_TOR.md` allows no two sources from the same
-   tradition in one leaf**, and each leaf may hold only 4–6 sources, so the Danish pairs can contribute
-   exactly one numeric source per leaf. A `## Temperature consensus` therefore cannot be assembled for
-   this cut from Danish material alone; it needs one pair from three further traditions inside a single
-   leaf, which is the honest state of the search rather than a missing hour of work.
-2. **The four leaves are at their collection floor** — 5, 5, 6 and 4 sources, each from as many
-   traditions. Their remaining gap is the numeric pair above, and adding another British or Swedish card
-   that states one figure changes nothing.
+1. **Three leaves still cannot open consensus, and the reason is now tested rather than assumed.** The
+   pairs held today are Beef + Lamb New Zealand's grill page (**pull 52 °C → 55 °C after resting**, in the
+   grill leaf), Rasmus Juul Møller's Danish culotte (**58 °C → about 60 °C**, and 67–68 °C → 70 °C fully
+   cooked, in the oven-roast leaf) and — new on 2026-12-06 — Anna.fi's Finnish `paahtopaisti`
+   (**58 °C → 60–64 °C**, in the oven-roast leaf). The oven leaf therefore stands at **2 numeric of 6
+   sources**, one short of the three the analysis gate asks for, and it cannot take a seventh source.
+   The tradition that writes both figures most often is Danish: `madenimitliv.dk` (pull 60–61 °C for a
+   65 °C result), `muttionline.dk` (58 °C, + ca. 5° → 63 °C), `hurtigmums.dk` (take it out about 5 °C
+   below the target), `spisbedre.dk` (58 °C for a 60 °C pink) and `ztove.com` (44–47 °C, + 10–12 °C
+   while resting) each write a pair — but `RECIPE_COLLECTION_TOR.md` allows no two sources from the same
+   tradition in a leaf, so that whole corpus can contribute exactly one numeric source per leaf. What
+   would close the oven leaf is a **third tradition** that states both numbers: the Swedish, Norwegian,
+   British, German and American bodies checked on 2026-12-06 all state one figure each, and that list is
+   written out in the leaf so the next pass starts from it instead of repeating it.
+2. **The four leaves are at or near their collection ceiling** — 5, 6, 6 and 4 sources, each from as many
+   traditions; the oven leaf is full at six. Their remaining gap is the numeric pair above, and adding
+   another British or Swedish card that states one figure changes nothing.
 3. **Braise has one real counter-example and needs three more to become a method.** Annabel's Kitchen
    braises sumac-rubbed rumps covered at 150 °C for two hours; the cut profile previously said the rump is
    "never" braised and now records this card instead. A second and third tradition doing the same would

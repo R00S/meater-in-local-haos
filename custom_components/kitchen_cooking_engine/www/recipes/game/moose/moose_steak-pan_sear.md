@@ -31,7 +31,8 @@ internal fat to absorb it, so the window between browned and dry is short and do
 second look. A steak 2–3 cm thick takes three to four minutes a side in butter or lard; because the
 meat is at room temperature and the pan is at 180–220 °C, the core climbs fast at the end and slows
 only when the steak is pulled — the leaf's numeric source pulls at 52 °C, and at this file's 3 °C
-carryover that lands in the medium band five minutes later, which is exactly one doneness step. In the Norwegian and Swedish sources the cue is not a number at all but
+carryover that lands at 55 °C five minutes later — inside this file's medium-rare band (52–57 °C) and
+a degree above its own 54 °C target, which is what a pull at the band's floor is for. In the Norwegian and Swedish sources the cue is not a number at all but
 beads of juice rising on the uncooked face; in the American source it is 120–125 °F for the same
 result. The Finnish source shows what the pan does when the cook does not stop: the slices go on to
 simmer in cream for half an hour and the dish shifts from steak to stew, which is a real use of this
@@ -45,8 +46,8 @@ Stekning i panna är vardagsmetoden i alla fyra källtraditionerna och den som t
 fönstret mellan brynt och torrt är kort. En biff på 2–3 cm tar tre till fyra minuter per sida i smör
 eller ister; eftersom köttet är rumstempererat och pannan het stiger kärnan snabbt på slutet och
 stannar först när biffen lämnar pannan — den källa i lövet som anger en siffra tar av vid 52 grader,
-och med lövrets 3 graders eftervärme ligger biffen i medium fem minuter senare, vilket är exakt ett
-steg i stekgrad. I de norska och svenska källorna är tecknet inte en siffra
+och med lövrets 3 graders eftervärme ligger biffen på 55 grader fem minuter senare — inne i lövrets medium rare-band (52–57 grader) och en
+grad över målet 54, vilket är precis vad ett avdrag i bandets botten är till för. I de norska och svenska källorna är tecknet inte en siffra
 utan köttsaft som pärlar sig på den ostekta sidan; i den amerikanska källan är det 120–125 °F för
 samma resultat. Den finska källan visar vad pannan gör när kocken inte slutar: skivorna får sedan
 sjuda i grädde en halvtimme och rätten glider från biff till gryta, vilket är en verklig användning
@@ -58,7 +59,7 @@ bära bryningen. Sonden sätts i mitten av den tjockaste muskeldelen, inte i fet
 
 ### 1. Elgbiff med bacon (Norwegian, MatPrat)
 **Inspired by**: MatPrat, the Norwegian egg and meat information office (*Opplysningskontoret for egg og kjøtt*); https://www.matprat.no/oppskrifter/gjester/elgbiff-med-bacon (fetched 2026-12-05, HTTP 200)
-**Serves**: 4 · **Prep**: 15 min · **Cook**: 20 min · **Rest**: a few minutes
+**Serves**: not stated by source (the card gives about 800 g of tenderloin in steaks) · **Prep**: not stated · **Cook**: 20–40 min (the source's own total, including the sauce) · **Rest**: a few minutes
 
 **Ingredients**
 - About 800 g moose tenderloin (*indrefilet av elg*), cut into steaks
@@ -82,11 +83,11 @@ bära bryningen. Sonden sätts i mitten av den tjockaste muskeldelen, inte i fet
 ---
 
 ### 2. Elk backstrap with red wine mushrooms (American, Annie Weisz / Peak to Plate)
-**Inspired by**: Annie Weisz, Peak to Plate; https://peaktoplate.com/elk-backstrap-with-mushrooms (fetched 2026-12-05, HTTP 200). *Elk is a named comparator; the source itself lists moose as an alternative.*
+**Inspired by**: Annie Weisz, Peak to Plate; https://peaktoplate.com/elk-backstrap-with-mushrooms (fetched 2026-12-05, HTTP 200). *Elk is a named comparator: the page itself lists tenderloin, sirloin and round as substitutes, and a reader's comment reports making the recipe with moose backstrap — that comment, not the recipe, is why moose appears here.*
 **Serves**: 2 · **Prep**: 5 min · **Cook**: 20 min (the source's own total; the sear is 2–3 min a side plus 30-second flips) · **Rest**: at least 10 min
 
 **Ingredients**
-- 12 oz (340 g) elk backstrap (or venison, moose, antelope)
+- 12 oz (340 g) elk backstrap (the source suggests tenderloin, sirloin or round as alternatives)
 - Salt and pepper
 - 1 tbsp pork lard
 - 8 oz (225 g) cremini mushrooms, sliced
@@ -109,7 +110,7 @@ bära bryningen. Sonden sätts i mitten av den tjockaste muskeldelen, inte i fet
 
 ### 3. Hirvipihvi kermakastikkeessa (Finnish, Kotikokki)
 **Inspired by**: Kotikokki.net recipe by user *piia58*; https://www.kotikokki.net/reseptit/nayta/85960/Hirvipihvi%20kermakastikkeessa/ (fetched 2026-12-05, HTTP 200)
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 40 min · **Rest**: none
+**Serves**: not stated by source (½ kg of meat) · **Prep**: not stated · **Cook**: not stated by source beyond the sauce's "good half hour" simmer · **Rest**: none
 
 **Ingredients**
 - ½ kg moose meat (*hirvenlihaa*)
@@ -133,7 +134,7 @@ bära bryningen. Sonden sätts i mitten av den tjockaste muskeldelen, inte i fet
 
 ### 4. Älgbiff med viltsås (Swedish, Dan Strandqvist / Göteborgs-Posten)
 **Inspired by**: Dan Strandqvist, Göteborgs-Posten; https://www.gp.se/kultur-noje/recept/algbiff-med-viltsas.bccc5a94-a384-4ce6-865e-6918dc8a4df6 (fetched 2026-12-05, HTTP 200)
-**Serves**: 4 · **Prep**: 25 min · **Cook**: 8 min · **Rest**: a few minutes
+**Serves**: 4 ("för 4 personer") · **Prep**: 25 min (the source's own total) · **Cook**: about 8 min (3–4 min a side) · **Rest**: not stated by source
 
 **Ingredients**
 - 4 generous moose steaks (*älgbiffar*)

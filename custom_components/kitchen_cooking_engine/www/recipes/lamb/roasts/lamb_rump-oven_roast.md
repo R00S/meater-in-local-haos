@@ -145,6 +145,28 @@ Lammrostbiff i ugn blir jämn och saftig när kappan först får renderas i en h
 
 ---
 
+### 6. Anna.fi (Anna-lehti) — Karitsan paahtopaisti
+**Inspired by**: Anna.fi, *Lammaspaisti – kokosimme parhaat lampaanpaistireseptit*, section "Karitsan paahtopaisti on parasta roseena"; https://anna.fi/ruoka/lammaspaisti-kruunaa-paasiaispoydan-nain-onnistut (fetched 2026-12-06, HTTP 200). *A magazine guidance section rather than a measured recipe: it gives the oven setting, both thermometer figures and the rest, but no quantity list; stored for the figures, exactly as the New Zealand method page is stored in the grill leaf.*
+**Serves**: not stated by source · **Prep**: 30–60 min tempering · **Cook**: not stated by source (a temperature, not a time) · **Rest**: about 10 min, wrapped in foil
+
+*The Finnish card, and the leaf's second source that states both figures. In Finnish butchery `paahtopaisti` is the small rump roast — the source calls it 150–200 g portions that cook faster than a whole `lammaspaisti`, which is why the Finnish tradition, unlike the Turkish and Arabic ones, does sell this cut separately.*
+
+**Ingredients**
+- karitsan paahtopaisti (lamb rump roast), in the source's 150–200 g portions
+- butter, for browning the surface in the pan
+
+*(The section gives no other ingredient; it is a cooking guide for the cut, not a dish.)*
+
+**Method**
+1. Take the rump out of the fridge 30–60 minutes before cooking. Remove the tight membrane on the surface — the source notes that thin membranes inside the piece cannot be removed, and that a well-cooked `paahtopaisti` is tender enough for them not to matter.
+2. Brown the surface in butter in a pan.
+3. Finish it in a 180 °C oven.
+4. Insert the probe into the thickest part of the meat, not against bone.
+5. **Pull at 58 °C** — "Ota liha uunista, kun mittari näyttää 58 astetta."
+6. **Final serving temperature: 60–64 °C** — the source's own pairing: the perfect temperature is "60–64 astetta, jolloin kypsyysaste on medium+", the core "nousee vinkin mukaan vähän uunista ottamisen jälkeen", and the roast then rests about 10 minutes wrapped in foil before serving.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
 | Tradition | Doneness name the source uses | Temperature the source actually states |
@@ -153,13 +175,14 @@ Lammrostbiff i ugn blir jämn och saftig när kappan först får renderas i en h
 | Australian (Puskas) | medium rare | **52 °C** pull |
 | German (Wolken) | medium / rosa | **58–59 °C** core target |
 | Danish (Møller) | rosa / gennemstegt | **pull 58 °C → about 60 °C served**; fully cooked **pull 67–68 °C → 70 °C served** — both figures stated |
+| Finnish (Anna.fi) | medium+ | **pull 58 °C → 60–64 °C after resting** — both figures stated |
 | Japanese (Whole Meat) | by time only | **not stated by source** |
 
 ### Non-numeric comparators
 
 - **Whole Meat (Japanese)**: `not stated by source` — doneness is judged by 20–25 minutes at 180 °C and "a little longer for well done", with a 5-minute foil rest. No thermometer figure appears anywhere in the recipe.
 
-**Correction, 2026-12-06.** An earlier pass had turned four pull figures into served ones by adding the project's 3 °C carryover, which reads plausibly in a table but is an inference wearing the source's citation; it is the same defect corrected in this cut's sous-vide leaf and it is removed from every recipe line here. Today the leaf holds **one** card that states both figures rather than one — Rasmus Juul Møller's Danish culotte, 58 °C pulled and about 60 °C served, with the fully-cooked pair at 67–68 °C and 70 °C — and four that state a single figure each. The Madens Verden card was displaced to make room for it, because a leaf may hold no two sources from the same tradition and the Danish slot is the only one from which a pair could be drawn.
+**Correction, 2026-12-06.** An earlier pass had turned four pull figures into served ones by adding the project's 3 °C carryover, which reads plausibly in a table but is an inference wearing the source's citation; it is the same defect corrected in this cut's sous-vide leaf and it is removed from every recipe line here. The leaf today holds **two** cards that state both figures — Rasmus Juul Møller's Danish culotte (58 °C pulled, about 60 °C served, and 67–68 °C → 70 °C fully cooked) and Anna.fi's Finnish `paahtopaisti` (58 °C pulled, 60–64 °C at medium+) — and four that state a single figure each. The Madens Verden card was displaced to make room for the Danish one, because a leaf may hold no two sources from the same tradition and the Danish slot is the only one from which a Danish pair could be drawn. The Finnish card was added on 2026-12-06 as the sixth source, which is the collection ceiling for a leaf.
 
 The band the sources actually state is **52–65 °C**, measured at the point each cook stops the heat. Mapped onto the cut's `KCE:CUT` bands, Puskas's 52 °C pull sits at the top of `rare`, Corrigan's 55–60 °C and Wolken's 58–59 °C occupy `medium_rare` to `medium`, and Møller's 58 °C pull — which he says carries to about 60 °C — lands in `medium` once the rest is counted. What separates them is convention as much as preference: Puskas pulls a 500 g dry-aged rump and lets a ten-minute rest finish it, Møller pulls a 300 g culotte two degrees below the pink he wants and rests it uncovered, and Wolken roasts at 110 °C so his core moves slowly enough to be read twice. Size and fat cap do the rest — the same block at 170 °C and at 180 °C is not the same thermal load.
 
@@ -173,12 +196,13 @@ The oven is the only method that cooks the rump from two directions at once whil
 
 Roasting gives the rump a browned, rendered fat cap and an even pink interior while keeping the tapered end from drying out, which no single-heat method manages as reliably. It suits the cut because the fat cap is thick enough to baste the meat through a short, hot oven phase and forgiving enough to survive a long, low one. The cost is that the oven hides the endpoint: without a probe the difference between 55 °C and 65 °C is a few minutes and no visible cue. Choose this method when you want a whole carved rump on a plate rather than slices off a grill, and pull it below the doneness you want.
 
-> ⚠️ **COLLECTION GATE MET — ANALYSIS GATE NOT MET** — Verified 2026-12-06. Five source recipes from five traditions (GB, AU, DE, DK, JP), **1 numeric** (the Danish culotte card states 58 °C pulled and about 60 °C served, and 67–68 °C → 70 °C for fully cooked); probe step, pull step and serving line in every recipe; the evidence table and the summary are written, and no `## Temperature consensus` is claimed.
+> ⚠️ **COLLECTION GATE MET — ANALYSIS GATE NOT MET** — Verified 2026-12-06. Six sources from six traditions (GB, AU, DE, DK, JP, FI), **2 numeric** (the Danish culotte states 58 °C pulled and about 60 °C served, and 67–68 °C → 70 °C fully cooked; the Finnish guidance section states 58 °C pulled into 60–64 °C); probe step, pull step and serving line in every recipe; the evidence table and the summary are written, and no `## Temperature consensus` is claimed because two pairs are still one short of the three `RECIPE_ANALYSIS_TOR.md` asks for.
 
 ## Collection status and search log
 
-- **Numeric sources**: **1 of 5** after the 2026-12-06 pass. Møller's Danish culotte is the only card that states both a pull and a served figure (58 → about 60 °C; 67–68 → 70 °C when fully cooked). Corrigan, Puskas and Wolken state a pull or core target only, and Whole Meat states nothing at all. One pair is not the three `RECIPE_ANALYSIS_TOR.md` asks for, so no consensus is claimed.
-- **Culinary groups represented**: A (Japanese), B (British, Australian, German), D (Danish). **Group C is absent** — see the identity note below.
-- **Search languages used**: English (lamb rump, roast lamb rump, lamb chump), Danish (lammeculotte, lammeculotte ovn, kernetemperatur), German (Lammhüfte, Lammhüfte Braten Kerntemperatur), Japanese (ラムランプ レシピ 焼き方 温度, ラム肉ランプ ロースト), Swedish (lammrumstek, lammrostbiff, lammstek ugn), Turkish (kuzu külbastı, kuzu but fırın), Chinese (烤羊腿 温度), Arabic (فخذ الخروف). Each query was run in the language the tradition publishes in, and only pages written in that language were stored.
+- **Numeric sources**: **2 of 6** after the 2026-12-06 pass. Møller's Danish culotte states both a pull and a served figure (58 → about 60 °C; 67–68 → 70 °C when fully cooked), and Anna.fi's Finnish section states a pull of 58 °C into "60–64 astetta … medium+". Corrigan, Puskas and Wolken state a pull or core target only, and Whole Meat states nothing at all. Two pairs are one short of the three `RECIPE_ANALYSIS_TOR.md` asks for, so no consensus is claimed.
+- **Culinary groups represented**: A (Japanese), B (British, Australian, German), D (Danish, Finnish). **Group C is absent** — see the identity note below.
+- **Search languages used**: English (lamb rump, roast lamb rump, lamb chump), Danish (lammeculotte, lammeculotte ovn, kernetemperatur), German (Lammhüfte, Lammhüfte Braten Kerntemperatur), Japanese (ラムランプ レシピ 焼き方 温度, ラム肉ランプ ロースト), Swedish (lammrumstek, lammrostbiff, lammstek ugn), Finnish (karitsan paahtopaisti, paahtopaisti sisälämpötila, lampaan paahtopaisti uuni), Turkish (kuzu külbastı, kuzu but fırın), Chinese (烤羊腿 温度), Arabic (فخذ الخروف). Each query was run in the language the tradition publishes in, and only pages written in that language were stored.
+- **Traditions checked for a third pair (2026-12-06)**: the point of this pass was to test the cut's structural claim rather than repeat it. **Finnish gave a pair** (the card above). **Swedish** — Coop's four lammrostbiff cards (55, 57 and 58 °C pulls, 5–10 min rests, no served figure), Svenskt Kött, Gårdssällskapet, Scan and Smak av Gotland (57/65/75 °C inner targets plus a rest, one figure each), Köket.se's Easter-lamb guide (120 °C to 58 °C, then "temperaturen stiger ytterligare en smula" with no number) and Norrmejerier's table (a general 2–5 °C rise for small pieces, not this cut) — **no pair**. **Norwegian** — Matprat's lammestek pages give *ferdig tilberedt* temperatures (65/70/75 °C) plus a 15-minute rest and Godt.no's chefs take the joint out "rundt 55 grader" because it carries on, but neither states a served number for this cut — **no pair**. **British** — the Organic Butchery card (55 °C, foil rest) and Thermapen's Kenny Tutt card (rare 52 / medium 60 targets) state one figure each; **no pair**. **German** — LivingBBQ's fire-plate Lammhüfte (55 °C core, 5 min rest), mein-rezept-der-woche (58 °C), Oberpfalz Beef's guidance (54–58 °C) and kochen-mit-genuss's table (58/60/70 °C) — **no pair**. **American** — Caro Jensen and Foodtalk state doneness ranges with no served figure; the American Lamb Board publishes a pull→final table (135 → 145 °F) but for lamb cuts generally and not for a rump, so it cannot be stored as a source for this cut. **No pair**. The structural conclusion therefore stands, but it is now a tested conclusion with one exception recorded rather than a repeated assumption.
 - **Identity note (why Group C is empty here)**: the rump exists as a separate retail cut in British, Australasian, Danish, German and Japanese butchery. In the Turkish, Arabic, Persian and North African traditions the same region is not separated — the leg (*but*, *fakhdh*, *rân*) is cut whole or into slices. Turkish *külbastı*, the nearest grilled equivalent, is explicitly cut from *kuzu but* (the leg) and is a dish name rather than a cut, so it was not stored as a source for this cut; it is recorded as a comparator in `lamb_rump.md`. No Group C recipe for a separately butchered lamb rump was found in-language.
 - **Pages fetched and rejected**: `https://www.seriouseats.com` (HTTP 402), `https://www.ica.se` (HTTP 403), `https://www.maangchi.com` (HTTP 403); Babylonstoren's South African lamb-rump product page returned HTTP 200 but its cooking instructions are rendered client-side and were not readable, so they were not used.

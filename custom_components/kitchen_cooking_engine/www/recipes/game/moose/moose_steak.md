@@ -95,7 +95,7 @@ mitten av den tjockaste muskeldelen, aldrig i ben eller fettkappa.
 ## Prominent recipes
 
 ### Grillad älgbiff med rödvinssås (Swedish, Anders Johansson / Feeders)
-**Source**: feeders.se; https://feeders.se/2021/05/25/grillad-algbiff-med-fantastisk-rodvinssas (fetched 2026-12-05) · **Serves** 4
+**Source**: feeders.se; https://feeders.se/2021/05/25/grillad-algbiff-med-fantastisk-rodvinssas (fetched 2026-12-05) · **Serves** not stated by source (600–800 g of steak)
 Moose calf backstrap in 3–4 cm slices grilled over charcoal or gas to **55 °C** inside the author's own
 55–60 °C band, brushed with butter and wrapped in foil the moment it comes off — the Swedish grill
 reading, and the cut's most common published form. The source gives no grilling time, only the core.
@@ -107,8 +107,8 @@ medium, 65 °C well done — and rested 10 — the oven version, where the fille
 with a compound butter rather than with time. No roasting time is given, only the core.
 
 ### Elgbiff med bacon (Norwegian, MatPrat)
-**Source**: matprat.no; https://www.matprat.no/oppskrifter/gjester/elgbiff-med-bacon (fetched 2026-12-05) · **Serves** 4
-Moose tenderloin steaks pan-fried 20 minutes with bacon — the Norwegian information office's own card,
+**Source**: matprat.no; https://www.matprat.no/oppskrifter/gjester/elgbiff-med-bacon (fetched 2026-12-05) · **Serves** not stated by source (about 800 g of tenderloin)
+Moose tenderloin steaks pan-fried for 20–40 minutes with bacon — the Norwegian information office's own card,
 and the one that adds fat from outside instead of trusting the cut's own.
 
 ### Elgbiff sous vide (Norwegian, Njål Andersen / CremaCafe)
@@ -264,5 +264,31 @@ does not search it again for `moose_steak`.
 Two searches were closed for **this** cut and should not be repeated: a third moose sous-vide source
 (three sessions, Swedish/Norwegian/Finnish/German/Russian/English, none exists — every further hit cooks
 a roast), and a moose source stating both a pull and a served figure (one found, Gladkokken; no second).
+
+### State of the cut — certified 2026-12-06
+
+Five leaves, five traditions at or above the floor, and **nothing left that a search can fix**. Five
+sessions have now covered this cut: four hunted sources and one repaired what the hunting had got wrong,
+and this pass re-fetched all twenty-one cited pages and corrected the last drifts it found (six cards
+whose servings or times the sources do not state, an American comparator whose substitution list had been
+extended with species the page never names, a Finnish card attributed to the wrong byline, a sous-vide
+card cooking for two hours that this file had recorded as one, and an arithmetic slip in the pan-sear
+profile where a 52 °C pull plus 3 °C of carryover was called "medium" when the file's own band makes it
+medium-rare). What remains is structural, and it is written down here so it is not searched again:
+
+- **Consensus cannot open from this corpus.** The analysis gate wants three sources per leaf that state
+  both a pull and a served figure. The cut holds exactly one — Gladkokken, 55 → 56 °C — and the two
+  Nordic traditions that publish this cut publish it by eye, by beading juice and by the clock. A
+  percentage over sources that never measure cannot be manufactured, and the four `## Temperature
+  evidence` sections are the honest record of that.
+- **Groups A and C are empty by fact.** Japanese, Chinese and Korean searches return venison (鹿肉), not
+  moose, and no Group C cuisine cooks *Alces alces*. The rows stay empty and marked as searched.
+- **The smoker leaf is a partial by evidence**, and the three roast-shaped smoked recipes it logged are
+  the sibling cut's collection, not this one's.
+
+**So the next pass should not open this cut again.** The value in `game/moose/` now sits in two other
+files: `moose_roast-smoker.md`, which is still a stub while three fully read sources wait for it, and the
+ground-moose leaves. A sixth pass over `moose_steak.md` would repeat the searches listed above and add
+nothing but words.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

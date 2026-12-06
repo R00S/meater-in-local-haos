@@ -66,7 +66,7 @@ sätts i mitten av den tjockaste muskeldelen.
 
 ### 1. Smoked Elk Backstrap (American, Matt Burgess / The Dude Blog)
 **Inspired by**: Matt Burgess, The Dude Blog; https://thedudeblog.com/smoked-elk (fetched 2026-12-05, HTTP 200). *Elk is a named comparator; the source's cut is the backstrap, the same muscle as moose ytterfilé.*
-**Serves**: 8–10 · **Prep**: 20 min · **Cook**: about 2 h 30 min · **Rest**: 15 min
+**Serves**: 10 (the source's stated yield) · **Prep**: 10 min · **Cook**: about 2 h 30 min · **Rest**: 15 min
 
 **Ingredients**
 - 5 lb (2.3 kg) elk backstrap (or tenderloin, or steak)
@@ -88,7 +88,7 @@ sätts i mitten av den tjockaste muskeldelen.
 5. **Pull at 54 °C (130 °F)**. The source reports about 2.5 hours to reach it.
 6. Wrap the meat in aluminium foil and rest 15 minutes; the source says this gives "a nice medium temperature".
 
-*Final serving temperature: **not stated by source** (the source describes the rested result as medium).*
+*Final serving temperature: **not stated by source** — the source calls the rested result "a nice medium temperature" in its text and "a medium-rare temperature" in its recipe card, and states no figure.*
 
 ---
 

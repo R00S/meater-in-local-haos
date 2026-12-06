@@ -35,7 +35,7 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 1318
+improvement_potential: 1286
 cooking_methods_researched: 1
 quality_assessed: 2026-11-01
 rest_time_min: 0
@@ -103,15 +103,30 @@ same coals — the only British source in the tree that smokes this species.
 - [Pan Fry](./grayling-pan_fry.md) — 6 fetched sources from **five** distinct traditions (Austrian ×2, Czech, Swedish, Russian, Polish = Groups B and D); no source states a pull temperature; the Polish source states neither timings nor quantities.
 - [Grill](./grayling-grill.md) — 4 fetched sources in four traditions (UK, Swedish, Czech, Hungarian); no stated pull temperatures, so the collection gate is met and the analysis gate is not.
 - [Smoker](./grayling-smoker.md) — 2 fetched sources (UK Group B, numeric 55 °C core; RU Group D, non-numeric).
-- [Oven Bake](./grayling-oven_bake.md) — 5 fetched sources from four distinct traditions (Czech, English, Swedish, Russian = Groups B and D); oven settings and times only, no internal target.
+- [Oven Bake](./grayling-oven_bake.md) — 5 fetched sources with a repeated Swedish one (two Pelles Fiske cards), so four distinct traditions (Czech, English, Swedish, Russian = Groups B and D); oven settings and times only, no internal target.
 - [Boil](./grayling-boil.md) — 4 fetched sources on three traditions (Swedish ×2, Norwegian, Russian); two state a duration, none states an internal target.
-- [Poach](./grayling-poach.md) — 4 fetched sources on three traditions (Swedish ×2, Norwegian, French); the French card is a restaurant poach in a fir bouillon and the cut's only professional-kitchen source; one states 55 °C, the other three are qualitative.
+- [Poach](./grayling-poach.md) — 4 fetched sources in **four** traditions (Swedish, Norwegian, French, German), no tradition repeated; the French card is a restaurant poach in a fir bouillon, the German one a reference-work description of a whole fish in salt-lemon liquid with a 12–20-minute range; one states 55 °C, the other three are qualitative.
 
-All six declared methods have a leaf file. `pan_fry` meets the count (six sources) but not the
-no-two-sources-from-one-tradition rule, because two of its six are Austrian; `oven_bake` and — since
-2026-12-07, when the Hungarian foil recipe arrived — `grill` meet both. `boil` and, since the French
-chef card arrived on 2026-12-07, `poach` meet the 4–6-source count and sit on three traditions each;
-`smoker` is still two sources. Those four keep their explicit partial-research marker. Groups A and C remain absent from the whole cut — a finding with in-language searches behind it in
+All six declared methods have a leaf file. **`grill` alone meets both collection rules** — four sources,
+four traditions, no repetition. `poach` met them on 2026-12-07's second pass, when the German reference
+work arrived and the duplicated Swedish court-bouillon was returned to `grayling-boil.md`, where it was
+first banked; `smoker` still has two sources and `oven_bake` five sources across four traditions with a
+repeated Swedish one; `pan_fry` meets the count with a repeated Austrian source; `boil` meets the count
+with a repeated Swedish one. Those four keep their explicit partial-research marker.
+
+**Repeated traditions inside one leaf — a finding from the 2026-12-07 audit.** `RECIPE_COLLECTION_TOR.md`
+lists "two sources from the same culinary tradition in one leaf" as a forbidden pattern, and an earlier
+pass checked only the *number* of distinct traditions, not whether one of them appeared twice. Counted
+honestly the cut fails that rule in four of six leaves: `pan_fry` (Austrian ×2 — Angeln.at and Bobby
+Bräuer), `oven_bake` (Swedish ×2 — both Pelles Fiske cards), `boil` (Swedish ×2 — Pelles *kokt harr* and
+Sjöstrand's court-bouillon) and, until this pass, `poach`. Only `grill` (UK, Swedish, Czech, Hungarian)
+and now `poach` (Swedish, Norwegian, French, German) are clean. The duplication is a property of the
+corpus, not of carelessness: the Swedish material on this fish is written by Pelles Fiske, Sjöstrand and
+Köket.se, and each of them has several cards. What is owed to the next pass is a decision made centrally
+— either a distinct-tradition replacement for the second Swedish or Austrian card in each of those three
+leaves, or an explicit wall exception.
+
+Groups A and C remain absent from the whole cut — a finding with in-language searches behind it in
 every leaf, now recorded in each leaf's search log.
 
 The four leaves that hold no served-temperature figure now title their analysis section
@@ -167,7 +182,7 @@ So no new method slug is introduced in this pass, and no method leaf was added.
 
 ## Improvement potential
 
-1318
+1286
 
 | Row | Applied | Deduction |
 |---|---|---|
@@ -177,12 +192,12 @@ So no new method slug is introduced in this pass, and no method leaf was added.
 | Recipes in the cut file | 4 human-created recipes | 4 × 64 = 256 |
 | Culinary groups in the cut file | B, D | 2 × 32 = 64 |
 | Recipes in the leaves | pan_fry 6 (tiered: 4 full, 2 half) 160 · oven_bake 5 (4 full, 1 half) 144 · grill 4 · boil 4 · poach 4 · smoker 2 | 752 |
-| Culinary groups per leaf | pan_fry 2 · oven_bake 2 · grill 2 · boil 1 · poach 1 · smoker 2 | 10 × 32 = 320 |
+| Culinary groups per leaf | pan_fry 2 · oven_bake 2 · grill 2 · boil 1 · poach 2 · smoker 2 | 11 × 32 = 352 |
 | Preferred temperatures for the cut | 55 °C, the endpoint the poach and smoker sources state, against a 63 °C safe line | 64 |
 | Safe temperatures | `usda_safe_c` 63, discussed in the smoker leaf | 32 |
 | Behaviour and fat-render reasoning for the cut | English and Swedish profiles reason across temperatures | 192 |
-| **Total** | | **2 032** |
-| **Reading** | 3350 − 2 032 | **1 318** |
+| **Total** | | **2 064** |
+| **Reading** | 3350 − 2 064 | **1 286** |
 
 The leaf recipe row is tiered because this is a fish and the threshold is 4: pan_fry's six recipes take
 four at the full 32 and two at half, and oven_bake's five take four and one. Every other leaf sits at or
@@ -190,7 +205,21 @@ inside the threshold.
 
 The `improvement_potential` field in the frontmatter is set by the coordinating pass, not by the leaf
 work; the table above is the arithmetic for the file as it now stands, with `grill` at four recipes and
-`poach` at four since 2026-12-07.
+`poach` at four since 2026-12-07. The group row for `poach` read 1 until the 2026-12-07 audit corrected
+it: the French card put the leaf in Group B as well as Group D the moment it arrived, and 32 points had
+never been deducted for it.
+
+**What moved on 2026-12-07 (second pass) — and what the audit found.** `poach` reached a fourth
+tradition: Lebensmittellexikon.de's *Äsche* entry, which quotes Teubner et al.'s *Seafood* (1998) and
+describes the whole fish in a hot salt-lemon liquid for **12–20 minutes**, the fond mounted with anchovy
+butter and sour cream. It is a reference-work description rather than a kitchen card — no quantities, no
+steps — and the leaf says so in the entry itself. In exchange the duplicated Swedish court-bouillon was
+returned to `grayling-boil.md`, so the leaf is now inside the one-source-per-tradition rule. The audit
+also found the group arithmetic stale (the French card had already moved `poach` into a second group,
+worth 32 points that were never deducted — the table above now shows 2 064 and a reading of 1 286) and
+the repeated-tradition rule broken in four leaves, which is written out above. Nothing was invented to
+fill a gap: the Austrian *Pochierte Äsche* on ichkoche.at was found, read and deliberately not banked
+because it is a community-portal card with no quantities, no time and no temperature.
 
 **What moved on 2026-12-07.** `poach` gained the French chef card — Francis Delmas of L'Ander, fillets
 rolled around a fir branch and poached in a fir bouillon, two minutes a face — which is the leaf's
@@ -207,7 +236,7 @@ entry is Bobby Bräuer's Austrian page.
 
 ### Improvement priorities
 
-1. **`smoker` is the only leaf below the source floor** (2 sources) and needs two traditions it does not hold; `poach`, `boil` and `pan_fry` have the count and are each one tradition short, which is the same wall seen from the other side. `grill` reached four traditions on 2026-12-07 with the Hungarian foil recipe and `oven_bake` already holds four, so adding to those first buys the least.
+1. **`smoker` is the only leaf below the source floor** (2 sources) and needs two traditions it does not hold. `boil` and `pan_fry` have the count but repeat one tradition, which is the same wall seen from the other side: what each needs is not another card but a card from a tradition it does not already hold — Croatian, Polish or Hungarian for `pan_fry`, Danish or German for `boil`. `poach` closed both rules on 2026-12-07; `grill` had already closed them, so adding there buys the least.
 2. **`grayling-pan_fry.md` holds two Austrian sources** (Angeln.at and Bobby Bräuer's 7hauben) — an
    earlier priority line said Swedish, which was wrong. Replace one with a distinct tradition, or add a
    seventh source from a new one; the count gate is met and the diversity gate is not.

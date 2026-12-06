@@ -16,6 +16,7 @@ methods:
 - oven_broil
 - slow_cooker
 - smoker
+- pressure_cooker
 doneness:
 - name: pulled
   target_c: 93
@@ -26,7 +27,7 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 1287
+improvement_potential: 1103
 cooking_methods_researched: 1
 quality_assessed: 2026-11-01
 rest_time_min: 10
@@ -56,6 +57,24 @@ Revbensstek är de köttiga revbenen från nöt, skurna ur den nedre delen av re
 | Oven broil | [short_ribs-oven_broil.md](./short_ribs-oven_broil.md) | ⚠️ Partial — 3 sources (A: Chinese, Korean; B: American), **distinct-tradition gate not met**, no source states an internal temperature (2026-11-01) |
 | Slow cooker | [short_ribs-slow_cooker.md](./short_ribs-slow_cooker.md) | ✅ Collection gate met — 5 sources (A ×2, B, C, D), no source states an internal temperature (2026-11-01) |
 | Smoker | [short_ribs-smoker.md](./short_ribs-smoker.md) | ⚠️ Partial — 5 recipes (B/B/C/D), Group A missing, 3 numeric endpoints (2026-11-01) |
+| Pressure cooker | [short_ribs-pressure_cooker.md](./short_ribs-pressure_cooker.md) | ⚠️ Partial — 4 recipes (A ×2, B, D), Group C missing, no source states an internal temperature (2026-12-06) |
+
+## Names for this cut in other languages — reference index
+
+Every name below comes from a source fetched for this cut, and the status says what that source's cutting
+lines do. It is the search key for the next pass, not a glossary.
+
+| Group | Language / region | Name | What the source says it is | Status |
+|---|---|---|---|---|
+| A | Korean | 소갈비 (*sogalbi*) and 찜갈비 (*jjimgalbi*) | 10000recipe 7058481 lists 소갈비 찜용, "beef ribs for braising", as the ingredient for pressure-cooked 갈비찜 (fetched 2026-12-06) | this cut |
+| A | Japanese | 牛バラ肉 (*gyū-bara-niku*) | Just One Cookbook titles its pressure-cooker recipe 牛バラ肉と大根煮 and uses "boneless beef short ribs" in the ingredient list (fetched 2026-12-06) | named comparator — the source uses the brisket-belly band for a boneless rib, not the English-cut rib on the bone |
+| A | Chinese | 牛肋排 (*niú lèi pái*) | 下厨房 107212755 is titled 高压锅炖牛肋排 and 下厨房 102899131 glosses 牛肋排 as "Beef Short Ribs", noting that sliced it is 牛仔骨 (fetched 2026-12-06) | this cut |
+| D | Polish | żeberka wołowe | Smaker.pl's title is Żeberka wołowe z warzywami z szybkowaru; four bone-in pieces of 900 g in total for 3–4 people (fetched 2026-12-06) | this cut |
+
+Two cautions belong with the table. The Japanese term is the one Japanese cooks use for the boneless rib sold
+as 牛バラ肉, and the leaf records that source's own substitution note rather than claiming the term names the
+English-cut rib on the bone. The Chinese 牛仔骨 is the flanken/LA slice — the same animal region cut across the
+bones — and the leaf does not treat it as the braising format.
 
 ## Improvement potential
 
@@ -87,8 +106,21 @@ Every count stays inside the threshold of 8, so no tiering applies anywhere in t
 
 **Where the remaining 1287 sits.** Three leaves are one gate away rather than many: `smoker` needs a Group A record, `oven_roast` needs a non-American Group B tradition or a Group C one, and `oven_broil` holds only three sources in total. None of the three can reach their gates by adding more of what they already have.
 
+**2026-12-06 — a sixth method was registered and its leaf written.** Research found short ribs cooked under
+pressure in four traditions, so `pressure_cooker` joined `methods:` and `short_ribs-pressure_cooker.md` was
+written from Mike Vrobel (US), 만개의레시피 (Korean), Just One Cookbook (Japanese) and Smaker.pl (Polish). It
+meets the 4–6-source count, carries three culinary groups and is marked partial for one named reason: Group C
+is still missing, after Turkish *düdüklü tencerede kaburga* and Arabic *ضلوع بقري قدر الضغط* both returned no
+recipe page. Not one of the four sources states an internal temperature — the pot is sealed for the whole cook —
+and the leaf records that absence instead of inventing a band. Sous-vide short ribs were also found and cited
+(Keller 62 °C/48 h and 79 °C/24 h, ATK 71 °C/20–24 h) but not written in this pass; that is the next leaf owed.
+
 ### Improvement priorities
 
+0. **`sous_vide` leaf** — the method is live in the tree and short ribs are one of its standard uses; two
+   reputable numeric records were fetched today (Keller's 62 °C/48 h and 79 °C/24 h pair, America's Test
+   Kitchen's 71 °C for 20–24 h), so the leaf can be written from evidence already in hand rather than from a
+   new search. This is now the cheapest unfinished leaf in the cut.
 1. **`oven_broil` coverage** — three sources across two groups remains the thinnest leaf in the cut, and it is now the only one that cannot reach four groups by adding a single record: it needs both a second Group B tradition and a Group C one. The Chinese and Korean records are both Group A.
 2. **Group A for `smoker`** — still absent, and this is now the leaf's only gate: it holds five sources, three groups and three numeric endpoints, so one East Asian record closes it. 만개의레시피 and similar Korean recipe sites remain the place to look; the existing negative is a search result, not a wall.
 3. **`oven_roast` needs a tradition it does not have** — six sources now, with the Japanese record written in on 2026-11-01, but the two American records are one tradition counted twice. A Chinese oven rib would clear the distinct-tradition gate; a seventh Group B record would not.

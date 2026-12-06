@@ -115,6 +115,34 @@ written about: angling magazines, club publications and regional food archives.
   and in no other language found. The leaf stays a documented two-source partial, and the honest next
   step is not another search but a Scandinavian box-smoker manual in print.
 
+### Collection status and search log (2026-12-07, second pass — the box-smoker manuals)
+
+This pass went at the practice rather than the recipe sites: the manuals and field guides for the
+stovetop box smoker the cut overview names, plus the question of whether smoked grayling is a product
+anyone actually sells.
+
+- **Swedish box-smoker material, no species:** Svenskt Fiske, *Varmröka fisk, enkelt och gott* —
+  https://svensktfiske.se/varmroka-fisk-enkelt-och-gott (fetched 2026-12-07) — gives 60–80 °C and about
+  ten minutes in a *röklåda* and names no fish; Receptfavoriter's *Hemrökt fisk* —
+  https://receptfavoriter.se/recept/hemroekt-fisk.html — lists what is good to smoke as salmon, trout,
+  mackerel, fat herring, perch, pike, zander, cod, prawns and flounder, and **not** harr; the ABU-style
+  box-smoker manual that turns up in the same searches gives 30–40 minutes for trout and perch and
+  12–15 for herring, judged by the dorsal fin, and names no grayling.
+- **Finnish, the closest thing yet:** Ravintola Backas publishes a *Savuharjusmousse* —
+  https://ravintolabackas.fi/wp-content/uploads/2021/01/Savuharjusmousse.pdf (fetched 2026-12-07) —
+  whose first ingredient is one whole *savuharjus*, a hot-smoked grayling, skinned and boned into a
+  mousse with sour cream, dill and chives. It proves hot-smoked grayling is a real Finnish product sold
+  to kitchens, and it is **not banked**: it is a dish made from a fish somebody else smoked, with no
+  brine, no wood, no time and no temperature.
+- **German and Austrian angling retail, no species:** Fisherman's Partner's *Forellen heiß räuchern*,
+  Axtschlag's *So geht Räuchern* (trout, char, salmon trout, eel) and BLINKER's four-step guide — all
+  fetched 2026-12-07 — smoke trout and char and never name Äsche, which is the same result the angling
+  press gave in the previous pass.
+- **Conclusion unchanged:** two sources, eight languages, four passes. The lead that would move this
+  leaf is a Scandinavian box-smoker manual **in print** (the ABU-rök booklet or a Swedish/Finnish
+  smoking handbook), not another web search — the web material demonstrably smokes trout, char, perch,
+  whitefish and herring, and the one culture that publishes a grayling smoking recipe is Russian.
+
 ### Collection status and search log (2026-11-01)
 
 - **Have:** 2 fetched sources — UK (chef, numeric 55 °C) and Russia (field account, non-numeric). Numeric: 1. Both collection and analysis gates remain open; the leaf needs four to six sources and three numeric ones.

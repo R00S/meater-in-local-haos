@@ -68,7 +68,7 @@ eftersom köttet kommer uppvärmt och stekningen bara hettar ytan. Sonden behöv
 
 ### 1. Elgbiff og stek sous vide (Norwegian, Njål Andersen / CremaCafe)
 **Inspired by**: Njål Andersen, "Elgbiff og stek sous vide: Optimale temperaturer og tider", CremaCafe; https://www.cremacafe.no/elg/elg-biff-stek-sous-vide (fetched 2026-12-06, HTTP 200). *This is the leaf's only source that cooks the cut itself: the author cooks `ytrefilet` of moose as `elgbiff` and also a `stek`, and gives a temperature table he credits to Modernist Cuisine.*
-**Serves**: not stated by source · **Prep**: 10 min · **Cook**: 90 min at the steak temperatures (the roast runs 12–18 h) · **Rest**: not stated
+**Serves**: not stated by source · **Prep**: not stated · **Cook**: 90 min at the steak temperatures (the roast runs 12–18 h) · **Rest**: not stated
 
 **Ingredients**
 - Moose steak (*ytrefilet av elg*) or moose roast (*elgstek*)
@@ -81,8 +81,10 @@ eftersom köttet kommer uppvärmt och stekningen bara hettar ytan. Sonden behöv
 2. Cook in the water bath at the temperature for the doneness wanted. The source's table for the outer fillet: **52 °C rare, 54 °C medium rare, 58 °C pink, 60 °C medium**, with **90 minutes** given as the time for the higher end.
 3. Take the meat out of the bag, dry it thoroughly, and sear it **20 seconds per side** on high heat for a crust.
 4. **Pull temperature: not stated by source** — the bath temperature *is* the target, and the source gives no separate core figure.
-5. Make the sauce from the bag juices, stock, wine, chocolate and cream, and serve with potatoes or vegetables. Final serving temperature: **not stated by source**.
+5. Make the sauce from the bag juices, stock, wine, chocolate and cream, and serve with potatoes or vegetables.
 6. *The author's own note from a later cook:* a piece from the thick end of the tenderloin was excellent at 58 °C while the thin `filet mignon` end went grey at the same setting — "adjust the temperature for the different parts of the tenderloin".
+
+*Final serving temperature: **not stated by source**.*
 
 ---
 
@@ -104,13 +106,15 @@ eftersom köttet kommer uppvärmt och stekningen bara hettar ytan. Sonden behöv
 2. Cook 2 to 3½ hours — the source's table for a 6- to 8-inch backstrap.
 3. Heat a grill, flat top or cast-iron pan to **600 °F**, pat the meat dry, oil it lightly and sear **1 minute per side**.
 4. **Pull temperature: not stated by source** — the bath is the control; the source gives no separate core reading.
-5. Rest uncovered 10–15 minutes before carving. Final serving temperature: **not stated by source**.
+5. Rest uncovered 10–15 minutes before carving and serve.
+
+*Final serving temperature: **not stated by source**.*
 
 ---
 
 ### 3. Sous Vide Elk Backstrap with Morels and Broccolini (American, Anova Culinary)
 **Inspired by**: Anova Culinary recipe library (credited to the Huckberry Journal); https://recipes.anovaculinary.com/recipe/sous-vide-elk-backstrap-with-morels-and-broccolini (read 2026-12-06, HTTP 200). *Named comparator: elk backstrap.*
-**Serves**: 8 · **Prep**: 15 min · **Cook**: about 1 h · **Rest**: not stated
+**Serves**: 8 · **Prep**: 30 min · **Cook**: 2 h (the source's own time) · **Rest**: not stated
 
 **Ingredients**
 - 2–3 lb elk backstrap
@@ -123,14 +127,16 @@ eftersom köttet kommer uppvärmt och stekningen bara hettar ytan. Sonden behöv
 **Method**
 1. Set the bath to **130 °F (54 °C)**.
 2. Beat the butter with the parsley and dill, seal the seasoned backstrap with the compound butter and the herb sprigs.
-3. Cook about one hour, then pat dry and sear in a ripping-hot cast iron with the bag butter — "don't exceed 1 minute on each side".
-4. **Pull temperature: not stated by source.** Final serving temperature: **not stated by source**.
+3. Cook **2 hours**, then pat dry and sear in a ripping-hot cast iron with the bag butter — "don't exceed 1 minute on each side".
+4. **Pull temperature: not stated by source** — the 54 °C bath is the control and the source gives no separate core reading.
+
+*Final serving temperature: **not stated by source**.*
 
 ---
 
 ### 4. Elk Backstrap Sous Vide with Creamy Horseradish Sauce (American, Realtree)
 **Inspired by**: Realtree, "Timber 2 Table" wild-game recipes; https://realtree.com/timber-2-table-wild-game-recipes/elk-backstrap-sous-vide-with-creamy-horseradish-sauce (read 2026-12-06, HTTP 200). *Named comparator: elk backstrap; the source is explicit that the bath sets the finished doneness.*
-**Serves**: not stated · **Prep**: 10 min · **Cook**: 2 h · **Rest**: not stated
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 2 h · **Rest**: not stated
 
 **Ingredients**
 - Elk backstrap steaks
@@ -141,8 +147,10 @@ eftersom köttet kommer uppvärmt och stekningen bara hettar ytan. Sonden behöv
 **Method**
 1. Season the steaks, top each with butter and rosemary, and vacuum-seal.
 2. Set the bath for the doneness wanted — the source's own scale: **125 °F rare, 130–135 °F medium rare, 135–140 °F medium** — and cook **2 hours**.
-3. Pat dry and sear in a cast-iron pan over high heat.
-4. **Pull temperature: not stated by source** — "the meat will be cooked to that exact temperature, all the way through". Final serving temperature: **not stated by source**.
+3. Pat dry and sear in a cast-iron pan over high heat — the source gives **20 seconds per side**, just enough for a crust.
+4. **Pull temperature: not stated by source** — "the meat will be cooked to that exact temperature, all the way through".
+
+*Final serving temperature: **not stated by source**.*
 
 ---
 
@@ -166,7 +174,9 @@ eftersom köttet kommer uppvärmt och stekningen bara hettar ytan. Sonden behöv
 4. Heat a generous knob of butter in a cast-iron pan, add the herbs, and take them out once they begin to brown; then sear the meat **quickly** on the surfaces in the herb butter.
 5. No probe goes into a sealed bag: the circulator temperature is the cook target, and the surface is what gets checked after the sear.
 6. **Pull temperature: not stated by source** — the bath temperature is the target and the source gives no separate core figure.
-7. Wrap the fillet in foil for **10 minutes**, then cut it into steaks. Final serving temperature: **not stated by source**.
+7. Wrap the fillet in foil for **10 minutes**, then cut it into steaks.
+
+*Final serving temperature: **not stated by source**.*
 
 ---
 
@@ -183,7 +193,7 @@ than a measurement of the meat — so `## Temperature consensus` is not opened.
 | CremaCafe (moose) | Norwegian (D) | 52 / 54 / 58 / 60 °C by doneness | 90 min | 20 s per side | not stated |
 | Kettunet (moose) | Finnish (D) | 56 °C | about 2 h | quick sear in herb butter | not stated |
 | Field & Stream (venison) | American (B) | 115 °F (46 °C) | 2–3½ h | 1 min per side at 600 °F | not stated |
-| Anova (elk) | American (B) | 130 °F (54 °C) | about 1 h | 1 min per side | not stated |
+| Anova (elk) | American (B) | 130 °F (54 °C) | 2 h | 1 min per side | not stated |
 | Realtree (elk) | American (B) | 125–140 °F (52–60 °C) | 2 h | hot cast iron | not stated |
 
 The two sources written for this animal disagree by four degrees and both land inside the cut's own
@@ -191,8 +201,8 @@ bands: the Norwegian table's four levels run 52 °C (`rare` to the top of `mediu
 (`medium`), while the Finnish cook sets the bath at a single 56 °C and gives about two hours for it —
 which is `medium` to the top of `medium_rare`. The Norwegian's 90 minutes and the Finn's two hours are
 not a disagreement about doneness so much as about the size of the piece. The American
-comparators cluster lower and shorter (46 °C for two to three hours is a venison convention, and the
-two elk recipes sit at 54 °C for one to two hours), which is what a different species with a different
+comparators cluster lower and longer (46 °C for two to three hours is a venison convention, and the
+two elk recipes sit at 54 °C for two hours), which is what a different species with a different
 fat content and a different safety framing produces. The disagreement is real and is not averaged
 here.
 

@@ -58,7 +58,7 @@ den tjockaste muskeldelen, aldrig i fettkappa eller ben.
 
 ### 1. Grillad älgbiff med rödvinssås (Swedish, Anders Johansson / Feeders)
 **Inspired by**: Anders Johansson, Feeders; https://feeders.se/2021/05/25/grillad-algbiff-med-fantastisk-rodvinssas (fetched 2026-12-05, HTTP 200)
-**Serves**: 4 · **Prep**: 10 min · **Cook**: not stated by source — grilled over the coals to the core figure · **Rest**: time not stated, wrapped in foil immediately
+**Serves**: not stated by source (it gives 600–800 g of steak) · **Prep**: not stated · **Cook**: not stated by source — grilled over the coals to the core figure · **Rest**: time not stated, wrapped in foil immediately
 
 **Ingredients**
 - 600–800 g älgbiff (the source used moose calf), cut in 3–4 cm slices
@@ -105,7 +105,7 @@ den tjockaste muskeldelen, aldrig i fettkappa eller ben.
 
 ### 3. Coffee-crusted grilled elk backstrap (American, Jenn Homa / Jenn Danella)
 **Inspired by**: Jenn Homa, JennDanella.com; https://jenndanella.com/coffee-crusted-grilled-elk-backstrap (fetched 2026-12-05, HTTP 200). *Elk (Cervus canadensis) is a named comparator, not moose.*
-**Serves**: 4 · **Prep**: 30 min · **Cook**: 8–12 min · **Rest**: 5 min
+**Serves**: not stated by source (1–1.5 lb backstrap) · **Prep**: 30 min at room temperature · **Cook**: not stated by source (4 minutes a side, then flips every 30–60 seconds) · **Rest**: 5 min
 
 **Ingredients**
 - 1–1.5 lb (450–680 g) elk backstrap
