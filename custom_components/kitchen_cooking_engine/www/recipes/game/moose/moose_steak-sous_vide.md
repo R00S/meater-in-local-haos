@@ -247,6 +247,15 @@ the numbers, and the two written for moose come from one Norwegian and one Finni
   (hirven sisäfilee 56 °C / 1 h, hirven ulkofilee 58 °C / 1.5 h) was found and is **not cited**: it is
   a temperature table with no recipe, which the collection rules exclude. It does corroborate the
   Finnish 56 °C the leaf now holds.
+- **Third pass, 2026-12-06 — the third moose source was searched again and not found.** Swedish
+  (`älgbiff sous vide temperatur`, `älgbiff vattenbad recept`), Norwegian (`elgbiff sous vide grader`),
+  Finnish (`hirven sisäfile sous vide aika`) and Danish (`elgkød sous vide`) produced: matly.no and
+  sousvide-guiden.se temperature **tables** (sousvide-guiden gives älg at 56–64 °C for 6–12 h, and
+  matly gives hjort/elg medium-rare at 53–58 °C) — both are reference charts with no recipe, which the
+  collection rules exclude, exactly as the Finnish equipment leaflet was excluded last pass; kaptenmat.se's
+  *Biff Rydberg på älg*, which dices the meat and pan-fries it; and feeders.se's *Tjälknöl på älg*, which
+  is a **roast** at 63 °C. Two sessions of search have now produced two moose sources and no third, so
+  the three named comparators stay and the leaf keeps saying what they are.
 - **Culinary groups represented:** B (American comparators) and D (Norwegian, Finnish). **Groups A
   and C are empty**; Japanese and Chinese searches return venison (鹿肉) rather than moose, and no
   Group C cuisine cooks *Alces alces*.

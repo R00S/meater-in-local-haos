@@ -49,7 +49,7 @@ Fläskfilé är en lång, smal muskel längs ländryggen innanför revbenen, ext
 7. Insert MEATER probe. **Pull at 63–65 °C (145–149 °F)**.
 8. Cover with foil; rest **5 minutes**.
 9. Slice tenderloin; serve with the potato and wine pan juices.
-*Final temperature: 65–68 °C (149–154 °F).*
+**Final serving temperature: 65–68 °C (149–154 °F).**.
 
 ---
 
@@ -76,7 +76,7 @@ Fläskfilé är en lång, smal muskel längs ländryggen innanför revbenen, ext
 4. Transfer to oven at **200 °C × 15 minutes**.
 5. Insert MEATER probe. **Pull at 63–65 °C (145–149 °F)**.
 6. Remove string. Finish sauce with cold butter stirred in. Slice; serve.
-*Final temperature: 63–67 °C (145–153 °F).*
+**Final serving temperature: 63–67 °C (145–153 °F).**.
 
 ---
 
@@ -99,7 +99,7 @@ Fläskfilé är en lång, smal muskel längs ländryggen innanför revbenen, ext
 5. Insert MEATER probe. **Pull at 63–65 °C (145–149 °F)**.
 6. Rest **5 minutes** uncovered.
 7. Slice on the diagonal. Serve with grilled potatoes or coleslaw.
-*Final resting temperature: 65–68 °C (149–154 °F).*
+**Final serving temperature: 65–68 °C (149–154 °F).**.
 
 ---
 
@@ -128,7 +128,7 @@ Fläskfilé är en lång, smal muskel längs ländryggen innanför revbenen, ext
 6. Roast at **400 °F (205 °C)** for **13–15 minutes**, turning it over halfway through to ensure even cooking.
 7. Cook until probe reads **145 °F (63 °C)** in the thickest part. Transfer to a cutting board.
 8. Rest **5–10 minutes** before slicing. Serve with roasted potatoes, steamed vegetables, or salad.
-*Final resting temperature: 150–155 °F (65–68 °C).*
+**Final serving temperature: 150–155 °F (65–68 °C).**.
 
 ---
 

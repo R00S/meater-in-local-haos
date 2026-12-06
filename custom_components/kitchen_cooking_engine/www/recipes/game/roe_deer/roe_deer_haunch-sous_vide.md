@@ -93,6 +93,28 @@ detsamma. Siffrorna nedan är därför lika mycket ett mått på ett smalt föns
 
 ---
 
+### 3. Fiona Maclean / London Unattached — Venison Haunch Steak with Truffled Mushrooms, sous-vide (British, haunch steak — named comparator)
+**Inspired by**: Fiona Maclean, "Venison Haunch Steak Recipe with Truffled Mushrooms – sous-vide option", London Unattached, 23 November 2020; https://www.london-unattached.com/steak-recipe-tagliata-balsamico (fetched 2026-12-06, HTTP 200). *The meat is a haunch steak — a portion cut from this leg — and the species is not named beyond "venison", so it is recorded as a named comparator.*
+**Serves**: 2 · **Prep**: 10 min · **Cook**: 1 h in the bath, up to 2 h · **Rest**: 5 min under foil
+
+*The British home-kitchen version, and the only source here that portions the leg before bagging it: two 250 g haunch steaks, thyme, garlic and butter in each bag, 54 °C for an hour, then a minute a side on a griddle.*
+
+**Ingredients**
+- 2 venison haunch steaks, about 250 g each
+- 1 tbsp butter, plus a teaspoon per bag
+- 2 sprigs thyme
+- 2 cloves garlic, peeled and crushed
+- Salt and pepper
+
+**Method**
+1. Set the water bath to 54 °C.
+2. Season each steak, press the thyme and a crushed clove of garlic onto it and seal it in a bag with a teaspoon of butter.
+3. Cook in the bath at least 1 hour and up to 2 hours; the source gives 58 °C instead of 54 °C for a medium result. **Pull at 54 °C (129 °F)** for rare to medium rare — the bath is the target and the bag cannot pass it.
+4. Take the steaks out, drain the juices, and sear on a griddle brushed with butter for a minute a side.
+5. Rest 5 minutes under loose foil. Final serving temperature: **54–60 °C (129–140 °F)** — the source tells the cook to check an internal temperature of 54–60 °C before removing the meat to rest.
+
+---
+
 ## Supporting guidance (not counted as recipes)
 
 - **Weidewild**, "Rehkeule geschmort in Rotwein", gives a sous-vide variant inside its braise recipe:
@@ -107,15 +129,18 @@ detsamma. Siffrorna nedan är därför lika mycket ett mått på ett smalt föns
 
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **2 collected source recipes plus 3 pieces of supporting guidance, all German
-(Group B)**. That is below the 4–6 floor, and the analysis gate is not met: no source states a
-temperature after the finishing sear, so the numeric set is smaller than the three a
-`## Temperature consensus` requires.
+This leaf holds **3 collected source recipes plus 3 pieces of supporting guidance**: two German
+recipes for the haunch itself and one British recipe for haunch steaks, plus the German guidance.
+That meets the 4–6 floor only if the guidance is counted, which it is not, so the leaf stays a
+partial; the diversity row is unmet at two traditions (German, British). The analysis gate is unmet
+for a narrower reason now: one source states a figure after the sear, and it is the British
+comparator, so there is still no roe deer source that states both a pull and a served figure.
 
 | Source | Cut | Bath temperature | Time | Finishing step |
 |---|---|---|---|---|
 | GearTester / Forstmann | whole haunch, on the bone | 59 °C | 9 h | seared over charcoal |
 | Gourmaitres / Lorenz | 800 g boned | 57 °C | 4 h | seared in a pan |
+| London Unattached / Maclean (comparator) | haunch steaks, 250 g each | 54 °C (58 °C for medium) | 1–2 h | griddled a minute a side; **54–60 °C at serving** |
 | Weidewild (guidance) | whole leg | 62 °C | 24 h | browned in a bräter |
 | Gamecooling (table) | boneless leg | 56–58 °C | 4–6 h | — |
 | Wild-Jäger (tip) | leg | 58 °C | 6 h | — |
@@ -155,14 +180,21 @@ to remember to use them.
   found two recipes for the haunch itself (one whole leg, one boned piece) plus three guidance
   sources; that is below the 4–6 floor, so the leaf is registered and labelled rather than padded.
 - **Searched in-language (2026-12-06):** German (`Rehkeule Sous vide Kerntemperatur`, `Rehkeule
-  sous vide 24 Stunden`), Swedish (`sous vide rådjur`), Norwegian (`sous vide rådyr`), Danish
-  (`sous vide rådyr`). The Nordic results were saddle and fillet recipes (Stefan's Gourmet Blog,
-  Bara Riktig Mat), which belong to `roe_deer_saddle`, not to this cut.
+  sous vide 24 Stunden`), Swedish (`sous vide rådjur`, `rådjursstek sous vide`), Norwegian (`sous
+  vide rådyrlår`), Danish (`rådyrkølle sous vide`), French (`gigue de chevreuil sous vide`), Italian
+  (`coscia di capriolo sottovuoto`), Polish (`udziec sarny sous vide`) and Czech (`srnčí kýta sous
+  vide`). The Nordic results were saddle and fillet recipes (Stefan's Gourmet Blog, Bara Riktig Mat),
+  which belong to `roe_deer_saddle`, not to this cut; the French and Italian results were rib and
+  loin recipes; no Polish or Czech haunch sous-vide recipe was found at all.
 - **Fetched and read in full (HTTP 200, 2026-12-06):** geartester.de, gourmaitres.de, weidewild.de,
   gamecooling.com, wild-jaeger.de.
 - **Examined and not used:** altomjagt.dk, which explicitly declines to give a universal sous-vide
   time for this cut and instead points to documented time-and-temperature combinations — useful as a
   caution, cited in the cut file's survey rather than as a recipe.
-- **Numeric sources:** 0 (none states a served temperature). **No `## Temperature consensus` is opened.**
+- **Rebuilt 2026-12-06 (second pass)** from 2 recipes to 3 by adding the British haunch-steak
+  source; the leaf is still a partial because the guidance sources cannot be counted as recipes and
+  the traditions are two.
+- **Numeric sources:** 0 roe deer sources state a served temperature; the British comparator states
+  54–60 °C. **No `## Temperature consensus` is opened.**
 
-> ⚠️ **PARTIAL — 2 SOURCE RECIPES (+3 GUIDANCE), ALL GROUP B; COLLECTION FLOOR NOT MET AND ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ⚠️ **PARTIAL — 3 SOURCE RECIPES (2 DE + 1 UK COMPARATOR) + 3 GUIDANCE; COLLECTION FLOOR UNMET WITHOUT THE GUIDANCE AND DIVERSITY ROW UNMET AT TWO TRADITIONS; ANALYSIS GATE NOT MET.** Verified 2026-12-06.

@@ -14,6 +14,7 @@ methods:
 - braise
 - grill
 - oven_roast
+- slow_cooker
 - smoker
 - sous_vide
 doneness:
@@ -50,8 +51,8 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 1423
-cooking_methods_researched: 1 # Surveyed 2026-12-04 and again 2026-12-06 in German, Austrian, French, Italian, Swedish, Danish, Norwegian, Czech and Polish. Five methods registered with a leaf each (braise, grill, oven_roast, smoker, sous_vide); grill, smoker and sous_vide were searched-and-absent in the first pass and found on the second. Pressure cooker was searched on 2026-12-06 in German, Danish, Norwegian and Swedish and no published recipe for a roe deer haunch was found; it is not registered rather than guessed at.
+improvement_potential: 911
+cooking_methods_researched: 1 # Surveyed 2026-12-04, again 2026-12-06 and a third time the same day in German, Austrian, French, Italian, Swedish, Danish, Norwegian, Finnish, Czech, Polish and English. Six methods registered with a leaf each (braise, grill, oven_roast, slow_cooker, smoker, sous_vide). Slow cooker was recorded as unregistered on 2026-12-06 and registered later the same day when two published German recipes for this cut were found. Pressure cooker was searched again on 2026-12-06 in German, Danish, Norwegian, Swedish and Polish and no published recipe for a roe deer haunch was found; confit was searched in French and German and returned nothing for the haunch. Both stay unregistered rather than guessed at.
 quality_assessed: 2026-12-06
 rest_time_min: 10
 rest_time_max: 20
@@ -162,6 +163,7 @@ the rest produces.
 | Swedish (Finland) | viltstek; rådjursstek i lergryta | Svenska Yle, Tina Nordström — "1.5 kilogram (kg) viltstek", titled *Enbärsmarinerad rådjursstek i lergryta*; https://yle.fi/a/7-557938 |
 | Norwegian | rådyrstek; surret rådyrlår | NJFF (Norges Jeger- og Fiskerforbund) — "1 kg surret rådyrlår" for *Rådyrstek*; https://www.njff.no/mat/radyrstek |
 | Danish | rådyrkølle | Altomjagt.dk — "Rådyrkølle er baglåret fra rådyret", "en kølle med ben på cirka 1,3 kg"; https://altomjagt.dk/opskrifter-og-tilberedning/raadyrkoelle |
+| Polish | udziec sarny; udziec sarni | Jakub Kuroń — "1 udziec z sarny (ok. 1,5–2 kg)", headed *Udziec sarni wędzony*; https://kuron.com.pl/artykuly/przepisy/dziczyzna/udziec-sarni-wedzony |
 | German (Austria) | Rehschlögel; Schale, Frikandeau, Huft | LT1 — "600g Rehschlögel (Schale, Frikandeau oder Huft)", the Austrian name for the haunch and its three boneless muscles; https://www.lt1.at/rezept/rosa-gebratenes-reh-mit-herbstlicher-kuerbis-maroni |
 
 ## Research files by cooking method
@@ -171,8 +173,9 @@ the rest produces.
 | Oven Roast | `roe_deer_haunch-oven_roast.md` | 7 sources, six countries (SE ×2, DE, FR, AT, DK, NO) — collection and diversity rows met, numeric gate open |
 | Braise | `roe_deer_haunch-braise.md` | ✅ Collection gate met — 6 sources (DE, FR, IT, SE, CZ, UK), 0 numeric |
 | Grill | `roe_deer_haunch-grill.md` | 5 sources (AT ×2, DE ×3) — count met, Group B only, 1 numeric |
-| Smoker | `roe_deer_haunch-smoker.md` | ⚠️ Partial — 2 sources (DE ×2), below the collection floor |
-| Sous Vide | `roe_deer_haunch-sous_vide.md` | ⚠️ Partial — 2 source recipes + 3 guidance sources (DE) |
+| Slow Cooker | `roe_deer_haunch-slow_cooker.md` | ⚠️ Partial — 2 sources (DE ×2), below the collection floor and the tradition row |
+| Smoker | `roe_deer_haunch-smoker.md` | 5 sources, four countries (DE ×2, PL, US, CA) — collection and diversity rows met, 2 numeric comparators |
+| Sous Vide | `roe_deer_haunch-sous_vide.md` | ⚠️ Partial — 3 source recipes (DE ×2, UK) + 3 guidance sources |
 
 ## Method survey (2026-12-06)
 
@@ -187,18 +190,28 @@ survey is repeated here rather than left as it stood.
   here — Altomjagt.dk describes the grill method for a rådyrkølle (brown direct, finish indirect,
   measure in several muscles) without publishing figures, so it is cited as the Danish note on the
   method rather than counted as a recipe.
-- **Smoker** has two German sources and no others; the leaf is a partial and says so.
-- **Sous vide** has two German recipes for the haunch itself plus three guidance sources, including
-  Gamecooling's band of 56–58 °C for 4–6 hours. The Nordic sous-vide pages found (Stefan's Gourmet
-  Blog, Bara Riktig Mat) are saddle and fillet recipes and belong to `roe_deer_saddle`.
-- **Pressure cooker** was searched on 2026-12-06 in German (`Rehkeule Schnellkochtopf`), Danish,
-  Norwegian and Swedish and returned no published recipe for this cut; it stays unregistered.
-- **Slow cooker** remains unregistered: no published recipe for this cut was found, and the German
-  75–80 °C overnight oven is the same idea, already in the oven leaf.
+- **Smoker** was a two-source German partial on the first pass and is now five sources across four
+  traditions: the two German ones, a Polish cured-and-cold-smoked haunch (Kuroń) and two North
+  American hot-smoke legs (Food for Hunters, North American Outdoorsman) that are labelled as
+  white-tailed deer comparators because the animal is not roe deer. The leaf now records that these
+  are two different products, not one method with a spread.
+- **Sous vide** has two German recipes for the haunch itself, one British haunch-steak recipe and
+  three German guidance sources, including Gamecooling's band of 56–58 °C for 4–6 hours. The Nordic
+  sous-vide pages found (Stefan's Gourmet Blog, Bara Riktig Mat) are saddle and fillet recipes and
+  belong to `roe_deer_saddle`.
+- **Slow cooker** was recorded as unregistered earlier on 2026-12-06 and is now registered: two
+  published German recipes cook a roe deer haunch in the appliance (kuechenlatein.com, 6 h on LOW;
+  Wildhunter Germany, 10 h on LOW). The Anglophone slow-cooker venison pages were read and rejected
+  because they cook shoulder or neck — Supergolden Bakes says so in its own text — so the leaf is a
+  two-source partial from one tradition and says that too.
+- **Pressure cooker** was searched again on 2026-12-06 in German (`Rehkeule Schnellkochtopf`), Danish,
+  Norwegian, Swedish and Polish and returned no published recipe for this cut; it stays unregistered.
+- **Confit** was searched the same day in French (`confit de chevreuil`) and German
+  (`Rehkeule konfiert`) and returned only braises and civets, no confit of this cut.
 
 ## Improvement potential
 
-1423
+911
 
 ### Improvement priorities
 
@@ -219,6 +232,9 @@ survey is repeated here rather than left as it stood.
    supplies the BfR framing used for game — 70 °C throughout for two minutes — which is now recorded
    in the oven leaf. The cut's own `usda_safe_c` of 63 °C remains the app's convention, not a
    published figure for this species.
-6. **Two leaves are partial and are the next real work here:** the smoker leaf (2 German sources)
-   and the sous-vide leaf (2 recipes plus 3 guidance sources). Both need Nordic or Central European
-   sources to reach the collection floor.
+6. **The partials, after the 2026-12-06 second pass:** the smoker leaf is rebuilt to five sources
+   across four traditions and is no longer a collection partial, though its two numeric comparators
+   are white-tailed deer. The **slow cooker** leaf is the new partial (two German sources, one
+   tradition) and the **sous-vide** leaf is still one (three recipes, two traditions). A Nordic or
+   Central European slow-cooker haunch recipe and a French, Italian or Nordic haunch sous-vide recipe
+   are what would close them, and both were searched without result.

@@ -14,7 +14,9 @@ methods:
 - braise
 - grill
 - oven_roast
+- poach
 - smoker
+- sous_vide
 doneness:
 - name: medium
   target_c: 63
@@ -49,8 +51,8 @@ doneness:
   max_c: 86
   max_f: 187
   usda_safe: true
-improvement_potential: 1414
-cooking_methods_researched: 1 # Surveyed 2026-12-04 and again 2026-12-06 in English, German, Austrian, Swedish, Danish, French, Italian, Greek, Czech, Hungarian and Finnish. Leaves: braise, oven_roast, smoker (2026-12-06) and grill (2026-12-06). Pan sear belongs to the breast cut and confit to pheasant_leg, which was split out of this one. Searched and not registered: poach/steam (no published recipe found in any language) and slow_cooker (only how-to guides that mention it in passing, no recipe with quantities).
+improvement_potential: 1270
+cooking_methods_researched: 1 # Surveyed 2026-12-04, 2026-12-06 and again 2026-12-06 in English, German, Austrian, Swedish, Danish, French, Italian, Greek, Czech, Hungarian, Finnish and Japanese. Leaves: braise, oven_roast, smoker, grill, poach and sous_vide. Pan sear belongs to the breast cut and confit to pheasant_leg, which was split out of this one. Searched and not registered: steam (no published whole-bird recipe found in any language), slow_cooker (four American crockpot recipes found, all one tradition, so no leaf can meet the diversity rule), pressure_cooker (the French cocotte-minute pages give a time only and the American page joints the bird first) and charcoal_grill (no whole-bird source with its own coal schedule).
 quality_assessed: 2026-12-06
 rest_time_min: 10
 rest_time_max: 15
@@ -100,7 +102,7 @@ tillagning, en uppfödd höna är mild och klar på en halvtimme.
 
 ## Temperature evidence — the consensus gate is not met
 
-This is not a `## Temperature consensus` table: no source in any of the three leaves states both a
+This is not a `## Temperature consensus` table: no source in any of the six leaves states both a
 pull temperature and a numeric final serving temperature, so the analysis gate in
 `RECIPE_ANALYSIS_TOR.md` is not met and the table below records what the sources actually say.
 
@@ -168,6 +170,7 @@ a little apple vinegar.
 | French | faisan entier | Avigros — "son faisan entier ou en découpe"; https://www.avigros.fr/details-le+faisan-109 |
 | Greek | φασιανός; *fasianos sti skhara* (φασιανός στη σχάρα), grilled pheasant | Greek Boston — "Greek Grilled Pheasant (Fasianos sti Skhara)"; https://www.greekboston.com/food/grilled-pheasant-recipe |
 | Swedish | helstekt fylld fasan (whole, stuffed) | slimminge.eu — "Helstekt fylld Fasan"; http://www.slimminge.eu/jakt/recept/r_fasan1.html |
+| Japanese | キジ (kiji), 雉肉 (kijiniku) — the bird and its meat | note.com, けもの道の狩猟ノート — "キジ肉の和風レシピ" and "キジ鍋"; https://note.com/kemono_hunters/n/nb91f720db1d9 |
 
 The exact Danish retail string "hel fasan" was **not** verified; the sources say "hel fugl" and
 "Fasan plukket", so those are what is recorded. That Danish reference is also weaker than it looks:
@@ -179,11 +182,13 @@ statement of the Danish wording and never as a recipe source.
 - [Braise](./pheasant_whole-braise.md)
 - [Grill](./pheasant_whole-grill.md)
 - [Oven Roast](./pheasant_whole-oven_roast.md)
+- [Poach](./pheasant_whole-poach.md)
 - [Smoker](./pheasant_whole-smoker.md)
+- [Sous Vide](./pheasant_whole-sous_vide.md)
 
 ## Improvement potential
 
-1414
+1270
 
 ### Improvement priorities
 
@@ -201,5 +206,16 @@ statement of the Danish wording and never as a recipe source.
    60 °C for a boned grilled bird, 72 °C for a German beer-can bird, 160/180 °F in the American
    smoker and 68–71 °C in Hank Shaw's thigh — are pulls, not serving temperatures, and are not
    averaged here.
-4. Culinary Groups A and C are empty in all four leaves, with the in-language searches that found
+4. Culinary Groups A and C are empty in all six leaves, with the in-language searches that found
    nothing logged in each rather than presented as a wall.
+5. **The two new leaves are partials and are marked as such.** `poach` (UK, US) and `sous_vide` (US,
+   DE) each hold two real sources where the collection rule wants four to six. No third tradition
+   publishes a poachable whole pheasant with quantities — the Japanese *kiji-nabe* pages exist but
+   carry no quantities — and every other pheasant sous-vide page found cooks separated breasts or
+   legs, which is `pheasant_breast` or `pheasant_leg`. A third whole-bird source in either language
+   is the cheapest improvement left on this cut.
+6. **Searched and deliberately not registered (2026-12-06):** `slow_cooker` (four American crockpot
+   whole-bird recipes, one tradition only), `pressure_cooker` (the French cocotte-minute pages give a
+   time with no recipe, and the American pressure-cooker page joints the bird before cooking) and
+   `charcoal_grill` (no whole-bird source publishes its own coal schedule; the grill leaf already
+   covers the ember-and-indirect-heat traditions).

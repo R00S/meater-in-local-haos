@@ -50,7 +50,7 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 1487
+improvement_potential: 1455
 cooking_methods_researched: 1
 quality_assessed: 2026-12-05
 rest_time_min: 5
@@ -120,7 +120,7 @@ source that cooks this cut sous vide, with a table the author credits to Moderni
 |--------|-----------|--------|
 | Grill | `moose_steak-grill.md` | 5 sources (SE, FI, US, DE, CA); 2 numeric — consensus gate not open |
 | Pan Sear | `moose_steak-pan_sear.md` | 4 sources (NO, US, FI, SE); 1 numeric — consensus gate not open |
-| Oven Roast | `moose_steak-oven_roast.md` | 4 sources (SE, FI, CA, NO); 2 numeric — consensus gate not open |
+| Oven Roast | `moose_steak-oven_roast.md` | 5 sources (SE, FI, CA, NO, EE); **3 numeric — count gate met, blocked on a served figure** |
 | Smoker | `moose_steak-smoker.md` | ⚠️ partial by evidence: 2 sources (US, FI), 1 numeric — see below |
 | Sous Vide | `moose_steak-sous_vide.md` | ⚠️ 5 sources, **2 of the animal itself** (NO, FI) + 3 named venison/elk comparators (US); 2 groups, 0 numeric |
 
@@ -182,6 +182,7 @@ here.
 | D | Finnish | hirven sisäfile (hirven vasan file) | the inner fillet of moose, cooked whole in a water bath and then cut into steaks (kettunet.com) | this cut |
 | B | German | Elchsteak | moose steak, 200 g pieces, grilled (GuteKueche.de) | this cut |
 | B | English (North America) | elk backstrap steak | the backstrap of elk (*Cervus canadensis*), cooked and pulled at 130 °F; anatomically the same muscle as moose ytterfilé but a different species | named comparator |
+| D | Estonian | põdraliha | "moose meat", the word Rimi's recipe bank uses for the 1 kg piece it bakes at 90 °C to a 65 °C core and then brines overnight and slices thin | generic only (a piece, not a named steak cut) |
 | D | Russian | лосятина | "moose meat", with no cutting line: Russian sources use it for stew, canned meat and whole baked pieces | generic only |
 | A | Japanese | ヘラジカ / オオシカ | moose, glossed by the source as Finnish *hirvi* and cooked in a Finnish manner | generic only |
 
@@ -201,7 +202,7 @@ so no Chinese row is written — a name was not guessed to fill it.
 
 ## Improvement potential
 
-1487
+1455
 
 *Former assessment under the 0–20 system (not comparable with the number above): none recorded for
 this cut; the 2735 standing before this pass was a new-system reading taken from a file with two
@@ -209,9 +210,11 @@ unfinished leaves.*
 
 ### Improvement priorities
 
-1. Open the temperature consensus in the grill, pan-sear and oven-roast leaves: each needs one more
-   numeric source from a tradition not already represented, and it must state both a pull and a
-   **served** figure. The German *Elchsteak* pages give times and oven settings but no core reading,
+1. Open the temperature consensus in the grill, pan-sear and oven-roast leaves. The **oven-roast leaf
+   reached three numeric sources on 2026-12-06** (Swedish, Finnish, Estonian) and is now blocked only
+   by the served figure the rule also requires; the grill and pan-sear leaves still need a numeric
+   source from a tradition they do not already hold. In every case the missing piece is a source that
+   states both a pull and a **served** figure. The German *Elchsteak* pages give times and oven settings but no core reading,
    and the Swedish producer pages give a pull (53 °C at Swedish Wild) with a served range (56–58 °C)
    only for a 2 kg roast, which is the `moose_roast` cut.
 2. **Smoker — closed by evidence, not by neglect.** Four more smoked-moose recipes were read on

@@ -37,7 +37,9 @@ the Swedish source pulls at 52 °C for rare, 57 °C for medium and 65 °C for we
 at 55 °C for medium — and the difference between those pulls is the difference between a juicy slice
 and a dry one. Above roughly 60 °C the fibres have contracted and express water faster than the meat
 can reabsorb it, which is why the long Canadian braise works only because it is covered, pounded and
-sauced. Carryover is 4–6 °C on a 600 g–1 kg piece, less than on a joint and more than in a pan.
+sauced. The Estonian source is the third shape: a 90 °C oven that browns nothing at all, run to a
+65 °C core and followed by an overnight brine, because the piece is meant to be sliced thin and eaten
+cold rather than carved at the table. Carryover is 4–6 °C on a 600 g–1 kg piece, less than on a joint and more than in a pan.
 
 ## Styckesprofil
 
@@ -163,20 +165,44 @@ tjockaste muskeldelen, aldrig i fett eller ben.
 
 ---
 
+### 5. Ahjus küpsetatud põdraliha (Estonian, Rimi recipe bank)
+**Inspired by**: Rimi Eesti recipe bank, "Ahjus küpsetatud põdraliha"; https://www.rimi.ee/retseptid/ahjus-kupsetatud-podraliha/10756 (fetched 2026-12-06, HTTP 200). *No named author; the retailer's own recipe page, published for a 1 kg piece and explicitly scalable.*
+**Serves**: 6 · **Prep**: brine boiled and cooled, then 6 h or overnight in the fridge · **Cook**: about 6 h at 90 °C (12 h 30 total)
+
+**Ingredients**
+- 1 kg moose meat (*põdraliha*), frozen is what the source assumes
+- *Brine*: 3.5 dl water, 1 dl red wine, 1 tbsp honey, 2 garlic cloves, 3 black peppercorns, 1 g thyme, 1 bay leaf, 0.25 dl salt
+- Spinach gnocchi and pickled green tomatoes, to serve
+
+**Method**
+1. Heat the oven to **90 °C**.
+2. Put the frozen piece of moose in an ovenproof dish and put the dish in the lower part of the oven for about **6 hours, or until the core reads 65 °C**.
+3. Bring all the brine ingredients to the boil and let them cool.
+4. Put the **hot** piece into a double plastic bag, pour the brine over it, tie the bag and leave it in the fridge overnight, or at least 6 hours.
+5. Take it out, pat it dry and slice it thinly to serve.
+6. **Pull at 65 °C core** — the source's own figure, and the only one it gives.
+
+*Final serving temperature: **not stated by source** (the meat is served cold, as a brined product, and the source gives no figure).*
+
+*This is the Estonian *tjälknöl* route: a very low oven to a fixed core, then a hot brine and a cold night. The oven does no browning at all, which is the opposite of the Swedish and Finnish fillet sources in this leaf and the reason it is kept: it shows that a 90 °C oven and a 65 °C core are enough for this cut when the slice is thin and the brine carries the seasoning.*
+
+---
+
 ## Collection status and search log
 
-- **Sources saved**: 4 — Swedish (Foodfolder), Finnish (Meillä kotona), Canadian (Taste of Home, recipe by Chris Mountain of Innisfail, Alberta) and Norwegian (MatPrat). Four different traditions.
-- **Numeric sources**: 2 (Swedish 52/57/65 °C; Finnish 55 °C and 60–65 °C). The Canadian and Norwegian sources roast by time and say when the meat is tender or medium, without a figure. **Three numeric sources are required to open `## Temperature consensus`** (`RECIPE_ANALYSIS_TOR.md`, Purpose), so the consensus and analysis sections are not written; the count is logged here instead.
-- **Culinary groups represented**: B (Canadian) and D (Swedish, Finnish, Norwegian).
-- **Searches run** (2026-12-05, curl, HTTP status recorded):
+- **Sources saved**: 5 — Swedish (Foodfolder), Finnish (Meillä kotona), Canadian (Taste of Home, recipe by Chris Mountain of Innisfail, Alberta), Norwegian (MatPrat) and Estonian (Rimi). Five different traditions.
+- **Numeric sources**: **3** (Swedish 52/57/65 °C; Finnish 55 °C and 60–65 °C; Estonian 65 °C core). The Canadian and Norwegian sources roast by time and say when the meat is tender or medium, without a figure. **Three numeric sources are required to open `## Temperature consensus`** (`RECIPE_ANALYSIS_TOR.md`, Purpose), and the count is now met — but the section still cannot be opened, because **not one of the five sources states a served temperature**, which the same rule requires alongside the pull. The gate is blocked by a missing served figure rather than by a missing source, and that is recorded here instead of being papered over.
+- **Culinary groups represented**: B (Canadian) and D (Swedish, Finnish, Norwegian, Estonian).
+- **Searches run** (2026-12-05, curl, HTTP status recorded; the Estonian and German searches on 2026-12-06 are listed below):
   - Swedish: `älgfilé ugn`, `älgryggbiff ugn`, `älgstek i ugn` — foodfolder.se (200), koket.se (200, two oven recipes; one sears and finishes at 120 °C to 55–57 °C and was left out to keep one Swedish source per leaf), arla.se (200, roast rather than steak), swedishwild.se (200, a 2 kg roast rather than a steak).
   - Finnish: `hirvipaisti`, `hirvenfilee uuni` — meillakotona.fi (200), wotkins.fi (200, sear and 180 °C to 58 °C; left out for the same one-tradition reason), viinilehti.fi (200), arla.fi (200, roast).
   - Norwegian: `plankebiff elg` — matprat.no (200). MatPrat's other elg recipes are pan steaks, skewers and a roast, none of them an oven steak.
   - Canadian/American: `moose steak oven temperature`, `elk steak oven baked` — tasteofhome.com (200), thespruceeats.com (402), recipes.net (a how-to article, not a recipe), dinewild.com (200, no internal figure, same tradition as Taste of Home), food.com (excluded: anonymous aggregator).
   - German: `Elchsteak Ofen`, `Elchbraten` — gutekueche.ch (200, a leg roast, not a steak), chefkoch.de (search pages only).
+  - **Second pass, 2026-12-06 — Estonian and German.** Estonian `põdraliha ahjus`, `ahjus küpsetatud põdraliha`, `põdraliha steik` — rimi.ee (200, kept as source 5, the leaf's third numeric source and its first Estonian one). German `Elchsteaks Ofen`, `Elchsteak Rezept` — **chefkoch.de "Elchsteaks von Liesbeth" (200) was read and is not cited**: it is a user recipe tagged "Rezept aus Canada" with no internal temperature, it bakes beef-sized steaks for two hours at 160 °C, and the page's own commenters dispute that time (one reports pulling them after 40 minutes). A source its own readers do not trust is not a source. The German oven steak therefore still does not exist in the corpus.
 
 ## What this leaf still needs
 
-1. A third numeric source from another tradition; the Canadian oven steak is the natural candidate but its source states no internal temperature.
-2. A Group A or C oven treatment, if one exists in-language.
-3. A German oven steak: the German sources found roast a whole `Elchbraten` from the leg, which is the `moose_roast` cut and is already documented there.
+1. **A served temperature.** The leaf now holds three numeric sources and could open `## Temperature consensus` on count alone, but none of the five says at what temperature the meat is served. One source that probes and then states a serving figure would close it, and it is the most valuable single addition left to this cut.
+2. A Group A or C oven treatment, if one exists in-language; Chinese, Japanese, Turkish and Arabic searches have returned nothing for this cut.
+3. A German oven steak: the German sources found roast a whole `Elchbraten` from the leg, which is the `moose_roast` cut and is already documented there, and the one German-language steak card found is Canadian and disputed by its own commenters.
