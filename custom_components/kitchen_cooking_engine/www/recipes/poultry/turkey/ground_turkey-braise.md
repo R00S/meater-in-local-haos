@@ -12,136 +12,230 @@ carryover_temp_c: 2
 -->
 # Ground Turkey × Braise — Recipe Temperature Research
 
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `poultry` |
+| Cut type folder | `turkey/` |
+| Cut slug | `ground_turkey` |
+| Method slug | `braise` |
+| File | `ground_turkey-braise.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/poultry/turkey/ground_turkey-braise.md` |
+
 ## Cut profile
-Ground turkey (minced turkey) is made by grinding dark meat (thigh and leg), white meat (breast), or a blend. A dark-meat-inclusive blend (typically 93/7 lean/fat) has noticeably better flavour and moisture retention than pure breast-meat grinds. Because turkey is poultry, the USDA minimum safe internal temperature is 74°C (165°F) with no reduction for resting. Ground turkey cooks faster than beef or pork at the same mass due to its lower fat content and should be monitored closely to avoid dryness. Carryover is 1–2°C.
+
+Braising ground turkey means browning the mince or the shapes made from it, then finishing it
+in liquid in a covered pot, so heat reaches the meat through a sauce that never goes much above
+the boil. The cut is ground muscle with no connective tissue left to dissolve — unlike a
+shoulder or a shank, there is nothing in it that time improves — so the pot is used for two
+other reasons: to keep a lean, already-tender crumb from drying while it takes on the sauce,
+and to let the sauce take on the browned surface. That makes this the most forgiving method in
+the leaf set and the easiest to ruin in the opposite direction: a long simmer crumbles the
+binder and the meatballs or clumps fall apart, which is why every source here binds the mince
+and keeps the pot at a bare simmer rather than a boil. Carryover is a couple of degrees, and
+the dish is served in its sauce, so the pot temperature rather than the meat's is what the cook
+actually controls.
 
 ## Styckesprofil
 
-Bräsering kombinerar bryning med fuktig värme. För den här detaljen betyder det att hela massan måste upp i temperatur, eftersom färs är blandad rakt igenom, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
-
-Vätskan håller temperaturen under kokpunkten och blir en sås av det som löser sig ur köttet. Mät i den tjockaste delen och låt köttet vila före servering.
+Att bräsera kalkonfärs betyder att först bryna färsen eller formerna av den och sedan låta den
+gå färdig i vätska i en gryta med lock, så att värmen kommer genom en sås som aldrig blir mycket
+varmare än kokpunkten. Färsen är mald muskel utan bindväv att lösa upp — till skillnad från en
+bog eller ett lägg finns det inget i den som tiden förbättrar — och grytan används därför för
+två andra saker: för att hålla en mager, redan mör färs från att torka medan den tar smak av
+såsen, och för att låta såsen ta smak av den brynta ytan. Det gör metoden till den mest
+förlåtande i den här filen och samtidigt den lättaste att förstöra åt andra hållet: en lång
+kokning smular sönder bindningen och biffarna eller klumparna faller isär, och därför binder alla
+källor här färsen och håller grytan på svag sjudning i stället för kokning. Eftervärmen är ett
+par grader, och rätten serveras i sin sås — det är grytans temperatur, inte köttets, som kocken
+egentligen styr.
 
 ## Source recipes
 
-### 1. Ragù di Tacchino (inspired by Marcella Hazan)
-**Inspired by**: Marcella Hazan, *Marcella Cucina* (HarperCollins, 1997) — turkey variant of her *ragù bianco* technique  
-**Serves**: 4 · **Prep**: 15 min · **Cook**: 75 min · **Rest**: 5 min
+### 1. Ayşegül Uslu / Yemek.com — Hindi Köfte (Turkish)
+**Inspired by**: Ayşegül Uslu (yemek.com editor), "Hindi Köfte"; https://yemek.com/tarif/hindi-kofte (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 10 min · **Rest**: not stated
+
+*The Turkish home technique that gives this leaf its shape: the köfte are fried first, then a little water goes into the pan, the lid goes on, and the meat finishes in its own steam — a braise in miniature, eight to ten minutes long.*
 
 **Ingredients**
-- 500 g coarsely-ground turkey thigh
-- 30 ml extra-virgin olive oil + 30 g unsalted butter
+- 500 g turkey breast (*hindi göğüs*), ground
+- ½ su bardağı (about 50 g) breadcrumbs (*galeta unu*)
 - 1 medium onion, finely chopped
-- 1 medium carrot, finely chopped
-- 1 stalk celery, finely chopped
-- 4 sage leaves
-- 1 sprig fresh rosemary
-- 240 ml dry white wine
-- 240 ml whole milk
-- 240 ml chicken stock
-- A grating of nutmeg
-- 5 g (1 tsp) salt; 2 g (½ tsp) freshly ground black pepper
+- 1 egg
+- 2 cloves garlic, crushed
+- 4–5 sprigs parsley
+- 1 dessertspoon salt
+- 1 teaspoon black pepper
+- 3 tbsp olive oil
+- ½ çay bardağı (about 50 ml) water
 
 **Method**
-1. Heat olive oil and butter in a heavy braising pan over medium heat. Add onion, carrot and celery; sauté 8 minutes until pale gold.
-2. Add sage and rosemary; 30 seconds.
-3. Add turkey in clumps. Insert MEATER probe into the largest clump.
-4. Brown 6–8 minutes, breaking apart with a wooden spoon.
-5. Add wine; simmer until almost evaporated (5 minutes).
-6. Add milk and nutmeg; simmer 8 minutes until milk is absorbed.
-7. Add stock; bring to a bare simmer. Cover partially; reduce to lowest heat. Simmer 50 minutes.
-8. **Pull at 86–90 °C (187–194 °F).** Hazan's *ragù bianco di tacchino* is done when the sauce is thick, glossy, and the turkey has turned nearly dissolving — well above the food-safety threshold and at the texture inflection point.
-9. Rest 5 minutes off heat for fat to layer. Toss with fresh tagliatelle. Final serving temperature: **84–88 °C / 183–190 °F** (creamy, herbal, wine-perfumed).
+1. Cut the turkey breast into small pieces and put it through a food processor; tip the ground meat into a mixing bowl.
+2. Add the finely chopped onion, breadcrumbs, egg, garlic, parsley, salt and pepper and knead together.
+3. Break off walnut-sized pieces, roll them and press them flat with your palm.
+4. Heat the olive oil in a frying pan and fry the köfte on both sides until browned.
+5. Turn the heat to low-medium, add the water, put the lid on and cook 8–10 minutes more.
+6. Insert the probe into the centre of the thickest köfte before the lid goes on. **Pull temperature: not stated by source** — the source's cue is the eight to ten covered minutes after browning.
+7. Serve hot. Final serving temperature: **not stated by source**.
 
 ---
 
-### 2. Slow-Cooker Turkey Mince Bolognese (inspired by Hugh Acheson)
-**Inspired by**: Hugh Acheson, *The Chef and the Slow Cooker* (Clarkson Potter, 2017); hughacheson.com  
-**Serves**: 6 · **Prep**: 20 min · **Cook**: 75 min · **Rest**: 10 min
+### 2. Lulù Gargari / GialloZafferano — Lemon turkey meatballs (Italian)
+**Inspired by**: Lulù Gargari, GialloZafferano, "Lemon turkey meatballs" (*polpette di tacchino al limone*); https://www.giallozafferano.com/recipes/Lemon-turkey-meatballs.html (fetched 2026-12-06, HTTP 200)
+**Serves**: 8 (32 meatballs) · **Prep**: 20 min · **Cook**: 25 min · **Rest**: not stated
+
+*The Italian reading: floured meatballs sealed in oil, deglazed with lemon juice and white wine, then covered and finished on low heat — the sauce is the deglazing liquid, reduced by the meat rather than by the clock.*
 
 **Ingredients**
-- 600 g coarsely-ground turkey thigh
-- 30 ml olive oil + 30 g unsalted butter
-- 1 large onion, finely chopped
-- 2 carrots, finely chopped
-- 2 stalks celery, finely chopped
-- 4 garlic cloves, finely grated
-- 200 g pancetta, finely diced (optional, for depth)
-- 30 ml tomato paste
-- 240 ml dry white wine
-- 1 tin (400 g) chopped tomatoes
-- 480 ml chicken stock
-- 240 ml whole milk
-- 4 sprigs fresh thyme + 1 bay leaf
-- 5 g (1 tsp) salt; 2 g (½ tsp) freshly ground black pepper
-- A grating of nutmeg
+- 800 g ground turkey
+- 100 g stale bread, soaked in milk
+- 1 egg
+- 1 clove garlic
+- Thyme, to taste
+- 100 g Parmigiano Reggiano PDO, grated
+- 2 tsp (10 g) lemon zest
+- 3⅓ tbsp (50 g) lemon juice
+- 60 g white wine
+- Fine salt and black pepper
+- 50 g type 00 flour
+- Extra-virgin olive oil, for the pan
 
 **Method**
-1. Heat olive oil and butter in a heavy braising pan over medium heat. Render pancetta until crisp; remove. Add onion, carrot and celery; sauté 10 minutes. Add garlic; 1 minute.
-2. Push veg aside; add turkey in clumps. Insert MEATER probe into the largest clump.
-3. Brown 6–8 minutes, breaking apart.
-4. Stir in tomato paste; cook 2 minutes. Add wine; reduce by half (5 minutes). Add tomatoes, stock, milk, thyme, bay and nutmeg.
-5. Bring to a bare simmer. Cover partially; reduce to lowest heat. Simmer 60 minutes.
-6. **Pull at 86–90 °C (187–194 °F).** Acheson's test: the sauce is thick and the turkey nearly dissolved into it.
-7. Stir in pancetta. Rest 10 minutes off heat. Season; toss with rigatoni or pappardelle. Final serving temperature: **84–88 °C / 183–190 °F** (sauce-bound, savoury, glossy).
+1. Soak the stale bread in milk for a few minutes. In a large bowl, season the ground turkey with pepper and a pinch of salt, then work in the egg, the grated Parmesan and the squeezed-out bread.
+2. Add the thyme leaves and grate the zest of one lemon into the bowl; mix by hand to a homogeneous, soft but compact mixture.
+3. Roll walnut-sized meatballs, roll them in flour and coat well on all sides.
+4. Heat a drizzle of olive oil in a large pan with a crushed garlic clove and a few thyme sprigs; brown the meatballs over medium-high heat, turning until golden all over.
+5. Deglaze with the lemon juice, pour in the wine (or broth, or water) and cover the pan with a lid.
+6. Cook on low heat about 15–20 minutes. Insert the probe into the centre of the largest meatball once the lid is on: **Pull temperature: not stated by source** — the source's cue is "until tender and well-cooked inside".
+7. Adjust salt and pepper, spoon the cooking juices over and finish with grated lemon zest and thyme. Final serving temperature: **not stated by source**.
 
 ---
 
-### 3. Spiced Turkey Mince with Tomato & Yoghurt (inspired by Yotam Ottolenghi)
-**Inspired by**: Yotam Ottolenghi, *Plenty More* (Ebury Press, 2014) technique extended; ottolenghi.co.uk recipes — turkey-mince adaptations  
-**Serves**: 4 · **Prep**: 15 min · **Cook**: 50 min · **Rest**: 5 min
+### 3. Ingelsta Kalkon — Familjens godaste kalkonbolognese (Swedish)
+**Inspired by**: Ingelsta Kalkon (Swedish turkey producer), "Familjens godaste kalkonbolognese"; https://ingelstakalkon.se/recept/familjens-godaste-kalkonbolognese/ (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: not stated · **Cook**: about 45 min in total (the source's total time) · **Rest**: not stated
+
+*The one uncovered source in the leaf, and the counter-example worth having: the Swedish bolognese is the same sauce cook with the lid off, reducing for at least thirty minutes. It is recorded here as the open-pot variant rather than as a different method.*
 
 **Ingredients**
-- 500 g coarsely-ground turkey thigh
-- 30 ml olive oil
-- 1 large onion, finely chopped
-- 4 garlic cloves, finely grated
-- 5 g (1 tsp) ground cumin + 5 g (1 tsp) ground coriander + 2 g (½ tsp) ground cinnamon + 2 g (½ tsp) sweet smoked paprika
-- 5 g (1 tsp) salt
-- 200 g chopped tomatoes
-- 240 ml chicken stock
-- 30 g pine nuts, toasted, to finish
-- 100 g thick Greek yoghurt, to serve
-- 5 g chopped mint and parsley, to finish
-
-**Method**
-1. Heat olive oil in a heavy braising pan over medium-high heat. Add onion; cook 6 minutes. Add garlic; 1 minute.
-2. Bloom cumin, coriander, cinnamon and paprika 30 seconds.
-3. Add turkey in clumps. Insert MEATER probe into the largest clump.
-4. Brown 5 minutes, breaking apart.
-5. Add tomatoes, stock and salt; bring to a simmer. Cover partially; reduce to low. Simmer 35–40 minutes.
-6. **Pull at 86–90 °C (187–194 °F).** Ottolenghi targets sauce-bound, glossy mince that holds shape on a spoon.
-7. Rest 5 minutes off heat. Top with pine nuts, mint, parsley and dollops of yoghurt. Final serving temperature: **84–88 °C / 183–190 °F** (spice-rich, creamy-cool counterpoint).
-
----
-
-### 4. Kalkonfärssås (inspired by Tina Nordström)
-**Inspired by**: Tina Nordström, *Tina lagar svenskt* (Bonniers Förlag, 2009) — turkey variant of her *köttfärssås*; köket.se  
-**Serves**: 6 · **Prep**: 15 min · **Cook**: 70 min · **Rest**: 10 min
-
-**Ingredients**
-- 600 g kalkonfärs (ground turkey thigh)
-- 30 g smör (butter)
+- 450 g kalkonfärs (ground turkey)
+- 150 g kalkonbacon, sliced
+- 2 tbsp olive oil
 - 1 large yellow onion, finely chopped
-- 1 medium morot (carrot), finely diced
-- 1 stick selleri (celery), finely diced
-- 4 garlic cloves, finely grated
-- 30 ml tomatpuré
-- 240 ml dry white wine
-- 400 g chopped tomatoes
-- 240 ml chicken stock
-- 5 ml Worcestershire-sås
-- 2 bay leaves, 4 sprigs fresh thyme
-- 5 g (1 tsp) salt, 2 g (½ tsp) white pepper, 1 g (¼ tsp) ground kryddpeppar
-- 100 ml grädde (cream), added at the end
+- 2 cloves garlic, finely chopped
+- 1 large carrot, chopped
+- 1 tin cherry tomatoes
+- 2 tbsp tomato purée
+- 1.5 dl red wine
+- 1.5 dl chicken stock
+- 1 pot fresh basil
+- Salt and pepper
 
 **Method**
-1. Melt butter in a heavy gryta over medium heat. Sauté onion, carrot and celery 8 minutes. Add garlic; 1 minute.
-2. Push veg aside; add färs in clumps. Insert MEATER probe into the largest clump.
-3. Brown 5–6 minutes, breaking apart. Mix with vegetables.
-4. Stir in tomatpuré; cook 2 minutes. Add wine; reduce by half (4 minutes). Add tomatoes, stock, Worcestershire, herbs, salt, white pepper and allspice.
-5. Cover partially; reduce to low. Simmer 55 minutes, stirring every 20 minutes.
-6. Stir in cream; simmer 5 minutes more.
-7. **Pull at 86–90 °C (187–194 °F).** Nordström targets a glossy, cream-rounded ragù.
-8. Rest 10 minutes off heat. Toss with fresh tagliatelle or serve over potatismos. Final serving temperature: **84–88 °C / 183–190 °F** (creamy, herbal, savoury, allspice-perfumed).
+1. Heat a frying pan or a wide pot with the olive oil and brown the ground turkey and the bacon. Add the onion, garlic and chopped carrot and let them sweat with the meat until the onion is soft.
+2. Add the remaining ingredients, season with salt and pepper and let it cook together for at least 30 minutes **without a lid**, stirring now and then.
+3. Insert the probe into the thickest clump of meat in the sauce. **Pull temperature: not stated by source** — the source's cue is the thirty minutes of reduction.
+4. Taste with salt and black pepper and fold in chopped basil; serve with freshly cooked pasta, avocado and grated Parmesan. Final serving temperature: **not stated by source**.
 
 ---
+
+### 4. Jennifer Segal / Once Upon a Chef — Turkey Meatballs in Marinara (American)
+**Inspired by**: Jennifer Segal, Once Upon a Chef, "Turkey Meatballs"; https://www.onceuponachef.com/recipes/turkey-meatballs-in-marinara-sauce.html (fetched 2026-12-06, HTTP 200)
+**Serves**: 4–6 (18 meatballs) · **Prep**: 20 min · **Cook**: 25 min · **Rest**: not stated
+
+*The numeric source of the leaf: browned in a single layer, then covered in marinara and simmered to 165 °F in the centre. The author also gives an oven version of the same meatballs; that variant belongs to the oven-bake leaf, not this one.*
+
+**Ingredients**
+- 1 large egg
+- ¼ cup finely chopped fresh basil, plus more to serve
+- Heaping ½ tsp salt
+- ¼ tsp freshly ground black pepper
+- ½ tsp dried oregano
+- 2 cloves garlic, minced
+- 2 tbsp water
+- 3 tbsp minced yellow onion
+- 1⅓ lb (605 g) 93 % lean ground turkey
+- ⅔ cup dried Italian-style breadcrumbs
+- ⅓ cup freshly grated pecorino Romano, plus more to serve
+- 2 tbsp olive oil
+- 1 (24 oz / 680 g) jar marinara sauce
+
+**Method**
+1. Whisk the egg with the basil, salt, pepper, oregano, garlic and water in a medium bowl.
+2. Add the onion, turkey, breadcrumbs and cheese and mix by hand until uniform.
+3. With wet hands, form balls slightly larger than golf balls.
+4. Heat the oil in a large non-stick skillet over medium heat; add the meatballs in a single layer and brown on all sides, 7–8 minutes total.
+5. Pour the marinara over the meatballs, bring to a boil, then reduce the heat to low and cover tightly with a lid. Simmer about 15 minutes.
+6. Insert the probe into the centre of a meatball: **Pull at 165 °F (74 °C)** — the author's stated figure for cooked ground turkey.
+7. Sprinkle with basil and cheese and serve. Final serving temperature: **not stated by source**.
+
+---
+
+## Temperature evidence — the analysis gate is not met
+
+This leaf holds **four source recipes from four traditions** (Turkish, Italian, Swedish,
+American), so the collection gate is satisfied. The analysis gate is not: **one** source
+(Once Upon a Chef) states an internal temperature, and it gives a pull figure inside the sauce
+with no numeric serving temperature. `RECIPE_ANALYSIS_TOR.md` opens `## Temperature consensus`
+only with three numeric sources, so none is opened here.
+
+| Source | Tradition | Internal temperature | Done cue the source gives |
+|--------|-----------|----------------------|---------------------------|
+| Yemek.com | Turkish | not stated | 8–10 min covered after browning |
+| GialloZafferano | Italian | not stated | 15–20 min on low heat, "tender and well-cooked inside" |
+| Ingelsta Kalkon | Swedish | not stated | at least 30 min uncovered reduction |
+| Once Upon a Chef | American | 165 °F (74 °C) in the centre | about 15 min covered in marinara |
+
+What the four record instead of a temperature is a **time-and-lid grammar** that is remarkably
+consistent: brown first, add liquid, cover, and hold the pot just below a boil for a quarter of
+an hour or more. The Swedish source is the exception that proves the rule — it reduces without
+a lid for half an hour, which concentrates the sauce and firms the meat instead of protecting
+it. None of the four gives a serving temperature, because the dish is served in its sauce.
+
+## What makes this method special
+
+Braising a ground meat is not about collagen — there is none left to convert — but about two
+exchanges that only a wet, covered pot allows. The first is flavour moving both ways: the
+browned surface dissolves into the sauce and the sauce penetrates the crumb, which is why every
+source browns before the liquid goes in and none of them skips that step. The second is
+temperature stability: a covered pot of sauce sits at 95–100 °C, well below the 180–200 °C of a
+dry pan, so the meat's own water is not driven off and the binder is not shock-dried. The risk
+is mechanical: at a rolling boil the sauce agitates the meatballs and the crumb breaks, which
+is why all four sources say simmer, and why three of them bind the mince with bread, egg or
+cheese first.
+
+## Summary
+
+Braised, ground turkey turns into soft, sauce-soaked meatballs or a thick ragù, with no crust
+and no pink — the pot trades the pan's sear for a sauce the meat flavours from the inside. It
+is the most forgiving way to cook this lean cut and the one that hides a dry crumb best, because
+everything is served wet. The cook gives up the crisp surface and gains a sauce, and the only
+way to spoil it is to boil rather than simmer.
+
+## Collection status and search log
+
+- **Rebuilt 2026-12-06.** The previous leaf was a copy of the pan-fry leaf's profile carrying
+  four recipes attributed to Marcella Hazan, Hugh Acheson, Yotam Ottolenghi and Tina Nordström
+  with no URLs and with pull temperatures of 86–90 °C that none of them is quoted as stating.
+  Recipes, temperatures and profile were all replaced; nothing from the old records is kept.
+- **Searched in-language (2026-12-06):** Turkish (`hindi köfte`, `hindi kıyma yemek`),
+  Italian (`polpette di tacchino`, `ragù di tacchino`), Swedish (`kalkonbolognese`,
+  `kalkonfärssås`, `kalkonfrikadeller i tomatsås`), American (`turkey meatballs marinara`),
+  Danish (`kalkunfars i tomatsovs`).
+- **Fetched and read in full (HTTP 200, 2026-12-06):** yemek.com/tarif/hindi-kofte,
+  giallozafferano.com/recipes/Lemon-turkey-meatballs.html,
+  ingelstakalkon.se/recept/familjens-godaste-kalkonbolognese,
+  onceuponachef.com/recipes/turkey-meatballs-in-marinara-sauce.html.
+- **Examined and not used:** GialloZafferano's "Penne with turkey ragù" is a pasta dish whose
+  sauce is not published as a recipe of its own in the fetched page; Tasteline lists a
+  *kalkonfrikadeller i mustig tomatsås*, but only as an index entry that was not fetched, so the
+  Ingelsta bolognese stands for the Swedish tradition instead.
+- **Culinary groups represented:** B (Italian, American), C (Turkish), D (Swedish).
+  **Group A is empty and not demonstrated**: the only Indian-style turkey mince recipe that
+  surfaced was a US author's *turkey keema*, which is a Group B source, and no in-language
+  Group A search was made for this method. The row is an open gap, not a wall.
+- **Numeric sources:** 1. **No `## Temperature consensus` is opened.**
+
+> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-06.

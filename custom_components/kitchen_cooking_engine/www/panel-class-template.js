@@ -30,7 +30,7 @@ const MEATER_METHOD_TO_AI_STYLE = {
   grill: 'barbeque', charcoal_grill: 'barbeque', smoker: 'barbeque',
   pan_fry: 'quick_and_easy', pan_sear: 'quick_and_easy', saute: 'quick_and_easy',
   air_fryer: 'quick_and_easy', oven_broil: 'quick_and_easy',
-  slow_cooker: 'slow_cook', braise: 'slow_cook',
+  slow_cooker: 'slow_cook', braise: 'slow_cook', confit: 'slow_cook',
   sous_vide: 'gourmet',
   steam: 'healthy', poach: 'healthy',
   simmer: 'one_pot', boil: 'one_pot', pressure_cooker: 'one_pot',

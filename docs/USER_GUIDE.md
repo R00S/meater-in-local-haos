@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.10.7.3 · Home Assistant 2024.1.0+
+> **Version:** 0.10.7.4 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -581,7 +581,7 @@ cut-type heading, cut, doneness option, and cooking method:
 | Danish cut-profile body text | English fallback until Danish profile content is added |
 | Method descriptions | Localized profile section when available, otherwise English |
 
-As of v0.10.2.11, **all 186 MEATER+ cut overview files** carry a `## Styckesprofil` section, so Swedish users see a Swedish cut description for every cut. Method files fall back to English where no `## Styckesprofil` has been added yet.
+As of v0.10.7.4, **all 193 MEATER+ cut overview files** carry a `## Styckesprofil` section, so Swedish users see a Swedish cut description for every cut. Method files fall back to English where no `## Styckesprofil` has been added yet.
 
 Every live category, meat group and cut-type heading carries a Swedish name, including the
 game species (Vilt → Älg, Rådjur, Vildsvin …), so a Swedish tree never shows an English

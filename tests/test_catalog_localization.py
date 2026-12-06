@@ -89,8 +89,9 @@ class CatalogLocalizationTests(unittest.TestCase):
             cls.generated_panel = panel_path.read_text(encoding="utf-8")
 
     def test_canonical_cut_names_have_danish_parity(self) -> None:
-        # 192 after roe deer (3 cuts) and pheasant (2 cuts) were added on 2026-12-04.
-        self.assertEqual(len(self.overviews), 192)
+        # 193 after roe deer (3 cuts) and pheasant (2 cuts) were added on 2026-12-04,
+        # and pheasant_leg in the 0.10.7.4 research pass on 2026-12-06.
+        self.assertEqual(len(self.overviews), 193)
         missing = [
             str(path.relative_to(ROOT))
             for path, data in self.overviews
@@ -111,8 +112,8 @@ class CatalogLocalizationTests(unittest.TestCase):
         self.assertEqual(len(cut_types), 51)
         # 41: "Mutton" is no longer a live grouping (får uses Kotletter/Stekar).
         self.assertEqual(len({cut_type["name"] for cut_type in cut_types}), 43)
-        # 192 after roe deer and pheasant were added on 2026-12-04.
-        self.assertEqual(len(cuts), 192)
+        # 193 after roe deer and pheasant were added on 2026-12-04, and pheasant_leg on 2026-12-06.
+        self.assertEqual(len(cuts), 193)
 
         for collection in (categories, meats, cut_types, cuts):
             self.assertTrue(all(item.get("name_da") for item in collection))
@@ -147,8 +148,8 @@ class CatalogLocalizationTests(unittest.TestCase):
         )
 
         protein_cuts = [cut for cuts in self.protein_subcats.values() for cut in cuts]
-        # 165 after roe deer and pheasant were added on 2026-12-04.
-        self.assertEqual(len(protein_cuts), 165)
+        # 166 after roe deer and pheasant were added on 2026-12-04, and pheasant_leg on 2026-12-06.
+        self.assertEqual(len(protein_cuts), 166)
         self.assertTrue(all(cut.get("name_da") for cut in protein_cuts))
         self.assertEqual(set(self.protein_labels_da), set(self.protein_subcats))
         self.assertTrue(all(self.protein_labels_da.values()))
@@ -255,7 +256,7 @@ class CatalogLocalizationTests(unittest.TestCase):
         # registered `poach` and `simmer` on real cuts (hake, mackerel and others), and
         # both were added to all three i18n files with this bump — keep this in step with
         # the cut files rather than letting an untranslated method reach the panel.
-        self.assertEqual(len(methods), 19)
+        self.assertEqual(len(methods), 20)
         for path in sorted(I18N_DIR.glob("*.json")):
             translations = json.loads(path.read_text(encoding="utf-8"))
             with self.subTest(language=path.stem):

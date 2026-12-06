@@ -13,6 +13,7 @@ recommended_doneness: safe
 methods:
 - braise
 - oven_roast
+- smoker
 doneness:
 - name: medium
   target_c: 63
@@ -47,9 +48,9 @@ doneness:
   max_c: 86
   max_f: 187
   usda_safe: true
-improvement_potential: 1958
-cooking_methods_researched: 1
-quality_assessed: 2026-12-04
+improvement_potential: 1838
+cooking_methods_researched: 1 # Surveyed 2026-12-04 and again 2026-12-06 in English, German, Austrian, Swedish, Danish, French and Italian. Leaves: braise, oven_roast, smoker (added 2026-12-06). Pan sear and grill belong to the breast cut; confit belongs to the new pheasant_leg cut, which was split out of this one.
+quality_assessed: 2026-12-06
 rest_time_min: 10
 rest_time_max: 15
 carryover_temp_c: 3
@@ -96,19 +97,26 @@ tillagning, en uppfödd höna är mild och klar på en halvtimme.
 | 74 °C breast | USDA's safe minimum for game birds; the breast is dry at the thin end. |
 | 80–82 °C leg | Where the leg collagen finally gives — BBC Food asks for 80–82 °C in the leg of a roasted bird, and confit and braises reach it by time rather than by oven. |
 
-## Temperature consensus
+## Temperature evidence — the consensus gate is not met
+
+This is not a `## Temperature consensus` table: no source in any of the three leaves states both a
+pull temperature and a numeric final serving temperature, so the analysis gate in
+`RECIPE_ANALYSIS_TOR.md` is not met and the table below records what the sources actually say.
 
 | Source | Country | Figure | Method |
 |---|---|---|---|
 | BBC Food, roast pheasant | UK | breast 63 °C cock / 60 °C hen; leg 80–82 °C | 190 °C roast |
-| delicious. magazine | UK | breast 65 °C | Brined, 200 °C roast |
-| Hank Shaw | US | thigh 68–71 °C | Brined, 260 → 175 °C |
-| The Online Grill (excerpt) | US | breast 63 °C, leg 80 °C | Smoker at 93 °C |
-| Danish sources (Arla, Madens Verden, Kvalifood) | DK | no figure; time and "slightly pink is ideal" | Pot roast, cream |
+| Hank Shaw, roast | US | thigh 68–71 °C | Brined, 260 → 175 °C roast |
+| Project Upland, smoked | US | breast 160 °F; legs 180–190 °F | 180 → 275 °F smoker |
+| Hank Shaw, smoked | US | thigh 160 °F | 200–250 °F smoker |
+| Waldemar Thomas, roast | DE | no figure; fixed 10 + 10 + 20 minutes | 220 °C roast |
+| Martina Willmann, roast | AT | no figure; about 45 minutes | 200 °C roast |
+| Danish pot-roast sources (Madens Verden, Arla) | DK | no figure; time and "slightly pink is ideal" | Pot roast, cream |
 | USDA FSIS | US | 74 °C | Safety minimum |
 
-**Consensus**: a whole bird is served when the breast reads 63–70 °C and the legs are either cooked
-far past that (80 °C+) or braised separately. The app recommends the 74 °C safe band for the breast.
+The sources agree that the breast is served in the 60s and the legs either pushed past 80 °C or
+braised separately. That is the documented structural conflict of the cut, not a range to average;
+the app recommends the 74 °C safe band for the breast.
 
 ## Safety
 
@@ -149,21 +157,28 @@ a little apple vinegar.
 | German | Fasan im Ganzen | Wald-Gut — "Fasan im Ganzen pro Stück"; https://wald-gut.at/fasan |
 | Danish | hel fugl; "Fasan plukket" (whole, plucked) | Alt om Jagt — "Fasan kan tilberedes som hel fugl, som bryst eller med lårene"; https://altomjagt.dk/opskrifter-og-tilberedning/fasan-opskrift-efteraar-laekker |
 | French | faisan entier | Avigros — "son faisan entier ou en découpe"; https://www.avigros.fr/details-le+faisan-109 |
+| Swedish | helstekt fylld fasan (whole, stuffed) | slimminge.eu — "Helstekt fylld Fasan"; http://www.slimminge.eu/jakt/recept/r_fasan1.html |
 
 The exact Danish retail string "hel fasan" was **not** verified; the sources say "hel fugl" and
 "Fasan plukket", so those are what is recorded.
 
 ## Research files by cooking method
 
-- [Oven Roast](./pheasant_whole-oven_roast.md)
 - [Braise](./pheasant_whole-braise.md)
+- [Oven Roast](./pheasant_whole-oven_roast.md)
+- [Smoker](./pheasant_whole-smoker.md)
 
 ## Improvement potential
 
+1838
+
 ### Improvement priorities
 
-1. Smoker: two real sources exist (The Online Grill, Project Upland) but both were only available as
-   indexed excerpts in this pass; a verified fetch would justify a `smoker` leaf.
-2. Legs as their own cut: confit sources (Hank Shaw, The Field, Great British Chefs) suggest the tree
-   should carry `pheasant_leg` with a `confit` and a `braise` leaf.
-3. Groups A and C absent.
+1. The smoker leaf is a partial: four sources from three traditions, two of them American, so the
+   collection floor is not met in diversity. The Online Grill was examined and rejected — it gives
+   63/80 °C for one and the same bird as 145/165 °F in another passage — and is not cited.
+2. No leaf states a numeric source that gives both a pull temperature and a numeric serving
+   temperature, so none opens a `## Temperature consensus`; the two American smoker sources are the
+   nearest miss and state pulls only.
+3. Culinary Groups A and C are empty in all three leaves, with the in-language searches that found
+   nothing logged in each rather than presented as a wall.

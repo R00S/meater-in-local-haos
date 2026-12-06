@@ -6,116 +6,11 @@ name: Button/Cremini Mushrooms × Oven Roast
 category: vegetables
 meat: mushrooms
 cut_type: Mushrooms
+rest_time_min: 0
+rest_time_max: 2
+carryover_temp_c: 1
 -->
 # Button Mushrooms × Oven Roast — Recipe Temperature Research
-
-## Cut profile
-Button mushrooms (*Agaricus bisporus*) oven-roasted at 200–220 °C concentrate their flavour dramatically as moisture evaporates, converting from plump white spheres to golden-brown, intensely flavoured morsels. The key is a hot, preheated oven and a dry sheet pan with generous space between caps — this maximises surface contact and airflow so mushrooms roast rather than steam. Roasting time is 20–25 minutes. Whole caps (8–30 g each) need 20–25 minutes; halved or sliced, 15–18 minutes. Pull temperature: 80–86 °C (176–187 °F) for slices/halves; 82–88 °C (180–190 °F) for whole caps. A MEATER probe is inserted through the top of the largest whole cap into its geometric centre.
-
-## Styckesprofil
-
-Champinjoner (*Agaricus bisporus*) ugnsrostade vid 200–220 °C koncentrerar sin smak dramatiskt när fuktigheten avdunstar. Omvandlas från runda vita sfärer till gyllenbrun, skrumpna, intensivt smakrika bitar på 20–25 minuter. Klar när djupt gyllenbrun och skrumpna.
-
-## Source recipes
-
-### 1. Kinoko no Oven Yaki (Japanese oven-roasted mushrooms) (inspired by Harumi Kurihara)
-**Inspired by**: Harumi Kurihara, *Harumi's Japanese Home Cooking* (DK, 2007)
-**Serves**: 4 · **Prep**: 5 min · **Cook**: 20–22 min · **Rest**: 2 min
-
-**Ingredients**
-- 500 g button mushrooms, wiped clean, left whole
-- 2 tbsp sesame oil
-- 2 tbsp light soy sauce (usukuchi-shoyu)
-- 1 tbsp mirin
-- 1 tsp caster sugar
-- 1 tsp toasted sesame seeds, to finish
-- 1 spring onion, thinly sliced, to finish
-- Steamed short-grain rice, to serve
-
-**Method**
-1. Preheat oven to 200 °C (390 °F). Line a baking sheet with foil (for easy cleanup — mushrooms release concentrated juices).
-2. Whisk sesame oil, soy sauce, mirin and sugar. Toss the mushrooms in this mixture.
-3. Spread on the sheet pan in a single layer, tops up. Insert the MEATER probe through the top of the largest cap into its geometric centre.
-4. Roast 18–20 minutes until the caps are golden-brown on the tops and the pan juices are reduced and syrupy.
-5. **Pull at 82–86 °C (180–187 °F).** Harumi's style: glossy, sweet-savoury caps.
-6. Transfer to a bowl with all the pan juices; scatter sesame seeds and spring onion. Final serving temperature: **82–86 °C / 180–187 °F** (glossy, sweet-soy, sesame-fragrant).
-
----
-
-### 2. Dhingri Masala (inspired by Madhur Jaffrey)
-**Inspired by**: Madhur Jaffrey, *Madhur Jaffrey's Indian Cookery* (BBC Books, 1982)
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 25 min · **Rest**: 3 min
-
-**Ingredients**
-- 500 g button mushrooms, wiped, whole if small or halved if large
-- 3 tbsp sunflower oil
-- 1 tsp whole cumin seeds
-- 1 medium onion, finely diced
-- 2 garlic cloves, minced
-- 1 tsp grated ginger
-- ½ tsp ground turmeric
-- 1 tsp ground coriander
-- ½ tsp Kashmiri chilli powder
-- ¾ tsp fine salt
-- 2 ripe tomatoes, finely diced
-- ½ tsp garam masala
-- 15 g fresh coriander, to garnish
-
-**Method**
-1. Preheat oven to 210 °C (410 °F). In a small pan, heat oil; add cumin seeds (10 s); add onion, cook 5 min until golden; add garlic, ginger (1 min); add turmeric, coriander powder, chilli (30 s); add tomatoes, salt; cook 3 min. This is the masala.
-2. Toss mushrooms in the masala; spread on a lined sheet pan.
-3. Insert the MEATER probe through the top of the largest cap into its geometric centre.
-4. Roast 18–20 minutes until the mushrooms are deeply golden and the masala is clinging and slightly caramelised.
-5. **Pull at 82–86 °C (180–187 °F).** Scatter garam masala and fresh coriander. Final serving temperature: **82–86 °C / 180–187 °F** (spiced, golden, fragrant).
-
----
-
-### 3. Champignons Rôtis à la Marocaine (inspired by Claudia Roden)
-**Inspired by**: Claudia Roden, *Arabesque: A Taste of Morocco, Turkey and Lebanon* (Alfred A. Knopf, 2005)
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 20–25 min · **Rest**: 3 min
-
-**Ingredients**
-- 500 g button mushrooms, wiped, halved
-- 4 tbsp extra-virgin olive oil
-- 4 garlic cloves, minced
-- 1 tsp ground cumin
-- 1 tsp sweet paprika
-- ½ tsp ground ginger
-- ½ tsp fine cinnamon
-- 1 tsp fine sea salt
-- Freshly ground black pepper
-- 1 tbsp lemon juice, to finish
-- 15 g fresh coriander or flat-leaf parsley, to finish
-
-**Method**
-1. Preheat oven to 200 °C (400 °F). Toss mushroom halves with olive oil, garlic, cumin, paprika, ginger, cinnamon, salt and pepper. Spread on a sheet pan, cut-side-down.
-2. Insert the MEATER probe through the side of the largest cap into its centre.
-3. Roast 20–25 minutes until golden-brown and caramelised at the cut faces.
-4. **Pull at 82–86 °C (180–187 °F).** Drizzle lemon juice; scatter herbs. Final serving temperature: **82–86 °C / 180–186 °F** (spiced, golden, North African character).
-
----
-
-### 4. Funghi Trifolati al Forno (inspired by Marcella Hazan)
-**Inspired by**: Marcella Hazan, *Essentials of Classic Italian Cooking* (Alfred A. Knopf, 1992)
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 22–25 min · **Rest**: 3 min
-
-**Ingredients**
-- 500 g button mushrooms, cleaned, sliced 5 mm thick
-- 3 garlic cloves, finely chopped (not minced to paste — Hazan uses coarsely chopped)
-- 15 g (3 tbsp) flat-leaf parsley, finely chopped
-- 4 tbsp extra-virgin olive oil
-- 1 tsp fine sea salt
-- Freshly ground black pepper
-- Optional: a small amount of dry white wine to deglaze (30 ml)
-
-**Method**
-1. Preheat oven to 210 °C (410 °F). Spread mushroom slices on a large sheet pan in a single layer (do not crowd). Drizzle with olive oil; season with salt and pepper; toss.
-2. Insert the MEATER probe horizontally into the thickest slice near the centre of the pan.
-3. Roast 18–20 minutes until the mushroom slices are golden-brown and most moisture has evaporated.
-4. In the last 3 minutes, scatter the garlic and parsley over the mushrooms; return to oven briefly.
-5. **Pull at 82–86 °C (180–187 °F).** Hazan: "The garlic should be just golden — never darkened." Final serving temperature: **82–86 °C / 180–187 °F** (golden, garlic-parsley bright, Italian).
-
----
 
 ## Tree position
 
@@ -126,4 +21,206 @@ Champinjoner (*Agaricus bisporus*) ugnsrostade vid 200–220 °C koncentrerar si
 | Cut slug | `button_mushrooms` |
 | Method slug | `oven_roast` |
 | File | `button_mushrooms-oven_roast.md` |
-| Full path | `docs/recipe_research/vegetables/mushrooms/button_mushrooms-oven_roast.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/vegetables/mushrooms/button_mushrooms-oven_roast.md` |
+
+## Cut profile
+
+Roasting a button mushroom is a drying operation carried out in moving hot air: the oven has to
+remove the water the cap is mostly made of before its surface can brown, and it does that to a whole
+tray at once rather than to one pan. The mushroom has no fat to render and no collagen to soften, so
+the only structure at stake is the chitin cell wall, which turns from spongy to firm to leathery as
+it loses water. That is why every source here spreads the caps in a single layer and most of them
+give the tray room and time rather than a probe: a piled tray steams, a spread one roasts. The
+method also allows the two variants this cut actually sees in home kitchens — caps roasted bare and
+dressed afterwards, and caps stuffed and gratinated, where the filling protects the interior from
+the dry air. Because a mushroom holds so little heat, nothing carries over once the tray leaves the
+oven, and the texture it has at that moment is the texture it is served with.
+
+## Styckesprofil
+
+Ugnsrostning av champinjon är en torkning i varm, cirkulerande luft: ugnen ska få bort det vatten
+hatten till största delen består av innan ytan kan brynas, och den gör det med en hel plåt på en gång
+i stället för med en panna. Svampen har inget fett att rendera och ingen bindväv att mjuka upp, så
+det enda som står på spel är cellväggarna av kitin, som går från svampiga till fasta till läderartade
+i takt med att vattnet försvinner. Därför sprider alla källor här svampen i ett enda lager och de
+flesta ger plåten plats och tid i stället för en termometer: en staplad plåt ångar, en utspridd
+rostar. Metoden rymmer också de två varianter svampen faktiskt möter i svenska kök — hattar som
+rostas nakna och dressas efteråt, och hattar som fylls och gratineras, där fyllningen skyddar
+insidan från den torra luften. Eftersom svampen lagrar så lite värme finns ingen eftervärme när
+plåten lämnar ugnen, och den konsistens den har då är den som serveras.
+
+## Source recipes
+
+### 1. Ingela Persson / Ekolådan — Gratinerade champinjoner med bröd och parmesan (Swedish)
+**Inspired by**: Ingela Persson, "Gratinerade champinjoner med bröd och parmesan", Ekolådan; https://ekoladan.se/recept/gratinerade-champinjoner-med-brod-och-parmesan (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: about 10 min · **Rest**: none
+
+*The Swedish gratin: the mushrooms are browned in a pan first, then finished in the oven under torn sourdough and parmesan — ten minutes of oven work in two stages.*
+
+**Ingredients**
+- 1 tray of button mushrooms
+- 1 tbsp olive oil
+- 1 shallot, finely chopped
+- 1 garlic clove, finely chopped
+- A knob of butter
+- Salt and pepper
+- 2 tbsp chopped parsley
+- 1 slice of sourdough bread, ideally a few days old
+- ½ dl grated parmesan
+
+**Method**
+1. Set the oven to 200 °C.
+2. Cut the mushrooms into smaller pieces and fry them in a hot pan in the olive oil until they take colour.
+3. Add the shallot, garlic and butter and let them fry for a couple of minutes; season with salt and pepper and stir in the parsley.
+4. Put everything in an ovenproof dish, crumble the bread over and turn it through.
+5. Insert the probe into the thickest piece, tip at its centre — no core temperature is given by the source.
+6. Gratinate in the oven about 5 minutes, then scatter the cheese over and gratinate about 5 minutes more, until the cheese has colour.
+7. **Pull temperature: not stated by source** — the cue is the cheese taking colour after roughly ten minutes in total.
+8. Final serving temperature: **not stated by source**.
+
+---
+
+### 2. Magazyn Kuchnia — Pieczarki faszerowane z piekarnika (Polish)
+**Inspired by**: Magazyn Kuchnia, "Pieczarki faszerowane z piekarnika"; https://magazyn-kuchnia.pl/magazyn-kuchnia/7,137782,31667401,pieczarki-faszerowane-z-piekarnika.html (fetched 2026-12-06, HTTP 200)
+**Serves**: 2–4 · **Prep**: about 20 min · **Cook**: 20–27 min · **Rest**: none
+
+*The Polish stuffed version, built for Wigilia: the chopped stems and gills are fried with onion and garlic, bound with breadcrumbs, packed back into the caps and baked at 180 °C, with the cheese added only for the last few minutes.*
+
+**Ingredients**
+- 16 large button mushrooms, or 8 portobello
+- 3 garlic cloves
+- 1 large onion
+- 50 g parsley
+- 50 g butter
+- 50 g dried breadcrumbs
+- Salt
+- Pepper
+- 120 g grated cheese, such as mozzarella
+- 2 tbsp olive oil
+
+**Method**
+1. Clean the mushrooms with a damp cloth, separate the caps from the stems and cut the gills out, keeping stems and gills.
+2. Make the filling: press the garlic, dice the onion, chop the stems and gills finely and chop the parsley.
+3. Heat a tablespoon of the butter in a pan and fry the onion, then two thirds of the garlic, then the chopped stems and gills, until the water from the mushrooms has evaporated; take off the heat, add the breadcrumbs and parsley, mix and season.
+4. Heat the oven to 180 °C. Brush the cleaned caps with a mix of the olive oil and the rest of the garlic, fill them and set them on a tray lined with parchment.
+5. Bake 15–20 minutes depending on the size of the caps, until nicely browned; then scatter the cheese over and bake 5–7 minutes more.
+6. Insert the probe into the filling of the largest cap — the source gives no core temperature.
+7. **Pull temperature: not stated by source** — the cue is browning at 15–20 minutes plus 5–7 minutes with the cheese.
+8. Serve with a salad. Final serving temperature: **not stated by source**.
+
+*The source's own tip: large mushrooms can stay watery even after half an hour, so they may be pre-baked empty for about 15 minutes before filling.*
+
+---
+
+### 3. Nagi / RecipeTin Eats — Garlic Butter Roasted Mushrooms (Australian)
+**Inspired by**: Nagi, "Garlic Butter Roasted Mushrooms", RecipeTin Eats; https://www.recipetineats.com/garlic-butter-roasted-mushrooms (fetched 2026-12-06, HTTP 200)
+**Serves**: 2 as a main, 4–5 as a side · **Prep**: 5 min · **Cook**: 25 min · **Rest**: none
+
+*The Australian card is the plainest and hottest of the four: 220 °C, one layer, no turning at all, because opening the oven costs colour.*
+
+**Ingredients**
+- 500 g button or Swiss brown mushrooms (or 8 large flat ones)
+- 50 g unsalted butter, melted
+- 1 tbsp olive oil
+- 2 garlic cloves, finely minced
+- ½ tsp each salt and pepper
+
+*Optional finishing flavour*
+- 1½ tbsp lemon juice
+- 1 tsp fresh thyme leaves
+
+**Method**
+1. Preheat the oven to 220 °C (200 °C fan).
+2. Toss the mushrooms with the butter, oil, garlic, salt and pepper in a large bowl.
+3. Spread them on a baking tray and roast for 25 minutes without tossing or turning.
+4. Insert the probe into the thickest mushroom before it goes in — the source states no internal temperature.
+5. **Pull temperature: not stated by source** — the cue is 25 minutes at 220 °C with the oven left closed.
+6. Remove from the oven; if using the lemon and thyme, push the mushrooms to one side of the tray, drizzle with lemon, sprinkle with thyme and toss. Final serving temperature: **not stated by source**.
+
+---
+
+### 4. Michele Urvater / Food Network — Oven Roasted Mushrooms (American)
+**Inspired by**: Michele Urvater, "Oven Roasted Mushrooms", Food Network; https://www.foodnetwork.com/recipes/oven-roasted-mushrooms-recipe-1912890 (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 20 min · **Rest**: none
+
+*The American chef's version roasts at 450 °F for twenty minutes and stirs once or twice — the one source here that turns the tray, and the shortest, hottest bake of the four.*
+
+**Ingredients**
+- Vegetable or olive oil
+- 1 pound (450 g) cultivated mushrooms, trimmed, halved or quartered
+- 3 garlic cloves, peeled and crushed
+- Salt and freshly ground black pepper
+
+**Method**
+1. Preheat the oven to 450 °F (about 230 °C).
+2. Lightly oil a shallow baking pan large enough to hold the mushrooms in a single layer.
+3. Add the mushrooms and toss with 2–3 tablespoons of oil; add the garlic and season with salt.
+4. Insert the probe into the thickest piece — no core temperature is given by the source.
+5. Roast for 20 minutes, stirring occasionally, until the mushrooms are browned.
+6. **Pull temperature: not stated by source** — the cue is browning at 450 °F with an occasional stir.
+7. Season with pepper and serve. Final serving temperature: **not stated by source**.
+
+---
+
+## Temperature evidence — the consensus gate is not met
+
+This leaf holds **4 source recipes from four national traditions** (Swedish, Polish, Australian,
+American) covering **two culinary groups** (B, D), so the collection gate is satisfied. The analysis
+gate is not: not one of the four states a pull temperature or a final serving temperature. The
+oven is given in degrees because that is the only number a mushroom recipe contains.
+
+| Source | Tradition (group) | Oven | Time given | Pull stated | Final temperature |
+|--------|-------------------|------|-----------|-------------|-------------------|
+| Ekolådan (Persson) | Swedish (D) | 200 °C | about 5 + 5 min | not stated | not stated |
+| Magazyn Kuchnia | Polish (D) | 180 °C | 15–20 + 5–7 min | not stated | not stated |
+| RecipeTin Eats (Nagi) | Australian (B) | 220 °C / 200 °C fan | 25 min | not stated | not stated |
+| Food Network (Urvater) | American (B) | 450 °F (about 230 °C) | 20 min | not stated | not stated |
+
+The spread is 180 °C to about 230 °C for a bare tray, and that spread is the finding: the Polish
+card bakes at the lowest heat because its caps are stuffed and would dry out empty, the Swedish one
+splits the work between a pan and a short gratin, and the two bare-tray recipes go hot and fast
+because colour is the whole point. Time moves inversely with heat in exactly the way that suggests
+the cook is watching the surface, not the clock.
+
+## What makes this method special
+
+The oven's contribution is bulk drying: a whole tray loses its surface water at once, and the air
+keeps replacing itself so the vapour does not sit on the caps the way it does in a pan. That makes
+roasting the most even of the dry methods for a mixed punnet, and it is also the only one here that
+can brown a mushroom while something else — breadcrumbs, cheese, a filling — sits on top of it.
+Where the pan rewards a hot floor, the oven rewards space and patience: the same tray piled up
+steams exactly like a crowded pan. The two-stage gratins show the trade-off plainly — browning
+first in a pan and finishing under a topping keeps the mushroom's own crust, while stuffing it raw
+protects the interior and gives up the crust.
+
+## Summary
+
+Oven roasting turns button mushrooms into shrunken, deeply savoury caps with a browned tray side and
+a firm, drier bite than the pan gives, and it does it without the cook standing over them. It is the
+right method for a large quantity, for a mixed punnet and for stuffed caps; it is the wrong one when
+the mushrooms are an afterthought to a steak that is already resting. The cook gains evenness, volume
+and hands-off time, and gives up the speed and the continuous control of the pan.
+
+## Collection status and search log
+
+- **Rebuilt 2026-12-06.** The previous version attributed four recipes to cookbooks (Kurihara,
+  Jaffrey, Roden, Hazan) with pull temperatures of 82–86 °C that no source states; it was replaced
+  entirely. Every recipe above was fetched and read on 2026-12-06.
+- **Languages and terms searched**: Swedish (`rostade champinjoner`, `champinjoner i ugnen`,
+  `gratinerade champinjoner`), Polish (`pieczarki z piekarnika`, `pieczarki faszerowane`), German
+  (`Champignons aus dem Ofen`), English (`roasted mushrooms`, `garlic butter roasted mushrooms`).
+- **Fetched and read in full (HTTP 200, 2026-12-06)**: ekoladan.se, magazyn-kuchnia.pl,
+  recipetineats.com, foodnetwork.com.
+- **Examined and not used**: arla.se *Rostad pumpa med champinjoner* and tasteline.com
+  *Ugnsgratinerade champinjoner* and receptfavoriter.se *Fyllda champinjoner* (all Swedish — a
+  second Swedish card would break the one-tradition-per-leaf rule), seriouseats.com (article text
+  only, no method returned), bbc.co.uk/food *How to cook mushrooms* (one page carrying three
+  methods, so it cannot stand as one method's source recipe), greatbritishchefs.com (a how-to, not a
+  recipe with quantities).
+- **Culinary groups represented**: B (Australian, American), D (Swedish, Polish). **Group A and
+  Group C are absent from this leaf** — nothing East or South Asian, Arabic or North African was
+  fetched for oven-roasted button mushrooms, and the Turkish *fırında kaşarlı mantar* seen in search
+  results was not read.
+- **Numeric sources**: 0. No `## Temperature consensus` is opened.
+
+> ⚠️ **COLLECTION COMPLETE (4 sources, four national traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.

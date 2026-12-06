@@ -6,11 +6,11 @@ name: Pork Leg Roast × Slow Cooker
 category: pork
 meat: pig
 cut_type: Roasts
-rest_time_min: 5
+rest_time_min: 10
 rest_time_max: 15
 carryover_temp_c: 2
 -->
-# Pork Leg / Hock × Slow Cooker — Recipe Temperature Research
+# Pork Leg × Slow Cooker — Recipe Temperature Research
 
 ## Tree position
 
@@ -21,142 +21,158 @@ carryover_temp_c: 2
 | Cut slug | `pork_leg` |
 | Method slug | `slow_cooker` |
 | File | `pork_leg-slow_cooker.md` |
-| Full path | `docs/recipe_research/pork/roasts/pork_leg-slow_cooker.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/pork/roasts/pork_leg-slow_cooker.md` |
 
 ## Cut profile
 
-Pork leg and hock (Schweinshaxe / Stelze) is an ideal slow-cooker cut. The dense connective tissue and bone marrow require long, low moist heat — exactly what a slow cooker delivers. The hock goes into the pot with aromatics, liquid, and seasoning, and over 6–8 hours on LOW the meat slowly detaches from the bone, the skin softens, and the braising liquid concentrates. A brief blast of oven heat at the end restores the traditional crisp skin if desired. The MEATER probe is placed in the thickest meat mass, away from the bone, throughout the long cook.
+The hock — tibia, fibula, the tendons of the lower leg and a thick skin over a thin fat layer — is
+the part of the pig that does the work and therefore the part that needs the most time. A slow
+cooker is a covered pot held just under the boil for hours without attention, which is the same
+physics as a braise, and it takes this cut for the same reason: the collagen in the tendons and
+skin needs hours above roughly 70 °C to turn into gelatine, and nothing about a hock is damaged by
+being held there longer.
 
-Target internal temperature: **85–90 °C (185–194 °F)** pull-apart. The slow cooker environment will hold the meat at this range safely for extended periods.
+The appliance has one real limitation with this cut. The element is under the pot and the lid is
+not hot enough to dry a skin, so the rind comes out soft and pale; cooks who want crackling move
+the hock to a hot oven or grill for the last ten to fifteen minutes, and cooks who do not serve it
+with the skin on and put the crunch elsewhere. Carryover is small: the meat leaves a pot it has been
+sitting in for hours.
 
 ## Styckesprofil
 
-Slow cooker gör rimmad fläsklägg mört utan tillsyn: den fuktiga, jämna värmen löser upp bindväven kring skenbenet under några timmar. Lägg lägget i grytan med lite vatten och kryddor och låt det gå tills köttet lossnar från benet. Ytan blir inte krispig, så avsluta i ugn om du vill ha det.
+Slow cooker är samma idé som bräsering men utan tillsyn: lägget ligger i en sluten gryta strax under
+kokpunkten i flera timmar och bindväven löser upp sig medan kocken gör annat. För svensk rimmad lägg
+fungerar det bra, men svålen blir mjuk och blek — vill man ha spröd svål får lägget gå i het ugn
+eller under grill i en kvart efteråt. Lägg lägget på grönsaker eller potatis så att det inte står
+direkt mot botten, och häll i vätska men inte mer än att det ångar snarare än kokar. Slutpunkten är
+att benet går att dra ut, inte en siffra på termometern.
 
 ## Source recipes
 
-### 1. Zwiebelschweinshaxen im Crockpot (inspired by Chefkoch.de)
-**Inspired by**: Chefkoch.de; https://www.chefkoch.de/rezepte/3292381488829058/ (fetched 2026-04-25). *"Zwiebelschweinshaxen im Crockpot — onion pork hock in the slow cooker."*
-**Serves**: 2 · **Prep**: 20 min · **Cook**: 7 hr (slow cooker) + 15 min (oven grill)
+### 1. ChilliBite — Golonka w piwie z wolnowaru (Polish)
+**Inspired by**: ChilliBite.pl, "Fantastyczna golonka w piwie" (golonka in beer from the slow cooker); http://www.chillibite.pl/2015/10/fantastyczna-golonka-w-piwie.html (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 30 min marinating + 10 min browning · **Cook**: 4.5–5 h on HIGH (6–7 h if bone-in) · **Rest**: not stated by source
+
+*Boneless knuckles rubbed with garlic, oil and marjoram, browned skin-side down, then cooked on HIGH
+over beer with potatoes, carrot and celeriac underneath — the author notes the slow cooker runs at
+about 82 °C and never above 90 °C.*
 
 **Ingredients**
-- 2 pork hocks, ~1 kg total
-- 1 kg onions, thickly sliced
-- 2 cups (500 ml) water
-- 3 bay leaves
-- 3 garlic cloves, sliced
-- 2 tbsp white wine vinegar
-- 2 tbsp oil
-- 1 tbsp cornstarch (optional, to thicken sauce)
-- Salt, black pepper
+- 4 small boneless pork knuckles, about 1.5 kg
+- 2 garlic cloves
+- 4 tbsp olive oil
+- A pinch of salt, freshly ground pepper, hot paprika
+- 1 tbsp marjoram (or leaves from 2 fresh sprigs)
+- 2 carrots
+- 8 potatoes
+- ½ celeriac
+- Thyme or fresh marjoram sprigs
+- 2 tbsp home-made vegetable stock powder (*vegeta*)
+- 400 ml light beer
 
 **Method**
-1. Score the skin of the hocks in a diamond pattern. Season generously with salt and pepper.
-2. Heat oil in a large frying pan and brown hocks on all sides over high heat, about 3–4 minutes per side.
-3. Layer half the onions on the bottom of the slow cooker insert. Place browned hocks on top. Scatter remaining onions and garlic around and over the hocks. Add bay leaves.
-4. Mix water with vinegar and pour over everything.
-5. Cook on HIGH for 1 hour, then switch to LOW for 6 hours (or LOW only for 8 hours total).
-6. Insert MEATER probe into the thickest part of the hock. **Pull at 85–90 °C (185–194 °F)** when meat is separating from the bone.
-7. Transfer hocks to a foil-lined baking tray. Grill at 220 °C for 10–15 minutes until skin is crisp and blistered.
-8. **Rest 10 min**. Strain and reduce slow-cooker juices with dissolved cornstarch for a gravy. Serve with potato salad or Sauerkraut.
-*Final temperature after oven grill: 87–92 °C (189–198 °F).*
+1. Grate the garlic, mix with the oil and seasonings and rub it into the meat (boneless knuckles are
+   usually sold split, which makes this easy). Leave to marinate about 30 minutes.
+2. Scrub the carrots, celeriac and potatoes and cut them into large pieces.
+3. Brown the knuckles skin-side down in hot oil until golden.
+4. Put them in the slow cooker, lay the thyme or marjoram on the meat, pile the vegetables on top,
+   season them with the stock powder and pour in the beer.
+5. Cover and cook on HIGH about 4.5–5 hours (6–7 hours if the knuckles are bone-in), until a fork
+   goes in easily.
+6. Insert the probe into the thickest meat away from the bone near the end of the cook. **Pull temperature: not stated by source** — the author gives the cooker's temperature (about 82 °C,
+   never above 90 °C) and the fork as the test. Final serving temperature: **not stated by source**.
+7. Serve with the vegetables it cooked with; the author notes the knuckles can be finished under the
+   oven grill if a crisp skin is wanted.
 
 ---
 
-### 2. Chinese Red Braised Ti Pang (slow cooker adaptation) (inspired by The Woks of Life)
-**Inspired by**: The Woks of Life (Bill, Judy, Sarah, and Kaitlin Leung); https://thewoksoflife.com/chinese-braised-ti-pang-pork/ (fetched 2026-04-25). *"Ti Pang (蹄膀) — slow-cooker adaptation of the classic Shanghainese red-braised pork hock."*
-**Serves**: 6 · **Prep**: 20 min · **Cook**: 7–8 hr (LOW)
+### 2. Connie Veneracion / Umami Days — Sancocho-inspired slow cooked pork hock and vegetables (Filipino)
+**Inspired by**: Umami Days, "Sancocho-inspired slow cooked pork hock and vegetables" (Connie Veneracion); https://cooking.umamidays.com/sancocho-inspired-slow-cooked-pork-hock-and-vegetables (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 4 h 30 min · **Rest**: not stated by source
 
-*Slow-cooker adaptation: the original recipe simmers for 3 hours on the stovetop; for slow cooker, reduce liquid slightly and cook on LOW 7–8 hours.*
+*A Filipino cook's adaptation of the Latin American sancocho: sliced hock parboiled, then slow
+cooked with chorizo, tomato and bay until the rind and tendons are gelatinous, with cabbage, corn
+and saba banana added at the end.*
 
 **Ingredients**
-- 1.4 kg (3 lb) pork front hock, bone-in
-
-*Spice pouch:*
-- 2 star anise, 3 cloves, 1 small cinnamon stick
-- 1 tsp Sichuan peppercorns, 1 tsp fennel seeds
-- 1 black cardamom pod, 3 bay leaves, dried orange peel
-
-*Braising liquid:*
-- 5 cm (2 in) ginger, sliced; 3 scallions, knotted
-- 4 garlic cloves, smashed
-- 3 tbsp Shaoxing wine
-- 40 g rock sugar
-- 3 tbsp light soy sauce, 2 tbsp dark soy sauce
-- 300 ml water (reduced from stovetop version)
+- 1 kg sliced pork hock
+- 200 g Spanish-style chorizo, sliced
+- 3–4 plum tomatoes, diced
+- 1–2 yellow onions, peeled and sliced
+- 6–8 garlic cloves, peeled and pounded
+- 2–3 bay leaves
+- 2 pinches dried oregano
+- Salt and pepper
+- 1 small cabbage, quartered
+- 1–2 sweet corn cobs, quartered
+- 3–4 saba bananas, peeled and halved
+- Cilantro, to garnish
 
 **Method**
-1. Blanch hock in boiling water 5 minutes. Rinse, pat dry.
-2. Sear all sides in oil in a wok over high heat until deeply golden, 10 minutes.
-3. Transfer hock to slow cooker. Add all aromatics and braising liquid; tuck spice pouch in beside.
-4. Cook on LOW for **7–8 hours**, turning hock once at the halfway point if possible.
-5. Insert MEATER probe before start. **Pull at 88–90 °C (190–194 °F)** when meat is completely soft.
-6. Remove hock. Strain braising liquid into a saucepan; reduce by half over high heat to form a glaze.
-7. **Rest 10 min**. Pour glaze over hock. Serve over white rice or noodles.
-*Final temperature: 90–95 °C (194–203 °F).*
+1. Boil about 8 cups of water, slide in the hock and cook uncovered over high heat about 10 minutes,
+   until scum rises; strain and rinse well.
+2. Put the parboiled hock in the slow cooker with the chorizo, onion, garlic, tomatoes, bay leaves
+   and oregano; season with a teaspoon of salt and a quarter teaspoon of pepper.
+3. Pour in enough boiling water to cover by about two inches.
+4. Set the cooker to HIGH until the water boils (about an hour), then switch to LOW and cook until
+   the pork is very tender — the source gives three and a half to four hours in total, at which
+   point the rind and tendons are gelatinous.
+5. Insert the probe into the thickest meat away from the bone before the vegetables go in. **Pull temperature: not stated by source** — the source's cue is rind and tendons "so soft that they
+   get squished" between tongue and palate. Final serving temperature: **not stated by source**.
+6. Add the cabbage and corn, turn to HIGH and cook 20–30 minutes, then add the bananas for a further
+   10–15 minutes. Taste, adjust the salt, and finish with torn cilantro.
 
 ---
 
-### 3. Ovnbagt svineskank med rodfrugter (slow cooker adaptation) (inspired by Madensverden.dk)
-**Inspired by**: Madensverden.dk (Holger Rørby Madsen); https://madensverden.dk/ovnbagt-svineskank-med-rodfrugter/ (fetched 2026-04-25). *"Ovnbagt svineskank — oven-baked pork shank with root vegetables; adapted here for the slow cooker."*
-**Serves**: 4 · **Prep**: 20 min · **Cook**: 8 hr (LOW)
+## Temperature evidence — the consensus gate is not met
 
-*Slow-cooker adaptation: the original recipe bakes at 120 °C for 8 hours (4 hr covered + 4 hr uncovered). For the slow cooker, cook on LOW 8 hours, then crisp skin briefly under the oven grill.*
+Two recipes from two traditions (Polish, Filipino). Neither states a core temperature; the Polish
+source is the more useful of the two because it states the appliance's own temperature.
 
-**Ingredients**
-- 1 large pork hock (svineskank), ~1.2 kg
-- 1 tbsp fresh thyme leaves
-- 1 tsp coarse salt
-- 2 carrots, roughly chopped
-- 1 parsley root (or parsnip), chopped
-- ½ celeriac, cubed
-- 200 ml cream (piskefløde)
-- Black pepper
+| Source | Tradition | Internal temperature | Done cue the source gives |
+|--------|-----------|----------------------|---------------------------|
+| ChilliBite | Polish | not stated; cooker runs at about 82 °C, never above 90 °C | fork goes in easily, 4.5–5 h on HIGH |
+| Umami Days | Filipino | not stated | rind and tendons gelatinous, 3.5–4 h | 
 
-**Method**
-1. Score the rind of the hock in a diamond pattern. Rub all over with thyme and salt.
-2. Place root vegetables on the bottom of the slow cooker to form a rack. Rest hock on top.
-3. Pour cream over the vegetables (not over the hock skin).
-4. Cook on LOW for **8 hours**.
-5. Insert MEATER probe before start. **Pull at 85–88 °C (185–190 °F)** when meat is tender.
-6. Transfer hock to a hot grill or 240 °C oven for 10–15 minutes to crisp the skin.
-7. **Rest 10 min**. Serve with root-vegetable cream purée and pickled vegetables.
-*Final temperature: 87–90 °C (189–194 °F).*
+Zero numeric sources, so the analysis gate is not met and no `## Temperature consensus` table is
+opened. This leaf is also **below the collection floor** — `RECIPE_COLLECTION_TOR.md` asks for four
+to six source recipes, and only two real slow-cooker recipes for this cut were found and read. It is
+kept as an honest partial rather than filled with adaptations of oven recipes, which is what the
+previous version of this file contained.
 
----
+## What makes this method special
 
-### 4. Stinco di maiale al forno (slow cooker adaptation) (inspired by Giallo Zafferano)
-**Inspired by**: Ricette GialloZafferano; https://ricette.giallozafferano.it/Stinco-di-maiale-al-forno-con-patate.html (fetched 2026-04-25). *"Stinco di maiale al forno con patate — adapted for the slow cooker from the classic Italian oven recipe."*
-**Serves**: 4 · **Prep**: 15 min · **Cook**: 7 hr (LOW)
+A slow cooker is a braise with the heat source under the pot and no browning surface, held by a
+thermostat at a temperature the manufacturer chooses — the Polish source measured hers at about
+82 °C, which is why the meat never simmers hard and never needs watching. Because the air above the
+liquid stays cool, the skin cannot dry and crisp; the gelatine in it simply softens. What the method
+does give is a long, unattended hold in exactly the band where collagen hydrolyses, which is what a
+hock needs.
 
-*Slow-cooker adaptation: the original bakes at 200 °C uncovered for 1 hr 45 min. For slow cooker, brown the shank first, then cook LOW 6–7 hours. Giallo Zafferano explicitly states 75–85 °C as the internal target.*
+## Summary
 
-**Ingredients**
-- 800 g pork shank (stinco di maiale)
-- 500 g baby potatoes
-- 4 garlic cloves
-- Fresh rosemary and thyme
-- 50 ml dry red wine
-- 200 ml water or broth
-- Olive oil, salt, black pepper
+A slow cooker gives a hock that falls off the bone with no attention at all, in a broth that sets to
+a jelly when cold — the same result as a covered braise on the stove, with less control over the
+heat and none over the skin. The skin comes out soft, so this is the method for serving the meat
+with its sauce and putting the crackle elsewhere, or for finishing the hock in a hot oven afterwards.
 
-**Method**
-1. Season shank with salt, pepper, rosemary, and garlic.
-2. Sear on all sides in olive oil over high heat, about 5 minutes per side.
-3. Place potatoes in slow cooker, rest shank on top. Add garlic, herbs, wine, and water.
-4. Cook on LOW for **6–7 hours** until meat is very tender.
-5. Insert MEATER probe before start. **Pull at 75–80 °C (167–176 °F)** for sliceable; **85 °C (185 °F)** for pull-apart. (Giallo Zafferano target: 75–85 °C.)
-6. Transfer shank to a hot oven (220 °C) for 10 minutes for colour if desired.
-7. **Rest 10 min**. Serve with potatoes and pan juices.
-*Final temperature: 80–85 °C (176–185 °F).*
+## Collection status and search log
 
----
+- **Rebuilt 2026-12-06.** The previous leaf held four recipes that were explicitly labelled
+  "slow-cooker adaptation" of the oven-roast leaf's recipes — invented variants of real dishes, with
+  invented pull temperatures. Under `RECIPE_COLLECTION_TOR.md` that is a synthesised composite, not
+  a source recipe, and all four are removed.
+- **Searched in-language (2026-12-06):** Polish (`golonka w wolnowarze`, `golonka z wolnowaru`),
+  English (`slow cooker pork hock recipe`, `slow cooker pork knuckle`), Swedish (`fläsklägg slow
+  cooker`), Danish (`svineskank slow cooker`).
+- **Fetched and read in full (HTTP 200, 2026-12-06):** chillibite.pl, cooking.umamidays.com.
+- **Examined and not used:** foodleclub.com "Crispy Eisbein in a Ninja" (a multi-cooker pressure
+  cook followed by a grill, not a slow-cooker cook); "slow cooker ham hock" results (cured ham hock
+  belongs to `ham.md`, not this cut).
+- **Searched and found absent:** no Swedish, Danish or German slow-cooker recipe for the fresh or
+  cured hock was found in-language; the appliance is not part of those kitchens' written tradition
+  for this cut.
+- **Culinary groups represented:** A (Filipino), D (Polish). **Groups B and C empty.**
+- **Numeric sources:** 0. **No `## Temperature consensus` is opened.**
 
-## Temperature summary
-
-| Stage | Target temp | Notes |
-|-------|-------------|-------|
-| USDA pork minimum | 63 °C (145 °F) | Not relevant for slow-cooked hock |
-| Sliceable tender | 75–80 °C (167–176 °F) | Collagen partially converted |
-| Pull-apart tender | 85–90 °C (185–194 °F) | Optimal slow-cooker target |
-| Chinese red-braise | 90–95 °C (194–203 °F) | Extended cook for maximum gelatin |
+> ⚠️ **COLLECTION FLOOR NOT MET (2 sources of the 4–6 required) — ANALYSIS GATE NOT MET (0 numeric sources).** This is a documented partial, not a finished leaf. Verified 2026-12-06.

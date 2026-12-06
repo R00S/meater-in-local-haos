@@ -13,6 +13,7 @@ recommended_doneness: safe
 methods:
 - braise
 - grill
+- oven_bake
 - pan_fry
 doneness:
 - name: safe
@@ -24,9 +25,9 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 2102
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
-quality_assessed: 2026-04-26
+improvement_potential: 1334
+cooking_methods_researched: 1 # Surveyed 2026-12-06 in Swedish, Danish, Turkish, Italian, British, American, Canadian and Australian sources. Four methods registered with a leaf each (braise, grill, oven_bake, pan_fry). Grill and oven_bake were missing from the list and are registered in this pass. Searched and not registered: air_fryer (US sources only, one tradition — recorded for a later pass), slow_cooker and pressure_cooker (turkey chili is a one-pot bean dish rather than a cook of this cut), steam and deep_fry (no source read).
+quality_assessed: 2026-12-06
 rest_time_min: 2
 rest_time_max: 3
 carryover_temp_c: 2
@@ -45,20 +46,66 @@ Livsmedelsverket, the Swedish food authority, treats minced meat as cooked throu
 
 Kalkonfärs mals av mörkt kött, vitt kött eller en blandning, och blandningen avgör resultatet: färs med lårkött är saftigare och smakrikare än ren bröstfärs. Den är magrare än nöt- och fläskfärs och tål därför mindre värme — rör om och ta den av värmen i tid. Färsen är blandad rakt igenom och måste värmas helt igenom, till skillnad från en hel bit. Livsmedelsverket räknar färs som genomstekt vid 70 °C. Appens måltemperatur är 74 °C.
 
+## Names for this cut in other languages
+
+| Group | Language / region | Name | What the source says it is | Status |
+|---|---|---|---|---|
+| D | Swedish | kalkonfärs; *Finaste Kalkonfärs* (product name) | Ingelsta Kalkon's product and recipe pages: "Kalkonfärs 450 g", "Finaste Kalkonfärs 600 g" — ground turkey meat | this cut |
+| B | British English | turkey mince | BBC Food, ingredient list: "500g/1lb 2oz turkey mince" | this cut |
+| B | American English | ground turkey; *93/7 lean ground turkey* (lean/fat ratio) | Once Upon a Chef: "1¼ lb 93% lean ground turkey" | this cut |
+| C | Turkish | hindi (the bird); *hindi göğüs* (breast, ground in the recipe) | Yemek.com: "500 gram hindi göğüs … Kıyma haline gelen hindi eti" — the bird and the breast, not a mince term | comparator |
+
+The Italian (*tacchino macinato*), German (*Putenhackfleisch*), Danish (*hakket kalkunkød*)
+and Norwegian names are **not** recorded here: the Danish spelling in this file's frontmatter and
+the Italian and German terms appeared in earlier passes without a fetched source behind them, and
+no page read in this pass states them. They stay unverified rather than being filled in.
+
+## Prominent recipes
+
+### Kalkonfärsbiffar med blomkål och kalkonbacon (Ingelsta Kalkon, Sweden)
+**Source**: Ingelsta Kalkon; https://www.ingelstakalkon.se/recept/kalkonfarsbiffar-med-blomkal-kalkonbacon (fetched 2026-12-06) · **Serves** 4
+Mince shaped into biffar, fried about three minutes a side until cooked through and served with
+cauliflower and turkey bacon — the Swedish weeknight reading of the cut, which judges by colour and
+states no core temperature.
+
+### Hindi Köfte (Ayşegül Uslu / yemek.com, Turkey)
+**Source**: yemek.com; https://yemek.com/tarif/hindi-kofte (fetched 2026-12-06) · **Serves** 4
+Köfte browned in the pan and then covered with a little water for 8–10 minutes, the Turkish way of
+keeping a lean mince moist after it has taken colour; the source gives no probe figure.
+
+### Polpette di tacchino al limone (Lulù Gargari / GialloZafferano, Italy)
+**Source**: GialloZafferano; https://www.giallozafferano.com/recipes/Lemon-turkey-meatballs.html (fetched 2026-12-06) · **Serves** 8 (32 meatballs)
+Lemon zest and parsley worked into the mince, browned and then finished covered for 15–20 minutes in
+the sauce, "until tender and well-cooked inside".
+
+### Grilled Turkey Burgers (Jennifer Segal / Once Upon a Chef, US)
+**Source**: onceuponachef.com; https://www.onceuponachef.com/recipes/turkey-burgers.html (fetched 2026-12-06) · **Serves** 8
+Italian turkey sausage mixed into 93/7 ground turkey and grilled covered for 8–10 minutes, **pulled at
+160 °F (71 °C)** so that the five-minute rest carries the patty to **165 °F (74 °C)** — the one
+recipe here that states both figures.
+
 ## Research files by cooking method
 
 - [Braise](./ground_turkey-braise.md)
 - [Grill](./ground_turkey-grill.md)
+- [Oven Bake](./ground_turkey-oven_bake.md)
 - [Pan Fry](./ground_turkey-pan_fry.md)
 ## Improvement potential
 
-2102
+1334
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Method file `ground_turkey-braise.md` copies `ground_turkey-pan_fry.md` — rewrite `ground_turkey-braise.md`'s cut profile — it must describe what the pan fry method does to this cut, not repeat another method's prose
-3. Method file `ground_turkey-braise.md` copies parent cut profile — rewrite `ground_turkey-braise.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-4. Method file `ground_turkey-pan_fry.md` copies parent cut profile — rewrite `ground_turkey-pan_fry.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+1. Culinary Group A is empty in all four leaves and its absence is **not** demonstrated: no South,
+   Southeast or East Asian in-language search has been made for minced turkey. Each leaf records the
+   row as an open gap rather than a wall.
+2. No leaf reaches three numeric sources, so none opens a `## Temperature consensus`. The numeric
+   evidence is concentrated in North America: 165 °F (74 °C) from Think Turkey and Once Upon a Chef,
+   plus Once Upon a Chef's 160 → 165 °F pull-and-rest for grilled patties.
+3. Methods seen and deliberately not registered: air fryer (one tradition only), slow cooker and
+   pressure cooker (the slow-cooked dishes found are bean pots that contain turkey rather than
+   cookings of the cut), steam and deep frying (no source read).
+4. The cut profile reasons about 70 versus 74 °C only; a fuller account of what the mince does
+   between 60 and 80 °C would need sources that state it, and none read here does.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
