@@ -1,0 +1,260 @@
+<!-- KCE:CUT_METHOD
+type: cut_method
+slug: roasted_carrots
+method: steam
+name: Roasted Carrots × Steam
+category: vegetables
+meat: root_vegetables
+cut_type: Root Vegetables
+rest_time_min: 0
+rest_time_max: 2
+carryover_temp_c: 1
+-->
+# Roasted Carrots × Steam — Recipe Temperature Research
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `vegetables` |
+| Cut type folder | `root_vegetables/` |
+| Cut slug | `roasted_carrots` |
+| Method slug | `steam` |
+| File | `roasted_carrots-steam.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/vegetables/root_vegetables/roasted_carrots-steam.md` |
+
+## Cut profile
+
+Steaming a carrot is cooking it in vapour rather than in air, water or fat, and the carrot punishes
+sloppiness less here than in any other method in this cut: there is no surface to dry out, nothing to
+burn and no sugar to scorch, so the whole question becomes how fast heat reaches the core. Two forms
+of the method are published and they behave differently. In the first, the carrot sits in a basket or
+colander above boiling water and is cooked by rising vapour alone; this is the form that gives the
+brightest colour and the firmest bite, and it is done in four to eight minutes. In the second, the
+carrot goes into a covered pan with butter or oil and a splash of water, and cooks in the steam that
+splash makes; the liquid is then either allowed to reduce to a glaze or poured back over. The Chinese
+*zhēng cài* family adds a third shape: the shredded carrot is dredged in flour before it is steamed,
+so the coating absorbs the surface moisture and the result is loose, translucent strands rather than
+a wet vegetable. What all three share is that a carrot cut to an even thickness steams evenly, and a
+carrot of uneven thickness is raw at the thick end while the thin end collapses.
+
+## Styckesprofil
+
+Att ånga en morot är att laga den i ånga i stället för i luft, vatten eller fett, och moroten är
+förlåtande här: det finns ingen yta som torkar, inget som bränns och inget socker som tar färg, så
+hela frågan blir hur fort värmen når kärnan. Det finns två publicerade former och de beter sig olika.
+I den första ligger moroten i en insats eller ett durkslag över kokande vatten och lagas av stigande
+ånga — det ger den klaraste färgen och det fastaste bettet och tar några minuter. I den andra läggs
+moroten i en gryta med lock, smör eller olja och en skvätt vatten, och den lagas i den ånga skvätten
+bildar; vätskan får sedan koka in till en glasyr eller hälls tillbaka över morötterna. Den kinesiska
+*zhēng cài*-familjen har en tredje form: den rivna moroten vänds i mjöl före ångningen, så att mjölet
+tar upp ytfukten och resultatet blir lösa, genomskinliga strån i stället för en blöt grönsak.
+Gemensamt för alla tre är att en morot skuren i jämn tjocklek ångas jämnt, medan en ojämn morot är rå
+i den tjocka änden när den tunna redan fallit ihop. Stick med en kniv i den tjockaste biten — ytan
+säger ingenting om kärnan, och ingen av källorna anger någon temperatur att sikta på.
+
+## Source recipes
+
+### 1. Holger Rørby Madsen / Madens Verden — Dampede gulerødder med masser af smag (Danish)
+**Inspired by**: Holger Rørby Madsen, "Dampede gulerødder med masser af smag", Madens Verden, published 10 October 2017, updated 20 June 2023; https://madensverden.dk/dampede-guleroedder-masser-smag (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: a few minutes · **Cook**: 8–10 min covered · **Rest**: none
+
+*The Danish card is the butter-steam form stated plainly: the carrots are halved lengthways and go into a hot sauté pan with oil, water and salt under a lid, and the source's own cue is that the liquid has almost boiled away when they are ready.*
+
+**Ingredients**
+- 500 g carrots
+- 2 tbsp olive oil
+- 1 dl water
+- Coarse salt
+- A little fresh thyme, optional
+
+**Method**
+1. Scrub and wash the carrots thoroughly; the source deliberately does not peel them, saying they lose some of their flavour if peeled.
+2. Cut the carrots in half lengthways and put them in a hot, large sauté pan or pot — the source prefers a large pan with a lid.
+3. Pour over a little olive oil with a little water and coarse salt; fresh thyme may be added but is not necessary.
+4. Put the lid on and cook over medium heat for about **8–10 minutes**, until they are almost tender but not boiled out. Turn them a couple of times during the cook.
+5. The liquid should have almost boiled away by then; if not, take the lid off for the last few minutes. Test with a meat pin or a fork; take them off earlier if you want them rawer.
+6. Spoon the liquid left in the pan back over the carrots when serving — the source is explicit that the flavour is there. **Pull temperature: not stated by source** — the cue is 8–10 minutes and a fork. **Final serving temperature: not stated by source**.
+
+---
+
+### 2. Coop — Ångade morötter med kålmjölk (Swedish)
+**Inspired by**: Coop Sverige, "Ångade morötter med kålmjölk", 21 March 2019; https://www.coop.se/recept/angade-morotter-med-kalmjolk/ (fetched 2026-12-06, HTTP 200)
+**Serves**: 8 buffet portions · **Prep**: included in 20 min · **Cook**: 5–8 min · **Rest**: none
+
+*The Swedish card is the basket form: split carrots steamed in a colander over boiling water with a lid on, five to eight minutes, then dressed with oil and salt and served under a cabbage milk. The carrots are one component of a composed dish, and the leaf cites it for the carrot step.*
+
+**Ingredients**
+- 2 bunches young carrots
+- 1 tbsp high-quality olive oil
+- ½ tsp flaky salt
+- ½ tsp black pepper from a mill
+- For the cabbage milk: 500 g shredded pointed or savoy cabbage, 3 finely chopped shallots, 5 dl chicken stock, 2 dl whole milk, 2 tbsp coarsely chopped mint, 1 tbsp olive oil, pepper and salt
+
+**Method**
+1. Boil the cabbage and shallots in the stock until the cabbage is soft, about 8 minutes, then blend smooth and add the milk and mint; season with olive oil, salt and pepper.
+2. Wash the carrots and split them lengthways.
+3. **Steam the carrots in a colander over boiling water with a lid over**, until lightly soft, **5–8 minutes**. Put them on a serving dish, trickle over olive oil and salt.
+4. Blend the cabbage milk fluffy and pour it over the carrots, grind over pepper and top with the acidulated cabbage. **Pull temperature: not stated by source** — the cue is "ånga tills de är lätt mjuka". **Final serving temperature: not stated by source**.
+
+---
+
+### 3. Sonja Overhiser / A Couple Cooks — Easy Steamed Carrots (American)
+**Inspired by**: Sonja Overhiser, "Easy Steamed Carrots", A Couple Cooks, published 10 October 2025; https://www.acouplecooks.com/steamed-carrots (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 4–5 min · **Rest**: none
+
+*The American card is the plainest statement of the basket method and the only one in this leaf that spells out the rule the others assume: the water must be boiling before the carrots go in, or they stew instead of steaming.*
+
+**Ingredients**
+- 8 medium carrots (1 pound / 450 g)
+- 1 tbsp olive oil or butter
+- ¼ tsp plus a pinch kosher salt
+- 1 tbsp chopped fresh thyme (the source used thyme and parsley)
+- 2 lemon wedges
+
+**Method**
+1. Peel and slice the carrots into ¼-inch (about 6 mm) slices on the bias.
+2. Put about 1 inch (2.5 cm) of water in a pot and bring it to a boil; if the steamer basket has no handle, put it in now so the water surface sits right under the basket.
+3. Once the water boils, add the carrots, cover with a lid and **steam about 4–5 minutes**, until just crisp tender. Test with a fork.
+4. Remove carefully to a bowl and toss with the olive oil or butter, the salt and the thyme; spritz with the lemon. **Pull temperature: not stated by source** — the cue is 4–5 minutes and a fork. **Final serving temperature: not stated by source**.
+
+---
+
+### 4. Jean-Paul Terrusse / Référentiel Restauration Collective — Légumes étuvés au beurre (French)
+**Inspired by**: Jean-Paul Terrusse, "Légumes étuvés au beurre", Référentiel Restauration Collective, 15 December 2025; https://www.referentiel-restauration-collective.fr/recette/legumes-etuves-au-beurre-2/ (fetched 2026-12-06, HTTP 200)
+**Serves**: 100 covers · **Prep**: 25 min · **Cook**: 35 min · **Rest**: none
+
+*The French catering card is the one source in this whole cut that probes the vegetable: the étuvage is cooked covered at low heat and checked with a probe thermometer to **85 °C at the core**. It is written for 100 covers and mixes roots, with the carrot given its own timing line in the chef's notes.*
+
+**Ingredients**
+- 8 kg root vegetables (carrots)
+- 13 kg turnips
+- 13 kg leeks
+- 4 kg sliced fennel
+- 800 g butter
+- Salt and white pepper, flat parsley
+
+**Method**
+1. Mise en place: bring the vegetables out to thaw slowly, chop the parsley finely and divide the butter into pieces.
+2. Pre-cook: melt 200 g of the butter in the tilting bratt pan over medium heat and sweat the vegetables for **5 minutes without colouring**, to drive off excess water.
+3. Main cook: **étuver covered with 0.5 L water for 18–20 minutes over low heat**. Check the cook with a probe thermometer: **85 °C at the core**. The vegetables should be tender but still firm.
+4. Season with salt and white pepper, work in the remaining 600 g of butter in pieces to glaze, and finish with the parsley.
+5. Serve at 130 g per portion, held above 63 °C in the bain-marie. The chef's note gives carrots and turnips 20 minutes, then leeks 10 and fennel 5. **Pull temperature: 85 °C core** — the only numeric figure in this cut. **Final serving temperature: not stated by source** — the 63 °C given is the holding-bath floor, not a serving target.
+
+---
+
+### 5. 大小楠楠 / 下厨房 — 粉蒸胡萝卜丝 (Chinese, Henan)
+**Inspired by**: 大小楠楠, "粉蒸胡萝卜丝", 下厨房 (Xiachufang), published 26 July 2014; https://m.xiachufang.com/recipe/100356020 (fetched 2026-12-06, HTTP 200)
+**Serves**: 2–3 · **Prep**: 15 min (including a 10-minute brine soak) · **Cook**: about 3 min · **Rest**: none
+
+*The Henan steamed-vegetable tradition: shredded carrot is brined, wrung dry, oiled and dredged in flour, then steamed hard for three minutes and dressed with garlic, scallion and chilli oil. The source says the brine soak is what gives the strands their chew.*
+
+**Ingredients**
+- 1 carrot
+- Salt, to taste (the brine is the only seasoning the steaming gets)
+- A little cooking oil
+- Flour — ordinary wheat flour, corn flour or wheat starch all work, as needed
+- Scallion, garlic, dried chilli threads or chilli powder, Sichuan peppercorns
+
+**Method**
+1. Shred the carrot finely and soak it in salted water for about 10 minutes; the source says to salt generously because no salt is added at the steaming stage.
+2. Wring the strands dry through a cloth — as dry as possible, or the flour will clump.
+3. Toss with cooking oil, then work in flour with both hands until every strand is coated.
+4. Bring water to the boil, spread the coated strands on a dry steaming cloth in the basket and **steam about 3 minutes after the steam rises**.
+5. Dress with chopped scallion, garlic and chilli, and pour over oil heated with Sichuan peppercorns; toss and serve. **Pull temperature: not stated by source** — the cue is three minutes from the steam rising. **Final serving temperature: not stated by source**.
+
+---
+
+### 6. 阳春白雪！ / 美食天下 — 粉蒸萝卜双丝 (Chinese, Henan)
+**Inspired by**: 阳春白雪！, "粉蒸萝卜双丝", 美食天下 (Meishichina), published 19 October 2021; https://home.meishichina.com/recipe-610474.html (fetched 2026-12-06, HTTP 200)
+**Serves**: 2–3 · **Prep**: 20 min · **Cook**: about 6 min · **Rest**: cool before dressing
+
+*The same Henan family with white radish added, and the longest steam in the Chinese pair: six minutes, then the strands are shaken loose and cooled before the garlic sauce goes on.*
+
+**Ingredients**
+- ½ white radish
+- ½ carrot
+- Low-gluten flour, as needed
+- 2 scallions
+- 4 garlic cloves
+- 2 tbsp light oyster soy sauce
+- ½ tbsp sesame oil
+- 2 tbsp cooking oil
+- 2 g salt
+
+**Method**
+1. Peel the radish and carrot and shred them finely; the source says not to rinse them after shredding.
+2. Toss the shreds with a little cooking oil, then work in the flour so every strand is coated.
+3. Lay a steaming cloth in the pot and spread the shreds flat on it.
+4. **Steam about 6 minutes** once the water boils.
+5. Meanwhile mash the garlic with the oyster soy sauce, sesame oil and salt.
+6. Tip the steamed shreds into a bowl, shake them apart with chopsticks, let the steam escape, then fold in the garlic sauce and the scallion. **Pull temperature: not stated by source** — the cue is six minutes. **Final serving temperature: not stated by source**.
+
+---
+
+## Temperature evidence — the consensus gate is not met
+
+This leaf holds **six source recipes from five national traditions** (Danish, Swedish, American,
+French, Chinese). It is the only leaf in this cut with **one numeric source**, and that source is a
+professional catering manual rather than a home card: 85 °C at the core, checked with a probe.
+
+| Source | Tradition (group) | Form | Liquid / heat | Time | Pull stated | Final temperature |
+|--------|-------------------|------|---------------|------|-------------|-------------------|
+| Madens Verden | Danish (D) | covered pan, oil + water | 1 dl water, medium heat | 8–10 min | not stated | not stated |
+| Coop | Swedish (D) | colander over boiling water | water, lid on | 5–8 min | not stated | not stated |
+| A Couple Cooks | American (B) | steamer basket | 2.5 cm boiling water | 4–5 min | not stated | not stated |
+| Référentiel Restauration Collective | French (B) | étuvé, butter + water | 0.5 L water per 38 kg, low heat | 18–20 min (+5 min sweat) | **85 °C core, probe** | not stated (63 °C is the holding floor) |
+| 下厨房 | Chinese (A) | flour-dredged shreds | steam only | about 3 min | not stated | not stated |
+| 美食天下 | Chinese (A) | flour-dredged shreds + radish | steam only | about 6 min | not stated | not stated |
+
+Two things the table establishes. First, the time spread is ninefold — three minutes for floured
+shreds, twenty for a catering batch of mixed roots — and it tracks the **thickness of the piece and
+the mass in the vessel**, not the cook's taste. Second, the only measured figure in the cut comes
+from the one source written for a hundred covers, where a cook has to guarantee the result for a
+service; home cards judge by fork and colour, which is what a kitchen with two carrots can afford.
+
+## What makes this method special
+
+Steam carries far more heat per kilogram than dry air at the same temperature, because condensing
+vapour dumps its latent heat onto the cold surface; that is why a carrot in a basket at 100 °C cooks
+in four minutes while the same carrot in a 100 °C oven would take the better part of an hour. The
+limit is that steam cannot brown anything: with no dry surface and no temperature above the boiling
+point, there is no Maillard reaction and no caramelisation, so the sugar that roasting concentrates
+stays inside a pale, wet-skinned carrot. Butter-steaming and flour-dredging are the two ways cooks
+get round that limit without leaving the method — the butter gives fat and gloss where the crust
+would have been, and the flour gives the shreds a surface that grips a sauce.
+
+## Summary
+
+Steaming keeps the carrot's colour and bite and cannot burn it, and it is the fastest of the six
+methods in this cut: minutes rather than tens of minutes. It gives up browning entirely, which is
+what the pan and oven leaves exist to supply, and it rewards even cutting more than any other method
+because there is no hot surface to compensate. Butter-steam with a splash of water and a lid is the
+same method with a glaze built in.
+
+## Collection status and search log
+
+- **New 2026-12-06.** This is the sixth leaf on `roasted_carrots` and the one that closes the
+  steam/boil row the third batch left open with a single American card.
+- **Languages and terms searched**: English (`steamed carrots`), Swedish (`ångade morötter`), Danish
+  (`dampede gulerødder`, `smørdampede grøntsager`), French (`carottes à l'étuvée`, `légumes étuvés au
+  beurre`), German (`gedämpfte Möhren`), Chinese (`蒸胡萝卜`, `粉蒸胡萝卜丝`), Japanese (`蒸しにんじん`),
+  Turkish (`buğulama havuç`).
+- **Fetched and read in full (HTTP 200, 2026-12-06)**: madensverden.dk, coop.se,
+  acouplecooks.com, referentiel-restauration-collective.fr, m.xiachufang.com, home.meishichina.com.
+- **Examined and not used**: Betty Bossi's *Étuver les carottes* (read, but its quantity fields
+  render as "NaN" on the page, so no ingredient amounts could be cited); Danish Crown's
+  *Smørdampede grøntsager*, Aarstiderne's *Dampede nye gulerødder* and Skagenfood's *Dampede
+  gulerødder* (all Danish, i.e. a duplicate tradition once Madens Verden is in); Big Green Egg's
+  *Carottes cuites à l'étuvée*, which is a papillote on a grill rather than a pan or basket steam;
+  wikiHow's Chinese steaming tutorial (a generic how-to, not a recipe with quantities); Nyonya
+  Cooking's steamed broccoli-and-carrots (a Southeast Asian card, but the carrot is a minor
+  component and the sauce carries the dish).
+- **Culinary groups represented**: A (Chinese), B (American, French), D (Danish, Swedish).
+  **Group C is absent**: Turkish `buğulama havuç` and Moroccan steamed-carrot searches returned no
+  recipe with quantities in this pass. Recorded as an open search, not as a wall.
+- **Numeric sources**: 1 — the French catering card's 85 °C core. One source cannot open a
+  `## Temperature consensus`, so this leaf carries evidence only, and it is the first leaf in the cut
+  where the analysis gate has a figure to argue from at all.
+
+> ⚠️ **COLLECTION GATE MET (6 sources, five national traditions) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-06.

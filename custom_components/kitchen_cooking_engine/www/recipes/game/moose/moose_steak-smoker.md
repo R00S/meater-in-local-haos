@@ -13,9 +13,9 @@ carryover_temp_c: 4
 # Moose Steak × Smoker — Recipe Temperature Research
 
 > **Partial leaf — and the survey says why.** Two verified sources, one of them numeric. A second
-> search on 2026-12-06 looked for the four smoked moose records the collection needs and found them
-> all **roast-shaped**: the published smoked moose recipes are whole joints (`moose_roast`), not
-> steaks, and they belong to that cut's stub leaf rather than here. Filling this leaf would mean
+> search on 2026-12-06 looked for the smoked moose records the collection needs and found that every
+> one it could cite is **roast-shaped**: the published smoked moose recipes are whole joints
+> (`moose_roast`), not steaks, and they belong to that cut's stub leaf rather than here. Filling this leaf would mean
 > filing another cut's recipes, so it stays at two sources and says so.
 
 ## Tree position
@@ -36,11 +36,11 @@ built around that mismatch. Smoke at 107–120 °C transfers heat slowly and dri
 moose or elk backstrap can spend an hour or two in the smoke and still be juicier than it would be
 after six minutes on a grill — but only because the pit temperature is below the point where the
 muscle fibres contract hard. The American source smokes at 225 °F (107 °C) and pulls at 130 °F
-(54 °C); the Finnish tradition cures the fillet in salt, juniper and sugar first and then cold-smokes
-it for about half an hour, which is a preserving method that never intends to cook the meat through at
-all. Those are two different endpoints in the same method: one is a hot-smoked steak that still needs
-a rest and a sear to be a steak, the other is a cold-smoked, salt-cured fillet sliced thin like
-gravlax. Nothing in between is documented here. Because the muscle has 1–3 % fat, the smoke does not
+(54 °C); the Finnish tradition cures the fillet in salt, juniper and sugar first and then gives it
+about half an hour in a heated smoke box (*savupönttö*), which is a curing method that never aims to
+cook the meat through at all. Those are two different endpoints in the same method: one is a
+hot-smoked steak that still needs a rest and a sear to be a steak, the other is a salt-cured fillet
+given a short, light smoke and then sliced thin and eaten cold, like a cured ham. Nothing in between is documented here. Because the muscle has 1–3 % fat, the smoke does not
 need to render anything — there is no fat cap to break down — and the surface can dry into a firm
 "bark" long before the centre is warm, which is why the numeric source wraps the meat in foil for the
 rest instead of leaving it on the grate.
@@ -55,7 +55,8 @@ källan röker vid 225 °F (107 grader) och tar av vid 130 °F (54 grader); den 
 först fileen med enbär och socker och varmröker den sedan ungefär en halvtimme, vilket är en
 konserveringsmetod som inte alls syftar till att genomsteka köttet. Det är två olika slutpunkter i
 samma metod: den ena är en varmrökt biff som fortfarande behöver vila och en yta för att bli en biff,
-den andra är en kallrökt, saltad file som skivas tunt som gravlax. Ingenting däremellan finns
+den andra är en saltad file som får en kort, lätt rök och skivas tunt och äts kall, som en rimmad
+skinka. Ingenting däremellan finns
 dokumenterat här. Eftersom muskeln bara har ett par procent fett behöver röken inte rendera något, och
 ytan kan torka till en fast yta långt innan kärnan är varm — därför lindar den källa som anger
 temperatur in köttet i folie under vilan i stället för att låta det ligga kvar på gallret. Sonden
@@ -109,7 +110,7 @@ sätts i mitten av den tjockaste muskeldelen.
 2. Wrap the meat in cling film and keep it in the fridge for two to three days, turning it in between.
 3. Take it out of the film, scrape the cure off, dry the meat thoroughly and let it air at room temperature for a couple of hours.
 4. Heat the smoke box (*savupönttö*) and lay the meat on the rack; smoke for about half an hour.
-5. No probe is used in this cold-smoking source and no internal temperature is given. **Pull temperature: not stated by source.** The cue is the half hour in light smoke, after which the fillet is cooled and sliced, not served hot.
+5. No probe is used in this smoke-box source and no internal temperature is given. **Pull temperature: not stated by source.** The cue is the half hour in light smoke, after which the fillet is cooled and sliced, not served hot.
 6. Cool and cut into thin slices; serve with the pickled funnel chanterelles.
 
 *Final serving temperature: **not stated by source** (the meat is served cold, as a cured product).*
@@ -125,11 +126,11 @@ documented partial — every further smoked-moose recipe read so far smokes a jo
 | Source | Tradition (group) | Pull figure | What the smoke does | Served figure |
 |---|---|---|---|---|
 | The Dude Blog | American (B) | **54 °C** (130 °F), about 2.5 h | hot smoke on a backstrap | not stated (the source calls the rested result medium) |
-| Jahtimedia | Finnish (D) | not stated by source | half an hour of light smoke on a salt-cured fillet, then cooled | not stated (served cold, cured) |
+| Jahtimedia | Finnish (D) | not stated by source | half an hour in a heated smoke box (*savupönttö*) on a salt-cured fillet, then cooled | not stated (served cold, cured) |
 
-The numeric figure is a single point, and the Finnish source is not a hot-smoke cook at all: it cures a
-fillet, gives it half an hour of light smoke and serves it cold, which is a different product from the
-American backstrap. Two sources that are not making the same thing cannot produce a range, and this
+The numeric figure is a single point, and the Finnish source is not a steak cook at all: it cures a
+fillet, gives it half an hour in a heated smoke box and serves it cold, which is a different product
+from the American backstrap. Two sources that are not making the same thing cannot produce a range, and this
 leaf says so rather than manufacturing one.
 
 ### Non-numeric comparators
@@ -159,11 +160,12 @@ a different cut with its own file.
 
 ## Collection status and search log
 
-- **Sources saved**: 2 — American (The Dude Blog, hot-smoked elk backstrap) and Finnish (Jahti & Kalastus, cold-smoked cured moose fillet). Two different traditions, and two different methods inside "smoker": hot smoke to a steak endpoint, and cold smoke as curing.
+- **Sources saved**: 2 — American (The Dude Blog, hot-smoked elk backstrap) and Finnish (Jahti & Kalastus, salt-cured moose fillet given half an hour in a heated smoke box and served cold). Two different traditions, and two different endpoints inside "smoker": hot smoke to a steak temperature, and a short smoke applied to a cure that is eaten cold.
 - **Numeric sources**: 1 (American, 130 °F). **Two more are needed before `## Temperature consensus` may be opened** (`RECIPE_ANALYSIS_TOR.md`, Purpose); the leaf is therefore recorded as partial and the analysis sections are not written.
 - **Culinary groups represented**: B (American) and D (Finnish).
-- **Second search, 2026-12-06 — the finding that closes this leaf at two sources.** Four more written
-  smoked-moose recipes were read today and **all four smoke a whole joint, not a steak**:
+- **Second search, 2026-12-06 — the finding that closes this leaf at two sources.** Three more written
+  smoked-moose recipes were read in full today and **all three smoke a whole joint, not a steak**.
+  The fourth page below calls itself a smoked moose steak but cannot be attributed, so it is not cited:
   - **Bowhunter** (US, Jenny Nguyen-Wheatley, 2019): 2½ lb moose loin or tender roast, seared, smoked
     at 275 °F to **125 °F** and carried over to **135 °F** under foil, 1 h 15 min, rest 10–15 min;
     https://www.bowhunter.com/editorial/smoked-moose-roast-cranberry-mint-sauce-recipe/363542 (200).
@@ -190,7 +192,7 @@ a different cut with its own file.
    search found none: every further smoked-moose recipe in print smokes a joint. A Norwegian
    hot-smoked `elgbiff` or a Swedish `varmrökt älgfilé` would still fill it, and neither exists in the
    sources read so far.
-2. A decision on whether the Finnish cold-smoked, cured fillet belongs in this leaf or deserves its own
+2. A decision on whether the Finnish salt-cured, smoke-box-smoked fillet belongs in this leaf or deserves its own
    method register; it is recorded here because the source calls the process smoking and because no
    other leaf covers curing. If a curing method is ever registered, this source moves there.
 3. A Group A or C smoked treatment, if one exists in-language; none was found, and no Group A or C

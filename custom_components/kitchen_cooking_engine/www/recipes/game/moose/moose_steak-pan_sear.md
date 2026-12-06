@@ -30,8 +30,8 @@ the cut's real failure mode: the pan keeps a constant, hard heat under a piece o
 internal fat to absorb it, so the window between browned and dry is short and does not forgive a
 second look. A steak 2–3 cm thick takes three to four minutes a side in butter or lard; because the
 meat is at room temperature and the pan is at 180–220 °C, the core climbs fast at the end and slows
-only when the steak is pulled — 54 °C at the pull becomes 57 °C after five minutes on a plate, which
-is exactly one doneness step. In the Norwegian and Swedish sources the cue is not a number at all but
+only when the steak is pulled — the leaf's numeric source pulls at 52 °C, and at this file's 3 °C
+carryover that lands in the medium band five minutes later, which is exactly one doneness step. In the Norwegian and Swedish sources the cue is not a number at all but
 beads of juice rising on the uncooked face; in the American source it is 120–125 °F for the same
 result. The Finnish source shows what the pan does when the cook does not stop: the slices go on to
 simmer in cream for half an hour and the dish shifts from steak to stew, which is a real use of this
@@ -44,8 +44,9 @@ Stekning i panna är vardagsmetoden i alla fyra källtraditionerna och den som t
 älgbiffens svaghet: pannan håller en jämn, hård värme under ett kött som saknar eget fett, och
 fönstret mellan brynt och torrt är kort. En biff på 2–3 cm tar tre till fyra minuter per sida i smör
 eller ister; eftersom köttet är rumstempererat och pannan het stiger kärnan snabbt på slutet och
-stannar först när biffen lämnar pannan — 54 grader vid avtagandet blir 57 grader efter fem minuters
-vila, vilket är exakt ett steg i stekgrad. I de norska och svenska källorna är tecknet inte en siffra
+stannar först när biffen lämnar pannan — den källa i lövet som anger en siffra tar av vid 52 grader,
+och med lövrets 3 graders eftervärme ligger biffen i medium fem minuter senare, vilket är exakt ett
+steg i stekgrad. I de norska och svenska källorna är tecknet inte en siffra
 utan köttsaft som pärlar sig på den ostekta sidan; i den amerikanska källan är det 120–125 °F för
 samma resultat. Den finska källan visar vad pannan gör när kocken inte slutar: skivorna får sedan
 sjuda i grädde en halvtimme och rätten glider från biff till gryta, vilket är en verklig användning
@@ -82,7 +83,7 @@ bära bryningen. Sonden sätts i mitten av den tjockaste muskeldelen, inte i fet
 
 ### 2. Elk backstrap with red wine mushrooms (American, Annie Weisz / Peak to Plate)
 **Inspired by**: Annie Weisz, Peak to Plate; https://peaktoplate.com/elk-backstrap-with-mushrooms (fetched 2026-12-05, HTTP 200). *Elk is a named comparator; the source itself lists moose as an alternative.*
-**Serves**: 2 · **Prep**: 10 min · **Cook**: 8–10 min · **Rest**: 10 min
+**Serves**: 2 · **Prep**: 5 min · **Cook**: 20 min (the source's own total; the sear is 2–3 min a side plus 30-second flips) · **Rest**: at least 10 min
 
 **Ingredients**
 - 12 oz (340 g) elk backstrap (or venison, moose, antelope)

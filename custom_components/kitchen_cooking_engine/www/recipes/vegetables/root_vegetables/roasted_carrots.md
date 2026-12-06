@@ -13,6 +13,7 @@ methods:
 - oven_roast
 - saute
 - simmer
+- steam
 doneness:
 - name: tender
   target_c: 95
@@ -31,8 +32,8 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: 1314
-cooking_methods_researched: 0 # Survey 2026-12-06 closed two of the three open rows: grill (leaf: Indian, American, Levantine, Swedish sources) and the butter-sugar glaze family, registered as `simmer` (leaf: French, Australian, Danish, British sources) are now in `methods:`. Still open, and therefore still 0: plain boil and steam. Searched in Swedish, Danish, English and Turkish; the only named dish found is America's Test Kitchen's Buttered Carrots, a covered-skillet butter-steam from one tradition, and one source cannot carry a leaf. A later pass should either find three more traditions for it or record it as belonging to the sauté/simmer families.
+improvement_potential: 970
+cooking_methods_researched: 1 # Complete as of 2026-12-06. Six leaves: oven_roast, air_fryer, saute, grill, simmer and steam. The last open row was the steam/boil family: the butter-steam the third batch found in one American card is now a leaf of its own with six sources in five traditions (Madens Verden DK, Coop SE, A Couple Cooks US, Référentiel Restauration Collective FR with an 85 °C probe, and two Henan 蒸菜 cards from 下厨房 and 美食天下), which is why the flag is finally 1. Plain `boil` is deliberately not a separate leaf: no fetched source boils carrots as a dish in its own right — the boiling that appears in this cut is a parboiling step inside the grill and oven cards, and the glaze family already has `simmer`.
 quality_assessed: 2026-12-06
 rest_time_min: 0
 rest_time_max: 2
@@ -62,15 +63,19 @@ wet masala. **Grill** heats from outside by radiation and by contact with the ba
 long before the core softens, and is the only method here where the lid decides whether a whole
 carrot steams in its own moisture or dries on one face. **Simmer** does the opposite of all of them:
 the carrot is cooked in a shallow layer of water, stock or its own juice with butter and usually a
-little sugar, and the glaze is what the cooking liquid becomes once the water has gone.
+little sugar, and the glaze is what the cooking liquid becomes once the water has gone. **Steam** is
+the sixth and the odd one out: vapour cannot brown anything at all, so it is the only method here that
+keeps the carrot's colour untouched, and it is also the fastest — four to eight minutes in a basket
+over boiling water, three minutes for the flour-dredged Chinese shreds.
 
 What the carrot gives the cook is sugar and water. Roasting and air frying concentrate the sugar by
 driving water off, which is why a roasted carrot tastes sweeter than a boiled one without anything
 being added; the honey, syrup and sugar in most of the recipes below are there for glaze and colour as
-much as for sweetness. What it does not give is a meaningful internal-temperature target: no source in
-this cut states a core temperature for a carrot, and the doneness bands registered in this file's
-frontmatter are the app's own convention, not a figure any fetched authority publishes. A knife, a
-fork and the colour of the edges are what the sources actually use.
+much as for sweetness. What it does not usually give is an internal-temperature target: only one source
+in this cut states a core figure for a carrot at all — the French catering manual that étuves roots to
+85 °C at the core, filed in the steam leaf — and the doneness bands registered in this file's
+frontmatter are the app's own convention, not a figure any fetched home-cook source publishes. A knife,
+a fork and the colour of the edges are what the sources actually use.
 
 ## Styckesprofil
 
@@ -80,7 +85,7 @@ saftigare ytterdelen som bär det mesta av sötman och färgen och mjuknar förs
 därför mer om jämnhet än om möhet: skärningen avgör hur fort värmen når kärnan, och tillagningen måste
 få in värmen dit innan ytterdelen torkar eller sockret bränns.
 
-De fem metoderna i den här detaljen gör det på olika sätt. I ugnen omges moroten av varm, förhållandevis
+De sex metoderna i den här detaljen gör det på olika sätt. I ugnen omges moroten av varm, förhållandevis
 stillastående luft och en het plåtyta, och därför delar recepten moroten på längden eller skär den i
 stavar. I airfryern rör luften sig hela tiden, varje yta bryns och tiden blir en bråkdel — men toleransen
 för tjocka eller trånga bitar är liten. I stekpannan ligger moroten an mot en yta som är mycket hetare
@@ -89,12 +94,16 @@ och ångar kärnan mjuk; två av fyra källor gör precis så, en tillsätter in
 riven, och en låter moroten koka i en kryddpasta. På grillen värms moroten utifrån av strålning och av
 kontakt med gallret, ytan tar färg långt innan kärnan mjuknat, och det är den enda metoden här där
 locket avgör om en hel morot ångas i sin egen fukt eller torkar på en sida. Att sjuda moroten är
-motsatsen till alla andra: den kokas i ett tunt lager vatten, buljong eller egen juice med smör och
-oftast lite socker, och glasyren är det som kokvätskan blir när vattnet kokat bort. Det moroten bidrar med är socker och vatten:
-rostning och airfryer driver ut vattnet och koncentrerar sötman, och honungen och sirapen i recepten
-   finns där för glans och färg lika mycket som för sötma. Rostade morötter ska därför skäras jämnt och
-   kontrolleras med kniv, inte med klocka: någon innertemperatur att sikta på finns inte i källorna — en
-   kniv, en gaffel och kanternas färg är vad de faktiskt använder.
+motsatsen till de andra: den kokas i ett tunt lager vatten, buljong eller egen juice med smör och
+oftast lite socker, och glasyren är det som kokvätskan blir när vattnet kokat bort. Att ånga den är den
+sjätte och den avvikande: ånga kan inte ge färg alls, så det är den enda metoden här som lämnar
+morotens färg orörd, och den är samtidigt snabbast — några minuter i en insats över kokande vatten.
+
+Det moroten bidrar med är socker och vatten: rostning och airfryer driver ut vattnet och koncentrerar
+sötman, och honungen och sirapen i recepten finns där för glans och färg lika mycket som för sötma.
+Rostade morötter ska därför skäras jämnt och kontrolleras med kniv, inte med klocka: någon
+innertemperatur att sikta på finns i praktiken inte i källorna — en kniv, en gaffel och kanternas färg
+är vad de faktiskt använder.
 
 ## Research files by cooking method
 
@@ -105,12 +114,14 @@ rostning och airfryer driver ut vattnet och koncentrerar sötman, och honungen o
 | Sauté | `roasted_carrots-saute.md` | ✅ 4 sources (IN, TR, SE, UK) — groups A/B/C/D, 0 numeric (rebuilt 2026-12-05) |
 | Grill | `roasted_carrots-grill.md` | ✅ 4 sources (IN, US, LB, SE) — groups A/B/C/D, 0 numeric (new 2026-12-06) |
 | Simmer | `roasted_carrots-simmer.md` | ✅ 4 sources (FR, AU, DK, UK) — groups B/D, 0 numeric (new 2026-12-06) |
+| Steam | `roasted_carrots-steam.md` | ✅ 6 sources (DK, SE, US, FR, CN ×2) — groups A/B/D, **1 numeric** (85 °C probe) (new 2026-12-06) |
 
-## Method survey (2026-12-05, closed out 2026-12-06)
+## Method survey (2026-12-05, closed 2026-12-06)
 
 Searched in Swedish, Norwegian, Danish, German, French, Italian, Turkish, Hindi, Chinese, Japanese and
 English. Confirmed with fetched recipes and carrying a leaf: **oven roast**, **air fryer**, **sauté**
-(2026-12-05), and **grill** and **simmer** (2026-12-06).
+(2026-12-05), and **grill**, **simmer** and **steam** (2026-12-06). With six leaves against six
+method slugs the survey is closed and `cooking_methods_researched` is 1.
 
 - **Grill** was researched in English, Swedish and Turkish on 2026-12-06 and registered: four fetched
   sources (Indian, American, Levantine, Swedish). The Turkish searches (`ızgara havuç`, `mangalda
@@ -120,13 +131,20 @@ English. Confirmed with fetched recipes and carrying a leaf: **oven roast**, **a
   gulerødder*) was researched in French, English, Swedish and Danish and registered as **`simmer`**,
   which is what the method actually is: a shallow liquid cook whose liquid is reduced to the glaze.
   Four fetched sources, French, Australian, Danish and British.
-- **Steam and boil** remain unregistered, and the reason is now recorded rather than assumed. Searched
-  in Swedish, Danish, English and Turkish: the only *named dish* of that family found is America's Test
-  Kitchen's *Buttered Carrots*, a covered-skillet butter-steam judged by "just tender" after 15–20
-  minutes (US, fetched 2026-12-06). One tradition cannot carry a leaf, and the rest of what the search
-  returned is either the glaze family already registered as `simmer` or a parboiling step inside the
-  grill and oven recipes. A later pass that finds three more traditions for the butter-steam gets a
-  sixth leaf; until then the row stays open and `cooking_methods_researched` stays 0.
+- **Steam was registered on 2026-12-06**, closing the last open row, after the search widened past
+  English and Turkish into Danish, Swedish, French and Chinese. Six fetched sources in five
+  traditions: Madens Verden (DK, butter-steam in a covered pan, 8–10 minutes), Coop (SE, colander over
+  boiling water, 5–8 minutes), A Couple Cooks (US, steamer basket, 4–5 minutes), the Référentiel
+  Restauration Collective (FR, étuvé for 100 covers, **checked with a probe at 85 °C core**) and two
+  Henan *zhēng cài* cards (CN, flour-dredged shredded carrot steamed 3 and 6 minutes). The leaf records
+  the three shapes honestly: plain basket steam, butter-steam in a covered pan, and the flour-coated
+  Chinese family, which is the same method used to keep shreds separate. It is the only leaf in this
+  cut with a measured core temperature.
+- **`boil` stays unregistered, and now on evidence rather than assumption.** No fetched source boils
+  carrots as a dish in its own right; the boiling that appears in this cut is a parboiling step inside
+  the grill and oven cards, and the shallow-liquid glaze family is already `simmer`. If a later pass
+  finds a boiled-carrot dish in three traditions (the Dutch and Irish boiled-and-buttered schools are
+  the likeliest), it gets a seventh leaf.
 
 ## Prominent recipes
 
@@ -166,10 +184,12 @@ lid 16–20 minutes, then laid on labneh with zhoug and pistachios.
 | B | English (UK) | carrots; halves, batons, diagonals | Kitchen Mason: recipes given separately for "carrot halves", "batons" and "diagonals" | this cut, with English shape names rather than butchery names |
 | B | Italian | carote | gzrecipes (Italian site, English page): "6 carrots", no Italian term used on the page read | generic only |
 | D | Danish | gulerod; glaserede gulerødder | Aamanns (Copenhagen), "Glaserede gulerødder i egen juice" — the vegetable with the dish named after how it is cooked, and the source that finally supplies a Danish page | this cut |
-| A | Chinese | 胡萝卜 | Meishichina recipe title 【烤胡萝卜】 seen in the search index only — the page returns HTTP 403 to this sandbox and its definition could not be read | unverified |
+| A | Chinese | 胡萝卜; 粉蒸胡萝卜丝 | 下厨房 (大小楠楠): "[胡萝卜 一根]", title "粉蒸胡萝卜丝"; 美食天下 (阳春白雪！): "胡萝卜 0.5个", title "粉蒸萝卜双丝" | this cut |
 
-**Evidence and caveats.** Every name above except the Chinese row comes from a page fetched and read
-on 2026-12-05 or 2026-12-06; the URLs are in the five leaves. The Danish row is the newest: it was
+**Evidence and caveats.** Every name above comes from a page fetched and read on 2026-12-05 or
+2026-12-06; the URLs are in the six leaves. The Chinese row was *unverified* until 2026-12-06, when
+two Henan steamed-carrot cards were read in full and both name the vegetable in their ingredient
+lists; the older 【烤胡萝卜】 entry that blocked this sandbox is superseded by them. The Danish row is the newest: it was
 added when a Danish page (Aamanns) was finally read, and it attests *gulerødder* and the glazed dish,
 but not the label `name_da` carries — *Bagte gulerødder* is still not a string any fetched Danish page
 uses, so it remains a label rather than a quoted retail term. There is no butchery to compare, so the interesting
@@ -181,24 +201,25 @@ recipe vocabulary is about the cut shape (halves, batons, diagonals) rather than
 
 ## Improvement potential
 
-1314
+970
 
 ### Improvement priorities
 
-1. **Culinary Group A in the oven-roast leaf.** Three groups are covered there; the Chinese-language
-   source that would supply Group A (meishichina) returns HTTP 403 to this sandbox. A Japanese
-   (`にんじん オーブン焼き`) or Korean oven roast, or a fetchable Chinese page, is what it needs — an
-   unfinished search, not a wall.
-2. **Culinary Groups A and C in the air-fryer leaf.** That leaf is B and D only. Air-fryer carrot
-   recipes in Turkish, Moroccan, Indian or Chinese food media are the obvious targets.
-3. **No numeric sources anywhere.** Like every vegetable cut in this tree, the corpus is time-plus-colour.
-   Either a source that probes carrots — a restaurant or sous-vide source would be the likely one — is
-   found, or the three consensus tables stay permanently closed and that is recorded as the corpus fact
-   it is. Do not convert "soft when a knife enters" into a degree.
-4. **Steam/boil is the last open method row.** Grill and the glaze family were registered on 2026-12-06
-   with a leaf each; the butter-steam family has one fetched named dish (America's Test Kitchen,
-   *Buttered Carrots*, US) and needs three more traditions before a sixth leaf may be written. That is
-   why `cooking_methods_researched` is still 0 — it is the only row left.
+1. **Culinary Groups A and C in the air-fryer leaf.** That leaf is B and D only and is the one leaf
+   left with missing groups. Air-fryer carrot recipes in Turkish, Moroccan, Indian or Chinese food
+   media are the obvious targets. One Indian-American card (Piping Pot Curry) was read on 2026-12-06
+   and **not used**: the page gives 12–15 minutes but states no air-fryer temperature at all, and a
+   card without a setting cannot be compared with the four that have one.
+2. **Numeric sources: one, in the steam leaf.** The French catering manual that étuves roots to
+   85 °C core is the only measured figure in the cut, which is why that leaf alone has something to
+   argue from. The other five leaves stay time-plus-colour, and that is the corpus fact rather than a
+   gap: do not convert "soft when a knife enters" into a degree.
+3. **`boil` is not a leaf and now has a reason.** No fetched source boils carrots as a dish; boiling
+   appears only as a parboiling step inside the grill and oven cards. A Dutch or Irish
+   boiled-and-buttered card in three traditions would be the trigger to write a seventh leaf.
+4. **Group C in the steam leaf.** The steam leaf covers A, B and D; Turkish `buğulama havuç` and
+   Moroccan steamed-carrot searches returned nothing with quantities. That is the same Group C gap as
+   in the air-fryer leaf, and one Turkish card would close both.
 5. **Danish sources.** A Danish page (Aamanns, *Glaserede gulerødder i egen juice*) was read on
    2026-12-06 and added to the language index. `name_da`'s own string, *Bagte gulerødder*, is still not
    attested by any Danish page read, so it stays a label rather than a quoted term.

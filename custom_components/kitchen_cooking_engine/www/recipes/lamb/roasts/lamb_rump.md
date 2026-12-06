@@ -57,7 +57,7 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 1343
+improvement_potential: 1311
 cooking_methods_researched: 1 # Surveyed 2026-12-05 in English, Danish, German, Japanese, Swedish and Turkish, and re-surveyed 2026-12-06 in Swedish, Danish, English, German, French and Japanese; four methods registered with a leaf each (grill, oven_roast, pan_sear, sous_vide). Braise has one published Australian counter-example (a covered 150 °C braise) recorded as a lead but not registered, since one tradition cannot carry a leaf; slow cooker and pressure cooker re-rejected; air fryer documented as a lead with a second tradition found on 2026-12-06 (NZ) and still blocked by the diversity rule; smoker has two smoke-then-grill cards (NZ, ZA) and no leaf; confit searched and found only for leg and shoulder.
 quality_assessed: 2026-12-06
 rest_time_min: 5
@@ -109,8 +109,8 @@ and judges by time.
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Oven Roast | `lamb_rump-oven_roast.md` | ⚠️ 5 sources (GB, AU, DE, DK, JP), 0 numeric after the 2026-12-06 correction — evidence only |
-| Grill | `lamb_rump-grill.md` | ⚠️ 4 sources (AU, SE, DK, ZA), 0 numeric — evidence only |
+| Oven Roast | `lamb_rump-oven_roast.md` | ⚠️ 5 sources (GB, AU, DE, DK, JP), **1 numeric** — the Danish culotte card states 58 °C pulled and about 60 °C served |
+| Grill | `lamb_rump-grill.md` | ⚠️ 5 sources (AU, NZ, SE, DK, ZA), **1 numeric** — Beef + Lamb NZ states pull 52 °C, finishes at 55 °C |
 | Pan Sear | `lamb_rump-pan_sear.md` | ⚠️ 6 sources (DE, DK, JP, GB, SE, US), 0 numeric — evidence only |
 | Sous Vide | `lamb_rump-sous_vide.md` | ⚠️ 4 sources (GB, DK, AU, SE), 0 numeric — no served temperature in any card |
 
@@ -124,6 +124,15 @@ Four methods are confirmed with real published recipes for this cut and all four
 - **braise — one published counter-example, recorded as a lead.** Annabel's Kitchen (Australian) cooks two sumac-rubbed rumps on a vegetable bed with a cup of stock and half a cup of wine, covered with baking paper and a double layer of foil, at 150 °C for about two hours (<https://annabelskitchen.com.au/recipe-view/slow-roast-lamb-rumps-with-eggplant-and-potatoes>, fetched 2026-12-06). That is a covered braise, and it is the only one found in six languages; the other long-cook searches still return shoulder and shank. One tradition is not a method, so it is recorded here for a future pass that finds three more.
 - **confit — searched, nothing for this cut.** French `confit d'agneau` and English "lamb rump confit" return leg (Terrance's 1.9 kg leg in duck fat at 70 °C for seven hours) and dishes that confit vegetables or garlic beside a grilled rump (Adam Liaw), never a confited rump.
 - **air fryer — one more tradition, still blocked.** A New Zealand card (recipes.co.nz, pistachio-crusted rump skewers, 200 °C for 8 + 6–8 minutes) joins the British retail and appliance pages, so the lead now spans two traditions and four cards. The diversity rule needs four distinct traditions and the three British cards cannot be split, so it stays a lead.
+
+## Serving-temperature search (2026-12-06)
+
+Run because every leaf had recorded 0 numeric sources: the gate wants three sources per leaf that state **both** a pull and a served figure. Results, all fetched today:
+
+- **Pairs found** — Beef + Lamb New Zealand, *How to cook lamb rump* (recipes.co.nz): "an internal temperature of 52℃ … and to finish at 55℃ after resting". Mad for Madelskere (Rasmus Juul Møller), *Lammeculotte i ovn*: 58 °C pulled, "stiger yderligere et par grader", about 60 °C served; fully cooked, out at 67–68 °C for a *sluttemperatur* of about 70 °C.
+- **Single figure only** — Australian Lamb's doneness tables and the MLA/Aussie Beef & Lamb recipes give internal goals (54, 58, 62 °C) with no served figure; Svenskt Kött (*57/65/75 °C*), Scan (*servera rosa, runt 58 °C*) and Gårdssällskapet give Swedish core readings; Thermopen's lamb guide gives a generic pull→final table (52 → 56 °C medium rare) but for lamb generally, not this cut, so it is not stored as a source; olivemagazine measures 49 °C *after* resting but states no pull figure to pair it with.
+- **Nothing for this cut** — French sources: *selle d'agneau* is the loin, not the rump, so the French pair-style recipes found (Chef Simon, Papilles et Pupilles, CuisineAZ) are a different cut and were not imported; no *gîte/culotte d'agneau* page stated two figures. German *Lammhüfte* pages state one core target each (essen & trinken 58–59 °C; Chefkoch cards 60–70 °C).
+- **Conclusion** — the pair-writing tradition for this cut is Danish (five cards) plus one New Zealand national method page. Under the same-tradition rule each leaf can take only one of them, which is why the leaves now hold **one numeric source each in two leaves** and the consensus gate stays shut.
 
 ## Names for this cut in other languages — reference index
 
@@ -145,21 +154,25 @@ Four methods are confirmed with real published recipes for this cut and all four
 
 ## Improvement potential
 
-1343
+1311
 
 ### Improvement priorities
 
-1. **Not one card in this cut states a served temperature — that is the single missing thing.** On
-   2026-12-06 all nineteen stored recipes were re-read: every one of them states a pull reading or a core
-   target, and not one says what the rump reads when it is carved. An earlier pass had closed that gap by
-   adding the project's 3 °C carryover to the pull and printing the sum as a "final serving
-   temperature", which turned four leaves into claimed consensus tables resting on arithmetic the sources
-   never wrote. Those figures are removed from every recipe line, the two `## Temperature consensus`
-   tables are now `## Temperature evidence`, and each leaf records 0 numeric sources. What would open a
-   consensus is a card — in any language — that writes both figures.
-2. **The four leaves are otherwise at their collection floor** — 5, 4, 6 and 4 sources, each from as many
-traditions. What they lack is not breadth but the numeric pair above, so adding a fifth British
-   or Swedish card changes nothing.
+1. **Two cards now state a served temperature, and the gate still needs three per leaf — because of a
+   structural rule, not a thin corpus.** The pairs found on 2026-12-06 are Beef + Lamb New Zealand's
+   method page (**pull 52 °C → 55 °C after resting**, in the grill leaf) and Rasmus Juul Møller's Danish
+   culotte (**58 °C → about 60 °C**, and 67–68 °C → 70 °C fully cooked, in the oven-roast leaf). The
+   tradition that writes both figures most often is Danish: `madenimitliv.dk` (pull 60–61 °C for a
+   65 °C result), `muttionline.dk` (58 °C, + ca. 5° → 63 °C), `hurtigmums.dk` (take it out about 5 °C
+   below the target), `spisbedre.dk` (58 °C for a 60 °C pink) and `ztove.com` (44–47 °C, + 10–12 °C
+   while resting) each write a pair. **But `RECIPE_COLLECTION_TOR.md` allows no two sources from the same
+   tradition in one leaf**, and each leaf may hold only 4–6 sources, so the Danish pairs can contribute
+   exactly one numeric source per leaf. A `## Temperature consensus` therefore cannot be assembled for
+   this cut from Danish material alone; it needs one pair from three further traditions inside a single
+   leaf, which is the honest state of the search rather than a missing hour of work.
+2. **The four leaves are at their collection floor** — 5, 5, 6 and 4 sources, each from as many
+   traditions. Their remaining gap is the numeric pair above, and adding another British or Swedish card
+   that states one figure changes nothing.
 3. **Braise has one real counter-example and needs three more to become a method.** Annabel's Kitchen
    braises sumac-rubbed rumps covered at 150 °C for two hours; the cut profile previously said the rump is
    "never" braised and now records this card instead. A second and third tradition doing the same would

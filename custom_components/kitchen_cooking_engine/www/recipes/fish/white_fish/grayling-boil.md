@@ -137,6 +137,24 @@ Boiling cooks grayling pieces gently in seasoned water and offers an uncomplicat
 
 > ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Four fetched recipes document grayling boiled or drawn in liquid — two Swedish, one Norwegian and one Russian (the Russian one a two-stage fish soup). The 4–6-source count is now met; the four-distinct-tradition gate is not (three traditions, and two of the four sources are Swedish). Only two of the four state a duration and none states an internal pull temperature, so the analysis gate stays shut. Groups A and C are absent.
 
+### Collection status and search log (2026-12-07) — the non-recipe sources pass
+
+- **Searched in the Baltic and the Balkans, nothing found:** Estonian (*harjus supp*, *harjus keetmine*)
+  returns kalapeedia.ee's species entry, which lists the Estonian folk names (*ärn, harjakas, õrn,
+  hõbeforell*) and says the flesh is highly regarded, and no recipe; Latvian (*zivju zupa*) and Croatian
+  (*riblja juha*) return fish soups written for cod, halibut or generic white fish, never grayling.
+- **Norwegian seafood council (godfisk.no):** its white-fish soup cards name hyse, torsk and steinbit, not
+  harr, and the page's own tip is that "other white fish" can be substituted — a substitution note is not
+  a recipe for this species, so nothing was banked.
+- **Finnish regional food archive (italappi.fi):** the site has a grayling card, *Suolattua harjusta*
+  (https://italappi.fi/reseptit/suolattua-harjusta, fetched 2026-12-07) — a 500 g fillet with 2 tbsp
+  coarse salt and 1 tbsp sugar, cured 12–18 hours for a thin fillet. That is a **cure**, not a boil, and
+  it belongs to the curing note in the cut file. The site's *Kalapottu* and *Siikaressu* are generic fish
+  and whitefish cards.
+- **Where this leaf stands:** four sources, three traditions, no numeric source. The count gate is met and
+  the diversity gate is one tradition short — the same shape as before, now with the extra searches
+  written down rather than repeated next time.
+
 ### Collection status and search log (2026-12-06)
 
 - **Have:** 4 fetched sources — Swedish (Pelles Fiske, whole fish in pieces), Swedish (Sjöstrand, court-bouillon — the same source that appears in `grayling-poach.md`), Norwegian (the anonymous sheet, ten minutes of *trekke*), Russian (Азбука рецептов, two-stage уха). Numeric sources: 0.

@@ -89,6 +89,27 @@ Pochering är det skonsammaste sättet att tillaga harr: den hela eller fileade 
 
 ---
 
+### 4. Francis Delmas / L'Ander, Saint-Flour — L'ombre des Sapins (French)
+**Inspired by**: The Forest Time (Forêt Investissement), *L'ombre des Sapins, Saint-Jacques sur son chemin*, recipe by Francis Delmas of restaurant L'Ander in Saint-Flour, a Toque d'Auvergne chef, published 28 June 2019; https://www.the-forest-time.com/fr/lombre-des-sapins-saint-jacques-sur-son-chemin-546743250 (fetched 2026-12-07). *The magazine's own framing: a rare Auvergne river fish, filleted boneless, worked as a restaurant plate.*
+**Serves**: 4 · **Prep**: filleting and rolling in film · **Cook**: about 2 min on each face · **Rest**: held warm
+
+*The restaurant reading of this fish: fillets laid flesh to flesh around a fir branch and rolled into a boudin in two layers of cling film, then poached in a fir-branch bouillon with the lid on so the steam stays in the pan. It is the leaf's first source outside Scandinavia and the first that puts the fish in a professional kitchen.*
+
+**Ingredients**
+- 2 medium grayling (*ombres communs*), about 4 portions
+- Fir branches (Margeride), for the bouillon and one inside each boudin
+- Salt and pepper
+- Cling film, two layers per boudin
+
+**Method**
+1. Gut, scale and fillet the grayling; season the fillets with salt and pepper.
+2. Lay a fir branch in the centre, set the fillets flesh side to flesh side over it, and roll them into boudins in two layers of cling film; prick the film lightly.
+3. Make a bouillon with water, fir branches and salt.
+4. **Poach the boudins for about two minutes on each face**, then cover the pan with a lid to keep the bouillon's steam in. **Pull temperature: not stated by source.**
+5. Reserve warm until plating. **Final serving temperature: not stated by source.**
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
 | Source | Stated doneness evidence | Internal temperature |
@@ -96,8 +117,9 @@ Pochering är det skonsammaste sättet att tillaga harr: den hela eller fileade 
 | Rackelhane / Mats Sjöstrand | Strained court-bouillon brought back to the boil, then a gentle simmer | not stated |
 | Köket.se ("Halv åtta hos mig") | Whole 350 g harr, 3 min on the heat, then 8–10 min off the heat under a lid | 55 °C at the thickest point |
 | Norwegian recipe sheet | Fillets simmered about 10 min in cream, mustard and red onion | not stated |
+| Francis Delmas / L'Ander (FR) | Boudins poached in a fir bouillon, about 2 min per face, lid on for the steam | not stated |
 
-The fetched sources cover two traditions — Swedish and Norwegian — both in Group D, so the 4–6-source and four-distinct-tradition gates remain unmet. The Sjöstrand court-bouillon recipe is also recorded in `grayling-boil.md`; it is one source, not two. Only one of the three states a number: **55 °C (131 °F)** at the thickest point, which sits well below the 63 °C safe temperature recorded for fish in the cut frontmatter. The divergence is recorded rather than resolved — an amateur-programme recipe is the weaker of the three, and it is the only one that names a figure. No recommendation follows from sources in a single group.
+The fetched sources cover three traditions — Swedish (two sources), Norwegian and French — so the 4–6-source count is met and the four-distinct-tradition gate is one short. The French card is the leaf's first Group B source and the first professional-kitchen reading of the method. The Sjöstrand court-bouillon recipe is also recorded in `grayling-boil.md`; it is one source, not two. Only one of the three states a number: **55 °C (131 °F)** at the thickest point, which sits well below the 63 °C safe temperature recorded for fish in the cut frontmatter. The divergence is recorded rather than resolved — an amateur-programme recipe is the weaker of the three, and it is the only one that names a figure. No recommendation follows from sources in a single group.
 
 ## What makes this method special
 
@@ -113,11 +135,11 @@ Poaching cooks grayling in a gently moving aromatic liquid rather than by direct
 
 Court-bouillon poaching lets grayling cook in an aromatic liquid without the browned crust of frying or grilling. It suits the fish's delicate flesh, but the available recipe documents only a qualitative simmering endpoint, not a probe target.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Three fetched sources — two Swedish court-bouillon preparations and one Norwegian cream-and-mustard simmer — describe harr poached in liquid; one states 55 °C at the thickest point and the other two give no temperature. All three are Group D, so the 4–6-source and four-distinct-tradition gates are unmet. Continue collection before drawing analysis conclusions.
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Four fetched sources describe this fish poached in liquid: two Swedish court-bouillon preparations, one Norwegian cream-and-mustard simmer and one French restaurant poach in a fir bouillon. The 4–6-source count is met; the four-distinct-tradition gate is one short (three traditions), and only one source states a temperature at all — 55 °C, from the weakest of the four. Continue collection before drawing analysis conclusions.
 
 ### Collection status and search log (2026-12-06)
 
 - **Have:** 3 fetched sources — Swedish (Sjöstrand court-bouillon), Swedish (Köket.se spiced *spad*, 55 °C), Norwegian (cream and mustard). Numeric sources: 1, and no served figure, so the table above is temperature **evidence** rather than a consensus.
 - **Searched this pass and not found:** German and Austrian (`Äsche blau`, `Äsche pochiert`) — the *blau* tradition is published for trout, carp, tench and pike, never for Äsche in any page fetched; French (`ombre commun court-bouillon`) — the only grayling recipe found is a cured fillet with courgettes (a salt-sugar cure, not a poach), and `truite au court-bouillon` pages are a different species; Czech (`lipan v rosolu`, `lipan vařený`) — no recipe, and the Czech atlas only states that lipan *can* be boiled; Finnish (`harjus keitetty`) and Hungarian (`főtt pénzes pér`) — species pages only.
-- **Why this leaf is the hardest of the six:** poaching a 300 g river fish is a restaurant-technique question, and the traditions that publish court-bouillon (French, German) publish it for trout and carp. The lead worth a future pass is a French or German professional source that names *ombre* explicitly.
-- **Searched again 2026-12-07, nothing found:** Romanian (*lipan fiert*, *lipan la cuptor*) — one species page (pescuitul.3x.ro) and oven recipes for carp, no grayling poach; Bulgarian (*липан*) — no Bulgarian recipe for this fish at all, only pangasius, tilapia and tuna; Slovak (*lipeň na modro*, *lipeň varený*) — a species profile that lists names only; Hungarian (*párolt pér*, *posírozott pér*) — a fish trader's species page states the flesh is best *párolva vagy posírozva* without a recipe, and the rest of the hits are cabbage and meat braises; Czech (*lipan na modro*) — the Czech atlas states only that lipan *can* be boiled. No fourth tradition exists in any language searched across two passes, so this leaf stays a documented three-source partial rather than being padded.
+- **Why this leaf is the hardest of the six:** poaching a 300 g river fish is a restaurant-technique question, and the traditions that publish court-bouillon (French, German) publish it for trout and carp. The lead the previous pass named — a French professional source that names *ombre* explicitly — is exactly what this pass found, and it is the only one there is: the German *blau* line excludes the species by name.
+- **Searched again 2026-12-07 with one addition:** the French search finally produced a grayling poach — Francis Delmas's *L'ombre des Sapins* (fillets rolled around a fir branch, poached about two minutes per face in a fir bouillon). The same site's other grayling card, Jérôme Cazanave's, is a **gravelax cure** and belongs to the curing note in the cut file rather than to this leaf. The German and Austrian *blau* line was searched again (`Äsche blau`, `Äsche pochieren`) and is still published only for trout, carp and pike — saveurs-poissons.ch states the technique's species list outright, and Äsche is not on it. The Swiss angling magazine petri-heil.ch has an Äsche article, but it is a winter-fishing piece with no recipe. The earlier searches, none of which found a fourth tradition: Romanian (*lipan fiert*, *lipan la cuptor*) — one species page (pescuitul.3x.ro) and oven recipes for carp, no grayling poach; Bulgarian (*липан*) — no Bulgarian recipe for this fish at all, only pangasius, tilapia and tuna; Slovak (*lipeň na modro*, *lipeň varený*) — a species profile that lists names only; Hungarian (*párolt pér*, *posírozott pér*) — a fish trader's species page states the flesh is best *párolva vagy posírozva* without a recipe, and the rest of the hits are cabbage and meat braises; Czech (*lipan na modro*) — the Czech atlas states only that lipan *can* be boiled. No fourth tradition exists in any language searched across two passes, so this leaf stays a documented three-source partial rather than being padded.

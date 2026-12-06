@@ -87,6 +87,34 @@ The second source, added 2026-11-01, is the Russian field account above: a full 
 - **Searched again 2026-12-07 with nothing usable found:** Hungarian (*füstölt pér*, *pér füstölése*) — pig-killing and sausage smoking pages, no fish and no pér; Polish (*lipień wędzony*), Slovak (*údený lipeň*) and Czech (*lipan uzený*) — species pages and one recipe bank that gives only fried and baked lipan; Latvian (*kūpināta alata*) and Lithuanian (*rūkytas kiršlys*) — no recipe in either language; Finnish (*harjuksen savustus*, *savuharjus*) — box-smoker advice for bream, perch, whitefish and salmon, with grayling named only as suitable for *savustus* in species pages; a Finnish smoker manufacturer's recipe book (Helia) lists trout, carp, pike, zander, flounder, halibut, haddock, redfish, mackerel and herring and does not list grayling at all. Two more English-language smoking guides (Oregon State extension, a general "how to smoke fish" article) give technique and safety figures for oily fish and name no grayling. This leaf's two sources remain the whole corpus in eight languages over two passes.
 - **One further Russian recipe was read and left unbanked:** cook-nature.ru, «Копченый хариус» — it is usable in shape (about ten fish, one tablespoon of salt, a 20–40 minute cure, a foil smoker over alder), but it is Russian and the leaf already holds a Russian source, so it cannot move the tradition count.
 
+### Collection status and search log (2026-12-07) — the non-recipe sources pass
+
+This pass deliberately left the recipe sites and searched the places a protected species is actually
+written about: angling magazines, club publications and regional food archives.
+
+- **German and Swiss angling press, nothing usable:** BLINKER's *Fisch räuchern in 4 Schritten*, a German
+  angling retailer's hot-smoking guide for trout, a Swiss angling magazine's *Fische räuchern* practice
+  piece (petri-heil.ch, 2019) and a German angling forum's *Räuchern nach Hausmannsart* — every one of
+  them smokes trout, char, eel, herring or mackerel, and none names Äsche. The same magazine's
+  *Äsche: Rezept für Winterfänge* turned out to be a winter-fishing article with no kitchen recipe at
+  all, which is worth recording because its title reads like one.
+- **Finnish regional food archive, a technique page with no species:** Itä-Lapin kuntayhtymä's
+  *Lämminsavustettu kala* — https://italappi.fi/reseptit/lamminsavustettu-kala/ (fetched 2026-12-07) — is
+  the best-written hot-smoking card found in any language: 100 g coarse salt per litre for a 9.1 % brine
+  and 15 minutes in it, alder chips with a sugar cube or juniper, 20–40 minutes for fillets and 40–60 for
+  a whole 1 kg fish, done when the dorsal fin pulls free or the core reads about **60 °C**. It is a real
+  numeric source and it is **not** banked here, because it names no species: the page illustrates pike
+  and says only "as fresh fish as possible". It is logged so a future pass does not look for it again.
+- **Baltic and Nordic, nothing found:** Estonian (*harjus suitsutamine*, *suitsutatud harjus*), Latvian
+  (*kūpināta alata*) and Lithuanian (*rūkytas kiršlys*) return species pages from kalapeedia.ee and
+  bio.edu.ee and no recipe; Norwegian (*røkt harr*) returns the seafood council's white-fish soups, none
+  with harr; Swedish (*rökt harr*) returns a Köket.se card that **buys** its smoked harr rather than
+  smoking one.
+- **Conclusion after three passes and twelve languages:** the leaf's corpus really is two sources. The
+  smoking literature is written for oily fish and says so; a grayling smoking recipe exists in Russian
+  and in no other language found. The leaf stays a documented two-source partial, and the honest next
+  step is not another search but a Scandinavian box-smoker manual in print.
+
 ### Collection status and search log (2026-11-01)
 
 - **Have:** 2 fetched sources — UK (chef, numeric 55 °C) and Russia (field account, non-numeric). Numeric: 1. Both collection and analysis gates remain open; the leaf needs four to six sources and three numeric ones.
@@ -108,4 +136,4 @@ Hot smoking on a cedar plank cooks grayling with convective heat and wood smoke 
 
 Smoking grayling on a cedar plank seasons the mild flesh with wood smoke while a short cook keeps it moist — a good match for a lean fish that dries quickly under harsher heat. The one verified professional source pulls at 55 °C, below the recorded safe-temperature line, which makes the method promising for the temperature model but under-evidenced today.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Two fetched sources — one UK (Group B) with an explicit 55 °C core and one Russian field account (Group D) with no figure — document hot smoking of this species. The 4–6-source, four-distinct-tradition gate is not met, and in-language searches in eight languages across two passes found no third tradition; see the search log. Scandinavian box-smoker (*abu-röken*) practice is referenced in the cut overview but no fetched species-specific recipe with quantities has been located yet. Continue collection before drawing analysis conclusions or calling this leaf complete.
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Two fetched sources — one UK (Group B) with an explicit 55 °C core and one Russian field account (Group D) with no figure — document hot smoking of this species. The 4–6-source, four-distinct-tradition gate is not met, and in-language searches in twelve languages across three passes, including the angling press and regional food archives, found no third tradition; see the search logs. Scandinavian box-smoker (*abu-röken*) practice is referenced in the cut overview but no fetched species-specific recipe with quantities has been located yet. Continue collection before drawing analysis conclusions or calling this leaf complete.

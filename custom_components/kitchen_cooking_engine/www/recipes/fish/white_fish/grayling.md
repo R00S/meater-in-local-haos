@@ -35,7 +35,7 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 1350
+improvement_potential: 1318
 cooking_methods_researched: 1
 quality_assessed: 2026-11-01
 rest_time_min: 0
@@ -100,17 +100,18 @@ same coals — the only British source in the tree that smokes this species.
 
 ## Research files by cooking method
 
-- [Pan Fry](./grayling-pan_fry.md) — 6 fetched sources from six distinct traditions (Austrian, German, Czech, Swedish, Russian, Polish = Groups B and D); no source states a pull temperature; the Polish source states neither timings nor quantities.
+- [Pan Fry](./grayling-pan_fry.md) — 6 fetched sources from **five** distinct traditions (Austrian ×2, Czech, Swedish, Russian, Polish = Groups B and D); no source states a pull temperature; the Polish source states neither timings nor quantities.
 - [Grill](./grayling-grill.md) — 4 fetched sources in four traditions (UK, Swedish, Czech, Hungarian); no stated pull temperatures, so the collection gate is met and the analysis gate is not.
 - [Smoker](./grayling-smoker.md) — 2 fetched sources (UK Group B, numeric 55 °C core; RU Group D, non-numeric).
 - [Oven Bake](./grayling-oven_bake.md) — 5 fetched sources from four distinct traditions (Czech, English, Swedish, Russian = Groups B and D); oven settings and times only, no internal target.
 - [Boil](./grayling-boil.md) — 4 fetched sources on three traditions (Swedish ×2, Norwegian, Russian); two state a duration, none states an internal target.
-- [Poach](./grayling-poach.md) — 3 fetched sources (Swedish ×2, Norwegian = Group D); one states 55 °C, two qualitative.
+- [Poach](./grayling-poach.md) — 4 fetched sources on three traditions (Swedish ×2, Norwegian, French); the French card is a restaurant poach in a fir bouillon and the cut's only professional-kitchen source; one states 55 °C, the other three are qualitative.
 
-All six declared methods have a leaf file. `pan_fry`, `oven_bake` and — since 2026-12-07, when the
-Hungarian foil recipe arrived — `grill` meet both the 4–6-source count and the no-two-sources-from-one-
-tradition rule; `boil` meets the count but sits on three traditions; `poach` and `smoker` fall short of
-it, so those three keep their explicit partial-research marker. Groups A and C remain absent from the whole cut — a finding with in-language searches behind it in
+All six declared methods have a leaf file. `pan_fry` meets the count (six sources) but not the
+no-two-sources-from-one-tradition rule, because two of its six are Austrian; `oven_bake` and — since
+2026-12-07, when the Hungarian foil recipe arrived — `grill` meet both. `boil` and, since the French
+chef card arrived on 2026-12-07, `poach` meet the 4–6-source count and sit on three traditions each;
+`smoker` is still two sources. Those four keep their explicit partial-research marker. Groups A and C remain absent from the whole cut — a finding with in-language searches behind it in
 every leaf, now recorded in each leaf's search log.
 
 The four leaves that hold no served-temperature figure now title their analysis section
@@ -133,7 +134,14 @@ and found these, none of which is registered:
   alder board and set at an angle beside the fire — for whitefish and salmon; no fetched page *loimus* a
   grayling. It is nearest to `grill`, which the cut already declares, and no separate leaf is owed.
 - **Curing and gravading.** The Finnish species pages name *graavaus* as a standard treatment for harjus,
-  but curing is a preservation step rather than one of the tree's cooking methods, so it has no leaf.
+  and two fetched cards show it is a live professional preparation rather than a folk note: Itä-Lapin
+  kuntayhtymä's *Suolattua harjusta* (500 g fillet, 2 tbsp coarse salt, 1 tbsp sugar, 12–18 h for a thin
+  fillet — https://italappi.fi/reseptit/suolattua-harjusta) and, in France, Jérôme Cazanave's
+  *Ombre commun d'Auvergne* (8 grayling fillets, 205 g fine salt + 250 g coarse salt + 250 g sugar, two
+  hours cold, then rinsed and soaked 15 minutes —
+  https://www.the-forest-time.com/fr/ombre-commun-dauvergne-jeunes-courgettes-et-basilic-429753121, both
+  fetched 2026-12-07). Curing is a preservation step rather than one of the tree's cooking methods, so it
+  has no leaf; the two cards are recorded here so the finding is not lost.
 - **Sous vide, pressure cooker, air fryer, confit.** Searched in Swedish, Norwegian, Finnish, German,
   Czech and Russian on 2026-12-06, and again in Swedish, Finnish, German and English on 2026-12-07
   (*harr sous vide*, *harjus sous vide*, *Äsche sous vide*): every hit is a generic fish sous-vide table
@@ -159,7 +167,7 @@ So no new method slug is introduced in this pass, and no method leaf was added.
 
 ## Improvement potential
 
-1350
+1318
 
 | Row | Applied | Deduction |
 |---|---|---|
@@ -168,21 +176,30 @@ So no new method slug is introduced in this pass, and no method leaf was added.
 | Partial leaves | grill, boil, poach, smoker | 4 × 8 = 32 |
 | Recipes in the cut file | 4 human-created recipes | 4 × 64 = 256 |
 | Culinary groups in the cut file | B, D | 2 × 32 = 64 |
-| Recipes in the leaves | pan_fry 6 (tiered: 4 full, 2 half) 160 · oven_bake 5 (4 full, 1 half) 144 · grill 4 · boil 4 · poach 3 · smoker 2 | 720 |
+| Recipes in the leaves | pan_fry 6 (tiered: 4 full, 2 half) 160 · oven_bake 5 (4 full, 1 half) 144 · grill 4 · boil 4 · poach 4 · smoker 2 | 752 |
 | Culinary groups per leaf | pan_fry 2 · oven_bake 2 · grill 2 · boil 1 · poach 1 · smoker 2 | 10 × 32 = 320 |
 | Preferred temperatures for the cut | 55 °C, the endpoint the poach and smoker sources state, against a 63 °C safe line | 64 |
 | Safe temperatures | `usda_safe_c` 63, discussed in the smoker leaf | 32 |
 | Behaviour and fat-render reasoning for the cut | English and Swedish profiles reason across temperatures | 192 |
-| **Total** | | **2 000** |
-| **Reading** | 3350 − 2 000 | **1 350** |
+| **Total** | | **2 032** |
+| **Reading** | 3350 − 2 032 | **1 318** |
 
 The leaf recipe row is tiered because this is a fish and the threshold is 4: pan_fry's six recipes take
 four at the full 32 and two at half, and oven_bake's five take four and one. Every other leaf sits at or
 inside the threshold.
 
 The `improvement_potential` field in the frontmatter is set by the coordinating pass, not by the leaf
-work; the table above is the arithmetic for the file as it now stands, with `grill` at four recipes
-since 2026-12-07.
+work; the table above is the arithmetic for the file as it now stands, with `grill` at four recipes and
+`poach` at four since 2026-12-07.
+
+**What moved on 2026-12-07.** `poach` gained the French chef card — Francis Delmas of L'Ander, fillets
+rolled around a fir branch and poached in a fir bouillon, two minutes a face — which is the leaf's
+fourth source, its third tradition and the cut's only professional-kitchen recipe. The count gate is
+now met in four leaves instead of three; the diversity gate is still one short. The same day's searches
+added two documented cures (the Finnish *Suolattua harjusta* and Jérôme Cazanave's Auvergne gravelax)
+to the curing note, and corrected a wrong tradition list: `pan_fry`'s six sources are Austrian ×2,
+Czech, Swedish, Russian and Polish — five traditions, not six, because the leaf's second "German"
+entry is Bobby Bräuer's Austrian page.
 
 **What moved since the last reading.** `smoker` gained a second source — a Russian fishing-club field account from Krasnoyarsk that salts, air-dries for a day and hot-smokes this exact fish over aspen shavings, judging doneness by the dorsal fin. It is Group D, which the leaf lacked, and non-numeric, so it is stored as a comparator and the range still rests on the single UK source. Two candidates were rejected and are logged in the leaf rather than quietly dropped: one page declares its own origin as AI-generated and so is not human-created, and a German public-broadcaster smoking guide that never mentions Äsche and explicitly advises against smoking lean fish.
 
@@ -190,8 +207,10 @@ since 2026-12-07.
 
 ### Improvement priorities
 
-1. **Two leaves are still short of the source floor** — `poach` (3, all Group D) and `smoker` (2) — and each needs sources from traditions it does not hold. `grill` reached four traditions on 2026-12-07 with the Hungarian foil recipe; `boil` has four sources on three traditions, and `pan_fry` (6) and `oven_bake` (5) have the count without the diversity, so adding to those first buys the least.
-2. **`grayling-pan_fry.md` holds two Swedish sources.** Replace one with a distinct tradition, or add a fifth source from a new one; the count gate is met and the diversity gate is not.
+1. **`smoker` is the only leaf below the source floor** (2 sources) and needs two traditions it does not hold; `poach`, `boil` and `pan_fry` have the count and are each one tradition short, which is the same wall seen from the other side. `grill` reached four traditions on 2026-12-07 with the Hungarian foil recipe and `oven_bake` already holds four, so adding to those first buys the least.
+2. **`grayling-pan_fry.md` holds two Austrian sources** (Angeln.at and Bobby Bräuer's 7hauben) — an
+   earlier priority line said Swedish, which was wrong. Replace one with a distinct tradition, or add a
+   seventh source from a new one; the count gate is met and the diversity gate is not.
 3. **Culinary Group A** — absent from every leaf. This pass added a Chinese search (茴鱼, the character
    pair used for the *Thymallus* genus) and it returned no kitchen recipe; the hits were Czech and
    Serbian species pages. That is one language and one query — not enough to call it a structural wall,
@@ -200,7 +219,9 @@ since 2026-12-07.
    which is Hungarian and led only to Hungarian species pages), a Slovenian search (*lipan na žaru*,
    which returned sea-bass and sea-bream recipes) and a Bosnian/Croatian/Serbian one (*lipljen recept*,
    which returned a species profile and no recipe). Same status: documented absence, no wall claimed.
-5. **`smoker` and `poach` are the two hardest leaves left, and both were searched hard on 2026-12-06.**
+5. **`smoker` is now the only leaf below the source count**, and `poach`'s missing fourth tradition is the
+   other half of the same wall. Both were searched hard on 2026-12-06, 2026-12-07 and — for the smoker —
+   again through the angling press; the searches and their negatives are in the two leaves.
    The smoker leaf found no third tradition in six languages: Scandinavian box-smoker practice is real
    but every published recipe fetched smokes trout, char, perch or whitefish, and the German guides
    actively advise against lean fish. The poach leaf is a restaurant technique for a 300 g river fish,

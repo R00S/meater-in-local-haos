@@ -120,6 +120,24 @@ Lammrostbiff på grill ska ha två zoner: först direkt värme så att kappan kn
 
 ---
 
+### 5. Beef + Lamb New Zealand — How to cook lamb rump (barbecue method)
+**Inspired by**: Beef + Lamb New Zealand, "How to cook lamb rump", recipes.co.nz; https://recipes.co.nz/learn/how-to-cook-lamb-rump (fetched 2026-12-06, HTTP 200). *A method page rather than a measured recipe: it gives a cooking sequence and the thermometer figures but no quantities, and it is stored for the figures.*
+**Serves**: not stated by source · **Prep**: not stated · **Cook**: 8–10 min · **Rest**: not stated in the barbecue method
+
+**Ingredients**
+- lamb rump, boneless with the thin fat cap on
+- oil, salt and herbs or a spice rub (the page's instruction: "Rub with oil, salt, and herbs or your preferred spice blend")
+
+**Method**
+1. Rub the rump with oil, salt and herbs or a spice blend.
+2. Preheat the barbecue to medium-high.
+3. Place the rump fat-side down first to crisp and render the cap.
+4. Cook 8–10 minutes in total, turning for even browning; the page adds that butterflying the rump slightly helps it cook evenly over direct heat.
+5. **Pull at 52 °C** — the page's own sequence: "You're aiming for an internal temperature of 52°C".
+6. **Final serving temperature: 55 °C** — the same sentence continues "and to finish at 55℃ after resting", the cut's first card that states both the pull and what the meat reads when it is carved.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
 | Tradition | Doneness name the source uses | Temperature the source actually states |
@@ -128,12 +146,13 @@ Lammrostbiff på grill ska ha två zoner: först direkt värme så att kappan kn
 | Swedish (Martin Moses) | medium | **54 °C** core |
 | Danish (Willadsen) | rosa | **58–60 °C** core band (63–65 °C if you do not want pink) |
 | South African (Van der Wat) | not stated | **not stated by source** |
+| New Zealand (Beef + Lamb NZ) | medium rare | **pull 52 °C → finishes at 55 °C after resting** — both figures stated |
 
 ### Non-numeric comparators
 
 - **Van der Wat (South African)**: `not stated by source` — the recipe specifies 10 minutes of smoke followed by finishing on the coals, with no thermometer figure and no time for the coal stage.
 
-**Correction, 2026-12-06.** Re-read today: **none of the three numeric cards states a served temperature.** The figures in the table are the pull or core target each cook stops at; an earlier pass had added the project's 3 °C carryover to them and printed the sum as a "final serving temperature", which is an inference and not a source figure. Those sums are gone from every recipe line. With **0 numeric sources** under `RECIPE_ANALYSIS_TOR.md` the leaf cannot open `## Temperature consensus`; it keeps the evidence, which is still the useful part.
+**Correction, 2026-12-06.** An earlier pass had added the project's 3 °C carryover to each pull and printed the sum as a "final serving temperature", which is an inference and not a source figure; those sums are gone from every recipe line. Of the four cards that carry a thermometer, **three state only the figure at which the heat stops** and one — the Beef + Lamb New Zealand method page added on 2026-12-06 — states **both**: 52 °C pulled, 55 °C after resting. With **one** numeric source under `RECIPE_ANALYSIS_TOR.md` the leaf still cannot open `## Temperature consensus`, which asks for three; the evidence table stays and the single pair is what a future pass has to match twice more.
 
 The band the sources state is **48–60 °C** at the point the heat stops. On the cut's `KCE:CUT` scale, Andy Cooks's 48 °C sits in `rare` and reaches `medium_rare` only through carryover; Moses's 54 °C is the middle of `medium_rare`; Willadsen's 58–60 °C is `medium` and its 63–65 °C fallback touches `medium_well`. Three things drive the spread: convention (an Australian chef pulling early onto a resting rack above live coals, a Swede naming one "medium" figure, a Dane offering a pink band plus a no-pink fallback), the fat cap that lets a 500 g cap-on rump run to 60 °C without the eye drying, and equipment — a kamado at 180 °C indirect, a two-zone gas grill and a lidded kettle deliver different heat flux. The divergence is the finding.
 
@@ -147,12 +166,12 @@ Grilling is the only method here that cooks the rump with a moving heat source a
 
 Grilling gives the rump a charred, rendered fat cap and a smoke note no oven produces, at the price of a narrower window at the centre. It suits the cut because the cap is thick enough to survive direct heat and to baste the meat through the indirect phase. The key is the two-zone setup and pulling early: over coals the difference between pink and grey is a couple of minutes. Rest it on a rack, not on a plate, so the crust stays crisp.
 
-> ⚠️ **COLLECTION GATE MET — ANALYSIS GATE NOT MET** — Verified 2026-12-06. Four source recipes from four traditions (AU, SE, DK, ZA), **0 numeric**; probe step, pull step and serving line in every recipe; evidence table and summary written, no `## Temperature consensus` claimed.
+> ⚠️ **COLLECTION GATE MET — ANALYSIS GATE NOT MET** — Verified 2026-12-06. Five sources from five traditions (AU, NZ, SE, DK, ZA), **1 numeric** (Beef + Lamb New Zealand states pull 52 °C and 55 °C after resting); probe step, pull step and serving line in every recipe; evidence table and summary written, no `## Temperature consensus` claimed.
 
 ## Collection status and search log
 
-- **Numeric sources**: **0 of 4** after the 2026-12-06 re-read. Andy Cooks, Moses and Willadsen each state a pull or core target and none states a served temperature; Van der Wat states nothing. The three figures remain as evidence.
-- **Culinary groups represented**: B (Australian), C (South African), D (Swedish, Danish). Group A is absent from this leaf; the cut's Group A coverage sits in the oven-roast leaf (Japanese rump roast).
-- **Search languages used**: English (grilled lamb rump, BBQ lamb rump), Danish (lammeculotte på grill, grill lammeculotte kernetemperatur), Swedish (grillad lammrostbiff, lammrostbiff grill innertemperatur), Afrikaans/English South African (Karoo lamb rump, braai lamb rump), Japanese (ラムランプ グリル), Turkish (kuzu külbastı mangal).
+- **Numeric sources**: **1 of 5** after the 2026-12-06 pass. Beef + Lamb New Zealand's method page states both a pull (52 °C) and a finished figure (55 °C after resting); Andy Cooks, Moses and Willadsen each state a pull or core target only; Van der Wat states nothing. The single pair is the leaf's only numeric source, so the consensus gate stays shut.
+- **Culinary groups represented**: B (Australian, New Zealand), C (South African), D (Swedish, Danish). Group A is absent from this leaf; the cut's Group A coverage sits in the oven-roast leaf (Japanese rump roast).
+- **Search languages used**: English (grilled lamb rump, BBQ lamb rump, "lamb rump" "after resting" temperature), Danish (lammeculotte på grill, grill lammeculotte kernetemperatur), Swedish (grillad lammrostbiff, lammrostbiff grill innertemperatur, "efter vila" innertemperatur), Afrikaans/English South African (Karoo lamb rump, braai lamb rump), Japanese (ラムランプ グリル), Turkish (kuzu külbastı mangal), French (selle d'agneau à cœur repos) and German (Lammhüfte Kerntemperatur steigt). The French and German rounds were run for a second tradition that writes both figures and found none for this cut.
 - **Why the South African card is non-numeric**: the Karoo Lamb recipe is written for a kamado and judges the coal stage by eye; no figure is stated and none was inferred into it.
 - **Pages fetched and rejected**: `https://www.coop.se/recept/grillad-lammrostbiff-med-sallad/` returned HTTP 200 but renders its method client-side, so its "52°" figure could not be verified and was not used.

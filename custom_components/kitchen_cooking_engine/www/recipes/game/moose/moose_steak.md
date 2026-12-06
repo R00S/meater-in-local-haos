@@ -128,8 +128,8 @@ source that cooks this cut sous vide, with a table the author credits to Moderni
 
 `oven_roast` and `smoker` were discovered and registered on 2026-12-05: the Nordic sources sear the
 steak and finish it in a 100–225 °C oven (koket, wotkins, viinilehti, meillakotona, matprat's
-plank steak), and both American and Finnish sources smoke this cut, one hot to a steak endpoint and
-one cold as a cure.
+plank steak), and both American and Finnish sources smoke this cut, one hot to a steak temperature and
+one given a short, light smoke after a dry cure and eaten cold.
 
 `sous_vide` was registered on 2026-12-06, when a Norwegian page was found that cooks *elgbiff* in a
 bath and gives a temperature table for it (52 °C rare to 60 °C medium, 90 minutes, 20-second sear).
@@ -163,8 +163,8 @@ has no leaf for it — that is a gap in another file, not evidence for this one.
   85–90 °C (Oppskriftskroken, quoting matprat) is a simmer, and a reference table rather than a
   recipe. No leaf is owed while no recipe exists.
 
-The **smoker** leaf stays at two sources for a reason rather than for want of searching: four more
-written smoked-moose recipes were read on 2026-12-06 and every one of them smokes a **whole joint**
+The **smoker** leaf stays at two sources for a reason rather than for want of searching: three more
+written smoked-moose recipes were read in full on 2026-12-06 and every one of them smokes a **whole joint**
 (Bowhunter 125 → 135 °F, Ontario OUT OF DOORS 160 °F, MatPrat's *røkt elgstek* at 65 °C), which is
 the `moose_roast` cut. They are logged in the smoker leaf as a pointer to that cut's stub, not filed
 here.
@@ -221,9 +221,10 @@ unfinished leaves.*
    The German *Elchsteak* pages give times and oven settings but no core reading,
    and the Swedish producer pages give a pull (53 °C at Swedish Wild) with a served range (56–58 °C)
    only for a 2 kg roast, which is the `moose_roast` cut.
-2. **Smoker — closed by evidence, not by neglect.** Four more smoked-moose recipes were read on
-   2026-12-06 and every one smokes a joint (Bowhunter 125 → 135 °F, Ontario OUT OF DOORS 160 °F,
-   MatPrat's *røkt elgstek* at 65 °C), so this leaf stays at two sources and logs them as a pointer.
+2. **Smoker — closed by evidence, not by neglect.** Three more smoked-moose recipes were read in
+   full on 2026-12-06 and every one smokes a joint (Bowhunter 125 → 135 °F, Ontario OUT OF DOORS
+   160 °F, MatPrat's *røkt elgstek* at 65 °C), so this leaf stays at two sources and logs them as a
+   pointer.
    The debt they represent is the sibling's: `moose_roast-smoker.md` is a stub and those three sources
    would fill it. That is another cut's file and is flagged rather than written here.
 3. **Sous vide now holds two moose sources and needs a third.** The Norwegian CremaCafe page and the
@@ -235,10 +236,11 @@ unfinished leaves.*
 4. Cover Culinary Group A and Group C honestly: Japanese, Chinese and Korean searches were run in
    language and returned venison (鹿肉) rather than moose; Group C cuisines do not cook *Alces alces*.
    Both rows are empty and searched, not declared walls.
-5. Decide whether the Finnish cold-smoked, salt-cured fillet in the smoker leaf is a smoking method or
-   belongs in a curing method of its own; it is the only source in the tree that cooks this cut by
-   curing, and the leaf records it as the odd one out. No source for a separate curing method was
-   found in this pass, and the tree has no `curing` slug, so it stays where the source itself puts it.
+5. Decide whether the Finnish salt-cured fillet, given half an hour in a heated smoke box and served
+   cold, is a smoking method or belongs in a curing method of its own; it is the only source in the
+   tree that cooks this cut by curing, and the leaf records it as the odd one out. No source for a
+   separate curing method was found, and the tree has no `curing` slug, so it stays where the source
+   itself puts it.
 ### Handover to `moose_roast` — checked 2026-12-06
 
 This cut has been researched in four consecutive sessions. The list below is what the survey turned up

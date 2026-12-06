@@ -147,14 +147,36 @@ Moroten är en pålrot med en tät, blek kärna och en saftigare, sötare ytterd
 
 ---
 
+### 5. レシピサイトNadia (recipe author 11064) — にんじんガーリックオイル焼き (Japanese)
+**Inspired by**: レシピサイトNadia, "にんじんガーリックオイル焼き", recipe ID 469775, posted 30 October 2023; https://oceans-nadia.com/user/11064/recipe/469775 (fetched 2026-12-06, HTTP 200)
+**Serves**: 2 · **Prep**: 5 min · **Cook**: 15 min + 5 min residual · **Rest**: 5 min in the oven
+
+*A Japanese oven-toaster card and the leaf's first Group A source: whole carrots split lengthways, tossed in garlic oil in a bag, roasted at 250 °C and then left in the switched-off oven so the residual heat finishes them. The source is explicit that its five minutes of active work is the appeal.*
+
+**Ingredients**
+- 2 carrots (220 g)
+- 1 tbsp olive oil
+- 1 tsp grated garlic (from a tube)
+- A little pepper
+- 3 shakes of umami seasoning (the source uses Ajinomoto)
+- A little salt
+
+**Method**
+1. Wash the carrots well, trim the stem end and cut each one lengthways into six, keeping the skin on.
+2. Put them in a plastic bag with the olive oil, grated garlic and pepper and rub so the seasoning coats everything.
+3. Line a baking tray with foil, spread the carrots on it and **roast in an oven toaster at 250 °C for 15 minutes**, then leave them in the cabinet for **5 minutes** with the heat off so the residual heat finishes the job.
+4. Plate and sprinkle with the umami seasoning and a little salt. **Pull temperature: not stated by source** — the cue is 15 minutes plus 5 minutes of residual heat. **Final serving temperature: not stated by source**.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **4 source recipes from four national traditions** (Swedish, German, Turkish,
-Norwegian) covering **three culinary groups** (B, C, D), so the collection gate is satisfied. The
-analysis gate is not: a source counts as numeric only if it states both a pull temperature and a
-numeric final serving temperature, and **not one of these four states either**. Every one of them
-ends on a time plus a sensory cue — soft, golden, browned — which is how vegetable cookery is
-normally written.
+This leaf holds **5 source recipes from five national traditions** (Swedish, German, Turkish,
+Norwegian, Japanese) covering **all four culinary groups** (A, B, C, D), so the collection gate is
+satisfied. The analysis gate is not: a source counts as numeric only if it states both a pull
+temperature and a numeric final serving temperature, and **not one of these five states either**.
+Every one of them ends on a time plus a sensory cue — soft, golden, browned — which is how vegetable
+cookery is normally written.
 
 | Source | Tradition (group) | Oven | Time given | Pull stated | Final temperature |
 |--------|-------------------|------|-----------|-------------|-------------------|
@@ -162,12 +184,15 @@ normally written.
 | Einfach Kochen (Zieger) | German (B) | 180 °C | 30–35 min | not stated | not stated |
 | Kevserin Mutfağı | Turkish (C) | 190 °C | "until browned" | not stated | not stated |
 | Bama | Norwegian (D) | 200 °C | about 25 min | not stated | not stated |
+| レシピサイトNadia | Japanese (A) | 250 °C oven toaster | 15 min + 5 min residual | not stated | not stated |
 
 The one real divergence in the leaf is the oven itself: 180 °C for half an hour against 250 °C for
 twenty minutes is a difference of method, not of preference — the lower oven dries the sticks more
 slowly and browns them through their length, the higher one wants the carrot halved so its cut face
 can take the heat before the middle dries. The Turkish card sits between them at 190 °C and gives no
-time at all, because a thin baton browns when it browns.
+time at all, because a thin baton browns when it browns. The Japanese card adds the one thing none of
+the others does: a **residual-heat stage**, which is how a domestic oven toaster — small, fierce and
+without a fan — is made to finish a carrot without scorching it.
 
 ## What makes this method special
 
@@ -199,18 +224,19 @@ and the worst for whole thick carrots, which brown before they soften. The cook 
   (`Ofenmöhren`, `Ofenkarotten`, `Möhren aus dem Ofen`), Turkish (`fırında havuç`), Chinese
   (`烤胡萝卜`), Japanese (`にんじん オーブン焼き`), English (`roasted carrots`).
 - **Fetched and read in full (HTTP 200, 2026-12-05)**: arla.se, einfachkochen.de,
-  kevserinmutfagi.com, bama.no.
+  kevserinmutfagi.com, bama.no; and on 2026-12-06: oceans-nadia.com.
 - **Examined and rejected**: oma-kocht.de and home.meishichina.com (HTTP 403 — could not be read, so
   not cited), coop.se *Rostade morötter med örtolja* and ekoladan.se *Ugnsstekta morötter* (both
   Swedish — a second Swedish card in the same leaf would break the one-tradition-per-leaf rule),
   gingerwithspice.com and silkroadrecipes.com (Moroccan-spiced carrots written from outside Morocco,
   which would not represent Culinary Group C), americastestkitchen.com and themediterraneandish.com
   (paywall/blocked or duplicate Group B).
-- **Culinary groups represented**: B (German), C (Turkish), D (Swedish, Norwegian).
-  **Group A is absent**: the Chinese-language search returned meishichina, which blocks this
-  sandbox, and no Japanese oven-roasted carrot recipe was read. That is an unfinished search, not a
-  declared wall.
+- **Culinary groups represented**: A (Japanese), B (German), C (Turkish), D (Swedish, Norwegian) —
+  **all four groups** after the Japanese card was added on 2026-12-06.
 - **Numeric sources**: 0. The consensus table therefore stays closed, as `RECIPE_ANALYSIS_TOR.md`
   requires.
+- **Later pass, 2026-12-06**: the Japanese oven-toaster card (レシピサイトNadia, にんじんガーリックオイル焼き)
+  was fetched and added as the fifth source, closing the Group A gap this log had recorded as open.
+  Chinese-language searches (`烤胡萝卜 烤箱`) still return pages that block this sandbox.
 
-> ⚠️ **COLLECTION COMPLETE (4 sources, four national traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-05.
+> ⚠️ **COLLECTION COMPLETE (5 sources, five national traditions, four groups) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
