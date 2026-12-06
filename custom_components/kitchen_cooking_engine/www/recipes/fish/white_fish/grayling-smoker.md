@@ -39,7 +39,7 @@ Europeisk harr (*Thymallus thymallus*) är en mager, ömtålig flodlaxfisk. Det 
 2. Char the leeks in the embers, peel and cut them into chunks; slice the lemon and char the slices on the hot grill.
 3. Arrange the vegetables on a cedar plank and place it in the smoker until the plank starts developing a light smoke. Season the fish fillet and place it on the cedar plank skin-side down. Insert the probe into the thickest part of the fillet, from the flesh side, avoiding the skin and any thin tapering edge. Smoke at 200–250 °C for about 5 minutes.
 4. **Pull at 55 °C** (131 °F) core temperature — the source's stated endpoint for the smoked fillet.
-5. Herb butter: combine the butter, thyme, pink peppercorns, sumac, smoked paprika and lemon juice; roll into a sausage and chill until hardened. Slice over the hot fish and melt with hot embers. The source states no final serving temperature after the butter melts.
+5. Herb butter: combine the butter, thyme, pink peppercorns, sumac, smoked paprika and lemon juice; roll into a sausage and chill until hardened. Slice over the hot fish and melt with hot embers. **Final serving temperature: not stated by source** — the source stops when the butter melts.
 
 ---
 
@@ -61,7 +61,7 @@ Europeisk harr (*Thymallus thymallus*) är en mager, ömtålig flodlaxfisk. Det 
 5. Close the lid and light the gas. The source warns against too much flame — the fish would bake rather than smoke. Thirty minutes in, open the lid: if it is full of smoke and steam the process is running; let the pressure escape five seconds and close again.
 6. Check after another half hour. The source judges doneness by eye, or by pulling the dorsal fin — if it separates easily the fish is done. **Pull temperature: not stated by source.**
 7. Switch off the heat, let the fish cool in the smoker ten minutes, then lift the racks out, transfer to parchment and cool completely before wrapping and refrigerating.
-8. Final serving temperature: **not stated by source**.
+8. **Final serving temperature: not stated by source**.
 
 ---
 
@@ -87,6 +87,12 @@ The second source, added 2026-11-01, is the Russian field account above: a full 
 - **Rejected candidate, logged rather than used:** stalkerfish.com, «Хариус горячего копчения» — the page itself links its origin as «Рецепт от ИИ Chat GPT». A source that declares itself AI-generated is not human-created and fails source selection outright; it was not saved as a recipe.
 - **Rejected candidate, wrong cut:** ndr.de «Fisch räuchern im Tischräucherofen» — a general public-broadcaster guide that names trout, char, salmon, eel, herring, mackerel, plaice and flatfish, and explicitly advises against smoking lean fish such as perch and zander. It never mentions Äsche, so it does not use this method for this cut.
 - **Searched:** Russian (хариус горячего копчения) — found the two pages above; German (Äsche räuchern Tischräucherofen) — trout-focused results only; both searches run in-language per `RECIPE_COLLECTION_TOR.md`.
+- **Examined and not used (2026-12-06):** cook-nature.ru, «Копченый хариус» — a full hot-smoking recipe
+  (about ten fish, one tablespoon of salt, 20–40 min cure, disposable foil smoker over alder chips). It is
+  a usable recipe but it is Russian, and this leaf already holds a Russian source; adding a second one
+  would not move the tradition count, so it is logged for a future pass rather than banked as coverage.
+  Also searched this pass with nothing found: Norwegian (*røkt harr*), Finnish (*savustettu harjus*,
+  *savuharjus*) and Swedish (*rökt harr*) — every hit was trout, char or whitefish.
 
 ## What makes this method special
 

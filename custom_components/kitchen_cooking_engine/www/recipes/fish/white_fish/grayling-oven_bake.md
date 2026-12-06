@@ -11,7 +11,7 @@ cut_type: White Fish
 
 ## Cut profile
 
-European grayling (*Thymallus thymallus*, Swedish *harr*, German *Äsche*) is a lean, delicate river salmonid that dries out quickly under sustained heat, so oven preparations for it rely on protective coverings — wrapped ham, an aromatic salt crust, or a covered baking dish — rather than exposed roasting. Oven baking suits grayling because it is hands-off for serving several people at once and because a crust or parcel buffers the lean flesh from the dry oven air. The fetched recipes cover a Swedish baked-fillet tradition (frozen harr fillet layered with air-dried ham) and a British salt-crust whole-fish tradition. The sources state oven settings and times, not internal pull temperatures; no internal target is inferred where the source is silent.
+European grayling (*Thymallus thymallus*, Swedish *harr*, German *Äsche*) is a lean, delicate river salmonid that dries out quickly under sustained heat, so oven preparations for it rely on protective coverings — wrapped ham, an aromatic salt crust, or a covered baking dish — rather than exposed roasting. Oven baking suits grayling because it is hands-off for serving several people at once and because a crust or parcel buffers the lean flesh from the dry oven air. The fetched recipes cover a Swedish baked-fillet tradition (frozen harr fillet layered with air-dried ham), a British salt-crust whole-fish tradition, a Russian foil-and-grill tradition and a Czech buttered-parcel tradition. The sources state oven settings and times, not internal pull temperatures; no internal target is inferred where the source is silent.
 
 ## Styckesprofil
 
@@ -34,10 +34,10 @@ Europeisk harr (*Thymallus thymallus*) är en mager, ömtålig flodlaxfisk som t
 
 **Method**
 1. Lightly season the fillets with salt and white pepper. Butter a baking dish and lay four slices of ham side by side. Place the fish fillets on top of the ham, then cover with the remaining four ham slices.
-2. Bake in a 225 °C oven for about 15 minutes, until the ham is crisp and the fish is done. The source gives no internal temperature or explicit pull point; do not infer one from the stated time.
+2. Bake in a 225 °C oven for about 15 minutes, until the ham is crisp and the fish is done. **Pull temperature: not stated by source** — do not infer one from the stated time.
 3. Sauce: bring the cream to a boil and add plenty of Västerbotten cheese until the sauce has a clear cheese flavour; season with salt and pepper.
 4. Vegetables: boil the Brussels sprouts in lightly salted water, optionally halved, then fold them into the sauce.
-5. Serve a generous piece of the baked fish with the sauce, garnished with grated Västerbotten cheese and parsley. The source states no final serving temperature.
+5. Serve a generous piece of the baked fish with the sauce, garnished with grated Västerbotten cheese and parsley. **Final serving temperature: not stated by source**.
 
 ---
 
@@ -55,8 +55,8 @@ Europeisk harr (*Thymallus thymallus*) är en mager, ömtålig flodlaxfisk som t
 **Method**
 1. Remove the heads and fins from the grayling; season inside and out with salt and white pepper.
 2. Put dill, parsley and at least four garlic cloves inside each fish.
-3. Bake in the oven (*stek i ugnen*) until the fish is cooked through. The source gives no oven temperature, time, internal temperature, or explicit pull point; do not infer any of them.
-4. Serve with rice and dill sauce. The source states no final serving temperature.
+3. Bake in the oven (*stek i ugnen*) until the fish is cooked through. **Pull temperature: not stated by source** — the source gives the oven setting and time only.
+4. Serve with rice and dill sauce. **Final serving temperature: not stated by source**.
 
 ---
 
@@ -77,7 +77,7 @@ Europeisk harr (*Thymallus thymallus*) är en mager, ömtålig flodlaxfisk som t
 2. Gut the grayling and stuff it with clementines and crushed fennel seeds.
 3. Make the fennel salt crust: mix fine and coarse salt 50:50 with crushed fennel seeds and a sprinkling of water until the salt is claggy.
 4. Lay the fish on a layer of the salt mixture and encase it with the rest, keeping as little salt as possible in the cavity. Pack tightly and bake for 35–40 minutes.
-5. Remove from the oven and crack open the salt crust. The source gives no internal temperature or explicit pull point; the crust itself is the endpoint. Serve with tenderstem broccoli and a drizzle of clementine juice. The source states no final serving temperature.
+5. Remove from the oven and crack open the salt crust. **Pull temperature: not stated by source** — the crust itself is the endpoint. Serve with tenderstem broccoli and a drizzle of clementine juice. **Final serving temperature: not stated by source**.
 
 ---
 
@@ -102,6 +102,34 @@ Europeisk harr (*Thymallus thymallus*) är en mager, ömtålig flodlaxfisk som t
 
 Notes: the page gives an oven temperature and a separate grill stage but no internal temperature at either stage. Its foil-plus-grill structure is the same two-stage shape as the Swedish ham-wrapped recipe.
 
+**Pull temperature: not stated by source**.
+
+**Final serving temperature: not stated by source**.
+
+---
+
+---
+
+### 5. Lipani na másle pečení v alobalu — Rybářský rozcestník (Czech)
+**Inspired by**: https://www.rybarskyrozcestnik.cz/recepty/lipani-na-masle-peceni-v-alobalu/ (fetched 2026-12-06). Czech angling magazine's recipe page; author shown as *george*. The page bakes the parcels on a hot grill and adds that the same parcels can be baked in the oven.
+**Serves**: 4 · **Prep**: not stated · **Cook**: about 20 min · **Rest**: not stated
+
+*The simplest parcel in the leaf: buttered, lemon-squeezed whole fish wrapped individually in foil, so each fish steams in its own butter. The source's own note is what places it here — the same parcels go into the oven.*
+
+**Ingredients**
+- 4–8 grayling (*lipani*), about 800 g in total
+- 60 g butter, softened
+- Lemon juice
+- Ground black pepper, to taste
+- Salt
+
+**Method**
+1. Gut and rinse the fish and dry them with paper towel.
+2. Salt and pepper them, rub each one with softened butter and wrap each fish separately in foil.
+3. Bake about 20 minutes. The source bakes the parcels on a thoroughly heated grill and states that they can equally be baked in the oven. **Pull temperature: not stated by source.**
+
+**Final serving temperature: not stated by source**.
+
 ---
 
 ## Temperature consensus
@@ -112,8 +140,9 @@ Notes: the page gives an oven temperature and a separate grill stage but no inte
 | Pernilla Persson / Pelles Fiske (vitlöksharr) | Baked until cooked through; no setting or time | Not stated |
 | The Big Fat Mushroom Hunter | 220 °C, 35–40 min in a packed salt crust | Not stated |
 | Дикое Качество (RU) | 170 °C, about 20 min in foil, then 5–6 min under the grill | Not stated |
+| Rybářský rozcestník (CZ) | About 20 min in individual buttered foil parcels, oven or grill | Not stated |
 
-The fetched sources give oven settings and times only. Four sources now cover Groups B (England) and D (Sweden ×2, Russia), so the 4–6-source count is met while the four-distinct-tradition gate is not; Groups A and C are absent. No internal or final serving temperature is stated anywhere in the collection, so no temperature range, doneness band, or recommended doneness key can be derived from this leaf. The salt-crust variant belongs to `oven_bake` and is not a separate enum method.
+The fetched sources give oven settings and times only. Five sources now cover four distinct traditions — Czech, English, Swedish and Russian — inside Groups B and D, so both the 4–6-source count and the no-two-from-one-tradition rule are met while Groups A and C remain absent. No internal or final serving temperature is stated anywhere in the collection, so no temperature range, doneness band, or recommended doneness key can be derived from this leaf. The salt-crust variant belongs to `oven_bake` and is not a separate enum method.
 
 ## What makes this method special
 
@@ -123,4 +152,4 @@ Oven baking surrounds grayling with moderate dry heat, which suits a lean fish o
 
 Oven baking suits grayling when the fish is shielded — ham, garlic-and-herb stuffing, or a fennel salt crust keep the lean flesh moist while the oven does the work for a crowd. The verified Swedish and British sources confirm the method's culinary relevance but supply only oven settings and times, so this leaf supports method coverage, not a probe target.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Four fetched sources (Sweden Group D ×2, Russia Group D, England Group B) document grayling baked wrapped in ham, garlic-stuffed, in a fennel salt crust and in foil with a grill finish. The 4–6-source count is met but the four-distinct-tradition gate is not, and no source gives an internal pull temperature. Continue collection before drawing analysis conclusions or calling this leaf complete.
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Five fetched sources from four distinct traditions (Czech, English, Swedish, Russian — Groups B and D) document grayling baked wrapped in ham, garlic-stuffed, in a fennel salt crust, in foil with a grill finish and in buttered foil parcels. Groups A and C are absent and no source gives an internal pull temperature, so the leaf still cannot support a consensus table.

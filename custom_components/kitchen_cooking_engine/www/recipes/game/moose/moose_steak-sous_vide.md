@@ -12,11 +12,11 @@ carryover_temp_c: 1
 -->
 # Moose Steak × Sous Vide — Recipe Temperature Research
 
-> **Weak in breadth, stated openly.** Four source recipes, but only **one** of them cooks this cut
-> (a Norwegian `elgbiff`); the other three are **named comparators** — venison and elk backstrap,
-> the same muscle in another species — because no second moose-steak sous-vide recipe could be
-> fetched. Two culinary groups (B, D), **0 numeric sources** under the strict definition, so no
-> `## Temperature consensus` is opened.
+> **Weak in breadth, stated openly.** Five source recipes, and **two** of them cook this cut — a
+> Norwegian `elgbiff` and a Finnish `hirven sisäfile`; the other three are **named comparators** —
+> venison and elk backstrap, the same muscle in another species — because no third moose-steak
+> sous-vide recipe could be fetched. Two culinary groups (B, D), **0 numeric sources** under the
+> strict definition, so no `## Temperature consensus` is opened.
 
 ## Tree position
 
@@ -146,10 +146,34 @@ eftersom köttet kommer uppvärmt och stekningen bara hettar ytan. Sonden behöv
 
 ---
 
+### 5. Peuran ja hirven sisäfilettä sous vide punaviinikastikkeessa (Finnish, Kettunet / Eräpoluilla)
+**Inspired by**: Kettunet, "Peuran ja hirven sisäfilettä Suos Vide punaviinikastikkeessa", Eräpoluilla (kettunet.com), published 24 May 2020; https://www.kettunet.com/peuran-ja-hirven-sisafiletta-suos-vide (fetched 2026-12-06, HTTP 200). *This is the second source in the leaf that cooks the cut itself: a moose calf inner fillet (`hirven vasan file`) and a roe-deer fillet went into the same bath, about 800 g of meat for four.*
+**Serves**: 4 · **Prep**: 10 min · **Cook**: about 2 h · **Rest**: 10 min (in foil)
+
+**Ingredients**
+- About 400 g moose inner fillet (*hirven vasan file*), with 400 g roe-deer fillet cooked in the same bath
+- 3 garlic cloves, crushed with the flat of a knife
+- 2 sprigs fresh thyme
+- A couple of knobs of butter
+- Salt and black pepper
+- *Red-wine sauce*: 1 onion, 1 beetroot, 3–4 tbsp diced smoked pork belly, 2 sprigs thyme, oil, 5 dl red wine, 5 dl meat stock, 1 bay leaf, 1 tsp red-wine vinegar, 25 g butter, black pepper, cane sugar, cornflour to thicken
+- Cream-baked potatoes and soy-honey cucumber, to serve
+
+**Method**
+1. Dry the fillet and trim it free of membranes, then put it in a heat-proof bag with the butter, garlic and thyme.
+2. Set the water bath to **56 °C** and cook the fillet **for about two hours** — the source's own time for a fillet of this size.
+3. Open the bag and keep any juices that came out of the meat for the sauce; dry the meat and season the surface with salt and pepper.
+4. Heat a generous knob of butter in a cast-iron pan, add the herbs, and take them out once they begin to brown; then sear the meat **quickly** on the surfaces in the herb butter.
+5. No probe goes into a sealed bag: the circulator temperature is the cook target, and the surface is what gets checked after the sear.
+6. **Pull temperature: not stated by source** — the bath temperature is the target and the source gives no separate core figure.
+7. Wrap the fillet in foil for **10 minutes**, then cut it into steaks. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-The collection floor is met in **count** (four sources) and not in **diversity**: one Norwegian source
-cooks the cut, three American sources cook the same muscle in venison and elk. Under
+The collection floor is met in **count** (five sources) and not in **diversity**: two sources cook the
+cut — Norwegian and Finnish — and three American sources cook the same muscle in venison and elk. Under
 `RECIPE_ANALYSIS_TOR.md` a numeric source must state both a pull and a numeric serving temperature;
 **none of the four does** — every figure here is a bath temperature, which is the cook target rather
 than a measurement of the meat — so `## Temperature consensus` is not opened.
@@ -157,12 +181,16 @@ than a measurement of the meat — so `## Temperature consensus` is not opened.
 | Source | Tradition (group) | Bath temperature | Time | Searing | Served figure |
 |---|---|---|---|---|---|
 | CremaCafe (moose) | Norwegian (D) | 52 / 54 / 58 / 60 °C by doneness | 90 min | 20 s per side | not stated |
+| Kettunet (moose) | Finnish (D) | 56 °C | about 2 h | quick sear in herb butter | not stated |
 | Field & Stream (venison) | American (B) | 115 °F (46 °C) | 2–3½ h | 1 min per side at 600 °F | not stated |
 | Anova (elk) | American (B) | 130 °F (54 °C) | about 1 h | 1 min per side | not stated |
 | Realtree (elk) | American (B) | 125–140 °F (52–60 °C) | 2 h | hot cast iron | not stated |
 
-The Norwegian table is the only one written for this animal, and its four levels land exactly on the
-cut's own bands: 52 °C is `rare` to the top of `medium_rare`, 58–60 °C is `medium`. The American
+The two sources written for this animal disagree by four degrees and both land inside the cut's own
+bands: the Norwegian table's four levels run 52 °C (`rare` to the top of `medium_rare`) to 58–60 °C
+(`medium`), while the Finnish cook sets the bath at a single 56 °C and gives about two hours for it —
+which is `medium` to the top of `medium_rare`. The Norwegian's 90 minutes and the Finn's two hours are
+not a disagreement about doneness so much as about the size of the piece. The American
 comparators cluster lower and shorter (46 °C for two to three hours is a venison convention, and the
 two elk recipes sit at 54 °C for one to two hours), which is what a different species with a different
 fat content and a different safety framing produces. The disagreement is real and is not averaged
@@ -186,27 +214,43 @@ Sous vide turns the moose steak into a slice of uniform colour with a thin crust
 forgiving way to cook a cut whose whole difficulty is a six-degree window. It costs the crust, the
 smoke and the pan sauce, it needs a sear hot enough to be measured in seconds, and it moves the
 decision from the stove to a table of temperatures. The sources agree on the method and disagree on
-the numbers, and the only ones written for moose come from one Norwegian cook.
+the numbers, and the two written for moose come from one Norwegian and one Finnish cook.
 
 ## Collection status and search log
 
 - **Created 2026-12-06.** The method was a documented lead in the cut file's priorities; it is
   registered now because a Norwegian source cooks this cut sous vide and gives temperatures.
+- **Second pass, 2026-12-06 — the open question was a second source for the animal.** kettunet.com
+  (Finnish, 2020) cooks a moose calf inner fillet at 56 °C for about two hours and was added as
+  source 5, so the leaf now holds **two** sources that cook moose rather than one. Searches for a
+  third: Swedish (`älgbiff sous vide`, `älgbiff vattenbad`), Norwegian (`elgbiff sous vide`),
+  Finnish (`hirven sisäfile sous vide`, `hirvenfilee sous vide 56`), German (`Elch sous vide`,
+  `Elchfilet sous vide`), Russian (`лосятина су-вид`, `лось сувид`) and English (`moose steak sous
+  vide`, `moose tenderloin sous vide Canada`). Every additional hit cooks a **roast** (`älgstek`,
+  `hirvenpaisti`, `elgstek`) or another species.
 - **Searched in-language (2026-12-06):** Swedish (`älgfilé sous vide`, `älgstek sous vide`), Norwegian
   (`elgbiff sous vide`, `elg sous vide temperatur`), Finnish (`hirvenfilee sous vide`), German
   (`Elch sous vide`), English (`moose steak sous vide`, `elk backstrap sous vide`).
 - **Fetched and read (HTTP 200, 2026-12-06):** cremacafe.no, fieldandstream.com,
-  recipes.anovaculinary.com, realtree.com.
+  recipes.anovaculinary.com, realtree.com, kettunet.com.
 - **Examined and not used:** hemmanytt.se (*Älgstek sous vide*, 58 °C / 2 h 20), feeders.se
   (*Tjälknöl på älg*, 63 °C / 3–5 h) and ekomatvin.se (*Lågtempererad sous-vide älg*, 65 °C / 2–3 h) —
   all three cook **älgstek**, the roast cut, which has its own file (`moose_roast`) and does not
   belong in a steak leaf. norma-ammunition.com cooks a deer fillet at 56 °C for 5–6 h, a third
   species and another tradition's convention, and adds nothing the American comparators do not.
-  aducksoven.com gives an elk *roast* schedule (131–143 °F, 3–4 h).
-- **Culinary groups represented:** B (American comparators) and D (Norwegian). **Groups A and C are
-  empty**; Japanese and Chinese searches return venison (鹿肉) rather than moose, and no Group C
-  cuisine cooks *Alces alces*.
+  aducksoven.com gives an elk *roast* schedule (131–143 °F, 3–4 h). Also read and left out in the
+  second pass: metsastysjakalastus.fi (Ari Ruoho, *hirvenpaisti* at 44 °C — a roast), riistakokki
+  blogspot (*Hirven sisäfile sous vide* — Finnish, the same tradition as kettunet, and the rule is
+  one source per tradition), arborio.ru (Russian venison fillet steaks at 55 °C / 4 h — another
+  species, and a fourth comparator adds no tradition to the leaf), matgleden.no (58 °C / 4 h) and
+  cremacafe's own 61 °C roast schedule, both roasts. A Finnish sous-vide equipment leaflet's table
+  (hirven sisäfilee 56 °C / 1 h, hirven ulkofilee 58 °C / 1.5 h) was found and is **not cited**: it is
+  a temperature table with no recipe, which the collection rules exclude. It does corroborate the
+  Finnish 56 °C the leaf now holds.
+- **Culinary groups represented:** B (American comparators) and D (Norwegian, Finnish). **Groups A
+  and C are empty**; Japanese and Chinese searches return venison (鹿肉) rather than moose, and no
+  Group C cuisine cooks *Alces alces*.
 - **Numeric sources:** **0** (bath temperatures are cook targets, and no source states a served
   figure). **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION FLOOR MET IN COUNT (4 sources) — DIVERSITY AND ANALYSIS GATES NOT MET (2 groups, 0 numeric sources, 1 source for the animal itself).** Verified 2026-12-06.
+> ⚠️ **COLLECTION FLOOR MET IN COUNT (5 sources) — DIVERSITY AND ANALYSIS GATES NOT MET (2 groups, 0 numeric sources, 2 sources for the animal itself).** Verified 2026-12-06.

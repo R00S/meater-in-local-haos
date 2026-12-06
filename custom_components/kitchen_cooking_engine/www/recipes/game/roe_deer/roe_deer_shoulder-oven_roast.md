@@ -25,12 +25,13 @@ carryover_temp_c: 3
 
 ## Cut profile
 
-Roasting the shoulder in the oven is the method the German, American, French and Czech kitchens use
-when the joint is to be served whole rather than as a stew, and the four sources here split into the
-two answers the oven allows. Two of them roast the meat in dry air — the German one bones the
-shoulder out and gives it three hours at 80 °C on a rack, the American one sears it in an oven-safe
-pan and finishes it uncovered at 190 °C — and both stop the joint by core temperature (55 or 65 °C
-German, 70 °C American). The other two sear hard first and then put a lid on: the French-Canadian one
+Roasting the shoulder in the oven is the method the German, American, Norwegian, French and Czech
+kitchens use when the joint is to be served whole rather than as a stew, and the five sources here
+split into the two answers the oven allows. Three of them roast the meat in dry air — the German one
+bones the shoulder out and gives it three hours at 80 °C on a rack, the American one sears it in an
+oven-safe pan and finishes it uncovered at 190 °C, the Norwegian one dry-brines a whole bone-in
+shoulder overnight and roasts it at 160 °C — and all three stop the joint by core temperature (55 or
+65 °C German, 70 °C American, 54 °C Norwegian). The other two sear hard first and then put a lid on: the French-Canadian one
 browns a two-kilo bone-in shoulder at 230 °C for half an hour, drops the oven to 150 °C and roasts it
 half-submerged in red wine for three to four hours before twenty minutes uncovered at 220 °C for a
 crust; the Czech one gives it twenty minutes at 220 °C, then a covered hour with spiced wine poured
@@ -46,10 +47,11 @@ from going grey at the outside while the middle is still cool.
 ## Styckesprofil
 
 Att ugnssteka rådjursbogen är metoden de tyska, amerikanska, franska och tjeckiska köken tar till när
-hela detaljen ska serveras i ett stycke i stället för som gryta, och de fyra källorna här delar sig i
-ugnen två svar. Två av dem steker i torr luft — den tyska benar ur bogen och ger den tre timmar på
-galler i 80 grader, den amerikanska bryner den i en ugnsfast panna och avslutar utan lock i 190 grader —
-och båda stoppar steken på kärntemperatur. De andra två bryner hårt först och lägger sedan på locket:
+hela detaljen ska serveras i ett stycke i stället för som gryta, och de fem källorna här delar sig i
+ugnen två svar. Tre av dem steker i torr luft — den tyska benar ur bogen och ger den tre timmar på
+galler i 80 grader, den amerikanska bryner den i en ugnsfast panna och avslutar utan lock i 190 grader,
+och den norska saltar en hel bog med ben över natten och ugnssteker den i 160 grader — och alla tre
+stoppar steken på kärntemperatur. De andra två bryner hårt först och lägger sedan på locket:
 den fransk-kanadensiska bryner en bogen på två kilo med ben i 230 grader en halvtimme, sänker ugnen
 till 150 grader och låter den gå halvt nedsänkt i rödvin i tre till fyra timmar innan tjugo minuter
 utan lock i 220 grader ger skorpa, och den tjeckiska ger den tjugo minuter i 220 grader och sedan en
@@ -188,12 +190,40 @@ att bli grå utanpå medan mitten fortfarande är sval.
 
 ---
 
+### 5. Jonatan Bukkøy Arntzen — Rådyrbog med gulrotpuré (Norwegian)
+**Inspired by**: Jonatan Bukkøy Arntzen, Appetitt 4/2017, "rådyrbog, gulrotpuré, sopp, rotgrønnsaker og syltet løk"; https://www.appetitt.no/oppskrifter/hovedretter/vilt/selvskutt-radyrbog-gulrotpure-torket-sopp-ste (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: overnight dry brine · **Cook**: at 160 °C to 54 °C core, then 10–15 min at 200 °C for the vegetables · **Rest**: yes, length not stated
+
+*The leaf's only Norse card and the only one that treats the shoulder as a roasting joint to be served pink: the whole bone-in shoulder is salted and peppered the day before, rubbed with rosemary, parsley, garlic and oil, and roasted at 160 °C among split root vegetables and a bottle of oak mead until the core reads **54 °C** — after which the oven is turned up to 200 °C to caramelise the vegetables with red wine vinegar.*
+
+**Ingredients**
+- 1 roe deer shoulder, whole on the bone
+- 4 large carrots, 4 parsnips, 2 garlic cloves
+- 1 bottle oak mead (*eikemjød*)
+- 1 dl red wine vinegar
+- 1 packet of the dried product the source lists as `tørrgjær` (its method calls the same step dried garlic, and both are recorded as printed)
+- Rosemary, finely chopped parsley, salt, pepper, oil
+
+**Method**
+1. Massage the shoulder well with Maldon salt and pepper and leave it in the fridge until the next day.
+2. Chop the rosemary, parsley and half a garlic clove and rub them in with a little oil; crumble the dried product over the meat.
+3. Heat the oven to 160 °C. Put the shoulder in a roasting tray with the split root vegetables, the garlic cloves and the bottle of oak mead.
+4. Roast to a core temperature of **54 °C**. Take the shoulder out and let it rest.
+5. Turn the oven to 200 °C, pour in the red wine vinegar and caramelise the vegetables 10–15 minutes.
+6. **Pull temperature: 54 °C** — the source's own figure, and by far the lowest in this cut. It belongs to this dry, comparatively hot oven and to a joint served pink, not to the covered braises in the sibling leaf.
+7. Keep all the juices and season them with salt, pepper and a little lemon for the sauce.
+8. Final serving temperature: **not stated by source**. Carve the shoulder at the table and serve with the carrot purée, the pickled onions and the mushroom gel named in the source.
+
+---
+
 ## Temperature evidence — the analysis gate is not met
 
-This leaf holds **four source recipes from four traditions** (German, American, French-Canadian,
-Czech), so the collection gate is satisfied. Two of them are numeric, and they point in opposite
-directions because they belong to the leaf's two families: `RECIPE_ANALYSIS_TOR.md` opens
-`## Temperature consensus` only with three numeric sources, so none is opened.
+This leaf holds **five source recipes from five traditions** (German, American, Norwegian,
+French-Canadian, Czech), so the collection gate is satisfied. **Three of them are numeric**, and they
+point in different directions because they belong to the leaf's two families: `RECIPE_ANALYSIS_TOR.md`
+opens `## Temperature consensus` only with three numeric sources that state a pull *and* a served
+figure, so none is opened — the Norwegian card gives 54 °C as the pull and says nothing about the
+serving temperature, exactly like the other two.
 
 | Source | Tradition (group) | Oven | Core temperature given | Rest |
 |--------|-------------------|------|------------------------|------|
@@ -201,9 +231,11 @@ directions because they belong to the leaf's two families: `RECIPE_ANALYSIS_TOR.
 | Food.com (Tea Girl) | American (B) | 190 °C, 45–50 min, uncovered pan | 70 °C | not stated |
 | ChasseBête | French (B) | 230 °C 30–40 min → 150 °C covered 3–4 h → 220 °C 20 min | not stated | not stated |
 | České nápady | Czech (D) | 220 °C 20 min → covered ~1 h | not stated; bone must twist free | 30 min |
+| Appetitt (Arntzen) | Norwegian (D) | 160 °C, whole shoulder on the bone, dry-brined overnight | 54 °C | not stated |
 
-The split is the finding. The two dry roasts are the only ones that can be stopped at a core
-temperature at all — 55 °C in an 80 °C oven, 70 °C in a 190 °C one — and the two covered roasts cannot,
+The split is the finding. The three dry roasts are the only ones that can be stopped at a core
+temperature at all — 55 °C in an 80 °C oven, 70 °C in a 190 °C one, 54 °C in a 160 °C one — and the two
+covered roasts cannot,
 because a pot in liquid never gets below the boil and the meat is done when its collagen has gone. A
 cook reading only "roast the shoulder to 60 °C" would be reading the German method and applying it to
 the French one; this leaf therefore records which figure belongs to which oven rather than averaging
@@ -247,10 +279,18 @@ makes its own.
   American duplicates of source 3's technique with no temperature; scottish-venison.com and
   marchedici.fr are oven-braising guides rather than recipes; the Swedish and Danish searches returned
   saddle and haunch roasts only, which belong to their own cuts.
-- **Culinary groups represented:** B (German, American, French-Canadian) and D (Czech is Slavic under
-  the project's own definition). **Groups A and C are empty**: roe deer is a European species and the
-  in-language searches in Japanese, Chinese, Arabic and Turkish returned nothing for this cut — a
-  search finding, not a claim about the world.
-- **Numeric sources:** 2. **No `## Temperature consensus` is opened.**
+- **Extended 2026-12-06 (second pass the same day).** A fifth source was added — Appetitt's Norwegian
+  whole-shoulder roast, which is Group D beyond the Czech card and the leaf's third numeric source. It
+  also breaks the leaf's earlier claim that no dry roast was published above 80 °C and below 190 °C:
+  the Norwegian oven runs at 160 °C to a 54 °C core.
+- **Noted while searching:** *Livsnerven*'s Norwegian long-roast is a **haunch** at 68–70 °C and
+  belongs to `roe_deer_haunch`, not here; **Meyers'** *Sommerbuk* uses an 800 g roe deer **neck**, a
+  cut the tree does not yet contain and a candidate for its own file.
+- **Culinary groups represented:** B (German, American, French-Canadian) and D (Norwegian, and Czech,
+  which is Slavic under the project's own definition). **Groups A and C are empty**: roe deer is a
+  European species and the in-language searches in Japanese, Chinese, Arabic and Turkish returned
+  nothing for this cut — a search finding, not a claim about the world.
+- **Numeric sources:** 3. **No `## Temperature consensus` is opened**, because none of the three
+  states a served figure alongside its pull.
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (2 numeric sources).** Verified 2026-12-06.
+> ⚠️ **COLLECTION GATE MET (5 sources, 5 traditions) — ANALYSIS GATE NOT MET (3 numeric sources, no served figure).** Verified 2026-12-06, second pass.

@@ -25,7 +25,7 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 1599
+improvement_potential: 1407
 cooking_methods_researched: 1 # Surveyed 2026-12-05 and again 2026-12-06 in Swedish, German, French, Austrian, Czech, English, Danish and Norwegian. braise, slow_cooker, oven_roast and (since 2026-12-06) pressure_cooker are registered with a leaf each; the pressure-cooker gap the first survey recorded was closed by the French Cookeo corpus. grill was searched again in-language and still has no citable shoulder recipe; smoker likewise. Neither is registered.
 quality_assessed: 2026-12-06
 rest_time_min: 10
@@ -55,8 +55,9 @@ shoulder is never served pink **unless it is that low, dry oven** — everywhere
 the collagen has gone, by time and texture rather than by a medium-rare band.
 
 The fourth method is the youngest: a pressure cooker finishes the same joint in 35 to 55 minutes, and
-it is a French domestic habit rather than a hunting one — Moulinex publishes a roe deer shoulder for
-its Cookeo, and French cooking sites follow it. The sealed pot reaches about 120 °C, so the collagen
+it began as a French domestic habit rather than a hunting one — Moulinex publishes a roe deer shoulder
+for its Cookeo, and French cooking sites follow it — but the German and Austrian pot makers keep the
+same card, Fissler at 20–25 minutes for 3 cm cubes and Diener at 8–10 minutes for 2 cm ones. The sealed pot reaches about 120 °C, so the collagen
 that needs three hours at a simmer is gone inside the hour; what it costs is the crust and the
 reduction, since nothing browns after the lid goes on and nothing evaporates while it is on.
 
@@ -110,12 +111,18 @@ does not allow one to be written. What the fetched sources state is this:
 | ChasseBête (FR-CA) | 230 °C → 150 °C covered → 220 °C uncovered | no figure; fork at 3 h, shreds at 4 h |
 | České nápady (CZ) | 220 °C, then covered with spiced wine | no figure; the bone must twist free |
 | Moulinex Cookeo, Recettes Cookeo, Chef Cookéo (FR) | 35–45 min at high pressure | no figure; time at pressure instead |
+| Altomjagt.dk (DK) | 150 °C, lidded pot, 2 h 30–3 h 30 | **at least 70 °C throughout for 2 min** (BfR), explicitly a safety floor, not a doneness cue |
+| JagdGenuss Franken (DE) | 150 °C covered, bacon on top, about 4 h | **about 90 °C**, then pulled |
+| Appetitt, Arntzen (NO) | 160 °C, whole bone-in shoulder, dry-brined overnight | **54 °C**, served pink |
+| Fissler (DE), Diener (AT) | 20–25 min / 8–10 min at pressure | no figure; time at pressure instead |
 
-**Representative coding value**: 93 °C, pulled. The three measured figures in the corpus belong to
-three different ovens — 55/65 °C for the low dry roast, 70 °C for a small hot one, 160 °F as a slow
-cooker's floor — and the pressure cooker offers no figure at all because it cannot be opened. The 93 °C
-`pulled` band the app uses is Hank Shaw's covered oven, which is the treatment the majority of these
-sources recognise.
+**Representative coding value**: 93 °C, pulled. The measured figures now span the whole method rather
+than one family of ovens: 54 °C for the Norwegian whole-shoulder roast, 55/65 °C for the German low dry
+roast, 70 °C for a small hot American one *and* for the Danish braise's safety floor, 160 °F as a slow
+cooker's floor, and about 90 °C for the Franconian pulled shoulder. The pressure cooker offers no figure
+at all because it cannot be opened. The 93 °C `pulled` band the app uses is Hank Shaw's covered oven,
+which is the treatment the majority of these sources recognise, and it sits between the 90 °C pulled
+figure and the 96 °C at which the meat starts to shred.
 
 ## Prominent recipes
 
@@ -165,33 +172,40 @@ therefore not written down.
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Braise | `roe_deer_shoulder-braise.md` | ✅ 5 sources, 5 traditions (SE, DE, AT, FR, US), 0 numeric — analysis gate not met (2026-12-05) |
-| Oven Roast | `roe_deer_shoulder-oven_roast.md` | ✅ 4 sources, 4 traditions (DE, US, FR-CA, CZ), 2 numeric — analysis gate not met (2026-12-06) |
-| Pressure Cooker | `roe_deer_shoulder-pressure_cooker.md` | ⚠️ 4 sources but 2 traditions (FR ×3, US), 0 numeric — collection floor met in count, not in diversity (2026-12-06) |
+| Braise | `roe_deer_shoulder-braise.md` | ✅ 7 sources, 6 traditions (SE, DK, DE, AT, FR, US), **2 numeric** (70 °C BfR floor, 90 °C pulled) — no served figure, so no consensus (2026-12-06) |
+| Oven Roast | `roe_deer_shoulder-oven_roast.md` | ✅ 5 sources, 5 traditions (DE, US, NO, FR-CA, CZ), **3 numeric** (55/65 °C, 70 °C, 54 °C) — no served figure, so no consensus (2026-12-06) |
+| Pressure Cooker | `roe_deer_shoulder-pressure_cooker.md` | ✅ 6 sources, 4 traditions (FR ×3, US, DE, AT), 0 numeric — diversity gate now met, group coverage still B only (2026-12-06) |
 | Slow Cooker | `roe_deer_shoulder-slow_cooker.md` | ✅ 4 sources (US, UK, NZ), 1 numeric — analysis gate not met (2026-12-06) |
 
 ## Improvement potential
 
-1599
+1407
 
 ### Improvement priorities
 
-1. **No leaf has three numeric sources.** The cut holds three measured figures in total — eat.de's
-   55 °C/65 °C for the low dry oven, Food.com's 70 °C for a small hot roast and Our Everyday Life's
-   160 °F floor in the slow cooker — and they belong to three different ovens, so none of them can be
-   averaged. The braise is cooked by texture in every tradition fetched, which is the finding; a
-   Swedish or German source that probes a braised shoulder would let that leaf open its consensus.
-2. **The pressure-cooker leaf is one tradition deep.** Three French sources and one American, all
-   Group B, because the appliance is a French domestic one. A German Schnellkochtopf or a Nordic pressure
-   cooker source for this cut would be the most valuable single addition to the cut.
-3. **Methods searched and still not registered:** `grill` (no tradition fetched grills a shoulder) and
-   `smoker` (nothing for this cut, in German, Swedish, English or French). They stay out of `methods:`
-   rather than being guessed in.
+1. **No leaf can open a `## Temperature consensus` yet.** The oven-roast leaf now holds three numeric
+   sources (54, 55/65 and 70 °C) and the braise two (70 and 90 °C), but the analysis gate wants a pull
+   *and* a served figure from three sources, and **not one source in this cut states what it serves
+   at**. A source that probes a braised or roasted shoulder and then says at what temperature it
+   serves would close this, and it is the single most valuable addition left.
+2. **The pressure-cooker leaf is now four traditions but still Group B only.** Fissler (DE) and Diener
+   (AT) closed the diversity gap on 2026-12-06; the group gap did not close, because every
+   pressure-cooker source found is Western or Central European. A Nordic, Slavic or Italian pressure
+   cooker card for this cut — Czech `srnec plec tlakový hrnec`, Danish `rådyrbov trykkoger`, Italian
+   `capriolo in pentola a pressione` — is what remains, and all three were searched without result.
+3. **Methods searched and still not registered:** `grill` (no tradition fetched grills a shoulder as a
+   recipe; grillfuerst.de publishes only an indirect-grill *time* for the cut, 120 °C for 2,5–3 h, and
+   a temperature guide is not a source recipe) and `smoker` (nothing for this cut, in German, Swedish,
+   English or French). `confit` was examined on 2026-12-06 and left out for the same reason: the only
+   citable material is Harvesting Nature's general guide to confitting big-game shoulder, which gives
+   a 5–8 h range without a single named shoulder recipe. None of the three is guessed into `methods:`.
 4. **Groups A and C are absent** from every leaf. Roe deer is a European species, and in-language
    searches in Japanese, Chinese, Arabic and Turkish found no treatment of this cut — recorded as a
    search finding, not claimed as a wall.
-5. **Group D is thin.** Swedish sources appear in the braise leaf and in this file's prominent recipes,
-   and the oven-roast leaf gained a Czech one, but no Norwegian or Finnish shoulder recipe was
-   verified; the Norwegian pages consulted were rate-limited.
+5. **Group D is no longer thin, but Group A and C are still empty.** On 2026-12-06 the braise gained a
+   Danish card (Altomjagt) and the oven-roast a Norwegian one (Appetitt, 54 °C core), so Group D now
+   stands on Sweden, Denmark, Norway and the Czech card in the oven leaf. No Finnish shoulder recipe
+   was verified (`metsäkauriin lapa` returns nothing publishable) and no Group A or Group C treatment
+   of this cut exists in any language searched.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

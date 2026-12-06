@@ -218,13 +218,66 @@ numbered target in this leaf, and an oven setting rather than a core temperature
 
 ---
 
+### 6. Altomjagt — Braiseret rådyrbov med løg og sauce (Danish)
+**Inspired by**: Altomjagt.dk, "Rådyrbov i ovn: opskrift på braiseret bov med sauce"; https://altomjagt.dk/opskrifter-og-tilberedning/raadyrbov-opskrift/ (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 25 min · **Cook**: 2 h 30–3 h 30 at 150 °C, covered · **Rest**: 10 min
+
+*The only source in this leaf that states a safety figure for a braise: at least 70 °C throughout for at least two minutes, cited to the German BfR, and it says outright that the 55–60 °C rosy figures other recipes print describe a result and not a documented heat treatment. The joint is a boneless 1 kg shoulder braised in a lidded pot in the oven at 150 °C, with the liquid reaching a third to a half of the way up the meat.*
+
+**Ingredients**
+- 1 kg boneless roe deer shoulder, trimmed
+- 1 tbsp neutral oil, 20 g butter
+- 2 onions in wedges, 3 carrots in coarse pieces, 2 garlic cloves
+- 4 thyme sprigs, 2 bay leaves
+- 5 dl game stock or bouillon, plus hot water as needed
+- 1 tsp fine salt, freshly ground pepper
+- 1 dl cream (optional), 1 tbsp cornflour slaked in 2 tbsp cold water
+
+**Method**
+1. Heat the oven to 150 °C conventional. Dry the shoulder and season it; brown it on all sides in oil in an ovenproof pot with a tight lid, then lift it out.
+2. Add the butter, onion and carrot, fry briefly until the onion colours, add the garlic and stir.
+3. Return the meat, add thyme, bay and stock so the liquid comes a third to half way up, and bring it to a gentle boil on the hob.
+4. Lid on, into the oven 2 h 30–3 h 30, checking at 1 h 30 that there is still liquid and turning the meat; add hot water if it is drying.
+5. Check tenderness from 2 h 30 — the shoulder must part with a fork — and check that the whole piece has been **at least 70 °C for at least two minutes**, measured in the thickest part away from the bone.
+6. **Pull temperature: 70 °C**, the source's own documented floor rather than a culinary target; it gives no rosy band for this cut.
+7. Rest 10 min, reduce the braising liquid on the hob, add cream and bind with cornflour if wanted; pull the meat into coarse pieces and return it to the sauce.
+8. Final serving temperature: **not stated by source** beyond the 70 °C heat-treatment figure. Serve with the vegetables from the pot and mashed potato.
+
+---
+
+### 7. JagdGenuss Franken — Wildes Pulled Deer (German, Franconia)
+**Inspired by**: JagdGenuss.de (Burgbernheim, Middle Franconia), *Wildes Pulled Deer — Rehschulter, geschmort und gezupft*, recipe 26 of 26; http://jagdgenuss.de/assets/rezepte/wildes-pulleddeer.pdf (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: overnight dry rub + 30 min · **Cook**: about 4 h at 150 °C, covered · **Rest**: none stated
+
+*The most explicit numeric card in the corpus for a pulled shoulder: two bone-in shoulders of about 800 g each, rubbed overnight with salt, paprika, sugar, pepper and juniper, draped with bacon because roe deer has almost no fat of its own, and braised in dark beer and game stock at 150 °C until **the core reads about 90 °C** and the meat leaves the bone.*
+
+**Ingredients**
+- 2 bone-in roe deer shoulders, about 800 g each
+- 1 tbsp salt, 1 tbsp sweet paprika, 1 tsp brown sugar, 1 tsp coarse black pepper, 6 juniper berries crushed
+- 150 g bacon in thin slices, 2 onions in rings
+- 330 ml Franconian dark beer, 300 ml game stock
+- 40 g cold butter
+
+**Method**
+1. Mix the salt, paprika, sugar, pepper and juniper the day before, rub it into the shoulders and keep them covered and cold overnight.
+2. Heat the oven to 150 °C. Lay bacon over the shoulders all round — the source's own reason is that it replaces the fat the roe deer lacks.
+3. Put the onion rings in a roasting tin, set the shoulders on them and pour in the beer and stock so the meat sits about a third deep in liquid.
+4. Braise covered about 4 hours, until the meat comes away from the bone easily, topping up with stock so the meat never lies dry.
+5. Check the core in the thickest part away from the bone: **Pull temperature: about 90 °C**, the source's own figure, given together with the bone test.
+6. Pull the meat off the bone, chop the bacon and fold it through; strain the braising liquid, reduce it by half, whisk in the cold butter and fold enough of it into the meat to make it glossy.
+7. Final serving temperature: **not stated by source**. Serve on lye rolls with lingonberry sour cream and apple red cabbage, or with fried potatoes.
+
+---
+
 ## Temperature evidence — the analysis gate is not met
 
-This leaf holds **five sources from five traditions** (Sweden, Germany, Austria, France, United
+This leaf holds **seven sources from six traditions** (Sweden, Denmark, Germany, Austria, France, United
 States — Groups B and D), so the collection gate is satisfied. The analysis gate is not: a numeric
 source must state both a pull temperature and a numeric final serving temperature, and **none of the
-five does**. `## Temperature consensus` therefore stays closed, and what the sources actually say is
-recorded here instead:
+seven does**. Two are now numeric — the Danish card's 70 °C heat-treatment floor and the Franconian
+card's "about 90 °C" pulled shoulder — and both belong to the pulled end of the method. `##
+Temperature consensus` therefore stays closed, and what the sources actually say is recorded here
+instead:
 
 | Source | Tradition (group) | Heat | Duration | Internal temperature | Doneness cue |
 |--------|-------------------|------|----------|----------------------|--------------|
@@ -233,12 +286,17 @@ recorded here instead:
 | austria.info, Grabmer | Austrian (B) | 180 °C | about 2.5 h | not stated | basted until it yields |
 | Le Chasseur Français | French (B) | low simmer, covered | 2 h 30 | not stated | "le civet doit être fondant" |
 | Hank Shaw | American (B) | 93 °C (200 °F) oven, covered | 3–10 h | not stated | "meat lifts off the bone" |
+| Altomjagt.dk | Danish (D) | 150 °C, covered pot in the oven | 2 h 30–3 h 30 | at least 70 °C throughout for 2 min (BfR) | fork; the source separates safety from doneness |
+| JagdGenuss Franken | German (B) | 150 °C, covered, bacon on top | about 4 h | about 90 °C | meat comes off the bone; then pulled |
 
-The one number in the leaf is a *setting*, not a measurement: Shaw's 93 °C oven sits precisely in the
-88–96 °C band where collagen hydrolyses, which is why his timing (3–10 hours) can be so elastic and
-still work. Every other tradition arrives at the same place by feel. The honest reading of the corpus
-is therefore that the braise has a *physical* target — the 88–96 °C band — and no published numeric
-one for this cut.
+The two settings in the leaf are not measurements: Shaw's 93 °C oven and the two 150 °C ovens sit in
+or just above the 88–96 °C band where collagen hydrolyses, which is why their timings can be so
+elastic and still work. The two new numbers are the first real pulls in the leaf, and they bracket the
+method neatly: the Danish 70 °C is a **safety floor** quoted from a food-safety authority and the
+source is careful to say it is not a doneness cue, while the Franconian 90 °C is a **texture target**
+for a shoulder that will be pulled. The honest reading of the corpus is therefore that the braise has
+a physical target — the 88–96 °C band — and a published numeric range of 70 to 90 °C whose lower end is
+safety and whose upper end is shreddability, with nothing in between stated as a serving temperature.
 
 ## What makes this method special
 
@@ -266,25 +324,36 @@ limited use: the pot decides, and the fork confirms.
 - **Rewritten 2026-12-05.** The leaf previously held five sources, two of them Swedish, which fails
   the source-diversity gate. The weaker Swedish card (Köket.se, Fredrik Eriksson) was removed and a
   French *civet* was added, so the leaf now holds five sources from five traditions.
-- **Searched in-language:** Swedish ("rådjursbog", "rådjursgryta", "viltgryta"), German
-  ("Rehschulter", "geschmorte Rehschulter", "Rehblatt"), French ("civet d'épaule de chevreuil",
-  "épaule de chevreuil en civet"), Austrian ("geschmorte Rehschulter"), English ("braised venison
-  shoulder").
+- **Extended 2026-12-06 (second pass the same day).** Sources 6 and 7 were added: a Danish oven braise
+  that is the leaf's first Group D card beyond Sweden and the corpus's first safety figure, and a
+  Franconian pulled shoulder that is its first texture figure. The leaf goes from five sources in five
+  traditions to seven in six.
+- **Searched in-language:** Swedish ("rådjursbog", "rådjursgryta", "viltgryta"), Danish
+  ("rådyrbov", "langtidsbraiseret rådyr", "rådyr i stegeso"), Norwegian ("rådyrbog", "rådyr gryte"),
+  German ("Rehschulter", "geschmorte Rehschulter", "Rehblatt", "Pulled Deer"), French ("civet
+  d'épaule de chevreuil", "épaule de chevreuil en civet"), Austrian ("geschmorte Rehschulter"),
+  English ("braised venison shoulder").
 - **Fetched and read in full:** lechasseurfrancais.com (2026-12-05, HTTP 200); land.se and
-  austria.info re-checked HTTP 200 on 2026-12-05. chefkoch.de and honest-food.net were fetched in
-  the 2026-12-04 pass and returned HTTP 403 to this sandbox on 2026-12-05; their content is recorded
-  from that fetch, not invented.
+  austria.info re-checked HTTP 200 on 2026-12-05; altomjagt.dk and jagdgenuss.de (PDF) on 2026-12-06.
+  chefkoch.de and honest-food.net were fetched in the 2026-12-04 pass and returned HTTP 403 to this
+  sandbox on 2026-12-05; their content is recorded from that fetch, not invented.
 - **Examined and not used:** Marmiton's *civet d'épaule de chevreuil* URL now resolves to a different
   recipe (a turkey waterzooi), so nothing from it is cited; the Austrian SPAR *Geschmorte Rehschulter*
   and gutekueche.at's *Powidl-Rotwein-Saft* are both Austrian like source 3, so they were not added;
   ShootingUK's slow-cooked venison shoulder (Jose Souto) is a British oven braise at 160 °C and is
   recorded in the cut file as a lead rather than duplicated here, since the leaf already carries a
-  160 °C German braise.
-- **Group coverage:** B (Germany, Austria, France, US) and D (Sweden). Groups A and C absent — no
-  Group A or Group C cuisine cooks roe deer, and in-language searches for a spiced or North African
+  160 °C German braise. **Jagtersmag.dk's** *Langtidsbraiseret bov* (3 h, apple cider and lager) is a
+  second Danish card and was left out rather than giving one tradition two places in a seven-source
+  leaf; its existence is recorded here so a later pass does not search for it again. **Rohlik.cz's**
+  *Srnčí na hříbkách* (Roman Vaněk, Czech, 1 kg `srnčí plece`, 90 min) was examined and **not cited**:
+  the page's method is truncated behind a "show more" control and only the first three steps and the
+  ingredient list were readable, which is not enough to write a full recipe from. It is the strongest
+  lead for a Czech braise and should be retried.
+- **Group coverage:** B (Germany, Austria, France, US) and D (Sweden, Denmark). Groups A and C absent —
+  no Group A or Group C cuisine cooks roe deer, and in-language searches for a spiced or North African
   treatment of this cut found nothing. Recorded as a search finding, not claimed as a wall.
-- **Still owed:** a numeric braise. A Swedish or German source that probes the shoulder — Svenskt
-  Kött's game pages give a 70 °C "genomstekt" figure for venison generally, but no shoulder recipe
-  with a probe was found.
+- **Still owed:** a third numeric source and, with it, a served figure. The two new numbers are a
+  safety floor and a pulled target; a source that probes a braised shoulder and then states what it
+  serves at would let `## Temperature consensus` open.
 
-> ✅ **COLLECTION GATE MET (5 sources, 5 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-05.
+> ✅ **COLLECTION GATE MET (7 sources, 6 traditions) — ANALYSIS GATE NOT MET (2 numeric sources, no served figure).** Verified 2026-12-06, second pass.

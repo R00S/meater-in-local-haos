@@ -124,21 +124,89 @@ and saba banana added at the end.*
 
 ---
 
+### 3. Adina Beck / Where Is My Spoon — Slow Cooker Pork Hocks (German)
+**Inspired by**: Where Is My Spoon, "Slow Cooker Pork Hocks" (Adina Beck); https://whereismyspoon.co/slow-cooker-pork-hocks/ (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 7–9 h on LOW · **Rest**: not stated by source
+
+*The northern German pairing of hock and sauerkraut, moved into the slow cooker: the sauerkraut is
+sweated with onion and apple first, the hocks sit on top of it, and eight hours later the meat pulls off
+the bone while the cabbage has taken the juices. The author is explicit that these must be fresh, uncured
+hocks — a ham hock is a different, saltier thing.*
+
+**Ingredients**
+- 2 pork hocks, 1.5–2 kg in total
+- 1 large onion (about 150 g)
+- 1 large apple (about 200 g)
+- 1 tbsp lard or vegetable oil
+- 1 tsp granulated sugar
+- 800 g sauerkraut, drained but not rinsed
+- 4 bay leaves
+- 1 tsp caraway seeds
+- 5 black peppercorns
+- 3 whole cloves
+- 2 cups beef or chicken stock
+- Fine sea salt and ground black pepper
+
+**Method**
+1. Cook the chopped onion in the lard 3 minutes, add the chopped apple and cook 2 minutes more, then
+   sprinkle with the sugar and let it caramelise lightly.
+2. Add the sauerkraut, bay, caraway, peppercorns, cloves and a pinch of salt, mix, and tip it all into the
+   slow cooker. Pour the stock over and mix.
+3. Rub the hocks with salt and pepper, nestle them on the sauerkraut and cook on LOW 7–9 hours, turning
+   them once halfway.
+4. Insert the probe into the thickest meat away from the bone. **Pull temperature: not stated by source**
+   — the author's cue is that the meat pulls easily from the bone after 7–9 hours, and she advises
+   checking at 7 hours rather than trusting the clock. Final serving temperature: **not stated by
+   source**.
+5. Serve with boiled potatoes, German bread or potato dumplings.
+
+---
+
+### 4. Australian Pork — Slow-cooked pork hock/knuckle in white wine (Australian)
+**Inspired by**: Australian Pork, "Hock/Knuckle"; https://www.pork.com.au/cut/hock (fetched 2026-12-06, HTTP 200)
+**Serves**: not stated by source · **Prep**: 10 min · **Cook**: 3½ h on the stove or 6–8 h in a slow cooker · **Rest**: not stated
+
+*An industry body's basic recipe, and the only source here that gives both routes in one place: brown the
+hocks, add wine, stock and sautéed vegetables, then either simmer three and a half hours on the stove or
+give it six to eight in a slow cooker. It also states the reason the cut works — moist heat for the meat,
+dry heat afterwards for the crackle.*
+
+**Ingredients**
+- 2 pork hocks or knuckles
+- 2 tbsp oil
+- 750 ml white wine
+- 1 litre chicken stock
+- 2 cups sautéed vegetables (onion, fennel, celery, garlic)
+- 4 bay leaves
+- 1 tbsp plain flour, for the gravy
+
+**Method**
+1. Brown the hocks in the oil, then add the wine, stock, vegetables and bay and bring to a simmer.
+2. Either cover and cook gently 3 hours on the stove, or transfer to a slow cooker and cook 6–8 hours.
+3. Strain the liquid, whisk in the flour and boil to a gravy.
+4. **Pull temperature: not stated by source** — the cue is the hocks being tender after the stated time.
+   Final serving temperature: **not stated by source**.
+5. For crackle, the source's own note is that the combination of moist and dry heat gives the cut its
+   texture: finish the hocks in a hot oven after the wet cook.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-Two recipes from two traditions (Polish, Filipino). Neither states a core temperature; the Polish
-source is the more useful of the two because it states the appliance's own temperature.
+Four recipes from four traditions (Polish, Filipino, German, Australian). None states a core
+temperature, which is itself the finding: this appliance is used by cooks who judge the hock by the bone.
+The Polish source remains the most useful because it states the cooker's own temperature.
 
 | Source | Tradition | Internal temperature | Done cue the source gives |
 |--------|-----------|----------------------|---------------------------|
 | ChilliBite | Polish | not stated; cooker runs at about 82 °C, never above 90 °C | fork goes in easily, 4.5–5 h on HIGH |
-| Umami Days | Filipino | not stated | rind and tendons gelatinous, 3.5–4 h | 
+| Umami Days | Filipino | not stated | rind and tendons gelatinous, 3.5–4 h |
+| Where Is My Spoon | German | not stated | meat pulls from the bone, 7–9 h on LOW, turn once |
+| Australian Pork | Australian | not stated | tender after 3½ h on the stove or 6–8 h in the cooker |
 
-Zero numeric sources, so the analysis gate is not met and no `## Temperature consensus` table is
-opened. This leaf is also **below the collection floor** — `RECIPE_COLLECTION_TOR.md` asks for four
-to six source recipes, and only two real slow-cooker recipes for this cut were found and read. It is
-kept as an honest partial rather than filled with adaptations of oven recipes, which is what the
-previous version of this file contained.
+Zero numeric sources, so the analysis gate is not met and no `## Temperature consensus` table is opened.
+The collection floor is now met by both count and breadth, and the earlier version of this leaf — which
+held four invented "slow-cooker adaptations" of oven recipes — is gone.
 
 ## What makes this method special
 
@@ -165,14 +233,20 @@ with its sauce and putting the crackle elsewhere, or for finishing the hock in a
 - **Searched in-language (2026-12-06):** Polish (`golonka w wolnowarze`, `golonka z wolnowaru`),
   English (`slow cooker pork hock recipe`, `slow cooker pork knuckle`), Swedish (`fläsklägg slow
   cooker`), Danish (`svineskank slow cooker`).
-- **Fetched and read in full (HTTP 200, 2026-12-06):** chillibite.pl, cooking.umamidays.com.
+- **Fetched and read in full (HTTP 200, 2026-12-06):** chillibite.pl, cooking.umamidays.com,
+  whereismyspoon.co, pork.com.au.
 - **Examined and not used:** foodleclub.com "Crispy Eisbein in a Ninja" (a multi-cooker pressure
-  cook followed by a grill, not a slow-cooker cook); "slow cooker ham hock" results (cured ham hock
-  belongs to `ham.md`, not this cut).
-- **Searched and found absent:** no Swedish, Danish or German slow-cooker recipe for the fresh or
-  cured hock was found in-language; the appliance is not part of those kitchens' written tradition
-  for this cut.
-- **Culinary groups represented:** A (Filipino), D (Polish). **Groups B and C empty.**
+  cook followed by a grill, not a slow-cooker cook); slowdish.com (a US "ham hock" formula with soy,
+  vinegar and brown sugar that is written for cured hocks and reads as an invented combination rather
+  than a tradition); kitchenstories.com's "German slow cooked pork knuckle" (a 90-minute stove simmer,
+  not an appliance recipe); "slow cooker ham hock" results (cured ham hock belongs to `ham.md`).
+- **Searched and found absent:** no Swedish or Danish slow-cooker recipe for this cut was found
+  in-language even after the second search; the German tradition appears only through a German-diaspora
+  blog rather than a German-language page, which is recorded here rather than claimed as a German-language
+  source.
+- **Culinary groups represented:** A (Filipino), B (German, Australian), D (Polish). **Group C empty**
+  and searched.
 - **Numeric sources:** 0. **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION FLOOR NOT MET (2 sources of the 4–6 required) — ANALYSIS GATE NOT MET (0 numeric sources).** This is a documented partial, not a finished leaf. Verified 2026-12-06.
+> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).**
+> Verified 2026-12-06.

@@ -50,7 +50,7 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 1519
+improvement_potential: 1487
 cooking_methods_researched: 1
 quality_assessed: 2026-12-05
 rest_time_min: 5
@@ -122,7 +122,7 @@ source that cooks this cut sous vide, with a table the author credits to Moderni
 | Pan Sear | `moose_steak-pan_sear.md` | 4 sources (NO, US, FI, SE); 1 numeric — consensus gate not open |
 | Oven Roast | `moose_steak-oven_roast.md` | 4 sources (SE, FI, CA, NO); 2 numeric — consensus gate not open |
 | Smoker | `moose_steak-smoker.md` | ⚠️ partial by evidence: 2 sources (US, FI), 1 numeric — see below |
-| Sous Vide | `moose_steak-sous_vide.md` | ⚠️ 4 sources but only 1 of the animal itself (NO) + 3 named venison/elk comparators (US); 2 groups, 0 numeric |
+| Sous Vide | `moose_steak-sous_vide.md` | ⚠️ 5 sources, **2 of the animal itself** (NO, FI) + 3 named venison/elk comparators (US); 2 groups, 0 numeric |
 
 `oven_roast` and `smoker` were discovered and registered on 2026-12-05: the Nordic sources sear the
 steak and finish it in a 100–225 °C oven (koket, wotkins, viinilehti, meillakotona, matprat's
@@ -131,8 +131,35 @@ one cold as a cure.
 
 `sous_vide` was registered on 2026-12-06, when a Norwegian page was found that cooks *elgbiff* in a
 bath and gives a temperature table for it (52 °C rare to 60 °C medium, 90 minutes, 20-second sear).
-The same search found no second moose-steak sous-vide source, so three quarters of that leaf is named
-venison and elk comparators and the leaf says so.
+A second pass the same day found a **Finnish** source that cooks a moose calf inner fillet at 56 °C
+for about two hours (kettunet.com), so two of the leaf's five sources now cook this animal; the
+remaining three are named venison and elk comparators and the leaf says so. No third moose source
+exists in Swedish, Norwegian, Finnish, German or Russian — every further hit cooks a roast.
+
+**Methods looked for on 2026-12-06 and deliberately not registered** (each with the evidence rather
+than a verdict):
+
+- **`charcoal_grill` — not separable for this cut.** The tree treats it as its own slug where a
+tradition publishes a charcoal technique with its own regimen (bison and beef steaks do). For moose
+the fuel is a *variable inside* the grill cook, not a method: the Swedish feeders page says "charcoal
+or gas" in the same sentence, the Canadian Western Living page grills "over hot coals" with no
+separate schedule, and Conny Arvidsson's Grilltips recipe runs the 50/50 method over glöd with the
+same time-and-core-temperature logic as the gas recipes. A charcoal leaf would re-file the grill
+leaf's own sources with a different fuel name, which is the inflation `HOW_I_INFLATE_CUT_FILES_AND_WHY.md`
+warns about. (Corroborating the opposite for a sibling: `venison_steak.md` lists `charcoal_grill` but
+has no leaf for it — that is a gap in another file, not evidence for this one.)
+- **`braise` and `slow_cooker` — the stew is a different cut.** Every published moose braise read
+  (North Wild Kitchen's *elggryte*, NJFF, Tine, Godt, Det glade kjøkken, semiswede's *älg gryta*,
+  Kotiliesi's *hirvipata* under Ari Ruoho, Alko's beer-braised *hirvipata*) starts from **grytekjøtt**,
+  *lapa*, *bog*, *kulmapaisti* or "moose steak, cut into chunks" — shoulder and round, i.e. the
+  `moose_roast` cut, whose `moose_roast-braise.md` leaf already exists. Braising a 2 cm loin steak
+  would dissolve nothing, because the cut has no collagen to dissolve; no source does it, so neither
+  method is registered here and the stews are recorded as the sibling cut's.
+- **`pressure_cooker` — searched, nothing found.** Norwegian, Swedish and Finnish searches
+  (`elg trykkoker`, `älg tryckkokare`, `hirvi painekattila`) return stews and roasts; CremaCafe's
+  "Trykkoker" section covers beef and pork, not elg. The one table that mentions cooking moose at
+  85–90 °C (Oppskriftskroken, quoting matprat) is a simmer, and a reference table rather than a
+  recipe. No leaf is owed while no recipe exists.
 
 The **smoker** leaf stays at two sources for a reason rather than for want of searching: four more
 written smoked-moose recipes were read on 2026-12-06 and every one of them smokes a **whole joint**
@@ -152,6 +179,7 @@ here.
 | D | Finnish | hirvipihvi | moose steak; viinilehti.fi labels the dish "Hirvitournedos, hirvipihvi" | this cut |
 | D | Finnish | hirven ulkofilee | moose outer fillet, grilled or roasted whole and sliced (Maaseudun Tulevaisuus) | this cut |
 | D | Finnish | hirven sisä-/ulkofileepihvi | steak cut from the inner or outer fillet (Lihatukku Veijo Votkin) | this cut |
+| D | Finnish | hirven sisäfile (hirven vasan file) | the inner fillet of moose, cooked whole in a water bath and then cut into steaks (kettunet.com) | this cut |
 | B | German | Elchsteak | moose steak, 200 g pieces, grilled (GuteKueche.de) | this cut |
 | B | English (North America) | elk backstrap steak | the backstrap of elk (*Cervus canadensis*), cooked and pulled at 130 °F; anatomically the same muscle as moose ytterfilé but a different species | named comparator |
 | D | Russian | лосятина | "moose meat", with no cutting line: Russian sources use it for stew, canned meat and whole baked pieces | generic only |
@@ -161,7 +189,8 @@ here.
 2026-12-05 (feeders.se, gp.se, foodfolder.se, matprat.no); *älgryggbiff* is defined on
 gardssallskapet.se as "älgryggbiff eller älgytterfilé … den detalj från älgens rygg". The Finnish
 *hirvipihvi* appears as the dish name on viinilehti.fi, and *hirven ulkofilee* / *sisäfilee* are the
-cuts the Finnish recipes buy. German *Elchsteak* is the recipe title on gutekueche.de. The English
+cuts the Finnish recipes buy; *hirven vasan file* is kettunet.com's own phrase for the calf's inner
+fillet that it cooks sous vide whole before slicing it into steaks. German *Elchsteak* is the recipe title on gutekueche.de. The English
 *elk backstrap* is a different species and is listed as a comparator only — the American leaves say so
 in each source entry. Russian *лосятина* is a meat name, not a cut: the Russian pages read in this pass
 (stew, tushonka, whole baked pieces in foil) give no cutting line, so it stays `generic only`, and no
@@ -172,7 +201,7 @@ so no Chinese row is written — a name was not guessed to fill it.
 
 ## Improvement potential
 
-1519
+1487
 
 *Former assessment under the 0–20 system (not comparable with the number above): none recorded for
 this cut; the 2735 standing before this pass was a new-system reading taken from a file with two
@@ -190,15 +219,22 @@ unfinished leaves.*
    MatPrat's *røkt elgstek* at 65 °C), so this leaf stays at two sources and logs them as a pointer.
    The debt they represent is the sibling's: `moose_roast-smoker.md` is a stub and those three sources
    would fill it. That is another cut's file and is flagged rather than written here.
-3. **Sous vide needs a second moose source.** The leaf's only source for the animal is the Norwegian
-   CremaCafe page; hemmanytt.se and feeders.se publish Swedish moose sous-vide but cook *älgstek*, and
-   ekomatvin.se does the same at 65 °C — all three belong to `moose_roast`. A Finnish `hirvenfilee`
-   sous-vide page or a German `Elchfilet` one would take the leaf from comparators to the animal.
+3. **Sous vide now holds two moose sources and needs a third.** The Norwegian CremaCafe page and the
+   Finnish kettunet page both cook this animal (52–60 °C and 56 °C); the other three sources are
+   venison and elk comparators that can only be retired by a third moose source. hemmanytt.se,
+   feeders.se, ekomatvin.se, matgleden.no and metsastysjakalastus.fi all publish moose sous-vide and
+   all cook *älgstek* / *hirvenpaisti*, which is `moose_roast`. Swedish, German and Russian searches
+   for a moose **steak** in a bath return nothing new.
 4. Cover Culinary Group A and Group C honestly: Japanese, Chinese and Korean searches were run in
    language and returned venison (鹿肉) rather than moose; Group C cuisines do not cook *Alces alces*.
    Both rows are empty and searched, not declared walls.
 5. Decide whether the Finnish cold-smoked, salt-cured fillet in the smoker leaf is a smoking method or
    belongs in a curing method of its own; it is the only source in the tree that cooks this cut by
-   curing, and the leaf records it as the odd one out.
+   curing, and the leaf records it as the odd one out. No source for a separate curing method was
+   found in this pass, and the tree has no `curing` slug, so it stays where the source itself puts it.
+6. **The smoker leaf's debt is not this cut's.** `moose_roast-smoker.md` is still a stub and the three
+   roast-shaped smoked sources logged in `moose_steak-smoker.md` (Bowhunter, Ontario OUT OF DOORS,
+   MatPrat's *røkt elgstek*) would fill it. That file is unrated and is the next session's work, not
+   this one's.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

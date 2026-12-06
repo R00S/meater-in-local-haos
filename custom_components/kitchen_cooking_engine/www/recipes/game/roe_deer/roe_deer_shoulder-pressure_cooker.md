@@ -164,12 +164,63 @@ gör det — trycksteget bryner ingenting, det mjukar bara upp.
 
 ---
 
+### 5. Fissler — Rehragout mit Preiselbeerbirnen (German)
+**Inspired by**: Fissler, "Rehragout mit Preiselbeerbirnen", recipe blog of the German cookware maker; https://fissler.com/blogs/rezepte/rehragout-mit-preiselbeerbirnen (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 1 h 5 min (incl. soaking the ceps and the pear garnish) · **Cook**: 20–25 min at pressure + 6–8 min for the pears · **Rest**: none stated
+
+*The manufacturer's recipe for its own Vitavit pot, and the German answer to the French Cookeo cards: 750 g boneless shoulder cut into 3 cm cubes, browned in the open pot first, then 20–25 minutes once the second ring appears. The pears cook in the steamer insert above the ragout in the last 6–8 minutes.*
+
+**Ingredients**
+- 750 g boneless roe deer shoulder, in 3 cm cubes
+- 20 g dried ceps, soaked 20 min
+- 2 onions, 1 carrot, roughly diced
+- 4 juniper berries, 6 peppercorns, 1–2 cloves, 1 pinch ground allspice
+- 1 tsp tomato purée, 1 tbsp flour
+- 200 ml red wine, 400 ml game stock, 1 bay leaf
+- 1 cl juniper schnapps, 1 tsp cornflour (optional)
+- 2 pears, 2 tbsp lemon juice, 200 ml white wine, 1 tbsp sugar, 4 tbsp lingonberries
+- 300 g mixed mushrooms, 1/2 shallot, 2 tsp butter
+- Salt, freshly ground pepper, chopped parsley
+
+**Method**
+1. Brown the spices in oil in the pressure cooker, then the meat in batches, and lift it out; roast the onion and carrot in the fat, stir in the tomato purée, dust with flour and deglaze with half the red wine, reducing it fully, then the rest, reducing again.
+2. Add the soaked ceps, the game stock and the bay leaf, return the meat, close the pot with the Kochkrone at setting 3 and heat on full power; when the green ring appears the 20–25 minute count starts.
+3. Meanwhile halve and core the pears, put them in the unperforated insert with the white wine, lemon juice and sugar; release the steam, open, set the insert on its trivet over the ragout, close again and cook 6–8 minutes at setting 1.
+4. Release the steam, lift out the meat, strain the sauce, stir in the schnapps and reduce, or bind with cornflour; return the meat, season and serve.
+5. Insert the probe into the largest cube once the pot is open: **Pull temperature: not stated by source** — the source gives the 20–25 minutes and no core figure.
+6. Final serving temperature: **not stated by source**. Serve with the pears, the mushrooms fried in butter and the lingonberries.
+
+---
+
+### 6. Helmut Diener — Rehragout mit Steinpilzen aus dem Schnellkochtopf (Austrian)
+**Inspired by**: Helmut Diener, Diener.cc (Voitsberg, Styria), "Rehragout mit Steinpilzen aus dem Schnellkochtopf"; https://www.diener.cc/rezepte/rehragout-mit-steinpilzen-aus-dem-schnellkochtopf (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: not stated · **Cook**: 8–10 min at pressure (level 2) · **Rest**: none stated
+
+*The shortest time in the whole leaf — eight to ten minutes at level 2 for 2 cm cubes of boned shoulder in a WMF PerfectUltra — and the only source here that treats the pressure stage as a finish rather than a cook. It also names the cut twice, as `Rehschlägel` and `Rehschulter`, in the same ingredient line.*
+
+**Ingredients**
+- 400–500 g boned roe deer shoulder (or haunch), in 2 × 2 cm pieces
+- 100 g dried ceps, soaked in water and wine
+- 1 carrot, 1 yellow carrot, 1 onion, 1 stick celery, all finely diced
+- 1 bay leaf, 3 juniper berries, 1 sprig each thyme and rosemary
+- 1/8 l red wine, 200 ml game stock, 3 tsp lingonberry jam
+- 3 tbsp olive oil, 3 tbsp butter
+- Salt, pepper, a little flour butter and cream to finish
+
+**Method**
+1. Make a game stock from the trimmings and spices.
+2. Brown the diced shoulder all over in olive oil and butter, lift it out, and roast the vegetables in the fat until evenly coloured; add the herbs, return the meat and deglaze with the red wine.
+3. Pour in the game stock, season with bay, juniper, salt and pepper, and add the sliced soaked ceps.
+4. Close the WMF PerfectUltra and cook at pressure level 2 for 8–10 minutes.
+5. Open, remove the herbs and bind the sauce with flour butter and cream; sharpen with the lingonberry jam.
+6. Insert the probe into the largest piece: **Pull temperature: not stated by source** — only the 8–10 minutes at level 2 is given.
+7. Final serving temperature: **not stated by source**. Serve with the usual dumplings or potatoes.
+
+---
+
 ## Temperature evidence — the analysis gate is not met
 
-This leaf holds **four source recipes but only two national traditions** (three French, one American),
-so it clears the collection floor in count and not in diversity. None of the four states a core
-temperature: a pressure cooker cannot be opened mid-cook, and all four sources therefore give a time
-at pressure instead. `## Temperature consensus` cannot open, and there is nothing numeric to put in it.
+This leaf holds **six source recipes from four national traditions** (three French, one American, one German, one Austrian), so the collection floor is met in both count and diversity — the gap this leaf carried when it was created is closed. **Groups are still B only**, because every one of those four traditions is Western or Central European; no Nordic, Slavic, Asian, Arabic or African pressure-cooked roe deer shoulder was found. None of the six states a core temperature: a pressure cooker cannot be opened mid-cook, and all six therefore give a time at pressure instead. `## Temperature consensus` cannot open, and there is nothing numeric to put in it.
 
 | Source | Tradition (group) | Pressure time | Piece | Core temperature given |
 |--------|-------------------|---------------|-------|------------------------|
@@ -177,10 +228,18 @@ at pressure instead. `## Temperature consensus` cannot open, and there is nothin
 | Recettes Cookeo (Frédéric) | French (B) | 45 min | 750 g, in pieces | not stated |
 | Chef Cookéo | French (B) | 35 min | 800 g, in pieces | not stated |
 | Harvesting Nature | American (B) | 55 min high | 1.1 kg roast | not stated |
+| Fissler | German (B) | 20–25 min at setting 3 | 750 g, 3 cm cubes | not stated |
+| Diener | Austrian (B) | 8–10 min at level 2 | 400–500 g, 2 cm cubes | not stated |
 
-The times line up with the mass, not with the tradition: 35 minutes for 800 g in pieces, 40 for 900 g
-whole, 45 for 750 g with flour and wine, 55 for a 1.1 kg joint. That is a usable pattern and the leaf
-records it as one, while noting that no source frames it as a rule.
+The French and American times line up with the mass: 35 minutes for 800 g in pieces, 40 for 900 g
+whole, 45 for 750 g with flour and wine, 55 for a 1.1 kg joint. The two German-language cards break
+that pattern in the opposite direction and are worth recording for it: Fissler gives the same 750 g as
+the French source and only 20–25 minutes, and Diener gives 8–10 minutes for cubes half the size. The
+honest reading is that the pressure time in this corpus tracks **the size of the pieces** far more than
+the weight of the joint — 2 cm cubes in eight to ten minutes, 3 cm cubes in twenty to twenty-five,
+whole pieces in thirty-five to fifty-five — and that no source frames it as a rule. Diener's eight
+minutes is the outlier a cook should treat with care, since a shoulder cubed that small will be
+fork-tender but not shreddable.
 
 ## What makes this method special
 
@@ -207,20 +266,29 @@ gains a weeknight dish and loses the crust, the reduction, and any temperature t
 - **Created 2026-12-06.** `pressure_cooker` was searched in an earlier pass (2026-12-05) and found
   nothing citable; this pass found the French domestic corpus that the earlier English and German
   searches had missed, and the method is registered on the strength of four fetched recipes.
+- **Extended 2026-12-06 (second pass the same day).** Two German-language cards were added — Fissler
+  (DE) and Diener (AT) — which takes the leaf from four sources in two traditions to six in four. The
+  diversity gap this leaf was created with is closed; the group gap (B only) is not.
 - **Searched in-language (2026-12-06):** French (`épaule de chevreuil Cookeo`, `épaule de chevreuil
-  cocotte minute`, `ragoût de chevreuil cookeo`), German (`Rehschulter Schnellkochtopf`), Swedish
-  (`rådjursbog tryckkokare`), English (`venison shoulder pressure cooker`, `instant pot venison
-  roast`).
+  cocotte minute`, `ragoût de chevreuil cookeo`), German (`Rehschulter Schnellkochtopf`, `Rehschulter
+  Dampfkochtopf`, `Rehschulter Drucktopf`), Austrian, Swedish (`rådjursbog tryckkokare`), Danish
+  (`rådyrbov trykkoger`), Czech and Slovak (`srnec plec tlakový hrnec`, `srnčia plec tlakový
+  hrniec`), Italian (`capriolo pentola a pressione spalla`), English (`venison shoulder pressure
+  cooker`, `instant pot venison roast`).
 - **Fetched and read in full (HTTP 200, 2026-12-06):** moulinex.fr, recettescookeo.com,
-  chefcookeo.fr, harvestingnature.com.
+  chefcookeo.fr, harvestingnature.com, fissler.com, diener.cc.
 - **Examined and not used:** marchedici.fr's Cookeo paragraph (a guide repeating the Moulinex
   figures, not a recipe); recipenames.com, tastyoven.com, windingcreekranch.org and
   pressurecookingtoday.com (all American Instant Pot venison roasts with no cut named, and the last
-  is a stew); kitchendemy.com (a time table, not a recipe).
-- **Culinary groups represented:** B only (French, American). **Groups A, C and D are empty**: no
-  German, Nordic, Asian, Arabic or African pressure-cooked roe deer shoulder was found, and the
-  appliance that owns this method is a French one. The diversity weakness is recorded here rather
-  than disguised, and it is the leaf's main open gap.
+  is a stew); kitchendemy.com (a time table, not a recipe); ljv-nrw.de's *Rehbraten im
+  Schnellkochtopf* (25–40 min) cooks a whole 3 kg haunch roast, not a shoulder, so it belongs to
+  `roe_deer_haunch` and not here; the Czech, Slovak, Italian, Swedish and Danish searches returned no
+  pressure-cooked shoulder at all — the appliance simply is not part of those game kitchens in
+  published form.
+- **Culinary groups represented:** **B only** (French, American, German, Austrian). **Groups A, C and
+  D are empty**: no Nordic, Slavic, Asian, Arabic or African pressure-cooked roe deer shoulder was
+  found in any language searched. The four traditions now satisfy the diversity gate; the group
+  spread does not, and that is the leaf's remaining open gap.
 - **Numeric sources:** 0. **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION FLOOR MET IN COUNT (4 sources) — DIVERSITY AND ANALYSIS GATES NOT MET (2 traditions, 0 numeric sources).** Verified 2026-12-06.
+> ⚠️ **COLLECTION GATE MET (6 sources, 4 traditions, Group B only) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06, second pass.

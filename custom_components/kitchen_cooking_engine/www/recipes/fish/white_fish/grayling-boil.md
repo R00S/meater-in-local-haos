@@ -33,8 +33,8 @@ Kokt harr är ovanligt men fungerar: fisken läggs hel och rensad i lätt saltat
 **Method**
 1. Clean and scale the grayling, then cut each fish into pieces about the thickness of a thumb.
 2. Bring a suitable amount of water to a boil; season with salt and a little white pepper.
-3. Add the fish pieces and boil until the flesh releases from the bones. The source does not specify a time or internal temperature; do not infer a pull temperature.
-4. Serve with rice and a sauce of choice. Final serving temperature is not stated by the source.
+3. Add the fish pieces and boil until the flesh releases from the bones. **Pull temperature: not stated by source**; the source gives no time either.
+4. Serve with rice and a sauce of choice. **Final serving temperature: not stated by source**.
 
 ---
 
@@ -57,14 +57,46 @@ Kokt harr är ovanligt men fungerar: fisken läggs hel och rensad i lätt saltat
 1. Combine water, vinegar or wine, onion, carrot, parsley, thyme and salt. Add the peppercorns near the end of cooking the broth.
 2. Boil the broth for at least 20 minutes, then strain it.
 3. Bring the strained broth to a boil and add the grayling.
-4. Let the liquid nearly return to a boil, skim the surface, then simmer gently until the fish is cooked. The source states no duration, internal temperature, or explicit pull point.
-5. If cooking a larger fish to serve cold, cool it in the cooking liquid as the source describes. No final serving temperature is stated.
+4. Let the liquid nearly return to a boil, skim the surface, then simmer gently until the fish is cooked. **Pull temperature: not stated by source**; the source states no duration either.
+5. If cooking a larger fish to serve cold, cool it in the cooking liquid as the source describes. **Final serving temperature: not stated by source**.
+
+---
+
+---
+
+### 3. Kokt harr — Norwegian recipe sheet (Norwegian)
+**Inspired by**: https://static1.squarespace.com/static/6862801c8abbec0fef7b79f1/t/688b24452483cd07ec24b5f1/1753949253696/Oppskrifter+harr.pdf (fetched 2026-12-06). An anonymous Norwegian grayling recipe sheet published as a PDF; no author or club name is printed on it, and it is cited at that strength.
+**Serves**: 4 · **Prep**: not stated · **Cook**: 10 min in the water · **Rest**: not stated
+
+*The Norwegian river-bank version: the fish is cut into 3–4 cm slices and left to *trekke* — draw, not boil — for ten minutes with carrot, leek and onion, then served in its own cooking water with boiled potatoes.*
+
+**Ingredients**
+- 1.2 kg grayling (*harr*)
+- 6 dl water
+- 3 tsp salt
+- 1 large carrot
+- ½ leek
+- ½ onion
+- 2 bay leaves
+- 1 small bunch thyme
+- 10 peppercorns
+- 8 medium potatoes
+- Chopped parsley
+
+**Method**
+1. Clean the grayling and scrape off the scales. Cut it into 3–4 cm thick slices.
+2. Bring the water, spices and salt to a boil. Add the fish together with the sliced carrot, leek and onion.
+3. **Let everything draw for 10 minutes** — the source's own figure.
+4. Boil the potatoes in wedges in lightly salted water until just tender. Lift the fish out of the cooking water and remove skin and bones carefully without breaking the slices.
+5. Serve the fish and potatoes in deep plates, spoon the cooking water and vegetables over and scatter with parsley. **Pull temperature: not stated by source** — the source gives the ten minutes only.
+
+**Final serving temperature: not stated by source**.
 
 ---
 
 ## Temperature consensus
 
-The two directly fetched Swedish sources describe endpoints rather than thermometer targets: Pelles Fiske boils pieces until flesh releases from the bones; Sjöstrand/Rackelhanen brings the court-bouillon nearly back to a boil and then gently simmers the fish. Neither states a fish internal temperature or a measured final serving temperature, so no numerical range, doneness band, or recommended doneness can be derived. The sources are both from the same national/regional tradition, and therefore do not meet the required four-to-six-source, four-distinct-tradition collection threshold.
+The two directly fetched Swedish sources describe endpoints rather than thermometer targets: Pelles Fiske boils pieces until flesh releases from the bones; Sjöstrand/Rackelhanen brings the court-bouillon nearly back to a boil and then gently simmers the fish. The Norwegian sheet, added 2026-12-06, is the first source in this leaf that states a duration — ten minutes of drawing for 3–4 cm slices — and it too gives no internal temperature. None of the three states a fish internal temperature or a measured final serving temperature, so no numerical range, doneness band, or recommended doneness can be derived. The sources cover two traditions (Swedish, Norwegian) in Group D and therefore still miss the 4–6-source, four-distinct-tradition gate. Note also that the Sjöstrand court-bouillon recipe appears in both this leaf and `grayling-poach.md`, because the source treats simmering and poaching as the same operation; it is one source, not two, and a future pass should count it once.
 
 ## What makes this method special
 
@@ -74,4 +106,4 @@ Boiling transfers heat through seasoned water, cooking small pieces evenly witho
 
 Boiling cooks grayling pieces gently in seasoned water and offers an uncomplicated lakeside preparation. It avoids the crust and smoke of dry-heat methods, and the only verified endpoints are qualitative, so this evidence establishes culinary use but not a temperature recommendation.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Two fetched Swedish recipes document harr boiled in water or court-bouillon, but they are from one tradition and state no internal pull temperature. Continue collection; do not use this leaf to set a doneness target.
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Three fetched recipes document harr boiled in water or court-bouillon — two Swedish and one Norwegian — but only the Norwegian sheet gives a duration and none gives an internal pull temperature. The 4–6-source, four-distinct-tradition gate is not met; Groups A and C are absent.
