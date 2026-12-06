@@ -62,7 +62,7 @@ tjockaste muskeldelen, aldrig i fett eller ben.
 
 ### 1. Älgfilé med spetskål och café de Paris-smör (Swedish, Foodfolder)
 **Inspired by**: Foodfolder.se; https://www.foodfolder.se/foodfolder/algfile-med-spetskal-och-cafe-de-paris-smor (fetched 2026-12-05, HTTP 200)
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 20–40 min · **Rest**: 10 min
+**Serves**: 4 · **Prep**: 10 min · **Cook**: not stated by source — roasted at 100 °C to the chosen core · **Rest**: 10 min
 
 **Ingredients**
 - 0.6 kg moose fillet (*älgfilé*) or backstrap (*älgryggbiff*)
@@ -198,7 +198,7 @@ the leaf does hold is set out here.
 
 | Source | Tradition (group) | Pull figure | What the oven does | Served figure |
 |---|---|---|---|---|
-| Foodfolder | Swedish (D) | **57 °C** (135 °F) for medium | 20–40 min roast, then a 10 min rest | not stated |
+| Foodfolder | Swedish (D) | **57 °C** (135 °F) for medium | 100 °C oven to the chosen core, then a 10 min rest | not stated |
 | Meillä kotona | Finnish (D) | **55 °C** (131 °F) for medium | fillet roasted and rested | not stated |
 | Rimi | Estonian (D) | **65 °C** core | 90 °C for about 6 h, then a hot brine overnight | not stated (served cold) |
 | Taste of Home | Canadian (B) | not stated by source | roasted until tender, judged by feel | not stated |

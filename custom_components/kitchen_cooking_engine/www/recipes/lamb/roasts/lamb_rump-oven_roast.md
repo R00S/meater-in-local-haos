@@ -50,7 +50,7 @@ Lammrostbiff i ugn blir jämn och saftig när kappan först får renderas i en h
 5. Insert the probe from the tapered end of the thickest rump, tip at the geometric centre, running parallel to the grain and clear of the fat cap.
 6. Put the pan into the oven and cook for 6–8 minutes.
 7. **Pull at 55–60 °C** (131–140 °F). Corrigan's own instruction is "6-8 minutes for a medium rare finish – or 55-60˚C when tested with a meat thermometer".
-8. Rest 6–8 minutes in the pan. Final serving temperature: **58–63 °C / 136–145 °F** (medium rare; carryover of about 3 °C added to the source's reading, which is the only figure the source states).
+8. Rest 6–8 minutes in the pan. Final serving temperature: **not stated by source** — Corrigan gives the 55–60 °C reading taken at the thermometer and nothing after the rest; the 3 °C carryover this project assumes for the block is a cooking parameter, not a figure the source supplies.
 
 ---
 
@@ -69,7 +69,7 @@ Lammrostbiff i ugn blir jämn och saftig när kappan först får renderas i en h
 3. Insert the probe into the centre of the thickest rump from the tapered end, tip parallel to the grain.
 4. Transfer the pan to a 170 °C oven with the lamb skin-side down and roast until the internal temperature reaches 52 °C on a meat thermometer, 20–30 minutes.
 5. **Pull at 52 °C** (126 °F). Puskas takes the rump out at 52 °C and lets the carryover finish the job.
-6. Rest in a warm place for 10 minutes. Final serving temperature: **55–57 °C / 131–135 °F** (medium rare; carryover of about 3 °C over the source's pull figure, the only one it states).
+6. Rest in a warm place for 10 minutes. Final serving temperature: **not stated by source** — Puskas pulls at 52 °C and describes the rest, without stating what the rump reads when it is carved.
 
 ---
 
@@ -92,7 +92,7 @@ Lammrostbiff i ugn blir jämn och saftig när kappan först får renderas i en h
 4. Insert the probe into the centre of the thickest part, from the tapered end, clear of the fat cap.
 5. Roast for about 20 minutes, or until the desired core temperature is reached; the source says the time depends on the size of the culotte.
 6. **Pull at 62–65 °C** (144–149 °F) for *rosa*, the source's own band. Its fuller table reads: rosa 62–65 °C, mere tilberedt 65–68 °C, gennemstegt 70–72 °C.
-7. Rest 5 minutes. Final serving temperature: **64–68 °C / 147–154 °F** (*rosa* to *mere tilberedt*; the source states the core band, not a separate serving figure).
+7. Rest 5 minutes. Final serving temperature: **not stated by source** — Madsen's 62–65 °C is the core band he measures *before* the rest, not a served figure.
 
 ---
 
@@ -114,7 +114,7 @@ Lammrostbiff i ugn blir jämn och saftig när kappan först får renderas i en h
 3. Put the rump on a flat plate, lay the butter and thyme on the meat and insert the probe from the tapered end into the centre.
 4. Cook in a 110 °C oven on the second shelf from the bottom to a core temperature of 58–59 °C, about 30 minutes, turning once. (The source notes gas and fan ovens are not recommended for this low setting.)
 5. **Pull at 58–59 °C** (136–138 °F). The source's target for a pink, evenly cooked rump.
-6. Rest 5 minutes between two plates, turning once. Final serving temperature: **60–62 °C / 140–144 °F** (medium; carryover over the source's core figure, which is the only temperature it states).
+6. Rest 5 minutes between two plates, turning once. Final serving temperature: **not stated by source** — Wolken gives the 58–59 °C core target only.
 
 ---
 
@@ -143,39 +143,39 @@ Lammrostbiff i ugn blir jämn och saftig när kappan först får renderas i en h
 
 ---
 
-## Temperature consensus
+## Temperature evidence — the consensus gate is not met
 
-| Tradition | Preferred doneness name | Final serving temp |
-|-----------|------------------------|--------------------|
-| British (Corrigan) | medium rare | 55–60 °C |
-| Australian (Puskas) | medium rare | 52 °C |
-| German (Wolken) | medium / rosa | 58–59 °C |
-| Danish (Madsen) | rosa | 62–65 °C |
-| Japanese (Whole Meat) | by time only | not stated by source |
+| Tradition | Doneness name the source uses | Temperature the source actually states |
+|-----------|------------------------------|----------------------------------------|
+| British (Corrigan) | medium rare | **55–60 °C** on the thermometer |
+| Australian (Puskas) | medium rare | **52 °C** pull |
+| German (Wolken) | medium / rosa | **58–59 °C** core target |
+| Danish (Madsen) | rosa | **62–65 °C** core band (rosa 62–65, *mere tilberedt* 65–68, *gennemstegt* 70–72) |
+| Japanese (Whole Meat) | by time only | **not stated by source** |
 
 ### Non-numeric comparators
 
 - **Whole Meat (Japanese)**: `not stated by source` — doneness is judged by 20–25 minutes at 180 °C and "a little longer for well done", with a 5-minute foil rest. No thermometer figure appears anywhere in the recipe.
 
-The leaf holds five source recipes, four of them numeric; the 52–65 °C range rests on the numeric ones, and the Japanese card is carried beside the table as a comparator rather than inside the range.
+**Correction, 2026-12-06.** All five cards were read again today and **not one of them states a served temperature**: each of the four figures above is what the cook measures at the moment they act — a probe reading or a core target — taken before the rest. An earlier pass had turned those four into served figures by adding the project's 3 °C carryover, which reads plausibly in a table but is an inference wearing the source's citation; it is the same defect that was corrected in this cut's sous-vide leaf and it is now removed from every recipe line here. The leaf therefore holds **0 numeric sources** under `RECIPE_ANALYSIS_TOR.md` and no `## Temperature consensus` can be opened, whatever the four figures are worth as evidence.
 
-The full observed range across the numeric sources is **52–65 °C** internal. Mapped onto this cut's `KCE:CUT` bands, Puskas's 52 °C sits at the top of `rare` and the bottom of `medium_rare`, Corrigan's 55–60 °C and Wolken's 58–59 °C occupy `medium_rare` to `medium`, and Madsen's 62–65 °C reaches `medium` and touches `medium_well`. The spread is driven by two different things: pull-versus-serving convention (Puskas pulls at 52 °C for a 500 g rump and lets a 10-minute rest carry it to the low fifties, while Madsen quotes the core band at the moment the culotte leaves the oven) and the fat cap, which lets the Danish and German cooks run the block hotter without the lean eye drying. A third factor is size: a 500 g dry-aged rump at 170 °C and a 600 g culotte at 180 °C fan are not the same thermal load. The divergence is the finding, not an error to reconcile.
+The band the sources actually state is **52–65 °C**, measured at the point each cook stops the heat. Mapped onto the cut's `KCE:CUT` bands, Puskas's 52 °C pull sits at the top of `rare`, Corrigan's 55–60 °C and Wolken's 58–59 °C occupy `medium_rare` to `medium`, and Madsen's 62–65 °C core band reaches `medium` and touches `medium_well`. What separates them is convention as much as preference: Puskas pulls a 500 g dry-aged rump and lets a ten-minute rest finish it, Madsen quotes the core band of a 600 g culotte at the moment it leaves the oven, and Wolken roasts at 110 °C so his core moves slowly enough to be read twice. Size and fat cap do the rest — the same block at 170 °C and at 180 °C fan is not the same thermal load.
 
-`recommended_doneness` for this cut is **medium_rare** (52–57 °C): it is where the Australian and British sources land, it is the band the cut file already declares, and it is the only band that both a 20-minute and a 30-minute roast can hit without the tapered end overshooting. The Danish source is a deliberate outlier and should be named as such: Danish *rosa* starts at 62 °C, which is `medium` on this cut's scale, so a user following a Danish recipe to the letter will get a noticeably firmer rump than a British one.
+`recommended_doneness` stays **medium_rare** (52–57 °C) on the evidence of the pulls: it is where the Australian and British cards land and the band the cut file already declares. Danish *rosa* at 62 °C is a real and deliberate upper tradition, and a cook following it will get a noticeably firmer rump than one following Corrigan.
 
 ## What makes this method special
 
-The oven is the only method that cooks the rump from two directions at once while the fat cap bastes the top face: radiant heat from above, contact heat from the pan below, and a layer of rendering fat in between. That matters because the rump has an irregular, tapering profile — a pan alone overcooks the thin end before the thick end is warm, and the dry oven air equalises the two. The fat cap is the reason the method tolerates 110 °C as well as 220 °C: at 110 °C (Wolken) it renders slowly and conductively, giving a 30-minute window in which the core moves only a few degrees, while at 220 °C (Corrigan) it crisps and shields the meat from the worst of the radiant heat for the 6–8 minutes the block is in the oven. Behaviour changes markedly across the range: at 52 °C the muscle is still springy and the fat just translucent; at 58–60 °C the fibres have shortened and the interior is uniformly pink; by 62–65 °C the outer third has gone grey and the fat cap has rendered fully into the pan. Carryover is the method's hidden variable — a 180–500 g block with that much mass and so little surface keeps climbing for several minutes after it leaves the oven, which is why every numeric source here pulls below its serving target.
+The oven is the only method that cooks the rump from two directions at once while the fat cap bastes the top face: radiant heat from above, contact heat from the pan below, and a layer of rendering fat in between. That matters because the rump has an irregular, tapering profile — a pan alone overcooks the thin end before the thick end is warm, and the dry oven air equalises the two. The fat cap is the reason the method tolerates 110 °C as well as 220 °C: at 110 °C (Wolken) it renders slowly and conductively, giving a 30-minute window in which the core moves only a few degrees, while at 220 °C (Corrigan) it crisps and shields the meat from the worst of the radiant heat for the 6–8 minutes the block is in the oven. Behaviour changes markedly across the range: at 52 °C the muscle is still springy and the fat just translucent; at 58–60 °C the fibres have shortened and the interior is uniformly pink; by 62–65 °C the outer third has gone grey and the fat cap has rendered fully into the pan. Carryover is the method's hidden variable — a 180–500 g block with that much mass and so little surface keeps climbing for several minutes after it leaves the oven, which is why every card here pulls below the doneness it names and lets the rest take it the last few degrees.
 
 ## Summary
 
 Roasting gives the rump a browned, rendered fat cap and an even pink interior while keeping the tapered end from drying out, which no single-heat method manages as reliably. It suits the cut because the fat cap is thick enough to baste the meat through a short, hot oven phase and forgiving enough to survive a long, low one. The cost is that the oven hides the endpoint: without a probe the difference between 55 °C and 65 °C is a few minutes and no visible cue. Choose this method when you want a whole carved rump on a plate rather than slices off a grill, and pull it below the doneness you want.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-05. Five source recipes from five traditions (GB, AU, DE, DK, JP), four numeric; consensus computed on the numeric ones with the Japanese card as a non-numeric comparator; probe step, pull step and serving line in every recipe; summary is four sentences and does not restate the table.
+> ⚠️ **COLLECTION GATE MET — ANALYSIS GATE NOT MET** — Verified 2026-12-06. Five source recipes from five traditions (GB, AU, DE, DK, JP), **0 numeric** (no source states a served temperature); probe step, pull step and serving line in every recipe; the evidence table and the summary are written, and no `## Temperature consensus` is claimed.
 
 ## Collection status and search log
 
-- **Numeric sources**: 4 of 5 (Corrigan, Puskas, Wolken, Madsen). Whole Meat is non-numeric and is carried as a comparator.
+- **Numeric sources**: **0 of 5** after the 2026-12-06 re-read. Corrigan, Puskas, Wolken and Madsen each state a pull or a core target and **none** states a served temperature, so under `RECIPE_ANALYSIS_TOR.md` none of them is numeric; Whole Meat states nothing at all. The four figures are kept as evidence, not as a consensus range.
 - **Culinary groups represented**: A (Japanese), B (British, Australian, German), D (Danish). **Group C is absent** — see the identity note below.
 - **Search languages used**: English (lamb rump, roast lamb rump, lamb chump), Danish (lammeculotte, lammeculotte ovn, kernetemperatur), German (Lammhüfte, Lammhüfte Braten Kerntemperatur), Japanese (ラムランプ レシピ 焼き方 温度, ラム肉ランプ ロースト), Swedish (lammrumstek, lammrostbiff, lammstek ugn), Turkish (kuzu külbastı, kuzu but fırın), Chinese (烤羊腿 温度), Arabic (فخذ الخروف). Each query was run in the language the tradition publishes in, and only pages written in that language were stored.
 - **Identity note (why Group C is empty here)**: the rump exists as a separate retail cut in British, Australasian, Danish, German and Japanese butchery. In the Turkish, Arabic, Persian and North African traditions the same region is not separated — the leg (*but*, *fakhdh*, *rân*) is cut whole or into slices. Turkish *külbastı*, the nearest grilled equivalent, is explicitly cut from *kuzu but* (the leg) and is a dish name rather than a cut, so it was not stored as a source for this cut; it is recorded as a comparator in `lamb_rump.md`. No Group C recipe for a separately butchered lamb rump was found in-language.

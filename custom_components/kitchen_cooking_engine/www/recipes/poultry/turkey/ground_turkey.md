@@ -11,6 +11,7 @@ usda_safe_c: 74
 usda_safe_f: 165
 recommended_doneness: safe
 methods:
+- air_fryer
 - braise
 - grill
 - oven_bake
@@ -25,8 +26,8 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 1334
-cooking_methods_researched: 1 # Surveyed 2026-12-06 in Swedish, Danish, Turkish, Italian, British, American, Canadian and Australian sources. Four methods registered with a leaf each (braise, grill, oven_bake, pan_fry). Grill and oven_bake were missing from the list and are registered in this pass. Searched and not registered: air_fryer (US sources only, one tradition — recorded for a later pass), slow_cooker and pressure_cooker (turkey chili is a one-pot bean dish rather than a cook of this cut), steam and deep_fry (no source read).
+improvement_potential: 1070
+cooking_methods_researched: 1 # Surveyed 2026-12-06 in Swedish, Danish, Turkish, Italian, British, American, Canadian, Australian and (second pass) Chinese and Taiwanese sources. Five methods registered with a leaf each: air_fryer (added this pass, four American sources, single tradition — diversity gate not met and stated in the leaf), braise, grill, oven_bake, pan_fry. Group A is now represented in the braise leaf by a Taiwanese card. Searched and not registered: slow_cooker and pressure_cooker (turkey chili is a one-pot bean dish rather than a cook of this cut), steam (the Chinese-language *火鸡肉包子* steamed bun exists but is a single Group A source and was not fetched to leaf level), poach, confit and deep_fry (no source read; deep_fry has no slug in the tree).
 quality_assessed: 2026-12-06
 rest_time_min: 2
 rest_time_max: 3
@@ -54,6 +55,7 @@ Kalkonfärs mals av mörkt kött, vitt kött eller en blandning, och blandningen
 | B | British English | turkey mince | BBC Food, ingredient list: "500g/1lb 2oz turkey mince" | this cut |
 | B | American English | ground turkey; *93/7 lean ground turkey* (lean/fat ratio) | Once Upon a Chef: "1¼ lb 93% lean ground turkey" | this cut |
 | C | Turkish | hindi (the bird); *hindi göğüs* (breast, ground in the recipe) | Yemek.com: "500 gram hindi göğüs … Kıyma haline gelen hindi eti" — the bird and the breast, not a mince term | comparator |
+| A | Chinese (Taiwan) | 火鸡肉绞肉 (ground turkey mince) | Cookpad 台灣, *萝卜炖·火鸡肉丸* by 一安妈妈的乡间厨房, ingredient list: "火 鸡肉绞肉 450克" — the mince term itself | this cut |
 
 The Italian (*tacchino macinato*), German (*Putenhackfleisch*), Danish (*hakket kalkunkød*)
 and Norwegian names are **not** recorded here: the Danish spelling in this file's frontmatter and
@@ -86,26 +88,35 @@ recipe here that states both figures.
 
 ## Research files by cooking method
 
+- [Air Fryer](./ground_turkey-air_fryer.md)
 - [Braise](./ground_turkey-braise.md)
 - [Grill](./ground_turkey-grill.md)
 - [Oven Bake](./ground_turkey-oven_bake.md)
 - [Pan Fry](./ground_turkey-pan_fry.md)
 ## Improvement potential
 
-1334
+1070
 
 ### Improvement priorities
 
-1. Culinary Group A is empty in all four leaves and its absence is **not** demonstrated: no South,
-   Southeast or East Asian in-language search has been made for minced turkey. Each leaf records the
-   row as an open gap rather than a wall.
-2. No leaf reaches three numeric sources, so none opens a `## Temperature consensus`. The numeric
-   evidence is concentrated in North America: 165 °F (74 °C) from Think Turkey and Once Upon a Chef,
-   plus Once Upon a Chef's 160 → 165 °F pull-and-rest for grilled patties.
-3. Methods seen and deliberately not registered: air fryer (one tradition only), slow cooker and
-   pressure cooker (the slow-cooked dishes found are bean pots that contain turkey rather than
-   cookings of the cut), steam and deep frying (no source read).
-4. The cut profile reasons about 70 versus 74 °C only; a fuller account of what the mince does
+1. **Group A is now present, in one leaf only.** A Taiwanese card (Cookpad 台灣, *萝卜炖·火鸡肉丸*)
+   closed the row in `braise` on 2026-12-06, and the cut's language index gained its first Chinese
+   row (火鸡肉绞肉). Grill, oven bake, pan fry and air fryer still carry no Group A source, and no
+   Chinese, Japanese or Korean search has been made for those methods. The steam line
+   (*火鸡肉包子*, steamed turkey buns) is the most obvious unworked Group A method and is recorded
+   rather than registered, because one unfetched lead is not a leaf.
+2. **Two leaves now open a `## Temperature consensus`** — grill (three pull-and-served pairs) and
+   air fryer (three pairs) — and both are American-only on the numeric side. `pan_fry` has one
+   numeric card (Once Upon a Chef, 160 °F pull, no served figure) and `oven_bake` none, so those
+   two are the leaves to look at next; a British, Swedish or Turkish source that states both figures
+   would give either leaf a consensus that is not single-tradition.
+3. **The air fryer leaf is a single-tradition partial** (four American sources, Group B only). It was
+   written because the cut file had recorded it as owed, and it says plainly that its collection gate
+   is met while its diversity gate is not.
+4. Methods seen and deliberately not registered: slow cooker and pressure cooker (the slow-cooked
+   dishes found are bean pots that contain turkey rather than cookings of the cut), poach, confit and
+   deep frying (no source read; `deep_fry` has no slug in the tree).
+5. The cut profile reasons about 70 versus 74 °C only; a fuller account of what the mince does
    between 60 and 80 °C would need sources that state it, and none read here does.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

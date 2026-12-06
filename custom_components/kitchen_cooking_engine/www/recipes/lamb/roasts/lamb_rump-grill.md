@@ -50,7 +50,7 @@ Lammrostbiff på grill ska ha två zoner: först direkt värme så att kappan kn
 4. Insert the probe into the centre of the thickest rump from the tapered end, clear of the fat cap.
 5. Grill the lamb, flipping often and keeping the fat cap over the heat so it crisps, 15–25 minutes depending on the heat of the grill and the size of the rumps.
 6. **Pull at 48 °C** (118 °F). The source recommends 48 °C for medium rare and says "anything between 48 °C (118 °F) and 60 °C (140 °F) works well".
-7. Rest 8–10 minutes — the source's note is that a rump needs at least 5 and longer if the pieces are large — then slice against the grain. Final serving temperature: **51–54 °C / 124–129 °F** (medium rare; carryover over the source's pull figure, which is the only temperature it states).
+7. Rest 8–10 minutes — the source's note is that a rump needs at least 5 and longer if the pieces are large — then slice against the grain. Final serving temperature: **not stated by source** — Andy Cooks pulls at 48 °C, rests on the rack and slices, and never states what the slice reads.
 
 ---
 
@@ -73,7 +73,7 @@ Lammrostbiff på grill ska ha två zoner: först direkt värme så att kappan kn
 3. Move it to indirect heat at about 180 °C, put the lid on and finish for roughly 20 minutes.
 4. Insert the probe into the centre from the tapered end, clear of the fat cap, once the meat is on the indirect side.
 5. **Pull at 58–60 °C** (136–140 °F) for a pink, juicy result — the source's own figure; if you do not want pink meat, it says to take it off at 63–65 °C.
-6. Rest before carving. Final serving temperature: **61–63 °C / 142–145 °F** (rosa; carryover over the source's core figure, which is the only temperature it states).
+6. Rest before carving. Final serving temperature: **not stated by source** — Willadsen gives the 58–60 °C core figure and no served one.
 
 ---
 
@@ -97,7 +97,7 @@ Lammrostbiff på grill ska ha två zoner: först direkt värme så att kappan kn
 3. Grill the meat over high heat until it has good colour all round.
 4. Insert the probe into the centre from the tapered end, clear of the fat cap, then move the rump to indirect heat.
 5. **Pull at 54 °C** (129 °F) — the source's figure for medium.
-6. Rest 5 minutes, carve into slices and brush with the black garlic glaze. Final serving temperature: **56–58 °C / 133–136 °F** (medium; carryover over the source's core figure, which is the only temperature it states).
+6. Rest 5 minutes, carve into slices and brush with the black garlic glaze. Final serving temperature: **not stated by source** — Moses gives the 54 °C core figure and no served one.
 
 ---
 
@@ -120,38 +120,38 @@ Lammrostbiff på grill ska ha två zoner: först direkt värme så att kappan kn
 
 ---
 
-## Temperature consensus
+## Temperature evidence — the consensus gate is not met
 
-| Tradition | Preferred doneness name | Final serving temp |
-|-----------|------------------------|--------------------|
-| Australian (Andy Cooks) | medium rare | 48 °C |
-| Swedish (Martin Moses) | medium | 54 °C |
-| Danish (Willadsen) | rosa | 58–60 °C |
-| South African (Van der Wat) | not stated | not stated by source |
+| Tradition | Doneness name the source uses | Temperature the source actually states |
+|-----------|------------------------------|----------------------------------------|
+| Australian (Andy Cooks) | medium rare | **48 °C** pull (source: "anything between 48 °C and 60 °C works well") |
+| Swedish (Martin Moses) | medium | **54 °C** core |
+| Danish (Willadsen) | rosa | **58–60 °C** core band (63–65 °C if you do not want pink) |
+| South African (Van der Wat) | not stated | **not stated by source** |
 
 ### Non-numeric comparators
 
 - **Van der Wat (South African)**: `not stated by source` — the recipe specifies 10 minutes of smoke followed by finishing on the coals, with no thermometer figure and no time for the coal stage.
 
-The leaf holds four source recipes, three of them numeric; the 48–60 °C range rests on the numeric ones and the South African card is carried beside the table as a comparator.
+**Correction, 2026-12-06.** Re-read today: **none of the three numeric cards states a served temperature.** The figures in the table are the pull or core target each cook stops at; an earlier pass had added the project's 3 °C carryover to them and printed the sum as a "final serving temperature", which is an inference and not a source figure. Those sums are gone from every recipe line. With **0 numeric sources** under `RECIPE_ANALYSIS_TOR.md` the leaf cannot open `## Temperature consensus`; it keeps the evidence, which is still the useful part.
 
-The full observed range across the numeric sources is **48–60 °C** internal. Mapped onto this cut's `KCE:CUT` bands, Andy Cooks's 48 °C sits in `rare` and only reaches `medium_rare` after carryover, Martin Moses's 54 °C is the middle of `medium_rare`, and Willadsen's 58–60 °C is `medium` with the top of the range touching `medium_well`. Three things drive the spread. The first is convention: the Australian source pulls early and relies on a long rest on a rack above the residual heat, the Swedish source targets "medium" as a single figure and the Danish source offers a pink band plus a fallback band for people who do not want pink lamb at all. The second is the fat cap: a 500 g cap-on rump over indirect heat can be taken to 60 °C without the eye drying, which is why the Danish figure is the highest. The third is equipment — a kamado at 180 °C indirect, a two-zone gas grill and a lidded kettle do not deliver the same heat flux. The divergence is the finding.
+The band the sources state is **48–60 °C** at the point the heat stops. On the cut's `KCE:CUT` scale, Andy Cooks's 48 °C sits in `rare` and reaches `medium_rare` only through carryover; Moses's 54 °C is the middle of `medium_rare`; Willadsen's 58–60 °C is `medium` and its 63–65 °C fallback touches `medium_well`. Three things drive the spread: convention (an Australian chef pulling early onto a resting rack above live coals, a Swede naming one "medium" figure, a Dane offering a pink band plus a no-pink fallback), the fat cap that lets a 500 g cap-on rump run to 60 °C without the eye drying, and equipment — a kamado at 180 °C indirect, a two-zone gas grill and a lidded kettle deliver different heat flux. The divergence is the finding.
 
-`recommended_doneness` for this cut is **medium_rare** (52–57 °C): the Swedish medium figure of 54 °C and the Australian pull-plus-carryover both land there, and it is the band the cut file already declares. The Danish 58–60 °C should be named as the upper tradition rather than averaged away — it is a real preference, not an error.
+`recommended_doneness` stays **medium_rare** (52–57 °C): Moses's 54 °C core and the Australian pull both land there and it is the band the cut file declares. The Danish upper band is named rather than averaged away.
 
 ## What makes this method special
 
-Grilling is the only method here that cooks the rump with a moving heat source and a fat cap directly exposed to it, so the cap renders from the outside in while the coals dry the surface into a crust. That is why the fat cap decides the method: left on, it bastes the block and lets the cook run the centre hotter; removed, the rump behaves like a lean steak and dries at the edges before the middle is warm. The two-zone pattern in all three numeric cards is the practical consequence — direct heat first for colour, indirect heat afterwards, because a 4–5 cm block cannot be brought to temperature over coals without burning its surface. Behaviour changes with the target: at 48 °C the meat is still translucent and springy, at 54 °C it is uniformly pink and the fat is crisp but not yet fully rendered, and at 58–60 °C the outer band has gone grey while the cap has rendered completely and starts to drip. Resting is where the grill differs from the oven: a rump held on a rack above the residual heat keeps its crust and continues to climb a few degrees, which is why the Australian card pulls lowest and rests longest.
+Grilling is the only method here that cooks the rump with a moving heat source and a fat cap directly exposed to it, so the cap renders from the outside in while the coals dry the surface into a crust. That is why the fat cap decides the method: left on, it bastes the block and lets the cook run the centre hotter; removed, the rump behaves like a lean steak and dries at the edges before the middle is warm. The two-zone pattern in all three thermometer-carrying cards is the practical consequence — direct heat first for colour, indirect heat afterwards, because a 4–5 cm block cannot be brought to temperature over coals without burning its surface. Behaviour changes with the target: at 48 °C the meat is still translucent and springy, at 54 °C it is uniformly pink and the fat is crisp but not yet fully rendered, and at 58–60 °C the outer band has gone grey while the cap has rendered completely and starts to drip. Resting is where the grill differs from the oven: a rump held on a rack above the residual heat keeps its crust and continues to climb a few degrees, which is why the Australian card pulls lowest and rests longest.
 
 ## Summary
 
 Grilling gives the rump a charred, rendered fat cap and a smoke note no oven produces, at the price of a narrower window at the centre. It suits the cut because the cap is thick enough to survive direct heat and to baste the meat through the indirect phase. The key is the two-zone setup and pulling early: over coals the difference between pink and grey is a couple of minutes. Rest it on a rack, not on a plate, so the crust stays crisp.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-05. Four source recipes from four traditions (AU, SE, DK, ZA), three numeric; consensus computed on the numeric ones with the South African card as a non-numeric comparator; probe step, pull step and serving line in every recipe; summary is three sentences and does not restate the table.
+> ⚠️ **COLLECTION GATE MET — ANALYSIS GATE NOT MET** — Verified 2026-12-06. Four source recipes from four traditions (AU, SE, DK, ZA), **0 numeric**; probe step, pull step and serving line in every recipe; evidence table and summary written, no `## Temperature consensus` claimed.
 
 ## Collection status and search log
 
-- **Numeric sources**: 3 of 4 (Andy Cooks, Moses, Willadsen). Van der Wat is non-numeric and is carried as a comparator.
+- **Numeric sources**: **0 of 4** after the 2026-12-06 re-read. Andy Cooks, Moses and Willadsen each state a pull or core target and none states a served temperature; Van der Wat states nothing. The three figures remain as evidence.
 - **Culinary groups represented**: B (Australian), C (South African), D (Swedish, Danish). Group A is absent from this leaf; the cut's Group A coverage sits in the oven-roast leaf (Japanese rump roast).
 - **Search languages used**: English (grilled lamb rump, BBQ lamb rump), Danish (lammeculotte på grill, grill lammeculotte kernetemperatur), Swedish (grillad lammrostbiff, lammrostbiff grill innertemperatur), Afrikaans/English South African (Karoo lamb rump, braai lamb rump), Japanese (ラムランプ グリル), Turkish (kuzu külbastı mangal).
 - **Why the South African card is non-numeric**: the Karoo Lamb recipe is written for a kamado and judges the coal stage by eye; no figure is stated and none was inferred into it.

@@ -157,26 +157,91 @@ den vilat klart. Pensla spetten med olja och lägg dem aldrig på kalla rostret.
 
 ---
 
-## Temperature evidence — the analysis gate is not met
+---
 
-This leaf holds **four source recipes from four traditions** (American, Canadian, Swedish,
-Turkish), so the collection gate is satisfied. The analysis gate is not: **one** source
-(Once Upon a Chef) states both a bolded pull temperature and a numeric serving temperature;
-one more (Think Turkey) states a pull temperature but no serving figure; two state no number
-at all. `RECIPE_ANALYSIS_TOR.md` opens `## Temperature consensus` only with three numeric
-sources, so none is opened here.
+### 5. Dana Sandonato / Killing Thyme — Tender Greek Turkey Burgers (American)
+**Inspired by**: Dana Sandonato, Killing Thyme, "Tender Greek Turkey Burgers"; https://www.killingthyme.net/tender-greek-turkey-burgers (fetched 2026-12-06, HTTP 200)
+**Serves**: 4 · **Prep**: 15 min (+ 30 min chilling) · **Cook**: 8–10 min · **Rest**: 5 min
 
-| Source | Tradition | Internal temperature | Done cue the source gives |
-|--------|-----------|----------------------|---------------------------|
-| Once Upon a Chef | American | pull 160 °F (71 °C), 165 °F (74 °C) after 5 min rest | grill marks, then 3–5 min more, covered |
-| Think Turkey | Canadian | 165 °F (74 °C) | 10–15 min on a medium/high grill, until fully cooked |
-| Ingelsta Kalkon | Swedish | not stated | golden all round and cooked through, over fine embers |
-| Çitra's Home Diary | Turkish | not stated | cooked through over charcoal, about 20 min in a 200 °C oven |
+*The Greek-flavoured patty — olives, feta, capers, oregano — and the second source in the leaf that states the pull-and-rest pair. Its grill instruction is explicit that the patties are pulled at 160 °F and finished by carryover.*
 
-The two numeric sources differ in a way worth keeping: the American one pulls below the
-safety figure and lets the rest finish the job, the Canadian one takes the kofta to the
-figure on the grill. The two non-numeric sources judge by colour and by time, which is what
-the charcoal traditions do — the coals give no dial to read.
+**Ingredients**
+- 1 lb (450 g) lean ground turkey, dark meat preferred or 80–90% lean
+- 1 tsp kosher salt
+- ¼ tsp cracked black pepper
+- 1 tsp onion powder
+- 2 garlic cloves, minced
+- ½ cup red onion, finely chopped
+- ¼ cup drained kalamata olives, roughly chopped
+- ¼ cup crumbled feta cheese
+- 1 tbsp drained capers, finely chopped
+- 2 tbsp fresh parsley, chopped
+- 1 tbsp Worcestershire sauce
+- 1 egg
+- ¼ cup panko breadcrumbs
+- ½ tsp dried thyme or Italian herb mix
+- 1 tbsp olive oil, for the grill
+- 4 hamburger buns or kaiser rolls
+
+**Method**
+1. Put the turkey in a large bowl with everything from the salt through the dried herbs and mix by hand until well combined.
+2. Shape four even patties, set them on parchment and chill at least 30 minutes, which the author says keeps them from falling apart on the grates.
+3. Preheat the grill to high, clean the grates and oil them with a wad of paper towel held in tongs.
+4. Grill 5 minutes covered, until grill marks form, then flip and cook covered another 3–5 minutes.
+5. Insert the probe from the side into the centre. **Pull at 160 °F (71 °C)** — the source's figure for both the skillet and the grill.
+6. Rest 5 minutes, then serve on the buns with tzatziki, cucumber and roasted red pepper. Final serving temperature: **165 °F / 74 °C**, the figure the source says carryover delivers "once assembled".
+
+---
+
+### 6. Mayo Clinic Diet (Chef Jen) — Turkey Burgers (American)
+**Inspired by**: Mayo Clinic Diet, "Turkey burgers" (Chef Jen's Favorites, from *Cook Smart, Eat Well*); https://diet.mayoclinic.org/turkey-burgers (fetched 2026-12-06, HTTP 200)
+**Serves**: 2 · **Prep**: not stated · **Cook**: about 10 min · **Rest**: a few minutes
+
+*The clinical version: extremely lean ground turkey breast, no added fat but the cooking spray, and a method written for a grill or a non-stick pan with the 160 → 165 logic spelled out as an instruction rather than a preference.*
+
+**Ingredients**
+- 1 cup onion, chopped (measured after chopping in a food processor)
+- ½ lb (225 g) ground turkey, extremely lean ("ground turkey breast" or "fat-free ground turkey")
+- ½ tsp garlic powder
+- ½ tsp onion powder
+- ½ tsp ground cumin
+- 2 tbsp fresh cilantro, chopped
+- ½ tsp salt
+- ¼ tsp ground black pepper
+- 1 large egg
+- Olive oil spray
+- ¼ cup panko breadcrumbs, if the mixture is too wet
+
+**Method**
+1. Chop the onion in a food processor. Mix the turkey, onion, garlic powder, onion powder, cumin, cilantro, salt, pepper and egg in a bowl, adding the panko only if the mixture is too wet.
+2. Heat a grill or a medium non-stick pan and coat it lightly with the spray. Form two 4-ounce patties.
+3. Cook about 5 minutes per side, until the patties reach an internal temperature of 160 °F.
+4. Insert the probe into the centre of a patty. **Pull at 160 °F (71 °C)** — the source's instruction, not a suggestion.
+5. Remove from the heat. Final serving temperature: **165 °F / 74 °C** — "let rest until reaching a temperature of 165 °F", which is how the source words the same rest the other sources describe.
+
+---
+
+## Temperature consensus
+
+Three of the six sources state both a pull figure and a served figure, and they agree on the
+same pair: pull at **160 °F (71 °C)**, rest, serve at **165 °F (74 °C)**. A fourth (Think
+Turkey) states the 165 °F figure at the grill, and the Swedish and Turkish cards state no
+number at all. The three-source gate is therefore met and the consensus is opened.
+
+| Source | Tradition | Pull | Served | Rest |
+|--------|-----------|------|--------|------|
+| Once Upon a Chef | American | 160 °F (71 °C) | 165 °F (74 °C) | 5 min |
+| Killing Thyme | American | 160 °F (71 °C) | 165 °F (74 °C) | 5 min |
+| Mayo Clinic Diet | American | 160 °F (71 °C) | 165 °F (74 °C) | a few minutes |
+| Think Turkey | Canadian | 165 °F (74 °C) at the grill | not stated | 10 min chilling before grilling only |
+| Ingelsta Kalkon | Swedish | not stated | not stated | none |
+| Çitra's Home Diary | Turkish | not stated | not stated | 30 min before shaping |
+
+The consensus is narrow in a way worth stating: all three numeric cards are American, and the
+Canadian agency takes the kofta straight to 165 °F instead. The Swedish and Turkish sources
+judge by colour and by time, which is what a charcoal grill gives you — the coals have no dial.
+The pair itself is the USDA ground-poultry figure reached by carryover rather than at the
+grate, and that is a cooking instruction, not a reduction of the safe temperature.
 
 ## What makes this method special
 
@@ -186,9 +251,10 @@ cut with almost no fat of its own, that is both the appeal and the problem: the 
 charred in two minutes while the centre is still cold, and the dripping juices that would have
 made a pan sauce are lost. The Turkish answer is to add fat back and to knead the mince into a
 protein network that holds it; the Canadian answer is to process onion and herbs into the mix
-so the water they carry keeps the kofta steaming from inside; the American answer is sausage.
-Over charcoal the infrared load is high and the cook works by distance and by turning; over a
-covered gas grill the same patty dries because the air, not the fire, does the cooking.
+so the water they carry keeps the kofta steaming from inside; the American answer is sausage,
+herbs and brine-holding crumbs. Over charcoal the infrared load is high and the cook works by
+distance and by turning; over a covered gas grill the same patty dries because the air, not
+the fire, does the cooking.
 
 ## Summary
 
@@ -196,30 +262,36 @@ Grilled, ground turkey becomes a firm, well-browned patty or kebab with a smoky 
 denser, drier crumb than the pan gives it. It suits the cut when something is done about the
 missing fat — sausage, minced fat, or an onion-and-herb paste — and punishes lean mince
 handled roughly and left on the bars. The cook gains char and loses the pan's forgiveness:
-there is no sauce to rescue an overcooked patty.
+there is no sauce to rescue an overcooked patty. Pulling at 71 °C and resting is the one thing
+all three numeric sources agree on.
 
 ## Collection status and search log
 
-- **Rebuilt 2026-12-06.** The previous leaf carried four recipes attributed to Nefis Yemek
+- **Rebuilt 2026-12-06, extended the same day.** The previous leaf carried four recipes attributed to Nefis Yemek
   Tarifleri, Tori Avey, Chefkoch.de and TASTE, with "fetched 2026-04-25" dates and a temperature
   line of 74 °C repeated after every recipe. The Turkish and South African pages were re-checked
-  today; the German page returns HTTP 403 to this sandbox and the TASTE recipe is for chicken
+  on 2026-12-06; the German page returns HTTP 403 to this sandbox and the TASTE recipe is for chicken
   patties with an explicit turkey substitution, which the source-selection rules exclude. The
   records are replaced rather than patched.
 - **Searched in-language (2026-12-06):** Turkish (`hindi köfte`, `ızgara hindi köfte`,
   `hindi kıyma kebabı`), Swedish (`grillad kalkonkebab`, `kalkonfärs grill`), Canadian and
-  American (`grilled turkey burger`, `turkey kofta`), Australian (`grilled turkey patties`).
+  American (`grilled turkey burger`, `turkey kofta`, `turkey burger 160 rest 165`), Australian
+  (`grilled turkey patties`).
 - **Fetched and read in full (HTTP 200, 2026-12-06):** onceuponachef.com/recipes/turkey-burgers.html,
   canadianturkey.ca/en/recipe/turkey-kofta-mezze-platter, ingelstakalkon.se/recept/grillad-kalkonkebab-med-baba-ganoush,
-  myhomediaryinturkey.blogspot.com (Tavuk / Hindi Köfte Kebabı).
-- **Examined and not used:** Turkish media outlets (yemek.com, lezzet.com.tr, nefisyemektarifleri)
-  publish *ızgara köfte* with beef or lamb and their turkey recipes are pan-fried or baked, so the
-  Turkish grilled-turkey record here is a named cook's blog; that is stated rather than passed off
-  as a media outlet. taste.com.au and BBC Food turkey burgers are pan-fried or oven-baked and are
-  collected in the sibling leaves.
+  myhomediaryinturkey.blogspot.com (Tavuk / Hindi Köfte Kebabı), killingthyme.net/tender-greek-turkey-burgers,
+  diet.mayoclinic.org/turkey-burgers.
+- **Examined and not used:** Carlsbad Cravings' turkey burger page carries a complete
+  grill/stove/oven/air-fryer method with the 160 → 165 pair, but its ingredient list could not be
+  read from the fetched page, so no recipe is written from it here. Turkish media outlets
+  (yemek.com, lezzet.com.tr, nefisyemektarifleri) publish *ızgara köfte* with beef or lamb and their
+  turkey recipes are pan-fried or baked, so the Turkish grilled-turkey record here is a named
+  cook's blog; that is stated rather than passed off as a media outlet. taste.com.au and BBC Food
+  turkey burgers are pan-fried or oven-baked and are collected in the sibling leaves.
 - **Culinary groups represented:** B (American, Canadian), C (Turkish), D (Swedish).
   **Group A is empty and its absence is not demonstrated**: no in-language Group A search was
-  made for this method in this pass, so the row is recorded as an open gap, not a wall.
-- **Numeric sources:** 2. **No `## Temperature consensus` is opened.**
+  made for this method in either pass, so the row is recorded as an open gap, not a wall.
+- **Numeric sources:** 4 (3 with a pull-and-served pair, 1 with the served figure only).
+  **`## Temperature consensus` is open** on the three pairs.
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (2 numeric sources).** Verified 2026-12-06.
+> ✅ **CONFORMS TO TOR — COLLECTION GATE MET (6 sources, 4 traditions), ANALYSIS GATE MET (3 pull-and-served pairs).** Verified 2026-12-06.

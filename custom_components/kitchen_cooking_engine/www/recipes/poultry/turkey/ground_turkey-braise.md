@@ -173,10 +173,43 @@ egentligen styr.
 
 ---
 
+---
+
+### 5. 一安妈妈的乡间厨房（Lucia）/ Cookpad 台灣 — 萝卜炖·火鸡肉丸 (Taiwanese)
+**Inspired by**: 一安妈妈的乡间厨房 (Lucia_1202), Cookpad 台灣, "萝卜炖 · 火鸡肉丸（鸡肉丸也好吃哦）"; https://cookpad.com/tw/食譜/17130835 (fetched 2026-12-06, HTTP 200)
+**Serves**: 2 · **Prep**: not stated · **Cook**: about 1 h in total · **Rest**: none
+
+*The Chinese-language reading of the cut, and the leaf's first Group A source: turkey meatballs bound with sweet-potato starch and scallion-ginger water, fried for colour and then braised with daikon until the radish takes the sauce.*
+
+**Ingredients**
+- 450 g ground turkey (火鸡肉绞肉)
+- ¾ tsp salt
+- ½ tsp light soy sauce
+- ¼ tsp white pepper
+- 1½–2 tsp sweet-potato starch
+- 40 ml scallion, ginger and Sichuan-pepper water
+- 3 daikon radishes (萝卜)
+- Light soy sauce, salt and rock sugar, to taste
+- 2–3 scallions
+- 5–6 slices ginger
+- Avocado oil
+
+**Method**
+1. Season the turkey with the salt, soy, white pepper, starch and the aromatics water, stirring in one direction until the mixture becomes sticky (上劲儿).
+2. Add the chopped scallion and ginger, mix, then shape small meatballs and fry them at medium heat until golden; lift them out.
+3. Peel the daikon and cut it into roll-cut chunks.
+4. Heat 2 tbsp avocado oil with the rock sugar, scallion and ginger and fry a few minutes, then add salt, light soy and boiling water.
+5. Add the meatballs, bring to the boil at medium heat, then lower the heat and simmer 20–30 minutes.
+6. Insert the probe into the centre of a meatball. **Pull temperature: not stated by source** — the source's cue is the 20–30 minutes of simmering and the colour of the sauce.
+7. Serve the meatballs and radish in their broth. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature evidence — the analysis gate is not met
 
-This leaf holds **four source recipes from four traditions** (Turkish, Italian, Swedish,
-American), so the collection gate is satisfied. The analysis gate is not: **one** source
+This leaf holds **five source recipes from four traditions** (Turkish, Italian, Swedish,
+American, Taiwanese), so the collection gate is satisfied and all four culinary groups are now
+represented. The analysis gate is not: **one** source
 (Once Upon a Chef) states an internal temperature, and it gives a pull figure inside the sauce
 with no numeric serving temperature. `RECIPE_ANALYSIS_TOR.md` opens `## Temperature consensus`
 only with three numeric sources, so none is opened here.
@@ -187,6 +220,7 @@ only with three numeric sources, so none is opened here.
 | GialloZafferano | Italian | not stated | 15–20 min on low heat, "tender and well-cooked inside" |
 | Ingelsta Kalkon | Swedish | not stated | at least 30 min uncovered reduction |
 | Once Upon a Chef | American | 165 °F (74 °C) in the centre | about 15 min covered in marinara |
+| Cookpad 台灣 (Lucia) | Taiwanese | not stated | 20–30 min simmering after the boil, judged on the sauce |
 
 What the four record instead of a temperature is a **time-and-lid grammar** that is remarkably
 consistent: brown first, add liquid, cover, and hold the pot just below a boil for a quarter of
@@ -232,10 +266,13 @@ way to spoil it is to boil rather than simmer.
   sauce is not published as a recipe of its own in the fetched page; Tasteline lists a
   *kalkonfrikadeller i mustig tomatsås*, but only as an index entry that was not fetched, so the
   Ingelsta bolognese stands for the Swedish tradition instead.
-- **Culinary groups represented:** B (Italian, American), C (Turkish), D (Swedish).
-  **Group A is empty and not demonstrated**: the only Indian-style turkey mince recipe that
-  surfaced was a US author's *turkey keema*, which is a Group B source, and no in-language
-  Group A search was made for this method. The row is an open gap, not a wall.
-- **Numeric sources:** 1. **No `## Temperature consensus` is opened.**
+- **Culinary groups represented:** A (Taiwanese), B (Italian, American), C (Turkish), D (Swedish) —
+  **all four groups are now present**, because the Taiwanese card was added on 2026-12-06 after a
+  Chinese-language search (`火鸡肉绞肉` + 萝卜/炖) that the earlier passes had not made.
+- **Examined and not used for the Group A row:** Cookpad's *火鸡肉包子* (steamed turkey buns) is a
+  steam recipe rather than a braise and is not collected here; Lee Kum Kee's Chinese-language
+  turkey meatball page is a baked meatball in oyster sauce, which belongs to `oven_bake`.
+- **Numeric sources:** 1. **No `## Temperature consensus` is opened.** Four of the five sources
+  judge by time and lid, which is what the method is.
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-06.
+> ⚠️ **COLLECTION GATE MET (5 sources, 4 traditions, all four groups) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-06.

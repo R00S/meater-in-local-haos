@@ -58,7 +58,7 @@ den tjockaste muskeldelen, aldrig i fettkappa eller ben.
 
 ### 1. Grillad älgbiff med rödvinssås (Swedish, Anders Johansson / Feeders)
 **Inspired by**: Anders Johansson, Feeders; https://feeders.se/2021/05/25/grillad-algbiff-med-fantastisk-rodvinssas (fetched 2026-12-05, HTTP 200)
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 10–15 min · **Rest**: 10 min (in foil)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: not stated by source — grilled over the coals to the core figure · **Rest**: time not stated, wrapped in foil immediately
 
 **Ingredients**
 - 600–800 g älgbiff (the source used moose calf), cut in 3–4 cm slices
@@ -177,10 +177,10 @@ den tjockaste muskeldelen, aldrig i fettkappa eller ben.
 
 ## Temperature evidence — the consensus gate is not met
 
-Five sources, five traditions, and **two of them are numeric** in the sense `RECIPE_ANALYSIS_TOR.md`
-uses: a bolded pull figure *and* a served figure. The pull figures are there; the served figures are
-not. Three numeric sources are the analysis gate, so `## Temperature consensus` stays closed and the
-figures that do exist are set out here instead.
+Five sources, five traditions. **Two of them give a pull figure** (Swedish 55 °C, American 54 °C) and
+**none of the five states a served figure**. The analysis gate wants three numeric sources that state
+both, so `## Temperature consensus` stays closed and the figures that do exist are set out here
+instead.
 
 | Source | Tradition (group) | Pull figure | Doneness convention | Served figure |
 |---|---|---|---|---|

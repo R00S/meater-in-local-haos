@@ -52,7 +52,7 @@ doneness:
   usda_safe: true
 improvement_potential: 1455
 cooking_methods_researched: 1
-quality_assessed: 2026-12-05
+quality_assessed: 2026-12-06
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
@@ -96,13 +96,15 @@ mitten av den tjockaste muskeldelen, aldrig i ben eller fettkappa.
 
 ### Grillad älgbiff med rödvinssås (Swedish, Anders Johansson / Feeders)
 **Source**: feeders.se; https://feeders.se/2021/05/25/grillad-algbiff-med-fantastisk-rodvinssas (fetched 2026-12-05) · **Serves** 4
-Moose calf backstrap cut in 3–4 cm slices, grilled 10–15 minutes and rested 10 in foil under a butter
-brush — the Swedish grill reading, and the cut's most common published form.
+Moose calf backstrap in 3–4 cm slices grilled over charcoal or gas to **55 °C** inside the author's own
+55–60 °C band, brushed with butter and wrapped in foil the moment it comes off — the Swedish grill
+reading, and the cut's most common published form. The source gives no grilling time, only the core.
 
 ### Älgfilé med spetskål och café de Paris-smör (Swedish, Foodfolder)
 **Source**: foodfolder.se; https://www.foodfolder.se/foodfolder/algfile-med-spetskal-och-cafe-de-paris-smor (fetched 2026-12-05) · **Serves** 4
-600 g moose fillet roasted 20–40 minutes with garlic and herbs and rested 10 — the oven version, where
-the fillet's leanness is answered with a compound butter rather than with time.
+600 g moose fillet seared and roasted at 100 °C to the source's own three cores — 52 °C rare, 57 °C
+medium, 65 °C well done — and rested 10 — the oven version, where the fillet's leanness is answered
+with a compound butter rather than with time. No roasting time is given, only the core.
 
 ### Elgbiff med bacon (Norwegian, MatPrat)
 **Source**: matprat.no; https://www.matprat.no/oppskrifter/gjester/elgbiff-med-bacon (fetched 2026-12-05) · **Serves** 4
@@ -214,8 +216,9 @@ unfinished leaves.*
    exists in the cut, once**: Gladkokken's Norwegian tenderloin card (oven roast) probes at 55 °C, rests
    ten minutes and states that it reaches **56 °C**, which is what it serves. That makes it the cut's
    only numeric source under the strict rule, so the oven-roast leaf needs **two more** sources that
-   state both figures, and the grill and pan-sear leaves need numeric sources at all — no in with two
-   is what the gate asks for. The German *Elchsteak* pages give times and oven settings but no core reading,
+   state both figures, and the grill and pan-sear leaves need a served figure on top of the pull they
+   already hold (two pulls and one pull respectively). The gate asks for three such sources per leaf.
+   The German *Elchsteak* pages give times and oven settings but no core reading,
    and the Swedish producer pages give a pull (53 °C at Swedish Wild) with a served range (56–58 °C)
    only for a 2 kg roast, which is the `moose_roast` cut.
 2. **Smoker — closed by evidence, not by neglect.** Four more smoked-moose recipes were read on
@@ -236,9 +239,28 @@ unfinished leaves.*
    belongs in a curing method of its own; it is the only source in the tree that cooks this cut by
    curing, and the leaf records it as the odd one out. No source for a separate curing method was
    found in this pass, and the tree has no `curing` slug, so it stays where the source itself puts it.
-6. **The smoker leaf's debt is not this cut's.** `moose_roast-smoker.md` is still a stub and the three
-   roast-shaped smoked sources logged in `moose_steak-smoker.md` (Bowhunter, Ontario OUT OF DOORS,
-   MatPrat's *røkt elgstek*) would fill it. That file is unrated and is the next session's work, not
-   this one's.
+### Handover to `moose_roast` — checked 2026-12-06
+
+This cut has been researched in four consecutive sessions. The list below is what the survey turned up
+that belongs to the **roast** cut and is therefore not filed here; it is written down so the next agent
+does not search it again for `moose_steak`.
+
+- **Smoked joints.** Bowhunter (125 → 135 °F), Ontario OUT OF DOORS (160 °F) and MatPrat's *røkt elgstek*
+  (65 °C) all smoke a whole joint. `moose_roast-smoker.md` is still a stub and these would fill it.
+- **The displaced plank card.** MatPrat's plank steak was replaced by Gladkokken's card in
+  `moose_steak-oven_roast.md` on 2026-12-06, because a second Norwegian source would have broken the
+  one-tradition-per-leaf rule and Gladkokken carried the served figure the cut was missing. The plank
+  recipe itself is unfiled and is a roast-shaped cook.
+- **Sous vide roasts.** feeders.se (*älgstek sous vide*, *tjälknöl på älg med sous vide*, both read
+  2026-12-06), hemmanytt.se, ekomatvin.se, matgleden.no and metsastysjakalastus.fi all publish moose
+  sous vide, and all of them cook *älgstek* / *hirvenpaisti* — the roast, not a steak.
+- **Stews.** Every moose braise found (North Wild Kitchen, NJFF, Tine, Godt, Det glade kjøkken,
+  semiswede, Kotiliesi, Alko) starts from *grytekjøtt*, *lapa*, *bog* or *kulmapaisti*.
+- **Ground moose.** Norma Precision's *moose Salisbury steak* (52 °C pulled, 54 °C served) is made from
+  500 g minced moose and belongs to the ground-moose file, which has its own leaves.
+
+Two searches were closed for **this** cut and should not be repeated: a third moose sous-vide source
+(three sessions, Swedish/Norwegian/Finnish/German/Russian/English, none exists — every further hit cooks
+a roast), and a moose source stating both a pull and a served figure (one found, Gladkokken; no second).
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

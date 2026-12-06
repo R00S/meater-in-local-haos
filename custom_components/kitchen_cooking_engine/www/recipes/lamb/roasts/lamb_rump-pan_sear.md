@@ -12,7 +12,7 @@ carryover_temp_c: 3
 -->
 # Lamb Rump × Pan Sear — Recipe Temperature Research
 
-⚠️ **STATUS: COLLECTION COMPLETE, ANALYSIS GATE NOT MET** — six source recipes from six traditions (DE, DK, JP, GB, SE, US), but only two of them state both a pull temperature and a served figure. The analysis gate needs three numeric sources before `## Temperature consensus` may be opened, so that section is deliberately absent; see `## Collection status and search log`.
+⚠️ **STATUS: COLLECTION COMPLETE, ANALYSIS GATE NOT MET** — six source recipes from six traditions (DE, DK, JP, GB, SE, US); **none of them states a served temperature** (the two core figures this leaf used to carry had the project's 3 °C carryover added to them, and that inference is removed). With 0 numeric sources the analysis gate cannot be met, so `## Temperature consensus` is deliberately absent; see `## Collection status and search log`.
 
 ## Cut profile
 
@@ -40,7 +40,7 @@ Lammrostbiff i panna är den snabbaste vägen till en knaprig kappa, men också 
 2. Insert the probe into the centre of the thickest piece from the tapered end, clear of the fat cap.
 3. Lay the thyme on the meat and finish it in a 120 °C oven for about 30 minutes.
 4. **Pull at 54–56 °C** (129–133 °F) for medium rare — the school's own figure; its table gives 58–60 °C for medium and advises against well done because the meat dries out.
-5. Rest about 2 minutes, then carve into tranches. If you are making the sauce, deglaze the pan with the red wine, reduce it and mount it with the cold butter. Final serving temperature: **56–59 °C / 133–138 °F** (medium rare to medium; carryover over the source's core figure, the only temperature it states).
+5. Rest about 2 minutes, then carve into tranches. If you are making the sauce, deglaze the pan with the red wine, reduce it and mount it with the cold butter. Final serving temperature: **not stated by source** — the Kochschule gives the 54–56 °C core figure and nothing after the rest.
 
 ---
 
@@ -103,7 +103,7 @@ Lammrostbiff i panna är den snabbaste vägen till en knaprig kappa, men också 
 3. Insert the probe into the centre of the thickest rump from the tapered end, running parallel to the grain and clear of the fat.
 4. Transfer the rumps to a roasting tin and roast at 180 °C / gas mark 4 for 6–8 minutes.
 5. **Pull at 55–60 °C** (131–140 °F). The source's own instruction: "If you have a temperature probe, check for an internal temperature of 55-60ºC then remove the rumps and set aside to rest."
-6. Rest 5 minutes, then slice against the grain. Final serving temperature: **58–63 °C / 136–145 °F** (medium; carryover over the source's probe reading, the only temperature it states).
+6. Rest 5 minutes, then slice against the grain. Final serving temperature: **not stated by source** — GBC Kitchen asks for 55–60 °C on the probe and states no served figure.
 
 ---
 
@@ -151,7 +151,7 @@ Lammrostbiff i panna är den snabbaste vägen till en knaprig kappa, men också 
 
 ## What makes this method special
 
-Pan-searing the rump is a fat-management method before it is a browning method. The cap is thick and covers one broad face, so the pan is used as a rendering surface: cold-pan starts (GBC Kitchen) and low-heat fat-side phases (Arla) both exist precisely to melt the fat out slowly, and only after that does the heat go up. That is why the pan-only recipes in this collection are written for thin pieces — a 20 mm Japanese steak cooked 2 + 2 minutes, a 450 g Danish culotte cooked 21 minutes in total — the Swedish national recipe puts a lid on the pan and finishes over low heat, and the thick German, British and American pieces are seared and then finished in a 120–180 °C oven, because a 4 cm block cannot conduct heat to its centre in the time the crust needs. The behaviour across the range is visible: at 54–56 °C the meat is springy and the fat has only just turned translucent; at 58–60 °C the fibres have firmed and the cap has rendered fully into the pan, which is the point at which both numeric sources stop. Browning also stops the surface drying, so a seared rump loses less weight in the oven than one that goes in raw, but the same crust keeps the probe from reading the true centre if it is pushed in from the seared face — hence the tapered-end insertion in every card above.
+Pan-searing the rump is a fat-management method before it is a browning method. The cap is thick and covers one broad face, so the pan is used as a rendering surface: cold-pan starts (GBC Kitchen) and low-heat fat-side phases (Arla) both exist precisely to melt the fat out slowly, and only after that does the heat go up. That is why the pan-only recipes in this collection are written for thin pieces — a 20 mm Japanese steak cooked 2 + 2 minutes, a 450 g Danish culotte cooked 21 minutes in total — the Swedish national recipe puts a lid on the pan and finishes over low heat, and the thick German, British and American pieces are seared and then finished in a 120–180 °C oven, because a 4 cm block cannot conduct heat to its centre in the time the crust needs. The behaviour across the range is visible: at 54–56 °C the meat is springy and the fat has only just turned translucent; at 58–60 °C the fibres have firmed and the cap has rendered fully into the pan, which is where both thermometer-carrying sources stop. Browning also stops the surface drying, so a seared rump loses less weight in the oven than one that goes in raw, but the same crust keeps the probe from reading the true centre if it is pushed in from the seared face — hence the tapered-end insertion in every card above.
 
 ## Summary
 
@@ -160,7 +160,7 @@ A pan gives the rump the one thing the oven cannot: a dark, crisp fat cap and a 
 ## Collection status and search log
 
 - **Sources**: 6 (German, Danish, Japanese, British, Swedish, American) — the 4–6 collection floor is met, and the Swedish and American cards were added on 2026-12-06.
-- **Numeric sources**: 2 of 6 (Marieneck, GBC Kitchen). **The three-numeric gate is still not met**, so `## Temperature consensus` is not opened and no `✅ CONFORMS TO TOR` marker is claimed. The two new cards state a pull figure but no served figure — Svenskt Kött's scale (57/65/75 °C) and Caro Jensen's range (55–60 °C medium rare) are both targets, not servings — so they add traditions without adding a numeric source.
+- **Numeric sources**: **0 of 6** after the 2026-12-06 re-read. Marieneck (54–56 °C) and GBC Kitchen (55–60 °C) state a core target only, and an earlier pass had turned those into served figures by adding the project's 3 °C carryover; that sum is removed from both recipe lines, as it was in the sous-vide leaf. Svenskt Kött's scale (57/65/75 °C) and Caro Jensen's range (55–60 °C medium rare) are targets too. With zero numeric sources `## Temperature consensus` stays closed and no `✅ CONFORMS TO TOR` marker is claimed.
 - **Culinary groups**: A (Japanese), B (German, British, American), D (Danish, Swedish). Group C absent — same identity reason as the oven-roast leaf: the traditions that do not separate a rump cut the leg whole or in slices.
 - **Search languages used**: German (Lammhüfte Rezept, Lammhüfte braten Kerntemperatur), Danish (lammeculotte pande, lammeculotte stegetid), Japanese (ラムランプ ステーキ 焼き方, ラムランプ フライパン), English (lamb rump pan sear, pan-fried lamb rump temperature, seared lamb rump internal temperature), Swedish (lammrostbiff panna, lammrostbiff stek i panna innertemperatur), Turkish (kuzu külbastı tava). Re-run and extended 2026-12-06.
 - **Fetched and read in full (HTTP 200, 2026-12-06)**: svensktkott.se/recept/helstekt-lammrostbiff-med-potatisgratang, foodtalkdaily.com/recipes/meat/lamb/lamb-rump-roast-44728474. **Examined and not used:** coop.se's two lammrostbiff cards and recept.se's (both sear then oven to 58 °C, but neither states a served figure and the tradition is already held by Svenskt Kött); rosannaetc.com and bunnyeatsdesign.com (blog cards at 55 °C and time-based, same British-tradition slot already occupied).
