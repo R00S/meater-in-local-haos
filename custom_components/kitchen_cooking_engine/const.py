@@ -1,11 +1,11 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.9.0 - A rate limit is a window, not a hiccup: the AI call now waits
-as long as the provider asks (up to 60 s) before handing over to the backup agent, so a
-free tier's minute quota is survivable. This line also carries the cook-first recipe
-prompt - no mode ids in the steps, no component invented to fill an appliance, a cook's
-rules block (cue, why, rest band) in the detail prompt - and the machine-free prose check
+Last Change: v0.10.9.1 - An agent that answers with an empty [] has failed, not answered: the
+parser now rides along as a validator, so the backup agent is asked instead of the cook seeing
+an error. Still in this line: the AI call waits as long as the provider asks (up to 60 s)
+before handing over, the recipe is written for a cook first and the appliances second, and a
+step that reads like a control-panel display is rejected
 """
 
 DOMAIN = "kitchen_cooking_engine"

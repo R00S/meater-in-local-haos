@@ -26,7 +26,7 @@ import re
 import time
 from dataclasses import dataclass, field
 from enum import Enum
-from typing import List, Optional, Set, Dict, Any
+from typing import Callable, List, Optional, Set, Dict, Any
 
 from homeassistant.core import HomeAssistant
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
@@ -343,9 +343,24 @@ class AIRecipeBuilder:
         # Call OpenAI via conversation integration
         try:
             self._set_status("")  # clear any stale status from a previous call
-            response = await self._call_openai(prompt, language)
+            parsed_suggestions: Dict[str, Any] = {}
+
+            def _accepts(text: str) -> bool:
+                """A reachable agent that sends [] has not answered the question."""
+                try:
+                    parsed_suggestions["value"] = self._parse_suggestions(text)
+                except Exception as parse_error:
+                    _LOGGER.warning(
+                        "AI answered without usable suggestions: %s", parse_error
+                    )
+                    return False
+                return bool(parsed_suggestions["value"])
+
+            response = await self._call_openai(prompt, language, validator=_accepts)
             self._set_status("✅ Response received — parsing recipes...")
-            suggestions = self._parse_suggestions(response)
+            suggestions = parsed_suggestions.get("value")
+            if suggestions is None:
+                suggestions = self._parse_suggestions(response)
             # A whole entry that is one of the cook's labels gets the cook's own
             # spelling back ("potatis" -> "Potatis"); nothing else is rewritten.
             labels = locked_labels(ingredients)
@@ -431,11 +446,28 @@ class AIRecipeBuilder:
         # Call OpenAI
         try:
             self._set_status("")  # clear any stale status from a previous call
-            response = await self._call_openai(prompt, language)
+            parsed_detail: Dict[str, Any] = {}
+
+            def _accepts_detail(text: str) -> bool:
+                """A truncated or malformed recipe is not a recipe; ask the backup."""
+                try:
+                    parsed_detail["value"] = self._parse_recipe_detail(
+                        text, suggestion, normalize_cut_context(cut_context)
+                    )
+                except Exception as parse_error:
+                    _LOGGER.warning(
+                        "AI answered without a usable recipe detail: %s", parse_error
+                    )
+                    return False
+                return True
+
+            response = await self._call_openai(prompt, language, validator=_accepts_detail)
             self._set_status("✅ Recipe details received — processing...")
-            detail = self._parse_recipe_detail(
-                response, suggestion, normalize_cut_context(cut_context)
-            )
+            detail = parsed_detail.get("value")
+            if detail is None:
+                detail = self._parse_recipe_detail(
+                    response, suggestion, normalize_cut_context(cut_context)
+                )
             detail = self._settle_labels(detail, labels)
             problems = self._recipe_problems(
                 detail,
@@ -1361,7 +1393,12 @@ temperature fields numeric. Translate only human-facing strings, including phase
         except json.JSONDecodeError:
             return text  # not valid JSON; let the caller handle the error
 
-    async def _call_openai(self, prompt: str, language: str) -> str:
+    async def _call_openai(
+        self,
+        prompt: str,
+        language: str,
+        validator: Optional[Callable[[str], bool]] = None,
+    ) -> str:
         """Call the AI agent via Home Assistant conversation integration.
 
         Retries automatically on transient service errors (503 / 429 / 524 /
@@ -1381,6 +1418,11 @@ temperature fields numeric. Translate only human-facing strings, including phase
         Args:
             prompt: The prompt to send
             language: Home Assistant language code for the conversation agent
+            validator: Optional check on the answer itself. An agent that is
+                reachable and answers - but answers with something the caller
+                cannot use, such as an empty ``[]`` instead of four recipes -
+                has failed as surely as one that throws. Without this the first
+                usable-looking text wins and the backup is never asked.
 
         Returns:
             AI response text
@@ -1611,6 +1653,26 @@ temperature fields numeric. Translate only human-facing strings, including phase
                     )
                     await asyncio.sleep(wait)
                     continue
+
+                if validator is not None:
+                    try:
+                        usable = validator(response_text)
+                    except Exception as ex:  # a validator must never mask the call
+                        _LOGGER.warning("Answer validator raised: %s", ex)
+                        usable = False
+                    if not usable:
+                        _LOGGER.error(
+                            "AI agent '%s' answered in a form the caller cannot use "
+                            "(first 300 chars: %r) - trying the next agent",
+                            agent_id, response_text[:300],
+                        )
+                        self._set_status(
+                            "⚠️ AI answered in the wrong format — trying the backup agent..."
+                        )
+                        last_exception = ValueError(
+                            f"AI agent '{agent_id}' answered in an unusable format"
+                        )
+                        break  # exit inner retry loop -> try backup agent
 
                 _LOGGER.info(
                     "Received response of length %d from agent '%s'",

@@ -109,11 +109,14 @@ class ParserSignatureTests(unittest.TestCase):
             'cut_context: Optional[Dict[str, Any]] = None,\n    ) -> AIRecipeDetail:',
             builder,
         )
+        # The call site moved inside the answer validator (an unusable answer now
+        # sends the request to the backup agent), so the check is on the arguments
+        # it passes, not on the indentation of the day.
         self.assertIn(
-            "self._parse_recipe_detail(\n"
-            "                response, suggestion, normalize_cut_context(cut_context)\n"
-            "            )",
-            builder,
+            "response, suggestion, normalize_cut_context(cut_context)", builder
+        )
+        self.assertIn(
+            "text, suggestion, normalize_cut_context(cut_context)", builder
         )
 
 

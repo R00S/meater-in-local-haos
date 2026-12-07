@@ -1,30 +1,11 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.9.0 - A rate limit is a window, not a hiccup: the AI call now waits
-as long as the provider asks (up to 60 s) before handing over to the backup agent, so a
-free tier's minute quota is survivable. This line also carries the cook-first recipe
-prompt - no mode ids in the steps, no component invented to fill an appliance, a cook's
-rules block (cue, why, rest band) in the detail prompt - and the machine-free prose check
-
-A HACS-compatible integration that provides guided cooking functionality
-for Home Assistant, working with any temperature sensor.
-
-This integration provides:
-- Protein, cut, and doneness selection
-- Target temperature recommendations from USDA/professional culinary sources
-- Cooking method selection (kitchen-focused: oven, stovetop, air fryer, etc.)
-- Cooking session management with progress tracking
-- Dynamic ETA calculation based on temperature rise rate
-- Comprehensive notifications (approaching, 5-min warning, goal reached, rest complete)
-- Rest time recommendations with carryover cooking estimation
-- Battery level monitoring (for MEATER probes)
-- Sidebar panel for easy cooking setup and monitoring
-- External API for 3rd party integrations and automations
-- Phase 3.1: Multi-appliance support with feature-based recipe matching
-- Phase 1 GUI Redesign: Welcome screen with appliance selector and path-based navigation
-- Phase 2 GUI Redesign: MEATER path with integrated cooking interface
-- Phase 6 GUI Redesign: AI Recipe Builder with 3-step flow (ingredients → style → suggestions)
+Last Change: v0.10.9.1 - An agent that answers with an empty [] has failed, not answered: the
+parser now rides along as a validator, so the backup agent is asked instead of the cook seeing
+an error. Still in this line: the AI call waits as long as the provider asks (up to 60 s)
+before handing over, the recipe is written for a cook first and the appliances second, and a
+step that reads like a control-panel display is rejected
 """
 
 from __future__ import annotations
@@ -192,7 +173,7 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.10.9.0"
+__version__ = "0.10.9.1"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"
