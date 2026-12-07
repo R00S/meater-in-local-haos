@@ -32,6 +32,12 @@ from homeassistant.components import conversation
 
 from .ai_cut_context import allowed_method, cut_context_directive, cut_target_band, normalize_cut_context
 from .ai_method_digest import method_digest_directive
+from .ai_appliance_context import (
+    appliance_display_name,
+    compulsory_appliance_rule,
+    equipment_block,
+    primary_appliance_rule,
+)
 from .ai_prompt_context import cuisine_focus_lines, ingredient_note_lines
 from .ai_prompt_context import cuisine_focus_lines
 from .temperature_units import celsius_to_fahrenheit
@@ -261,6 +267,7 @@ class AIRecipeBuilder:
         dish_seed: Optional[str] = None,
         ingredient_notes: Optional[List[Dict[str, Any]]] = None,
         cut_context: Optional[Dict[str, Any]] = None,
+        compulsory_appliance_ids: Optional[List[str]] = None,
     ) -> List[AIRecipeSuggestion]:
         """Generate 4 recipe suggestions from AI.
         
@@ -309,6 +316,7 @@ class AIRecipeBuilder:
             dish_seed=dish_seed,
             ingredient_notes=ingredient_notes,
             cut_context=normalize_cut_context(cut_context),
+            compulsory_appliance_ids=compulsory_appliance_ids or [],
         )
         
         # Call OpenAI via conversation integration
@@ -345,6 +353,7 @@ class AIRecipeBuilder:
         language: str = "en",
         measurement_system: str = "us",
         cut_context: Optional[Dict[str, Any]] = None,
+        compulsory_appliance_ids: Optional[List[str]] = None,
     ) -> Optional[AIRecipeDetail]:
         """Get detailed recipe for a suggestion.
         
@@ -383,6 +392,7 @@ class AIRecipeBuilder:
             language=language,
             measurement_system=measurement_system,
             cut_context=normalize_cut_context(cut_context),
+            compulsory_appliance_ids=compulsory_appliance_ids or [],
         )
         
         # Call OpenAI
@@ -500,22 +510,35 @@ class AIRecipeBuilder:
         for appliance in appliances:
             # Build feature details including modification notes
             feature_details = {}
-            for fname in appliance.features.keys():
+            for fname, feature in appliance.features.items():
                 ftype = appliance.get_feature_type(fname)
                 fnotes = appliance.get_feature_notes(fname)
-                detail = {"type": ftype.value if ftype else "standard"}
+                # The mode's own data goes with it: the model cannot keep a phase
+                # inside a mode whose range it has never been told.
+                detail = {
+                    "type": ftype.value if ftype else "standard",
+                    "display_name": getattr(feature, "display_name", fname) or fname,
+                    "description": getattr(feature, "description", "") or "",
+                    "supports_probe": bool(getattr(feature, "supports_probe", False)),
+                }
+                span = getattr(feature, "temperature_range_c", None)
+                if isinstance(span, (list, tuple)) and len(span) == 2:
+                    detail["temperature_range_c"] = [int(span[0]), int(span[1])]
                 if fnotes:
                     detail["notes"] = fnotes
                 feature_details[fname] = detail
             
-            info["appliances"].append({
+            entry = {
                 "appliance_id": appliance.appliance_id,
                 "name": appliance.name,
                 "brand": appliance.brand,
                 "model": appliance.model,
                 "features": list(appliance.features.keys()),
                 "feature_details": feature_details,
-            })
+            }
+            # An entry without brand and model still has a name; the prompt uses it.
+            entry["display_name"] = appliance_display_name(entry)
+            info["appliances"].append(entry)
             info["features"].update(appliance.features.keys())
         
         return info
@@ -540,6 +563,7 @@ class AIRecipeBuilder:
         dish_seed: Optional[str] = None,
         ingredient_notes: Optional[List[Dict[str, Any]]] = None,
         cut_context: Optional[Dict[str, Any]] = None,
+        compulsory_appliance_ids: Optional[List[str]] = None,
     ) -> str:
         """Build prompt for recipe suggestions.
         
@@ -558,10 +582,10 @@ class AIRecipeBuilder:
         Returns:
             Formatted prompt for OpenAI
         """
-        appliance_list = ", ".join([
-            f"{a['brand']} {a['model']}" 
-            for a in appliance_info["appliances"]
-        ]) if appliance_info["appliances"] else "standard kitchen equipment"
+        appliance_list = (
+            equipment_block(appliance_info, main_appliance_id)
+            or "standard kitchen equipment"
+        )
         
         feature_list = ", ".join(sorted(appliance_info["features"]))
         
@@ -597,17 +621,22 @@ class AIRecipeBuilder:
                     main_appliance_id,
                 )
             else:
-                main_name = f"{main_appliance['brand']} {main_appliance['model']}"
+                main_name = appliance_display_name(main_appliance)
                 # Pseudo-ingredient: placed right in the ingredients line so the AI
                 # treats the appliance programs as a required item (proven effective)
-                primary_appliance_ingredient = f"use {main_name} cooking programs"
-                primary_appliance_directive = (
-                    f"\nCRITICAL RULE — PRIMARY APPLIANCE:\n"
-                    f"The user has specifically selected the {main_name} as their primary cooking appliance. "
-                    f"ALL 4 recipes MUST be designed to be cooked primarily using this appliance. "
-                    f"Exploit its unique cooking modes, programs, and features. "
-                    f"Do NOT suggest recipes that require a different primary appliance."
+                if main_name:
+                    primary_appliance_ingredient = f"use {main_name} cooking programs"
+                primary_appliance_directive = primary_appliance_rule(
+                    appliance_info, main_appliance_id
+                ) + compulsory_appliance_rule(
+                    appliance_info, compulsory_appliance_ids
                 )
+                if primary_appliance_directive and main_name:
+                    primary_appliance_directive += (
+                        f"\nALL 4 recipes MUST be designed to be cooked primarily using "
+                        f"the {main_name}. Do NOT suggest recipes that require a "
+                        "different primary appliance."
+                    )
         
         restrictions = (
             f"\nDietary restrictions: {', '.join(dietary_restrictions)}"
@@ -840,6 +869,7 @@ Make the recipes diverse in cooking methods, flavors, and cuisines.
         language: str = "en",
         measurement_system: str = "us",
         cut_context: Optional[Dict[str, Any]] = None,
+        compulsory_appliance_ids: Optional[List[str]] = None,
     ) -> str:
         """Build prompt for detailed recipe.
         
@@ -857,10 +887,10 @@ Make the recipes diverse in cooking methods, flavors, and cuisines.
         Returns:
             Formatted prompt for detailed recipe
         """
-        appliance_list = ", ".join([
-            f"{a['brand']} {a['model']}" 
-            for a in appliance_info["appliances"]
-        ]) if appliance_info["appliances"] else "standard kitchen equipment"
+        appliance_list = (
+            equipment_block(appliance_info, main_appliance_id)
+            or "standard kitchen equipment"
+        )
         
         # Build modification notes section for AI context
         mod_notes_lines = []
@@ -882,20 +912,9 @@ Make the recipes diverse in cooking methods, flavors, and cuisines.
         )
 
         # Build primary appliance directive (same logic as _build_suggestion_prompt)
-        primary_appliance_directive = ""
-        if main_appliance_id and appliance_info and appliance_info.get("appliances"):
-            main_appliance = next(
-                (a for a in appliance_info["appliances"] if a.get("appliance_id") == main_appliance_id),
-                None,
-            )
-            if main_appliance:
-                main_name = f"{main_appliance['brand']} {main_appliance['model']}"
-                primary_appliance_directive = (
-                    f"\nCRITICAL RULE — PRIMARY APPLIANCE:\n"
-                    f"This recipe MUST use the {main_name} as the primary cooking appliance. "
-                    f"Exploit its unique cooking modes, programs, and features in the instructions and phases. "
-                    f"Do NOT describe steps that require a different primary appliance."
-                )
+        primary_appliance_directive = primary_appliance_rule(
+            appliance_info, main_appliance_id
+        ) + compulsory_appliance_rule(appliance_info, compulsory_appliance_ids)
 
         # Phase 7: Language and measurement system directives for AI
         language_directive = self._build_language_directive(language, measurement_system)

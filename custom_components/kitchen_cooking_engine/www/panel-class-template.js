@@ -8211,8 +8211,13 @@ class KitchenCookingPanel extends LitElement {
     this.requestUpdate();
 
     try {
-      // Get appliance IDs (main + selected secondaries)
-      const applianceIds = [this._selectedAppliance.id, ...this._selectedSecondaryAppliances];
+      // Get appliance IDs (main + selected secondaries, each id once)
+      const applianceIds = [
+        ...new Set([
+          ...(this._selectedAppliance ? [this._selectedAppliance.id] : []),
+          ...(this._selectedSecondaryAppliances || []),
+        ]),
+      ];
 
       // Phase 8a: extract ingredient names + compulsory list.
       // The AI is sent the name the user actually sees, not the English
@@ -8230,6 +8235,7 @@ class KitchenCookingPanel extends LitElement {
         cooking_style: this._selectedCookingStyle,
         appliance_ids: applianceIds,
         main_appliance_id: this._selectedAppliance.id,
+        compulsory_appliance_ids: this._compulsoryApplianceIds(),
         servings: this._aiPortions || 4,
         complexity: this._aiComplexity || 3,
         language: this._language || 'en',
@@ -8385,7 +8391,16 @@ class KitchenCookingPanel extends LitElement {
           cuisine_type: fullRecipe.cuisine_type,
           required_appliances: fullRecipe.required_appliances || []
         },
-        appliance_ids: this._selectedAppliance ? [this._selectedAppliance.id] : [],
+        // Secondaries are equipment the cook has to hand for a step, not the
+        // appliance the recipe is built around, and the detail step needs them
+        // just as the suggestion step did.
+        appliance_ids: [
+          ...new Set([
+            ...(this._selectedAppliance ? [this._selectedAppliance.id] : []),
+            ...(this._selectedSecondaryAppliances || []),
+          ]),
+        ],
+        compulsory_appliance_ids: this._compulsoryApplianceIds(),
         cut_context: this._buildCutContext(),
         main_appliance_id: this._selectedAppliance ? this._selectedAppliance.id : null,
         cooking_style: this._selectedCookingStyle || 'quick_and_easy',
@@ -8684,7 +8699,16 @@ class KitchenCookingPanel extends LitElement {
           cuisine_type: recipe.cuisine_type,
           required_appliances: recipe.required_appliances || []
         },
-        appliance_ids: this._selectedAppliance ? [this._selectedAppliance.id] : [],
+        // Secondaries are equipment the cook has to hand for a step, not the
+        // appliance the recipe is built around, and the detail step needs them
+        // just as the suggestion step did.
+        appliance_ids: [
+          ...new Set([
+            ...(this._selectedAppliance ? [this._selectedAppliance.id] : []),
+            ...(this._selectedSecondaryAppliances || []),
+          ]),
+        ],
+        compulsory_appliance_ids: this._compulsoryApplianceIds(),
         cut_context: this._buildCutContext(),
         main_appliance_id: this._selectedAppliance ? this._selectedAppliance.id : null,
         cooking_style: this._selectedCookingStyle || 'quick_and_easy',
@@ -9183,6 +9207,21 @@ class KitchenCookingPanel extends LitElement {
    * Phase 6: Start AI Recipe Creation
    * Opens ingredient selection for AI recipe generation
    */
+  /**
+   * Appliances the cook starred in the ingredient list. The wizard seeds a
+   * "use <name> programs" chip for the selected appliance; starring that chip is
+   * the cook saying every suggestion must use it, so the id is sent as compulsory.
+   */
+  _compulsoryApplianceIds() {
+    const main = this._selectedAppliance;
+    if (!main || !main.id || !main.name) return [];
+    const chip = `use ${main.name} programs`.toLowerCase();
+    const starred = (this._selectedIngredients || []).some(
+      item => item && item.compulsory && String(item.name || '').toLowerCase() === chip
+    );
+    return starred ? [main.id] : [];
+  }
+
   async _startAIRecipeCreation() {
     this._currentPath = 'ai_recipe_builder';
     this._selectedIngredients = [];

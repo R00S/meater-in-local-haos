@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.8.7 - The AI wizard finds the cut its ingredients name instead of leaving the reader to search the list
+Last Change: v0.10.8.8 - The selected appliance's own modes and ranges reach the AI prompts, with primary, compulsory and secondary rules
 """
 
 DOMAIN = "kitchen_cooking_engine"
@@ -17,7 +17,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "154784b938"
+PANEL_VERSION = "c06e06d910"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"
