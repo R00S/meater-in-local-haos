@@ -22,6 +22,8 @@ from __future__ import annotations
 import asyncio
 import logging
 import random
+import re
+import time
 from dataclasses import dataclass, field
 from enum import Enum
 from typing import List, Optional, Set, Dict, Any
@@ -30,14 +32,24 @@ from homeassistant.core import HomeAssistant
 from homeassistant.helpers.aiohttp_client import async_get_clientsession
 from homeassistant.components import conversation
 
+from .ai_cut_catalogue import catalogue_cuts, surface_problems, technique_directive
 from .ai_cut_context import allowed_method, cut_context_directive, cut_target_band, normalize_cut_context
 from .ai_method_digest import method_digest_directive
 from .ai_appliance_context import (
     appliance_display_name,
     compulsory_appliance_rule,
     equipment_block,
+    machine_prose_problems,
     parallel_appliances_rule,
+    phase_problems,
     primary_appliance_rule,
+    repair_directive,
+)
+from .ai_ingredient_labels import (
+    absent_labels,
+    ingredient_label_directive,
+    locked_labels,
+    restore_labels,
 )
 from .ai_prompt_context import cuisine_focus_lines, ingredient_note_lines
 from .ai_prompt_context import cuisine_focus_lines
@@ -297,6 +309,13 @@ class AIRecipeBuilder:
         # Get appliance info
         appliance_info = await self._get_appliance_info(appliance_ids)
         
+        # The catalogue's own technique for every cut the cook named, not only
+        # the protein: a side dish has a cut file of its own, and that file is
+        # what says how it is cooked.
+        named_cuts = catalogue_cuts(
+            ingredients, normalize_cut_context(cut_context), language
+        )
+
         # Build the prompt for AI
         prompt = self._build_suggestion_prompt(
             ingredients=ingredients,
@@ -318,6 +337,7 @@ class AIRecipeBuilder:
             ingredient_notes=ingredient_notes,
             cut_context=normalize_cut_context(cut_context),
             compulsory_appliance_ids=compulsory_appliance_ids or [],
+            named_cuts=named_cuts,
         )
         
         # Call OpenAI via conversation integration
@@ -326,6 +346,13 @@ class AIRecipeBuilder:
             response = await self._call_openai(prompt, language)
             self._set_status("✅ Response received — parsing recipes...")
             suggestions = self._parse_suggestions(response)
+            # A whole entry that is one of the cook's labels gets the cook's own
+            # spelling back ("potatis" -> "Potatis"); nothing else is rewritten.
+            labels = locked_labels(ingredients)
+            for suggestion in suggestions:
+                suggestion.main_ingredients = restore_labels(
+                    suggestion.main_ingredients, labels
+                )
             
             if not suggestions:
                 _LOGGER.warning("No suggestions parsed from AI response")
@@ -380,6 +407,10 @@ class AIRecipeBuilder:
         
         # Get appliance info
         appliance_info = await self._get_appliance_info(appliance_ids)
+        labels = locked_labels(user_ingredients or suggestion.main_ingredients)
+        named_cuts = catalogue_cuts(
+            labels, normalize_cut_context(cut_context), language
+        )
         
         # Build prompt for detailed recipe
         prompt = self._build_detail_prompt(
@@ -394,6 +425,7 @@ class AIRecipeBuilder:
             measurement_system=measurement_system,
             cut_context=normalize_cut_context(cut_context),
             compulsory_appliance_ids=compulsory_appliance_ids or [],
+            named_cuts=named_cuts,
         )
         
         # Call OpenAI
@@ -404,6 +436,45 @@ class AIRecipeBuilder:
             detail = self._parse_recipe_detail(
                 response, suggestion, normalize_cut_context(cut_context)
             )
+            detail = self._settle_labels(detail, labels)
+            problems = self._recipe_problems(
+                detail,
+                appliance_info,
+                main_appliance_id,
+                labels,
+                suggestion.cook_time_minutes,
+                named_cuts,
+            )
+            if problems:
+                # One corrective round, not a loop: the answer is measured against
+                # the appliances and the labels the request actually carried.
+                _LOGGER.warning(
+                    "AI recipe did not fit the request (%s); asking once more",
+                    "; ".join(problems),
+                )
+                repaired = await self._call_openai(
+                    prompt + repair_directive(problems), language
+                )
+                candidate = self._parse_recipe_detail(
+                    repaired, suggestion, normalize_cut_context(cut_context)
+                )
+                candidate = self._settle_labels(candidate, labels)
+                remaining = self._recipe_problems(
+                    candidate,
+                    appliance_info,
+                    main_appliance_id,
+                    labels,
+                    suggestion.cook_time_minutes,
+                    named_cuts,
+                )
+                if len(remaining) <= len(problems):
+                    detail = candidate
+                    problems = remaining
+                if problems:
+                    _LOGGER.warning(
+                        "AI recipe still does not fit the request: %s",
+                        "; ".join(problems),
+                    )
             
             # Cache the detail
             self._session_recipes[suggestion_id] = detail
@@ -565,6 +636,7 @@ class AIRecipeBuilder:
         ingredient_notes: Optional[List[Dict[str, Any]]] = None,
         cut_context: Optional[Dict[str, Any]] = None,
         compulsory_appliance_ids: Optional[List[str]] = None,
+        named_cuts: Optional[List[Dict[str, Any]]] = None,
     ) -> str:
         """Build prompt for recipe suggestions.
         
@@ -603,41 +675,26 @@ class AIRecipeBuilder:
                 + "\n".join(mod_notes_lines)
             )
 
-        # Build primary appliance directive when user has selected a specific appliance
-        primary_appliance_directive = ""
-        # Pseudo-ingredient injected into the "Available ingredients" line so the AI
-        # treats using that appliance's programs as a hard requirement — this mirrors
-        # the user-confirmed workaround of manually adding "use ninja combi programs"
-        # as an ingredient in the UI.
-        primary_appliance_ingredient = ""
+        # The appliance rules. No pseudo-ingredient goes into the food list: an
+        # appliance is equipment, and a made-up "use X programs" item pushed the
+        # cook's own ingredients aside — it read as a foreign-language ingredient in
+        # a Swedish request and forced every component into the primary (a roast
+        # potato ended up in a pressure cooker with a combi oven on the counter).
         if main_appliance_id and appliance_info and appliance_info.get("appliances"):
-            main_appliance = next(
-                (a for a in appliance_info["appliances"] if a.get("appliance_id") == main_appliance_id),
-                None,
-            )
-            if main_appliance is None:
+            if not any(
+                a.get("appliance_id") == main_appliance_id
+                for a in appliance_info["appliances"]
+            ):
                 _LOGGER.warning(
                     "main_appliance_id '%s' not found in appliance_info; "
                     "skipping primary appliance directive",
                     main_appliance_id,
                 )
-            else:
-                main_name = appliance_display_name(main_appliance)
-                # Pseudo-ingredient: placed right in the ingredients line so the AI
-                # treats the appliance programs as a required item (proven effective)
-                if main_name:
-                    primary_appliance_ingredient = f"use {main_name} cooking programs"
-                primary_appliance_directive = primary_appliance_rule(
-                    appliance_info, main_appliance_id
-                ) + parallel_appliances_rule(appliance_info) + compulsory_appliance_rule(
-                    appliance_info, compulsory_appliance_ids
-                )
-                if primary_appliance_directive and main_name:
-                    primary_appliance_directive += (
-                        f"\nALL 4 recipes MUST be designed to be cooked primarily using "
-                        f"the {main_name}. Do NOT suggest recipes that require a "
-                        "different primary appliance."
-                    )
+        primary_appliance_directive = primary_appliance_rule(
+            appliance_info, main_appliance_id
+        ) + parallel_appliances_rule(appliance_info) + compulsory_appliance_rule(
+            appliance_info, compulsory_appliance_ids
+        )
         
         restrictions = (
             f"\nDietary restrictions: {', '.join(dietary_restrictions)}"
@@ -766,14 +823,12 @@ class AIRecipeBuilder:
                 f"available on the shelf — the app will generate a shopping list automatically."
             )
 
-        # Build the ingredients line, injecting the primary appliance pseudo-ingredient
-        # first so the AI sees it as a hard requirement alongside the food ingredients.
-        all_ingredients = list(ingredients)
-        if primary_appliance_ingredient:
-            all_ingredients.insert(0, primary_appliance_ingredient)
-
         # Phase 7: Language and measurement system directives for AI
         language_directive = self._build_language_directive(language, measurement_system)
+
+        # The cook's own labels, locked: the model may not translate them into
+        # another language or swap one spice for another.
+        ingredient_labels = ingredient_label_directive(ingredients, language)
 
         # A1/A5/A7: the cut's own slice pins the suggestions to the cut — the
         # cut's name in the user's language, the probe band its file owns and
@@ -781,10 +836,11 @@ class AIRecipeBuilder:
         # prompt has carried this since v0.10.6.3; the suggestion list did not,
         # so four generic dishes could answer a request that named one cut.
         cut_directive = cut_context_directive(cut_context, language)
+        cut_directive += technique_directive(named_cuts)
 
         prompt = f"""You are a professional chef creating recipes for a home kitchen.
 {primary_appliance_directive}{language_directive}{cut_directive}{compulsory_directive}{mode_directive}
-Available ingredients: {', '.join(all_ingredients)}
+Available ingredients: {', '.join(ingredients)}{ingredient_labels}
 Also assume basic staples are available: cooking oil, butter, salt, black pepper, sugar, vinegar.
 Cooking style: {cooking_style.replace('_', ' ')}
 Servings: {servings}
@@ -833,7 +889,9 @@ Keep schema-controlled values as stable English IDs regardless of recipe languag
 - "difficulty" MUST be one of "easy", "medium", or "hard".
 - "recipe_origin" MUST be "known" or "original".
 - "cuisine_type", "required_appliances", and appliance IDs MUST use canonical IDs.
-Only human-facing values such as name, description, and ingredient names are translated.
+Only human-facing values such as name, description and the names of ingredients you
+add yourself are written in the recipe language. "main_ingredients" copies the cook's
+own labels exactly as the rule above requires — it never translates them.
 
 Format your response as a JSON array with exactly 4 recipes:
 [
@@ -871,6 +929,7 @@ Make the recipes diverse in cooking methods, flavors, and cuisines.
         measurement_system: str = "us",
         cut_context: Optional[Dict[str, Any]] = None,
         compulsory_appliance_ids: Optional[List[str]] = None,
+        named_cuts: Optional[List[Dict[str, Any]]] = None,
     ) -> str:
         """Build prompt for detailed recipe.
         
@@ -925,8 +984,13 @@ Make the recipes diverse in cooking methods, flavors, and cuisines.
         cut_directive = cut_context_directive(cut_context, language)
         if cut_directive:
             cut_directive += method_digest_directive(cut_context)
+        cut_directive += technique_directive(named_cuts)
+        # The cook's labels are locked here too: the suggestion's words are already
+        # the cook's, and translating them a second time is how "kryddpeppar" came
+        # back as "allkrydda".
+        ingredient_labels = ingredient_label_directive(resolved_ingredients, language)
         prompt = f"""You are a professional chef. Please provide the complete, detailed recipe for:
-{primary_appliance_directive}{language_directive}{cut_directive}
+{primary_appliance_directive}{language_directive}{cut_directive}{ingredient_labels}
 Recipe Name: {suggestion.name}
 Description: {suggestion.description}
 Main Ingredients: {', '.join(suggestion.main_ingredients)}
@@ -952,16 +1016,26 @@ in its pre-prepped form by the user (e.g. 'pre-soaked rice noodles' means no soa
 'rice noodles' means soaking time IS included). Never hide prep time by assuming it was already done.
 Reflect any such steps explicitly in the instructions and phases.
 
-IMPORTANT — AUTHENTIC COOKING:
-If this recipe belongs to a specific cuisine, follow authentic local cooking
-traditions as practiced in that cuisine's home country. Use traditional
-techniques, spice combinations, and flavor profiles — NOT Americanized or
-Westernized adaptations. For example, an Indian dal should use tamarind or
-amchur for sourness rather than defaulting to tomatoes; a Chinese dish should
-follow wok technique and traditional seasonings, not American-Chinese shortcuts.
+AUTHENTIC COOKING:
+If this recipe belongs to a specific cuisine, cook it the way that cuisine's own
+kitchen does — its fats, its acids, its aromatics and its serving pattern — not an
+Americanized version of it.
 
-If you have web search tools available, use them to find and verify the recipe
-source, authentic techniques, and accurate cooking temperatures.
+HOW A COOK WRITES THIS RECIPE:
+- The dish comes first, the appliances second. Every step is an action a cook takes
+  (bryn, sjud, rosta, vänd, sila), with the temperature, and the appliance in
+  everyday words (ugnen, stekpannan, airfryern, grytan).
+- Every step that gives a time also says how you know it is done: what you see,
+  hear or smell ("tills ytan är djupt mahognybrun och släpper från botten"), and
+  the internal temperature when the cut has one. A clock alone is not a step.
+- Say why, once, in the step or in "tips": what the step does for the dish
+  ("saltet drar ut vätska så ytan kan brynas"). A step nobody can learn from is a
+  step the cook cannot repair when it goes wrong.
+- The plate needs a fat, an acid and two textures. The acid is one this cuisine
+  actually uses, it is in the ingredient list and it is used in a step. Seasoning
+  (salt, pepper) is on the list when a step uses it.
+- No ingredient without a job, and no component invented so that an appliance gets
+  used: a dish that needs one appliance uses one.
 
 Please provide the full detailed recipe with:
 1. Complete ingredient list with precise measurements (for {servings} servings)
@@ -1168,6 +1242,26 @@ temperature fields numeric. Translate only human-facing strings, including phase
         "timed out",
     )
 
+    @staticmethod
+    def _retry_after_seconds(text: str) -> Optional[float]:
+        """The seconds a provider asked us to wait, when it said so.
+
+        Read from the error text because the conversation layer hands back a
+        string: "429 ... retry after 34", "Retry-After: 34" or Groq's
+        "Please try again in 7.5s". Nothing is inferred when the provider stays
+        silent.
+        """
+        match = re.search(
+            r"(?:retry[-_ ]?after|try again in)[^\d]{0,12}(\d+(?:\.\d+)?)", text, re.I
+        )
+        if not match:
+            return None
+        try:
+            seconds = float(match.group(1))
+        except ValueError:
+            return None
+        return seconds if 0 < seconds <= 600 else None
+
     @classmethod
     def _is_transient_error(cls, text: str) -> bool:
         """Return True when *text* contains a known transient-error indicator."""
@@ -1294,6 +1388,12 @@ temperature fields numeric. Translate only human-facing strings, including phase
         _MAX_RETRIES = 3             # each agent gets 3 attempts
         _CALL_TIMEOUT = 45          # seconds per conversation call (longer to avoid premature timeouts)
         _MAX_TIMEOUTS_PER_AGENT = 3 # let each agent use all its retries even on timeouts
+        # A free tier's rate limit is a *window*, not a hiccup: Groq's 8k tokens
+        # per minute meant every retry at 2/4/8 s landed inside the same window
+        # and failed again. Wait as long as the provider asks (up to a minute),
+        # but never longer than the caller can afford in total.
+        _MAX_RETRY_WAIT = 60        # seconds of a single wait
+        _RETRY_BUDGET = 75          # seconds of waiting before handing over
 
         # Load AI settings outside the retry loop so errors here propagate clearly.
         from .storage import async_load_ai_settings
@@ -1325,6 +1425,7 @@ temperature fields numeric. Translate only human-facing strings, including phase
 
         for agent_id in agents_to_try:
             is_backup = agent_id != primary_agent_id
+            agent_started = time.monotonic()
             if is_backup:
                 _LOGGER.warning(
                     "Primary AI agent exhausted all retries — switching to backup agent '%s'",
@@ -1395,11 +1496,25 @@ temperature fields numeric. Translate only human-facing strings, including phase
                 except Exception as ex:
                     ex_str = str(ex)
                     if self._is_transient_error(ex_str):
-                        # Exponential backoff: 2^attempt seconds plus up to 2s of
-                        # random jitter. The jitter spreads concurrent requests from
-                        # multiple users so they don't all hammer the service at the
-                        # same time after a rate-limit window resets.
-                        wait = min(2 ** attempt, 30) + random.uniform(0, 2)
+                        # The provider's own retry-after wins when it says it;
+                        # otherwise exponential backoff, capped. The jitter spreads
+                        # concurrent requests so they don't all hammer the service
+                        # at the same moment the window resets.
+                        requested = self._retry_after_seconds(ex_str)
+                        wait = (
+                            requested
+                            if requested is not None
+                            else min(2 ** attempt, 30)
+                        )
+                        wait = min(wait, _MAX_RETRY_WAIT) + random.uniform(0, 2)
+                        if time.monotonic() - agent_started + wait > _RETRY_BUDGET:
+                            _LOGGER.warning(
+                                "AI agent '%s' asks to wait %.0fs, past the %.0fs budget "
+                                "this request can spend; trying the next agent instead",
+                                agent_id, wait, _RETRY_BUDGET,
+                            )
+                            last_exception = ex
+                            break
                         _LOGGER.warning(
                             "AI agent '%s' overloaded/unavailable — retrying in %.1fs "
                             "(attempt %d/%d): %s",
@@ -1811,6 +1926,63 @@ temperature fields numeric. Translate only human-facing strings, including phase
             )
 
     
+    @staticmethod
+    def _settle_labels(detail: AIRecipeDetail, labels: List[str]) -> AIRecipeDetail:
+        """Put the cook's own spelling back where the model echoed a whole label."""
+        if not labels:
+            return detail
+        detail.ingredients = restore_labels(detail.ingredients, labels)
+        detail.step_ingredients = [
+            restore_labels(step, labels) for step in detail.step_ingredients
+        ]
+        if detail.suggestion.main_ingredients:
+            detail.suggestion.main_ingredients = restore_labels(
+                detail.suggestion.main_ingredients, labels
+            )
+        return detail
+
+    @staticmethod
+    def _recipe_problems(
+        detail: AIRecipeDetail,
+        appliance_info: Dict[str, Any],
+        main_appliance_id: Optional[str],
+        labels: List[str],
+        declared_minutes: Optional[int] = None,
+        named_cuts: Optional[List[Dict[str, Any]]] = None,
+    ) -> List[str]:
+        """Everything the parsed answer gets wrong about the request it answers.
+
+        Arithmetic only: the appliances the cook has, the labels the cook chose,
+        and whether the stated total time matches the phases the recipe itself
+        lists. No judgement about cooking is made here.
+        """
+        problems = phase_problems(appliance_info, main_appliance_id, detail.phases)
+        problems.extend(machine_prose_problems(appliance_info, detail.instructions))
+        problems.extend(
+            f"The ingredient list never mentions the cook's ingredient '{label}'."
+            for label in absent_labels(detail.ingredients, labels)
+        )
+        phase_minutes = sum(
+            int(getattr(phase, "duration_minutes", 0) or 0) for phase in detail.phases
+        )
+        total = phase_minutes + int(detail.prep_time_minutes or 0)
+        if declared_minutes and total and abs(int(declared_minutes) - total) > 20:
+            problems.append(
+                f"The recipe states {int(declared_minutes)} minutes in total, but its "
+                f"phases plus prep add up to {total} minutes. Make the stated total and "
+                "the phases agree, counting every minute the cook is involved."
+            )
+        # The catalogue's own yardstick: a promised crust needs a dry phase.
+        problems.extend(
+            surface_problems(
+                f"{detail.suggestion.name} {detail.suggestion.description}",
+                named_cuts,
+                detail.phases,
+                appliance_info,
+            )
+        )
+        return problems
+
     def _get_fallback_suggestions(
         self,
         ingredients: List[str],

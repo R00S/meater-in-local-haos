@@ -1693,6 +1693,7 @@ class KitchenCookingPanel extends LitElement {
   _navigateToAIRecipeBuilderPath(appliance) {
     this._currentPath = 'ai_recipe_builder';
     this._selectedAppliance = appliance;
+    this._seedSecondaryAppliances(appliance?.id);
     // Reset old navigation flags
     this._showHistory = false;
     this._showNinjaCombi = false;
@@ -5616,7 +5617,15 @@ class KitchenCookingPanel extends LitElement {
       <ha-card>
         <div class="card-content appliance-info">
           <div class="appliance-info-header">
-            <h3>${this._t('ai_recipe.main_appliance')} ${appliance?.name}</h3>
+            <h3>
+              ${this._t('ai_recipe.main_appliance')} ${appliance?.name}
+              <button
+                class="settings-icon-btn"
+                style="opacity:${this._compulsoryApplianceIds().includes(appliance?.id) ? '1' : '0.4'};"
+                title="${this._t('ai_recipe.compulsory_appliance_hint')}"
+                @click=${() => this._toggleCompulsoryAppliance(appliance?.id)}
+              >⭐</button>
+            </h3>
             <button class="settings-icon-btn" @click=${() => this._toggleFeatureNotesEditor()} title="Edit Feature Notes">
               📝
             </button>
@@ -5637,8 +5646,14 @@ class KitchenCookingPanel extends LitElement {
               <h4>${this._t('ai_recipe.secondary_appliances')}</h4>
               ${this._appliances.filter(a => a.id !== appliance?.id).map(a => html`
                 <label class="checkbox-label">
-                  <input type="checkbox" checked @change=${(e) => this._toggleSecondaryAppliance(a.id, e.target.checked)} />
+                  <input type="checkbox" ?checked=${(this._selectedSecondaryAppliances || []).includes(a.id)} @change=${(e) => this._toggleSecondaryAppliance(a.id, e.target.checked)} />
                   ${a.name}
+                  <span
+                    role="button"
+                    title="${this._t('ai_recipe.compulsory_appliance_hint')}"
+                    style="cursor:pointer;margin-left:6px;opacity:${this._compulsoryApplianceIds().includes(a.id) ? '1' : '0.4'};"
+                    @click=${(e) => { e.preventDefault(); e.stopPropagation(); this._toggleCompulsoryAppliance(a.id); }}
+                  >⭐</span>
                 </label>
               `)}
             </div>
@@ -8107,6 +8122,7 @@ class KitchenCookingPanel extends LitElement {
 
     // Navigate to AI builder path (keeps _selectedAppliance set from MEATER path)
     this._currentPath = 'ai_recipe_builder';
+    this._seedSecondaryAppliances(this._selectedAppliance?.id);
     this.requestUpdate();
 
     // Trigger generation
@@ -8223,11 +8239,10 @@ class KitchenCookingPanel extends LitElement {
       // The AI is sent the name the user actually sees, not the English
       // catalogue key: otherwise a Swedish request comes back with "Moose
       // Roast" in every ingredient list and inside the dish names themselves.
-      const aiIngredientLabel = (name) => this._lookupIngDisplayName(name) || name;
-      const ingredientNames = this._selectedIngredients.map(i => aiIngredientLabel(i.name));
+      const ingredientNames = this._aiIngredientLabels();
       const compulsoryIngredients = this._selectedIngredients
         .filter(i => i.compulsory)
-        .map(i => aiIngredientLabel(i.name));
+        .map(i => this._lookupIngDisplayName(i.name) || i.name);
 
       // Build request with new parameters
       const requestBody = {
@@ -8405,7 +8420,7 @@ class KitchenCookingPanel extends LitElement {
         main_appliance_id: this._selectedAppliance ? this._selectedAppliance.id : null,
         cooking_style: this._selectedCookingStyle || 'quick_and_easy',
         complexity: this._aiComplexity || 3,
-        user_ingredients: (this._selectedIngredients || []).map(i => (typeof i === 'string' ? i : i.name)),
+        user_ingredients: this._aiIngredientLabels(),
         servings: this._aiPortions || 4,
         language: this._language || 'en',
         measurement_system: this._measurementSystem || 'us',
@@ -8713,7 +8728,7 @@ class KitchenCookingPanel extends LitElement {
         main_appliance_id: this._selectedAppliance ? this._selectedAppliance.id : null,
         cooking_style: this._selectedCookingStyle || 'quick_and_easy',
         complexity: this._aiComplexity || 3,
-        user_ingredients: (this._selectedIngredients || []).map(i => (typeof i === 'string' ? i : i.name)),
+        user_ingredients: this._aiIngredientLabels(),
         servings: this._aiPortions || 4,
         language: this._language || 'en',
         measurement_system: this._measurementSystem || 'us',
@@ -9184,6 +9199,7 @@ class KitchenCookingPanel extends LitElement {
     // (same screen as other appliances — shows secondary appliances with deselectable checkboxes)
     this._selectedMainAppliance = 'ninja_combi';
     this._currentPath = 'ai_recipe_builder';
+    this._seedSecondaryAppliances(this._selectedAppliance?.id);
     this._showAIIngredientSelector = false;
     this._showAIStyleSelector = false;
     this._showAIRecipeSuggestions = false;
@@ -9208,33 +9224,59 @@ class KitchenCookingPanel extends LitElement {
    * Opens ingredient selection for AI recipe generation
    */
   /**
-   * Appliances the cook starred in the ingredient list. The wizard seeds a
-   * "use <name> programs" chip for the selected appliance; starring that chip is
-   * the cook saying every suggestion must use it, so the id is sent as compulsory.
+   * The other appliances on the counter are available until the cook unticked
+   * them. The checkboxes used to look ticked while the request carried only the
+   * main appliance, so the AI never saw the combi oven the cook was looking at.
+   */
+  _seedSecondaryAppliances(mainId) {
+    const exclude = new Set([mainId, this._selectedAppliance?.id].filter(Boolean));
+    this._selectedSecondaryAppliances = (this._appliances || [])
+      .map(a => a.id)
+      .filter(id => id && !exclude.has(id));
+  }
+
+  /**
+   * The appliances the cook starred as compulsory. The star sits on the
+   * appliance itself, never on a made-up "use <name> programs" ingredient: an
+   * appliance is equipment, and a pseudo-ingredient in the food list was read as
+   * a foreign-language ingredient and pushed every component into one appliance.
    */
   _compulsoryApplianceIds() {
-    const main = this._selectedAppliance;
-    if (!main || !main.id || !main.name) return [];
-    const chip = `use ${main.name} programs`.toLowerCase();
-    const starred = (this._selectedIngredients || []).some(
-      item => item && item.compulsory && String(item.name || '').toLowerCase() === chip
-    );
-    return starred ? [main.id] : [];
+    const selected = new Set(this._selectedSecondaryAppliances || []);
+    if (this._selectedAppliance) selected.add(this._selectedAppliance.id);
+    return (this._aiCompulsoryAppliances || []).filter(id => selected.has(id));
+  }
+
+  /**
+   * The cook's ingredients in the language the cook reads. The suggestion and
+   * the detail request must send the same words, or the detail prompt locks onto
+   * an English label and translates it again ("Allspice" -> "allkrydda").
+   */
+  _aiIngredientLabels() {
+    return (this._selectedIngredients || [])
+      .map(item => {
+        const name = typeof item === 'string' ? item : item && item.name;
+        return this._lookupIngDisplayName(name) || name;
+      })
+      .filter(Boolean);
+  }
+
+  /** Star or unstar an appliance: every recipe must then actually use it. */
+  _toggleCompulsoryAppliance(applianceId) {
+    if (!applianceId) return;
+    const starred = this._aiCompulsoryAppliances || [];
+    this._aiCompulsoryAppliances = starred.includes(applianceId)
+      ? starred.filter(id => id !== applianceId)
+      : [...starred, applianceId];
+    this.requestUpdate();
   }
 
   async _startAIRecipeCreation() {
     this._currentPath = 'ai_recipe_builder';
     this._selectedIngredients = [];
-
-    // Auto-inject the selected appliance as the first ingredient so the AI
-    // always targets the right appliance.  This mirrors what the user proved
-    // works: typing "use Ninja Combi programs" as a manual ingredient makes
-    // the AI generate correct recipes.  It shows as a normal removable chip —
-    // click × to remove it for fully generic recipes.
-    const applianceName = this._selectedAppliance?.name;
-    if (applianceName) {
-      this._selectedIngredients = [{ name: `use ${applianceName} programs`, compulsory: false }];
-    }
+    // The appliance is equipment, not a food chip: the cook stars the appliance
+    // itself to make it compulsory, and nothing is injected into the ingredient
+    // list any more.
 
     this._selectedCookingStyle = null;
     this._aiRecipeSuggestions = [];

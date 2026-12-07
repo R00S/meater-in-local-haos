@@ -9,6 +9,7 @@ its modes, so the model fell back to a generic oven.
 from __future__ import annotations
 
 import importlib.util
+import sys
 import unittest
 from pathlib import Path
 
@@ -22,11 +23,13 @@ _SPEC = importlib.util.spec_from_file_location(
 )
 _MODULE = importlib.util.module_from_spec(_SPEC)
 _SPEC.loader.exec_module(_MODULE)
+sys.modules["ai_appliance_context"] = _MODULE
 
 appliance_display_name = _MODULE.appliance_display_name
 compulsory_appliance_rule = _MODULE.compulsory_appliance_rule
 cooking_appliances = _MODULE.cooking_appliances
 equipment_block = _MODULE.equipment_block
+machine_prose_problems = _MODULE.machine_prose_problems
 parallel_appliances_rule = _MODULE.parallel_appliances_rule
 primary_appliance_rule = _MODULE.primary_appliance_rule
 BUILDER = (COMPONENT / "ai_recipe_builder.py").read_text(encoding="utf-8")
@@ -171,10 +174,13 @@ class PrimaryRuleTests(unittest.TestCase):
         self.assertIn("from start to finish", rule)
         self.assertNotIn("not the only appliance", rule)
 
-    def test_several_cooking_appliances_keep_the_primary_and_use_the_rest(self):
+    def test_several_cooking_appliances_keep_the_primary_without_demanding_the_rest(self):
         rule = primary_appliance_rule(_info(NINJA, STOVETOP), "ninja_combi_ninja_combi")
         self.assertNotIn("from start to finish", rule)
-        self.assertIn("not the only appliance", rule)
+        self.assertIn("another selected appliance", rule)
+        # The simulation's failure: a rule that demanded every appliance is how a
+        # cauliflower came with a second, invented side dish.
+        self.assertIn("Do not add a component so that an appliance gets used", rule)
 
     def test_parallel_cooking_is_demanded_only_with_two_cooks(self):
         self.assertEqual(parallel_appliances_rule(_info(NINJA, PROBE)), "")
@@ -259,6 +265,29 @@ class WiringTests(unittest.TestCase):
     def test_the_api_forwards_the_compulsory_ids_on_both_routes(self):
         self.assertEqual(API.count('compulsory_appliance_ids=data.get("compulsory_appliance_ids")'), 2)
 
+    def test_no_appliance_is_injected_into_the_food_list(self):
+        # The old "use X programs" ingredient is gone: it was read as a
+        # foreign-language food item and forced every component into one appliance.
+        self.assertNotIn("primary_appliance_ingredient", BUILDER)
+        self.assertNotIn("cooking programs\"", BUILDER)
+        self.assertNotIn("use ${applianceName} programs", TEMPLATE)
+        self.assertNotIn("programs`.toLowerCase()", TEMPLATE)
+
+    def test_the_ticked_appliances_are_the_ones_sent(self):
+        # The checkboxes looked ticked while the request carried only the main
+        # appliance; now the state and the tick are the same thing.
+        self.assertIn("_seedSecondaryAppliances(mainId) {", TEMPLATE)
+        self.assertEqual(TEMPLATE.count("this._seedSecondaryAppliances("), 3)
+        self.assertIn(
+            "?checked=${(this._selectedSecondaryAppliances || []).includes(a.id)}",
+            TEMPLATE,
+        )
+
+    def test_the_star_lives_on_the_appliance(self):
+        self.assertIn("_toggleCompulsoryAppliance(applianceId) {", TEMPLATE)
+        self.assertIn("this._aiCompulsoryAppliances", TEMPLATE)
+        self.assertIn("compulsory_appliance_hint", TEMPLATE)
+
     def test_the_panel_sends_the_secondaries_and_the_star(self):
         self.assertIn("_compulsoryApplianceIds() {", TEMPLATE)
         # The suggestion request and both detail requests carry main + secondaries.
@@ -266,6 +295,121 @@ class WiringTests(unittest.TestCase):
             TEMPLATE.count("...(this._selectedSecondaryAppliances || []),"), 3
         )
         self.assertEqual(TEMPLATE.count("compulsory_appliance_ids: this._compulsoryApplianceIds(),"), 3)
+
+
+from ai_appliance_context import phase_problems, repair_directive  # noqa: E402
+
+
+def _phase(mode, appliance_id="", number=1):
+    return {"mode": mode, "appliance_id": appliance_id, "number": number}
+
+
+class MachineProseTests(unittest.TestCase):
+    """A step is written for a cook, not for the appliance's control panel."""
+
+    def test_a_mode_id_in_the_prose_is_reported(self):
+        problems = machine_prose_problems(
+            _info(NINJA),
+            [
+                "Sätt Ninja Combi på combi_roast i 40 minuter.",
+                "Låt köttet vila 15 minuter.",
+            ],
+        )
+        self.assertEqual(len(problems), 1)
+        self.assertIn("combi_roast", problems[0])
+        self.assertIn("control panel", problems[0])
+
+    def test_a_step_a_cook_can_follow_is_not_reported(self):
+        self.assertEqual(
+            machine_prose_problems(
+                _info(NINJA), ["Bryn ytan i stekpannan tills den är mahognybrun."]
+            ),
+            [],
+        )
+
+    def test_the_same_word_outside_the_registry_is_not_a_mode(self):
+        self.assertEqual(
+            machine_prose_problems(_info(NINJA), ["Rosta potatisen i ugnen."]), []
+        )
+
+
+class PhaseProblemTests(unittest.TestCase):
+    """A parsed recipe is measured against the appliances the request carried."""
+
+    def test_a_recipe_that_stays_on_the_primary_has_no_problems(self):
+        phases = [_phase("combi_roast", "ninja_combi_ninja_combi")]
+        self.assertEqual(
+            phase_problems(_info(NINJA, PROBE), "ninja_combi_ninja_combi", phases), []
+        )
+
+    def test_an_id_that_was_not_selected_is_reported(self):
+        phases = [_phase("combi_roast", "a_kitchen_in_another_house")]
+        problems = phase_problems(_info(NINJA), "ninja_combi_ninja_combi", phases)
+        self.assertTrue(any("not one of the selected appliances" in p for p in problems))
+
+    def test_a_mode_the_appliance_does_not_publish_is_reported(self):
+        phases = [_phase("pressure_cook", "ninja_combi_ninja_combi")]
+        problems = phase_problems(_info(NINJA), "ninja_combi_ninja_combi", phases)
+        self.assertTrue(any("does not have" in p and "combi_roast" in p for p in problems))
+
+    def test_an_unused_appliance_is_not_a_fault(self):
+        # 0.10.8.14: the selection says what is available, not what the dish must
+        # contain. Demanding the spare appliances produced invented side dishes.
+        phases = [_phase("slow_cook", "custom_crockpot_turbo_express")]
+        problems = phase_problems(
+            _info(NINJA, STOVETOP, CROCKPOT), "custom_crockpot_turbo_express", phases
+        )
+        self.assertEqual(problems, [])
+
+    def test_two_appliances_at_work_are_enough(self):
+        phases = [
+            _phase("slow_cook", "custom_crockpot_turbo_express"),
+            _phase("air_fry", "ninja_combi_ninja_combi"),
+        ]
+        self.assertEqual(
+            phase_problems(
+                _info(NINJA, STOVETOP, CROCKPOT), "custom_crockpot_turbo_express", phases
+            ),
+            [],
+        )
+
+    def test_parallel_phases_need_their_own_appliance(self):
+        phases = [
+            _phase("slow_cook", "custom_crockpot_turbo_express"),
+            _phase("combi_roast", "ninja_combi_ninja_combi"),
+            _phase("pan_fry", "stovetop_hub"),
+        ]
+        self.assertEqual(
+            phase_problems(_info(NINJA, STOVETOP, CROCKPOT), "custom_crockpot_turbo_express", phases),
+            [],
+        )
+
+    def test_a_phase_without_an_id_is_reported_only_when_several_cook(self):
+        phases = [_phase("combi_roast", "")]
+        self.assertEqual(
+            phase_problems(_info(NINJA), "ninja_combi_ninja_combi", phases), []
+        )
+        problems = phase_problems(_info(NINJA, STOVETOP), "ninja_combi_ninja_combi", phases)
+        self.assertTrue(any("does not name the appliance" in p for p in problems))
+
+    def test_no_appliance_data_means_nothing_to_check(self):
+        self.assertEqual(phase_problems(None, None, [_phase("oven", "x")]), [])
+
+    def test_the_repair_block_lists_every_problem(self):
+        directive = repair_directive(["one", "two"])
+        self.assertIn("REJECTED", directive)
+        self.assertIn("- one", directive)
+        self.assertIn("- two", directive)
+        self.assertIn('"appliance_id"', directive)
+        self.assertEqual(repair_directive([]), "")
+
+
+class PrimaryRuleWordingTests(unittest.TestCase):
+    def test_the_primary_cooks_the_main_component_not_every_component(self):
+        rule = primary_appliance_rule(_info(NINJA, STOVETOP), "ninja_combi_ninja_combi")
+        self.assertIn("main component", rule)
+        self.assertIn("cannot roast, brown or crisp", rule)
+        self.assertNotIn("ALL 4 recipes MUST", BUILDER)
 
 
 if __name__ == "__main__":

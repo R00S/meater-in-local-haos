@@ -11,12 +11,14 @@ A cook who ticks several appliances has them at the same time, and said so: the
 recipe is built around the primary one while the others do real work alongside it,
 which is why every phase names the appliance that runs it.
 
-Last Updated: 07 Dec 2026, 02:05 CET
-Last Change: v0.10.8.9 - several selected appliances cook in parallel, each phase names its own
+Last Updated: 07 Dec 2026, 07:10 CET
+Last Change: v0.10.8.12 - the primary cooks the main component, and a parsed recipe is
+checked against the appliances it was given
 """
 
 from __future__ import annotations
 
+import re
 from typing import Any, Dict, List, Optional
 
 MAX_DESCRIPTION_CHARS = 110
@@ -183,18 +185,19 @@ def primary_appliance_rule(
     if len(cooking_appliances(appliance_info)) > 1:
         return (
             "\nCRITICAL RULE — PRIMARY APPLIANCE:\n"
-            f"The main dish is cooked in the {name}. Cook it with the {name}'s own modes "
-            "as listed below and name the mode you use in the step that uses it. Do NOT "
-            "write a generic oven recipe and merely put the appliance's name in it.\n"
-            f"The {name} is not the only appliance in use: the other selected appliances "
-            "do real work alongside it, so they must appear in the steps as well."
+            f"The main component of the dish is cooked in the {name}, in one of the "
+            f"{name}'s own modes as listed below. Do NOT write a generic oven recipe and "
+            "merely put the appliance's name in it.\n"
+            "When a part of the dish genuinely comes out better in another selected "
+            "appliance, cook it there. Do not add a component so that an appliance gets "
+            "used, and never put a component into a mode that cannot do that job: a "
+            "pressure cooker or a slow cooker cannot roast, brown or crisp anything."
         )
     return (
         "\nCRITICAL RULE — PRIMARY APPLIANCE:\n"
         f"This recipe MUST be cooked in the {name} from start to finish. Cook with the "
-        f"{name}'s own modes as listed below and name the mode you use in the step that "
-        "uses it. Do NOT write a generic oven recipe and merely put the appliance's name "
-        "in it.\n"
+        f"{name}'s own modes as listed below. Do NOT write a generic oven recipe and "
+        "merely put the appliance's name in it.\n"
         f'Every entry in "phases" MUST set "mode" to one of the {name}\'s own mode ids, '
         "together with a temperature inside that mode's range."
     )
@@ -209,15 +212,133 @@ def parallel_appliances_rule(appliance_info: Optional[Dict[str, Any]]) -> str:
     return (
         "\nCRITICAL RULE — PARALLEL COOKING:\n"
         f"The cook selected {len(cooks)} appliances that can cook at the same time: {names}. "
-        "Build the recipe so independent work runs at the same time instead of one step "
-        "after another: main dish in the primary appliance, a side on another, rice or a "
-        "sauce in a third, started in the order that makes them finish together.\n"
-        "Every instruction step MUST name the appliance it runs on and that appliance's "
-        'own mode. Every entry in "phases" MUST carry "appliance_id", copied exactly from '
-        "the id in square brackets for the appliance that runs it (never a display name "
-        'or a shortened version), and a "mode" belonging to that appliance, with a '
-        "temperature inside that mode's range. Say plainly when a step runs while "
-        "another is still going."
+        "When the dish has parts that genuinely cook on their own — a sauce, a starch, a "
+        "side the dish itself already names — run them alongside the main component and "
+        "say which one is going while the other does. Do not invent a side dish, a second "
+        "sauce or a garnish so that an appliance gets used: a dish that needs one "
+        "appliance uses one.\n"
+        'Every entry in "phases" MUST carry "appliance_id", copied exactly from the id in '
+        "square brackets for the appliance that runs it (never a display name or a "
+        'shortened version), and a "mode" belonging to that appliance, with a '
+        "temperature inside that mode's range."
+    )
+
+
+def machine_prose_problems(
+    appliance_info: Optional[Dict[str, Any]],
+    instructions: Optional[List[str]],
+) -> List[str]:
+    """A step that speaks the control panel instead of cooking.
+
+    "Välj läge 'combi_crisp'" is not an instruction a cook follows: the mode id
+    exists so that the app can drive the appliance, and the phase list already
+    carries it. The same is true of the registry id. Only ids the selected
+    appliances actually publish are looked for, so an ordinary word is never
+    mistaken for one.
+    """
+    if not instructions:
+        return []
+    names: List[str] = []
+    for appliance in _appliances(appliance_info):
+        names.append(str(appliance.get("appliance_id") or ""))
+        names.extend(str(mode) for mode in (appliance.get("features") or []))
+    names = [name for name in names if name and len(name) > 3]
+    if not names:
+        return []
+    text = " ".join(str(step) for step in instructions)
+    found: List[str] = []
+    for name in names:
+        if re.search(rf"(?<![\w-]){re.escape(name)}(?![\w-])", text) and name not in found:
+            found.append(name)
+    if not found:
+        return []
+    return [
+        "The instructions speak the appliance's control panel ("
+        + ", ".join(found[:4])
+        + "). Write each step as a cook speaks — the action, the appliance in everyday "
+        "words and the temperature — and keep ids and mode ids inside \"phases\"."
+    ]
+
+
+def _phase_field(phase: Any, field: str) -> str:
+    """A phase field, whether the phase is the parsed object or a plain dict."""
+    if isinstance(phase, dict):
+        value = phase.get(field)
+    else:
+        value = getattr(phase, field, "")
+    return str(value or "").strip()
+
+
+def phase_problems(
+    appliance_info: Optional[Dict[str, Any]],
+    main_appliance_id: Optional[str],
+    phases: Optional[List[Any]],
+) -> List[str]:
+    """What a parsed answer gets wrong about the appliances it was given.
+
+    Only the registry's own facts are checked: an id that was not selected and a
+    mode the named appliance does not publish. Nothing about cooking technique is
+    asserted here, so a recipe is never rejected over a judgement this module
+    invents — and an appliance that goes unused is not a fault, because demanding
+    one is how a recipe acquires a side dish nobody asked for.
+    """
+    appliances = _appliances(appliance_info)
+    if not appliances:
+        return []
+    by_id = {
+        str(appliance.get("appliance_id") or ""): appliance for appliance in appliances
+    }
+    cooks = cooking_appliances(appliance_info)
+    problems: List[str] = []
+    used = set()
+    for number, phase in enumerate(phases or [], start=1):
+        appliance_id = _phase_field(phase, "appliance_id")
+        mode = _phase_field(phase, "mode")
+        if not appliance_id:
+            if len(cooks) > 1:
+                problems.append(
+                    f"Phase {number} ('{mode}') does not name the appliance that runs it."
+                )
+            elif main_appliance_id:
+                used.add(main_appliance_id)
+            continue
+        appliance = by_id.get(appliance_id)
+        if appliance is None:
+            problems.append(
+                f"Phase {number} names '{appliance_id}', which is not one of the "
+                "selected appliances."
+            )
+            continue
+        modes = [str(value) for value in (appliance.get("features") or [])]
+        if modes and mode not in modes:
+            problems.append(
+                f"Phase {number} uses mode '{mode}', which the "
+                f"{appliance_display_name(appliance)} does not have; it has "
+                + ", ".join(modes)
+                + "."
+            )
+        used.add(appliance_id)
+    # An unused appliance is not a fault: asking for one is how a recipe grows a
+    # side dish nobody wanted. The selection says what is available, not what the
+    # dish must contain.
+    return problems
+
+
+def repair_directive(problems: Optional[List[str]]) -> str:
+    """The correction block appended to a rejected answer, or "" when it is fine."""
+    problems = [problem for problem in (problems or []) if problem]
+    if not problems:
+        return ""
+    return (
+        "\n\nYOUR PREVIOUS ANSWER WAS REJECTED — it does not fit the kitchen the cook "
+        "has:\n- "
+        + "\n- ".join(problems)
+        + "\nReturn the same recipe again, corrected, in the same JSON format and with "
+        "every other part of it unchanged. Every phase's \"appliance_id\" is copied "
+        "exactly from the id in square brackets of the appliance that runs it, and its "
+        "\"mode\" is one of that appliance's own modes. These ids live in \"phases\" "
+        "and nowhere else: an instruction names the appliance the way a cook says it "
+        "(ugnen, stekpannan, airfryern) and never repeats an id or a mode id."
     )
 
 

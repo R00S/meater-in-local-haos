@@ -311,6 +311,7 @@
     "incomplete_message": "Fuldfør valget af ingredienser og stil",
     "compulsory_toggle_hint": "Klik for at markere som obligatorisk (⭐ skal bruges)",
     "compulsory_badge_label": "Obligatorisk",
+    "compulsory_appliance_hint": "Gør apparatet obligatorisk i alle opskrifter (⭐)",
     "save_for_later": "💾 Gem til senere",
     "save_for_later_hint": "Gem denne opskrift uden at tilberede den nu",
     "more_ingredients": "Flere",

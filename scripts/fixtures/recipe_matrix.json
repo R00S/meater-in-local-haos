@@ -1,0 +1,121 @@
+{
+  "primary": "ninja_combi_ninja_combi",
+  "secondaries": [
+    "stovetop_induction",
+    "custom_crockpot_turbo_express",
+    "delonghi_multifry_fh1394",
+    "microwave_1200w",
+    "custom_my_kitchen",
+    "meater_plus_meater+_(bt_proxy_meater_tip_temperature)"
+  ],
+  "cases": [
+    {
+      "id": "moose_sv",
+      "cuisine": "swedish",
+      "cut": "moose_roast",
+      "ingredients": ["Älgstek", "Potatis", "Grädde", "Svarta vinbär", "Kryddpeppar"],
+      "style": "comfort_food",
+      "complexity": 3,
+      "pick": ["älg"]
+    },
+    {
+      "id": "chicken_it",
+      "cuisine": "italian",
+      "cut": "chicken_thigh_bone_in",
+      "ingredients": ["Kycklinglår med ben", "Citron", "Vitlök", "Rosmarin", "Tomat"],
+      "style": "family_friendly",
+      "complexity": 3,
+      "pick": ["kyckling"]
+    },
+    {
+      "id": "salmon_fr",
+      "cuisine": "french",
+      "cut": "salmon_fillet",
+      "ingredients": ["Laxfilé", "Smör", "Citron", "Dill", "Grädde"],
+      "style": "gourmet",
+      "complexity": 3,
+      "pick": ["lax"]
+    },
+    {
+      "id": "cod_es",
+      "cuisine": "spanish",
+      "cut": "cod_fillet",
+      "ingredients": ["Torskfilé", "Potatis", "Paprika", "Vitlök", "Olivolja"],
+      "style": "comfort_food",
+      "complexity": 3,
+      "pick": ["torsk"]
+    },
+    {
+      "id": "ribeye_fr",
+      "cuisine": "french",
+      "cut": "ribeye_steak",
+      "ingredients": ["Entrecôte", "Smör", "Vitlök", "Timjan"],
+      "style": "gourmet",
+      "complexity": 3,
+      "pick": ["entrecôte", "entrecote", "stek"]
+    },
+    {
+      "id": "pork_th",
+      "cuisine": "thai",
+      "cut": "pork_belly",
+      "ingredients": ["Sidfläsk", "Chili", "Lime", "Fisksås", "Ris"],
+      "style": "family_friendly",
+      "complexity": 3,
+      "pick": ["sidfläsk", "fläsk"]
+    },
+    {
+      "id": "duck_fr",
+      "cuisine": "french",
+      "cut": "duck_breast",
+      "ingredients": ["Ankbröst", "Rödbetor", "Timjan", "Smör"],
+      "style": "gourmet",
+      "complexity": 4,
+      "pick": ["anka", "ankbröst"]
+    },
+    {
+      "id": "potato_it",
+      "cuisine": "italian",
+      "cut": "roasted_potatoes",
+      "ingredients": ["Potatis", "Rosmarin", "Olivolja", "Vitlök"],
+      "style": "comfort_food",
+      "complexity": 2,
+      "pick": ["potatis"]
+    },
+    {
+      "id": "mushroom_sv",
+      "cuisine": "swedish",
+      "cut": "button_mushrooms",
+      "ingredients": ["Champinjoner", "Grädde", "Persilja", "Smör"],
+      "style": "comfort_food",
+      "complexity": 2,
+      "pick": ["champinjon", "svamp"]
+    },
+    {
+      "id": "cauliflower_in",
+      "cuisine": "indian",
+      "cut": "cauliflower",
+      "ingredients": ["Blomkål", "Garam masala", "Yoghurt", "Citron"],
+      "style": "healthy",
+      "complexity": 3,
+      "pick": ["blomkål"]
+    },
+    {
+      "id": "shrimp_th",
+      "cuisine": "thai",
+      "cut": "shrimp",
+      "ingredients": ["Räkor", "Kokosmjölk", "Lime", "Chili", "Koriander"],
+      "style": "family_friendly",
+      "complexity": 3,
+      "pick": ["räkor", "räka"]
+    },
+    {
+      "id": "cabbage_jp",
+      "cuisine": "japanese",
+      "cut": "cabbage",
+      "ingredients": ["Vitkål", "Miso", "Sesam", "Ingefära"],
+      "style": "healthy",
+      "complexity": 3,
+      "pick": ["vitkål", "kål"]
+    }
+  ]
+}

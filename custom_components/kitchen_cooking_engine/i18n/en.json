@@ -311,6 +311,7 @@
     "incomplete_message": "Please complete ingredient and style selection",
     "compulsory_toggle_hint": "Click to mark as compulsory (⭐ must use)",
     "compulsory_badge_label": "Compulsory",
+    "compulsory_appliance_hint": "Make the appliance compulsory in every recipe (⭐)",
     "save_for_later": "💾 Save for Later",
     "save_for_later_hint": "Save this recipe without cooking it now",
     "more_ingredients": "More",

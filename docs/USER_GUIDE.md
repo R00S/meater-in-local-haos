@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.10.8.11 · Home Assistant 2024.1.0+
+> **Version:** 0.10.9.0 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -1005,6 +1005,17 @@ Recipe Builder:
    entities starting with `conversation.`.
 4. Optionally enter a **Backup Agent ID** used when the primary is overloaded.
 5. Tap **Save Settings**.
+
+The agent has to answer with plain text and complete JSON: KCE sends long prompts and
+expects the whole recipe back. A model that reasons before answering can spend the answer
+budget on its own thinking and return a truncated recipe — if that happens, choose a model
+that does not reason by default, or one whose token limit you can raise.
+
+**Free OpenAI-compatible endpoints.** Home Assistant's core `litellm` integration asks for
+a base URL and an API key and then reads the model list *from that endpoint*, so a service
+such as Groq (`https://api.groq.com/openai/v1`) can be used without installing anything
+extra: add it under Settings → Devices & services, enter the URL, the key and a
+conversation agent, then use the resulting `conversation.…` entity as the AI Agent ID.
 
 ### 7.2 Selecting Ingredients
 

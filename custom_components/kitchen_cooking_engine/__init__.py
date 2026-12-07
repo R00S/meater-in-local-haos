@@ -1,7 +1,11 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.8.11 - The equipment block shows each appliance id so a phase names a real appliance
+Last Change: v0.10.9.0 - A rate limit is a window, not a hiccup: the AI call now waits
+as long as the provider asks (up to 60 s) before handing over to the backup agent, so a
+free tier's minute quota is survivable. This line also carries the cook-first recipe
+prompt - no mode ids in the steps, no component invented to fill an appliance, a cook's
+rules block (cue, why, rest band) in the detail prompt - and the machine-free prose check
 
 A HACS-compatible integration that provides guided cooking functionality
 for Home Assistant, working with any temperature sensor.
@@ -188,7 +192,7 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.10.8.11"
+__version__ = "0.10.9.0"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"

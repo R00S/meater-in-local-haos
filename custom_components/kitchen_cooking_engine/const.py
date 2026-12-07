@@ -1,7 +1,11 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.8.11 - The equipment block shows each appliance id so a phase names a real appliance
+Last Change: v0.10.9.0 - A rate limit is a window, not a hiccup: the AI call now waits
+as long as the provider asks (up to 60 s) before handing over to the backup agent, so a
+free tier's minute quota is survivable. This line also carries the cook-first recipe
+prompt - no mode ids in the steps, no component invented to fill an appliance, a cook's
+rules block (cue, why, rest band) in the detail prompt - and the machine-free prose check
 """
 
 DOMAIN = "kitchen_cooking_engine"
@@ -17,7 +21,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "c06e06d910"
+PANEL_VERSION = "14b5aed3f3"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"
