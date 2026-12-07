@@ -82,6 +82,9 @@ class CookingPhase:
     steam_enabled: bool = False
     power_level: Optional[int] = None  # For microwaves, etc.
     stirring_required: bool = False  # For paddle-based appliances
+    # The appliance that runs this phase. An AI recipe may cook on more than one
+    # at the same time; an empty id means the recipe's own appliance.
+    appliance_id: str = ""
     
     def __str__(self) -> str:
         return f"{self.description} - {self.temperature_c}°C for {self.duration_minutes}min"

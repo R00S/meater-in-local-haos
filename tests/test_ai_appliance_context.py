@@ -215,8 +215,33 @@ class WiringTests(unittest.TestCase):
         self.assertIn('"appliance_id": "the id of the appliance that runs this phase"', BUILDER)
         self.assertIn('appliance_id=str(phase_data.get("appliance_id") or "")', BUILDER)
         self.assertIn('"appliance_id": getattr(p, "appliance_id", "")', API)
-        model = (COMPONENT / "ninja_combi_data.py").read_text(encoding="utf-8")
-        self.assertIn('appliance_id: str = ""', model)
+        # The phase model the parser and the API actually use.
+        model = (COMPONENT / "recipes" / "models.py").read_text(encoding="utf-8")
+        phase_class = model[model.index("class CookingPhase") : model.index("class UnifiedRecipe")]
+        self.assertIn('appliance_id: str = ""', phase_class)
+
+    def test_the_phase_model_accepts_the_appliance_it_runs_on(self):
+        # The regression this guards: the field was added to a *different*
+        # CookingPhase, the builds passed, and every detail request then failed
+        # with "unexpected keyword argument 'appliance_id'" on the live instance.
+        spec = importlib.util.spec_from_file_location(
+            "kce_recipes_models", COMPONENT / "recipes" / "models.py"
+        )
+        models = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(models)
+        phase = models.CookingPhase(
+            mode="combi_roast",
+            temperature_c=180,
+            temperature_f=356,
+            duration_minutes=60,
+            description="stek",
+            appliance_id="ninja_combi_ninja_combi",
+        )
+        self.assertEqual(phase.appliance_id, "ninja_combi_ninja_combi")
+        default = models.CookingPhase(
+            mode="oven", temperature_c=200, temperature_f=392, duration_minutes=10, description="x"
+        )
+        self.assertEqual(default.appliance_id, "")
 
     def test_the_slice_carries_the_modes_with_their_ranges(self):
         info = BUILDER[BUILDER.index("async def _get_appliance_info") : BUILDER.index("def _build_suggestion_prompt")]

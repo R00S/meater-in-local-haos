@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.8.9 - Several selected appliances cook in parallel and every phase names the appliance that runs it
+Last Change: v0.10.8.10 - The parallel phase field lands on the CookingPhase the parser uses, so detail requests parse again
 """
 
 DOMAIN = "kitchen_cooking_engine"

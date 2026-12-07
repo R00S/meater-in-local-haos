@@ -67,9 +67,6 @@ class CookingPhase:
     duration_minutes: int
     description: str
     steam_enabled: bool = False
-    # AI recipes may run the same cook on more than one appliance at once; an
-    # empty id means the phase belongs to the recipe's own appliance.
-    appliance_id: str = ""
 
 
 @dataclass
