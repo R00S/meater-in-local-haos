@@ -183,7 +183,14 @@ class PrimaryRuleTests(unittest.TestCase):
         self.assertIn("PARALLEL COOKING", rule)
         self.assertIn("Ninja Combi, Induction hub, Crockpot", rule)
         self.assertIn('"appliance_id"', rule)
+        self.assertIn("square brackets", rule)
         self.assertIn("at the same time", rule)
+
+    def test_the_block_shows_the_id_a_phase_has_to_copy(self):
+        block = equipment_block(_info(NINJA, STOVETOP, CROCKPOT), "ninja_combi_ninja_combi")
+        self.assertIn("[ninja_combi_ninja_combi]", block)
+        self.assertIn("[stovetop_hub]", block)
+        self.assertIn("[custom_crockpot_turbo_express]", block)
 
     def test_the_probe_alone_is_not_a_cooking_appliance(self):
         self.assertEqual([a["name"] for a in cooking_appliances(_info(NINJA, PROBE))], ["Ninja Combi"])

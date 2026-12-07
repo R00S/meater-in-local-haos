@@ -138,7 +138,11 @@ def equipment_block(
             for mode_id in (appliance.get("features") or [])
             if mode_id in details
         ] or list(appliance.get("features") or [])
-        lines.append(f"- {name}{label} — modes: " + ", ".join(modes) + ".")
+        appliance_id = str(appliance.get("appliance_id") or "").strip()
+        # The id is shown, not just the name: a phase has to name the appliance it
+        # runs on, and a display name is not something the panel can route.
+        id_part = f" [{appliance_id}]" if appliance_id else ""
+        lines.append(f"- {name}{id_part}{label} — modes: " + ", ".join(modes) + ".")
         special = _special_mode_lines(appliance)
         if special:
             lines.append(
@@ -209,9 +213,11 @@ def parallel_appliances_rule(appliance_info: Optional[Dict[str, Any]]) -> str:
         "after another: main dish in the primary appliance, a side on another, rice or a "
         "sauce in a third, started in the order that makes them finish together.\n"
         "Every instruction step MUST name the appliance it runs on and that appliance's "
-        'own mode. Every entry in "phases" MUST carry "appliance_id" (the appliance that '
-        'runs it) and a "mode" belonging to that appliance, with a temperature inside '
-        "that mode's range. Say plainly when a step runs while another is still going."
+        'own mode. Every entry in "phases" MUST carry "appliance_id", copied exactly from '
+        "the id in square brackets for the appliance that runs it (never a display name "
+        'or a shortened version), and a "mode" belonging to that appliance, with a '
+        "temperature inside that mode's range. Say plainly when a step runs while "
+        "another is still going."
     )
 
 
