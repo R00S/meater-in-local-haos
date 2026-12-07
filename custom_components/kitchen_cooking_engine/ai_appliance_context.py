@@ -1,4 +1,4 @@
-"""The appliance's own modes, sent with an AI recipe request.
+"""The appliances the cook selected, sent with an AI recipe request.
 
 An appliance registered without brand and model (the Ninja Combi is one) used to
 reach the prompt as a blank name, and its modes never reached it at all: the panel
@@ -7,8 +7,12 @@ recipe that merely named the appliance. This block is built from the model data 
 `appliances/` and `features/catalog.py`, so the model can use a real mode, inside
 that mode's own range, instead of inventing one.
 
-Last Updated: 07 Dec 2026, 01:20 CET
-Last Change: v0.10.8.8 - the appliance's own modes and ranges reach the prompt
+A cook who ticks several appliances has them at the same time, and said so: the
+recipe is built around the primary one while the others do real work alongside it,
+which is why every phase names the appliance that runs it.
+
+Last Updated: 07 Dec 2026, 02:05 CET
+Last Change: v0.10.8.9 - several selected appliances cook in parallel, each phase names its own
 """
 
 from __future__ import annotations
@@ -16,7 +20,14 @@ from __future__ import annotations
 from typing import Any, Dict, List, Optional
 
 MAX_DESCRIPTION_CHARS = 110
-MAX_EQUIPMENT_CHARS = 1600
+MAX_EQUIPMENT_CHARS = 1800
+
+# Modes that watch a cook rather than perform one: a probe is not a second oven.
+MONITORING_MODES = {
+    "temperature_probe",
+    "ambient_temperature",
+    "dual_temperature",
+}
 
 
 def appliance_display_name(appliance: Optional[Dict[str, Any]]) -> str:
@@ -32,6 +43,29 @@ def appliance_display_name(appliance: Optional[Dict[str, Any]]) -> str:
         str(appliance.get(field) or "").strip() for field in ("brand", "model")
     ).strip()
     return name or brand_model
+
+
+def _appliances(appliance_info: Optional[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    return [
+        appliance
+        for appliance in ((appliance_info or {}).get("appliances") or [])
+        if isinstance(appliance, dict) and appliance_display_name(appliance)
+    ]
+
+
+def cooking_appliances(appliance_info: Optional[Dict[str, Any]]) -> List[Dict[str, Any]]:
+    """The selected appliances that actually cook something.
+
+    A probe-only entry stays in the equipment list, but it can never be counted as
+    a second cooking appliance: two appliances "in parallel" means two pans on the
+    go, not a pan and a thermometer.
+    """
+    cooks: List[Dict[str, Any]] = []
+    for appliance in _appliances(appliance_info):
+        modes = [str(mode) for mode in (appliance.get("features") or [])]
+        if any(mode not in MONITORING_MODES for mode in modes):
+            cooks.append(appliance)
+    return cooks
 
 
 def _mode_range(feature: Optional[Dict[str, Any]]) -> str:
@@ -80,22 +114,24 @@ def equipment_block(
 
     Only the modes the appliance's own entry publishes are listed, so an appliance
     that does not offer a mode cannot be told to use it, and the model has the
-    ranges needed to keep a phase inside the mode it picked. The primary appliance
-    is marked, because the others are equipment the cook has to hand, not a
-    replacement for the one the recipe is built around.
+    ranges needed to keep a phase inside the mode it picked. With more than one
+    cooking appliance the block says so, because a cook who ticked three of them
+    expects three of them to be used.
     """
-    appliances = (appliance_info or {}).get("appliances") or []
+    cooks = cooking_appliances(appliance_info)
+    parallel = len(cooks) > 1
     lines: List[str] = []
-    for appliance in appliances:
-        if not isinstance(appliance, dict):
-            continue
+    for appliance in _appliances(appliance_info):
         name = appliance_display_name(appliance)
-        if not name:
-            continue
         is_primary = bool(main_appliance_id) and appliance.get(
             "appliance_id"
         ) == main_appliance_id
-        label = " (PRIMARY — the recipe is cooked in this one)" if is_primary else " (available, not the primary appliance)"
+        if is_primary:
+            label = " (PRIMARY — the main dish is cooked here)"
+        elif appliance in cooks:
+            label = " (also selected — cooks in parallel with the primary)"
+        else:
+            label = " (monitoring only — probe and temperature checks)"
         details = appliance.get("feature_details") or {}
         modes = [
             _mode_label(appliance, mode_id)
@@ -113,6 +149,11 @@ def equipment_block(
     block = "\n".join(lines)
     if not block:
         return ""
+    if parallel:
+        block += (
+            "\nThese appliances are on the counter at the same time. Plan the cooking "
+            "so their work overlaps where that saves time."
+        )
     if len(block) > MAX_EQUIPMENT_CHARS:
         block = block[: MAX_EQUIPMENT_CHARS - 1].rstrip() + "…"
     return block
@@ -124,19 +165,26 @@ def primary_appliance_rule(
     """The rule that keeps a recipe inside the appliance the cook selected."""
     if not main_appliance_id:
         return ""
-    appliances = (appliance_info or {}).get("appliances") or []
     main = next(
         (
             appliance
-            for appliance in appliances
-            if isinstance(appliance, dict)
-            and appliance.get("appliance_id") == main_appliance_id
+            for appliance in _appliances(appliance_info)
+            if appliance.get("appliance_id") == main_appliance_id
         ),
         None,
     )
     name = appliance_display_name(main)
     if not name:
         return ""
+    if len(cooking_appliances(appliance_info)) > 1:
+        return (
+            "\nCRITICAL RULE — PRIMARY APPLIANCE:\n"
+            f"The main dish is cooked in the {name}. Cook it with the {name}'s own modes "
+            "as listed below and name the mode you use in the step that uses it. Do NOT "
+            "write a generic oven recipe and merely put the appliance's name in it.\n"
+            f"The {name} is not the only appliance in use: the other selected appliances "
+            "do real work alongside it, so they must appear in the steps as well."
+        )
     return (
         "\nCRITICAL RULE — PRIMARY APPLIANCE:\n"
         f"This recipe MUST be cooked in the {name} from start to finish. Cook with the "
@@ -148,18 +196,35 @@ def primary_appliance_rule(
     )
 
 
+def parallel_appliances_rule(appliance_info: Optional[Dict[str, Any]]) -> str:
+    """The rule that makes several selected appliances work at the same time."""
+    cooks = cooking_appliances(appliance_info)
+    if len(cooks) < 2:
+        return ""
+    names = ", ".join(appliance_display_name(appliance) for appliance in cooks)
+    return (
+        "\nCRITICAL RULE — PARALLEL COOKING:\n"
+        f"The cook selected {len(cooks)} appliances that can cook at the same time: {names}. "
+        "Build the recipe so independent work runs at the same time instead of one step "
+        "after another: main dish in the primary appliance, a side on another, rice or a "
+        "sauce in a third, started in the order that makes them finish together.\n"
+        "Every instruction step MUST name the appliance it runs on and that appliance's "
+        'own mode. Every entry in "phases" MUST carry "appliance_id" (the appliance that '
+        'runs it) and a "mode" belonging to that appliance, with a temperature inside '
+        "that mode's range. Say plainly when a step runs while another is still going."
+    )
+
+
 def compulsory_appliance_rule(
     appliance_info: Optional[Dict[str, Any]], compulsory_appliance_ids: Optional[List[str]]
 ) -> str:
     """Every recipe must use an appliance the cook starred in the ingredient list."""
     if not compulsory_appliance_ids:
         return ""
-    appliances = (appliance_info or {}).get("appliances") or []
     names = [
         appliance_display_name(appliance)
-        for appliance in appliances
-        if isinstance(appliance, dict)
-        and appliance.get("appliance_id") in compulsory_appliance_ids
+        for appliance in _appliances(appliance_info)
+        if appliance.get("appliance_id") in compulsory_appliance_ids
     ]
     names = [name for name in names if name]
     if not names:

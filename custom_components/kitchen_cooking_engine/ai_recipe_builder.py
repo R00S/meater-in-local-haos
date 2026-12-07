@@ -36,6 +36,7 @@ from .ai_appliance_context import (
     appliance_display_name,
     compulsory_appliance_rule,
     equipment_block,
+    parallel_appliances_rule,
     primary_appliance_rule,
 )
 from .ai_prompt_context import cuisine_focus_lines, ingredient_note_lines
@@ -628,7 +629,7 @@ class AIRecipeBuilder:
                     primary_appliance_ingredient = f"use {main_name} cooking programs"
                 primary_appliance_directive = primary_appliance_rule(
                     appliance_info, main_appliance_id
-                ) + compulsory_appliance_rule(
+                ) + parallel_appliances_rule(appliance_info) + compulsory_appliance_rule(
                     appliance_info, compulsory_appliance_ids
                 )
                 if primary_appliance_directive and main_name:
@@ -914,7 +915,9 @@ Make the recipes diverse in cooking methods, flavors, and cuisines.
         # Build primary appliance directive (same logic as _build_suggestion_prompt)
         primary_appliance_directive = primary_appliance_rule(
             appliance_info, main_appliance_id
-        ) + compulsory_appliance_rule(appliance_info, compulsory_appliance_ids)
+        ) + parallel_appliances_rule(appliance_info) + compulsory_appliance_rule(
+            appliance_info, compulsory_appliance_ids
+        )
 
         # Phase 7: Language and measurement system directives for AI
         language_directive = self._build_language_directive(language, measurement_system)
@@ -976,7 +979,8 @@ Format your response as JSON:
   "tips": [{self._get_example_tips(language)}],
   "phases": [
     {{
-      "mode": "oven",
+      "appliance_id": "the id of the appliance that runs this phase",
+      "mode": "that appliance's own mode id",
       "temperature_c": 200,
       "temperature_f": 392,
       "duration_minutes": 25,
@@ -1715,6 +1719,7 @@ temperature fields numeric. Translate only human-facing strings, including phase
                     temperature_f=celsius_to_fahrenheit(temperature_c),
                     duration_minutes=phase_data.get("duration_minutes", 30),
                     description=phase_data.get("description", ""),
+                    appliance_id=str(phase_data.get("appliance_id") or ""),
                 )
                 phases.append(phase)
             

@@ -1,7 +1,7 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 4 Dec 2026
-Last Change: v0.10.8.8 - The selected appliance's own modes and ranges reach the AI prompts, with primary, compulsory and secondary rules
+Last Change: v0.10.8.9 - Several selected appliances cook in parallel and every phase names the appliance that runs it
 """
 
 DOMAIN = "kitchen_cooking_engine"

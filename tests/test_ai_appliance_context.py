@@ -25,7 +25,9 @@ _SPEC.loader.exec_module(_MODULE)
 
 appliance_display_name = _MODULE.appliance_display_name
 compulsory_appliance_rule = _MODULE.compulsory_appliance_rule
+cooking_appliances = _MODULE.cooking_appliances
 equipment_block = _MODULE.equipment_block
+parallel_appliances_rule = _MODULE.parallel_appliances_rule
 primary_appliance_rule = _MODULE.primary_appliance_rule
 BUILDER = (COMPONENT / "ai_recipe_builder.py").read_text(encoding="utf-8")
 API = (COMPONENT / "api.py").read_text(encoding="utf-8")
@@ -85,6 +87,17 @@ STOVETOP = {
     "feature_details": dict([_mode("pan_fry", span=(60, 240))]),
 }
 
+CROCKPOT = {
+    "appliance_id": "custom_crockpot_turbo_express",
+    "name": "Crockpot turbo express",
+    "brand": "",
+    "model": "",
+    "features": ["sear", "slow_cook"],
+    "feature_details": dict(
+        [_mode("sear", "modified", span=(140, 230)), _mode("slow_cook", "modified", span=(80, 100))]
+    ),
+}
+
 PROBE = {
     "appliance_id": "meater_probe",
     "name": "MEATER+",
@@ -120,14 +133,20 @@ class EquipmentBlockTests(unittest.TestCase):
         self.assertIn("Steam + Roast combination for juicy roasts", block)
         self.assertIn("PRIMARY", block)
 
-    def test_secondaries_are_listed_as_available_not_primary(self):
+    def test_the_other_selected_appliances_cook_and_the_probe_only_monitors(self):
         block = equipment_block(_info(NINJA, STOVETOP, PROBE), "ninja_combi_ninja_combi")
         primary_line = next(line for line in block.splitlines() if "Ninja Combi" in line)
         self.assertIn("PRIMARY", primary_line)
-        self.assertNotIn("available", primary_line)
-        for other in ("Induction hub", "MEATER+"):
-            line = next(line for line in block.splitlines() if other in line)
-            self.assertIn("not the primary appliance", line)
+        stove_line = next(line for line in block.splitlines() if "Induction hub" in line)
+        self.assertIn("cooks in parallel with the primary", stove_line)
+        probe_line = next(line for line in block.splitlines() if "MEATER+" in line)
+        self.assertIn("monitoring only", probe_line)
+        self.assertIn("overlaps where that saves time", block)
+
+    def test_one_appliance_is_not_told_to_cook_in_parallel(self):
+        block = equipment_block(_info(NINJA), "ninja_combi_ninja_combi")
+        self.assertNotIn("overlaps", block)
+        self.assertNotIn("cooks in parallel", block)
 
     def test_a_mode_the_entry_does_not_publish_is_never_listed(self):
         block = equipment_block(_info(STOVETOP))
@@ -137,7 +156,7 @@ class EquipmentBlockTests(unittest.TestCase):
 
 class PrimaryRuleTests(unittest.TestCase):
     def test_the_main_appliance_is_named_and_its_phases_are_demanded(self):
-        rule = primary_appliance_rule(_info(NINJA, STOVETOP), "ninja_combi_ninja_combi")
+        rule = primary_appliance_rule(_info(NINJA, PROBE), "ninja_combi_ninja_combi")
         self.assertIn("Ninja Combi", rule)
         self.assertIn('"phases" MUST set "mode"', rule)
         self.assertIn("Do NOT write a generic oven recipe", rule)
@@ -146,6 +165,29 @@ class PrimaryRuleTests(unittest.TestCase):
         self.assertEqual(primary_appliance_rule(_info(NINJA), None), "")
         self.assertEqual(primary_appliance_rule(_info(NINJA), "gone"), "")
         self.assertEqual(primary_appliance_rule(None, "ninja_combi_ninja_combi"), "")
+
+    def test_one_cooking_appliance_is_cooked_in_from_start_to_finish(self):
+        rule = primary_appliance_rule(_info(NINJA, PROBE), "ninja_combi_ninja_combi")
+        self.assertIn("from start to finish", rule)
+        self.assertNotIn("not the only appliance", rule)
+
+    def test_several_cooking_appliances_keep_the_primary_and_use_the_rest(self):
+        rule = primary_appliance_rule(_info(NINJA, STOVETOP), "ninja_combi_ninja_combi")
+        self.assertNotIn("from start to finish", rule)
+        self.assertIn("not the only appliance", rule)
+
+    def test_parallel_cooking_is_demanded_only_with_two_cooks(self):
+        self.assertEqual(parallel_appliances_rule(_info(NINJA, PROBE)), "")
+        self.assertEqual(parallel_appliances_rule(_info(NINJA)), "")
+        rule = parallel_appliances_rule(_info(NINJA, STOVETOP, CROCKPOT))
+        self.assertIn("PARALLEL COOKING", rule)
+        self.assertIn("Ninja Combi, Induction hub, Crockpot", rule)
+        self.assertIn('"appliance_id"', rule)
+        self.assertIn("at the same time", rule)
+
+    def test_the_probe_alone_is_not_a_cooking_appliance(self):
+        self.assertEqual([a["name"] for a in cooking_appliances(_info(NINJA, PROBE))], ["Ninja Combi"])
+        self.assertEqual(len(cooking_appliances(_info(NINJA, STOVETOP, CROCKPOT))), 3)
 
     def test_a_starred_appliance_is_compulsory_in_every_recipe(self):
         rule = compulsory_appliance_rule(_info(NINJA), ["ninja_combi_ninja_combi"])
@@ -166,7 +208,15 @@ class WiringTests(unittest.TestCase):
         for prompt in (suggestion, detail):
             self.assertIn("equipment_block(appliance_info, main_appliance_id)", prompt)
             self.assertIn("primary_appliance_rule(", prompt)
+            self.assertIn("parallel_appliances_rule(appliance_info)", prompt)
             self.assertIn("compulsory_appliance_rule(", prompt)
+
+    def test_a_phase_names_the_appliance_that_runs_it(self):
+        self.assertIn('"appliance_id": "the id of the appliance that runs this phase"', BUILDER)
+        self.assertIn('appliance_id=str(phase_data.get("appliance_id") or "")', BUILDER)
+        self.assertIn('"appliance_id": getattr(p, "appliance_id", "")', API)
+        model = (COMPONENT / "ninja_combi_data.py").read_text(encoding="utf-8")
+        self.assertIn('appliance_id: str = ""', model)
 
     def test_the_slice_carries_the_modes_with_their_ranges(self):
         info = BUILDER[BUILDER.index("async def _get_appliance_info") : BUILDER.index("def _build_suggestion_prompt")]

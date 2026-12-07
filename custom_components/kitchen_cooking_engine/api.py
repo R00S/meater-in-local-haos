@@ -907,6 +907,7 @@ class AIRecipeDetailView(HomeAssistantView):
                 "phases": [
                     {
                         "mode": p.mode,
+                        "appliance_id": getattr(p, "appliance_id", ""),
                         "temperature_c": p.temperature_c,
                         "temperature_f": p.temperature_f,
                         "duration_minutes": p.duration_minutes,
