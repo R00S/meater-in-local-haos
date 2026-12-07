@@ -326,7 +326,8 @@
     "cut_picker": "Styckesdel (valfritt)",
     "cut_picker_hint": "Välj en del så använder AI:n dess egna temperaturer och metoder",
     "cut_picker_none": "Ingen del — låt AI:n välja",
-    "cut_picker_chosen": "Vald del"
+    "cut_picker_chosen": "Vald del",
+    "cut_picker_auto": "Hittad från dina ingredienser — byt om det inte stämmer"
   },
   "recipe_cook": {
     "overview_title": "📋 Receptöversikt",

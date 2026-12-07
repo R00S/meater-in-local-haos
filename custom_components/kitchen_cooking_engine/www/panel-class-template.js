@@ -128,6 +128,7 @@ class KitchenCookingPanel extends LitElement {
       _aiDishSeed: { type: String },
       _meaterCuisine: { type: String },
       _aiPickedCutSlug: { type: String },
+      _aiCutDismissed: { type: Boolean },
       _aiMaxTime: { type: Number },
       _aiSelectedCuisines: { type: Array },
       _aiExpandedRegions: { type: Array },
@@ -287,6 +288,7 @@ class KitchenCookingPanel extends LitElement {
     this._aiDishSeed = null; // C3: a named dish the user tapped
     this._meaterCuisine = null; // B3: cuisine the cut tree is ordered by
     this._aiPickedCutSlug = null; // A6: the cut the AI wizard was given
+    this._aiCutDismissed = false; // the reader said "no cut", so the guess stays off
     this._aiMaxTime = 0;  // 0 = no limit; otherwise max minutes (step 15, up to 240)
     this._aiSelectedCuisines = []; // Multi-select cuisine/region list
     this._aiExpandedRegions = []; // Which region dropdowns are open
@@ -4804,12 +4806,58 @@ class KitchenCookingPanel extends LitElement {
   }
 
   /**
+   * The cut the selected ingredients already name, so the optional step needs no
+   * hunting in a long list. A chip carries the catalogue's English name while the
+   * reader sees the localized one, so both are compared against the names the
+   * cut's own file publishes. Two different cuts sharing a name are left to the
+   * reader instead of guessing, and an ingredient that names no cut matches none.
+   */
+  _aiAutoCutSlug() {
+    const selected = this._selectedIngredients || [];
+    if (!selected.length) return null;
+    const normalize = (value) => String(value || '').toLowerCase().replace(/\s+/g, ' ').trim();
+    const wanted = new Set();
+    for (const ingredient of selected) {
+      const stored = normalize(ingredient && ingredient.name);
+      if (stored) wanted.add(stored);
+      const shown = normalize(this._lookupIngDisplayName(ingredient && ingredient.name));
+      if (shown) wanted.add(shown);
+    }
+    if (!wanted.size) return null;
+
+    const hits = [];
+    for (const option of this._aiCutOptions()) {
+      const cut = option.cut || {};
+      const names = [cut.name, cut.name_sv, cut.name_da].map(normalize).filter(Boolean);
+      const matched = new Set(names.filter(name => wanted.has(name)));
+      if (matched.size) hits.push({ slug: option.slug, score: matched.size });
+    }
+    if (!hits.length) return null;
+
+    const best = Math.max(...hits.map(hit => hit.score));
+    const slugs = [...new Set(hits.filter(hit => hit.score === best).map(hit => hit.slug))];
+    return slugs.length === 1 ? slugs[0] : null;
+  }
+
+  /**
+   * The cut the wizard will actually send: the reader's own pick first, then the
+   * one the ingredients name, unless the reader dismissed the guess.
+   */
+  _aiEffectiveCutSlug() {
+    if (this._aiPickedCutSlug) return this._aiPickedCutSlug;
+    if (this._aiCutDismissed) return null;
+    return this._aiAutoCutSlug();
+  }
+
+  /**
    * A6: optional cut step in the wizard — skipping it changes nothing.
    */
   _renderAICutPicker() {
     const options = this._aiCutOptions();
     if (!options.length) return html``;
-    const picked = options.find(o => o.slug === this._aiPickedCutSlug);
+    const auto = this._aiAutoCutSlug();
+    const effective = this._aiEffectiveCutSlug();
+    const picked = options.find(o => o.slug === effective);
     return html`
       <ha-card>
         <div class="card-content">
@@ -4817,16 +4865,22 @@ class KitchenCookingPanel extends LitElement {
           <p style="margin:0 0 8px 0;font-size:0.85em;color:var(--secondary-text-color);">${this._t('ai_recipe.cut_picker_hint')}</p>
           <select
             style="width:100%;padding:8px;border-radius:8px;border:1px solid var(--divider-color);background:var(--primary-background-color);color:var(--primary-text-color);"
-            .value=${this._aiPickedCutSlug || ''}
-            @change=${(e) => { this._aiPickedCutSlug = e.target.value || null; this.requestUpdate(); }}>
+            .value=${effective || ''}
+            @change=${(e) => {
+              this._aiPickedCutSlug = e.target.value || null;
+              // An explicit "no cut" outranks the guess, so it is remembered.
+              this._aiCutDismissed = !e.target.value;
+              this.requestUpdate();
+            }}>
             <option value="">${this._t('ai_recipe.cut_picker_none')}</option>
             ${options.map(option => html`
-              <option value="${option.slug}" ?selected=${this._aiPickedCutSlug === option.slug}>${option.label}</option>
+              <option value="${option.slug}" ?selected=${effective === option.slug}>${option.label}</option>
             `)}
           </select>
           ${picked ? html`
             <p style="margin:8px 0 0 0;font-size:0.82em;color:var(--secondary-text-color);">
               ${this._t('ai_recipe.cut_picker_chosen')}: <strong>${this._localizedField(picked.cut, 'name')}</strong>
+              ${effective === auto ? html`<br><span>${this._t('ai_recipe.cut_picker_auto')}</span>` : ''}
             </p>
           ` : ''}
         </div>
@@ -8103,9 +8157,11 @@ class KitchenCookingPanel extends LitElement {
    */
   _buildCutContext() {
     let cut = this._getSelectedCutData ? this._getSelectedCutData() : null;
-    // A6: a cut picked inside the wizard wins over the MEATER selection.
-    if (!cut && this._aiPickedCutSlug && typeof EXP_TREE !== 'undefined') {
-      const picked = this._aiCutOptions().find(o => o.slug === this._aiPickedCutSlug);
+    // A6: a cut picked inside the wizard wins over the MEATER selection, and the
+    // cut the ingredients name stands in for a pick the reader never made.
+    const wizardSlug = this._aiEffectiveCutSlug();
+    if (!cut && wizardSlug && typeof EXP_TREE !== 'undefined') {
+      const picked = this._aiCutOptions().find(o => o.slug === wizardSlug);
       cut = picked ? picked.cut : null;
     }
     if (!cut) return null;

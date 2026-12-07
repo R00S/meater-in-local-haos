@@ -326,7 +326,8 @@
     "cut_picker": "Cut (optional)",
     "cut_picker_hint": "Pick a cut and the AI uses its own temperatures and methods",
     "cut_picker_none": "No cut — let the AI choose",
-    "cut_picker_chosen": "Cut"
+    "cut_picker_chosen": "Cut",
+    "cut_picker_auto": "Found from your ingredients — change it if that is not right"
   },
   "recipe_cook": {
     "overview_title": "📋 Recipe Overview",

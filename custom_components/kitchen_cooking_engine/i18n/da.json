@@ -326,7 +326,8 @@
     "cut_picker": "Udskæring (valgfrit)",
     "cut_picker_hint": "Vælg en udskæring, så bruger AI'en dens egne temperaturer og metoder",
     "cut_picker_none": "Ingen udskæring — lad AI'en vælge",
-    "cut_picker_chosen": "Valgt udskæring"
+    "cut_picker_chosen": "Valgt udskæring",
+    "cut_picker_auto": "Fundet ud fra dine ingredienser — skift hvis det ikke passer"
   },
   "recipe_cook": {
     "overview_title": "📋 Opskriftsoversigt",

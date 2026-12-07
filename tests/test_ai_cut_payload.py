@@ -47,6 +47,7 @@ class CutPayloadTests(unittest.TestCase):
 const D = JSON.parse(fs.readFileSync({json.dumps(str(data_path))}, 'utf8'));
 globalThis.RECIPE_INDEX = D.recipes;
 globalThis.CUT_PROFILES_SV = D.profiles;
+globalThis.EXP_TREE = {{}};
 class T {{
 {cls.method}
   _getSelectedCutData() {{ return this._cut; }}
@@ -54,18 +55,26 @@ class T {{
   _localizedField(item, field, fallback, alt) {{
     return item[field] || alt || fallback || '';
   }}
+  _aiEffectiveCutSlug() {{ return this._wizardSlug || null; }}
+  _aiCutOptions() {{
+    return [{{ slug: 'pork_chop', cut: {{ id: 'pork_chop', slug: 'pork_chop', name: 'Pork Chop' }} }}];
+  }}
 }}
 const t = new T();
 t._language = 'sv';
 t._selectedDoneness = 'medium';
 t._temps = {{ c: 63, f: 145 }};
+t._wizardSlug = null;
 t._cut = {{ id: 'pork_chop', slug: 'pork_chop', name: 'Pork Chop' }};
 const swedish = t._buildCutContext();
 t._language = 'en';
 const english = t._buildCutContext();
 t._cut = null;
+t._wizardSlug = 'pork_chop';
+const fromWizard = t._buildCutContext();
+t._wizardSlug = null;
 const none = t._buildCutContext();
-console.log(JSON.stringify({{ swedish, english, none }}));
+console.log(JSON.stringify({{ swedish, english, fromWizard, none }}));
 """
         script = Path(cls.tmpdir) / "cut.js"
         script.write_text(harness, encoding="utf-8")
@@ -91,6 +100,12 @@ console.log(JSON.stringify({{ swedish, english, none }}));
     def test_english_output_sends_no_swedish_profile(self):
         self.assertEqual(self.payload["english"]["profile_sv"], "")
         self.assertEqual(self.payload["english"]["slug"], "pork_chop")
+
+    def test_the_wizard_pick_fills_the_same_slice(self):
+        from_wizard = self.payload["fromWizard"]
+        self.assertEqual(from_wizard["slug"], "pork_chop")
+        self.assertEqual(from_wizard["target_temp_c"], 63)
+        self.assertIn("oven_roast", from_wizard["methods"])
 
     def test_no_cut_is_null(self):
         self.assertIsNone(self.payload["none"])

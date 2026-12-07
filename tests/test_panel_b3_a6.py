@@ -46,7 +46,8 @@ class WizardCutPickerTests(unittest.TestCase):
         start = TEMPLATE.index("_buildCutContext() {")
         end = TEMPLATE.index("\n  }\n", start)
         block = TEMPLATE[start:end]
-        self.assertIn("this._aiPickedCutSlug", block)
+        # The wizard's own pick (or the cut the ingredients name) is what fills it.
+        self.assertIn("this._aiEffectiveCutSlug()", block)
         self.assertIn("slug: slug,", block)
 
     def test_labels_exist_in_all_three_languages(self):
