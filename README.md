@@ -713,7 +713,15 @@ The data structure is informed by the MEATER app's organization (for comprehensi
    > own, so a probe the block or the phone app is holding cannot be read by the ESP32 at the same
    > time. For that setup [MEATER Cloud](https://www.home-assistant.io/integrations/meater/) keeps
    > the block's display and its range boost, and KCE reads the cloud sensors like any other
-   > entity.
+   > entity. A MEATER Block or Smart Charger is also a connectable device in its own right —
+   > Emkraan's integration adds it as "MEATER Block {address}" and reads through it; this repo's
+   > setup still offers probes only.
+   >
+   > **MEATER Pro / MEATER 2 Plus:** the probe advertises `c9e2746c-…`, which is what
+   > [`meater-pro.yaml`](meater-pro.yaml) reads. Its dock advertises `dcbb67ca-…` (local name
+   > "MEATER2") and is *not* a connection target at all: no temperature or battery
+   > characteristics, and a connect attempt answers ATT `0x0e` ([Emkraan's `const.py`](https://github.com/Emkraan/homeassistant-meater/blob/main/custom_components/meater_ble/const.py)).
+   > So for a Pro there is no relay to bypass — the dock never served the data.
    >
    > **More than one probe?** Add each probe on its own. The first of a family is written to
    > `meater_mac_address` / `meater_pro_mac_address`; a second one goes to
