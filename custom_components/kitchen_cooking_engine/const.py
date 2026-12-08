@@ -1,7 +1,9 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.23 - MEATER Link's switch is in Settings and was turned on in the emulator, but the
+Last Change: v0.10.9.24 - scripts/meater_emulator.sh: one command per step to run the app in an emulator,
+check the ports, and fire the probe packet from inside the guest.
+v0.10.9.23 - MEATER Link's switch is in Settings and was turned on in the emulator, but the
 listener still does not start: its gate is a different stored flag set by the older devices list.
 v0.10.9.22 - The app was run in an Android emulator here: it installs and works, but nothing
 listens on 7878/7887 until its own MEATER Link switch (a stored flag, default off) is enabled.

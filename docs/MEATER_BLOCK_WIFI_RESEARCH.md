@@ -428,3 +428,11 @@ and `v6/O.D` — the older devices list, which the current build does not route 
 Practical conclusion: with no paired device and without that older screen, MEATER Link's service is
 never started, so nothing listens on 7878/7887 and the probe simulator cannot be reached. Whether a
 genuinely paired probe would start it is untested — that is inference, not observation.
+
+### Running the emulator yourself
+
+`scripts/meater_emulator.sh` wraps what was done by hand here: `setup` fetches the SDK, an Android 33
+image and creates an AVD (about 2 GB, outside the repo), `start` boots it, `install`/`launch` put the
+MEATER app in it, `ports` reports whether 7878/7887 are bound, `send` pushes a static 14-byte sender
+and fires the probe packet at `127.0.0.1:7887`, and `ui`/`tap` drive the app. The sender lives in the
+guest because an adb forward is TCP-only and the guest's `10.0.2.16` is not reachable from the host.
