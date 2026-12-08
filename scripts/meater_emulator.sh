@@ -12,6 +12,7 @@
 #   scripts/meater_emulator.sh send             # push a 14-byte probe packet to 127.0.0.1:7887
 #   scripts/meater_emulator.sh ui               # print the on-screen text and coordinates
 #   scripts/meater_emulator.sh tap 540 1994     # tap a point on the screen
+#   scripts/meater_emulator.sh probe            # advertise as a virtual MEATER probe (needs Bumble)
 #
 # What to expect: on a fresh install nothing listens on 7878 or 7887, because MeaterLinkService only
 # starts once QSG_PERMISSION_PASSED is set (see docs/MEATER_BLOCK_WIFI_RESEARCH.md). `ports` tells you
@@ -160,6 +161,12 @@ cmd_ui() {
     | sed 's/text="\([^"]*\)".*bounds="\([^"]*\)"/\2  \1/' | head -40
 }
 
+cmd_probe() {
+  local python="${MEATER_EMU_PYTHON:-python3}"
+  "$python" -c "import bumble" 2>/dev/null || die "Bumble saknas: pip install 'bumble[android]' (sätt MEATER_EMU_PYTHON)"
+  exec "$python" "$(dirname "$0")/meater_ble_peripheral.py" "$@"
+}
+
 cmd_tap() {
   android_env
   [ -n "${1:-}" ] && [ -n "${2:-}" ] || die "ange x och y, till exempel: tap 540 1994"
@@ -175,6 +182,7 @@ case "${1:-}" in
   send) shift; cmd_send "$@" ;;
   ui) shift; cmd_ui "$@" ;;
   tap) shift; cmd_tap "$@" ;;
+  probe) shift; cmd_probe "$@" ;;
   *)
     sed -n '2,25p' "$0" | sed 's/^# \{0,1\}//'
     exit 2
