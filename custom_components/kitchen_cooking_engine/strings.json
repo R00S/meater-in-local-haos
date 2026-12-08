@@ -27,10 +27,33 @@
           "persistent_notifications": "Show cooking notifications in the Home Assistant sidebar (can be disabled if using custom notifications)",
           "temperature_unit": "Choose Celsius or Fahrenheit for display"
         }
+      },
+      "meater_probe": {
+        "title": "Find your MEATER probe",
+        "description": "Heard {found} MEATER device(s). {reason}",
+        "data": {
+          "probe_address": "Probe",
+          "write_secrets": "Write the address to secrets.yaml",
+          "secrets_path": "ESPHome secrets.yaml"
+        },
+        "data_description": {
+          "probe_address": "The probe is heard over Bluetooth without being connected. A charger or a Block is listed too, but cannot be used — it will say why.",
+          "write_secrets": "Writes meater_mac_address or meater_pro_mac_address into the file the ESPHome build reads. The previous file is kept as secrets.yaml.bak.",
+          "secrets_path": "Only change this if your ESPHome add-on keeps its configuration somewhere other than /config/esphome."
+        }
+      },
+      "meater_probe_done": {
+        "title": "Probe address",
+        "description": "{summary}"
       }
     },
     "error": {
       "sensor_not_found": "The selected sensor was not found.",
+      "no_probes_found": "That probe was not heard. Try again with the probe out of its charger.",
+      "probe_is_charger": "That is the MEATER charger. It answers a connection with an error; pick the probe itself.",
+      "probe_is_block": "That is the MEATER Block base station. Its probes advertise separately — pick one of those.",
+      "probe_model_unknown": "The probe was heard but its model is not visible yet. Try again, or copy the address from the log.",
+      "secrets_write_failed": "The address could not be written to secrets.yaml. Check the path and its permissions.",
       "unknown": "An unexpected error occurred.",
       "no_features_selected": "Please select at least one feature for your custom appliance."
     },

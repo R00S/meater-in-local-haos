@@ -1,0 +1,208 @@
+"""A probe is found from its advertisements, and its address lands in secrets.yaml.
+
+The ESPHome config needs the probe's address at build time, so the only thing Home
+Assistant can do is hear the probe and write the address where the build reads it. Both
+halves are pure Python here: what an advertisement is, and how the user's secrets file is
+edited without disturbing anything else in it.
+"""
+
+from __future__ import annotations
+
+import importlib.util
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+COMPONENT = ROOT / "custom_components" / "kitchen_cooking_engine"
+
+# Loaded by path: the package __init__ pulls Home Assistant in, and this module is pure.
+_SPEC = importlib.util.spec_from_file_location("meater_setup", COMPONENT / "meater_setup.py")
+_MODULE = importlib.util.module_from_spec(_SPEC)
+_SPEC.loader.exec_module(_MODULE)
+sys.modules["meater_setup"] = _MODULE
+
+meater_setup = _MODULE
+
+
+class ClassifyProbeTest(unittest.TestCase):
+    def test_plus_advertises_its_service(self):
+        probe = meater_setup.classify_probe("MEATER", [meater_setup.MEATER_PLUS_SERVICE])
+        self.assertEqual(probe["family"], meater_setup.FAMILY_PLUS)
+        self.assertEqual(probe["secrets_key"], "meater_mac_address")
+        self.assertEqual(probe["yaml_file"], "meater.yaml")
+        self.assertTrue(probe["usable"])
+
+    def test_pro_advertises_the_pro_service(self):
+        probe = meater_setup.classify_probe(
+            "MEATER", [meater_setup.MEATER_PRO_SERVICE.upper()]
+        )
+        self.assertEqual(probe["family"], meater_setup.FAMILY_PRO)
+        self.assertEqual(probe["secrets_key"], "meater_pro_mac_address")
+        self.assertEqual(probe["yaml_file"], "meater-pro.yaml")
+        self.assertTrue(probe["usable"])
+
+    def test_charger_is_recognised_and_rejected(self):
+        probe = meater_setup.classify_probe("", [meater_setup.MEATER_DOCK_SERVICE])
+        self.assertEqual(probe["family"], meater_setup.FAMILY_DOCK)
+        self.assertFalse(probe["usable"])
+        self.assertEqual(probe["error_key"], "probe_is_charger")
+
+    def test_block_is_a_base_station_not_a_probe(self):
+        probe = meater_setup.classify_probe("MEATER Block")
+        self.assertEqual(probe["family"], meater_setup.FAMILY_BLOCK)
+        self.assertFalse(probe["usable"])
+        self.assertIsNone(probe["secrets_key"])
+
+    def test_apption_labs_id_alone_means_the_model_is_not_visible_yet(self):
+        probe = meater_setup.classify_probe(
+            "", manufacturer_ids=[meater_setup.APPTION_LABS_MANUFACTURER_ID]
+        )
+        self.assertEqual(probe["family"], meater_setup.FAMILY_UNKNOWN)
+        self.assertFalse(probe["usable"])
+        self.assertEqual(probe["error_key"], "probe_model_unknown")
+
+    def test_someone_elses_advertisement_is_ignored(self):
+        self.assertIsNone(meater_setup.classify_probe("Aranet4", ["f0cd1400-95da-4f4b-8b2a-8a4d0d1a1f0e"]))
+
+
+class DescribeProbesTest(unittest.TestCase):
+    def test_packets_are_merged_per_address_before_the_family_is_decided(self):
+        heard: dict = {}
+        # The service arrives in one packet and the name in another, which is what a proxy
+        # forwards. Neither alone says "MEATER Pro".
+        meater_setup.merge_advertisement(
+            heard, "aa:bb:cc:dd:ee:01", None, [meater_setup.MEATER_PRO_SERVICE], [], -61
+        )
+        meater_setup.merge_advertisement(heard, "AA:BB:CC:DD:EE:01", "MEATER", [], [], -58)
+
+        probes = meater_setup.describe_probes(heard)
+
+        self.assertEqual(len(probes), 1)
+        self.assertEqual(probes[0]["address"], "AA:BB:CC:DD:EE:01")
+        self.assertEqual(probes[0]["family"], meater_setup.FAMILY_PRO)
+        self.assertEqual(probes[0]["rssi"], -58)
+
+    def test_usable_probes_come_first(self):
+        heard: dict = {}
+        meater_setup.merge_advertisement(heard, "AA:BB:CC:DD:EE:02", "MEATER Block")
+        meater_setup.merge_advertisement(
+            heard, "AA:BB:CC:DD:EE:03", "MEATER", [meater_setup.MEATER_PLUS_SERVICE]
+        )
+
+        probes = meater_setup.describe_probes(heard)
+
+        self.assertEqual([probe["address"] for probe in probes], ["AA:BB:CC:DD:EE:03", "AA:BB:CC:DD:EE:02"])
+
+    def test_option_label_says_why_a_charger_cannot_be_used(self):
+        probe = meater_setup.classify_probe("", [meater_setup.MEATER_DOCK_SERVICE])
+        probe["address"] = "AA:BB:CC:DD:EE:04"
+        probe["rssi"] = -70
+        label = meater_setup.probe_option_label(probe)
+        self.assertIn("AA:BB:CC:DD:EE:04", label)
+        self.assertIn("charger", label)
+
+
+class UpdateSecretsTextTest(unittest.TestCase):
+    def test_missing_key_is_appended_with_a_header(self):
+        text = 'wifi_ssid: "hemma"\nota_password: "x"\n'
+
+        updated = meater_setup.update_secrets_text(text, "meater_mac_address", "AA:BB:CC:DD:EE:FF")
+
+        self.assertTrue(updated.startswith(text))
+        self.assertIn("# MEATER probe address", updated)
+        self.assertIn('meater_mac_address: "AA:BB:CC:DD:EE:FF"', updated)
+
+    def test_existing_key_is_replaced_in_place_and_comments_survive(self):
+        text = (
+            "# mina nycklar\n"
+            'meater_mac_address: "11:22:33:44:55:66"\n'
+            'meater_pro_mac_address: "AA:AA:AA:AA:AA:AA"\n'
+            "\n"
+            "# wifi\n"
+            'wifi_ssid: "hemma"\n'
+        )
+
+        updated = meater_setup.update_secrets_text(text, "meater_mac_address", "AA:BB:CC:DD:EE:FF")
+
+        self.assertIn('# mina nycklar', updated)
+        self.assertIn('# wifi', updated)
+        self.assertIn('wifi_ssid: "hemma"', updated)
+        self.assertIn('meater_mac_address: "AA:BB:CC:DD:EE:FF"', updated)
+        # The other family's key is untouched.
+        self.assertIn('meater_pro_mac_address: "AA:AA:AA:AA:AA:AA"', updated)
+        self.assertEqual(updated.count("meater_mac_address"), 1)
+
+    def test_crlf_endings_survive(self):
+        text = 'wifi_ssid: "hemma"\r\nmeater_mac_address: "11:22:33:44:55:66"\r\n'
+
+        updated = meater_setup.update_secrets_text(text, "meater_mac_address", "AA:BB:CC:DD:EE:FF")
+
+        self.assertIn('meater_mac_address: "AA:BB:CC:DD:EE:FF"\r\n', updated)
+        self.assertNotIn("\n\n", updated.replace("\r\n", "\n"))
+
+    def test_commented_out_key_is_not_treated_as_the_key(self):
+        text = '# meater_mac_address: "11:22:33:44:55:66"\n'
+
+        updated = meater_setup.update_secrets_text(text, "meater_mac_address", "AA:BB:CC:DD:EE:FF")
+
+        self.assertIn('# meater_mac_address: "11:22:33:44:55:66"', updated)
+        self.assertIn('meater_mac_address: "AA:BB:CC:DD:EE:FF"', updated)
+
+    def test_an_unknown_key_or_bad_address_is_refused(self):
+        with self.assertRaises(ValueError):
+            meater_setup.update_secrets_text("", "wifi_password", "AA:BB:CC:DD:EE:FF")
+        with self.assertRaises(ValueError):
+            meater_setup.update_secrets_text("", "meater_mac_address", "not-a-mac")
+
+    def test_unchanged_text_is_byte_identical(self):
+        text = 'meater_mac_address: "AA:BB:CC:DD:EE:FF"\n'
+        self.assertEqual(
+            meater_setup.update_secrets_text(text, "meater_mac_address", "AA:BB:CC:DD:EE:FF"),
+            text,
+        )
+
+
+class WriteSecretsFileTest(unittest.TestCase):
+    def test_writes_backup_and_keeps_the_rest_of_the_file(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "secrets.yaml"
+            path.write_text('wifi_ssid: "hemma"\n', encoding="utf-8")
+
+            result = meater_setup.write_secrets_file(path, "meater_mac_address", "AA:BB:CC:DD:EE:FF")
+
+            self.assertTrue(result["changed"])
+            self.assertEqual(result["key"], "meater_mac_address")
+            self.assertEqual(Path(result["backup"]).read_text(encoding="utf-8"), 'wifi_ssid: "hemma"\n')
+            self.assertIn('wifi_ssid: "hemma"', path.read_text(encoding="utf-8"))
+            self.assertIn('meater_mac_address: "AA:BB:CC:DD:EE:FF"', path.read_text(encoding="utf-8"))
+            self.assertFalse(path.with_name("secrets.yaml.tmp").exists())
+
+    def test_second_write_of_the_same_value_changes_nothing(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "secrets.yaml"
+
+            first = meater_setup.write_secrets_file(path, "meater_mac_address", "AA:BB:CC:DD:EE:FF")
+            second = meater_setup.write_secrets_file(path, "meater_mac_address", "AA:BB:CC:DD:EE:FF")
+
+            self.assertTrue(first["changed"])
+            self.assertFalse(second["changed"])
+            self.assertIsNone(second["backup"])
+
+    def test_missing_file_is_created_under_the_expected_directory(self):
+        with tempfile.TemporaryDirectory() as directory:
+            path = Path(directory) / "esphome" / "secrets.yaml"
+
+            meater_setup.write_secrets_file(path, "meater_pro_mac_address", "AA:BB:CC:DD:EE:01")
+
+            self.assertIn('meater_pro_mac_address: "AA:BB:CC:DD:EE:01"', path.read_text(encoding="utf-8"))
+
+    def test_default_path_is_the_esphome_component_directory(self):
+        self.assertEqual(
+            meater_setup.default_secrets_path("/config"), "/config/esphome/secrets.yaml"
+        )
+
+
+if __name__ == "__main__":
+    unittest.main()

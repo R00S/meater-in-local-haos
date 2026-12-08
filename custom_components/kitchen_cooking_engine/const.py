@@ -1,10 +1,14 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.3 - The MEATER reader takes on what field testing established: a stall
-watchdog and an active-read keepalive in both the Android app and the ESPHome config, MEATER
-Pro / 2 Plus payloads, an ambient plausibility guard, and manufacturer-ID discovery in the
-app. Still in this line: an agent that answers with an empty [] has failed, not answered: the
+Last Change: v0.10.9.5 - The config flow hears nearby MEATER probes through Home Assistant's
+Bluetooth integration, without connecting to them, and writes the chosen address into the
+ESPHome secrets.yaml — so the address no longer has to be hunted down in a third-party
+scanner app. It also says which YAML file matches the probe it heard. Still in this line: one
+ESPHome file per probe family (meater.yaml for MEATER / MEATER+, meater-pro.yaml for MEATER
+Pro / 2 Plus, because a BLE sensor binds to a single service UUID), a stall watchdog and an
+active-read keepalive in both readers, an ambient plausibility guard, and manufacturer-ID
+discovery in the app. Also still in this line: an agent that answers with an empty [] has failed, not answered: the
 parser rides along as a validator, so the backup agent is asked instead of the cook seeing an
 error. Also still in this line: the AI call waits as long as the provider asks (up to 60 s)
 before handing over, the recipe is written for a cook first and the appliances second, and a

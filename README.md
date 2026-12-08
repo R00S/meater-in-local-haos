@@ -657,7 +657,9 @@ The data structure is informed by the MEATER app's organization (for comprehensi
 │       └── www/                   # Frontend panel
 │           ├── panel-class-template.js   # UI source (edit this)
 │           └── kitchen-cooking-panel.js  # Auto-generated (do not edit)
-├── meater.yaml                    # ESPHome BLE client config
+├── meater.yaml                    # ESPHome BLE client config (MEATER / MEATER+)
+├── meater-pro.yaml                # ESPHome BLE client config (MEATER Pro / 2 Plus)
+├── meater-find.yaml               # Bootstrap: proxy + prints heard MEATER addresses
 ├── hacs.json                      # HACS repository config
 ├── docs/
 │   ├── TERMS_OF_REFERENCE.md      # Original project specification
@@ -684,9 +686,19 @@ The data structure is informed by the MEATER app's organization (for comprehensi
    ```
    Edit with your WiFi credentials, API key, and MEATER MAC address.
 
-   > **MEATER Pro / MEATER 2 Plus?** The same YAML reads them: set the substitutions at the top
-   > of `meater.yaml` to `meater_pro: "true"` and
-   > `meater_service_uuid: "c9e2746c-59f1-4e54-a0dd-e1e54555cf8b"`.
+   > **No scanner app needed:** add the integration in Home Assistant and pick *MEATER+ Temperature
+   > Probe*. The setup flow listens to the probe's own Bluetooth advertisements — no connection,
+   > no third-party app — and writes the address into `secrets.yaml` for you, keeping a `.bak` of
+   > the old file, and names the YAML file that matches the probe it heard. Nothing in the house
+   > hears BLE yet? Flash [`meater-find.yaml`](meater-find.yaml) once: it starts a Bluetooth proxy
+   > and prints every MEATER address it hears.
+   >
+   > **MEATER Pro / MEATER 2 Plus?** Flash `meater-pro.yaml` instead, and put that probe's MAC in
+   > `secrets.yaml` as `meater_pro_mac_address`. One firmware reads one probe family: ESPHome
+   > binds every BLE sensor to a single service UUID, and the Pro's 12-byte payload lives on a
+   > different service, so the two cannot share a file. Reading both probes at once works on one
+   > ESP32 — copy the blocks from `meater-pro.yaml` into `meater.yaml` (every id there is
+   > prefixed `meater_pro_`, so nothing collides) — or flash it to a second board.
    > **Already on Home Assistant?** [Emkraan/homeassistant-meater](https://github.com/Emkraan/homeassistant-meater)
    > reads the probe directly on the HA host or through any Bluetooth proxy, with no ESPHome
    > config at all — see the HACS table above.
@@ -703,9 +715,11 @@ The data structure is informed by the MEATER app's organization (for comprehensi
    - Configure with your MEATER temperature sensor
 
 ### Finding Your MEATER MAC Address
-- Use a BLE scanner app (nRF Connect, BLE Scanner, LightBlue)
-- Look for a device named "MEATER"
-- Note the MAC address (format: XX:XX:XX:XX:XX:XX)
+- **Automatic:** the integration's setup flow hears the probe and writes the address to
+  `secrets.yaml` (see *No scanner app needed* above)
+- **From the ESPHome log:** flash `meater-find.yaml` and read `AA:BB:CC:DD:EE:FF  MEATER`
+- **With a scanner app** (nRF Connect, BLE Scanner, LightBlue): look for a device named
+  "MEATER" and note the MAC address (format: XX:XX:XX:XX:XX:XX)
 
 ## 📋 Documentation
 

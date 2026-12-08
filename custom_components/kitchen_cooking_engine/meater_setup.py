@@ -1,0 +1,243 @@
+"""Find a MEATER probe's BLE address and put it where the ESP32 firmware reads it.
+
+`ble_client` takes a static `mac_address`, so an ESPHome build needs the address before it
+exists — nothing at runtime can fill it in. What Home Assistant *can* do is hear the probe's
+advertisements (no connection, no third-party scanner app) and write the chosen address into
+the ESPHome `secrets.yaml` that the firmware build reads. That is the whole job of this
+module.
+
+Pure Python on purpose: no Home Assistant imports, so the config flow can decide when
+Bluetooth is unavailable and the logic is unit-testable without an HA instance.
+"""
+
+from __future__ import annotations
+
+import os
+import re
+import shutil
+from pathlib import Path
+from typing import Any, Iterable, Mapping
+
+# Apption Labs, the manufacturer of every MEATER. The manufacturer ID rides in the primary
+# advertising packet, which is also what a Bluetooth proxy forwards most reliably.
+APPTION_LABS_MANUFACTURER_ID = 0x037B
+
+# The service a probe of each family advertises. A probe only reports its own family, and
+# the charger advertises itself separately — connecting to the charger is not possible.
+MEATER_PLUS_SERVICE = "a75cc7fc-c956-488f-ac2a-2dbc08b63a04"
+MEATER_PRO_SERVICE = "c9e2746c-59f1-4e54-a0dd-e1e54555cf8b"
+MEATER_DOCK_SERVICE = "dcbb67ca-64fb-41a3-99d1-5d9fd8cf33ca"
+
+FAMILY_PLUS = "plus"
+FAMILY_PRO = "pro"
+FAMILY_BLOCK = "block"
+FAMILY_DOCK = "dock"
+FAMILY_UNKNOWN = "unknown"
+
+# Which secrets key and which YAML file belong to each family.
+SECRETS_KEY_BY_FAMILY: dict[str, str] = {
+    FAMILY_PLUS: "meater_mac_address",
+    FAMILY_PRO: "meater_pro_mac_address",
+}
+YAML_FILE_BY_FAMILY: dict[str, str] = {
+    FAMILY_PLUS: "meater.yaml",
+    FAMILY_PRO: "meater-pro.yaml",
+}
+LABEL_BY_FAMILY: dict[str, str] = {
+    FAMILY_PLUS: "MEATER / MEATER+",
+    FAMILY_PRO: "MEATER Pro / MEATER 2 Plus",
+    FAMILY_BLOCK: "MEATER Block",
+    FAMILY_DOCK: "MEATER charger",
+    FAMILY_UNKNOWN: "MEATER (model not reported)",
+}
+
+# Why a probe that was heard still cannot be written, as a translation key.
+ERROR_KEY_BY_FAMILY: dict[str, str] = {
+    FAMILY_BLOCK: "probe_is_block",
+    FAMILY_DOCK: "probe_is_charger",
+    FAMILY_UNKNOWN: "probe_model_unknown",
+}
+
+MAC_RE = re.compile(r"^(?:[0-9A-Fa-f]{2}:){5}[0-9A-Fa-f]{2}$")
+DEFAULT_ESPHOME_DIR = "esphome"
+DEFAULT_SECRETS_NAME = "secrets.yaml"
+
+
+def _normalise_uuid(value: str) -> str:
+    """Lower-case a UUID and strip the braces some APIs keep around it."""
+    return value.strip().lower().strip("{}")
+
+
+def classify_probe(
+    name: str | None,
+    service_uuids: Iterable[str] | None = None,
+    manufacturer_ids: Iterable[int] | None = None,
+) -> dict[str, Any] | None:
+    """Describe what a heard advertisement is, or None when it is not a MEATER.
+
+    The family decides both the secrets key and which YAML file reads the probe. A Block and
+    a charger are heard too, and both are reported so the user is told why they cannot be
+    used instead of silently getting nothing.
+    """
+    services = {_normalise_uuid(uuid) for uuid in service_uuids or ()}
+    manufacturer = {int(entry) for entry in manufacturer_ids or ()}
+    lowered_name = (name or "").lower()
+
+    if MEATER_DOCK_SERVICE in services:
+        family = FAMILY_DOCK
+    elif MEATER_PRO_SERVICE in services:
+        family = FAMILY_PRO
+    elif MEATER_PLUS_SERVICE in services:
+        family = FAMILY_PLUS
+    elif "block" in lowered_name:
+        family = FAMILY_BLOCK
+    elif APPTION_LABS_MANUFACTURER_ID in manufacturer:
+        family = FAMILY_UNKNOWN
+    else:
+        return None
+
+    secrets_key = SECRETS_KEY_BY_FAMILY.get(family)
+    return {
+        "family": family,
+        "label": LABEL_BY_FAMILY[family],
+        "secrets_key": secrets_key,
+        "yaml_file": YAML_FILE_BY_FAMILY.get(family),
+        "usable": secrets_key is not None,
+        "error_key": ERROR_KEY_BY_FAMILY.get(family),
+    }
+
+
+def merge_advertisement(
+    probes: dict[str, dict[str, Any]],
+    address: str,
+    name: str | None = None,
+    service_uuids: Iterable[str] | None = None,
+    manufacturer_ids: Iterable[int] | None = None,
+    rssi: int | None = None,
+) -> dict[str, Any]:
+    """Fold one advertisement into the per-address picture of a probe.
+
+    A probe spreads its service UUID, its name and its manufacturer data over different
+    packets, and a proxy only forwards some of them, so the family is decided once the
+    listening window closes — not per packet.
+    """
+    key = address.upper()
+    entry = probes.setdefault(
+        key,
+        {
+            "address": key,
+            "name": "",
+            "services": set(),
+            "manufacturer_ids": set(),
+            "rssi": None,
+        },
+    )
+    if name and not entry["name"]:
+        entry["name"] = name
+    entry["services"].update(_normalise_uuid(uuid) for uuid in service_uuids or ())
+    entry["manufacturer_ids"].update(int(entry_id) for entry_id in manufacturer_ids or ())
+    if rssi is not None:
+        entry["rssi"] = rssi
+    return entry
+
+
+def describe_probes(probes: Mapping[str, dict[str, Any]]) -> list[dict[str, Any]]:
+    """Classify every heard address, usable probes first."""
+    described: list[dict[str, Any]] = []
+    for entry in probes.values():
+        probe = classify_probe(
+            entry.get("name"),
+            entry.get("services"),
+            entry.get("manufacturer_ids"),
+        )
+        if probe is None:
+            continue
+        probe["address"] = entry["address"]
+        probe["name"] = entry.get("name", "")
+        probe["rssi"] = entry.get("rssi")
+        described.append(probe)
+    described.sort(key=lambda probe: (not probe["usable"], probe["label"], probe["address"]))
+    return described
+
+
+def probe_option_label(probe: Mapping[str, Any]) -> str:
+    """One line in the config flow's picker: what it is, then the address."""
+    label = f"{probe['label']} · {probe['address']}"
+    if probe.get("rssi") is not None:
+        label += f" ({probe['rssi']} dBm)"
+    if not probe.get("usable"):
+        reason = {
+            FAMILY_BLOCK: "base station, not a probe",
+            FAMILY_DOCK: "charger, cannot be connected to",
+            FAMILY_UNKNOWN: "model not visible yet",
+        }.get(probe["family"], "cannot be used")
+        label += f" — {reason}"
+    return label
+
+
+def default_secrets_path(config_dir: str) -> str:
+    """Where the ESPHome add-on keeps the file its builds read."""
+    return str(Path(config_dir) / DEFAULT_ESPHOME_DIR / DEFAULT_SECRETS_NAME)
+
+
+def update_secrets_text(text: str, key: str, value: str) -> str:
+    """Return `text` with `key` set to the probe's address, nothing else touched.
+
+    `secrets.yaml` is the user's file: comments, ordering, other keys and CRLF line endings
+    survive. An existing key is replaced in place; a missing one is appended under its own
+    header so it is findable later.
+    """
+    if key not in SECRETS_KEY_BY_FAMILY.values():
+        raise ValueError(f"{key!r} is not a MEATER secrets key")
+    if not MAC_RE.match(value):
+        raise ValueError(f"{value!r} is not a MAC address")
+
+    key_re = re.compile(rf"^\s*{re.escape(key)}\s*:")
+    replaced = False
+    output: list[str] = []
+    for line in text.splitlines(keepends=True):
+        body = line.rstrip("\r\n")
+        ending = line[len(body) :]
+        is_comment = body.lstrip().startswith("#")
+        if not replaced and not is_comment and key_re.match(body):
+            output.append(f'{key}: "{value}"' + (ending or "\n"))
+            replaced = True
+        else:
+            output.append(line)
+
+    if replaced:
+        return "".join(output)
+
+    if output and not output[-1].endswith("\n"):
+        output[-1] += "\n"
+    output.append("\n# MEATER probe address, written by Kitchen Cooking Engine\n")
+    output.append(f'{key}: "{value}"\n')
+    return "".join(output)
+
+
+def write_secrets_file(path: str | os.PathLike[str], key: str, value: str) -> dict[str, Any]:
+    """Write the address into `path`, keeping a `.bak` of the previous file.
+
+    Returns what happened so the config flow can tell the user exactly which file and key
+    were touched. Writing an unchanged value is a no-op and takes no backup.
+    """
+    target = Path(path)
+    existing = target.read_text(encoding="utf-8") if target.exists() else ""
+    updated = update_secrets_text(existing, key, value)
+    result: dict[str, Any] = {"path": str(target), "key": key, "address": value, "changed": False, "backup": None}
+    if updated == existing:
+        return result
+
+    backup = None
+    if target.exists():
+        backup = target.with_name(target.name + ".bak")
+        shutil.copy2(target, backup)
+
+    target.parent.mkdir(parents=True, exist_ok=True)
+    temporary = target.with_name(target.name + ".tmp")
+    temporary.write_text(updated, encoding="utf-8")
+    os.replace(temporary, target)
+
+    result["changed"] = True
+    result["backup"] = str(backup) if backup else None
+    return result

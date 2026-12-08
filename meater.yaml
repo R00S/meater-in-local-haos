@@ -1,24 +1,15 @@
-# MEATER BLE Client Configuration
-# This configuration reads temperature data from a real MEATER probe via BLE
-# and exposes the data to Home Assistant. No cloud connection required.
+# MEATER / MEATER+ (original) — ESPHome BLE client
 #
-# Works for the original MEATER / MEATER+ out of the box. For a MEATER Pro or
-# MEATER 2 Plus, change the two substitutions below:
-#   meater_pro: "true"
-#   meater_service_uuid: "c9e2746c-59f1-4e54-a0dd-e1e54555cf8b"
-# The Pro delivers a 12-byte payload (six signed int16 LE sensors, 1/32 °C) on the
-# same characteristic; tip is sensor T0, ambient is sensor T5, and its 5-byte
-# battery payload carries the percentage in the first byte.
+# One ESPHome node reads one probe family. ESPHome binds every BLE sensor to a single
+# service UUID, so a MEATER Pro / MEATER 2 Plus (different service, 12-byte payload)
+# cannot be read by these sensor definitions. Use meater-pro.yaml for a Pro.
+#
+# Both probes at once: a node can hold several BLE clients. Copy the ble_client,
+# globals, sensor, script and interval blocks out of meater-pro.yaml into this file —
+# every id in that file is prefixed meater_pro_ so nothing collides.
 #
 # The BLE server emulation (for MEATER app compatibility) has been put on hold.
 # See docs/TERMS_OF_REFERENCE.md for the Kitchen Cooking Engine project vision.
-
-substitutions:
-  # Original MEATER / MEATER+ (default).
-  meater_pro: "false"
-  meater_service_uuid: "a75cc7fc-c956-488f-ac2a-2dbc08b63a04"
-  # MEATER Pro / MEATER 2 Plus:
-  # meater_service_uuid: "c9e2746c-59f1-4e54-a0dd-e1e54555cf8b"
 
 esphome:
   name: meater
@@ -92,7 +83,7 @@ sensor:
     type: characteristic
     ble_client_id: meater
     name: "MEATER tip temperature"
-    service_uuid: ${meater_service_uuid}
+    service_uuid: 'a75cc7fc-c956-488f-ac2a-2dbc08b63a04'
     characteristic_uuid: '7edda774-045e-4bbf-909b-45d1991a2876'
     icon: 'mdi:thermometer'
     unit_of_measurement: '°C'
@@ -100,9 +91,6 @@ sensor:
     notify: true
     lambda: |-
       id(meater_last_packet_ms) = millis();
-      if (${meater_pro}) {
-        return (int16_t)(x[0] | (x[1] << 8)) / 32.0f;
-      }
       return (float)((x[0] + (x[1] << 8) + 8.0) / 16.0);
 
   # Ambient temperature - oven/grill environment temperature
@@ -110,7 +98,7 @@ sensor:
     type: characteristic
     ble_client_id: meater
     name: "MEATER ambient temperature"
-    service_uuid: ${meater_service_uuid}
+    service_uuid: 'a75cc7fc-c956-488f-ac2a-2dbc08b63a04'
     characteristic_uuid: '7edda774-045e-4bbf-909b-45d1991a2876'
     icon: 'mdi:thermometer'
     unit_of_measurement: '°C'
@@ -118,17 +106,12 @@ sensor:
     notify: true
     lambda: |-
       id(meater_last_packet_ms) = millis();
-      float ambient;
-      if (${meater_pro}) {
-        ambient = (int16_t)(x[10] | (x[11] << 8)) / 32.0f;
-      } else {
-        uint16_t tip = x[0] + (x[1] << 8);
-        uint16_t ra = x[2] + (x[3] << 8);
-        uint16_t oa = x[4] + (x[5] << 8);
-        uint16_t min_val = 48;
-        uint16_t ambient_raw = tip + std::max(0, (((ra - std::min(min_val, oa)) * 9424) / 1487));
-        ambient = (ambient_raw + 8.0) / 16.0;
-      }
+      uint16_t tip = x[0] + (x[1] << 8);
+      uint16_t ra = x[2] + (x[3] << 8);
+      uint16_t oa = x[4] + (x[5] << 8);
+      uint16_t min_val = 48;
+      uint16_t ambient_raw = tip + std::max(0, (((ra - std::min(min_val, oa)) * 9424) / 1487));
+      float ambient = (ambient_raw + 8.0) / 16.0;
       // A reading outside this range is a corrupt packet, not a temperature.
       // Returning NAN leaves the previous value in place instead of spiking the graph.
       if (ambient < -20.0f || ambient > 600.0f) {
@@ -137,23 +120,18 @@ sensor:
       }
       return ambient;
 
-  # Battery level
-  # Original: 2 bytes, byte0 + byte1*256, multiplied by 10 for percent.
-  # Pro / 2 Plus: 5 bytes, first byte is already the percentage.
+  # Battery level: 2 bytes, byte0 + byte1*256, multiplied by 10 for percent.
   - platform: ble_client
     type: characteristic
     ble_client_id: meater
     name: "MEATER battery level"
-    service_uuid: ${meater_service_uuid}
+    service_uuid: 'a75cc7fc-c956-488f-ac2a-2dbc08b63a04'
     characteristic_uuid: '2adb4877-68d8-4884-bd3c-d83853bf27b8'
     icon: 'mdi:battery'
     unit_of_measurement: '%'
     notify: true
     lambda: |-
       id(meater_last_packet_ms) = millis();
-      if (${meater_pro}) {
-        return (float)x[0];
-      }
       return (float)((x[0] + (x[1] << 8)) * 10);
 
   # Firmware version reader
@@ -179,7 +157,7 @@ sensor:
     id: meater_heartbeat
     internal: true
     update_interval: 15s
-    service_uuid: ${meater_service_uuid}
+    service_uuid: 'a75cc7fc-c956-488f-ac2a-2dbc08b63a04'
     characteristic_uuid: '7edda774-045e-4bbf-909b-45d1991a2876'
     lambda: |-
       id(meater_last_packet_ms) = millis();

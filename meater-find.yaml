@@ -1,0 +1,62 @@
+# MEATER probe finder — flash this once when nothing can hear the probe yet
+#
+# The ESPHome config needs the probe's address before it is built, so a cold start has a
+# chicken-and-egg problem: the probe can only be heard by something already running. This
+# file is that something. It starts a Bluetooth proxy and prints every MEATER it hears to
+# the ESPHome log:
+#
+#   [meater_find]: AA:BB:CC:DD:EE:FF  MEATER
+#
+# Then either let the Kitchen Cooking Engine config flow hear the probe itself (it uses the
+# proxy this file starts), or copy the address into secrets.yaml as `meater_mac_address`
+# (MEATER / MEATER+) or `meater_pro_mac_address` (MEATER Pro / 2 Plus) and flash
+# meater.yaml or meater-pro.yaml instead.
+#
+# A probe only advertises while it is out of its charger and not connected to another reader.
+
+esphome:
+  name: meater-find
+  friendly_name: meater-find
+
+esp32:
+  board: esp32-c3-devkitm-1
+  framework:
+    type: esp-idf
+
+logger:
+  level: INFO
+
+# bluetooth_proxy requires the API component, and Home Assistant uses this connection to
+# receive the advertisements the config flow listens to.
+api:
+  encryption:
+    key: !secret api_encryption_key
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  ap:
+    ssid: !secret fallback_ap_ssid
+    password: !secret fallback_ap_password
+
+captive_portal:
+
+ota:
+  - platform: esphome
+    password: !secret ota_password
+
+# Four slots: the proxy answers Home Assistant with one, the rest stay free for readers.
+esp32_ble:
+  max_connections: 4
+
+esp32_ble_tracker:
+  on_ble_advertise:
+    - then:
+        - lambda: |-
+            const std::string name = x.get_name();
+            if (name.rfind("MEATER", 0) == 0) {
+              ESP_LOGI("meater_find", "%s  %s", x.address_str().c_str(), name.c_str());
+            }
+
+bluetooth_proxy:
+  active: true

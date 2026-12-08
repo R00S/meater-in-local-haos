@@ -6,6 +6,7 @@ Last Change: Added feature editing UI to all predefined appliance options flows
 
 from __future__ import annotations
 
+import asyncio
 import logging
 from typing import Any
 
@@ -33,6 +34,7 @@ from .const import (
     TEMP_CELSIUS,
     TEMP_FAHRENHEIT,
 )
+from . import meater_setup
 from .features.catalog import FEATURE_CATALOG
 
 _LOGGER = logging.getLogger(__name__)
@@ -47,6 +49,14 @@ CONF_NUM_BURNERS = "num_burners"
 CONF_MICROWAVE_WATTAGE = "wattage"
 CONF_HAS_SENSOR_COOK = "has_sensor"
 CONF_MULTIFRY_BOWL_TYPE = "bowl_type"
+
+# MEATER probe setup: hear the probe's advertisements, then write its address where the
+# ESPHome build reads it (meater_setup.py does the work, Bluetooth does the hearing).
+CONF_PROBE_ADDRESS = "probe_address"
+CONF_WRITE_SECRETS = "write_secrets"
+CONF_SECRETS_PATH = "secrets_path"
+PROBE_SKIP = "__skip__"
+PROBE_LISTEN_SECONDS = 8
 
 # Custom appliance feature configuration
 CONF_FEATURES = "features"  # New: stores {"feature_name": "standard"|"modified"|"special"}
@@ -230,6 +240,10 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         """Initialize the config flow."""
         self._selected_appliance_type: str | None = None
         self._config_data: dict[str, Any] = {}
+        self._probes: list[dict[str, Any]] | None = None
+        self._listen_note: str = ""
+        self._secrets_result: dict[str, Any] | None = None
+        self._probe_summary: str = ""
 
     async def async_step_user(
         self, user_input: dict[str, Any] | None = None
@@ -243,7 +257,7 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             
             # Route to appropriate configuration step
             if self._selected_appliance_type == APPLIANCE_TYPE_MEATER_PLUS:
-                return await self.async_step_meater_plus()
+                return await self.async_step_meater_probe()
             elif self._selected_appliance_type == APPLIANCE_TYPE_NINJA_COMBI:
                 return await self.async_step_ninja_combi()
             elif self._selected_appliance_type == APPLIANCE_TYPE_MULTIFRY:
@@ -269,6 +283,181 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             description_placeholders={
                 "info": "Select the type of appliance to add to your kitchen."
             },
+        )
+
+    async def async_step_meater_probe(
+        self, user_input: dict[str, Any] | None = None
+    ) -> config_entries.ConfigFlowResult:
+        """Offer the MEATER probes heard over Bluetooth and save the chosen address.
+
+        The probe advertises its address, its name and its service without being connected,
+        so nothing here touches the probe. What the user would otherwise do in a third-party
+        scanner app is done by Home Assistant's Bluetooth integration, and the result lands
+        in the file the ESPHome build reads.
+        """
+        errors: dict[str, str] = {}
+
+        if user_input is None:
+            if self._probes is None:
+                await self._async_hear_probes()
+        else:
+            address = user_input.get(CONF_PROBE_ADDRESS, PROBE_SKIP)
+            probe = next(
+                (found for found in self._probes or [] if found["address"] == address),
+                None,
+            )
+            if address == PROBE_SKIP:
+                self._probe_summary = (
+                    "No address was written. You can run this again once a Bluetooth proxy is "
+                    "online, or fill the key in secrets.yaml yourself."
+                )
+            elif probe is None:
+                errors[CONF_PROBE_ADDRESS] = "no_probes_found"
+            elif not probe["usable"]:
+                errors[CONF_PROBE_ADDRESS] = probe["error_key"]
+            elif user_input.get(CONF_WRITE_SECRETS, True):
+                path = (
+                    user_input.get(CONF_SECRETS_PATH) or ""
+                ).strip() or meater_setup.default_secrets_path(self.hass.config.config_dir)
+                try:
+                    self._secrets_result = await self.hass.async_add_executor_job(
+                        meater_setup.write_secrets_file,
+                        path,
+                        probe["secrets_key"],
+                        probe["address"],
+                    )
+                except (OSError, ValueError) as err:
+                    _LOGGER.warning(
+                        "Could not write %s to %s: %s", probe["secrets_key"], path, err
+                    )
+                    errors[CONF_SECRETS_PATH] = "secrets_write_failed"
+                else:
+                    self._probe_summary = self._summarise_probe(probe, written=True)
+            else:
+                self._probe_summary = self._summarise_probe(probe, written=False)
+
+            if not errors:
+                return await self.async_step_meater_probe_done()
+
+        options = {PROBE_SKIP: "Not now — continue without the address"}
+        for probe in self._probes or []:
+            options[probe["address"]] = meater_setup.probe_option_label(probe)
+        default_address = next(
+            (probe["address"] for probe in self._probes or [] if probe["usable"]),
+            PROBE_SKIP,
+        )
+
+        return self.async_show_form(
+            step_id="meater_probe",
+            data_schema=vol.Schema(
+                {
+                    vol.Required(CONF_PROBE_ADDRESS, default=default_address): vol.In(options),
+                    vol.Optional(CONF_WRITE_SECRETS, default=True): bool,
+                    vol.Optional(
+                        CONF_SECRETS_PATH,
+                        default=meater_setup.default_secrets_path(self.hass.config.config_dir),
+                    ): str,
+                }
+            ),
+            errors=errors,
+            description_placeholders={
+                "found": str(len(self._probes or [])),
+                "reason": self._listen_note,
+            },
+        )
+
+    async def async_step_meater_probe_done(
+        self, user_input: dict[str, Any] | None = None
+    ) -> config_entries.ConfigFlowResult:
+        """Show what was written before asking for the sensors."""
+        if user_input is not None:
+            return await self.async_step_meater_plus()
+
+        return self.async_show_form(
+            step_id="meater_probe_done",
+            data_schema=vol.Schema({}),
+            description_placeholders={"summary": self._probe_summary},
+        )
+
+    async def _async_hear_probes(self) -> None:
+        """Listen to BLE advertisements for a few seconds, without connecting."""
+        self._probes = []
+        try:
+            from homeassistant.components import bluetooth
+        except ImportError:
+            self._listen_note = (
+                "Home Assistant's Bluetooth integration is not available, so the probe could "
+                "not be heard. Add a Bluetooth adapter or an ESPHome bluetooth_proxy and try "
+                "again."
+            )
+            return
+
+        heard: dict[str, dict[str, Any]] = {}
+
+        @callback
+        def _heard(service_info, change) -> None:
+            meater_setup.merge_advertisement(
+                heard,
+                service_info.address,
+                service_info.name,
+                [str(uuid) for uuid in service_info.service_uuids or ()],
+                [int(company) for company in (service_info.manufacturer_data or {})],
+                service_info.rssi,
+            )
+
+        matcher = bluetooth.BluetoothCallbackMatcher(
+            service_uuids=[
+                meater_setup.MEATER_PLUS_SERVICE,
+                meater_setup.MEATER_PRO_SERVICE,
+                meater_setup.MEATER_DOCK_SERVICE,
+            ],
+            manufacturer_id=meater_setup.APPTION_LABS_MANUFACTURER_ID,
+        )
+        try:
+            unregister = bluetooth.async_register_callback(
+                self.hass, _heard, matcher, bluetooth.BluetoothScanningMode.ACTIVE
+            )
+        except Exception as err:  # noqa: BLE001 - Bluetooth trouble must not break setup
+            _LOGGER.warning("Bluetooth is not available for probe discovery: %s", err)
+            self._listen_note = (
+                f"Bluetooth could not be used ({err}). Add a Bluetooth adapter or an ESPHome "
+                "bluetooth_proxy and try again."
+            )
+            return
+
+        try:
+            await asyncio.sleep(PROBE_LISTEN_SECONDS)
+        finally:
+            unregister()
+
+        self._probes = meater_setup.describe_probes(heard)
+        if not self._probes:
+            self._listen_note = (
+                "Nothing was heard. The probe must be out of its charger, and a Bluetooth "
+                "adapter or an ESPHome bluetooth_proxy must be online and in range."
+            )
+        else:
+            self._listen_note = (
+                "Pick the probe to configure; its address is written to secrets.yaml."
+            )
+
+    def _summarise_probe(self, probe: dict[str, Any], written: bool) -> str:
+        """One sentence for the confirmation step."""
+        if not written or not self._secrets_result:
+            return (
+                f"Found {probe['label']} at {probe['address']} and did not write it. "
+                f"Set {probe['secrets_key']} in secrets.yaml and flash {probe['yaml_file']}."
+            )
+        result = self._secrets_result
+        if not result.get("changed"):
+            return (
+                f"{result['key']} in {result['path']} already held {probe['address']} — nothing "
+                f"changed. Next: ESPHome → {probe['yaml_file']} → Install."
+            )
+        backup = f" Previous file kept as {result['backup']}." if result.get("backup") else ""
+        return (
+            f"Wrote {result['key']}: {probe['address']} to {result['path']}.{backup} "
+            f"Next: ESPHome → {probe['yaml_file']} → Install."
         )
 
     async def async_step_meater_plus(
