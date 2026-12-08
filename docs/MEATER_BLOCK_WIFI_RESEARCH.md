@@ -534,28 +534,43 @@ internal, and both the Cooks card and the live cook screen then show **Ambient 6
 
 The probe payload is now `48 01 64 00 00 00 00 00`.
 
-### Announcing the probe as MEATER Plus (type 128) does not work
+### MEATER Plus (type 128): what the app needs, and what now works
 
-`MEATERDeviceType` assigns `PLUS` the raw type byte `128` (`PLUS_SE` is `129`). Rerunning the probe
-with `--probe-type 128` and the ambient coefficients back at zero shows what that buys:
+`MEATERDeviceType` gives `PLUS` the raw type byte `128` (`PLUS_SE` is `129`), and it keeps the
+1/16 °C resolution (`temperatureResolutionForDevice`, case 15), so the eight-byte temperature
+payload is unchanged. What differs is the connection: the app routes a Plus through
+`x5/C5749W` (MEATERPlusBLEConnection), which lives in the same service as the probe
+(`x5/a0.n0` accepts `a75cc7fc`, `C9E2746C` and `49141A23`) and reads five extra characteristics.
+Without them it pairs, calls the device MEATER Plus, then throws
+`NullPointerException ... getProperties() on a null object reference` in `MEATERBLEReadOperation`
+and stays Disconnected.
 
-- discovery and pairing are fine — the app's "Does your charger have a '+' sign?" question leads to
-  **MEATER Plus Found**, then **Congratulations. You're ready to go!** and a `MEATER Plus` entry under
-  MY PAIRED PROBES (`meater-emulator/plus-found-type-128.png`);
-- but it never connects. It stays **Disconnected** while reconnecting in a loop
-  (`meater-emulator/plus-disconnected-type-128.png`), and logcat shows the app throwing
-  `NullPointerException ... BluetoothGattCharacteristic.getProperties() on a null object reference` in
-  `MEATERBLEReadOperation` — the Plus path reads characteristics a bare probe does not have:
-  `22DB81C4-…` (Plus battery), `BB9B2404-…` (chip temperature), `E03C6CCC-…` (probe connection state),
-  `1CBFF55E-…` (probe info) and `370AABE7-…` (probe RSSI). A real Plus is a charger that relays to the
-  probe; announcing it as one promises a service we do not serve.
+| Characteristic | Bytes | Meaning |
+| --- | --- | --- |
+| `E03C6CCC-…` | 1 | probe connection state: 0 connected, 1 disconnected, 2 not paired |
+| `1CBFF55E-…` | 24+ | probe info: probe number, 8-byte device id, 15 bytes firmware |
+| `370AABE7-…` | 1 | probe RSSI, signed |
+| `22DB81C4-…` | 1 | Plus battery, percent |
+| `BB9B2404-…` | 2 | chip temperature, int16 little-endian |
 
-It would not help with ambient either. `MEATERDeviceTypeHasIndependentAmbient` returns true only for
-`SECOND_GENERATION_PROBE` and its four block variants; `PLUS` is not among them. So the type-128 route
-buys no ambient and costs the connection, and type 0 with `ra` carrying the correction stays the
-working configuration.
+Two more gates showed up while testing:
 
-Also observed on this run: when the app reconnected with a cook it had kept, it wrote the cook setup
-itself — `caf28e64-…` received
-`0000000000000000080010001800220408001000421308f0ffffffffffffffff011000181e20002800610000000000000000800100980660`
-— plus `00` to the log-mode characteristic. The write handler stores both.
+- **Firmware.** Start Cook is refused with *"Your MEATER Plus needs to be updated before it can be
+  used for cooking."* `MEATERPlus.needsFirmwareUpdate()` compares the reported firmware with the
+  version the app ships, so a Plus has to report something newer than the bundled one. The probe now
+  reports `v9.9.9_0` for type 128; a bare probe keeps `v1.0.4_0`.
+- **Ambient still comes from `ra`.** The chip temperature characteristic is stored as the ambient
+  reading in `x5/C5749W.F0`, but the probe's own temperature notification immediately overwrites it,
+  so with `ra = 0` ambient went back to `-` even though the chip said 30 °C. That is consistent with
+  the protocol: `meater-plus-probe.yaml` computes ambient from `ra`/`oa` for a real MEATER+ probe,
+  so `ra` is the ambient channel, not a fudge.
+
+Verified with `--probe-type 128` in the emulator:
+
+- the app finds it as **MEATER Plus Found** and pairs it;
+- My Devices shows **Connected via MEATER Plus**, "Connected to 1 probe"
+  (`meater-emulator/plus-connected-cooks.png`);
+- the Cooks card and live screen show **Internal 20° / Ambient 60°**
+  (`meater-emulator/plus-live-ambient.png`);
+- **Start Cook** reaches **Estimating Cook Time** with Target 57° on the named cook
+  (`meater-emulator/plus-cook-started.png`).

@@ -21,7 +21,8 @@ written up in docs/MEATER_BLOCK_WIFI_RESEARCH.md and halted-ble-server-dev/:
 
     pip install 'bumble[android]'
     scripts/meater_emulator.sh start
-    python3 scripts/meater_ble_peripheral.py
+    python3 scripts/meater_ble_peripheral.py                 # a plain MEATER
+    python3 scripts/meater_ble_peripheral.py --probe-type 128  # a MEATER+, with the Plus service
 
 The temperature and battery bytes are placeholders: they make the GATT table
 readable, they are not a verified encoding of a real probe's readings.
@@ -51,6 +52,18 @@ BATTERY_CHARACTERISTIC = UUID("2adb4877-68d8-4884-bd3c-d83853bf27b8")
 COOK_SETUP_CHARACTERISTIC = UUID("caf28e64-3b17-4cb4-bb0a-2eaa33c47af7")
 LOG_MODE_CHARACTERISTIC = UUID("575d3bf1-2757-45ad-94d9-875c2f6120d3")
 DEVICE_INFORMATION_SERVICE = UUID("180a")
+# MEATER+ only. The app's Plus handler reads these from the probe service (x5/a0.n0 accepts
+# a75cc7fc, C9E2746C or 49141A23 and puts every Plus characteristic in that one service):
+#   E03C6CCC  probe connection state, 1 byte: 0 = connected, 1 = disconnected, 2 = not paired
+#   1CBFF55E  probe info, 24 bytes: probe number, then 8-byte device id, then 15 bytes of firmware
+#   370AABE7  probe RSSI, 1 signed byte
+#   22DB81C4  Plus battery, 1 byte percent
+#   BB9B2404  chip temperature, int16 little-endian; the app stores it as the ambient reading
+PLUS_STATE_CHARACTERISTIC = UUID("e03c6ccc-2aa7-40a4-8a66-c98b599b737a")
+PLUS_PROBE_INFO_CHARACTERISTIC = UUID("1cbff55e-9a06-4721-a178-1e2d84246dd1")
+PLUS_RSSI_CHARACTERISTIC = UUID("370aabe7-4837-4bee-aadc-cd1836dbce53")
+PLUS_BATTERY_CHARACTERISTIC = UUID("22db81c4-d125-4e8f-99a4-3609e4c9a017")
+PLUS_CHIP_TEMPERATURE_CHARACTERISTIC = UUID("bb9b2404-fcfb-4b73-8acd-b1b08da3749d")
 
 APPTION_LABS_COMPANY_ID = 0x037B  # written little-endian into the advertisement
 
@@ -99,7 +112,7 @@ def scan_response_data() -> bytes:
     )
 
 
-def build_services():
+def build_services(probe_type: int, device_id: bytes, firmware: str):
     """The two services, plus the characteristics worth notifying on."""
     # The app writes the cook setup (a long write, so it lands via prepare/execute) and then
     # reads it back; a characteristic without a write function breaks that exchange.
@@ -129,6 +142,20 @@ def build_services():
     # Battery: fewer than two bytes is ignored; two bytes give value[1] * 256 + value[0] * 10.
     battery_value = bytes([0x0A, 0x00])  # 10 * 10 = 100%
 
+    # A type-128 device is a MEATER+ as far as the app is concerned, and the Plus handler in
+    # x5/C5749W reads five extra characteristics or it throws and drops the link. Without them
+    # the app pairs, calls the device MEATER Plus and then sits at Disconnected.
+    is_plus = probe_type == 128
+    plus_values = {
+        "state": bytes([0x00]),  # EnumC5894b.CONNECTED
+        "info": bytes([0x01])
+        + device_id
+        + firmware.encode()[:15].ljust(15, b"\x00"),
+        "rssi": bytes([0xC4]),  # -60 dBm, one signed byte
+        "battery": bytes([100]),  # one byte percent on the Plus characteristic
+        "chip_temperature": (30 * 16).to_bytes(2, "little"),  # 30 C in 1/16 C
+    }
+
     temperature_characteristic = Characteristic(
         TEMPERATURE_CHARACTERISTIC,
         Characteristic.Properties.READ | Characteristic.Properties.NOTIFY,
@@ -142,6 +169,26 @@ def build_services():
         CharacteristicValue(read=lambda _: battery_value),
     )
 
+    plus_characteristics = []
+    plus_characteristics_pairs = []
+    if is_plus:
+        for uuid, key in (
+            (PLUS_STATE_CHARACTERISTIC, "state"),
+            (PLUS_PROBE_INFO_CHARACTERISTIC, "info"),
+            (PLUS_RSSI_CHARACTERISTIC, "rssi"),
+            (PLUS_BATTERY_CHARACTERISTIC, "battery"),
+            (PLUS_CHIP_TEMPERATURE_CHARACTERISTIC, "chip_temperature"),
+        ):
+            value = plus_values[key]
+            characteristic = Characteristic(
+                uuid,
+                Characteristic.Properties.READ | Characteristic.Properties.NOTIFY,
+                Characteristic.Permissions.READABLE,
+                CharacteristicValue(read=(lambda v: (lambda _: v))(value)),
+            )
+            plus_characteristics.append(characteristic)
+            plus_characteristics_pairs.append((characteristic, value))
+
     services = [
         Service(
             DEVICE_INFORMATION_SERVICE,
@@ -152,11 +199,11 @@ def build_services():
                     Characteristic.Permissions.READABLE,
                     CharacteristicValue(read=lambda _: b"Apption Labs"),
                 ),
-                Characteristic(
+                                    Characteristic(
                     GATT_FIRMWARE_REVISION_STRING_CHARACTERISTIC,
                     Characteristic.Properties.READ,
                     Characteristic.Permissions.READABLE,
-                    CharacteristicValue(read=lambda _: b"v1.0.4_0"),
+                    CharacteristicValue(read=lambda _: firmware.encode()),
                 ),
             ],
         ),
@@ -185,10 +232,13 @@ def build_services():
                         write=remember("log_mode"),
                     ),
                 ),
+                *plus_characteristics,
             ],
         ),
     ]
-    return services, temperature_characteristic, battery_characteristic, temperature_value, battery_value
+    notify = [(temperature_characteristic, temperature_value), (battery_characteristic, battery_value)]
+    notify += plus_characteristics_pairs
+    return services, notify
 
 
 async def run(args):
@@ -204,13 +254,12 @@ async def run(args):
             hci_sink,
         )
         await device.power_on()
-        (
-            services,
-            temperature_characteristic,
-            battery_characteristic,
-            temperature_value,
-            battery_value,
-        ) = build_services()
+        # A MEATER+ is refused for cooking until its firmware compares above v.1.6.0.1
+        # (x5/C5749W.S), so a Plus has to report a newer version than a bare probe.
+        firmware = "v9.9.9_0" if args.probe_type == 128 else "v1.0.4_0"
+        services, notify = build_services(
+            args.probe_type, bytes.fromhex(args.device_id), firmware
+        )
         device.add_services(services)
 
         device.on(
@@ -224,10 +273,8 @@ async def run(args):
                 await asyncio.sleep(2)
                 if device.connections:
                     try:
-                        await device.notify_subscribers(
-                            temperature_characteristic, temperature_value
-                        )
-                        await device.notify_subscribers(battery_characteristic, battery_value)
+                        for characteristic, value in notify:
+                            await device.notify_subscribers(characteristic, value)
                     except Exception:  # noqa: BLE001 - a dropped link must not end the run
                         pass
 
