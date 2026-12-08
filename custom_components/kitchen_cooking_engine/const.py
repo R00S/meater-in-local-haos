@@ -1,7 +1,9 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.26 - Temperature and battery encoding written down from the source: little-endian
+Last Change: v0.10.9.27 - The virtual probe carries a whole cook: Start Cook reaches Estimating Cook Time,
+and the log-mode write the app sends is accepted.
+v0.10.9.26 - Temperature and battery encoding written down from the source: little-endian
 1/16 C pairs, ambient as a correction, two-byte battery.
 v0.10.9.25 - The app finds, pairs and reads a virtual MEATER probe over the emulator's
 emulated Bluetooth, from the recipe the ESP32 attempt left behind.

@@ -498,8 +498,20 @@ which is why one byte showed as `?`. The level is `(b[1] * 256 + b[0]) * 10`, so
 **Correction:** an earlier paragraph in this document claimed the characteristic is big-endian. That
 was wrong; the pairs are little-endian and the noise came from the ambient coefficients.
 
-Verified in the emulator: the app lists the probe as paired, shows **Internal 20°** on the Cooks card
-with this encoding, and reads our firmware string. Not verified: the live cook screen still had its
-old values when re-opened (41°/301° from the earlier payload), the battery has not been seen showing
-100 %, and starting a cook is untested — the emulator crashed three times while those checks were
-being made.
+Verified in the emulator, end to end, with this encoding:
+
+- the probe is found, paired and listed under MY PAIRED PROBES;
+- the Cooks card and the live cook screen both show **Internal 20°** — the 41°/301° seen earlier was
+  the previous payload still on screen, not a second encoding;
+- setting up a cook works: Beef → Roast → Roasting Joint → Oven → target 57° → **Start Cook** puts the
+  app into **Estimating Cook Time** with Internal 20° / Target 57° and the cook named on the card;
+- Device Details draws the battery icon **full** next to the signal bars and reads firmware `v1.0.4_0`.
+  The app shows a battery glyph there, not a percentage, so 100 % cannot be read as a number.
+
+What the app writes: when the cook starts it writes `00` to the log-mode characteristic
+(`575d3bf1-…`), which the probe now accepts and remembers instead of failing the write. It does not
+write the cook setup (`caf28e64-…`) in this flow — the probe only serves it on read.
+
+Ambient stays **-** in both places. With ra and oa zero the correction is zero, so the app has a
+value equal to the internal temperature but does not display it before the estimator has a trend;
+that is the app's choice, not a missing byte.

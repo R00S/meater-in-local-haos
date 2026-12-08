@@ -101,6 +101,17 @@ def scan_response_data() -> bytes:
 
 def build_services():
     """The two services, plus the characteristics worth notifying on."""
+    # The app writes the cook setup (a long write, so it lands via prepare/execute) and then
+    # reads it back; a characteristic without a write function breaks that exchange.
+    written = {"cook_setup": bytes(8), "log_mode": bytes([0x00])}
+
+    def remember(name):
+        def handler(connection, value):
+            written[name] = bytes(value)
+            print(f"skrev {name}: {bytes(value).hex()}", flush=True)
+
+        return handler
+
     # Big-endian: the app read our little-endian 656 as 36866 and shouted OVER TEMPERATURE.
     # 656 raw is 20.5 C by the app's own (raw + 8) / 32.
     # Temperature.V1, little-endian pairs: internal = getSignedInternalTemp(b[1], b[0]),
@@ -158,13 +169,19 @@ def build_services():
                     | Characteristic.Properties.WRITE
                     | Characteristic.Properties.WRITE_WITHOUT_RESPONSE,
                     Characteristic.Permissions.READABLE | Characteristic.Permissions.WRITEABLE,
-                    CharacteristicValue(read=lambda _: bytes(8)),
+                    CharacteristicValue(
+                        read=lambda _: written["cook_setup"],
+                        write=remember("cook_setup"),
+                    ),
                 ),
                 Characteristic(
                     LOG_MODE_CHARACTERISTIC,
                     Characteristic.Properties.READ | Characteristic.Properties.WRITE,
                     Characteristic.Permissions.READABLE | Characteristic.Permissions.WRITEABLE,
-                    CharacteristicValue(read=lambda _: bytes([0x00])),
+                    CharacteristicValue(
+                        read=lambda _: written["log_mode"],
+                        write=remember("log_mode"),
+                    ),
                 ),
             ],
         ),
