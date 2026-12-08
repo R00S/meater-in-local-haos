@@ -1,7 +1,11 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.32 - Probe setup offers two paths again: a MEATER through the ESP32 presenter,
+Last Change: v0.10.9.33 - The presenter's sensors are found, not assumed: the flow tries the
+bundled entity ids, then the board's sensor names (a board that already existed keeps the ids it
+was first given), and shows the result in a picker. The presenter also advertises an Apption Labs
+address and the name MEATER, the two things the app's scan filters on.
+v0.10.9.32 - Probe setup offers two paths again: a MEATER through the ESP32 presenter,
 or any sensors that already exist. The presenter reads the block and serves the same probe to the
 MEATER app, so one reading reaches Home Assistant and the app.
 v0.10.9.31 - Emulator reference in docs/MEATER_BLE_EMULATOR.md: setup, GATT, encodings, gates, runbook.

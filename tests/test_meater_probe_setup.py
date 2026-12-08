@@ -414,3 +414,24 @@ class WriteSecretsFileTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class PresenterEntityCandidatesTest(unittest.TestCase):
+    """The presenter is the one family whose sensor name repeats the board's first word."""
+
+    def test_presenter_tries_the_repeated_form_first(self) -> None:
+        candidates = meater_setup.entity_candidates(meater_setup.FAMILY_PRESENTER)
+        self.assertEqual(
+            candidates["temperature_sensor"][0],
+            "sensor.meater_presenter_meater_tip_temperature",
+        )
+        # A board named so the two halves do line up still has to be found.
+        self.assertIn(
+            "sensor.meater_presenter_tip_temperature", candidates["temperature_sensor"]
+        )
+
+    def test_plus_keeps_the_short_form_first(self) -> None:
+        self.assertEqual(
+            meater_setup.expected_entities(meater_setup.FAMILY_PLUS)["temperature_sensor"],
+            "sensor.meater_tip_temperature",
+        )

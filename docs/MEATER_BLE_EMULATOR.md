@@ -285,13 +285,54 @@ Everything below was measured here, and the presenter is only a port of it:
 
 | Gate | Presenter |
 | --- | --- |
-| Address OUI | **not settable** — the server component advertises from the chip's own address (see *Not verified*) |
+| Address OUI | `esp_base_mac_addr_set()` at boot: `B8:1F:5E` followed by the chip's own last three bytes. The server advertises the public address and hard-codes that address type, so the base MAC is the only lever (see *Not verified*) |
 | Manufacturer data | `7B 03` + `0x80` + eight-byte `device_id` (nine bytes after the company id) |
-| Local name and services | `MEATER`, scan response carries `0x180A` and `a75cc7fc` |
+| Local name and services | `esp32_ble: name: MEATER` for the name (ESPHome would otherwise send the board's own); the MEATER service is advertised with `advertise: true` |
 | Pairing gate | cook setup `caf28e64` present, readable and writable |
 | Plus characteristics | `E03C6CCC`, `1CBFF55E`, `370AABE7`, `22DB81C4`, `BB9B2404` |
 | Firmware gate | `probe_firmware`, default `v9.9.9_0` — newer than the app's bundled version |
 | Ambient | `ra` computed from the ambient the board already publishes, `oa` left at 0 |
+
+The first two gates are what the owner's board failed on in December 2026: it read the block and
+published every sensor to Home Assistant, yet the app's scan never listed it. Both are advertisement
+details, not GATT ones — no characteristic, however complete, is reached until the scan filter passes.
+
+```yaml
+esphome:
+  on_boot:
+    - priority: 400   # ahead of esp32_ble, whose setup priority is 350
+      then:
+        - lambda: |-
+            std::string own = get_mac_address();
+            auto nibble = [](char c) -> uint8_t { /* hex digit */ };
+            uint8_t advertised[6] = {0xB8, 0x1F, 0x5E, /* last three bytes of own */};
+            esphome::set_mac_address(advertised);
+
+esp32_ble:
+  name: MEATER
+```
+
+Two details worth keeping: `#include <esp_mac.h>` inside a lambda does **not** compile (Bluedroid's
+header opens an `extern "C"` block, which is illegal inside a function body), and ESPHome already
+exposes `esphome::set_mac_address()` from `esphome/core/helpers.h`, declared and available in any
+lambda. The address is derived from the chip's own last three bytes so two boards do not collide.
+
+Both halves are recognisable in the boot log (`Advertising as B8:1F:5E:…`). The address costs the
+board its own Wi-Fi MAC, so Home Assistant sees a **new ESPHome device** on the first boot after it
+is added — the old device stays behind, and a DHCP reservation keyed on the MAC has to be renewed.
+Removing the block and the `name:` line returns the board to its own identity, and the app then
+never lists it.
+
+### A reused board keeps its entity ids
+
+The presenter's sensors are named "MEATER tip temperature" and so on, but the entity ids depend on
+which device Home Assistant saw first. The owner's board was a plain reader before it became the
+presenter: the same chip kept its identity, and its sensors are still
+`sensor.bt_proxy_meater_tip_temperature` even though the device is now called "MEATER Presenter".
+Any setup flow that *computes* ids from the file (`meater_presenter_tip_temperature`) therefore points
+at sensors that do not exist, and the entry stays empty during a cook. That is why the flow resolves
+the ids against the running instance — bundled ids first, then the sensor names — and asks with a
+picker, instead of naming them.
 
 The temperature characteristic is filled from the same lambda that publishes the sensor, so the app
 and Home Assistant cannot drift apart. `ra` is derived rather than copied:
@@ -327,13 +368,13 @@ moves.
 `esphome config` and `esphome compile` both pass (ESPHome 2026.11.2, ESP-IDF 5.5.6, `esp32-c3`), but
 nothing has been flashed: there is no ESP32 in this workspace. Three things stay open.
 
-- **The advertised address is the real one.** The app greys out a device that does not carry an
-  Apption Labs OUI, and `esp32_ble_server` gives no way to choose the address: it advertises from
-  the chip's own MAC. What to try on hardware, in order: see whether the app offers the board at
-  all; if it is greyed out, set the base MAC to an Apption Labs address with
-  `esp_base_mac_addr_set()` before the Bluetooth controller starts (this also changes the WiFi MAC,
-  so it needs a deliberate decision), or return to a custom Bluedroid server, which can call
-  `esp_ble_gap_set_rand_addr()`.
+- **The advertised address.** The base-MAC block and `esp32_ble: name: MEATER` above are what the
+  app's scan filter wants, but they have not been tried on a board since they were added: the run
+  that failed had the chip's own address and the name `meater-presenter`. If the board still does
+  not appear, the remaining candidates are the `0x180A` service in the scan response (only the
+  MEATER service is marked `advertise`) and the name's placement in the primary packet rather than
+  the scan response. A custom Bluedroid server with `esp_ble_gap_set_rand_addr()` cannot reach these
+  OUIs either: a random static address has its two top bits set, which `B8` does not.
 - **The `ble_client` + server combination on one radio.** Three connection slots are configured; the
   presenter serves one while the client holds the block. Whether the C3 splits that cleanly is a
   hardware question, not an emulator one.

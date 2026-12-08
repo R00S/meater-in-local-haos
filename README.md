@@ -762,7 +762,11 @@ The data structure is informed by the MEATER app's organization (for comprehensi
    > address, then `esphome run meater-presenter.yaml` or open it in the ESPHome dashboard and press
    > *Install*. The first build fetches the ESP-IDF toolchain (about 1 GB, 10–20 minutes). At boot
    > the log prints `Reading the block at …; this board is …` — if it says the address is the
-   > board's own, the secret points at the wrong device. In the MEATER app, forget the old pairing
+   > board's own, the secret points at the wrong device. The same file hands the board an Apption
+   > Labs address (the base MAC — ESPHome's BLE server advertises the public address and hard-codes
+   > that type) and the local name `MEATER`, because the app's scan filters on both; drop that block
+   > and the `name:` line and the board stops appearing in the app, which is the state this file
+   > exists to fix. Note that the Wi-Fi MAC moves with the base address. In the MEATER app, forget the old pairing
    > with the block and add the board instead. With more than one board, give each its own
    > `esphome: name:`, its own device id in `manufacturer_data`, and its own block address
    > (`meater_mac_address_2`, …).

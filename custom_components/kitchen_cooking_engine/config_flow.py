@@ -264,6 +264,8 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         self._listen_note: str = ""
         self._secrets_result: dict[str, Any] | None = None
         self._probe_summary: str = ""
+        # What the user confirmed the flashed board publishes. Empty until the picker has run.
+        self._presenter_entities: dict[str, str] = {}
 
     async def async_step_user(
         self, user_input: dict[str, Any] | None = None
@@ -590,7 +592,12 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         summary = self._probe_summary
         slot = 1 if self._probe_family == meater_setup.FAMILY_PRESENTER else self._probe_slot
         entities = meater_setup.expected_entities(self._probe_family, slot)
-        if entities:
+        if self._presenter_entities.get(CONF_TEMPERATURE_SENSOR):
+            summary += (
+                f" The entry reads {self._presenter_entities[CONF_TEMPERATURE_SENSOR]}"
+                f" and {self._presenter_entities.get(CONF_AMBIENT_SENSOR) or 'no ambient sensor'}."
+            )
+        elif entities:
             summary += (
                 f" The entry will read {entities['temperature_sensor']}, "
                 f"{entities['ambient_sensor']} and {entities['battery_sensor']} — what "
@@ -622,7 +629,7 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         if user_input is not None:
             # From here the board is what the app talks to, so the entities are the presenter's.
             self._probe_family = meater_setup.FAMILY_PRESENTER
-            return await self.async_step_meater_probe_done()
+            return await self.async_step_meater_presenter_entities()
 
         yaml_file = meater_setup.yaml_file_for_slot(meater_setup.FAMILY_PRESENTER, 1)
         entities = meater_setup.expected_entities(meater_setup.FAMILY_PRESENTER, 1)
@@ -640,12 +647,106 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             },
         )
 
+    async def async_step_meater_presenter_entities(
+        self, user_input: dict[str, Any] | None = None
+    ) -> config_entries.ConfigFlowResult:
+        """Point the entry at the sensors the flashed board actually created.
+
+        The bundled file fixes the board name and the sensor names, but Home Assistant's entity
+        ids follow from both, and a renamed board lands somewhere else entirely. An entry that
+        names a sensor which does not exist reads nothing and never appears in the cook screen,
+        so the ids are resolved here against the running instance instead of assumed.
+        """
+        errors: dict[str, str] = {}
+        candidates = meater_setup.entity_candidates(meater_setup.FAMILY_PRESENTER, 1)
+        found = self._first_existing_entity(candidates)
+
+        if user_input is not None:
+            temperature_sensor = (user_input.get(CONF_TEMPERATURE_SENSOR) or "").strip()
+            if not temperature_sensor or self.hass.states.get(temperature_sensor) is None:
+                errors[CONF_TEMPERATURE_SENSOR] = "sensor_not_found"
+            else:
+                self._presenter_entities = {
+                    CONF_TEMPERATURE_SENSOR: temperature_sensor,
+                    CONF_AMBIENT_SENSOR: (user_input.get(CONF_AMBIENT_SENSOR) or "").strip(),
+                    CONF_BATTERY_SENSOR: (user_input.get(CONF_BATTERY_SENSOR) or "").strip(),
+                }
+                return await self.async_step_meater_probe_done()
+
+        schema: dict[Any, Any] = {}
+        # Only prefill what exists: an empty default is not an entity id, and a prefilled wrong
+        # one is what the user would have to notice.
+        if CONF_TEMPERATURE_SENSOR in found:
+            schema[vol.Required(CONF_TEMPERATURE_SENSOR, default=found[CONF_TEMPERATURE_SENSOR])] = (
+                selector.EntitySelector(selector.EntitySelectorConfig(domain="sensor"))
+            )
+        else:
+            schema[vol.Required(CONF_TEMPERATURE_SENSOR)] = selector.EntitySelector(
+                selector.EntitySelectorConfig(domain="sensor")
+            )
+        for key in (CONF_AMBIENT_SENSOR, CONF_BATTERY_SENSOR):
+            selector_field = selector.EntitySelector(
+                selector.EntitySelectorConfig(domain="sensor")
+            )
+            if key in found:
+                schema[vol.Optional(key, default=found[key])] = selector_field
+            else:
+                schema[vol.Optional(key)] = selector_field
+
+        return self.async_show_form(
+            step_id="meater_presenter_entities",
+            data_schema=vol.Schema(schema),
+            errors=errors,
+            description_placeholders={
+                "hint": (
+                    "Pick the sensors the board created. They are prefilled when their ids look "
+                    "like the bundled file's; a renamed board publishes different ones, and an "
+                    "entry that points at a sensor which does not exist stays empty in the cook "
+                    "screen, so this is asked rather than assumed."
+                )
+            },
+        )
+
+    # What the bundled file calls each sensor, lower-case: the only part of the naming the flow can
+    # rely on, because the ids depend on which board and which name the instance saw first.
+    PRESENTER_SENSOR_NAMES: dict[str, str] = {
+        "meater tip temperature": CONF_TEMPERATURE_SENSOR,
+        "meater ambient temperature": CONF_AMBIENT_SENSOR,
+        "meater battery level": CONF_BATTERY_SENSOR,
+    }
+
+    def _first_existing_entity(self, candidates: dict[str, list[str]]) -> dict[str, str]:
+        """Find each sensor by its id, else by the name the board gives it.
+
+        Two situations produce ids the file cannot predict. A board that already existed keeps the
+        entity ids it was first given when the new firmware takes it over — the owner's board was a
+        plain reader and its sensors are still `sensor.bt_proxy_meater_*` under the presenter's
+        device — and a renamed board slugs its own way. The sensor *names* are fixed by the file, so
+        they are the fallback; whatever is found is shown prefilled for the user to confirm.
+        """
+        resolved: dict[str, str] = {}
+        for role, entity_ids in candidates.items():
+            for entity_id in entity_ids:
+                if self.hass.states.get(entity_id) is not None:
+                    resolved[role] = entity_id
+                    break
+        for state in self.hass.states.async_all("sensor"):
+            friendly = (state.attributes.get("friendly_name") or "").lower()
+            for name, role in self.PRESENTER_SENSOR_NAMES.items():
+                if role not in resolved and friendly.endswith(name):
+                    resolved[role] = state.entity_id
+        return resolved
+
     async def _async_create_meater_entry(self) -> config_entries.ConfigFlowResult:
         """Create the MEATER entry with the entities its firmware file will create."""
         # The presenter is one board per probe with no " 2" suffixes: a second probe is a second
         # board with its own name, not a second slot in the bundled file.
         slot = 1 if self._probe_family == meater_setup.FAMILY_PRESENTER else self._probe_slot
-        entities = meater_setup.expected_entities(self._probe_family, slot)
+        # What the user confirmed beats what the file's names suggest: only the running instance
+        # knows how it slugged them.
+        entities = dict(self._presenter_entities) or meater_setup.expected_entities(
+            self._probe_family, slot
+        )
         if entities:
             qualifier = meater_setup.BOARD_NAME_BY_FAMILY.get(self._probe_family, "meater")
         else:

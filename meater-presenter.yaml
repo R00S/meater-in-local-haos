@@ -32,23 +32,52 @@ esphome:
   name: meater-presenter
   friendly_name: MEATER Presenter
   on_boot:
-    priority: -100
-    then:
-      - lambda: |-
-          // Several boards may sit in one house, all serving a probe. A client pointed at a board
-          // instead of a block would serve the app its own echo -- a healthy-looking probe with a
-          // value that never moves. Say so loudly at boot rather than let it look normal.
-          std::string own = get_mac_address();
-          std::string source = "${source_mac}";
-          for (auto &c : own) c = (char) tolower((unsigned char) c);
-          for (auto &c : source) c = (char) tolower((unsigned char) c);
-          if (own == source) {
-            ESP_LOGE("meater", "meater_mac_address is this board's own address (%s): the client "
-                               "would read the presenter instead of a block. Give every board its "
-                               "own block address.", own.c_str());
-          } else {
-            ESP_LOGI("meater", "Reading the block at %s; this board is %s", source.c_str(), own.c_str());
-          }
+    # Runs before esp32_ble brings the controller up (its setup priority is 350), so the base
+    # address is in place before Bluedroid reads it.
+    - priority: 400
+      then:
+        - lambda: |-
+            // The app filters the scan on an Apption Labs address and on the local name MEATER;
+            // neither is what an ESP32 has. ESPHome's BLE server advertises the public address and
+            // hard-codes that address type, so the base MAC is the only lever there is: keep the
+            // chip's own last three bytes and swap the vendor prefix.
+            //
+            // This moves the board's Wi-Fi MAC too, so Home Assistant sees a new ESPHome device on
+            // the first boot after it is added. Both halves are recognisable in the log line below
+            // and in `name:` under esp32_ble; delete them to advertise the board's own identity
+            // again, at the cost of the app never listing it.
+            std::string own = get_mac_address();
+            if (own.size() != 17) {
+              ESP_LOGE("meater", "No address to derive an advertised one from");
+              return;
+            }
+            auto nibble = [](char c) -> uint8_t {
+              return (c <= '9') ? (uint8_t) (c - '0') : (uint8_t) ((c | 0x20) - 'a' + 10);
+            };
+            uint8_t advertised[6] = {0xB8, 0x1F, 0x5E,
+                                     (uint8_t) ((nibble(own[9]) << 4) | nibble(own[10])),
+                                     (uint8_t) ((nibble(own[12]) << 4) | nibble(own[13])),
+                                     (uint8_t) ((nibble(own[15]) << 4) | nibble(own[16]))};
+            esphome::set_mac_address(advertised);
+            ESP_LOGI("meater", "Advertising as B8:1F:5E:%02X:%02X:%02X", advertised[3],
+                     advertised[4], advertised[5]);
+    - priority: -100
+      then:
+        - lambda: |-
+            // Several boards may sit in one house, all serving a probe. A client pointed at a board
+            // instead of a block would serve the app its own echo -- a healthy-looking probe with a
+            // value that never moves. Say so loudly at boot rather than let it look normal.
+            std::string own = get_mac_address();
+            std::string source = "${source_mac}";
+            for (auto &c : own) c = (char) tolower((unsigned char) c);
+            for (auto &c : source) c = (char) tolower((unsigned char) c);
+            if (own == source) {
+              ESP_LOGE("meater", "meater_mac_address is this board's own address (%s): the client "
+                                 "would read the presenter instead of a block. Give every board its "
+                                 "own block address.", own.c_str());
+            } else {
+              ESP_LOGI("meater", "Reading the block at %s; this board is %s", source.c_str(), own.c_str());
+            }
 
 esp32:
   board: esp32-c3-devkitm-1
@@ -76,6 +105,9 @@ captive_portal:
 
 # One slot for the block, two spare.
 esp32_ble:
+  # The app's scan looks for a device named MEATER. Without this the board advertises its own
+  # ESPHome name ("meater-presenter") and is never listed, whatever else is right about it.
+  name: MEATER
   max_connections: 3
 
 globals:

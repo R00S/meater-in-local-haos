@@ -1,7 +1,11 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.32 - Probe setup offers two paths again: a MEATER through the ESP32 presenter,
+Last Change: v0.10.9.33 - The presenter's sensors are found, not assumed: the flow tries the
+bundled entity ids, then the board's sensor names (a board that already existed keeps the ids it
+was first given), and shows the result in a picker. The presenter also advertises an Apption Labs
+address and the name MEATER, the two things the app's scan filters on.
+v0.10.9.32 - Probe setup offers two paths again: a MEATER through the ESP32 presenter,
 or any sensors that already exist. The presenter reads the block and serves the same probe to the
 MEATER app, so one reading reaches Home Assistant and the app.
 v0.10.9.31 - Emulator reference in docs/MEATER_BLE_EMULATOR.md: setup, GATT, encodings, gates, runbook.
@@ -251,7 +255,7 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.10.9.32"
+__version__ = "0.10.9.33"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"

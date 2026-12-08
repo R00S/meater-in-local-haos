@@ -295,23 +295,42 @@ def yaml_file_for_slot(family: str | None, slot: int = 1) -> str | None:
     return YAML_FILE_BY_FAMILY.get(family or "")
 
 
-def expected_entities(family: str | None, slot: int = 1) -> dict[str, str]:
-    """The entity ids the bundled ESPHome file will create for this probe, or {} if unknown.
+def entity_candidates(family: str | None, slot: int = 1) -> dict[str, list[str]]:
+    """Every entity id the bundled board can publish for this probe, most likely first.
 
-    The files in this repo fix the board name and the sensor names, and the second probe's
-    sensors carry " 2", so both slots are knowable in advance. A board the user renamed, or a
-    third probe without a shipped file, gives {}: an entry with no sensor ids still sets up and
-    waits, which beats pointing at an entity that will never appear.
+    Home Assistant builds an entity_id from the board's name and the sensor's own name, and
+    strips the sensor's leading words only when they spell out the whole board name. The
+    presenter is called `MEATER Presenter` and its sensors `MEATER tip temperature`, so both
+    halves survive and the id carries "meater" twice; a board whose names do line up gets the
+    short form. Guessing between the two is what pointed the owner's entry at a sensor that
+    never existed, hence the list — the flow resolves it against the running instance and asks
+    when neither is there.
     """
     board = BOARD_NAME_BY_FAMILY.get(family or "")
     if not board or slot not in ENTITY_SUFFIX_BY_SLOT:
         return {}
     prefix = f"sensor.{_slug(board)}_"
     suffix = ENTITY_SUFFIX_BY_SLOT[slot]
+    # The presenter's sensor names start with "MEATER", which the board name does not repeat.
+    stems = ["meater_", ""] if family == FAMILY_PRESENTER else ["", "meater_"]
     return {
-        "temperature_sensor": f"{prefix}tip_temperature{suffix}",
-        "ambient_sensor": f"{prefix}ambient_temperature{suffix}",
-        "battery_sensor": f"{prefix}battery_level{suffix}",
+        "temperature_sensor": [f"{prefix}{stem}tip_temperature{suffix}" for stem in stems],
+        "ambient_sensor": [f"{prefix}{stem}ambient_temperature{suffix}" for stem in stems],
+        "battery_sensor": [f"{prefix}{stem}battery_level{suffix}" for stem in stems],
+    }
+
+
+def expected_entities(family: str | None, slot: int = 1) -> dict[str, str]:
+    """The id each of the bundled board's sensors most likely has, or {} if unknown.
+
+    Only a starting point: `entity_candidates` holds the alternatives and the setup flow confirms
+    the pick against the entities that actually exist, because a renamed board lands elsewhere
+    and a wrong id leaves the entry reading nothing.
+    """
+    return {
+        role: ids[0]
+        for role, ids in entity_candidates(family, slot).items()
+        if ids
     }
 
 
