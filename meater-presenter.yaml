@@ -115,10 +115,6 @@ globals:
     type: bool
     restore_value: no
     initial_value: "false"
-  - id: app_connected
-    type: bool
-    restore_value: no
-    initial_value: "false"
   # The last reading, in the probe's own units: tip in 1/16 °C, ambient likewise. The
   # characteristics are built from these, so the app sees the numbers Home Assistant published.
   - id: meater_tip_raw
@@ -150,9 +146,14 @@ ble_client:
     on_connect:
       - lambda: |-
           id(meater_link_up) = true;
+      # Publish at once, not on the next interval tick: the app reads the state characteristic as
+      # soon as it connects, and a value that is still 1 from before the block came up reads as
+      # "probe disconnected" -- it then shows the probe as disconnected, no firmware, no cook.
+      - script.execute: meater_publish_plus_state
     on_disconnect:
       - lambda: |-
           id(meater_link_up) = false;
+      - script.execute: meater_publish_plus_state
 
 esp32_ble_server:
   id: presenter
@@ -160,16 +161,15 @@ esp32_ble_server:
   # the company id, or the app reports "No Device Found". The last byte is this board's identity;
   # give every board its own.
   manufacturer_data: [0x7B, 0x03, 0x80, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x01]
+  # A real MEATER+ answers Apption Labs here; ESPHome would answer "ESPHome".
+  manufacturer: Apption Labs
   # Newer than the version the app ships, or it refuses to cook: "Your MEATER Plus needs to be
   # updated before it can be used". The block's own firmware is still published to HA below.
   firmware_version: "v9.9.9_0"
   max_clients: 1
   on_connect:
-    - lambda: |-
-        id(app_connected) = true;
-  on_disconnect:
-    - lambda: |-
-        id(app_connected) = false;
+    # Before the app's first read, so the state it sees is the probe's, not a stale one.
+    - script.execute: meater_publish_plus_state
   services:
     - uuid: a75cc7fc-c956-488f-ac2a-2dbc08b63a04
       advertise: true
@@ -222,27 +222,37 @@ esp32_ble_server:
                 id(log_mode_raw).publish_state(raw);
                 // 0x00 is what the app wrote at Start Cook, 0x02 when the cook was over.
                 if (!x.empty()) id(cook_active).publish_state(x[0] == 0x00);
-        # MEATER+ only. The Plus handler reads these five or it throws and drops the link.
+        # MEATER+ only. The Plus handler reads these five or it throws and drops the link. It also
+        # subscribes to them -- the emulator build that carried a whole cook served all five with
+        # READ + NOTIFY -- so each of them carries a CCCD here too.
         - id: plus_state_char
           uuid: e03c6ccc-2aa7-40a4-8a66-c98b599b737a
           read: true
+          notify: true
+          # 0 = connected, 1 = disconnected, 2 = not paired. It describes the probe the block
+          # carries, not the app's own link: "1" here is what makes the app show a disconnected
+          # probe and refuse to start a cook.
           value: [0x01]
         - id: plus_info_char
           uuid: 1cbff55e-9a06-4721-a178-1e2d84246dd1
           read: true
+          notify: true
           # probe number 1, eight bytes of device id, fifteen bytes of firmware.
           value: [0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x01, 0x76, 0x39, 0x2E, 0x39, 0x2E, 0x39, 0x5F, 0x30, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00]
         - id: plus_rssi_char
           uuid: 370aabe7-4837-4bee-aadc-cd1836dbce53
           read: true
+          notify: true
           value: [0xC4]
         - id: plus_battery_char
           uuid: 22db81c4-d125-4e8f-99a4-3609e4c9a017
           read: true
+          notify: true
           value: [0]
         - id: plus_chip_char
           uuid: bb9b2404-fcfb-4b73-8acd-b1b08da3749d
           read: true
+          notify: true
           value: [0, 0]
 
 binary_sensor:
@@ -305,6 +315,8 @@ sensor:
           value: !lambda |-
             int16_t raw = (int16_t) id(meater_ambient_raw);
             return {(uint8_t) (raw & 0xFF), (uint8_t) ((raw >> 8) & 0xFF)};
+      - ble_server.characteristic.notify:
+          id: plus_chip_char
 
   - platform: ble_client
     type: characteristic
@@ -354,6 +366,8 @@ sensor:
           id: plus_battery_char
           value: !lambda |-
             return {(uint8_t) lroundf(id(meater_battery_percent))};
+      - ble_server.characteristic.notify:
+          id: plus_battery_char
 
   # Keeps the link engaged: a probe that has gone idle sends no notifications at all, and the link
   # supervision timeout would fire. Nothing is published (NAN).
@@ -380,15 +394,14 @@ sensor:
           id: plus_rssi_char
           value: !lambda |-
             return {(uint8_t) (int8_t) id(meater_block_rssi)};
+      - ble_server.characteristic.notify:
+          id: plus_rssi_char
 
-# The Plus connection state follows the app's own link: 0 connected, 1 disconnected.
 interval:
+  # Safety net only: every change of the block link publishes the state by itself.
   - interval: 5s
     then:
-      - ble_server.characteristic.set_value:
-          id: plus_state_char
-          value: !lambda |-
-            return {(uint8_t) (id(app_connected) ? 0x00 : 0x01)};
+      - script.execute: meater_publish_plus_state
   # A half-open link leaves the connection nominally up while notifications stop, and ESPHome never
   # sees a disconnect for it. Drop and reconnect rather than leave Home Assistant — and the app —
   # on a frozen reading.
@@ -407,6 +420,17 @@ interval:
 # sees a disconnect for it. Drop and reconnect rather than leave Home Assistant — and the app — on a
 # frozen reading.
 script:
+  # One place decides what the Plus state characteristic says, so the value cannot mean two things
+  # depending on who wrote it last: 0 while the block carries a probe, 1 when it does not.
+  - id: meater_publish_plus_state
+    then:
+      - ble_server.characteristic.set_value:
+          id: plus_state_char
+          value: !lambda |-
+            return {(uint8_t) (id(meater_link_up) ? 0x00 : 0x01)};
+      - ble_server.characteristic.notify:
+          id: plus_state_char
+
   - id: meater_force_reconnect
     then:
       - ble_client.disconnect: meater_block

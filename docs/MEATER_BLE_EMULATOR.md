@@ -370,6 +370,24 @@ As a backstop the YAML compares the block address with the board's own at boot
 reading itself would hand the app its own echo — a healthy-looking probe with a value that never
 moves.
 
+### A connected app that called the probe disconnected
+
+The first flashed board was listed by the app as a MEATER+ and could be added, then sat at
+*Disconnected* with no firmware and no cook; the log showed the phone connecting and dropping the
+link again after about eighteen seconds, three times in a row, without writing a single
+characteristic. Two details differed from the emulator build that carried a whole cook:
+
+- **`E03C6CCC` said 1 (probe disconnected).** The presenter set it from the app's own link, so it
+  read *disconnected* for the first seconds of every connection — exactly when the app reads it.
+  It now follows `meater_link_up`, the block's link, and is published the moment that link changes
+  and again when the app connects, instead of only on a five-second tick.
+- **The five Plus characteristics had no `notify`.** The emulator served `READ + NOTIFY` on all of
+  them and the app subscribes to them; the presenter served read-only, with no CCCD to subscribe
+  to. They all carry `notify` now, and the values are pushed when they change.
+
+Neither one is visible in `esphome config`, and only a phone shows whether they were the whole
+cause.
+
 ### Not verified
 
 `esphome config` and `esphome compile` both pass (ESPHome 2026.11.2, ESP-IDF 5.5.6, `esp32-c3`), but
