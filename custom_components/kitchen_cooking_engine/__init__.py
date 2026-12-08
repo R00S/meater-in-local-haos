@@ -1,7 +1,9 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.22 - The app was run in an Android emulator here: it installs and works, but nothing
+Last Change: v0.10.9.23 - MEATER Link's switch is in Settings and was turned on in the emulator, but the
+listener still does not start: its gate is a different stored flag set by the older devices list.
+v0.10.9.22 - The app was run in an Android emulator here: it installs and works, but nothing
 listens on 7878/7887 until its own MEATER Link switch (a stored flag, default off) is enabled.
 v0.10.9.21 - probeId in ProbeTestMessage is a MEATERDeviceType number, not a free id; the
 simulator now defaults to 0 (plain probe), and the app only applies temperatures to a paired probe.
@@ -232,7 +234,7 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.10.9.22"
+__version__ = "0.10.9.23"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"

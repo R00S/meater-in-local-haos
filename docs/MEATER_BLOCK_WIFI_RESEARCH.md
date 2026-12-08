@@ -406,3 +406,25 @@ The reason is in the start path, and it corrects an earlier note here that said 
 So the listener is off until the app's own flow or setting turns it on. Probe injection therefore
 remains unverified against a running app; the payload, the header and the device-type numbers are
 verified against the code, not against behaviour.
+
+### The switch exists, and turning it on is not enough
+
+Settings → **MEATER Link** is there, with the text "MEATER Link allows other devices on the same
+Wi-Fi network to access probe and cook data". Turning it on is confirmed by the accessibility tree
+(`checked="true"`), and it survives a cold start — the screenshot is in `meater-emulator/`.
+
+It does not open the sockets. After enabling it, cold-starting the app, and walking the real
+add-device flow — My Devices → ADD DEVICE → *Scan for MEATER devices* → One probe → Product
+Selection → the onboarding pages → the MEATER Pro / 2 Plus pairing scan — `/proc/net/udp` still has
+no entry for 7878 or 7887, and the app never logs "Opening socket". The BLE scan itself does start
+(`BtGatt.ScanManager: Start gattClientScanNative …`), ending in "No Device Found", as expected with no
+probe in the room.
+
+So the listener belongs to a later stage than the scan screen. `MeaterLinkService` is started from
+`Lv5/g.B()`, and `B()` requires `LL6/c.Q()`, which reads the stored **`QSG_PERMISSION_PASSED`**
+boolean (not the MEATER Link switch). That flag is written in `MeaterDevicesListActivity.onCreate`
+and `v6/O.D` — the older devices list, which the current build does not route through for this flow.
+
+Practical conclusion: with no paired device and without that older screen, MEATER Link's service is
+never started, so nothing listens on 7878/7887 and the probe simulator cannot be reached. Whether a
+genuinely paired probe would start it is untested — that is inference, not observation.
