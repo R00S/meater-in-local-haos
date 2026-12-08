@@ -1,7 +1,10 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.16 - MEATER Link is in every app version checked, including 5.1.0: the app
+Last Change: v0.10.9.17 - The full BLE UUID map, the MEATER Link field tables and the probe-simulator
+protocol on UDP 7887 are now written down; the Pro and dock UUIDs are in the app after all,
+the earlier zero-hit claim being a case-sensitive search.
+v0.10.9.16 - MEATER Link is in every app version checked, including 5.1.0: the app
 broadcasts and listens on UDP 7878 and carries Wire protobuf, so reading a WiFi dock is a
 client job, not an emulator. The earlier "removed / transport missing" claim came from an
 APK that was Aptoide, and is withdrawn.

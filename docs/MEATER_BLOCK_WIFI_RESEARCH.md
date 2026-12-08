@@ -37,9 +37,10 @@ String counts in the dex of each APK (`grep -a` over `classes*.dex`):
 So the LAN protocol was not removed. An earlier claim that the current app has no trace of it came
 from analysing an APK that turned out to be **Aptoide 9.22.5.3**, not MEATER.
 
-`c9e2746c` (the MEATER Pro / 2 Plus service) appears **zero** times in all three. The app therefore
-does not carry the Pro service UUID as a literal; how it addresses Pro probes is not established
-here. `a75cc7fc` does appear.
+`c9e2746c` (the MEATER Pro / 2 Plus service) and `dcbb67ca` (its dock) are **present** in 4.3.0 and
+5.1.0 and absent from 2.11.0, which matches the Pro's 2024 launch. An earlier note here said they
+appear zero times; that was a case-sensitive search and is withdrawn — the app stores them in upper
+case. See the UUID map below.
 
 ## Verified: the transport (read from 2.11.0, where these classes are not obfuscated)
 
@@ -129,3 +130,84 @@ the useful version — its protocol and socket classes keep readable names, unli
 - `halted-ble-server-dev/` — making an ESP32 look like a MEATER to the app. Opposite direction.
 - `halted-udp-server-dev/` — making an ESP32 look like a Block to the app (the master side).
 - This document — reading a real block. A client, not an emulator.
+
+## Deep dive, second pass (2026-12-08)
+
+A second read of the three APKs answered several of the open questions above and turned up a
+protocol nobody had looked at.
+
+### The complete BLE UUID map, from `x5/N` in 5.1.0
+
+The app keeps every UUID it knows in one class initialiser (`x5/N;-><clinit>`), which makes the map
+readable without guesswork:
+
+| Constant | UUID | Role |
+| --- | --- | --- |
+| `a` | `a75cc7fc-c956-488f-ac2a-2dbc08b63a04` | MEATER / MEATER+ service |
+| `b` | `0000180a-…` | Device Information service |
+| `d` | `7edda774-045e-4bbf-909b-45d1991a2876` | temperature characteristic |
+| `e` | `2adb4877-68d8-4884-bd3c-d83853bf27b8` | battery characteristic |
+| `i` | `00002a26-…` | firmware revision string |
+| `j` | `00002a28-…` | software revision string |
+| `l` | `dcbb67ca-64fb-41a3-99d1-5d9fd8cf33ca` | Pro / 2 Plus dock |
+| `y` | `c9e2746c-59f1-4e54-a0dd-e1e54555cf8b` | MEATER Pro / 2 Plus probe |
+| `c` | `1e5a67e5-63d8-4242-9882-95d9a7f4e114` | not identified |
+| `f`,`g`,`h` | `575d3bf1…`, `b3e02c20…`, `caf28e64…` | not identified |
+| `k` | `bfdbccad-224b-4cb6-8b89-0473131a970a` | not identified |
+| `m`–`x`, `z`–`G` | `097f9db4…`, `9b08c95c…`, `d6fedc54…`, `b904156a…`, `b4663775…`, `53475f12…`, `e03c6ccc…`, `24b299d9…`, `370aabe7…`, `22db81c4…`, `1cbff55e…`, `49141a23…`, `bb9b2404…`, `b7107bbe…`, `9e09e66c…`, `407c0a68…`, `88821f85…`, `7cf05643…` | not identified |
+
+This confirms the three UUIDs KCE's firmware depends on (service, temperature, battery) and shows the
+Pro service is a first-class citizen in the app, alongside the dock. The unidentified entries are
+candidates for block/plus/amber characteristics; none of them is needed for a local reader today.
+
+### The MEATER Link messages, field by field
+
+From `v3protobuf/` in the 2024 decompile (tags are `@WireField` values; all listed fields are
+`REQUIRED` unless noted):
+
+| Message | Fields |
+| --- | --- |
+| `MeaterLinkHeader` | 1 `meaterLinkIdentifier` uint32, 2 `versionMajor` uint32, 3 `versionMinor` uint32, 4 `messageNumber` uint32, 5 `deviceID` fixed64 |
+| `MasterStatusRequestMessage` | 1 `deviceID` fixed64 |
+| `SubscriptionMessage` | 1 `desiredDevices` fixed64 packed, 2 `clientType` (MasterType), 3 `emailAddress` string, 4 `deviceInfo` string, 5 `appVersion` string, 6 `osVersion` string |
+| `MasterMessage` | 1 `masterType` (required), 2 `cloudConnectionState` (required), 3 `devices` (repeated `MLDevice`) |
+| `MasterStatusMessage` | 1 `masterStatus` |
+| `MasterStatus` | 1 `deviceID` fixed64, 2 `masterType`, 3 `masterSubType`, 4 uint32, 5 string, 6 string (required), 7 `cloudDisconnectedState` |
+| `MLDevice` | 1 `MLProbe`, 2 `MLPlus`, 3 `MLBlock`, 4 `MLAmber`, 5 `deviceID` fixed64, 6 uint32, 7 `chargeState`, 8 string, 9 `connectionState`, 10 `deviceConnectionType`, 11/12 sint32 |
+| `MLProbe` | 1 `parentIdentifier` fixed64, 3 `setup` (`CookSetup`), 4 `status` (`CookStatus`) |
+| `CookStatus` | 1 `internalTemperature` sint32, 2 `ambientTemperature` sint32, 3 `peakTemperature` sint32, 4 `remainingCookTime` sint32, 5 `elapsedTime` uint32, 6 `totalRemainingTime` sint32, 7 `internalTemperatures` sint32 repeated |
+
+Enums: `MasterType` = `ANDROID`, `IOS`, `BLOCK`, `BLOCK_V`, `PROBE_SIM`. `CloudConnectionState` =
+`CONNECTED`, `CONNECTING`, `DISABLED`, `OFFLINE`.
+
+Two consequences: a reader gets tip and ambient from `CookStatus` without touching BLE, and the
+`clientType` it announces is a choice between `ANDROID`/`IOS` (pretend to be a phone) and `BLOCK`.
+The scale of the `sint32` temperatures is not established — it is probably the probe's raw ADC value,
+but that has to be confirmed against a real block.
+
+### A protocol nobody had looked at: the probe simulator (UDP 7887)
+
+`MASTER_TYPE_PROBE_SIM` is not dead code. 5.1.0 still ships `ProbeSimulatorHeader`,
+`SimulatedProbeMessage`, `SimulatedFirmwareRevisionCharacteristicUUID`, the constant `7887`, and the
+log line `"Received invalid ProbeSim message from %s"`.
+
+- `ProbeSimulatorHeader`: 1 `probeSerialNum` fixed64, 2 `rssi` uint32.
+- `SimulatedProbeMessage` is a union with at least `probeAdvertisingMessage` (2),
+  `discoverProbeServicesRequest/Response` (6/7), `discoverServiceCharacteristicsRequest/Response`
+  (8/9), `notifyStatusResponse` (13), `probeCharacteristicValueUpdated` (14) and
+  `probeCharacteristicValueWriteStatus` (15).
+
+That is a BLE-over-UDP simulator: a tool can present a fake probe to the app, including service
+discovery and characteristic updates. Two uses for KCE: it is a documented-by-code way to drive the
+official app from our own data, and it is a second, cleaner source for the wire format if the
+MEATER Link path ever needs cross-checking. Direction (who listens, who sends) is not yet read.
+
+### Also noticed
+
+- Block generation strings: `meaterblockthirdgenerationone`, `meaterblockthirdgenerationtwo`,
+  `meaterblockresettypeunpairpro`, `meaterblockblerssichange`, `meaterblockfirmwarefactory`,
+  `meaterblockwifinetworkselecti…` — the app models several Block generations explicitly.
+- `meaterlinkenabled` and `meaterlink` strings survive in 5.1.0, so the LAN feature still has a
+  switch in the app.
+- Still open: whether a block answers an unknown `deviceID`; the temperature scale in `CookStatus`;
+  messages over 1500 bytes; and the direction of the 7887 simulator traffic.
