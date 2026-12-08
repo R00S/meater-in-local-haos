@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.10.9.1 · Home Assistant 2024.1.0+
+> **Version:** 0.10.9.2 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -175,7 +175,10 @@ Select **Temperature Probe** when you have any wireless meat thermometer whose s
 | **Govee H5191 / 5181–5198** | [Govee BLE](https://www.home-assistant.io/integrations/govee_ble/) integration (local BLE) | `sensor.*_probe_N_temperature` | ❌ | ✅ |
 | **ThermoWorks Smoke** | [ThermoWorks Smoke](https://www.home-assistant.io/integrations/thermoworks_smoke/) (WiFi, °F only) | `sensor.*_probe_1/2` | ❌ | ❌ |
 | **ThermoPro TempSpike (TP960 / TP962 / TP970)** | [ThermoPro](https://www.home-assistant.io/integrations/thermopro/) integration (local BLE) | `sensor.*_temperature` — check HA device page after discovery | ❌ | ✅ |
-| **Combustion Inc** | [homeassistant-combustion](https://github.com/legrego/homeassistant-combustion) Marketplace/HACS (local BLE) | `sensor.*_core_temperature` | `sensor.*_ambient_temperature` | ❌ binary |
+| **Chef iQ CQ50 / CQ60** | [Chef iQ](https://www.home-assistant.io/integrations/chef_iq/) integration (local BLE, HA 2026.7+) | `sensor.*_food_temperature` | `sensor.*_ambient_temperature` | ✅ `sensor.*_battery` |
+| **ThermoPro TP902 / TP904 / TP920** | [thermopro-tp90X-home-assistant](https://github.com/melounusaty/thermopro-tp90X-home-assistant) HACS (local BLE) | `sensor.*_probe_1` / `_probe_2` | ❌ | ✅ `sensor.*_battery` |
+| **Inkbird INT-14-BW / INT-14S-BW / INT-12E-BW** | [Inkbird INT](https://github.com/zampix1/ha-inkbird-int14) HACS (local BLE) | `sensor.*` per probe channel | ✅ `sensor.*_ambient` | ✅ |
+| **Combustion Inc** | [homeassistant-combustion (raww fork)](https://github.com/raww/homeassistant-combustion) HACS (local BLE) | `sensor.*_core_temperature` | `sensor.*_ambient_temperature` | ❌ binary |
 | **iGrill / Weber Pulse** | [esphome-igrill](https://github.com/bendikwa/esphome-igrill) via ESP32 | `sensor.*_temp_probe_1` … `_4` | ❌ | ✅ `sensor.*_battery` |
 | **Unbranded / generic BLE probes** | ESPHome `ble_client` via ESP32 | Custom sensor name | Custom sensor name | Optional |
 

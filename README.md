@@ -62,20 +62,28 @@ KCE's temperature-probe cook path works with **any** Home Assistant sensor entit
 | **Govee H5191 / 5181–5198** | [Govee BLE](https://www.home-assistant.io/integrations/govee_ble/) (Local BLE) | `sensor.*_probe_N_temperature` | ❌ | ✅ | Multi-probe wired units |
 | **ThermoWorks Smoke** | [ThermoWorks Smoke](https://www.home-assistant.io/integrations/thermoworks_smoke/) (WiFi Gateway) | `sensor.*_probe_1/2` (**°F only**) | ❌ | ❌ | Set KCE measurement unit to US (°F) |
 | **ThermoPro TempSpike (TP960 / TP962 / TP970)** | [ThermoPro](https://www.home-assistant.io/integrations/thermopro/) (Local BLE) | `sensor.*_temperature` — check HA device page after discovery | ❌ | ✅ | Auto-discovered once Bluetooth integration is enabled; no extra installs |
+| **Chef iQ CQ50 / CQ60** | [Chef iQ](https://www.home-assistant.io/integrations/chef_iq/) (Local BLE) | `sensor.*_food_temperature` | `sensor.*_ambient_temperature` | ✅ `sensor.*_battery` | Built in since HA 2026.7. Passive and read-only; readings only arrive while the probe is awake |
 
 ### HACS integrations
 
 | Probe / Brand | HA Integration | Tip sensor | Ambient sensor | Battery | Notes |
 |--------------|---------------|-----------|----------------|---------|-------|
 | **MEATER / MEATER+** | [homeassistant-meater](https://github.com/Emkraan/homeassistant-meater) (Local BLE) | `sensor.*_tip_temp` | `sensor.*_ambient_temp` | ✅ `sensor.*_battery` | No cloud, no ESP32 — pure BLE. MEATER+ only. |
-| **Combustion Inc Predictive Thermometer** | [homeassistant-combustion](https://github.com/legrego/homeassistant-combustion) (Local BLE) | `sensor.*_core_temperature` | `sensor.*_ambient_temperature` | ❌ binary | 8-sensor predictive probe; open BLE protocol |
+| **Combustion Inc Predictive Thermometer** | [homeassistant-combustion (raww fork)](https://github.com/raww/homeassistant-combustion) (Local BLE) | `sensor.*_core_temperature` | `sensor.*_ambient_temperature` | ❌ binary | The original `legrego` release no longer installs on HA 2026.3+ (Python 3.14 / `bitstring`); this fork fixes that, supports passive BT proxies and adds the Grill Gauge |
+| **ThermoPro TP902 / TP904 / TP920** | [thermopro-tp90X-home-assistant](https://github.com/melounusaty/thermopro-tp90X-home-assistant) (Local BLE) | `sensor.*_probe_1` / `_probe_2` | ❌ | ✅ `sensor.*_battery` | TP902 and TP920 confirmed, TP904 experimental; also writes the device's own target/min/max alarms |
+| **Inkbird INT-14-BW / INT-14S-BW / INT-12E-BW** | [Inkbird INT](https://github.com/zampix1/ha-inkbird-int14) (Local BLE, optional Tuya LAN) | `sensor.*` per probe channel (meat and ambient) | ✅ `sensor.*_ambient` | ✅ | In the default HACS catalog. INT-14-BW is the tested baseline; INT-12E-BW is read-only |
+| **Typhur Sync One / Dual / Gold Quad / Gold Dual / Gold Lite** | [ha-typhur-sync-gold-ble](https://github.com/miguelcaravantes/ha-typhur-sync-gold-ble) (Local BLE) | `sensor.*` per probe | ❌ | ✅ | Custom HACS repository, not the default catalog. The only working route — the vendor still blocks cloud access |
+| **ThermoWorks Smoke / Node / RFX** | [ha-thermoworks-cloud](https://github.com/a2hill/ha-thermoworks-cloud) (Cloud) | `sensor.*` per probe | ❌ | ✅ | Polls the ThermoWorks account. Lower the default 1 800 s scan interval to 30–60 s, or the readings never move |
 
 ### Via ESPHome (ESP32 as BLE proxy)
 
 | Probe / Brand | Component | Tip sensor | Battery | Notes |
 |--------------|----------|-----------|---------|-------|
 | **iGrill mini / V2 / V202 / V3, Weber Pulse 1000/2000** | [esphome-igrill](https://github.com/bendikwa/esphome-igrill) | `sensor.*_temp_probe_1` … `_4` | ✅ | ESP32 bridges the exclusive BLE connection |
-| **AT-02, ThermoPro TP904, generic AliExpress BBQ probes, any unbranded BLE probe** | ESPHome `ble_client` custom component | Custom name | Optional | Protocol must be reverse-engineered; community configs exist for many models |
+| **ThermoPro TP901 / TP902 / TP904 (TP90x)** | [esphome-thermopro90x](https://github.com/dermdaly/esphome-thermopro90x) | `sensor.probe_1_temperature` / `_2` | ✅ `sensor.battery` | Plain ESPHome YAML rather than an external component, ESP32-S3, MIT. Sets the device's own Target/Range alarms, backlight, snooze and units; a 3D-printable case is included |
+| **Inkbird INT-12-BW / INT-14-BW** | [inkbird-bw-ble](https://github.com/paul43210/inkbird-bw-ble) | `sensor.*` per probe (tip and ambient) | ✅ | Ships the reverse-engineered auth handshake and protocol notes alongside the bridge. Holds the only BLE slot, so the phone app cannot connect at the same time |
+| **Meatmeet S Pro (6 zones)** | [Meatmeet-S-Pro-ESPhome](https://github.com/makerwolf/Meatmeet-S-Pro-ESPhome) | `sensor.*_zone_1` … `_5` | ✅ | Five zone probes plus a grip/ambient sensor; installs as a remote ESPHome package |
+| **AT-02, generic AliExpress BBQ probes, any unbranded BLE probe** | ESPHome `ble_client` custom component | Custom name | Optional | Protocol must be reverse-engineered; community configs exist for many models |
 
 > **No probe listed here?** If your probe exposes a `sensor.*` entity in Home Assistant — even via MQTT or a DIY ESPHome setup — it will work with KCE. Just enter the entity ID in the setup form.
 

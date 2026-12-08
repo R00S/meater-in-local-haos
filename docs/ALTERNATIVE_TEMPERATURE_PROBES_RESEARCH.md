@@ -1,7 +1,7 @@
 # Alternative Temperature Probes and Open Source Projects Research
 
 **Created:** 2025-11-30  
-**Updated:** 2026-04-29 — KCE compatibility table added; ThermoPro TempSpike added; no-integration section added (Typhur, MeatStick, Weber Connect Hub, GrillGo, Nod Smart)  
+**Updated:** 2026-12-08 — Chef iQ (built in since 2026.7), ThermoPro TP90x, Inkbird INT, Typhur Sync and ThermoWorks Cloud added; Combustion now points at the maintained fork (2026-04-29 — KCE compatibility table added; ThermoPro TempSpike added; no-integration section added)  
 **Status:** Active reference — hardware research + KCE probe compatibility
 
 This document covers:
@@ -37,20 +37,30 @@ When adding a **Temperature Probe** appliance in **Settings → Devices & Servic
 | **[Govee BLE](https://www.home-assistant.io/integrations/govee_ble/)** | Local BLE | `sensor.*_probe_N_temperature` (°C) | ❌ | ✅ | H5191, 5181–5185, 5198 (multi-probe wired units) |
 | **[ThermoWorks Smoke](https://www.home-assistant.io/integrations/thermoworks_smoke/)** | Cloud (WiFi Gateway) | `sensor.*_probe_1` / `_probe_2` (**°F only**) | ❌ | ❌ | Set KCE Measurement System to US (°F) |
 | **[ThermoPro TempSpike](https://www.home-assistant.io/integrations/thermopro/)** | Local BLE | `sensor.*_temperature` (°C) — check exact name in HA device page after discovery | ❌ | ✅ | TP960, TP962 Twin, TP970 TempSpike Plus; auto-discovered when Bluetooth integration is enabled |
+| **[Chef iQ](https://www.home-assistant.io/integrations/chef_iq/)** | Local BLE (passive) | `sensor.*_food_temperature` (°C) | `sensor.*_ambient_temperature` (°C) | ✅ `sensor.*_battery` | CQ60 (the config-flow page also lists CQ50); in core since HA 2026.7. Read-only and passive — no target setting, and readings stop when the probe sleeps on its dock |
 
 #### HACS integrations
 
 | Integration | Connection | Tip entity pattern | Ambient entity | Battery | Notes |
 |-------------|-----------|-------------------|----------------|---------|-------|
-| **[Combustion Inc](https://github.com/legrego/homeassistant-combustion)** | Local BLE | `sensor.*_core_temperature` (°C) | `sensor.*_ambient_temperature` (°C) | ❌ binary only | 8-sensor predictive probe; open official BLE protocol |
-| **[ha-thermopro-meat](https://github.com/vitalybibikov/ha-thermopro-meat)** | Local BLE | `sensor.*_temperature` — check exact name in HA device page | ❌ | ✅ | Extends ThermoPro built-in to cover TP902, TP920, TP25W, TP904, and other multi-probe wired models not included in the official integration |
+| **[Combustion Inc](https://github.com/raww/homeassistant-combustion)** | Local BLE | `sensor.*_core_temperature` (°C) | `sensor.*_ambient_temperature` (°C) | ❌ binary only | 8-sensor predictive probe; open official BLE protocol. Use this maintained fork, not `legrego`: the upstream release fails to install on HA 2026.3+ (Python 3.14 drops `bitstring`), while the fork also matches passive-only proxies, stops the advertisement parser from freezing HA and adds Grill Gauge, repeater and optional control entities |
+| **[ha-thermopro-meat](https://github.com/vitalybibikov/ha-thermopro-meat)** | Local BLE | `sensor.*_temperature` — check exact name in HA device page | ❌ | ✅ | Extends ThermoPro built-in to cover TP902, TP920, TP25W, TP904, and other multi-probe wired models not included in the official integration. One commit, so treat it as a starting point rather than a maintained integration |
+| **[ThermoPro TP90X](https://github.com/melounusaty/thermopro-tp90X-home-assistant)** | Local BLE | `sensor.*_probe_1` / `_probe_2` | ❌ | ✅ `sensor.*_battery` | TP902 (confirmed), TP920 (confirmed), TP904 (experimental — packet handling not yet validated on hardware). Also exposes units, audible alarm, per-probe min/max numbers and snooze. Built on `petrkr/thermopro-tp902` plus `dermdaly/thermopro-tp90x`; 78 commits, HACS-ready |
+| **[Inkbird INT](https://github.com/zampix1/ha-inkbird-int14)** | Local BLE, optional Tuya LAN, optional read-only cloud history | `sensor.*` per probe channel (meat and ambient) | ✅ | ✅ | In the default HACS catalog. INT-14-BW is the tested baseline (4 probes, 8 temperatures, full local controls); INT-14S-BW and INT-12E-BW are community-validated BLE, INT-11I-B one probe. The earlier IBT-2X/4XS/6XS models stay on the built-in INKBIRD integration |
+| **[Typhur Sync](https://github.com/miguelcaravantes/ha-typhur-sync-gold-ble)** | Local BLE | `sensor.*` per probe | ❌ | ✅ | Sync One (WT01), Dual (WT03), Gold Quad (WT04), Gold Dual (WT05), Gold Lite (WT10) — all reported tested. Custom HACS repository. Works without the vendor cloud, which is what makes it possible at all |
+| **[ThermoWorks Cloud](https://github.com/a2hill/ha-thermoworks-cloud)** | Cloud (ThermoWorks account) | `sensor.*` per probe | ❌ | ✅ | Smoke, Node, ThermaData and RFX through the `thermoworks-cloud` library. Not local, and the default 1 800 s scan interval must be lowered to 30–60 s. `GizmoGoody/ha-thermoworks-cloud` is an active fork with 0.3.0-dev builds |
+| **[ThermoMaven / Auros](https://github.com/kingchddg901/ha-thermomaven)** | Cloud (AWS IoT MQTT) | `sensor.*` per probe and zone | ❌ | ✅ | WT line (P1/WT11 tested). Uses the same cloud API as the vendor app, so a protocol change breaks it; the author calls it a scratch-an-itch project |
+| **[Aicooking / "BBQ Star"](https://github.com/PeterSR/homeassistant-aicooking-bbq)** | Local BLE | `sensor.*` per probe | ❌ | ✅ | Cheap unbranded BBQ probes that share the Aicooking firmware; auto-discovered, no MAC hunting |
 
 #### Via ESPHome (ESP32 required as BLE proxy)
 
 | Integration / Component | Devices | Tip entity pattern | Ambient | Battery | Notes |
 |------------------------|---------|-------------------|---------|---------|-------|
 | **[iGrill / Weber](https://github.com/bendikwa/esphome-igrill)** | iGrill mini, V2, V202, V3; Weber Pulse 1000/2000 | `sensor.*_temp_probe_1` … `_4` (°C or °F) | ❌ | ✅ `sensor.*_battery` | ESP32 bridges the exclusive BLE connection |
-| **Generic BLE probes via ESPHome `ble_client`** | Any BLE probe with a community-reversed protocol | Custom sensor name (°C or °F) | Custom sensor name | Optional | Covers no-name and rebrand units: AT-02, ThermoPro TP904, generic AliExpress BBQ probes, etc. |
+| **Generic BLE probes via ESPHome `ble_client`** | Any BLE probe with a community-reversed protocol | Custom sensor name (°C or °F) | Custom sensor name | Optional | Covers no-name and rebrand units: AT-02, generic AliExpress BBQ probes, etc. |
+| **[esphome-thermopro90x](https://github.com/dermdaly/esphome-thermopro90x)** | ThermoPro TP901, TP902, TP904 | `sensor.probe_1_temperature` / `_2` | ❌ (probe tip only) | ✅ `sensor.battery` | Plain ESPHome YAML (not an external component), tested on a TP904 with an ESP32-S3. Reproduces the whole device: Target/Range alarms written back to the thermometer, backlight, snooze, unit switch and firmware readout, plus STL files for a printed case. Auto-discovery filters on the advertisement name `TP904`, so other models need that filter and `tp90x_probe_count` adjusted |
+| **[inkbird-bw-ble](https://github.com/paul43210/inkbird-bw-ble)** | Inkbird INT-12-BW, INT-14-BW | `sensor.*` per probe (tip and ambient) | ✅ | ✅ | The repo is really three things: a protocol write-up, the reverse-engineered auth handshake (`Idt34Helper`, shared across the INT/IBT/BBQ family) and a working ESPHome bridge. Running in production for weeks, but only one BLE central can connect, so the phone app is locked out during a cook |
+| **[Meatmeet-S-Pro-ESPhome](https://github.com/makerwolf/Meatmeet-S-Pro-ESPhome)** | Meatmeet S Pro (6 zones) | `sensor.*_zone_1` … `_5` | ✅ grip/ambient | ✅ | Five zone probes at 0.01 °C plus an integer ambient channel; installs as a remote ESPHome package with only the MAC as a substitution |
 
 ### Notes on ToGrill / OEM rebrand devices
 
@@ -63,16 +73,23 @@ If you have an unbranded BBQ thermometer that is not discovered by INKBIRD or Go
 For any BLE probe whose manufacturer's HA integration does not yet exist, the ESPHome `ble_client` route is the fallback:
 1. Flash an ESP32 with an ESPHome firmware that reads your probe's BLE characteristics.
 2. The resulting `sensor.*` entity works identically with KCE.
-3. Community reverse-engineering projects exist for many popular cheap BBQ probes (AT-02, ThermoPro TP904, and various AliExpress-sold units).
+3. Community reverse-engineering projects exist for many popular cheap BBQ probes (AT-02, the ThermoPro TP90x family, and various AliExpress-sold units).
+
+### The ThermoPro TP90x family has two independent routes
+
+`dermdaly/thermopro-tp90x` is a Python BLE library for the TP901/TP902/TP904 family, built on the earlier `petrkr/thermopro-tp902` decode, and the HACS integration above embeds it. `dermdaly/esphome-thermopro90x` is a separate ESPHome YAML that drives the same commands over `ble_client` without Python at all, and it is the more complete of the two — it writes alarms, backlight, snooze and units back to the device, which the HACS integration only partly does.
+
+Their TP904 confidence differs, and the difference is worth knowing before choosing: the ESPHome author developed and tested against a real TP904, while the HACS integration still marks TP904 experimental because its temperature packet handling was never verified on hardware. On a TP902 the opposite is true — that is the HACS integration's confirmed model.
 
 ### Probes without a Home Assistant integration
 
-The following brands are commonly searched for but have **no HA integration** as of April 2026. They cannot be used with KCE.
+The following brands are commonly searched for but have **no HA integration** as of December 2026. They cannot be used with KCE.
+
+Typhur Sync used to be on this list and is not any more: the vendor still offers no API and took the 2025 `typhur_aio` cloud client down on request, but a local BLE integration now covers five Sync models — see the HACS table above.
 
 | Brand | Status | Notes |
 |-------|--------|-------|
-| **Typhur Sync** | ❌ No integration | Manufacturer actively blocked community reverse-engineering projects and has stated no plans to open their API. No HACS component exists. The only partial workaround (Android Tasker → MQTT) is unsupported and not suitable for normal use. |
-| **MeatStick (V)** | ❌ No integration | Manufacturer announced HA integration is in development but nothing has been released as of April 2026. |
+| **MeatStick (V)** | ❌ No integration | Manufacturer announced HA integration is in development but nothing has been released as of December 2026. |
 | **Weber Connect Smart Grilling Hub** | ❌ No integration | Cloud-only with encrypted traffic, no local API. *(Note: Weber iGrill and Weber Pulse are supported via ESPHome — see table above. The Connect Hub is a different product line.)* |
 | **GrillGo** | ❌ No integration found | No HA integration or community component found. If your GrillGo/GrillBot exposes a `sensor.*` entity via another route (MQTT, ESPHome), it would work with KCE — but no direct integration is known. |
 | **Nod Smart** | ❌ No integration found | No HA integration or community component found. |
