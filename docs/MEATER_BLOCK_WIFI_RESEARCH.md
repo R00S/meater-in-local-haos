@@ -436,3 +436,36 @@ image and creates an AVD (about 2 GB, outside the repo), `start` boots it, `inst
 MEATER app in it, `ports` reports whether 7878/7887 are bound, `send` pushes a static 14-byte sender
 and fires the probe packet at `127.0.0.1:7887`, and `ui`/`tap` drive the app. The sender lives in the
 guest because an adb forward is TCP-only and the guest's `10.0.2.16` is not reachable from the host.
+
+### A virtual probe, found and paired by the app
+
+The emulator never sees real Bluetooth, but its controller is netsim/rootcanal and a Bumble host
+stack can join the same virtual radio as a second device. `scripts/meater_ble_peripheral.py` does
+that and advertises as a first-generation MEATER. In the emulator the app went all the way through:
+scan → **MEATER Probe Found** → **Congratulations. You're ready to go!** → the device listed under
+**MY PAIRED PROBES**, and Device Details read our firmware characteristic as `v1.0.4_0`.
+
+What made the difference, and where each piece came from (all of it from
+`halted-ble-server-dev/`, the ESP32 attempt, plus the app's own code):
+
+| Piece | Value | Why |
+| --- | --- | --- |
+| Address | `B8:1F:5E:12:34:56` | Apption Labs OUI; a foreign prefix gets the device greyed out |
+| Manufacturer data | `7b 03` + `00` + 8-byte id | 0x037B is Apption Labs; nine bytes after the company id or the app reports "No Device Found" |
+| Local name | `MEATER` | probe type 0x00 is the original; 0x80 is MEATER+ |
+| Flags | `0x06` | general discoverable, BR/EDR not supported |
+| Scan response | `0x180A` + `a75cc7fc-…` | both services a real probe advertises |
+| GATT | Device Information (firmware `v1.0.4_0`) + MEATER service with temperature, battery, cook setup `caf28e64-…`, log mode `575d3bf1-…` | the app reads firmware and expects the cook-setup characteristic |
+
+Two things learned by watching it fail:
+
+* Without the manufacturer data the scan ends in "No Device Found" even though a second virtual
+  controller on the same radio sees the advertisement perfectly — so the app filters on it.
+* Our first temperature value was little-endian and the app answered **WARNING / OVER TEMPERATURE**;
+  reading 0x9002 instead of 0x0290 is the giveaway. Big-endian raw values with the app's own
+  `(raw + 8) / 32` make the warning disappear, so the characteristic is big-endian int16 pairs.
+
+Still missing: the battery shows `?` in Device Details, no temperature line is visible in the app
+yet, and starting a cook from this probe is untested. The peripheral also advertises again after
+disconnecting (`auto_restart`), but whether the app then shows it as connected rather than
+"Disconnected" has not been rechecked.

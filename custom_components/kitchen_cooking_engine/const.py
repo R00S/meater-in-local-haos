@@ -1,7 +1,9 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.24 - scripts/meater_emulator.sh: one command per step to run the app in an emulator,
+Last Change: v0.10.9.25 - The app finds, pairs and reads a virtual MEATER probe over the emulator's
+emulated Bluetooth, from the recipe the ESP32 attempt left behind.
+v0.10.9.24 - scripts/meater_emulator.sh: one command per step to run the app in an emulator,
 check the ports, and fire the probe packet from inside the guest.
 v0.10.9.23 - MEATER Link's switch is in Settings and was turned on in the emulator, but the
 listener still does not start: its gate is a different stored flag set by the older devices list.
