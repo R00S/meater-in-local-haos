@@ -1,7 +1,10 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.17 - The full BLE UUID map, the MEATER Link field tables and the probe-simulator
+Last Change: v0.10.9.18 - MEATER Link's version gate (identifier 21578, major 17, minor 4) and the
+probe-injection message on UDP 7887 are known, so a fake probe can be fed to the official app
+without any hardware.
+v0.10.9.17 - The full BLE UUID map, the MEATER Link field tables and the probe-simulator
 protocol on UDP 7887 are now written down; the Pro and dock UUIDs are in the app after all,
 the earlier zero-hit claim being a case-sensitive search.
 v0.10.9.16 - MEATER Link is in every app version checked, including 5.1.0: the app

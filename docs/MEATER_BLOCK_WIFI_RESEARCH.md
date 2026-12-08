@@ -211,3 +211,74 @@ MEATER Link path ever needs cross-checking. Direction (who listens, who sends) i
   switch in the app.
 - Still open: whether a block answers an unknown `deviceID`; the temperature scale in `CookStatus`;
   messages over 1500 bytes; and the direction of the 7887 simulator traffic.
+
+## Third pass: the transport, the version constants and probe injection
+
+Read from 5.1.0's dex (`Z5/l`, `h6/a`, `T6/g`, `T6/i`) and the 2024 decompile.
+
+### The MEATER Link service, 5.1.0
+
+`Z5/l` is a singleton service. Its `c()` does, in order: log `"Opening socket..."`, construct
+`new T6/g(7878, callback)` and start it, take the bound socket, wrap it in `T6/i` (the sender), and
+post a 1 ms delayed runnable. Its constructor builds the broadcast target as
+`new MEATERLinkAddress("255.255.255.255", 7878)`. `a()` closes the socket and marks every Block's
+link state as down. So the port, the shared-port broadcast model and the "app both sends and
+receives on 7878" behaviour are confirmed in the current app, not just in 2.11.0.
+
+`x(byte[], address)` is the receive path: `MeaterLinkMessage.ADAPTER.decode(bytes)` straight off the
+datagram, then dispatch on which body is present — `subscriptionMessage`, `setupMessage`,
+`masterStatusMessage`, temperature log and request, and so on. One protobuf message per datagram,
+no framing layer of its own. Log lines are of the form `"REC %s : MASTER-STATUS (msg:%d)"`.
+
+`G(header, address)` validates every v3 header before anything else:
+
+- `meaterLinkIdentifier` must equal `MeaterLinkMajorVersion.MEATER_LINK_ID` = **21578**;
+- `versionMajor` must equal `MeaterLinkMajorVersion.MEATER_LINK_MAJOR_LATEST` = **17**;
+- otherwise it logs `"Invalid ML header from %s (Got MLID %d, expected %d)"` and drops the packet.
+
+`MeaterLinkMinorVersion.MEATER_LINK_MINOR_LATEST` = **4**. `x()` additionally compares the header's
+major against the *v2* set's latest major and routes to the legacy decoder when they match, which is
+how one port serves both generations: v3 headers carry major 17, the legacy v2 set carries 2.
+
+### Probe injection on UDP 7887 is a working feature
+
+`h6/a` is the probe-simulator service: `c()` binds `new T6/g(7887, callback)`, starts it and wraps the
+socket in a sender, exactly like `Z5/l` does for 7878. Its receive path decodes **`ProbeTestMessage`**,
+not `SimulatedProbeMessage`, and then:
+
+1. looks up or creates a probe by `probeSerialNum` and `probeId`,
+2. sets its connection method to `DeviceConnectionMethod.PROBE_SIM` and its state to `CONNECTED`,
+3. clears its parent device (`setParentDeviceID(0)`) and stamps `lastSeen`,
+4. pushes it into the app's device list,
+5. applies `ambientTemp` (and the other fields) to the probe model.
+
+It is started from `MeaterLinkService` (`g`, `h`) and from `Z5/f->j`, i.e. it runs alongside MEATER
+Link. No debug-build gate was visible on the start path, though whether a user-facing switch exists
+was not established.
+
+`ProbeTestMessage` (tags from the 2024 decompile; 1 and 2 are `REQUIRED`):
+
+| Tag | Field | Type |
+| --- | --- | --- |
+| 1 | `meaterLinkIdentifier` | uint32, must be 21578 |
+| 2 | `probeSerialNum` | uint64 |
+| 3 | `probeId` | uint32 |
+| 4 | `internalTemp` | uint32 |
+| 5 | `ambientTemp` | uint32 |
+| 6 | `battery` | uint32 |
+| 7 | `signalLevel` | uint32 |
+| 8 | `chargingState` | bool |
+
+That is a probe the official app will display, built from three mandatory fields and sent as one
+datagram to `<phone-ip>:7887`. It needs no probe, no charger and no cloud — the first thing in this
+research that can be tried today, and it also gives a way to watch how the app renders values we
+choose (which is how the temperature scale question gets answered without a block).
+
+`SimulatedProbeMessage` (the fuller BLE-over-UDP union with advertising, service discovery and
+characteristic updates) is a different, richer protocol; the app's 7887 listener does not use it, so
+whatever consumes it was not found in this pass.
+
+### Still open
+
+Whether a block answers an unknown `deviceID`; the numeric scale of `CookStatus` and
+`ProbeTestMessage` temperatures; datagrams over 1500 bytes; and what consumes `SimulatedProbeMessage`.
