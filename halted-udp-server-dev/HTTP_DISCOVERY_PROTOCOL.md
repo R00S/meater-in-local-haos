@@ -1,5 +1,12 @@
 # HTTP Discovery Protocol
 
+> ✅ **CORRECTED 2026-12-08**: the premise below ("the app connects to the Block over HTTP for
+> data") does not hold. The app's only HTTP use toward a block is firmware download
+> (`http://<block-ip>:<port>/ssv6060-main.bin`); cook data travels over MEATER Link, UDP 7878
+> with protobuf messages. See `docs/MEATER_BLOCK_WIFI_RESEARCH.md`. The "RULED OUT" status
+> applies to the emulation attempt, not to reading a real block.
+
+
 > ⚠️ **INVESTIGATED AND RULED OUT**: This document describes the MEATER Block WiFi discovery protocol that was investigated as a possible approach but has been ruled out for this project.
 
 > ⚠️ **CONTAINS ASSUMPTIONS**: This document contains reverse-engineered protocol information and assumptions about MEATER Block behavior. It is NOT based on direct extraction from decompiled app code. For verified protocol information extracted directly from source, see `tools/extracted_operations.json` and `tools/PROTOCOL_COMPARISON_RESULTS.md`.

@@ -1,7 +1,10 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.14 - MEATER's own Pro guide says the Pro charger is a Bluetooth repeater
+Last Change: v0.10.9.15 - The Block's LAN channel is UDP 7878 with a readable protobuf schema,
+not HTTP (HTTP is firmware download only); the transport code is missing from the old
+decompile, so reading a real block is open but small, not ruled out by design.
+v0.10.9.14 - MEATER's own Pro guide says the Pro charger is a Bluetooth repeater
 that the app depends on, not an empty dock, so the README now says what local reading
 costs there: the dock keeps the app chain and its range, the ESP32 keeps the cook local.
 v0.10.9.13 - A MEATER Block / Smart Charger is offered as the relay it is
@@ -211,7 +214,7 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.10.9.14"
+__version__ = "0.10.9.15"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"

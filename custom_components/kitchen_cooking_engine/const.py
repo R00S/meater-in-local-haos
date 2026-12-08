@@ -1,7 +1,10 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.14 - MEATER's own Pro guide says the Pro charger is a Bluetooth repeater
+Last Change: v0.10.9.15 - The Block's LAN channel is UDP 7878 with a readable protobuf schema,
+not HTTP (HTTP is firmware download only); the transport code is missing from the old
+decompile, so reading a real block is open but small, not ruled out by design.
+v0.10.9.14 - MEATER's own Pro guide says the Pro charger is a Bluetooth repeater
 that the app depends on, not an empty dock, so the README now says what local reading
 costs there: the dock keeps the app chain and its range, the ESP32 keeps the cook local.
 v0.10.9.13 - A MEATER Block / Smart Charger is offered as the relay it is
