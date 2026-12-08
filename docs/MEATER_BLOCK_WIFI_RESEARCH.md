@@ -469,3 +469,37 @@ Still missing: the battery shows `?` in Device Details, no temperature line is v
 yet, and starting a cook from this probe is untested. The peripheral also advertises again after
 disconnecting (`auto_restart`), but whether the app then shows it as connected rather than
 "Disconnected" has not been rechecked.
+
+### The temperature and battery characteristics, from the source
+
+`halted-ble-server-dev/MEATER_BLE_PROTOCOL.md` already had this analysis, and the decompiled
+`Temperature.java` confirms it. The eight bytes of `7edda774-…` are three little-endian pairs plus
+two spare bytes:
+
+| Bytes | Field | Meaning |
+| --- | --- | --- |
+| 0–1 | tip | internal temperature, raw, 1/16 °C |
+| 2–3 | ra | ambient slope coefficient |
+| 4–5 | oa | ambient offset |
+| 6–7 | — | unused here |
+
+raw = `b[1] * 256 + b[0]`; the app doubles the 1/16 value and divides by 32, which is the same as
+`raw / 16`. So 20.5 °C is 328 = `0x0148`, sent as `48 01`.
+
+Ambient is not a second temperature but a correction:
+`ambient = tip + max(0, (ra - min(48, oa)) * 9424 / 1487)`, in the same raw units. With ra and oa
+both zero, ambient equals tip. Filling ra and oa with temperature values does not work: sending
+`656, 656, 0` made the app show **Internal 41°** (656/16) and **Ambient 301°**, which is exactly
+the formula above with ra = 656.
+
+Battery (`2adb4877-…`) needs at least two bytes — `x5/a0.P` returns immediately on anything shorter,
+which is why one byte showed as `?`. The level is `(b[1] * 256 + b[0]) * 10`, so `0A 00` is 100 %.
+
+**Correction:** an earlier paragraph in this document claimed the characteristic is big-endian. That
+was wrong; the pairs are little-endian and the noise came from the ambient coefficients.
+
+Verified in the emulator: the app lists the probe as paired, shows **Internal 20°** on the Cooks card
+with this encoding, and reads our firmware string. Not verified: the live cook screen still had its
+old values when re-opened (41°/301° from the earlier payload), the battery has not been seen showing
+100 %, and starting a cook is untested — the emulator crashed three times while those checks were
+being made.

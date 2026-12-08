@@ -103,8 +103,18 @@ def build_services():
     """The two services, plus the characteristics worth notifying on."""
     # Big-endian: the app read our little-endian 656 as 36866 and shouted OVER TEMPERATURE.
     # 656 raw is 20.5 C by the app's own (raw + 8) / 32.
-    temperature_value = (656).to_bytes(2, "big") * 2 + bytes(4)
-    battery_value = bytes([0x64])
+    # Temperature.V1, little-endian pairs: internal = getSignedInternalTemp(b[1], b[0]),
+    # then a slope coefficient (b[3], b[2]) and an ambient offset (b[5], b[4]).
+    # V1 raw is 1/16 C and the app doubles it, so 328 is 20.5 C. The two coefficients are
+    # NOT temperatures: ambient = internal + max(0, (ra - min(48, oa)) * 9424 / 1487), so
+    # filling them with 656 made the app shout OVER TEMPERATURE. ra = 0, oa = 48 keeps
+    # ambient equal to internal.
+    # halted-ble-server-dev/MEATER_BLE_PROTOCOL.md: bytes 1-2 tip, 3-4 ra, 5-6 oa, 7-8 aux,
+    # each pair little-endian, raw in 1/16 C. 328 is 20.5 C (the app doubles it and divides
+    # by 32). ra and oa are the ambient correction: with both zero, ambient equals tip.
+    temperature_value = bytes([0x48, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00])
+    # Battery: fewer than two bytes is ignored; two bytes give value[1] * 256 + value[0] * 10.
+    battery_value = bytes([0x0A, 0x00])  # 10 * 10 = 100%
 
     temperature_characteristic = Characteristic(
         TEMPERATURE_CHARACTERISTIC,
