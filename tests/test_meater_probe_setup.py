@@ -49,6 +49,16 @@ class ClassifyProbeTest(unittest.TestCase):
         self.assertFalse(probe["usable"])
         self.assertEqual(probe["error_key"], "probe_is_charger")
 
+    def test_a_charger_that_also_speaks_meater_is_offered_as_the_relay(self):
+        # The MEATER+ charger relays its probe and advertises as a MEATER. When both service
+        # UUIDs are in the same advertisement, the probe service is the one that can be read.
+        probe = meater_setup.classify_probe(
+            "MEATER", [meater_setup.MEATER_DOCK_SERVICE, meater_setup.MEATER_PLUS_SERVICE]
+        )
+        self.assertEqual(probe["family"], meater_setup.FAMILY_PLUS)
+        self.assertTrue(probe["usable"])
+        self.assertEqual(probe["secrets_key"], "meater_mac_address")
+
     def test_block_is_a_base_station_not_a_probe(self):
         probe = meater_setup.classify_probe("MEATER Block")
         self.assertEqual(probe["family"], meater_setup.FAMILY_BLOCK)

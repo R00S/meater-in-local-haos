@@ -124,12 +124,17 @@ def classify_probe(
     manufacturer = {int(entry) for entry in manufacturer_ids or ()}
     lowered_name = (name or "").lower()
 
-    if MEATER_DOCK_SERVICE in services:
-        family = FAMILY_DOCK
-    elif MEATER_PRO_SERVICE in services:
+    # The probe services are checked first on purpose. A MEATER+ charger takes its probe's
+    # connection and re-advertises itself as a MEATER, so an advertisement that carries both the
+    # charger service and a probe service is the relay we can actually read — refusing it because
+    # the charger UUID is present would hide the one device that works. A charger advertising only
+    # its own service is still rejected, because connecting to it answers ATT 0x0e.
+    if MEATER_PRO_SERVICE in services:
         family = FAMILY_PRO
     elif MEATER_PLUS_SERVICE in services:
         family = FAMILY_PLUS
+    elif MEATER_DOCK_SERVICE in services:
+        family = FAMILY_DOCK
     elif "block" in lowered_name:
         family = FAMILY_BLOCK
     elif APPTION_LABS_MANUFACTURER_ID in manufacturer:
