@@ -279,6 +279,25 @@ Why it is not optional: a MEATER Block takes one BLE client. Once a board holds 
 have it, so the fork has to happen on the board. That is also why the app must pair with the board
 once — the flow says so in its own step.
 
+### Which file for which probe
+
+| File | The app sees | Evidence |
+| --- | --- | --- |
+| `meater-presenter.yaml` | MEATER+ (type 128) | measured in the emulator, and flashed: the owner's app connects and starts a cook |
+| `meater-presenter-probe.yaml` | plain MEATER (type 0) | measured in the emulator (found, paired, firmware, internal + ambient, cook started); compiled here, not flashed |
+| `meater-presenter-2plus.yaml` | MEATER 2 / Pro (type 16) | device side from Emkraan's notes and our own Pro reader; **the app side is not measured** |
+
+Presenting a different product than the probe the board reads is allowed and is the point: the board
+serves a reading, and the app only needs a product it accepts. A Plus owner therefore needs no other
+file, whatever probe they own. The second-generation file earns its place for one reason: that family
+has its own ambient sensor, so the app skips the rule that hides ambient until it is 5 °C above the
+tip — ambient shows from the first packet instead of only in a hot oven.
+
+Not written, and why: a **Block presenter** (the app drives a Block as a base station over MEATER
+Link with protobuf frames, and its BLE service `097F9DB4` is unidentified in our map, so there is
+nothing to conform to yet) and a **Plus SE** file (type 129 on service `49141A23`; it adds nothing
+over the Plus file, because the app accepts type 128 for any probe).
+
 ### The gate set it implements
 
 Everything below was measured here, and the presenter is only a port of it:

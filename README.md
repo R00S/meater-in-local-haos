@@ -659,6 +659,9 @@ The data structure is informed by the MEATER app's organization (for comprehensi
 │           └── kitchen-cooking-panel.js  # Auto-generated (do not edit)
 ├── meater.yaml                    # ESPHome BLE client config (MEATER / MEATER+)
 ├── meater-pro.yaml                # ESPHome BLE client config (MEATER Pro / 2 Plus)
+├── meater-presenter.yaml          # ESPHome BLE server: the app sees a MEATER+ (type 128)
+├── meater-presenter-probe.yaml    # ... a plain MEATER (type 0)
+├── meater-presenter-2plus.yaml    # ... a MEATER 2 / Pro (type 16)
 ├── meater-find.yaml               # Bootstrap: proxy + prints heard MEATER addresses
 ├── hacs.json                      # HACS repository config
 ├── docs/
@@ -756,6 +759,15 @@ The data structure is informed by the MEATER app's organization (for comprehensi
    > then answer the app with its own echo. As a backstop the board compares its own address with
    > `meater_mac_address` at boot and logs an error when they are the same, and every board needs
    > its own block address: two boards on one secret both try to hold the same block.
+   >
+   > **Three files, one board each:** [`meater-presenter.yaml`](meater-presenter.yaml) shows the app
+   > a MEATER+, [`meater-presenter-probe.yaml`](meater-presenter-probe.yaml) a plain MEATER and
+   > [`meater-presenter-2plus.yaml`](meater-presenter-2plus.yaml) a MEATER 2 / Pro. The board, the
+   > wiring and the steps are the same in all three; only what the app sees changes. A MEATER+
+   > owner needs no other file, because the app accepts it for any probe. The plain and
+   > second-generation files are compiled but not yet flashed or tried with the app, and the
+   > second-generation one is the only family whose gates the emulator never measured —
+   > `docs/MEATER_BLE_EMULATOR.md` says which is which.
    >
    > **Flashing it:** put [`meater-presenter.yaml`](meater-presenter.yaml) next to your ESPHome
    > `secrets.yaml` (`/config/esphome/`), check that `meater_mac_address` holds the **block's**

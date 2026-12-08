@@ -1,0 +1,412 @@
+# MEATER 2 / Pro presenter — one board that reads a probe and serves it as a second-generation probe
+#
+# Same board, same wiring and the same reader as meater-presenter.yaml: only the half that the app
+# sees differs. Use this file when the app must show a second-generation probe (MEATER Pro / MEATER
+# 2 Plus) instead of a MEATER+.
+#
+# Why it is worth a file: a second-generation device carries its own ambient sensor, so the app
+# skips the rule that hides ambient until it is 5 °C above the tip. Presenting a Plus therefore
+# hides ambient at room temperature; presenting this type shows the probe's real ambient from the
+# first packet, which is what an owner of these probes expects.
+#
+# What is taken from where, so nothing here is invented:
+#   * type byte 16 = SECOND_GENERATION_PROBE (MEATERDeviceType, docs/MEATER_BLOCK_WIFI_RESEARCH.md)
+#   * service c9e2746c-59f1-4e54-a0dd-e1e54555cf8b is the MEATER Pro / 2 Plus probe service
+#     (Emkraan/homeassistant-meater, and constant `y` in the app's own UUID map)
+#   * the temperature and battery characteristics keep their usual UUIDs; only the payloads differ
+#   * 12-byte temperature: six signed int16 LE at 1/32 °C, tip in T0, ambient in T5
+#   * 5-byte battery, percentage in byte 0
+#   * 1/32 °C and the independent ambient sensor both come from the app's per-device resolution and
+#     its independent-ambient list (docs/MEATER_BLE_EMULATOR.md)
+#
+# NOT measured: the app has never been run against this file. The emulator proved type 0 and type
+# 128 end to end; this family was not tried, so its gate set is the one thing that may still bite.
+# The two candidates for a family this size are 16 (probe) and 112 (SECOND_GENERATION_PLUS, the
+# charger product); 16 is chosen because it takes the same plain-probe path the emulator proved,
+# where 112 would go through the Plus handler and its five extra characteristics. If the app lists
+# the board and then drops the link, change the type byte to 0x70 and try again before anything else.
+#
+#   probe → MEATER Block (or charger) → this board → Home Assistant
+#                                                  → the MEATER app
+#
+# The block takes one BLE client. This board is that client, so the phone cannot also be one —
+# instead the phone connects here and this board serves the same probe, with the values it just
+# read. That is a fork of one reading, not a copy: the characteristic is set from the same
+# notification that feeds the sensor below, so the app and Home Assistant cannot drift apart.
+#
+# Built on ESPHome's own `esp32_ble_server`, not on hand-written NimBLE: this ESP32-C3 runs
+# Bluedroid, and the server component already gives services, characteristics, notifications,
+# manufacturer data and the Device Information service with the firmware string. Presented as a
+# second-generation probe (probe type 16).
+#
+# No bluetooth_proxy on purpose: it and the server would compete for the BLE stack.
+#
+# One probe per board. A second probe is a second board with its own name, its own
+# manufacturer data device id and its own block address, because the app sees one device as one
+# probe. The ble_client is pinned to the block by address and never discovered by name: every
+# board of ours advertises as a MEATER, so a client that went looking for "a MEATER" could bind
+# to another board's presenter — or to its own — and then serve the app its own echo.
+
+substitutions:
+  # The block this board reads, repeated here only so the guard below can compare it with the
+  # board's own address. Every board needs its own block address: two boards on one secret would
+  # both try to hold the same block, and the second would sit disconnected.
+  source_mac: !secret meater_mac_address
+
+esphome:
+  name: meater-presenter-2plus
+  friendly_name: MEATER Presenter
+  on_boot:
+    # Runs before esp32_ble brings the controller up (its setup priority is 350), so the base
+    # address is in place before Bluedroid reads it.
+    - priority: 400
+      then:
+        - lambda: |-
+            // The app filters the scan on an Apption Labs address and on the local name MEATER;
+            // neither is what an ESP32 has. ESPHome's BLE server advertises the public address and
+            // hard-codes that address type, so the base MAC is the only lever there is: keep the
+            // chip's own last three bytes and swap the vendor prefix.
+            //
+            // This moves the board's Wi-Fi MAC too, so Home Assistant sees a new ESPHome device on
+            // the first boot after it is added. Both halves are recognisable in the log line below
+            // and in `name:` under esp32_ble; delete them to advertise the board's own identity
+            // again, at the cost of the app never listing it.
+            std::string own = get_mac_address();
+            if (own.size() != 17) {
+              ESP_LOGE("meater", "No address to derive an advertised one from");
+              return;
+            }
+            auto nibble = [](char c) -> uint8_t {
+              return (c <= '9') ? (uint8_t) (c - '0') : (uint8_t) ((c | 0x20) - 'a' + 10);
+            };
+            uint8_t advertised[6] = {0xB8, 0x1F, 0x5E,
+                                     (uint8_t) ((nibble(own[9]) << 4) | nibble(own[10])),
+                                     (uint8_t) ((nibble(own[12]) << 4) | nibble(own[13])),
+                                     (uint8_t) ((nibble(own[15]) << 4) | nibble(own[16]))};
+            esphome::set_mac_address(advertised);
+            ESP_LOGI("meater", "Advertising as B8:1F:5E:%02X:%02X:%02X", advertised[3],
+                     advertised[4], advertised[5]);
+    - priority: -100
+      then:
+        - lambda: |-
+            // Several boards may sit in one house, all serving a probe. A client pointed at a board
+            // instead of a block would serve the app its own echo -- a healthy-looking probe with a
+            // value that never moves. Say so loudly at boot rather than let it look normal.
+            std::string own = get_mac_address();
+            std::string source = "${source_mac}";
+            for (auto &c : own) c = (char) tolower((unsigned char) c);
+            for (auto &c : source) c = (char) tolower((unsigned char) c);
+            if (own == source) {
+              ESP_LOGE("meater", "meater_mac_address is this board's own address (%s): the client "
+                                 "would read the presenter instead of a block. Give every board its "
+                                 "own block address.", own.c_str());
+            } else {
+              ESP_LOGI("meater", "Reading the block at %s; this board is %s", source.c_str(), own.c_str());
+            }
+
+esp32:
+  board: esp32-c3-devkitm-1
+  framework:
+    type: esp-idf
+
+logger:
+
+api:
+  encryption:
+    key: !secret api_encryption_key
+
+ota:
+  - platform: esphome
+    password: !secret ota_password
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  ap:
+    ssid: !secret fallback_ap_ssid
+    password: !secret fallback_ap_password
+
+captive_portal:
+
+# One slot for the block, two spare.
+esp32_ble:
+  # The app's scan looks for a device named MEATER. Without this the board advertises its own
+  # ESPHome name ("meater-presenter-2plus") and is never listed, whatever else is right about it.
+  name: MEATER
+  max_connections: 3
+
+globals:
+  - id: meater_link_up
+    type: bool
+    restore_value: no
+    initial_value: "false"
+  # The last reading, in the probe's own units: tip in 1/16 °C, ambient likewise. The
+  # characteristics are built from these, so the app sees the numbers Home Assistant published.
+  - id: meater_tip_raw
+    type: uint16_t
+    restore_value: no
+    initial_value: "0"
+  - id: meater_ambient_raw
+    type: uint16_t
+    restore_value: no
+    initial_value: "0"
+  - id: meater_battery_percent
+    type: float
+    restore_value: no
+    initial_value: "0"
+  - id: meater_block_rssi
+    type: int
+    restore_value: no
+    initial_value: "-127"
+  - id: meater_last_packet_ms
+    type: uint32_t
+    restore_value: no
+    initial_value: "0"
+
+ble_client:
+  # The block's address, or the charger's when the charger is what re-advertises the probe. Both
+  # serve the probe's GATT interface, which is why the same reader works for either.
+  - mac_address: !secret meater_mac_address
+    id: meater_block
+    on_connect:
+      - lambda: |-
+          id(meater_link_up) = true;
+    on_disconnect:
+      - lambda: |-
+          id(meater_link_up) = false;
+
+esp32_ble_server:
+  id: presenter
+  # 0x037B, then the probe type (0x10 = 16 = SECOND_GENERATION_PROBE) and eight bytes of device id:
+  # nine bytes after the company id, or the app reports "No Device Found". The last byte is this
+  # board's identity; give every board its own.
+  manufacturer_data: [0x7B, 0x03, 0x10, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x01]
+  # A real MEATER answers Apption Labs here; ESPHome would answer "ESPHome".
+  manufacturer: Apption Labs
+  # No upgrade gate is known for this family, and one above anything the app bundles cannot hurt:
+  # the Plus needs exactly this, so it is the safe choice here too. The suffix _0 is the probe
+  # number of a probe that is not in a block; the block's own firmware is still published below.
+  firmware_version: "v9.9.9_0"
+  max_clients: 1
+  services:
+    # The Pro / 2 Plus probe service. Same characteristic UUIDs as the older service; the app keeps
+    # one service per device (x5/a0.n0 accepts a75cc7fc, C9E2746C and 49141A23).
+    - uuid: c9e2746c-59f1-4e54-a0dd-e1e54555cf8b
+      advertise: true
+      characteristics:
+        # 12 bytes: six signed int16 little-endian at 1/32 °C. T0 is the tip, T5 the probe's own
+        # ambient. T1–T4 are sensors whose meaning is not established in our notes, so they carry
+        # the tip reading rather than an invented value — every number the app can show is then a
+        # real reading from the probe.
+        - id: temp_char
+          uuid: 7edda774-045e-4bbf-909b-45d1991a2876
+          read: true
+          notify: true
+          value: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]
+        # 5 bytes, percentage in the first one.
+        - id: battery_char
+          uuid: 2adb4877-68d8-4884-bd3c-d83853bf27b8
+          read: true
+          notify: true
+          value: [0, 0, 0, 0, 0]
+        # The app will not pair without the cook-setup characteristic, and a characteristic with
+        # no write handler breaks the exchange it expects.
+        - id: cook_setup_char
+          uuid: caf28e64-3b17-4cb4-bb0a-2eaa33c47af7
+          read: true
+          write: true
+          write_no_response: true
+          value: [0, 0, 0, 0]
+          on_write:
+            - lambda: |-
+                std::string raw;
+                char pair[4];
+                for (auto byte : x) {
+                  snprintf(pair, sizeof(pair), "%02x ", byte);
+                  raw += pair;
+                }
+                ESP_LOGI("meater", "The app wrote the cook setup: %s", raw.c_str());
+                id(cook_setup_raw).publish_state(raw);
+                id(cook_active).publish_state(true);
+        - id: log_mode_char
+          uuid: 575d3bf1-2757-45ad-94d9-875c2f6120d3
+          read: true
+          write: true
+          value: [0]
+          on_write:
+            - lambda: |-
+                std::string raw;
+                char pair[4];
+                for (auto byte : x) {
+                  snprintf(pair, sizeof(pair), "%02x ", byte);
+                  raw += pair;
+                }
+                ESP_LOGI("meater", "The app wrote log mode: %s", raw.c_str());
+                id(log_mode_raw).publish_state(raw);
+                // 0x00 is what the app wrote at Start Cook, 0x02 when the cook was over.
+                if (!x.empty()) id(cook_active).publish_state(x[0] == 0x00);
+        # No Plus characteristics here: a second-generation probe has none, and the app reads them
+        # only for the products whose advertisement says 0x80 (MEATER+) or 0x70 (Plus SE).
+
+binary_sensor:
+  - platform: template
+    name: "MEATER app cook active"
+    id: cook_active
+
+text_sensor:
+  - platform: template
+    name: "MEATER app cook setup (raw)"
+    id: cook_setup_raw
+  - platform: template
+    name: "MEATER app log mode (raw)"
+    id: log_mode_raw
+  # What the block says about the probe it relays. Read-only information for the user; the app is
+  # told the presenter's own firmware above, never this one. A ble_client text sensor publishes the
+  # characteristic's bytes as a string by itself: no `type:` (that is a sensor option) and no lambda.
+  - platform: ble_client
+    ble_client_id: meater_block
+    name: "MEATER block firmware"
+    service_uuid: '180A'
+    characteristic_uuid: '00002a26-0000-1000-8000-00805f9b34fb'
+    update_interval: 60s
+
+sensor:
+  - platform: ble_client
+    type: characteristic
+    ble_client_id: meater_block
+    name: "MEATER tip temperature"
+    service_uuid: 'a75cc7fc-c956-488f-ac2a-2dbc08b63a04'
+    characteristic_uuid: '7edda774-045e-4bbf-909b-45d1991a2876'
+    icon: 'mdi:thermometer'
+    unit_of_measurement: '°C'
+    accuracy_decimals: 2
+    notify: true
+    lambda: |-
+      id(meater_last_packet_ms) = millis();
+      uint16_t tip = x[0] + (x[1] << 8);
+      uint16_t ra = x[2] + (x[3] << 8);
+      uint16_t oa = x[4] + (x[5] << 8);
+      uint16_t ambient_raw = tip + std::max(0, (((ra - std::min((uint16_t) 48, oa)) * 9424) / 1487));
+      id(meater_tip_raw) = tip;
+      id(meater_ambient_raw) = ambient_raw;
+      return (tip + 8.0f) / 16.0f;
+    on_value:
+      # One reading, two consumers: the app is handed exactly what this sensor published.
+      - ble_server.characteristic.set_value:
+          id: temp_char
+          value: !lambda |-
+            // The probe's own units are 1/16 °C; this family reports 1/32 °C, so double the value.
+            // The +8 is the half-step the 1/16 family is published with (the sensor values are
+            // (raw + 8) / 16), carried through so the app shows the same number as Home Assistant
+            // instead of half a degree less. Clamped to 1000 °C, past any probe and inside int16.
+            uint32_t tip_raw = id(meater_tip_raw);
+            uint32_t ambient_raw = id(meater_ambient_raw);
+            if (tip_raw > 16000) tip_raw = 16000;
+            if (ambient_raw > 16000) ambient_raw = 16000;
+            int16_t tip = (int16_t) ((tip_raw + 8) * 2);
+            int16_t ambient = (int16_t) ((ambient_raw + 8) * 2);
+            // T0 tip, T1–T4 the unnamed sensors (the tip reading), T5 the probe's own ambient.
+            return {(uint8_t) (tip & 0xFF), (uint8_t) ((tip >> 8) & 0xFF),
+                    (uint8_t) (tip & 0xFF), (uint8_t) ((tip >> 8) & 0xFF),
+                    (uint8_t) (tip & 0xFF), (uint8_t) ((tip >> 8) & 0xFF),
+                    (uint8_t) (tip & 0xFF), (uint8_t) ((tip >> 8) & 0xFF),
+                    (uint8_t) (tip & 0xFF), (uint8_t) ((tip >> 8) & 0xFF),
+                    (uint8_t) (ambient & 0xFF), (uint8_t) ((ambient >> 8) & 0xFF)};
+      - ble_server.characteristic.notify:
+          id: temp_char
+
+  - platform: ble_client
+    type: characteristic
+    ble_client_id: meater_block
+    name: "MEATER ambient temperature"
+    service_uuid: 'a75cc7fc-c956-488f-ac2a-2dbc08b63a04'
+    characteristic_uuid: '7edda774-045e-4bbf-909b-45d1991a2876'
+    icon: 'mdi:thermometer'
+    unit_of_measurement: '°C'
+    accuracy_decimals: 2
+    notify: true
+    lambda: |-
+      uint16_t tip = x[0] + (x[1] << 8);
+      uint16_t ra = x[2] + (x[3] << 8);
+      uint16_t oa = x[4] + (x[5] << 8);
+      uint16_t ambient_raw = tip + std::max(0, (((ra - std::min((uint16_t) 48, oa)) * 9424) / 1487));
+      float ambient = (ambient_raw + 8.0f) / 16.0f;
+      if (ambient < -20.0f || ambient > 600.0f) {
+        ESP_LOGW("meater", "Discarding implausible ambient %.1f °C", ambient);
+        return NAN;
+      }
+      return ambient;
+
+  - platform: ble_client
+    type: characteristic
+    ble_client_id: meater_block
+    name: "MEATER battery level"
+    service_uuid: 'a75cc7fc-c956-488f-ac2a-2dbc08b63a04'
+    characteristic_uuid: '2adb4877-68d8-4884-bd3c-d83853bf27b8'
+    icon: 'mdi:battery'
+    unit_of_measurement: '%'
+    notify: true
+    lambda: |-
+      id(meater_last_packet_ms) = millis();
+      float level = (float) ((x[0] + (x[1] << 8)) * 10);
+      id(meater_battery_percent) = level;
+      return level;
+    on_value:
+      - ble_server.characteristic.set_value:
+          id: battery_char
+          value: !lambda |-
+            // 5-byte payload: the percentage in byte 0, the rest zero. A percentage cannot be
+            // above 100, whatever the block's two-byte field decodes to.
+            long level = lroundf(id(meater_battery_percent));
+            if (level < 0) level = 0;
+            if (level > 100) level = 100;
+            return {(uint8_t) level, 0, 0, 0, 0};
+      - ble_server.characteristic.notify:
+          id: battery_char
+
+  # Keeps the link engaged: a probe that has gone idle sends no notifications at all, and the link
+  # supervision timeout would fire. Nothing is published (NAN).
+  - platform: ble_client
+    type: characteristic
+    ble_client_id: meater_block
+    id: meater_heartbeat
+    internal: true
+    update_interval: 15s
+    service_uuid: 'a75cc7fc-c956-488f-ac2a-2dbc08b63a04'
+    characteristic_uuid: '7edda774-045e-4bbf-909b-45d1991a2876'
+    lambda: |-
+      id(meater_last_packet_ms) = millis();
+      return NAN;
+
+  - platform: ble_client
+    type: rssi
+    ble_client_id: meater_block
+    name: "MEATER block RSSI"
+    on_value:
+      - lambda: |-
+          id(meater_block_rssi) = (int) x;
+
+interval:
+  # A half-open link leaves the connection nominally up while notifications stop, and ESPHome never
+  # sees a disconnect for it. Drop and reconnect rather than leave Home Assistant — and the app —
+  # on a frozen reading.
+  - interval: 30s
+    then:
+      - lambda: |-
+          if (!id(meater_link_up)) return;
+          if (id(meater_last_packet_ms) == 0) return;
+          uint32_t silent_ms = millis() - id(meater_last_packet_ms);
+          if (silent_ms > 60000) {
+            ESP_LOGW("meater", "No data for %lu s — forcing a reconnect", (unsigned long) (silent_ms / 1000));
+            id(meater_force_reconnect).execute();
+          }
+
+# A half-open link leaves the connection nominally up while notifications stop, and ESPHome never
+# sees a disconnect for it. Drop and reconnect rather than leave Home Assistant — and the app — on a
+# frozen reading.
+script:
+  - id: meater_force_reconnect
+    then:
+      - ble_client.disconnect: meater_block
+      - delay: 2s
+      - ble_client.connect: meater_block
