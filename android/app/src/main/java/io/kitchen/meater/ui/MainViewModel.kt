@@ -17,6 +17,7 @@ import io.kitchen.meater.data.ProbeRepository
 import io.kitchen.meater.data.SessionHistoryRepository
 import io.kitchen.meater.model.BleDevice
 import io.kitchen.meater.notification.NotificationHelper
+import kotlin.math.min
 
 enum class AppScreen {
     PERMISSIONS,
@@ -79,7 +80,7 @@ class MainViewModel : ViewModel() {
     private var appContext: Context? = null
     private var isManualDisconnect = false
     private var reconnectAttempts = 0
-    private val maxReconnectAttempts = 3
+    private val maxReconnectAttempts = 6
     private var lastConnectedDevice: BleDevice? = null
     private val reconnectHandler = Handler(Looper.getMainLooper())
     private val reconnectRunnable = Runnable { attemptReconnect() }
@@ -175,14 +176,20 @@ class MainViewModel : ViewModel() {
                     activeCookingAlert = null
                 )
             } else if (reconnectAttempts < maxReconnectAttempts && lastConnectedDevice != null) {
-                // Involuntary disconnect (Block reconnecting to cloud, etc.).
-                // Keep the current screen — silently retry in the background.
+                // Involuntary disconnect (a probe that dropped after its supervision
+                // timeout, a stalled link the watchdog tore down, or the Block
+                // reconnecting to the cloud). Keep the current screen and retry in the
+                // background with an escalating delay: a probe held by the phone app
+                // or its charger needs time to free its single connection slot, so
+                // hammering it every three seconds only adds failed attempts.
+                val delayMs = min(30_000L, 5_000L * (reconnectAttempts + 1))
                 uiState = uiState.copy(
                     isConnected = false,
                     connectedDeviceAddress = null,
-                    status = "Connection lost — reconnecting…"
+                    status = "Connection lost — retrying in ${delayMs / 1000} s " +
+                        "(${reconnectAttempts + 1}/$maxReconnectAttempts)"
                 )
-                reconnectHandler.postDelayed(reconnectRunnable, 3_000L)
+                reconnectHandler.postDelayed(reconnectRunnable, delayMs)
             } else {
                 fallBackToScan()
             }

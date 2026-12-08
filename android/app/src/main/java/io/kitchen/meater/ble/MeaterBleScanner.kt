@@ -13,6 +13,7 @@ import android.os.Handler
 import android.os.Looper
 import androidx.core.content.ContextCompat
 import io.kitchen.meater.model.BleDevice
+import java.util.UUID
 
 /**
  * BLE scanner that surfaces every nearby device so the user can pick their MEATER+ Block.
@@ -25,7 +26,14 @@ import io.kitchen.meater.model.BleDevice
  *    SCAN_RSP packets carrying the MEATER+ name are not dropped.
  *  - @SuppressLint("MissingPermission") is placed directly on onScanResult, matching
  *    the grgcmz/santansarah pattern — permissions are checked once before startScan.
- *  - MEATER devices are flagged by name or Apption Labs OUI (B8:1F:5E / 90:21:2E).
+ *  - MEATER devices are flagged by name, by the Apption Labs manufacturer ID in the
+ *    primary advertising packet (0x037B), by the MEATER service UUIDs, or by the
+ *    Apption Labs OUI (B8:1F:5E / 90:21:2E).
+ *
+ * The manufacturer-ID match is the reliable one: a MEATER Block advertises only its name
+ * and no service UUID, and the local name and service UUID ride in the scan response,
+ * which an ESP32/ESPHome proxy forwards only intermittently. 0x037B sits in the primary
+ * advertisement on every MEATER, so it survives both cases.
  */
 class MeaterBleScanner(
     private val onDeviceFound: (BleDevice) -> Unit,
@@ -67,7 +75,15 @@ class MeaterBleScanner(
                 val name = result.device.name
                     ?: result.scanRecord?.deviceName
                     ?: ""
+                val record = result.scanRecord
+                val hasMeaterManufacturerData =
+                    record?.getManufacturerSpecificData(MEATER_MANUFACTURER_ID) != null
+                val advertisesMeaterService = record?.serviceUuids?.any {
+                    it.uuid == MEATER_SERVICE_UUID || it.uuid == MEATER_PRO_SERVICE_UUID
+                } == true
                 val isMeater = name.contains("MEATER", ignoreCase = true)
+                    || hasMeaterManufacturerData
+                    || advertisesMeaterService
                     || address.startsWith("B8:1F:5E", ignoreCase = true)
                     || address.startsWith("90:21:2E", ignoreCase = true)
                 // Call directly on BLE callback thread — caller uses mutableStateListOf
@@ -92,6 +108,16 @@ class MeaterBleScanner(
         scanCallback = cb
         adapter.bluetoothLeScanner?.startScan(null, settings, cb)
             ?: mainHandler.post { onError("BLE LE scanner unavailable") }
+    }
+
+    companion object {
+        /** Bluetooth SIG company identifier for Apption Labs, the maker of MEATER. */
+        const val MEATER_MANUFACTURER_ID = 891 // 0x037B
+
+        val MEATER_SERVICE_UUID: UUID =
+            UUID.fromString("a75cc7fc-c956-488f-ac2a-2dbc08b63a04")
+        val MEATER_PRO_SERVICE_UUID: UUID =
+            UUID.fromString("c9e2746c-59f1-4e54-a0dd-e1e54555cf8b")
     }
 
     @SuppressLint("MissingPermission")

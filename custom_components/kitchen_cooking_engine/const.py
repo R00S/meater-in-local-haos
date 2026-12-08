@@ -1,12 +1,12 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.2 - The probe tables now name the routes that actually work in 2026: Chef
-iQ has been built into Home Assistant since 2026.7, ThermoPro TP90x, Inkbird INT, Typhur Sync
-and ThermoWorks Cloud all have working integrations, and Combustion needs the maintained fork
-because the original no longer installs on HA 2026.3+. Still in this line: an agent that answers with an empty [] has failed, not answered: the
-parser now rides along as a validator, so the backup agent is asked instead of the cook seeing
-an error. Also still in this line: the AI call waits as long as the provider asks (up to 60 s)
+Last Change: v0.10.9.3 - The MEATER reader takes on what field testing established: a stall
+watchdog and an active-read keepalive in both the Android app and the ESPHome config, MEATER
+Pro / 2 Plus payloads, an ambient plausibility guard, and manufacturer-ID discovery in the
+app. Still in this line: an agent that answers with an empty [] has failed, not answered: the
+parser rides along as a validator, so the backup agent is asked instead of the cook seeing an
+error. Also still in this line: the AI call waits as long as the provider asks (up to 60 s)
 before handing over, the recipe is written for a cook first and the appliances second, and a
 step that reads like a control-panel display is rejected
 """

@@ -684,6 +684,13 @@ The data structure is informed by the MEATER app's organization (for comprehensi
    ```
    Edit with your WiFi credentials, API key, and MEATER MAC address.
 
+   > **MEATER Pro / MEATER 2 Plus?** The same YAML reads them: set the substitutions at the top
+   > of `meater.yaml` to `meater_pro: "true"` and
+   > `meater_service_uuid: "c9e2746c-59f1-4e54-a0dd-e1e54555cf8b"`.
+   > **Already on Home Assistant?** [Emkraan/homeassistant-meater](https://github.com/Emkraan/homeassistant-meater)
+   > reads the probe directly on the HA host or through any Bluetooth proxy, with no ESPHome
+   > config at all — see the HACS table above.
+
 2. **Flash the ESP32**:
    ```bash
    esphome run meater.yaml

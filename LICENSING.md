@@ -21,6 +21,14 @@ The license imposes no source-disclosure obligation, and it covers **code only**
 It grants nothing over the culinary research described below, which is a separate
 body of work under its own terms.
 
+The reverse-engineering notes in `halted-ble-server-dev/` and `halted-udp-server-dev/`
+are documentation of this project's code and protocol work, and are covered by the same
+BSD-3-Clause terms — anyone may reuse the UUIDs, frame layouts and formulas recorded
+there, provided the notice travels with the code that uses it.
+
+Third-party work that this project includes, or that its BLE handling was derived
+from, is listed with its own licence in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
+
 ## 2. Culinary research data — NOT GPL, all rights reserved
 
 This covers the culinary research in this repository:
