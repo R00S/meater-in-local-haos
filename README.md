@@ -742,17 +742,20 @@ The data structure is informed by the MEATER app's organization (for comprehensi
    > app must pair with the board once. The values come from the same lambdas that publish the
    > sensors, so the app and Home Assistant cannot drift apart. What the app *writes* is accepted
    > and surfaced — a `cook active` binary sensor and the raw cook-setup and log-mode frames —
-   > because this is a fork of the data, not a replacement for the probe. Note that this file has
-   > not been flashed on hardware here; the gate set it implements is the one measured in the
-   > emulator (`docs/MEATER_BLE_EMULATOR.md`), and the advertised address is the one part a real
-   > controller may refuse (see the presenter section there).
+   > because this is a fork of the data, not a replacement for the probe. It is built on ESPHome's
+   > own `esp32_ble_server`, so it is declarative YAML and nothing hand-written sits in the BLE
+   > stack; `esphome compile` succeeds against ESPHome 2026.11.2. It has not been flashed here, and
+   > the one gate it cannot satisfy on its own is the address: the app greys out a device that does
+   > not use an Apption Labs OUI, and the server component offers no way to choose the advertised
+   > address (see the presenter section of `docs/MEATER_BLE_EMULATOR.md`).
    >
    > **Several boards, one block each.** Every presenter advertises as a MEATER+, so nothing may
    > discover a probe by name or service: the `ble_client` is pinned to the block's address and
-   > each board carries its own `device_id`, `advertised_address` and board name. A client that
-   > picked up "a MEATER" could bind to another board's presenter — or its own — and then answer
-   > the app with its own echo. As a backstop the component refuses to advertise at all when
-   > `source_address` equals `advertised_address`, and logs why instead of looking healthy.
+   > each board carries its own `device_id` in the manufacturer data and its own board name. A
+   > client that picked up "a MEATER" could bind to another board's presenter — or its own — and
+   > then answer the app with its own echo. As a backstop the board compares its own address with
+   > `meater_mac_address` at boot and logs an error when they are the same, and every board needs
+   > its own block address: two boards on one secret both try to hold the same block.
    >
    > **Two ways to add a probe:** the setup asks once. *MEATER via our ESP32 board* hears the probe
    > or relay, writes its address to `secrets.yaml` and tells you which firmware to flash. *Sensors

@@ -258,10 +258,17 @@ a different question (unknown bootloader, unknown CRC scope, risk of bricking) a
 
 ## A presenter instead: the same probe, served to the app
 
-The emulator answers "what does the app accept". The presenter in `components/meater_presenter/`
-plus [`meater-presenter.yaml`](../meater-presenter.yaml) is that answer as firmware: the board reads
-the probe through its block (or through a charger that re-advertises itself as one) and advertises
-as a MEATER+ itself, so the app connects to the board while Home Assistant gets the same reading.
+The emulator answers "what does the app accept". The presenter is that answer as firmware:
+[`meater-presenter.yaml`](../meater-presenter.yaml) reads the probe through its block (or through a
+charger that re-advertises itself as one) and serves the same probe as a MEATER+, so the app
+connects to the board while Home Assistant gets the same reading.
+
+It is built on ESPHome's own `esp32_ble_server` rather than on hand-written NimBLE. Two reasons:
+this ESP32-C3 runs Bluedroid, where `<host/ble_hs.h>` is not on the include path at all, and the
+server component already provides services, characteristics, notifications, manufacturer data and
+the Device Information service with its firmware string. A first attempt as a custom NimBLE
+component did not compile here (`host/ble_hs.h: No such file or directory`); the YAML below does,
+against ESPHome 2026.11.2, and it is the only version that has been built.
 
 ```
 probe ──BLE──> block or charger ──BLE──> our board ──BLE──> MEATER app
@@ -278,7 +285,7 @@ Everything below was measured here, and the presenter is only a port of it:
 
 | Gate | Presenter |
 | --- | --- |
-| Address OUI | `advertised_address`, set as a static random address |
+| Address OUI | **not settable** — the server component advertises from the chip's own address (see *Not verified*) |
 | Manufacturer data | `7B 03` + `0x80` + eight-byte `device_id` (nine bytes after the company id) |
 | Local name and services | `MEATER`, scan response carries `0x180A` and `a75cc7fc` |
 | Pairing gate | cook setup `caf28e64` present, readable and writable |
@@ -306,21 +313,30 @@ presenter publishes it unchanged rather than guessing a field order.
 ### One board per probe, and never a self-read
 
 Every board advertises as a MEATER+, so nothing may select a probe by name or service. The
-`ble_client` is pinned to the block's address, and each board has its own `device_id`,
-`advertised_address` and board name. As a backstop, `start_service()` refuses to advertise when
-`source_address` equals `advertised_address`: reading itself would hand the app its own echo, which
-looks like a working probe with a frozen value. The log says so instead.
+`ble_client` is pinned to the block's address, and each board has its own `device_id` in the
+manufacturer data and its own board name. Two boards sharing a `meater_mac_address` would both try
+to hold the same block, so each needs its own key.
+
+As a backstop the YAML compares the block address with the board's own at boot
+(`get_mac_address()` against the `source_mac` substitution) and logs an error when they match:
+reading itself would hand the app its own echo — a healthy-looking probe with a value that never
+moves.
 
 ### Not verified
 
-None of this has been flashed: there is no ESP32 in this workspace. Two things are therefore open,
-and the log is written to name both rather than fail quietly:
+`esphome config` and `esphome compile` both pass (ESPHome 2026.11.2, ESP-IDF 5.5.6, `esp32-c3`), but
+nothing has been flashed: there is no ESP32 in this workspace. Three things stay open.
 
-- **The advertised address.** A static random address has to carry `11` in its two most significant
-  bits, and the Apption Labs OUI (`B8`, `E4`) does not. A controller that enforces that refuses the
-  address; the component logs the refusal and keeps the chip's own address, which the app may grey
-  out in its scan. Setting the chip's base MAC instead would make the OUI stick, at the cost of
-  changing the WiFi MAC too.
-- **The `ble_client` + server combination on one radio.** Four connection slots are configured; the
+- **The advertised address is the real one.** The app greys out a device that does not carry an
+  Apption Labs OUI, and `esp32_ble_server` gives no way to choose the address: it advertises from
+  the chip's own MAC. What to try on hardware, in order: see whether the app offers the board at
+  all; if it is greyed out, set the base MAC to an Apption Labs address with
+  `esp_base_mac_addr_set()` before the Bluetooth controller starts (this also changes the WiFi MAC,
+  so it needs a deliberate decision), or return to a custom Bluedroid server, which can call
+  `esp_ble_gap_set_rand_addr()`.
+- **The `ble_client` + server combination on one radio.** Three connection slots are configured; the
   presenter serves one while the client holds the block. Whether the C3 splits that cleanly is a
   hardware question, not an emulator one.
+- **Which identity the app is happy with.** `device_id`, `probe_index` and the firmware string are
+  chosen from the emulator's results; only a real pairing shows whether the app accepts them from a
+  board whose address it has never seen before.
