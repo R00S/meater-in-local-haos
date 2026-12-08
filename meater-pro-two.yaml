@@ -1,0 +1,78 @@
+# MEATER Pro / MEATER 2 Plus (two probes) - ESPHome BLE client
+#
+# One ESPHome node reads one probe family: the other family uses another service UUID,
+# so it has its own file. Every per-probe block lives in meater-pro-probe.yaml and
+# is included once per probe, so a second probe is one more include line.
+#
+# Two probes on this board: probe 1 reads meater_.._mac_address, probe 2 reads the
+# numbered key the integration writes (meater_.._mac_address_2). Both must exist in
+# secrets.yaml before this file compiles.
+#
+# A probe holds one BLE connection at a time: while it is linked to a MEATER Block or
+# the phone app, this board cannot read it.
+
+esphome:
+  name: meater-pro
+  friendly_name: meater-pro
+
+esp32:
+  board: esp32-c3-devkitm-1
+  framework:
+    type: esp-idf
+
+logger:
+
+api:
+  encryption:
+    key: !secret api_encryption_key
+
+ota:
+  - platform: esphome
+    password: !secret ota_password
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+
+  ap:
+    ssid: !secret fallback_ap_ssid
+    password: !secret fallback_ap_password
+
+captive_portal:
+
+# ble_client slots plus the bluetooth_proxy slots this board offers Home Assistant.
+esp32_ble:
+  max_connections: 5
+
+bluetooth_proxy:
+
+ble_client:
+  - mac_address: !secret meater_pro_mac_address
+    id: meater_pro_1
+    on_connect:
+      - lambda: |-
+          id(meater_pro_1_connected) = true;
+          id(meater_pro_1_last_packet_ms) = millis();
+    on_disconnect:
+      - lambda: id(meater_pro_1_connected) = false;
+  - mac_address: !secret meater_pro_mac_address_2
+    id: meater_pro_2
+    on_connect:
+      - lambda: |-
+          id(meater_pro_2_connected) = true;
+          id(meater_pro_2_last_packet_ms) = millis();
+    on_disconnect:
+      - lambda: id(meater_pro_2_connected) = false;
+
+packages:
+  probe1: !include
+    file: meater-pro-probe.yaml
+    vars:
+      idx: 1
+      suffix: ""
+  probe2: !include
+    file: meater-pro-probe.yaml
+    vars:
+      idx: 2
+      suffix: " 2"
+

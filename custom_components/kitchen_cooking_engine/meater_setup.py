@@ -51,25 +51,21 @@ BOARD_NAME_BY_FAMILY: dict[str, str] = {
     FAMILY_PRO: "meater-pro",
 }
 
-# The entities the bundled ESPHome file creates for each family, once it is flashed.
-# Home Assistant builds an entity_id from the board name plus the sensor's own name with the
-# board's name stripped from it: the owner's board `bt_proxy_meater` publishes its
-# "MEATER tip temperature" sensor as `sensor.bt_proxy_meater_tip_temperature`. meater.yaml
-# names its board `meater` and meater-pro.yaml `meater-pro`, so these ids follow from the two
-# files in this repo — which is why the setup can name the probe's sensors before the ESP32
-# that reads it exists. A board renamed by the user is one Configure away.
-ESPHOME_ENTITIES_BY_FAMILY: dict[str, dict[str, str]] = {
-    FAMILY_PLUS: {
-        "temperature_sensor": "sensor.meater_tip_temperature",
-        "ambient_sensor": "sensor.meater_ambient_temperature",
-        "battery_sensor": "sensor.meater_battery_level",
-    },
-    FAMILY_PRO: {
-        "temperature_sensor": "sensor.meater_pro_tip_temperature",
-        "ambient_sensor": "sensor.meater_pro_ambient_temperature",
-        "battery_sensor": "sensor.meater_pro_battery_level",
-    },
+# Which file to flash for a family's first and second probe. The second probe shares the board
+# with the first (`meater-two.yaml` includes the same per-probe blocks twice with idx 1 and 2),
+# so the first probe keeps its entities and the second gains its own.
+YAML_FILE_BY_SLOT: dict[tuple[str, int], str] = {
+    (FAMILY_PLUS, 1): "meater.yaml",
+    (FAMILY_PLUS, 2): "meater-two.yaml",
+    (FAMILY_PRO, 1): "meater-pro.yaml",
+    (FAMILY_PRO, 2): "meater-pro-two.yaml",
 }
+
+# The entities those files create. Home Assistant builds an entity_id from the board name plus
+# the sensor's own name with the board's name stripped: the owner's board `bt_proxy_meater`
+# publishes its "MEATER tip temperature" sensor as `sensor.bt_proxy_meater_tip_temperature`. The
+# second probe's names carry " 2", which lands as `_2` on the end of the same board prefix.
+ENTITY_SUFFIX_BY_SLOT: dict[int, str] = {1: "", 2: "_2"}
 LABEL_BY_FAMILY: dict[str, str] = {
     FAMILY_PLUS: "MEATER / MEATER+",
     FAMILY_PRO: "MEATER Pro / MEATER 2 Plus",
@@ -256,17 +252,36 @@ def family_probe(
     }
 
 
-def expected_entities(family: str | None, slot: int = 1) -> dict[str, str]:
-    """The entity ids the bundled ESPHome file will create, or {} when they are not knowable.
+def _slug(value: str) -> str:
+    """The form Home Assistant uses in an entity_id for a board name."""
+    return re.sub(r"[^a-z0-9]+", "_", value.strip().lower()).strip("_")
 
-    Only the first probe of a family matches the shipped file, whose board name is fixed. A
-    second probe is built from a copy the user names, so its ids cannot be predicted: an entry
-    with no sensor ids still sets up and waits, which is better than pointing at an entity that
-    will never appear.
+
+def yaml_file_for_slot(family: str | None, slot: int = 1) -> str | None:
+    """The ESPHome file that reads this family's probe number `slot`."""
+    if (family, slot) in YAML_FILE_BY_SLOT:
+        return YAML_FILE_BY_SLOT[(family, slot)]
+    return YAML_FILE_BY_FAMILY.get(family or "")
+
+
+def expected_entities(family: str | None, slot: int = 1) -> dict[str, str]:
+    """The entity ids the bundled ESPHome file will create for this probe, or {} if unknown.
+
+    The files in this repo fix the board name and the sensor names, and the second probe's
+    sensors carry " 2", so both slots are knowable in advance. A board the user renamed, or a
+    third probe without a shipped file, gives {}: an entry with no sensor ids still sets up and
+    waits, which beats pointing at an entity that will never appear.
     """
-    if slot != 1:
+    board = BOARD_NAME_BY_FAMILY.get(family or "")
+    if not board or slot not in ENTITY_SUFFIX_BY_SLOT:
         return {}
-    return dict(ESPHOME_ENTITIES_BY_FAMILY.get(family or "", {}))
+    prefix = f"sensor.{_slug(board)}_"
+    suffix = ENTITY_SUFFIX_BY_SLOT[slot]
+    return {
+        "temperature_sensor": f"{prefix}tip_temperature{suffix}",
+        "ambient_sensor": f"{prefix}ambient_temperature{suffix}",
+        "battery_sensor": f"{prefix}battery_level{suffix}",
+    }
 
 
 def default_secrets_path(config_dir: str) -> str:

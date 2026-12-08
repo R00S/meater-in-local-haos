@@ -1,0 +1,123 @@
+# One MEATER Pro / MEATER 2 Plus probe: globals, sensors, heartbeat and the stall watchdog.
+#
+# Included once per probe by meater-pro.yaml and meater-pro-two.yaml, with these variables:
+#   idx    - 1 or 2, makes every id unique on the board
+#   suffix - "" for the first probe, " 2" for the second, appended to the entity names so Home
+#            Assistant gives the second probe its own entities
+#            (sensor.meater_pro_tip_temperature_2)
+# The ble_client entry itself lives in the wrapper file: !secret cannot be substituted, so a
+# fragment cannot pick the address out of secrets.yaml on its own.
+
+globals:
+  - id: meater_pro_${idx}_last_packet_ms
+    type: uint32_t
+    restore_value: no
+    initial_value: "0"
+  - id: meater_pro_${idx}_connected
+    type: bool
+    restore_value: no
+    initial_value: "false"
+
+text_sensor:
+  - platform: template
+    name: "MEATER Pro firmware${suffix}"
+    id: meater_pro_${idx}_firmware
+
+sensor:
+  - platform: ble_client
+    type: characteristic
+    ble_client_id: meater_pro_${idx}
+    name: "MEATER Pro tip temperature${suffix}"
+    service_uuid: 'c9e2746c-59f1-4e54-a0dd-e1e54555cf8b'
+    characteristic_uuid: '7edda774-045e-4bbf-909b-45d1991a2876'
+    icon: 'mdi:thermometer'
+    unit_of_measurement: '°C'
+    accuracy_decimals: 2
+    notify: true
+    lambda: |-
+      id(meater_pro_${idx}_last_packet_ms) = millis();
+      return (int16_t)(x[0] | (x[1] << 8)) / 32.0f;
+
+  - platform: ble_client
+    type: characteristic
+    ble_client_id: meater_pro_${idx}
+    name: "MEATER Pro ambient temperature${suffix}"
+    service_uuid: 'c9e2746c-59f1-4e54-a0dd-e1e54555cf8b'
+    characteristic_uuid: '7edda774-045e-4bbf-909b-45d1991a2876'
+    icon: 'mdi:thermometer'
+    unit_of_measurement: '°C'
+    accuracy_decimals: 2
+    notify: true
+    lambda: |-
+      id(meater_pro_${idx}_last_packet_ms) = millis();
+      float ambient = (int16_t)(x[10] | (x[11] << 8)) / 32.0f;
+      // A reading outside this range is a corrupt packet, not a temperature.
+      if (ambient < -20.0f || ambient > 600.0f) {
+        ESP_LOGW("meater_pro", "Discarding implausible ambient %.1f °C", ambient);
+        return NAN;
+      }
+      return ambient;
+
+  # Battery: 5-byte payload, first byte is already the percentage.
+  - platform: ble_client
+    type: characteristic
+    ble_client_id: meater_pro_${idx}
+    name: "MEATER Pro battery level${suffix}"
+    service_uuid: 'c9e2746c-59f1-4e54-a0dd-e1e54555cf8b'
+    characteristic_uuid: '2adb4877-68d8-4884-bd3c-d83853bf27b8'
+    icon: 'mdi:battery'
+    unit_of_measurement: '%'
+    notify: true
+    lambda: |-
+      id(meater_pro_${idx}_last_packet_ms) = millis();
+      return (float)x[0];
+
+  - platform: ble_client
+    type: characteristic
+    ble_client_id: meater_pro_${idx}
+    id: meater_pro_${idx}_firmware_reader
+    service_uuid: '180A'
+    characteristic_uuid: '00002a26-0000-1000-8000-00805f9b34fb'
+    lambda: |-
+      std::string data_string(x.begin(), x.end());
+      id(meater_pro_${idx}_firmware).publish_state(data_string.c_str());
+      return (float)x.size();
+
+  # Link heartbeat: active read every 8 s. The Pro delivers temperature by
+  # notification, and on its own that does not keep an idle link engaged as reliably
+  # as a read does; 8 s is the cadence that held the link in field testing.
+  - platform: ble_client
+    type: characteristic
+    ble_client_id: meater_pro_${idx}
+    id: meater_pro_${idx}_heartbeat
+    internal: true
+    update_interval: 8s
+    service_uuid: 'c9e2746c-59f1-4e54-a0dd-e1e54555cf8b'
+    characteristic_uuid: '7edda774-045e-4bbf-909b-45d1991a2876'
+    lambda: |-
+      id(meater_pro_${idx}_last_packet_ms) = millis();
+      return NAN;
+
+  - platform: ble_client
+    type: rssi
+    ble_client_id: meater_pro_${idx}
+    name: "MEATER Pro RSSI${suffix}"
+
+script:
+  - id: meater_pro_${idx}_force_reconnect
+    then:
+      - ble_client.disconnect: meater_pro_${idx}
+      - delay: 2s
+      - ble_client.connect: meater_pro_${idx}
+
+interval:
+  - interval: 30s
+    then:
+      - lambda: |-
+          if (!id(meater_pro_${idx}_connected)) return;
+          if (id(meater_pro_${idx}_last_packet_ms) == 0) return;
+          uint32_t silent_ms = millis() - id(meater_pro_${idx}_last_packet_ms);
+          if (silent_ms > 60000) {
+            ESP_LOGW("meater_pro", "No data for %u s — forcing a reconnect", silent_ms / 1000);
+            id(meater_pro_${idx}_force_reconnect).execute();
+          }

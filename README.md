@@ -704,12 +704,20 @@ The data structure is informed by the MEATER app's organization (for comprehensi
    > (`sensor.meater_tip_temperature`, `sensor.meater_pro_tip_temperature` and friends) and
    > finishes. If your board has another name, pick the entities in *Configure*.
    >
+   > **Block or app in use?** A probe accepts one BLE connection. Reading it from the ESP32 means
+   > the MEATER Block's display and the app/cloud cannot be connected at the same time — it is
+   > either the local reader or the block/app. With a Block, [MEATER Cloud](https://www.home-assistant.io/integrations/meater/)
+   > is usually the better route: the block keeps its screen and its range boost, and KCE reads
+   > the cloud integration's sensors like any other entity.
+   >
    > **More than one probe?** Add each probe on its own. The first of a family is written to
    > `meater_mac_address` / `meater_pro_mac_address`; a second one goes to
    > `meater_mac_address_2` / `meater_pro_mac_address_2`, so the probe that already works keeps
-   > its line. Build the second from a copy of the YAML with its own `esphome: name:` and
-   > `mac_address: !secret meater_pro_mac_address_2`, then pick the entities it creates in
-   > *Configure*.
+   > its line. Flash [`meater-two.yaml`](meater-two.yaml) (or `meater-pro-two.yaml`): it keeps the
+   > board name, so the first probe keeps its entities and the second arrives as
+   > `sensor.meater_tip_temperature_2` and friends. Each probe block lives once in
+   > `meater-plus-probe.yaml` / `meater-pro-probe.yaml` and is included per probe with `idx` and
+   > `suffix`, so a third probe is one more include line.
    >
    > **MEATER Pro / MEATER 2 Plus?** Flash `meater-pro.yaml` instead, and put that probe's MAC in
    > `secrets.yaml` as `meater_pro_mac_address`. One firmware reads one probe family: ESPHome

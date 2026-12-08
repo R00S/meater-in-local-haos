@@ -487,10 +487,9 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             )
         elif self._probe_slot > 1 and self._probe_family:
             summary += (
-                f" This is probe {self._probe_slot} of this family: build it from a copy of "
-                f"{meater_setup.YAML_FILE_BY_FAMILY.get(self._probe_family, 'the file')} with "
-                f"its own board name and mac_address: !secret {self._secrets_key}, then pick "
-                "the entities it creates in Configure."
+                f" This is probe {self._probe_slot} of this family; the shipped files hold two "
+                "probes per board. Put a third on its own board and pick its entities in "
+                "Configure."
             )
 
         return self.async_show_form(
@@ -591,18 +590,20 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             return (
                 f"Found {probe['label']} at {probe['address']} and did not write it. "
                 f"Set {self._secrets_key or probe['secrets_key']} in secrets.yaml and flash "
-                f"{probe['yaml_file']}."
+                f"{meater_setup.yaml_file_for_slot(probe['family'], self._probe_slot)}."
             )
         result = self._secrets_result
         if not result.get("changed"):
             return (
                 f"{result['key']} in {result['path']} already held {probe['address']} — nothing "
-                f"changed. Next: ESPHome → {probe['yaml_file']} → Install."
+                f"changed. Next: ESPHome → "
+                f"{meater_setup.yaml_file_for_slot(probe['family'], self._probe_slot)} → Install."
             )
         backup = f" Previous file kept as {result['backup']}." if result.get("backup") else ""
         return (
             f"Wrote {result['key']}: {probe['address']} to {result['path']}.{backup} "
-            f"Next: ESPHome → {probe['yaml_file']} → Install."
+            f"Next: ESPHome → "
+            f"{meater_setup.yaml_file_for_slot(probe['family'], self._probe_slot)} → Install."
         )
 
     async def async_step_ninja_combi(

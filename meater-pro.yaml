@@ -1,18 +1,11 @@
-# MEATER Pro / MEATER 2 Plus — ESPHome BLE client
+# MEATER Pro / MEATER 2 Plus - ESPHome BLE client
 #
-# Use this file instead of meater.yaml when the probe is a MEATER Pro or MEATER 2 Plus.
-# Those models advertise a different BLE service and send a 12-byte temperature payload
-# (six signed int16 LE sensors, 1/32 °C) plus a 5-byte battery payload, so the original
-# file's decoding does not apply. Tip is sensor T0 (bytes 0-1), ambient is T5 (10-11).
+# One ESPHome node reads one probe family: the other family uses another service UUID,
+# so it has its own file. Every per-probe block lives in meater-pro-probe.yaml and
+# is included once per probe, so a second probe is one more include line.
 #
-# Every id here is prefixed meater_pro_ so these blocks can be copied into meater.yaml
-# without colliding with it — that is how one ESP32 reads both a MEATER+ and a Pro.
-#
-# The probe's charger/dock also advertises (service dcbb67ca-…). It is not a valid
-# connection target — connecting returns ATT 0x0e — so this config never targets it.
-#
-# Secrets: uses meater_pro_mac_address (add it to secrets.yaml) and the same WiFi/API
-# keys as meater.yaml.
+# A probe holds one BLE connection at a time: while it is linked to a MEATER Block or
+# the phone app, this board cannot read it.
 
 esphome:
   name: meater-pro
@@ -36,12 +29,14 @@ ota:
 wifi:
   ssid: !secret wifi_ssid
   password: !secret wifi_password
+
   ap:
     ssid: !secret fallback_ap_ssid
     password: !secret fallback_ap_password
 
 captive_portal:
 
+# ble_client slots plus the bluetooth_proxy slots this board offers Home Assistant.
 esp32_ble:
   max_connections: 4
 
@@ -49,124 +44,18 @@ bluetooth_proxy:
 
 ble_client:
   - mac_address: !secret meater_pro_mac_address
-    id: meater_pro
+    id: meater_pro_1
     on_connect:
       - lambda: |-
-          id(meater_pro_connected) = true;
-          id(meater_pro_last_packet_ms) = millis();
+          id(meater_pro_1_connected) = true;
+          id(meater_pro_1_last_packet_ms) = millis();
     on_disconnect:
-      - lambda: id(meater_pro_connected) = false;
+      - lambda: id(meater_pro_1_connected) = false;
 
-globals:
-  - id: meater_pro_last_packet_ms
-    type: uint32_t
-    restore_value: no
-    initial_value: "0"
-  - id: meater_pro_connected
-    type: bool
-    restore_value: no
-    initial_value: "false"
+packages:
+  probe1: !include
+    file: meater-pro-probe.yaml
+    vars:
+      idx: 1
+      suffix: ""
 
-text_sensor:
-  - platform: template
-    name: "MEATER Pro firmware"
-    id: meater_pro_firmware
-
-sensor:
-  - platform: ble_client
-    type: characteristic
-    ble_client_id: meater_pro
-    name: "MEATER Pro tip temperature"
-    service_uuid: 'c9e2746c-59f1-4e54-a0dd-e1e54555cf8b'
-    characteristic_uuid: '7edda774-045e-4bbf-909b-45d1991a2876'
-    icon: 'mdi:thermometer'
-    unit_of_measurement: '°C'
-    accuracy_decimals: 2
-    notify: true
-    lambda: |-
-      id(meater_pro_last_packet_ms) = millis();
-      return (int16_t)(x[0] | (x[1] << 8)) / 32.0f;
-
-  - platform: ble_client
-    type: characteristic
-    ble_client_id: meater_pro
-    name: "MEATER Pro ambient temperature"
-    service_uuid: 'c9e2746c-59f1-4e54-a0dd-e1e54555cf8b'
-    characteristic_uuid: '7edda774-045e-4bbf-909b-45d1991a2876'
-    icon: 'mdi:thermometer'
-    unit_of_measurement: '°C'
-    accuracy_decimals: 2
-    notify: true
-    lambda: |-
-      id(meater_pro_last_packet_ms) = millis();
-      float ambient = (int16_t)(x[10] | (x[11] << 8)) / 32.0f;
-      // A reading outside this range is a corrupt packet, not a temperature.
-      if (ambient < -20.0f || ambient > 600.0f) {
-        ESP_LOGW("meater_pro", "Discarding implausible ambient %.1f °C", ambient);
-        return NAN;
-      }
-      return ambient;
-
-  # Battery: 5-byte payload, first byte is already the percentage.
-  - platform: ble_client
-    type: characteristic
-    ble_client_id: meater_pro
-    name: "MEATER Pro battery level"
-    service_uuid: 'c9e2746c-59f1-4e54-a0dd-e1e54555cf8b'
-    characteristic_uuid: '2adb4877-68d8-4884-bd3c-d83853bf27b8'
-    icon: 'mdi:battery'
-    unit_of_measurement: '%'
-    notify: true
-    lambda: |-
-      id(meater_pro_last_packet_ms) = millis();
-      return (float)x[0];
-
-  - platform: ble_client
-    type: characteristic
-    ble_client_id: meater_pro
-    id: meater_pro_firmware_reader
-    service_uuid: '180A'
-    characteristic_uuid: '00002a26-0000-1000-8000-00805f9b34fb'
-    lambda: |-
-      std::string data_string(x.begin(), x.end());
-      id(meater_pro_firmware).publish_state(data_string.c_str());
-      return (float)x.size();
-
-  # Link heartbeat: active read every 8 s. The Pro delivers temperature by
-  # notification, and on its own that does not keep an idle link engaged as reliably
-  # as a read does; 8 s is the cadence that held the link in field testing.
-  - platform: ble_client
-    type: characteristic
-    ble_client_id: meater_pro
-    id: meater_pro_heartbeat
-    internal: true
-    update_interval: 8s
-    service_uuid: 'c9e2746c-59f1-4e54-a0dd-e1e54555cf8b'
-    characteristic_uuid: '7edda774-045e-4bbf-909b-45d1991a2876'
-    lambda: |-
-      id(meater_pro_last_packet_ms) = millis();
-      return NAN;
-
-  - platform: ble_client
-    type: rssi
-    ble_client_id: meater_pro
-    name: "MEATER Pro RSSI"
-
-script:
-  - id: meater_pro_force_reconnect
-    then:
-      - ble_client.disconnect: meater_pro
-      - delay: 2s
-      - ble_client.connect: meater_pro
-
-interval:
-  - interval: 30s
-    then:
-      - lambda: |-
-          if (!id(meater_pro_connected)) return;
-          if (id(meater_pro_last_packet_ms) == 0) return;
-          uint32_t silent_ms = millis() - id(meater_pro_last_packet_ms);
-          if (silent_ms > 60000) {
-            ESP_LOGW("meater_pro", "No data for %u s — forcing a reconnect", silent_ms / 1000);
-            id(meater_pro_force_reconnect).execute();
-          }

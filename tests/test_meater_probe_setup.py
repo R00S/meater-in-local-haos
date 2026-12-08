@@ -124,20 +124,29 @@ class ExpectedEntitiesTest(unittest.TestCase):
         self.assertEqual(meater_setup.expected_entities(meater_setup.FAMILY_DOCK), {})
 
     def test_every_prediction_still_matches_the_shipped_yaml(self):
-        # The ids are only right while the board names and sensor names below stay as they are.
+        # The ids are only right while the board name and the sensor names stay as they are, so
+        # this reads the files the user actually flashes instead of trusting the constants.
         root = Path(__file__).resolve().parents[1]
-        for family, filename, board in (
-            (meater_setup.FAMILY_PLUS, "meater.yaml", "meater"),
-            (meater_setup.FAMILY_PRO, "meater-pro.yaml", "meater-pro"),
+        leaves = {
+            "temperature_sensor": "tip temperature",
+            "ambient_sensor": "ambient temperature",
+            "battery_sensor": "battery level",
+        }
+        for family, wrapper, fragment, board in (
+            (meater_setup.FAMILY_PLUS, "meater.yaml", "meater-plus-probe.yaml", "meater"),
+            (meater_setup.FAMILY_PRO, "meater-pro.yaml", "meater-pro-probe.yaml", "meater-pro"),
         ):
             self.assertEqual(meater_setup.BOARD_NAME_BY_FAMILY[family], board)
-            text = (root / filename).read_text(encoding="utf-8").lower()
-            self.assertIn(f"  name: {board}\n", text)
-            for entity in meater_setup.expected_entities(family).values():
-                prefix = f"sensor.{board.replace('-', '_')}_"
-                self.assertTrue(entity.startswith(prefix), entity)
-                words = entity[len(prefix) :].replace("_", " ")
-                self.assertIn(words, text, entity)
+            self.assertIn(
+                f"  name: {board}\n", (root / wrapper).read_text(encoding="utf-8").lower()
+            )
+            text = (root / fragment).read_text(encoding="utf-8")
+            label = "MEATER Pro " if family == meater_setup.FAMILY_PRO else "MEATER "
+            entities = meater_setup.expected_entities(family)
+            prefix = f"sensor.{board.replace('-', '_')}_"
+            for role, leaf in leaves.items():
+                self.assertEqual(entities[role], f"{prefix}{leaf.replace(' ', '_')}")
+                self.assertIn(f'name: "{label}{leaf}${{suffix}}"', text, role)
 
 
 class SeveralProbesTest(unittest.TestCase):
@@ -177,6 +186,28 @@ class SeveralProbesTest(unittest.TestCase):
             "meater_mac_address",
         )
 
+    def test_each_slot_names_the_file_that_reads_it(self):
+        self.assertEqual(meater_setup.yaml_file_for_slot("plus", 1), "meater.yaml")
+        self.assertEqual(meater_setup.yaml_file_for_slot("plus", 2), "meater-two.yaml")
+        self.assertEqual(meater_setup.yaml_file_for_slot("pro", 1), "meater-pro.yaml")
+        self.assertEqual(meater_setup.yaml_file_for_slot("pro", 2), "meater-pro-two.yaml")
+        self.assertEqual(meater_setup.yaml_file_for_slot("plus", 3), "meater.yaml")
+        self.assertIsNone(meater_setup.yaml_file_for_slot("block", 1))
+
+    def test_the_two_probe_files_include_one_probe_block_per_probe(self):
+        root = Path(__file__).resolve().parents[1]
+        for filename, fragment in (
+            ("meater-two.yaml", "meater-plus-probe.yaml"),
+            ("meater-pro-two.yaml", "meater-pro-probe.yaml"),
+        ):
+            text = (root / filename).read_text(encoding="utf-8")
+            self.assertEqual(text.count(f"file: {fragment}"), 2, filename)
+            self.assertIn('idx: 1', text)
+            self.assertIn('idx: 2', text)
+            self.assertIn('suffix: " 2"', text)
+            self.assertEqual(text.count("ble_client:"), 1, filename)
+            self.assertEqual(text.count("  - mac_address: !secret"), 2, filename)
+
     def test_a_slot_is_read_back_from_its_key(self):
         self.assertEqual(meater_setup.secrets_key_slot("meater_mac_address"), 1)
         self.assertEqual(meater_setup.secrets_key_slot("meater_pro_mac_address_7"), 7)
@@ -190,9 +221,12 @@ class SeveralProbesTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             meater_setup.update_secrets_text("", "meater_mac_address_x", "AA:BB:CC:DD:EE:02")
 
-    def test_only_the_first_probe_of_a_family_matches_the_shipped_board(self):
-        self.assertTrue(meater_setup.expected_entities("pro"))
-        self.assertEqual(meater_setup.expected_entities("pro", 2), {})
+    def test_the_second_probe_gets_the_same_board_with_a_number(self):
+        second = meater_setup.expected_entities("pro", 2)
+        self.assertEqual(second["temperature_sensor"], "sensor.meater_pro_tip_temperature_2")
+        self.assertEqual(second["ambient_sensor"], "sensor.meater_pro_ambient_temperature_2")
+        # A third probe has no shipped file, so nothing is claimed for it.
+        self.assertEqual(meater_setup.expected_entities("pro", 3), {})
 
 
 class FamilyChoiceTest(unittest.TestCase):

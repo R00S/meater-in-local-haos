@@ -1,7 +1,11 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.8 - Several probes of one family are supported: the flow writes the next
+Last Change: v0.10.9.9 - Two probes of one family share one board: meater-two.yaml and
+meater-pro-two.yaml include the per-probe block file twice, so the first probe keeps its
+entities and the second arrives as *_2. The docs also say plainly that reading a probe locally
+means a MEATER Block/app cannot hold it at the same time.
+v0.10.9.8 - Several probes of one family are supported: the flow writes the next
 numbered secrets key (`meater_mac_address_2`, …) instead of overwriting the address the first
 probe is flashed with, and only the first one matches the shipped board name.
 v0.10.9.7 - Adding a MEATER writes the probe address and names the entities the
@@ -190,7 +194,7 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.10.9.8"
+__version__ = "0.10.9.9"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"

@@ -1,15 +1,11 @@
-# MEATER / MEATER+ (original) — ESPHome BLE client
+# MEATER / MEATER+ - ESPHome BLE client
 #
-# One ESPHome node reads one probe family. ESPHome binds every BLE sensor to a single
-# service UUID, so a MEATER Pro / MEATER 2 Plus (different service, 12-byte payload)
-# cannot be read by these sensor definitions. Use meater-pro.yaml for a Pro.
+# One ESPHome node reads one probe family: the other family uses another service UUID,
+# so it has its own file. Every per-probe block lives in meater-plus-probe.yaml and
+# is included once per probe, so a second probe is one more include line.
 #
-# Both probes at once: a node can hold several BLE clients. Copy the ble_client,
-# globals, sensor, script and interval blocks out of meater-pro.yaml into this file —
-# every id in that file is prefixed meater_pro_ so nothing collides.
-#
-# The BLE server emulation (for MEATER app compatibility) has been put on hold.
-# See docs/TERMS_OF_REFERENCE.md for the Kitchen Cooking Engine project vision.
+# A probe holds one BLE connection at a time: while it is linked to a MEATER Block or
+# the phone app, this board cannot read it.
 
 esphome:
   name: meater
@@ -20,10 +16,8 @@ esp32:
   framework:
     type: esp-idf
 
-# Enable logging
 logger:
 
-# Enable Home Assistant API
 api:
   encryption:
     key: !secret api_encryption_key
@@ -36,159 +30,32 @@ wifi:
   ssid: !secret wifi_ssid
   password: !secret wifi_password
 
-  # Enable fallback hotspot (captive portal) in case wifi connection fails
   ap:
     ssid: !secret fallback_ap_ssid
     password: !secret fallback_ap_password
 
 captive_portal:
 
-# BLE configuration - need 4 connection slots for bluetooth_proxy and ble_client
+# ble_client slots plus the bluetooth_proxy slots this board offers Home Assistant.
 esp32_ble:
   max_connections: 4
 
-# BLE proxy allows Home Assistant to see other BLE devices through this ESP32
 bluetooth_proxy:
 
-# BLE client to connect to the real MEATER probe
 ble_client:
   - mac_address: !secret meater_mac_address
-    id: meater
+    id: meater_1
     on_connect:
       - lambda: |-
-          id(meater_connected) = true;
-          id(meater_last_packet_ms) = millis();
+          id(meater_1_connected) = true;
+          id(meater_1_last_packet_ms) = millis();
     on_disconnect:
-      - lambda: id(meater_connected) = false;
+      - lambda: id(meater_1_connected) = false;
 
-globals:
-  # Timestamp of the last packet from the probe, used by the stall watchdog below.
-  - id: meater_last_packet_ms
-    type: uint32_t
-    restore_value: no
-    initial_value: "0"
-  - id: meater_connected
-    type: bool
-    restore_value: no
-    initial_value: "false"
+packages:
+  probe1: !include
+    file: meater-plus-probe.yaml
+    vars:
+      idx: 1
+      suffix: ""
 
-text_sensor:
-  - platform: template
-    name: "MEATER firmware"
-    id: meater_firmware
-
-sensor:
-  # Tip temperature - internal meat temperature
-  - platform: ble_client
-    type: characteristic
-    ble_client_id: meater
-    name: "MEATER tip temperature"
-    service_uuid: 'a75cc7fc-c956-488f-ac2a-2dbc08b63a04'
-    characteristic_uuid: '7edda774-045e-4bbf-909b-45d1991a2876'
-    icon: 'mdi:thermometer'
-    unit_of_measurement: '°C'
-    accuracy_decimals: 2
-    notify: true
-    lambda: |-
-      id(meater_last_packet_ms) = millis();
-      return (float)((x[0] + (x[1] << 8) + 8.0) / 16.0);
-
-  # Ambient temperature - oven/grill environment temperature
-  - platform: ble_client
-    type: characteristic
-    ble_client_id: meater
-    name: "MEATER ambient temperature"
-    service_uuid: 'a75cc7fc-c956-488f-ac2a-2dbc08b63a04'
-    characteristic_uuid: '7edda774-045e-4bbf-909b-45d1991a2876'
-    icon: 'mdi:thermometer'
-    unit_of_measurement: '°C'
-    accuracy_decimals: 2
-    notify: true
-    lambda: |-
-      id(meater_last_packet_ms) = millis();
-      uint16_t tip = x[0] + (x[1] << 8);
-      uint16_t ra = x[2] + (x[3] << 8);
-      uint16_t oa = x[4] + (x[5] << 8);
-      uint16_t min_val = 48;
-      uint16_t ambient_raw = tip + std::max(0, (((ra - std::min(min_val, oa)) * 9424) / 1487));
-      float ambient = (ambient_raw + 8.0) / 16.0;
-      // A reading outside this range is a corrupt packet, not a temperature.
-      // Returning NAN leaves the previous value in place instead of spiking the graph.
-      if (ambient < -20.0f || ambient > 600.0f) {
-        ESP_LOGW("meater", "Discarding implausible ambient %.1f °C", ambient);
-        return NAN;
-      }
-      return ambient;
-
-  # Battery level: 2 bytes, byte0 + byte1*256, multiplied by 10 for percent.
-  - platform: ble_client
-    type: characteristic
-    ble_client_id: meater
-    name: "MEATER battery level"
-    service_uuid: 'a75cc7fc-c956-488f-ac2a-2dbc08b63a04'
-    characteristic_uuid: '2adb4877-68d8-4884-bd3c-d83853bf27b8'
-    icon: 'mdi:battery'
-    unit_of_measurement: '%'
-    notify: true
-    lambda: |-
-      id(meater_last_packet_ms) = millis();
-      return (float)((x[0] + (x[1] << 8)) * 10);
-
-  # Firmware version reader
-  - platform: ble_client
-    type: characteristic
-    ble_client_id: meater
-    id: firmware
-    service_uuid: '180A'
-    characteristic_uuid: '00002a26-0000-1000-8000-00805f9b34fb'
-    lambda: |-
-      std::string data_string(x.begin(), x.end());
-      id(meater_firmware).publish_state(data_string.c_str());
-      return (float)x.size();
-
-  # Link heartbeat - an active read every 15 s.
-  # The MEATER is read-populated rather than push-driven, and a probe that has gone
-  # idle sends no notifications at all, so the link supervision timeout would fire.
-  # This internal sensor polls the temperature characteristic: that is a real data
-  # path and keeps the link engaged. Nothing is published (NAN).
-  - platform: ble_client
-    type: characteristic
-    ble_client_id: meater
-    id: meater_heartbeat
-    internal: true
-    update_interval: 15s
-    service_uuid: 'a75cc7fc-c956-488f-ac2a-2dbc08b63a04'
-    characteristic_uuid: '7edda774-045e-4bbf-909b-45d1991a2876'
-    lambda: |-
-      id(meater_last_packet_ms) = millis();
-      return NAN;
-
-  # RSSI signal strength
-  - platform: ble_client
-    type: rssi
-    ble_client_id: meater
-    name: "MEATER RSSI"
-
-# Stall watchdog.
-# A half-open link leaves the connection nominally up while notifications stop, and
-# ESPHome never sees a disconnect event for it. If nothing has arrived for 60 s while
-# the client believes it is connected, drop the link and reconnect instead of leaving
-# Home Assistant on a frozen reading.
-script:
-  - id: meater_force_reconnect
-    then:
-      - ble_client.disconnect: meater
-      - delay: 2s
-      - ble_client.connect: meater
-
-interval:
-  - interval: 30s
-    then:
-      - lambda: |-
-          if (!id(meater_connected)) return;
-          if (id(meater_last_packet_ms) == 0) return;
-          uint32_t silent_ms = millis() - id(meater_last_packet_ms);
-          if (silent_ms > 60000) {
-            ESP_LOGW("meater", "No data for %u s — forcing a reconnect", silent_ms / 1000);
-            id(meater_force_reconnect).execute();
-          }

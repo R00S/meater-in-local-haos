@@ -1,0 +1,140 @@
+# One MEATER / MEATER+ probe: globals, sensors, heartbeat and the stall watchdog.
+#
+# Included once per probe by meater.yaml and meater-two.yaml, with these variables:
+#   idx    - 1 or 2, makes every id unique on the board
+#   suffix - "" for the first probe, " 2" for the second, appended to the entity names so Home
+#            Assistant gives the second probe its own entities (sensor.NAME_tip_temperature_2)
+# The ble_client entry itself lives in the wrapper file: !secret cannot be substituted, so a
+# fragment cannot pick the address out of secrets.yaml on its own.
+
+globals:
+  # Timestamp of the last packet from the probe, used by the stall watchdog below.
+  - id: meater_${idx}_last_packet_ms
+    type: uint32_t
+    restore_value: no
+    initial_value: "0"
+  - id: meater_${idx}_connected
+    type: bool
+    restore_value: no
+    initial_value: "false"
+
+text_sensor:
+  - platform: template
+    name: "MEATER firmware${suffix}"
+    id: meater_${idx}_firmware
+
+sensor:
+  # Tip temperature - internal meat temperature
+  - platform: ble_client
+    type: characteristic
+    ble_client_id: meater_${idx}
+    name: "MEATER tip temperature${suffix}"
+    service_uuid: 'a75cc7fc-c956-488f-ac2a-2dbc08b63a04'
+    characteristic_uuid: '7edda774-045e-4bbf-909b-45d1991a2876'
+    icon: 'mdi:thermometer'
+    unit_of_measurement: '°C'
+    accuracy_decimals: 2
+    notify: true
+    lambda: |-
+      id(meater_${idx}_last_packet_ms) = millis();
+      return (float)((x[0] + (x[1] << 8) + 8.0) / 16.0);
+
+  # Ambient temperature - oven/grill environment temperature
+  - platform: ble_client
+    type: characteristic
+    ble_client_id: meater_${idx}
+    name: "MEATER ambient temperature${suffix}"
+    service_uuid: 'a75cc7fc-c956-488f-ac2a-2dbc08b63a04'
+    characteristic_uuid: '7edda774-045e-4bbf-909b-45d1991a2876'
+    icon: 'mdi:thermometer'
+    unit_of_measurement: '°C'
+    accuracy_decimals: 2
+    notify: true
+    lambda: |-
+      id(meater_${idx}_last_packet_ms) = millis();
+      uint16_t tip = x[0] + (x[1] << 8);
+      uint16_t ra = x[2] + (x[3] << 8);
+      uint16_t oa = x[4] + (x[5] << 8);
+      uint16_t min_val = 48;
+      uint16_t ambient_raw = tip + std::max(0, (((ra - std::min(min_val, oa)) * 9424) / 1487));
+      float ambient = (ambient_raw + 8.0) / 16.0;
+      // A reading outside this range is a corrupt packet, not a temperature.
+      // Returning NAN leaves the previous value in place instead of spiking the graph.
+      if (ambient < -20.0f || ambient > 600.0f) {
+        ESP_LOGW("meater", "Discarding implausible ambient %.1f °C", ambient);
+        return NAN;
+      }
+      return ambient;
+
+  # Battery level: 2 bytes, byte0 + byte1*256, multiplied by 10 for percent.
+  - platform: ble_client
+    type: characteristic
+    ble_client_id: meater_${idx}
+    name: "MEATER battery level${suffix}"
+    service_uuid: 'a75cc7fc-c956-488f-ac2a-2dbc08b63a04'
+    characteristic_uuid: '2adb4877-68d8-4884-bd3c-d83853bf27b8'
+    icon: 'mdi:battery'
+    unit_of_measurement: '%'
+    notify: true
+    lambda: |-
+      id(meater_${idx}_last_packet_ms) = millis();
+      return (float)((x[0] + (x[1] << 8)) * 10);
+
+  # Firmware version reader
+  - platform: ble_client
+    type: characteristic
+    ble_client_id: meater_${idx}
+    id: meater_${idx}_firmware_reader
+    service_uuid: '180A'
+    characteristic_uuid: '00002a26-0000-1000-8000-00805f9b34fb'
+    lambda: |-
+      std::string data_string(x.begin(), x.end());
+      id(meater_${idx}_firmware).publish_state(data_string.c_str());
+      return (float)x.size();
+
+  # Link heartbeat - an active read every 15 s.
+  # The MEATER is read-populated rather than push-driven, and a probe that has gone
+  # idle sends no notifications at all, so the link supervision timeout would fire.
+  # This internal sensor polls the temperature characteristic: that is a real data
+  # path and keeps the link engaged. Nothing is published (NAN).
+  - platform: ble_client
+    type: characteristic
+    ble_client_id: meater_${idx}
+    id: meater_${idx}_heartbeat
+    internal: true
+    update_interval: 15s
+    service_uuid: 'a75cc7fc-c956-488f-ac2a-2dbc08b63a04'
+    characteristic_uuid: '7edda774-045e-4bbf-909b-45d1991a2876'
+    lambda: |-
+      id(meater_${idx}_last_packet_ms) = millis();
+      return NAN;
+
+  # RSSI signal strength
+  - platform: ble_client
+    type: rssi
+    ble_client_id: meater_${idx}
+    name: "MEATER RSSI${suffix}"
+
+# Stall watchdog.
+# A half-open link leaves the connection nominally up while notifications stop, and
+# ESPHome never sees a disconnect event for it. If nothing has arrived for 60 s while
+# the client believes it is connected, drop the link and reconnect instead of leaving
+# Home Assistant on a frozen reading.
+script:
+  - id: meater_${idx}_force_reconnect
+    then:
+      - ble_client.disconnect: meater_${idx}
+      - delay: 2s
+      - ble_client.connect: meater_${idx}
+
+interval:
+  - interval: 30s
+    then:
+      - lambda: |-
+          if (!id(meater_${idx}_connected)) return;
+          if (id(meater_${idx}_last_packet_ms) == 0) return;
+          uint32_t silent_ms = millis() - id(meater_${idx}_last_packet_ms);
+          if (silent_ms > 60000) {
+            ESP_LOGW("meater", "No data for %u s — forcing a reconnect", silent_ms / 1000);
+            id(meater_${idx}_force_reconnect).execute();
+          }
