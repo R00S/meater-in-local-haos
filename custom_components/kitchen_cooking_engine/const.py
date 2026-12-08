@@ -1,7 +1,9 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.21 - probeId in ProbeTestMessage is a MEATERDeviceType number, not a free id; the
+Last Change: v0.10.9.22 - The app was run in an Android emulator here: it installs and works, but nothing
+listens on 7878/7887 until its own MEATER Link switch (a stored flag, default off) is enabled.
+v0.10.9.21 - probeId in ProbeTestMessage is a MEATERDeviceType number, not a free id; the
 simulator now defaults to 0 (plain probe), and the app only applies temperatures to a paired probe.
 v0.10.9.20 - The probe-simulator test needs no release and no install; the research doc now
 also gives a bash /dev/udp one-liner and warns about broadcasting from a two-interface host.

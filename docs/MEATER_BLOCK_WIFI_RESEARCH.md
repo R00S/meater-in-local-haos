@@ -377,3 +377,32 @@ the app will draw it as that product.
 Other details: the battery field is divided by 10 before being stored (1000 shows as 100 %), and
 `internalTemp`/`ambientTemp` are stored raw, so the unit question can only be settled by reading the
 app's own display.
+
+## Running the app in an emulator: what actually happens
+
+The cloud workspace turned out to have `/dev/kvm` (vmx, 4 cores, 7 GB), so the app can be run for
+real instead of only read. Recipe, for repeatability on a host without root: Temurin JDK 17 tarball,
+`commandlinetools` + `platform-tools` + `emulator` + `system-images;android-33;default;x86_64` into
+`/tmp`, `libX11` and `libX11-xcb` plus their X/Qt siblings fetched as `.deb` from the Ubuntu archive
+and unpacked with `dpkg-deb -x` (no root needed), then `QT_QPA_PLATFORM=offscreen` and
+`-no-window -gpu swiftshader_indirect`. Boot takes about 90 s.
+
+MEATER 5.1.0 installs and runs there, reaches its cloud (it fetched `ssv6060-enc-v-3_0_10_30-live.bin`
+and the Pro/Plus OTA images), and shows the normal "Ready to cook?" screen.
+
+**But nothing listens.** `/proc/net/udp` in the guest has no entry for 7878 (`1EC6`) or 7887
+(`1ECF`) on a fresh install, and a `ProbeTestMessage` sent to `127.0.0.1:7887` produces no probe and
+no log line.
+
+The reason is in the start path, and it corrects an earlier note here that said no gate was visible:
+
+- `Z5/l` (7878) and `h6/a` (7887) are only started from `MeaterLinkService`'s `g()`/`h()`/`onStartCommand`.
+- That service is started from `Lv5/g.B()`, which requires `LL6/c.Q()`.
+- `LL6/c.Q()` reads a **SharedPreferences boolean, default false** — the app's own MEATER Link switch.
+- `Lv5/g.y()`, the other guard, is just `!v5/g.F`, a foreground flag set in `Lv5/g.l`.
+- `MeaterLinkService` is `exported=false`, so `adb shell am start-foreground-service` is refused with
+  "not exported from uid …". `adb root` is not an option either: it took the emulator down.
+
+So the listener is off until the app's own flow or setting turns it on. Probe injection therefore
+remains unverified against a running app; the payload, the header and the device-type numbers are
+verified against the code, not against behaviour.
