@@ -122,8 +122,10 @@ def build_services():
     # ambient equal to internal.
     # halted-ble-server-dev/MEATER_BLE_PROTOCOL.md: bytes 1-2 tip, 3-4 ra, 5-6 oa, 7-8 aux,
     # each pair little-endian, raw in 1/16 C. 328 is 20.5 C (the app doubles it and divides
-    # by 32). ra and oa are the ambient correction: with both zero, ambient equals tip.
-    temperature_value = bytes([0x48, 0x01, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00])
+    # by 32). The app only shows ambient when it is at least 5 C above the internal reading
+    # (Probe.canDisplayAmbientTemperature), so ra carries a correction of about 40 C:
+    # ambient = tip + max(0, (ra - min(48, oa)) * 9424 / 1487) = 328 + 634 = 962 -> 60 C.
+    temperature_value = bytes([0x48, 0x01, 0x64, 0x00, 0x00, 0x00, 0x00, 0x00])
     # Battery: fewer than two bytes is ignored; two bytes give value[1] * 256 + value[0] * 10.
     battery_value = bytes([0x0A, 0x00])  # 10 * 10 = 100%
 

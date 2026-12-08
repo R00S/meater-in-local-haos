@@ -1,7 +1,9 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.27 - The virtual probe carries a whole cook: Start Cook reaches Estimating Cook Time,
+Last Change: v0.10.9.28 - Ambient is displayed: a plain PROBE type needs ambient at least 5 C above internal,
+so ra carries the correction.
+v0.10.9.27 - The virtual probe carries a whole cook: Start Cook reaches Estimating Cook Time,
 and the log-mode write the app sends is accepted.
 v0.10.9.26 - Temperature and battery encoding written down from the source: little-endian
 1/16 C pairs, ambient as a correction, two-byte battery.
@@ -242,7 +244,7 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.10.9.27"
+__version__ = "0.10.9.28"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"

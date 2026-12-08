@@ -512,6 +512,29 @@ What the app writes: when the cook starts it writes `00` to the log-mode charact
 (`575d3bf1-…`), which the probe now accepts and remembers instead of failing the write. It does not
 write the cook setup (`caf28e64-…`) in this flow — the probe only serves it on read.
 
-Ambient stays **-** in both places. With ra and oa zero the correction is zero, so the app has a
-value equal to the internal temperature but does not display it before the estimator has a trend;
-that is the app's choice, not a missing byte.
+### Why ambient showed "-", and what makes it display
+
+`Probe.canDisplayAmbientTemperature()` decides it (`com/apptionlabs/meater_app/model/Probe.java:499`).
+Unless the device type carries its own ambient sensor — `PROBE` (type 0), which is what this emulated
+probe announces, does not — the app requires
+
+```java
+ambientTemperature >= internalTemperature + Temperature.fromCelsius(5)   // fromCelsius is * 32
+  && ambientTemperature != -1024 && ambientTemperature >= 1
+```
+
+The view puts `"-"` in the circle whenever that is false (`I5/D0.java:214`), and `displayTemperature`
+itself also prints `"-"` for the sentinel `-1024`.
+
+With ra and oa both zero the correction is zero, so ambient equalled the internal temperature — a
+cold probe on a counter, which the app deliberately refuses to label as ambient. Giving ra a value
+lifts it: `ra = 100`, `oa = 0` gives `328 + (100 * 9424 / 1487) = 962`, i.e. 60 °C against 20.5 °C
+internal, and both the Cooks card and the live cook screen then show **Ambient 60°**
+(`meater-emulator/cooks-ambient-60c.png`, `meater-emulator/live-ambient-60c.png`).
+
+The probe payload is now `48 01 64 00 00 00 00 00`.
+
+Also observed on this run: when the app reconnected with a cook it had kept, it wrote the cook setup
+itself — `caf28e64-…` received
+`0000000000000000080010001800220408001000421308f0ffffffffffffffff011000181e20002800610000000000000000800100980660`
+— plus `00` to the log-mode characteristic. The write handler stores both.

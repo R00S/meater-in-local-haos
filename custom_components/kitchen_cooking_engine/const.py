@@ -1,7 +1,9 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.27 - The virtual probe carries a whole cook: Start Cook reaches Estimating Cook Time,
+Last Change: v0.10.9.28 - Ambient is displayed: a plain PROBE type needs ambient at least 5 C above internal,
+so ra carries the correction.
+v0.10.9.27 - The virtual probe carries a whole cook: Start Cook reaches Estimating Cook Time,
 and the log-mode write the app sends is accepted.
 v0.10.9.26 - Temperature and battery encoding written down from the source: little-endian
 1/16 C pairs, ambient as a correction, two-byte battery.
