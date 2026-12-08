@@ -42,10 +42,40 @@
       "meater_probe_done": {
         "title": "Probe address",
         "description": "{summary}"
+      },
+      "meater_plus": {
+        "title": "MEATER+ sensors",
+        "description": "The entities the integration reads. They exist only after the ESPHome file has been flashed; the ids below are what that file creates, and Configure shows the same fields.",
+        "data": {
+          "temperature_sensor": "Temperature sensor (probe tip)",
+          "ambient_sensor": "Ambient temperature sensor (optional)",
+          "battery_sensor": "Battery level sensor (optional)",
+          "indicator_light": "Indicator light (optional)",
+          "notify_service": "Mobile app notify service (optional)",
+          "tts_entity": "TTS entity (optional)",
+          "media_player": "Media player for announcements (optional)",
+          "power_outlet": "Power outlet (optional)",
+          "start_button": "Start button (optional)",
+          "auto_shutoff": "Switch the outlet off at the target temperature",
+          "auto_start": "Start the appliance when the cook starts",
+          "persistent_notifications": "Show cooking notifications in the sidebar",
+          "temperature_unit": "Temperature unit"
+        },
+        "data_description": {
+          "temperature_sensor": "The 'MEATER tip temperature' sensor the ESP32 creates. Leave empty if the firmware is not flashed yet.",
+          "ambient_sensor": "The 'MEATER ambient temperature' sensor; improves the time estimate",
+          "battery_sensor": "The 'MEATER battery level' sensor",
+          "notify_service": "Developer Tools → Actions → search 'notify.mobile_app'; enter the part after 'notify.'",
+          "tts_entity": "Used for spoken announcements, e.g. tts.google_en_com",
+          "media_player": "The speaker the announcements play on",
+          "power_outlet": "A switch or input_boolean the cook may turn off at the target temperature",
+          "start_button": "A button or input_button pressed to start the appliance",
+          "temperature_unit": "Celsius or Fahrenheit, for display and for target temperatures"
+        }
       }
     },
     "error": {
-      "sensor_not_found": "The selected sensor was not found.",
+      "sensor_not_found": "That sensor does not exist yet. Flash the ESP32 and pick the sensor it creates.",
       "no_probes_found": "That probe was not heard. Try again with the probe out of its charger.",
       "probe_is_charger": "That is the MEATER charger. It answers a connection with an error; pick the probe itself.",
       "probe_is_block": "That is the MEATER Block base station. Its probes advertise separately — pick one of those.",

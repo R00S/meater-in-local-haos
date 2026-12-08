@@ -43,6 +43,33 @@ YAML_FILE_BY_FAMILY: dict[str, str] = {
     FAMILY_PLUS: "meater.yaml",
     FAMILY_PRO: "meater-pro.yaml",
 }
+
+# `esphome: name:` in the bundled files. The board name is what Home Assistant prefixes every
+# entity_id of that board with.
+BOARD_NAME_BY_FAMILY: dict[str, str] = {
+    FAMILY_PLUS: "meater",
+    FAMILY_PRO: "meater-pro",
+}
+
+# The entities the bundled ESPHome file creates for each family, once it is flashed.
+# Home Assistant builds an entity_id from the board name plus the sensor's own name with the
+# board's name stripped from it: the owner's board `bt_proxy_meater` publishes its
+# "MEATER tip temperature" sensor as `sensor.bt_proxy_meater_tip_temperature`. meater.yaml
+# names its board `meater` and meater-pro.yaml `meater-pro`, so these ids follow from the two
+# files in this repo — which is why the setup can name the probe's sensors before the ESP32
+# that reads it exists. A board renamed by the user is one Configure away.
+ESPHOME_ENTITIES_BY_FAMILY: dict[str, dict[str, str]] = {
+    FAMILY_PLUS: {
+        "temperature_sensor": "sensor.meater_tip_temperature",
+        "ambient_sensor": "sensor.meater_ambient_temperature",
+        "battery_sensor": "sensor.meater_battery_level",
+    },
+    FAMILY_PRO: {
+        "temperature_sensor": "sensor.meater_pro_tip_temperature",
+        "ambient_sensor": "sensor.meater_pro_ambient_temperature",
+        "battery_sensor": "sensor.meater_pro_battery_level",
+    },
+}
 LABEL_BY_FAMILY: dict[str, str] = {
     FAMILY_PLUS: "MEATER / MEATER+",
     FAMILY_PRO: "MEATER Pro / MEATER 2 Plus",
@@ -221,6 +248,15 @@ def family_probe(
         "name": name or "",
         "rssi": rssi,
     }
+
+
+def expected_entities(family: str | None) -> dict[str, str]:
+    """The entity ids the bundled ESPHome file will create, or {} when the family is unknown.
+
+    Empty rather than guessed: an entry with no sensor ids still sets up and simply waits,
+    which is better than pointing at an entity that will never appear.
+    """
+    return dict(ESPHOME_ENTITIES_BY_FAMILY.get(family or "", {}))
 
 
 def default_secrets_path(config_dir: str) -> str:

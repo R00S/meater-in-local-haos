@@ -699,6 +699,11 @@ The data structure is informed by the MEATER app's organization (for comprehensi
    > already right, so the next screen asks which probe it is and writes the matching key.
    > Emkraan's MEATER integration documents the same behaviour, notably for the Pro / 2 Plus.
    >
+   > **No sensor form:** the probe's entities cannot exist before the ESP32 is flashed, so the
+   > setup writes the address, names the entities the YAML file will create
+   > (`sensor.meater_tip_temperature`, `sensor.meater_pro_tip_temperature` and friends) and
+   > finishes. If your board has another name, pick the entities in *Configure*.
+   >
    > **MEATER Pro / MEATER 2 Plus?** Flash `meater-pro.yaml` instead, and put that probe's MAC in
    > `secrets.yaml` as `meater_pro_mac_address`. One firmware reads one probe family: ESPHome
    > binds every BLE sensor to a single service UUID, and the Pro's 12-byte payload lives on a

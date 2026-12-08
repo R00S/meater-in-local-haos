@@ -81,7 +81,7 @@ APPLIANCE_TYPE_MICROWAVE = "microwave"
 APPLIANCE_TYPE_CUSTOM = "custom"
 
 APPLIANCE_TYPES = {
-    APPLIANCE_TYPE_MEATER_PLUS: "MEATER+ Temperature Probe",
+    APPLIANCE_TYPE_MEATER_PLUS: "MEATER probe (MEATER, MEATER+, Pro, 2 Plus)",
     APPLIANCE_TYPE_NINJA_COMBI: "Ninja Combi SFP700EU",
     APPLIANCE_TYPE_MULTIFRY: "De'Longhi MultiFry FH1394",
     APPLIANCE_TYPE_STANDARD_OVEN: "Standard Oven",
@@ -246,6 +246,9 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         self._probes: list[dict[str, Any]] | None = None
         self._pending_probe: dict[str, Any] | None = None
         self._pending_input: dict[str, Any] = {}
+        self._probe_address: str = ""
+        self._probe_family: str = ""
+        self._probe_label: str = ""
         self._listen_note: str = ""
         self._secrets_result: dict[str, Any] | None = None
         self._probe_summary: str = ""
@@ -426,6 +429,9 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         self, probe: dict[str, Any], user_input: dict[str, Any]
     ) -> dict[str, str]:
         """Put the chosen address where the ESPHome build reads it, or say why not."""
+        self._probe_address = probe["address"]
+        self._probe_family = probe["family"]
+        self._probe_label = probe["label"]
         if not user_input.get(CONF_WRITE_SECRETS, True):
             self._probe_summary = self._summarise_probe(probe, written=False)
             return {}
@@ -451,14 +457,48 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
     async def async_step_meater_probe_done(
         self, user_input: dict[str, Any] | None = None
     ) -> config_entries.ConfigFlowResult:
-        """Show what was written before asking for the sensors."""
+        """Show what was written, then create the entry without a sensor form.
+
+        The probe's sensors cannot be picked before the ESP32 that reads it is flashed, so the
+        entry names the entities the bundled file creates for the family it heard. Nothing in
+        the flow then needs an entity that does not exist yet.
+        """
         if user_input is not None:
-            return await self.async_step_meater_plus()
+            return await self._async_create_meater_entry()
+
+        summary = self._probe_summary
+        entities = meater_setup.expected_entities(self._probe_family)
+        if entities:
+            summary += (
+                f" The entry will read {entities['temperature_sensor']}, "
+                f"{entities['ambient_sensor']} and {entities['battery_sensor']} — what "
+                f"{meater_setup.BOARD_NAME_BY_FAMILY[self._probe_family]} creates when flashed. "
+                "If your ESPHome board has another name, pick the entities in Configure."
+            )
 
         return self.async_show_form(
             step_id="meater_probe_done",
             data_schema=vol.Schema({}),
-            description_placeholders={"summary": self._probe_summary},
+            description_placeholders={"summary": summary},
+        )
+
+    async def _async_create_meater_entry(self) -> config_entries.ConfigFlowResult:
+        """Create the MEATER entry with the entities its firmware file will create."""
+        board = meater_setup.BOARD_NAME_BY_FAMILY.get(self._probe_family, "meater")
+        self._config_data.update(
+            {
+                **meater_setup.expected_entities(self._probe_family),
+                CONF_TEMPERATURE_UNIT: TEMP_CELSIUS,
+                CONF_AUTO_SHUTOFF: True,
+                CONF_AUTO_START: False,
+                CONF_PERSISTENT_NOTIFICATIONS: True,
+            }
+        )
+        await self.async_set_unique_id(f"kce_{self._probe_address or self.flow_id}")
+        self._abort_if_unique_id_configured()
+        return self.async_create_entry(
+            title=f"{self._probe_label or 'MEATER probe'} ({board})",
+            data=self._config_data,
         )
 
     async def _async_hear_probes(self) -> None:
@@ -541,58 +581,6 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         return (
             f"Wrote {result['key']}: {probe['address']} to {result['path']}.{backup} "
             f"Next: ESPHome → {probe['yaml_file']} → Install."
-        )
-
-    async def async_step_meater_plus(
-        self, user_input: dict[str, Any] | None = None
-    ) -> config_entries.ConfigFlowResult:
-        """Configure MEATER+ temperature probe."""
-        errors: dict[str, str] = {}
-
-        if user_input is not None:
-            # Validate the temperature sensor exists
-            temp_sensor = user_input.get(CONF_TEMPERATURE_SENSOR, "").strip()
-
-            if not temp_sensor:
-                errors[CONF_TEMPERATURE_SENSOR] = "sensor_not_found"
-            elif self.hass.states.get(temp_sensor) is None:
-                errors[CONF_TEMPERATURE_SENSOR] = "sensor_not_found"
-            else:
-                # Merge with saved data
-                self._config_data.update(user_input)
-                
-                # Create unique ID based on temperature sensor
-                await self.async_set_unique_id(f"kce_{temp_sensor}")
-                self._abort_if_unique_id_configured()
-
-                return self.async_create_entry(
-                    title=f"MEATER+ ({temp_sensor.split('.')[-1]})",
-                    data=self._config_data,
-                )
-
-        # Show MEATER+ configuration form
-        return self.async_show_form(
-            step_id="meater_plus",
-            data_schema=vol.Schema(
-                {
-                    vol.Required(CONF_TEMPERATURE_SENSOR, default=""): str,
-                    vol.Optional(CONF_AMBIENT_SENSOR, default=""): str,
-                    vol.Optional(CONF_BATTERY_SENSOR, default=""): str,
-                    vol.Optional(CONF_INDICATOR_LIGHT, default=""): str,
-                    vol.Optional(CONF_NOTIFY_SERVICE, default=""): str,
-                    vol.Optional(CONF_TTS_ENTITY, default=""): str,
-                    vol.Optional(CONF_MEDIA_PLAYER, default=""): str,
-                    vol.Optional(CONF_POWER_OUTLET, default=""): str,
-                    vol.Optional(CONF_START_BUTTON, default=""): str,
-                    vol.Optional(CONF_AUTO_SHUTOFF, default=True): bool,
-                    vol.Optional(CONF_AUTO_START, default=False): bool,
-                    vol.Optional(CONF_PERSISTENT_NOTIFICATIONS, default=True): bool,
-                    vol.Required(
-                        CONF_TEMPERATURE_UNIT, default=TEMP_CELSIUS
-                    ): vol.In([TEMP_CELSIUS, TEMP_FAHRENHEIT]),
-                }
-            ),
-            errors=errors,
         )
 
     async def async_step_ninja_combi(

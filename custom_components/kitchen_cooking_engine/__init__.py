@@ -1,7 +1,11 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.6 - A probe heard only by its primary advertisement (a Bluetooth proxy
+Last Change: v0.10.9.7 - Adding a MEATER writes the probe address and names the entities the
+bundled ESPHome file will create, so the flow no longer asks for sensor ids that cannot exist
+until that file is flashed; a renamed board is one Configure away. The add path is named for
+the whole MEATER family, not just the Plus.
+v0.10.9.6 - A probe heard only by its primary advertisement (a Bluetooth proxy
 sometimes drops the scan response that carries its name and service UUID) is now configured by
 picking its model, instead of being refused although its address was right.
 v0.10.9.5 - The config flow hears nearby MEATER probes through Home Assistant's
@@ -183,7 +187,7 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.10.9.6"
+__version__ = "0.10.9.7"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"

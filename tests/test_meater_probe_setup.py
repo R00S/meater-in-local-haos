@@ -107,6 +107,39 @@ class DescribeProbesTest(unittest.TestCase):
         self.assertIn("charger", label)
 
 
+class ExpectedEntitiesTest(unittest.TestCase):
+    def test_the_bundled_board_names_decide_the_entity_ids(self):
+        plus = meater_setup.expected_entities(meater_setup.FAMILY_PLUS)
+        self.assertEqual(plus["temperature_sensor"], "sensor.meater_tip_temperature")
+        self.assertEqual(plus["ambient_sensor"], "sensor.meater_ambient_temperature")
+        self.assertEqual(plus["battery_sensor"], "sensor.meater_battery_level")
+
+        pro = meater_setup.expected_entities(meater_setup.FAMILY_PRO)
+        self.assertEqual(pro["temperature_sensor"], "sensor.meater_pro_tip_temperature")
+        self.assertEqual(pro["battery_sensor"], "sensor.meater_pro_battery_level")
+
+    def test_an_unknown_family_names_nothing_rather_than_guessing(self):
+        self.assertEqual(meater_setup.expected_entities(None), {})
+        self.assertEqual(meater_setup.expected_entities(meater_setup.FAMILY_UNKNOWN), {})
+        self.assertEqual(meater_setup.expected_entities(meater_setup.FAMILY_DOCK), {})
+
+    def test_every_prediction_still_matches_the_shipped_yaml(self):
+        # The ids are only right while the board names and sensor names below stay as they are.
+        root = Path(__file__).resolve().parents[1]
+        for family, filename, board in (
+            (meater_setup.FAMILY_PLUS, "meater.yaml", "meater"),
+            (meater_setup.FAMILY_PRO, "meater-pro.yaml", "meater-pro"),
+        ):
+            self.assertEqual(meater_setup.BOARD_NAME_BY_FAMILY[family], board)
+            text = (root / filename).read_text(encoding="utf-8").lower()
+            self.assertIn(f"  name: {board}\n", text)
+            for entity in meater_setup.expected_entities(family).values():
+                prefix = f"sensor.{board.replace('-', '_')}_"
+                self.assertTrue(entity.startswith(prefix), entity)
+                words = entity[len(prefix) :].replace("_", " ")
+                self.assertIn(words, text, entity)
+
+
 class FamilyChoiceTest(unittest.TestCase):
     def test_the_chosen_family_supplies_the_key_and_the_file(self):
         probe = meater_setup.family_probe(
