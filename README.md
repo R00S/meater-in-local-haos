@@ -757,6 +757,16 @@ The data structure is informed by the MEATER app's organization (for comprehensi
    > `meater_mac_address` at boot and logs an error when they are the same, and every board needs
    > its own block address: two boards on one secret both try to hold the same block.
    >
+   > **Flashing it:** put [`meater-presenter.yaml`](meater-presenter.yaml) next to your ESPHome
+   > `secrets.yaml` (`/config/esphome/`), check that `meater_mac_address` holds the **block's**
+   > address, then `esphome run meater-presenter.yaml` or open it in the ESPHome dashboard and press
+   > *Install*. The first build fetches the ESP-IDF toolchain (about 1 GB, 10–20 minutes). At boot
+   > the log prints `Reading the block at …; this board is …` — if it says the address is the
+   > board's own, the secret points at the wrong device. In the MEATER app, forget the old pairing
+   > with the block and add the board instead. With more than one board, give each its own
+   > `esphome: name:`, its own device id in `manufacturer_data`, and its own block address
+   > (`meater_mac_address_2`, …).
+   >
    > **Two ways to add a probe:** the setup asks once. *MEATER via our ESP32 board* hears the probe
    > or relay, writes its address to `secrets.yaml` and tells you which firmware to flash. *Sensors
    > that already exist* takes entity ids and nothing else — any brand, a template sensor, or a
