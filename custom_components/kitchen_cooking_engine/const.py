@@ -1,7 +1,9 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.19 - scripts/meater_probe_sim.py sends a ProbeTestMessage to the app on UDP 7887,
+Last Change: v0.10.9.20 - The probe-simulator test needs no release and no install; the research doc now
+also gives a bash /dev/udp one-liner and warns about broadcasting from a two-interface host.
+v0.10.9.19 - scripts/meater_probe_sim.py sends a ProbeTestMessage to the app on UDP 7887,
 so a simulated probe can be shown in the official app without any hardware.
 v0.10.9.18 - MEATER Link's version gate (identifier 21578, major 17, minor 4) and the
 probe-injection message on UDP 7887 are known, so a fake probe can be fed to the official app

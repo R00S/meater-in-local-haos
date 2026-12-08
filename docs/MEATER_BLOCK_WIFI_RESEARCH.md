@@ -318,3 +318,26 @@ What to watch for, in order:
 If a probe does appear, KCE can mirror any probe it knows about into the official app: the values are
 whatever we send, so a probe read over BLE, a simulated cook, or a test fixture all look the same to
 the app. That is a one-way display channel, not a replacement for the integration.
+
+### No release, no install
+
+The script is standalone: it is not imported by the integration, so it needs no release, no
+`update/install`, no Home Assistant restart. Run it from any machine with Python 3 that can reach the
+phone — a laptop on the same WiFi is the easiest.
+
+Without Python, the same datagram can be sent from any bash shell, because bash writes to
+`/dev/udp` directly. This is the exact payload for identifier 21578, serial 1, probe id 1, internal
+205 and ambient 250:
+
+    printf '\x08\xca\xa8\x01\x10\x01\x18\x01\x20\xcd\x01\x28\xfa\x01' > /dev/udp/<phone-ip>/7887
+
+(Verified byte for byte against the script's output. Change `\x20\xcd\x01` and `\x28\xfa\x01` to send
+other values; both are varints.)
+
+### Two interfaces on the HA host
+
+An HAOS box with both WiFi and Ethernet has two routes. A broadcast to `255.255.255.255` leaves by the
+default-route interface, which may not be the one the phone is on, so prefer **unicast to the phone's
+IP** there. The phone and the sending interface must be on the same subnet; if the phone is on the
+WiFi and the host's default route is the Ethernet, the datagram will not arrive even though both
+machines "are on the network".
