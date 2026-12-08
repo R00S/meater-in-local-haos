@@ -140,6 +140,61 @@ class ExpectedEntitiesTest(unittest.TestCase):
                 self.assertIn(words, text, entity)
 
 
+class SeveralProbesTest(unittest.TestCase):
+    def test_the_first_probe_of_a_family_takes_the_plain_key(self):
+        self.assertEqual(
+            meater_setup.next_secrets_key("plus", "", "AA:BB:CC:DD:EE:01"),
+            "meater_mac_address",
+        )
+
+    def test_a_second_probe_gets_the_next_number_instead_of_overwriting_the_first(self):
+        text = 'meater_pro_mac_address: "AA:BB:CC:DD:EE:01"\n'
+        self.assertEqual(
+            meater_setup.next_secrets_key("pro", text, "AA:BB:CC:DD:EE:02"),
+            "meater_pro_mac_address_2",
+        )
+
+        text += 'meater_pro_mac_address_2: "AA:BB:CC:DD:EE:02"\n'
+        self.assertEqual(
+            meater_setup.next_secrets_key("pro", text, "AA:BB:CC:DD:EE:03"),
+            "meater_pro_mac_address_3",
+        )
+
+    def test_a_probe_that_is_already_in_the_file_keeps_its_slot(self):
+        text = (
+            'meater_mac_address: "AA:BB:CC:DD:EE:01"\n'
+            'meater_mac_address_2: "AA:BB:CC:DD:EE:02"\n'
+        )
+        self.assertEqual(
+            meater_setup.next_secrets_key("plus", text, "AA:BB:CC:DD:EE:02"),
+            "meater_mac_address_2",
+        )
+
+    def test_the_other_familys_keys_do_not_take_a_slot(self):
+        text = 'meater_pro_mac_address: "AA:BB:CC:DD:EE:01"\n'
+        self.assertEqual(
+            meater_setup.next_secrets_key("plus", text, "AA:BB:CC:DD:EE:02"),
+            "meater_mac_address",
+        )
+
+    def test_a_slot_is_read_back_from_its_key(self):
+        self.assertEqual(meater_setup.secrets_key_slot("meater_mac_address"), 1)
+        self.assertEqual(meater_setup.secrets_key_slot("meater_pro_mac_address_7"), 7)
+        self.assertEqual(meater_setup.secrets_key_slot("wifi_ssid"), 0)
+
+    def test_a_numbered_key_is_written_the_same_way(self):
+        updated = meater_setup.update_secrets_text(
+            "", "meater_pro_mac_address_2", "AA:BB:CC:DD:EE:02"
+        )
+        self.assertIn('meater_pro_mac_address_2: "AA:BB:CC:DD:EE:02"', updated)
+        with self.assertRaises(ValueError):
+            meater_setup.update_secrets_text("", "meater_mac_address_x", "AA:BB:CC:DD:EE:02")
+
+    def test_only_the_first_probe_of_a_family_matches_the_shipped_board(self):
+        self.assertTrue(meater_setup.expected_entities("pro"))
+        self.assertEqual(meater_setup.expected_entities("pro", 2), {})
+
+
 class FamilyChoiceTest(unittest.TestCase):
     def test_the_chosen_family_supplies_the_key_and_the_file(self):
         probe = meater_setup.family_probe(

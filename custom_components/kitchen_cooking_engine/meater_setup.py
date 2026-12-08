@@ -96,6 +96,12 @@ MAC_RE = re.compile(r"^(?:[0-9A-Fa-f]{2}:){5}[0-9A-Fa-f]{2}$")
 DEFAULT_ESPHOME_DIR = "esphome"
 DEFAULT_SECRETS_NAME = "secrets.yaml"
 
+# A household buys probes over time, so one family can own several addresses: the first probe
+# takes the plain key, the next ones take `_2`, `_3`, … A fixed single key per family would
+# silently overwrite the probe that is already flashed and working.
+SECRETS_KEY_RE = re.compile(r"^(meater(?:_pro)?_mac_address)(?:_(\d+))?$")
+SECRETS_LINE_RE = re.compile(r"^\s*([A-Za-z0-9_]+)\s*:\s*(.*?)\s*$")
+
 
 def _normalise_uuid(value: str) -> str:
     """Lower-case a UUID and strip the braces some APIs keep around it."""
@@ -250,18 +256,77 @@ def family_probe(
     }
 
 
-def expected_entities(family: str | None) -> dict[str, str]:
-    """The entity ids the bundled ESPHome file will create, or {} when the family is unknown.
+def expected_entities(family: str | None, slot: int = 1) -> dict[str, str]:
+    """The entity ids the bundled ESPHome file will create, or {} when they are not knowable.
 
-    Empty rather than guessed: an entry with no sensor ids still sets up and simply waits,
-    which is better than pointing at an entity that will never appear.
+    Only the first probe of a family matches the shipped file, whose board name is fixed. A
+    second probe is built from a copy the user names, so its ids cannot be predicted: an entry
+    with no sensor ids still sets up and waits, which is better than pointing at an entity that
+    will never appear.
     """
+    if slot != 1:
+        return {}
     return dict(ESPHOME_ENTITIES_BY_FAMILY.get(family or "", {}))
 
 
 def default_secrets_path(config_dir: str) -> str:
     """Where the ESPHome add-on keeps the file its builds read."""
     return str(Path(config_dir) / DEFAULT_ESPHOME_DIR / DEFAULT_SECRETS_NAME)
+
+
+def read_secrets_text(path: str | os.PathLike[str]) -> str:
+    """The user's secrets file as text, or "" when it does not exist yet."""
+    target = Path(path)
+    return target.read_text(encoding="utf-8") if target.exists() else ""
+
+
+def read_secrets_values(text: str) -> dict[str, str]:
+    """The key/value pairs of a flat secrets file, comments ignored."""
+    values: dict[str, str] = {}
+    for line in text.splitlines():
+        if line.lstrip().startswith("#"):
+            continue
+        match = SECRETS_LINE_RE.match(line)
+        if match:
+            values[match.group(1)] = match.group(2).strip().strip('"').strip("'")
+    return values
+
+
+def is_secrets_key(key: str) -> bool:
+    """True for a MEATER address key, including its numbered slots."""
+    return SECRETS_KEY_RE.match(key) is not None
+
+
+def secrets_key_slot(key: str) -> int:
+    """Which probe of its family a key belongs to: 1 for the plain key, 0 when not ours."""
+    match = SECRETS_KEY_RE.match(key)
+    return int(match.group(2) or 1) if match else 0
+
+
+def next_secrets_key(family: str, text: str, address: str) -> str:
+    """The key this probe's address belongs under, without disturbing another probe.
+
+    A probe that is already in the file keeps the slot it has, so running the flow twice for
+    the same probe updates one line; a probe that is not in the file takes the first free slot
+    of its family.
+    """
+    base = SECRETS_KEY_BY_FAMILY.get(family)
+    if base is None:
+        raise ValueError(f"{family!r} is not a probe family that takes an address")
+
+    wanted = address.strip().upper()
+    values = read_secrets_values(text)
+    for key, value in values.items():
+        if is_secrets_key(key) and SECRETS_KEY_RE.match(key).group(1) == base:
+            if value.upper() == wanted:
+                return key
+
+    if base not in values:
+        return base
+    slot = 2
+    while f"{base}_{slot}" in values:
+        slot += 1
+    return f"{base}_{slot}"
 
 
 def update_secrets_text(text: str, key: str, value: str) -> str:
@@ -271,7 +336,7 @@ def update_secrets_text(text: str, key: str, value: str) -> str:
     survive. An existing key is replaced in place; a missing one is appended under its own
     header so it is findable later.
     """
-    if key not in SECRETS_KEY_BY_FAMILY.values():
+    if not is_secrets_key(key):
         raise ValueError(f"{key!r} is not a MEATER secrets key")
     if not MAC_RE.match(value):
         raise ValueError(f"{value!r} is not a MAC address")

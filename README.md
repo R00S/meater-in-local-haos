@@ -704,6 +704,13 @@ The data structure is informed by the MEATER app's organization (for comprehensi
    > (`sensor.meater_tip_temperature`, `sensor.meater_pro_tip_temperature` and friends) and
    > finishes. If your board has another name, pick the entities in *Configure*.
    >
+   > **More than one probe?** Add each probe on its own. The first of a family is written to
+   > `meater_mac_address` / `meater_pro_mac_address`; a second one goes to
+   > `meater_mac_address_2` / `meater_pro_mac_address_2`, so the probe that already works keeps
+   > its line. Build the second from a copy of the YAML with its own `esphome: name:` and
+   > `mac_address: !secret meater_pro_mac_address_2`, then pick the entities it creates in
+   > *Configure*.
+   >
    > **MEATER Pro / MEATER 2 Plus?** Flash `meater-pro.yaml` instead, and put that probe's MAC in
    > `secrets.yaml` as `meater_pro_mac_address`. One firmware reads one probe family: ESPHome
    > binds every BLE sensor to a single service UUID, and the Pro's 12-byte payload lives on a

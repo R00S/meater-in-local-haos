@@ -249,6 +249,8 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         self._probe_address: str = ""
         self._probe_family: str = ""
         self._probe_label: str = ""
+        self._secrets_key: str = ""
+        self._probe_slot: int = 1
         self._listen_note: str = ""
         self._secrets_result: dict[str, Any] | None = None
         self._probe_summary: str = ""
@@ -440,10 +442,18 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             meater_setup.default_secrets_path(self.hass.config.config_dir)
         )
         try:
+            existing = await self.hass.async_add_executor_job(
+                meater_setup.read_secrets_text, path
+            )
+            # A household buys probes over time: a second probe of the same family takes the
+            # next numbered key instead of overwriting the line the first one is flashed with.
+            key = meater_setup.next_secrets_key(probe["family"], existing, probe["address"])
+            self._secrets_key = key
+            self._probe_slot = meater_setup.secrets_key_slot(key)
             self._secrets_result = await self.hass.async_add_executor_job(
                 meater_setup.write_secrets_file,
                 path,
-                probe["secrets_key"],
+                key,
                 probe["address"],
             )
         except (OSError, ValueError) as err:
@@ -467,13 +477,20 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             return await self._async_create_meater_entry()
 
         summary = self._probe_summary
-        entities = meater_setup.expected_entities(self._probe_family)
+        entities = meater_setup.expected_entities(self._probe_family, self._probe_slot)
         if entities:
             summary += (
                 f" The entry will read {entities['temperature_sensor']}, "
                 f"{entities['ambient_sensor']} and {entities['battery_sensor']} — what "
                 f"{meater_setup.BOARD_NAME_BY_FAMILY[self._probe_family]} creates when flashed. "
                 "If your ESPHome board has another name, pick the entities in Configure."
+            )
+        elif self._probe_slot > 1 and self._probe_family:
+            summary += (
+                f" This is probe {self._probe_slot} of this family: build it from a copy of "
+                f"{meater_setup.YAML_FILE_BY_FAMILY.get(self._probe_family, 'the file')} with "
+                f"its own board name and mac_address: !secret {self._secrets_key}, then pick "
+                "the entities it creates in Configure."
             )
 
         return self.async_show_form(
@@ -484,10 +501,14 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
 
     async def _async_create_meater_entry(self) -> config_entries.ConfigFlowResult:
         """Create the MEATER entry with the entities its firmware file will create."""
-        board = meater_setup.BOARD_NAME_BY_FAMILY.get(self._probe_family, "meater")
+        entities = meater_setup.expected_entities(self._probe_family, self._probe_slot)
+        if entities:
+            qualifier = meater_setup.BOARD_NAME_BY_FAMILY.get(self._probe_family, "meater")
+        else:
+            qualifier = self._secrets_key or self._probe_address or "probe"
         self._config_data.update(
             {
-                **meater_setup.expected_entities(self._probe_family),
+                **entities,
                 CONF_TEMPERATURE_UNIT: TEMP_CELSIUS,
                 CONF_AUTO_SHUTOFF: True,
                 CONF_AUTO_START: False,
@@ -497,7 +518,7 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         await self.async_set_unique_id(f"kce_{self._probe_address or self.flow_id}")
         self._abort_if_unique_id_configured()
         return self.async_create_entry(
-            title=f"{self._probe_label or 'MEATER probe'} ({board})",
+            title=f"{self._probe_label or 'MEATER probe'} ({qualifier})",
             data=self._config_data,
         )
 
@@ -569,7 +590,8 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         if not written or not self._secrets_result:
             return (
                 f"Found {probe['label']} at {probe['address']} and did not write it. "
-                f"Set {probe['secrets_key']} in secrets.yaml and flash {probe['yaml_file']}."
+                f"Set {self._secrets_key or probe['secrets_key']} in secrets.yaml and flash "
+                f"{probe['yaml_file']}."
             )
         result = self._secrets_result
         if not result.get("changed"):
