@@ -13,7 +13,7 @@ Message layout (v3protobuf/ProbeTestMessage, tags 1 and 2 are REQUIRED):
 
     1  meaterLinkIdentifier  uint32   must be 21578
     2  probeSerialNum        uint64
-    3  probeId               uint32
+    3  probeId               uint32   a DEVICE TYPE, not a free id (see PROBE_TYPES)
     4  internalTemp          uint32
     5  ambientTemp           uint32
     6  battery               uint32
@@ -21,6 +21,11 @@ Message layout (v3protobuf/ProbeTestMessage, tags 1 and 2 are REQUIRED):
     8  chargingState         bool
 
 Every field is a plain varint, so this needs no protobuf library.
+
+probeId is looked up with MEATERDeviceType.getTypeFromProbeNumber, so it has to be one of the
+enum's own numbers or the app logs "Received invalid ProbeSim message" and drops the packet. 0 is
+the plain MEATER probe, 128 is the MEATER+, 112 the second-generation probe. The app divides the
+battery value by 10, so 1000 reads as 100%.
 
 The temperature scale is NOT established. Pass raw values, or use --scale to convert from degrees:
 the app's own model is suspected to hold tenths of a degree or raw probe units, so try 1, 10, 16
@@ -157,10 +162,16 @@ def main(argv: list[str] | None = None) -> int:
         default=hex(DEFAULT_SERIAL),
         help="probe serial as an integer (0x... accepted); keep it stable per simulated probe",
     )
-    parser.add_argument("--probe-id", type=int, default=1, help="probe id, default 1")
+    parser.add_argument(
+        "--probe-id",
+        type=int,
+        default=0,
+        help="device type number: 0 MEATER probe (default), 1-4 block probes, 8 Block, "
+        "16 second-generation probe, 112 second-generation plus, 128 MEATER+, 129 Plus SE",
+    )
     parser.add_argument("--internal", type=float, help="internal (tip) temperature")
     parser.add_argument("--ambient", type=float, help="ambient temperature")
-    parser.add_argument("--battery", type=int, help="battery level")
+    parser.add_argument("--battery", type=int, help="battery level; the app divides by 10, so 1000 = 100%%")
     parser.add_argument("--signal", type=int, help="signal level")
     parser.add_argument("--charging", action="store_true", help="report the probe as charging")
     parser.add_argument(

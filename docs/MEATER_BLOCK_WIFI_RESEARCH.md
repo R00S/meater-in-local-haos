@@ -341,3 +341,39 @@ default-route interface, which may not be the one the phone is on, so prefer **u
 IP** there. The phone and the sending interface must be on the same subnet; if the phone is on the
 WiFi and the host's default route is the Ethernet, the datagram will not arrive even though both
 machines "are on the network".
+
+### `probeId` is a device type, not a free id
+
+The handler calls `MEATERDeviceType.getTypeFromProbeNumber(probeId)`, so the value must be one of the
+enum's own numbers or `newDevice` returns null and the app logs `"Received simulator message from %s"
+`/`"Received invalid ProbeSim message from %s"` and drops the datagram. The numbers, from
+`MEATERDeviceType`:
+
+| probeNumber | Type | probeNumber | Type |
+| --- | --- | --- | --- |
+| 0 | `PROBE` (plain MEATER) | 112 | `SECOND_GENERATION_PLUS` |
+| 1–4 | `BLOCK_PROBE_ONE…FOUR` | 128 | `PLUS` |
+| 5 / 6 | `THERMOMIX_PROBE` / `TRAEGER_PROBE` | 129 | `PLUS_SE` |
+| 8 | `BLOCK` | 144 | `SECOND_GENERATION_TRAEGER_PLUS` |
+| 16 | `SECOND_GENERATION_PROBE` | 162 / 164 | second-generation two/four-probe Block |
+| 17–20 | `SECOND_GENERATION_BLOCK_PROBE_*` | 177–180 | third-generation probe Blocks |
+| 21 / 22 | second-generation Thermomix/Traeger probe | 64 | `AMBER` |
+
+The tool therefore defaults to **0**, the plain probe; anything else describes a different product and
+the app will draw it as that product.
+
+### Two gates inside the handler
+
+- `T6/j.b(serial, probeId, PROBE_SIM)` → `MEATERDevice.newDevice(probeId, deviceID)` needs
+  `probeId != -1` and `deviceID != 0`, then a class from the table above. An unknown number is the
+  "invalid" path.
+- After the device is added, `isPaired()` is tested and **the whole temperature/battery block is
+  skipped when the probe is not paired**. A freshly injected probe has just been created by
+  `newDevice`, which sets device id, probe number and connection method and nothing else, so it is
+  unpaired by construction. That is the most likely reason a probe can appear in the list without
+  values, and it may well need the probe to be registered through the app's own add-device flow
+  first — which is the screen asking what kind of device you are connecting.
+
+Other details: the battery field is divided by 10 before being stored (1000 shows as 100 %), and
+`internalTemp`/`ambientTemp` are stored raw, so the unit question can only be settled by reading the
+app's own display.
