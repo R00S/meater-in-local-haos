@@ -1,0 +1,257 @@
+# MEATER BLE emulator — reference and runbook
+
+This is the practical companion to `docs/MEATER_BLOCK_WIFI_RESEARCH.md`. That document explains what
+the app and the devices do; this one explains how the emulator pretends to be a probe, what the app
+demands before it believes it, and how to drive the whole thing.
+
+Everything here was established against the MEATER app **5.1.0**, decompiled with jadx into
+`com/apptionlabs/meater_app/**` and `x5/**` (the BLE layer). Class names below are the decompiled ones
+(`x5/C5749W` is `MEATERPlusBLEConnection`, `x5/a0` is the shared BLE connection, `x5/C5741N` is
+`MEATERBLEUUID`).
+
+## What the emulator is
+
+The Android emulator has no radio: its controller is netsim/rootcanal, a virtual radio that accepts
+extra controllers over gRPC. A Bumble host stack joins as a second virtual device, so an app running
+in the emulator sees a normal BLE peripheral. No hardware, no phone.
+
+Two pieces:
+
+| Piece | File | Role |
+| --- | --- | --- |
+| Emulator driver | `scripts/meater_emulator.sh` | starts/boots the AVD, installs and launches the app, exposes `ports`, `send`, `ui`, `tap`, `probe` |
+| Peripheral | `scripts/meater_ble_peripheral.py` | advertises and serves GATT as a MEATER probe (`--probe-type 0`) or a MEATER+ (`--probe-type 128`) |
+
+The AVD is `kce`, Android 14 with `-feature BluetoothEmulation` and `-packet-streamer-endpoint default`;
+the transport is `android-netsim`, whose gRPC port is read from `/tmp/netsim.ini` (`grpc.port=`).
+
+## Setup
+
+```bash
+# Android SDK + emulator in this workspace (already provisioned here)
+export ANDROID_SDK_ROOT=/tmp/asdk
+export PATH=$ANDROID_SDK_ROOT/platform-tools:$PATH
+export LD_LIBRARY_PATH=/tmp/xlibs/usr/lib/x86_64-linux-gnu:$ANDROID_SDK_ROOT/emulator/lib64
+export QT_QPA_PLATFORM=offscreen
+
+# Bumble with the Android netsim transport
+python3 -m venv /tmp/bvenv
+/tmp/bvenv/bin/pip install 'bumble[android]'   # 0.0.236 was used here
+```
+
+Start the emulator detached so a tool timeout cannot take it down with the shell:
+
+```bash
+cd /tmp && setsid nohup $ANDROID_SDK_ROOT/emulator/emulator -avd kce \
+  -no-window -no-audio -no-boot-anim -gpu off -no-snapshot \
+  -memory 1536 -cores 2 -packet-streamer-endpoint default \
+  -feature BluetoothEmulation > /tmp/emu.log 2>&1 < /dev/null & disown
+```
+
+`-gpu off` is the stable choice; `-gpu swiftshader_indirect` renders faster but this emulator build
+crashes with `Failed to find ColorBuffer ... invalid color buffer` after a while. Either way, give it
+four minutes to boot (`sys.boot_completed`).
+
+Then:
+
+```bash
+nohup /tmp/bvenv/bin/python scripts/meater_ble_peripheral.py > /tmp/ble.log 2>&1 &
+nohup /tmp/bvenv/bin/python scripts/meater_ble_peripheral.py --probe-type 128 > /tmp/bleplus.log 2>&1 &
+# only one at a time: one device per run
+```
+
+## Advertising contract
+
+The app filters hard before it shows anything, so all of this matters (`Y6`/`W5` scan callbacks,
+`halted-ble-server-dev/FIX_NO_DEVICE_FOUND.md`, `MAC_ADDRESS_INVESTIGATION.md`):
+
+| Item | Value |
+| --- | --- |
+| Address | must carry an Apption Labs OUI: `B8:1F:5E` or `E4:B3:23` |
+| Manufacturer data | company id `0x037B` little-endian, then one **probe-type byte**, then 8 bytes of device id; nine bytes after the company id |
+| Local name | `MEATER` |
+| Scan response | 16-bit service `0x180A` and 128-bit service `a75cc7fc-c956-488f-ac2a-2dbc08b63a04` |
+
+Probe-type byte values (`MEATERDeviceType`): `0` = `PROBE`, `8` = `BLOCK`, `128` = `PLUS`,
+`129` = `PLUS_SE`, `16` = `SECOND_GENERATION_PROBE`. The emulator exposes `--probe-type`.
+
+The app reads the type from the advertisement, not from what the user picked in the product picker;
+the picker only guides the pairing flow ("Does your charger have a '+' sign?" decides Plus or not).
+
+## GATT table
+
+### Always (type 0 and type 128)
+
+Service `180A` (Device Information):
+
+| Characteristic | Value |
+| --- | --- |
+| `2A29` manufacturer | `Apption Labs` |
+| `2A26` firmware | `v1.0.4_0`, or `v9.9.9_0` for a Plus (see the firmware gate) |
+
+Service `a75cc7fc-c956-488f-ac2a-2dbc08b63a04` (MEATER):
+
+| Characteristic | Props | Payload |
+| --- | --- | --- |
+| `7edda774-045e-4bbf-909b-45d1991a2876` temperature | READ + NOTIFY | 8 bytes, see below |
+| `2adb4877-68d8-4884-bd3c-d83853bf27b8` battery | READ + NOTIFY | 2 bytes: `(b[1]*256 + b[0]) * 10` percent |
+| `caf28e64-3b17-4cb4-bb0a-2eaa33c47af7` cook setup | READ + WRITE + WRITE_NO_RSP | see below |
+| `575d3bf1-2757-45ad-94d9-875c2f6120d3` log mode | READ + WRITE | app writes `00`, `02`, `C1` in the flows seen |
+
+A write handler is not optional. Without one, the app's writes raise
+`AttributeValue has no write function` inside Bumble, the link drops, and pairing/cook start stalls.
+
+### Only for type 128 (MEATER+)
+
+The app's Plus handler `x5/C5749W` uses **the same service** (`x5/a0.n0` accepts `a75cc7fc`,
+`C9E2746C` and `49141A23` and keeps one of them) and reads five more characteristics. Missing any of
+them gives `NullPointerException ... getProperties() on a null object reference` in
+`MEATERBLEReadOperation` and the device stays `Disconnected`:
+
+| Characteristic | Bytes | Content used here |
+| --- | --- | --- |
+| `e03c6ccc-2aa7-40a4-8a66-c98b599b737a` probe state | 1 | `0` connected, `1` disconnected, `2` not paired |
+| `1cbff55e-9a06-4721-a178-1e2d84246dd1` probe info | 24+ | `[0]` probe number, `[1..8]` device id, `[9..23]` firmware, 15 bytes UTF-8 |
+| `370aabe7-4837-4bee-aadc-cd1836dbce53` probe RSSI | 1 | signed dBm (`0xC4` = -60) |
+| `22db81c4-d125-4e8f-99a4-3609e4c9a017` Plus battery | 1 | percent |
+| `bb9b2404-fcfb-4b73-8acd-b1b08da3749d` chip temperature | 2 | int16 little-endian, in the device's resolution |
+
+`bb9b2404` is stored as the ambient reading (`x5/C5749W.F0`), but the probe's own temperature
+notification overwrites it on the next packet, so it does not by itself produce an ambient display.
+
+## Payload encodings
+
+### Temperature, 8 bytes (both types; Plus keeps 1/16 °C — `temperatureResolutionForDevice`, case 15)
+
+Little-endian pairs: `tip` (0–1), `ra` (2–3), `oa` (4–5), two spare bytes. Raw values are 1/16 °C;
+the app doubles them and divides by 32, i.e. `raw / 16` °C.
+
+```
+internal = tip / 16
+ambient  = (tip + max(0, (ra - min(48, oa)) * 9424 / 1487)) / 16
+```
+
+With `tip = 328` (20.5 °C), `ra = 100`, `oa = 0` the payload is `48 01 64 00 00 00 00 00` and the app
+shows Internal 20° / Ambient 60°. `ra` is the ambient channel — the same formula drives
+`meater-plus-probe.yaml` for real hardware — so it is not a fudge, but it must be non-zero for ambient
+to appear at all (see the ambient gate).
+
+### Cook setup
+
+The app writes a 66-byte cook setup and reads it back; observed payload on a reconnect with a saved
+cook:
+
+```
+0000000000000000080010001800220408001000421308f0ffffffffffffffff011000181e20002800610000000000000000800100980660
+```
+
+The emulator stores whatever arrives and returns it on read.
+
+## Gates the app enforces
+
+| Gate | Where | What it needs |
+| --- | --- | --- |
+| Discovery | scan filter | Apption Labs OUI + `0x037B` manufacturer data with a known type byte |
+| Pairing | cook setup characteristic must exist | a service with `caf28e64` |
+| Ambient shown | `Probe.canDisplayAmbientTemperature` (`Probe.java:499`) | for a plain `PROBE`: `ambient >= internal + 5 °C` and `ambient >= 1` and not the `-1024` sentinel; independent-ambient types (second-generation) skip the rule |
+| Plus connection | `x5/C5749W` | the five Plus characteristics above |
+| Cook start on a Plus | `MEATERPlus.needsFirmwareUpdate` | reported firmware newer than the app's bundled version; `v1.0.4_0` is refused, `v9.9.9_0` passes |
+
+The `-1024` sentinel is what renders as `-`: `Temperature.displayTemperature` returns `"-"` for it.
+
+## Driving the app
+
+Useful coordinates on the 1080×2340 AVD (uiautomator bounds are reliable; the earlier note about a
+~10 % offset was wrong — mistaps were my own wrong targets):
+
+| Action | Tap |
+| --- | --- |
+| Cooks tab | `124,223` (bottom nav) / `152,2010` on older layouts |
+| Account/profile | `970,224` |
+| My Devices | `353,763` |
+| Scan for MEATER devices | `540,507` |
+| One probe | `562,916` |
+| Product cards | `MEATER Pro / 2 Plus` `421,1646`, `MEATER SE` `955,1646`, `MEATER` `725,1646` after swiping the carousel |
+| "+"-question | `YES 799,2022`, `NO 281,2022` |
+| `CONTINUE` / permission `ALLOW` | tap by text |
+| Cooks card | `540,490` |
+| Set Up Cook | `540,1150` |
+| Beef / Roast / Roasting Joint / Oven | `169,518` / `540,790` / `158,923` / `285,961` |
+| Start Cook | `948,212` |
+| "Don't Show This Message Again" | `540,2119` |
+| Audio-volume `OK` | `886,1320` |
+
+`uiautomator dump` fails with `could not get idle state` while the Compose UI animates; retry or fall
+back to `screencap` and fixed coordinates. A small helper that taps a node by its text is worth
+keeping around during a session.
+
+Pairing a fresh install: Cooks → profile → My Devices → Scan for MEATER devices → One probe →
+carousel → model card → `YES` → `I AGREE` → three or four `CONTINUE` pages (temperature sensors,
+probe charging, "MEATER Plus Pairing") → `CONTINUE` → `ALLOW` (nearby devices) → `SKIP` (do not
+disturb) → "MEATER Plus Found" → `CONTINUE` → "Congratulations" → `LET'S GET STARTED`.
+
+`pm clear com.apptionlabs.meater_app` resets the pairing and also the runtime permissions, so the
+permission page comes back.
+
+## Verified
+
+| What | Evidence |
+| --- | --- |
+| Type 0 found, paired, firmware read | `meater-emulator/probe-found.png`, `paired.png`, `probe-details.png` |
+| Internal 20° | `meater-emulator/cooks-20c.png`, `live-internal-20c.png` |
+| Cook start on type 0 | `meater-emulator/cook-started.png` |
+| Ambient 60° on type 0 | `meater-emulator/cooks-ambient-60c.png`, `live-ambient-60c.png` |
+| Type 128 found and paired as MEATER Plus | `meater-emulator/plus-found-type-128.png` |
+| Type 128 connected ("Connected via MEATER Plus") | `meater-emulator/plus-connected-cooks.png` |
+| Type 128 ambient | `meater-emulator/plus-live-ambient.png` |
+| Type 128 cook start | `meater-emulator/plus-cook-started.png` |
+
+Not verified: a second probe on one phone, a Block or third-generation device, MEATER Link over WiFi
+(no dock, and `MeaterLinkService` is `exported=false`), the temperature log characteristic, and the
+OTA path.
+
+## Pitfalls
+
+- **Never kill by pattern.** `pkill -f "qemu-system-x86_64 -avd kce"` also matches the shell that runs
+  it and takes the session down. Record PIDs, or select them with `ps -eo pid,cmd | grep "[q]emu"`.
+- **Start the emulator with `setsid ... & disown`.** A foreground emulator dies with the tool call's
+  timeout, which looks exactly like a crash.
+- **The address is not stable, and that is normal.** Android connects from rotating resolvable private
+  addresses: 182 connections across sessions came from eight different addresses, none of them the
+  peripheral's advertised `B8:1F:5E:12:34:56`. The app tracks the device by its advertisement, so this
+  is not an error to fix; do not key anything on the peer address.
+- **The app caches the device object.** Changing the reported firmware or the GATT table while the app
+  is running may not be picked up; restart the app, and for type changes re-pair.
+- **`-gpu off` makes System UI ANR under Compose.** If "System UI isn't responding" appears, the
+  emulator is too slow rather than the app being broken; cold-boot with `-gpu off` and give it time.
+
+## Firmware and OTA (from the code, not yet exercised)
+
+The app downloads firmware images itself and pushes them to the device; the image never arrives over
+the air to a listener, but the writes to the device can be observed if the peripheral answers the OTA
+commands.
+
+- `com/apptionlabs/meater_app/versions`: `FirmwareVersion` holds a `Versions` object with one
+  `FirmwareInfo` (version, image) per product: `plus`, `se`, `plusV2`, `pro`, `duo`, `block`,
+  `blockV2`, `MK1`, `MK2`, `MG1`, `MG2`. The data comes from `live-version-check.json`
+  (`Config.VERSION_CHECK_ASSETS_FILENAME`, cached as `live-version-check.json.2`).
+- `u6/C5241G` (Plus, BLE) and `u6/C5258q`/`C5237C` (Block, over MEATER Link/UDP) take a
+  `firmwareUrl` plus `firmwareCRC` and stream the image to the device.
+- `x5/C5751Y` is the BLE OTA state machine: it writes 11-byte command frames (`y5/d`: status byte,
+  short, int, int) and image chunks to the **cook setup characteristic** (`caf28e64`), and reacts to
+  the status codes in `EnumC5894b` (`OTA_CMD_START`, `OTA_RESP_ADDRESS`, `OTA_RESP_CRC_PASS`,
+  `OTA_RESP_CRC_FAIL`, …). Only a CRC is checked — no signature check is visible in this path.
+
+Consequence: an OTA-capable emulated device could receive an image and save it, which is the cleanest
+way to obtain a real firmware image for inspection. Writing a modified image back to real hardware is
+a different question (unknown bootloader, unknown CRC scope, risk of bricking) and has not been tried.
+
+## Next steps when implementing
+
+1. Second probe and Block emulation (Block service `097F9DB4`, keep-alive `24B299D9`).
+2. Second-generation probe (`--probe-type 16`): 1/32 °C, V2 payload = five int16 internal sensors plus
+   an ambient int16, and the independent-ambient path that removes the +5 °C rule.
+3. Temperature log characteristic (`575d3bf1` read path) and cook history.
+4. An OTA responder to capture and replay firmware images.
+5. A timestamped peripheral log (connection times, subscriptions, writes) so reconnect behaviour can be
+   measured instead of eyeballed.

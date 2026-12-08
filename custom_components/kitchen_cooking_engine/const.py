@@ -1,7 +1,8 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.30 - MEATER Plus emulation works: the probe serves the Plus characteristics and pairs,
+Last Change: v0.10.9.31 - Emulator reference in docs/MEATER_BLE_EMULATOR.md: setup, GATT, encodings, gates, runbook.
+v0.10.9.30 - MEATER Plus emulation works: the probe serves the Plus characteristics and pairs,
 connects and cooks as a Plus.
 v0.10.9.29 - Type 128 (MEATER Plus) was tried and initially rejected: it expects Plus-only characteristics.
 v0.10.9.28 - Ambient is displayed: a plain PROBE type needs ambient at least 5 C above internal,

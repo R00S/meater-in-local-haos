@@ -1,5 +1,8 @@
 # MEATER Block / WiFi docks — can we read one locally?
 
+> Practical companion for the emulator (setup, GATT tables, payload encodings, app gates, runbook,
+> pitfalls and open questions): `docs/MEATER_BLE_EMULATOR.md`.
+
 > **Status: open, but the protocol is now known well enough to write a client.** Re-checked
 > 2026-12-08 against three real APKs recovered from APKMirror (2.11.0, 4.3.0, 5.1.0). Earlier
 > notes in this repo said the transport was missing from the decompile and that the LAN mode might
