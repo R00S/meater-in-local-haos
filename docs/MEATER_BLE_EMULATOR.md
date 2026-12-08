@@ -317,6 +317,13 @@ header opens an `extern "C"` block, which is illegal inside a function body), an
 exposes `esphome::set_mac_address()` from `esphome/core/helpers.h`, declared and available in any
 lambda. The address is derived from the chip's own last three bytes so two boards do not collide.
 
+There is an earlier, independent confirmation in this repo: the hand-written Bluedroid build in
+`halted-ble-server-dev/` advertised an Apption Labs address, the name `MEATER` and nine bytes of
+manufacturer data after the company id, and the app listed it. Its `FIX_NO_DEVICE_FOUND.md` records
+that a shorter payload was the "No Device Found" cause and `MAC_ADDRESS_INVESTIGATION.md` that an
+ESP32 OUI makes the entry greyed out — so the scan wants all three, and the presenter now sends all
+three.
+
 Both halves are recognisable in the boot log (`Advertising as B8:1F:5E:…`). The address costs the
 board its own Wi-Fi MAC, so Home Assistant sees a **new ESPHome device** on the first boot after it
 is added — the old device stays behind, and a DHCP reservation keyed on the MAC has to be renewed.
