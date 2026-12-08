@@ -534,6 +534,27 @@ internal, and both the Cooks card and the live cook screen then show **Ambient 6
 
 The probe payload is now `48 01 64 00 00 00 00 00`.
 
+### Announcing the probe as MEATER Plus (type 128) does not work
+
+`MEATERDeviceType` assigns `PLUS` the raw type byte `128` (`PLUS_SE` is `129`). Rerunning the probe
+with `--probe-type 128` and the ambient coefficients back at zero shows what that buys:
+
+- discovery and pairing are fine — the app's "Does your charger have a '+' sign?" question leads to
+  **MEATER Plus Found**, then **Congratulations. You're ready to go!** and a `MEATER Plus` entry under
+  MY PAIRED PROBES (`meater-emulator/plus-found-type-128.png`);
+- but it never connects. It stays **Disconnected** while reconnecting in a loop
+  (`meater-emulator/plus-disconnected-type-128.png`), and logcat shows the app throwing
+  `NullPointerException ... BluetoothGattCharacteristic.getProperties() on a null object reference` in
+  `MEATERBLEReadOperation` — the Plus path reads characteristics a bare probe does not have:
+  `22DB81C4-…` (Plus battery), `BB9B2404-…` (chip temperature), `E03C6CCC-…` (probe connection state),
+  `1CBFF55E-…` (probe info) and `370AABE7-…` (probe RSSI). A real Plus is a charger that relays to the
+  probe; announcing it as one promises a service we do not serve.
+
+It would not help with ambient either. `MEATERDeviceTypeHasIndependentAmbient` returns true only for
+`SECOND_GENERATION_PROBE` and its four block variants; `PLUS` is not among them. So the type-128 route
+buys no ambient and costs the connection, and type 0 with `ra` carrying the correction stays the
+working configuration.
+
 Also observed on this run: when the app reconnected with a cook it had kept, it wrote the cook setup
 itself — `caf28e64-…` received
 `0000000000000000080010001800220408001000421308f0ffffffffffffffff011000181e20002800610000000000000000800100980660`

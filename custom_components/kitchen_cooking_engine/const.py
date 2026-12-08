@@ -1,7 +1,8 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.28 - Ambient is displayed: a plain PROBE type needs ambient at least 5 C above internal,
+Last Change: v0.10.9.29 - Type 128 (MEATER Plus) was tried and rejected: it expects Plus-only characteristics.
+v0.10.9.28 - Ambient is displayed: a plain PROBE type needs ambient at least 5 C above internal,
 so ra carries the correction.
 v0.10.9.27 - The virtual probe carries a whole cook: Start Cook reaches Estimating Cook Time,
 and the log-mode write the app sends is accepted.
