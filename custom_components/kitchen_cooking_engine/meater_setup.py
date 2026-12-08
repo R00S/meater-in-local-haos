@@ -51,11 +51,18 @@ LABEL_BY_FAMILY: dict[str, str] = {
     FAMILY_UNKNOWN: "MEATER (model not reported)",
 }
 
-# Why a probe that was heard still cannot be written, as a translation key.
+# Why a probe that was heard still cannot be written, as a translation key. A probe whose
+# model was not advertised has no error: its address is certain, so the user picks the family.
 ERROR_KEY_BY_FAMILY: dict[str, str] = {
     FAMILY_BLOCK: "probe_is_block",
     FAMILY_DOCK: "probe_is_charger",
-    FAMILY_UNKNOWN: "probe_model_unknown",
+}
+
+# The families a heard address can be when the probe's name and service UUID never arrived,
+# which a Bluetooth proxy does by dropping the scan response. Order is what the picker shows.
+FAMILY_CHOICE_LABELS: dict[str, str] = {
+    FAMILY_PRO: LABEL_BY_FAMILY[FAMILY_PRO],
+    FAMILY_PLUS: LABEL_BY_FAMILY[FAMILY_PLUS],
 }
 
 MAC_RE = re.compile(r"^(?:[0-9A-Fa-f]{2}:){5}[0-9A-Fa-f]{2}$")
@@ -78,6 +85,11 @@ def classify_probe(
     The family decides both the secrets key and which YAML file reads the probe. A Block and
     a charger are heard too, and both are reported so the user is told why they cannot be
     used instead of silently getting nothing.
+
+    A probe advertises its name and service UUID in the scan response and the manufacturer
+    data in the primary packet. A proxy that drops the scan response leaves the address
+    certain and the family unstated; that is FAMILY_UNKNOWN, which `needs_family_choice`
+    resolves by asking the user rather than by refusing the probe.
     """
     services = {_normalise_uuid(uuid) for uuid in service_uuids or ()}
     manufacturer = {int(entry) for entry in manufacturer_ids or ()}
@@ -114,6 +126,7 @@ def merge_advertisement(
     service_uuids: Iterable[str] | None = None,
     manufacturer_ids: Iterable[int] | None = None,
     rssi: int | None = None,
+    service_data: Mapping[str, Any] | None = None,
 ) -> dict[str, Any]:
     """Fold one advertisement into the per-address picture of a probe.
 
@@ -135,6 +148,9 @@ def merge_advertisement(
     if name and not entry["name"]:
         entry["name"] = name
     entry["services"].update(_normalise_uuid(uuid) for uuid in service_uuids or ())
+    # A firmware that names its service in a service-data field rather than in the
+    # service-UUID list still says the same thing about the family.
+    entry["services"].update(_normalise_uuid(uuid) for uuid in service_data or ())
     entry["manufacturer_ids"].update(int(entry_id) for entry_id in manufacturer_ids or ())
     if rssi is not None:
         entry["rssi"] = rssi
@@ -169,10 +185,42 @@ def probe_option_label(probe: Mapping[str, Any]) -> str:
         reason = {
             FAMILY_BLOCK: "base station, not a probe",
             FAMILY_DOCK: "charger, cannot be connected to",
-            FAMILY_UNKNOWN: "model not visible yet",
+            FAMILY_UNKNOWN: "model not reported — you pick it on the next screen",
         }.get(probe["family"], "cannot be used")
         label += f" — {reason}"
     return label
+
+
+def needs_family_choice(probe: Mapping[str, Any]) -> bool:
+    """True when only the address was heard, so the user has to say which probe it is."""
+    return probe.get("family") == FAMILY_UNKNOWN
+
+
+def family_probe(
+    address: str,
+    family: str,
+    name: str | None = None,
+    rssi: int | None = None,
+) -> dict[str, Any]:
+    """Describe a probe by the family the user chose, not by what it advertised.
+
+    The address came from the probe itself, so the only missing piece was the scan response
+    that names the model. A family that cannot take an address (Block, charger) is refused.
+    """
+    secrets_key = SECRETS_KEY_BY_FAMILY.get(family)
+    if secrets_key is None:
+        raise ValueError(f"{family!r} is not a probe family that takes an address")
+    return {
+        "family": family,
+        "label": LABEL_BY_FAMILY[family],
+        "secrets_key": secrets_key,
+        "yaml_file": YAML_FILE_BY_FAMILY[family],
+        "usable": True,
+        "error_key": None,
+        "address": address.strip().upper(),
+        "name": name or "",
+        "rssi": rssi,
+    }
 
 
 def default_secrets_path(config_dir: str) -> str:

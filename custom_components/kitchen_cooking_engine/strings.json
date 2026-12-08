@@ -37,7 +37,21 @@
           "secrets_path": "ESPHome secrets.yaml"
         },
         "data_description": {
-          "probe_address": "The probe is heard over Bluetooth without being connected. A charger or a Block is listed too, but cannot be used — it will say why.",
+          "probe_address": "The probe is heard over Bluetooth without being connected. A charger or a Block is listed too, but cannot be used — it will say why. If a probe's model did not come through, you pick it on the next screen.",
+          "write_secrets": "Writes meater_mac_address or meater_pro_mac_address into the file the ESPHome build reads. The previous file is kept as secrets.yaml.bak.",
+          "secrets_path": "Only change this if your ESPHome add-on keeps its configuration somewhere other than /config/esphome."
+        }
+      },
+      "meater_probe_family": {
+        "title": "Which MEATER is it?",
+        "description": "The probe at {address} ({rssi}) was heard, but its name and service never arrived — a Bluetooth proxy often drops the scan response that carries them. Which probe is this?",
+        "data": {
+          "probe_family": "Probe model",
+          "write_secrets": "Write the address to secrets.yaml",
+          "secrets_path": "ESPHome secrets.yaml"
+        },
+        "data_description": {
+          "probe_family": "MEATER / MEATER+ is read by meater.yaml; MEATER Pro / MEATER 2 Plus is read by meater-pro.yaml. The address came from the probe itself, so only the model is a choice.",
           "write_secrets": "Writes meater_mac_address or meater_pro_mac_address into the file the ESPHome build reads. The previous file is kept as secrets.yaml.bak.",
           "secrets_path": "Only change this if your ESPHome add-on keeps its configuration somewhere other than /config/esphome."
         }
@@ -52,7 +66,6 @@
       "no_probes_found": "That probe was not heard. Try again with the probe out of its charger.",
       "probe_is_charger": "That is the MEATER charger. It answers a connection with an error; pick the probe itself.",
       "probe_is_block": "That is the MEATER Block base station. Its probes advertise separately — pick one of those.",
-      "probe_model_unknown": "The probe was heard but its model is not visible yet. Try again, or copy the address from the log.",
       "secrets_write_failed": "The address could not be written to secrets.yaml. Check the path and its permissions.",
       "unknown": "An unexpected error occurred.",
       "no_features_selected": "Please select at least one feature for your custom appliance."

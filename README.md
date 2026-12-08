@@ -693,6 +693,12 @@ The data structure is informed by the MEATER app's organization (for comprehensi
    > hears BLE yet? Flash [`meater-find.yaml`](meater-find.yaml) once: it starts a Bluetooth proxy
    > and prints every MEATER address it hears.
    >
+   > **Model not reported?** A probe puts its name and service UUID in the scan response, and a
+   > Bluetooth proxy sometimes drops that packet while still forwarding the primary one that
+   > carries the address. The probe is then listed as *model not reported* — its address is
+   > already right, so the next screen asks which probe it is and writes the matching key.
+   > Emkraan's MEATER integration documents the same behaviour, notably for the Pro / 2 Plus.
+   >
    > **MEATER Pro / MEATER 2 Plus?** Flash `meater-pro.yaml` instead, and put that probe's MAC in
    > `secrets.yaml` as `meater_pro_mac_address`. One firmware reads one probe family: ESPHome
    > binds every BLE sensor to a single service UUID, and the Pro's 12-byte payload lives on a

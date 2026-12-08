@@ -55,13 +55,16 @@ class ClassifyProbeTest(unittest.TestCase):
         self.assertFalse(probe["usable"])
         self.assertIsNone(probe["secrets_key"])
 
-    def test_apption_labs_id_alone_means_the_model_is_not_visible_yet(self):
+    def test_apption_labs_id_alone_asks_for_the_model_instead_of_refusing(self):
+        # A proxy that drops the scan response leaves only the manufacturer data, which is
+        # exactly the situation the address is still right for.
         probe = meater_setup.classify_probe(
             "", manufacturer_ids=[meater_setup.APPTION_LABS_MANUFACTURER_ID]
         )
         self.assertEqual(probe["family"], meater_setup.FAMILY_UNKNOWN)
         self.assertFalse(probe["usable"])
-        self.assertEqual(probe["error_key"], "probe_model_unknown")
+        self.assertIsNone(probe["error_key"])
+        self.assertTrue(meater_setup.needs_family_choice(probe))
 
     def test_someone_elses_advertisement_is_ignored(self):
         self.assertIsNone(meater_setup.classify_probe("Aranet4", ["f0cd1400-95da-4f4b-8b2a-8a4d0d1a1f0e"]))
@@ -102,6 +105,56 @@ class DescribeProbesTest(unittest.TestCase):
         label = meater_setup.probe_option_label(probe)
         self.assertIn("AA:BB:CC:DD:EE:04", label)
         self.assertIn("charger", label)
+
+
+class FamilyChoiceTest(unittest.TestCase):
+    def test_the_chosen_family_supplies_the_key_and_the_file(self):
+        probe = meater_setup.family_probe(
+            "aa:bb:cc:dd:ee:0f", meater_setup.FAMILY_PRO, "MEATER", -78
+        )
+
+        self.assertEqual(probe["address"], "AA:BB:CC:DD:EE:0F")
+        self.assertEqual(probe["secrets_key"], "meater_pro_mac_address")
+        self.assertEqual(probe["yaml_file"], "meater-pro.yaml")
+        self.assertTrue(probe["usable"])
+
+    def test_the_picker_offers_only_families_that_take_an_address(self):
+        self.assertEqual(
+            set(meater_setup.FAMILY_CHOICE_LABELS),
+            {meater_setup.FAMILY_PLUS, meater_setup.FAMILY_PRO},
+        )
+        with self.assertRaises(ValueError):
+            meater_setup.family_probe("AA:BB:CC:DD:EE:0F", meater_setup.FAMILY_DOCK)
+        with self.assertRaises(ValueError):
+            meater_setup.family_probe("AA:BB:CC:DD:EE:0F", meater_setup.FAMILY_UNKNOWN)
+
+    def test_a_service_data_field_counts_as_the_advertised_service(self):
+        heard: dict = {}
+        meater_setup.merge_advertisement(
+            heard,
+            "AA:BB:CC:DD:EE:10",
+            "MEATER",
+            [],
+            [],
+            -60,
+            {meater_setup.MEATER_PLUS_SERVICE: b"\x01"},
+        )
+
+        probes = meater_setup.describe_probes(heard)
+
+        self.assertEqual(probes[0]["family"], meater_setup.FAMILY_PLUS)
+
+    def test_an_unknown_model_says_the_user_picks_it(self):
+        probe = meater_setup.classify_probe(
+            "", manufacturer_ids=[meater_setup.APPTION_LABS_MANUFACTURER_ID]
+        )
+        probe["address"] = "B8:1F:5E:44:EC:8D"
+        probe["rssi"] = -78
+
+        label = meater_setup.probe_option_label(probe)
+
+        self.assertIn("B8:1F:5E:44:EC:8D", label)
+        self.assertIn("pick", label)
 
 
 class UpdateSecretsTextTest(unittest.TestCase):

@@ -53,10 +53,13 @@ CONF_MULTIFRY_BOWL_TYPE = "bowl_type"
 # MEATER probe setup: hear the probe's advertisements, then write its address where the
 # ESPHome build reads it (meater_setup.py does the work, Bluetooth does the hearing).
 CONF_PROBE_ADDRESS = "probe_address"
+CONF_PROBE_FAMILY = "probe_family"
 CONF_WRITE_SECRETS = "write_secrets"
 CONF_SECRETS_PATH = "secrets_path"
 PROBE_SKIP = "__skip__"
-PROBE_LISTEN_SECONDS = 8
+# A probe's name and service arrive in the scan response, which a proxy forwards only some of
+# the time; a few more seconds is what turns "model not reported" into a classified probe.
+PROBE_LISTEN_SECONDS = 12
 
 # Custom appliance feature configuration
 CONF_FEATURES = "features"  # New: stores {"feature_name": "standard"|"modified"|"special"}
@@ -241,6 +244,8 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         self._selected_appliance_type: str | None = None
         self._config_data: dict[str, Any] = {}
         self._probes: list[dict[str, Any]] | None = None
+        self._pending_probe: dict[str, Any] | None = None
+        self._pending_input: dict[str, Any] = {}
         self._listen_note: str = ""
         self._secrets_result: dict[str, Any] | None = None
         self._probe_summary: str = ""
@@ -313,38 +318,27 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                 )
             elif probe is None:
                 errors[CONF_PROBE_ADDRESS] = "no_probes_found"
+            elif meater_setup.needs_family_choice(probe):
+                # The address is certain and only the scan response that names the model was
+                # dropped. Refusing here would leave the user with a probe whose address is
+                # right in front of them, so ask which probe it is instead.
+                self._pending_probe = probe
+                self._pending_input = dict(user_input)
+                return await self.async_step_meater_probe_family()
             elif not probe["usable"]:
                 errors[CONF_PROBE_ADDRESS] = probe["error_key"]
-            elif user_input.get(CONF_WRITE_SECRETS, True):
-                path = (
-                    user_input.get(CONF_SECRETS_PATH) or ""
-                ).strip() or meater_setup.default_secrets_path(self.hass.config.config_dir)
-                try:
-                    self._secrets_result = await self.hass.async_add_executor_job(
-                        meater_setup.write_secrets_file,
-                        path,
-                        probe["secrets_key"],
-                        probe["address"],
-                    )
-                except (OSError, ValueError) as err:
-                    _LOGGER.warning(
-                        "Could not write %s to %s: %s", probe["secrets_key"], path, err
-                    )
-                    errors[CONF_SECRETS_PATH] = "secrets_write_failed"
-                else:
-                    self._probe_summary = self._summarise_probe(probe, written=True)
             else:
-                self._probe_summary = self._summarise_probe(probe, written=False)
-
-            if not errors:
-                return await self.async_step_meater_probe_done()
+                errors.update(await self._async_write_probe_address(probe, user_input))
+                if not errors:
+                    return await self.async_step_meater_probe_done()
 
         options = {PROBE_SKIP: "Not now — continue without the address"}
         for probe in self._probes or []:
             options[probe["address"]] = meater_setup.probe_option_label(probe)
+        described = self._probes or []
         default_address = next(
-            (probe["address"] for probe in self._probes or [] if probe["usable"]),
-            PROBE_SKIP,
+            (probe["address"] for probe in described if probe["usable"]),
+            described[0]["address"] if described else PROBE_SKIP,
         )
 
         return self.async_show_form(
@@ -365,6 +359,94 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                 "reason": self._listen_note,
             },
         )
+
+    async def async_step_meater_probe_family(
+        self, user_input: dict[str, Any] | None = None
+    ) -> config_entries.ConfigFlowResult:
+        """Ask which probe a heard address is when its model was never advertised.
+
+        A probe announces its name and service UUID in the scan response and its manufacturer
+        data in the primary packet. A Bluetooth proxy forwards the second and can drop the
+        first, which leaves the address known and the model unknown — the one case where a
+        single question is better than a refusal.
+        """
+        errors: dict[str, str] = {}
+        probe = self._pending_probe
+        if probe is None:
+            return await self.async_step_meater_probe()
+
+        chosen_input = {**(self._pending_input or {}), **(user_input or {})}
+        if user_input is not None:
+            try:
+                chosen = meater_setup.family_probe(
+                    probe["address"],
+                    user_input.get(CONF_PROBE_FAMILY, ""),
+                    probe.get("name"),
+                    probe.get("rssi"),
+                )
+            except ValueError:
+                errors[CONF_PROBE_FAMILY] = "unknown"
+            else:
+                errors.update(await self._async_write_probe_address(chosen, chosen_input))
+                if not errors:
+                    self._pending_probe = None
+                    self._pending_input = {}
+                    return await self.async_step_meater_probe_done()
+
+        return self.async_show_form(
+            step_id="meater_probe_family",
+            data_schema=vol.Schema(
+                {
+                    vol.Required(
+                        CONF_PROBE_FAMILY, default=meater_setup.FAMILY_PRO
+                    ): vol.In(meater_setup.FAMILY_CHOICE_LABELS),
+                    vol.Optional(
+                        CONF_WRITE_SECRETS,
+                        default=chosen_input.get(CONF_WRITE_SECRETS, True),
+                    ): bool,
+                    vol.Optional(
+                        CONF_SECRETS_PATH,
+                        default=chosen_input.get(CONF_SECRETS_PATH)
+                        or meater_setup.default_secrets_path(self.hass.config.config_dir),
+                    ): str,
+                }
+            ),
+            errors=errors,
+            description_placeholders={
+                "address": probe["address"],
+                "rssi": (
+                    f"{probe['rssi']} dBm"
+                    if probe.get("rssi") is not None
+                    else "signal not reported"
+                ),
+            },
+        )
+
+    async def _async_write_probe_address(
+        self, probe: dict[str, Any], user_input: dict[str, Any]
+    ) -> dict[str, str]:
+        """Put the chosen address where the ESPHome build reads it, or say why not."""
+        if not user_input.get(CONF_WRITE_SECRETS, True):
+            self._probe_summary = self._summarise_probe(probe, written=False)
+            return {}
+
+        path = (user_input.get(CONF_SECRETS_PATH) or "").strip() or (
+            meater_setup.default_secrets_path(self.hass.config.config_dir)
+        )
+        try:
+            self._secrets_result = await self.hass.async_add_executor_job(
+                meater_setup.write_secrets_file,
+                path,
+                probe["secrets_key"],
+                probe["address"],
+            )
+        except (OSError, ValueError) as err:
+            _LOGGER.warning(
+                "Could not write %s to %s: %s", probe["secrets_key"], path, err
+            )
+            return {CONF_SECRETS_PATH: "secrets_write_failed"}
+        self._probe_summary = self._summarise_probe(probe, written=True)
+        return {}
 
     async def async_step_meater_probe_done(
         self, user_input: dict[str, Any] | None = None
@@ -403,6 +485,7 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                 [str(uuid) for uuid in service_info.service_uuids or ()],
                 [int(company) for company in (service_info.manufacturer_data or {})],
                 service_info.rssi,
+                list(service_info.service_data or {}),
             )
 
         matcher = bluetooth.BluetoothCallbackMatcher(
