@@ -1,7 +1,9 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.18 - MEATER Link's version gate (identifier 21578, major 17, minor 4) and the
+Last Change: v0.10.9.19 - scripts/meater_probe_sim.py sends a ProbeTestMessage to the app on UDP 7887,
+so a simulated probe can be shown in the official app without any hardware.
+v0.10.9.18 - MEATER Link's version gate (identifier 21578, major 17, minor 4) and the
 probe-injection message on UDP 7887 are known, so a fake probe can be fed to the official app
 without any hardware.
 v0.10.9.17 - The full BLE UUID map, the MEATER Link field tables and the probe-simulator
@@ -224,7 +226,7 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.10.9.18"
+__version__ = "0.10.9.19"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"

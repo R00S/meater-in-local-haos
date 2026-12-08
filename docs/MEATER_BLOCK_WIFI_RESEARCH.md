@@ -282,3 +282,39 @@ whatever consumes it was not found in this pass.
 
 Whether a block answers an unknown `deviceID`; the numeric scale of `CookStatus` and
 `ProbeTestMessage` temperatures; datagrams over 1500 bytes; and what consumes `SimulatedProbeMessage`.
+
+## Trying it: feed the app a fake probe
+
+`scripts/meater_probe_sim.py` sends the datagram described above. Pure standard library, no
+protobuf dependency, no hardware.
+
+    # see the bytes without sending anything
+    python3 scripts/meater_probe_sim.py --host 192.168.1.50 --internal 205 --ambient 250 --dry-run
+
+    # one datagram to a phone
+    python3 scripts/meater_probe_sim.py --host 192.168.1.50 --internal 205 --ambient 250
+
+    # keep it alive, values in tenths of a degree
+    python3 scripts/meater_probe_sim.py --host 192.168.1.50 --internal 20.5 --ambient 25 --scale 10 --count 0
+
+    # every phone on the LAN
+    python3 scripts/meater_probe_sim.py --host 255.255.255.255 --count 0
+
+Run it from any machine that can reach the phone: a laptop on the same WiFi, or the Home Assistant
+host. The phone must have the MEATER app running, because the listener belongs to `MeaterLinkService`.
+
+What to watch for, in order:
+
+1. Does a probe appear at all? If not, the datagram never reached the app (phone firewall, wrong
+   interface, or the service is not running) — try broadcast and a different sender.
+2. Does it show the temperatures? That answers the scale question: send `--internal 205` and read what
+   the app prints. 205 could be 20.5 °C (tenths) or something else; `--scale` exists so the same test
+   can be repeated with 1, 10, 16 and 32 without editing the script.
+3. Does it stay? If the probe disappears, the app probably wants periodic updates; `--count 0` covers
+   that, and the interval can be lowered.
+4. Do several serials coexist? Run the script twice with different `--serial` and `--probe-id`; the app
+   models a limited number of probes, and which ones it accepts is not known here.
+
+If a probe does appear, KCE can mirror any probe it knows about into the official app: the values are
+whatever we send, so a probe read over BLE, a simulated cook, or a test fixture all look the same to
+the app. That is a one-way display channel, not a replacement for the integration.
