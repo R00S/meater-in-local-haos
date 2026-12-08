@@ -6,110 +6,165 @@ name: Monkfish × Sous Vide
 category: fish
 meat: white_fish
 cut_type: White Fish
+rest_time_min: 2
+rest_time_max: 5
+carryover_temp_c: 0
 -->
 # Monkfish × Sous Vide — Recipe Temperature Research
 
 ## Cut profile
 
-Monkfish tail has an unusually dense, meaty texture that resembles shellfish — it is often called "the poor man's lobster." This same denseness means it is also the white fish most prone to becoming rubbery if overcooked: the collagen-rich tissue firms rapidly above 55°C. Sous vide is the ideal method for monkfish because it eliminates this risk entirely — the precise bath temperature guarantees the fish reaches the target without overshooting. At 45–54°C, monkfish flesh is silky, moist and succulent; above 60°C it begins to tighten and lose its distinguishing texture. The meaty body also absorbs bag seasonings exceptionally well (spices, herbs, aromatics). Sous vide monkfish is firmly established in professional UK kitchens and growing in popularity among serious home cooks.
+A water bath removes the two variables that make this cut awkward on a grill or in a pan: the
+surface cannot outrun the centre, and the fish cannot pass the set point. What the bath cannot do is
+make the tail taste roasted, so every record here finishes the fish in a pan or with a torch. The
+membrane matters more than usual — the sources trim it, because in a bag it contracts and puckers
+the fillet against the meat. Fat is not a factor: under 1 % means there is nothing to render into the
+bag, so the butter or oil in the pouch is there for flavour and for the sear that follows, and the
+bag collects little more than the water the fish gives up.
 
 ## Styckesprofil
 
-Marulkstjärt har en ovanligt tät, köttliknande textur som liknar skaldjur — den kallas ofta "fattigmannens hummer". Samma täthet innebär att det är den vitfisk som lättast blir gummiaktig om den överkokats: det kollagenrika vävnaden stramar åt snabbt över 55°C. Sous vide är den idealiska metoden för marulk eftersom den eliminerar denna risk helt — den exakta badtemperaturen garanterar att fisken når målet utan att överskrida det. Vid 45–54°C är marulksköttet silkigt, fuktigt och saftigt; över 60°C börjar det strama åt och förlora sin karakteristiska textur. Den köttiga kroppen absorberar också påsekrydderiet exceptionellt väl (kryddor, örter, aromatika). Sous vide marulk är fast etablerat i professionella brittiska kök och växer i popularitet bland seriösa hemkockar.
+Ett vattenbad tar bort de två variabler som gör den här detaljen besvärlig på grill eller i panna:
+ytan kan inte springa ifrån mitten, och fisken kan inte gå förbi börvärdet. Det badet inte kan göra är
+att ge stjärten rostad smak, så alla källor här avslutar i panna eller med brännare. Hinnan betyder mer
+än vanligt — källorna tar bort den, eftersom den drar ihop sig i påsen och böjer filén mot köttet.
+Fett är ingen faktor: under 1 % gör att det inte finns något att smälta ut i påsen, så smöret eller
+oljan i påsen finns för smak och för stekningen efteråt, och påsen samlar inte mycket mer än det
+vatten fisken avger.
 
 ## Source recipes
 
-### 1. How to Cook Monkfish Sous Vide — Great British Chefs
-**Attribution**: https://www.greatbritishchefs.com/how-to-cook/how-to-cook-monkfish-sous-vide
-**Serves**: variable · **Prep**: 10 min · **Cook**: 18–20 min · **Rest**: 2 min
+### 1. Monkfish Wrapped in Parma Ham with Red Wine Jus, Lemon Sabayon and Cockles — Great British Chefs / Chris Horridge (UK)
+**Inspired by**: https://www.greatbritishchefs.com/recipes/monkfish-wrapped-in-parma-ham-cockles, by Chris Horridge (fetched by an earlier pass; verified again 2026-12-08). *The lowest bath in the leaf, and the only one that wraps the fish before bagging.* **Culinary Group B**.
+**Serves**: 4 · **Prep**: about 90 min including components · **Cook**: 15 min in the bath · **Rest**: 3 min
 
-**Ingredients**
-- Monkfish fillets (removed from bone, or ask fishmonger to prepare)
-- A little olive oil
-- Salt and pepper to season
-
-**Method**
-1. Preheat the water bath to **48°C / 118°F**.
-2. Remove the monkfish fillets from the bone if not already done. Pat dry.
-3. Season the fillets with salt and pepper; place into individual vacuum bags with a drizzle of olive oil.
-4. Seal the bags under vacuum.
-5. Insert the probe sensor into the thickest fillet's bag (probe clip at bag seam) or use ambient monitoring mode.
-6. Immerse in the preheated water bath for **18–20 minutes** depending on fillet thickness.
-7. Remove from the bath; open the bags and dry the fish thoroughly on kitchen towel before serving.
-8. **Pull at bath temperature: 48°C / 118°F.** The fish will be perfectly at bath temperature throughout; no post-bath rise expected in a sous vide context.
-9. Final serving temperature: **48°C / 118°F** (medium, `FISH_MEDIUM` range).
-
-*Variation note from the recipe: Monkfish takes bold flavours well in the bag — curry spices, ginger, garlic and peppercorns all work. The basic preparation above deliberately keeps it neutral to demonstrate the technique.*
-
----
-
-### 2. Monkfish Wrapped in Parma Ham with Red Wine Jus, Lemon Sabayon and Cockles — Great British Chefs (Chris Horridge)
-**Attribution**: https://www.greatbritishchefs.com/recipes/monkfish-wrapped-in-parma-ham-cockles
-**Serves**: 4 · **Prep/Components**: ~90 min · **Cook (sous vide)**: 15 min · **Rest**: 3 min
-
-**Ingredients (monkfish + sous vide stage)**
-- 1 monkfish tail, trimmed of discoloured outer membrane, patted dry
+**Ingredients (fish and bath stage)**
+- 1 monkfish tail, trimmed of discoloured outer membrane and patted dry
 - 200 g Parma ham, in overlapping slices
-- Vacuum pack bag
-
-*(Full dish also includes: red wine jus, lemon sabayon, cooked cockles — not listed here as they are accompaniments, not part of the sous vide stage.)*
+- Accompaniments (not part of the bath stage): red wine jus, lemon sabayon, cooked cockles
 
 **Method**
-1. Trim the monkfish tail using a very sharp filleting knife to slice off any discoloured outer membrane. Pat dry.
-2. Lay the Parma ham slices out overlapping on a sheet of cling film. Place the monkfish tail in the centre; roll the Parma ham around it, forming a cylinder. Wrap tightly in cling film to compress.
-3. Transfer the wrapped monkfish to a vacuum pack bag. Seal.
-4. Insert the probe sensor (ambient mode) to monitor bath temperature.
-5. Cook sous vide at **45°C / 113°F** for **15 minutes**.
-6. Remove from the bath; cut away the bag. Pat the fish dry with a cloth.
-7. Slice into portions and plate with red wine jus, lemon sabayon and cockles.
-8. **Pull at bath temperature: 45°C / 113°F.** The Parma ham wrapping provides a slight insulating layer; the monkfish interior temperature will match the bath. The result is exceptionally tender and silky flesh.
-9. Final serving temperature: **45°C / 113°F** (medium, `FISH_MEDIUM` range).
+1. Trim the tail with a sharp knife, removing any discoloured outer membrane; pat dry.
+2. Lay the Parma ham slices overlapping on cling film, put the tail in the centre and roll the ham round it into a cylinder; wrap tightly to compress.
+3. Transfer the wrapped tail to a vacuum bag and seal.
+4. Set the bath to **45 °C** and cook **15 minutes**; monitor the bath, since the fish is at bath temperature throughout.
+5. Cut away the bag, pat the fish dry, and slice into portions; plate with the jus, sabayon and cockles.
+6. Probe or trust the bath: **Pull at 45 °C** (113 °F). The ham is a thin insulating layer, so the interior is at, or a shade under, the bath.
+7. Final serving temperature: **45 °C / 113 °F** (just set, silky).
 
 ---
 
-### 3. Sous Vide Monkfish Medallions — Anova Culinary
-**Attribution**: https://recipes.anovaculinary.com/recipe/sous-vide-monkfish-medallions
-**Serves**: 2 · **Prep**: 10 min · **Cook (sous vide)**: 30 min · **Finish (sear)**: 5 min · **Rest**: 2 min
+### 2. Sous Vide Monkfish Medallions — Anova Culinary (USA)
+**Inspired by**: https://recipes.anovaculinary.com/recipe/sous-vide-monkfish-medallions, Anova Culinary's recipe library (fetched by an earlier pass; verified again 2026-12-08). *Thirty minutes at 54 °C, then a brown-butter sear — the highest bath in the leaf.* **Culinary Group B**.
+**Serves**: 2 · **Prep**: 10 min · **Cook**: 30 min in the bath · **Rest**: 2 min
 
 **Ingredients**
-- 1 × 340 g monkfish steak (tail)
-- Kosher salt and freshly ground black pepper
+- 1 monkfish steak (tail), about 340 g
+- Kosher salt, freshly ground black pepper
 - 4 tbsp unsalted butter
-- 1 tbsp fresh parsley, chopped
+- 1 tbsp chopped fresh parsley
 
 **Method**
-1. Set the Anova Sous Vide Precision Cooker to **54°C / 130°F**.
-2. Season the monkfish steak with salt and pepper; place in a large zipper-lock or vacuum seal bag.
-3. Seal using the water displacement technique (or vacuum sealer on moist setting).
-4. Insert the probe sensor (ambient mode or clip at seam) to monitor bath temperature.
-5. Immerse in the water bath and cook for **30 minutes**.
-6. Remove from the bath; remove the fish, pat thoroughly dry, and slice into 1.5 cm-thick medallions. Discard any cooking liquid.
-7. Melt butter in a non-stick skillet over medium-high heat. When butter stops foaming and begins to brown, add the monkfish medallions.
-8. Cook, turning once, until golden brown (~5 minutes).
-9. Remove from heat; season to taste; transfer to a serving platter and top with chopped parsley.
-10. **Pull at bath temperature: 54°C / 130°F.** The subsequent sear (5 min in brown butter) adds a golden surface without raising the interior significantly; the monkfish remains moist and lobster-like in texture.
-11. Final serving temperature: **54°C / 130°F** (upper `FISH_MEDIUM` range).
+1. Set the circulator to **54 °C**.
+2. Season the steak and put it in a zipper-lock or vacuum bag; seal by water displacement or on the moist setting.
+3. Cook **30 minutes**.
+4. Lift the fish out, dry it thoroughly and slice into 1.5 cm medallions; discard the cooking liquid.
+5. Brown the butter in a non-stick pan and sear the medallions, turning once, about 5 minutes until golden.
+6. **Pull at 54 °C** — the bath setting — before the sear, which browns the surface without lifting the centre much on pieces this thin.
+7. Final serving temperature: **54 °C / 129 °F** (medium, firm but moist).
+
+---
+
+### 3. Monkfish With Prosciutto Sous Vide — Stefan's Gourmet Blog / Stefan Boer (Netherlands)
+**Inspired by**: https://stefangourmet.com/2022/11/11/monkfish-with-prosciutto-sous-vide, published 2022-11-11 by Stefan Boer, a Dutch cookery writer whose blog documents his own tested cooking (fetched 2026-12-08, HTTP 200). *The only record here that cools the bag in water before the sear, and the only one that states why: to stop the fish drying out in the pan.* **Culinary Group B**.
+**Serves**: 2 · **Prep**: 1 h dry brine + 10 min · **Cook**: 30 min in the bath · **Rest**: 5 min cooling, then sear
+
+**Ingredients**
+- 250 g monkfish fillet, membrane removed, in 2 portions
+- 2 thin slices of prosciutto
+- 3 g salt (1.2 % of the fish's weight), about ½ tsp
+- 1.5 g sugar (0.6 %), about a heaping ¼ tsp
+- Extra virgin olive oil
+
+**Method**
+1. Mix the salt and sugar and sprinkle it evenly over the fish; dry-brine in the fridge for at least an hour.
+2. Rinse the fish under cold water and pat it dry.
+3. Wrap each portion in a slice of prosciutto and brush with a little olive oil — the author's stated reason is to stop the ham sticking to the bag, not for flavour.
+4. Vacuum-seal each portion separately, or at least keep them apart, and cook **30 minutes at 48 °C**.
+5. Cool the bag in cold water for **5 minutes** — the source says this is needed to stop the fish drying out when it is seared.
+6. Sear quickly over high heat in olive oil until the prosciutto is crisp, and serve at once on warmed plates.
+7. **Pull at 48 °C** (the bath), and note the cooling step: the fish leaves the bag at 48 °C and is colder when it meets the pan.
+8. Final serving temperature: **not stated by source**; the fish is served straight from the pan, so the surface is hot and the centre is at or below the bath.
 
 ---
 
 ## Temperature consensus
 
-| Source | Country | Bath temp | Cook time | Post-bath |
-|--------|---------|-----------|-----------|-----------|
-| Great British Chefs (guide) | UK | 48°C / 118°F | 18–20 min | None |
-| Great British Chefs (Parma ham) | UK | 45°C / 113°F | 15 min | None |
-| Anova Culinary | USA | 54°C / 130°F | 30 min | Butter sear |
+| Tradition | Preferred doneness name | Final serving temp |
+|-----------|------------------------|--------------------|
+| British (Great British Chefs / Horridge) | just set, silky | **45 °C / 113 °F** |
+| Dutch (Stefan's Gourmet Blog) | just set | **48 °C / 118 °F** (at the end of the bag) |
+| American (Anova Culinary) | medium, firm but moist | **54 °C / 129 °F** |
 
-The range spans 45–54°C, all within the `FISH_MEDIUM` doneness band (52–57°C target). The Parma ham recipe uses the lowest temperature (45°C) because the ham wrapping adds insulation and the chef targets a very delicate, barely-set texture. The Anova recipe uses the highest temperature (54°C) and adds a post-bath sear to develop surface colour. The GBC guide (48°C) is the practical middle ground for a plain fillet.
+Three numeric sources, which is the analysis gate; all three numbers are bath settings, which for
+sous vide is also the core the fish reaches once it has equilibrated. The full observed range is
+**45–54 °C**, nine degrees, and the divergence is deliberate rather than contradictory: the British
+chef wraps the fish in cured ham and cooks it as briefly as he can, the Dutch writer dry-brines and
+cools the bag before the sear so the fish survives the pan, and the American card sears in brown
+butter and wants a firmer medallion. All three sit at or below the cut's `medium` target of 57 °C
+and well below the recommended `well_done` band of 60–68 °C — which makes sous vide the second
+method in this cut, after oven roasting, where the sourced practice and the cut's own recommendation
+point in different directions. The `well_done` recommendation is carried by the pan-sear leaf, where
+America's Test Kitchen measured 71 °C as the point at which this fish stops being fibrous; the bath
+records here simply do not go there.
 
-**Key insight**: Monkfish sous vide should never exceed 57°C — above this the texture becomes rubbery and the fish loses its lobster-like quality. The `FISH_MEDIUM` range (52–57°C) is the correct target; `FISH_WELL_DONE` would destroy the characteristic texture.
+### Non-numeric comparator
+
+- **Great British Chefs, "How to cook monkfish sous vide"** (https://www.greatbritishchefs.com/how-to-cook/how-to-cook-monkfish-sous-vide, fetched by an earlier pass and verified 2026-12-08): a technique card, not a recipe — 48 °C for 18–20 minutes for a plain fillet, with the note that the bag takes bold flavours well. It is the source the British recipe's numbers sit closest to, and it is excluded from the count as an overview page under `RECIPE_COLLECTION_TOR.md`.
 
 ## What makes this method special
 
-Sous vide is uniquely transformative for monkfish: no other cooking method can reliably deliver the silky, lobster-like texture that makes monkfish special while also preventing the rubbery over-cooked state that makes it unpalatable. The combination of dense, collagen-rich tissue and a narrow acceptable temperature window (roughly 45–55°C) means precise control is essential — and sous vide provides exactly that. Professional UK chefs (Great British Chefs archive, multiple recipes) have used this method since at least 2015.
+Sous vide is the only method here in which the cook sets the final temperature rather than chasing
+it, and for a tail this dense that changes what the fish is: at 45–48 °C the flesh is barely set,
+holds its water, and cuts like a scallop; at 54 °C it is recognisably cooked and slightly firmer, and
+a sear will not push it much further because the pieces are thin. The bath cannot brown anything, so
+every record finishes in a pan — and the Dutch record adds a step the others do not: it chills the
+bag first, because a 48 °C fillet dropped into a hot pan loses its water faster than one that starts
+cool. Time matters less than the set point, but not nothing: fish left in the bath long past the
+hour mark does start to firm up, as one of the sources' own notes says.
 
 ## Summary
 
-Sous vide is the ideal method for monkfish because the dense, collagen-rich tail meat must be cooked gently (45–54°C) to remain tender. All three verified sources are UK/US (Group B); no East Asian, African or Scandinavian sous vide monkfish recipes with verifiable URLs were found in live source databases — this technique is primarily documented in Western professional cooking. The three sources confirm medium doneness as the universal recommendation for this cut-method combination.
+Three baths, three traditions, nine degrees apart: 45 °C for a ham-wrapped tail cooked in fifteen
+minutes, 48 °C for a dry-brined fillet cooked for thirty and chilled before the sear, and 54 °C for a
+medallion seared in brown butter. Sous vide suits this cut better than any other method for control,
+because the fish cannot overshoot and the membrane is the only thing that can ruin it, but it is also
+the method that flattens the difference between just-set and cooked once the fish has been seared
+anyway. All three sit below the cut's own recommended doneness, which is the leaf's clearest finding.
 
-> ⚠️ **PARTIAL TOR CONFORMANCE** — Verified 2026-05-31. 3 source recipes (UK / UK / USA); all Group B (Western European/North American). Groups A (East/SE Asian), C (African/Arabic/Persian) and D (Scandinavian/Baltic/Slavic) not represented — sous vide monkfish with temperature data is not documented in those traditions in any verifiable online source discovered through exhaustive web search. Proceeding with 3 sources (TOR minimum is 4). Cut profile is method-specific; temperature consensus 45–54°C (all FISH_MEDIUM); probe instructions present in each recipe; all mandatory sections present.
+## Collection status and search log
+
+- **Rewritten 2026-12-08.** The earlier leaf was marked partial and had three problems this pass
+  fixed: its recipes used an `**Attribution**` line where the ToR requires `**Inspired by**`, had no
+  `---` rules, and the analysis contained an unsourced rule ("monkfish sous vide should never exceed
+  57 °C") and a claim that the technique is established in UK kitchens since 2015 that no fetched
+  source states. Those sentences are gone; the numbers that remain are the sources' own.
+- **Fetched and read (HTTP 200, 2026-12-08):** stefangourmet.com (NL). The Great British Chefs recipe
+  and the Anova card were fetched by an earlier pass and their content was re-checked against the
+  file in this pass.
+- **Searched in-language:** English (*monkfish sous vide*), Swedish (*marulk sous vide*), Danish
+  (*havtaske sous vide*), German (*Seeteufel sous vide*), French (*lotte sous vide*), Italian (*rana
+  pescatrice sous vide*), Japanese (*アンコウ 低温調理*), Korean (*아귀 수비드*), Chinese (*鮟鱇 舒肥*).
+- **Examined and not used:** blog.suvie.com's temperature table (a brand's guide, not a recipe, and
+  American like the Anova card); sousvidetools.com's masala monkfish (a UK retailer's recipe — a third
+  British record is not needed); stefangourmet.com's *monkfish sous-vide temperature experiment* (a
+  genuinely useful measured series from 45 to 62 °C by the same author, not counted as a separate
+  source because it is the same tradition and the same writer, but it corroborates the range: 48 °C
+  was his preferred texture and 62 °C "drier, but still juicy").
+- **Culinary groups represented:** B (British, Dutch, American). **Groups A, C and D are absent** —
+  no sous-vide monkfish recipe was found in Japanese, Korean, Chinese, Turkish, Arabic or Nordic
+  sources, and that is a searched negative, not a wall. Under the group-bonus rule this leaf earns
+  nothing beyond Group B.
+- **Numeric sources:** **3** of 3.
+
+> ⚠️ **COLLECTION GATE NOT MET (3 sources, 3 traditions) — ANALYSIS WRITTEN ON 3 NUMERIC SOURCES.** Verified 2026-12-08. A fourth tradition is the leaf's first job; a Group A, C or D sous-vide monkfish recipe would close it.

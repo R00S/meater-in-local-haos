@@ -1,7 +1,11 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.11.0.0 - The setup flow asks which MEATER product the app should see and names the
+Last Change: v0.11.0.1 - Six white-fish cut files improved from fetched sources: monkfish, flounder,
+pike, redfish, gilt head bream and pollock. Missing method leaves written, cut-level recipes and
+language indexes added, and a grilled-pollock leaf that had normalised every source to 60 °C rewritten
+from the pages themselves (four invented temperature lines removed).
+v0.11.0.0 - The setup flow asks which MEATER product the app should see and names the
 matching presenter file to flash: MEATER+ (accepted for any probe), plain MEATER, or MEATER 2 / Pro.
 The board, the secrets and the sensors are identical in all three; only the file and what the app is
 shown change. The choice is recorded with the entry, and the picker looks for the entity ids of that
@@ -112,7 +116,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "14b5aed3f3"
+PANEL_VERSION = "b08a6195b0"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

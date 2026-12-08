@@ -19,139 +19,113 @@ Sej är en mager, fast nordatlantisk torskfisk med vit till ljus fiskkött och n
 
 ## Source recipes
 
-### 1. Grilled Pollock with Wild Garlic Crust — Great British Chefs
-**Attribution**: https://www.greatbritishchefs.com/recipes/grilled-pollock-recipe-wild-garlic-crust
-**Serves**: 4 · **Prep**: 30 min · **Cook**: ~25 min · **Rest**: 2 min
+### 1. Grilled pollock with wild garlic crust and tomato fondue — Robert Thompson, Great British Chefs (UK)
+**Inspired by**: Robert Thompson, "Grilled pollock with wild garlic crust and tomato fondue", Great British Chefs, first published 2018-04-18; https://www.greatbritishchefs.com/recipes/grilled-pollock-recipe-wild-garlic-crust (fetched 2026-12-08, HTTP 200). *The chef's own technique note: the crust insulates the top, so the fish finishes under the grill and then 2–3 minutes in a 180 °C oven. **Culinary Group B**.*
+**Serves**: 4 · **Prep**: 2 h (crust chills 1 h) · **Cook**: grill to colour + 2–3 min oven · **Rest**: not stated by source
 
 **Ingredients**
-- 1 pollock fillet, pin-boned, skinned, cut into 4 even portions
-- Wild garlic crust (wild garlic blended with butter)
-- Tomato fondue (plum tomatoes, onion, garlic, olive oil, tomato juice)
-- Purple sprouting broccoli, 16 stems
-- Polenta gnocchi (baked potato, Parmesan, pasta flour, egg yolks)
-- Double cream, 300 ml; Noilly Prat vermouth, 50 ml (sauce)
-- Salt, pepper
+- 1 pollock fillet, pin-boned, skinned and cut into 4 even portions
+- 1 pinch of salt
+- For the wild garlic crust: a handful of wild garlic leaves, ½ loaf of sliced white bread (crusts removed), 50 g grated Parmesan, 125 g unsalted butter
+- For the tomato fondue: 10 plum tomatoes (skinned, deseeded), 1 medium onion, 1 garlic clove, 500 ml tomato juice, salt, pepper, 1 pinch of sugar, olive oil
+- For the Noilly Prat sauce: 2 banana shallots, 150 ml dry white wine, 1 l fish stock, 300 ml double cream, 50 ml Noilly Prat vermouth, olive oil, salt, pepper
+- To serve: 16 purple sprouting broccoli stems; potato-and-Parmesan gnocchi (700 g floury potatoes, 100 g Parmesan, 75 g pasta flour, 5 g salt, 2 egg yolks, polenta)
 
 **Method**
-1. Make the wild garlic butter crust between sheets of parchment and chill.
-2. Make the tomato fondue: sweat onion and garlic, add plum tomato flesh, add tomato juice and reduce to a thick sauce. Cool.
-3. Preheat a chargrill pan over high heat.
-4. Season the pollock lightly with salt. Top each portion with a spoonful of tomato fondue; press the cut crust on top.
-5. Insert the probe into the thickest portion from the side before placing under the grill.
-6. Place the crusted pollock under a hot grill until the crust is just coloured; finish in the oven at 180°C / 356°F for 2–3 minutes.
-7. Chargrill the blanched broccoli until charred on both sides. Shallow-fry the gnocchi until golden.
-8. Serve immediately with gnocchi, broccoli and the Noilly Prat cream sauce.
-9. **Pull at 60°C / 140°F.** The combined grill + brief oven finish brings the lean pollock to just cooked; the crust insulates the top so the interior reaches doneness slightly after the surface colour forms.
-10. Rest 2 min. Final serving temperature: **62°C / 144°F** (well_done).
+1. Bake the potatoes for the gnocchi at 200 °C for about 1 hour, or until tender.
+2. Blend the crust ingredients, roll them out about 3 mm thick between two sheets of paper and firm in the fridge for 1 hour.
+3. Make the sauce: sweat the shallots, add the wine and reduce by half, add the stock and reduce by half again, add the cream and reduce to a sauce consistency, then add the vermouth and pass through a fine sieve.
+4. Rice the cooled potato flesh, mix in the Parmesan, flour, salt and yolks to a light dough, roll into 2 cm balls and dust with polenta.
+5. Sweat the onion and garlic for the fondue, add the tomato flesh, then the tomato juice, and reduce to a thick sauce; blend smooth and cool.
+6. *(Project probe step, not in the source.)* Insert the probe into the centre of the thickest portion from the side, before the fish goes under the heat.
+7. Season the pollock, spoon the fondue on top of each portion and press the cut crust over it.
+8. Put the crusted fish under a hot grill until the crust is just coloured, then finish in the oven at 180 °C for 2–3 minutes.
+9. **Pull temperature: not stated by source.** The chef gives only "until just coloured" for the grill and the 2–3 minutes in the oven; there is no core reading on the page.
+10. *Final serving temperature: **not stated by source**.*
 
 ---
 
-### 2. Gegrillte Seelachsfilets — Chefkoch.de
-**Attribution**: https://www.chefkoch.de/rezepte/1143921220769169/Gegrillte-Seelachsfilets.html
-**Serves**: 4 · **Prep**: 15 min · **Marinate**: 2 h · **Cook**: 12 min · **Rest**: 2 min
+### 2. Grillad sejrygg med sidfläsk — Tommy Myllymäki, Köket.se (Sweden)
+**Inspired by**: Tommy Myllymäki, "Grillad sejrygg med sidfläsk", Köket.se (TV4), from the series *Mitt kök – Sverigeresan*; https://www.koket.se/mitt-kok---sverigeresan/tommy-myllymaki/grillad-sejrygg-med-sidflask (fetched 2026-12-08, HTTP 200). *The one numeric figure in this leaf, and it is a chef's deliberate low figure: the source writes "grilla fisken på medelhög värme tills den har 37 grader i kärntemperatur". **Culinary Group D**.*
+**Serves**: 4 · **Prep**: 15 min · **Cook**: about 20–25 min · **Rest**: not stated by source
 
 **Ingredients**
-- 4 pollock fillets (frozen, thawed)
-- 2 tbsp olive oil
-- 130 ml dry white wine
-- 1 bay leaf
-- 1 garlic clove, pressed
-- chopped flat-leaf parsley, to taste
-- 1 tsp black peppercorns
-- salt
-- 1 tbsp lemon juice
-
-**Method**
-1. Lay the pollock fillets in a shallow dish. Whisk together olive oil, white wine, bay leaf, pressed garlic, parsley, peppercorns, salt and lemon juice to make a marinade.
-2. Pour the marinade over the fillets and let them thaw in it for approximately 2 hours (or marinate fresh fillets for 30 min).
-3. Remove fillets from marinade and pat dry.
-4. Insert the probe into the thickest fillet from the side before placing on the grill.
-5. Grill over high heat for a total of 10–12 minutes, turning once halfway through. Brush with the reserved marinade several times during grilling.
-6. Serve with rice and a side salad.
-7. **Pull at 60°C / 140°F.** The wine-herb marinade keeps the lean surface moist; 10–12 minutes on a hot grill brings the fish to fully opaque.
-8. Rest 2 min. Final serving temperature: **62°C / 144°F** (well_done).
-
----
-
-### 3. Grillad sejrygg med sidfläsk — Köket.se
-**Attribution**: https://www.koket.se/mitt-kok---sverigeresan/tommy-myllymaki/grillad-sejrygg-med-sidflask
-**Serves**: not stated (serves ~4) · **Prep**: 15 min · **Cook**: ~20–25 min · **Rest**: 3 min
-
-**Ingredients**
-- 800 g pollock back (sejrygg)
-- 400 g cured side pork (sidfläsk), in thin slices
+- 800 g pollock back (*sejrygg*)
+- 400 g cured side pork (*rimmat sidfläsk*), in thin slices
 - 3 tbsp picked thyme leaves
 - 25 g butter
 - 2 garlic cloves, sliced
 - 100 g haricots verts
 - 100 g sugar snap peas
-- 100 g dried white beans, cooked
+- 100 g cooked dried white beans
 - 1 tbsp strong mustard
 - 1 banana shallot, finely chopped
 - 2 tbsp cold-pressed rapeseed oil
 - 3 tbsp cooking oil
 - 3 tbsp cream
-- salt, black pepper
+- Salt, black pepper
 
 **Method**
-1. Season the pollock with a little salt and the thyme leaves. Wrap the pollock back in the side pork slices.
-2. Slice the garlic and warm it gently in the butter until fragrant.
-3. Insert the probe into the centre of the wrapped pollock from the end.
-4. Grill the fish over medium heat, basting with the garlic butter throughout grilling, until the core temperature reaches 37°C / 99°F. (Note: the recipe's target of 37°C is for a "warm pink" centre that the chef intended; for food-safety compliance, continue to 60°C / 140°F.)
-5. Blanch the haricots verts and sugar snaps briefly in lightly salted water; combine with the white beans.
-6. Whisk the mustard, shallot, rapeseed oil, cooking oil and cream into a dressing. Season. Toss with the beans.
-7. Serve the grilled pollock over the bean-mustard salad.
-8. **Pull at 60°C / 140°F.** Wrapped in fatty side pork the lean pollock cooks gently from the outside; the bacon fat bastes the flesh throughout and prevents drying.
-9. Rest 3 min. Final serving temperature: **62°C / 144°F** (well_done).
+1. Season the fish with a little salt and the thyme, then wrap it in the side pork.
+2. Slice the garlic and warm it gently in the butter until it smells.
+3. Insert the probe into the centre of the wrapped back, from the end, along the fillet.
+4. Grill over medium-high heat, basting with the garlic butter, until the core reads 37 °C.
+5. Blanch the haricots verts and sugar snaps briefly and combine with the white beans.
+6. Whisk the mustard, shallot, rapeseed oil, cooking oil and cream into a dressing, season, and toss with the beans.
+7. **Pull at 37 °C** (99 °F). This is the source's own figure, given without comment: a warm-pink centre under a pork wrap, in the same spirit as rare beef rather than the 60 °C band most white-fish guidance uses. It is recorded as written and is **not** a safe-temperature recommendation for this cut.
+8. *Final serving temperature: **not stated by source**.*
 
 ---
 
-### 4. Tropisk sei på grillwok — Aperitif.no
-**Attribution**: https://www.aperitif.no/oppskrifter/oppskrift/tropisk-sei-pa-grillwok,62623
-**Serves**: not stated · **Prep/Marinate**: 4–6 h · **Cook**: 3 min · **Rest**: 2 min
+## Temperature evidence — the gate is not met
 
-**Ingredients**
-- Pollock fillets (sei)
-- Marinade: oil, acid (lime/vinegar), garlic, chilli, herbs (recipe-specific blend)
-- 1 pineapple, cut into 1 × 1 cm dice
-- 1 red bell pepper, cut into 1 × 1 cm dice
-- 1 courgette, shaved into long strips
-- olive oil, sugar, coarsely ground pepper
-- cognac, for flambéing the vegetables
-- Risotto (red onion, garlic, fennel, arborio rice, wine, cream, Maldon salt, pepper)
-- pine nuts, fennel flower, to garnish
+Two fetched records, two traditions (British, Swedish) and two culinary groups (B, D); one of the two is numeric. Under `RECIPE_ANALYSIS_TOR.md` a consensus table needs at least three numeric sources, so none is opened.
 
-**Method**
-1. Combine the marinade ingredients; submerge the pollock fillets and marinate for 4–6 hours in the refrigerator.
-2. Place the diced pineapple, pepper and courgette strips on a grill wok over the coals. Drizzle with olive oil, sprinkle with sugar and coarse pepper.
-3. Remove the pollock from the marinade, pat thoroughly dry, and season generously with Maldon salt.
-4. Insert the probe into the thickest fillet from the side.
-5. While the wok vegetables sizzle, grill the pollock fillets for 1½ minutes per side over high heat.
-6. Remove the fish from the grill. Flambé the vegetable-fruit wok with cognac.
-7. Mound risotto in small wet bowls and invert onto each plate; spoon the grilled vegetables and fruit around. Cross two pollock fillets on top of the risotto mound.
-8. Garnish with toasted pine nuts and fennel flower.
-9. **Pull at 60°C / 140°F.** The long marinade penetrates the lean flesh; the very short 3-minute total grill time leaves the interior just cooked through.
-10. Rest 2 min. Final serving temperature: **62°C / 144°F** (well_done).
+| Source | Tradition (group) | Method shape | Pull figure | Served figure |
+|---|---|---|---|---|
+| Robert Thompson / Great British Chefs | British (B) | crust, hot grill to colour, 2–3 min at 180 °C | not stated | not stated |
+| Tommy Myllymäki / Köket.se | Swedish (D) | bacon wrap, medium-high grill, garlic-butter baste | 37 °C (99 °F) | not stated |
 
----
-
-## Temperature consensus
-
-| Source | Country | Method notes | Pull temp |
-|--------|---------|--------------|-----------|
-| Great British Chefs | UK | Crust-topped, grill then oven 2–3 min | 60°C / 140°F |
-| Chefkoch.de | Germany | White wine marinade, open grill 10–12 min | 60°C / 140°F |
-| Köket.se | Sweden | Bacon-wrapped, medium grill with garlic-butter baste | 60°C / 140°F |
-| Aperitif.no | Norway | Long-marinated, very hot grill 3 min total | 60°C / 140°F |
-
-All four sources land on 60°C as the pull point. Grilling a lean white fish like pollock requires care to avoid drying: crust, marinade, or fat-wrapping all serve the same purpose — slowing surface moisture loss so the interior reaches safe doneness without the exterior becoming hard. The consistent 60°C recommendation reflects the minimum fully-opaque state for a lean gadoid.
+The single number is the finding, and it is a warning rather than a target: 37 °C is a chef's
+warm-pink centre, chosen for a fillet wrapped in cured pork and served immediately, and it sits 26 °C
+below the 63 °C safe figure the cut carries for this fish. A cook who probes a grilled pollock and
+uses this leaf must know that the only sourced figure in it is a deliberate exception, not the
+tradition's norm — the British record states no figure at all.
 
 ## What makes this method special
 
-Grilling gives pollock a charred exterior that contrasts with its mild, slightly sweet flesh. Because pollock has more flavour than cod, it can carry strong grill accompaniments — bacon, wild garlic, fennel, tropical fruit — without being overwhelmed. The key technical constraint is the fish's leanness: unlike salmon, pollock has no subcutaneous fat to self-baste, so protective coatings (crust, marinade, cured meat wrap) are essential for every tradition that grills it successfully.
+Grilling gives pollock a charred exterior that contrasts with its mild, slightly sweet flesh. Because
+pollock has more flavour than cod, it can carry strong grill accompaniments — cured pork, wild garlic,
+fennel — without being overwhelmed. The technical constraint is the fish's leanness: unlike salmon, it
+has no subcutaneous fat to baste itself, so every record here supplies fat from outside, as a crust of
+butter and bread or as a wrap of cured pork. That fat also changes what a probe reads: heat arrives
+through a protective layer, so the surface colours before the centre is done, and the last few degrees
+pass quickly.
 
 ## Summary
 
-Grilling suits pollock well because the fish's firm texture holds together over direct heat and its mild-assertive flavour pairs well with the smokiness of a grill. UK, German, Swedish and Norwegian recipes all pull the fish at 60°C, using protective coatings or wrappings to prevent the lean flesh from drying before the centre is done. This confirms the `well_done` doneness recommendation for grilled pollock.
+Two fetched records show grilling used on this fish only with a protective layer — a wild garlic crust
+in a British chef's kitchen and a cured-pork wrap in a Swedish one. Neither page gives a served
+temperature, and only the Swedish one gives a pull figure at all, a deliberate 37 °C for a pink centre.
+So grilling suits pollock as long as the cook supplies the fat the fish lacks, and the leaf carries no
+consensus band because the corpus does not support one.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31. 4 source recipes (GB / DE / SE / NO); cut profile is method-specific; temperature consensus 60°C; probe insert step present in each recipe; all mandatory sections present. Groups A and C not represented — grilled pollock with probe measurement is not documented in East Asian or African culinary traditions in verifiable online sources.
+## Collection status and search log
+
+- **Rewritten 2026-12-08.** The previous version of this file carried four records that each stated
+  `**Pull at 60 °C**` and a 62 °C serving line, plus a consensus table built on them, and one record
+  whose method had a food-safety instruction inserted into it. Re-fetching the pages showed that two
+  of them state no temperature at all and the third states **37 °C**, not 60 °C. Those lines were
+  normalisation, not sourcing, and are removed. The record from Chefkoch.de was removed as an
+  anonymous aggregator entry, which `RECIPE_COLLECTION_TOR.md` excludes.
+- **Fetched and read (HTTP 200, 2026-12-08):** greatbritishchefs.com (Robert Thompson, 2018),
+  koket.se (Tommy Myllymäki). Fetched the same day and **not used**: aperitif.no's *Tropisk sei på
+  grillwok* (an amateur competition entry from 2006 whose ingredient quantities are not on the page),
+  chefkoch.de/1143921220769169 (aggregator).
+- **Searched in the language of each cuisine:** Swedish (*grillad sej*), Norwegian (*grill sei*),
+  German (*Seelachs grillen*), English (*grilled pollock*), French (*lieu noir grillé*).
+- **Culinary groups:** B (British), D (Swedish). **Groups A and C absent**; no in-language search in
+  this pass returned a grilled saithe recipe from either.
+- **Numeric sources: 1.** No `## Temperature consensus` is opened.
+
+> ⚠️ **COLLECTION GATE NOT MET (2 sources of 4) — ANALYSIS GATE NOT MET (1 numeric source of 3).** Verified 2026-12-08. The leaf needs two more tradition-distinct records, and at least two of the three must state a numeric figure, before a consensus table can be opened.

@@ -563,6 +563,10 @@ sources in particular — so a file says so plainly when none of its sources do,
 temperature you cook to comes from the cut's doneness setting instead. Treat a file's
 recipe list as evidence of what the dish looks like, not as a second temperature source.
 
+The white-fish cuts — monkfish, flounder, pike, redfish, gilt head bream and pollock — were
+researched this way in 0.11.0.1. Each cooking method now has its own file, and a method with no
+credible recipe says so plainly instead of showing a thin list.
+
 #### Example
 
 After selecting **Lamb Shank** in the Lamb → Roasts category, the Cut Profile card shows

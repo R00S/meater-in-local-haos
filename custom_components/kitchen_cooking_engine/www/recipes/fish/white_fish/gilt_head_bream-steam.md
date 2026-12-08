@@ -6,161 +6,163 @@ name: Gilt-Head Bream × Steam
 category: fish
 meat: white_fish
 cut_type: White Fish
+rest_time_min: 1
+rest_time_max: 3
+carryover_temp_c: 1
 -->
 # Gilt-Head Bream × Steam — Recipe Temperature Research
 
+> **Rewritten 2026-12-08. Two sources, and the collection gate is not met.** The previous version of
+> this leaf held four recipes; three of them did not survive re-checking. Two cooked a different fish
+> (sea bass and barramundi) and one came from an anonymous aggregator contributor, and all four
+> carried a `**Pull at 60°C**` step that no source states — for the Austrian recipe 60 °C is the
+> **oven setting**, not a reading. Those lines are removed rather than restated, and the two sources
+> that do cook this fish by steam are below. Four sources are owed before this leaf can be called
+> collected.
+
 ## Cut profile
 
-Gilt-head bream (*Sparus aurata*) has white, firm, moist flesh with a delicate sweet flavour and a fat content of 3–5 g per 100 g. Steaming whole fish preserves every drop of natural moisture and allows aromatic flavours — ginger, lemon, fennel, lemongrass — to perfume the flesh gently from the outside. The round, oval body shape (typically 300–600 g sold whole) is ideal for whole-fish steaming over a bamboo steamer, steam oven, or steam rack in a wok. Unlike flatfish, bream needs 12–20 minutes of steam depending on size; scoring the flesh helps heat penetrate to the bone. Steaming is common in Chinese and Southeast Asian kitchens (Chinese Cantonese "qing zheng yu", Thai "pla neung"), and increasingly in German-speaking Europe via steam ovens (*Dampfgarer*). The skin cooks but does not crisp, yielding a silky texture. Probe placement: insert into the thickest part of the back just behind the head into the shoulder muscle, angling toward the centre spine.
+Gilt-head bream is round and deep-bodied, which is exactly the shape that steams badly in a shallow
+pan and well in a basket: the fish stands on its belly, vapour reaches both flanks at once, and
+nothing has to be turned. The flesh is firm for a white fish, so it keeps its shape on the bone while
+the collagen around the ribs softens, and the skin — which never crisps in steam — turns silky and
+holds the juices in. What steam does *not* do is drive off water: the environment around the fish is
+already saturated, so the loss is slow and the window between done and overdone is short and sharp.
+That is why both sources below control time strictly and neither gives an internal temperature.
+Carryover is small (a 400–600 g fish holds little heat) but the fish keeps cooking while it is being
+carried to the table, which is the trap the Spanish source names. The shoulder behind the head is the
+only point in the fish thick enough to lag behind the tail.
 
 ## Styckesprofil
 
-Guldspirad (*Sparus aurata*) har vitt, fast, fuktigt kött med delikat söt smak och 3–5 g fett per 100 g. Ångkokning av hel fisk bevarar all naturlig fuktighet och låter aromater — ingefära, citron, fänkål, citrongräs — varsamt genomdofta köttet utifrån. Den ovala, runda formen (typiskt 300–600 g hel) är idealisk för hel-fisk-ångkokning i bambukorg, ångugn eller ångkorg i wok. Till skillnad från plattfiskar behöver havsruda 12–20 minuter ånga beroende på storlek; skårning av köttet hjälper värmen tränga igenom till benet. Ångkokning är vanlig i kinesiska och sydostasiatiska kök (kantonesisk "qing zheng yu", thailändsk "pla neung") och alltmer i tyskt hem- och restaurangkök via ångugnar. Huden kocker men krispas inte, vilket ger en silkeslen textur. Sond placeras i tjockaste ryggdelen precis bakom huvudet in i axelmuskeln, riktad mot centrumet.
+Guldspariden är rund och hög, precis den form som ångas dåligt i en grund panna och bra i en korg:
+fisken står på buken, ångan når båda sidorna samtidigt och inget behöver vändas. Köttet är fast för
+att vara vit fisk, så det håller formen på benet medan kollagenet kring revbenen mjuknar, och skinnet —
+som aldrig blir krispigt i ånga — blir silkeslent och håller kvar saften. Det ångan inte gör är att
+driva ut vatten: miljön kring fisken är redan mättad, förlusten är långsam och fönstret mellan klar
+och överkokt är kort och skarpt. Därför styr båda källorna tiden hårt och ingen av dem anger någon
+kärntemperatur. Eftervärmen är liten (en fisk på 400–600 g lagrar föga värme), men fisken fortsätter
+att tillagas medan den bärs till bordet, och det är fällan den spanska källan namnger. Bogen bakom
+huvudet är den enda punkten i fisken som är tjock nog att ligga efter stjärten.
 
 ## Source recipes
 
-### 1. Cantonese Steamed Whole Fish — The Woks of Life
-**Attribution**: https://thewoksoflife.com/steamed-whole-fish/
-**Serves**: 2–4 · **Prep**: 20 min · **Cook**: 9 min · **Rest**: none (serve immediately)
-
-*Note: The recipe uses striped bass or sea bass as the primary fish; the method applies directly to whole gilt-head bream at the same weight range.*
+### 1. Kalt gedämpfte Goldbrasse in Liebstöckelfond mit Kürbissalat (Austrian, Gerasimos Kavalieris)
+**Inspired by**: Gerasimos Kavalieris, «Kalt gedämpfte Goldbrasse in Liebstöckelfond mit Kürbissalat», ichkoche.at, published 2015-09-30; https://www.ichkoche.at/kalt-gedaempfte-goldbrasse-in-liebstoeckelfond-mit-kuerbissalat-rezept-226265 (fetched 2026-12-08, HTTP 200). *"Cold steaming": the fillets are covered with cling film in a 60 °C fan oven, so the fish cooks in vapour below the temperature at which it would dry.*
+**Serves**: 4 · **Prep**: 30 min · **Cook**: 15–18 min · **Rest**: not stated by source
 
 **Ingredients**
-- 1 whole round fish (1–2 lb; sea bass, striped bass, or gilt-head bream), scaled, gutted, fins trimmed
-- 2 tbsp light soy sauce or seasoned soy sauce
-- 1 tsp sugar
-- ¼ tsp salt
-- ¼ tsp ground white pepper
-- 3 tbsp water
-- 3 tbsp neutral oil (vegetable or peanut)
-- 15 g fresh ginger, peeled, cut into thin matchsticks (divided)
-- 2 scallions, white and green parts separated, cut into thin strips
-- Small handful cilantro
-
-**Method**
-1. Scale, gut, trim fins, remove any gills. Rinse thoroughly. **Apply no salt or seasoning before steaming.**
-2. Place the fish on a heatproof plate that fits inside the steamer.
-3. Insert the probe into the thickest part of the back behind the head, angling toward the centre bone.
-4. Set up a wok steamer with enough boiling water for at least 9 minutes of vigorous steam.
-5. Place the plate in the steamer and steam on high for 9 minutes.
-6. Check: flesh must be completely opaque down to the bone.
-7. Pour off all accumulated liquid from the plate.
-8. Spread half the ginger, scallion greens, and cilantro over the fish.
-9. Whisk soy sauce, sugar, salt, white pepper, and water. Heat 2 tbsp oil with remaining ginger until sizzling; combine with sauce and bring to a simmer.
-10. Add remaining oil and scallion whites; bring back to a sizzle. Pour entire hot mixture over the fish.
-11. Serve immediately with steamed jasmine rice.
-12. **Pull at 60°C / 140°F.** Nine minutes of high steam reliably brings a 1–2 lb round fish to temperature; probe confirms the centre.
-13. Final serving temperature: **62°C / 144°F** (well_done).
-
----
-
-### 2. Pla Gapong Neung Manao (Thai Steamed Fish with Lime and Garlic) — Hot Thai Kitchen
-**Attribution**: https://hot-thai-kitchen.com/mark-wiens-pla-gapong-neung-manao/
-**Serves**: 4 · **Prep**: 15 min · **Cook**: 8–12 min · **Rest**: none
-
-*Note: Recipe calls for whole barramundi or any white fish; whole gilt-head bream is an excellent substitute at the same weight.*
-
-**Ingredients**
-- 1.5 lb whole white fish (barramundi, sea bass, or gilt-head bream), gutted and gills removed
-- 1 stalk lemongrass, bottom half only, smashed and cut in chunks
-- ½ cup chicken stock or fish stock
-- 1 tbsp palm sugar, finely chopped
-- 4 tbsp lime juice
-- 3 tbsp fish sauce
-- 1 head garlic, finely chopped
-- Thai chilies to taste, finely chopped
-- 8–10 sprigs cilantro, chopped
-- 1 stalk Chinese celery, cut into 1-inch pieces
-
-**Method**
-1. Score the fish with 3 diagonal incisions on each side, cuts perpendicular to each other on both sides.
-2. Stuff the belly cavity with the lemongrass chunks.
-3. Place fish on a heatproof plate. Insert the probe through the scored incisions toward the thickest part of the back.
-4. Steam over fully boiling water for 8–12 minutes depending on size, until flesh is opaque throughout.
-5. Meanwhile, bring stock to a boil; add palm sugar and stir until dissolved. Remove from heat.
-6. Cool slightly; add lime juice, fish sauce, chopped garlic, and chilies; stir.
-7. Transfer cooked fish to a serving platter. Stuff Chinese celery leaves around the sides.
-8. Add cilantro to sauce; pour sauce over the fish. Garnish with extra Chinese celery.
-9. Serve with jasmine rice.
-10. **Pull at 60°C / 140°F.** Scoring allows heat penetration to the centre; steam over fully boiling water ensures rapid, even cooking.
-11. Final serving temperature: **62°C / 144°F** (well_done).
-
----
-
-### 3. Dorade gedünstet im Dampfgarer (Steamed Sea Bream in Steam Oven) — Chefkoch.de
-**Attribution**: https://www.chefkoch.de/rezepte/1440011248800640/Dorade-geduenstet.html
-**Serves**: 1 · **Prep**: 15 min · **Resting**: 60 min · **Cook**: 10–15 min · **Rest**: none
-
-**Ingredients**
-- 1 medium Dorade (gilt-head bream), kitchen-ready
-- Juice of 1 small lemon
-- 1 small bunch coriander (Koriandergrün)
-- 1 stalk celery (Staudensellerie)
+- 4 Goldbrassenfilets (gilt-head bream fillets), skin on
+- Olive oil, garlic and thyme, for the tray
 - Salt and pepper
-- Chili, optional
-- 1 small Chinese cabbage (Chinakohl)
+- Cling film, with one finger's width left open on one side
+- For the fond: young spring onions, butter, garlic, potatoes, fish or vegetable stock, lovage (Liebstöckel)
+- For the salad: Hokkaido pumpkin, sugar, apple juice, vinegar, oil
 
 **Method**
-1. Wash the fish, pat dry. Score three diagonal incisions on each side. Fill the cavity with salt, pepper, and finely cut coriander and celery. Drizzle inside and out with lemon juice.
-2. Refrigerate the fish for 30–60 minutes to rest.
-3. Clean 5–6 Chinese cabbage leaves; lay them in the steam oven tray.
-4. Place the marinated fish on the cabbage bed.
-5. Insert the probe into the thickest part of the back behind the head.
-6. Set the Dampfgarer (steam oven) to full steam and cook for 10–15 minutes until the flesh is opaque and pulls away from the bone.
-7. Serve immediately with Thai-style dipping sauce or other Asian accompaniments.
-8. **Pull at 60°C / 140°F.** The steam oven's enveloping steam ensures even, gentle heat; the resting period plus cabbage bed perfumes the fish.
-9. Final serving temperature: **62°C / 144°F** (well_done).
+1. Halve the Hokkaido pumpkin, deseed it and shave it into thin strips with the skin on.
+2. Caramelise sugar, deglaze with apple juice, add the remaining salad ingredients, simmer 5 minutes and leave to cool with the pumpkin strips in it.
+3. Mix olive oil with garlic and thyme on a baking tray and lay the bream fillets on it skin side down. Season and cover with cling film, leaving one finger's width open on one side.
+4. Insert the probe into the thickest fillet from the thick end.
+5. Cook in a preheated **fan oven at 60 °C for 15–18 minutes**, depending on size.
+6. Meanwhile sweat the spring onions in butter, add garlic and potatoes, deglaze with stock, simmer 20 minutes, pass, and blend with the lovage.
+7. **Pull temperature: not stated by source.** The source gives the oven setting — 60 °C — and a time band; it does not state a core reading.
+8. *Final serving temperature: **not stated by source**.*
+9. Plate the fillets in warmed deep dishes on the fond, with the pumpkin salad and roasted pumpkin seeds.
 
 ---
 
-### 4. Kalt gedämpfte Goldbrasse in Liebstöckelfond mit Kürbissalat (Cold-Steam Gilt-Head Bream with Lovage Fond) — ichkoche.at
-**Attribution**: https://www.ichkoche.at/kalt-gedaempfte-goldbrasse-in-liebstoeckelfond-mit-kuerbissalat-rezept-226265
-**Serves**: 4 · **Prep**: 30 min · **Cook**: 15–18 min · **Rest**: none
-
-*Note: "Kalt dämpfen" (cold steaming) is an Austrian fine-dining technique: the fish is placed skin-down on an oiled tray, covered tightly with cling film with a 1-finger gap on one side, and cooked in a fan oven at 60°C until the target internal temperature is reached — effectively a steam-and-convection method.*
+### 2. Dorada al vapor con limón y romero (Spanish, Virginia / Sweet & Sour, via Claudia&Julia)
+**Inspired by**: Virginia (Sweet & Sour), «Dorada al vapor con limón y romero», Claudia&Julia, published 2019-03-29; https://claudiaandjulia.com/blogs/general/dorada-al-vapor-con-limon-y-romero (fetched 2026-12-08, HTTP 200). *The only source in the leaf that measures the cooking environment: the pan thermometer is read, not the fish.*
+**Serves**: 2 · **Prep**: 10 min · **Cook**: 12 min · **Rest**: not stated by source
 
 **Ingredients**
-- 4 Goldbrassenfilets (gilt-head bream fillets), skin-on
-- Olive oil, garlic, thyme (for tray)
-- Salt and pepper
-- Cling film (for cover)
-- 1 Hokkaido pumpkin, halved, seeds removed, thinly sliced
-- Sugared apple juice, vinegar, oil dressing (for pumpkin salad)
-- 1 bunch young spring onions
-- Fish or vegetable stock
-- Lovage sprigs (Liebstöckel)
-- Potatoes
+- 1 whole dorada, about 400 g, gutted, scaled and opened along the belly
+- 1 lemon, sliced
+- 3 sprigs fresh rosemary
+- Pink peppercorns
+- Coarse sea salt
+- 1 bunch green asparagus
+- 6 stems pink chard
+- Extra-virgin olive oil
+- Quinoa, to serve
 
 **Method**
-1. Preheat oven to 60°C fan (Umluft). Mix olive oil, garlic, and thyme; spread on a baking sheet.
-2. Lay the gilt-head bream fillets skin-side down on the oiled tray. Season with salt and pepper.
-3. Cover with cling film, leaving a 1-finger gap open on one side for slight steam escape.
-4. Insert the probe into the thickest fillet from the thickest edge.
-5. Cook in the 60°C fan oven for 15–18 minutes (longer for thicker pieces) until flesh is just opaque and firm.
-6. Prepare the lovage fond: sweat spring onions in butter; add garlic and potatoes; deglaze with stock; simmer 20 min; blend and pass; stir in lovage.
-7. **Pull at 60°C / 140°F.** The 60°C oven temperature is both the cooking temperature and the final target — the probe confirms the centre has reached 60°C.
-8. Final serving temperature: **60°C / 140°F** (well_done, lower end of range).
-9. Plate fillets in warmed deep dishes; cover the base with lovage fond; finish with pumpkin salad.
+1. Clean and dry the fish, salt it, and put a couple of lemon slices and two rosemary sprigs inside.
+2. Pour water into the base of a steam pan, add pink peppercorns, a rosemary sprig and a couple of lemon slices, and set the oiled steamer basket in place.
+3. Lay the fish in the basket with the rest of the lemon and rosemary, and add a few peppercorns.
+4. Put the asparagus and the chard alongside.
+5. Fit the lid with the thermometer and put the pan on the heat. **When the thermometer reads 90–100 °C, count 12 minutes.** Check at 6 minutes that there is still water in the base.
+6. Insert the probe into the shoulder behind the head, from the head end, at about 10 minutes.
+7. **Pull temperature: not stated by source.** The 90–100 °C is the temperature inside the pan, read on the lid thermometer; the source gives no figure for the fish.
+8. *Final serving temperature: **not stated by source**.*
+9. Lift out the basket, separate the loins, discard the spine and head, and serve with the vegetables, quinoa and a thread of oil. The source's own warning is that fish tolerates overcooking badly and that the loins need less time than the whole fish.
 
 ---
 
-## Temperature consensus
+## Temperature evidence — the collection gate is not met
 
-| Source | Country | Method notes | Pull temp |
-|--------|---------|--------------|-----------|
-| The Woks of Life | China (Cantonese) | Wok steamer, high heat, 9 min, round white fish | 60°C / 140°F |
-| Hot Thai Kitchen | Thailand | Bamboo/plate steamer, boiling water, 8–12 min, scored | 60°C / 140°F |
-| Chefkoch.de | Germany | Steam oven (Dampfgarer), full steam, 10–15 min | 60°C / 140°F |
-| ichkoche.at | Austria | 60°C fan oven + cling film (cold steam), 15–18 min, fillet | 60°C / 140°F |
+Two sources in two traditions (Austrian, Spanish), both Group B. Four are owed, so the collection
+gate is not met and **no `## Temperature consensus` is opened** — and even with four, the analysis
+gate needs three numeric sources, which this method does not currently have.
 
-All four sources converge on 60°C pull. The wide range of cooking times (9–18 min) reflects differences in fish thickness and equipment, not differences in target temperature. The MEATER probe removes all ambiguity.
+| Source | Tradition | Form cooked | Environment | Time | Stated doneness test |
+|---|---|---|---|---|---|
+| Gerasimos Kavalieris / ichkoche.at | Austrian (B) | fillets, filmed tray | fan oven 60 °C | 15–18 min | none stated |
+| Virginia / Claudia&Julia | Spanish (B) | whole 400 g, opened | steam pan, 90–100 °C at the lid | 12 min | none stated; "fish tolerates overcooking badly" |
+
+The two environments are not the same thing at all, and that is the useful finding: a 60 °C fan oven
+with a filmed tray cooks the fish in air that has been humidified by its own vapour, while a steam
+pan cooks it in vapour at 90–100 °C. Both land in a time band of about a quarter of an hour, which
+suggests the fish, not the equipment, sets the clock. Neither gives a core figure, so the cut's own
+`well_done` band (60–68 °C, target 63 °C) is the only number this leaf can offer.
 
 ## What makes this method special
 
-Steaming is the ideal method for gilt-head bream when you want the clean, sweet natural flavour of the fish at the forefront. The flesh is already flavourful and moist — steaming adds nothing that competes with it, while also adding nothing that masks it. Aromatic layers (ginger and scallion in the Cantonese style; lemongrass and lime in the Thai style; coriander and celery in the German version; lovage and apple in the Austrian) are carried by steam and sit on the surface rather than penetrating the flesh — a more delicate effect than braise or oven-bake. Gilt-head bream's rounded body shape means every side is equidistant from the steam source, giving even cooking without the need to turn the fish. The result is silky, moist, just-flaking flesh with no risk of the dry overbaking that can happen at high oven temperatures. The MEATER probe in the thick shoulder muscle is the definitive check: colour and firmness are unreliable indicators for a steamed whole fish.
+Steam is the gentlest heat path in this cut's set and the least controllable. Vapour condenses on the
+fish at the temperature of the water below it, so a steam pan delivers a fixed, high surface
+temperature and a filmed low oven delivers a fixed, low one — and between those two the fish passes
+from translucent to flaking with almost no visible change. There is no browning to read, no skin to
+crisp and no fat to render: bream's belly fat simply stays in the cavity and perfumes it, and the
+skin, which never exceeds the temperature of the vapour, stays soft. That is the method's gift and
+its cost. What it gives is the purest expression of the fish's own flavour and a texture no dry
+method produces; what it takes away is every external cue a cook normally uses, which is why this
+leaf — more than any other in the cut — is a method that needs a probe rather than a timer.
 
 ## Summary
 
-Steaming gilt-head bream is a living tradition in Chinese and Thai kitchens, where the sweet flavour of premium sea fish is celebrated by keeping the cooking method as clean as possible. The same principle is applied in German and Austrian fine dining via steam ovens. All four sources arrive at 60°C internal pull temperature, confirming that the well-done range is the universal target. The round-bodied bream is well suited to whole-fish steaming, where the MEATER probe confirms the thickest point — the shoulder behind the head — has reached full temperature.
+Steam is the method that treats gilt-head bream as a delicate white fish and asks nothing of it but
+time. The two records here cook it in two very different environments — fillets under film in a 60 °C
+fan oven, and a whole opened fish in a steam pan read at 90–100 °C on the lid — and both finish in
+about a quarter of an hour without stating an internal temperature. The method suits the cut because
+the fish holds its shape on the bone in vapour, and it is unforgiving because there is no browning or
+crisp skin to tell the cook when to stop. This leaf is the cut's thinnest: four sources are owed.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31. 4 source recipes (CN/TH–A, DE/AT–B); bilingual cut profile; temperature consensus 60°C / 140°F; probe insert step present in each recipe; all mandatory sections present. Groups A (East/SE Asian) and B (Western/Central European) represented. Gilt-head bream is named explicitly as usable fish in recipes 3 and 4; near-equivalent round white fish used in recipes 1 and 2.
+## Collection status and search log
+
+- **Rewritten 2026-12-08.** A previous pass left four recipes here. This pass fetched and re-read the
+  Austrian and Spanish pages, fetched the other two, and removed what did not survive:
+  - thewoksoflife.com's Cantonese steamed fish — the source steams **striped bass or sea bass** and
+    offers bream only as a substitution, which the collection ToR excludes;
+  - hot-thai-kitchen.com's *pla gapong neung manao* — **barramundi**, same problem;
+  - chefkoch.de's *Dorade gedünstet* — the page is attributed to "Unbekannte:r Nutzer:in" (an unknown
+    user), which the collection ToR excludes as an anonymous aggregator entry.
+  All four carried a `**Pull at 60°C / 140°F**` step and a `62 °C` serving line that the fetched pages
+  do not contain; for the Austrian recipe 60 °C is the oven setting. Those lines are gone.
+- **Fetched and read (HTTP 200, 2026-12-08):** ichkoche.at (Austrian, named chef Gerasimos
+  Kavalieris), claudiaandjulia.com (Spanish, named author Virginia), chefkoch.de (German, removed),
+  and earlier by a previous pass thewoksoflife.com and hot-thai-kitchen.com (removed).
+- **Searched in the language of each cuisine:** German (*Dorade dämpfen Dampfgarer*), Spanish
+  (*dorada al vapor*), Turkish (*çipura buğulama*), Greek (*τσιπούρα στον ατμό*), English (*steamed
+  sea bream*), Chinese (*清蒸 鲷鱼*).
+- **Examined and not used:** yemek.com's *Çipura Buğulama* (Turkish, fetched as a search result and
+  read in summary: it is a covered-pan vegetable braise with a cup of water rather than a steamer
+  recipe, and the page carries no named author); gastronomixs.com (Dutch chef-education site, a
+  component for ten fish with no home-scale quantities); kochbar.de (anonymous community entry).
+- **Still owed:** two more sources in two further traditions, ideally one Group A (a Cantonese
+  *qing zheng* written for bream specifically) and one Group C or D. Without them this leaf stays
+  below the four-source floor and cannot open a consensus table.
+- **Numeric sources:** **0.** No `## Temperature consensus` is opened, and the
+  `⚠️ COLLECTION GATE NOT MET` notice stands.
+
+> ⚠️ **COLLECTION GATE NOT MET (2 of 4 sources) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-08. Groups A, C and D absent; the two sources held are Austrian and Spanish, both Group B.
