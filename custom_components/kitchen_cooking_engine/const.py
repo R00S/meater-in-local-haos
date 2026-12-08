@@ -1,7 +1,11 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.15 - The Block's LAN channel is UDP 7878 with a readable protobuf schema,
+Last Change: v0.10.9.16 - MEATER Link is in every app version checked, including 5.1.0: the app
+broadcasts and listens on UDP 7878 and carries Wire protobuf, so reading a WiFi dock is a
+client job, not an emulator. The earlier "removed / transport missing" claim came from an
+APK that was Aptoide, and is withdrawn.
+v0.10.9.15 - The Block's LAN channel is UDP 7878 with a readable protobuf schema,
 not HTTP (HTTP is firmware download only); the transport code is missing from the old
 decompile, so reading a real block is open but small, not ruled out by design.
 v0.10.9.14 - MEATER's own Pro guide says the Pro charger is a Bluetooth repeater

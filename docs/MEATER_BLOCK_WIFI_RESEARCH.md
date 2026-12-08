@@ -1,117 +1,131 @@
 # MEATER Block / WiFi docks — can we read one locally?
 
-> **Status: open, and smaller than it looked.** Re-checked 2026-12-08 against the old
-> non-obfuscated decompile (`meater_app`, recovered from git commit `23a28b4c^`). Two things
-> changed: the old "HTTP-only" conclusion was based on a wrong premise, and the LAN protocol
-> turns out to be UDP with a fully readable protobuf schema. What is still missing is the
-> transport code, which is not in this decompile at all.
+> **Status: open, but the protocol is now known well enough to write a client.** Re-checked
+> 2026-12-08 against three real APKs recovered from APKMirror (2.11.0, 4.3.0, 5.1.0). Earlier
+> notes in this repo said the transport was missing from the decompile and that the LAN mode might
+> have been dropped. Both were wrong: the old decompile was *partial*, and MEATER Link is present in
+> every version checked, including the August 2026 one.
 
 ## The question
 
-A MEATER Block, MEATER Pro Duo or MEATER Pro XL charger joins the WiFi network and talks to
-MEATER Cloud. Two different things could be useful to us:
+A MEATER Block, MEATER Pro Duo or MEATER Pro XL charger joins the WiFi network and talks to MEATER
+Cloud. Two things could be useful:
 
-1. **Read the dock locally** (HA or ESP32 subscribes to it on the LAN) — no cloud, dock keeps
-   its display and its WiFi range.
-2. **Make the dock report to us instead of the cloud** — this is the one that needs the cloud
-   endpoint replaced, and nothing below supports it.
+1. **Read the dock locally** — HA or an ESP32 talks MEATER Link on the LAN. No cloud, dock keeps its
+   display and its WiFi range.
+2. **Make the dock report to us instead of the cloud** — needs the cloud endpoint replaced. Nothing
+   here supports that; the outbound leg is authenticated TLS and there is no configurable endpoint.
 
-The owner owns no such dock (only a MEATER+), so nothing here can be measured at home.
+This document is about (1). The owner has no such dock, so nothing here has been run against
+hardware.
 
-## What was believed before, and what is wrong with it
+## Verified: MEATER Link is still in the app
 
-`halted-udp-server-dev/HTTP_DISCOVERY_PROTOCOL.md` (2025-11-21) concluded that a Block needs
-"UDP discovery **and** an HTTP server", and ruled local work out on that basis. Re-reading the
-decompile shows the HTTP part is narrower than that:
+String counts in the dex of each APK (`grep -a` over `classes*.dex`):
 
-- the app's only HTTP use toward a block is **firmware download**:
-  `BlockFirmwareUpdateActivity.java:635` builds
-  `http://%d.%d.%d.%d:%d/ssv6060-main.bin` from the block's IP and a port getter. NanoHTTPD is
-  bundled for that server side (and general client work), not as the cook-data channel.
-- cook data does not travel over HTTP. The MEATER Link messages carry it.
+| Marker | 2.11.0 | 4.3.0 | 5.1.0 |
+| --- | --- | --- | --- |
+| `MeaterLinkMessage` | 14 | 21 | 21 |
+| `MasterMessage` | 17 | 25 | 25 |
+| `SubscriptionMessage` | 23 | 42 | 42 |
+| `DatagramSocket` | 1 | 1 | 2 |
+| `NanoHTTPD` | 28 | 27 | 27 |
+| `ssv6060` (block firmware file) | 1 | 1 | 1 |
+| `ML.BroadCast` | 1 | 1 | 1 |
+| `a75cc7fc` (MEATER service UUID) | 1 | 1 | 1 |
 
-So the earlier note's premise ("app discovers via UDP, then reads data over HTTP") is not
-supported by this decompile and is corrected here.
+So the LAN protocol was not removed. An earlier claim that the current app has no trace of it came
+from analysing an APK that turned out to be **Aptoide 9.22.5.3**, not MEATER.
 
-## What the decompile does establish
+`c9e2746c` (the MEATER Pro / 2 Plus service) appears **zero** times in all three. The app therefore
+does not carry the Pro service UUID as a literal; how it addresses Pro probes is not established
+here. `a75cc7fc` does appear.
 
-### Transport constants (`data/ProtocolParameters.java`)
+## Verified: the transport (read from 2.11.0, where these classes are not obfuscated)
 
-| Constant | Value | Meaning |
-| --- | --- | --- |
-| `MEATER_LINK_UDP_PORT` | `7878` | MEATER Link port |
-| `MEATER_LINK_BROADCAST_ADDR` | `"ML.BroadCast"` | declared, **never referenced** elsewhere in this decompile |
-| `MAX_UDP_MSG_LENGTH` | `1500` | one datagram per message, most likely |
-| `MEATER_PROBE_SIM_UDP_PORT` | `7887` | a separate probe-simulator port |
+The MEATER Link classes sit in package `y2` (protocol) and `k3` (sockets):
+
+- **`y2/k`** — the manager. It holds `const/16 7878` and constructs the socket classes with it, twice
+  (init and reconnect). Port **7878**, confirmed as an integer constant, not a string.
+- **`k3/g`** — the receiver. `new DatagramSocket(null)`, `setReuseAddress(true)`,
+  `setReceiveBufferSize(3000)`, `bind(new InetSocketAddress(7878))`. Each received
+  `DatagramPacket` is checked against an expected sender address and handed on as
+  `(bytes, MEATERLinkAddress)`.
+- **`k3/i`** — the sender, thread name `"ML-UDP-sender"`. Destination is resolved per send:
+  `255.255.255.255` first, then, if that fails, the first non-loopback interface's
+  `InterfaceAddress.getBroadcast()`, falling back to `255.255.255.255`. So the app **broadcasts on
+  7878 and also listens on 7878** — one shared port for the whole house, no ephemeral sockets.
+- **`k3/f`** — the runnable that hands a payload plus a `MEATERLinkAddress` to the sender.
+- **`y2/n`** — builds `MeaterLinkHeader` (`meaterLinkIdentifier`, `versionMajor`, `versionMinor`,
+  `messageNum`, `deviceID`) for both the current and the legacy protobuf set.
+- **`y2/l`** — builds `masterStatusMessage` / `masterStatusRequestMessage` envelopes.
+- **`y2/m`** — builds `networkSettingsRequestMessage`.
+- **`y2/b`** — builds `subscriptionMessage`, in both the current and the `legacyprotobuf` variant.
+- **`b3/a`** — wires the service to the sockets.
 
 ### Message envelope (`v3protobuf/MeaterLinkMessage.java`)
 
-One required header (tag 1) plus exactly one message body, tags 2–15:
+One required header (tag 1) plus one body, tags 2–15:
 
-| Tag | Message | Direction (inferred) |
-| --- | --- | --- |
-| 1 | `MeaterLinkHeader` (required) | both |
-| 2 | `SubscriptionMessage` | client → master |
-| 3 | `MasterMessage` | master → client (presence beacon) |
-| 4 | `SetupMessage` | both |
-| 5 | `TemperatureHistoryRequestMessage` | client → master |
-| 6 | `TemperatureHistoryMessage` | master → client |
-| 7 | `BlockFirmwareUpdateMessage` | master → client |
-| 8 | `NetworkSettingsRequestMessage` | client → master |
-| 9 | `NetworkSettingsMessage` | master → client |
-| 10 | `MasterStatusRequestMessage` | client → master |
-| 11 | `MasterStatusMessage` | master → client |
-| 12 | `OngoingRecipeDiscoveryMessage` | master → client |
-| 13 | `OngoingRecipeSubscriptionMessage` | client → master |
-| 14 | `OngoingRecipeMessage` | master → client |
-| 15 | `PingPongMessage` | both |
+| Tag | Message |
+| --- | --- |
+| 1 | `MeaterLinkHeader` (required) |
+| 2 | `SubscriptionMessage` |
+| 3 | `MasterMessage` |
+| 4 | `SetupMessage` |
+| 5 / 6 | `TemperatureHistoryRequestMessage` / `TemperatureHistoryMessage` |
+| 7 | `BlockFirmwareUpdateMessage` |
+| 8 / 9 | `NetworkSettingsRequestMessage` / `NetworkSettingsMessage` |
+| 10 / 11 | `MasterStatusRequestMessage` / `MasterStatusMessage` |
+| 12 / 13 / 14 | `OngoingRecipeDiscoveryMessage` / `…SubscriptionMessage` / `…Message` |
+| 15 | `PingPongMessage` |
 
-### Header (`v3protobuf/MeaterLinkHeader.java`)
+Header defaults in the decompile: `meaterLinkIdentifier = 21578`, `versionMajor = 2`,
+`versionMinor = 1`, `messageNumber = 0`, `deviceID = 0`. `ProtocolParameters` in the 2024 decompile
+also gives `MEATER_LINK_UDP_PORT = 7878`, `MAX_UDP_MSG_LENGTH = 1500`,
+`MEATER_LINK_BROADCAST_ADDR = "ML.BroadCast"` (the name is never resolved in code; the code uses
+`255.255.255.255` and `InterfaceAddress.getBroadcast()`).
 
-`meaterLinkIdentifier = 21578`, `versionMajor = 2`, `versionMinor = 1`,
-`messageNumber = 0`, `deviceId = 0` — i.e. the wire format identifies itself and carries a
-sequence number, which is what a reader would use to drop duplicates and detect loss.
+Serialisation is Square's **Wire** runtime (`ProtoAdapter.encode/decode`), i.e. plain protobuf with
+no length prefix of its own — one datagram carries one message, consistent with the 1500-byte
+limit.
 
-The v1 and v2 variants are present too (`v1protobuf/`, `v2protobuf/`), so the version field is
-meaningful and old blocks may speak 1.x.
+## What is still unknown
 
-## What the decompile does NOT establish
+- **Whether a block answers a stranger.** The app sends a `masterStatusRequestMessage` and/or a
+  `subscriptionMessage` first; what a block requires in `deviceID` (or in the subscription) before it
+  replies is not visible without running it.
+- **The initial exchange order** — request first, or wait for the block's `masterMessage` beacon.
+- **Framing corner cases** for messages over 1500 bytes (temperature history is the likely one).
+- **Pro (`c9e2746c`) addressing**, as noted above.
+- **The block's HTTP server** (`ssv6060-main.bin`) is firmware download only; its port comes from an
+  obfuscated getter.
 
-- **The transport code is absent.** Classes referenced by the readable code (`k`, `x`, `t6`,
-  `g`, `c6`, `e6`, `f8`, `j6`, `l6`, `s6`, `t5`, `y5`) are not in the tree, and a search for
-  `DatagramSocket`, `DatagramChannel`, `MulticastSocket`, `InetSocketAddress` or
-  `NetworkInterface` finds only NanoHTTPD and two activities. So the code that opens port 7878
-  was never decompiled. This is a **partial** decompile, which the old notes did not say.
-- **Framing is unknown.** One protobuf message per datagram is likely (`MAX_UDP_MSG_LENGTH`
-  1500) but not proven; multiplexing or a length prefix would change any implementation.
-- **Whether a block accepts an arbitrary client** is unknown: `SubscriptionMessage` exists,
-  which suggests a subscribe model, but what it must contain (probe ids? device id? auth?) is
-  in the missing code.
-- **The cloud endpoint** is not configurable anywhere in what we have. The outbound leg is
-  authenticated TLS to MEATER's servers; redirecting it would need DNS/TLS interception with a
-  certificate the dock trusts, and nothing suggests that is possible.
-- **The HTTP port** on a block: `BlockFirmwareUpdateActivity` reads it from an obfuscated
-  getter (`this.f9223a0.F()`), so the firmware server's port number is not visible here.
+## What this means
 
-## What would settle it, cheapest first
+Reading a WiFi dock locally is a **UDP broadcast client on port 7878 with protobuf payloads** — no
+cloud, no emulation, no HTTP server of our own. That is a much smaller job than the emulation
+attempt in `halted-udp-server-dev/`, which had to implement the *master* side. Here we only have to
+be a client.
 
-1. **Complete the decompile.** The missing obfuscated packages are in the same APK; a jadx run
-   that keeps every package (`--no-res`, `--show-bad-code`) would expose the UDP transport. No
-   hardware needed. This is the recommended next step.
-2. **A capture from a real block** — `tcpdump -i any -n udp port 7878` while the app talks to
-   it. Confirms framing and whether a third-party client is answered. Needs hardware the owner
-   does not have.
-3. **Community evidence** — someone else's MEATER Link capture. Only worth using if it lands in
-   this repo with its provenance.
+Until a real block is available to test against, the practical route for a user remains the BLE
+relay face where one exists, or the official MEATER cloud integration. The protocol notes above are
+what a KCE-side reader would be built on.
 
-Until one of those exists, KCE supports a WiFi dock through its **BLE relay face** (the
-MEATER Pro dock has none) or through the official MEATER cloud integration. Both are documented
-in the README.
+## How this was obtained
+
+APKMirror has the app (`/apk/apption-labs/meater-smart-meat-thermometer/`): 5.1.0 (Aug 2026),
+4.3.2 (Jul 2024), 4.3.1, 4.3.0, 4.2.0, 4.1.x, 2.11.0, plus a Wear OS build. The files are ~35–86 MB
+and Cloudflare blocks non-browser downloads, so they cannot be fetched from this workspace with
+`curl`; the three used here arrived split into 20 MB parts in `upload/` and were reassembled with
+`cat upload/*.part-* > meater.tar.gz`.
+
+Analysis was done with `androguard` (pure Python, no JVM) on `classes*.dex`: instruction-level scans
+for `DatagramSocket`, for the `7878` constant and for `MeaterLinkMessage` type references. 2.11.0 is
+the useful version — its protocol and socket classes keep readable names, unlike 4.x/5.x.
 
 ## Not to be confused with
 
-- `halted-ble-server-dev/` — making an ESP32 *look like* a MEATER to the app. Opposite direction.
-- `halted-udp-server-dev/` — making an ESP32 *look like a Block* to the app. Also opposite
-  direction, and the harder one (it needs the whole master side).
-- This document — reading a real block. A client, not an emulator, which is why it is a much
-  smaller job if the framing is ever confirmed.
+- `halted-ble-server-dev/` — making an ESP32 look like a MEATER to the app. Opposite direction.
+- `halted-udp-server-dev/` — making an ESP32 look like a Block to the app (the master side).
+- This document — reading a real block. A client, not an emulator.
