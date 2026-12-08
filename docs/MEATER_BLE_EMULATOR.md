@@ -255,3 +255,72 @@ a different question (unknown bootloader, unknown CRC scope, risk of bricking) a
 4. An OTA responder to capture and replay firmware images.
 5. A timestamped peripheral log (connection times, subscriptions, writes) so reconnect behaviour can be
    measured instead of eyeballed.
+
+## A presenter instead: the same probe, served to the app
+
+The emulator answers "what does the app accept". The presenter in `components/meater_presenter/`
+plus [`meater-presenter.yaml`](../meater-presenter.yaml) is that answer as firmware: the board reads
+the probe through its block (or through a charger that re-advertises itself as one) and advertises
+as a MEATER+ itself, so the app connects to the board while Home Assistant gets the same reading.
+
+```
+probe ──BLE──> block or charger ──BLE──> our board ──BLE──> MEATER app
+                                            └──ESPHome API──> Home Assistant
+```
+
+Why it is not optional: a MEATER Block takes one BLE client. Once a board holds it, the phone cannot
+have it, so the fork has to happen on the board. That is also why the app must pair with the board
+once — the flow says so in its own step.
+
+### The gate set it implements
+
+Everything below was measured here, and the presenter is only a port of it:
+
+| Gate | Presenter |
+| --- | --- |
+| Address OUI | `advertised_address`, set as a static random address |
+| Manufacturer data | `7B 03` + `0x80` + eight-byte `device_id` (nine bytes after the company id) |
+| Local name and services | `MEATER`, scan response carries `0x180A` and `a75cc7fc` |
+| Pairing gate | cook setup `caf28e64` present, readable and writable |
+| Plus characteristics | `E03C6CCC`, `1CBFF55E`, `370AABE7`, `22DB81C4`, `BB9B2404` |
+| Firmware gate | `probe_firmware`, default `v9.9.9_0` — newer than the app's bundled version |
+| Ambient | `ra` computed from the ambient the board already publishes, `oa` left at 0 |
+
+The temperature characteristic is filled from the same lambda that publishes the sensor, so the app
+and Home Assistant cannot drift apart. `ra` is derived rather than copied:
+`ra = (ambient_raw - tip_raw) * 1487 / 9424`, which is the inverse of the app's own
+`ambient = tip + (ra - min(48, oa)) * 9424 / 1487`.
+
+### What the app writes
+
+Not acted on, only surfaced. Writes to the cook setup and log-mode characteristics are accepted (a
+characteristic without a write handler breaks the app's exchange), published as raw hex on
+`sensor.*_cook_setup_raw` and `sensor.*_log_mode_raw`, and a `cook active` binary sensor follows the
+log-mode byte (`0x00` at Start Cook, `0x02` when the cook is over, as observed here).
+
+The **target temperature is not decoded**. In the emulator run that carried a whole cook the app
+never wrote the cook setup frame — it read it and computed the estimate itself — so there is no
+sample to decode. The raw sensor exists to catch the first real frame from a real phone; the
+presenter publishes it unchanged rather than guessing a field order.
+
+### One board per probe, and never a self-read
+
+Every board advertises as a MEATER+, so nothing may select a probe by name or service. The
+`ble_client` is pinned to the block's address, and each board has its own `device_id`,
+`advertised_address` and board name. As a backstop, `start_service()` refuses to advertise when
+`source_address` equals `advertised_address`: reading itself would hand the app its own echo, which
+looks like a working probe with a frozen value. The log says so instead.
+
+### Not verified
+
+None of this has been flashed: there is no ESP32 in this workspace. Two things are therefore open,
+and the log is written to name both rather than fail quietly:
+
+- **The advertised address.** A static random address has to carry `11` in its two most significant
+  bits, and the Apption Labs OUI (`B8`, `E4`) does not. A controller that enforces that refuses the
+  address; the component logs the refusal and keeps the chip's own address, which the app may grey
+  out in its scan. Setting the chip's base MAC instead would make the OUI stick, at the cost of
+  changing the WiFi MAC too.
+- **The `ble_client` + server combination on one radio.** Four connection slots are configured; the
+  presenter serves one while the client holds the block. Whether the C3 splits that cleanly is a
+  hardware question, not an emulator one.

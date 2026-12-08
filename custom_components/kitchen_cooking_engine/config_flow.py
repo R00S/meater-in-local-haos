@@ -57,6 +57,16 @@ CONF_PROBE_FAMILY = "probe_family"
 CONF_WRITE_SECRETS = "write_secrets"
 CONF_SECRETS_PATH = "secrets_path"
 PROBE_SKIP = "__skip__"
+# The two ways a probe reaches this integration. The first is the board that reads the probe and
+# serves it on to the official app as well; the second is any sensor that already carries the
+# reading, whoever made it. Both end in a config entry; only the first writes an address.
+CONF_PROBE_PATH = "probe_path"
+PROBE_PATH_ESP32 = "meater_esp32"
+PROBE_PATH_ENTITIES = "entities"
+PROBE_PATH_LABELS = {
+    PROBE_PATH_ESP32: "MEATER via our ESP32 board (relay, and the app keeps working)",
+    PROBE_PATH_ENTITIES: "Sensors that already exist (any brand, MEATER included)",
+}
 # A probe's name and service arrive in the scan response, which a proxy forwards only some of
 # the time; a few more seconds is what turns "model not reported" into a classified probe.
 PROBE_LISTEN_SECONDS = 12
@@ -81,7 +91,7 @@ APPLIANCE_TYPE_MICROWAVE = "microwave"
 APPLIANCE_TYPE_CUSTOM = "custom"
 
 APPLIANCE_TYPES = {
-    APPLIANCE_TYPE_MEATER_PLUS: "MEATER probe (MEATER, MEATER+, Pro, 2 Plus)",
+    APPLIANCE_TYPE_MEATER_PLUS: "Temperature probe (MEATER via ESP32, or existing sensors)",
     APPLIANCE_TYPE_NINJA_COMBI: "Ninja Combi SFP700EU",
     APPLIANCE_TYPE_MULTIFRY: "De'Longhi MultiFry FH1394",
     APPLIANCE_TYPE_STANDARD_OVEN: "Standard Oven",
@@ -267,7 +277,7 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             
             # Route to appropriate configuration step
             if self._selected_appliance_type == APPLIANCE_TYPE_MEATER_PLUS:
-                return await self.async_step_meater_probe()
+                return await self.async_step_probe_path()
             elif self._selected_appliance_type == APPLIANCE_TYPE_NINJA_COMBI:
                 return await self.async_step_ninja_combi()
             elif self._selected_appliance_type == APPLIANCE_TYPE_MULTIFRY:
@@ -292,6 +302,107 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             errors=errors,
             description_placeholders={
                 "info": "Select the type of appliance to add to your kitchen."
+            },
+        )
+
+    async def async_step_probe_path(
+        self, user_input: dict[str, Any] | None = None
+    ) -> config_entries.ConfigFlowResult:
+        """Ask which of the two probe paths this is, before anything else about it is asked.
+
+        Adding a MEATER became a discovery flow of its own, which quietly dropped the older way
+        of pointing the integration at sensors that already exist — the one a user with another
+        brand, or with a MEATER the cloud integration reads, still needs. Both are offered here.
+        """
+        if user_input is not None:
+            if user_input.get(CONF_PROBE_PATH) == PROBE_PATH_ENTITIES:
+                return await self.async_step_probe_entities()
+            return await self.async_step_meater_probe()
+
+        return self.async_show_form(
+            step_id="probe_path",
+            data_schema=vol.Schema(
+                {
+                    vol.Required(CONF_PROBE_PATH, default=PROBE_PATH_ESP32): vol.In(
+                        PROBE_PATH_LABELS
+                    ),
+                }
+            ),
+        )
+
+    async def async_step_probe_entities(
+        self, user_input: dict[str, Any] | None = None
+    ) -> config_entries.ConfigFlowResult:
+        """Take the sensors a probe already publishes, with no board of ours involved."""
+        errors: dict[str, str] = {}
+
+        if user_input is not None:
+            temperature_sensor = (user_input.get(CONF_TEMPERATURE_SENSOR) or "").strip()
+            if not temperature_sensor or self.hass.states.get(temperature_sensor) is None:
+                errors[CONF_TEMPERATURE_SENSOR] = "sensor_not_found"
+            else:
+                self._config_data.update(
+                    {
+                        CONF_APPLIANCE_TYPE: APPLIANCE_TYPE_MEATER_PLUS,
+                        CONF_TEMPERATURE_SENSOR: temperature_sensor,
+                        CONF_AMBIENT_SENSOR: (user_input.get(CONF_AMBIENT_SENSOR) or "").strip(),
+                        CONF_BATTERY_SENSOR: (user_input.get(CONF_BATTERY_SENSOR) or "").strip(),
+                        CONF_INDICATOR_LIGHT: (user_input.get(CONF_INDICATOR_LIGHT) or "").strip(),
+                        CONF_NOTIFY_SERVICE: (user_input.get(CONF_NOTIFY_SERVICE) or "").strip(),
+                        CONF_TTS_ENTITY: (user_input.get(CONF_TTS_ENTITY) or "").strip(),
+                        CONF_MEDIA_PLAYER: (user_input.get(CONF_MEDIA_PLAYER) or "").strip(),
+                        CONF_PERSISTENT_NOTIFICATIONS: user_input.get(
+                            CONF_PERSISTENT_NOTIFICATIONS, True
+                        ),
+                        CONF_TEMPERATURE_UNIT: user_input.get(
+                            CONF_TEMPERATURE_UNIT, TEMP_CELSIUS
+                        ),
+                        CONF_AUTO_SHUTOFF: True,
+                        CONF_AUTO_START: False,
+                    }
+                )
+                await self.async_set_unique_id(f"kce_{temperature_sensor}")
+                self._abort_if_unique_id_configured()
+                return self.async_create_entry(
+                    title=user_input.get(CONF_APPLIANCE_NAME)
+                    or temperature_sensor,
+                    data=self._config_data,
+                )
+
+        return self.async_show_form(
+            step_id="probe_entities",
+            data_schema=vol.Schema(
+                {
+                    vol.Optional(CONF_APPLIANCE_NAME, default=""): str,
+                    vol.Required(CONF_TEMPERATURE_SENSOR): selector.EntitySelector(
+                        selector.EntitySelectorConfig(domain="sensor")
+                    ),
+                    vol.Optional(CONF_AMBIENT_SENSOR, default=""): selector.EntitySelector(
+                        selector.EntitySelectorConfig(domain="sensor")
+                    ),
+                    vol.Optional(CONF_BATTERY_SENSOR, default=""): selector.EntitySelector(
+                        selector.EntitySelectorConfig(domain="sensor")
+                    ),
+                    vol.Optional(CONF_INDICATOR_LIGHT, default=""): selector.EntitySelector(
+                        selector.EntitySelectorConfig(domain=["light", "switch"])
+                    ),
+                    vol.Optional(CONF_NOTIFY_SERVICE, default=""): str,
+                    vol.Optional(CONF_TTS_ENTITY, default=""): str,
+                    vol.Optional(CONF_MEDIA_PLAYER, default=""): selector.EntitySelector(
+                        selector.EntitySelectorConfig(domain="media_player")
+                    ),
+                    vol.Optional(CONF_PERSISTENT_NOTIFICATIONS, default=True): bool,
+                    vol.Required(
+                        CONF_TEMPERATURE_UNIT, default=TEMP_CELSIUS
+                    ): vol.In([TEMP_CELSIUS, TEMP_FAHRENHEIT]),
+                }
+            ),
+            errors=errors,
+            description_placeholders={
+                "hint": (
+                    "Any sensor works: another brand, a template sensor, a MEATER the cloud "
+                    "integration already reads. Nothing is written to secrets.yaml here."
+                )
             },
         )
 
@@ -335,7 +446,7 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             else:
                 errors.update(await self._async_write_probe_address(probe, user_input))
                 if not errors:
-                    return await self.async_step_meater_probe_done()
+                    return await self.async_step_meater_esp32_flash()
 
         options = {PROBE_SKIP: "Not now — continue without the address"}
         for probe in self._probes or []:
@@ -396,7 +507,7 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
                 if not errors:
                     self._pending_probe = None
                     self._pending_input = {}
-                    return await self.async_step_meater_probe_done()
+                    return await self.async_step_meater_esp32_flash()
 
         return self.async_show_form(
             step_id="meater_probe_family",
@@ -477,7 +588,8 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             return await self._async_create_meater_entry()
 
         summary = self._probe_summary
-        entities = meater_setup.expected_entities(self._probe_family, self._probe_slot)
+        slot = 1 if self._probe_family == meater_setup.FAMILY_PRESENTER else self._probe_slot
+        entities = meater_setup.expected_entities(self._probe_family, slot)
         if entities:
             summary += (
                 f" The entry will read {entities['temperature_sensor']}, "
@@ -498,9 +610,42 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             description_placeholders={"summary": summary},
         )
 
+    async def async_step_meater_esp32_flash(
+        self, user_input: dict[str, Any] | None = None
+    ) -> config_entries.ConfigFlowResult:
+        """Say what to flash, and what changes when the app connects to the board instead.
+
+        The address is already in secrets.yaml at this point; the one thing a user cannot guess is
+        that the block takes a single BLE client, so the phone has to pair with the board from
+        now on. That is stated here rather than left to a README.
+        """
+        if user_input is not None:
+            # From here the board is what the app talks to, so the entities are the presenter's.
+            self._probe_family = meater_setup.FAMILY_PRESENTER
+            return await self.async_step_meater_probe_done()
+
+        yaml_file = meater_setup.yaml_file_for_slot(meater_setup.FAMILY_PRESENTER, 1)
+        entities = meater_setup.expected_entities(meater_setup.FAMILY_PRESENTER, 1)
+        return self.async_show_form(
+            step_id="meater_esp32_flash",
+            data_schema=vol.Schema({}),
+            description_placeholders={
+                "yaml_file": yaml_file,
+                "secrets_key": self._secrets_key
+                or meater_setup.SECRETS_KEY_BY_FAMILY[meater_setup.FAMILY_PRESENTER],
+                "address": self._probe_address or "the address you chose",
+                "temperature_sensor": entities.get("temperature_sensor", ""),
+                "ambient_sensor": entities.get("ambient_sensor", ""),
+                "battery_sensor": entities.get("battery_sensor", ""),
+            },
+        )
+
     async def _async_create_meater_entry(self) -> config_entries.ConfigFlowResult:
         """Create the MEATER entry with the entities its firmware file will create."""
-        entities = meater_setup.expected_entities(self._probe_family, self._probe_slot)
+        # The presenter is one board per probe with no " 2" suffixes: a second probe is a second
+        # board with its own name, not a second slot in the bundled file.
+        slot = 1 if self._probe_family == meater_setup.FAMILY_PRESENTER else self._probe_slot
+        entities = meater_setup.expected_entities(self._probe_family, slot)
         if entities:
             qualifier = meater_setup.BOARD_NAME_BY_FAMILY.get(self._probe_family, "meater")
         else:
@@ -590,20 +735,20 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             return (
                 f"Found {probe['label']} at {probe['address']} and did not write it. "
                 f"Set {self._secrets_key or probe['secrets_key']} in secrets.yaml and flash "
-                f"{meater_setup.yaml_file_for_slot(probe['family'], self._probe_slot)}."
+                f"{meater_setup.yaml_file_for_slot(meater_setup.FAMILY_PRESENTER, 1)}."
             )
         result = self._secrets_result
         if not result.get("changed"):
             return (
                 f"{result['key']} in {result['path']} already held {probe['address']} — nothing "
                 f"changed. Next: ESPHome → "
-                f"{meater_setup.yaml_file_for_slot(probe['family'], self._probe_slot)} → Install."
+                f"{meater_setup.yaml_file_for_slot(meater_setup.FAMILY_PRESENTER, 1)} → Install."
             )
         backup = f" Previous file kept as {result['backup']}." if result.get("backup") else ""
         return (
             f"Wrote {result['key']}: {probe['address']} to {result['path']}.{backup} "
             f"Next: ESPHome → "
-            f"{meater_setup.yaml_file_for_slot(probe['family'], self._probe_slot)} → Install."
+            f"{meater_setup.yaml_file_for_slot(meater_setup.FAMILY_PRESENTER, 1)} → Install."
         )
 
     async def async_step_ninja_combi(

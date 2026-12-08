@@ -11,6 +11,49 @@
           "temperature_unit": "Temperature Unit"
         }
       },
+      "probe_path": {
+        "title": "How is this probe read?",
+        "description": "Two paths, and they end in the same kind of entry. Pick the first if you have our ESP32 board: it holds the probe's one connection and serves the same reading to Home Assistant and to the MEATER app. Pick the second for a probe that already publishes its temperature as a sensor — another brand, a template sensor, or a MEATER the cloud integration reads.",
+        "data": {
+          "probe_path": "Probe path"
+        },
+        "data_description": {
+          "probe_path": "MEATER via our ESP32 writes the probe's address to secrets.yaml and tells you which firmware file to flash. Sensors that already exist asks for entity ids and nothing else."
+        }
+      },
+      "probe_entities": {
+        "title": "Probe sensors",
+        "description": "{hint}",
+        "data": {
+          "name": "Name (optional)",
+          "temperature_sensor": "Temperature sensor (probe tip)",
+          "ambient_sensor": "Ambient temperature sensor (optional)",
+          "battery_sensor": "Battery level sensor (optional)",
+          "indicator_light": "Indicator light (optional)",
+          "notify_service": "Mobile app notify service (optional)",
+          "tts_entity": "TTS entity (optional)",
+          "media_player": "Media player for announcements (optional)",
+          "persistent_notifications": "Show cooking notifications in the sidebar",
+          "temperature_unit": "Temperature unit"
+        },
+        "data_description": {
+          "name": "What the entry is called in Home Assistant; the temperature sensor's id is used when this is empty",
+          "temperature_sensor": "The sensor that carries the meat temperature, e.g. sensor.my_probe_tip",
+          "ambient_sensor": "The sensor that carries the oven or grill temperature; improves the time estimate",
+          "battery_sensor": "The probe's battery level, if it publishes one",
+          "indicator_light": "A light or switch that changes colour from blue to red as the cook approaches its target",
+          "notify_service": "Developer Tools → Actions → search 'notify.mobile_app'; enter the part after 'notify.'",
+          "tts_entity": "Used for spoken announcements, e.g. tts.google_en_com",
+          "media_player": "The speaker the announcements play on",
+          "persistent_notifications": "Show cooking notifications in the Home Assistant sidebar",
+          "temperature_unit": "Celsius or Fahrenheit, for display and for target temperatures"
+        }
+      },
+      "meater_esp32_flash": {
+        "title": "Flash the ESP32",
+        "description": "Next: flash {yaml_file} on the board that reads the probe. It connects to {address} (the address in {secrets_key}) and serves the same probe on to the MEATER app. From now on the app pairs with this board, not with the block: a MEATER Block takes one BLE client and this board is it, so the phone has to be told the same thing once. When the board is online it creates {temperature_sensor}, {ambient_sensor} and {battery_sensor}; if you renamed the board, pick your own ids afterwards in Configure. Nothing is lost if you flash it later — press Submit and the entry waits for those entities.",
+        "data": {}
+      },
       "meater_probe": {
         "title": "Find your MEATER probe",
         "description": "Heard {found} MEATER device(s). {reason}",

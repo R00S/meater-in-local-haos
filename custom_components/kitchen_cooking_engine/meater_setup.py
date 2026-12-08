@@ -39,15 +39,20 @@ FAMILY_PRO = "pro"
 FAMILY_RELAY = "relay"
 FAMILY_DOCK = "dock"
 FAMILY_UNKNOWN = "unknown"
+# Not a family a probe advertises: the board that reads a probe and serves it on to the app. The
+# address it is given is the same one the plain reader takes, because the relay is what is read.
+FAMILY_PRESENTER = "presenter"
 
 # Which secrets key and which YAML file belong to each family.
 SECRETS_KEY_BY_FAMILY: dict[str, str] = {
     FAMILY_PLUS: "meater_mac_address",
     FAMILY_PRO: "meater_pro_mac_address",
+    FAMILY_PRESENTER: "meater_mac_address",
 }
 YAML_FILE_BY_FAMILY: dict[str, str] = {
     FAMILY_PLUS: "meater.yaml",
     FAMILY_PRO: "meater-pro.yaml",
+    FAMILY_PRESENTER: "meater-presenter.yaml",
 }
 
 # `esphome: name:` in the bundled files. The board name is what Home Assistant prefixes every
@@ -55,6 +60,7 @@ YAML_FILE_BY_FAMILY: dict[str, str] = {
 BOARD_NAME_BY_FAMILY: dict[str, str] = {
     FAMILY_PLUS: "meater",
     FAMILY_PRO: "meater-pro",
+    FAMILY_PRESENTER: "meater-presenter",
 }
 
 # Which file to flash for a family's first and second probe. The second probe shares the board
@@ -65,6 +71,7 @@ YAML_FILE_BY_SLOT: dict[tuple[str, int], str] = {
     (FAMILY_PLUS, 2): "meater-two.yaml",
     (FAMILY_PRO, 1): "meater-pro.yaml",
     (FAMILY_PRO, 2): "meater-pro-two.yaml",
+    (FAMILY_PRESENTER, 1): "meater-presenter.yaml",
 }
 
 # The entities those files create. Home Assistant builds an entity_id from the board name plus
@@ -78,6 +85,7 @@ LABEL_BY_FAMILY: dict[str, str] = {
     FAMILY_RELAY: "MEATER Block / Smart Charger (relay)",
     FAMILY_DOCK: "MEATER charger",
     FAMILY_UNKNOWN: "MEATER (model not reported)",
+    FAMILY_PRESENTER: "MEATER+ presenter (this board serves the app)",
 }
 
 # Why a probe that was heard still cannot be written, as a translation key. A probe or relay

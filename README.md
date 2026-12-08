@@ -734,6 +734,31 @@ The data structure is informed by the MEATER app's organization (for comprehensi
    > official [MEATER cloud integration](https://www.home-assistant.io/integrations/meater/) to keep
    > the dock's chain and its range.
    >
+   > **Our ESP32 can serve the probe to the app too (the presenter).** A MEATER Block takes one
+   > BLE client. When the board holds it, the phone cannot — so [`meater-presenter.yaml`](meater-presenter.yaml)
+   > does both halves: it reads the probe through the block and advertises as a MEATER+ itself, so
+   > the app connects to the board instead of the block and sees the same reading. One probe per
+   > board, no `bluetooth_proxy` on that board (the two would compete for the BLE stack), and the
+   > app must pair with the board once. The values come from the same lambdas that publish the
+   > sensors, so the app and Home Assistant cannot drift apart. What the app *writes* is accepted
+   > and surfaced — a `cook active` binary sensor and the raw cook-setup and log-mode frames —
+   > because this is a fork of the data, not a replacement for the probe. Note that this file has
+   > not been flashed on hardware here; the gate set it implements is the one measured in the
+   > emulator (`docs/MEATER_BLE_EMULATOR.md`), and the advertised address is the one part a real
+   > controller may refuse (see the presenter section there).
+   >
+   > **Several boards, one block each.** Every presenter advertises as a MEATER+, so nothing may
+   > discover a probe by name or service: the `ble_client` is pinned to the block's address and
+   > each board carries its own `device_id`, `advertised_address` and board name. A client that
+   > picked up "a MEATER" could bind to another board's presenter — or its own — and then answer
+   > the app with its own echo. As a backstop the component refuses to advertise at all when
+   > `source_address` equals `advertised_address`, and logs why instead of looking healthy.
+   >
+   > **Two ways to add a probe:** the setup asks once. *MEATER via our ESP32 board* hears the probe
+   > or relay, writes its address to `secrets.yaml` and tells you which firmware to flash. *Sensors
+   > that already exist* takes entity ids and nothing else — any brand, a template sensor, or a
+   > MEATER the cloud integration reads.
+   >
    > **More than one probe?** Add each probe on its own. The first of a family is written to
    > `meater_mac_address` / `meater_pro_mac_address`; a second one goes to
    > `meater_mac_address_2` / `meater_pro_mac_address_2`, so the probe that already works keeps
