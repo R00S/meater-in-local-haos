@@ -12,3 +12,8 @@
 android/       export-ignore
 android/**     export-ignore
 *.apk          export-ignore
+
+# The upload folder holds large third-party archives in slices; keep them out of
+# the generated archives so the tag archive stays far below the 100 MiB limit.
+upload/        export-ignore
+upload/**      export-ignore
