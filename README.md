@@ -722,8 +722,17 @@ The data structure is informed by the MEATER app's organization (for comprehensi
    > [`meater-pro.yaml`](meater-pro.yaml) reads. Its own charger dock advertises `dcbb67ca-…`
    > (local name "MEATER2") and is *not* a connection target at all: no temperature or battery
    > characteristics, and a connect attempt answers ATT `0x0e` ([Emkraan's `const.py`](https://github.com/Emkraan/homeassistant-meater/blob/main/custom_components/meater_ble/const.py)).
-   > The dock is not a relay, so nothing is bypassed by reading the probe; a Block or Smart
-   > Charger is the separate accessory that does relay, and it is offered as one.
+   > That dock is not "nothing", though: MEATER's own Pro guide calls it a Bluetooth repeater —
+   > "The probe connects to the charger via Bluetooth … the Bluetooth repeater charger boosts the
+   > signal to your phone or tablet", and "The probe can only connect to your mobile device through
+   > the charger; there is no way for MEATER Pro probes to connect directly to the MEATER app"
+   > ([Probe-to-Charger Connection – MEATER Pro](https://support.meater.com/hc/en-us/articles/37213637659675)).
+   > It relays, but only as the app's own link: no readable temperature or battery characteristics,
+   > so there is nothing for the ESP32 to connect to. Reading a Pro locally therefore takes the
+   > probe's single connection away from the dock, which leaves the app and the cloud blind — the
+   > same either/or as everywhere else. Pick one: an ESP32 near the cook for a local cook, or the
+   > official [MEATER cloud integration](https://www.home-assistant.io/integrations/meater/) to keep
+   > the dock's chain and its range.
    >
    > **More than one probe?** Add each probe on its own. The first of a family is written to
    > `meater_mac_address` / `meater_pro_mac_address`; a second one goes to

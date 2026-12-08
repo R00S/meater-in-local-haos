@@ -1,7 +1,10 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.13 - A MEATER Block / Smart Charger is offered as the relay it is
+Last Change: v0.10.9.14 - MEATER's own Pro guide says the Pro charger is a Bluetooth repeater
+that the app depends on, not an empty dock, so the README now says what local reading
+costs there: the dock keeps the app chain and its range, the ESP32 keeps the cook local.
+v0.10.9.13 - A MEATER Block / Smart Charger is offered as the relay it is
 and the step asks which probe model it relays, since its advertisement never names a
 MEATER service; the charger remains the only thing refused. The Pro's own dock is not
 a relay at all, so reading a Pro directly bypasses nothing.
