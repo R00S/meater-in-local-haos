@@ -1,7 +1,11 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.12 - The Pro / 2 Plus question is answered from Emkraan's const.py:
+Last Change: v0.10.9.13 - A MEATER Block / Smart Charger is offered as the relay it is
+and the step asks which probe model it relays, since its advertisement never names a
+MEATER service; the charger remains the only thing refused. The Pro's own dock is not
+a relay at all, so reading a Pro directly bypasses nothing.
+v0.10.9.12 - The Pro / 2 Plus question is answered from Emkraan's const.py:
 c9e2746c is the probe itself and dcbb67ca is its dock, which is not connectable at all, so
 there is no relay to bypass for a Pro; a MEATER Block or Smart Charger is a separate
 connectable device that this repo does not offer yet.

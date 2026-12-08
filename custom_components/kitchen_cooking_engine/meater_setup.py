@@ -28,9 +28,15 @@ MEATER_PLUS_SERVICE = "a75cc7fc-c956-488f-ac2a-2dbc08b63a04"
 MEATER_PRO_SERVICE = "c9e2746c-59f1-4e54-a0dd-e1e54555cf8b"
 MEATER_DOCK_SERVICE = "dcbb67ca-64fb-41a3-99d1-5d9fd8cf33ca"
 
+# Standard Device Information Service (Bluetooth SIG 0x180A). A MEATER Block or Smart Charger
+# relays a docked probe through the same GATT interface as a probe, but advertises this service
+# instead of a MEATER one — the MEATER service is a GATT-layer detail there, only visible after
+# connecting. So the address is a real target even though the family is not advertised.
+DEVICE_INFO_SERVICE = "0000180a-0000-1000-8000-00805f9b34fb"
+
 FAMILY_PLUS = "plus"
 FAMILY_PRO = "pro"
-FAMILY_BLOCK = "block"
+FAMILY_RELAY = "relay"
 FAMILY_DOCK = "dock"
 FAMILY_UNKNOWN = "unknown"
 
@@ -69,15 +75,15 @@ ENTITY_SUFFIX_BY_SLOT: dict[int, str] = {1: "", 2: "_2"}
 LABEL_BY_FAMILY: dict[str, str] = {
     FAMILY_PLUS: "MEATER / MEATER+",
     FAMILY_PRO: "MEATER Pro / MEATER 2 Plus",
-    FAMILY_BLOCK: "MEATER Block",
+    FAMILY_RELAY: "MEATER Block / Smart Charger (relay)",
     FAMILY_DOCK: "MEATER charger",
     FAMILY_UNKNOWN: "MEATER (model not reported)",
 }
 
-# Why a probe that was heard still cannot be written, as a translation key. A probe whose
-# model was not advertised has no error: its address is certain, so the user picks the family.
+# Why a probe that was heard still cannot be written, as a translation key. A probe or relay
+# whose model was not advertised has no error: its address is certain, so the user picks the
+# family. Only the charger has nothing to connect to.
 ERROR_KEY_BY_FAMILY: dict[str, str] = {
-    FAMILY_BLOCK: "probe_is_block",
     FAMILY_DOCK: "probe_is_charger",
 }
 
@@ -111,9 +117,10 @@ def classify_probe(
 ) -> dict[str, Any] | None:
     """Describe what a heard advertisement is, or None when it is not a MEATER.
 
-    The family decides both the secrets key and which YAML file reads the probe. A Block and
-    a charger are heard too, and both are reported so the user is told why they cannot be
-    used instead of silently getting nothing.
+    The family decides both the secrets key and which YAML file reads the probe. A Block or
+    Smart Charger is heard too: it is a relay we can read, but it advertises no MEATER service,
+    so its family cannot be read off the advertisement and the user picks it. A charger is
+    reported so the user is told why it cannot be used instead of silently getting nothing.
 
     A probe advertises its name and service UUID in the scan response and the manufacturer
     data in the primary packet. A proxy that drops the scan response leaves the address
@@ -135,8 +142,15 @@ def classify_probe(
         family = FAMILY_PLUS
     elif MEATER_DOCK_SERVICE in services:
         family = FAMILY_DOCK
-    elif "block" in lowered_name:
-        family = FAMILY_BLOCK
+    elif "block" in lowered_name or "smart charger" in lowered_name:
+        # A Block / Smart Charger relays through the probe's GATT interface and answers a
+        # connection, so its address is worth writing — but which family's payload the relay
+        # carries is not in the advertisement (the service UUID lives in GATT). Ask.
+        family = FAMILY_RELAY
+    elif DEVICE_INFO_SERVICE in services and APPTION_LABS_MANUFACTURER_ID in manufacturer:
+        # The same relay when its name did not come through: it advertises the standard Device
+        # Information service plus the Apption Labs manufacturer ID instead of a MEATER service.
+        family = FAMILY_RELAY
     elif APPTION_LABS_MANUFACTURER_ID in manufacturer:
         family = FAMILY_UNKNOWN
     else:
@@ -217,7 +231,7 @@ def probe_option_label(probe: Mapping[str, Any]) -> str:
         label += f" ({probe['rssi']} dBm)"
     if not probe.get("usable"):
         reason = {
-            FAMILY_BLOCK: "base station, not a probe",
+            FAMILY_RELAY: "relay for its probe — you pick the probe model on the next screen",
             FAMILY_DOCK: "charger, cannot be connected to",
             FAMILY_UNKNOWN: "model not reported — you pick it on the next screen",
         }.get(probe["family"], "cannot be used")
@@ -226,8 +240,12 @@ def probe_option_label(probe: Mapping[str, Any]) -> str:
 
 
 def needs_family_choice(probe: Mapping[str, Any]) -> bool:
-    """True when only the address was heard, so the user has to say which probe it is."""
-    return probe.get("family") == FAMILY_UNKNOWN
+    """True when the address is good but the family was not advertised, so the user says it.
+
+    Covers a probe whose scan response a proxy dropped, and a Block / Smart Charger relay, whose
+    advertisement never names a MEATER service in the first place.
+    """
+    return probe.get("family") in (FAMILY_UNKNOWN, FAMILY_RELAY)
 
 
 def family_probe(
@@ -238,8 +256,8 @@ def family_probe(
 ) -> dict[str, Any]:
     """Describe a probe by the family the user chose, not by what it advertised.
 
-    The address came from the probe itself, so the only missing piece was the scan response
-    that names the model. A family that cannot take an address (Block, charger) is refused.
+    The address came from the probe or relay itself, so the only missing piece was the
+    advertisement that names the model. A family that cannot take an address (charger) is refused.
     """
     secrets_key = SECRETS_KEY_BY_FAMILY.get(family)
     if secrets_key is None:

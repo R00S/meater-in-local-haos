@@ -20,7 +20,7 @@
           "secrets_path": "ESPHome secrets.yaml"
         },
         "data_description": {
-          "probe_address": "The probe is heard over Bluetooth without being connected. A charger or a Block is listed too, but cannot be used — it will say why. If a probe's model did not come through, you pick it on the next screen. The ESP32 connects to whatever advertises the MEATER service: a MEATER+ charger relays the probe and advertises as one, so that chain works as it is, while a MEATER Block base station or the phone app holds a probe's single connection — there the MEATER Cloud integration is the route that keeps them.",
+          "probe_address": "The probe is heard over Bluetooth without being connected. A charger is listed too and says why it cannot be used. A MEATER Block or Smart Charger is offered as the relay it is: it serves the docked probe through the same connection, but it does not advertise which MEATER it relays, so you pick the model on the next screen. A MEATER+ charger relays the probe and advertises as one, so that chain works as it is, while a phone app holding a probe's single connection means the MEATER Cloud integration is the route that keeps it.",
           "write_secrets": "Writes meater_mac_address or meater_pro_mac_address into the file the ESPHome build reads. The previous file is kept as secrets.yaml.bak.",
           "secrets_path": "Only change this if your ESPHome add-on keeps its configuration somewhere other than /config/esphome."
         }
@@ -78,7 +78,6 @@
       "sensor_not_found": "That sensor does not exist yet. Flash the ESP32 and pick the sensor it creates.",
       "no_probes_found": "That probe was not heard. Try again with the probe out of its charger.",
       "probe_is_charger": "That is the MEATER charger. It answers a connection with an error; pick the probe itself.",
-      "probe_is_block": "That is the MEATER Block base station. Its probes advertise separately — pick one of those.",
       "secrets_write_failed": "The address could not be written to secrets.yaml. Check the path and its permissions."
     },
     "abort": {

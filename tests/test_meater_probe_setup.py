@@ -59,11 +59,34 @@ class ClassifyProbeTest(unittest.TestCase):
         self.assertTrue(probe["usable"])
         self.assertEqual(probe["secrets_key"], "meater_mac_address")
 
-    def test_block_is_a_base_station_not_a_probe(self):
-        probe = meater_setup.classify_probe("MEATER Block")
-        self.assertEqual(probe["family"], meater_setup.FAMILY_BLOCK)
+    def test_a_block_relay_is_offered_and_asks_for_the_probe_model(self):
+        # A Block / Smart Charger relays a docked probe through the probe's GATT interface but
+        # advertises the standard Device Information service, never a MEATER one - the service
+        # UUID is only visible after connecting. So the address is a real target and the family
+        # has to come from the user.
+        probe = meater_setup.classify_probe(
+            "MEATER Block",
+            [meater_setup.DEVICE_INFO_SERVICE],
+            [meater_setup.APPTION_LABS_MANUFACTURER_ID],
+        )
+        self.assertEqual(probe["family"], meater_setup.FAMILY_RELAY)
         self.assertFalse(probe["usable"])
         self.assertIsNone(probe["secrets_key"])
+        self.assertIsNone(probe["error_key"])
+        self.assertTrue(meater_setup.needs_family_choice(probe))
+
+    def test_a_block_is_recognised_by_its_name_too(self):
+        probe = meater_setup.classify_probe(
+            "MEATER Block", manufacturer_ids=[meater_setup.APPTION_LABS_MANUFACTURER_ID]
+        )
+        self.assertEqual(probe["family"], meater_setup.FAMILY_RELAY)
+        self.assertTrue(meater_setup.needs_family_choice(probe))
+
+    def test_a_relay_address_takes_the_family_the_user_chose(self):
+        probe = meater_setup.family_probe("AA:BB:CC:DD:EE:10", meater_setup.FAMILY_PRO)
+        self.assertTrue(probe["usable"])
+        self.assertEqual(probe["secrets_key"], "meater_pro_mac_address")
+        self.assertEqual(probe["yaml_file"], "meater-pro.yaml")
 
     def test_apption_labs_id_alone_asks_for_the_model_instead_of_refusing(self):
         # A proxy that drops the scan response leaves only the manufacturer data, which is
