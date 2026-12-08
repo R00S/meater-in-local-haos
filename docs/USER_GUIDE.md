@@ -186,6 +186,18 @@ Select **Temperature Probe** when you have any wireless meat thermometer whose s
 
 > **ThermoWorks Smoke note.** This integration only exposes °F values. Set the KCE **Measurement System** to **US (°F)** before configuring this probe type.
 
+#### MEATER / MEATER+ through an ESP32 presenter
+
+A MEATER block takes one Bluetooth connection, so it cannot serve Home Assistant and the phone app
+at the same time. The ESP32 presenter in this repository reads the block and serves the same probe
+to the app, so one reading reaches both. The setup flow offers this path: select **Temperature
+Probe**, then the MEATER option, and flash an ESP32 with `meater-presenter.yaml` — the file and the
+flash steps are in the README. After the board is online the flow finds its sensors by name and
+shows them in a picker, because the entity ids depend on which device Home Assistant saw first (a
+board that used to be a plain reader keeps `sensor.<old_name>_tip_temperature`). The app pairs with
+the board once and then shows the same probe. The target temperature you set in the app does not
+reach the board: only the cook start and the cook end arrive.
+
 #### Configuration fields
 
 Configuration fields:

@@ -1,7 +1,11 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.33 - The presenter's sensors are found, not assumed: the flow tries the
+Last Change: v0.10.10.0 - The presenter's app connection works end to end: the Plus state
+characteristic follows the block's link instead of the app's own, and the five Plus characteristics
+carry notify, which is what the app subscribes to. The app lists the board as a MEATER+, connects,
+shows the probe and starts a cook.
+v0.10.9.33 - The presenter's sensors are found, not assumed: the flow tries the
 bundled entity ids, then the board's sensor names (a board that already existed keeps the ids it
 was first given), and shows the result in a picker. The presenter also advertises an Apption Labs
 address and the name MEATER, the two things the app's scan filters on.

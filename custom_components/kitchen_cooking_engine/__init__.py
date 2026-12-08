@@ -1,7 +1,11 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.33 - The presenter's sensors are found, not assumed: the flow tries the
+Last Change: v0.10.10.0 - The presenter's app connection works end to end: the Plus state
+characteristic follows the block's link instead of the app's own, and the five Plus characteristics
+carry notify, which is what the app subscribes to. The app lists the board as a MEATER+, connects,
+shows the probe and starts a cook.
+v0.10.9.33 - The presenter's sensors are found, not assumed: the flow tries the
 bundled entity ids, then the board's sensor names (a board that already existed keeps the ids it
 was first given), and shows the result in a picker. The presenter also advertises an Apption Labs
 address and the name MEATER, the two things the app's scan filters on.
@@ -255,7 +259,7 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.10.9.33"
+__version__ = "0.10.10.0"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"
