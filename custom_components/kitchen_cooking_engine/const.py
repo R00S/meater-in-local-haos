@@ -1,7 +1,10 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.9.9 - Two probes of one family share one board: meater-two.yaml and
+Last Change: v0.10.9.10 - The MEATER+ charger relays the probe and advertises as a MEATER, so
+the local reader is not a bypass for that family; the docs now separate that chain from a
+MEATER Block base station, where a probe's single connection is what limits us.
+v0.10.9.9 - Two probes of one family share one board: meater-two.yaml and
 meater-pro-two.yaml include the per-probe block file twice, so the first probe keeps its
 entities and the second arrives as *_2. The docs also say plainly that reading a probe locally
 means a MEATER Block/app cannot hold it at the same time.

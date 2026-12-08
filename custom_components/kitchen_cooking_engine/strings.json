@@ -37,7 +37,7 @@
           "secrets_path": "ESPHome secrets.yaml"
         },
         "data_description": {
-          "probe_address": "The probe is heard over Bluetooth without being connected. A charger or a Block is listed too, but cannot be used — it will say why. If a probe's model did not come through, you pick it on the next screen. The ESP32 connects to the probe itself, so a MEATER Block or the phone app cannot hold that probe at the same time; with a Block you may prefer the MEATER Cloud integration.",
+          "probe_address": "The probe is heard over Bluetooth without being connected. A charger or a Block is listed too, but cannot be used — it will say why. If a probe's model did not come through, you pick it on the next screen. The ESP32 connects to whatever advertises the MEATER service: a MEATER+ charger relays the probe and advertises as one, so that chain works as it is, while a MEATER Block base station or the phone app holds a probe's single connection — there the MEATER Cloud integration is the route that keeps them.",
           "write_secrets": "Writes meater_mac_address or meater_pro_mac_address into the file the ESPHome build reads. The previous file is kept as secrets.yaml.bak.",
           "secrets_path": "Only change this if your ESPHome add-on keeps its configuration somewhere other than /config/esphome."
         }

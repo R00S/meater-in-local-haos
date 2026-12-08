@@ -704,11 +704,16 @@ The data structure is informed by the MEATER app's organization (for comprehensi
    > (`sensor.meater_tip_temperature`, `sensor.meater_pro_tip_temperature` and friends) and
    > finishes. If your board has another name, pick the entities in *Configure*.
    >
-   > **Block or app in use?** A probe accepts one BLE connection. Reading it from the ESP32 means
-   > the MEATER Block's display and the app/cloud cannot be connected at the same time — it is
-   > either the local reader or the block/app. With a Block, [MEATER Cloud](https://www.home-assistant.io/integrations/meater/)
-   > is usually the better route: the block keeps its screen and its range boost, and KCE reads
-   > the cloud integration's sensors like any other entity.
+   > **MEATER+ charger in the chain:** the charger takes the probe's connection and re-advertises
+   > itself as a MEATER, so the board reads it *through* the charger — probe → charger → ESP32 —
+   > and nothing is bypassed (reported from the owner's MEATER+ setup). The address the setup
+   > flow writes is then the charger's, which is exactly the right one.
+   >
+   > **MEATER Block (four-probe base station):** there each probe holds one BLE connection of its
+   > own, so a probe the block or the phone app is holding cannot be read by the ESP32 at the same
+   > time. For that setup [MEATER Cloud](https://www.home-assistant.io/integrations/meater/) keeps
+   > the block's display and its range boost, and KCE reads the cloud sensors like any other
+   > entity.
    >
    > **More than one probe?** Add each probe on its own. The first of a family is written to
    > `meater_mac_address` / `meater_pro_mac_address`; a second one goes to
