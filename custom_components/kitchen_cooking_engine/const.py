@@ -1,7 +1,12 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 8 Dec 2026
-Last Change: v0.10.10.0 - The presenter's app connection works end to end: the Plus state
+Last Change: v0.11.0.0 - The setup flow asks which MEATER product the app should see and names the
+matching presenter file to flash: MEATER+ (accepted for any probe), plain MEATER, or MEATER 2 / Pro.
+The board, the secrets and the sensors are identical in all three; only the file and what the app is
+shown change. The choice is recorded with the entry, and the picker looks for the entity ids of that
+file's board name.
+v0.10.10.0 - The presenter's app connection works end to end: the Plus state
 characteristic follows the block's link instead of the app's own, and the five Plus characteristics
 carry notify, which is what the app subscribes to. The app lists the board as a MEATER+, connects,
 shows the probe and starts a cook.

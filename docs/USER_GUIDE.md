@@ -191,8 +191,12 @@ Select **Temperature Probe** when you have any wireless meat thermometer whose s
 A MEATER block takes one Bluetooth connection, so it cannot serve Home Assistant and the phone app
 at the same time. The ESP32 presenter in this repository reads the block and serves the same probe
 to the app, so one reading reaches both. The setup flow offers this path: select **Temperature
-Probe**, then the MEATER option, and flash an ESP32 with `meater-presenter.yaml` — the file and the
-flash steps are in the README. After the board is online the flow finds its sensors by name and
+Probe**, then the MEATER option. The flow asks which MEATER product the app should see, and names
+the file to flash: **MEATER+** (accepted for any probe), **MEATER** (a plain probe) or
+**MEATER 2 / Pro** (a second-generation probe with its own ambient sensor). All three read the same
+block and serve the same probe, so Home Assistant and the MEATER app work **at the same time**, with
+no swapping and no choosing between them: the board holds the block's one connection, and the app
+pairs with the board instead. The file names and the flash steps are in the README. After the board is online the flow finds its sensors by name and
 shows them in a picker, because the entity ids depend on which device Home Assistant saw first (a
 board that used to be a plain reader keeps `sensor.<old_name>_tip_temperature`). The app pairs with
 the board once and then shows the same probe. The target temperature you set in the app does not

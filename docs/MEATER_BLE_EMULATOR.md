@@ -304,7 +304,7 @@ Everything below was measured here, and the presenter is only a port of it:
 
 | Gate | Presenter |
 | --- | --- |
-| Address OUI | `esp_base_mac_addr_set()` at boot: `B8:1F:5E` followed by the chip's own last three bytes. The server advertises the public address and hard-codes that address type, so the base MAC is the only lever (see *Not verified*) |
+| Address OUI | `esp_base_mac_addr_set()` at boot: `B8:1F:5E` followed by the chip's own last three bytes. The server advertises the public address and hard-codes that address type, so the base MAC is the only lever. Verified on the owner's board: the app lists it |
 | Manufacturer data | `7B 03` + `0x80` + eight-byte `device_id` (nine bytes after the company id) |
 | Local name and services | `esp32_ble: name: MEATER` for the name (ESPHome would otherwise send the board's own); the MEATER service is advertised with `advertise: true` |
 | Pairing gate | cook setup `caf28e64` present, readable and writable |
@@ -394,7 +394,8 @@ moves.
 The first flashed board was listed by the app as a MEATER+ and could be added, then sat at
 *Disconnected* with no firmware and no cook; the log showed the phone connecting and dropping the
 link again after about eighteen seconds, three times in a row, without writing a single
-characteristic. Two details differed from the emulator build that carried a whole cook:
+characteristic. Two details differed from the emulator build that carried a whole cook. Both were
+fixed, and the app then connected and started a cook:
 
 - **`E03C6CCC` said 1 (probe disconnected).** The presenter set it from the app's own link, so it
   read *disconnected* for the first seconds of every connection — exactly when the app reads it.
@@ -407,21 +408,29 @@ characteristic. Two details differed from the emulator build that carried a whol
 Neither one is visible in `esphome config`, and only a phone shows whether they were the whole
 cause.
 
-### Not verified
+### The integration and the app at the same time
 
-`esphome config` and `esphome compile` both pass (ESPHome 2026.11.2, ESP-IDF 5.5.6, `esp32-c3`), but
-nothing has been flashed: there is no ESP32 in this workspace. Three things stay open.
+This is the reason the files exist, and it is what the hardware does not allow on its own: a MEATER
+Block or charger takes one BLE client, so before the presenter a household had to choose between
+Home Assistant and the app. The board now holds the block's single connection and serves the app
+itself, so both see the same probe from one reading — a fork of the reading, not a copy, because
+the characteristic is written from the same lambda that publishes the sensor. The app pairs with
+the board once and then reconnects to it as it used to with the block.
 
-- **The advertised address.** The base-MAC block and `esp32_ble: name: MEATER` above are what the
-  app's scan filter wants, but they have not been tried on a board since they were added: the run
-  that failed had the chip's own address and the name `meater-presenter`. If the board still does
-  not appear, the remaining candidates are the `0x180A` service in the scan response (only the
-  MEATER service is marked `advertise`) and the name's placement in the primary packet rather than
-  the scan response. A custom Bluedroid server with `esp_ble_gap_set_rand_addr()` cannot reach these
-  OUIs either: a random static address has its two top bits set, which `B8` does not.
-- **The `ble_client` + server combination on one radio.** Three connection slots are configured; the
-  presenter serves one while the client holds the block. Whether the C3 splits that cleanly is a
-  hardware question, not an emulator one.
-- **Which identity the app is happy with.** `device_id`, `probe_index` and the firmware string are
-  chosen from the emulator's results; only a real pairing shows whether the app accepts them from a
-  board whose address it has never seen before.
+### What a flashed board showed
+
+`esphome config` and `esphome compile` pass (ESPHome 2026.11.2, ESP-IDF 5.5.6, `esp32-c3`), and the
+owner's board is flashed and in use. Three questions this document used to leave open are answered:
+
+- **The advertised address.** The base-MAC block and `esp32_ble: name: MEATER` are what the app's
+  scan filter wants, and the board appears in the app as a MEATER+ and can be added there. The run
+  that failed had the chip's own address and the name `meater-presenter`.
+- **The `ble_client` + server combination on one radio.** It holds: the board reads the block and
+  serves the app at the same time, and a cook starts. The links do touch at the edge — the block
+  link dropped once (`reason 0x08`) just as the phone connected, and came back on its own — so a
+  gapless reading of the block during an app session is not guaranteed.
+- **Which identity the app is happy with.** `device_id`, `probe_index` and `v9.9.9_0` are accepted
+  from a board whose address the app had never seen.
+
+Still open: the plain and second-generation presenter files are compiled but not flashed, the
+second-generation file has never met the app, and a Block presenter has not been written.

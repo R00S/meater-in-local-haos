@@ -55,6 +55,40 @@ YAML_FILE_BY_FAMILY: dict[str, str] = {
     FAMILY_PRESENTER: "meater-presenter.yaml",
 }
 
+# The three presenter files, and the product the MEATER app is shown with each. The board, the
+# wiring, the secrets key and the sensor names are the same in all three, so the choice is about
+# what the app sees, never about what the board reads. The MEATER+ is the default because the app
+# accepts it for any probe; the other two exist for one reason each — a plain MEATER is what that
+# probe's owner recognises, and a second-generation probe carries its own ambient sensor, so its
+# ambient shows before an oven is hot.
+PRESENTER_DEVICE_PLUS = "plus"
+PRESENTER_DEVICE_PROBE = "probe"
+PRESENTER_DEVICE_2PLUS = "2plus"
+DEFAULT_PRESENTER_DEVICE = PRESENTER_DEVICE_PLUS
+PRESENTER_FILE_BY_DEVICE: dict[str, str] = {
+    PRESENTER_DEVICE_PLUS: "meater-presenter.yaml",
+    PRESENTER_DEVICE_PROBE: "meater-presenter-probe.yaml",
+    PRESENTER_DEVICE_2PLUS: "meater-presenter-2plus.yaml",
+}
+PRESENTER_DEVICE_LABELS: dict[str, str] = {
+    PRESENTER_DEVICE_PLUS: "MEATER+ (works with any probe)",
+    PRESENTER_DEVICE_PROBE: "MEATER (plain probe)",
+    PRESENTER_DEVICE_2PLUS: "MEATER 2 / Pro (second generation)",
+}
+
+
+def presenter_file(device: str | None = None) -> str:
+    """The presenter file that shows the app this product; unknown means the default."""
+    return PRESENTER_FILE_BY_DEVICE.get(
+        device or "", PRESENTER_FILE_BY_DEVICE[DEFAULT_PRESENTER_DEVICE]
+    )
+
+
+def board_name_for_presenter(device: str | None = None) -> str:
+    """The `esphome: name:` of that file — what Home Assistant prefixes its entity ids with."""
+    return presenter_file(device).removesuffix(".yaml")
+
+
 # `esphome: name:` in the bundled files. The board name is what Home Assistant prefixes every
 # entity_id of that board with.
 BOARD_NAME_BY_FAMILY: dict[str, str] = {
@@ -295,7 +329,9 @@ def yaml_file_for_slot(family: str | None, slot: int = 1) -> str | None:
     return YAML_FILE_BY_FAMILY.get(family or "")
 
 
-def entity_candidates(family: str | None, slot: int = 1) -> dict[str, list[str]]:
+def entity_candidates(
+    family: str | None, slot: int = 1, board: str | None = None
+) -> dict[str, list[str]]:
     """Every entity id the bundled board can publish for this probe, most likely first.
 
     Home Assistant builds an entity_id from the board's name and the sensor's own name, and
@@ -306,7 +342,9 @@ def entity_candidates(family: str | None, slot: int = 1) -> dict[str, list[str]]
     never existed, hence the list — the flow resolves it against the running instance and asks
     when neither is there.
     """
-    board = BOARD_NAME_BY_FAMILY.get(family or "")
+    # A presenter file has its own board name (`meater-presenter-probe`, …), so the caller passes
+    # the one it will flash; the family default is what the MEATER+ file uses.
+    board = board or BOARD_NAME_BY_FAMILY.get(family or "")
     if not board or slot not in ENTITY_SUFFIX_BY_SLOT:
         return {}
     prefix = f"sensor.{_slug(board)}_"
@@ -320,7 +358,9 @@ def entity_candidates(family: str | None, slot: int = 1) -> dict[str, list[str]]
     }
 
 
-def expected_entities(family: str | None, slot: int = 1) -> dict[str, str]:
+def expected_entities(
+    family: str | None, slot: int = 1, board: str | None = None
+) -> dict[str, str]:
     """The id each of the bundled board's sensors most likely has, or {} if unknown.
 
     Only a starting point: `entity_candidates` holds the alternatives and the setup flow confirms
@@ -329,7 +369,7 @@ def expected_entities(family: str | None, slot: int = 1) -> dict[str, str]:
     """
     return {
         role: ids[0]
-        for role, ids in entity_candidates(family, slot).items()
+        for role, ids in entity_candidates(family, slot, board).items()
         if ids
     }
 

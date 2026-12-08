@@ -61,6 +61,9 @@ PROBE_SKIP = "__skip__"
 # serves it on to the official app as well; the second is any sensor that already carries the
 # reading, whoever made it. Both end in a config entry; only the first writes an address.
 CONF_PROBE_PATH = "probe_path"
+# Which presenter file the user will flash. It decides what the MEATER app is shown, never what
+# the board reads, so it is asked once and recorded with the entry.
+CONF_PRESENTER_DEVICE = "presenter_device"
 PROBE_PATH_ESP32 = "meater_esp32"
 PROBE_PATH_ENTITIES = "entities"
 PROBE_PATH_LABELS = {
@@ -266,6 +269,8 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         self._probe_summary: str = ""
         # What the user confirmed the flashed board publishes. Empty until the picker has run.
         self._presenter_entities: dict[str, str] = {}
+        # Which of the three presenter files this board will run; the default until asked.
+        self._presenter_device: str = meater_setup.DEFAULT_PRESENTER_DEVICE
 
     async def async_step_user(
         self, user_input: dict[str, Any] | None = None
@@ -591,7 +596,10 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
 
         summary = self._probe_summary
         slot = 1 if self._probe_family == meater_setup.FAMILY_PRESENTER else self._probe_slot
-        entities = meater_setup.expected_entities(self._probe_family, slot)
+        board = meater_setup.BOARD_NAME_BY_FAMILY.get(self._probe_family, "meater")
+        if self._probe_family == meater_setup.FAMILY_PRESENTER:
+            board = meater_setup.board_name_for_presenter(self._presenter_device)
+        entities = meater_setup.expected_entities(self._probe_family, slot, board)
         if self._presenter_entities.get(CONF_TEMPERATURE_SENSOR):
             summary += (
                 f" The entry reads {self._presenter_entities[CONF_TEMPERATURE_SENSOR]}"
@@ -601,7 +609,7 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             summary += (
                 f" The entry will read {entities['temperature_sensor']}, "
                 f"{entities['ambient_sensor']} and {entities['battery_sensor']} — what "
-                f"{meater_setup.BOARD_NAME_BY_FAMILY[self._probe_family]} creates when flashed. "
+                f"{board} creates when flashed. "
                 "If your ESPHome board has another name, pick the entities in Configure."
             )
         elif self._probe_slot > 1 and self._probe_family:
@@ -620,22 +628,33 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
     async def async_step_meater_esp32_flash(
         self, user_input: dict[str, Any] | None = None
     ) -> config_entries.ConfigFlowResult:
-        """Say what to flash, and what changes when the app connects to the board instead.
+        """Ask which MEATER product the app should see, and say what to flash.
 
-        The address is already in secrets.yaml at this point; the one thing a user cannot guess is
-        that the block takes a single BLE client, so the phone has to pair with the board from
-        now on. That is stated here rather than left to a README.
+        The address is already in secrets.yaml at this point. Two things a user cannot guess are
+        stated here: the three presenter files differ only in the product the app is shown, never in
+        what the board reads, and the block takes a single BLE client, so the phone pairs with the
+        board from now on.
         """
         if user_input is not None:
             # From here the board is what the app talks to, so the entities are the presenter's.
             self._probe_family = meater_setup.FAMILY_PRESENTER
+            self._presenter_device = (
+                user_input.get(CONF_PRESENTER_DEVICE) or self._presenter_device
+            )
             return await self.async_step_meater_presenter_entities()
 
-        yaml_file = meater_setup.yaml_file_for_slot(meater_setup.FAMILY_PRESENTER, 1)
-        entities = meater_setup.expected_entities(meater_setup.FAMILY_PRESENTER, 1)
+        yaml_file = meater_setup.presenter_file(self._presenter_device)
+        board = meater_setup.board_name_for_presenter(self._presenter_device)
+        entities = meater_setup.expected_entities(meater_setup.FAMILY_PRESENTER, 1, board)
         return self.async_show_form(
             step_id="meater_esp32_flash",
-            data_schema=vol.Schema({}),
+            data_schema=vol.Schema(
+                {
+                    vol.Required(
+                        CONF_PRESENTER_DEVICE, default=self._presenter_device
+                    ): vol.In(meater_setup.PRESENTER_DEVICE_LABELS),
+                }
+            ),
             description_placeholders={
                 "yaml_file": yaml_file,
                 "secrets_key": self._secrets_key
@@ -658,7 +677,11 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         so the ids are resolved here against the running instance instead of assumed.
         """
         errors: dict[str, str] = {}
-        candidates = meater_setup.entity_candidates(meater_setup.FAMILY_PRESENTER, 1)
+        candidates = meater_setup.entity_candidates(
+            meater_setup.FAMILY_PRESENTER,
+            1,
+            meater_setup.board_name_for_presenter(self._presenter_device),
+        )
         found = self._first_existing_entity(candidates)
 
         if user_input is not None:
@@ -744,22 +767,27 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         slot = 1 if self._probe_family == meater_setup.FAMILY_PRESENTER else self._probe_slot
         # What the user confirmed beats what the file's names suggest: only the running instance
         # knows how it slugged them.
+        board = meater_setup.BOARD_NAME_BY_FAMILY.get(self._probe_family, "meater")
+        if self._probe_family == meater_setup.FAMILY_PRESENTER:
+            board = meater_setup.board_name_for_presenter(self._presenter_device)
         entities = dict(self._presenter_entities) or meater_setup.expected_entities(
-            self._probe_family, slot
+            self._probe_family, slot, board
         )
         if entities:
-            qualifier = meater_setup.BOARD_NAME_BY_FAMILY.get(self._probe_family, "meater")
+            qualifier = board
         else:
             qualifier = self._secrets_key or self._probe_address or "probe"
-        self._config_data.update(
-            {
-                **entities,
-                CONF_TEMPERATURE_UNIT: TEMP_CELSIUS,
-                CONF_AUTO_SHUTOFF: True,
-                CONF_AUTO_START: False,
-                CONF_PERSISTENT_NOTIFICATIONS: True,
-            }
-        )
+        data = {
+            **entities,
+            CONF_TEMPERATURE_UNIT: TEMP_CELSIUS,
+            CONF_AUTO_SHUTOFF: True,
+            CONF_AUTO_START: False,
+            CONF_PERSISTENT_NOTIFICATIONS: True,
+        }
+        # Only a presenter entry has a presenter file; the reader families have no such choice.
+        if self._probe_family == meater_setup.FAMILY_PRESENTER:
+            data[CONF_PRESENTER_DEVICE] = self._presenter_device
+        self._config_data.update(data)
         await self.async_set_unique_id(f"kce_{self._probe_address or self.flow_id}")
         self._abort_if_unique_id_configured()
         return self.async_create_entry(
@@ -836,20 +864,20 @@ class KitchenCookingEngineConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
             return (
                 f"Found {probe['label']} at {probe['address']} and did not write it. "
                 f"Set {self._secrets_key or probe['secrets_key']} in secrets.yaml and flash "
-                f"{meater_setup.yaml_file_for_slot(meater_setup.FAMILY_PRESENTER, 1)}."
+                f"{meater_setup.presenter_file(self._presenter_device)}."
             )
         result = self._secrets_result
         if not result.get("changed"):
             return (
                 f"{result['key']} in {result['path']} already held {probe['address']} — nothing "
                 f"changed. Next: ESPHome → "
-                f"{meater_setup.yaml_file_for_slot(meater_setup.FAMILY_PRESENTER, 1)} → Install."
+                f"{meater_setup.presenter_file(self._presenter_device)} → Install."
             )
         backup = f" Previous file kept as {result['backup']}." if result.get("backup") else ""
         return (
             f"Wrote {result['key']}: {probe['address']} to {result['path']}.{backup} "
             f"Next: ESPHome → "
-            f"{meater_setup.yaml_file_for_slot(meater_setup.FAMILY_PRESENTER, 1)} → Install."
+            f"{meater_setup.presenter_file(self._presenter_device)} → Install."
         )
 
     async def async_step_ninja_combi(

@@ -737,23 +737,25 @@ The data structure is informed by the MEATER app's organization (for comprehensi
    > official [MEATER cloud integration](https://www.home-assistant.io/integrations/meater/) to keep
    > the dock's chain and its range.
    >
-   > **Our ESP32 can serve the probe to the app too (the presenter).** A MEATER Block takes one
-   > BLE client. When the board holds it, the phone cannot — so [`meater-presenter.yaml`](meater-presenter.yaml)
-   > does both halves: it reads the probe through the block and advertises as a MEATER+ itself, so
-   > the app connects to the board instead of the block and sees the same reading. One probe per
-   > board, no `bluetooth_proxy` on that board (the two would compete for the BLE stack), and the
-   > app must pair with the board once. The values come from the same lambdas that publish the
-   > sensors, so the app and Home Assistant cannot drift apart. What the app *writes* is accepted
-   > and surfaced — a `cook active` binary sensor and the raw cook-setup and log-mode frames —
-   > because this is a fork of the data, not a replacement for the probe. It is built on ESPHome's
-   > own `esp32_ble_server`, so it is declarative YAML and nothing hand-written sits in the BLE
-   > stack; `esphome compile` succeeds against ESPHome 2026.11.2. It has not been flashed here, and
-   > the one gate it cannot satisfy on its own is the address: the app greys out a device that does
-   > not use an Apption Labs OUI, and the server component offers no way to choose the advertised
-   > address (see the presenter section of `docs/MEATER_BLE_EMULATOR.md`).
+   > **The integration and the MEATER app work at the same time.** A MEATER Block or charger takes
+   > one BLE client, so before this a household had to choose between Home Assistant and the app.
+   > The presenter files remove that choice: the board holds the block's single connection, reads the
+   > probe, and advertises as a MEATER device itself, so the phone connects to the board and both
+   > ends see the same probe from one reading. There is no swapping and no second probe — the app
+   > pairs with the board once and then reconnects to it as it used to with the block, while Home
+   > Assistant keeps reading the same sensors. The values are written from the same lambda that
+   > publishes them, so the app and Home Assistant cannot drift apart; what the app *writes* is
+   > accepted and surfaced (a `cook active` binary sensor and the raw cook-setup and log-mode
+   > frames), because this is a fork of the reading, not a replacement for the probe. One probe per
+   > board, and no `bluetooth_proxy` on that board (the two compete for the BLE stack). Everything is
+   > ESPHome's own `esp32_ble_server`, so it is declarative YAML: `esphome compile` passes, and the
+   > owner's board is flashed, listed by the app as a MEATER+, connected, and starts a cook. The two
+   > links do touch at the edge — the block link dropped once (`reason 0x08`) just as the phone
+   > connected, and came back by itself — so a gapless reading during an app session is not
+   > guaranteed.
    >
-   > **Several boards, one block each.** Every presenter advertises as a MEATER+, so nothing may
-   > discover a probe by name or service: the `ble_client` is pinned to the block's address and
+   > **Several boards, one block each.** Every presenter advertises as a MEATER device, so nothing
+   > may discover a probe by name or service: the `ble_client` is pinned to the block's address and
    > each board carries its own `device_id` in the manufacturer data and its own board name. A
    > client that picked up "a MEATER" could bind to another board's presenter — or its own — and
    > then answer the app with its own echo. As a backstop the board compares its own address with

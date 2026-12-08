@@ -412,6 +412,37 @@ class WriteSecretsFileTest(unittest.TestCase):
         )
 
 
+class PresenterFileChoiceTest(unittest.TestCase):
+    """The flow offers three presenter files, so the labels and the files must stay tied."""
+
+    def test_default_and_unknown_choice_mean_the_plus_file(self) -> None:
+        self.assertEqual(meater_setup.presenter_file(None), "meater-presenter.yaml")
+        self.assertEqual(meater_setup.presenter_file(""), "meater-presenter.yaml")
+        self.assertEqual(meater_setup.presenter_file("nonsense"), "meater-presenter.yaml")
+
+    def test_every_label_has_a_file(self) -> None:
+        self.assertEqual(
+            set(meater_setup.PRESENTER_DEVICE_LABELS),
+            set(meater_setup.PRESENTER_FILE_BY_DEVICE),
+        )
+
+    def test_every_choice_names_a_file_that_exists(self) -> None:
+        root = Path(__file__).resolve().parent.parent
+        for device in meater_setup.PRESENTER_DEVICE_LABELS:
+            name = meater_setup.presenter_file(device)
+            self.assertTrue((root / name).is_file(), name)
+            self.assertEqual(
+                meater_setup.board_name_for_presenter(device), name.removesuffix(".yaml")
+            )
+
+    def test_chosen_file_moves_the_entity_candidates(self) -> None:
+        candidates = meater_setup.entity_candidates(
+            meater_setup.FAMILY_PRESENTER, 1, "meater-presenter-2plus"
+        )
+        for ids in candidates.values():
+            self.assertTrue(ids[0].startswith("sensor.meater_presenter_2plus_"), ids[0])
+
+
 if __name__ == "__main__":
     unittest.main()
 
