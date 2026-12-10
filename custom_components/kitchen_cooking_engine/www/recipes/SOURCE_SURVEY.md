@@ -97,6 +97,7 @@ Sites that connect but return homepage, profile, GDPR gate, or a different recip
 | **lecker.de** | ⚠️ WRONG CONTENT | Returns different recipe than URL implies (ID mismatch). Verify every fetch before citing. |
 | **nytimes.com/cooking** | ⚠️ WRONG CONTENT | Connects but returns wrong recipe (different dish entirely). Paywall may redirect. Do not use. |
 | **food.com** | ⚠️ WRONG CONTENT | Returns user profile/bio, not recipe content. Do not use for recipe citations. |
+| **maju-garsa.lv** | ⚠️ CONTEXT ONLY (2026-12-10) | Latvian diaspora "Taste of Home" archive (https://maju-garsa.lv/en/recipes-ingredients-new/, recipe category at /en/category/recipe/). Story and video pages on kotletes, rasols, galerts, pasha, buberts and rye bread. The pages checked publish no ingredient quantities and no internal or oven temperatures, so the site cannot support a temperature leaf; it serves as Latvian cultural context only. |
 | **geniuskitchen.com** | ⚠️ WRONG CONTENT | Returns user profile/bio, not recipe content. Do not use. |
 | **allerhande.nl** | ⚠️ WRONG CONTENT | Returns Dutch homepage not recipe page. Do not use. |
 | **marmiton.org** | ⚠️ GDPR GATE | Returns GDPR consent screen, no recipe content. |
@@ -269,7 +270,7 @@ Use this matrix to select culturally diverse sources for each leaf file.
 | Czech | **apetitonline.cz** ✅ (Czech, confirmed 2026-04-27) — vareni.cz ❌ (500); recepty.cz ❌ (404) |
 | Hungarian | streetkitchen.hu ⚠️ (JS-rendered, ingredients inaccessible); nosalty.hu ❌ (404); no confirmed Hungarian source |
 | Lithuanian (Baltic) | **receptai.lt** ✅ (Lithuanian, confirmed 2026-04-27) |
-| Latvian / Estonian (Baltic) | nami-nami.ee ⚠️ (HTML only, markdown fails); no confirmed Latvian source |
+| Latvian / Estonian (Baltic) | nami-nami.ee ⚠️ (HTML only, markdown fails); **maju-garsa.lv ⚠️ context only** (Latvian diaspora archive: stories, videos and family recipe notebooks — no quantities and no internal temperatures, so it cannot support a leaf; recorded 2026-12-10); still **no confirmed Latvian recipe source with quantities and oven or probe figures**. Latvian culinary facts come from enciklopedija.lv, celotajs.lv (Latviešu ēdieni un dzērieni 2014), liveriga.com and lasi.lv, and the Baltic herring leaves already carry Latvian sources (nra.lv, piegalda.lv) |
 | Georgian (Caucasus) | **georgianrecipes.net** ✅ (English, confirmed 2026-04-27) |
 
 ---
