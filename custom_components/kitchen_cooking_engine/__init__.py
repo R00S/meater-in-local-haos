@@ -1,7 +1,11 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
-Last Updated: 8 Dec 2026
-Last Change: v0.11.0.1 - Six white-fish cut files improved from fetched sources: monkfish, flounder,
+Last Updated: 10 Dec 2026
+Last Change: v0.11.0.2 - The Latvian kitchen is in the cuisine catalogue: 105 rows across the five
+sections, each one with a Swedish name, and the six grades that cannot reach the documented floor
+listed with the reason. The i18n files name the kitchen, and the source survey records maju-garsa.lv
+as cultural context only, because its pages state no quantities and no temperatures.
+v0.11.0.1 - Six white-fish cut files improved from fetched sources: monkfish, flounder,
 pike, redfish, gilt head bream and pollock. Missing method leaves written, cut-level recipes and
 language indexes added, and a grilled-pollock leaf that had normalised every source to 60 °C rewritten
 from the pages themselves (four invented temperature lines removed).
@@ -268,7 +272,7 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.11.0.1"
+__version__ = "0.11.0.2"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"

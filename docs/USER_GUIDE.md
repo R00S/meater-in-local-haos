@@ -373,6 +373,10 @@ Above the cut buttons there is an optional **Order the cuts by a cuisine** selec
 signature proteins first — with the cuisine's own description underneath. With no cuisine
 selected the catalogue order is untouched, and nothing about the steps changes.
 
+The catalogue holds 107 kitchens. The Latvian one is new in 0.11.0.2 — **Lettiskt** in Swedish
+and **Lettisk** in Danish, with 105 ingredient rows. Every row has a Swedish name, so the badges
+read in Swedish too.
+
 ### 5.3 Temperature Data Sources
 
 The MEATER+ path always uses the international temperature dataset (USDA / culinary research).
