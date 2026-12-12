@@ -103,6 +103,26 @@ Getkotlett på grill ska ha hög direkt värme och kort tid: kotletten är liten
 
 ---
 
+### 4. Viet World Kitchen (Andrea Nguyen, Vietnam) — Grilled Goat Chops with Galangal and Lemongrass (Dê Nướng)
+**Inspired by**: https://www.vietworldkitchen.com/blog/2009/02/goat-in-vietnamese-cooking-grilled-goat-chops-with-galangal-and-lemongrass.html (fetched 2026-12-12, published 2009-02-07, modified 2019-07-17). Andrea Nguyen, Vietnamese-American cookbook author. The recipe is written from the Vietnamese repertoire, where goat is a special-occasion meat and is paired with galangal (*rieng*) because "the meat tends to be strongly flavored" — **Culinary Group A** source (Vietnamese tradition). The same page notes that a rack of lamb or lamb chops can replace the goat.
+**Serves**: 2 generously or 3 moderately · **Prep**: not stated · **Marinade**: 1–2 h · **Cook**: 6–8 min · **Rest**: none stated — "serve immediately"
+
+**Ingredients**
+- 1 rack of goat, about **1¾ lb (790 g)**
+- Seasoning paste: 1 tbsp toasted white (hulled) sesame seeds; 1 tsp light brown sugar; ⅛ tsp salt; 2 tbsp chopped lemongrass; 2 large cloves garlic, chopped; 1 small shallot, chopped (about 2½ tbsp total); 1 tbsp galangal juice; generous ¼ tsp dried red chile flakes; 1 tbsp fish sauce; 2 tbsp oil
+- Serving: salt, pepper and lime dipping sauce
+
+**Method**
+1. Cut the rack into individual chops, cutting **between the rib bones**.
+2. Grind the sesame seeds, brown sugar and salt to a fine, sandy texture in a mini chopper; add the lemongrass, then the garlic, shallot, galangal juice, chile flakes, fish sauce and oil, and process to a creamy aromatic paste.
+3. Coat the chops, cover, and leave **1–2 hours**. The source wants the paste "slightly saltier than you're comfortable with" because flavour is lost on the grill.
+4. Preheat the grill to **high** and grill **6–8 minutes**, moving the chops around often to prevent over-charring.
+5. Doneness is a **nick-and-look test** — "Knick the flesh to test, if you're not sure" — with the author's stated aim being **medium rare**. No temperature is published.
+6. **Pull at 54 °C (130 °F)** — house guidance, **not the source's number**: the page gives no figure, and the author's "medium rare" is the description this leaf maps.
+7. Serve immediately with the salt-pepper-lime dipping sauce.
+
+---
+
 ## Temperature consensus
 
 | Source | Tradition | Fire | Published doneness evidence |
@@ -110,8 +130,9 @@ Getkotlett på grill ska ha hög direkt värme och kort tid: kotletten är liten
 | The Splendid Table (Italy) | Puglian wood/charcoal, two-zone | grey-ash hardwood, sear then slow side | **No number** — finger test, "barely firm", "blushed with pink" |
 | Butter Over Bae (Pakistan) | Pakistani *chaap*, steamed then charred | grill pan, high heat | **No number** — fork test, then char |
 | Forager Chef (US) | US dry-brine, hot grate | hot grill, 3–4 min/side | **130 °F (54 °C)** medium-rare–medium; **135 °F (57 °C)** medium–medium-well |
+| Viet World Kitchen (Vietnam) | Vietnamese galangal–lemongrass paste, high direct heat | high grill, 6–8 min, moved often | **No number** — "nick the flesh to test"; author aims for **medium rare** |
 
-Only one of the three records publishes a pull temperature, and its labels sit **lower** than the
+Only one of the four records publishes a pull temperature, and its labels sit **lower** than the
 US convention: the same chef calls 130 °F "medium-rare to medium" and 135 °F "medium to
 medium-well". The two silent records are just as informative in a different way — both judge
 doneness by **touch or by a fork**, and both describe the finished chop as pink inside (Italy) or
@@ -120,7 +141,9 @@ than the 68–74 °C range the cut's old profile claimed. Mapping to the engine:
 in the `medium_rare` and `medium` bands (52–63 °C), **not** in `well_done` (68–77 °C), and that
 disagreement with the cut's `recommended_doneness` is recorded in the hub rather than papered
 over. `recommended_doneness` for this method: **`medium_rare`** (52–57 °C) for thin rib chops,
-moving to `medium` for thicker loin chops.
+moving to `medium` for thicker loin chops. The Vietnamese record joins the two silent ones and
+makes the pattern stronger: three of four kitchens grill a small chop for 6–10 minutes and finish it
+by eye, and the only thermometer in the leaf belongs to the US dry-brine recipe.
 
 ## What makes this method special
 
@@ -133,16 +156,23 @@ entirely: the chops are **simmered until fork-tender in their own marinade**, th
 seconds on a grill pan, which is a braise with a grill's finish and makes the fire purely a
 surface tool. The US record contributes the third idea — a **dry brine of 2–24 hours**, which
 seasons to the centre and dries the surface so it browns faster, the same argument a steak gets.
-What all three share is that the grill is used at high heat for a very short time and that none of
-them trusts the clock: the signals are finger pressure, a fork, or a thermometer pulled 5 °F under
-target. The flare-up risk from rendering fat is the one hazard two of them name explicitly.
+The Vietnamese record adds a fourth idea, and it is the strongest argument in the leaf for treating
+the chop as a small piece of meat: the paste carries **no acid at all** — galangal juice, lemongrass,
+garlic, shallot, sesame, fish sauce and a little brown sugar — and the work of tenderising is left to
+the aromatics and to a short, hot cook, not to a marinade that partly cooks the surface. It is also
+the only record that says out loud what to do when you are unsure: **nick the flesh and look**.
+What all four share is that the grill is used at high heat for a very short time and that none of
+them trusts the clock: the signals are finger pressure, a fork, a nick in the flesh, or a thermometer
+pulled 5 °F under target. The flare-up risk from rendering fat is the one hazard two of them name
+explicitly.
 
 ## Summary
 
 Grill goat chops hot and fast — 2–4 minutes a side on a 2.5 cm chop — over a two-zone fire so the
 crust forms before the lean centre overshoots. Marinate 1½–2 hours in lemon, garlic, oregano and
-olive oil, or dry-brine overnight and grill bare; either way pull at 130–135 °F and rest five
-minutes. The Pakistani route simmers the chops first and only chars them at the end. Every source
-judges doneness by touch, fork or thermometer, and every one of them expects pink.
+olive oil, or dry-brine overnight and grill bare; either way pull at 130–135 °F and rest five minutes. The Pakistani route simmers the chops first and only chars them at the end; the
+Vietnamese route coats them in a galangal–lemongrass paste for an hour or two and grills them hard
+for 6–8 minutes. Every source judges doneness by touch, fork, a nick in the flesh or a thermometer,
+and every one of them expects pink.
 
-> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Three fully saved source recipes (The Splendid Table, Butter Over Bae, Forager Chef), one below this project's 4–6-source collection gate — recorded, not padded. Distinct-tradition gate **met** (Italy, Pakistan, US). Temperature evidence is thin and honestly so: only one of the three publishes a pull figure (130/135 °F) and the other two are finger/fork records, quoted verbatim with their own words. **Integrity work this leaf carries**: the file it replaces contained three records that do not survive a check — a BBC Good Food page cited as a goat-chop recipe but actually a slow-cooked **pulled shoulder kebab** (a different cut), an African Bites link to a **lamb-chop** recipe presented as goat, and a Caribbean Pot URL that was the site's homepage rather than a recipe; all three also carried the same invented **72–74 °C pull**, and the whole leaf was a near-copy of the pan_sear leaf's profile. All of it is retracted; nothing here is inherited. Uncounted reference: BillyDoe Meats' grilling guide (450–500 °F grate, 2–3 min/side, pull 135–140 °F medium-rare, 145 °F medium, rest 3 min, two-zone method) — fetched this pass, a producer guide without ingredient quantities. Culinary Groups covered here: A (Pakistan), B (Italy, US); Group C is absent cut-wide and Group D is absent too (recorded in the hub). Leaf rewritten 2026-10-26.
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Four fully saved source recipes (The Splendid Table, Butter Over Bae, Forager Chef, Viet World Kitchen). The 4–6-source collection gate is **met**; the four-distinct-tradition gate is **met** (Italy, Pakistan, US, Vietnam) and the leaf now spans Culinary Groups A and B. Temperature evidence is thin and honestly so: only one of the four publishes a pull figure (130/135 °F) and the other three are finger, fork and nick-the-flesh records, quoted verbatim with their own words. **Integrity work this leaf carries**: the file it replaces contained three records that do not survive a check — a BBC Good Food page cited as a goat-chop recipe but actually a slow-cooked **pulled shoulder kebab** (a different cut), an African Bites link to a **lamb-chop** recipe presented as goat, and a Caribbean Pot URL that was the site's homepage rather than a recipe; all three also carried the same invented **72–74 °C pull**, and the whole leaf was a near-copy of the pan_sear leaf's profile. All of it is retracted; nothing here is inherited. Uncounted reference: BillyDoe Meats' grilling guide (450–500 °F grate, 2–3 min/side, pull 135–140 °F medium-rare, 145 °F medium, rest 3 min, two-zone method) — fetched this pass, a producer guide without ingredient quantities. Culinary Groups covered here: A (Pakistan), B (Italy, US); Group C is absent cut-wide and Group D is absent too (recorded in the hub). Leaf rewritten 2026-10-26.

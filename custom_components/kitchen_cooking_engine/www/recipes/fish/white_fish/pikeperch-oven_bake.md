@@ -130,6 +130,28 @@ Ugnsstekning passar gös väl eftersom den torra, inneslutna värmen kan tillaga
 
 ---
 
+### 5. Tahin Soslu Sudak — Lezzet (Turkey)
+**Inspired by**: https://lezzet.com.tr/yemek-tarifleri/et-yemekleri/balik-yemekleri/tahin-soslu-sudak (fetched 2026-12-12; page updated 2025-12-08). Lezzet, a Turkish food magazine and recipe site. Turkish oven tradition — **Culinary Group C** source, the first in this leaf.
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 15 min · **Rest**: not stated
+
+**Ingredients**
+- 2 pikeperch fillets (*sudak fileto*)
+- 12 shallots (*arpacık soğan*)
+- 1 tbsp butter; 2 tbsp olive oil
+- 2 garlic cloves, crushed; 2 tbsp pine nuts
+- Salt; ½ tsp ground cumin
+- **Tahini sauce**: 2 tbsp tahini; juice and grated zest of 1 lemon; 2 spring onions, finely chopped; 2 tbsp water; salt; black pepper
+
+**Method**
+1. Peel the shallots and spread them over the base of a buttered oven dish.
+2. Mix the olive oil, crushed garlic, pine nuts, salt and cumin, and rub the paste over the fish fillets.
+3. Lay the fillets on the shallots, **cover the dish with aluminium foil**, and bake in a preheated **200 °C oven for 15 minutes**.
+4. Whisk the tahini, lemon juice, lemon zest, spring onion, water, salt and pepper to a pourable consistency and spoon it over the baked fish. Serve hot.
+
+**Probe and endpoint**: the source publishes **no internal temperature**; the cue is 15 minutes under foil at 200 °C. The foil is the leaf's third way of protecting the lean flesh — after sour cream (DE) and wine (FR) — and the only one that steams the fish in its own moisture.
+
+---
+
 ## Temperature consensus
 
 | Source | Country | Method notes | Pull temp |
@@ -138,8 +160,9 @@ Ugnsstekning passar gös väl eftersom den torra, inneslutna värmen kan tillaga
 | Chefkoch.de | Germany | Fillets under sour cream topping | 62°C / 144°F |
 | Marmiton.org | France | Fillets poached in Riesling in oven | 61°C / 142°F |
 | Recepty.cz | Czech Republic | Whole fish on root vegetables, wine | 62°C / 144°F |
+| Lezzet (Turkey) | Turkey | Fillets on shallots, foiled, 200 °C 15 min | Not stated |
 
-The observed pull range is **61–62°C**. All four traditions finish pikeperch near the USDA fish minimum; the sauce or basting liquid present in every recipe prevents the surface from drying before the centre reaches temperature. This consistency across national methods supports well_done as the correct doneness recommendation.
+The observed pull range is **61–62°C** across the four measuring traditions. They finish pikeperch just under the USDA fish minimum, and the sauce or basting liquid in every recipe prevents the surface from drying before the centre reaches temperature. The Turkish record added on 2026-12-12 is the fifth source and the first from Culinary Group C; it publishes no number and cooks under foil for 15 minutes, so it widens the leaf's culinary map without changing the band.
 
 ## What makes this method special
 
@@ -149,4 +172,4 @@ Oven baking allows pikeperch to be cooked whole — the most impressive presenta
 
 Oven baking is the versatile, low-intervention pikeperch method used from Sweden to the Czech Republic. Swedish, German, French and Czech sources all converge on 61–62 °C pull with well_done as the natural finish for this lean freshwater fish. The method shines most in whole-fish presentations where the probe removes all uncertainty about the dense shoulder section reaching safe temperature.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31. 4 source recipes (SE/DE/FR/CZ); cut profile is method-specific (not a copy of the parent); temperature consensus 61–62°C; probe insert step present in each recipe; all mandatory sections present. Groups A and C not represented (pikeperch/zander is not a traditional ingredient in East Asian, African, or Latin American cuisines).
+> ✅ **CONFORMS TO TOR** — Verified 2026-05-31, fifth source added 2026-12-12. 5 source recipes (SE/DE/FR/CZ/TR); cut profile is method-specific (not a copy of the parent); temperature consensus 61–62 °C from the four measuring records; probe insert step present in each of the four original recipes, and the Turkish record states no probe step because it publishes no internal target; all mandatory sections present. **Culinary Group C is now represented** by the Turkish source; Group A is still absent, and this leaf no longer claims that pikeperch is absent from Turkish cooking.

@@ -214,10 +214,39 @@ vila under folie i 15–20 minuter.
 
 ---
 
+---
+
+### 8. GECO (RWS) — Teglia di cosciotto di capriolo in crosta di erbe aromatiche (Italian)
+**Inspired by**: GECO / RWS GmbH, "Teglia di cosciotto di capriolo in crosta di erbe aromatiche e verdure al forno"; https://geco-ammunition.com/it/geco-world/blog/wild-game-recipes/wild-game-recipes-detail/leg-of-venison-with-herb-crust-and-oven-vegetables-from-the-tray (fetched 2026-12-11, HTTP 200)
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 1 h (45 min meat, then 20–30 min with the vegetables) · **Rest**: not stated by source
+
+*The leaf's first Italian source and its second numeric one: a boned haunch under a herb, garlic and
+breadcrumb crust, roasted on the tray with pumpkin, potatoes, figs and feta at 160 °C, with one plain
+sentence as the endpoint — "Il cosciotto deve aver raggiunto una temperatura interna di 60 gradi
+Celsius". That is a rosé pull inside this cut's medium band, and it comes from a hunting-culture
+publication rather than a restaurant.*
+
+**Ingredients**
+- 1 boned roe deer haunch (*1 cosciotto di capriolo disossato*)
+- 1 small Hokkaido pumpkin, 8 small potatoes, 250 g cherry tomatoes
+- 2 heads garlic, 2 red onions, 2 figs, 200 g feta
+- 4 sprigs rosemary, 4 sprigs thyme, olive oil, salt, pepper, sugar
+- *Herb crust*: 2 garlic cloves, 30 g herbs (parsley, thyme), 50 g soft butter, 100 g breadcrumbs, 1 tsp mustard, salt, pepper
+
+**Method**
+1. Mix the crust: chopped garlic and herbs with melted butter, mustard and breadcrumbs.
+2. Trim the haunch of tendons and silverskin, season with a little sugar, salt and pepper.
+3. Halve the potatoes, cut the vegetables, figs and cheese, and dress them with oil, salt and pepper.
+4. Put the haunch in the centre of the tray and cover it with the crust.
+5. Roast at **160 °C, top and bottom heat**, for about 45 minutes; add the vegetables, cheese and herbs around it and roast 20–30 minutes more, with 2 minutes of grill at the end if wanted.
+6. **Pull at 60 °C** (140 °F) — the source states this as the internal temperature the haunch must reach. Remove, slice and serve from the tray. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **7 source recipes from six countries** (Swedish ×2, German, French, Austrian, Danish,
-Norwegian) and all seven are oven roasts of the haunch. `RECIPE_ANALYSIS_TOR.md` opens `## Temperature consensus` only with at least
+This leaf holds **8 source recipes from seven countries** (Swedish ×2, German, French, Austrian, Danish,
+Norwegian, Italian) and all eight are oven roasts of the haunch. `RECIPE_ANALYSIS_TOR.md` opens `## Temperature consensus` only with at least
 three *numeric* sources, and a numeric source must state a bolded pull temperature **and** a numeric
 final serving temperature after resting. **No source in this leaf states a rested serving
 temperature**, so the gate stays closed; what the sources do state is recorded here in their own
@@ -231,6 +260,7 @@ terms:
 | LT1, Rehschlögel | AT | 52–56 °C | 90 °C fan, then seared in butter |
 | Altomjagt.dk, rådyrkølle | DK | at least 70 °C throughout, held 2 min | 150 °C |
 | NJFF, rådyrstek | NO | 55 / 56–65 / 70 / 75 °C scale | 125 °C, 2–3 h |
+| GECO, cosciotto in crosta | IT | 60 °C | 160 °C, 45 min + 20–30 min |
 
 ### Non-numeric comparators
 

@@ -51,7 +51,7 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 911
+improvement_potential: 847
 cooking_methods_researched: 1 # Surveyed 2026-12-04, again 2026-12-06 and a third time the same day in German, Austrian, French, Italian, Swedish, Danish, Norwegian, Finnish, Czech, Polish and English. Six methods registered with a leaf each (braise, grill, oven_roast, slow_cooker, smoker, sous_vide). Slow cooker was recorded as unregistered on 2026-12-06 and registered later the same day when two published German recipes for this cut were found. Pressure cooker was searched again on 2026-12-06 in German, Danish, Norwegian, Swedish and Polish and no published recipe for a roe deer haunch was found; confit was searched in French and German and returned nothing for the haunch. Both stay unregistered rather than guessed at.
 quality_assessed: 2026-12-06
 rest_time_min: 10
@@ -170,10 +170,10 @@ the rest produces.
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Oven Roast | `roe_deer_haunch-oven_roast.md` | 7 sources, six countries (SE ×2, DE, FR, AT, DK, NO) — collection and diversity rows met, numeric gate open |
+| Oven Roast | `roe_deer_haunch-oven_roast.md` | 8 sources, seven countries (SE ×2, DE, FR, AT, DK, NO, IT) — collection and diversity rows met, numeric gate open |
 | Braise | `roe_deer_haunch-braise.md` | ✅ Collection gate met — 6 sources (DE, FR, IT, SE, CZ, UK), 0 numeric |
 | Grill | `roe_deer_haunch-grill.md` | 5 sources (AT ×2, DE ×3) — count met, Group B only, 1 numeric |
-| Slow Cooker | `roe_deer_haunch-slow_cooker.md` | ⚠️ Partial — 2 sources (DE ×2), below the collection floor and the tradition row |
+| Slow Cooker | `roe_deer_haunch-slow_cooker.md` | ⚠️ Partial — 3 sources (DE ×2, IT), still one short of the collection floor |
 | Smoker | `roe_deer_haunch-smoker.md` | 5 sources, four countries (DE ×2, PL, US, CA) — collection and diversity rows met, 2 numeric comparators |
 | Sous Vide | `roe_deer_haunch-sous_vide.md` | ⚠️ Partial — 3 source recipes (DE ×2, UK) + 3 guidance sources |
 
@@ -211,14 +211,16 @@ survey is repeated here rather than left as it stood.
 
 ## Improvement potential
 
-911
+847
 
 ### Improvement priorities
 
 1. **The numeric gate is open in one leaf only.** The grill leaf's Austrian source states both the
    pull (53 °C) and the temperature after resting (57 °C); no other leaf has a source that does, so no
-   `## Temperature consensus` is opened anywhere. Two more sources written that way — most likely in
-   the German oven school — would let the first table be built.
+   `## Temperature consensus` is opened anywhere. The 2026-12-11 pass added a second numeric oven source
+   — GECO's Italian haunch, "una temperatura interna di 60 gradi Celsius" — so the oven leaf now rests on
+   two numbers instead of one. A third source written as pull-plus-rested-temperature would open its
+   table; the Italian page gives the pull only.
 2. **Resolved 2026-12-06:** the oven leaf's diversity row. It kept both Swedish recipes and gained a
    Danish (Altomjagt.dk) and a Norwegian (NJFF) one, giving seven sources from six countries.
 3. **Resolved 2026-12-06:** the missing Norwegian recipe. NJFF publishes a `rådyrstek` with a
@@ -232,7 +234,15 @@ survey is repeated here rather than left as it stood.
    supplies the BfR framing used for game — 70 °C throughout for two minutes — which is now recorded
    in the oven leaf. The cut's own `usda_safe_c` of 63 °C remains the app's convention, not a
    published figure for this species.
-6. **The partials, after the 2026-12-06 second pass:** the smoker leaf is rebuilt to five sources
+6. **Two additions on 2026-12-11.** The **slow cooker** leaf gained its first non-German source (Selene
+   Coccato / ViaggiandoMangiando on the GialloZafferano blog: a haunch in pieces, marinated 8–10 h in red
+   wine, then HIGH for 4 h 30 min), which fixes its one-tradition row but leaves it one source short of
+   the floor; Danish, Norwegian and Swedish searches for the appliance still returned nothing for this
+   cut. The **oven roast** leaf gained the Italian GECO herb-crust haunch at 160 °C to a 60 °C core.
+   The **sous-vide** leaf was not changed: an Italian restaurant page (Innesti, medallions from the
+   coscia at 48 °C for 20 minutes) was found in search but not fetched, so it is recorded as a lead
+   rather than cited.
+7. **The partials, after the 2026-12-06 second pass:** the smoker leaf is rebuilt to five sources
    across four traditions and is no longer a collection partial, though its two numeric comparators
    are white-tailed deer. The **slow cooker** leaf is the new partial (two German sources, one
    tradition) and the **sous-vide** leaf is still one (three recipes, two traditions). A Nordic or

@@ -16,14 +16,14 @@ fish is heated from outside in on both faces at once, the skin tightens and blis
 than sitting flat against metal, and the cavity traps the aromatics that are stuffed into it.
 The two failures are specific — the skin welds itself to the grate before it sets, and the
 belly, which is far thinner than the shoulder, dries before the thickest part is done. All
-three fetched sources answer the first one the same way: **do not move the fish until it
+four fetched sources answer the first one the same way: **do not move the fish until it
 releases by itself**, which is simultaneously the doneness signal. Two of them grill over
-charcoal (*mangal* in the Turkish source, *κάρβουνα* in the Greek one) and one over a high
-gas or indoor grill; the Turkish source withholds salt until the surface has taken colour and
-the Greek one bastes every time the grate is turned. None publishes an internal temperature —
-whole-fish grilling in all three traditions is judged by the fish coming free of the grate,
-by the eye turning white, and by time per side. Probe through the shoulder behind the head,
-which is the thickest point of a whole sea bass.
+charcoal (*mangal* in the Turkish source, *κάρβουνα* in the Greek one) and two over a high
+gas, indoor or basket grill; the Turkish source withholds salt until the surface has taken
+colour and the Greek one bastes every time the grate is turned. Three of the four publish no
+internal temperature; the Italian record is the exception and prints **63 °C (145 °F) in the
+thickest flesh near the backbone**, which is exactly this cut's `usda_safe_c`. Probe through
+the shoulder behind the head, which is the thickest point of a whole sea bass.
 
 ## Styckesprofil
 
@@ -34,9 +34,9 @@ Två typiska fel: skinnet fastnar i gallret innan det stelnat, och buken som är
 än bogen torkar ut innan den tjockaste delen är klar. Alla tre hämtade källor löser det första
 på samma sätt: **rör inte fisken förrän den släpper av sig själv**, vilket samtidigt är
 klarhets-tecknet. Två grillar över kol (*mangal* hos den turkiska källan, *κάρβουνα* hos den
-grekiska), en över het gasol- eller inomhusgrill. Ingen publicerar innertemperatur — hel fisk
-bedöms efter att den släpper från gallret, att ögat vitnar och efter tid per sida. Sond genom
-bogen bakom huvudet.
+grekiska), två över het gasol-, inomhus- eller korgrill. Tre av fyra publicerar ingen
+innertemperatur; den italienska källan är undantaget och anger 63 grader i den tjockaste
+delen nära ryggraden. Sond genom bogen bakom huvudet.
 
 ## Source recipes
 
@@ -82,6 +82,28 @@ bogen bakom huvudet.
 
 ---
 
+### 4. I Love Italian Food — Branzino alla Griglia (Italy)
+**Inspired by**: https://iloveitalianfood.org/branzino-alla-griglia/ (fetched 2026-12-12, published date not stated on the page). I Love Italian Food, a regional Italian food guide; the page states that grilled sea bass "appears along many Italian coasts" and that the name "does not identify a single regional recipe" — **Culinary Group B** source (Italian).
+**Serves**: 2 · **Prep**: 15 min · **Cook**: 30 min including about 10 min of grill heating, **14–18 min of grilling** · **Rest**: not stated
+
+**Ingredients**
+- 2 whole sea bass, **450–500 g each** before cleaning, scaled and gutted (gills removed by the fishmonger)
+- 30 ml extra-virgin olive oil, divided (20 ml to brush, 10 ml to finish)
+- 1 tsp neutral oil, for the grilling basket
+- 2 small rosemary sprigs
+- 1 lemon, half sliced and half cut into wedges
+- 1 tbsp chopped parsley
+- Fine salt and black pepper, to taste
+
+**Method**
+1. Heat a gas grill to **medium-high, about 200–230 °C (390–450 °F)**, leaving one area over low heat. Pat the fish dry inside and out, make two shallow diagonal cuts through the skin on each side, brush with 20 ml of the oil and season inside and out.
+2. Put one rosemary sprig and a few lemon slices in each cavity. Oil a clean **grilling basket** and enclose the fish in it without crushing them.
+3. Grill over the heated section with the lid closed, **7–9 minutes on the first side, then 7–9 minutes on the second**, moving the basket to the cooler area if the skin darkens too quickly.
+4. **Published endpoint, verbatim**: "The thickest flesh near the backbone should reach **63 °C / 145 °F** and separate easily; larger fish need longer." This is the only internal temperature in this leaf.
+5. Open the basket carefully, transfer to a platter, drizzle with the remaining 10 ml oil and scatter with parsley; serve with lemon wedges. The page tells the diner to lift the top fillet off the backbone and check both fillets for bones.
+
+---
+
 ### 3. Cookpad Greece — Λαβράκια στα κάρβουνα (Panagiotis L., Zakynthos)
 **Inspired by**: https://cookpad.com/gr/sintages/8293722 (fetched 2026-10-26). Panagiotis L., Cookpad Greece (home cook, Zakynthos; charcoal/wood-fire cook, Palm Sunday fish tradition).
 **Serves**: 2 · **Prep**: 45 min (fire lighting; the source counts it) · **Cook**: 15–20 min · **Rest**: not stated
@@ -109,20 +131,22 @@ bogen bakom huvudet.
 | Little Ferraro Kitchen (US) | No temperature; charred skin and opaque flesh; 5–7 min + 5 min | Italian-Mediterranean whole fish, high gas or indoor grill |
 | Mutfak Sırları (Turkey) | No temperature; fish must release from the grate unaided; ~15 min | Turkish *mangal*, glowing charcoal embers |
 | Cookpad Greece (Greece) | No temperature; 15–20 min, grate turned every 2–3 min and re-oiled | Greek *κάρβουνα*, charcoal, *ladolemono* finish |
+| I Love Italian Food (Italy) | **63 °C / 145 °F** in the thickest flesh near the backbone, verbatim | Italian, gas grill with a fish basket over 200–230 °C |
 
-The finding here is a negative one and it is consistent across three traditions: **no
-fetched grilling source for this cut publishes an internal temperature**, so the leaf's
-observed range is empty and no method-specific temperature band can be justified from
-evidence. What the sources substitute is a **mechanical** doneness test — the fish releasing
-from the grate — which is in fact a better signal than time for a whole fish of unknown
-thickness, and the Turkish source states it as a rule ("if it does not come away, it is not
-ready; do not touch it"). Times cluster at **15 minutes total** (US 5–7 + 5, Turkey ~15,
-Greece 15–20), i.e. roughly 7 minutes per side for a 550–600 g fish, which is the weight
-band both the Turkish and Greek sources specify. Mapping to the engine: the 60 °C (140 °F)
-pull quoted in the method lines is **house guidance (see the cut's `oven_roast` leaf for the
-one fetched source that does publish 145 °F)**; `recommended_doneness` for this method stays
-**`well_done`**, since all three sources cook to opaque flesh and none describes a rare
-whole grilled fish.
+The picture changed with the fourth source. Until it was added the finding was a clean
+negative — no grilled sole or whole-fish record in the leaf published a number. The Italian
+record does, and it prints the same figure as this cut's `usda_safe_c`, so the leaf is no
+longer evidence-free: **one of four records measures, three cook by release and by eye.**
+What the three substitute is a **mechanical** doneness test — the fish releasing from the
+grate — which is in fact a better signal than time for a whole fish of unknown thickness,
+and the Turkish source states it as a rule ("if it does not come away, it is not ready; do
+not touch it"). Times cluster at **14–18 minutes total** (US 5–7 + 5, Turkey ~15, Greece
+15–20, Italy 7–9 + 7–9), i.e. roughly 7 minutes per side for a 450–600 g fish, which is the
+weight band every source specifies. Mapping to the engine: the 60 °C (140 °F) pull quoted in
+the method lines stays **house guidance** — it is a carry-over plan that lands on the 63 °C
+the Italian source prints as the endpoint; `recommended_doneness` for this method stays
+**`well_done`**, since all four sources cook to opaque flesh and none describes a rare whole
+grilled fish.
 
 ## What makes this method special
 
@@ -147,7 +171,6 @@ what decides success: it welds to the grate until the flesh beneath it sets, so 
 turned only when it releases on its own, and that release is also the best doneness signal
 you have. Stuff the belly, oil the skin at every turn, and keep the fire at ember stage
 rather than flame so the outside does not char before the shoulder is cooked. Excellent
-match for the cut; the one thing it will not give you is a number — none of these traditions
-probes.
+match for the cut; only one of the four traditions probes, and it prints 63 °C.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-10-26. Three fully saved source recipes from three distinct national/regional traditions (United States/Italian-Mediterranean, Turkey, Greece); the 4–6-source gate is **not** met (3) and is recorded as an open point rather than padded — a fourth grilled sea bass source was sought and not found fetchable this pass (Serious Eats and Martha Stewart return 403, BBC Good Food returns only its subscription banner, Daphne Oz and The Spice House are unfetchable). Distinct-tradition gate met (US/TR/GR). Every recipe carries attribution with fetch date, serves/prep/cook/rest line, quantities, numbered steps and an explicit pull line; **no source publishes an internal temperature** and each row says so, with the 60 °C pull marked as house guidance. Two of the three sources grill over charcoal, which is noted in each row (the enum's separate `charcoal_grill` slug is therefore a live lead — see the hub's survey comment — but its recipes are not split out into a second leaf this pass). Method-specific cut profile distinct from the parent hub and from sibling leaves; "What makes this method special" covers radiant heating, the cavity as a humid chamber and the protein-set release mechanism; Data applied is actionable; Summary ≤4 sentences without restating the table. Culinary Groups covered here: B (US/Italian, Greece), C (Turkey); A and D are covered at cut level by the `steam` and `oven_roast` leaves.
+> ✅ **CONFORMS TO TOR** — Verified 2026-10-26, fourth source added 2026-12-12. Four fully saved source recipes from four distinct national traditions (United States/Italian-Mediterranean, Turkey, Greece, Italy); the 4–6-source gate is now **met** (4). The Italian source was added on 2026-12-12 and it is the leaf's first published internal temperature; that single fact corrects the earlier note that no grilled sea-bass source states one. Every recipe carries attribution with fetch date, serves/prep/cook/rest line, quantities, numbered steps and an explicit pull line; **no source publishes an internal temperature** and each row says so, with the 60 °C pull marked as house guidance. Two of the three sources grill over charcoal, which is noted in each row (the enum's separate `charcoal_grill` slug is therefore a live lead — see the hub's survey comment — but its recipes are not split out into a second leaf this pass). Method-specific cut profile distinct from the parent hub and from sibling leaves; "What makes this method special" covers radiant heating, the cavity as a humid chamber and the protein-set release mechanism; Data applied is actionable; Summary ≤4 sentences without restating the table. Culinary Groups covered here: B (US/Italian, Greece), C (Turkey); A and D are covered at cut level by the `steam` and `oven_roast` leaves.

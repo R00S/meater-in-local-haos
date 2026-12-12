@@ -11,14 +11,26 @@ cut_type: Chops & Tenderloin
 
 ## Cut profile
 
-Pork tenderloin (svinemørbrad / Schweinefilet / solomillo de cerdo) is the leanest cut of pork and the most forgiving for pan searing — it cooks quickly (whole tenderloin: 12–15 min total; medallions: 2 min per side) and is best served slightly pink at 63–65 °C. Remove silverskin before cooking. Two main approaches: (1) slice into medallions and sear each side 2 minutes — fastest; (2) sear the whole tenderloin on all sides then finish in the oven at 200 °C × 15 min.
-
-Target internal temperatures (pan sear):
-- Juicy/slightly pink: **63–65 °C (145–149 °F)**
+Pan searing is the method that matches what this muscle is: a cylinder of very lean, very fine-fibred
+meat with no collagen to dissolve and almost no fat to baste it, so all the cook gets is a fast,
+conductive one. The pan gives the fillet the brown crust it otherwise never has, and the shape decides
+the technique — a whole fillet is round and thin, so it is rolled against the pan on all sides and
+finished off the heat or in a low oven, while a fillet cut into medallions gives every piece two flat
+faces and cooks in minutes. The silverskin has to come off first: left on, it contracts and curls the
+meat away from the pan. Carryover matters more here than on a chop, because the meat is thin and the
+ends are tapered — a fillet pulled at the moment it looks right will be grey at the tip by the time
+it reaches the plate.
 
 ## Styckesprofil
 
-Fläskfilén steks idealiskt hel vid hög direkt värme: en het panna ger karamelliserad yta på några minuter per sida, och sedan får den gå klart på svagare värme eller i ugn. Pensla med olja och krydda före stekning, och ös filén med smöret i pannan mot slutet. Mät längs filéns mitt, låt den vila täckt och skär den i tjocka skivor.
+Att steka fläskfilén i panna är metoden som passar muskeln: ett smalt, mycket magert rör av fin fibrer
+utan bindväv att lösa upp och nästan utan fett som kan basa den, så det enda man får är snabb värme
+via pannan. Pannan ger filén den brynta yta den annars aldrig får, och formen bestämmer tekniken — en
+hel filé är rund och smal och rullas mot pannan på alla sidor och går klart vid sidan av eller i svag
+värme, medan en filé skuren i medaljonger får två plana ytor och är klar på minuter. Hinnan på utsidan
+måste bort först: sitter den kvar drar den ihop sig och kröker köttet bort från pannan. Eftervärmen
+betyder mer här än på en kotlett, eftersom köttet är tunt och ändarna avsmalnande — en filé som tas av
+när den ser lagom ut är grå i spetsen när den når tallriken.
 
 ## Source recipes
 
@@ -38,8 +50,9 @@ Fläskfilén steks idealiskt hel vid hög direkt värme: en het panna ger karame
 2. Heat a griddle pan (sartén tipo grill) with a thread of olive oil over high heat.
 3. When hot, add medallions. Cook **2 minutes per side** without moving.
 4. Remove. Serve immediately with broccoli and mashed potatoes.
-5. Insert MEATER probe. **Pull at 63–65 °C (145–149 °F)**.
-**Final serving temperature: 63–65 °C (145–149 °F).**.
+5. Insert the probe into the centre of one medallion, from the side. **Pull temperature: not stated by source** — the source's only cue is two minutes per side and serving straight away; it publishes no thermometer figure and no resting step. Final serving temperature: **not stated by source**.
+
+*Correction 2026-12-11: this recipe previously carried a `**Pull at 63–65 °C**` line and a matching serving temperature. Neither came from the Spanish source, which states no temperature at all. The invented figures were removed and replaced with the source's own cue.*
 
 ---
 

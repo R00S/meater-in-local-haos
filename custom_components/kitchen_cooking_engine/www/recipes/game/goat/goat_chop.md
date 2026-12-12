@@ -48,9 +48,9 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 2351
 cooking_methods_researched: 1 # Survey completed 2026-10-26 on fetched pages. Declared + leafed: grill and pan_sear (both rewritten after their old records failed verification) and oven_broil (discovered this pass, registered in the cut file). Queued leads (no full recipe fetched yet): braise/curry (goat chops cooked in curry are mostly shoulder/leg pieces rather than chops — sinfullyspicy and Yummy Medley both use mixed goat meat), tandoor (no fetchable recipe), smoker (none fetched for chops specifically). Documented searched-negative 2026-10-26: Culinary Group C (African/Caribbean) — the "jerk goat chops" search returned only social-media posts and videos, and the Caribbean Pot site surfaced only its homepage rather than a recipe; Culinary Group D — no Nordic/Baltic goat-chop recipe found at all.
-quality_assessed: 2026-10-26
+quality_assessed: 2026-12-12
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
@@ -89,7 +89,7 @@ edit, so it is queued as this cut's first improvement priority instead of being 
 
 | Method | Leaf | Counted sources | Observed numerical evidence | Applied target | Gate status |
 |---|---|---|---|---|---|
-| Grill | [grill](./goat_chop-grill.md) | 3 (IT, PK, US) | **130 °F / 135 °F** pulls (US); two finger/fork records | 57 °C / 135 °F | ⚠️ count below 4 |
+| Grill | [grill](./goat_chop-grill.md) | 4 (IT, PK, US, VN) | **130 °F / 135 °F** pulls (US); finger, fork and nick-the-flesh records | 57 °C / 135 °F | ✅ four sources, gate met |
 | Pan sear | [pan_sear](./goat_chop-pan_sear.md) | 3 (US ×2, PK) | **130 / 135 °F** pulls; a rack cut to **135 °F** after a 350 °F oven | 54–57 °C | ⚠️ count below 4 |
 | Oven broil | [oven_broil](./goat_chop-oven_broil.md) | 2 (both Group B) | **145 °F**, labelled medium-rare (IN-style); one stage-times-only record | 60 °C / 140 °F | ⚠️ count + distinct open |
 
@@ -115,13 +115,21 @@ tjockaste muskeldelen, borta från benet och från fettkanten.
 
 ## Research files by cooking method
 
-- [Grill](./goat_chop-grill.md) — 3 sources (Italy, Pakistan, US); ⚠️ count below 4; carries the Puglian two-zone fire and the Pakistani steam-then-char
+- [Grill](./goat_chop-grill.md) — 4 sources (Italy, Pakistan, US, Vietnam); gate met; carries the Puglian two-zone fire, the Pakistani steam-then-char and the Vietnamese galangal–lemongrass paste
 - [Oven Broil](./goat_chop-oven_broil.md) — 2 sources (both Group B, one Indian-style seasoning); ⚠️ count + distinct rows open
 - [Pan Sear](./goat_chop-pan_sear.md) — 3 sources (US ×2, Pakistan); ⚠️ count below 4; carries the dry-brine rule and the 5 °F-under pull
 
+## Names for this cut in other languages
+
+| Language | Name | What the fetched source says it is |
+|---|---|---|
+| Vietnamese | **Dê Nướng** | The recipe title on Viet World Kitchen (Andrea Nguyen, fetched 2026-12-12) pairs *Dê Nướng* with "Grilled Goat Chops with Galangal and Lemongrass"; the page notes goat is a special-occasion meat in the Vietnamese repertoire and is paired with galangal (*rieng*). |
+
+Swedish and Danish names sit in the frontmatter (`name_sv: Getkotlett`, `name_da: Gedekotelet`). No Italian, Turkish or Caribbean name for the chop was taken from a fetched page, so none is written here.
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2351
 
 ### Integrity work recorded this pass
 
@@ -144,7 +152,7 @@ guide without ingredient quantities.
 1. **Doneness pass (no number effect, highest value):** both the hub and `cooking_data.py` recommend `well_done` (68–77 °C) while all six fetched sources cook to 54–63 °C. The engine currently tells users to ruin this cut. Either the recommendation moves to `medium` with the USDA 145 °F whole-cut floor as its ceiling, or the corpus needs a source that actually cooks goat chops grey — none was found.
 2. Culinary Group C: a real African or Caribbean goat-chop recipe. South African *braai* chops and Jamaican jerk chops are the obvious routes; both searches surfaced video only.
 3. Culinary Group D: essentially a Europe-shaped gap — goat chops are not a Nordic/Baltic dish.
-4. One more record per leaf would clear all three count rows; the cheapest is a fourth grilled chop from Italy, Greece or Turkey (all three are documented goat-chop countries, and the Puglian recipe came from a book excerpt that likely has siblings).
+4. One more record per leaf would clear the two remaining count rows. The grill leaf now meets the gate at four sources after the Vietnamese source was added on 2026-12-12; `pan_sear` sits at three and `oven_broil` at two, and the cheapest fourth pan record is a cast-iron chop from Italy, Greece or Turkey.
 5. Queued leaves: `braise` (mixed-cut goat curries are fetched but no chop-specific braise), `tandoor`, `smoker`.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

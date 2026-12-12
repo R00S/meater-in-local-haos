@@ -102,6 +102,35 @@ publicerade tyska recepten är fyra timmar ifrån varandra.
 
 ---
 
+---
+
+### 3. Selene Coccato / ViaggiandoMangiando (GialloZafferano blog) — Cosciotto di capriolo con slow cooker (Italian)
+**Inspired by**: Selene Coccato, ViaggiandoMangiando (GialloZafferano community blog), "Cosciotto di capriolo con slow cooker e gratin di patate e spinaci"; https://blog.giallozafferano.it/viaggiandomangiando/ricetta-cosciotto-di-capriolo-con-slow-cooker-e-gratin-di-patate-e-spinaci/ (fetched 2026-12-11, HTTP 200)
+**Serves**: 4 · **Prep**: 10 min + 8–10 h marinating · **Cook**: 4 h 30 min on HIGH · **Rest**: not stated by source
+
+*The leaf's first non-German source and the shortest clock in it: a whole haunch cut into pieces and
+marinated overnight in red wine with cloves, juniper and bay, browned, then cooked in the appliance on
+HIGH for four and a half hours. The author's own reasoning is the leaf's best statement of why the cut
+works in the appliance at all — roe deer is "povero di grassi" and the risk is that it dries, so the
+marinade, the butter and a liquid that covers the meat are the method, not the seasoning.*
+
+**Ingredients**
+- 1 roe deer haunch (*1 cosciotto di capriolo*), cut into pieces
+- 1 l red wine (500 ml for the marinade, 500 ml for the pot)
+- 1 onion, 1 carrot, 3 cloves, juniper berries, 3 bay leaves
+- 150 g butter (or lard)
+- Olive oil, salt, pepper
+
+**Method**
+1. Marinate the pieces in 500 ml of the red wine with the onion, cloves, carrot, juniper and bay, covered, in the fridge for at least 8–10 hours.
+2. Brown the drained meat in oil, seasoned with salt and pepper.
+3. Put the meat and the browned aromatics in the slow cooker, add the rest of the wine and the butter, and cover with water.
+4. Cook on **HIGH for 4 h 30 min**.
+5. Insert the probe into the thickest piece before serving. **Pull temperature: not stated by source** — the source works by time and by the meat giving way. Final serving temperature: **not stated by source**.
+6. Serve with a potato and spinach gratin, finished 20 minutes at 180 °C, as the source does.
+
+---
+
 ## Supporting material examined — and why the Nordic and Anglophone pages are not collected
 
 Four further slow-cooker venison pages were read on 2026-12-06 and **not** collected as recipes for
@@ -119,21 +148,24 @@ this cut, because none of them cooks a haunch:
   cooker. https://www.thefield.co.uk/food/slow-cooked-roe-haunch-game-festive-spread-43428 (fetched 2026-12-06, HTTP 200). It belongs to the braise/oven line, where the cut's oven leaf already has a French low-temperature
   recipe of the same shape; it is recorded here rather than silently dropped.
 
-The finding is worth stating plainly: in the German-speaking corpus the slow cooker is a published
-way to cook a **roe deer haunch**; in the British and North American corpus the appliance is
+The finding is worth stating plainly: in the German-speaking and Italian corpora the slow cooker is a
+published way to cook a **roe deer haunch**; in the British and North American corpus the appliance is
 published for venison **shoulder and neck**, and the haunch is reserved for roasting. That is why this
-leaf holds two sources from one tradition.
+leaf's three sources come from two traditions (German ×2, Italian), and why its Nordic row is still
+empty after a 2026-12-11 search in Danish, Norwegian and Swedish.
 
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **2 sources, both German (Group B)**, and both cook a haunch. The tradition row and
-the numeric gate are both unmet: neither source states a core temperature, and the only temperature
-in the leaf is the author's own estimate of what her appliance reaches on LOW.
+This leaf holds **3 sources from two traditions (German ×2, Italian), all Group B**, and all three cook
+a haunch. The count is still one short of the collection floor and the numeric gate is unmet: no source
+states a core temperature, and the only temperature in the leaf is one author's own estimate of what
+her appliance reaches on LOW.
 
 | Source | Country | Cut | Core temperature | Appliance setting | Time |
 |---|---|---|---|---|---|
 | kuechenlatein.com | DE | roe deer haunch, 1.4 kg, on the bone | not stated (author estimates 70–80 °C for LOW) | 6.5 l slow cooker, LOW | 6 h |
 | Wildhunter Germany | DE | roe deer haunch, whole | not stated | slow cooker, LOW or HIGH | 10 h LOW / 5 h HIGH |
+| ViaggiandoMangiando | IT | roe deer haunch, cut into pieces | not stated | slow cooker, HIGH | 4 h 30 min |
 
 **Representative coding value**: none. No source states a pull or a served figure, so nothing is
 recorded for this leaf.

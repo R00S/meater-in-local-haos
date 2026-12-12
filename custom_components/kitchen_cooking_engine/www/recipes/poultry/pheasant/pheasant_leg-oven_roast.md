@@ -186,12 +186,39 @@ skin-down, are turned, basted and finished skin-up.*
 
 ---
 
+### 6. Fűszervajas fácáncombok sütőzacskóban sütve (inspired by Mesterszakács)
+**Inspired by**: Mesterszakács (mesterszakacs.hu), "Fűszervajas fácáncombok sütőzacskóban sütve", published by the site's editorial chef account ("A Mester"); https://mesterszakacs.hu/recept/fuszervajas-facancombok-sutozacskoban-sutve-1032 (fetched 2026-12-11, HTTP 200)
+**Serves**: 4 · **Prep**: not stated by source · **Cook**: "bő 1 óra" (a good hour) · **Rest**: not stated by source
+
+*The Hungarian way with this cut, and the leaf's first Central European source: seasoned legs, the
+skin loosened and packed with a herb butter, then the whole thing sealed into an oven bag and roasted
+at 180 °C for a good hour. The bag is the point — the source says the butter under the skin and the
+sealed bag together are what stop this very lean leg from drying ("csak így nem szárad ki a pecsenye").*
+
+**Ingredients**
+- 4 pheasant legs (*4 fácáncomb*)
+- Salt, ground black pepper
+- 120 g butter, at room temperature
+- A few drops lemon juice, ½ tsp mustard
+- 1 large garlic clove, crushed
+- ¼ bunch parsley, chopped
+- A few drops Worcestershire sauce (optional)
+
+**Method**
+1. Season the legs with salt and pepper and loosen the skin with a finger, as for a stuffed chicken leg.
+2. Work the soft butter with salt, pepper, lemon juice, mustard, crushed garlic, parsley and the Worcestershire sauce, and push it under the skin so it is spread over the meat.
+3. Put the legs into an oven bag, seal it, set it in a roasting tin and roast in a moderate oven — **180 °C, or 165 °C fan** — for a good hour.
+4. Insert the probe into the thickest part of a thigh, through the bag opening, away from the bone. **Pull temperature: not stated by source** — the cue is the hour in the bag and the meat easing off the bone. Final serving temperature: **not stated by source**.
+5. Serve with butter-steamed fruit, salad and potato fritters, as the source does.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **five source recipes from five traditions** (French, Austrian, British, German and a
-Cuban-tradition recipe published by a British shooting body), so the collection floor and the
-diversity rule are satisfied and Group C is no longer empty. The analysis gate is not: **none** of
-the five states an internal temperature at all. What they state is oven heat and time:
+This leaf holds **six source recipes from six traditions** (French, Austrian, British, German, a
+Cuban-tradition recipe published by a British shooting body, and Hungarian), so the collection floor
+and the diversity rule are satisfied and Group C is no longer empty. The analysis gate is not: **none** of
+the six states an internal temperature at all. What they state is oven heat and time:
 
 | Source | Tradition | Oven | Time | Internal temperature | Done cue the source gives |
 |--------|-----------|------|------|----------------------|---------------------------|
@@ -200,8 +227,9 @@ the five states an internal temperature at all. What they state is oven heat and
 | The British Larder | British | 180 °C | 25–30 min | not stated | "skin golden brown and crisp and the meat soft, flaky and cooked" |
 | DasKochrezept | German | 160 °C | about 20 min | not stated | the time; breast 10 min, legs 20 min |
 | Countryside Alliance | Cuban (published in the UK) | 180 °C fan | 2 × 15 min | not stated | the two stages and the basting |
+| Mesterszakács | Hungarian | 180 °C (165 °C fan) | "a good hour" | not stated | the hour in the oven bag, meat easing off the bone |
 
-The five agree on the shape of the cook and disagree on nothing measurable: two roast at 180 °C for
+The six agree on the shape of the cook and disagree on nothing measurable: two roast at 180 °C for
 twenty to thirty minutes, two at 160 °C for twenty to thirty-five, and all four brown the leg in a
 pan first. The Austrian source is the only one that separates the upper leg from the lower and roasts
 only the upper, which is the one structural variation in the leaf. That is why this leaf carries no

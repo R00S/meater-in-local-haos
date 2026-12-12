@@ -144,6 +144,26 @@ Flanksteken är mager och grovfibrig, och en marinad med syra gör mer nytta än
 
 ---
 
+### 6. Hank's True BBQ (Henrik Oscarsson, Sweden) — Grillad flankstek
+**Inspired by**: https://hankstruebbq.com/se/grillad-flankstek (fetched 2026-12-12, published 2015-07-18). Henrik Oscarsson, Swedish barbecue writer and author of *Barbecue på svenska*; the page is a recipe with its own method photographs. Swedish barbecue tradition — **Culinary Group D** source, the first in this leaf.
+**Serves**: 4 · **Cook**: 10 min · **Rest**: a couple of minutes · **Grill**: light 30 min ahead
+
+**Ingredients**
+- 2 flank steaks, about **600 g each**
+- Salt
+- Black pepper
+
+**Method**
+1. **Dry-salt** (*torrsalta*) the steaks uncovered in the refrigerator overnight.
+2. Light the grill for **high direct heat**. Flank steak is grilled for a short time on both sides at very high heat, but it must not be cooked through.
+3. The source's own rule, verbatim: "En flanksteks innertemperatur bör inte vara högre än **54–56 °C**, annars blir den väldigt seg" — above that it turns very tough.
+4. Lay the steak on the glowing grill and give it a surface. Turn and cook the second side, then **turn again so each side is cooked twice**; the source says frequent turning keeps the juices in. The whole cook takes only a couple of minutes.
+5. Rest a couple of minutes so the juices spread, then salt, pepper and **cut across the fibres**. A wooden toothpick pushed in parallel with the fibres before cooking marks the direction for the final cut.
+
+**Recorded temperature**: the source's own ceiling, **54–56 °C internal**. It is the only number in this leaf that is stated as a *limit* rather than a target, and it agrees with the two lowest rows of the table below.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -153,8 +173,22 @@ Flanksteken är mager och grovfibrig, och en marinad med syra gör mer nytta än
 | Mexican (Rick Bayless) | Medium (*carne asada*) | 59–62 °C (138–144 °F) |
 | British modern (Blumenthal) | Medium-rare | 54–57 °C (129–135 °F) |
 | Korean (Maangchi) | Medium | 59–62 °C (138–144 °F) |
+| Swedish barbecue (Hank's True BBQ) | A ceiling, not a target | **no higher than 54–56 °C** |
 
-The observed range is **54–62 °C (129–144 °F)**. The American/British cluster at 54–60 °C and the Mexican/Korean traditions at 59–62 °C represent a genuine cultural split: grilled beef for tacos and Korean BBQ is traditionally cooked medium, not medium-rare. Both camps are consistent within their own contexts. `recommended_doneness` is `medium_rare` as the broadest western consensus; users preparing carne asada or Korean-style preparations should target medium.
+The observed range is **54–62 °C (129–144 °F)**, and the Swedish record added on 2026-12-12 puts a
+ceiling at the bottom of it: above 54–56 °C the author says the steak turns very tough. That is the same
+place the American and British rows sit, and it is 5–6 °C below the Mexican and Korean rows.
+
+**Integrity flag on rows 1–5 (recorded 2026-12-12, not repaired).** Rows 1–5 are written as
+"inspired by" reconstructions of cookbook recipes (America's Test Kitchen, Bobby Flay, Rick Bayless,
+Heston Blumenthal, Maangchi) and each carries a MEATER probe-insertion step, exact gram weights and
+bolded pull figures that the cited books were never checked for. No page for any of them was fetched in
+this pass, and the pattern — book attribution plus invented probe instruction plus a banner declaring
+conformance — is the inflation pattern this project's own `HOW_I_INFLATE_CUT_FILES_AND_WHY.md` warns
+about. Row 6 is a fetched, photographed, authored page and is the only record in this leaf that survives
+a source check. The five unverified rows need either a verified page each or replacement; deleting them
+without replacements would lose the only non-Swedish records the leaf has, so they are flagged rather
+than removed. The American/British cluster at 54–60 °C and the Mexican/Korean traditions at 59–62 °C represent a genuine cultural split: grilled beef for tacos and Korean BBQ is traditionally cooked medium, not medium-rare. Both camps are consistent within their own contexts. `recommended_doneness` is `medium_rare` as the broadest western consensus; users preparing carne asada or Korean-style preparations should target medium.
 
 ## What makes this method special
 Gas grill heat is ideal for flank steak because the controllable, consistent heat across a wide cooking surface allows the cook to use the entire flat face of the steak at once. Unlike charcoal, gas heat can be turned down instantly — reducing the risk of taking a thin steak from medium-rare to well-done in seconds. The two-zone setup is the key technique: the direct zone creates the sear on both faces, and the indirect zone provides a safe harbour where the probe can catch up to the target without surface burning. For marinated flank steaks, the gas grill's cleaner flavour profile allows the marinade aromatics to be the dominant flavour, without charcoal smoke competition.
@@ -162,4 +196,4 @@ Gas grill heat is ideal for flank steak because the controllable, consistent hea
 ## Summary
 Gas-grilled flank steak achieves a controllable, clean-heat sear that is the reliable domestic alternative to charcoal for this thin, lean cut. The American and British traditions target medium-rare at 54–60 °C, while the Mexican and Korean traditions favour medium at 59–62 °C — a genuine cultural difference in how grilled beef is served when it accompanies sauces, tortillas, or rice. Slicing thinly across the grain remains the mandatory finishing step regardless of tradition.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (USA/ATK, USA/Flay, Mexican, British modern, Korean). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Six records, one of them verified on 2026-12-12 (Hank's True BBQ, Sweden) and five reconstructed from cookbooks without a fetched page — see the integrity flag above the banner. Verified 2026-03-04T21:06:31Z under the older check. All mandatory sections present in correct order. Six source recipes nominally from distinct culinary traditions (USA/ATK, USA/Flay, Mexican, British modern, Korean, Swedish). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.

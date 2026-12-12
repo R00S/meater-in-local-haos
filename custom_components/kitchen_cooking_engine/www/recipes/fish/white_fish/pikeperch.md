@@ -35,9 +35,9 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 998
 cooking_methods_researched: 1
-quality_assessed: 2026-05-31
+quality_assessed: 2026-12-12
 rest_time_min: 0
 rest_time_max: 3
 carryover_temp_c: 2
@@ -56,20 +56,23 @@ Gös (*Sander lucioperca*) är en stor rovfisk i sjöar och brackvatten och räk
 
 - [Pan Sear](./pikeperch-pan_sear.md)
 - [Pan Fry](./pikeperch-pan_fry.md)
-- [Oven Bake](./pikeperch-oven_bake.md)
+- [Oven Bake](./pikeperch-oven_bake.md) — 5 sources (SE, DE, FR, CZ, TR); the Turkish record added 2026-12-12 is the cut's first Culinary Group C source
 - [Grill](./pikeperch-grill.md)
 - [Smoker](./pikeperch-smoker.md)
 - [Sous Vide](./pikeperch-sous_vide.md)
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+998
 
-Groups A and C absent — pikeperch (*Sander lucioperca* / zander) is indigenous to European and Western Asian freshwater systems and is absent from East Asian and African/Caribbean/Arabic culinary traditions. This claim has not been verified by live search of Japanese, Chinese, or Korean sources. Points applied pending verification.
+How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
+
+**Culinary Group C is now represented.** On 2026-12-12 a Turkish *sudak* recipe (Lezzet, tahini-sauce pikeperch baked under foil) was fetched and added to `pikeperch-oven_bake.md` as its fifth source. The earlier note in this file, which said pikeperch was absent from Turkish cooking, was wrong and has been replaced. Group A is still absent.
 
 ### Improvement priorities
 
-1. Missing Culinary Group A tradition — search for pikeperch or zander in Chinese, Japanese, or Korean recipe sources; if found, add to any method leaf.
-2. Missing Culinary Group C tradition — search for pikeperch in Turkish, Arabic, Persian or African cooking; if found, add to any method leaf.
+1. Missing Culinary Group A tradition — search for pikeperch or zander in Chinese, Japanese, or Korean recipe sources; if found, add to any method leaf. The Turkish result shows the earlier "absent from non-European cooking" assumption was a search failure, not a fact.
+2. `oven_bake` is now the only leaf with five sources; the other five sit at four. One more measuring source each — a Polish, Slovak, Dutch or Turkish record — would firm up the 61–62 °C band.
+3. The cut's `methods:` list has never been surveyed method by method in the file itself. The enum-wide check is recorded only in the leaf banners; write it here on the next pass.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

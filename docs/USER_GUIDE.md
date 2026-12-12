@@ -571,6 +571,13 @@ The white-fish cuts — monkfish, flounder, pike, redfish, gilt head bream and p
 researched this way in 0.11.0.1. Each cooking method now has its own file, and a method with no
 credible recipe says so plainly instead of showing a thin list.
 
+Fifteen more cuts were researched the same way in 0.11.0.3 to 0.11.0.5 — pheasant leg, roe deer
+haunch, eel, pork tenderloin, ground lamb, goat chop, quail, hake, sea bass, herring, pikeperch,
+flank steak, arctic char, swordfish and pork loin steak. Every recipe that was added names the page
+it came from, and each of those cut files now carries its own research rating, so the next round of
+work starts where the evidence is thinnest. A page that could not be read is written down as a
+lead, never counted as a recipe.
+
 #### Example
 
 After selecting **Lamb Shank** in the Lamb → Roasts category, the Cut Profile card shows

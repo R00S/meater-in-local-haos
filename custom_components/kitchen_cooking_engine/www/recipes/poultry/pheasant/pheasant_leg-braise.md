@@ -142,9 +142,38 @@ gammal tupp tar tre.
 
 ---
 
+### 5. Fagiano in umido con funghi porcini (inspired by Alimenta Italy)
+**Inspired by**: Alimenta Italy, "Ricette con fagiano: alcune idee per prepararlo", *Fagiano in umido con funghi porcini*; https://www.alimentaitaly.com/magazine/secondi/fagiano-idee-ricette (fetched 2026-12-11, HTTP 200)
+**Serves**: 4 · **Prep**: 30 min if dried porcini are used (soaking) · **Cook**: about 1 h 30 min · **Rest**: not stated by source
+
+*The Italian reading of the braise, and the leaf's first source from Italy: the legs are the only cut
+in the recipe, browned in oil and then finished in a covered casserole with porcini, white wine and a
+little tomato — no bacon, no beans, and the sauce reduced until it coats the meat. The source's own
+cue is texture: "fino a quando la carne sarà tenera e il sugo ridotto".*
+
+**Ingredients**
+- 4 pheasant legs (*4 cosce di fagiano*)
+- 200 g fresh or dried porcini (dried soaked 30 min and drained)
+- 1 onion, 2 carrots, 3 tbsp olive oil
+- 2 tbsp tomato purée, 2 sprigs rosemary
+- 1 glass (about 100 ml) dry white wine
+- 500 ml chicken stock
+- Salt and pepper
+
+**Method**
+1. Soak the dried porcini in warm water for 30 minutes, drain and slice; clean and slice fresh ones.
+2. Brown the legs in the olive oil in a large casserole until golden on all sides, then lift them out.
+3. Soften the chopped onion and carrot in the same casserole for a few minutes, add the porcini and cook 5 minutes.
+4. Deglaze with the white wine and let the alcohol evaporate, then add the stock and the tomato purée.
+5. Return the legs to the casserole with the rosemary, cover and cook over low heat about 1 h 30 min, until the meat is tender and the sauce reduced. Season.
+6. Insert the probe into the thickest part of a thigh, away from the bone. **Pull temperature: not stated by source** — the cue is the 1 h 30 min at a low simmer and the reduced sauce. Final serving temperature: **not stated by source**.
+7. Serve with soft polenta or mashed potato, as the source does.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **four source recipes from four traditions** (US, DK, FR/Québec, UK), so the
+This leaf holds **five source recipes from five traditions** (US, DK, FR/Québec, UK, IT), so the
 collection floor and the diversity rule are satisfied. The analysis gate is not: no source states a
 bolded pull temperature, and none states a numeric serving temperature. What they state is pot heat
 and time:
@@ -155,6 +184,7 @@ and time:
 | berGGHolts | DK | stock held at about 70 °C | 4 h | not stated | the four hours, then grill for skin |
 | ITHQ / Mordu | FR (Québec) | oven 175 °C | about 1 h | not stated | "la chair se détache facilement de l'os" |
 | Cai Ap Bryn | UK | oven 150 °C | 3 h + 20 min uncovered | not stated | time under a lid, sauce reduced |
+| Alimenta Italy | IT | hob, low simmer, covered | about 1 h 30 min | not stated | "fino a quando la carne sarà tenera e il sugo ridotto" |
 
 The spread is wide — 70 °C for four hours at one end and 175 °C for one hour at the other — and it
 is not a disagreement about doneness but about the pot: a stock held just below a simmer and an oven

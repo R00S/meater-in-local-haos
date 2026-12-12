@@ -18,6 +18,7 @@ methods:
 - pan_fry
 - pressure_cooker
 - simmer
+- steam
 doneness:
 - name: well_done
   target_c: 71
@@ -28,7 +29,7 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 479
+improvement_potential: 191
 cooking_methods_researched: 0 # Surveyed 2026-12-06: boil (khinkali, mantı, ashak, jiaozi) and pressure_cooker (four keema recipes) are now registered with a leaf each. Still unresolved and therefore not registered: steam (the steamed dumplings found — Afghan mantu, Nepali momo — have not been collected into a leaf yet), air_fryer (no credible named-source recipe for lamb mince fetched), sous_vide (ground meat in a bag: no source publishes it) and saute (likely a duplicate of pan_fry in the enum).
 quality_assessed: 2026-12-06
 rest_time_min: 2
@@ -89,6 +90,7 @@ distinguishes it from an Italian polpette.
 | Simmer | `ground_lamb-simmer.md` | ✅ Collection gate met — 4 sources, Groups A/B/C/D, 0 numeric (rebuilt 2026-12-05) |
 | Boil | `ground_lamb-boil.md` | ⚠️ Collection gate met — 4 sources, Groups A/C/D (GE, TR, AF, CN), 0 numeric — **new method 2026-12-06** |
 | Pressure Cooker | `ground_lamb-pressure_cooker.md` | ⚠️ Count met, diversity row not met — 4 Indian sources, 0 numeric — **new method 2026-12-06** |
+| Steam | `ground_lamb-steam.md` | ⚠️ 4 sources, three traditions plus the BBC's British-published Afghan version (A + B), 0 numeric — **new method 2026-12-11** |
 
 ## Names for this cut in other languages — reference index
 
@@ -106,16 +108,19 @@ distinguishes it from an Italian polpette.
 
 ## Improvement potential
 
-479
+191
 
 ### Improvement priorities
 
 1. **Boil and pressure_cooker are now leaves** (2026-12-06) and both are partial in a recorded way: the
    boil leaf covers Groups A, C and D with no Group B (no European tradition boils minced lamb in a
    wrapper), and the pressure-cooker leaf is one tradition because the appliance is an Indian one.
-2. **`steam` is the last method still open.** Afghan mantu and Nepali momo were found and not yet
-   collected; a steam leaf needs four fetched steamed-dumpling recipes with their own tradition
-   spread before it can be written.
+2. **`steam` is now a leaf (2026-12-11) and it is a partial in a recorded way.** Four fetched sources:
+   Afghan Cooks (Afghan home), BBC Food/Mursal Saiq (the same dish, British publication), One Turkmen
+   Kitchen (Turkmen) and Karen Kerr (Nepali). That is three national traditions, and the two Afghan
+   entries are the same dish, so the diversity row is not fully met. A Georgian, Uyghur or Turkish
+   steamed minced-lamb source would close it. Turkmenistan is not named in the culinary-group table, so
+   that source is counted as a tradition and not as a group.
 3. **Numeric gap across the leaves.** The whole cut now holds four numeric data points, all at
    71 °C / 160 °F (Persian Mama, two American Lamb Board recipes, and Girl Carnivore's skillet lamb,
    added 2026-12-06). That gives pan fry its first number but still only one; oven bake, braise,

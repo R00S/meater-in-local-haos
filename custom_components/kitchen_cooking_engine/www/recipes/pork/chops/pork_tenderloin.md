@@ -36,7 +36,7 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 607
+improvement_potential: 575
 cooking_methods_researched: 1 # Surveyed in English, Swedish, Danish, German, French, Italian, Spanish and Chinese, 2026-12-06. Found and registered: slow_cooker, smoker. Examined and not registered: saute/stir-fry (Chinese 鱼香肉丝 and Japanese ヒレ生姜焼き exist, but two fetched sources are not enough for a leaf and no European tradition stir-fries this cut); braise (no tradition braises a whole tenderloin — the muscle has no collagen for it); steam, poach and confit (no credible recipe found); charcoal_grill (the grill leaf's Swedish and German sources already use charcoal, so a separate leaf would re-file the same evidence).
 quality_assessed: 2026-04-26
 rest_time_min: 5
@@ -104,7 +104,7 @@ for shoulder.
 - [Sous Vide](./pork_tenderloin-sous_vide.md)
 ## Improvement potential
 
-607
+575
 
 ### Improvement priorities
 
@@ -116,16 +116,25 @@ for shoulder.
 2. **The oven-roast leaf is the strongest one, with five sources across four groups.** The Spanish,
    German, Danish and Creole cards all give oven settings and most give a core figure. Its remaining gap
    is a second numeric source that states a served temperature.
-3. **`pan_sear` still carries the parent's cut profile** (flagged by the audit before this pass): it
-   describes the cut, not what searing does to it, and needs the same method-specific rewrite the grill
-   leaf received on 2026-12-06.
+3. **Resolved 2026-12-11:** `pan_sear` now carries a method-specific cut profile in both languages — the
+   conductive heat, the silverskin curling the meat off the pan, the whole-fillet versus medallion split
+   and the carryover at the tapered end — instead of the parent's description of the cut.
+   The same pass **removed invented temperatures** from that leaf: the Spanish plancha recipe carried a
+   `**Pull at 63–65 °C**` line and a matching serving temperature that the source never states, and both
+   are now `not stated by source` with the source's own cue (two minutes a side). The correction is
+   recorded in the leaf itself.
+4. **`oven_roast` needs the same audit.** Its four sources carry `**Pull at 63–65 °C**` lines and
+   "core at serving 63–65 °C" guidance that the sources' own text does not obviously support — the
+   Spanish oven recipe gives oven settings and a rest, not a core figure. They were left in place in this
+   pass rather than rewritten without reading each source again, and they are the highest-value repair
+   left in this cut.
 4. **`saute` is the nearest missing method.** Chinese *鱼香肉丝* and Japanese *ヒレ生姜焼き* are real
    stir-fries of this exact muscle, and two fetched sources were not enough for a leaf; three or four
    more in-language ones — Sichuan, Cantonese, Japanese, Korean — would register it honestly.
-5. **Group C is absent from every leaf.** Turkish, Levantine, North African and Latin American searches
+6. **Group C is absent from every leaf.** Turkish, Levantine, North African and Latin American searches
    were run for this cut and returned no treatment of the fillet as a distinct cut; that is a search
    finding, not a wall.
-6. **The air-fryer leaf holds four sources but two of them are adaptations** of recipes written for
+7. **The air-fryer leaf holds four sources but two of them are adaptations** of recipes written for
    other cuts (*Schopfsteak*, *herregårdskotelet*); a genuinely air-fried tenderloin card from a fourth
    tradition would replace them.
 

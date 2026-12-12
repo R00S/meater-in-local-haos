@@ -11,13 +11,11 @@ cut_type: Quail
 
 ## Cut profile
 
-Quail's small size and low fat make it a natural hot-smoking subject in Asian wok-smoking and tea-smoking traditions — the bird smokes through in 15–20 minutes, far shorter than the multi-hour sessions used for red meat, and its mild flesh takes tea, rice and sugar smoke aromatics readily. Smoking suits the cut because the smoke chamber's moist, moderate heat (unlike a grill's direct radiation) cooks the lean breast gently while seasoning it; the classic Chinese banquet preparation (茶熏鹌鹑) par-cooks before smoking, while Western adaptations finish the bird in an oven or grill to crisp the skin. The fetched source states times and finishing temperatures for the oven stage but no internal pull temperature; none is inferred.
+Quail's small size and low fat make it a natural hot-smoking subject in Asian wok-smoking and tea-smoking traditions — the bird smokes through in 15–20 minutes, far shorter than the multi-hour sessions used for red meat, and its mild flesh takes tea, rice and sugar smoke aromatics readily. Smoking suits the cut because the smoke chamber's moist, moderate heat (unlike a grill's direct radiation) cooks the lean breast gently while seasoning it; the classic Chinese banquet preparation (茶熏鹌鹑) par-cooks before smoking, while Western adaptations finish the bird in an oven or grill to crisp the skin. The two fetched sources give the two branches: the wok smoke states times and an oven finishing temperature but no pull, and the US cabinet smoke brines overnight, runs at 225 °F and pulls at 165 °F.
 
 ## Styckesprofil
 
-Rökning ger låg, jämn värme och rökaromer under lång tid. För den här detaljen betyder det att den lilla fågeln hinner knappt bli varm innan den är klar, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
-
-Håll temperaturen stabil och räkna med längre tid än i ugnen. Mät i den tjockaste delen och låt köttet vila före servering.
+Rökning ger låg, jämn värme och rökaromer under lång tid. För vakteln, som är liten och mager, är det en fördel: bröstet blir mört av den fuktiga värmen i stället för av direkt strålning, och röken smaksätter det milda köttet. Två vägar är dokumenterade. Den kinesiska bankettraditionen förkokar fågeln och röker den sedan snabbt i wok med te, ris och socker, medan den amerikanska varianten saltar i lag över natten och röker fågeln indirekt i rök­skåp. I båda fallen är tiden kort — en kvart till en timme — och den tunna benen på benen torkar lätt, så lägg folie runt dem en stund in i rökningen. Mät i bröstet.
 
 ## Source recipes
 
@@ -48,13 +46,39 @@ Håll temperaturen stabil och räkna med längre tid än i ugnen. Mät i den tjo
 
 ---
 
+### 2. Kitchen Laughter (Jason Collins, US) — Smoked Quail
+**Inspired by**: https://kitchenlaughter.com/smoked-quail/ (fetched 2026-12-12, published 2022-05-27, modified 2025-08-08). Jason Collins, US barbecue writer, recipe 5/5 from 3 ratings. US indirect-smoker tradition — **Culinary Group B** source. The method is a brine-and-smoke cook rather than a wok smoke.
+**Serves**: 2 (4 quail) · **Prep**: overnight brine · **Cook**: 30–40 min + 20–30 min · **Rest**: not stated
+
+**Ingredients**
+- **Brine**: ¾ cup water; ½ cup apple cider vinegar; ½ cup dry white wine; 1 tbsp kosher salt; 1 bay leaf
+- 4 quail
+- 3 tbsp poultry/garlic seasoning (the source names Seattle's Garlic Seasoning)
+
+**Method**
+1. Mix the brine, submerge the quail and refrigerate **overnight**.
+2. Heat the smoker to **225 °F (107 °C)** with indirect heat and a light charge of fruit wood — the source warns against heavy smoke on so delicate a bird.
+3. Rinse the quail, pat dry, and coat with the seasoning.
+4. Smoke **30–40 minutes**, then **wrap the legs in foil** so the thin legs do not dry out, and smoke **another 20–30 minutes**.
+5. **Pull at 165 °F (74 °C) internal** — the source's stated endpoint, and the same figure as this cut's `usda_safe_c`. Total 60–70 minutes at 225 °F.
+
+---
+
 ## Temperature consensus
 
 | Source | Stated doneness evidence | Internal/pull temperature |
 |---|---|---|
 | Cynthia Gold / Tea Journey (US, Chinese technique) | 15 min wok smoke; oven finish at 175 °C "until desired doneness" | Not stated |
+| Kitchen Laughter (US) | 225 °F smoker, 30–40 min + 20–30 min, legs foiled halfway | **165 °F (74 °C)** stated |
 
-Only one fetched recipe source is available for this method. Its endpoint language ("desired doneness") is explicitly subjective, and the oven finish temperature is an oven setting, not a pull target. A second lead exists — Tea-Smoked Quail in Neil Perry's *Rockpool* (Sydney: Murdoch Books) — but the full recipe text was not retrievable in this session, so it is recorded as a book lead, not as collected data. One source cannot satisfy the required 4–6 recipes from distinct culinary traditions; no `recommended_doneness` key follows from this leaf.
+Two fetched recipe sources are now available, and they represent the two branches of the
+method: an aromatic wok smoke finished by eye, and a brined cabinet smoke with a probe. The
+Japanese-style wok record's endpoint language ("desired doneness") is explicitly subjective,
+while the US smoker record prints **165 °F (74 °C)**, the poultry figure this cut already
+carries, and explains the foil step — the legs of a 150 g bird are thin enough to dry before
+the breast is done. The 4–6-source, four-tradition gate is still **not met (2 sources, both
+US)**; the Chinese 茶熏鹌鹑 primaries and the book lead (Neil Perry, *Rockpool*) remain
+uncollected, so no method-specific `recommended_doneness` is declared from this leaf.
 
 ## What makes this method special
 
@@ -62,6 +86,6 @@ Tea-smoking cooks quail in aromatic smoke at moderate heat rather than dry radia
 
 ## Summary
 
-Tea-smoking quail seasons the mild flesh with tea-and-sugar smoke while a gentle chamber protects the lean breast — a strong match for the cut, especially with a controlled oven finish for the skin. The one verified source documents the technique end to end but with no probe target, so this leaf establishes method coverage only.
+Tea-smoking quail seasons the mild flesh with tea-and-sugar smoke while a gentle chamber protects the lean breast — a strong match for the cut, especially with a controlled oven finish for the skin. The two verified sources show the two ways it is done: an aromatic wok smoke judged by eye, and a brined 225 °F cabinet smoke pulled at 165 °F. The leaf now has one probe target and still needs non-US traditions.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** One fetched source (US, Chinese technique) documents wok tea-smoking for quail. The 4–6-source, four-distinct-tradition gate is not met. Book lead recorded (Neil Perry, *Rockpool*, Tea-Smoked Quail) but not collected; Chinese 茶熏鹌鹑 primary sources still to be found. Continue collection before drawing analysis conclusions or calling this leaf complete.
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Two fetched sources: a US/Chinese-technique wok tea-smoke (no temperature) and a US cabinet smoke brined overnight and pulled at 165 °F (added 2026-12-12). The 4–6-source, four-distinct-tradition gate is not met. Book lead recorded (Neil Perry, *Rockpool*, Tea-Smoked Quail) but not collected; Chinese 茶熏鹌鹑 primary sources still to be found. Continue collection before drawing analysis conclusions or calling this leaf complete.

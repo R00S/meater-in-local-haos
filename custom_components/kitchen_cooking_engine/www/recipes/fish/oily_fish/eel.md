@@ -34,9 +34,9 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 870
+improvement_potential: 678
 cooking_methods_researched: 1
-quality_assessed: 2026-05-31
+quality_assessed: 2026-12-11
 rest_time_min: 2
 rest_time_max: 5
 carryover_temp_c: 2
@@ -51,6 +51,56 @@ Eel (primarily European eel *Anguilla anguilla* and Japanese eel *Anguilla japon
 
 Ål (*Anguilla anguilla*) är en lång, slemmig och extremt fet fisk — 15–25 g fett per 100 g, bland det fetaste som finns i fiskdisken — med tjockt skinn och kött som bastar sig självt. I Sverige säljs den i praktiken nästan bara rökt, gravad eller fryst, eftersom ålen är fridlyst för fritidsfiske sedan 2007 och yrkesfisket är hårt reglerat. Rått ålblod är giftigt, så fisken serveras alltid tillagad; köttet ska vara fast och skinnet ha släppt från det. Skinnet blir segt och gummiartat om det inte krispas upp i hög värme. Klassikerna är rökt ål på julbordet och ålagillets kokta ål med dill och äggsås.
 
+## Behaviour across temperatures
+
+| Core temperature | What the eel does |
+|---|---|
+| 55–60 °C | The flesh has just set and the fat under the skin has barely begun to run; the skin stays tight and rubbery and the flesh is still translucent at the bone. This is below every tradition read for this cut, and none of them serves eel here. |
+| 60–63 °C | The band the hot-smoking and grilling sources reach: the flesh turns opaque and firm rather than flaky, and the fat under the skin renders enough to baste the meat from inside. Because the fish is 15–25 % fat, the muscle does not dry at this point the way a lean white fish would. |
+| 63–68 °C | The app's `well_done` band. The flesh separates into the fine flakes eel has, the skin loosens from it, and the rendered fat runs out into the pan, the smoker tray or the glaze. |
+| Above 68 °C, and in the smoking and braising ranges | The muscle holds together and the connective tissue between the segments gives way, which is why cold-smoked and long-braised eel is served in pieces rather than flakes. The skin becomes chewy again once it cools, so it is either crisped in high heat or left on for the texture. |
+
+## Safety
+
+The cut carries a hazard no other fish in the tree has: raw eel blood is toxic, and the flesh must be
+cooked through. That is a statement about cooking, not about a thermometer — no eel source in this
+cut states an internal temperature, and the app's `63 °C` target is its own convention, not a figure
+published by a source cited here. Every tradition read for this cut ferments, cures, smokes or grills
+the eel by time, colour and texture, and records those cues in its leaf.
+
+## Prominent recipes
+
+### Unagi no Kabayaki (MAFF, Japan)
+The Ministry of Agriculture, Forestry and Fisheries records the Tokyo version: the live eel is split,
+skewered, grilled white, steamed, dipped in a *tare* of sake, soy and sugar and grilled again, and the
+Kansai version is split from the belly and grilled without the steaming step. The ministry's recipe
+for four serves four grilled eel with a sauce of 5 cups of cooking sake, 1½ cups of soy sauce and
+150 g of sugar, simmered 10 minutes. https://www.maff.go.jp/e/policies/market/k_ryouri/search_menu/6616/index.html (fetched 2026-12-11)
+
+### Rökt ål (Smaka Sverige / Jordbruksverket, Sweden)
+The Swedish agricultural authority's food-heritage record lists the ways ål is eaten in Skåne and
+Blekinge — *rökt, inkokt, luad, halmad* and *ålasoppa* — and states that the eel is smoked mainly in
+those two provinces. It also records the fish as red-listed and advises against eating it, which is
+part of why the Swedish corpus for this cut is a heritage record rather than a live recipe market.
+https://smakasverige.se/mat/fisk-och-skaldjur/rokt-al (fetched 2026-12-11)
+
+## Names for this cut in other languages — reference index
+
+| Group | Language / region | Name | What the source says it is | Status |
+|-------|-------------------|------|----------------------------|--------|
+| D | Swedish | *ål* (*Anguilla anguilla*) | Smaka Sverige: "Ålen (*Anguilla anguilla*) har en ormlik kropp", eaten *rökt, inkokt, luad, halmad*; Naturporten gives "Svensk navn: Ål" for the species | this cut |
+| D | Danish | *ål* | Naturporten: "Latinsk navn: Anguilla anguilla … Svensk navn: Ål"; fiskefoto.dk: "Røget eller stegt ål er en populær spise" | this cut |
+| B | German | *Aal* | Naturporten lists "Tysk navn: Aal" for *Anguilla anguilla* | this cut |
+| A | Japanese | *unagi* (うなぎ), and the prepared forms *shirayaki* and *kabayaki* | MAFF: "Unagi no Kabayaki (Glaze-grilled Eel)" — a live eel is split, skewered, grilled white (*shirayaki*), steamed, dipped in sauce and grilled again; the Kansai version omits the steaming | this cut, prepared forms named separately |
+| C | Turkish | *yılan balığı* | Cambridge English–Turkish dictionary: *eel* = "yılan balığı"; FAO's local-name list gives Turkey "Japon yilan baligi" for the Japanese eel | generic only |
+
+The eel is a species rather than a butchered cut: the whole gutted fish, or the butterflied fish with
+the backbone out, is what every tradition here cooks, so the Swedish, Danish and German rows are the
+species name used for that product. The Japanese row is different in kind — *unagi* names the fish,
+while *shirayaki* and *kabayaki* name two stages of preparing it, which is why the prepared forms are
+recorded beside the name rather than as translations of it. The Turkish row is a dictionary and an
+FAO list, not a butchery source, so it is marked generic.
+
 ## Research files by cooking method
 
 - [Grill](./eel-grill.md)
@@ -61,10 +111,21 @@ Eel (primarily European eel *Anguilla anguilla* and Japanese eel *Anguilla japon
 
 ## Improvement potential
 
-870
+678
 
 ### Improvement priorities
 
-1. Add Group A (East Asian) and Group C (African/Middle Eastern/Turkish) sources to the smoker leaf to complete cross-method group coverage.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+1. The cut file now carries a language index and two prominent recipes, one of them Group A (MAFF's
+   *unagi no kabayaki*), so the cut level is no longer B/D only. Its behaviour section is written for
+   English only; the Swedish body still describes the fish without a temperature table.
+2. The five leaves are the older, thinner kind: none states which culinary groups it covers, and none
+   records its search languages. `eel-smoker` was the named gap on 2026-12-06 (no Group A or C
+   source); the 2026-12-11 search found Japanese smoked eel only inside composite pages with no
+   recipe text, and Turkish eel recipes only for the grill, which the grill leaf already carries, so
+   the smoker leaf still holds one tradition and says so.
+3. No leaf has three numeric sources, so no `## Temperature consensus` is open anywhere in this cut.
+   The Japanese, Dutch, German and Turkish grill sources cook by glaze, colour and time and publish no
+   internal figure.
+4. `cooking_methods_researched` is 1 without a recorded survey comment, unlike the other cuts in this
+   queue. The survey was not re-run on 2026-12-11 beyond the smoker check in item 2, so the flag is
+   left as it stands rather than re-worded into a claim that was not made.

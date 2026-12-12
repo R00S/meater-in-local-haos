@@ -51,7 +51,7 @@ doneness:
   max_f: 187
   usda_safe: true
   recommended: true
-improvement_potential: 966
+improvement_potential: 934
 cooking_methods_researched: 1 # Surveyed 2026-12-06 in English, Swedish, Danish, French, German, Austrian, Italian, Turkish, Hungarian, Japanese and Chinese; six methods registered with a leaf each (braise, confit, oven_roast, pan_fry, pressure_cooker, sous_vide). Searched and not registered: smoker (every smoking recipe found is for the whole bird and belongs to pheasant_whole), grill (one recipe-database entry for stuffed grilled legs, no named author or publication, and no second grill source), and boiling/steaming (no pheasant-leg recipe found outside the pressure cooker).
 quality_assessed: 2026-12-06
 rest_time_min: 10
@@ -123,6 +123,8 @@ probe figure, because none of them states one.
 | French | cuisses de faisan | Radio-Canada Mordu (ITHQ), "Cuisses de faisan façon coq au vin"; https://ici.radio-canada.ca/mordu/recettes/3756/cuisses-faisan-facon-coq-vin |
 | German / Austrian | Keulen (die Keulen) | frankfurt-tipp.de, "Fasan aus dem Ofen" — "Zuerst die Brust servieren, die Keulen derweil im abgeschalteten Ofen nachgaren lassen"; https://www.frankfurt-tipp.de/rezepte/s/rezept/fasan-aus-dem-ofen.html |
 | English | pheasant legs | Forager Chef, "Braised Pheasant Legs in Morel Sauce"; https://foragerchef.com/braised-pheasant-legs-with-morels-and-asparagus/ |
+| Hungarian | fácáncomb | Mesterszakács, "Fűszervajas fácáncombok sütőzacskóban sütve" — "**4 fácáncomb**" and "A fácáncombokat besózzuk … Bőrüket újjal alányúlva föllazítjuk": the leg-and-thigh piece with the skin on, four to a recipe |
+| Italian | cosce di fagiano | Alimenta Italy, "Fagiano in umido con funghi porcini" — "**4 cosce di fagiano**" browned whole in a casserole: the leg as a braising piece, four to a recipe |
 | Swedish | fasanlår | Mat & Vänner, "Bräserad bröstfilé och lår av fasan med varm sallad" — "4 fasanbröst på skrov / **4 fasanlår**" in the ingredient list; https://matochvanner.se/recept/braserad-brostfile-och-lar-av-fasan-med-varm-sallad · Svensk Jakt, "Fasan Provençale" — "2 fasaner, utskurna lår och bröst", with *lårbitarna med ben* in the method; https://svenskjakt.se/viltsmak/fasan-provencale | this cut |
 
 The Swedish compound **fasanlår** is attested: Mat & Vänner writes it as an ingredient quantity (*4
@@ -153,6 +155,18 @@ breasts about five minutes a side, the bone-in legs longer — judged by clear j
 probe, then one minute at 170 °C under sliced garlic butter so that it melts over the meat.
 https://svenskjakt.se/viltsmak/fasan-provencale/ (fetched 2026-12-06)
 
+### Fagiano in umido con funghi porcini (Alimenta Italy, Italy)
+Four legs browned in olive oil and finished in a covered casserole with porcini, white wine, a little
+tomato and rosemary for about an hour and a half, until the meat is tender and the sauce reduced — the
+leaf's first Italian braise, and the plainest version of the method in the cut.
+https://www.alimentaitaly.com/magazine/secondi/fagiano-idee-ricette (fetched 2026-12-11)
+
+### Fűszervajas fácáncombok sütőzacskóban (Mesterszakács, Hungary)
+Four legs with the skin loosened and packed with a garlic, mustard, lemon and parsley butter, sealed
+into an oven bag and roasted at 180 °C (165 °C fan) for a good hour. The bag and the butter under the
+skin are, in the source's own words, what keep this very lean leg from drying.
+https://mesterszakacs.hu/recept/fuszervajas-facancombok-sutozacskoban-sutve-1032 (fetched 2026-12-11)
+
 ### Cuban mojo pheasant legs (Roger Seddon, Countryside Alliance)
 Four legs marinated overnight in a mojo of orange, lime, garlic, cumin, oregano, mint and coriander,
 then baked skin down for 15 minutes at 180 °C fan, turned, basted and baked 15 minutes more — the
@@ -171,7 +185,7 @@ http://www.countryside-alliance.org/library/cuban-mojo-pheasant-legs (fetched 20
 
 ## Improvement potential
 
-966
+934
 
 ### Improvement priorities
 

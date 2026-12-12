@@ -35,9 +35,9 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 1446
 cooking_methods_researched: 0
-quality_assessed: 2026-10-25
+quality_assessed: 2026-12-12
 rest_time_min: 2
 rest_time_max: 5
 carryover_temp_c: 2
@@ -57,20 +57,22 @@ Sill (*Clupea harengus*) är havets syster till strömmingen: samma art, men få
 - [Pan Fry](./herring-pan_fry.md) — ✅ Done — 4 fetched sources (Swedish, Russian, Japanese, Faroese), 4 distinct national traditions; no source states a temperature (completed 2026-10-25)
 - [Grill](./herring-grill.md) — ✅ Done — 4 fetched sources (British, Japanese, Russian, Egyptian), all four culinary groups; no source states a temperature (completed 2026-10-25)
 - [Oven Bake](./herring-oven_bake.md) — ✅ Done — 4 fetched sources (British, Russian, US-published, Swedish); no source states a temperature; Groups A and C still absent from this leaf (completed 2026-10-25)
-- [Smoker](./herring-smoker.md) — ⚠️ Partial — 1 fetched source, below the 4–6 gate
+- [Smoker](./herring-smoker.md) — ⚠️ Partial — 2 fetched sources (Canadian three-phase cabinet at a measured 60 °C; Swedish *böckling* held at 60 °C for 3–3.5 h, added 2026-12-12), below the 4–6 gate
 - [Braise](./herring-braise.md) — ⚠️ Partial — 1 fetched source, below the 4–6 gate
 - [Pressure Cooker](./herring-pressure_cooker.md) — ✅ Done — 4 fetched sources (Japanese, Korean, Russian, United States), 4 distinct national traditions, Groups A/B/D; no source states a temperature; no Group C source found for this method (completed 2026-10-25)
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+1446
+
+How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
 
 The per-method missing-leaf penalty is not applied because all six declared methods have leaves. Leaf temperature analysis remains explicitly invalid until each source collection meets the 4–6-source gate; no inferred temperature was added.
 
 ### Improvement priorities
 
 1. Continue the broad method survey across traditions and methods; keep `cooking_methods_researched: 0` until the survey is genuinely thorough. This is the largest single point and is deliberately left in place: to clear it the survey must establish that the six declared methods (`pan_fry`, `grill`, `oven_bake`, `smoker`, `braise`, `pressure_cooker`) are the complete supported set — which means checking, with fetched evidence, whether the other enum methods (e.g. `poach`, `simmer`, `steam`, `sous_vide`, `boil`, `pan_sear`) are or are not used for herring. If any is genuinely used it must be added to `methods:` and given its own leaf, which adds partial-leaf gaps until those collections also reach 4–6 sources. Do not set `cooking_methods_researched: 1` merely to raise the number (Patterns 7/9).
-2. Two leaves are still partial — `smoker` and `braise`, one fetched source each; expand each verified collection toward 4–6 sources from distinct traditions. `pressure_cooker` clears the gate but still has no Group C source; close that gap in a later pass as a stated gap, not a point.
+2. Two leaves are still partial — `smoker` at two sources (the Canadian cabinet protocol and the Swedish *böckling* added on 2026-12-12) and `braise` at one; expand each verified collection toward 4–6 sources from distinct traditions. The smoker leaf's Swedish source is a test of the tradition-specific gap named in priority 1: böckling is the Swedish product the ABU-röken box is built for, and it gives the leaf its first Group D record. `pressure_cooker` clears the gate but still has no Group C source; close that gap in a later pass as a stated gap, not a point.
 3. `oven_bake` now clears the source gate but still carries no Group A or Group C source; close that collection gap in a later pass — it is a gap to state, not a point under the criteria above. Across all leaves, keep seeking independently sourced safety and culinary temperature evidence; these are research gaps, not quantified points, and no temperature may be inferred before a leaf passes the 4–6-source gate.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -35,9 +35,9 @@ doneness:
   max_f: 150
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 1462
 cooking_methods_researched: 1 # 2026-10-24: all six declared methods now have leaves built on fetched sources; enum-wide disposition recorded below. Nothing in the fetched set states an internal temperature.
-quality_assessed: 2026-10-24
+quality_assessed: 2026-12-12
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 2
@@ -56,12 +56,12 @@ Kummel (*Merluccius merluccius*) är en slank torskfisk från nordöstra Atlante
 
 - [Pan Fry](./hake-pan_fry.md) — rebuilt on three fetched sources (CL, US, UK-Indian); ⚠️ partial.
 - [Pan Sear](./hake-pan_sear.md) — three fetched sources (UK, US, ZA); ⚠️ partial.
-- [Oven Roast](./hake-oven_roast.md) — one fetched source (MSC/Mitch Tonks sear-and-roast); ⚠️ partial.
+- [Oven Roast](./hake-oven_roast.md) — three fetched sources (MSC/Mitch Tonks sear-and-roast at 200 °C; two Swedish recipes at 150 °C and 125 °C that publish 52 °C and 44–50 °C, added 2026-12-12); ⚠️ partial, but the only leaf with published internal temperatures.
 - [Poach](./hake-poach.md) — six fetched sources (UK, ZA ×2, IE, PT, FR-ambiguous).
 - [Simmer](./hake-simmer.md) — six fetched sources (Basque ×2, EC, ZA, NG, UK-Indian).
 - [Steam](./hake-steam.md) — three fetched sources (MSC/Charo Val, StarChefs, Dom in the Kitchen); ⚠️ partial.
 
-All six declared methods now have a leaf. None of the fetched sources in any leaf states an internal temperature: every leaf records time and visual cues only, and no pull temperature has been carried over from anywhere else.
+All six declared methods now have a leaf. Until 2026-12-12 none of the fetched sources stated an internal temperature; the two Swedish oven recipes added that day do, at **52 °C** (Johans mat, 150 °C oven) and **44–50 °C** (Arla Mat, 125 °C oven), so the claim now holds for five leaves only. No pull temperature was carried from one leaf to another.
 
 ## Method inventory — 2026-10-24 (completed survey)
 
@@ -81,14 +81,14 @@ All six declared methods now have a leaf. None of the fetched sources in any lea
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+1462
 
-The point for "no temperature evidence" is applied deliberately: the cut's `doneness` block and pull sentence are inherited guidance, not fetched hake evidence, and the 2026-10-24 sweep found no page that states an internal endpoint for this species.
+How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`. The cut's `doneness` block is still inherited guidance rather than a fetched hake figure for most leaves: only `oven_roast` now carries published endpoints (52 °C and 44–50 °C, both Swedish, both added 2026-12-12), and the spread between them is recorded as two textures rather than averaged into one band.
 
 ### Improvement priorities
 
-1. Four of six leaves are below the 4–6-source gate; `oven_roast` has a single source. Fetch more species-specific recipes (North African, Latin American, Nordic) rather than adding non-hake "any white fish" pages.
-2. Temperature record: no fetched hake source publishes a pull temperature. Either find measured sources or keep the doneness bands marked as inherited.
+1. Four of six leaves are below the 4–6-source gate; `oven_roast` now has three sources after the two Swedish recipes were added on 2026-12-12. Fetch more species-specific recipes (North African, Latin American, Nordic) rather than adding non-hake "any white fish" pages.
+2. Temperature record: five leaves still publish nothing. `oven_roast` is the first with numbers, both Swedish and both low (44–50 °C under butter, 52 °C with vegetables), so a Mediterranean or Latin American source that probes would show whether the Swedish band is a national habit or the fish's limit.
 3. Culinary Group A: look for Indian/Pakistani (e.g. hake/pink perch style), East Asian or Filipino hake recipes as primaries.
 4. Culinary Group D: hake is fished throughout the North Atlantic and Baltic; no Danish/Swedish/Polish hake recipe has been fetched yet.
 5. Watch item: `hake.md` declares six methods and `cooking_data.py` now registers the same six, so panel and engine agree; keep them in step when a method is added.

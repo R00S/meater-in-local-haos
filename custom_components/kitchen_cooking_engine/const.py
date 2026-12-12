@@ -1,7 +1,20 @@
 """Constants for the Kitchen Cooking Engine integration.
 
-Last Updated: 10 Dec 2026
-Last Change: v0.11.0.2 - The Latvian kitchen is in the cuisine catalogue: 105 rows across the five
+Last Updated: 12 Dec 2026
+Last Change: v0.11.0.5 - Five more unrated cuts read, worked and rated: pikeperch (a Turkish sudak oven
+record, its first Group C source), flank steak (a Swedish grilled record and a flag on five unverified
+cookbook rows), and arctic char, swordfish and pork loin steak rated with their failed searches recorded.
+v0.11.0.4 - Five cut files improved from fetched sources, skipping the thirty newest: goat
+chop (a Vietnamese galangal-lemongrass grill record, taking that leaf to four sources and the cut to
+Culinary Group A), quail (a US cabinet smoke pulled at 165 °F), hake (two Swedish oven recipes that
+publish 52 °C and 44-50 °C, the cut's first internal temperatures), sea bass (an Italian grilled record
+printing 63 °C, the fourth grill source) and herring (a Swedish böckling recipe at a constant 60 °C).
+v0.11.0.3 - Five cut files improved from fetched sources, in queue order: pheasant leg
+(Italian braise, Hungarian oven-bag legs), roe deer haunch (Italian slow cooker and a second numeric
+oven source), eel (language index, behaviour table and two prominent recipes), pork tenderloin (a
+method-specific pan-sear profile and two invented temperatures removed) and ground lamb (the steam
+method registered with its leaf).
+v0.11.0.2 - The Latvian kitchen is in the cuisine catalogue: 105 rows across the five
 sections, each one with a Swedish name, and the six grades that cannot reach the documented floor
 listed with the reason. The i18n files name the kitchen, and the source survey records maju-garsa.lv
 as cultural context only, because its pages state no quantities and no temperatures.
@@ -120,7 +133,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "d775922ce5"
+PANEL_VERSION = "6e32691b91"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"
