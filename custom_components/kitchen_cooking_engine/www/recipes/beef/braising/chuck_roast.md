@@ -24,8 +24,8 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2199
+cooking_methods_researched: 1
 quality_assessed: 2026-04-28
 rest_time_min: 10
 rest_time_max: 20
@@ -43,15 +43,35 @@ Högrev är bogpartiet på nötdjuret, revben 1–5 och ned mot halsen, och en c
 
 ## Research files by cooking method
 
-- [Braise](./chuck_roast-braise.md)
+| Method | Leaf file | Status |
+|--------|-----------|--------|
+| Braise | [chuck_roast-braise.md](./chuck_roast-braise.md) | 6 sources — no group label (debt) |
+| Oven roast | [chuck_roast-oven_roast.md](./chuck_roast-oven_roast.md) | 4 sources, Group B — 275–300 °F, 2¾–5 h, fork test |
+| Slow cooker | [chuck_roast-slow_cooker.md](./chuck_roast-slow_cooker.md) | 5 sources, Group B — 7–10 h low, pull 195–205 °F |
+| Smoker | [chuck_roast-smoker.md](./chuck_roast-smoker.md) | empty — no records |
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2199 / 3455** — rated 2026-12-12. Deducted: 128 cut file, 296 leaves (three at the gate, the smoker leaf
+empty), 480 records (fifteen), 64 culinary groups (two labelled instances), 128 method descriptions, 64 numeric
+temperature sections, 64 cut temperatures, 32 safe temperature, 0 behaviour (neither profile reasons across a
+degree figure).
+
+Both owed leaves are written and both reach the gate. Together they show the cut's two finishes clearly: the oven
+leaf is the slicing pot roast at 275–300 °F, where the only probe figure in print is 145 °F, and the slow-cooker
+leaf is the fall-apart version at 195–205 °F on LOW for 7–10 hours. The 50 °F gap between those two numbers is the
+most useful thing this pass found.
+
+Two gaps are named and not filled. The braise leaf — the richest leaf in the cut at six records — labels no
+culinary group, and the smoker leaf is an empty file.
 
 ### Improvement priorities
 
-1. Cooking methods not researched
-2. Missing `chuck_roast-oven_roast.md`, `chuck_roast-slow_cooker.md`
-3. Group C missing — 20+ URL probes on 2026-04-28 found no accessible Group C braised whole chuck recipe; Persian ghormeh sabzi (196flavors.com) uses cubed stew meat, not whole chuck; Moroccan tagine recipes redirect to homepage; Turkish güveç URLs not found. Group C braised whole-piece beef recipes appear to be uncommon in online English/accessible sources.
+1. `chuck_roast-smoker.md` — empty. Either four fetched records or delete the leaf and drop `smoker` from the
+   frontmatter.
+2. `chuck_roast-braise.md` — six records with no culinary-group labels.
+3. Group C missing — the note stands: 20+ URL probes on 2026-04-28 found no accessible Group C braised
+   whole-piece chuck; Persian ghormeh sabzi uses cubed stew meat, Moroccan tagine recipes redirect to homepage,
+   Turkish güveç URLs not found.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

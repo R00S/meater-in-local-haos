@@ -1,7 +1,12 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 12 Dec 2026
-Last Change: v0.11.0.15 - Five more unrated cuts improved and rated under `IMPROVE_CUT_FILES.md`: turkey thigh
+Last Change: v0.11.0.16 - Five more unrated cuts rated, ten leaves written: langoustine (oven roast and boil, twelve
+records and not one internal temperature), chuck roast (oven roast and slow cooker, the 145 °F slicing figure
+against the 195–205 °F shredding one), brisket (braise and slow cooker, and a test kitchen that staged the oven
+on the meat's own temperature), top round roast (braise and slow cooker, 129 °F to 205 °F on one lean cut) and
+rump (grill and oven roast, with a full time-by-doneness table). 108 cuts remain unrated.
+v0.11.0.15 - Five more unrated cuts improved and rated under `IMPROVE_CUT_FILES.md`: turkey thigh
 (braise and smoker, both at the four-source gate, 325–350 °F and 180–250 °F), pork jowl (oven roast and pan
 fry, which close the cut's long-standing group gap with a Thai roast and a Korean fry), roasted tomatoes (grill
 and pan fry, nine new records and not one internal temperature), mahi mahi (air fryer at three records, and a
@@ -190,7 +195,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "07da42abfa"
+PANEL_VERSION = "b672c303e6"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

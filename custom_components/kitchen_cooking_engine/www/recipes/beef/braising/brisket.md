@@ -25,7 +25,7 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 2103
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 30
@@ -44,16 +44,31 @@ Bringa, eller oxbringa, är nötdjurets bröstmuskler och räknas som framdelsk�
 
 ## Research files by cooking method
 
-- [Oven Roast](./brisket-oven_roast.md)
+| Method | Leaf file | Status |
+|--------|-----------|--------|
+| Oven roast | [brisket-oven_roast.md](./brisket-oven_roast.md) | 5 sources — no group label (debt) |
+| Braise | [brisket-braise.md](./brisket-braise.md) | 5 sources, Group B — 250–325 °F, 3½–5 h, pull 190–200 °F |
+| Slow cooker | [brisket-slow_cooker.md](./brisket-slow_cooker.md) | 5 sources, Group B — 8 h low, pull 195–205 °F |
+| Smoker | [brisket-smoker.md](./brisket-smoker.md) | empty — no records |
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2103 / 3455** — rated 2026-12-12. Deducted: 128 cut file, 296 leaves (three at the gate, the smoker leaf
+empty), 480 records (fifteen), 64 culinary groups (two labelled instances), 128 method descriptions, 64 numeric
+temperature sections, 64 cut temperatures, 32 safe temperature, 96 behaviour (both profiles reason across the
+70 °C softening point and the 85–90 °C gelatin window).
 
-### Improvement priorities
+The two owed leaves are written and both reach the gate. They also disagree in a way worth keeping: the braise
+leaf carries a test-kitchen record that reached 200 °F by staging the oven at 325 °F and then 250 °F, while the
+slow-cooker leaf reaches the same 205 °F by doing nothing for eight hours. Same cut, same end point, two ways to
+hold the meat just under a simmer.
 
-1. Group D tradition missing — add a Scandinavian, Polish, Russian, or Ukrainian oven-roasted brisket source to the oven_roast leaf. Note: in Scandinavian tradition, *bringa/oxbringa* is more often boiled or simmered (*pepparrotskött*) than oven-roasted; may need to accept this gap.
-2. Create `brisket-braise.md` — stovetop braised brisket (not oven-braised) is its own category; pot-au-feu (French), *pepparrotskött* (Swedish), Romanian *piept de vită* are candidates.
-3. Create `brisket-smoker.md` — Texas BBQ smoked brisket is THE iconic preparation; sources readily available on heygrillhey.com, smokedbbqsource.com, amazingribs.com.
-4. Create `brisket-slow_cooker.md` — slow cooker brisket widely available on North American recipe sites.
+### Additional gaps
+
+1. `brisket-smoker.md` — empty. Texas smoked brisket is the iconic preparation for this cut, and the leaf that
+   should carry it has no records.
+2. `brisket-oven_roast.md` — five records and no culinary-group labels.
+3. The existing Group D gap stands: *pepparrotskött* and *bringa* are boiled or simmered rather than oven-roasted,
+   so a Swedish braised-brisket page is still the right target and still not found.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -618,6 +618,12 @@ live-fire kitchen, and the turbot sous-vide page cooks at the same 55 °C, which
 the cut page recommends. That disagreement is written down, not hidden. 113 cut files still carry no research
 rating.
 
+0.11.0.16 took five more cuts: langoustine, chuck roast, brisket, top round roast and rump. Two results from this
+pass are worth a note. Chuck roast now has its two finishes written down side by side: the oven pot roast pulls at
+145 °F for slices and the slow cooker reaches 195–205 °F for shreds, and both are correct for a different plate.
+Top round roast shows the same thing more sharply, from 129 °F pink roast beef to 205 °F fork-tender braised beef,
+with the difference being hours in liquid rather than heat. 108 cut files still carry no research rating.
+
 #### Example
 
 After selecting **Lamb Shank** in the Lamb → Roasts category, the Cut Profile card shows

@@ -48,8 +48,8 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2111
+cooking_methods_researched: 1
 quality_assessed: 2026-04-26
 rest_time_min: 10
 rest_time_max: 20
@@ -83,18 +83,32 @@ Rumpstek är i svensk styckning spetsen av ytterlåret — den del som hänger s
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| pan_sear | rump-pan_sear.md | ✅ 4 sources (Groups B×3, D) |
-| grill | *not yet created* | ⬜ |
-| oven_roast | *not yet created* | ⬜ |
+| pan_sear | [rump-pan_sear.md](./rump-pan_sear.md) | 4 sources — Groups A and C labelled, no temperature discussion (debt) |
+| grill | [rump-grill.md](./rump-grill.md) | 4 sources, Group B — 250 °C+ direct, pull 50–56 °C |
+| oven_roast | [rump-oven_roast.md](./rump-oven_roast.md) | 5 sources, Group B — 425–450 °F then 275–325 °F, pull 130–145 °F |
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2111 / 3455** — rated 2026-12-12. Deducted: 128 cut file, 288 leaves (three, all at the gate), 448 records
+(fourteen), 128 culinary groups (four labelled instances), 96 method descriptions, 64 numeric temperature
+sections, 64 cut temperatures, 32 safe temperature, 96 behaviour (both profiles reason about the 54–60 °C band,
+taken as one row).
+
+All three declared methods now have a leaf at the gate. The grill leaf is the best of them and the most useful
+page in the cut: five records from British, Australian and German barbecue, a full time-by-doneness table, and a
+3–6 °C rest rise that no other beef cut in the tree states so plainly. The oven leaf adds a four-point doneness
+table and the only record that skips the hot blast entirely.
+
+Two things are still owed. The pan-sear leaf carries no temperature discussion, and the grill and oven leaves are
+both all Group B — the cut's named Group A/C gap is untouched by this pass.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research grill and oven_roast methods; set `cooking_methods_researched: 1`
-2. Group A/C gap — find a Group A (Asian) or Group C (African/Middle Eastern) rump steak pan-sear source
-3. Create `rump-grill.md` and `rump-oven_roast.md` leaves
+1. `rump-pan_sear.md` — add a temperature discussion. It labels Groups A and C, which no other leaf here does,
+   and then says nothing numeric.
+2. Groups A and C in the grill and oven leaves — both new leaves are Group B only, so the cut's group coverage
+   now rests entirely on the old pan-sear leaf.
+3. The Swedish *rumpstek* leaf — the cut profile says the Swedish and British rump are different muscles, and no
+   Swedish source has been fetched for either new leaf to test that.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

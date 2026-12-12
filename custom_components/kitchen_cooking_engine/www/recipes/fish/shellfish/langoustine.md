@@ -32,7 +32,7 @@ doneness:
   max_c: 66
   max_f: 150
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: 2198
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 0
@@ -55,19 +55,34 @@ Havskräfta (*Nephrops norvegicus*) kallas också sjøkreps i Norge, jomfruhumme
 
 ## Research files by cooking method
 
-- [Grill](./langoustine-grill.md)
+| Method | Leaf file | Status |
+|--------|-----------|--------|
+| Grill | [langoustine-grill.md](./langoustine-grill.md) | 6 sources — no group label and no temperature discussion (debt) |
+| Oven roast | [langoustine-oven_roast.md](./langoustine-oven_roast.md) | 4 sources, Group B — 200–225 °C, 3–15 min, white flesh |
+| Boil | [langoustine-boil.md](./langoustine-boil.md) | 4 sources, Group B — 40 s blanch to 5 min, pink shell |
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2198 / 3350** — rated 2026-12-12. Deducted: 128 cut file, 288 leaves (three, all at the gate), 448 records
+(fourteen), 64 culinary groups (two labelled instances), 96 method descriptions, 64 numeric temperature
+sections, 64 cut temperatures, 32 safe temperature, 96 behaviour (the English profile reasons across the 52–57 °C
+window and the 63 °C floor).
 
-**Note on Groups A and C:** Langoustines (*Nephrops norvegicus*) are not indigenous to the waters of East/Southeast/South Asia or the Arabic/African/Middle Eastern world. No traditional recipes for this species were found on verified sources for those regions after systematic search (April 2026). The point is recorded for transparency, but the gap reflects genuine culinary geography rather than incomplete research.
+Both owed leaves are written and both reach the gate. They agree with each other and with the cut on the only
+thing that matters here: nobody probes a langoustine. Twelve records across the two leaves and not one internal
+temperature — the test is the colour of the shell and the opacity of the flesh, and the cut's 52–57 °C window is
+the file's own reading, not theirs.
+
+The weak point is the grill leaf: six records, so it is the strongest leaf in the cut, but it labels no culinary
+group and carries no temperature discussion. That is debt inherited from an earlier pass, not from this one.
 
 ### Improvement priorities
 
-1. Method leaf `langoustine-oven_roast.md` not yet built — create leaf with verified sources for Italian *scampi al forno*, French *langoustines gratinées* traditions
-2. Method leaf `langoustine-boil.md` not yet built — create leaf with verified sources for Scandinavian/British boiling tradition
-3. Missing Culinary Group A tradition — monitor for new sources; langoustine is occasionally used in Japanese and Italian-influenced fusion restaurants in Japan (imported product)
-4. Missing Culinary Group C tradition — monitor for new sources; langoustine does occur in Mediterranean coastal regions of Turkey and Tunisia
+1. `langoustine-grill.md` — label its six records with culinary groups and add a temperature discussion. Six
+   records and no group label is the largest unearned block left in this cut.
+2. Groups A and C remain absent, and the geography explains it: the species is not fished in those waters. The
+   note is now three searches old and still holds.
+3. No leaf in the cut states an internal temperature. A sous-vide or a probe-in-tail page would be the only way to
+   test the 52–57 °C window, and none has been found.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
