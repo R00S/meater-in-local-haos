@@ -1,12 +1,13 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 12 Dec 2026
-Last Change: v0.11.0.11 - Five unrated cuts improved and rated, and the nine child leaves their `methods:`
+Last Change: v0.11.0.12 - Five unrated cuts improved and rated, and the nine child leaves their `methods:`
 lines promised: perch (grill, oven bake and smoker leaves, 150–225 °C cook heats, one 50–52 °C figure), whitefish
 (pan fry, grill and smoker leaves, 60–80 °C smoke and about 60 °C inside), trout (grill and oven roast leaves,
 55–70 °C core from three of four pages), rump roast (braise and slow cooker leaves, 163–177 °C covered and the
 88–96 °C shredding band against the 50–70 °C slicing bands) and lamb brisket (an oven roast leaf with an 88–93 °C
 core, and a slow cooker leaf that stands one source short of the gate).
+v0.11.0.11 - Kåldolmar (Swedish cabbage rolls) added with time-only STEAM, one-sided Combi-Crisp and a gentle 150 °C bake. README and guide counts now show 32 Ninja Combi recipes.
 v0.11.0.10 - Five unrated cuts improved and rated, and the three leaves the `methods:` lines
 promised: beef burger (a charcoal grill leaf from four pages, Group B and the Swedish 70 °C), cod fillet (an
 oven roast leaf, 175-200 °C, none of the four stating an internal figure), goat shank (a slow cooker leaf,
@@ -169,7 +170,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "e81d274b2c"
+PANEL_VERSION = "1d01269052"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

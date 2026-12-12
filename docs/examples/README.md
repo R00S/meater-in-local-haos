@@ -15,7 +15,7 @@ python3 docs/examples/ninja_combi_simple_demo.py
 ```
 
 **What it shows:**
-- All 17 recipes with descriptions
+- All 32 recipes with descriptions
 - Signature combi mode recipes with multi-phase cooking
 - Beginner-friendly recipes
 - Recipes that use temperature probe

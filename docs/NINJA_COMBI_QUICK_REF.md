@@ -35,7 +35,7 @@ These combine steam with other methods - truly unique:
 
 ## 🌡️ MEATER Integration
 
-**9 of 17 recipes** include temperature probe support:
+**12 of 32 recipes** include temperature probe support:
 - Target temperatures specified
 - Monitor cooking progress in Home Assistant
 - Get notifications when done
@@ -43,10 +43,10 @@ These combine steam with other methods - truly unique:
 
 ## 📊 Recipe Database Stats
 
-- **17 recipes** covering all 12 modes
-- **11 easy**, **6 medium** difficulty
-- **9 recipes** use temperature probe
-- **7 recipes** use steam (combi modes)
+- **32 recipes** covering all 12 modes
+- **17 easy**, **15 medium** difficulty
+- **12 recipes** use temperature probe
+- **18 recipes** use steam (combi modes)
 - Cook times: 8 min to 6 hours
 - All include ingredients, instructions, and tips
 
@@ -93,7 +93,7 @@ Steam 20 min → Air Fry 8 min = Protein + sides ready together
 **Want to know...** | **See...**
 --------------------|------------
 How a mode works | NINJA_COMBI_GUIDE.md → Mode sections
-Recipe for specific food | Search in ninja_combi_data.py (17 recipes)
+Recipe for specific food | Search in ninja_combi_data.py (32 recipes)
 How to use probe | Any recipe with `use_probe: True`
 Tray positioning | NINJA_COMBI_GUIDE.md → Tray Positions
 Converting recipes | NINJA_COMBI_GUIDE.md → Recipe Conversion Tips

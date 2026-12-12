@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.10.9.31 · Home Assistant 2024.1.0+
+> **Version:** 0.11.0.11 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -217,7 +217,7 @@ The probe appliance creates a `sensor.kitchen_cooking_engine_*_cooking_session` 
 ### 3.2 Ninja Combi SFP700EU
 
 Select **Ninja Combi SFP700EU**. No extra configuration is needed. KCE includes a database
-of 31 built-in Ninja Combi programmes as well as a recipe builder and AI integration.
+of 32 built-in Ninja Combi programmes as well as a recipe builder and AI integration.
 
 ### 3.3 De'Longhi MultiFry FH1394
 
@@ -584,7 +584,7 @@ file already named but the tree did not hold: charcoal grill, oven roast, slow c
 grill. The same version also added the three method files for pork loin roast and lamb shoulder that
 had been named in their cut files without a file behind them.
 
-In 0.11.0.11 five more cuts were opened, and this time each one owed two or three method files rather
+In 0.11.0.12 five more cuts were opened, and this time each one owed two or three method files rather
 than one: perch (grill, oven bake and smoker), whitefish (pan fry, grill and smoker), trout (grill and
 oven roast), rump roast (braise and slow cooker) and lamb brisket (oven roast and slow cooker). Nine of
 the ten files were written from four fetched sources each, so every declared method now has research
@@ -973,13 +973,13 @@ Tap your **Ninja Combi** appliance card to enter the Ninja Combi path.
 
 ### 6.1 Built-in Recipes
 
-Tap **📖 Built-in Recipes** to browse 31 pre-configured Ninja Combi programmes. Each card shows:
+Tap **📖 Built-in Recipes** to browse 32 pre-configured Ninja Combi programmes. Each card shows:
 
 - Recipe name and description
 - Serving size, prep time, and cook time
 - Difficulty level
 - Required ingredients (summary)
-- Ninja Combi mode, temperature, and time
+- Ninja Combi mode, temperature (except STEAM, which is time-only), and time
 - Whether steam is enabled
 - Optional MEATER+ probe target (see [Section 6.3](#63-using-the-meater-probe-with-ninja-combi))
 
@@ -990,6 +990,12 @@ You can also tap **🛠️ Modify in Builder** to open the recipe in the Recipe 
 pre-filled settings.
 
 Filter by keyword using the search bar at the top.
+
+The **Kåldolmar (Swedish Cabbage Rolls)** programme shows the multi-phase pattern:
+STEAM is time-only — there is no temperature setting on that mode — Combi-Crisp browns
+one side, and a gentle **150 °C** bake finishes the rolls in a cabbage-stem jus. Steam
+15 minutes if the leaves are loosened first, or 45–60 minutes for a whole head, checking
+as the outer leaves soften.
 
 ### 6.2 Recipe Builder
 
