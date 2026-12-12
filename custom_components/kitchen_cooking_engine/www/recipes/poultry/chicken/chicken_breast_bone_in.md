@@ -24,8 +24,8 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2286
+cooking_methods_researched: 3
 quality_assessed: 2026-04-27
 rest_time_min: 5
 rest_time_max: 10
@@ -53,16 +53,42 @@ Kycklingfilé med ben — det halverade bröstet med bröstben, revben och skinn
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Oven roast | `chicken_breast_bone_in-oven_roast.md` | ⚠️ In progress — 2 sources (Group B + C), needs A and D |
-| Grill | *not yet created* | ⬜ |
-| Air fryer | *not yet created* | ⬜ |
+| Air fryer | `chicken_breast_bone_in-air_fryer.md` | ✅ 4 sources, Group B — 170–190 °C, all four pull at 165 °F |
+| Grill | `chicken_breast_bone_in-grill.md` | ✅ 4 sources, Group B — two zones, pull at 160 °F and rest to 165 °F |
+| Oven roast | `chicken_breast_bone_in-oven_roast.md` | ⚠️ 2 sources (A and D), below the gate |
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2286 / 3350** — rated 2026-12-12. Deducted: 128 cut file, 200 leaves (air fryer and grill at the gate, oven
+roast at two records), 320 records (ten), 128 culinary groups, 96 method descriptions, 96 numeric temperature
+sections, 64 cut temperatures, 32 safe temperature, 0 behaviour.
+
+The two new leaves are the strongest pair here, and they agree with each other: the air-fryer records all stop
+at 165 °F and the grill records pull at 160 °F and rest to 165 °F. Together they give this cut the clearest
+carryover evidence in the chicken chapter — five degrees over five to ten minutes, stated by two pages.
+
+The oven roast leaf is the weak one: two records, Group A and D, and no Group B at all, which is the reverse of
+every other chicken cut in the tree.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research grill and air fryer methods for bone-in breast; add leaves; then set `cooking_methods_researched: 1`
-2. Missing Groups A and D — add recipes from Asian and Scandinavian/Slavic traditions to `chicken_breast_bone_in-oven_roast.md`; grill and air_fryer leaves should also cover these traditions
+1. `chicken_breast_bone_in-oven_roast.md` — two records owed for the gate, ideally a British and an American
+   oven page to sit beside the Indian and Slavic records already there.
+2. `groups_b_absent` (oven roast) — the only leaf in the cut with no Group B record.
+3. `well_done_unsupported` — nothing here goes above 165 °F, and the cut recommends exactly that, so the
+   reading is consistent; the gap is that no record explains why white meat has no margin.
+
+*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+
+## Data state and gaps
+
+<!-- ledger-state: leaves=3 sources=10 silent=0 silent_leaves=0 methods=air_fryer,grill,oven_roast -->
+
+State on 2026-12-12: three leaves, ten records, and every declared method has a file — two of them at the gate.
+
+| gap | status | evidence | effort | yield |
+|---|---|---|---|---|
+| `leaf_below_gate:oven_roast` | open | two records (Group A and D) | S | two oven pages closes it |
+| `groups_b_absent:oven_roast` | open | the leaf has no Group B record | S | an American or British oven roast |
+| `carryover_stated` | recorded | grill leaf: pull 160 °F, rest to 165 °F, two records say so | — | supports the 74 °C recommendation
 

@@ -601,6 +601,15 @@ pan sear, oven bake and grill, and its grill page is the first sole record in th
 is the figure the cut page recommends. A file that is still short of four sources says so in a box at the top
 of the page, and 123 cut files still carry no research rating.
 
+In 0.11.0.14 the five chicken cuts were worked through in the same way, and the chicken chapter now has a
+file for every cooking method its cut pages list. Chicken thigh gained braise and pan fry, whole chicken an
+air-fryer page and a grill page, chicken leg an air-fryer and a grill page, bone-in breast an air-fryer and a
+grill page, and chicken breast an oven-roast page and a sous-vide page. Two of the new pages are useful for a
+practical reason: the bone-in breast grill page shows a breast pulled at 160 °F and carried to 165 °F by the
+rest, and the sous-vide page shows a range of 63–66 °C, which is well below the 74 °C the cut page recommends.
+Both disagreements are written down rather than smoothed over, and 118 cut files still carry no research
+rating.
+
 #### Example
 
 After selecting **Lamb Shank** in the Lamb → Roasts category, the Cut Profile card shows

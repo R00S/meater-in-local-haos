@@ -1,7 +1,14 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 12 Dec 2026
-Last Change: v0.11.0.13 - Three more unrated cuts improved and rated: burbot, plaice and sole, and the nine
+Last Change: v0.11.0.14 - Five chicken cuts with no reading yet improved and rated under `IMPROVE_CUT_FILES.md`:
+chicken thigh (braise and pan fry, both to 175 °F for the second half of their records), whole chicken (air fryer
+and grill, the grill at 350–450 °F indirect with four different finishing figures), chicken leg (air fryer and
+grill, all nine records at 165 °F with one chef-practice band to 185 °F), bone-in breast (air fryer and grill,
+where the grill pulls at 160 °F and the rest carries it to 165 °F) and chicken breast (oven roast with a
+weight-to-time table, and sous vide at 63–66 °C, which contradicts the cut's own 74 °C). 118 cuts remain
+unrated.
+v0.11.0.13 - Three more unrated cuts improved and rated: burbot, plaice and sole, and the nine
 leaves they owed. Burbot gained an oven bake from four Finnish and Russian pages (180–200 °C, 20–40 minutes
 by weight), a braise from three (German, Russian, Finnish) that states no temperature at all, and a smoker
 written as a searched negative; plaice gained a pan fry from five Swedish, Danish and German pages, a grill
@@ -177,7 +184,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "a3e06825a5"
+PANEL_VERSION = "81afc0b2a2"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

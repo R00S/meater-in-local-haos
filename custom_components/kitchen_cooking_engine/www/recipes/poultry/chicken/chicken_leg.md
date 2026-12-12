@@ -33,8 +33,8 @@ doneness:
   max_f: 180
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 1
+improvement_potential: 2166
+cooking_methods_researched: 3
 quality_assessed: 2026-04-29
 rest_time_min: 3
 rest_time_max: 5
@@ -54,17 +54,41 @@ Kycklingklubban är hela benet — låret kring lårbenet och den smalare underd
 
 ## Research files by cooking method
 
-- [`chicken_leg-oven_roast.md`](chicken_leg-oven_roast.md) — 4 sources: Group A (Swasthi Shreekanth/Indian), Group B (Jessica Gavin/American, BBC Good Food/British), Group D (Natasha's Kitchen/Ukrainian-American counted as Group B in prior assessment)
+- [Air Fryer](./chicken_leg-air_fryer.md)
+- [Grill](./chicken_leg-grill.md)
+- [Oven Roast](./chicken_leg-oven_roast.md)
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2166 / 3350** — rated 2026-12-12. Deducted: 128 cut file, 288 leaves (three at the gate), 416 records
+(thirteen), 64 culinary groups, 96 method descriptions, 96 numeric temperature sections, 64 cut temperatures,
+32 safe temperature, 0 behaviour.
+
+All three declared methods now have a leaf at the gate, and the two new ones are among the most consistent in
+the chapter: five air-fryer records all end at 165 °F with two aiming at 175 °F, and four grill records all end
+at 165 °F with one giving 175–185 °F as chef practice.
+
+The 30 °C spread of air-fryer heat is the useful finding: the same leg needs 18 minutes at 205 °C and 40 at
+175 °C, and the pages that use the lower heat call it the safer of the two.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — survey all cooking methods for chicken legs/drumsticks; update `methods:` list; set `cooking_methods_researched: 1`
-2. Grill and air fryer leaves missing — create `chicken_leg-grill.md` and `chicken_leg-air_fryer.md` with verified sources
-3. Group C tradition missing — find an African, Arabic, or Caribbean drumstick recipe
-4. Group D tradition missing — find a Swedish, Polish, Baltic, or Slavic/Ukrainian drumstick recipe
+1. Group C and D absent — a Moroccan, Nigerian or Lebanese drumstick record and a Polish or Swedish one. The
+   cut file has named both gaps for three passes.
+2. `chicken_leg-oven_roast.md` group labels — the four records carry no `Culinary Group` label in the text
+   read, so they score zero groups; the cut file's own note claims A, B and D.
+3. `well_done_unsupported` — the cut recommends 79 °C for dark meat, and only one of the nine records supports
+   a figure above 175 °F.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+
+## Data state and gaps
+
+<!-- ledger-state: leaves=3 sources=13 silent=0 silent_leaves=0 methods=air_fryer,grill,oven_roast -->
+
+State on 2026-12-12: three leaves, thirteen records, every declared method at or above the gate.
+
+| gap | status | evidence | effort | yield |
+|---|---|---|---|---|
+| `groups_c_d_absent` | open | new leaves are Group B only; oven roast names no labels | L | one Group C and one Group D record |
+| `well_done_unsupported` | open | 79 °C recommended; one of thirteen records gives 175–185 °F | M | a dark-meat doneness decision across methods |

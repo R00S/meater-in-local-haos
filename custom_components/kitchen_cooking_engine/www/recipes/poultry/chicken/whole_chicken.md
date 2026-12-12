@@ -33,8 +33,8 @@ doneness:
   max_f: 185
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 1
+improvement_potential: 2246
+cooking_methods_researched: 3
 quality_assessed: 2026-04-29
 rest_time_min: 10
 rest_time_max: 20
@@ -58,13 +58,40 @@ En hel kyckling rymmer två helt olika köttslag: det magra, vita bröstet som t
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2246 / 3350** — rated 2026-12-12. Deducted: 128 cut file, 208 leaves (grill and oven roast at the gate,
+air fryer short at two records, smoker empty), 320 records (ten), 64 culinary groups, 96 method descriptions,
+96 numeric temperature sections, 64 cut temperatures, 32 safe temperature, 96 behaviour (the English profile
+reasons across the 74 °C breast and 79 °C thigh).
+
+All three declared methods now have a leaf, and the grill leaf is the strongest: four records, an hour at
+350–450 °F indirect, and four different finishing figures that the leaf records instead of averaging. The air
+fryer leaf stands at two records and says so at the top. `whole_chicken-smoker.md` is still empty.
+
+The cut's own contradiction is untouched: the breast wants 165 °F and the thigh 175–185 °F, and only the
+Safeway guide gives the higher figure for dark meat.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — survey all methods for whole chicken; update `methods:` list; set `cooking_methods_researched: 1`
-2. Air fryer and grill leaves missing — create with verified sources
-3. Group A tradition missing — find a Chinese, Japanese, Korean, or Indian whole-chicken recipe
-4. Group D tradition missing — find a Swedish, Polish, Baltic, or Slavic whole-chicken recipe
+1. `whole_chicken-air_fryer.md` — two records owed for the gate. Leads: a second basket-size page, a British
+   air-fryer chart with a per-kilogram rate.
+2. `whole_chicken-smoker.md` — the gate is untouched; four fetched smoked-whole-bird records are owed.
+3. Group A and D absent — a Chinese *white cut chicken*, a Thai grilled bird, or a Swedish roast chicken record
+   would close the two traditions the cut file names.
+4. `oven_roast` group labels — the four records in `whole_chicken-oven_roast.md` carry no `Culinary Group`
+   label in the text read, so they score zero groups.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+
+## Data state and gaps
+
+<!-- ledger-state: leaves=4 sources=10 silent=0 silent_leaves=1 methods=air_fryer,grill,oven_roast -->
+
+State on 2026-12-12: four leaves, ten records in three of them, and `whole_chicken-smoker.md` still without a
+record.
+
+| gap | status | evidence | effort | yield |
+|---|---|---|---|---|
+| `leaf_below_gate:air_fryer` | open | two records (The Kitchn, AirFriers.org) | M | two more whole-bird air-fryer pages |
+| `leaf_without_records:smoker` | open | no source recipe | L | four fetched smoking records |
+| `groups_a_d_absent` | open | all labelled records are Group B | L | one Group A and one Group D record |
+| `breast_thigh_split` | recorded | grill leaf gives 165/170 °F and 175–185 °F for dark meat; the cut recommends 79 °C in the thigh | — | no repair, the split is real |
