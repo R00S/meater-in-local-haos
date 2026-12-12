@@ -32,7 +32,7 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 2831
+improvement_potential: 2479
 cooking_methods_researched: 1
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -57,20 +57,22 @@ Kotlettrad är den benfria kotlettraden med svål och fettkappa kvar — grisens
 
 - [Oven Roast](./pork_loin_roast-oven_roast.md) — 3 records, no tradition labels and a temperature summary
 - [Smoker](./pork_loin_roast-smoker.md) — 1 source: Salt Pepper Skillet (225 °F, about 30 min per lb, pulled at 135 °F and rested to 140–145 °F). `smoker` is now registered in `methods:`
-- Slow cooker — **declared in `methods:` with no leaf file**
+- [Slow Cooker](./pork_loin_roast-slow_cooker.md) — 5 sources: The Kitchn (LOW 2½–3½ h to 145 °F), Supergolden Bakes (LOW 6–8 h to 65 °C), RecipeTin Eats (LOW 4–5 h with a per-weight table), Tasting Table (LOW at least 5 h) and Wholesome Yum (LOW 2–3 h to 145–150 °F). All five are Culinary Group B; the leaf records that none reaches the well-done line below
 
 ## Improvement potential
 
-**2831** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, two leaves at
-8 (neither reaches the four-source gate), 4 leaf recipes 128, 1 leaf culinary-group bonus 32 (B), 2
-leaf method descriptions 64, 2 leaf temperature sections 64, cut preferred temperatures 64, safe
-temperature 32, behaviour 96 (English; the Swedish profile states no degrees).
+**2479** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, three leaves at
+112 (the oven and smoker leaves have 3 and 1 records and stay below the four-source gate at 8 each;
+the slow cooker leaf reaches it at 96), 9 leaf recipes 288, leaf culinary-group bonuses 64 (Group B
+in the smoker leaf and in the slow cooker leaf), 3 leaf method descriptions 96, 3 leaf temperature
+sections 96, cut preferred temperatures 64, safe temperature 32, behaviour 96 (English; the Swedish
+profile states no degrees).
 
 ### Improvement priorities
 
-1. `slow_cooker` is declared in `methods:` and has no leaf at all — that is the largest single gap left in this cut
-2. `pork_loin_roast-smoker` was a stub outside `methods:` until 2026-12-12; it is now registered and holds one source, and needs three more
-3. The smoker source pulls at 135 °F and serves at 140–145 °F, below this file's `recommended_doneness: well_done` at 71 °C; the leaf records the disagreement rather than choosing
-4. Groups A and C are missing from both leaves, and the oven leaf's records carry no `Culinary Group` labels
+1. The oven and smoker leaves have 3 and 1 records; both need three and more sources to reach the four-source gate
+2. The smoker source pulls at 135 °F and serves at 140–145 °F, and all five slow cooker sources stop at 63–66 °C, below this file's `recommended_doneness: well_done` at 71 °C; both leaves record the disagreement rather than choosing
+3. Groups A and C are missing from all three leaves, and the oven leaf's records carry no `Culinary Group` labels
+4. Nothing is declared in `methods:` without a leaf any more; the three leaves are owed Group A and C records before the collection is more than Group B
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

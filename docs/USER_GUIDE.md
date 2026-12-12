@@ -578,6 +578,12 @@ it came from, and each of those cut files now carries its own research rating, s
 work starts where the evidence is thinnest. A page that could not be read is written down as a
 lead, never counted as a recipe.
 
+Twenty more cuts followed in 0.11.0.6 to 0.11.0.9, and five more in 0.11.0.10 — beef burger, cod
+fillet, goat shank, pork cheek and rack of lamb. Those five each gained the cooking method their cut
+file already named but the tree did not hold: charcoal grill, oven roast, slow cooker, slow cooker and
+grill. The same version also added the three method files for pork loin roast and lamb shoulder that
+had been named in their cut files without a file behind them.
+
 #### Example
 
 After selecting **Lamb Shank** in the Lamb → Roasts category, the Cut Profile card shows

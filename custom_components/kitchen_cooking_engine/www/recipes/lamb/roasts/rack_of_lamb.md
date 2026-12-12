@@ -47,7 +47,7 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: 2591
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 10
@@ -70,16 +70,23 @@ Lammracks är halva lammsadeln i bit eller skivad: en kotlettrad med långa ben,
 
 ## Research files by cooking method
 
+- [Grill](./rack_of_lamb-grill.md) — 4 sources: America's Test Kitchen (charcoal, two banks of coals, 120 °F medium-rare, 15 minutes tented), Mia Kouppa (Greek, 3 minutes a side then 15 minutes indirect to 125–130 °F), Foolproof Living (450 °F, a pull-and-serve table) and Serious Eats (Moroccan spice and herb crust, 130 °F, 10 minutes uncovered). Groups B and C
 - [Oven Roast](./rack_of_lamb-oven_roast.md)
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2591** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, two leaves at
+192 (both carry four records and pass the four-source gate), 8 leaf records 256, leaf culinary-group
+bonuses 64 (Group B and Group C in the new grill leaf; the oven roast leaf names no group), two leaf
+method descriptions 64, two leaf temperature sections 64, cut preferred temperatures 64, safe
+temperature 32, behaviour 0 (the profile gives one 52–57 °C target and a lower pull, not behaviour at
+two temperatures).
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Missing method leaf file — create `rack_of_lamb-grill.md` with 4–6 diverse source recipes, a method-specific cut profile, and pull temperatures from sources
-3. Missing Culinary Group A and Culinary Group D tradition(s) — add Culinary Group A and Culinary Group D source recipes to method leaf files — each tradition needs at least one recipe across the method files
-4. Method file `rack_of_lamb-oven_roast.md` copies parent cut profile — rewrite `rack_of_lamb-oven_roast.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+1. The oven roast leaf carries no `Culinary Group` label on its records and its cut profile is a copy of the parent's — it needs rewriting with method-specific analysis and labelled records
+2. Groups A and D are missing from both leaves; a Swedish or Danish grill recipe and an Indian rack would each open a group
+3. The new grill leaf records a real disagreement the cut file hides: the American test kitchen pulls at 120 °F and the Moroccan and Greek pages at 130 °F, and the cut file's `medium_rare` at 54 °C sits at the top of that range
+4. `cooking_methods_researched: 1` was already set and this pass found no third method the tree lacks for a rack; the gaps here are groups and leaf quality, not missing methods
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

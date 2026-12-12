@@ -34,7 +34,7 @@ doneness:
   max_f: 150
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 1622
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-05-31
 rest_time_min: 0
@@ -55,17 +55,27 @@ Torskfilén skärs från sidorna av atlantisk torsk (*Gadus morhua*): fast, klar
 
 - [Air Fryer](./cod_fillet-air_fryer.md)
 - [Oven Bake](./cod_fillet-oven_bake.md)
+- [Oven Roast](./cod_fillet-oven_roast.md) — 4 sources: Norrmejerier (Swedish, 175 °C, about 15 minutes), El Mundo (Spanish, 190 °C, 10–12 minutes on fried tomato), Teleculinária (Portuguese, 185 °C until golden) and GialloZafferano (Italian, 200 °C, 35–40 minutes). Groups B and D. None of the four states an internal temperature
 - [Pan Fry](./cod_fillet-pan_fry.md)
 - [Smoker](./cod_fillet-smoker.md)
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**1622** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3350 for fish): cut file 128, five leaves at 480
+(all five carry four or five records and pass the four-source gate), 23 leaf records 736, leaf
+culinary-group bonuses 64 (Group B and Group D in the new oven roast leaf; the four older leaves name
+no group), five leaf method descriptions 160, two leaf temperature sections 64 (oven roast and smoker),
+cut preferred temperatures 64, safe temperature 32, behaviour 0 (the profile gives one threshold, 65 °C,
+and never compares the fish at two temperatures).
 
-Methods survey incomplete — `cooking_methods_researched: 0` means the declared methods list may be incomplete. Research may find additional methods used for cod fillet across culinary traditions.
+Methods survey incomplete — `cooking_methods_researched: 0` still stands: this pass confirmed oven
+roasting and found no method the tree lacks, but a full survey has not been written down here.
 
 ### Improvement priorities
 
-1. Complete broad method-survey research for cod fillet; update `cooking_methods_researched` to `1` only when thorough.
-2. Missing method leaf file — create `cod_fillet-oven_roast.md` with 4–6 diverse source recipes, a method-specific cut profile, and pull temperatures from verified sources.
+1. Four of the five leaves have no temperature section — the air fryer, oven bake and pan fry leaves conclude with recipes only, so their findings are not summarised where a reader looks
+2. The records in the air fryer, oven bake, pan fry and smoker leaves carry no `Culinary Group` label, so those 19 records count zero groups
+3. The new oven roast leaf states in so many words that no source gives an internal temperature; the 63 °C `well_done` figure therefore rests on the oven bake leaf and USDA alone
+4. Groups A and C are missing from all five leaves
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

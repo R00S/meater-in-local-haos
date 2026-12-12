@@ -25,7 +25,7 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 1983
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 2
@@ -55,17 +55,25 @@ follow Livsmedelsverket rather than USDA.
 ## Research files by cooking method
 
 - [Air Fryer](./beef_burger-air_fryer.md)
+- [Charcoal Grill](./beef_burger-charcoal_grill.md) — 4 sources: America's Test Kitchen (one even bed of coals, 2½ minutes then 2–3 minutes by doneness name), Napoleon (two-zone at 400 °F+, indirect to 165 °F), ICA (Swedish; direct then indirect to 70 °C) and Make It Like a Man (one minute a side with the lid on, then indirect). Groups B and D. The leaf records that only two of the four state a temperature
 - [Grill](./beef_burger-grill.md)
 - [Pan Fry](./beef_burger-pan_fry.md)
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**1983** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, four leaves at 384
+(all four carry four or five records and pass the four-source gate), 18 leaf records 576, leaf
+culinary-group bonuses 64 (Group B and Group D in the new charcoal leaf; the three older leaves name
+no group), four leaf method descriptions 128, three leaf temperature sections 96 (the air fryer leaf has
+none), cut preferred temperatures 64, safe temperature 32, behaviour 0 (neither profile reasons across
+two temperatures; the English profile names none and the Swedish one states only the 70 °C safety
+figure).
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Missing method leaf file — create `beef_burger-charcoal_grill.md` with 4–6 diverse source recipes, a method-specific cut profile, and pull temperatures from sources
-3. Method file `beef_burger-grill.md` copies parent cut profile — rewrite `beef_burger-grill.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-4. Missing Culinary Group D tradition(s) — add Culinary Group D source recipes to method leaf files — each tradition needs at least one recipe across the method files
+1. The records in the air fryer, grill and pan fry leaves carry no `Culinary Group` label, so 14 of the 18 leaf records still count zero groups — each needs a tradition named from a fetched page, not inferred from the chef's name
+2. The air fryer leaf has no temperature section; the grill leaf's consensus table mixes published figures with figures no page states
+3. Groups A and C are missing from all four leaves; the new charcoal leaf adds Group D and states that all four of its sources cook the burger through
+4. `cooking_methods_researched` is still 0 — this pass confirmed charcoal grilling and found no fifth method the tree lacks, but a full survey of burger methods has not been written down here
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

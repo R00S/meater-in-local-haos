@@ -1,7 +1,14 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 12 Dec 2026
-Last Change: v0.11.0.9 - Five unrated cuts improved and rated: turkey breast (an American smoked-breast cook
+Last Change: v0.11.0.10 - Five unrated cuts improved and rated, and the three leaves the `methods:` lines
+promised: beef burger (a charcoal grill leaf from four pages, Group B and the Swedish 70 °C), cod fillet (an
+oven roast leaf, 175-200 °C, none of the four stating an internal figure), goat shank (a slow cooker leaf,
+6-10 hours on low from American, Indian and Australian pages), pork cheek (a slow cooker leaf, all four
+sources Group B) and rack of lamb (a grill leaf that ends at 120-130 °F for medium-rare, Group B and C). The
+same version line carries the three declared leaves added earlier in the branch: pork loin roast slow cooker,
+lamb shoulder braise and lamb shoulder slow cooker.
+v0.11.0.9 - Five unrated cuts improved and rated: turkey breast (an American smoked-breast cook
 at 225 °F, pulled at 160 °F), whole turkey (a smoked bird pulled at 175 °F in the thigh and 160 °F in the
 breast, with a per-weight chart), whole duck (a two-stage smoke, 225 °F to 145 °F in the thigh then 300 °F to
 165 °F in the breast), pork loin roast (smoked at 225 °F, pulled at 135 °F) and lamb shoulder (six hours at
@@ -156,7 +163,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "9ef1a11dd5"
+PANEL_VERSION = "939776bb23"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

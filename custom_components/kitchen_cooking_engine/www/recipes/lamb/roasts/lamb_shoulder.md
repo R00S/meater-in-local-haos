@@ -25,7 +25,7 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 2927
+improvement_potential: 2223
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 15
@@ -46,20 +46,24 @@ Lammbog är lammets framdel — en av de fetaste och mest smakrika detaljerna, m
 
 - [Oven Roast](./lamb_shoulder-oven_roast.md) — 3 records, no tradition labels and a temperature summary
 - [Smoker](./lamb_shoulder-smoker.md) — 1 source: Smoked BBQ Source (250–275 °F to 165–170 °F, foil-pan braise at 300 °F to 200–205 °F, rest at least 1 h). `smoker` is now registered in `methods:`
-- Braise and slow cooker — **declared in `methods:` with no leaf files**
+- [Braise](./lamb_shoulder-braise.md) — 5 sources: Ottolenghi (160 °C 4½ h + 200 °C 30 min), Simply Beef & Lamb (170 °C 2½–3 h), Food by Maria (175 °C 3–3½ h + 220 °C 30 min), Zafferano & Co. (165 °C 2–2½ h) and Lezzet (180 °C 2–2½ h + 30–40 min). Groups B and C
+- [Slow Cooker](./lamb_shoulder-slow_cooker.md) — 4 sources: BBC Food (high 5–5½ h / low 8–9 h), Slow Cooker Club (low 5½ h / high 4 h, then 190 °C), The Smart Slow Cooker (low 7–9 h to 200–205 °F) and Taming Twins (high 10 h / low 12 h, then 220 °C). All four are Culinary Group B
 
 ## Improvement potential
 
-**2927** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, two leaves at
-8 (neither reaches the four-source gate), 4 leaf recipes 128, 1 leaf culinary-group bonus 32 (B), 2
-leaf method descriptions 64, 2 leaf temperature sections 64, cut preferred temperatures 64, safe
-temperature 32, no behaviour row (neither profile reasons across two temperatures).
+**2223** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, four leaves at
+208 (the oven and smoker leaves have 3 and 1 records and stay below the four-source gate at 8 each;
+braise and slow cooker reach it at 96 each), 13 leaf recipes 416, leaf culinary-group bonuses 128
+(Group B in the smoker and slow cooker leaves, Groups B and C in the braise leaf), 4 leaf method
+descriptions 128, 4 leaf temperature sections 128, cut preferred temperatures 64, safe temperature
+32, no behaviour row (no profile in the cut file reasons across two temperatures).
 
 ### Improvement priorities
 
-1. `braise` and `slow_cooker` are declared in `methods:` and have no leaves — two files owed before the structure is complete
-2. `lamb_shoulder-smoker` was a stub outside `methods:` until 2026-12-12; it is now registered and holds one source, and needs three more
-3. Groups A and D are missing; a Turkish or Levantine spit-roast shoulder is the obvious Group C/A target for a future pass
+1. The oven and smoker leaves have 3 and 1 records; both need sources to reach the four-source gate, and `smoker` was a stub outside `methods:` until 2026-12-12
+2. The four leaves are owed a Group A record; the braise leaf is the natural home for an Indian or Pakistani shoulder, the slow cooker leaf for a diaspora one
+3. No braise source states an internal pull temperature; the leaf records the fork as the test and leaves the cut file's 93 °C `pulled` figure unconfirmed by that method
 4. The oven leaf's three records carry no `Culinary Group` labels
+5. Groups A and D are missing from the cut as a whole; a Turkish or Levantine spit-roast shoulder is the obvious Group C/A target for a future pass
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
