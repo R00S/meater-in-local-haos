@@ -34,8 +34,8 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 1
+improvement_potential: 1678
+cooking_methods_researched: 5
 quality_assessed: 2026-05-31
 rest_time_min: 0
 rest_time_max: 2
@@ -53,38 +53,51 @@ Rödspätta (*Pleuronectes platessa*) är en plattfisk och en av de mest köpta 
 
 ## Research files by cooking method
 
-- Pan Fry — no research file yet
+- [Pan Fry](./plaice-pan_fry.md)
 - [Oven Bake](./plaice-oven_bake.md)
-- Grill — no research file yet
-- Smoker — no research file yet
+- [Grill](./plaice-grill.md)
+- [Smoker](./plaice-smoker.md) *(1 of 4 sources — gate open)*
 - [Steam](./plaice-steam.md)
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**1678 / 3350** — rated 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md` after `pan_fry`, `grill` and
+`smoker` were added. Deducted: 128 cut file, 392 leaves, 576 records (eighteen), 192 culinary groups,
+160 method descriptions, 128 numeric temperature sections, 64 cut temperatures, 32 safe temperature,
+0 behaviour.
 
-Group C and D absent — steam leaf covers A (CN/TH/VN) and B (DE) only. Steam leaf states "Group C and D not separately required for this method" — this is an unverified assumption; points applied. Other method leaves (pan_fry, oven_bake, grill, smoker) are not yet created.
+The cut is now the best-covered flatfish in the tree: five leaves, five methods, eighteen fetched records.
+What it is not is diverse. Seventeen of the eighteen records are Group B — Swedish, Danish, German, British,
+Norwegian — and the only other is the German record in the steam leaf. Groups A, C and D have nothing except
+the steam leaf's Asian records. `smoker` is the weak method: one record, and every German guide that names
+plaice as smokeable puts it below the fatty species.
 
 ### Improvement priorities
 
-1. Missing method leaf files — create `plaice-pan_fry.md`, `plaice-oven_bake.md`, `plaice-grill.md`, and `plaice-smoker.md`, each with 4–6 diverse source recipes.
-2. Missing Culinary Group C tradition — add at least one Group C source recipe across any method leaf.
-3. Missing Culinary Group D tradition — add at least one Group D (Scandinavian/Baltic/Slavic) source recipe. Plaice (*rödspätta*) is traditional in Northern European cooking.
+1. `plaice-smoker.md` — three records owed for the gate. Leads not yet read: a German *Räucherscholle*
+   smokehouse page, a Danish *røget rødspætte* fish-shop page, a Swedish *rökt rödspätta*.
+2. `groups_a_c_d_absent` — one Group C (African, Arabic, Caribbean) and one Group D (Finnish, Baltic, Slavic)
+   record across any leaf. Plaice is fished in the Baltic; a Finnish or Polish record should exist.
+3. `well_done_unsupported` — the cut recommends 63 °C, the grill leaf's only probe record pulls at 55 °C and
+   rests to 60 °C, and the oven leaf's records top out at 52 °C. Nothing in this cut evidences 63 °C.
+4. `duplicate_tradition` (oven_bake) — four of four Nordic; the pan_fry and grill leaves now carry German
+   and British material the oven leaf could borrow a structure from, but no new oven record was found.
+5. `leaf_without_any_temperature` (steam) — still unread this pass.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
 
 ## Data state and gaps
 
-<!-- ledger-state: leaves=2 sources=8 silent=0 silent_leaves=0 methods=oven_bake,steam -->
+<!-- ledger-state: leaves=5 sources=18 silent=0 silent_leaves=0 methods=pan_fry,oven_bake,grill,smoker,steam -->
 
-State on 2026-10-26: two leaves (steam, oven_bake), eight source records, four of them naming an internal
-temperature, all of them Nordic. The cut declares five methods and has data for two.
+State on 2026-12-12: five leaves, eighteen source records, three of them naming an internal temperature
+(55 °C in the grill leaf, and the oven leaf's 50–52 °C figures), and sixteen of the eighteen Group B. The cut
+declares five methods and has a leaf for each.
 
 | gap | status | evidence | effort | yield |
 |---|---|---|---|---|
-| `hub_method_without_leaf:grill` | open | hub declares `grill`; no `plaice-grill.md` exists | M | plaice is grilled whole in Sweden and Denmark; four records with a probe would close it |
-| `hub_method_without_leaf:pan_fry` | open | hub declares `pan_fry`; no leaf. This is the classic treatment (breaded, in butter) and the corpus clearly has material | S | likely the cheapest leaf in the cut: `panerad rödspätta` is a standard Swedish and Danish dish |
-| `hub_method_without_leaf:smoker` | open | hub declares `smoker`; no leaf, and no plaice-smoking record was found this pass | M | uncertain; flatfish smoking may not exist as a tradition, which would make this a searched-negative rather than a leaf |
-| `duplicate_tradition` (oven_bake) | open | `plaice-oven_bake.md` - four of four records Nordic (SE x3, DK x1) | S | a German *Scholle*, Dutch *schol* or British plaice record with a temperature |
-| `well_done_unsupported` | open | hub recommends `well_done` (63 °C); every record in the oven_bake leaf tops out at 52 °C, and Tasteline's house rule is 50-52 °C | M | a doneness decision for flatfish generally, not just plaice: nothing in this cut evidences 63 °C |
-| `leaf_without_any_temperature` (steam) | unverified this pass | `plaice-steam.md` was not re-read in this pass; it was not part of the research here | S | read it and record its state, or leave the gap open knowingly |
+| `leaf_below_gate:smoker` | open | `plaice-smoker.md` carries 1 fetched record (Küchengötter wok smoke, 90 °C falling, 30 min) | M | three more; German commercial *Räucherscholle* is the likeliest next find |
+| `groups_a_c_d_absent` | open | 17 of 18 records Group B | L | one Group C and one Group D record across any leaf |
+| `well_done_unsupported` | open | hub recommends 63 °C; the grill probe pulls at 55 °C and rests to 60 °C, oven records top out at 52 °C | M | a doneness decision for flatfish generally, not just plaice |
+| `duplicate_tradition` (oven_bake) | open | `plaice-oven_bake.md` — four of four records Nordic (SE ×3, DK ×1) | S | a German *Scholle*, Dutch *schol* or British plaice oven record with a temperature |
+| `leaf_without_any_temperature` (steam) | unverified | `plaice-steam.md` was not re-read this pass | S | read it and record its state, or leave the gap open knowingly |

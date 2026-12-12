@@ -33,8 +33,8 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 1
+improvement_potential: 2398
+cooking_methods_researched: 4
 quality_assessed: 2026-05-31
 rest_time_min: 0
 rest_time_max: 3
@@ -53,21 +53,56 @@ Lake (*Lota lota*) är den enda sötvattensmedlemmen i torskfamiljen och finns i
 ## Research files by cooking method
 
 - [Pan Fry](./burbot-pan_fry.md)
-- Oven Bake — no research file yet
-- Smoker — no research file yet
-- Braise — no research file yet
+- [Oven Bake](./burbot-oven_bake.md)
+- [Smoker](./burbot-smoker.md) *(searched negative — no source recipe yet)*
+- [Braise](./burbot-braise.md) *(3 of 4 sources — gate open)*
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2398 / 3350** — rated 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md` after the burbot leaves were
+written. Deducted: 128 cut file, 120 leaves (oven_bake 96, pan_fry and braise 8 each below the gate,
+smoker a searched negative at 8), 320 records (ten), 160 culinary groups (D in three leaves, B with D in
+pan_fry and braise), 96 method descriptions, 32 numeric temperature sections (pan_fry only), 64 cut
+temperatures, 32 safe temperature, 0 behaviour.
 
-Groups A and C absent — burbot is a circumpolar northern fish with no culinary tradition in tropical East Asian or African/Caribbean/Arabic cuisines. No verified Japanese, Chinese, Korean, African, or Arabic burbot recipe was found in research. Points apply as unverified geographic claim.
+The deduction is small for a cut with four leaves because three of them are thin. Every method is declared
+and every method now has a file, but only `oven_bake` reaches the four-source gate. The oven leaf is the
+strong one: four fetched pages, Finnish and Russian, 180–200 °C, 20–40 minutes by weight. `braise` has three
+(German, Russian, Finnish) and records that no page states a temperature at all. `smoker` is a searched
+negative: German and Finnish species pages say the fish can be smoked and none gives a method. `pan_fry`
+still has three records.
+
+Groups A and C absent — burbot is a circumpolar northern fish with no culinary tradition in tropical East
+Asian or African/Caribbean/Arabic cuisines. No verified Japanese, Chinese, Korean, African, or Arabic burbot
+recipe was found in any pass. Recorded as debt, not as a verified zero: no source was searched in those
+languages this pass either.
 
 ### Improvement priorities
 
-1. Missing method leaf files — create `burbot-oven_bake.md`, `burbot-smoker.md`, and `burbot-braise.md`, each with 4–6 diverse source recipes, a method-specific cut profile, and pull temperatures from verified sources.
-2. Partial leaf `burbot-pan_fry.md` — add a 4th verified source recipe (additional Group B or D source preferred).
-3. Missing Culinary Group A tradition — search for burbot recipes in northern Chinese / Amur basin cooking; add any found to a method leaf.
-4. Missing Culinary Group C tradition — search for burbot in any African, Arabic, Persian or Caribbean context; add any found to a method leaf.
+1. `burbot-braise.md` — one more fetched braised, stewed or poached burbot page to close the gate. The
+   German *Rutte* roulade and the Russian *налим в горшочках* (pot-braised) are the leads not yet read.
+2. `burbot-smoker.md` — the gate is untouched. Four fetched smoking records are owed, ideally a Finnish
+   box-smoke page, a Swedish smokehouse, a German *Tischräucherofen* recipe and a Russian hot-smoke.
+3. `burbot-pan_fry.md` — one more verified record for the gate, Group B or D; the four that are owed one
+   source for the gate is the cheapest repair in the cut.
+4. `well_done_unsupported` — the cut recommends 63 °C and no burbot page in any leaf states an internal
+   temperature. The 63 °C is USDA's figure, carried in the frontmatter, not a reading from a source.
+5. Missing Culinary Group A and C traditions — Amur basin and any African, Arabic or Persian context. Debt,
+   not a to-do with a named lead.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+
+## Data state and gaps
+
+<!-- ledger-state: leaves=4 sources=10 silent=0 silent_leaves=0 methods=pan_fry,oven_bake,smoker,braise -->
+
+State on 2026-12-12: four leaves, ten source records, none of them naming an internal temperature, and all
+of them Group B or D. The cut declares four methods and now has a file for each.
+
+| gap | status | evidence | effort | yield |
+|---|---|---|---|---|
+| `leaf_below_gate:braise` | open | `burbot-braise.md` carries 3 fetched records (DE, RU, FI) | S | one German or Russian pot-braise closes it |
+| `leaf_searched_negative:smoker` | open | `burbot-smoker.md` carries 0 records; four languages searched, species pages name smoking without a method | L | uncertain; the fish is smokeable but no written recipe was found |
+| `leaf_below_gate:pan_fry` | open | `burbot-pan_fry.md` carries 3 records | S | one more Group B or D record |
+| `well_done_unsupported` | open | hub recommends 63 °C; no burbot record in any leaf states a temperature | M | a doneness decision for lean freshwater white fish generally |
+| `groups_a_c_absent` | open | all ten records are Group B or D | L | no verified recipe in those traditions was found in any pass |

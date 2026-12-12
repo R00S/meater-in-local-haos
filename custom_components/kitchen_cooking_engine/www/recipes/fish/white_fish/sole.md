@@ -33,8 +33,8 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 1
+improvement_potential: 1814
+cooking_methods_researched: 4
 quality_assessed: 2026-05-31
 rest_time_min: 0
 rest_time_max: 2
@@ -53,21 +53,52 @@ Sjötunga (*Solea solea*) är en flatfisk i familjen Soleidae och en av de mest 
 ## Research files by cooking method
 
 - [Pan Fry](./sole-pan_fry.md)
-- Pan Sear — no research file yet
-- Oven Bake — no research file yet
-- Grill — no research file yet
+- [Pan Sear](./sole-pan_sear.md)
+- [Oven Bake](./sole-oven_bake.md)
+- [Grill](./sole-grill.md)
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**1814 / 3350** — rated 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md` after `pan_sear`, `oven_bake` and
+`grill` were written. Deducted: 128 cut file, 384 leaves, 576 records (eighteen), 128 culinary groups,
+128 method descriptions, 96 numeric temperature sections, 64 cut temperatures, 32 safe temperature,
+0 behaviour.
 
-Groups A, C, D absent — sole pan_fry leaf covers Group B only (all 4 sources are Western European). Sole meunière is a classical Western European tradition; no verified East Asian, African/Arabic, or Scandinavian/Slavic sole recipes were found for the pan_fry method. Method leaves for pan_sear, oven_bake and grill are not yet created.
+All four methods now have a leaf at or above the four-source gate — the first cut in the fish tree where that
+is true — and eighteen fetched records sit behind them. The problem is the one the pan_fry leaf already had:
+every one of those eighteen is Group B. Sole is a French and British restaurant fish and the written record is
+French, British, Swiss and Danish, and nothing else.
+
+The other gain is a real one. The grill leaf has the cut's first probe figure: an American blackened-sole page
+pulls at 145 °F, which is 63 °C, and so supports the cut's `well_done` recommendation for the first time. The
+pan_sear and oven_bake leaves still give no number, and the oven leaf's French records test with a knife at
+the bone.
 
 ### Improvement priorities
 
-1. Missing method leaf files — create `sole-pan_sear.md`, `sole-oven_bake.md`, and `sole-grill.md`, each with 4–6 diverse source recipes.
-2. Missing Culinary Group A tradition — sole is found in Mediterranean and North African cuisines; search for East Asian flatfish preparations using sole or an equivalent.
-3. Missing Culinary Group C tradition — search for Turkish, Arabic or North African sole preparations.
-4. Missing Culinary Group D tradition — sole is fished in the North Sea; search for Scandinavian/Baltic sole preparations.
+1. `groups_a_c_d_absent` — eighteen of eighteen records Group B. One Group C (Turkish, Arabic, North African)
+   and one Group D (Finnish, Baltic, Polish) record would be the most valuable single repair in the cut.
+2. `pan_sear_brown_butter_split` — the five records disagree on the butter (foaming, brown, oil only, split
+   between cooking and sauce) and none of them states a pan temperature. A restaurant page with a pan
+   temperature would settle it.
+3. `oven_bake_220_dispute` — the Danish record bakes at 220 °C for 25–30 minutes and the French at 180 °C for
+   10–20. One more hot-oven record would show whether that is a Danish convention or an outlier.
+4. `well_done_unsupported` — partly repaired by the grill leaf's 63 °C, still unsupported in pan_fry,
+   pan_sear and oven_bake.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+
+## Data state and gaps
+
+<!-- ledger-state: leaves=4 sources=18 silent=0 silent_leaves=0 methods=pan_fry,pan_sear,oven_bake,grill -->
+
+State on 2026-12-12: four leaves, eighteen source records, one of them naming an internal temperature
+(145 °F / 63 °C in the grill leaf), and all eighteen Group B. The cut declares four methods and has a leaf at
+the gate for each.
+
+| gap | status | evidence | effort | yield |
+|---|---|---|---|---|
+| `groups_a_c_d_absent` | open | 18 of 18 records Group B (FR, UK, CH, DK, US) | L | one Group C and one Group D record across any leaf |
+| `well_done_unsupported` | partly repaired | grill leaf pulls at 63 °C; pan_fry, pan_sear and oven_bake give no figure | M | a doneness decision evidenced across methods, not one |
+| `oven_bake_220_dispute` | open | Gourministeriet bakes 220 °C for 25–30 min; three French records 180 °C for 10–20 min | S | one more hot-oven sole record |
+| `media_duplicate` (oven_bake) | recorded | Mariatotal, Journal des Femmes and Chef Simon publish the same recipe; counted once | — | none — held as a note so the source count is not inflated |

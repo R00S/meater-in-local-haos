@@ -1,7 +1,14 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 12 Dec 2026
-Last Change: v0.11.0.12 - Five unrated cuts improved and rated, and the nine child leaves their `methods:`
+Last Change: v0.11.0.13 - Three more unrated cuts improved and rated: burbot, plaice and sole, and the nine
+leaves they owed. Burbot gained an oven bake from four Finnish and Russian pages (180–200 °C, 20–40 minutes
+by weight), a braise from three (German, Russian, Finnish) that states no temperature at all, and a smoker
+written as a searched negative; plaice gained a pan fry from five Swedish, Danish and German pages, a grill
+from four whose only probe record pulls at 55 °C and rests to 60 °C, and a smoker standing at one record;
+sole gained pan sear, oven bake and grill, the last carrying the cut's first 63 °C figure. 123 cuts remain
+unrated.
+v0.11.0.12 - Five unrated cuts improved and rated, and the nine child leaves their `methods:`
 lines promised: perch (grill, oven bake and smoker leaves, 150–225 °C cook heats, one 50–52 °C figure), whitefish
 (pan fry, grill and smoker leaves, 60–80 °C smoke and about 60 °C inside), trout (grill and oven roast leaves,
 55–70 °C core from three of four pages), rump roast (braise and slow cooker leaves, 163–177 °C covered and the
@@ -170,7 +177,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "1d01269052"
+PANEL_VERSION = "a3e06825a5"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

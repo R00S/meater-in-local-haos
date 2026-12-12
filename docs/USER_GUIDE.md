@@ -592,6 +592,15 @@ behind it except the lamb brisket slow cooker file, which stands at three source
 top of the page. Several of the new pages publish a real internal temperature, and where a page states
 none the file says that instead of printing a number.
 
+In 0.11.0.13 three of the flat white fish were finished the same way — burbot, plaice and sole — and each
+gained the method files its cut page already listed. Burbot now has oven bake, braise and a smoker page that
+says plainly that no smoked-burbot recipe could be found in Finnish, Swedish, German or Russian, rather than
+borrowing a trout recipe. Plaice has pan fry, grill and smoker, and the grill page is the first in that cut to
+quote a temperature from a page: 55 °C at the end of the grill and 60 °C after a ten-minute rest. Sole has
+pan sear, oven bake and grill, and its grill page is the first sole record in the tree that names 63 °C, which
+is the figure the cut page recommends. A file that is still short of four sources says so in a box at the top
+of the page, and 123 cut files still carry no research rating.
+
 #### Example
 
 After selecting **Lamb Shank** in the Lamb → Roasts category, the Cut Profile card shows
