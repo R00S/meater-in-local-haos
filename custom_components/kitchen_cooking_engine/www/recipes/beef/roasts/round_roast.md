@@ -48,8 +48,8 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2207
+cooking_methods_researched: 1
 quality_assessed: 2026-04-26
 rest_time_min: 10
 rest_time_max: 20
@@ -85,18 +85,30 @@ Nötstek är samlingsnamnet i svensk butik för en stek ur baklåret — oftast 
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| oven_roast | round_roast-oven_roast.md | ✅ 4 sources (Groups B×2, C, D) |
-| braise | *not yet created* | ⬜ |
-| slow_cooker | *not yet created* | ⬜ |
+| oven_roast | [round_roast-oven_roast.md](./round_roast-oven_roast.md) | 4 sources (Groups B×2, C, D) — no temperature discussion (debt) |
+| braise | [round_roast-braise.md](./round_roast-braise.md) | 4 sources, Group B — 325–350 °F, 2½–4½ h, pull 150–160 or 195–205 °F |
+| slow_cooker | [round_roast-slow_cooker.md](./round_roast-slow_cooker.md) | 4 sources, Group B — LOW 8–10 h, fork test, no probe anywhere |
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2207** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+is left to add. It is not a quality mark.
 
-### Improvement priorities
+The rows it counts: 128 cut file, 288 leaves (three, all at the gate), 384 records (twelve), 96 culinary groups
+(three labelled instances), 96 method descriptions, 64 numeric temperature sections, 64 cut temperatures, 32 safe
+temperature, 96 behaviour (both profiles reason across the 54–65 °C window and the 68 °C drying point).
 
-1. Cooking methods not researched — research remaining methods; set `cooking_methods_researched: 1`
-2. Group A gap — add a Group A source to oven_roast leaf
-3. Create `round_roast-braise.md` and `round_roast-slow_cooker.md` leaves
+What is open, and where the next pass would gain most:
+
+1. **The slow cooker leaf has no probe figure at all.** Four records, four settings, and not one internal temperature —
+   and no page says what a round roast reads after eight hours on LOW. A thermometer-led slow-cooker page would be
+   the single most useful find for this cut.
+2. **The oven leaf has no temperature discussion.** It is the declared primary method and the only leaf in the cut
+   with Group C and D coverage, and it never argues about heat.
+3. **The braise leaf is all Group B.** So is the slow-cooker leaf. The cut's non-B coverage still rests on the old
+   oven leaf.
+4. **Nobody has written the two finishes down in one place.** The braise leaf reaches 150–160 °F for slices and
+   195–205 °F for shreds; the oven leaf stays at 54–65 °C. That contrast belongs in the cut profile, not only in the
+   leaves.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -624,6 +624,12 @@ pass are worth a note. Chuck roast now has its two finishes written down side by
 Top round roast shows the same thing more sharply, from 129 °F pink roast beef to 205 °F fork-tender braised beef,
 with the difference being hours in liquid rather than heat. 108 cut files still carry no research rating.
 
+0.11.0.17 added seven pages for five more cuts: round roast, wild boar shoulder, sirloin tip roast, salmon steak and
+haddock. The useful result is what the pages do not say. Four slow-cooker round roast records and five wild boar
+shoulder records test with a fork and never with a thermometer, so the app's own pull temperatures for those cuts
+have no source. The new salmon grill page shows the opposite problem: five real pages, and a pull that ranges from
+110 °F to 145 °F with nothing to decide between them. 103 cut files still carry no research rating.
+
 #### Example
 
 After selecting **Lamb Shank** in the Lamb → Roasts category, the Cut Profile card shows

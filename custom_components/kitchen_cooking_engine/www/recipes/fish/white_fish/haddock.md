@@ -32,8 +32,8 @@ doneness:
   max_f: 150
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2222
+cooking_methods_researched: 1
 quality_assessed: 2026-04-27
 rest_time_min: 0
 rest_time_max: 2
@@ -54,16 +54,30 @@ Kolja (*Melanogrammus aeglefinus*) är en mager torskfisk från Nordatlanten, n�
 
 ## Research files by cooking method
 
-- [Pan Fry](./haddock-pan_fry.md)
-- [Oven Roast](./haddock-oven_roast.md)
+| Method | Leaf file | Status |
+|--------|-----------|--------|
+| Pan fry | [haddock-pan_fry.md](./haddock-pan_fry.md) | 4 sources — no group label, no temperature discussion |
+| Oven roast | [haddock-oven_roast.md](./haddock-oven_roast.md) | 4 sources — no group label, no temperature discussion |
+| Air fryer | [haddock-air_fryer.md](./haddock-air_fryer.md) | 5 sources, Group B — 350–400 °F, 7–12 min, 145 °F |
+| Smoker | [haddock-smoker.md](./haddock-smoker.md) | empty — no records |
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2222** — the base for this category is 3350. The reading falls as the file gains data, so a lower number means less
+is left to add. It is not a quality mark.
 
-### Improvement priorities
+The rows it counts: 128 cut file, 288 leaves (three at the gate, the smoker leaf empty), 416 records (thirteen), 32
+culinary groups (one labelled instance), 128 method descriptions, 32 numeric temperature sections, 64 cut
+temperatures, 32 safe temperature, 0 behaviour (neither profile reasons across a degree figure).
 
-1. Cooking methods not researched
-2. Missing `haddock-air_fryer.md`, `haddock-oven_roast.md`
-3. Group A missing
+What is open, and where the next pass would gain most:
+
+1. **The two oldest leaves have no group labels and no temperature discussion.** Pan fry and oven roast hold eight
+   records between them and nothing that compares one page with another. They are the largest unworked block here.
+2. **The smoker leaf is empty.** Either fetch four records or delete it and drop `smoker`.
+3. **No page states a lower pull.** Three air-fryer records say 145 °F, which is the US safe figure. The cut's 130 °F
+   medium band has no source anywhere in the file.
+4. **No behaviour row is earned.** Neither profile says what haddock does between 50 and 65 °C. The air-fryer times
+   now give enough to write it: 7 minutes at 200 °C for a thin fillet, 12 for a thick one, all opaque by then.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

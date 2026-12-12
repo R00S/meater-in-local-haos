@@ -47,7 +47,7 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: 2495
 cooking_methods_researched: 1
 quality_assessed: 2026-04-27
 rest_time_min: 10
@@ -68,17 +68,29 @@ Muskeln har arbetat mycket och har därför täta, korta fibrer och nästan inge
 
 ## Research files by cooking method
 
-- [Oven Roast](./sirloin_tip_roast-oven_roast.md) — 2 sources collected (Groups B only; Groups A, C, D still needed)
+| Method | Leaf file | Status |
+|--------|-----------|--------|
+| Oven roast | [sirloin_tip_roast-oven_roast.md](./sirloin_tip_roast-oven_roast.md) | 2 sources — below the gate, three group labels, no temperature discussion |
+| Braise | [sirloin_tip_roast-braise.md](./sirloin_tip_roast-braise.md) | 5 sources, Group B — 250–350 °F, 2–4 h, pull 180–205 °F |
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2495** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+is left to add. It is not a quality mark.
 
-### Improvement priorities
+The rows it counts: 128 cut file, 192 leaves (two at the gate), 224 records (seven), 128 culinary groups (four
+labelled instances), 64 method descriptions, 32 numeric temperature sections, 64 cut temperatures, 32 safe
+temperature, 96 behaviour (both profiles reason across the 3–8 °C carryover and the drying point above 68 °C).
 
-1. No per-method temperature consensus — add 2–4 more source recipes to `sirloin_tip_roast-oven_roast.md` (need Groups A, C, D) then write analysis sections
-2. Braise method leaf not started — create `sirloin_tip_roast-braise.md` with 4–6 sourced braised beef recipes from diverse traditions (German schmorbraten confirmed as Group D source)
-3. Oven roast leaf incomplete — find Group A (Asian), Group C (Middle Eastern/African), Group D (Scandinavian/Russian) oven-roasted beef recipes for this cut
-4. Missing Culinary Groups A, C, D — at least one recipe per group across all method leaf files
+What is open, and where the next pass would gain most:
+
+1. **The oven leaf has two records.** It is the more common way to cook this cut and it is half the size of the
+   braise leaf. Two more pages would bring it to the gate.
+2. **No temperature discussion in the oven leaf**, although it carries three culinary-group labels — the widest in
+   the cut — and nothing numeric.
+3. **The braise leaf is all Group B.** The cut file names German *schmorbraten* as the obvious Group D source and it
+   was not found in this pass. It remains the cheapest route to a second group.
+4. **The two routes are never compared.** Braising at 250 °F to 180–205 °F and roasting at 325 °F to 130 °F use the
+   same cut in opposite directions, and neither profile says so.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

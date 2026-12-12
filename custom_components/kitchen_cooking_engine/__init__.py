@@ -1,7 +1,8 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
 Last Updated: 12 Dec 2026
-Last Change: v0.11.0.16 - Five more unrated cuts rated under IMPROVE_CUT_FILES.md with ten fetched leaves: langoustine, chuck roast, brisket, top round roast and rump. 108 cuts remain unrated.
+Last Change: v0.11.0.17 - Five more unrated cuts given a reading with seven fetched leaves: round roast, wild boar shoulder, sirloin tip roast, salmon steak and haddock. 103 cuts remain unrated.
+v0.11.0.16 - Five more unrated cuts rated under IMPROVE_CUT_FILES.md with ten fetched leaves: langoustine, chuck roast, brisket, top round roast and rump. 108 cuts remain unrated.
 v0.11.0.15 - Five more unrated cuts improved and rated under IMPROVE_CUT_FILES.md: turkey thigh (braise and smoker), pork jowl (oven roast and pan fry), roasted tomatoes (grill and pan fry), mahi mahi (air fryer and grill) and turbot (grill and sous vide). Ten leaves written from fetched pages, two of them short of the four-source gate. 113 cuts remain unrated.
 v0.11.0.14 - Five chicken cuts with no reading yet improved and rated under IMPROVE_CUT_FILES.md: chicken thigh (braise and pan fry), whole chicken (air fryer and grill), chicken leg (air fryer and grill), bone-in breast (air fryer and grill) and chicken breast (oven roast and sous vide). Ten leaves written from fetched pages, the sous vide leaf at three pages. 118 cuts remain unrated.
 v0.11.0.13 - Three more unrated cuts improved and rated: burbot, plaice and sole, with nine leaves behind them. Burbot gained oven bake (four Finnish and Russian pages, 180-200 C, 20-40 min by weight), braise (three sources, German, Russian and Finnish, gate open) and a smoker searched negative; plaice gained pan fry (five Swedish, Danish and German pages), grill (four pages, the only probe record pulling at 55 C and resting to 60 C) and smoker (one record, gate open); sole gained pan sear, oven bake and grill, the last with a 145 F / 63 C pull. 123 cuts remain unrated.
@@ -273,11 +274,11 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 
 # ⚠️ VERSION — must match in ALL 3 locations on every release:
 #   1. manifest.json        → "version": "..."
-#   2. HERE (__init__.py)    → __version__ = "0.11.0.16"
+#   2. HERE (__init__.py)    → __version__ = "0.11.0.17"
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.11.0.16"
+__version__ = "0.11.0.17"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"

@@ -1,7 +1,11 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 12 Dec 2026
-Last Change: v0.11.0.16 - Five more unrated cuts rated, ten leaves written: langoustine (oven roast and boil, twelve
+Last Change: v0.11.0.17 - Five more unrated cuts given a reading, seven leaves written: round roast (braise and slow
+cooker), wild boar shoulder (braise and slow cook), sirloin tip roast (braise), salmon steak (grill) and haddock
+(air fryer). The findings that matter are the gaps: four slow-cooker round records and five wild boar records with no
+probe figure anywhere, and a salmon grill leaf that splits 110–145 °F and settles nothing. 103 cuts remain unrated.
+v0.11.0.16 - Five more unrated cuts rated, ten leaves written: langoustine (oven roast and boil, twelve
 records and not one internal temperature), chuck roast (oven roast and slow cooker, the 145 °F slicing figure
 against the 195–205 °F shredding one), brisket (braise and slow cooker, and a test kitchen that staged the oven
 on the meat's own temperature), top round roast (braise and slow cooker, 129 °F to 205 °F on one lean cut) and
@@ -195,7 +199,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "b672c303e6"
+PANEL_VERSION = "d6e30a95f5"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

@@ -40,8 +40,8 @@ doneness:
   max_c: 66
   max_f: 150
   usda_safe: true
-improvement_potential: unrated
-cooking_methods_researched: 2
+improvement_potential: 2102
+cooking_methods_researched: 3
 quality_assessed: 2026-04-27
 rest_time_min: 0
 rest_time_max: 2
@@ -84,16 +84,26 @@ En laxbiff är ett tvärsnitt genom hela fisken, vinkelrätt mot ryggraden: rygg
 |--------|-----------|--------|
 | pan_sear | [salmon_steak-pan_sear.md](salmon_steak-pan_sear.md) | ✅ 4 sources (2 Northern + 2 Western); 0 explicit pull temps |
 | oven_bake | [salmon_steak-oven_bake.md](salmon_steak-oven_bake.md) | ✅ 4 sources (2 Northern + 2 Western); 1 explicit pull temp (≈ 60 °C) |
-| grill | *not yet created* | ⬜ |
+| grill | [salmon_steak-grill.md](./salmon_steak-grill.md) | 5 sources, Group B — 400 °F grate or two-zone, pull 110–145 °F |
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2102** — the base for this category is 3350. The reading falls as the file gains data, so a lower number means less
+is left to add. It is not a quality mark.
 
-### Improvement priorities
+The rows it counts: 128 cut file, 288 leaves (three, all at the gate), 416 records (thirteen), 96 culinary groups
+(three labelled instances), 96 method descriptions, 32 numeric temperature sections, 64 cut temperatures, 32 safe
+temperature, 96 behaviour (the English profile reasons across the 49, 54 and 63 °C bands).
 
-1. Add the third method leaf file (grill) — Northern (Swedish gravad/grillad lax) and Western (BBQ) sources should be findable
-2. Find sources that give explicit thermometer targets — recipe collections that target instrumented home cooks (e.g. ChefSteps, Serious Eats) are more likely to publish them
-3. Add Eastern (e.g. Japanese teriyaki of a *salmon steak* specifically, not a fillet) and Southern (Mediterranean / Middle Eastern) sources — note that searches show fillet has displaced steak in these traditions, so this gap may be a legitimate "no data" finding rather than a fixable gap
+What is open, and where the next pass would gain most:
+
+1. **The grill leaf splits 110–145 °F and nothing resolves it.** Two test kitchens pull at 110–125 °F, three consumer
+   pages at 125–145 °F. The cut's 54 °C sits between them. A page that probes and explains its choice would settle
+   more than another recipe would.
+2. **Only one of the three leaves has a temperature discussion.** The grill leaf does; pan sear and oven bake do not,
+   although both carry records.
+3. **Groups A and C are still absent.** The cut file argues that the fillet displaced the steak in most traditions.
+   That is now a finding in three passes and deserves one line in the profile instead of another search.
+4. **No Swedish record.** *Laxbiff* is sold in Sweden and no Swedish page was fetched for any leaf.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
