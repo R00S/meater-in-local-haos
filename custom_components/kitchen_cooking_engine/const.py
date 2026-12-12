@@ -1,7 +1,8 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 12 Dec 2026
-Last Change: v0.11.0.10 - Five unrated cuts improved and rated, and the three leaves the `methods:` lines
+Last Change: v0.11.0.11 - Kåldolmar (Swedish cabbage rolls) added with time-only STEAM, one-sided Combi-Crisp and a gentle 150 °C bake. README and guide counts now show 32 Ninja Combi recipes.
+v0.11.0.10 - Five unrated cuts improved and rated, and the three leaves the `methods:` lines
 promised: beef burger (a charcoal grill leaf from four pages, Group B and the Swedish 70 °C), cod fillet (an
 oven roast leaf, 175-200 °C, none of the four stating an internal figure), goat shank (a slow cooker leaf,
 6-10 hours on low from American, Indian and Australian pages), pork cheek (a slow cooker leaf, all four
@@ -163,7 +164,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "939776bb23"
+PANEL_VERSION = "fb2d157f3b"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

@@ -209,6 +209,7 @@
     "notes_label": "📝 Anteckningar",
     "modify_in_builder": "🛠️ Ändra i byggaren",
     "steam_enabled": "💨 Ånga aktiverad",
+    "steam_no_temp": "♨️ Ånga: ingen temperaturinställning – endast tid",
     "builder_heading": "🛠️ Receptbyggare",
     "builder_desc": "Bygg egna Combi-Meal-recept med automatisk parameterjustering",
     "all_recipes_btn": "📖 Alla recept",

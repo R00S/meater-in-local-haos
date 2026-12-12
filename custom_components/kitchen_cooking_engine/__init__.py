@@ -1,7 +1,8 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
-Last Updated: 10 Dec 2026
-Last Change: v0.11.0.2 - The Latvian kitchen is in the cuisine catalogue: 105 rows across the five
+Last Updated: 12 Dec 2026
+Last Change: v0.11.0.11 - Kåldolmar (Swedish cabbage rolls) added with time-only STEAM, one-sided Combi-Crisp and a gentle 150 °C bake. README and guide counts now show 32 Ninja Combi recipes.
+v0.11.0.2 - The Latvian kitchen is in the cuisine catalogue: 105 rows across the five
 sections, each one with a Swedish name, and the six grades that cannot reach the documented floor
 listed with the reason. The i18n files name the kitchen, and the source survey records maju-garsa.lv
 as cultural context only, because its pages state no quantities and no temperatures.
@@ -268,11 +269,11 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 
 # ⚠️ VERSION — must match in ALL 3 locations on every release:
 #   1. manifest.json        → "version": "..."
-#   2. HERE (__init__.py)    → __version__ = "0.10.4.2"
+#   2. HERE (__init__.py)    → __version__ = "0.11.0.11"
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.11.0.2"
+__version__ = "0.11.0.11"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"
