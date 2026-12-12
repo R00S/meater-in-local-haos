@@ -53,22 +53,22 @@ Bringa, eller oxbringa, är nötdjurets bröstmuskler och räknas som framdelsk�
 
 ## Improvement potential
 
-**2103 / 3455** — rated 2026-12-12. Deducted: 128 cut file, 296 leaves (three at the gate, the smoker leaf
-empty), 480 records (fifteen), 64 culinary groups (two labelled instances), 128 method descriptions, 64 numeric
-temperature sections, 64 cut temperatures, 32 safe temperature, 96 behaviour (both profiles reason across the
-70 °C softening point and the 85–90 °C gelatin window).
+**2103** — base for meat is 3455. The number falls as the file gains data, so a lower number means less is left
+to add. It is not a quality mark.
 
-The two owed leaves are written and both reach the gate. They also disagree in a way worth keeping: the braise
-leaf carries a test-kitchen record that reached 200 °F by staging the oven at 325 °F and then 250 °F, while the
-slow-cooker leaf reaches the same 205 °F by doing nothing for eight hours. Same cut, same end point, two ways to
-hold the meat just under a simmer.
+What the file already holds: three method files at the gate, fifteen records, two labelled culinary-group
+instances, four method descriptions, two temperature discussions, cut temperatures, the safe temperature and a
+behaviour row for both languages.
 
-### Additional gaps
+What is still open, and what would raise the quality of this cut most:
 
-1. `brisket-smoker.md` — empty. Texas smoked brisket is the iconic preparation for this cut, and the leaf that
-   should carry it has no records.
-2. `brisket-oven_roast.md` — five records and no culinary-group labels.
-3. The existing Group D gap stands: *pepparrotskött* and *bringa* are boiled or simmered rather than oven-roasted,
-   so a Swedish braised-brisket page is still the right target and still not found.
+1. **The smoker file is empty.** `brisket-smoker.md` holds no records, and smoked brisket is the preparation this
+   cut is most famous for. That is the single largest hole in the file.
+2. **`brisket-oven_roast.md` names no tradition.** Five records and no group labels.
+3. **Group D is still missing, and the reason is real.** *Pepparrotskött* and *bringa* are boiled or simmered, not
+   oven-roasted, so a Swedish braise or boil page would be the honest target, not another American site.
+4. **The staged-oven record deserves a second source.** One test kitchen dropped from 325 °F to 250 °F when the
+   centre read 180 °F. No other page does that. A second page using a probe to change the oven would turn one
+   kitchen's trick into a method.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

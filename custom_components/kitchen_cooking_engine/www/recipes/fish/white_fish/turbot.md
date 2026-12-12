@@ -67,9 +67,12 @@ Piggvar (*Scophthalmus maximus*) är en stor, diamantformad plattfisk och en av 
 
 ## Improvement potential
 
-**1678 / 3350** — rated 2026-12-12. Deducted: 128 cut file, 296 leaves (three at the gate, sous vide at two
-records), 480 records (fifteen), 416 culinary groups, 128 method descriptions, 128 numeric temperature sections,
-64 cut temperatures, 32 safe temperature, 0 behaviour.
+**1678** — base for fish is 3350. The number falls as the file gains data, so a lower number means less is left
+to add. It is not a quality mark.
+
+What the file already holds: three method files, two at the gate, fifteen records, thirteen culinary-group
+instances (the widest flatfish coverage in the tree), four method descriptions and four temperature discussions,
+cut temperatures and the safe temperature.
 
 Turbot is now the best-covered flatfish for culinary groups: the grill leaf alone carries A (Indian), B (British,
 Basque, French) and D (Swedish), and it is the only flatfish leaf in the tree with four groups. The sous vide

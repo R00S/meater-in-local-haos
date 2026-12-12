@@ -57,9 +57,12 @@ Griskind är grisens kind- och käkparti med svål och underhudsfett kvar, och d
 
 ## Improvement potential
 
-**2199 / 3455** — rated 2026-12-12. Deducted: 128 cut file, 200 leaves (oven roast and pan fry at the gate,
-braise at three records), 352 records (eleven), 288 culinary groups, 96 method descriptions, 96 numeric
-temperature sections, 64 cut temperatures, 32 safe temperature, 0 behaviour.
+**2199** — base for meat is 3455. The number falls as the file gains data, so a lower number means less is left
+to add. It is not a quality mark.
+
+What the file already holds: three method files, two at the gate, eleven records, nine culinary-group instances —
+the widest coverage in the offal chapter — three method descriptions, three temperature discussions, cut
+temperatures and the safe temperature.
 
 Jowl is now the best-covered offal cut in the tree for culinary groups: the braise leaf alone has A, B, C and D,
 and the two new leaves add a Thai roast and a Korean fry. That was the cut file's first priority for three passes

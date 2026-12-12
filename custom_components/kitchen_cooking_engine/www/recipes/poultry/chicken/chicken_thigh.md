@@ -65,7 +65,10 @@ Kycklinglår är överlåret på kycklingen — en förlåtande, smakrik detalj 
 
 ## Improvement potential
 
-**1494 / 3350** — rated 2026-12-12. Deducted: 128 cut file, 480 leaves (five at the gate), 704 records
+**1494** — the base for this category is 3350.
+The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
+
+The rows it counts: 128 cut file, 480 leaves (five at the gate), 704 records
 (twenty-two), 128 culinary groups, 160 method descriptions, 160 numeric temperature sections, 64 cut
 temperatures, 32 safe temperature, 0 behaviour.
 

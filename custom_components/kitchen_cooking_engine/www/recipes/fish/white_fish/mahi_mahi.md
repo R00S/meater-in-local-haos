@@ -57,9 +57,11 @@ Mahi-mahi (*Coryphaena hippurus*), också kallad dolfinfisk eller dorado, är en
 
 ## Improvement potential
 
-**2254 / 3350** — rated 2026-12-12. Deducted: 128 cut file, 200 leaves (grill and pan sear at the gate, air
-fryer at three records), 416 records (thirteen), 64 culinary groups, 96 method descriptions, 96 numeric
-temperature sections, 64 cut temperatures, 32 safe temperature, 0 behaviour.
+**2254** — base for fish is 3350. The number falls as the file gains data, so a lower number means less is left
+to add. It is not a quality mark.
+
+What the file already holds: three method files, two at the gate, thirteen records, two culinary-group instances,
+three method descriptions and three temperature discussions, cut temperatures and the safe temperature.
 
 All three declared methods now have a leaf, and the grill leaf is the strongest: five records, a 425–450 °F grate,
 and a 15 °F disagreement about where to stop — 130 °F on one page, 145 °F on another, and three pages that trust

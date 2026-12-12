@@ -58,7 +58,10 @@ En hel kyckling rymmer två helt olika köttslag: det magra, vita bröstet som t
 
 ## Improvement potential
 
-**2246 / 3350** — rated 2026-12-12. Deducted: 128 cut file, 208 leaves (grill and oven roast at the gate,
+**2246** — the base for this category is 3350.
+The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
+
+The rows it counts: 128 cut file, 208 leaves (grill and oven roast at the gate,
 air fryer short at two records, smoker empty), 320 records (ten), 64 culinary groups, 96 method descriptions,
 96 numeric temperature sections, 64 cut temperatures, 32 safe temperature, 96 behaviour (the English profile
 reasons across the 74 °C breast and 79 °C thigh).

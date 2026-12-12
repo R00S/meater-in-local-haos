@@ -70,9 +70,12 @@ Rostade tomater är en beredning av tomater, och i svensk handel är det oftast 
 
 ## Improvement potential
 
-**1394 / 3282** — rated 2026-12-12. Deducted: 128 cut file, 480 leaves (all five at the gate), 704 records
-(twenty-two), 160 culinary groups, 160 method descriptions, 160 numeric temperature sections, 64 cut
-temperatures, 32 safe temperature, 0 behaviour.
+**1394** — base for vegetables is 3282. The number falls as the file gains data, so a lower number means less is
+left to add. It is not a quality mark.
+
+What the file already holds: five method files, all at the gate, twenty-two records, five culinary-group
+instances, five method descriptions and five temperature discussions, cut temperatures and the safe temperature.
+No behaviour row: no profile reasons across a degree figure.
 
 Every declared method now has a leaf at the gate, and the two owed ones are as different as the method allows:
 grilling is a four-to-ten-minute affair with a blistered face as the only test, and pan-frying is either a

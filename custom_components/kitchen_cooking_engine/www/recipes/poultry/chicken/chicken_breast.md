@@ -55,7 +55,10 @@ Kycklingfilé är bröstmuskeln (*pectoralis major*) på kycklingen — den stor
 
 ## Improvement potential
 
-**1422 / 3350** — rated 2026-12-12. Deducted: 128 cut file, 488 leaves (five at the gate, sous vide at three
+**1422** — the base for this category is 3350.
+The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
+
+The rows it counts: 128 cut file, 488 leaves (five at the gate, sous vide at three
 pages), 768 records (twenty-four), 64 culinary groups, 192 method descriptions, 192 numeric temperature
 sections, 64 cut temperatures, 32 safe temperature, 0 behaviour.
 

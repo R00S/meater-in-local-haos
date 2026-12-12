@@ -59,8 +59,10 @@ Lake (*Lota lota*) är den enda sötvattensmedlemmen i torskfamiljen och finns i
 
 ## Improvement potential
 
-**2398 / 3350** — rated 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md` after the burbot leaves were
-written. Deducted: 128 cut file, 120 leaves (oven_bake 96, pan_fry and braise 8 each below the gate,
+**2398** — the base for this category is 3350.
+The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
+
+The rows it counts: 128 cut file, 120 leaves (oven_bake 96, pan_fry and braise 8 each below the gate,
 smoker a searched negative at 8), 320 records (ten), 160 culinary groups (D in three leaves, B with D in
 pan_fry and braise), 96 method descriptions, 32 numeric temperature sections (pan_fry only), 64 cut
 temperatures, 32 safe temperature, 0 behaviour.

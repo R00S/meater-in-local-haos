@@ -63,26 +63,22 @@ Havskräfta (*Nephrops norvegicus*) kallas också sjøkreps i Norge, jomfruhumme
 
 ## Improvement potential
 
-**2198 / 3350** — rated 2026-12-12. Deducted: 128 cut file, 288 leaves (three, all at the gate), 448 records
-(fourteen), 64 culinary groups (two labelled instances), 96 method descriptions, 64 numeric temperature
-sections, 64 cut temperatures, 32 safe temperature, 96 behaviour (the English profile reasons across the 52–57 °C
-window and the 63 °C floor).
+**2198** — base for fish is 3350. The number falls as the file gains data, so a lower number means less is left
+to add. It is not a quality mark.
 
-Both owed leaves are written and both reach the gate. They agree with each other and with the cut on the only
-thing that matters here: nobody probes a langoustine. Twelve records across the two leaves and not one internal
-temperature — the test is the colour of the shell and the opacity of the flesh, and the cut's 52–57 °C window is
-the file's own reading, not theirs.
+What the file already holds: three method files at the gate, fourteen records, two labelled culinary-group
+instances, three method descriptions, two temperature discussions, cut temperatures and the safe temperature.
 
-The weak point is the grill leaf: six records, so it is the strongest leaf in the cut, but it labels no culinary
-group and carries no temperature discussion. That is debt inherited from an earlier pass, not from this one.
+What is still open, and what would raise the quality of this cut most:
 
-### Improvement priorities
-
-1. `langoustine-grill.md` — label its six records with culinary groups and add a temperature discussion. Six
-   records and no group label is the largest unearned block left in this cut.
-2. Groups A and C remain absent, and the geography explains it: the species is not fished in those waters. The
-   note is now three searches old and still holds.
-3. No leaf in the cut states an internal temperature. A sous-vide or a probe-in-tail page would be the only way to
-   test the 52–57 °C window, and none has been found.
+1. **The grill file is unlabelled.** `langoustine-grill.md` holds six records and names no culinary group, and it
+   has no temperature discussion. Its six records cannot be compared with anything until each one is placed in a
+   tradition.
+2. **The 52–57 °C window has no support.** Twelve records across two new files and not one internal temperature.
+   Every page tests by shell colour. A sous-vide page or any page that probes the tail would either confirm the
+   window or replace it with something measured.
+3. **Groups A and C are absent, and the geography explains it.** The species is not fished in those waters. The
+   honest route is not a recipe hunt but a note in the file that the gap is permanent, so the next pass does not
+   spend search time on it again.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

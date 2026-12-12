@@ -86,24 +86,22 @@ Innanlår är ett av de magraste styckena på djuret, med lite marmorering och l
 
 ## Improvement potential
 
-**2271 / 3455** — rated 2026-12-12. Deducted: 128 cut file, 288 leaves (three, all at the gate), 416 records
-(thirteen), 96 culinary groups (three labelled instances), 96 method descriptions, 64 numeric temperature
-sections, 64 cut temperatures, 32 safe temperature, 0 behaviour (neither profile reasons across a degree figure).
+**2271** — base for meat is 3455. The number falls as the file gains data, so a lower number means less is left
+to add. It is not a quality mark.
 
-All three declared methods now have a leaf at the gate, which makes this the best-covered round cut in the tree.
-The two new leaves are worth reading together: they show the same cut cooked to 54 °C as pink roast beef and to
-205 °F as fork-tender braised beef, and they show that the difference is time in liquid, not temperature.
+What the file already holds: three method files at the gate, thirteen records, three labelled culinary-group
+instances, three method descriptions, two temperature discussions, cut temperatures and the safe temperature. No
+behaviour row: neither profile reasons across a degree figure.
 
-The weak point is the oven roast leaf, which labels one group and carries no temperature discussion, and the
-Group B dominance of everything written this pass.
+What is still open, and what would raise the quality of this cut most:
 
-### Improvement priorities
-
-1. `top_round_roast-oven_roast.md` — add a temperature discussion and more than one group label. It is the
-   declared primary method for this cut and the thinnest leaf in it.
-2. Groups C and D in the new leaves — both are Group B only. The oven leaf's Group A label is now the cut's only
-   non-B coverage.
-3. The two ``Lazy Pot Recipes`` records in the braise leaf come from one site. A third independent
-   203–205 °F braise would make that end point firmer.
+1. **The declared primary method is the thinnest file.** `top_round_roast-oven_roast.md` names one group and has
+   no temperature discussion, while the two methods written last have both.
+2. **Two of the four braise records come from one site.** The 203–205 °F fork-tender end point rests on those two
+   pages. A third independent source at that temperature would make it a finding instead of one site's habit.
+3. **The two new files are Group B only.** The cut's only non-B coverage is the oven file's single group label, so
+   the next pass should hunt traditions rather than more American pages.
+4. **No behaviour row is earned.** Neither profile says what the meat does at any temperature. Writing that from
+   the new records — 129 °F pink against 205 °F shredded — would add a row and make the profile useful.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

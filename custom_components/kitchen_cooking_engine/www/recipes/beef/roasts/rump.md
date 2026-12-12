@@ -89,26 +89,22 @@ Rumpstek är i svensk styckning spetsen av ytterlåret — den del som hänger s
 
 ## Improvement potential
 
-**2111 / 3455** — rated 2026-12-12. Deducted: 128 cut file, 288 leaves (three, all at the gate), 448 records
-(fourteen), 128 culinary groups (four labelled instances), 96 method descriptions, 64 numeric temperature
-sections, 64 cut temperatures, 32 safe temperature, 96 behaviour (both profiles reason about the 54–60 °C band,
-taken as one row).
+**2111** — base for meat is 3455. The number falls as the file gains data, so a lower number means less is left
+to add. It is not a quality mark.
 
-All three declared methods now have a leaf at the gate. The grill leaf is the best of them and the most useful
-page in the cut: five records from British, Australian and German barbecue, a full time-by-doneness table, and a
-3–6 °C rest rise that no other beef cut in the tree states so plainly. The oven leaf adds a four-point doneness
-table and the only record that skips the hot blast entirely.
+What the file already holds: three method files at the gate, fourteen records, four labelled culinary-group
+instances, three method descriptions, two temperature discussions, cut temperatures, the safe temperature and a
+behaviour row for both languages.
 
-Two things are still owed. The pan-sear leaf carries no temperature discussion, and the grill and oven leaves are
-both all Group B — the cut's named Group A/C gap is untouched by this pass.
+What is still open, and what would raise the quality of this cut most:
 
-### Improvement priorities
-
-1. `rump-pan_sear.md` — add a temperature discussion. It labels Groups A and C, which no other leaf here does,
-   and then says nothing numeric.
-2. Groups A and C in the grill and oven leaves — both new leaves are Group B only, so the cut's group coverage
-   now rests entirely on the old pan-sear leaf.
-3. The Swedish *rumpstek* leaf — the cut profile says the Swedish and British rump are different muscles, and no
-   Swedish source has been fetched for either new leaf to test that.
+1. **`rump-pan_sear.md` is the only file that names Groups A and C, and it says nothing numeric.** It carries the
+   cut's entire non-European coverage and no temperature discussion. Either give it one or find another tradition
+   in the two new files, or the group coverage rests on four records that never argue about heat.
+2. **The two new files are Group B only.** British, Australian and German barbecue agree with each other too
+   easily; a Group A or C grilled rump would test whether 50–56 °C is a local habit or a general rule.
+3. **No Swedish source was fetched for either new file.** The cut profile says the Swedish *rumpstek* and the
+   British rump are different muscles, so a Swedish page is the only way to know whether these records describe
+   the cut the Swedish user will buy.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

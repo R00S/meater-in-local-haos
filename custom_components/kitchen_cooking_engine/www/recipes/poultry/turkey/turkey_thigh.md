@@ -68,15 +68,14 @@ Kalkonlåret är överlåret från höften till knäleden, och till skillnad fr�
 
 ## Improvement potential
 
-**2423 / 3455** — rated 2026-12-12. Deducted: 128 cut file, 200 leaves (braise and smoker at the gate, oven
-roast at one record), 288 records (nine), 128 culinary groups, 96 method descriptions, 96 numeric temperature
-sections, 64 cut temperatures, 32 safe temperature, 0 behaviour.
+**2423** — base for poultry is 3350. The number falls as the file gains data, so a lower number means less is
+left to add. It is not a quality mark.
 
-Both owed leaves are now written and both reach the gate. They agree with each other and with the cut: dark meat
-needs more than the 165 °F floor, and the smoker leaf's two-stage finishing records show how the skin gets crisp
-after a low smoke.
+What the file already holds: three method files, two of them at the gate, nine records, four culinary-group
+instances, three method descriptions and three temperature discussions, cut temperatures and the safe
+temperature.
 
-The weak point is the existing oven roast leaf, which stands at one record.
+What is still open: the oven roast file stands at one record, and every record in the two new files is Group B.
 
 ### Improvement priorities
 

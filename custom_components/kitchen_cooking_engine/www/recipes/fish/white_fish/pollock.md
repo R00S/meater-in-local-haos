@@ -204,12 +204,13 @@ rather than running higher: on a fish this lean, the gap between "done" and "dry
 
 2102
 
-Computed 2026-12-08 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`; fish base 3350, threshold 4. Earned:
+Computed 2026-12-08 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`; fish base 3350, threshold 4. The rows it
+counts:
 128 for the cut file itself; 256 for its three saved recipes and their two groups; 352 for the ten
 saved recipes in the oven-bake and pan-fry leaves and their groups; 64 for the verified preferred
 temperatures and 32 for the safe temperature; 192 for the behaviour text in two languages; 32 for the
 pan-fry leaf's behaviour text; 128 for the two leaves' method-and-tradition descriptions in two
-languages; 32 for the pan-fry leaf's own preferred-temperature discussion. Deducted: 32 for the four
+languages; 32 for the pan-fry leaf's own preferred-temperature discussion. What the file already carries, which is what the reading counts: 32 for the four
 leaves created but not finished, and nothing for finished leaves because none is finished — the grill
 leaf's records are flagged for recreation rather than counted.
 

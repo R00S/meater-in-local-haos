@@ -52,26 +52,25 @@ Högrev är bogpartiet på nötdjuret, revben 1–5 och ned mot halsen, och en c
 
 ## Improvement potential
 
-**2199 / 3455** — rated 2026-12-12. Deducted: 128 cut file, 296 leaves (three at the gate, the smoker leaf
-empty), 480 records (fifteen), 64 culinary groups (two labelled instances), 128 method descriptions, 64 numeric
-temperature sections, 64 cut temperatures, 32 safe temperature, 0 behaviour (neither profile reasons across a
-degree figure).
+**2199** — base for meat is 3455. The number falls as the file gains data, so a lower number means less is left
+to add. It is not a quality mark.
 
-Both owed leaves are written and both reach the gate. Together they show the cut's two finishes clearly: the oven
-leaf is the slicing pot roast at 275–300 °F, where the only probe figure in print is 145 °F, and the slow-cooker
-leaf is the fall-apart version at 195–205 °F on LOW for 7–10 hours. The 50 °F gap between those two numbers is the
-most useful thing this pass found.
+What the file already holds: three method files at the gate, fifteen records, two labelled culinary-group
+instances, four method descriptions, two temperature discussions, cut temperatures and the safe temperature. No
+behaviour row: neither profile reasons across a degree figure.
 
-Two gaps are named and not filled. The braise leaf — the richest leaf in the cut at six records — labels no
-culinary group, and the smoker leaf is an empty file.
+What is still open, and what would raise the quality of this cut most:
 
-### Improvement priorities
-
-1. `chuck_roast-smoker.md` — empty. Either four fetched records or delete the leaf and drop `smoker` from the
-   frontmatter.
-2. `chuck_roast-braise.md` — six records with no culinary-group labels.
-3. Group C missing — the note stands: 20+ URL probes on 2026-04-28 found no accessible Group C braised
-   whole-piece chuck; Persian ghormeh sabzi uses cubed stew meat, Moroccan tagine recipes redirect to homepage,
-   Turkish güveç URLs not found.
+1. **The smoker file is empty.** `chuck_roast-smoker.md` exists with zero records. Either fetch four pages or
+   delete the file and drop `smoker` from the frontmatter; an empty file tells the reader nothing.
+2. **The richest file has no group labels.** `chuck_roast-braise.md` holds six records and names no tradition, so
+   the cut's two group instances both come from the files written last. Labelling the braise records is the
+   cheapest route to another group or two.
+3. **Two finishes, one probe figure.** The oven file has a 145 °F slicing pull and the slow-cooker file has
+   195–205 °F for shreds. That contrast is the most useful thing in the cut and neither profile mentions it, so
+   the behaviour row is unearned.
+4. **Group C is still missing.** The note stands: twenty probes found no accessible Group C braised whole-piece
+   chuck. The route worth trying is a Turkish or Moroccan page with a whole shoulder, not more English-language
+   sites.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
