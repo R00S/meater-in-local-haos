@@ -1,7 +1,13 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 12 Dec 2026
-Last Change: v0.11.0.14 - Five chicken cuts with no reading yet improved and rated under `IMPROVE_CUT_FILES.md`:
+Last Change: v0.11.0.15 - Five more unrated cuts improved and rated under `IMPROVE_CUT_FILES.md`: turkey thigh
+(braise and smoker, both at the four-source gate, 325–350 °F and 180–250 °F), pork jowl (oven roast and pan
+fry, which close the cut's long-standing group gap with a Thai roast and a Korean fry), roasted tomatoes (grill
+and pan fry, nine new records and not one internal temperature), mahi mahi (air fryer at three records, and a
+grill leaf where 130 °F and 145 °F disagree by fifteen degrees) and turbot (grill with four culinary groups and a
+55 °C pull, and sous vide at two records). 113 cuts remain unrated.
+v0.11.0.14 - Five chicken cuts with no reading yet improved and rated under `IMPROVE_CUT_FILES.md`:
 chicken thigh (braise and pan fry, both to 175 °F for the second half of their records), whole chicken (air fryer
 and grill, the grill at 350–450 °F indirect with four different finishing figures), chicken leg (air fryer and
 grill, all nine records at 165 °F with one chef-practice band to 185 °F), bone-in breast (air fryer and grill,
@@ -184,7 +190,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "81afc0b2a2"
+PANEL_VERSION = "07da42abfa"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

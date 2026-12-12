@@ -610,6 +610,14 @@ rest, and the sous-vide page shows a range of 63–66 °C, which is well below t
 Both disagreements are written down rather than smoothed over, and 118 cut files still carry no research
 rating.
 
+0.11.0.15 continued down the queue with five cuts from three different categories: turkey thigh, pork jowl,
+roasted tomatoes, mahi mahi and turbot. Each gained the two research pages its cut page already listed. Two of
+the new pages are worth knowing about if you cook these cuts. The pork jowl pages finally bring the Thai and
+Korean traditions into a cut that had only Western records. The turbot grill page carries a 55 °C pull from a
+live-fire kitchen, and the turbot sous-vide page cooks at the same 55 °C, which is eight degrees below the 63 °C
+the cut page recommends. That disagreement is written down, not hidden. 113 cut files still carry no research
+rating.
+
 #### Example
 
 After selecting **Lamb Shank** in the Lamb → Roasts category, the Cut Profile card shows

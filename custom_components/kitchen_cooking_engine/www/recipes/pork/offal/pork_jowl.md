@@ -24,8 +24,8 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2199
+cooking_methods_researched: 3
 quality_assessed: 2026-04-27
 rest_time_min: 5
 rest_time_max: 10
@@ -51,14 +51,43 @@ Griskind är grisens kind- och käkparti med svål och underhudsfett kvar, och d
 
 ## Research files by cooking method
 
-- [Braise](pork_jowl-braise.md) — 3 sources (all Culinary Group B; Groups A, C, D needed)
+- [Braise](./pork_jowl-braise.md) — 3 sources, Groups A, B, C and D
+- [Oven Roast](./pork_jowl-oven_roast.md) — 4 sources, Groups A, B, C
+- [Pan Fry](./pork_jowl-pan_fry.md) — 4 sources, Groups A, B
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2199 / 3455** — rated 2026-12-12. Deducted: 128 cut file, 200 leaves (oven roast and pan fry at the gate,
+braise at three records), 352 records (eleven), 288 culinary groups, 96 method descriptions, 96 numeric
+temperature sections, 64 cut temperatures, 32 safe temperature, 0 behaviour.
+
+Jowl is now the best-covered offal cut in the tree for culinary groups: the braise leaf alone has A, B, C and D,
+and the two new leaves add a Thai roast and a Korean fry. That was the cut file's first priority for three passes
+and it is closed.
+
+The weakness is the numbers. Only one record in the two new leaves states an internal temperature — 160 °F for a
+whole roasted jowl — and none of the pans does. The cut recommends 93 °C for pulling, and nothing here evidences
+it: the pages test by skin colour and by the meat giving way.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research the **grill** method for Korean-style hangjeongsal (항정살 / pork neck-jowl muscle grilled over charcoal); attempted sources (all 404): koreanbapsang.com, kimchimari.com, beyondkimchee.com, aeriskitchen.com, maangchi.com. Try: omnivorescookbook.com, seonkyounglongest.com (use browser search), or any Korean food magazine site. Once a grill leaf is created and both braise and grill methods are covered, set `cooking_methods_researched: 1`.
-2. Missing Groups A, C, D — for braise: Group A (Chinese 红烧猪脸 hong shao zhu mian — red-braised pork face, try thewoksoflife or omnivorescookbook), Group C (Filipino pork cheek adobo — panlasangpinoy or pinoycookingrecipes), Group D (Czech dušená vepřová líčka — apetitonline.cz; or Lithuanian kiaulienos skruostai — receptai.lt)
+1. `doneness_unsupported` — the `pulled` 93 °C band has no record behind it. A page that probes a whole jowl to
+   190–205 °F would close it.
+2. `pork_jowl-braise.md` — one record owed for the gate.
+3. `pan_fry` pull figure — only one of four records probes, and it gives 145 °F, which is the current whole-pork
+   figure and well below the cut's 71 °C.
+4. Group D absent from the two new leaves — the braise leaf has it, the roast and fry leaves do not.
 
+*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+
+## Data state and gaps
+
+<!-- ledger-state: leaves=3 sources=11 silent=0 silent_leaves=0 methods=braise,oven_roast,pan_fry -->
+
+State on 2026-12-12: three leaves, eleven records, three traditions represented, one number in the whole cut.
+
+| gap | status | evidence | effort | yield |
+|---|---|---|---|---|
+| `doneness_unsupported` | open | 93 °C recommended; highest recorded figure is 160 °F / 71 °C | M | a probing page for a whole jowl |
+| `leaf_below_gate:braise` | open | three records | S | one more braise record |
+| `numbers_absent` | open | seven of eleven records state no temperature | M | any page that probes jowl |

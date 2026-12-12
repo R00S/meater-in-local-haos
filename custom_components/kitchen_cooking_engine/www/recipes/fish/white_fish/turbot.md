@@ -41,8 +41,8 @@ doneness:
   max_f: 150
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 1
+improvement_potential: 1678
+cooking_methods_researched: 4
 quality_assessed: 2026-05-31
 rest_time_min: 0
 rest_time_max: 3
@@ -62,16 +62,42 @@ Piggvar (*Scophthalmus maximus*) är en stor, diamantformad plattfisk och en av 
 
 - [Pan Sear](./turbot-pan_sear.md)
 - [Oven Bake](./turbot-oven_bake.md)
-- Grill — no research file yet
-- Sous Vide — no research file yet
+- [Grill](./turbot-grill.md)
+- [Sous Vide](./turbot-sous_vide.md) *(2 records — gate open)*
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**1678 / 3350** — rated 2026-12-12. Deducted: 128 cut file, 296 leaves (three at the gate, sous vide at two
+records), 480 records (fifteen), 416 culinary groups, 128 method descriptions, 128 numeric temperature sections,
+64 cut temperatures, 32 safe temperature, 0 behaviour.
+
+Turbot is now the best-covered flatfish for culinary groups: the grill leaf alone carries A (Indian), B (British,
+Basque, French) and D (Swedish), and it is the only flatfish leaf in the tree with four groups. The sous vide
+leaf is the opposite — two records, both Group B, and a named range from 40 to 60 °C.
+
+Both new leaves agree on one thing that matters: 55 °C. The grill leaf's only probe record pulls there and the
+sous-vide recipe cooks there, which is eight degrees below the cut's 63 °C. That is the same gap the plaice and
+sole leaves record.
 
 ### Improvement priorities
 
-1. Missing method leaf files — create `turbot-grill.md` and `turbot-sous_vide.md`, each with 4–6 diverse source recipes across culinary traditions, a method-specific cut profile, and pull temperatures from verified sources.
-2. Missing Culinary Group C tradition — add at least one Group C (African/Middle Eastern/Turkish) source recipe across the method leaf files.
+1. `turbot-sous_vide.md` — two records owed for the gate.
+2. `doneness_conflict` — 55 °C from two independent methods against 63 °C in the cut file. A third kitchen
+   stating 55 °C would make it a pattern rather than two coincidences.
+3. Group C still absent — after four passes and three leaves with A, B and D, no African, Arabic or Turkish
+   turbot record has been found.
+4. `sous_vide` numbers — two pages only, and one is a times-and-temperatures table rather than a recipe.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+
+## Data state and gaps
+
+<!-- ledger-state: leaves=4 sources=15 silent=0 silent_leaves=0 methods=pan_sear,oven_bake,grill,sous_vide -->
+
+State on 2026-12-12: four leaves, fifteen records, three leaves at the gate and one at two records.
+
+| gap | status | evidence | effort | yield |
+|---|---|---|---|---|
+| `leaf_below_gate:sous_vide` | open | two records | S | two more pages |
+| `doneness_conflict` | open | grill 55 °C and sous vide 55 °C against the cut's 63 °C | M | a doneness note in the cut file |
+| `group_c_absent` | searched-negative | four passes, no find | — | none found |

@@ -31,8 +31,8 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 1394
+cooking_methods_researched: 5
 quality_assessed: 2026-10-27
 rest_time_min: 0
 rest_time_max: 2
@@ -62,32 +62,46 @@ Rostade tomater är en beredning av tomater, och i svensk handel är det oftast 
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Air fryer | [roasted_tomatoes-air_fryer.md](./roasted_tomatoes-air_fryer.md) | ✅ 3 traditions (Thai, Indian, Turkish), numbers published |
-| Oven roast | [roasted_tomatoes-oven_roast.md](./roasted_tomatoes-oven_roast.md) | ✅ 3 records (Mexican, Italian, Levantine), numbers published |
-| Oven broil | [roasted_tomatoes-oven_broil.md](./roasted_tomatoes-oven_broil.md) | ⚠️ Partial — 4 records, **no internal temperature anywhere** (2026-10-27) |
-| Grill | — | ⬜ Owed. *Pomodori grigliati* named on the Italian source page fetched 2026-10-27; no recipe fetched yet |
-| Pan fry | — | ⬜ Owed. *Pomodori gratinati in padella* named on the same page; no recipe fetched yet |
+| Air fryer | [roasted_tomatoes-air_fryer.md](./roasted_tomatoes-air_fryer.md) | ✅ 4 records, 3 traditions |
+| Grill | [roasted_tomatoes-grill.md](./roasted_tomatoes-grill.md) | ✅ 5 records, Group B |
+| Oven broil | [roasted_tomatoes-oven_broil.md](./roasted_tomatoes-oven_broil.md) | ⚠️ 4 records, no internal temperature |
+| Oven roast | [roasted_tomatoes-oven_roast.md](./roasted_tomatoes-oven_roast.md) | ✅ 4 records (Mexican, Italian, Levantine) |
+| Pan fry | [roasted_tomatoes-pan_fry.md](./roasted_tomatoes-pan_fry.md) | ✅ 5 records, Groups B and C |
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**1394 / 3282** — rated 2026-12-12. Deducted: 128 cut file, 480 leaves (all five at the gate), 704 records
+(twenty-two), 160 culinary groups, 160 method descriptions, 160 numeric temperature sections, 64 cut
+temperatures, 32 safe temperature, 0 behaviour.
 
-produced by a table that charged −8 for an unstarted method survey and −1 for a missing leaf while never
-looking at the two leaves that already existed).
+Every declared method now has a leaf at the gate, and the two owed ones are as different as the method allows:
+grilling is a four-to-ten-minute affair with a blistered face as the only test, and pan-frying is either a
+twenty-minute water-driving exercise or a breaded two-minutes-a-side fry.
 
-### Data state and gaps
-
-| gap | status | evidence | effort | yield |
-|---|---|---|---|---|
-| `leaf_without_temperature` (oven_broil) | open | 4 broil records, 0 internal temperatures | S | one record from a kitchen that probes a tomato under the grill |
-| `group_D_absent` | searched-negative | "ugnsrostade tomater", "печёные помидоры" — Swedish and Russian pages exist but publish no temperature and no distinct technique | — | none found this pass |
-| `unwritten_leaf:grill` | open | *Pomodori grigliati* page named on blog.giallozafferano.it (fetched 2026-10-27) | M | 4 grilled-tomato records from distinct traditions |
-| `unwritten_leaf:pan_fry` | open | *Pomodori gratinati in padella* named on the same page | M | 4 pan records |
-| `inherited_doneness` | recorded | the hub's `tender` 95 °C and `caramelized` 160 °C are inherited coding values; the broil leaf has nothing to support them | S | decide in `cooking_data.py` whether to keep, lower or mark unsourced |
+The gap the cut file already carried is unchanged and now bigger: the two new leaves add nine records and not one
+of them states an internal temperature. Twenty-two records across five leaves, and the only numbers in the file
+are oven and air-fryer settings.
 
 ### Improvement priorities
 
-1. Group D: a Swedish or Russian oven/slow-roast tomato record with a temperature.
-2. **Owed leaves** · `grill` and `pan_fry` — both named by the Italian source, neither fetched.
-3. **Oven-broil evidence** · the only leaf in this cut with no number at all; one probing source would change it.
+1. `no_internal_temperatures` — nine new records, zero probe figures. Every tomato page tests by look. A
+   restaurant or test-kitchen page that probes a tomato would be the single most valuable find for this cut.
+2. `inherited_doneness` — the hub's `tender` 95 °C and `caramelized` 160 °C are still unsupported by any of the
+   twenty-two records.
+3. `group_D_absent` — no Swedish or Russian record in any leaf, and the searches for one have now failed twice.
+4. `oven_broil` — still the only leaf with no numbers at all.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+
+## Data state and gaps
+
+<!-- ledger-state: leaves=5 sources=22 silent=0 silent_leaves=0 methods=air_fryer,grill,oven_broil,oven_roast,pan_fry -->
+
+State on 2026-12-12: five leaves, twenty-two records, no record anywhere that states an internal temperature.
+
+| gap | status | evidence | effort | yield |
+|---|---|---|---|---|
+| `no_internal_temperatures` | open | 0 of 22 records probe the fruit | L | a probing source would change the whole cut |
+| `inherited_doneness` | open | 95 °C and 160 °C are coding values with no source | M | decide in `cooking_data.py` |
+| `group_D_absent` | searched-negative twice | Swedish and Russian searches found no distinct technique | — | none found |
+| `groups_unlabelled` (air fryer, oven roast) | open | those leaves name no `Culinary Group` | S | relabel from the pages |

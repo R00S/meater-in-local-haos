@@ -32,8 +32,8 @@ doneness:
   max_f: 150
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2254
+cooking_methods_researched: 3
 quality_assessed: 2026-04-27
 rest_time_min: 0
 rest_time_max: 2
@@ -51,15 +51,41 @@ Mahi-mahi (*Coryphaena hippurus*), också kallad dolfinfisk eller dorado, är en
 
 ## Research files by cooking method
 
+- [Air Fryer](./mahi_mahi-air_fryer.md) *(3 records — gate open)*
+- [Grill](./mahi_mahi-grill.md)
 - [Pan Sear](./mahi_mahi-pan_sear.md)
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2254 / 3350** — rated 2026-12-12. Deducted: 128 cut file, 200 leaves (grill and pan sear at the gate, air
+fryer at three records), 416 records (thirteen), 64 culinary groups, 96 method descriptions, 96 numeric
+temperature sections, 64 cut temperatures, 32 safe temperature, 0 behaviour.
+
+All three declared methods now have a leaf, and the grill leaf is the strongest: five records, a 425–450 °F grate,
+and a 15 °F disagreement about where to stop — 130 °F on one page, 145 °F on another, and three pages that trust
+the flake. That disagreement is the most useful thing in the cut, because 130 °F and 145 °F are different fish.
+
+The air fryer leaf is one record short. The cut file's Group D note is untouched: thirteen records, all Group B.
 
 ### Improvement priorities
 
-1. Cooking methods not researched
-2. Missing `mahi_mahi-air_fryer.md`, `mahi_mahi-grill.md`
-3. Group D missing
+1. `mahi_mahi-air_fryer.md` — one record owed for the gate.
+2. `pull_figure_conflict` — 130 °F against 145 °F is a 15 °F spread and nothing resolves it. The cut's 63 °C
+   sits between them.
+3. Group D absent — thirteen of thirteen records Group B. Mahi mahi is fished in the Pacific and cooked in
+   Polynesian and Japanese kitchens; a Japanese or Hawaiian record would be the first non-Western one.
+4. `pan_sear` group labels — the existing leaf names no `Culinary Group`, so its five records score zero groups.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+
+## Data state and gaps
+
+<!-- ledger-state: leaves=3 sources=13 silent=0 silent_leaves=0 methods=air_fryer,grill,pan_sear -->
+
+State on 2026-12-12: three leaves, thirteen records, one leaf one short of the gate.
+
+| gap | status | evidence | effort | yield |
+|---|---|---|---|---|
+| `leaf_below_gate:air_fryer` | open | three records | S | one more page |
+| `pull_figure_conflict` | open | 130 °F vs 145 °F vs flake | M | a test-kitchen page with a probe |
+| `groups_unlabelled` (pan sear) | open | no group label in that leaf | S | relabel from the pages |
