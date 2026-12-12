@@ -124,3 +124,30 @@ Pannstek utan lök är den snabbare varianten: bara het panna, smör eller olja 
 7. Rest 2 minutes. Scatter micro-greens. Final serving temperature: **59–61 °C / 138–142 °F** (cool-rose centre, brown-butter halo, sharp berry counterpoint).
 
 ---
+
+## Tradition coverage
+
+| Record | Tradition | Group | Doneness in the source's words |
+|---|---|---|---|
+| Henderson, *The Whole Beast* | British | B | "blushing pink" |
+| Bourdain & de Meirelles, *Les Halles Cookbook* | French | B | "rose au milieu" |
+| Pizarro, *Spanish Flavours* | Spanish | B | "rosado pero no crudo" |
+| Nilsson, *Faviken* / *The Nordic Cookbook* | Swedish | D | "blank rosa" |
+
+**Groups: B, D.** Four European sears and a real disagreement about how pink: Nilsson pulls coolest (56–58 °C in the
+entry above), Henderson and Bourdain a little higher (58–61 °C), Pizarro highest (60–63 °C).
+
+**What the leaf does not carry**: no Group A and no Group C record, even though the leaf's own cut profile names
+South Asian, East African and South American traditions and says their spice marinades are what replaces the
+European onion. The profile's claim is unsupported by the sources under it — the gap is named here rather than
+filled.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `offal/` |
+| Cut slug | `beef_liver` |
+| Method slug | `pan_sear` |
+| File | `beef_liver-pan_sear.md` |

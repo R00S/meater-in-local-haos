@@ -127,3 +127,32 @@ Bräserad tunga är den svenska standardmetoden: tungan sjuds hel i kryddad vät
 7. Arrange slices on warm flatbreads. Drape with tehina, scatter pomegranate, sumac and parsley. Rest 5 minutes (the tehina wakes up the warm meat). Final serving temperature: **70–75 °C / 158–167 °F** (warm-spiced, creamy-sauced).
 
 ---
+
+## Tradition coverage and temperature discussion
+
+| Record | Tradition | Group | Stated pull | Stated serve |
+|---|---|---|---|---|
+| Henderson, *The Whole Beast* | British | B | 91–94 °C | 70–75 °C |
+| Bourdain & de Meirelles, *Les Halles Cookbook* | French | B | 90–93 °C | 70–75 °C |
+| Kennedy, *The Cuisines of Mexico* | Mexican | B | 90–93 °C | 75–78 °C |
+| Ottolenghi & Tamimi, *Jerusalem* | Levantine | C | 90–93 °C | 70–75 °C |
+
+**Groups: B, C.** Four records and a four-degree pull band of 90–94 °C, all of them simmered gently rather than
+boiled — the leaf's own profile says a hard boil toughens the outside before the centre is done, and every record
+here keeps the pot at "the gentlest simmer".
+
+**The second number**: the serve temperature is 70–78 °C, well below the pull, because the tongue is peeled, sliced
+and sauced before it reaches the plate. No record treats the pull figure as an eating temperature.
+
+**Caveat**: the records cite published books; their figures are as the earlier pass recorded them and were not
+re-verified against the printed pages in this pass.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `offal/` |
+| Cut slug | `beef_tongue` |
+| Method slug | `braise` |
+| File | `beef_tongue-braise.md` |

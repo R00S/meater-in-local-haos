@@ -12,6 +12,7 @@ usda_safe_f: 160
 recommended_doneness: well_done
 methods:
 - braise
+- grill
 - pan_fry
 doneness:
 - name: well_done
@@ -23,7 +24,7 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 1887
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 2
@@ -53,16 +54,28 @@ follow Livsmedelsverket rather than USDA.
 ## Research files by cooking method
 
 - [Braise](./ground_beef-braise.md)
+- [Grill](./ground_beef-grill.md)
 - [Pan Fry](./ground_beef-pan_fry.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**1887** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+is left to add. It is not a quality mark.
 
-### Improvement priorities
+The rows it counts: 128 cut file, 288 leaves (three at the gate), 384 records (twelve), 288 culinary groups (nine
+labelled instances), 96 method descriptions, 96 numeric temperature sections, 96 leaf behaviour, 64 cut
+temperatures, 32 safe temperature, 96 cut behaviour (both profiles reason across the 70–74 °C window and the
+drying that starts above it).
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Method file `ground_beef-braise.md` copies `ground_beef-pan_fry.md` — rewrite `ground_beef-braise.md`'s cut profile — it must describe what the pan fry method does to this cut, not repeat another method's prose
-3. Method file `ground_beef-braise.md` copies parent cut profile — rewrite `ground_beef-braise.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-4. Method file `ground_beef-pan_fry.md` copies parent cut profile — rewrite `ground_beef-pan_fry.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+What is open, and where the next pass would gain most:
+
+1. **The grill leaf has no Group D record.** Two Levantine pages, one Pakistani and one Canadian: three groups but
+   nothing from the Nordic or Slavic side, where ground meat is shaped and grilled as well.
+2. **The braise leaf measures the sauce, not the meat.** Its 86–92 °C band is a simmer temperature, and no record
+   says how far past the 71 °C floor the beef actually went. A page that probes a ragù would be new information.
+3. **Nobody states a pan temperature**, in any leaf. Four pan-fry records say "hot" or "shimmering" and give no
+   surface reading, which is the one number the method turns on.
+4. **The method survey is not finished.** `cooking_methods_researched` stays 0: braise, grill and pan fry are
+   written up, but oven bake, smoker and air fryer are unasked — and the Lebanese page describes an oven and an air
+   fryer route that belong in their own leaves, not in the grill leaf.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -31,7 +31,7 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 2399
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-28
 rest_time_min: 2
@@ -54,13 +54,27 @@ Nötlever är en klassiker i svensk husmanskost och en av de mest näringstäta 
 - [Pan Sear](./beef_liver-pan_sear.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2399** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+is left to add. It is not a quality mark.
 
-*Note: Gaps for "copies parent cut profile" and "copies each other" that appeared in the 2026-04-26 assessment have been removed — the current leaf profiles are distinct and method-specific (pan_fry: European onion-based technique; pan_sear: South Asian/African/South American minimalist searing). Group C is now covered via the AfricanBites source in pan_fry (Imma Adamu, West African/Afro-Caribbean). pan_sear leaf still lacks Groups A and C in its own sources, but this is not a cut-level point.*
+The rows it counts: 128 cut file, 192 leaves (two at the gate), 288 records (nine), 192 culinary groups (six
+labelled instances), 64 method descriptions, 64 leaf behaviour, 32 safe temperature, 96 cut behaviour (both profiles
+reason across the 60–66 °C window, the 1–2 °C carryover of a thin slice and the drying that follows). **No row is
+taken for source-stated preferred temperatures**: the pan fry leaf's own table warns that no source in it prints a
+probe figure, and that warning is now written into the leaf as an open contradiction rather than a quote.
 
-### Improvement priorities
+What is open, and where the next pass would gain most:
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. **pan_sear leaf** — missing Group A (South/East Asian) and Group C (Arabic/African/Caribbean) sources specifically within the pan_sear leaf; Group A (Madhur Jaffrey) is in pan_fry not pan_sear
+1. **The leaf contradicts itself, and the contradiction is the finding.** Its recipe entries carry 60–66 °C and its
+table says no source states a temperature at all. One fetched page that prints a probe figure for liver settles
+which of the two is true — and would earn the temperature rows this cut currently cannot claim.
+2. **No Group A and no Group C in `pan_sear`.** Five European records in that leaf, two of them British, while its
+   own profile says the method belongs to South Asian, East African and South American kitchens. The profile's claim
+   is unsourced under it.
+3. **The method survey is not finished.** `cooking_methods_researched` stays 0: pan fry and pan sear are the two
+declared methods and nobody has asked whether liver is grilled on skewers in Turkey, boiled for pâté, or cooked in
+   an air fryer.
+4. **The 60–66 °C band has no Group A number in it.** Jaffrey's 63–66 °C is the Indian figure and it comes from a
+   book citation, not a fetched page, which is why the band leans European.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

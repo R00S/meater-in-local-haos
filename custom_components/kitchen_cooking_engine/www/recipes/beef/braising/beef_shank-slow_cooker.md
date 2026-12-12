@@ -150,3 +150,32 @@ Slowcookern gör samma sak som grytbrässeringen men utan tillsyn: den håller v
 7. Rest 10 minutes loosely covered. Discard lemongrass and whole spices. Serve with noodles, herbs, lime and chillies. Final serving temperature: **85–90 °C / 185–194 °F** (silky, aromatic, broth-rich).
 
 ---
+
+## Tradition coverage and temperature discussion
+
+| Record | Tradition | Group | Stated pull |
+|---|---|---|---|
+| Acheson, *The Chef and the Slow Cooker* | American | B | 92–94 °C |
+| Nordström (slow-cooker adaptation) | Swedish | D | 92–94 °C |
+| Bittman, *How to Cook Everything Fast* | American | B | 92–94 °C |
+| Nguyen, *Vietnamese Food Any Day* (slow-cooker variation) | Vietnamese | A | 92–94 °C |
+
+**Groups: A, B, D.** Four records, four iterations of "8 hours on LOW", and one pull band of 92–94 °C — the
+tightest agreement in the tree for a slow cooker, and the same band the braise leaf reaches at 150–165 °C.
+
+**What the leaf does not carry**: there is no Group C record here, and none of the four records was written by a
+cook who had to find the end point without a probe. Every one of them builds the probe into the method, which is a
+different proposition from the four slow-cooker pages written for cooks who time it and lift the lid.
+
+**Caveat**: the records cite published books or adaptations of them; their figures are as the earlier pass
+recorded them and were not re-verified against the printed pages in this pass.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `braising/` |
+| Cut slug | `beef_shank` |
+| Method slug | `slow_cooker` |
+| File | `beef_shank-slow_cooker.md` |

@@ -160,3 +160,33 @@ follow Livsmedelsverket rather than USDA.
 10. Rest 15 minutes loosely tented. Slice 2 cm thick. Final serving temperature: **72–74 °C / 162–165 °F** (juicy, vegetable-flecked, glazed).
 
 ---
+
+## Tradition coverage and temperature discussion
+
+| Record | Tradition | Group | Stated pull | Stated serve |
+|---|---|---|---|---|
+| America's Test Kitchen, *The Cook's Illustrated Cookbook* | American | B | 68–70 °C | 71–74 °C |
+| Nordström, *Tina lagar svenskt* | Swedish | D | 68–72 °C | 72–75 °C |
+| Lawson, *Feast* | British | B | 70–72 °C | 74–77 °C |
+| Garten, *Barefoot Contessa Back to Basics* | American | B | 68–70 °C | 72–74 °C |
+
+**Groups: B, D.** One leaf, one method, and a 4 °C band at the pull (68–72 °C) that widens to 6 °C at the plate
+(71–77 °C) — because the four records carry different carryover figures, from 5 °C in the ATK loaf to 7 °C in
+Nigella's.
+
+**The disagreement worth keeping**: ATK and Garten both pull at 68–70 °C and both warn that going higher gives a
+chalky slice; Nigella pulls two degrees higher and says the Parmesan and sun-dried tomato hold the moisture that
+makes it safe. The loaf, not the number, decides.
+
+**Caveat**: the records cite published books; their figures are as the earlier pass recorded them and were not
+re-verified against the printed pages in this pass.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `ground/` |
+| Cut slug | `meatloaf` |
+| Method slug | `oven_roast` |
+| File | `meatloaf-oven_roast.md` |

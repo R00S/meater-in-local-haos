@@ -131,3 +131,31 @@ follow Livsmedelsverket rather than USDA.
 7. Rest 2 minutes off the heat. Scatter with parsley or chives. Serve with potatismos and lingonsylt. Final serving temperature: **72–75 °C / 162–167 °F** (creamy, glossy, herb-finished).
 
 ---
+
+## Tradition coverage and temperature discussion
+
+| Record | Tradition | Group | Stated pull |
+|---|---|---|---|
+| López-Alt, *The Food Lab* | American | B | 71–74 °C |
+| Hazan, *Essentials of Classic Italian Cooking* | Italian | B | 72–75 °C |
+| Jaffrey, *Madhur Jaffrey's Indian Cookery* | Indian | A | 72–75 °C |
+| Nordström, *Tina i köket* | Swedish | D | 72–75 °C |
+
+**Groups: A, B, D.** Four records, a four-degree band of 71–75 °C, and the same instruction in four languages: keep
+browning in batches and stop while the meat is still glossy.
+
+**What the leaf does not answer**: no record says what the pan temperature should be. All four name a pan that is
+"hot" or "shimmering" and none gives a surface reading, so the only number in the leaf is the end point.
+
+**Caveat**: the records cite published books; their figures are as the earlier pass recorded them and were not
+re-verified against the printed pages in this pass.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `ground/` |
+| Cut slug | `ground_beef` |
+| Method slug | `pan_fry` |
+| File | `ground_beef-pan_fry.md` |

@@ -13,6 +13,7 @@ recommended_doneness: pulled
 methods:
 - braise
 - slow_cooker
+- pressure_cooker
 doneness:
 - name: pulled
   target_c: 93
@@ -23,7 +24,7 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 1855
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -44,13 +45,28 @@ Oxlägg är läggen från frambenet — i svensk styckning framlägget, alltså 
 
 - [Braise](./beef_shank-braise.md)
 - [Slow Cooker](./beef_shank-slow_cooker.md)
+- [Pressure Cooker](./beef_shank-pressure_cooker.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**1855** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+is left to add. It is not a quality mark.
 
-### Improvement priorities
+The rows it counts: 128 cut file, 288 leaves (three at the gate), 416 records (thirteen), 288 culinary groups (nine
+labelled instances), 96 method descriptions, 96 numeric temperature sections, 96 leaf behaviour, 64 cut
+temperatures, 32 safe temperature, 96 cut behaviour (both profiles reason across the 85–95 °C pot and the way the
+collagen converts at 91–94 °C).
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Method file `beef_shank-braise.md` copies parent cut profile — rewrite `beef_shank-braise.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+What is open, and where the next pass would gain most:
+
+1. **The pressure-cooker leaf has no probe figure anywhere.** Five fetched pages, five timings from 30 to 45
+   minutes, and every one of them tests with a fork. No page in the tree says what a shank reads after 35 minutes
+   under pressure — the single biggest silence this cut carries.
+2. **The slow-cooker leaf has no Group C record.** Braise covers A, B, C and D; the slow cooker covers A, B and D.
+   A Moroccan or West African slow-cooked shank would close it.
+3. **The method survey is not finished.** `cooking_methods_researched` stays 0: braise, slow cooker and pressure
+   cooker are written up, but nobody has asked whether shank is boiled for soup, steamed, or cooked in an air
+   fryer, and those questions are cheaper to answer than another leaf on the three methods already here.
+4. **The two routes are never compared in the cut profile.** Three to four hours at 150–165 °C and 35 minutes at
+   full pressure reach the same 91–94 °C, and the profile describes only the first.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

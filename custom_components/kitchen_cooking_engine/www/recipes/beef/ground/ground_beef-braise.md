@@ -155,3 +155,33 @@ follow Livsmedelsverket rather than USDA.
 7. Rest 5 minutes off heat. Stir in fresh herbs. Serve with rice. Final serving temperature: **86–90 °C / 187–194 °F** (sweet-savoury, fruit-and-brine balanced).
 
 ---
+
+## Tradition coverage and temperature discussion
+
+| Record | Tradition | Group | Stated pull |
+|---|---|---|---|
+| Hazan, *Essentials of Classic Italian Cooking* | Italian | B | 88–92 °C |
+| Nordström, *Tina lagar svenskt* | Swedish | D | 88–92 °C |
+| Jaffrey, *A Taste of India* | Indian | A | 88–92 °C |
+| Henry, *Crazy Water, Pickled Lemons* | British | B | 86–90 °C |
+
+**Groups: A, B, D.** Four sauces from four kitchens — ragù, köttfärsgryta, aloo keema, picadillo — and a
+six-degree band, 86–92 °C, because all four are reporting the temperature of a *sauce* at the simmer, not the
+temperature of meat at an end point.
+
+**What the number means here**: for ground beef the braise has no collagen to convert, so the pull figure is a
+simmer temperature rather than a doneness test. The safety floor of 71 °C was passed long before any of these four
+sauces came off the heat; nothing in the leaf measures how far past it the meat went.
+
+**Caveat**: the records cite published books; their figures are as the earlier pass recorded them and were not
+re-verified against the printed pages in this pass.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `ground/` |
+| Cut slug | `ground_beef` |
+| Method slug | `braise` |
+| File | `ground_beef-braise.md` |

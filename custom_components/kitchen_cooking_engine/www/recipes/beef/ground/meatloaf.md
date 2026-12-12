@@ -22,7 +22,7 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 2751
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -54,12 +54,26 @@ follow Livsmedelsverket rather than USDA.
 - [Oven Roast](./meatloaf-oven_roast.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2751** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+is left to add. It is not a quality mark.
 
-### Improvement priorities
+The rows it counts: 128 cut file, 96 leaf (one, at the gate), 128 records (four), 64 culinary groups (two labelled
+instances), 32 method description, 32 numeric temperature section, 32 leaf behaviour, 64 cut temperatures, 32 safe
+temperature, 96 cut behaviour (both profiles reason across the 68–72 °C pull, the 5–8 °C carryover and the chalky
+slice above 72 °C).
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Missing Culinary Group A and Culinary Group C tradition(s) — add Culinary Group A and Culinary Group C source recipes to method leaf files — each tradition needs at least one recipe across the method files
-3. Method file `meatloaf-oven_roast.md` copies parent cut profile — rewrite `meatloaf-oven_roast.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+What is open, and where the next pass would gain most:
+
+1. **One leaf for the whole cut.** The loaf is baked in an oven and nothing else here is written up: no smoker, no
+   slow cooker, no air fryer, no pressure cooker, and `cooking_methods_researched` stays 0 because none of those
+   questions has been asked. A loaf is a shape, not a method, which is why this cut has the most leaves owed in the
+   ground folder.
+2. **No Group A and no Group C record anywhere.** The four records are American, Swedish and British books. A
+   spiced minced-meat loaf exists in several Group A and C kitchens and none of it is in this file.
+3. **The 68–72 °C pull has no fetched page behind it.** All four records are book citations from an earlier pass and
+   none was re-verified against the printed page in this pass; the cavernous carryover band they report (5–8 °C)
+   is exactly what a fetched, probed loaf page would settle.
+4. **The leaf never states an oven temperature against a loaf size.** 175–190 °C is in the profile; the four records
+   spread 60–80 minutes over loaves from 700 g to 1.1 kg and nobody gives minutes per 500 g.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

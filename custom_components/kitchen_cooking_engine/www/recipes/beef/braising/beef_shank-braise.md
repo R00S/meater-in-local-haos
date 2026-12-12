@@ -161,3 +161,34 @@ Brässering är metoden som förvandlar oxlägget: fuktig värme vid 85–95 °C
 8. Rest 10 minutes. Discard lemongrass and whole spices. Serve with noodles, herbs, lime and chillies. Final serving temperature: **88–92 °C / 190–198 °F** (silky, aromatic, broth-rich).
 
 ---
+
+## Tradition coverage and temperature discussion
+
+| Record | Tradition | Group | Stated pull |
+|---|---|---|---|
+| Hazan, *Essentials of Classic Italian Cooking* | Italian (Milanese) | B | 91–94 °C |
+| Nordström, *Tina lagar svenskt* | Swedish | D | 92–94 °C |
+| Ottolenghi & Tamimi, *Jerusalem* | Levantine (Jerusalem) | C | 91–94 °C |
+| Nguyen, *Vietnamese Food Any Day* | Vietnamese | A | 91–94 °C |
+
+**Groups: A, B, C, D.** This is the only shank leaf with all four traditions in it, and the widest spread in
+technique for the narrowest spread in temperature: a Milanese pot with white wine and gremolata, a Swedish pot with
+allspice and cream sauce, a Jerusalem tagine with saffron and apricots, and a Vietnamese *bò kho* built on coconut
+water and star anise all pull between 91 and 94 °C.
+
+**Consensus**: 91–94 °C for a fork-tender shank, and 150–165 °C oven heat depending on how long the pot is in it.
+The four cooks disagree about flavour and about time, and agree completely about the end point — which is what a
+collagen cut does: the number is set by the tissue, not the cuisine.
+
+**Caveat**: the four records cite published books. Their ingredient lists and pull figures are as the earlier pass
+recorded them and were not re-verified against the printed pages in this pass.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `braising/` |
+| Cut slug | `beef_shank` |
+| Method slug | `braise` |
+| File | `beef_shank-braise.md` |

@@ -182,3 +182,32 @@ Pannstekt lever med lök är den svenska husmanskostversionen — stekt nötleve
 | Madhur Jaffrey | North Indian | High | cubed | 90–120 sec stir-fry | "just firm" 63–66°C stated |
 | Tina Nordström | Swedish | High | 6 mm | 60 sec/side | "rosa men inte rå" (60–63°C) |
 | Imma Adamu | West African/Afro-Caribbean | Medium-high | sliced | 3 min/side | "hint of pink" (≈62–65°C) |
+
+## Tradition coverage
+
+| Record | Tradition | Group | Doneness in the source's words |
+|---|---|---|---|
+| Hazan, *Essentials of Classic Italian Cooking* | Italian (Venetian) | B | "rosato al centro" |
+| Henry, *A Bird in the Hand* | British | B | "rose-pink in the centre" |
+| Jaffrey, *Madhur Jaffrey's Indian Cookery* | Indian | A | "just firm", pale rose centre |
+| Nordström, *Tina lagar svenskt* | Swedish | D | "rosa men inte rå" |
+| Adamu, AfricanBites | West African / Afro-Caribbean | C | "a hint of pink left on the inside" |
+
+**Groups: A, B, C, D.** Five records, five countries, and not one source-stated number between them: every cook in
+this leaf judges liver by colour and by the give of the slice under a finger.
+
+**The unresolved contradiction in this leaf**: the recipe entries above carry pull figures of 60–66 °C, and the
+table under them warns in so many words that "no source in this leaf explicitly states a probe pull temperature".
+Both statements cannot stand. The honest reading is that the °C figures are the project's rendering of the cooks'
+colour cues, not quotations, and this leaf therefore earns no row for source-stated preferred temperatures until a
+page is fetched that prints one.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `offal/` |
+| Cut slug | `beef_liver` |
+| Method slug | `pan_fry` |
+| File | `beef_liver-pan_fry.md` |

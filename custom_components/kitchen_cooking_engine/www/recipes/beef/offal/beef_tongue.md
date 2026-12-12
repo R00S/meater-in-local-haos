@@ -23,7 +23,7 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 2335
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 15
@@ -46,11 +46,26 @@ Oxtunga räknas till inälvsmaten och är en del av den klassiska svenska husman
 - [Slow Cooker](./beef_tongue-slow_cooker.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2335** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+is left to add. It is not a quality mark.
 
-### Improvement priorities
+The rows it counts: 128 cut file, 192 leaves (two at the gate), 256 records (eight), 160 culinary groups (five
+labelled instances), 64 method descriptions, 64 numeric temperature sections, 64 leaf behaviour, 64 cut
+temperatures, 32 safe temperature, 96 cut behaviour (both profiles reason across the 85–95 °C pot, the 90–95 °C pull
+and the peel-while-warm window).
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Method file `beef_tongue-braise.md` copies parent cut profile — rewrite `beef_tongue-braise.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+What is open, and where the next pass would gain most:
+
+1. **The method survey has not started.** `cooking_methods_researched` stays 0. Braise and slow cooker are the two
+declared methods and they are near-identical pots; nobody has asked whether tongue is grilled, smoked, pressure
+   cooked or served cold as a cured cut in any tradition. For an offal cut with a strong identity in several
+   kitchens, that is the largest untested question in the file.
+2. **The braise leaf has no Group A record.** British, French, Mexican and Levantine; the slow cooker adds Vietnamese
+   but no Group C. The two leaves together cover A, B, C and D, and neither covers more than three.
+3. **The disagreeing number is 90–95 °C across eight records** — a five-degree band with no page behind it. Every
+   record is a book citation from an earlier pass, and the peel-while-warm instruction, which is the part a cook
+   actually gets wrong, is asserted in identical words four times.
+4. **Nothing in the file says how long a tongue takes per kilo.** The records give 2.5–3 hours for 1.4–2 kg and
+   8 hours on LOW for the same range, and no source states a rate.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

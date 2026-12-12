@@ -630,6 +630,14 @@ shoulder records test with a fork and never with a thermometer, so the app's own
 have no source. The new salmon grill page shows the opposite problem: five real pages, and a pull that ranges from
 110 °F to 145 °F with nothing to decide between them. 103 cut files still carry no research rating.
 
+0.11.0.18 added two pages and gave nine older pages the labels and temperature discussions they were missing, for
+beef shank, ground beef, meatloaf, beef liver and beef tongue. The two new pages are the interesting ones. Beef
+shank now has a pressure-cooker page: five real pages, five times from 30 to 45 minutes, and not one of them uses a
+thermometer — every one lifts the lid and tests with a fork. Ground beef now has a grill page, where four traditions
+agree within three degrees, 160 °F to 165 °F, and all of them say the number is a floor rather than a target. The
+liver file also now says out loud what was already true: its recipes quote 60–66 °C while its own table states that
+no source prints a figure. 98 cut files still carry no research rating.
+
 #### Example
 
 After selecting **Lamb Shank** in the Lamb → Roasts category, the Cut Profile card shows

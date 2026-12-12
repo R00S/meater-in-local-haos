@@ -134,3 +134,32 @@ Slow cooker är väl lämpad för tunga: den håller vätskan stadigt på 85–9
 7. Slice 5 mm thick. Serve with potatoes, the cream sauce made from a roux + 240 ml strained liquid + 120 ml grädde + Dijon, and pickled cucumber. Rest 20 minutes warm covered. Final serving temperature: **70–75 °C / 158–167 °F** (silky, cure-perfumed, dill-bright).
 
 ---
+
+## Tradition coverage and temperature discussion
+
+| Record | Tradition | Group | Stated pull | Stated serve |
+|---|---|---|---|---|
+| Acheson, *The Chef and the Slow Cooker* | American | B | 92–95 °C | 70–75 °C |
+| Kennedy, *Mexican Regional Cooking* | Mexican | B | 92–95 °C | 70–75 °C |
+| Nguyen, *The Pho Cookbook* | Vietnamese | A | 92–95 °C | 70–75 °C |
+| Nilsson, *The Nordic Cookbook* (cure-and-braise adapted) | Swedish | D | 90–93 °C | 70–75 °C |
+
+**Groups: A, B, D.** Three records at 92–95 °C and one, the cured Nordic tongue, two degrees lower at 90–93 °C —
+because a salt-cured tongue holds together more than a fresh one and Nilsson wants it cohesive rather than
+shreddable.
+
+**What the leaf does not carry**: no Group C record. The leaf's own profile also claims the slow cooker has no risk
+of boil-over, and none of the four records tests that claim against a cooker on HIGH.
+
+**Caveat**: the records cite published books or adaptations of them; their figures are as the earlier pass recorded
+them and were not re-verified against the printed pages in this pass.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `offal/` |
+| Cut slug | `beef_tongue` |
+| Method slug | `slow_cooker` |
+| File | `beef_tongue-slow_cooker.md` |
