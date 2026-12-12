@@ -584,6 +584,14 @@ file already named but the tree did not hold: charcoal grill, oven roast, slow c
 grill. The same version also added the three method files for pork loin roast and lamb shoulder that
 had been named in their cut files without a file behind them.
 
+In 0.11.0.11 five more cuts were opened, and this time each one owed two or three method files rather
+than one: perch (grill, oven bake and smoker), whitefish (pan fry, grill and smoker), trout (grill and
+oven roast), rump roast (braise and slow cooker) and lamb brisket (oven roast and slow cooker). Nine of
+the ten files were written from four fetched sources each, so every declared method now has research
+behind it except the lamb brisket slow cooker file, which stands at three sources and says so at the
+top of the page. Several of the new pages publish a real internal temperature, and where a page states
+none the file says that instead of printing a number.
+
 #### Example
 
 After selecting **Lamb Shank** in the Lamb → Roasts category, the Cut Profile card shows

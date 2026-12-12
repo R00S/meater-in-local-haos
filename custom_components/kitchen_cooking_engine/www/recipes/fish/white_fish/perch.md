@@ -33,7 +33,7 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 1782
 cooking_methods_researched: 1
 quality_assessed: 2026-05-31
 rest_time_min: 0
@@ -52,21 +52,29 @@ Abborre (*Perca fluviatilis*) är en mager sötvattenfisk med fast, vitt kött o
 
 ## Research files by cooking method
 
+- [Grill](./perch-grill.md) — 4 sources: Grillkung (Swedish, foil parcel at 200 °C, fish at its best at 50–52 °C), På tallriken (Swedish, over embers, 10–15 min), Svenska Yle / Strömsö (Finland-Swedish parcels, 15–20 min) and Grillfürst (German, bare whole fish at 160 °C, dorsal fin test). Groups B and D
+- [Oven Bake](./perch-oven_bake.md) — 4 sources: GuteKueche and EAT SMARTER (German, 200 °C, 30–40 min, buttered throughout) and Kalaneuvos and Meillä kotona (Finnish, 200–225 °C, 20–30 min, wine and fennel or a 20-minute brine). Groups B and D; no page states an internal temperature
 - [Pan Fry](./perch-pan_fry.md)
-- Grill — no research file yet
-- Oven Bake — no research file yet
-- Smoker — no research file yet
+- [Smoker](./perch-smoker.md) — 4 sources: Fisherman's Partner (German, brine then hot smoke at 80–100 °C for 30–45 min), K-Ruoka (Finnish, smoker at about 100 °C, salted in brine after smoking), Anna.fi (Finnish, box over charcoal, juniper, 20–25 min) and Kotiliesi (Finnish, 15–20 min or 40–45 min per kilo). Groups B and D
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
-
-Groups A and C absent — European perch (*abborre* / *Perca fluviatilis*) is a Northern European freshwater fish with no established culinary tradition in East Asian or African/Caribbean/Arabic cuisines. Points applied pending verification.
+**1782** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3350 for fish): cut file 128, four leaves 384
+(all four carry four records and pass the four-source gate), 16 leaf records 512, leaf culinary-group
+bonuses 192 (Groups B and D in the grill, oven bake and smoker leaves; the pan fry leaf names no group),
+four leaf method descriptions 128, four leaf temperature sections 128, cut preferred temperatures 64,
+safe temperature 32, behaviour 0 (the profile names a cooking time and one drying temperature, not what
+changes across two of them).
 
 ### Improvement priorities
 
-1. Missing method leaf files — create `perch-grill.md`, `perch-oven_bake.md`, and `perch-smoker.md`, each with 4–6 diverse source recipes, a method-specific cut profile, and pull temperatures from sources.
-2. Missing Culinary Group A tradition — search for East Asian perch preparations; Chinese *luyu* freshwater perch is a distinct species but research needed.
-3. Missing Culinary Group C tradition — search for any African, Arabic, Persian, or Caribbean perch preparation.
+1. The records in the pan fry leaf carry no `Culinary Group` label and its consensus table prints pull
+   figures no page states — the leaf needs each source re-read and a tradition named from the page
+2. Groups A and C are absent from all four leaves; the smoker leaf is the strongest seam for Group A,
+   since a Chinese or Japanese smoked freshwater fish would fit the method
+3. The oven bake, smoker and pan fry leaves state no internal temperature; the 63 °C `well_done` figure
+   still rests on USDA and the pan fry leaf alone, and the grill leaf's single 50–52 °C is one home source
+4. The cut profile states that perch dries past 65 °C but never compares two temperatures; a Swedish
+   profile written from what heat does to the fish would earn the behaviour row in both languages
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

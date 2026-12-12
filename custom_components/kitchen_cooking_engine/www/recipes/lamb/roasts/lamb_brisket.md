@@ -24,7 +24,7 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 2263
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 15
@@ -44,17 +44,28 @@ Lammbringa är buken, nedre delen av bröstkorgen, med tunna revben och skiktad 
 ## Research files by cooking method
 
 - [`lamb_brisket-braise.md`](lamb_brisket-braise.md) — 4 sources: Cantonese (Woks of Life), American/French-inspired (Forager Chef), Turkish-Cypriot (Great British Chefs / Selin Kiazim), Swedish (ICA.se)
-- `lamb_brisket-oven_roast.md` — leaf pending (method confirmed applicable; stuffed/rolled slow-roasted breast is a traditional British and French preparation)
-- `lamb_brisket-slow_cooker.md` — leaf pending (method confirmed applicable; 100+ URL probes across 3 sessions found no accessible dedicated lamb breast slow cooker recipes)
+- [`lamb_brisket-oven_roast.md`](lamb_brisket-oven_roast.md) — 4 sources: olive magazine (160 °C for 4–5 h under foil, then 200 °C to crisp), Great British Chefs (230/170/230 °C), Gordon Ramsay via Smoked Fine Food (170 °C, or 140 °C on a kamado to an 88–93 °C core) and Moorlands Eater (170 °C, 2½ h lidded). All Group B
+- [`lamb_brisket-slow_cooker.md`](lamb_brisket-slow_cooker.md) — 3 sources: Effortless Foodie, The Scatty Mum and Slow Cooker Sundays, all British and all in the same low-heat 6–8-hour window. **Below the four-source gate**, and the leaf says so
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2263** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, three leaves 200
+(the braise and oven roast leaves pass the gate at 96 each; the slow cooker leaf holds three records
+and counts as unfinished at 8), 11 leaf records 352, leaf culinary-group bonuses 64 (Group B in the
+oven roast and slow cooker leaves; the braise leaf names no group), three leaf method descriptions 96,
+two leaf temperature sections 64 (the slow cooker leaf states no internal temperature), cut preferred
+temperatures 64, safe temperature 32, behaviour 192 (both profiles put 93 °C and rendered fat against
+the layered raw cut and state what each does to the muscle).
 
 ### Improvement priorities
 
-1. Braise leaf cut profile copies parent — rewrite the `## Cut profile` section of `lamb_brisket-braise.md` so the opening paragraph is method-specific (what braising does to this cut, not just what the cut is)
-2. Create `lamb_brisket-oven_roast.md` — stuffed/rolled slow-roasted lamb breast is a real British and French preparation; need 4+ accessible sources. Probed sources so far: see gap log in `lamb_brisket-braise.md`.
-3. Create `lamb_brisket-slow_cooker.md` — method applicable in principle; 100+ URL probes across 3 sessions yielded no accessible dedicated lamb breast slow cooker recipes. Further search needed.
+1. The slow cooker leaf needs a fourth fetched source to close its gate; three British pages were found
+   in this pass after the cut file had recorded 100+ probes as negative, so the seam is not empty
+2. The braise leaf's cut profile still copies the parent and names no culinary group; its four records
+   are Cantonese, American, Turkish-Cypriot and Swedish and should carry Groups A, B and D
+3. Group A and Group C are absent from the oven roast and slow cooker leaves — a Cantonese casserole or
+   a Middle Eastern stuffed breast would fill both
+4. Only the oven roast leaf states a core temperature (88–93 °C); the other two leaves judge by eye and
+   by the fork
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

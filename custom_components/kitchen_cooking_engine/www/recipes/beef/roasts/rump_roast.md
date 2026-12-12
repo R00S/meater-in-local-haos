@@ -48,7 +48,7 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: 2111
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -87,18 +87,27 @@ Rostbiff är den svenska motsvarigheten till amerikansk *rump roast* — ett sty
 | Method | Leaf file | Status |
 |--------|-----------|--------|
 | oven_roast | rump_roast-oven_roast.md | ✅ 4 sources (Groups B×2, C, D) |
-| braise | *not yet created* | ⬜ |
-| slow_cooker | *not yet created* | ⬜ |
+| braise | rump_roast-braise.md | ✅ 4 sources (Food Network twice, Kraft Heinz, The Spruce Eats) — Group B |
+| slow_cooker | rump_roast-slow_cooker.md | ✅ 4 sources (The Carefree Kitchen, Taste of Home, Allrecipes, Slow Cooker Club) — Group B |
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2111** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, three leaves 288
+(all three pass the four-source gate), 12 leaf records 384, leaf culinary-group bonuses 64 (Group B in
+the braise and slow cooker leaves; the oven roast leaf's four records name no code, only their
+countries), three leaf method descriptions 96, three leaf temperature sections 96, cut preferred
+temperatures 64, safe temperature 32, behaviour 192 (both profiles put moderate dry heat at 60–65 °C
+against a long braise and state what each does to the muscle).
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research remaining methods (braise, slow_cooker); set `cooking_methods_researched: 1`
-2. Group A gap — add a Group A source to oven_roast leaf or a new method leaf
-3. Create `rump_roast-braise.md` leaf (pot-roast style, BBC / Moroccan / Polish / Chinese)
-4. Create `rump_roast-slow_cooker.md` leaf
+1. The oven roast leaf names its countries but no `Culinary Group` code, so its four records count zero
+   groups; its stated groups B, C and D need writing as labels
+2. The braise and slow cooker leaves are Group B only; a Group A or C pot roast of rump or topside would
+   close both gaps at once
+3. The braise leaf's own finding needs a decision, not a note: two of its four sources take this lean,
+   tight-grained joint to falling apart, which the cut profile says the cut does not need
+4. `cooking_methods_researched` stays 0 — the three declared methods now all have leaves, but no survey
+   of further rump methods (grill, air fryer, pressure cooker) is written down here
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
