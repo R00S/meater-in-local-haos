@@ -32,8 +32,8 @@ doneness:
   max_f: 180
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2726
+cooking_methods_researched: 1
 quality_assessed: 2026-04-26
 rest_time_min: 20
 rest_time_max: 45
@@ -56,15 +56,21 @@ En hel kalkon ställer samma fråga som en hel kyckling, men i större skala: br
 
 ## Research files by cooking method
 
-- [Oven Roast](./whole_turkey-oven_roast.md)
+- [Oven Roast](./whole_turkey-oven_roast.md) — 3 records, no tradition labels and a temperature summary
+- [Smoker](./whole_turkey-smoker.md) — 1 source: Girl Carnivore (225 °F, 25–30 min per lb, thigh pulled at 175 °F and breast at 160 °F, 20 min rest, plus a weight chart)
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2726** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3350 for poultry): cut file 128, two leaves at
+8 (neither reaches the four-source gate), 4 leaf recipes 128, 1 leaf culinary-group bonus 32 (B), 2
+leaf method descriptions 64, 2 leaf temperature sections 64, cut preferred temperatures 64, safe
+temperature 32, behaviour 96 (English; the Swedish profile names two degrees but does not reason
+across them).
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Missing method leaf file — create `whole_turkey-smoker.md` with 4–6 diverse source recipes, a method-specific cut profile, and pull temperatures from sources
-3. Missing Culinary Group A, Culinary Group C and Culinary Group D tradition(s) — add Culinary Group A, Culinary Group C and Culinary Group D source recipes to method leaf files — each tradition needs at least one recipe across the method files
+1. The `## Cut profile` paragraph is printed twice in the English section; the duplicate should go on the next pass
+2. The oven leaf's three records carry no `Culinary Group` labels, so its traditions cannot be counted
+3. `whole_turkey-smoker` was a stub until 2026-12-12 and holds one source; it needs three more, and Groups A, C and D are missing from both leaves
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

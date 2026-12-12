@@ -39,9 +39,9 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: -1106
 cooking_methods_researched: 1 # Supported-method inventory reviewed 2026-10-24: all 16 enum methods have research leaves; slow-cooker search found only sauce cooked slowly with mackerel grilled; charcoal is a grill fuel/setup variant.
-quality_assessed: 2026-10-25
+quality_assessed: 2026-12-12
 rest_time_min: 2
 rest_time_max: 5
 carryover_temp_c: 2
@@ -63,7 +63,7 @@ Makrill (*Scomber scombrus*) är en slank, stimlevande fisk med blågrön rygg o
 - [Oven Bake](./mackerel-oven_bake.md) — ✅ complete, 4 fetched sources, one per culinary group (JP, UK, TR, SE); **the Swedish source states a measured 52 °C internal endpoint** — **completed 2026-10-25**
 - [Smoker](./mackerel-smoker.md) — ⚠️ partial, 2 fetched sources (UK, US/Eastern-European; 63 °C stated endpoint)
 - [Simmer](./mackerel-simmer.md) — ⚠️ partial, 2 fetched sources (JP miso-nikomi, IN ayala curry) — **new method 2026-10-24**
-- [Steam](./mackerel-steam.md) — ⚠️ partial, 1 fetched source (ID pepes kembung) — **new method 2026-10-24**
+- [Steam](./mackerel-steam.md) — ⚠️ partial, 2 fetched Group A sources (ID pepes kembung, CN 清蒸马鲛鱼 — Spanish mackerel, noted in the row) — **expanded 2026-12-12**
 - [Air Fryer](./mackerel-air_fryer.md) — ✅ complete, 4 fetched sources (JP-labelled, UK, African/American, South Indian; 63 °C / 145 °F stated) — **new method 2026-10-24, completed 2026-10-25**
 
 - [Sous Vide](./mackerel-sous_vide.md) — ⚠️ partial, 4 fetched sources, bath temperatures 50°C / 122°F
@@ -73,14 +73,16 @@ Makrill (*Scomber scombrus*) är en slank, stimlevande fisk med blågrön rygg o
 - [Boil](./mackerel-boil.md) — ⚠️ partial method inventory; historical recipes and modern boil-then-simmer distinction recorded
 - [Oven Roast](./mackerel-oven_roast.md) — ⚠️ partial, 4 fetched whole-fish recipes; no internal endpoints
 - [Oven Broil](./mackerel-oven_broil.md) — ⚠️ partial, 3 fetched recipes; no internal endpoints
-- [Pan Sear](./mackerel-pan_sear.md) — ⚠️ partial, 1 Spanish-mackerel chef recipe; species differs from Atlantic/Indian
+- [Pan Sear](./mackerel-pan_sear.md) — ⚠️ partial, 2 fetched sources: a US chef recipe for Spanish mackerel and a Spanish home *caballa a la plancha*, which is Atlantic mackerel — **expanded 2026-12-12**
 - [Sauté](./mackerel-saute.md) — ⚠️ partial, 1 named cookbook source; method is confirmed but overlaps pan_fry and needs additional traditions
 - [Slow Cooker](./mackerel-slow_cooker.md) — no direct slow-cooked fish source found; existing lead slow-cooks sauce and grills fish
 - [Charcoal Grill](./mackerel-charcoal_grill.md) — charcoal documented as grill fuel/setup variant, not separate method
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+-1106
+
+Rated 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3350 (fish), threshold 4. Nine of the eighteen leaves meet the 4–6-source gate (air_fryer, braise, grill, oven_bake, oven_roast, pan_fry, poach, pressure_cooker, sous_vide) and count as finished; nine count as unfinished. Leaf recipe rows total 55, leaf culinary-group instances 31, eight leaves carry a method description and ten carry a numeric temperature discussion. The cut file holds no recipes and only one doneness band (`well_done`), so the cut-level recipe rows stay empty. The reading is negative because eighteen leaves exist and most are sourced; what holds it up is the nine thin leaves — steam, pan_sear, saute, smoker, simmer, oven_broil, boil, charcoal_grill and the empty slow_cooker — and the absence of a cut-level recipe.
 
 2026-10-24. Four leaves now meet the 4–6-source / four-distinct-tradition gate (grill,
 air_fryer, pan_fry, oven_bake) and braise holds four sources across three traditions. The scale is unchanged and no leaf was credited for anything it does not hold. Context for the earlier
@@ -101,7 +103,7 @@ Note on definitions: after the retirement the `doneness` block carries only `wel
 ### Improvement priorities
 
 1. Expand the one-source `saute` lead and continue refining its boundary with `pan_fry`/`pan_sear`; the inventory survey is complete enough to set `cooking_methods_researched: 1`, but individual method leaves remain partial.
-2. Raise the remaining leaves to the 4–6-source gate, starting with the thinnest: steam (+3), saute (+3), pan_sear (+3), smoker (+2), simmer (+2), then oven_broil (+1). Braise is the exception — it already holds four sources and needs a **fourth tradition** (its two Korean sources duplicate), so adding another Korean or Italian source cannot complete it; the cheapest route is a Chinese red-braised or Japanese *nimono* mackerel primary. Grill, air_fryer, pan_fry and oven_bake were completed on 2026-10-25 and are no longer on this list.
+2. Raise the remaining leaves to the 4–6-source gate, starting with the thinnest: steam (+2), saute (+3), pan_sear (+2), smoker (+2), simmer (+2), then oven_broil (+1). Braise is the exception — it already holds four sources and needs a **fourth tradition** (its two Korean sources duplicate), so adding another Korean or Italian source cannot complete it; the cheapest route is a Chinese red-braised or Japanese *nimono* mackerel primary. Grill, air_fryer, pan_fry and oven_bake were completed on 2026-10-25 and are no longer on this list.
 3. ~~Resolve the `medium` doneness option~~ — **done 2026-10-24**: retired, because no fetched source cooks mackerel below full doneness. Reopen only if a *measured* medium preparation (tataki, sous vide) is collected.
 4. Deepen Group C beyond Turkey — find a mackerel-specific Moroccan, Egyptian or West African primary (the Cooking With Alia charmoula bake names "any whole fish", so it is a lead, not a source).
 5. The doneness question is open again in a way it was not on 2026-10-24: a measured **52 °C** mackerel bake exists (oven_bake, Swedish). It does not revive the retired `medium` (57 °C) band — 52 °C is lower still and under the safe floor — but a second corroborating measured sub-63 °C source (Nordic or Japanese) would justify *offering* a soft-bake option instead of quietly overriding `well_done`.

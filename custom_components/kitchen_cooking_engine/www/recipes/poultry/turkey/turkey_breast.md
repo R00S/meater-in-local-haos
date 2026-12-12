@@ -23,8 +23,8 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2726
+cooking_methods_researched: 1
 quality_assessed: 2026-04-26
 rest_time_min: 10
 rest_time_max: 20
@@ -42,16 +42,21 @@ Kalkonfilé säljs med ben — halva bröstet på revben — eller benfri och ih
 
 ## Research files by cooking method
 
-- [Oven Roast](./turkey_breast-oven_roast.md)
+- [Oven Roast](./turkey_breast-oven_roast.md) — 3 records, no tradition labels and a temperature summary
+- [Smoker](./turkey_breast-smoker.md) — 1 source: Food Doodles (225 °F, 30–40 min per lb, pulled at 160 °F and rested to 165 °F, optional 375–400 °F finish for crisp skin)
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2726** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3350 for poultry): cut file 128, two leaves at
+8 (neither reaches the four-source gate), 4 leaf recipes 128, 1 leaf culinary-group bonus 32 (B), 2
+leaf method descriptions 64, 2 leaf temperature sections 64, cut preferred temperatures 64, safe
+temperature 32, behaviour 96 (English; the Swedish profile states no degrees).
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Missing method leaf file — create `turkey_breast-smoker.md` with 4–6 diverse source recipes, a method-specific cut profile, and pull temperatures from sources
-3. Missing Culinary Group A and Culinary Group D tradition(s) — add Culinary Group A and Culinary Group D source recipes to method leaf files — each tradition needs at least one recipe across the method files
-4. Method file `turkey_breast-oven_roast.md` copies parent cut profile — rewrite `turkey_breast-oven_roast.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+1. The oven leaf's three records carry no `Culinary Group` labels, so its traditions cannot be counted or compared; labelling them from their own pages is the next cheap gain
+2. `turkey_breast-smoker` was a stub until 2026-12-12 — it needs three more sources, and none of the fetched Group B cooks so far covers a brined bone-in breast
+3. Groups A, C and D are missing from both leaves
+4. The oven leaf still copies the parent cut profile in its `## Cut profile` section
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -13,6 +13,7 @@ recommended_doneness: well_done
 methods:
 - oven_roast
 - slow_cooker
+- smoker
 doneness:
 - name: medium
   target_c: 63
@@ -31,8 +32,8 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2831
+cooking_methods_researched: 1
 quality_assessed: 2026-04-26
 rest_time_min: 10
 rest_time_max: 20
@@ -54,16 +55,22 @@ Kotlettrad är den benfria kotlettraden med svål och fettkappa kvar — grisens
 
 ## Research files by cooking method
 
-- [Oven Roast](./pork_loin_roast-oven_roast.md)
+- [Oven Roast](./pork_loin_roast-oven_roast.md) — 3 records, no tradition labels and a temperature summary
+- [Smoker](./pork_loin_roast-smoker.md) — 1 source: Salt Pepper Skillet (225 °F, about 30 min per lb, pulled at 135 °F and rested to 140–145 °F). `smoker` is now registered in `methods:`
+- Slow cooker — **declared in `methods:` with no leaf file**
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2831** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, two leaves at
+8 (neither reaches the four-source gate), 4 leaf recipes 128, 1 leaf culinary-group bonus 32 (B), 2
+leaf method descriptions 64, 2 leaf temperature sections 64, cut preferred temperatures 64, safe
+temperature 32, behaviour 96 (English; the Swedish profile states no degrees).
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Missing method leaf file — create `pork_loin_roast-slow_cooker.md` with 4–6 diverse source recipes, a method-specific cut profile, and pull temperatures from sources
-3. Missing Culinary Group A and Culinary Group C tradition(s) — add Culinary Group A and Culinary Group C source recipes to method leaf files — each tradition needs at least one recipe across the method files
-4. Method file `pork_loin_roast-oven_roast.md` copies parent cut profile — rewrite `pork_loin_roast-oven_roast.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+1. `slow_cooker` is declared in `methods:` and has no leaf at all — that is the largest single gap left in this cut
+2. `pork_loin_roast-smoker` was a stub outside `methods:` until 2026-12-12; it is now registered and holds one source, and needs three more
+3. The smoker source pulls at 135 °F and serves at 140–145 °F, below this file's `recommended_doneness: well_done` at 71 °C; the leaf records the disagreement rather than choosing
+4. Groups A and C are missing from both leaves, and the oven leaf's records carry no `Culinary Group` labels
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -24,7 +24,7 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 2663
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-27
 rest_time_min: 10
@@ -75,16 +75,20 @@ St. Louis-revben är en trimmad variant av tunna revbensspjäll: revbenen är sk
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Oven roast | `st_louis_ribs-oven_roast.md` | ⚠️ In progress — 2 sources (Groups A + B), needs C and D |
-| Grill | *not yet created* | ⬜ |
-| Smoker | *not yet created* | ⬜ |
+| Oven roast | `st_louis_ribs-oven_roast.md` | ⚠️ 2 sources (Groups A + B), needs C and D |
+| Grill | `st_louis_ribs-grill.md` | ⚠️ 1 source (Group B, Kevin Is Cooking — indirect 350 → 375 → 250 °F, pulled at 195 °F) |
+| Smoker | `st_louis_ribs-smoker.md` | ⚠️ 1 source (Group B, Girls Can Grill 3-2-1 — 225 °F, pulled at 205–210 °F) |
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2663** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, three leaves at
+8 (none reaches the four-source gate), 4 leaf recipes 128, 4 leaf culinary-group bonuses 128, 3 leaf
+method descriptions 96, 3 leaf temperature discussions 96, cut preferred temperatures 64, safe
+temperature 32, behaviour 96 (English; the Swedish profile states no degrees).
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research grill (direct vs indirect) and smoker methods for St. Louis ribs; create leaf files; then set `cooking_methods_researched: 1`
-2. Missing Groups C and D — add Caribbean, West African, or North African oven rib source to `st_louis_ribs-oven_roast.md`; add German/Polish/Slavic oven rib source
+1. Grill and smoker leaves were stubs until 2026-12-12 and now hold one source each — both need three more
+2. Missing Group C and Group D in all three leaves — no African, Caribbean, Middle Eastern or German/Polish rib record has been fetched
+3. The oven roast leaf's first record is a baby-back char siu recipe with an adapted cook time, not a St. Louis cook; it is labelled as adapted in the leaf and should be replaced by a record that states its own quantities for this rack
 

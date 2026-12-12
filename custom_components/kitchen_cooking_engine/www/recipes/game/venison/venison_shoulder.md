@@ -24,9 +24,9 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 2823
 cooking_methods_researched: 1
-quality_assessed: 2026-04-27
+quality_assessed: 2026-12-12
 rest_time_min: 15
 rest_time_max: 30
 carryover_temp_c: 5
@@ -44,12 +44,14 @@ Hjortbogen är framdelen från skulderbladet ned till armbågen och består av t
 ## Research files by cooking method
 
 - [Braise](./venison_shoulder-braise.md) — 2 sources collected (Groups B and D; Groups A and C needed)
-- [Oven Roast](./venison_shoulder-oven_roast.md) — stub; oven roast recipes not yet sourced
+- [Oven Roast](./venison_shoulder-oven_roast.md) — 1 fetched source (Grillfürst Magazin, German covered oven braise: 1.5 kg bone-in shoulder, 150 °C for 2–2.5 h, core 80–85 °C, rest 15 min) — **filled 2026-12-12, the leaf's first sourced endpoint**
 - [Slow Cooker](./venison_shoulder-slow_cooker.md) — stub; slow cooker recipes not yet sourced
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2823
+
+Rated 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. No leaf meets the 4–6-source gate: `braise` holds two sources, `oven_roast` one after this pass, `slow_cooker` none. Leaf recipe rows total 3, leaf culinary-group instances 3, no leaf carries a method description or a temperature discussion, and the cut file holds no recipes of its own. Both languages of the cut's behaviour text are already earned. The reading is high because three leaves hold three sources between them and the slow-cooker leaf is still empty.
 
 ### Improvement priorities
 

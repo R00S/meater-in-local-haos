@@ -39,7 +39,7 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: unrated
+improvement_potential: 2735
 cooking_methods_researched: 1
 quality_assessed: 2026-04-27
 rest_time_min: 10
@@ -58,18 +58,21 @@ Hjortlåret är bakdelen av rådjur, kronhjort eller dovhjort: hela låret med r
 
 ## Research files by cooking method
 
-- [Braise](./venison_leg-braise.md) — 1 source collected (Group D German; Groups A, B, C needed)
-- [Oven Roast](./venison_leg-oven_roast.md) — cross-references venison_roast-oven_roast.md; 1–2 Group B sources known, more needed
+- [Braise](./venison_leg-braise.md) — 2 sources: Chefkoch *Rehkeule geschmort* (Germany, 160 °C lidded) and Swaledale / *The Balkan Kitchen* (170 °C fan, uncovered finish, at least 70 °C internal); consensus written
+- [Oven Roast](./venison_leg-oven_roast.md) — 2 sources: Great British Recipes (220 → 180 °C, 10 min per 500 g, 58 °C) and BR.de / Alexander Herrmann (100 °C to 58 °C core); consensus written
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2735** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, two leaves at
+8 (neither reaches the four-source gate), 4 leaf recipes 128, 4 leaf culinary-group bonuses 128, 2
+leaf method descriptions 64, 2 leaf temperature discussions 64, cut preferred temperatures 64, safe
+temperature 32, behaviour 96 (English; the Swedish profile reasons across 54–60 °C but the row is
+only taken once).
 
 ### Improvement priorities
 
-1. Oven roast leaf not a dedicated file — create venison_leg-oven_roast.md with 4–6 sources specifically for venison leg oven roasting
-2. No temperature consensus — add more sources; once 4+ sources per method, write analysis sections
-3. Braise leaf incomplete — add 3–5 more sources from diverse traditions
-4. Missing Groups A, B, C — find recipes from diverse culinary traditions
+1. Both leaves hold two sources — both need two more before the gates close; the 58 °C agreement between a British hot roast and a German low oven is the cut's strongest finding so far
+2. Missing Groups A and C in both leaves — no Asian, African or Middle Eastern venison leg record has been fetched
+3. **Doubts to settle, not repaired:** the Swaledale recipe is from a Balkan cookbook published in Britain, and it is counted here as Culinary Group B under the table's "Southern European" entry; the Balkan assignment itself is unsettled. `venison_leg-braise`'s German record carries an internal-temperature note that is an inference ("approximately 80–90 °C"), not a figure its page prints, and it is labelled as such in the leaf
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

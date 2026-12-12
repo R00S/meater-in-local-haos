@@ -100,3 +100,47 @@ På grill mår tri-tip bäst av två zoner: direkt värme för skorpan och indir
 8. Insert MEATER probe before resting. **Core should read 54–57 °C (129–135 °F)** for medium.
 9. For a pan sauce: return pan to medium heat; add sliced onion, garlic, rosemary. Sauté until soft. Pour a spoonful over the plated steak.
 *Final resting temperature: 57–60 °C (135–140 °F).*
+
+---
+
+### 4. Santa Maria Style Tri Tip — Luis Ramirez / bbqtritip.com
+**Inspired by**: https://bbqtritip.com/recipes/santa-maria-tri-tip (fetched 2026-12-12). Luis Ramirez, bbqtritip.com; Californian Santa Maria tradition. The page treats this as the original method: a hard-seared, red-oak-smoked roast carved across the grain, seasoned with nothing but salt, pepper and granulated garlic.
+
+**Serves**: 6 · **Prep**: 40 min (30 min of it a salt rest at room temperature) · **Cook**: about 40 min · **Rest**: 10–15 min
+
+**Ingredients**
+- 1 whole tri tip roast, 2–3 lb (0.9–1.4 kg), untrimmed
+- 2 tablespoons coarse kosher salt
+- 1 tablespoon coarse-cracked black pepper
+- 1 tablespoon granulated garlic
+- Red oak wood or lump charcoal
+
+**Method**
+1. Mix the salt, pepper and granulated garlic. Season the tri tip generously on all sides and let it rest at room temperature 30 minutes.
+2. Build a hot fire with red oak coals or lump charcoal and set up two zones: direct heat for searing, indirect heat for finishing.
+3. Place the tri tip fat side down over direct heat and sear **6–8 minutes per side** until a deep brown crust forms. The page's note says not to move it and not to flip it early: if it sticks to the grate it is not ready to flip.
+4. Move it to the indirect zone, close the lid, and cook until the internal temperature reaches **125–130 °F**, about 20–30 minutes. It climbs to **130–135 °F**, medium-rare, as it rests.
+5. Remove from the grill, rest **10–15 minutes**, find the point where the grain changes direction, cut the roast in half there, and slice each half against its own grain.
+
+**Probe and endpoint**: probe in the thickest part; **pull at 125–130 °F (52–54 °C)**, resting up to 130–135 °F (54–57 °C) for medium-rare. The page's own warning: tri tip is lean and the gap between medium-rare and overcooked is about 10 °F, so pull 5–10 °F below the target.
+
+---
+
+## Temperature consensus
+
+| Tradition | Stated pull | Stated final |
+|-----------|-------------|--------------|
+| Danish indirect gas grill (Madens Verden) | 56 °C core | 58–60 °C after a 15 min rest |
+| US / Eastern-European oven method cooked on the grill (Immaculate Bites) | 57 °C | 58–62 °C |
+| German constant-turn grill (Chefkoch.de) | 54–57 °C core | 57–60 °C |
+| Californian Santa Maria (bbqtritip.com) | 125–130 °F / 52–54 °C | 130–135 °F / 54–57 °C |
+
+Four fetched sources agree on the shape of the cook and differ by a few degrees on the number.
+The two that sear first and finish indirect — the Californian original and the adapted oven method —
+pull lowest (52–54 °C and 57 °C), while the all-indirect Danish cook pulls at 56 °C and the
+constant-turn German method reads 54–57 °C at the core before a 2–4 minute foil rest. Every
+source expects a 3–5 °C climb during the rest, and none recommends going past 57 °C for
+medium-rare: the Californian page says outright that the whole lean roast is separated from
+overcooked by about 10 °F. Thickness is the reason the numbers scatter — the tapered end of the
+triangle reaches target long before the centre, so each source's figure is really a reading of the
+thickest part.

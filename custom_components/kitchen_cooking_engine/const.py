@@ -1,7 +1,30 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 12 Dec 2026
-Last Change: v0.11.0.5 - Five more unrated cuts read, worked and rated: pikeperch (a Turkish sudak oven
+Last Change: v0.11.0.9 - Five unrated cuts improved and rated: turkey breast (an American smoked-breast cook
+at 225 °F, pulled at 160 °F), whole turkey (a smoked bird pulled at 175 °F in the thigh and 160 °F in the
+breast, with a per-weight chart), whole duck (a two-stage smoke, 225 °F to 145 °F in the thigh then 300 °F to
+165 °F in the breast), pork loin roast (smoked at 225 °F, pulled at 135 °F) and lamb shoulder (six hours at
+250–275 °F, then a foil-pan braise at 300 °F to 200–205 °F). All five filled a smoker stub, and three of the
+five registered `smoker` in `methods:` where it had been missing.
+v0.11.0.8 - Five unrated cuts improved and rated: reindeer loin (a Finnish Culinari fillet guide
+filling the empty pan-sear leaf, and a Swedish Wild 125 °C oven record filling the oven leaf), venison leg
+(a British hot roast and a German low oven, both pulled at 58 °C, in the oven leaf, plus a Swaledale Balkan
+braise in the braise leaf), St. Louis ribs (grill and smoker leaves created with one fetched cook each),
+kangaroo fillet (a hot-BBQ Australian striploin at 57 °C filling the grill stub) and duck breast (a Danish
+sous-vide leaf at 58 °C for a method that had none).
+v0.11.0.7 - Five unrated cuts improved and rated: lamb neck fillet (a BBC slow-cooker record
+filling the empty leaf), ostrich fillet (a South African braai espetada filling the empty grill leaf, and a
+flag on two unsourced profile figures), venison shoulder (a German covered oven braise with the leaf's first
+core temperature, 80-85 °C), chicken wing (a Swedish oven record at 250 °C and 70-75 °C at the bone, the
+cut's first Group D source) and goat leg (a Greek whole-leg pressure-cooker record).
+v0.11.0.6 - Five unrated cuts improved and rated: mackerel (a Chinese plain-steam record for the
+steam leaf and a Spanish Atlantic caballa pan-sear record), chicken thigh bone-in (a second sous-vide source
+with the USDA 7-log time-for-temperature table), tri-tip (a Californian Santa Maria grill record, fourth
+source and first consensus section, plus anatomy written into the cut profile), tomahawk (a South African
+reverse-sear record, the cut's first Group C source) and ribeye steak (a Danish air-fryer record carrying a
+four-step core chart, the cut's first Group D source).
+v0.11.0.5 - Five more unrated cuts read, worked and rated: pikeperch (a Turkish sudak oven
 record, its first Group C source), flank steak (a Swedish grilled record and a flag on five unverified
 cookbook rows), and arctic char, swordfish and pork loin steak rated with their failed searches recorded.
 v0.11.0.4 - Five cut files improved from fetched sources, skipping the thirty newest: goat
@@ -133,7 +156,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "6e32691b91"
+PANEL_VERSION = "9ef1a11dd5"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

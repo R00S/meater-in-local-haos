@@ -47,9 +47,9 @@ doneness:
   max_f: 185
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: -1178
 cooking_methods_researched: 1 # Supported-method inventory reviewed 2026-10-24; all 17 listed methods have direct leaves. Simmer and poach confirmed; boil has recipe evidence with overlap; charcoal is a grill-fuel variant, not separately supported.
-quality_assessed: 2026-10-25
+quality_assessed: 2026-12-12
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
@@ -84,7 +84,7 @@ Kycklinglår med ben är överlåret med lårbenet kvar och skinnet intakt — e
 | Smoker | `chicken_thigh_bone_in-smoker.md` | ⚠️ Partial — 1 fetched source (US barbecue); 165 → 170–175 °F two-stage endpoint |
 | Slow cooker | `chicken_thigh_bone_in-slow_cooker.md` | ⚠️ Partial — 1 fetched source (Korean); no stated temperature |
 | Pressure cooker | `chicken_thigh_bone_in-pressure_cooker.md` | ⚠️ Partial — 1 fetched source (Korean); no stated temperature |
-| Sous vide | `chicken_thigh_bone_in-sous_vide.md` | ⚠️ Partial — 1 fetched source (US); 66–74 °C bath chart |
+| Sous vide | `chicken_thigh_bone_in-sous_vide.md` | ⚠️ Partial — 2 fetched US sources (both 74 °C / 165 °F bath; the second adds the USDA 7-log time-for-temperature table and a 2–3 h bone-in time) — **expanded 2026-12-12** |
 | Simmer | `chicken_thigh_bone_in-simmer.md` | ⚠️ Partial — 5 fetched recipes; one source states 165°F, others use time/tenderness |
 | Poach | `chicken_thigh_bone_in-poach.md` | ⚠️ Partial — 4 fetched recipe/technique pages; two directly specify bone-in thighs, two have cut-form limitations |
 | Steam | `chicken_thigh_bone_in-steam.md` | ⚠️ Partial — 2 direct bone-in sources; whole-bird and unspecified-bone leads excluded from count |
@@ -97,7 +97,9 @@ Kycklinglår med ben är överlåret med lårbenet kvar och skinnet intakt — e
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+-1178
+
+Rated 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3350 (poultry), threshold 4. Eight of the eighteen leaves meet the 4–6-source gate (air_fryer, braise, grill, oven_roast, pan_fry, poach, simmer, steam) and count as finished; the other ten count as unfinished stubs. Leaf recipe rows total 51, leaf culinary-group instances 30 across eighteen leaves, nine leaves carry a method description and thirteen carry a numeric temperature discussion. The cut file holds no recipes of its own, which is the largest single gap left: nothing in this file earns the 64s and group bonuses a cut-level recipe would. The reading is negative because the leaf count is large and most of it is sourced — the number is a measure of what is missing, and with eighteen leaves and four groups already covered on this cut, very little structural deduction remains. What does remain is depth: ten leaves below the gate, and only one non-US sous-vide source.
 
 - **Culinary Groups A/B/C/D all covered** across the method leaves — A: Chinese-American (pan_fry), Japanese (air_fryer), Indian (air_fryer, grill), Korean (braise, slow_cooker, pressure_cooker); B: American (pan_fry, grill, sous_vide, smoker), UK (air_fryer), French (braise), Greek (grill); C: Moroccan (air_fryer), Jamaican (braise, grill jerk), Senegalese (braise), North African (pan_fry, added 2026-10-25); D: Russian (pan_fry).
 - `## Cut profile` present with anatomical placement (femur, biceps femoris, myoglobin/collagen, subcutaneous fat).
@@ -112,7 +114,7 @@ Note on definitions: this file's `doneness` block gives `dark_meat_optimal` as t
 ### Improvement priorities
 
 1. Revisit the `boil` versus simmer/poach boundary as additional tradition-specific sources are collected; current enum inventory has been reviewed and `cooking_methods_researched` is set to 1.
-2. Raise the remaining twelve partial leaves to the 4–6-source gate. `pan_fry` needs one non-US source to both hit 4 sources and clear the −1 tradition-overlap point (a Group C stovetop pan-fry — a Japanese teriyaki thigh was checked 2026-10-25 and rejected: Sudachi's recipe is explicitly *boneless*, wrong cut form). `oven_bake` and `oven_broil` (3 each) need one more tradition. `smoker`, `slow_cooker`, `pressure_cooker`, `sous_vide`, `pan_sear`, `saute` (1 source each) and `poach`, `steam`, `boil` (2, 2, 1 clear) need 2–5 more sources each. `grill` was completed 2026-10-25 (Jamaican jerk, Group C) and is off this list.
+2. Raise the remaining twelve partial leaves to the 4–6-source gate. `pan_fry` needs one non-US source to both hit 4 sources and clear the −1 tradition-overlap point (a Group C stovetop pan-fry — a Japanese teriyaki thigh was checked 2026-10-25 and rejected: Sudachi's recipe is explicitly *boneless*, wrong cut form). `oven_bake` and `oven_broil` (3 each) need one more tradition. `smoker`, `slow_cooker`, `pressure_cooker`, `pan_sear`, `saute` (1 source each) and `poach`, `steam`, `boil` (2, 2, 1 clear) need 2–5 more sources each. `sous_vide` is at two after 2026-12-12 and needs a non-US source before the diversity gate can be met. `grill` was completed 2026-10-25 (Jamaican jerk, Group C) and is off this list.
 3. Resolve the endpoint divergence record: air_fryer sources span 165–195 °F and grill spans 160–165 °F; consider a method-specific temperature band for air_fryer once a 4–6-source collection exists.
 4. Re-fetch the Serious Eats cold-start skillet and air-fryer thigh pages (HTTP 403 on 2026-10-24) — they carry the only located US 175 °F pan-fry endpoint.
 

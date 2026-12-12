@@ -22,6 +22,38 @@ Slow cookern passar halsfilén bättre än nästan någon annan lammdetalj: den 
 
 ## Source recipes
 
-> ⚠️ **COLLECTION NOT YET STARTED** — No complete source recipes with full ingredient quantities have been verified for the slow cooker method.  
->  
-> **Priority**: Find slow cooker lamb neck fillet recipes with full ingredient quantities. British food blogs, Australian slow cooker sites, and Nordic cooking sites (ICA.se, koket.se) are likely sources.
+### 1. Slow cooker lamb stew — Justine Pattison / BBC Food
+**Inspired by**: https://www.bbc.co.uk/food/recipes/slow_cooker_lamb_stew_97436 (fetched 2026-12-12; published 2024-10-02). Justine Pattison, BBC Food; British home-cooking tradition. The ingredient line names the cut this leaf is about: "700g lamb neck fillet, cut into roughly 4cm/1½in chunks". Rated 4.8/5 from 15 ratings on the page.
+
+**Serves**: 5–6 · **Prep**: less than 30 min · **Cook**: over 2 hours (4½–5½ h on high, 6–8 h on low) · **Rest**: none
+
+**Ingredients**
+- 700 g lamb neck fillet, cut into roughly 4 cm chunks
+- 1 tbsp sunflower oil
+- 1 large onion, thinly sliced
+- 25 g plain flour
+- 400 ml hot lamb stock (made with 1 stock cube)
+- 2 tbsp tomato purée
+- 2 tbsp Worcestershire sauce
+- ½ tsp dried thyme, or 3–4 fresh thyme sprigs
+- 1 tsp dried mint
+- 3–4 large carrots, about 500 g, peeled and cut into 1 cm diagonal slices
+- 500 g new potatoes, halved or quartered to 3–4 cm pieces
+- 150 g frozen peas
+- Salt and freshly ground black pepper
+
+**Method**
+1. Season the lamb on all sides with salt and a lot of black pepper. Heat the oil in a large non-stick frying pan and fry the lamb 3–4 minutes over high heat until nicely browned, turning regularly; brown in batches if the pan is crowded.
+2. Move the lamb to the slow cooker pot with tongs, leaving the fat in the pan.
+3. Fry the onion in the same pan 2–3 minutes over high heat until starting to soften and brown. Tip it in with the lamb, sprinkle over the flour and toss well.
+4. Pour the stock over the lamb and onion, add the tomato purée, Worcestershire sauce and herbs, and stir. Stir in the carrots and potatoes.
+5. Cover and cook **on high 4½–5½ hours or on low 6–8 hours**, until the vegetables are tender.
+6. Remove the lid, stir in the peas, cover and cook 5 minutes more.
+
+**Probe and endpoint**: no probe step and **no internal temperature stated**. The endpoint is the slow-cooker time plus the vegetables being tender; the page gives no fork-tenderness or temperature test for the meat.
+
+---
+
+## Status
+
+**In-progress** — 1 fetched source. The 4–6-source threshold and the tradition-diversity gate are not met: this is a Group B (British) source, and Groups A, C and D are still missing from the leaf. No source states an internal temperature, so no numerical consensus can be written.

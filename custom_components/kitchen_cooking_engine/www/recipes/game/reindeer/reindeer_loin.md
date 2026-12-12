@@ -39,7 +39,7 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: unrated
+improvement_potential: 2927
 cooking_methods_researched: 1
 quality_assessed: 2026-04-27
 rest_time_min: 5
@@ -58,18 +58,20 @@ Renfilén är den möra, magra muskeln längs var sida av renens ryggrad — *lo
 
 ## Research files by cooking method
 
-- [Pan Sear](./reindeer_loin-pan_sear.md) — cross-references reindeer_steak-pan_sear.md (renfilé recipes); 2 Group D sources, Groups A/B/C needed
-- [Oven Roast](./reindeer_loin-oven_roast.md) — cross-references reindeer_roast-oven_roast.md; 1 Group D source, more needed
+- [Pan Sear](./reindeer_loin-pan_sear.md) — 1 source: Culinari / Inarin Luonnonporo (Finland, 90 °C oven with a 50–55 / 55–60 / 60–65 °C alarm, 10 min rest); Groups A, B, C needed
+- [Oven Roast](./reindeer_loin-oven_roast.md) — 1 source: Swedish Wild (Johannes Örnemark, 125 °C oven, out at 50 °C and rest to 52 °C); Groups A, B, C needed
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2927** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, two leaves at 8
+(none reaches the four-source gate), 2 leaf recipes 64, 2 leaf culinary-group bonuses 64, 2 leaf
+method descriptions 64, cut preferred temperatures 64, safe temperature 32, behaviour 96 (English
+only — the Swedish profile names two degrees but does not reason about them).
 
 ### Improvement priorities
 
-1. Oven roast leaf has only 1 source — add 3–5 more oven_roast reindeer loin sources from diverse traditions
-2. Pan sear leaf only Group D — add Group A, B, C sources to the pan sear leaf
-3. Missing Groups A, B, C — find recipes from South/East Asian, Western European/Australian, and African/Middle Eastern traditions
-4. Once 4+ sources per method: write temperature consensus analysis sections
+1. Both leaves hold one source — each needs three more before a `## Temperature consensus` can carry weight; the Group D pair (Finland 90 °C, Sweden 125 °C) is the only comparison available today
+2. Missing Groups A, B and C in both leaves — no Asian, Western European or African/Middle Eastern reindeer loin record has been fetched
+3. `reindeer_loin-pan_sear` and `reindeer_loin-oven_roast` were cross-references until 2026-12-12; their own records now exist and the cross-reference lines are gone, but the sibling `reindeer_steak` leaves still hold the older Köket.se material
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

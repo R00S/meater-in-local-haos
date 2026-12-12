@@ -70,14 +70,49 @@ Tryckkokaren är effektiv för getlår: trycket höjer kokpunkten så att bindv�
 
 ---
 
+### 2. Pressure cooker goat casserole with trahana — Akis Petretzikis
+**Inspired by**: https://akispetretzikis.com/en/recipe/pressure-cooker-goat-casserole-with-trahana (fetched 2026-12-12; published 2019-02-01). Akis Petretzikis, Greek chef; Greek tradition (Culinary Group B). This is a whole bone-in leg, the cut this leaf is about.
+
+**Serves**: 6–8 · **Prep**: 15 min · **Cook**: 50 min (40–45 min at pressure) · **Rest**: none stated
+
+**Ingredients**
+- 2 kg goat leg, bone-in
+- 3–4 tbsp olive oil
+- Salt, pepper
+- 2 onions, 2–3 garlic cloves
+- 3 sprigs rosemary, 1 bay leaf, 1 star anise, 2–3 whole cloves
+- 1 tbsp fresh oregano
+- 1.3 kg water
+- Juice of 2 lemons, 2 tbsp mustard
+- 500 g sweet trahana pasta, 2 tbsp butter, 50 g mizithra cheese, to serve
+- 1 lemon in slices, to serve
+
+**Method**
+1. Put the goat in a bowl with the olive oil, salt and pepper and rub it over the whole surface.
+2. Sauté in the pressure cooker 4–5 minutes until golden. Add the chopped onion and garlic.
+3. Tie the rosemary, bay, star anise and cloves in a cheesecloth and put it in the pot with the oregano, water, lemon juice, mustard, salt and pepper.
+4. Seal, lower the heat to medium and **cook at pressure 40–45 minutes**.
+5. Depressurise — release the valve at once, or turn the heat off and allow 5–10 minutes for the pressure to drop on its own.
+6. Lift out the goat, cover it so it stays warm and moist, and discard the cheesecloth.
+7. Cook the trahana in the sauce 4–5 minutes, then stir in the butter and grated mizithra.
+
+**Probe and endpoint**: no probe step and **no internal temperature stated**. The endpoint is 40–45 minutes at pressure on a 2 kg bone-in leg, and the page offers both an immediate and a natural release.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
 |-----------|------------------------|--------------------|
 | Caribbean (The Sophisticated Caveman, Instant Pot) | Not stated — 40 min high pressure, natural release | Not stated |
+| Greek (Akis Petretzikis) | Not stated — 40–45 min at pressure on a 2 kg bone-in leg; fast or natural release | Not stated |
 
-One fetched recipe establishes the method and it states no internal temperature. Nothing
-numeric can be concluded and none is invented. The sealed pot bounds the physics as with any
+Two fetched recipes establish the method, both on bone-in goat leg pieces (one cubed, one a whole
+leg) and both at 40–45 minutes under pressure — a striking agreement across two traditions that
+have no reason to copy each other. Neither states an internal temperature. The one procedural
+difference is the release: the Caribbean page insists on natural release, the Greek page allows
+an immediate release or 5–10 minutes of its own accord, so the leaf records both rather than
+choosing one. Nothing numeric can be concluded and none is invented. The sealed pot bounds the physics as with any
 pressure braise: the pieces finish at least at the liquid's elevated boiling point throughout,
 and the natural release deliberately avoids the shock of a quick release that would tighten
 the lean goat muscle.
@@ -96,4 +131,4 @@ of the muscle fibres the pressure just relaxed.
 
 Pressure cooking gives goat-leg pieces braised tenderness in under an hour, with a seared curry sauce built in the same pot. It is a strong structural match for the cut's connective tissue and the clear weeknight form of Caribbean curry goat. One source supports the method; no temperature evidence exists yet.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** One fetched Group C recipe documents pressure-cooking cubed bone-in goat; the 4–6-source threshold and tradition-diversity gate are not met and no source states an internal temperature. Method discovered 2026-10-24 and registered in `cooking_data.py`.
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Two fetched recipes document pressure-cooking bone-in goat leg — a Caribbean cubed-goat curry (Group C) and a Greek whole leg (Group B, added 2026-12-12). Both give 40–45 minutes at pressure and neither states an internal temperature. The 4–6-source threshold is not met. Method discovered 2026-10-24 and registered in `cooking_data.py`.

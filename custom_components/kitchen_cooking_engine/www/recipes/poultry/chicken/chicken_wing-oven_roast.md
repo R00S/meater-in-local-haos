@@ -80,16 +80,49 @@ Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mä
 
 ---
 
+### 2. Kycklingvingar i ugn — Henrik Mattsson / Receptfavoriter
+**Inspired by**: https://receptfavoriter.se/recept/kycklingvingar-i-ugn (fetched 2026-12-12; published 2020-11-23). Henrik Mattsson, Receptfavoriter; Swedish home-kitchen tradition (Culinary Group D). The author is a food writer and cook with a degree in meal science from Grythyttan and states that every recipe on the site is cooked, written and photographed by him.
+
+**Serves**: 4 · **Prep**: 10 min · **Cook**: about 20 min · **Rest**: none stated
+
+**Ingredients**
+- 1 kg chicken wings
+- 1 tbsp rapeseed oil or other cooking oil
+- 1 tbsp ketjap manis
+- 1 tbsp Chinese soy
+- 1 tbsp sweet chilli sauce
+- 1 tsp sambal oelek
+- 1 tsp tomato purée
+- 1 tsp rice vinegar
+- 1 tsp honey
+- 1 clove garlic, pressed
+- 1 tsp salt
+
+**Method**
+1. Thaw frozen wings overnight, covered, in the refrigerator and pour off the thaw water.
+2. Set the oven to **250 °C** conventional.
+3. Lay the wings on an oven rack with a foil-lined tray underneath, so the marinade drips onto the foil and the wings cook evenly all round; an oven dish works too.
+4. Mix the marinade and brush half of it over the wings.
+5. Roast in the middle of the oven **about 20 minutes**, taking them out at half time to brush on the rest of the marinade.
+6. If they colour too fast, lower the heat, move them down and put a tray on the shelf above.
+7. **Check the temperature at the bone: 70–75 °C internal.**
+8. Serve with the suggested sides.
+
+**Probe and endpoint**: a thermometer pushed in **at the bone** should read **70–75 °C**. Note the divergence from the cut's registry: the cut sets 74 °C as the safe line and this source's band starts a degree below it, so it is published as a divergence rather than adopted.
+
+---
+
 ## Temperature summary
 
 | Source | Country / tradition | Oven temp | Time | Internal target |
 |--------|---------------------|-----------|------|----------------|
 | Taste of Home | USA (Culinary Group B) | 425°F (220°C) | 50–60 min | ~165°F (74°C) implied |
+| Receptfavoriter | Sweden (Culinary Group D) | 250 °C | about 20 min | 70–75 °C at the bone |
 
-**Consensus** (1 source only — insufficient for full analysis):
-- 425 °F (220 °C) is the widely agreed benchmark for crispy oven wings.
-- Baking powder is the key ingredient across all crispy-wing oven methods.
-- Doneness criterion: juices run clear and skin is golden brown.
+**Consensus** (2 sources — still short of the 4–6 gate):
+- The two sources sit at opposite ends of the oven range: 220 °C for 50–60 min against 250 °C for about 20 min. The Swedish page leans on a rack and a high oven, the American one on baking powder and a long bake; both end with dry, browned skin.
+- Only the Swedish source publishes a measured endpoint, and its 70–75 °C band at the bone starts below the cut's 74 °C safe line while finishing above it.
+- Doneness criterion shared by both: golden brown skin, clear juices.
 
 **MEATER settings**:
 - Set alert at **160 °F (71 °C)** to allow carryover rest to reach 165 °F
@@ -99,9 +132,8 @@ Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mä
 
 ## Status
 
-**In-progress** — 1 source collected. Minimum 4 sources required before analysis phase. Groups A, C, D not yet represented.
+**In-progress** — 2 sources collected. Minimum 4 required before the analysis phase. Group D is now represented by the Swedish source (added 2026-12-12); Groups A and C are still missing.
 
 Confirmed missing:
 - Group A (Thai, Korean, Japanese, Chinese, etc.) — omnivorescookbook.com, beyondkimchee.com, maangchi.com, hot-thai-kitchen.com all 404/403 for wing-specific oven recipes (probed 2026-04-27)
 - Group C (African, Arabic, etc.) — africanbites.com/oven-baked-chicken-wings/ returned 403 (probed 2026-04-27)
-- Group D (Nordic, Baltic, Slavic) — cookinpolish.com, ica.se, receptai.lt, natashaskitchen.com all 404/403 for oven wing recipes (probed 2026-04-27)

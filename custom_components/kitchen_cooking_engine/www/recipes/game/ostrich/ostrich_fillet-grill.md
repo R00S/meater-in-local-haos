@@ -12,6 +12,31 @@ Tillagningstid: 2–3 minuter per sida för 2–4 cm tjocka sektioner. Dra vid 5
 
 ## Source recipes
 
-> ⚠️ **COLLECTION NOT YET STARTED** — No complete source recipes with full ingredient quantities have been verified for the grill method.  
->  
-> **Priority**: Find grill-specific ostrich fillet recipes from South African braai culture, Australian game grilling, or European BBQ media with full ingredient quantities and a verifiable URL.
+### 1. Ostrich braaied espetada (meat kebabs) — Food & Home Magazine
+**Inspired by**: https://www.foodandhome.co.za/recipes/ostrich-braaied-espetada-meat-kebabs (fetched 2026-12-12; published 2024-03-02). Food & Home Entertaining staff, Food & Home Magazine; South African braai tradition (Culinary Group C).
+
+**Serves**: 4–5 · **Prep**: not stated · **Cook**: 10–15 min once the fire is ready · **Rest**: none stated
+
+**Ingredients**
+- 2.5 ml (½ tsp) coarse salt
+- 4 garlic cloves, peeled and roughly chopped
+- 10 fresh bay leaves, roughly torn
+- 5 ml (1 tsp) coconut oil
+- 1 kg ostrich fillet, cut into 4 cm × 4 cm cubes
+- 4–5 bay leaf branches, tips sharpened, as skewers
+- Lemon wedges, to serve
+
+**Method**
+1. Mix the coarse salt, garlic and torn bay leaves into a marinade. Rub the coconut oil over the ostrich cubes, spear them onto the bay-leaf skewers, then coat them in the marinade.
+2. Place the skewers over a **medium-heat braai** and cook **10–15 minutes**, turning halfway, until golden brown and **medium**.
+3. Shake off excess salt and serve with a lemon wedge.
+
+**Probe and endpoint**: no probe step and **no internal temperature stated**. "Medium" is the only doneness word, and the page gives time on the fire as the endpoint.
+
+> **Note on this leaf's profile.** The `## Cut profile` above states a 230–260 °C grate temperature and a 57–60 °C pull. Neither figure comes from a source in this leaf; they are carried over from earlier work and still need a fetched page behind them. The braai source here asks for medium heat, which is low for a lean fillet and closer to what the profile warns against.
+
+---
+
+## Status
+
+**In-progress** — 1 fetched source (Group C, South African). The 4–6-source threshold and the tradition-diversity gate are not met, no source states an internal temperature, and two of the profile's figures are unsourced.

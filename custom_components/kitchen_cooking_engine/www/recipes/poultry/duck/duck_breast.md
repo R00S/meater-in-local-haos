@@ -41,7 +41,7 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 2454
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 5
@@ -62,16 +62,22 @@ Ankbröst är ett mörkt, rikt snitt med ett tjockt fettlager under det ristade 
 
 ## Research files by cooking method
 
-- [Oven Roast](./duck_breast-oven_roast.md)
-- [Pan Sear](./duck_breast-pan_sear.md)
+- [Oven Roast](./duck_breast-oven_roast.md) — 3 records (Group B, an adapted whole-duck BBC cook, Group A Xiachufang)
+- [Pan Sear](./duck_breast-pan_sear.md) — 3 records (Group B BBC twice), and one of them is a general-technique synthesis rather than a fetched page
+- [Sous Vide](./duck_breast-sous_vide.md) — 1 source: Per Asmussen / GastroFun.dk (Danish, 58 °C bath for 2 h, 3 min skin + 1 min flesh in a smoking-hot pan)
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2454** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3350 for poultry): cut file 128, four leaves at
+8 (oven_roast, pan_sear, smoker, sous_vide — none reaches the four-source gate), 7 leaf recipes 224,
+4 leaf culinary-group bonuses 128, 3 leaf method descriptions 96, 3 leaf temperature discussions 96,
+cut preferred temperatures 64, safe temperature 32, behaviour 96 (English only).
 
 ### Improvement priorities
 
-1. Groups C and D missing — add sources from Moroccan/Middle Eastern or Scandinavian/Eastern European duck breast preparations
-2. Create `duck_breast-sous_vide.md` — method in list, leaf pending; sous vide duck breast is widely covered on seriouseats.com (when accessible)
+1. `duck_breast-sous_vide` was created on 2026-12-12 with one Danish source — the bath bands in it (54 / 58 / up to 62 °C) need a second and third page before a consensus is worth writing
+2. `duck_breast-smoker` is still a stub with no source
+3. `duck_breast-pan_sear` record 2 is credited to "general knowledge synthesis", which the source integrity rule does not accept; it is left in place and labelled rather than deleted, and no rating row above counts it as a Group B source
+4. Groups A and C are missing across the whole cut
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

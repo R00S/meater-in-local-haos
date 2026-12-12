@@ -48,9 +48,9 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: 2983
 cooking_methods_researched: 1
-quality_assessed: 2026-04-27
+quality_assessed: 2026-12-12
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
@@ -69,11 +69,15 @@ Lammhalsfilé är den urbenade, rensade muskeln från lammets hals, en lång och
 
 - [Braise](./lamb_neck_filet-braise.md) — 1 source collected (Group B South African/French-inspired; Groups A, C, D needed)
 - [Pan Sear](./lamb_neck_filet-pan_sear.md) — stub; pan sear recipes not yet sourced
-- [Slow Cooker](./lamb_neck_filet-slow_cooker.md) — stub; slow cooker recipes not yet sourced
+- [Slow Cooker](./lamb_neck_filet-slow_cooker.md) — 1 fetched source (BBC Food, British: 700 g neck fillet chunks, 4½–5½ h high or 6–8 h low, no stated temperature) — **filled 2026-12-12**
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2983
+
+Rated 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. None of the three leaves meets the 4–6-source gate: `braise` holds one source, `slow_cooker` one after this pass, `pan_sear` none. Leaf recipe rows total 2, leaf culinary-group instances 2, and no leaf carries a method description or a temperature discussion. The cut file holds no recipes of its own. The reading is the highest of this batch because almost every 32- and 96-point row is still open on a three-leaf cut, and the two empty leaves are the cheapest work left in the file.
+
+**Open doubt.** The `braise` leaf's status line files its South African/French-inspired source as Culinary Group B. South Africa is not a Group B territory under the project's table — it belongs to Group C — so that group assignment needs checking against the leaf before it is counted again.
 
 ### Improvement priorities
 

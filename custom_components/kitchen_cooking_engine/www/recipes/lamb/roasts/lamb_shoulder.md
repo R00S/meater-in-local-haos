@@ -14,6 +14,7 @@ methods:
 - braise
 - oven_roast
 - slow_cooker
+- smoker
 doneness:
 - name: pulled
   target_c: 93
@@ -24,7 +25,7 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 2927
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 15
@@ -43,15 +44,22 @@ Lammbog är lammets framdel — en av de fetaste och mest smakrika detaljerna, m
 
 ## Research files by cooking method
 
-- [Oven Roast](./lamb_shoulder-oven_roast.md)
+- [Oven Roast](./lamb_shoulder-oven_roast.md) — 3 records, no tradition labels and a temperature summary
+- [Smoker](./lamb_shoulder-smoker.md) — 1 source: Smoked BBQ Source (250–275 °F to 165–170 °F, foil-pan braise at 300 °F to 200–205 °F, rest at least 1 h). `smoker` is now registered in `methods:`
+- Braise and slow cooker — **declared in `methods:` with no leaf files**
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2927** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, two leaves at
+8 (neither reaches the four-source gate), 4 leaf recipes 128, 1 leaf culinary-group bonus 32 (B), 2
+leaf method descriptions 64, 2 leaf temperature sections 64, cut preferred temperatures 64, safe
+temperature 32, no behaviour row (neither profile reasons across two temperatures).
 
 ### Improvement priorities
 
-1. Cooking methods not researched
-2. Missing `lamb_shoulder-braise.md`, `lamb_shoulder-slow_cooker.md`
-3. Groups A, D missing
+1. `braise` and `slow_cooker` are declared in `methods:` and have no leaves — two files owed before the structure is complete
+2. `lamb_shoulder-smoker` was a stub outside `methods:` until 2026-12-12; it is now registered and holds one source, and needs three more
+3. Groups A and D are missing; a Turkish or Levantine spit-roast shoulder is the obvious Group C/A target for a future pass
+4. The oven leaf's three records carry no `Culinary Group` labels
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -40,9 +40,9 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: unrated
+improvement_potential: 2887
 cooking_methods_researched: 1
-quality_assessed: 2026-04-27
+quality_assessed: 2026-12-12
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
@@ -62,12 +62,16 @@ Köttet är djupt rött med litet fettinnehåll (under 2 %), högt järninnehål
 ## Research files by cooking method
 
 - [Braise](./ostrich_fillet-braise.md) — 1 source collected (Group D; Groups A, B, C still needed)
-- [Grill](./ostrich_fillet-grill.md) — stub; proper sourced recipes not yet found
+- [Grill](./ostrich_fillet-grill.md) — 1 fetched source (Food & Home Magazine, South African braai espetada: 1 kg fillet in 4 cm cubes on bay-leaf skewers, medium heat, 10–15 min, "medium", no stated temperature) — **filled 2026-12-12**
 - [Pan Sear](./ostrich_fillet-pan_sear.md) — stub; proper sourced recipes not yet found
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2887
+
+Rated 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. No leaf meets the 4–6-source gate: `braise` and `grill` hold one source each, `pan_sear` none. Leaf recipe rows total 2, leaf culinary-group instances 2, no leaf carries a method description or a temperature discussion, and the cut file holds no recipes of its own. Two languages of behaviour text are the only large rows the cut already earns. The reading is high because the file is thin almost everywhere, and the two quick-cook leaves are still empty.
+
+**Named for the next pass.** The `grill` leaf's profile quotes a 230–260 °C grate temperature and a 57–60 °C pull that no fetched page in that leaf supports. Those figures need either a source or removal before the leaf is rated again.
 
 ### Improvement priorities
 

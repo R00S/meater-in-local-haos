@@ -26,8 +26,11 @@ answer to the fish's fragility: the parcel traps the aromatics against the flesh
 cooks it in 25 minutes without any risk of sticking or breaking. The fetched source then gives
 the parcel a final grill or pan-heat blast to char the leaves — a two-stage steam-then-char
 structure typical of pepes. Indian mackerel (ikan kembung) is the canonical fish for this
-preparation; the high fat content keeps the steamed flesh succulent, and no source states an
-internal temperature.
+preparation; the high fat content keeps the steamed flesh succulent. A second fetched source,
+a Chinese home-kitchen recipe, steams the fish plainly over boiling water with ginger, salt and
+scallion and finishes it with hot oil instead of a charred leaf — so the leaf now holds two
+different steamed-mackerel structures, the spiced parcel and the plain plate. Neither source
+states an internal temperature.
 
 ## Styckesprofil
 
@@ -73,15 +76,42 @@ internal temperature.
 
 ---
 
+### 2. 清蒸马鲛鱼 (Plain-steamed mackerel) — 舟大富海鲜 / 下厨房
+**Inspired by**: https://m.xiachufang.com/recipe/103923973 (fetched 2026-12-12). 舟大富海鲜, 下厨房 (Xiachufang, recipe published 2019-07-11); Chinese home-kitchen tradition. **Species note**: the recipe is written for 马鲛鱼, Spanish mackerel (*Scomberomorus*), not Atlantic mackerel (*Scomber scombrus*). The page's own introduction says the fish's fat and tender flesh suit steaming and that steaming keeps its aroma and nutrients in the fish.
+
+**Serves**: not stated · **Prep**: not stated · **Cook**: 12 min steaming · **Rest**: not stated
+
+**Ingredients**
+- 200 g 马鲛鱼 (mackerel, cut into pieces)
+- 5–6 slices ginger
+- Salt, to taste
+- Shredded scallion, to taste
+- 蒸鱼豉油 (steamed-fish soy sauce), to finish
+- Hot oil, to finish
+
+**Method**
+1. Wash the fish pieces and drain them well. Rub salt evenly over both sides and lay ginger slices on the bottom of the plate.
+2. Bring the water in the steamer to a boil, then put the fish in.
+3. Cover and **steam 12 minutes**, then take the plate out.
+4. Pour off the water that collected on the plate — the page's tip says this removes the fishy smell. Scatter shredded scallion and ginger, pour a ring of steamed-fish soy sauce around the fish, and finish by pouring hot oil over the aromatics: the page's second tip says the oil must hit the scallion and ginger, because that is what releases their aroma.
+
+**Probe and endpoint**: no probe step. **No internal temperature stated** — 12 minutes from boiling water is the only endpoint, for a 200 g portion.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
 |-----------|------------------------|--------------------|
 | Indonesian / Sundanese (Cook Me Indonesian, pepes kembung) | Not stated — 25 min steam, charred leaf finish | Not stated |
+| Chinese (下厨房, 清蒸马鲛鱼) | Not stated — 12 min steam from boiling water, 200 g portion | Not stated |
 
-One fetched recipe establishes the method, and it states no internal temperature: the endpoint
-is time in the steamer plus the visual of a brittle, browned leaf parcel. Nothing numeric can
-be concluded and nothing is inferred. The physics bounds the outcome anyway — the fish cannot
+Two fetched recipes establish the method, and neither states an internal temperature: the
+endpoints are time in the steamer plus, in the Indonesian form, the visual of a brittle,
+browned leaf parcel. The two times differ for a reason the pages make clear: the pepes parcels
+are whole spice-stuffed fish steamed 25 minutes and then charred, while the Chinese plate is a
+200 g portion of fish pieces steamed 12 minutes and dressed. Nothing numeric can be concluded
+and nothing is inferred. The physics bounds the outcome anyway — the fish cannot
 exceed the steamer's ~100 °C atmosphere — and pepes practice treats the parcel as done when
 its leaves char, by which point the fish within is fully cooked and still moist in its own
 spiced juices.
@@ -96,6 +126,6 @@ two-stage finish recovers some of the aroma that plain steaming lacks.
 
 ## Summary
 
-Steaming spiced whole mackerel in banana leaves keeps the fragile fish intact and moist while the parcel concentrates the aromatics. The Indonesian pepes form adds a final leaf-char for smoky aroma, making it the mildest yet most aromatic method in this collection. One source supports the method; temperature claims must wait for sources that measure.
+Steaming spiced whole mackerel in banana leaves keeps the fragile fish intact and moist while the parcel concentrates the aromatics. The Indonesian pepes form adds a final leaf-char for smoky aroma, making it the mildest yet most aromatic method in this collection. Two Group A traditions (Indonesian pepes and Chinese plain steam) support the method with different structures; temperature claims must wait for a source that measures.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** One fetched Group A recipe documents steaming whole spiced mackerel (with a secondary grill finish, as published); the 4–6-source threshold and tradition-diversity gate are not met and no source states an internal temperature. Method discovered 2026-10-24 and registered in `cooking_data.py`.
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Two fetched Group A recipes document steaming mackerel: an Indonesian spiced banana-leaf parcel with a grill finish, and a Chinese plain steam with a hot-oil dressing (Spanish mackerel, species noted in the row). The 4–6-source threshold is not met and no source states an internal temperature. Method discovered 2026-10-24 and registered in `cooking_data.py`; second source added 2026-12-12.

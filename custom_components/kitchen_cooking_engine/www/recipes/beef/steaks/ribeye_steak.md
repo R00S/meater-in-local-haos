@@ -60,9 +60,9 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: 1695
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
-quality_assessed: 2026-04-27
+quality_assessed: 2026-12-12
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
@@ -81,7 +81,7 @@ Entrecôte är den svenska beteckningen på ribeye: en detalj från revbensparti
 
 ## Research files by cooking method
 
-- [Air Fryer](./ribeye_steak-air_fryer.md)
+- [Air Fryer](./ribeye_steak-air_fryer.md) — 4 sources after 2026-12-12 (AT, UK, IT, DK), with a temperature consensus section
 - [Charcoal Grill](./ribeye_steak-charcoal_grill.md)
 - [Grill](./ribeye_steak-grill.md)
 - [Oven Roast](./ribeye_steak-oven_roast.md)
@@ -90,11 +90,14 @@ Entrecôte är den svenska beteckningen på ribeye: en detalj från revbensparti
 - [Sous Vide](./ribeye_steak-sous_vide.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+1695
+
+Rated 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. Three of the seven leaves meet the 4–6-source gate (`air_fryer` and `grill` at four, `pan_sear` at five) and count as finished; `charcoal_grill`, `oven_roast`, `pan_fry` and `sous_vide` hold three each and count as unfinished. Leaf recipe rows total 25, leaf culinary-group instances 10 (A in `grill`, B in six leaves, D in three), one leaf carries a method description and two carry a numeric temperature discussion. The cut file holds no recipes of its own. Culinary Group C is still missing from the whole cut, which is why the file's own priorities name it; the reading sits lower than its sibling steaks because more of its leaves already hold four or five sources.
 
 ### Improvement priorities
 
-1. Cooking methods not researched
+1. Cooking methods not researched — the seven registered methods all have leaves; the inventory has not been re-surveyed since 2026-04-27
 2. Group C tradition missing — add a Moroccan, Turkish, Lebanese, or other Group C ribeye/beef steak recipe
+3. `charcoal_grill`, `oven_roast`, `pan_fry` and `sous_vide` hold three sources each and need one more to reach the 4–6-source gate; `grill` holds four and `pan_sear` five
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

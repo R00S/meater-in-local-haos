@@ -103,3 +103,43 @@ Airfryern är en liten konvektionsugn, och för entrecôte innebär det torr, ci
 6. While meat rests, whisk lemon juice, mustard, honey, salt, and olive oil into a smooth sauce.
 7. Slice; plate and drizzle with mustard-honey sauce. Serve hot or at room temperature.
 *Final resting temperature: 50–55 °C (122–131 °F).*
+
+---
+
+### 4. Ribeye in the Air Fryer — Morten Jensen / Airfryerkogebogen.dk
+**Inspired by**: https://airfryerkogebogen.dk/en/ribeye-in-the-air-fryer (fetched 2026-12-12). Morten Jensen, Airfryerkogebogen.dk (published 2026-06-02); Danish air-fryer cookbook author. The page offers an optional olive oil, balsamic, Dijon, honey and garlic marinade and states the cook plainly for two steaks of about 200 g.
+
+**Serves**: 2 · **Prep**: 35 min (20–30 min of it tempering, plus preheat) · **Cook**: 10 min · **Rest**: 5 min
+
+**Ingredients**
+- 2 ribeye steaks, about 200 g each
+- Salt and pepper, or the optional marinade
+- Oil for the basket
+
+**Method**
+1. Take the steaks out 20–30 minutes before cooking so they come up towards room temperature.
+2. Preheat the air fryer to **200 °C**.
+3. Air fry at **200 °C for about 10–12 minutes** for medium, or adjust the time to the doneness wanted, turning the steak halfway through.
+4. Check the core temperature a couple of minutes before the time is up.
+5. Rest about **5 minutes** before serving, and slice against the grain.
+
+**Probe and endpoint**: **core temperature, measured before resting — 52 °C rare, 55 °C medium-rare, 58–60 °C medium, 68–70 °C well done**. The page's own note is that thickness matters more than weight and that a kitchen thermometer is the precise way to read it.
+
+---
+
+## Temperature consensus
+
+| Tradition | Air-fryer setting | Stated endpoint |
+|-----------|-------------------|-----------------|
+| Austrian (ichkoche.at, Schopfsteak) | 190 °C, 10 min, turned once | 52–54 °C pull, 54–57 °C after rest |
+| British (BBC Good Food) | 200 °C, 6 min plus 2–4 min | 50 °C rare, 60 °C medium, 70 °C well done |
+| Italian (GialloZafferano) | 200 °C, then 180 °C for a roast | 48–50 °C rare, 54–55 °C medium-rare |
+| Danish (Airfryerkogebogen.dk) | 200 °C, 10–12 min, turned halfway | 52 °C rare, 55 °C medium-rare, 58–60 °C medium, 68–70 °C well done |
+
+Four fetched sources, four culinary groups, the same setting within 10 °C: 190–200 °C for 8–12
+minutes in total. The measured endpoints scatter across a 48–70 °C band because each source
+lists a whole doneness scale rather than a recommendation, and the Italian page is the only one
+measuring a roast rather than a single steak. On medium-rare they are closer than the tables
+suggest — 52–55 °C before resting, with 2–3 °C of carryover in the hot basket — and no source
+pulls above 58 °C for that doneness. The Danish page is the only one of the four that publishes a
+four-step core chart and says to read it before resting rather than during.

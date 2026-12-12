@@ -11,6 +11,32 @@ Hel ugnsstekt hjortbog — med ben eller urbenad och ihoprullad — förekommer,
 
 ## Source recipes
 
-> ⚠️ **COLLECTION NOT YET STARTED** — No complete source recipes with full ingredient quantities have been verified for the oven roast method.  
->  
-> **Priority**: Find venison shoulder oven roast recipes with full ingredient quantities. German sources (Chefkoch.de) or British game cookery books/websites are likely starting points.
+### 1. Rehbraten: geschmorte Rehschulter aus dem Bräter — Grillfürst Magazin
+**Inspired by**: https://www.grillfuerst.de/magazin/bbq-guides/rehbraten-rezept (fetched 2026-12-12; updated 2026-10-07). Grillfürst Magazin; German tradition (Culinary Group B). The page calls the shoulder *Rehblatt* at the hunter's, 1.2–1.8 kg bone-in with a lot of connective tissue that becomes gelatine after hours in the oven.
+
+**Serves**: 4 · **Prep**: 30 min · **Cook**: 2–2.5 h covered in the oven · **Rest**: 15 min
+
+**Ingredients**
+- 1.5 kg venison shoulder, bone-in
+- 100 g streaky bacon, for larding
+- 2 onions, 2 carrots, 200 g celeriac, 1 leek
+- 500 ml dry red wine, 500 ml game stock
+- 2 tbsp clarified butter, 1 tbsp tomato purée
+- 8 juniper berries, 5 allspice berries, 2 bay leaves
+- 3 tbsp lingonberries, 150 ml cream, salt, pepper
+
+**Method**
+1. Pat the shoulder dry, lard the lean places with bacon, season with salt and pepper.
+2. Heat clarified butter in a roasting pan and brown the meat all round 3–4 minutes until dark brown; lift it out.
+3. Roast the vegetables in the fat, add the tomato purée and roast it with them.
+4. Deglaze with 300 ml of the red wine and let it reduce; repeat twice. Add the rest of the wine, the game stock and the spices.
+5. Put the roast back in, lid on, and braise **2–2.5 hours at 150 °C**, turning once halfway.
+6. **Measure the core temperature: 80–85 °C**, then rest 15 minutes. Strain and reduce the sauce, stir in the lingonberries and cream.
+
+**Probe and endpoint**: probe in the thickest part away from the bone; **core 80–85 °C**, at which point the meat falls from the bone with a fork. The page separates this from the pink service of leg and back at **58–60 °C**, and says the shoulder stays tough at that figure — the connective tissue needs the hours above it.
+
+---
+
+## Status
+
+**In-progress** — 1 fetched source (Group B, German). It is a covered oven braise rather than a dry roast, which matches the pot-roast variant this leaf's profile describes. The 4–6-source threshold and the tradition-diversity gate are not met; Groups A and C are missing. The 80–85 °C core is the leaf's first sourced endpoint.

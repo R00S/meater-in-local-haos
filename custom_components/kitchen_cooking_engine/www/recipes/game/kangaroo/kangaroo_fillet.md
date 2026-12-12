@@ -39,7 +39,7 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: unrated
+improvement_potential: 2831
 cooking_methods_researched: 1
 quality_assessed: 2026-04-27
 rest_time_min: 5
@@ -58,18 +58,20 @@ Kängurufilé är ryggmuskeln längs var sida av ryggraden och det mest uppskatt
 
 ## Research files by cooking method
 
-- [Pan Sear](./kangaroo_fillet-pan_sear.md) — 2 sources collected (Groups B and D; Groups A and C needed)
-- [Grill](./kangaroo_fillet-grill.md) — stub; uses same recipes as pan_sear (both methods documented at kangaroowings.au source)
+- [Pan Sear](./kangaroo_fillet-pan_sear.md) — 2 sources (German Chefkoch, Group D; Australian kangaroowings.au, Group B); Groups A and C needed
+- [Grill](./kangaroo_fillet-grill.md) — 1 source: Australian Meats / Paroo striploin (hot BBQ, 4–7 min a side, 57 °C, rest 5 min); the stub is gone and the leaf now has a temperature discussion
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2831** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, two leaves at
+8 (neither reaches the four-source gate), 3 leaf recipes 96, 3 leaf culinary-group bonuses 96, 2 leaf
+method descriptions 64, 1 leaf temperature discussion 32, cut preferred temperatures 64, safe
+temperature 32, behaviour 96 (English only).
 
 ### Improvement priorities
 
-1. No per-method temperature consensus — add 2–4 more source recipes to pan_sear leaf then write analysis sections
-2. Grill leaf not yet full — create proper grill leaf with 4–6 sourced grill recipes
-3. Pan sear leaf incomplete — add 2–4 more sources from Groups A and C
-4. Missing Groups A and C — find South/SE Asian and Middle Eastern/African kangaroo recipes
+1. Both leaves are one and two sources from the gate; the grill leaf's single source pulls at 57 °C while the cut file's table says 52–54 °C, and the leaf records both figures rather than picking one silently
+2. Missing Groups A and C in both leaves — no South/SE Asian or Middle Eastern/African kangaroo record has been fetched
+3. `kangaroo_fillet-pan_sear` record 1 dates from the Chefkoch archive and carries an inferred pull temperature that its page does not print; it is labelled as inference in the leaf
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

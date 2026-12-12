@@ -105,3 +105,47 @@ Ugnsstekning av tomahawk är omvänd searing i sin renaste form: låg ugn först
 6. Temperature rises to 55–60 °C (131–140 °F) during rest.
 7. Serve with bone upright.
 *Final resting temperature: 55–60 °C (131–140 °F).*
+
+---
+
+### 4. Reverse-seared tomahawk steak with fresh pico de gallo salsa — Mpho Nkomo / Woolworths TASTE
+**Inspired by**: https://taste.co.za/recipes/reverse-seared-tomahawk-steak-with-fresh-pico-de-gallo-salsa (fetched 2026-12-12). Mpho Nkomo, Woolworths TASTE (published 2025-03-10); South African tradition — the page gives the oven and the indirect *braai* as interchangeable low-heat stages. The author is the founder of Something Smoked roadhouse BBQ.
+
+**Serves**: 4 · **Prep**: 20 min plus 2 hours' chilling · **Cook**: 1 h 15 min · **Rest**: 10 min
+
+**Ingredients**
+- 1 tomahawk steak, 1.2–1.5 kg
+- 1 tbsp olive oil
+- 1 tbsp coarse salt
+- 2 tsp freshly ground black pepper
+- 2 tsp smoked paprika
+- 2 tsp garlic powder
+- Pico de gallo: 3 ripe tomatoes (seeded, finely diced), 1 small red onion (finely diced), 1 fresh chilli (seeded, chopped), 30 g fresh coriander, juice of 1 lime, sea salt and black pepper
+
+**Method**
+1. Trim some of the fat, pat the meat dry, rub with the olive oil, then season the meat and fat generously with the salt, pepper, smoked paprika and garlic powder. Chill 2 hours.
+2. Preheat the oven, or an indirect braai setup, to **120 °C**. Put the steak over indirect heat and roast **45–60 minutes**, until the internal temperature reaches **50–52 °C** for medium-rare.
+3. Heat a heavy pan or cast-iron griddle until smoking hot and sear the tomahawk **2 minutes per side** until a deep crust forms, searing the edges too — or, on a braai, move the steak over the flames.
+4. Rest **10 minutes**, then slice against the grain and serve with the pico de gallo.
+
+**Probe and endpoint**: probe in the centre, clear of the bone; **pull from the low heat at 50–52 °C (122–126 °F)** for medium-rare, with the sear and the 10-minute rest completing the cook. No final serving temperature is printed.
+
+---
+
+## Temperature consensus
+
+| Tradition | Oven or low-heat stage | Stated pull | Stated final |
+|-----------|------------------------|-------------|--------------|
+| German reverse cook (Chefkoch.de) | 90 °C, 90 min, turned once | 52–55 °C | 54–58 °C |
+| Australian reverse sear (RecipeTin Eats) | 140 °C / 120 °C fan, 40–45 min | 50 °C, sear to 55 °C | 57 °C after rest |
+| Italian grill with warm rest (GialloZafferano) | grilled, then 10 min covered | 53 °C | 55–60 °C |
+| South African reverse sear (Woolworths TASTE) | 120 °C oven or indirect braai, 45–60 min | 50–52 °C | not printed |
+
+All four fetched sources converge on the same two-stage logic and on a pull in the low 50s:
+50–55 °C out of the first stage, then a hard sear and a rest that add the remaining degrees to
+55–60 °C. The first-stage temperature is not what they agree on — it ranges from 90 °C to
+140 °C — because for a steak this thick the interior is driven by time at a low ambient
+temperature rather than by a single setting; the German page simply holds it longer at the lowest
+setting. Nothing in the four supports holding past 60 °C for medium-rare, and only the German
+page gives a time without a probe figure as its primary endpoint, which is why it is the least
+reliable of the four for this cut.
