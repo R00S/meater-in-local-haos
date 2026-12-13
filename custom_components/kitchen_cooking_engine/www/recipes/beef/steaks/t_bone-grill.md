@@ -125,3 +125,28 @@ På gasolgrill kräver T-bensteken att man hanterar både tvåmuskelgeometrin oc
 6. Rest 5 minutes. Serve with chimichurri. Final serving temperature: **54–56 °C / 130–133 °F** (*jugoso*, Argentine standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull (striploin) | Served at |
+|---|---|---|---|---|
+| 1. Steven Raichlen | American barbecue | medium-rare | 50–52 °C | 54–57 °C |
+| 2. Bobby Flay | American | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Yotam Ottolenghi | Mediterranean | medium-rare | 52 °C | 54–57 °C |
+| 4. Neil Perry | Australian steakhouse | medium-rare | 50–52 °C | 54–57 °C |
+| 5. Francis Mallmann | Argentine | *jugoso* | 50 °C | 54–56 °C |
+
+Four records pull between **50 and 54 °C** in the striploin and every one serves inside **54–57 °C**. Raichlen is the only
+record that states what the fillet is doing at the same time — 2–3 °C higher — and that note is the leaf's real content: the
+strip is the probe, the fillet is the passenger.
+
+## What makes this method special
+
+Gas and charcoal grills both give the T-bone two zones to work with, and this leaf uses them: the strip over the hottest
+part, the fillet toward the cooler one, and a rest long enough for the bone to stop shielding. The sauces differ by
+tradition — blue cheese, herb oil, béarnaise, chimichurri — and the temperatures do not.
+
+## Summary
+
+Direct grilling is a 50–54 °C striploin pull and a 54–57 °C serve, with the fillet always the warmer side. Groups B and C
+are present; A and D are missing.

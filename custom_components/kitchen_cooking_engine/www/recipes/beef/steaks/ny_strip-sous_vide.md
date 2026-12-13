@@ -136,3 +136,28 @@ Sous vide ger New York strip (ryggbiff) en kärna som är rosa från kant till k
 7. **Bath temperature: 54 °C (130 °F).** Perry's target is medium-rare — Australian standards are consistent with the international medium-rare range. Final serving temperature: **54 °C / 130 °F** at the core (medium-rare, Australian standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Bath (= core) | Served at |
+|---|---|---|---|---|
+| 1. Kenji López-Alt | American | medium-rare | 54 °C | 54 °C at the core |
+| 2. Thomas Keller | American modernist | medium | 58 °C | 58 °C at the core |
+| 3. Heston Blumenthal | British | medium-rare to medium | 56 °C | 56 °C at the core |
+| 4. Grant Achatz | American modernist | medium-rare | 54 °C | 54 °C at the core |
+| 5. Neil Perry | Australian | medium-rare | 54 °C | 54 °C at the core |
+
+Sous vide is the one leaf where the set temperature is the serving temperature: the bath cannot overshoot, so the figures run
+**54–58 °C** and the sear only warms the surface. Three of five records choose 54 °C, the same pull the pan and grill records
+use; Keller's 58 °C is the only medium figure in the cut and he states that it is a deliberate choice.
+
+## What makes this method special
+
+The bath removes the variable the rest of the cut argues about — carryover. A 54 °C bath holds the core at 54 °C however long
+the steak stays in it, so the cook is a choice of texture and time, not a race to pull early. Every record finishes with a
+60–90 second sear in a very hot pan for the crust the water cannot give.
+
+## Summary
+
+Sous vide sets the strip at 54–58 °C and serves it at that figure, with 54 °C the majority. Group B only; Groups A, C and D
+are missing.

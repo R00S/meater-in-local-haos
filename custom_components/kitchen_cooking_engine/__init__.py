@@ -1,7 +1,9 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
 Last Updated: 13 Dec 2026
-Last Change: v0.11.0.22 - The grill leaf beef_tenderloin_roast was owed is written from five fetched pages (ICA, Hank's True BBQ, Tasteline, Tasman Butchers, Weber Australia), Groups B and D, and cooking_methods_researched is now 1. Six more pages went into five more unrated cuts: hanger steak (two copied profiles rewritten, one French page added), New York strip (first Group A record, a Korean chae-kkeut page with a Celsius pull table), picanha (first Group D, Svenskt Kott to 54 C, plus ICA's twice-grilled Swedish version), sirloin steak (ICA's 125 C scale in the oven leaf) and skirt steak (Svenskt Kott's mellangarde fajitas). Readings 2271, 2271, 1703, 2303, 1607 and 2207. 88 cuts remain unrated.
+Last Change: v0.11.0.23 - The 26 leaves of the five cuts rated last session got the two sections they lacked: a ## Temperature consensus table built from their own records and a description of what the method does to the cut. Five cuts re-rated: hanger steak 1535, New York strip 415, picanha 1535, sirloin steak 319, skirt steak 1471. Five more unrated cuts followed: T-bone (five leaves closed, 1151), Baltic herring (rated as it stood, 566), salmon fillet (six leaves closed, 762), whole salmon (measured only, three leaves unfinished, 2878) and lobster tail (two leaves closed, 2230). 83 cuts remain unrated.
+v0.11.0.22 - The owed grill leaf for beef_tenderloin_roast was written from five fetched pages, Groups B and D, flag 1.
+Six more pages went into five more unrated cuts, readings 2271, 2271, 1703, 2303, 1607 and 2207. 88 cuts remained unrated.
 v0.11.0.21 - Five more unrated beef cuts given a reading from nine fetched pages: tenderloin roast (two Swedish low-oven records, now Groups A-D), prime rib (first Group C record, a Turkish whole ribeye with no core temperature), sirloin roast (both gaps closed in one pass by a Japanese skewer-tested loin roast and a Swedish sirloin roast), roasting joint (Group A gap re-examined and left open with the reason written down) and filet mignon (two Swedish records in the pan-fry leaf). Readings 2687, 2815, 2591, 2687 and 479. 93 cuts remain unrated.
 v0.11.0.20 - The three leaves the last batch's surveys found and did not write are in the tree: air-fryer meatloaf (six pages, 160-165 °F), boiled liver for pâté and leverpastej (five pages, 8 to 40 minutes in water under the boil) and smoked tongue (five pages, 150 °F to 208 °F). cooking_methods_researched is now 1 on meatloaf, beef_liver and beef_tongue, and their readings are 1567, 1183 and 1087. 98 cuts remain unrated.
 v0.11.0.18 - Five more unrated cuts given a reading: beef shank (new pressure-cooker leaf, five fetched pages, no probe figure in any of them), ground beef (new grill leaf, four pages), meatloaf, beef liver and beef tongue, with nine older leaves given the group labels and temperature discussions they lacked. 98 cuts remain unrated.
@@ -278,11 +280,11 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 
 # ⚠️ VERSION — must match in ALL 3 locations on every release:
 #   1. manifest.json        → "version": "..."
-    #   2. HERE (__init__.py)    → __version__ = "0.11.0.22"
+    #   2. HERE (__init__.py)    → __version__ = "0.11.0.23"
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.11.0.22"
+__version__ = "0.11.0.23"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"

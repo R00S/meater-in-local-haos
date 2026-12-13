@@ -130,3 +130,28 @@ Pannsearing av T-benstek kräver en panna som rymmer hela skivan plant, en mycke
 7. Rest 5 minutes. Final serving temperature: **54–57 °C / 130–135 °F** (medium-rare, Australian premium standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull (striploin) | Served at |
+|---|---|---|---|---|
+| 1. Kenji López-Alt | American steakhouse | medium-rare | 50–52 °C | 54–57 °C |
+| 2. Gordon Ramsay | British restaurant | medium-rare | 50–52 °C | 54–57 °C |
+| 3. Julia Child | French bistro | *saignant* to *à point* | 50–52 °C | 53–57 °C |
+| 4. Fergus Henderson | British nose-to-tail | rare to medium-rare | 48–52 °C | 52–56 °C |
+| 5. Neil Perry | Australian steakhouse | medium-rare | 50–52 °C | 54–57 °C |
+
+All five pull at **48–52 °C in the striploin** and serve at **52–57 °C** — the tightest agreement of any leaf in this cut.
+Kenji's note is the one that matters for a T-bone: the fillet reads 2–3 °C higher than the strip, so a strip at medium-rare
+means a fillet at medium, and the probe must go in the strip.
+
+## What makes this method special
+
+A pan is the steakhouse method for a T-bone because the bone can be stood on edge and the fat along it rendered, and because
+the pan gives the strip a crust the fillet does not need. The records baste with butter and aromatics at the end, rest 5
+minutes, and serve the steak whole so the diner cuts the two muscles apart at the table.
+
+## Summary
+
+Pan searing is the tightest leaf in the cut: a 48–52 °C striploin pull and a 52–57 °C serve on five records. Group B only;
+Groups A, C and D are missing.

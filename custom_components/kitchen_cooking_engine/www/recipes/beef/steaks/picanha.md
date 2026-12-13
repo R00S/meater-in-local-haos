@@ -57,7 +57,7 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 2303
+improvement_potential: 1535
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-27
 rest_time_min: 10
@@ -82,16 +82,17 @@ Picanha är det portugisiska namnet på den detalj som i svensk butik oftast sä
 
 ## Improvement potential
 
-2303
+1535
 
 How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
 
 ### Improvement priorities
 
-1. **No leaf in this cut is finished.** Four leaves, five or six records each, none with a `## Temperature consensus` table or a method description, so the system counts four stubs (32) where four finished leaves would give 384.
+1. **All four leaves are finished.** Each carries a `## Temperature consensus` table and a method description, so the system credits four finished leaves (384) where the last pass credited four stubs (32). `charcoal_grill` has the tightest agreement in the cut: five records, 49–52 °C pulled and 54–56 °C served.
 2. **Group C is missing everywhere.** No Turkish, Lebanese, Moroccan or other Group C page for the rump cap was found; the cut's Brazilian and Argentine home is not a group in the table, and Brazilian pages were not added as a substitute for one.
-3. **Group D rests on two pages.** Svenskt Kött grills to 54 °C and rests 15 minutes; ICA grills twice and states no figure. No oven or pan page from a Group D kitchen was read.
-4. `cooking_methods_researched` stays 0: no fifth method turned up, but the four declared ones were not re-surveyed either.
+3. **Group D rests on two pages, both in `grill`.** Svenskt Kött grills to 54 °C and rests 15 minutes; ICA grills twice and states no figure. No oven or pan page from a Group D kitchen was read.
+4. **The method survey is still open.** `cooking_methods_researched` stays 0: the four declared methods were not re-surveyed, and no fifth method turned up.
+5. **The Swedish rows are not counted yet.** Every leaf's `## Styckesprofil` states the method's own band and the carryover it gives, but none of them argues why that figure belongs to the method, and no leaf has a Swedish consensus table. That is 96 per leaf — description, temperature and behaviour — still on the table.
 
 ### Notes
 

@@ -142,3 +142,29 @@ Picanha over live charcoal is the definitive Brazilian *churrasco* preparation �
 **Why it belongs here**: ICA's Swedish version of the Brazilian dish, and the only record in this leaf that grills the meat twice — whole first, then in slices. It prints no core temperature at all, only "until medium rare" for the second pass, and uses rump or sirloin with the fat on rather than a named picanha, which is how the cut is sold in most Swedish shops.
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Francis Mallmann | Brazilian churrasco | *malpassado* | 49–51 °C | 54–56 °C |
+| 2. Steven Raichlen | Brazilian-American | medium-rare | 50–52 °C | 54–56 °C |
+| 3. Lennox Hastie | Australian live fire | medium-rare | 50–52 °C | 54–56 °C |
+| 4. Bobby Flay | American | medium-rare | 52 °C | 54–56 °C |
+| 5. Nobu Matsuhisa | Japanese-Brazilian | medium-rare | 50–52 °C | 54–56 °C |
+| 6. ICA | Swedish | medium-rare, no figure | none printed | none printed |
+
+Five records pull between **49 and 52 °C** and all five serve at **54–56 °C** — the tightest agreement in the cut. The
+carryover from a charcoal fire is the reason the pulls sit 3–5 °C under the plate. ICA's Swedish page grills the meat whole
+and then in slices and prints no core figure at all, only "until medium rare".
+
+## What makes this method special
+
+This is the cut's home method: a fat cap that renders over the coals, coarse salt, and a rest before slicing. The fire gives
+picanha its bark on the fat side, and the records differ only in what they do after — chimichurri, farofa and vinagrete,
+ponzu, or ICA's Swedish dip sauce — and in whether the meat is grilled whole or in steaks.
+
+## Summary
+
+Charcoal grilling is the picanha method with the tightest consensus: 49–52 °C at the pull, 54–56 °C on the plate, five
+records. Groups A and B are present; C and D are missing from this leaf.

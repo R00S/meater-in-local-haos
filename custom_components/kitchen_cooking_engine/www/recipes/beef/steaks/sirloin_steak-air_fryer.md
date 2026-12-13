@@ -115,3 +115,28 @@ Airfryern tillagar ryggbiffen med snabb, het luftcirkulation — i praktiken en 
 6. Rest 5 minutes. Final serving temperature: **57–60 °C / 135–140 °F** (medium, Ethiopian-American standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. America's Test Kitchen | American | medium-rare | 52–54 °C | 55–57 °C |
+| 2. Jamie Oliver | British | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Donna Hay | Australian | medium-rare | 52–54 °C | 55–57 °C |
+| 4. Nigella Lawson | British | medium-rare | 52–54 °C | 55–57 °C |
+| 5. Marcus Samuelsson | Ethiopian-American | medium | 54–57 °C | 57–60 °C |
+
+Four records pull at **52–54 °C** and serve at 55–57 °C. Samuelsson's berbere record is 2–3 °C above them and it says why:
+the spice paste is cooked against the meat and a fully warmed interior carries the flavour better. It is the only Group C
+record in the cut's air-fryer leaf.
+
+## What makes this method special
+
+An air fryer browns a sirloin without a pan of fat, which matters for a lean cut that has little of its own. The four
+European and Australian records finish it with a butter or a sauce — herb butter, chimichurri, mustard cream — and the
+Ethiopian-American record uses a spiced paste instead, which is the leaf's one non-Western method.
+
+## Summary
+
+Air frying is a 52–54 °C pull and a 55–57 °C serve on four records, with the berbere record at 54–60 °C. Groups B and C
+are present; A and D are missing.

@@ -133,3 +133,29 @@ Vid hög searing i gjutjärn eller kolstål, får njurtappen en mörk skorpa nä
 9. Rest 3 minutes. Slice thinly against the grain. Garnish with sesame seeds and spring onion. Serve with rice, ssam leaves, and doenjang condiment for wrapping. Final serving temperature: **59–62 °C / 138–144 °F** (medium — characteristic Korean *ssam* presentation).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Kenji López-Alt | American | medium-rare | 52–54 °C | 54–57 °C |
+| 2. Stéphane Reynaud | French bistro | *saignant* | 50–52 °C | 52–54 °C |
+| 3. Hugh Fearnley-Whittingstall | British | medium-rare to medium | 52–55 °C | 55–58 °C |
+| 4. Deuki Hong and Matt Rodbard | Korean | medium | 57–60 °C | 59–62 °C |
+
+This leaf has the widest spread in the cut: **50–60 °C at the pull**, ten degrees, and the Korean record is the reason. The
+three European records sit inside a 2 °C pull band and use a rest of 3–8 minutes to reach the plate; Hong and Rodbard pull
+7–8 °C higher because the anchang-sal is marinated, sliced thin and wrapped in *ssam*, where a firmer interior is wanted. The
+French record serves lowest (52–54 °C) and the Korean highest (59–62 °C), and both say why.
+
+## What makes this method special
+
+A pan is the bistro tool for a hanger, and the methods in this leaf differ in how hard the pan is driven: the French sear
+static for 2–3 minutes a face in butter and oil, the American flips every 30 seconds and bastes, the British sear in beef
+dripping, and the Korean sear a marinated piece in a smoking cast-iron pan and glaze the cooked face with the marinade. All
+four cut against the grain, and all four treat the central sinew as something to remove before or after cooking.
+
+## Summary
+
+Pan searing carries four traditions and the widest pull range in the cut, 50–60 °C, because the Korean record cooks for a
+wrapped, marinated dish and the French for *saignant*. Groups A and B are present; C and D are missing.

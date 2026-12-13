@@ -58,7 +58,7 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: 1183
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-27
 rest_time_min: 5
@@ -86,16 +86,16 @@ T-benstek är en skiva av biffraden där ryggbiffen sitter kvar på benets ena s
 - [Pan Sear](./t_bone-pan_sear.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+1183
 
-Original: −8 (methods) −1 (A) −1 (C) −1 (D) −1 (air_fryer copies parent) −1 (grill copies oven_roast) −1 (grill copies pan_sear) = −14 → number 6.
-After fixes: −8 (methods) −1 (A) −1 (C) −1 (D) = −11 → number 9.
+How the number was reached is written in he branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — survey all cooking methods for T-bone; update `methods:` list; set `cooking_methods_researched: 1`
-2. Group A tradition missing — find a Japanese, Korean, Chinese, or other Group A T-bone/steak recipe
-3. Group C tradition missing — find a Moroccan, Turkish, Lebanese, or other Group C steak recipe
-4. Group D tradition missing — find a Polish, Swedish, Russian, or other Group D steak recipe
+1. **All five leaves are finished.** Each carries a `## Temperature consensus` table built from its own five records and a description of what the method does to a two-muscle steak, so the system credits five finished leaves (480) instead of five stubs (40). Every table probes the striploin and states what the fillet does in the same steak.
+2. **Group A has no record at all, and Group C has one.** Ottolenghi's herb-oil record in `grill` is the only Group C page; no Japanese, Korean or other Group A T-bone page was read.
+3. **Group D is still missing.** The Swedish name is *T-benstek* and the cut is sold in Swedish shops, but no Swedish, Danish or Polish T-bone page was found.
+4. **The method survey is still open.** `cooking_methods_researched` stays 0: the five declared methods were not re-surveyed, and no page found a sixth.
+5. **The Swedish rows are not counted.** Every leaf's `## Styckesprofil` states the method's band and carryover in Swedish, but none argues why the figure belongs to the method, so the Swedish description, temperature and behaviour rows (96 per leaf) are still on the table.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -117,3 +117,30 @@ Charcoal suits the hanger for one reason: the muscle is thin, and a live fire ca
 5. Rest 5 minutes. Slice; top with compound butter. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, American tradition).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Francis Mallmann | Argentine | *saignant* to medium-rare | 48–50 °C | 54–56 °C |
+| 2. Steven Raichlen | American barbecue | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Lennox Hastie | Australian live fire | medium-rare | 50–52 °C | 54–56 °C |
+| 4. David Tanis | French bistro | *saignant* to *point* | 50–52 °C | 53–56 °C |
+| 5. Bobby Flay | American | medium-rare | 52–54 °C | 55–57 °C |
+
+The pull figures run **48–54 °C** and the served figures run **53–57 °C** — the widest pull spread in the cut, and it is a
+carryover argument, not a doneness argument. Mallmann pulls at 48–50 °C because he allows 6–7 °C over quebracho embers;
+Raichlen and Flay pull at 52–54 °C with an American rest of 5 minutes. Every record lands in the same 53–57 °C window on the
+plate, which is the leaf's real consensus.
+
+## What makes this method special
+
+Charcoal is the only method here that adds smoke to the hanger, and the flare-ups from the dripping fat are part of its
+character: the fire colours both faces in four minutes a side and the smoke lands on the crust, not the interior. The leaf
+also shows the cut's two retail forms in use — sinew-on grilled whole and split after the rest, sinew-removed as two flat
+pieces — and the coals make the rest matter more than a pan does.
+
+## Summary
+
+Charcoal grilling is the Argentine and American barbecue route, with pulls from 48 to 54 °C driven by carryover and a common
+53–57 °C serve. Group B is present through four records; no Group A, C or D page could be used.

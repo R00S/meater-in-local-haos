@@ -41,7 +41,7 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 2207
+improvement_potential: 1471
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 3
@@ -67,16 +67,17 @@ Mellangärde — *skirt steak* på engelska — är en tunn muskel som sitter st
 
 ## Improvement potential
 
-2207
+1471
 
 How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
 
 ### Improvement priorities
 
-1. **No leaf in this cut is finished.** Four leaves, five or six records each, none with a `## Temperature consensus` table or a method description; the system counts four stubs (32) where four finished leaves would give 384.
-2. **The Swedish name is the way in, and it was found.** The old note said the cut had no Group D tradition. Svenskt Kött's *Fajitas på marinerat mellangärde* was added to `pan_fry` on 2026-12-13: 7 minutes a side over high heat, 10 minutes' rest, and no core temperature. *Mellangärde* is the Swedish cut and the page uses it, so the gap was the word *skirt steak*, not the cooking.
-3. **Group C is one page deep.** Ottolenghi's chermoula record carries the group in two leaves, and the Swedish record added nothing to it.
-4. `cooking_methods_researched` is 1 and stays there: no fifth method turned up in this pass.
+1. **All four leaves are finished.** Each carries a `## Temperature consensus` table and a method description, so the system credits four finished leaves (384) where the last pass credited four stubs (32). `pan_fry` is the only leaf in the cut with all four culinary groups in it, and it spans 55–65 °C on the plate.
+2. **The Swedish name is the way in, and it was found.** Svenskt Kött's *Fajitas på marinerat mellangärde* sits in `pan_fry`: 7 minutes a side over high heat, 10 minutes' rest, and no core temperature. *Mellangärde* is the Swedish cut and the page uses it, so the gap was the word *skirt steak*, not the cooking.
+3. **Group C is one page deep in three leaves.** Ottolenghi's records carry the group in `grill`, `pan_fry` and `pan_sear`; nothing else from a Group C kitchen was read.
+4. **The method survey is closed for now.** `cooking_methods_researched` is 1 and stays there: no fifth method turned up in this pass.
+5. **The Swedish rows are not counted yet.** Every leaf's `## Styckesprofil` states the method's own band and the carryover it gives, but none of them argues why that figure belongs to the method, and no leaf has a Swedish consensus table. That is 96 per leaf — description, temperature and behaviour — still on the table.
 
 ### Notes
 

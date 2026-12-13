@@ -115,3 +115,28 @@ Airfryer fungerar för T-benstek upp till ungefär 3 cm och 700 g — benet gör
 6. Rest 5 minutes. Top with tarragon butter. Final serving temperature: **54–57 °C / 130–135 °F** (medium-rare, British contemporary standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull (striploin) | Served at |
+|---|---|---|---|---|
+| 1. America's Test Kitchen | American | medium-rare | 50–52 °C | 54–57 °C |
+| 2. Jamie Oliver | British | medium-rare | 50–52 °C | 54–57 °C |
+| 3. Gordon Ramsay | British | medium-rare | 50–52 °C | 54–57 °C |
+| 4. Donna Hay | Australian | medium-rare | 50–52 °C | 54–57 °C |
+| 5. Nigella Lawson | British | medium-rare | 50–52 °C | 54–57 °C |
+
+All five records pull at **50–52 °C in the striploin** and serve at **54–57 °C** — the most uniform leaf in this cut. Every
+one probes the strip side, not the fillet, because the fillet runs 2–3 °C hotter in the same steak and would be at medium by
+the time the strip is medium-rare.
+
+## What makes this method special
+
+The air fryer's basket is a tight convection space, and the T-bone fits it only if the bone is not allowed to shield the
+fillet: the records turn the steak and probe the strip. What the machine gives is a dry surface and a short cook, which is
+what a bone-in steak needs when there is no pan to baste it in; every record rests 5 minutes and finishes with a butter.
+
+## Summary
+
+Air frying is one band, 50–52 °C pulled in the striploin and 54–57 °C served, on five records. Group B only; Groups A, C
+and D are missing.

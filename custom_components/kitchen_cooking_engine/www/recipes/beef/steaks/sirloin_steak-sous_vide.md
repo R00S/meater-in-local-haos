@@ -113,3 +113,28 @@ Sous vide passar ryggbiffen särskilt bra eftersom den fasta, magra muskeln svar
 4. **Bath temperature: 54 °C (130 °F).** Perry's Australian standard: medium-rare. Final serving temperature: **54 °C / 130 °F** at the core (medium-rare, Australian premium standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Bath (= core) | Served at |
+|---|---|---|---|---|
+| 1. Kenji López-Alt | American | medium-rare | 54 °C | 54 °C at the core |
+| 2. Thomas Keller | American modernist | medium | 57.5 °C | 57.5 °C at the core |
+| 3. Heston Blumenthal | British | medium-rare | 55 °C | 55 °C at the core |
+| 4. Grant Achatz | American modernist | medium-rare | 54 °C | 54 °C at the core |
+| 5. Neil Perry | Australian | medium-rare | 54 °C | 54 °C at the core |
+
+The bath is the serving figure, so the leaf's range is the **54–57.5 °C** it sets. Three records choose 54 °C, Blumenthal 55 °C
+and Keller 57.5 °C for a medium interior. The sear after the bath adds 2–3 °C to the surface and nothing to the core, and no
+record rests the steak afterwards.
+
+## What makes this method special
+
+Sirloin is a lean, firm muscle, and a long bath at 54 °C does what a pan cannot: it holds the core while the connective tissue
+in the tougher end softens, so a cheaper cut eats like a better one. Every record here finishes in a very hot pan for 60–90
+seconds a face, and every one notes that the probe cannot go into a sealed bag.
+
+## Summary
+
+Sous vide sets the sirloin at 54–57.5 °C and serves it there, with 54 °C the majority and no carryover to allow for. Group B
+only; Groups A, C and D are missing.

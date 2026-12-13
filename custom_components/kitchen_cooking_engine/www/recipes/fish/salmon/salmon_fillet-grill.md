@@ -139,3 +139,28 @@ På grillen träffas laxfilén av intensiv strålnings- och konvektionsvärme un
 8. Rest 2 minutes. Spoon salsa verde generously over the top. Final serving temperature: **56–58 °C / 133–136 °F** (medium to medium-well, opaque throughout, moist).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Steven Raichlen | American barbecue | medium | 52–54 °C | 55–57 °C |
+| 2. Yotam Ottolenghi | Middle Eastern | medium | 52 °C | 54–56 °C |
+| 3. René Redzepi | Danish | medium-rare | 50 °C | 52–53 °C |
+| 4. Tetsuya Wakuda | Japanese-Australian | medium | 52 °C | 54–55 °C |
+| 5. Rick Stein | British | medium to medium-well | 54 °C | 56–58 °C |
+
+Pulls run **50–54 °C** and served figures **52–58 °C**, and the spread is fat, not fashion: Redzepi pulls a wild salmon at
+50 °C because wild fish has less fat to protect it and he wants it rosy, while Stein pulls at 54 °C for a British home cook
+who does not want translucency. The farmed-fish records sit in between at 52 °C.
+
+## What makes this method special
+
+A grill gives salmon a crust in minutes, and the leaf shows three ways to stop it sticking or drying: a cedar plank
+(Raichlen), a chermoula coating that also bastes (Ottolenghi), and a konbu cure that firms the surface before the fire
+(Tetsuya). All five rest the fillet briefly and none of them probes from the top — the probe goes in from the side.
+
+## Summary
+
+Grilling salmon is a 50–54 °C pull and a 52–58 °C serve, with the wild-fish record the lowest. Groups A, B and D are
+present; C is missing.

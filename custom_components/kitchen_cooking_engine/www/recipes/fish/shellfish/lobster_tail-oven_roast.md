@@ -123,3 +123,27 @@ Ugnsstekning av hummersvans använder indirekt värme och är varsam jämfört m
 7. Rest 2 minutes. Plate each tail; spoon vanilla beurre blanc generously around. Strew with chives. Final serving temperature: **57–60 °C / 135–140 °F** (vanilla-perfumed, butter-glossed).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Thomas Keller | American haute cuisine | just opaque ivory | 55–58 °C | 57–60 °C |
+| 2. Tina Nordström | Swedish | opaque, juicy | 55–58 °C | 57–60 °C |
+| 3. Rick Stein | British | opaque white, juicy | 55–58 °C | 57–60 °C |
+| 4. Eric Ripert | French haute cuisine | just set | 55–58 °C | 57–60 °C |
+
+All four records print the same pair — **55–58 °C pulled and 57–60 °C served** — which makes this the most settled leaf
+in the cut. The oven's carryover is smaller than a grill's (2–3 °C rather than 3–4 °C), which is why the oven figures sit
+about 3 °C below the grilled ones.
+
+## What makes this method special
+
+An oven bakes the tail in its shell with a butter mounted in the cavity, and the leaf's four records differ only in the
+butter and the aromatic — beurre monté and chervil, dill, garlic and parsley, vanilla beurre blanc. All four pull the tail
+while the centre is still slightly translucent, because the shell keeps cooking it after it leaves the oven.
+
+## Summary
+
+Oven roasting is one pair of figures on four records, 55–58 °C at the pull and 57–60 °C on the plate. Groups B and D are
+present; A and C are missing.

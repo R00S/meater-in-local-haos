@@ -164,3 +164,30 @@ Pannstekning av New York strip (ryggbiff) på medelhög till hög värme passar 
 **Why it belongs here**: the page prints a whole pull table in Celsius — rare 48 °C, medium rare 52 °C, medium 57 °C, well done 65 °C — and says plainly that the meat rises another 3–5 °C while it rests, so the pull is 3–5 °C under the serving point. It is the first Group A record in this leaf, and its medium-rare pull is the same figure the Western records use.
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Nigella Lawson | British home cooking | medium-rare | 52–54 °C | 55–57 °C |
+| 2. Delia Smith | British home cooking | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Julia Child | French classical | *saignant* | 50–52 °C | 52–55 °C |
+| 4. Nigel Slater | British contemporary | *saignant* | 50–52 °C | 53–56 °C |
+| 5. Stephanie Alexander | Australian | medium-rare | 52–54 °C | 55–57 °C |
+| 6. Cookpick | Korean | medium-rare (table) | 52 °C | 3–5 °C higher after the rest |
+
+Five British and Australian records pull at **50–54 °C** and serve at 52–57 °C, with the French and Slater records at the
+lower end. The Korean page is the only one that prints a whole table — rare 48 °C, medium rare 52 °C, medium 57 °C, well done
+65 °C — and says that the meat rises 3–5 °C while it rests, which is the same carryover the Western records assume but never
+state.
+
+## What makes this method special
+
+Pan frying is the home kitchen's strip: a heavy pan, butter and aromatics at the end, and a sauce made in the same pan from
+mushrooms, red wine or herbs. The Korean record adds the one thing the others lack — a scored fat band so the steak does not
+curl — and holds the steak on its band for 30 seconds, which is how the cut is cooked in a Seoul kitchen.
+
+## Summary
+
+Pan frying is the broadest home-cooking leaf in this cut, 50–54 °C at the pull, and it holds the only printed doneness table.
+Groups A and B are present; C and D are missing.

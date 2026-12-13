@@ -139,3 +139,27 @@ Ugnsbakning är särskilt väl lämpad för hela sidan filéer och tjockare port
 7. Rest 3 minutes. Serve directly from the cocotte with crusty bread. Final serving temperature: **60–62 °C / 140–144 °F** (well-done, flaking, fully cooked through).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. America's Test Kitchen | American | medium | 52 °C | 54–55 °C |
+| 2. Julia Child | French classical | fully cooked | 55–57 °C | 57–59 °C |
+| 3. Yotam Ottolenghi | Middle Eastern | medium | 54–56 °C | 56–58 °C |
+| 4. Gordon Ramsay | British | medium | 54 °C | 56–57 °C |
+| 5. Paula Wolfert | Moroccan | well done | 57–60 °C | 60–62 °C |
+
+This leaf has the widest structure in the cut. The Western records pull at **52–56 °C**; Child's *en papillote* record pulls
+at 55–57 °C because steam in the parcel raises the ambient temperature, and Wolfert's Moroccan *cocotte* is the only record
+that cooks salmon well done, at 57–60 °C, with the reason stated: the Moroccan kitchen does not serve fish with a raw centre.
+
+## What makes this method special
+
+Baking salmon is a question of how much steam the fish sits in — a tray, a parchment parcel, or a covered cocotte. The leaf
+holds all three, and the temperatures follow: the drier the oven, the lower the pull, and the steamer the vessel, the higher.
+
+## Summary
+
+Oven baking runs 52–60 °C at the pull and 54–62 °C served, with the Moroccan record well done and the American slow roast the
+lowest. Groups B and C are present; A and D are missing.

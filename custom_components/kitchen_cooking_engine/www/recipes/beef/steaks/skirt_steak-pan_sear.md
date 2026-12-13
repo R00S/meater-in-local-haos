@@ -117,3 +117,28 @@ Pannsearing i gjutjärn eller rostfritt stål ger mellangärdet den mest koncent
 6. Rest 3 minutes. Slice; serve with injera. Final serving temperature: **57–60 °C / 135–140 °F** (medium, Ethiopian-American standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Diana Kennedy | Mexican | medium-rare | 52–54 °C | 55–57 °C |
+| 2. Kenji López-Alt | Tex-Mex | medium-rare to medium | 52–54 °C | 55–57 °C |
+| 3. Nobu Matsuhisa | Japanese | medium-rare | 52–54 °C | 55–57 °C |
+| 4. Fergus Henderson | British | medium-rare | 50–52 °C | 53–56 °C |
+| 5. Marcus Samuelsson | Ethiopian-American | medium | 54–57 °C | 57–60 °C |
+
+Three records pull at **52–54 °C**. The two ends of the leaf are the interesting ones: Henderson serves at 53–56 °C — the
+lowest plate figure in the cut — and Samuelsson at 57–60 °C, because the berbere spice is cooked against the meat and a
+medium interior is wanted. Kennedy notes that in taco service the same cut is often taken to 57 °C.
+
+## What makes this method special
+
+The pan gives the skirt the hardest crust of any stovetop method: a dry or near-dry pan at maximum heat, 2–3 minutes a face,
+and the fat rendering into the pan as it sears. Every record here slices across the grain — Kenji spells out that the grain
+runs along the short dimension of this cut — and serves it within a few minutes.
+
+## Summary
+
+Pan searing spans the cut's widest plate range, 53–60 °C, on five records from four traditions. Groups A, B and C are
+present; D is missing.

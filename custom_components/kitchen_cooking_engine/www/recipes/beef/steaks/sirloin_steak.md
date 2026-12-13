@@ -60,7 +60,7 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 1607
+improvement_potential: 319
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 5
@@ -88,15 +88,16 @@ Ryggbiffen är den långa ryggmuskeln (*longissimus dorsi*) som sitter mellan en
 - [Sous Vide](./sirloin_steak-sous_vide.md)
 ## Improvement potential
 
-1607
+319
 
 How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
 
 ### Improvement priorities
 
-1. **No leaf in this cut is finished.** Seven leaves, five or six records each, none with a `## Temperature consensus` table or a method description; the system counts seven stubs (56) where seven finished leaves would give 672.
-2. **Group D has one page and it argues the other way.** ICA's *Ryggbiff i ugn* (125 °C, 50–54/55–57/58–65/70 °C, 10 minutes in parchment) was added to `oven_roast` on 2026-12-13. It sears first and finishes low, the reverse of the rest of that leaf, and it is the only Group D record in the cut.
-3. `cooking_methods_researched` stays 0: the seven declared methods were not re-surveyed in this pass, and no page found one the list is missing.
+1. **All seven leaves are finished.** Each carries a `## Temperature consensus` table and a method description, so the system credits seven finished leaves (672) where the last pass credited seven stubs (56). `oven_roast` is the widest leaf in the cut, because ICA prints a four-step scale rather than one figure.
+2. **Group D has one page and it argues the other way.** ICA's *Ryggbiff i ugn* (125 °C, 50–54/55–57/58–65/70 °C, 10 minutes in parchment) is in `oven_roast`. It sears first and finishes low, the reverse of the rest of that leaf, and its consensus section now says which order each record uses.
+3. **The method survey is still open.** `cooking_methods_researched` stays 0: the seven declared methods were not re-surveyed in this pass, and no page found one the list is missing.
+4. **The Swedish rows are not counted yet.** Every leaf's `## Styckesprofil` states the method's own band and the carryover it gives, but none of them argues why that figure belongs to the method, and no leaf has a Swedish consensus table. That is 96 per leaf — description, temperature and behaviour — still on the table.
 
 ### Notes
 

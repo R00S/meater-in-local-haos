@@ -117,3 +117,28 @@ På gasolgrill kräver mellangärdet maximal direkt värme: alla brännare på h
 6. Rest 5 minutes. Slice thin on a bias; drizzle with pomegranate dressing. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, Middle Eastern tradition).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Bobby Flay | Tex-Mex | medium-rare | 52–54 °C | 55–57 °C |
+| 2. Diana Kennedy | Mexican | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Francis Mallmann | Argentine-Brazilian | *jugoso* | 50–52 °C | 54–56 °C |
+| 4. Steven Raichlen | American barbecue | medium-rare | 52–54 °C | 55–57 °C |
+| 5. Ottolenghi and Tamimi | Middle Eastern | medium-rare | 52–54 °C | 55–57 °C |
+
+Four records pull at **52–54 °C** and serve at 55–57 °C; Mallmann's *jugoso* record pulls 2 °C lower and serves at 54–56 °C.
+The leaf's own note puts the pull at 49–54 °C with 4–5 °C of carryover, which is the same arithmetic every record uses. No
+page names medium or well done.
+
+## What makes this method special
+
+The skirt is thin, so a grill does in 5–6 minutes what a pan does in 4, and the marinade is the tradition's answer to the
+coarse grain: citrus, oil, garlic and spice for 30 minutes to 2 hours before the fire. Every record slices thin on a bias
+against the grain and serves it immediately, because the cut toughens as it stands.
+
+## Summary
+
+Grilling is the skirt's most common method here, one band at 52–54 °C pulled and 55–57 °C served, with the Argentine record
+2 °C lower. Groups B and C are present; A and D are missing.

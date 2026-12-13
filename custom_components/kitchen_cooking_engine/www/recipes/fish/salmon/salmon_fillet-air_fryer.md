@@ -136,3 +136,27 @@ Laxfilén blir bra i airfryer: den snabba varmluftscirkulationen i en liten korg
 7. Rest 2 minutes in the basket. Final serving temperature: **56–57 °C / 133–135 °F** (medium, opaque but moist).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. America's Test Kitchen | American | medium | 52–54 °C | 55–57 °C |
+| 2. Hetty McKinnon | Australian | medium to medium-well | 54 °C | 56–58 °C |
+| 3. Jamie Oliver | British | medium | 52–55 °C | 55–57 °C |
+| 4. Nigella Lawson | British | medium | 52 °C | 54–55 °C |
+| 5. Donna Hay | Australian | medium | 54 °C | 56–57 °C |
+
+All five pull between **52 and 55 °C** and serve at **54–58 °C**. The two records that pull at 54 °C (McKinnon, Hay) both
+carry a glaze, and both say the same thing: the glaze hides the visual cue, so the probe is the only reliable indicator.
+
+## What makes this method special
+
+An air fryer cooks salmon fast and dry, which suits a fillet that would otherwise sit in its own moisture in an oven tray.
+The leaf's records all rest the fillet outside the basket for 2 minutes and finish it with something wet — teriyaki, yoghurt,
+miso, lemon — because the machine takes moisture out of the surface.
+
+## Summary
+
+Air frying salmon is a 52–55 °C pull and a 54–58 °C serve, with glazed records at the top. Group B only; Groups A, C and D
+are missing.

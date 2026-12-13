@@ -131,3 +131,29 @@ På gasgrill ger den direkta, kontrollerbara värmen en New York strip (ryggbiff
 8. Rest 5 minutes. Top with anchovy butter. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, Australian standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Steven Raichlen | American barbecue | medium-rare | 52–54 °C | 55–57 °C |
+| 2. Bobby Flay | American | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Francis Mallmann | Argentine | *jugoso* | 50–52 °C | 53–56 °C |
+| 4. Ottolenghi and Tamimi | Middle Eastern | medium-rare | 52 °C | 54–57 °C |
+| 5. Neil Perry | Australian | medium-rare | 52–54 °C | 55–57 °C |
+
+Four pages pull at **52–54 °C** and serve at **54–57 °C**; Mallmann pulls at 50–52 °C to allow for the carryover of a
+charcoal fire and lands in the same window. The strip is thick enough that every record stands the steak on its fat band to
+render it, and no record names medium or well done — Mallmann says plainly that he never cooks beef to *bien cocido*.
+
+## What makes this method special
+
+The strip's fat band is the reason the grill suits it: stood on edge over direct heat, the band renders into the fire and
+bastes the cut from outside while the crust forms on both faces. The records divide by what they put on the steak — a dry
+brine and a cowboy butter, a red chimichurri, coarse salt only, a herb salsa, an anchovy butter — and they agree on 3–4
+minutes a face plus a minute on the fat.
+
+## Summary
+
+Direct grilling holds one band, a 52–54 °C pull and a 54–57 °C serve, with the Argentine record pulling 2 °C lower for
+carryover. Groups A and B are present; C and D are missing.

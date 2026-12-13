@@ -35,7 +35,7 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 566
 cooking_methods_researched: 1
 quality_assessed: 2026-10-25
 rest_time_min: 2
@@ -67,7 +67,7 @@ Method survey completed 2026-10-23, re-verified 2026-10-24, extended 2026-10-25:
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+566
 
 **Wall evidence #1 — identity (Groups A and C; verified 2026-10-25, per `RECIPE_COLLECTION_TOR.md` "Hard-wall exception"):** the fish carries distinct culinary identities only around the Baltic — *strömming* (SV), *silakka* (FI), *räim* (EE), *salaka* (RU, verified *Clupea harengus membras*, ru.wikipedia.org/wiki/Салака and inaturalist.org taxa page, fetched 2026-10-25), *reņģe* (LV, verified via priede.bf.lu.lv), *śledź bałtycki* (PL) — while East Asian sources cook Pacific herring (*nishin*, *Clupea pallasii*, a different species) and Group C traditions (e.g. Caribbean) use the smoked/imported product rather than fresh Baltic herring. No source recipe for this exact cut was verified outside the Baltic region in the 2026-10-24 or 2026-10-25 searches.
 

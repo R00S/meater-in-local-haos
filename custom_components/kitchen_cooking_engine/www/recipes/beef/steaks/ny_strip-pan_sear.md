@@ -145,3 +145,28 @@ Hög searing i gjutjärn eller kolstål ger New York strip (ryggbiff) en mörk, 
 8. Rest 5 minutes. Top with a round of bone marrow butter to melt over the resting steak. Final serving temperature: **55–58 °C / 131–136 °F** (medium-rare, Australian standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Kenji López-Alt | American | medium-rare | 52–54 °C | 54–57 °C |
+| 2. Gordon Ramsay | British restaurant | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Jacques Pépin | French classical | *saignant* | 50–52 °C | 52–55 °C |
+| 4. Heston Blumenthal | British | medium-rare | 49–51 °C | 52–54 °C |
+| 5. Neil Perry | Australian | medium-rare | 52–54 °C | 55–58 °C |
+
+Three records pull at **52–54 °C** and serve at 54–57 °C. The two that pull lower do it for different reasons: Pépin for the
+French *saignant* interior, Blumenthal because he trusts five minutes of rest to lift a 49–51 °C centre to medium-rare. The
+leaf spans 49–58 °C on the plate, the widest in the cut, and every record rests 5 minutes.
+
+## What makes this method special
+
+A pan sears the strip's fat band and both faces in one vessel, and the leaf's records all baste with foaming butter, garlic
+and thyme in the last minute. The difference between them is technique, not temperature: Kenji flips every 30 seconds,
+Ramsay and Pépin sear static, and Blumenthal drives the pan as hot as it will go for a minute a side.
+
+## Summary
+
+Pan searing is the tightest cluster in the cut at the pull (49–54 °C) with the widest serve (52–58 °C). Group B only; Groups
+A, C and D are missing.

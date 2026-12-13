@@ -126,3 +126,28 @@ Ugnsstekning passar hel picanha särskilt bra som omvänd stekning: 120–140 °
 6. Rest 8 minutes. Slice; serve with chimichurri. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, Australian standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. America's Test Kitchen | American | medium-rare | 48–50 °C with a sear (52–54 °C without) | 55–57 °C |
+| 2. Gordon Ramsay | British restaurant | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Heston Blumenthal | British | medium-rare | 48–50 °C from a 120 °C oven | 54–56 °C |
+| 4. Neil Perry | Australian | medium-rare | 52–54 °C | 55–57 °C |
+| 5. Donna Hay | Australian | medium-rare | 52–54 °C | 55–57 °C |
+
+Three records pull at **52–54 °C** and serve at 55–57 °C. The two that pull at 48–50 °C do it because a sear follows, and
+ATK states both numbers — 48–50 °C if the roast is seared afterwards, 52–54 °C if it is not. Nothing in the leaf targets
+above 57 °C.
+
+## What makes this method special
+
+A whole picanha roasted with its cap on keeps the meat under the fat moist, which is why the oven suits it as well as the
+fire does. The leaf carries both orders — roast low then sear, and sear then roast — and Blumenthal's version sears the fat
+cap face down last for the crackling the cut is known for.
+
+## Summary
+
+Oven roasting runs 48–54 °C at the pull and 54–57 °C on the plate, with the lower pulls tied to a sear. Group B only; Groups
+A, C and D are missing.

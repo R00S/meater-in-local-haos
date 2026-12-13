@@ -132,3 +132,28 @@ Pannsearing kräver en torr, mycket het panna av gjutjärn eller rostfritt stål
 7. Rest 5 minutes. Squeeze lemon over; scatter herbs. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, Australian standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Kenji López-Alt | American | medium-rare | 52–54 °C | 55–57 °C |
+| 2. Gordon Ramsay | British restaurant | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Nobu Matsuhisa | Japanese | medium | 54–57 °C | 57–60 °C |
+| 4. Francis Mallmann | Argentine | *jugoso* | 50–52 °C | 53–56 °C |
+| 5. Stephanie Alexander | Australian | medium-rare | 52–54 °C | 55–57 °C |
+
+Three records pull at **52–54 °C**. The two ends are the useful ones: Mallmann serves at 53–56 °C for *jugoso* and Nobu at
+57–60 °C, because his teriyaki glaze hides the visual cues and he relies on the probe instead. Kenji's note is specific to
+this cut: past medium-rare the sirloin degrades faster than a ribeye does.
+
+## What makes this method special
+
+A pan at maximum heat gives the sirloin the crust its lean surface needs before the interior passes the band, and every
+record here sears in oil first and adds butter at the end. The leaf is also the one that shows how a glaze changes the
+target — Nobu's teriyaki is the only record in the cut that deliberately cooks to medium.
+
+## Summary
+
+Pan searing is 50–57 °C at the pull and 53–60 °C on the plate, with the glaze record the warmest. Groups A and B are
+present; C and D are missing.

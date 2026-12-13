@@ -145,3 +145,29 @@ Grillning av hummersvans är den mest dramatiska beredningen — skalet förkoln
 8. Rest 2 minutes. Serve immediately. Final serving temperature: **62–64 °C / 144–147 °F** (fully cooked, moist, fragrant).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Steven Raichlen | American barbecue | fully cooked, moist | 60 °C | 62–65 °C |
+| 2. Gordon Ramsay | British restaurant | white with a slight spring | 58–60 °C | 60–63 °C |
+| 3. Joël Robuchon | French classical | just cooked | 58 °C | 60–62 °C |
+| 4. Nobu Matsuhisa | Japanese | white and opaque | 60 °C | 62–65 °C |
+| 5. Jock Zonfrillo | Australian | fully cooked | 60 °C | 62–64 °C |
+
+Every record pulls between **58 and 60 °C** and serves between **60 and 65 °C**. This conflicts with the leaf's own profile,
+which gives a 56–58 °C pull and says the flesh tightens above 63 °C: four of the five records serve above 63 °C and none of
+them calls the result rubbery. The profile's window is the narrower, French-influenced reading; the records are the wider one,
+and this table records the disagreement instead of hiding it.
+
+## What makes this method special
+
+A grill is the tail's shell method: the shell holds the butter and protects the flesh, and the cook is short enough that the
+tail is butterflied first so both sides meet the heat. The traditions differ in the butter — herb, garlic, beurre blanc, yuzu
+miso, warrigal greens — and agree that the tail must come off the fire before the flesh turns firm.
+
+## Summary
+
+Grilled lobster tail is a 58–60 °C pull and a 60–65 °C serve on five records, and the leaf's 56–58 °C profile is the lower,
+French reading of the same window. Groups A and B are present; C and D are missing.

@@ -151,3 +151,31 @@ I panna steks njurtappen på medelhög värme i smör, gärna med en krossad vit
 **Why it belongs here**: a French home-teaching page with no probe figure at all. It states the doneness as a ceiling, not a temperature ("don't cook the steaks beyond medium rare"), and holds the meat in a 70–90 °C oven instead of resting it at room temperature — the last figure in this leaf that is not a core temperature. Nothing here changes the leaf's temperature band; it is recorded because it shows how the French bistro dish is actually taught.
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Julia Child | French classical | *saignant* | 50–52 °C | 53–56 °C |
+| 2. Fergus Henderson | British nose-to-tail | rare | 50–52 °C | 53–55 °C |
+| 3. Kenji López-Alt | American | medium-rare | 52–54 °C | 55–57 °C |
+| 4. David Tanis | French bistro | *saignant* | 50–52 °C | 53–56 °C |
+| 5. April Bloomfield | American-British | medium-rare | 52–54 °C | 55–57 °C |
+| 6. French Cooking Academy | French home teaching | medium-rare as a ceiling | none printed | none printed |
+
+Five of the six records print a figure and they split cleanly by tradition: the French and British pull at **50–52 °C**, the
+American at **52–54 °C**, and no one serves above 57 °C. The sixth record, the only URL-bearing one in the leaf, prints no
+number at all and states the doneness as a ceiling — "do not cook it past medium rare" — and keeps the meat warm in a
+70–90 °C oven instead of resting it, which is the only figure in the leaf that is not a core temperature.
+
+## What makes this method special
+
+Pan frying is the gentler cousin of the hard sear in this leaf: butter rather than a high-smoke-point oil, two to three
+minutes a side, and the pan then used for the shallots and the sauce the dish is served with. The butter browns the outside
+before the middle reaches the band, which is what a thin, coarse-grained muscle needs, and the French service holds the meat
+warm in a low oven rather than letting it cool on the counter.
+
+## Summary
+
+Pan frying is the French and British route in this leaf, at a 50–52 °C pull and a 53–57 °C serve, and its one URL-bearing
+record prints none. Group B only; Groups A, C and D are missing.

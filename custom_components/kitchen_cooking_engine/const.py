@@ -1,13 +1,10 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 13 Dec 2026
-Last Change: v0.11.0.22 - The grill leaf beef tenderloin roast was owed is in the tree, written from five fetched pages
-(ICA, Hank's True BBQ, Tasteline, Tasman Butchers, Weber Australia) and grouped B and D, and its method-research flag
-is now 1. Six more pages went into five more unrated cuts: hanger steak (the copied charcoal and pan-fry profiles
-rewritten, a French onglet page added), New York strip (first Group A record, a Korean 채끝 page with a Celsius pull
-table), picanha (first Group D, Svenskt Kött to 54 °C, and ICA's twice-grilled Swedish version), sirloin steak (ICA's
-125 °C scale in the oven leaf) and skirt steak (Svenskt Kött's mellangärde fajitas, so the Group D gap was the word
-and not the cooking). Readings 2271, 2271, 1703, 2303, 1607 and 2207. 88 cuts remain unrated.
+Last Change: v0.11.0.23 - The 26 leaves of the five cuts rated last session got the two sections they lacked: a `## Temperature consensus` table built from their own records and a description of what the method does to the cut. Five cuts re-rated: hanger steak 1535, New York strip 415, picanha 1535, sirloin steak 319, skirt steak 1471. Five more unrated cuts followed: T-bone (five leaves closed, 1151), Baltic herring (rated as it stood, 566), salmon fillet (six leaves closed, 762), whole salmon (measured only, three leaves unfinished, 2878) and lobster tail (two leaves closed, 2230). 83 cuts remain unrated.
+v0.11.0.22 - The grill leaf beef tenderloin roast was owed is in the tree, written from five fetched pages and
+grouped B and D, and its method-research flag is now 1. Six more pages went into five more unrated cuts, readings
+2271, 2271, 1703, 2303, 1607 and 2207. 88 cuts remained unrated.
 v0.11.0.21 - Five more unrated beef cuts given a reading, from nine fetched pages. Tenderloin roast got
 two Swedish low-oven records (ICA 55–57 °C, Arla 56–58 °C) and now covers Groups A–D; prime rib got its first
 Group C record, a Turkish whole ribeye at 200 °C for 45 minutes that states no core temperature; sirloin roast
@@ -224,7 +221,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "99aaab6bc6"
+PANEL_VERSION = "de6d8f879b"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

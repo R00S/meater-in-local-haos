@@ -114,3 +114,31 @@ På gas- eller elgrill ger den jämna, kontrollerbara värmen en njurtapp som br
 5. Rest 5 minutes. Slice; scatter gremolata over. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, Australian standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Kenji López-Alt | American | medium-rare | 52–54 °C | 55–57 °C |
+| 2. David Tanis | French bistro | *saignant* | 50–52 °C | 53–56 °C |
+| 3. Ottolenghi and Scully | Middle Eastern (Israeli) | medium-rare | 52–54 °C | 55–57 °C |
+| 4. April Bloomfield | American-British | medium-rare | 52–54 °C | 55–57 °C |
+| 5. Neil Perry | Australian | medium-rare | 52–54 °C | 55–57 °C |
+
+Four of the five records pull at the same **52–54 °C** and serve at **55–57 °C**. The French record is the only one below that
+pair — 50–52 °C pulled, 53–56 °C served — and it is the *saignant* figure that the French bistro tradition in this leaf names.
+The leaf therefore holds one band and one dissenting tradition, not five opinions. No record names medium or well done, and
+none states a grill temperature for the fire itself; the 4–5 °C carryover in the profile is the leaf's own working number.
+
+## What makes this method special
+
+A grill colours both faces of a hanger at once, and that is what this cut needs: the muscle is thin and its grain is open, so
+the crust has to form before the centre moves, or the steak is done before it is brown. The French serve it with a shallot
+sauce built in the same pan or on the side, the Americans dry-brine it and finish it with a compound butter, and the Middle
+Eastern record marinates it in cumin and coriander and serves it on spiced yoghurt — three different routes to the same
+52–54 °C pull. The sinew is handled the same way everywhere: removed by the butcher, or split out after the rest.
+
+## Summary
+
+Direct grilling is the default way with a hanger in this leaf, at a 52–54 °C pull and a 55–57 °C serve, with the French
+*saignant* record 2 °C lower. Group B and Group C are present and Group A and Group D are missing.

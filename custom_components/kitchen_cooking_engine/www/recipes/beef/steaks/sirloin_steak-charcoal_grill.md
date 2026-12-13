@@ -123,3 +123,29 @@ Sirloin steak over live charcoal acquires the distinctive smokiness and char fla
 7. Rest 5 minutes. Top with chipotle butter. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, American Southwest standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Francis Mallmann | Argentine asado | *jugoso* | 48–50 °C | 54–56 °C |
+| 2. Steven Raichlen | American barbecue | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Maangchi | Korean | fully cooked | 57–60 °C | 60–62 °C |
+| 4. Lennox Hastie | Australian live fire | medium-rare | 50–52 °C | 54–56 °C |
+| 5. Bobby Flay | American Southwest | medium-rare | 52–54 °C | 55–57 °C |
+
+The Korean record is the outlier of the whole cut: **57–60 °C pulled and 60–62 °C served**, six to ten degrees above the
+others. It is not a mistake in the leaf — Maangchi cooks a glazed, thin-cut sirloin for Korean barbecue, where the soy and
+sugar glaze caramelises and the meat is eaten fully cooked in a lettuce wrap. The other four run 48–54 °C at the pull and
+54–57 °C on the plate.
+
+## What makes this method special
+
+Charcoal is the method this cut shares with picanha and skirt, and the leaf shows why the same fire gives three different
+answers: the Argentine pulls early for carryover, the American pulls at the medium-rare band, and the Korean cooks through
+because the dish is a glaze and a wrap, not a steak on a plate.
+
+## Summary
+
+Charcoal grilling holds a 48–54 °C pull and a 54–57 °C serve on four records, and one Korean record at 57–62 °C that is a
+different dish. Groups A and B are present; C and D are missing.

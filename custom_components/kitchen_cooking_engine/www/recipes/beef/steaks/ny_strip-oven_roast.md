@@ -132,3 +132,29 @@ Ugnsstekning av New York strip (ryggbiff) fungerar bäst som omvänd stekning f�
 7. Rest 5 minutes. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, British standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Kenji López-Alt (reverse sear) | American | medium-rare | 49 °C from the oven | 54–57 °C |
+| 2. America's Test Kitchen | American | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Gordon Ramsay | British restaurant | medium-rare | 50–52 °C | 54–57 °C |
+| 4. Heston Blumenthal (ultra-low) | British | rare to medium-rare | 50 °C, equal to the oven | 50–52 °C |
+| 5. Fergus Henderson | British | medium-rare | 52–54 °C | 55–57 °C |
+
+The oven changes what "pull" means: four records pull between **49 and 54 °C** and rely on a sear and a rest to finish, while
+Blumenthal's 50 °C oven cannot take the core above its own temperature, so his pull and his serving figure are the same
+number, 50–52 °C, the lowest in the leaf. The three records that sear last (Kenji, Blumenthal) pull lowest and the two that
+sear first pull at 52–54 °C.
+
+## What makes this method special
+
+An oven cooks a thick strip evenly and gives the surface time to dry, which is why the two reverse-sear records get a harder
+crust from a 60–90 second sear than a pan alone can give. The leaf also holds the opposite order — a hard sear first and a
+200–230 °C oven after — and it is the same cut, same band and same rest; what changes is how much of the cooking the oven does.
+
+## Summary
+
+Oven roasting runs from 49 to 54 °C at the pull, with Blumenthal's ultra-low oven the only record whose pull is also its
+serving figure. Group B only; Groups A, C and D are missing.

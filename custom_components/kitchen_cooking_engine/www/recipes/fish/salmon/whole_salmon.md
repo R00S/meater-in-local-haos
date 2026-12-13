@@ -40,7 +40,7 @@ doneness:
   max_c: 66
   max_f: 150
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: 2878
 cooking_methods_researched: 0
 quality_assessed: 2026-05-26
 rest_time_min: 5
@@ -65,10 +65,15 @@ Hel lax är en hel fiskkropp med skinn, ryggrad och revben kvar, med eller utan 
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2878
+
+How the number was reached is written in he branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
 
 ### Improvement priorities
 
-1. Complete broad method-survey research for whole salmon across culinary traditions and update `cooking_methods_researched` to `1` only when complete.
-2. Expand coverage with additional whole-fish sources in Culinary Groups A and C.
-3. Add more method leaves only when verified whole-fish sources (not fillet/side-only) are found.
+1. **No leaf is finished, and one is empty.** `oven_bake` holds four records and `grill` three; `smoker` holds none and is a registered stub. No leaf has a `## Temperature consensus` table or a method description, so the system counts three stubs (24) where three finished leaves would give 288. This is the largest single gain in the cut and it needs sources before it can be claimed.
+2. **The method survey was not done.** `cooking_methods_researched` stays 0. A whole fish is also baked in salt, poached and grilled in a cage; none of those was checked, and no new source was fetched in this pass.
+3. **The culinary groups were not established.** The seven records that exist were not re-read for their traditions this pass, so their group bonus is counted at zero rather than guessed.
+4. **The rating is high on purpose.** Nothing was improved here, only measured: 2878 says the cut has almost all of its work left, not that it is bad.
+
+*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

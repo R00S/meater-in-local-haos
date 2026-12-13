@@ -31,7 +31,7 @@ doneness:
   max_f: 150
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 2230
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 0
@@ -54,10 +54,16 @@ Hummersvans är svansen från en hummer — amerikansk (*Homarus americanus*), e
 - [Oven Roast](./lobster_tail-oven_roast.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2230
+
+How the number was reached is written in he branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
 
 ### Improvement priorities
 
-1. Missing Culinary Group C tradition — add a Middle Eastern, Moroccan, Caribbean, or Turkish lobster tail recipe to the grill or oven_roast leaf. Lobster is found in the Mediterranean and Red Sea; Turkish *ızgara ıstakoz* (grilled lobster) exists as a tradition. 20+ probes on 2026-04-27 and 2026-04-29 found no accessible Group C lobster tail recipe.
+1. **Both leaves are finished.** `grill` and `oven_roast` now carry a `## Temperature consensus` table and a method description, so the system credits two finished leaves (192) instead of two stubs (16).
+2. **The two leaves disagree, and the grill table says so.** The oven records all print 55–58 °C pulled and 57–60 °C served; the grill records print 58–60 °C pulled and 60–65 °C served, which is above the 63 °C line the cut profile calls rubbery. Both are recorded; the profile is the narrower reading.
+3. **Group C is still missing.** Turkish *ızgara ıstakoz* and other Group C lobster traditions were searched again in earlier passes without an accessible page, and nothing was found this pass. Group A is one record (Nobu, `grill`), Group D one (Nordström, `oven_roast`).
+4. **The method survey is closed for now.** `cooking_methods_researched` is 1: grill and oven roast are the two methods the sources support, and no third turned up.
+5. **The Swedish rows are not counted.** The `## Styckesprofil` of both leaves states the band, but neither argues it in Swedish, so 96 per leaf remains.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

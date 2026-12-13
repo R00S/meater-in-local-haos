@@ -130,3 +130,29 @@ The New York strip over live hardwood charcoal benefits from the distinctive smo
 7. Rest 5 minutes. Top with spiced butter. Final serving temperature: **54–57 °C / 130–135 °F** (medium-rare, Israeli mangal standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Francis Mallmann | Argentine | *jugoso* | 49–51 °C | 54–56 °C |
+| 2. Steven Raichlen | American barbecue | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Adam Perry Lang | American competition | medium-rare | 52–54 °C | 55–57 °C |
+| 4. Lennox Hastie | Australian live fire | medium-rare | 50–52 °C | 53–56 °C |
+| 5. Yotam Ottolenghi | Israeli *mangal* | medium-rare | 52 °C | 54–57 °C |
+
+Pulls run **49–54 °C** and served figures **53–57 °C**. The two live-fire records (Mallmann, Hastie) pull 2–3 °C lower than
+the American ones because the embers give more carryover, and the two agree on the plate within a degree. Ottolenghi's
+*mangal* record prints a single pull figure, 52 °C, and the same band as the American pages.
+
+## What makes this method special
+
+Charcoal gives the strip what a gas grill cannot: fat from the band dripping onto the coals, burning, and settling on the
+crust. Lang's competition record goes further and rests the steaks on a board dressing so the juices emulsify with butter as
+they come off the fire, and Ottolenghi's *mangal* record treats the same cut as an Israeli charcoal grill does — spiced
+butter, high heat, no long rest.
+
+## Summary
+
+Charcoal grilling is the Argentine, American and Israeli route in this leaf, 49–54 °C at the pull and 53–57 °C served.
+Groups A and B are present; C and D are missing.

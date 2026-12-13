@@ -140,3 +140,32 @@ I panna är mellangärdet vanligt i mexikansk hemlagning på flat *comal*, i kin
 **Why it belongs here**: a Swedish meat-industry recipe for the cut under its Swedish name, mellangärde, and the first Group D record in this leaf. It gives no core temperature; the doneness is set by 7 minutes a side over high heat and a 10-minute rest, and the page's only technical instruction is about the direction of the cut. That silence is the point: the Swedish home version of this cut is cooked by time and by the grain, not by the probe.
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Diana Kennedy | Mexican (*comal*) | medium-rare to medium | 52–57 °C | 55–60 °C |
+| 2. Barbara Tropp | Chinese-American wok | medium to medium-well | not stated | 60–65 °C |
+| 3. Nigella Lawson | British | medium-rare | 52–54 °C | 55–57 °C |
+| 4. Nobu Matsuhisa | Japanese fusion | medium | 54–57 °C | 57–60 °C |
+| 5. Ottolenghi and Tamimi | North African-Israeli | medium-rare | 52–54 °C | 55–57 °C |
+| 6. Svenskt Kött | Swedish | set by time, no figure | none printed | none printed |
+
+This is the only leaf in the cut with all four culinary groups in it, and it is also the one with the widest plate range:
+**55–65 °C**. The split is by tradition — the European and Middle Eastern records serve at 55–57 °C, the Mexican at 55–60 °C,
+and the two Asian-influenced records highest, 57–65 °C, because the meat is sliced into a stir-fry or served with a sauce
+that wants a firmer interior. Svenskt Kött's Swedish page prints no figure and sets doneness by 7 minutes a side and a
+10-minute rest.
+
+## What makes this method special
+
+Pan frying is the skirt's everyday method in three kitchens at once: the Mexican *comal*, the Chinese wok and the European
+frying pan. The comal gives an even brown rather than a hard sear, the wok gives the fastest cook of any record here, and the
+European pan sits between them; all of them rely on slicing across the grain, which the Swedish page states as its only
+technical instruction.
+
+## Summary
+
+Pan frying holds the cut's full four-group spread and its widest temperature range, 52–65 °C on the plate. Groups A, B, C
+and D are all present.

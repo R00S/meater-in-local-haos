@@ -125,3 +125,29 @@ A T-bone steak over live charcoal is one of the iconic preparations of American 
 7. Rest 5 minutes. Top with Café de Paris butter. Final serving temperature: **54–57 °C / 130–135 °F** (medium-rare, Australian steakhouse standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull (striploin) | Served at |
+|---|---|---|---|---|
+| 1. Francis Mallmann | Argentine | *jugoso* | 49–51 °C | 54–56 °C |
+| 2. Steven Raichlen | American barbecue | medium-rare | 51–53 °C | 55–57 °C |
+| 3. Lennox Hastie | Australian live fire | medium-rare | 50–52 °C | 54–57 °C |
+| 4. Bobby Flay | American | medium-rare | 52–54 °C | 55–57 °C |
+| 5. Neil Perry | Australian | medium-rare | 50–52 °C | 54–57 °C |
+
+Pulls run **49–54 °C** and served figures **54–57 °C**. Mallmann's 49–51 °C is the earliest and he says why: quebracho embers
+give 6–7 °C of carryover, and the T-bone's bone slows the centre. Raichlen pulls one degree later than he does on a gas grill
+for the same reason. Every record lands inside 54–57 °C.
+
+## What makes this method special
+
+A T-bone over coals is two steaks on one bone, and the records handle the difference the same way: the strip faces the
+hottest part of the fire and the fillet is kept toward the cooler side, then the whole steak rests long enough for the bone
+to even out. The bone is also why this method suits the cut — it holds heat and keeps the fillet from drying while the strip
+colours.
+
+## Summary
+
+Charcoal grilling is 49–54 °C at the striploin pull and 54–57 °C served, with the Argentine record earliest for carryover.
+Group B only; Groups A, C and D are missing.

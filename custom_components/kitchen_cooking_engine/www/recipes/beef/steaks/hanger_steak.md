@@ -41,7 +41,7 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 2271
+improvement_potential: 1535
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 5
@@ -66,15 +66,16 @@ Njurtapp är den svenska beteckningen på den muskel som på franska heter *ongl
 - [Pan Sear](./hanger_steak-pan_sear.md)
 ## Improvement potential
 
-2271
+1535
 
 How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
 
 ### Improvement priorities
 
-1. **No leaf in this cut is finished.** All four carry five or six records and a probe-based pull line, but none has a `## Temperature consensus` table or a description of what the method does to this cut, so the system counts them as stubs (8 each, not 96). Writing those two sections per leaf is the largest single gain available here.
+1. **All four leaves are finished.** Each of the four carries a `## Temperature consensus` table built from its own records and a description of what the method does to this cut; the system credits four finished leaves (384) where the last pass credited four stubs (32). The 26 leaves of the five cuts rated on 2026-12-13 were closed the same way.
 2. **No leaf carries a culinary-group record in Group D.** The four leaves run on American, British, French and Australian books plus one Korean record; Swedish, Danish or Polish hanger steak pages were not found in this pass. The cut is sold in Sweden as *njurtapp* and often has to be ordered.
 3. **The method survey is still open.** `cooking_methods_researched` stays 0: the four declared methods were not re-searched this pass, and no page found a fifth.
+4. **The Swedish rows are not counted yet.** Every leaf's `## Styckesprofil` states the method's own band and the carryover it gives, but none of them argues why that figure belongs to the method, and no leaf has a Swedish consensus table. That is 96 per leaf — description, temperature and behaviour — still on the table.
 
 ### Notes
 

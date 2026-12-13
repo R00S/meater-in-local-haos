@@ -138,3 +138,28 @@ Pannstekning är laxfiléns bästa vardagsmetod: en het gjutjärns- eller kolst�
 9. Rest 2 minutes. Scatter herbs. Final serving temperature: **55–57 °C / 131–135 °F** (medium, Australian standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Kenji López-Alt | American | medium | 50–52 °C | 52–54 °C |
+| 2. Michel Roux Jr. | French classical | *à peine cuit* | 52 °C | 54–55 °C |
+| 3. Nobu Matsuhisa | Japanese | medium | 52–54 °C | 54–57 °C |
+| 4. Heston Blumenthal | British | medium-rare | 48–50 °C | 50–52 °C |
+| 5. Neil Perry | Australian | medium | 52–54 °C | 55–57 °C |
+
+Pulls run **48–54 °C** and every record serves inside **50–57 °C**. Blumenthal is the lowest and says why — he holds that
+salmon's protein is at its best just below conventional medium-rare — and Nobu and Perry are the warmest because a miso or a
+herb crust keeps cooking after the fillet leaves the pan.
+
+## What makes this method special
+
+Pan searing is the only method in this cut that gives salmon a crisp skin, and every record here starts skin-side down in a
+hot pan and turns once. The French record turns for 30 seconds only; Kenji and Blumenthal both rest the fillet skin-side up so
+the crust does not steam.
+
+## Summary
+
+Pan searing is a 48–54 °C pull and a 50–57 °C serve, with skin-side-down crispness the shared technique. Groups A and B are
+present; C and D are missing.

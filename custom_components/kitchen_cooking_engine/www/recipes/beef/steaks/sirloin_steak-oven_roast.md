@@ -143,3 +143,30 @@ Ugnsstekning av ryggbiff sker bäst som omvänd searing: biffen går först i l�
 **Why it belongs here**: a four-step scale in a 125 °C oven, from a Swedish kitchen, for the same cut this file is about. It is the first Group D record in this leaf and it contradicts the reverse-sear logic the rest of the leaf is built on: ICA sears first and finishes low, and its medium-rare band is 55–57 °C for a piece that then rests in parchment, which is warmer than the 53–57 °C the American records serve.
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. America's Test Kitchen (reverse sear) | American | medium-rare | 48–50 °C | 53–57 °C |
+| 2. Heston Blumenthal (ultra-low) | British | rare to medium-rare | 50 °C, equal to the oven | 50–52 °C |
+| 3. Gordon Ramsay | British restaurant | medium-rare | 50–52 °C | 54–57 °C |
+| 4. Alice Waters | Californian | medium-rare | 52 °C | 55–57 °C |
+| 5. Fergus Henderson | British | medium-rare | 52–54 °C | 55–57 °C |
+| 6. ICA | Swedish | a four-step scale | 50–54 °C rare, 55–57 °C medium-rare | not stated |
+
+This leaf has the widest structure in the cut, because ICA prints a **four-step scale** rather than one figure: 50–54 °C for
+rare, 55–57 °C for medium-rare, 58–65 °C for medium-well and 70 °C for well done, in a 125 °C oven. The other five pull
+between 48 and 54 °C and serve at 50–57 °C, with Blumenthal's ultra-low oven again the only record whose pull is also its
+serving figure. ICA also states that it sears first and finishes low, which is the reverse of the two reverse-sear records.
+
+## What makes this method special
+
+An oven cooks a sirloin evenly but dries it out faster than a fattier cut, which is why the records either sear first and
+finish low (ICA, Ramsay) or roast low and sear last (ATK, Blumenthal). The Swedish page is the only record in the cut that
+prints more than one doneness for this method, and it is the reason the leaf can state a scale instead of a band.
+
+## Summary
+
+Oven roasting runs from a 48 °C reverse-sear pull to ICA's 70 °C well-done step, with medium-rare between 50 and 57 °C.
+Groups B and D are present; A and C are missing.

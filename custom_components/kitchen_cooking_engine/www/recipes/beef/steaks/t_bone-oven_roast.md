@@ -123,3 +123,28 @@ Ugnsstekning av T-benstek fungerar bäst som omvänd searing: först 120–135 �
 6. Rest 5 minutes. Serve with mustard and pickles. Final serving temperature: **53–56 °C / 127–133 °F** (rare to medium-rare, British standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull (striploin) | Served at |
+|---|---|---|---|---|
+| 1. America's Test Kitchen (reverse sear) | American | medium-rare | not printed | 53–57 °C |
+| 2. Gordon Ramsay | British restaurant | medium-rare | 50–52 °C | 54–57 °C |
+| 3. Heston Blumenthal (ultra-low) | British | medium-rare | 52 °C, equal to the oven | 52 °C |
+| 4. Alice Waters | Californian | medium-rare | 52 °C | 55–57 °C |
+| 5. Fergus Henderson | British | rare to medium-rare | 50–52 °C | 53–56 °C |
+
+Four records pull between **50 and 52 °C** in the striploin; Blumenthal's 52 °C oven cannot take the core above its own
+temperature, so his pull and his serving figure are the same. ATK's reverse-sear record prints no pull at all and only a
+53–57 °C serving band, which is recorded here as a page that prints none rather than given a borrowed figure.
+
+## What makes this method special
+
+An oven is the fairest way to cook a T-bone, because both muscles sit in the same air and the bone stops being a hot spot.
+The leaf holds both orders — roast low and sear last, or sear first and finish low — and the one thing they share is a probe
+in the strip and a rest of 5 minutes.
+
+## Summary
+
+Oven roasting is a 50–52 °C striploin pull and a 52–57 °C serve, with one record printing no pull. Group B only; Groups A,
+C and D are missing.

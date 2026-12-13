@@ -129,3 +129,28 @@ Sous vide ger laxfilén mest kontroll: filén försluts i vakuumpåse och hålls
 6. **Bath temperature: 52 °C (126 °F).** Final serving temperature: **52 °C / 126 °F** (medium, Hay's Australian standard — moist, just-set, barely translucent at the thickest centre).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Bath (= core) | Served at |
+|---|---|---|---|---|
+| 1. Kenji López-Alt | American | medium-rare to medium | 50–52 °C | 50–52 °C |
+| 2. Thomas Keller | American modernist | medium | 52 °C | 52 °C |
+| 3. Heston Blumenthal | British | medium-well | 56 °C | 56 °C |
+| 4. Joël Robuchon | French classical | *mi-cuit* | 48 °C | 48 °C |
+| 5. Donna Hay | Australian | medium | 52 °C | 52 °C |
+
+The bath is the serving figure, so this leaf is the widest in the cut at the low end: **48–56 °C**. Robuchon's 48 °C is
+*mi-cuit* and he says it is for sashimi-grade fish only; Blumenthal's 56 °C is the firmest and the only medium-well figure.
+Three records land on 52 °C, which is the cut's medium band.
+
+## What makes this method special
+
+Sous vide is the only method here in which the cook sets the exact core temperature and cannot overshoot it, so the leaf's
+figures are preferences rather than tolerances. Every record finishes with a 60-second skin-side sear, and the probe cannot
+go into a sealed bag — the circulator's set temperature is the target.
+
+## Summary
+
+Sous vide holds salmon at 48–56 °C and serves it at the same figure, with 52 °C the majority. Group B only; Groups A, C and
+D are missing.

@@ -132,3 +132,28 @@ Pannsearing är det snabbaste sättet att få picanhas fettkappa karamelliserad:
 8. Rest 5 minutes. Slice; drizzle with herb dressing. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, Australian standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Francis Mallmann | Argentine-Brazilian | *jugoso* | 50–52 °C | 53–56 °C |
+| 2. Kenji López-Alt | American | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Gordon Ramsay | British restaurant | medium-rare | 52–54 °C | 55–57 °C |
+| 4. Nobu Matsuhisa | Japanese-Brazilian | medium-rare | 52–54 °C | 55–57 °C |
+| 5. Donna Hay | Australian | medium-rare | 52–54 °C | 55–57 °C |
+
+Four of five records pull at **52–54 °C** and serve at 55–57 °C. Mallmann's 50–52 °C is the exception and it is the *jugoso*
+figure; he also notes that the fat keeps rendering during the rest, which is why he pulls early. The spread on the plate is
+53–57 °C.
+
+## What makes this method special
+
+A pan sears the fat cap directly, and every record here starts the steak cap down so the fat renders into the pan and the
+meat browns in it. Kenji's note is the useful one for this cut: the cap self-bastes the steak, so a picanha in a pan needs
+less added fat than a lean steak does.
+
+## Summary
+
+Pan searing picanha is a 52–54 °C pull and a 55–57 °C serve on four of five records, with the Argentine *jugoso* record 2 °C
+lower. Groups A and B are present; C and D are missing.

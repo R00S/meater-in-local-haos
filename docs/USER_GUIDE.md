@@ -688,6 +688,16 @@ first Swedish pages, both under the Swedish cut names *rostlock med kappa* and *
 gained ICA's 125 °C oven scale. The four hanger leaves and all the leaves of the other four cuts still carry no
 conclusions section, so they are counted as unfinished and their readings are high because of it. 88 cut files
 still carry no research rating.
+0.11.0.23 gave those 26 method pages the two sections they were missing, so the count of unfinished pages in those
+five cuts is now zero. Each page now has a temperature consensus table built from its own records — pull figure, served
+figure and the doneness name the page uses — and a paragraph on what its cooking method does to that cut. The tables are
+worth reading for the disagreements they expose: hanger steak's Korean pan-sear record cooks to 57–60 °C while the French
+records pull at 50–52 °C, and skirt steak's pan-fry page spans 55–65 °C because one record is a wok dish and another is a
+comal. The five cuts were then re-rated: hanger steak 1535, New York strip 415, picanha 1535, sirloin steak 319 and skirt
+steak 1471. Five more cuts got a rating. T-bone, salmon fillet and lobster tail had their pages closed the same way; Baltic
+herring was rated as it stood, since all six of its pages were already finished; whole salmon was measured only, and its
+2878 is a statement that its work is still ahead of it, not that the fish is bad. 83 cut files still carry no research rating.
+
 
 #### Example
 

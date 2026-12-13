@@ -153,3 +153,30 @@ På gasgrill blir picanha enklare att styra men tappar kolets rök: den jämna v
 **Why it belongs here**: the Swedish meat industry's own kitchen grills picanha to 54 °C and rests it fifteen minutes, which is the lowest serving figure in this leaf and the first Group D record in it. It also treats the cut's Swedish identity — rostlock med kappa — as the same piece, which is how a Swedish shopper finds it.
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Francis Mallmann | Brazilian-Argentine churrasco | *jugoso* | 50–52 °C | 54–56 °C |
+| 2. Steven Raichlen | American barbecue | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Jock Zonfrillo | Australian | medium-rare | 52 °C | 55–57 °C |
+| 4. Bobby Flay | American | medium-rare | 52–54 °C | 55–57 °C |
+| 5. Neil Perry | Australian | medium-rare | 52 °C | 55–57 °C |
+| 6. Svenskt Kött | Swedish | not named, 54 °C core | 54 °C core | 54 °C after a 15-minute rest |
+
+The leaf holds two bands. The churrasco record pulls at 50–52 °C and serves at 54–56 °C; the American and Australian records
+pull at 52–54 °C and serve at 55–57 °C; and the Swedish meat-industry record grills to a **54 °C core** and rests fifteen
+minutes, which lands it in the middle of both. The two South American-derived records are the lowest, which fits the cut's
+origin.
+
+## What makes this method special
+
+Picanha on a grill is cooked fat side down first so the cap renders into the fire, then turned and taken to the band; the
+churrasco records then slice it 1 cm thick and serve it with only coarse salt or chimichurri, and the Swedish record treats
+the same piece as *rostlock med kappa* and cuts the salted faces after the rest.
+
+## Summary
+
+Grilling picanha runs from a 50–52 °C *jugoso* pull to a 54 °C Swedish core, with everything served between 54 and 57 °C.
+Groups B and D are present; A and C are missing.

@@ -122,3 +122,27 @@ Pannstekning av ryggbiff sker på måttlig till hög värme med lite fett i pann
 5. Rest 5 minutes. Top with bone marrow butter to melt over the resting steak. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, Australian premium standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Delia Smith | British home cooking | medium-rare | 52–54 °C | 55–57 °C |
+| 2. Julia Child | French classical | *saignant* | 50–52 °C | 53–56 °C |
+| 3. Nigella Lawson | British contemporary | medium-rare | 52–54 °C | 55–57 °C |
+| 4. Nobu Matsuhisa | Japanese | medium-rare | 52–54 °C | 55–57 °C |
+| 5. Neil Perry | Australian | medium-rare | 52–54 °C | 55–57 °C |
+
+Four records pull at **52–54 °C** and serve at 55–57 °C; Child's French record pulls and serves 2 °C lower as *saignant*. The
+leaf is the tightest in the cut at the plate, a 4 °C band, and every record rests 5 minutes and finishes the pan with butter.
+
+## What makes this method special
+
+Pan frying is the mildest heat in the cut: moderate to high, a little fat as a buffer, and two minutes of basting at the end
+with butter, garlic and thyme. That gentleness matters for a lean cut, and the profiles in this leaf say so — the basting is
+there to put back what the sirloin does not have.
+
+## Summary
+
+Pan frying is the tightest leaf in the cut, 52–54 °C pulled and 55–57 °C served on four records, with the French *saignant*
+record 2 °C lower. Groups A and B are present; C and D are missing.

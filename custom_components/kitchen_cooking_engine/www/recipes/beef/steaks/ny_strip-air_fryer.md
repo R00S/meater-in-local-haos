@@ -122,3 +122,29 @@ Airfryern ger en New York strip (ryggbiff) jämn, cirkulerande hetta i en liten 
 7. Rest 5 minutes. Serve with herb salsa. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, Australian standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. America's Test Kitchen | American | medium-rare | 52–54 °C | 55–57 °C |
+| 2. Jamie Oliver | British | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Donna Hay | Australian | medium-rare | 52–54 °C | 55–57 °C |
+| 4. Nigella Lawson | British | medium-rare | 52–54 °C | 55–57 °C |
+| 5. Neil Perry | Australian | medium-rare | 52–54 °C | 55–57 °C |
+
+This is the most uniform leaf in the cut: all five records pull at **52–54 °C** and serve at **55–57 °C**. The air fryer
+moves heat by forced convection, so the surface dries and browns while the core climbs at a steady rate, and every record
+rests 5 minutes. No page names another doneness.
+
+## What makes this method special
+
+An air fryer is a small, fast convection oven, and that suits a strip: the moving air dries the surface so it colours without
+a pan of fat, and the 3–4 cm thickness is even enough not to need a two-zone cook. What the records add is what the machine
+lacks — a rest under loose foil, and a compound butter, chimichurri or mustard cream to put back the fat the strip's band
+does not render into a dry basket.
+
+## Summary
+
+Air frying is a single band, 52–54 °C pulled and 55–57 °C served, on five records from three countries. Group B only;
+Groups A, C and D are missing.

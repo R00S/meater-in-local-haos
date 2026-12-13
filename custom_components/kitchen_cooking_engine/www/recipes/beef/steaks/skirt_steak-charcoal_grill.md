@@ -126,3 +126,28 @@ Skirt steak over live charcoal is arguably its highest form — in taquero tradi
 7. Rest 3 minutes. Slice thin. Final serving temperature: **54–56 °C / 130–133 °F** (medium-rare, Australian live-fire tradition).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Diana Kennedy | Mexican (*arrachera* over mesquite) | medium-rare | 49–51 °C | 54–56 °C |
+| 2. Francis Mallmann | Argentine | *jugoso* | 48–50 °C | 54–56 °C |
+| 3. Steven Raichlen | American barbecue | medium-rare | 50–52 °C | 54–56 °C |
+| 4. Bobby Flay | American Southwest | medium-rare | 50–52 °C | 54–56 °C |
+| 5. Lennox Hastie | Australian live fire | medium-rare | 49–51 °C | 54–56 °C |
+
+This is the tightest leaf in the cut on the plate: all five records serve at **54–56 °C**. The pulls run 48–52 °C because
+the carryover over live coals is the largest of any method here — 5–7 °C, and Mallmann's quebracho fire the hottest — so the
+earlier pull is an allowance, not a different doneness.
+
+## What makes this method special
+
+Skirt over coals is street food in Mexico and *churrasco* in South America, and both traditions use the fire the same way: a
+very hot, short cook on a thin marinated cut, sliced across the grain and served in a tortilla or with chimichurri. The
+mesquite record is the only one that names its wood.
+
+## Summary
+
+Charcoal grilling gives the skirt its widest carryover allowance and its narrowest serve, 54–56 °C on all five records.
+Group B only is present on the plate; A, C and D are missing.

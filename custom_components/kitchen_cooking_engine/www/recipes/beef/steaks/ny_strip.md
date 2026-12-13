@@ -60,7 +60,7 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 1703
+improvement_potential: 415
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-27
 rest_time_min: 5
@@ -90,16 +90,17 @@ Ryggbiff, främre delen — *strip loin* i amerikansk styckning, som biff ofta s
 - [Sous Vide](./ny_strip-sous_vide.md)
 ## Improvement potential
 
-1703
+415
 
 How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
 
 ### Improvement priorities
 
-1. **No leaf in this cut is finished.** Seven leaves, five records each, all with a pulled probe figure and none with a `## Temperature consensus` table or a method description; the system counts seven stubs (56) where seven finished leaves would give 672.
-2. **Group A has one record in one leaf.** A Korean *채끝* pan-fry page was added on 2026-12-13 and it is the only Group A record in the cut; the other six leaves are Group B, with Group C appearing only where Ottolenghi is cited.
+1. **All seven leaves are finished.** Each one carries a `## Temperature consensus` table and a description of its method, so the system credits seven finished leaves (672) where the last pass credited seven stubs (56).
+2. **Group A is three leaves deep and one record deep.** The Korean *채끝* page in `pan_fry` and the Ottolenghi records in `grill` and `charcoal_grill` are the only Group A records; the other four leaves are Group B only.
 3. **Group D is still missing.** No Swedish, Danish or Polish strip steak page was read. The Swedish label is *ryggbiff* and the cut is sold sliced or as a whole *biffrad*.
-4. `cooking_methods_researched` stays 0: the seven declared methods were not re-surveyed, and no page found a method the list is missing.
+4. **The method survey is still open.** `cooking_methods_researched` stays 0: the seven declared methods were not re-surveyed, and no page found a method the list is missing.
+5. **The Swedish rows are not counted yet.** Every leaf's `## Styckesprofil` states the method's own band and the carryover it gives, but none of them argues why that figure belongs to the method, and no leaf has a Swedish consensus table. That is 96 per leaf — description, temperature and behaviour — still on the table.
 
 ### Notes
 

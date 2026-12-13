@@ -131,3 +131,28 @@ På grill är ryggbiffen ett av de vanligaste snitten i amerikansk BBQ, sydameri
 6. Rest 5 minutes. Dress herb salad; serve alongside. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, Australian standard).
 
 ---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Steven Raichlen | American barbecue | medium-rare | 52–54 °C | 55–57 °C |
+| 2. Francis Mallmann | Argentine asado | *jugoso* | 49–51 °C | 54–56 °C |
+| 3. Ottolenghi and Tamimi | Middle Eastern | medium-rare | 52 °C | 54–57 °C |
+| 4. Bobby Flay | American | medium-rare | 52–54 °C | 55–57 °C |
+| 5. Neil Perry | Australian | medium-rare | 52–54 °C | 55–57 °C |
+
+Four pages pull at **52–54 °C** and serve at 54–57 °C. Mallmann's 49–51 °C is the asado figure and it is lower for one
+reason he states himself: a charcoal fire carries over more than a pan does. Ottolenghi and Perry each print a single pull
+figure, 52 °C, and land in the same band.
+
+## What makes this method special
+
+Sirloin is the leaner half of the strip family and the grill suits it because the cut is wide and flat: a hard sear on both
+faces in the first minutes, then a shorter finish than a ribeye needs. The records differ in the marinade and the sauce —
+chimichurri, a herb salsa, a red chimichurri, a spice rub, a herb salad — and all of them name medium-rare.
+
+## Summary
+
+Direct grilling is a 52–54 °C pull and a 54–57 °C serve on four of five records, with the Argentine asado 2–3 °C lower.
+Groups A and B are present; C and D are missing.
