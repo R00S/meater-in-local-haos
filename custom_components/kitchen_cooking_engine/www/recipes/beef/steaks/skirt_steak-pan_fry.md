@@ -118,3 +118,25 @@ I panna är mellangärdet vanligt i mexikansk hemlagning på flat *comal*, i kin
 5. Rest 3 minutes. Slice; serve with flatbread and pickled cabbage. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, North African-Israeli tradition).
 
 ---
+
+### 6. Fajitas på marinerat mellangärde (Svenskt Kött, Sweden)
+**Source**: Svenskt Kött, *Fajitas på marinerat mellangärde*, https://svensktkott.se/recept/fajitas-pa-marinerat-mellangarde
+**Serves**: 4 · **Prep**: 1–2 h marinade · **Cook**: about 14 min · **Rest**: 10 min
+
+**Ingredients**
+- 500 g skirt steak (mellangärde)
+- marinade: ½ dl water, 1 tbsp rapeseed oil, 1 tsp ground cumin, 1 tsp salt, 2 garlic cloves, 2 krm black pepper
+- 2 yellow onions, 2 tbsp rapeseed oil, 1 red and 1 yellow pepper, a packet of fajita spice mix
+- tortillas, grated cheese, taco sauce, lettuce, tomatoes, sour cream, lime
+
+**Method**
+1. Mix the marinade and leave the meat in it in the fridge 1–2 hours.
+2. Take the meat out so it is at room temperature when it goes in the pan. Dry it and fry it in oil over high heat, about 7 minutes a side.
+3. Put it on a board and rest about 10 minutes.
+4. Soften the onions in oil over medium heat without colouring, add the peppers and cook until soft.
+5. Cut the meat into two pieces and slice each across the fibres from the long side — not from the short end, which makes it stringy.
+6. Warm the meat with the onion and pepper and the spice mix in a pan, adding a little water if it is dry.
+
+**Why it belongs here**: a Swedish meat-industry recipe for the cut under its Swedish name, mellangärde, and the first Group D record in this leaf. It gives no core temperature; the doneness is set by 7 minutes a side over high heat and a 10-minute rest, and the page's only technical instruction is about the direction of the cut. That silence is the point: the Swedish home version of this cut is cooked by time and by the grain, not by the probe.
+
+---

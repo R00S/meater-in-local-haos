@@ -11,7 +11,7 @@ cut_type: Steaks
 
 ## Cut profile
 
-The hanger steak (onglet in French, lombatello in Italian, nierenzapfen in German) hangs from the diaphragm of the animal between the last rib and the loin, connected to the spine by a single thick central sinew that runs the length of the muscle and is typically removed by the butcher before sale. Because there is only one hanger per animal and the muscle performs continuous respiratory work, the fibres are coarse and loosely aligned, producing an open, yielding texture that carries seasoning exceptionally well and releases abundant juices when cut. The flavour is the most mineral and intensely beefy of all common quick-cook cuts. Pan searing is ideally suited to the hanger because the direct conductive heat of a cast-iron or carbon-steel pan drives the Maillard reaction the cut needs before its lean interior overcooks; the loose grain structure expels moisture rapidly above 60 °C, making temperature precision more important here than with a more forgiving ribeye. Carryover is moderate — typically 3–5 °C — and because the steak is often thinner and less regular than a ribeye, probe placement in the thickest section of lean muscle is critical.
+Pan frying is the bistro way with a hanger, and it is a different cook from a hard sear. The steak goes into a pan that is hot but not scorching, often in butter rather than a high-smoke-point oil, and it stays there two to three minutes a side; the crust is a nut-brown butter crust rather than the black-edged char of a dry pan, and the pan is then used for the shallots and the pan sauce that the dish is served with. That gentler heat is what the cut needs: the hanger is thin and its fibres are coarse and loosely packed, so a very hot dry pan colours the surface and drives moisture out of the meat at the same time, while a butter pan browns the outside before the middle reaches the serving band. The sinew is the practical issue in a pan. Sinew-on, the steak is awkward to lay flat and is usually split along the membrane after cooking; sinew-removed, it is two flat pieces that fit the pan side by side. Keep the meat warm in a low oven between pan and plate, as the French service does, rather than resting it on the counter, and slice it across the grain.
 
 ## Styckesprofil
 
@@ -123,5 +123,31 @@ I panna steks njurtappen på medelhög värme i smör, gärna med en krossad vit
 4. **Pull at 52–54 °C (126–130 °F).** Bloomfield's standard: medium-rare.
 5. Remove to rest. Sauté shallots in pan drippings; deglaze with wine and vinegar; add stock and thyme; reduce; swirl in cold butter.
 6. Rest 5 minutes. Slice thin; pour red wine sauce over. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, American-British standard).
+
+---
+
+### 6. Onglet à l'Échalote, Parisian Style (French Cooking Academy)
+**Source**: The French Cooking Academy, *Parisian Hanger Steak*, https://www.thefrenchcookingacademy.com/recipes/hanger-steak-parisian-style
+**Serves**: 2 · **Prep**: 10 min · **Cook**: 4–6 min · **Rest**: kept warm in a 70–90 °C oven
+
+**Ingredients**
+- 400 g hanger steaks (*onglet*), trimmed of skin and excess fat, some fat left on
+- 50 g unsalted French butter
+- 80 g shallots, finely sliced lengthways
+- 4 tbsp or more red wine vinegar
+- salt and pepper
+- parsley, chopped
+
+**Method**
+1. Clean the meat, trim the skin and excess fat, and slice the steaks away from the chewy tendon strips.
+2. Slice the shallots lengthways and chop the parsley.
+3. Heat the oven to 70–90 °C.
+4. Pan fry the steak in heated oil over medium heat 2–3 minutes each side, depending on preference. Do not cook it past medium rare.
+5. Put the steaks in a dish, cover with foil and keep them warm in the oven.
+6. Lower the heat to medium, melt the butter in the steak juices, add the shallots and cook gently 3–4 minutes. Add the vinegar and reduce the liquid by half. Add salt and parsley.
+7. Take the steaks out, pour their juices into the shallot pan and mix.
+8. Slice the steaks 1–2 cm thick and spoon the shallot sauce over.
+
+**Why it belongs here**: a French home-teaching page with no probe figure at all. It states the doneness as a ceiling, not a temperature ("don't cook the steaks beyond medium rare"), and holds the meat in a 70–90 °C oven instead of resting it at room temperature — the last figure in this leaf that is not a core temperature. Nothing here changes the leaf's temperature band; it is recorded because it shows how the French bistro dish is actually taught.
 
 ---

@@ -1,7 +1,14 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 13 Dec 2026
-Last Change: v0.11.0.21 - Five more unrated beef cuts given a reading, from nine fetched pages. Tenderloin roast got
+Last Change: v0.11.0.22 - The grill leaf beef tenderloin roast was owed is in the tree, written from five fetched pages
+(ICA, Hank's True BBQ, Tasteline, Tasman Butchers, Weber Australia) and grouped B and D, and its method-research flag
+is now 1. Six more pages went into five more unrated cuts: hanger steak (the copied charcoal and pan-fry profiles
+rewritten, a French onglet page added), New York strip (first Group A record, a Korean 채끝 page with a Celsius pull
+table), picanha (first Group D, Svenskt Kött to 54 °C, and ICA's twice-grilled Swedish version), sirloin steak (ICA's
+125 °C scale in the oven leaf) and skirt steak (Svenskt Kött's mellangärde fajitas, so the Group D gap was the word
+and not the cooking). Readings 2271, 2271, 1703, 2303, 1607 and 2207. 88 cuts remain unrated.
+v0.11.0.21 - Five more unrated beef cuts given a reading, from nine fetched pages. Tenderloin roast got
 two Swedish low-oven records (ICA 55–57 °C, Arla 56–58 °C) and now covers Groups A–D; prime rib got its first
 Group C record, a Turkish whole ribeye at 200 °C for 45 minutes that states no core temperature; sirloin roast
 closed both of its gaps at once with a Japanese loin roast tested by skewer and a Swedish Ryggbiff i ugn; roasting
@@ -217,7 +224,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "c748fafef3"
+PANEL_VERSION = "99aaab6bc6"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

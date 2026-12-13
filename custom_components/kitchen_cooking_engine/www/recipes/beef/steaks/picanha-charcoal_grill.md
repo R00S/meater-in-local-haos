@@ -121,3 +121,24 @@ Picanha over live charcoal is the definitive Brazilian *churrasco* preparation �
 6. Rest 8 minutes. Slice thin; serve with ponzu for dipping. Final serving temperature: **54–56 °C / 130–133 °F** (medium-rare, Japanese-Brazilian fusion standard).
 
 ---
+
+### 6. Pampas Picanha Steak (ICA, Sweden)
+**Source**: ICA, *Pampas Picanha Steak*, https://www.ica.se/recept/pampas-picanha-steak-720757
+**Serves**: 8 · **Prep**: overnight marinade · **Cook**: over 60 min · **Rest**: 5 min, twice
+
+**Ingredients**
+- 1 kg rump beef or sirloin with the fat left on (rostbiff eller ryggbiff med fettet kvar)
+- 1–2 tsp mustard powder
+- salt and pepper
+- dip sauce: 3 tbsp mayonnaise, 1 tbsp American barbecue sauce, ½ tsp red Tabasco, 2 garlic cloves, juice of ½ lemon
+
+**Method**
+1. Score the fat and rub in the mustard powder. Put the meat in a bag and marinate in the fridge overnight.
+2. Set up the grill. Put the meat on indirect heat with the fat side down so the fat melts slowly. Turn after 10 minutes and move it over direct heat.
+3. Grill the meat all round, take it off and rest 5 minutes.
+4. Slice the meat into thick steaks and salt and pepper them.
+5. Grill the sliced steaks again over high heat until medium rare. Rest 5 minutes, cut into smaller pieces and serve with the dip sauce.
+
+**Why it belongs here**: ICA's Swedish version of the Brazilian dish, and the only record in this leaf that grills the meat twice — whole first, then in slices. It prints no core temperature at all, only "until medium rare" for the second pass, and uses rump or sirloin with the fat on rather than a named picanha, which is how the cut is sold in most Swedish shops.
+
+---

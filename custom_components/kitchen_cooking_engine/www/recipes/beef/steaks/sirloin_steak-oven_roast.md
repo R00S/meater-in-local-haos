@@ -123,3 +123,23 @@ Ugnsstekning av ryggbiff sker bäst som omvänd searing: biffen går först i l�
 6. Rest 10 minutes. Slice and serve with roasting juices. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, British standard).
 
 ---
+
+### 6. Ryggbiff i ugn (ICA, Sweden)
+**Source**: ICA, *Ryggbiff i ugn*, https://www.ica.se/recept/ryggbiff-i-ugn-724394
+**Serves**: 4 · **Prep**: 5 min · **Cook**: under 45 min at 125 °C · **Rest**: at least 10 min in parchment
+
+**Ingredients**
+- 600 g sirloin (ryggbiff)
+- 1 tsp salt, 3 krm black pepper
+- 1 tbsp oil, 1 tbsp butter
+
+**Method**
+1. Set the oven to 125 °C.
+2. Trim the meat of any membranes and season with salt and pepper.
+3. Brown it all round in the oil in a frying pan until it has good colour, add the butter and brown another minute.
+4. Put the meat in an ovenproof dish and roast in the middle of the oven. Use a digital thermometer: bloody/rare 50–54 °C, medium/medium rare 55–57 °C, medium well/medium 58–65 °C, well done 70 °C.
+5. Take it out and wrap it in baking parchment for at least 10 minutes before slicing.
+
+**Why it belongs here**: a four-step scale in a 125 °C oven, from a Swedish kitchen, for the same cut this file is about. It is the first Group D record in this leaf and it contradicts the reverse-sear logic the rest of the leaf is built on: ICA sears first and finishes low, and its medium-rare band is 55–57 °C for a piece that then rests in parchment, which is warmer than the 53–57 °C the American records serve.
+
+---

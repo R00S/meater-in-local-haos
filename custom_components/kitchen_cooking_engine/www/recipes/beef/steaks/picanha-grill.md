@@ -131,3 +131,25 @@ På gasgrill blir picanha enklare att styra men tappar kolets rök: den jämna v
 7. Rest 8 minutes. Slice; serve with salsa verde. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, Australian standard).
 
 ---
+
+### 6. Grillad picanha med potatissallad (Svenskt Kött, Sweden)
+**Source**: Svenskt Kött (Madeleine Landley), *Grillad picanha med potatissallad*, https://svensktkott.se/recept/grillad-picanha-med-potatissallad
+**Serves**: 4 · **Prep**: 10 min · **Cook**: not timed · **Rest**: 15 min
+
+**Ingredients**
+- 800 g Swedish rump cap with the cap on (rostlock med kappa / picanha)
+- 2 garlic cloves
+- 1 sprig thyme
+- 1 tbsp rapeseed oil
+- salt and black pepper
+
+**Method**
+1. Score a crosshatch into the fat cap. Press the garlic, chop the thyme, rub the meat with oil and work in the garlic, thyme and salt.
+2. Light the grill; with charcoal, wood or briquettes, put the fuel at one end so there is a hotter and a cooler zone.
+3. Grill the meat first at the higher temperature so it takes colour, then lower the heat or move it to the cooler side for indirect heat. Turn it regularly and grill until the core reaches 54 °C.
+4. Put the lid on while grilling, but watch that dripping fat does not catch fire. Grind black pepper over at the end.
+5. Rest 15 minutes, then cut into 1 cm slices and salt and pepper the cut faces.
+
+**Why it belongs here**: the Swedish meat industry's own kitchen grills picanha to 54 °C and rests it fifteen minutes, which is the lowest serving figure in this leaf and the first Group D record in it. It also treats the cut's Swedish identity — rostlock med kappa — as the same piece, which is how a Swedish shopper finds it.
+
+---

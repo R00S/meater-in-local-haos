@@ -41,7 +41,7 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: unrated
+improvement_potential: 2207
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 3
@@ -67,10 +67,20 @@ Mellangärde — *skirt steak* på engelska — är en tunn muskel som sitter st
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2207
+
+How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
 
 ### Improvement priorities
 
-1. Missing Culinary Group D tradition — add a Scandinavian, Polish, Russian, or Baltic recipe to one of the leaf files. Skirt steak is not a traditional Group D cut; the closest equivalent is thin beef *biffstek* (Swedish), but that typically uses thicker cuts. Further probing needed.
+1. **No leaf in this cut is finished.** Four leaves, five or six records each, none with a `## Temperature consensus` table or a method description; the system counts four stubs (32) where four finished leaves would give 384.
+2. **The Swedish name is the way in, and it was found.** The old note said the cut had no Group D tradition. Svenskt Kött's *Fajitas på marinerat mellangärde* was added to `pan_fry` on 2026-12-13: 7 minutes a side over high heat, 10 minutes' rest, and no core temperature. *Mellangärde* is the Swedish cut and the page uses it, so the gap was the word *skirt steak*, not the cooking.
+3. **Group C is one page deep.** Ottolenghi's chermoula record carries the group in two leaves, and the Swedish record added nothing to it.
+4. `cooking_methods_researched` is 1 and stays there: no fifth method turned up in this pass.
+
+### Notes
+
+- The Swedish record's own instruction is about the direction of the cut, not the probe, and it is recorded that way rather than given a borrowed figure.
+- Records 1–5 of every leaf are book citations without a URL.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

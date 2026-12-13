@@ -11,7 +11,7 @@ cut_type: Steaks
 
 ## Cut profile
 
-Hanger steak over live charcoal adds an important dimension to this already intensely flavoured cut. The fat-and-flavour drippings from the hanging muscle hit the hot coals and combust into brief flare-ups, depositing charred aromatic compounds onto the steak surface. This combination of deep beef flavour + charcoal smoke + char edge makes the hanger steak over charcoal one of the most intensely flavoured steak preparations achievable. The sinew-containing version (some butchers leave the central connective tissue) is convenient to cook whole and split post-resting; the sinew-removed version cooks as two thin separate muscles. Carryover from a very hot charcoal fire is 5–7 °C.
+Charcoal suits the hanger for one reason: the muscle is thin, and a live fire can colour both faces of it before the centre moves. Dripping fat and juice burn on the coals and throw a smoke that lands on the crust and not on the inside, so the steak picks up the fire in four minutes a side without drying. The two ways butchers sell it behave differently on the grate: sinew-on, the piece is thick enough to grill whole and is split along the membrane after the rest, which also means the centre is protected from the direct heat; sinew-removed, it is two flat muscles that take the fire on both faces and finish fast. The coals also make the rest matter. The surface of a hanger over white embers is far hotter than its centre, so the internal temperature keeps rising after it comes off the grate — 5–7 °C, more than a pan gives it — and a steak pulled at the serving figure will pass it. Keep a cool side of the grate free: the drips flaring up are the method's own hazard, and the fire is hottest where the fat lands.
 
 ## Styckesprofil
 

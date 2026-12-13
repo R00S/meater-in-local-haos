@@ -140,3 +140,27 @@ Pannstekning av New York strip (ryggbiff) på medelhög till hög värme passar 
 7. Rest 5 minutes. Squeeze lemon juice over; serve. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, Australian standard).
 
 ---
+
+### 6. 채끝살 스테이크 (Cookpick, Korea)
+**Source**: Cookpick (요리픽), *채끝살스테이크 황금레시피*, https://cookpick.kr/chaekkeutsal-steak-golden-recipe
+**Serves**: 2 · **Prep**: 30–60 min tempering · **Cook**: about 5 min · **Rest**: 5 min
+
+**Ingredients**
+- 2 strip steaks (채끝살), 2.5 cm thick, about 400 g
+- 1 tsp coarse salt
+- black pepper
+- 1 tbsp high-smoke-point oil
+- 30 g butter
+- 4 garlic cloves, crushed
+- 2 sprigs rosemary or thyme
+
+**Method**
+1. Take the meat out 30 minutes to an hour before cooking, dry it well and salt both faces and the sides. Score the fat band in two or three places so the steak does not curl.
+2. Heat a cast-iron pan over high heat 3–4 minutes, add the oil and put the steak in when it just smokes. Do not touch it for 2 minutes, until a deep brown crust forms.
+3. Turn and cook 2 minutes, then hold the steak on its fat band for 30 seconds.
+4. Lower to medium heat, add butter, crushed garlic and rosemary, tilt the pan and spoon the foaming butter over for 1–2 minutes. Take it out when the centre reads 52 °C.
+5. Rest 5 minutes under loose foil, then slice 1 cm thick against the grain.
+
+**Why it belongs here**: the page prints a whole pull table in Celsius — rare 48 °C, medium rare 52 °C, medium 57 °C, well done 65 °C — and says plainly that the meat rises another 3–5 °C while it rests, so the pull is 3–5 °C under the serving point. It is the first Group A record in this leaf, and its medium-rare pull is the same figure the Western records use.
+
+---

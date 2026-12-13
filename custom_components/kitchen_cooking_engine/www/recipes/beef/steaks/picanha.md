@@ -57,7 +57,7 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: 2303
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-27
 rest_time_min: 10
@@ -82,12 +82,20 @@ Picanha är det portugisiska namnet på den detalj som i svensk butik oftast sä
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2303
+
+How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — survey all cooking methods appropriate for picanha; update `methods:` list; set `cooking_methods_researched: 1`
-2. Group C tradition missing — find a Moroccan, Turkish, Lebanese, or other Group C picanha-adjacent recipe
-3. Group D tradition missing — find a Polish, Swedish, or other Group D recipe using rump cap or sirloin cap cut
+1. **No leaf in this cut is finished.** Four leaves, five or six records each, none with a `## Temperature consensus` table or a method description, so the system counts four stubs (32) where four finished leaves would give 384.
+2. **Group C is missing everywhere.** No Turkish, Lebanese, Moroccan or other Group C page for the rump cap was found; the cut's Brazilian and Argentine home is not a group in the table, and Brazilian pages were not added as a substitute for one.
+3. **Group D rests on two pages.** Svenskt Kött grills to 54 °C and rests 15 minutes; ICA grills twice and states no figure. No oven or pan page from a Group D kitchen was read.
+4. `cooking_methods_researched` stays 0: no fifth method turned up, but the four declared ones were not re-surveyed either.
+
+### Notes
+
+- Neither Swedish page uses the word *picanha* as the cut's Swedish name alone: Svenskt Kött calls it *rostlock med kappa* or *rostbiffslock*, and ICA's page buys *rostbiff eller ryggbiff med fettet kvar*. The Swedish profile already says this.
+- Records 1–5 of every leaf are book citations without a URL.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

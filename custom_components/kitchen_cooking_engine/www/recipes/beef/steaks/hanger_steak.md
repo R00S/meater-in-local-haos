@@ -41,7 +41,7 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: unrated
+improvement_potential: 2271
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 5
@@ -66,12 +66,19 @@ Njurtapp är den svenska beteckningen på den muskel som på franska heter *ongl
 - [Pan Sear](./hanger_steak-pan_sear.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2271
+
+How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Method file `hanger_steak-charcoal_grill.md` copies parent cut profile — rewrite `hanger_steak-charcoal_grill.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-3. Method file `hanger_steak-pan_fry.md` copies `hanger_steak-pan_sear.md` — rewrite `hanger_steak-pan_fry.md`'s cut profile — it must describe what the pan sear method does to this cut, not repeat another method's prose
+1. **No leaf in this cut is finished.** All four carry five or six records and a probe-based pull line, but none has a `## Temperature consensus` table or a description of what the method does to this cut, so the system counts them as stubs (8 each, not 96). Writing those two sections per leaf is the largest single gain available here.
+2. **No leaf carries a culinary-group record in Group D.** The four leaves run on American, British, French and Australian books plus one Korean record; Swedish, Danish or Polish hanger steak pages were not found in this pass. The cut is sold in Sweden as *njurtapp* and often has to be ordered.
+3. **The method survey is still open.** `cooking_methods_researched` stays 0: the four declared methods were not re-searched this pass, and no page found a fifth.
+
+### Notes
+
+- `charcoal_grill` and `pan_fry` no longer copy another file's profile. The charcoal leaf's English profile was the cut file's profile word for word and the pan-fry leaf's was the pan-sear leaf's; both were rewritten on 2026-12-13 from what the method does to the cut.
+- Records 1–5 of every leaf are book citations without a URL; the French Cooking Academy page added to `pan_fry` is the only URL-bearing record in the cut.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

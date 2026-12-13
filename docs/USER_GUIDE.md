@@ -675,6 +675,20 @@ Australian shopping word. Filet mignon's pan-fry page gained two Swedish records
 own guidance, which prints both a thermometer scale and a juice-reading scale for the same steak. 93 cut files
 still carry no research rating.
 
+0.11.0.22 wrote the grill leaf for beef tenderloin roast and gave five more beef cuts a rating. A whole fillet on a
+barbecue is cooked in two heats, and the five pages show both orders: direct heat first and then the cooler side of
+the grate, or a low indirect roast followed by a last hard sear. ICA cuts the fillet into 3 cm slices before it goes
+on the grill and takes them to 58 °C, which leaves nothing to carry over; Hank's True BBQ cooks a 3 kg fillet whole
+at 110–130 °C, pulls it at 56 °C and says the rest adds 2–3 °C; Tasman Butchers pulls at 56–58 °C and takes it to
+62–65 °C while it rests. The leaf records that Weber's 40–44 °C is a pull for a sear and not a serving temperature,
+because reading it as one would put it 15 °C below every other page. Of the five older cuts, hanger steak had two
+method texts that were copies of another file and now describes what charcoal and a butter pan do to it; New York
+strip gained its first Korean page, which prints a whole pull table in Celsius; picanha and skirt steak gained their
+first Swedish pages, both under the Swedish cut names *rostlock med kappa* and *mellangärde*; and sirloin steak
+gained ICA's 125 °C oven scale. The four hanger leaves and all the leaves of the other four cuts still carry no
+conclusions section, so they are counted as unfinished and their readings are high because of it. 88 cut files
+still carry no research rating.
+
 #### Example
 
 After selecting **Lamb Shank** in the Lamb → Roasts category, the Cut Profile card shows

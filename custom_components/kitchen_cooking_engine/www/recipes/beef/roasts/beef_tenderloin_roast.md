@@ -11,6 +11,7 @@ usda_safe_c: 63
 usda_safe_f: 145
 recommended_doneness: medium_rare
 methods:
+- grill
 - oven_roast
 doneness:
 - name: rare
@@ -46,8 +47,8 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 2687
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2271
+cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
 rest_time_max: 20
@@ -67,18 +68,19 @@ Oxfilén sitter på insidan av ryggraden och är den muskel som arbetar minst i 
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
+| grill | [beef_tenderloin_roast-grill.md](beef_tenderloin_roast-grill.md) | ✅ 5 records — Groups B, D |
 | oven_roast | [beef_tenderloin_roast-oven_roast.md](beef_tenderloin_roast-oven_roast.md) | ✅ 7 records — Groups A, B, C, D |
 
 ## Improvement potential
 
-2687
+2271
 
 How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
 
 ### Improvement priorities
 
-1. **A grilled whole fillet is found and not written.** ICA publishes *Grillad oxfilé* (https://www.ica.se/recept/grillad-oxfile-728919), a whole fillet cooked on the grill. `methods:` lists oven_roast only, so a leaf is owed for it. Found on 2026-12-13 and not written, which is why `cooking_methods_researched` stays 0.
-2. The leaf's English `## Cut profile` was a copy of this file's profile until 2026-12-13 and now describes what the oven does to the cut. Check the five book-cited rows (1–5) against pages when the leaf is next opened; they carry book citations, not URLs.
-3. Group A inside the leaf rests on one Japanese-Australian record and its Wagyu variant; a Chinese or Korean whole-fillet roast is still missing.
+1. **The grill leaf has no Group A and no Group C record.** Five pages were read for it on 2026-12-13 (ICA, Hank's True BBQ, Tasteline, Tasman Butchers, Weber Australia) and gave Group B and Group D only. A Japanese, Korean or Turkish whole fillet on a barbecue is still to be found and read.
+2. **Five rows of the oven leaf are book citations without URLs.** Rows 1–5 carry a chef and a title but no page; they need a fetched page or an honest note that the book is the source.
+3. Group A inside the oven leaf rests on one Japanese-Australian record and its Wagyu variant; a Chinese or Korean whole-fillet roast is still missing.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
