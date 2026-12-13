@@ -12,6 +12,8 @@ usda_safe_f: 160
 recommended_doneness: done
 methods:
 - oven_roast
+- slow_cooker
+- smoker
 doneness:
 - name: done
   target_c: 71
@@ -22,7 +24,7 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 2751
+improvement_potential: 1983
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -52,28 +54,37 @@ follow Livsmedelsverket rather than USDA.
 ## Research files by cooking method
 
 - [Oven Roast](./meatloaf-oven_roast.md)
+- [Slow Cooker](./meatloaf-slow_cooker.md)
+- [Smoker](./meatloaf-smoker.md)
+
+## Method survey (2026-12-13)
+
+A fetched survey of what is actually done with a meatloaf found three methods worth a leaf: the oven it is baked
+in, the slow cooker and the smoker. The first two leaves were written in this pass from ten fetched pages, and
+both are American to the last record. The survey also found a fourth method that is **not** in the tree: the
+fetched Rachel Cooks page links its own air-fryer meatloaf version, so an air-fryer loaf exists as a written
+recipe. That single method is the reason `cooking_methods_researched` is still 0 — the survey is finished but one
+found method has no leaf yet, and the flag means "nothing found and nothing left", not "most of it done".
+
 ## Improvement potential
 
-**2751** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+**1983** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
-The rows it counts: 128 cut file, 96 leaf (one, at the gate), 128 records (four), 64 culinary groups (two labelled
-instances), 32 method description, 32 numeric temperature section, 32 leaf behaviour, 64 cut temperatures, 32 safe
-temperature, 96 cut behaviour (both profiles reason across the 68–72 °C pull, the 5–8 °C carryover and the chalky
-slice above 72 °C).
+The rows it counts: 128 cut file, 288 leaves (three, at the gate), 448 records (fourteen), 128 culinary groups (four
+labelled instances), 96 method descriptions, 96 preferred-temperature discussions, 96 leaf behaviour, 64 cut
+temperatures, 32 safe temperature, 96 cut behaviour.
 
 What is open, and where the next pass would gain most:
 
-1. **One leaf for the whole cut.** The loaf is baked in an oven and nothing else here is written up: no smoker, no
-   slow cooker, no air fryer, no pressure cooker, and `cooking_methods_researched` stays 0 because none of those
-   questions has been asked. A loaf is a shape, not a method, which is why this cut has the most leaves owed in the
-   ground folder.
-2. **No Group A and no Group C record anywhere.** The four records are American, Swedish and British books. A
-   spiced minced-meat loaf exists in several Group A and C kitchens and none of it is in this file.
-3. **The 68–72 °C pull has no fetched page behind it.** All four records are book citations from an earlier pass and
-   none was re-verified against the printed page in this pass; the cavernous carryover band they report (5–8 °C)
-   is exactly what a fetched, probed loaf page would settle.
-4. **The leaf never states an oven temperature against a loaf size.** 175–190 °C is in the profile; the four records
-   spread 60–80 minutes over loaves from 700 g to 1.1 kg and nobody gives minutes per 500 g.
+1. **The air-fryer loaf, and nothing else in the method tree.** The survey named it and did not write it. Everything
+   already in the tree — oven, slow cooker, smoker — is covered.
+2. **No Group A and no Group C record anywhere.** Fourteen records now, and every one of them is American or
+   British. A spiced minced-meat loaf exists in several Group A and Group C kitchens and none of it is in this file.
+3. **No record states minutes per 500 g.** The smoker leaf spans 70 minutes to 4 hours on loaves of 700 g to 1.2 kg
+   because pit temperature, not weight, is what its pages vary. The oven leaf has the same hole.
+4. **The 155 °F pull in the slow-cooker leaf sits below the USDA floor.** America's Test Kitchen pulls at 155 °F and
+   broils afterwards; the other four pages pull at 160–170 °F. The file records the contradiction and does not
+   resolve it.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

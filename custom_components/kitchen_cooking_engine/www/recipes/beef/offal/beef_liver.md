@@ -11,6 +11,8 @@ usda_safe_c: 71
 usda_safe_f: 160
 recommended_doneness: well_done
 methods:
+- air_fryer
+- grill
 - pan_fry
 - pan_sear
 doneness:
@@ -31,7 +33,7 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 2399
+improvement_potential: 1599
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-28
 rest_time_min: 2
@@ -50,31 +52,41 @@ Nötlever är en klassiker i svensk husmanskost och en av de mest näringstäta 
 
 ## Research files by cooking method
 
+- [Air Fryer](./beef_liver-air_fryer.md)
+- [Grill](./beef_liver-grill.md)
 - [Pan Fry](./beef_liver-pan_fry.md)
 - [Pan Sear](./beef_liver-pan_sear.md)
+
+## Method survey (2026-12-13)
+
+The survey asked the question the old file left open — is liver grilled, boiled or air fried anywhere — and the
+answer is yes to two of the three, with fetched pages behind both. Truly `grill` is the method the cut image was
+missing: Turkey (ciğer şiş), South Africa (braai) and Persia (jigar) all grill liver, and two northern European
+pages print core temperatures for it. The air fryer is an appliance method with no tradition and four pages. The
+one method the survey found and did **not** write up is boiling, which is how liver for pâté and leverpastej is
+cooked; that is a real method and it is the reason `cooking_methods_researched` stays 0.
+
 ## Improvement potential
 
-**2399** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+**1599** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
-The rows it counts: 128 cut file, 192 leaves (two at the gate), 288 records (nine), 192 culinary groups (six
-labelled instances), 64 method descriptions, 64 leaf behaviour, 32 safe temperature, 96 cut behaviour (both profiles
-reason across the 60–66 °C window, the 1–2 °C carryover of a thin slice and the drying that follows). **No row is
-taken for source-stated preferred temperatures**: the pan fry leaf's own table warns that no source in it prints a
-probe figure, and that warning is now written into the leaf as an open contradiction rather than a quote.
+The rows it counts: 128 cut file, 384 leaves (four, at the gate), 480 records (nineteen), 288 culinary groups (nine
+labelled instances), 128 method descriptions, 64 preferred-temperature discussions (grill and air fryer), 128 leaf
+behaviour, 32 safe temperature, 96 cut behaviour. **The cut still earns no row for verified cut-level preferred
+temperatures**: the frontmatter bands are the app's convention, and the pan-fry leaf's warning that no source in it
+prints a probe figure stands.
 
 What is open, and where the next pass would gain most:
 
-1. **The leaf contradicts itself, and the contradiction is the finding.** Its recipe entries carry 60–66 °C and its
-table says no source states a temperature at all. One fetched page that prints a probe figure for liver settles
-which of the two is true — and would earn the temperature rows this cut currently cannot claim.
-2. **No Group A and no Group C in `pan_sear`.** Five European records in that leaf, two of them British, while its
-   own profile says the method belongs to South Asian, East African and South American kitchens. The profile's claim
-   is unsourced under it.
-3. **The method survey is not finished.** `cooking_methods_researched` stays 0: pan fry and pan sear are the two
-declared methods and nobody has asked whether liver is grilled on skewers in Turkey, boiled for pâté, or cooked in
-   an air fryer.
-4. **The 60–66 °C band has no Group A number in it.** Jaffrey's 63–66 °C is the Indian figure and it comes from a
-   book citation, not a fetched page, which is why the band leans European.
+1. **Boiling for pâté is the method left unwritten**, and the flag stays 0 because of it.
+2. **No Group A record in the grill leaf.** The cut profile names South Asian kitchens for grilled liver and the
+   survey did not find a page there with a method and a time, so the claim is still unsourced under it.
+3. **The 60 °C and the 71 °C pulls are 11 °C apart and both are fetched.** Grillfürst and Peter's Farm pull at
+   58–62 °C, Girls Can Grill at 160 °F. The air-fryer leaf splits the same way. Nothing in the tree reconciles the
+   two, and the split follows the country's safety rule rather than the meat.
+4. **The pan-fry leaf still contradicts itself.** Its entries carry 60–66 °C and its table says no source states a
+   temperature. The new grill leaf proves that liver pages can print figures; the pan-fry leaf has not been
+   re-fetched to find one.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -638,6 +638,18 @@ agree within three degrees, 160 °F to 165 °F, and all of them say the number i
 liver file also now says out loud what was already true: its recipes quote 60–66 °C while its own table states that
 no source prints a figure. 98 cut files still carry no research rating.
 
+0.11.0.19 went back to three of those cuts — meatloaf, beef liver and beef tongue — because they had been given a
+reading without any new research. They now have six new pages and thirty fetched records between them.
+Meatloaf gained a smoker page and a slow-cooker page, and both are American from first record to last: the smoker
+splits 160 °F against 165 °F, and the slow cooker lets a test kitchen pull at 155 °F while a home blog waits for
+170 °F. Beef liver gained a grill page, which is the first page in that cut where a source prints a probe figure
+at all — 58–62 °C in Germany and the Netherlands, 71 °C in the United States, for the same slice. It also gained
+an air-fryer page, where the same 11 °C split appears. Beef tongue gained a pressure-cooker page, where five cooks
+give 20 to 90 minutes for tongues of the same weight and four of the five never use a thermometer, and a grill
+page that turned out to hold two different dishes: raw Japanese slices grilled for two minutes, and a simmered
+Mexican tongue finished at 160 °F or 203 °F. All three cuts name the one method the survey found and did not
+write, so their method-research flag stays 0 on purpose. 98 cut files still carry no research rating.
+
 #### Example
 
 After selecting **Lamb Shank** in the Lamb → Roasts category, the Cut Profile card shows
