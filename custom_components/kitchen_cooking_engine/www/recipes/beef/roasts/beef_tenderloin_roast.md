@@ -46,7 +46,7 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: 2687
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -65,15 +65,20 @@ Oxfilén sitter på insidan av ryggraden och är den muskel som arbetar minst i 
 
 ## Research files by cooking method
 
-- [Oven Roast](./beef_tenderloin_roast-oven_roast.md)
+| Method | Leaf file | Status |
+|--------|-----------|--------|
+| oven_roast | [beef_tenderloin_roast-oven_roast.md](beef_tenderloin_roast-oven_roast.md) | ✅ 7 records — Groups A, B, C, D |
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2687
+
+How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Method file `beef_tenderloin_roast-oven_roast.md` copies parent cut profile — rewrite `beef_tenderloin_roast-oven_roast.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-3. Missing Culinary Group D tradition(s) — add Culinary Group D source recipes to method leaf files — each tradition needs at least one recipe across the method files
+1. **A grilled whole fillet is found and not written.** ICA publishes *Grillad oxfilé* (https://www.ica.se/recept/grillad-oxfile-728919), a whole fillet cooked on the grill. `methods:` lists oven_roast only, so a leaf is owed for it. Found on 2026-12-13 and not written, which is why `cooking_methods_researched` stays 0.
+2. The leaf's English `## Cut profile` was a copy of this file's profile until 2026-12-13 and now describes what the oven does to the cut. Check the five book-cited rows (1–5) against pages when the leaf is next opened; they carry book citations, not URLs.
+3. Group A inside the leaf rests on one Japanese-Australian record and its Wagyu variant; a Chinese or Korean whole-fillet roast is still missing.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

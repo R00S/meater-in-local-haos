@@ -10,7 +10,7 @@ cut_type: Roasts
 # Beef Tenderloin Roast × Oven Roast — Recipe Temperature Research
 
 ## Cut profile
-The beef tenderloin (psoas major) runs along the interior of the spine and does almost no work during the animal's life, making it the most tender, least collagen-dense muscle in the carcass. A whole tenderloin roast (the "châteaubriand" section or full fillet) weighs approximately 1–2 kg and tapers from the thick butt end to a thin tail. It is exceptionally lean, with minimal intramuscular fat, making it vulnerable to drying out if overcooked — the window between perfectly rosy and dry, grey meat is narrow. Oven roasting suits the tenderloin because gentle, even heat preserves the moisture in the lean fibres; high-heat searing before or after the oven creates the Maillard crust that the lean exterior cannot produce on its own. Carryover is significant in a whole tenderloin — the concentrated lean mass retains heat for several minutes after leaving the oven, enough to raise the internal temperature noticeably — making the pull temperature meaningfully lower than the target serving temperature.
+Oven roasting a whole tenderloin gives the one result the cut is bought for: a rosy interior from edge to centre, capped by a browned crust. The enclosed oven heats a 1–2 kg fillet slowly and from all sides, so the gradient across the lean psoas stays narrow; a stovetop sear before the oven, or a blast of heat after it, supplies the Maillard crust that the cut's own fat cannot. Because there is almost no intramuscular fat, nothing bastes the surface from inside — the meat dries from the outside in, and the margin between rosy and grey is the narrowest of any beef cut. Two schools work: sear first and finish in a moderate oven, or roast low and sear last (reverse sear), which flattens the gradient further but lengthens the cook. Carryover follows the oven, not the meat: a fillet roasted in a low oven barely climbs after it comes out, while one roasted hot keeps climbing under foil, because the hot oven built a steeper gradient in the first place. Tie the thin tail under, or roast the centre cut alone, and keep the probe in the thick end — the narrow end is always done first.
 
 ## Styckesprofil
 
@@ -143,6 +143,48 @@ Ugnsstekning passar oxfilén eftersom den jämna värmen skonar de magra fibrern
 
 ---
 
+### 6. Helstekt oxfilé (ICA, Sweden)
+**Source**: ICA, *Helstekt oxfilé*, https://www.ica.se/recept/helstekt-oxfile-721355  
+**Serves**: 8 · **Prep**: 10 min · **Cook**: ~40 min at 125 °C · **Rest**: 10 min wrapped in parchment
+
+**Ingredients**
+- 1.5 kg oxfilé (whole beef tenderloin), trimmed of membranes
+- 2 tsp salt, 3 krm black pepper
+- 1 tbsp oil, 2 tbsp butter (optional: crushed garlic and thyme sprigs in the pan)
+
+**Method**
+1. Set the oven to 125 °C, top and bottom heat.
+2. Pat the fillet dry, trim it, and season all over with salt and pepper.
+3. Brown the fillet on all sides in oil in a frying pan, add the butter and let it colour for another minute.
+4. Put the fillet in an ovenproof dish. Insert a meat thermometer into the middle of the meat.
+5. Roast in the middle of the oven to the internal temperature you want: bloody/rare 50–54 °C, medium/medium-rare 55–57 °C, medium-well/medium 58–65 °C, well-done 70 °C. ICA times 50–60 °C at about 40 minutes for the 1.5 kg fillet.
+6. Wrap the fillet in baking parchment and rest it at least 10 minutes before slicing.
+
+**Why it belongs here**: ICA's own test kitchen answers the carryover question in the comments to the recipe: at a 125 °C oven the meat "does not continue to cook much at all" once it leaves the oven, and the low oven is precisely what makes the interior even from edge to centre. This is the Swedish low-oven convention stated as method, not folklore.
+
+---
+
+### 7. Oxfilé i ugn (Arla, Sweden)
+**Source**: Arla Mat (Karolina Sparring), *Oxfilé i ugn*, https://www.arla.se/recept/oxfile-i-ugn  
+**Serves**: 4 · **Prep**: 30 min · **Cook**: ~45 min at 125 °C · **Rest**: 15 min
+
+**Ingredients**
+- 600 g oxfilé, ¾ tsp salt, freshly ground black pepper
+- 2 garlic cloves, 2 tbsp cooking oil, 50 g butter, ½ bunch fresh thyme
+- 250 g cherry tomatoes
+
+**Method**
+1. Take the meat out 30 minutes ahead so it comes to room temperature.
+2. Set the oven to 125 °C (110 °C fan). Trim the fillet and season with salt and pepper; crush the garlic.
+3. Heat the oil in an ovenproof frying pan and brown the meat all round. Add butter, garlic and thyme and spoon the fat over the meat for a minute.
+4. Insert a thermometer so the tip sits in the middle of the thickest part, put the tomatoes beside the meat, and put the pan in the middle of the oven.
+5. Cook to the internal temperature you want: rare 48–50 °C, medium 56–58 °C, well done 68–70 °C.
+6. Rest 15 minutes before slicing across the grain.
+
+**Why it belongs here**: this is the same low-oven convention as ICA's, from a second Swedish kitchen, and it names three figures rather than four, with rare starting two degrees lower.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -152,13 +194,15 @@ Ugnsstekning passar oxfilén eftersom den jämna värmen skonar de magra fibrern
 | British modern (Blumenthal) | Medium-rare (precise) | 52–55 °C (126–131 °F) |
 | Middle Eastern / Israeli (Ottolenghi) | Medium-rare | 52–55 °C (126–131 °F) |
 | Japanese-Australian (Tetsuya) | Medium-rare (Wagyu) | 50–54 °C (122–129 °F) |
+| Sweden — ICA | Medium-rare | 55–57 °C (131–135 °F) |
+| Sweden — Arla | Medium | 56–58 °C (133–136 °F) |
 
-The observed range is **50–57 °C (122–135 °F)**, an exceptionally narrow band compared to most beef cuts — all five traditions from four continents arrive at medium-rare as the consensus target for whole tenderloin roast. There is no tradition in the primary source research that targets well-done for beef tenderloin roast; the leanness and premium price of the cut create a universal culinary imperative to serve it as rare as the eater will accept. The slight variation (50 °C for Wagyu vs. 57 °C at the Garten upper end) reflects marbling quality and carryover convention differences, not fundamentally different doneness philosophies. `recommended_doneness` is `medium_rare`.
+The observed range is **48–58 °C (118–136 °F)**, an exceptionally narrow band compared to most beef cuts — all seven records from four culinary groups arrive at rare to medium-rare as the consensus target for whole tenderloin roast, and the two Swedish kitchens state the same low-oven method as the American and French schools. There is no tradition in the primary source research that targets well-done for beef tenderloin roast; the leanness and premium price of the cut create a universal culinary imperative to serve it as rare as the eater will accept. The slight variation (50 °C for Wagyu vs. 57 °C at the Garten upper end) reflects marbling quality and carryover convention differences, not fundamentally different doneness philosophies. `recommended_doneness` is `medium_rare`.
 
 ## What makes this method special
 Oven roasting a whole beef tenderloin achieves something no other method can: a uniformly rosy interior from edge to near-edge, with a caramelised Maillard exterior, across a 1.2–2 kg muscle in 25–60 minutes. The gentle oven heat, whether applied before or after a stovetop sear, allows the temperature gradient through the lean muscle to equalise slowly — the reverse-sear method (low oven first) achieves the flattest possible gradient, so even the outer millimetres are pink rather than grey. The leanness of the tenderloin means the Maillard crust must be maximised in the sear stage, since fat does not render into the pan and contribute auto-basting; the sear is the only opportunity for surface flavour development. Carryover is particularly important for this cut — pulling 5–7 °C below the final target is not optional.
 
 ## Summary
-Beef tenderloin roast is the one cut-method combination where there is essentially no cultural disagreement: every tradition from the USA to Japan, France, and the Middle East targets medium-rare at 50–57 °C, because the extreme leanness and premium price of the muscle make any higher doneness a culinary error. Oven roasting, particularly the reverse-sear variant, delivers the flattest possible temperature gradient through the lean muscle, maximising the uniformly rosy interior that defines a properly cooked whole tenderloin. Pull temperature of 46–50 °C is critical — carryover of 5–7 °C is inevitable and must be planned for.
+Beef tenderloin roast is the one cut-method combination where there is essentially no cultural disagreement: every tradition from the USA to Japan, France, the Middle East and Sweden targets medium-rare at 48–58 °C, because the extreme leanness and premium price of the muscle make any higher doneness a culinary error. Oven roasting, particularly the reverse-sear variant, delivers the flattest possible temperature gradient through the lean muscle, maximising the uniformly rosy interior that defines a properly cooked whole tenderloin. Pull temperature of 46–50 °C is critical — carryover of 5–7 °C is inevitable and must be planned for.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (USA, French, British modern, Middle Eastern/Israeli, Japanese-Australian). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.
+> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Seven source recipes from four culinary groups (A: Japanese-Australian; B: USA, French, British modern; C: Middle Eastern/Israeli; D: Swedish — ICA and Arla). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.

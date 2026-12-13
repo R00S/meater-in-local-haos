@@ -60,7 +60,7 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: 479
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 5
@@ -81,21 +81,26 @@ Filén har varken marmorering eller nämnvärd bindväv, vilket ger en nästan s
 
 ## Research files by cooking method
 
-- [Air Fryer](./filet_mignon-air_fryer.md)
-- [Charcoal Grill](./filet_mignon-charcoal_grill.md)
-- [Grill](./filet_mignon-grill.md)
-- [Oven Roast](./filet_mignon-oven_roast.md)
-- [Pan Fry](./filet_mignon-pan_fry.md)
-- [Pan Sear](./filet_mignon-pan_sear.md)
-- [Sous Vide](./filet_mignon-sous_vide.md)
+| Method | Leaf file | Records | Groups |
+|--------|-----------|---------|--------|
+| air_fryer | [filet_mignon-air_fryer.md](filet_mignon-air_fryer.md) | 5 | A, B |
+| charcoal_grill | [filet_mignon-charcoal_grill.md](filet_mignon-charcoal_grill.md) | 5 | A, B, C |
+| grill | [filet_mignon-grill.md](filet_mignon-grill.md) | 5 | A, B |
+| oven_roast | [filet_mignon-oven_roast.md](filet_mignon-oven_roast.md) | 5 | A, B |
+| pan_fry | [filet_mignon-pan_fry.md](filet_mignon-pan_fry.md) | 7 | A, B, D |
+| pan_sear | [filet_mignon-pan_sear.md](filet_mignon-pan_sear.md) | 5 | A, B |
+| sous_vide | [filet_mignon-sous_vide.md](filet_mignon-sous_vide.md) | 5 | A, B |
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+479
+
+How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Method file `filet_mignon-air_fryer.md` copies parent cut profile — rewrite `filet_mignon-air_fryer.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-3. Missing Culinary Group D tradition(s) — add Culinary Group D source recipes to method leaf files — each tradition needs at least one recipe across the method files
+1. **Every leaf rests on book citations, not URLs.** Rows 1–5 of each of the seven leaves name a book and a site home page, and none was fetched in this pass. Prior verification stands under the rules, but a fetched page per row is the largest honest gain left in this cut.
+2. Group D now has two records, both Swedish and both in `pan_fry` (ICA, Svenskt Kött). The other six leaves are still A and B only, and the pan-fry leaf carries the whole Group D row for the cut.
+3. `cooking_methods_researched` stays 0: the seven methods were not re-surveyed this pass, so whether the cut has a method the tree does not list is still open.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

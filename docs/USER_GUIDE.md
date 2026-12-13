@@ -661,6 +661,20 @@ three hours and smoked for slicing, 190–205 °F for taco tongue, and 97–98 �
 holds it. Two of the three new pages are single-group, which is written down instead of hidden. 98 cut files still
 carry no research rating.
 
+0.11.0.21 gave five more beef cuts a rating and nine fetched pages. Tenderloin roast now has seven pages from four
+traditions: the two new ones are Swedish, and both cook the fillet in a low oven to an internal temperature rather
+than by the clock — ICA names 55–57 °C for medium-rare and 40 minutes for a 1.5 kg fillet, Arla 56–58 °C and a
+15-minute rest, and ICA's own test kitchen explains in the recipe comments that a low oven is what keeps the meat
+from climbing after it comes out. Sirloin roast closed both gaps it had carried: a Japanese page roasts a 1.4 kg
+loin block and tests it with a skewer instead of a thermometer, asking only that the centre be warmer than your
+skin, and a Swedish page gives the four-step scale. Prime rib gained its first Turkish page, a whole ribeye at
+200 °C for 45 minutes, and that page prints no core temperature at all, which the file says instead of filling in.
+Roasting joint's Group A gap was looked at again and left open with the reason written down: Japanese and Turkish
+kitchens do roast large beef pieces, but each under its own cut name, and "roasting joint" is a British and
+Australian shopping word. Filet mignon's pan-fry page gained two Swedish records, one of them the meat industry's
+own guidance, which prints both a thermometer scale and a juice-reading scale for the same steak. 93 cut files
+still carry no research rating.
+
 #### Example
 
 After selecting **Lamb Shank** in the Lamb → Roasts category, the Cut Profile card shows

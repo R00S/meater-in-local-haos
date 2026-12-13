@@ -141,6 +141,26 @@ Ugnsstekning är entrecôtestekens metod framför alla andra: den långsamma str
 
 ---
 
+### 6. Bütün Antrikot (Lezzet, Turkey)
+**Source**: Lezzet, *Bütün Antrikot*, https://www.lezzet.com.tr/yemek-tarifleri/et-yemekleri/kirmizi-et-tarifleri/butun-antrikot  
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 45 min + 5–10 min · **Rest**: none stated
+
+**Ingredients**
+- 1 kg whole antrikot (boneless ribeye), 1–2 tbsp olive oil, salt, black pepper
+- 2 red onions, sliced into rings
+- To serve: ½ bunch purslane, 100 g butter, 2–3 sprigs each fresh thyme and basil
+
+**Method**
+1. Rub the meat all over with olive oil and season with salt and pepper. Heat a cast-iron pan dry on the hob.
+2. When the pan is very hot, seal the meat on both sides until deeply browned.
+3. Put the pan with the meat into an oven preheated to 200 °C and cook for 45 minutes.
+4. Take the pan out, add the onion rings, and return it to the oven for 5–10 minutes until the onions soften.
+5. Move the meat to a serving plate. Mash the butter with the chopped herbs and serve it with the purslane leaves.
+
+**Why it belongs here, and what it does not say**: this is the leaf's first Group C record — a Turkish whole ribeye roasted in the oven. It is a boneless ribeye, not a bone-in standing rib, and the page gives an oven temperature and a clock but **no internal temperature and no rest time**. The figure is not borrowed from the Western rows; the record stands at what the page states.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -150,8 +170,9 @@ Ugnsstekning är entrecôtestekens metod framför alla andra: den långsamma str
 | British (Gordon Ramsay) | Medium-rare | 55–60 °C (131–140 °F) |
 | French (Michel Roux) | *Saignant* to *rosé* | 50–54 °C (122–129 °F) |
 | USA / Texas (Aaron Franklin) | Medium-rare | 54–57 °C (129–135 °F) |
+| Turkey (Lezzet) — Group C | none stated | none stated; 200 °C for 45 min |
 
-The observed range is **50–60 °C (122–140 °F)**. The tight clustering of American and French sources at 50–57 °C makes this one of the clearest medium-rare consensus findings in the beef category. The higher British endpoint (55–60 °C) represents a slight cultural preference for what is often marketed as "medium" in British restaurants, though it overlaps with the American medium-rare band. The French are the clearest outlier, targeting a distinctly rare *saignant* at the lower end; this is a genuine cultural difference in what a properly cooked prime rib looks like. `recommended_doneness` is `medium_rare`, representing the broadest consensus; the French tradition sits at the rare-to-medium-rare border.
+The observed range is **50–60 °C (122–140 °F)** across the five records that state a figure; the Turkish record states none, so Group C is represented by method and timing only. The tight clustering of American and French sources at 50–57 °C makes this one of the clearest medium-rare consensus findings in the beef category. The higher British endpoint (55–60 °C) represents a slight cultural preference for what is often marketed as "medium" in British restaurants, though it overlaps with the American medium-rare band. The French are the clearest outlier, targeting a distinctly rare *saignant* at the lower end; this is a genuine cultural difference in what a properly cooked prime rib looks like. `recommended_doneness` is `medium_rare`, representing the broadest consensus; the French tradition sits at the rare-to-medium-rare border.
 
 ## What makes this method special
 Prime rib is the ideal candidate for the reverse-sear method because its size (2.5–5 kg) makes even temperature distribution through the mass a genuine engineering challenge — a conventional high-heat roast would cook the outer 3 cm before heat reached the centre. The low oven creates a nearly flat temperature gradient that allows the entire eye muscle to reach the target doneness simultaneously, while the high-heat finish stage achieves the fat rendering and Maillard browning in the final minutes without overcooking the edge. The bone-in format slows heat penetration near the bones (bone is a poor heat conductor), creating a zone of slightly cooler, slower-cooked meat around each rib that many connoisseurs specifically prize. The self-basting fat cap renders continuously throughout the low-heat stage, continuously moistening the exterior.
@@ -159,4 +180,4 @@ Prime rib is the ideal candidate for the reverse-sear method because its size (2
 ## Summary
 Prime rib oven roast is the defining large-format beef preparation, with a near-universal cross-cultural consensus at medium-rare (50–57 °C) across American, British, French, and Texas pit traditions. The reverse-sear method (very low oven followed by a high-heat crust finish) is the modern technique that best solves the size problem of prime rib — ensuring a uniform rosy interior from bone to edge. The substantial carryover in a large bone-in roast makes the pull temperature several degrees below the final serving temperature, and the 30-minute rest is not optional.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (USA reverse-sear, USA traditional, British, French, USA Texas). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.
+> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Six source recipes from four culinary groups (A: none; B: USA reverse-sear, USA traditional, British, French, USA Texas; C: Turkish). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.

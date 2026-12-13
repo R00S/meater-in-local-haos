@@ -54,7 +54,7 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: 2687
 cooking_methods_researched: 1
 quality_assessed: 2026-04-27
 rest_time_min: 10
@@ -73,7 +73,7 @@ The sirloin roast (top sirloin roast in North American butchery) is a boneless o
 
 **Probe placement**: Insert from the end of the joint into the geometric centre of the lean muscle, avoiding the fat cap (fat is a poor thermal conductor and gives falsely low readings) and keeping at least 1.5 cm from any bone if present.
 
-**Methods researched**: Oven roasting is the primary confirmed culinary method. No Group A oven-roast source was found on the verified site list. The madensverden.dk *langtidsstegt oksefilet* recipe cannot be confirmed as sirloin roast — "oksefilet" cut identity unconfirmed from the fetched content.
+**Methods researched**: Oven roasting is the primary confirmed culinary method. Group A is represented by a Japanese loin roast and Group D by a Swedish sirloin roast, both fetched on 2026-12-13. The madensverden.dk *langtidsstegt oksefilet* recipe still cannot be confirmed as sirloin roast — "oksefilet" cut identity unconfirmed from the fetched content.
 
 ## Styckesprofil
 
@@ -85,17 +85,19 @@ Bindvävsinnehållet är lågt, så steken ska ugnsstekas och inte bräseras —
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| oven_roast | [sirloin_roast-oven_roast.md](sirloin_roast-oven_roast.md) | ✅ 3 recipes — Groups B, C; Groups A and D gaps noted |
+| oven_roast | [sirloin_roast-oven_roast.md](sirloin_roast-oven_roast.md) | ✅ 5 recipes — Groups A, B, C, D |
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2687
+
+How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
 
 ### Notes
 
 - `cooking_methods_researched: 1` — oven_roast confirmed as the primary method
-- 3 source recipes with explicit pull temperatures across Groups B (French, Australian) and C (Creole/West African)
-- Group A gap: oven-roasting a whole sirloin joint is not a documented tradition in confirmed reachable South/East/SE Asian recipe sources
-- Group D gap: madensverden.dk *langtidsstegt oksefilet* cut identity unconfirmed; not assigned here
+- 5 source recipes across all four culinary groups: A Japanese (skewer test, no degree), B French and Australian, C Creole/West African, D Swedish (ICA, 55–57 °C for medium-rare)
+- Both gaps named in the file until 2026-12-13 are now closed by fetched pages; the earlier claim that no East Asian kitchen oven-roasts a beef joint was wrong
+- Still open: no source here roasts a sirloin above 2 kg, so nothing speaks to the large-joint case
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

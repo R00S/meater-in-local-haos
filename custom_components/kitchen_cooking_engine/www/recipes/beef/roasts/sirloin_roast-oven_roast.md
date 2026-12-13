@@ -19,7 +19,7 @@ The sirloin roast (top sirloin roast in North American butchery) is a boneless o
 
 **Probe placement**: Enter the probe from the end of the joint, angling toward the geometric centre of the lean muscle mass. Avoid the fat cap (outer surface fat gives falsely low readings because fat is a poor heat conductor). On a bone-in sirloin, keep the tip at least 1.5 cm from the bone surface.
 
-**Group A gap**: Oven-roasting a whole sirloin joint is not a documented culinary tradition in the cooking cultures of South Asia, East Asia, or South-East Asia as accessed through verified sources in this project. The closest approximation — Chinese *red-braised* beef or Kerala stovetop beef roast — uses braising liquids and stovetop heat, not a dry oven. No Group A recipe is cited in this leaf; the gap is noted and will remain open until a verified source is found.
+**Group A**: the Japanese *kyō no ryōri* loin roast supplies it (record 4, fetched 2026-12-13). The earlier note that East Asian kitchens only braise or grill large beef joints was wrong for at least this page, which roasts a 1.4 kg block in a domestic oven and tests it with a skewer instead of a thermometer.
 
 ## Styckesprofil
 
@@ -107,6 +107,48 @@ En hel stek på 1–2 kg får 4–8 °C eftervärmning; franska och australiska 
 
 ---
 
+### 4. ローストビーフ (Saitō Genshirō, Japan)
+**Source**: 斉藤元志郎, *ローストビーフ*, みんなのきょうの料理 (NHK), https://www.kyounoryouri.jp/recipe/268_ローストビーフ.html  
+**Serves**: 6–8 · **Prep**: 15 min · **Cook**: 60 min · **Rest**: 10 min in foil
+
+**Ingredients**
+- 1.4 kg beef loin, in one piece (牛ロース肉, 塊)
+- Salt and pepper; salad oil for the tray and for pouring over
+- 2 potatoes, 1/2 onion, 1/2 carrot, 1/2 celery stalk, 1/4 cup red wine, 1 cup water, 1 stock cube (for the gravy)
+- Watercress and horseradish, to serve
+
+**Method**
+1. Cut the block in half so it cooks through, trim the seam between fat and lean, and lay the thick fat over the lean. Tie with string at even intervals, in a spiral and then crosswise, so the block keeps its shape.
+2. Salt the meat all over and oil the tray. Heat 2 tbsp salad oil and pour it over the meat to firm the surface.
+3. Roast the potatoes in an oven heated to 220 °C for 7–8 minutes, then put the meat in the tray and turn it 90 degrees.
+4. Lower the oven to 180 °C and roast about 10 minutes, turning the meat 90 degrees again in the same direction.
+5. Add the onion, carrot and celery to the tray and roast about 5 minutes more.
+6. Push a metal skewer through the meat, wait ten seconds and pull it out: the centre should be **just warmer than human skin**. That is the page's only readiness test — it states no degree figure.
+7. Wrap the meat in foil with the tray juices and leave about 10 minutes so the residual heat finishes it.
+8. Make the gravy from the roasted vegetables, red wine, water and stock, and serve with the potatoes, watercress and grated horseradish.
+
+**Why it belongs here**: this is the leaf's first Group A record, a Japanese whole beef loin roasted in a domestic oven, and it is the clearest example of a tradition that judges the roast by feel rather than by thermometer. The page's own tip is that the skewer should come out "just warm to the touch", a test that puts the centre far below every Western figure in this leaf.
+
+---
+
+### 5. Ryggbiff i ugn (ICA, Sweden)
+**Source**: ICA, *Ryggbiff i ugn*, https://www.ica.se/recept/ryggbiff-i-ugn-724394  
+**Serves**: 4 · **Prep**: 5 min · **Cook**: ~35 min at 125 °C · **Rest**: 10 min wrapped in parchment
+
+**Ingredients**
+- 600 g ryggbiff (sirloin), 1 tsp salt, 3 krm black pepper, 1 tbsp oil, 1 tbsp butter
+
+**Method**
+1. Set the oven to 125 °C.
+2. Trim the sirloin of any membranes and season with salt and pepper.
+3. Brown it all round in the oil in a frying pan, add the butter and brown for another minute.
+4. Put it in an ovenproof dish and roast in the middle of the oven. Use a digital thermometer: bloody/rare 50–54 °C, medium/medium-rare 55–57 °C, medium-well/medium 58–65 °C, well-done 70 °C.
+5. Take the meat out and wrap it in baking parchment for at least 10 minutes before slicing.
+
+**Why it belongs here**: a Swedish low-oven sirloin roast with a four-step scale, and the leaf's first Group D record for this cut rather than for a neighbouring one.
+
+---
+
 ## Temperature consensus
 
 | Source | Tradition | Group | Pull temp | Final temp | Doneness |
@@ -114,14 +156,16 @@ En hel stek på 1–2 kg får 4–8 °C eftervärmning; franska och australiska 
 | Chef Simon | French classical | B | 45 °C | 50–55 °C | *saignant* to *à point* |
 | Nagi Maehashi | Australian | B | 44 °C | 52 °C | medium-rare |
 | Immaculate Bites | Creole / West African | C | 54–60 °C | 57–63 °C | medium-rare to medium |
+| 斉藤元志郎 | Japanese | A | none stated (skewer test) | just warmer than skin | rare |
+| ICA | Swedish | D | none stated | 55–57 °C (medium-rare) | medium-rare |
 
-**Key finding**: The French and Australian recipes target medium-rare at 44–52 °C; the Creole recipe lands at 57–63 °C (medium-rare to medium). All sources agree that lean sirloin muscle is wasted above 63 °C.
+**Key finding**: The French and Australian recipes target medium-rare at 44–52 °C; the Creole recipe lands at 57–63 °C (medium-rare to medium); the Swedish recipe pulls at 55–57 °C for medium-rare. All sources that give a figure agree that lean sirloin muscle is wasted above 63 °C. The Japanese record is the outlier by design: it tests the roast with a skewer and asks for a centre "just warmer than skin", far below every thermometer figure here.
 
 **Carryover note**: The standard high-low method (Nagi, Chef Simon initial sear phase) produces 4–8 °C carryover and requires pulling early. The French 70 °C hold produces minimal carryover.
 
-**Group D gap**: The madensverden.dk recipe for *langtidsstegt oksefilet* (verified fetch) cannot be confirmed as a sirloin roast — "oksefilet" is the Danish recipe term; the exact anatomical cut is unconfirmed from what was fetched. That recipe belongs in `roasting_joint-oven_roast.md` where its identity as "a large Danish beef joint" is sufficient. No verified Danish or Scandinavian oven-roast recipe specific to sirloin roast was found in the reachable site list.
+**Group D, cleared on 2026-12-13**: ICA's *Ryggbiff i ugn* is a Swedish sirloin roast with a four-step internal-temperature scale. The earlier Danish candidate, madensverden.dk *langtidsstegt oksefilet*, still has an unconfirmed cut identity and stays in `roasting_joint-oven_roast.md`.
 
-**Group A gap**: Oven-roasting a whole sirloin joint is not a documented tradition in confirmed reachable South/East/SE Asian recipe sources.
+**Group A, cleared on 2026-12-13**: the Japanese *kyō no ryōri* recipe roasts a 1.4 kg beef loin block in a domestic oven at 220 °C and then 180 °C. It judges the roast by skewer rather than by thermometer, which is why it adds a tradition and no degree figure.
 
 ## What makes this method special
 
@@ -129,6 +173,6 @@ Oven roasting a sirloin joint concentrates the umami compounds in the outer crus
 
 ## Summary
 
-Three verified oven-roast sources from two culinary groups (B: French, Australian; C: Creole/West African) confirm a pull temperature range of 44–60 °C for sirloin roast. Groups A and D gaps noted — no verified sources found for those traditions on this specific cut and method.
+Five oven-roast sources from four culinary groups (A: Japanese; B: French, Australian; C: Creole/West African; D: Swedish) confirm a serving range of 50–63 °C for sirloin roast, with the Japanese record testing by skewer instead of by thermometer.
 
 > ✅ CONFORMS TO TOR

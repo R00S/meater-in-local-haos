@@ -54,7 +54,7 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: 2591
 cooking_methods_researched: 1
 quality_assessed: 2026-04-27
 rest_time_min: 15
@@ -87,12 +87,15 @@ Ugnsstek är inget eget snitt i det svenska styckningsschemat, utan ett samlings
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2591
+
+How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
 
 ### Notes
 
 - `cooking_methods_researched: 1` — oven_roast confirmed as the correct method; braising is not appropriate for roasting joints (no collagen to dissolve)
-- 4 source recipes with explicit pull temperatures across Groups B, C, D
-- Group A gap: oven-roasting whole beef joints is not a documented tradition in confirmed reachable South/East/SE Asian recipe sources
+- 4 source recipes with explicit figures across Groups B, C, D
+- **Group A, revisited 2026-12-13 and left open.** Japanese and Turkish pages do roast large beef pieces in a domestic oven — a Japanese 1.4 kg beef loin block at 220 °C then 180 °C (kyounoryouri.jp) and a Turkish 1 kg whole ribeye at 200 °C for 45 minutes (lezzet.com.tr) — but both are named cuts with their own files, `sirloin_roast` and `prime_rib`. "Roasting joint" is a British and Australian shopping term with no equivalent umbrella in either kitchen, so neither record belongs here. The gap is the word, not the cooking.
+- Still open: no record in the leaf roasts a joint smaller than 1.3 kg or larger than 1.8 kg, so the leaf's 1–3 kg claim rests on four sources only.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

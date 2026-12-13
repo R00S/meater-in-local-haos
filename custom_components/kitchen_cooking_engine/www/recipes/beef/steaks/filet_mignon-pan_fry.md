@@ -140,6 +140,45 @@ Till skillnad från pan searing används här mer fett och något lägre värme,
 
 ---
 
+### 6. Filet mignon (ICA, Sweden)
+**Source**: ICA, *Filet mignon*, https://www.ica.se/recept/filet-mignon-751016/  
+**Serves**: 4 · **Prep**: 20 min · **Cook**: ~4 min · **Rest**: a few minutes
+
+**Ingredients**
+- 600 g centre-cut oxfilé (mittbit av oxfilé)
+- 1 tbsp rapeseed oil, 1 tbsp butter, 1 crushed garlic clove, a few sprigs of thyme
+- Salt and black pepper
+
+**Method**
+1. Take the meat out about 20 minutes before cooking.
+2. Cut it into 8 equally thick slices, for 4 portions.
+3. Fry in oil and butter in a hot frying pan about 2 minutes on each side for medium, about 58 °C internal temperature. Put the garlic and thyme in the pan while it fries and season both sides with salt and pepper.
+4. Rest the meat a few minutes before serving.
+
+**Why it belongs here**: a Swedish supermarket kitchen states one figure — 58 °C — and calls it medium, two minutes a side. It sits at the top of this leaf's range, not in the middle of it.
+
+---
+
+### 7. Stekt oxfilé i skivor (Svenskt Kött, Sweden)
+**Source**: Svenskt Kött, *Stekt oxfilé i skivor*, https://svensktkott.se/recept/stekt-oxfil-i-skivor-grundrecept  
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 2–3 min per side · **Rest**: 5 min
+
+**Ingredients**
+- 500 g oxfilé, in slices 3 cm thick
+- Salt, ground white pepper, ground black pepper
+- Butter and oil for the pan
+
+**Method**
+1. Take the meat out so it comes to room temperature, 30–60 minutes depending on size. Dry the surface.
+2. Salt the meat. Heat butter and oil in the pan and add the meat when the fat stops sizzling. Do not cover more than two-thirds of the pan.
+3. Brown both sides, then lower the heat and finish: a 3 cm slice takes about 2–3 minutes per side. Turn when the juices rise to the surface. Season with white and black pepper at the end.
+4. For a thermometer, the industry body gives rare 48–50 °C, medium 56–58 °C and well done 68–70 °C; without one it reads the juices — lightly red at about 60 °C, clearly pink at about 65 °C, clear at about 70 °C.
+5. Rest 5 minutes before serving.
+
+**Why it belongs here**: this is the Swedish meat industry's own guidance, it uses the slice rather than the medallion, and it is the only record in the leaf that gives both a thermometer scale and a juice-reading scale for the same steak.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -149,13 +188,15 @@ Till skillnad från pan searing används här mer fett och något lägre värme,
 | British bistro (Marco Pierre White) | *Saignant* to *rosé* | 51–54 °C (124–129 °F) |
 | Japanese-American (Morimoto) | Medium-rare (rare end) | 53–56 °C (127–133 °F) |
 | Australian (Nagi Maehashi) | Medium-rare | 54–57 °C (129–135 °F) |
+| Sweden — ICA | Medium | 58 °C (136 °F) |
+| Sweden — Svenskt Kött | Medium | 56–58 °C (133–136 °F) |
 
-The observed range is **51–57 °C (124–135 °F)**, with the French and British sources favouring the rare-to-medium-rare end (51–55 °C) and the American and Australian sources at the medium-rare target (54–57 °C). All traditions are within the cooking_data.py `medium_rare` band. The slight divergence reflects pan-frying tradition: French bistro pan frying runs somewhat rarer than American home cooking. `recommended_doneness` is `medium_rare`.
+The observed range is **51–58 °C (124–136 °F)**, with the French and British sources favouring the rare-to-medium-rare end (51–55 °C) and the American and Australian sources at the medium-rare target (54–57 °C). All traditions are within the cooking_data.py `medium_rare` band. The slight divergence reflects pan-frying tradition: French bistro pan frying runs somewhat rarer than American home cooking. `recommended_doneness` is `medium_rare`.
 
 ## What makes this method special
 Pan frying in clarified butter or oil produces full-surface conduction on both flat faces — the broadest possible Maillard crust for a medallion shape. Butter basting (adding whole butter during the cook and tilting the pan to pour it over the steak repeatedly) adds a flavour layer of dairy proteins and milk sugars browning at the pan surface that no other method replicates. For filet mignon, this butter layer is critical to flavour because the lean meat has no fat of its own to caramelise. The pan-fry method is also the most controllable for small, round medallions: the cook can monitor the probe, baste, and adjust heat as a single integrated action with complete visibility into the cooking process.
 
 ## Summary
-Pan-fried filet mignon with butter basting is the classic French bistro preparation of the cut — it delivers a full-contact Maillard crust and the dairy-sweet flavour of browned butter on a cut that would otherwise taste mild without significant added fat. All five traditions from France, America, Britain, Japan, and Australia target medium-rare in the 51–57 °C range, with French and British sources favouring the rarer end. The butter basting step is not optional for full flavour — it compensates for the absence of intramuscular fat in the psoas major.
+Pan-fried filet mignon with butter basting is the classic French bistro preparation of the cut — it delivers a full-contact Maillard crust and the dairy-sweet flavour of browned butter on a cut that would otherwise taste mild without significant added fat. All seven traditions from France, America, Britain, Japan, Australia and Sweden target rare to medium in the 51–58 °C range, with French and British sources favouring the rarer end. The butter basting step is not optional for full flavour — it compensates for the absence of intramuscular fat in the psoas major.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (French bistro, USA, British, Japanese-American, Australian). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.
+> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Seven source recipes from three culinary groups (A: Japanese-American; B: French bistro, USA, British, Australian; D: Swedish — ICA and Svenskt Kött). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.

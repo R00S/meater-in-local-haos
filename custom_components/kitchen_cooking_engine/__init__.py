@@ -1,7 +1,8 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
 Last Updated: 13 Dec 2026
-Last Change: v0.11.0.20 - The three leaves the last batch's surveys found and did not write are in the tree: air-fryer meatloaf (six pages, 160-165 °F), boiled liver for pâté and leverpastej (five pages, 8 to 40 minutes in water under the boil) and smoked tongue (five pages, 150 °F to 208 °F). cooking_methods_researched is now 1 on meatloaf, beef_liver and beef_tongue, and their readings are 1567, 1183 and 1087. 98 cuts remain unrated.
+Last Change: v0.11.0.21 - Five more unrated beef cuts given a reading from nine fetched pages: tenderloin roast (two Swedish low-oven records, now Groups A-D), prime rib (first Group C record, a Turkish whole ribeye with no core temperature), sirloin roast (both gaps closed in one pass by a Japanese skewer-tested loin roast and a Swedish sirloin roast), roasting joint (Group A gap re-examined and left open with the reason written down) and filet mignon (two Swedish records in the pan-fry leaf). Readings 2687, 2815, 2591, 2687 and 479. 93 cuts remain unrated.
+v0.11.0.20 - The three leaves the last batch's surveys found and did not write are in the tree: air-fryer meatloaf (six pages, 160-165 °F), boiled liver for pâté and leverpastej (five pages, 8 to 40 minutes in water under the boil) and smoked tongue (five pages, 150 °F to 208 °F). cooking_methods_researched is now 1 on meatloaf, beef_liver and beef_tongue, and their readings are 1567, 1183 and 1087. 98 cuts remain unrated.
 v0.11.0.18 - Five more unrated cuts given a reading: beef shank (new pressure-cooker leaf, five fetched pages, no probe figure in any of them), ground beef (new grill leaf, four pages), meatloaf, beef liver and beef tongue, with nine older leaves given the group labels and temperature discussions they lacked. 98 cuts remain unrated.
 v0.11.0.17 - Five more unrated cuts given a reading with seven fetched leaves: round roast, wild boar shoulder, sirloin tip roast, salmon steak and haddock. 103 cuts remain unrated.
 v0.11.0.16 - Five more unrated cuts rated under IMPROVE_CUT_FILES.md with ten fetched leaves: langoustine, chuck roast, brisket, top round roast and rump. 108 cuts remain unrated.
@@ -276,11 +277,11 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 
 # ⚠️ VERSION — must match in ALL 3 locations on every release:
 #   1. manifest.json        → "version": "..."
-    #   2. HERE (__init__.py)    → __version__ = "0.11.0.20"
+    #   2. HERE (__init__.py)    → __version__ = "0.11.0.21"
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.11.0.20"
+__version__ = "0.11.0.21"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"

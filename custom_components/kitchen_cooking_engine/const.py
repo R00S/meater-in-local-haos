@@ -1,7 +1,13 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 13 Dec 2026
-Last Change: v0.11.0.20 - The three leaves the last batch's surveys found and did not write are in the tree, from
+Last Change: v0.11.0.21 - Five more unrated beef cuts given a reading, from nine fetched pages. Tenderloin roast got
+two Swedish low-oven records (ICA 55–57 °C, Arla 56–58 °C) and now covers Groups A–D; prime rib got its first
+Group C record, a Turkish whole ribeye at 200 °C for 45 minutes that states no core temperature; sirloin roast
+closed both of its gaps at once with a Japanese loin roast tested by skewer and a Swedish Ryggbiff i ugn; roasting
+joint's Group A gap was re-examined and left open with the reason written down; filet mignon's pan-fry leaf gained
+two Swedish records. Readings 2687, 2815, 2591, 2687 and 479. 93 cuts remain unrated.
+v0.11.0.20 - The three leaves the last batch's surveys found and did not write are in the tree, from
 sixteen fetched pages: air-fryer meatloaf (six pages, 350–375 °F basket, all pulling at 160–165 °F), boiled liver for
 pâté and leverpastej (five pages, 8 to 40 minutes in water held under the boil, and no page states a core
 temperature for the liver itself) and smoked tongue (five pages, 150 °F for a simmered tongue sliced cold against
@@ -211,7 +217,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "533ce6ebba"
+PANEL_VERSION = "c748fafef3"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"
