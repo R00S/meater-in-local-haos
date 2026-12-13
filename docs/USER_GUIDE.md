@@ -650,6 +650,17 @@ page that turned out to hold two different dishes: raw Japanese slices grilled f
 Mexican tongue finished at 160 °F or 203 °F. All three cuts name the one method the survey found and did not
 write, so their method-research flag stays 0 on purpose. 98 cut files still carry no research rating.
 
+0.11.0.20 wrote those three owed pages, so meatloaf, beef liver and beef tongue now have every method their survey
+found and their method-research flag is 1. Air-fryer meatloaf has six pages: the basket runs 350–375 °F, the six
+pages pull at 160–165 °F or in two stages to it, and only one of them states minutes per loaf weight — 25–27 for a
+1 lb loaf against 40–47 for 2 lb. Boiled liver has five pages from Polish, Russian, Swedish and Greek kitchens, and
+they put the liver in water for 8 to 40 minutes, always under a hard boil; the useful finding is that not one of them
+prints a core temperature for the liver itself, only 68–70 °C for the sausage it becomes and 80 °C for a baked
+pastej. Smoked tongue has five pages and the widest spread in the whole beef tree: 150 °F for a tongue simmered
+three hours and smoked for slicing, 190–205 °F for taco tongue, and 97–98 °C for a German page that wraps and
+holds it. Two of the three new pages are single-group, which is written down instead of hidden. 98 cut files still
+carry no research rating.
+
 #### Example
 
 After selecting **Lamb Shank** in the Lamb → Roasts category, the Cut Profile card shows

@@ -1,7 +1,7 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
 Last Updated: 13 Dec 2026
-Last Change: v0.11.0.19 - The three cuts the last batch rated without research (meatloaf, beef liver, beef tongue) went back to the survey and gained six leaves from thirty fetched pages: meatloaf smoker and slow cooker, liver grill and air fryer, tongue pressure cooker and grill. All three now name the one method each survey found and did not write (air-fryer meatloaf, boiled liver, smoked tongue), so cooking_methods_researched stays 0 on purpose. 98 cuts remain unrated.
+Last Change: v0.11.0.20 - The three leaves the last batch's surveys found and did not write are in the tree: air-fryer meatloaf (six pages, 160-165 °F), boiled liver for pâté and leverpastej (five pages, 8 to 40 minutes in water under the boil) and smoked tongue (five pages, 150 °F to 208 °F). cooking_methods_researched is now 1 on meatloaf, beef_liver and beef_tongue, and their readings are 1567, 1183 and 1087. 98 cuts remain unrated.
 v0.11.0.18 - Five more unrated cuts given a reading: beef shank (new pressure-cooker leaf, five fetched pages, no probe figure in any of them), ground beef (new grill leaf, four pages), meatloaf, beef liver and beef tongue, with nine older leaves given the group labels and temperature discussions they lacked. 98 cuts remain unrated.
 v0.11.0.17 - Five more unrated cuts given a reading with seven fetched leaves: round roast, wild boar shoulder, sirloin tip roast, salmon steak and haddock. 103 cuts remain unrated.
 v0.11.0.16 - Five more unrated cuts rated under IMPROVE_CUT_FILES.md with ten fetched leaves: langoustine, chuck roast, brisket, top round roast and rump. 108 cuts remain unrated.
@@ -276,11 +276,11 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 
 # ⚠️ VERSION — must match in ALL 3 locations on every release:
 #   1. manifest.json        → "version": "..."
-#   2. HERE (__init__.py)    → __version__ = "0.11.0.19"
+    #   2. HERE (__init__.py)    → __version__ = "0.11.0.20"
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.11.0.19"
+__version__ = "0.11.0.20"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"

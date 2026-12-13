@@ -12,6 +12,7 @@ usda_safe_f: 160
 recommended_doneness: well_done
 methods:
 - air_fryer
+- boil
 - grill
 - pan_fry
 - pan_sear
@@ -33,8 +34,8 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 1599
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 1183
+cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-28
 rest_time_min: 2
 rest_time_max: 5
@@ -53,6 +54,7 @@ Nötlever är en klassiker i svensk husmanskost och en av de mest näringstäta 
 ## Research files by cooking method
 
 - [Air Fryer](./beef_liver-air_fryer.md)
+- [Boil](./beef_liver-boil.md)
 - [Grill](./beef_liver-grill.md)
 - [Pan Fry](./beef_liver-pan_fry.md)
 - [Pan Sear](./beef_liver-pan_sear.md)
@@ -60,28 +62,35 @@ Nötlever är en klassiker i svensk husmanskost och en av de mest näringstäta 
 ## Method survey (2026-12-13)
 
 The survey asked the question the old file left open — is liver grilled, boiled or air fried anywhere — and the
-answer is yes to two of the three, with fetched pages behind both. Truly `grill` is the method the cut image was
-missing: Turkey (ciğer şiş), South Africa (braai) and Persia (jigar) all grill liver, and two northern European
-pages print core temperatures for it. The air fryer is an appliance method with no tradition and four pages. The
-one method the survey found and did **not** write up is boiling, which is how liver for pâté and leverpastej is
-cooked; that is a real method and it is the reason `cooking_methods_researched` stays 0.
+answer is yes to all three, with fetched pages behind each. Truly `grill` is the method the cut image was missing:
+Turkey (ciğer şiş), South Africa (braai) and Persia (jigar) all grill liver, and two northern European pages print
+core temperatures for it. The air fryer is an appliance method with no tradition and four pages. Boiling, the
+method the survey found last and wrote up now, is how liver for pâté and leverpastej is cooked: five fetched
+pages from Polish, Russian, Swedish and Greek kitchens, with the liver in the water from 8 to 40 minutes.
+
+That was the last method the survey found, so `cooking_methods_researched` is set to 1. The flag says the method
+survey is finished, not that the research is: the boil leaf carries no Group A and no Group C record, and no page
+in it states a core temperature for the liver itself.
 
 ## Improvement potential
 
-**1599** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+**1183** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
-The rows it counts: 128 cut file, 384 leaves (four, at the gate), 480 records (nineteen), 288 culinary groups (nine
-labelled instances), 128 method descriptions, 64 preferred-temperature discussions (grill and air fryer), 128 leaf
-behaviour, 32 safe temperature, 96 cut behaviour. **The cut still earns no row for verified cut-level preferred
-temperatures**: the frontmatter bands are the app's convention, and the pan-fry leaf's warning that no source in it
-prints a probe figure stands.
+The rows it counts: 128 cut file, 480 leaves (five, at the gate), 768 records (twenty-four), 352 culinary groups
+(eleven labelled instances), 160 method descriptions, 96 preferred-temperature discussions (grill, air fryer and
+boil), 160 leaf behaviour, 32 safe temperature, 96 cut behaviour. **The cut still earns no row for verified
+cut-level preferred temperatures**: the frontmatter bands are the app's convention, and the pan-fry leaf's warning
+that no source in it prints a probe figure stands.
 
 What is open, and where the next pass would gain most:
 
-1. **Boiling for pâté is the method left unwritten**, and the flag stays 0 because of it.
-2. **No Group A record in the grill leaf.** The cut profile names South Asian kitchens for grilled liver and the
-   survey did not find a page there with a method and a time, so the claim is still unsourced under it.
+1. **No core temperature for boiled liver exists in five fetched pages.** Marianski times 1 cm slices at 90 °C for
+   8–10 minutes, Gastronom.ru boils 8 cm pieces for 30–40 minutes, and neither prints a liver figure. The leaf says
+   so instead of borrowing the 68–70 °C its sausage reaches or the 80 °C its baked pastej reaches.
+2. **No Group A record in the grill leaf, and none in the boil leaf either.** The cut profile names South Asian
+   kitchens for grilled liver and the survey did not find a page there with a method and a time, so the claim is
+   still unsourced under it.
 3. **The 60 °C and the 71 °C pulls are 11 °C apart and both are fetched.** Grillfürst and Peter's Farm pull at
    58–62 °C, Girls Can Grill at 160 °F. The air-fryer leaf splits the same way. Nothing in the tree reconciles the
    two, and the split follows the country's safety rule rather than the meat.

@@ -11,6 +11,7 @@ usda_safe_c: 71
 usda_safe_f: 160
 recommended_doneness: done
 methods:
+- air_fryer
 - oven_roast
 - slow_cooker
 - smoker
@@ -24,8 +25,8 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 1983
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 1567
+cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
 rest_time_max: 15
@@ -53,38 +54,44 @@ follow Livsmedelsverket rather than USDA.
 
 ## Research files by cooking method
 
+- [Air Fryer](./meatloaf-air_fryer.md)
 - [Oven Roast](./meatloaf-oven_roast.md)
 - [Slow Cooker](./meatloaf-slow_cooker.md)
 - [Smoker](./meatloaf-smoker.md)
 
 ## Method survey (2026-12-13)
 
-A fetched survey of what is actually done with a meatloaf found three methods worth a leaf: the oven it is baked
-in, the slow cooker and the smoker. The first two leaves were written in this pass from ten fetched pages, and
-both are American to the last record. The survey also found a fourth method that is **not** in the tree: the
-fetched Rachel Cooks page links its own air-fryer meatloaf version, so an air-fryer loaf exists as a written
-recipe. That single method is the reason `cooking_methods_researched` is still 0 — the survey is finished but one
-found method has no leaf yet, and the flag means "nothing found and nothing left", not "most of it done".
+A fetched survey of what is actually done with a meatloaf found four methods worth a leaf: the oven it is baked
+in, the slow cooker, the smoker and the air fryer. The oven and slow-cooker leaves came first, the smoker and the
+slow cooker were written from ten fetched pages in the pass before this one, and the air fryer — found through
+the Rachel Cooks page's own air-fryer version — is written now from six fetched pages. That was the last method
+the survey found, so `cooking_methods_researched` is set to 1.
+
+What the leaf does not change is the coverage: all four leaves are American or British, and this cut has no
+Group A and no Group C record anywhere. The flag says the method survey is finished; it does not say the
+research is.
 
 ## Improvement potential
 
-**1983** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+**1567** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
-The rows it counts: 128 cut file, 288 leaves (three, at the gate), 448 records (fourteen), 128 culinary groups (four
-labelled instances), 96 method descriptions, 96 preferred-temperature discussions, 96 leaf behaviour, 64 cut
+The rows it counts: 128 cut file, 384 leaves (four, at the gate), 640 records (twenty), 160 culinary groups (five
+labelled instances), 128 method descriptions, 128 preferred-temperature discussions, 128 leaf behaviour, 64 cut
 temperatures, 32 safe temperature, 96 cut behaviour.
 
 What is open, and where the next pass would gain most:
 
-1. **The air-fryer loaf, and nothing else in the method tree.** The survey named it and did not write it. Everything
-   already in the tree — oven, slow cooker, smoker — is covered.
-2. **No Group A and no Group C record anywhere.** Fourteen records now, and every one of them is American or
+1. **No Group A and no Group C record anywhere.** Twenty records now, and every one of them is American or
    British. A spiced minced-meat loaf exists in several Group A and Group C kitchens and none of it is in this file.
-3. **No record states minutes per 500 g.** The smoker leaf spans 70 minutes to 4 hours on loaves of 700 g to 1.2 kg
-   because pit temperature, not weight, is what its pages vary. The oven leaf has the same hole.
-4. **The 155 °F pull in the slow-cooker leaf sits below the USDA floor.** America's Test Kitchen pulls at 155 °F and
+   This is the biggest single gap left, and it is a research gap, not a method gap.
+2. **Only one of the four leaves states minutes per pound.** Tasty Oven's air-fryer page gives 25–27 minutes for a
+   1 lb loaf and 40–47 minutes for a 2 lb loaf; the smoker, slow-cooker and oven leaves give no time per weight at
+   all, because pit and pot temperature is what their pages vary.
+3. **The 155 °F pull in the slow-cooker leaf sits below the USDA floor.** America's Test Kitchen pulls at 155 °F and
    broils afterwards; the other four pages pull at 160–170 °F. The file records the contradiction and does not
    resolve it.
+4. **The air-fryer leaf has no probe figure for thickness.** Six pages, one table of weights, and no page says how
+   the pull moves when the loaf is 1 inch thick instead of 3.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

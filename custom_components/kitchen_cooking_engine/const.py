@@ -1,13 +1,13 @@
 """Constants for the Kitchen Cooking Engine integration.
 
 Last Updated: 13 Dec 2026
-Last Change: v0.11.0.19 - Meatloaf, beef liver and beef tongue were rated last batch without new research, so they
-went back to the method survey. Six leaves now carry thirty fetched records: meatloaf smoker (five pages,
-160 °F to 165 °F) and slow cooker (five pages, 155 °F in a test kitchen against 170 °F in a home blog), liver grill
-(six pages, 58–62 °C in Germany and the Netherlands against 71 °C in the United States) and air fryer (four
-pages, 60 °C against 165 °F), tongue pressure cooker (five pages, 20 to 90 minutes for the same weight) and grill
-(two dishes, 160 °F and 203 °F). Each cut names the one method its survey found and did not write, so
-`cooking_methods_researched` stays 0 by decision and not by omission. 98 cuts remain unrated.
+Last Change: v0.11.0.20 - The three leaves the last batch's surveys found and did not write are in the tree, from
+sixteen fetched pages: air-fryer meatloaf (six pages, 350–375 °F basket, all pulling at 160–165 °F), boiled liver for
+pâté and leverpastej (five pages, 8 to 40 minutes in water held under the boil, and no page states a core
+temperature for the liver itself) and smoked tongue (five pages, 150 °F for a simmered tongue sliced cold against
+207 °F for a raw one taken to collagen collapse). `cooking_methods_researched` is now 1 on meatloaf, beef_liver and
+beef_tongue; their readings are 1567, 1183 and 1087, and the group gaps those leaves do not close are written into
+the cut files. 98 cuts remain unrated.
 v0.11.0.18 - Five more unrated cuts given a reading. Two new leaves were written from fetched pages
 (beef shank pressure cooker, five pages and not one probe figure in any of them; ground beef grill, four pages at
 160–165 °F) and nine older leaves gained the group labels and temperature discussions they were missing. The liver
@@ -211,7 +211,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "d5575fce04"
+PANEL_VERSION = "533ce6ebba"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

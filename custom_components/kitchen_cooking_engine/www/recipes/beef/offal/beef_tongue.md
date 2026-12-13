@@ -15,6 +15,7 @@ methods:
 - grill
 - pressure_cooker
 - slow_cooker
+- smoker
 doneness:
 - name: pulled
   target_c: 93
@@ -25,8 +26,8 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 1471
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 1087
+cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 15
 rest_time_max: 30
@@ -48,36 +49,41 @@ Oxtunga räknas till inälvsmaten och är en del av den klassiska svenska husman
 - [Grill](./beef_tongue-grill.md)
 - [Pressure Cooker](./beef_tongue-pressure_cooker.md)
 - [Slow Cooker](./beef_tongue-slow_cooker.md)
+- [Smoker](./beef_tongue-smoker.md)
 
 ## Method survey (2026-12-13)
 
-The survey asked whether tongue is grilled, smoked, pressure cooked or cured, and it answered the first and third
-with fetched pages. `pressure_cooker` is the biggest gap it closed: the electric cooker is now the ordinary way a
+The survey asked whether tongue is grilled, smoked, pressure cooked or cured, and it answered all of them with
+fetched pages. `pressure_cooker` is the biggest gap it closed: the electric cooker is now the ordinary way a
 1.5 kg tongue is cooked in five countries, and the tree had no leaf for it. `grill` turned out to be two dishes —
 raw thin slices in Japan, simmered and finished in Mexico and the United States — which is why one leaf carries two
-temperatures 43 °F apart. The survey also found **smoked tongue**, written up by Fine Dining Lovers at 225 °F to
-150 °F internal and by Lang BBQ Smokers at 205 °F, and that method was not written in this pass. It is the reason
-`cooking_methods_researched` stays 0.
+temperatures 43 °F apart. `smoker` is written up now from five fetched pages and spans 150 °F to 208 °F, the widest
+band in the cut, because a simmered tongue being dried for slicing and a raw tongue being taken to collagen
+collapse are two different aims under one method name.
+
+That was the last method the survey found, so `cooking_methods_researched` is set to 1. The flag says the method
+survey is finished, not that the research is: the smoker leaf is Group B only, and no page in the cut gives
+minutes per kilo for a smoked tongue.
 
 ## Improvement potential
 
-**1471** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+**1087** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
-The rows it counts: 128 cut file, 384 leaves (four, at the gate), 416 records (eighteen), 320 culinary groups (ten
-labelled instances), 128 method descriptions, 128 preferred-temperature discussions, 128 leaf behaviour, 64 cut
-temperatures, 32 safe temperature, 96 cut behaviour.
+The rows it counts: 128 cut file, 480 leaves (five, at the gate), 736 records (twenty-three), 352 culinary groups
+(eleven labelled instances), 160 method descriptions, 160 preferred-temperature discussions, 160 leaf behaviour,
+64 cut temperatures, 32 safe temperature, 96 cut behaviour.
 
 What is open, and where the next pass would gain most:
 
-1. **Smoked tongue is the method left unwritten**, and the flag stays 0 because of it. Two fetched pages give 150 °F
-   and 205 °F for the same cut, which is a bigger disagreement than anything currently in the tree.
-2. **Still no Group C in the braise leaf and none at all in the pressure-cooker leaf.** The two new leaves added
-   Group A (Japan, India) and Group D (Ukrainian), so the cut now covers all four groups somewhere; no single new
-   leaf covers more than three.
+1. **The smoked-tongue band is the widest in the cut, 150 °F to 208 °F, and nothing reconciles it.** The low figure
+   belongs to a tongue already simmered three hours and served cold; the high one to a raw tongue taken to
+   collagen collapse. The leaf explains both and invents no middle.
+2. **The smoker leaf is Group B only.** Five pages from three countries, one culinary group — no Group A, C or D
+   smoked-tongue page was found, so the cut's four-group coverage still depends on other leaves.
 3. **The pressure-cooker times span 20 to 90 minutes** for tongues of 1–1.8 kg, and only one page prints a probe
    figure, in its FAQ rather than its method. The clock is the whole method and the clock is not agreed.
-4. **No page states minutes per kilo for a braise or a slow cooker**, and the cured tongue (saltkokt) is still only
-   touched through the Nordic slow-cooker adaptation.
+4. **No page states minutes per kilo for a braise, a slow cooker or a smoker**, and the cured tongue (saltkokt) is
+   still only touched through the Nordic slow-cooker adaptation and the Carne Diem brine.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
