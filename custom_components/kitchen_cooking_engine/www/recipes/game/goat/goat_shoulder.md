@@ -26,7 +26,7 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 1487
+improvement_potential: 1023
 cooking_methods_researched: 0 # A method sweep on 2026-12-14 found grill and sous_vide and both now have leaves, but pressure_cooker, smoker and air_fryer were not searched, so the field stays 0.
 quality_assessed: 2026-04-26
 rest_time_min: 15

@@ -41,7 +41,7 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 2095
+improvement_potential: 1847
 cooking_methods_researched: 0 # A sweep on 2026-12-14 found sous_vide and oven-finished steak and both now have leaves, but air_fryer, smoker and braise were not searched, so the field stays 0.
 quality_assessed: 2026-04-27
 rest_time_min: 3

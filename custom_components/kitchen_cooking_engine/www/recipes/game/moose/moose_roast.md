@@ -41,7 +41,7 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 1879
+improvement_potential: 1567
 cooking_methods_researched: 1
 quality_assessed: 2026-10-27
 rest_time_min: 15
