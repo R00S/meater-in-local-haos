@@ -98,6 +98,27 @@ Buffelburgare i panna steks på hög värme i lite fett; lägg inte för många 
 
 ---
 
+### 4. Avec Eric (Eric Ripert, Australia) — Buffalo Burger
+**Inspired by**: http://www.aveceric.com/all-recipes/buffalo-burger (fetched 2026-12-14; published 2015-02-23). Chef Eric Ripert's site; the recipe is the one Kai Hansen cooked on Goat Island, Northern Territory, from **ground water buffalo**. Australian bush-cooking tradition — **Culinary Group B** source. This is the first record in the leaf that is water buffalo rather than bison.
+**Serves**: 4 · **Cook**: a few minutes per pan · **Rest**: not stated
+
+**Ingredients**
+- 1½ lb (680 g) ground buffalo meat
+- 2 tbsp tomato paste; 2 tbsp vegetable oil
+- 1 small white onion, sliced
+- Kosher salt and freshly ground black pepper
+- 4 leaves Bibb lettuce; 1 large ripe beefsteak tomato, sliced; 4 hamburger buns
+
+**Method**
+1. Mix the meat with the tomato paste and season with salt and pepper — "be careful not to over mix the meat". Form **4 patties**.
+2. **Make the patties thin**: the source's reason, quoted — "buffalo meat is leaner than beef and will be tough if they are too thick".
+3. Heat the oven to **250 °F** and toast the buns; keep them warm.
+4. Heat **two medium pans over high heat** with a tablespoon of oil in each; put two patties in each pan and sear until they have a good crust. Flip, and add the sliced onion to the pans.
+5. "Turn off the heat when the burgers are cooked to desired doneness." Assemble with the onions, lettuce and tomato.
+6. **Pull temperature: none published** — the source gives a visual and a feel cue only. House guidance for this leaf: **71 °C (160 °F)**. Final serving temperature: **not stated**.
+
+---
+
 ## Temperature consensus
 
 | Source | Tradition | Published doneness evidence | Internal temperature |
@@ -105,6 +126,7 @@ Buffelburgare i panna steks på hög värme i lite fett; lägg inte för många 
 | Amanda's Cookin' (US) | US skillet, medium-high, 5 min/side, no pressing | instant-read in thickest part; "medium-rare or medium (just as you would a beef burger)" allowed | **160 °F (71 °C)** |
 | Bison Smash Burger (US) | US smash on medium-high, pressed, ~30 s after flip | visual — brown creeping through — plus 30 s | Not stated |
 | Wrågården (Sweden) | Swedish farm producer, fat hot then **half heat**, 5–6 min thawed | time only, plus a hard floor | **at least 70 °C (158 °F)** |
+| Avec Eric (Australia) | Australian bush cook, thin patties, two pans on high, onions in the pan | "cooked to desired doneness"; no figure | Not stated |
 
 Two numbers, one degree apart, from two different countries and two different products: the
 US skillet recipe's **160 °F** and the Swedish producer's **at least 70 °C**. The smash record
@@ -114,6 +136,17 @@ both pan sources are *imperative* rather than permissive: Amanda's Cookin' names
 and only then allows medium-rare, and Wrågården states its 70 °C as a floor that must be met.
 Mapped to the engine, 70–71 °C is exactly `DONENESS_WELL_DONE` (68–77 °C, target 71), so
 `recommended_doneness` for this method is **`well_done`**, and no override is needed.
+
+### The Australian water-buffalo record (fetched 2026-12-14)
+
+The fourth record is the first in this leaf made from water buffalo rather than bison, and it is
+useful precisely because it is a different animal cooked by the same logic: thin patties on high
+heat, no binder at all, tomato paste for acidity and colour, onions fried in the same pan, and a
+hard stop at "desired doneness" with no thermometer anywhere in the recipe. That brings the
+leaf to the four-source floor and gives the pan a third culinary tradition (Australia, Group B)
+but it does not move the temperature evidence — the corpus of pan-fried patties still has two
+published numbers, 160 °F and at least 70 °C, one degree apart, and two records that publish
+none. The count is now four; the unresolved rows are the two techniques that give no figure.
 
 ## What makes this method special
 
@@ -143,4 +176,4 @@ than dryness. The Swedish producer's half-heat method belongs to a bison-and-por
 does not transfer to a lean patty. Pull at 70–71 °C and rest briefly; there is nothing in the
 fat to keep cooking it for you.
 
-> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Three fully saved source recipes (Amanda's Cookin', Bison Smash Burger, Wrågården), one below this project's 4–6-source collection gate — the shortfall is recorded rather than padded. Distinct-tradition gate met (US, Swedish). The smash record is technique-flagged in-line (it presses where the others forbid pressing) and the Swedish record is composition-flagged (60/40 bison–pork). Temperature evidence: two sources publish a number for the meat (160 °F; at least 70 °C) and are quoted verbatim; the smash record publishes none and says so, its pull line marked house guidance. Integrity work this leaf carries: the pre-ToR version of this file gave all three of its sources the same invented 70–72 °C pull, including a Madensverden.dk beef-pattie page and a RecipeTin Eats beef hamburger — neither a buffalo recipe, and neither publishing that figure for bison. Those records are dropped from this rewrite; nothing is carried over. Group A is absent (documented as a negative search in the `grill` leaf); Groups B and D are covered here. Leaf rewritten 2026-10-26.
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Four fully saved source recipes (Amanda's Cookin', Bison Smash Burger, Wrågården, Avec Eric), at the lower edge of this project's 4–6-source collection gate. Distinct-tradition gate met (US, Swedish). The smash record is technique-flagged in-line (it presses where the others forbid pressing) and the Swedish record is composition-flagged (60/40 bison–pork). Temperature evidence: two sources publish a number for the meat (160 °F; at least 70 °C) and are quoted verbatim; the smash record publishes none and says so, its pull line marked house guidance. Integrity work this leaf carries: the pre-ToR version of this file gave all three of its sources the same invented 70–72 °C pull, including a Madensverden.dk beef-pattie page and a RecipeTin Eats beef hamburger — neither a buffalo recipe, and neither publishing that figure for bison. Those records are dropped from this rewrite; nothing is carried over. Group A is absent (documented as a negative search in the `grill` leaf); Groups B and D are covered here. Leaf rewritten 2026-10-26.

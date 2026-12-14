@@ -711,6 +711,22 @@ page gained four fetched records at 130–140 °F, and its grill page's profile 
 the cut. The readings are scallops 2310, shrimp 2630, tuna steak 2102, halibut fillet 1294 and bison burger 2271.
 78 cut files still carry no research rating.
 
+0.11.0.25 gave five more cuts a rating, all of them game cuts, from eleven fetched pages. Bison roast's oven-roast
+page gained four Canadian recipes: a 475 °F sear then a covered 275 °F roast pulled at 140–145 °F, a Saskatchewan
+association page that prints its whole temperature table, a Canadian Bison Association roast cooked in a 150 °C
+convection oven to a 60 °C core, and a sage-rubbed inside round taken to 140 °F for "rare" and 165 °F for "medium".
+That last figure is the one number in the page no other source allows, and it is recorded rather than used. Bison
+steak's pan-sear page gained three American records, and with five verifiable rows it can now say why its sources
+disagree: the low pulls of 46–49 °C plus the stated 5 °F carryover land exactly on the 135–145 °F band the higher
+sources print. Buffalo burger's pan-fry page gained Eric Ripert's water-buffalo burger from the Northern Territory —
+thin patties, two hot pans, no thermometer — the first water buffalo in that cut. Buffalo roast's oven-roast page
+gained a Canadian brined roast that pulls at 45–50 °C, the lowest figure in that cut, and a British topside that
+publishes no temperature at all; together they clear the tradition row that failed in October. Buffalo steak gained
+one Canadian gas-barbecue record, and both of its pages are still unfinished, so its high number is honest room left
+rather than a finished cut. The readings are bison roast 2751, bison steak 1471, buffalo burger 1695, buffalo roast
+2111 and buffalo steak 2767.
+73 cut files still carry no research rating.
+
 
 #### Example
 

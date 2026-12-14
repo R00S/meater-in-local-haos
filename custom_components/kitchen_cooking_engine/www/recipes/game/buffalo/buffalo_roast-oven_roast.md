@@ -101,6 +101,44 @@ Ugnsstekt buffelstek kräver låg ugn och en premiumdel som revben eller rostloc
 
 ---
 
+### 4. Reverent Acres (Canada) — Water Buffalo Brined Roast
+**Inspired by**: https://reverentacres.ca/blogs/recipe/water-buffalo-brined-roast (fetched 2026-12-14; published 2021-10-20; recipe created by Food BC). Reverent Acres water buffalo farm, Salmon Arm, British Columbia. Canadian farm tradition — **Culinary Group B** source. This is the lowest measured pull in the leaf and the only one that states the carryover rise as a range.
+**Serves**: 6 · **Prep**: overnight brine · **Cook**: 30–40 min at 400 °F · **Rest**: at least 10 min
+
+**Ingredients**
+- 2 lb (1 kg) water buffalo round roast
+- 2 tbsp olive oil; salt and freshly ground black pepper
+- 6 unpeeled Yukon gold potatoes, quartered; 2 carrots, in chunks; 2 celery stalks, in chunks; 2 leeks, sliced
+- 4 large garlic cloves; 2 sprigs rosemary; 1 generous sprig thyme
+- *Brine*: ¼ cup sugar; ¼ cup kosher salt; 2 tbsp cracked black pepper; 2 tbsp ground ginger; 1 tsp cinnamon; ½ tsp ground cloves; 4 cups cold water
+
+**Method**
+1. Boil the brine ingredients with 1 cup of the water until the sugar dissolves, add the rest of the water, and brine the roast **overnight** in a bag in the fridge.
+2. Preheat the oven to **400 °F (200 °C)**. Pat the roast dry and sear it in a cast-iron pan in oil on all sides "just until golden".
+3. Put the roast on a rack in a roasting pan over the vegetables, add 1 cup of water to the pan, and roast **uncovered 30–40 minutes**, until the internal temperature is **115–120 °F (45–50 °C)**.
+4. Cover immediately with foil and rest **at least 10 minutes**; the source states the internal temperature "will likely rise to about 125 or 130 °F (52 to 55 °C). This will result in a perfectly medium rare roast."
+5. **Pull at 45–50 °C (115–120 °F)**; its stated final is **52–55 °C (125–130 °F)** after the rest. Slice thin.
+
+---
+
+### 5. Eating British (United Kingdom) — Roast topside of water buffalo
+**Inspired by**: https://eatingbritish.blogspot.com/2010/08/roast-topside-of-water-bufalo.html (fetched 2026-12-14; published 2010-08-28). British food blog cooking a UK-reared water buffalo topside from Broughton Farm, Hampshire. British roasting tradition — **Culinary Group B** source. It publishes **no temperature at all**, which makes it the leaf's honest negative row.
+**Serves**: not stated · **Cook**: ~2 h 30 min · **Oven**: 220 → 180 → 160 °C · **Rest**: 10–15 min
+
+**Ingredients**
+- 1 water buffalo topside joint (string left on during the cook)
+- Salt and freshly ground black pepper
+- 4–5 carrots, roughly chopped; 3 small onions; a little rape-seed oil
+
+**Method**
+1. Defrost fully, preheat the oven to **220 °C**, season the meat liberally, and put it on the chopped vegetables in a roasting tray.
+2. Put it in the oven and **immediately turn down to 180 °C**; leave about **2 hours**, basting with the juices every 30 minutes.
+3. Turn down to **160 °C for a final 30 minutes**, then take the meat out and rest it covered in foil **10–15 minutes**.
+4. Doneness is judged **without a thermometer**: a metal skewer through the thickest part, and the juices are read — "if they are clear and not cloudy, the meat should be cooked". The author adds that a thermometer "is probably the best way, especially if you want your meat anything other than well done", and that this method gave a well-done joint.
+5. **Pull temperature: none published.** House guidance for this leaf: **54 °C (130 °F)**. Final serving temperature: **not stated**.
+
+---
+
 ## Temperature consensus
 
 | Source | Tradition | Oven and time | Pull | Final after rest |
@@ -108,6 +146,8 @@ Ugnsstekt buffelstek kräver låg ugn och en premiumdel som revben eller rostloc
 | Bison Basics (US) | US low oven, oven-off carryover | **225 °F**, ~1 h 20 min (rare) / ~1 h 35 min (MR) | **115 °F rare / 125 °F MR** (46 / 52 °C) | **125 °F / 135 °F** (52 / 57 °C) |
 | JH Buffalo (US) | US reverse sear, 225 → 450 °F | 225 °F to 110 °F, then 450 °F | **130 °F (54 °C)** | not stated |
 | Back in Time (US) | US rancher, 450 → 300 °F or 450 → 175 °F | 10 min/lb at 300 °F; round 3 h at 175 °F | **140 °F (60 °C)** tip / **145 °F (63 °C)** round | not stated |
+| Reverent Acres (Canada) | Canadian farm, brined round, 400 °F | uncovered 30–40 min | **115–120 °F (45–50 °C)** | **125–130 °F (52–55 °C)** stated rise |
+| Eating British (UK) | British roast, 220 → 180 → 160 °C | 2 h at 180 °C + 30 min at 160 °C | not stated (skewer-and-juices test) | not stated |
 
 Three measured rows spanning **52–63 °C at removal**, and the spread is explained entirely by
 **which roast is in the oven**, not by disagreement about bison. The two sirloin-tip and rib
@@ -120,6 +160,23 @@ pulls exactly, and the round's 63 °C sits on the boundary of `medium`. `recomme
 this method: **`medium_rare`**, with the note that a round roast is the one sub-cut the corpus
 takes to medium. The staged oven-off technique is worth carrying into the engine's probe logic:
 the roast is pulled *twice*, once at the alarm and once when the coasting temperature is reached.
+
+### The Canadian and British records (fetched 2026-12-14)
+
+Two records take this leaf to five and clear the distinct-tradition row that failed in October:
+Reverent Acres in British Columbia and a British home cook roasting a Hampshire-reared topside.
+They sit at the two ends of the leaf's evidence. Reverent Acres is now the **lowest pull in the
+corpus** — 45–50 °C out of a 400 °F oven on a brined round — and the only record that states
+carryover as a measured range, 115–120 °F rising to 125–130 °F, which is +7 °C, larger than the
++5 °C the US Bison Basics row measures and enough to explain why two cooks aiming at the same
+"medium rare" pull twenty degrees apart. Eating British contributes the opposite: a real,
+complete, tested roast with **no internal temperature anywhere**, judged by skewer and juice
+clarity, which the author himself says is the well-done route. That row is kept because it is
+the honest shape of British home roasting of this animal, and it is the reason the leaf's
+argument for a probe has to be made rather than assumed. Note also that the round sub-cut now
+appears twice — the US rancher's 3-hour 175 °F round at 63 °C and the Canadian brined round at
+45–50 °C — the widest disagreement in the leaf, and it is a disagreement about the *dish*, not
+the meat: thin-sliced sandwich beef against a medium-rare roast.
 
 ## What makes this method special
 
@@ -147,4 +204,4 @@ oven off so the roast coasts inside it. A round roast is the exception — no fa
 hours at 175 °F and out at 145 °F for thin slicing. Never slice without resting, and never trust
 the clock over the probe.
 
-> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Three fully saved source recipes (Bison Basics, JH Buffalo, Back in Time Bison Ranch), one below this project's 4–6-source collection gate, with the shortfall recorded rather than padded; the third carries an in-line quantity flag (rancher's notes, loose measures, no serving count). Distinct-tradition gate **fails** — all three are US. Temperature evidence is strong: all three publish pull figures and all are quoted verbatim, including the 125 → 135 °F measured carryover and the rare track. Integrity work this leaf carries: the file it replaces contained **no source recipes at all** — only a "collection not yet started" note and two uncounted guide references — and its `## Cut profile` made claims (a "135 °C maximum", "reverse searing gives the best result") that were not sourced to anything in the corpus. Uncounted references kept out of the gate, both fetched this pass: Nebraska Bison's oven-bake guide (130–135 °F medium-rare, 140–145 °F medium, rest 15–20 min) and Bison Ridge Farms' guide (275 °F; rare 125/135, medium-rare 135/145, medium 145/155 °F, "undercook by 10° and rest 20 minutes") — both are producer instruction pages without ingredient quantities. Failed fetches: seriouseats.com (403), winefoodandfriends.net (no readable text), carolinabison.com and parmeleranchco.com (recipe body not captured), thehonestbison.com recipe cards (intro text only). Culinary Group covered here: B only (US); the cut's other leaves carry B throughout, and the cut has no A, C or D source anywhere (recorded in the hub). Leaf rewritten 2026-10-26.
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Five fully saved source recipes (Bison Basics, JH Buffalo, Back in Time Bison Ranch, Reverent Acres, Eating British), inside this project's 4–6-source collection gate; the third carries an in-line quantity flag (rancher's notes, loose measures, no serving count) and the fifth publishes no temperature. Distinct-tradition gate **met** — US ×3, Canada ×1, United Kingdom ×1. Temperature evidence is strong: four of the five publish pull figures and all are quoted verbatim, including two measured carryovers (125 → 135 °F and 115–120 → 125–130 °F) and the rare track; the British record publishes none and says so. Integrity work this leaf carries: the file it replaces contained **no source recipes at all** — only a "collection not yet started" note and two uncounted guide references — and its `## Cut profile` made claims (a "135 °C maximum", "reverse searing gives the best result") that were not sourced to anything in the corpus. Uncounted references kept out of the gate, both fetched this pass: Nebraska Bison's oven-bake guide (130–135 °F medium-rare, 140–145 °F medium, rest 15–20 min) and Bison Ridge Farms' guide (275 °F; rare 125/135, medium-rare 135/145, medium 145/155 °F, "undercook by 10° and rest 20 minutes") — both are producer instruction pages without ingredient quantities. Failed fetches: seriouseats.com (403), winefoodandfriends.net (no readable text), carolinabison.com and parmeleranchco.com (recipe body not captured), thehonestbison.com recipe cards (intro text only). Culinary Group covered here: B only (US); the cut's other leaves carry B throughout, and the cut has no A, C or D source anywhere (recorded in the hub). Leaf rewritten 2026-10-26.

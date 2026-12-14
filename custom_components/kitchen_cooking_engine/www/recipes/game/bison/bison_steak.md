@@ -49,7 +49,7 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: 1471
 cooking_methods_researched: 1 # Enum-wide survey 2026-10-26, fetched sources for this exact whole-muscle steak cut. Confirmed+leafed: pan_sear, grill, charcoal_grill, sous_vide (the last discovered this pass, 4 measured sources). Queued leads (widening before leafing): oven_roast/reverse_sear (Primal Bison's "How To Reverse Sear a Bison Steak"; Grillocracy's tri-tip 300 °F oven finish; Vindulge's reverse-sear note), smoker (informal smoke-then-sear posts only: GrillSergeantUSA 225 °F smoke to 110 °F then charcoal vortex sear), braise (highlandsranchfoodie's porter stew uses sirloin steak pieces — queued as a steak-form braise lead), air_fryer (searched 2026-10-26; video/social results only, no fetchable recipe). Documented searched-negative 2026-10-26 for the whole-steak form: slow_cooker, pressure_cooker, simmer, poach, steam, boil — bison appears there only as stew meat, cubes, chuck roast or short ribs (Northstar stew, Noble Irish Stew on cubes, Miller slow-cooker roast), i.e. other cut forms, not this cut.
 quality_assessed: 2026-10-26
 rest_time_min: 5
@@ -110,7 +110,15 @@ Bisonbiff skärs av ryggfilén, entrecôten eller strip loin och är strukturell
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**Reading: 1471.** The rows it counts: 128 cut file, 384 four finished leaves (charcoal_grill, grill, pan_sear, sous_vide), 672 records tiered inside each leaf at the eight-record threshold (charcoal 4, grill 5, pan_sear 8, sous_vide 4), 224 culinary groups counted per leaf (charcoal B+D, grill B+A+C, pan_sear B, sous_vide B), 64 cut temperatures, 32 safe temperature, 96 cut behaviour, and 384 leaf certificate rows (method description, method temperatures and behaviour in all four leaves). No recipe is recorded in the cut file itself, so no cut-level recipe or group reduction is taken.
+
+This pass added three fetched US pan-sear records (Souffle Bombay, Miller Bison Meat, Highlands
+Ranch Foodie) to the pan-sear leaf, which now holds eight records and five verifiable ones. Its
+new section shows that the corpus's 46–57 °C spread is the pull-versus-served split rather than a
+disagreement: Miller Bison states its own +5 °F carryover, which is exactly the distance between
+the lowest pull and the highest finished band. The applied target stays at 57 °C (135 °F). All
+three additions are US, so the leaf's distinct-tradition row still fails: it is US ×5 plus three
+unverifiable German preserved records.
 
 ### Integrity work recorded this pass (why some rows moved)
 

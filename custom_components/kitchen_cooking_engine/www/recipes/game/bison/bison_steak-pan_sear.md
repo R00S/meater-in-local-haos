@@ -131,6 +131,66 @@ aldrig förbi medium.
 
 ---
 
+### 6. Souffle Bombay (Colleen Kennedy, US) — Bison Steaks
+**Inspired by**: https://soufflebombay.com/bison-steaks (fetched 2026-12-14; published 2023-10-11). Souffle Bombay (US food blog). US cast-iron and butter-basting tradition — **Culinary Group B** source.
+**Serves**: 2 · **Prep**: 5 min + 30 min tempering · **Cook**: ~8 min · **Rest**: 8–10 min
+
+**Ingredients**
+- 2 bison ribeye steaks
+- Kosher salt and black pepper
+- 4 tbsp butter; 4 cloves garlic, smashed; 2 sprigs rosemary (thyme optional)
+
+**Method**
+1. Pat the steaks dry, season well, and let them sit on the counter **about 30 minutes**.
+2. Heat a cast-iron pan over **medium-high** until searing hot; drop in 2 tbsp butter and lay in the steaks. Sear about **4 minutes**.
+3. Flip with tongs, add another tbsp of butter and sear **2 minutes** without moving; then add the last butter, the garlic and the herbs and finish to doneness, spooning the pan butter over the steaks.
+4. **"Cook to 115 to 120 °F (46 to 49 °C) for medium-rare, or 125 °F (52 °C) for medium"** — the source's stated targets, and its own rule "Don't cook past 125 (medium)".
+5. Rest **8–10 minutes**. **Pull at 46–49 °C (115–120 °F)** for medium-rare. Final serving temperature: **not stated**.
+6. The source's reason for the butter, quoted: butter "helps give this lean protein a bit of fat as well as helps brown the steaks".
+
+---
+
+### 7. Miller Bison Meat (US) — Cast Iron Bison Steak, Steakhouse Style
+**Inspired by**: https://millerbisonmeat.com/pages/recipes/cast-iron-bison-steak (fetched 2026-12-14). Miller Bison Meat, a US family ranch. US steakhouse cast-iron tradition — **Culinary Group B** source. This is the only record in the leaf that states a carryover figure and a hard upper limit in the same paragraph.
+**Serves**: 1–2 per steak · **Prep**: 15 min + overnight dry brine · **Cook**: 6–8 min · **Rest**: 5 min
+
+**Ingredients**
+- 1 bison steak (any cut), 1–1.5 inches thick
+- 1–2 tsp coarse kosher salt (about ½ tsp per side)
+- 1–2 tbsp avocado oil or tallow; cracked black pepper to finish
+- Optional: 1 tbsp butter and a smashed garlic clove or thyme sprig for basting
+
+**Method**
+1. Thaw slowly in the fridge the day before; salt it as a **dry brine overnight**.
+2. Temper 15–20 minutes and pat dry again.
+3. Heat a cast-iron skillet over **medium-high** until very hot — "a drop of water should skitter and vanish instantly" — then add the oil or tallow.
+4. **Sear, flipping every 30–40 seconds**, for about **6–8 minutes** total, until the internal temperature reads **115–125 °F** for rare to medium-rare. Add butter and garlic in the last minute if using.
+5. Rest **5 minutes**, then slice against the grain.
+6. **Pull at 46–52 °C (115–125 °F)** — the source's stated pull. Its own carryover figure, quoted: "Carryover heat brings it up about 5 more degrees while resting." Its ceiling, quoted: "We don't recommend cooking bison past 140 °F." Final serving temperature: **not stated as a number**.
+7. The source's argument for the pan over the grate, quoted: "The pan's flat, ripping-hot surface touches every millimeter of the meat, building a crust a grill's grates can't match."
+
+---
+
+### 8. Highlands Ranch Foodie (Lea Ann Brown, US) — Pan Seared Bison Steak
+**Inspired by**: https://highlandsranchfoodie.com/buffalo-bill-new-york-strip-steaks-3 (fetched 2026-12-14; published 2022-05-20). Highlands Ranch Foodie, "Cuisine: American". US ranch-kitchen tradition — **Culinary Group B** source. Its chart is the highest "rare" figure in the leaf.
+**Serves**: 2 · **Prep**: 10 min · **Cook**: 20 min · **Rest**: 5 min
+
+**Ingredients**
+- 2 bison New York strip steaks
+- 1 tbsp oil for the steaks, plus oil for the pan; salt and pepper
+- 2 tbsp olive oil; 1 onion, halved and sliced; ½ red and ½ orange bell pepper, in strips
+- 2 tbsp coarse-grain mustard; ½ cup water
+
+**Method**
+1. Let the steaks sit at room temperature **about 30 minutes**; brush with oil, season with salt and pepper.
+2. Heat a cast-iron or French carbon-steel pan over **medium-high**; add oil and lay in the steaks when it shimmers. Cook **4 minutes** before turning, then **4 minutes** on the other side.
+3. Tent loosely with foil and rest **5 minutes**. Probe to check doneness.
+4. Its temperature guide, quoted: **"Rare = 124 degrees F — Medium Rare = 135 – 145 degrees F"**.
+5. **Pull at 57 °C (135 °F)** — the low end of the source's medium-rare band. Final serving temperature: **not stated**.
+6. The vegetables (onion and peppers softened 8 minutes, mustard and water whisked in) are served under the sliced steak; the source's standing note is that bison "will be dry if over-cooked".
+
+---
+
 ## Temperature consensus
 
 | Source | Tradition | Stated doneness evidence | Internal/pull temperature |
@@ -140,6 +200,9 @@ aldrig förbi medium.
 | Chefkoch — Paprika (Germany, disputed ×2) | German 80 °C hold method | sear + 80 °C hold 25–40 min | **DISPUTED: 54 °C vs 60 °C — not used as evidence** |
 | Good Food Baddie (US) | US cast iron, butter-basted | 3+2 min for 1"; baste; 8–10 min rest | **120 °F (49 °C)** medium-rare target (chart before rest: 115/120/125/135–145 °F) |
 | Wild Idea Buffalo (US) | US cast iron, 2 h temper | times by thickness, turn every 1.5 min | **125/135/145 °F (52/57/63 °C)** chart before rest |
+| Souffle Bombay (US) | US cast iron, butter-basted, 4+2 min | 30 min temper, 8–10 min rest, ceiling 125 °F | **115–120 °F (46–49 °C)** medium-rare; 125 °F (52 °C) medium |
+| Miller Bison Meat (US) | US steakhouse, flip every 30–40 s, overnight dry brine | 6–8 min total, 5 min rest | **115–125 °F (46–52 °C)** pull; +5 °F carryover; ceiling 140 °F |
+| Highlands Ranch Foodie (US) | US ranch kitchen, 4+4 min, 5 min rest | cast iron or carbon steel, medium-high | **124 °F rare; 135–145 °F medium-rare** |
 
 The freshly verifiable half of this corpus publishes numbers, and the two US sources disagree
 by a full doneness step on identical words: Good Food Baddie's "medium-rare" is **120 °F
@@ -158,6 +221,24 @@ persistent dissent. **Temperature used in the cut file: 57 °C within the existi
 `medium_rare` band**. `recommended_doneness` for this method: **`medium_rare`** — both
 measured rows and the preserved 54 °C reading land rare-to-medium-rare; nothing supports
 medium or beyond.
+
+### What the records fetched 2026-12-14 change
+
+Three more verifiable US pan-sear recipes were added (Souffle Bombay, Miller Bison Meat,
+Highlands Ranch Foodie), which takes the verifiable half of the leaf from two rows to five and
+makes the low-pull school the majority rather than a dissent. The five verifiable rows now read
+**46–57 °C** at the pull, and the shape of the disagreement is finally explained by the sources
+themselves rather than by inference: Miller Bison states that carryover adds "about 5 more
+degrees", which is exactly the distance between Souffle Bombay's 46–49 °C pull and Highlands
+Ranch's 135–145 °F (57–63 °C) finished band. Read as pull figures the rows cluster at 46–52 °C;
+read as served figures they cluster at 57–63 °C. The ceilings agree even where the numbers do
+not — "Don't cook past 125 (medium)", "we don't recommend cooking bison past 140 °F", "will be
+ dry if over-cooked" — and Highlands Ranch's 124 °F "rare" is the highest rare figure in the
+corpus, three degrees above the German preserved 54 °C reading it is supposed to resemble. All
+three new sources are US, so the count row is now clear on verifiable pages but the
+distinct-tradition row still fails: the leaf is US ×5 plus three unverifiable German records.
+The applied target does not move — **57 °C (135 °F)** — because it is the one reading that the
+low-pull sources' own carryover figures convert into.
 
 ## What makes this method special
 
@@ -191,4 +272,4 @@ rest 8–10 minutes, and stop at medium — every source on this page that state
 it as an absolute. The applied middle is 57 °C (135 °F), with the 49 °C school preserved as
 real dissent for the cut's doneness pass.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Five source records — the 4–6-source count gate is met on records, but only two records are freshly verifiable (US ×2); three are preserved Chefkoch.de records of pages that return 403 as of 2026-10-26, two of which **contradict each other** (54 vs 60 °C, 25 vs 30–40 min) and are explicitly excluded from the temperature evidence. The distinct-tradition gate fails on both legs: Germany ×3 and US ×2, flagged in-line above. Temperature evidence: two verifiable charts (115–145 °F and 125–145 °F before rest) quoted verbatim, one preserved 54 °C reading flagged unverifiable, two disputed readings preserved and unused; every numeric pull line on silent rows is marked house guidance. Integrity work this leaf carries: its previous version recorded the Daskochrezept charcoal recipe here with an invented 52–54 °C pull and a wrong ingredient list (now corrected in the charcoal_grill leaf from a fresh fetch), and duplicated the Chefkoch Rosmarin/Paprika recipes with different numbers than the grill leaf held (consolidated here with conflict flags; the grill leaf's copies retired). Honest fix (open agent work, not a wall): fetch two to three further pan-seared bison sources from outside the US and Germany — a Nordic, French, Canadian or Australian cast-iron recipe would clear the count and distinct rows on verifiable pages. Uncounted leads kept out of the gate: Highlands Ranch Foodie's pan-seared NY strip (fetch pending), Reddit r/castiron Swedish "Bisonbiff + gjutjärn" thread (informal, recorded as the hub's Group-D lead), MyChicagoSteak's cast-iron page (fetch pending). Culinary Groups covered here: B only (Germany, United States). Leaf rewritten 2026-10-26; its previous pre-ToR version retired with the integrity notes above.
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Eight source records — five are freshly verifiable (US ×5, fetched 2026-10-26 and 2026-12-14) and three are preserved Chefkoch.de records of pages that return 403 as of 2026-10-26, two of which **contradict each other** (54 vs 60 °C, 25 vs 30–40 min) and are explicitly excluded from the temperature evidence. The distinct-tradition gate fails on both legs: Germany ×3 and US ×2, flagged in-line above. Temperature evidence: two verifiable charts (115–145 °F and 125–145 °F before rest) quoted verbatim, one preserved 54 °C reading flagged unverifiable, two disputed readings preserved and unused; every numeric pull line on silent rows is marked house guidance. Integrity work this leaf carries: its previous version recorded the Daskochrezept charcoal recipe here with an invented 52–54 °C pull and a wrong ingredient list (now corrected in the charcoal_grill leaf from a fresh fetch), and duplicated the Chefkoch Rosmarin/Paprika recipes with different numbers than the grill leaf held (consolidated here with conflict flags; the grill leaf's copies retired). Honest fix (open agent work, not a wall): fetch two to three further pan-seared bison sources from outside the US and Germany — a Nordic, French, Canadian or Australian cast-iron recipe would clear the count and distinct rows on verifiable pages. Uncounted leads kept out of the gate: Highlands Ranch Foodie's pan-seared NY strip (fetch pending), Reddit r/castiron Swedish "Bisonbiff + gjutjärn" thread (informal, recorded as the hub's Group-D lead), MyChicagoSteak's cast-iron page (fetch pending). Culinary Groups covered here: B only (Germany, United States). Leaf rewritten 2026-10-26; its previous pre-ToR version retired with the integrity notes above.

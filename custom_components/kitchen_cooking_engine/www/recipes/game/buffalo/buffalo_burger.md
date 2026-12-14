@@ -25,7 +25,7 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 1695
 cooking_methods_researched: 1 # Method survey completed 2026-10-26 on fetched pages only. Declared + leafed: grill, pan_fry (both rewritten), air_fryer and smoker (both discovered this pass and registered in the cut file id 632). Queued leads (widening before declaring): charcoal_grill (Wrågården's "glöden gråvit" ember grill and Basil and Bubbly's "use a charcoal grill instead of a gas grill" are both notes inside other leaves; BBQGuys' charcoal/cast-iron buffalo burger returns 403), oven_bake (Healthy Delicious fetches: 2+2 min cast-iron sear then 300 °F oven 4–8 min for medium-rare — a real sear-then-oven record, needs 2–3 more sources before it earns a leaf), reverse_sear (With the Woodruffs describes it as a finish on its smoker recipe). Documented searched-negative 2026-10-26: Culinary Group A — carabeef/carabao and Indian/Nepali buffalo-mince patty recipes return only social-media posts, no fetchable recipe.
 quality_assessed: 2026-10-26
 rest_time_min: 2
@@ -95,7 +95,15 @@ Buffelburgare mals av vattenbuffel — carabeef — och är ett magert, mörkt o
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**Reading: 1695.** The rows it counts: 128 cut file, 384 four finished leaves (air_fryer, grill, pan_fry, smoker), 448 records tiered inside each leaf (4, 4, 4, 2), 224 culinary groups counted per leaf (air_fryer B; grill B+C+D; pan_fry B+D; smoker B), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from the corpus's 63–65 °C preference to the 71 °C ground-meat rule), and 384 leaf certificate rows (all three rows in all four leaves).
+
+This pass added one fetched record to the pan-fry leaf — Eric Ripert's *Avec Eric* buffalo burger,
+cooked on Goat Island in the Northern Territory from ground water buffalo — which takes that leaf
+to four records and gives the pan a third tradition (Australia). It is the first record in the cut
+that is water buffalo rather than bison, and it publishes no temperature, so it widens the count
+and the technique but not the temperature evidence: pan-fried patties still have exactly two
+published figures, 160 °F and at least 70 °C. Group A remains absent; the carabeef keema, carabao
+burger and Nepali buffalo-mince searches returned no fetchable recipe again (2026-12-14).
 
 ### Integrity work recorded this pass (why the old number's rows were wrong)
 

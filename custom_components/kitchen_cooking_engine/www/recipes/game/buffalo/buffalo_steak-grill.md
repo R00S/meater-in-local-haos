@@ -120,6 +120,22 @@ Buffelbiff på grill ska ha hög, direkt värme och kort tid: ytan ska brynas in
 
 ---
 
+### 4. Reverent Acres (Canada) — The Best way to BBQ Water Buffalo Steak
+**Inspired by**: https://reverentacres.ca/blogs/recipe/the-best-way-to-bbq-water-buffalo-steak-matt-s-secret (fetched 2026-12-14; published 2019-05-30). Reverent Acres water buffalo farm, Salmon Arm, British Columbia, instructions for its own tenderloin steaks on a gas barbecue. Canadian farm-producer tradition — **Culinary Group B** source. **Quantity flag**: a three-step instruction page rather than a tested recipe card — it states no weights, no marinade and no internal temperature, and it is kept as the leaf's third tradition, not as temperature evidence.
+**Serves**: not stated · **Prep**: not stated · **Cook**: 5 min per side in two heat stages · **Rest**: not stated
+
+**Ingredients**
+- Water buffalo tenderloin steaks (the producer's own cut)
+- No other ingredient is listed
+
+**Method**
+1. Cook the steaks on the barbecue **on high for 2 minutes on each side**.
+2. **Turn the middle burner off** and use the two outer burners at **medium-low for three minutes each side**.
+3. Adjust the time to the thickness of the meat and the doneness wanted; the page's own preference is medium rare.
+4. **Pull temperature: none published.** House guidance for this leaf: **57 °C (135 °F)**. Final serving temperature: **not stated**.
+
+---
+
 ## Temperature summary
 
 | Doneness | Pull temp | Final |
@@ -128,3 +144,11 @@ Buffelbiff på grill ska ha hög, direkt värme och kort tid: ytan ska brynas in
 | Medium-rare | 54–57 °C (129–135 °F) | 57–60 °C (135–140 °F) |
 | Medium | 60–63 °C (140–145 °F) | 63–65 °C (145–149 °F) |
 | Well-done | Not recommended | — |
+
+**What the fourth record adds (fetched 2026-12-14).** A Canadian producer's two-stage gas method —
+hard heat, then the middle burner off so the steak finishes over indirect heat — which is the
+same indirect-finish idea as the German and Indian rows at a much shorter time. It publishes no
+figure at all, so the table above is unchanged and still house guidance rather than a source's
+numbers. The leaf now holds four records (Filipino, German, Indian, Canadian) but no record
+quotes a measured internal temperature, which is why this leaf's rows are not counted in the
+cut's reading.
