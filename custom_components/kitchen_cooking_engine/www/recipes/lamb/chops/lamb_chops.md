@@ -55,9 +55,9 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
-quality_assessed: 2026-04-26
+improvement_potential: 2175
+cooking_methods_researched: 1 # 2026-12-14: grill and pan-sear researched in Nigerian, Danish, Turkish, British, Indian, American and Swedish sources and both have gate-meeting leaves. Oven roast and braise named as leads, not searched.
+quality_assessed: 2026-12-14
 rest_time_min: 3
 rest_time_max: 5
 carryover_temp_c: 3
@@ -78,15 +78,27 @@ Höstens grillkväll börjar ofta med lammkotletter: skivor skurna rakt över ko
 
 ## Research files by cooking method
 
-- [Grill](./lamb_chops-grill.md)
-- [Pan Sear](./lamb_chops-pan_sear.md)
+- [Grill](./lamb_chops-grill.md) — four fetched sources (Nigerian, Danish, Turkish, American); all four publish a reading, and the 5 °C spread follows the cut rather than the country.
+- [Pan Sear](./lamb_chops-pan_sear.md) — five fetched sources (Indian, British, American ×2, Swedish); three publish a reading and two publish none.
+
+Both declared methods have a leaf and both meet the 4–6-source gate.
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2175** under the current system (base 3455). The reading counts: the cut-file row (128); two finished
+leaves (2 × 96); the leaf recipe rows and their group bonuses (grill 4 × 32 + B,C,D = 224; pan sear
+5 × 32 + A,B,D = 256); cut temperatures (64); safe temperature (32); the behaviour rows in English and
+Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Method file `lamb_chops-grill.md` copies parent cut profile — rewrite `lamb_chops-grill.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+1. The cut file's own prose cites Africanbites for its two targets and nothing else, while the leaves
+   now hold nine records. The profile paragraph has not been rewritten to match.
+2. Group A is present only through the Indian pan-fry record, which cooks the chop through to 70–72 °C.
+   A Chinese, Korean or Japanese chop recipe would show whether that is a South Asian habit or a
+   Group A one.
+3. The grill leaf's Danish record is the only Group D source that publishes a figure; the Swedish one
+   is in the pan-sear leaf and publishes none.
+4. No recipe in the cut file itself.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

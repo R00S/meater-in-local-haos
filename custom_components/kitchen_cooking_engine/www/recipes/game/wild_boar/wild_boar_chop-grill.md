@@ -20,11 +20,23 @@ cut_type: Wild Boar
 | File | `wild_boar_chop-grill.md` |
 | Full path | `docs/recipe_research/game/wild_boar/wild_boar_chop-grill.md` |
 
-## Cut profile
+## Cut profile (method-specific)
 
-Wild boar (*Sus scrofa*) loin chops (Wildschwein-Koteletts / côtelettes de sanglier) are taken from the back of the animal and include a rib bone, similar to pork chops but with darker, denser meat and a pronounced game aroma. Fat content varies by season — boars shot in autumn carry more fat than those taken in spring. The meat benefits from brief marinades in oil, herbs, and acidic components to tenderise.
+A wild boar chop on the grill is a two-zone cook, and every one of the five records here sets it up
+that way: sear over direct heat for colour, then move the chop to the cooler side, close the lid, and
+finish to temperature. The reason is the cut. A boar loin chop is denser and leaner than a pork chop
+of the same size, with a thin fat cap rather than a layer of back fat, so a chop left over coals long
+enough to reach 70 °C in the centre is burnt on the outside first. The German and Italian records
+answer it with a marinade — juniper, caraway and red wine, or oil, lemon and rosemary — and the
+American ones with a mustard-and-fennel rub or a dry onion mix.
 
-Target internal temperature: **70–72 °C (158–162 °F)** for safe consumption of wild-caught pork. Some grillmasters pull at 65 °C for a pink interior.
+The endpoints in this leaf split by tradition rather than by method. The European records (BBC,
+Chefkoch, La Cucina Italiana) all pull at **70 °C (158 °F)** and rest to 72–74 °C. The two American
+records pull at **145 °F (63 °C)** and **145–160 °F (63–71 °C)** — D'Artagnan expects 150 °F after the
+rest. That is a 7 °C spread at the pull and it is not a disagreement about technique; it is the
+difference between a farmed boar and a hunted one. D'Artagnan sells farmed meat, and its 145 °F is the
+US pork figure. The European 70 °C is the trichinella figure for wild-shot animals, which is also what
+the cut file's Swedish profile says.
 
 ## Styckesprofil
 
@@ -106,10 +118,51 @@ Vildsvinskotlett på grill ska ha medelhög, direkt värme: köttet är tätare 
 
 ---
 
+### 4. Grilled Rack of Wild Boar (inspired by D'Artagnan)
+**Inspired by**: D'Artagnan, Center of the Plate; https://center-of-the-plate.com/2018/06/23/this-easy-wild-boar-recipe-will-rock-your-grill (fetched 2026-12-14). American.
+**Serves**: 4 · **Prep**: 30 min · **Cook**: 20 min
+
+**Ingredients**
+- 1 wild boar Frenched rib rack
+- Kosher salt, freshly ground black pepper
+- 1 tbsp Dijon mustard, 1 tsp ground fennel, 3 tbsp olive oil
+
+**Method**
+1. Heat a lightly oiled grill to **medium-high**. Take the rack out of the fridge 30 minutes ahead and pat it dry.
+2. Score the fatty areas in a crosshatch, season all over, then brush with the mustard, fennel and oil mixture.
+3. Grill **fat-side down about 10 minutes**, then turn and continue until the thickest part registers **145 °F (63 °C)** — about 10 minutes more in their test.
+4. Rest about 10 minutes, then cut into chops.
+
+**Probe and endpoint**: explicit — 145 °F at the thickest part, with a stated finish of about **150 °F (66 °C)** after the rest. This is the lowest pull in the leaf and it belongs to a supplier of farmed boar.
+
+---
+
+### 5. Grilled French Onion Wild Boar Chops (inspired by From Field to Plate)
+**Inspired by**: Jeremiah, From Field to Plate; https://fromfieldtoplate.com/2016/09/16/grilled-french-onion-wild-boar-chops (fetched 2026-12-14). American.
+**Serves**: 4 · **Prep**: 30 min · **Cook**: 10–12 min
+
+**Ingredients**
+- 4 wild boar chops
+- French onion soup mix: ⅓ cup dried onion flakes, 2 tbsp beef bouillon, ½ tsp onion powder, ¼ tsp celery seed, 1 tbsp garlic powder, ¼ tsp each dried parsley, paprika and cracked pepper
+
+**Method**
+1. Season the chops with the mix and rest 30 minutes.
+2. Heat the grill to **medium-high**, with a hot side and a cooler side if using charcoal.
+3. Grill **5–6 minutes each side until the internal temperature reaches 145–160 °F (63–71 °C)**.
+4. Move to the cooler side if the surface chars too fast; rest 5–10 minutes.
+
+**Probe and endpoint**: explicit — a 145–160 °F band, which is the widest in the leaf and spans both the American and the European figures.
+
+---
+
 ## Temperature summary
 
 | Doneness | Pull temp | Final |
 |----------|-----------|-------|
 | Pink centre | 65–68 °C (149–154 °F) | See food-safety note |
-| Safe minimum | 70 °C (158 °F) | 72 °C (162 °F) |
+| Farmed boar, US figure | 63 °C (145 °F) | 66 °C (150 °F) |
+| Safe minimum, wild-shot | 70 °C (158 °F) | 72 °C (162 °F) |
 | Fully cooked | 75 °C (167 °F) | 77 °C (171 °F) |
+
+Five records, five published figures, and a 7 °C spread at the pull. The leaf records the spread and
+names its cause — farmed versus wild-shot meat — instead of picking one number for the cut.

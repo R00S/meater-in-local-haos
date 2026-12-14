@@ -763,7 +763,18 @@ left out, because nothing on it showed who wrote it. Reindeer steak now has four
 Venison loin's oven page was two records short; it now has four, among them a Swedish oven at 110 °C and a Swiss oven at 80 °C
 with a table that calls anything over 62 °C grey and dry. The five cuts were re-rated: rabbit legs 2367, rabbit saddle 2431,
 reindeer roast 2711, reindeer steak 2399, venison loin 2367.
-63 cut files still carry no research rating.
+0.11.0.29 rated five more cuts and wrote three new recipe pages. Venison roast now has a braising page and a smoking page.
+The braising page holds four records from German and Swedish kitchens, and they disagree about what the dish is: one says the
+centre is pink at 58–62 °C, another says a braised haunch is cooked through at 70 °C for two minutes. The smoking page holds four
+American records whose pull temperatures run from 120 °F to 190 °F, because two of them want slices and two want pulled meat.
+Venison steak gained a charcoal page with four North American records at 120–130 °F, and its pan-searing page gained a Japanese
+record that holds the centre at 75 °C for one minute — the first Asian record for that cut, and 18 °C above every European figure
+in the same page. Wild boar chop gained two grilling and two pan-frying records, including a Polish breaded cutlet, and its
+grilling page now explains why an American page pulls at 63 °C while the European pages pull at 70 °C: farmed meat against
+wild-shot meat. Lamb chops gained a 500 °F grilling record and two pan-frying records, one of them Swedish. Lamb cutlet was rated
+as it stands. The five cuts were re-rated: venison roast 1951, venison steak 1759, wild boar chop 2239, lamb chops 2175,
+lamb cutlet 2143.
+58 cut files still carry no research rating.
 
 
 #### Example

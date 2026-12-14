@@ -48,9 +48,9 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: 1759
 cooking_methods_researched: 1
-quality_assessed: 2026-04-29
+quality_assessed: 2026-12-14
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
@@ -73,16 +73,30 @@ Hjortbiff är en skiva av filén eller sadeln — inte av låret, som är för g
 
 ## Research files by cooking method
 
+- [Charcoal Grill](./venison_steak-charcoal_grill.md) — four fetched sources (American ×3, Canadian ×1); all four publish a reading inside a 10 °F band, and one states its figures do not apply to hunted meat.
 - [Grill](./venison_steak-grill.md)
-- [Pan Sear](./venison_steak-pan_sear.md)
+- [Pan Sear](./venison_steak-pan_sear.md) — seven records, now including a Japanese one (Group A) that holds the centre at 75 °C for a minute.
+
+All three declared methods have a leaf and all three meet the 4–6-source gate.
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**1759** under the current system (base 3455). The reading counts: the cut-file row (128); three finished
+leaves (3 × 96); the leaf recipe rows and their group bonuses (grill 5 × 32 + B,D = 224; pan sear
+7 × 32 + A,B,D = 320; charcoal grill 4 × 32 + B = 160); cut temperatures (64); safe temperature (32);
+the behaviour rows in English and Swedish (2 × 96); and the three leaf certificate rows (3 × 96).
 
 ### Improvement priorities
 
-1. Groups A and C missing — add sources from Japanese/Korean/Chinese or Middle Eastern/African venison traditions to an existing or new leaf
-2. Create `venison_steak-charcoal_grill.md` — method in list, leaf pending
+1. Group C is still absent. The Japanese record closed Group A in the pan-sear leaf; nothing from
+   Africa, the Middle East or the Caribbean has been fetched for this cut.
+2. The Japanese record's 75 °C / 1 minute rule sits 18 °C above every European figure and is a safety
+   rule, not a preference. A second Group A source would show whether it is Japanese practice or one
+   supplier's reading of the rule.
+3. The charcoal-grill leaf is single-group and every record is North American. A European charcoal
+   source would test the 120–130 °F band.
+4. The cut file's own prose still says venison "should never be cooked to well-done" while its
+   frontmatter carries a `medium_well` row at 66 °C. The two do not contradict each other, but the
+   prose does not mention the row.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -232,6 +232,28 @@ Pan searing är den vanligaste metoden för hjortbiff i Sverige: het panna med s
 
 ---
 
+### 7. 鹿肉ステーキ (Venison steak, Japanese) (inspired by MOMIJI)
+**Inspired by**: MOMIJI (大槌鹿), Otsuchi, Iwate; https://www.momiji-otsuchideer.com/blogs/momiji-recipe/venison_steak (fetched 2026-12-14). Japanese.
+**Serves**: 2 · **Prep**: 1 h marinade · **Cook**: 5 min
+
+*The cut's first Group A record. The page is written for a Japanese home cook and follows the Japanese restaurant rule for game: hold the centre at 75 °C for at least one minute.*
+
+**Ingredients**
+- 200 g venison loin (ロース), in two 100 g steaks
+- 100 ml red wine, ⅓ tsp salt, a little pepper, olive oil
+- Steak sauce of choice (the page compares demi-glace, grated daikon with soy, lemon and wasabi)
+
+**Method**
+1. Soak the meat in red wine in the refrigerator at least 1 hour to lift the game smell and soften it.
+2. Score the surface at about 1 cm intervals, then work salt and pepper into it.
+3. Heat olive oil in a frying pan and cook over **medium heat about 3 minutes**.
+4. Turn and cook **about 2 minutes** more.
+5. Wrap in foil and rest **5 minutes** before slicing.
+
+**Probe and endpoint**: the page states that game served in restaurants must be heated to a **centre temperature of 75 °C for at least 1 minute**, and says this recipe follows that standard. That is 18–21 °C above every other record in this leaf, and it is a food-safety rule rather than a doneness preference — the page still describes the result as juicy, and the foil rest is what carries the centre through.
+
+---
+
 ## Temperature consensus
 
 | Source | Pull temperature | Method |
@@ -242,7 +264,8 @@ Pan searing är den vanligaste metoden för hjortbiff i Sverige: het panna med s
 | Chefkoch (Germany) | 56°C (133°F) | Sear + sauce finish |
 | GialloZafferano (Italy) | 48°C pull → 57°C rested | Pan sear + low oven |
 | The Rustic Elk (USA) | 47–52°C pull → 54°C rested | Cast iron pan sear |
+| MOMIJI (Japan) | 75°C centre, held 1 min | Pan fry, 3 + 2 min, foil rest |
 
-**Consensus pull**: 54–57°C (130–135°F) for medium-rare. Nordic tradition runs slightly higher (60°C/140°F). Italian tradition pulls lower with longer rest.
+**Consensus pull**: 54–57°C (130–135°F) for medium-rare. Nordic tradition runs slightly higher (60°C/140°F). Italian tradition pulls lower with longer rest. The Japanese record is the outlier and is not a preference: it is the 75 °C / 1 minute rule that Japanese game catering applies, and it sits 18 °C above the European band. The leaf records it as published and does not average it in.
 
 **Representative coding value**: 55°C (131°F)

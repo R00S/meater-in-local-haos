@@ -108,6 +108,44 @@ Pannstekning ger lammkotletten en jämn, mörk yta som grillen har svårt att ma
 
 ---
 
+### 4. Pan Seared Lamb Chops (inspired by Precious Core)
+**Inspired by**: Precious, Precious Core; https://www.preciouscore.com/pan-seared-lamb-chops (fetched 2026-12-14). American (the recipe card's own cuisine field).
+**Serves**: 6 · **Prep**: 10 min · **Cook**: 10 min
+
+**Ingredients**
+- 8–9 lamb chops cut from a Frenched rack, ¾ tsp salt, ¾ tsp black pepper
+- 2 tbsp olive oil, 2 tbsp unsalted butter, 4 garlic cloves, 1 tsp thyme leaves, 1 tsp minced rosemary
+
+**Method**
+1. Dry the chops and season both sides. Heat a cast-iron skillet with the oil over medium-high until smoking hot.
+2. Lay the chops in and press each one down as it touches the pan. Cook **3–4 minutes** on the first side.
+3. Flip and cook **2–3 minutes** more, adding the butter, garlic and herbs and spooning the butter over the chops.
+4. Rest covered 5 minutes.
+
+**Probe and endpoint**: explicit — a full table, with a pull **5 °F below** the target: 120 °F for 125 °F rare, 130 °F for 135 °F medium rare, 140 °F for 145 °F medium. The page's own tip is to sear in oil and add butter only at the end, because butter burns.
+
+---
+
+### 5. Lammkotletter med getostkräm (inspired by ICA)
+**Inspired by**: ICA; https://www.ica.se/recept/lammkotletter-med-getostkram-723507 (fetched 2026-12-14). Swedish.
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 6 min
+
+*The leaf's first Group D record. A plain Swedish weeknight treatment: salt, pepper, butter, 2–3 minutes a side, and a goat's-cheese cream on the side.*
+
+**Ingredients**
+- 1 kg lamb chops, 1 tsp salt, 1 pinch black pepper, 1 tbsp butter
+- Goat's cheese cream: 200 g goat's cheese, 2 dl crème fraîche
+- Baked tomatoes, olives in red-onion dressing, wedge potatoes
+
+**Method**
+1. Season the chops with salt and pepper.
+2. Fry them in butter **2–3 minutes on each side**.
+3. Serve with the goat's-cheese cream and the sides.
+
+**Probe and endpoint**: none. No thermometer and no internal temperature; the page's cue is the 2–3 minute side and the note that a lamb chop is small enough to count 3–4 per person. Recorded as a method record, not a temperature record.
+
+---
+
 ## Temperature summary
 
 | Doneness | Rib chops | Loin chops |
@@ -115,3 +153,7 @@ Pannstekning ger lammkotletten en jämn, mörk yta som grillen har svårt att ma
 | Medium-rare | 52–55 °C (126–131 °F) | 55–57 °C (131–135 °F) |
 | Medium | 57–60 °C (135–140 °F) | 60–63 °C (140–145 °F) |
 | Well-done | 70–72 °C (158–162 °F) | 70–72 °C (158–162 °F) |
+
+Five records across Groups A, B and D. Three publish a figure (52–57 °C, 55–57 °C, 130–140 °F pull
+with a 135–145 °F target) and two publish none; the Indian record is the only one that cooks the chop
+through, and it does so deliberately.

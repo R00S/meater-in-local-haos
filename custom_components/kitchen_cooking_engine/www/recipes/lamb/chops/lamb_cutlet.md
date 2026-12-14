@@ -47,9 +47,9 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: 2143
 cooking_methods_researched: 1 # 2026-10-24: survey completed and recorded below — grill and pan_fry each have a gate-meeting leaf; remaining enum methods dispositioned as leads.
-quality_assessed: 2026-10-24
+quality_assessed: 2026-12-14
 rest_time_min: 3
 rest_time_max: 5
 carryover_temp_c: 2
@@ -91,13 +91,21 @@ exhausted.
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2143** under the current system (base 3455). The reading counts: the cut-file row (128); two finished
+leaves (2 × 96); the leaf recipe rows and their group bonuses (grill 5 × 32 + A,B,C = 256; pan fry
+5 × 32 + A,B,C = 256); cut temperatures (64); safe temperature (32); the behaviour rows in English and
+Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
 
 ### Improvement priorities
 
-1. The recommendation and the evidence disagree: either find a source that recommends 54 °C for cutlets or move `recommended_doneness` up to medium. This is a cut-level decision, not a text edit.
-2. Reconcile the 125–150 °F spread with a measured source from a third tradition (e.g. a US test-kitchen page with a probe target).
-3. Culinary Group D is unrepresented; no Nordic or Baltic cutlet recipe has been fetched.
-4. Note: the parent's "butter basting" and the pan-fry leaf's butter-free record do not match; either find a basting source or amend the profile sentence.
+1. The recommendation and the evidence still disagree: the cut recommends 54 °C while the two leaves'
+   published targets are 125 °F (52 °C), 135 °F (57 °C), 135–145 °F (57–63 °C) and 145–150 °F (63–66 °C).
+   Either find a source that recommends 54 °C for cutlets or move `recommended_doneness` up to medium.
+   This is a cut-level decision, not a text edit.
+2. Culinary Group D is still unrepresented. No Nordic or Baltic cutlet recipe has been fetched, and the
+   Swedish ICA chop recipe found this batch is a chop, not a Frenched cutlet, so it was not used here.
+3. The parent's "butter basting" and the pan-fry leaf's butter-free record still do not match; either
+   find a basting source or amend the profile sentence.
+4. No recipe in the cut file itself.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

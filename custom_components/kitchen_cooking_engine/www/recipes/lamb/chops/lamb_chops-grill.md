@@ -20,9 +20,21 @@ cut_type: Chops
 | File | `lamb_chops-grill.md` |
 | Full path | `docs/recipe_research/lamb/chops/lamb_chops-grill.md` |
 
-## Cut profile
+## Cut profile (method-specific)
 
-Lamb rib chops and loin chops are the classic cuts for grilling, popular worldwide from Australia and New Zealand (the world's largest lamb exporters) to the UK, Mediterranean, Middle East, and West Africa. Rib chops are smaller, leaner, and more delicate; loin chops are larger and fattier. Both benefit from high direct heat on a barbecue or grill pan. The rib or 'rack' end is typically served slightly pink (medium-rare to medium).
+Grilling is the method the lamb chop was built for, and the four records here agree on the shape of
+the cook even where they disagree on the number: **direct heat, 3–4 minutes a side, turned once**, and
+a pull between 52 and 57 °C. Africanbites works at high heat and pulls rib chops at 52–54 °C and loin
+chops at 55–57 °C; Madensverden grills a thick Danish loin chop 3–4 minutes a side, turning every 1½
+minutes, and pulls at 55–57 °C; the Turkish record takes thin rib chops 3–5 minutes a side to 52–55 °C;
+and Vindulge runs a 500 °F grill for 4 + 4 minutes to 135 °F (57 °C).
+
+The cut explains the two numbers. A rib chop is 2 cm of meat on a bone with a fat cap; a loin chop is
+thicker and carries more fat in the eye, so it needs a few more degrees and a few more minutes. The
+fat cap is also why every record turns the chop rather than leaving it: the rendering fat drips into
+the fire and flares, and the chop is small enough that a flare is the difference between a crust and a
+burnt bone end. Carryover is 2–3 °C on a rib chop and about 3 °C on a loin chop, which is why the
+pulls sit below the serving band rather than at it.
 
 Target internal temperatures (from Africanbites.com):
 - Rib chops: **55 °C (131 °F)** for medium-rare
@@ -118,6 +130,24 @@ På grillen är lammkotletten en av de snabbaste bitarna: den tunna filén med b
 
 ---
 
+### 4. Grilled Lamb Chops – Perfect Every Time (inspired by Vindulge)
+**Inspired by**: Mary Cressler, Vindulge; https://www.vindulge.com/grilled-lamb-chops (fetched 2026-12-14). American.
+**Serves**: 8 chops · **Prep**: 5 min · **Cook**: 8 min
+
+**Ingredients**
+- 1 eight-bone rack of lamb, trimmed and Frenched, cut into individual chops
+- 2 tbsp extra virgin olive oil, 3 tbsp SPG rub (salt, pepper, granulated garlic)
+
+**Method**
+1. Set the grill for **direct grilling, targeting 500 °F (260 °C)** in the chamber; lump charcoal is preferred.
+2. Cut the rack into chops, coat with oil and season liberally.
+3. Grill over direct heat **up to 4 minutes**, flip, and grill **up to 4 minutes more**.
+4. Pull at **135 °F (57 °C)** for medium rare and rest 5 minutes.
+
+**Probe and endpoint**: explicit — 135 °F at the centre, with a published doneness table running from 120–130 °F rare to 155 °F+ well done, and the note that medium (135–145 °F) is already "walking the tightrope".
+
+---
+
 ## Temperature summary
 
 | Doneness | Rib chops | Loin chops |
@@ -125,3 +155,7 @@ På grillen är lammkotletten en av de snabbaste bitarna: den tunna filén med b
 | Medium-rare | 52–55 °C (126–131 °F) | 55–57 °C (131–135 °F) |
 | Medium (pink) | 57–60 °C (135–140 °F) | 60–63 °C (140–145 °F) |
 | Well-done | 70+ °C (158+ °F) | 70+ °C (158+ °F) |
+
+Four records, four published figures, and a 5 °C spread at the pull (52–57 °C) that follows the cut
+rather than the tradition: the thin rib chops are pulled lowest and the thick loin chops highest,
+whichever country the recipe comes from.

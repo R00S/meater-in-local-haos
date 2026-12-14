@@ -118,10 +118,54 @@ Pan searing passar vildsvinskotletten: het panna, lite fett och en kotlett som b
 
 ---
 
+### 4. Pan-Seared Wild Boar Chops (inspired by Girl Carnivore)
+**Inspired by**: Kita Roberts, Girl Carnivore; https://girlcarnivore.com/pan-seared-wild-boar-chops-recipe (fetched 2026-12-14). American.
+**Serves**: 2 · **Prep**: 5 min · **Cook**: 15 min
+
+**Ingredients**
+- 2 thick-cut bone-in wild boar chops, 1 tsp kosher salt, black pepper
+- 4 tbsp butter, 3 garlic cloves, 3 rosemary sprigs
+
+**Method**
+1. Dry the chops and salt both sides. Heat a cast-iron skillet over medium-high until just smoking.
+2. Sear starting on the **fat cap** to render and crisp it, then sear each side **3–5 minutes**.
+3. Off the heat, add butter, garlic and rosemary and baste the chops.
+4. Transfer the skillet to an oven at **425 °F (218 °C)** and cook **7–10 minutes**, until the internal temperature reaches **140 °F (60 °C)**.
+5. Rest 5–10 minutes; the page expects about **5 °F of carryover**.
+
+**Probe and endpoint**: explicit — 140 °F in the oven, with the recipe tips naming 145 °F as the safe and perfect doneness. In the comments the author draws the line the leaf needs: for **wild-harvested** pork she recommends the USDA game figure of **160 °F** because of trichinella, and uses 145 °F only for meat raised and harvested for sale.
+
+---
+
+### 5. Kotlety schabowe z dzika (inspired by Winiary)
+**Inspired by**: recipe by "pacpaw", Winiary; https://www.winiary.pl/przepisy/kotlety-schabowe-z-dzika (fetched 2026-12-14). Polish.
+**Serves**: 3 · **Prep**: 15 min · **Cook**: 10 min
+
+*The cut's first Group D record. A breaded boar cutlet in the Polish *kotlet schabowy* style — the same treatment a pork loin gets, applied to wild boar.*
+
+**Ingredients**
+- 500 g wild boar loin (schab z dzika), 3 flat tbsp butter (clarified for frying)
+- Salt, black pepper, 1 egg, 1 tsp liquid seasoning, 3 flat tbsp dried breadcrumbs
+
+**Method**
+1. Cut the loin into slices **about 1 cm thick**, beat them with the flat of the hand, and season with salt and pepper.
+2. Beat the egg with the seasoning. Dip each cutlet in egg, then in breadcrumbs.
+3. Fry in **clarified butter until golden brown**.
+
+**Probe and endpoint**: none. The page gives no thermometer and no internal temperature; the cue is colour, and the 1 cm thickness is what makes that cue work. It is recorded as a method record, not as a temperature record.
+
+---
+
 ## Temperature summary
 
 | Doneness | Pull temp | Notes |
 |----------|-----------|-------|
 | Pink centre (chef preference) | 65–68 °C (149–154 °F) | Food safety risk in some jurisdictions |
+| Farmed boar, US figure | 60–63 °C (140–145 °F) | Girl Carnivore's own line for raised meat |
 | Safe — slightly pink | 70 °C (158 °F) | European game guidance |
 | Fully cooked | 72–75 °C (162–167 °F) | Recommended for wild-hunted animals |
+
+Five records, three of which publish a figure (70–72 °C, 140–145 °F, 70 °C) and two of which publish
+none. The Polish record is the leaf's only Group D source and it is a method record: it shows the cut
+being pounded to 1 cm and fried in breadcrumbs, which is a different answer to the same problem the
+German records solve with a cream sauce.

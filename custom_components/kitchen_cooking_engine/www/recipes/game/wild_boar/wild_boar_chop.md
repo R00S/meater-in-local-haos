@@ -23,9 +23,9 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
-quality_assessed: 2026-04-26
+improvement_potential: 2239
+cooking_methods_researched: 1 # 2026-12-14: grill and pan-fry researched in German, Italian, Polish and American sources and both have gate-meeting leaves. Oven roast and braise named as leads, not searched.
+quality_assessed: 2026-12-14
 rest_time_min: 3
 rest_time_max: 5
 carryover_temp_c: 3
@@ -44,16 +44,27 @@ Vildsvinskotlett skärs av ryggens bakre del med revbenen kvar och är mörkare,
 
 ## Research files by cooking method
 
-- [Grill](./wild_boar_chop-grill.md)
-- [Pan Sear](./wild_boar_chop-pan_sear.md)
+- [Grill](./wild_boar_chop-grill.md) — five fetched sources (British, German, Italian, American ×2); four publish a reading, and the 63 °C American pull sits 7 °C below the 70 °C European one.
+- [Pan Sear](./wild_boar_chop-pan_sear.md) — five fetched sources (German ×2, Italian, American, Polish); three publish a reading and two publish none.
+
+Both declared methods have a leaf and both meet the 4–6-source gate.
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2239** under the current system (base 3455). The reading counts: the cut-file row (128); two finished
+leaves (2 × 96); the leaf recipe rows and their group bonuses (grill 5 × 32 + B = 192; pan sear
+5 × 32 + B,D = 224); cut temperatures (64); safe temperature (32); the behaviour rows in English and
+Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Missing Culinary Group A, Culinary Group C and Culinary Group D tradition(s) — add Culinary Group A, Culinary Group C and Culinary Group D source recipes to method leaf files — each tradition needs at least one recipe across the method files
-3. Method file `wild_boar_chop-grill.md` copies parent cut profile — rewrite `wild_boar_chop-grill.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+1. Groups A and C are still absent. Ten records across the two leaves, and every one is European or
+   North American.
+2. The 63 °C / 70 °C split is the leaf's central finding and it is explained by farmed versus wild-shot
+   meat, not by technique. A European source that states a figure for *farmed* boar, or an American one
+   for wild-shot, would test that explanation.
+3. The Polish record is the only Group D source and it publishes no temperature. A Swedish, Russian or
+   Baltic record with a figure would give the group a reading.
+4. No recipe in the cut file itself.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
