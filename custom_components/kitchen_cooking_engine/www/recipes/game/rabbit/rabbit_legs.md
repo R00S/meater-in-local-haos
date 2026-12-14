@@ -39,7 +39,7 @@ doneness:
   max_c: 96
   max_f: 205
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: 2367
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 5
@@ -62,16 +62,22 @@ Kaninlår är fram- och bakbenen på kaninen, och bakbenen bär mest kött och �
 
 ## Research files by cooking method
 
-- [Braise](./rabbit_legs-braise.md)
-- [Oven Roast](./rabbit_legs-oven_roast.md)
+| Method | Leaf | Records | Culinary groups | Gate status |
+|---|---|---|---|---|
+| Braise | [braise](./rabbit_legs-braise.md) | 4 | B (German, British, Italian), A (Chinese) | ✅ count met, distinct met |
+| Oven roast | [oven_roast](./rabbit_legs-oven_roast.md) | 4 | B (British, German, Danish), D (Swedish) | ✅ count met, distinct met |
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2367** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
 
-### Improvement priorities
+The rows it counts: 128 cut file, 192 leaves (braise and oven roast, 96 each), 256 records (four in each leaf at 32 each), 128 culinary groups (two in each leaf — Group B plus one other), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from a 74 °C floor to the 80 °C slice-to-shred line), and 192 leaf certificate rows (96 for each leaf).
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Missing Culinary Group A and Culinary Group C tradition(s) — add Culinary Group A and Culinary Group C source recipes to method leaf files — each tradition needs at least one recipe across the method files
-3. Method file `rabbit_legs-braise.md` copies parent cut profile — rewrite `rabbit_legs-braise.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+### What is open
+
+1. `cooking_methods_researched` stays 0. Both leaves are now four records deep, but no method sweep was run on 2026-12-14 — stew, grill, sous vide, slow cooker and pressure cooker were not searched.
+2. **The oven roast leaf carries two bands 17 °C apart**: 74 °C from Britain, Germany and Denmark, and 57 °C with a 60 °C ceiling from a Swedish professional-kitchen page. The cut's own doneness model uses the 74 °C figure. Settling this is a doneness decision for the cut, not a leaf-level one.
+3. **The cut file has no recipes of its own.** All eight records live in the leaves, so the 64-per-record cut row and its 32-per-group bonus are untouched.
+4. Culinary Group C has no record on either leaf. No African, Caribbean, Arabic or Persian rabbit recipe in a form the TOR accepts was found on 2026-12-14.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

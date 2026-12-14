@@ -752,7 +752,18 @@ at 200–275 °F, pulling between 125 °F and 150 °F, and one Swedish roast smo
 without foil. The ostrich sous vide page has four, from 52 °C to 59 °C. The four cuts were re-rated: goat shoulder 1023,
 kangaroo steak 1983, moose roast 1567, ostrich steak 1847. One fetched record was rejected on the way: a US butcher sets
 kangaroo sous vide to 105 °F, below body temperature, and the page records it rather than counting it.
-68 cut files still carry no research rating.
+0.11.0.28 rated five more game cuts and closed four short recipe pages. Rabbit legs now has four braising records, and the first
+one from a Chinese kitchen: a wok stew with oyster sauce and ginger that finishes in the oven. Its braise page also explains what
+a covered pot does to a lean leg, which it had not done before. The oven-roast page has four records too, and they do not agree:
+the British, German and Danish pages pull the leg at 74 °C, while a Swedish page roasts a whole rabbit at 250 °C and takes it out
+at 57 °C. Rabbit saddle was rated as it stands; all eight of its records come from Western kitchens. Reindeer roast gained a
+Finnish page that pulls small 250 g rump roasts at 54 °C and a Gwich'in community recipe from Old Crow in the Yukon that covers a
+2.3 kg caribou roast and cooks it at 250 °F for three to four hours with strips of rump fat on top. A third page was checked and
+left out, because nothing on it showed who wrote it. Reindeer steak now has four grilling records and four pan-frying records.
+Venison loin's oven page was two records short; it now has four, among them a Swedish oven at 110 °C and a Swiss oven at 80 °C
+with a table that calls anything over 62 °C grey and dry. The five cuts were re-rated: rabbit legs 2367, rabbit saddle 2431,
+reindeer roast 2711, reindeer steak 2399, venison loin 2367.
+63 cut files still carry no research rating.
 
 
 #### Example

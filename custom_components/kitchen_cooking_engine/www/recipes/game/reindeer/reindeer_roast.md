@@ -40,7 +40,7 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: unrated
+improvement_potential: 2711
 cooking_methods_researched: 1
 quality_assessed: 2026-10-27
 rest_time_min: 10
@@ -84,28 +84,30 @@ kompakt och går mycket snabbare per kilo. Sond från den tjocka änden in i mit
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Oven roast | [reindeer_roast-oven_roast.md](./reindeer_roast-oven_roast.md) | ✅ 3 fetched sources (Swedish Köket.se, Finnish HS.fi, Norwegian NJFF), 2026-10-27 — **one record short of the 4-source gate** |
+| Oven roast | [reindeer_roast-oven_roast.md](./reindeer_roast-oven_roast.md) | ✅ 5 fetched sources (Swedish Köket.se, Finnish HS.fi, Norwegian NJFF, Finnish Lapin Liha, Gwich'in Old Crow), 2026-12-14 — **gate met, Groups B and D** |
 | Braise | — | ⬜ Owed. Confirmed by matprat.no *reinsdyrstek i gryte* (125 °C, 2–3 h, 60–65 °C); not yet collected |
 | Smoker | [reindeer_roast-smoker.md](./reindeer_roast-smoker.md) | ⚠️ Stub — the *savuporo* / *røkt reinsdyr* tradition is real, but no written recipe has been fetched |
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2711** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
+
+The rows it counts: 128 cut file, 104 leaves (oven roast finished at 96, the smoker stub at 8; no braise leaf exists), 160 records (five in the oven roast leaf at 32 each), 64 culinary groups (Groups D and B in that leaf), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from a 54 °C pull to the Norwegian 75 °C band), and 96 leaf certificate rows (oven roast only).
 
 ### Data state and gaps
 
 | gap | status | evidence | effort | yield |
 |---|---|---|---|---|
-| `leaf_below_gate` | open | oven-roast has 3 records; a fourth tradition has not been found in a form the TOR accepts | M | one Swedish/Norwegian/Finnish 4th source, or a compliant caribou record |
-| `group_B_absent` | searched-negative | caribou: Churchill Wild (tenderloin, wrong cut), recipeland and cdkitchen (aggregators, excluded by TOR) | — | none this pass |
-| `unwritten_leaf:braise` | open | matprat.no *reinsdyrstek i gryte*, 125 °C, 2–3 h, 60–65 °C medium | M | 4 braised-reindeer records |
+| `leaf_below_gate` | **closed 2026-12-14** | oven-roast now has 5 records: Lapin Liha's 250 g rump roast at 54 °C and the Gwich'in *Caribou Roast with Gravy* at 250 °F, covered | — | done |
+| `group_B_absent` | **closed 2026-12-14** | Old Crow's Gwich'in Kitchen page is a Northern Canadian community recipe, counted as Group B | — | +32 group row |
+| `unwritten_leaf:braise` | open | matprat.no *reinsdyrstek i gryte*, 125 °C, 2–3 h, 60–65 °C medium; no leaf yet | M | 96 leaf + 4 braised records |
 | `stub_leaf:smoker` | open | *savuporo* (Finnish) and *røkt reinsdyr* (Norwegian) are real hot-smoking traditions; no written recipe fetched | M | 4 smoked-reindeer records |
-| `recommended_doneness` | recorded | the cut's default is `medium_rare` 54 °C, and no fetched source pulls below 55 °C — NJFF's floor | S | decide whether to move the default to 58–60 °C |
+| `recommended_doneness` | open, sharper | the cut's default is `medium_rare` 54 °C, and the leaf now holds a **54 °C** record (Lapin Liha) below NJFF's 55 °C floor | S | the default is now supported at its own number |
 
 ### Improvement priorities
 
-1. **Owed leaf** · `braise` — a confirmed Norwegian method with a published temperature band, no leaf.
+1. **Owed leaf** · `braise` — a confirmed Norwegian method with a published temperature band and no leaf. Worth 96 plus four records.
 2. **Stub leaf** · `smoker` — the smoking tradition is real; either four written sources or removal of the stub.
-3. **Gate shortfall** · the oven-roast leaf needs one more tradition to meet 4–6 records.
+3. **The 54 °C figure is a portion-size story.** Lapin Liha pulls 250 g rump roasts at 54 °C; the same leaf holds the Finnish four-hour bone-in *poronpaisti* at 65–70 °C. A reader needs to know which joint the number belongs to, and the cut profile now says so.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

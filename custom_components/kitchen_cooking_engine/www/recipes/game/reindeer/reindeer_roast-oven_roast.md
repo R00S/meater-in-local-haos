@@ -158,6 +158,53 @@ från silverhinnan och från skarven mellan innanlår och ytterlår.
 
 ---
 
+### 4. Reindeer rump roast with oven-roasted roots (inspired by Lapin Liha)
+**Inspired by**: Lapin Liha (Finnish reindeer producer, Rovaniemi); https://lapinliha.com/en/recipes/reindeer-rump-roast-oven-roasted-root-vegetables-and-pepper-cream-sauce (fetched 2026-12-14). Recipe by Hanna G.
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 7–10 min in the oven after searing
+**Culinary tradition**: Finnish (Group D)
+
+*Small rump roasts of about 250 g each, seared in the pan and finished in a 150 °C oven to 54 °C.*
+
+**Ingredients**
+- 2 reindeer rump roasts, about 250 g each
+- Salt and black pepper
+- 30 g butter plus 3 tbsp rapeseed oil
+- 1 sprig rosemary · 1 whole garlic, cloves pressed flat
+- To serve: oven-roasted potatoes, parsnip and cherry tomatoes; pepper-cream sauce
+
+**Method**
+1. Defrost the roasts, trim the membranes and dry the surface.
+2. Sear in butter and rapeseed oil in a heavy ovenproof pan, seasoning both sides, with the garlic and rosemary in the pan. Baste with the butter.
+3. **Insert a meat thermometer into the thickest part and set the target to 54 °C.** Put the whole pan in a **150 °C** oven and bake until the thermometer reads 54 °C. Without a thermometer the page gives **7–10 minutes** for a roast this size.
+4. Rest on the pan for at least 5, ideally 10, minutes. Slice against the grain.
+
+**Notes**: the page's own comment is that calf reindeer meat is fine enough to be eaten almost raw and must not be overcooked. This is the lowest published figure on the cut, and it comes with a portion size — 250 g rump — that explains it: a piece that small is mostly surface, so it reaches the centre in minutes.
+
+---
+
+### 5. Caribou Roast with Gravy (inspired by the Gwich'in Kitchen, Old Crow)
+**Inspired by**: *Gwitchin Kitchen Old Crow Recipes*, Old Crow, Yukon; https://www.oldcrow.ca/recipe5.htm (fetched 2026-12-14). Submitted by OCWM.
+**Serves**: 6–8 · **Prep**: 10 min · **Cook**: 3–4 hr
+**Culinary tradition**: Northern Canadian, Gwich'in (Group B)
+
+*A covered pot at 250 °F with strips of rump fat laid on in the last hour — the northern community method, cooked by time and by fat, not by probe.*
+
+**Ingredients**
+- 5 lb (2.3 kg) caribou roast from the rump or ham
+- 4 long strips of caribou rump fat
+- 2 cloves garlic · salt · pepper
+- 2 tbsp flour · 2 cups water, for the gravy
+
+**Method**
+1. **Preheat the oven to 250 °F (121 °C).** Season the roast liberally on all sides with salt and pepper and put it in a roasting pan with the whole garlic cloves on top. **Do not add water.**
+2. Cover and bake **3–4 hours**.
+3. One hour before the end, lay the strips of rump fat over the roast, cover again and finish.
+4. Make a gravy from the pan drippings, flour and water; carve and serve each slice with a piece of the softened rump fat.
+
+**Notes**: no thermometer and no internal figure — the page cooks by time and protects the lean meat with its own back fat, which is the one thing the Nordic records do not do. It is the only Group B record on this leaf and the only one that covers the pot.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Source | Oven | Pull temperature | Final serving temp |
@@ -165,14 +212,21 @@ från silverhinnan och från skarven mellan innanlår och ytterlår.
 | Swedish | Köket.se, *Reninnanlår à la Norrland* | low oven, barded | **60 °C** | 63–64 °C |
 | Finnish | HS.fi, *Poronpaisti* | 150 °C → 100 °C | **65–70 °C** | 68–71 °C |
 | Norwegian | NJFF, *Reinsdyrstek* | 125 °C | **58–62 °C** medium, 70 °C medium-plus, 75 °C fully cooked | 65–66 °C |
+| Finnish | Lapin Liha, rump roast | 150 °C after searing | **54 °C** | rest 5–10 min |
+| Gwich'in (Yukon) | Old Crow, *Caribou Roast with Gravy* | 250 °F (121 °C), covered | no figure — 3–4 hr by time | — |
 
-The numeric spread is **60–75 °C**, and the widest single scale is the Norwegian one, which offers four bands
-from 55 °C to 75 °C for the same joint. That is the most useful finding in this leaf: reindeer is not a meat
-with a consensus temperature, it is a meat with a consensus *technique* (sear, very low oven, thermometer) and
-a cultural argument about where to stop. The Swedish source stops at 60 °C and calls it done; the Finnish one
-roasts four hours to 65–70 °C and calls 70 °C the finished joint; the Norwegian body that speaks for hunters
-publishes 75 °C as "fully cooked" while recommending 58–62 °C for the table.
+The numeric spread is **54–75 °C**, and the widest single scale is still the Norwegian one, which offers four bands from 55 °C to 75 °C for the same joint. Reindeer is not a meat with a consensus temperature; it is a meat with a consensus *technique* — sear, low oven, thermometer — and a cultural argument about where to stop. Lapin Liha's 54 °C is the low end and is tied to a 250 g portion that is mostly surface; the Swedish source stops at 60 °C and calls it done; the Finnish four-hour *poronpaisti* runs to 65–70 °C; the Norwegian hunters' body publishes 75 °C as "fully cooked" while recommending 58–62 °C for the table. The Gwich'in record adds a fifth position without a number: cover the pot, cook three to four hours, and lay the animal's own back fat over the lean roast.
 
 For a probe user the practical target is 60–62 °C pulled, resting to 64–66 °C. Above 70 °C the roast loses the
 quality that makes it worth cooking at all, which is why the 75 °C band exists as a preference rather than a
 recommendation.
+
+## Rejected source (2026-12-14)
+
+**Tanner's Alaskan Seafood, "How to Slow-Roast an Alaskan Reindeer Leg"** was fetched and **not counted**. The
+method itself is unremarkable — 275 °F, pull 130 °F, rest 20–30 minutes — but the page carries a numbered
+citation block pointing at a "Culinary Institute of Game Research" and an "Alaska Department of Fish and Game"
+2026 report, and it dates its own "culinary data" to the year of publication. Nothing on the page lets a reader
+verify who cooked the recipe or that the cited bodies exist, so human authorship cannot be established under
+[RECIPE_COLLECTION_TOR.md](../../RECIPE_COLLECTION_TOR.md). Its 54 °C figure is independently present in Lapin
+Liha's record, so nothing is lost by leaving it out.

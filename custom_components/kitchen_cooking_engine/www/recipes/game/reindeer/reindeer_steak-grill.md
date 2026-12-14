@@ -95,7 +95,41 @@ Renbiff på grill ska ha riktigt het yta och kort tid: pensla med olja, salta st
 
 ---
 
-## Temperature summary (Köket.se/innertemperatur-viltkott)
+### 4. How to Cook Reindeer Steak — grilling (inspired by Our Everyday Life)
+**Inspired by**: Our Everyday Life, Jackie Lohrey; https://oureverydaylife.com/508872-how-to-cook-reindeer-steak.html (fetched 2026-12-14; published 2011, updated 2019)
+**Serves**: 2–4 · **Prep**: 30 min out of the fridge · **Cook**: 10–12 min
+**Culinary tradition**: American (Group B)
+
+*The only Group B record on this cut: season with thyme and pepper, medium-high direct heat, 5–6 minutes a side.*
+
+**Ingredients**
+- Reindeer steaks
+- ¼ tsp black pepper and ¼ tsp dried thyme per steak
+- Vegetable oil spray for the grate
+
+**Method**
+1. Rub the steaks with the pepper and thyme up to 24 hours ahead; keep them chilled in a bag and take them out 30 minutes before grilling.
+2. Oil the clean grill rack and heat the grill to **medium-high**.
+3. Grill the steaks directly over the coals or burner, turning with tongs rather than a fork.
+4. **Grill about 5–6 minutes per side, until a meat thermometer reads 130–140 °F (54–60 °C).**
+5. Never cook past medium; beyond that the lean meat dries.
+
+**Notes**: the page's own reason for the long side-by-side time is the meat's lack of fat — it is cooked like venison or bison, not like beef. It publishes the widest doneness band in this leaf (54–60 °C) and the longest time per side, and the two go together: a steak taken to 60 °C on a medium-high grate needs more time than one pulled at 52 °C on high heat.
+
+---
+
+## Temperature consensus
+
+| Source | Tradition | Grate heat | Time per side | Pull temperature |
+|--------|-----------|------------|---------------|------------------|
+| Köket.se | Swedish (D) | high | 2–3 min | **52 °C** renfilé, 57 °C medium |
+| Madensverden.dk | Danish (D) | hot | 2–3 min | **52–54 °C** |
+| Kotikokki.net | Finnish (D) | hot | 2–3 min | **52–54 °C** |
+| Our Everyday Life | American (B) | medium-high | 5–6 min | **54–60 °C** |
+
+All four records agree on the shape of the cook — direct heat, a few minutes a side, a short rest — and disagree only about where to stop. The three Nordic records cluster at 52–54 °C, which is rare by any beef standard; the American one runs 54–60 °C and calls the top of that band medium. The cut file's `medium_rare` band is 52–57 °C, so it sits across the middle of the four, and the honest reading of this leaf is that a grill cook should pull at 52 °C for the Nordic result and at 56–57 °C for the American one.
+
+A second, quieter finding: the grate heat and the time per side move together. The three Nordic records use a hot grate and two to three minutes a side; the American record drops to medium-high and doubles the time. Lean reindeer tolerates both, but a hot grate gives the narrower grey band under the crust.
 
 | Doneness | Renfilé | Ren stekdetaljer |
 |----------|---------|-----------------|

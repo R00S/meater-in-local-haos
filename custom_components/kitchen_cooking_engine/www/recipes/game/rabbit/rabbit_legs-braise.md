@@ -25,11 +25,10 @@ carryover_temp_c: 2
 
 ## Cut profile
 
-Rabbit (*Oryctolagus cuniculus*) legs (front and hind) are the most commonly braised cut. The hind legs carry more meat and are the prime braising cut; the front legs are often included for flavour. Rabbit is lean, low in fat, and prone to drying if overcooked — braising in wine, stock, or cream keeps the meat moist while allowing the connective tissue to break down.
+Braising is the method that makes rabbit legs work, and it works for a mechanical reason. The legs are almost pure muscle with a fine web of collagen and very little fat, so dry heat tightens the fibres and drives out water long before the collagen has had time to dissolve. A covered pot changes the conditions: the liquid holds the surface near 100 °C, the meat climbs slowly to 74–80 °C, and the collagen that binds the muscle bundles turns to gelatine over 45–90 minutes at that temperature. The result is meat that lets go of the bone but still holds its shape.
 
-The French tradition (lapin aux pruneaux, lapin à la moutarde) is the most internationally recognised; German, Italian, and British traditions also have strong recipes. Braising time: 45–75 minutes. The meat should be fork-tender and pulling away from the bone.
-
-Target internal temperature: **74–77 °C (165–175 °F)** — rabbit, like chicken, should be cooked through. Fork-tender braised rabbit reads 74–80 °C.
+The second reason is flavour. Every tradition in this leaf uses the same three moves — brown the joints hard, build an aromatic base in the same pot (bacon and onion in Germany, lardons and wine in Britain, tomato, capers and olives in Italy, soy, oyster sauce and ginger in China), then simmer far below a boil. A rolling boil is the one real fault: it contracts the lean fibres and leaves the leg stringy, so the pot should shiver rather than bubble.
+Carryover in a braise is small, about 2 °C, because the meat is already close to the temperature of the liquid and there is no hot dry crust driving heat inward. The probe goes into the thickest part of a hind leg, clear of the bone. The useful band is 74–80 °C: at 74 °C the leg is cooked through and just tender; at 80 °C it is ready to leave the bone; above that it shreds rather than slices. Rabbit is treated as white meat in every tradition here, so the floor is the poultry figure of 74 °C, not the 63 °C this catalogue uses for venison and reindeer.
 
 ## Styckesprofil
 
@@ -100,7 +99,41 @@ Bräserade kaninlår är detaljens huvudmetod: bryn benen runt om, lägg dem i e
 
 ---
 
-### 3. Coniglio alla cacciatora (Italian hunter-style braised rabbit) (inspired by Giallozafferano.it)
+### 3. Rabbit Stew, Chinese Style (inspired by Flavor and Fortune)
+**Inspired by**: *Flavor and Fortune*, the magazine of Chinese cuisine; https://www.flavorandfortune.com/ffdataaccess/recipe.php?ID=323 (fetched 2026-12-14)
+**Serves**: 4 · **Prep**: 15 min · **Cook**: about 2 hr 30 min
+**Culinary tradition**: Chinese (Group A)
+
+*A Cantonese-style braise: soy, oyster sauce and ginger, then a long covered bake with daikon and celery.*
+
+**Ingredients**
+- 1 rabbit, cut into serving-size pieces
+- Salt and pepper
+- 2 tbsp cornflour
+- 4 tbsp peanut oil
+- 4 slices fresh ginger
+- 1 clove garlic
+- 1 small onion, cut into 1-inch wedges
+- 2 tbsp oyster sauce, 1 tbsp hoisin sauce, 2 tsp dark soy sauce
+- 1 tsp sugar
+- 1 cup chicken stock
+- 1 medium carrot, sliced · 2 stalks celery, sliced · 1 cup daikon, sliced
+- 1 tsp sesame oil · 2 tsp Shaoxing wine
+
+**Method**
+1. Dust the rabbit pieces with salt, pepper and cornflour.
+2. Heat the peanut oil in a wok and brown the rabbit a few pieces at a time; set aside.
+3. Fry the ginger and garlic in the same wok, add the onion wedges and stir-fry for one minute.
+4. Return the rabbit with the oyster sauce, hoisin, dark soy, sugar and stock. **Simmer for one hour.**
+5. Transfer to a casserole and **bake at 325 °F (163 °C) for another hour**.
+6. Add the carrot, celery and daikon and cook **a further 30 minutes**.
+7. Stir in the sesame oil and Shaoxing wine and serve with steamed rice.
+
+**Notes**: the page publishes no internal temperature and finishes on time alone. It is the only Group A record on this cut and the only one that braises in a wok before the oven, which is why the two-stage cook is written out in full rather than folded into the European records.
+
+---
+
+### 4. Coniglio alla cacciatora (Italian hunter-style braised rabbit) (inspired by Giallozafferano.it)
 **Inspired by**: Giallozafferano; https://ricette.giallozafferano.it/Coniglio-alla-cacciatora.html (web search 2026-04-24)
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 1 hr 10 min
 
@@ -126,9 +159,23 @@ Bräserade kaninlår är detaljens huvudmetod: bryn benen runt om, lägg dem i e
 
 ---
 
-## Temperature summary
+## Temperature consensus
+
+| Tradition | Source | Pot method | Pull temperature | Final |
+|-----------|--------|------------|------------------|-------|
+| German | Chefkoch.de, *Geschmorte Kaninchenkeulen* | lidded pot, low heat, 45 min | **74 °C** | 76–78 °C |
+| British | BBC Good Food, *Rabbit au vin* | covered casserole, 1–1¼ hr | **74 °C** | 76–80 °C |
+| Italian | Giallozafferano, *Coniglio alla cacciatora* | covered pan, 50–60 min | **74 °C** | 76–80 °C |
+| Chinese | *Flavor and Fortune*, Rabbit Stew, Chinese Style | wok simmer 1 hr, then casserole at 163 °C, 1½ hr total | no figure published | — |
+
+Three of the four records publish a number, and all three publish the same one: **74 °C**. None of them probes for texture, and none targets above 74 °C — the 76–80 °C finals in the table are carryover, not pull points. The figure is the poultry standard, which is what rabbit is measured against across Europe.
+
+The Chinese record is the outlier in form, not in substance: it gives no temperature and cooks by time alone — one hour simmering, one hour covered at 163 °C, half an hour more with the vegetables. For a joint of 1–1.5 kg that is the same band in practice, but the page never measures it and this leaf does not claim a number for it.
+
+What the method settles: **74 °C is the floor** for sliced service, **80 °C the ceiling** before the meat shreds instead of slicing. A braise is the one rabbit method where going past 80 °C — up to 88–93 °C — is a deliberate choice for pulled meat, and the cut file already carries that band as its `pulled` doneness.
 
 | Stage | Target temp | Notes |
 |-------|-------------|-------|
-| Minimum safe | 74 °C (165 °F) | Poultry equivalent standard |
-| Fork-tender braised | 77–80 °C (171–176 °F) | Connective tissue dissolved |
+| Minimum safe | 74 °C (165 °F) | Poultry figure, used by all three European records |
+| Fork-tender, sliced | 74–80 °C (165–176 °F) | Collagen dissolved, meat still holds shape |
+| Pulled | 88–93 °C (190–199 °F) | Shreds; the cut file's `pulled` band |

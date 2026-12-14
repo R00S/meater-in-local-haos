@@ -136,7 +136,41 @@ Pan searing passar renbiffen: het panna med smör, biffen ska ligga still tills 
 
 ---
 
-## Temperature summary (from Köket.se/innertemperatur-viltkott, fetched 2026-04-24)
+### 4. Steaks from reindeer tenderloin (inspired by Lapin Liha)
+**Inspired by**: Lapin Liha (Finnish reindeer producer, Rovaniemi); https://lapinliha.com/en/recipes/steaks-from-reindeer-tenderloin (fetched 2026-12-14)
+**Serves**: 2 · **Prep**: 1 hr tempering · **Cook**: a couple of minutes
+**Culinary tradition**: Finnish (Group D)
+
+*The shortest recipe in the leaf: a 300 g tenderloin cut into three, a hot pan, butter and thyme, and no timer at all.*
+
+**Ingredients**
+- 1 reindeer tenderloin, about 300 g
+- Salt and black pepper from a mill
+- 25 g butter · 2 tbsp rapeseed oil
+- 2 cloves garlic · 1 sprig fresh thyme
+
+**Method**
+1. Take the meat out of the fridge an hour before cooking. Cut the tenderloin into three pieces and season the surfaces.
+2. Heat the pan to hot — the page's own scale is 1–9 and it says **7** — with the oil and a proper knob of butter.
+3. Let the butter foam, wait for the sizzling to quieten, then lay the meat in and lower the heat slightly. Add the garlic and thyme.
+4. **Fry for a couple of minutes, basting with the pan juices**, then take the meat out. The page gives no internal temperature and no rest.
+
+**Notes**: recorded because it is a Finnish producer's own instruction for its own product, and because it is the one record in this leaf that trusts the cook's eye completely. It supports the leaf's 52–55 °C practice only indirectly: "a couple of minutes" on a 100 g piece at setting 7 lands in that band, but the page never says so, and this leaf does not put a number in its mouth.
+
+---
+
+## Temperature consensus
+
+| Source | Tradition | Pan heat | Time | Pull temperature |
+|--------|-----------|----------|------|------------------|
+| Köket.se, *Renfilé med blåbärssås* | Swedish (D) | high, then 125 °C oven | sear, then oven to core | **52 °C** |
+| Köket.se, *Reninnanlår à la Norrland* | Swedish (D) | high, then 100 °C oven | sear, then oven to core | **60 °C** |
+| Kotikokki.net | Finnish (D) | high, butter and juniper | 2 min per side | **52–55 °C** |
+| Lapin Liha | Finnish (D) | 7 of 9 | a couple of minutes | no figure published |
+
+Three of the four records pull a reindeer steak at 52–55 °C, and the fourth — the Norrland inside round, which is a roast rather than a steak — goes to 60 °C in a 100 °C oven. Every record is Nordic, so this leaf is a single culinary group however deep it gets, and nothing here speaks for how a non-Nordic kitchen treats the cut.
+
+The method's own reason for the low figure is the pan. A steak 2–3 cm thick takes a crust in 2–3 minutes at high heat, and the centre is still 15–20 °C below the surface temperature when the crust forms; the rest — 3–10 minutes depending on the record — finishes it. Carryover on a pan-seared reindeer steak is 3 °C, so a 52 °C pull lands at 55 °C, which is the middle of the cut's medium-rare band.
 
 | Doneness | Renfilé | Ren stekdetaljer |
 |----------|---------|-----------------|

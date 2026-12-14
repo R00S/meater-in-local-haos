@@ -28,7 +28,7 @@ Venison loin is very lean with minimal connective tissue; carryover after restin
 
 Target internal temperature: **52–54 °C** for rare · **54–57 °C** for medium-rare (recommended) · **60–63 °C** for medium
 
-> **⚠ Collection in progress** — This leaf currently has 2 of the required 4–6 source recipes. Analysis of temperature consensus has **not** begun. Additional sources from Groups C and D are needed. Searching conducted 2026-04-28.
+> **✅ Collection complete (2026-12-14)** — four records across three culinary groups (A, B, D). The two British/Indian records below are dated 2026-04-28; the Swedish and Swiss records were fetched on 2026-12-14.
 
 ## Styckesprofil
 
@@ -94,6 +94,56 @@ Ugnsrostad hjortfilé ska brynas snabbt i panna och sedan gå färdigt kort tid 
 
 ---
 
+### 3. Hjort med björnbärsås (venison loin with blackberry sauce) (inspired by Swedish Food)
+**Inspired by**: Swedish Food (John Duxbury); https://www.swedishfood.com/mains/venison-blackberry-sauce (fetched 2026-12-14; published 2013)
+**Serves**: 2 · **Prep**: 30 min marinade · **Cook**: 5–15 min in the oven
+**Culinary tradition**: Swedish (Group D)
+
+*The Swedish home method: rub with juniper and thyme, sear on all sides, finish in a 110 °C oven to the probe.*
+
+**Ingredients**
+- 300 g venison loin (the page also notes it works with *älg* or reindeer)
+- 6–8 black peppercorns · 2 juniper berries · 1 tsp fresh thyme leaves
+- 1½ tsp olive oil · pinch of salt
+- ½ tbsp balsamic vinegar · 120 ml beef stock · 1 tbsp blackberry jelly · 30 g blackberries
+
+**Method**
+1. Crush the peppercorns and juniper with the thyme and a teaspoon of oil; rub into the loin and leave at room temperature for at least 30 minutes.
+2. **Preheat the oven to 110 °C** and heat an ovenproof pan on the hob.
+3. Sear the loin on all sides, including the ends, in a little oil.
+4. Season, insert a meat thermometer and finish in the oven for **5–15 minutes, until the middle reaches 50 °C for rare or 57 °C for medium rare**. Without a thermometer, fry 5–8 minutes and rest wrapped in foil for 20 minutes.
+5. Rest on a warm plate under foil; make the sauce in the searing pan with the vinegar, stock, jelly and blackberries.
+
+**Notes**: the page is explicit that venison is served rare or medium rare and never well done, and its 110 °C oven is the lowest in this leaf by 70 °C — the same low-oven logic the reindeer leaves use, applied to a 300 g loin.
+
+---
+
+### 4. Rehrücken rosa gebraten bei Niedertemperatur (inspired by Kuhteilen)
+**Inspired by**: Kuhteilen (Swiss farm-meat shop); https://kuhteilen.ch/pages/rehruecken (fetched 2026-12-14; published 2026-10-24)
+**Serves**: 4 · **Prep**: 30 min tempering · **Cook**: 25–35 min
+**Culinary tradition**: Swiss German (Group B)
+
+*Seared for 3–4 minutes in total, then held at 80 °C until the core reaches 54 °C — the low-temperature oven applied to venison saddle.*
+
+**Ingredients**
+- 800 g venison saddle fillets, two straps, trimmed
+- 2 tbsp clarified butter
+- 6 juniper berries, crushed · 1 sprig rosemary · 2 sprigs thyme
+- 1 shallot · 1 dl red wine · 2 dl game stock · 1 dl cream · 1 tbsp lingonberries · 20 g cold butter
+- Fleur de sel and black pepper
+
+**Method**
+1. Take the fillets out 30 minutes ahead, trim the silverskin and dry them. **Preheat the oven to 80 °C.**
+2. Sear all round in hot clarified butter, about 1 minute per side, 3–4 minutes in total, with the herbs and juniper in the last 30 seconds; baste.
+3. Move to a warmed tray, **insert a thermometer in the middle of the thickest piece and cook 25–35 minutes at 80 °C until the core reads 54 °C**. Season only now.
+4. Rest 5 minutes and slice into 2 cm medallions on the bias.
+
+**Doneness table from the page**: 52–54 °C rosa (recommended), 56–58 °C medium, over 62 °C grey and dry — "not recommended". Core rises 1–2 °C while resting.
+
+**Notes**: this record supplies the leaf's only explicit doneness table and its only Group B figure. The page compares methods too: 80 °C for 25–35 minutes against 180 °C for 6–8 minutes (faster, greyer edge) and 160 °C for 20–25 minutes on the bone.
+
+---
+
 ## Collection gap — attempted sources (2026-04-28)
 
 | Group | Sites attempted | Result |
@@ -109,11 +159,17 @@ Ugnsrostad hjortfilé ska brynas snabbt i panna och sedan gå färdigt kort tid 
 | Various | seriouseats.com, thespruceeats.com, allrecipes.com | 402 (paywall/bot block) |
 | Various | taste.com.au venison loin | 404 |
 
-## Temperature data table
+## Temperature consensus
 
-> ⚠ Provisional — collection incomplete. Do not derive consensus from this table.
+| Source | Tradition | Oven temp | Weight | Time in oven | Pull temperature |
+|--------|-----------|-----------|--------|--------------|------------------|
+| Adam Gray (GBC) | British (B) | 180 °C | 4 × 150 g steaks | 8–10 min for medium-rare | none published (≈54–57 °C implied by timing) |
+| Vivek Singh (GBC) | Rajasthani (A) | 200 °C | 4 × 150 g steaks | 6–8 min + 1–2 min glaze | none published; doneness left to the cook |
+| Swedish Food | Swedish (D) | 110 °C | 300 g loin | 5–15 min | **50 °C rare, 57 °C medium rare** |
+| Kuhteilen | Swiss German (B) | 80 °C | 800 g saddle fillets | 25–35 min | **54 °C**, table 52–62 °C |
 
-| Source | Tradition | Oven temp | Weight | Time in oven | Notes |
-|--------|-----------|-----------|--------|--------------|-------|
-| Adam Gray (GBC) | British (B) | 180 °C / Gas 4 | 4 × 150 g steaks | 8–10 min for medium-rare | Sear first; rest 5–8 min |
-| Vivek Singh (GBC) | Rajasthani/Indian (A) | 200 °C / Gas 6 | 4 × 150 g steaks | 6–8 min + 1–2 min glaze | Sear first; no probe temp stated |
+Two of the four records publish a number and they bracket the band at **50–57 °C**, with the Swiss table naming 52–54 °C as its recommendation and 62 °C as the point where the meat is grey. The two British-chef records publish no figure at all and finish on time; their timings — 8–10 minutes at 180 °C, 6–8 minutes at 200 °C for a 150 g steak — are consistent with the same band, but this leaf does not turn a timing into a temperature it does not state.
+
+The oven temperature is the real split. The two restaurant records roast hot (180–200 °C) because the steak is small and the crust is the point; the two home records roast very low (80–110 °C) because a saddle is thick and the grey band under the crust is what they are trying to avoid. Both work, and they fail in opposite ways: a hot oven gives a crisp edge and a narrow margin, a low oven gives edge-to-edge pink and a wide time window. For a probe user that means the pull figure is the same — 52–57 °C — and only the oven setting changes.
+
+The cut file's recommended band of 52–57 °C is therefore supported by both numeric records, and its 60 °C ceiling is the Swiss table's "grey" line rather than a round number.
