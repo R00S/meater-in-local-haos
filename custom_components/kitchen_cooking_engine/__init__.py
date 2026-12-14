@@ -1,7 +1,8 @@
 """Kitchen Cooking Engine - Home Assistant Integration.
 
-Last Updated: 13 Dec 2026
-Last Change: v0.11.0.23 - The 26 leaves of the five cuts rated last session got the two sections they lacked: a ## Temperature consensus table built from their own records and a description of what the method does to the cut. Five cuts re-rated: hanger steak 1535, New York strip 415, picanha 1535, sirloin steak 319, skirt steak 1471. Five more unrated cuts followed: T-bone (five leaves closed, 1151), Baltic herring (rated as it stood, 566), salmon fillet (six leaves closed, 762), whole salmon (measured only, three leaves unfinished, 2878) and lobster tail (two leaves closed, 2230). 83 cuts remain unrated.
+Last Updated: 14 Dec 2026
+v0.11.0.24 - Five unrated cuts improved and rated. Scallops 2310: a new grill leaf built on four fetched Swedish/Nordic pages (Tasteline, ICA, HEBA, Big Green Egg), and the pan-sear leaf gained two fetched Swedish records plus a consensus table showing five book pulls between 44 and 54 °C. Shrimp 2630: two fetched Swedish records and a consensus in which five traditions agree on 60–62 °C. Tuna steak 2102: ICA's 31–32 °C raw-core figure, Weber's 48–52 °C and Grillfürst's 48/54/60 °C ladder added, so both leaves now state the doneness span instead of one number. Halibut fillet 1294: four measured US records at 135–140 °F closed the grill leaf's open temperature debt; a Nordic source is still missing. Bison burger 2271: four fetched pan-fry records at 130–140 °F and a grill profile rewritten from the cut's to the grate's. 78 cuts remain unrated.
+v0.11.0.23 - The 26 leaves of the five cuts rated last session got the two sections they lacked: a ## Temperature consensus table built from their own records and a description of what the method does to the cut. Five cuts re-rated: hanger steak 1535, New York strip 415, picanha 1535, sirloin steak 319, skirt steak 1471. Five more unrated cuts followed: T-bone (five leaves closed, 1151), Baltic herring (rated as it stood, 566), salmon fillet (six leaves closed, 762), whole salmon (measured only, three leaves unfinished, 2878) and lobster tail (two leaves closed, 2230). 83 cuts remain unrated.
 v0.11.0.22 - The owed grill leaf for beef_tenderloin_roast was written from five fetched pages, Groups B and D, flag 1.
 Six more pages went into five more unrated cuts, readings 2271, 2271, 1703, 2303, 1607 and 2207. 88 cuts remained unrated.
 v0.11.0.21 - Five more unrated beef cuts given a reading from nine fetched pages: tenderloin roast (two Swedish low-oven records, now Groups A-D), prime rib (first Group C record, a Turkish whole ribeye with no core temperature), sirloin roast (both gaps closed in one pass by a Japanese skewer-tested loin roast and a Swedish sirloin roast), roasting joint (Group A gap re-examined and left open with the reason written down) and filet mignon (two Swedish records in the pan-fry leaf). Readings 2687, 2815, 2591, 2687 and 479. 93 cuts remain unrated.
@@ -280,11 +281,11 @@ def _get_exp_cut_data(slug: str, cooking_method: str | None = None) -> dict | No
 
 # ⚠️ VERSION — must match in ALL 3 locations on every release:
 #   1. manifest.json        → "version": "..."
-    #   2. HERE (__init__.py)    → __version__ = "0.11.0.23"
+    #   2. HERE (__init__.py)    → __version__ = "0.11.0.24"
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION in const.py is auto-incremented by generate_frontend_data.py.
-__version__ = "0.11.0.23"
+__version__ = "0.11.0.24"
 
 # Data source options
 DATA_SOURCE_INTERNATIONAL = "international"

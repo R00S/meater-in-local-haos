@@ -11,7 +11,7 @@ cut_type: Shellfish
 
 ## Cut profile
 
-Shrimp (called prawns in British, Australian, and much of Asian-English usage) are the most widely consumed shellfish globally; the species most commonly used for pan frying include tiger prawns (*Penaeus monodon*), white leg shrimp (*Litopenaeus vannamei*), spot prawns (*Pandalus platyceros*), and Gulf shrimp (*Farfantepenaeus aztecus*). The edible flesh is the tail muscle, which contracts rapidly under heat and curls the tail from the characteristic C-shape of a live shrimp to a tighter O-shape when overcooked. Pan frying over high heat produces a caramelised exterior on the natural sugars in the shell or flesh, and in shell-on preparations the shell acts as a protective layer. The protein in shrimp begins to denature around 50 °C and is fully set at 60 °C; the culinary window for moist, tender shrimp is extremely narrow, typically 3–4 minutes total cook time for medium prawns in a very hot pan. Carryover is 2–3 °C.
+Pan frying is the shortest method in the tree and the one that punishes inattention most: a shrimp is done in three to four minutes and turns rubbery in five. The tail muscle is short-fibred and low in collagen, so there is nothing to break down and no benefit in a gentle heat — the crust comes from a very hot pan and from the sugars in the shell or in a glaze, and the shell itself protects the flesh when it is left on. The method's real constraint is pan load: the shrimp must lie in one layer, because two layers steam instead of fry and the texture goes from snappy to spongy before the colour changes. Every tradition in this leaf solves that the same way (fry in batches) and then differs on the finish — butter, garlic and wine in the French line, soy, sake and mirin in the Japanese and Cantonese lines, harissa and preserved lemon in the Levantine line, chilli and lime in the Australian line, and a chilli-garlic oil poured over at the end in the Swedish weeknight version.
 
 ## Styckesprofil
 
@@ -153,3 +153,101 @@ Räkor är färdiga på ett par minuter i en het panna, och det är hela utmanin
 7. Squeeze lime juice over; toss. Scatter fresh coriander. Serve immediately. Final serving temperature: **62–65 °C / 144–149 °F** (fully cooked, bright and fragrant).
 
 ---
+
+### 6. Heta räkor (ICA)
+
+**Inspired by**: ICA, [Heta räkor](https://www.ica.se/recept/heta-rakor-730314) (fetched 2026-12-14)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: "hastigt" (briefly) · **Rest**: none stated
+
+**Ingredients**
+- 350 g frozen raw shell-on vannamei prawns
+- 1 red chilli
+- 1–2 garlic cloves
+- 1 bunch parsley
+- 50 g butter
+- 1 dl olive oil
+- Salt; freshly ground black pepper
+- 1–2 tsp sambal oelek
+- To serve: bread (sourdough is best); lemon wedges
+
+**Method**
+1. Thaw the prawns, peel them and let them dry on kitchen paper.
+2. Halve and deseed the chilli and slice it finely. Peel and chop the garlic. Chop the parsley.
+3. Fry the prawns briefly, in two batches, in a hot frying pan in butter and olive oil (about ½ tbsp of each per batch). Season with salt and pepper.
+4. Put the prawns on a serving dish. Melt the rest of the butter in the pan, add the rest of the oil and the garlic, and let the garlic cook in the fat for a minute. Stir in the chilli, sambal oelek and parsley and season.
+5. Spoon the oil over the prawns and serve with bread and lemon wedges.
+
+**Probe and endpoint**: no probe step and no internal temperature. Published cue: "stek räkorna hastigt, i 2 omgångar, i en het stekpanna". Splitting into two batches is the source's own guard against a crowded pan.
+
+---
+
+### 7. Prawns Koh Phi Phi (Köket.se, from *Halv åtta hos mig*)
+
+**Inspired by**: Alexander, Eskilstuna, [Prawns Koh Phi Phi](https://www.koket.se/alexander---eskilstuna/forratt/fisk-och-skaldjur/prawns-koh-phi-phi) (fetched 2026-12-14). Thai-inspired, from the TV programme *Halv åtta hos mig*; the site states that amateur cooks composed the recipe and that it cannot vouch for it.
+**Serves**: 4–6 · **Prep**: 20 min · **Cook**: about 4 min · **Rest**: none stated
+
+**Ingredients**
+- 800 g black tiger prawns, thawed raw
+- 1 pinch onion powder; 2 pinches garlic powder; 2 pinches ground ginger; 2 pinches ground coriander; 2 pinches black pepper; 2 tsp chilli flakes
+- 1 dl olive oil; ½ dl butter
+- About 3 cm fresh ginger; 2–3 garlic cloves; 2 chillies
+- 1 tsp butter
+- 1 bunch fresh coriander
+- 1–2 ripe mangoes
+- 8–12 wooden skewers
+
+**Method**
+1. Thaw the prawns, rinse them, dry them on kitchen paper and put them in a bowl.
+2. Mix the dry spices and scatter them over the prawns; turn them so every prawn is coated. Cover and keep cold.
+3. Cut the ginger, garlic and chilli into small pieces and fry them in butter for about a minute; set aside.
+4. Heat the olive oil and butter in a wok until it boils on high heat. Add the prawns and fry them about 4 minutes, stirring regularly. Add the ginger, garlic and chilli after about 3 minutes and stir.
+5. Take the wok off the heat, thread the prawns on skewers and pour the remaining oil and spices from the wok over them. Decorate with coriander and mango.
+
+**Probe and endpoint**: no probe step and no internal temperature. Published cue: "stek dem i ca 4 minuter". The dry-spice coating browns in the fat, which is why the source can work to a time rather than to a reading.
+
+---
+
+## What makes this method special
+
+Pan frying is the method that gives shrimp its crust, and the leaf spans five culinary traditions that
+use it for five different ends: garlic butter and wine (Child, French), soy, sake and mirin with the
+shell left on (Nobu, Japanese), harissa and preserved lemon (Ottolenghi, Levantine), the Cantonese wok
+with ginger and spring onion (Stein), chilli and lime over jasmine rice (Hay, Australian), and a hot
+chilli-garlic oil poured over at the end (ICA), plus a Thai-spiced wok version (Köket). The shared
+technique is identical in all seven: dry the shrimp, use a very hot pan, keep them in one layer or fry in
+batches, and take them off while they are still just firm. What separates the records is what happens
+*after* the shrimp come off the heat — everything from a 30-second wine deglaze to a spooned-over chilli
+oil — and none of that changes the pull temperature.
+
+### How shrimp behave as they heat
+
+The tail muscle is translucent grey-blue and soft up to about 50 °C, where the protein begins to
+denature; by 60 °C it is opaque, firm and snappy, and that is where five of the seven records pull it.
+Between 60 and 65 °C it stays edible but loses sweetness; past about 65 °C the fibres contract hard,
+water is squeezed out and the bite turns rubbery — the "O" shape that every shrimp cook watches for.
+Carryover is only 2–3 °C because the muscle is small, so a shrimp pulled at 60 °C is served at about
+62 °C and should never be left in the pan to reach the serving figure.
+
+## Temperature consensus
+
+| Record | Source | Pull stated | Centre described |
+|---|---|---|---|
+| 1 | Child, *The Way to Cook* | 60–62 °C / 140–144 °F | opaque throughout, just firm |
+| 2 | Nobu, *The Cookbook* | 60–62 °C / 140–144 °F | shells bright, flesh white and firm |
+| 3 | Ottolenghi & Tamimi, *Jerusalem* | 60 °C / 140 °F | bright orange-pink, just firm |
+| 4 | Stein, *Far Eastern Odyssey* | 60–62 °C / 140–144 °F | bright, snappy, aromatic |
+| 5 | Hay, *Simple Dinners* | 60–62 °C / 140–144 °F | bright pink-orange, just firm |
+| 6 | ICA ("Heta räkor") | none — "stek hastigt" | not described |
+| 7 | Köket ("Prawns Koh Phi Phi") | none — about 4 minutes | not described |
+
+Five of the seven records pull at 60–62 °C, and they come from five different traditions — the tightest
+agreement of any leaf in this batch. The two fetched Swedish recipes publish no figure and work to time
+instead ("fry briefly", "about 4 minutes"), which is the same window seen from the pan rather than from
+the probe. Nothing in the leaf supports a pull above 62 °C: even the Cantonese wok record, which cooks at
+the highest heat, stops there.
+
+## Improvement priorities
+
+1. Culinary Group C: the harissa record is Levantine; no African, Caribbean or Persian pan-fried shrimp source is in the leaf.
+2. A measured Swedish source would let the two Group D records state a pull instead of a time.
+3. Records 1–5 are book citations without a URL; a fetched page for each would let the numbers be rechecked.

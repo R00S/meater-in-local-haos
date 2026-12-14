@@ -109,3 +109,113 @@ Bisonburgare i panna steks på medelhög till hög värme i lite fett, i en pann
 6. Rest 4 minutes. Build with juniper mayonnaise, salladsblad, picklad rödlök, gravad rödbeta. Final serving temperature: **62–65 °C / 144–149 °F** (juniper-perfumed, beetroot-bright, deeply savoury).
 
 ---
+
+### 5. Bison Burgers (The Big Man's World)
+
+**Inspired by**: The Big Man's World, [Bison Burgers](https://thebigmansworld.com/bison-burgers) (fetched 2026-12-14)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: about 8 min · **Rest**: not stated
+
+**Ingredients** (as stated): ground bison; onion; smoked paprika; salt; butter for the skillet; burger buns and toppings.
+
+**Method**
+1. Put everything except the butter in a large bowl, mix until combined, shape into four patties and press each one down.
+2. Melt the butter in a skillet and pan-fry the burgers until browned on both sides.
+3. Serve in buns with your favourite toppings.
+
+**Probe and endpoint**: the method itself gives no figure, but the page's tips do: it recommends medium rare at **130–135 °F**, and lists 145 °F for medium, 155 °F for medium-well and 165 °F for well done. It also says to press a dent in the middle so the patty does not dome, and not to overmix.
+
+---
+
+### 6. Stovetop Bison Burger Recipe (Good Food Baddie)
+
+**Inspired by**: Good Food Baddie, [Stovetop Bison Burger Recipe](https://goodfoodbaddie.com/stovetop-bison-burger-recipe) (fetched 2026-12-14)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 6–8 min · **Rest**: a few minutes
+
+**Ingredients** (as stated): ground bison; spices and shallot; 1 tbsp avocado oil or butter for the pan.
+
+**Method**
+1. Put the ground bison in a bowl, season with the spices and shallot, mix gently and form four patties.
+2. Heat a cast-iron skillet or heavy pan over medium-high heat and add the oil or butter.
+3. Put the patties in the skillet without crowding and cook about 3–4 minutes on both sides, until the internal temperature reaches **140 °F** for medium rare. Cook 1–2 minutes more for a more done burger.
+4. Take the burgers out and rest a few minutes before serving.
+
+**Probe and endpoint**: publishes **140 °F** as its medium-rare finish, with 1–2 minutes more for well done. No pull figure is separated from the finish figure.
+
+---
+
+### 7. Best Bison Burger Recipe (The Pioneer Woman)
+
+**Inspired by**: The Pioneer Woman, [Best Bison Burger Recipe](https://www.thepioneerwoman.com/food-cooking/recipes/a35940749/bison-burger-recipe) (fetched 2026-12-14)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 8–9 min · **Rest**: not stated
+
+**Ingredients** (as stated): ground bison; salt and pepper; 3 tbsp butter; onion slices; cheese; buns.
+
+**Method**
+1. Heat a large cast-iron skillet over medium heat, add 2 tbsp butter and brown the onion slices 3 minutes a side. Remove them.
+2. Add the remaining butter, put the bison patties in the skillet and sear until golden, about 5 minutes. Flip and cook the other side 3–4 minutes more, until the internal temperature reaches **130–135 °F** for medium rare.
+3. Add cheese if you like and build the burgers.
+
+**Probe and endpoint**: publishes **130–135 °F** for medium rare and states the reason plainly — ground bison is very lean, so it is best cooked in a skillet at moderate heat, and a very hot grill risks drying it out. This is the lowest figure in the leaf.
+
+---
+
+### 8. Bison Burgers (Bake It with Love)
+
+**Inspired by**: Bake It with Love, [Bison Burgers](https://bakeitwithlove.com/bison-burgers) (fetched 2026-12-14)
+**Serves**: 3 · **Prep**: 10 min · **Cook**: 8–9 min · **Rest**: 5 min
+
+**Ingredients** (as stated): ground bison; steak seasoning; cheddar (optional); buns and toppings.
+
+**Method**
+1. Heat a large cast-iron skillet or heavy frying pan over medium heat and season the patties on both sides.
+2. Sear the patties about 5 minutes on the first side, until golden brown.
+3. Flip and sear until the internal temperature reaches **135 °F (57 °C)** for medium rare, about 3–4 minutes. Put the cheese on in the final minute and cover the pan to melt it.
+4. Move the burgers to a board, cover loosely with foil and rest 5 minutes.
+
+**Probe and endpoint**: publishes **135 °F / 57 °C**, and notes that the same skillet method works on a grill pan or a grill.
+
+---
+
+## What makes this method special
+
+Pan frying is the method the bison-burger sources reach for when they want to protect the meat, and for a
+structural reason: ground bison carries 2–7 % fat against 15–25 % in a beef blend, so a very hot grill
+drives off what little moisture it has before the centre sets. A skillet at medium to medium-high heat
+gives a slower rise, and butter in the pan adds both flavour and a little fat at the surface. The eight
+records divide into two families. The book records (Shaw, Nordström, America's Test Kitchen, Nilsson) work
+a 4 + 3 minute rhythm in a heavy pan and pull at 60–62 °C for a medium centre; the four fetched web
+records cook 3–5 minutes a side and pull between 130 and 140 °F (54–60 °C), with the Pioneer Woman naming
+the leanness as the reason to stay in the pan.
+
+### How bison behaves as it heats
+
+At 50–55 °C the patty is still pink and juicy but the centre is barely set; from 57 to 62 °C it firms into
+the medium that four book records aim for; past 65 °C the little intramuscular fat it has is rendered out
+and the lean fibres tighten, which is the dry, crumbly texture the sources warn about. The USDA figure for
+ground meat is 71 °C / 160 °F, and bison mince is sold as ground meat, so every figure in this leaf below
+that is a doneness preference and not a safety claim. Carryover is 2–3 °C in a thin patty.
+
+## Temperature consensus
+
+| Record | Source | Figure stated |
+|---|---|---|
+| 1 | Shaw, *Buck, Buck, Moose* | 60–62 °C / 140–144 °F medium; 69–71 °C for well done |
+| 2 | Nordström, *Tina lagar svenskt* | 60–62 °C / 140–144 °F |
+| 3 | America's Test Kitchen | 60–62 °C / 140–144 °F |
+| 4 | Nilsson, *The Nordic Cookbook* | 60–62 °C / 140–144 °F |
+| 5 | The Big Man's World | 130–135 °F medium rare; 145 / 155 / 165 °F named levels |
+| 6 | Good Food Baddie | 140 °F |
+| 7 | The Pioneer Woman | 130–135 °F |
+| 8 | Bake It with Love | 135 °F / 57 °C |
+
+All eight records land between 130 and 144 °F (54–62 °C), which is a tighter band than the grill leaf's and
+a lower one: the pan records cluster on the medium-rare side because the pan is the gentle method. None of
+them reaches the USDA ground-meat figure of 160 °F, and the leaf records that as a gap rather than a
+consensus — every figure here is a texture preference, and the Swedish rule for köttfärs (70 °C,
+Livsmedelsverket) is higher than every one of them.
+
+## Improvement priorities
+
+1. Culinary Group A and C: bison is a North American animal and no Group A or C treatment has been found; the leaf is Group B and D only.
+2. A source that cooks to the 160 °F ground-meat figure would let the leaf show the safety end of the band instead of only the texture end.
+3. Records 1–4 are book citations without a URL; a fetched page for each would let the numbers be rechecked.

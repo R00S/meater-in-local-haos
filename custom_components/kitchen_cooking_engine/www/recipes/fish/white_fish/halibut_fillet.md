@@ -41,7 +41,7 @@ doneness:
   max_f: 150
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 1294
 cooking_methods_researched: 1 # 2026-10-24: survey completed and recorded below; grill, oven_roast, pan_sear and steam all have leaves built on fetched sources. Remaining enum methods recorded as leads, not silently dropped.
 quality_assessed: 2026-10-24
 rest_time_min: 0
@@ -61,7 +61,7 @@ Hälleflundra (*Hippoglossus hippoglossus* i Atlanten, *Hippoglossus stenolepis*
 ## Research files by cooking method
 
 - [Pan Sear](./halibut_fillet-pan_sear.md) — six fetched sources (US ×3, Indian/UK, Chinese-American, Spanish-language US brand); two state 130–135 °F, one 145 °F.
-- [Grill](./halibut_fillet-grill.md) — five fetched sources (Moroccan-style, Thai, Korean, Cambodian, Jamaican-jerk); no temperatures published.
+- [Grill](./halibut_fillet-grill.md) — nine fetched sources (Moroccan-style, Thai, Korean, Cambodian, Jamaican-jerk), plus four US records that publish 135–140 °F.
 - [Oven Roast](./halibut_fillet-oven_roast.md) — six fetched sources (Asian-style, French-style, Indian, US ×2, Moroccan-style tagine); no temperatures published.
 - [Steam](./halibut_fillet-steam.md) — four fetched sources (Cantonese, Chinese-Malaysian, Thai, US-Asian-inspired); no temperatures published.
 
@@ -82,13 +82,16 @@ All four declared methods have a leaf and all four meet the 4–6-source collect
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**1294** — the base for this category is 3350. The reading falls as the file gains data, so a lower number means less
+is left to add. It is not a quality mark.
 
-### Improvement priorities
+The rows it counts: 128 cut file, 384 leaves (four finished), 648 records (six, nine, six and four, tiered at the
+four-record threshold), 320 culinary groups (two, three, three and two), 128 method descriptions, 128
+preferred-temperature discussions (the pan-sear and grill leaves), 64 cut temperatures, 32 safe temperature, 96 cut
+behaviour, 384 leaf certificate rows.
 
-1. Fetch measured sources for grill, oven_roast and steam; at present only pan-searing has a published reading.
-2. Culinary Group D: halibut (*hellefisk*) is fished and eaten in Norway, Iceland and Greenland; no Nordic recipe has been fetched yet.
-3. Diversify publishers away from the two magazine kitchens that supply most of the current sources.
-4. The 145 °F / 130–135 °F split needs a third measured tradition before any band can be preferred.
+What is open, and where the next pass would gain most:
 
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+1. Culinary Group D is still missing from every leaf: *hellefisk* is fished and eaten in Norway, Iceland and Greenland and no Nordic recipe has been fetched.
+2. The measured figures exist in two leaves only; the oven-roast and steam leaves are time-and-cue throughout.
+3. The 145 °F and 130–140 °F split now has a measured side (four Group B records) and an unmeasured side (every other group) — a Nordic or Group A figure would settle which side the cut belongs to.

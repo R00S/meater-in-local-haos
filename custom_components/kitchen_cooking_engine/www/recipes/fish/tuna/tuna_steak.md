@@ -39,8 +39,8 @@ doneness:
   max_c: 57
   max_f: 135
   usda_safe: false
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2102
+cooking_methods_researched: 0 # Both declared methods were re-surveyed this pass (grill: ICA, Weber, Grillfürst; pan: Grillfürst), which confirmed them but did not look for new ones, so the field stays 0.
 quality_assessed: 2026-04-26
 rest_time_min: 0
 rest_time_max: 2
@@ -58,18 +58,20 @@ Tonfiskbiff skärs tvärs igenom de stora musklerna hos en pelagisk fisk — oft
 
 ## Research files by cooking method
 
-- [Grill](./tuna_steak-grill.md)
-- [Pan Sear](./tuna_steak-pan_sear.md)
+- [Grill](./tuna_steak-grill.md) — eight records: five book sources (38–60 °C), plus fetched ICA (31–32 °C served), Weber SE (48–52 °C) and Grillfürst (48/54/60 °C).
+- [Pan Sear](./tuna_steak-pan_sear.md) — six records: five book sources (28–57 °C) plus fetched Grillfürst (48/54/60 °C).
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2102** — the base for this category is 3350. The reading falls as the file gains data, so a lower number means less
+is left to add. It is not a quality mark.
 
-### Improvement priorities
+The rows it counts: 128 cut file, 192 leaves (two finished), 352 records (eight in the grill leaf, six in the
+pan-sear leaf), 192 culinary groups (three per leaf), 64 method descriptions, 64 preferred-temperature discussions,
+64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from a cold-raw 38–45 °C centre to
+a 54–57 °C medium-rare), 192 leaf certificate rows.
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Method file `tuna_steak-grill.md` copies `tuna_steak-pan_sear.md` — rewrite `tuna_steak-grill.md`'s cut profile — it must describe what the pan sear method does to this cut, not repeat another method's prose
-3. Method file `tuna_steak-grill.md` copies parent cut profile — rewrite `tuna_steak-grill.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-4. Method file `tuna_steak-pan_sear.md` copies parent cut profile — rewrite `tuna_steak-pan_sear.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-5. Missing Culinary Group D tradition(s) — add Culinary Group D source recipes to method leaf files — each tradition needs at least one recipe across the method files
+What is open, and where the next pass would gain most:
 
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+1. The leaf span is 28–60 °C with no single figure; the doneness ladder is the finding, and it is now backed in three languages (English, Swedish, German).
+2. Records 1–5 in each leaf are book citations without a URL.
+3. Group A outside Japan: no Korean, Chinese or Southeast Asian seared or grilled tuna source.

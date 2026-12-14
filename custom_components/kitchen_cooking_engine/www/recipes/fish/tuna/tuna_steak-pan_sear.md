@@ -133,3 +133,64 @@ Viktig teknik: tonfisk måste vara i rumstemperatur före seering; en kall biff 
 8. Rest 1 minute. Slice into 1 cm slices; fan on plate. Drizzle with ginger dressing; top with micro cress. Final serving temperature: **45–48 °C / 113–118 °F** (rare to medium-rare, red centre).
 
 ---
+
+### 6. Thunfischsteak in der Pfanne (Grillfürst)
+
+**Inspired by**: Grillfürst, [Thunfischsteak: grillen oder in der Pfanne braten mit rosa Kern](https://www.grillfuerst.de/magazin/grillrezepte/thunfischsteak-grillen) (fetched 2026-12-14)
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 2–4 min · **Rest**: 2 min
+
+**Ingredients**
+- 4 tuna steaks, 250 g each, 2–3 cm thick
+- 1 tsp salt (coarse sea salt preferred); 1 tsp cracked pepper; 2 tbsp olive oil
+
+**Method**
+1. Dry the steak and rub it thinly with rapeseed or peanut oil.
+2. Heat a cast-iron pan without fat for 3–4 minutes on high until it just smokes.
+3. Lay the steak in and do not move it. For a red centre fry 1 minute per side; for pink, 1½–2 minutes per side.
+4. Take it out of the pan, rest 2 minutes and slice across the grain. Optional: in the last half minute, add 1 tbsp butter with thyme and a crushed garlic clove and spoon the foaming butter over the steak at reduced heat.
+
+**Probe and endpoint**: the page publishes the core table used for both its pan and grill method — rare **48 °C**, medium **54 °C**, through **60 °C** — and says to measure at the thickest point and pull just before the target. It also warns that searing tuna for longer than two minutes a side turns the lean flesh grey and dry.
+
+---
+
+## What makes this method special
+
+Pan searing is the restaurant method for this cut, and it is the one that can keep a raw core while
+building a crust on every face of the piece: a block of loin can be seared on all four sides for *tataki*,
+a portioned steak on its two faces. What the pan gives that the grill cannot is a floor to hold butter, so
+the finish can be a foaming thyme-and-garlic baste at reduced heat — the technique Grillfürst writes into
+its pan method and that the French-American line uses to keep the outside from drying while the middle
+stays cold. The traditions behind the leaf disagree on the centre in exactly the way they do on the grill:
+Nobu wants a cold raw core, Ramsay and López-Alt want red-pink, Stein wants pink, and Wolfert's Moroccan
+version is opaque throughout.
+
+### How tuna behaves as it heats
+
+At 28–35 °C the centre is raw and cold while the crust is already deep brown; between 40 and 50 °C the
+flesh turns warm, soft and red-pink; around 54 °C it pales and firms; past 60 °C the fibres contract and
+the steak turns grey, dry and stringy. Because the pan is dry and very hot, the outside can be at crust
+temperature while the middle is 30 °C cooler — which is why every record here slices the steak open or
+probes it from the side, and why a 2–3 °C carryover is enough to move a rare steak to the edge of medium.
+
+## Temperature consensus
+
+| Record | Source | Pull stated |
+|---|---|---|
+| 1 | Nobu, *The Cookbook* (tataki) | 28–32 °C / 82–90 °F |
+| 2 | López-Alt, *The Food Lab* | 42–46 °C / 108–115 °F |
+| 3 | Stein, *Seafood* | 46–50 °C / 115–122 °F |
+| 4 | Wolfert, Moroccan | 54–57 °C / 130–135 °F |
+| 5 | Ramsay, sesame tuna | 44–46 °C / 111–115 °F |
+| 6 | Grillfürst (pan method) | 48 °C rare, 54 °C medium, 60 °C through |
+
+Six records and a span of 28–60 °C, ordered almost perfectly by how raw the cook wants the middle. The
+sear itself is not in dispute — every record cooks the faces for one to two minutes — so the leaf's
+consensus is a technique consensus with a doneness ladder attached. Grillfürst's three levels line up with
+the book records: its 48 °C sits between Ramsay's 44–46 and Stein's 46–50, its 54 °C matches Wolfert's
+lower bound, and its 60 °C explains why no record in this leaf goes higher.
+
+## Improvement priorities
+
+1. Culinary Group A beyond Nobu: a Korean, Chinese or Southeast Asian seared-tuna source is missing.
+2. Culinary Group D: no Swedish or Nordic pan-seared tuna source with a figure is in the leaf yet.
+3. Records 1–5 are book citations without a URL; a fetched page for each would let the numbers be rechecked.

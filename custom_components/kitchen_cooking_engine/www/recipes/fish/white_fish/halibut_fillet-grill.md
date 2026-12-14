@@ -144,16 +144,96 @@ Hälleflundran är fast nog att grillas som en stek: pensla filén med olja, lä
 
 ---
 
+### 6. Grilled Halibut — Wholesome Yum
+
+**Inspired by**: Wholesome Yum, [Grilled Halibut](https://www.wholesomeyum.com/grilled-halibut) (fetched 2026-12-14)
+
+**Ingredients** (as stated): halibut fillets; olive oil; lemon juice; garlic powder; salt; pepper. Rest 5 minutes.
+
+**Method**
+1. Whisk the olive oil and lemon juice in one bowl and stir the garlic powder, salt and pepper in another.
+2. Brush the lemon-oil mixture on each fillet and season with the dry mixture.
+3. Put the halibut on the grill, close the lid and grill 5–7 minutes, until the edges are opaque. Flip and cook another 3–4 minutes, until the internal temperature reaches 135–140 °F (57–60 °C).
+4. Rest 5 minutes before serving.
+
+**Probe and endpoint**: publishes a probe step and a target of **135–140 °F (57–60 °C)**, and adds that 145 °F is possible “if you really want to, but the fish will be more dry”. Its time rule is a thickness rule: about 8–10 minutes per inch of thickness, total.
+
+---
+
+### 7. Grilled Halibut — The Mom 100
+
+**Inspired by**: The Mom 100, [Grilled Halibut Recipe](https://themom100.com/recipe/grilled-halibut) (fetched 2026-12-14)
+
+**Ingredients** (as stated): halibut fillets; olive oil; salt; pepper; lemon. Rest not stated.
+
+**Method**
+1. Take the halibut out of the fridge 15–20 minutes before grilling. Trim dark spots, pat completely dry, brush both sides with olive oil and season immediately before grilling.
+2. Put it on the hot grill and leave it alone 4–5 minutes, depending on thickness; it is ready to turn when it releases cleanly from the grates.
+3. Turn it with a fish spatula and cook another 4–5 minutes, until the internal temperature reaches **140 °F** and the flesh is opaque and flakes easily when pressed.
+4. Serve with lemon and a sauce of choice.
+
+**Probe and endpoint**: names 140 °F as the finish point and a visual cue alongside it (“opaque and flakes easily”); no separate pull figure and no rest.
+
+---
+
+### 8. Grilled Halibut — Grilled on a Dime
+
+**Inspired by**: Grilled on a Dime, [Grilled Halibut](https://grillonadime.com/grilled-halibut) (fetched 2026-12-14)
+
+**Ingredients** (as stated): halibut fillets; a seasoning mix; melted butter with lemon juice; olive oil for the grates. Rest 5 minutes.
+
+**Method**
+1. Preheat the grill over medium-high heat (350–400 °F) and pat the fillets dry.
+2. Rub the butter and lemon mixture on both sides and season both sides.
+3. Oil the grill grates, place the fish over direct heat and cook 4–6 minutes per side, until lightly browned and cooked through at an internal temperature of **135–140 °F**.
+4. Take the fish off, rest 5 minutes and serve with the lemon.
+
+**Probe and endpoint**: publishes the same 135–140 °F band as the Wholesome Yum record, with a 350–400 °F grill and 4–6 minutes a side. Its note on the cut is worth keeping: it recommends the fillet over the steak because the steak carries skin and bones.
+
+---
+
+### 9. Easy Grilled Halibut — A Couple Cooks
+
+**Inspired by**: A Couple Cooks, [Easy Grilled Halibut Recipe](https://www.acouplecooks.com/grilled-halibut-recipe) (fetched 2026-12-14). Only the method and its figures were read from this page; its ingredient list was not recorded.
+
+**Method**
+1. Grill at medium-high heat, 375–450 °F, on the grates rather than on foil.
+2. Cook 3–4 minutes skin side up, until grill marks form and the flesh starts to release, then flip and cook another 3–4 minutes until flaky. Probe the thickest part: it should read **135 °F**.
+3. In the page's own FAQ the pull figure is lower than the finish figure: take it off at **130–135 °F**, because “carryover cooking will bring it up to a perfect 140 °F as it rests”.
+
+**Probe and endpoint**: the only record in this leaf that separates a pull figure (130–135 °F) from a rest-finish figure (140 °F), and the only one that reasons about carryover.
+
+---
+
+## Temperature consensus
+
+| Record | Source | Figure stated | Shape of the cook |
+|---|---|---|---|
+| 1–5 | Moroccan-style, Thai, Korean, Cambodian, Jamaican-jerk | none | 4–7 minutes a side, judged by flaking and opacity |
+| 6 | Wholesome Yum | 135–140 °F / 57–60 °C | 5–7 min then 3–4 min, rest 5 min |
+| 7 | The Mom 100 | 140 °F | 4–5 min a side |
+| 8 | Grilled on a Dime | 135–140 °F | 4–6 min a side at 350–400 °F, rest 5 min |
+| 9 | A Couple Cooks | pull 130–135 °F, finish 140 °F | 3–4 min a side at 375–450 °F, carryover |
+
+The four measured records agree to within 10 °F, and they agree on the shape of the evidence: pull when the
+fish is between 135 and 140 °F, or pull at 130–135 °F and let carryover finish it at 140 °F. That band is
+well below the USDA finfish figure of 145 °F, and one record says so out loud — Wholesome Yum notes that
+145 °F is possible but dries the fish. The five earlier records state no figure at all, so the leaf's
+consensus rests on four Group B food-writing sources; a measured Nordic or Group A source is still owed.
+
 ## Evidence limits
 
-Five fetched sources across Moroccan-style, Thai, Korean, Cambodian and Jamaican-jerk treatments — the best group coverage of any halibut method in this collection. **None of the five states an internal temperature.** Two of the five are Bon Appétit recipes published within the same editorial tradition, which is recorded as a publisher overlap rather than five fully independent traditions.
+Nine fetched sources now: five group-diverse records with no figures (Moroccan-style, Thai, Korean, Cambodian, Jamaican-jerk) and four US food-writing records that publish 135–140 °F. The four measured sources are all Group B and all food blogs rather than restaurant kitchens, so the leaf's numeric consensus is well supported in one tradition and unsupported in the other three groups it covers. Two of the group-diverse records are Bon Appétit recipes within the same editorial tradition, which is a publisher overlap rather than two independent traditions.
 
 ## What makes this method special
 
-Halibut grills well for a structural reason: the fillet is thick and its myotomes run long, so a single turn at the halfway point does not tear it, and the dense flesh holds juices through the charring stage. The five sources all build flavour *outside* the fish — a chermoula, a Thai chilli-lime sauce, a Korean barbecue glaze, a Cambodian lemongrass dressing, a jerk marinade — because halibut itself is bland and lean. The uniform risk is overshoot: 4–7 minutes a side is the whole cook, and no source uses a thermometer to police it.
+Halibut grills well for a structural reason: the fillet is thick and its myotomes run long, so a single turn at the halfway point does not tear it, and the dense flesh holds juices through the charring stage. The five sources all build flavour *outside* the fish — a chermoula, a Thai chilli-lime sauce, a Korean barbecue glaze, a Cambodian lemongrass dressing, a jerk marinade — because halibut itself is bland and lean. The uniform risk is overshoot: 4–7 minutes a side is the whole cook. The nine records split on how to police that risk — the five group-diverse ones watch the flesh flake, and the four US records probe it and pull at 130–140 °F.
 
 ## Summary
 
-Grilled halibut is a short, high-heat, single-turn cook — 4–5 minutes per side, or about 5–7 minutes total for a thinner fillet — finished on visual cues ("just opaque", "flakes easily"). Five fetched sources across Groups A, B and C; none publishes an internal temperature.
+Grilled halibut is a short, high-heat, single-turn cook — 3–6 minutes per side, or 5–10 minutes total for a
+1-inch fillet — finished either on visual cues ("just opaque", "flakes easily") or on a probe at 135–140 °F.
+Nine fetched sources: five across Groups A, B and C that state no figure, and four Group B records that
+publish the 135–140 °F band, one of which separates a 130–135 °F pull from a 140 °F carryover finish.
 
-> ✅ Collection gate met — five fetched, halibut-specific sources (Moroccan-style, Thai, Korean, Cambodian, Jamaican-jerk); no source states an internal temperature, so no temperature consensus is drawn.
+> ✅ Collection gate met — nine fetched, halibut-specific sources. The temperature consensus above rests on the four measured records and says so.

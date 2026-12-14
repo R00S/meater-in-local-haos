@@ -30,8 +30,8 @@ doneness:
   max_c: 66
   max_f: 150
   usda_safe: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2630
+cooking_methods_researched: 0 # Surveyed only far enough to add two Swedish pan-fry records this pass: Thai and Cantonese wok sources confirm pan_fry, and ICA publishes grilled and deep-fried shrimp that were not surveyed into leaves. The field stays 0 until that survey is done.
 quality_assessed: 2026-04-26
 rest_time_min: 0
 rest_time_max: 0
@@ -49,15 +49,18 @@ Räkor är världens mest ätna skaldjur, och i svensk fiskdisk dominerar den ka
 
 ## Research files by cooking method
 
-- [Pan Fry](./shrimp-pan_fry.md)
+- [Pan Fry](./shrimp-pan_fry.md) — seven records: five book sources whose pull is 60–62 °C, plus a fetched Swedish chilli-garlic-oil recipe (ICA) and a Thai-spiced wok recipe (Köket); both publish a time, not a reading.
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2630** — the base for this category is 3350. The reading falls as the file gains data, so a lower number means less
+is left to add. It is not a quality mark.
 
-### Improvement priorities
+The rows it counts: 128 cut file, 96 one finished leaf, 176 records (seven, tiered at the four-record threshold),
+128 culinary groups (A, B, C and D in the single leaf), 64 cut temperatures, 32 safe temperature, 96 leaf
+certificate rows, 0 cut behaviour (the cut profile names no behaviour at more than one temperature).
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Method file `shrimp-pan_fry.md` copies parent cut profile — rewrite `shrimp-pan_fry.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-3. Missing Culinary Group D tradition(s) — add Culinary Group D source recipes to method leaf files — each tradition needs at least one recipe across the method files
+What is open, and where the next pass would gain most:
 
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+1. One leaf against four declared traditions: grill, boil and deep-frying are all real shrimp methods with published recipes (ICA publishes grilled and fried shrimp) and none has a leaf.
+2. Group C in the leaf rests on a single Levantine record.
+3. Records 1–5 are book citations without a URL; the Swedish records publish no reading.

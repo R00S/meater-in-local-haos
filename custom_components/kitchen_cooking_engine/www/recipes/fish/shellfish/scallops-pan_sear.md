@@ -11,7 +11,7 @@ cut_type: Shellfish
 
 ## Cut profile
 
-Sea scallops (*Pecten maximus* in Europe; *Placopecten magellanicus*, the Atlantic sea scallop, in North America) are the large adductor muscle that opens and closes the bivalve shell. The flesh is cream-white, sweet, and extremely tender with almost no connective tissue; it is composed mainly of striated muscle fibres held in a dense but delicate matrix. Pan searing is the defining method for large sea scallops because extreme heat produces rapid caramelisation of the natural sugars on the flat cut surfaces — the golden-brown crust contrasts dramatically with the cool, almost raw centre that is the mark of a well-executed scallop. Overcooking tightens the fibres sharply and produces a rubbery, squeaky texture. The critical requirements are: completely dry exterior, a blazing pan, and a very short cook time. Carryover is significant relative to the small mass — 3–5 °C — so pull early.
+Pan searing is what the sea scallop is judged by. The adductor muscle is a dense block of striated protein with almost no connective tissue and very little intramuscular fat, so a hot metal floor does one job extremely well: it caramelises the sugars on the flat face and builds a crust while the centre is still cold. The pan also gives what no other method gives — a place for butter to collect and be spooned over the top face, which is how the Swedish records finish the scallop and how Keller and Blumenthal baste theirs. The whole cook is a surface race: 30 seconds to 120 seconds a side, the scallop untouched until it releases, and no rest, because a muscle this small carries over only 3–5 °C. The cost of that speed is that the centre window is narrow — past about 60 °C the fibres contract, water is pressed out and the bite goes from silky to squeaky.
 
 ## Styckesprofil
 
@@ -142,3 +142,99 @@ Pilgrimsmusslan är gjord för stekpannan: muskeln är nästan helt fri från bi
 8. Rest 1 minute. Plate with bacon and black pudding alongside; finish with a squeeze of lemon. Final serving temperature: **54–56 °C / 130–133 °F** (medium to medium-well, fully opaque, British standard).
 
 ---
+
+### 6. Halstrade pilgrimsmusslor med sandefjordsås (Catarina König, Köket.se)
+
+**Inspired by**: Catarina König, [Halstrade pilgrimsmusslor med sandefjordsås och limesyrad gurka](https://www.koket.se/halstrade-pilgrimsmusslor-med-sandefjordsas-och-limesyrad-gurka) (fetched 2026-12-14)
+**Serves**: 4 · **Prep**: 20 min (+30 min chilling) · **Cook**: about 1 min · **Rest**: none stated
+
+**Ingredients**
+- 8–12 scallops
+- Salt
+- 25 g butter, for frying
+- Sandefjord sauce: 100 g butter; 1 dl crème fraîche; 1 dl whipping cream; 1 tbsp chives; ½ tsp lime juice; salt; black pepper
+- Quick-pickled cucumber: 1 cucumber; ½–1 lime; salt
+- Topping: 50 g trout roe; cress; fresh dill
+
+**Method**
+1. Salt the scallops lightly.
+2. Heat a frying pan with a knob of butter and fry the scallops 30 seconds per side in a hot pan.
+3. Add another knob of butter and baste the scallops with the browned, flavourful butter.
+4. Plate the scallops in a shallow bowl, add the pickled cucumber, pour the warm Sandefjord sauce over and top with roe, cress and dill. Serve at once.
+
+**Probe and endpoint**: no probe step and no internal temperature. Published cue: "stek pilgrimsmusslorna 30 sekunder per sida i en het panna".
+
+---
+
+### 7. Förföriskt goda pilgrimsmusslor (ICA, Buffé 8/2008)
+
+**Inspired by**: ICA, [Förföriskt goda pilgrimsmusslor](https://www.ica.se/recept/forforiskt-goda-pilgrimsmusslor-630248) (fetched 2026-12-14)
+**Serves**: 2 · **Prep**: 10 min · **Cook**: about 2 min · **Rest**: none stated
+
+**Ingredients**
+- 150 g scallops
+- 2 tbsp butter
+- 1½ tsp Japanese soy sauce
+- ½ tbsp freshly pressed lemon juice
+- 100 g shiitake mushrooms
+- 2 spring onions
+- 2 tbsp rapeseed oil
+- Salt; black pepper
+
+**Method**
+1. Brown the butter until it smells nutty. Take it off the heat, let it cool a little and stir in the soy and lemon juice. Set aside.
+2. Remove the side muscle if it is still there and lay the scallops on kitchen paper.
+3. Trim the mushrooms and cut them in pieces; trim the spring onions and slice them thinly on the slant.
+4. Fry the mushrooms in half the oil, season with salt and pepper, add the spring onion when the mushrooms have coloured, and take the pan off the heat.
+5. Heat a clean pan with the rest of the oil. Fry the scallops about 30 seconds per side and season with salt and pepper.
+6. Divide the mushroom mixture between two plates, lay the scallops on top and spoon the brown butter over.
+
+**Probe and endpoint**: no probe step and no internal temperature. Published cue: "stek musslorna ca 30 sekunder på varje sida".
+
+---
+
+## What makes this method special
+
+Pan searing is the method the cut is defined by, and it is defined by three things the four other
+methods cannot give at once: full contact with a metal floor, an oil-and-butter film that carries heat
+into the sides as well as the faces, and a pan that can be tilted to baste. The muscle has no connective
+tissue, so nothing has to be broken down — the cook is a surface reaction with a very short centre
+window, which is why every record in this leaf works between 30 and 120 seconds a side and none of them
+rests the scallop. The traditions behind the leaf are close in technique and far apart in doneness: the
+French-American fine-dining line (Keller's *Bouchon*, López-Alt's *Food Lab*), the British seafood line
+(Stein, Blumenthal), the Japanese *hotate* line (Nobu, searing a scallop like a small steak and keeping
+the core cool), and the Swedish weeknight line (Köket's Catarina König and ICA's *Buffé*, both of which
+fry 30 seconds per side and finish with browned butter).
+
+### How the scallop behaves as it heats
+
+Between 40 and 46 °C the centre stays glassy and sweet and the crust is already formed; from 46 to 54 °C
+the flesh goes from translucent to just opaque while the bite stays soft, and this is where six of the
+seven records aim. Past about 60 °C the fibres contract and squeeze out water — the muscle becomes firm,
+then squeaky, then rubbery, and no amount of butter brings the texture back. Because the scallop is small
+and dense, carryover is only 3–5 °C, so the pull temperature is close to the serving temperature.
+
+## Temperature consensus
+
+| Record | Source | Pull stated | Centre described |
+|---|---|---|---|
+| 1 | López-Alt, *The Food Lab* | 46–50 °C / 115–122 °F | medium, warm and barely opaque |
+| 2 | Keller, *Bouchon* | 48–50 °C / 118–122 °F | translucent at the deepest point |
+| 3 | Blumenthal, *at Home* | 46–48 °C / 115–118 °F | rare to medium-rare, cool centre |
+| 4 | Nobu, *The Cookbook* | 44–46 °C / 111–115 °F | rare at the core |
+| 5 | Stein, *Seafood* | 52–54 °C / 126–130 °F | just tender, fully opaque |
+| 6 | Köket (Catarina König) | none — 30 seconds per side | not described |
+| 7 | ICA (Buffé 8/2008) | none — 30 seconds per side | not described |
+
+Five of the seven records state a pull, and they sit in a 10 °C band from 44 to 54 °C. The split is a
+doneness choice inside a narrow window, not a disagreement about safety: Nobu's 44–46 °C and Stein's
+52–54 °C are the two ends, and Keller sits between them. The two Swedish recipes publish no figure at
+all and use time instead — 30 seconds per side, which is shorter than the 90 seconds most of the book
+records give the first face, and is consistent with the rare end of the band. The leaf keeps the whole
+band and names who holds each end rather than picking one number.
+
+## Improvement priorities
+
+1. Culinary Group C: no African, Levantine or North African pan-seared scallop source is in this leaf.
+2. Records 1–5 are book citations without a URL; a fetched page for each would let the numbers be rechecked.
+3. A measured record between Nobu's rare core and Stein's opaque one would test whether 50 °C is the real centre of the band.

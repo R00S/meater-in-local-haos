@@ -12,6 +12,7 @@ usda_safe_f: 145
 recommended_doneness: well_done
 methods:
 - pan_sear
+- grill
 doneness:
 - name: medium_rare
   target_c: 46
@@ -30,8 +31,8 @@ doneness:
   max_f: 150
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2310
+cooking_methods_researched: 0 # Surveyed only far enough to add grill this pass: Swedish, Nordic and Japanese sources give pan_sear and grill. Ceviche/carpaccio (ICA publishes both) and oven_grill (gratinerade pilgrimsmusslor) were seen but not surveyed, so the field stays 0.
 quality_assessed: 2026-04-26
 rest_time_min: 0
 rest_time_max: 0
@@ -49,15 +50,20 @@ Pilgrimsmussla (*Pecten maximus* i Europa, *Placopecten magellanicus* i Nordamer
 
 ## Research files by cooking method
 
-- [Pan Sear](./scallops-pan_sear.md)
+- [Pan Sear](./scallops-pan_sear.md) — seven records: five book sources (López-Alt, Keller, Blumenthal, Nobu, Stein) that publish a pull of 44–54 °C, and two fetched Swedish recipes (Köket, ICA) that fry 30 seconds a side with no figure.
+- [Grill](./scallops-grill.md) — four fetched Swedish/Nordic sources (Tasteline, ICA, HEBA, Big Green Egg); none publishes an internal temperature.
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2310** — the base for this category is 3350. The reading falls as the file gains data, so a lower number means less
+is left to add. It is not a quality mark.
 
-### Improvement priorities
+The rows it counts: 128 cut file, 192 leaves (two finished), 304 records (seven and four), 128 culinary groups
+(three in the pan-sear leaf, one in the grill leaf), 64 method descriptions, 32 preferred-temperature discussions
+(pan sear only), 64 cut temperatures, 32 safe temperature, 96 leaf behaviour rows (one per leaf), 0 cut behaviour
+(the cut profile states no reasoning across more than one temperature).
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Missing Culinary Group C and Culinary Group D tradition(s) — add Culinary Group C and Culinary Group D source recipes to method leaf files — each tradition needs at least one recipe across the method files
-3. Method file `scallops-pan_sear.md` copies parent cut profile — rewrite `scallops-pan_sear.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+What is open, and where the next pass would gain most:
 
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+1. Culinary Group C: no African, Levantine or North African source in either leaf.
+2. The grill leaf has no measured source at all, and the pan-sear leaf's five measured records are book citations without a URL.
+3. `cooking_methods_researched` is still 0 — ceviche, carpaccio and gratin were seen and not surveyed.

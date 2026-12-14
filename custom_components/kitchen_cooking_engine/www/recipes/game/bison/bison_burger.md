@@ -23,8 +23,8 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2271
+cooking_methods_researched: 0 # Both declared methods were re-surveyed this pass (four fetched pan-fry records and a grill profile rewrite) but no method survey for missing methods was done, so the field stays 0.
 quality_assessed: 2026-04-26
 rest_time_min: 2
 rest_time_max: 5
@@ -50,16 +50,21 @@ Bisonburgare mals av bisonkött från bog, bringa eller bakdel och är lika mage
 
 ## Research files by cooking method
 
-- [Grill](./bison_burger-grill.md)
-- [Pan Fry](./bison_burger-pan_fry.md)
+- [Grill](./bison_burger-grill.md) — four fetched records (BBC Good Food, RecipeTin Eats and two others); consensus table present.
+- [Pan Fry](./bison_burger-pan_fry.md) — eight records: four book sources at 60–62 °C plus four fetched web records at 130–140 °F.
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2271** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+is left to add. It is not a quality mark.
 
-### Improvement priorities
+The rows it counts: 128 cut file, 192 leaves (two finished), 384 records (four and eight, tiered at the eight-record
+threshold), 96 culinary groups (one in the grill leaf, two in the pan-fry leaf), 64 cut temperatures, 32 safe
+temperature, 96 cut behaviour (the profile reasons from a 63–65 °C gourmet centre to the 71 °C ground-meat figure),
+192 leaf certificate rows, 0 leaf method descriptions for the grill leaf (its profile is not yet method-specific in
+the sense the row asks for — it describes the cut, not the grate).
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Missing Culinary Group A and Culinary Group C tradition(s) — add Culinary Group A and Culinary Group C source recipes to method leaf files — each tradition needs at least one recipe across the method files
-3. Method file `bison_burger-grill.md` copies parent cut profile — rewrite `bison_burger-grill.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+What is open, and where the next pass would gain most:
 
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+1. Culinary Group A and C: bison is North American, and no treatment from either group has been found; the wall is recorded rather than guessed at.
+2. Every figure in both leaves is below the 71 °C / 160 °F ground-meat standard, and no source in either leaf cooks to it — the safety end of the band is unrepresented.
+3. `cooking_methods_researched` is still 0; smoked bison and bison chilli were not surveyed.

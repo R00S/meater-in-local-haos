@@ -1,7 +1,8 @@
 """Constants for the Kitchen Cooking Engine integration.
 
-Last Updated: 13 Dec 2026
-Last Change: v0.11.0.23 - The 26 leaves of the five cuts rated last session got the two sections they lacked: a `## Temperature consensus` table built from their own records and a description of what the method does to the cut. Five cuts re-rated: hanger steak 1535, New York strip 415, picanha 1535, sirloin steak 319, skirt steak 1471. Five more unrated cuts followed: T-bone (five leaves closed, 1151), Baltic herring (rated as it stood, 566), salmon fillet (six leaves closed, 762), whole salmon (measured only, three leaves unfinished, 2878) and lobster tail (two leaves closed, 2230). 83 cuts remain unrated.
+Last Updated: 14 Dec 2026
+v0.11.0.24 - Five unrated cuts improved and rated. Scallops 2310: a new grill leaf built on four fetched Swedish/Nordic pages (Tasteline, ICA, HEBA, Big Green Egg), and the pan-sear leaf gained two fetched Swedish records plus a consensus table showing five book pulls between 44 and 54 °C. Shrimp 2630: two fetched Swedish records and a consensus in which five traditions agree on 60–62 °C. Tuna steak 2102: ICA's 31–32 °C raw-core figure, Weber's 48–52 °C and Grillfürst's 48/54/60 °C ladder added, so both leaves now state the doneness span instead of one number. Halibut fillet 1294: four measured US records at 135–140 °F closed the grill leaf's open temperature debt; a Nordic source is still missing. Bison burger 2271: four fetched pan-fry records at 130–140 °F and a grill profile rewritten from the cut's to the grate's. 78 cuts remain unrated.
+v0.11.0.23 - The 26 leaves of the five cuts rated last session got the two sections they lacked: a `## Temperature consensus` table built from their own records and a description of what the method does to the cut. Five cuts re-rated: hanger steak 1535, New York strip 415, picanha 1535, sirloin steak 319, skirt steak 1471. Five more unrated cuts followed: T-bone (five leaves closed, 1151), Baltic herring (rated as it stood, 566), salmon fillet (six leaves closed, 762), whole salmon (measured only, three leaves unfinished, 2878) and lobster tail (two leaves closed, 2230). 83 cuts remain unrated.
 v0.11.0.22 - The grill leaf beef tenderloin roast was owed is in the tree, written from five fetched pages and
 grouped B and D, and its method-research flag is now 1. Six more pages went into five more unrated cuts, readings
 2271, 2271, 1703, 2303, 1607 and 2207. 88 cuts remained unrated.
@@ -221,7 +222,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "de6d8f879b"
+PANEL_VERSION = "15cb3c0cc2"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

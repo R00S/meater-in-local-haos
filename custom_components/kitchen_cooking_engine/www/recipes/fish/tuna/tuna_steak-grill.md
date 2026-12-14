@@ -139,3 +139,107 @@ Typisk ansats: galler vid 250–270 °C, 1–2 minuter per sida för rare (38–
 7. Rest 1 minute. Scatter gremolata generously over the top. Final serving temperature: **54–56 °C / 130–133 °F** (medium, pink warm centre).
 
 ---
+
+### 6. Grilla tonfisk (ICA matskola)
+
+**Inspired by**: ICA, [Grilla tonfisk](https://www.ica.se/artikel/grilla-tonfisk) (fetched 2026-12-14). A technique card rather than a full recipe: the page gives six steps and no ingredient list.
+**Serves**: not stated · **Prep**: not stated · **Cook**: seconds per side · **Rest**: not stated
+
+**Method**
+1. Dry the tuna. If it has been frozen, wipe off the excess liquid.
+2. Brush it with oil so it does not stick to the grate.
+3. Salt and pepper the fillet before it goes on the grill.
+4. Put it on a hot grate and grill over direct heat. Brush more oil on the side that is not grilling, and season that side too.
+5. Grill briefly on each side and turn the tuna after 20–30 seconds.
+6. Serve it with a raw core, at an internal temperature of 31–32 °C. ICA's warning: without a raw core the fish turns dry and stringy.
+
+**Probe and endpoint**: this page states an internal temperature — **31–32 °C** — as the serving point, and no pull temperature, no rest and no thickness. It is the coldest figure in the leaf, and it is a serving figure measured with a probe, not a cue.
+
+---
+
+### 7. Stekt tonfisk med smashad färskpotatis och safranmajonnäs (Weber SE)
+
+**Inspired by**: Weber, [Stekt tonfisk med smashad färskpotatis, vitlöksstekta gröna bönor och safranmajonnäs](https://www.weber.com/SE/sv/grillrecept/fisk-skaldjur/stekt-tonfisk-med-smashad-f%C3%A4rskpotatis-vitl%C3%B6ksstekta-gr%C3%B6na-b%C3%B6nor-och-safranmajonn%C3%A4s/weber-2512804.html) (fetched 2026-12-14)
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 2–4 min for the tuna · **Rest**: 2–3 min
+
+**Ingredients**
+- 4 tuna steaks, about 3 cm thick
+- 2 tbsp olive oil; sea salt; freshly ground black pepper; 1 lemon in wedges
+- Saffron mayonnaise: 150 g mayonnaise; 1 small garlic clove, grated; a pinch of saffron threads; 1 tsp Dijon mustard; 1 tbsp lemon juice; 1 tsp lemon zest; salt and pepper
+
+**Method**
+1. Dry the tuna steaks and let them stand at room temperature 15–20 minutes before cooking.
+2. Prepare the grill for direct heat at about 250 °C and heat the griddle until it is hot.
+3. Brush the tuna with olive oil and season lightly with sea salt and black pepper.
+4. Put the steaks on the hot griddle and cook 1–2 minutes per side, depending on thickness, so the centre stays pink.
+5. Take the tuna off and let it rest 2–3 minutes. Serve with the saffron mayonnaise and lemon wedges.
+
+**Probe and endpoint**: the recipe page states the doneness on the recipe card — "Tonfisk: Rå till medium rå (48–52 °C)" — and gives 1–2 minutes per side at 250 °C plus a 2–3 minute rest. No probe step is written, but the figure is published as the target.
+
+---
+
+### 8. Thunfischsteak grillen (Grillfürst)
+
+**Inspired by**: Grillfürst, [Thunfischsteak: grillen oder in der Pfanne braten mit rosa Kern](https://www.grillfuerst.de/magazin/grillrezepte/thunfischsteak-grillen) (fetched 2026-12-14)
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 6 min · **Rest**: 2 min
+
+**Ingredients**
+- 4 tuna steaks, 250 g each, 2–3 cm thick
+- 1 tsp salt (coarse sea salt preferred); 1 tsp cracked pepper; 2 tbsp olive oil
+
+**Method**
+1. Cut the tuna into steaks at least two fingers thick, so they do not cook through at once.
+2. Heat the grill for direct heat at about 300 °C. Put the tuna on the grate, close the lid and wait one minute. Open, turn, close again. After a second minute, take the fish off the direct heat and let it finish 4 minutes at 120 °C indirect. At a core temperature of 48 to 54 °C it is red to pink inside.
+3. Serve warm, brushed thinly with olive oil and sprinkled with coarse sea salt and pepper.
+
+**Probe and endpoint**: the page publishes a three-level core table — rare **48 °C**, medium **54 °C**, through **60 °C** — tells the cook to measure at the thickest point and take the steak off just before the target because it climbs, and warns that anything over 60 °C squeezes the juice out.
+
+---
+
+## What makes this method special
+
+Grilling tuna is the same cook as searing it in a pan with one variable moved: the heat arrives from an
+open grate, so the crust is built by radiant heat and the smoke of the drips rather than by contact with
+metal. Every record in the leaf builds that crust in under two minutes a side and then stops, because the
+fish has almost no fat to buffer an overshoot. The traditions divide on what the centre should be, and
+that division is the whole story of the leaf: the Japanese and modern Western line wants the middle cold
+and raw (Nobu searing a block for *tataki*, Ottolenghi's "as close to raw as your nerve allows", Weber's
+48–52 °C), the Mediterranean line wants it pink to opaque (Stein 52–54 °C, Raichlen 44–46 °C), and the
+Italian, Tunisian and German lines cook it through (Hazan and Wolfert 57–60 °C, Grillfürst's 60 °C for
+"durch"). ICA's Swedish technique card sits at the extreme cold end with a served core of 31–32 °C, which
+is not a pull figure but a reminder that the Swedish instruction is to keep the middle raw.
+
+### How tuna behaves as it heats
+
+Tuna muscle is dense and very lean, so it behaves like beef loin rather than like white fish: nothing
+breaks down, and the window between "warm and silky" and "grey and stringy" is a few degrees. Up to about
+35 °C the centre is still raw and cool; from 40 to 50 °C it is warm, red-pink and soft; by 55 °C the
+myoglobin has turned the flesh pale and the fibres begin to firm; past 60 °C the protein contracts
+strongly, water is pressed out and the steak turns pale grey and dry — which is why Grillfürst draws its
+hard line at 60 °C. Carryover from a hot grate is 3–5 °C, so a steak pulled at 52 °C can finish near 57 °C.
+
+## Temperature consensus
+
+| Record | Source | Pull or target stated |
+|---|---|---|
+| 1 | Raichlen, *The Barbecue! Bible* | 44–46 °C / 111–115 °F |
+| 2 | Ottolenghi (grilled tuna with wasabi) | 38–42 °C / 100–108 °F |
+| 3 | Hazan, *Italian cooking* | 57–60 °C / 135–140 °F |
+| 4 | Wolfert, Tunisian | 57–60 °C / 135–140 °F |
+| 5 | Stein, *Mediterranean Escapes* | 52–54 °C / 126–130 °F |
+| 6 | ICA ("Grilla tonfisk") | 31–32 °C served, raw core |
+| 7 | Weber SE | 48–52 °C / "rå till medium rå" |
+| 8 | Grillfürst | 48 °C rare, 54 °C medium, 60 °C through |
+
+Eight records, eight different targets, and a span from 31 to 60 °C — the widest in this batch and the
+clearest case that this cut has no single doneness but a set of named ones. The records cluster in two
+groups rather than scattering evenly: a raw-centre cluster at 31–46 °C (ICA, Ottolenghi, Raichlen) and a
+cooked cluster at 52–60 °C (Stein, Hazan, Wolfert, Grillfürst's top figures). Weber's 48–52 °C sits in the
+gap between them and is the only record that names its band as "rare to medium rare". The leaf does not
+pick one number: it keeps the two clusters and names each record's position in it.
+
+## Improvement priorities
+
+1. Culinary Group D is now the densest part of the leaf (ICA, Weber); a Nordic charcoal-grill source with a probe figure would close the gap between ICA's raw core and Weber's 48–52 °C.
+2. Records 1–5 are book citations without a URL; a fetched page for each would let the numbers be rechecked.
+3. A Korean or Japanese grill source with a stated figure would test whether the raw-core cluster really holds across Group A.

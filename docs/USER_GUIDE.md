@@ -696,7 +696,20 @@ records pull at 50–52 °C, and skirt steak's pan-fry page spans 55–65 °C be
 comal. The five cuts were then re-rated: hanger steak 1535, New York strip 415, picanha 1535, sirloin steak 319 and skirt
 steak 1471. Five more cuts got a rating. T-bone, salmon fillet and lobster tail had their pages closed the same way; Baltic
 herring was rated as it stood, since all six of its pages were already finished; whole salmon was measured only, and its
-2878 is a statement that its work is still ahead of it, not that the fish is bad. 83 cut files still carry no research rating.
+2878 is a statement that its work is still ahead of it, not that the fish is bad. 83 cut files still carried no research rating.
+
+0.11.0.24 gave five more cuts a rating. Scallops gained a grill page built on four fetched Swedish and Nordic pages — a
+skewer brushed with oil and turned after a minute, the same muscle returned to its shell under parmesan and chilli, and a
+kamado skewer shared with prawns — and its pan-sear page gained two fetched Swedish recipes that fry 30 seconds a side.
+None of the grill pages prints an internal temperature, so that page's consensus is a time-and-heat one and says so.
+Shrimp's pan-fry page gained a Swedish chilli-garlic-oil recipe and a Thai-spiced wok recipe; five traditions there agree
+on 60–62 °C, the tightest agreement of the batch. Tuna steak is the opposite case: eight records span 31–60 °C, from ICA's
+raw-core serving figure to Grillfürst's 60 °C for well done, and the pages now keep both clusters and name them instead
+of averaging them. Halibut fillet's grill page gained four measured American records at 135–140 °F, which closes the
+temperature gap that page had carried since October; no Nordic halibut source has been found yet. Bison burger's pan-fry
+page gained four fetched records at 130–140 °F, and its grill page's profile now describes the grate rather than repeating
+the cut. The readings are scallops 2310, shrimp 2630, tuna steak 2102, halibut fillet 1294 and bison burger 2271.
+78 cut files still carry no research rating.
 
 
 #### Example
