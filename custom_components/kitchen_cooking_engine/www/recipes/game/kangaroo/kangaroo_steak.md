@@ -13,6 +13,7 @@ recommended_doneness: medium_rare
 methods:
 - grill
 - pan_sear
+- sous_vide
 doneness:
 - name: rare
   target_c: 49
@@ -39,7 +40,7 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: 2167
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-10-26
 rest_time_min: 3
@@ -66,11 +67,25 @@ the same technique applied to two heat sources.
 
 ### What the corpus does and does not settle
 
-Seven sources across two leaves, and **only one publishes an internal temperature** — and it is
-second-hand: McLaren Vale Cellars cites "Paroo Kangaroo recipe guidance" at **50–52 °C for
-medium-rare**, resting 4–5 minutes. That figure sits **2–5 °C below this cut's current
-medium-rare band (52–57 °C)**, which is a real discrepancy and is recorded rather than smoothed
-over. Australian kangaroo practice pulls lower than the generic game bands the project uses.
+Ten sources across three leaves. In October 2026 only one of them published an internal
+temperature, and it was second-hand: McLaren Vale Cellars cites "Paroo Kangaroo recipe guidance"
+at **50–52 °C for medium-rare**, resting 4–5 minutes. Two Australian pages fetched on 2026-12-14
+change that, and they push the same way:
+
+- **Auspit** (Melbourne spit manufacturer, 2024): "pull it at **52 °C** … with **55 °C** as the
+  absolute ceiling before it starts turning tough".
+- **Man Law BBQ** (Australian barbecue company, 2013): once the meat passes **65 °C** it is
+  medium and "will quickly increase to **71 °C** (well done)"; the company's own setting for a
+  medium kangaroo steak is 65 °C.
+- **Anova Culinary**'s sous vide recipe holds the steak at **48 °C** for two hours, which is the
+  lowest figure anywhere in the corpus.
+
+So three independent Australian sources now sit at or below 55 °C for medium-rare, and the
+second-hand 50–52 °C citation is no longer alone. That is **2–5 °C below this cut's current
+medium-rare band (52–57 °C)**, and the discrepancy is now a documented pattern rather than a
+single doubtful number: Australian kangaroo practice pulls lower than the generic game bands the
+project uses, and Man Law's 65 °C "medium" is the same figure the cut calls the bottom of its
+medium band (57–63 °C) — it would be well done here.
 
 What the corpus does publish instead:
 
@@ -90,7 +105,8 @@ this leaf-level research.
 | Method | Leaf | Sources | Observed numerical evidence | Measured band | Gate status |
 |---|---|---|---|---|---|
 | Pan sear | [pan_sear](./kangaroo_steak-pan_sear.md) | 4 (AU ×4) | 50–52 °C medium-rare (cited); 2–3 / 3–4 / 4–5 min per side; 3 silent on numbers | 50–52 °C | ⚠️ distinct row open (AU ×4) |
-| Grill | [grill](./kangaroo_steak-grill.md) | 3 (AU ×3) | **no internal temperature in any source**; grate 190–200 °C; 2–3 / 3–4 min per side | none published | ⚠️ count + distinct open (AU ×3) |
+| Grill | [grill](./kangaroo_steak-grill.md) | 5 (AU ×5) | **52 °C pull / 55 °C ceiling** (Auspit); **65 °C medium / 71 °C well done** (Man Law); grate 190–200 °C; 2–3 / 3–4 min per side | 52 °C pull, 65 °C medium | ⚠️ distinct row open (AU ×5) |
+| Sous vide | [sous_vide](./kangaroo_steak-sous_vide.md) | 3 (AU, US, UK) | **48 °C / 2 h** (Anova); **50 °C / 2 h** then 2 min/side; **55 °C / 6 h** | 48–55 °C bath | ⚠️ short leaf — three records |
 
 ## Styckesprofil
 
@@ -98,12 +114,20 @@ Kängurubiff skärs av rygg och bakdel och är projektets magraste röda kött: 
 
 ## Research files by cooking method
 
-- [Grill](./kangaroo_steak-grill.md) — 3 sources (AU ×3); ⚠️ count + distinct open; carries the only grate temperature (190–200 °C) and the Kangaroo Industry Association's smoked-then-seared fillet
-- [Pan Sear](./kangaroo_steak-pan_sear.md) — 4 sources (AU ×4); ⚠️ distinct row open; carries the only published pull temperature (50–52 °C, cited) and the hand-firmness doneness test
+- [Grill](./kangaroo_steak-grill.md) — 5 sources (AU ×5); ⚠️ distinct row open; carries the two Australian pull figures (52 °C, 65 °C), the grate temperature (190–200 °C) and the Kangaroo Industry Association's smoked-then-seared fillet
+- [Pan Sear](./kangaroo_steak-pan_sear.md) — 4 sources (AU ×4); ⚠️ distinct row open; carries the 50–52 °C citation and the hand-firmness doneness test
+- [Sous Vide](./kangaroo_steak-sous_vide.md) — 3 sources (AU, US, UK); ⚠️ short leaf; the only repeatable bath temperatures on the cut (48 °C, 50 °C, 55 °C)
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2167** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+is left to add. It is not a quality mark.
+
+The rows it counts: 128 cut file, 200 leaves (grill and pan sear finished at 96 each; sous vide unfinished at 8), 384 records
+(5, 4 and 3 per leaf at 32 each), 96 culinary groups (one Group B in each leaf — every grill and pan-sear record is
+Australian, and the sous vide leaf's three records are Australian, US and British, all Group B), 64 cut temperatures, 32 safe
+temperature, 96 cut behaviour (the profile reasons from a 52 °C pull to the 65 °C figure Man Law calls medium), and 288 leaf
+certificate rows (96 for each of the grill, pan sear and sous vide leaves).
 
 ### Integrity notes recorded this pass
 
@@ -118,15 +142,12 @@ Not yet rated under the current system — read the criteria in `IMPROVEMENT_POT
 
 ### Improvement priorities
 
-1. Two more leaves: `sous_vide` (Australian precision-cooking pages exist and would give
-   this cut its first repeatable temperature) and `slow_cooker`/`pressure_cooker` for the tougher
-   haunch steaks — both are leads, not yet verified
-2. Grill source count: a fourth verified Australian grill record; the Facebook and TikTok
-   records found this pass are not citable
-3. Groups A, C and D — for D this is a genuine searched-negative; for A the route
+1. `slow_cooker` / `pressure_cooker` for the tougher haunch steaks — still a lead, not yet verified. The sous vide leaf
+   opened on 2026-12-14 and needs one more record to reach the four-record floor.
+2. Groups A, C and D — for D this is a genuine searched-negative; for A the route
    would be a non-Australian source using kangaroo in a South-East Asian preparation (Indonesia and
    Japan both import kangaroo meat), which needs verification before it can be claimed
-4. **Doneness pass** · Reconcile 50–52 °C (cited Australian practice) with the registry's
-   52–57 °C medium-rare band
+3. **Doneness pass** · Reconcile 50–52 °C (cited Australian practice) and Auspit's 55 °C ceiling with the registry's
+   52–57 °C medium-rare band, and decide what to do with Man Law's 65 °C medium / 71 °C well done
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

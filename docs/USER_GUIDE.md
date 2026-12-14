@@ -727,6 +727,22 @@ rather than a finished cut. The readings are bison roast 2751, bison steak 1471,
 2111 and buffalo steak 2767.
 73 cut files still carry no research rating.
 
+0.11.0.26 gave five more game cuts a rating, from seventeen fetched pages, and wrote four new method pages. Goat shoulder
+now has seven oven-roast records, among them a Caribbean shoulder roasted 200 → 140 → 220 °C under foil, a Lebanese-spiced
+roast at 325 °F, and the only fetched page on that cut that publishes an oven figure — 180 °F, which is 11 °C below the
+temperature the same cut asks for when it is pulled. Its braise page was rewritten to describe braising rather than repeat
+the cut, and two methods were added: sous vide, at 83 °C for sixteen hours, and grill, where an indirect shoulder comes off
+at 155 °F. Kangaroo steak can now show its Australian numbers instead of one citation: pull at 52 °C with 55 °C as the
+ceiling, or 65 °C if you follow the barbecue company that calls that medium. A sous vide page for kangaroo holds the steak
+at 48 to 55 °C, the lowest figures in that cut. Minced moose keeps its four finished pages and its rating, because the
+search for a moose-mince recipe outside the Nordic and North American kitchens it already covers found nothing citable.
+Moose roast gained the slow-cooker page it owed — four Canadian and US records, one of which names 195–205 °F as the
+collagen range — and its smoker placeholder became a real page with one record: 275 °F pit, 135 °F pull. Ostrich steak was
+the weakest of the five: four fetched pages replaced citations that could not be checked, the German oven-finished steak
+moved to its own page, and a sous vide page was added at 55 °C. The readings are goat shoulder 1487, kangaroo steak 2167,
+minced moose 1695, moose roast 1879 and ostrich steak 2095. Five of the new pages carry one source each and say so.
+68 cut files still carry no research rating.
+
 
 #### Example
 

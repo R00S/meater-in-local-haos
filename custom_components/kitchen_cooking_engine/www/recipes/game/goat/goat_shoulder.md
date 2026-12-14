@@ -12,8 +12,10 @@ usda_safe_f: 145
 recommended_doneness: pulled
 methods:
 - braise
+- grill
 - oven_roast
 - slow_cooker
+- sous_vide
 doneness:
 - name: pulled
   target_c: 93
@@ -24,8 +26,8 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 1487
+cooking_methods_researched: 0 # A method sweep on 2026-12-14 found grill and sous_vide and both now have leaves, but pressure_cooker, smoker and air_fryer were not searched, so the field stays 0.
 quality_assessed: 2026-04-26
 rest_time_min: 15
 rest_time_max: 30
@@ -43,16 +45,34 @@ Getskuldra är den övre framdelen med skulderbladet, hårt arbetad och rik på 
 
 ## Research files by cooking method
 
-- [Braise](./goat_shoulder-braise.md)
-- [Oven Roast](./goat_shoulder-oven_roast.md)
-- [Slow Cooker](./goat_shoulder-slow_cooker.md)
+| Method | Leaf | Sources | Gate status |
+|---|---|---|---|
+| Braise | [braise](./goat_shoulder-braise.md) | 6 (Levantine, Swedish, British, Latin American, Moroccan-Jewish, US) | ✅ count + distinct met |
+| Grill | [grill](./goat_shoulder-grill.md) | 1 (US) | ⚠️ short leaf — one found record only |
+| Oven roast | [oven_roast](./goat_shoulder-oven_roast.md) | 7 (Caribbean ×1, Jamaican, Indian, Turkish, US ×2, Australasian) | ✅ count + distinct met |
+| Slow cooker | [slow_cooker](./goat_shoulder-slow_cooker.md) | 5 (four book adaptations + one US page) | ⚠️ distinct row open |
+| Sous vide | [sous_vide](./goat_shoulder-sous_vide.md) | 1 (British) | ⚠️ short leaf — one found record only |
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**1487** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+is left to add. It is not a quality mark.
 
-### Improvement priorities
+The rows it counts: 128 cut file, 304 leaves (braise, oven roast and slow cooker finished at 96 each; grill and sous vide
+unfinished at 8 each), 608 records (6, 7, 4, 1 and 1 per leaf at 32 each), 352 culinary groups (three in the braise leaf,
+three in the oven roast leaf, three in the slow cooker leaf, one each in the grill and sous vide leaves), 64 cut
+temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from a 88–93 °C hold to the medium-rare band the
+cut would be chewy at), and 384 leaf certificate rows (96 for each of the three finished leaves, 64 for sous vide, 32 for
+the grill leaf).
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Method file `goat_shoulder-braise.md` copies parent cut profile — rewrite `goat_shoulder-braise.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+What is open, and where the next pass would gain most:
+
+1. `cooking_methods_researched` is still 0 — pressure_cooker, smoker and air_fryer were not searched on 2026-12-14.
+2. The grill and sous vide leaves have one verified record each; both need three more before they carry a temperature
+   consensus, and the sous vide leaf's 83 °C / 16-hour figure is a British chef's, not a tradition's.
+3. The slow cooker leaf's four records are all book adaptations of the braise; no fetched slow-cooker page with a full
+   ingredient list and a temperature was found on 2026-12-14, so the leaf's temperatures are still borrowed.
+4. No Group A record with a temperature exists on this cut: the two Indian records in the oven roast leaf publish no
+   internal temperature, only a fork test.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

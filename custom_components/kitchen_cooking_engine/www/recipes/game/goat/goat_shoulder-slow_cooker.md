@@ -123,3 +123,23 @@ Internmålet är kollagensmeltsband: 88–93 °C, hållet i 4–5 timmar. Sond h
 6. Rest 20 minutes. Pull meat. Skim fat. Strew with coriander. Serve with arroz blanco and warm tortillas. Final serving temperature: **75–80 °C / 167–176 °F** (tomatillo-bright, jalapeño-warm, fork-tender).
 
 ---
+
+## Temperature consensus
+
+| Tradition | Source | Cycle | Pull temperature | Finish test |
+|-----------|--------|-------|------------------|-------------|
+| Levantine | Ottolenghi & Tamimi (book, adapted) | 8 h LOW | **91–93 °C** | fork |
+| Swedish | Tina Nordström (book, adapted) | 8 h LOW | **91–93 °C** | fork |
+| British | Fearnley-Whittingstall (book, adapted) | 8 h LOW | **91–93 °C** | fork |
+| Latin American | Maricila Presilla (book, adapted) | 8 h LOW | **91–93 °C** | fork |
+
+**What the leaf does and does not settle.** All four records are adaptations of the braise leaf, so they restate the same
+91–93 °C fork-tender target rather than measuring it: this leaf has no independently fetched slow-cooker source. What it does
+add is the one thing a slow cooker changes — the cook is 6–8 hours at a vessel temperature near 88–93 °C, so the meat spends
+far longer in the collagen window than an oven braise does, and the lid means nothing browns. Both facts are why every record
+sears first.
+
+> ⚠️ **Gate notice** — four records but one tradition group at a time in effect and no fetched web source: the distinct
+> row is open and the sources are book adaptations. A 2026-12-14 search found lazy-pot goat-shoulder pages quoting a 203 °F
+> internal target, but their fetched text does not print the full ingredient list, so they are not used here.
+

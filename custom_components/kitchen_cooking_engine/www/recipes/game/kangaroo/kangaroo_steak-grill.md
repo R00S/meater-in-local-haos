@@ -97,6 +97,49 @@ brand-level standard rather than a chef's preference.*
 
 ---
 
+### 4. Man Law BBQ (Australia) — Great Kangaroo Steak Recipe
+**Inspired by**: https://www.manlaw-bbq.com.au/article/man-law-kangaroo-recipe (fetched 2026-12-14). Man Law BBQ (Australian barbecue company), "from the Head Griller", published 2013-09-24. Australian barbecue tradition — **Culinary Group B** source.
+**Serves**: one steak per person · **Prep**: ½–1 h at room temperature · **Cook**: minutes
+
+**Ingredients** (quantities as the page prints them)
+- 1 kangaroo steak per person
+- No marinade: the page cooks the steak bare and puts the flavour in the salad (English spinach, rocket, mint, parsley, marinated feta, cherry tomatoes, balsamic)
+
+**Method**
+1. Take the meat out of the fridge **½–1 hour** ahead so the centre is not cold; keep it covered so the surface does not dry.
+2. Have the grill or plate at **225 °C / 450 °F** before the meat goes on — "too hot and you'll over cook the outside, too cold and the meat will lose moisture and broil".
+3. Once the surface has sealed, **turn the heat down to 160 °C / 320 °F** and turn the steak to seal the other side.
+4. Turn as often as you like; the page's rule of thumb is to turn when moisture starts to pool on top.
+5. Set the probe for **65 °C for medium** — the company's own setting for kangaroo — and **71 °C for well done**. Rest a minute or two before cutting.
+
+*Internal temperature: **65 °C medium / 71 °C well done**, the first published Australian figures on this leaf. The page is
+also the only record that treats kangaroo as cookable past medium at all: it argues outright that "any meat can be tough if
+it's not cooked appropriately" and that a rested kangaroo steak can be well done — the opposite of the "medium-rare at most"
+rule in the pan-sear leaf.*
+
+---
+
+### 5. Auspit (Australia) — Kangaroo steak recipe: Auspit guide for Australia Day
+**Inspired by**: https://www.auspit.com/blog/kangaroo-steak-recipe-australia-day (fetched 2026-12-14). Auspit (Victorian spit-roaster manufacturer), by founder Rhiannon Peterson, published 2024-05-15. Australian outdoor-cooking tradition — **Culinary Group B** source.
+**Serves**: 4 · **Prep**: minutes · **Cook**: minutes
+
+**Ingredients** (the page sells a rub rather than printing one)
+- Kangaroo steaks, usually sold pre-cut
+- A lamb or game rub, pressed in generously on both sides
+- An instant-read thermometer — "non-negotiable for this cook"
+
+**Method**
+1. Apply the rub generously to both sides and press it in; leave the steaks a few minutes while the grill heats.
+2. Cook them on the spit over the fire with the tongs in your hand — "this isn't a set-and-forget cut".
+3. Probe constantly. **Pull at 52 °C; 55 °C is the absolute ceiling** before the meat starts turning tough.
+4. Rest briefly — "a couple of minutes off the heat lets the juices settle".
+
+*Internal temperature: **52 °C pull, 55 °C ceiling**. It is the lowest published pull on the cut apart from the sous vide
+bath, and it agrees with the second-hand 50–52 °C citation in the pan-sear leaf. The page prints no quantities and no
+grate temperature, which is flagged rather than filled in.*
+
+---
+
 ## Temperature summary
 
 | Source | Published target | Grate / setup | Timing | Tradition |
@@ -104,9 +147,13 @@ brand-level standard rather than a chef's preference.*
 | Grillhound | **none** | 375–400 °F (190–200 °C), medium-high | 2–3 min/side | Australian |
 | Craig Cooks (KIA recipe) | **none** | indirect with hickory smoke, then direct | 40 min + 3 min/side | Australian |
 | K-ROO | **none** | medium-high barbecue | 3–4 min/side, rest 10 min | Australian |
+| Man Law BBQ | **65 °C medium / 71 °C well done** | 225 °C (450 °F) seal, then 160 °C (320 °F) | turn when moisture pools | Australian |
+| Auspit | **52 °C pull, 55 °C ceiling** | spit over the fire, probe constantly | minutes | Australian |
 
-**Conclusion for this leaf:** three sources, no internal temperatures, one grate temperature. The
-grill leaf's contribution to the cut is the **setup** — preheat to 190–200 °C, oil the grates, cook
-in minutes, rest under foil — plus the one genuinely different technique in the corpus (the
-Kangaroo Industry Association's cured, smoked, then seared fillet). All three sources are
-Australian, so this leaf fails the distinct-tradition gate and adds no new culinary group.
+**Conclusion for this leaf:** five Australian sources, and the numbers only arrived in December 2026. Two of the five publish
+an internal temperature, and they sit **13 °C apart** — Auspit's 52 °C pull against Man Law's 65 °C medium. That is not a
+measurement disagreement but a definition one: Auspit is cooking to a medium-rare centre and calls 55 °C the ceiling, while
+Man Law is describing the same meat against a beef scale on which 65 °C reads medium. The technique consensus is still the
+durable part — preheat hard, oil the grates, cook in minutes, rest — and the leaf's new figures now make the cut's 52–57 °C
+band defensible from Australian sources rather than from a citation alone. All five records are Australian, so the
+distinct-tradition row stays open.

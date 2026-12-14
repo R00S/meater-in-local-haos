@@ -12,7 +12,9 @@ usda_safe_f: 145
 recommended_doneness: medium_rare
 methods:
 - grill
+- oven_roast
 - pan_sear
+- sous_vide
 doneness:
 - name: rare
   target_c: 49
@@ -39,8 +41,8 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2095
+cooking_methods_researched: 0 # A sweep on 2026-12-14 found sous_vide and oven-finished steak and both now have leaves, but air_fryer, smoker and braise were not searched, so the field stays 0.
 quality_assessed: 2026-04-27
 rest_time_min: 3
 rest_time_max: 5
@@ -54,22 +56,54 @@ Ostrich (*Struthio camelus*) steak is produced primarily in South Africa, Namibi
 
 Target internal temperature: **54–57 °C (129–135 °F)** for medium-rare. Pull at 52 °C and rest.
 
+### What the fetched corpus says about that band
+
+Four pages re-fetched on 2026-12-14 agree that ostrich must be served pink and that the ceiling is low, and they disagree
+about how low:
+
+- **55–58 °C for medium-rare, “the only correct doneness”**, with the meat dry above 60 °C — a South African braai recipe.
+- **120 °F (49 °C) pull for rare**, **125–130 °F (51–54 °C) pull for medium-rare**, plus a stated **5 °F carryover** — a US
+  grilling site.
+- **145 °F (63 °C) internal for medium rare** — a South African restaurant recipe published by Gusto TV.
+- **At least 150 °F (65.5 °C)** — an older US recipe.
+
+So two sources put medium-rare at 51–58 °C and two put it at 63–65.5 °C. The cut keeps 54–57 °C, which is where the two
+South African-practice sources and the grilling site overlap, and records the 63–65.5 °C pair as the well-done end of a
+poultry-trained scale rather than a medium-rare target. That divergence is the most important finding of this pass.
+
 ## Styckesprofil
 
 Strutsbiff skärs av strutsens ytterfilé och top loin och är, trots att strutsen är en fågel, ett rött och mycket fettfattigt kött som kulinariskt behandlas som nöt- eller viltkött. Det kommer främst från Sydafrika och Namibia, med växande produktion i Europa. Fibrerna är täta och magra, så biffen ska stekas snabbt på hög värme och inte dras förbi medium — då blir den torr och seg. Sond i mitten av snittet, eftervärmning omkring 2 °C, och skär alltid tvärs fibrerna.
 
 ## Research files by cooking method
 
-- [Grill](./ostrich_steak-grill.md)
-- [Pan Sear](./ostrich_steak-pan_sear.md)
+| Method | Leaf | Sources | Gate status |
+|---|---|---|---|
+| Grill | [grill](./ostrich_steak-grill.md) | 5 (South Africa ×2, Namibia, US ×2) | ⚠️ count met, mixed verification |
+| Oven roast | [oven_roast](./ostrich_steak-oven_roast.md) | 1 (German) | ⚠️ short leaf |
+| Pan sear | [pan_sear](./ostrich_steak-pan_sear.md) | 4 (South Africa ×4) | ✅ count met |
+| Sous vide | [sous_vide](./ostrich_steak-sous_vide.md) | 1 (South Africa) | ⚠️ short leaf |
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2095** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+is left to add. It is not a quality mark.
+
+The rows it counts: 128 cut file, 208 leaves (grill and pan sear finished at 96 each; oven roast and sous vide unfinished at
+8 each), 352 records (5, 4, 1 and 1 per leaf at 32 each), 160 culinary groups (two in the grill leaf, one in the pan-sear
+leaf, one in the oven-roast leaf, one in the sous vide leaf), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the
+profile reasons from a 49 °C pull to the 63–65.5 °C figures it rejects), and 320 leaf certificate rows (96 for each of the grill,
+pan sear and sous vide leaves, 32 for the oven-roast leaf).
 
 ### Improvement priorities
 
-1. Cooking methods not researched
-2. Group A tradition missing — find a Japanese, Chinese, or SE Asian ostrich recipe
-3. Group D tradition missing — find a European (French/Belgian/Scandinavian) ostrich recipe with temperature data
+1. **Oven roast and sous vide** — one record each where four are the floor.
+2. **Verification** — the grill leaf's two older South African records and the pan-sear leaf's EatOut and Food24 records were
+   web-search citations from 2026-04-24. The four pages re-fetched on 2026-12-14 are cited by URL; the older ones are marked
+   in their own records as not re-fetched this pass.
+3. **Doneness pass** — 49–58 °C (South African practice and the US grilling site) against 63–65.5 °C (Gusto TV and
+   The Spruce Eats). The cut keeps 54–57 °C and names the spread.
+4. Group A tradition missing — find a Japanese, Chinese, or SE Asian ostrich recipe. Group D is now partly closed: the German
+   cellardoor24 and Chefkoch records are European, though cellardoor24's recipe is South African cuisine.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

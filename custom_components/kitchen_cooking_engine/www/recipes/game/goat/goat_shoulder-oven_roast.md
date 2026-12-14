@@ -124,9 +124,101 @@ Innertemperatur: **82–88 °C (180–190 °F)** för pull-apart. Eftertillagnin
 
 ---
 
-## Temperature summary
+### 4. Slow-roasted goat shoulder with breadfruit and plantain croquettes (inspired by Andi Oliver & Avi Shashidhara)
+**Inspired by**: https://www.bbc.co.uk/food/recipes/slow-roasted_goat_27213 (fetched 2026-12-14). BBC Food, recipe by Andi Oliver & Avi Shashidhara, from *Saturday Kitchen*, 22/02/2025, 4.3/5 from 3 ratings. Caribbean tradition — **Culinary Group C** source.
+**Serves**: 4–6 · **Prep**: under 30 min · **Cook**: over 2 hours
 
-| Stage | Target temp | Notes |
-|-------|-------------|-------|
-| Fully cooked, sliceable | 74–78 °C (165–172 °F) | — |
-| Pull-apart tender | 82–87 °C (180–189 °F) | Preferred for shoulder |
+**Ingredients** (goat and seasoning only; the page also prints a green seasoning, a mayonnaise and croquettes)
+- 2 kg goat shoulder, 8 salted anchovies in oil, 3 cinnamon sticks
+- 1 tbsp coriander seeds, 1 tbsp cumin seeds, 1 tbsp dried red chilli flakes
+- 1 tsp sea salt, 1 tsp black peppercorns, 2–3 tbsp green seasoning
+- 250 ml lamb stock, 100 ml rum
+
+**Method**
+1. Preheat the oven to 200 °C (180 °C fan). Score the shoulder and stuff it with the anchovies.
+2. Bash the spices, chilli flakes, salt and peppercorns; rub the mixture all over the shoulder, then rub in the green seasoning.
+3. Put the shoulder in a roasting tin, add the stock and rum, **cover with foil and roast 1 hour**. Turn the oven down to 140 °C (120 °C fan) and cook **a further 2 hours or until the meat is tender and falling off the bone**.
+4. Turn the oven back up to 220 °C (200 °C fan) for a final 15-minute blast, then rest the meat and reduce the juices for the sauce.
+
+*Internal temperature: **none published**; the test is the fork and the bone. This is the leaf's only Caribbean record, and it is the only one that starts high, drops low and finishes hot around a wet pan.*
+
+---
+
+### 5. Slow Roasted Goat Shoulder, Lebanese Style (inspired by Ashley Adamant)
+**Inspired by**: https://practicalselfreliance.com/goat-shoulder (fetched 2026-12-14). Practical Self Reliance (Vermont homesteading site), by Ashley Adamant, 4.47/5 from 56 votes. Lebanese-spiced dish cooked in a North American kitchen — **Culinary Group C** dish, **Group B** kitchen.
+**Serves**: 6 · **Prep**: 20 min + 12–24 h rub · **Cook**: 4 hours · **Oven**: 325 °F (163 °C)
+
+**Ingredients**
+- 4 lb (1.8 kg) goat shoulder
+- 2 tbsp preserved lemon, minced (or lemon zest)
+- 2 tbsp baharat (2 tsp allspice, 2 tsp cumin, 1 tsp pepper, ½ tsp cinnamon, ¼ tsp nutmeg, ¼ tsp cardamom, a pinch of cloves)
+- 2 tsp salt, 2 tsp garlic powder
+
+**Method**
+1. Mix the spices with the preserved lemon into a paste (or a dry rub) and rub it over the shoulder; refrigerate 12–24 hours.
+2. Put the shoulder on a wire rack above a roasting pan with 1–2 cups of water in the bottom, to stop the drippings burning.
+3. Roast at **325 °F for about 4 hours, until the meat is very tender and pulls apart easily with a fork**.
+
+*Internal temperature: **none in the recipe**. The page's comment thread is the useful part: a reader asks what temperature the meat reaches and is told to look up the USDA figures — "145 °F for roasts, rest 3 minutes" — while a second reader answers that a 4-hour cook cannot be rare, because the collagen has to break down. That is the leaf's clearest statement of the 82 °C-versus-93 °C question, published by the source's own readers.*
+
+---
+
+### 6. How to Cook a Goat Shoulder (inspired by Caryn Anderson, Our Everyday Life)
+**Inspired by**: https://oureverydaylife.com/cook-goat-shoulder-39849.html (fetched 2026-12-14). Our Everyday Life, by Caryn Anderson, published 2013-12-05, updated 2019-01-10. US home-cooking tradition — **Culinary Group B** source.
+**Serves**: 4–6 · **Prep**: 12–24 h dry rub · **Cook**: 1 h 20 min + to temperature
+
+**Ingredients**
+- 1 goat shoulder, trimmed to a thin fat layer
+- Salt, black pepper, olive oil
+- Chopped onion, celery, garlic, parsley and oregano for the pan
+- Beef broth and red wine, **1 part wine to 4 parts broth**
+
+**Method**
+1. Season the shoulder and refrigerate it uncovered 12–24 hours. Preheat the oven to **400 °F (204 °C)**.
+2. Put the aromatics in a heavy ovenproof pan, rub the shoulder with oil, set it on top fatty side up, and pour the wine-and-broth mixture over it.
+3. Roast **1 hour**, turn the roast, reduce the oven to **325 °F (163 °C)**, roast 20 minutes more, turn again and continue **until an instant-read thermometer reads 180 °F (82 °C) in the meatiest part**.
+
+*Internal temperature: **180 °F / 82 °C, the only oven figure any fetched record on this leaf publishes**. Note what it is not: 82 °C is a sliceable, well-done roast temperature, and it sits 11 °C below the cut's own 93 °C pull-for-pulled band. The same page's grilled version (recorded on the grill leaf) pulls at **155 °F / 68 °C**.*
+
+---
+
+### 7. Slow-Roasted Goat Shoulder (inspired by Meat & Livestock Australia)
+**Inspired by**: https://www.foodservice.aussiebeefandlamb.com/recipes/foodservice-recipes/goat/slow-roasted-goat-shoulder2 (fetched 2026-12-14). Aussie Beef & Lamb (Meat & Livestock Australia, North American food-service office). Australasian commercial-kitchen tradition — **Culinary Group B** source.
+**Serves**: 4–6 · **Cook**: 3½–4 hours
+
+**Ingredients**
+- 1 goat shoulder · garlic cloves and rosemary for the crevices · dried oregano · lemon juice
+- Potatoes, halved · stock and white wine to coat · salt and pepper · pomegranate molasses to finish
+
+**Method**
+1. Preheat the oven to 180 °C (356 °F). Score the meat, season generously, push garlic and rosemary into the crevices, sprinkle with oregano and drizzle with lemon juice.
+2. Roast **10 minutes to brown**, then reduce the heat to **160 °C (320 °F) with 60 % steam and 40 % dry heat**.
+3. Toss the potatoes with stock, white wine, salt and pepper in a separate dish, set the goat on top, **cover with baking paper and foil and roast 3½–4 hours until the meat is falling off the bone**. Rest before carving; drizzle with pomegranate molasses.
+
+*Internal temperature: **none published**. The 60/40 steam setting is the leaf's only combi-oven record, and it is the clearest statement of what these roasts are actually doing — holding the surface humid while the centre catches up.*
+
+---
+
+## Temperature consensus
+
+| Tradition | Source | Oven | Pull or finish | Published internal figure |
+|-----------|--------|------|----------------|---------------------------|
+| Jamaican | African Bites (fetched 2026-04-24) | stovetop pot, covered | 82–85 °C for fall-apart | 82–85 °C |
+| Indian (Kashmir) | IndianHealthyRecipes (fetched 2026-04-24) | stovetop pot, covered | 82–85 °C | 82–85 °C |
+| Turkish | Nefisyemektarleri (2026-04-24) | 200 °C covered, then uncovered | 83–85 °C | 83–85 °C |
+| Caribbean | BBC Food, Oliver & Shashidhara (2026-12-14) | 200 → 140 → 220 °C, foil-covered | fork and bone | **none** |
+| Lebanese | Practical Self Reliance (2026-12-14) | 325 °F, rack over water | fork, ~4 h | **none** |
+| US | Our Everyday Life (2026-12-14) | 400 → 325 °F, wine and broth | **180 °F / 82 °C** | 180 °F (82 °C) |
+| Australasian | Meat & Livestock Australia (2026-12-14) | 180 → 160 °C, 60 % steam | bone releases, 3½–4 h | **none** |
+
+**What the leaf now settles.** Seven records, five traditions, and only four published internal figures — 82–85 °C in three
+of them and 180 °F (82 °C) in the fourth. They agree, and they agree *below* the cut's own `pulled` target of 93 °C: the
+fetched corpus roasts a goat shoulder to the low eighties and calls that fork-tender, where the cut file's band expects 93 °C.
+The gap is recorded here rather than closed, because the three records that name 82–85 °C are also the three that cook on a
+stovetop rather than in an oven.
+
+## What makes this method special
+An oven roast is a humidity problem for this cut. Goat shoulder has enough fat to survive a roast — unlike the leg — but not
+enough to baste itself through three or four hours of dry oven air, so every fetched record puts liquid in the pan, covers
+the meat, or both. The three oven strategies (BBC's staged 200/140/220 °C, the US 400 → 325 °F wine braise, MLA's 60 % steam)
+are three answers to the same question, and none of them changes the target temperature — only the time and the surface.
