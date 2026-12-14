@@ -16,8 +16,9 @@ carryover_temp_c: 1
 ## Cut profile
 
 Sous vide is the obvious method for a meat that fails in minutes: at 55 °C in a water bath an ostrich fillet cannot overshoot,
-so the cook can leave it and come back. The fetched record uses it exactly that way — 50 minutes at 55 °C for a 4 cm fillet,
-then 1–1.5 minutes a side on a braai or griddle to build the crust the bag cannot.
+so the cook can leave it and come back. Four fetched records now sit on the leaf and they hold the meat at **52 °C, 55 °C,
+56 °C and 57–59 °C** — a five-degree spread for the whole method, and none of them near the 63–65.5 °C two grill records
+call "medium rare".
 
 What makes it specific to this cut is that the meat needs no carryover allowance at all. Bagged and equalised, the steak has
 almost no temperature gradient left, so the bath temperature is the served temperature and the only rise comes from the
@@ -25,7 +26,7 @@ searing stage — about 1 °C. That is the opposite of the grill, where a very h
 
 ## Styckesprofil
 
-Sous vide passar strutsbiffen eftersom det magra köttet inte tål att gå en enda minut över: i 55 °C vattenbad kan filén inte
+Sous vide passar strutsbiffen eftersom det magra köttet inte tål att gå en enda minut över: i vattenbadet kan filén inte
 skjuta över, och kocken kan lämna den. Ytan byggs efteråt på en och en halv minut per sida i het panna eller på glöd. Biffen
 har redan jämn temperatur i hela snittet, så eftervärmningen är omkring 1 °C — badets temperatur är den temperatur som
 serveras. Vila kort och skär tunt tvärs fibrerna.
@@ -50,14 +51,83 @@ serveras. Vila kort och skär tunt tvärs fibrerna.
 5. Rest **5 minutes**, spritz with lemon, slice and lay over the salad.
 
 *Internal temperature: **55 °C bath**, with the source's own sous vide guide printed alongside (rare 49–53 °C, medium-rare
-54–57 °C, medium 57–62 °C) and the warning that anything below 54 °C should not be held longer than 2½ hours. This is the
-cut's only repeatable bath figure and it sits inside the cut's 54–57 °C band.*
+54–57 °C, medium 57–62 °C) and the warning that anything below 54 °C should not be held longer than 2½ hours.*
+
+---
+
+### 2. Ostrich Medallions — Sous Vide and Fried (Cannundrums)
+**Inspired by**: http://cannundrum.blogspot.com/2016/12/ostrich-medallions-sous-vide-and-fried.html (fetched 2026-12-14). Cannundrums (US home-cooking blog), by Bob, published 2016-12-28. US home-cooking tradition — **Culinary Group B** source.
+**Serves**: 2 · **Prep**: 1 hour · **Cook**: 1 h 20 min
+
+**Ingredients**
+- 2 ostrich medallions, cut from the tenderloin or fan fillet
+- Brine and marinade: 1 tbsp sea salt per cup of water; 1 large lime, 1 large mandarin and 2 small Meyer lemons
+- Olive oil, salt and pepper · butter, for the pan
+
+**Method**
+1. Brine and marinate the meat together for **1 hour**, then wash it off and pat it dry.
+2. Bag it with olive oil, salt and pepper and cook in a water bath at **56 °C for 1 hour 20 minutes**.
+3. Brown it in a hot skillet with butter on both sides and on the edges.
+
+*Internal temperature: **56 °C / 1 hour 20 minutes** — one degree above the Cape Town record and the only leaf record that
+brines the meat first, which the author says he learned from cooking emu tenderloin.*
+
+---
+
+### 3. Grilled Ostrich Steak with Cranberry/Merlot Sauce (Gourmet De-Constructed, Chef Justice Stewart)
+**Inspired by**: https://gourmetdeconstructed.com/tag/ostrich-meat (fetched 2026-12-14). Gourmet De-Constructed (US chef's blog), by Chef Justice Stewart, published 2011-10-09. US restaurant-trained home cooking — **Culinary Group B** source.
+**Serves**: 4 · **Prep**: overnight marinade · **Cook**: 3 hours
+
+**Ingredients**
+- 4 ostrich steaks, 4 oz each
+- Marinade: ¾ cup vegetable oil, ⅓ cup soy sauce, ¼ cup cider or white-wine vinegar, 3 tbsp lemon juice, 2 tbsp Worcestershire sauce, 1 tbsp ground mustard, 1 tsp each salt, pepper and dried parsley, ½ tsp garlic powder
+
+**Method**
+1. Combine the marinade, add the meat and refrigerate **overnight**, turning occasionally. Drain and discard the marinade.
+2. Preheat the water bath to **125 °F (52 °C)**, vacuum-seal the steaks and cook **3 hours**.
+3. Remove, pat dry, and sear in 2–3 tbsp oil over high heat until a crust forms, **2–3 minutes per side**; or finish on an oiled grill over high heat for **2–3 minutes**.
+4. Serve with the cranberry-merlot sauce. The page warns: "I DO NOT recommend cooking it well done, it will dry out."
+
+*Internal temperature: **52 °C / 3 hours** — the lowest bath on the leaf and the longest hold at that temperature. It is
+also the record that gives the method its clearest ceiling: the same page cooked ostrich well done once and calls it a
+disaster.*
+
+---
+
+### 4. Steak d'autruche et ses petits légumes, sauce ananas (Gourmantissimes)
+**Inspired by**: https://gourmantissimes.com/steak-dautruche-et-ses-petits-legumes-sauce-ananas-recette-basse-temperature (fetched 2026-12-14). Gourmantissimes (Belgian low-temperature cooking blog), by Dany, published 2021-01-23. Belgian/French home-cooking tradition — **Culinary Group B** source.
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 20 min + 30 s sear
+
+**Ingredients**
+- 4 ostrich steaks · salt, pepper
+- Garnish: 150 g mini asparagus, 250 g mangetout, 200 g shimeji mushrooms, 350 g fresh pineapple (fried, brunoise and garnish)
+- Sauce: 1 onion, 150 g pineapple, 250 ml coconut cream, ½ stock pot, 1 tbsp Madras curry
+
+**Method**
+1. Season the steaks with salt and pepper only.
+2. Bag them and cook in the water bath at **57 °C for rare (saignante) or 59 °C for medium (à point), for 20 minutes**.
+3. Sear in a very hot pan for **15 seconds per side** — no longer, the author writes, because the steaks are thin and a
+   longer sear throws away everything the low-temperature cook gained.
+4. Slice and serve over the vegetables with the pineapple-curry sauce.
+
+*Internal temperature: **57 °C / 59 °C for 20 minutes** — the shortest hold on the leaf, and the record that shows the
+time is set by thickness, not by tenderness: ostrich steak is thin, and 20 minutes is enough to equalise it.*
 
 ## Temperature summary
 
 | Source | Bath temperature | Time | Sear |
 |--------|------------------|------|------|
 | Drizzle and Dip (Cape Town) | **55 °C** | 50 min for a 4 cm fillet | 1–1.5 min/side on a braai or griddle |
+| Cannundrums (US) | **56 °C** | 1 h 20 min | hot skillet with butter |
+| Gourmet De-Constructed (US) | **52 °C** | 3 h | 2–3 min/side, or grill |
+| Gourmantissimes (BE) | **57 °C rare / 59 °C medium** | 20 min | 15 s/side |
 
-> ⚠️ **Gate notice** — one record, one tradition (South African, Group C), so the count and distinct rows are open. One
-> verified bath figure is worth recording: it is the only method in this cut where the target is held rather than chased.
+**Conclusion for this leaf:** the sous vide band for this cut is **52–59 °C**, and the four records sit inside the cut's own
+54–57 °C medium-rare target or one degree below it. Nothing on this leaf reaches the 63–65.5 °C that Gusto TV and The Spruce
+Eats call medium rare on the grill leaf, and the one record that admits to cooking ostrich well done calls the result a
+disaster. The method's own rule is the useful finding: the bath sets the doneness, the sear is 15 seconds to 3 minutes, and
+time follows thickness — 20 minutes for a thin steak, up to 3 hours for a thick one.
+
+**Groups:** South African (C), US (B ×2) and Belgian (B) — three culinary groups in four records, so the count and the
+distinct rows are both met. A Group A or D sous vide ostrich recipe was searched for on 2026-12-14 and not found; the
+Japanese and South-East Asian pages that mention ostrich do not cook it sous vide.

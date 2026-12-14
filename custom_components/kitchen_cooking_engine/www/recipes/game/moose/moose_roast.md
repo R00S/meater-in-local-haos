@@ -87,18 +87,18 @@ måltemperaturen en biffstemperatur och inte en bräseringstemperatur: 58–70 �
 | Braise | [moose_roast-braise.md](./moose_roast-braise.md) | ✅ 4 sources (Swedish, Norwegian, Canadian, Russian), 2026-10-27 |
 | Oven roast | [moose_roast-oven_roast.md](./moose_roast-oven_roast.md) | ✅ 4 sources (German, Swedish, Norwegian, Finnish), 2026-10-27 |
 | Slow cooker | [moose_roast-slow_cooker.md](./moose_roast-slow_cooker.md) | ✅ 4 sources (Newfoundland, Canadian, Canadian, US), 2026-12-14 |
-| Smoker | [moose_roast-smoker.md](./moose_roast-smoker.md) | ⚠️ 1 source (US pellet-smoker record), 2026-12-14 — short leaf |
+| Smoker | [moose_roast-smoker.md](./moose_roast-smoker.md) | ✅ 5 sources (US ×3, Canadian, Swedish), 2026-12-14 — pit 90–275 °F, pull 52–65.5 °C |
 
 ## Improvement potential
 
-**1879** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+**1567** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
-The rows it counts: 128 cut file, 296 leaves (braise, oven roast and slow cooker finished at 96 each; smoker unfinished at
-8), 416 records (4, 4, 4 and 1 per leaf at 32 each), 224 culinary groups (three in the braise leaf, two in the oven roast
-leaf, one in the slow cooker leaf, one in the smoker leaf), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the
-profile reasons from a 58 °C rose centre to the 70 °C the Norwegian sources call fully cooked), and 320 leaf certificate rows
-(96 for each of the three finished leaves, 32 for the smoker leaf).
+The rows it counts: 128 cut file, 384 leaves (braise, oven roast, slow cooker and smoker all finished at 96 each), 544
+records (4, 4, 4 and 5 per leaf at 32 each), 256 culinary groups (three in the braise leaf, two in the oven roast leaf, one
+in the slow cooker leaf, two in the smoker leaf — four North American records and one Swedish), 64 cut temperatures, 32 safe
+temperature, 96 cut behaviour (the profile reasons from a 58 °C rose centre to the 70 °C the Norwegian sources call fully
+cooked), and 384 leaf certificate rows (96 for each of the four leaves).
 
 ### Data state and gaps
 
@@ -107,14 +107,15 @@ profile reasons from a 58 °C rose centre to the 70 °C the Norwegian sources ca
 | `group_A_absent` | searched-negative | Japanese *shika*, Chinese and Korean cuisines have no moose; *Alces alces* is not eaten in the region | — | none exists |
 | `group_C_absent` | searched-negative | no moose tradition in African, Levantine, Persian or Turkish cooking | — | none exists |
 | `slow_cooker_written` | **closed 2026-12-14** | girlheartfood.com (high 5–6 h / low 8–10 h), venisonfordinner.com, huntingmagazine.net (195–205 °F inside) and allrecipes.com | — | done: leaf written with four records |
-| `stub_leaf:smoker` | open | one fetched record now (bbqhero.com: 275 °F pit, 135 °F pull); three more needed for a finished leaf | M | 3 smoked-moose records |
+| `stub_leaf:smoker` | **closed 2026-12-14** | five fetched records: bbqhero.com (275 °F, 135 °F pull), thegart.com (200 °F, 150 °F pull), rabiaahsan.com (230–250 °F, 140 → 145 °F), bowhunter.com (275 °F, 125 → 135 °F) and karnivor.se (90–110 °C, 58 °C pull) | — | done: leaf rewritten |
 | `recommended_doneness` | recorded | the cut's default is `medium_rare` 54 °C, but **no fetched source pulls below 58 °C** | S | decide whether to move the default to 60–62 °C |
 | `well_done_band` | open | Norwegian and German sources name 68–70 °C as fully cooked; the cut file has no `well_done` band for this cut (added 2026-10-27 alongside these leaves) | — | engine can now express what the sources do |
 
 ### Improvement priorities
 
-1. **Short leaf** · `smoker` — one record (bbqhero.com) where four are the floor; the leaf now has a profile and a pit
-   temperature, and three more written sources would finish it.
+1. **Smoker spread** · the leaf now has five records and two styles: the North American pages smoke at 200–275 °F and pull
+   at 52–65.5 °C, mostly relying on a foil carryover, while the Swedish record runs 90–110 °C and pulls at 58 °C with no
+   foil at all. Nothing settles which of 52 °C and 65.5 °C is the right medium-rare for this cut.
 2. **Unresolved doneness** · the slow cooker leaf now carries the highest figures on the cut (195–205 °F inside, i.e.
    91–96 °C), against 58–70 °C on the oven-roast leaf. Both are recorded; the cut's `medium_rare` default still has no
    fetched source that pulls below 58 °C.

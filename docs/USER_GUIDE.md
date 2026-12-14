@@ -740,7 +740,18 @@ Moose roast gained the slow-cooker page it owed — four Canadian and US records
 collagen range — and its smoker placeholder became a real page with one record: 275 °F pit, 135 °F pull. Ostrich steak was
 the weakest of the five: four fetched pages replaced citations that could not be checked, the German oven-finished steak
 moved to its own page, and a sous vide page was added at 55 °C. The readings are goat shoulder 1487, kangaroo steak 2167,
-minced moose 1695, moose roast 1879 and ostrich steak 2095. Five of the new pages carry one source each and say so.
+minced moose 1695, moose roast 1879 and ostrich steak 2095. Five of the new pages carried one source each.
+
+0.11.0.27 filled four of those five pages. The goat grill page now has four records — a Big Green Egg pomegranate raan
+cooked indirect at 130–150 °C, a UK barbecue-magazine shoulder wrapped at 75 °C, and a German 130 °C shoulder — and only
+one of the four publishes an internal figure, 155 °F. The goat sous vide page has four, and they split into two bands:
+57 °C and 61 °C for a shoulder you slice, 82 °C and 83 °C for one that shreds. The kangaroo sous vide page went from three
+records to six and now spans 48–63 °C, with TAFE NSW at 54 °C and a restaurant at 60 °C; the UK cook who tried 63 °C called
+that overdone. The moose smoker page has five records and no longer needs its short-leaf notice: four North American roasts
+at 200–275 °F, pulling between 125 °F and 150 °F, and one Swedish roast smoked at 90–110 °C, pulled at 58 °C and rested
+without foil. The ostrich sous vide page has four, from 52 °C to 59 °C. The four cuts were re-rated: goat shoulder 1023,
+kangaroo steak 1983, moose roast 1567, ostrich steak 1847. One fetched record was rejected on the way: a US butcher sets
+kangaroo sous vide to 105 °F, below body temperature, and the page records it rather than counting it.
 68 cut files still carry no research rating.
 
 

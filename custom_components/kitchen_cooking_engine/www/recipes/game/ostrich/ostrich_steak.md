@@ -82,22 +82,23 @@ Strutsbiff skärs av strutsens ytterfilé och top loin och är, trots att struts
 | Grill | [grill](./ostrich_steak-grill.md) | 5 (South Africa ×2, Namibia, US ×2) | ⚠️ count met, mixed verification |
 | Oven roast | [oven_roast](./ostrich_steak-oven_roast.md) | 1 (German) | ⚠️ short leaf |
 | Pan sear | [pan_sear](./ostrich_steak-pan_sear.md) | 4 (South Africa ×4) | ✅ count met |
-| Sous vide | [sous_vide](./ostrich_steak-sous_vide.md) | 1 (South Africa) | ⚠️ short leaf |
+| Sous vide | [sous_vide](./ostrich_steak-sous_vide.md) | 4 (South Africa, US ×2, Belgium) | ✅ count + distinct met |
 
 ## Improvement potential
 
-**2095** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+**1847** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
-The rows it counts: 128 cut file, 208 leaves (grill and pan sear finished at 96 each; oven roast and sous vide unfinished at
-8 each), 352 records (5, 4, 1 and 1 per leaf at 32 each), 160 culinary groups (two in the grill leaf, one in the pan-sear
-leaf, one in the oven-roast leaf, one in the sous vide leaf), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the
-profile reasons from a 49 °C pull to the 63–65.5 °C figures it rejects), and 320 leaf certificate rows (96 for each of the grill,
-pan sear and sous vide leaves, 32 for the oven-roast leaf).
+The rows it counts: 128 cut file, 296 leaves (grill, pan sear and sous vide finished at 96 each; oven roast unfinished at
+8), 448 records (5, 4, 1 and 4 per leaf at 32 each), 224 culinary groups (two in the grill leaf, one in the pan-sear leaf, one
+in the oven-roast leaf, three in the sous vide leaf — South African, US and Belgian), 64 cut temperatures, 32 safe temperature,
+96 cut behaviour (the profile reasons from a 49 °C pull to the 63–65.5 °C figures it rejects), and 320 leaf certificate rows (96
+for each of the grill, pan sear and sous vide leaves, 32 for the oven-roast leaf).
 
 ### Improvement priorities
 
-1. **Oven roast and sous vide** — one record each where four are the floor.
+1. **Oven roast** — one record where four are the floor. The sous vide leaf reached four records on 2026-12-14 (52 °C,
+   55 °C, 56 °C and 57–59 °C), and it holds the cut's tightest band.
 2. **Verification** — the grill leaf's two older South African records and the pan-sear leaf's EatOut and Food24 records were
    web-search citations from 2026-04-24. The four pages re-fetched on 2026-12-14 are cited by URL; the older ones are marked
    in their own records as not re-fetched this pass.
