@@ -171,3 +171,7 @@ Varmrökt laxfilé är ett av de mest utövade användningarna av den kompakta b
 | Minmadopskrift.dk | DK | Røgeovn | 60–70 °C | n/a (time-based) |
 
 **Consensus pull range**: **63 °C / 145 °F** (USDA minimum for fish, fully opaque, large flakes). Swedish style optionally pulled at **50–57 °C** for a softer, moister varmrökt texture. Hot smoking is a full-doneness method — no medium-rare option in the smoker cooking path.
+
+## What makes this method special
+
+Hot smoking a salmon fillet is the Scandinavian and Finnish table-top smoke: a lidded box with sawdust in the base and the fillet on a rack above it, set over a hob burner or a campfire. The box is the tradition — the Swedish **röklåda** and **ABU-röken**, the Finnish **savustuslaatikko** and **savustuspönttö**, the Danish **røgekasse**, and the same idea sold as the Camerons Stovetop Smoker in North America. Sweden smokes over alder with juniper and bay in the cure; Finland adds birch leaves and a sugar cube to the chips; North America uses alder or oak. Because the box is small, the cook holds the chamber with the burner rather than an oven setting, and the fillet is finished by time plus a probe in its thickest part. Two donenesses live inside the one method: the soft *varmrökt* fillet, pink and yielding at the centre, and the fully set fillet that flakes — the records disagree about which one "smoked salmon" means, not about how the box works. The foil-in-pan record is the same method with kitchen foil standing in for the box.
