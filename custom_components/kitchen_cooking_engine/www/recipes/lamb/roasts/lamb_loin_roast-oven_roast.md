@@ -124,12 +124,38 @@ Ytterfilén är mager och finkornig, och ugnen ska bara avsluta det pannan börj
 
 ---
 
+---
+
+### 4. Boneless Lamb Loin en Persillade (inspired by D'Artagnan)
+**Inspired by**: D'Artagnan, "Boneless Lamb Loin Roast Recipe"; https://www.dartagnan.com/lamb-loin-with-fresh-parley-recipe.html (fetched 2026-12-14).
+**Cuisine**: French — **Culinary Group B** (a traditional French *persillade* preparation published by a US purveyor). **Serves**: 2
+
+**Ingredients**
+- ⅓ cup packed fresh flat-leaf parsley, chopped
+- 3 tbsp extra-virgin olive oil
+- 2 garlic cloves, finely chopped
+- ¾ tsp lemon zest
+- ¼ tsp salt
+- 1 boneless lamb loin
+- ½ tsp fresh lemon juice
+
+**Method**
+1. Pulse 2 tbsp parsley, the oil, ½ tsp of the garlic, the lemon zest and ¼ tsp salt to a smooth sauce; chill.
+2. Preheat the oven to **425 °F (218 °C)**.
+3. Mix the remaining parsley, garlic and zest; season the loin, rub the herb mixture all over and place on a rack in a baking dish.
+4. Roast **15 to 20 minutes**, until the lamb reaches medium-rare, **135 °F (57 °C)** on an instant-read thermometer.
+5. Rest at least 5 minutes, slice ½ inch thick, and serve with the warmed parsley sauce and lemon juice.
+
+**What the source publishes about temperature**: **135 °F (57 °C)**, explicit, with a 5-minute rest.
+
+---
+
 ## Coverage gaps
 
 | Culinary Group | Coverage | Source |
 |----------------|----------|--------|
 | Group A (East/South/SE Asian) | ❌ Not found | Whole boneless loin roast is not a standard preparation in these traditions |
-| Group B (North American/European/Australasian) | ✓ | Great British Chefs (British) + Gourmet Traveller (Australian) |
+| Group B (North American/European/Australasian) | ✓ | Great British Chefs (British) + Gourmet Traveller (Australian) + D'Artagnan (French *persillade*) |
 | Group C (African/Caribbean/Arabic/Levant/Persian) | ❌ Not found | Loin is usually cut to chops in Middle Eastern / North African traditions |
 | Group D (Scandinavian/Baltic/Slavic/Caucasus) | ✓ | ICA.se (Swedish) |
 
@@ -142,7 +168,8 @@ Ytterfilén är mager och finkornig, och ugnen ska bara avsluta det pannan börj
 | Paul Heathcote / GBC (British) | 150–160°C | ~54–57°C (inferred from "pink") | Medium-rare |
 | Gourmet Traveller (Australian) | 200°C | **54–58°C** (explicit) | Medium-rare |
 | ICA.se (Swedish) | 150°C | **63°C** (explicit) | Medium |
+| D'Artagnan (French) | 425 °F / 218 °C | **135 °F / 57 °C** (explicit) | Medium-rare |
 
-**Consensus**: British and Australian sources target medium-rare at **54–58°C** (130–136°F). Swedish source targets medium at **63°C** (145°F, USDA safe). The frontmatter values (medium-rare target 54°C, medium target 60°C, medium-well 66°C) are consistent with the verified range.
+**Consensus**: the British, Australian and French sources target medium-rare and sit inside **54–58 °C** (130–136 °F); the Swedish record targets medium at **63 °C** (145 °F, USDA safe). The frontmatter values (medium-rare target 54 °C, medium target 60 °C, medium-well 66 °C) are consistent with the verified range.
 
-**coding_data.py note**: `recommended_doneness: medium_rare` with `target_c: 54` is supported by Gourmet Traveller's explicit 54–58°C and Heathcote's "pink" descriptor. Swedish preference is medium (63°C). Range is verified.
+**coding_data.py note**: `recommended_doneness: medium_rare` with `target_c: 54` is supported by Gourmet Traveller's explicit 54–58 °C, D'Artagnan's 57 °C and Heathcote's "pink" descriptor. Swedish preference is medium (63 °C). Range is verified.

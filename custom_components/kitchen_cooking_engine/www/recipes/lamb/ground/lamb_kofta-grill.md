@@ -22,7 +22,7 @@ cut_type: Ground
 
 ## Cut profile
 
-Grilling is the only traditional method for kofta — it is a strictly fire-based preparation across all the traditions that created it. High, direct heat (charcoal preferred; gas acceptable) chars the exterior in 3–4 minutes per side, rendering the fat and creating the distinctive smoky-char crust that defines kofta's flavour. The fat renders so quickly on the grill that the kofta self-bastes continuously.
+Grilling is the oldest and most widespread method for kofta — a fire-based preparation in every tradition that created it — but it is not the only one: the oven and the pan have their own forms (fırında köfte, beyti, seekh kebab baked on a tray, shallow-fried köfte), written in sibling leaves. High, direct heat (charcoal preferred; gas acceptable) chars the exterior in 3–4 minutes per side, rendering the fat and creating the distinctive smoky-char crust that defines kofta's flavour. The fat renders so quickly on the grill that the kofta self-bastes continuously.
 
 The skewer placement means the MEATER probe must be inserted lengthwise through one end of the kofta, through the skewer channel, into the centre. Alternatively, probe the thickest kofta without the skewer in place before serving. Target: 71 °C (160 °F). Carryover: 3–4 °C. Pull at 66–67 °C to rest to 71 °C.
 
@@ -115,8 +115,77 @@ Koftan på grillen sitter på platta spett eller formas till avlånga biffar, oc
 
 ---
 
+---
+
+### 4. Люля-кебаб из баранины с чесноком (Lyulya kebab with garlic) (inspired by Gastronom.ru)
+**Inspired by**: Gastronom.ru, "Люля-кебаб из баранины с чесноком"; https://www.gastronom.ru/recipe/5195/lyulya-kebab-iz-baraniny (fetched 2026-12-14; the page's source line reads "Гастрономъ (73) 2008").
+**Tradition**: Russian / Caucasian — **Culinary Group D**. Lyulya kebab is the Caucasus member of the kofta family.
+**Serves**: 4 · **Cook**: 1 h 30 min (including chilling)
+
+**Ingredients**
+- 500 g lamb, ideally from the leg
+- 50 g tail fat
+- 250 g onion
+- 4 garlic cloves
+- Juice of half a small lemon
+- A large pinch of cumin (zira), a large pinch of coriander seed
+- 4–5 sprigs coriander
+- Salt, red chilli, 1 tsp red wine vinegar
+
+**Method**
+1. Clean the lamb of sinew and fat and chop the meat and tail fat very finely with a knife. Blend the onion with the coriander and garlic.
+2. Mix, season, add the lemon juice and vinegar, and chill for at least 30 minutes, ideally an hour.
+3. Beat the mixture against a board for about 10 minutes until it no longer splits, then shape onto skewers as thick sausage shapes, pinched tight with no cracks.
+4. Cook on a very hot mangal (**5 minutes, then turn and cook 4 minutes more**). The page's tip insists the skewers, not a grate, be used so the kebab does not stick.
+
+**What the source publishes about temperature**: none. Times on a hot mangal only.
+
+---
+
+### 5. Authentic taverna bifteki (Greek grilled patties) (inspired by Argiro Barbarigou)
+**Inspired by**: Argiro Barbarigou, Argiro.gr, "Authentic taverna bifteki (Greek grilled patties)"; https://www.argiro.gr/en/recipe/authentic-taverna-bifteki-greek-grilled-patties (fetched 2026-12-14; published 13 Apr 2017).
+**Tradition**: Greek — **Culinary Group B**. A mixed-mince taverna patty; the lamb is a quarter of the mix.
+**Serves**: about 10 large patties
+
+**Ingredients**
+- 500 g beef mince, 250 g lamb mince, 250 g pork mince
+- 4 tbsp olive oil, 1 tbsp vinegar
+- 2 onions, grated; 1 medium tomato, grated; 1 garlic clove, mashed
+- 1 tbsp sumac, 1 tbsp dried oregano, 2 tbsp parsley
+- 2 tbsp yoghurt, 1 cup breadcrumbs
+- Salt, freshly ground pepper
+
+**Method**
+1. Have the butcher run all three minces through the grinder once; grate the onion, tomato and garlic over the meat so the juices are kept.
+2. Add the vinegar, oil, herbs, yoghurt, sumac and seasoning and knead well until the mince turns pale; work in the breadcrumbs gradually. Chill at least 30 minutes.
+3. Wait until the coals turn grey, oil the grill, and shape 10 large patties.
+4. Grill over the coals or on a gas barbecue **5–7 minutes per side**, turning every 1½–2 minutes with a spatula, without pressing them down.
+
+**What the source publishes about temperature**: none. It gives a fire, a turn interval and a time per side.
+
+---
+
+## Coverage
+
+| Culinary Group | Records | Sources |
+|----------------|---------|---------|
+| A (South/East/SE Asian) | 1 | IndianHealthyRecipes (seekh kebab) |
+| B (North American / European / Australasian) | 1 | Argiro Barbarigou (Greek bifteki) |
+| C (African / Caribbean / Arabic / Levant / Persian / Turkish) | 2 | TurkishFoodTravel (köfte), Nefisyemektarifleri (Adana kebabı) |
+| D (Scandinavian / Baltic / Slavic / Caucasus / Inuit) | 1 | Gastronom.ru (Russian/Caucasian lyulya kebab) |
+
+All four groups are represented (the first three records were Groups A and C; the two added records supply B and D).
+
 ## Temperature summary
+
+| Source | Fire | Time | Figure published |
+|--------|------|------|------------------|
+| TurkishFoodTravel (Turkish) | hot charcoal or gas | 4–5 min per side | verify 74 °C (165 °F) |
+| Nefisyemektarifleri (Turkish) | hot charcoal | 4–6 min per side | verify 74 °C (165 °F) |
+| IndianHealthyRecipes (Indian) | grill or tandoor/oven 220 °C | 4 min per side on grill; 12–15 min in oven | verify 74 °C (165 °F) |
+| Gastronom.ru (Russian) | very hot mangal | 5 min + 4 min | none |
+| Argiro Barbarigou (Greek) | grey coals or gas barbecue | 5–7 min per side, turn every 1.5–2 min | none |
 
 | Standard | Required temp | Notes |
 |----------|---------------|-------|
-| Ground meat safety | 74 °C (165 °F) | All kofta/köfte traditions |
+| Ground meat safety | 71 °C (160 °F) | USDA figure for ground lamb; the three original records verify 74 °C (165 °F) |

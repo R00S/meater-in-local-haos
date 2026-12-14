@@ -103,8 +103,79 @@ Lammburgaren på grillen ska hanteras varsamt: formen den får när du lägger d
 
 ---
 
+---
+
+### 4. Lammburgare med grillade äpplen och getost (inspired by Land)
+**Inspired by**: Caroline Hofberg, Land, "Lammburgare med grillade äpplen och getost"; https://www.land.se/recept/a/lammburgare-med-grillade-applen-och-getost (fetched 2026-12-14; published 27 Sep 2018).
+**Tradition**: Swedish — **Culinary Group D**.
+**Serves**: 4
+
+**Ingredients**
+- 600 g lammfärs
+- 2 tbsp chopped fresh rosemary
+- 1 garlic clove, pressed
+- 1 egg
+- 2–3 krm salt, 1 krm freshly ground pepper
+- Getoströra: 100 g goat cheese, 1.5 dl Turkish yoghurt, ½–1 chilli, grated zest of ½ lemon, ½ dl chopped parsley
+- To serve: grilled apple wedges, grilled country bread, salad, spring onion, black olives
+
+**Method**
+1. Mix the mince with the rosemary, garlic, egg, salt and pepper. Form four burgers.
+2. **Grilla burgarna över glöd, cirka 3 minuter på varje sida** — grill the burgers over embers, about 3 minutes on each side. Grill the apple wedges and the bread alongside.
+3. Serve on the grilled bread with the goat-cheese cream, apple and salad.
+
+**What the source publishes about temperature**: none. It gives a heat source and a time per side only.
+
+---
+
+### 5. Spicy Indian Lamb Burgers (inspired by Sinfully Spicy)
+**Inspired by**: Tanvi Srivastava, Sinfully Spicy, "Spicy Indian Lamb Burgers"; https://sinfullyspicy.com/spiced-lamb-burgers-with-garlic-mint-yogurt (fetched 2026-12-14; published 24 Mar 2014, updated 2 July 2024).
+**Tradition**: Indian — **Culinary Group A**.
+**Serves**: 6
+
+**Ingredients**
+- 1 lb ground lamb (85/15)
+- 4 garlic cloves, minced; 1 tsp ginger, minced
+- 2–3 Indian green chillies, finely chopped
+- 10 fresh mint leaves, finely chopped; 2 tbsp cilantro
+- ½ tsp black pepper, ½ tsp coriander powder, ⅛ tsp ground cinnamon, ¼ tsp cumin powder, ½ tsp garam masala, 1 tsp salt
+- Yogurt sauce: ½ cup Greek yoghurt, ¼ cup mayonnaise, 1 garlic clove, ¼ tsp sugar, 2 tbsp mint, ½ tbsp lemon juice
+- 6 brioche buns, lettuce, onion, tomato, cheese slices
+
+**Method**
+1. Mix the mince with the aromatics and ground spices; divide into six portions and flatten into patties, slightly thicker at the edges than in the centre.
+2. Heat a **cast-iron grill pan or iron pan on high heat**, brush with a teaspoon of oil, and lay the patties down.
+3. Cook **3–4 minutes per side** until well browned. The note adds that "these burgers grill beautifully, you can use your outdoor grill to cook these".
+4. Build the burgers with the yogurt sauce, onion, tomato and cheese.
+
+**What the source publishes about temperature**: none. Its doneness guidance is "we like our burgers cooked through and the times are noted for that", with an instruction to shorten the time for a pink centre.
+
+---
+
+## Coverage
+
+| Culinary Group | Records | Sources |
+|----------------|---------|---------|
+| A (South/East/SE Asian) | 1 | Sinfully Spicy (Indian) |
+| B (North American / European / Australasian) | 2 | BBC Good Food (British), RecipeTinEats (Australian) |
+| C (African / Caribbean / Arabic / Levant / Persian / Turkish) | 1 | Africanbites (North African) |
+| D (Scandinavian / Baltic / Slavic / Caucasus / Inuit) | 1 | Land (Swedish) |
+
+All four groups are represented. Numeric records: 2 of 5, both pull 72–74 °C (162–165 °F) and finish 74–76 °C (165–169 °F) — those are the three original records' figures; the two added records publish no temperature.
+
 ## Temperature summary
+
+| Source | Heat | Time | Figure published |
+|--------|------|------|------------------|
+| BBC Good Food (British) | medium-high grill | 5–6 min per side | pull 72–74 °C (162–165 °F), final 74–76 °C |
+| Africanbites (North African) | medium-high grill | 5–6 min per side | pull 72–74 °C (162–165 °F), final 74–76 °C |
+| RecipeTinEats (Australian) | hot grill | 5 min per side | pull 72–74 °C (162–165 °F), final 74–76 °C |
+| Land (Swedish) | grill over embers | about 3 min per side | none |
+| Sinfully Spicy (Indian) | cast-iron grill pan, high | 3–4 min per side | none |
 
 | Standard | Required temp |
 |----------|---------------|
-| Safe ground meat | 74 °C (165 °F) |
+| USDA safe ground meat | 71 °C (160 °F) |
+| Livsmedelsverket köttfärs | 70 °C |
+
+The three original records pull at 72–74 °C and rest to 74–76 °C, which is above the 71 °C USDA figure and the 70 °C Swedish one; they are recorded as the sources state them and not adjusted.

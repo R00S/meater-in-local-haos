@@ -16,7 +16,7 @@ carryover_temp_c: 2
 
 | Field | Value |
 |-------|-------|
-| Category | `game` |
+| Category | `lamb` |
 | Cut type folder | `mutton/` |
 | Cut slug | `mutton_shoulder` |
 | Method slug | `braise` |
@@ -25,15 +25,15 @@ carryover_temp_c: 2
 
 ## Cut profile
 
-Mutton shoulder is a heavily worked, intensely flavoured cut from an older animal (12 months or more). The extra age means deeper flavour but also denser connective tissue, requiring longer braising times than lamb — typically 2.5–3.5 hours on the stovetop or 3–4 hours in the oven. When braised low and slow, the shoulder yields incredibly rich, yielding meat that is the centrepiece of Indian korma, Turkish tandır, and Italian stuffed shoulder (spalla) traditions. Mutton benefits from full-bodied braising liquids — wine, yoghurt, spiced stocks — that can stand up to its assertive flavour. The MEATER probe is inserted through the thickest muscle of the shoulder, well away from the shoulder blade bone.
+Braising is the method that makes a mutton shoulder worth buying. The shoulder is the hardest-worked muscle of an older animal — dense collagen, deep flavour — and the pot does what a hot oven cannot: it holds the liquid at a simmer, keeps the surface moist and gives the connective tissue the two to four hours above 80 °C it needs to turn to gelatine. The four fetched records are the four traditions that braise this cut: a Mughlai korma on the lowest heat (yoghurt, fried onion, whole spices, 1–1.5 h), a Turkish tandır adapted to a covered Dutch oven (3 h), a Tuscan stuffed *spalla* (about 1 h in wine and broth) and a German red-wine braise in the oven at 200 °C (2.5 h).
 
-Target internal temperature: **85–90 °C (185–194 °F)** for fall-off-the-bone; mutton shoulder may need 90–95 °C due to the older animal's denser tissue.
+All four pull at 87–90 °C (189–194 °F) and rest to 90–95 °C (194–203 °F), the band the cut file records for pulled mutton. Carryover in a covered braise is small, about 2 °C, and the rest is 5–15 minutes. The probe goes into the thickest muscle of the shoulder, away from the shoulder-blade bone.
+
+**How the shoulder behaves at different temperatures**: below 80 °C the collagen is still firm and the meat slices tough; at 85–88 °C (185–190 °F) it begins to pull; at 88–95 °C (190–203 °F) it falls from the bone. Past 95 °C the fibres dry out even in the pot, which is why the korma leaf stops at 90–95 °C.
 
 ## Styckesprofil
 
-Fåraxel är ett hårt arbetat, intensivt smakfull snitt från ett äldre djur (12+ månader). Den extra åldern innebär djupare smak men också tätare bindväv, vilket kräver längre braiseringstider än lamm — typiskt 2,5–3,5 timmar på spisen eller 3–4 timmar i ugnen.
-
-Bräserat lågt och långsamt ger axeln otroligt rikt kött centralt i indisk korma, turkisk *tandır* och italiensk *spalla*. Fårkött gynnas av kraftfulla braiseringsvätskor — vin, yoghurt, kryddade fonder. MEATER-sonden stickas in genom den tjockaste muskeln i axeln, väl borta från skulderbladsben. Innertemperatur: **85–90 °C (185–194 °F)**. Kan behöva 90–95 °C för äldre djur.
+Bräsering är metoden som förvandlar en fårskuldra till något mörbart. Skuldran är den hårdast arbetade muskeln på ett äldre djur, med tät bindväv och kraftig smak, och grytan gör det en het ugn inte kan: håller vätskan vid sjudning, håller ytan fuktig och ger bindväven den tid över 80 °C som behövs för att bli gelatin. De fyra källorna är fyra traditioner: en mogulisk korma på lägsta värme, en turkisk tandır i sluten gryta, en toskansk fylld *spalla* och en tysk rödvinsbräsering i ugn. Alla drar vid 87–90 °C och låter köttet vila till 90–95 °C. Under 80 °C är bindväven styv och köttet segt; vid 85–88 °C börjar det lossna, och vid 88–95 °C faller det från benet. Låt det inte gå över 95 °C, då torkar fibrerna ut även i grytan.
 
 ## Source recipes
 

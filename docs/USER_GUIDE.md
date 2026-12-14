@@ -775,6 +775,18 @@ wild-shot meat. Lamb chops gained a 500 °F grilling record and two pan-frying r
 as it stands. The five cuts were re-rated: venison roast 1951, venison steak 1759, wild boar chop 2239, lamb chops 2175,
 lamb cutlet 2143.
 58 cut files still carry no research rating.
+0.11.0.30 rated five more lamb cuts and wrote six new recipe pages. Lamb burger gained a pan-frying page with five records
+from all four group regions — an Anglo-Indian spiced burger, two North American pages, a Turkish pan and a Swedish ICA pan —
+and its grilling page gained a Swedish charcoal record and an Indian grill-pan record. Two of the ten records publish 160 °F;
+the others give a time only. Kofta gained an oven page with four records, two Indian seekh kebabs and two Turkish tray bakes,
+where Nik Sharma prints 160 °F / 70 °C; its grilling page gained a Russian lyulya kebab and a Greek bifteki patty, and a
+pan-frying stub was opened on one Turkish shallow-fried köfte. Mutton leg's oven page was rewritten to describe what the oven
+does to the joint instead of repeating the cut, gained two Middle Eastern and Turkish records including Amira's Pantry's
+135–170 °F doneness table, and has a pressure-cooker stub. Mutton shoulder's braising page was rewritten to the pot, and a
+pressure-cooker stub was opened on two Indian mutton-curry leads. Lamb loin roast gained a fourth record, D'Artagnan's
+French persillade at 425 °F pulled at 135 °F. The five cuts were re-rated: lamb burger 2143, kofta 2231, mutton leg 2551,
+mutton shoulder 1815, lamb loin roast 2655.
+53 cut files still carry no research rating.
 
 
 #### Example
