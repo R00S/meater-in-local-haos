@@ -10,7 +10,7 @@ cut_type: Squash
 # Zucchini × Air Fryer — Recipe Temperature Research
 
 ## Cut profile
-Zucchini (*Cucurbita pepo* var. *cylindrica*) cut into 1–2 cm rounds, half-moons or spears air-fried at 190–200 °C for 8–12 minutes produces golden, slightly crisp exteriors with tender centres. Because zucchini is mostly water, the air fryer's forced hot air quickly drives off surface moisture to give browning that is difficult to achieve in an oven. Pull temperature: 82–85 °C (180–185 °F) at the thickest piece — at this temperature the flesh is fully tender while still holding its shape. MEATER probe inserted lengthwise into the thickest spear or along the flat face of the largest round.
+Air-frying zucchini cooks batons, rounds or half-moons in 8–12 minutes at 190–200 °C. The moving hot air drives surface moisture off quickly, so the outside browns and crisps while the centre stays tender. Pieces must be in one layer with room between them; crowding steams the squash. The sources judge by golden colour and tenderness; the cut's probe target is 82–85 °C in the thickest piece, with the probe inserted lengthwise or along the flat face.
 
 ## Styckesprofil
 

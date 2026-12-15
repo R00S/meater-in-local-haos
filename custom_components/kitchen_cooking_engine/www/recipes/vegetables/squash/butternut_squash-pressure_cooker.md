@@ -10,7 +10,7 @@ cut_type: Squash
 # Butternut Squash × Pressure Cooker — Recipe Temperature Research
 
 ## Cut profile
-Butternut squash (*Cucurbita moschata*) in a pressure cooker cooks in 8–12 minutes at high pressure (cubed), producing very soft, fully cooked flesh suitable for soups and purées. Pull temperature (measured via MEATER before sealing, or in the depressurised pot): 95–98 °C (203–208 °F). MEATER probe into the thickest cube before closing the lid.
+Pressure-cooking butternut squash uses sealed steam heat to soften the dense flesh in 8–12 minutes at high pressure, far faster than roasting. The squash is peeled, seeded and cubed or cut into chunks so the heat reaches the centre evenly. It turns very soft and is best for soups, purées, dal and mash rather than for crisp edges. The sources use pressure time and natural release; the cut's probe target is 95–98 °C in the thickest cube, checked before sealing or after release.
 
 ## Styckesprofil
 

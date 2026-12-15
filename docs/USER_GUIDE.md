@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.11.0.37 · Home Assistant 2024.1.0+
+> **Version:** 0.11.0.38 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -795,7 +795,8 @@ mutton shoulder 1815, lamb loin roast 2655.
 0.11.0.35 rated five more poultry cuts. Duck leg confit's oven-confit leaf was rebuilt on five fetched records and its derived pull temperatures were removed. Whole goose gained Chinese-American and Russian records and lost a duplicated paragraph. Goose breast lost two fabricated records per leaf and gained three real oven and two real pan-sear records, but both leaves remain short. Goose leg's two leaves were rebuilt on real goose-leg recipes, and goose thigh's eight existing records were rated with corrected group labels. The five cuts were re-rated: duck leg confit 2662, whole goose 2598, goose breast 2566, goose leg 2382, goose thigh 2230.
 0.11.0.36 rated three more poultry cuts, ham and pork tongue. Turkey leg's smoker page was rebuilt on three fetched records and remains one short. Turkey burger gained an Indian masala air-fryer record and a method-specific grill profile. Ground chicken gained a Chinese braise and a US pan-fried patty. Ham was rated on its three full leaves. Pork tongue gained a Mexican slow-cooker record and a method-specific braise profile. The five cuts were re-rated: turkey leg 2286, turkey burger 1926, ground chicken 2198, ham 1855, pork tongue 2559.
 0.11.0.37 rated pork shoulder, baby back ribs, spare ribs, pork belly and corn on the cob. Pork shoulder and baby back ribs gained extra sources; spare ribs gained the missing grill leaf and a rebuilt smoker leaf; pork belly gained sources for four short leaves; corn gained six real air-fryer records and a fetched oven record. Readings: pork shoulder 1695, baby back ribs 1375, spare ribs 1951, pork belly −353, corn on the cob 1178.
-23 cut files still carry no research rating.
+0.11.0.38 rated acorn squash, butternut squash, spaghetti squash, zucchini and eggplant. Five copied method profiles were rewritten. Eggplant's air-fryer leaf was rebuilt on six fetched recipes. Readings: acorn squash 2258, butternut squash 1986, spaghetti squash 2322, zucchini 1682, eggplant 970.
+18 cut files still carry no research rating.
 
 
 #### Example

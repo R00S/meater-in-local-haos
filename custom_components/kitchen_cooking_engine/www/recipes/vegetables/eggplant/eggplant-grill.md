@@ -10,7 +10,7 @@ cut_type: Eggplant
 # Eggplant × Grill — Recipe Temperature Research
 
 ## Cut profile
-Eggplant (*Solanum melongena*; UK aubergine) achieves its most dramatic transformation on a live flame or a very hot grill. The outer skin chars to a brittle black shell, the interior softens and collapses, and the flesh takes on a deep, irreplaceable smokiness from the volatiles released as the skin carbonises. Whole-grilled eggplant is the foundational technique for baba ganoush, baingan bharta, and countless other mashed or puréed dips across South Asian, Middle Eastern, East Asian, and Mediterranean traditions. Halved and grilled (dengaku-style), the cut face browns via Maillard reactions while the flesh steams from the inside. A MEATER probe inserted through the side into the thickest part of the flesh monitors the transition from dense and opaque (~60 °C) to fully collapsed and silky (~90–95 °C for whole; 82–88 °C for halved). Carryover is minimal once the flesh is at this level of softness.
+Grilling eggplant over live flame or a very hot grate chars the skin and collapses the flesh, giving a smoky flavour that no oven can copy. Whole eggplant is grilled until the skin blackens and the interior is silk-soft, then mashed for dips such as baba ganoush and baingan bharta. Halves and thick slices are grilled cut-side down for brown marks and a tender centre. The sources judge by a collapsed, soft flesh and a blackened skin; the cut's probe target spans about 60 °C while still dense to 82–88 °C for halved eggplant and 90–95 °C for whole, with the probe entering through the side.
 
 ## Styckesprofil
 
