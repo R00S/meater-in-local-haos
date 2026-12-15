@@ -94,6 +94,32 @@ Ugnen är där seketo slutar vara en biff och blir en stek: källorna använder 
 7. Slice the meat, plate it, drizzle the tray sauce over it in a thread, and crown it with the fried potato.
 8. The source publishes **no internal temperature**; the endpoint is the one-hour roast and the slicing. House guidance (not the source's): probe the thickest point of the tied roulade — **Pull at 68 °C (154 °F)**; a tied 150 g roulade held 1 hour at 200 °C is far past well done in any case. Final serving temperature: **not stated by the source**.
 
+
+---
+
+### 4. Carnes Camponatura — Receta tradicional de secreto ibérico al horno con patatas (Carnes Camponatura, Spain)
+**Source**: Carnes Campo Natura; https://carnescamponatura.com/recetas-tradicionales/secreto-iberico/ (published 2020-01-30, updated 2026-11-11; fetched 2026-12-15). *Traditional Ibérico secreto roasted on a potato bed with white wine at 180°C and pulled at 63–65°C.*
+
+**Serves**: not stated on the fetched page · **Cook**: 30 min potatoes + 15–20 min secreto
+
+**Temperature guidance (from recipe)**: Oven at 180°C. Roast the potatoes 30 minutes first, then add the secreto and roast 15–20 minutes total, turning halfway and brushing with honey. Remove when the centre reads 63–65°C (145–149°F).
+
+**Ingredients**
+- Secreto ibérico
+- Potatoes
+- 1 glass white wine, plus more for the second phase
+- Olive oil
+- Salt and plenty of black pepper
+- A little honey
+
+**Method**
+1. Peel and cut the potatoes into a roasting tray, season, add a glass of white wine and roast 30 minutes at 180°C.
+2. Add more wine, place the secreto on top, season one side and rub with oil.
+3. Roast 15–20 minutes at 180°C, turning halfway and brushing with honey.
+4. Pull when the centre reads 63–65°C. Rest and serve.
+
+*Final serving temperature: 63–65°C (145–149°F) stated at removal.*
+
 ---
 
 ## Temperature consensus
@@ -103,46 +129,55 @@ Ugnen är där seketo slutar vara en biff och blir en stek: källorna använder 
 | Recetas de ¡Escándalo! (Spain) | Spanish tray roast, beer-deglazed | 180 °C fan, 30 + 20–30 min, turn at midpoint; "golden but not burnt"; cut-check; 5 min rest | Not stated |
 | Recetas con Sazón (Spain) | Spanish tray roast, grill finish | 180 °C, 30 + 20 + 15 min; grill function 5 min to brown | Not stated |
 | Suehiro-ya (Japan) | Japanese stuffed roulade roast | 200 °C, 1 hour; wine deglaze | Not stated |
+| Carnes Camponatura (Spain) | Spanish traditional tray roast, potato bed | 180 °C, potatoes 30 min then secreto 15–20 min, turn and honey halfway; rest | **63–65 °C (145–149 °F)** core at removal (stated) |
 
-Zero of three sources publishes an internal temperature, so **no numerical range exists in
-this leaf** and none is inferred. The observable agreement is total: all three cook 50–60
-minutes at 180–200 °C, all three judge by colour, and all three land the meat well done — this
-is the one method in the cut's corpus where the whole-muscle `well_done` convention is not in
-tension with any source, because no one is aiming for pink. The divergences are structural
-rather than thermal: the Spanish pair varies only in what the tray holds (beer among the
-potatoes versus a glass of water and a grill-function finish), while the Japanese source
-changes the geometry itself — butterflied, stuffed with jamón and vegetables, tied, and
-finished with a white-wine deglaze instead of a beer-enriched roasting liquor. The
-house-guidance 68 °C pulls in all three rows are what would give this method its probe target;
-they are marked as house guidance and are deliberately at the cut's well-done band because
-that is what every source's own timing produces. `recommended_doneness` for this method:
-**`well_done`** — the measured-evidence silence of the corpus is filled here by unanimous
-long-cook timing, which is the strongest well-done support the cut has seen across its leaves.
+One of four sources publishes an internal temperature: Carnes Camponatura's **63–65 °C
+(145–149 °F)** at removal, with the meat turning and brushed with honey halfway. The other
+three are silent and judge by colour, timing or a cut check; all three cook 50–60 minutes
+at 180–200 °C and land the meat well done — the one method in the cut's corpus where the
+whole-muscle `well_done` convention is not in tension with most sources, because no one is
+aiming for pink. Camponatura's probe target introduces the tension: 63–65 °C sits in the
+medium band of the cut's doneness table rather than the well-done 68–77 °C band, and its
+shorter 15–20 minute roast over pre-cooked potatoes is designed to stop there. The
+divergence is structural as well as thermal: the Spanish tray pair varies only in what the
+tray holds (beer among the potatoes versus a glass of water and a grill-function finish),
+the Japanese source changes the geometry itself — butterflied, stuffed with jamón and
+vegetables, tied, and finished with a white-wine deglaze — while Camponatura uses a
+pre-roasted potato bed and honey glaze. **Applied target**: probe the thickest point and
+pull at **63–65 °C** for the shorter Camponatura-style roast; long 50–60 minute roasts at
+180–200 °C without a probe land in the cut's well-done band. `recommended_doneness` for
+this method: **no change proposed** — one measured source pulls at medium, three silent
+long-cook sources land well done; the cut-level `well_done` stands and the probe-led
+shorter roast is recorded as the medium alternative.
 
 ## What makes this method special
 
 Oven roasting is the *secreto*'s holiday form: the same cut that the plancha treats as a
 two-minute steak is given an hour of moving hot air, and the seam fat that flares over charcoal
 here renders slowly down into a tray of potatoes, onions and beer that the Spanish sources
-clearly consider half the point of the dish. The potato bed is the quiet engineering in both
+clearly consider half the point of the dish. The potato bed is the quiet engineering in the
 Spanish sources — it is a roasting rack you can eat, moderating the bottom heat so the thin
-irregular edges of the sheet survive an hour at 180 °C, and it absorbs the rendered oleic fat
-that makes Ibérico secreto worth roasting at all. The two finishing moves show the same
-problem solved twice: Escándalo keeps the tray wet with beer so the meat braises gently in its
-own drippings, Recetas con Sazón fires the grill function for five minutes to put back the
-crispness that wet roasting costs. The Japanese roulade is the outlier that proves the cut's
-range: once butterflied and stuffed, secreto behaves like a fine-dining roast, its fat seams
-basting the jamón-and-mushroom filling from inside the tied roll, and the cook's own tray
+irregular edges of the sheet survive the oven, and it absorbs the rendered oleic fat that
+makes Ibérico secreto worth roasting at all. The finishing moves show the same problem solved
+three ways: Escándalo keeps the tray wet with beer so the meat braises gently in its own
+drippings, Recetas con Sazón fires the grill function for five minutes to put back the
+crispness that wet roasting costs, and Carnes Camponatura pre-roasts the potatoes for 30
+minutes, then gives the secreto only 15–20 minutes on top, turning once and brushing with
+honey, until the centre reads 63–65 °C. The Japanese roulade is the outlier that proves the
+cut's range: once butterflied and stuffed, secreto behaves like a fine-dining roast, its fat
+seams basting the jamón-and-mushroom filling from inside the tied roll, and the cook's own tray
 sauce — white wine boiled down on the roasting sheet — replaces the Spanish potato liquor.
 
 ## Summary
 
-Oven roasting a *secreto* means thicker pieces, a potato bed and an hour at 180–200 °C — a
-Sunday roast from a cut the Spanish usually eat as a two-minute plancha steak. None of the
-three sources probes the meat; all judge it golden and all land it well done, so this is the
-one method where the cut's `well_done` default is confirmed rather than contested. Keep the
-tray wet (beer, water or a wine deglaze) and finish either with a short grill blast for crust
-or with the tray's own sauce. The Japanese stuffed roulade is the cut's most ambitious oven
-form: butterflied, filled with jamón and vegetables, tied and roasted for an hour.
+Oven roasting a *secreto* means thicker pieces, a potato bed and a hot oven — a Sunday
+roast from a cut the Spanish usually eat as a two-minute plancha steak. Three of four
+sources do not probe the meat; they judge it golden and land it well done at 180–200 °C for
+50–60 minutes. The fourth, Carnes Camponatura, roasts the secreto over pre-cooked potatoes
+for only 15–20 minutes at 180 °C and pulls it at 63–65 °C, giving the method a measured
+medium target alongside the long-cook well-done tradition. Keep the tray wet (beer, water
+or a wine deglaze) and finish either with a short grill blast for crust, a honey glaze, or
+the tray's own sauce. The Japanese stuffed roulade is the cut's most ambitious oven form:
+butterflied, filled with jamón and vegetables, tied and roasted for an hour.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Three fetched source recipes from two national/regional traditions (Spain ×2, Japan) — the distinct-tradition gate fails on the recorded Spanish duplication and the count row fails (3 of 4 minimum); each duplication is flagged in-line above and not passed off as a distinct tradition. Temperature evidence: no source states an internal temperature and none is inferred; all three numeric pull lines are marked house guidance. Honest fix (open agent work, not a wall): fetch one to three further oven-roast secreto recipes from outside Spain — Portuguese *assado*, a German or Scandinavian oven preparation, or a second East-Asian treatment would clear both open rows. Uncounted leads kept out of the gate: video-only recipes (YouTube/TikTok "baked or air-fryer pork secreto"), Campo Grande's roasted boneless shoulder and Spanish Pig's roasted *presa* (both different cuts). Culinary Groups covered here: A (Japan), B (Spain). Method discovered and leaf created 2026-10-26.
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Four fetched source recipes clear the 4-source count row. The distinct-tradition row remains open conservatively because three of the four are Spanish (Escándalo, Recetas con Sazón, Carnes Camponatura) plus one Japanese roulade; the Spanish duplication is flagged in-line and not passed off as distinct traditions. Culinary Groups covered: A (Japan), B (Spain). Temperature evidence: one source states a core temperature (63–65 °C, Carnes Camponatura), quoted verbatim; the other three are silent and no temperature is inferred for them. Honest fix (open agent work, not a wall): fetch one or two further oven-roast secreto recipes from outside Spain — Portuguese *assado*, a German or Scandinavian oven preparation, or a second East-Asian treatment would clear the remaining row. Uncounted leads kept out of the gate: video-only recipes (YouTube/TikTok "baked or air-fryer pork secreto"), Campo Grande's roasted boneless shoulder and Spanish Pig's roasted *presa* (both different cuts). Method discovered and leaf created 2026-10-26; widened 2026-12-15.

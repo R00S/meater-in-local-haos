@@ -92,6 +92,31 @@ Kol är där seketo förtjänar sitt rykte: det grova fettet renderas på levand
 6. Slice the secreto thinly and serve with the potatoes and the whole cauliflower.
 7. The source publishes **no internal temperature for the meat** — its endpoint is "the desired doneness" (the only number on the page is the potatoes' 90 °C). House guidance (not the source's): probe the thickest part — **Pull at 60 °C (140 °F)**. Final serving temperature: **not stated by the source**.
 
+
+---
+
+### 4. Brabura — Secreto ibérico extremeño a la brasa en Brabura Ember 800 (Brabura Grills, Spain)
+**Source**: Brabura Grills; https://braburagrills.com/secreto-iberico-a-la-brasa-en-brabura-ember-800 (published 2025-12-07; fetched 2026-12-15). *Extremaduran charcoal-grilled secreto with a pimentón, garlic and white-wine marinade, seared direct then finished over medium indirect heat to 62–65°C.*
+
+**Serves**: 4 · **Marinade**: 1–4 h · **Cook**: 12–16 min · **Rest**: 5–8 min
+
+**Temperature guidance (from recipe)**: Set up two charcoal zones, direct strong heat (about 230–250°C at the grate) and medium indirect heat (about 190–210°C). Sear 3–4 minutes per side over direct heat without moving, then move to indirect heat for 2–3 minutes per side, depending on thickness. If using a thermometer, target 62–65°C (144–149°F) in the centre; it rises a couple of degrees while resting.
+
+**Ingredients**
+- Secreto ibérico
+- Olive oil, pimentón de la Vera, garlic and white wine for the adobo
+- Salt (flaked salt to finish)
+- Potatoes for serving (optional)
+
+**Method**
+1. Coat the secreto with the adobo and refrigerate at least 1 hour (ideally 3–4 hours). Take it out 30 minutes before cooking.
+2. Light oak charcoal until covered with a fine grey ash; bank most coals on one side for strong direct heat and leave the other side for medium indirect heat.
+3. Wipe off excess marinade and sear the pieces 3–4 minutes per side over direct heat; move to indirect if fat flares.
+4. Move to medium/indirect heat and cook 2–3 minutes more per side to 62–65°C in the centre.
+5. Rest 5–8 minutes loosely covered with foil. Slice thinly against the grain and finish with flaked salt and a thin thread of olive oil.
+
+*Final serving temperature: 62–65°C (144–149°F) stated target; rises slightly during rest.*
+
 ---
 
 ## Temperature consensus
@@ -101,30 +126,31 @@ Kol är där seketo förtjänar sitt rykte: det grova fettet renderas på levand
 | Fogo Charcoal (United States) | US direct-heat charcoal | 450 °F, flip every minute, 4–5 min total, 5 min rest | Not stated |
 | Big Green Egg (Italy) | Italian kamado, direct + indirect | 200 °C direct, 3 min + 2–3 min; then reheat 3 min | **65 °C (149 °F)** internal (stated) |
 | Braaimaster (Netherlands, braai technique) | Dutch open-fire, direct then indirect | brief direct sear, finish indirect "to desired doneness" | Not stated (90 °C is the potatoes') |
+| Brabura (Spain) | Extremaduran charcoal, two zones | 230–250 °C direct 3–4 min/side, then 190–210 °C indirect 2–3 min/side; rest 5–8 min | **62–65 °C (144–149 °F)** centre (stated) |
 
-One of three sources publishes a number for the meat, and it is the kamado source's **65 °C
-(149 °F)** core target — a medium-well reading that sits between the medium school in the
-grill leaf (63 °C) and the Spanish well-done convention (70–72 °C). The other two publish
-nothing: the US source's endpoint is a crust cadence (a flip a minute for four to five
-minutes) and the braai source says only "to the desired doneness". No numerical range can
-honestly be derived beyond the single stated 65 °C; the 60 °C house-guidance pulls in sources
-1 and 3 are what would carry the meat to medium, and they are marked as house guidance. The
-divergence that is observable without numbers is the cadence: the US source never lets the
-meat sit on one side longer than sixty seconds, while the Spanish technique reference
-preserved in the pan_sear leaf's corpus gives Iberian pork a general ten minutes per side
-over coals — a completely different philosophy of the same fire. **Tie-break**: a single
-measured source cannot be tied; **Applied target**: the stated 65 °C stands as this method's
-target by default of being the only published value. **Temperature used in the cut file:
-65 °C (between `PORK_MEDIUM` and `PORK_WELL_DONE`, recorded as the kamado source's stated
-core target)**. `recommended_doneness` for this method: **`medium`** — the single measured
-value and both verbal sources' steak-style treatment cluster at medium-to-medium-well; the
-cut-level `well_done` is not proposed for change in this leaf alone.
+Two of four sources publish a number for the meat: the Italian kamado source's **65 °C
+(149 °F)** core target and the Spanish charcoal source's **62–65 °C (144–149 °F)** centre
+target, which rises a couple of degrees during rest. The two readings converge on the
+**62–65 °C** band — medium to medium-well, sitting between the medium school in the grill
+leaf (63 °C) and the Spanish well-done convention (70–72 °C). The US source and the Dutch
+braai source publish nothing: their endpoints are crust cadence and "to desired doneness".
+No wider numerical range can be derived beyond the two stated bands; the 60 °C
+house-guidance pulls in sources 1 and 3 are marked as house guidance. The divergence that
+is observable without numbers is the cadence: the US source never lets the meat sit on one
+side longer than sixty seconds, the Spanish charcoal source sears 3–4 minutes per side
+direct then moves to indirect heat, and the Dutch braai source sears briefly and finishes
+over indirect embers. **Tie-break**: two measured sources agree within 3 °C; **Applied
+target**: 62–65 °C (144–149 °F), with a short rest. **Temperature used in the cut file:
+62–65 °C, recorded as the two charcoal sources' stated core targets**. `recommended_doneness`
+for this method: **`medium`** — the two measured values and the verbal sources' steak-style
+treatment cluster at medium-to-medium-well; the cut-level `well_done` is not proposed for
+change in this leaf alone.
 
 ## What makes this method special
 
 Charcoal adds the one thing plancha and gas cannot: the *secreto*'s own fat returns as smoke.
 The seams of this cut are coarse and abundant, so on live coals the dripping fat is a flavour
-ingredient and a hazard at the same time — which is why all three fetched sources spend more
+ingredient and a hazard at the same time — which is why all four fetched sources spend more
 words on fire management than on the meat itself. The US source's counterintuitive move is the
 flip-every-minute cadence: at 450 °F over direct coals, sixty-second flips build crust
 repeatedly while keeping the thin interior far from the coals' peak intensity, avoiding the
@@ -132,21 +158,24 @@ one-side-charred, centre-dry result a single long sear produces on a 1–2 cm sh
 source instead uses the dome: 200 °C direct for a few minutes, an internal target of 65 °C,
 then — unusually — the meat rests while the rice cooks and goes back on the grill for three
 minutes of reheat before slicing, a two-stage sequence that treats the cut like a component of
-a composed dish. The braai source makes the fat's smoke explicit ("the fat melts and drips
+a composed dish. The Dutch braai source makes the fat's smoke explicit ("the fat melts and drips
 onto the coals, creating intense smoky aroma"), searing briefly over direct embers and moving
 to indirect heat to finish — the fire-side version of the Belgian gas source's indirect finish
-in the grill leaf. The shared lesson across all three: with this cut, the fire is managed for
-the fat, and the meat is judged by crust and rest.
+in the grill leaf. The Spanish Extremaduran source gives the two-zone charcoal method for a
+pimentón-and-wine-marinated secreto: hard direct colour first, then a gentle indirect finish
+to 62–65 °C, with a rest before slicing. The shared lesson across all four: with this cut, the
+fire is managed for the fat, and the meat is judged by crust, zone and a short probe finish.
 
 ## Summary
 
 Charcoal cooking a *secreto* is fire management first and meat cookery second: establish
 flameless coals, render the seam fat deliberately, and keep the thin sheet moving or away
-from the hottest zone. The three fetched sources show three cadences — a flip every minute at
-450 °F, a 200 °C kamado cook to a stated 65 °C core, and a brief direct sear finished over
-indirect embers on an open fire — and only the kamado one publishes a temperature. The
-method's signature is smoke from the cut's own fat, which is why the crust, not a probe
-reading, is what the charcoal sources actually judge. Slice thin against the grain after a
-short rest, and salt late if you salt at all during the cook.
+from the hottest zone. The four fetched sources show four cadences — a flip every minute at
+450 °F, a 200 °C kamado cook to a stated 65 °C core, a brief direct sear finished over
+indirect embers on an open fire, and a Spanish two-zone charcoal sear to 62–65 °C — and two
+of the four publish a temperature, converging on 62–65 °C. The method's signature is smoke
+from the cut's own fat, which is why the crust, not a probe reading alone, is what the
+charcoal sources actually judge. Slice thin against the grain after a short rest, and salt
+late if you salt at all during the cook.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Three fetched source recipes from three distinct traditions (United States, Italy, Netherlands) — the distinct-tradition gate is satisfied on the sources present but the count row fails (3 of 4 minimum). One published internal temperature (65 °C, kamado) is quoted verbatim; the two silent sources' pulls are marked house guidance and no temperature is inferred for them. The Braaimaster source's braai technique is recorded as technique origin in-line rather than stretched into a Group C claim for a modern-European plate; Group C therefore stays unfilled at cut level with the −1 documented there. Honest fix (open agent work, not a wall): fetch one to four further charcoal/brasa secreto recipes — Spanish *a la brasa* food-media recipes, Portuguese *grelhado* over coals, or a South African braai recipe whose plate is actually South African are the plausible homes. Preserved leads not counted: Ibéricos Vázquez's "Cómo asar el secreto ibérico en la barbacoa" (a charcoal-tips article without a recipe — the ToR excludes overview articles, used only as technique corroboration: whitish coals, grate at 15 cm, salt after cooking, "about 10 minutes per side" for Iberian pork), Il Giornale del Cibo's brace/griglia passage (technique prose inside the sous-vide article), and BBQ Pilot's "Grilled Secreto Ibérico" (JavaScript-rendered body that would not extract). Leaf created 2026-10-26.
+> ✅ **CONFORMS TO TOR.** Four fetched source recipes from four national traditions — United States, Italy, Netherlands and Spain — clear the 4-source count row and span four distinct publications within Culinary Group B. Group C stays unfilled at cut level with the −1 documented there, and no Group A source has yet been added. Temperature evidence: two sources publish core temperatures (65 °C kamado; 62–65 °C Spanish charcoal) quoted verbatim; the two silent sources' pulls are marked house guidance and no temperature is inferred for them. The Braaimaster source's braai technique is recorded as technique origin in-line rather than stretched into a Group C claim for a modern-European plate. Preserved leads not counted: Ibéricos Vázquez's charcoal-tips article (not a recipe), Il Giornale del Cibo's brace/griglia technique prose, and BBQ Pilot's JavaScript-rendered page. Leaf created 2026-10-26; widened 2026-12-15.

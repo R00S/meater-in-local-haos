@@ -35,7 +35,7 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 767
 cooking_methods_researched: 1 # Enum-wide survey 2026-10-26, fetched sources for this exact cut. Confirmed+leafed: pan_sear, grill, charcoal_grill, oven_roast, braise, sous_vide. Queued leads (widening before leafing): air_fryer (recetasairfryernuria.com plancha-style air-fryer page; Cookpad "Secreto Ibérico en Airfryer"), slow_cooker (Cookpad "Secreto de cerdo en Crockpot"), smoker (informal social posts only: smoked at 250 °F to 125 °F internal, then grilled to 135 °F), pressure_cooker (Katy's guisado uses a pressure pot as a braise variant — no separate pressure-cooker recipe found). Documented negatives 2026-10-26: steam, poach, simmer, boil, saute — no cut-specific recipes found in the traditions searched; oven_bake/oven_broil treated as oven_roast variants for this cut (Recetas con Sazón's grill-function finish is recorded inside oven_roast).
 quality_assessed: 2026-10-26
 rest_time_min: 5
@@ -54,10 +54,10 @@ The *secreto* (Spanish: "secret") is cut from the junction between the shoulder 
 |---|---|---|---|---|---|
 | Pan sear | [pan_sear](./secreto-pan_sear.md) | 5 | 55–60 °C "rosa / medium rare" (CH); four sources silent | 55–60 °C | ⚠️ distinct row open (ES ×2, CH ×2) |
 | Grill | [grill](./secreto-grill.md) | 4 | 135–140 °F pull → 145 °F served (US) | 57–63 °C | ✅ CONFORMS (4 traditions) |
-| Charcoal grill | [charcoal_grill](./secreto-charcoal_grill.md) | 3 | 65 °C kamado core target (IT) | 65 °C | ⚠️ count row open |
-| Oven roast | [oven_roast](./secreto-oven_roast.md) | 3 | none — 50–60 min colour endpoints at 180–200 °C | — (house 68 °C) | ⚠️ count + distinct open (ES ×2) |
-| Braise | [braise](./secreto-braise.md) | 3 | none — strips/dice simmered minutes in sauce | — (no probe in tradition) | ⚠️ count + distinct open (ES ×2) |
-| Sous vide | [sous_vide](./secreto-sous_vide.md) | 3 | 55 °C/2 h (US), 57 °C/24 h (NL), 62 °C/3 h (IT) | 55–62 °C (bath = core) | ⚠️ count row open |
+| Charcoal grill | [charcoal_grill](./secreto-charcoal_grill.md) | 4 | 65 °C kamado core target (IT); 62–65 °C centre (ES) | 62–65 °C | ✅ CONFORMS (4 national traditions, Group B) |
+| Oven roast | [oven_roast](./secreto-oven_roast.md) | 4 | 63–65 °C core (ES Camponatura); three silent, 50–60 min at 180–200 °C | 63–65 °C | ⚠️ distinct row open (ES ×3) |
+| Braise | [braise](./secreto-braise.md) | 4 | none — short wet phase 2–15 min, or 45–60 min stew (ES) | — (no probe in tradition) | ⚠️ distinct row open (ES ×3) |
+| Sous vide | [sous_vide](./secreto-sous_vide.md) | 4 | 55 °C/2 h (US), 57 °C/24 h (NL), 60 °C/4 h (DK), 62 °C/3 h (IT) | 55–62 °C (bath = core) | ✅ CONFORMS (IT, US, NL, DK) |
 
 ## Styckesprofil
 
@@ -65,24 +65,25 @@ Sekreto — av spanska *secreto*, hemlighet — är en tunn, grovt marmorerad mu
 
 ## Research files by cooking method
 
-- [Braise](./secreto-braise.md) — 3 sources (ES ×2, international home blog); ⚠️ count + distinct open
-- [Charcoal Grill](./secreto-charcoal_grill.md) — 3 sources (US, IT, NL-braai technique); ⚠️ count open
+- [Braise](./secreto-braise.md) — 4 sources (ES ×3, international home blog); ⚠️ distinct row open
+- [Charcoal Grill](./secreto-charcoal_grill.md) — 4 sources (US, IT, NL-braai technique, ES); ✅ both gates met (Group B)
 - [Grill](./secreto-grill.md) — 4 sources (ES, US, BE, NO); ✅ both gates met
-- [Oven Roast](./secreto-oven_roast.md) — 3 sources (ES ×2, JP); ⚠️ count + distinct open
+- [Oven Roast](./secreto-oven_roast.md) — 4 sources (ES ×3, JP); ⚠️ distinct row open
 - [Pan Sear](./secreto-pan_sear.md) — 5 sources (ES ×2, DE, CH ×2); ⚠️ distinct row open
-- [Sous Vide](./secreto-sous_vide.md) — 3 sources (IT, US, NL); ⚠️ count open
+- [Sous Vide](./secreto-sous_vide.md) — 4 sources (IT, US, NL, DK); ✅ both gates met
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**Rating: 767** (base 3455, meat). Deducted: 128 cut file; 6 finished leaves × 96 = 576; 26 leaf recipes × 32 = 832; 9 culinary-group placements × 32 = 288; preferred temperatures 64; safe temperature 32; behaviour description EN + SV 192; leaf certificates 6 × 96 = 576. Cut file carries no recipes of its own. Total deducted 2688.
+
+The reading counted: cut file reduction, six finished leaves (braise, charcoal_grill, grill, oven_roast, pan_sear, sous_vide), their 26 recipe records and 9 group placements (braise B; charcoal B; grill B/D; oven A/B; pan_sear B; sous_vide B/D), cut-level preferred and safe temperatures, cut behaviour rows in English and Swedish, and one 96 certificate for each finished leaf.
 
 ### Improvement priorities
 
-1. Raise `charcoal_grill`, `oven_roast`, `braise` and `sous_vide` to the 4-source count — one further fetched source per leaf (Portuguese *grelhado*/German grill for charcoal; Portuguese *assado* or a German/Scandinavian oven source; Portuguese *estufado* or Greek *stifado* for braise; a Spanish/German precision-cooking page — dehesium.com is a preserved lead — for sous_vide)
-2. Clear the three distinct-tradition rows: one non-Spanish, non-Swiss plancha source (pan_sear), one non-Spanish oven source (oven_roast), one unambiguous non-Spanish braise source (braise)
-3. Group C source for the cut anywhere (a true South-African *braai* secreto plate, or Moroccan/Turkish/Caribbean treatment) — the −1 stands as documented gap until a source is fetched
-4. Group A depth — a second method carrying a Japanese/Korean/Chinese/Thai source (currently only the oven_roast roulade)
-5. Queued method leads to widen next pass: `air_fryer` (recetasairfryernuria.com, Cookpad), `slow_cooker` (Cookpad Crockpot), `smoker` (informal social posts), `pressure_cooker` (none separate from braise)
-6. Cut-level doneness decision queued for one deliberate pass: the measured 55–62 °C cluster is now three leaves strong (sous_vide ×3 measured, pan_sear 55–60 °C, grill 57–60 °C pull) against a whole-cut `well_done` default; method keys already read `medium` for grill, charcoal_grill and sous_vide. Not changed piecemeal.
+1. Clear the three remaining distinct-tradition rows: one non-Spanish plancha source (pan_sear), one non-Spanish oven source (oven_roast), one unambiguous non-Spanish braise source (braise).
+2. Group C source for the cut anywhere (a true South-African *braai* secreto plate, or Moroccan/Turkish/Caribbean treatment) — the cut-level gap stands until a source is fetched.
+3. Group A depth — a second method carrying a Japanese/Korean/Chinese/Thai source (currently only the oven_roast roulade).
+4. Queued method leads to widen next pass: `air_fryer` (recetasairfryernuria.com, Cookpad), `slow_cooker` (Cookpad Crockpot), `smoker` (informal social posts), `pressure_cooker` (none separate from braise).
+5. Cut-level doneness decision queued for one deliberate pass: the measured 55–65 °C cluster is now four leaves strong (sous_vide ×4 measured, pan_sear 55–60 °C, charcoal_grill 62–65 °C, oven_roast 63–65 °C, grill 57–60 °C pull) against a whole-cut `well_done` default; method keys already read `medium` for grill, charcoal_grill and sous_vide. Not changed piecemeal.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

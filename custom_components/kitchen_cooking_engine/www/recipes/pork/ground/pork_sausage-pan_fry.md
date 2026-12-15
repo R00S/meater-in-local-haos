@@ -79,3 +79,25 @@ Pannstekning av fläskkorv sker på medelhög värme med lite fett i pannan: kor
 4. Insert MEATER probe. **Core: 71–73 °C (160–163 °F)**.
 5. Serve in a Brötchen with mustard and onions.
 *Final temperature: 73–75 °C (163–167 °F).*
+
+---
+
+### 4. Kiełbasa z patelni (Ostry-Sklep, Poland)
+**Source**: Ostry-Sklep.pl; https://ostry-sklep.pl/blog-kielbasa-z-patelni (fetched 2026-12-15). *Polish pan-fried sausage: medium heat, shallow diagonal cuts, 3–4 minutes per side until golden outside and hot inside.*
+
+**Serves**: 4 · **Cook**: 8–12 min
+
+**Temperature guidance (from recipe)**: No internal temperature is stated. Heat the pan on medium heat (not high); shallow-cut the sausages every 2 cm so they do not burst, then fry 3–4 minutes per side, turning 2–3 times. Total 8–12 minutes depending on thickness; the sausage is done when golden on both sides and hot inside. Thin sausages need 5–6 minutes, thick white sausage 12–15 minutes.
+
+**Ingredients**
+- 4 pork sausages (śląska, podwawelska or biała)
+- 1 tbsp oil, or none if using a fatty sausage
+
+**Method**
+1. Make shallow diagonal cuts every 2 cm along each sausage.
+2. Heat the pan over medium heat and add the oil, or use a dry pan for fatty sausages.
+3. Fry 3–4 minutes per side, turning 2–3 times to brown evenly.
+4. Remove when golden on both sides and hot inside, 8–12 minutes total.
+
+*Final serving temperature: not stated by the source.*
+

@@ -83,3 +83,62 @@ Korv på grillen ska värmas genom utan att fjälstret spricker: lägg den över
 6. Insert MEATER probe. **Core: 71–73 °C (160–163 °F)**.
 7. Serve in a bread roll (Brötchen) with mustard, ketchup, and onions.
 *Final temperature: 73–75 °C (163–167 °F).*
+
+---
+
+### 4. Boerewors (Ben Isham-Smith, The Online Grill, South African braai)
+**Source**: Ben Isham-Smith, The Online Grill; https://theonlinegrill.com/boerewors (published 2022-12-06; fetched 2026-12-15). *South African farmer's sausage of beef, pork and pork fat, seasoned with coriander and nutmeg, cooked on a braai at 350°F to 160°F.*
+
+**Servings**: 12 · **Prep**: 2 h 40 min including rest · **Cook**: about 20 min
+
+**Temperature guidance (from recipe)**: Grill over a braai or charcoal grill at about 350°F (180°C). Cook gently so the casing does not split, about 5 minutes per side (the summary gives 10 minutes total; the recipe card gives 5–8 minutes per side), until the internal temperature reaches 160°F (71°C).
+
+**Ingredients**
+- 3 lbs ground beef
+- 2 lbs ground pork
+- 1 lb ground pork fat
+- 10 tsp whole coriander seeds, toasted and ground
+- 2 tbsp allspice
+- 1 tbsp salt
+- 1 tbsp ground black pepper
+- ½ tsp ground cloves
+- ½ tsp ground nutmeg
+- ¼ cup malt vinegar
+- ⅛ cup Worcestershire sauce
+- 7 oz natural sausage casings
+
+**Method**
+1. Toast and grind the coriander; mix with the other spices, salt and pepper.
+2. Combine the beef, pork, pork fat, vinegar, Worcestershire sauce and spices; rest 2 hours.
+3. Stuff into hog casings and shape into a spiral; thread a skewer through the centre for turning.
+4. Grill at 350°F (180°C) about 5–8 minutes per side until the internal temperature reaches 160°F (71°C).
+5. Slice and serve immediately.
+
+*Final serving temperature: 160°F (71°C) stated pull.*
+
+---
+
+### 5. Sai Ua (Northern Thai Sausage) (Joshua Bousel, The Meatwave, Thai tradition)
+**Source**: The Meatwave; https://meatwave.com/recipes/homemade-sai-ua-northern-thai-sausage-recipe (published 2024-06-14; fetched 2026-12-15). *Northern Thai herb sausage of pork shoulder and pork fatback, grilled over direct charcoal to 155–160°F.*
+
+**Yield**: 8–10 servings · **Prep**: 1 h 20 min · **Cook**: about 10 min
+
+**Temperature guidance (from recipe)**: Grill over a medium-hot direct charcoal fire, flipping and moving the coils to brown evenly; cook about 10 minutes, until the centre registers between 155–160°F (68–71°C). Rest 5 minutes before slicing.
+
+**Ingredients**
+- 2½ lbs pork shoulder, diced
+- ¾ lb pork fatback, diced
+- Herb paste: dried puya chillies, lemongrass, galangal, turmeric, shallots, garlic, cilantro stems, makrut lime leaves, palm sugar, Thai shrimp paste and fish sauce
+- Extra makrut lime leaves and cilantro leaves
+- Kosher salt and Thai toasted chili powder
+
+**Method**
+1. Chill the diced pork and fat, then grind through a large die into an ice-cold bowl.
+2. Mix in the pounded herb paste, lime leaves, cilantro, salt and chili powder.
+3. Fry a small test patty and adjust the seasoning.
+4. Stuff into hog casings and coil; skewer each coil crosswise.
+5. Grill over medium-hot direct charcoal about 10 minutes, flipping occasionally, to 155–160°F (68–71°C) in the centre.
+6. Rest 5 minutes before slicing.
+
+*Final serving temperature: 155–160°F (68–71°C) stated pull.*
+

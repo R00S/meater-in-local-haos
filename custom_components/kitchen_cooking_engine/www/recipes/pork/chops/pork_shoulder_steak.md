@@ -36,7 +36,7 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 471
 cooking_methods_researched: 1 # Enum-wide survey of every CookingMethod against fetched sources for this exact cut, completed 2026-10-26. Confirmed+leafed: pan_fry, grill, braise, oven_roast, air_fryer, sous_vide, oven_broil. Queued single-source leads (widening before leafing): pan_sear (eat.de braten already in pan_fry; LUMA Delikatessen CH has ambiguous cut form), charcoal_grill (Smithfield churrasco US, White On Rice Vietnamese-style US), smoker (Blackberry Babe's low-slow charcoal is leafed under grill), slow_cooker (The Greek Foodie publishes a slow-cooker variation of its braise), pressure_cooker (none found for this cut). Documented negatives 2026-10-26: steam (Thai Betagro steamed-pork-neck page returns server error; Chinese steamed-pork results are ground patty, not steak), poach, simmer (no cut-specific recipe found in any tradition searched).
 quality_assessed: 2026-10-26
 rest_time_min: 5
@@ -58,7 +58,7 @@ Pork shoulder steak (*nakkesteak* in Danish, *Schweinenackensteak* / *Schopfstea
 | Braise | [braise](./pork_shoulder_steak-braise.md) | 6 | 195–200 °F target (GR); five sources time+fork only | 90–93 °C | ⚠️ distinct-tradition row open |
 | Oven roast | [oven_roast](./pork_shoulder_steak-oven_roast.md) | 4 | 145 °F floor, 170 °F "fine" (US) | 63–77 °C | ✅ CONFORMS (4 traditions) |
 | Air fryer | [air_fryer](./pork_shoulder_steak-air_fryer.md) | 4 | ≥145 °F/63 °C check, 160 °F/71 °C preferred (US/UK-labelled) | 63–71 °C | ⚠️ attribution-judgment row open |
-| Sous vide | [sous_vide](./pork_shoulder_steak-sous_vide.md) | 3 | bath settings only: 61 °C, 65 °C, 71 °C — no pull temperature published | 61–71 °C (bath, not meat) | ⚠️ count + distinct rows open |
+| Sous vide | [sous_vide](./pork_shoulder_steak-sous_vide.md) | 4 | bath settings only: 54 °C, 61 °C, 65 °C, 71 °C — no pull temperature published | 54–71 °C (bath, not meat) | ⚠️ US duplication noted; count row met |
 | Oven broil | [oven_broil](./pork_shoulder_steak-oven_broil.md) | 2 | 145 °F (63 °C) one source; other time-only | 63 °C | ⚠️ count + distinct rows open |
 
 ## Styckesprofil
@@ -73,17 +73,19 @@ Bogskiva, eller halskotlett, skärs av grisens bog och nacke — det svenska fra
 - [Oven Broil](./pork_shoulder_steak-oven_broil.md) — 2 sources (US ×2); ⚠️ count + distinct open
 - [Oven Roast](./pork_shoulder_steak-oven_roast.md) — 4 sources (US, DE, DK, PL); ✅ both gates met
 - [Pan Fry](./pork_shoulder_steak-pan_fry.md) — 4 sources (DE, US, Korean-style, NO); ✅ both gates met (rewritten 2026-10-26, pre-ToR version retired)
-- [Sous Vide](./pork_shoulder_steak-sous_vide.md) — 3 sources (US ×2, DE); ⚠️ count + distinct open
+- [Sous Vide](./pork_shoulder_steak-sous_vide.md) — 4 sources (US ×2, DE, DK); ⚠️ US duplication noted, count row met
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**Rating: 471** (base 3455, meat). Deducted: 128 cut file; 6 finished leaves × 96 = 576; 1 short leaf (oven_broil, 2 sources) × 8 = 8; 29 leaf recipes × 32 = 928; 15 culinary-group placements × 32 = 480; preferred temperatures 64; safe temperature 32; behaviour description EN + SV 192; leaf certificates 6 × 96 = 576. Cut file carries no recipes of its own. Total deducted 2984.
+
+The reading counted: cut file reduction, six finished leaves (air_fryer, braise, grill, oven_roast, pan_fry, sous_vide), one short leaf stub (oven_broil), all 29 recipe records and 15 group placements, cut-level preferred and safe temperatures, cut behaviour rows in English and Swedish, and one 96 certificate for each finished leaf. The short oven_broil leaf earns no 96 leaf or certificate reduction.
 
 ### Improvement priorities
 
-1. Fetch one sous-vide pork-neck/shoulder-steak source from outside the US (European or Japanese precision-cooking publication) — clears one count row and one distinct row
-2. Fetch two to four broil sources from outside the US — clears the oven_broil count and distinct rows
-3. One fifth unambiguous-country air-fryer source and one seventh-country braise source — both attribution/dupe questions disappear
-4. Queued leads to widen next pass: `pan_sear` (LUMA CH, ambiguous cut form), `charcoal_grill` (Smithfield, White On Rice), `slow_cooker` (Greek Foodie variation), `pressure_cooker` (none found), `steam`/`poach`/`simmer` documented negatives
+1. Oven broil is the last short leaf (2 US sources) — fetch two direct-broil pork shoulder/blade steak recipes, preferably from outside the US, to finish it.
+2. Sous vide now has four sources (US ×2, DE, DK) but the US pair remains — one further non-US source clears the duplication.
+3. One more unambiguous-country air-fryer source and one seventh-country braise source would settle the attribution questions on those leaves.
+4. Queued leads to widen next pass: `pan_sear` (LUMA CH, ambiguous cut form), `charcoal_grill` (Smithfield, White On Rice), `slow_cooker` (Greek Foodie variation), `pressure_cooker` (none found), `steam`/`poach`/`simmer` documented negatives.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

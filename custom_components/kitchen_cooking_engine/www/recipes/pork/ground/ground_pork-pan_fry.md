@@ -99,3 +99,34 @@ Pannstekning är det vanligaste sättet att tillaga fläskfärs: het panna utan 
 5. Insert MEATER probe. **Core: 71–74 °C (160–165 °F)**.
 6. Serve with bread, mustard, and beer.
 *Final temperature: 73–75 °C (163–167 °F).*
+
+---
+
+### 4. Pannbiffar på fläskfärs (Köket.se, Sweden)
+**Source**: Köket.se (TV4/Schibsted); https://www.koket.se/pannbiffar-pa-flaskfars (fetched 2026-12-15). *Swedish ground-pork pan patties with Dijon, toasted onion and breadcrumbs, browned on high heat then finished with butter.*
+
+**Serves**: 4 · **Rest mixture**: 15–20 min · **Cook**: about 30 min total
+
+**Temperature guidance (from recipe)**: No internal temperature is stated. Brown the patties in oil over high heat until coloured on both sides, lower the heat, add a large knob of butter and cook through while spooning the butter over. Rest covered 10 minutes before serving.
+
+**Ingredients**
+- 800 g ground pork (fläskfärs)
+- 2 eggs
+- 1 dl toasted onion
+- 1 dl breadcrumbs
+- 1 tbsp Dijon mustard
+- 1 tbsp veal stock
+- 1 tsp Japanese soy sauce
+- 2 pinches white pepper
+- ½ tsp salt
+- Butter and oil for frying
+
+**Method**
+1. Mix the eggs, mustard, soy, salt and white pepper; combine with the pork, breadcrumbs and toasted onion.
+2. Rest the mixture 15–20 minutes.
+3. Shape into patties and fry in oil over high heat until nicely coloured on both sides.
+4. Lower the heat, add a large knob of butter and cook until done, spooning the butter over.
+5. Rest covered 10 minutes before serving.
+
+*Final serving temperature: not stated by the source.*
+

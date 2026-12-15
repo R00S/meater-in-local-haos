@@ -13,11 +13,11 @@ carryover_temp_c: 2
 # Ground Pork × Braise — Recipe Temperature Research
 
 ## Cut profile
-Ground pork (minced pork) is made by grinding pork shoulder, belly, or a blend of primal trimmings. Standard ground pork is typically 70–80% lean with 20–30% fat; the higher fat content gives it a juicy, cohesive texture when cooked and makes it more forgiving than ground beef or turkey. Ground pork is the basis of countless preparations worldwide — from Italian ragù and Swedish köttbullar to Chinese dumplings and Mexican chorizo. Because grinding distributes any surface bacteria throughout the mass, the USDA minimum safe internal temperature is 71°C (160°F). Carryover is negligible.
+Braising ground pork means browning the mince first, then simmering it in a small amount of liquid so flavour moves into the sauce while the meat stays in small, tender pieces. It is the method of Italian ragù, Vietnamese thịt băm kho, Ottolenghi-style spiced mince with yoghurt and Swedish köttfärssås (Culinary Groups B, A and D). Because the meat is already ground, there is no connective tissue to break down: the braise is short, and the goal is a glossy, seasoned sauce rather than shreddable meat. Ground pork must reach 71°C (160°F) throughout; at 63–68°C the centre is still pink and unsafe, while long boiling above 80°C tightens the crumbles and renders out the fat. Carryover is 2°C.
 
 ## Styckesprofil
 
-Malet fläsk bräserat i vätska används för fyllningar, såser och grytor där färsen får sjuda in smak — köttbullar i gräddsås, köttfärssås på fläsk, fyllning i kål- eller paprikarullar. Färsen bryns först så att ytan får färg och fettet smälter, sedan får den sjuda i vätska tills den är genomstekt och såsen tjocknat. Fläskfärs behöver ingen lång tid — det är smaken som ska in, inte bindväv som ska lösas upp.
+Malet fläsk bräserat i vätska används för fyllningar, såser och grytor där färsen får sjuda in smak — köttbullar i gräddsås, köttfärssås på fläsk, fyllning i kål- eller paprikarullar. Färsen bryns först så att ytan får färg och fettet smälter, sedan får den sjuda i vätska tills den är genomstekt och såsen tjocknat. Fläskfärs behöver ingen lång tid — det är smaken som ska in, inte bindväv som ska lösas upp. Vid 71 °C har färsen stelnat och är saftig; över 80 °C drar den ihop sig och tappar fett.
 
 ## Source recipes
 
