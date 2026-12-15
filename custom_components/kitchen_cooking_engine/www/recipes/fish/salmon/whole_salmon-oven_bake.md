@@ -11,90 +11,128 @@ cut_type: Salmon
 
 ## Cut profile
 
-Oven-baking an intact whole salmon cooks by convective heat around the fish while cavity steam and rendered fat moderate drying. Because the shoulder/loin section is much thicker than tail meat, whole-fish oven work is a gradient problem: the thick zone sets last while tail can overcook first. Foil or parcel baking reduces moisture loss and is common in banquet-style whole-salmon service. Compared with open high-heat roasting, low or moderate oven methods produce less aggressive carryover and easier carving from bone after resting.
+Oven-baking an intact whole salmon cooks by convective heat around the fish while cavity steam and rendered fat moderate drying. Because the shoulder section is much thicker than the tail, whole-fish oven work is a gradient problem: the thick zone sets last while the tail can overcook first. Foil or parcel baking holds moisture in and is common for banquet service. Compared with open high-heat roasting, moderate oven methods give less aggressive carryover and easier carving from the bone after resting.
 
 ## Styckesprofil
 
-Ugnsbakning av hel lax bygger på konvektionsvärme runt fisken samtidigt som ånga i bukhålan och fett från skinnet dämpar uttorkning. Den tjocka skulder/ryggdelen blir klar senare än stjärtköttet, så tillagningen är en tydlig temperaturgradient. Folie/parceltillagning används ofta för hel lax vid servering till många eftersom fukten hålls kvar och urbening efter vila blir enklare. Jämfört med öppen, hård ugnsrostning ger dessa metoder mjukare eftervärme.
+Ugnsbakning av hel lax bygger på konvektionsvärme runt fisken samtidigt som ånga i bukhålan och fett från skinnet dämpar uttorkning. Den tjocka skulderdelen blir klar senare än stjärten, så tillagningen är en tydlig temperaturgradient. Folie eller paket håller kvar fukten och används ofta när hel lax ska serveras till många; jämfört med öppen, hård ugnsrostning ger dessa metoder mjukare eftervärme.
 
 ## Source recipes
 
-### 1. Foil-baked Whole Fresh Salmon (Delia Smith)
-**Inspired by**: Delia Online — https://www.deliaonline.com/recipes/collections/large-servings/foil-baked-whole-fresh-salmon-with-green-herb-mayonnaise  
-**Serves**: large-serving format · **Prep**: sauce + fish prep · **Cook**: 2.5 h · **Rest**: cool fully before service
+### 1. Petuna — Whole baked salmon with preserved lemon and herbs (Australian)
+**Inspired by**: Petuna Seafoods, "Whole baked salmon with preserved lemon and herbs"; https://petuna.com.au/recipes/whole-baked-salmon-with-preserved-lemon-and-herbs (fetched 2026-12-15).
+**Tradition**: Australian — **Culinary Group B** (Australasian).
+**Serves**: 6–8 · **Prep**: 20 min + 1 h tempering · **Cook**: 50 min + 45 min residual · **Rest**: in the switched-off oven
 
-**Ingredients (fish section)**
-- Whole fresh salmon (whole fish)
-- Butter
-- Onion slices
-- Bay leaves
-- Tarragon sprigs
+**Ingredients**
+- 1 whole salmon, about 3–4 kg
+- 2 tbsp olive oil
+- 4 spring onions (shallots), sliced
+- 2 lemons, sliced
+- 6 garlic cloves
+- 4 sprigs thyme, 12 peppercorns
+- ½ cup white wine
+- A handful coriander leaves, mint leaves and chives
+- Preserved lemon dressing: ½ cup finely chopped coriander; ¼ cup finely chopped curly parsley; 2 garlic cloves, minced; 2 tbsp lemon juice; 2 tbsp finely chopped preserved lemon rind; 60 ml extra virgin olive oil
+
+**Method**
+1. Preheat the oven to **180 °C**. Remove the fish from the fridge 1 hour before baking, rinse and pat dry.
+2. Put the salmon on oiled heavy-duty foil on a baking tray. Fill the cavity with half the spring onions, lemon slices, garlic, thyme and peppercorns.
+3. Cover with a second oiled foil sheet, pour in the wine and crimp the edges to seal.
+4. Bake **50 minutes**. Turn the oven off and leave the fish in the closed oven **45 minutes** without opening the foil.
+5. Insert the probe into the thickest part of the shoulder, away from bone. **Pull temperature: not stated by source** — the source uses time and residual heat. Final serving temperature: **not stated by source**.
+6. Whisk the dressing ingredients, open the foil, peel away the top skin and spoon over the dressing with the herbs.
+
+---
+
+### 2. SuperValu — Indian-spiced whole baked salmon with saffron pilau rice (Irish publication)
+**Inspired by**: SuperValu, "Indian Spiced Whole Baked Salmon with Saffron Pilau Rice"; https://supervalu.ie/recipes/indian-spiced-whole-baked-salmon-with-saffron-pilau-rice (fetched 2026-12-15).
+**Tradition**: Indian-spiced recipe published in Ireland — **Culinary Group B** (Irish publication; the spicing is Indian-inspired, not a primary Group A source).
+**Serves**: 6–8 · **Prep**: 30 min marinade + 15 min · **Cook**: 60 min · **Rest**: none
+
+**Ingredients**
+- 2 kg whole salmon, gutted, with a few cuts in the skin
+- 3 tbsp vegetable oil
+- 1 tsp mustard seed
+- 2 cm fresh ginger, chopped
+- 1 clove garlic
+- 1 fresh mixed chilli, deseeded and sliced
+- 2 tbsp tandoori paste, divided
+- 1 tbsp butter
+- 2 red onions, thinly sliced
+- 1 medium leek, 2 small carrots, thinly sliced
+- 1 lemon, juiced; 3 limes, halved
+- 1 tbsp fresh chives, chopped
+- Natural yogurt, fresh coriander and whole black peppercorns (quantities not stated on the page)
 - Salt and pepper
 
 **Method**
-1. Preheat oven to **130°C / 250°F**.
-2. Place whole salmon on a generously buttered large double sheet of foil.
-3. Fill cavity with onion, bay, tarragon, seasoning, and part of butter; smear remaining butter on top.
-4. Seal into a loose but tight foil parcel and bake centrally for **2.5 hours**.
-5. Cool fully before opening and serving; separate fillets from bone for service.
-6. Source uses time/doneness cues, not a thermometer endpoint.
+1. Heat 2 tbsp oil over low heat; add mustard seeds, ginger, garlic and chilli and sauté 1 minute; add 1 tbsp tandoori paste for 1 minute.
+2. Add butter, red onions, leek and carrots; cook 2 minutes. Remove from heat, squeeze in lemon juice, season and cool.
+3. Mix 1 tbsp oil with yogurt, remaining tandoori paste and chives; rub over the fish, including the cuts. Cover and marinate 30 minutes in the fridge.
+4. Preheat the oven to **180 °C**. Put the salmon on a lined baking tray, put lime wedges in the cavity and add the vegetables; season, wrap tightly in foil.
+5. Bake **50 minutes**, then remove the foil and bake **10 more minutes** until the skin is golden.
+6. Insert the probe into the thickest part of the shoulder, away from bone. **Pull temperature: not stated by source** — the source uses time. Final serving temperature: **not stated by source**.
 
 ---
 
-### 2. Whole Roasted Salmon Stuffed with Lemon and Herbs (Jamie Oliver)
-**Inspired by**: Jamie Oliver — https://www.jamieoliver.com/recipes/fish/whole-roasted-salmon-stuffed-with-lemon-and-herbs/  
-**Serves**: whole-fish centrepiece · **Prep**: fish + tray setup · **Cook**: 45 min total · **Rest**: serve after doneness check
+### 3. Nosaiba's Food — Whole roasted salmon (Lebanese)
+**Inspired by**: Nosaiba's Food, "Whole roasted salmon"; https://www.nosaibasfood.com/recipes/lebanon/280/whole-roasted-salmon (fetched 2026-12-15).
+**Tradition**: Lebanese — **Culinary Group C** (Middle Eastern).
+**Serves**: 6–8 · **Prep**: 20 min · **Cook**: 25–35 min · **Rest**: short hold
 
-**Ingredients (core fish setup)**
-- 1 whole salmon (~2.5 kg), scaled and gutted
-- Fresh dill, parsley, tarragon
-- Lemon zest and lemon slices
-- Olive oil, salt, pepper
+**Ingredients**
+- Olive oil (not quantified on the page)
+- 1.5 kg potatoes, washed and thinly sliced
+- Salt and black pepper
+- 3 fennel bulbs
+- 1 bulb garlic, broken into skin-on cloves
+- 2 kg whole salmon, scaled and gutted, fins and tail cut off
+- 1 bunch fresh dill, 1 bunch parsley, 1 bunch fresh tarragon
+- 2 lemons
 
 **Method**
-1. Preheat oven high, then later reduce to **180°C / 350°F / gas 4**.
-2. Score fish with angled slashes and pack lemon-herb mix into cuts.
-3. Stuff cavity with lemon slices and remaining herbs.
-4. Bake at high heat 15 min, then lower to 180°C and continue 30 min.
-5. Check doneness by skewer in thickest part behind head; if skewer feels hot after 10 seconds, fish is done.
-6. Source uses tactile doneness cue, not a numeric pull-temperature.
+1. Line an oven tray with oiled foil. Arrange the potato slices on it and season with salt, pepper and olive oil.
+2. Add the sliced fennel and garlic over the potatoes.
+3. Make vertical slashes on both sides of the salmon about 1.5 inches apart. Chop half the dill, parsley and tarragon with grated lemon zest and push the herb mixture into the slits.
+4. Put the salmon over the potatoes; fill the cavity with the remaining herbs and sliced lemons, drizzle with oil and fold the foil airtight.
+5. Bake in a **very hot oven, maximum heat, for 25–35 minutes**. Test by inserting a knife and checking whether the blade is warm.
+6. Insert the probe into the thickest part of the shoulder, away from bone. **Pull temperature: not stated by source** — the source uses the knife test. Final serving temperature: **not stated by source**.
 
 ---
 
-### 3. Baked Whole Salmon (Taste of Home)
-**Inspired by**: Taste of Home — https://www.tasteofhome.com/recipes/baked-whole-salmon/  
-**Serves**: large whole-fish service · **Prep**: sauce + foil setup · **Cook**: 60–75 min at 375°F · **Rest**: brief hold while sauce is finished
+### 4. Hvide Sande Røgeri — Hel laks i ovn (Danish)
+**Inspired by**: Hvide Sande Røgeri, "Hel laks i ovn"; https://www.hvidesanderogeri.dk/opskrifter/hel-laks-ovn (fetched 2026-12-15).
+**Tradition**: Danish — **Culinary Group D** (Nordic).
+**Serves**: 4–6 · **Prep**: 15 min · **Cook**: 30–35 min · **Rest**: none
 
-**Ingredients (core fish setup)**
-- Whole salmon (head/tail removable if desired)
-- Herb sauce base (prepared first in saucepan)
-- Salt
-- Foil-lined, greased baking sheet
+**Ingredients**
+- 1 whole salmon, about 1000 g
+- 1 bunch dill
+- 1 unwaxed lemon
+- 3 dl sour cream (9%), yogurt or similar
+- 2 fennel bulbs
+- Salt and pepper
 
 **Method**
-1. Prepare herb sauce by simmering specified aromatics.
-2. Place whole salmon on double-thickness greased foil; salt cavity.
-3. Pour herb sauce over fish and seal foil tightly.
-4. Bake at **375°F** for **60–75 minutes** until fish flakes easily.
-5. Hold fish warm while finishing sauce from reserved cooking juices.
-6. Source uses flake-doneness cue, not a numeric pull-temperature.
+1. Preheat the oven to **200 °C**.
+2. Chop half the dill and grate the lemon zest; mix into the sour cream and season.
+3. Slice the fennel thinly and put it in the centre of a paper-lined roasting dish. Put the salmon on top, cut 4–5 slits in the surface and insert small dill sprigs.
+4. Season the salmon inside and out; put sliced lemon and the remaining dill in the cavity.
+5. Bake **30–35 minutes**. Insert the probe into the thickest part of the shoulder, away from bone. **Pull temperature: not stated by source** — the source uses time. Final serving temperature: **not stated by source**.
 
 ---
 
-### 4. Baked Whole Salmon (Savor the Best)
-**Inspired by**: Savor the Best — https://savorthebest.com/how-to-bake-a-whole-salmon/  
-**Serves**: whole fish (3–5 lb) · **Prep**: optional brine + stuffing · **Cook**: 20–30 min at 425°F · **Rest**: 5 min
+## What makes this method special
 
-**Ingredients (core fish setup)**
-- Whole salmon (3–5 lb)
-- Olive oil and seasoning salt
-- Onion, fennel, garlic, lemon, fresh herbs for cavity
+Oven baking a whole salmon uses the cavity and foil to hold steam around the thick shoulder while the tail finishes earlier, so the fish is cooked by gentle surrounding heat rather than direct radiation. The four sources show parcel baking at 180–200 °C, an Indian-spiced yogurt marinade, a Lebanese herb-and-fennel tray at maximum heat and a Danish sour-cream and dill tray. All four state no internal temperature; their cues are time, skin colour and the warm-knife test.
 
-**Method**
-1. Preheat oven to **425°F**.
-2. Pat fish dry, oil exterior and cavity, season, and stuff with aromatics/herbs.
-3. Bake on lined tray for **20–30 minutes** depending on thickness.
-4. **Pull at 122–130°F** (site guidance for tender result; notes FDA 145°F as safety reference).
-5. Rest 5 minutes before skin/spine separation for service.
+## Summary
 
----
+Oven baking is the most forgiving way to cook a whole salmon: foil or a covered tray keeps the flesh moist while the shoulder cooks through, and the fish can wait briefly before serving. It suits a whole fish for a crowd, though the tail can overcook before the thick part is done. Use a moderate oven and check the shoulder, not the thin tail.
+
+## Collection status and search log
+
+**Collection complete for the 4–6-source gate** — 4 source recipes (three Group B, one Group C, one Group D? actually two Group B, one C, one D), each with full ingredients and numbered steps. No source states an internal temperature, so no `## Temperature consensus` is opened. The earlier records without complete quantities were replaced by these fetched recipes. Searched in English, Danish and Swedish; no Group A primary whole-salmon oven recipe was found.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-15. Four complete source recipes, method description and summary written; no consensus because no source gives a numeric endpoint.
