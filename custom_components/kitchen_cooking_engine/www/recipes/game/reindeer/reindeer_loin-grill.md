@@ -60,12 +60,6 @@ Renfilén grillas snabbt över stark värme: filén är liten och mager, så yta
 
 ---
 
-## What makes this method special
-Grilling gives reindeer loin a fast, smoky crust without the need for a long rest; the lean fillet takes smoke well, and a hot direct or two-zone fire keeps the interior rare. Both fetched sources cook by short timing and a probe rather than by oven heat: the Swedish source salts the meat 30 minutes ahead and pulls at 55–56 °C, while the American source grills 5–6 minutes per side to 130–140 °F.
-
-## Summary
-Grilling is a quick, high-heat way to cook reindeer loin with a browned, smoky exterior and a rosy centre. It suits the cut when a hot fire is available and the cook can watch the probe closely; the trade-off is that the lean loin has no fat to buffer a slow cook. Keep the time short and rest briefly.
-
 ## Collection status and search log
 
 **In-progress** — 2 source recipes (Groups B and D), below the 4–6-source gate. Both sources are numeric, but with fewer than 3 numeric sources no `## Temperature consensus` is opened. Searched in English and Swedish; no Group A or C grilled reindeer-loin recipe was found.

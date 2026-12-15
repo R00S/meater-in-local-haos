@@ -41,7 +41,7 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 1999
+improvement_potential: 2063
 cooking_methods_researched: 1
 quality_assessed: 2026-04-27
 rest_time_min: 5
@@ -67,9 +67,9 @@ Renfilén är den möra, magra muskeln längs var sida av renens ryggrad — *lo
 
 ## Improvement potential
 
-1999
+2063
 
-Rated 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. Cut file 128; leaves 208 (oven roast and pan sear at 96 each after meeting the gate; grill and sous vide at 8 each for two sources); leaf recipes 384 (12 recipes, all below the meat threshold within their own leaf); leaf culinary groups 256 (two groups in each of four leaves); leaf method descriptions 128 (four English descriptions); leaf preferred-temperature discussions 64 (English consensus in oven roast and pan sear); cut preferred temperatures 64; safe temperature 32; cut behaviour 192 (English and Swedish). No leaf behaviour rows are taken.
+Rated 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. Cut file 128; leaves 208 (oven roast and pan sear at 96 each after meeting the gate; grill and sous vide at 8 each for two sources); leaf recipes 384 (12 recipes, all below the meat threshold within their own leaf); leaf culinary groups 256 (two groups in each of four leaves); leaf method descriptions 64 (two English descriptions in the gated leaves; grill and sous vide have no analysis sections because the collection gate is not met); leaf preferred-temperature discussions 64 (English consensus in oven roast and pan sear); cut preferred temperatures 64; safe temperature 32; cut behaviour 192 (English and Swedish). No leaf behaviour rows are taken.
 
 ### Improvement priorities
 

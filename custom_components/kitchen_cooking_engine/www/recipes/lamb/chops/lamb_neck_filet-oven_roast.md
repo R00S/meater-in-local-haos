@@ -68,14 +68,6 @@ Hel lammhalsfilé ugnsrostas genom att först bryna den runt om i het panna och 
 
 ---
 
-## What makes this method special
-
-Oven roasting a lamb neck fillet is a fast, high-heat method: a hard sear in a pan builds a brown crust, then a few minutes in a hot oven (180 °C in Swaledale, a very hot Gozney oven in Gozney) cooks the narrow fillet through without drying it. The neck has more collagen than loin, so the roasted fillet has a deeper flavour but a firmer bite; it is best served pink to medium. Both sources state no internal temperature, so the leaf has no numeric endpoint yet.
-
-## Summary
-
-Oven roasting gives lamb neck fillet a caramelised surface and a juicy, medium-pink centre in under an hour, with potatoes roasted in the same oven in the Swaledale recipe. It is a good choice when you want a roast-style meal from the neck without a long braise. Keep the oven stage short and rest the fillet, because the lean neck dries if it is overcooked.
-
 ## Collection status and search log
 
 **In-progress** — 2 source recipes (Groups A and B) after the 2026-12-15 pass; below the 4–6-source gate. No source states an internal temperature, so no `## Temperature consensus` is opened. Searched in English and Swedish (`lammhalsfilé ugn`); a Nordic or Middle Eastern oven-roast recipe for neck fillet that states full quantities was not found in this pass.

@@ -49,7 +49,7 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 1943
+improvement_potential: 1975
 cooking_methods_researched: 1
 quality_assessed: 2026-12-12
 rest_time_min: 5
@@ -75,9 +75,9 @@ Lammhalsfilé är den urbenade, rensade muskeln från lammets hals, en lång och
 
 ## Improvement potential
 
-1943
+1975
 
-Rated 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. Cut file 128; leaves 296 (three leaves at 96 for meeting the 4–6-source gate, the new oven-roast leaf at 8 for two sources); leaf recipes 448 (14 recipes, all below the meat threshold within their own leaf); leaf culinary groups 320 (braise 4, pan sear 2, slow cooker 2, oven roast 2); leaf method descriptions 128 (four English descriptions); cut preferred temperatures 64; safe temperature 32; cut behaviour 96 (English only; the Swedish profile does not reason about temperature). No leaf has a numeric temperature consensus, so no leaf preferred-temperature row is taken. The South African braise source is now filed as Group C, as the table requires.
+Rated 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. Cut file 128; leaves 296 (three leaves at 96 for meeting the 4–6-source gate, the new oven-roast leaf at 8 for two sources); leaf recipes 448 (14 recipes, all below the meat threshold within their own leaf); leaf culinary groups 320 (braise 4, pan sear 2, slow cooker 2, oven roast 2); leaf method descriptions 96 (three English descriptions; the two-source oven-roast leaf has no analysis sections because the collection gate is not met); cut preferred temperatures 64; safe temperature 32; cut behaviour 96 (English only; the Swedish profile does not reason about temperature). No leaf has a numeric temperature consensus, so no leaf preferred-temperature row is taken. The South African braise source is now filed as Group C, as the table requires.
 
 ### Improvement priorities
 

@@ -64,12 +64,6 @@ Sous vide ger renfilén en jämn temperatur från kant till kärna innan ytan br
 
 ---
 
-## What makes this method special
-Sous vide holds the reindeer loin at a single precise temperature, so the lean muscle cooks evenly from edge to centre and stays juicy, then a very hot 30-second to one-minute sear adds a brown crust without pushing the centre past the bath. The two sources differ on the bath: 49 °C in the Russian/Nordic preparation and 59 °C in the German saddle recipe. This is a technique from professional and modern home kitchens rather than a traditional Nordic farmhouse method, and both sources state the bath temperature rather than a separate internal pull.
-
-## Summary
-Sous vide gives reindeer loin exact, edge-to-edge doneness with very little risk of drying out, then a short hot sear provides the crust. It is a good match for lean loin when precision matters, at the cost of equipment and an hour of cooking. Choose the bath temperature to match the doneness you want.
-
 ## Collection status and search log
 
 **In-progress** — 2 source recipes (Groups B and D), below the 4–6-source gate. Two numeric bath temperatures (49 °C and 59 °C) but no `## Temperature consensus` because fewer than 3 numeric sources. Searched in English, German and Swedish; no Group A or C sous-vide reindeer-loin recipe was found.
