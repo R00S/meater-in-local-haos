@@ -22,7 +22,7 @@ doneness:
   max_f: 200
   usda_safe: true
   recommended: true
-improvement_potential: 2662
+improvement_potential: 2470
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-27
 rest_time_min: 5
@@ -55,9 +55,9 @@ Anklår confit är det klassiska franska sättet att ta vara på ankans ben: fö
 
 ## Improvement potential
 
-2662
+2470
 
-Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + one finished leaf 96 + 5 leaf recipes 144 [4 at 32 + 1 at 16, threshold 4] + 3 leaf groups 96 + leaf description 32 + leaf behaviour 32 + cut preferred temperatures 64 + cut behaviour 96) = **2662**.
+Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + one finished leaf 96 + 5 leaf recipes 144 [4 at 32 + 1 at 16, threshold 4] + 3 leaf groups 96 + leaf description × 2 languages 64 + leaf behaviour × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2470**.
 
 ### Improvement priorities
 

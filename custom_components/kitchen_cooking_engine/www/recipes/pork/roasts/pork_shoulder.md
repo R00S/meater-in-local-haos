@@ -24,7 +24,7 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 1695
+improvement_potential: 1631
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 20
@@ -53,9 +53,9 @@ Fläskbog är grisens framdel — bog, nacke och skulderblad — och säljs som 
 - [Smoker](./pork_shoulder-smoker.md)
 ## Improvement potential
 
-1695
+1631
 
-Rated 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 3 finished leaves 288 + 16 leaf recipes 512 + 7 leaf groups 224 + 3 leaf descriptions × 2 languages 192 + 3 leaf preferred-temperature discussions 96 + leaf behaviour 128 [English ×3 + Swedish oven] + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1695**.
+Rated 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 3 finished leaves 288 + 16 leaf recipes 512 + 7 leaf groups 224 + 3 leaf descriptions × 2 languages 192 + 4 leaf preferred-temperature languages 128 + 5 leaf behaviour languages 160 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1631**.
 
 ### Improvement priorities
 

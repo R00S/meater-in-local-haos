@@ -40,7 +40,7 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 2566
+improvement_potential: 2374
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -66,9 +66,9 @@ Gåsbröst är fetare och kraftigare i smaken än ankbröst, med ett tjockt fett
 
 ## Improvement potential
 
-2566
+2374
 
-Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + 2 short leaves 16 + 5 leaf recipes 160 + 4 leaf groups 128 + 2 leaf descriptions 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2566**.
+Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + 2 short leaves 16 + 5 leaf recipes 160 + 4 leaf groups 128 + 2 leaf descriptions × 2 languages 128 + 4 leaf behaviour languages 128 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2374**.
 
 ### Improvement priorities
 

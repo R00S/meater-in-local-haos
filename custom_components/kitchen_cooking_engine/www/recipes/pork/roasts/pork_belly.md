@@ -37,7 +37,7 @@ doneness:
   max_c: 95
   max_f: 203
   usda_safe: true
-improvement_potential: -353
+improvement_potential: -385
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 10
@@ -67,9 +67,9 @@ Sidfläsk är grisens buksida — skiktet av fett och magert kött mellan bringa
 
 ## Improvement potential
 
--353
+-385
 
-Rated 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 8 finished leaves 768 + 39 leaf recipes 1248 + 16 leaf groups 512 + 8 leaf descriptions × 2 languages 512 + 6 leaf preferred-temperature discussions 192 + 8 leaf behaviour descriptions 256 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **−353**.
+Rated 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 8 finished leaves 768 + 39 leaf recipes 1248 + 16 leaf groups 512 + 12 leaf descriptions (4 English + 8 Swedish) 384 + 8 leaf preferred-temperature languages 256 + 11 leaf behaviour languages 352 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **−385**.
 
 ### Improvement priorities
 

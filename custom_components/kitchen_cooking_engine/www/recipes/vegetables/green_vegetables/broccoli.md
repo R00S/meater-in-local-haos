@@ -55,7 +55,7 @@ Broccoli är en kålväxt odlad för sina gröna blomknoppar på en köttig stj�
 - [Steam](./broccoli-steam.md)
 ## Improvement potential
 
-1602
+1626
 
 Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 [2×96 + 2×48] + 19 leaf recipes 408 [6 records: 112; 5 records: 104; two of 4: 96 each] + 7 leaf groups 224 + 4 leaf descriptions × 2 languages 256 + 6 leaf preferred-temperature languages 192 + 1 leaf behaviour description × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32) = **1626**.
 

@@ -57,7 +57,7 @@ Vitkål är det stora, runda huvudet av *Brassica oleracea* som svensk handel s�
 
 1698
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 + 16 leaf recipes 384 + 10 leaf groups 272 + 4 leaf descriptions × 2 languages 256 + 5 leaf preferred-temperature languages 160 + cut preferred temperatures 64 + safe temperature 32) = **1698**.
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 + 16 leaf recipes 384 + 9 leaf groups 272 + 4 leaf descriptions × 2 languages 256 + 5 leaf preferred-temperature languages 160 + cut preferred temperatures 64 + safe temperature 32) = **1698**.
 
 ### Improvement priorities
 

@@ -29,7 +29,7 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: 1898
+improvement_potential: 1914
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -53,9 +53,9 @@ Sötpotatisen är inte släkt med potatisen utan en vindeväxt från varmare lä
 - [Oven Roast](./roasted_sweet_potato-oven_roast.md)
 ## Improvement potential
 
-1898
+1914
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 3 finished leaves 240 [2×96 + 1×48] + 13 leaf recipes 296 [5 records: 104; two leaves of 4: 96 each] + 8 leaf groups 208 + 3 leaf descriptions × 2 languages 192 + 5 leaf preferred-temperature languages 160 + 2 leaf behaviour descriptions 64 + cut preferred temperatures 64 + safe temperature 32) = **1898**.
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 3 finished leaves 240 [2×96 + 1×48] + 13 leaf recipes 296 [5 records: 104; two leaves of 4: 96 each] + 7 leaf groups 192 + 3 leaf descriptions × 2 languages 192 + 5 leaf preferred-temperature languages 160 + 2 leaf behaviour descriptions 64 + cut preferred temperatures 64 + safe temperature 32) = **1914**.
 
 ### Improvement priorities
 

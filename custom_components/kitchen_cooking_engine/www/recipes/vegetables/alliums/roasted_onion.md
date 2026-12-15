@@ -55,7 +55,7 @@ Rostad lök i den här bemärkelsen är lök som skärs i tjocka klyftor, stora 
 
 1834
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 3 finished leaves 240 + 13 leaf recipes 296 [4: 96; 4: 96; 5: 104] + 9 leaf groups 208 + 3 leaf descriptions × 2 languages 192 + 6 leaf preferred-temperature languages 192 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1834**.
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 3 finished leaves 240 + 13 leaf recipes 296 [4: 96; 4: 96; 5: 104] + 8 leaf groups 208 + 3 leaf descriptions × 2 languages 192 + 6 leaf preferred-temperature languages 192 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1834**.
 
 ### Improvement priorities
 

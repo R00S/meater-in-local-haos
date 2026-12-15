@@ -32,7 +32,7 @@ doneness:
   max_f: 180
   usda_safe: true
   recommended: true
-improvement_potential: 2286
+improvement_potential: 2190
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -71,9 +71,9 @@ Kalkonklubban är den nedre delen av benet — skenbenet med omgivande mörkt k�
 
 ## Improvement potential
 
-2286
+2190
 
-Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + one finished leaf 96 + one short leaf 8 + 7 leaf recipes 224 + 5 leaf groups 160 + 2 leaf descriptions 64 + 1 leaf temperature discussion 32 + 2 leaf behaviour descriptions 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2286**.
+Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + one finished leaf 96 + one short leaf 8 + 7 leaf recipes 224 + 5 leaf groups 160 + 2 leaf descriptions × 2 languages 128 + 1 leaf temperature discussion 32 + 3 leaf behaviour descriptions 96 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2190**.
 
 ### Improvement priorities
 

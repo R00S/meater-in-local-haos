@@ -31,7 +31,7 @@ doneness:
   max_c: 230
   max_f: 450
   usda_safe: true
-improvement_potential: 1178
+improvement_potential: 1114
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -57,9 +57,9 @@ Majskolv är i svensk handel nästan alltid sötmajs, importerad större delen a
 - [Steam](./corn_on_cob-steam.md)
 ## Improvement potential
 
-1178
+1114
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 5 finished leaves 312 [2×96 + 2×48 + 1×24] + 22 leaf recipes 496 [one leaf of 6: 112; four leaves of 4: 96 each] + 10 leaf groups 304 + 5 leaf descriptions × 2 languages 320 + 5 leaf preferred-temperature discussions × 2 languages 288 + 5 leaf behaviour descriptions 288 + cut preferred temperatures 64 + safe temperature 32) = **1178**.
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 5 finished leaves 312 [2×96 + 2×48 + 1×24] + 22 leaf recipes 496 [one leaf of 6: 112; four leaves of 4: 96 each] + 10 leaf groups 304 + 5 leaf descriptions × 2 languages 320 + 9 leaf preferred-temperature languages 288 + 7 leaf behaviour languages 224 + cut preferred temperatures 64 + safe temperature 32) = **1114**.
 
 ### Improvement priorities
 

@@ -23,7 +23,7 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 2559
+improvement_potential: 2431
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -47,9 +47,9 @@ Fläsktunga är den mindre och mildare släktingen till nöttungan, men struktur
 
 ## Improvement potential
 
-2559
+2431
 
-Rated 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 2 finished leaves 192 + 9 leaf recipes 288 + 7 leaf groups 224 + 2 leaf descriptions 64) = **2559**.
+Rated 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 2 finished leaves 192 + 9 leaf recipes 288 + 7 leaf groups 224 + 2 leaf descriptions × 2 languages 128 + leaf preferred-temperature discussion 32 + safe temperature 32) = **2431**.
 
 ### Improvement priorities
 

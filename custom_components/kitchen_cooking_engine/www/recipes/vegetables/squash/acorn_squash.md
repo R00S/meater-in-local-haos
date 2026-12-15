@@ -20,7 +20,7 @@ doneness:
   max_f: 212
   usda_safe: true
   recommended: true
-improvement_potential: 2258
+improvement_potential: 2274
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -43,9 +43,9 @@ Ekollonpumpa är den lilla, ekollonformade vinterpumpan med mörkgrönt eller or
 - [Oven Roast](./acorn_squash-oven_roast.md)
 ## Improvement potential
 
-2258
+2274
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 2 finished leaves 192 + 8 leaf recipes 192 + 6 leaf groups 160 + 2 leaf descriptions × 2 languages 128 + 2 leaf preferred-temperature discussions × 2 languages 128 + cut preferred temperatures 64 + safe temperature 32) = **2258**.
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 2 finished leaves 192 + 8 leaf recipes 192 + 5 leaf groups 144 + 2 leaf descriptions × 2 languages 128 + 4 leaf preferred-temperature languages 128 + cut preferred temperatures 64 + safe temperature 32) = **2274**.
 
 ### Improvement priorities
 

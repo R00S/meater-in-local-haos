@@ -31,7 +31,7 @@ doneness:
   max_c: 230
   max_f: 450
   usda_safe: true
-improvement_potential: 970
+improvement_potential: 1066
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -57,9 +57,9 @@ Aubergine är den mörkt violetta frukten av spanskpepparsläktingen *Solanum me
 - [Sauté](./eggplant-saute.md)
 ## Improvement potential
 
-970
+1066
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 5 finished leaves 312 [2×96 + 2×48 + 1×24] + 22 leaf recipes 496 [one leaf of 6: 112; four leaves of 4: 96 each] + 10 leaf groups 320 + 5 leaf descriptions × 2 languages 320 + 10 leaf preferred-temperature languages 320 + 2 leaf behaviour descriptions × 2 languages 128 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **970**.
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 5 finished leaves 312 [2×96 + 2×48 + 1×24] + 22 leaf recipes 496 [one leaf of 6: 112; four leaves of 4: 96 each] + 10 leaf groups 320 + 5 leaf descriptions × 2 languages 320 + 10 leaf preferred-temperature languages 320 + 2 leaf behaviour descriptions × 2 languages 128 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1066**.
 
 ### Improvement priorities
 

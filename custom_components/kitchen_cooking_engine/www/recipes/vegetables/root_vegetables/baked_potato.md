@@ -20,7 +20,7 @@ doneness:
   max_f: 212
   usda_safe: true
   recommended: true
-improvement_potential: 2146
+improvement_potential: 2178
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -43,9 +43,9 @@ Bakad potatis är en hel potatis som får sin tid i ugnen, och i svensk butik ä
 - [Oven Bake](./baked_potato-oven_bake.md)
 ## Improvement potential
 
-2146
+2178
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 2 finished leaves 192 + 10 leaf recipes 208 [6 records: 112; 4 records: 96] + 3 leaf groups 96 + 2 leaf descriptions × 2 languages 128 + 4 leaf preferred-temperature languages 128 + 2 leaf behaviour descriptions 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **2146**.
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 2 finished leaves 192 + 10 leaf recipes 208 [6 records: 112; 4 records: 96] + 3 leaf groups 96 + 2 leaf descriptions × 2 languages 128 + 3 leaf preferred-temperature languages 96 + 2 leaf behaviour descriptions 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **2178**.
 
 ### Improvement priorities
 

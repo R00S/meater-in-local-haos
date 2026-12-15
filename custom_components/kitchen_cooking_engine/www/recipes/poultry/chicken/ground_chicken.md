@@ -24,7 +24,7 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 2198
+improvement_potential: 1942
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 2
@@ -53,9 +53,9 @@ Kycklingfärs är mald kyckling — oftast av lår och skinn, eftersom bröstfä
 
 ## Improvement potential
 
-2198
+1942
 
-Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + 3 finished leaves 288 + 12 leaf recipes 384 + 5 leaf groups 160 + 3 leaf descriptions 96 + cut preferred temperatures 64 + safe temperature 32) = **2198**.
+Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + 3 finished leaves 288 + 12 leaf recipes 384 + 5 leaf groups 160 + 3 leaf descriptions × 2 languages 192 + 3 leaf temperature discussions 96 + 2 leaf behaviour descriptions 64 + cut preferred temperatures 64 + safe temperature 32) = **1942**.
 
 ### Improvement priorities
 

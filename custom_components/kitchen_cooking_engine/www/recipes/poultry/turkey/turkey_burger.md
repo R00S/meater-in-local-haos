@@ -24,7 +24,7 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 1926
+improvement_potential: 1766
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 2
@@ -51,9 +51,9 @@ Kalkonburgare görs med fördel på grovmalt kalkonlår, som har mer fett och bi
 
 ## Improvement potential
 
-1926
+1766
 
-Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + 3 finished leaves 288 + 13 leaf recipes 400 [air fryer 5: 144; grill 4: 128; pan fry 4: 128] + 7 leaf groups 224 + 3 leaf descriptions 96 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **1926**.
+Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + 3 finished leaves 288 + 13 leaf recipes 400 [air fryer 5: 144; grill 4: 128; pan fry 4: 128] + 7 leaf groups 224 + 3 leaf descriptions × 2 languages 192 + 2 leaf temperature discussions 64 + 3 leaf behaviour descriptions 96 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1766**.
 
 ### Improvement priorities
 

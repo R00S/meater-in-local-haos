@@ -55,7 +55,7 @@ Haricots verts är den späda, gröna brytbönan som i svensk butik säljs färs
 - [Steam](./green_beans-steam.md)
 ## Improvement potential
 
-1578
+1602
 
 Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 [2×96 + 2×48] + 16 leaf recipes 384 + 9 leaf groups 272 + 4 leaf descriptions × 2 languages 256 + 5 leaf preferred-temperature languages 160 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1602**.
 

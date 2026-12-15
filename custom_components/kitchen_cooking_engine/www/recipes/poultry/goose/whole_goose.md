@@ -31,7 +31,7 @@ doneness:
   max_f: 190
   usda_safe: true
   recommended: true
-improvement_potential: 2598
+improvement_potential: 2438
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 20
@@ -56,9 +56,9 @@ En hel gås är den fetaste av de vanliga stekfåglarna: en stor del av vikten �
 
 ## Improvement potential
 
-2598
+2438
 
-Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + one finished leaf 96 + 5 leaf recipes 144 [4 at 32 + 1 at 16, threshold 4] + 3 leaf groups 96 + leaf description 32 + leaf temperature discussion 32 + leaf behaviour 32 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **2598**.
+Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + one finished leaf 96 + 5 leaf recipes 144 [4 at 32 + 1 at 16, threshold 4] + 3 leaf groups 96 + leaf description × 2 languages 64 + leaf temperature discussion 32 + leaf behaviour × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2438**.
 
 ### Improvement priorities
 
