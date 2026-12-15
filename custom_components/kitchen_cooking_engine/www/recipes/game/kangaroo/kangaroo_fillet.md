@@ -13,6 +13,7 @@ recommended_doneness: medium_rare
 methods:
 - grill
 - pan_sear
+- sous_vide
 doneness:
 - name: rare
   target_c: 49
@@ -39,7 +40,7 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 2831
+improvement_potential: 2295
 cooking_methods_researched: 1
 quality_assessed: 2026-04-27
 rest_time_min: 5
@@ -58,20 +59,21 @@ Kängurufilé är ryggmuskeln längs var sida av ryggraden och det mest uppskatt
 
 ## Research files by cooking method
 
-- [Pan Sear](./kangaroo_fillet-pan_sear.md) — 2 sources (German Chefkoch, Group D; Australian kangaroowings.au, Group B); Groups A and C needed
-- [Grill](./kangaroo_fillet-grill.md) — 1 source: Australian Meats / Paroo striploin (hot BBQ, 4–7 min a side, 57 °C, rest 5 min); the stub is gone and the leaf now has a temperature discussion
+- [Pan Sear](./kangaroo_fillet-pan_sear.md) — 4 sources (Groups A, B, D); Norwegian source gives 57 °C core — **filled 2026-12-15**
+- [Grill](./kangaroo_fillet-grill.md) — 4 sources (Groups A, B, C); consensus 55–66 °C over three numeric sources — **filled 2026-12-15**
+- [Sous Vide](./kangaroo_fillet-sous_vide.md) — 2 sources (Group B: US, UK), below the gate; registered as a discovered method — **created 2026-12-15**
 
 ## Improvement potential
 
-**2831** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, two leaves at
-8 (neither reaches the four-source gate), 3 leaf recipes 96, 3 leaf culinary-group bonuses 96, 2 leaf
-method descriptions 64, 1 leaf temperature discussion 32, cut preferred temperatures 64, safe
-temperature 32, behaviour 96 (English only).
+2295
+
+Rated 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. Cut file 128; leaves 200 (grill and pan sear at 96 each for meeting the 4–6-source gate; sous vide at 8 for two sources); leaf recipes 320 (10 recipes, each below its own leaf threshold); leaf culinary groups 224 (pan sear 3, grill 3, sous vide 1); leaf method descriptions 64 (two English descriptions in the gated leaves); leaf preferred-temperature discussion 32 (English consensus in grill); cut preferred temperatures 64; safe temperature 32; cut behaviour 96 (English only). No leaf behaviour rows are taken. The German pan-sear record is corrected to Group B, and its inferred temperature note is removed.
 
 ### Improvement priorities
 
-1. Both leaves are one and two sources from the gate; the grill leaf's single source pulls at 57 °C while the cut file's table says 52–54 °C, and the leaf records both figures rather than picking one silently
-2. Missing Groups A and C in both leaves — no South/SE Asian or Middle Eastern/African kangaroo record has been fetched
-3. `kangaroo_fillet-pan_sear` record 1 dates from the Chefkoch archive and carries an inferred pull temperature that its page does not print; it is labelled as inference in the leaf
+1. Sous-vide leaf holds two sources, both Group B — find two more from distinct traditions
+2. Pan-sear leaf has one numeric source and no Group C record — find a Group C pan-sear recipe
+3. Discovered but not yet registered: stir-fry, oven-roast and smoker recipes for kangaroo fillet exist in Japanese, South African, Australian and American sources; a later pass should register and write those leaves
+4. The cut's front-matter doneness table (52–54 °C for medium-rare) sits below the sourced 57 °C figure; align the table at the next pass
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

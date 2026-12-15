@@ -24,7 +24,7 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 1942
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 2
@@ -35,7 +35,7 @@ carryover_temp_c: 2
 
 ## Cut profile
 
-Ground chicken braised in liquid is a moist-heat method that keeps the lean meat from drying out and develops a flavourful sauce simultaneously. Because ground poultry is mixed throughout with bacteria (unlike whole muscle), every part of the meat must reach safe temperature. Braising is forgiving — the surrounding liquid prevents the meat from going above 212 °F (100 °C), but interior temp still easily exceeds 165 °F (74 °C) with adequate cooking time.
+Ground chicken is lean meat from thigh and skin, minced so that every part of the mass must reach the ground-poultry target. It is used in three ways in this cut: loose meat browned and then braised in a sauce, shaped patties or meatballs pan-fried in a skillet, and shaped kebabs or patties grilled over direct heat. Because the meat is lean and crumbly, braising keeps it moist, pan-frying gives a crust, and grilling needs a binder or careful shaping to hold together. The app target is 74 °C; the sources in this cut mostly use colour, time and texture rather than a core figure.
 
 Target internal temperature: **165 °F (74 °C)** — USDA minimum for ground poultry; visual: no pink inside
 
@@ -47,17 +47,20 @@ Kycklingfärs är mald kyckling — oftast av lår och skinn, eftersom bröstfä
 
 ## Research files by cooking method
 
-- [Braise](./ground_chicken-braise.md)
-- [Grill](./ground_chicken-grill.md)
-- [Pan Fry](./ground_chicken-pan_fry.md)
+- [Braise](./ground_chicken-braise.md) — 4 sources; Chinese braise added 2026-12-15; profile rewritten for the pot
+- [Grill](./ground_chicken-grill.md) — 4 sources; groups C only
+- [Pan Fry](./ground_chicken-pan_fry.md) — 4 sources; US patty record added 2026-12-15; groups A and B
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+1942
+
+Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + 3 finished leaves 288 + 12 leaf recipes 384 + 5 leaf groups 160 + 3 leaf descriptions × 2 languages 192 + 3 leaf temperature discussions 96 + 2 leaf behaviour descriptions 64 + cut preferred temperatures 64 + safe temperature 32) = **1942**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Missing Culinary Group B and Culinary Group D tradition(s) — add Culinary Group B and Culinary Group D source recipes to method leaf files — each tradition needs at least one recipe across the method files
-3. Method file `ground_chicken-braise.md` copies parent cut profile — rewrite `ground_chicken-braise.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+1. Group D is missing from the whole cut. Add a Scandinavian, Polish or Russian ground-chicken dish.
+2. The grill leaf is Group C only; add one Group A and one Group B record if found.
+3. None of the leaves has a temperature consensus table, although the pan-fry leaf now publishes a 160 °F pull → 165 °F rested record.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

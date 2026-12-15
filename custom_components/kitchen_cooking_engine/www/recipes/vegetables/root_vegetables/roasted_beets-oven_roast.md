@@ -10,7 +10,7 @@ cut_type: Root Vegetables
 # Roasted Beets × Oven Roast — Recipe Temperature Research
 
 ## Cut profile
-Whole beetroot (*Beta vulgaris*) oven-roasted, still in the skin, at 190–200 °C is the most flavour-preserving technique for beets: the skin protects the flesh from direct heat, preventing the water-soluble betalain pigments (which give beets their vibrant red-purple colour) from leaching out, as they would during boiling. Small-to-medium beets (7–10 cm diameter) take 50–70 minutes; large beets (>10 cm) take 70–90 minutes. Individual foil-wrapped beets cook slightly faster. Pull temperature: 92–96 °C (198–205 °F) at the thickest centre — at this point a skewer inserts with no resistance. MEATER probe inserted through the root end into the geometric centre.
+Oven-roasting whole beets in their skins at 190–200 °C keeps the sweet juices and red-purple colour inside. The skin protects the flesh from direct heat; washing the beets and wrapping them in foil makes the skins slip off easily afterwards. Small to medium beets take 50–70 minutes, larger beets 70–90 minutes. The sources judge doneness by a skewer sliding in with no resistance; the cut's probe target is 92–96 °C at the thickest centre, inserted through the root end.
 
 ## Styckesprofil
 

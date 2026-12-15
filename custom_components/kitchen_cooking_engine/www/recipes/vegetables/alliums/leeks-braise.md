@@ -13,7 +13,7 @@ carryover_temp_c: 2
 # Leeks × Braise — Recipe Temperature Research
 
 ## Cut profile
-Leeks (*Allium ampeloprasum* var. *porrum*) braised are one of the most refined of all vegetable preparations. The long white shafts soften over 20–40 minutes of gentle simmering in stock, wine, or butter-enriched liquid, their sharp raw flavour mellowing to a delicate sweetness. The technique — covering with a cartouche (buttered paper) or lid and cooking barely at simmer — is classical French *étuvée*, used also in British and Flemish cuisines. Leeks are cut in half lengthwise, or left whole and halved after cooking. The internal temperature of a fully braised leek is 82–88 °C (180–190 °F), where the cell walls have fully softened and the shaft is yielding to a paring knife but not collapsed. A MEATER probe is inserted along the axis of the leek into the thickest part of the white base, as far from the cut ends as possible to get a representative reading.
+Braising leeks cooks the long white shafts gently in stock, wine or butter until they soften and turn sweet. The pan is covered with a lid or cartouche and kept at a bare simmer for 20–40 minutes, so the leeks cook through without breaking apart. They are halved lengthwise or left whole and split later. The sources judge by a knife sliding into the white base; the cut's probe target is 82–88 °C, with the probe inserted along the axis into the thickest part of the white base.
 
 ## Styckesprofil
 

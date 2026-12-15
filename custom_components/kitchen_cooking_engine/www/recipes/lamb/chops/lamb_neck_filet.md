@@ -14,6 +14,7 @@ methods:
 - braise
 - pan_sear
 - slow_cooker
+- oven_roast
 doneness:
 - name: rare
   target_c: 49
@@ -48,7 +49,7 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 2983
+improvement_potential: 1975
 cooking_methods_researched: 1
 quality_assessed: 2026-12-12
 rest_time_min: 5
@@ -67,22 +68,22 @@ Lammhalsfilé är den urbenade, rensade muskeln från lammets hals, en lång och
 
 ## Research files by cooking method
 
-- [Braise](./lamb_neck_filet-braise.md) — 1 source collected (Group B South African/French-inspired; Groups A, C, D needed)
-- [Pan Sear](./lamb_neck_filet-pan_sear.md) — stub; pan sear recipes not yet sourced
-- [Slow Cooker](./lamb_neck_filet-slow_cooker.md) — 1 fetched source (BBC Food, British: 700 g neck fillet chunks, 4½–5½ h high or 6–8 h low, no stated temperature) — **filled 2026-12-12**
+- [Braise](./lamb_neck_filet-braise.md) — 4 sources, all four culinary groups; no source states an internal temperature — **filled 2026-12-15**
+- [Pan Sear](./lamb_neck_filet-pan_sear.md) — 4 sources (Groups A and B); Greek source pulls at 58–60 °C — **filled 2026-12-15**
+- [Slow Cooker](./lamb_neck_filet-slow_cooker.md) — 4 sources (Groups B and C); no source states an internal temperature — **filled 2026-12-15**
+- [Oven Roast](./lamb_neck_filet-oven_roast.md) — 2 sources (Groups A and B), below the gate; registered as a discovered method — **created 2026-12-15**
 
 ## Improvement potential
 
-2983
+1975
 
-Rated 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. None of the three leaves meets the 4–6-source gate: `braise` holds one source, `slow_cooker` one after this pass, `pan_sear` none. Leaf recipe rows total 2, leaf culinary-group instances 2, and no leaf carries a method description or a temperature discussion. The cut file holds no recipes of its own. The reading is the highest of this batch because almost every 32- and 96-point row is still open on a three-leaf cut, and the two empty leaves are the cheapest work left in the file.
-
-**Open doubt.** The `braise` leaf's status line files its South African/French-inspired source as Culinary Group B. South Africa is not a Group B territory under the project's table — it belongs to Group C — so that group assignment needs checking against the leaf before it is counted again.
+Rated 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. Cut file 128; leaves 296 (three leaves at 96 for meeting the 4–6-source gate, the new oven-roast leaf at 8 for two sources); leaf recipes 448 (14 recipes, all below the meat threshold within their own leaf); leaf culinary groups 320 (braise 4, pan sear 2, slow cooker 2, oven roast 2); leaf method descriptions 96 (three English descriptions; the two-source oven-roast leaf has no analysis sections because the collection gate is not met); cut preferred temperatures 64; safe temperature 32; cut behaviour 96 (English only; the Swedish profile does not reason about temperature). No leaf has a numeric temperature consensus, so no leaf preferred-temperature row is taken. The South African braise source is now filed as Group C, as the table requires.
 
 ### Improvement priorities
 
-1. Pan sear and slow cooker leaves empty — find recipes with full ingredient quantities
-2. Braise leaf incomplete — add 3–5 more sources from Groups A, C, D traditions
-3. Missing Groups A, C, D — find recipes from East/South Asian, African/Middle Eastern, and Scandinavian traditions
+1. Oven-roast leaf below the gate — find 2–4 more sourced oven-roast neck fillet recipes, including a Group C or D record
+2. Pan-sear leaf has only Groups A and B — find a Group C or D pan-sear recipe
+3. Slow-cooker leaf has only Groups B and C — find a Group A or D slow-cooker recipe
+4. No numeric endpoint in braise, slow cooker or oven roast; the Greek pan-sear source is the only temperature figure
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

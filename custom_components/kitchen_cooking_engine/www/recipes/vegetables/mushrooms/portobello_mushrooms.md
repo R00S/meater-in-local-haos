@@ -30,8 +30,8 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 1538
+cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
 rest_time_max: 2
@@ -55,12 +55,14 @@ Portobellosvampen är den mogna formen av samma art som champinjonen — *Agaric
 - [Sauté](./portobello_mushrooms-saute.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+1538
+
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 + 18 leaf recipes 400 [6: 112; three of 4: 96 each] + 7 leaf groups 224 + 4 leaf descriptions × 2 languages 256 + 6 leaf preferred-temperature languages 192 + 1 leaf behaviour description × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1538**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Cut profile lacks anatomy — expand the cut profile with anatomical details: where on the animal, which muscle/structure, why it matters for cooking
-3. Method file `portobello_mushrooms-air_fryer.md` copies parent cut profile — rewrite `portobello_mushrooms-air_fryer.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+1. Group C and Group D are missing. Add a Middle Eastern, Latin American or Nordic recipe.
+2. No leaf has a temperature consensus table. The air-fryer leaf was rebuilt on six fetched US recipes, replacing three cookbook adaptations.
+3. The oven-roast and sauté leaves still rely on cookbook-inspired records.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

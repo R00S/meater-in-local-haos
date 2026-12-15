@@ -24,7 +24,7 @@ Strutsfilé bräseras sällan, eftersom det magra köttet blir torrt av lång ti
 
 ### 1. Straußenfilet mit Koriander und Rotwein (inspired by Chefkoch.de)
 **Inspired by**: https://www.chefkoch.de/rezepte/1314531236162795/Straussenfilet-mit-Koriander-und-Rotwein.html  
-**Tradition**: German home cooking — **Culinary Group D** (Scandinavian/Baltic/Slavic/European)  
+**Tradition**: German home cooking — **Culinary Group B** (Central European)  
 **Rating**: 4/5 stars (1 review)  
 **Serves**: 2 · **Prep**: 15 min · **Cook**: ~40 min (20 min simmer + 20 min reduction)
 
@@ -45,10 +45,14 @@ Strutsfilé bräseras sällan, eftersom det magra köttet blir torrt av lång ti
 
 **Note from recipe author**: *Coriander is a matter of taste — start with 2 tsp and adjust.*
 
-**Temperature note**: No probe temperature given; the recipe relies on a 40-minute total simmer time. Based on the low-heat braising profile, internal temperature will reach approximately 70–80°C / 158–176°F. Well above the USDA minimum of 74°C / 165°F for poultry. The recipe is a braise/simmer, not a quick pan sear.
+**Probe and endpoint**: Insert the probe into the thickest cube, away from fat. **Pull temperature: not stated by source** — the source relies on a 40-minute total simmer. Final serving temperature: **not stated by source**.
 
 ---
 
+## Collection status and search log
+
+**In-progress** — 1 source recipe (Group B, German). The 2026-12-15 search found braised ostrich recipes only for neck, thigh, shank and diced ostrich, not for the fillet: Food Network UK (diced ostrich), Aftouch-cuisine (thigh), American Ostrich Farms (neck), TASTE (neck) and BonFeu (stew meat) were read but not counted, because they are not this cut. The fillet braise remains below the 4–6-source gate, so no analysis sections are written.
+
 > ⚠️ **COLLECTION INCOMPLETE** — Only 1 of 4–6 required source recipes is present.  
-> Missing: Culinary Group A (East/South/SE Asian), Culinary Group B (European/Australasian), Culinary Group C (South African/Middle Eastern/African).  
+> Missing: Culinary Group A (East/South/SE Asian), Culinary Group C (South African/Middle Eastern/African) and a second Group B record.  
 > Analysis sections must NOT be written until collection is complete.

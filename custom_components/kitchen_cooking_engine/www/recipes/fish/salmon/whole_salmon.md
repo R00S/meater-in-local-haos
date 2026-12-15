@@ -14,6 +14,9 @@ methods:
 - oven_bake
 - grill
 - smoker
+- poach
+- steam
+- salt_bake
 doneness:
 - name: medium_rare
   target_c: 49
@@ -40,8 +43,8 @@ doneness:
   max_c: 66
   max_f: 150
   usda_safe: true
-improvement_potential: 2878
-cooking_methods_researched: 0
+improvement_potential: 2286
+cooking_methods_researched: 1
 quality_assessed: 2026-05-26
 rest_time_min: 5
 rest_time_max: 10
@@ -59,21 +62,24 @@ Hel lax är en hel fiskkropp med skinn, ryggrad och revben kvar, med eller utan 
 
 ## Research files by cooking method
 
-- [Oven Bake](./whole_salmon-oven_bake.md)
-- [Grill](./whole_salmon-grill.md)
-- [Smoker](./whole_salmon-smoker.md)
+- [Oven Bake](./whole_salmon-oven_bake.md) — 4 complete sources (Groups B, C, D); no internal temperature — **filled 2026-12-15**
+- [Grill](./whole_salmon-grill.md) — 3 complete sources (Groups B, C, D); two numeric (60 °C, 140 °F) — **rewritten 2026-12-15**
+- [Smoker](./whole_salmon-smoker.md) — 1 whole-fish source (Group D, Ukrainian); stub replaced — **rewritten 2026-12-15**
+- [Poach](./whole_salmon-poach.md) — 1 source (Group C), registered as a discovered method — **created 2026-12-15**
+- [Steam](./whole_salmon-steam.md) — 1 source (Group B), registered as a discovered method — **created 2026-12-15**
+- [Salt Bake](./whole_salmon-salt_bake.md) — 1 source (Group B), registered as a discovered method — **created 2026-12-15**
 
 ## Improvement potential
 
-2878
+2286
 
-How the number was reached is written in he branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
+Rated 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3350 (fish), threshold 4. Cut file 128; leaves 136 (oven bake at 96 for meeting the 4–6-source gate; grill, smoker, poach, steam and salt bake at 8 each); leaf recipes 352 (11 recipes, each within its own leaf threshold); leaf culinary groups 320 (oven bake 3, grill 3, and one in each of the four short leaves); leaf method descriptions 32 (English description in oven bake; short leaves have no analysis sections); cut preferred temperatures 64; safe temperature 32. No leaf has a numeric temperature consensus, and the cut profile does not reason about behaviour at multiple temperatures, so those rows are zero. `cooking_methods_researched` was set to 1 after the method survey and the registration of poach, steam and salt bake.
 
 ### Improvement priorities
 
-1. **No leaf is finished, and one is empty.** `oven_bake` holds four records and `grill` three; `smoker` holds none and is a registered stub. No leaf has a `## Temperature consensus` table or a method description, so the system counts three stubs (24) where three finished leaves would give 288. This is the largest single gain in the cut and it needs sources before it can be claimed.
-2. **The method survey was not done.** `cooking_methods_researched` stays 0. A whole fish is also baked in salt, poached and grilled in a cage; none of those was checked, and no new source was fetched in this pass.
-3. **The culinary groups were not established.** The seven records that exist were not re-read for their traditions this pass, so their group bonus is counted at zero rather than guessed.
-4. **The rating is high on purpose.** Nothing was improved here, only measured: 2878 says the cut has almost all of its work left, not that it is bad.
+1. Grill leaf holds three complete sources from distinct traditions — one more full source would meet the gate
+2. Smoker, poach, steam and salt bake leaves hold one source each — fill each to four
+3. No whole-salmon leaf has a numeric temperature consensus; the two grill figures (60 °C, 140 °F) agree but the leaf is below the gate
+4. Group A is absent from every leaf; an in-language East or South Asian whole-salmon recipe would close it
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

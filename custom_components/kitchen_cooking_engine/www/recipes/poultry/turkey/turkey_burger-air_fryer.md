@@ -121,3 +121,33 @@ Förvärm och lägg i ett lager, annars blir ytan ångad i stället för brynt. 
 6. Repeat with second batch. Rest 3 minutes. Build with rocket, tomato, mayo and Cheddar. Final serving temperature: **74–76 °C / 165–169 °F** (lemon-bright, tarragon-perfumed, juicy).
 
 ---
+
+### 5. Juicy Air Fryer Turkey Burgers with Indian Masala (Alonna, MyIndianStove, Indian-inspired)
+**Inspired by**: Alonna (Alonna Smith), MyIndianStove, https://myindianstove.com/air-fryer-turkey-burgers/ (published 2022-08-05; fetched 2026-12-15). Parsi-inspired Indian masala burger — **Culinary Group A**.
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 10–12 min · **Rest**: 5 min
+
+**Ingredients**
+- 1 lb ground turkey, ideally dark meat
+- ½ cup onion, finely minced
+- 1 tsp ground cumin
+- 1 tsp ground coriander
+- 1 tsp garam masala
+- 1½ tsp Kashmiri ground red chilli, or ½ tsp cayenne
+- 1½ tbsp ginger garlic paste
+- 2 tsp small green chilli, finely chopped
+- ½ cup chopped cilantro
+- 1 large egg, or 2 tbsp thick plain yoghurt
+- 1 scant tsp sea salt
+- 2 tbsp ghee or oil
+- 2 tsp Worcestershire sauce, optional
+- 4 burger buns, optional
+
+**Method**
+1. Mix all the ingredients thoroughly. Optionally fry a small piece to check the seasoning. Patties can be shaped up to 24 hours ahead.
+2. Divide into 4 portions and form ½-inch-thick patties with a ¼-inch depression in the centre.
+3. Put 2 patties in the air-fryer basket and cook at **350 °F / 180 °C for 5 minutes**. Flip and cook **5 minutes more**. Insert the MEATER probe horizontally into the thickest patty after flipping.
+4. **Pull at 160 °F / 70 °C.** If the centre is not there, cook 1–2 minutes more. The source says the temperature rises about 5 degrees while resting.
+5. Rest **5 minutes** under foil.
+6. Final serving temperature: **165 °F / 75 °C** (ground poultry, rested). Serve with chutney, onion, tomato and lettuce.
+
+---

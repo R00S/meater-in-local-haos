@@ -23,7 +23,7 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 2431
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -42,16 +42,19 @@ Fläsktunga är den mindre och mildare släktingen till nöttungan, men struktur
 
 ## Research files by cooking method
 
-- [Braise](./pork_tongue-braise.md)
-- [Slow Cooker](./pork_tongue-slow_cooker.md)
+- [Braise](./pork_tongue-braise.md) — 4 sources (UK, Mexico, US, Sweden); method profile rewritten 2026-12-15; groups B, C and D
+- [Slow Cooker](./pork_tongue-slow_cooker.md) — 5 sources; Mexican slow-cooker tongue added 2026-12-15; covers Groups A, B, C and D
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2431
+
+Rated 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 2 finished leaves 192 + 9 leaf recipes 288 + 7 leaf groups 224 + 2 leaf descriptions × 2 languages 128 + leaf preferred-temperature discussion 32 + safe temperature 32) = **2431**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Method file `pork_tongue-braise.md` copies parent cut profile — rewrite `pork_tongue-braise.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-3. Missing Culinary Group C tradition(s) — add Culinary Group C source recipes to method leaf files — each tradition needs at least one recipe across the method files
+1. No leaf has a temperature consensus table, and the cut profile does not state a temperature target in its body. Add numeric source data or write the missing temperature discussion.
+2. The braise leaf remains Groups B, C and D only; add a Group A braised pork tongue (Chinese, Filipino or Vietnamese) if found.
+3. The slow-cooker leaf now covers all four groups, including the first Vietnamese and Mexican records.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

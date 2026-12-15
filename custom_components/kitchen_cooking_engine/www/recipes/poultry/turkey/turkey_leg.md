@@ -32,7 +32,7 @@ doneness:
   max_f: 180
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 2190
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -67,15 +67,18 @@ Kalkonklubban är den nedre delen av benet — skenbenet med omgivande mörkt k�
 | Method | Leaf file | Status |
 |--------|-----------|--------|
 | oven_roast | turkey_leg-oven_roast.md | ✅ 4 sources (Groups B, C, D×2; Group A gap noted) |
-| smoker | *not yet created* | ⬜ africanbites.com/smoked-turkey-legs/ is a ready source (Group C) |
+| smoker | turkey_leg-smoker.md | ⚠️ 3 sources (US ×2, Jamaican jerk) — short of the four-record floor; rebuild 2026-12-15 |
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2190
+
+Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + one finished leaf 96 + one short leaf 8 + 7 leaf recipes 224 + 5 leaf groups 160 + 2 leaf descriptions × 2 languages 128 + 1 leaf temperature discussion 32 + 3 leaf behaviour descriptions 96 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2190**.
 
 ### Improvement priorities
 
-1. Create `turkey_leg-smoker.md` — africanbites.com/smoked-turkey-legs/ is a ready Group C source; need 3 more sources
-2. Find Group A source — Filipino/Thai/Indonesian turkey recipe for oven_roast leaf
+1. The smoker leaf has three fetched records (Hey Grill Hey, The Black Peppercorn, 84th&3rd) and remains one short of the four-record floor. Add an Asian or European smoked turkey leg if found.
+2. Group A is still missing from the oven leaf. A Group A oven record would widen the cut's coverage.
+3. The oven leaf remains the main numeric source (four records with a consensus table); the smoker leaf's three records publish 175 °F, 180 °F and 75 °C.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

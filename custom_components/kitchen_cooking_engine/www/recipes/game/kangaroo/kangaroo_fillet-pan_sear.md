@@ -1,3 +1,15 @@
+<!-- KCE:CUT_METHOD
+type: cut_method
+slug: kangaroo_fillet
+method: pan_sear
+name: Kangaroo Fillet × Pan Sear
+category: game
+meat: kangaroo
+cut_type: Kangaroo
+rest_time_min: 5
+rest_time_max: 10
+carryover_temp_c: 3
+-->
 # Kangaroo Fillet × Pan Sear — Recipe Temperature Research
 
 ## Cut profile
@@ -8,13 +20,13 @@ The kangaroo fillet (backstrap) is ideal for pan searing: its thin, lean profile
 
 Känguru-filé (ryggsträng) lämpar sig idealiskt för pannstekning: dess tunna, magra profil värms upp snabbt vid mycket hög värme och utvecklar en mörk, karameliserad Maillard-skorpa på 2–3 minuter per sida med ett varmt rött inre kvar.
 
-Ryggsträngen är ännu tunnare än känguru-rumps, varför timingprecision är mer kritisk: 2 minuter per sida vid maximal värme är tillräcklig för medium-rare i filéer under 3 cm tjocka. Sond insatt längsvis (parallellt med filén, mot mitten) är det mest exakta tillvägagångssättet. Vilotid 5 minuter obligatorisk. Innertemperatur: **52–55 °C** (126–131 °F). Eftertillagning: 2–4 °C.
+Ryggsträngen är ännu tunnare än känguru-rumps, varför timingprecision är mer kritisk: 2 minuter per sida vid maximal värme är tillräcklig för medium-rare i filéer under 3 cm tjocka. Sond insatt längsvis (parallellt med filén, mot mitten) är det mest exakta tillvägagångssättet. Vilotid 5 minuter obligatorisk. Innertemperatur: **57 °C**. Eftertillagning: 2–4 °C.
 
 ## Source recipes
 
 ### 1. Kängurufilet mit Pflaumensauce, geschmorten Kirschtomaten und Potatoes Wedges (inspired by Chefkoch.de)
 **Inspired by**: https://www.chefkoch.de/rezepte/307911111108186/Kaengurufilet-mit-Pflaumensauce-geschmorten-Kirschtomaten-und-Potatoes-Wedges.html  
-**Tradition**: German home cooking — **Culinary Group D** (Slavic/Baltic/European)  
+**Tradition**: German home cooking — **Culinary Group B** (Central European)  
 **Rating**: 4.3/5 stars (12 reviews)  
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 40 min (incl. 8–10 min oven finish) · **Rest**: 5 min
 
@@ -57,7 +69,7 @@ Ryggsträngen är ännu tunnare än känguru-rumps, varför timingprecision är 
 7. Remove from oven and rest for 5 minutes.
 8. Slice fillet and serve with plum sauce, cherry tomatoes, and potato wedges.
 
-**Temperature note**: No explicit probe temperature given; recipe relies on timing. Based on 8–10 min oven finish at 190°C, the fillet reaches approximately **55–58°C / 131–136°F** (medium) at the centre. For medium-rare, reduce oven time to 6–7 minutes and **pull at ≈54°C / 130°F**.
+**Probe and endpoint**: Insert the probe into the thickest part of the fillet. **Pull temperature: not stated by source** — the source uses timing (8–10 minutes in a 190 °C oven). Final serving temperature: **not stated by source**. No temperature is inferred here.
 
 ---
 
@@ -101,10 +113,62 @@ Ryggsträngen är ännu tunnare än känguru-rumps, varför timingprecision är 
 7. Rest a further 2–3 minutes; slice thinly across the grain.
 8. Serve with pesto, creamy mashed potatoes, and crisp green salad; finish with a few drops of clarified butter.
 
-**Temperature note**: No explicit pull temperature given; recipe uses visual/timing cues. Based on standard Australian practice for kangaroo backstrap (see kangaroo_steak-pan_sear.md), medium-rare is **pull at 52–54°C (126–130°F)**, serving at **55–58°C (131–136°F)** after rest.
+**Probe and endpoint**: Insert the probe into the thickest part of the backstrap. **Pull temperature: not stated by source** — the source uses visual and timing cues. Final serving temperature: **not stated by source**. No temperature is inferred here.
 
 ---
 
-> ⚠️ **COLLECTION INCOMPLETE** — Only 2 of 4–6 required source recipes are present.  
-> Missing: Culinary Group A (East/South/SE Asian), Culinary Group C (African/Middle Eastern/Caribbean).  
-> Analysis sections must NOT be written until collection is complete.
+---
+
+### 3. Stefan Boer — Kangaroo tataki with ponzu dressing (Japanese technique)
+**Inspired by**: Stefan Boer, Stefan's Gourmet Blog, "Kangaroo Tataki with Ponzu Dressing"; https://stefangourmet.com/2024/11/15/kangaroo-tataki-with-ponzu-dressing/ (fetched 2026-12-15).
+**Tradition**: Japanese technique — **Culinary Group A** (East Asian; published by a Dutch cook).
+**Serves**: 4 appetiser · **Prep**: 1 h salting + 10 min · **Cook**: brief sear · **Rest**: chill
+
+**Ingredients**
+- 225 g kangaroo fillet
+- 1 tbsp sake, 2 tsp mirin, 1 tbsp rice vinegar
+- 1½ tbsp Japanese soy sauce
+- ½ tbsp lemon juice, ½ tbsp lime juice
+- 2 tbsp scallion greens, iced
+- Salt, neutral vegetable oil
+
+**Method**
+1. Salt the fillet, cover and refrigerate at least 1 hour. Slice the scallion greens and soak in ice water.
+2. Pat the meat dry and sear it briefly on all sides over very high heat in a little neutral oil.
+3. Cool to room temperature, then chill. Reduce the sake and mirin by half, take off the heat and add the vinegar, soy, lemon and lime juice.
+4. Insert the probe into the thickest part of the fillet. **Pull temperature: not stated by source** — the source requires the inside to stay rare. Slice thinly against the grain. Final serving temperature: **not stated by source**. Drain the scallions and serve with the ponzu.
+
+---
+
+### 4. Edels Mat — Kengurufilet med grønnsaker, fløtegratinerte poteter og portvinsaus (Norwegian)
+**Inspired by**: Edels Mat, "Kengurufilet med grønnsaker, fløtegratinerte poteter & portvinsaus"; https://edelsmatvin.blogspot.com/2022/04/kangaroo-kengurufilet-med-grnnsaker.html (fetched 2026-12-15).
+**Tradition**: Norwegian — **Culinary Group D** (Nordic).
+**Serves**: 4 · **Prep**: 20 min · **Cook**: about 6 min · **Rest**: 5–10 min
+
+**Ingredients**
+- 600 g kangaroo fillet
+- 200 g button mushrooms, 150 g carrots, 150 g green asparagus beans
+- Tarragon, salt and pepper
+- Port sauce: 2 shallots, butter, 1 tsp brown sugar, 1 dl port, 5 dl game or meat stock, 2 tbsp cornstarch, 6 tbsp water, salt, pepper, 2 tbsp butter
+- Gratinated potatoes, to serve
+
+**Method**
+1. Defrost the fillet overnight in the fridge and temper it 30 minutes at room temperature.
+2. Make the potato gratin and the sauce: sweat the shallots, caramelise with the sugar, reduce the port by half, add the stock and reduce by half, thicken with the cornstarch slurry, season, strain and finish with cold butter.
+3. Heat a pan with oil and butter and fry the fillets **3 minutes per side for medium**; season.
+4. Insert the probe into the thickest part of the fillet. **Pull at 57 °C** (135 °F), the core temperature the author recommends for kangaroo fillet.
+5. Rest **5–10 minutes** under foil, slice, and serve with the sautéed mushrooms, carrots, beans and sauce. Final serving temperature: **not stated by source** after the rest.
+
+---
+
+## What makes this method special
+Pan-searing is the direct, high-heat way to cook kangaroo fillet: a very hot pan sets a dark crust in minutes while the very lean, fine-grained centre stays rare to medium. The fillet has no fat cap to protect it, so the sear must be quick and the rest short. The four sources show a German plum-sauce pan roast, an Australian Cabernet-marinated backstrap, a Japanese tataki seared briefly and served rare, and a Norwegian pan-fry at 57 °C. Only the Norwegian source states a core temperature; the others cook by time and visual cues.
+
+## Summary
+Pan-searing gives kangaroo fillet a dark crust and a juicy, rosy centre in a few minutes, which suits its very lean, tender grain. It is a good match for the fillet when the pan is very hot and the cook stops early; the risk is drying the meat beyond medium. Rest briefly and slice across the grain.
+
+## Collection status and search log
+
+**Collection complete for the 4–6-source gate** — 4 source recipes (Groups A, B and D); one numeric source (Norway, 57 °C). With fewer than 3 numeric sources, no `## Temperature consensus` is opened. The German source is corrected from Group D to Group B (Germany is Central Europe), and its inferred temperature note is removed. Searched in English, German, Norwegian, Japanese and Swedish; no Group C pan-sear kangaroo fillet recipe with full quantities was found.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-15. Four source recipes with full ingredients and numbered steps; method description and summary written; inferred temperatures removed.

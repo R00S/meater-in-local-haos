@@ -24,8 +24,8 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 1823
+cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-27
 rest_time_min: 10
 rest_time_max: 15
@@ -43,15 +43,20 @@ Tunna revbensspjäll — spareribs — sitter på den bakre delen av bröstkorge
 
 ## Research files by cooking method
 
-- [Oven Roast](./spare_ribs-oven_roast.md)
+- [Grill](./spare_ribs-grill.md) — 6 fetched US records; created 2026-12-15
+- [Oven Roast](./spare_ribs-oven_roast.md) — 4 records; groups B and D
+- [Smoker](./spare_ribs-smoker.md) — 5 fetched US records; created 2026-12-15
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+1823
+
+Rated 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 3 finished leaves 288 + 15 leaf recipes 480 + 4 leaf groups 128 + 3 leaf descriptions × 2 languages 192 + 5 leaf preferred-temperature languages 160 + 5 leaf behaviour languages 160 + cut preferred temperatures 64 + safe temperature 32) = **1823**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched
-2. Missing `spare_ribs-grill.md`, `spare_ribs-smoker.md`
-3. Groups A, C missing
+1. Groups A, C and D are missing. All new grill and smoker records are US; the oven leaf covers Danish and German/Austrian traditions only.
+2. The two new leaves have no non-US source; add an Asian or Latin American spare-rib recipe.
+3. The smoker leaf has a consensus table on 195–203 °F; the grill leaf spans 145–205 °F because one source stops at the food-safety minimum.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

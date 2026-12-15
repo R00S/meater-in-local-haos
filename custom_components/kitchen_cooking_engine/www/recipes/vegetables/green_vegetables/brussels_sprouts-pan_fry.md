@@ -10,7 +10,7 @@ cut_type: Green Vegetables
 # Brussels Sprouts × Pan Fry — Recipe Temperature Research
 
 ## Cut profile
-Brussels sprouts (*Brassica oleracea* var. *gemmifera*) pan-fried (halved, cut-face-down in a hot pan) is the fastest technique for intensely caramelised results: 8–12 minutes in a cast-iron or heavy pan achieves charred cut faces and a tender interior. Unlike sautéing (which involves frequent tossing), pan-frying holds the cut face in contact with the hot surface for an extended sear. Pull temperature: 82–88 °C (180–190 °F). MEATER probe through outer leaves of the largest sprout into the core.
+Pan-frying Brussels sprouts cut-side down in a heavy skillet gives a deep brown crust and a tender centre in 8–16 minutes. The pieces stay still at first so the cut face can caramelise, then are turned or stirred. The sources judge by a dark sear, browning all over and a tender-crisp centre; the cut's probe target is 82–88 °C, with the probe through the outer leaves into the core.
 
 ## Styckesprofil
 
@@ -34,18 +34,49 @@ Brysselkål (*Brassica oleracea* var. *gemmifera*) pannstekta (halverade, snitty
 
 ---
 
-### 2. Pan-Fried Brussels Sprouts with Doubanjiang (inspired by Fuchsia Dunlop)
-**Inspired by**: Fuchsia Dunlop, *Every Grain of Rice* (W. W. Norton, 2012); dry-fry technique adapted for Brussels sprouts.
-**Serves**: 4 · **Prep**: 5 min · **Cook**: 10–12 min · **Rest**: 2 min
+### 2. Sauteed Brussels Sprouts (Holly Nilsson, Spend With Pennies, United States)
+**Inspired by**: Holly Nilsson, Spend With Pennies, https://www.spendwithpennies.com/sauteed-brussel-sprouts/ (published 2019-11-10; updated 2022-11-19; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 13–16 min · **Rest**: not stated
 
 **Ingredients**
-- 500 g Brussels sprouts, halved; 3 tbsp neutral oil; 1 tbsp Pixian doubanjiang; 2 garlic cloves, thinly sliced; 1 tbsp light soy sauce; 1 tsp sugar; ½ tsp sesame oil
+- 1 lb Brussels sprouts
+- 1 tbsp olive oil
+- 1 tbsp butter
+- 1 clove garlic, minced
+- ¼ cup shredded Parmesan, optional
+- Kosher salt and black pepper, to taste
 
 **Method**
-1. Heat a wide, heavy pan over high heat. Add oil; when smoking, place sprouts cut-face-down; do not stir.
-2. Insert MEATER probe; cook 5–6 min undisturbed until charred.
-3. Add doubanjiang and garlic; toss; cook 2–3 more minutes. Add soy sauce and sugar; toss.
-4. **Pull at 84–88 °C (183–190 °F).** Drizzle sesame oil. Final serving: **84–88 °C / 183–190 °F** (charred, spicy-umami, Chinese).
+1. Trim the bottoms, remove discoloured leaves and halve the sprouts top to bottom, cutting large ones into thirds.
+2. Heat the oil in a large skillet over **medium-high heat**. Add the sprouts cut-side down and cook **12–15 minutes**, stirring occasionally, until tender-crisp and browned; do not stir too much. An optional 2 tbsp water helps them steam faster.
+3. Push the sprouts to one side, add the butter and garlic and cook **about 1 minute** until fragrant. Toss together and season with salt and pepper. Off the heat, sprinkle with Parmesan if using.
+4. Insert the MEATER probe through the outer leaves into the core. **Pull temperature: not stated by source**; the source judges by tender-crisp browning and a cut-side sear.
+5. Final serving temperature: **not stated by source**. Serve hot.
+
+---
+
+### 3. Sauteed Brussels Sprouts (Erin Clarke, Well Plated, United States)
+**Inspired by**: Erin Clarke, Well Plated, https://www.wellplated.com/sauteed-brussels-sprouts/ (published 2019-10-23; updated 2025-10-28; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 11–16 min · **Rest**: not stated
+
+**Ingredients**
+- 1 lb Brussels sprouts, trimmed and halved
+- 2 tbsp extra-virgin olive oil
+- ½ tsp kosher salt
+- ¼ tsp ground black pepper
+- 1 tbsp balsamic vinegar or lemon juice
+- 1–2 tbsp raw pine nuts or chopped walnuts, almonds or pecans, optional
+- Chopped fresh herbs, optional
+- A handful of Parmesan, feta or goat cheese, optional
+
+**Method**
+1. Heat a large cast-iron or heavy-bottomed skillet over **medium-high for 4 minutes**. Add the oil, swirl, then add the sprouts and prod as many as possible cut-side down.
+2. Leave completely undisturbed **5–8 minutes**, until dark caramelised on the cut face. Add salt and pepper, stir and cook **6–8 minutes more**, stirring every few minutes, until browned all over and just tender inside.
+3. Off the heat, stir in the vinegar and then the nuts; the residual heat toasts them. Return to low heat if needed. Sprinkle with herbs if using and serve hot.
+4. Insert the MEATER probe through the outer leaves into the core. **Pull temperature: not stated by source**; the source judges by a dark sear, browning all over and a just-tender centre.
+5. Final serving temperature: **not stated by source**. Serve hot.
+
+---
 
 ---
 

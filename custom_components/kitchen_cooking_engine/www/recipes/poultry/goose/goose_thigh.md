@@ -32,7 +32,7 @@ doneness:
   max_f: 180
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 2070
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-10-26
 rest_time_min: 10
@@ -92,7 +92,9 @@ De hämtade recepten i de två bladen pekar åt samma håll: gåslåret behöver
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2070
+
+Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + 2 finished leaves 192 + 8 leaf recipes 256 + 3 leaf groups 96 + 2 leaf descriptions × 2 languages 128 + 2 leaf temperature discussions 64 + 4 leaf behaviour languages 128 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2070**.
 
 ### Registry correction recorded this pass
 

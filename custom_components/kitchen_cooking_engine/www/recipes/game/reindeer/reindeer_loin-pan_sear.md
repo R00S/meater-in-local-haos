@@ -73,15 +73,83 @@ at 125 °C, which is the same idea at a slightly hotter oven.
 
 ---
 
-> ⚠️ **COLLECTION INCOMPLETE** — 1 of 4–6 required source recipes present.
-> Missing: Culinary Group A, B and C records for pan-seared reindeer loin, and a second Group D
-> record from Norway or Sweden so the consensus rests on two countries.
+---
 
-## Temperature discussion
+### 2. Visit Norway / The Norwegian Cookbook — Tenderloin of reindeer (Norwegian)
+**Inspired by**: Visit Norway, "The Norwegian Cookbook": Gunnar Jensen, Maku restaurant, Sorrisniva, Alta, "Reinsdyr – Tenderloin of reindeer"; https://www.visitnorway.com/things-to-do/food-and-drink/the-norwegian-cookbook/tenderloin-of-reindeer (fetched 2026-12-15).
+**Tradition**: Norwegian Arctic/Kven — **Culinary Group D** (Nordic).
+**Serves**: 4 · **Prep**: 10 min · **Cook**: about 3½ min · **Rest**: rest until 45–50 °C
 
-The leaf's front matter carries a 52–54 °C pull for medium-rare; this source's "medium minus" band is
-50–55 °C, and its medium is 55–60 °C, so the two agree at the low end and the source deliberately
-runs a few degrees higher for a firmer centre. Its 65 °C ceiling is the number to hold on to: it is
-where the Finnish producer says the flavour changes, and it sits below the 70 °C that Swedish
-food-safety guidance uses for minced meat — this is whole muscle, where the surface is the safety
-point and the interior is a choice.
+**Ingredients**
+- 150–200 g reindeer tenderloin per portion
+- 1 tbsp sunflower oil, 1 tbsp butter
+- 1 tbsp thyme, 2 garlic cloves, salt
+- Sides: marinated beets; creamy mushroom sauce; celeriac cream (see source)
+
+**Method**
+1. Salt the meat about 5 minutes before frying. Heat a frying pan to medium-high, add the sunflower oil and the meat and turn roughly every minute.
+2. After **3 minutes**, add the thyme, butter and garlic and remove the pan from the heat, spooning the melted butter and herbs over for about **30 seconds**.
+3. Insert the probe into the thickest part of the fillet. **Pull temperature: not stated by source** — the source says the meat should be **45–50 °C when fully rested**. Final serving temperature: **45–50 °C** after resting.
+4. Slice and serve with the beets, mushroom sauce and celeriac cream.
+
+---
+
+### 3. Swedish Wild — Reindeer sirloin with game sauce (Swedish)
+**Inspired by**: Johan Löfström, Swedish Wild, "Reindeer sirloin with game sauce"; https://swedishwild.com/blogs/wild-game-cone-recipe/enkla-viltrecept-helstekt-renytterfile (fetched 2026-12-15).
+**Tradition**: Swedish — **Culinary Group D** (Nordic).
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 30 min · **Rest**: about 10 min
+
+**Ingredients**
+- 600 g trimmed reindeer tenderloin
+- Sauce: 4 dl cream; 0.5 dl game stock or veal stock mixed with water; 2–3 tbsp dried crushed chanterelles; 4 juniper berries; 2 tsp soy; 2 tsp blackcurrant jelly; black pepper
+
+**Method**
+1. Salt the tenderloin lightly and fry it on all sides in a hot frying pan.
+2. Insert the probe into the thickest part of the fillet. **Pull at 52–53 °C** (126–127 °F).
+3. Rest under baking paper or a towel, not foil; the temperature rises a few degrees to about **56 °C** in about **10 minutes**. Final serving temperature: **56 °C / 133 °F** (medium-rare).
+4. Boil the cream and stock, simmer low, add the crushed chanterelles, juniper, soy, jelly and pepper and reduce by half; serve with the sliced meat.
+
+---
+
+### 4. UAF / Kapi'olani — Spiced reindeer with peach and cranberry compote (American)
+**Inspired by**: University of Alaska Fairbanks Reindeer Research Program and Kapi'olani Community College, recipe #40, *Reindeer Recipes* (MP 2015-01); https://www.uaf.edu/afes/publications/database/miscellaneous-publications/files/pdfs/MP_2015-01.pdf (fetched 2026-12-15).
+**Tradition**: American — **Culinary Group B** (North American).
+**Serves**: 4 · **Prep**: 15 min · **Cook**: pan-sear · **Rest**: a few minutes
+
+**Ingredients**
+- 4 × 4 oz reindeer tenderloin
+- 2 tsp toasted ground cumin, 2 tsp toasted ground coriander, 1 tsp toasted ground fennel, 2 tsp dried thyme, 2 tsp dried oregano, ¼ tsp cayenne, ¼ tsp black pepper, salt
+- 1 oz butter
+- Compote: 1 oz dried cranberries, 2 oz cranberry juice, 1 oz butter, 2 peaches (wedges), pinch cinnamon, salt
+- Salad: fennel, orange segments, arugula, citrus-honey vinaigrette
+
+**Method**
+1. Mix the spices and salt; season the meat.
+2. Brown the meat in butter and cook until the internal temperature reaches **130 °F**.
+3. Insert the probe into the thickest part of the fillet. **Pull at 130 °F** (54 °C).
+4. Rest a few minutes and slice. Final serving temperature: **not stated by source**. Serve with the compote and salad.
+
+---
+
+## Temperature consensus
+
+| Tradition | Preferred doneness name | Final serving temp |
+|-----------|------------------------|--------------------|
+| Inarin Luonnonporo (Finland, D) | medium minus to medium plus | 50–55 / 55–60 / 60–65 °C alarm bands |
+| Visit Norway (Norway, D) | medium-rare | 45–50 °C after rest |
+| Swedish Wild (Sweden, D) | medium-rare | 52–53 °C pull, 56 °C after rest |
+| UAF / Kapi'olani (US, B) | medium-rare | 130 °F (54 °C) pull |
+
+Four numeric sources; the full observed serving range is **45–60 °C** (with the Finnish source offering a 60–65 °C medium-plus band). All four sit around medium-rare, with the Norwegian source at the rare end and the Finnish source deliberately offering higher bands. The variation is driven by the cut's leanness and the cook's tolerance for a firmer centre. `medium_rare` represents the broad common use.
+
+## What makes this method special
+Pan-searing a reindeer loin is a very short, hot cook: the loin is lean and fine-grained, so a butter-basted sear of two to three minutes sets a brown surface while the centre stays rare. The low fat means carryover is small but real; resting under paper or a towel lets the centre rise a few degrees to the serving point. The four sources show Finnish banded alarms, Norwegian butter-basting, Swedish pan-searing to 56 °C and an American spice-crusted version.
+
+## Summary
+Pan-searing gives reindeer loin a brown crust and a juicy, rosy centre in minutes, with the loin's clean game flavour at the front. It is the best quick method for this cut if the fillet is at room temperature and the pan is hot; the risk is that a few extra seconds push it from rare to dry. Rest it briefly and serve with berries, mushrooms or game sauce.
+
+## Collection status and search log
+
+**Collection complete for the 4–6-source gate** — 4 numeric source recipes (three Group D, one Group B). Groups A and C were searched; no reindeer-loin recipe from those groups was found. `## Temperature consensus` is written over all four numeric sources.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-15. Four numeric source recipes with full ingredients and numbered steps; consensus, method description and summary written.

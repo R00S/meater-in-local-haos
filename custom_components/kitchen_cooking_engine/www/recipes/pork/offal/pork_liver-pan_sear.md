@@ -125,3 +125,41 @@ Pannstekning av fläsklever utan hölje syftar till en ren searing direkt mot le
 6. Remove slices to warm plates with the apple and shallot. Off heat, whisk Dijon and vinegar into the pan, scrape up fond, swirl in cream and the remaining 25 g butter. Spoon over the liver; sprinkle with thyme. Rest 2 minutes. Final serving temperature: **60–63 °C / 140–145 °F** (apple-bright, mustard-cream sauced, rosé centre).
 
 ---
+
+### 5. Hígado de Cerdo (Cuban Pork Liver) (Dailis, Receta Cubana, Cuban)
+**Source**: Dailis, Receta Cubana, https://recetacubana.com/higado-de-cerdo (published 2017-11-24; updated 2024-09-20) (fetched 2026-12-15). *Cuban home recipe; fresh pork liver cut into steaks, cooked in a little oil with garlic, lemon and onion, covered off the heat for 5 minutes.*
+**Tradition**: Cuban — **Culinary Group C**.
+**Serves: 4 (about 200 g per portion) · Prep: 10 min · Cook: 10 min · Rest: 5 min off heat**
+
+**Temperature guidance (from recipe)**: Cook the liver steaks on both sides in hot oil, covered to keep the juices in; add salt, lemon juice and onion, remove from the heat and cover about 5 minutes. No numeric internal temperature is given.
+
+**Ingredients**
+- 1 fresh pork liver
+- 4 garlic cloves, crushed
+- 1 lemon
+- Salt and pepper to taste
+- 1 white onion, sliced into rings
+- Oil, a small amount
+
+**Method**
+1. Cut the liver into steak-shaped pieces.
+2. Add the crushed garlic and pepper.
+3. Heat a small amount of oil in a pan over medium heat; add the liver steaks and cook on both sides, covering the pan to keep the juices from evaporating.
+4. Add salt and lemon juice and stir; add the onion rings, remove from the heat and cover about 5 minutes.
+5. Serve hot with rice, root vegetables or salad.
+
+*Final serving temperature: No numeric temperature is given; the source judges by **cooking both sides and resting covered 5 minutes off the heat**.*
+
+---
+
+## Temperature consensus
+
+| Source | Tradition | Cut and technique | Published temperature |
+|---|---|---|---|
+| Henderson (book) | British | 12 mm slices, bacon, duck fat, 90 s per side | Pull 58–61 °C (136–142 °F) |
+| Pizarro (book) | Spanish | 10 mm slices, paprika, 90 s per side | Pull 60–63 °C (140–145 °F) |
+| Nilsson (book) | Swedish | 10 mm slices, brown butter, capers, 90 s per side | Pull 56–58 °C (132–136 °F) |
+| Henry (book) | British | 10 mm slices, mustard cream, 90 s per side | Pull 58–60 °C (136–140 °F) |
+| Receta Cubana (fetched) | Cuban, Group C | Liver steaks, little oil, both sides + 5 min covered off heat | None |
+
+The four book records pull at **56–63 °C** for a pink centre; the fetched Cuban record publishes no number and finishes the steaks covered off the heat for 5 minutes. The registry's `well_done` target is **71 °C (160 °F)**, with **75 °C** the upper edge. The leaf now has five records covering Groups B, C and D; Group A is the remaining gap.

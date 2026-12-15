@@ -46,18 +46,44 @@ Broccoli (*Brassica oleracea* var. *italica*) ugnsrostad vid 200–220 °C utvec
 
 ---
 
-### 3. Roasted Broccoli with Doubanjiang Sauce (inspired by Fuchsia Dunlop)
-**Inspired by**: Fuchsia Dunlop, *Every Grain of Rice* (W. W. Norton, 2012); roasting adaptation.
-**Serves**: 4 · **Prep**: 5 min · **Cook**: 20–22 min · **Rest**: 3 min
+### 3. Perfect Roasted Broccoli (Adam Gallagher, Inspired Taste, United States)
+**Inspired by**: Adam Gallagher, Inspired Taste, https://www.inspiredtaste.net/37994/roasted-broccoli/ (first published 2019-03-06; updated 2026-01-20; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 20–25 min · **Rest**: not stated
 
 **Ingredients**
-- 600 g broccoli florets; 2 tbsp neutral oil; salt
-- *Sauce:* 1 tbsp Pixian doubanjiang; 2 tbsp light soy sauce; 1 tbsp oyster sauce; 1 tsp sesame oil; 1 tsp sugar; 2 garlic cloves grated
+- 1 bunch broccoli, about 1½ lb
+- 2 tbsp olive or avocado oil
+- ½ tsp fine sea salt
+- ¼ tsp freshly ground black pepper
+- 3 lemon wedges, optional
 
 **Method**
-1. Preheat oven to 220 °C. Toss florets with oil and salt; roast 18–20 min. Insert MEATER probe.
-2. Whisk sauce; toss roasted florets in sauce; return 2–3 more minutes.
-3. **Pull at 82–85 °C (180–185 °F).** Final serving: **82–85 °C / 180–185 °F** (golden, spicy-umami, Chinese).
+1. Preheat the oven to **425 °F / 218 °C**. Line a large baking sheet with parchment or a silicone mat.
+2. Cut the crown into florets; halve large ones lengthwise for flat edges. Peel the tough outer stem layer and cut the peeled stems into about 1-inch pieces.
+3. Toss the florets and stems with oil, salt and pepper on the sheet. Spread out with the flatter edges down and scatter the lemon wedges around if using.
+4. Roast without stirring **20–25 minutes**, until the edges are crisp and brown and the stems are tender. Frozen option: roast without oil 5 minutes, then oil and roast 10–15 minutes more.
+5. Insert the MEATER probe through the largest floret stem. **Pull temperature: not stated by source**; the source judges by crisp brown edges and tender stems.
+6. Squeeze roasted lemon juice over if using and serve warm. Final serving temperature: **not stated by source**.
+
+---
+
+### 4. Perfect Roasted Broccoli (Kathryne Taylor, Cookie and Kate, United States)
+**Inspired by**: Kathryne Taylor, Cookie and Kate, https://cookieandkate.com/perfect-roasted-broccoli-recipe/ (published 2019-03-29; updated 2024-09-02; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 sides · **Prep**: 5 min · **Cook**: 18–22 min · **Rest**: not stated
+
+**Ingredients**
+- 1 lb / 16 oz broccoli florets, cut into bite-sized pieces, from about 2 lb or 1½ bunches broccoli
+- 2 tbsp extra-virgin olive oil
+- Salt and freshly ground black pepper
+
+**Method**
+1. Preheat the oven to **425 °F / 218 °C** and line a large rimmed baking sheet if desired.
+2. Toss the broccoli with oil on the sheet until lightly coated. Arrange in an even layer and sprinkle salt and pepper on top.
+3. Bake **18–22 minutes**, tossing halfway, until the florets turn deeply golden on the edges.
+4. Insert the MEATER probe through the largest floret stem. **Pull temperature: not stated by source**; the source judges by deeply golden edges.
+5. Season with more salt and pepper and serve warm. Final serving temperature: **not stated by source**.
+
+---
 
 ---
 

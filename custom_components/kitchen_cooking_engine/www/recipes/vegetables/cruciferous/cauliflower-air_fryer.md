@@ -10,98 +10,144 @@ cut_type: Cruciferous
 # Cauliflower × Air Fryer — Recipe Temperature Research
 
 ## Cut profile
-Cauliflower (*Brassica oleracea* var. *botrytis*) in the air fryer achieves crispy, golden-brown florets in 12–16 minutes — faster than a conventional oven and with less oil required. The rapid convection is particularly effective at evaporating the cauliflower's surface moisture (florets are ≈ 92 % water) before Maillard browning begins. Air-fried cauliflower is a globally popular preparation: from Indian gobi tikka (marinated in spiced yoghurt) to Korean spicy *gobi*, Israeli za'atar cauliflower, and plain roasted Western versions. Pull temperature: 80–86 °C (176–187 °F) for golden, fully tender florets. A MEATER probe is inserted through the stem of the largest floret into its centre before the cook begins.
+
+Air-frying cauliflower florets cooks them in 9–20 minutes at 180–200 °C. The florets are cut small, tossed with oil and spices, or dipped in egg, panko or a flour-and-cornstarch batter, then spread in a single layer. Shaking the basket halfway gives even browning. The fetched US sources judge by fork-tender, crispy, golden-brown florets and publish no core temperature. The cut's probe target is 90–95 °C, inserted into the stem of the largest floret.
 
 ## Styckesprofil
 
-Blomkål (*Brassica oleracea* var. *botrytis*) i airfryern ger knaprig, gyllenbrun blomma på 12–16 minuter — snabbare än en konventionell ugn och med mindre olja. Dela i buketter, olja, krydda. Klar när gyllenbrun och crispy.
+Att air-frya blomkålsbuketter tillagar dem på 9–20 minuter vid 180–200 °C. Buketterna skärs små och blandas med olja och kryddor, eller doppas i ägg, panko eller en smet av mjöl och majsstärkelse, och läggs i ett lager. Att skaka korgen halvvägs ger jämn färg. De hämtade amerikanska källorna bedömer färdigheten på buketter som är mjuka i stjälken, krispiga och gyllenbruna, och anger ingen innertemperatur. Styckets mål med sond är 90–95 °C, förd in i stjälken på den största buketten.
 
 ## Source recipes
 
-### 1. Gobi Tikka (inspired by Madhur Jaffrey)
-**Inspired by**: Madhur Jaffrey, *Curry Easy* (Ebury Press, 2010); tikka marinade adapted for cauliflower in the air fryer.
-**Serves**: 4 · **Prep**: 10 min + 20 min marinating · **Cook**: 14–16 min · **Rest**: 2 min
+### 1. Crispy Air Fryer Cauliflower Florets (Sarah Bond, Live Eat Learn, United States)
+**Inspired by**: Sarah Bond, Live Eat Learn, https://www.liveeatlearn.com/air-fryer-cauliflower (published 2019-11-11; updated 2025-09-30; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 2 · **Prep**: not stated · **Cook**: 10–15 min · **Rest**: none stated
 
 **Ingredients**
-- 600 g cauliflower, cut into 3 cm florets
-- *Tikka marinade:* 100 g full-fat yoghurt; 1 tbsp sunflower oil; 2 garlic cloves (minced); 1 tsp grated ginger; 1 tsp Kashmiri chilli powder; 1 tsp ground cumin; 1 tsp ground coriander; ½ tsp turmeric; ½ tsp garam masala; ½ tsp fine salt; juice of ½ lemon
-- Lemon wedges, raw onion rings, fresh coriander, mint chutney, to serve
+- 1 medium head cauliflower, cut into florets
+- 2 tbsp olive oil
+- ½ tsp salt
+- ½ tsp garlic powder
+- ½ tsp smoked paprika
+- ¼ tsp pepper
 
 **Method**
-1. Toss florets in marinade; marinate 20 minutes.
-2. Place in a single layer in the air fryer basket.
-3. Insert the MEATER probe through the stem of the largest floret into its centre.
-4. Air fry at **200 °C (390 °F) for 14–16 minutes**, shaking once at 8 minutes, until the marinade is charred in spots and the florets are golden-brown.
-5. **Pull at 82–86 °C (180–187 °F).** Serve immediately with lemon, coriander, onion rings and mint chutney. Final serving temperature: **82–86 °C / 180–187 °F** (charred, spiced, juicy — Indian tandoor character without a tandoor).
+1. Cut the cauliflower into florets and toss with the oil and seasonings.
+2. Lay them in a single layer in the air-fryer basket or tray. Cook at **375 °F / 190 °C for 10–15 minutes**, until fork-tender and slightly browned. Frozen florets can be used with 3–4 extra minutes.
+3. Insert the MEATER probe into the stem of the largest floret. **Pull temperature: not stated by source**; the source uses the fork test and browning.
+4. Serve warm. Optional finishes: lemon juice, parsley, Parmesan, feta, pine nuts or a sauce. Final serving temperature: **not stated by source**.
 
 ---
 
-### 2. Korean Spicy Air-Fried Gobi (inspired by Maangchi)
-**Inspired by**: Maangchi (Emily Kim), *Maangchi's Big Book of Korean Cooking* (Houghton Mifflin Harcourt, 2019); Korean spicy cauliflower adaptation.
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 14–16 min · **Rest**: 2 min
+### 2. Air Fryer Cauliflower (Kathryn Doherty, Family Food on the Table, United States)
+**Inspired by**: Kathryn Doherty, Family Food on the Table, https://www.familyfoodonthetable.com/air-fryer-cauliflower (published 2021-02-25; modified 2025-08-06; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 12–15 min · **Rest**: none stated
 
 **Ingredients**
-- 600 g cauliflower florets (3 cm)
-- 2 tbsp neutral oil
-- *Korean sauce:* 2 tbsp gochujang; 1 tbsp soy sauce; 1 tbsp honey; 1 tbsp sesame oil; 1 garlic clove (minced); 1 tsp rice vinegar
-- 1 tsp toasted sesame seeds, to finish
-- 1 spring onion, sliced, to finish
+- 1 medium head cauliflower, cut into bite-size florets
+- 1½ tsp extra-virgin olive oil
+- ¾ tsp paprika
+- ½ tsp ground cumin
+- ½ tsp kosher salt
+- ¼ tsp black pepper
+- ⅛ tsp garlic powder
 
 **Method**
-1. Toss florets with neutral oil; place in air fryer basket. Insert MEATER probe through largest floret stem.
-2. Air fry at **200 °C for 12 min**, shaking once. Remove; toss in Korean sauce; return to air fryer at 190 °C for 2–4 more minutes.
-3. **Pull at 82–86 °C (180–187 °F).** Scatter sesame seeds and spring onion. Final serving temperature: **82–86 °C / 180–187 °F** (spicy-sweet, gochujang-glazed).
+1. Preheat the air fryer at **400 °F / 204 °C** if it needs preheating. Toss the florets with the oil and spices. Spray the tray with cooking spray.
+2. Add the cauliflower in an even layer and cook **12–15 minutes**, shaking the basket halfway. Check at 12 minutes and add 1–3 minutes as needed, until crispy and well browned outside and tender inside. Cook in batches if the basket is small; return all to the basket for 1 minute to rewarm.
+3. Insert the MEATER probe into the stem of the largest floret. **Pull temperature: not stated by source**; the source uses the browned, tender test.
+4. Serve hot. Final serving temperature: **not stated by source**.
 
 ---
 
-### 3. Air-Fried Cauliflower with Za'atar and Yoghurt (inspired by Yotam Ottolenghi)
-**Inspired by**: Yotam Ottolenghi, *Plenty* (Ebury Press, 2010); air fryer adaptation.
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 14–16 min · **Rest**: 3 min
+### 3. Air Fryer Cauliflower, panko-crusted (Jeanine Donofrio, Love and Lemons, United States)
+**Inspired by**: Jeanine Donofrio with Phoebe Moore, Love and Lemons, https://www.loveandlemons.com/air-fryer-cauliflower/ (first published 2023-10-19; updated 2025-02-24; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 9–12 min · **Rest**: none stated
 
 **Ingredients**
-- 600 g cauliflower florets
-- 3 tbsp extra-virgin olive oil
-- 1 tsp ground cumin
-- ½ tsp sweet smoked paprika
-- ½ tsp turmeric
-- 1 tsp fine sea salt
-- *Yoghurt sauce:* 150 g Greek yoghurt; 1 garlic clove grated; 1 tsp lemon juice; salt
-- 1 tbsp za'atar, to finish
-- 30 g pomegranate seeds, to finish
-- 10 g fresh flat-leaf parsley, to finish
+- 1 cup panko bread crumbs
+- 1½ tsp smoked paprika
+- ½ tsp garlic powder
+- ½ tsp onion powder
+- ½ tsp cayenne pepper
+- Heaping ¼ tsp sea salt
+- 1 large egg
+- 2 cups small cauliflower florets
+- Extra-virgin olive oil, for drizzling
 
 **Method**
-1. Toss florets in olive oil, cumin, paprika, turmeric and salt.
-2. Air fry at **200 °C for 14–16 min**, shaking once. Insert MEATER probe through largest floret stem.
-3. **Pull at 82–86 °C (180–187 °F).** Spread yoghurt sauce on a platter; pile florets over; dust with za'atar; scatter pomegranate seeds and parsley. Final serving temperature: **82–86 °C / 180–187 °F** (golden, spiced, yoghurt-cool).
+1. Mix the panko and spices on a rimmed tray. Beat the egg in a shallow bowl. Preheat the air fryer to **370 °F / 188 °C**.
+2. Dip each floret in egg, coat in the panko, place on a plate and drizzle with olive oil. Arrange in a single layer with space between, working in batches. Air fry **9–12 minutes** until golden brown and crisp.
+3. Insert the MEATER probe into the stem of the largest floret. **Pull temperature: not stated by source**; the source uses the golden, crisp test.
+4. Season and serve. Best the same day; leftovers up to 2 days, reheated at 300 °F / 149 °C. Final serving temperature: **not stated by source**.
 
 ---
 
-### 4. Air-Fried Cauliflower Karaage (inspired by Harumi Kurihara)
-**Inspired by**: Harumi Kurihara, *Harumi's Japanese Home Cooking* (DK, 2007); karaage technique applied to cauliflower, adapted for air fryer.
-**Serves**: 4 · **Prep**: 10 min + 15 min marinating · **Cook**: 14–16 min · **Rest**: 2 min
+### 4. Air Fryer Buffalo Cauliflower (Patty Catalano, The Kitchn, United States)
+**Inspired by**: Patty Catalano, The Kitchn, https://www.thekitchn.com/air-fryer-buffalo-cauliflower-recipe-23257505 (first published 2021-12-14; updated 2025-02-05; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 15–20 min · **Rest**: none stated
 
 **Ingredients**
-- 600 g cauliflower florets
-- *Karaage marinade:* 2 tbsp soy sauce; 1 tbsp sake; 1 tsp sesame oil; 1 garlic clove grated; 1 tsp grated ginger
-- 40 g (3 tbsp) potato starch (katakuriko), to coat
-- Kewpie mayonnaise, lemon wedges and shredded cabbage, to serve
+- ⅓ cup hot sauce, such as Frank's RedHot or Cholula
+- 2 tbsp olive oil
+- 1 medium head cauliflower, 1½–2 lb, florets cut into 1½–2 in pieces, about 5 cups
+- ¼ cup all-purpose flour
+- ¼ cup cornstarch
+- 1 tsp garlic powder
+- ½ tsp kosher salt
 
 **Method**
-1. Toss florets in marinade; rest 15 minutes. Coat lightly in potato starch.
-2. Spray or brush with neutral oil; place in air fryer basket. Insert MEATER probe through largest floret stem.
-3. Air fry at **200 °C for 14–16 min**, shaking once.
-4. **Pull at 82–86 °C (180–187 °F).** Serve with Kewpie mayo, lemon and shredded cabbage. Final serving temperature: **82–86 °C / 180–187 °F** (crispy-coated, soy-ginger-fragrant, Japanese karaage character).
+1. Whisk the hot sauce and oil in a large bowl; toss the florets to coat. Whisk the flour, cornstarch, garlic powder and salt in a second bowl; transfer the florets, leaving excess sauce behind, and toss to coat.
+2. Heat a 5½-quart or larger air fryer to **400 °F / 204 °C**. Arrange the florets in an even layer with little overlap. Air fry **15–20 minutes**, tossing every 5 minutes, until hot, crispy and lightly browned.
+3. Insert the MEATER probe into the stem of the largest floret. **Pull temperature: not stated by source**; the source uses the crisp, lightly browned test.
+4. Florets can be cut up to 3 days ahead and kept in the fridge. Serve hot. Final serving temperature: **not stated by source**.
 
 ---
 
-## Tree position
+### 5. Air Fryer Buffalo Cauliflower (Sandra Flegg, She's Not Cookin', Canada)
+**Inspired by**: Sandra Flegg, She's Not Cookin', https://shesnotcookin.com/air-fryer-buffalo-cauliflower/ (updated 2023-02-08; fetched 2026-12-15). Canadian, cuisine labelled American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 15 min · **Rest**: none stated
 
-| Field | Value |
-|-------|-------|
-| Category | `vegetables` |
-| Cut type folder | `cruciferous/` |
-| Cut slug | `cauliflower` |
-| Method slug | `air_fryer` |
-| File | `cauliflower-air_fryer.md` |
-| Full path | `docs/recipe_research/vegetables/cruciferous/cauliflower-air_fryer.md` |
+**Ingredients**
+- 1 large head cauliflower, cut into florets
+- 2 tbsp butter, melted
+- 1 tbsp olive oil, plus 1 tsp for coating the basket
+- ¾ cup buffalo sauce, such as Frank's RedHot
+- 2 tsp honey
+- ¼ cup all-purpose flour
+- ¼ cup cornstarch
+- ½ tsp salt
+- Ranch or blue-cheese dressing, parsley, and optional carrots and celery, to serve
+
+**Method**
+1. Rinse, core and cut the cauliflower into small florets. Stir the melted butter with the olive oil, hot sauce and honey and pour over the florets; mix. Whisk the flour, cornstarch and salt and sprinkle over the florets through a sieve.
+2. Brush the basket bottom with 1 tsp oil. Spread the florets in a single layer, in two batches if needed. Preheat to **375 °F / 190 °C** and cook **15 minutes**, shaking three times, until the edges are crispy. Air fry a few more minutes if needed.
+3. Insert the MEATER probe into the stem of the largest floret. **Pull temperature: not stated by source**; the source uses the crisp-edges test.
+4. Serve with dressing and parsley. Storage: fridge 3–5 days, freeze up to 3 months. Final serving temperature: **not stated by source**.
+
+---
+
+### 6. Air Fryer Buffalo Cauliflower (Joy Shull, Build Your Bite, United States)
+**Inspired by**: Joy Shull, Build Your Bite, https://buildyourbite.com/air-fryer-buffalo-cauliflower/ (first published 2024-02-01; updated 2026-04-24; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 12–15 min · **Rest**: none stated
+
+**Ingredients**
+- 1 head cauliflower, cut into small florets
+- 1 cup water
+- ¾ cup all-purpose flour
+- ½ tsp garlic powder
+- ½ tsp onion powder
+- ½ tsp salt
+- ½ cup Buffalo sauce
+
+**Method**
+1. Wash and cut the cauliflower into small florets. Spray the basket with olive oil. Whisk the water, flour, garlic powder, onion powder and salt; toss the florets to coat. Place in the basket in an even layer with a slotted spoon to drip off excess, in two batches.
+2. Air fry at **400 °F / 204 °C for 7–8 minutes**, shaking halfway. Toss the florets with the buffalo sauce in a bowl and return them to the air fryer for an additional **5–7 minutes at 400 °F / 204 °C**, until crispy.
+3. Insert the MEATER probe into the stem of the largest floret. **Pull temperature: not stated by source**; the source uses the crispy test.
+4. Serve hot. Final serving temperature: **not stated by source**.
+
+---
+
+## Collection status
+
+Six fetched air-fryer recipes replace the four earlier cookbook adaptations. All six are Group B. None publishes a core temperature; all judge by fork tenderness, browning or crisp edges. No consensus table is drawn.

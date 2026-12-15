@@ -40,7 +40,7 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 2374
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -61,16 +61,19 @@ Gåsbröst är fetare och kraftigare i smaken än ankbröst, med ett tjockt fett
 
 ## Research files by cooking method
 
-- [Oven Roast](./goose_breast-oven_roast.md)
-- [Pan Sear](./goose_breast-pan_sear.md)
+- [Oven Roast](./goose_breast-oven_roast.md) — 3 sources (Germany, UK, Sweden); ⚠️ short of the four-record floor; groups B/D; rewritten 2026-12-15
+- [Pan Sear](./goose_breast-pan_sear.md) — 2 sources (Russia, Taiwan); ⚠️ short of the four-record floor; groups A/D; rewritten 2026-12-15
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2374
+
+Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + 2 short leaves 16 + 5 leaf recipes 160 + 4 leaf groups 128 + 2 leaf descriptions × 2 languages 128 + 4 leaf behaviour languages 128 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2374**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Missing Culinary Group B and Culinary Group C tradition(s) — add Culinary Group B and Culinary Group C source recipes to method leaf files — each tradition needs at least one recipe across the method files
-3. Method file `goose_breast-oven_roast.md` copies parent cut profile — rewrite `goose_breast-oven_roast.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+1. Both leaves are below the four-record floor: oven roast has 3 breast-specific records and pan sear has 2. Add one more of each from any tradition.
+2. The two older “adaptation” and “classic technique” entries that were not goose-breast sources were removed. A whole-bird Chinese recipe was read but not counted as a breast record.
+3. Only the Swedish oven-finish record publishes internal figures (54/60/68 °C); the other records state no core temperature. No temperature consensus table is drawn.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

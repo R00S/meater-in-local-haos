@@ -13,7 +13,7 @@ carryover_temp_c: 2
 # Pork Tongue × Braise — Recipe Temperature Research
 
 ## Cut profile
-Pork tongue is the smaller, more delicate sibling of beef tongue — typically 250–400 g per tongue versus 1.5–2 kg for beef. The structure is identical: a single dense lingual muscle wrapped in a thick, papillae-covered skin that must be peeled after cooking. The smaller mass means a shorter braise (60–90 minutes rather than 3–4 hours) and a milder, sweeter flavour. Pork tongue is fundamental to many traditions — Mexican *lengua de cerdo*, Chinese cha-shu pig tongue, French *langue de porc sauce ravigote*, Polish *ozór wieprzowy*. The peel-while-warm rule still applies, and the tongue is best sliced thin and either dressed with a sharp vinaigrette or warmed in a piquant sauce. Carryover is essentially zero (the surrounding liquid buffers temperature).
+Braising pork tongue is a gentle simmer in salted, aromatic liquid. The tongue is a dense muscle inside a tough skin, and the liquid surrounds it evenly, so the skin loosens while the meat stays moist. A pork tongue is small enough to cook in 60–90 minutes, much faster than beef tongue. The skin must be pulled off while the tongue is still warm; after that the meat can be sliced and dressed, or browned in a sauce. Carryover is small because the cooking liquid buffers the temperature around the meat.
 
 ## Styckesprofil
 

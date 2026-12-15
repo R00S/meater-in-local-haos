@@ -6,165 +6,109 @@ name: Goose Leg × Braise
 category: poultry
 meat: goose
 cut_type: Goose
-rest_time_min: 5
-rest_time_max: 15
-carryover_temp_c: 2
 -->
 # Goose Leg × Braise — Recipe Temperature Research
 
-## Tree position
-
-| Field | Value |
-|-------|-------|
-| Category | `poultry` |
-| Cut type folder | `goose/` |
-| Cut slug | `goose_leg` |
-| Method slug | `braise` |
-| File | `goose_leg-braise.md` |
-| Full path | `docs/recipe_research/poultry/goose/goose_leg-braise.md` |
+⚠️ **STATUS: COLLECTION IN PROGRESS** — 3 of 4–6 required source recipes collected. All three use goose legs; one earlier duck-leg record was removed because it is a different cut. Needs at least one more braised goose-leg record.
 
 ## Cut profile
 
-Goose legs are large, tough, highly flavoured cuts rich in connective tissue and intramuscular fat. Braising — browning the legs in fat, then cooking them submerged or partially submerged in aromatic liquid at low heat for 2–3 hours — is the optimal method for transforming this tough cut into fork-tender, fall-off-the-bone meat. The collagen-rich connective tissue converts to gelatin above 160 °F, but the most tender, succulent results come at 175–185 °F (79–85 °C) after extended braising. USDA minimum for poultry is 165 °F. Unlike duck confit, braising adds moisture; the braising liquid becomes a rich, gelatin-laden sauce.
-
-Target internal temperature: **175–185 °F (79–85 °C)** — well above USDA minimum; extended time at this temperature melts collagen and produces best texture. Minimum safe: 165 °F (74 °C).
+Braising a goose leg is a gentle, liquid cook after a hard skin-side sear. The leg is a worked, collagen-heavy muscle with a thick fat layer. The sear colors and renders the skin, then the leg sits partly in stock, wine or sauce in a covered pot. The liquid keeps the lean muscle moist while the collagen softens, and the skin can be dried and crisped at the end. A covered braise has little carryover at the bone; the leg is usually rested briefly before the sauce is finished.
 
 ## Styckesprofil
 
-Bräsering kombinerar bryning med fuktig värme. För den här detaljen betyder det att bindväven i det stora benet behöver lång tid på låg värme, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
-
-Vätskan håller temperaturen under kokpunkten och blir en sås av det som löser sig ur köttet. Mät i den tjockaste delen och låt köttet vila före servering.
+Bräsering av gåsklubba är först en hård stekning på skinnsidan och sedan en mjuk tillagning i vätska. Klubban är en hårt arbetad muskel med mycket bindväv och ett tjockt fettlager. Skinnet får färg och fettet börjar smälta, och därefter ligger klubban delvis i buljong, vin eller sås i en täckt gryta. Vätskan håller köttet fuktigt medan bindväven mjuknar, och skinnet kan torkas och krispas på slutet. En täckt bräsering har liten eftervärme vid benet; klubban vilar kort innan såsen kokas klart.
 
 ## Source recipes
 
-### 1. Slow-Roast Duck (low-and-slow fat-rendering principle adapted for goose leg braise) (inspired by BBC Good Food)
-**Inspired by**: BBC Good Food editorial team, BBC Good Food; https://www.bbcgoodfood.com/recipes/slow-roast-duck (fetched 2025-07-15).
-**Serves**: 4 · **Prep**: 20 min · **Cook**: 2.5–3 hr · **Rest**: 10 min
-
-> **Note**: BBC source is whole slow-roast duck at very low temperature for 13 hours. The philosophy —
-> low heat, covered, allowing time to break down connective tissue and render fat — applies directly
-> to braised goose leg. Adapted here as a braise rather than a dry roast, using stock and aromatics.
-
-**Temperature guidance**:
-- Brown legs: high heat stovetop
-- Braise oven temp: 325 °F (163 °C)
-- Internal target: 175–185 °F (79–85 °C)
-- Time: 2.5–3 hours braising
-- Final: uncover last 20 min to crisp skin
+### 1. Duszone nogi gęsi w sosie miodowo-cebulowym — Braised Goose Legs in Honey-Onion Sauce (Karol Okrasa, Kuchnia Lidla, Poland)
+**Inspired by**: Karol Okrasa, Kuchnia Lidla, https://kuchnialidla.pl/duszone-nogi-gesi-w-sosie-miodowo-cebulowym (fetched 2026-12-15). Polish recipe — **Culinary Group D**.
+**Serves**: 4 · **Prep**: 40 min · **Cook**: 2–2½ hr · **Rest**: not stated
 
 **Ingredients**
-- 4 goose legs (leg and drumstick attached, approximately 12–16 oz each)
-- 2 tbsp goose fat or neutral oil (for browning)
-- 2 tsp sea salt, 1 tsp black pepper
-- 1 tsp ground cumin or juniper berries, crushed
-- 2 onions, roughly chopped
-- 3 garlic cloves, smashed
-- 2 carrots, chopped
-- 2 celery stalks, chopped
-- 2 bay leaves, 4 sprigs thyme
-- 250 ml (1 cup) dry white or red wine
-- 500 ml (2 cups) chicken or duck stock
-- 1 tbsp tomato paste
+- 2 goose legs, cut into thigh and drumstick
+- 2 lemons
+- 3 bay leaves
+- 4 onions
+- 35 g prunes
+- 250 ml white wine
+- 4 garlic cloves
+- 200 g sugar snap peas
+- 1 tbsp marjoram
+- 100 g butter
+- 3 tbsp honey
+- 3 tbsp French mustard
+- 1 pinch black pepper
+- 1 pinch salt
+- 2 tbsp sunflower oil
+- 4 allspice berries
 
 **Method**
-1. Preheat oven to 325 °F (163 °C). Pat goose legs completely dry; season generously with salt, pepper, cumin.
-2. Heat goose fat or oil in a large, heavy oven-safe pot (Dutch oven) over high heat. Brown legs skin-side down 4–5 minutes until deep golden. Flip; brown flesh side 2–3 minutes. Work in batches if needed. Remove legs; set aside.
-3. Reduce heat to medium. Sauté onions, carrots, celery in remaining fat 5 minutes until softened. Add garlic, tomato paste; cook 1 minute.
-4. Add wine; scrape up any browned bits. Simmer 3 minutes to reduce slightly.
-5. Add stock, bay leaves, thyme. Bring to a simmer.
-6. Nestle goose legs into pot, skin-side up. The liquid should come ¾ up the sides but not submerge skin.
-7. Cover with tight-fitting lid. Transfer to 325 °F oven. Braise 2.5–3 hours.
-8. At 2-hour mark, check internal temperature. Target: 175–185 °F (79–85 °C). If not yet there, continue covered.
-9. Remove lid for final 20 minutes to allow skin to brown and crisp slightly.
-10. Remove legs; rest 10 minutes. Strain braising liquid; reduce by half on stovetop for sauce.
-11. Serve with dumplings, braised cabbage, or root vegetables.
+1. Dry the goose legs. Remove the thigh bone and tie the meat; leave the drumstick bone in. Season with salt and pepper and fry in oil until golden.
+2. Fry the sliced onions until golden, lower the heat, add the halved prunes and cook 2–4 minutes.
+3. Mix the wine, honey, mustard, three sliced garlic cloves, juice of one lemon and zest of half a lemon. Pour over the onion and prunes, then add marjoram, bay and allspice.
+4. Put the browned legs in an ovenproof dish, pour over the onion mixture, cover and braise at **160 °C** for **2–2½ hours**, until tender. Insert the MEATER probe into the thickest part of the thigh muscle, away from the bone, for the last part of the braise.
+5. Lift out the legs. Strain the sauce, reduce it with cold butter and dilute with water as needed; season with lemon juice and zest.
+6. Serve the onions under the legs with the sauce, a fried garlic clove and the sugar snap peas.
+7. **Pull temperature: not stated by source.** The source uses a 2–2½ hour braise and tenderness, with no core figure.
+8. Final serving temperature: **not stated by source**. Serve hot.
 
 ---
 
-### 2. Braised Goose Legs with Root Vegetables (inspired by Classic Culinary Technique)
-**Inspired by**: Standard culinary technique for braised game and waterfowl; general knowledge synthesis.
-**Serves**: 4 · **Prep**: 20 min · **Cook**: 2.5–3 hr · **Rest**: 10 min
-
-**Temperature guidance**:
-- Stovetop browning: high heat, 5–6 min per side
-- Braise oven: 325 °F (163 °C)
-- Internal target: 175–185 °F (79–85 °C) for collagen breakdown
-- Time: 2.5–3 hours in oven
+### 2. Red Braised Goose Legs (Wade Truong, Elevated Wild, United States; Chinese-inspired)
+**Inspired by**: Wade Truong, Elevated Wild, https://elevatedwild.com/elevatedwildblog/red-braised-goose (published 2026-01-29; fetched 2026-12-15). The author describes an adaptation of Fuchsia Dunlop's red-braise method — **Culinary Group B** (Chinese-inspired North American source).
+**Serves**: 4–6 · **Prep**: 20 min · **Cook**: 2 hr · **Rest**: not stated
 
 **Ingredients**
-- 4 goose legs, trimmed of excess fat
-- Salt, black pepper, fresh thyme
-- 2 tbsp olive oil or duck fat
-- 1 large onion, diced; 2 carrots, diced; 3 garlic cloves
-- 200 ml red wine; 600 ml game or chicken stock
-- 1 orange, zested and juiced; 1 tbsp honey; 2 bay leaves
-- 1 tsp smoked paprika
+- 4–6 goose legs, skin on or off
+- About 4 cm ginger
+- 2 scallions, white parts only, plus green parts for garnish
+- 3 tbsp Shaoxing wine
+- 3 tbsp brown sugar
+- 1 tbsp dark soy sauce
+- 1 star anise
+- About 750 ml stock
+- Oil for frying
 
 **Method**
-1. Season goose legs generously with salt, pepper, thyme 1–2 hours ahead (or overnight in refrigerator).
-2. Preheat oven to 325 °F (163 °C). Heat fat in Dutch oven over high heat.
-3. Brown legs all over in batches, 4–5 min skin-side; set aside.
-4. Sauté aromatics in same pot 5 min. Add paprika, orange zest; cook 1 min. Deglaze with wine; reduce 2 min. Add stock, orange juice, honey, bay.
-5. Return legs to pot, skin-side up. Cover tightly.
-6. Braise in oven 2.5–3 hours until internal temp 175–185 °F and meat pulls from bone easily.
-7. Uncover last 20–30 min for skin to crisp.
-8. Remove legs; strain and reduce sauce; serve over polenta, potato, or cabbage.
+1. Smash the ginger. Separate the goose leg from the thigh if desired.
+2. Heat a wok or wide sauté pan over medium-high heat, add oil and the goose and brown **3–4 minutes** on one side; turn and brown **3–4 minutes** more.
+3. Push the goose aside, tilt the pan, and fry the ginger, scallion whites and star anise in the oil for about 1 minute.
+4. Add the Shaoxing wine and let it sizzle, then stir in the brown sugar and soy sauce. Add the stock and bring to a simmer.
+5. Transfer to a heavy lidded pan, cover and simmer **1½–2 hours**, until almost fork-tender. Insert a probe into the thickest part of the thigh, away from bone, during the simmer if using one.
+6. Partly cover and simmer until the meat is fork-tender and the liquid is reduced to a glossy, slightly sticky sauce.
+7. Garnish with scallion greens and serve with rice.
+8. **Pull temperature: not stated by source.** The source judges the legs by fork tenderness, with no core figure.
+9. Final serving temperature: **not stated by source**. Serve hot.
 
 ---
 
-### 3. Тушёные утиные ножки (Russian Braised Waterfowl Legs — technique directly applicable to goose) (inspired by EdimDoma.ru)
-**Inspired by**: Home cook recipe, EdimDoma.ru (Russia's largest TV-linked recipe platform, founded by Julia Vysotskaya); https://www.edimdoma.ru/retsepty/10826-tushenye-utinye-nozhki (fetched 2026-04-24, language: Russian — ingredients and method translated below). *Note: original recipe uses duck legs; the technique and temperatures are identical for goose legs — simply extend braising time by 30–60 minutes.*
-**Serves**: 2–3 · **Prep**: 15 min · **Cook**: 1.5–2 hr duck / 2–2.5 hr goose
+### 3. Chinese Braised Goose Legs (Hank Shaw, Honest Food, United States)
+**Inspired by**: Hank Shaw, Honest Food, https://honest-food.net/chinese-duck-legs-recipe (fetched 2026-12-15). The author describes the pictured and recommended version as goose legs, with store-bought duck legs as an alternative — **Culinary Group B** (Chinese-inspired North American source).
+**Serves**: 4 · **Prep**: not stated · **Cook**: 1½–3 hr + 20–30 min · **Rest**: not stated
 
-**Temperature guidance**:
-- Initial sear: medium-high in rendered waterfowl fat
-- Braise: very low simmer, lid on tight; stovetop
-- Internal target: **80–85 °C (176–185 °F)** — tough collagen in legs requires high internal temperature for tenderness
-- Time: 1.5–2 hours for duck legs; 2–2.5 hours for goose legs (denser meat and larger joint)
+**Ingredients**
+- 8–12 wild goose legs, about 1.8 kg
+- ½ cup Shaoxing wine or dry sherry
+- 2 tbsp honey
+- 3 tbsp soy sauce
+- 3 tbsp hoisin sauce
+- 2 tbsp hot chile bean paste
+- 2 tsp garlic powder
+- 2 tbsp peeled and minced fresh ginger
+- ½ tsp Chinese five-spice powder
 
-**Ingredients** *(translated from Russian, scaled for goose legs)*
-- 2–4 goose legs (or duck legs)
-- 1 large onion, finely chopped
-- 1 medium carrot, thinly sliced
-- 3–4 cloves garlic, thinly sliced
-- 1–2 bay leaves
-- 5–6 black peppercorns
-- Salt, to taste
-- 120 ml (½ cup) water or light stock
-
-**Method** *(translated from Russian)*
-1. Trim excess skin and fat from the legs; cut the fat trimmings into small pieces.
-2. In a dry heavy-bottomed sauté pan or Dutch oven, render the fat trimmings over medium heat until they become crispy cracklings; remove cracklings with a slotted spoon and discard (or snack on them).
-3. In the rendered fat over medium-high heat, sear the legs on all sides until golden-brown, ~5–6 minutes total; remove to a plate.
-4. In the same fat, sauté onion ~3–4 minutes until translucent; add carrot and garlic slices; cook a further 2–3 minutes.
-5. Return the legs to the pot, nestling them among the vegetables. Add water or stock, bay leaves, peppercorns, and salt.
-6. Bring to the boil; reduce heat to very low, cover tightly.
-7. Braise: *duck legs* 1.5–2 hours; *goose legs* 2–2.5 hours, until meat is completely tender and pulls away from the bone. Internal temperature should reach **80–85 °C (176–185 °F)**.
-8. Taste and adjust salt. Serve with mashed potatoes and braising juices as a sauce.
-
----
-> bbcgoodfood.com/recipes/braised-goose-legs returned 404 (fetched 2025-07-15).
-> Candidate sources: greatbritishchefs.com/goose-leg-braise, seriouseats.com/braised-waterfowl
+**Method**
+1. Blend all the sauce ingredients until smooth. Heat the oven to **350 °F / 177 °C**.
+2. Put the legs in a shallow ovenproof dish, coat with the sauce and arrange skin-side up. Pour in enough water to reach the level of the skin without submerging the legs.
+3. Bake uncovered until tender, about **90 minutes for store-bought duck legs** and up to **3 hours for old Canada goose legs**, basting about every 30 minutes.
+4. Insert the MEATER probe into the thickest part of the thigh, away from the bone, for the final hour.
+5. With about 30 minutes left, stop basting, raise the oven to **400 °F / 204 °C**, and cook **20–30 minutes**, watching the skin so it does not burn.
+6. **Pull temperature: not stated by source.** The source tests with a fork and uses tenderness, not a core figure.
+7. Final serving temperature: **not stated by source**. Serve hot with the reduced sauce.
 
 ---
 
-## Temperature summary
+## Collection status and search log
 
-| Source | Country | Method temp | Weight/Thickness | Time | Target internal |
-|--------|---------|-------------|-----------------|------|-----------------|
-| BBC adaptation | UK | 325 °F (163 °C) oven | 12–16 oz legs | 2.5–3 hr | 175–185 °F (79–85 °C) |
-| Classic culinary technique | International | 325 °F (163 °C) oven | 12–16 oz legs | 2.5–3 hr | 175–185 °F (79–85 °C) |
-| EdimDoma.ru | Russia | Low stovetop covered | 12–16 oz legs | 2–2.5 hr | 80–85 °C (176–185 °F) |
-| USDA minimum | USA | Any | Any | Any | 165 °F (74 °C) |
-
-**Recommended MEATER settings**:
-- Set alert at **175 °F (79 °C)** → check tenderness; continue to 185 °F if not yet fork-tender
-- Rest 10 minutes before serving
-- Note: probe stays in throughout braising; long cooking time means gradual rise — no carryover surprise
-
-## Notes
-
-- Braising produces the best result for goose leg because it keeps the meat moist while breaking down connective tissue.
-- Do not rush — pulling at 165 °F (USDA minimum) produces acceptable but chewy results. 175–185 °F is the target for silky, tender texture.
-- Braising liquid reduced to a sauce is exceptional — the gelatin from the collagen makes it rich and glossy.
-- Goose legs are larger than duck legs; recipes sized for duck may need 30–45 minutes more time.
+Fetched 2026-12-15: Karol Okrasa (Poland), Elevated Wild (US, Chinese-inspired) and Hank Shaw (US, Chinese-inspired). All three use goose legs. An earlier EdimDoma.ru record used duck legs as a substitute and is removed from this goose-leg leaf. None of the three fetched goose recipes publishes an internal temperature. The leaf remains short of the four-record floor. No temperature consensus table is drawn.

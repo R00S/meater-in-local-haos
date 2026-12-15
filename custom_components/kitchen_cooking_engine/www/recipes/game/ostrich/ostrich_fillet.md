@@ -14,6 +14,7 @@ methods:
 - braise
 - grill
 - pan_sear
+- oven_roast
 doneness:
 - name: rare
   target_c: 49
@@ -40,7 +41,7 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 2887
+improvement_potential: 2127
 cooking_methods_researched: 1
 quality_assessed: 2026-12-12
 rest_time_min: 5
@@ -61,23 +62,22 @@ Köttet är djupt rött med litet fettinnehåll (under 2 %), högt järninnehål
 
 ## Research files by cooking method
 
-- [Braise](./ostrich_fillet-braise.md) — 1 source collected (Group D; Groups A, B, C still needed)
-- [Grill](./ostrich_fillet-grill.md) — 1 fetched source (Food & Home Magazine, South African braai espetada: 1 kg fillet in 4 cm cubes on bay-leaf skewers, medium heat, 10–15 min, "medium", no stated temperature) — **filled 2026-12-12**
-- [Pan Sear](./ostrich_fillet-pan_sear.md) — stub; proper sourced recipes not yet found
+- [Braise](./ostrich_fillet-braise.md) — 1 source (Group B, German); braised ostrich recipes found were neck, thigh or diced, not fillet — **reassessed 2026-12-15**
+- [Grill](./ostrich_fillet-grill.md) — 4 sources (Groups B, C, D); one numeric source (American, 49–54 °C) — **filled 2026-12-15**
+- [Pan Sear](./ostrich_fillet-pan_sear.md) — 4 sources (Groups A, B, D); consensus 52–63 °C over three numeric sources — **filled 2026-12-15**
+- [Oven Roast](./ostrich_fillet-oven_roast.md) — 3 sources (Groups B, C, D), below the gate; one numeric source (58–62 °C) — **created 2026-12-15**
 
 ## Improvement potential
 
-2887
+2127
 
-Rated 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. No leaf meets the 4–6-source gate: `braise` and `grill` hold one source each, `pan_sear` none. Leaf recipe rows total 2, leaf culinary-group instances 2, no leaf carries a method description or a temperature discussion, and the cut file holds no recipes of its own. Two languages of behaviour text are the only large rows the cut already earns. The reading is high because the file is thin almost everywhere, and the two quick-cook leaves are still empty.
-
-**Named for the next pass.** The `grill` leaf's profile quotes a 230–260 °C grate temperature and a 57–60 °C pull that no fetched page in that leaf supports. Those figures need either a source or removal before the leaf is rated again.
+Rated 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. Cut file 128; leaves 208 (grill and pan sear at 96 each for meeting the 4–6-source gate; braise 8 for one source and oven roast 8 for three sources); leaf recipes 384 (12 recipes, all below the meat threshold within their own leaf); leaf culinary groups 320 (braise 1, grill 3, pan sear 3, oven roast 3); leaf method descriptions 64 (two English descriptions in the gated leaves; braise and oven roast have no analysis sections); leaf preferred-temperature discussion 32 (English consensus in pan sear); cut preferred temperatures 64; safe temperature 32; cut behaviour 96 (English only). No leaf behaviour rows are taken. The unsourced grill profile figures were removed.
 
 ### Improvement priorities
 
-1. Grill and pan_sear leaves empty — find properly sourced ostrich fillet recipes with full ingredient quantities for the quick-cook methods
-2. No temperature consensus — add more sources; once 4+ sources collected, write analysis sections
-3. Braise leaf incomplete — add 3–5 more braise sources from diverse traditions
-4. Missing Groups A, B, C — find Asian, European, and South African/African recipes
+1. Braise leaf holds 1 source — braised ostrich recipes found were neck, thigh or diced; a fillet braise from a second tradition is needed
+2. Oven-roast leaf below the gate — find a Group A oven-roast fillet recipe and a fourth source
+3. Grill leaf has only one numeric source — find a second and third numeric grilled fillet recipe
+4. Discovered but not yet registered: stir-fry and sous vide fillet recipes exist in Japanese, South African and American sources; a later pass should register and write those leaves
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

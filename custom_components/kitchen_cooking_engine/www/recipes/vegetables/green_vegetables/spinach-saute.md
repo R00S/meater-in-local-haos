@@ -10,7 +10,7 @@ cut_type: Green Vegetables
 # Spinach × Saute — Recipe Temperature Research
 
 ## Cut profile
-Spinach (*Spinacia oleracea*) sautéed wilts dramatically in 1–3 minutes in a hot pan with a small amount of oil or butter — fresh spinach loses approximately 90 % of its volume on cooking as moisture is expelled. The target: bright-green, just-wilted leaves with no excess water pooled in the pan. If a pool of water accumulates, the spinach is steaming not sautéing. Internal temperature at just-wilted doneness: 68–75 °C (154–167 °F) — above 75 °C the chlorophyll degrades and the colour turns army-drab. MEATER probe placed horizontally into the densest centre of the spinach pile in the pan.
+Sautéing spinach wilts a large pile of leaves in 1–3 minutes in a hot pan with a little oil or butter. The leaves release their water and collapse by about 90 %, so the pan must be hot and uncrowded or the spinach boils in its own liquid. The sources judge by bright-green, just-wilted leaves; the cut's probe target is 68–75 °C, with the probe laid horizontally into the centre of the pile.
 
 ## Styckesprofil
 

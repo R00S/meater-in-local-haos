@@ -11,10 +11,10 @@ cut_type: Ribs
 
 ## Cut profile
 
-Baby back ribs on the grill: the most popular method is indirect heat at ~150 °C for 1 hour wrapped in foil (no pre-boiling), then unwrap and finish 5–7 min per side with BBQ sauce. Alternatively: pre-boil 40–50 min then 20–25 min at 220 °C indirect. Both methods produce fall-off-the-bone ribs. The membrane on the back must be removed for any method. Target internal: 85–95 °C (ribs don't have a strict "safe" temperature beyond 63 °C for safety, but they need to be at 85–95 °C to become tender as the collagen renders).
+Baby back ribs on the grill are cooked mostly by indirect heat in a two-zone setup (about 300–350 °F), with a short direct finish to glaze. Some recipes wrap the ribs in foil after an hour so they steam through the stall; others leave them unwrapped and rely on time. The membrane is removed first. Sources pull the ribs at 180–200 °F, with one checking 165 °F before wrapping, and use the bend test as a second check. Carryover is small; rest 5–10 minutes.
 
 Target internal temperatures (grill):
-- Tender/fall-off-bone: **85–95 °C (185–203 °F)**
+- Tender/fall-off-bone: **82–93 °C (180–200 °F)**
 - ⚠️ Below 80 °C ribs are technically safe but not yet tender
 
 ## Styckesprofil
@@ -77,22 +77,98 @@ Kamben på grillen ska ligga på indirekt värme det mesta av tiden, eftersom de
 
 ---
 
-### 3. Spare Ribs (adapted for grill) (inspired by ichkoche.at)
-**Inspired by**: ichkoche.at; https://www.ichkoche.at/spare-ribs-rezept-16908 (fetched 2026-04-24). *Overnight garlic-oil marinade; start at 200 °C then reduce to 150 °C × 45 min; adapted here for indirect grill use.*
-**Serves**: 4 · **Prep**: overnight marinade · **Cook**: 60 min indirect grill
-
-**Temperature guidance**: Start at 200 °C × 15 min (indirect), then reduce to 150 °C × 45 min. Baste with sauce several times. Core: 88–93 °C.
+### 3. Grilled Baby Back Ribs (Susie Bulloch, Hey Grill Hey, United States)
+**Inspired by**: Susie Bulloch, Hey Grill Hey, https://heygrillhey.com/grilled-baby-back-ribs/ (fetched 2026-12-15). American two-zone grill — **Culinary Group B**.
+**Serves**: 6 · **Prep**: 15 min · **Cook**: 2 hr · **Rest**: 5 min
 
 **Ingredients**
-- 2 kg Ripperln (baby back ribs)
-- 6 garlic cloves, 125 ml olive oil, salt and pepper (overnight marinade)
-- Sauce: tomato ketchup, vinegar, honey, chilli, mustard, paprika
+- 2 racks baby back ribs
+- 1 tbsp vegetable oil
+- ¼ cup Hey Grill Hey Beef Rub, or equal parts salt, pepper and garlic powder
+- ½ cup apple juice
+- ¼ cup melted butter
+- ¼ cup honey
+- 1 cup barbecue sauce
 
 **Method**
-1. Coat ribs in garlic-olive oil marinade overnight in fridge.
-2. Make sauce: heat ketchup, vinegar, honey, chilli, mustard, paprika; simmer briefly.
-3. Set up indirect grill zone.
-4. Brush ribs with sauce; place on indirect zone.
-5. Grill at **200 °C × 15 min**, then **reduce to 150 °C** and grill **45 more min**, turning several times and basting with sauce each turn.
-6. Insert MEATER probe. **Core: 88–93 °C (190–200 °F)**.
-*Final temperature: 90–95 °C (194–203 °F).*
+1. Preheat the grill to **350 °F / 177 °C** with two zones, half hot and half no heat. Remove the membrane and rub the ribs with oil and seasoning.
+2. Sear over direct heat **8–10 minutes per side**. Move to indirect heat, close the lid and cook **45 minutes**, or until the internal temperature is **165 °F / 74 °C**.
+3. Wrap meat-side down in foil with apple juice, honey and butter. Seal tightly and return to indirect heat **45 minutes**, or until **198–200 °F / 92–93 °C**.
+4. Unwrap, move to direct heat and baste with sauce **5–10 minutes**.
+5. Insert the MEATER probe between the bones in the thickest part before wrapping. **Pull at 198–200 °F / 92–93 °C.**
+6. Rest **5 minutes**, slice and serve.
+7. Final serving temperature: **198–200 °F / 92–93 °C** (glazed, tender).
+
+---
+
+### 4. Grilled Baby Back Ribs (Chef Dennis Littley, Ask Chef Dennis, United States)
+**Inspired by**: Chef Dennis Littley, Ask Chef Dennis, https://www.askchefdennis.com/grilled-baby-back-ribs (fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 20 min + 2 hr rub rest · **Cook**: 2 hr 45 min · **Rest**: not stated after cooking
+
+**Ingredients**
+- 2 racks baby back ribs, 1½–2½ lb each
+- 1 cup barbecue sauce
+- **Dry rub**: ⅓ cup brown sugar, 1 tbsp sea salt, 2 tsp black pepper, 1 tbsp chili powder, 2 tsp smoked paprika, 1 tsp garlic powder, 1 tsp onion powder, 1 tsp dry mustard, 1 tsp oregano
+
+**Method**
+1. Mix the rub and coat both sides of the ribs. Double-wrap each half rack in foil and refrigerate **2 hours**.
+2. Preheat the grill to **350 °F / 177 °C** with one unlit area. Cook the ribs on the unlit side with the lid closed **1 hour**. Rotate the packages front to back and continue until the internal temperature is **180–190 °F / 82–88 °C**.
+3. Unwrap, brush with sauce and finish over direct heat on oiled grates, flipping once, for a few minutes to caramelise. Add the foil juices to the sauce.
+4. Insert the MEATER probe between the bones in the thickest part before unwrapping. **Pull at 180–190 °F / 82–88 °C.**
+5. Slice and serve. The recipe card's 2-hour rest is the refrigerator rest after rubbing, not a post-cook rest.
+6. Final serving temperature: **180–190 °F / 82–88 °C** (glazed, tender).
+
+---
+
+### 5. Grilled Baby Back Ribs (Christina Cherrier, Eatwell101, Canada/United States)
+**Inspired by**: Christina Cherrier, Eatwell101, https://www.eatwell101.com/grilled-baby-back-ribs-recipe (fetched 2026-12-15). North American indirect-grill method — **Culinary Group B**.
+**Serves**: 12 · **Prep**: 10 min · **Cook**: about 2 hr 20 min · **Rest**: 10 min
+
+**Ingredients**
+- 2 racks baby back ribs, 5–6 lb total (5–6 lb total)
+- 3 tbsp vegetable oil, plus more for the grates
+- ½ cup low-sodium chicken stock
+- 1½ cups barbecue sauce
+- 1–2 tsp garlic powder
+- **Rub**: ¼ cup light brown sugar, 2 tbsp smoked paprika, 1½ tsp onion powder, 1½ tsp garlic powder, 1 tsp oregano, 1½ tsp kosher salt, 1 tsp black pepper, ½ tsp cayenne, optional
+
+**Method**
+1. Preheat the grill to **300 °F / 149 °C** with coals or flame under one half only. Mix the rub.
+2. Remove the membrane, rub the ribs with oil and coat with the rub.
+3. Set the ribs bone-curves down on a rimmed baking sheet, add the chicken stock and wrap the pan tightly with foil. Put over the no-heat side and cook until **180–190 °F / 82–88 °C**, **1½–2 hours**.
+4. Raise the grill to **375 °F / 191 °C**, oil the grates and move the ribs to the grates. Brush with barbecue sauce mixed with garlic powder. Cover **5 minutes**, turn, baste and cover **5 minutes more**. Keep basting and turning **10–20 minutes** until sticky and charred in spots.
+5. Insert the MEATER probe between the bones during the covered cook. **Pull at 180–190 °F / 82–88 °C.**
+6. Rest **10 minutes**, cut and serve.
+7. Final serving temperature: **180–190 °F / 82–88 °C** (sticky, tender).
+
+---
+
+### 6. Grilled Baby Back Ribs (Food Network Kitchen, United States)
+**Inspired by**: Food Network Kitchen, *Food Network Magazine*, https://www.foodnetwork.com/recipes/food-network-kitchen/grilled-baby-back-ribs-3812069 (fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 6–8 · **Prep**: 40 min + 6 hr marinating · **Cook**: about 2 hr 15 min · **Rest**: not stated
+
+**Ingredients**
+- 4 (2-lb) racks baby back pork ribs
+- ¼ cup packed light brown sugar
+- 2 tbsp paprika
+- 2 tbsp steak seasoning
+- 1 tbsp ground cumin
+- 1 tbsp dried oregano
+- Vegetable oil, for the grill
+- ¼ cup honey
+- 1 tbsp apple cider vinegar
+- Kosher salt and freshly ground pepper
+
+**Method**
+1. Remove the membrane and rub the ribs all over with brown sugar, paprika, steak seasoning, cumin and oregano. Refrigerate covered at least **6 hours** or overnight.
+2. Preheat the grill to medium-high and set up two zones: turn off 1–2 centre burners and reduce the rest to medium-low, or bank charcoal to the sides with a drip pan in the centre.
+3. Oil the grates and put the ribs bone-side down on the cooler side. Cover and cook, rotating the racks once, until the meat is tender and pulls from the bone, **about 2–2¼ hours**.
+4. Mix the honey, vinegar, salt and pepper. Move the ribs to direct heat, brush with the honey mixture and grill uncovered, brushing again, **5–10 minutes**.
+5. Insert the MEATER probe between the bones. **Pull temperature: not stated by source**; the source uses the meat-pulling-from-bone test.
+6. Cut into ribs and serve. Final serving temperature: **not stated by source**.
+
+---
+
+## Collection status
+
+The earlier third record (an adapted oven recipe from ichkoche.at) was removed. Four fetched US recipes were added, so this leaf now has six records, two from the earlier Danish collection and four from 2026-12-15. No Group A, C or D recipe was fetched; all records are Group B.

@@ -37,7 +37,7 @@ doneness:
   max_c: 95
   max_f: 203
   usda_safe: true
-improvement_potential: unrated
+improvement_potential: -385
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 10
@@ -67,11 +67,14 @@ Sidfläsk är grisens buksida — skiktet av fett och magert kött mellan bringa
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+-385
+
+Rated 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 8 finished leaves 768 + 39 leaf recipes 1248 + 16 leaf groups 512 + 12 leaf descriptions (4 English + 8 Swedish) 384 + 8 leaf preferred-temperature languages 256 + 11 leaf behaviour languages 352 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **−385**.
 
 ### Improvement priorities
 
-1. Group C missing — Group C tradition largely avoids pork; this gap may be permanent
-2. Fix `pork_belly-grill.md` cut profile — currently describes oven/braise operations ("positioned flat in the oven", "boils the belly first"); rewrite to describe grilling-specific technique
+1. Group C is missing — Group C traditions largely avoid pork; this gap may be permanent.
+2. The slow-cooker leaf has only Group B and no consensus table; the smoker leaf has no consensus table and is mostly US/Swedish.
+3. The grill leaf's cut profile still needs a check against its method; it currently describes grilling-specific technique.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

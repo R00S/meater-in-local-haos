@@ -10,78 +10,130 @@ cut_type: Root Vegetables
 # Baked Potato × Air Fryer — Recipe Temperature Research
 
 ## Cut profile
-Whole baked potato (*Solanum tuberosum*) in the air fryer achieves a crispy, salty skin and fluffy interior in 35–45 minutes at 200 °C — significantly faster than the conventional oven (60–90 minutes) and with superior skin crispness due to the circulating hot air. A medium-to-large potato (200–250 g) takes 35–40 minutes; a very large potato (350+ g) takes 45–50 minutes. Pull temperature: 96–98 °C (205–208 °F) at the thickest centre. A MEATER probe is inserted along the long axis into the thickest central point of the potato before air frying begins. At 96–98 °C the starch granules are fully gelatinised and the interior is completely fluffy.
+
+Air-frying a whole baked potato gives a crisp, oiled skin and a fluffy centre in 40–60 minutes at 180–200 °C. The potato is washed, dried, pricked, rubbed with oil and salted, then cooked whole in a single layer. It is faster than an oven bake and needs no foil; the skin dries in the moving hot air. Most sources judge doneness by a fork or knife sliding in with little resistance. One US source, Serious Eats, publishes a centre target of 205–210 °F / 96–99 °C; the cut's probe target is 90–100 °C. Insert the probe along the long axis into the centre.
 
 ## Styckesprofil
 
-Airfryern bakar potatisen snabbare än ugnen eftersom den varma luften cirkulerar tätt runt den: skalet torkar och blir knaprigt medan insidan ångas mjuk. Välj jämnstora, mjöliga potatisar, stick några hål i skalet och gnid in dem med olja och salt så fäster skorpan. Lägg dem inte ovanpå varandra i korgen — då blir de ångade i stället för knapriga. Känn med en sticka i mitten: den ska gå igenom utan motstånd och insidan ska vara fluffig, inte fast.
+Att air-frya en hel bakpotatis ger ett knaprigt, oljat skal och ett fluffigt inre på 40–60 minuter vid 180–200 °C. Potatisen tvättas, torkas, stick till och gnids in med olja och salt, sedan tillagas den hel i ett lager. Det går snabbare än i ugnen och behöver ingen folie; skalet torkar i den varma luften. De flesta källorna bedömer färdigheten med en gaffel eller kniv som glider in nästan utan motstånd. En amerikansk källa, Serious Eats, anger en innertemperatur på 205–210 °F / 96–99 °C; styckets mål med sond är 90–100 °C. För in sonden längs med potatisen in i mitten.
 
 ## Source recipes
 
-### 1. Masala Air-Fried Baked Potato (inspired by Madhur Jaffrey)
-**Inspired by**: Madhur Jaffrey, *At Home with Madhur Jaffrey* (Alfred A. Knopf, 2010); spiced baked potato adapted for air fryer.
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 38–42 min · **Rest**: 5 min
+### 1. Air-Fryer Baked Potato (Jasmine Smith, Serious Eats, United States)
+**Inspired by**: Jasmine Smith, Serious Eats, https://www.seriouseats.com/air-fryer-baked-potato-recipe-8622160 (published 2024-03-29; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 2 · **Prep**: not stated · **Cook**: about 45 min · **Rest**: not stated
 
 **Ingredients**
-- 4 medium potatoes (≈ 200–220 g each), scrubbed clean; 2 tbsp sunflower oil; 1 tsp fine salt; ½ tsp Kashmiri chilli powder; ½ tsp ground cumin; ½ tsp ground coriander; *filling:* 2 tbsp plain yoghurt; 1 tsp garam masala; fresh coriander; lemon juice; green chilli, sliced
+- 2 russet potatoes, 8 oz / 227 g each, unpeeled
+- Canola, vegetable or olive oil, for rubbing
+- Kosher salt
+- Freshly ground black pepper
+- 4 tbsp / 57 g butter, softened
+- Grated cheddar, bacon bits, chives or sour cream, to serve
 
 **Method**
-1. Pierce potatoes with a fork all over. Mix oil, salt, chilli, cumin and coriander; rub over potatoes.
-2. Insert the MEATER probe along the long axis into the thickest centre.
-3. Air fry at **200 °C for 38–42 minutes**, turning once at 20 minutes.
-4. **Pull at 96–98 °C (205–208 °F).** Split the hot potato; fill with yoghurt, garam masala, lemon juice, coriander and green chilli. Final serving temperature: **96–98 °C / 205–208 °F** (fluffy, crispy-spiced skin, tangy filling).
+1. Prick each potato all over with a fork or paring knife. Rub with oil and sprinkle evenly with salt and pepper.
+2. Place spaced apart in the air-fryer basket and cook at **400 °F / 205 °C for about 45 minutes**, until the skin is crisp and a paring knife meets little resistance. The recipe card lists 40 minutes while the method says about 45.
+3. Insert the MEATER probe along the long axis into the centre. **Pull at 205–210 °F / 96–99 °C.**
+4. Split, add butter and toppings. Final serving temperature: **205–210 °F / 96–99 °C** (crisp skin, fluffy centre).
 
 ---
 
-### 2. Japanese Air-Fried Potato with Soy Butter (inspired by Harumi Kurihara)
-**Inspired by**: Harumi Kurihara, *Harumi's Japanese Home Cooking* (DK, 2007); Japanese butter-soy potato adapted for air fryer.
-**Serves**: 4 · **Prep**: 5 min · **Cook**: 38–42 min · **Rest**: 5 min
+### 2. Air Fryer Baked Potato (Jeanine Donofrio & Phoebe Moore, Love and Lemons, United States)
+**Inspired by**: Jeanine Donofrio and Phoebe Moore, Love and Lemons, https://www.loveandlemons.com/air-fryer-baked-potato/ (first published September 2024; updated 2026-05-15; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 2 · **Prep**: 5 min · **Cook**: 40–60 min · **Rest**: not stated
 
 **Ingredients**
-- 4 medium potatoes (≈ 200 g each), scrubbed; 2 tbsp neutral oil; 1 tsp fine salt; *topping:* 20 g cold unsalted butter; 1 tbsp soy sauce; 1 tsp toasted sesame seeds; spring onion
+- 2 medium russet potatoes
+- Extra-virgin olive oil, for drizzling (no quantity given)
+- Sea salt, for sprinkling liberally (no quantity given)
+- Butter and toppings, to serve
 
 **Method**
-1. Pierce potatoes; rub with oil and salt. Insert MEATER probe along long axis into the thickest centre.
-2. Air fry at **200 °C for 38–42 min**, turning once.
-3. **Pull at 96–98 °C (205–208 °F).** Split and top with butter (it melts into the potato); drizzle soy sauce; scatter sesame seeds and spring onion. Final serving temperature: **96–98 °C / 205–208 °F** (fluffy, butter-soy-fragrant, Japanese).
+1. Preheat the air fryer to **400 °F / 204 °C**. Poke a few holes in the potatoes with a fork.
+2. Rub with olive oil and sprinkle liberally with sea salt.
+3. Air fry **40–60 minutes**. Start checking at 40 minutes; a large potato takes about 45 minutes, adding 5-minute increments if needed, until fork-tender and the skin is crisp.
+4. Insert the MEATER probe along the long axis. **Pull temperature: not stated by source**; the source judges by fork tenderness.
+5. Slice open, fluff the flesh and add toppings. Final serving temperature: **not stated by source**.
 
 ---
 
-### 3. Classic Air-Fried Baked Potato with Soured Cream (inspired by Deborah Madison)
-**Inspired by**: Deborah Madison, *Vegetable Literacy* (Ten Speed Press, 2013); baked potato method adapted for air fryer.
-**Serves**: 4 · **Prep**: 5 min · **Cook**: 38–42 min · **Rest**: 5 min
+### 3. Air Fryer Baked Potatoes (Sara Welch, Dinner at the Zoo, United States)
+**Inspired by**: Sara Welch, Dinner at the Zoo, https://www.dinneratthezoo.com/air-fryer-baked-potatoes/ (published 2022-05-17; updated 2023-12-01; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 40–45 min · **Rest**: 5 min
 
 **Ingredients**
-- 4 Russet potatoes (≈ 200–250 g each); 2 tbsp olive oil; 1 tsp flaked sea salt; *toppings:* 120 ml soured cream; 30 g chives; Cheddar, grated; freshly ground black pepper
+- 4 russet potatoes, about 6–8 oz each
+- 1 tbsp olive oil
+- Kosher salt, to taste
+- Butter, sour cream, cheese and bacon, to serve
 
 **Method**
-1. Pierce potatoes; rub with oil and salt. Insert MEATER probe.
-2. Air fry at **200 °C for 40–45 min**, turning once.
-3. **Pull at 96–98 °C (205–208 °F).** Split; top with soured cream, chives, Cheddar, black pepper. Final serving temperature: **96–98 °C / 205–208 °F** (fluffy, crispy skin, American classic).
+1. Preheat the air fryer to **400 °F / 204 °C**. Scrub and prick the potatoes all over.
+2. Brush with oil and season generously with salt. Cook **40–45 minutes**, until tender inside and crisp outside. A 6–8 oz potato takes about 40 minutes; a 9–12 oz potato needs about 10 minutes more.
+3. Insert the MEATER probe into the centre. **Pull temperature: not stated by source**; the source judges by tenderness.
+4. Cool **5 minutes**, slit, pull the sides back, fluff and add toppings. Final serving temperature: **not stated by source**.
 
 ---
 
-### 4. Air-Fried Potato with Za'atar Labneh (inspired by Yotam Ottolenghi)
-**Inspired by**: Yotam Ottolenghi, *Jerusalem* (Ebury Press, 2012); spiced baked potato adaptation.
-**Serves**: 4 · **Prep**: 5 min · **Cook**: 38–42 min · **Rest**: 5 min
+### 4. Air Fryer Baked Potato, Jacket Spud (Nicky Corbishley, Nicky's Kitchen Sanctuary, United Kingdom)
+**Inspired by**: Nicky Corbishley, Nicky's Kitchen Sanctuary, https://www.kitchensanctuary.com/air-fryer-baked-potatoes (first posted September 2023; updated 2026-07-13; fetched 2026-12-15). British — **Culinary Group B**.
+**Serves**: 2 · **Prep**: 2 min · **Cook**: 45–50 min · **Rest**: not stated
 
 **Ingredients**
-- 4 medium potatoes; 2 tbsp olive oil; 1 tsp salt; *topping:* 120 g labneh; 1 tbsp za'atar; 1 tbsp olive oil; 30 g pomegranate seeds; 10 g fresh mint
+- 2 large baking potatoes
+- 1 tbsp avocado oil or other neutral oil, or beef dripping
+- ¼ tsp sea salt
+- ¼ tsp black pepper
+- 2 tbsp salted butter, to serve
 
 **Method**
-1. Pierce potatoes; rub with oil and salt. Insert MEATER probe.
-2. Air fry at **200 °C for 38–42 min**, turning once.
-3. **Pull at 96–98 °C (205–208 °F).** Split; top with labneh, za'atar, olive oil, pomegranate seeds and mint. Final serving temperature: **96–98 °C / 205–208 °F** (fluffy, creamy labneh, za'atar-bright, jewel-beautiful).
+1. Prick the potatoes several times and coat in the oil, salt and pepper.
+2. Put in the basket and cook at **200 °C / 400 °F for 45–50 minutes**, shaking once halfway.
+3. A microwave shortcut is given: 5 minutes for one potato or 7 minutes for two, then air fry at 200 °C / 400 °F for 10–12 minutes.
+4. Insert the MEATER probe into the centre. **Pull temperature: not stated by source**; the source judges by tenderness.
+5. Halve lengthways, fluff with a fork and add butter. Final serving temperature: **not stated by source**.
 
 ---
 
-## Tree position
+### 5. Air Fryer Baked Potatoes (Sarah Rossi, Taming Twins, United Kingdom)
+**Inspired by**: Sarah Rossi, Taming Twins, https://www.tamingtwins.com/air-fryer-baked-potatoes/ (published 2024-05-09; updated 2026-04-16; fetched 2026-12-15). British — **Culinary Group B**.
+**Serves**: 4 · **Prep**: not stated · **Cook**: 45–55 min · **Rest**: not stated
 
-| Field | Value |
-|-------|-------|
-| Category | `vegetables` |
-| Cut type folder | `root_vegetables/` |
-| Cut slug | `baked_potato` |
-| Method slug | `air_fryer` |
-| File | `baked_potato-air_fryer.md` |
-| Full path | `docs/recipe_research/vegetables/root_vegetables/baked_potato-air_fryer.md` |
+**Ingredients**
+- 4 medium baking potatoes, such as Maris Piper, King Edward or Desiree
+- Sunflower or olive oil, optional (no quantity given)
+- Sea salt, optional (no quantity given)
+- Metal skewers, optional
+
+**Method**
+1. Preheat the air fryer 5 minutes if your model needs it. Wash and dry the potatoes and prick all over.
+2. Rub with a little oil and salt if using, or push a metal skewer through each potato.
+3. Cook at **180 °C / 356 °F for 45–55 minutes**, turning halfway, until cooked through. A microwave option is 5–8 minutes for one potato or 8–10 minutes for four, turning halfway, then air fry 15–20 minutes.
+4. Insert the MEATER probe into the centre. **Pull temperature: not stated by source**; the source judges by a soft centre. Remove the skewers and serve.
+5. Final serving temperature: **not stated by source**.
+
+---
+
+### 6. Air-Fryer Jacket Potato (Jamie Oliver, United Kingdom)
+**Inspired by**: Jamie Oliver, https://www.jamieoliver.com/recipes/potato/air-fryer-jacket-potato/ (page metadata 2025-09-18; fetched 2026-12-15). British — **Culinary Group B**.
+**Serves**: 2 · **Prep**: 1 min · **Cook**: 40 min · **Rest**: not stated
+
+**Ingredients**
+- 2 baking potatoes, about 250 g each
+- Olive oil, 1 tsp per potato
+- Small pinch sea salt
+- Toppings, to serve
+
+**Method**
+1. Prick the potatoes a few times with a sharp knife. Rub each with 1 tsp olive oil and a small pinch of sea salt.
+2. Put in a single layer in the air fryer and cook at **180 °C / 356 °F for 40 minutes**, or until soft, turning halfway if using a basket-style fryer. Tested in a 4.2-litre air fryer.
+3. A microwave tip is given: microwave on high at 800 W for 10 minutes, then air fry at 200 °C / 400 °F for 10 minutes.
+4. Insert the MEATER probe into the centre. **Pull temperature: not stated by source**. Serve hot with toppings.
+5. Final serving temperature: **not stated by source**.
+
+---
+
+## Collection status
+
+Six fetched air-fryer recipes replace the four earlier cookbook adaptations. All six are Group B. Serious Eats publishes a 205–210 °F / 96–99 °C centre target; the other five judge by tenderness. No consensus table is drawn.

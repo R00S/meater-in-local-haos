@@ -20,8 +20,8 @@ doneness:
   max_f: 212
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2274
+cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
 rest_time_max: 5
@@ -43,12 +43,14 @@ Ekollonpumpa är den lilla, ekollonformade vinterpumpan med mörkgrönt eller or
 - [Oven Roast](./acorn_squash-oven_roast.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2274
+
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 2 finished leaves 192 + 8 leaf recipes 192 + 5 leaf groups 144 + 2 leaf descriptions × 2 languages 128 + 4 leaf preferred-temperature languages 128 + cut preferred temperatures 64 + safe temperature 32) = **2274**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Cut profile lacks anatomy — expand the cut profile with anatomical details: where on the animal, which muscle/structure, why it matters for cooking
-3. Method file `acorn_squash-oven_bake.md` copies parent cut profile — rewrite `acorn_squash-oven_bake.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+1. Both leaves have four records and no consensus table. The sources rarely publish a core temperature.
+2. Groups A and D are missing from the cut. The oven-bake leaf covers Groups B and C; the oven-roast leaf covers all four.
+3. The oven-bake leaf's English profile was rewritten from the cut's to the method's.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

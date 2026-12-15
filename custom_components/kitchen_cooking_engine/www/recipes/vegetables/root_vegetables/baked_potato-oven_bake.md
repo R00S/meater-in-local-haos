@@ -10,7 +10,7 @@ cut_type: Root Vegetables
 # Baked Potato × Oven Bake — Recipe Temperature Research
 
 ## Cut profile
-Whole baked potato (*Solanum tuberosum*) in the conventional oven is the archetype of long, slow dry-heat cooking: 60–80 minutes at 200–220 °C, producing a deeply crispy, salt-encrusted skin and a fluffy, steamy interior. The internal temperature at complete doneness is 96–98 °C (205–208 °F) — below this, the centre remains dense and waxy; above it, the texture is optimal and floury. Russet (Idaho) and baking potatoes (high-starch varieties) achieve the best results; waxy varieties produce a gluey, dense result. A MEATER probe is inserted along the long axis into the geometric centre of the potato before it goes in the oven.
+Oven-baking a whole potato is a long, dry cook at 180–220 °C for 40–80 minutes, depending on size. The skin dries and crisps while the floury interior steams and fluffs. High-starch baking potatoes give the best result; waxy potatoes stay dense. The sources in this leaf judge doneness by a knife or fork sliding in and by a crisp skin; the cut's probe target is 90–100 °C at the centre, with the probe inserted along the long axis before baking.
 
 ## Styckesprofil
 

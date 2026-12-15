@@ -10,7 +10,7 @@ cut_type: Alliums
 # Roasted Garlic × Oven Roast — Recipe Temperature Research
 
 ## Cut profile
-Whole garlic heads (*Allium sativum*) oven-roasted are entirely transformed: the sharp, pungent raw allicin flavour mellows over 35–50 minutes at 180–200 °C into a sweet, nutty, spreadable paste. The papery outer skin chars slightly; the cloves themselves absorb their own concentrated sugars and caramelise within their individual sheaths. The classic preparation exposes the cloves by slicing the top off a whole head, drizzling with olive oil, and wrapping in foil or placing cut-side-up in a small dish. Internal clove temperature at full softness is 90–96 °C (194–205 °F). A MEATER probe is inserted from the top of the head, between two central cloves, to the geometric centre of the head.
+Oven-roasting whole garlic heads at 180–200 °C for 35–50 minutes turns the sharp raw cloves into a soft, sweet, spreadable paste. The heads are sliced across the top to expose the cloves, drizzled with oil and wrapped in foil or set cut-side up in a small dish. The papery skin keeps the cloves from drying while their sugars brown gently. The sources judge by a soft, golden clove; the cut's probe target is 90–96 °C, with the probe inserted from the top between two central cloves to the centre of the head.
 
 ## Styckesprofil
 

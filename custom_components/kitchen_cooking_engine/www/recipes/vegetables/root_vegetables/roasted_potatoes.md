@@ -19,8 +19,8 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2114
+cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-27
 rest_time_min: 0
 rest_time_max: 2
@@ -42,11 +42,14 @@ Rostad potatis är den svenska söndags- och grillpotatisen: klyftor eller halvo
 - [Oven Roast](./roasted_potatoes-oven_roast.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2114
+
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 2 finished leaves 192 + 10 leaf recipes 208 [5 records: 104 each] + 3 leaf groups 96 + 2 leaf descriptions × 2 languages 128 + 4 leaf preferred-temperature languages 128 + 3 leaf behaviour descriptions 96 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **2114**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched
-2. Groups C, D missing
+1. Groups C and D are missing.
+2. The air-fryer leaf was rebuilt on five fetched UK and US recipes. The oven leaf replaced an adapted record with BBC Food and RecipeTin Eats and now has five.
+3. Neither leaf has a temperature consensus table.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

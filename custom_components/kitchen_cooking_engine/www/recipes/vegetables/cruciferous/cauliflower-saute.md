@@ -10,7 +10,7 @@ cut_type: Cruciferous
 # Cauliflower × Saute — Recipe Temperature Research
 
 ## Cut profile
-Cauliflower (*Brassica oleracea* var. *botrytis*) is a tightly clustered head of immature flower buds (curd) attached to a thick fibrous stem. The curd is roughly 92 % water, with delicate cell walls and a very small amount of free sugar — when sautéed in a hot, fat-coated pan, the surface dehydrates quickly and the residual sugars caramelise into a brown, nutty crust while the interior softens but retains some structural integrity. Sauteing differs from roasting in that contact-area browning is concentrated on whichever face touches the pan: success depends on cutting florets with a flat side and not crowding the pan. Carryover is small but real because the dense curd traps heat in its centre after removal — pulling 1–2 °C below the target preserves a touch of bite.
+Sautéing cauliflower florets in a wide, oiled pan browns the cut faces and keeps the curd tender-crisp. The florets are dried, laid flat-side down without crowding, and left to brown before they are turned. Some recipes blanch the florets first; others cook them raw with a splash of water. The sources judge by golden faces and a knife meeting little resistance at the stem. The cut's probe target is 80–85 °C, inserted into the stem of the largest floret.
 
 ## Styckesprofil
 

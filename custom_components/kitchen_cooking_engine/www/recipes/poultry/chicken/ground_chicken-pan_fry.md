@@ -149,6 +149,36 @@ Stek i omgångar — för mycket i pannan sänker värmen och då kokar köttet 
 
 ---
 
+### 4. Crispy Chicken Burgers with Ground Chicken (Cheryl Avrich, Two Kooks in the Kitchen, United States)
+**Inspired by**: Cheryl Avrich, Two Kooks in the Kitchen, https://twokooksinthekitchen.com/crispy-chicken-burgers-with-ground-chicken (published 2023-06-02; updated 2025-07-09; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 5 · **Prep**: 15 min · **Cook**: 18 min · **Rest**: 7 min
+
+**Ingredients**
+- 1½ lb ground chicken, preferably about 90:10 meat to fat
+- ¼ cup neutral oil for pan-frying
+- ⅓ cup panko breadcrumbs
+- 3 tbsp mayonnaise, or milk or broth
+- ⅓ cup finely chopped fresh parsley
+- 2 tbsp finely chopped green onions, or 1 tsp onion powder
+- ¼ tsp garlic powder
+- 1 tsp kosher salt
+- ½ tsp ground pepper
+- 1 tsp Worcestershire sauce
+- 3 tbsp all-purpose flour
+- 1 egg mixed with 1 tbsp water
+- 1 cup panko breadcrumbs, for the coating
+
+**Method**
+1. Set up three shallow bowls: flour, egg mixed with water, and panko.
+2. Mix the breadcrumbs, mayonnaise, parsley, green onion, garlic powder, salt, pepper and Worcestershire; let stand a few minutes. Add the ground chicken and combine lightly.
+3. Form 5 patties about 150 g each and 2.5 cm thick. Dip in flour, then egg, then panko. Rest 7 minutes.
+4. Heat the oil in a large cast-iron or nonstick skillet over medium-high heat. Pan-fry the patties **4 minutes**, turn, and cook **3–5 minutes more**, until golden. Lower the heat to medium if the crumb browns too quickly. Insert the MEATER probe horizontally into the thickest patty.
+5. **Pull at 160 °F / 71 °C.** The source says the temperature rises about 5 degrees on resting; its FAQ names 165 °F / 74 °C for chicken burgers.
+6. Rest 7 minutes on a wire rack.
+7. Final serving temperature: **165 °F / 74 °C** (cooked through after carryover). Serve in buns or bunless.
+
+---
+
 ## Temperature summary
 
 | Source | Country | Method temp | Thickness/Weight | Time | Target internal |
@@ -157,6 +187,7 @@ Stek i omgångar — för mycket i pannan sänker värmen och då kokar köttet 
 | Jessica Gavin | USA | Medium-high skillet | Crumbled 1 lb | 7–8 min | 165 °F (74 °C) |
 | Natasha's Kitchen | USA | Medium skillet (covered flip) | 1.25-in meatball | 7 min | 165 °F (74 °C) |
 | Swasthi's Recipes | India | Medium skillet | ~1/2 in tikki patty | 10–12 min | 165 °F (74 °C) |
+| Two Kooks in the Kitchen | USA | Medium-high skillet | 150 g, 2.5 cm patty | 4 + 3–5 min | 160 °F pull → 165 °F rested |
 
 **Recommended MEATER settings**:
 - For formed patties: Set alert at **160 °F (71 °C)** → pull and rest 3 minutes

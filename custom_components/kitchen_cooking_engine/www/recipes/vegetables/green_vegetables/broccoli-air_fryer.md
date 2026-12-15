@@ -10,88 +10,136 @@ cut_type: Green Vegetables
 # Broccoli × Air Fryer — Recipe Temperature Research
 
 ## Cut profile
-Broccoli (*Brassica oleracea* var. *italica*) in the air fryer becomes golden-crisp at the floret tips and tender at the stems in 10–14 minutes at 190–200 °C — faster and crispier than a conventional oven. The air fryer's rapid convection dehydrates the floret surface quickly, enabling Maillard browning before the interior overcooks. Florets should be 3–5 cm, similar in size for even cooking, and patted completely dry. Pull temperature: 80–85 °C (176–185 °F) for crispy-golden, tender-stemmed florets. MEATER probe inserted through the stem of the largest floret.
+
+Air-frying broccoli turns the florets bright green with crisp, charred edges in 5–10 minutes at 170–205 °C. The broccoli is cut into bite-size florets and tossed with oil, salt and often garlic, soy or tamari. The basket must be shaken halfway, and several recipes add a spoonful of water to the base to soften the stems. Crisp-tender is the goal: tender stalks and lightly charred tops. The fetched sources publish no core temperature; the cut's probe target is 80–95 °C, inserted into the stem of the largest floret.
 
 ## Styckesprofil
 
-Broccoli (*Brassica oleracea* var. *italica*) i airfryern blir gyllenkrispa vid blomtopparna och mjuk vid stjälkarna på 10–14 minuter vid 190–200 °C — snabbare och krispigare än ugn. Dela i buketter, olja, krydda. Klar när topparna är gyllenbryna och krispa.
+Att air-frya broccoli ger gröna buketter med krispiga, lätt brända kanter på 5–10 minuter vid 170–205 °C. Broccolin skärs i lagom stora buketter och blandas med olja, salt och ofta vitlök, soja eller tamari. Korgen ska skakas halvvägs, och flera recept tillsätter en sked vatten i botten för att mjuka upp stjälkarna. Målet är krispig och mör: mjuka stjälkar med lätt färgade toppar. De hämtade källorna anger ingen innertemperatur; styckets mål med sond är 80–95 °C, förd in i stjälken på den största buketten.
 
 ## Source recipes
 
-### 1. Broccoli Tikka in the Air Fryer (inspired by Madhur Jaffrey)
-**Inspired by**: Madhur Jaffrey, *Curry Easy* (Ebury Press, 2010); tikka technique applied to broccoli florets, adapted for air fryer.
-**Serves**: 4 · **Prep**: 10 min + 20 min marinating · **Cook**: 12–14 min · **Rest**: 2 min
+### 1. Air Fryer Broccoli (Lisa Bryan, Downshiftology, United States)
+**Inspired by**: Lisa Bryan, Downshiftology, https://downshiftology.com/recipes/air-fryer-broccoli/ (published 2023-08-08; updated 2024-05-23; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 3 min · **Cook**: 7–9 min · **Rest**: not stated
 
 **Ingredients**
-- 600 g broccoli, cut into 4 cm florets
-- *Tikka marinade:* 100 g full-fat yoghurt; 2 tbsp sunflower oil; 2 garlic cloves (minced); 1 tsp grated ginger; 1 tsp Kashmiri chilli; 1 tsp garam masala; 1 tsp ground cumin; ½ tsp turmeric; ½ tsp fine salt; juice of ½ lemon
-- Lemon wedges, onion rings, fresh coriander and mint chutney, to serve
+- 1 head broccoli
+- 2 tbsp extra-virgin olive oil
+- ½ tsp garlic powder
+- ½ tsp kosher salt
+- ¼ tsp freshly ground black pepper
 
 **Method**
-1. Toss florets in marinade; marinate 20 minutes. Place in a single layer in air fryer basket.
-2. Insert MEATER probe through the stem of the largest floret.
-3. Air fry at **200 °C for 12–14 min**, shaking once at 7 minutes.
-4. **Pull at 82–85 °C (180–185 °F).** Serve with lemon, coriander, onion rings and mint chutney. Final serving temperature: **82–85 °C / 180–185 °F** (charred, spiced, juicy — Indian tandoor character).
+1. Toss the florets with oil, garlic, salt and pepper in a large bowl.
+2. Transfer to the air-fryer basket, set to **390 °F / 200 °C** and cook **7–9 minutes**, shaking the basket halfway. The author says it is perfect around the 8-minute mark.
+3. Optional: add 1 tbsp water to the bottom of the basket before cooking for softer, more steamed broccoli.
+4. Insert the MEATER probe into the stem of the largest floret. **Pull temperature: not stated by source**; the source judges by crisp-tender texture and light browning.
+5. Final serving temperature: **not stated by source**. Serve hot.
 
 ---
 
-### 2. Air-Fried Broccoli with Oyster Sauce (inspired by Fuchsia Dunlop)
-**Inspired by**: Fuchsia Dunlop, *Every Grain of Rice: Simple Chinese Home Cooking* (W. W. Norton, 2012); Chinese broccoli stir-fry technique adapted for air fryer.
-**Serves**: 4 · **Prep**: 5 min · **Cook**: 12–14 min · **Rest**: 2 min
+### 2. Air Fryer Broccoli (Jeanine Donofrio & Phoebe Moore, Love and Lemons, United States)
+**Inspired by**: Jeanine Donofrio and Phoebe Moore, Love and Lemons, https://www.loveandlemons.com/air-fryer-broccoli/ (published 2022-01-13; updated 2025-02-26; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 8–10 min · **Rest**: not stated
 
 **Ingredients**
-- 600 g broccoli florets
-- 2 tbsp neutral oil
-- *Sauce:* 2 tbsp oyster sauce; 1 tbsp light soy sauce; 1 tbsp sesame oil; 1 tsp caster sugar; 1 garlic clove grated
-- 1 tsp toasted sesame seeds; spring onion, to finish
+- 2 broccoli crowns, broken into large florets
+- 3 tbsp extra-virgin olive oil
+- 1 tbsp tamari
+- ½ tsp garlic powder
+- Red pepper flakes, optional
+- Sesame seeds, optional
 
 **Method**
-1. Toss florets with neutral oil. Air fry at **200 °C for 10 min**, shaking once.
-2. Insert MEATER probe through largest floret stem.
-3. Remove; toss in sauce; return at 190 °C for 2–4 more minutes until sauce caramelises.
-4. **Pull at 82–85 °C (180–185 °F).** Scatter sesame seeds and spring onion. Final serving temperature: **82–85 °C / 180–185 °F** (golden, oyster-sauce-glossed).
+1. Preheat the air fryer to **350 °F / 177 °C**.
+2. Toss the broccoli with oil, tamari and garlic powder, coating the floret tops well by hand.
+3. Arrange in a single layer with space between the florets, in batches if needed. Air fry **8–10 minutes**, flipping halfway, until tender and golden brown.
+4. Insert the MEATER probe into the stem of the largest floret. **Pull temperature: not stated by source**; the source judges by tender stalks and crisp tops.
+5. Top with red pepper flakes and sesame seeds if using and serve hot. Final serving temperature: **not stated by source**.
 
 ---
 
-### 3. Korean Spicy Air-Fried Broccoli (inspired by Maangchi)
-**Inspired by**: Maangchi (Emily Kim), *Maangchi's Big Book of Korean Cooking* (Houghton Mifflin Harcourt, 2019); Korean spicy vegetable technique.
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 12–14 min · **Rest**: 2 min
+### 3. Air Fryer Broccoli (Jess Rice, Budget Bytes, United States)
+**Inspired by**: Jess Rice, Budget Bytes, https://www.budgetbytes.com/air-fryer-broccoli/ (published 2026-01-25; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 6–8 min · **Rest**: not stated
 
 **Ingredients**
-- 600 g broccoli florets; 2 tbsp oil
-- *Sauce:* 2 tbsp gochujang; 1 tbsp soy sauce; 1 tbsp honey; 1 tbsp sesame oil; 1 garlic clove minced; 1 tsp rice vinegar
-- 1 tsp toasted sesame seeds; spring onion, to finish
+- 1 lb broccoli crowns
+- 1 tbsp olive oil
+- 1 tsp soy sauce
+- ¼ tsp garlic powder
+- ¼ tsp onion powder
 
 **Method**
-1. Toss florets with oil. Air fry at **200 °C for 10 min**, shaking once. Insert MEATER probe.
-2. Toss in sauce; return at 190 °C for 2–4 min.
-3. **Pull at 82–85 °C (180–185 °F).** Scatter sesame seeds and spring onion. Final serving temperature: **82–85 °C / 180–185 °F** (spicy-sweet, gochujang-glazed).
+1. Preheat the air fryer to **400 °F / 204 °C**.
+2. Cut the crowns into florets and toss with oil, soy sauce, garlic powder and onion powder.
+3. Add to the basket with space between the florets. Air fry **6 minutes total**, shaking halfway; extend to **8 minutes** for crispier edges.
+4. Frozen florets: cook at 400 °F / 204 °C for **10–12 minutes**, shaking halfway.
+5. Insert the MEATER probe into the stem of the largest floret. **Pull temperature: not stated by source**; the source judges by crisp edges and a tender middle.
+6. Final serving temperature: **not stated by source**. Serve hot.
 
 ---
 
-### 4. Air-Fried Broccoli with Za'atar and Yoghurt (inspired by Yotam Ottolenghi)
-**Inspired by**: Yotam Ottolenghi, *Plenty* (Ebury Press, 2010); adapted for air fryer.
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 12–14 min · **Rest**: 2 min
+### 4. Ridiculously Good Air Fryer Broccoli (Lindsay Ostrom, Pinch of Yum, United States)
+**Inspired by**: Lindsay Ostrom, Pinch of Yum, https://pinchofyum.com/air-fryer-broccoli (published 2025-03-13; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 2–4 · **Prep**: 2 min · **Cook**: 7 min · **Rest**: not stated
 
 **Ingredients**
-- 600 g broccoli florets; 3 tbsp olive oil; salt
-- *Yoghurt:* 150 g Greek yoghurt; 1 garlic clove grated; lemon juice; salt
-- 1 tbsp za'atar; 30 g pomegranate seeds; 10 g flat-leaf parsley
+- 12 oz / 3 cups broccoli florets, from one head
+- 2 tbsp water
+- 1–2 tbsp avocado or olive oil
+- 1 tsp coarse kosher salt
 
 **Method**
-1. Toss florets with olive oil and salt. Insert MEATER probe through largest floret stem.
-2. Air fry at **200 °C for 12–14 min**, shaking once.
-3. **Pull at 82–85 °C (180–185 °F).** Spread yoghurt on platter; pile florets over; dust za'atar; scatter pomegranate and parsley. Final serving temperature: **82–85 °C / 180–185 °F** (golden, spiced, yoghurt-cool).
+1. Put the florets in a bowl with the water, oil and salt. Break into bite-size pieces and massage **30–60 seconds**, until the broccoli turns brighter green.
+2. Add to the air fryer; some water left in the bowl is fine. Air fry at **350 °F / 177 °C for 5 minutes**, then shake. The broccoli should look bright green, like steamed broccoli.
+3. Crisp at **375 °F / 191 °C for 2 minutes more**. Raise the final temperature to 390–400 °F if not crisp enough.
+4. Insert the MEATER probe into the stem of the largest floret. **Pull temperature: not stated by source**; the source judges by a bright colour and crisp, roasted edges.
+5. Final serving temperature: **not stated by source**. Serve hot.
 
 ---
 
-## Tree position
+### 5. Air Fryer Fresh Broccoli (Maria Doss, Kitchen At Hoskins, United States)
+**Inspired by**: Maria Doss, Kitchen At Hoskins, https://www.kitchenathoskins.com/air-fryer-broccoli/ (published 2026-02-17; modified 2026-07-08; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 3 min · **Cook**: 5–8 min · **Rest**: not stated
 
-| Field | Value |
-|-------|-------|
-| Category | `vegetables` |
-| Cut type folder | `green_vegetables/` |
-| Cut slug | `broccoli` |
-| Method slug | `air_fryer` |
-| File | `broccoli-air_fryer.md` |
-| Full path | `docs/recipe_research/vegetables/green_vegetables/broccoli-air_fryer.md` |
+**Ingredients**
+- 6 cups chopped broccoli florets, 12 oz, cut into 1½-inch pieces
+- 2 tbsp olive oil
+- ½ tsp garlic powder
+- ¼ tsp salt
+- ¼ tsp red pepper flakes
+- ⅛ tsp ground black pepper
+
+**Method**
+1. Put the broccoli in a large bowl with all the other ingredients and toss until evenly coated.
+2. Preheat the air fryer to **390 °F / 199 °C**. Once hot, add 1–2 tbsp water to the bottom of the basket and arrange the florets in a single layer on the grill plate.
+3. Cook **5–7 minutes** (the card lists 8 minutes), shaking halfway, until vibrant green with lightly charred edges. For less broccoli, use 380 °F for 5 cups or 370 °F for 4 cups.
+4. Insert the MEATER probe into the stem of the largest floret. **Pull temperature: not stated by source**; the source judges by colour and char.
+5. Final serving temperature: **not stated by source**. Serve hot.
+
+---
+
+### 6. Crispy Air-Fryer Broccoli (Marianne Williams, Serious Eats, United States)
+**Inspired by**: Marianne Williams, Serious Eats, https://www.seriouseats.com/easy-air-fryer-broccoli-recipe-8643935 (published and updated 2024-05-06; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 10 min · **Rest**: not stated
+
+**Ingredients**
+- 1 lb / 453 g broccoli florets, cut into 1½–2-inch pieces, about 6 cups
+- 2 tbsp / 30 ml extra-virgin olive oil
+- ¾ tsp Diamond Crystal kosher salt, or half as much table salt
+- Freshly ground black pepper
+
+**Method**
+1. Preheat a 6-quart air fryer to **400 °F / 205 °C for 5 minutes**. Meanwhile toss the broccoli with oil, salt and pepper to coat.
+2. Pour into the basket and cook until still bright green but starting to char around the edges, **about 5 minutes**.
+3. Remove the basket, shake to toss the florets, return and lower the temperature to **340 °F / 170 °C**. Cook until crisp-tender, **about 3 minutes more**, then transfer to a platter.
+4. Insert the MEATER probe into the stem of the largest floret. **Pull temperature: not stated by source**; the source judges by bright green florets with light char.
+5. Final serving temperature: **not stated by source**. Serve hot.
+
+---
+
+## Collection status
+
+Six fetched air-fryer recipes replace the four earlier cookbook adaptations. All six are Group B. None publishes a core temperature; all judge by colour, char and tenderness. No consensus table is drawn.

@@ -10,7 +10,7 @@ cut_type: Squash
 # Spaghetti Squash × Oven Bake — Recipe Temperature Research
 
 ## Cut profile
-Spaghetti squash (*Cucurbita pepo*) is baked whole or halved at 180–200 °C until the flesh separates into noodle-like strands when scraped with a fork. Halved baked cut-face-down (35–45 min); whole baked (50–65 min with fork pricks). Pull temperature: 90–95 °C (194–203 °F) at the thickest flesh wall. MEATER probe inserted through the skin into the flesh for whole baking, or through the skin of a half. The defining visual cue — flesh pulling into strands — coincides with 90–95 °C.
+Baking spaghetti squash in the oven turns its dense flesh into forkable strands. Halves cook cut-face-down in 35–45 minutes at 180–200 °C; a whole squash takes 50–65 minutes after pricking the skin. The squash is ready when a fork pulls the flesh into long strands and the centre is tender. The sources judge by feel and shredding; the cut's probe target is 90–95 °C at the thickest wall, inserted through the skin.
 
 ## Styckesprofil
 
