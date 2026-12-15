@@ -47,9 +47,9 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
-quality_assessed: 2026-04-27
+improvement_potential: 2143
+cooking_methods_researched: 0 # 2026-12-15: oven_roast and grill leaves written; slow-cooker and smoker lamb ribs were seen as leads but not yet given leaves, so the survey is not concluded.
+quality_assessed: 2026-12-15
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
@@ -62,31 +62,34 @@ Lamb rib covers two related but culinarily distinct cuts: (1) **rack of lamb** �
 
 **Anatomy (rack-style)**: the rack is a curved slab of rib bones with a compact, tender eye muscle and a fat cap on the outer face. When frenched (French-trimmed), the rib bones are scraped clean for presentation. The eye-of-rib muscle has low connective tissue content and very little internal fat banding — it is genuinely tender and should be cooked fast to medium-rare, exactly like a prime rib-eye steak.
 
-**Anatomy (spare rib / breast)**: the breast ribs are flatter, wider bones with more fat and collagen-rich intercostal meat. These require 1–2 hours at low heat (175–180 °C sealed in foil or braised) to become fall-off-the-bone tender at ≥ 77 °C / 170 °F.
+**Anatomy (spare rib / breast)**: the breast ribs are flatter, wider bones with more fat and collagen-rich intercostal meat. These require 1–2 hours at low heat (175–180 °C sealed in foil or braised) to become fall-off-the-bone tender.
 
-**Temperature target (rack-style)**: medium-rare at 52–57 °C / 125–135 °F (target 54 °C / 130 °F). Carryover in a full rack is 2–3 °C; pull early. Dominic Chapman (GBC): medium-rare finish for a full rack at 180 °C in 10 minutes after pan-searing.
-
-**Temperature target (spare ribs)**: fall-off-bone tender at 77–82 °C / 170–180 °F. The Mediterranean Dish: "quite tender" at 175 °C sealed in foil for 1.5 hours.
+**How the rib behaves at different temperatures**: on a rack, 54–57 °C (130–135 °F) gives a rosy, juicy eye and above about 63 °C the lean eye turns grey and dry, because there is almost no collagen to hold the juice; carryover is 2–3 °C and the rack rests 5–15 minutes. On spare ribs the opposite applies: they need to reach 77–82 °C (170–180 °F) before the intercostal collagen converts and the meat pulls from the bone. The cut file keeps both targets rather than averaging them.
 
 **Probe placement (rack)**: insert from one end of the rack into the eye-of-rib, parallel to the rib bones, tip at the geometric centre of the eye. Do not insert into the fat cap or through a bone — both give misleading readings. For individual chops, insert from the side of the chop.
 
 ## Styckesprofil
 
-Lammrevben täcker två snitt som beter sig helt olika: racks, den frenserade revsektionen från främre kotlettraden, och tunnbringa, den nedre och fetare revsektionen med mer bindväv. Racken ugnsstekas eller grillas som den är och skärs i skivor per revben — mät i kotlettradens muskel borta från benet och dra den vid medium-rare, rosa kärna. Tunnbringan ska i stället ha lång tid: bräsera eller ugnsrosta tills köttet faller från benen. Svenskt Kött kallar tunnbringan för slaksida och säljer de tunna revbenen separat.
+Lammrevben täcker två snitt som beter sig helt olika: racks, den frenserade revsektionen från främre kotlettraden, och tunnbringa, den nedre och fetare revsektionen med mer bindväv. Racken ugnsstekas eller grillas som den är och skärs i skivor per revben — mät i kotlettradens muskel borta från benet och dra den vid medium-rare, rosa kärna; vid 54–57 °C är köttet saftigt och över omkring 63 °C blir det grått och torrt. Tunnbringan ska i stället ha lång tid: bräsera eller ugnsrosta tills köttet faller från benen, vilket sker kring 77–82 °C. Svenskt Kött kallar tunnbringan för slaksida och säljer de tunna revbenen separat.
 
 ## Research files by cooking method
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Oven Roast | `lamb_rib-oven_roast.md` | ⚠️ In progress — 2 sources (Group B + C); needs Groups A + D |
-| Grill | *not yet created* | ⬜ |
+| Oven Roast | `lamb_rib-oven_roast.md` | ✅ 4 fetched records, Groups A, B, C and D |
+| Grill | `lamb_rib-grill.md` | ✅ 4 fetched records, Groups A, B, C and D |
+
+Both declared methods have a leaf and both meet the 4–6-source gate. A slow-cooker or smoker leaf was seen as a lead but is not written yet; `cooking_methods_researched` stays 0 for that reason.
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2143** under the current system (base 3455). The reading counts: the cut-file row (128); two finished leaves (2 × 96); the leaf recipe rows and their group bonuses (oven roast 4 × 32 + A,B,C,D = 256; grill 4 × 32 + A,B,C,D = 256); cut preferred temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research grill method (rack of lamb on grill / BBQ); add `lamb_rib-grill.md`; then set `cooking_methods_researched: 1`
-2. Missing Culinary Groups A and D — add Group A (Korean/Japanese rack of lamb) and Group D (Scandinavian lammkarre) sources to `lamb_rib-oven_roast.md`
+1. Slow-cooker and smoker leaves are owed; both methods were seen in the search for lamb ribs (slow-cooker lamb ribs; smoked ribs on a Big Green Egg) but not yet given leaves, so `cooking_methods_researched` stays 0.
+2. No grill source publishes an internal temperature; the grill leaf records that gap instead of supplying one.
+3. The oven leaf's only numeric rack record is Swedish; a second numeric rack would test the 52–55 °C against 60–65 °C split.
+4. No recipe in the cut file itself.
 
+*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

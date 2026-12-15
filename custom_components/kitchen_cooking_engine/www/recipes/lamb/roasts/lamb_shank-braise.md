@@ -25,9 +25,20 @@ carryover_temp_c: 2
 
 ## Cut profile
 
-Lamb shank (the lower leg, hind or fore) is one of the most prized braising cuts in the world. The dense connective tissue, bone marrow, and rich muscle fibres transform through 2–3 hours of moist heat into fall-off-the-bone, gelatinous, deeply flavoured meat. It is the flagship dish of Mediterranean cooking (Italy, Greece, Turkey, France), the Middle East (Persian mahiche), and Australia. The target is **pull-apart tender** at 82–88 °C internal — not medium-pink as with steaks. A MEATER probe is inserted into the thickest part of the shank meat (above the bone) to verify doneness.
+Braising is the classic method for lamb shank. The lower leg is a dense, heavily worked muscle wrapped
+around two bones, with a lot of collagen and marrow; hard-browning the shank and then simmering it covered
+in wine or stock for 2–3 hours converts that collagen into gelatin and gives the sauce its body. The liquid
+does the work: the shank does not need to be probed constantly, and the cook judges doneness by whether the
+meat falls away from the bone. A probe, when used, goes into the thickest part of the meat above the bone,
+where the reading rises through 82–85 °C as the collagen starts to give and settles at 85–90 °C when the
+shank is tender.
 
-Target internal temperature: **82–88 °C (180–190 °F)** for fall-off-the-bone tender. USDA minimum for lamb is 63 °C, but for braised shanks this is far too early — braising is not complete until collagen has dissolved.
+**How the shank behaves at different temperatures.** At 63 °C the meat is safe but still tough, because
+the connective tissue has not melted; at 80–82 °C it is beginning to soften; at 85–90 °C the collagen has
+converted and the meat pulls from the bone; above 93 °C the fibres start to dry out even in liquid. The
+records here all finish in the 85–90 °C band, and the Persian and Moroccan-style recipes in other leaves
+sit at the same point.
+
 
 ## Styckesprofil
 
@@ -169,6 +180,56 @@ Lammlägget är den klassiska braiseringsdetaljen: tät bindväv, märgben och e
 *Final temperature: 87–90 °C (189–194 °F).*
 
 ---
+
+### 5. Lamb Shank Curry or Nalli Gosht (Krumpli)
+**Inspired by**: Brian Jones, Krumpli, "Lamb Shank Curry or Nalli Gosht"; https://www.krumpli.co.uk/lamb-shank-curry/ (fetched 2026-12-15; published 6 October 2022, updated 12 November 2026).
+**Tradition**: Anglo-Indian (recipe card: Anglo Indian; Mughlai *nalli gosht*) — **Culinary Group A**.
+**Serves**: 2 · **Prep**: 10 min + 4 h marinate · **Cook**: about 2 h 45 min in the oven (or 5 h 30 min slow cooker)
+
+**Ingredients**
+- 2 lamb shanks
+- 125 g full-fat yoghurt
+- 1 tsp Kashmiri chilli powder
+- ½ tsp cumin
+- ½ tsp coriander
+- ½ tsp salt
+- 2 tbsp cooking oil
+- 2 medium onions (300 g)
+- 1 stick cinnamon
+- 6 cardamom pods
+- 2 cloves
+- 30 g ginger
+- 6 garlic cloves
+- 6 dried Kashmiri chilli peppers
+- 3 tbsp tomato paste
+- 1 tbsp gram flour
+- 500 ml water
+- ½ tsp turmeric
+- ½ tsp ajwain seeds
+- 1 tsp dried mint
+- 1 tbsp dried pomegranate seeds (anardana)
+
+**Method**
+1. Mix the yoghurt, chilli powder, cumin, coriander and salt; coat the shanks and marinate at least 4 hours, overnight if possible.
+2. Scrape off most of the marinade and brown the shanks in the oil in a frying pan over medium-high heat; transfer to an oven-safe pot (or slow cooker).
+3. In the same pan cook the cinnamon, cardamom and cloves 1 minute, then the onions 15 minutes; add the ginger, garlic and dried chillies 1 minute, then the tomato paste and gram flour 2 minutes. Pour in the water, add the turmeric, pomegranate seeds, ajwain and dried mint, bring to a boil and stir in the remaining marinade.
+4. Pour the sauce over the shanks and cook **2½ hours at 170 °C (340 °F)** in the oven (or 5 hours on low in a slow cooker). Remove the shanks, blend and sieve the sauce, then return the shanks and cook a final 15 minutes in the oven (or 30 minutes in the slow cooker).
+5. **Pull temperature: not stated by source.** The recipe judges by the long cook; serve with pilau rice. Final serving temperature: not stated by source.
+
+**What the source publishes about temperature**: the oven setting (170 °C / 340 °F for 2½ hours + 15 minutes) and slow-cooker alternative; no internal temperature.
+
+---
+
+## Coverage
+
+| Culinary Group | Records | Sources |
+|----------------|---------|---------|
+| A (South/East/SE Asian) | 1 | Krumpli (Anglo-Indian *nalli gosht*) |
+| B (North American / European / Australasian) | 2 | BBC Good Food (British), Madensverden.dk (Danish) |
+| C (African / Caribbean / Arabic / Levant / Persian / Turkish) | 2 | The Mediterranean Dish (Levantine), The Mediterranean Dish *mahiche* (Persian) |
+| D (Scandinavian / Baltic / Slavic / Caucasus / Inuit) | 1 | Madensverden.dk (Danish) |
+
+All four groups are represented. Numeric records for internal temperature: 0 of 5 (the records give temperature cues as texture).
 
 ## Temperature summary
 

@@ -22,9 +22,19 @@ cut_type: Chops
 
 ## Cut profile
 
-Lamb loin chops are the T-bone of lamb — cut from the saddle, containing both the loin and the small section of tenderloin. They are larger and meatier than rib chops, with a characteristic T-shaped bone. In the UK they are sold as "lamb chump chops" (slightly different cut, from the rump). They are pan-seared 4–5 minutes per side to medium.
+The frying pan is the indoor half of the loin chop's two methods. A loin chop is the lamb T-bone — the eye
+of the loin with a small tenderloin on the far side of the bone — so it has two muscles of different
+thickness around a bone that conducts heat. Start the chop on its fat edge in a heavy pan so the fat
+renders, then lay it flat and turn once: a hard sear builds the crust while the centre stays pink, and a hot
+oven or a butter baste finishes the thicker eye. The bone is the probe hazard; insert the thermometer into
+the thickest part of the eye, away from the bone and the fat cap.
 
-Target: **57–62 °C (135–144 °F)** for medium (slightly pink). Africanbites.com: 135–140°F (57–60°C).
+**How the chop behaves at different temperatures.** At 49–52 °C the centre is rare and the fat edges are
+still firm; at 54–57 °C it is medium-rare and juicy; at 60–63 °C the eye turns grey-pink and begins to
+tighten; above 66 °C the loin dries out because there is little collagen to hold the juice. The fetched
+records split on the pan: the Australian and Danish pages take the chop to medium, 57–60 °C, while the
+Turkish page gives time alone and rests the covered pan 15 minutes. Carryover is 3–4 °C in a chop this
+thick, so the pan sear pulls a little below the target.
 
 ## Styckesprofil
 
@@ -96,6 +106,38 @@ Parkotletten är tjockare än de enkla kotletterna och mår bäst av att startas
 *Final resting temperature: 60–63 °C (140–145 °F).*
 
 ---
+
+### 4. Tavada Kuzu Pirzola Tarifi (Kevserin Mutfağı)
+**Inspired by**: Kevserin Mutfağı, "Tavada Kuzu Pirzola Tarifi"; https://www.kevserinmutfagi.com/tavada-kuzu-pirzola-tarifi.html (fetched 2026-12-15; published 27 December 2017, updated 30 August 2024).
+**Tradition**: Turkish — **Culinary Group C**.
+**Serves**: 4 · **Prep**: 30 min marinate (up to 24 h) · **Cook**: about 12 min · **Rest**: 15 min
+
+**Ingredients**
+- 750 g lamb chops (kuzu pirzola)
+- ½ tea glass olive oil
+- ½ tsp black pepper
+- 1 tsp salt
+
+**Method**
+1. Mix the olive oil, salt and pepper in a wide bowl; add the chops and rub them all over with the oil. Cover and refrigerate at least 30 minutes, up to 24 hours.
+2. Heat a cast-iron or non-stick pan. Drain the chops from the marinade and place them in the pan; cook over medium-high heat about 5–6 minutes on the first side until coloured.
+3. Turn and colour the second side, then turn again and cook until browned on both sides. Turn off the heat, cover the pan and rest the chops **15 minutes** without uncovering.
+4. **Pull temperature: not stated by source.** The recipe judges by colour and time only. Final serving temperature: not stated by source.
+
+**What the source publishes about temperature**: pan heat, time and a covered 15-minute rest; no internal temperature.
+
+---
+
+## Coverage
+
+| Culinary Group | Records | Sources |
+|----------------|---------|---------|
+| A (South/East/SE Asian) | 0 | — |
+| B (North American / European / Australasian) | 1 | RecipeTinEats (Australian) |
+| C (African / Caribbean / Arabic / Levant / Persian / Turkish) | 2 | Africanbites (African), Kevserin Mutfağı (Turkish) |
+| D (Scandinavian / Baltic / Slavic / Caucasus / Inuit) | 1 | Madensverden (Danish) |
+
+Group A is owed. Numeric records for internal temperature: 2 of 4 (Africanbites, Madensverden; RecipeTinEats gives a pull in the existing record and the Turkish page gives none).
 
 ## Temperature summary
 

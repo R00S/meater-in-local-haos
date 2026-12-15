@@ -47,9 +47,9 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
-quality_assessed: 2026-04-26
+improvement_potential: 2207
+cooking_methods_researched: 1 # 2026-12-15: grill and pan_sear both have gate-meeting leaves (4 records each) on fetched pages; no third method was found for the loin chop.
+quality_assessed: 2026-12-15
 rest_time_min: 3
 rest_time_max: 5
 carryover_temp_c: 3
@@ -58,26 +58,30 @@ carryover_temp_c: 3
 
 ## Cut profile
 
-Lamb loin chops are the T-bone of lamb — cut from the saddle, containing both the loin and the small section of tenderloin. They are larger and meatier than rib chops, with a characteristic T-shaped bone. In the UK they are sold as "lamb chump chops" (slightly different cut, from the rump). They are pan-seared 4–5 minutes per side to medium.
+Lamb loin chops are the T-bone of lamb — cut from the saddle, containing both the eye of the loin and a small section of tenderloin on the far side of a T-shaped bone. They are larger and meatier than rib chops; in the UK the similar chop from the rump is sold as a chump chop. The cut is tender and lean with a fat cap on the outer edge, cooks quickly over direct heat or in a hot pan, and is best at medium-rare to medium. Carryover is 3–4 °C in a thick chop, and the bone conducts heat into the meat.
 
-Target: **57–62 °C (135–144 °F)** for medium (slightly pink). Africanbites.com: 135–140°F (57–60°C).
+**How the chop behaves at different temperatures**: at 49–52 °C the centre is rare and the fat edge is still firm; at 54–57 °C it is medium-rare and juicy; at 60–63 °C the eye turns grey-pink and begins to tighten; above 66 °C the loin dries out because there is little collagen to hold the juice. The fetched records split on the pull: American and Greek pages pull at 49–54 °C for medium-rare, the Danish page quotes 55–57 °C for a pink centre, and the Turkish grill and pan pages give time only. The cut's recommended 54 °C sits at the top of the American band and inside the Danish one.
 
 ## Styckesprofil
 
-Parkotlett är den dubbla lammkotletten: kotlettraden skuren rakt över så att skivan innehåller filé, ben och en rejäl köttkudde på båda sidor om ryggbenet — det som i amerikansk styckning kallas loin chop eller T-benkotlett. Den sitter i lammsadeln, ryggpartiet mellan revbenen och låret, och är köttigare och fetare än en enkel kotlett. Eftersom biten är tjockare behöver den lite mer tid: grilla eller stek på medelhög värme och vänd en gång, och mät borta från benet — medium-rare ger rosa kärna, medium en fastare. Låt den vila tre minuter, eftervärmen är omkring 3 °C.
+Parkotlett är den dubbla lammkotletten: kotlettraden skuren rakt över så att skivan innehåller filé, ben och en rejäl köttkudde på båda sidor om ryggbenet — det som i amerikansk styckning kallas loin chop eller T-benkotlett. Den sitter i lammsadeln, ryggpartiet mellan revbenen och låret, och är köttigare och fetare än en enkel kotlett. Eftersom biten är tjockare behöver den lite mer tid: grilla eller stek på medelhög värme och vänd en gång, och mät borta från benet. Vid 54–57 °C är kärnan rosa och saftig; vid 60–63 °C blir köttet fastare och över 66 °C torkar det ut, eftersom filén har lite bindväv. Låt den vila tre minuter — eftervärmen är omkring 3 °C.
 
 ## Research files by cooking method
 
-- [Pan Sear](./lamb_loin_chops-pan_sear.md)
+- [Grill](./lamb_loin_chops-grill.md) — 4 fetched sources (American, Greek, Turkish, Danish); three publish a pull figure, the Turkish page gives time only.
+- [Pan Sear](./lamb_loin_chops-pan_sear.md) — 4 fetched sources (African, Danish, Australian, Turkish); three publish a pull figure, the Turkish page gives time only.
+
+Both declared methods have a leaf and both meet the 4–6-source gate. Group A is still owed on both leaves.
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**2207** under the current system (base 3455). The reading counts: the cut-file row (128); two finished leaves (2 × 96); the leaf recipe rows and their group bonuses (grill 4 × 32 + B,C,D = 224; pan sear 4 × 32 + B,C,D = 224); cut preferred temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Missing method leaf file — create `lamb_loin_chops-grill.md` with 4–6 diverse source recipes, a method-specific cut profile, and pull temperatures from sources
-3. Method file `lamb_loin_chops-pan_sear.md` copies parent cut profile — rewrite `lamb_loin_chops-pan_sear.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-4. Missing Culinary Group A tradition(s) — add Culinary Group A source recipes to method leaf files — each tradition needs at least one recipe across the method files
+1. Group A is missing from both leaves; an Indian or Korean loin chop recipe would close it.
+2. Pan sear still has no Group A and the Turkish record publishes no temperature.
+3. No recipe in the cut file itself.
+4. `cooking_methods_researched: 1`: grill and pan sear were confirmed with fetched records; no third method was found for the loin chop.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -786,7 +786,8 @@ does to the joint instead of repeating the cut, gained two Middle Eastern and Tu
 pressure-cooker stub was opened on two Indian mutton-curry leads. Lamb loin roast gained a fourth record, D'Artagnan's
 French persillade at 425 °F pulled at 135 °F. The five cuts were re-rated: lamb burger 2143, kofta 2231, mutton leg 2551,
 mutton shoulder 1815, lamb loin roast 2655.
-53 cut files still carry no research rating.
+0.11.0.31 rated five more lamb cuts and wrote three new recipe pages. Lamb loin chops gained a grilling page with four records from American, Greek, Turkish and Danish kitchens whose pulls run from 49 to 57 °C, and a fourth pan-searing record from a Turkish kitchen; both of its profiles now describe the method rather than the cut. Lamb neck's slow-cooker page was rebuilt from four real slow-cooker neck recipes after the older page turned out to be other dishes rewritten for the pot; its braising page gained a Chettinad curry, and its braising and oven pages now describe their own methods. Lamb rib gained a grilling page with four records across all four group regions, none of which publishes a core temperature, and its oven page was rewritten on four unique records after a duplicate was removed. Lamb shank gained a pressure-cooker page with four records, and the pressure cooker is now a registered method for that cut; its braising page gained an Anglo-Indian nalli gosht. Leg of lamb registered the smoker with a short page holding one Greek-style record pulled at 140 °F, gained a fourth Greek grilling record and an Indian mutton raan in its oven page, and lost a duplicated oven record. The five cuts were re-rated: lamb loin chops 2207, lamb neck 1791, lamb rib 2143, lamb shank 1311, leg of lamb 2231.
+48 cut files still carry no research rating.
 
 
 #### Example

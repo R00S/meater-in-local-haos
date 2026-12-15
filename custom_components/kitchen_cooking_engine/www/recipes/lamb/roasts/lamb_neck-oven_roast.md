@@ -22,9 +22,19 @@ cut_type: Roasts
 
 ## Cut profile
 
-Lamb neck (Lammhals / collo di agnello / kuzu gerdan / lammehals) is one of the most underappreciated braising cuts. It is richly marbled, heavily worked, and packed with connective tissue and deep flavour. Cut into cross-sections or braised as a whole neck, it softens magnificently over 1.5–2.5 hours of moist heat, yielding deeply tender, self-basting meat in a rich, unctuous braising liquid. The neck is used in braises throughout Turkish, Italian, German, Greek, and Scandinavian traditions. A MEATER probe is inserted into the thickest cross-section of neck meat, away from the vertebrae, to track internal temperature.
+Oven roasting a lamb neck is a covered braise in the oven: the neck is seared, set in a heavy pot or tray
+with aromatics and a little liquid, lidded, and cooked at 170–250 °C for 1–2 hours. The oven gives an even
+ambient heat around the pot, and the covered pot keeps the moisture that the collagen needs; the last
+uncovered minutes brown the top. Because the neck is mostly connective tissue around the cervical
+vertebrae, the doneness target is the same as for any braise — 85–90 °C at the centre, when the meat falls
+from the bone — rather than the pink interior of a rack or leg. A probe goes into the thickest piece of
+neck meat, away from the vertebrae.
 
-Target internal temperature: **85–90 °C (185–194 °F)** for fall-off-the-bone oven tenderness.
+**How the neck behaves at different temperatures.** At 60 °C the muscle is set but tough, with the collagen
+still intact; at 80–82 °C it is beginning to soften; at 85–90 °C the collagen has converted to gelatin and
+the meat is tender; at 93 °C it releases from the bone. The oven records sit in the 85–90 °C band and use
+texture — "fall-off-the-bone tender" — as their cue rather than a separate pull figure.
+
 
 ## Styckesprofil
 

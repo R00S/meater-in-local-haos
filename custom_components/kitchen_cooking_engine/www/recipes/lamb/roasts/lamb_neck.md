@@ -24,9 +24,9 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 1
-quality_assessed: 2026-04-29
+improvement_potential: 1791
+cooking_methods_researched: 1 # 2026-12-15: braise, oven_roast and slow_cooker all have gate-meeting leaves (4–5 records each); the slow-cooker leaf was rebuilt from four real lamb-neck recipes.
+quality_assessed: 2026-12-15
 rest_time_min: 15
 rest_time_max: 30
 carryover_temp_c: 5
@@ -37,27 +37,30 @@ carryover_temp_c: 5
 
 Lamb neck comprises the cervical vertebrae and associated muscles — primarily the *longissimus colli*, *semispinalis*, *multifidus*, and *trapezius* layers. These are heavily worked postural muscles, densely threaded with connective tissue seams and interspersed fat pockets. The neck is the most collagen-rich section of the lamb; it is structurally similar to osso buco but smaller, and can be purchased as a whole neck for pot-roasting or cross-cut (*lamb neck slices*) for braising. The high collagen load means it needs sustained time at 88–93 °C internal to fully convert connective tissue to gelatin, releasing the characteristic unctuous quality that defines well-braised lamb neck. MEATER probe into the thickest cross-section of neck meat, away from the vertebrae.
 
-Target internal temperature: **85–90 °C (185–194 °F)** for full braised tenderness.
+**How the neck behaves at different temperatures**: at 60 °C the meat is cooked but still tight and chewy, because the collagen has not yet broken down; around 80–82 °C it begins to soften; at 85–90 °C the connective tissue has converted and the neck is tender; at 93 °C it falls from the bone and the sauce turns gelatinous. The target internal temperature is **85–90 °C (185–194 °F)** for full braised tenderness, and every fetched leaf records its cues as time and texture rather than a core figure.
 
 ## Styckesprofil
 
-Lammhals skärs som rundlar eller som hel bit med ben och är en av de mest bindvävsrika delarna på lammet: muskulaturen runt halskotorna arbetar hela tiden och ger djup smak. Det är därför en långsam detalj — bräsera eller koka den tills bindväven smält, kring 93 °C, gärna med kryddpeppar, lagerblad och rotfrukter som i en svensk lammgryta. Köttet lossnar från kotorna när det är färdigt och skyn blir fyllig av ben och bindväv. Mät i den tjockaste köttmassan, inte mot benet.
+Lammhals skärs som rundlar eller som hel bit med ben och är en av de mest bindvävsrika delarna på lammet: muskulaturen runt halskotorna arbetar hela tiden och ger djup smak. Det är därför en långsam detalj — bräsera eller koka den tills bindväven smält. Vid 60 °C är köttet fortfarande segt, kring 80–82 °C börjar det mjukna och vid 85–90 °C har bindväven gett efter; vid 93 °C lossnar köttet från kotorna och skyn blir fyllig av ben och bindväv. Mät i den tjockaste köttmassan, inte mot benet, och krydda gärna med kryddpeppar, lagerblad och rotfrukter som i en svensk lammgryta.
 
 ## Research files by cooking method
 
-- [Braise](./lamb_neck-braise.md)
-- [Oven Roast](./lamb_neck-oven_roast.md)
-- [Slow Cooker](./lamb_neck-slow_cooker.md)
+- [Braise](./lamb_neck-braise.md) — 5 fetched sources (Turkish, Italian, German, Danish, Chettinad Indian); all four groups.
+- [Oven Roast](./lamb_neck-oven_roast.md) — 4 fetched sources (Turkish, Greek, Italian, German); Groups B and C. Group A is owed.
+- [Slow Cooker](./lamb_neck-slow_cooker.md) — 4 fetched sources (New Zealand, Australian, British, Moroccan); Groups B and C. Groups A and D are owed.
+
+All three declared methods have a leaf and all three meet the 4–6-source gate.
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+**1791** under the current system (base 3455). The reading counts: the cut-file row (128); three finished leaves (3 × 96); the leaf recipe rows and their group bonuses (braise 5 × 32 + A,B,C,D = 288; oven roast 4 × 32 + B,C = 192; slow cooker 4 × 32 + B,C = 192); cut preferred temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the three leaf certificate rows (3 × 96).
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Method file `lamb_neck-braise.md` copies `lamb_neck-oven_roast.md` — rewrite `lamb_neck-braise.md`'s cut profile — it must describe what the oven roast method does to this cut, not repeat another method's prose
-3. Method file `lamb_neck-braise.md` copies parent cut profile — rewrite `lamb_neck-braise.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-4. Method file `lamb_neck-oven_roast.md` copies parent cut profile — rewrite `lamb_neck-oven_roast.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-5. Missing Culinary Group A tradition(s) — add Culinary Group A source recipes to method leaf files — each tradition needs at least one recipe across the method files
+1. Group A is missing from the oven-roast and slow-cooker leaves; a Chinese or Indian oven/slow-cooker neck recipe would close them.
+2. Group D is missing from the slow-cooker leaf; a Scandinavian or Russian slow-cooker neck would close it.
+3. No source in any leaf publishes an internal pull temperature; all three leaves record their cues as time and texture.
+4. An oven-roast Group C record (Turkish or Levantine) would balance the oven leaf's two Group B records.
+5. No recipe in the cut file itself.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

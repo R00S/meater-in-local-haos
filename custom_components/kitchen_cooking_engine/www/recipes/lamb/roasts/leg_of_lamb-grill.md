@@ -99,6 +99,32 @@ En hel lammstek på grillen ska inte ligga över direkt glöd — då bränns yt
 
 ---
 
+### 4. Grilled Greek-Style Leg of Lamb (Tasty Yummies)
+**Inspired by**: Beth Manos Brickey, Tasty Yummies, "Grilled Greek-Style Leg of Lamb"; https://tasty-yummies.com/grilled-greek-style-leg-of-lamb (fetched 2026-12-15; published 21 July 2016).
+**Tradition**: Greek (the author's father's Greek family recipe) — **Culinary Group B**.
+**Serves**: 4–6 · **Prep**: 5 min + overnight marinate · **Cook**: 40 min–1 h · **Rest**: 20 min
+
+**Ingredients**
+- 2.5–3 lb (1.1–1.4 kg) boneless leg of lamb
+- 4–6 cloves garlic, cut into slivers
+- 1/3 cup freshly squeezed lemon juice
+- 2/3 cup extra-virgin olive oil
+- 2 tbsp fresh rosemary, roughly chopped
+- Sea salt and black pepper
+- Extra rosemary and herbs (oregano, thyme, marjoram) for basting
+
+**Method**
+1. Make slits in the lamb and insert the garlic slivers. Put the oil, lemon juice and rosemary in a sealable bag with salt and pepper; add the lamb, coat, and marinate in the fridge overnight or up to 3 days, turning occasionally.
+2. Bring the lamb to room temperature about 1 hour before grilling; remove it from the marinade and shake off the excess. Heat one side of the grill to high.
+3. Sear the lamb on the direct-heat side, about 1–2 minutes per side until browned. Move it to the unheated side, keep the other side hot, and cook on indirect heat, turning every 15 minutes and basting with the marinade.
+4. **Pull at 120–125 °F (49–52 °C) rare, 140–145 °F (60–63 °C) medium-rare, or 160 °F (71 °C) medium** (the source's own figures). The cook may take 40 minutes to an hour or longer depending on the size of the leg.
+5. Remove to a platter, cover with foil and rest **20 minutes** — the source notes the lamb continues to cook as it rests, so do not overcook it on the grill. Slice across the grain.
+*Final serving temperature: not stated by source.*
+
+**What the source publishes about temperature**: three internal ranges (120–125 °F rare, 140–145 °F medium-rare, 160 °F medium), a 20-minute foil rest, and a note that a bone-in leg takes longer than boneless.
+
+---
+
 ## Temperature summary
 
 | Doneness | Pull temp | Final |

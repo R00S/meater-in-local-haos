@@ -25,9 +25,19 @@ carryover_temp_c: 2
 
 ## Cut profile
 
-Lamb shank is one of the most naturally suited cuts for the slow cooker. The dense, collagen-rich lower leg requires 6–8 hours on LOW to fully dissolve connective tissue into rich gelatin. The long, moist environment of a slow cooker replicates the effect of a traditional braising pot or clay oven — the method used in Turkish, Greek, Italian, and North African cooking for centuries. The shank is often browned first for depth of flavour, then placed in the slow cooker with wine, stock, and aromatics. The MEATER probe is inserted into the thickest muscle of the shank, above the knuckle end and away from the bone.
+The slow cooker is the set-and-forget braising pot for lamb shank: the shank is browned if the cook wants
+the colour, then sits in a low, moist environment for 5–8 hours with stock, wine, aromatics and vegetables.
+The dense collagen of the lower leg breaks down over that long hold, and because the cooker holds the
+liquid below a hard boil the meat stays intact around the bone. The records here give settings and times
+rather than temperatures — low and high settings from 5 to 8 hours — and judge doneness by the meat falling
+from the bone. A probe can be inserted at the end, in the thickest meat above the bone, but the method's
+own control is the long hold.
 
-Target internal temperature: **85–90 °C (185–194 °F)** for full fall-off-the-bone tenderness.
+**How the shank behaves at different temperatures.** At 63 °C the shank is safe but firm; at 80–82 °C the
+collagen is beginning to soften; at 85–90 °C it has converted and the meat pulls from the bone. Because a
+slow cooker holds the liquid around 85–95 °C on low, the shank spends hours in the conversion band without
+ever being driven dry; the clock is a proxy for that hold.
+
 
 ## Styckesprofil
 

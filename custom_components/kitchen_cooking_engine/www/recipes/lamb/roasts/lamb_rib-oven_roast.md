@@ -9,56 +9,71 @@ cut_type: Roasts
 -->
 # Lamb Rib × Oven Roast — Recipe Temperature Research
 
-⚠️ **STATUS: COLLECTION IN PROGRESS** — 2 of 4–6 required source recipes collected (Group B + Group C). Needs Group A (e.g. Japanese/Korean spiced rack of lamb) and Group D (e.g. Scandinavian juniper-crusted rack of lamb) before Temperature consensus and Data applied sections can be written.
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `lamb` |
+| Cut type folder | `roasts/` |
+| Cut slug | `lamb_rib` |
+| Method slug | `oven_roast` |
+| File | `lamb_rib-oven_roast.md` |
+| Full path | `www/recipes/lamb/roasts/lamb_rib-oven_roast.md` |
 
 ## Cut profile
 
-Lamb rib covers two distinct but related cuts: (1) **rack of lamb** — the French-trimmed rib section (bones 6–13), sold as a full rack of 6–8 bones or as individual rib chops (lollipops); and (2) **lamb spare ribs / breast ribs** — the lower, fattier rib section. The temperature targets in this cut file (medium-rare at 54 °C, rare at 49 °C) are appropriate for rack-style rib cuts cooked like a steak, not for the lower spare rib which requires long collagen-breakdown cooking.
-
-**Rack of lamb anatomy**: the rack is a curved slab of six to eight rib bones with the eye of the rib (longissimus dorsi) and a cap of fat on the outer face. When French-trimmed (frenched), the rib bones are cleaned of meat and fat for presentation. The eye is a tender muscle — little connective tissue — so short high-heat roasting is the primary method. Each full rack (750–900 g) serves 2–3 people; individual chops (80–120 g) cook faster.
-
-**Temperature target**: medium-rare at 52–57 °C / 125–135 °F (target 54 °C / 130 °F). Dominic Chapman (GBC): "medium-rare finish" for a whole rack at 180 °C in 10 minutes after pan-searing. This cut is analogous to a prime beef rib-eye in temperature sensitivity — fast carryover, immediate rest required.
-
-**Probe placement**: for a whole rack, insert the probe from one end, running the tip through the centre of the eye-of-rib, parallel to the rib bones. For individual chops, insert from the side of the chop, tip at the centre of the eye, keeping the probe clear of the bone. Do not insert through the fat cap as the fat layer will give a misleadingly low reading.
+The oven does two jobs for lamb ribs because the cut is two cuts. A **rack of lamb** is the eye of the rib
+with a fat cap and very little connective tissue; in the oven it gets a hard sear in a pan and then a short,
+hot roast — 10 minutes for a French-trimmed rack, about 20 minutes for a full Swedish rack — until the eye
+is pink. **Spare ribs or breast ribs** — Denver ribs, *tunnbringa* — are flatter, fattier and full of
+intercostal collagen; they need a low oven, often sealed in foil, for 1½–2 hours so the fat renders and the
+meat pulls from the bone. The four records here cover both: two racks (British, Swedish), one Chinese cumin
+roast wrapped in foil, and one Levantine spare-rib bake sealed in foil. Probe placement differs by shape:
+into the centre of the eye from the side of a rack, away from bone and fat cap; for spare ribs, into the
+meat closest to the bone at the thick end.
 
 ## Styckesprofil
 
-Racken och tunnbringan vill helt olika saker i ugnen: racken är en mör detalj som ska ha kort tid och rosa kärna, medan tunnbringan är fet och bindvävsrik och behöver lång tid i fuktig värme tills köttet faller från benen. Bryn racken i panna, lägg den i ugnen och mät i kotlettradens muskel borta från benet; ta ut den vid rosa kärna. Tunnbringan bräseras i stället i en gryta med lock och rotfrukter. Låt racken vila innan den skärs i skivor per revben.
+Racken och tunnbringan vill helt olika saker i ugnen: racken är en mör detalj som ska ha kort tid och rosa
+kärna, medan tunnbringan är fet och bindvävsrik och behöver lång tid i fuktig värme tills köttet faller från
+benen. Bryn racken i panna, lägg den i ugnen och mät i kotlettradens muskel borta från benet; ta ut den vid
+rosa kärna. Tunnbringan bräseras i stället i en gryta eller i folie med lock och rotfrukter. Låt racken vila
+innan den skärs i skivor per revben.
 
 ## Source recipes
 
-### 1. Roast Rack of Lamb with Anchovy Butter (inspired by Dominic Chapman)
-**Inspired by**: Dominic Chapman, greatbritishchefs.com/recipes/rack-of-lamb-recipe  
-**Serves**: 2–3 · **Prep**: 4 hr (incl. marinating) + 20 min · **Cook**: 15 min total · **Rest**: 5–7 min
+### 1. Roast Rack of Lamb with Anchovy Butter (Dominic Chapman)
+**Inspired by**: Dominic Chapman, Great British Chefs, "Roast Rack of Lamb with Anchovy Butter"; https://www.greatbritishchefs.com/recipes/rack-of-lamb-recipe (fetched 2026-12-12).
+**Tradition**: British — **Culinary Group B**.
+**Serves**: 2–3 · **Prep**: 4 h marinate + 20 min · **Cook**: 15 min · **Rest**: 5–7 min
 
-**Ingredients** (rack of lamb component)
-- 1 rack of lamb, 8 ribs (approximately 750–900 g)
+**Ingredients**
+- 1 rack of lamb, 8 ribs (about 750–900 g)
 - 50 ml olive oil
 - 1 garlic clove, minced
 - 1 tsp thyme, chopped
 - 1 tsp rosemary, chopped
-- salt and pepper
+- Salt and pepper
+- Anchovy butter, to serve
 
 **Method**
-1. Combine olive oil, garlic and herbs; rub over the rack. Marinate in the fridge for a minimum of 4 hours.
-2. Remove from fridge 1 hour before cooking. Preheat the oven to 180 °C / gas mark 4.
-3. Place a heavy ovenproof pan over medium-high heat. Lay the rack fat-side down; cook 2–4 minutes until the fat cap is crispy and golden brown.
-4. Turn to colour evenly on all sides.
-5. **Insert MEATER probe from one end of the rack into the eye-of-rib, parallel to the rib bones, tip at the centre of the eye.**
-6. If using an ovenproof pan, place directly into the oven; otherwise transfer to a baking tray.
-7. Roast at 180 °C for **10 minutes** to achieve a medium-rare finish.
-8. **Pull at 52–55 °C (125–131 °F).** Chapman's criterion: "medium-rare finish" for an 8-rib rack at 180 °C in 10 minutes. Carryover in a full rack (large thermal mass) is 2–3 °C.
-9. Remove from the oven; spoon over the anchovy butter; rest 5–7 minutes. Final serving temperature: **54–57 °C / 129–135 °F** (rosy, juicy, lightly herb-crusted).
+1. Mix the oil, garlic and herbs; rub over the rack and marinate in the fridge at least 4 hours. Remove 1 hour before cooking. Preheat oven to 180 °C / gas mark 4.
+2. Sear the rack fat-side down in a hot ovenproof pan 2–4 minutes until the fat is crisp and golden, then turn to colour all sides.
+3. **Insert the probe from one end of the rack into the eye of the rib, parallel to the bones, tip at the centre.**
+4. Roast at 180 °C for **10 minutes** for a medium-rare finish (Chapman's criterion). **Pull at 52–55 °C (125–131 °F)**; carryover in a full rack is 2–3 °C.
+5. Rest 5–7 minutes, then carve between the ribs. Final serving temperature: **54–57 °C / 129–135 °F** (rosy and juicy).
+
+**What the source publishes about temperature**: the dish name "medium-rare finish" with a 10-minute roast at 180 °C; the figure is read from the source's doneness name.
 
 ---
 
-### 2. Spiced Lamb Ribs with Pomegranate-Rosemary Glaze (inspired by The Mediterranean Dish)
-**Inspired by**: The Mediterranean Dish (Suzy Karadsheh), themediterraneandish.com/lamb-ribs/ (published 2026)  
-**Note**: This recipe uses lamb spare ribs / breast ribs (lower rib section) — the fatty cut that benefits from low-and-slow foil-covered cooking. Internal temperature is not stated explicitly; "quite tender, fall-off-the-bone" for lamb ribs corresponds to ≥ 77 °C / 170 °F. This source covers a different preparation from the steak-style rack above and should be considered separately when assessing temperature strategy.  
-**Serves**: 4 · **Prep**: 5 min (+ optional 24 hr dry brine) · **Cook**: 1 hr 45 min · **Rest**: 5 min
+### 2. Spiced Lamb Ribs with Pomegranate-Rosemary Glaze (The Mediterranean Dish)
+**Inspired by**: Suzy Karadsheh, The Mediterranean Dish, "Spiced Lamb Ribs with Pomegranate-Rosemary Glaze"; https://www.themediterraneandish.com/lamb-ribs/ (fetched 2026-12-12).
+**Tradition**: Levantine / Middle Eastern — **Culinary Group C**.
+**Serves**: 4 · **Prep**: 5 min (+ optional 24 h dry brine) · **Cook**: 1 h 45 min · **Rest**: 5 min
 
 **Ingredients**
-- 1½–2 lb (680–900 g) lamb spare ribs, sliced into individual ribs
+- 680–900 g lamb spare ribs, sliced into individual ribs
 - 1½ tsp kosher salt
 - 1½ tsp ras el hanout (or baharat)
 - 1 tsp olive oil
@@ -71,15 +86,92 @@ Racken och tunnbringan vill helt olika saker i ugnen: racken är en mör detalj 
 - Fresh mint and pomegranate arils, to finish
 
 **Method**
-1. Season ribs with salt and ras el hanout. Optional: dry brine 24–48 hours uncovered in the fridge.
-2. Preheat oven to 350 °F / 175 °C.
-3. Set ribs directly on a foil-lined sheet pan. Lay a second sheet of foil on top; crimp and fold edges to seal the packet.
-4. **Insert MEATER probe from the thick end of the largest rib, tip at the geometric centre of the meat closest to the bone.**
-5. Bake sealed for approximately **1½ hours** until "quite tender."
-6. **Pull at 77–82 °C (170–180 °F)** when the meat begins to pull from the bone (Karadsheh: "quite tender"). This is the typical collagen-yielding temperature for lamb breast ribs.
-7. Increase heat to 400 °F / 200 °C. Open the packet; pour off juices. Brush ribs with pomegranate-rosemary glaze (combine olive oil, garlic, rosemary, pomegranate molasses, mustard, honey, salt in a small saucepan over medium-low). Return uncovered for 10 minutes; flip; brush remaining glaze; 5–10 minutes more until lacquered and sticky.
-8. Scatter fresh mint and pomegranate arils. Final serving temperature: **80–85 °C / 176–185 °F** (falling-tender, pomegranate-lacquered, Levantine presentation).
+1. Season the ribs with salt and ras el hanout; optional dry brine 24–48 hours uncovered in the fridge.
+2. Preheat the oven to 350 °F / 175 °C. Set the ribs on a foil-lined sheet pan, lay a second sheet of foil on top and crimp the edges to seal the packet.
+3. **Insert the probe from the thick end of the largest rib, tip at the centre of the meat closest to the bone.**
+4. **Pull temperature: not stated by source.** Bake sealed about 1½ hours, until the source's cue "quite tender" and the meat begins to pull from the bone. The recipe gives no core figure.
+5. Increase the oven to 400 °F / 200 °C, open the packet, pour off the juices and brush the ribs with the glaze (oil, garlic, rosemary, pomegranate molasses, mustard, honey, salt). Return uncovered for 10 minutes, flip, brush again and cook 5–10 minutes more until lacquered.
+6. Scatter with mint and pomegranate arils. Final serving temperature: not stated by source.
+
+**What the source publishes about temperature**: oven settings (175 °C, then 200 °C) and times; the doneness cue is "quite tender". No internal temperature.
 
 ---
 
-*Further source recipes needed: Group A (e.g. Korean gochujang-glazed rack of lamb oven roast, or Japanese soy-marinated rack), Group D (e.g. Swedish or Norwegian roasted lammkarre with juniper and lingon). Check koreanbapsang.com, koket.se, recipetineats.com.*
+### 3. Ugnsstekta lammracks med rotfrukter (Svenskt Kött)
+**Inspired by**: Svenskt Kött, "Ugnsstekta lammracks med rotfrukter"; https://svensktkott.se/recept/lammracks (fetched 2026-12-15; published 30 June 2011).
+**Tradition**: Swedish — **Culinary Group D**.
+**Serves**: 6 · **Prep**: 20 min · **Cook**: about 20 min at 225 °C · **Rest**: 15 min
+
+**Ingredients**
+- 1 kg lammracks (rack of lamb)
+- Oil
+- ½ dl grillolja (basting oil)
+- ½ tsp salt
+- 1 tsp coarsely ground black pepper
+- 2 tsp dried herbs (marjoram, thyme, rosemary)
+- For the root vegetables: 30 g celeriac, 3 carrots, 3 parsnips, 500 g small potatoes, 5 garlic cloves, 3 tbsp rapeseed oil, 2 fresh rosemary sprigs, flaked salt and black pepper
+- Beans and a cold herb sauce, to serve
+
+**Method**
+1. Heat the oven to 200 °C. Put the lamb in a greased roasting tin, brush with the basting oil, season and cover with cling film; bring to room temperature. Cut the vegetables and put them with the potatoes, garlic, oil and rosemary in a separate dish; roast in the lower part of the oven about 40 minutes.
+2. Raise the oven to 225 °C. Roast the lamb in the lower part of the oven to an internal temperature of **60–65 °C**, about 20 minutes.
+3. **Pull at 60–65 °C (140–149 °F)** — the source's stated target for a pink rack.
+4. Rest the lamb in greaseproof paper **15 minutes**, then cut into portions between each bone. Final serving temperature: 60–65 °C at the pull, rising during the rest (the source gives no final figure).
+
+**What the source publishes about temperature**: an explicit internal target of 60–65 °C with a 15-minute rest.
+
+---
+
+### 4. 低溫慢烤孜然羊排 — Cumin Roasted Lamb Chops (LadyMoko)
+**Inspired by**: LadyMoko (毛毛), "低溫慢烤孜然羊排 — Cumin Roasted Lamb Chops"; https://ladymoko.com/cumin-roasted-lamb-chops/ (fetched 2026-12-15; published 14 August 2021).
+**Tradition**: Chinese-language Taiwanese food blog, Western-style cumin roast — **Culinary Group A** by the language and readership of the source; the recipe itself is written in the Western roasting idiom.
+**Serves**: 2–3 · **Prep**: overnight · **Cook**: about 1 h 20 min
+
+**Ingredients**
+- 3 lamb chops (rack-style cutlets)
+- Ground cumin
+- Cumin seeds
+- Salt
+- Ground white pepper (optional)
+
+**Method**
+1. Rinse and dry the lamb chops. Mix the cumin powder, cumin seeds and salt; rub over both sides, pressing lightly so the spices adhere. The author notes ground cumin is the largest part of the mix and salt the smallest.
+2. Wrap the chops tightly in two layers of aluminium foil, seam up, and refrigerate overnight.
+3. Remove the foil and wrap again in two layers; roast at 150–160 °C for 1 hour 15 minutes.
+4. **Pull temperature: not stated by source.** Open the foil and roast at 230 °C for 5–8 minutes to crisp the surface. The author notes that an uncut rack keeps more moisture than pre-cut chops.
+5. Season with a little more salt if needed and serve. Final serving temperature: not stated by source.
+
+**What the source publishes about temperature**: oven settings and times (150–160 °C for 75 minutes, then 230 °C for 5–8 minutes); no internal temperature.
+
+---
+
+## Coverage
+
+| Culinary Group | Records | Sources |
+|----------------|---------|---------|
+| A (South/East/SE Asian) | 1 | LadyMoko (Chinese-language Taiwanese blog) |
+| B (North American / European / Australasian) | 1 | Dominic Chapman / Great British Chefs (British) |
+| C (African / Caribbean / Arabic / Levant / Persian / Turkish) | 1 | The Mediterranean Dish / Suzy Karadsheh (Levantine) |
+| D (Scandinavian / Baltic / Slavic / Caucasus / Inuit) | 1 | Svenskt Kött (Swedish) |
+
+All four groups are represented. Numeric records for internal temperature: 1 of 4 (Svenskt Kött, 60–65 °C).
+
+## Temperature summary
+
+| Source | Oven | Time | Internal temperature |
+|--------|------|------|----------------------|
+| Dominic Chapman (British) | 180 °C | 10 min (after sear) | 52–55 °C pull for medium-rare (54–57 °C served) |
+| The Mediterranean Dish (Levantine) | 175 °C sealed, then 200 °C | 1½ h + 10–15 min | not stated by source |
+| Svenskt Kött (Swedish) | 200 °C, then 225 °C | about 20 min | 60–65 °C |
+| LadyMoko (Chinese-language) | 150–160 °C sealed, then 230 °C | 1 h 15 min + 5–8 min | not stated by source |
+
+## Temperature discussion
+
+The records split along the two rib cuts. The British rack is pulled at 52–55 °C for medium-rare and the
+Swedish rack is taken to the higher 60–65 °C that Swedish cooks read as done; both are racks, both are
+rested (5–7 minutes and 15 minutes), and the 8–10 °C gap is a doneness choice, not a disagreement about the
+cut. The Levantine and Chinese records handle ribs or chops in foil at a low oven and publish no internal
+figure at all; their cue is texture. The leaf keeps the meat figures with the records that state them and
+leaves the two foil recipes as non-numeric comparators.
+
+*Collection gate met: 4 fetched records across all four culinary groups (2026-12-15).*

@@ -22,14 +22,20 @@ cut_type: Roasts
 
 ## Cut profile
 
-Leg of lamb is the quintessential festive roast throughout the Mediterranean, Middle East, British Isles, Australia, and New Zealand. A bone-in leg typically weighs 2–3 kg and is roasted at 160–175 °C with a garlic-herb rub, either to medium-pink (internal 54–60 °C) or slow-roasted to fall-apart (80–90 °C). The choice between these two approaches is the fundamental split in leg of lamb cooking.
+Leg of lamb is the whole hind leg — bone-in or boneless, often tied — and the oven is its classic method.
+The leg gathers several muscles (topside, silverside and knuckle) under a thin layer of fat, with enough
+collagen to tolerate both a fast pink roast at 160–175 °C and a long slow roast at 150–165 °C that takes it
+to falling apart. The oven surrounds the whole leg with even heat, and a bone-in leg conducts heat to the
+centre slowly; a boneless tied leg cooks faster and more evenly. Carryover is large — 5–8 °C in a 2–3 kg
+roast — so the leg comes out below the serving target and rests 15–20 minutes under foil.
 
-**Temperature guide** (from The Mediterranean Dish, fetched 2026-04-24):
-- Rare: 52 °C (125 °F) — 15 min/lb
-- Medium-rare: 54–57 °C (130–135 °F) — 20 min/lb
-- Medium: 57–63 °C (135–145 °F) — 25 min/lb
-- Well-done: 68–74 °C (155–165 °F) — 30 min/lb
-- Falling apart: 80 °C (175 °F) — 40 min/lb (slow 6 hours+)
+**How the leg behaves at different temperatures.** At 49–52 °C the centre is rare; at 54–57 °C it is
+medium-rare and juicy; at 60–63 °C it is medium and firmer; at 68–74 °C it is well done; at 79–90 °C the
+collagen has converted and the meat falls apart. The fetched records span the whole range: the Egyptian
+Mediterranean recipe pulls at 54 °C for medium-rare or 79 °C for falling apart, the Danish and Norwegian
+Easter recipes pull at 57–60 °C, and the Indian *raan* roasts slowly at 140 °C for 3 hours without a
+thermometer figure, judging by a clean toothpick.
+
 
 ## Styckesprofil
 
@@ -117,6 +123,40 @@ Påskens lammstek görs helst i ugn: krydda den med rosmarin, vitlök och salt, 
 
 ---
 
+
+### 4. Indian Mutton Raan Roast (Kitchen of Debjani)
+**Inspired by**: Debjani Chatterjee Alam, Kitchen of Debjani, "Indian Mutton Raan Roast | Indian-Style Mutton Leg Roast"; https://kitchenofdebjani.com/2022/11/indian-mutton-raan-roast-indian-style-mutton-leg-roast/ (fetched 2026-12-15; published 14 November 2022).
+**Tradition**: Indian — **Culinary Group A**. The author cooks a full mutton leg in an Indian masala marinade in a home oven (OTG or convection).
+**Serves**: 10 · **Prep**: 30 min + 48 h marinate · **Cook**: 3 h · **Rest**: 15 min
+
+**Ingredients**
+- 2.5 kg mutton leg (raan), whole and dressed, with slits cut into it
+- Stage 1: 1 dried red chilli, 1 black cardamom, 1 star anise, 9 green cardamom, 1 tsp ajwain, 1 tsp cumin seeds, 1 mace, ½ tsp white pepper, 2 cinnamon sticks, 1 tsp coriander seed, 1 tsp salt, 1 tbsp ginger paste, 1 tbsp garlic paste, 2 tbsp mustard oil
+- Stage 2: 250 ml plain curd, 1 tbsp ginger paste, 1 tbsp garlic paste, 1 tsp turmeric, 1 tsp cumin powder, 1 tsp coriander powder, 1 tsp red chilli powder, ½ tsp garam masala, 1 tsp sugar, ½ tsp salt, 1 cup fried onion (piyaj beresta), 50 ml mustard oil
+- To finish: 8 small onions, 8 small tomatoes, 1 tsp salt, 50 ml ghee
+
+**Method**
+1. Dry-roast the whole spices for stage 1 until aromatic, cool and grind coarsely; mix with the ginger and garlic paste, salt and mustard oil into a paste and rub it over the leg and into the slits. Cover and freeze at least 24 hours.
+2. Mix the stage-2 ingredients into a thick paste; rub half over the leg and freeze a further 8 hours. Remove from the freezer at least 1 hour before roasting; mix the rest of the marinade with the remaining ginger and garlic paste and the fried onion and apply it; leave 1–2 hours at room temperature.
+3. Preheat the oven to **140 °C** for 15 minutes. Cover the leg with aluminium foil and roast at 140 °C for **2½ hours**, then remove the foil and roast a further **30 minutes** at 140 °C.
+4. **Pull temperature: not stated by source.** Check with a toothpick — if it comes out clean the raan is done; if not, roast a few minutes more. Leave the oven off, open the door and take the raan out after 15 minutes.
+5. Rest before slicing with a steak knife; serve with the roasted onions and tomatoes.
+
+**What the source publishes about temperature**: the oven setting (140 °C, total 3 hours) and the toothpick test; no internal temperature.
+
+---
+
+## Coverage
+
+| Culinary Group | Records | Sources |
+|----------------|---------|---------|
+| A (South/East/SE Asian) | 1 | Kitchen of Debjani (Indian mutton raan) |
+| B (North American / European / Australasian) | 0 | — |
+| C (African / Caribbean / Arabic / Levant / Persian / Turkish) | 1 | The Mediterranean Dish (Egyptian/Mediterranean) |
+| D (Scandinavian / Baltic / Slavic / Caucasus / Inuit) | 2 | Madensverden.dk (Danish), Matprat.no (Norwegian) |
+
+Numeric records for internal temperature: 3 of 4 (The Mediterranean Dish, Madensverden, Matprat). Group B is owed on this leaf.
+
 ## Temperature summary (from The Mediterranean Dish, fetched 2026-04-24)
 
 | Doneness | Pull temp | Final temp | Per-pound time at 325°F |
@@ -127,36 +167,3 @@ Påskens lammstek görs helst i ugn: krydda den med rosmarin, vitlök och salt, 
 | Well-done | 65 °C (149 °F) | 71 °C (160 °F) | 30 min/lb |
 | Falling apart | 78 °C (172 °F) | 82 °C (180 °F) | 40 min/lb |
 
----
-
-### 4. Perfect Roasted Leg of Lamb with Potatoes (inspired by The Mediterranean Dish)
-**Inspired by**: Suzy Karadsheh, The Mediterranean Dish; https://www.themediterraneandish.com/mediterranean-style-leg-of-lamb-recipe-with-potatoes/ (fetched 2026-04-26). *The author's Egyptian family's celebratory Easter roast: a bone-in leg seasoned with a bold Mediterranean garlic-herb rub (garlic, rosemary, oregano, lemon, EVOO), roasted over gold potatoes in one pan. "Where I come from, nothing beats a tender, oven-roasted leg of lamb for all occasions, but particularly for Easter." The lamb can be roasted to blush-pink medium-rare or cooked long and slow until falling apart.*
-**Serves**: 6–8 · **Prep**: 30 min–overnight marinate · **Cook**: 1.5–2 hr (medium-rare) or 5–6 hr (falling apart)
-
-*Context: Suzy Karadsheh grew up in Egypt. Roast leg of lamb is the definitive festive roast across Egypt, the Levant, and the wider Mediterranean. The recipe notes: "Nothing beats a tender, oven-roasted leg of lamb for all occasions, but particularly for Easter."*
-
-**Temperature guidance (from recipe)**: "For a medium cooked lamb (perfectly pink inside), budget about 25 minutes per pound or until internal temp registers around 130 °F (about 1.5–2 hours at 325 °F). For falling-apart lamb, budget about 40–45 minutes per pound or until internal temp registers 175 °F." Always rest 15–20 minutes. Insert MEATER probe into the thickest part of the leg, away from bone: **pull at 54 °C (130 °F)** for medium-rare (pink); **79 °C (175 °F)** for falling-apart.
-
-**Ingredients**
-- 1 bone-in leg of lamb (4–5 lb / 1.8–2.3 kg), fat trimmed
-- Kosher salt and freshly ground black pepper
-- 4–5 garlic cloves, peeled and thinly sliced
-- Extra-virgin olive oil
-- 1 tsp dried rosemary (or 2 sprigs fresh)
-- 1 tsp dried oregano
-- 1 tsp paprika
-- ½ tsp cumin
-- Juice of 1 lemon
-- 1.5 lb (680 g) gold potatoes, peeled and cut into wedges
-- 1 large yellow onion, cut into wedges
-
-**Method**
-1. Season leg of lamb generously all over with salt and pepper. Make slits in the meat with a paring knife; insert garlic slices into each slit.
-2. Combine olive oil, rosemary, oregano, paprika, cumin, and lemon juice. Rub all over the leg, massaging it in. Leave at room temperature 30 minutes, or refrigerate overnight (bring to room temperature before roasting).
-3. Heat oven to **325 °F / 165 °C**. Arrange potato and onion wedges in a large roasting pan; season with salt, pepper, and olive oil.
-4. Place lamb leg over the vegetables, fat side up.
-5. Insert MEATER probe into the thickest section of leg meat, away from bone.
-6. Roast **uncovered** until desired doneness: about **1.5–2 hours** for pink medium-rare (pull at **54 °C / 130 °F**); or **5–6 hours** for falling-apart (pull at **79 °C / 175 °F**).
-7. Tent with foil; rest **15–20 minutes** before carving.
-8. Serve the lamb sliced over the roasted potatoes, with the pan drippings as a sauce, a side of tzatziki, and a big Greek salad.
-*Final resting temperature (medium-rare): 57–60 °C (135–140 °F). Falling-apart: 79–85 °C.*

@@ -25,9 +25,20 @@ carryover_temp_c: 2
 
 ## Cut profile
 
-Braising lamb neck on the stovetop or in a low oven transforms one of the most collagen-rich cuts into deeply flavoured, gelatinous, falling-tender meat in an unctuous sauce. The process has three stages: first, hard-brown the neck sections in oil to build fond; deglaze with wine, stock, or tomatoes to pick up the fond into the braising liquid; then simmer covered at 160–170 °C (oven) or at a bare simmer (stovetop) for 1.5–2.5 hours until the internal temperature reaches and holds at 85–90 °C. At that temperature, collagen fully converts to gelatin — the neck slices will not pull from the bone by temperature alone; they need time at temperature. The braising liquid, which contains extracted gelatin and fat, concentrates into a naturally thickened sauce as it reduces. MEATER probe inserted into the thickest cross-section of neck meat, away from the vertebrae.
+Braising is the stovetop or covered-pot version of the low, moist cook that lamb neck needs. Cross-cut neck
+slices or a whole bone-in neck are hard-browned to build fond, the pan is deglazed with wine, stock or
+tomatoes, and the meat then simmers covered at a bare simmer — or in a 160–170 °C oven — for one and a half
+to two and a half hours. At 85–90 °C the collagen around the vertebrae converts to gelatin and the meat
+starts to pull from the bone; the liquid, enriched by the bone marrow and the rendered fat, reduces into a
+sauce. A probe goes into the thickest cross-section of meat, away from the vertebrae, but the real test is
+whether the meat yields to a fork at temperature.
 
-Target internal temperature: **85–90 °C (185–194 °F)** for full braised tenderness.
+**How the neck behaves at different temperatures.** At 60 °C the meat is cooked but still tight and chewy,
+because the collagen has not yet broken down; around 80–82 °C it begins to soften; at 85–90 °C the
+connective tissue has converted and the neck is tender; at 93 °C it falls from the bone and the sauce turns
+gelatinous. The braise records cluster at the top of that band and give their cues as texture — "fall-off-
+the-bone" or "completely tender".
+
 
 ## Styckesprofil
 
@@ -157,6 +168,42 @@ Halsen skärs i tjocka rundlar eller läggs i som hel bit, och bräsering är de
 *Final temperature: 87–90 °C (189–194 °F).*
 
 ---
+
+### 5. Chettinad Lamb Curry (Daily Maverick / Tony Jackman)
+**Inspired by**: Tony Jackman, Daily Maverick, "Chettinad lamb curry for the shoulder season"; https://www.dailymaverick.co.za/article/2025-04-02-whats-cooking-today-chettinad-lamb-curry/ (fetched 2026-12-15; published 2 April 2025).
+**Tradition**: Indian (Chettinad, Tamil Nadu), published in South Africa — **Culinary Group A**. The column presents the masala of Chettinad and uses lamb neck and ribs as the cut.
+**Serves**: 4 · **Prep**: 30 min + 2 h cook · **Cook**: about 2 h 45 min
+
+**Ingredients**
+- 1 kg lamb neck and ribs, chopped into small chunks
+- 1 tsp ground turmeric
+- 1 tsp chilli powder
+- Salt, to taste
+- 1 cup water
+- For the masala: 1 tbsp cooking oil, ½ tsp ground cumin, 1 tsp white pepper, 5 tsp chilli powder, 2 tsp ground coriander, 2 tsp ground cinnamon, 1 tsp ground cloves, 1 tsp ground star anise, 1 tsp fennel powder, 2 tsp ground cardamom, 1 tbsp dried curry leaves, crumbled
+- For the curry: 2 tbsp cooking oil, 1 tsp cumin seeds, 2 large onions, chopped, 2 tbsp ginger and garlic paste, 1 × 400 g can chopped tomatoes, 2 tbsp chopped coriander stems, coriander leaves to garnish
+
+**Method**
+1. Mix the turmeric, chilli powder and salt in a bowl; coat the lamb and leave 30 minutes. Put the spiced meat in a heavy pot with 1 cup water, bring to a simmer and cook gently, covered, on very low heat until close to tender, about 2 hours.
+2. Heat 1 tbsp oil and sauté the white pepper, cumin, coriander, curry leaves, fennel, cinnamon, cloves, star anise, cardamom and chilli 3 minutes on low; grind as finely as possible, add ¼ cup water and set aside.
+3. Heat 2 tbsp oil, pop the cumin seeds, sauté the onions until lightly coloured, add the ginger and garlic paste, then the tomatoes; simmer 5 minutes. Add the masala paste, cover and cook gently 5 minutes to make the wet masala.
+4. Add the wet masala to the cooked lamb with 1 cup water and simmer until perfectly tender, about 30–45 minutes; stir in the coriander stems a few minutes before the end. Taste and adjust salt.
+5. **Pull temperature: not stated by source.** Doneness is "perfectly tender"; serve with basmati rice and coriander leaves. Final serving temperature: not stated by source.
+
+**What the source publishes about temperature**: cooking times only (about 2 hours then 30–45 minutes); no internal temperature.
+
+---
+
+## Coverage
+
+| Culinary Group | Records | Sources |
+|----------------|---------|---------|
+| A (South/East/SE Asian) | 1 | Daily Maverick / Tony Jackman (Chettinad Indian) |
+| B (North American / European / Australasian) | 2 | Blog GialloZafferano (Italian), Chefkoch.de (German) |
+| C (African / Caribbean / Arabic / Levant / Persian / Turkish) | 1 | Nefis Yemek Tarifleri (Turkish) |
+| D (Scandinavian / Baltic / Slavic / Caucasus / Inuit) | 1 | Madensverden.dk (Danish) |
+
+All four groups are represented. Numeric records for internal temperature: 0 of 5 (the records give their cues as time and texture).
 
 ## Temperature summary
 

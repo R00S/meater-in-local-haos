@@ -22,9 +22,19 @@ cut_type: Roasts
 
 ## Cut profile
 
-Lamb shank (the lower leg, hind or fore) is one of the most prized braising cuts in the world. The dense connective tissue, bone marrow, and rich muscle fibres transform through 2–3 hours of moist heat into fall-off-the-bone, gelatinous, deeply flavoured meat. It is the flagship dish of Mediterranean cooking (Italy, Greece, Turkey, France), the Middle East (Persian mahiche), and Australia. The target is **pull-apart tender** at 82–88 °C internal — not medium-pink as with steaks. A MEATER probe is inserted into the thickest part of the shank meat (above the bone) to verify doneness.
+An oven-roasted lamb shank is a covered braise in a casserole, a clay pot or a sealed *gastra*: the shank
+is browned, set among root vegetables or potatoes with wine, oil and herbs, and cooked with the lid on —
+or in parchment and foil — for two to three hours at 160–200 °C. The oven keeps an even heat around the
+shank and the sealed pot traps the steam; the collagen in the lower leg melts into gelatin and the sauce
+around the meat becomes glossy. The shank is done when the meat falls from the bone at 85–90 °C; a probe
+inserted into the thickest meat above the bone tracks that rise. The foil or dough seal is also what keeps
+the top from drying before the collagen has yielded.
 
-Target internal temperature: **85–90 °C (185–194 °F)** for fall-off-the-bone tenderness across all traditions.
+**How the shank behaves at different temperatures.** At 63 °C the meat is safe but still tough; at 80–82 °C
+the collagen is starting to soften; at 85–90 °C it has converted and the shank is tender; at 90–92 °C the
+long sealed-pot versions reach the top of the band. The oven records sit at 85–90 °C, with the Turkish
+sealed-pot recipe reaching 87–90 °C.
+
 
 ## Styckesprofil
 
