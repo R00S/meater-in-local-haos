@@ -100,6 +100,50 @@ Rökning ger kamben en mörk yta och rökig smak, men de behöver kortare tid i 
 
 ---
 
+### 4. Smoked Baby Back Ribs (Jeff Phillips, Smoking-Meat.com, United States)
+**Inspired by**: Jeff Phillips, Smoking-Meat.com, https://www.smoking-meat.com/smoked-baby-back-ribs (fetched 2026-12-15). American competition-style barbecue — **Culinary Group B**.
+**Serves**: 5–6 · **Prep**: 25 min · **Cook**: about 5 hr · **Rest**: not stated
+
+**Ingredients**
+- 1–3 slabs baby back ribs
+- Regular yellow mustard
+- Jeff's original rub, commercial recipe, quantities not published
+- Jeff's barbecue sauce, commercial recipe
+
+**Method**
+1. Remove the membrane with a paper towel. Coat the bone side with mustard and apply rub until covered. Repeat mustard and rub on the meaty side.
+2. Set the smoker to **225 °F / 107 °C** indirect and fill the water pan if used. Put the ribs bone-side down on the grate and smoke **about 5 hours**; meatier racks may take an hour more. Sauce about 30 minutes before the end.
+3. Alternative 2-2-1: **2 hours** on the grate, **2 hours** wrapped in foil with apple juice, then **1 hour** unwrapped to firm the bark and set the sauce.
+4. Insert the MEATER probe between the bones. **Pull at about 190 °F / 88 °C.**
+5. Slice and serve. Final serving temperature: **190 °F / 88 °C** (tender).
+
+---
+
+### 5. Smoked Baby Back Ribs, Cowboy-Style (Justin McChesney-Wachs, Salt Pepper Skillet, United States)
+**Inspired by**: Justin McChesney-Wachs, Salt Pepper Skillet, https://saltpepperskillet.com/baby-back-ribs/ (fetched 2026-12-15). Texas-influenced American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 10 min · **Cook**: about 4 hr · **Rest**: about 10 min
+
+**Ingredients**
+- 1 rack baby back ribs
+- 1 tbsp slather (canola oil or mustard), optional
+- 2 tsp kosher salt
+- 2 tsp sugar
+- ¼ cup The Spice Hunter Cowboy BBQ Rub
+- ¼ cup spritz (50/50 apple cider vinegar and water)
+- ⅓ cup barbecue sauce, plus more to serve
+- 3 tbsp unsalted butter
+
+**Method**
+1. Rinse the ribs and remove the membrane. Coat with oil or mustard if using, then season with salt, sugar and rub on all sides.
+2. Set the smoker for indirect heat with a water drip pan and preheat to **250 °F / 121 °C**; post oak was used. Put the ribs meat-side toward the hottest area, or stand them in a rib rack.
+3. After **1 hour**, spritz a few times. Smoke **1 hour more** for a firmer competition texture, or **2 hours more** for fall-off-the-bone, until well browned.
+4. Wrap in foil or butcher paper with barbecue sauce on all sides and butter on the meatier side. Return to the smoker **about 1 hour more** and check the bend test.
+5. Unwrap, sauce and sear quickly on a hot grill or under the broiler. Insert the MEATER probe between the bones before wrapping. **Pull at 190–205 °F / 88–96 °C**, depending on texture; the source wraps at 165–170 °F / 74–77 °C.
+6. Rest **about 10 minutes** (the card lists 30 minutes), slice and serve.
+7. Final serving temperature: **190–205 °F / 88–96 °C** (tender, rested).
+
+---
+
 ## Temperature consensus
 
 | Source | Method | Temp | Pull temp |
@@ -107,5 +151,7 @@ Rökning ger kamben en mörk yta och rökig smak, men de behöver kortare tid i 
 | Chefkoch Baby Back Ribs (DE) | Smoker 3.5–4 hr | 110–120 °C | 90–95 °C |
 | Chefkoch 3-2-1 (DE) | Smoker 3+2+1 hr | 110–150 °C | 90–95 °C |
 | ichkoche.at (AT) | Indirect heat | 140–160 °C | 88–93 °C |
+| Smoking-Meat.com (US) | Smoker 5 hr (or 2-2-1) | 225 °F / 107 °C | about 190 °F / 88 °C |
+| Salt Pepper Skillet (US) | Smoker about 4 hr | 250 °F / 121 °C | 190–205 °F / 88–96 °C |
 
-**Consensus pull range**: 88–95 °C (190–203 °F). True smoking at 110–120 °C takes 3.5–6 hours; higher-temp indirect cooking at 140–160 °C can be done in 60–90 minutes but produces less smoke ring. Both converge on the same pull temperature.
+**Consensus pull range**: 88–95 °C (190–203 °F). True smoking at 107–120 °C takes 3.5–6 hours; higher-temp indirect cooking at 140–160 °C can be done in 60–90 minutes but produces less smoke ring. Both converge on the same pull temperature. The two added US recipes agree with the earlier range.

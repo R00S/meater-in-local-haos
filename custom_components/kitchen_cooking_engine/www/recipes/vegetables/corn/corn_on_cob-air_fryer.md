@@ -10,92 +10,139 @@ cut_type: Corn
 # Corn On Cob × Air Fryer — Recipe Temperature Research
 
 ## Cut profile
-Corn on the cob (*Zea mays*) in the air fryer achieves results similar to oven-roasting but in 12–16 minutes rather than 25–30, with the circulating hot air crisping the outer kernel rows quickly while the inner cob heats through. The corn must fit in the air fryer basket — a standard cob is too long and should be cut in half. The air fryer is particularly effective at caramelising the outer kernel rows to give a satisfying char without live fire. Pull temperature: 86–92 °C (187–198 °F). A MEATER probe is inserted through the kernel rows into the cob core at the mid-point of the half-ear. Husked halved corn ears are the standard preparation.
+
+Air-frying corn on the cob gives a quick roast: the fan-driven hot air cooks the kernels in 8–15 minutes at 370–400 °F, with a light char on the outside and a tender cob inside. The corn is husked and oiled first; butter goes on after cooking because it burns in the basket. Cobs may be halved to fit in a single layer, and the source recipes turn them once for even colour. None of the fetched recipes publishes an internal temperature: they judge doneness by bright, tender kernels. The app target remains the cut's tender target, and a probe through the kernels into the cob core can confirm it.
 
 ## Styckesprofil
 
-I airfryer rostas majskolven snabbare än i ugn: den cirkulerande heta luften krispar de yttre kärnraderna på 12–16 minuter medan kolven blir genomvarm. En standardkolv är för lång för korgen, så dela den på mitten och lägg halvorna med snittytan utåt. Metoden är särskilt bra på att ge de yttre kärnorna färg utan levande eld, vilket passar när grillen inte är framme. Dra kolven vid 86–92 °C; för in sonden genom kärnraderna in i kolvens kärna mitt på halvan.
+Att air-frya majskolv ger en snabb rostning: den varma luften från fläkten tillagar kärnorna på 8–15 minuter vid 188–204 °C, med lätt färg på ytan och en mjuk kolv inuti. Majsen skalas och oljas först; smöret läggs på efter tillagningen eftersom det bränns i korgen. Kolvar kan delas på mitten för att få plats i ett lager, och källrecepten vänder dem en gång för jämn färg. Inget av de hämtade recepten anger en innertemperatur: de bedömer färdigheten på ljusa, mjuka kärnor. Appens mål är styckets möra mål, och en sond genom kärnorna in i kolvens kärna kan bekräfta det.
 
 ## Source recipes
 
-### 1. Korean Air-Fried Corn (구운 옥수수 에어프라이어) (inspired by Maangchi)
-**Inspired by**: Maangchi (Emily Kim), *Maangchi's Big Book of Korean Cooking* (Houghton Mifflin Harcourt, 2019); air fryer adaptation of grilled corn technique.
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 14–16 min · **Rest**: 2 min
+### 1. Air Fryer Corn on the Cob (Erin Clarke, Well Plated, United States)
+**Inspired by**: Erin Clarke, Well Plated, https://www.wellplated.com/air-fryer-corn-on-the-cob/ (posted 2025-06-10; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 12–15 min · **Rest**: not stated
 
 **Ingredients**
-- 2 ears of corn, husked, each cut in half (4 pieces)
-- *Korean butter baste:* 30 g softened unsalted butter; 1 tbsp gochujang; 1 tsp honey; 1 garlic clove grated; ½ tsp sesame oil; pinch fine salt
-- 1 tsp toasted sesame seeds, to finish
-- Spring onion, finely sliced, to finish
+- 4 ears corn, shucked and silks removed
+- 2 tsp extra-virgin olive oil
+- 1 tsp kosher salt, plus more for serving
+- Butter, black pepper and chopped basil, chives, parsley or cilantro, to serve
 
 **Method**
-1. Mix the Korean butter baste. Brush the corn halves generously on all sides.
-2. Insert the MEATER probe through the kernels into the cob core of one of the thicker half-ears.
-3. Air fry at **200 °C (390 °F) for 12 minutes**, turning once at 7 minutes.
-4. Brush again with more baste; air fry at 190 °C for 2–4 more minutes until the kernels are golden-caramelised.
-5. **Pull at 86–90 °C (187–194 °F).** Scatter sesame seeds and spring onion. Final serving temperature: **86–90 °C / 187–194 °F** (spicy-sweet, gochujang-caramelised).
+1. Put the corn in a baking dish, drizzle with oil, sprinkle with salt and rub to coat.
+2. Arrange in the air-fryer basket in a single layer, in batches if needed.
+3. Air fry at **390 °F / 199 °C for 12–15 minutes**, flipping with tongs halfway.
+4. Serve hot with butter, pepper, salt and herbs.
+5. **Internal temperature: not stated by source.** Judge by tender, bright kernels.
+6. Final serving temperature: **not stated by source**. Serve hot.
 
 ---
 
-### 2. Air-Fried Yakimorokoshi (Japanese Soy-Glazed Corn) (inspired by Harumi Kurihara)
-**Inspired by**: Harumi Kurihara, *Harumi's Japanese Home Cooking* (DK, 2007); adapted for air fryer.
-**Serves**: 4 · **Prep**: 5 min · **Cook**: 12–14 min · **Rest**: 2 min
+### 2. Air Fryer Corn on the Cob (Holly Nilsson, Spend With Pennies, United States)
+**Inspired by**: Holly Nilsson, Spend With Pennies, https://www.spendwithpennies.com/air-fryer-corn-on-the-cob/ (updated 2024-04-14; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 10–12 min · **Rest**: not stated
 
 **Ingredients**
-- 2 ears of corn, husked, cut in half
-- *Soy glaze:* 3 tbsp soy sauce; 2 tbsp mirin; 1 tbsp caster sugar
-- 10 g cold butter, to finish
+- 4 ears corn on the cob
+- 1 tbsp olive oil
+- 4 tbsp butter, for serving, optional
+- Salt and black pepper, optional
 
 **Method**
-1. Whisk glaze; brush corn halves on all sides. Insert the MEATER probe through the kernels into the cob core.
-2. Air fry at **190 °C (374 °F) for 10 minutes**, turning once. Brush with more glaze; air fry 2–4 more minutes until golden and caramelised.
-3. **Pull at 86–90 °C (187–194 °F).** Rub cold butter over while hot. Final serving temperature: **86–90 °C / 187–194 °F** (sweet, soy-caramelised, buttery).
+1. Preheat the air fryer to **400 °F / 204 °C**.
+2. Brush the corn with olive oil and put it in a single layer in the basket.
+3. Cook **10–12 minutes**, turning occasionally.
+4. Melt the butter, brush over the corn and season with salt and pepper.
+5. **Internal temperature: not stated by source.**
+6. Final serving temperature: **not stated by source**. Serve hot.
 
 ---
 
-### 3. Air-Fried Bhutta with Masala (inspired by Madhur Jaffrey)
-**Inspired by**: Madhur Jaffrey, *Curry Easy* (Ebury Press, 2010); air fryer adaptation.
-**Serves**: 4 · **Prep**: 5 min · **Cook**: 14–16 min · **Rest**: 2 min
+### 3. Air Fryer Corn on the Cob (Jeanine Donofrio & Phoebe Moore, Love and Lemons, United States)
+**Inspired by**: Jeanine Donofrio and Phoebe Moore, Love and Lemons, https://www.loveandlemons.com/air-fryer-corn-on-the-cob/ (updated 2025-08-18; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 2 min · **Cook**: 8–10 min · **Rest**: not stated
 
 **Ingredients**
-- 2 ears of corn, husked, cut in half
-- 2 tbsp sunflower oil
-- *Masala mix:* 1 tsp Kashmiri chilli powder; ½ tsp ground cumin; ½ tsp amchur; ½ tsp fine salt; ½ tsp garam masala
-- 1 lime, to finish
+- 4 ears corn
+- 1 tsp extra-virgin olive oil
+- ¼ tsp sea salt
+- Freshly ground black pepper
+- Lime wedges, optional
+- Chopped fresh cilantro, optional
 
 **Method**
-1. Mix masala with oil into a paste; rub generously over corn halves.
-2. Insert the MEATER probe through the kernels into the cob core.
-3. Air fry at **200 °C (390 °F) for 14–16 minutes**, turning once at 8 minutes.
-4. **Pull at 86–90 °C (187–194 °F).** Squeeze lime over; serve immediately. Final serving temperature: **86–90 °C / 187–194 °F** (spiced, golden, tangy).
+1. Preheat the air fryer to **400 °F / 204 °C**.
+2. Drizzle the corn on a plate with oil, sprinkle with salt and pepper and rub to coat.
+3. Air fry **8–10 minutes**, until the kernels are bright yellow and tender. The source warns against over-charring, which dries the kernels.
+4. Squeeze with lime, garnish with cilantro and serve.
+5. **Internal temperature: not stated by source.**
+6. Final serving temperature: **not stated by source**. Serve hot.
 
 ---
 
-### 4. Air-Fried Corn with Compound Butter (inspired by José Andrés)
-**Inspired by**: José Andrés & Richard Wolffe, *Vegetables Unleashed* (Clarkson Potter, 2019); technique adapted for air fryer.
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 12–14 min · **Rest**: 2 min
+### 4. Air Fryer Corn on the Cob (Kelli Foster, The Kitchn, United States)
+**Inspired by**: Kelli Foster, The Kitchn, https://www.thekitchn.com/air-fryer-corn-on-the-cob-recipe-23345745 (updated 2026-05-18; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 6–8 min · **Rest**: not stated
 
 **Ingredients**
-- 2 ears of corn, husked, cut in half
-- 2 tbsp olive oil
-- Fine sea salt
-- *Compound butter:* 60 g softened butter; 1 garlic clove grated; 1 tsp smoked paprika; 1 tbsp flat-leaf parsley (chopped); ½ tsp lemon zest
+- 1–2 tbsp unsalted butter
+- 4 ears corn
+- 1 tsp olive oil
+- 1 tsp kosher salt, plus more for serving
 
 **Method**
-1. Brush corn halves with olive oil; season lightly with salt.
-2. Insert the MEATER probe through the kernels into the cob core of one half.
-3. Air fry at **200 °C (390 °F) for 12–14 minutes**, turning once.
-4. **Pull at 86–90 °C (187–194 °F).** Rub compound butter over hot corn. Final serving temperature: **86–90 °C / 187–194 °F** (golden, paprika-bright, butter-rich).
+1. Cut the butter into 4 pieces and bring to room temperature.
+2. Heat the air fryer to **400 °F / 204 °C**. Shuck the corn and halve it if needed to fit in a single layer.
+3. Rub all over with olive oil and sprinkle with ¼ tsp kosher salt. Put in the basket without overlap, in batches if needed.
+4. Air fry **6–8 minutes total**, flipping halfway, until tender and lightly charred. Rub with butter and add salt.
+5. **Internal temperature: not stated by source.**
+6. Final serving temperature: **not stated by source**. Serve hot.
 
 ---
 
-## Tree position
+### 5. Air Fryer Corn on the Cob (Danielle Esposti, Our Salty Kitchen, United States)
+**Inspired by**: Danielle Esposti, Our Salty Kitchen, https://oursaltykitchen.com/air-fryer-corn-on-the-cob/ (published 2021-08-06; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 12 min · **Rest**: not stated
 
-| Field | Value |
-|-------|-------|
-| Category | `vegetables` |
-| Cut type folder | `corn/` |
-| Cut slug | `corn_on_cob` |
-| Method slug | `air_fryer` |
-| File | `corn_on_cob-air_fryer.md` |
-| Full path | `docs/recipe_research/vegetables/corn/corn_on_cob-air_fryer.md` |
+**Ingredients**
+- 4 ears sweet corn, husks and silks removed
+- 4 tsp olive oil
+- Kosher salt, to taste
+- Ground pepper, to taste
+- Butter, to taste
+
+**Method**
+1. Shuck the corn, rinse under cold water to remove silks and pat dry. Halve if needed.
+2. Rub each ear with 1 tsp olive oil and season with salt and pepper.
+3. Put in a single layer in the basket and cook at **370 °F / 188 °C for 12 minutes**, turning once halfway (or **8 minutes** for tender corn with little browning).
+4. Season with more salt and pepper and add butter after cooking; the source notes butter burns in the basket.
+5. **Internal temperature: not stated by source.**
+6. Final serving temperature: **not stated by source**. Serve hot.
+
+---
+
+### 6. Air Fryer Corn on the Cob (Todd, Air Fryer World, United States)
+**Inspired by**: Todd, Air Fryer World, https://airfryerworld.com/air-fryer-corn-on-the-cob/ (first published 2019/2020; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 2 · **Prep**: 5 min · **Cook**: 12–16 min · **Rest**: not stated
+
+**Ingredients**
+- 2 fresh ears corn, shucked and cleaned
+- Salt, to taste
+- Black pepper, to taste
+- Oil spray or olive oil
+- 2 tbsp (30 ml) butter, for spreading
+
+**Method**
+1. Remove all leaves and silk and trim the ends. Halve if needed for a small basket.
+2. Coat all sides with oil spray or olive oil and season with salt and pepper.
+3. Air fry at **370 °F / 188 °C for 12–16 minutes**, flipping halfway, until the kernels are tender and lightly browned.
+4. Spread butter on the corn with extra salt, pepper or seasoning.
+5. **Internal temperature: not stated by source.** Time varies with ear size and basket fill; reduce a few minutes if preheated.
+6. Final serving temperature: **not stated by source**. Serve hot.
+
+---
+
+## Collection status
+
+Six fetched air-fryer recipes replace the four earlier adapted records (Maangchi, Harumi Kurihara, Madhur Jaffrey and José Andrés), which were not air-fryer sources and were removed. All six are US records. None publishes an internal temperature, so no consensus table is drawn.

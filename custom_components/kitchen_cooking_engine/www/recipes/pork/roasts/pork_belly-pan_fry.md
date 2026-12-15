@@ -133,6 +133,46 @@ Pannstekning av sidfläsk är vardagsmat: tärnat eller skivat fläsk steks på 
 
 **Consensus pull range**: 72–80 °C (162–176 °F) for food safety; crispy visual appearance is the practical doneness indicator for sliced pork belly pan fry.
 
+---
+
+### 5. Pan Fried Crispy Pork Belly (Linda Ooi, Roti n Rice, Chinese)
+**Inspired by**: Linda Ooi, Roti n Rice, https://www.rotinrice.com/pan-fried-crispy-pork-belly/ (fetched 2026-12-15). Chinese *siew yoke* style — **Culinary Group A**.
+**Serves**: 4 strips · **Prep**: 10 min · **Cook**: 30 min · **Rest**: none
+
+**Ingredients**
+- 1½ lb / 675 g pork belly with rind
+- 2 tsp salt, divided
+- ½ tsp ground pepper
+- ½ tsp five-spice powder
+
+**Method**
+1. Cut the belly into 4 strips about 6 in × 1½ in. Scrape the rind, rinse and drain.
+2. Blanch in boiling water skin-side down **5 minutes**, flip and blanch **5 minutes more** (5–10 minutes per side depending on thickness).
+3. Mix 1 tsp salt with the pepper and five-spice. Pierce the skin with a fork, pat dry, rub the spice mix on the meat and sides, and rub the remaining 1 tsp salt on the rind.
+4. Heat a cast-iron skillet over medium heat. Cook the strips on their sides **5 minutes each side** (all sides), then skin-side down **5 minutes more**, pressing with tongs if the skin is not flat.
+5. Insert the MEATER probe into the thickest strip during the final skin-side cook. **Pull temperature: not stated by source.**
+6. Remove, chop and serve immediately. Final serving temperature: **not stated by source**.
+
+---
+
+### 6. Pan-Fried Crispy Pork Belly (Elaine, China Sichuan Food, Chinese)
+**Inspired by**: Elaine, China Sichuan Food, https://www.chinasichuanfood.com/pan-fried-crispy-pork-belly/ (fetched 2026-12-15). Sichuan Chinese — **Culinary Group A**.
+**Serves**: 4 · **Prep**: 30 min · **Cook**: 27 min · **Rest**: not stated
+
+**Ingredients**
+- 500 g pork belly, well marbled
+- 1 tsp salt
+- 1 tsp Sichuan peppercorns
+- 1 thumb ginger
+- Scallion, for the poaching water (in the method)
+
+**Method**
+1. Score and remove the skin. Soak the belly in water **30 minutes**.
+2. Put water, ginger, scallion and Sichuan peppercorns in a pan or wok, add the belly and bring to a boil. Skim the foam, cover and cook over low heat until the water is gone, **over 30 minutes**.
+3. Wipe the thickened residue from the pan bottom. Fry **20 seconds per side**, repeating, until both sides are well browned and crisp, pouring off rendered oil as needed.
+4. Insert the MEATER probe into the thickest piece during the frying. **Pull temperature: not stated by source.**
+5. Cut into bite-size pieces and serve with lettuce wraps, salad or a spice mix. Final serving temperature: **not stated by source**.
+
 ## Tree position
 
 | Field | Value |

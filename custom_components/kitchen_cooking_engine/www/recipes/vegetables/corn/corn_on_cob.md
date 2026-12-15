@@ -31,8 +31,8 @@ doneness:
   max_c: 230
   max_f: 450
   usda_safe: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 1178
+cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
 rest_time_max: 2
@@ -42,7 +42,7 @@ carryover_temp_c: 1
 
 ## Cut profile
 
-Corn on the cob (*Zea mays*) boiled is the simplest and most globally common cooking method, used in North America, Mexico, Peru, Japan, India, China, and Africa. Boiling achieves even cooking from all sides simultaneously, and the hot water transfers heat efficiently into the dense cob structure. The debate between "boil to order" (3–5 minutes for very fresh corn) vs. "bring to a boil then leave" (5–10 minutes for slightly older corn) hinges on the age of the corn — as the sugars in the kernels convert to starch over time. Internal kernel temperature (at the cob interface) of fully boiled corn: 88–95 °C (190–203 °F). A MEATER probe inserted through the kernels into the cob core monitors this; since the water temperature is ≈ 100 °C, the probe prevents overcooking by showing exactly when the kernel temperature has risen high enough.
+Corn on the cob (*Zea mays*) is cooked by five methods in this cut: boil, steam, grill, oven roast and air fryer. Boiling and steaming cook the ears evenly from all sides; grilling and roasting concentrate the sugars and brown the outer kernels; the air fryer does the same quickly with moving hot air. The best method depends on how the corn will be served and how fresh it is, because the sugars in the kernels turn to starch over time. The cut's tender target is 90–100 °C at the cob; the sources in the leaves rarely publish a core temperature and mostly judge by tender kernels.
 
 ## Styckesprofil
 
@@ -57,12 +57,14 @@ Majskolv är i svensk handel nästan alltid sötmajs, importerad större delen a
 - [Steam](./corn_on_cob-steam.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+1178
+
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 5 finished leaves 312 [2×96 + 2×48 + 1×24] + 22 leaf recipes 496 [one leaf of 6: 112; four leaves of 4: 96 each] + 10 leaf groups 304 + 5 leaf descriptions × 2 languages 320 + 5 leaf preferred-temperature discussions × 2 languages 288 + 5 leaf behaviour descriptions 288 + cut preferred temperatures 64 + safe temperature 32) = **1178**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Cut profile lacks anatomy — expand the cut profile with anatomical details: where on the animal, which muscle/structure, why it matters for cooking
-3. Method file `corn_on_cob-boil.md` copies parent cut profile — rewrite `corn_on_cob-boil.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+1. Every leaf now has four or more fetched records; the air-fryer leaf replaced four adapted records with six real US air-fryer recipes.
+2. Only the air-fryer and oven leaves publish any core temperature data; boil, grill and steam remain without a consensus table.
+3. The boil leaf still has a profile that needs a check against the general cut profile after the 2026-12-15 cut rewrite.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

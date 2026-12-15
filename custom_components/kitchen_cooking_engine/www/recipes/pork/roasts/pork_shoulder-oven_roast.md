@@ -11,7 +11,7 @@ cut_type: Roasts
 
 ## Cut profile
 
-Pork shoulder / neck (nakkefilet / nakkekam / svinekølle in Danish; Schweinenacken / Schweineschulter in German/Austrian) is one of the most forgiving cuts for the oven — its fat marbling prevents drying out and it develops deep flavour at virtually any oven temperature. The Danish approach covers with foil at 200°C for 105 minutes (firm but juicy); the Norwegian approach targets 75°C core at 175°C oven; the German approach uses the Krustenbraten method at 180°C × 2 hrs. Unlike the leaner loin, shoulder can be taken higher without losing juiciness.
+Oven roasting a pork shoulder is a forgiving, slow cook: the fat marbling and connective tissue keep the meat moist while the outside browns and the rind can crisp. The leaf holds foil-covered and uncovered roasts, from 150 °C low-and-slow to a 260 °C final blast for crackling. Thicker pieces need longer; a probe placed in the centre, away from bone and fat pockets, is the reliable guide. Pull temperatures range from 75 °C for juicy sliceable meat to 82–85 °C for pull-apart tenderness.
 
 Target internal temperatures (oven roast):
 - Juicy, sliceable: **72–75 °C (162–167 °F)**
@@ -19,7 +19,7 @@ Target internal temperatures (oven roast):
 
 ## Styckesprofil
 
-Ugnsstekt fläskbog är en klassisk svensk stek: lång tid på låg värme gör bindväven mjuk och fettet smälter in i köttet. Lägg steken i form med lök och lite vätska, ritsa svålen om den sitter kvar och salta. Låt den vila länge och skär den i skivor.
+Ugnsstekt fläskbog är en klassisk stek: lång tid på låg värme gör bindväven mjuk och fettet smälter in i köttet. Lägg steken i form med lök och lite vätska, ritsa svålen om den sitter kvar och salta. Låt den vila länge och skär den i skivor. Sätt sonden i mitten, bort från ben och fettfickor; 72–75 °C ger skivbar stek och 82–85 °C ger kött som går att riva.
 
 ## Source recipes
 
@@ -106,6 +106,27 @@ Ugnsstekt fläskbog är en klassisk svensk stek: lång tid på låg värme gör 
 
 ---
 
+### 4. Pork Butt Roast (Christine Pittman, Cook the Story, United States)
+**Inspired by**: Christine Pittman, Cook the Story, https://cookthestory.com/pork-butt-roast/ (first published 2022-07; updated 2025-11-21; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 6 · **Prep**: 5 min · **Cook**: about 3 hr · **Rest**: 15–30 min before the hot finish
+
+**Ingredients**
+- 1 (3–4 lb) boneless pork butt, fat cap lightly trimmed
+- ½ tsp black pepper
+- 1½ tsp garlic powder
+- 1 tsp salt
+- 1 cup chicken stock
+
+**Method**
+1. Preheat the oven to **300 °F / 149 °C**. Put the butt fat cap up in a roasting pan and rub the pepper, garlic powder and salt on top, bottom and sides. Pour the stock into the pan.
+2. Roast **40 minutes per lb**, about **2½–3 hours**, until the internal temperature is **180–200 °F / 82–93 °C**.
+3. Move the roast to a plate, cover with foil and rest **15–30 minutes**. Pour out the drippings and wipe the pan.
+4. Raise the oven to **475 °F / 246 °C**. Return the roast to the pan uncovered and cook **8–10 minutes**, until the top and sides caramelise.
+5. Insert the MEATER probe into the centre before the first roast. **Pull at 180–200 °F / 82–93 °C.**
+6. Slice and serve warm. The post-cook rest is before the hot finish, not after it. Final serving temperature: **180–200 °F / 82–93 °C**.
+
+---
+
 ## Temperature consensus
 
 | Source | Method | Pull temp |
@@ -113,8 +134,10 @@ Ugnsstekt fläskbog är en klassisk svensk stek: lång tid på låg värme gör 
 | Madens Verden Nakkekam (DK) | 200°C fan × 105 min (foil-covered) | ~80–85°C |
 | Madens Verden Nakkesteg (DK) | 175°C fan × 90 min | **75°C** |
 | Chefkoch Krustenbraten (DE) | 180°C × 2 hr | 72–75°C |
+| Cook the Story (US) | 300 °F then 475 °F | 180–200 °F / 82–93 °C |
+| African Bites pernil (PR/US) | 275 °F then 500 °F | 80–85 °C |
 
-**Consensus pull range**: **72–82 °C (162–180 °F)** — the shoulder's fat marbling means there is wide safe latitude. 75°C is the sweet spot for juicy, fully-cooked shoulder.
+**Consensus pull range**: **72–93 °C (162–200 °F)** — the shoulder's fat marbling means there is wide safe latitude. 75°C is the sweet spot for juicy, fully-cooked shoulder.
 
 ---
 

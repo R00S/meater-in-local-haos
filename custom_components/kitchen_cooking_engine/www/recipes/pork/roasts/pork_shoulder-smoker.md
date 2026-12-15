@@ -96,6 +96,47 @@ Rökning av fläskbog är grunden i pulled pork: låg värme och rök under lån
 
 ---
 
+### 4. Perfect Smoked Pork Butt (Mary Cressler, Vindulge, United States)
+**Inspired by**: Mary Cressler, Vindulge, https://www.vindulge.com/smoked-pork-shoulder (published 2022-08-16; updated 2024-01-31; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 10 · **Prep**: 1 hr · **Cook**: 9 hr · **Rest**: 1 hr
+
+**Ingredients**
+- 8 lb pork shoulder / Boston butt
+- 2 tbsp Dijon mustard
+- **Dry rub**: ¼ cup brown sugar, ¼ cup kosher salt, 1 tbsp chili powder, 1 tbsp smoked paprika, ½ tbsp dry mustard, ½ tbsp cumin, ½ tsp cayenne, 2 tsp garlic powder, 1 tsp onion powder
+- **Injection**: 1 cup apple cider vinegar + 1 cup apple juice
+
+**Method**
+1. Trim excess fat cap and glands and pat dry. Inject the meat in a 1-inch grid, ideally the night before. Coat with mustard and then the rub at least **1 hour** ahead.
+2. Preheat the smoker to **250 °F / 121 °C** with apple or cherry wood. Smoke fat cap up **about 3 hours**, until the bark is mahogany, up to 1 hour more if needed. Spritz every 30 minutes and check the temperature after about **5 hours**.
+3. At the stall, around **165 °F / 74 °C**, put the pork in a pan, add about 2 tbsp spritz, wrap tightly in foil and continue at 250 °F until **200–203 °F / 93–95 °C**, when the probe slides in like room-temperature butter.
+4. Rest still wrapped in a cooler without ice for **1 hour**, then pull.
+5. Insert the MEATER probe into the thickest part before wrapping. **Pull at 200–203 °F / 93–95 °C.**
+6. Final serving temperature: **200–203 °F / 93–95 °C** (tender, rested). Plan about 1 hr 15 min per lb at 250 °F.
+
+---
+
+### 5. Smoked Pork Butt (Ben Isham-Smith, The Online Grill, United Kingdom/United States)
+**Inspired by**: Ben Isham-Smith, The Online Grill, https://theonlinegrill.com/how-to-smoke-pork-butt (published 2020-08-25; fetched 2026-12-15). UK-based American barbecue — **Culinary Group B**.
+**Serves**: 8 · **Prep**: 20 min · **Cook**: 10 hr · **Rest**: 30 min
+
+**Ingredients**
+- 8 lb pork butt
+- 2 tbsp yellow mustard
+- **Dry rub**: 2 tbsp smoked paprika, 2 tsp cumin, 2 tbsp chili powder, ½ cup brown sugar, ½ tsp dried onion powder, 1 tsp garlic powder, 2 tsp kosher salt, 1 tsp ground black pepper
+- **Spritz**: 1 cup apple cider vinegar + 1 cup water
+- Apple wood
+
+**Method**
+1. Set the smoker to **225 °F / 107 °C**; up to 250 °F / 121 °C is acceptable. Trim excess fat and silverskin, rinse, pat dry, coat with mustard and season generously with the rub.
+2. Smoke fat-side up **3 hours**. Combine the spritz and spray every 30 minutes.
+3. At **165 °F / 74 °C**, set the pork on double foil, pour over the remaining spritz and wrap tightly. Return to the smoker until **200 °F / 93 °C**, about **2–3 hours** more.
+4. Rest in foil **30 minutes**.
+5. Insert the MEATER probe into the thickest part before wrapping. **Pull at 200 °F / 93 °C.**
+6. Unwrap, drain and shred. Final serving temperature: **200 °F / 93 °C** (smoky, shreddable).
+
+---
+
 ## Temperature consensus
 
 | Source | Smoker temp | Pull temp |
@@ -103,8 +144,10 @@ Rökning av fläskbog är grunden i pulled pork: låg värme och rök under lån
 | Chefkoch smoker 2.5 kg (DE) | 120–130°C | 90–95°C |
 | Chefkoch smoker 8 kg (DE) | 100–110°C | ~90°C |
 | Madens Verden (DK) | 110–120°C | 90–95°C |
+| Vindulge (US) | 250 °F / 121 °C | 200–203 °F / 93–95 °C |
+| The Online Grill (UK/US) | 225 °F / 107 °C | 200 °F / 93 °C |
 
-**Consensus pull range**: 90–95 °C (194–203 °F). All sources agree; lower smoker temp (100–110°C) takes 16–18 hrs for an 8 kg piece; higher smoker temp (120–130°C) takes 7–10 hrs for 2.5 kg. MEATER probe makes the plateau phase manageable.
+**Consensus pull range**: 90–96 °C (194–205 °F). All sources agree; lower smoker temp (100–110°C) takes 16–18 hrs for an 8 kg piece; higher smoker temp (120–130°C) takes 7–10 hrs for 2.5 kg. MEATER probe makes the plateau phase manageable.
 
 ## Tree position
 

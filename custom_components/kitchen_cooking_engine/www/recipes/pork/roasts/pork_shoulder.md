@@ -24,8 +24,8 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 1695
+cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 20
 rest_time_max: 45
@@ -35,11 +35,12 @@ carryover_temp_c: 5
 
 ## Cut profile
 
-Pork shoulder / neck (nakkefilet / nakkekam / svinekølle in Danish; Schweinenacken / Schweineschulter in German/Austrian) is one of the most forgiving cuts for the oven — its fat marbling prevents drying out and it develops deep flavour at virtually any oven temperature. The Danish approach covers with foil at 200°C for 105 minutes (firm but juicy); the Norwegian approach targets 75°C core at 175°C oven; the German approach uses the Krustenbraten method at 180°C × 2 hrs. Unlike the leaner loin, shoulder can be taken higher without losing juiciness.
+Pork shoulder / Boston butt (nakkefilet / nakkekam in Danish; Schweinenacken / Schweineschulter in German) is a heavily worked cut with generous fat marbling and connective tissue. That structure makes it forgiving in the oven, in a slow cooker and in a smoker: it dries out slowly and becomes tender over a wide range of temperatures. Oven roasts can be sliced at 72–75 °C or pulled at 80–85 °C; slow-cooker and smoker recipes take it to 90–96 °C for shreddable pulled pork. The methods are grouped in three leaves: oven roast, slow cooker and smoker.
 
-Target internal temperatures (oven roast):
+Target internal temperatures:
 - Juicy, sliceable: **72–75 °C (162–167 °F)**
 - Very tender (approaching pulled): **80–85 °C (176–185 °F)**
+- Pulled pork: **90–96 °C (194–205 °F)**
 
 ## Styckesprofil
 
@@ -52,12 +53,14 @@ Fläskbog är grisens framdel — bog, nacke och skulderblad — och säljs som 
 - [Smoker](./pork_shoulder-smoker.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+1695
+
+Rated 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 3 finished leaves 288 + 16 leaf recipes 512 + 7 leaf groups 224 + 3 leaf descriptions × 2 languages 192 + 3 leaf preferred-temperature discussions 96 + leaf behaviour 128 [English ×3 + Swedish oven] + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1695**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Method file `pork_shoulder-oven_roast.md` copies parent cut profile — rewrite `pork_shoulder-oven_roast.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-3. Missing Culinary Group A tradition(s) — add Culinary Group A source recipes to method leaf files — each tradition needs at least one recipe across the method files
+1. Group A is missing. Add an Asian pork-shoulder recipe to one of the three leaves.
+2. The smoke leaf and slow-cooker leaf now carry real US/UK records; the oven leaf has five records.
+3. The three original slow-cooker records are low-oven recipes; six records now use a real slow cooker.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

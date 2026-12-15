@@ -118,6 +118,48 @@ Slow cooker passar sidfläsk när det ska bli mört utan att torka: den fuktiga,
 
 ---
 
+---
+
+### 4. Pork Belly in the Slow Cooker (Laura Lynch, A Food Lover's Kitchen, United States)
+**Inspired by**: Laura Lynch, A Food Lover's Kitchen, https://afoodloverskitchen.com/pork-belly-in-the-slow-cooker/ (fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 6 · **Prep**: 10 min · **Cook**: 6–7 hr · **Rest**: not stated
+
+**Ingredients**
+- 2 lb / 1 kg pork belly
+- ½ cup / 118 ml chicken stock
+- 1 small onion, quartered
+- 2 garlic cloves, smashed
+- **Dry rub**: 2 tsp brown sugar, 2 tsp Spanish paprika, 1 tsp salt, ½ tsp ground black pepper, ½ tsp mild chili powder, ½ tsp garlic powder, ¼ tsp onion powder, ⅛ tsp mustard powder, optional
+
+**Method**
+1. Remove the skin or score it in a crosshatch, without piercing the flesh. Mix the rub and coat the pork on all sides.
+2. Pour the stock into the slow cooker, add the onion and garlic and place the pork on top.
+3. Cover and cook on **LOW 6–7 hours**, until fork tender.
+4. Optional: crisp the skin under the broiler **5 minutes** (the text says 5–10 minutes).
+5. Insert the MEATER probe into the thickest part. **Pull temperature: not stated by source**; the source judges by fork tenderness.
+6. Slice and serve immediately. Final serving temperature: **not stated by source**.
+
+---
+
+### 5. Slow Cooker Pork Belly with Honey Soy Glaze (Gus, Slow Cooking Perfected, Australian/Asian)
+**Inspired by**: Gus, Slow Cooking Perfected, https://slowcookingperfected.com/slow-cooker-pork-belly/ (fetched 2026-12-15). Asian/Australian — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 30 min · **Cook**: 6 hr 15 min · **Rest**: not stated
+
+**Ingredients**
+- 1 kg / 2.2 lb pork belly
+- **Master stock**: 1 L water, 1 tsp garlic, 1 tsp ginger, 2 tbsp sugar, 3 tbsp soy sauce, 3 tbsp Shaoxing wine, 1 cinnamon stick, 1 star anise, 2 cardamom pods, crushed
+- **Glaze**: 2 tsp ginger, 2 tbsp honey, 4 tbsp brown sugar, 6 tbsp soy sauce, ½ tsp chili flakes
+
+**Method**
+1. Stir the master stock ingredients in a 5.5 L / 6-quart slow cooker. Add the pork belly.
+2. Cook on **LOW 6 hours**. Remove, drain and pat dry.
+3. Put the belly fat-side up under a hot grill or broiler until the top is crisp; pan-frying is given as an alternative.
+4. Boil the glaze ingredients in a pot. Slice the pork and pour the glaze over.
+5. Insert the MEATER probe into the thickest part before broiling. **Pull temperature: not stated by source.**
+6. Final serving temperature: **not stated by source**. Serve hot.
+
+---
+
 ## Temperature summary
 
 | Source | Country | Method | Setting | Time | Pull temp |
@@ -125,5 +167,7 @@ Slow cooker passar sidfläsk när det ska bli mört utan att torka: den fuktiga,
 | BBC Good Food | UK | Crockpot HIGH | 149 °C equiv. | 4 hr | ~75–80 °C (167–176 °F) |
 | Chefkoch.de (downhillcat) | DE | Crockpot LOW | ~93 °C equiv. | 6–7 hr | ~80–85 °C (176–185 °F) |
 | Jamie Oliver | UK | Oven (foil-covered slow roast) | 180 °C | 2 hr | ~80–85 °C (176–185 °F) |
+| A Food Lover's Kitchen | USA | Slow cooker LOW | — | 6–7 hr | not stated |
+| Slow Cooking Perfected | AU | Slow cooker LOW | — | 6 hr | not stated |
 
 **Recommended MEATER setting**: Pull at **80 °C (176 °F)**. This ensures tender, sliceable belly across all methods. For pull-apart texture go to 88 °C (190 °F).

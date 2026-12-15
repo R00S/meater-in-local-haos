@@ -116,6 +116,61 @@ Bräsering är den klassiska svenska metoden för sidfläsk: bitar av rimmad ell
 
 ---
 
+### 4. Hong Shao Rou, Red Braised Pork Belly (Maggie Zhu, Omnivore's Cookbook, Chinese)
+**Inspired by**: Maggie Zhu, Omnivore's Cookbook, https://omnivorescookbook.com/hong-shao-rou/ (fetched 2026-12-15). Shanghai-style Chinese — **Culinary Group A**.
+**Serves**: 4–6 · **Prep**: 10 min · **Cook**: about 2 hr · **Rest**: not stated
+
+**Ingredients**
+- 1.5–2 lb pork belly, cut into 1-inch / 2.5 cm cubes, skin on if possible
+- 2 green onions, cut in 2-inch pieces, for blanching
+- ½-inch slice ginger, for blanching
+- 2 tbsp peanut or vegetable oil
+- 3 tbsp sugar
+- ⅓ cup Shaoxing wine or dry sherry
+- 2 cups reserved blanching liquid
+- 3 tbsp light soy sauce
+- 1½ tbsp dark soy sauce
+- 1-inch piece ginger, sliced
+- 3 green onions, cut in 2-inch pieces
+- 2 whole star anise pods
+
+**Method**
+1. Cover the pork with water, add the blanching scallion and ginger and boil over high heat **5 minutes**. Skim the foam, strain and reserve the liquid, and rinse the pork.
+2. Melt the sugar with the oil over low heat until amber; swirl, do not stir. Add the pork, raise to medium-low and brown about **1 minute per side**.
+3. Add the Shaoxing wine and deglaze. Add the reserved liquid, both soy sauces, ginger, scallions and star anise. Boil over medium-high, then simmer medium-low to low with the lid ajar **1 hour 30 minutes**, stirring 2–3 times.
+4. Uncover and cook over medium heat **10–15 minutes** to glaze. Serve over rice.
+5. Insert the MEATER probe into the thickest cube during the simmer. **Pull temperature: not stated by source**; the source uses the glaze and tenderness.
+6. Final serving temperature: **not stated by source**. Serve hot.
+
+---
+
+### 5. Red Braised Pork Belly, Hong Shao Rou (Ching-He Huang, BBC Food, Chinese)
+**Inspired by**: Ching-He Huang, BBC Food, https://www.bbc.co.uk/food/recipes/red_braised_pork_belly_52653 (fetched 2026-12-15). Chinese — **Culinary Group A**.
+**Serves**: 4 · **Prep**: under 30 min · **Cook**: 1–2 hr · **Rest**: not stated
+
+**Ingredients**
+- 700 g / 1 lb 9 oz pork belly, sliced
+- 2 tbsp rapeseed or groundnut oil
+- 1 tbsp grated fresh ginger
+- 3 tbsp Shaoxing rice wine or dry sherry
+- 3 star anise
+- 1 tsp whole Sichuan peppercorns
+- 2–3 long whole dried red chillies
+- 250 ml / 9 fl oz chicken stock
+- 80 ml / 2½ fl oz dark soy sauce
+- 3 tbsp soft brown sugar
+- Pinch salt
+- Steamed jasmine rice and stir-fried greens, to serve
+
+**Method**
+1. Boil 1.5 L / 2¾ pints water, add the belly slices and simmer **30 minutes**. Drain, pat dry and cut into 2 cm / ¾ inch pieces.
+2. Heat a wok over medium heat, add the oil and brown the pork **2 minutes**.
+3. Add all the remaining ingredients, cover with a tight-fitting lid and cook over medium heat **45 minutes**, until the liquid is reduced, thick and glossy reddish-brown.
+4. Insert the MEATER probe into the thickest piece during the covered cook. **Pull temperature: not stated by source**.
+5. Final serving temperature: **not stated by source**. Serve with jasmine rice and greens.
+
+---
+
 ## Temperature consensus
 
 | Source | Method | Pull temp |
@@ -123,8 +178,10 @@ Bräsering är den klassiska svenska metoden för sidfläsk: bitar av rimmad ell
 | Chefkoch Chashu (DE) | 120°C × 3 hr | ~80–85°C |
 | ichkoche.at Gjuwetsch (AT) | 180–200°C × 2 hr | 80–88°C |
 | BBC Good Food (UK) | 150°C × 2 hr + 230°C × 30 min | 78–85°C |
+| Omnivore's Cookbook (CN) | simmer 1 hr 30 min + glaze | not stated |
+| BBC Food / Ching-He Huang (CN) | simmer 30 min + covered 45 min | not stated |
 
-**Consensus pull range**: 78–88 °C (172–190 °F). Higher is fine for fall-apart texture (up to 90°C).
+**Consensus pull range**: 78–88 °C (172–190 °F). Higher is fine for fall-apart texture (up to 90°C). The two added Chinese recipes publish no core temperature.
 
 ## Tree position
 

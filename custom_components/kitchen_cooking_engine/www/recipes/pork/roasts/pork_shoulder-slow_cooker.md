@@ -14,7 +14,7 @@ carryover_temp_c: 2
 
 ## Cut profile
 
-Pork shoulder (Schweinenacken / Schweineschulter in German; nakkefilet / svinenakke in Danish/Norwegian) slow-cooked at very low temperatures produces the ultimate pulled pork — melt-in-the-mouth meat with rich, concentrated juices. The Danish "pulled pork in oven" approach uses 100°C × 9 hours; the Norwegian TINE method uses 125°C × 3–4 hours; a slow cooker (actual crockpot) typically runs 90–100°C. All converge on the same pull target: **90–95°C** for pull-apart texture where collagen is fully converted to gelatin.
+Pork shoulder is the standard cut for pulled pork in a slow cooker: the moist, even heat breaks down the collagen over many hours with little attention. This leaf also keeps three earlier low-oven recipes (100–125 °C) because they use the same gentle-cook logic; the added recipes use a real slow cooker on LOW for 6–10 hours. The sources agree on pulling at 90–96 °C for shreddable meat and resting before pulling.
 
 Target internal temperatures (slow cooker / very-low oven):
 - Tender but sliceable: **85–88 °C (185–190 °F)**
@@ -105,6 +105,75 @@ Slow cooker passar fläskbogen utmärkt: den fuktiga, jämna värmen löser upp 
 
 ---
 
+### 4. Perfect Slow Cooker Pulled Pork (Joanne Gallagher, Inspired Taste, United States)
+**Inspired by**: Joanne Gallagher, Inspired Taste, https://www.inspiredtaste.net/30817/slow-cooker-pulled-pork-recipe (updated 2026-01-05; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 10 · **Prep**: 30 min · **Cook**: 6–10 hr · **Rest**: not stated
+
+**Ingredients**
+- 4½–5 lb boneless or bone-in pork shoulder (pork butt), twine or netting removed
+- 2 tsp fine sea salt, plus more as needed
+- 1 tsp freshly ground black pepper
+- 2 tbsp neutral oil
+- 1 medium onion, chopped small
+- 4 garlic cloves, minced
+- 2 tbsp tomato paste
+- 1 tbsp ancho or mild chili powder
+- 2 tsp ground cumin
+- 1 cup water
+- 3 tbsp apple cider vinegar
+- 1 tbsp fish sauce or Worcestershire sauce
+
+**Method**
+1. Rub the pork with salt and pepper and put it in the slow cooker.
+2. Sauté the onion and garlic in oil until sweet and browned. Stir in the tomato paste, chili powder and cumin for **about 3 minutes**. Add the water, vinegar and fish sauce, cook **1 minute**, scraping the pan, and pour over the pork.
+3. Cover and cook **LOW 6–8 hours** or **HIGH 4–6 hours**, until very tender.
+4. Remove the pork, discard any bone and shred with two forks. Skim the fat from the liquid, return the pork with the liquid and season with salt, vinegar or hot sauce.
+5. Insert the MEATER probe into the thickest part. **Pull temperature: not stated by source**; the source judges by tenderness.
+6. Final serving temperature: **not stated by source**. Serve hot.
+
+---
+
+### 5. Slow Cooker Pulled Pork (Lana Stuart, Lana's Cooking, United States)
+**Inspired by**: Lana Stuart, Lana's Cooking, https://www.lanascooking.com/slow-cooker-pulled-pork/ (indexed 2024-08-10; fetched 2026-12-15). Southern American — **Culinary Group B**.
+**Serves**: 16 · **Prep**: 5 min · **Cook**: 8 hr · **Rest**: not stated
+
+**Ingredients**
+- 4 lb pork shoulder roast (Boston butt)
+- Salt, pepper and garlic powder, to taste (no measured amounts given)
+- ¼ cup water
+- 1 cup barbecue sauce
+- Buns, to serve
+
+**Method**
+1. Put the roast in the slow cooker fat side up and sprinkle liberally with salt, pepper and garlic powder. Add the water around it.
+2. Cover and cook on **LOW about 7 hours**. Remove the roast and discard the large visible fat. Pour the juices into a fat separator and pull the pork with two forks.
+3. Return the pork to the cooker with the defatted juices and 1 cup barbecue sauce. Cook **1 more hour**.
+4. Serve on toasted buns. Insert the MEATER probe into the centre before pulling. **Pull temperature: not stated by source.**
+5. Final serving temperature: **not stated by source**. Serve hot.
+
+---
+
+### 6. Slow Cooker BBQ Pulled Pork (Jennifer, Slow Cooker Gourmet, United States)
+**Inspired by**: Jennifer, Slow Cooker Gourmet, https://slowcookergourmet.net/slow-cooker-bbq-pulled-pork/ (posted 2020-06-18; updated 2026-05-24; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 12 · **Prep**: 15 min · **Cook**: 4–10 hr · **Rest**: 15–20 min
+
+**Ingredients**
+- 3 lb boneless pork shoulder
+- 2 tbsp herb and garlic seasoning, add ½ tsp salt if the blend lacks it
+- ½ cup barbecue sauce
+- ¼ cup apple cider vinegar
+- ¼ cup chicken broth
+
+**Method**
+1. Rub the pork with the seasoning and put it in the slow cooker. Whisk the barbecue sauce, vinegar and broth and pour over.
+2. Cover and cook **LOW 8–10 hours** or **HIGH 4–5 hours**, until the pork reaches **205 °F / 96 °C**.
+3. Remove and shred. Stir ¼–½ cup of the juices back in and add more sauce if desired.
+4. Insert the MEATER probe into the thickest part. **Pull at 205 °F / 96 °C.**
+5. Rest **15–20 minutes** before pulling.
+6. Final serving temperature: **205 °F / 96 °C** (fall-apart tender, rested).
+
+---
+
 ## Temperature consensus
 
 | Source | Method | Pull temp |
@@ -112,8 +181,11 @@ Slow cooker passar fläskbogen utmärkt: den fuktiga, jämna värmen löser upp 
 | Madens Verden (DK) | 100°C × 9 hr | 90–95°C |
 | TINE.no (NO) | 125°C × 3–4 hr | 90–95°C |
 | Chefkoch (DE) | 100–120°C × 8–10 hr | 90–95°C |
+| Inspired Taste (US) | slow cooker LOW 6–8 hr / HIGH 4–6 hr | not stated |
+| Lana's Cooking (US) | slow cooker LOW 7 + 1 hr | not stated |
+| Slow Cooker Gourmet (US) | slow cooker LOW 8–10 hr / HIGH 4–5 hr | 205 °F / 96 °C |
 
-**Consensus pull range**: 90–95 °C (194–203 °F) for pulled pork texture. All sources agree: below 85°C the meat won't pull.
+**Consensus pull range**: 90–96 °C (194–205 °F) for pulled pork texture. Below 85°C the meat will not pull. The three added US recipes all use an actual slow cooker; the earlier three use a low oven.
 
 ## Tree position
 

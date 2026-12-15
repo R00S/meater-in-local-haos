@@ -55,21 +55,27 @@ Ugnsrostad majskolv ger ett mildare resultat än grillning men koncentrerar änd
 
 ---
 
-### 3. Tandoori Style Bhutta al Oven (inspired by Madhur Jaffrey)
-**Inspired by**: Madhur Jaffrey, *At Home with Madhur Jaffrey* (Alfred A. Knopf, 2010); oven adaptation of street-food corn in a tandoor-style preparation.
-**Serves**: 4 · **Prep**: 5 min · **Cook**: 25–30 min · **Rest**: 2 min
+### 3. Oven-Roasted Corn on the Cob (Lidey Heuck, The New York Times, United States)
+**Inspired by**: Lidey Heuck, The New York Times Cooking, https://cooking.nytimes.com/recipes/1025483-oven-roasted-corn-on-the-cob (published 2024-06-26; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 30 min · **Rest**: at least 5 min
 
 **Ingredients**
-- 4 ears of corn, husks removed
-- 2 tbsp sunflower oil or neutral oil
-- *Masala:* 1 tsp Kashmiri chilli powder; ½ tsp ground cumin; ½ tsp amchur (dried mango powder); ½ tsp fine salt; ½ tsp garam masala
-- 1 lime, to finish
+- 5 tbsp unsalted butter, at room temperature
+- 2 tbsp chopped fresh parsley
+- 2 large garlic cloves, grated or very finely minced
+- 1 tsp kosher salt, plus more for serving
+- ¼ tsp black pepper
+- 4 ears corn, husked and silk removed
 
 **Method**
-1. Preheat oven to 210 °C (410 °F). Mix masala spices with oil into a paste. Brush generously over each ear of corn.
-2. Place on a foil-lined baking sheet. Insert the MEATER probe through the kernels into the cob centre.
-3. Roast 25–30 minutes, turning once at 15 minutes, until the kernels are golden and lightly charred at the tips.
-4. **Pull at 88–92 °C (190–198 °F).** Squeeze lime over each ear. Final serving temperature: **88–92 °C / 190–198 °F** (spiced, golden, tangy, an oven-friendly version of the Indian street-food classic).
+1. Heat the oven to **425 °F / 218 °C**.
+2. Mix the butter, parsley, garlic, salt and pepper until smooth. Brush over the corn, saving about 2 tbsp for serving.
+3. Wrap each ear tightly in aluminium foil and put on a sheet pan. Roast **30 minutes**, until tender and lightly browned.
+4. Unwrap carefully, brush with the remaining garlic-herb butter and cool at least **5 minutes** before serving.
+5. Insert the MEATER probe through the kernels into the cob core before unwrapping if you want a reading. **Pull temperature: not stated by source.**
+6. Final serving temperature: **not stated by source**. Serve warm.
+
+---
 
 ---
 
