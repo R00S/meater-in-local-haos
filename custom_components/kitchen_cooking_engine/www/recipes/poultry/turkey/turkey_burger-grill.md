@@ -10,7 +10,7 @@ cut_type: Ground
 # Turkey Burger × Grill — Recipe Temperature Research
 
 ## Cut profile
-A grilled turkey burger is a 150–180 g shaped patty made from coarsely-ground turkey thigh — the standard for moisture and flavour because turkey breast (1–4 % fat) dries out on the high heat of a grill before reaching the food-safety threshold for ground poultry. Ground thigh carries 8–14 % fat plus the gelatinous connective tissue that holds patties together without binders. The cooking goal: drive the centre past 74 °C (165 °F) — the FDA/USDA threshold for ground poultry — while developing crisp, lacquered grill marks. Turkey patties tolerate slightly more aggressive aromatics than chicken because the meat is somewhat blander; sage, rosemary, mustard, paprika and lemon all carry well. Probe the geometric centre of the largest patty horizontally; carryover is small (1–2 °C).
+Grilling a turkey burger is a short, dry-heat cook over direct coals or gas. The patty is mostly ground thigh so it holds moisture, but its surface browns long before the centre reaches the ground-poultry target; the cook therefore turns the patty once and often moves it to indirect heat if the crust colours too fast. A dimple in the centre keeps the patty flat. The grill gives a firm, marked crust and a smoky note that a pan cannot, while carryover after a 3-minute rest is small. Probe horizontally into the side of the thickest patty, not from the top through the crust.
 
 ## Styckesprofil
 

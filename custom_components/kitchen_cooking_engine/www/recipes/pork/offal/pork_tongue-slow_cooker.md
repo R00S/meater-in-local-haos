@@ -130,3 +130,33 @@ Fläsktunga i slow cooker är samma långkok som på spisen, men i en förseglad
 6. Slice 5 mm thick. Serve with potatoes, the cream sauce (roux + 240 ml strained liquid + 120 ml grädde + Dijon), and pickled cucumber. Rest 15 minutes warm covered. Final serving temperature: **70–75 °C / 158–167 °F** (silky, cure-perfumed, dill-bright).
 
 ---
+
+### 5. Spicy Pork Tongue Tacos / Tacos de Lengua (Robin Alaniz, Miller's Bio Farm, Mexican)
+**Inspired by**: Robin Alaniz, Miller's Bio Farm, https://millersbiofarm.com/recipes/spicy-pork-tongue-tacos (published 2023-03-02; fetched 2026-12-15). Mexican *tacos de lengua* — **Culinary Group C**.
+**Serves**: 12 · **Prep**: 30 min · **Cook**: 5 hr 30 min · **Rest**: not stated
+
+**Ingredients**
+- 1.5 lb pork tongue
+- 4–5 cups beef or pork broth
+- 2½ tbsp ghee
+- ¼ cup mozzarella
+- ¼ cup raw mild cheddar
+- 1 dozen corn or flour tortillas
+- ¼ cup sliced red grape tomatoes
+- 2 garlic cloves
+- 1 small red onion, chopped and divided
+- 1 bay leaf
+- 1 tbsp chipotle powder
+- ½ tbsp chilli powder
+- ½–1 tbsp fine sea salt
+- 1–2 tbsp chopped cilantro
+
+**Method**
+1. Put the tongue, ghee, stock, garlic, half the onion, bay, chipotle powder, chilli powder and salt in the slow cooker. Cook on high **5 hours**.
+2. Lift out the tongue with tongs. When cool enough to handle, nick the outer skin with scissors and peel it away.
+3. Slice the tongue thinly or cut it into bite-size pieces and return it to the stock. Cook **about 30 minutes more**. Insert the MEATER probe into the thickest part of the tongue while it returns to the pot.
+4. Lift the meat out with a slotted spoon. Warm the tortillas in a little ghee, then fill with meat, cheese, cilantro, red onion and tomato.
+5. **Pull temperature: not stated by source.** The source uses the 5-hour high cook and a 30-minute return to the stock, with no core figure.
+6. Final serving temperature: **not stated by source**. Serve the tacos hot.
+
+---
