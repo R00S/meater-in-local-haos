@@ -29,8 +29,8 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 1898
+cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
 rest_time_max: 5
@@ -53,13 +53,14 @@ Sötpotatisen är inte släkt med potatisen utan en vindeväxt från varmare lä
 - [Oven Roast](./roasted_sweet_potato-oven_roast.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+1898
+
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 3 finished leaves 240 [2×96 + 1×48] + 13 leaf recipes 296 [5 records: 104; two leaves of 4: 96 each] + 8 leaf groups 208 + 3 leaf descriptions × 2 languages 192 + 5 leaf preferred-temperature languages 160 + 2 leaf behaviour descriptions 64 + cut preferred temperatures 64 + safe temperature 32) = **1898**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Cut profile lacks anatomy — expand the cut profile with anatomical details: where on the animal, which muscle/structure, why it matters for cooking
-3. Method file `roasted_sweet_potato-oven_bake.md` copies parent cut profile — rewrite `roasted_sweet_potato-oven_bake.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-4. Missing Culinary Group B tradition(s) — add Culinary Group B source recipes to method leaf files — each tradition needs at least one recipe across the method files
+1. The air-fryer leaf was rebuilt on five fetched US recipes. It is Group B only, although the two oven leaves cover Groups A, B, C and D.
+2. No leaf has a temperature consensus table.
+3. The oven-bake leaf's English profile was rewritten from the cut's to the method's.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

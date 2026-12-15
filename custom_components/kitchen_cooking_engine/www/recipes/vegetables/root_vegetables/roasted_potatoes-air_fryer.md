@@ -11,78 +11,119 @@ cut_type: Root Vegetables
 
 ## Cut profile
 
-Air-frying potatoes produces results close to oven roasting but in roughly half the time and with less fat, because the high-speed hot air circulation (equivalent to a convection oven running at full fan speed) transfers heat very efficiently to all surfaces simultaneously. Pre-boiling is still beneficial but can be skipped for thinner cuts (wedges, chips) — the air fryer is hot enough to chuff the surface during the first few minutes without parboiling. Tossing in oil (1–2 tablespoons is sufficient, much less than oven roasting) before loading into the basket is still necessary for Maillard browning.
-
-At 200 °C in an air fryer: potato cubes (2–3 cm) are done in 20–25 minutes with one toss halfway through. Target internal: 95–100 °C. The air-fryer method is less effective than oven roasting for very large Sunday-roast-style chunks (whole-surface crisping is harder in a loaded basket) but excels for individual portions.
+Air-frying roast potatoes gives a golden, crisp crust in 20–30 minutes at 190–200 °C, about half the oven time. Floury potatoes are peeled and cut into even 3–4 cm chunks or wedges; some recipes parboil and rough up the edges first, while others toss raw pieces in oil, flour or seasoning. The pieces must sit in a single layer or be shaken often so they colour evenly. The fetched sources judge doneness by a golden crisp exterior and a skewer or knife sliding into the centre; none publishes a core temperature. The cut's probe target is 90–100 °C.
 
 ## Styckesprofil
 
-Airfryer-tillagning av potatis ger resultat nära ugnsstekning men på ungefär halva tiden och med mindre fett, eftersom den höghastighets-heta luftcirkulationen ger knaprig yta snabbt. Skär i klyftor, olja, krydda. 20–25 minuter vid 200 °C. Klar när gyllenknaprig.
+Att air-frya rostpotatis ger en gyllene, krispig yta på 20–30 minuter vid 190–200 °C, ungefär halva ugnstiden. Mjöliga potatisar skalas och skärs i jämna 3–4 cm bitar eller klyftor; några recept förkokar och rufsar ytan först, medan andra blandar råa bitar med olja, mjöl eller kryddor. Bitarna ska ligga i ett lager eller skakas ofta så att de får jämn färg. De hämtade källorna bedömer färdigheten på gyllene, krispig yta och att en steknål eller kniv glider in i mitten; ingen anger en innertemperatur. Styckets mål med sond är 90–100 °C.
 
 ## Source recipes
 
-### 1. Air-Fried Aloo Masala (inspired by Madhur Jaffrey)
-**Inspired by**: Madhur Jaffrey, *Curry Easy* (Ebury Press, 2010); spiced roast potato adapted for air fryer.
-**Serves**: 4 · **Prep**: 10 min + parboiling · **Cook**: 22–26 min · **Rest**: 3 min
+### 1. Air Fryer Roast Potatoes (Nicky Corbishley, Nicky's Kitchen Sanctuary, United Kingdom)
+**Inspired by**: Nicky Corbishley, Nicky's Kitchen Sanctuary, https://www.kitchensanctuary.com/air-fryer-roast-potatoes/ (first published September 2023; updated 2025-10-22; fetched 2026-12-15). British — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 20 min · **Rest**: not stated
 
 **Ingredients**
-- 600 g floury potatoes (Maris Piper or similar), peeled and cut into 4 cm chunks; 3 tbsp sunflower oil; 1 tsp cumin seeds; 1 tsp ground coriander; ½ tsp turmeric; ½ tsp Kashmiri chilli; 1 tsp fine salt; ½ tsp garam masala; lemon juice; fresh coriander
+- 700 g / 1½ lb floury potatoes, such as Maris Piper or red-skinned Rooster
+- 2 tbsp neutral oil, such as rapeseed, avocado or sunflower
+- 1 tsp Maldon salt
+- 1 tbsp fresh thyme leaves
+- Optional: 1 extra tbsp neutral oil for extra crunch
 
 **Method**
-1. Parboil chunks 5–7 minutes in salted water until just beginning to soften at the surface; drain; shake in the pan to roughen the surface.
-2. Toss with oil and spices; place in air fryer basket. Insert MEATER probe into the thickest chunk.
-3. Air fry at **200 °C for 22–26 min**, shaking once at 12 min.
-4. **Pull at 90–96 °C (194–205 °F).** Dust with garam masala; squeeze lemon; scatter coriander. Final serving: **90–96 °C / 194–205 °F** (crispy-spiced, fluffy inside, Indian).
+1. Peel and chop the potatoes into bite-size chunks about 3–3.5 cm. Rinse and pat dry.
+2. Put a shallow tray insert in the basket (tested and preferred over the bare basket). Add the potatoes and oil, and stir to coat.
+3. Cook at **200 °C / 400 °F for 5 minutes**, turn or shake, then **5 minutes more**. Shake, bash the edges with the back of a spoon to ruffle them, drizzle with the extra oil if using, and cook **10 minutes more**, **20 minutes total**, until crisp and golden.
+4. Sprinkle with salt and thyme. An optional parboil of 8–9 minutes lets you reduce the air-fry time by 5 minutes.
+5. Insert the MEATER probe into the thickest piece. **Pull temperature: not stated by source**; the source judges by crisp golden edges.
+6. Final serving temperature: **not stated by source**. Serve hot.
 
 ---
 
-### 2. Air-Fried Patatas Bravas (inspired by José Andrés)
-**Inspired by**: José Andrés & Richard Wolffe, *Vegetables Unleashed* (Clarkson Potter, 2019); patatas bravas adapted for air fryer.
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 22–25 min · **Rest**: 3 min
+### 2. Air Fryer Roast Potatoes (Sarah Rossi, Taming Twins, United Kingdom)
+**Inspired by**: Sarah Rossi, Taming Twins, https://www.tamingtwins.com/air-fryer-roast-potatoes/ (published 2024-09-15; updated 2025-10-01; fetched 2026-12-15). British — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 25–30 min · **Rest**: not stated
 
 **Ingredients**
-- 600 g waxy potatoes, cut into 3 cm chunks; 3 tbsp extra-virgin olive oil; flor de sal; *brava sauce:* 2 tbsp olive oil; 1 garlic clove minced; 1 tsp smoked paprika; ½ tsp hot paprika; 1 tsp tomato purée; 1 tbsp sherry vinegar; 80 ml (⅓ cup) passata; salt; *alioli:* 80 g mayonnaise; 1 garlic clove, minced
+- 1 kg / 2.2 lb potatoes, peeled and cut in half or quarters into about 4–6 cm pieces
+- 1 tbsp sunflower oil
+- 1 tbsp plain flour
+- ½ tsp onion granules
+- Sea salt
 
 **Method**
-1. Toss potato chunks with olive oil and salt. Insert MEATER probe into thickest chunk.
-2. Air fry at **200 °C for 22–25 min**, shaking once.
-3. **Pull at 90–95 °C (194–203 °F).** Make brava sauce and alioli. Pile potatoes on a plate; drizzle with both sauces. Final serving: **90–95 °C / 194–203 °F** (crispy, paprika-sauced, alioli-cool — Spanish tapas classic).
+1. Coat the potatoes in the oil, flour and onion granules with sea salt.
+2. Remove the air-fryer rack and put the potatoes in the base. Cook at **190 °C / 375 °F** on the air-fry setting for **10 minutes**, then shake vigorously.
+3. Cook **5 minutes more**, shake, then **10–15 minutes more**, until crisp and golden all over. If not crisp enough, cook at **200 °C / 400 °F for 5 minutes**.
+4. Insert the MEATER probe into the thickest piece. **Pull temperature: not stated by source**; the source judges by crispness.
+5. Final serving temperature: **not stated by source**. Serve hot.
 
 ---
 
-### 3. Air-Fried Szechuan Spiced Potatoes (inspired by Fuchsia Dunlop)
-**Inspired by**: Fuchsia Dunlop, *Every Grain of Rice* (W. W. Norton, 2012); dry-spiced potato technique adapted for air fryer.
-**Serves**: 4 · **Prep**: 5 min · **Cook**: 22–25 min · **Rest**: 2 min
+### 3. Air Fryer Roast Potatoes (Nickki Thompson, Something Sweet Something Savoury, United Kingdom)
+**Inspired by**: Nickki Thompson, Something Sweet Something Savoury, https://somethingsweetsomethingsavoury.com/air-fryer-roast-potatoes/ (first published 2022-09-08; updated 2024-09-28; fetched 2026-12-15). British — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 20–25 min · **Rest**: not stated
 
 **Ingredients**
-- 600 g potatoes, cut into 3 cm chunks; 2 tbsp neutral oil; 1 tsp Sichuan pepper, freshly ground; ½ tsp five-spice; 1 tsp fine salt; *sauce:* 1 tbsp light soy sauce; 1 tbsp chilli oil; 1 tsp caster sugar; 1 tsp sesame oil; 2 garlic cloves minced; spring onion and sesame seeds to finish
+- 900 g / about 8–9 large floury potatoes, peeled and cut into quarters
+- 2 tbsp olive, sunflower or vegetable oil
+- ½ tsp crunchy sea flakes
+- ½ tsp freshly ground black pepper
+- ¼ tsp onion salt, optional
+- ¼ tsp garlic granules
+- ½ tsp dried rosemary, optional
 
 **Method**
-1. Toss potatoes with oil, Sichuan pepper, five-spice and salt. Insert MEATER probe. Air fry at **200 °C for 22–25 min**, shaking once.
-2. **Pull at 90–95 °C (194–203 °F).** Toss in sauce; scatter spring onion and sesame seeds. Final serving: **90–95 °C / 194–203 °F** (crispy, Sichuan-spiced, numbing-hot).
+1. Preheat the air fryer at **190 °C / 375 °F for 3–5 minutes**. Optionally parboil the potatoes 5–8 minutes, drain, steam-dry 5 minutes and shake.
+2. Toss the potatoes with oil and the seasonings. An optional 1 tbsp flour or semolina gives extra crunch.
+3. Cook **20–25 minutes** in a 4.3-litre fryer, shaking or turning 2–3 times, until golden, crisp and a skewer pierces easily.
+4. Insert the MEATER probe into the thickest piece. **Pull temperature: not stated by source**; the source uses the skewer test.
+5. Final serving temperature: **not stated by source**. Serve hot; reheat at 180 °C / 356 °F for 4–5 minutes.
 
 ---
 
-### 4. Air-Fried Herb Potatoes (inspired by Deborah Madison)
-**Inspired by**: Deborah Madison, *Vegetable Literacy* (Ten Speed Press, 2013); herb-roasted potato adapted for air fryer.
-**Serves**: 4 · **Prep**: 5 min · **Cook**: 22–25 min · **Rest**: 3 min
+### 4. Air Fryer Potatoes (Yumna Jawad, Feel Good Foodie, United States)
+**Inspired by**: Yumna Jawad, Feel Good Foodie, https://feelgoodfoodie.net/recipe/air-fryer-potatoes/ (updated 2026-03-30; first published 2024-01-20; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 20–25 min · **Rest**: not stated
 
 **Ingredients**
-- 600 g Yukon Gold or fingerling potatoes, halved or quartered; 2 tbsp olive oil; 1 tsp flaked sea salt; 1 tbsp fresh rosemary, chopped; 1 tbsp fresh thyme; 3 garlic cloves, minced; black pepper; lemon juice to finish; flat-leaf parsley
+- 1½ lb Yukon gold potatoes, quartered into 1–2-inch cubes or wedges, skin on
+- 1 tbsp olive oil
+- 1 tsp paprika
+- ½ tsp garlic powder
+- ½ tsp salt, plus more to taste
+- ¼ tsp black pepper
+- Cooking spray
 
 **Method**
-1. Toss potatoes with oil, salt, rosemary, thyme, garlic and pepper. Insert MEATER probe. Air fry at **200 °C for 22–25 min**, shaking once.
-2. **Pull at 90–95 °C (194–203 °F).** Squeeze lemon; scatter parsley. Final serving: **90–95 °C / 194–203 °F** (crispy, herb-fragrant, golden American).
+1. Preheat the air fryer to **380 °F / 193 °C**. Toss the potatoes with oil and seasonings.
+2. Put in a single layer, in two batches if needed. Air fry **20–25 minutes total**, shaking the basket halfway, until crisp with golden-brown edges. The card lists 23 minutes cook time.
+3. Insert the MEATER probe into the thickest cube. **Pull temperature: not stated by source**; the source judges by crisp golden edges.
+4. Reheat leftovers at 380 °F / 193 °C for 4–6 minutes. Final serving temperature: **not stated by source**.
 
 ---
 
-## Tree position
+### 5. Air Fryer Potato Wedges (Erin Clarke, Well Plated, United States)
+**Inspired by**: Erin Clarke, Well Plated, https://www.wellplated.com/air-fryer-potato-wedges/ (first published 2023-03-02; updated 2026-05-12; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4, about 36 wedges · **Prep**: 15 min · **Cook**: 25 min · **Rest**: not stated
 
-| Field | Value |
-|-------|-------|
-| Category | `vegetables` |
-| Cut type folder | `root_vegetables/` |
-| Cut slug | `roasted_potatoes` |
-| Method slug | `air_fryer` |
-| File | `roasted_potatoes-air_fryer.md` |
-| Full path | `docs/recipe_research/vegetables/root_vegetables/roasted_potatoes-air_fryer.md` |
+**Ingredients**
+- 3 small russet potatoes, about 1½ lb
+- 2 tbsp extra-virgin olive oil
+- 1 tsp kosher salt, plus a few pinches
+- ½ tsp garlic powder, optional
+- 1 tsp chili powder, optional
+
+**Method**
+1. Leave the peels on; cut the potatoes into quarters, then into ½-inch wedges, about 12 per potato. Rinse in cool water until the water runs clear.
+2. Cover with very hot tap water and soak **10 minutes**. Pat very dry, then toss with oil and seasonings.
+3. Preheat the air fryer to **350 °F / 177 °C**. Add all the wedges; slight overlap is fine. Cook **10 minutes**, toss, then **5 minutes more** at 350 °F.
+4. Toss, raise to **400 °F / 204 °C** and cook **about 15 minutes more**, tossing every 5 minutes, until crisp.
+5. Insert the MEATER probe into the thickest wedge. **Pull temperature: not stated by source**; the source judges by crispness.
+6. Salt and serve hot. Final serving temperature: **not stated by source**.
+
+---
+
+## Collection status
+
+Five fetched UK and US air-fryer recipes replace the four earlier cookbook adaptations. All five are Group B. None publishes a core temperature; all judge by crispness or a skewer. No consensus table is drawn.

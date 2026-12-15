@@ -10,7 +10,7 @@ cut_type: Root Vegetables
 # Roasted Sweet Potato × Oven Bake — Recipe Temperature Research
 
 ## Cut profile
-Whole baked sweet potato (*Ipomoea batatas*) in the conventional oven at 190–200 °C achieves a deeply caramelised, slightly wrinkled skin and a soft, jammy interior in 50–70 minutes depending on size. The low-and-slow heat allows the amylase enzymes in the sweet potato to convert starches to sugars, producing an intensely sweet result (particularly with Japanese *satsuma-imo* varieties). Pull temperature: 96–98 °C (205–208 °F) at the thickest centre. MEATER probe along long axis into the geometric centre.
+Oven-baking a whole sweet potato at 190–200 °C gives a wrinkled, caramelised skin and a soft, jammy centre in 50–70 minutes, depending on size. The gentle heat lets the enzymes convert starch to sugar, so Japanese and Korean varieties taste especially sweet. The fetched recipes judge doneness by a fork sliding in and by a wrinkled skin; the cut's probe target is 90–100 °C at the thickest centre, with the probe along the long axis.
 
 ## Styckesprofil
 

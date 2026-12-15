@@ -19,8 +19,8 @@ doneness:
   max_f: 212
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2658
+cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 5
 rest_time_max: 10
@@ -41,13 +41,14 @@ Rödbetan säljs i svensk butik hela året, med svensk skörd från sensommaren,
 - [Oven Roast](./roasted_beets-oven_roast.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2658
+
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 1 finished leaf 96 + 4 leaf recipes 96 + 3 leaf groups 80 + 1 leaf description × 2 languages 64 + 2 leaf preferred-temperature languages 64 + cut preferred temperatures 64 + safe temperature 32) = **2658**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Cut profile lacks anatomy — expand the cut profile with anatomical details: where on the animal, which muscle/structure, why it matters for cooking
-3. Method file `roasted_beets-oven_roast.md` copies parent cut profile — rewrite `roasted_beets-oven_roast.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-4. Missing Culinary Group A tradition(s) — add Culinary Group A source recipes to method leaf files — each tradition needs at least one recipe across the method files
+1. Group A is missing. Add an Asian roasted-beet recipe.
+2. There is only one leaf (oven roast) and it has no temperature consensus table.
+3. The leaf's English profile was rewritten from the cut's to the method's.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
