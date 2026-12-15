@@ -91,7 +91,7 @@ Nötstek är samlingsnamnet i svensk butik för en stek ur baklåret — oftast 
 
 ## Improvement potential
 
-**2207** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+**2207** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 288 leaves (three, all at the gate), 384 records (twelve), 96 culinary groups

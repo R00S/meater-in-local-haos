@@ -230,7 +230,7 @@ poultry) with threshold 4:
 `3350 − 1576 = 1774`. **No leaf is claimed as finished:** all four new leaves are collection-complete
 but cannot open a consensus table, because not one of their sixteen sources states an internal
 temperature, and `RECIPE_ANALYSIS_TOR.md` forbids opening it on fewer than three numeric sources. The
-same reason keeps the 32-per-leaf behaviour and preferred-temperature rows unearned. The reading is a
+same reason keeps the 32-per-leaf behaviour and preferred-temperature rows unearned. The improvement potential is a
 diagnostic, not a target: it now names a cut whose recipes are collected and whose numbers are not.
 
 ### Improvement priorities

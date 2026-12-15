@@ -48,7 +48,7 @@ Oxlägg är läggen från frambenet — i svensk styckning framlägget, alltså 
 - [Pressure Cooker](./beef_shank-pressure_cooker.md)
 ## Improvement potential
 
-**1855** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+**1855** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 288 leaves (three at the gate), 416 records (thirteen), 288 culinary groups (nine

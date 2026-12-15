@@ -98,7 +98,7 @@ Buffelstek är en hel muskel från bog, bringa eller bakdel av vattenbuffel, oft
 
 ## Improvement potential
 
-**Reading: 2111.** The rows it counts: 128 cut file, 288 three finished leaves (braise, oven_roast, smoker), 352 records tiered inside each leaf (3, 5, 3), 96 culinary groups counted per leaf (Group B in each, one group per leaf), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from the 52–57 °C premium window to the 91–99 °C fork-tender finish), and 288 leaf certificate rows (all three rows in all three leaves).
+**Improvement potential: 2111.** The rows it counts: 128 cut file, 288 three finished leaves (braise, oven_roast, smoker), 352 records tiered inside each leaf (3, 5, 3), 96 culinary groups counted per leaf (Group B in each, one group per leaf), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from the 52–57 °C premium window to the 91–99 °C fork-tender finish), and 288 leaf certificate rows (all three rows in all three leaves).
 
 This pass added two fetched oven-roast records, Reverent Acres in British Columbia and a British
 home cook's Hampshire-reared topside, which takes that leaf from three records to five and **clears

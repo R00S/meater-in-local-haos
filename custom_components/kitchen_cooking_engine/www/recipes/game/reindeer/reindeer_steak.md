@@ -73,7 +73,7 @@ Renbiff är en skiva av renfilén eller av sadelryggen, de två snitt som lämpa
 
 ## Improvement potential
 
-**2399** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
+**2399** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 192 leaves (grill and pan sear, 96 each), 256 records (four in each leaf at 32 each), 96 culinary groups (two in the grill leaf — Group B and Group D — and one in the pan sear leaf), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from the 54 °C pull to the drying point above 65 °C), and 192 leaf certificate rows (96 for each leaf).
 

@@ -70,7 +70,7 @@ Kaninsadel är ryggens sektion med de möraste och magraste musklerna, och den r
 
 ## Improvement potential
 
-**2431** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
+**2431** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 192 leaves (oven roast and pan sear, 96 each), 256 records (four in each leaf at 32 each), 64 culinary groups (one per leaf — every record on both leaves is Group B), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from a 190–200 °C oven to the 63–71 °C pull band), and 192 leaf certificate rows (96 for each leaf).
 

@@ -190,7 +190,7 @@ statement of the Danish wording and never as a recipe source.
 
 1086
 
-**Reading set 2026-12-06:** 1 270 → **1 086**. Three scored changes in `pheasant_whole-poach.md`, which
+**Improvement potential set 2026-12-06:** 1 270 → **1 086**. Three scored changes in `pheasant_whole-poach.md`, which
 took the French *faisan au pot* and the Hungarian *fácánleves*: two human-created recipes at 32 each, one
 new culinary group (Group D, 32), and the leaf moving from a stub (8) to a finished leaf (96) — 184 points
 in all. `smoker` stayed at five recipes and two groups, so its swap of a duplicate American source for a

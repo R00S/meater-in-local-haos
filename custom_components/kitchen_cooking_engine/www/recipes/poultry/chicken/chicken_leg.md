@@ -61,7 +61,7 @@ Kycklingklubban är hela benet — låret kring lårbenet och den smalare underd
 ## Improvement potential
 
 **2166** — the base for this category is 3350.
-The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
+The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 288 leaves (three at the gate), 416 records
 (thirteen), 64 culinary groups, 96 method descriptions, 96 numeric temperature sections, 64 cut temperatures,
@@ -79,7 +79,7 @@ The 30 °C spread of air-fryer heat is the useful finding: the same leg needs 18
 1. Group C and D absent — a Moroccan, Nigerian or Lebanese drumstick record and a Polish or Swedish one. The
    cut file has named both gaps for three passes.
 2. `chicken_leg-oven_roast.md` group labels — the four records carry no `Culinary Group` label in the text
-   read, so they score zero groups; the cut file's own note claims A, B and D.
+   read, so they earn zero groups; the cut file's own note claims A, B and D.
 3. `well_done_unsupported` — the cut recommends 79 °C for dark meat, and only one of the nine records supports
    a figure above 175 °F.
 

@@ -53,7 +53,7 @@ Palsternackan är en rotfrukt som i Sverige är som bäst under hösten och vint
 
 2226
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 2 finished leaves 192 + 10 leaf recipes 208 [6 records: 112; 4 records: 96] + 4 leaf groups 112 + 2 leaf descriptions × 2 languages 128 + 4 leaf preferred-temperature languages 128 + 2 leaf behaviour descriptions 64 + cut preferred temperatures 64 + safe temperature 32) = **2226**.
+Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 2 finished leaves 192 + 10 leaf recipes 208 [6 records: 112; 4 records: 96] + 4 leaf groups 112 + 2 leaf descriptions × 2 languages 128 + 4 leaf preferred-temperature languages 128 + 2 leaf behaviour descriptions 64 + cut preferred temperatures 64 + safe temperature 32) = **2226**.
 
 ### Improvement priorities
 

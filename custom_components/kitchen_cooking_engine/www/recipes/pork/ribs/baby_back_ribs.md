@@ -56,7 +56,7 @@ Kamben sitter högst upp på revbenen, vid kotlettraden, och är de minsta och m
 
 1375
 
-Rated 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 4 finished leaves 384 + 20 leaf recipes 640 + 7 leaf groups 224 + 4 leaf descriptions × 2 languages 256 + 4 leaf preferred-temperature discussions 128 + 4 leaf behaviour descriptions 128 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1375**.
+Improvement potential measured 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 4 finished leaves 384 + 20 leaf recipes 640 + 7 leaf groups 224 + 4 leaf descriptions × 2 languages 256 + 4 leaf preferred-temperature discussions 128 + 4 leaf behaviour descriptions 128 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1375**.
 
 ### Improvement priorities
 

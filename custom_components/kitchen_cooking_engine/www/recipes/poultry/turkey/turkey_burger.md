@@ -53,7 +53,7 @@ Kalkonburgare görs med fördel på grovmalt kalkonlår, som har mer fett och bi
 
 1766
 
-Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + 3 finished leaves 288 + 13 leaf recipes 400 [air fryer 5: 144; grill 4: 128; pan fry 4: 128] + 7 leaf groups 224 + 3 leaf descriptions × 2 languages 192 + 2 leaf temperature discussions 64 + 3 leaf behaviour descriptions 96 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1766**.
+Improvement potential measured 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + 3 finished leaves 288 + 13 leaf recipes 400 [air fryer 5: 144; grill 4: 128; pan fry 4: 128] + 7 leaf groups 224 + 3 leaf descriptions × 2 languages 192 + 2 leaf temperature discussions 64 + 3 leaf behaviour descriptions 96 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1766**.
 
 ### Improvement priorities
 

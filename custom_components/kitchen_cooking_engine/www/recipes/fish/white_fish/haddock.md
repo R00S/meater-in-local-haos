@@ -63,7 +63,7 @@ Kolja (*Melanogrammus aeglefinus*) är en mager torskfisk från Nordatlanten, n�
 
 ## Improvement potential
 
-**2222** — the base for this category is 3350. The reading falls as the file gains data, so a lower number means less
+**2222** — the base for this category is 3350. The improvement potential falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 288 leaves (three at the gate, the smoker leaf empty), 416 records (thirteen), 32

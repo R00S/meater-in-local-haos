@@ -75,7 +75,7 @@ Both declared methods have a leaf, both meet the 4–6-source gate and both now 
 
 ## Improvement potential
 
-**2079** under the current system (base 3455). The reading counts: the cut-file row (128); two finished leaves (2 × 96); the leaf recipe rows and their group bonuses (grill 5 × 32 + A,B,C,D = 288; pan sear 5 × 32 + A,B,C,D = 288); cut preferred temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
+**2079** under the current system (base 3455). The improvement potential counts: the cut-file row (128); two finished leaves (2 × 96); the leaf recipe rows and their group bonuses (grill 5 × 32 + A,B,C,D = 288; pan sear 5 × 32 + A,B,C,D = 288); cut preferred temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
 
 ### Improvement priorities
 

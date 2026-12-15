@@ -66,9 +66,9 @@ Fläskkotlett är ett tvärsnitt genom kotlettraden, grisens rygg mellan bog och
 
 ## Improvement potential
 
-**Rating: 863** (base 3455, meat). Deducted: 128 cut file; 6 finished leaves × 96 = 576; 24 leaf recipes × 32 = 768; 8 culinary-group placements × 32 = 256; preferred temperatures 64; safe temperature 32; behaviour description EN + SV 192; leaf certificates 6 × 96 = 576. Cut file carries no recipes of its own. Total deducted 2592.
+**Improvement potential: 863** (base 3455, meat). Deducted: 128 cut file; 6 finished leaves × 96 = 576; 24 leaf recipes × 32 = 768; 8 culinary-group placements × 32 = 256; preferred temperatures 64; safe temperature 32; behaviour description EN + SV 192; leaf certificates 6 × 96 = 576. Cut file carries no recipes of its own. Total deducted 2592.
 
-The reading counted: cut file reduction, six finished leaves (air_fryer, grill, oven_roast, pan_fry, pan_sear, smoker), their 24 recipe records and 8 group placements (air_fryer B; grill A/B; oven_roast B; pan_fry A/B; pan_sear B; smoker B), cut-level preferred and safe temperatures, cut behaviour rows in English and Swedish, and one 96 certificate for each finished leaf.
+The improvement potential counted: cut file reduction, six finished leaves (air_fryer, grill, oven_roast, pan_fry, pan_sear, smoker), their 24 recipe records and 8 group placements (air_fryer B; grill A/B; oven_roast B; pan_fry A/B; pan_sear B; smoker B), cut-level preferred and safe temperatures, cut behaviour rows in English and Swedish, and one 96 certificate for each finished leaf.
 
 ### Improvement priorities
 

@@ -95,7 +95,7 @@ Buffelburgare mals av vattenbuffel — carabeef — och är ett magert, mörkt o
 
 ## Improvement potential
 
-**Reading: 1695.** The rows it counts: 128 cut file, 384 four finished leaves (air_fryer, grill, pan_fry, smoker), 448 records tiered inside each leaf (4, 4, 4, 2), 224 culinary groups counted per leaf (air_fryer B; grill B+C+D; pan_fry B+D; smoker B), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from the corpus's 63–65 °C preference to the 71 °C ground-meat rule), and 384 leaf certificate rows (all three rows in all four leaves).
+**Improvement potential: 1695.** The rows it counts: 128 cut file, 384 four finished leaves (air_fryer, grill, pan_fry, smoker), 448 records tiered inside each leaf (4, 4, 4, 2), 224 culinary groups counted per leaf (air_fryer B; grill B+C+D; pan_fry B+D; smoker B), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from the corpus's 63–65 °C preference to the 71 °C ground-meat rule), and 384 leaf certificate rows (all three rows in all four leaves).
 
 This pass added one fetched record to the pan-fry leaf — Eric Ripert's *Avec Eric* buffalo burger,
 cooked on Goat Island in the Northern Territory from ground water buffalo — which takes that leaf

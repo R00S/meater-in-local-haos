@@ -61,7 +61,7 @@ Fläsklever är en stor, mörkt rödbrun lever som oftast säljs färdigskuren i
 
 ## Improvement potential
 
-Rated **1407** on 2026-12-15 under the current potential scale. The cut has four finished method leaves — pan fry, pan sear, braise and oven bake — with **16 fetched source records** across **11 culinary-group placements** (pan fry A/B/C/D, pan sear B/C, braise A/B/D, oven bake B/D). All four leaves meet the four-record floor. The gaps are the missing Group A on pan sear/braise/oven bake, Group C on braise, and the absence of numeric internal temperatures in the pan fry, pan sear and braise records (the oven-bake pâté records do give core temperatures). `cooking_methods_researched` remains 0 because grill and stir-fry variants have not been surveyed as separate leaves.
+Improvement potential measured **1407** on 2026-12-15 under the current potential scale. The cut has four finished method leaves — pan fry, pan sear, braise and oven bake — with **16 fetched source records** across **11 culinary-group placements** (pan fry A/B/C/D, pan sear B/C, braise A/B/D, oven bake B/D). All four leaves meet the four-record floor. The gaps are the missing Group A on pan sear/braise/oven bake, Group C on braise, and the absence of numeric internal temperatures in the pan fry, pan sear and braise records (the oven-bake pâté records do give core temperatures). `cooking_methods_researched` remains 0 because grill and stir-fry variants have not been surveyed as separate leaves.
 
 ### Improvement priorities
 

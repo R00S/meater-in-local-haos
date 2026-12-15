@@ -124,7 +124,7 @@ Kängurubiff skärs av rygg och bakdel och är projektets magraste röda kött: 
 
 ## Improvement potential
 
-**1983** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+**1983** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 288 leaves (grill, pan sear and sous vide all finished at 96 each), 480 records (5, 4 and

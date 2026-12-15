@@ -59,7 +59,7 @@ Majskolv är i svensk handel nästan alltid sötmajs, importerad större delen a
 
 1114
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 5 finished leaves 312 [2×96 + 2×48 + 1×24] + 22 leaf recipes 496 [one leaf of 6: 112; four leaves of 4: 96 each] + 10 leaf groups 304 + 5 leaf descriptions × 2 languages 320 + 9 leaf preferred-temperature languages 288 + 7 leaf behaviour languages 224 + cut preferred temperatures 64 + safe temperature 32) = **1114**.
+Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 5 finished leaves 312 [2×96 + 2×48 + 1×24] + 22 leaf recipes 496 [one leaf of 6: 112; four leaves of 4: 96 each] + 10 leaf groups 304 + 5 leaf descriptions × 2 languages 320 + 9 leaf preferred-temperature languages 288 + 7 leaf behaviour languages 224 + cut preferred temperatures 64 + safe temperature 32) = **1114**.
 
 ### Improvement priorities
 

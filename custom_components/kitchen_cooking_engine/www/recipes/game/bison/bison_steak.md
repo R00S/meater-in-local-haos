@@ -110,7 +110,7 @@ Bisonbiff skärs av ryggfilén, entrecôten eller strip loin och är strukturell
 
 ## Improvement potential
 
-**Reading: 1471.** The rows it counts: 128 cut file, 384 four finished leaves (charcoal_grill, grill, pan_sear, sous_vide), 672 records tiered inside each leaf at the eight-record threshold (charcoal 4, grill 5, pan_sear 8, sous_vide 4), 224 culinary groups counted per leaf (charcoal B+D, grill B+A+C, pan_sear B, sous_vide B), 64 cut temperatures, 32 safe temperature, 96 cut behaviour, and 384 leaf certificate rows (method description, method temperatures and behaviour in all four leaves). No recipe is recorded in the cut file itself, so no cut-level recipe or group reduction is taken.
+**Improvement potential: 1471.** The rows it counts: 128 cut file, 384 four finished leaves (charcoal_grill, grill, pan_sear, sous_vide), 672 records tiered inside each leaf at the eight-record threshold (charcoal 4, grill 5, pan_sear 8, sous_vide 4), 224 culinary groups counted per leaf (charcoal B+D, grill B+A+C, pan_sear B, sous_vide B), 64 cut temperatures, 32 safe temperature, 96 cut behaviour, and 384 leaf certificate rows (method description, method temperatures and behaviour in all four leaves). No recipe is recorded in the cut file itself, so no cut-level recipe or group reduction is taken.
 
 This pass added three fetched US pan-sear records (Souffle Bombay, Miller Bison Meat, Highlands
 Ranch Foodie) to the pan-sear leaf, which now holds eight records and five verifiable ones. Its

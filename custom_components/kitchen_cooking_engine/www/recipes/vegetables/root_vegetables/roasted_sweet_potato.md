@@ -55,7 +55,7 @@ Sötpotatisen är inte släkt med potatisen utan en vindeväxt från varmare lä
 
 1914
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 3 finished leaves 240 [2×96 + 1×48] + 13 leaf recipes 296 [5 records: 104; two leaves of 4: 96 each] + 7 leaf groups 192 + 3 leaf descriptions × 2 languages 192 + 5 leaf preferred-temperature languages 160 + 2 leaf behaviour descriptions 64 + cut preferred temperatures 64 + safe temperature 32) = **1914**.
+Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 3 finished leaves 240 [2×96 + 1×48] + 13 leaf recipes 296 [5 records: 104; two leaves of 4: 96 each] + 7 leaf groups 192 + 3 leaf descriptions × 2 languages 192 + 5 leaf preferred-temperature languages 160 + 2 leaf behaviour descriptions 64 + cut preferred temperatures 64 + safe temperature 32) = **1914**.
 
 ### Improvement priorities
 

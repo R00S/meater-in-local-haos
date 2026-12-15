@@ -75,7 +75,7 @@ Ytterfilé är den benfria kotlettraden — lammets motsvarighet till ryggbiffen
 
 ## Improvement potential
 
-**2655** under the current system (base 3455). The reading counts: the cut-file row (128); one finished leaf (96); the leaf recipe rows and its group bonus (oven roast 4 × 32 + B,D = 192); cut temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the one leaf certificate row (96).
+**2655** under the current system (base 3455). The improvement potential counts: the cut-file row (128); one finished leaf (96); the leaf recipe rows and its group bonus (oven roast 4 × 32 + B,D = 192); cut temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the one leaf certificate row (96).
 
 ### Improvement priorities
 

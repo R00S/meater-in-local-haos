@@ -62,7 +62,7 @@ Tonfiskbiff skärs tvärs igenom de stora musklerna hos en pelagisk fisk — oft
 - [Pan Sear](./tuna_steak-pan_sear.md) — six records: five book sources (28–57 °C) plus fetched Grillfürst (48/54/60 °C).
 ## Improvement potential
 
-**2102** — the base for this category is 3350. The reading falls as the file gains data, so a lower number means less
+**2102** — the base for this category is 3350. The improvement potential falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 192 leaves (two finished), 352 records (eight in the grill leaf, six in the

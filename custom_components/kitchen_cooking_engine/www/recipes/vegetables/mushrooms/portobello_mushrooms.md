@@ -57,7 +57,7 @@ Portobellosvampen är den mogna formen av samma art som champinjonen — *Agaric
 
 1538
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 + 18 leaf recipes 400 [6: 112; three of 4: 96 each] + 7 leaf groups 224 + 4 leaf descriptions × 2 languages 256 + 6 leaf preferred-temperature languages 192 + 1 leaf behaviour description × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1538**.
+Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 + 18 leaf recipes 400 [6: 112; three of 4: 96 each] + 7 leaf groups 224 + 4 leaf descriptions × 2 languages 256 + 6 leaf preferred-temperature languages 192 + 1 leaf behaviour description × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1538**.
 
 ### Improvement priorities
 

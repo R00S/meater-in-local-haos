@@ -62,7 +62,7 @@ Rödspätta (*Pleuronectes platessa*) är en plattfisk och en av de mest köpta 
 ## Improvement potential
 
 **1678** — the base for this category is 3350.
-The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
+The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 392 leaves, 576 records (eighteen), 192 culinary groups,
 160 method descriptions, 128 numeric temperature sections, 64 cut temperatures, 32 safe temperature,

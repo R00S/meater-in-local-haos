@@ -55,7 +55,7 @@ Butternutpumpan är den päronformade vinterpumpan med slätt, beige skal och dj
 
 1986
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 3 finished leaves 240 [2×96 + 1×48] + 12 leaf recipes 288 + 8 leaf groups 224 + 3 leaf descriptions × 2 languages 192 + 4 leaf preferred-temperature languages 128 + cut preferred temperatures 64 + safe temperature 32) = **1986**.
+Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 3 finished leaves 240 [2×96 + 1×48] + 12 leaf recipes 288 + 8 leaf groups 224 + 3 leaf descriptions × 2 languages 192 + 4 leaf preferred-temperature languages 128 + cut preferred temperatures 64 + safe temperature 32) = **1986**.
 
 ### Improvement priorities
 

@@ -57,7 +57,7 @@ Zucchini — även kallad squash — är den unga frukten av *Cucurbita pepo* oc
 
 1682
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 [2×96 + 2×48] + 16 leaf recipes 384 + 8 leaf groups 256 + 4 leaf descriptions × 2 languages 256 + 6 leaf preferred-temperature languages 192 + cut preferred temperatures 64 + safe temperature 32) = **1682**.
+Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 [2×96 + 2×48] + 16 leaf recipes 384 + 8 leaf groups 256 + 4 leaf descriptions × 2 languages 256 + 6 leaf preferred-temperature languages 192 + cut preferred temperatures 64 + safe temperature 32) = **1682**.
 
 ### Improvement priorities
 

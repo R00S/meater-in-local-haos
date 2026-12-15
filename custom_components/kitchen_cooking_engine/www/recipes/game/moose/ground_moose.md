@@ -118,7 +118,7 @@ corpus for this cut measures temperatures only in the North American burger and 
 
 ## Improvement potential
 
-**1695** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+**1695** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 384 leaves (all four finished at 96 each), 512 records (four per leaf at 32 each), 160
@@ -148,7 +148,7 @@ ground-meat figure), and 384 leaf certificate rows (96 for each leaf).
    Group A or C source may simply not exist in a citable form. Record searched-negatives if so.
    **Re-run 2026-12-14:** "moose mince meatballs", "Elch Hackbällchen" and "moose mince cast iron"
    returned no fetchable moose-mince record that is not already on one of the four leaves. This cut
-   is therefore left with its four finished leaves and its reading, and no new record was added —
+   is therefore left with its four finished leaves and its improvement potential, and no new record was added —
    a searched-negative is the result, not a reason to pad the leaves.
 2. Distinct-tradition rows: pan_fry needs one non-Nordic source (a German or
    Canadian cast-iron färsbiff), grill needs a non-Canadian burger record, simmer needs one

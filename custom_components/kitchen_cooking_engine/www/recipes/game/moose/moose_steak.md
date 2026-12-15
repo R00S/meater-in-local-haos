@@ -211,10 +211,10 @@ so no Chinese row is written — a name was not guessed to fill it.
 1455
 
 *Former assessment under the 0–20 system (not comparable with the number above): none recorded for
-this cut; the 2735 standing before this pass was a new-system reading taken from a file with two
+this cut; the 2735 standing before this pass was a new-system improvement potential taken from a file with two
 unfinished leaves.*
 
-**Reading set 2026-12-06 (unchanged):** **1 455.** The sous-vide leaf exchanged two same-tradition
+**Improvement potential set 2026-12-06 (unchanged):** **1 455.** The sous-vide leaf exchanged two same-tradition
 comparators for a French and a Swiss one and kept five recipes, two culinary groups and the same rows, so
 no row moved. This pass' worth was the gate breach it fixed, not the number.
 

@@ -60,7 +60,7 @@ Lake (*Lota lota*) är den enda sötvattensmedlemmen i torskfamiljen och finns i
 ## Improvement potential
 
 **2398** — the base for this category is 3350.
-The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
+The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 120 leaves (oven_bake 96, pan_fry and braise 8 each below the gate,
 smoker a searched negative at 8), 320 records (ten), 160 culinary groups (D in three leaves, B with D in

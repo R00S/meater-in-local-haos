@@ -1,5 +1,9 @@
 # Agent notes
 
+## Improvement potential wording
+
+Call the number **improvement potential**. Never call it a rating, a score or a reading. It measures missing evidence. It is not a target.
+
 ## The owner's Home Assistant is reachable
 
 `https://hemmapaj.svenskamuskler.com` is the owner's supervised Home Assistant (2026.12.x). It is

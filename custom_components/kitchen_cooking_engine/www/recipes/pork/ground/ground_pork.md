@@ -60,9 +60,9 @@ Fläskfärs görs av bog, bringa eller trimmning från grisen och säljs i svens
 
 ## Improvement potential
 
-**Rating: 1503** (base 3455, meat). Deducted: 128 cut file; 4 finished leaves × 96 = 384; 16 leaf recipes × 32 = 512; 8 culinary-group placements × 32 = 256; preferred temperatures 64; safe temperature 32; behaviour description EN + SV 192; leaf certificates 4 × 96 = 384. Cut file carries no recipes of its own. Total deducted 1952.
+**Improvement potential: 1503** (base 3455, meat). Deducted: 128 cut file; 4 finished leaves × 96 = 384; 16 leaf recipes × 32 = 512; 8 culinary-group placements × 32 = 256; preferred temperatures 64; safe temperature 32; behaviour description EN + SV 192; leaf certificates 4 × 96 = 384. Cut file carries no recipes of its own. Total deducted 1952.
 
-The reading counted: cut file reduction, four finished leaves (braise, pan_fry, grill, steam), their 16 recipe records and 8 group placements (braise A/B/D, pan_fry B/D, grill A/D, steam A), cut-level preferred and safe temperatures, cut behaviour rows in English and Swedish, and one 96 certificate for each finished leaf (method description, method-specific temperatures, behaviour reasoning).
+The improvement potential counted: cut file reduction, four finished leaves (braise, pan_fry, grill, steam), their 16 recipe records and 8 group placements (braise A/B/D, pan_fry B/D, grill A/D, steam A), cut-level preferred and safe temperatures, cut behaviour rows in English and Swedish, and one 96 certificate for each finished leaf (method description, method-specific temperatures, behaviour reasoning).
 
 ### Improvement priorities
 

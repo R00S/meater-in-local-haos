@@ -60,7 +60,7 @@ Kycklingfilé med ben — det halverade bröstet med bröstben, revben och skinn
 ## Improvement potential
 
 **2286** — the base for this category is 3350.
-The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
+The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 200 leaves (air fryer and grill at the gate, oven
 roast at two records), 320 records (ten), 128 culinary groups, 96 method descriptions, 96 numeric temperature

@@ -59,7 +59,7 @@ Blomkål är samma art som vitkålen men odlad för sina täta, vita blomknoppar
 
 1258
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 5 finished leaves 312 [2×96 + 2×48 + 24] + 22 leaf recipes 496 [6: 112; four of 4: 96 each] + 12 leaf groups 352 + 5 leaf descriptions × 2 languages 320 + 8 leaf preferred-temperature languages 256 + 1 leaf behaviour description × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32) = **1258**.
+Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 5 finished leaves 312 [2×96 + 2×48 + 24] + 22 leaf recipes 496 [6: 112; four of 4: 96 each] + 12 leaf groups 352 + 5 leaf descriptions × 2 languages 320 + 8 leaf preferred-temperature languages 256 + 1 leaf behaviour description × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32) = **1258**.
 
 ### Improvement priorities
 

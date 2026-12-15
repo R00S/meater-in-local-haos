@@ -56,7 +56,7 @@ Paprika är i svensk handel den stora, milda och söta arten av spanskpeppar, s�
 
 1450
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 + 19 leaf recipes 408 [6: 112; 5: 104; two of 4: 96 each] + 8 leaf groups 240 + 4 leaf descriptions × 2 languages 256 + 8 leaf preferred-temperature languages 256 + 1 leaf behaviour description × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1450**.
+Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 + 19 leaf recipes 408 [6: 112; 5: 104; two of 4: 96 each] + 8 leaf groups 240 + 4 leaf descriptions × 2 languages 256 + 8 leaf preferred-temperature languages 256 + 1 leaf behaviour description × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1450**.
 
 ### Improvement priorities
 

@@ -52,7 +52,7 @@ Räkor är världens mest ätna skaldjur, och i svensk fiskdisk dominerar den ka
 - [Pan Fry](./shrimp-pan_fry.md) — seven records: five book sources whose pull is 60–62 °C, plus a fetched Swedish chilli-garlic-oil recipe (ICA) and a Thai-spiced wok recipe (Köket); both publish a time, not a reading.
 ## Improvement potential
 
-**2630** — the base for this category is 3350. The reading falls as the file gains data, so a lower number means less
+**2630** — the base for this category is 3350. The improvement potential falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 96 one finished leaf, 176 records (seven, tiered at the four-record threshold),

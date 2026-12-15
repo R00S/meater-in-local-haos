@@ -73,7 +73,7 @@ Hjortfilén är ryggens möraste del och består av två delar: ytterfilén (*lo
 
 ## Improvement potential
 
-**2367** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
+**2367** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 192 leaves (pan sear and oven roast, 96 each), 256 records (four in each leaf at 32 each), 128 culinary groups (one in the pan sear leaf, three in the oven roast leaf — A, B and D), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from a 49 °C rare to the 60 °C drying line), and 192 leaf certificate rows (96 for each leaf).
 

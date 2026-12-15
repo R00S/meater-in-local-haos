@@ -88,7 +88,7 @@ En laxbiff är ett tvärsnitt genom hela fisken, vinkelrätt mot ryggraden: rygg
 
 ## Improvement potential
 
-**2102** — the base for this category is 3350. The reading falls as the file gains data, so a lower number means less
+**2102** — the base for this category is 3350. The improvement potential falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 288 leaves (three, all at the gate), 416 records (thirteen), 96 culinary groups
