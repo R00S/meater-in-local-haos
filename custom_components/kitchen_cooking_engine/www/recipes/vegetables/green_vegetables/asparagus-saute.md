@@ -10,7 +10,7 @@ cut_type: Green Vegetables
 # Asparagus × Saute — Recipe Temperature Research
 
 ## Cut profile
-Asparagus (*Asparagus officinalis*) sautéed in a hot pan is the fastest preparation: 4–6 minutes over medium-high to high heat, producing tender-crisp spears with a lightly browned stem and vivid green colour. The pan must be large enough to hold all spears in a single layer, and the oil or butter must be hot before the asparagus goes in — otherwise the spears will steam rather than sauté. Pull temperature: 78–83 °C (172–181 °F) for tender-crisp asparagus, still with some bite. MEATER probe inserted along the long axis of the thickest spear.
+Pan-sautéing asparagus is the fastest way to cook the spears: 4–6 minutes over medium-high to high heat in a wide pan. The spears must lie in a single layer and the fat must be hot before they go in, or they release water and steam. The stalk browns lightly while the tip stays vivid green. The sources judge by colour and a tender-crisp bite; the cut's probe target is 78–83 °C, with the probe inserted lengthwise into the thickest spear.
 
 ## Styckesprofil
 

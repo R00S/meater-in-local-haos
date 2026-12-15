@@ -30,8 +30,8 @@ doneness:
   max_f: 212
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 1578
+cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
 rest_time_max: 1
@@ -55,13 +55,14 @@ Haricots verts är den späda, gröna brytbönan som i svensk butik säljs färs
 - [Steam](./green_beans-steam.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+1578
+
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 312 [2×96 + 2×48] + 16 leaf recipes 384 + 9 leaf groups 272 + 4 leaf descriptions × 2 languages 256 + 5 leaf preferred-temperature languages 160 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1578**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Cut profile lacks anatomy — expand the cut profile with anatomical details: where on the animal, which muscle/structure, why it matters for cooking
-3. Method file `green_beans-boil.md` copies parent cut profile — rewrite `green_beans-boil.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-4. Missing Culinary Group D tradition(s) — add Culinary Group D source recipes to method leaf files — each tradition needs at least one recipe across the method files
+1. Group D is missing. Add a Nordic green-bean recipe to one leaf.
+2. No leaf has a temperature consensus table.
+3. The boil leaf's English profile was rewritten from the cut's to the method's.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

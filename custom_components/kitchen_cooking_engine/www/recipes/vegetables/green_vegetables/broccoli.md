@@ -30,8 +30,8 @@ doneness:
   max_f: 212
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 1602
+cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
 rest_time_max: 1
@@ -55,13 +55,14 @@ Broccoli är en kålväxt odlad för sina gröna blomknoppar på en köttig stj�
 - [Steam](./broccoli-steam.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+1602
+
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 312 [2×96 + 2×48] + 19 leaf recipes 408 [6 records: 112; 5 records: 104; two of 4: 96 each] + 7 leaf groups 224 + 4 leaf descriptions × 2 languages 256 + 6 leaf preferred-temperature languages 192 + 1 leaf behaviour description × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32) = **1602**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Cut profile lacks anatomy — expand the cut profile with anatomical details: where on the animal, which muscle/structure, why it matters for cooking
-3. Method file `broccoli-saute.md` copies parent cut profile — rewrite `broccoli-saute.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-4. Missing Culinary Group D tradition(s) — add Culinary Group D source recipes to method leaf files — each tradition needs at least one recipe across the method files
+1. Group D is missing. Add a Nordic broccoli recipe to one leaf.
+2. The air-fryer leaf was rebuilt on six fetched US recipes. The oven leaf replaced one adapted record with Inspired Taste and Cookie and Kate and now has five.
+3. No leaf has a temperature consensus table. The sauté leaf's English profile was rewritten from the cut's to the method's.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

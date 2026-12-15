@@ -10,7 +10,7 @@ cut_type: Green Vegetables
 # Green Beans × Boil — Recipe Temperature Research
 
 ## Cut profile
-Green beans (*Phaseolus vulgaris* and *Vigna unguiculata* — runner beans, French haricots verts, yard-long beans) boiled is the classic preparation in French haute cuisine, American home cooking, and the base technique in almost every global kitchen that uses fresh green beans. The target for boiled green beans is bright-green and tender-crisp: 78–82 °C (172–180 °F) inside the bean. Overcooked beans turn army-green, drab and mushy at 88+ °C. The classic French technique is to boil rapidly in a large quantity of salted water (blanching) for 3–5 minutes, then shock in ice water (*refresh*) to stop cooking and fix the bright green. MEATER probe: insert horizontally through the side of the longest/thickest bean at the mid-point; the probe must be in the water and not reading ambient air.
+Boiling green beans in plenty of salted water is the classic blanch-and-refresh method. The beans are cooked rapidly for a few minutes, then shocked in ice water to stop the cooking and fix the bright green. They are ready when tender-crisp, with a little bite left; longer cooking turns them drab and soft. The sources judge by colour and bite; the cut's probe target is 78–82 °C inside the bean, with the probe inserted horizontally into the thickest bean in the water.
 
 ## Styckesprofil
 

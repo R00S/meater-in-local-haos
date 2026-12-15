@@ -10,7 +10,7 @@ cut_type: Green Vegetables
 # Broccoli × Saute — Recipe Temperature Research
 
 ## Cut profile
-Broccoli (*Brassica oleracea* var. *italica*) sautéed in a hot pan — or stir-fried in a wok — produces golden-blistered florets with a caramelised stem and bright-green colour. The pan must be very hot; broccoli must be completely dry; it should not be crowded. Cooking time: 6–8 minutes. Pull temperature: 78–83 °C (172–181 °F) for tender-crisp, golden broccoli. MEATER probe through the stem of the largest floret.
+Sautéing or stir-frying broccoli in a very hot pan or wok gives blistered, golden florets and a bright-green stem in 6–8 minutes. The broccoli must be dry and uncrowded so it browns instead of steaming. The sources judge by colour, blistering and a tender-crisp stem; the cut's probe target is 78–83 °C, inserted through the stem of the largest floret.
 
 ## Styckesprofil
 
