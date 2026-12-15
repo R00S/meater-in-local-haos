@@ -14,6 +14,7 @@ methods:
 - braise
 - oven_roast
 - slow_cooker
+- smoker
 doneness:
 - name: pulled
   target_c: 93
@@ -24,7 +25,7 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 2823
+improvement_potential: 2127
 cooking_methods_researched: 1
 quality_assessed: 2026-12-12
 rest_time_min: 15
@@ -43,21 +44,22 @@ Hjortbogen är framdelen från skulderbladet ned till armbågen och består av t
 
 ## Research files by cooking method
 
-- [Braise](./venison_shoulder-braise.md) — 2 sources collected (Groups B and D; Groups A and C needed)
-- [Oven Roast](./venison_shoulder-oven_roast.md) — 1 fetched source (Grillfürst Magazin, German covered oven braise: 1.5 kg bone-in shoulder, 150 °C for 2–2.5 h, core 80–85 °C, rest 15 min) — **filled 2026-12-12, the leaf's first sourced endpoint**
-- [Slow Cooker](./venison_shoulder-slow_cooker.md) — stub; slow cooker recipes not yet sourced
+- [Braise](./venison_shoulder-braise.md) — 5 sources covering all four groups (A, B, C, D); no internal temperature — **filled 2026-12-15**
+- [Oven Roast](./venison_shoulder-oven_roast.md) — 4 sources (Groups B and C); one numeric source (German, 80–85 °C core) — **filled 2026-12-15**
+- [Slow Cooker](./venison_shoulder-slow_cooker.md) — 2 sources (Group B: British and American), below the gate — **rewritten 2026-12-15**
+- [Smoker](./venison_shoulder-smoker.md) — 1 source (Group B, American), below the gate; registered as a discovered method — **created 2026-12-15**
 
 ## Improvement potential
 
-2823
+2127
 
-Rated 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. No leaf meets the 4–6-source gate: `braise` holds two sources, `oven_roast` one after this pass, `slow_cooker` none. Leaf recipe rows total 3, leaf culinary-group instances 3, no leaf carries a method description or a temperature discussion, and the cut file holds no recipes of its own. Both languages of the cut's behaviour text are already earned. The reading is high because three leaves hold three sources between them and the slow-cooker leaf is still empty.
+Rated 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. Cut file 128; leaves 208 (braise and oven roast at 96 each for meeting the 4–6-source gate; slow cooker 8 for two sources and smoker 8 for one); leaf recipes 384 (12 recipes, each below its own leaf threshold); leaf culinary groups 256 (braise 4, oven roast 2, slow cooker 1, smoker 1); leaf method descriptions 64 (two English descriptions in the gated leaves); leaf preferred-temperature discussion 0 (no leaf has three numeric sources); cut preferred temperatures 64; safe temperature 32; cut behaviour 192 (English and Swedish). The German braise source is corrected from Group D to Group B.
 
 ### Improvement priorities
 
-1. Oven roast leaf empty — find venison shoulder oven roast recipes with full ingredient quantities
-2. Slow cooker leaf empty — find venison shoulder slow cooker recipes
-3. No temperature consensus — add more sources; once 4+ per method, write analysis sections
-4. Braise leaf incomplete — add 2–4 more braise sources from Groups A and C
+1. Slow-cooker leaf holds two sources, both Group B — find a Group A, C or D slow-cooker shoulder recipe
+2. Smoker leaf holds one source — find three more from distinct traditions
+3. No leaf has a numeric temperature consensus; the German oven-roast core of 80–85 °C is the only sourced endpoint
+4. Discovered but not yet registered: pressure-cooker shoulder recipes exist in North American sources; a later pass should register and write that leaf
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
