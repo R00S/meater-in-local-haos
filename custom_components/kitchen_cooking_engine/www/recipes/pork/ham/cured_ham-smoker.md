@@ -92,6 +92,31 @@ Rökt skinka i rökare ska bara värmas, inte tillagas: den är redan färdig oc
 
 ---
 
+### 4. Double Smoked Thanksgiving Ham Recipe (Andrea Alden, Napoleon, Canada)
+**Source**: Andrea Alden, Napoleon, https://www.napoleon.com/en/ca/barbecues/recipes/double-smoked-thanksgiving-ham-recipe (published 2024-11-22; fetched 2026-12-15). *Canadian grill manufacturer's recipe blog; a spiral ham smoked with Dijon and BBQ rub, then glazed with a molasses-bourbon sauce.*
+**Tradition**: Canadian barbecue/holiday cooking — **Culinary Group B**.
+**Serves**: 8 · **Prep**: 20 min · **Cook**: 120 min · **Rest**: not stated
+
+**Temperature guidance (from recipe)**: Preheat the grill or smoker to around **225 °F (107 °C)** for indirect heat. Smoke until the ham reaches **130 °F (54 °C)**, then glaze every 10–15 minutes until it reaches **140 °F (60 °C)** internal.
+
+**Ingredients**
+- 1 spiral-cut ham, about ½ lb (227 g) per person
+- ¼ cup (62.5 ml) Dijon mustard
+- ¼ cup (183 g) BBQ rub
+- **Molasses Bourbon BBQ Glaze**: ½ cup (125 ml) ketchup; ¼ cup (50 g) packed brown sugar; 2 tbsp apple cider vinegar; 2 tbsp molasses; ¼ cup (62.5 ml) bourbon or whisky; 1 tsp Worcestershire sauce; 1 tsp onion powder; 1 tsp smoked paprika; 2 garlic cloves, grated; salt and pepper
+
+**Method**
+1. Set up the grill or smoker for indirect heat at **225 °F (107 °C)**; a smoker box with wood chips can sit over a burner, and a drip pan goes under the ham.
+2. Brush the ham with Dijon mustard and dust thoroughly with the sweet BBQ rub.
+3. Smoke until the internal temperature reaches **130 °F (54 °C)**.
+4. Simmer the ketchup, brown sugar, vinegar, molasses, bourbon, Worcestershire, onion powder, paprika and garlic until slightly thickened; season with salt and pepper.
+5. From **130 °F (54 °C)**, glaze all surfaces every 10–15 minutes until the ham reaches **140 °F (60 °C)**.
+6. Remove and rest before slicing; serve with the remaining glaze.
+
+*Final serving temperature: **140 °F (60 °C)**; the source gives no separate rest time.*
+
+---
+
 ## Temperature consensus
 
 | Source | Tradition | Smoker setting | Published finish temperature |
@@ -99,20 +124,13 @@ Rökt skinka i rökare ska bara värmas, inte tillagas: den är redan färdig oc
 | Meat Church (US) | Texas barbecue, 250 °F | **250 °F (121 °C)**, ~3½ h | **140 °F (60 °C)**, basting from 110 °F |
 | Hey Grill Hey (US) | US backyard smoker, braise + broil | low → **300 °F** for the last 2 h | **140 °F (60 °C)** |
 | Smoking-Meat (US) | US barbecue, 225 °F | **225 °F (107 °C)**, 3–4 h | **120 °F (49 °C)** |
+| Napoleon (Canada) | Canadian barbecue, indirect heat | **225 °F (107 °C)**, 120 min | **140 °F (60 °C)** |
 
-Two sources say **140 °F** and one says **120 °F**, and the disagreement is instructive rather
-than sloppy. 140 °F is the conventional reheating target for a cured ham and the figure the
-oven-roast leaf reaches independently; 120 °F is what a pitmaster pulls at when the ham is
-already fully cooked, the smoke has been applied for three hours, and the endpoint being judged
-is the **crispiness of the outer slices** rather than the safety of the centre. For a home cook
-using a supermarket spiral ham, 140 °F is the defensible target and matches the engine; 120 °F is
-recorded here as the corpus's low end with the reasoning the source gives. `recommended_doneness`
-for this method: **`heated_through`** (60 °C), consistent with the cut and with two of the three
-records.
+Three sources say **140 °F (60 °C)** and one says **120 °F (49 °C)**. The 140 °F figure is the conventional reheating target for a cured ham and matches the oven-roast and slow-cooker leaves; 120 °F is what Smoking-Meat pulls at because the ham is already fully cooked, the smoke has worked for three hours and the endpoint being judged is the crispiness of the outer slices. Napoleon's two-stage method — smoke to 130 °F, then glaze every 10–15 minutes to 140 °F — shows the same plateau used as a glaze-setting schedule. For a home cook with a supermarket spiral ham, 140 °F is the defensible target and matches the engine; `recommended_doneness` for this method is **`heated_through`** (60 °C).
 
 ## What makes this method special
 
-Three mechanics separate a smoked ham from an oven one. First, **the smoke reaches interior
+Three mechanics separate a smoked ham from an oven one (and the Canadian record confirms the pattern). First, **the smoke reaches interior
 surfaces that an oven cannot**: a spiral cut fans open, and every source here works glaze or rub
 down between the slices — Meat Church bastes as the ham climbs, Smoking-Meat douses each slice
 with syrup before the cook starts. That is a surface-area play, not a temperature play. Second,
@@ -134,4 +152,4 @@ high heat so the sugar sets. One respected source pulls at 120 °F because the h
 cooked; 140 °F is the safer and more conventional target. Nothing here is about doneness — it is
 about smoke on surfaces and a crust that does not burn.
 
-> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Three fully saved source recipes (Meat Church, Hey Grill Hey, Smoking-Meat), one below this project's 4–6-source collection gate — recorded, not padded. Distinct-tradition gate **fails**: all three are US. Hey Grill Hey's record is built from the article body because its printable card did not render, and that is flagged in-line. Temperature evidence: all three publish a finish figure and all are quoted verbatim, including the corpus's outlier 120 °F with its reasoning; the shape of the disagreement is analysed rather than averaged. This leaf replaces a **stub** that contained no sources, no profile and no analysis ("STATUS: STUB — source collection required"). Culinary Group B only; Group A comes from the Filipino oven record and Group D from the Danish one, so the cut as a whole covers A, B and D but misses C. Leaf rewritten 2026-10-26; `smoker` newly declared and registered for this cut.
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Four fully saved source recipes (Meat Church, Hey Grill Hey, Smoking-Meat, Napoleon) meet the 4–6-source collection floor. The distinct-tradition gate **remains open**: three are US and one is Canadian, all Culinary Group B. Hey Grill Hey's record is built from the article body because its printable card did not render, and that is flagged in-line. Temperature evidence: all four publish a finish figure and all are quoted verbatim, including the corpus's outlier 120 °F with its reasoning. Culinary Group C is still missing from the cut as a whole. Leaf rewritten 2026-10-26; fourth record added 2026-12-15.

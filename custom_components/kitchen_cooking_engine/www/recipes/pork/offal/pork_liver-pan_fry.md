@@ -138,3 +138,42 @@ Pannstekning av fläsklever följer samma grundteknik som nötlever: het fett, h
 8. Return onions; toss briefly. Splash with vinegar. Sprinkle with parsley. Spoon a generous tablespoon of lingon onto each plate. Serve with potatismos. Final serving temperature: **62–65 °C / 144–149 °F** (allspice-perfumed, sweet-tart counterpoint).
 
 ---
+
+### 5. Pork Liver Stir Fry (炒猪肝) (Maggie Zhu, Omnivore's Cookbook, Chinese)
+**Source**: Maggie Zhu, Omnivore's Cookbook, https://omnivorescookbook.com/pork-liver-stir-fry (published 2023-09-04; updated 2024-10-17) (fetched 2026-12-15). *Chinese home stir-fry; thinly sliced liver is marinated, briefly poached at a bare simmer until pale pink, then tossed in a wok with ginger, onion and garlic chives.*
+**Tradition**: Chinese — **Culinary Group A**.
+**Serves: 4 · Prep: 10 min · Cook: 15 min · Rest: none**
+
+**Temperature guidance (from recipe)**: Bring water to a low boil, add the liver and turn down to keep it from boiling; cook and stir until the pork just turns pale pink, about 1 minute. The stir-fry itself has no temperature figure; the source says the liver finishes cooking in the sauce without becoming chewy.
+
+**Ingredients**
+- 12 oz (340 g) pork liver, sliced ¼ inch (½ cm) thick
+- **Marinade**: 2 tsp Shaoxing wine (or dry sherry); ½ tsp salt; 1½ tsp cornstarch
+- **Sauce**: ¼ cup chicken broth; 1 tbsp Shaoxing wine; 2 tbsp oyster sauce; 1 tsp light soy sauce; 1 tsp dark soy sauce; 1½ tsp sugar; 2 tsp cornstarch
+- 1 tbsp peanut oil
+- 1 tbsp minced ginger
+- ½ onion, sliced into bite-size pieces
+- 8 stalks (2 oz / 60 g) garlic chives, cut into 2-inch pieces (or 4 green onions)
+
+**Method**
+1. Mix the liver with the Shaoxing wine, salt and cornstarch; set aside. Mix all sauce ingredients in a small bowl.
+2. Bring a medium pot of water to a low boil, add the liver and reduce to low so the water does not boil; cook and stir until just pale pink, about 1 minute. Drain thoroughly.
+3. Heat the peanut oil in a large skillet over medium-high heat; add the ginger and stir a few times until fragrant.
+4. Add the onion and stir-fry 1 minute; stir the sauce and pour it in, cooking until it thickens.
+5. Add the liver and garlic chives and stir until everything is coated with sauce; serve hot over steamed rice.
+
+*Final serving temperature: No internal temperature is given; the source judges the liver by **pale pink colour after about 1 minute of poaching** and warns that longer boiling makes it tough.*
+
+---
+
+## Temperature consensus
+
+| Source | Tradition | Cut and technique | Published temperature |
+|---|---|---|---|
+| Hazan (book) | Italian | 6 mm slices, flour, sage, 60–90 s per side | Pull 60–63 °C (140–145 °F) |
+| Bourdain (book) | French/US | 6 mm slices, flour, onion, 60–90 s per side | Pull 60–63 °C (140–145 °F) |
+| Jaffrey (book) | Indian | 2 cm cubes, flour-free, stir-fry 90–120 s | Pull 63–66 °C (145–151 °F) |
+| Nordström (book) | Swedish | 6 mm slices, flour, 60 s per side | Pull 60–63 °C (140–145 °F) |
+| Omnivore's Cookbook (fetched) | Chinese, Group A | ½ cm slices, cornstarch, 1 min poach + stir-fry | None; pale pink |
+
+The four book records cluster at **60–66 °C** for a pink centre; the fetched Chinese record publishes no number and uses a 1-minute poach until pale pink. The registry's `well_done` target is **71 °C (160 °F)**, with **75 °C** the upper edge before liver turns dry. The leaf now has five records covering Groups A, B and D; Group C is the remaining gap.
