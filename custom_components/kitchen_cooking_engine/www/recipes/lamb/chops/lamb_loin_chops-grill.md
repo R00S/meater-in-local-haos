@@ -148,16 +148,41 @@ till.
 
 ---
 
+### 5. Drunken BBQ Lamb Chops (TASTE / Bill Kim)
+**Inspired by**: Bill Kim with Chandra Ram, "Drunken BBQ Lamb Chops", TASTE; https://tastecooking.com/recipes/drunken-bbq-lamb-chops (fetched 2026-12-15; published 11 July 2018); reprinted from *Korean BBQ* (Ten Speed Press, 2018).
+**Tradition**: Korean-American BBQ (author Bill Kim is a Korean-American chef) — **Culinary Group A**. The page is from a Korean BBQ book.
+**Serves**: 4 · **Prep**: 20 min + 1 h marinate · **Cook**: 6 min · **Rest**: 4 min
+
+**Ingredients**
+- 16 lamb loin chops, about 1 inch thick
+- Soy Balsamic Sauce (makes 1 cup): 1 tsp cornstarch, 2 tbsp water, ¼ cup dark brown sugar, ½ cup balsamic vinegar, ½ cup soy sauce
+- ½ cup brandy
+- ¼ cup hoisin sauce
+- ¼ cup toasted sesame oil
+- ¼ cup loosely packed fresh rosemary leaves, chopped
+- 12 small cloves garlic, minced
+
+**Method**
+1. For the sauce, stir the cornstarch and water until smooth. Boil the brown sugar, vinegar and soy sauce over medium heat until the sugar dissolves, stir in the slurry and simmer about 3 minutes until it coats a spoon; cool.
+2. Mix 1 cup of the sauce with the brandy, hoisin, sesame oil, rosemary and garlic. Reserve one-fourth for basting. Marinate the chops in the rest at room temperature for 1 hour.
+3. Heat the grill for direct heat to medium (350–375 °F). Put the chops over the flames and cook 3 minutes; brush with the reserved marinade, turn, brush the second side, and cook about 3 minutes more until lightly charred on each side.
+4. **Pull temperature: not stated by source.** The recipe judges by the char and the time. Rest the chops **4 minutes** before serving.
+*Final serving temperature: not stated by source.*
+
+**What the source publishes about temperature**: a 350–375 °F direct grill, 3 + 3 minutes and a 4-minute rest; no internal temperature.
+
+---
+
 ## Coverage
 
 | Culinary Group | Records | Sources |
 |----------------|---------|---------|
-| A (South/East/SE Asian) | 0 | — |
+| A (South/East/SE Asian) | 1 | TASTE / Bill Kim (Korean BBQ) |
 | B (North American / European / Australasian) | 2 | DadCooksDinner (American), Silk Road Recipes (Greek) |
 | C (African / Caribbean / Arabic / Levant / Persian / Turkish) | 1 | Lezzet (Turkish) |
 | D (Scandinavian / Baltic / Slavic / Caucasus / Inuit) | 1 | MadGuru (Danish) |
 
-Group A is owed. Numeric records for internal temperature: 3 of 4 (DadCooksDinner, Silk Road Recipes, MadGuru).
+All four groups are represented. Numeric records for internal temperature: 3 of 5 (DadCooksDinner, Silk Road Recipes, MadGuru).
 
 ## Temperature summary
 
@@ -167,15 +192,16 @@ Group A is owed. Numeric records for internal temperature: 3 of 4 (DadCooksDinne
 | Silk Road Recipes (Greek) | 350 °F / 175 °C | 3–4 min per side | 130 °F (54 °C) medium; 120 °F (49 °C) rare | at least 5 min |
 | Lezzet (Turkish) | preheated grill | 5–7 min per side | not stated by source | 3–5 min |
 | MadGuru (Danish) | very hot grill | 3–4 min per side | 55–57 °C | 5 min |
+| TASTE / Bill Kim (Korean BBQ) | direct medium, 350–375 °F | 3 min + about 3 min | not stated by source | 4 min |
 
 ## Temperature discussion
 
 The three numeric records divide cleanly: the American and Greek pages pull the loin chop at 49–54 °C
-(120–130 °F) for medium-rare, while the Danish page gives 55–57 °C for a pink centre; the Turkish page gives
-time and colour only. That 49–57 °C spread is the cut's own: the loin eye is lean and tender, so every
+(120–130 °F) for medium-rare, while the Danish page gives 55–57 °C for a pink centre; the Turkish and Korean
+pages give time and colour only. That 49–57 °C spread is the cut's own: the loin eye is lean and tender, so every
 record keeps the grill time short and rests the chop, and the difference between the low and high figures
 is a doneness preference rather than a dispute about the cut. The cut file's `medium_rare` target of 54 °C
 sits at the top of the American band and inside the Danish one. The leaf does not turn the Turkish page's
 5–7 minutes a side into a temperature it does not state.
 
-*Collection gate met: 4 fetched records across Groups B, C and D (2026-12-15). Group A is owed.*
+*Collection gate met: 5 fetched records across Groups A, B, C and D (2026-12-15).*

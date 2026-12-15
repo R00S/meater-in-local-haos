@@ -32,13 +32,16 @@ neck meat, away from the vertebrae.
 
 **How the neck behaves at different temperatures.** At 60 °C the muscle is set but tough, with the collagen
 still intact; at 80–82 °C it is beginning to soften; at 85–90 °C the collagen has converted to gelatin and
-the meat is tender; at 93 °C it releases from the bone. The oven records sit in the 85–90 °C band and use
-texture — "fall-off-the-bone tender" — as their cue rather than a separate pull figure.
+the meat is tender; at 93 °C it releases from the bone. Four of the fetched records sit in the 85–90 °C
+band and use texture — "fall-off-the-bone tender" — as their cue rather than a separate pull figure. The
+fifth, an Indian tandoori neck fillet, shows the other side of the neck: the boneless fillet muscle is
+seared and finished on a hot tray at 180 °C for 8–10 minutes and served pink, so the cut's doneness target
+depends on whether the cook has the fillet or the bone-in cross-cut neck.
 
 
 ## Styckesprofil
 
-Hel hals med ben kan ugnsrostas i en gryta med lock, där den egna vätskan och fettet sköter det mesta av arbetet. Bryn halsen runt om först, häll i lite fond och lägg i rotfrukter och kryddor, sätt på locket och låt den stå tills köttet släpper benet. Mät i den tjockaste köttmassan och kontrollera att en gaffel enkelt går genom bindväven. Skyn blir fyllig av ben och märg och kan serveras som den är.
+Hel hals med ben kan ugnsrostas i en gryta med lock, där den egna vätskan och fettet sköter det mesta av arbetet. Bryn halsen runt om först, häll i lite fond och lägg i rotfrukter och kryddor, sätt på locket och låt den stå tills köttet släpper benet. Mät i den tjockaste köttmassan och kontrollera att en gaffel enkelt går genom bindväven. Skyn blir fyllig av ben och märg och kan serveras som den är. Filén, den benfria halsmuskeln, kan stekas rosa som en stekbit, medan den skurna halsen med ben behöver lång tid tills bindväven smält.
 
 ## Source recipes
 
@@ -159,6 +162,39 @@ Hel hals med ben kan ugnsrostas i en gryta med lock, där den egna vätskan och 
 
 ---
 
+### 5. Tandoori Style Lamb Neck Fillet (Hari Ghotra)
+**Inspired by**: Hari Ghotra, "Tandoori Style Lamb Neck Fillet"; https://www.harighotra.co.uk/tandoori-style-lamb-neck-fillet-recipe (fetched 2026-12-15; published 22 January 2016). The author describes herself as an Indian cook, author and teacher.
+**Tradition**: Indian (tandoori) — **Culinary Group A**.
+**Serves**: 4 · **Prep**: 10 min + 30 min marinate · **Cook**: about 20 min · **Rest**: 10 min
+
+**Ingredients**
+- 4 lamb neck fillets (about 800 g), trimmed
+- Marinade: 1 tsp salt, 1 tsp Kashmiri chilli powder, 1 tsp garam masala, 2 tbsp rapeseed oil, juice of ½ lemon, 1 tsp coriander seeds crushed, 1 tsp kasuri methi, 2 chillies, 3 garlic cloves minced, 5 cm piece ginger grated, 2 tbsp Greek yoghurt
+
+**Method**
+1. Mix the marinade ingredients, coat the neck fillets completely and leave about 30 minutes.
+2. Heat the oven to **180 °C** and put an oven tray in it to heat up.
+3. Heat a frying pan on high with a little oil and sear the fillets all over, including the ends, about **10 minutes**, until nicely browned.
+4. Transfer the fillets to the hot tray and cook **8–10 minutes** to keep them nice and pink. The author notes neck fillet is also good cooked low and slow in a masala, but this dish is served pink.
+5. Remove from the oven and **rest 10 minutes**; slice into thick pieces and serve with lemon rice and mint and roasted cashew pesto.
+6. **Pull temperature: not stated by source.** The only cue is the 8–10 minute oven time "to keep it nice and pink".
+*Final serving temperature: not stated by source.*
+
+**What the source publishes about temperature**: oven 180 °C, about 10 minutes sear + 8–10 minutes on the hot tray, rest 10 minutes; no internal temperature.
+
+---
+
+## Coverage
+
+| Culinary Group | Records | Sources |
+|----------------|---------|---------|
+| A (South/East/SE Asian) | 1 | Hari Ghotra (Indian tandoori neck fillet) |
+| B (North American / European / Australasian) | 3 | Argiro.gr (Greek), Blog GialloZafferano (Italian), Chefkoch.de (German) |
+| C (African / Caribbean / Arabic / Levant / Persian / Turkish) | 1 | Nefis Yemek Tarifleri (Turkish) |
+| D (Scandinavian / Baltic / Slavic / Caucasus / Inuit) | 0 | — |
+
+Numeric records for internal temperature: 1 of 5 publishes a probe figure (Chefkoch.de, 85–88 °C). Group D is owed on this leaf.
+
 ## Temperature summary
 
 | Stage | Target temp | Notes |
@@ -166,3 +202,5 @@ Hel hals med ben kan ugnsrostas i en gryta med lock, där den egna vätskan och 
 | USDA lamb minimum | 63 °C (145 °F) | Not relevant for oven-braised neck |
 | Approaching tender | 80–82 °C (176–180 °F) | Connective tissue still converting |
 | Fall-off-the-bone | 85–90 °C (185–194 °F) | Target for all oven-roasted neck traditions |
+
+*Collection gate met: 5 fetched records across Groups A, B and C (2026-12-15). Group D is owed.*

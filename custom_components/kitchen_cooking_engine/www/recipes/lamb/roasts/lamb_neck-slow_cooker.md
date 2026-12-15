@@ -186,7 +186,20 @@ källorna dömer efter tid och efter att köttet lossnar från benet — inte ef
 | C (African / Caribbean / Arabic / Levant / Persian / Turkish) | 1 | Slow Cooker Club (Moroccan tagine, UK publication) |
 | D (Scandinavian / Baltic / Slavic / Caucasus / Inuit) | 0 | — |
 
-Numeric records for internal temperature: 0 of 4. Groups A and D are owed.
+Numeric records for internal temperature: 0 of 4. Groups A and D are owed; Group A was searched on 2026-12-15 and no qualifying record was found (see below).
+
+## Searched negative — Group A slow-cooker lamb neck (2026-12-15)
+
+A search for a South, East or Southeast Asian slow-cooker recipe whose own cut is lamb neck found no qualifying record. Pages checked and why they were left out:
+
+- **Veena Azmanov, "Slow Cooker Lamb Curry"** (Indian author): slow-cooker recipe, but the cut is lamb shoulder (leg or stew meat as alternatives); lamb neck is not named.
+- **My Food Story, "Slow Cooker Lamb Curry"** (Indian author): lamb shoulder, not neck.
+- **The Flavours of Kitchen, "Mutton Curry (Stove Top & Slow Cooker)"** (Indian author): boneless lamb leg cubes, not neck.
+- **Mamtas Kitchen, "Mum's Lamb Curry"** (Indian author): has slow-cooker steps, but the notes say leg or shoulder of lamb, not neck.
+- **Simply Beef & Lamb, "Thai Lamb Curry — Slow Cooker Version"** (British levy-board publication): the intro names neck fillet as one option among leg and shoulder, but the recipe card lists lamb shoulder and the page is a British version of a Thai dish, not a Group A source.
+- **Krumpli, "Lamb Jalfrezi Slow Cooked Curry"** (Anglo-Indian recipe card, British author): the card lists diced lamb shoulder; lamb neck fillet appears only in the FAQ as a substitution, and the slow cooker is a variation of a stovetop recipe.
+
+The leaf therefore keeps four records across Groups B and C. A Korean or Chinese slow-cooker lamb-neck recipe, or an Indian one that lists neck in its own card, is still owed.
 
 ## Temperature summary
 
@@ -206,4 +219,4 @@ times) with four records whose own ingredient lists call for lamb neck. The sour
 texture — "meltingly tender", "tender, but not dry", or meat falling off the bone — rather than by a probe
 reading, so the temperature row for this leaf stays unearned.
 
-*Collection gate met: 4 fetched records across Groups B and C (2026-12-15). Groups A and D are owed. No source publishes an internal temperature; the consensus table is omitted.*
+*Collection gate met: 4 fetched records across Groups B and C (2026-12-15). Groups A and D are owed; Group A was searched negative on 2026-12-15. No source publishes an internal temperature; the consensus table is omitted.*

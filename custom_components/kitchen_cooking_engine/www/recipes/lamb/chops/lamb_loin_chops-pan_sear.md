@@ -32,9 +32,9 @@ the thickest part of the eye, away from the bone and the fat cap.
 **How the chop behaves at different temperatures.** At 49–52 °C the centre is rare and the fat edges are
 still firm; at 54–57 °C it is medium-rare and juicy; at 60–63 °C the eye turns grey-pink and begins to
 tighten; above 66 °C the loin dries out because there is little collagen to hold the juice. The fetched
-records split on the pan: the Australian and Danish pages take the chop to medium, 57–60 °C, while the
-Turkish page gives time alone and rests the covered pan 15 minutes. Carryover is 3–4 °C in a chop this
-thick, so the pan sear pulls a little below the target.
+records split on the pan: the Australian, Danish and Indian pages pull the chop at 57–60 °C for medium,
+while the Turkish page gives time alone and rests the covered pan 15 minutes. Carryover is 3–4 °C in a
+chop this thick, so the pan sear pulls a little below the target.
 
 ## Styckesprofil
 
@@ -128,16 +128,35 @@ Parkotletten är tjockare än de enkla kotletterna och mår bäst av att startas
 
 ---
 
+### 5. Tandoori Masala Lamb Chops (Tiffin and Tea / Safira)
+**Inspired by**: Safira, Tiffin and Tea, "Tandoori Masala Lamb Chops"; https://tiffinandteaofficial.com/masala-lamb-chops (fetched 2026-12-15; published 4 March 2019, updated 25 June 2025).
+**Tradition**: Indian (British-Indian home cooking, inspired by Tayyabs) — **Culinary Group A**. The recipe names "Best End, Lamb Loin or Cutlet" and pounds the thicker pieces to even thickness.
+**Serves**: 7 · **Prep**: 8–24 h marinate (40 min minimum) · **Cook**: 12 min · **Rest**: 10 min
+
+**Ingredients**
+- 14 lamb chops — best end, lamb loin or cutlet
+- Marinade: 300 g plain Greek yoghurt, ½ onion grated, 1 tbsp smoked paprika, ½ tsp coarse black pepper, 1 tsp red chilli powder, 1 tsp salt, 1½ tbsp garlic paste, 1½ tbsp ginger paste, 1½ tbsp green chilli paste (optional), 1 tbsp kasuri methi, 1 tsp chilli flakes, 1 tsp garam masala, 1 tsp ground cumin, 1 tsp ground coriander, 2 tbsp tandoori masala powder, 45 g mint sauce, 1¼ tbsp lemon juice, 2 tbsp sunflower or avocado oil
+
+**Method**
+1. Pat the chops dry and pound the thicker parts to about half thickness. Whisk all the marinade ingredients until smooth, coat the chops, cover and refrigerate at least 40 minutes, ideally 8–24 hours. Remove from the fridge 30 minutes before cooking.
+2. Heat a heavy cast-iron pan over high heat. Cook a few chops at a time without crowding, sealing **5–6 minutes per side** until browned with crusty edges. (The page also gives a grill option of 7–10 minutes and an air-fryer option.)
+3. To cook them to medium, the chops should reach **57–60 °C (135–140 °F)**; probe the thickest part of the meat.
+4. Rest **10 minutes** before serving. Final serving temperature: not stated by source.
+
+**What the source publishes about temperature**: 57–60 °C / 135–140 °F for medium, 5–6 minutes a side and a 10-minute rest.
+
+---
+
 ## Coverage
 
 | Culinary Group | Records | Sources |
 |----------------|---------|---------|
-| A (South/East/SE Asian) | 0 | — |
+| A (South/East/SE Asian) | 1 | Tiffin and Tea / Safira (Indian tandoori masala chops) |
 | B (North American / European / Australasian) | 1 | RecipeTinEats (Australian) |
 | C (African / Caribbean / Arabic / Levant / Persian / Turkish) | 2 | Africanbites (African), Kevserin Mutfağı (Turkish) |
 | D (Scandinavian / Baltic / Slavic / Caucasus / Inuit) | 1 | Madensverden (Danish) |
 
-Group A is owed. Numeric records for internal temperature: 2 of 4 (Africanbites, Madensverden; RecipeTinEats gives a pull in the existing record and the Turkish page gives none).
+All four groups are represented. Numeric records for internal temperature: 4 of 5 (Africanbites, Madensverden, RecipeTinEats, Tiffin and Tea; Kevserin Mutfağı gives none).
 
 ## Temperature summary
 
@@ -146,3 +165,14 @@ Group A is owed. Numeric records for internal temperature: 2 of 4 (Africanbites,
 | Medium-rare | 55–57 °C (131–135 °F) | 57–59 °C (135–138 °F) |
 | Medium | 57–60 °C (135–140 °F) | 60–63 °C (140–145 °F) |
 | Well-done | 68–70 °C (154–158 °F) | 70–72 °C (158–162 °F) |
+
+## Temperature discussion
+
+The five records agree that the loin chop is a short, hot pan cook and disagree only on the target: the
+Australian, Danish and Indian pages pull at 57–60 °C for medium, the African page at 55–57 °C, and the
+Indian tandoori record pulls at 57–60 °C (135–140 °F) for medium after 5–6 minutes a side and rests 10
+minutes. The Turkish record publishes no figure and recommends a covered 15-minute rest instead. All of
+this sits above the cut file's 54 °C medium-rare target, so the pan pulls a little below the serving
+temperature the records want and lets carryover close the gap.
+
+*Collection gate met: 5 fetched records across Groups A, B, C and D (2026-12-15).*

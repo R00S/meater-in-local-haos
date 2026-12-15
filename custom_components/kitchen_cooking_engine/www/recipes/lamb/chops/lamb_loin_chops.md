@@ -47,7 +47,7 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 2207
+improvement_potential: 2079
 cooking_methods_researched: 1 # 2026-12-15: grill and pan_sear both have gate-meeting leaves (4 records each) on fetched pages; no third method was found for the loin chop.
 quality_assessed: 2026-12-15
 rest_time_min: 3
@@ -60,7 +60,7 @@ carryover_temp_c: 3
 
 Lamb loin chops are the T-bone of lamb — cut from the saddle, containing both the eye of the loin and a small section of tenderloin on the far side of a T-shaped bone. They are larger and meatier than rib chops; in the UK the similar chop from the rump is sold as a chump chop. The cut is tender and lean with a fat cap on the outer edge, cooks quickly over direct heat or in a hot pan, and is best at medium-rare to medium. Carryover is 3–4 °C in a thick chop, and the bone conducts heat into the meat.
 
-**How the chop behaves at different temperatures**: at 49–52 °C the centre is rare and the fat edge is still firm; at 54–57 °C it is medium-rare and juicy; at 60–63 °C the eye turns grey-pink and begins to tighten; above 66 °C the loin dries out because there is little collagen to hold the juice. The fetched records split on the pull: American and Greek pages pull at 49–54 °C for medium-rare, the Danish page quotes 55–57 °C for a pink centre, and the Turkish grill and pan pages give time only. The cut's recommended 54 °C sits at the top of the American band and inside the Danish one.
+**How the chop behaves at different temperatures**: at 49–52 °C the centre is rare and the fat edge is still firm; at 54–57 °C it is medium-rare and juicy; at 60–63 °C the eye turns grey-pink and begins to tighten; above 66 °C the loin dries out because there is little collagen to hold the juice. The fetched records split on the pull: American and Greek pages pull at 49–54 °C for medium-rare, the Danish page quotes 55–57 °C for a pink centre, the Australian, African and Indian pan pages pull at 55–60 °C for medium, and the Turkish and Korean recipes give time only. The cut's recommended 54 °C sits at the top of the American band and inside the Danish one.
 
 ## Styckesprofil
 
@@ -68,19 +68,19 @@ Parkotlett är den dubbla lammkotletten: kotlettraden skuren rakt över så att 
 
 ## Research files by cooking method
 
-- [Grill](./lamb_loin_chops-grill.md) — 4 fetched sources (American, Greek, Turkish, Danish); three publish a pull figure, the Turkish page gives time only.
-- [Pan Sear](./lamb_loin_chops-pan_sear.md) — 4 fetched sources (African, Danish, Australian, Turkish); three publish a pull figure, the Turkish page gives time only.
+- [Grill](./lamb_loin_chops-grill.md) — 5 fetched sources (Korean-American, American, Greek, Turkish, Danish); all four groups; three publish a pull figure, the Turkish and Korean pages give time only.
+- [Pan Sear](./lamb_loin_chops-pan_sear.md) — 5 fetched sources (Indian, African, Danish, Australian, Turkish); all four groups; four publish a pull figure, the Turkish page gives time only.
 
-Both declared methods have a leaf and both meet the 4–6-source gate. Group A is still owed on both leaves.
+Both declared methods have a leaf, both meet the 4–6-source gate and both now cover all four culinary groups. The Indian pan-sear record names best-end or loin chops; the pan pounds thicker chops to even thickness.
 
 ## Improvement potential
 
-**2207** under the current system (base 3455). The reading counts: the cut-file row (128); two finished leaves (2 × 96); the leaf recipe rows and their group bonuses (grill 4 × 32 + B,C,D = 224; pan sear 4 × 32 + B,C,D = 224); cut preferred temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
+**2079** under the current system (base 3455). The reading counts: the cut-file row (128); two finished leaves (2 × 96); the leaf recipe rows and their group bonuses (grill 5 × 32 + A,B,C,D = 288; pan sear 5 × 32 + A,B,C,D = 288); cut preferred temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
 
 ### Improvement priorities
 
-1. Group A is missing from both leaves; an Indian or Korean loin chop recipe would close it.
-2. Pan sear still has no Group A and the Turkish record publishes no temperature.
+1. The Korean grill and Turkish grill and pan records publish no internal temperature; a numeric Group A record would close that gap.
+2. The Indian pan-sear record allows best-end or loin chops; a Group A recipe that uses only loin chops would sharpen the cut match.
 3. No recipe in the cut file itself.
 4. `cooking_methods_researched: 1`: grill and pan sear were confirmed with fetched records; no third method was found for the loin chop.
 
