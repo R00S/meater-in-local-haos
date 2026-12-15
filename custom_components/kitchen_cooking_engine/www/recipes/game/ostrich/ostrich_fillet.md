@@ -71,7 +71,7 @@ Köttet är djupt rött med litet fettinnehåll (under 2 %), högt järninnehål
 
 2127
 
-Rated 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. Cut file 128; leaves 208 (grill and pan sear at 96 each for meeting the 4–6-source gate; braise 8 for one source and oven roast 8 for three sources); leaf recipes 384 (12 recipes, all below the meat threshold within their own leaf); leaf culinary groups 320 (braise 1, grill 3, pan sear 3, oven roast 3); leaf method descriptions 64 (two English descriptions in the gated leaves; braise and oven roast have no analysis sections); leaf preferred-temperature discussion 32 (English consensus in pan sear); cut preferred temperatures 64; safe temperature 32; cut behaviour 96 (English only). No leaf behaviour rows are taken. The unsourced grill profile figures were removed.
+Improvement potential measured 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. This number measures missing evidence, not quality, and it is not a target. Cut file 128; leaves 208 (grill and pan sear at 96 each for meeting the 4–6-source gate; braise 8 for one source and oven roast 8 for three sources); leaf recipes 384 (12 recipes, all below the meat threshold within their own leaf); leaf culinary groups 320 (braise 1, grill 3, pan sear 3, oven roast 3); leaf method descriptions 64 (two English descriptions in the gated leaves; braise and oven roast have no analysis sections); leaf preferred-temperature discussion 32 (English consensus in pan sear); cut preferred temperatures 64; safe temperature 32; cut behaviour 96 (English only). No leaf behaviour rows are taken. The unsourced grill profile figures were removed.
 
 ### Improvement priorities
 
