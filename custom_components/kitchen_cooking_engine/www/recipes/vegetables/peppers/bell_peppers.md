@@ -29,8 +29,8 @@ doneness:
   max_c: 230
   max_f: 450
   usda_safe: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 1450
+cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
 rest_time_max: 1
@@ -54,13 +54,14 @@ Paprika är i svensk handel den stora, milda och söta arten av spanskpeppar, s�
 - [Sauté](./bell_peppers-saute.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+1450
+
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 + 19 leaf recipes 408 [6: 112; 5: 104; two of 4: 96 each] + 8 leaf groups 240 + 4 leaf descriptions × 2 languages 256 + 8 leaf preferred-temperature languages 256 + 1 leaf behaviour description × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1450**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Cut profile lacks anatomy — expand the cut profile with anatomical details: where on the animal, which muscle/structure, why it matters for cooking
-3. Method file `bell_peppers-saute.md` copies parent cut profile — rewrite `bell_peppers-saute.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-4. Missing Culinary Group D tradition(s) — add Culinary Group D source recipes to method leaf files — each tradition needs at least one recipe across the method files
+1. Group D is missing. Add a Nordic bell-pepper recipe to one leaf.
+2. No leaf has a temperature consensus table. The air-fryer leaf was rebuilt on six fetched US recipes, replacing three cookbook adaptations, and two fetched sautéed-pepper recipes replaced one adapted Chinese record.
+3. The oven-roast and grill leaves still rely on cookbook-inspired records.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

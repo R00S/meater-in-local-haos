@@ -13,7 +13,7 @@ carryover_temp_c: 2
 # Cabbage × Braise — Recipe Temperature Research
 
 ## Cut profile
-Cabbage (*Brassica oleracea* var. *capitata*) braised is one of the most globally distributed vegetable preparations: German Rotkohl, French *chou braisé*, Polish *kapusta duszona*, Indian dum-cooked cabbage, and Chinese red-braised cabbage all transform the pungent, crunchy raw leaves through long, moist cooking into a tender, sweet, and deeply flavourful result. The technique involves long gentle simmering in a small amount of liquid (wine, vinegar, stock, or a combination) with a lid on, allowing the cabbage to stew in its own juices. Pull temperature for a fully braised cabbage wedge or shred: 88–95 °C (190–203 °F) — at this point the cell walls have fully collapsed, the harsh glucosinolates have converted to gentler compounds, and the texture is yielding and silky. A MEATER probe is inserted through the outer layers of a wedge into the thickest part of the core, or into the densest part of the shred pile.
+Braising cabbage cooks it gently in a covered pot with a small amount of liquid — wine, vinegar, stock or water — until the leaves collapse and turn sweet. Shredded cabbage softens in 20–35 minutes; wedges take 1½–2 hours. The sour-sweet balance comes from vinegar or wine and a little sugar, and the dish is often better after a day in the fridge. The sources judge by a knife sliding into the core and by a soft, silky texture. The cut's probe target is 88–95 °C, with the probe pushed into the thickest part of the core or the densest part of the shreds. Oven-braised wedges cook at about 165 °C.
 
 ## Styckesprofil
 

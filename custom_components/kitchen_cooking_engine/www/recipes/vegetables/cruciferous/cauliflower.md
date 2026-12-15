@@ -31,8 +31,8 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 1290
+cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
 rest_time_max: 2
@@ -57,12 +57,14 @@ Blomkål är samma art som vitkålen men odlad för sina täta, vita blomknoppar
 - [Whole Roast](./cauliflower-whole_roast.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+1290
+
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 5 finished leaves 312 [2×96 + 2×48 + 24] + 22 leaf recipes 496 [6: 112; four of 4: 96 each] + 11 leaf groups 352 + 5 leaf descriptions × 2 languages 320 + 7 leaf preferred-temperature languages 224 + 1 leaf behaviour description × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32) = **1290**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Cut profile lacks anatomy — expand the cut profile with anatomical details: where on the animal, which muscle/structure, why it matters for cooking
-3. Method file `cauliflower-saute.md` copies parent cut profile — rewrite `cauliflower-saute.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+1. The oven-roast leaf has no Group D recipe. Add a Nordic recipe.
+2. No leaf has a temperature consensus table. The air-fryer leaf was rebuilt on six fetched US recipes, replacing four cookbook adaptations.
+3. The oven-roast, steam and whole-roast leaves still rely on cookbook-inspired records. The sauté English profile was rewritten from the cut's to the method's.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

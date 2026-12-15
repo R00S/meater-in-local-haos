@@ -10,37 +10,52 @@ cut_type: Peppers
 # Bell Peppers × Saute — Recipe Temperature Research
 
 ## Cut profile
-Bell peppers (*Capsicum annuum*) sautéed in strips or rings are one of the most globally versatile vegetable preparations, appearing in Chinese stir-fries, Indian sabzis, Spanish pisto, French ratatouille, Korean bokkeum, and beyond. The sweet, watery flesh softens quickly in a hot, oiled pan; at 180–200 °C contact temperature, the cut surfaces caramelise while the interior remains tender-crisp to soft depending on cooking time. The target internal temperature for a tender-but-intact sauté is 80–88 °C (176–190 °F): at 80–82 °C the strips are tender-crisp (still with a slight bite); at 85–88 °C they are fully softened but hold their shape. A MEATER probe inserted horizontally into the thickest part of a strip (or the wall of a halved pepper) reads representative flesh temperature; carryover is negligible due to the high water content.
+Sautéing bell peppers in strips softens the sweet, watery flesh and lightly browns it in a medium to medium-high skillet. The strips are tossed with oil, salt and sometimes thyme, onion or garlic, then stirred until tender and starting to brown. The sources judge by softness and light browning; one keeps the heat lower so the edges do not darken. The cut's internal target for tender-but-intact peppers is 80–88 °C, with the probe laid horizontally into the thickest strip. Carryover is small because the flesh holds much water.
 
 ## Styckesprofil
 
-Sauterad paprika i strimlor eller ringar är en av de mest användbara grönsaksberedningarna och finns i kinesisk wok, indisk sabzi, spansk pisto, fransk ratatouille och koreansk bokkeum. Det saftiga fruktköttet mjuknar snabbt i het, oljad panna; vid 180–200 °C kontaktvärme karamelliserar snittytorna medan insidan förblir krispig till mjuk beroende på tid. Måltemperaturen för en mjuk men intakt sautering är 80–88 °C: vid 80–82 °C är strimlorna krispiga med lite tuggmotstånd, vid 85–88 °C helt mjuka men formhållna. Mät horisontellt i den tjockaste delen av en strimla eller i väggen på en halverad paprika; eftervärmen är försumbar tack vare vattenhalten.
+Sauterad paprika i strimlor eller ringar är en av de mest användbara grönsaksberedningarna och finns i kinesisk wok, indisk sabzi, spansk pisto, fransk ratatouille och koreansk bokkeum. Det saftiga fruktköttet mjuknar snabbt i het, oljad panna; kontaktvärmen karamelliserar snittytorna medan insidan förblir krispig till mjuk beroende på tid. Måltemperaturen för en mjuk men intakt sautering är 80–88 °C: vid 80–82 °C är strimlorna krispiga med lite tuggmotstånd, vid 85–88 °C helt mjuka men formhållna. Mät horisontellt i den tjockaste delen av en strimla eller i väggen på en halverad paprika; eftervärmen är försumbar tack vare vattenhalten.
 
 ## Source recipes
 
-### 1. Qīngjiāo Chǎo Ròusī (青椒炒肉丝 — Green Pepper and Pork Stir-Fry, vegetable adaptation) (inspired by Fuchsia Dunlop)
-**Inspired by**: Fuchsia Dunlop, *Every Grain of Rice: Simple Chinese Home Cooking* (W. W. Norton, 2012)
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 5–6 min · **Rest**: 0 min (serve immediately)
+### 1. Easy Sautéed Red & Yellow Peppers (Alanna Kellogg, Kitchen Parade, United States)
+**Inspired by**: Alanna Kellogg, Kitchen Parade, https://www.kitchenparade.com/2003/09/bell-pepper-relish-pickles.php (first shared 2003-09; republished 2024-07-31; fetched 2026-12-15). American home cooking with French sauté technique — **Culinary Group B**.
+**Serves**: about 4 · **Prep**: not stated · **Cook**: about 15 min · **Rest**: none stated
 
 **Ingredients**
-- 500 g green bell peppers (or a mix of green, red and yellow), cut into long strips (julienned)
-- 2 tbsp neutral oil (peanut or sunflower)
-- 3 garlic cloves, thinly sliced
-- 1 tsp finely grated fresh ginger
-- 1 tsp light soy sauce (生抽)
-- ½ tsp caster sugar
-- ½ tsp toasted sesame oil, to finish
-- Fine sea salt to taste
+- 1 tbsp olive oil, or half oil and half butter
+- ½ medium onion, thinly sliced lengthwise
+- 1 small garlic clove, minced
+- A sprinkle of salt
+- 2 large bell peppers, preferably one red and one yellow, seeds and membranes removed, cut lengthwise into strips and halved
+- ¼ cup (about 12) pitted Kalamata olives, halved if large, optional
+- ½ tbsp Dijon mustard
+- Salt and pepper to taste
 
 **Method**
-1. Pat the pepper strips completely dry with paper towels. Wet vegetables steam instead of stir-frying.
-2. Heat a wok or wide frying pan over maximum heat until it begins to smoke. Add the oil; when it shimmers instantly, add the pepper strips.
-3. Insert the MEATER probe horizontally through one of the larger strips near the centre of the wok, with the tip at the geometric centre of the strip.
-4. Stir-fry on maximum heat, tossing constantly, for 2 minutes. The strips should colour and blister at the edges.
-5. Add the garlic and ginger; stir-fry 30 seconds until fragrant.
-6. Add soy sauce and sugar; toss for a further 30–60 seconds. The liquid should evaporate almost instantly in the wok heat.
-7. **Pull at 80–82 °C (176–180 °F).** Dunlop stresses the wok-hay (镬气) result — strips should be slightly blistered at the edges, crisp-tender in texture, and intensely flavourful without being soggy.
-8. Off the heat, drizzle sesame oil; toss once. Final serving temperature: **80–82 °C / 176–180 °F** — serve immediately with steamed rice.
+1. Heat the oil in a large skillet over **medium heat** until it shimmers. Add the onion and garlic, stir to coat with fat, sprinkle with salt and sauté until beginning to soften, stirring occasionally, **about 5 minutes**. The author advises keeping the heat a bit low so the edges do not brown.
+2. Stir in the pepper strips and sauté until just soft, **about 10 minutes more**. Stir in the olives and mustard and sauté until warmed through and the peppers and onions are as crisp or tender as you like. Season with salt and pepper; serve warm or at room temperature.
+3. Insert the MEATER probe horizontally into the thickest pepper strip. **Pull temperature: not stated by source**; the source judges by softness and preferred tenderness.
+4. Final serving temperature: **not stated by source**. Non-stick skillet recommended; use more oil for stainless or cast iron.
+
+---
+
+### 2. 15-Minute Sautéed Bell Peppers (Taesha Butler, The Natural Nurturer, United States)
+**Inspired by**: Taesha Butler, The Natural Nurturer, https://thenaturalnurturer.com/15-minute-sauteed-bell-peppers (originally published 2023-04-17; updated 2026-10-22; fetched 2026-12-15). American side dish — **Culinary Group B**.
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 10–15 min · **Rest**: none stated
+
+**Ingredients**
+- 1 medium red bell pepper, cut into ½-inch strips
+- 1 medium yellow bell pepper, cut into ½-inch strips
+- 1½ tbsp extra-virgin olive oil
+- 1 tsp dried thyme
+- ½ tsp kosher salt
+
+**Method**
+1. Heat the oil in a large skillet or Dutch oven over **medium heat**. When the oil is hot, add the pepper strips and season with salt and thyme.
+2. Cook, stirring occasionally, until the peppers are tender and starting to brown, **about 10–15 minutes**, or until the preferred tenderness. Cooled leftovers keep in an airtight container in the fridge up to 4 days. The page's ingredient list repeats the red pepper line; the method describes one red and one yellow pepper.
+3. Insert the MEATER probe horizontally into the thickest pepper strip. **Pull temperature: not stated by source**; the source judges by tenderness and light browning.
+4. Final serving temperature: **not stated by source**. Serve hot.
 
 ---
 

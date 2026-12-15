@@ -30,8 +30,8 @@ doneness:
   max_f: 212
   usda_safe: true
   recommended: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 1698
+cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
 rest_time_max: 2
@@ -55,12 +55,14 @@ Vitkål är det stora, runda huvudet av *Brassica oleracea* som svensk handel s�
 - [Sauté](./cabbage-saute.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+1698
+
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 + 16 leaf recipes 384 + 10 leaf groups 272 + 4 leaf descriptions × 2 languages 256 + 5 leaf preferred-temperature languages 160 + cut preferred temperatures 64 + safe temperature 32) = **1698**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Cut profile lacks anatomy — expand the cut profile with anatomical details: where on the animal, which muscle/structure, why it matters for cooking
-3. Method file `cabbage-braise.md` copies parent cut profile — rewrite `cabbage-braise.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+1. Group A is missing from the oven-roast leaf, and the grill leaf has no Group D recipe. Add an Asian or Nordic recipe.
+2. No leaf has a temperature consensus table. The braise leaf's English profile was rewritten from the cut's to the method's.
+3. All four leaves rely on cookbook-inspired records.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

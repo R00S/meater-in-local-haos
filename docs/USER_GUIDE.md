@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.11.0.41 · Home Assistant 2024.1.0+
+> **Version:** 0.11.0.42 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -799,7 +799,8 @@ mutton shoulder 1815, lamb loin roast 2655.
 0.11.0.39 rated baked potato, roasted potatoes, roasted sweet potato, roasted beets and roasted parsnips. Four adapted air-fryer leaves were rebuilt on fetched UK, US and Canadian recipes, and the oven-roast potato leaf replaced one adapted record. Readings: baked potato 2146, roasted potatoes 2146, roasted sweet potato 1898, roasted beets 2658, roasted parsnips 2226.
 0.11.0.40 rated asparagus, broccoli, Brussels sprouts, green beans and spinach. The broccoli and Brussels-sprouts air-fryer leaves were rebuilt on six fetched recipes each, and two adapted records were replaced. Readings: asparagus 1714, broccoli 1626, Brussels sprouts 1594, green beans 1602, spinach 2258.
 0.11.0.41 rated caramelized onions, roasted onion, roasted garlic, leeks and portobello mushrooms. The portobello air-fryer leaf was rebuilt on six fetched US recipes, two fetched sautéed-onion recipes replaced one adapted record, and four copied English profiles were rewritten. Readings: caramelized onions 2162, roasted onion 1834, roasted garlic 2562, leeks 1842, portobello mushrooms 1538.
-3 cut files still carry no research rating.
+0.11.0.42 rated bell peppers, cabbage and cauliflower. The bell-pepper and cauliflower air-fryer leaves were rebuilt on six fetched recipes each, two fetched sautéed-pepper recipes replaced one adapted record, and three copied English profiles were rewritten. Readings: bell peppers 1450, cabbage 1698, cauliflower 1290.
+0 cut files still carry no research rating.
 
 
 #### Example

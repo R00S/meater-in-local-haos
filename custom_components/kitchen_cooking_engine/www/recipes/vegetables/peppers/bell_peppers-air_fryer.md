@@ -10,110 +10,148 @@ cut_type: Peppers
 # Bell Peppers × Air Fryer — Recipe Temperature Research
 
 ## Cut profile
-Bell peppers (*Capsicum annuum*) in the air fryer roast beautifully in 12–18 minutes without the need for high-heat oven preheating. The circulating air blisters the skin and caramelises the sugars of sliced strips faster than a conventional oven. Whole peppers can be air-fried for peel-and-serve preparations (same result as oven or grill, just faster). Halves or strips aimed for eating without peeling are done at 200 °C (390 °F) in 12–15 minutes, reaching an internal temperature of 82–90 °C (180–194 °F) where the flesh is tender and juicy with slightly blistered skin. A MEATER probe is inserted through the side wall of a whole pepper or horizontally into a thick strip before starting the cook. The air fryer is particularly popular for Asian-spiced pepper dishes since the intense dry heat replicates the wok-scorched texture without a wok.
+
+Air-frying bell peppers cooks strips, quarters, halved caps or whole stuffed peppers in 8–20 minutes at 180–204 °C. The peppers are seeded and cut, tossed with a little oil and salt, and spread in the basket; some recipes flip or shake halfway. Stuffed peppers need a longer cook and a shorter finish at lower heat for the cheese. The fetched US sources judge by fork-tender flesh, slight char or melted filling; they publish no core temperature for the pepper. The cut's internal target for tender-but-intact peppers is 80–88 °C. One stuffed-pepper source states 160 °F / 74 °C for the ground beef filling.
 
 ## Styckesprofil
 
-I airfryer rostas paprikan på 12–18 minuter utan att ugnen behöver förvärmas till max, och den cirkulerande luften blåser upp huden och karamelliserar sockret snabbare än en vanlig ugn. Hela paprikor kan köras för att sedan skalas, medan halvor och strimlor som ska ätas som de är blir klara på 12–15 minuter vid 200 °C. Lägg inte bitarna för tätt — då ångar de i stället för att rostas. Halvor och strimlor är färdiga vid 82–90 °C, då fruktköttet är mört och saftigt med lätt blåsig hud; för in sonden genom sidoväggen på en hel paprika eller horisontellt i en tjock strimla.
+Att air-frya paprika tillagar strimlor, klyftor, halvor eller hela fyllda paprikor på 8–20 minuter vid 180–204 °C. Paprikorna kärnas ur och skärs, blandas med lite olja och salt och läggs i korgen; några recept vänder eller skakar halvvägs. Fyllda paprikor behöver längre tid och en kortare avslutning på lägre värme för osten. De hämtade amerikanska källorna bedömer färdigheten på mjukt fruktkött, lätt svedda kanter eller smält fyllning; de anger ingen innertemperatur för paprikan. Styckets mål för mjuk men intakt paprika är 80–88 °C. En källa för fyllda paprikor anger 74 °C för köttfärsfyllningen.
 
 ## Source recipes
 
-### 1. Gochu Jeon (inspired by Maangchi)
-**Inspired by**: Maangchi (Emily Kim), *Maangchi's Big Book of Korean Cooking* (Houghton Mifflin Harcourt, 2019); https://www.maangchi.com/recipe/gochu-jeon (recipe page; technique adapted to air fryer per Maangchi's own website note).
-**Serves**: 4 · **Prep**: 20 min · **Cook**: 12–14 min · **Rest**: 2 min
+### 1. Air Fryer Bell Peppers, strips (Aimee, Food Banjo, United States)
+**Inspired by**: Aimee, Food Banjo, https://www.foodbanjo.com/air-fryer-bell-peppers/ (published 2024-04-22; updated 2026-02-18; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 2 · **Prep**: not stated · **Cook**: 10–14 min · **Rest**: none stated
 
 **Ingredients**
-- 4 large green bell peppers (or mild Korean peppers — putgochu), halved lengthways and deseeded
-- 2 tbsp neutral oil
-- *Stuffing:* 250 g firm tofu, pressed and crumbled; 2 spring onions, thinly sliced; 2 garlic cloves, minced; 1 tbsp light soy sauce; 1 tsp sesame oil; ½ tsp gochugaru (Korean red pepper flakes); salt and pepper
-- *Dipping sauce:* 2 tbsp soy sauce; 1 tbsp rice vinegar; ½ tsp sesame oil; ½ tsp gochugaru
+- 2 bell peppers
+- 1 tbsp olive oil
+- ¼ tsp salt
+- ⅛ tsp black pepper
 
 **Method**
-1. Mix all stuffing ingredients in a bowl; season well.
-2. Fill each pepper half with the stuffing, pressing it firmly and mounding it slightly above the rim.
-3. Brush the stuffed peppers all over with neutral oil.
-4. Insert the MEATER probe through the side wall of one pepper half into the thickest part of the flesh, avoiding the stuffing.
-5. Air fry at **190 °C (374 °F) for 12–14 minutes**, until the pepper walls are tender and blistered and the stuffing is cooked through and lightly golden.
-6. **Pull at 82–86 °C (180–187 °F)** for the pepper flesh. The stuffing should be heated to a minimum of 75 °C at its centre.
-7. Mix the dipping sauce ingredients. Serve the stuffed peppers immediately with the dipping sauce alongside. Final serving temperature: **82–86 °C / 180–187 °F** (tender, savoury, mild heat).
+1. Preheat the air fryer at **400 °F / 204 °C for 5 minutes**. Cut the tops off the peppers, remove the seeds and ribs, halve them top to bottom and slice into ¼–½ inch strips. Toss with the oil, salt and pepper.
+2. Place in the basket and cook **10–14 minutes**, tossing every 5 minutes. Start checking at 10 minutes; the author's test batch took 12 minutes. Cook longer for a softer, more charred result, up to 14–15 minutes.
+3. Insert the MEATER probe horizontally into the thickest strip. **Pull temperature: not stated by source**; the source judges by the desired roast or char.
+4. Serve hot. Final serving temperature: **not stated by source**.
 
 ---
 
-### 2. Piiman no Kinpira (inspired by Harumi Kurihara)
-**Inspired by**: Harumi Kurihara, *Harumi's Japanese Home Cooking* (DK, 2007)
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 10–12 min · **Rest**: 1 min
+### 2. Air Fryer Roasted Bell Peppers, quarters (Betty Davies, Bite On The Side, United States)
+**Inspired by**: Betty Davies, Bite On The Side, https://biteontheside.com/air-fryer-roasted-bell-peppers (published 2022-06-15; updated 2026-09-16; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 4 · **Prep**: not stated · **Cook**: 15 min · **Rest**: none stated
 
 **Ingredients**
-- 500 g green and red bell peppers, deseeded and cut into 5 mm wide strips (julienned)
-- 1 tbsp sesame oil
-- 1 tbsp neutral oil
-- 2 tbsp light soy sauce (usukuchi-shoyu)
-- 1 tbsp mirin
-- 1 tsp caster sugar
-- 1 tsp toasted sesame seeds, to finish
-- 1 tsp dried bonito flakes (katsuobushi), to finish (optional)
+- 4 bell peppers, tested with 2 red, 1 orange and 1 yellow
+- 1 tbsp oil, such as canola, vegetable or avocado
+- Pinch of salt and pepper
+- ¼ tsp garlic powder
 
 **Method**
-1. Toss the pepper strips with sesame oil, neutral oil, soy sauce, mirin and sugar in a bowl; allow to marinate 5 minutes.
-2. Place the strips in the air fryer basket in a single layer (if needed, cook in batches — do not crowd).
-3. Insert the MEATER probe horizontally into one of the thicker strips near the centre of the basket.
-4. Air fry at **180 °C (356 °F) for 10–12 minutes**, shaking the basket once at 6 minutes, until the strips are tender, slightly caramelised and starting to crisp at the edges.
-5. **Pull at 80–84 °C (176–183 °F).** Harumi's *kinpira* style aims for tender strips with a sweet-savoury glaze, slightly drier than pan-fried.
-6. Transfer to a bowl; scatter sesame seeds and bonito flakes. Serve as a *obanzai* (small side dish) with rice. Final serving temperature: **80–84 °C / 176–183 °F** (sweet-savoury, sesame-fragrant).
+1. Preheat the air fryer at **400 °F / 200 °C**. Cut the tops off the peppers, chop them into quarters and toss with the oil and seasonings.
+2. Air fry **15 minutes**, flipping halfway, until soft with skins browning and charring. The source says 10 minutes gives more bite and up to 18–20 minutes gives softer peppers.
+3. Insert the MEATER probe horizontally into the thickest wall. **Pull temperature: not stated by source**; the source judges by softness and skin colour.
+4. Storage: fridge up to 5 days; reheat at 360 °F / 182 °C for 3–5 minutes. Final serving temperature: **not stated by source**.
 
 ---
 
-### 3. Air-Fried Stuffed Capsicum (inspired by Madhur Jaffrey)
-**Inspired by**: Madhur Jaffrey, *At Home with Madhur Jaffrey* (Alfred A. Knopf, 2010); air fryer technique adapted from her oven-stuffed pepper method.
-**Serves**: 4 · **Prep**: 15 min · **Cook**: 16–18 min · **Rest**: 3 min
+### 3. Air Fryer Bell Peppers, sliced strips (Samantha Erb, Everyday Family Cooking, United States)
+**Inspired by**: Samantha Erb, Everyday Family Cooking, https://www.everydayfamilycooking.com/air-fryer-bell-peppers (byline 2024-05-17; search metadata lists 2022-12-09; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 3–4 · **Prep**: not stated · **Cook**: 8 min · **Rest**: none stated
 
 **Ingredients**
-- 4 medium red or green bell peppers, tops cut off, deseeded (kept as cups)
-- 2 tbsp sunflower oil
-- *Stuffing:* 200 g cooked basmati rice; 1 medium onion (finely diced, sautéed golden); 1 tsp ground cumin; 1 tsp ground coriander; ½ tsp turmeric; ½ tsp garam masala; ½ tsp Kashmiri chilli; 1 tsp salt; 15 g fresh coriander leaves
-- Lemon juice, to serve
+- 3 bell peppers, washed and sliced into ½ inch strips
+- 1 tbsp olive oil
+- ½ tsp salt
+- ¼ tsp garlic powder
 
 **Method**
-1. Combine all stuffing ingredients in a bowl; adjust seasoning.
-2. Brush the outside of each pepper cup with oil. Fill tightly with the rice stuffing.
-3. Insert the MEATER probe through the side of one pepper, into the thickest wall, with the tip in the flesh (not in the stuffing).
-4. Stand peppers upright in the air fryer basket; air fry at **190 °C (374 °F) for 16–18 minutes**, until the pepper walls are tender and the skin is lightly blistered.
-5. **Pull at 84–88 °C (183–190 °F)** — the pepper wall should be fully soft; the stuffing should be steaming hot.
-6. Squeeze lemon juice over each pepper. Final serving temperature: **84–88 °C / 183–190 °F** (spiced rice–filled, fragrant, lemon-bright).
+1. Preheat the air fryer at **400 °F / 204 °C**. Toss the peppers with the oil, salt and garlic powder.
+2. Transfer to the basket in a near-single layer. Cook **8 minutes**, shaking the basket halfway, until fork-tender with slight char and skin blackening in places. Check at 8 minutes and add a minute if needed.
+3. Insert the MEATER probe horizontally into the thickest strip. **Pull temperature: not stated by source**; the source judges by fork tenderness and char.
+4. Reheat at 400 °F / 204 °C for 2–3 minutes. Final serving temperature: **not stated by source**.
 
 ---
 
-### 4. Air-Fried Peppers with Tahini (inspired by Yotam Ottolenghi)
-**Inspired by**: Yotam Ottolenghi, *Plenty More* (Ebury Press, 2014); technique adapted for air fryer.
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 15–18 min · **Rest**: 3 min
+### 4. Air Fryer Stuffed Peppers, halved caps (Christine Pittman, TheCookful, United States)
+**Inspired by**: Christine Pittman, TheCookful, https://thecookful.com/air-fryer-stuffed-peppers (published 2025-11-19; fetched 2026-12-15). American comfort food — **Culinary Group B**.
+**Serves**: 3–4 · **Prep**: not stated · **Cook**: 17 min · **Rest**: none stated
 
 **Ingredients**
-- 4 large bell peppers (mixed colours), quartered, deseeded
-- 3 tbsp extra-virgin olive oil
-- 1 tsp ground cumin
-- ½ tsp sweet smoked paprika
-- ½ tsp fine sea salt
-- *Tahini drizzle:* 3 tbsp tahini; 2 tbsp lemon juice; 1 garlic clove (grated); 2–3 tbsp cold water; salt to thin
-- 30 g pomegranate seeds, to finish
-- 10 g fresh flat-leaf parsley, to finish
+- 1 tsp olive oil
+- ½ cup diced onion
+- ½ lb ground beef
+- 1 tsp salt
+- ½ tsp black pepper
+- ¼ tsp garlic powder
+- 1 cup (8 oz) tomato sauce
+- 1 cup cooked rice
+- 3 bell peppers, halved
+- ¾ cup mozzarella cheese
 
 **Method**
-1. Toss the pepper quarters in olive oil, cumin, paprika and salt. Place in the air fryer basket skin-side-up, in a single layer.
-2. Insert the MEATER probe through the edge of one quarter into the thickest part of the flesh wall.
-3. Air fry at **200 °C (390 °F) for 15–18 minutes** until the skins are blistered and caramelised and the flesh is tender.
-4. **Pull at 86–90 °C (187–194 °F).**
-5. Whisk tahini with lemon juice, garlic and enough water to make a pourable sauce. Season with salt.
-6. Arrange peppers on a platter; drizzle tahini over; scatter pomegranate seeds and parsley. Final serving temperature: **86–90 °C / 187–194 °F** (sweet, smoky-edged, tahini-creamy).
+1. Sauté the onion in the oil for 5 minutes. Add the beef, salt, pepper and garlic powder and brown for 8–10 minutes. Stir in the rice and tomato sauce and remove from the heat.
+2. Fill the pepper halves and set them in the air-fryer tray. Cook at **360 °F / 182 °C for 17 minutes**; sprinkle the cheese at the 15-minute mark and finish the cycle. The filling is fully cooked on the stovetop before stuffing.
+3. Insert the MEATER probe into the centre of the filling and into the pepper wall. **Pull temperature: not stated by source**; the source gives no numeric endpoint.
+4. Serve hot. Final serving temperature: **not stated by source**.
 
 ---
 
-## Tree position
+### 5. Air Fryer Stuffed Peppers, whole (Diana, Little Sunny Kitchen, United States/United Kingdom)
+**Inspired by**: Diana, Little Sunny Kitchen, https://littlesunnykitchen.com/air-fryer-stuffed-peppers (published 2025-06-23; fetched 2026-12-15). Italian-inspired stuffed peppers — **Culinary Group B**.
+**Serves**: 5–6 peppers · **Prep**: not stated · **Cook**: 10–15 min + 2–3 min · **Rest**: none stated
 
-| Field | Value |
-|-------|-------|
-| Category | `vegetables` |
-| Cut type folder | `peppers/` |
-| Cut slug | `bell_peppers` |
-| Method slug | `air_fryer` |
-| File | `bell_peppers-air_fryer.md` |
-| Full path | `docs/recipe_research/vegetables/peppers/bell_peppers-air_fryer.md` |
+**Ingredients**
+- 5–6 medium bell peppers, about 2 lb / 900 g, tops removed and seeds discarded
+- 2 tbsp (30 ml) extra-virgin olive oil, divided
+- 1 lb (450 g) lean ground beef, 90/10
+- 1 medium yellow onion, diced
+- 2 tsp Italian seasoning
+- 1 tsp kosher salt
+- ¼ tsp ground black pepper
+- 2 garlic cloves, minced
+- 1 can (14 oz / 400 g) diced tomatoes, undrained
+- 1 cup (225 g) cooked brown or white rice
+- ¼ cup (30 g) grated Parmesan, divided
+- 1 cup (113 g) shredded low-moisture mozzarella, divided
+- Torn fresh basil, optional
+
+**Method**
+1. Preheat the air fryer at **350 °F / 180 °C for 5 minutes**. Slice the tops off the peppers and remove the seeds and membranes. Brush the insides with 1 tbsp oil and stand them upright in the basket.
+2. Brown the beef, onion, Italian seasoning, salt and pepper; add the garlic for 30 seconds; add the tomatoes and simmer 5 minutes. Off the heat, fold in the rice, 2 tbsp Parmesan and ½ cup mozzarella. Spoon into the peppers and top with the remaining cheeses.
+3. Cook at **350 °F / 180 °C for 10–15 minutes**, until the peppers are crisp-tender, then reduce to **300 °F / 150 °C for 2–3 minutes**, until the cheese is melted and golden. The beef should no longer be pink.
+4. Insert the MEATER probe into the centre of the filling. **Pull temperature: not stated by source**; the source judges by crisp-tender peppers and no pink beef.
+5. Serve hot with basil. Final serving temperature: **not stated by source**.
+
+---
+
+### 6. Air Fryer Stuffed Peppers, raw-rice filling (Molly Thompson, What Molly Made, United States)
+**Inspired by**: Molly Thompson, What Molly Made, https://whatmollymade.com/air-fryer-stuffed-peppers/ (updated 2025-12-12; fetched 2026-12-15). American comfort food — **Culinary Group B**.
+**Serves**: 6 peppers · **Prep**: not stated · **Cook**: 16 min · **Rest**: none stated
+
+**Ingredients**
+- 2 tbsp olive oil
+- 1 small yellow onion, diced
+- 2 garlic cloves, minced
+- 6 bell peppers, any colour
+- 1 lb ground beef
+- 2½ tsp Italian seasoning
+- 1 tsp salt
+- 1 (15 oz) can diced tomatoes, not drained
+- 1 tbsp coconut aminos or Worcestershire sauce
+- 1 cup uncooked white or brown rice
+- 1 cup water
+- 1 cup shredded cheddar, or vegan cheese, optional
+
+**Method**
+1. Preheat the air fryer at **400 °F / 204 °C for 3–5 minutes**. Cut the tops off the peppers, scoop out the seeds and dice the tops. Air fry the empty peppers **6 minutes**.
+2. Sauté the onion and diced pepper tops for 2–3 minutes, then the garlic for 1–2 minutes; add the beef and brown until no pink remains and the beef reaches **160 °F / 74 °C**. Add the seasonings, tomatoes, coconut aminos, rice and water; cover and simmer 15 minutes, or until the rice is done.
+3. Stuff the peppers and air fry at **400 °F / 204 °C for 4 minutes**; top with cheese and air fry **4 minutes more**, or 8 minutes total without cheese.
+4. The source states **160 °F / 74 °C** for the ground beef. For the pepper wall, insert the MEATER probe into the thickest part; **pull temperature: not stated by source**.
+5. Cool completely before storing; reheat at 400 °F / 204 °C for 10 minutes. Final serving temperature: **not stated by source**.
+
+---
+
+## Collection status
+
+Six fetched air-fryer recipes replace the four earlier cookbook adaptations. All six are Group B. One source states 160 °F / 74 °C for the beef filling; no source gives a core temperature for the pepper itself. No consensus table is drawn.
