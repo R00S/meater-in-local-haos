@@ -27,8 +27,8 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: unrated
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+improvement_potential: 2562
+cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 5
 rest_time_max: 10
@@ -49,13 +49,14 @@ Rostad vitlök är en beredning av hela vitlökshuvuden, och det är samma vitl�
 - [Oven Roast](./roasted_garlic-oven_roast.md)
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2562
+
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 1 finished leaf 96 + 4 leaf recipes 96 + 3 leaf groups 80 + 1 leaf description × 2 languages 64 + 2 leaf preferred-temperature languages 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **2562**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Cut profile lacks anatomy — expand the cut profile with anatomical details: where on the animal, which muscle/structure, why it matters for cooking
-3. Method file `roasted_garlic-oven_roast.md` copies parent cut profile — rewrite `roasted_garlic-oven_roast.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
-4. Missing Culinary Group D tradition(s) — add Culinary Group D source recipes to method leaf files — each tradition needs at least one recipe across the method files
+1. Group D is missing. Add a Nordic roasted-garlic recipe.
+2. Only one leaf exists and it has no temperature consensus table. Its English profile was rewritten from the cut's to the method's.
+3. The leaf's four records are cookbook-inspired.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
