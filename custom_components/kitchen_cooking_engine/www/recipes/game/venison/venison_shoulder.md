@@ -53,7 +53,7 @@ Hjortbogen är framdelen från skulderbladet ned till armbågen och består av t
 
 2127
 
-Rated 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. Cut file 128; leaves 208 (braise and oven roast at 96 each for meeting the 4–6-source gate; slow cooker 8 for two sources and smoker 8 for one); leaf recipes 384 (12 recipes, each below its own leaf threshold); leaf culinary groups 256 (braise 4, oven roast 2, slow cooker 1, smoker 1); leaf method descriptions 64 (two English descriptions in the gated leaves); leaf preferred-temperature discussion 0 (no leaf has three numeric sources); cut preferred temperatures 64; safe temperature 32; cut behaviour 192 (English and Swedish). The German braise source is corrected from Group D to Group B.
+Improvement potential measured 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. This number measures missing evidence, not quality, and it is not a target. Cut file 128; leaves 208 (braise and oven roast at 96 each for meeting the 4–6-source gate; slow cooker 8 for two sources and smoker 8 for one); leaf recipes 384 (12 recipes, each below its own leaf threshold); leaf culinary groups 256 (braise 4, oven roast 2, slow cooker 1, smoker 1); leaf method descriptions 64 (two English descriptions in the gated leaves); leaf preferred-temperature discussion 0 (no leaf has three numeric sources); cut preferred temperatures 64; safe temperature 32; cut behaviour 192 (English and Swedish). The German braise source is corrected from Group D to Group B.
 
 ### Improvement priorities
 

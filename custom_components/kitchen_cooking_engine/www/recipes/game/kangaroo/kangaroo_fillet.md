@@ -67,7 +67,7 @@ Kängurufilé är ryggmuskeln längs var sida av ryggraden och det mest uppskatt
 
 2295
 
-Rated 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. Cut file 128; leaves 200 (grill and pan sear at 96 each for meeting the 4–6-source gate; sous vide at 8 for two sources); leaf recipes 320 (10 recipes, each below its own leaf threshold); leaf culinary groups 224 (pan sear 3, grill 3, sous vide 1); leaf method descriptions 64 (two English descriptions in the gated leaves); leaf preferred-temperature discussion 32 (English consensus in grill); cut preferred temperatures 64; safe temperature 32; cut behaviour 96 (English only). No leaf behaviour rows are taken. The German pan-sear record is corrected to Group B, and its inferred temperature note is removed.
+Improvement potential measured 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. This number measures missing evidence, not quality, and it is not a target. Cut file 128; leaves 200 (grill and pan sear at 96 each for meeting the 4–6-source gate; sous vide at 8 for two sources); leaf recipes 320 (10 recipes, each below its own leaf threshold); leaf culinary groups 224 (pan sear 3, grill 3, sous vide 1); leaf method descriptions 64 (two English descriptions in the gated leaves); leaf preferred-temperature discussion 32 (English consensus in grill); cut preferred temperatures 64; safe temperature 32; cut behaviour 96 (English only). No leaf behaviour rows are taken. The German pan-sear record is corrected to Group B, and its inferred temperature note is removed.
 
 ### Improvement priorities
 
