@@ -9,143 +9,121 @@ cut_type: Goose
 -->
 # Goose Leg × Oven Roast — Recipe Temperature Research
 
-## Tree position
-
-| Field | Value |
-|-------|-------|
-| Category | `poultry` |
-| Cut type folder | `goose/` |
-| Cut slug | `goose_leg` |
-| Method slug | `oven_roast` |
-| File | `goose_leg-oven_roast.md` |
-| Full path | `docs/recipe_research/poultry/goose/goose_leg-oven_roast.md` |
-
 ## Cut profile
 
-Goose legs are large, collagen-rich cuts that benefit from moderate-to-low oven temperatures and extended roasting times. Unlike the breast, goose legs will not dry out from heat — they need heat sustained long enough to break down connective tissue. A 325–375 °F (163–190 °C) oven for 2–2.5 hours produces legs that are deeply coloured and tender, with well-rendered fat and crispy skin. The USDA minimum of 165 °F (74 °C) is the legal safe minimum, but most culinary sources recommend cooking goose legs to 175–185 °F for optimal texture and collagen breakdown.
-
-Target internal temperature: **175–185 °F (79–85 °C)** — best texture; USDA minimum is 165 °F (74 °C).
+Oven-roasting goose legs uses the legs' own fat as the cooking medium. The legs are set skin-side up over a bed of fruit, vegetables or bones, often with a little liquid to stop the drippings burning. A moderate oven melts the fat under the skin slowly and bastes the meat from below. The leg is a dense, collagen-rich muscle, so it needs time; the skin needs a final hot stage to become crisp. Carryover is modest, but the leg rests well out of the oven while the sauce reduces.
 
 ## Styckesprofil
 
-Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att bindväven i det stora benet behöver lång tid på låg värme, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
-
-Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
+Ugnsrostning av gåsklubba använder klubbans eget fett som tillagningsmedium. Klubborna läggs med skinnsidan uppåt på en bädd av frukt, grönsaker eller ben, ofta med lite vätska så att stekfettet inte bränns. Måttlig ugnsvärme smälter fettet under skinnet långsamt och öser köttet underifrån. Klubban är en tät, bindvävsrik muskel och behöver tid; skinnet behöver ett sista hett steg för att bli knaprigt. Eftervärmen är måttlig, och klubban vilar medan såsen kokas ihop.
 
 ## Source recipes
 
-### 1. Slow-Roast Duck (low-and-slow fat rendering adapted for goose leg roast) (inspired by BBC Good Food)
-**Inspired by**: BBC Good Food editorial team, BBC Good Food; https://www.bbcgoodfood.com/recipes/slow-roast-duck (fetched 2025-07-15).
-**Serves**: 4 · **Prep**: 15 min · **Cook**: 2–2.5 hr · **Rest**: 10 min
-
-> **Note**: BBC source is whole slow-roast duck at 90–120 °C (194–248 °F) for 13 hours. For individual
-> goose legs, the same principle applies at higher temperature with shorter time: low oven, covered
-> for most of cooking, uncover at end for crisping, no rushing. Internal target: 175–185 °F.
-
-**Temperature guidance**:
-- Oven temp: 325 °F (163 °C) for first 1.5–2 hours, then increase to 400 °F (204 °C) for final 20 min
-- Internal target: 175–185 °F (79–85 °C)
-- Time: 2–2.5 hours total for 12–16 oz legs
+### 1. Polish Roasted Goose Legs {Gęsie Nogi} (Anna, Polish Your Kitchen, Polish-American)
+**Inspired by**: Anna, Polish Your Kitchen, https://www.polishyourkitchen.com/polish-roasted-goose-legs-gesie-nogi/ (published 2019-01-22; fetched 2026-12-15). Polish-American recipe — **Culinary Group D**.
+**Serves**: 1 leg per person · **Prep**: 10 min + overnight · **Cook**: 2.5–3 hr · **Rest**: not stated
 
 **Ingredients**
-- 4 goose legs (leg and drumstick, skin-on)
-- 2 tsp sea salt, 1 tsp ground cumin, 1 tsp black pepper
-- 1 tbsp honey (for final glaze)
-- 4 garlic cloves, halved
-- Fresh thyme and rosemary
-- A little water or stock in the bottom of the roasting tin
+- Goose legs, one per person
+- Salt and pepper
+- Fresh thyme or marjoram
+- About ½ apple and ½ pear per leg
 
 **Method**
-1. Preheat oven to 325 °F (163 °C). Pat goose legs dry; score skin lightly; season with salt, cumin, pepper.
-2. Place skin-side up in a roasting tin. Add garlic, herbs, and a splash of water/stock to the base.
-3. Cover tightly with foil or lid. Roast covered at 325 °F for 1.5–2 hours.
-4. Drain accumulated fat from the tin (save it; it is excellent cooking fat).
-5. Brush skin with honey; uncover and increase oven to 400 °F (204 °C).
-6. Roast uncovered 20–25 minutes until skin is golden and crispy.
-7. Check internal temp: target 175–185 °F in thickest part of leg, away from bone.
-8. Rest 10 minutes before serving.
+1. Wash and dry the legs, season with salt, pepper and herbs, and leave in the refrigerator overnight.
+2. Preheat the oven to **300 °F / 150 °C**. Quarter the apples and pears and remove the seeds.
+3. Put the fruit in the bottom of a roasting pan and set the legs on top. Insert the MEATER probe into the thickest part of the thigh, away from the bone.
+4. Roast **2.5 hours**, basting occasionally, or up to **3 hours** for larger legs.
+5. **Pull temperature: not stated by source.** The source uses a long roast and basting, with no core figure.
+6. Final serving temperature: **not stated by source**. Serve with potato dumplings and the pan juices.
 
 ---
 
-### 2. Oven-Roasted Goose Legs (inspired by Classic Culinary Technique)
-**Inspired by**: Standard technique for roasting game bird legs; general knowledge synthesis.
-**Serves**: 4 · **Prep**: 15 min · **Cook**: 2–2.5 hr · **Rest**: 10 min
-
-**Temperature guidance**:
-- Oven: 350 °F (177 °C) main roast; 425 °F (218 °C) final 15 min for crispness
-- Internal target: 175–185 °F (79–85 °C)
-- Time: 2–2.5 hr for legs, 12–16 oz
+### 2. Roasted Goose Legs with Creamy Pointed Cabbage (Christian Ruß, Kitchen Stories, Germany)
+**Inspired by**: Christian Ruß, Kitchen Stories, https://www.kitchenstories.com/en/recipes/roasted-goose-legs-with-creamy-pointed-cabbage (published 2019-12-18; fetched 2026-12-15). German recipe — **Culinary Group B**.
+**Serves**: 2 · **Prep**: 50 min · **Cook**: 120 min · **Rest**: not stated
 
 **Ingredients**
-- 4 goose legs, scored and seasoned
-- Kosher salt, black pepper, smoked paprika
-- 2 tbsp duck or goose fat (or neutral oil)
-- 1 orange, sliced; 1 bulb garlic, halved; fresh bay leaves
+- 1 goose leg
+- ¼ head pointed cabbage
+- ¼ tsp dried marjoram
+- 1 carrot
+- ½ leek
+- ½ parsnip
+- ¼ onion
+- 87½ ml white wine
+- 75 ml apple juice
+- 1 apple
+- ½ allspice berry
+- ½ juniper berry
+- ½ tsp vegetable oil
+- 1 cl apple brandy
+- 25 g crème fraîche
+- Salt, pepper and a pinch of sugar
 
 **Method**
-1. Preheat oven 350 °F (177 °C). Rub legs with fat, salt, pepper, paprika.
-2. Place skin-side up on a rack in roasting tin; add orange slices and garlic.
-3. Roast uncovered 1.5 hours; drain fat.
-4. Continue at 350 °F until internal temp reaches 165 °F (~30–45 min more).
-5. Increase to 425 °F for final 15 min to crisp skin.
-6. Target: 175–185 °F internal. Rest 10 min.
+1. Rub the goose leg with salt, sugar, pepper and marjoram and leave for 30 minutes. Chop the carrot, leek and parsnip, cut half the onion into pieces and put them in a cast-iron pot.
+2. Preheat the oven to **160 °C / 320 °F**. Set the goose leg and apple on the vegetables, pour in the wine and apple juice, add allspice and juniper and roast in the pot for about **2 hours**.
+3. Insert the MEATER probe into the thickest part of the thigh, away from the bone, before the pot goes into the oven.
+4. Fry the pointed cabbage in oil for about 5 minutes, add the minced onion, deglaze with apple brandy, stir in the crème fraîche and season.
+5. **Pull temperature: not stated by source.** The source times the roast at two hours, with no core figure.
+6. Final serving temperature: **not stated by source**. Serve the leg with the cabbage.
 
 ---
 
-### 3. 烤鹅腿 (Chinese Crispy-Skin Roasted Goose Leg) (inspired by 阿笑)
-**Inspired by**: Home cook "阿笑" (Axiao), Xiachufang.com (China's largest recipe platform); https://m.xiachufang.com/recipe/118199/ (fetched 2026-04-24, language: Chinese — ingredients and method translated below).
-**Serves**: 2 · **Prep**: 30 min + drying time (ideally overnight) · **Cook**: 35 min
+### 3. 烤鹅腿 — Chinese Crispy-Skin Roasted Goose Leg (阿笑 / Axiao, Xiachufang, China)
+**Inspired by**: Home cook 阿笑 (Axiao), Xiachufang, https://m.xiachufang.com/recipe/118199/ (fetched 2026-12-15). Chinese recipe — **Culinary Group A**.
+**Serves**: 2 · **Prep**: 30 min + air-drying, ideally overnight · **Cook**: 35 min · **Rest**: not stated
 
-**Temperature guidance**:
-- Oven phase 1: 200 °C (392 °F) for 20 minutes (sets the skin)
-- Oven phase 2: 180 °C (356 °F) for 15 minutes (completes cooking of joint)
-- Internal target: **80–85 °C (176–185 °F)** — goose legs are a tough working muscle; high temperature needed for tenderness
-- Time: 35 minutes total in oven; does not require marinating in liquid — dry-spice rub + air-drying makes the skin extremely crisp
-
-**Ingredients** *(translated from Chinese)*
-- 1 whole goose leg (~500–700 g)
-- Five-spice powder (五香粉), to taste
+**Ingredients**
+- 1 whole goose leg, about 500–700 g
+- Five-spice powder, to taste
 - Salt, to taste
 - 2 tbsp honey
 - 1 tbsp white rice vinegar
 - 1 tbsp Shaoxing cooking wine
 - 3 tbsp water
-- *Optional accompaniments*: corn on the cob, oyster mushrooms
+- Optional: corn on the cob and oyster mushrooms
 
-**Method** *(translated from Chinese; the "crispy water" technique is a hallmark of Cantonese roast birds)*
-1. Rinse goose leg under cold water; pat completely dry with paper towels.
-2. Apply five-spice powder and salt to the *meat side only* (not the skin); leave to marinate 20 minutes.
-3. Mix crispy water: combine honey, white vinegar, cooking wine, and water in a 3:1:1:3 ratio (approximately 2 tbsp honey : 1 tbsp vinegar : 1 tbsp wine : 3 tbsp water).
-4. Bring a kettle of water to the boil; pour the boiling water repeatedly over the goose skin to tighten it.
-5. Brush the skin generously with crispy water; hang or prop the leg in a well-ventilated area to air-dry completely. Repeat the brush + air-dry cycle 2–3 times until the skin is dry and tacky. (Overnight drying gives the best crispiness.)
-6. Preheat oven to 200 °C (392 °F).
-7. Roast leg at 200 °C for 20 minutes; then add optional corn cobs and mushrooms to the tray and reduce temperature to 180 °C (356 °F); roast a further 15 minutes.
-8. Internal temperature in the deepest part of the leg joint should reach **80–85 °C (176–185 °F)**.
-9. Rest 5 minutes; serve with the roasted corn and mushrooms.
-
----
-> bbcgoodfood.com/recipes/roast-goose-legs returned 404 (fetched 2025-07-15).
-> Candidate sources: greatbritishchefs.com, seriouseats.com/roasted-goose-legs
+**Method**
+1. Rinse the goose leg and dry it completely. Rub five-spice and salt on the meat side only and leave 20 minutes.
+2. Mix the honey, vinegar, wine and water for the crispy skin wash. Pour boiling water repeatedly over the skin to tighten it, then brush with the wash and air-dry. Repeat two or three times until the skin is dry and tacky; overnight drying is best.
+3. Heat the oven to **200 °C / 392 °F**. Roast the leg **20 minutes**, then add optional corn and mushrooms and lower the oven to **180 °C / 356 °F** for **15 minutes**.
+4. Insert the MEATER probe into the thickest part of the leg joint, away from the bone, before the last 15 minutes.
+5. **Pull at 80–85 °C / 176–185 °F.** The source specifies this core range for the deepest part of the leg.
+6. Rest 5 minutes and serve with the roasted corn and mushrooms.
+7. Final serving temperature: **80–85 °C / 176–185 °F** (cooked through and crisp-skinned).
 
 ---
 
-## Temperature summary
+### 4. Shawarma-Spiced Goose Leg Quarters on Crispy Potatoes with Toum (Adam Berkelmans, The Intrepid Eater, Canada; Lebanese-inspired)
+**Inspired by**: Adam Berkelmans, The Intrepid Eater, https://www.theintrepideater.com/shawarma-spiced-goose-legs-on-crispy-potatoes-with-toum (fetched 2026-12-15). Canadian wild-game recipe inspired by Lebanese shawarma — **Culinary Group B**.
+**Serves**: 4 · **Prep**: not stated · **Cook**: 1½–2 hr simmer + 45–50 min roast · **Rest**: not stated
 
-| Source | Country | Method temp | Weight/Thickness | Time | Target internal |
-|--------|---------|-------------|-----------------|------|-----------------|
-| BBC adaptation | UK | 325 °F then 400 °F | 12–16 oz | 2–2.5 hr | 175–185 °F (79–85 °C) |
-| Classic culinary technique | International | 350 °F then 425 °F | 12–16 oz | 2–2.5 hr | 175–185 °F (79–85 °C) |
-| Xiachufang (下厨房) | China | 200 °C then 180 °C (392→356 °F) | ~500–700 g leg | 35 min | 80–85 °C (176–185 °F) |
-| USDA minimum | USA | Any | Any | Any | 165 °F (74 °C) |
+**Ingredients**
+- 4 small or 2 large goose leg quarters
+- Kosher salt
+- 3 tbsp duck fat or oil
+- 1 onion, finely chopped
+- Water to cover the goose
+- 4 lb (1.8 kg) russet potatoes, peeled and cubed
+- ½ tsp baking soda
+- 2 tbsp chopped cilantro
+- **Shawarma spice:** 1 tbsp black pepper, 1 tbsp allspice, 1 tbsp garlic powder, 1 tsp cloves, 1 tsp cinnamon, 1 tsp nutmeg, 1 tsp cardamom, 1 tsp chilli flakes, ½ tsp oregano
+- **Toum:** 5 garlic cloves, pinch of salt, 2 tbsp duck fat or vegetable oil, 2 tbsp vegetable oil, 1 tbsp cold water, 2 tbsp mayonnaise
 
-**Recommended MEATER settings**:
-- Set alert at **175 °F (79 °C)** → check for tenderness; may continue to 185 °F
-- Rest 10 minutes
-- Note: goose legs can stall around 160–165 °F as collagen converts; be patient
+**Method**
+1. Grind the shawarma spices. Salt the goose. Melt 1 tbsp fat in a pan, brown the legs about **5 minutes**, remove them, cook the onion 5 minutes, then add the spice and goose.
+2. Cover with several inches of water, boil, reduce to a simmer and cook covered **1½–2 hours**, until tender.
+3. Heat the oven to **425 °F / 220 °C**. Pound the garlic and salt into a paste, slowly add the toum fat, oil and water, then stir in the mayonnaise and chill.
+4. Boil the potatoes with salt and baking soda until tender, drain, dry over low heat, shake to rough the edges and toss with 2 tbsp fat, salt and pepper. Spread on a sheet pan and roast **30 minutes**.
+5. Lift the goose legs from the liquid, place beside the potatoes and roast another **15–20 minutes**, until crisp. Insert the MEATER probe into the thickest part of the thigh, away from bone, before roasting.
+6. Simmer the cooking liquid to a gravy. Serve the legs over the potatoes with the gravy, toum and cilantro.
+7. **Pull temperature: not stated by source.** The source uses a 1½–2 hour simmer and tenderness, with no core figure.
+8. Final serving temperature: **not stated by source**. Serve hot.
 
-## Notes
+---
 
-- Goose legs can withstand extended high-temperature cooking without drying out, unlike breast.
-- Draining the rendered fat mid-cook is important to prevent the legs from steaming in pooled fat.
-- Scoring the skin before roasting (light diagonal cuts) aids fat drainage and crispness.
-- Rendered goose fat from the tin is a prized cooking ingredient — refrigerate in a sealed jar up to 3 months.
+## Collection status and search log
+
+Fetched 2026-12-15: Polish Your Kitchen (Poland), Kitchen Stories (Germany), Xiachufang (China) and The Intrepid Eater (Canada, Lebanese-inspired). All four use goose legs or leg quarters. The Chinese record publishes 80–85 °C; the other three publish no internal temperature. Two older records that were adapted from whole duck or generic technique are removed. No temperature consensus table is drawn.

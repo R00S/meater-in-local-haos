@@ -35,7 +35,7 @@ Vätskan håller temperaturen under kokpunkten och blir en sås av det som löse
 ## Source recipes
 
 ### 1. eat.de (Germany) — Garzeit der Gänsekeule
-**Inspired by**: https://eat.de/magazin/garzeit-gaensekeule/ (fetched 2026-10-26). eat.de (German food magazine), by Marlene, updated 2026-06-22. German Festtagsküche tradition — **Culinary Group D** source.
+**Inspired by**: https://eat.de/magazin/garzeit-gaensekeule/ (fetched 2026-10-26). eat.de (German food magazine), by Marlene, updated 2026-06-22. German Festtagsküche tradition — **Culinary Group B** source.
 **Serves**: 2–4 · **Cook**: ~60 min braise, or ~2 h low-temperature
 
 **Ingredients**
@@ -57,7 +57,7 @@ most useful record in the corpus for this cut.*
 ---
 
 ### 2. Die Frau am Grill (Germany) — Gänsekeulen mit Rotkohl und Knödel
-**Inspired by**: https://die-frau-am-grill.de/gaensekeulen-rezept/ (fetched 2026-10-26). Die Frau am Grill (German recipe site), 5/5 from 10 ratings. German Sunday-roast tradition — **Culinary Group D** source.
+**Inspired by**: https://die-frau-am-grill.de/gaensekeulen-rezept/ (fetched 2026-10-26). Die Frau am Grill (German recipe site), 5/5 from 10 ratings. German Sunday-roast tradition — **Culinary Group B** source.
 **Serves**: 4 · **Cook**: ~1.5 h braise + crisping
 
 **Ingredients**
@@ -80,7 +80,7 @@ which both produce tough skin and tough meat.*
 ---
 
 ### 3. NDR (Norddeutscher Rundfunk, Germany) — Gänsebraten zubereiten
-**Inspired by**: https://www.ndr.de/ratgeber/kochen/warenkunde/Gaensebraten-zubereiten-So-wird-die-Gans-knusprig-und-zart,gans6.html (fetched 2026-10-26). NDR, the northern German public broadcaster's cooking guide. German/north-German tradition — **Culinary Group D** source.
+**Inspired by**: https://www.ndr.de/ratgeber/kochen/warenkunde/Gaensebraten-zubereiten-So-wird-die-Gans-knusprig-und-zart,gans6.html (fetched 2026-10-26). NDR, the northern German public broadcaster's cooking guide. German/north-German tradition — **Culinary Group B** source.
 **Serves**: varies · **Cook**: ~1.5 h for legs; 3–4 h for a whole bird
 
 **Ingredients / elements**
@@ -102,7 +102,7 @@ loosens from the bone, which is the physical sign of collagen conversion at that
 ---
 
 ### 4. Tastybits (Germany) — Knusprige Gänsekeule aus dem Backofen
-**Inspired by**: https://www.tastybits.de/rezepte/fleisch-gefluegel/knusprige-gaensekeule-aus-dem-backofen-mit-leckerer-sauce/ (fetched 2026-10-26). Tastybits.de, recipe by Jannik Degner, 4.9/5 from 25 ratings. German Festtagsküche tradition — **Culinary Group D** source.
+**Inspired by**: https://www.tastybits.de/rezepte/fleisch-gefluegel/knusprige-gaensekeule-aus-dem-backofen-mit-leckerer-sauce/ (fetched 2026-10-26). Tastybits.de, recipe by Jannik Degner, 4.9/5 from 25 ratings. German Festtagsküche tradition — **Culinary Group B** source.
 **Serves**: 4 · **Total**: 2 h 30 min
 
 **Ingredients**

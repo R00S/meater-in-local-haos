@@ -22,7 +22,7 @@ doneness:
   max_f: 200
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 2662
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-27
 rest_time_min: 5
@@ -51,14 +51,17 @@ Anklår confit är det klassiska franska sättet att ta vara på ankans ben: fö
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Oven roast (confit) | `duck_leg_confit-oven_roast.md` | ⚠️ In progress — 2 Group B sources, needs A/C/D |
+| Oven roast (confit) | `duck_leg_confit-oven_roast.md` | ✅ 5 sources (AU, US ×2, Chinese-inspired, Sierra Leone-inspired) — groups A/B/C, no published internal temperature (rebuilt 2026-12-15) |
 
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2662
+
+Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + one finished leaf 96 + 5 leaf recipes 144 [4 at 32 + 1 at 16, threshold 4] + 3 leaf groups 96 + leaf description 32 + leaf behaviour 32 + cut preferred temperatures 64 + cut behaviour 96) = **2662**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research whether methods beyond `oven_roast` (e.g. air fryer confit, sous vide confit) have credible recipes; if so add them to `cooking_data.py` and create leaf files; then set `cooking_methods_researched: 1`
-2. Missing Groups A, C, D — add source recipes from Asian, African/Arab, and Scandinavian/Slavic traditions to `duck_leg_confit-oven_roast.md`; note that duck confit is a French technique with limited direct equivalents outside Group B
+1. The rebuilt oven-confit leaf has five fetched records, but none of the five publishes an internal or pull temperature. The older derived 85–90 °C figures were removed. Add a real source that prints a core figure if one is found; until then the leaf carries no `## Temperature consensus`.
+2. Group D is missing. Search in Swedish, Danish, Polish and Russian for a confit-style duck leg. No fetched Group D recipe was found in this pass.
+3. The leaf meets the count gate but mixes two French/European records with a Chinese-inspired and a Sierra Leone-inspired adaptation; the search log records those limits.
 

@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.11.0.34 · Home Assistant 2024.1.0+
+> **Version:** 0.11.0.35 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -792,7 +792,8 @@ mutton shoulder 1815, lamb loin roast 2655.
 0.11.0.33 rated five more pork cuts. Pork chop gained a full smoker page on four fetched US records, all at a low indirect pit, pulling around 140–145 °F; pork shoulder steak gained a fourth sous-vide record at 54 °C for 4 h while its oven-broil page remains a short two-record page. Secreto gained a fourth record in each of four pages: a Spanish braise, a Spanish charcoal grill at 62–65 °C, a Spanish oven roast at 63–65 °C, and a Danish sous vide at 60 °C. Ground pork gained a fourth pan-fry record and two new pages, grill and steam, on four records each; grill and steam are now registered methods, though the method survey is still partial. Pork sausage gained two more grill records, a fourth pan-fry record and a new oven-roast page on four records; oven roast is now registered, with the method survey still partial. The five cuts were re-rated: pork chop 863, pork shoulder steak 471, secreto 767, ground pork 1503, pork sausage 1823.
 43 cut files still carry no research rating.
 0.11.0.34 rated five more pork cuts. Cured ham gained a fourth smoker record from Canada and a new slow-cooker page on four US recipes, with slow cooker registered. Fresh ham's oven-roast page was rewritten on four fetched recipes and a new smoker page was added on four US recipes, with smoker registered. Cheek's braising page was rewritten on four fetched recipes and a new slow-cooker page was added; neither page's sources publish a core temperature, so both rely on time and tenderness. Liver was improved on both duplicate cut files: liver_pork gained four fetched pages (pan fry, pan sear, braise and oven bake), while pork_liver's two existing pan pages gained one fetched record each and two new pages (braise and oven bake). The five cuts were re-rated: cured ham 1919, fresh ham 2271, cheek 2271, liver 1407, pork liver 1343.
-38 cut files still carry no research rating.
+0.11.0.35 rated five more poultry cuts. Duck leg confit's oven-confit leaf was rebuilt on five fetched records and its derived pull temperatures were removed. Whole goose gained Chinese-American and Russian records and lost a duplicated paragraph. Goose breast lost two fabricated records per leaf and gained three real oven and two real pan-sear records, but both leaves remain short. Goose leg's two leaves were rebuilt on real goose-leg recipes, and goose thigh's eight existing records were rated with corrected group labels. The five cuts were re-rated: duck leg confit 2662, whole goose 2598, goose breast 2566, goose leg 2382, goose thigh 2230.
+33 cut files still carry no research rating.
 
 
 #### Example

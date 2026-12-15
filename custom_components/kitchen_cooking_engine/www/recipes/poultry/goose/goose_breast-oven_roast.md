@@ -9,152 +9,103 @@ cut_type: Goose
 -->
 # Goose Breast × Oven Roast — Recipe Temperature Research
 
-## Tree position
-
-| Field | Value |
-|-------|-------|
-| Category | `poultry` |
-| Cut type folder | `goose/` |
-| Cut slug | `goose_breast` |
-| Method slug | `oven_roast` |
-| File | `goose_breast-oven_roast.md` |
-| Full path | `docs/recipe_research/poultry/goose/goose_breast-oven_roast.md` |
+⚠️ **STATUS: COLLECTION IN PROGRESS** — 3 of 4–6 required source recipes collected. All three are European (Groups B and D). Needs at least one more breast-specific record; a whole-bird Chinese recipe was read but is not counted because it does not use this cut.
 
 ## Cut profile
 
-Goose breast is a rich, deeply flavoured dark meat with a substantial fat layer, similar in character to duck breast but larger and more assertively flavoured. Like duck breast, it is often served medium-rare to medium (145–155 °F / 63–68 °C) by many European chefs, though USDA guidelines require 165 °F (74 °C). The oven-roast method for goose breast mirrors duck breast technique: stovetop fat rendering followed by oven finishing. Goose breast dries out at high oven temperatures, so a moderate 350–375 °F oven with careful temperature monitoring is essential.
-
-Target internal temperature: **145–155 °F (63–68 °C)** — medium; pull at 140 °F and rest. USDA safe minimum: 165 °F (74 °C) — pull at 160 °F and rest.
+Goose breast in the oven is a fat-rendering cook that starts on the skin side. The thick subcutaneous fat cap must melt before the meat can brown, so the breast either goes into a cold oven or starts skin-side down in a cold pan and finishes in a hot oven. The meat is dense and dark, and the surface dries faster than the interior cooks. The skin is the insulator and the source of the fat that bastes the breast. Resting is short but important, because the thick muscle continues to carry heat inward after it leaves the oven.
 
 ## Styckesprofil
 
-Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att det tjocka fettlagret ska smältas ut utan att det mörka köttet torkar, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
-
-Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
+Gåsbröst i ugn är en tillagning där fettet under skinnet ska smälta ut först. Den tjocka fettkudden isolerar köttet, och därför börjar bröstet antingen i kall ugn eller med skinnsidan nedåt i kall panna och avslutas i het ugn. Köttet är tätt och mörkt, och ytan torkar snabbare än värmen når mitten. Skinnet är både isolering och den fettkälla som öser bröstet under tiden. Vilan är kort men viktig, eftersom den tjocka muskeln fortsätter att leda värme inåt efter att den lämnat ugnen.
 
 ## Source recipes
 
-### 1. Slow-Roast Duck (fat-rendering principles adapted for goose breast) (inspired by BBC Good Food)
-**Inspired by**: BBC Good Food editorial team, BBC Good Food; https://www.bbcgoodfood.com/recipes/slow-roast-duck (fetched 2025-07-15).
-**Serves**: 2–3 · **Prep**: 15 min · **Cook**: 20–25 min · **Rest**: 8–10 min
-
-> **Note**: BBC source is whole slow-roast duck. The low-and-slow fat rendering philosophy applies
-> directly to goose breast. Goose has even more fat than duck; the cold-pan stovetop render followed
-> by moderate oven finish is the correct approach. Internal target adapted for goose breast.
-
-**Temperature guidance**:
-- Stovetop render: medium-low, 12–15 min skin-side
-- Oven finish: 350 °F (177 °C), 10–15 min
-- Internal target medium: 140 °F pull → 145–150 °F rested
-- Internal target well-done: 160 °F pull → 165 °F rested
-- Time: 22–30 min total
+### 1. Roast Goose Breast with Gravy (Ester, Ester kocht, Germany)
+**Inspired by**: Ester, Ester kocht, https://www.esterkocht.com/roast-goose-breast-with-gravy-recipe/ (fetched 2026-12-15). German home-cooking site — **Culinary Group B**.
+**Serves**: 12 · **Prep**: 30 min · **Cook**: 2 hr 45 min · **Rest**: not stated
 
 **Ingredients**
-- 2 skin-on, boneless goose breasts (8–12 oz / 225–340 g each)
-- Generous sea salt and freshly ground black pepper
-- ½ tsp ground cumin or juniper berries, crushed
-- 1 tbsp honey (for glaze, optional)
-- Fresh thyme or rosemary
+- 250 ml apple juice
+- 250 ml water
+- 4 goose breasts, about 1 kg each
+- 200 g celery root, peeled and sliced
+- 3 medium onions, cut into pieces
+- 2 medium carrots, cut into pieces
+- 3 medium apples
+- 1 tbsp mugwort
+- Salt and freshly ground pepper
 
 **Method**
-1. Pat goose breasts completely dry. Score skin in diagonal cross-hatch ¼ inch deep; do not pierce meat.
-2. Season generously all over with salt, pepper, and cumin/juniper.
-3. Place skin-side down in a cold, heavy oven-safe skillet. Do not preheat.
-4. Set heat to medium-low. Render fat 12–15 minutes, pouring off excess every 4–5 minutes.
-5. Preheat oven to 350 °F (177 °C) during stovetop render.
-6. When skin is golden and fat rendered, flip to flesh side for 2 minutes.
-7. Transfer skillet to oven. Roast skin-side up 10–15 min until internal temp reaches pull point.
-8. Optional: brush honey over skin in last 2 minutes.
-9. Rest 8–10 minutes on a rack. Slice against the grain and serve.
+1. Rub the breasts with salt, pepper and mugwort. Set them skin-side up in a roasting pan and scatter the onion, carrot, celery root and whole apples around them.
+2. Pour the water and apple juice into the pan. Put the pan in a cold oven, turn it to **180 °C / 356 °F** top-and-bottom heat (160 °C / 320 °F convection), and bake 1 hour.
+3. Spoon some sauce over each breast and bake **1 hour more**.
+4. Skim most of the fat from the drippings, spoon sauce over the breasts again, and bake **30 minutes**.
+5. Raise the oven to **200 °C / 392 °F** grill setting (180 °C convection) and brown the skin for about **15 minutes**, watching closely. Transfer the breasts to another pan.
+6. Insert the MEATER probe into the thickest part of the breast, away from the bone and the fat cap, before the final browning stage.
+7. For gravy, add about 250 ml water to the used pan, scrape up the browned bits, boil and skim the fat.
+8. **Pull temperature: not stated by source.** The source times the bake and watches the skin colour, but prints no core figure.
+9. Final serving temperature: **not stated by source**. Remove the meat from the bone, slice and serve with the gravy.
 
 ---
 
-### 2. Goose Breast Oven Roast (inspired by Classic Culinary Technique)
-**Inspired by**: Documented culinary technique for goose breast; general knowledge synthesis.
-**Serves**: 2–3 · **Prep**: 10 min · **Cook**: 25–30 min · **Rest**: 8–10 min
-
-**Temperature guidance**:
-- Stovetop render: medium-low 12–15 min
-- Oven: 375 °F (190 °C), 10–15 min
-- Internal medium: 145–150 °F (63–65 °C)
-- Internal well-done: 165 °F (74 °C)
+### 2. Roast Goose Breast with Apples and Raisins (Anna Gaze, Cuisine Fiend, United Kingdom)
+**Inspired by**: Anna Gaze, Cuisine Fiend, https://www.cuisinefiend.com/736/roast-goose-breast-with-apples-and-raisins (fetched 2026-12-15). British site — **Culinary Group B**.
+**Serves**: 2 · **Prep**: not stated · **Cook**: about 40 min · **Rest**: 10 min
 
 **Ingredients**
-- 2 goose breasts, skin-on, boneless
-- Kosher salt, black pepper
-- 1 tbsp butter, 2 sprigs thyme, 1 garlic clove
-- 60 ml port or red wine for pan sauce
+- 1 goose breast fillet, about 450 g
+- Salt and black pepper
+- 1 tsp butter
+- 2 medium eating apples, peeled, cored and diced
+- 2 tbsp raisins or sultanas
+- ½ tsp mixed spice
+- ½ cinnamon stick
+- 60 ml dry red wine
+- 120 ml chicken stock
+- 1 tbsp apple marmalade or apricot jam
 
 **Method**
-1. Dry-brine goose breasts with salt 2–24 hours refrigerated (recommended for goose — helps render fat and season deeply).
-2. Score skin; season with pepper.
-3. Cold-pan skin-side down, medium-low heat; render 12–15 min; drain fat.
-4. Flip, baste with butter, thyme, garlic for 2 min.
-5. Transfer to 375 °F oven skin-side up; roast 10–14 min.
-6. Pull at 140 °F (medium) or 160 °F (well-done); rest 8–10 min.
-7. Deglaze pan with port, reduce by half, mount with cold butter for sauce.
-8. Slice thin against the grain; serve skin-side up.
+1. Score the goose skin in a criss-cross pattern without cutting the meat. Season both sides with salt and pepper.
+2. Melt the butter in a skillet, add the apples, raisins, mixed spice and cinnamon, cover and cook over medium-high heat for **5 minutes**.
+3. Add the wine and let it cook off. Pour in the stock, lower the heat and simmer until the liquid is absorbed. Stir in the marmalade and keep warm.
+4. Put the goose skin-side down in a cold frying pan over medium heat. Render the fat gently and crisp the skin for **about 10 minutes**.
+5. Heat the oven to **240 °C / 475 °F**. Transfer the goose skin-side up to a clean roasting tray and roast **5 minutes for rare** or **10 minutes for medium**.
+6. Insert the MEATER probe into the thickest part of the breast, away from the bone, when it goes into the oven.
+7. Rest in a warm place for **10 minutes**.
+8. **Pull temperature: not stated by source.** The source gives the oven time for rare or medium, but no core figure.
+9. Final serving temperature: **not stated by source**. Slice the fillet and top with the apple and raisin mixture.
 
 ---
 
-### 3. 烤鹅 Roast Goose (Chinese whole-bird roast technique) (inspired by Xiachufang)
-**Inspired by**: User recipe adapted from Le Creuset UK, published on Xiachufang.com; https://m.xiachufang.com/recipe/107284834/ (fetched 2026-04-24, language: Chinese — ingredients and method translated below). *Whole-bird recipe; method and temperatures apply directly to breast portions — reduce time proportionally.*
-**Serves**: 4–6 (whole bird) · **Prep**: 20 min · **Cook**: 15 min + 20 min/kg · **Rest**: 15 min
+### 3. Goose Dinner — Goose Breast with Gravy (John Duxbury, SwedishFood.com, Sweden)
+**Inspired by**: John Duxbury, SwedishFood.com, https://www.swedishfood.com/mains/goose-dinner (fetched 2026-12-15). Swedish recipe — **Culinary Group D**.
+**Serves**: 4 · **Prep**: dry the skin overnight + 30 min · **Cook**: about 15–25 min · **Rest**: at least 10 min
 
-**Temperature guidance**:
-- Oven initial: 190 °C (374 °F) for 15 minutes (high heat to set skin)
-- Oven main: reduce to 170 °C (338 °F); cook ~20 min per kg of bird weight
-- Glaze: honey + mead (or honey + rice wine mixture) applied every 20 minutes during roasting
-- Internal target: **72–74 °C (162–165 °F)** — confirmed in recipe tip; "clear juices when pierced"
-- Rest: 15 minutes before carving; retains moisture
+**Ingredients**
+- 2 goose breasts, at least 350 g each
+- Salt and black pepper
+- 1 shallot, peeled and sliced
+- 250 ml goose or chicken stock
+- 60 ml port
+- 60 ml madeira
+- 1 small sprig thyme
+- 120 ml cream
+- 1 tbsp blackcurrant jelly
+- 2 tsp corn flour mixed with a little water
+- 1 tsp cognac or calvados
 
-**Ingredients** *(translated from Chinese)*
-- 1 whole goose (~3–4 kg), or goose breast portions
-- 1 carrot, halved lengthways
-- 1 onion, halved
-- ½ fennel bulb, halved crossways
-- 1 head garlic, halved crossways
-- 2 tbsp canola (rapeseed) oil
-- 1 lemon, halved
-- Small handful fresh coriander (cilantro)
-- 3 tbsp honey
-- 3 tbsp mead or dry rice wine (Shaoxing)
-
-**Method** *(translated from Chinese)*
-1. Preheat oven to 190 °C (374 °F).
-2. Untie the goose legs so they spread open — ensures even heat distribution.
-3. Peel and halve carrot, onion, fennel, and garlic; place in roasting tray, drizzle with oil but do not season yet.
-4. Place goose on top of the vegetables. Squeeze lemon halves over the bird; tuck squeezed lemon halves and coriander inside the cavity.
-5. Mix honey and mead/wine; reserve for glazing.
-6. Roast at 190 °C for 15 minutes; then reduce oven to 170 °C.
-7. Continue roasting ~20 min per kg of bird weight; apply honey glaze every 20 minutes during this phase, turning bird golden all over.
-8. Test doneness by piercing the thickest part of the thigh/breast: **juices should run clear** and internal temperature should read **72–74 °C (162–165 °F)**.
-9. Rest 15 minutes before carving.
-10. *For breast portions only*: use same temperatures; cook ~25–35 min per 400–600 g breast portion from room temperature.
-
----
-> bbcgoodfood.com/recipes/roast-goose-breast returned 404 (fetched 2025-07-15).
-> Candidate sources to retry: seriouseats.com/goose-breast, greatbritishchefs.com/goose-breast
+**Method**
+1. Wipe the breasts dry and leave uncovered in the refrigerator for a few hours or overnight. Score the fat at 3 mm intervals without cutting the meat, season and bring to room temperature for 30 minutes.
+2. Place the breasts skin-side down in a large cold frying pan over low to medium-low heat and press flat. After about **5 minutes**, raise the heat to medium-high and fry **10–15 minutes**, pouring off the fat, until the skin is crisp.
+3. Turn the breasts and seal the meat side for **1 minute**. Transfer to the oven and cook **5–6 minutes for rosy pink flesh** or **10–12 minutes for medium**. When using a probe, insert it into the thickest part of the breast, away from the bone.
+4. **Pull at 54 °C / 130 °F for rare, 60 °C / 140 °F for medium, or 68 °C / 155 °F for well done.**
+5. Rest at least **10 minutes**.
+6. For gravy, soften the shallot in a little goose fat, add the stock, port, madeira and thyme, and simmer 15 minutes. Add the cream, reheat, add the blackcurrant jelly and cornflour slurry, and stir until thick. Sieve, season and add the cognac or calvados.
+7. Final serving temperature: **54–68 °C / 130–155 °F**, according to the chosen doneness. Slice the breasts and serve with the gravy.
 
 ---
 
-## Temperature summary
+## Collection status and search log
 
-| Source | Country | Method temp | Weight/Thickness | Time | Target internal |
-|--------|---------|-------------|-----------------|------|-----------------|
-| BBC adaptation | UK | 350 °F oven after render | 8–12 oz | 22–30 min total | 140 °F pull → 145–150 °F rested |
-| Classic culinary technique | International | 375 °F oven after render | 8–12 oz | 25–30 min total | 140–160 °F pull → 145–165 °F rested |
-| Xiachufang (下厨房) | China | 190 °C then 170 °C (374→338 °F) | ~400–600 g breast portion | 25–35 min | 72–74 °C (162–165 °F) |
-| USDA minimum | USA | Any | Any | Any | 165 °F (74 °C) |
-
-**Recommended MEATER settings**:
-- **Medium** (chef-preferred): Set alert at **140 °F (60 °C)** → pull, rest 8–10 min → carryover to ~148 °F (64 °C)
-- **Well-done** (USDA safe): Set alert at **160 °F (71 °C)** → pull, rest → carryover to 165 °F (74 °C)
-- Rest 8–10 minutes minimum
-
-## Notes
-
-- Goose breast fat cap is often thicker than duck; allow extra rendering time.
-- Do not cook at high heat — goose breast protein is dense and dries out rapidly above 160 °F.
-- Save rendered goose fat: superb for roasting potatoes, confit, and sautéing.
-- Goose breast pairs well with fruit sauces (cherry, lingonberry, plum) and earthy spices (juniper, allspice).
+Fetched 2026-12-15: Ester kocht (Germany), Cuisine Fiend (UK) and SwedishFood.com (Sweden). All three use goose breast, and the Swedish record publishes 54/60/68 °C; the other two publish no core figure. Two older records in this file were not breast recipes: one was an adaptation from whole roast duck and one was labelled only "classic culinary technique". Both are removed. A Chinese whole-bird roast goose page (Xiachufang) was also read, but it is not a breast recipe and is not counted. The leaf remains short of the four-record floor. No temperature consensus table is drawn.

@@ -22,15 +22,11 @@ cut_type: Goose
 
 ## Cut profile
 
-A whole goose (typically 4–6 kg / 9–13 lb) is by far the fattiest of the common roasting birds — a significant proportion of its body weight is subcutaneous fat that must be rendered away during cooking. This sets it apart from chicken and turkey: the cook's main task is not to avoid dryness but to efficiently remove vast quantities of fat while keeping the dark, richly flavoured meat from toughening. Goose legs and thighs need 165–175 °F (74–79 °C) to become tender; the breast is best at a lower temperature but in whole-bird cookery inevitably finishes higher. The USDA minimum for whole goose (like all whole poultry) is **165 °F (74 °C)** measured deep in the thigh without touching bone. Many European recipes roast to 175–185 °F (80–85 °C) in the thigh to ensure the dark meat is fully tender and the fat rendered. Carryover adds 3–5 °C after resting.
-
-A medium goose (4.5 kg / 10 lb) typically takes 2.5–3 hours at 190 °C (375 °F) when started breast-side-up. Fat must be drained from the roasting tin every 30–45 minutes or it will smoke aggressively.
+A whole goose in the oven is a fat-rendering problem before it is a roasting problem. The bird carries a thick subcutaneous fat layer, so the cook starts it hot or pricks the skin to let the fat escape, then lowers the oven to cook the dark legs through. The breast finishes above the rare point in whole-bird cookery, which is why several recipes separate the breast from the leg temperature. The oven needs a deep tray to catch the fat, and the rendered fat is drained or ladled off during the roast so it does not smoke. Resting is long — 20–40 minutes — because the large carcass carries heat inward for a long time.
 
 ## Styckesprofil
 
-Ugnsrostning värmer jämnt från alla håll och torkar ytan långsamt. För den här detaljen betyder det att underhudsfettet ska renderas bort utan att det mörka köttet blir segt, och metoden ställer därför krav på att värmen hålls jämn och att ytan inte bränns innan mitten är klar.
-
-Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mät i den tjockaste delen och låt köttet vila före servering.
+En hel gås i ugn är först en fråga om att få ut fettet och sedan om rostning. Gåsen bär ett tjockt lager underhudsfett, så skinnet prickas och ugnen startar hett innan värmen sänks för att få de mörka benen genomkokta. Bröstet blir klart över den rosa punkten när fågeln steks hel, och därför mäter recepten bröst och lår var för sig. En djup form fångar upp fettet, som öses av under rostningen så att det inte bränns. Vilan är lång, tjugo till fyrtio minuter, eftersom den stora kroppen leder värme inåt länge.
 
 ## Source recipes
 
@@ -133,6 +129,69 @@ Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mä
 
 ---
 
+### 4. Chinese-Style Orange and Five-Spice Roast Goose (Sarah, The Woks of Life, Chinese-American)
+**Inspired by**: Sarah, The Woks of Life, https://thewoksoflife.com/orange-five-spice-roast-goose-potatoes (fetched 2026-12-15). Chinese-American family recipe — **Culinary Group A**.
+**Serves**: 6–8 · **Prep**: 30 min, optional overnight marinade · **Cook**: about 2 hr · **Rest**: 20 min
+
+**Ingredients**
+- 1 whole goose, about 10 lb
+- 2 oranges, zested and quartered
+- 1½ tsp salt, plus more for the cavity
+- ¼ tsp pepper
+- 2 tsp sugar
+- 2 tsp five-spice powder
+- 1 tbsp Shaoxing wine or dry sherry
+- 1 tbsp soy sauce
+- 5 garlic cloves, minced
+- 3 slices ginger
+- 2 scallions, cut into 4-inch lengths
+- 3 lb potatoes, quartered
+- Fresh rosemary, thyme or sage for the potatoes
+
+**Method**
+1. Bring the goose close to room temperature. Remove the neck and giblets, trim the large interior fat pads, rinse and pat dry; tuck the neck skin under the bird.
+2. Mix the orange zest with 1½ tsp salt, pepper, sugar, five-spice, wine and soy sauce. Salt the cavity and rub it with garlic; fill with ginger, scallions and the quartered oranges.
+3. Rub the orange-spice mixture over the goose and leave 30 minutes or marinate overnight. Heat the oven to **450 °F / 230 °C**.
+4. Insert the MEATER probe deep into the thigh, away from the bone. Roast **10 minutes at 450 °F / 230 °C**, then lower the oven to **350 °F / 190 °C** and roast **10–12 minutes per pound**, about **1 hour 45 minutes to 2 hours** for a 10-lb goose.
+5. Baste every 30 minutes. Halfway through, tent the breast loosely with foil and remove 3 tbsp goose fat.
+6. Toss the potatoes with the fat, salt, pepper and herbs and roast them beside the goose for its last 30 minutes. Raise the oven to **400 °F / 205 °C** to finish the potatoes.
+7. **Pull at 165–170 °F / 74–77 °C in the thigh.** The source gives this thigh figure as the doneness point.
+8. Rest **20 minutes**, then carve and serve.
+9. Final serving temperature: **165–170 °F / 74–77 °C** (thigh, rested).
+
+---
+
+### 5. Roast Goose — Russian Style (Peter's Food Adventures, Russian)
+**Inspired by**: Peter's Food Adventures, https://petersfoodadventures.com/roast-goose/ (fetched 2026-12-15). Russian-style recipe — **Culinary Group D**.
+**Serves**: 6–8 · **Prep**: overnight dry brine + 2 hr tempering · **Cook**: about 2–2½ hr · **Rest**: 20–30 min
+
+**Ingredients**
+- 1 whole goose, about 9 lb / 4 kg
+- 3 tbsp kosher salt
+- 4 garlic cloves, minced
+- 1 tsp ground black pepper
+- 4 Granny Smith or Antonovka apples
+- 2½ cups Russian sauerkraut, drained and squeezed dry
+- 1 large onion, diced
+- 1 tsp caraway seeds
+- 2 tbsp butter
+- 1 cup water or stock
+- 8 potatoes, quartered (optional)
+- 2 apples and 1 onion for the roasting pan (optional)
+- Dill or parsley for garnish
+
+**Method**
+1. The day before, trim the wing tips and neck if attached, trim excess neck skin and dry the goose. Rub salt inside, outside and under the skin. Refrigerate uncovered on a rack **12–24 hours**.
+2. Take the goose out **2 hours** before cooking. Prick the skin without piercing the meat. Mix the garlic and pepper and rub over and under the skin.
+3. Melt the butter and cook the onion about **7 minutes**. Mix with the diced apples, sauerkraut, caraway and a pinch of salt and pepper.
+4. Heat the oven to **400 °F / 200 °C**. Fill the cavity about two-thirds full with the sauerkraut mixture and tie the legs.
+5. Put the goose breast-side down on a rack in a roasting pan, add 1 cup water or stock and optional apples, onion and potatoes. Roast **30 minutes at 400 °F / 200 °C**. Turn breast-side up, lower the oven to **325 °F / 165 °C** and continue roasting; check the temperature **1 hour 45 minutes after turning**. Baste every 30 minutes and tent with foil if the skin browns too quickly. Insert the MEATER probe into the thickest thigh, away from the bone.
+6. **Pull at 165–175 °F / 74–79 °C in the thickest leg/thigh.** The source gives **130–135 °F / 54–57 °C** for the breast if you remove it first; for the whole bird, wait for the leg temperature.
+7. Rest the goose, covered, **20–30 minutes**. Save the rendered fat.
+8. Final serving temperature: **165–175 °F / 74–79 °C** (thigh, rested).
+
+---
+
 ## Temperature summary
 
 | Source | Method temp | Weight | Total time | Target internal |
@@ -140,6 +199,8 @@ Sätt ugnen så att ytan hinner få färg, och öppna inte luckan i onödan. Mä
 | Heston Blumenthal | 230 °C → 190 °C (446 °F → 375 °F) | 4.5–5 kg | ~2.5–3 hr | 160 °F pull → 165 °F rested |
 | Nigel Slater (slow) | 170 °C (338 °F) + optional blast | 4–4.5 kg | ~3–3.5 hr | 170–175 °F (77–79 °C) thigh |
 | Signe Johansen (Nordic) | 200 °C → 160 °C (392 °F → 320 °F) | ~5 kg | ~3–3.5 hr | 165–175 °F (74–79 °C) thigh |
+| The Woks of Life (Chinese-American) | 230 °C → 190 °C (446 → 375 °F) | ~4.5 kg | ~1 hr 45 min–2 hr | 165–170 °F (74–77 °C) thigh |
+| Peter's Food Adventures (Russian) | 200 °C → 165 °C (400 → 325 °F) | ~4 kg | ~2–2½ hr | 165–175 °F (74–79 °C) thigh; breast 130–135 °F (54–57 °C) |
 | USDA minimum | Any | Any | Any | 165 °F (74 °C) |
 
 **Recommended MEATER settings for whole goose**:

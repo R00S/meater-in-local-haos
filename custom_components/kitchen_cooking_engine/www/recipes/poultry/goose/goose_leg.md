@@ -32,7 +32,7 @@ doneness:
   max_f: 180
   usda_safe: true
   recommended: true
-improvement_potential: unrated
+improvement_potential: 2382
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -53,16 +53,19 @@ Gåsklubban — hela benet med lår och underben — är ett stort, segt och myc
 
 ## Research files by cooking method
 
-- [Braise](./goose_leg-braise.md)
-- [Oven Roast](./goose_leg-oven_roast.md)
+- [Braise](./goose_leg-braise.md) — 3 sources (Poland, US ×2); ⚠️ short of the four-record floor; groups B/D; rewritten 2026-12-15
+- [Oven Roast](./goose_leg-oven_roast.md) — 4 sources (Poland, Germany, China, Canada); groups A/B/D; rewritten 2026-12-15
+
 ## Improvement potential
 
-Not yet rated under the current system — read the criteria in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and record a reading before using this file to order the queue.
+2382
+
+Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + one finished leaf 96 + one short leaf 8 + 7 leaf recipes 224 [braise 3 × 32; oven 4 × 32] + 5 leaf groups 160 + 2 leaf descriptions 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2382**.
 
 ### Improvement priorities
 
-1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
-2. Missing Culinary Group B and Culinary Group C tradition(s) — add Culinary Group B and Culinary Group C source recipes to method leaf files — each tradition needs at least one recipe across the method files
-3. Method file `goose_leg-braise.md` copies parent cut profile — rewrite `goose_leg-braise.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
+1. The braise leaf has 3 goose-leg records; add one more. An earlier duck-leg recipe was removed because it is a different cut.
+2. Group C is missing; add a Levantine, Turkish, Persian or North African goose-leg record.
+3. Only the Chinese oven record publishes an internal figure (80–85 °C). The three braise records and the other oven records do not, so no consensus table is drawn.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -81,7 +81,7 @@ and the fruit bed is doing the basting that a sauce would do in a braise.*
 ---
 
 ### 3. Ester kocht (Germany) — Gänsekeule im Backofen ohne Anbraten
-**Inspired by**: https://www.esterkocht.com/gaensekeule-im-backofen-ohne-anbraten/ (fetched 2026-10-26). Ester kocht (German home-cooking blog), 4.91 from 21 votes. Franconian Sunday-roast tradition — **Culinary Group D** source.
+**Inspired by**: https://www.esterkocht.com/gaensekeule-im-backofen-ohne-anbraten/ (fetched 2026-10-26). Ester kocht (German home-cooking blog), 4.91 from 21 votes. Franconian Sunday-roast tradition — **Culinary Group B** source.
 **Serves**: 6 · **Prep**: 20 min · **Cook**: 2 h 15 min
 
 **Ingredients**
