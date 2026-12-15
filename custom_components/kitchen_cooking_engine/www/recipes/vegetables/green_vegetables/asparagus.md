@@ -30,7 +30,7 @@ doneness:
   max_f: 212
   usda_safe: true
   recommended: true
-improvement_potential: 1690
+improvement_potential: 1714
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -57,7 +57,7 @@ Sparris är en vårgrönsak som i Sverige är som bäst i maj och juni, och som 
 
 1690
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 312 [2×96 + 2×48] + 16 leaf recipes 384 + 8 leaf groups 256 + 4 leaf descriptions × 2 languages 256 + 5 leaf preferred-temperature languages 160 + cut preferred temperatures 64 + safe temperature 32) = **1690**.
+Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 [2×96 + 2×48] + 16 leaf recipes 384 + 8 leaf groups 256 + 4 leaf descriptions × 2 languages 256 + 5 leaf preferred-temperature languages 160 + cut preferred temperatures 64 + safe temperature 32) = **1714**.
 
 ### Improvement priorities
 

@@ -10,7 +10,7 @@ cut_type: Alliums
 # Roasted Onion × Saute — Recipe Temperature Research
 
 ## Cut profile
-Onions (*Allium cepa*) sautéed as a roasted-style preparation — thick wedges, large rounds, or quartered halves sautéed at medium-high heat in a pan — occupy the territory between caramelised onion (slow-cooked strips) and grilled whole onion. The goal is pieces that brown deeply and develop a caramelised crust while the interior softens and sweetens. This preparation is distinct from the slow caramelised-onion technique (which uses thin slices and low heat) and from grilling (which uses live fire). Internal temperature for fully sautéed onion wedges or rounds with a good crust: 86–92 °C (187–198 °F). MEATER probe inserted horizontally into the thickest wedge near the centre of the pan.
+Sautéing onions in a skillet over medium to medium-high heat softens the slices and lightly browns them without turning them into a slow caramelised confit. The onions are sliced or cut into wedges, coated in oil or butter, and stirred often so they cook evenly. The sources judge by softness, translucency and light browning; one notes the onions should keep some shape and crunch. The cut's probe target is 86–92 °C, with the probe laid horizontally into the thickest piece.
 
 ## Styckesprofil
 
@@ -18,28 +18,41 @@ Sauterad lök i rostningsstil — tjocka klyftor, stora rundlar eller kvartsade 
 
 ## Source recipes
 
-### 1. Cōng Bào Ròu (葱爆肉 — Chinese sautéed scallion/onion, veg adaptation) (inspired by Fuchsia Dunlop)
-**Inspired by**: Fuchsia Dunlop, *Every Grain of Rice: Simple Chinese Home Cooking* (W. W. Norton, 2012)
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 6–8 min · **Rest**: 1 min
+### 1. Sautéed Onions (Cheryl Malik, 40 Aprons, United States)
+**Inspired by**: Cheryl Malik, 40 Aprons, https://40aprons.com/sauteed-onions/ (first published 2021-07-21; updated 2026-12-09; fetched 2026-12-15). American home cooking — **Culinary Group B**.
+**Serves**: 6 · **Prep**: not stated · **Cook**: 15 min · **Rest**: not stated
 
 **Ingredients**
-- 500 g large spring onions or large bulb onions, cut into 3 cm sections (white and green parts)
-- 3 tbsp neutral oil (peanut or sunflower)
-- 3 garlic cloves, thinly sliced
-- 1 tsp finely grated fresh ginger
-- 2 tbsp light soy sauce (生抽)
-- 1 tbsp dark soy sauce (老抽) for colour
-- 1 tbsp Shaoxing rice wine
-- 1 tsp caster sugar
-- ½ tsp toasted sesame oil, to finish
+- 1 tbsp olive oil
+- 1 tbsp butter, or vegan butter
+- 3 onions, sliced (size not specified)
+- ½ tsp salt
 
 **Method**
-1. Separate the onion pieces; pat completely dry.
-2. Heat a wok or wide, heavy frying pan over maximum heat until smoking. Add oil; heat until it shimmers.
-3. Add the onion pieces. Insert the MEATER probe horizontally into one of the thicker pieces near the centre of the wok.
-4. Stir-fry without stirring for 1 minute, then toss every 30 seconds for 3–4 more minutes until the pieces are charred and blistered at the edges and beginning to soften.
-5. Add garlic and ginger; stir-fry 20 seconds. Add soy sauces, Shaoxing wine and sugar; toss vigorously for 1 minute until the sauce caramelises and glosses the onion.
-6. **Pull at 80–86 °C (176–187 °F).** Dunlop targets a tender-crisp result — soft throughout but with some charred-crisp spots at the edges. Drizzle sesame oil; toss once. Final serving temperature: **80–86 °C / 176–186 °F** (charred, sweet-savoury, soy-glossed, serve immediately).
+1. Heat the olive oil and butter in a large, heavy-bottomed skillet over **medium heat**. Add the onions and toss to coat.
+2. Cook **10 minutes**, stirring every 1–2 minutes. Sprinkle with salt and cook **5 minutes more**, or until the desired doneness. Lower the heat if they brown too quickly.
+3. The source describes the result as tender, with the onions retaining some shape and a little crunch. Insert the MEATER probe into the thickest onion slice if using one. **Pull temperature: not stated by source**; the source judges by desired doneness and tenderness.
+4. Final serving temperature: **not stated by source**. Serve hot.
+
+---
+
+### 2. Sautéed Onions (Rachel Gurk, Rachel Cooks, United States)
+**Inspired by**: Rachel Gurk, Rachel Cooks, https://www.rachelcooks.com/sauteed-onions/ (first published 2024-06-26; updated 2026-07-17; fetched 2026-12-15). American — **Culinary Group B**.
+**Serves**: 8 · **Prep**: not stated · **Cook**: 10–15 min · **Rest**: not stated
+
+**Ingredients**
+- 2 lb onions, about 3 medium or 2 large
+- 2 tbsp olive oil or unsalted butter, preferably 1 tbsp of each
+- ½ tsp kosher salt, more if desired
+- ¼ tsp coarsely ground black pepper, more if desired
+- 1 tbsp balsamic vinegar, optional
+
+**Method**
+1. Peel and thinly slice the onions into ¼-inch-thick rings or half-moons.
+2. Heat the oil or butter in a large skillet over **medium heat**. Add the onions, stir to coat and sprinkle with salt and pepper.
+3. Cook over **medium heat for 10–15 minutes**, stirring frequently, until soft, translucent and lightly browned. Reduce to medium-low if browning too quickly; raise to medium-high for browner onions. Stir in the optional balsamic vinegar during the last few minutes; taste and adjust the seasoning.
+4. Insert the MEATER probe into the thickest onion slice if using one. **Pull temperature: not stated by source**; the source judges by softness, translucency and light browning.
+5. Final serving temperature: **not stated by source**. Serve hot.
 
 ---
 
