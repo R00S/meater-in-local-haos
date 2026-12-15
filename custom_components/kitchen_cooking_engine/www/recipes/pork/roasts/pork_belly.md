@@ -69,7 +69,7 @@ Sidfläsk är grisens buksida — skiktet av fett och magert kött mellan bringa
 
 -385
 
-Rated 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 8 finished leaves 768 + 39 leaf recipes 1248 + 16 leaf groups 512 + 12 leaf descriptions (4 English + 8 Swedish) 384 + 8 leaf preferred-temperature languages 256 + 11 leaf behaviour languages 352 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **−385**.
+Improvement potential measured 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 8 finished leaves 768 + 39 leaf recipes 1248 + 16 leaf groups 512 + 12 leaf descriptions (4 English + 8 Swedish) 384 + 8 leaf preferred-temperature languages 256 + 11 leaf behaviour languages 352 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **−385**.
 
 ### Improvement priorities
 

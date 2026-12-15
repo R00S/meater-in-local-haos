@@ -58,7 +58,7 @@ En hel gås är den fetaste av de vanliga stekfåglarna: en stor del av vikten �
 
 2438
 
-Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + one finished leaf 96 + 5 leaf recipes 144 [4 at 32 + 1 at 16, threshold 4] + 3 leaf groups 96 + leaf description × 2 languages 64 + leaf temperature discussion 32 + leaf behaviour × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2438**.
+Improvement potential measured 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + one finished leaf 96 + 5 leaf recipes 144 [4 at 32 + 1 at 16, threshold 4] + 3 leaf groups 96 + leaf description × 2 languages 64 + leaf temperature discussion 32 + leaf behaviour × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2438**.
 
 ### Improvement priorities
 

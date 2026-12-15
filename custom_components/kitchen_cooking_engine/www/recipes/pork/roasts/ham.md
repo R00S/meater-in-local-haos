@@ -98,7 +98,7 @@ surveys for `grill`, `pressure_cooker` or `sous_vide` are exhausted.
 
 1631
 
-Rated 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 3 finished leaves 288 + 15 leaf recipes 480 + 6 leaf groups 192 + 3 leaf descriptions × 2 languages 192 + 2 leaf temperature discussions 64 + 6 leaf behaviour descriptions 192 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **1631**.
+Improvement potential measured 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 3 finished leaves 288 + 15 leaf recipes 480 + 6 leaf groups 192 + 3 leaf descriptions × 2 languages 192 + 2 leaf temperature discussions 64 + 6 leaf behaviour descriptions 192 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **1631**.
 
 ### Improvement priorities
 

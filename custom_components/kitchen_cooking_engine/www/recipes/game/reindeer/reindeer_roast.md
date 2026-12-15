@@ -90,7 +90,7 @@ kompakt och går mycket snabbare per kilo. Sond från den tjocka änden in i mit
 
 ## Improvement potential
 
-**2711** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
+**2711** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 104 leaves (oven roast finished at 96, the smoker stub at 8; no braise leaf exists), 160 records (five in the oven roast leaf at 32 each), 64 culinary groups (Groups D and B in that leaf), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from a 54 °C pull to the Norwegian 75 °C band), and 96 leaf certificate rows (oven roast only).
 

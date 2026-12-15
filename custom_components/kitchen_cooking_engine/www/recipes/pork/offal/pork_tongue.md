@@ -49,7 +49,7 @@ Fläsktunga är den mindre och mildare släktingen till nöttungan, men struktur
 
 2431
 
-Rated 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 2 finished leaves 192 + 9 leaf recipes 288 + 7 leaf groups 224 + 2 leaf descriptions × 2 languages 128 + leaf preferred-temperature discussion 32 + safe temperature 32) = **2431**.
+Improvement potential measured 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 2 finished leaves 192 + 9 leaf recipes 288 + 7 leaf groups 224 + 2 leaf descriptions × 2 languages 128 + leaf preferred-temperature discussion 32 + safe temperature 32) = **2431**.
 
 ### Improvement priorities
 

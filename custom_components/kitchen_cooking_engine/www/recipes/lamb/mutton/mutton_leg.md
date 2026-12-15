@@ -77,7 +77,7 @@ Fårlår är bakdelen på ett äldre får — ofta hel, med ben, 2–3 kg — oc
 
 ## Improvement potential
 
-**2551** under the current system (base 3455). The reading counts: the cut-file row (128); one stub (8) and one finished leaf (96); the leaf recipe rows and their group bonuses (oven roast 5 × 32 + A,B,C,D = 288); cut temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the one leaf certificate row (96).
+**2551** under the current system (base 3455). The improvement potential counts: the cut-file row (128); one stub (8) and one finished leaf (96); the leaf recipe rows and their group bonuses (oven roast 5 × 32 + A,B,C,D = 288); cut temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the one leaf certificate row (96).
 
 ### Improvement priorities
 

@@ -82,7 +82,7 @@ Rökt skinka är grisens bakben som saltats och rökts, och den är oftast färd
 
 ## Improvement potential
 
-Rated **1919** on 2026-12-15 under the current potential scale. The cut has three finished method leaves — oven roast, smoker and slow cooker — with **12 source records** across **5 culinary-group placements** (oven A/B/D, smoker B, slow cooker B). All three leaves meet the four-record floor. The remaining gaps keep the rating below the top of the scale: Culinary Group C is still absent from the whole cut, there is no Group A record on the moist-heat methods, and `cooking_methods_researched` stays 0 because boil/poach and grill have not been leafed.
+Improvement potential measured **1919** on 2026-12-15 under the current potential scale. The cut has three finished method leaves — oven roast, smoker and slow cooker — with **12 source records** across **5 culinary-group placements** (oven A/B/D, smoker B, slow cooker B). All three leaves meet the four-record floor. The remaining gaps keep the improvement potential below the top of the scale: Culinary Group C is still absent from the whole cut, there is no Group A record on the moist-heat methods, and `cooking_methods_researched` stays 0 because boil/poach and grill have not been leafed.
 
 ### Integrity work recorded this pass
 

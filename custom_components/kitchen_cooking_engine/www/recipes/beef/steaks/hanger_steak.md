@@ -72,7 +72,7 @@ How the number was reached is written in the branch timeline, `docs/22f5f8cd174e
 
 ### Improvement priorities
 
-1. **All four leaves are finished.** Each of the four carries a `## Temperature consensus` table built from its own records and a description of what the method does to this cut; the system credits four finished leaves (384) where the last pass credited four stubs (32). The 26 leaves of the five cuts rated on 2026-12-13 were closed the same way.
+1. **All four leaves are finished.** Each of the four carries a `## Temperature consensus` table built from its own records and a description of what the method does to this cut; the system credits four finished leaves (384) where the last pass credited four stubs (32). The 26 leaves of the five cuts measured on 2026-12-13 were closed the same way.
 2. **No leaf carries a culinary-group record in Group D.** The four leaves run on American, British, French and Australian books plus one Korean record; Swedish, Danish or Polish hanger steak pages were not found in this pass. The cut is sold in Sweden as *njurtapp* and often has to be ordered.
 3. **The method survey is still open.** `cooking_methods_researched` stays 0: the four declared methods were not re-searched this pass, and no page found a fifth.
 4. **The Swedish rows are not counted yet.** Every leaf's `## Styckesprofil` states the method's own band and the carryover it gives, but none of them argues why that figure belongs to the method, and no leaf has a Swedish consensus table. That is 96 per leaf — description, temperature and behaviour — still on the table.

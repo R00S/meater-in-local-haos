@@ -77,9 +77,9 @@ Bogskiva, eller halskotlett, skärs av grisens bog och nacke — det svenska fra
 
 ## Improvement potential
 
-**Rating: 471** (base 3455, meat). Deducted: 128 cut file; 6 finished leaves × 96 = 576; 1 short leaf (oven_broil, 2 sources) × 8 = 8; 29 leaf recipes × 32 = 928; 15 culinary-group placements × 32 = 480; preferred temperatures 64; safe temperature 32; behaviour description EN + SV 192; leaf certificates 6 × 96 = 576. Cut file carries no recipes of its own. Total deducted 2984.
+**Improvement potential: 471** (base 3455, meat). Deducted: 128 cut file; 6 finished leaves × 96 = 576; 1 short leaf (oven_broil, 2 sources) × 8 = 8; 29 leaf recipes × 32 = 928; 15 culinary-group placements × 32 = 480; preferred temperatures 64; safe temperature 32; behaviour description EN + SV 192; leaf certificates 6 × 96 = 576. Cut file carries no recipes of its own. Total deducted 2984.
 
-The reading counted: cut file reduction, six finished leaves (air_fryer, braise, grill, oven_roast, pan_fry, sous_vide), one short leaf stub (oven_broil), all 29 recipe records and 15 group placements, cut-level preferred and safe temperatures, cut behaviour rows in English and Swedish, and one 96 certificate for each finished leaf. The short oven_broil leaf earns no 96 leaf or certificate reduction.
+The improvement potential counted: cut file reduction, six finished leaves (air_fryer, braise, grill, oven_roast, pan_fry, sous_vide), one short leaf stub (oven_broil), all 29 recipe records and 15 group placements, cut-level preferred and safe temperatures, cut behaviour rows in English and Swedish, and one 96 certificate for each finished leaf. The short oven_broil leaf earns no 96 leaf or certificate reduction.
 
 ### Improvement priorities
 

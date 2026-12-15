@@ -62,7 +62,7 @@ Kycklingvingen består av tre delar: den övre enkelbenade delen, mittendelen me
 
 2238
 
-Rated 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3350 (poultry), threshold 4. One of the four leaves meets the 4–6-source gate (`air_fryer`, four sources); `grill` and `oven_roast` hold two each and the `smoker` stub holds none, so three leaves count as unfinished. Leaf recipe rows total 8, leaf culinary-group instances 7 (A once, B three times, C twice, D once — Group D entered with the Swedish oven source added 2026-12-12), no leaf carries a method description, three leaves carry a numeric temperature section, and the cut file holds no recipes of its own. Both languages of the cut's behaviour text are earned. The reading rises with every leaf improved, and it stays high because two leaves sit two sources from the gate and five of the eight leaf rows are still open.
+Improvement potential measured 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3350 (poultry), threshold 4. One of the four leaves meets the 4–6-source gate (`air_fryer`, four sources); `grill` and `oven_roast` hold two each and the `smoker` stub holds none, so three leaves count as unfinished. Leaf recipe rows total 8, leaf culinary-group instances 7 (A once, B three times, C twice, D once — Group D entered with the Swedish oven source added 2026-12-12), no leaf carries a method description, three leaves carry a numeric temperature section, and the cut file holds no recipes of its own. Both languages of the cut's behaviour text are earned. The improvement potential rises with every leaf improved, and it stays high because two leaves sit two sources from the gate and five of the eight leaf rows are still open.
 
 ### Improvement priorities
 

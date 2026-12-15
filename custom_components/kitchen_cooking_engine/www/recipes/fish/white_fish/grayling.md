@@ -203,11 +203,11 @@ So no new method slug is introduced in this pass, and no method leaf was added.
 | Safe temperatures | `usda_safe_c` 63, discussed in the smoker leaf | 32 |
 | Behaviour and fat-render reasoning for the cut | English and Swedish profiles reason across temperatures | 192 |
 | **Total** | | **2 048** |
-| **Reading** | 3350 − 2 048 | **1 302** |
+| **Improvement potential** | 3350 − 2 048 | **1 302** |
 
 The leaf recipe row is tiered because this is a fish and the threshold is 4: pan_fry's six recipes take
 four at the full 32 and two at half, and oven_bake now holds exactly four and takes no halving. Every other
-leaf sits at or inside the threshold. The reading rose by 16 in the 2026-12-06 third pass, which is the
+leaf sits at or inside the threshold. The improvement potential rose by 16 in the 2026-12-06 third pass, which is the
 honest direction: removing a source in order to obey the one-tradition rule leaves that much less corpus
 behind, and the arithmetic should say so rather than be tuned to look better.
 
@@ -241,7 +241,7 @@ butter and sour cream. It is a reference-work description rather than a kitchen 
 steps — and the leaf says so in the entry itself. In exchange the duplicated Swedish court-bouillon was
 returned to `grayling-boil.md`, so the leaf is now inside the one-source-per-tradition rule. The audit
 also found the group arithmetic stale (the French card had already moved `poach` into a second group,
-worth 32 points that were never deducted — the table then read 2 064 and a reading of 1 286) and
+worth 32 points that were never deducted — the table then showed 2 064 and a value of 1 286) and
 the repeated-tradition rule broken in four leaves, which is written out above. Nothing was invented to
 fill a gap: the Austrian *Pochierte Äsche* on ichkoche.at was found, read and deliberately not banked
 because it is a community-portal card with no quantities, no time and no temperature.
@@ -255,11 +255,11 @@ to the curing note, and corrected a wrong tradition list: `pan_fry`'s six source
 Czech, Swedish, Russian and Polish — five traditions, not six, because the leaf's second "German"
 entry is Bobby Bräuer's Austrian page.
 
-**What moved since the last reading.** `smoker` gained a second source — a Russian fishing-club field account from Krasnoyarsk that salts, air-dries for a day and hot-smokes this exact fish over aspen shavings, judging doneness by the dorsal fin. It is Group D, which the leaf lacked, and non-numeric, so it is stored as a comparator and the range still rests on the single UK source. Two candidates were rejected and are logged in the leaf rather than quietly dropped: one page declares its own origin as AI-generated and so is not human-created, and a German public-broadcaster smoking guide that never mentions Äsche and explicitly advises against smoking lean fish.
+**What moved since the last measurement.** `smoker` gained a second source — a Russian fishing-club field account from Krasnoyarsk that salts, air-dries for a day and hot-smokes this exact fish over aspen shavings, judging doneness by the dorsal fin. It is Group D, which the leaf lacked, and non-numeric, so it is stored as a comparator and the range still rests on the single UK source. Two candidates were rejected and are logged in the leaf rather than quietly dropped: one page declares its own origin as AI-generated and so is not human-created, and a German public-broadcaster smoking guide that never mentions Äsche and explicitly advises against smoking lean fish.
 
-**Why the reading barely moved.** Adding a source that no leaf can turn into a finished leaf changes very little under this system, and that is the honest result: the number is dominated by the six stub reductions and by a corpus in which no leaf can clear the four-distinct-tradition gate. Groups A and C are absent from every leaf — a finding that now has in-language searches behind it in pan_fry, oven_bake, grill, boil, poach and smoker, which is what separates a documented wall from an unverified assumption.
+**Why the improvement potential barely moved.** Adding a source that no leaf can turn into a finished leaf changes very little under this system, and that is the honest result: the number is dominated by the six stub reductions and by a corpus in which no leaf can clear the four-distinct-tradition gate. Groups A and C are absent from every leaf — a finding that now has in-language searches behind it in pan_fry, oven_bake, grill, boil, poach and smoker, which is what separates a documented wall from an unverified assumption.
 
-**Reading set 2026-12-06:** 1 286 → **1 302**, from the arithmetic table above and confirmed by the
+**Improvement potential set 2026-12-06:** 1 286 → **1 302**, from the arithmetic table above and confirmed by the
 coordinating pass: `pan_fry` keeps six recipes (Finnish in, Austrian out), `oven_bake` returns to four, and
 the 16-point rise is the half-tier recipe that `oven_bake` gave up in order to obey the one-tradition rule.
 

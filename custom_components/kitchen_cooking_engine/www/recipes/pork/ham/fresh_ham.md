@@ -56,7 +56,7 @@ Färsk skinka är grisens hela bakben, orimmad, med ben, svål och fettkappa kva
 
 ## Improvement potential
 
-Rated **2271** on 2026-12-15 under the current potential scale. The cut has two finished method leaves — oven roast and smoker — with **8 source records** across **4 culinary-group placements** (oven B/C/D, smoker B). Both leaves meet the four-record floor. The gaps are the missing Culinary Group A tradition, the US-only smoker leaf, and the still-unresearched slow-cooker/grill/braise methods that keep `cooking_methods_researched` at 0.
+Improvement potential measured **2271** on 2026-12-15 under the current potential scale. The cut has two finished method leaves — oven roast and smoker — with **8 source records** across **4 culinary-group placements** (oven B/C/D, smoker B). Both leaves meet the four-record floor. The gaps are the missing Culinary Group A tradition, the US-only smoker leaf, and the still-unresearched slow-cooker/grill/braise methods that keep `cooking_methods_researched` at 0.
 
 ### Improvement priorities
 

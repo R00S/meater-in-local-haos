@@ -54,7 +54,7 @@ Pilgrimsmussla (*Pecten maximus* i Europa, *Placopecten magellanicus* i Nordamer
 - [Grill](./scallops-grill.md) — four fetched Swedish/Nordic sources (Tasteline, ICA, HEBA, Big Green Egg); none publishes an internal temperature.
 ## Improvement potential
 
-**2310** — the base for this category is 3350. The reading falls as the file gains data, so a lower number means less
+**2310** — the base for this category is 3350. The improvement potential falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 192 leaves (two finished), 304 records (seven and four), 128 culinary groups

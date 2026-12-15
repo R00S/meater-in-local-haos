@@ -92,7 +92,7 @@ Three declared methods have a leaf; grill and oven roast meet the 4–6-source g
 
 ## Improvement potential
 
-**2231** under the current system (base 3455). The reading counts: the cut-file row (128); two finished leaves (2 × 96); one partial smoker leaf as a stub (8); the finished leaf recipe rows and their group bonuses (grill 4 × 32 + B,C = 192; oven roast 4 × 32 + A,C,D = 224); cut preferred temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the two finished leaf certificate rows (2 × 96).
+**2231** under the current system (base 3455). The improvement potential counts: the cut-file row (128); two finished leaves (2 × 96); one partial smoker leaf as a stub (8); the finished leaf recipe rows and their group bonuses (grill 4 × 32 + B,C = 192; oven roast 4 × 32 + A,C,D = 224); cut preferred temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the two finished leaf certificate rows (2 × 96).
 
 ### Improvement priorities
 

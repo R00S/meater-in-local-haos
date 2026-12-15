@@ -82,7 +82,7 @@ All four declared methods have a leaf and all four meet the 4–6-source collect
 
 ## Improvement potential
 
-**1294** — the base for this category is 3350. The reading falls as the file gains data, so a lower number means less
+**1294** — the base for this category is 3350. The improvement potential falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 384 leaves (four finished), 648 records (six, nine, six and four, tiered at the

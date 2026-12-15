@@ -60,7 +60,7 @@ Sjötunga (*Solea solea*) är en flatfisk i familjen Soleidae och en av de mest 
 ## Improvement potential
 
 **1814** — the base for this category is 3350.
-The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
+The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 384 leaves, 576 records (eighteen), 128 culinary groups,
 128 method descriptions, 96 numeric temperature sections, 64 cut temperatures, 32 safe temperature,

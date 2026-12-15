@@ -76,7 +76,7 @@ The air fryer leaf is one record short. The cut file's Group D note is untouched
    sits between them.
 3. Group D absent — thirteen of thirteen records Group B. Mahi mahi is fished in the Pacific and cooked in
    Polynesian and Japanese kitchens; a Japanese or Hawaiian record would be the first non-Western one.
-4. `pan_sear` group labels — the existing leaf names no `Culinary Group`, so its five records score zero groups.
+4. `pan_sear` group labels — the existing leaf names no `Culinary Group`, so its five records earn zero groups.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
 

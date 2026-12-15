@@ -55,7 +55,7 @@ Fläskbog är grisens framdel — bog, nacke och skulderblad — och säljs som 
 
 1631
 
-Rated 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 3 finished leaves 288 + 16 leaf recipes 512 + 7 leaf groups 224 + 3 leaf descriptions × 2 languages 192 + 4 leaf preferred-temperature languages 128 + 5 leaf behaviour languages 160 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1631**.
+Improvement potential measured 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 3 finished leaves 288 + 16 leaf recipes 512 + 7 leaf groups 224 + 3 leaf descriptions × 2 languages 192 + 4 leaf preferred-temperature languages 128 + 5 leaf behaviour languages 160 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1631**.
 
 ### Improvement priorities
 

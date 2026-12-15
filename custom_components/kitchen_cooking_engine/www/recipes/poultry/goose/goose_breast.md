@@ -68,7 +68,7 @@ Gåsbröst är fetare och kraftigare i smaken än ankbröst, med ett tjockt fett
 
 2374
 
-Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + 2 short leaves 16 + 5 leaf recipes 160 + 4 leaf groups 128 + 2 leaf descriptions × 2 languages 128 + 4 leaf behaviour languages 128 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2374**.
+Improvement potential measured 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + 2 short leaves 16 + 5 leaf recipes 160 + 4 leaf groups 128 + 2 leaf descriptions × 2 languages 128 + 4 leaf behaviour languages 128 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2374**.
 
 ### Improvement priorities
 

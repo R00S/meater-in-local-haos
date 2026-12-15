@@ -73,7 +73,7 @@ research is.
 
 ## Improvement potential
 
-**1567** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+**1567** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 384 leaves (four, at the gate), 640 records (twenty), 160 culinary groups (five

@@ -59,7 +59,7 @@ En hel kyckling rymmer två helt olika köttslag: det magra, vita bröstet som t
 ## Improvement potential
 
 **2246** — the base for this category is 3350.
-The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
+The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 208 leaves (grill and oven roast at the gate,
 air fryer short at two records, smoker empty), 320 records (ten), 64 culinary groups, 96 method descriptions,
@@ -81,7 +81,7 @@ Safeway guide gives the higher figure for dark meat.
 3. Group A and D absent — a Chinese *white cut chicken*, a Thai grilled bird, or a Swedish roast chicken record
    would close the two traditions the cut file names.
 4. `oven_roast` group labels — the four records in `whole_chicken-oven_roast.md` carry no `Culinary Group`
-   label in the text read, so they score zero groups.
+   label in the text read, so they earn zero groups.
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
 

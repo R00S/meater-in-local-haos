@@ -86,7 +86,7 @@ Strutsbiff skärs av strutsens ytterfilé och top loin och är, trots att struts
 
 ## Improvement potential
 
-**1847** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+**1847** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 296 leaves (grill, pan sear and sous vide finished at 96 each; oven roast unfinished at

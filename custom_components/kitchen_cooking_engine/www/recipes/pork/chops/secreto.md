@@ -74,9 +74,9 @@ Sekreto — av spanska *secreto*, hemlighet — är en tunn, grovt marmorerad mu
 
 ## Improvement potential
 
-**Rating: 767** (base 3455, meat). Deducted: 128 cut file; 6 finished leaves × 96 = 576; 26 leaf recipes × 32 = 832; 9 culinary-group placements × 32 = 288; preferred temperatures 64; safe temperature 32; behaviour description EN + SV 192; leaf certificates 6 × 96 = 576. Cut file carries no recipes of its own. Total deducted 2688.
+**Improvement potential: 767** (base 3455, meat). Deducted: 128 cut file; 6 finished leaves × 96 = 576; 26 leaf recipes × 32 = 832; 9 culinary-group placements × 32 = 288; preferred temperatures 64; safe temperature 32; behaviour description EN + SV 192; leaf certificates 6 × 96 = 576. Cut file carries no recipes of its own. Total deducted 2688.
 
-The reading counted: cut file reduction, six finished leaves (braise, charcoal_grill, grill, oven_roast, pan_sear, sous_vide), their 26 recipe records and 9 group placements (braise B; charcoal B; grill B/D; oven A/B; pan_sear B; sous_vide B/D), cut-level preferred and safe temperatures, cut behaviour rows in English and Swedish, and one 96 certificate for each finished leaf.
+The improvement potential counted: cut file reduction, six finished leaves (braise, charcoal_grill, grill, oven_roast, pan_sear, sous_vide), their 26 recipe records and 9 group placements (braise B; charcoal B; grill B/D; oven A/B; pan_sear B; sous_vide B/D), cut-level preferred and safe temperatures, cut behaviour rows in English and Swedish, and one 96 certificate for each finished leaf.
 
 ### Improvement priorities
 

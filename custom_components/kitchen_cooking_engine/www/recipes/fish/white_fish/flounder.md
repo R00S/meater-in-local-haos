@@ -190,7 +190,7 @@ recipes because they are flatfish recipes from those traditions, and says so whe
 
 1806
 
-Reading under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, fish base 3350: −128 for the cut file itself; −8 for
+Improvement potential under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, fish base 3350: −128 for the cut file itself; −8 for
 each of five present but unfinished leaves (−40); −64 for each of three cut recipes and −32 for each of
 their three culinary groups (−192, −96); −32 per leaf recipe for twelve recipes in the leaves (−384)
 and −32 per group for the nine group records they carry (−288); −32 for the USDA safe temperature; −96

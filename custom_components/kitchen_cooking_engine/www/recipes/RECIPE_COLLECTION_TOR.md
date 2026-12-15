@@ -636,42 +636,42 @@ Every **cut file** (the `{cut_name}.md` without a method suffix) carries an
 `## Improvement potential` section at the end of the document.
 
 The current measurement is defined in **`IMPROVEMENT_POTENTIAL_SYSTEM.md`, “New improvement
-potential system”**. A higher number means more improvement potential; select the
-highest readings first. Apply its category bases, thresholds and reductions after
-improving a file. The former 0–20 readings use the opposite direction and must not
-be compared or combined with readings under the new system. Assess the cut files
-under the new system before ordering the queue; preserve existing assessments and
-user-approved exceptions when recording the new reading.
+potential system”**. A higher number means more missing evidence; use it only to find
+files with thin evidence. It is not a target. Apply its category bases, thresholds and reductions after
+improving a file. The former 0–20 values use the opposite direction and must not
+be compared or combined with improvement potential values under the new system. Assess the cut files
+under the new system before ordering the work; preserve existing assessments and
+user-approved exceptions when recording the new improvement potential.
 
-**The system rates work; it never directs it.** The reading selects which cut file
+**The system measures work; it never directs it.** The improvement potential selects which cut file
 to open next and is computed only after that file's work is finished. During the
 research itself do not consult it and do not let it decide what to research,
 create, omit or write: research conduct is governed solely by this ToR,
 `RECIPE_ANALYSIS_TOR.md`, `SOURCE_SURVEY.md` and the traps in
 `HOW_I_INFLATE_CUT_FILES_AND_WHY.md`, under neither the new system nor the former
-0–20 scoring.
+0–20 measurement.
 
 ### Purpose — flaw detection, not achievement
 
-> **The number is a diagnostic reading, not a target.**
+> **The number measures missing evidence. It does not measure quality, and it is not a target.**
 
 The purpose of this measurement is to **name the gaps** so that the files with the
-most potential can be found and improved first. A high number indicates more
-potential under the new system; the number is a measurement, not a target.
+most missing evidence can be found. A high number indicates more
+missing evidence under the new system; the number is a measurement, not a target.
 
 **What this means in practice:**
 
 - Do **not** soften or remove a criterion to make the number look better.
-  Accurate assessment is more valuable than a misleading reading.
+  Accurate assessment is more valuable than a misleading value.
 - Do **not** add credit for data that has not been genuinely researched.
   Frontmatter values that no source supports are not research.
-- Do **not** treat any reading as a goal or as proof that a cut is finished.
+- Do **not** treat any improvement potential value as a goal or as proof that a cut is finished.
 - Do **not** use projected numbers to choose between optional improvements. Improve
-  the data first, then read the number off the new system; it measures potential
+  the data first, then measure the number with the new system; it measures potential
   and does not replace research, source verification or the collection gate.
 - **Do** use the `### Improvement priorities` list in each file to find the
   highest-value action for that specific cut.
-- **Do** focus improvement work on the files with the highest numbers under the
+- **Do** focus improvement work on the files with the highest improvement potential under the
   new system first.
 
 Future agents: if you find yourself adjusting criteria to make numbers look
@@ -684,8 +684,8 @@ The bases, category thresholds, reductions and threshold tiers are specified in
 `IMPROVEMENT_POTENTIAL_SYSTEM.md` under “New improvement potential system”. Apply thresholds
 separately to each reduction type, and apply each threshold per cut-method leaf rather than
 against counts pooled across the cut's leaves. Each language present in a file — English,
-Swedish, or Danish — takes its own deduction. Round the final reading to a whole number;
-negative readings are allowed. Do not apply the former 0–20 calculation to a new
+Swedish, or Danish — takes its own deduction. Round the final improvement potential to a whole number;
+negative values are allowed. Do not apply the former 0–20 calculation to a new
 assessment.
 
 ### Culinary group coverage (assessed separately for the cut file and each method leaf)
@@ -740,7 +740,7 @@ because four is the number in this file.** Four is where the minimum ends and th
 
 Discover and declare confirmed methods honestly, and create or improve their leaves.
 A discovered method is valuable information: register it and write its leaf,
-whatever the current reading says.
+whatever the current improvement potential says.
 The new system distinguishes finished leaves from created stubs. For measurement,
 a finished leaf has most of the parts making it useful in the GUI and concluded
 recipe research, as defined in `IMPROVEMENT_POTENTIAL_SYSTEM.md`. This does not change the
@@ -767,15 +767,15 @@ Each method leaf must explain what that *specific method* does to this
 *specific cut*. Copying a sibling or parent description instead is unfinished
 method-specific research. Apply only the reductions specified by the new system.
 
-### Recording the reading
+### Recording the improvement potential
 
-Keep `improvement_potential` in the cut frontmatter and document the new-system
-reading in its `## Improvement potential` section. The recorded reading is the
+Keep `improvement_potential` in the cut frontmatter and document the improvement
+potential in its `## Improvement potential` section. The recorded improvement potential is the
 number itself: a whole number, written without commentary, arithmetic or
-justification. Preserve previous assessments as historical readings, clearly
+justification. Preserve previous assessments as historical values, clearly
 marked as the former 0–20 system; do not compare their numbers with the new scale.
 
-The system lives in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and is read at rating time, after the
+The system lives in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and is used at measurement time, after the
 work. Compute the number only from verified content; an unfinished leaf,
 unverified recipe or unsupported temperature must not be represented as
 completed evidence.
@@ -783,7 +783,7 @@ completed evidence.
 ### Hard-wall exceptions (user-approved)
 
 Approved exceptions remain in force within their approved scope. They let work
-move on to other recipes when score walls are hit, instead of repeatedly
+move on to other recipes when evidence walls are hit, instead of repeatedly
 revisiting settled walls. Do not reopen or discard them during reassessment.
 Where their numerical effect under the new system is not defined, document that
 separately; do not invent an adjustment or let it block work on other recipes.
@@ -862,20 +862,20 @@ Scope and lifetime:
 - If a credible source that breaks the wall is ever found, the exception is revoked for that
   criterion, normal assessment resumes, and the cut file note records the revocation.
 - The exception exists so later passes stop re-litigating a settled question — **not** so the
-  file looks better than it is. Do not use it to chase 20/20 (Pattern 6): a low number with a
-  documented, user-approved wall is still an honest reading.
+  file looks better than it is. Do not use it to chase a perfect number (Pattern 6): a low number with a
+  documented, user-approved wall is still an honest measurement.
 - Without an approval in hand, the row stands exactly as written. An agent-written note
   claiming the wall, with no user approval, has zero effect on the number.
 
 ### Recurring task
 
-Reading a cut file is a **recurring improvement task**. Whenever a new method
+Researching a cut file is a **recurring improvement task**. Whenever a new method
 leaf is added or an existing leaf's tradition coverage is improved, recalculate
-and update the reading under the new system.
+and update the improvement potential under the new system.
 
-**Use high numbers as a work queue.** Assess the cuts under the new system before
-sorting `improvement_potential` descending. Former 0–20 readings are not
-comparable and must not be mixed into that queue.
+**Use high improvement potential values to find files with thin evidence.** Assess the cuts under the new system before
+sorting `improvement_potential` descending. Former 0–20 values are not
+comparable and must not be mixed into that list.
 
 ---
 

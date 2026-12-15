@@ -57,7 +57,7 @@ Sparris är en vårgrönsak som i Sverige är som bäst i maj och juni, och som 
 
 1714
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 [2×96 + 2×48] + 16 leaf recipes 384 + 8 leaf groups 256 + 4 leaf descriptions × 2 languages 256 + 5 leaf preferred-temperature languages 160 + cut preferred temperatures 64 + safe temperature 32) = **1714**.
+Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 [2×96 + 2×48] + 16 leaf recipes 384 + 8 leaf groups 256 + 4 leaf descriptions × 2 languages 256 + 5 leaf preferred-temperature languages 160 + cut preferred temperatures 64 + safe temperature 32) = **1714**.
 
 ### Improvement priorities
 

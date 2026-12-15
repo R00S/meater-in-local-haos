@@ -167,7 +167,7 @@ The grill leaf is now full at six sources with two pairs, so this pair cannot be
 
 1263
 
-**Reading set 2026-12-06:** 1 295 → **1 263**. One scored change: `lamb_rump-grill.md` gained a sixth
+**Improvement potential set 2026-12-06:** 1 295 → **1 263**. One scored change: `lamb_rump-grill.md` gained a sixth
 human-created source, Peter Zeitler's German *Lammhüfte* guide, which adds 32 to that leaf's recipe row
 (threshold 8 for meat, so no tiering applies). No group, temperature, behaviour or description row moved,
 and the tradition added is German, i.e. Group B, which the leaf already held.

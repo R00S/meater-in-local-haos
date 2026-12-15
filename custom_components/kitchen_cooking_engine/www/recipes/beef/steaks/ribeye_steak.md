@@ -92,7 +92,7 @@ Entrecôte är den svenska beteckningen på ribeye: en detalj från revbensparti
 
 1695
 
-Rated 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. Three of the seven leaves meet the 4–6-source gate (`air_fryer` and `grill` at four, `pan_sear` at five) and count as finished; `charcoal_grill`, `oven_roast`, `pan_fry` and `sous_vide` hold three each and count as unfinished. Leaf recipe rows total 25, leaf culinary-group instances 10 (A in `grill`, B in six leaves, D in three), one leaf carries a method description and two carry a numeric temperature discussion. The cut file holds no recipes of its own. Culinary Group C is still missing from the whole cut, which is why the file's own priorities name it; the reading sits lower than its sibling steaks because more of its leaves already hold four or five sources.
+Improvement potential measured 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. Three of the seven leaves meet the 4–6-source gate (`air_fryer` and `grill` at four, `pan_sear` at five) and count as finished; `charcoal_grill`, `oven_roast`, `pan_fry` and `sous_vide` hold three each and count as unfinished. Leaf recipe rows total 25, leaf culinary-group instances 10 (A in `grill`, B in six leaves, D in three), one leaf carries a method description and two carry a numeric temperature discussion. The cut file holds no recipes of its own. Culinary Group C is still missing from the whole cut, which is why the file's own priorities name it; the improvement potential sits lower than its sibling steaks because more of its leaves already hold four or five sources.
 
 ### Improvement priorities
 

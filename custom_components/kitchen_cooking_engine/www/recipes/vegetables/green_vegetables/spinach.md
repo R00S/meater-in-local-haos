@@ -45,7 +45,7 @@ Spenat är en snabbväxande bladgrönsak som i svensk butik säljs färsk i pås
 
 2258
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 2 finished leaves 192 + 8 leaf recipes 192 + 4 leaf groups 128 + 2 leaf descriptions × 2 languages 128 + 2 leaf preferred-temperature languages 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **2258**.
+Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 2 finished leaves 192 + 8 leaf recipes 192 + 4 leaf groups 128 + 2 leaf descriptions × 2 languages 128 + 2 leaf preferred-temperature languages 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **2258**.
 
 ### Improvement priorities
 

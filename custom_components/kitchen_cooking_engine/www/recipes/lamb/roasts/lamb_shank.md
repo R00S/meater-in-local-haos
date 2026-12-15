@@ -55,7 +55,7 @@ All four declared methods have a leaf and all four meet the 4–6-source gate.
 
 ## Improvement potential
 
-**1311** under the current system (base 3455). The reading counts: the cut-file row (128); four finished leaves (4 × 96); the leaf recipe rows and their group bonuses (braise 5 × 32 + A,B,C,D = 288; oven roast 4 × 32 + B,C,D = 224; slow cooker 5 × 32 + B,C,D = 256; pressure cooker 4 × 32 + A,B = 192); cut preferred temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the four leaf certificate rows (4 × 96).
+**1311** under the current system (base 3455). The improvement potential counts: the cut-file row (128); four finished leaves (4 × 96); the leaf recipe rows and their group bonuses (braise 5 × 32 + A,B,C,D = 288; oven roast 4 × 32 + B,C,D = 224; slow cooker 5 × 32 + B,C,D = 256; pressure cooker 4 × 32 + A,B = 192); cut preferred temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the four leaf certificate rows (4 × 96).
 
 ### Improvement priorities
 

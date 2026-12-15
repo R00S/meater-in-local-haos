@@ -73,7 +73,7 @@ Kalkonklubban är den nedre delen av benet — skenbenet med omgivande mörkt k�
 
 2190
 
-Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + one finished leaf 96 + one short leaf 8 + 7 leaf recipes 224 + 5 leaf groups 160 + 2 leaf descriptions × 2 languages 128 + 1 leaf temperature discussion 32 + 3 leaf behaviour descriptions 96 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2190**.
+Improvement potential measured 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + one finished leaf 96 + one short leaf 8 + 7 leaf recipes 224 + 5 leaf groups 160 + 2 leaf descriptions × 2 languages 128 + 1 leaf temperature discussion 32 + 3 leaf behaviour descriptions 96 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2190**.
 
 ### Improvement priorities
 

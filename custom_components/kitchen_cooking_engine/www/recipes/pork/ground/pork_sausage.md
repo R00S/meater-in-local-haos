@@ -61,9 +61,9 @@ Fläskkorv är en förädlad produkt av finhackat eller grovmalet fläsk, krydda
 
 ## Improvement potential
 
-**Rating: 1823** (base 3455, meat). Deducted: 128 cut file; 3 finished leaves × 96 = 288; 13 leaf recipes × 32 = 416; 7 culinary-group placements × 32 = 224; preferred temperatures 64; safe temperature 32; behaviour description EN + SV 192; leaf certificates 3 × 96 = 288. Cut file carries no recipes of its own. Total deducted 1632.
+**Improvement potential: 1823** (base 3455, meat). Deducted: 128 cut file; 3 finished leaves × 96 = 288; 13 leaf recipes × 32 = 416; 7 culinary-group placements × 32 = 224; preferred temperatures 64; safe temperature 32; behaviour description EN + SV 192; leaf certificates 3 × 96 = 288. Cut file carries no recipes of its own. Total deducted 1632.
 
-The reading counted: cut file reduction, three finished leaves (grill, oven_roast, pan_fry), their 13 recipe records and 7 group placements (grill A/B/C, oven_roast B/D, pan_fry B/D), cut-level preferred and safe temperatures, cut behaviour rows in English and Swedish, and one 96 certificate for each finished leaf.
+The improvement potential counted: cut file reduction, three finished leaves (grill, oven_roast, pan_fry), their 13 recipe records and 7 group placements (grill A/B/C, oven_roast B/D, pan_fry B/D), cut-level preferred and safe temperatures, cut behaviour rows in English and Swedish, and one 96 certificate for each finished leaf.
 
 ### Improvement priorities
 

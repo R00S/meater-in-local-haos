@@ -43,7 +43,7 @@ Rödbetan säljs i svensk butik hela året, med svensk skörd från sensommaren,
 
 2658
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 1 finished leaf 96 + 4 leaf recipes 96 + 3 leaf groups 80 + 1 leaf description × 2 languages 64 + 2 leaf preferred-temperature languages 64 + cut preferred temperatures 64 + safe temperature 32) = **2658**.
+Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 1 finished leaf 96 + 4 leaf recipes 96 + 3 leaf groups 80 + 1 leaf description × 2 languages 64 + 2 leaf preferred-temperature languages 64 + cut preferred temperatures 64 + safe temperature 32) = **2658**.
 
 ### Improvement priorities
 

@@ -56,7 +56,7 @@ Kindkött från gris är den lilla, hårt arbetade käkmuskeln — under ett hek
 
 ## Improvement potential
 
-Rated **2271** on 2026-12-15 under the current potential scale. The cut has two finished method leaves — braise and slow cooker — with **8 fetched source records** across **4 culinary-group placements** (braise A/B/D, slow cooker B). Both leaves meet the four-record floor. The gaps are the missing Culinary Group C tradition, the Group B-only slow-cooker leaf, and the still-unresearched oven/pan methods that keep `cooking_methods_researched` at 0.
+Improvement potential measured **2271** on 2026-12-15 under the current potential scale. The cut has two finished method leaves — braise and slow cooker — with **8 fetched source records** across **4 culinary-group placements** (braise A/B/D, slow cooker B). Both leaves meet the four-record floor. The gaps are the missing Culinary Group C tradition, the Group B-only slow-cooker leaf, and the still-unresearched oven/pan methods that keep `cooking_methods_researched` at 0.
 
 ### Improvement priorities
 

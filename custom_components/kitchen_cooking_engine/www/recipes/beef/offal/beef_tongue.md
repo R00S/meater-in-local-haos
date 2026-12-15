@@ -67,7 +67,7 @@ minutes per kilo for a smoked tongue.
 
 ## Improvement potential
 
-**1087** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+**1087** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 480 leaves (five, at the gate), 736 records (twenty-three), 352 culinary groups

@@ -88,7 +88,7 @@ Fjäderbladsbog, i svenska butiker ofta såld som **luffarbiff** och internation
 - [Sous Vide](./flat_iron-sous_vide.md)
 ## Improvement potential
 
-**−1** — rated 2026-11-01 against `IMPROVEMENT_POTENTIAL_SYSTEM.md`, applying its rows verbatim. The 0–20 reading is discarded, and the 2567 recorded earlier the same day is withdrawn.
+**−1** — measured 2026-11-01 against `IMPROVEMENT_POTENTIAL_SYSTEM.md`, applying its rows verbatim. The 0–20 value is discarded, and the 2567 recorded earlier the same day is withdrawn.
 
 | Reduction | Instances | Points | Deducted |
 |---|---|---|---|

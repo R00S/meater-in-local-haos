@@ -90,7 +90,7 @@ Svenskt Kött beskriver tomahawk som en skiva entrecôte med ett extra långt be
 
 2271
 
-Rated 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. One of the five leaves meets the 4–6-source gate (`oven_roast`, four sources after the 2026-12-12 pass); the other four hold three sources each and count as unfinished. Leaf recipe rows total 16, leaf culinary-group instances 6 (B and D in `charcoal_grill`, B and C in `oven_roast`, B in `pan_sear` and `sous_vide`; `grill` has no verifiable tradition label in its rows). No leaf carries a method description and only `oven_roast` carries a numeric temperature discussion, so 32-point rows stand open on four leaves. The cut file holds no recipes of its own and its own `## Cut profile` still describes charcoal rather than the cut — that is the largest single piece of work left.
+Improvement potential measured 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. One of the five leaves meets the 4–6-source gate (`oven_roast`, four sources after the 2026-12-12 pass); the other four hold three sources each and count as unfinished. Leaf recipe rows total 16, leaf culinary-group instances 6 (B and D in `charcoal_grill`, B and C in `oven_roast`, B in `pan_sear` and `sous_vide`; `grill` has no verifiable tradition label in its rows). No leaf carries a method description and only `oven_roast` carries a numeric temperature discussion, so 32-point rows stand open on four leaves. The cut file holds no recipes of its own and its own `## Cut profile` still describes charcoal rather than the cut — that is the largest single piece of work left.
 
 ### Improvement priorities
 

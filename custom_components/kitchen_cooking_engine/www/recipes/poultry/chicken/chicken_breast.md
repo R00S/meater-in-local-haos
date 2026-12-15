@@ -56,7 +56,7 @@ Kycklingfilé är bröstmuskeln (*pectoralis major*) på kycklingen — den stor
 ## Improvement potential
 
 **1422** — the base for this category is 3350.
-The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
+The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 488 leaves (five at the gate, sous vide at three
 pages), 768 records (twenty-four), 64 culinary groups, 192 method descriptions, 192 numeric temperature
@@ -78,7 +78,7 @@ the pages' own descriptions, so the app's single `safe` band cannot serve both m
 2. `doneness_conflict:sous_vide` — 63–66 °C recommended by the pages, 74 °C by the cut. The cut file needs a
    method-aware note; this pass records the conflict and does not resolve it.
 3. `groups_unlabelled` — air fryer, grill, oven bake and pan sear carry records with no `Culinary Group` label,
-   so four of the six leaves score zero groups.
+   so four of the six leaves earn zero groups.
 4. Group D absent — the oven roast leaf's D label is the only one; a Scandinavian or Polish breast record would
    make it real.
 

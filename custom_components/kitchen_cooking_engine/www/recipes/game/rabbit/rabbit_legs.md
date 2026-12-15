@@ -69,7 +69,7 @@ Kaninlår är fram- och bakbenen på kaninen, och bakbenen bär mest kött och �
 
 ## Improvement potential
 
-**2367** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
+**2367** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 192 leaves (braise and oven roast, 96 each), 256 records (four in each leaf at 32 each), 128 culinary groups (two in each leaf — Group B plus one other), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from a 74 °C floor to the 80 °C slice-to-shred line), and 192 leaf certificate rows (96 for each leaf).
 

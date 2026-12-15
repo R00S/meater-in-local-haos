@@ -55,7 +55,7 @@ Purjolök är en av de vanligaste grönsakerna i svensk butik och säljs i bunt 
 
 1842
 
-Rated 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 3 finished leaves 240 + 12 leaf recipes 288 + 7 leaf groups 208 + 3 leaf descriptions × 2 languages 192 + 6 leaf preferred-temperature languages 192 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1842**.
+Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 3 finished leaves 240 + 12 leaf recipes 288 + 7 leaf groups 208 + 3 leaf descriptions × 2 languages 192 + 6 leaf preferred-temperature languages 192 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1842**.
 
 ### Improvement priorities
 

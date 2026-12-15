@@ -55,7 +55,7 @@ Getskuldra är den övre framdelen med skulderbladet, hårt arbetad och rik på 
 
 ## Improvement potential
 
-**1023** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+**1023** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 480 leaves (five leaves at 96 each — all five now carry four or more fetched records),

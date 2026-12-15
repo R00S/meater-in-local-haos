@@ -77,7 +77,7 @@ cut preferred temperatures 64, safe temperature 32, behaviour 96 (English only).
 
 1. `duck_breast-sous_vide` was created on 2026-12-12 with one Danish source — the bath bands in it (54 / 58 / up to 62 °C) need a second and third page before a consensus is worth writing
 2. `duck_breast-smoker` is still a stub with no source
-3. `duck_breast-pan_sear` record 2 is credited to "general knowledge synthesis", which the source integrity rule does not accept; it is left in place and labelled rather than deleted, and no rating row above counts it as a Group B source
+3. `duck_breast-pan_sear` record 2 is credited to "general knowledge synthesis", which the source integrity rule does not accept; it is left in place and labelled rather than deleted, and no improvement potential row above counts it as a Group B source
 4. Groups A and C are missing across the whole cut
 
 *Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

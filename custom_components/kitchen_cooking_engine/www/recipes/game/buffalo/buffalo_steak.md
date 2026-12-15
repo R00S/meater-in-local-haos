@@ -73,10 +73,10 @@ Buffelbiff skärs av rygg och bakdel från vattenbuffel och påminner om magert 
 - [Pan Sear](./buffalo_steak-pan_sear.md)
 ## Improvement potential
 
-**Reading: 2767.** The rows it counts: 128 cut file, 16 for two cut-method leaves that exist with full source records but are **not finished** (neither has a source consensus, a method description or method-specific temperature discussion), 224 records (4 in the grill leaf, 3 in the pan-sear leaf, both below the eight-record threshold), 128 culinary groups counted per leaf (Groups A and B in each: a Filipino *bistek*, an Indian pepper fry, a German Chefkoch page and a Canadian producer), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from the recommended 57–63 °C to the "tough above 70 °C" limit), and **0 leaf certificate rows** — the two leaves carry a house doneness table, not a source consensus.
+**Improvement potential: 2767.** The rows it counts: 128 cut file, 16 for two cut-method leaves that exist with full source records but are **not finished** (neither has a source consensus, a method description or method-specific temperature discussion), 224 records (4 in the grill leaf, 3 in the pan-sear leaf, both below the eight-record threshold), 128 culinary groups counted per leaf (Groups A and B in each: a Filipino *bistek*, an Indian pepper fry, a German Chefkoch page and a Canadian producer), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from the recommended 57–63 °C to the "tough above 70 °C" limit), and **0 leaf certificate rows** — the two leaves carry a house doneness table, not a source consensus.
 
 This pass added one fetched record to the grill leaf (Reverent Acres' two-stage gas method) and no
-new source to the pan-sear leaf, so the reading is high by design and the cut is the head of the
+new source to the pan-sear leaf, so the improvement potential is high by design and the cut is the head of the
 queue next time. Its three open items are unchanged and are the reason for that: `charcoal_grill`
 is declared nowhere and has no leaf; `cooking_methods_researched` is still 0, so the method list
 has never been swept; and neither existing leaf has a source-based temperature consensus. The

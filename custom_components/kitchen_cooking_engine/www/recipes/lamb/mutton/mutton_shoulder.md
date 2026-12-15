@@ -57,7 +57,7 @@ Fårskuldra är den hårt arbetade framdelen på ett äldre får, med tät bindv
 
 ## Improvement potential
 
-**1815** under the current system (base 3455). The reading counts: the cut-file row (128); one stub (8) and three finished leaves (3 × 96); the leaf recipe rows and their group bonuses (braise 4 × 32 + A,B,C = 224; oven roast 3 × 32 + B,C,D = 192; slow cooker 4 × 32 + A,B,C = 224); cut temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the three leaf certificate rows (3 × 96).
+**1815** under the current system (base 3455). The improvement potential counts: the cut-file row (128); one stub (8) and three finished leaves (3 × 96); the leaf recipe rows and their group bonuses (braise 4 × 32 + A,B,C = 224; oven roast 3 × 32 + B,C,D = 192; slow cooker 4 × 32 + A,B,C = 224); cut temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the three leaf certificate rows (3 × 96).
 
 ### Improvement priorities
 

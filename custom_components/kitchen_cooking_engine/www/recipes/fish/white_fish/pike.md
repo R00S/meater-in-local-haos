@@ -248,7 +248,7 @@ this file and its six leaves:
 | Behaviour at different temperatures, leaf | pan_fry only | −32 |
 | Method-specific description with its traditions | 5 leaves | −160 |
 | Preferred temperature discussed per method | pan_fry (56 °C) | −32 |
-| **Reading** | | **1158** |
+| **Improvement potential** | | **1158** |
 
 ### Improvement priorities
 

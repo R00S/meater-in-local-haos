@@ -66,7 +66,7 @@ Kycklinglår är överlåret på kycklingen — en förlåtande, smakrik detalj 
 ## Improvement potential
 
 **1494** — the base for this category is 3350.
-The reading falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
+The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 480 leaves (five at the gate), 704 records
 (twenty-two), 128 culinary groups, 160 method descriptions, 160 numeric temperature sections, 64 cut
@@ -77,7 +77,7 @@ fry both go to 175 °F for the second half of their records, which is the first 
 `dark_meat_optimal` band above the 165 °F floor.
 
 The weakness is diversity and the sixth method. `smoker` is still empty. Groups are the other gap: the old
-afryer, grill and oven leaves name no culinary group at all, so their records score zero groups, and only the
+afryer, grill and oven leaves name no culinary group at all, so their records earn zero groups, and only the
 two new leaves carry B and D labels.
 
 ### Improvement priorities

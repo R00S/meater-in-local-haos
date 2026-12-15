@@ -51,7 +51,7 @@ Tunna revbensspjäll — spareribs — sitter på den bakre delen av bröstkorge
 
 1823
 
-Rated 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 3 finished leaves 288 + 15 leaf recipes 480 + 4 leaf groups 128 + 3 leaf descriptions × 2 languages 192 + 5 leaf preferred-temperature languages 160 + 5 leaf behaviour languages 160 + cut preferred temperatures 64 + safe temperature 32) = **1823**.
+Improvement potential measured 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 3 finished leaves 288 + 15 leaf recipes 480 + 4 leaf groups 128 + 3 leaf descriptions × 2 languages 192 + 5 leaf preferred-temperature languages 160 + 5 leaf behaviour languages 160 + cut preferred temperatures 64 + safe temperature 32) = **1823**.
 
 ### Improvement priorities
 

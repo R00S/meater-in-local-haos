@@ -54,7 +54,7 @@ Bisonburgare mals av bisonkött från bog, bringa eller bakdel och är lika mage
 - [Pan Fry](./bison_burger-pan_fry.md) — eight records: four book sources at 60–62 °C plus four fetched web records at 130–140 °F.
 ## Improvement potential
 
-**2271** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+**2271** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 192 leaves (two finished), 384 records (four and eight, tiered at the eight-record

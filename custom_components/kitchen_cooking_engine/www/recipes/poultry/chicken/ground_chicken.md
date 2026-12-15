@@ -55,7 +55,7 @@ Kycklingfärs är mald kyckling — oftast av lår och skinn, eftersom bröstfä
 
 1942
 
-Rated 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + 3 finished leaves 288 + 12 leaf recipes 384 + 5 leaf groups 160 + 3 leaf descriptions × 2 languages 192 + 3 leaf temperature discussions 96 + 2 leaf behaviour descriptions 64 + cut preferred temperatures 64 + safe temperature 32) = **1942**.
+Improvement potential measured 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + 3 finished leaves 288 + 12 leaf recipes 384 + 5 leaf groups 160 + 3 leaf descriptions × 2 languages 192 + 3 leaf temperature discussions 96 + 2 leaf behaviour descriptions 64 + cut preferred temperatures 64 + safe temperature 32) = **1942**.
 
 ### Improvement priorities
 

@@ -75,7 +75,7 @@ Muskeln har arbetat mycket och har därför täta, korta fibrer och nästan inge
 
 ## Improvement potential
 
-**2495** — the base for this category is 3455. The reading falls as the file gains data, so a lower number means less
+**2495** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
 is left to add. It is not a quality mark.
 
 The rows it counts: 128 cut file, 192 leaves (two at the gate), 224 records (seven), 128 culinary groups (four
