@@ -31,7 +31,7 @@ that the two do not always agree.
 
 Ugnsbräsering är den judisk-amerikanska brisket som står på fredagsbordet och den franska bräserade oxen i samma
 metod: krydda, bryn, lägg köttet på en bädd av lök och vin eller buljong, lock på och tre och en halv till fem
-timmar i ugnen. Underlagen är numera sju: fem amerikanska — två som anger en innertemperatur (America's Test Kitchen och The
+timmar i ugnen. Underlagen är numera sju: fem amerikanska — två som anger en innertemperatur (America's Test Kitchen och
 Modern Proper), tre som provar med gaffel — och två, en svensk och en turkisk, som inte anger någon
 innertemperatur alls. Ett testkök hittade att fem timmar vid 325 °F gav mört men torrt kött, och landade i en tvåstegstillagning
 — 325 °F tills köttet visar 180 °F, sedan 250 °F tills det visar 200 °F, ungefär fyra timmar totalt. En hemsida
