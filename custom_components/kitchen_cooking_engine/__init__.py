@@ -152,6 +152,8 @@ from .const import (
     SERVICE_COMPLETE,
     SERVICE_SET_NOTES,
     SERVICE_SET_TARGET,
+    SERVICE_APPLIANCE_POWER_OFF,
+    SERVICE_APPLIANCE_START,
     SERVICE_START_MULTI_APPLIANCE_COOK,
     SERVICE_START_SIMPLE_PROBE_COOK,
 )
@@ -825,6 +827,36 @@ async def _async_register_services(hass: HomeAssistant) -> None:
         for entity in entities:
             entity.set_target(target_temp)
 
+    async def handle_appliance_power_off(call: ServiceCall) -> None:
+        """Handle appliance power off service call."""
+        _LOGGER.info("Kitchen Cooking Engine: Appliance power off service called")
+
+        entity_ids = call.data.get(ATTR_ENTITY_ID)
+        if entity_ids is None:
+            raise ServiceValidationError("appliance_power_off needs an entity_id.")
+
+        if isinstance(entity_ids, str):
+            entity_ids = [entity_ids]
+
+        entities = _get_cooking_session_entities(hass, entity_ids)
+        for entity in entities:
+            await entity.appliance_power_off()
+
+    async def handle_appliance_start(call: ServiceCall) -> None:
+        """Handle appliance start service call."""
+        _LOGGER.info("Kitchen Cooking Engine: Appliance start service called")
+
+        entity_ids = call.data.get(ATTR_ENTITY_ID)
+        if entity_ids is None:
+            raise ServiceValidationError("appliance_start needs an entity_id.")
+
+        if isinstance(entity_ids, str):
+            entity_ids = [entity_ids]
+
+        entities = _get_cooking_session_entities(hass, entity_ids)
+        for entity in entities:
+            await entity.appliance_start()
+
     async def handle_start_multi_appliance_cook(call: ServiceCall) -> None:
         """Handle start multi-appliance cook service call.
         
@@ -1032,6 +1064,20 @@ async def _async_register_services(hass: HomeAssistant) -> None:
             SERVICE_SET_TARGET,
             handle_set_target,
             schema=SERVICE_SET_TARGET_SCHEMA,
+        )
+    if not hass.services.has_service(DOMAIN, SERVICE_APPLIANCE_POWER_OFF):
+        hass.services.async_register(
+            DOMAIN,
+            SERVICE_APPLIANCE_POWER_OFF,
+            handle_appliance_power_off,
+            schema=SERVICE_ENTITY_SCHEMA,
+        )
+    if not hass.services.has_service(DOMAIN, SERVICE_APPLIANCE_START):
+        hass.services.async_register(
+            DOMAIN,
+            SERVICE_APPLIANCE_START,
+            handle_appliance_start,
+            schema=SERVICE_ENTITY_SCHEMA,
         )
     # Phase 4: Register multi-appliance cook service
     if not hass.services.has_service(DOMAIN, SERVICE_START_MULTI_APPLIANCE_COOK):
