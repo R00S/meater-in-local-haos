@@ -1,0 +1,47 @@
+name: Tests
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  pytest:
+    name: Run tests
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      # The tests are stdlib unittest-style and import no Home Assistant
+      # code. PyYAML is the only third-party dependency (one test file and
+      # the panel generator use it).
+      - name: Install test dependencies
+        run: pip install pytest==8.3.4 pyyaml==6.0.2
+
+      # www/kitchen-cooking-panel.js is a generated build artifact and is
+      # not committed, but some tests read it. Generate it the same way
+      # the test-release workflow does, or those tests error out.
+      - name: Regenerate panel JS from cut files
+        run: |
+          cd custom_components/kitchen_cooking_engine
+          python3 generate_frontend_data.py
+
+      # Some tests shell out to node and skip themselves if it is missing.
+      # Fail loudly instead of silently skipping them.
+      - name: Check Node.js is available
+        run: node --version
+
+      - name: Run tests
+        run: python -m pytest tests -q
