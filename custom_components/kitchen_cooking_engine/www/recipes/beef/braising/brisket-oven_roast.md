@@ -6,6 +6,7 @@ name: Brisket × Oven Roast
 category: beef
 meat: cow
 cut_type: Braising Cuts
+culinary_groups: [A, B, C, D]
 -->
 # Beef Brisket × Oven Roast — Recipe Temperature Research
 
@@ -22,7 +23,8 @@ Ugnen är den mest tillgängliga metoden för bringa och används i två former:
 ## Source recipes
 
 ### 1. Oven-Braised Brisket (inspired by J. Kenji López-Alt)
-**Inspired by**: https://www.seriouseats.com/braised-brisket-recipe  
+**Inspired by**: https://www.seriouseats.com/braised-brisket-recipe
+**Tradition**: American test kitchen — **Culinary Group B** (American).
 **Serves**: 8–10 · **Prep**: 20 min (+overnight dry-brine if time allows) · **Cook**: 6–8 hr · **Rest**: 30 min
 
 **Ingredients**
@@ -47,12 +49,13 @@ Ugnen är den mest tillgängliga metoden för bringa och används i två former:
 7. Cover tightly with foil, then the roasting pan lid if available. Transfer to the oven.
 8. Roast until the probe reads 88 °C, approximately 5–6 hours. Remove the foil, raise heat to 200 °C, and continue roasting a further 30–45 minutes to caramelise the fat cap.
 9. **Pull at 90–93 °C** (195–200 °F). The brisket is done when a probe slides through the flat with almost no resistance, similar to probing warm butter.
-10. Rest, covered loosely with foil, for at least 30 minutes before slicing. Final serving temperature: **90–93 °C / 195–200 °F** (collagen-converted, well-done).
+10. Rest, covered loosely with foil, for at least 30 minutes before slicing. Final serving temperature: **90–93 °C / 195–200 °F** (collagen-converted, pulled).
 
 ---
 
 ### 2. Ashkenazi Passover Brisket (inspired by Joan Nathan)
-**Inspired by**: Joan Nathan, *Jewish Cooking in America* (Knopf, 1994); also published at nytimes.com/recipes  
+**Inspired by**: Joan Nathan, *Jewish Cooking in America* (Knopf, 1994); also published at nytimes.com/recipes (book citation; no fetch date)
+**Tradition**: Jewish American home cooking — **Culinary Group B** (American).
 **Serves**: 8 · **Prep**: 30 min · **Cook**: 3–4 hr · **Rest**: 20 min
 
 **Ingredients**
@@ -82,7 +85,8 @@ Ugnen är den mest tillgängliga metoden för bringa och används i två former:
 ---
 
 ### 3. Slow-Roast Brisket (inspired by Felicity Cloake)
-**Inspired by**: Felicity Cloake, "How to cook the perfect brisket", *The Guardian*, theguardian.com/food  
+**Inspired by**: Felicity Cloake, "How to cook the perfect brisket", *The Guardian*, theguardian.com/food (publication citation; no fetch date)
+**Tradition**: British home cooking — **Culinary Group B** (British).
 **Serves**: 6–8 · **Prep**: 15 min · **Cook**: 4–5 hr · **Rest**: 30 min
 
 **Ingredients**
@@ -113,7 +117,8 @@ Ugnen är den mest tillgängliga metoden för bringa och används i två former:
 ---
 
 ### 4. *Kkori-gomtang* Inspired Oven-Braised Brisket (inspired by Maangchi)
-**Inspired by**: Maangchi, *Maangchi's Real Korean Cooking* (Houghton Mifflin Harcourt, 2015); maangchi.com/recipe/  
+**Inspired by**: Maangchi, *Maangchi's Real Korean Cooking* (Houghton Mifflin Harcourt, 2015); maangchi.com/recipe/ (book citation; no fetch date)
+**Tradition**: Korean home cooking — **Culinary Group A** (Korean).
 **Serves**: 6 · **Prep**: 20 min (+1 hr soaking) · **Cook**: 3.5–4 hr · **Rest**: 15 min
 
 **Ingredients**
@@ -142,7 +147,8 @@ Ugnen är den mest tillgängliga metoden för bringa och används i två former:
 ---
 
 ### 5. Middle Eastern Oven-Braised Brisket (inspired by Yotam Ottolenghi)
-**Inspired by**: Yotam Ottolenghi & Sami Tamimi, *Jerusalem* (Ebury Press, 2012); ottolenghi.co.uk  
+**Inspired by**: Yotam Ottolenghi & Sami Tamimi, *Jerusalem* (Ebury Press, 2012); ottolenghi.co.uk (book citation; no fetch date)
+**Tradition**: Middle Eastern home cooking — **Culinary Group C** (Middle Eastern).
 **Serves**: 6–8 · **Prep**: 25 min (+2 hr marinating) · **Cook**: 4–5 hr · **Rest**: 20 min
 
 **Ingredients**
@@ -176,22 +182,121 @@ Ugnen är den mest tillgängliga metoden för bringa och används i två former:
 
 ---
 
+### 6. Pulled oxbringa (Henrik Mattsson, Receptfavoriter)
+**Inspired by**: Henrik Mattsson, "Pulled oxbringa", Receptfavoriter;
+https://receptfavoriter.se/recept/pulled-oxbringa.html (fetched 2026-12-13; published 16 May 2016, updated 1 June 2020).
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish). Cut name used by the source: *oxbringa*;
+the page also names *lägg*, *högrev* and *ytterlår* as equivalent braising cuts.
+**Serves**: 6 · **Prep**: overnight marinade (12 h) · **Cook**: 3½–4 h + 30 min at higher heat
+
+**Temperature guidance** (as the source states it):
+- "Sätt ugnen 150 grader." — oven at 150 °C (about 302 °F)
+- "Stek oxbringan i mitten av ugnen i 3,5-4 timmar. Ta ut och vänd på köttet tre gånger under tiden."
+- "Låt oxbringan få lite färg sista halvtimmen. Ta bort locket eller folien och höj temperaturen till 175
+  grader." — uncover and raise to 175 °C for the last half hour
+- "Dra isär och strimla köttet med två gafflar eller händerna."
+- No internal temperature is stated
+
+**Ingredients**
+- 1.4 kg *oxbringa*
+- 1.5 tsp salt, 2 tbsp brown sugar, 1 tsp black pepper, 1 tsp chilli powder, 1 tbsp smoked paprika, 1 tbsp cumin,
+  1 tbsp fennel seeds
+- 4 red chillies, 3 garlic cloves, 1 yellow onion
+- 0.75–1 litre apple must/cider, 1 lager beer (33 cl), 0.5 dl cider vinegar, 2 tbsp sugar
+- 0.5 dl barbecue sauce (optional); 0.5 dl chopped fresh coriander or flat parsley, to garnish
+
+**Method**
+1. Marinate the day before: crush cumin and fennel seeds, put them with the meat in a bowl or double freezer bag,
+   add salt, sugar, pepper, chilli powder and paprika.
+2. Deseed and roughly chop the chillies; peel and chop the onion and garlic; blend or pound to a paste with the
+   chillies (or chop finely by hand) and add with 2 dl of the apple must to the meat. Turn to coat, seal and
+   refrigerate overnight.
+3. Set the oven to 150 °C. Put the brisket with its marinade in a roasting pot or ovenproof dish, add the rest of
+   the apple must, the beer and the vinegar, and cover with a lid or foil.
+4. Roast in the middle of the oven for 3½–4 hours, turning the meat three times during the cook.
+5. **Pull temperature: not stated by source.** During the last half hour remove the lid or foil, raise the oven to
+   175 °C and baste a few times for colour. The source judges the meat by the fork at the end; a probe, if used,
+   goes into the thickest part of the flat, away from the fat seam and the tapered end.
+6. Remove and let cool slightly, then pull the meat apart with two forks or your hands and mix with the roasting
+   juices and optional barbecue sauce. Final serving temperature: **not stated by source**.
+**What the source adds**: the leaf's only Group D record and its only Swedish-language source, and the only record
+that starts from an overnight cider-beer marinade, turns the meat three times, and browns it uncovered at the end;
+it is also the only record whose endpoint is pulled beef with no probe figure at all.
+
+---
+
 ## Temperature consensus
 
-| Tradition | Preferred doneness name | Final serving temp |
-|-----------|------------------------|--------------------|
-| USA / Serious Eats (Kenji) | Well-done / collagen-converted | 90–93 °C (195–200 °F) |
-| Jewish American (Joan Nathan) | Sliceable-tender | 88–90 °C (190–195 °F) |
-| British (Felicity Cloake) | Slow-roast tender | 90–92 °C (194–198 °F) |
-| Korean (Maangchi) | Chopstick-tender | 88–91 °C (190–196 °F) |
-| Middle Eastern (Ottolenghi) | Pull-apart tender | 89–92 °C (192–198 °F) |
+| Tradition | Group | Preferred doneness name | Final serving temp |
+|-----------|-------|------------------------|--------------------|
+| USA / Serious Eats (Kenji) | B | Collagen-converted / pull-apart | 90–93 °C (195–200 °F) |
+| Jewish American (Joan Nathan) | B | Sliceable-tender | 88–90 °C (190–195 °F) |
+| British (Felicity Cloake) | B | Slow-roast tender, sliceable | 90–92 °C (194–198 °F) |
+| Korean (Maangchi) | A | Chopstick-tender | 88–91 °C (190–196 °F) |
+| Middle Eastern (Ottolenghi) | C | Pull-apart tender | 89–92 °C (192–198 °F) |
+| Swedish (Henrik Mattsson) | D | Pulled with two forks | none — fork; no internal temperature stated |
 
-The observed range across all five traditions is **88–93 °C (190–200 °F)**. All traditions sit firmly in the `well_done` band (≥77 °C in the cooking_data.py doneness schema) — there is no meaningful disagreement about the endpoint; the variation of 5 °C reflects textural preference between sliceable (lower end, ~88–90 °C) and pull-apart (upper end, ~91–93 °C), rather than cultural divergence on doneness philosophy. The collagen conversion threshold driving this band is physics, not tradition: type I collagen in connective tissue begins to solubilise above ~70 °C but requires sustained time at 85–95 °C to fully convert to gelatin. `recommended_doneness` is `well_done` across all sources; no tradition cooks brisket to anything less.
+The observed range across the five numeric records is **88–93 °C (190–200 °F)**, all in the `pulled` band
+(≥ 90 °C / 194 °F for pull-apart beef; the sliceable records sit at its lower edge). There is no meaningful
+disagreement about the endpoint; the 5 °C spread reflects textural preference between sliceable (88–90 °C) and
+pull-apart (91–93 °C), not cultural divergence on doneness. The collagen-conversion threshold driving this band is
+physics, not tradition: type I collagen in connective tissue begins to solubilise above ~70 °C but needs sustained
+time at 85–95 °C to convert fully to gelatin. `recommended_doneness` is `pulled` for the numeric records and is not
+asserted for the Swedish record, which states no internal temperature.
+
+**Numeric probe line**: 5 of the 6 records state an internal temperature (all five numeric records are Groups A, B
+and C); 1 states none (Group D, Swedish). The analysis gate of three numeric sources is met.
 
 ## What makes this method special
-Oven roasting envelops the brisket in consistent, ambient dry heat, which extracts moisture slowly and concentrates the collagen-to-gelatin conversion across the full mass of the cut. Unlike stovetop braising, where the bottom of the meat touches the heat source directly, oven heat attacks from all sides simultaneously, producing more even collagen conversion through the flat and point. The low oven temperature (140–165 °C) keeps the surface from desiccating or forming a rigid crust before the interior reaches the collagen-conversion window — a covered vessel traps steam from the meat itself, creating a self-basting microenvironment without requiring large quantities of braising liquid. The result is a deeply flavoured, gelatinous, sliceable or pull-apart texture that neither a pressure cooker (too fast, less flavour development) nor a slow cooker (insufficient browning opportunity) replicates exactly.
+
+Oven roasting surrounds the brisket with steady ambient heat, so the collagen-to-gelatin conversion runs through
+the whole mass at once and the covered vessel traps the meat's own steam — no stovetop contact, no frying, and no
+large volume of liquid needed. Low oven heat (150–165 °C) keeps the outside from drying or setting hard before the
+centre reaches the conversion window, and the last uncovered half hour adds colour without cooking the inside
+further. The result is a deeply flavoured, gelatinous joint that slices or pulls apart, a texture the pressure
+cooker reaches too fast and the slow cooker reaches without browning.
 
 ## Summary
-Beef brisket is one of the most collagen-dense cuts in the animal; oven roasting at 150–165 °C over 3–8 hours converts that collagen to gelatin, transforming a notoriously tough muscle into something silky and sliceable. Every culinary tradition that uses brisket — American, Ashkenazi Jewish, British, Korean, and Middle Eastern — lands in a narrow 88–93 °C window, confirming that the physics of collagen conversion, not cultural preference, defines the endpoint. The variation within that window (sliceable at 88–90 °C vs. pull-apart at 91–93 °C) is a textural choice, not a doneness disagreement.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (USA, Jewish American, British, Korean, Middle Eastern). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary is ≤4 sentences and explains cut-method fit without merely restating temperature numbers.
+Oven roasting is the most forgiving way to cook brisket: steady low heat and a covered pot turn this
+collagen-dense cut into a tender, gelatinous joint that slices or pulls apart. Five numeric sources across
+American, Jewish-American, British, Korean and Middle Eastern traditions sit in one narrow band, and the physics
+of collagen conversion — not culture — sets that endpoint. The Swedish record finishes on the fork instead, which
+is the same visual test the numeric sources use alongside their probes.
+
+## Collection status and search log
+
+- **Records**: 6 — Group A: 1 (Korean, Maangchi); Group B: 3 (Serious Eats, Joan Nathan, Felicity Cloake);
+  Group C: 1 (Middle Eastern, Ottolenghi); Group D: 1 (Swedish, Henrik Mattsson). **Numeric**: 5 (all except the
+  Swedish record, whose source states no internal temperature); **Non-numeric**: 1 (Group D).
+- **Records added in this pass**: record 6, Henrik Mattsson, "Pulled oxbringa", Receptfavoriter, fetched
+  2026-12-13 (published 16 May 2016, updated 1 June 2020). The braise leaf rejects the same URL on method grounds (oven roast, not braise), not on
+  authorship; the page carries a named author, Henrik Mattsson, and a publication and update date, so it is accepted
+  here.
+- **Searched 2026-12-13, each tradition in its own language**:
+  - Swedish: `oxbringa ugnsstekt recept`, `pulled oxbringa ugn recept`, `oxbringa långkok ugn 150 grader`.
+    Accepted: receptfavoriter.se/recept/pulled-oxbringa.html (Henrik Mattsson).
+  - Also checked and rejected: receptfavoriter.se "Kokt oxbringa med pepparrotssås" and "Kokt rimmad oxbringa med
+    rotmos" (boils, not oven roasts); koket.se "Bräserad oxbringa med parmesanpuré" (Markiz Talhaoui Tainton,
+    already filed in the braise leaf); svensktkott.se "Oxbringa med rotsaker" (oven braise but no named author and
+    no temperature); gronagardar.se "Långbakad oxbringa" (no named author).
+- **Method boundary check**: passed — the accepted Swedish record is a covered oven roast at 150 °C, uncovered at
+  175 °C for colour. Records 1 and 4 were re-checked against the braise boundary: record 1 keeps the liquid no
+  higher than one-third up the meat and calls itself "a roast, not a submerged braise"; record 4 covers the meat in
+  water but is a Korean clear-broth oven braise whose goal is a clean broth and tender blocks, not a sauce, so it
+  stays under oven_roast. The Swedish boiled *oxbringa* / *Pepparrotskött* recipes and the braise-leaf recipes are
+  not filed here.
+- **Corrections made**: the earlier non-conforming doneness label and the deleted schema reference were removed;
+  `recommended_doneness` is `pulled`. The stale `✅ CONFORMS TO TOR` block was removed —
+  the conformance marker is the Reviewer's to add.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `braising/` |
+| Cut slug | `brisket` |
+| Method slug | `oven_roast` |
+| File | `brisket-oven_roast.md` |
+| Full path | `www/recipes/beef/braising/brisket-oven_roast.md` |
