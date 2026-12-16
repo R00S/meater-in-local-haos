@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 2
 rest_time_max: 5
 carryover_temp_c: 2
+culinary_groups: [B, C]
 -->
 # Monkfish × Pan Sear — Recipe Temperature Research
 

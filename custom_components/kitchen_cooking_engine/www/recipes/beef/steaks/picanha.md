@@ -57,7 +57,6 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 1535
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-27
 rest_time_min: 10
@@ -80,11 +79,7 @@ Picanha is the most prized cut in Brazilian *churrasco* culture, where it is oft
 
 Picanha är det portugisiska namnet på den detalj som i svensk butik oftast säljs just som picanha, medan Svenskt Kött beskriver den som ungefär samma detalj som **rostlock med kappa** eller tri-tip: en triangelformad bit högt upp på bakdelen, under biffraden. Den består av *biceps femoris* med ett tjockt lager fettkappa utanpå, och kappan är det definierande draget — den ska sitta kvar, skåras lätt så att den renderar jämnt och aldrig skäras bort före tillagning. Köttet innanför är förhållandevis magert men mört och smakrikt, och i Brasilien grillas hela biten på spett med fettkappan utåt och skivas sedan i tunna skivor. I Sverige är detaljen lättast att hitta hos välsorterade slaktare och i butiker med sydamerikansk inriktning. Innertemperatur: 52–57 °C medium-rare, eftervärmning omkring 5 °C.
 
-## Improvement potential
-
-1535
-
-How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
+## Open gaps
 
 ### Improvement priorities
 
@@ -98,5 +93,3 @@ How the number was reached is written in the branch timeline, `docs/22f5f8cd174e
 
 - Neither Swedish page uses the word *picanha* as the cut's Swedish name alone: Svenskt Kött calls it *rostlock med kappa* or *rostbiffslock*, and ICA's page buys *rostbiff eller ryggbiff med fettet kvar*. The Swedish profile already says this.
 - Records 1–5 of every leaf are book citations without a URL.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

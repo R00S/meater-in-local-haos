@@ -31,7 +31,6 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: 1394
 cooking_methods_researched: 5
 quality_assessed: 2026-10-27
 rest_time_min: 0
@@ -68,22 +67,7 @@ Rostade tomater är en beredning av tomater, och i svensk handel är det oftast 
 | Oven roast | [roasted_tomatoes-oven_roast.md](./roasted_tomatoes-oven_roast.md) | ✅ 4 records (Mexican, Italian, Levantine) |
 | Pan fry | [roasted_tomatoes-pan_fry.md](./roasted_tomatoes-pan_fry.md) | ✅ 5 records, Groups B and C |
 
-## Improvement potential
-
-**1394** — base for vegetables is 3282. The number falls as the file gains data, so a lower number means less is
-left to add. It is not a quality mark.
-
-What the file already holds: five method files, all at the gate, twenty-two records, five culinary-group
-instances, five method descriptions and five temperature discussions, cut temperatures and the safe temperature.
-No behaviour row: no profile reasons across a degree figure.
-
-Every declared method now has a leaf at the gate, and the two owed ones are as different as the method allows:
-grilling is a four-to-ten-minute affair with a blistered face as the only test, and pan-frying is either a
-twenty-minute water-driving exercise or a breaded two-minutes-a-side fry.
-
-The gap the cut file already carried is unchanged and now bigger: the two new leaves add nine records and not one
-of them states an internal temperature. Twenty-two records across five leaves, and the only numbers in the file
-are oven and air-fryer settings.
+## Open gaps
 
 ### Improvement priorities
 
@@ -93,9 +77,6 @@ are oven and air-fryer settings.
    twenty-two records.
 3. `group_D_absent` — no Swedish or Russian record in any leaf, and the searches for one have now failed twice.
 4. `oven_broil` — still the only leaf with no numbers at all.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
-
 ## Data state and gaps
 
 <!-- ledger-state: leaves=5 sources=22 silent=0 silent_leaves=0 methods=air_fryer,grill,oven_broil,oven_roast,pan_fry -->

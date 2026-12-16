@@ -27,7 +27,6 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: 2562
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 5
@@ -47,16 +46,10 @@ Rostad vitlök är en beredning av hela vitlökshuvuden, och det är samma vitl�
 ## Research files by cooking method
 
 - [Oven Roast](./roasted_garlic-oven_roast.md)
-## Improvement potential
-
-2562
-
-Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 1 finished leaf 96 + 4 leaf recipes 96 + 3 leaf groups 80 + 1 leaf description × 2 languages 64 + 2 leaf preferred-temperature languages 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **2562**.
+## Open gaps
 
 ### Improvement priorities
 
 1. Group D is missing. Add a Nordic roasted-garlic recipe.
 2. Only one leaf exists and it has no temperature consensus table. Its English profile was rewritten from the cut's to the method's.
 3. The leaf's four records are cookbook-inspired.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

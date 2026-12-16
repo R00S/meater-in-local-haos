@@ -29,7 +29,6 @@ doneness:
   max_c: 230
   max_f: 450
   usda_safe: true
-improvement_potential: 1450
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -52,16 +51,10 @@ Paprika är i svensk handel den stora, milda och söta arten av spanskpeppar, s�
 - [Grill](./bell_peppers-grill.md)
 - [Oven Roast](./bell_peppers-oven_roast.md)
 - [Sauté](./bell_peppers-saute.md)
-## Improvement potential
-
-1450
-
-Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 + 19 leaf recipes 408 [6: 112; 5: 104; two of 4: 96 each] + 8 leaf groups 240 + 4 leaf descriptions × 2 languages 256 + 8 leaf preferred-temperature languages 256 + 1 leaf behaviour description × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1450**.
+## Open gaps
 
 ### Improvement priorities
 
 1. Group D is missing. Add a Nordic bell-pepper recipe to one leaf.
 2. No leaf has a temperature consensus table. The air-fryer leaf was rebuilt on six fetched US recipes, replacing three cookbook adaptations, and two fetched sautéed-pepper recipes replaced one adapted Chinese record.
 3. The oven-roast and grill leaves still rely on cookbook-inspired records.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

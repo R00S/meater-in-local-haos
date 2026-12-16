@@ -9,6 +9,7 @@ cut_type: Braising Cuts
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 2
+culinary_groups: [A, B, D]
 -->
 # Beef Shank × Slow Cooker — Recipe Temperature Research
 
@@ -151,6 +152,45 @@ Slowcookern gör samma sak som grytbrässeringen men utan tillsyn: den håller v
 
 ---
 
+### 5. Slow Cooker Red Wine Hind Shank — Oriana Romero (Rumba Meats)
+**Source**: Oriana Romero (founder/photographer, Mommy's Home Cooking) for Rumba Meats®, "Slow Cooker Red Wine Hind Shank"; https://rumbameats.com/lafamilia/slow-cooker-red-wine-hind-shank (fetched 2026-12-15; published 16 October 2018).
+**Tradition**: Latin American (Venezuelan) home cooking, US publication — **Culinary Group B** (US publication; Latin American is not named in the protocol's A–D group definitions, so the doubt is recorded).
+**Source strength**: producer-owned brand page (named author).
+**Serves**: 6 · **Prep**: 20 min · **Cook**: 8 hr (low)
+
+**Temperature guidance** (as the source states it):
+- "Cover and cook on low for 8 hours or until shanks are fork-tender and reach an internal temperature of 160ºF."
+- 160 °F (71 °C) is the only numeric end point; it is far below the 92–94 °C band the rest of this leaf pulls at — recorded as a disagreement, not averaged.
+
+**Ingredients**
+- Rumba Meats® beef cross-cut hind shank, 3 to 4 pounds
+- Kosher salt; freshly ground black pepper
+- 3 tbsp flour
+- 2 tbsp vegetable or canola oil
+- 1½ cups beef stock
+- 1½ cups red wine
+- 3 tbsp tomato paste
+- 2 onions, chopped into quarters
+- 4 carrots, cut into 3-inch pieces
+- 1 celery stalk, cut into 1-inch pieces
+- 4 cloves garlic, minced
+- 1 large rosemary sprig; 4 sprigs thyme; 2 bay leaves
+- ¼ cup chopped fresh parsley, to garnish
+
+**Method**
+1. Pat the hind shank dry; season generously with salt and pepper; toss in flour to coat, shake off excess.
+2. Heat oil in a large skillet over medium-high; brown the shank on all sides; transfer to the slow cooker.
+3. Add all remaining ingredients to the slow cooker. **Cover and cook on low 8 hours, or until the shanks are fork-tender and reach an internal temperature of 160 °F** (71 °C).
+4. Remove and discard the bones, rosemary and bay leaves with tongs.
+5. Lift beef and vegetables out; shred the meat and discard excess fat.
+6. Strain the cooking liquid through a sieve into a bowl.
+7. Optional: dissolve 2 tbsp cornstarch in 2 tbsp water, stir into the liquid and simmer 2–3 minutes until thickened.
+8. Return sauce and beef to the pot, stir, keep warm; garnish with parsley.
+
+**What the source adds**: the only numeric internal temperature in the leaf (160 °F) — a safety-style figure that disagrees with the leaf's 92–94 °C band, and a shred-and-thicken finish no other record here uses.
+
+---
+
 ## Tradition coverage and temperature discussion
 
 | Record | Tradition | Group | Stated pull |
@@ -159,11 +199,18 @@ Slowcookern gör samma sak som grytbrässeringen men utan tillsyn: den håller v
 | Nordström (slow-cooker adaptation) | Swedish | D | 92–94 °C |
 | Bittman, *How to Cook Everything Fast* | American | B | 92–94 °C |
 | Nguyen, *Vietnamese Food Any Day* (slow-cooker variation) | Vietnamese | A | 92–94 °C |
+| Romero, Rumba Meats | Latin American (Venezuelan), US publication | B | 160 °F (71 °C) |
 
-**Groups: A, B, D.** Four records, four iterations of "8 hours on LOW", and one pull band of 92–94 °C — the
+**Groups: A, B, D.** Five records. The four book records cook 8–9 hours on LOW and pull at 92–94 °C — the
 tightest agreement in the tree for a slow cooker, and the same band the braise leaf reaches at 150–165 °C.
 
-**What the leaf does not carry**: there is no Group C record here, and none of the four records was written by a
+**Disagreement**: the fifth record, Oriana Romero's Rumba Meats hind shank, is the only page on this leaf that
+states a numeric internal temperature, and it gives 160 °F (71 °C) after 8 hours on low. That is a safety-style
+figure far below the 92–94 °C band the four book records pull at; it is recorded as a disagreement and not
+averaged — the leaf's 92–94 °C band stands as the pulled-shank end point, and 160 °F is kept as what its own
+source states.
+
+**What the leaf does not carry**: there is no Group C record here, and none of the four book records was written by a
 cook who had to find the end point without a probe. Every one of them builds the probe into the method, which is a
 different proposition from the four slow-cooker pages written for cooks who time it and lift the lid.
 

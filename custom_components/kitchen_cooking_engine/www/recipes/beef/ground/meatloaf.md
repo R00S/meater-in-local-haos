@@ -25,7 +25,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 1567
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -71,14 +70,7 @@ What the leaf does not change is the coverage: all four leaves are American or B
 Group A and no Group C record anywhere. The flag says the method survey is finished; it does not say the
 research is.
 
-## Improvement potential
-
-**1567** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
-is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 384 leaves (four, at the gate), 640 records (twenty), 160 culinary groups (five
-labelled instances), 128 method descriptions, 128 preferred-temperature discussions, 128 leaf behaviour, 64 cut
-temperatures, 32 safe temperature, 96 cut behaviour.
+## Open gaps
 
 What is open, and where the next pass would gain most:
 
@@ -93,5 +85,3 @@ What is open, and where the next pass would gain most:
    resolve it.
 4. **The air-fryer leaf has no probe figure for thickness.** Six pages, one table of weights, and no page says how
    the pull moves when the loaf is 1 inch thick instead of 3.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

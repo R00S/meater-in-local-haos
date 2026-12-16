@@ -33,7 +33,6 @@ doneness:
   max_f: 180
   usda_safe: true
   recommended: true
-improvement_potential: 2423
 cooking_methods_researched: 3
 quality_assessed: 2026-04-29
 rest_time_min: 10
@@ -66,14 +65,7 @@ Kalkonlåret är överlåret från höften till knäleden, och till skillnad fr�
 | Oven roast | [turkey_thigh-oven_roast.md](./turkey_thigh-oven_roast.md) | 1 source (Groups A and B) — below the gate |
 | Smoker | [turkey_thigh-smoker.md](./turkey_thigh-smoker.md) | 4 sources, Group B — 180–250 °F, ~2 h to 165–175 °F |
 
-## Improvement potential
-
-**2423** — base for poultry is 3350. The number falls as the file gains data, so a lower number means less is
-left to add. It is not a quality mark.
-
-What the file already holds: three method files, two of them at the gate, nine records, four culinary-group
-instances, three method descriptions and three temperature discussions, cut temperatures and the safe
-temperature.
+## Open gaps
 
 What is still open: the oven roast file stands at one record, and every record in the two new files is Group B.
 
@@ -85,9 +77,6 @@ What is still open: the oven roast file stands at one record, and every record i
    is almost only a North American retail cut is now supported by two more searches, not closed.
 3. `oven_roast` cut profile — the page still opens with a paragraph close to the parent cut. Method-specific
    analysis is owed.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
-
 ## Data state and gaps
 
 <!-- ledger-state: leaves=3 sources=9 silent=0 silent_leaves=0 methods=braise,oven_roast,smoker -->

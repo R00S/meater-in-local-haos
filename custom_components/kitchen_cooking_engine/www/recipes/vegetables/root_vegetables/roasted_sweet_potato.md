@@ -29,7 +29,6 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: 1914
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -51,16 +50,10 @@ Sötpotatisen är inte släkt med potatisen utan en vindeväxt från varmare lä
 - [Air Fryer](./roasted_sweet_potato-air_fryer.md)
 - [Oven Bake](./roasted_sweet_potato-oven_bake.md)
 - [Oven Roast](./roasted_sweet_potato-oven_roast.md)
-## Improvement potential
-
-1914
-
-Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 3 finished leaves 240 [2×96 + 1×48] + 13 leaf recipes 296 [5 records: 104; two leaves of 4: 96 each] + 7 leaf groups 192 + 3 leaf descriptions × 2 languages 192 + 5 leaf preferred-temperature languages 160 + 2 leaf behaviour descriptions 64 + cut preferred temperatures 64 + safe temperature 32) = **1914**.
+## Open gaps
 
 ### Improvement priorities
 
 1. The air-fryer leaf was rebuilt on five fetched US recipes. It is Group B only, although the two oven leaves cover Groups A, B, C and D.
 2. No leaf has a temperature consensus table.
 3. The oven-bake leaf's English profile was rewritten from the cut's to the method's.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

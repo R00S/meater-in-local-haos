@@ -9,6 +9,7 @@ cut_type: Braising Cuts
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 2
+culinary_groups: [A, B, C, D]
 -->
 # Beef Shank × Braise — Recipe Temperature Research
 
@@ -162,6 +163,45 @@ Brässering är metoden som förvandlar oxlägget: fuktig värme vid 85–95 °C
 
 ---
 
+### 5. Moroccan Beef Shank Tagine Style — Chef Bradley Yip (ThinkBeef)
+**Source**: Chef Bradley Yip for ThinkBeef, "Moroccan Beef Shank Tagine Style"; https://thinkbeef.ca/moroccan-beef-shank-tagine-style (fetched 2026-12-15; published 16 July 2025).
+**Tradition**: Moroccan tagine style, Canadian publication — **Culinary Group C** (Moroccan; publication is Canadian).
+**Source strength**: producer page quoting a named chef.
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 2 h 45 min
+
+**Temperature guidance** (as the source states it):
+- "Cover and cook in preheated 325°F oven or reduce heat to low and simmer on the stovetop for 2½ to 3 hours, or until the beef is fork-tender and falling off the bone."
+- No internal temperature is stated.
+
+**Ingredients**
+- 4 slices beef centre cut shank, each 1 inch (2.5 cm) thick (about 3 lb / 1.5 kg)
+- Salt and fresh ground pepper
+- 3 tbsp (45 mL) olive oil
+- 2 large onions, diced
+- 6 garlic cloves, minced
+- 2 tsp (10 mL) each ground cumin, cinnamon and paprika
+- 1 tsp (5 mL) ground turmeric
+- ½ tsp (2 mL) cayenne pepper (optional)
+- 2 cups (500 mL) canned diced tomatoes
+- 4 cups (1 L) no-salt-added beef broth
+- ½ cup (125 mL) chopped dried apricots
+- ¼ cup (60 mL) green olives, pitted
+- 1 preserved lemon, finely chopped (or grated zest of 1 lemon)
+- 2 cups (500 mL) hot cooked couscous
+- Chopped fresh cilantro and parsley
+
+**Method**
+1. Pat beef dry; score around the perimeter of each shank 5 or 6 times with a sharp knife, barely into the meat. Season all over with salt and pepper.
+2. Heat oil over medium-high in a Dutch oven; brown shanks in batches about 10 minutes, turning with tongs. Transfer to a plate.
+3. Add onions and garlic; cook stirring about 3 minutes until softened. Stir in cumin, cinnamon, paprika, turmeric and cayenne; cook 1 minute until toasted.
+4. Add tomatoes, bring to a simmer, scraping up brown bits. Return beef and juices; add broth, apricots, olives and preserved lemon; bring to a simmer.
+5. **Cover and cook in a preheated 325 °F oven, or simmer on low on the stovetop, 2½–3 hours, until the beef is fork-tender and falling off the bone.**
+6. Skim fat, season, spoon couscous into bowls, top with a shank and sauce, garnish with cilantro and parsley.
+
+**What the source adds**: the only URL-verified braise record on this leaf; sits at the top of the leaf's oven band at 325 °F (about 163 °C) and adds a stovetop-simmer alternative and a perimeter-scoring step.
+
+---
+
 ## Tradition coverage and temperature discussion
 
 | Record | Tradition | Group | Stated pull |
@@ -170,15 +210,18 @@ Brässering är metoden som förvandlar oxlägget: fuktig värme vid 85–95 °C
 | Nordström, *Tina lagar svenskt* | Swedish | D | 92–94 °C |
 | Ottolenghi & Tamimi, *Jerusalem* | Levantine (Jerusalem) | C | 91–94 °C |
 | Nguyen, *Vietnamese Food Any Day* | Vietnamese | A | 91–94 °C |
+| Yip, ThinkBeef | Moroccan tagine style, Canadian publication | C | none stated — fork-tender |
 
-**Groups: A, B, C, D.** This is the only shank leaf with all four traditions in it, and the widest spread in
+**Groups: A, B, C, D.** Group B now rests on Hazan alone; the ThinkBeef Moroccan tagine is Group C. This is the only shank leaf with all four traditions in it, and the widest spread in
 technique for the narrowest spread in temperature: a Milanese pot with white wine and gremolata, a Swedish pot with
 allspice and cream sauce, a Jerusalem tagine with saffron and apricots, and a Vietnamese *bò kho* built on coconut
 water and star anise all pull between 91 and 94 °C.
 
-**Consensus**: 91–94 °C for a fork-tender shank, and 150–165 °C oven heat depending on how long the pot is in it.
-The four cooks disagree about flavour and about time, and agree completely about the end point — which is what a
-collagen cut does: the number is set by the tissue, not the cuisine.
+**Consensus**: 91–94 °C for a fork-tender shank, and 150–165 °C oven heat depending on how long the pot is in it —
+the ThinkBeef tagine sits at the top of the leaf's oven band at 325 °F (about 163 °C), adds a low stovetop-simmer alternative, and states no
+internal temperature at all (fork-tender and falling off the bone only).
+The four cooks who state a number disagree about flavour and about time, and agree completely about the end
+point — which is what a collagen cut does: the number is set by the tissue, not the cuisine.
 
 **Caveat**: the four records cite published books. Their ingredient lists and pull figures are as the earlier pass
 recorded them and were not re-verified against the printed pages in this pass.

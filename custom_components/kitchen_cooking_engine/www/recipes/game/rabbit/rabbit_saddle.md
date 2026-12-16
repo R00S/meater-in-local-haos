@@ -31,7 +31,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 2431
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 3
@@ -68,11 +67,7 @@ Kaninsadel är ryggens sektion med de möraste och magraste musklerna, och den r
 | Oven roast | [oven_roast](./rabbit_saddle-oven_roast.md) | 4 | B (US, French, Canadian-French, British/Middle East) | ✅ count met · ⚠️ distinct row open |
 | Pan sear | [pan_sear](./rabbit_saddle-pan_sear.md) | 4 | B (US, British, French, Italian) | ✅ count met · ⚠️ distinct row open |
 
-## Improvement potential
-
-**2431** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 192 leaves (oven roast and pan sear, 96 each), 256 records (four in each leaf at 32 each), 64 culinary groups (one per leaf — every record on both leaves is Group B), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from a 190–200 °C oven to the 63–71 °C pull band), and 192 leaf certificate rows (96 for each leaf).
+## Open gaps
 
 ### What is open
 
@@ -80,5 +75,3 @@ The rows it counts: 128 cut file, 192 leaves (oven roast and pan sear, 96 each),
 2. `cooking_methods_researched` stays 0 — braise, grill and sous vide for the saddle were named as options but not searched on 2026-12-14.
 3. **The two leaves disagree about the target.** Pan searing runs 57–71 °C across four traditions; oven roasting clusters at 63–70 °C. The cut's `well_done` default at 71 °C follows the Italian and American home traditions and the USDA figure, not the European restaurant band.
 4. The cut file has no recipes of its own.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

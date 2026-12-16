@@ -50,7 +50,6 @@ doneness:
   max_c: 82
   max_f: 180
   usda_safe: true
-improvement_potential: 1422
 cooking_methods_researched: 1 # Surveyed 2026-12-06 in English, French, German, Austrian, Swedish, Danish, Dutch, Italian, Turkish and Japanese, and re-surveyed the same day in German, Austrian, British, American, French, Swedish, Danish and Japanese. Five methods registered with a leaf each (grill, oven_roast, pan_sear, poach, sous_vide); poach was re-opened after an earlier pass mistook sous-vide-in-a-bag cards for poaching, and four open-medium poaches were found. Searched and not registered: confit of the breast (a Swedish olive-oil confit and an Austrian butter poach exist and the butter one is registered under poach; a French confit de faisan was not found), braise (British breasts-in-cider cards exist in four publications but all from one tradition, so the leaf would break the one-source-per-tradition gate), deep-fry/schnitzel (German and British breaded cards exist and are a pan-fry variant not yet written), and smoker (every smoked pheasant found is a whole bird, which belongs to pheasant_whole).
 quality_assessed: 2026-12-06
 rest_time_min: 5
@@ -216,9 +215,7 @@ chips, glazed with honey and Dijon and finished **1 minute a side over direct he
 - [Poach](./pheasant_breast-poach.md)
 - [Sous Vide](./pheasant_breast-sous_vide.md)
 
-## Improvement potential
-
-1422
+## Open gaps
 
 ### Improvement priorities
 

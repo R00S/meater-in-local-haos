@@ -32,7 +32,6 @@ doneness:
   max_f: 150
   usda_safe: true
   recommended: true
-improvement_potential: 2254
 cooking_methods_researched: 3
 quality_assessed: 2026-04-27
 rest_time_min: 0
@@ -55,19 +54,7 @@ Mahi-mahi (*Coryphaena hippurus*), också kallad dolfinfisk eller dorado, är en
 - [Grill](./mahi_mahi-grill.md)
 - [Pan Sear](./mahi_mahi-pan_sear.md)
 
-## Improvement potential
-
-**2254** — base for fish is 3350. The number falls as the file gains data, so a lower number means less is left
-to add. It is not a quality mark.
-
-What the file already holds: three method files, two at the gate, thirteen records, two culinary-group instances,
-three method descriptions and three temperature discussions, cut temperatures and the safe temperature.
-
-All three declared methods now have a leaf, and the grill leaf is the strongest: five records, a 425–450 °F grate,
-and a 15 °F disagreement about where to stop — 130 °F on one page, 145 °F on another, and three pages that trust
-the flake. That disagreement is the most useful thing in the cut, because 130 °F and 145 °F are different fish.
-
-The air fryer leaf is one record short. The cut file's Group D note is untouched: thirteen records, all Group B.
+## Open gaps
 
 ### Improvement priorities
 
@@ -77,9 +64,6 @@ The air fryer leaf is one record short. The cut file's Group D note is untouched
 3. Group D absent — thirteen of thirteen records Group B. Mahi mahi is fished in the Pacific and cooked in
    Polynesian and Japanese kitchens; a Japanese or Hawaiian record would be the first non-Western one.
 4. `pan_sear` group labels — the existing leaf names no `Culinary Group`, so its five records earn zero groups.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
-
 ## Data state and gaps
 
 <!-- ledger-state: leaves=3 sources=13 silent=0 silent_leaves=0 methods=air_fryer,grill,pan_sear -->

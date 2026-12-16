@@ -24,7 +24,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 2199
 cooking_methods_researched: 1
 quality_assessed: 2026-04-27
 rest_time_min: 15
@@ -52,15 +51,7 @@ Vildsvinsskuldra är framdelen med skulderbladet och tät bindväv; vildsvinet r
 | Slow cooker | [wild_boar_shoulder-slow_cooker.md](./wild_boar_shoulder-slow_cooker.md) | 5 sources, Group B — LOW 7–10 h, fork test, no probe anywhere |
 | Smoker | [wild_boar_shoulder-smoker.md](./wild_boar_shoulder-smoker.md) | empty — no records |
 
-## Improvement potential
-
-**2199** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
-is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 288 leaves (three at the gate, the smoker leaf empty), 384 records (twelve), 64
-culinary groups (two labelled instances), 128 method descriptions, 64 numeric temperature sections, 64 cut
-temperatures, 32 safe temperature, 96 behaviour (both profiles reason across the 80 °C collagen point and the
-85–92 °C pull band).
+## Open gaps
 
 What is open, and where the next pass would gain most:
 
@@ -71,5 +62,3 @@ What is open, and where the next pass would gain most:
    180 °F and 195 °F. The cut file's 190–205 °F band rests on two Italian oven pages only.
 4. **Groups A and C are still missing.** Every record in the two new leaves is Group B. A Levantine or North African
    boar or pork-shoulder braise would be the first non-European page.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

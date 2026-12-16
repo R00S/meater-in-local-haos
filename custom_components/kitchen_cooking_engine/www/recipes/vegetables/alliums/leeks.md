@@ -29,7 +29,6 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: 1842
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -51,16 +50,10 @@ Purjolök är en av de vanligaste grönsakerna i svensk butik och säljs i bunt 
 - [Braise](./leeks-braise.md)
 - [Oven Roast](./leeks-oven_roast.md)
 - [Sauté](./leeks-saute.md)
-## Improvement potential
-
-1842
-
-Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 3 finished leaves 240 + 12 leaf recipes 288 + 7 leaf groups 208 + 3 leaf descriptions × 2 languages 192 + 6 leaf preferred-temperature languages 192 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1842**.
+## Open gaps
 
 ### Improvement priorities
 
 1. Group A is missing. Add an East or South Asian leek recipe to one leaf.
 2. No leaf has a temperature consensus table. The braise leaf's English profile was rewritten from the cut's to the method's.
 3. All three leaves rely on cookbook-inspired records.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

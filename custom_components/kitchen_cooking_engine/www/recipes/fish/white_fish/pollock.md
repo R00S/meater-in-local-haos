@@ -34,7 +34,6 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 2102
 cooking_methods_researched: 1
 quality_assessed: 2026-12-08
 rest_time_min: 0
@@ -200,19 +199,7 @@ Carryover is small but not zero: the fillet is thin, so 1–2 °C after it leave
 the rest time in the frontmatter is 0–2 minutes. That is why the `well_done` band tops out at 68 °C
 rather than running higher: on a fish this lean, the gap between "done" and "dry" is about five degrees.
 
-## Improvement potential
-
-2102
-
-Computed 2026-12-08 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`; fish base 3350, threshold 4. The rows it
-counts:
-128 for the cut file itself; 256 for its three saved recipes and their two groups; 352 for the ten
-saved recipes in the oven-bake and pan-fry leaves and their groups; 64 for the verified preferred
-temperatures and 32 for the safe temperature; 192 for the behaviour text in two languages; 32 for the
-pan-fry leaf's behaviour text; 128 for the two leaves' method-and-tradition descriptions in two
-languages; 32 for the pan-fry leaf's own preferred-temperature discussion. What the file already carries, which is what the improvement potential counts: 32 for the four
-leaves created but not finished, and nothing for finished leaves because none is finished — the grill
-leaf's records are flagged for recreation rather than counted.
+## Open gaps
 
 ### Improvement priorities
 
@@ -227,9 +214,6 @@ leaf's records are flagged for recreation rather than counted.
 3. **No leaf has a numeric source.** Every fetched recipe cooks this fish by time and flake. A numeric
    consensus for this cut will need a source that states a pull figure — a chef's book or a
    temperature guide with a recipe attached — not a conversion of the times already held.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
-
 ## Data state and gaps
 
 <!-- ledger-state: leaves=5 sources=3+10+0+0+4 = 17 methods=pan_fry,oven_bake,air_fryer,smoker,grill -->

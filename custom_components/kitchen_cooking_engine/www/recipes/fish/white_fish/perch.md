@@ -33,7 +33,6 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 1782
 cooking_methods_researched: 1
 quality_assessed: 2026-05-31
 rest_time_min: 0
@@ -57,14 +56,7 @@ Abborre (*Perca fluviatilis*) är en mager sötvattenfisk med fast, vitt kött o
 - [Pan Fry](./perch-pan_fry.md)
 - [Smoker](./perch-smoker.md) — 4 sources: Fisherman's Partner (German, brine then hot smoke at 80–100 °C for 30–45 min), K-Ruoka (Finnish, smoker at about 100 °C, salted in brine after smoking), Anna.fi (Finnish, box over charcoal, juniper, 20–25 min) and Kotiliesi (Finnish, 15–20 min or 40–45 min per kilo). Groups B and D
 
-## Improvement potential
-
-**1782** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3350 for fish): cut file 128, four leaves 384
-(all four carry four records and pass the four-source gate), 16 leaf records 512, leaf culinary-group
-bonuses 192 (Groups B and D in the grill, oven bake and smoker leaves; the pan fry leaf names no group),
-four leaf method descriptions 128, four leaf temperature sections 128, cut preferred temperatures 64,
-safe temperature 32, behaviour 0 (the profile names a cooking time and one drying temperature, not what
-changes across two of them).
+## Open gaps
 
 ### Improvement priorities
 
@@ -76,5 +68,3 @@ changes across two of them).
    still rests on USDA and the pan fry leaf alone, and the grill leaf's single 50–52 °C is one home source
 4. The cut profile states that perch dries past 65 °C but never compares two temperatures; a Swedish
    profile written from what heat does to the fish would earn the behaviour row in both languages
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

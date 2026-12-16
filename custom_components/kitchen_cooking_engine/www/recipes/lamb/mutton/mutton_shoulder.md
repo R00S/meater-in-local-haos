@@ -25,7 +25,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 1815
 cooking_methods_researched: 0 # Surveyed 2026-12-14: braise, oven_roast, slow_cooker and pressure_cooker are registered with a leaf each (pressure_cooker as a stub). Unresolved and therefore not registered: grill (Turkish şiş from shoulder was seen in the wider record but no gate-meeting source was fetched this pass).
 quality_assessed: 2026-04-26
 rest_time_min: 15
@@ -55,9 +54,7 @@ Fårskuldra är den hårt arbetade framdelen på ett äldre får, med tät bindv
 - [Slow Cooker](./mutton_shoulder-slow_cooker.md) — four fetched sources (Indian, Turkish, German, Greek); groups A, B, C.
 - [Pressure Cooker](./mutton_shoulder-pressure_cooker.md) — stub: no records written yet; two Indian curry leads named in the gate notice.
 
-## Improvement potential
-
-**1815** under the current system (base 3455). The improvement potential counts: the cut-file row (128); one stub (8) and three finished leaves (3 × 96); the leaf recipe rows and their group bonuses (braise 4 × 32 + A,B,C = 224; oven roast 3 × 32 + B,C,D = 192; slow cooker 4 × 32 + A,B,C = 224); cut temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the three leaf certificate rows (3 × 96).
+## Open gaps
 
 ### Improvement priorities
 
@@ -65,5 +62,3 @@ Fårskuldra är den hårt arbetade framdelen på ett äldre får, med tät bindv
 2. The braise leaf's Swedish profile is now method-specific like the English one; its temperature discussion and the cut's own 93 °C target agree.
 3. Group D is still absent from the braise and slow-cooker leaves; a Polish or Russian braised shoulder would close one of them.
 4. No recipe in the cut file itself.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

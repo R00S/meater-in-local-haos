@@ -40,7 +40,6 @@ doneness:
   max_c: 66
   max_f: 150
   usda_safe: true
-improvement_potential: 2102
 cooking_methods_researched: 3
 quality_assessed: 2026-04-27
 rest_time_min: 0
@@ -86,14 +85,7 @@ En laxbiff är ett tvärsnitt genom hela fisken, vinkelrätt mot ryggraden: rygg
 | oven_bake | [salmon_steak-oven_bake.md](salmon_steak-oven_bake.md) | ✅ 4 sources (2 Northern + 2 Western); 1 explicit pull temp (≈ 60 °C) |
 | grill | [salmon_steak-grill.md](./salmon_steak-grill.md) | 5 sources, Group B — 400 °F grate or two-zone, pull 110–145 °F |
 
-## Improvement potential
-
-**2102** — the base for this category is 3350. The improvement potential falls as the file gains data, so a lower number means less
-is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 288 leaves (three, all at the gate), 416 records (thirteen), 96 culinary groups
-(three labelled instances), 96 method descriptions, 32 numeric temperature sections, 64 cut temperatures, 32 safe
-temperature, 96 behaviour (the English profile reasons across the 49, 54 and 63 °C bands).
+## Open gaps
 
 What is open, and where the next pass would gain most:
 
@@ -105,5 +97,3 @@ What is open, and where the next pass would gain most:
 3. **Groups A and C are still absent.** The cut file argues that the fillet displaced the steak in most traditions.
    That is now a finding in three passes and deserves one line in the profile instead of another search.
 4. **No Swedish record.** *Laxbiff* is sold in Sweden and no Swedish page was fetched for any leaf.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -51,7 +51,6 @@ doneness:
   max_c: 86
   max_f: 187
   usda_safe: true
-improvement_potential: 1086
 cooking_methods_researched: 1 # Surveyed 2026-12-04, 2026-12-06 and again 2026-12-06 in English, German, Austrian, Swedish, Danish, French, Italian, Greek, Czech, Hungarian, Finnish and Japanese. Leaves: braise, oven_roast, smoker, grill, poach and sous_vide. Pan sear belongs to the breast cut and confit to pheasant_leg, which was split out of this one. Searched and not registered: steam (no published whole-bird recipe found in any language), slow_cooker (four American crockpot recipes found, all one tradition, so no leaf can meet the diversity rule), pressure_cooker (the French cocotte-minute pages give a time only and the American page joints the bird first) and charcoal_grill (no whole-bird source with its own coal schedule). Third pass, 2026-12-06: Hungarian (fácánleves, füstölt egész fácán), French (faisan au pot), Russian (фазан на мангале), Polish, Czech and Turkish (sülün) added to the survey; poach gained the French pot-au-feu and the Hungarian broth, smoker gained a German whole-bird smoke and lost its duplicate American entry.
 quality_assessed: 2026-12-06
 rest_time_min: 10
@@ -186,15 +185,7 @@ statement of the Danish wording and never as a recipe source.
 - [Smoker](./pheasant_whole-smoker.md)
 - [Sous Vide](./pheasant_whole-sous_vide.md)
 
-## Improvement potential
-
-1086
-
-**Improvement potential set 2026-12-06:** 1 270 → **1 086**. Three scored changes in `pheasant_whole-poach.md`, which
-took the French *faisan au pot* and the Hungarian *fácánleves*: two human-created recipes at 32 each, one
-new culinary group (Group D, 32), and the leaf moving from a stub (8) to a finished leaf (96) — 184 points
-in all. `smoker` stayed at five recipes and two groups, so its swap of a duplicate American source for a
-German one changed nothing arithmetically. `pheasant_whole-sous_vide.md` remains the cut's one stub.
+## Open gaps
 
 ### Improvement priorities
 

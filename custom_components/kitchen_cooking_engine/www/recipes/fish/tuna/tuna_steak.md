@@ -39,7 +39,6 @@ doneness:
   max_c: 57
   max_f: 135
   usda_safe: false
-improvement_potential: 2102
 cooking_methods_researched: 0 # Both declared methods were re-surveyed this pass (grill: ICA, Weber, Grillfürst; pan: Grillfürst), which confirmed them but did not look for new ones, so the field stays 0.
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -60,15 +59,7 @@ Tonfiskbiff skärs tvärs igenom de stora musklerna hos en pelagisk fisk — oft
 
 - [Grill](./tuna_steak-grill.md) — eight records: five book sources (38–60 °C), plus fetched ICA (31–32 °C served), Weber SE (48–52 °C) and Grillfürst (48/54/60 °C).
 - [Pan Sear](./tuna_steak-pan_sear.md) — six records: five book sources (28–57 °C) plus fetched Grillfürst (48/54/60 °C).
-## Improvement potential
-
-**2102** — the base for this category is 3350. The improvement potential falls as the file gains data, so a lower number means less
-is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 192 leaves (two finished), 352 records (eight in the grill leaf, six in the
-pan-sear leaf), 192 culinary groups (three per leaf), 64 method descriptions, 64 preferred-temperature discussions,
-64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from a cold-raw 38–45 °C centre to
-a 54–57 °C medium-rare), 192 leaf certificate rows.
+## Open gaps
 
 What is open, and where the next pass would gain most:
 

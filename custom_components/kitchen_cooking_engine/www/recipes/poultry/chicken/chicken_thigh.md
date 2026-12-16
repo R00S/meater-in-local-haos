@@ -35,7 +35,6 @@ doneness:
   max_f: 180
   usda_safe: true
   recommended: true
-improvement_potential: 1494
 cooking_methods_researched: 5
 quality_assessed: 2026-04-29
 rest_time_min: 3
@@ -63,22 +62,7 @@ Kycklinglår är överlåret på kycklingen — en förlåtande, smakrik detalj 
 - [Pan Fry](./chicken_thigh-pan_fry.md)
 - [Smoker](./chicken_thigh-smoker.md) *(0 records — searched negative or stub, gate open)*
 
-## Improvement potential
-
-**1494** — the base for this category is 3350.
-The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 480 leaves (five at the gate), 704 records
-(twenty-two), 128 culinary groups, 160 method descriptions, 160 numeric temperature sections, 64 cut
-temperatures, 32 safe temperature, 0 behaviour.
-
-Every declared method now has a leaf, and five of the six have four or more fetched records. Braise and pan
-fry both go to 175 °F for the second half of their records, which is the first evidence in this cut for the
-`dark_meat_optimal` band above the 165 °F floor.
-
-The weakness is diversity and the sixth method. `smoker` is still empty. Groups are the other gap: the old
-afryer, grill and oven leaves name no culinary group at all, so their records earn zero groups, and only the
-two new leaves carry B and D labels.
+## Open gaps
 
 ### Improvement priorities
 
@@ -90,9 +74,6 @@ two new leaves carry B and D labels.
    or Nigerian thigh record is the next real gain.
 4. `well_done_unsupported` — nothing here evidences a target above 175 °F, and one braise record goes to
    195 °F for texture, which the cut does not explain.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
-
 ## Data state and gaps
 
 <!-- ledger-state: leaves=6 sources=22 silent=0 silent_leaves=1 methods=air_fryer,braise,grill,oven_roast,pan_fry,smoker -->

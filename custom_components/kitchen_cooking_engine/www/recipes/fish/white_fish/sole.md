@@ -33,7 +33,6 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 1814
 cooking_methods_researched: 4
 quality_assessed: 2026-05-31
 rest_time_min: 0
@@ -57,24 +56,7 @@ Sjötunga (*Solea solea*) är en flatfisk i familjen Soleidae och en av de mest 
 - [Oven Bake](./sole-oven_bake.md)
 - [Grill](./sole-grill.md)
 
-## Improvement potential
-
-**1814** — the base for this category is 3350.
-The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 384 leaves, 576 records (eighteen), 128 culinary groups,
-128 method descriptions, 96 numeric temperature sections, 64 cut temperatures, 32 safe temperature,
-0 behaviour.
-
-All four methods now have a leaf at or above the four-source gate — the first cut in the fish tree where that
-is true — and eighteen fetched records sit behind them. The problem is the one the pan_fry leaf already had:
-every one of those eighteen is Group B. Sole is a French and British restaurant fish and the written record is
-French, British, Swiss and Danish, and nothing else.
-
-The other gain is a real one. The grill leaf has the cut's first probe figure: an American blackened-sole page
-pulls at 145 °F, which is 63 °C, and so supports the cut's `well_done` recommendation for the first time. The
-pan_sear and oven_bake leaves still give no number, and the oven leaf's French records test with a knife at
-the bone.
+## Open gaps
 
 ### Improvement priorities
 
@@ -87,9 +69,6 @@ the bone.
    10–20. One more hot-oven record would show whether that is a Danish convention or an outlier.
 4. `well_done_unsupported` — partly repaired by the grill leaf's 63 °C, still unsupported in pan_fry,
    pan_sear and oven_bake.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
-
 ## Data state and gaps
 
 <!-- ledger-state: leaves=4 sources=18 silent=0 silent_leaves=0 methods=pan_fry,pan_sear,oven_bake,grill -->

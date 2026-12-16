@@ -32,7 +32,6 @@ doneness:
   max_f: 180
   usda_safe: true
   recommended: true
-improvement_potential: 2070
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-10-26
 rest_time_min: 10
@@ -90,11 +89,7 @@ De hämtade recepten i de två bladen pekar åt samma håll: gåslåret behöver
 - [Braise](./goose_thigh-braise.md) — 4 sources (DE ×4); ⚠️ distinct row open; carries the cut's numeric evidence (75–85 °C, 80 °C practical) and the low-temperature 80 °C variant
 - [Oven Roast](./goose_thigh-oven_roast.md) — 4 sources (UK, PL, DE, US); ✅ count + distinct met; technique-only — no source publishes a leg temperature for this method
 
-## Improvement potential
-
-2070
-
-Improvement potential measured 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + 2 finished leaves 192 + 8 leaf recipes 256 + 3 leaf groups 96 + 2 leaf descriptions × 2 languages 128 + 2 leaf temperature discussions 64 + 4 leaf behaviour languages 128 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2070**.
+## Open gaps
 
 ### Registry correction recorded this pass
 
@@ -122,5 +117,3 @@ missing method on this cut.
    if a second attempt also fails
 3. Braise distinct row: one non-German braised goose-leg source (Swedish *gåslår i ugn*
    or Danish *gåselår* would fix it and would also widen Group D's internal diversity)
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

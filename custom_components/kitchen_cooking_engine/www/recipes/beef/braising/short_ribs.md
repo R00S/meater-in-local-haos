@@ -28,12 +28,12 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 223
-cooking_methods_researched: 1
+cooking_methods_researched: 0
 quality_assessed: 2026-11-01
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 3
+culinary_groups: []
 -->
 # Short Ribs — Cut Overview
 
@@ -55,9 +55,9 @@ Revbensstek är de köttiga revbenen från nöt, skurna ur den nedre delen av re
 |--------|-----------|--------|
 | Braise | [short_ribs-braise.md](./short_ribs-braise.md) | ✅ Complete — 5 recipes, CONFORMS TO TOR (2026-04-27) |
 | Oven roast | [short_ribs-oven_roast.md](./short_ribs-oven_roast.md) | ✅ Complete — 6 sources in 6 traditions, Groups A/B/C/D, three numeric targets at 90–96 °C (2026-12-06) |
-| Oven broil | [short_ribs-oven_broil.md](./short_ribs-oven_broil.md) | ⚠️ Partial — 3 sources (A: Chinese, Korean; B: American), **distinct-tradition gate not met**, no source states an internal temperature (2026-11-01) |
+| Oven broil | [short_ribs-oven_broil.md](./short_ribs-oven_broil.md) | ⚠️ Partial — 4 sources in 4 traditions (A: Chinese, Korean; B: American; C: Zimbabwean), Groups A/B/C, Group D missing; no source states an internal temperature (2026-12-16) |
 | Slow cooker | [short_ribs-slow_cooker.md](./short_ribs-slow_cooker.md) | ✅ Collection gate met — 5 sources (A ×2, B, C, D), no source states an internal temperature (2026-11-01) |
-| Smoker | [short_ribs-smoker.md](./short_ribs-smoker.md) | ⚠️ Partial — 5 recipes (B/B/C/D), Group A missing, 3 numeric endpoints (2026-11-01) |
+| Smoker | [short_ribs-smoker.md](./short_ribs-smoker.md) | ⚠️ Partial — 5 recipes (B ×3, C, D), Group A missing, 3 numeric endpoints (2026-11-01) |
 | Pressure cooker | [short_ribs-pressure_cooker.md](./short_ribs-pressure_cooker.md) | ⚠️ Partial — 4 recipes (A ×2, B, D), Group C missing, no source states an internal temperature (2026-12-06) |
 | Sous vide | [short_ribs-sous_vide.md](./short_ribs-sous_vide.md) | ⚠️ Partial — 4 sources in 4 traditions (A ×2, B, D), Group C missing, no source states an internal or serving temperature (2026-12-06) |
 
@@ -81,19 +81,36 @@ as 牛バラ肉, and the leaf records that source's own substitution note rather
 English-cut rib on the bone. The Chinese 牛仔骨 is the flanken/LA slice — the same animal region cut across the
 bones — and the leaf does not treat it as the braising format.
 
-## Improvement potential
+## Open gaps
 
-223
+### Gap notes
 
-### Improvement priorities
-
-0. **`sous_vide` leaf — written 2026-12-06.** The lead named here was taken up in this pass: four sources in
-   four traditions (Korean, Japanese, American, Danish) are collected in `short_ribs-sous_vide.md`. What that
-   leaf still lacks is a Group C record and any source stating both a pull and a served figure, which is why
-   it carries no consensus table.
-1. **`oven_broil` coverage** — three sources across two groups remains the thinnest leaf in the cut, and it is now the only one that cannot reach four groups by adding a single record: it needs both a second Group B tradition and a Group C one. The Chinese and Korean records are both Group A.
-2. **Group A for `smoker`** — still absent, and this is now the leaf's only gate: it holds five sources, three groups and three numeric endpoints, so one East Asian record closes it. 만개의레시피 and similar Korean recipe sites remain the place to look; the existing negative is a search result, not a wall.
-3. **`oven_roast` — gate closed 2026-12-06.** The duplicate American record was removed and a Turkish one added, so the leaf now holds six sources in six traditions across all four groups and conforms; the braise-versus-smoker comparison in item 4 is untouched by that.
-4. **Braise versus smoker band** — `braise` conforms, but the smoker band (93–98 °C) has still not been compared with the braise band (88–94 °C) and the disagreement recorded. Both leaves already hold the numbers; only the comparison is owed.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+0. **`sous_vide` leaf — Group C and a numeric source still missing (2026-12-16).** Four sources in four
+   traditions (Korean, Japanese, American, Danish) across three groups (A, B, D); no source states a pull or
+   served figure, so the leaf carries no consensus table. The 2026-12-06 leaf search found no Group C sous-vide recipe; that is a searched negative, not a wall.
+1. **`oven_broil` — collection and distinct-tradition gates met 2026-12-16.** The Naver oven-bake blog card (an oven bake, and no ingredient quantities) was replaced by Korean Bapsang (named author) and a Zimbabwean Group C record
+   (Princess Tafadzwa) was added, so the leaf now holds four sources in four traditions (A: Chinese, Korean;
+   B: American; C: Zimbabwean). Still missing: a Group D record, and any internal temperature — all four
+   sources judge the surface (charred/caramelised, well browned), so the leaf carries no numeric target.
+2. **Group A for `smoker`** — still absent; five sources, three groups and three numeric endpoints, so one
+   East Asian record closes it. 2026-12-16 searches found only aggregator user entries or unrelated pages.
+   The existing negative is a search result, not a wall.
+3. **`oven_roast` — gate closed 2026-12-06.** Six sources in six traditions across all four groups; unchanged
+   by the 2026-12-16 pass.
+4. **Braise versus smoker band — comparison recorded 2026-12-16.** The braise leaf's pull temperatures run
+   88–94 °C (five sources), the oven_roast leaf's stated targets 90–96 °C (three numeric sources) and the
+   smoker leaf's English-cut endpoints 93–98 °C (three numeric sources). The disagreement is real and not
+   averaged: the smoker sources top out 2 °C above the cut's 88–96 °C `pulled` band. The smoker's 52 °C
+   flanken endpoint is a different geometry and is excluded.
+5. **`pressure_cooker` source-rule breach and Group C (carried from 2026-12-06).** Two cards are
+   user-generated aggregator entries (10000recipe 7058481; Smaker.pl) and Group C is absent. A named
+   Greek chef card (Akis Petretzikis) and a NYT Cooking Caribbean curry short-rib recipe were identified
+   as leads but could not be fetched in full on 2026-12-16; they are not records yet.
+6. **Missing method: `grill` (and `pan_fry`).** The cut profile describes Korean *galbi* grilling, and a
+   fetched Korean source (Korean Bapsang) gives full grilling directions (2–3 minutes per side) and a pan-fry
+   method for LA-cut short ribs; `grill` is not in `methods:` and has no leaf. A future pass must add the
+   method and write `short_ribs-grill.md` from a group-diverse source set; this is why
+   `cooking_methods_researched` is 0.
+7. **`braise` Group C missing.** The 2026-04-27 leaf holds Australian, Mediterranean/American,
+   Chinese-American and Swedish sources only; no African, Caribbean, Arabic, Levantine, Persian or Turkish
+   braised short rib source is recorded.

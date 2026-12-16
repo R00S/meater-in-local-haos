@@ -38,7 +38,6 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 2751
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -94,24 +93,9 @@ Bisonstek är en hel muskel från bakdelen eller bogen, oftast 1–2 kg, och ski
 ## Research files by cooking method
 
 - [Oven Roast](./bison_roast-oven_roast.md)
-## Improvement potential
-
-**Improvement potential: 2751.** The rows it counts: 128 cut file, 96 one finished leaf (oven_roast), 192 records (six in that leaf, below the eight-record threshold), 32 culinary groups (one — Group B, Germany and Canada), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from a 60–65 °C window to the 65–68 °C liver-like threshold), and 64 leaf certificate rows (source temperatures and behaviour; the leaf's `## Cut profile` is still the hub's German-centric text, so no method-description row is taken).
-
-The work done this pass, and why the leaf count did not move: four Canadian records were fetched
-on 2026-12-14 (Rangeland Bison, the Saskatchewan Bison Association's Bison Ridge page, Taste of
-Canada's Canadian Bison Association recipe and the Canadian Bison Association's sage-rubbed
-roast) and written into the oven-roast leaf, taking it from two records to six, and its consensus
-section now names the Canadian layer and the label disagreement it brings (140 °F is "rare" in
-Alberta and "medium" in the US corpus, and the CBA page's 165 °F "medium" is the one figure
-every other source forbids). Those sources are Canadian, which is still Group B, so they deepen
-the leaf without opening a tradition — the improvement potential falls by the record row only. The oven-roast
-leaf remains the cut's only leaf; `smoker` and `braise` were both searched and returned nothing
-fetchable.
+## Open gaps
 
 ### Improvement priorities
 
 1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
 2. Missing Culinary Group A, Culinary Group C and Culinary Group D tradition(s) — add Culinary Group A, Culinary Group C and Culinary Group D source recipes to method leaf files — each tradition needs at least one recipe across the method files
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

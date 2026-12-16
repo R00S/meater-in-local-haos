@@ -31,7 +31,6 @@ doneness:
   max_f: 150
   usda_safe: true
   recommended: true
-improvement_potential: 2310
 cooking_methods_researched: 0 # Surveyed only far enough to add grill this pass: Swedish, Nordic and Japanese sources give pan_sear and grill. Ceviche/carpaccio (ICA publishes both) and oven_grill (gratinerade pilgrimsmusslor) were seen but not surveyed, so the field stays 0.
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -52,15 +51,7 @@ Pilgrimsmussla (*Pecten maximus* i Europa, *Placopecten magellanicus* i Nordamer
 
 - [Pan Sear](./scallops-pan_sear.md) — seven records: five book sources (López-Alt, Keller, Blumenthal, Nobu, Stein) that publish a pull of 44–54 °C, and two fetched Swedish recipes (Köket, ICA) that fry 30 seconds a side with no figure.
 - [Grill](./scallops-grill.md) — four fetched Swedish/Nordic sources (Tasteline, ICA, HEBA, Big Green Egg); none publishes an internal temperature.
-## Improvement potential
-
-**2310** — the base for this category is 3350. The improvement potential falls as the file gains data, so a lower number means less
-is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 192 leaves (two finished), 304 records (seven and four), 128 culinary groups
-(three in the pan-sear leaf, one in the grill leaf), 64 method descriptions, 32 preferred-temperature discussions
-(pan sear only), 64 cut temperatures, 32 safe temperature, 96 leaf behaviour rows (one per leaf), 0 cut behaviour
-(the cut profile states no reasoning across more than one temperature).
+## Open gaps
 
 What is open, and where the next pass would gain most:
 

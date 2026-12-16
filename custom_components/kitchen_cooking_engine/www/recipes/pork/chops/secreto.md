@@ -35,7 +35,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 767
 cooking_methods_researched: 1 # Enum-wide survey 2026-10-26, fetched sources for this exact cut. Confirmed+leafed: pan_sear, grill, charcoal_grill, oven_roast, braise, sous_vide. Queued leads (widening before leafing): air_fryer (recetasairfryernuria.com plancha-style air-fryer page; Cookpad "Secreto Ibérico en Airfryer"), slow_cooker (Cookpad "Secreto de cerdo en Crockpot"), smoker (informal social posts only: smoked at 250 °F to 125 °F internal, then grilled to 135 °F), pressure_cooker (Katy's guisado uses a pressure pot as a braise variant — no separate pressure-cooker recipe found). Documented negatives 2026-10-26: steam, poach, simmer, boil, saute — no cut-specific recipes found in the traditions searched; oven_bake/oven_broil treated as oven_roast variants for this cut (Recetas con Sazón's grill-function finish is recorded inside oven_roast).
 quality_assessed: 2026-10-26
 rest_time_min: 5
@@ -72,11 +71,7 @@ Sekreto — av spanska *secreto*, hemlighet — är en tunn, grovt marmorerad mu
 - [Pan Sear](./secreto-pan_sear.md) — 5 sources (ES ×2, DE, CH ×2); ⚠️ distinct row open
 - [Sous Vide](./secreto-sous_vide.md) — 4 sources (IT, US, NL, DK); ✅ both gates met
 
-## Improvement potential
-
-**Improvement potential: 767** (base 3455, meat). Deducted: 128 cut file; 6 finished leaves × 96 = 576; 26 leaf recipes × 32 = 832; 9 culinary-group placements × 32 = 288; preferred temperatures 64; safe temperature 32; behaviour description EN + SV 192; leaf certificates 6 × 96 = 576. Cut file carries no recipes of its own. Total deducted 2688.
-
-The improvement potential counted: cut file reduction, six finished leaves (braise, charcoal_grill, grill, oven_roast, pan_sear, sous_vide), their 26 recipe records and 9 group placements (braise B; charcoal B; grill B/D; oven A/B; pan_sear B; sous_vide B/D), cut-level preferred and safe temperatures, cut behaviour rows in English and Swedish, and one 96 certificate for each finished leaf.
+## Open gaps
 
 ### Improvement priorities
 
@@ -85,5 +80,3 @@ The improvement potential counted: cut file reduction, six finished leaves (brai
 3. Group A depth — a second method carrying a Japanese/Korean/Chinese/Thai source (currently only the oven_roast roulade).
 4. Queued method leads to widen next pass: `air_fryer` (recetasairfryernuria.com, Cookpad), `slow_cooker` (Cookpad Crockpot), `smoker` (informal social posts), `pressure_cooker` (none separate from braise).
 5. Cut-level doneness decision queued for one deliberate pass: the measured 55–65 °C cluster is now four leaves strong (sous_vide ×4 measured, pan_sear 55–60 °C, charcoal_grill 62–65 °C, oven_roast 63–65 °C, grill 57–60 °C pull) against a whole-cut `well_done` default; method keys already read `medium` for grill, charcoal_grill and sous_vide. Not changed piecemeal.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

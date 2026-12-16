@@ -34,7 +34,6 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 1806
 cooking_methods_researched: 1
 quality_assessed: 2026-12-08
 rest_time_min: 0
@@ -186,20 +185,7 @@ the fetched recipes use for the fish they buy, and neither is proven to be *Plat
 first is plaice, the second the tongue-shaped sole the Turkish fishmonger sells. The leaf counts their
 recipes because they are flatfish recipes from those traditions, and says so where it counts them.
 
-## Improvement potential
-
-1806
-
-Improvement potential under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, fish base 3350: −128 for the cut file itself; −8 for
-each of five present but unfinished leaves (−40); −64 for each of three cut recipes and −32 for each of
-their three culinary groups (−192, −96); −32 per leaf recipe for twelve recipes in the leaves (−384)
-and −32 per group for the nine group records they carry (−288); −32 for the USDA safe temperature; −96
-per language for the behaviour text (English and Swedish, −192); −32 per leaf for the behaviour text in
-`pan_fry` and `oven_bake` (−64); −32 per leaf for the method-and-traditions description in four leaves
-(−128). No preferred-temperature rows are claimed, because no fetched source states one.
-
-That number is high and should be read as what it is: five leaves exist, none is finished, and the
-leaves hold nine group records between them where a finished cut would hold twenty.
+## Open gaps
 
 ### Improvement priorities
 
@@ -221,5 +207,3 @@ leaves hold nine group records between them where a finished cut would hold twen
 5. **Group C exists in one leaf only** (Turkish oven bake) and Group A in two (Japanese pan fry, the
    Chinese, Thai and Vietnamese steam cards). A South Asian, Levantine or African flounder record would
    change the cut more than another north-European one.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

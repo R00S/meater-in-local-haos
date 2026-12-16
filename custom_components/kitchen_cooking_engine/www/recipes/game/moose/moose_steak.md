@@ -50,7 +50,6 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 1455
 cooking_methods_researched: 1
 quality_assessed: 2026-12-06
 rest_time_min: 5
@@ -206,17 +205,7 @@ Japanese-language page that cooks Finnish moose; it is not a Japanese cut name a
 `generic only`. The Chinese-language searches returned 鹿肉 (venison) recipes rather than 驼鹿 (moose),
 so no Chinese row is written — a name was not guessed to fill it.
 
-## Improvement potential
-
-1455
-
-*Former assessment under the 0–20 system (not comparable with the number above): none recorded for
-this cut; the 2735 standing before this pass was a new-system improvement potential taken from a file with two
-unfinished leaves.*
-
-**Improvement potential set 2026-12-06 (unchanged):** **1 455.** The sous-vide leaf exchanged two same-tradition
-comparators for a French and a Swiss one and kept five recipes, two culinary groups and the same rows, so
-no row moved. This pass' worth was the gate breach it fixed, not the number.
+## Open gaps
 
 ### Improvement priorities
 
@@ -313,5 +302,3 @@ structural walls below stand, and no figure in the corpus gained a served temper
 files: `moose_roast-smoker.md`, which is still a stub while three fully read sources wait for it, and the
 ground-moose leaves. A sixth pass over `moose_steak.md` would repeat the searches listed above and add
 nothing but words.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

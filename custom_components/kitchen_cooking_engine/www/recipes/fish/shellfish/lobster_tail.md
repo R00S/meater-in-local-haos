@@ -31,7 +31,6 @@ doneness:
   max_f: 150
   usda_safe: true
   recommended: true
-improvement_potential: 2230
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 0
@@ -52,11 +51,7 @@ Hummersvans är svansen från en hummer — amerikansk (*Homarus americanus*), e
 
 - [Grill](./lobster_tail-grill.md)
 - [Oven Roast](./lobster_tail-oven_roast.md)
-## Improvement potential
-
-2230
-
-How the number was reached is written in he branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
+## Open gaps
 
 ### Improvement priorities
 
@@ -65,5 +60,3 @@ How the number was reached is written in he branch timeline, `docs/22f5f8cd174ec
 3. **Group C is still missing.** Turkish *ızgara ıstakoz* and other Group C lobster traditions were searched again in earlier passes without an accessible page, and nothing was found this pass. Group A is one record (Nobu, `grill`), Group D one (Nordström, `oven_roast`).
 4. **The method survey is closed for now.** `cooking_methods_researched` is 1: grill and oven roast are the two methods the sources support, and no third turned up.
 5. **The Swedish rows are not counted.** The `## Styckesprofil` of both leaves states the band, but neither argues it in Swedish, so 96 per leaf remains.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -29,7 +29,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 191
 cooking_methods_researched: 0 # Surveyed 2026-12-06: boil (khinkali, mantı, ashak, jiaozi) and pressure_cooker (four keema recipes) are now registered with a leaf each. Still unresolved and therefore not registered: steam (the steamed dumplings found — Afghan mantu, Nepali momo — have not been collected into a leaf yet), air_fryer (no credible named-source recipe for lamb mince fetched), sous_vide (ground meat in a bag: no source publishes it) and saute (likely a duplicate of pan_fry in the enum).
 quality_assessed: 2026-12-06
 rest_time_min: 2
@@ -106,9 +105,7 @@ distinguishes it from an Italian polpette.
 
 **Evidence and caveats.** The Turkish row rests on two pages of the same Turkish recipe corpus: Nefis Yemek Tarifleri's *kıymalı patates* ("400 gr orta yağlı kıyma" — medium-fat mince with no animal named) and its *kuzu kıymalı* collection page, which describes "kuzu kıyması" as lightly fatty lamb mince suited to köfte. That is why the plain word is recorded as animal-neutral and only the compound as lamb. The Moroccan and Persian terms name a *dish form* (seasoned mince shaped into balls) rather than a cutting line, so they are recorded as generic/ball-oriented rather than as this cut. The Swedish row comes from the Köket.se recipe's ingredient list as indexed; the page itself was not fetched in this pass, so the term is recorded but its definition rests on that single ingredient line. Danish *hakket lammekød* is the label used in this file's frontmatter and has not been re-verified in this pass; no Danish source was fetched.
 
-## Improvement potential
-
-191
+## Open gaps
 
 ### Improvement priorities
 
@@ -136,5 +133,3 @@ distinguishes it from an Italian polpette.
 6. **Group gaps in the new leaves:** boil has no Group B source (no European tradition boils minced
    lamb in a wrapper) and the pressure-cooker leaf is Group A only. Group D braise and Group A/D
    oven bake are still missing from the older leaves.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

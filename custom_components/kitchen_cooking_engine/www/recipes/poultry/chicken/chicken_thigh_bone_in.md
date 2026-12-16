@@ -47,7 +47,6 @@ doneness:
   max_f: 185
   usda_safe: true
   recommended: true
-improvement_potential: -1178
 cooking_methods_researched: 1 # Supported-method inventory reviewed 2026-10-24; all 17 listed methods have direct leaves. Simmer and poach confirmed; boil has recipe evidence with overlap; charcoal is a grill-fuel variant, not separately supported.
 quality_assessed: 2026-12-12
 rest_time_min: 5
@@ -95,21 +94,7 @@ Kycklinglår med ben är överlåret med lårbenet kvar och skinnet intakt — e
 | Sauté | `chicken_thigh_bone_in-saute.md` | ⚠️ Partial — 1 US/French-inspired source; covered finish makes method hybrid |
 | Charcoal grill variant | `chicken_thigh_bone_in-charcoal_grill.md` | Variant evidence only — charcoal is a fuel setup within `grill`, not a separate enum method |
 
-## Improvement potential
-
--1178
-
-Improvement potential measured 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3350 (poultry), threshold 4. Eight of the eighteen leaves meet the 4–6-source gate (air_fryer, braise, grill, oven_roast, pan_fry, poach, simmer, steam) and count as finished; the other ten count as unfinished stubs. Leaf recipe rows total 51, leaf culinary-group instances 30 across eighteen leaves, nine leaves carry a method description and thirteen carry a numeric temperature discussion. The cut file holds no recipes of its own, which is the largest single gap left: nothing in this file earns the 64s and group bonuses a cut-level recipe would. The improvement potential is negative because the leaf count is large and most of it is sourced — the number is a measure of what is missing, and with eighteen leaves and four groups already covered on this cut, very little structural deduction remains. What does remain is depth: ten leaves below the gate, and only one non-US sous-vide source.
-
-- **Culinary Groups A/B/C/D all covered** across the method leaves — A: Chinese-American (pan_fry), Japanese (air_fryer), Indian (air_fryer, grill), Korean (braise, slow_cooker, pressure_cooker); B: American (pan_fry, grill, sous_vide, smoker), UK (air_fryer), French (braise), Greek (grill); C: Moroccan (air_fryer), Jamaican (braise, grill jerk), Senegalese (braise), North African (pan_fry, added 2026-10-25); D: Russian (pan_fry).
-- `## Cut profile` present with anatomical placement (femur, biceps femoris, myoglobin/collagen, subcutaneous fat).
-- Method leaf files exist — 18 files, one for each value registered in the cut's `methods:` list; charcoal is documented separately as a grill variant.
-- **USDA safe temperature supported by research evidence** — explicit 165 °F / 74 °C endpoints in pan_fry (×2), air_fryer, grill, braise, smoker and oven_roast leaves.
-- **Culinary preferred temperatures supported by research evidence** — braise leaf's Senegalese source states 175 °F "more tender results if using just thighs"; smoker 170–175 °F; air-fryer tandoori 195 °F; grill 160 °F (below the safe line — recorded as published divergence, not guidance).
-- Per-method temperature nuance carried by each leaf's own consensus section.
-- No description copy-paste: every leaf's `## Cut profile` is method-specific and distinct from siblings and from this file.
-
-Note on definitions: this file's `doneness` block gives `dark_meat_optimal` as target 79 °C / 175 °F (74–85 °C), while the global `POULTRY_DARK_MEAT` range in `cooking_data.py` is target 77 °C / 170 °F (74–82 °C). Recorded as an observation only; the shared global range was not edited.
+## Open gaps
 
 ### Improvement priorities
 
@@ -117,5 +102,3 @@ Note on definitions: this file's `doneness` block gives `dark_meat_optimal` as t
 2. Raise the remaining twelve partial leaves to the 4–6-source gate. `pan_fry` needs one non-US source to both hit 4 sources and clear the −1 tradition-overlap point (a Group C stovetop pan-fry — a Japanese teriyaki thigh was checked 2026-10-25 and rejected: Sudachi's recipe is explicitly *boneless*, wrong cut form). `oven_bake` and `oven_broil` (3 each) need one more tradition. `smoker`, `slow_cooker`, `pressure_cooker`, `pan_sear`, `saute` (1 source each) and `poach`, `steam`, `boil` (2, 2, 1 clear) need 2–5 more sources each. `sous_vide` is at two after 2026-12-12 and needs a non-US source before the diversity gate can be met. `grill` was completed 2026-10-25 (Jamaican jerk, Group C) and is off this list.
 3. Resolve the endpoint divergence record: air_fryer sources span 165–195 °F and grill spans 160–165 °F; consider a method-specific temperature band for air_fryer once a 4–6-source collection exists.
 4. Re-fetch the Serious Eats cold-start skillet and air-fryer thigh pages (HTTP 403 on 2026-10-24) — they carry the only located US 175 °F pan-fry endpoint.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

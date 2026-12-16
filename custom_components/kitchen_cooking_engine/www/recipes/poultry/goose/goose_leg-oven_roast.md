@@ -6,6 +6,7 @@ name: Goose Leg × Oven Roast
 category: poultry
 meat: goose
 cut_type: Goose
+culinary_groups: [A, B, D]
 -->
 # Goose Leg × Oven Roast — Recipe Temperature Research
 
@@ -41,7 +42,7 @@ Ugnsrostning av gåsklubba använder klubbans eget fett som tillagningsmedium. K
 
 ### 2. Roasted Goose Legs with Creamy Pointed Cabbage (Christian Ruß, Kitchen Stories, Germany)
 **Inspired by**: Christian Ruß, Kitchen Stories, https://www.kitchenstories.com/en/recipes/roasted-goose-legs-with-creamy-pointed-cabbage (published 2019-12-18; fetched 2026-12-15). German recipe — **Culinary Group B**.
-**Serves**: 2 · **Prep**: 50 min · **Cook**: 120 min · **Rest**: not stated
+**Serves**: 2 · **Prep**: 50 min · **Cook**: 120 min · **Rest**: 0 min per source timing block
 
 **Ingredients**
 - 1 goose leg
@@ -73,7 +74,7 @@ Ugnsrostning av gåsklubba använder klubbans eget fett som tillagningsmedium. K
 
 ### 3. 烤鹅腿 — Chinese Crispy-Skin Roasted Goose Leg (阿笑 / Axiao, Xiachufang, China)
 **Inspired by**: Home cook 阿笑 (Axiao), Xiachufang, https://m.xiachufang.com/recipe/118199/ (fetched 2026-12-15). Chinese recipe — **Culinary Group A**.
-**Serves**: 2 · **Prep**: 30 min + air-drying, ideally overnight · **Cook**: 35 min · **Rest**: not stated
+**Serves**: 2 · **Prep**: 30 min + air-drying, ideally overnight · **Cook**: 35 min · **Rest**: 5 min
 
 **Ingredients**
 - 1 whole goose leg, about 500–700 g
@@ -96,34 +97,65 @@ Ugnsrostning av gåsklubba använder klubbans eget fett som tillagningsmedium. K
 
 ---
 
-### 4. Shawarma-Spiced Goose Leg Quarters on Crispy Potatoes with Toum (Adam Berkelmans, The Intrepid Eater, Canada; Lebanese-inspired)
-**Inspired by**: Adam Berkelmans, The Intrepid Eater, https://www.theintrepideater.com/shawarma-spiced-goose-legs-on-crispy-potatoes-with-toum (fetched 2026-12-15). Canadian wild-game recipe inspired by Lebanese shawarma — **Culinary Group B**.
-**Serves**: 4 · **Prep**: not stated · **Cook**: 1½–2 hr simmer + 45–50 min roast · **Rest**: not stated
+### 4. Butterzarte Gänsekeulen im Backofen — Butter-Tender Goose Legs in the Oven (Thomas Sixt, Germany)
+**Inspired by**: Thomas Sixt, thomassixt.de, https://thomassixt.de/rezept/gaensekeulen (published 2022-12-14, updated 2026-11-04; fetched 2026-12-15). German chef recipe — **Culinary Group B**.
+**Serves**: 2 · **Prep**: 30 min · **Cook**: 2 hr · **Rest**: not stated
 
 **Ingredients**
-- 4 small or 2 large goose leg quarters
-- Kosher salt
-- 3 tbsp duck fat or oil
-- 1 onion, finely chopped
-- Water to cover the goose
-- 4 lb (1.8 kg) russet potatoes, peeled and cubed
-- ½ tsp baking soda
-- 2 tbsp chopped cilantro
-- **Shawarma spice:** 1 tbsp black pepper, 1 tbsp allspice, 1 tbsp garlic powder, 1 tsp cloves, 1 tsp cinnamon, 1 tsp nutmeg, 1 tsp cardamom, 1 tsp chilli flakes, ½ tsp oregano
-- **Toum:** 5 garlic cloves, pinch of salt, 2 tbsp duck fat or vegetable oil, 2 tbsp vegetable oil, 1 tbsp cold water, 2 tbsp mayonnaise
+- 2 goose legs
+- 4 pinches coarse salt
+- 4 pinches black pepper
+- 1 apple
+- 4 carrots
+- 3 garlic cloves
+- 2 parsley roots
+- 80 g celeriac
+- 250 ml vegetable stock (or goose stock)
+- 250 ml port wine
+- 1 tbsp marjoram
+- 1 tbsp cornflour
+- 200 g potato dumplings (side)
+- 200 g braised red cabbage (side)
+- 50 g butter
+- ¼ bunch parsley
+- 2 tbsp lingonberries (side)
 
 **Method**
-1. Grind the shawarma spices. Salt the goose. Melt 1 tbsp fat in a pan, brown the legs about **5 minutes**, remove them, cook the onion 5 minutes, then add the spice and goose.
-2. Cover with several inches of water, boil, reduce to a simmer and cook covered **1½–2 hours**, until tender.
-3. Heat the oven to **425 °F / 220 °C**. Pound the garlic and salt into a paste, slowly add the toum fat, oil and water, then stir in the mayonnaise and chill.
-4. Boil the potatoes with salt and baking soda until tender, drain, dry over low heat, shake to rough the edges and toss with 2 tbsp fat, salt and pepper. Spread on a sheet pan and roast **30 minutes**.
-5. Lift the goose legs from the liquid, place beside the potatoes and roast another **15–20 minutes**, until crisp. Insert the MEATER probe into the thickest part of the thigh, away from bone, before roasting.
-6. Simmer the cooking liquid to a gravy. Serve the legs over the potatoes with the gravy, toum and cilantro.
-7. **Pull temperature: not stated by source.** The source uses a 1½–2 hour simmer and tenderness, with no core figure.
-8. Final serving temperature: **not stated by source**. Serve hot.
+1. Preheat the oven to **175 °C** (fan or top/bottom heat). Wash and dry the legs, put them in a Schmortopf and season on all sides with salt and pepper.
+2. Close the lid and cook in the middle of the oven for **80 minutes**.
+3. Meanwhile peel the carrots, parsley roots, celeriac and garlic and cut into medium pieces; peel and dice the apple.
+4. Remove the pot, take off the hot lid — a dark roast deposit and rendered goose fat will have formed.
+5. Scatter the prepared vegetables around the legs and return the pot **uncovered for 20 minutes**.
+6. Prepare the stock and port for deglazing; mix the cornflour and marjoram with cold water.
+7. Take the pot out again and deglaze with stock, cornflour-water and port — the goose skin must not be covered with liquid. Return the pot to the oven for a **further 20 minutes**.
+8. Remove the pot and check the legs are done: the meat should be soft and yield gently when pierced; extend the time if needed.
+9. Keep the legs warm on a plate at 100 °C; strain the sauce into a separate pan and boil it up, then finish with cold butter and season with salt, pepper and a little sugar.
+10. Warm the vegetables in butter, season with salt, pepper, nutmeg and sugar; cook the dumplings and reheat the red cabbage; plate the legs with chopped parsley and serve with lingonberries.
+
+**Notes / gaps**
+- **Core temperature: 80–85 °C.** The chef states this in a reply to a reader (20 December 2023: "Gargrad der Keulen prüfen (80–85 °C), das Fleisch gibt beim Anstechen weich nach"), not in the recipe body, which gives the softness cue only. The reader reply concerns a different setup (deep baking tray, 45 + 45 + 15 min at 175 °C), so the figure is recorded as the chef's general goose-leg cue, not a reading for this pot method. The page title is "Butterzarte Gänsekeulen im Backofen ohne Anbraten".
+- Method placement: the legs cook in their own rendered fat in a lidded Schmortopf and are only deglazed after 100 minutes, so it is filed with the oven roasts, consistent with the existing Kitchen Stories pot-roast record; the oven is the cooking environment and the dish is a roast. The Intrepid Eater stovetop covered-simmer recipe formerly filed here has been moved to the braise leaf.
+
+---
+
+## Temperature consensus
+
+| Source | Setting | Published core temperature | Tradition |
+|---|---|---|---|
+| 1. Polish Your Kitchen | 150 °C, 2.5–3 h | none published — long roast and basting | Polish-American (D) |
+| 2. Kitchen Stories (Christian Ruß) | 160 °C, ~2 h in a cast-iron pot | none published — timed | German (B) |
+| 3. Xiachufang (阿笑) | 200 °C 20 min, then 180 °C 15 min; rest 5 min | 80–85 °C / 176–185 °F | Chinese (A) |
+| 4. Thomas Sixt | 175 °C, 80 + 20 + 20 min in a Schmortopf | 80–85 °C, stated in the chef's reply to a reader (2023-12-20); the recipe body gives the softness cue only | German (B) |
+
+Two of the four sources publish a core figure: both give **80–85 °C**. Xiachufang states the band in the recipe text; Thomas Sixt states it in an author reply rather than the recipe body (the chef's general goose-leg cue, not a reading for this pot method), and the table records that distinction. The other two publish no internal temperature and judge the legs by time and tenderness. The band sits above the 74 °C / 165 °F USDA poultry minimum declared in the cut file's frontmatter. Xiachufang rests the leg 5 min before serving; Kitchen Stories gives a resting time of 0 min; the other two sources state no rest. Carryover is not stated by any of the four sources.
+
+**Method-boundary doubt**: Thomas Sixt cooks covered in a lidded pot in the oven, and Kitchen Stories roasts the legs in a cast-iron pot at 160 °C for about 2 h; both stay in `oven_roast` because the oven is the cooking environment and the dish is a roast.
 
 ---
 
 ## Collection status and search log
 
-Fetched 2026-12-15: Polish Your Kitchen (Poland), Kitchen Stories (Germany), Xiachufang (China) and The Intrepid Eater (Canada, Lebanese-inspired). All four use goose legs or leg quarters. The Chinese record publishes 80–85 °C; the other three publish no internal temperature. Two older records that were adapted from whole duck or generic technique are removed. No temperature consensus table is drawn.
+Fetched 2026-12-15: Polish Your Kitchen (Poland), Kitchen Stories (Germany), Xiachufang (China) and Thomas Sixt (Germany). All four use goose legs or leg quarters. The Intrepid Eater's shawarma-spiced goose-leg quarters (Canada, Lebanese-inspired), previously in this leaf, are moved to the braise leaf because the cooking method is a covered stovetop simmer finished in the oven.
+Two of the four publish a core temperature (80–85 °C, once in the recipe and once in an author reply); the other two publish no internal temperature. The leaf meets the four-record floor.
+
+**Negative searches (2026-12-15)**: Chinese, Korean, Thai, Vietnamese and Filipino oven-roast goose-leg queries returned no qualifying Group A source beyond Xiachufang; Turkish, Levantine, Persian and North African goose-leg queries returned duck-leg tagines and confits, so no Group C oven-roast goose-leg source was found; no numeric Group D oven-roast goose-leg source was located. Earlier records adapted from whole duck or generic technique were removed as not goose-leg recipes: BBC Good Food's slow-roast whole duck (adapted for goose legs) and "Oven-Roasted Goose Legs (inspired by Classic Culinary Technique)".

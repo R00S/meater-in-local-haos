@@ -26,7 +26,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 1214
 cooking_methods_researched: 1 # Surveyed 2026-12-06 in Swedish, Danish, Turkish, Italian, British, American, Canadian, Australian and Chinese (both character sets), and re-surveyed on the same date for the Group A gap. Five methods registered with a leaf each: air_fryer (four American cards plus, from the second pass, a British one — the one-source-per-tradition breach is stated in the leaf, not hidden), braise, grill, oven_bake (its Group A row was closed by a Chinese-language Lee Kum Kee card), pan_fry. Searched and not registered: slow_cooker and pressure_cooker (turkey chili is a one-pot bean dish rather than a cook of this cut), steam (the Chinese-language *火鸡肉包子* steamed bun exists but is a single Group A source and was not fetched to leaf level), poach, confit and deep_fry (no source read; deep_fry has no slug in the tree).
 quality_assessed: 2026-12-06
 rest_time_min: 2
@@ -94,9 +93,7 @@ recipe here that states both figures.
 - [Grill](./ground_turkey-grill.md)
 - [Oven Bake](./ground_turkey-oven_bake.md)
 - [Pan Fry](./ground_turkey-pan_fry.md)
-## Improvement potential
-
-1214
+## Open gaps
 
 ### Improvement priorities
 
@@ -125,5 +122,3 @@ recipe here that states both figures.
    deep frying (no source read; `deep_fry` has no slug in the tree).
 5. The cut profile reasons about 70 versus 74 °C only; a fuller account of what the mince does
    between 60 and 80 °C would need sources that state it, and none read here does.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

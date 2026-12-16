@@ -48,7 +48,6 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 2207
 cooking_methods_researched: 1
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -89,14 +88,7 @@ Nötstek är samlingsnamnet i svensk butik för en stek ur baklåret — oftast 
 | braise | [round_roast-braise.md](./round_roast-braise.md) | 4 sources, Group B — 325–350 °F, 2½–4½ h, pull 150–160 or 195–205 °F |
 | slow_cooker | [round_roast-slow_cooker.md](./round_roast-slow_cooker.md) | 4 sources, Group B — LOW 8–10 h, fork test, no probe anywhere |
 
-## Improvement potential
-
-**2207** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
-is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 288 leaves (three, all at the gate), 384 records (twelve), 96 culinary groups
-(three labelled instances), 96 method descriptions, 64 numeric temperature sections, 64 cut temperatures, 32 safe
-temperature, 96 behaviour (both profiles reason across the 54–65 °C window and the 68 °C drying point).
+## Open gaps
 
 What is open, and where the next pass would gain most:
 
@@ -110,5 +102,3 @@ What is open, and where the next pass would gain most:
 4. **Nobody has written the two finishes down in one place.** The braise leaf reaches 150–160 °F for slices and
    195–205 °F for shreds; the oven leaf stays at 54–65 °C. That contrast belongs in the cut profile, not only in the
    leaves.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

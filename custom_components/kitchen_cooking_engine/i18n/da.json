@@ -173,7 +173,8 @@
     "occasion_today": "Passer nu",
     "cuisine_filter": "Sortér udskæringerne efter et køkken (valgfrit)",
     "cuisine_filter_none": "Intet køkken — katalogets rækkefølge",
-    "related_cuts": "Andre udskæringer fra samme køkkener"
+    "related_cuts": "Andre udskæringer fra samme køkkener",
+    "culinary_groups": "Kulinariske grupper"
   },
   "ninja": {
     "title": "🥷 Ninja Combi",
@@ -450,7 +451,8 @@
     "steam": "Dampning",
     "poach": "Pochering",
     "simmer": "Simring",
-    "whole_roast": "Helstegning"
+    "whole_roast": "Helstegning",
+    "salt_bake": "Saltbagning"
   },
   "appliances": {
     "title": "🔧 Køkkenapparater",

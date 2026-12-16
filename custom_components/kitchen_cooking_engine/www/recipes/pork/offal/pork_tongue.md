@@ -23,7 +23,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 2431
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -45,16 +44,10 @@ Fläsktunga är den mindre och mildare släktingen till nöttungan, men struktur
 - [Braise](./pork_tongue-braise.md) — 4 sources (UK, Mexico, US, Sweden); method profile rewritten 2026-12-15; groups B, C and D
 - [Slow Cooker](./pork_tongue-slow_cooker.md) — 5 sources; Mexican slow-cooker tongue added 2026-12-15; covers Groups A, B, C and D
 
-## Improvement potential
-
-2431
-
-Improvement potential measured 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 2 finished leaves 192 + 9 leaf recipes 288 + 7 leaf groups 224 + 2 leaf descriptions × 2 languages 128 + leaf preferred-temperature discussion 32 + safe temperature 32) = **2431**.
+## Open gaps
 
 ### Improvement priorities
 
 1. No leaf has a temperature consensus table, and the cut profile does not state a temperature target in its body. Add numeric source data or write the missing temperature discussion.
 2. The braise leaf remains Groups B, C and D only; add a Group A braised pork tongue (Chinese, Filipino or Vietnamese) if found.
 3. The slow-cooker leaf now covers all four groups, including the first Vietnamese and Mexican records.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

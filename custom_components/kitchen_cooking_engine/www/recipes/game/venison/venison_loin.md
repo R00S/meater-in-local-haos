@@ -40,7 +40,6 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 2367
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-28
 rest_time_min: 5
@@ -71,11 +70,7 @@ Hjortfilén är ryggens möraste del och består av två delar: ytterfilén (*lo
 | Oven roast | [oven_roast](./venison_loin-oven_roast.md) | 4 | B (British, Swiss German), A (Indian), D (Swedish) | ✅ count met, distinct met |
 | Sous vide | — | — | — | ⬜ leaf not created |
 
-## Improvement potential
-
-**2367** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 192 leaves (pan sear and oven roast, 96 each), 256 records (four in each leaf at 32 each), 128 culinary groups (one in the pan sear leaf, three in the oven roast leaf — A, B and D), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from a 49 °C rare to the 60 °C drying line), and 192 leaf certificate rows (96 for each leaf).
+## Open gaps
 
 ### What is open
 
@@ -83,5 +78,3 @@ The rows it counts: 128 cut file, 192 leaves (pan sear and oven roast, 96 each),
 2. **The pan sear leaf is single-group.** All four records are Group B. The oven roast leaf now covers A, B and D, so the group row there is closed; the pan sear leaf's is not.
 3. `cooking_methods_researched` stays 0 — grill and smoker for the loin were not searched on 2026-12-14.
 4. Culinary Group C has no record on either leaf. Venison loin is genuinely uncommon in African, Caribbean and Middle Eastern cooking, and no source in a form the TOR accepts was found.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

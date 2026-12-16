@@ -25,7 +25,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 1407
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-27
 rest_time_min: 2
@@ -59,9 +58,7 @@ Fläsklever är en stor, mörkt rödbrun lever som oftast säljs färdigskuren i
 | Braise | [liver_pork-braise.md](./liver_pork-braise.md) | ⚠️ 4 fetched sources (Groups A, B, D); Group C missing |
 | Oven Bake | [liver_pork-oven_bake.md](./liver_pork-oven_bake.md) | ⚠️ 4 fetched sources (Groups B, D); Groups A, C missing |
 
-## Improvement potential
-
-Improvement potential measured **1407** on 2026-12-15 under the current potential scale. The cut has four finished method leaves — pan fry, pan sear, braise and oven bake — with **16 fetched source records** across **11 culinary-group placements** (pan fry A/B/C/D, pan sear B/C, braise A/B/D, oven bake B/D). All four leaves meet the four-record floor. The gaps are the missing Group A on pan sear/braise/oven bake, Group C on braise, and the absence of numeric internal temperatures in the pan fry, pan sear and braise records (the oven-bake pâté records do give core temperatures). `cooking_methods_researched` remains 0 because grill and stir-fry variants have not been surveyed as separate leaves.
+## Open gaps
 
 ### Improvement priorities
 
@@ -69,5 +66,3 @@ Improvement potential measured **1407** on 2026-12-15 under the current potentia
 2. Temperature evidence: find one fetched pan-fry or pan-sear recipe that publishes an internal temperature to anchor the 60–71 °C window; the current four records are time-and-colour only.
 3. Survey remaining methods — grilled liver slices (the Danish butcher page mentions grilling 2 minutes per side), stir-fry as a separate leaf, and confit/terrine variants — then set `cooking_methods_researched: 1` once complete.
 4. Avoid duplicating the sibling `pork_liver` leaves without cross-reference; the two slugs represent the same organ and their sources should be kept distinct where possible.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

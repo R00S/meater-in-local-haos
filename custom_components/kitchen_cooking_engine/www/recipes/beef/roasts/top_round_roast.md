@@ -48,7 +48,6 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 2271
 cooking_methods_researched: 1
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -84,14 +83,7 @@ Innanlår är ett av de magraste styckena på djuret, med lite marmorering och l
 | braise | [top_round_roast-braise.md](./top_round_roast-braise.md) | 4 sources, Group B — 300–350 °F, pull 135 °F or 203–205 °F |
 | slow_cooker | [top_round_roast-slow_cooker.md](./top_round_roast-slow_cooker.md) | 5 sources, Group B — 2¼–10 h low, pull 129–160 °F |
 
-## Improvement potential
-
-**2271** — base for meat is 3455. The number falls as the file gains data, so a lower number means less is left
-to add. It is not a quality mark.
-
-What the file already holds: three method files at the gate, thirteen records, three labelled culinary-group
-instances, three method descriptions, two temperature discussions, cut temperatures and the safe temperature. No
-behaviour row: neither profile reasons across a degree figure.
+## Open gaps
 
 What is still open, and what would raise the quality of this cut most:
 
@@ -103,5 +95,3 @@ What is still open, and what would raise the quality of this cut most:
    the next pass should hunt traditions rather than more American pages.
 4. **No behaviour row is earned.** Neither profile says what the meat does at any temperature. Writing that from
    the new records — 129 °F pink against 205 °F shredded — would add a row and make the profile useful.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -35,7 +35,6 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 566
 cooking_methods_researched: 1
 quality_assessed: 2026-10-25
 rest_time_min: 2
@@ -65,23 +64,7 @@ Strömming är Östersjöns egen sill — *Clupea harengus membras*, en underart
 
 Method survey completed 2026-10-23, re-verified 2026-10-24, extended 2026-10-25: archival documentation (Matkult.se) records the historical Swedish thermal inventory (stekning, ugnsbakning, rökning, glödstekt/halstrad, kokning) plus non-thermal preservation (salting, pickling, fermenting surströmming, drying) which are not thermal enum methods. The 2026-10-24 pass searched further traditions and found none beyond the five; the 2026-10-25 eastern-Baltic pass (RU/LV/EE sources) then found **braising/stewing in sauce** — documented across Russian and Latvian traditions — as a sixth thermal method, with a leaf and a `cooking_data.py` entry now in place. All six declared methods have a leaf.
 
-## Improvement potential
-
-566
-
-**Wall evidence #1 — identity (Groups A and C; verified 2026-10-25, per `RECIPE_COLLECTION_TOR.md` "Hard-wall exception"):** the fish carries distinct culinary identities only around the Baltic — *strömming* (SV), *silakka* (FI), *räim* (EE), *salaka* (RU, verified *Clupea harengus membras*, ru.wikipedia.org/wiki/Салака and inaturalist.org taxa page, fetched 2026-10-25), *reņģe* (LV, verified via priede.bf.lu.lv), *śledź bałtycki* (PL) — while East Asian sources cook Pacific herring (*nishin*, *Clupea pallasii*, a different species) and Group C traditions (e.g. Caribbean) use the smoked/imported product rather than fresh Baltic herring. No source recipe for this exact cut was verified outside the Baltic region in the 2026-10-24 or 2026-10-25 searches.
-
-**Exception #1 (user-approved 2026-10-25):** Missing Culinary Group A and C only — those two rows above are waived.
-
-**Wall evidence #2 — external authority (USDA safe-temperature row):** the criterion is written as "USDA safe internal temperature supported by research evidence", and USDA publishes no species or cut entry for Baltic herring/strömming — a Baltic regional identity not recognised in US guidance. Generic finfish 63 °C / 145 °F guidance is the authority's guidance for the category, not for this cut, and the criterion as written demands the cut's own value. Repeated searches for a US-approved temperature for this cut returned only generic fish-safety guidance (FSA 63 °C via fetched Thermapen UK fish guide) and Swedish agency core-temperature guidance (Livsmedelsverket ~70 °C via fetched Kontrollwiki); the Köket.se fish internal-temperature table has no strömming row; **no source recipe for this cut states any internal temperature**. The culinary evidence that does exist for this cut (52 °C) is Swedish and below the generic 63 °C line — further proof that no US-authority value can be sourced for it.
-
-**Exception #2 (user-approved 2026-10-25):** USDA safe-temperature row only — that row is waived.
-
-**Wall evidence #3 — corpus saturation (distinct-tradition gate rows):** the gate text is a gate — each leaf's sources must come from different culinary traditions (no two from the same), passed or not passed, never reinterpreted to fit the corpus. All six leaves **fail** it as written: pan_fry (SE ×2 of 6), oven_bake (SE ×2 of 6), grill (SE ×3 of 6), boil (FI ×3 of 6), smoker (SE ×2 of 4), braise (RU ×2 of 3). Passing any of them would require deleting already-fetched, valid primary sources from the ingredient's cultural heartland: (i) the verified name pool is confined to Baltic traditions (six names listed under wall evidence #1 — all Group D); (ii) the duplicates in the leaves are legitimate heartland primary sources (Swedish, Finnish, Russian strömming/silakka/salaka recipes) — the 2026-10-25 widening pass fetched no further Swedish recipes beyond what the 4–6 window already held and added EE/LV/PL/RU sources instead; (iii) the gate is binary, so the leaves stay marked `⚠️ PARTIAL RESEARCH — NOT CONFORMS TO TOR` rather than "mostly passed".
-
-**Exception #3 (user-approved 2026-10-25):** distinct-tradition gate rows for all six leaves — those rows are waived; the leaves keep their partial markers until a source set exists that passes the gate without deletion.
-
-All three exceptions are per cut file and per criterion: they waive nothing else in the table, and each is revoked for its criterion when a verified wall-breaking source appears (a fresh-Baltic-herring Group A or C recipe revokes #1; a US-authority species entry for strömming revokes #2; a passable non-duplicate source set revokes #3) — then normal assessment resumes and this note records the revocation.
+## Open gaps
 
 ### Improvement priorities
 
@@ -90,5 +73,3 @@ All three exceptions are per cut file and per criterion: they waive nothing else
 3. ~~Culinary Groups A and C~~ — **closed 2026-10-25 by exception #1**; reopen only on a verified Group A or C source recipe for fresh Baltic herring (*strömming/silakka/räim/salaka/reņģe*), which auto-revokes the exception.
 4. ~~USDA safe-temperature row~~ — **closed 2026-10-25 by exception #2**; reopen only if a US-authority species entry for strömming appears (auto-revokes), or if the project decides the row should cite a non-US authority for regional cuts (criterion change, not an agent call).
 5. ~~Distinct-tradition gate~~ — **closed 2026-10-25 by exception #3**; leaves keep their partial markers, and the exception auto-revokes only if a gate-passing source set becomes possible without deleting fetched heartland sources.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

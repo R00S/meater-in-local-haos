@@ -34,7 +34,6 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 678
 cooking_methods_researched: 1
 quality_assessed: 2026-12-11
 rest_time_min: 2
@@ -109,9 +108,7 @@ FAO list, not a butchery source, so it is marked generic.
 - [Smoker](./eel-smoker.md)
 - [Braise](./eel-braise.md)
 
-## Improvement potential
-
-678
+## Open gaps
 
 ### Improvement priorities
 

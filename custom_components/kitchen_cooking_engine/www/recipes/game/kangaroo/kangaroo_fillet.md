@@ -40,7 +40,6 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 2295
 cooking_methods_researched: 1
 quality_assessed: 2026-04-27
 rest_time_min: 5
@@ -63,11 +62,7 @@ Kängurufilé är ryggmuskeln längs var sida av ryggraden och det mest uppskatt
 - [Grill](./kangaroo_fillet-grill.md) — 4 sources (Groups A, B, C); consensus 55–66 °C over three numeric sources — **filled 2026-12-15**
 - [Sous Vide](./kangaroo_fillet-sous_vide.md) — 2 sources (Group B: US, UK), below the gate; registered as a discovered method — **created 2026-12-15**
 
-## Improvement potential
-
-2295
-
-Improvement potential measured 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. This number measures missing evidence, not quality, and it is not a target. Cut file 128; leaves 200 (grill and pan sear at 96 each for meeting the 4–6-source gate; sous vide at 8 for two sources); leaf recipes 320 (10 recipes, each below its own leaf threshold); leaf culinary groups 224 (pan sear 3, grill 3, sous vide 1); leaf method descriptions 64 (two English descriptions in the gated leaves); leaf preferred-temperature discussion 32 (English consensus in grill); cut preferred temperatures 64; safe temperature 32; cut behaviour 96 (English only). No leaf behaviour rows are taken. The German pan-sear record is corrected to Group B, and its inferred temperature note is removed.
+## Open gaps
 
 ### Improvement priorities
 
@@ -75,5 +70,3 @@ Improvement potential measured 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md
 2. Pan-sear leaf has one numeric source and no Group C record — find a Group C pan-sear recipe
 3. Discovered but not yet registered: stir-fry, oven-roast and smoker recipes for kangaroo fillet exist in Japanese, South African, Australian and American sources; a later pass should register and write those leaves
 4. The cut's front-matter doneness table (52–54 °C for medium-rare) sits below the sourced 57 °C figure; align the table at the next pass
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

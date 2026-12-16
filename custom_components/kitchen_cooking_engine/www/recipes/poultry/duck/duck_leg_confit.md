@@ -22,7 +22,6 @@ doneness:
   max_f: 200
   usda_safe: true
   recommended: true
-improvement_potential: 2470
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-27
 rest_time_min: 5
@@ -53,15 +52,10 @@ Anklår confit är det klassiska franska sättet att ta vara på ankans ben: fö
 |--------|-----------|--------|
 | Oven roast (confit) | `duck_leg_confit-oven_roast.md` | ✅ 5 sources (AU, US ×2, Chinese-inspired, Sierra Leone-inspired) — groups A/B/C, no published internal temperature (rebuilt 2026-12-15) |
 
-## Improvement potential
-
-2470
-
-Improvement potential measured 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + one finished leaf 96 + 5 leaf recipes 144 [4 at 32 + 1 at 16, threshold 4] + 3 leaf groups 96 + leaf description × 2 languages 64 + leaf behaviour × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2470**.
+## Open gaps
 
 ### Improvement priorities
 
 1. The rebuilt oven-confit leaf has five fetched records, but none of the five publishes an internal or pull temperature. The older derived 85–90 °C figures were removed. Add a real source that prints a core figure if one is found; until then the leaf carries no `## Temperature consensus`.
 2. Group D is missing. Search in Swedish, Danish, Polish and Russian for a confit-style duck leg. No fetched Group D recipe was found in this pass.
 3. The leaf meets the count gate but mixes two French/European records with a Chinese-inspired and a Sierra Leone-inspired adaptation; the search log records those limits.
-

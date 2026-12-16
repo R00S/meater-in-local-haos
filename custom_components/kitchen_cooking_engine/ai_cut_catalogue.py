@@ -46,6 +46,7 @@ METHOD_MODE_FAMILIES: Dict[str, Tuple[str, ...]] = {
     "oven_roast": ("oven", "roast", "convection", "bake", "combi_roast", "combi_crisp", "combi_bake", "combi_meal"),
     "whole_roast": ("roast", "oven", "convection", "combi_roast"),
     "oven_bake": ("bake", "oven", "convection", "combi_bake"),
+    "salt_bake": ("oven", "roast", "bake", "convection", "combi_roast", "combi_bake"),
     "oven_broil": ("broil", "grill", "gratin_grill"),
     "grill": ("grill", "broil", "gratin_grill", "sear"),
     "charcoal_grill": ("grill", "broil", "sear"),

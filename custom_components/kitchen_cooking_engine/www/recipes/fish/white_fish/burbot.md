@@ -33,7 +33,6 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 2398
 cooking_methods_researched: 4
 quality_assessed: 2026-05-31
 rest_time_min: 0
@@ -57,27 +56,7 @@ Lake (*Lota lota*) är den enda sötvattensmedlemmen i torskfamiljen och finns i
 - [Smoker](./burbot-smoker.md) *(searched negative — no source recipe yet)*
 - [Braise](./burbot-braise.md) *(3 of 4 sources — gate open)*
 
-## Improvement potential
-
-**2398** — the base for this category is 3350.
-The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 120 leaves (oven_bake 96, pan_fry and braise 8 each below the gate,
-smoker a searched negative at 8), 320 records (ten), 160 culinary groups (D in three leaves, B with D in
-pan_fry and braise), 96 method descriptions, 32 numeric temperature sections (pan_fry only), 64 cut
-temperatures, 32 safe temperature, 0 behaviour.
-
-The deduction is small for a cut with four leaves because three of them are thin. Every method is declared
-and every method now has a file, but only `oven_bake` reaches the four-source gate. The oven leaf is the
-strong one: four fetched pages, Finnish and Russian, 180–200 °C, 20–40 minutes by weight. `braise` has three
-(German, Russian, Finnish) and records that no page states a temperature at all. `smoker` is a searched
-negative: German and Finnish species pages say the fish can be smoked and none gives a method. `pan_fry`
-still has three records.
-
-Groups A and C absent — burbot is a circumpolar northern fish with no culinary tradition in tropical East
-Asian or African/Caribbean/Arabic cuisines. No verified Japanese, Chinese, Korean, African, or Arabic burbot
-recipe was found in any pass. Recorded as debt, not as a verified zero: no source was searched in those
-languages this pass either.
+## Open gaps
 
 ### Improvement priorities
 
@@ -91,9 +70,6 @@ languages this pass either.
    temperature. The 63 °C is USDA's figure, carried in the frontmatter, not a reading from a source.
 5. Missing Culinary Group A and C traditions — Amur basin and any African, Arabic or Persian context. Debt,
    not a to-do with a named lead.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
-
 ## Data state and gaps
 
 <!-- ledger-state: leaves=4 sources=10 silent=0 silent_leaves=0 methods=pan_fry,oven_bake,smoker,braise -->

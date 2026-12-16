@@ -35,7 +35,6 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 1302
 cooking_methods_researched: 1
 quality_assessed: 2026-11-01
 rest_time_min: 0
@@ -186,82 +185,7 @@ and found these, none of which is registered:
 
 So no new method slug is introduced in this pass, and no method leaf was added.
 
-## Improvement potential
-
-1302
-
-| Row | Applied | Deduction |
-|---|---|---|
-| The cut file itself | 1 cut file | 128 |
-| Finished leaves | pan_fry, oven_bake | 2 × 96 = 192 |
-| Partial leaves | grill, boil, poach, smoker | 4 × 8 = 32 |
-| Recipes in the cut file | 4 human-created recipes | 4 × 64 = 256 |
-| Culinary groups in the cut file | B, D | 2 × 32 = 64 |
-| Recipes in the leaves | pan_fry 6 (tiered: 4 full, 2 half) 160 · oven_bake 4 · grill 4 · boil 4 · poach 4 · smoker 2 | 736 |
-| Culinary groups per leaf | pan_fry 2 · oven_bake 2 · grill 2 · boil 1 · poach 2 · smoker 2 | 11 × 32 = 352 |
-| Preferred temperatures for the cut | 55 °C, the endpoint the poach and smoker sources state, against a 63 °C safe line | 64 |
-| Safe temperatures | `usda_safe_c` 63, discussed in the smoker leaf | 32 |
-| Behaviour and fat-render reasoning for the cut | English and Swedish profiles reason across temperatures | 192 |
-| **Total** | | **2 048** |
-| **Improvement potential** | 3350 − 2 048 | **1 302** |
-
-The leaf recipe row is tiered because this is a fish and the threshold is 4: pan_fry's six recipes take
-four at the full 32 and two at half, and oven_bake now holds exactly four and takes no halving. Every other
-leaf sits at or inside the threshold. The improvement potential rose by 16 in the 2026-12-06 third pass, which is the
-honest direction: removing a source in order to obey the one-tradition rule leaves that much less corpus
-behind, and the arithmetic should say so rather than be tuned to look better.
-
-The `improvement_potential` field in the frontmatter is set by the coordinating pass, not by the leaf
-work; the table above is the arithmetic for the file as it now stands, with `grill` at four recipes and
-`poach` at four since 2026-12-06. The group row for `poach` read 1 until the 2026-12-06 audit corrected
-it: the French card put the leaf in Group B as well as Group D the moment it arrived, and 32 points had
-never been deducted for it.
-
-**What moved on 2026-12-06 (third pass) — the duplicate-tradition pass.** The cut's own first priority was
-the four leaves that broke the one-source-per-tradition rule; three are now resolved and one is named.
-`pan_fry` gained a Finnish source — Janne Pekkala's jubilee recipe in Metsähallitus's *Tuikki* 2018,
-flour-dusted grayling started in nut-brown butter and finished with a crisp egg-and-bread topping, read in
-full from the issue's PDF — and lost Bobby Bräuer's Austrian card, so the leaf now holds six sources in six
-traditions and its false "six traditions including German" list is corrected to Austrian, Czech, Swedish,
-Russian, Polish and Finnish. `oven_bake` lost Pernilla Persson's vitlöksharr card, the weakest source in
-that leaf (no oven setting, no time, no herb quantities), leaving four sources in four traditions with its
-content preserved in the leaf's search log. `boil` could not be fixed either way — no fourth-tradition
-boiled grayling turned up in the eight languages searched, and dropping Sjöstrand would take the leaf below
-the four-source floor — so it now carries a written wall exception naming the breach and the searches. `smoker` was
-searched again through the German-language angling world: two forum threads do hot-smoke Äsche (50 g salt
-per litre overnight over beech; 4 % brine for 8–12 hours) but a forum handle is not a citable authority, so
-they are logged and not banked. The Norwegian grayling sheet this cut cites twice was finally read in full
-and holds only three recipes, two of them already banked here — which closes the cut's most promising
-unexamined document and is recorded in the smoker leaf.
-
-**What moved on 2026-12-06 (second pass) — and what the audit found.** `poach` reached a fourth
-tradition: Lebensmittellexikon.de's *Äsche* entry, which quotes Teubner et al.'s *Seafood* (1998) and
-describes the whole fish in a hot salt-lemon liquid for **12–20 minutes**, the fond mounted with anchovy
-butter and sour cream. It is a reference-work description rather than a kitchen card — no quantities, no
-steps — and the leaf says so in the entry itself. In exchange the duplicated Swedish court-bouillon was
-returned to `grayling-boil.md`, so the leaf is now inside the one-source-per-tradition rule. The audit
-also found the group arithmetic stale (the French card had already moved `poach` into a second group,
-worth 32 points that were never deducted — the table then showed 2 064 and a value of 1 286) and
-the repeated-tradition rule broken in four leaves, which is written out above. Nothing was invented to
-fill a gap: the Austrian *Pochierte Äsche* on ichkoche.at was found, read and deliberately not banked
-because it is a community-portal card with no quantities, no time and no temperature.
-
-**What moved on 2026-12-06.** `poach` gained the French chef card — Francis Delmas of L'Ander, fillets
-rolled around a fir branch and poached in a fir bouillon, two minutes a face — which is the leaf's
-fourth source, its third tradition and the cut's only professional-kitchen recipe. The count gate is
-now met in four leaves instead of three; the diversity gate is still one short. The same day's searches
-added two documented cures (the Finnish *Suolattua harjusta* and Jérôme Cazanave's Auvergne gravelax)
-to the curing note, and corrected a wrong tradition list: `pan_fry`'s six sources are Austrian ×2,
-Czech, Swedish, Russian and Polish — five traditions, not six, because the leaf's second "German"
-entry is Bobby Bräuer's Austrian page.
-
-**What moved since the last measurement.** `smoker` gained a second source — a Russian fishing-club field account from Krasnoyarsk that salts, air-dries for a day and hot-smokes this exact fish over aspen shavings, judging doneness by the dorsal fin. It is Group D, which the leaf lacked, and non-numeric, so it is stored as a comparator and the range still rests on the single UK source. Two candidates were rejected and are logged in the leaf rather than quietly dropped: one page declares its own origin as AI-generated and so is not human-created, and a German public-broadcaster smoking guide that never mentions Äsche and explicitly advises against smoking lean fish.
-
-**Why the improvement potential barely moved.** Adding a source that no leaf can turn into a finished leaf changes very little under this system, and that is the honest result: the number is dominated by the six stub reductions and by a corpus in which no leaf can clear the four-distinct-tradition gate. Groups A and C are absent from every leaf — a finding that now has in-language searches behind it in pan_fry, oven_bake, grill, boil, poach and smoker, which is what separates a documented wall from an unverified assumption.
-
-**Improvement potential set 2026-12-06:** 1 286 → **1 302**, from the arithmetic table above and confirmed by the
-coordinating pass: `pan_fry` keeps six recipes (Finnish in, Austrian out), `oven_bake` returns to four, and
-the 16-point rise is the half-tier recipe that `oven_bake` gave up in order to obey the one-tradition rule.
+## Open gaps
 
 ### Improvement priorities
 
@@ -287,5 +211,3 @@ the 16-point rise is the half-tier recipe that `oven_bake` gave up in order to o
    the German anglers who do smoke Äsche publish it only in forums. The traditions that publish a
    court-bouillon publish it for trout and carp. A French or German professional source that names *ombre*
    or *Äsche* explicitly, or a Scandinavian smoker manual in print, is the single best lead for either.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

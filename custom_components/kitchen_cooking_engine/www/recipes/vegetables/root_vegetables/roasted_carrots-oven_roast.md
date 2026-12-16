@@ -9,6 +9,7 @@ cut_type: Root Vegetables
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 1
+culinary_groups: [A, B, C, D]
 -->
 # Roasted Carrots × Oven Roast — Recipe Temperature Research
 
@@ -169,12 +170,35 @@ Moroten är en pålrot med en tät, blek kärna och en saftigare, sötare ytterd
 
 ---
 
+### 6. Jessica Gavin — Roasted Carrots (American)
+**Inspired by**: Jessica Gavin (Certified Food Scientist, Certified Culinary Scientist), "Roasted Carrots", jessicagavin.com; https://www.jessicagavin.com/roasted-carrots/ (fetched 2026-12-15, HTTP 200; published 22 April 2019, updated 29 October 2024)
+**Serves**: 8 · **Prep**: 15 min · **Cook**: 35 min · **Rest**: none
+
+*The first source in this leaf written by a food scientist, and the only one in the leaf that reasons from the carrot's own temperature: the foil is kept on for the first fifteen minutes to hold the carrot inside the range where its firming enzyme works, and taken off for colour. Its 120–160 °F (49–71 °C) is a texture window, not a pull target — the page gives no pull temperature anywhere.*
+
+**Ingredients**
+- 2 pounds carrots, large or petite
+- 3 tablespoons unsalted butter, melted
+- ¾ teaspoon kosher salt
+- ½ teaspoon black pepper
+- 1 teaspoon chopped parsley
+
+**Method**
+1. **Pre-heat oven** – Set the oven rack to the centre position and the temperature to 425 °F (218 °C).
+2. **Prepare the carrots** – For petite carrots about 4–5 inches long and ½–1 inch wide, peel but do not cut. For large carrots, peel and cut into uniform pieces between ½ and 1 inch wide and 3–4 inches long.
+3. **Season** – In a large bowl, combine the carrots with the melted butter, salt and pepper.
+4. **Roast** – Line a large rimmed baking sheet with foil. Spread the carrots out and cover them tightly with foil. Cook for 15 minutes, then remove the top piece of foil.
+5. **Roast uncovered** – Cook for an additional 15 minutes, then stir. Continue to roast until golden brown and the widest parts are fork-tender, about 5–15 minutes more depending on size.
+6. Insert the probe into the widest part of the thickest carrot. **Pull temperature: not stated by source** — the test is "fork-tender in the thickest parts" with a golden-brown surface.
+7. **To serve** – Season with salt and pepper to taste, garnish with chopped parsley and serve warm. Final serving temperature: **not stated by source**.
+
+**Internal temperature in the source's own words**: "To activate the enzyme that starts the firming reaction in the fibrous carrots, maintain an internal temperature between 120 and 160 °F (49 to 71 °C) as long as possible. Covering the carrots with foil for the first 15 minutes keeps the heat low for conversion." This is a texture window for the firming enzyme, **not** a doneness target. The source's note also gives an alternative: "cook in a 350 °F (177 °C) oven from frozen until hot."
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **5 source recipes from five national traditions** (Swedish, German, Turkish,
-Norwegian, Japanese) covering **all four culinary groups** (A, B, C, D), so the collection gate is
-satisfied. The analysis gate is not: a source counts as numeric only if it states both a pull
-temperature and a numeric final serving temperature, and **not one of these five states either**.
+This leaf holds **6 source recipes from six national traditions** (Swedish, German, Turkish, Norwegian, Japanese, American) covering **all four culinary groups** (A, B, C, D), so the collection gate is satisfied. The analysis gate is not: a source counts as numeric only if it states both a pull temperature and a numeric final serving temperature, and **none of these six states either**.
 Every one of them ends on a time plus a sensory cue — soft, golden, browned — which is how vegetable
 cookery is normally written.
 
@@ -185,14 +209,14 @@ cookery is normally written.
 | Kevserin Mutfağı | Turkish (C) | 190 °C | "until browned" | not stated | not stated |
 | Bama | Norwegian (D) | 200 °C | about 25 min | not stated | not stated |
 | レシピサイトNadia | Japanese (A) | 250 °C oven toaster | 15 min + 5 min residual | not stated | not stated |
+| Jessica Gavin | American (B) | 425 °F / 218 °C, foil-covered 15 min then uncovered | 15 + 15 + 5–15 min | not stated | not stated |
 
 The one real divergence in the leaf is the oven itself: 180 °C for half an hour against 250 °C for
 twenty minutes is a difference of method, not of preference — the lower oven dries the sticks more
 slowly and browns them through their length, the higher one wants the carrot halved so its cut face
 can take the heat before the middle dries. The Turkish card sits between them at 190 °C and gives no
-time at all, because a thin baton browns when it browns. The Japanese card adds the one thing none of
-the others does: a **residual-heat stage**, which is how a domestic oven toaster — small, fierce and
-without a fan — is made to finish a carrot without scorching it.
+time at all, because a thin baton browns when it browns. The Japanese card adds the one thing none of the others does: a **residual-heat stage**, which is how a domestic oven toaster — small, fierce and without a fan — is made to finish a carrot without scorching it.
+The American card adds a temperature the others do not mention at all, but it is a texture window, not a target: 120–160 °F (49–71 °C) is kept for the first fifteen minutes under foil to hold the carrot's firming enzyme, and it is neither a pull nor a serving figure, so the numeric count stays at 0.
 
 ## What makes this method special
 
@@ -224,19 +248,23 @@ and the worst for whole thick carrots, which brown before they soften. The cook 
   (`Ofenmöhren`, `Ofenkarotten`, `Möhren aus dem Ofen`), Turkish (`fırında havuç`), Chinese
   (`烤胡萝卜`), Japanese (`にんじん オーブン焼き`), English (`roasted carrots`).
 - **Fetched and read in full (HTTP 200, 2026-12-05)**: arla.se, einfachkochen.de,
-  kevserinmutfagi.com, bama.no; and on 2026-12-06: oceans-nadia.com.
+  kevserinmutfagi.com, bama.no; and on 2026-12-06: oceans-nadia.com;
+  and on 2026-12-15: jessicagavin.com.
 - **Examined and rejected**: oma-kocht.de and home.meishichina.com (HTTP 403 — could not be read, so
   not cited), coop.se *Rostade morötter med örtolja* and ekoladan.se *Ugnsstekta morötter* (both
   Swedish — a second Swedish card in the same leaf would break the one-tradition-per-leaf rule),
   gingerwithspice.com and silkroadrecipes.com (Moroccan-spiced carrots written from outside Morocco,
   which would not represent Culinary Group C), americastestkitchen.com and themediterraneandish.com
   (paywall/blocked or duplicate Group B).
-- **Culinary groups represented**: A (Japanese), B (German), C (Turkish), D (Swedish, Norwegian) —
+- **Culinary groups represented**: A (Japanese), B (German, American), C (Turkish), D (Swedish, Norwegian) —
   **all four groups** after the Japanese card was added on 2026-12-06.
 - **Numeric sources**: 0. The consensus table therefore stays closed, as `RECIPE_ANALYSIS_TOR.md`
   requires.
+- **Negative searches (2026-12-15)**: English roasted-carrot searches found the Jessica Gavin card;
+  no additional numeric roasted-carrot source was found; Chinese searches remained blocked (HTTP 403).
 - **Later pass, 2026-12-06**: the Japanese oven-toaster card (レシピサイトNadia, にんじんガーリックオイル焼き)
   was fetched and added as the fifth source, closing the Group A gap this log had recorded as open.
   Chinese-language searches (`烤胡萝卜 烤箱`) still return pages that block this sandbox.
+  On 2026-12-15 the American card by Jessica Gavin was fetched and added as the sixth source.
 
-> ⚠️ **COLLECTION COMPLETE (5 sources, five national traditions, four groups) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ⚠️ **COLLECTION COMPLETE (6 sources, six national traditions, four groups) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06; US card added 2026-12-15.

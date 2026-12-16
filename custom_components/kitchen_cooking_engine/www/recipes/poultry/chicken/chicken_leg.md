@@ -33,7 +33,6 @@ doneness:
   max_f: 180
   usda_safe: true
   recommended: true
-improvement_potential: 2166
 cooking_methods_researched: 3
 quality_assessed: 2026-04-29
 rest_time_min: 3
@@ -58,21 +57,7 @@ Kycklingklubban är hela benet — låret kring lårbenet och den smalare underd
 - [Grill](./chicken_leg-grill.md)
 - [Oven Roast](./chicken_leg-oven_roast.md)
 
-## Improvement potential
-
-**2166** — the base for this category is 3350.
-The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 288 leaves (three at the gate), 416 records
-(thirteen), 64 culinary groups, 96 method descriptions, 96 numeric temperature sections, 64 cut temperatures,
-32 safe temperature, 0 behaviour.
-
-All three declared methods now have a leaf at the gate, and the two new ones are among the most consistent in
-the chapter: five air-fryer records all end at 165 °F with two aiming at 175 °F, and four grill records all end
-at 165 °F with one giving 175–185 °F as chef practice.
-
-The 30 °C spread of air-fryer heat is the useful finding: the same leg needs 18 minutes at 205 °C and 40 at
-175 °C, and the pages that use the lower heat call it the safer of the two.
+## Open gaps
 
 ### Improvement priorities
 
@@ -82,9 +67,6 @@ The 30 °C spread of air-fryer heat is the useful finding: the same leg needs 18
    read, so they earn zero groups; the cut file's own note claims A, B and D.
 3. `well_done_unsupported` — the cut recommends 79 °C for dark meat, and only one of the nine records supports
    a figure above 175 °F.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
-
 ## Data state and gaps
 
 <!-- ledger-state: leaves=3 sources=13 silent=0 silent_leaves=0 methods=air_fryer,grill,oven_roast -->

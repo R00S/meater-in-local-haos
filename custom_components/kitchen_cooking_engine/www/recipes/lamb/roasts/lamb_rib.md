@@ -47,7 +47,6 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 2143
 cooking_methods_researched: 0 # 2026-12-15: oven_roast and grill leaves written; slow-cooker and smoker lamb ribs were seen as leads but not yet given leaves, so the survey is not concluded.
 quality_assessed: 2026-12-15
 rest_time_min: 5
@@ -81,9 +80,7 @@ Lammrevben täcker två snitt som beter sig helt olika: racks, den frenserade re
 
 Both declared methods have a leaf and both meet the 4–6-source gate. A slow-cooker or smoker leaf was seen as a lead but is not written yet; `cooking_methods_researched` stays 0 for that reason.
 
-## Improvement potential
-
-**2143** under the current system (base 3455). The improvement potential counts: the cut-file row (128); two finished leaves (2 × 96); the leaf recipe rows and their group bonuses (oven roast 4 × 32 + A,B,C,D = 256; grill 4 × 32 + A,B,C,D = 256); cut preferred temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
+## Open gaps
 
 ### Improvement priorities
 
@@ -91,5 +88,3 @@ Both declared methods have a leaf and both meet the 4–6-source gate. A slow-co
 2. No grill source publishes an internal temperature; the grill leaf records that gap instead of supplying one.
 3. The oven leaf's only numeric rack record is Swedish; a second numeric rack would test the 52–55 °C against 60–65 °C split.
 4. No recipe in the cut file itself.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -36,7 +36,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 975
 cooking_methods_researched: 1 # Method survey 2026-10-26 (enum-wide sweep across culinary traditions): 3 declared methods confirmed (pan_fry, grill, air_fryer) and 4 discovered + registered with leaves (oven_roast, sous_vide, charcoal_grill, braise). Queued single-source leads with fetched evidence but below this pass's leaf bar — pan_sear (RecipeTeacher), oven_broil (America's Test Kitchen), smoker (AmazingRibs), steam (Anova steam oven), slow_cooker (The Country Cook — cut form not confirmed loin), pressure_cooker (Pressure Cooking Today — no temperature) — documented in the branch timeline. Negative searches: poach and saute returned no fetchable cut-specific recipe; simmer only behind a 403 (Allrecipes).
 quality_assessed: 2026-12-12
 rest_time_min: 3
@@ -77,20 +76,10 @@ Benfri fläskkotlett är en skiva av kotlettraden utan revben — samma muskel s
 
 Survey leads **not yet leafed** (queued, evidence in the branch timeline): `pan_sear`, `oven_broil`, `smoker`, `steam`, `slow_cooker`, `pressure_cooker` — each has one fetched recipe with the cut-form caveat noted there. Negative searches this pass: `poach`, `saute` (no fetchable cut-specific recipe), `simmer` (only a 403).
 
-## Improvement potential
-
-975
-
-How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
-
-Searched on 2026-12-12 for a Korean or other non-US charcoal source for a boneless loin steak: the hits were pork shoulder and belly recipes (dwaeji bulgogi, samgyeopsal), not this cut, so nothing was added to `charcoal_grill` or `braise`. Both count rows stay open.
-
-**Remaining wall evidence — none claimed.** All six failed rows are ordinary incomplete collection, not hard walls: the US-heavy corpora for air_fryer, oven_roast, sous_vide and charcoal_grill are what these English-language appliance/precision-cooking ecosystems publish, but non-US sources for every one of them are plainly fetchable (a Filipino or Korean air-fryer chop, a European oven-chop, a French/Dutch/Japanese sous-vide publication, an Argentine *asado* or Korean *gogigui* charcoal source), and braise needs two more traditions. None of these rows carries a user-approved exception; all are open work.
+## Open gaps
 
 ### Improvement priorities
 
 1. Break the US duplication in `sous_vide` (US ×4), `oven_roast` (US ×3), `air_fryer` (US ×2) and `charcoal_grill` — fetch one or two sources from continental Europe / East Asia / Latin America per leaf.
 2. Raise `braise` from 2 sources to 4 and `charcoal_grill` from 1+guide to 4 (Korean, Argentine, South African or Japanese charcoal traditions are the plausible homes).
 3. **Queue** · Leaf the six surveyed single-source leads (`pan_sear`, `oven_broil`, `smoker`, `steam`, `slow_cooker`, `pressure_cooker`), widening each to the 4-source gate as it is written.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -60,7 +60,6 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 479
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 5
@@ -91,16 +90,10 @@ Filén har varken marmorering eller nämnvärd bindväv, vilket ger en nästan s
 | pan_sear | [filet_mignon-pan_sear.md](filet_mignon-pan_sear.md) | 5 | A, B |
 | sous_vide | [filet_mignon-sous_vide.md](filet_mignon-sous_vide.md) | 5 | A, B |
 
-## Improvement potential
-
-479
-
-How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
+## Open gaps
 
 ### Improvement priorities
 
 1. **Every leaf rests on book citations, not URLs.** Rows 1–5 of each of the seven leaves name a book and a site home page, and none was fetched in this pass. Prior verification stands under the rules, but a fetched page per row is the largest honest gain left in this cut.
 2. Group D now has two records, both Swedish and both in `pan_fry` (ICA, Svenskt Kött). The other six leaves are still A and B only, and the pan-fry leaf carries the whole Group D row for the cut.
 3. `cooking_methods_researched` stays 0: the seven methods were not re-surveyed this pass, so whether the cut has a method the tree does not list is still open.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

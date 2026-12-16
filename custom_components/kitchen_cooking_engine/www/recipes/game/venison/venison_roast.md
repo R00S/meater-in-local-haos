@@ -40,7 +40,6 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 1951
 cooking_methods_researched: 1 # 2026-12-14: braise and smoker researched and given gate-meeting leaves; oven_roast already had one. Grill, sous_vide and pressure_cooker named as leads, not searched.
 quality_assessed: 2026-12-14
 rest_time_min: 10
@@ -67,12 +66,7 @@ Hjortstek görs av ett sammanhängande stycke från bakdelen — innanlår, fran
 
 All three declared methods now have a leaf and all three meet the 4–6-source gate.
 
-## Improvement potential
-
-**1951** under the current system (base 3455). The improvement potential counts: the cut-file row (128); three finished
-leaves (3 × 96); the leaf recipe rows and their group bonuses (braise 4 × 32 + B,D = 192; oven roast
-3 × 32 + B,D = 160; smoker 4 × 32 + B = 160); cut temperatures (64); safe temperature (32); the
-behaviour rows in English and Swedish (2 × 96); and the three leaf certificate rows (3 × 96).
+## Open gaps
 
 ### Improvement priorities
 
@@ -83,5 +77,3 @@ behaviour rows in English and Swedish (2 × 96); and the three leaf certificate 
 3. The smoker leaf is single-group and its 60 °F spread is two different dishes. A Nordic smoked
    venison record would test whether the split is American or general.
 4. No recipe in the cut file itself. Every record sits in a leaf.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

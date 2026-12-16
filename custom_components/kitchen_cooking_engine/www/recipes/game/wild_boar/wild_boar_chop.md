@@ -23,7 +23,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 2239
 cooking_methods_researched: 1 # 2026-12-14: grill and pan-fry researched in German, Italian, Polish and American sources and both have gate-meeting leaves. Oven roast and braise named as leads, not searched.
 quality_assessed: 2026-12-14
 rest_time_min: 3
@@ -49,12 +48,7 @@ Vildsvinskotlett skärs av ryggens bakre del med revbenen kvar och är mörkare,
 
 Both declared methods have a leaf and both meet the 4–6-source gate.
 
-## Improvement potential
-
-**2239** under the current system (base 3455). The improvement potential counts: the cut-file row (128); two finished
-leaves (2 × 96); the leaf recipe rows and their group bonuses (grill 5 × 32 + B = 192; pan sear
-5 × 32 + B,D = 224); cut temperatures (64); safe temperature (32); the behaviour rows in English and
-Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
+## Open gaps
 
 ### Improvement priorities
 
@@ -66,5 +60,3 @@ Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
 3. The Polish record is the only Group D source and it publishes no temperature. A Swedish, Russian or
    Baltic record with a figure would give the group a reading.
 4. No recipe in the cut file itself.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

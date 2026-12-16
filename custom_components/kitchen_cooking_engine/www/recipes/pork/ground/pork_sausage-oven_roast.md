@@ -6,6 +6,7 @@ name: Pork Sausage × Oven Roast
 category: pork
 meat: pig
 cut_type: Ground
+culinary_groups: [B, C, D]
 -->
 # Pork Sausage × Oven Roast — Recipe Temperature Research
 
@@ -132,6 +133,50 @@ Ugnsstekta fläskkorvar är brittisk och australisk plåtmat och svensk *korv i 
 
 ---
 
+### 5. Boerewors traybake (Lesego Madisa, Woolworths TASTE, South Africa)
+**Source**: Lesego Madisa, Woolworths TASTE; https://www.taste.co.za/recipes/boerewors-traybake (published 2004-11-14; fetched 2026-12-15).
+**Culinary group**: C · **Source strength**: test kitchen · **Serves**: 2–4 · **Prep**: 5 min · **Cook**: 45 min
+
+**Temperature guidance (from recipe)**: Preheat the oven to 180 °C. Roast the boerewors and vegetables for 40 minutes, "or until cooked through". No internal temperature is stated.
+
+**Ingredients**
+- 600 g boerewors
+- 1 red onion, quartered
+- 1 brinjal, quartered
+- 250 g baby marrows, sliced
+- 300 g Mediterranean vine tomatoes
+- olive oil, for drizzling
+- sea salt and freshly ground black pepper, to taste
+- 1 lemon, juiced
+
+**Method**
+1. Preheat the oven to 180 °C.
+2. Place the boerewors and vegetables in a roasting tray, drizzle generously with olive oil and season.
+3. Roast for 40 minutes, or until cooked through.
+4. Squeeze over the lemon juice, check the seasoning and serve.
+
+*Final serving temperature: not stated by the source.*
+
+### 6. Oven-Baked Bratwurst / Ofenbratwurst (Gerhild Fulson, Quick German Recipes, Germany)
+**Source**: Gerhild Fulson ("Oma Gerhild"), Quick German Recipes / Just Like Oma; https://www.quick-german-recipes.com/baked-sausage.html (published 2013-05-10, updated 2026-06-15; fetched 2026-12-15).
+**Culinary group**: B · **Source strength**: blog (named cookbook author) · **Serves**: 4 · **Prep**: 5 min · **Bake**: 25–45 min
+
+**Temperature guidance (from recipe)**: Preheat oven to 400 °F (~205 °C). Bake 20–25 minutes, turning at least once, "or until a meat thermometer reads an internal temperature of 160 °F". Very thick sausages may need up to 45 minutes. Oma does not usually prick the skins.
+
+**Ingredients**
+- 4 uncooked bratwurst sausages, total about 1 pound (454 g)
+- olive oil, as needed
+
+**Method**
+1. Preheat oven to 400 °F. Line a baking sheet with foil or parchment, or set a rack over it.
+2. Place the raw brats in a single layer so they do not touch.
+3. Brush with olive oil to prevent sticking and aid browning.
+4. Bake 20–25 minutes, turning at least once, until a meat thermometer reads **160 °F (71 °C)**; up to 45 minutes for very thick sausages.
+
+*Final serving temperature: 160 °F (71 °C) stated pull.*
+
+---
+
 ## Temperature consensus
 
 | Source | Tradition | Stated doneness evidence | Internal/pull temperature |
@@ -140,7 +185,14 @@ Ugnsstekta fläskkorvar är brittisk och australisk plåtmat och svensk *korv i 
 | ICA / Buffé (Sweden) | Swedish *korv i ugn*, beer-braised | 225 °C, about 20 min, then grill or pan-fry for colour | **72 °C (162 °F)** stated |
 | Otway Pork / Australian Pork (Australia) | Australian tray bake with Mediterranean vegetables | 200 °C (180 °C fan), 30–35 min tossing twice, then tomatoes 6–8 min | Not stated |
 | Easy Peasy Foodie (United Kingdom) | British sausage traybake with potatoes and peppers | 200 °C (180 °C fan), 25 + 20 min = 45 min | Not stated |
+| Woolworths TASTE (South Africa) | Boerewors traybake with onion, brinjal, baby marrow and tomatoes | 180 °C, 40 min, "or until cooked through" | Not stated |
+| Quick German Recipes (Germany) | Oven-baked bratwurst on a tray, oil-brushed, turned once | 400 °F (~205 °C), 20–25 min, up to 45 min for thick sausages | **160 °F (71 °C)** stated |
 
-One of four sources publishes an internal temperature: ICA's Swedish fresh-sausage recipe pulls the sausages at **72 °C (162 °F)** after about 20 minutes at 225 °C, then colours them on the grill or in a pan. The other three judge by time, colour and the vegetables being tender, at 200–225 °C for 30–45 minutes. The time spread reflects how the sausages are handled: ICA braises them partly in beer in a smaller dish and probes them at 20 minutes; the tray bakes spread sausages and vegetables in one layer and roast 30–45 minutes. No source goes above 225 °C, and none suggests pricking after the start of cooking (ICA cuts small slits before baking to prevent bursting). The leaf's applied target is **72 °C (162 °F)** for fresh pork sausage, following the one stated figure and the sausage cut's safe-temperature floor; cooked or smoked sausage needs only reheating, but none of these four recipes uses pre-cooked sausage. Method-specific preferred guidance: **200–225 °C for 20–45 minutes depending on dish size**, with a probe check at 72 °C for fresh sausage.
+Two of six sources publish an internal temperature: ICA's Swedish fresh-sausage recipe pulls the sausages at **72 °C (162 °F)** after about 20 minutes at 225 °C and then colours them on the grill or in a pan, and Quick German Recipes takes bratwurst out of a 400 °F (~205 °C) oven at **160 °F (71 °C)**, allowing up to 45 minutes for very thick sausages. The other four judge by time, colour and the vegetables being tender, at 180–225 °C for about 35–45 minutes (ICA's ~20 minutes is counted under the two stated-temperature sources above).
+The spread reflects what each dish does to the sausage: ICA braises them partly in beer in a small dish and probes at 20 minutes; the Woolworths TASTE boerewors traybake roasts sausages with wet vegetables at the lower 180 °C for 40 minutes; the one-layer tray bakes roast at 200–225 °C for 30–45 minutes. The difference is stated as a handling difference, not averaged into a single oven setting.
+No source goes above 225 °C, and none suggests pricking after the start of cooking (ICA cuts small slits before baking to prevent bursting; Quick German Recipes does not usually prick the skins).
+The leaf's applied target is **71–72 °C (160–162 °F)** for fresh pork sausage, following the two stated figures and the sausage cut's safe-temperature floor; cooked or smoked sausage needs only reheating, but none of these six recipes uses pre-cooked sausage.
+Method-specific preferred guidance: **180–225 °C for 20–45 minutes depending on dish size** (ICA about 20 minutes; the four time-only sources about 35–45 minutes), with a probe check at 71–72 °C for fresh sausage.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Four fetched source recipes clear the 4-source count row but represent two national traditions (Sweden ×2, Australia, United Kingdom) and Culinary Groups B and D only; the Swedish duplication leaves the distinct-tradition row open conservatively, and no Group A or C source is collected. Temperature evidence: one source states 72 °C (ICA) quoted verbatim; the other three are silent and no temperature is inferred for them. Honest fix: add one Group A or C oven-roasted pork sausage recipe and one further non-Swedish European source. Leaf created 2026-12-15.
+> ⚠️ **OPEN GAP — GROUP A.** Six fetched source recipes meet the 4–6-source gate and represent five traditions (Sweden ×2, Australia, United Kingdom, South Africa, Germany), covering Culinary Groups B, C and D; no Group A oven-roasted fresh pork sausage recipe is collected yet.
+> Temperature evidence: two sources state an internal temperature (ICA 72 °C/162 °F; Quick German Recipes 160 °F/71 °C) and the other four are silent; no temperature is inferred for them. Record 2 (ICA) bakes the sausages partly in beer in a small dish, which is close to a braise, and no braise leaf exists yet — flagged for the Reviewer. The source text itself uses *bräsera* ("Bräsera korven tillsammans med lök, vitlök, timjan och öl"), but the dish is uncovered with the liquid under half the sausage height. Honest fix: add one Group A oven-roasted fresh pork sausage recipe. Leaf created 2026-12-15.

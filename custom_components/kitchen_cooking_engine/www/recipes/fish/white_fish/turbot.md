@@ -41,7 +41,6 @@ doneness:
   max_f: 150
   usda_safe: true
   recommended: true
-improvement_potential: 1678
 cooking_methods_researched: 4
 quality_assessed: 2026-05-31
 rest_time_min: 0
@@ -65,22 +64,7 @@ Piggvar (*Scophthalmus maximus*) är en stor, diamantformad plattfisk och en av 
 - [Grill](./turbot-grill.md)
 - [Sous Vide](./turbot-sous_vide.md) *(2 records — gate open)*
 
-## Improvement potential
-
-**1678** — base for fish is 3350. The number falls as the file gains data, so a lower number means less is left
-to add. It is not a quality mark.
-
-What the file already holds: three method files, two at the gate, fifteen records, thirteen culinary-group
-instances (the widest flatfish coverage in the tree), four method descriptions and four temperature discussions,
-cut temperatures and the safe temperature.
-
-Turbot is now the best-covered flatfish for culinary groups: the grill leaf alone carries A (Indian), B (British,
-Basque, French) and D (Swedish), and it is the only flatfish leaf in the tree with four groups. The sous vide
-leaf is the opposite — two records, both Group B, and a named range from 40 to 60 °C.
-
-Both new leaves agree on one thing that matters: 55 °C. The grill leaf's only probe record pulls there and the
-sous-vide recipe cooks there, which is eight degrees below the cut's 63 °C. That is the same gap the plaice and
-sole leaves record.
+## Open gaps
 
 ### Improvement priorities
 
@@ -90,9 +74,6 @@ sole leaves record.
 3. Group C still absent — after four passes and three leaves with A, B and D, no African, Arabic or Turkish
    turbot record has been found.
 4. `sous_vide` numbers — two pages only, and one is a times-and-temperatures table rather than a recipe.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
-
 ## Data state and gaps
 
 <!-- ledger-state: leaves=4 sources=15 silent=0 silent_leaves=0 methods=pan_sear,oven_bake,grill,sous_vide -->

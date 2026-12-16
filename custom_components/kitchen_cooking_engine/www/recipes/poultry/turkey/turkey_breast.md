@@ -23,7 +23,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 2726
 cooking_methods_researched: 1
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -45,12 +44,7 @@ Kalkonfilé säljs med ben — halva bröstet på revben — eller benfri och ih
 - [Oven Roast](./turkey_breast-oven_roast.md) — 3 records, no tradition labels and a temperature summary
 - [Smoker](./turkey_breast-smoker.md) — 1 source: Food Doodles (225 °F, 30–40 min per lb, pulled at 160 °F and rested to 165 °F, optional 375–400 °F finish for crisp skin)
 
-## Improvement potential
-
-**2726** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3350 for poultry): cut file 128, two leaves at
-8 (neither reaches the four-source gate), 4 leaf recipes 128, 1 leaf culinary-group bonus 32 (B), 2
-leaf method descriptions 64, 2 leaf temperature sections 64, cut preferred temperatures 64, safe
-temperature 32, behaviour 96 (English; the Swedish profile states no degrees).
+## Open gaps
 
 ### Improvement priorities
 
@@ -58,5 +52,3 @@ temperature 32, behaviour 96 (English; the Swedish profile states no degrees).
 2. `turkey_breast-smoker` was a stub until 2026-12-12 — it needs three more sources, and none of the fetched Group B cooks so far covers a brined bone-in breast
 3. Groups A, C and D are missing from both leaves
 4. The oven leaf still copies the parent cut profile in its `## Cut profile` section
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -23,7 +23,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 2271
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-27
 rest_time_min: 10
@@ -54,9 +53,7 @@ Kindkött från gris är den lilla, hårt arbetade käkmuskeln — under ett hek
 | Braise | [cheek-braise.md](./cheek-braise.md) | ✅ 4 fetched sources (Groups A, B, D); Group C missing |
 | Slow cooker | [cheek-slow_cooker.md](./cheek-slow_cooker.md) | ⚠️ 4 fetched sources (Group B only); distinct-tradition gate open |
 
-## Improvement potential
-
-Improvement potential measured **2271** on 2026-12-15 under the current potential scale. The cut has two finished method leaves — braise and slow cooker — with **8 fetched source records** across **4 culinary-group placements** (braise A/B/D, slow cooker B). Both leaves meet the four-record floor. The gaps are the missing Culinary Group C tradition, the Group B-only slow-cooker leaf, and the still-unresearched oven/pan methods that keep `cooking_methods_researched` at 0.
+## Open gaps
 
 ### Improvement priorities
 
@@ -64,5 +61,3 @@ Improvement potential measured **2271** on 2026-12-15 under the current potentia
 2. Distinct-tradition depth on the slow-cooker leaf: one Asian or Scandinavian slow-cooker record would close the open distinct-tradition gate.
 3. Complete the method survey: oven roast and pan fry are already developed on the sibling `pork_cheek` slug; record whether this duplicate cut should cross-reference them or carry its own leaves, then set `cooking_methods_researched: 1` once the survey is complete.
 4. No source in either leaf publishes an internal temperature; a future temperature-aware record would let the leaf state a measured pull point instead of only tactile cues.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

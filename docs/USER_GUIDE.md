@@ -531,6 +531,10 @@ appears immediately below the cut selector — before you choose a doneness leve
 its connective-tissue and fat content, why the selected cooking method suits it, and what
 internal temperature behaviour to expect.
 
+**Culinary groups** — the card shows the A–D culinary groups covered by the cut and its
+method leaves, read from the `culinary_groups` frontmatter field in the cut and leaf files.
+A method's own groups also appear when you open that method's research card.
+
 **🌍 Common in these cuisines** — up to six cuisine chips under the profile text. A cuisine
 appears when its own protein research names this cut, or lists the cut's protein group
 (beef, pork, poultry, fish, lamb, game) as a signature or bulk ingredient. A row whose
@@ -574,7 +578,7 @@ credible recipe says so plainly instead of showing a thin list.
 Fifteen more cuts were researched the same way in 0.11.0.3 to 0.11.0.5 — pheasant leg, roe deer
 haunch, eel, pork tenderloin, ground lamb, goat chop, quail, hake, sea bass, herring, pikeperch,
 flank steak, arctic char, swordfish and pork loin steak. Every recipe that was added names the page
-it came from, and each of those cut files now carries its own research rating, so the next round of
+it came from, and each of those cut files now carries its own research notes, so the next round of
 work starts where the evidence is thinnest. A page that could not be read is written down as a
 lead, never counted as a recipe.
 
@@ -801,7 +805,7 @@ mutton shoulder 1815, lamb loin roast 2655.
 0.11.0.41 rated caramelized onions, roasted onion, roasted garlic, leeks and portobello mushrooms. The portobello air-fryer leaf was rebuilt on six fetched US recipes, two fetched sautéed-onion recipes replaced one adapted record, and four copied English profiles were rewritten. Readings: caramelized onions 2162, roasted onion 1834, roasted garlic 2562, leeks 1842, portobello mushrooms 1538.
 0.11.0.42 rated bell peppers, cabbage and cauliflower. The bell-pepper and cauliflower air-fryer leaves were rebuilt on six fetched recipes each, two fetched sautéed-pepper recipes replaced one adapted record, and three copied English profiles were rewritten. Readings: bell peppers 1450, cabbage 1698, cauliflower 1290.
 0.11.0.43 improved the six cuts with the highest improvement potential under the new system and registered the cooking methods the research discovered. Lamb neck filet 1975: braise, pan sear and slow cooker were brought to four sources each and oven roast was added. Reindeer loin 2063: oven roast and pan sear were brought to four numeric sources with temperature consensus, and grill and sous vide were added. Ostrich fillet 2127: grill and pan sear were completed, the unsourced profile figures were removed, and oven roast was added. Whole salmon 2286: oven bake and grill were rebuilt, the smoker stub became a real whole-fish leaf, and poach, steam and salt bake were added. Kangaroo fillet 2295: pan sear and grill were completed and sous vide was added. Venison shoulder 2127: braise and oven roast were completed, slow cooker was rebuilt, and smoker was added. The improvement potential values are lamb neck filet 1975, reindeer loin 2063, ostrich fillet 2127, whole salmon 2286, kangaroo fillet 2295, venison shoulder 2127. These values measure missing evidence, not quality, and they are not targets.
-0 cut files still carry no research rating.
+0.11.1.0 removes the research rating and improvement-potential number. The next cut is the one that has waited longest since its last update, listed by `python3 scripts/oldest_cuts.py`. Cut and leaf files now carry `culinary_groups` (A–D) in frontmatter, and the cut card shows the groups covered by the cut and its method leaves. The research flow uses fixed Top, Planner, Researcher and Reviewer role files in `RESEARCH_ROLES/` and `RESEARCH_PROTOCOL_V2.md`. Better cut files from the protocol tests were salvaged into the tree: roasted beets, short ribs, monkfish, beef shank, pork sausage, roasting joint, goose leg and roasted carrots. Release notes now include a real What's new summary from the version history.
 
 
 #### Example
@@ -1172,10 +1176,10 @@ After the collection gate passes, write 2–4 plain-language sentences explainin
 The full collection and analysis standards live in
 `custom_components/kitchen_cooking_engine/www/recipes/RECIPE_COLLECTION_TOR.md` and
 `RECIPE_ANALYSIS_TOR.md`. The cut-file research flow is described in `CUT_FILE_RESEARCH_TOR.md`
-(a session-start gate plus per-cut sub-steps), its hub is `IMPROVE_CUT_FILES.md`, the
-improvement-potential reading for cut overview files is defined in
-`IMPROVEMENT_POTENTIAL_SYSTEM.md`, and source-integrity rules are in `SOURCE_SURVEY.md` — all
-in the same directory.
+(a session-start gate plus per-cut sub-steps), its hub is `IMPROVE_CUT_FILES.md`, and
+source-integrity rules are in `SOURCE_SURVEY.md` — all in the same directory. There is no score
+or improvement-potential number; the next cut is the one that has waited longest since its last
+update.
 
 ---
 

@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 2
+culinary_groups: [B, C, D]
 -->
 # Monkfish × Grill — Recipe Temperature Research
 

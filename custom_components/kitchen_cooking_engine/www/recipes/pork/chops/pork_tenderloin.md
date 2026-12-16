@@ -36,7 +36,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 575
 cooking_methods_researched: 1 # Surveyed in English, Swedish, Danish, German, French, Italian, Spanish and Chinese, 2026-12-06. Found and registered: slow_cooker, smoker. Examined and not registered: saute/stir-fry (Chinese 鱼香肉丝 and Japanese ヒレ生姜焼き exist, but two fetched sources are not enough for a leaf and no European tradition stir-fries this cut); braise (no tradition braises a whole tenderloin — the muscle has no collagen for it); steam, poach and confit (no credible recipe found); charcoal_grill (the grill leaf's Swedish and German sources already use charcoal, so a separate leaf would re-file the same evidence).
 quality_assessed: 2026-04-26
 rest_time_min: 5
@@ -102,9 +101,7 @@ for shoulder.
 - [Slow Cooker](./pork_tenderloin-slow_cooker.md)
 - [Smoker](./pork_tenderloin-smoker.md)
 - [Sous Vide](./pork_tenderloin-sous_vide.md)
-## Improvement potential
-
-575
+## Open gaps
 
 ### Improvement priorities
 
@@ -137,5 +134,3 @@ for shoulder.
 7. **The air-fryer leaf holds four sources but two of them are adaptations** of recipes written for
    other cuts (*Schopfsteak*, *herregårdskotelet*); a genuinely air-fried tenderloin card from a fourth
    tradition would replace them.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

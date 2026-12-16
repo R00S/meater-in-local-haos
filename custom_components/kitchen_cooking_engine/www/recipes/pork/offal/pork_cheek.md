@@ -25,7 +25,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 2047
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -49,14 +48,7 @@ Fläskkind — spanskt *carrillera*, och *guanciale* när den saltats — är de
 - [Pan Fry](./pork_cheek-pan_fry.md)
 - [Slow Cooker](./pork_cheek-slow_cooker.md) — 4 sources: RootsandCook (Spanish, LOW 5 h), ArtisanBox (British, Low 7–8 h or High 4–5 h), Where Is My Spoon (German, low about 5 h) and Anna's Family Kitchen (British, slow cooker 4–6 h or a 130 °C oven). All four Group B, which the leaf states; none gives an internal temperature
 
-## Improvement potential
-
-**2047** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, four leaves at
-384 (all four carry four records and pass the four-source gate), 16 leaf records 512, leaf
-culinary-group bonus 32 (Group B in the new slow cooker leaf; the other three leaves name no group),
-four leaf method descriptions 128, one leaf temperature section 32 (slow cooker only), cut preferred
-temperatures 64, safe temperature 32, behaviour 96 (English: the profile compares the cheek at 91–94 °C
-with a butterflied cheek at 65–67 °C).
+## Open gaps
 
 ### Improvement priorities
 
@@ -64,5 +56,3 @@ with a butterflied cheek at 65–67 °C).
 2. The braise, oven roast and pan fry leaves have no temperature section and no group labels, so 12 of the 16 leaf records count zero groups
 3. No source on any leaf states an internal temperature for the cheek; the 93 °C `pulled` figure is the cut's own and the fork test is what every page uses
 4. `cooking_methods_researched` is still 0 — this pass confirmed slow cooking and found no fifth method the tree lacks, but the full survey has not been written down here
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

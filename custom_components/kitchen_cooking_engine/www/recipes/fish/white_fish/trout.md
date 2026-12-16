@@ -41,7 +41,6 @@ doneness:
   max_c: 66
   max_f: 150
   usda_safe: true
-improvement_potential: 1990
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-05-31
 rest_time_min: 0
@@ -74,13 +73,7 @@ Forell är den odlade regnbågsforellen (*Oncorhynchus mykiss*), den vanligaste 
 - [Pan Sear](./trout-pan_sear.md)
 - [Smoker](./trout-smoker.md)
 
-## Improvement potential
-
-**1990** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3350 for fish): cut file 128, four leaves 384,
-17 leaf records 432 (the pan sear leaf's fifth record counts 16 at the fish threshold), leaf
-culinary-group bonuses 64 (Group B in the new grill and oven roast leaves; the pan sear and smoker
-leaves name no group), four leaf method descriptions 128, four leaf temperature sections 128, cut
-preferred temperatures 64, safe temperature 32, behaviour 0.
+## Open gaps
 
 ### Improvement priorities
 
@@ -91,5 +84,3 @@ preferred temperatures 64, safe temperature 32, behaviour 0.
    clock — and the 49 °C `medium_rare` and 54 °C `medium` bands rest on USDA and general practice
 4. `cooking_methods_researched` stays 0: this pass filled the two owed leaves and confirmed the four
    declared methods, but no full survey of trout methods has been written down
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

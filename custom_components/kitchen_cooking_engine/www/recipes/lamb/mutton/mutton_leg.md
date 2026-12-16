@@ -47,7 +47,6 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 2551
 cooking_methods_researched: 0 # Surveyed 2026-12-14: oven_roast and pressure_cooker are registered with a leaf each. Unresolved and therefore not registered: stovetop braise (Mamta's Kitchen names shoulder or leg for curry but no leg braise page was fetched this pass) and boil.
 quality_assessed: 2026-04-26
 rest_time_min: 15
@@ -75,14 +74,10 @@ Fårlår är bakdelen på ett äldre får — ofta hel, med ben, 2–3 kg — oc
 - [Oven Roast](./mutton_leg-oven_roast.md) — five fetched sources (German, Indian, Danish, Middle Eastern, Turkish); all four culinary groups; four publish a pull temperature, one a time only.
 - [Pressure Cooker](./mutton_leg-pressure_cooker.md) — stub: no records written yet; two Indian curry leads named in the gate notice.
 
-## Improvement potential
-
-**2551** under the current system (base 3455). The improvement potential counts: the cut-file row (128); one stub (8) and one finished leaf (96); the leaf recipe rows and their group bonuses (oven roast 5 × 32 + A,B,C,D = 288); cut temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the one leaf certificate row (96).
+## Open gaps
 
 ### Improvement priorities
 
 1. Write the oven-roast leaf's two Group C records into the pressure-cooker leaf and find a European or Middle Eastern pressure-cooked leg, so the method leaf stops being Group A only.
 2. Settle `braise` and `boil` for this cut with fetched pages before registering them.
 3. No recipe in the cut file itself.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

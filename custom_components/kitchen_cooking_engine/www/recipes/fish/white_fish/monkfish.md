@@ -34,12 +34,12 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 838
-cooking_methods_researched: 1
+cooking_methods_researched: 0
 quality_assessed: 2026-12-08
 rest_time_min: 2
 rest_time_max: 5
 carryover_temp_c: 2
+culinary_groups: [A, B]
 -->
 # Monkfish — Cut Overview
 
@@ -117,7 +117,7 @@ Every name below comes from a source fetched for this cut, and the status says w
 
 | Group | Language / region | Name | What the source says it is | Status |
 |---|---|---|---|---|
-| B | Swedish | marulk | ISFISK's recipe is headed *Grillad Marulk* and its steps talk about skinning and trimming the fish itself (fetched 2026-12-08) | this cut |
+| D | Swedish | marulk | ISFISK's recipe is headed *Grillad Marulk* and its steps talk about skinning and trimming the fish itself (fetched 2026-12-08) | this cut |
 | B | Spanish | rape | Directo al Paladar's ingredient line is *Rape fresco lomo de unos 200 gramos*; Divina Cocina uses *cola de rape* for the tail (fetched 2026-12-08) | this cut |
 | B | Italian | coda di rospo / rana pescatrice | Mangia Bevi Godi: "La rana pescatrice è comunemente chiamata coda di rospo e, in Italia, se ne mangia principalmente la coda" (fetched 2026-12-08) | this cut |
 | B | French | lotte | Chef Simon's page is titled *Lotte au four* and its own text notes the Italian name is *coda di rospo* (fetched 2026-12-08) | this cut |
@@ -174,48 +174,32 @@ people who want the fish cooked through; it is not what the traditions do.
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Pan sear | [monkfish-pan_sear.md](./monkfish-pan_sear.md) | ⚠️ Collection met — 4 sources in 4 traditions (B ×3, C), Groups A and D missing, **1 numeric source** (71 °C, ATK) (2026-12-08) |
+| Pan sear | [monkfish-pan_sear.md](./monkfish-pan_sear.md) | ⚠️ Collection met — 4 sources, 4 traditions (B ×3, C), Groups A and D missing, **1 numeric source** (71 °C, ATK) (2026-12-08) |
 | Oven roast | [monkfish-oven_roast.md](./monkfish-oven_roast.md) | ✅ Conforms — 6 sources in 2 groups (D ×3, B ×3), 3 numeric sources, consensus table with comparators (2026-12-08) |
 | Grill | [monkfish-grill.md](./monkfish-grill.md) | ⚠️ Collection met — 4 sources in 3 groups (D, B ×2, C), Group A missing, **2 numeric sources** (46 °C; 60–65 °C) (2026-12-08) |
 | Braise | [monkfish-braise.md](./monkfish-braise.md) | ⚠️ Collection met — 4 sources in 2 groups (A ×2, B ×2), **0 numeric sources**, Groups C and D missing (2026-12-08) |
-| Sous vide | [monkfish-sous_vide.md](./monkfish-sous_vide.md) | ⚠️ **Collection gate not met** — 3 sources, all Group B; analysis written on 3 numeric sources (2026-12-08) |
+| Sous vide | [monkfish-sous_vide.md](./monkfish-sous_vide.md) | ⚠️ Collection gate not met — 3 sources, all Group B; analysis written on 3 numeric sources (2026-12-08) |
 
-## Improvement potential
+## Open gaps
 
-838
+Gap notes, not a ranked target:
 
-### Improvement priorities
-
-1. **Group A for `pan_sear`, Group A for `grill`** — both leaves are one record short of a group they
-   can reach: a Japanese or Korean pan-fried or grilled monkfish page would close it, and the Japanese
-   material found in this pass is all hot pot.
-2. **A numeric source for `braise`** — four traditions cook this cut in a pot and not one states a
-   core temperature. The American braised monkfish tagine is behind a paywall; the Italian and Spanish
-   records are sauces, not measurements. Until one is found, the leaf cannot open a range at all.
-3. **A fourth tradition for `sous_vide`** — the leaf holds three Group B records (British, Dutch,
-   American) and needs a fourth tradition, ideally Group A, C or D. Searched and not found in this
-   pass, which makes it a job rather than a wall.
-4. **Group C and D for `braise`, Group A and C for `oven_roast`** — both are searched negatives in
-   their leaves rather than assumptions; the Turkish and Nordic material for this cut is dry-heat.
-5. **The doneness question** — this cut is the clearest case in the fish category of a recommendation
-   (`well_done`, 60–68 °C) that most sourced traditions ignore (46–54 °C). The evidence now sits in
-   the behaviour section; what is still owed is a written comparison with the rest of the white-fish
-   group, which cook far closer to the band.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+- Group A for `pan_sear` and `grill` is still missing.
+- `braise` has no numeric source and no Groups C or D.
+- `sous_vide` holds three Group B records and needs a fourth tradition.
+- Group A for `oven_roast` remains a searched negative.
+- The cut's `well_done` recommendation is not supported by the Nordic records (46–52 °C); the comparison with the rest of the white-fish group is still owed.
 
 ## Data state and gaps
 
-<!-- ledger-state: leaves=5 sources=18 silent=0 silent_leaves=2 methods=pan_sear,oven_roast,grill,braise,sous_vide -->
+<!-- ledger-state: leaves=5 sources=21 numeric=9 methods=pan_sear,oven_roast,grill,braise,sous_vide -->
 
-State on 2026-12-08: five leaves for five declared methods, 18 source records, seven naming an internal
-temperature. The cut declares five methods and now has data for all five; what it lacks is breadth —
-three leaves are missing at least one culinary group and two cannot open a temperature range.
+State checked 2026-12-16: 5 leaves for 5 declared methods, **21 source records, 9 naming an internal temperature**. The cut's own `culinary_groups` is `[A, B]`, the groups of its three source recipes; leaf records also cover C and D.
 
-| gap | status | evidence | effort | yield |
-|---|---|---|---|---|
-| `pan_sear_group_a` | open | four sources in groups B ×3 and C; no East Asian pan-fried monkfish page fetched | M | 96 |
-| `grill_group_a` | open | four sources in groups D, B ×2, C; the Japanese material is hot pot, the Chinese search returned nothing readable | M | 96 |
-| `braise_numeric` | open | four records, zero numbers; ATK's braised tagine is paywalled | M | a numeric record is needed before any range |
-| `sous_vide_fourth_tradition` | open | three Group B records (UK, NL, US); in-language searches in JP/KR/CN/TR/SE/DA found nothing | M | closes the collection gate |
-| `well_done_unsupported` | recorded | five of six traditions cook below the `well_done` band; ATK's 71 °C is the only source above it | - | written up in the behaviour section above |
+| file | records | numeric sources |
+|---|---|---|
+| `monkfish-braise.md` | 4 | 0 |
+| `monkfish-grill.md` | 4 | 2 |
+| `monkfish-oven_roast.md` | 6 | 3 |
+| `monkfish-pan_sear.md` | 4 | 1 |
+| `monkfish-sous_vide.md` | 3 | 3 |

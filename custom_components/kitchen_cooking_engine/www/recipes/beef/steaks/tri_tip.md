@@ -59,7 +59,6 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 2263
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-12-12
 rest_time_min: 10
@@ -91,11 +90,7 @@ Rostlock med kappa, i USA känt som *tri-tip*, är en triangelformad muskel som 
 - [Pan Sear](./tri_tip-pan_sear.md)
 - [Smoker](./tri_tip-smoker.md)
 - [Sous Vide](./tri_tip-sous_vide.md)
-## Improvement potential
-
-2263
-
-Improvement potential measured 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. One of the six leaves meets the 4–6-source gate (`grill`, four sources after the 2026-12-12 pass and the only leaf with a temperature consensus section); the other five count as unfinished at three sources each. Leaf recipe rows total 19, leaf culinary-group instances 3 (the leaves' own tradition labels are mostly author names without a country, so only the verifiable ones are counted — Danish in three leaves, German and Californian/US in `grill`), no leaf carries a method description, and only `grill` carries a numeric temperature discussion. The cut file holds no recipes of its own. The improvement potential stays high because five leaves sit one source short of the gate and five of six leaves have no method description at all — remedies that need one fetched source and one paragraph each rather than new research directions.
+## Open gaps
 
 ### Improvement priorities
 
@@ -104,5 +99,3 @@ Improvement potential measured 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md
 3. Method file `tri_tip-charcoal_grill.md` copies parent cut profile — rewrite `tri_tip-charcoal_grill.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
 4. Missing Culinary Group A tradition(s) — add Culinary Group A source recipes to method leaf files — each tradition needs at least one recipe across the method files
 5. `oven_roast`, `pan_sear`, `smoker` and `sous_vide` hold three sources each and still need one or two more to reach the 4–6-source gate; `charcoal_grill` sits at three as well
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

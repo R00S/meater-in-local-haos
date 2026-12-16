@@ -25,7 +25,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 1375
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -52,16 +51,10 @@ Kamben sitter högst upp på revbenen, vid kotlettraden, och är de minsta och m
 - [Grill](./baby_back_ribs-grill.md)
 - [Oven Roast](./baby_back_ribs-oven_roast.md)
 - [Smoker](./baby_back_ribs-smoker.md)
-## Improvement potential
-
-1375
-
-Improvement potential measured 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 4 finished leaves 384 + 20 leaf recipes 640 + 7 leaf groups 224 + 4 leaf descriptions × 2 languages 256 + 4 leaf preferred-temperature discussions 128 + 4 leaf behaviour descriptions 128 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1375**.
+## Open gaps
 
 ### Improvement priorities
 
 1. Groups A and C are missing. Add an Asian or Latin American/Caribbean baby-back recipe to one leaf.
 2. The grill leaf replaced an adapted record with four fetched US recipes and now has six records.
 3. The smoker leaf gained two US records and now has five. The air-fryer and oven leaves already meet the floor.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

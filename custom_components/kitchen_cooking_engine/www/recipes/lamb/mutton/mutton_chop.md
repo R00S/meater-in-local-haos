@@ -58,7 +58,6 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 1271
 cooking_methods_researched: 1 # Surveyed 2026-12-05, again 2026-12-06, and a third time 2026-12-06 in English, French, Danish, Norwegian, Swedish, Turkish, Moroccan French, Hindi/Urdu, Tamil, Georgian, Finnish, Russian and Icelandic. Five methods registered with a leaf each (braise, grill, oven_roast, pan_sear, sous_vide); the third pass added no method, only sources: a Swedish industry card in pan_sear and an Italian card in oven_roast. Confirmed but unregistered: charcoal/braai (South African braai culture; no fetched recipe), and pressure-cooking, which is stored inside the braise leaf because both Indian sources use a pressure cooker for the chop rather than as a separate method. Swedish *bräsera* is confirmed for this cut by Svenskt Kött's cutting page ("kan även bräseras i vin") but no published Swedish braised-chop recipe exists in what those searches returned, so the braise leaf's Group D row stays open.
 quality_assessed: 2026-12-05
 rest_time_min: 5
@@ -129,9 +128,7 @@ dressing — the pan method the cut's British tradition keeps.
 
 The index is the search key for the next pass, not a claim of anatomical equivalence. German *Hammelkotelett* was used as a search term but no fetched source this pass defined it, so it is not listed. Norwegian and Danish *lammekotelett* name the lamb chop of the same position; neither source distinguishes mutton, and the Swedish *fårkotlett* is the name this project uses for the older animal's chop.
 
-## Improvement potential
-
-1271
+## Open gaps
 
 ### Improvement priorities
 
@@ -156,5 +153,3 @@ The index is the search key for the next pass, not a claim of anatomical equival
 3. **Confirmed but unregistered: charcoal/braai chop.** South African braai culture is documented in editorial surveys but no fetched recipe exists yet; a real one would add Group C to the grill leaf and settle whether `charcoal_grill` deserves its own method rather than being stored under `grill`.
 4. **Pressure-cooked chop is stored inside the braise leaf**, not as its own method: both Indian sources reach the braise by pressure cooker, and a separate leaf would have to draw four sources from one national tradition.
 5. The Swedish profile states no degree, which is correct: no fetched source gives a Swedish recommendation for mutton, and the frontmatter's USDA values are not Swedish figures.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

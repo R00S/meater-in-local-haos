@@ -40,7 +40,6 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 2711
 cooking_methods_researched: 1
 quality_assessed: 2026-10-27
 rest_time_min: 10
@@ -88,11 +87,7 @@ kompakt och går mycket snabbare per kilo. Sond från den tjocka änden in i mit
 | Braise | — | ⬜ Owed. Confirmed by matprat.no *reinsdyrstek i gryte* (125 °C, 2–3 h, 60–65 °C); not yet collected |
 | Smoker | [reindeer_roast-smoker.md](./reindeer_roast-smoker.md) | ⚠️ Stub — the *savuporo* / *røkt reinsdyr* tradition is real, but no written recipe has been fetched |
 
-## Improvement potential
-
-**2711** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 104 leaves (oven roast finished at 96, the smoker stub at 8; no braise leaf exists), 160 records (five in the oven roast leaf at 32 each), 64 culinary groups (Groups D and B in that leaf), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from a 54 °C pull to the Norwegian 75 °C band), and 96 leaf certificate rows (oven roast only).
+## Open gaps
 
 ### Data state and gaps
 
@@ -109,5 +104,3 @@ The rows it counts: 128 cut file, 104 leaves (oven roast finished at 96, the smo
 1. **Owed leaf** · `braise` — a confirmed Norwegian method with a published temperature band and no leaf. Worth 96 plus four records.
 2. **Stub leaf** · `smoker` — the smoking tradition is real; either four written sources or removal of the stub.
 3. **The 54 °C figure is a portion-size story.** Lapin Liha pulls 250 g rump roasts at 54 °C; the same leaf holds the Finnish four-hour bone-in *poronpaisti* at 65–70 °C. A reader needs to know which joint the number belongs to, and the cut profile now says so.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

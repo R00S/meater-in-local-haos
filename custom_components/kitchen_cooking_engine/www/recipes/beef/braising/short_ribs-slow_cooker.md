@@ -6,6 +6,7 @@ name: Short Ribs × Slow Cooker
 category: beef
 meat: cow
 cut_type: Braising Cuts
+culinary_groups: [A, B, C, D]
 -->
 # Short Ribs × Slow Cooker — Recipe Temperature Research
 

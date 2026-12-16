@@ -48,7 +48,6 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 2111
 cooking_methods_researched: 1
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -87,14 +86,7 @@ Rumpstek är i svensk styckning spetsen av ytterlåret — den del som hänger s
 | grill | [rump-grill.md](./rump-grill.md) | 4 sources, Group B — 250 °C+ direct, pull 50–56 °C |
 | oven_roast | [rump-oven_roast.md](./rump-oven_roast.md) | 5 sources, Group B — 425–450 °F then 275–325 °F, pull 130–145 °F |
 
-## Improvement potential
-
-**2111** — base for meat is 3455. The number falls as the file gains data, so a lower number means less is left
-to add. It is not a quality mark.
-
-What the file already holds: three method files at the gate, fourteen records, four labelled culinary-group
-instances, three method descriptions, two temperature discussions, cut temperatures, the safe temperature and a
-behaviour row for both languages.
+## Open gaps
 
 What is still open, and what would raise the quality of this cut most:
 
@@ -106,5 +98,3 @@ What is still open, and what would raise the quality of this cut most:
 3. **No Swedish source was fetched for either new file.** The cut profile says the Swedish *rumpstek* and the
    British rump are different muscles, so a Swedish page is the only way to know whether these records describe
    the cut the Swedish user will buy.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

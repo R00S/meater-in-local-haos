@@ -24,7 +24,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 2199
 cooking_methods_researched: 1
 quality_assessed: 2026-04-28
 rest_time_min: 10
@@ -50,14 +49,7 @@ Högrev är bogpartiet på nötdjuret, revben 1–5 och ned mot halsen, och en c
 | Slow cooker | [chuck_roast-slow_cooker.md](./chuck_roast-slow_cooker.md) | 5 sources, Group B — 7–10 h low, pull 195–205 °F |
 | Smoker | [chuck_roast-smoker.md](./chuck_roast-smoker.md) | empty — no records |
 
-## Improvement potential
-
-**2199** — base for meat is 3455. The number falls as the file gains data, so a lower number means less is left
-to add. It is not a quality mark.
-
-What the file already holds: three method files at the gate, fifteen records, two labelled culinary-group
-instances, four method descriptions, two temperature discussions, cut temperatures and the safe temperature. No
-behaviour row: neither profile reasons across a degree figure.
+## Open gaps
 
 What is still open, and what would raise the quality of this cut most:
 
@@ -72,5 +64,3 @@ What is still open, and what would raise the quality of this cut most:
 4. **Group C is still missing.** The note stands: twenty probes found no accessible Group C braised whole-piece
    chuck. The route worth trying is a Turkish or Moroccan page with a whole shoulder, not more English-language
    sites.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

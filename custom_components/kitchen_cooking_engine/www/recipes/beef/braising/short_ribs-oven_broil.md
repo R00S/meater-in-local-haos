@@ -6,6 +6,7 @@ name: Short Ribs × Oven Broil
 category: beef
 meat: cow
 cut_type: Braising Cuts
+culinary_groups: [A, B, C]
 -->
 # Short Ribs × Oven Broil — Recipe Temperature Research
 
@@ -13,9 +14,9 @@ cut_type: Braising Cuts
 
 Broiling is radiant heat from above, and on this cut it does two opposite jobs depending on which format is on the tray. Thin flanken- or LA-cut slices — the Korean *galbi* geometry, bone cross-sections every centimetre or so — are thin enough that a domestic broiler cooks them through in the time it takes to caramelise the marinade, five to ten minutes total, and the broiler is then the whole method. Thick English-cut blocks are the reverse: the broiler cannot cook them through before the surface carbonises, so it is used as a finish after a long moist cook, five minutes at maximum heat to set a glaze.
 
-That split is the central honesty point of this leaf. A broiler heats by radiation, so the surface reaches caramelisation temperature long before the interior approaches the collagen band; on a thick rib the interior is still in the 60s when the sugar in a marinade starts to blacken. Everything the sources say about timing therefore depends on thickness, and none of them states an internal temperature — the cooking signal in all three is visual: the surface caramelises, the edges crisp.
+That split is the central honesty point of this leaf. A broiler heats by radiation, so the surface reaches caramelisation temperature long before the interior approaches the collagen band; on a thick rib the interior is still in the 60s when the sugar in a marinade starts to blacken. Everything the sources say about timing therefore depends on thickness, and none of them states an internal temperature — the cooking signal in all four is visual: the surface caramelises, the edges crisp.
 
-Sugar is the other constraint. Two of the three sources use a sweetened soy marinade, and sugar burns before beef browns; the Korean source in this leaf says plainly that a thin cut needs roughly half the time of a thick one and that the marinade goes on after the first sear for exactly that reason. A broiled short rib is a glazed surface over either a very thin slice or an already-tender block, never a thick rib cooked from raw.
+Sugar is the other constraint. Three of the four sources use a sweetened soy marinade, and sugar burns before beef browns; the Korean source in this leaf warns that the sugar and fruit in the marinade burn easily, so the ribs are watched closely under the broiler. A broiled short rib is a glazed surface over either a very thin slice or an already-tender block, never a thick rib cooked from raw.
 
 ## Styckesprofil
 
@@ -59,24 +60,53 @@ Notes: the test-kitchen commentary records that ribs crowded on the pan steam in
 
 Notes: the broiler step here is a five-minute glaze on an already-cooked rib — the two-stage structure in its purest form. No internal temperature is stated at either stage.
 
-### 3. Korean (Naver blog, 오타와에서 적는 편지) — LA갈비 오븐구이
-**Inspired by**: Naver Blog (Korean, written from Ottawa); https://m.blog.naver.com/soyustar/221163641977 (fetched 2026-11-01). *Five thin LA-cut slices, olive oil and herb salt, 220 °C (430 °F) for 20 minutes, then galbi marinade brushed on and 10 minutes more. The author notes that thinner slices need about 10 minutes and then 5 with the marinade.*
-**Serves**: not stated (two adults and two children, with the author noting five slices is not enough) · **Prep**: 30 min, including oven preheat · **Cook**: 30 min · **Rest**: 2–3 min in the switched-off oven
+### 3. Korean (Korean Bapsang, Hyosun Ro) — LA 갈비 (LA Galbi, Korean BBQ Short Ribs)
+**Inspired by**: Hyosun Ro, Korean Bapsang; https://www.koreanbapsang.com/la-galbi-gui-grilled-la-style-short-ribs/ (fetched 2026-12-16; Korean-American, Group A; page meta says published 02/10/2024 and updated 01/16/2021 — both dates recorded)
+**Serves**: 4 · **Prep**: 20 min (+ 6–8 h marinating) · **Cook**: 8–10 min under the broiler · **Rest**: not stated
 
 **Ingredients**
-- LA-cut beef short ribs (5 thin slices used)
-- Olive oil, herb salt
-- Prepared galbi marinade (the author uses a bought or home-made 갈비양념)
-- Vegetables to roast alongside: bean sprouts, mushrooms, carrots, onion, garlic
+- 3–4 lb (1.4–1.8 kg) cross-cut beef short ribs (flanken / LA galbi cut), about ⅓ inch thick
+- ½ Korean/Asian pear (or 1 apple), grated
+- 2 tbsp minced garlic (about 6 plump cloves)
+- ½ medium onion, grated
+- 1 tsp minced ginger (about 1 inch chunk)
+- ½ cup soy sauce
+- ½ cup water
+- 3–4 tbsp sugar
+- 2 tbsp honey
+- ¼ cup cooking rice wine (*matul* / *mirim* / mirin)
+- 2 tbsp sesame oil
+- 3 scallions, finely chopped
+- ½ tsp black pepper
+- 1 tsp sesame seeds (optional)
 
 **Method**
-1. Heat the oven to **430 °F (about 220 °C)**; take the meat out of the refrigerator at least 30 minutes ahead and rub with olive oil. Salt just before cooking — the author notes that salt draws juice out, so it goes on last.
-2. Score or pierce the meat well; the author says this tenderises it noticeably.
-3. **Bake 20 minutes**, then brush with galbi marinade and **bake 10 minutes more.**
-4. Switch the oven off and wait 2–3 minutes before removing, so the glaze does not catch.
-5. For thinner slices: about 10 minutes, then 5 minutes with the marinade.
+1. Rinse the ribs to remove bone dust and surface blood; drain well. Pound lightly with a meat tenderiser or stretch them out by hand (optional, helps tenderise).
+2. Blend the pear (or apple) with the onion, garlic and ginger as fine as possible.
+3. Mix all the marinade ingredients in a large bowl or container.
+4. Add the ribs and coat each one; marinate 6–8 hours, overnight for best results, flipping halfway. Thicker meat needs longer.
+5. Set the oven to broil and preheat. Lay the meat in a single layer on a broiling pan and place on the top rack, about 6 inches below the broiler. If using a probe, insert it from the side into the centre of the thickest meat section, clear of bone.
+6. Broil until the ribs are slightly charred and caramelised, 5–6 minutes. Flip and broil 3–4 minutes more. Watch closely so they do not burn.
+7. **Pull temperature: not stated by source.** The source's doneness cues are the surface: "slightly charred and caramelized", with caramelised edges and no burning.
+8. Final serving temperature: **not stated by source.** Serve immediately; the source also gives a grill method (2–3 minutes per side) and a pan-fry method (4–5 minutes a side with strained marinade added).
 
-Notes: a home-cook blog with no ingredient quantities beyond "galbi marinade"; recorded as such rather than filled in. It is the only source here that gives an oven temperature in °C and the only one that describes the timing difference between thick and thin cuts from experience. No internal temperature.
+---
+
+### 4. Zimbabwean (Princess Tafadzwa) — Broiled Short Ribs
+**Inspired by**: Princess Tafadzwa, princesstafadzwa.com; https://www.princesstafadzwa.com/broiled-short-ribs/ (published 2015-10-07; fetched 2026-12-16; Zimbabwean, Group C)
+**Serves**: 4 · **Prep**: 50 min (45 min marinating) · **Cook**: 10 min · **Rest**: not stated
+
+**Ingredients**
+- 1 lb (about 450 g) beef short ribs, cut thinly
+- **Marinade**: 2 tbsp cooking oil, 1 tbsp brown sugar, 1 tbsp soy sauce, 1 tsp grated ginger, 1 tbsp sesame oil
+
+**Method**
+1. Mix all the marinade ingredients.
+2. Put the short ribs in a plastic bag, pour in the marinade and toss to coat; marinate at least 45 minutes (the author used about 2 hours).
+3. Heat the oven on broil. Place the ribs in a single layer on a broiling pan. If using a probe, insert it from the side into the centre of the thickest piece, clear of bone.
+4. Broil 5 minutes on each side — the recipe card says "Broil for 5 minutes or until well browned"; the prose says the author broiled them 5 minutes each side and that longer cooking gives well-done meat.
+5. **Pull temperature: not stated by source.** Doneness cue: "until well browned"; "if you need your meat to be well done then you can let them cook longer than five minutes."
+6. Final serving temperature: **not stated by source.** Serve immediately as an appetiser or main.
 
 ---
 
@@ -86,25 +116,32 @@ Notes: a home-cook blog with no ingredient quantities beyond "galbi marinade"; r
 |---|---|---|
 | Serious Eats / Sussman | Thin LA slices, broiler, 5–7 min + ~5 min | **none stated** |
 | Xiachufang / 小高姐 | Thick ribs, 150 °C covered 2½ h, then max grill 5 min | **none stated** |
-| Naver blog (Korean) | Thin LA slices, 220 °C, 20 min + 10 min glazed | **none stated** |
+| Korean Bapsang / Hyosun Ro | Thin LA slices, broiler, 5–6 min + 3–4 min | **none stated** |
+| Princess Tafadzwa | Thin short ribs, broiler, 5 min per side | **none stated** |
 
-Three sources, no interior numbers at all. The broiler's own heat is not a temperature the recipes control — all three describe settings (broil, grill maximum, 220 °C) and visual endpoints (caramelised surface, crisp edges) instead. This leaf therefore proposes no method-specific band and no numeric pull point, and any figure placed here would be invented.
+Four sources, no interior numbers at all. The broiler's own heat is not a temperature the recipes control — all four describe settings (broil, grill maximum, or a stated oven temperature) and visual endpoints (caramelised surface, crisp edges) instead. This leaf therefore proposes no method-specific band and no numeric pull point, and any figure placed here would be invented.
 
-What the sources do agree on is structure: the glaze goes on late, and thin slices are cooked fast while thick ribs are cooked through first and glazed second. The two Korean-derived recipes both use a sweet soy glaze and both put it on after the first heat, which is the same conclusion reached from opposite directions — a bought marinade brushed at 20 minutes, and a dry rub followed by sauce at the very end.
+What the sources agree on is structure: the glaze goes on late, and thin slices are cooked fast while thick ribs are cooked through first and glazed second.
+
+## Collection status and search log
+
+**Have: 4 fetched sources — Chinese (A), Korean (A), American (B), Zimbabwean (C). Numeric internal temperatures: 0 of 4. Four distinct traditions are represented, so the 4–6-source count and distinct-tradition gate are met; culinary Group D is absent, so four-group coverage is not met.**
+- **English/Korean/Chinese/Zimbabwean:** searched for broiled short ribs and LA galbi; the Naver oven-bake record was removed because it is an oven bake, not a broiler recipe.
+- **Group D:** Russian, Ukrainian, Norwegian, Swedish and Danish searches returned no qualifying top-heat/broiler recipe with quantities. This remains a searched negative, not a documented wall.
 
 ## What makes this method special
 
-The broiler is the only dry method in this cut's set that works on the thin galbi geometry at all: a flanken slice is too thin to braise usefully and would dry out in an oven roast, but under radiant heat it cooks through and caramelises in ten minutes. On the thick English cut the same element is demoted to a finisher, and that two-role nature is why the leaf's sources look so unlike each other — one is a weeknight marinade, one is a two-and-a-half-hour bake with a five-minute finish, and one is a home cook's oven adaptation of a grill. The common skill is judging the surface, because the interior gives no usable signal at these timescales.
+The broiler is the only dry method in this cut's set that works on the thin galbi geometry at all: a flanken slice is too thin to braise usefully and would dry out in an oven roast, but under radiant heat it cooks through and caramelises in ten minutes. On the thick English cut the same element is demoted to a finisher, and that two-role nature is why the leaf's sources look so unlike each other — one is a weeknight marinade, one is a two-and-a-half-hour bake with a five-minute finish, one is a home cook's oven adaptation of a grill, and one is a Zimbabwean home cook's five-minutes-a-side broil. The common skill is judging the surface, because the interior gives no usable signal at these timescales.
 
 ## Analysis notes
 
-- `methods:` already lists `oven_broil`; this leaf is its evidence and the cut file's 2026-10-27 note calling Korean LA galbi "a 2–3 minute oven-broiler method" is corrected here: the fetched Korean source gives 20 + 10 minutes at 220 °C, and the only 5-minute figure is the glaze stage of the Chinese two-stage recipe.
+- `methods:` already lists `oven_broil`; this leaf is its evidence and the cut file's 2026-10-27 note calling Korean LA galbi "a 2–3 minute oven-broiler method" is corrected here: the fetched Korean source gives a broil setting (5–6 minutes, flip, 3–4 minutes), and the only 5-minute figure is the glaze stage of the Chinese two-stage recipe.
 - `recommended_doneness` `pulled` does not apply to the thin galbi geometry: an LA slice broiled for ten minutes is cooked to something nearer medium-well, not to 93 °C. That divergence is recorded, not resolved — the cut carries one doneness block and this method's thin format sits outside it.
-- No method-specific temperature band: three sources, zero interior numbers.
+- No method-specific temperature band: four sources, zero interior numbers.
 - The Serious Eats page is cited through a Wayback capture because the live URL returns 403; the capture is the publisher's own text, dated 2024-11-18.
 
 ## Summary
 
-Three fetched broiler recipes show the method in both of its roles: thin LA-cut slices cooked through and glazed in ten minutes under radiant heat (Serious Eats, a Korean home cook's 220 °C oven version), and thick ribs baked through first and finished for five minutes under the grill (Xiachufang's transcription of 小高姐). None of the three states an internal temperature, so the leaf carries no numeric target, and the timing divergence between them is thickness, not disagreement.
+Four fetched broiler recipes show the method in both of its roles: thin LA-cut slices cooked through and glazed quickly under radiant heat, and thick ribs cooked through first and finished under the grill. None of the four states an internal temperature, so the leaf carries no numeric target; the difference in timing is thickness, not disagreement. Group D remains absent, and the collection cannot be treated as four-group complete.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Three fetched sources across two culinary groups (A: Chinese, Korean; B: American). The 4–6-source count and the four-distinct-tradition gate are both unmet. Continue collection before treating the analysis as concluded.
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Four fetched sources in four distinct traditions across culinary groups A, B and C; the 4–6-source count and distinct-tradition gate are met. Culinary Group D is absent, and no source states an internal temperature, so the leaf carries no numeric target. Four-group coverage is therefore still open.

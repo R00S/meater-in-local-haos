@@ -32,7 +32,6 @@ doneness:
   max_f: 150
   usda_safe: true
   recommended: true
-improvement_potential: 2222
 cooking_methods_researched: 1
 quality_assessed: 2026-04-27
 rest_time_min: 0
@@ -61,14 +60,7 @@ Kolja (*Melanogrammus aeglefinus*) är en mager torskfisk från Nordatlanten, n�
 | Air fryer | [haddock-air_fryer.md](./haddock-air_fryer.md) | 5 sources, Group B — 350–400 °F, 7–12 min, 145 °F |
 | Smoker | [haddock-smoker.md](./haddock-smoker.md) | empty — no records |
 
-## Improvement potential
-
-**2222** — the base for this category is 3350. The improvement potential falls as the file gains data, so a lower number means less
-is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 288 leaves (three at the gate, the smoker leaf empty), 416 records (thirteen), 32
-culinary groups (one labelled instance), 128 method descriptions, 32 numeric temperature sections, 64 cut
-temperatures, 32 safe temperature, 0 behaviour (neither profile reasons across a degree figure).
+## Open gaps
 
 What is open, and where the next pass would gain most:
 
@@ -79,5 +71,3 @@ What is open, and where the next pass would gain most:
    medium band has no source anywhere in the file.
 4. **No behaviour row is earned.** Neither profile says what haddock does between 50 and 65 °C. The air-fryer times
    now give enough to write it: 7 minutes at 200 °C for a thin fillet, 12 for a thick one, all opaque by then.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

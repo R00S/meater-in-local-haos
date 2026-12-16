@@ -41,7 +41,6 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 1535
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 5
@@ -64,11 +63,7 @@ Njurtapp är den svenska beteckningen på den muskel som på franska heter *ongl
 - [Grill](./hanger_steak-grill.md)
 - [Pan Fry](./hanger_steak-pan_fry.md)
 - [Pan Sear](./hanger_steak-pan_sear.md)
-## Improvement potential
-
-1535
-
-How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
+## Open gaps
 
 ### Improvement priorities
 
@@ -81,5 +76,3 @@ How the number was reached is written in the branch timeline, `docs/22f5f8cd174e
 
 - `charcoal_grill` and `pan_fry` no longer copy another file's profile. The charcoal leaf's English profile was the cut file's profile word for word and the pan-fry leaf's was the pan-sear leaf's; both were rewritten on 2026-12-13 from what the method does to the cut.
 - Records 1–5 of every leaf are book citations without a URL; the French Cooking Academy page added to `pan_fry` is the only URL-bearing record in the cut.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

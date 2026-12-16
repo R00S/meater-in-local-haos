@@ -31,7 +31,6 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: 1258
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -55,16 +54,10 @@ Blomkål är samma art som vitkålen men odlad för sina täta, vita blomknoppar
 - [Sauté](./cauliflower-saute.md)
 - [Steam](./cauliflower-steam.md)
 - [Whole Roast](./cauliflower-whole_roast.md)
-## Improvement potential
-
-1258
-
-Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 5 finished leaves 312 [2×96 + 2×48 + 24] + 22 leaf recipes 496 [6: 112; four of 4: 96 each] + 12 leaf groups 352 + 5 leaf descriptions × 2 languages 320 + 8 leaf preferred-temperature languages 256 + 1 leaf behaviour description × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32) = **1258**.
+## Open gaps
 
 ### Improvement priorities
 
 1. The oven-roast leaf has no Group D recipe. Add a Nordic recipe.
 2. No leaf has a temperature consensus table. The air-fryer leaf was rebuilt on six fetched US recipes, replacing four cookbook adaptations.
 3. The oven-roast, steam and whole-roast leaves still rely on cookbook-inspired records. The sauté English profile was rewritten from the cut's to the method's.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

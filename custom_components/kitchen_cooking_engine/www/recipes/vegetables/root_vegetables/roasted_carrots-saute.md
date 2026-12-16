@@ -9,6 +9,7 @@ cut_type: Root Vegetables
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 1
+culinary_groups: [A, B, C, D]
 -->
 # Roasted Carrots × Sauté — Recipe Temperature Research
 
@@ -171,7 +172,7 @@ kockens uppmärksamhet, inte klockan, som sätter gränsen.
 
 This leaf holds **4 source recipes from four national traditions and all four culinary groups**
 (A India, B Britain, C Turkey, D Sweden), so the collection gate is satisfied and the group coverage
-is complete — the only leaf in this cut where that is true. The analysis gate is still not met: no
+is complete. The analysis gate is still not met: no
 source states a pull temperature or a numeric final serving temperature, and none of them uses a
 thermometer at all.
 

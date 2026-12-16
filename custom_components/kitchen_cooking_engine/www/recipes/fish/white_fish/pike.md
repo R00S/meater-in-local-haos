@@ -35,7 +35,6 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 1158
 cooking_methods_researched: 1
 quality_assessed: 2026-12-08
 rest_time_min: 0
@@ -229,26 +228,7 @@ pike together, and a search on the dish name will return all three. The English 
 American; the British tradition uses the same word, and this pass fetched no British pike source to
 confirm a separate usage.
 
-## Improvement potential
-
-1158
-
-Computed under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (fish base 3350, threshold 4) after the work, from
-this file and its six leaves:
-
-| Row | Instances | Deduction |
-|---|---|---|
-| The cut file itself | 1 | −128 |
-| Finished leaves (braise, pan_fry, oven_bake, grill, poach) | 5 → 4 full, 1 half | −432 |
-| Stub leaves | 0 | 0 |
-| Source recipes in this file | 3 full; groups A and D | −256 |
-| Source recipes in the leaves | 4 per leaf × 5 leaves, plus each leaf's groups | −928 |
-| Safe temperatures (this file) | 1 | −32 |
-| Behaviour at different temperatures, cut file | EN + SV | −192 |
-| Behaviour at different temperatures, leaf | pan_fry only | −32 |
-| Method-specific description with its traditions | 5 leaves | −160 |
-| Preferred temperature discussed per method | pan_fry (56 °C) | −32 |
-| **Improvement potential** | | **1158** |
+## Open gaps
 
 ### Improvement priorities
 
@@ -277,9 +257,6 @@ this file and its six leaves:
    (白斑狗鱼, カワカマス) was not searched in-language in this pass; the older note in this file
    claimed East Asian pike "exists in Chinese freshwater fishing" without a fetched source, and that
    claim has been removed rather than repeated.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
-
 ## Data state and gaps
 
 <!-- ledger-state: leaves=6 sources=24 silent=0 silent_leaves=0 methods=pan_fry,oven_bake,grill,smoker,braise,poach -->

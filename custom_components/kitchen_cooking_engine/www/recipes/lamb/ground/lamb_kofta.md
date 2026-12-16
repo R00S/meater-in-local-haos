@@ -24,7 +24,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 2231
 cooking_methods_researched: 0 # Surveyed 2026-12-14: grill, oven_roast and pan_fry are now registered with a leaf each. Unresolved and therefore not registered: simmer (kofta curry is named as a dish in the fetched record but no recipe page was fetched for it this pass) and air_fryer.
 quality_assessed: 2026-04-27
 rest_time_min: 2
@@ -55,9 +54,7 @@ Lammkofta — köfte, kefta eller kufta beroende på språk och land — är mal
 - [Oven Roast](./lamb_kofta-oven_roast.md) — four fetched sources (Indian ×2, Middle Eastern, Turkish); one publishes 160 °F / 70 °C.
 - [Pan Fry](./lamb_kofta-pan_fry.md) — partial: one Turkish source, gate notice, Groups A/B/D absent.
 
-## Improvement potential
-
-**2231** under the current system (base 3455). The improvement potential counts: the cut-file row (128); one stub (8) and two finished leaves (2 × 96); the leaf recipe rows and their group bonuses (grill 5 × 32 + A,B,C,D = 288; oven roast 4 × 32 + A,C = 192); safe temperature (32; ground lamb has no culinary preferred temperature separate from the safety figure); the behaviour rows in English and Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
+## Open gaps
 
 ### Improvement priorities
 
@@ -65,5 +62,3 @@ Lammkofta — köfte, kefta eller kufta beroende på språk och land — är mal
 2. The oven leaf has no Group B or D record; a Greek baked keftedes or a Nordic oven kofta would close it.
 3. Settle `simmer` (kofta curry) with fetched pages before registering it.
 4. No recipe in the cut file itself.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

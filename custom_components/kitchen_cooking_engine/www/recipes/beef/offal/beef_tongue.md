@@ -26,7 +26,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 1087
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 15
@@ -65,14 +64,7 @@ That was the last method the survey found, so `cooking_methods_researched` is se
 survey is finished, not that the research is: the smoker leaf is Group B only, and no page in the cut gives
 minutes per kilo for a smoked tongue.
 
-## Improvement potential
-
-**1087** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
-is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 480 leaves (five, at the gate), 736 records (twenty-three), 352 culinary groups
-(eleven labelled instances), 160 method descriptions, 160 preferred-temperature discussions, 160 leaf behaviour,
-64 cut temperatures, 32 safe temperature, 96 cut behaviour.
+## Open gaps
 
 What is open, and where the next pass would gain most:
 
@@ -85,5 +77,3 @@ What is open, and where the next pass would gain most:
    figure, in its FAQ rather than its method. The clock is the whole method and the clock is not agreed.
 4. **No page states minutes per kilo for a braise, a slow cooker or a smoker**, and the cured tongue (saltkokt) is
    still only touched through the Nordic slow-cooker adaptation and the Carne Diem brine.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

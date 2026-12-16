@@ -25,7 +25,6 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: 818
 cooking_methods_researched: 1 # Surveyed 2026-12-06 in Swedish, Danish, Polish, German, Italian, Turkish, Indian, English, Greek, Hungarian, Russian, Japanese, Chinese, Korean and Thai; eight methods registered with a leaf each (air_fryer, braise, grill, oven_bake, oven_roast, saute, simmer, steam). The braise and the stuffed oven bake came from Greek, Hungarian, Polish, Russian, Italian and Turkish sources; the steam leaf, written in the 2026-12-06 pass, rests on a Kyoto shōjin kitchen, a French cooking school, a southern-Italian card and a Russian editor's steamer guidance. Still uncollected as a method of its own: deep-frying of breaded or battered mushrooms (Polish pieczarki panierowane, Italian funghi fritti, the Russian batter version) — there is no `deep_fry` slug in the tree, so it is a question for the method list, not for this file. Chinese steamed 口蘑 is real (a 下厨房 card steams 口蘑 with quail egg) but that page could not be read past HTTP 429 and a slider captcha, so it is a recorded open gap, not a source.
 quality_assessed: 2026-12-06
 rest_time_min: 0
@@ -145,9 +144,7 @@ that large caps stay watery if they are not pre-baked empty.
 - [Simmer](./button_mushrooms-simmer.md)
 - [Steam](./button_mushrooms-steam.md)
 
-## Improvement potential
-
-818
+## Open gaps
 
 ### Improvement priorities
 
@@ -168,7 +165,5 @@ that large caps stay watery if they are not pre-baked empty.
    reaches only Groups B and D and the oven-bake leaf B, C and D, for the same reason.
 4. Every leaf carries zero numeric sources, which is a fact about how vegetable cookery is written
    rather than a gap to be filled by converting a time into a degree. No source read states a
-   preferred core temperature, which is why this cut takes no preferred-temperature or safety
-   reduction under `IMPROVEMENT_POTENTIAL_SYSTEM.md`.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+   preferred core temperature, which is why this cut records no preferred core temperature or safety
+   reduction.

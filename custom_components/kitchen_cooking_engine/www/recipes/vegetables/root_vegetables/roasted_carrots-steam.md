@@ -9,6 +9,7 @@ cut_type: Root Vegetables
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 1
+culinary_groups: [A, B, C, D]
 -->
 # Roasted Carrots × Steam — Recipe Temperature Research
 
@@ -30,7 +31,8 @@ sloppiness less here than in any other method in this cut: there is no surface t
 burn and no sugar to scorch, so the whole question becomes how fast heat reaches the core. Two forms
 of the method are published and they behave differently. In the first, the carrot sits in a basket or
 colander above boiling water and is cooked by rising vapour alone; this is the form that gives the
-brightest colour and the firmest bite, and it is done in four to eight minutes. In the second, the
+brightest colour and the firmest bite, and it is done in four to eight minutes (fifteen to twenty
+minutes for the Moroccan 1 cm rounds). In the second, the
 carrot goes into a covered pan with butter or oil and a splash of water, and cooks in the steam that
 splash makes; the liquid is then either allowed to reduce to a glaze or poured back over. The Chinese
 *zhēng cài* family adds a third shape: the shredded carrot is dredged in flour before it is steamed,
@@ -44,14 +46,14 @@ Att ånga en morot är att laga den i ånga i stället för i luft, vatten eller
 förlåtande här: det finns ingen yta som torkar, inget som bränns och inget socker som tar färg, så
 hela frågan blir hur fort värmen når kärnan. Det finns två publicerade former och de beter sig olika.
 I den första ligger moroten i en insats eller ett durkslag över kokande vatten och lagas av stigande
-ånga — det ger den klaraste färgen och det fastaste bettet och tar några minuter. I den andra läggs
+ånga — det ger den klaraste färgen och det fastaste bettet och tar fyra till åtta minuter (15–20 minuter för de marockanska 1 cm-skivorna). I den andra läggs
 moroten i en gryta med lock, smör eller olja och en skvätt vatten, och den lagas i den ånga skvätten
 bildar; vätskan får sedan koka in till en glasyr eller hälls tillbaka över morötterna. Den kinesiska
 *zhēng cài*-familjen har en tredje form: den rivna moroten vänds i mjöl före ångningen, så att mjölet
 tar upp ytfukten och resultatet blir lösa, genomskinliga strån i stället för en blöt grönsak.
 Gemensamt för alla tre är att en morot skuren i jämn tjocklek ångas jämnt, medan en ojämn morot är rå
 i den tjocka änden när den tunna redan fallit ihop. Stick med en kniv i den tjockaste biten — ytan
-säger ingenting om kärnan, och ingen av källorna anger någon temperatur att sikta på.
+säger ingenting om kärnan, och bara en av källorna anger en kärntemperatur att sikta på (85 °C, det franska storköksreceptet); de övriga dömer med kniv och gaffel.
 
 ## Source recipes
 
@@ -139,7 +141,7 @@ säger ingenting om kärnan, och ingen av källorna anger någon temperatur att 
 2. Pre-cook: melt 200 g of the butter in the tilting bratt pan over medium heat and sweat the vegetables for **5 minutes without colouring**, to drive off excess water.
 3. Main cook: **étuver covered with 0.5 L water for 18–20 minutes over low heat**. Check the cook with a probe thermometer: **85 °C at the core**. The vegetables should be tender but still firm.
 4. Season with salt and white pepper, work in the remaining 600 g of butter in pieces to glaze, and finish with the parsley.
-5. Serve at 130 g per portion, held above 63 °C in the bain-marie. The chef's note gives carrots and turnips 20 minutes, then leeks 10 and fennel 5. **Pull temperature: 85 °C core** — the only numeric figure in this cut. **Final serving temperature: not stated by source** — the 63 °C given is the holding-bath floor, not a serving target.
+5. Serve at 130 g per portion, held above 63 °C in the bain-marie. The chef's note gives carrots and turnips 20 minutes, then leeks 10 and fennel 5. **Pull temperature: 85 °C core** — the lowest measured core figure in this cut; the grill leaf's 195–200 °F pull is the other. **Final serving temperature: not stated by source** — the 63 °C given is the holding-bath floor, not a serving target.
 
 ---
 
@@ -192,11 +194,37 @@ säger ingenting om kärnan, och ingen av källorna anger någon temperatur att 
 
 ---
 
+### 7. Edda Onorato / Un déjeuner de soleil — Salade de carottes marocaine (Moroccan)
+**Inspired by**: Edda Onorato, "Salade de carottes marocaine", Un déjeuner de soleil; https://www.undejeunerdesoleil.com/2026/03/salade-carottes-marocaine.html (fetched 2026-12-15, HTTP 200; published 9 March 2026)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: about 20 min · **Rest**: 5 min
+
+*The Group C card this leaf had recorded as an open search: carrots steamed in a basket in two fingers of water, then dressed while still hot in cumin, lemon, garlic and olive oil, from a recipe the author was given by a Moroccan friend. It is the only basket-steam card here that steams 1 cm rounds, and the longest basket time in the leaf; the author gives 15–20 minutes depending on volume and notes the carrots can instead be cooked in a little water, covered.*
+
+**Ingredients**
+- 8 medium, firm carrots
+- 1 yellow lemon
+- 1 tsp cumin seeds
+- 1 pinch ground coriander
+- 10 fresh coriander leaves
+- 1 garlic clove (or a small shallot)
+- Salt
+- Extra virgin olive oil (4 tbsp in the method)
+
+**Method**
+1. Peel the carrots and cut them into pieces about 1 cm thick.
+2. Pour two fingers of water into the bottom of a saucepan, put in a steamer basket and lay the carrots on it.
+3. Cover and cook about 20 minutes — the source gives 15–20 minutes depending on the volume — until tender without falling apart, not too soft.
+4. Meanwhile squeeze the lemon into a salad bowl, add salt and the spices, cut the garlic into tiny dice and add it, pour in 4 tbsp of olive oil and mix. Wash and shred the fresh coriander and stir it in.
+5. Insert the probe into the centre of the thickest carrot round in the basket. **Pull temperature: not stated by source** — the cue is "tendres sans se défaire (pas trop molles)".
+6. Drain the carrots and tip them into the bowl while they are still hot so they absorb the dressing. Mix, rest 5–10 minutes and serve. The source serves it warm, at room temperature, or cool. Final serving temperature: **not stated by source**.
+
+**The source's own alternatives**: cook the carrots in a little water, covered, with a little oil on the bottom, instead of steaming; swap the lemon for 1 tbsp cider vinegar or the juice of half an orange; add harissa or ground pepper; steam butternut with the carrots.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **six source recipes from five national traditions** (Danish, Swedish, American,
-French, Chinese). It is the only leaf in this cut with **one numeric source**, and that source is a
-professional catering manual rather than a home card: 85 °C at the core, checked with a probe.
+This leaf holds **seven source recipes from six national traditions** (Danish, Swedish, American, French, Chinese, Moroccan) and **all four culinary groups** (A, B, C, D). It carries **one numeric source**, a professional catering manual rather than a home card: 85 °C at the core, checked with a probe.
 
 | Source | Tradition (group) | Form | Liquid / heat | Time | Pull stated | Final temperature |
 |--------|-------------------|------|---------------|------|-------------|-------------------|
@@ -206,12 +234,15 @@ professional catering manual rather than a home card: 85 °C at the core, checke
 | Référentiel Restauration Collective | French (B) | étuvé, butter + water | 0.5 L water per 38 kg, low heat | 18–20 min (+5 min sweat) | **85 °C core, probe** | not stated (63 °C is the holding floor) |
 | 下厨房 | Chinese (A) | flour-dredged shreds | steam only | about 3 min | not stated | not stated |
 | 美食天下 | Chinese (A) | flour-dredged shreds + radish | steam only | about 6 min | not stated | not stated |
+| Un déjeuner de soleil | Moroccan (C) | steamer basket in two fingers of water | 1 cm rounds | 15–20 min | not stated | not stated |
 
-Two things the table establishes. First, the time spread is ninefold — three minutes for floured
-shreds, twenty for a catering batch of mixed roots — and it tracks the **thickness of the piece and
-the mass in the vessel**, not the cook's taste. Second, the only measured figure in the cut comes
-from the one source written for a hundred covers, where a cook has to guarantee the result for a
-service; home cards judge by fork and colour, which is what a kitchen with two carrots can afford.
+Two things the table establishes. First, the time spread is more than sixfold — three minutes for floured
+shreds, twenty both for Moroccan 1 cm rounds and for a catering batch of mixed roots — and it tracks the
+**thickness of the piece and the mass in the vessel**, not the cook's taste. Second, the lowest measured
+core figure in the cut (85 °C) comes from the one source written for a hundred covers, where a cook has to
+guarantee the result for a service; the grill leaf now also carries a probed pull figure of 195–200 °F, and
+no leaf carries a numeric serving temperature. Home cards judge by fork and colour, which is what a kitchen
+with two carrots can afford.
 
 ## What makes this method special
 
@@ -241,7 +272,8 @@ same method with a glaze built in.
   beurre`), German (`gedämpfte Möhren`), Chinese (`蒸胡萝卜`, `粉蒸胡萝卜丝`), Japanese (`蒸しにんじん`),
   Turkish (`buğulama havuç`).
 - **Fetched and read in full (HTTP 200, 2026-12-06)**: madensverden.dk, coop.se,
-  acouplecooks.com, referentiel-restauration-collective.fr, m.xiachufang.com, home.meishichina.com.
+  acouplecooks.com, referentiel-restauration-collective.fr, m.xiachufang.com, home.meishichina.com;
+  and on 2026-12-15: undejeunerdesoleil.com.
 - **Examined and not used**: Betty Bossi's *Étuver les carottes* (read, but its quantity fields
   render as "NaN" on the page, so no ingredient amounts could be cited); Danish Crown's
   *Smørdampede grøntsager*, Aarstiderne's *Dampede nye gulerødder* and Skagenfood's *Dampede
@@ -250,11 +282,12 @@ same method with a glaze built in.
   wikiHow's Chinese steaming tutorial (a generic how-to, not a recipe with quantities); Nyonya
   Cooking's steamed broccoli-and-carrots (a Southeast Asian card, but the carrot is a minor
   component and the sauce carries the dish).
-- **Culinary groups represented**: A (Chinese), B (American, French), D (Danish, Swedish).
-  **Group C is absent**: Turkish `buğulama havuç` and Moroccan steamed-carrot searches returned no
-  recipe with quantities in this pass. Recorded as an open search, not as a wall.
+- **Culinary groups represented**: A (Chinese), B (American, French), C (Moroccan), D (Danish, Swedish) — **all four**.
+  **Group C closed 2026-12-15** by Edda Onorato / Un déjeuner de soleil (Moroccan carrot salad, basket steam); the Turkish gap stands.
 - **Numeric sources**: 1 — the French catering card's 85 °C core. One source cannot open a
-  `## Temperature consensus`, so this leaf carries evidence only, and it is the first leaf in the cut
-  where the analysis gate has a figure to argue from at all.
+  `## Temperature consensus`, so this leaf carries evidence only; it is one of two leaves in the cut
+  with a probed figure (the other is the grill leaf's 195–200 °F pull), and neither has the three
+  numeric sources a consensus table needs.
+- **Negative searches (2026-12-15)**: Turkish `buğulama havuç` and Moroccan steamed-carrot searches returned no further qualifying recipe beyond the Moroccan card; no additional numeric steamed-carrot source was found.
 
-> ⚠️ **COLLECTION GATE MET (6 sources, five national traditions) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-06.
+> ⚠️ **COLLECTION GATE MET (7 sources, six national traditions, four groups) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-06; Moroccan card added 2026-12-15.

@@ -54,7 +54,6 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 2687
 cooking_methods_researched: 1
 quality_assessed: 2026-04-27
 rest_time_min: 10
@@ -87,11 +86,7 @@ Bindvävsinnehållet är lågt, så steken ska ugnsstekas och inte bräseras —
 |--------|-----------|--------|
 | oven_roast | [sirloin_roast-oven_roast.md](sirloin_roast-oven_roast.md) | ✅ 5 recipes — Groups A, B, C, D |
 
-## Improvement potential
-
-2687
-
-How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
+## Open gaps
 
 ### Notes
 
@@ -99,5 +94,3 @@ How the number was reached is written in the branch timeline, `docs/22f5f8cd174e
 - 5 source recipes across all four culinary groups: A Japanese (skewer test, no degree), B French and Australian, C Creole/West African, D Swedish (ICA, 55–57 °C for medium-rare)
 - Both gaps named in the file until 2026-12-13 are now closed by fetched pages; the earlier claim that no East Asian kitchen oven-roasts a beef joint was wrong
 - Still open: no source here roasts a sirloin above 2 kg, so nothing speaks to the large-joint case
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

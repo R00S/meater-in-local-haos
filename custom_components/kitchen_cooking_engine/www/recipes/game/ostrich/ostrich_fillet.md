@@ -41,7 +41,6 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 2127
 cooking_methods_researched: 1
 quality_assessed: 2026-12-12
 rest_time_min: 5
@@ -67,11 +66,7 @@ Köttet är djupt rött med litet fettinnehåll (under 2 %), högt järninnehål
 - [Pan Sear](./ostrich_fillet-pan_sear.md) — 4 sources (Groups A, B, D); consensus 52–63 °C over three numeric sources — **filled 2026-12-15**
 - [Oven Roast](./ostrich_fillet-oven_roast.md) — 3 sources (Groups B, C, D), below the gate; one numeric source (58–62 °C) — **created 2026-12-15**
 
-## Improvement potential
-
-2127
-
-Improvement potential measured 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. This number measures missing evidence, not quality, and it is not a target. Cut file 128; leaves 208 (grill and pan sear at 96 each for meeting the 4–6-source gate; braise 8 for one source and oven roast 8 for three sources); leaf recipes 384 (12 recipes, all below the meat threshold within their own leaf); leaf culinary groups 320 (braise 1, grill 3, pan sear 3, oven roast 3); leaf method descriptions 64 (two English descriptions in the gated leaves; braise and oven roast have no analysis sections); leaf preferred-temperature discussion 32 (English consensus in pan sear); cut preferred temperatures 64; safe temperature 32; cut behaviour 96 (English only). No leaf behaviour rows are taken. The unsourced grill profile figures were removed.
+## Open gaps
 
 ### Improvement priorities
 
@@ -79,5 +74,3 @@ Improvement potential measured 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md
 2. Oven-roast leaf below the gate — find a Group A oven-roast fillet recipe and a fourth source
 3. Grill leaf has only one numeric source — find a second and third numeric grilled fillet recipe
 4. Discovered but not yet registered: stir-fry and sous vide fillet recipes exist in Japanese, South African and American sources; a later pass should register and write those leaves
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

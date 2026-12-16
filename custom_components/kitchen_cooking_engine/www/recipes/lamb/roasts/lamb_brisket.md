@@ -24,7 +24,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 2263
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 15
@@ -47,15 +46,7 @@ Lammbringa är buken, nedre delen av bröstkorgen, med tunna revben och skiktad 
 - [`lamb_brisket-oven_roast.md`](lamb_brisket-oven_roast.md) — 4 sources: olive magazine (160 °C for 4–5 h under foil, then 200 °C to crisp), Great British Chefs (230/170/230 °C), Gordon Ramsay via Smoked Fine Food (170 °C, or 140 °C on a kamado to an 88–93 °C core) and Moorlands Eater (170 °C, 2½ h lidded). All Group B
 - [`lamb_brisket-slow_cooker.md`](lamb_brisket-slow_cooker.md) — 3 sources: Effortless Foodie, The Scatty Mum and Slow Cooker Sundays, all British and all in the same low-heat 6–8-hour window. **Below the four-source gate**, and the leaf says so
 
-## Improvement potential
-
-**2263** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, three leaves 200
-(the braise and oven roast leaves pass the gate at 96 each; the slow cooker leaf holds three records
-and counts as unfinished at 8), 11 leaf records 352, leaf culinary-group bonuses 64 (Group B in the
-oven roast and slow cooker leaves; the braise leaf names no group), three leaf method descriptions 96,
-two leaf temperature sections 64 (the slow cooker leaf states no internal temperature), cut preferred
-temperatures 64, safe temperature 32, behaviour 192 (both profiles put 93 °C and rendered fat against
-the layered raw cut and state what each does to the muscle).
+## Open gaps
 
 ### Improvement priorities
 
@@ -67,5 +58,3 @@ the layered raw cut and state what each does to the muscle).
    a Middle Eastern stuffed breast would fill both
 4. Only the oven roast leaf states a core temperature (88–93 °C); the other two leaves judge by eye and
    by the fork
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

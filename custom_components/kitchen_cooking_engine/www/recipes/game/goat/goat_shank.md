@@ -24,7 +24,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 2367
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 10
@@ -47,14 +46,7 @@ Getlägg är den nedre delen av benet — underarm eller underben — med sin t�
 - [Oven Roast](./goat_shank-oven_roast.md)
 - [Slow Cooker](./goat_shank-slow_cooker.md) — 4 sources: Nom Nom Paleo (American, low 10 hours), CookingHub (Indian, low 6–8 h or high 4–5 h), Slow Cooker Central (Australian, Auto 7 h) and Nish Kitchen (Indian, low 8 h or high 4 h, cooked with lamb shanks and labelled as such). Groups A and B. No source states an internal temperature
 
-## Improvement potential
-
-**2367** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, three leaves at
-288 (all three carry four records and pass the four-source gate), 12 leaf records 384, leaf
-culinary-group bonuses 64 (Group A and Group B in the new slow cooker leaf; the braise and oven roast
-leaves name no group), three leaf method descriptions 96, one leaf temperature section 32 (slow cooker
-only), cut preferred temperatures 64, safe temperature 32, behaviour 0 (the profile states the 93 °C
-pulled figure and one 88–93 °C range, and never compares two temperatures).
+## Open gaps
 
 ### Improvement priorities
 
@@ -62,5 +54,3 @@ pulled figure and one 88–93 °C range, and never compares two temperatures).
 2. The slow cooker leaf is all it can be from Group B and A sources: no page states an internal temperature, so the cut's 93 °C `pulled` figure is still confirmed by neither the leaves nor a source
 3. Group C and Group D are missing from all three leaves — Moroccan *tajine* and Greek *kleftiko* are the obvious next searches, in Arabic and Greek
 4. The slow cooker leaf records that one of its Indian sources cooks lamb, not goat; that record needs a goat-specific Indian page to replace it
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

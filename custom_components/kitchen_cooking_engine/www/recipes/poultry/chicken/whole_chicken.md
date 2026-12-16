@@ -33,7 +33,6 @@ doneness:
   max_f: 185
   usda_safe: true
   recommended: true
-improvement_potential: 2246
 cooking_methods_researched: 3
 quality_assessed: 2026-04-29
 rest_time_min: 10
@@ -56,22 +55,7 @@ En hel kyckling rymmer två helt olika köttslag: det magra, vita bröstet som t
 
 - [`whole_chicken-oven_roast.md`](whole_chicken-oven_roast.md) — 4 sources: Group B (Jessica Gavin/American, BBC Good Food/British, Natasha's Kitchen/Ukrainian-American counted as Group B), Group C (Suzy Karadsheh/Egyptian)
 
-## Improvement potential
-
-**2246** — the base for this category is 3350.
-The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 208 leaves (grill and oven roast at the gate,
-air fryer short at two records, smoker empty), 320 records (ten), 64 culinary groups, 96 method descriptions,
-96 numeric temperature sections, 64 cut temperatures, 32 safe temperature, 96 behaviour (the English profile
-reasons across the 74 °C breast and 79 °C thigh).
-
-All three declared methods now have a leaf, and the grill leaf is the strongest: four records, an hour at
-350–450 °F indirect, and four different finishing figures that the leaf records instead of averaging. The air
-fryer leaf stands at two records and says so at the top. `whole_chicken-smoker.md` is still empty.
-
-The cut's own contradiction is untouched: the breast wants 165 °F and the thigh 175–185 °F, and only the
-Safeway guide gives the higher figure for dark meat.
+## Open gaps
 
 ### Improvement priorities
 
@@ -82,9 +66,6 @@ Safeway guide gives the higher figure for dark meat.
    would close the two traditions the cut file names.
 4. `oven_roast` group labels — the four records in `whole_chicken-oven_roast.md` carry no `Culinary Group`
    label in the text read, so they earn zero groups.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
-
 ## Data state and gaps
 
 <!-- ledger-state: leaves=4 sources=10 silent=0 silent_leaves=1 methods=air_fryer,grill,oven_roast -->

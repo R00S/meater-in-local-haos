@@ -34,7 +34,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 1183
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-28
 rest_time_min: 2
@@ -72,16 +71,7 @@ That was the last method the survey found, so `cooking_methods_researched` is se
 survey is finished, not that the research is: the boil leaf carries no Group A and no Group C record, and no page
 in it states a core temperature for the liver itself.
 
-## Improvement potential
-
-**1183** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
-is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 480 leaves (five, at the gate), 768 records (twenty-four), 352 culinary groups
-(eleven labelled instances), 160 method descriptions, 96 preferred-temperature discussions (grill, air fryer and
-boil), 160 leaf behaviour, 32 safe temperature, 96 cut behaviour. **The cut still earns no row for verified
-cut-level preferred temperatures**: the frontmatter bands are the app's convention, and the pan-fry leaf's warning
-that no source in it prints a probe figure stands.
+## Open gaps
 
 What is open, and where the next pass would gain most:
 
@@ -97,5 +87,3 @@ What is open, and where the next pass would gain most:
 4. **The pan-fry leaf still contradicts itself.** Its entries carry 60–66 °C and its table says no source states a
    temperature. The new grill leaf proves that liver pages can print figures; the pan-fry leaf has not been
    re-fetched to find one.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

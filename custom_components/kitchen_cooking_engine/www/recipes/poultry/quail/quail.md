@@ -26,7 +26,6 @@ doneness:
   max_f: 176
   usda_safe: true
   recommended: true
-improvement_potential: 2118
 cooking_methods_researched: 1
 quality_assessed: 2026-12-12
 rest_time_min: 3
@@ -53,14 +52,10 @@ Vaktel är en liten fågel på 100–200 gram som serveras en eller två per per
 
 All five declared methods have a leaf file. Only `oven_roast` meets the 4–6-source collection gate; the others carry explicit partial-research markers.
 
-## Improvement potential
-
-2118
+## Open gaps
 
 ### Improvement priorities
 
 1. Bring each partial leaf to the 4–6-source gate. `quail-smoker.md` now holds two sources (the wok tea-smoke and a US cabinet smoke brined overnight and pulled at 165 °F, added 2026-12-12) and still wants the Chinese 茶熏鹌鹑 primaries and the Neil Perry *Rockpool* book recipe; `grill`, `pan_fry` and `braise` sit at two sources each.
 2. Expand Group A coverage beyond the single oven_roast source into other methods (grill, smoker, braise) — Japanese *uzura* and Chinese preparations are documented traditions.
 3. Add a Group C source to `quail-braise.md` (Moroccan/Egyptian quail tagine) and a Group A or D source to `quail-grill.md` and `quail-pan_fry.md`.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

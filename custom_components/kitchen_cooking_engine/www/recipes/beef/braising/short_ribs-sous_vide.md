@@ -9,6 +9,7 @@ cut_type: Braising Cuts
 rest_time_min: 2
 rest_time_max: 10
 carryover_temp_c: 1
+culinary_groups: [A, B, D]
 -->
 # Short Ribs × Sous Vide — Recipe Temperature Research
 

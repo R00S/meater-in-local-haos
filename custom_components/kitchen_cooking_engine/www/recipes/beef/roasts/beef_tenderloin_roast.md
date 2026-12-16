@@ -47,7 +47,6 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 2271
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -71,16 +70,10 @@ Oxfilén sitter på insidan av ryggraden och är den muskel som arbetar minst i 
 | grill | [beef_tenderloin_roast-grill.md](beef_tenderloin_roast-grill.md) | ✅ 5 records — Groups B, D |
 | oven_roast | [beef_tenderloin_roast-oven_roast.md](beef_tenderloin_roast-oven_roast.md) | ✅ 7 records — Groups A, B, C, D |
 
-## Improvement potential
-
-2271
-
-How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
+## Open gaps
 
 ### Improvement priorities
 
 1. **The grill leaf has no Group A and no Group C record.** Five pages were read for it on 2026-12-13 (ICA, Hank's True BBQ, Tasteline, Tasman Butchers, Weber Australia) and gave Group B and Group D only. A Japanese, Korean or Turkish whole fillet on a barbecue is still to be found and read.
 2. **Five rows of the oven leaf are book citations without URLs.** Rows 1–5 carry a chef and a title but no page; they need a fetched page or an honest note that the book is the source.
 3. Group A inside the oven leaf rests on one Japanese-Australian record and its Wagyu variant; a Chinese or Korean whole-fillet roast is still missing.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

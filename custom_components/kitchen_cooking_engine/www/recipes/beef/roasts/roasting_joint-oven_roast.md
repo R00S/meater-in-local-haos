@@ -6,6 +6,7 @@ name: Roasting Joint × Oven Roast
 category: beef
 meat: cow
 cut_type: Roasts
+culinary_groups: [A, B, C, D]
 -->
 # Roasting Joint × Oven Roast — Recipe Temperature Research
 
@@ -21,7 +22,7 @@ cut_type: Roasts
 
 The defining characteristic shared by all roasting joint cuts is their size (typically 1–3 kg) and their suitability for dry roasting in an oven without added liquid, producing a browned exterior and a pink, rested interior. All are beef primal cuts with relatively low collagen content compared to braising cuts (brisket, chuck, shank).
 
-**Temperature behaviour across the joint type spectrum**: Lean cuts (topside, silverside) are the most temperature-sensitive — even a few degrees of overshoot at the core dries them unacceptably. Fatty cuts (rib) are more forgiving because fat masks moisture loss. All sources below recommend pulling well before the target temperature and allowing carryover to finish the work, with resting periods of 15–30 minutes as non-negotiable.
+**Temperature behaviour across the joint type spectrum**: Lean cuts (topside, silverside) are the most temperature-sensitive — even a few degrees of overshoot at the core dries them unacceptably. Fatty cuts (rib) are more forgiving because fat masks moisture loss. Records 1–3 recommend pulling well before the target temperature and allowing carryover to finish the work, with rest periods of 15–30 minutes where stated; the Danish record gives a single final serving temperature, the Japanese record a single centre target with a 15–20 minute rest, and the East Indian source row gives an internal target with no timed rest.
 
 **Carryover**: 4–8 °C on the standard two-phase method (high initial temperature + moderate finishing temperature). Negligible on ultra-low methods (70–80 °C oven).
 
@@ -35,7 +36,7 @@ Ugnsstekning i torr värme är själva definitionen av en stekbit: ytan ska bryn
 
 ### 1. Marinated Roast Beef (inspired by Nagi Maehashi)
 **Inspired by**: Nagi Maehashi, RecipeTin Eats, recipetineats.com/marinated-roast-beef/  
-**Serves**: 6–8 · **Prep**: 15 min (+2–3 day marinade) · **Cook**: ~55–60 min · **Rest**: 20–30 min
+**Serves**: 6–8 · **Prep**: 10 min (+2–3 day marinade) · **Cook**: ~55–60 min oven time (20 + 35–40 min; source card says 1 h 10 min) · **Rest**: 20–30 min
 
 **Cuts targeted**: Topside/Top Round, Silverside/Bottom Round, Bolar Blade, Oyster Blade, Eye of Round — all economical British/Australian roasting joint cuts
 
@@ -53,7 +54,7 @@ Ugnsstekning i torr värme är själva definitionen av en stekbit: ytan ska bryn
 5. Roast at 240 °C for 20 minutes to develop a Maillard crust.
 6. Reduce heat to 180 °C / 350 °F (160 °C fan-forced). Insert MEATER probe from the end into the centre of the lean section.
 7. Roast a further 35–40 minutes. **Pull at 44 °C / 111 °F for medium-rare** (Nagi: internal temp rises 8 °C / 14 °F during resting). Pull at 41 °C / 106 °F for rare; 48 °C / 118 °F for medium.
-8. Rest loosely covered with foil for 20–30 minutes. **Final temperature: 52 °C / 125 °F** (medium-rare). For lean topside, do not exceed 57 °C / 135 °F — the meat dries rapidly above this point.
+8. Rest loosely covered with foil for 20–30 minutes. **Final temperature: 52 °C / 125 °F** (medium-rare). Nagi's doneness table runs up to 57 °C / 135 °F for medium well; the 57 °C figure is a doneness target, not a sourced warning against exceeding it.
 9. Slice very thinly against the grain (especially important for topside and silverside, where long fibres become chewy if sliced thick).
 
 ---
@@ -79,13 +80,13 @@ Ugnsstekning i torr värme är själva definitionen av en stekbit: ytan ska bryn
 
 ### 3. Creole-Spiced Oven Roast Beef (inspired by Immaculate Bites)
 **Inspired by**: Immaculate Bites (Imma), africanbites.com/roast-beef/  
-**Serves**: 6–8 · **Prep**: 15 min (+overnight marinade) · **Cook**: 1–2 hours · **Rest**: 15–20 min
+**Serves**: 6–8 · **Prep**: 10 min (+overnight marinade) · **Cook**: 1–2 hours · **Rest**: 15–20 min
 
 **Ingredients**
-- 1.3–1.8 kg eye of round, top sirloin, or top round roasting joint
+- 1.5–2 kg (3–4 lb) eye of round roasting joint (source also lists top round / top sirloin as alternatives)
 - Olive oil or melted butter, freshly ground black pepper, kosher salt
-- 1 tbsp paprika, 1 tsp dried thyme, 1 tsp dried rosemary, 4 garlic cloves minced (rub) + 4 whole cloves (slitting), ¼ tsp cayenne pepper
-- ½ cup dry red wine (Merlot or Cabernet Sauvignon), 1 cup beef broth
+- 1–2 tsp paprika, 1 tsp dried thyme, 1–2 tsp dried rosemary, 4 garlic cloves minced (rub) + 6 whole cloves (slitting), ½ tsp cayenne pepper
+- 1 cup (235 ml) dry red wine (Merlot or Cabernet Sauvignon), 1 cup (250 ml) beef broth
 
 **Method**
 1. Pat roast dry; mix olive oil/butter with paprika, thyme, rosemary, garlic, cayenne into a paste; rub over all surfaces. Refrigerate overnight in a sealed bag.
@@ -95,13 +96,13 @@ Ugnsstekning i torr värme är själva definitionen av en stekbit: ytan ska bryn
 5. Transfer to oven-safe casserole; insert MEATER probe.
 6. Roast uncovered at 250 °F / 120 °C for 1–2 hours.
 7. Make sauce: heat reserved marinade in a saucepan; add red wine and beef broth; simmer until reduced and slightly thickened; finish with butter.
-8. **Pull at 130–140 °F / 54–60 °C**. Rest 15–20 minutes. **Final temperature: ~57–63 °C** (medium-rare to medium). Slice against the grain, starting from the ends.
+8. **Pull at 130–140 °F / 55–60 °C**. Rest 15–20 minutes. **Final temperature: ~57–63 °C** (inferred from carryover; the source states only the pull, medium-rare to medium). Slice against the grain, starting from the ends.
 
 ---
 
 ### 4. Langtidsstegt Oksefilet (inspired by Holger Rørby Madsen)
 **Inspired by**: Holger Rørby Madsen, Madens Verden, madensverden.dk/langtidsstegt-oksefilet-ovn/  
-**Serves**: 6 · **Prep**: 15 min (+12–24 h dry rub) · **Cook**: ~4 hours
+**Serves**: 6 · **Prep**: 30 min (+12–24 h dry rub) · **Cook**: ~4 hours
 
 **Ingredients**
 - 1.5 kg oksefilet (Danish recipe term — a beef joint with a fat cap; exact cut identity not confirmed from the fetched source)
@@ -114,9 +115,32 @@ Ugnsstekning i torr värme är själva definitionen av en stekbit: ytan ska bryn
 3. Sear quickly over very high heat, a few seconds on each side — just for colour, not for cooking.
 4. Set oven to **80 °C** (not fan). Place roast in the cold oven as it heats; total cook time approximately **4 hours** for 1.5 kg.
 5. After 2 hours, insert probe into centre and monitor continuously. Baste occasionally.
-6. **Pull at exactly 57 °C core temperature.** Holger's instruction: "Do not give it longer — it becomes dull and dry." Because the oven temperature (80 °C) is only 23 °C above the target (57 °C), carryover is negligible.
-7. No resting needed — the ultra-low method ensures an even temperature throughout. Serve immediately. If holding for guests, drop oven to 50 °C.
-8. **Final temperature: 57 °C** throughout the joint (even gradient).
+6. **Pull at 57 °C core temperature** for a pink result. Holger notes that for a more cooked roast the temperature can come up to about 60 °C (source: "Ønsker du kødet lidt mere stegt, kan du lade temperaturen komme op omkring 60 grader."). Because the oven temperature (80 °C) is only 23 °C above the target (57 °C), carryover is negligible.
+7. Rest about 10 minutes before slicing thinly (source step 10: "Lad den hvile i cirka 10 minutter, inden du skærer den i tynde skiver.").
+8. **Final temperature: 57 °C** throughout the joint (about 60 °C for a more cooked result per source).
+
+---
+
+### 5. ローストビーフ (Japanese low-oven roast beef, inspired by やまでら くみこ)
+**Source**: やまでら くみこ (Kumiko Yamadera, 料理研究家), *ローストビーフ｜香ばしく焼いて低温でしっとり仕上げる王道レシピ*, https://kumiko-jp.com/archives/roast-beef.html — **fetched 2026-12-15**
+**Tradition**: Japanese · **Group**: A · **Method**: oven_roast · **Source strength**: blog (named author)
+**Serves**: 4 · **Oven**: 120 °C · **Rest**: 15–20 min
+**Cut used in source**: 牛もも肉（塊）600 g — beef round/topside block, inside the roasting-joint family
+
+**Ingredients**
+- 牛もも肉（塊）600 g (beef round/topside block)
+- 塩 5 g (about 1 tsp)
+- 黒こしょう 適量 (black pepper, to taste)
+- オリーブオイル 大さじ1 (1 tbsp olive oil)
+
+**Method**
+1. Preheat the oven to 120 °C.
+2. One hour before roasting, take the beef out of the fridge to come to room temperature; pat dry and rub 5 g salt and black pepper over every surface.
+3. Heat the olive oil in a frying pan over medium heat. Brown the first face for 1 minute, then turn the joint and brown all sides for a further ~5 minutes (about 6 minutes total), holding the sides with tongs.
+4. Line a baking tray, set a wire rack on it, oil the rack lightly and place the browned beef on the rack.
+5. Roast in the 120 °C oven for about 60 minutes. **Centre temperature 55–58 °C gives classic medium-rare**; time varies with thickness and oven.
+6. Rest the joint on the rack, loosely covered with foil, for 15–20 minutes so the juices redistribute.
+7. Slice thinly; serve with salt, coarse pepper and olive oil, or a gravy made from the tray juices.
 
 ---
 
@@ -126,15 +150,20 @@ Ugnsstekning i torr värme är själva definitionen av en stekbit: ytan ska bryn
 |--------|-----------|-------|-----------|------------|----------|
 | Nagi Maehashi | Australian | B | 44 °C | 52 °C | medium-rare |
 | Chef Simon | French classical | B | 45 °C | 50–55 °C | *saignant* to *à point* |
-| Immaculate Bites | Creole / West African | C | 54–60 °C | 57–63 °C | medium-rare to medium |
-| Holger Rørby Madsen | Danish (oksefilet†) | D | 57 °C (final) | 57 °C | *medium* (Nordic) |
-| **Consensus** | | | **44–57 °C pull** | **50–63 °C serve** | |
+| Immaculate Bites | Creole / West African | C | 55–60 °C (130–140 °F) | ~57–63 °C (inferred carryover) | medium-rare to medium |
+| Holger Rørby Madsen | Danish (oksefilet†) | D | 57 °C (final) | 57 °C | pink/medium (Nordic) per source |
+| やまでら くみこ | Japanese | A | none given | 55–58 °C | medium-rare |
+| **Consensus** | | | **44–60 °C pull** | **50–63 °C serve** | |
+
+**Out-of-cut source row — not a full recipe record:** Veena Azmanov, *Indian Roast Beef*, East Indian Recipes (Mumbai), https://eastindianrecipes.net/indian-roast-beef/ (published 2022-12-19; fetched 2026-12-15). **Tradition**: East Indian / Indian, Mumbai · **Culinary group**: A · **Source strength**: blog (named author). Uses 2 lb (≈0.9 kg) tied beef chuck roast — a shoulder cut, not a roasting-joint cut — roasted at 175 °C / 350 °F to an internal 140–145 °F (≈60–63 °C), medium to medium-well; rest is "cover with foil and keep warm" with no time stated. Kept as a temperature-cue source row only; it is not promoted to a full recipe record and is excluded from the roasting-joint temperature range.
 
 † The Danish recipe is for *oksefilet* — exact cut identity (sirloin, striploin, or tenderloin) not confirmed from the fetched source. It is included here because "roasting joint" is a broad category; the method and temperature data are verified.
 
-**Key finding**: All four traditions prefer roasting joint in the 50–57 °C final range. The French and Australian traditions pull early (44–45 °C) to land at 52–55 °C after carryover; the Danish ultra-low method bypasses carryover by using an 80 °C oven. The Creole recipe targets 54–60 °C pull.
+**Key finding**: Five verified recipe records across four culinary groups land the finished joint at 50–63 °C; no roasting-joint record serves above 63 °C. The East Indian chuck source row (shoulder cut) is excluded from the roasting-joint range and retained only as an out-of-cut temperature cue.
+The French and Australian traditions pull early (44–45 °C) to land at 50–55 °C after carryover; the Danish ultra-low method bypasses carryover by using an 80 °C oven; the Creole recipe targets a 55–60 °C pull; the Japanese low-oven recipe aims for a 55–58 °C centre. The sources disagree, and the disagreement is stated rather than averaged.
 
-Above 63 °C, lean cuts (topside, silverside, eye of round) dry out significantly — universal consensus. The USDA safe minimum of 63 °C is the safety floor but the outer limit for acceptable eating quality.
+Above 63 °C, lean cuts (topside, silverside, eye of round) dry out significantly — universal consensus.
+The USDA safe minimum of 63 °C is the safety floor but the outer limit for acceptable eating quality.
 
 ## What makes this method special
 
@@ -142,6 +171,11 @@ Oven roasting is the original and dominant method for large British and Northern
 
 ## Summary
 
-Four verified oven-roast sources from three culinary traditions (Australian, French, Creole/West African, Danish) confirm a serving temperature range of 50–57 °C for roasting joints. Medium-rare (52–55 °C) is the dominant preference worldwide for quality cuts; leaner cuts become dry above 60 °C. Group A (Asian) has no confirmed tradition of oven-roasting a whole beef joint available in this project's verified site list.
+Five verified oven-roast recipe records from four culinary groups (Australian, French, Creole/West African, Danish, Japanese) confirm a serving temperature range of 50–63 °C for roasting joints, with 52–58 °C dominant.
+Medium-rare (52–55 °C) is the dominant preference worldwide for quality cuts; leaner cuts become dry above 60 °C.
+Group A is now present: the Japanese low-oven recipe targets a 55–58 °C centre directly. A separate East Indian chuck-roast source row (not promoted; out-of-cut shoulder cut) adds a 60–63 °C internal cue. No Chinese, Korean, Thai, Vietnamese or Filipino oven-roast beef joint source was found (gap recorded).
+The oven_roast method sweep is complete; braises, Dutch-oven and water-bath recipes belong to other methods and were excluded.
+
+**Uncertainty**: the verified joint sizes in the full records span 0.6–2 kg (Japanese 0.6 kg; Chef Simon 1–1.2 kg; Creole 1.5–2 kg; Nagi 1.5 kg; Danish 1.5 kg), so the 3 kg end of the "typically 1–3 kg" claim is unverified (2 kg is evidenced); oksefilet identity (†) and the chuck source-row inclusion remain as footnoted.
 
 > ✅ CONFORMS TO TOR

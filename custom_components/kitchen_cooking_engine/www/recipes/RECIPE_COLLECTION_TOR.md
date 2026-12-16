@@ -629,68 +629,13 @@ file becomes required here.
 
 ---
 
-## Cut file improvement potential
+## Cut file research standards
 
-Every **cut file** (the `{cut_name}.md` without a method suffix) carries an
-`improvement_potential` field in its `<!-- KCE:CUT` front-matter block and an
-`## Improvement potential` section at the end of the document.
-
-The current measurement is defined in **`IMPROVEMENT_POTENTIAL_SYSTEM.md`, “New improvement
-potential system”**. A higher number means more missing evidence; use it only to find
-files with thin evidence. It is not a target. Apply its category bases, thresholds and reductions after
-improving a file. The former 0–20 values use the opposite direction and must not
-be compared or combined with improvement potential values under the new system. Assess the cut files
-under the new system before ordering the work; preserve existing assessments and
-user-approved exceptions when recording the new improvement potential.
-
-**The system measures work; it never directs it.** The improvement potential selects which cut file
-to open next and is computed only after that file's work is finished. During the
-research itself do not consult it and do not let it decide what to research,
-create, omit or write: research conduct is governed solely by this ToR,
-`RECIPE_ANALYSIS_TOR.md`, `SOURCE_SURVEY.md` and the traps in
-`HOW_I_INFLATE_CUT_FILES_AND_WHY.md`, under neither the new system nor the former
-0–20 measurement.
-
-### Purpose — flaw detection, not achievement
-
-> **The number measures missing evidence. It does not measure quality, and it is not a target.**
-
-The purpose of this measurement is to **name the gaps** so that the files with the
-most missing evidence can be found. A high number indicates more
-missing evidence under the new system; the number is a measurement, not a target.
-
-**What this means in practice:**
-
-- Do **not** soften or remove a criterion to make the number look better.
-  Accurate assessment is more valuable than a misleading value.
-- Do **not** add credit for data that has not been genuinely researched.
-  Frontmatter values that no source supports are not research.
-- Do **not** treat any improvement potential value as a goal or as proof that a cut is finished.
-- Do **not** use projected numbers to choose between optional improvements. Improve
-  the data first, then measure the number with the new system; it measures potential
-  and does not replace research, source verification or the collection gate.
-- **Do** use the `### Improvement priorities` list in each file to find the
-  highest-value action for that specific cut.
-- **Do** focus improvement work on the files with the highest improvement potential under the
-  new system first.
-
-Future agents: if you find yourself adjusting criteria to make numbers look
-better, you are working against the purpose of this system.  Harsh, accurate
-assessment is correct behaviour.
-
-### Scale
-
-The bases, category thresholds, reductions and threshold tiers are specified in
-`IMPROVEMENT_POTENTIAL_SYSTEM.md` under “New improvement potential system”. Apply thresholds
-separately to each reduction type, and apply each threshold per cut-method leaf rather than
-against counts pooled across the cut's leaves. Each language present in a file — English,
-Swedish, or Danish — takes its own deduction. Round the final improvement potential to a whole number;
-negative values are allowed. Do not apply the former 0–20 calculation to a new
-assessment.
+Cut files give the cut profile, the evidence summary and `## Open gaps` notes. There is no score or potential number in the cut file or in the research instructions.
 
 ### Culinary group coverage (assessed separately for the cut file and each method leaf)
 
-Recipes must represent all four culinary groups.  Definitions:
+Recipes must represent all four culinary groups. Definitions:
 
 | Culinary Group | Includes |
 |-----------|---------|
@@ -699,183 +644,49 @@ Recipes must represent all four culinary groups.  Definitions:
 | **Culinary Group C** | African, Caribbean (with African diaspora influence), Arabic, Levant, Persian/Iranian, non-western Pacific Islands (e.g. Nigerian, Ethiopian, Moroccan, Egyptian, Lebanese, Caribbean, Creole, Turkish) |
 | **Culinary Group D** | Scandinavian, Baltic, Slavic, Estern europe, Russia, Ukraine, Caucasus region, Kazakstan, Siberia, Sami, Inuit (e.g. Swedish, Norwegian, Danish, Finnish, Icelandic, Russian, Polish, Georgian, Latvian, Lithuanian, Estonian, Sami, Inuit) |
 
-Count recipe reductions and the once-per-group bonus separately for the cut file
-itself and for each individual method leaf, as specified in the new system. Do not
-pool the leaves: a group represented in several leaves counts separately in each,
-and a group found in one method does not establish coverage for another.
+Assess coverage separately for the cut file and for each method leaf. Do not pool the leaves: a group represented in several leaves counts separately in each, and a group found in one method does not establish coverage for another.
 
-For measurement, a verified recipe means verified as human-created. Trust prior
-agents' verification of existing recipes; changed internet content or sandbox
-access is not grounds to invalidate it. New recipes and source details still
-require real-source verification; this does not permit fabrication.
+A verified recipe means verified as human-created. Trust prior agents' verification of existing recipes; changed internet content or sandbox access is not grounds to invalidate it. New recipes and source details still require real-source verification; this does not permit fabrication.
 
 ### Cut profile quality
 
-The cut profile should give anatomical placement — where on the animal the cut
-comes from, what muscle or structure it is, and what defines it (marbling,
-connective tissue, leanness, typical use). A missing or placeholder profile is
-unfinished work. Apply only the reductions specified by the new system.
+The cut profile should give anatomical placement — where on the animal the cut comes from, what muscle or structure it is, and what defines it (marbling, connective tissue, leanness, typical use). A missing or placeholder profile is unfinished work.
 
 ### Appropriate cooking method research
 
-The `cooking_methods_researched` field tracks whether someone has deliberately researched what cooking methods are
-appropriate for this cut across culinary traditions — not just accepted whatever list was
-copied from a template.  Research means: checking multiple culinary sources
-to confirm which methods suit the cut's connective-tissue content, fat distribution, and
-thickness, and verifying that the `methods:` list reflects that investigation.
+The `cooking_methods_researched` field tracks whether someone has deliberately researched what cooking methods are appropriate for this cut across culinary traditions — not just accepted whatever list was copied from a template. Research means: checking multiple culinary sources to confirm which methods suit the cut's connective-tissue content, fat distribution, and thickness, and verifying that the `methods:` list reflects that investigation.
 
-Set `cooking_methods_researched: 1` once that research is complete and the `methods:` list
-has been reviewed and corrected.
+Set `cooking_methods_researched: 1` once that research is complete and the `methods:` list has been reviewed and corrected.
 
 ### Method sub-files
 
-Every method listed in a cut's `methods:` block is owed its own leaf. The list is not a wish list and
-not decoration: a declared method whose leaf does not exist is work that exists in the tree.
+Every method listed in a cut's `methods:` block is owed its own leaf. The list is not a wish list and not decoration: a declared method whose leaf does not exist is work that exists in the tree.
 
-**Four leaves is the floor, not a target.** Four leaves clears the minimum this system accepts; it does
-not close the cut and it does not mean the method survey is finished. A cut with several culinary
-traditions behind it often supports five, six or eight methods — if the corpus supports six and the cut
-has four leaves, two are owed, and the cut's own improvement list must say so. **Do not stop at four
-because four is the number in this file.** Four is where the minimum ends and the research begins.
+**Four leaves is the floor, not a target.** Four leaves clears the minimum this system accepts; it does not close the cut and it does not mean the method survey is finished. A cut with several culinary traditions behind it often supports five, six or eight methods — if the corpus supports six and the cut has four leaves, two are owed, and the cut's own gap notes must say so. **Do not stop at four because four is the number in this file.** Four is where the minimum ends and the research begins.
 
-Discover and declare confirmed methods honestly, and create or improve their leaves.
-A discovered method is valuable information: register it and write its leaf,
-whatever the current improvement potential says.
-The new system distinguishes finished leaves from created stubs. For measurement,
-a finished leaf has most of the parts making it useful in the GUI and concluded
-recipe research, as defined in `IMPROVEMENT_POTENTIAL_SYSTEM.md`. This does not change the
-collection or analysis gates or invalidate user-approved exceptions.
+Discover and declare confirmed methods honestly, and create or improve their leaves. A discovered method is valuable information: register it and write its leaf. Give every leaf the collection and analysis content it earns under this ToR and `RECIPE_ANALYSIS_TOR.md`; do not add analysis sections before the collection gate is met.
 
 ### Temperature data
 
-Temperature criteria require **research evidence** — the presence of values in
-the `<!-- KCE:CUT` frontmatter block alone does **not** satisfy these criteria.
-Those values can sit in the frontmatter with no research behind them and may be present even
-in a file with zero research content.  Research evidence means: at least one
-method leaf file that contains source recipes with explicit pull temperatures
-(the "Pull at X°C" step in the recipe format), OR the cut profile body
-explicitly discusses specific pull or safe temperatures (not just a passing °C
-mention).
+Temperature criteria require **research evidence** — the presence of values in the `<!-- KCE:CUT` frontmatter block alone does **not** satisfy these criteria. Those values can sit in the frontmatter with no research behind them and may be present even in a file with zero research content. Research evidence means: at least one method leaf file that contains source recipes with explicit pull temperatures (the "Pull at X°C" step in the recipe format), OR the cut profile body explicitly discusses specific pull or safe temperatures (not just a passing °C mention).
 
-Apply the new system's separate reductions for verified culinary preferred
-and safe temperatures, and for each method-specific preferred-temperature
-discussion. Do not present unsourced frontmatter values as verified research.
+Do not present unsourced frontmatter values as verified research.
 
 ### Description uniqueness
 
-Each method leaf must explain what that *specific method* does to this
-*specific cut*. Copying a sibling or parent description instead is unfinished
-method-specific research. Apply only the reductions specified by the new system.
+Each method leaf must explain what that *specific method* does to this *specific cut*. Copying a sibling or parent description instead is unfinished method-specific research.
 
-### Recording the improvement potential
+### Recording the state of a cut
 
-Keep `improvement_potential` in the cut frontmatter and document the improvement
-potential in its `## Improvement potential` section. The recorded improvement potential is the
-number itself: a whole number, written without commentary, arithmetic or
-justification. Preserve previous assessments as historical values, clearly
-marked as the former 0–20 system; do not compare their numbers with the new scale.
+A cut file carries no score or improvement-potential value. Keep the `Research files by cooking method` list, the summary counts and the `## Open gaps` notes in sync with the records in the cut file and its leaves. `## Open gaps` lists known evidence gaps; it is not a target. Do not invent or pad records to close a gap.
 
-The system lives in `IMPROVEMENT_POTENTIAL_SYSTEM.md` and is used at measurement time, after the
-work. Compute the number only from verified content; an unfinished leaf,
-unverified recipe or unsupported temperature must not be represented as
-completed evidence.
+### Documented evidence walls
 
-### Hard-wall exceptions (user-approved)
-
-Approved exceptions remain in force within their approved scope. They let work
-move on to other recipes when evidence walls are hit, instead of repeatedly
-revisiting settled walls. Do not reopen or discard them during reassessment.
-Where their numerical effect under the new system is not defined, document that
-separately; do not invent an adjustment or let it block work on other recipes.
-
-The procedure and 0–20 examples below are retained from the former system as the
-record of the existing exception rules, not as a new-system calculation.
-
-Some cuts are structurally unable to satisfy every criterion. The clearest case is a regional
-identity the rest of the world does not distinguish: Baltic herring is *strömming*, *silakka*,
-*räim*, *salaka* or *śledź bałtycki* around the Baltic (all names verified 2026-10-25), but
-outside that region the fish is filed under generic *sill*/herring and no separate cut identity
-exists to source. For such a cut, a missing Culinary Group point is **unearnable**: no
-amount of additional research can ever clear it, so the cut is permanently parked at the bottom
-of the work queue and repeated passes only churn the same documented gap.
-
-The exception is deliberately narrow. It applies **only** when all of the following hold:
-
-1. **The wall is structural, not a work gap.** The point can never be earned back by
-   research. Three wall classes are recognised; a criterion is eligible only through one of
-   them, and only for the exact rows that class demonstrably blocks:
-
-   - **(a) Identity wall** — the cut identity does not exist in the relevant cuisine (the
-     clearest case: a regional identity the rest of the world does not distinguish). Example:
-     Baltic herring is *strömming*/*silakka*/*räim*/*salaka*/*śledź bałtycki* around the Baltic
-     and is filed under generic *sill*/herring everywhere else, so no separate cut identity
-     exists to source. Missing-Culinary-Group rows are the typical target.
-   - **(b) External-authority wall** — the criterion is defined in terms of a named external
-     authority's guidance (e.g. "USDA safe internal temperature") and that authority does not
-     recognise the cut at all: no row, category or species identity for it anywhere in that
-     authority's publications, in a jurisdiction where the ingredient is not culinarily native.
-     Generic guidance for a broader category ("finfish", "fish") is not the authority's guidance
-     *for this cut*; the criterion as written demands the cut's own value. Temperature rows for
-     ingredients whose own culinary traditions publish only non-numeric doneness cues are the
-     typical target.
-   - **(c) Corpus-saturation wall** — the criterion demands a set-diversity condition over a
-     leaf's sources (e.g. the source-selection gate "no two sources may share the same national
-     or regional tradition") that could be satisfied **only by deleting already-fetched, valid
-     primary sources**, because (i) the ingredient's verified name pool is confined to a small
-     set of traditions, (ii) the duplicates already in the leaf are legitimate primary sources
-     from the ingredient's cultural heartland, and (iii) the gate text is a gate — it is passed
-     or not passed, never "mostly passed", and never reinterpreted to fit the corpus. The target
-     is the same-tradition-duplication rows of leaves whose source sets are already frozen in.
-
-   "We have not found a source yet", "the source is hard to fetch", "this pass is short on time",
-   and "the fish is niche" are **not** walls — they are unfinished research, and the point
-   stays. Criteria controlled by the agent's own work (`cooking_methods_researched`, method
-   leaves and their source **counts**, description duplication, cut profile quality) remain
-   **never** eligible on their own: source counts are always research work. Classes (b) and (c)
-   can reach a temperature or diversity row only with the evidence that class demands — never on
-   the strength of the agent's own unfinished work.
-2. **The wall is demonstrated, not asserted.** The cut file must document the evidence: the
-   names the ingredient carries in each region (looked up in a real source — **never guessed**),
-   and what searches in the relevant cuisines actually showed (e.g. Japanese *nishin* is a
-   different Pacific species; Caribbean herring traditions use the smoked product). A bare
-   "geographic reality" verdict without this evidence remains number inflation (Pattern 3 in
-   `HOW_I_INFLATE_CUT_FILES_AND_WHY.md`) and is **not** an exception.
-3. **The user approves it.** The agent **asks** the user — it may never approve the exception
-   itself. The request states: the cut, the exact criteria and rows sought, the
-   evidence of the wall, and the number with and without the exception. Silence is not approval;
-   a refused request changes nothing.
-
-When (and only when) the user approves, document the exception **in the cut file's
-`## Improvement potential` section**:
-
-- an `**Exception (user-approved {ISO date}):**` line naming the exact criteria it covers
-  (e.g. "Missing Culinary Group A and C only"), with the wall evidence summarized above it;
-- the affected rows rewritten as `— (user-approved exception; wall documented above)`
-  — the rows **stay in the table** and are never silently deleted;
-- the number recomputed with the exception applied, shown alongside the without-exception number
-  (e.g. `**Improvement potential: 8 / 20** (with user-approved exception; 6 / 20 without it)`).
-
-Scope and lifetime:
-
-- The exception is **per cut file and per criterion**. It transfers to no other cut, no other
-  group, and no other criterion, and it is never a blanket waiver of the table.
-- If a credible source that breaks the wall is ever found, the exception is revoked for that
-  criterion, normal assessment resumes, and the cut file note records the revocation.
-- The exception exists so later passes stop re-litigating a settled question — **not** so the
-  file looks better than it is. Do not use it to chase a perfect number (Pattern 6): a low number with a
-  documented, user-approved wall is still an honest measurement.
-- Without an approval in hand, the row stands exactly as written. An agent-written note
-  claiming the wall, with no user approval, has zero effect on the number.
+Some gaps cannot be closed by more research: for example, a regional cut identity that other cuisines do not separate, an authority that does not recognise the cut, or a source-diversity gate that could be met only by deleting valid sources. Document the wall with looked-up names and the searches that showed it. Do not re-litigate a documented wall on every pass; if a new source breaks the wall, record that and resume normal research. Ask the user before treating a wall as settled. "We have not found a source yet", "the source is hard to fetch", "this pass is short on time", and "the fish is niche" are not walls; they are unfinished research.
 
 ### Recurring task
 
-Researching a cut file is a **recurring improvement task**. Whenever a new method
-leaf is added or an existing leaf's tradition coverage is improved, recalculate
-and update the improvement potential under the new system.
-
-**Use high improvement potential values to find files with thin evidence.** Assess the cuts under the new system before
-sorting `improvement_potential` descending. Former 0–20 values are not
-comparable and must not be mixed into that list.
+Researching a cut file is a **recurring improvement task**. Whenever a new method leaf is added or an existing leaf's tradition coverage is improved, update the cut file's summary counts and `## Open gaps` notes. Choose the next cut to work on with `python3 scripts/oldest_cuts.py` (oldest first), not by a score.
 
 ---
 

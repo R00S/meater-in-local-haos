@@ -30,7 +30,6 @@ doneness:
   max_f: 212
   usda_safe: true
   recommended: true
-improvement_potential: 1698
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -53,16 +52,10 @@ Vitkål är det stora, runda huvudet av *Brassica oleracea* som svensk handel s�
 - [Grill](./cabbage-grill.md)
 - [Oven Roast](./cabbage-oven_roast.md)
 - [Sauté](./cabbage-saute.md)
-## Improvement potential
-
-1698
-
-Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 + 16 leaf recipes 384 + 9 leaf groups 272 + 4 leaf descriptions × 2 languages 256 + 5 leaf preferred-temperature languages 160 + cut preferred temperatures 64 + safe temperature 32) = **1698**.
+## Open gaps
 
 ### Improvement priorities
 
 1. Group A is missing from the oven-roast leaf, and the grill leaf has no Group D recipe. Add an Asian or Nordic recipe.
 2. No leaf has a temperature consensus table. The braise leaf's English profile was rewritten from the cut's to the method's.
 3. All four leaves rely on cookbook-inspired records.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

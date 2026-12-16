@@ -48,7 +48,6 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 1759
 cooking_methods_researched: 1
 quality_assessed: 2026-12-14
 rest_time_min: 5
@@ -79,12 +78,7 @@ Hjortbiff är en skiva av filén eller sadeln — inte av låret, som är för g
 
 All three declared methods have a leaf and all three meet the 4–6-source gate.
 
-## Improvement potential
-
-**1759** under the current system (base 3455). The improvement potential counts: the cut-file row (128); three finished
-leaves (3 × 96); the leaf recipe rows and their group bonuses (grill 5 × 32 + B,D = 224; pan sear
-7 × 32 + A,B,D = 320; charcoal grill 4 × 32 + B = 160); cut temperatures (64); safe temperature (32);
-the behaviour rows in English and Swedish (2 × 96); and the three leaf certificate rows (3 × 96).
+## Open gaps
 
 ### Improvement priorities
 
@@ -98,5 +92,3 @@ the behaviour rows in English and Swedish (2 × 96); and the three leaf certific
 4. The cut file's own prose still says venison "should never be cooked to well-done" while its
    frontmatter carries a `medium_well` row at 66 °C. The two do not contradict each other, but the
    prose does not mention the row.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

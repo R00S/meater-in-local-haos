@@ -30,7 +30,6 @@ doneness:
   max_c: 66
   max_f: 150
   usda_safe: true
-improvement_potential: 2630
 cooking_methods_researched: 0 # Surveyed only far enough to add two Swedish pan-fry records this pass: Thai and Cantonese wok sources confirm pan_fry, and ICA publishes grilled and deep-fried shrimp that were not surveyed into leaves. The field stays 0 until that survey is done.
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -50,14 +49,7 @@ Räkor är världens mest ätna skaldjur, och i svensk fiskdisk dominerar den ka
 ## Research files by cooking method
 
 - [Pan Fry](./shrimp-pan_fry.md) — seven records: five book sources whose pull is 60–62 °C, plus a fetched Swedish chilli-garlic-oil recipe (ICA) and a Thai-spiced wok recipe (Köket); both publish a time, not a reading.
-## Improvement potential
-
-**2630** — the base for this category is 3350. The improvement potential falls as the file gains data, so a lower number means less
-is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 96 one finished leaf, 176 records (seven, tiered at the four-record threshold),
-128 culinary groups (A, B, C and D in the single leaf), 64 cut temperatures, 32 safe temperature, 96 leaf
-certificate rows, 0 cut behaviour (the cut profile names no behaviour at more than one temperature).
+## Open gaps
 
 What is open, and where the next pass would gain most:
 

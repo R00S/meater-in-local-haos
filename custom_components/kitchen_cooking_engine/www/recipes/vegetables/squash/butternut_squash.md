@@ -29,7 +29,6 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: 1986
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -51,16 +50,10 @@ Butternutpumpan är den päronformade vinterpumpan med slätt, beige skal och dj
 - [Oven Roast](./butternut_squash-oven_roast.md)
 - [Pressure Cooker](./butternut_squash-pressure_cooker.md)
 - [Steam](./butternut_squash-steam.md)
-## Improvement potential
-
-1986
-
-Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 3 finished leaves 240 [2×96 + 1×48] + 12 leaf recipes 288 + 8 leaf groups 224 + 3 leaf descriptions × 2 languages 192 + 4 leaf preferred-temperature languages 128 + cut preferred temperatures 64 + safe temperature 32) = **1986**.
+## Open gaps
 
 ### Improvement priorities
 
 1. Group D is missing. Add a Nordic butternut recipe to one leaf.
 2. No leaf has a temperature consensus table; the sources judge by tenderness.
 3. The pressure-cooker leaf's English profile was rewritten from the cut's to the method's.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

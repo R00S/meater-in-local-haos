@@ -24,12 +24,12 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 1823
 cooking_methods_researched: 0 # Partial survey 2026-12-15: confirmed and leafed grill, oven_roast, pan_fry. Enum-wide survey not yet complete (braise, air_fryer, smoker, steam, poach, sous_vide still unchecked).
 quality_assessed: 2026-04-27
 rest_time_min: 2
 rest_time_max: 5
 carryover_temp_c: 2
+culinary_groups: []
 -->
 # Pork Sausage — Cut Overview
 
@@ -49,27 +49,18 @@ Fläskkorv är en förädlad produkt av finhackat eller grovmalet fläsk, krydda
 
 | Method | Leaf | Sources | Observed numerical evidence | Measured band | Gate status |
 |---|---|---|---|---|---|
-| Grill | [grill](./pork_sausage-grill.md) | 5 | 155–160 °F (TH); 160 °F/71 °C (ZA); 71–75 °C in DK/AT/DE records; one adapted record | 68–75 °C | ✅ 5 sources, Groups A/B/C |
-| Oven roast | [oven_roast](./pork_sausage-oven_roast.md) | 4 | 72 °C stated (SE ICA); 200–225 °C for 20–45 min in three time-only sources | 72 °C | ⚠️ Groups B/D; Sweden ×2 |
-| Pan fry | [pan_fry](./pork_sausage-pan_fry.md) | 4 | 71–75 °C in DK/AT/DE records; PL time-only 8–12 min | 71–75 °C | ✅ 4 sources, Groups B/D; Groups A/C open |
+| Grill | [grill](./pork_sausage-grill.md) | 3 | 155–160 °F (TH); 160 °F/71 °C (ZA); 72 °C core (DE salsiccia); Chefkoch and Madensverden are source rows, not recipes | 68–72 °C | ⚠️ COLLECTION INCOMPLETE — 3 recipes below 4–6 gate; Groups A/B/C |
+| Oven roast | [oven_roast](./pork_sausage-oven_roast.md) | 6 | 72 °C stated (SE ICA); 160 °F/71 °C stated (DE Quick German Recipes); 180–225 °C for about 35–45 min in four time-only sources | 71–72 °C | ⚠️ Groups B/C/D, no Group A |
+| Pan fry | [pan_fry](./pork_sausage-pan_fry.md) | 3 | No fetched source states an internal temperature; PL 8–12 min and PH no internal temp; ichkoche.at and Chefkoch are source rows, not recipes | 71 °C cut floor (no fetched proof temperature) | ⚠️ COLLECTION INCOMPLETE — 3 recipes below 4–6 gate; Groups A/D; Group C open |
 
 ## Research files by cooking method
 
-- [Grill](./pork_sausage-grill.md) — 5 sources (DK, AT, DE, South African braai, Thai); ✅ Groups A/B/C; one adapted spare-rib record flagged
-- [Oven Roast](./pork_sausage-oven_roast.md) — 4 sources (Sweden ×2, Australia, UK); ⚠️ Groups B/D, Swedish duplication
-- [Pan Fry](./pork_sausage-pan_fry.md) — 4 sources (DK, AT, DE, Poland); ✅ count met, Groups B/D
+- [Grill](./pork_sausage-grill.md) — 3 recipe records (South African braai, Thai, Germany) + Chefkoch and Madensverden source rows; ⚠️ COLLECTION INCOMPLETE (3 recipes); Groups A/B/C; adapted spare-rib record removed
+- [Oven Roast](./pork_sausage-oven_roast.md) — 6 sources (Sweden ×2, Australia, UK, South Africa, Germany); ⚠️ Groups B/C/D, no Group A
+- [Pan Fry](./pork_sausage-pan_fry.md) — 3 recipe records (DK, Poland, Philippines) + ichkoche.at and Chefkoch source rows; ⚠️ COLLECTION INCOMPLETE (3 recipes); Groups A/D; Group C open
 
-## Improvement potential
+## Open gaps
 
-**Improvement potential: 1823** (base 3455, meat). Deducted: 128 cut file; 3 finished leaves × 96 = 288; 13 leaf recipes × 32 = 416; 7 culinary-group placements × 32 = 224; preferred temperatures 64; safe temperature 32; behaviour description EN + SV 192; leaf certificates 3 × 96 = 288. Cut file carries no recipes of its own. Total deducted 1632.
-
-The improvement potential counted: cut file reduction, three finished leaves (grill, oven_roast, pan_fry), their 13 recipe records and 7 group placements (grill A/B/C, oven_roast B/D, pan_fry B/D), cut-level preferred and safe temperatures, cut behaviour rows in English and Swedish, and one 96 certificate for each finished leaf.
-
-### Improvement priorities
-
-1. Complete the enum-wide method survey before setting `cooking_methods_researched: 1`: check braise (sausage casserole/stew), air_fryer, smoker, steam/poach and sous_vide with fetched sources; leaf any confirmed method with 4–6 recipes.
-2. Oven-roast leaf needs one non-Swedish European source and one Group A or C recipe; the Swedish pair currently leaves the distinct row open.
-3. Pan-fry leaf has Groups B and D only — add a Group A (e.g. Chinese or Thai sausage) and a Group C recipe.
-4. Grill leaf now carries Group A (sai ua) and C (boerewors) records; replace the adapted ichkoche spare-rib record with a true grilled pork-sausage recipe when one is fetched, and add one more Group D source.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+Method sweep is still open (`cooking_methods_researched: 0`): grill, oven_roast and pan_fry are confirmed and leafed; braise/simmer, air-fryer, hot-smoking, steaming, poaching and sous-vide are unresearched (no braise leaf exists, and the ICA beer-baked oven record is flagged as close to a braise).
+Group coverage across the three leaves is A, B, C and D with gaps: Group A is missing from oven_roast and Groups B and C from pan_fry (the demoted Austrian and German source rows are not recipes). The only source-stated post-cook rest is sai ua's 5 minutes in the grill leaf (Meatwave); the Online Grill's 2-hour rest is for the raw filling, not the cooked sausage. No regulator source was fetched this stint — the 71 °C (160 °F) floor is carried forward from the cut file.
+Two pan_fry records (ichkoche.at, Chefkoch) and one grill record (Chefkoch) are demoted to source rows because they have no fetchable recipe page, quantities or numbered steps; the Madensverden grill guide is also a source row. The grill leaf holds 3 recipe records (Groups A/B/C) and the pan_fry leaf holds 3 recipe records (Groups A/D), so both carry a restored COLLECTION INCOMPLETE warning; the Polish, Filipino and South African traybake records publish no internal temperature, and the South African boerewors traybake is a Group C oven record but boerewors itself is a mixed beef-and-pork sausage.

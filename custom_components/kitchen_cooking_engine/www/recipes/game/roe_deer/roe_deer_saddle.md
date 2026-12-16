@@ -49,7 +49,6 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 1407
 cooking_methods_researched: 1
 quality_assessed: 2026-12-06
 rest_time_min: 5
@@ -226,9 +225,7 @@ equivalents) and still returns no citable saddle recipe — as before, that is w
 - [Pan Sear](./roe_deer_saddle-pan_sear.md)
 - [Sous Vide](./roe_deer_saddle-sous_vide.md)
 
-## Improvement potential
-
-1407
+## Open gaps
 
 ### Improvement priorities
 
@@ -238,5 +235,3 @@ equivalents) and still returns no citable saddle recipe — as before, that is w
 2. Smoker/BBQ leaf: no roe deer saddle source was found that smokes the cut; the German and
    Swedish sources all grill or roast. Worth another pass in German ("Rehrücken smoken").
 3. Norwegian cut terminology and a Norwegian saddle temperature source still missing.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

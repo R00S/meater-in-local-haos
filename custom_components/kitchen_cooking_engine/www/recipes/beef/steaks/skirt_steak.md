@@ -41,7 +41,6 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 1471
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 3
@@ -65,11 +64,7 @@ Mellangärde — *skirt steak* på engelska — är en tunn muskel som sitter st
 - [Pan Fry](./skirt_steak-pan_fry.md)
 - [Pan Sear](./skirt_steak-pan_sear.md)
 
-## Improvement potential
-
-1471
-
-How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
+## Open gaps
 
 ### Improvement priorities
 
@@ -83,5 +78,3 @@ How the number was reached is written in the branch timeline, `docs/22f5f8cd174e
 
 - The Swedish record's own instruction is about the direction of the cut, not the probe, and it is recorded that way rather than given a borrowed figure.
 - Records 1–5 of every leaf are book citations without a URL.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

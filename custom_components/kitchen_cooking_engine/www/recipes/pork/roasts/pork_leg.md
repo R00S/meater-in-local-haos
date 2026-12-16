@@ -38,7 +38,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 23
 cooking_methods_researched: 1 # Survey 2026-12-06, first pass: oven roast, braise, boil and slow cooker, each with a leaf. Second survey 2026-12-06 settled the rest: charcoal_grill (Austrian, German, Polish, American recipes), pressure_cooker (German, Taiwanese, Polish, British), sous_vide (Swedish, Dutch, Spanish, American), smoker (Swedish, American, Dutch) and air_fryer (Singaporean, Filipino, American, Hong Kong) all registered with leaves. Examined and deliberately not registered: deep-frying this cut (Filipino crispy pata, German fried Eisbein) has no method slug in the tree; pan_fry/pan_sear are not traditions for a hock; and the whole fresh leg (pernil, färsk skinka) is a different cut, still to be created.
 quality_assessed: 2026-12-06
 rest_time_min: 15
@@ -164,9 +163,7 @@ two words interchangeably — and Swedish *fläsklägg* is likewise normally sol
 - [Smoker](./pork_leg-smoker.md)
 - [Sous Vide](./pork_leg-sous_vide.md)
 
-## Improvement potential
-
-23
+## Open gaps
 
 ### Improvement priorities
 
@@ -187,5 +184,3 @@ two words interchangeably — and Swedish *fläsklägg* is likewise normally sol
 6. Culinary Group C remains represented only in the boil leaf (Trinidadian *souse*); it was searched
    for every other method and found absent. Group A now appears in the braise, slow-cooker,
    pressure-cooker and air-fryer leaves.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

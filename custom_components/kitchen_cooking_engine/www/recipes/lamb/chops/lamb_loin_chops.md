@@ -47,7 +47,6 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 2079
 cooking_methods_researched: 1 # 2026-12-15: grill and pan_sear both have gate-meeting leaves (4 records each) on fetched pages; no third method was found for the loin chop.
 quality_assessed: 2026-12-15
 rest_time_min: 3
@@ -73,9 +72,7 @@ Parkotlett är den dubbla lammkotletten: kotlettraden skuren rakt över så att 
 
 Both declared methods have a leaf, both meet the 4–6-source gate and both now cover all four culinary groups. The Indian pan-sear record names best-end or loin chops; the pan pounds thicker chops to even thickness.
 
-## Improvement potential
-
-**2079** under the current system (base 3455). The improvement potential counts: the cut-file row (128); two finished leaves (2 × 96); the leaf recipe rows and their group bonuses (grill 5 × 32 + A,B,C,D = 288; pan sear 5 × 32 + A,B,C,D = 288); cut preferred temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
+## Open gaps
 
 ### Improvement priorities
 
@@ -83,5 +80,3 @@ Both declared methods have a leaf, both meet the 4–6-source gate and both now 
 2. The Indian pan-sear record allows best-end or loin chops; a Group A recipe that uses only loin chops would sharpen the cut match.
 3. No recipe in the cut file itself.
 4. `cooking_methods_researched: 1`: grill and pan sear were confirmed with fetched records; no third method was found for the loin chop.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
