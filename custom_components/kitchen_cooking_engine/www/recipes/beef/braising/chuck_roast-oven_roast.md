@@ -9,138 +9,242 @@ cut_type: Braising
 rest_time_min: 10
 rest_time_max: 30
 carryover_temp_c: 3
+culinary_groups: [B, D]
 -->
 # Chuck Roast × Oven Roast — Recipe Temperature Research
 
 ## Cut profile
 
-The oven pot roast is the chuck roast's home method: brown it, set it in a heavy pot on a bed of onion with broth
-halfway up, cover, and leave it at 275–325 °F for three to five hours. The four records below are American, and
-they disagree about almost everything except the pot and the pot's cover.
-
-The times run from 2¾ hours to five, and the oven from 275 °F to a 450 °F blast followed by 300 °F. Two records
-give an internal temperature — 145 °F, which is a slicing figure, not a pulled-beef one — and the two that aim at
-fall-apart beef never probe at all, testing with a fork instead. That is the real finding in this leaf: the pot
-roast is done when it gives way, and the numbers attached to it in print mostly belong to a different dish.
+Chuck roast comes from the shoulder, the chuck primal around the first five ribs and the neck, where constantly worked muscles carry thick seams of collagen and intermuscular fat. That structure makes the cut tough when cooked quickly but lets it turn tender and saucy during a long, covered cook in the oven. The oven pot roast suits chuck because the closed pot holds steam and gentle heat around the whole piece, so the collagen-rich muscles break down evenly without a hard exterior forming first. The meat steams over a shallow bed of liquid and vegetables while the exposed top browns lightly, and the same pot yields a concentrated sauce; carryover is moderate, and slicing or shredding are both valid endpoints.
 
 ## Styckesprofil
 
-Ugnsgrytsteken är chuck roastens hemmaplan: bryn den, sätt den i en tung gryta på en bädd av lök med buljong
-halvvägs upp, lägg på lock och låt den gå vid 275–325 °F i tre till fem timmar. Underlagen är amerikanska, och de
-är oense om nästan allt utom grytan och locket. Tiderna går från 2¾ timmar till fem, och ugnen från 275 °F till en
-snabb stöt vid 450 °F följd av 300 °F. Två underlag anger innertemperatur — 145 °F, vilket är en skivsiffra och
-inte en siffra för kött som faller sönder — och de två som siktar på fallfärdigt kött mäter aldrig utan provar med
-gaffel. Det är bladets egentliga fynd: grytsteken är klar när den ger efter, och siffrorna som hänger med den i
-tryck hör oftast till en annan rätt.
+Högrev kommer från bogen, revben 1–5 och ned mot halsen, där musklerna arbetar hela tiden och bär tjocka sömmar av kollagen och fett mellan musklerna. Det gör detaljen seg vid snabb tillagning men möjlig att göra mör under en lång tillagning med lock i ugn. Ugnsgrytsteken passar högrev just för att den slutna grytan håller ånga och jämn värme runt hela stycket, så att bindväven bryts ned jämnt utan att ytan blir hård först. Köttet ångas över en grund bädd av vätska och grönsaker medan den fria ytan bryn snällt, och skyn i grytan blir en koncentrerad sås; eftervärmningen är måttlig, och skivning eller strimling är båda giltiga slutpunkter.
 
 ## Source recipes
 
 ### 1. Simple Pot Roast (America's Test Kitchen)
-**Inspired by**: America's Test Kitchen, "Simple Pot Roast"; https://www.americastestkitchen.com/recipes/154-simple-pot-roast (fetched 2026-12-12; published 4 April 2013).
+**Inspired by**: America's Test Kitchen, "Simple Pot Roast"; https://www.americastestkitchen.com/recipes/154-simple-pot-roast (fetched 2026-12-16; published 4 April 2013).
 **Tradition**: American test kitchen — **Culinary Group B** (American).
 **Serves**: 6–8 · **Prep**: 20 min · **Cook**: 4½–5 h
 
 **Temperature guidance** (as the source states it):
-- "Adjust oven rack to middle position and heat oven to 300 degrees"
-- "Remember to add only enough water to come halfway up the sides of these thinner roasts, and begin checking
-  for doneness after 2 hours"
-- No internal temperature is stated
+- "heat oven to 300 degrees"; "begin checking for doneness after 2 hours"
+- "until fully tender and meat fork or sharp knife easily slips in and out of meat, 3 1/2 to 4 hours"
+- The recipe card states no internal temperature; an accompanying note says the test kitchen braised to an internal temperature of 210 °F and held it for one hour.
 
 **Ingredients**
-- 1.6 kg boneless chuck-eye roast; onion, carrot, celery, garlic; chicken and beef broth; thyme, red wine
+- 1 chuck-eye roast (about 3½ lb / 1.6 kg), boneless
+- Salt and ground black pepper (source gives no quantity)
+- 2 tbsp vegetable oil
+- 1 medium onion, chopped medium
+- 1 small carrot, chopped medium
+- 1 small rib celery, chopped medium
+- 2 medium cloves garlic, minced
+- 2 tsp granulated sugar
+- 1 cup (240 ml) low-sodium chicken broth
+- 1 cup (240 ml) low-sodium beef broth
+- 1 sprig fresh thyme
+- 1½ cups (360 ml) water, as needed to come halfway up the roast
+- ¼ cup (60 ml) dry red wine
 
 **Method**
-1. 300 °F, pat dry, salt and pepper.
-2. Brown 8–10 minutes in a Dutch oven, then build the base.
-3. Cover and cook 4½–5 hours; check with a fork from 2 hours.
-
-**What the source adds**: it is the only record that starts checking at a named hour, and the only test-kitchen method in the leaf.
+1. Adjust oven rack to middle position and heat oven to 300 °F. Pat roast dry; sprinkle generously with salt and pepper.
+2. Heat oil in a large heavy-bottomed Dutch oven over medium-high heat until shimmering. Brown roast on all sides, 8–10 minutes; transfer to a plate.
+3. Cook onion, carrot and celery in the pot over medium heat until beginning to brown, 6–8 minutes. Add garlic and sugar; cook 30 seconds. Add broths and thyme, scraping up browned bits. Return roast and juices; add enough water to come halfway up the sides.
+4. Bring liquid to a simmer, cover with foil and a tight lid, and transfer to the oven. Turn the roast every 30 minutes until fork-tender, 3½–4 hours.
+5. Insert a probe into the centre of the thickest part of the roast, away from fat and bone, to check doneness; the recipe judges by fork-tenderness and states no probe temperature.
+6. **Pull temperature: not stated by source.** Remove when a meat fork or sharp knife slips in and out easily, after 3½–4 hours.
+7. Rest tented with foil. Skim fat, discard thyme, boil liquid down to about 1½ cups, add wine and reduce again; season the sauce. Slice against the grain or pull into large pieces. Final serving temperature: **not stated by source**.
 
 ---
 
 ### 2. Perfect Pot Roast (Ree Drummond, Food Network)
-**Inspired by**: Ree Drummond, Food Network, "Perfect Pot Roast"; https://www.foodnetwork.com/recipes/ree-drummond/perfect-pot-roast-recipe-2118771 (fetched 2026-12-12; published 10 June 2015).
+**Inspired by**: Ree Drummond, Food Network, "Perfect Pot Roast"; https://www.foodnetwork.com/recipes/ree-drummond/perfect-pot-roast-recipe-2118771 (fetched 2026-12-16; published 10 June 2015).
 **Tradition**: American home cooking — **Culinary Group B** (American).
-**Serves**: 6–8 · **Prep**: 15 min · **Cook**: 3–4 h
+**Serves**: 6 · **Prep**: 15 min · **Cook**: 3–4 h
 
 **Temperature guidance** (as the source states it):
-- "In an oven preheated to 275 degrees F, cook a 3-pound pot roast for 3 hours, or 4 hours for a 4- to 5-pound
-  roast"
-- "You'll know the pot roast is done when it's fall-apart tender"
-- No internal temperature is stated
+- "Preheat the oven to 275 degrees F"
+- "roast for 3 hours for a 3-pound roast. For a 4 to 5-pound roast, plan on 4 hours"
+- "The roast is ready when it's fall-apart tender." No internal temperature is stated.
 
 **Ingredients**
-- 1.4–2.3 kg chuck roast; onion, carrots; red wine, beef broth; rosemary, thyme
+- Salt and freshly ground black pepper (source gives no quantity)
+- One 3- to 5-pound (1.4–2.3 kg) chuck roast
+- 2–3 tbsp olive oil
+- 2 whole onions, peeled and halved
+- 6–8 whole carrots, unpeeled, cut into 2-inch pieces
+- 1 cup (240 ml) red wine, optional
+- 3 cups (720 ml) beef broth, enough to cover halfway
+- 2–3 sprigs fresh rosemary
+- 2–3 sprigs fresh thyme
 
 **Method**
-1. 275 °F, season and sear in oil.
-2. Onion, carrots, wine and broth around the meat, cover.
-3. 3 hours for 1.4 kg, 4 hours for up to 2.3 kg.
-
-**What the source adds**: it is the lowest oven in the leaf and the only record that scales the time to weight in print.
+1. Preheat the oven to 275 °F. Generously salt and pepper the chuck roast.
+2. Heat olive oil in a large pot or Dutch oven over medium-high heat. Brown the halved onions on both sides; remove to a plate.
+3. Toss the carrots in the hot pot until slightly browned, about 1 minute; reserve with the onions.
+4. Sear the meat in the hot pot on all sides until nicely browned; remove to a plate.
+5. Deglaze with about 1 cup red wine or beef broth, scraping the bottom with a whisk. Return the roast, add enough broth to cover halfway, and add the onions, carrots and herbs.
+6. Cover and roast 3 hours for a 3-pound roast, or 4 hours for a 4- to 5-pound roast, until fall-apart tender.
+7. Insert a probe into the centre of the thickest part of the roast, away from fat and bone, if checking doneness; the source judges by texture and states no probe temperature.
+8. **Pull temperature: not stated by source.** The roast is ready when it is fall-apart tender.
+9. Rest before slicing or shredding. Final serving temperature: **not stated by source**.
 
 ---
 
 ### 3. Beef Pot Roast (Allrecipes)
-**Inspired by**: Allrecipes, "Beef Pot Roast"; https://www.allrecipes.com/recipe/14621/beef-pot-roast (fetched 2026-12-12; published 30 September 1999).
+**Inspired by**: Allrecipes, "Beef Pot Roast"; https://www.allrecipes.com/recipe/14621/beef-pot-roast (fetched 2026-12-16; published 30 September 1999).
 **Tradition**: American home cooking — **Culinary Group B** (American).
-**Serves**: 8 · **Prep**: 15 min · **Cook**: 2 h
+**Serves**: 8 · **Prep**: 20 min · **Cook**: 2 h
 
 **Temperature guidance** (as the source states it):
-- "cook 30 minutes. Reduce heat to 300 degrees F (150 degrees C); continue cooking until tender, about 1 ½ hours"
-- "An instant-read thermometer inserted into the thickest part of the roast should read 145 degrees F (65 degrees C)"
-- Rest 10–15 minutes
+- "Preheat the oven to 325 degrees F (165 degrees C)"; "cook 30 minutes. Reduce heat to 300 degrees F (150 degrees C); continue cooking until tender, about 1 ½ hours"
+- "An instant-read thermometer inserted into the thickest part of the roast should read 145 degrees F (65 degrees C)."
+- Rest 10–15 minutes.
 
 **Ingredients**
-- Chuck roast; garlic, onion; cream of mushroom soup, water, herbs
+- 2 tsp olive oil
+- 4 lb (1.8 kg) boneless chuck roast
+- 1 onion, chopped
+- 2 cloves garlic, minced
+- 2 bay leaves
+- 1 tsp salt
+- ½ tsp freshly ground black pepper
 
 **Method**
-1. Very hot oven for 30 minutes, then 300 °F for about 1½ hours.
-2. Probe to 145 °F in the thickest part.
-3. Rest, slice, gravy from the pot.
-
-**What the source adds**: it is the only record with a probe figure, and the figure is a slicing one — this is a pot roast cooked to medium, not to shreds.
+1. Preheat the oven to 325 °F (165 °C).
+2. Heat a Dutch oven over medium-high heat and add the oil. Sear the meat undisturbed until brown, about 4 minutes; turn and sear 3–4 minutes more. Remove to a plate.
+3. Add onion, garlic and one bay leaf to the pot; sprinkle with salt and pepper. Return the meat and juices; put the second bay leaf on top and cover.
+4. Transfer to the oven and cook 30 minutes. Reduce the heat to 300 °F (150 °C) and continue until tender, about 1½ hours. Insert an instant-read thermometer into the thickest part of the roast; it should read 145 °F (65 °C as printed).
+5. **Pull at 63 °C** (145 °F). This is a slicing figure, not a pulled-beef temperature.
+6. Transfer the roast to a platter and rest 10–15 minutes. Slice and top with the gravy from the pot. Final serving temperature: **63 °C / 145 °F** (sliced pot roast).
 
 ---
 
 ### 4. Mississippi Pot Roast (Serious Eats)
-**Inspired by**: Serious Eats, "Mississippi Pot Roast Recipe"; https://www.seriouseats.com/mississippi-pot-roast-recipe-8774586 (fetched 2026-12-12; published 14 January 2025).
+**Inspired by**: Serious Eats, "Mississippi Pot Roast Recipe"; https://www.seriouseats.com/mississippi-pot-roast-recipe-8774586 (fetched 2026-12-16; published 14 January 2025).
 **Tradition**: American home cooking — **Culinary Group B** (American).
 **Serves**: 6 · **Prep**: 20 min · **Cook**: 2 h 45–3 h
 
 **Temperature guidance** (as the source states it):
 - "braise in oven until roast is fork-tender, 2 hours 45 minutes to 3 hours"
 - "Cover, leaving the lid slightly cracked open (about 1/2-inch)"
-- No oven figure and no internal temperature are stated
+- No oven temperature and no internal temperature are stated.
 
 **Ingredients**
-- Chuck roast, cut into steaks; gelatin, garlic, dill; pepperoncini, butter, ranch and au jus packets
+- 1 (3 lb / 1.36 kg) boneless chuck roast, excess fat trimmed
+- 1 tsp Diamond Crystal kosher salt (use half as much table salt)
+- 1 tsp ground black pepper
+- 2 tbsp (30 ml) canola oil
+- 4 cups (946 ml) unsalted chicken stock
+- 2 packets (¼ oz each; 16 g total) unflavored gelatin
+- 5 medium cloves garlic (25 g), smashed and peeled
+- 1 small bunch fresh dill (14 g), 1 tbsp chopped for garnish
+- 6 medium jarred pepperoncini peppers (3½ oz / 100 g), rinsed, plus 1 tbsp (15 ml) liquid from the jar
+- ½ cup (120 ml) whole buttermilk
 
 **Method**
-1. Sear the steaks, return to the Dutch oven with gelatin and aromatics.
-2. Lid cracked, braise 2¾–3 hours until fork-tender.
-3. Shred with two forks.
-
-**What the source adds**: it is the shortest cook in the leaf and the only one that cracks the lid, and the only one that shreds rather than slices.
+1. Cut the chuck roast into steaks and season all over with salt and pepper. Heat the oil in a large Dutch oven over medium-high heat and sear the steaks in batches until deeply browned on both sides, 5–8 minutes per side. Transfer to a rimmed baking sheet; pour off the drippings.
+2. While the roast browns, pour the stock into a large bowl and sprinkle over the gelatin. Let stand until fully hydrated, about 10 minutes.
+3. Add the gelatin mixture, garlic and dill to the Dutch oven. Return the steaks and any juices, top with the pepperoncini, and bring to a simmer. Cover with the lid cracked open about ½ inch and braise in the oven until fork-tender, 2 hours 45 minutes to 3 hours.
+4. Insert a probe into the centre of the thickest steak, away from fat, if checking doneness; the source judges by fork-tenderness and states no internal temperature.
+5. **Pull temperature: not stated by source.** Transfer the fork-tender roast to a work surface and shred with two forks, discarding large pieces of fat.
+6. Simmer the braising liquid over medium heat until slightly reduced, about 6 minutes; remove from heat and stir in pepperoncini liquid. Whisk buttermilk with ½ cup hot braising liquid, then whisk into the pot. Return the shredded beef to the sauce and garnish with chopped dill. Final serving temperature: **not stated by source**.
 
 ---
 
-## Temperature discussion
+### 5. Helstekt högrev (Köket.se)
+**Inspired by**: Köket.se, "Helstekt högrev"; https://www.koket.se/helstekt-hogrev (fetched 2026-12-16; no publication date shown).
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
+**Serves**: 8 · **Prep**: not stated · **Cook**: 4–5 h · **Rest**: 30 min
 
-Four records and one real question: is this a slicing dish or a shredding one?
+**Temperature guidance** (as the source states it):
+- "Värm ugnen till 125 grader."
+- "stek i ugn tills termometern visar 64-67 grader. Det tar 4-5 timmar."
+- "Låt köttet vila en halvtimme. Skiva det sedan tunt."
 
-| Source | Oven | Time | Stated internal temperature |
-|---|---|---|---|
-| America's Test Kitchen | 300 °F | 4½–5 h | none — fork from 2 h |
-| Ree Drummond | 275 °F | 3 h (1.4 kg) / 4 h (2.3 kg) | none — fall-apart tender |
-| Allrecipes | very hot, then 300 °F | ~2 h | 145 °F |
-| Serious Eats | not stated | 2¾–3 h | none — fork-tender |
+**Ingredients**
+- 1.6–2 kg högrev (boneless chuck roast)
+- Salt and black pepper (source gives no quantity)
+- **Gratäng**: 1 kg potatoes, sliced; salt and black pepper; about 60 g grated parmesan; 3 dl (300 ml) cream
 
-**Consensus**: **275–300 °F, covered, 2¾ to 5 hours, and a fork as the test.** Where a probe is used the figure is
-145 °F, and that is a slicing roast; the fall-apart version that most of these pages describe runs far past it.
-The leaf keeps both and says which is which.
+**Method**
+1. Heat the oven to 125 °C.
+2. Season the meat, insert a thermometer into the thickest part of the roast, and place it in an oven dish. Put the dish just below the middle rack and roast until the thermometer reads 64–67 °C, about 4–5 hours.
+3. **Pull at 64–67 °C** (147–153 °F). The source's thermometer figure is the doneness target for a medium, thinly sliced stek.
+4. Let the meat rest for 30 minutes, then slice it thinly. Final serving temperature: **64–67 °C / 147–153 °F** (medium, thinly sliced).
+5. For the gratin, layer the potatoes, parmesan and a little salt in an oven dish, pour over the cream, and bake at 225 °C for about 50 minutes, until the surface has colour and the potatoes are soft.
 
-**Group spread**: all four are Group B (American). No Group A, C or D oven pot roast of chuck was fetched.
+---
+
+### 6. Rinderbraten im Backofen – klassisch (Emmi kocht einfach)
+**Inspired by**: Emmi, "Rinderbraten im Backofen – klassisch"; https://emmikochteinfach.de/rinderbraten (fetched 2026-12-16; published 5 December 2023).
+**Tradition**: German home cooking — **Culinary Group B** (German).
+**Serves**: 6 · **Prep**: 30 min · **Cook**: 1–1½ h · **Rest**: in foil (duration not stated)
+
+**Temperature guidance** (as the source states it):
+- "Den Backofen heizt Du rechtzeitig auf 160 °C Ober-/Unterhitze vor (Umluft 140 °C)"
+- "Mit Deckel zugedeckt ungefähr 1 bis 1,5 Stunden auf der mittleren Schiene in den Backofen"
+- "Die empfohlene Kerntemperatur liegt zwischen 65°C (leicht rosa) und 75°C (durch). ... Der Braten gart nämlich während er ruht meiner Erfahrung nach mindestens 5-8 °C nach."
+
+**Ingredients**
+- 1.5 kg Rinderschmorbraten (beef shoulder or leg roast)
+- 800 ml beef stock
+- 400 ml dry red wine (or 100% grape juice)
+- 200 g shallots
+- 200 g carrots
+- 200 g celeriac
+- 200 g leek
+- 2 bay leaves
+- 2 tbsp cornstarch
+- 1 tbsp tomato paste
+- 1 tbsp sugar
+- 1 tbsp clarified butter
+- Salt, black pepper, medium-hot mustard and fresh parsley (source gives no quantity)
+
+**Method**
+1. Preheat the oven to 160 °C top/bottom heat (140 °C fan). Trim skin and sinews from the roast if needed, pat dry and salt on all sides.
+2. Peel and halve the shallots, peel and slice the carrots, peel and cube the celeriac, and wash and cut the leek into strips.
+3. Heat the clarified butter in a large roasting pan and sear the roast on all sides over high heat, 3–4 minutes. Remove and pepper on all sides.
+4. Add the vegetables, tomato paste and sugar to the pan and roast about 5 minutes. Deglaze with the red wine and reduce strongly.
+5. Add the beef stock and bay leaves, put the roast back in, cover with a lid and braise on the middle rack 1–1.5 hours, turning once.
+6. Insert a roasting thermometer into the centre of the thickest part of the roast, away from fat and bone, and check the core temperature; the source recommends 65–75 °C.
+7. **Pull at 65–75 °C** (149–167 °F). The source notes the roast rises 5–8 °C while resting, so remove it before it reaches the higher target if you want the top end of the range.
+8. Wrap the roast in foil and let it rest. Strain the braising liquid, thicken with cornstarch mixed with water, season with salt, pepper and mustard, and slice the roast. Final serving temperature: **65–75 °C / 149–167 °F** (leicht rosa bis durch).
+
+---
+
+## Temperature consensus
+
+| Tradition | Preferred doneness name | Final serving temp |
+|-----------|------------------------|--------------------|
+| American home cooking (Allrecipes) | Sliced pot roast, 145 °F | 63 °C / 145 °F |
+| Swedish (Köket.se *helstekt högrev*) | Medium, thin-sliced | 64–67 °C / 147–153 °F |
+| German (Emmi *Rinderbraten*) | Leicht rosa bis durch | 65–75 °C / 149–167 °F |
+
+The leaf holds six sources: three numeric and three non-numeric. The numeric range is **63–75 °C (145–167 °F)**, entirely below the cut's single `pulled` band of 88–96 °C. These three sources are slicing roasts cooked to medium or well done, not pulled beef; the Swedish and German records pull as soon as the probe reaches the slicing target, and the American record rests at 145 °F. The fall-apart finish described by the three non-numeric sources belongs to the cut's `pulled` option, but it has no numeric probe figure in this leaf. The divergence is the finding: oven roasting is used for two distinct dishes, a sliceable roast and a shreddable pot roast, and the leaf keeps both rather than averaging them. `recommended_doneness: pulled` at cut level comes from the fall-apart records and the braise leaf; this leaf records that no numeric oven source supports that band.
+
+### Non-numeric comparators
+
+- **America's Test Kitchen** — "until fully tender and meat fork or sharp knife easily slips in and out of meat, 3 1/2 to 4 hours"; internal temperature not stated in the recipe steps.
+- **Ree Drummond, Food Network** — "The roast is ready when it's fall-apart tender"; internal temperature not stated by source.
+- **Serious Eats** — "braise in oven until roast is fork-tender, 2 hours 45 minutes to 3 hours"; internal temperature not stated by source.
+
+## What makes this method special
+
+Oven pot roasting wraps the chuck in a closed vessel with a shallow pool of liquid, so the meat cooks in its own steam while the liquid stays just below a simmer. That gentle, humid heat breaks down collagen into gelatin over hours without the dry exterior that an open oven would set first. The initial sear builds a Maillard crust whose browned flavours dissolve into the braising liquid, and the dissolved gelatin gives the same liquid body as a stock reduction. Because the pot holds the steam, the roast self-bastes and stays moist even after its interior passes the slicing range; the trade-off is that the surface never develops a crisp bark, so flavour depth comes from the sear and the sauce rather than from the crust.
+
+## Summary
+
+Oven roasting turns chuck into either a sliceable Sunday roast or a fork-tender pot roast, depending on how long it stays in the covered pot. The closed vessel holds steam around the collagen-rich shoulder, so the meat softens evenly and the braising liquid becomes a ready-made sauce. It is a strong match for this cut because the same pot handles both the slicing and the shredding finish, and the cook gives up a crisp crust in exchange for moist, tender beef.
+
+## Collection status and search log
+
+- **Records**: 6 total (4 existing American records completed; 2 new). **Numeric sources**: 3 (Allrecipes, Köket.se, Emmi). **Non-numeric sources**: 3 (America's Test Kitchen, Ree Drummond, Serious Eats).
+- **Searches (2026-12-16)**: Swedish `högrev ugn`, `helstekt högrev`, `ugnsgryta högrev`; German `Rinderschulter Braten Ofen Kerntemperatur`, `Rinderbraten Backofen`. Accepted Köket.se "Helstekt högrev" (Swedish, Group D) and Emmi "Rinderbraten im Backofen – klassisch" (German, Group B). Rejected Paleosverige (unnamed author), Recepten.se temperature guide (no recipe) and Grillfuerst Rinderbraten (German numeric recipe, skipped because Emmi already covers the German tradition and the leaf reached six records).
+- **Negative search**: no accessible Group A or Group C oven-roasted whole-chuck recipe with quantities, numbered steps and a temperature was found in this session; the Group C gap remains open.
+- **Verification limits**: Serious Eats blocks direct fetch (403/Datadome), so its record was completed from indexed excerpts; those excerpts list gelatin, garlic, dill, pepperoncini and buttermilk, not the ranch and au jus packets in the earlier condensed line. Allrecipes now lists seven ingredients (oil, chuck roast, onion, garlic, bay leaves, salt, pepper), not the cream of mushroom soup, water and herbs in the earlier line. Both contradictions are recorded for the Reviewer. America's Test Kitchen's note mentions 210 °F, but its recipe steps state no temperature and are treated as non-numeric.
 
 ## Tree position
 
@@ -152,3 +256,5 @@ The leaf keeps both and says which is which.
 | Method slug | `oven_roast` |
 | File | `chuck_roast-oven_roast.md` |
 | Full path | `www/recipes/beef/braising/chuck_roast-oven_roast.md` |
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-16T19:20:00Z. All mandatory sections present in order; six records with full ingredients, numbered steps, probe placement, pull and final serving lines; three numeric sources and three non-numeric comparators; Temperature consensus, What makes this method special and Summary complete; search log records contradictions and verification limits.

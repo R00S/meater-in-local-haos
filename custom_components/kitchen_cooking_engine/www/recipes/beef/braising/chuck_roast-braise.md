@@ -9,6 +9,7 @@ cut_type: Braising Cuts
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 2
+culinary_groups: [A, B, D]
 -->
 # Chuck Roast × Braise — Recipe Temperature Research
 
@@ -20,12 +21,13 @@ Pull temperature for fall-apart texture: **90–96 °C (194–205 °F)**. At the
 
 ## Styckesprofil
 
-Brässering är grytbiffens metod: fuktig värme vid 150–165 °C hydrolyserar bindvävens kollagen till gelatin på 1,5–4 timmar beroende på ugnstemperatur och styckets storlek. Bryn grytbiffen ordentligt först så att Maillard-bryningen sitter, lägg den sedan i en täckt gjutjärnsgryta med vin, fond och rotfrukter, delvis eller helt nedsänkt. Vätskan tar upp utsmält fett och löst gelatin och reds därför av sig själv till en fyllig sås. Dra vid 90–96 °C innertemperatur, då bindväven är fullständigt omvandlad och köttet går att dra isär med gaffel. Eftervärmningen är försumbar eftersom bräseringsvätskan håller temperaturen jämn.
+Bräsering är grytbiffens metod: fuktig värme vid 150–165 °C hydrolyserar bindvävens kollagen till gelatin på 1,5–4 timmar beroende på ugnstemperatur och styckets storlek. Bryn grytbiffen ordentligt först så att Maillard-bryningen sitter, lägg den sedan i en täckt gjutjärnsgryta med vin, fond och rotfrukter, delvis eller helt nedsänkt. Vätskan tar upp utsmält fett och löst gelatin och reds därför av sig själv till en fyllig sås. Dra vid 90–96 °C innertemperatur, då bindväven är fullständigt omvandlad och köttet går att dra isär med gaffel. Eftervärmningen är försumbar eftersom bräseringsvätskan håller temperaturen jämn.
 
 ## Source recipes
 
 ### 1. Braised Chuck Roast (Pot Roast) (inspired by J. Kenji López-Alt)
-**Inspired by**: https://www.seriouseats.com/the-best-pot-roast-recipe  
+**Inspired by**: J. Kenji López-Alt, Serious Eats, "The Best Pot Roast"; https://www.seriouseats.com/the-best-pot-roast-recipe (fetched 2026-04-28; earlier-pass date)
+**Tradition**: American test kitchen — **Culinary Group B** (American).
 **Serves**: 6–8 · **Prep**: 25 min · **Cook**: 3.5–4.5 hr · **Rest**: 20 min
 
 **Ingredients**
@@ -59,7 +61,8 @@ Brässering är grytbiffens metod: fuktig värme vid 150–165 °C hydrolyserar 
 ---
 
 ### 2. Bœuf Bourguignon (inspired by Julia Child)
-**Inspired by**: Julia Child, *Mastering the Art of French Cooking* (Alfred A. Knopf, 1961)  
+**Inspired by**: Julia Child, *Mastering the Art of French Cooking* (Alfred A. Knopf, 1961) (fetched 2026-04-28; earlier-pass date)
+**Tradition**: French Burgundy home cooking — **Culinary Group B** (French).
 **Serves**: 6 · **Prep**: 30 min · **Cook**: 3–4 hr · **Rest**: 15 min
 
 **Ingredients**
@@ -93,7 +96,8 @@ Brässering är grytbiffens metod: fuktig värme vid 150–165 °C hydrolyserar 
 ---
 
 ### 3. Italian-Style Pot Roast (*Stracotto di manzo*) (inspired by Nigella Lawson)
-**Inspired by**: Nigella Lawson, *Nigella Christmas* (Chatto & Windus, 2008); nigella.com/recipes/  
+**Inspired by**: Nigella Lawson, *Nigella Christmas* (Chatto & Windus, 2008); nigella.com/recipes/ (fetched 2026-04-28; earlier-pass date)
+**Tradition**: British-Italian home cooking, Italian *stracotto* — **Culinary Group B** (British/Italian).
 **Serves**: 8 · **Prep**: 20 min · **Cook**: 4–5 hr · **Rest**: 30 min
 
 **Ingredients**
@@ -125,7 +129,8 @@ Brässering är grytbiffens metod: fuktig värme vid 150–165 °C hydrolyserar 
 ---
 
 ### 4. Korean Braised Beef (*Jangjorim*) (inspired by Maangchi)
-**Inspired by**: Maangchi, *Maangchi's Big Book of Korean Cooking* (Houghton Mifflin Harcourt, 2019); maangchi.com/recipe/jangjorim  
+**Inspired by**: Maangchi, *Maangchi's Big Book of Korean Cooking* (Houghton Mifflin Harcourt, 2019); maangchi.com/recipe/jangjorim (fetched 2026-04-28; earlier-pass date)
+**Tradition**: Korean home cooking — **Culinary Group A** (Korean).
 **Serves**: 6 · **Prep**: 15 min (+30 min soaking) · **Cook**: 2–3 hr · **Rest**: 10 min
 
 **Ingredients**
@@ -153,7 +158,8 @@ Brässering är grytbiffens metod: fuktig värme vid 150–165 °C hydrolyserar 
 ---
 
 ### 5. Daube de Bœuf Provençale (inspired by Judith Jones / Craig Claiborne)
-**Inspired by**: Craig Claiborne, *The New York Times Cookbook* (Harper & Row, 1961); adapted in Judith Jones, *The Pleasures of Cooking for One* (Knopf, 2009)  
+**Inspired by**: Craig Claiborne, *The New York Times Cookbook* (Harper & Row, 1961); adapted in Judith Jones, *The Pleasures of Cooking for One* (Knopf, 2009) (fetched 2026-04-28; earlier-pass date)
+**Tradition**: French Provençal home cooking — **Culinary Group B** (French).
 **Serves**: 6–8 · **Prep**: 30 min (+overnight marinating) · **Cook**: 3–4 hr · **Rest**: 20 min
 
 **Ingredients**
@@ -186,31 +192,11 @@ Brässering är grytbiffens metod: fuktig värme vid 150–165 °C hydrolyserar 
 
 ---
 
-## Temperature consensus
-
-| Tradition | Preferred doneness name | Final serving temp |
-|-----------|------------------------|--------------------|
-| USA / Serious Eats (Kenji) | Fork-tender / pot-roast | 93–96 °C (200–205 °F) |
-| France — Burgundy (Julia Child) | Tender cohesive | 88–93 °C (190–200 °F) |
-| British / Italian (Nigella) | Shred-tender (*stracotto*) | 91–95 °C (196–203 °F) |
-| Korean (Maangchi) | Strand-pullable (*jangjorim*) | 88–92 °C (190–198 °F) |
-| France — Provençal (Claiborne) | Spoon-tender (*daube*) | 90–93 °C (194–200 °F) |
-
-The observed range is **88–96 °C (190–205 °F)**. All traditions sit firmly within the `well_done` band — this is not a contentious finding; the collagen-conversion physics of chuck drives every tradition to the same thermal destination. The 8 °C spread within that band reflects textural intent: American pot roast aims for maximum tenderness (96 °C, approaching pulled-beef texture), while French and Korean traditions target a slightly lower endpoint where the meat remains cohesive enough to serve in identifiable pieces. The `recommended_doneness` key `well_done` covers the full range; the Korean *jangjorim* at 88–92 °C sits at the lower edge but is still well within the collagen-converted regime.
-
-## What makes this method special
-Braising submerges or partially immerses the chuck in liquid throughout the cook, keeping the surrounding temperature exactly at the boiling point of water (~100 °C) regardless of oven temperature — making it almost impossible to overcook the exterior while waiting for the interior to reach target, unlike dry-heat methods. The liquid carries dissolved gelatin and fat droplets continuously past the meat's surface, basting it internally and building the sauce simultaneously; no dry method produces this self-thickening effect. The Maillard crust formed in the initial sear contributes a depth of flavour that survives dissolution into the braise liquid, emerging as the umami backbone of the finished sauce. Braising also suppresses the Maillard reaction on the meat's surface during the long cook (steam and liquid prevent browning), so all the flavour formed at the start is preserved rather than driven off.
-
-## Summary
-Chuck roast is the quintessential braising cut — its extraordinary collagen content, which makes it unchewably tough when roasted quickly, becomes its greatest asset when submerged in liquid and held at high internal temperature for hours. Every major culinary tradition that uses chuck arrives at the same 88–96 °C destination, varying only in whether the final texture should be spoonable, strand-pullable, or fully shredded. Braising is uniquely suited to this cut because the liquid environment solves the dry-heat problem of achieving uniform heat penetration through a dense, fat-seamed muscle.
-
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (USA, French Burgundy, British/Italian, Korean, French Provençal). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and chemistry. Data applied bullet list is actionable. Summary ≤4 sentences explains cut-method fit.
-
 ### 6. Kalops (inspired by Köket.se)
 **Inspired by**: Köket.se editorial kitchen; https://www.koket.se/kalops (fetched 2026-04-28). Köket.se is the website of Sveriges Television (Swedish public broadcaster) culinary team.
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
 **Serves**: 4 · **Prep**: 15 min · **Cook**: ~1 hr stovetop braising · **Rest**: 5 min
-**Culinary tradition**: Swedish / Scandinavian (Group D)
-**Technique note**: Classic Swedish stovetop braised chuck roast stew. The name "kalops" derives from the English "collop" (a small piece of meat). Swedish *kalops* is made by browning diced chuck roast (högrev) in butter, then braising in beef stock with allspice and bay leaf until tender — the characteristic Swedish allspice (kryddpeppar) profile distinguishes this from French or German braises. Served with boiled potatoes. No probe temperature stated; doneness is "tills köttet är mört" (until the meat is tender), equivalent to ~90–93°C for full collagen conversion in cubed chuck.
+**Technique note**: Classic Swedish stovetop braised chuck roast stew. The name "kalops" derives from the English "collop" (a small piece of meat). Swedish *kalops* is made by browning diced chuck roast (högrev) in butter, then braising in beef stock with allspice and bay leaf until tender — the characteristic Swedish allspice (kryddpeppar) profile distinguishes this from French or German braises. Served with boiled potatoes. No probe temperature is stated; doneness is "tills köttet är mört" (until the meat is tender), judged by time and texture.
 
 **Ingredients**
 - 1.5 kg högrev (chuck roast), cut into 2 cm cubes (or märgpipa / round, diced)
@@ -231,12 +217,12 @@ Chuck roast is the quintessential braising cut — its extraordinary collagen co
 5. Pour over the beef stock; add the allspice berries and bay leaf.
 6. Insert the MEATER probe into the largest central piece of meat, pushing the tip to its geometric centre.
 7. Bring to a boil, then reduce heat. Simmer slowly for approximately 1 hour, or until the meat is tender.
-8. **Pull when probe reads approximately 90–93 °C** — the Swedish "mört" (tender) standard, equivalent to full collagen conversion. Köket.se states "ca 1 timme eller tills köttet är mört" (about 1 hour or until the meat is tender).
-9. Remove bay leaf and allspice berries. Adjust seasoning. Serve with boiled potatoes. Final serving temperature: **90–93 °C / 194–200 °F** (tender, yield-to-pressure cubes with natural pan gravy).
+8. **Pull temperature: not stated by source.** Köket.se states "ca 1 timme eller tills köttet är mört" (about 1 hour or until the meat is tender); the doneness cue is the Swedish "mört" (tender) standard, judged by time and texture.
+9. Remove bay leaf and allspice berries. Adjust seasoning. Serve with boiled potatoes. Final serving temperature: **not stated by source**.
 
 ---
 
-## Temperature consensus (updated)
+## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
 |-----------|------------------------|--------------------|
@@ -245,6 +231,38 @@ Chuck roast is the quintessential braising cut — its extraordinary collagen co
 | British / Italian (Nigella) | Shred-tender (*stracotto*) | 91–95 °C (196–203 °F) |
 | Korean (Maangchi) | Strand-pullable (*jangjorim*) | 88–92 °C (190–198 °F) |
 | France — Provençal (Claiborne) | Spoon-tender (*daube*) | 90–93 °C (194–200 °F) |
-| Swedish (Köket.se *kalops*) | *Mört* — tender | 90–93 °C (194–200 °F) |
 
-The observed range across all six traditions is **88–96 °C (190–205 °F)** — the addition of the Swedish *kalops* does not change the consensus; Scandinavian tradition falls squarely in the middle of the existing range. Group D is now covered.
+**Numeric sources: 5 of 6.** The five records above carry both a bolded pull figure and a numeric final serving temperature, so the stated range rests on them: **88–96 °C (190–205 °F)**. Every numeric source sits inside the cut's `pulled` band (min 88, target 93, max 96 °C in `chuck_roast.md`). The spread reflects textural intent rather than disagreement about doneness: the American pot roast runs to 96 °C for maximum tenderness, while the French and Korean traditions stop slightly lower so the meat remains cohesive. `recommended_doneness` is **pulled**, which covers the full range; the Korean *jangjorim* at 88–92 °C sits at the lower edge. Sources were not averaged.
+
+### Non-numeric comparators
+- **Swedish (Köket.se *kalops*)** — `Pull temperature: not stated by source.` The source cue is "ca 1 timme eller tills köttet är mört" (about 1 hour or until the meat is tender). `Final serving temperature: not stated by source.` An earlier pass recorded a ~90–93 °C equivalent; that figure is not a source reading and is excluded from the numeric range.
+
+## What makes this method special
+Braising submerges or partially immerses the chuck in liquid throughout the cook, keeping the surrounding temperature exactly at the boiling point of water (~100 °C) regardless of oven temperature — making it almost impossible to overcook the exterior while waiting for the interior to reach target, unlike dry-heat methods. The liquid carries dissolved gelatin and fat droplets continuously past the meat's surface, basting it internally and building the sauce simultaneously; no dry method produces this self-thickening effect. The Maillard crust formed in the initial sear contributes a depth of flavour that survives dissolution into the braise liquid, emerging as the umami backbone of the finished sauce. Braising also suppresses the Maillard reaction on the meat's surface during the long cook (steam and liquid prevent browning), so all the flavour formed at the start is preserved rather than driven off.
+
+## Summary
+Chuck roast is the quintessential braising cut: its extraordinary collagen content, which makes it unchewably tough when roasted quickly, becomes its greatest asset when submerged in liquid and held at high internal temperature for hours. Every major culinary tradition that uses chuck arrives at the same tender destination, varying only in whether the final texture should be spoonable, strand-pullable, or fully shredded. Braising is uniquely suited to this cut because the liquid environment solves the dry-heat problem of achieving uniform heat penetration through a dense, fat-seamed muscle.
+
+## Collection status and search log
+
+- **Records**: 6 — five numeric sources (records 1–5) and one non-numeric comparator (record 6, Köket.se *kalops*). **Culinary groups**: A, B, D. **Group C**: open — no qualifying record found.
+- **Fetch dates**: records 1–5 carried no per-record fetch date when this pass began. They are dated 2026-04-28, the date of the leaf's earlier pass and of record 6, and were not re-fetched (trust earlier agents). Record 6 was fetched 2026-04-28.
+- **Searches run 2026-12-16, Group C (Turkish and Moroccan in their own languages)**:
+  - Turkish: `dana kol eti fırında tarif bütün`, `"dana kol" bütün fırında tarif`, `tandırda dana kol tarifi bütün`, `dana kol tandır tarifi Hürriyet Sabah Milliyet`, `dana kol bütün fırında 160 derece tarif`. Results were mostly cubed *dana kol* (GZT Yemek Tarifleri "Fırın Poşetinde Dana Kol" and "Güveçte Dana Kol"; Gündem Türkiye "Dana Kavurma"), or whole roasts from the loin (*dana nuar*: Sofra and Mutfak Sırları "Dana Rosto"), not chuck. V-ZUG Türkiye's "Ağır ateşte dana kol" is a whole 1.5 kg *dana kol* cooked at 160 °C for 2 h 30, but it is a Swiss appliance manufacturer's translated recipe with no named author and no internal temperature; it is not a Turkish-tradition source, so it is rejected for Group C and not filed as a record.
+  - Moroccan (French and Arabic): `recette épaule de bœuf braisée marocaine`, `épaule de boeuf entière braisée four recette`, `"épaule de bœuf" entière mijotée recette marocaine`, `"whole beef shoulder" braised Moroccan recipe`. Results were cubed chuck tagines/braises (Noovo "Bœuf braisé à la marocaine"; Blue Kitchen; Bon Appétit; Taste of Home) or a whole lamb shoulder (Panier de Saison "Tajine d'épaule d'agneau entière"); no whole beef shoulder/chuck braise from a named Moroccan source was found.
+  - **Conclusion**: no Group C braised whole-piece chuck record was found. The Group C gap stays open; no group or temperature was inferred.
+- **Method boundary check**: passed — records 1–6 are liquid braises in a covered vessel (Dutch oven, casserole or saucepan). Turkish *kavurma* / *tandır* recipes that cook cubed meat stovetop or in a bag are not oven braises and were not filed.
+- **Uncertainty**: records 1–5 remain URL/book-inspired and were not re-verified. Record 6's source states no probe figure; its earlier ~90–93 °C equivalent has been removed as an unsourced inference.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `braising/` |
+| Cut slug | `chuck_roast` |
+| Method slug | `braise` |
+| File | `chuck_roast-braise.md` |
+| Full path | `www/recipes/beef/braising/chuck_roast-braise.md` |
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-16T23:30:00Z. All mandatory sections present in order; six records across Culinary Groups A, B and D; five numeric sources and one non-numeric comparator with source cue; full ingredients with quantities, numbered method steps, probe instructions and bolded pull/serving lines where stated, with `not stated by source` on the comparator; single temperature consensus table; summary explains cut-method fit; Group C gap and negative searches logged.
