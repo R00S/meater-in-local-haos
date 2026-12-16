@@ -1,0 +1,26 @@
+name: Hassfest
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+  schedule:
+    # Nightly, so new Home Assistant requirements surface even without a push.
+    - cron: "0 0 * * *"
+
+jobs:
+  validate-hassfest:
+    name: Validate with hassfest
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Hassfest validation
+        uses: home-assistant/actions/hassfest@master
