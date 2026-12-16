@@ -9,26 +9,23 @@ cut_type: Braising Cuts
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 2
-culinary_groups: [A, B, D]
+culinary_groups: [A, B, C, D]
 -->
 # Short Ribs × Braise — Recipe Temperature Research
 
 ## Cut profile
 
-Braising is not one of several options for short ribs — it is the method for which short ribs exist as a culinary cut. The English short rib (bone-in, chuck end, ribs 1–5 or the shorter plate end, ribs 6–10) is composed of heavily worked intercostal and serratus ventralis muscle fibres bound together by dense sheets of collagen: raw, this structure is rubbery and resistant; after three or more hours of moist heat at 88–96 °C (190–205 °F), the collagen hydrolyses into gelatin, the fat renders into the braising liquid, and the fibres that would be inedibly tough at medium-rare temperature become pull-apart tender with a silky, self-enriching mouth texture.
-
-The method works because the braising liquid maintains the meat at or near 100 °C from the outside while the centre equilibrates — very slowly, because collagen and fat conduct heat poorly — to 88–96 °C. This is 30–40 °C above the temperature at which standard steak is served, and it is only reachable without drying out because the surrounding liquid replenishes the surface moisture that evaporative cooking would otherwise remove. The three or more hours of sustained heat at this range complete collagen-to-gelatin conversion throughout the entire cross-section of the rib.
-
-Probe placement for braised short ribs is straightforward but requires inserting the probe before the meat goes into the braising liquid: place the probe from the flat cut end of the rib (the surface furthest from the bone), aiming towards the geometric centre of the largest muscle section. The probe tip must be surrounded by lean muscle, not resting against the bone or in a large pocket of intramuscular fat — both give false-low readings because they are slower to equalise than the surrounding lean fibres.
+Braising is the method short ribs are cut for. English-cut short ribs from the chuck end (ribs 1–5) or the plate end (ribs 6–10) are made of heavily worked intercostal and serratus ventralis muscles bound in dense collagen; raw, they are rubbery and tough, but in a covered pot with liquid the collagen slowly dissolves into gelatin and the fat renders into the sauce, leaving the meat pull-apart tender. The liquid keeps the surface near the boil while heat reaches the centre slowly through the dense meat and bone, so the centre cannot dry out. Carryover is small because the surrounding liquid buffers the temperature and the ribs are served hot from the pot.
 
 ## Styckesprofil
 
-Brässering är den metod revbenssteken är gjord för: i fuktig värme strax under kokpunkten i tre timmar eller mer hydrolyseras kollagenet till gelatin, fettet smälter ner i vätskan och de sega fibrerna blir isärfallande möra. Vätskan håller ytan nära 100 °C samtidigt som mitten långsamt utjämnas — kollagen och fett leder värme dåligt, så en benfast bit tar tid på sig. Det är 30–40 °C över serveringstemperaturen för en biff och möjligt utan uttorkning just för att vätskan ersätter den fukt avdunstningen annars tar. Sätt sonden innan köttet läggs i vätskan: in från den skurna ändan mot mitten av den största muskeldelen, omgiven av magert kött — inte mot benet och inte i en fettficka, som båda läser för lågt.
+Brässering är den metod revbenssteken är gjord för. Benfasta revbensstekar från bogändan eller mellangärdet består av hårt arbetade muskler med rikligt med kollagen; råa är de sega, men i en täckt gryta med vätska löses kollagenet långsamt till gelatin och fettet smälter ut i skyn, så att köttet blir trådbart och lätt att dra isär. Vätskan håller ytan nära kokpunkten medan värmen når mitten långsamt genom kött och ben, vilket gör tillagningen förlåtande och håller köttet saftigt. Eftervärmningen är liten eftersom vätskan buffrar temperaturen och revbenen serveras varma direkt ur grytan.
 
 ## Source recipes
 
 ### 1. Braised Beef Short Ribs in Red Wine Sauce (inspired by Nagi Maehashi)
-**Inspired by**: Nagi Maehashi, recipetineats.com/braised-beef-short-ribs-in-red-wine-sauce/  
+**Inspired by**: Nagi Maehashi, recipetineats.com/braised-beef-short-ribs-in-red-wine-sauce/ (fetched 2026-04-27; earlier-pass date)
+**Tradition**: Australian modern — **Culinary Group B** (Australian).
 **Serves**: 5 · **Prep**: 20 min · **Cook**: 3 hr · **Rest**: 10 min
 
 **Ingredients**
@@ -61,7 +58,8 @@ Brässering är den metod revbenssteken är gjord för: i fuktig värme strax un
 ---
 
 ### 2. Sage-Wine Braised Beef Short Ribs and Potatoes (inspired by Suzy Karadsheh)
-**Inspired by**: Suzy Karadsheh, themediterraneandish.com/braised-beef-short-ribs-and-potatoes/  
+**Inspired by**: Suzy Karadsheh, themediterraneandish.com/braised-beef-short-ribs-and-potatoes/ (fetched 2026-04-27; earlier-pass date)
+**Tradition**: Mediterranean-American — **Culinary Group B** (American/Mediterranean).
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 2 hr 45 min · **Rest**: 10 min
 
 **Ingredients**
@@ -97,7 +95,8 @@ Brässering är den metod revbenssteken är gjord för: i fuktig värme strax un
 ---
 
 ### 3. Asian Braised Short Ribs with Chili Lime Potatoes (inspired by Judy and Kaitlin Leung)
-**Inspired by**: Judy and Kaitlin Leung, thewoksoflife.com/asian-braised-short-ribs-with-chili-lime-potatoes/  
+**Inspired by**: Judy and Kaitlin Leung, thewoksoflife.com/asian-braised-short-ribs-with-chili-lime-potatoes/ (fetched 2026-04-27; earlier-pass date)
+**Tradition**: Chinese-American — **Culinary Group A** (Chinese-American).
 **Serves**: 4–6 · **Prep**: 6–24 hr (marinade) + 15 min · **Cook**: 3 hr 15 min · **Rest**: 10 min
 
 **Ingredients**
@@ -118,7 +117,8 @@ Brässering är den metod revbenssteken är gjord för: i fuktig värme strax un
 ---
 
 ### 4. Short Ribs Bräserade i Äppelmust (inspired by TV amateur cook "Kicki Malmö")
-**Inspired by**: Kicki Malmö, *Halv åtta hos mig* (TV4 / Köket.se); koket.se/shortribs-braserade-i-applemust  
+**Inspired by**: Kicki Malmö, *Halv åtta hos mig* (TV4 / Köket.se); koket.se/shortribs-braserade-i-applemust (fetched 2026-04-27; earlier-pass date)
+**Tradition**: Swedish home — **Culinary Group D** (Swedish).
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 3 hr · **Rest**: 10 min
 
 **Ingredients**
@@ -148,7 +148,8 @@ Brässering är den metod revbenssteken är gjord för: i fuktig värme strax un
 ---
 
 ### 5. Shortribs i japansk lag (inspired by Erik Videgård)
-**Inspired by**: Erik Videgård (Swedish celebrity chef), koket.se/shortribs-erik-videgards-recept  
+**Inspired by**: Erik Videgård (Swedish celebrity chef), koket.se/shortribs-erik-videgards-recept (fetched 2026-04-27; earlier-pass date)
+**Tradition**: Swedish professional × Japanese — **Culinary Group D** (Swedish).
 **Serves**: 2 · **Prep**: 15 min · **Cook**: 3 hr (or overnight at 90 °C) · **Rest**: 10 min
 
 **Ingredients**
@@ -180,6 +181,31 @@ Brässering är den metod revbenssteken är gjord för: i fuktig värme strax un
 
 ---
 
+### 6. Dana Kaburga Beef Ribs (inspired by Coskun Uysal)
+**Inspired by**: Coskun Uysal, Everyday Gourmet, "Dana Kaburga Beef Ribs"; https://everydaygourmet.tv/recipes/dana-kaburga-beef-ribs (fetched 2026-12-16; published 5 May 2022).
+**Tradition**: Turkish-Australian — **Culinary Group C** (Turkish).
+**Serves**: 6 · **Prep**: not stated by source · **Cook**: 3–4 hr braise (4 hr 30 min total) · **Rest**: not stated by source
+
+**Ingredients**
+- **For the ribs**: 1.5 kg beef short ribs; 2 tsp salt; 2 tsp black pepper; 2 tbsp vegetable oil; 5 garlic cloves, crushed; 2 large onions, roughly chopped; 1 large celeriac, roughly chopped; 2 celery sticks, chopped; 50 g Turkish red pepper paste (*biber salçası*); 500 ml beef stock; 2 cinnamon sticks; 5 star anise; 5 whole cloves; 5 bay leaves; 1 bunch lemon thyme
+- **For the smoked eggplant**: 2 large eggplants; 100 ml extra virgin olive oil; 2 garlic cloves; 2 tsp cumin; salt (source gives no quantity); juice of 1 lemon; 1 tbsp molasses
+- **For the tahini hibes**: 100 g tahini; 75 ml water; 1 garlic clove, grated; 2 tbsp molasses; 2 tbsp cumin; 2 tbsp smoked paprika; juice of 1 lemon
+- **For the date jam**: 250 g dates; 300 ml water; 1 preserved lemon quarter (including skin); 100 g extra virgin olive oil
+
+**Method**
+1. Preheat the oven to 160 °C (320 °F).
+2. For the ribs, season the beef with salt and pepper. Heat the vegetable oil in a large pot over high heat. Brown the ribs in batches on all sides, remove, and set aside.
+3. Turn the heat down to medium and add the onion and garlic to the same pot; cook 2 minutes. Add the celeriac and celery and cook 5 minutes more until the celeriac is caramelised. Add the red pepper paste and cook 1 minute more.
+4. Add the stock, lemon thyme, bay leaves and spices. Return the ribs to the pot. Insert the MEATER probe into the centre of the thickest rib, clear of the bone, if checking doneness (KCE note; the source judges by tenderness and states no temperature). Cover and cook in the oven 3–4 hours, or until the meat falls easily off the bone.
+5. **Pull temperature: not stated by source.** The source's cue is "until the meat falls easily off the bone" after 3–4 hours. Remove the beef from the stock, take out the bones, and keep warm.
+6. Strain the stock into a pot over high heat and reduce for 20–30 minutes. Add the molasses, check the seasoning, and cook a further 5 minutes before removing from the heat.
+7. For the smoked eggplant, prick the eggplants all over with a fork and cook directly over a medium-low stovetop flame for 20–30 minutes, turning constantly, until charred all over and soft. Cool, peel, and blend the flesh with the garlic, lemon juice, cumin and molasses; add the oil slowly to emulsify and season with salt. Sieve into a bowl and keep warm.
+8. For the tahini hibes, mix the tahini, water, garlic, molasses, cumin, smoked paprika and lemon juice until smooth; set aside.
+9. For the date jam, bring the dates and water to a boil in a deep pot, reduce the heat, cover and cook 15 minutes. Rest off the heat 5 minutes, blend, add the preserved lemon, blend 5 minutes, then slowly add the oil while running until emulsified. Keep at room temperature.
+10. Serve 150 g of beef ribs per plate with tahini hibes, a spoonful of eggplant purée and date jam, and pass the jus at the table. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Chef / Source | Target texture | Pull temperature | Final serving temp |
@@ -190,7 +216,11 @@ Brässering är den metod revbenssteken är gjord för: i fuktig värme strax un
 | Swedish home | Kicki Malmö (Köket.se / Halv åtta) | Tender, separates from bone | 88–92 °C (190–198 °F) | 86–91 °C (187–196 °F) |
 | Swedish professional × Japanese | Erik Videgård (Köket.se) | Tender but not disintegrating | 88–92 °C (190–198 °F) | 85–90 °C (185–194 °F) |
 
-The observed pull range across all five traditions is **88–94 °C (190–201 °F)**, which maps entirely within the `pulled` doneness band. All five sources target the same physical outcome — collagen fully converted to gelatin, fat rendered, fibres pull-apart tender — and all five arrive at the same internal temperature range regardless of oven temperature or liquid composition. The variation in oven temperature (90 °C overnight to 170 °C) does not affect the final internal meat temperature; only the time required to reach it changes. `recommended_doneness` is `pulled` (the `pulled` target at 93 °C / 200 °F is the coding target for this cut and method).
+### Non-numeric comparators
+
+- **Turkish-Australian (Coskun Uysal, Everyday Gourmet)** — `Pull temperature: not stated by source.` The source's cue is "until the meat falls easily off the bone" after 3–4 hours at 160 °C. `Final serving temperature: not stated by source.`
+
+The leaf holds six sources: five numeric and one non-numeric. The numeric pull range is **88–94 °C (190–201 °F)**, within the cut's `pulled` band (min 88, target 93, max 96 °C / 190–205 °F); the numeric final serving range after rest is **85–93 °C (185–199 °F)**. All five numeric sources target collagen-converted, fork-tender meat, and the variation reflects oven temperature, liquid and textural target rather than disagreement about doneness. `recommended_doneness` is **pulled**; the Turkish Group C source states no temperature and is excluded from the range.
 
 ## What makes this method special
 
@@ -198,6 +228,19 @@ Short ribs braising is the definitive example of long moist-heat cooking convert
 
 ## Summary
 
-Braising is the defining method for short ribs because it is the only technique that converts the cut's dense collagen-bound structure into its characteristic fall-apart, gelatin-rich texture: sustained moist heat drives the internal temperature to 88–94 °C (190–201 °F) over three or more hours, hydrolyzing collagen and rendering fat into the sauce. All five traditions surveyed — Australian, Mediterranean/American, Chinese-American, Swedish home, and Swedish/Japanese professional — arrive at the same internal temperature range and the same physical target (fork-tender, pull-apart meat), regardless of oven temperature or braising liquid composition. Short ribs are poorly suited to any method that does not provide this combination of time and moist heat.
+Braising turns short ribs from a rubbery, collagen-bound cut into fall-apart, gelatin-rich meat in a self-enriching sauce. It is the defining method for the cut because moist heat, time and a covered pot do the work that quick dry methods cannot. Every tradition surveyed reaches the same physical target — fork-tender meat and a glossy sauce — through different liquids and aromatics.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-04-27. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (Australian, Mediterranean/American, Chinese-American, Swedish home, Swedish/Japanese professional). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insertion instruction, bolded pull temperature in °C and °F, and bolded final serving temperature. Cut profile is method-specific. Temperature consensus table covers all five sources with analysis. What makes this method special addresses physics and flavour chemistry. Summary ≤4 sentences.
+## Collection status and search log
+
+- **Records**: 6 — five numeric sources (records 1–5) and one non-numeric comparator (record 6, Coskun Uysal, Everyday Gourmet). **Culinary groups**: A, B, C, D. **Group C**: added with record 6; Group C was previously absent.
+- **Fetch dates**: records 1–5 carried no per-record fetch date or tradition field when this pass began. They are dated 2026-04-27, the date of the leaf's earlier pass, and were not re-fetched (trust earlier agents). Record 6 was fetched 2026-12-16.
+- **Searches run 2026-12-16 for Group C (Turkish, French and Arabic/Levant)**:
+  - Turkish: `dana kaburga fırında tarifi yahni`, `dana kaburga yahni tarifi`, `dana kaburga güveç tarifi`. Found Everyday Gourmet, "Dana Kaburga Beef Ribs" by Coskun Uysal (named chef, Turkish red pepper paste and warm spices, full quantities, covered oven braise 160 °C for 3–4 hours) — accepted. Rejected: Nebyan Doğal "Fırında Dana Kaburga" (brand recipe, no named author, several ingredients unquantified); Nefis Yemek Tarifleri "Dana Kaburga" (user-generated aggregator); GZT Yemek Tarifleri "Fırında Dana Kaburga" (anonymous aggregator, salt unquantified); other Turkish results were unbaked or oven-bag recipes with incomplete quantities.
+  - Moroccan/French: `recette côtes de bœuf braisées marocain`, `short ribs braisés à la marocaine recette`, `côtes de boeuf mijotées recette marocaine`. Results were French-Canadian Group B short-rib recipes or an American Moroccan-inspired blog, not a Group C Moroccan-tradition source.
+  - Arabic/Levant leads: `recette short ribs de boeuf braisés libanais`, `short ribs braisés sauce épicée recette libanaise`, `braised short ribs Turkish recipe chef`. Food & Wine, "Spiced Short Rib Tagine" by Lior Lev Sercarz (fetched 2026-12-16; full quantities and steps) was also complete, but it describes North African flavorings in an Israeli-American chef's recipe, while Coskun Uysal's Turkish recipe ties directly to the cut name *dana kaburga*; it is kept as a next-pass option because the leaf reached six records.
+- **Method boundary check**: passed — records 1–6 are covered-pan or covered-pot braises in the oven or on the stovetop. Record 6 cooks the ribs covered in the oven in stock after browning.
+- **Duplicate tradition (debt)**: records 4 and 5 are both Swedish and both from Köket.se (Kicki Malmö and Erik Videgård). Both are kept under the trust rule; the duplicate is recorded as debt.
+- **Verification limit (2026-12-16)**: record 6 was fetched 2026-12-16 and confirmed live by the round-1 reviewer; the round-2 reviewer runtime could not re-open the URL, so record 6 rests on the researcher's fetch.
+- **Uncertainty**: records 1–5 remain URL/book-inspired and were not re-verified. Record 6 states no internal temperature; its probe step is a KCE note, and its pull and final-serving lines are recorded as not stated by source.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-16T23:55:00Z. All mandatory sections present in correct order; six source recipes (five numeric, one non-numeric comparator) across Culinary Groups A, B, C and D; Group C added; full ingredients with quantities, numbered method steps, probe instructions and bolded pull/serving lines where stated, with `not stated by source` on the comparator; temperature consensus computed over numeric sources only; summary explains cut-method fit; search log and negative searches recorded.

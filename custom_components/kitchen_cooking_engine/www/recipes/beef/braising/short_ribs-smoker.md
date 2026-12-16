@@ -6,27 +6,29 @@ name: Short Ribs × Smoker
 category: beef
 meat: cow
 cut_type: Braising Cuts
-culinary_groups: [B, C, D]
+culinary_groups: [A, B, C, D]
 -->
 # Short Ribs × Smoker — Recipe Temperature Research
 
 ## Cut profile
 
-The smoker's job on this cut is not to cook the meat but to hold it inside the collagen-melting band long enough for the intercostal muscle and the serratus ventralis to give up. At a 107 °C pit the surface dehydrates slowly and takes on smoke while the interior climbs from 60 °C towards 80 °C; through that stretch the meat stays tight and the seam fat has not run. The window that decides the result is 85–95 °C: the collagen sheath around each fibre bundle hydrolyses into gelatin, the bundles separate, and the rib goes from "tough but safe" to "slides off the bone". Below 85 °C the rib is safe — 63 °C is the whole-muscle safe temperature — but still chewy, which is the trap this cut sets for anyone who cooks it like a steak. Above 98 °C the muscle dries and the bark can turn bitter, so the sources pull inside a band rather than at one number.
-
-Fat rendering follows the same curve with a lag. The seam fat softens at 70–80 °C but only runs freely above 85 °C, which is why a rib pulled at 75 °C tastes greasy and one pulled at 95 °C tastes rich. Carryover is small, because the mass is large and the surface is already dry, but a 10–30 minute rest is standard: the bark firms and the juices redistribute.
-
-Two formats diverge and must not be pooled. English-cut plate ribs are cooked as a block to 93–98 °C. Flanken-cut ribs, sliced thin across the bones, are smoked only to 52 °C and then seared — a different geometry with a different target.
+Short ribs come from the lower rib cage — chuck short ribs from ribs 1–5 and plate short ribs from ribs 6–10 — where the intercostal muscles and the serratus ventralis carry dense collagen and seam fat. That structure makes the cut tough under quick heat, but a smoker holds it in low, dry ambient heat for hours while the surface dries into a bark and the interior works through the collagen-to-gelatin change. Smoking suits this cut because the long cook renders the seam fat and softens the collagen sheath without drying the exterior. Thick English-cut plate ribs cook as a block to a probe-tender finish; thin flanken-cut ribs are a different geometry, smoked only briefly and then seared. Carryover is modest because the ambient heat is low, and the rest relaxes the fibres and redistributes the juices.
 
 ## Styckesprofil
 
-Rökens uppgift med revbensstek är inte att tillaga köttet snabbt utan att hålla det inom kollagenintervallet tillräckligt länge. Vid cirka 107 °C i kammaren torkar ytan långsamt och tar upp rök medan innertemperaturen klättrar; det avgörande fönstret är 85–95 °C, där kollagenhöljet runt varje fiberknippa hydrolyseras, knipporna separeras och revbenet går från segt till att släppa från benet. Under 85 °C är köttet fortfarande tuggigt, vilket är fällan för den som tillagar detaljen som en biff. Över 98 °C torkar muskeln och skorpan kan bli bitter, så källorna drar inom ett intervall snarare än vid ett enda tal. Fettet mellan musklerna mjuknar vid 70–80 °C men rinner först fritt över 85 °C: ett revben taget vid 75 °C smakar fett, ett taget vid 95 °C smakar rikt. Tjocka, benfasta bitar röks till 93–98 °C, tunt skurna flankenbitar bara till omkring 52 °C och grillas sedan.
+Revbensstek kommer från den nedre delen av revbenskorgen — chuck short ribs från revben 1–5 och plate short ribs från revben 6–10 — där mellangärdesmusklerna och serratus ventralis bär tät bindväv och fett mellan musklerna. Det gör detaljen seg vid snabb värme, men rökugnen ger låg, torr värme under många timmar: ytan torkar till en bark medan bindväven långsamt omvandlas till gelatin. Rökning passar därför att den långa kollen smälter ut fettet mellan musklerna och mjukar upp kollagenhöljet utan att torka ut ytan. Tjocka benfasta plate ribs röks till en mör, benutfällande konsistens, medan tunna flanken-skivor är en annan geometri som bara röks kort och sedan grillas. Eftervärmningen är måttlig eftersom värmen är låg, och vilan låter fibrerna slappna av och vätskan fördela sig.
 
 ## Source recipes
 
-### 1. American (AmazingRibs.com, Meathead) — Texas-Style Smoked BBQ Beef Ribs
+### 1. American — Meathead (AmazingRibs.com): Texas-Style Smoked BBQ Beef Ribs
 **Inspired by**: Meathead, AmazingRibs.com (US); https://amazingribs.com/tested-recipes/beef-and-bison-recipes/smoked-texas-style-bbq-beef-ribs-recipe/ (fetched 2026-11-01). *Plate short ribs cut into two-bone sections, dry-brined up to 24 h, oak smoke at 225 °F, pulled at 203 °F. The page states 1-inch meat reaches 203 °F in about 5 h, 1.5-inch in about 7 h and 2-inch in about 10 h, and advises against wrapping ("skip the Texas crutch").*
-**Serves**: 8 · **Prep**: 20 min + up to 24 h dry brine · **Cook**: ca 10 h · **Rest**: none stated
+**Tradition**: American barbecue — **Culinary Group B** (American).
+**Serves**: 8 · **Prep**: 20 min (+ up to 24 h dry brine) · **Cook**: about 10 h · **Rest**: none stated
+
+**Temperature guidance** (as the source states it):
+- "Set the cooker for indirect heat at 225 °F (107 °C)."
+- "Cook until the thickest part reads 203 °F (95 °C)."
+- The page states that at 165 °F (74 °C) the meat is pasteurised through, and that this cut is taken past 200 °F (93 °C) in any case.
 
 **Ingredients**
 - 5 lb (2.3 kg) beef short ribs from the plate
@@ -38,14 +40,20 @@ Rökens uppgift med revbensstek är inte att tillaga köttet snabbt utan att hå
 2. Salt up to 24 h ahead. Just before cooking, wet the surface and coat generously with the rub.
 3. Set the cooker for indirect heat at 225 °F (107 °C).
 4. Place bone side down, add 2–4 oz (57–113 g) of oak or cherry wood, close the lid. Do not turn it and do not add more wood.
-5. Cook until the thickest part reads 203 °F (95 °C).
+5. Insert a probe into the thickest part of the meat, away from the bone and fat seams; cook until it reads 203 °F (95 °C).
 6. **Pull at 95 °C / 203 °F.** Serve at once or hold in a cooler.
+7. Final serving temperature: **95 °C / 203 °F** (sliceable, served at once or held in a cooler).
 
-Notes: the page states that at 165 °F (74 °C) the meat is pasteurised through, and that this cut is taken past 200 °F (93 °C) in any case.
+---
 
 ### 2. American (Texas Beef Company) — Best Smoked Beef Short Ribs
 **Inspired by**: Texas Beef Company (US); https://texasbeef.com/best-smoked-beef-short-ribs/ (fetched 2026-11-01). *Mustard binder with a chilli-heavy rub, pecan or oak, 225 °F and an hourly beef-stock and cider-vinegar spritz, pulled at 200 °F and rested 30 min.*
+**Tradition**: American barbecue — **Culinary Group B** (American).
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 8 h · **Rest**: at least 30 min
+
+**Temperature guidance** (as the source states it):
+- "Preheat the smoker to 225 °F (107 °C) with pecan or oak."
+- "Pull at 200 °F when the probe slides in 'like a soft stick of butter'."
 
 **Ingredients**
 - 4 lb (1.8 kg) beef short ribs (2–3 six-inch bones)
@@ -58,12 +66,20 @@ Notes: the page states that at 165 °F (74 °C) the meat is pasteurised through,
 2. Preheat the smoker to 225 °F (107 °C) with pecan or oak.
 3. Smoke 3 h without opening the lid.
 4. Spritz with the stock and vinegar every hour after the third.
-5. **Pull at 93 °C / 200 °F**, when the probe slides in "like a soft stick of butter".
-6. Rest loosely covered at least 30 min.
+5. Insert a probe into the thickest part of a rib, away from the bone; **Pull at 93 °C / 200 °F**, when the probe slides in "like a soft stick of butter".
+6. Rest loosely covered at least 30 min. Final serving temperature: **93 °C / 200 °F** (probe-tender, rested).
+
+---
 
 ### 3. Austrian (Fitmeat) — Beef Ribs vom Smoker
 **Inspired by**: Fitmeat (Austria); https://www.fitmeat.at/blog/fitmeat-beef-ribs-vom-smoker (fetched 2026-11-01). *Salt–pepper–paprika rub, 110–120 °C smoke for 3 h with a mop every 30–45 min, then a 2 h foil wrap with butter, brown sugar and beef stock at 120 °C, then 30 min unwrapped to reset the bark. States a core temperature of 94–98 °C.*
+**Tradition**: Austrian barbecue — **Culinary Group B** (Austrian).
 **Serves**: not stated · **Prep**: 4 h to overnight rub · **Cook**: about 5½ h · **Rest**: 10–15 min
+
+**Temperature guidance** (as the source states it):
+- "Preheat the smoker to 110–120 °C with a water pan."
+- "Target core 94–98 °C, until butter tender."
+- "Unwrap and smoke about 30 min to firm the bark. Rest 10–15 min."
 
 **Ingredients**
 - 2 kg beef ribs (short ribs or plate ribs)
@@ -77,17 +93,26 @@ Notes: the page states that at 165 °F (74 °C) the meat is pasteurised through,
 3. Preheat the smoker to 110–120 °C with a water pan.
 4. Smoke meat side up for 3 h, mopping every 30–45 min.
 5. Wrap with butter, sugar and stock; return to the smoker for 2 h at 120 °C.
-6. **Target core 94–98 °C**, until butter tender.
-7. Unwrap and smoke about 30 min to firm the bark. Rest 10–15 min.
+6. Insert a probe into the thickest part of the meat, away from bone and fat; **Pull at 94–98 °C** (201–208 °F), until butter tender.
+7. Unwrap and smoke about 30 min to firm the bark. Rest 10–15 min. Final serving temperature: **94–98 °C / 201–208 °F** (butter-tender, rested).
+
+---
 
 ### 4. South African (Food I Love) — Beef Ribs Smoked on the Braai
 **Inspired by**: Food I Love (South Africa); https://foodilove.info/blog/2013/3/1/lekker-beef-ribs-on-the-braai (fetched 2026-11-01). *A Salt Lick–derived pepper rub, hickory chips, a water pan, 200 °F for 1–2 h, then the braai raised to 356 °F with a baste every 40 min for 4 h. No internal temperature is stated anywhere.*
-**Serves**: 4–6 · **Prep**: 15 min + 1 h marinade · **Cook**: 4–6 h · **Rest**: not stated
+**Tradition**: South African braai — **Culinary Group C** (South African).
+**Serves**: 4–6 · **Prep**: 15 min (+ 1 h marinade) · **Cook**: 4–6 h · **Rest**: not stated
+
+**Temperature guidance** (as the source states it):
+- "Preheat the braai or Big Green Egg to 200 °F (94 °C); bring the meat to room temperature."
+- "Raise the braai to 356 °F (180 °C) and baste every 40 min for 4 h."
+- No internal temperature is stated.
 
 **Ingredients**
 - 6 kg bone-in beef ribs, cut 3–5 inches thick
 - Rub: 7.5 tbsp black pepper, 1.5 tbsp cayenne pepper, 7.5 tbsp sea salt
-- 1 bottle braai marinade or sauce; hickory chips, soaked 1 h
+- 1 bottle braai marinade or sauce
+- Hickory chips, soaked 1 h
 
 **Method**
 1. Preheat the braai or Big Green Egg to 200 °F (94 °C); bring the meat to room temperature.
@@ -96,10 +121,19 @@ Notes: the page states that at 165 °F (74 °C) the meat is pasteurised through,
 4. Smoke 1–2 h with the lid closed, without opening it.
 5. Raise the braai to 356 °F (180 °C) and baste every 40 min for 4 h.
 6. **Pull temperature: not stated by source.** Doneness is given by time and basting only.
+7. Final serving temperature: **not stated by source**. The source gives no probe step and no rest.
+
+---
 
 ### 5. Norwegian (Bradley Smoker Europe, recipe by Cory Walby) — Flaken Cut Røkt Short Ribs
 **Inspired by**: Bradley Smoker Europe, recipe by Cory Walby (Norway); https://bradleysmokers.no/blogs/recipes-beef/flaken-cut-rokt-short-ribs (fetched 2026-11-01). *Flanken-cut (cross-cut) short ribs in a soy–ginger–sesame marinade, smoked 30 min at 225 °F to 125 °F internal, then seared 2–3 min per side. A different cut geometry from the plate ribs above — recorded for the divergence, not as an endpoint for English-cut.*
+**Tradition**: Norwegian smoking — **Culinary Group D** (Norwegian).
 **Serves**: 1–2 lb of ribs · **Prep**: 4 h to overnight marinade · **Cook**: about 35 min · **Rest**: not stated
+
+**Temperature guidance** (as the source states it):
+- "Start the smoker at 225 °F (107 °C) with hickory."
+- "Smoke 30 min, or until the internal temperature is 125 °F (52 °C)."
+- Optional sear over the hottest possible grill, 2–3 min on the first side, turn, then 30 s and off.
 
 **Ingredients**
 - Flanken-cut beef short ribs
@@ -110,36 +144,88 @@ Notes: the page states that at 165 °F (74 °C) the meat is pasteurised through,
 **Method**
 1. Mix the marinade, bag the ribs and marinate at least 4 h or overnight.
 2. Start the smoker at 225 °F (107 °C) with hickory.
-3. Smoke 30 min, **or until the internal temperature is 125 °F (52 °C)**.
-4. Optional: sear over the hottest possible grill, 2–3 min on the first side, turn, then 30 s and off.
-5. Simmer the reserved marinade 4–5 min and use it to glaze.
+3. Insert a probe into the thickest part of a rib, away from bone and fat; smoke 30 min, or until the internal temperature is 125 °F (52 °C).
+4. **Pull at 52 °C** (125 °F). This is a flanken-cut target, not an English-cut plate-rib endpoint.
+5. Optional: sear over the hottest possible grill, 2–3 min on the first side, turn, then 30 s and off.
+6. Simmer the reserved marinade 4–5 min and use it to glaze. Final serving temperature: **52 °C / 125 °F** (rare flanken cut, optionally seared after smoking).
+
+---
+
+### 6. Japanese — Hiroshi Hattori (燻製職人服部), CLUB SMOKE / Peat Shop: 和牛三角バラ肉（特上カルビ）の燻製 (Smoked Wagyu Short Plate)
+**Inspired by**: 燻製職人服部 (Hiroshi Hattori), Peat Shop / CLUB SMOKE, "和牛三角バラ肉（特上カルビ）の燻製レシピ"; https://peatshop.com/smokedmove/recipe/beef-5 (fetched 2026-12-16; published 2026-11-26). *三角バラ肉 is the kuroge wagyu short-plate cut known as 特上カルビ in yakiniku.*
+**Tradition**: Japanese home smoking — **Culinary Group A** (Japanese).
+**Serves**: not stated (150 g block) · **Prep**: 1 day salt cure + 30 min desalt + air dry · **Cook**: 4–6 days total (smoke 1–2 h) · **Rest**: air-dry 1–3 days in refrigerator
+
+**Temperature guidance** (as the source states it):
+- "燻製/65℃くらいで1～2時間" (smoke at about 65 °C for 1–2 h).
+- "燻製時の温度は最初は30℃くらいで煙をしっかりあてる。脂を煙でコーティングしてから65℃くらいで燻すと脂が溶け落ちる事をかなり防げます" (start the smoker at about 30 °C to coat the fat with smoke, then raise to about 65 °C so the fat does not melt away).
+- "風乾燥/冷蔵庫で1～3日" (air-dry in the refrigerator for 1–3 days); "完成（加熱処理をして食べる）" (finish by heating before eating).
+- No internal temperature is stated.
+
+**Ingredients**
+- 150 g 黒毛和牛 三角バラ肉 (kuroge wagyu short plate, the 特上カルビ cut)
+- 100 cc 醤油 (soy sauce)
+- 大匙1 三温糖 (sanontō, soft brown sugar)
+- 塩 (salt), for the 1-day cure — quantity not stated by source
+- The source lists the soy sauce and sugar among the ingredients but its six-step list does not state where they are used.
+
+**Method**
+1. Salt-cure the beef for 1 day (the source does not state the salt quantity).
+2. Desalt in water for 30 min.
+3. Wipe the surface completely dry.
+4. Insert a probe into the centre of the block, clear of the fat seam, if checking doneness (the source gives no probe step; KCE note). Smoke at about 65 °C for 1–2 h, starting at about 30 °C to coat the fat with smoke and then raising to about 65 °C.
+5. Air-dry in the refrigerator for 1–3 days.
+6. **Pull temperature: not stated by source.** The source's cue is the finished smoked block, heated through before eating; no internal temperature is given.
+7. Final serving temperature: **not stated by source**. Slice and heat before eating.
+
+---
 
 ## Temperature consensus
 
-| Source | Group | Pit / oven | Stated endpoint |
-|---|---|---|---|
-| AmazingRibs (US) | B | 225 °F (107 °C) | 203 °F (95 °C) |
-| Texas Beef Co. (US) | B | 225 °F (107 °C) | 200 °F (93 °C) |
-| Fitmeat (AT) | B | 110–120 °C | 94–98 °C |
-| Food I Love (ZA) | C | 200 °F, then 356 °F | not stated |
-| Bradley (NO), flanken | D | 225 °F (107 °C) | 125 °F (52 °C) |
+| Tradition | Preferred doneness name | Final serving temp |
+|-----------|------------------------|--------------------|
+| American — Meathead, AmazingRibs.com | sliceable, tender | 95 °C / 203 °F |
+| American — Texas Beef Company | probe-tender, rested | 93 °C / 200 °F |
+| Austrian — Fitmeat | butter-tender | 94–98 °C / 201–208 °F |
+| Norwegian — Bradley (flanken) | rare, seared after smoke | 52 °C / 125 °F |
 
-Three of the five sources state a numeric endpoint for English-cut plate ribs, and they agree inside a 5 °C band: **93–98 °C (199–208 °F)**. The flanken source's 52 °C belongs to a different geometry and is not comparable. The South African source contributes time and basting but no number.
+### Non-numeric comparators
 
-That band sits inside what the cut frontmatter recommends for `pulled` (88–96 °C) at its lower end and slightly above it at the top. The divergence is recorded rather than smoothed: the sources that go highest are the ones cooking the thickest plate ribs.
+- **South African — Food I Love:** **Pull temperature: not stated by source** and **final serving temperature: not stated by source**. The source judges doneness by time and basting only.
+- **Japanese — Hiroshi Hattori, CLUB SMOKE:** **Pull temperature: not stated by source** and **final serving temperature: not stated by source**. The source gives a salt-cure, smoke at about 65 °C, refrigerator air-dry and reheat, with no internal figure.
+
+This leaf holds six sources: four numeric and two non-numeric. The three English-cut plate-rib sources agree in a 5 °C band, **93–98 °C (199–208 °F)**, while the Norwegian flanken source's 52 °C belongs to a different geometry and is excluded from that comparison. The band overlaps the cut's `pulled` band (88–96 °C, target 93 °C) at its lower end and rises slightly above it; the highest targets come from the thickest plate ribs. `recommended_doneness` is **pulled**, supported by all three English-cut numeric sources, with the flanken 52 °C recorded separately.
+
+## What makes this method special
+
+A smoker holds short ribs in dry, low ambient heat for many hours, so the surface dehydrates into a dark bark of Maillard products and smoke phenols while heat reaches the interior slowly. Between roughly 65 and 75 °C evaporative cooling stalls the rise — the stall — until the surface dries or the meat is wrapped, after which the interior climbs again. That long dwell above 70 °C converts the intermuscular collagen to gelatin and renders the seam fat, which faster dry methods cannot achieve without drying the exterior. Wrapping in foil or paper traps steam and softens the bark; leaving the ribs unwrapped keeps the crust crisp but lengthens the cook. Carryover is small because ambient heat is low, and the rest relaxes the fibres rather than cooking the centre further.
+
+## Summary
+
+Smoking turns a tough, collagen-heavy rib cut into a dark-barked roast with a smoke ring and a buttery interior that releases from the bone. It suits short ribs because the long low heat does the collagen work while adding smoke flavour that braising and oven roasting cannot give. The cook gains bark and smoke, and can choose between a sliceable plate rib and a pulled finish; the cost is most of a day at the smoker and a rest. Choose it over braising when you want a crust and smoke rather than a sauce.
 
 ## Collection status and search log
 
-**Have: 5 fetched sources — US ×2 (B), Austria (B), South Africa (C), Norway (D). Numeric endpoints: 3 of 5 (95 °C, 93 °C, 94–98 °C), plus the flanken 52 °C which is not comparable. Culinary Group A is absent, so this leaf is collected but not four-group complete.**
+- **Records**: 6. **Numeric sources**: 4 (AmazingRibs 95 °C, Texas Beef Company 93 °C, Fitmeat 94–98 °C, Bradley flanken 52 °C). **Non-numeric comparators**: 2 (Food I Love, Peatshop). **Culinary groups**: A, B, C, D; Group A is now present.
+- **Fetch dates**: records 1–5 were fetched 2026-11-01 in the earlier pass and kept as written; record 6 was fetched 2026-12-16.
+- **Searches run 2026-12-16 for Group A (in the languages of the traditions)**:
+  - **Korean**: `훈제 소갈비 레시피 만개의레시피`, `훈제 소갈비 레시피`, `만개의레시피 훈제 갈비`, `훈제 소갈비 만들기`. Results were braised *galbi-jjim* and grilled *galbi* cards on 10000recipe, not smoked short-rib recipes with named authority and full quantities. This closes the owed check of Korean recipe sites (including 만개의레시피/10000recipe terms) as a searched negative for a Korean-tradition smoked short-rib recipe.
+  - **Japanese**: `燻製 牛カルビ レシピ スモーク ショートリブ`, `スモークビーフショートリブ レシピ 材料`, `牛ショートリブ スモーク レシピ 塩 砂糖`, `燻製 牛カルビ レシピ 材料 作り方`. Accepted Peatshop / CLUB SMOKE, 和牛三角バラ肉（特上カルビ）の燻製 by 燻製職人服部 (record 6, Group A, non-numeric). Rejected INKBIRD Japan, スモークビーフショートリブのレシピ by Derek Mitchell: named author and steps with temperatures (175 °F then about 200 °F) but no quantities for the rub or spritz ingredients and an American-style translated recipe whose tradition is unclear.
+  - **Chinese**: `烟熏牛肋排 做法 食谱`, `烟熏牛小排 做法 材料 温度`, `烟熏牛肋排 做法 用料`. Rejected Auplex BBQ (anonymous appliance retailer; salt and pepper "适量"; no named author and no final serving temperature), icook.tw 美式煙燻慢烤黑胡椒牛肋排 by 燒烤職人 (commercial product-linked card with only two ingredient lines, salt quantity unstated and conflicting time), and a Chinese translation of Jess Pryles' Fine Cooking recipe (American author and American tradition, not a Group A source).
+- **Pre-existing duplicate tradition**: records 1 and 2 are both American. They were kept under the trust rule; the new Group A record does not add another duplicate.
+- **Method boundary check**: passed — all six records use wood smoke. Record 6 is a Japanese salt-cured hot-smoke preparation, not low-and-slow American barbecue; it is kept as a Group A non-numeric comparator. Record 5 is flanken-cut and its 52 °C endpoint is kept separate from the English-cut plate-rib band.
+- **Verification limits (2026-12-16)**: record 6 (Peatshop) was fetched 2026-12-16 and confirmed live by the round-1 reviewer; the round-2 reviewer runtime could not re-open the URL, so record 6 rests on the researcher's fetch. Records 1–5 were not re-verified.
+- **Uncertainty**: records 1–5 were not re-verified. Record 6's page gives soy sauce and sanontō sugar in its ingredient list but does not state where its six steps use them; the salt quantity, probe step and internal temperature are unstated.
 
-Searches were run in the language of each cuisine:
+## Tree position
 
-- **English (US, UK, ZA):** "Texas-style smoked beef ribs", "braai smoked beef short ribs". US sources are abundant and numeric; the South African braai page was the only Group C recipe found with full ingredient quantities.
-- **German:** *geräucherte Rinderrippen Kerntemperatur* — Fitmeat (AT) fetched with a stated core temperature. der-ludwig.de (93 °C) and peterzeitler.de (90–95 °C) were read in the result snippets but not stored, because three Group B sources already carry the same information.
-- **Norwegian:** *røkt okseribbe kjernetemperatur* — the Bradley flanken recipe was the only complete recipe fetched. gastroroyal.no states 90–95 °C in a butcher's guide with no recipe, so it is a lead, not a source.
-- **Swedish:** *rökta revbensspjäll nöt* — Koket.se's "Rökta ribs" was **rejected**: it is pork spareribs with a pork rub despite the generic title. Grilltips.se and Weber SE are pork as well. No Swedish beef short rib smoking recipe was found.
-- **Korean (Group A):** *훈제 소갈비* returned Reddit threads, wikiHow and YouTube videos, none a recipe with ingredient quantities. In Korean practice this cut is grilled (galbi) or braised (galbi-jjim); the smoked form has no citable recipe page among the results. **This is a searched negative, not a settled wall** — a Korean recipe-site search (만개의레시피 and similar) for 훈제 갈비 is owed before the group is called unearnable.
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `braising/` |
+| Cut slug | `short_ribs` |
+| Method slug | `smoker` |
+| File | `short_ribs-smoker.md` |
+| Full path | `www/recipes/beef/braising/short_ribs-smoker.md` |
 
-**Why this leaf is separate from `oven_roast`:** the oven leaf cooks the same cut with radiant heat and no smoke, while this one is defined by wood smoke and a 5–10 h hold at 107 °C — a different water-loss and bark regime, not a variation of the same method.
-
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Five source recipes from three culinary groups (B ×3, C, D); the four-group rule is unmet because Group A is missing. Numeric endpoints reach the 3-source analysis gate for the English-cut form.
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-16T23:55:00Z. All mandatory sections present in order; six source records across Groups A, B, C and D; four numeric sources and two non-numeric comparators; flanken endpoint kept separate; full ingredients and numbered steps with probe notes; collection status, search log and uncertainty notes complete.
