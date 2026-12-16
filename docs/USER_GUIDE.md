@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.11.0.43 · Home Assistant 2024.1.0+
+> **Version:** 0.11.1.1 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -806,6 +806,7 @@ mutton shoulder 1815, lamb loin roast 2655.
 0.11.0.42 rated bell peppers, cabbage and cauliflower. The bell-pepper and cauliflower air-fryer leaves were rebuilt on six fetched recipes each, two fetched sautéed-pepper recipes replaced one adapted record, and three copied English profiles were rewritten. Readings: bell peppers 1450, cabbage 1698, cauliflower 1290.
 0.11.0.43 improved the six cuts with the highest improvement potential under the new system and registered the cooking methods the research discovered. Lamb neck filet 1975: braise, pan sear and slow cooker were brought to four sources each and oven roast was added. Reindeer loin 2063: oven roast and pan sear were brought to four numeric sources with temperature consensus, and grill and sous vide were added. Ostrich fillet 2127: grill and pan sear were completed, the unsourced profile figures were removed, and oven roast was added. Whole salmon 2286: oven bake and grill were rebuilt, the smoker stub became a real whole-fish leaf, and poach, steam and salt bake were added. Kangaroo fillet 2295: pan sear and grill were completed and sous vide was added. Venison shoulder 2127: braise and oven roast were completed, slow cooker was rebuilt, and smoker was added. The improvement potential values are lamb neck filet 1975, reindeer loin 2063, ostrich fillet 2127, whole salmon 2286, kangaroo fillet 2295, venison shoulder 2127. These values measure missing evidence, not quality, and they are not targets.
 0.11.1.0 removes the research rating and improvement-potential number. The next cut is the one that has waited longest since its last update, listed by `python3 scripts/oldest_cuts.py`. Cut and leaf files now carry `culinary_groups` (A–D) in frontmatter, and the cut card shows the groups covered by the cut and its method leaves. The research flow uses fixed Top, Planner, Researcher and Reviewer role files in `RESEARCH_ROLES/` and `RESEARCH_PROTOCOL_V2.md`. Better cut files from the protocol tests were salvaged into the tree: roasted beets, short ribs, monkfish, beef shank, pork sausage, roasting joint, goose leg and roasted carrots. Release notes now include a real What's new summary from the version history.
+0.11.1.1 registers appliance_power_off and appliance_start, so the services advertised in services.yaml can be called from automations and the panel. It also adds a regression test that checks every advertised service is registered.
 
 
 #### Example
