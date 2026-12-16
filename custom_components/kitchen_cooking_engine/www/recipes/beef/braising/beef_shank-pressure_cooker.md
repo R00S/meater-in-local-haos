@@ -9,7 +9,7 @@ cut_type: Braising Cuts
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 2
-culinary_groups: [A, B, C]
+culinary_groups: [A, B, C, D]
 -->
 # Beef Shank × Pressure Cooker — Recipe Temperature Research
 
@@ -20,9 +20,9 @@ four hours for happens in 30–50 minutes at full pressure (up to 60 minutes for
 drives moisture into the connective tissue. The cut suits the method completely — dense shank is exactly the kind
 of muscle that rewards pressure rather than punishes it, and the marrow bone gives the sauce its body while the
 slices keep their shape under the string. Carryover is zero: the meat stays in the pot until the pressure is
-released, and the eight records below all rest it in the sauce, not on a board.
+released, and the nine records below all rest it in the sauce, not on a board.
 
-The finding of this leaf is what the records do *not* say. Eight pages, eight timings, and **not one of them probes the meat**. Pressure cooking is timed by the clock and judged by feel in every source here — a fork, tongs, a knife or "pulls off the bone"; the probe has no
+The finding of this leaf is what the records do *not* say. Nine pages, nine timings, and **not one of them probes the meat**. Pressure cooking is timed by the clock and judged by feel in every source here — a fork, tongs, a knife or "pulls off the bone"; the probe has no
 part in the method as these cooks practise it, and that silence is the open question this leaf leaves behind.
 
 ## Styckesprofil
@@ -31,7 +31,7 @@ Tryckkokaren är genvägen för oxlägget: samma omvandling av kollagen till gel
 fyra timmar för tar 30–50 minuter vid fullt tryck (upp till 60 minuter för mycket tjocka lägg), eftersom den slutna grytan håller vätskan över 100 °C och
 driver in fukt i bindväven. Lägget passar metoden helt och hållet, och märgbenet ger såsen kropp medan skivorna
 håller formen tack vare snöret runt dem. Eftervärmningen är noll: köttet står kvar i grytan tills trycket släppts.
-Ingen av de åtta sidorna mäter innertemperaturen — de tidsstyr och bedömer känslan (gaffel, tång, kniv eller att köttet lossnar från benet), och den tystnaden är den
+Ingen av de nio sidorna mäter innertemperaturen — de tidsstyr och bedömer känslan (gaffel, tång, kniv eller att köttet lossnar från benet), och den tystnaden är den
 öppna fråga som det här bladet lämnar efter sig.
 
 ## Source recipes
@@ -301,9 +301,40 @@ immediately, with no natural release at all — the opposite end of the leaf's r
 
 ---
 
-## Temperature discussion
+### 9. Говяжьи голяшки в скороварке (Beef Shanks in a Pressure Cooker, with Mushrooms and Sour Cream) — Алексей Рогозин (Koolinar.ru)
+**Source**: Алексей Рогозин (Alexey Rogozin), «Говяжьи голяшки в скороварке, говядина с грибами», Koolinar.ru; https://www.koolinar.ru/recipe/view/167844 (fetched 2026-12-15; re-fetched and confirmed 2026-12-15 via https://koolinar.ru/recipe/view/167844 — the www host returned HTTP 503; published 27 October 2021).
+**Tradition**: Russian home cooking («Кухня: Домашняя») · **Culinary Group D** (Russian). **Source strength**: recipe-community page with a named author.
+**Serves**: the page's own field reads «Порций в рецепте: 1» (not meaningful) · **Prep / Cook**: not stated; the only timing is the pressure time
 
-Eight records, eight timings, and no probe among them.
+**Temperature guidance** (as the source states it):
+- «Включаем скороварку и готовим под давлением 50 минут.» — "Switch on the pressure cooker and cook under pressure for 50 minutes."
+- No pressure level, no release time, no doneness cue and no internal temperature are stated anywhere on the page.
+- **Verification (2026-12-15)**: the page was re-fetched and the 50-minute statement confirmed verbatim — «Включаем скороварку и готовим под давлением 50 минут.» The same fetch confirms the title (H1 «Говяжьи голяшки в скороварке говядина с грибами»; the browser title carries the comma), the author Алексей Рогозин, «Создан: 27 октября 2021, 09:41», «Кухня: Домашняя», «Порций в рецепте: 1», the ingredient quantities and six step photos. The earlier HTTP 503 was host-specific: `www.koolinar.ru` failed, `koolinar.ru` served the page.
+
+**Ingredients**
+- говяжьи голяшки (beef shanks) — 1.4 kg
+- шампиньоны (button mushrooms) — 400 g
+- лук репчатый (onion) — 300 g
+- сметана (sour cream) — 150 g
+- пшеничная мука, соль, перец, растительное масло — listed without quantities ("to taste")
+- 1 стакан тёплой воды (1 cup warm water)
+
+**Method** (the source prints these as unnumbered steps with six step photos)
+1. Salt and pepper the shanks on all sides and dredge them in wheat flour.
+2. Heat a frying pan well and brown the shanks on both sides to a good golden crust.
+3. Separately soften the onion, cut into half-rings.
+4. Add the mushrooms, cut in four, and fry until done.
+5. Add the sour cream, salt and pepper.
+6. Put the shanks into the pressure-cooker vessel, pour the mushroom sauce over them and add one cup of warm water.
+7. Switch on the pressure cooker and cook **under pressure 50 minutes**.
+**Pull temperature: not stated by source.** No fork, knife or tongs test is given at all — the page stops at the 50-minute timer, so the leaf's nine records still carry no probe figure.
+**What the source adds**: the leaf's first Group D record, and the only one that pressure-braises shank in a sour-cream and mushroom sauce — a Russian home-kitchen idiom rather than an Italian osso buco. It gives one plain 50 minutes with no thickness split, no cooker-type offset and no release instruction, which sits at the top of the leaf's 30–50 minute band with no stated end point.
+
+---
+
+## Temperature consensus
+
+Nine records, nine timings, and no probe among them.
 
 | Source | Cooker | Pressure time | Release | Stated internal temperature |
 |---|---|---|---|---|
@@ -315,6 +346,7 @@ Eight records, eight timings, and no probe among them.
 | Two Cloves In A Pot (nihari) | Instant Pot | 35 min | not stated | none — "until the meat is tender" |
 | I Heart Umami (Taiwanese) | Instant Pot | 35 min | 25–30 min natural | none — "gentle resistance" (sliceable intent) |
 | Shipley Farms | electric / stovetop | 50 min (45 small, 60 thick; −10 stovetop) | 20 min natural, then quick | none for doneness; quotes USDA FSIS 145 °F safety floor |
+| Koolinar (Rogozin, Russian) | скороварка (type not stated) | 50 min | not stated | none — no test given |
 
 **Consensus**: **30–50 minutes at high pressure for standard-thickness shanks, up to 60 minutes for very thick ones (spread 30 minutes; about 10 minutes less in a
 stovetop cooker), plus 0–30 minutes of natural release, and feel (not a thermometer) as the only test.** The spread is 30 minutes of
@@ -322,14 +354,42 @@ pressure time, 30 minutes of release and two different doneness intents — fork
 (Nihari, Shipley Farms, the Italian-osso-buco records) against deliberately firm and sliceable for a chilled
 Taiwanese appetiser (I Heart Umami: 35 minutes, 25–30 minutes natural release, an explicit warning against quick
 release). No page states a doneness internal temperature, and the one regulator figure on the leaf (USDA FSIS
-145 °F, quoted by Shipley Farms) is a safety floor, not an end point.
+145 °F, quoted by Shipley Farms) is a safety floor, not an end point. The new Group D page (Koolinar) sits at 50 minutes inside the band and states neither a release time nor any test, so the consensus range and the "feel, not a thermometer" finding are unchanged.
 
-**Gate note**: none of the eight records states a doneness internal temperature; DadCooksDinner is kept for its
+**Gate note**: none of the nine records states a doneness internal temperature; DadCooksDinner is kept for its
 two cooker timings and Shipley Farms for its thickness-based timings and its quoted USDA FSIS 145 °F safety
-floor. All eight are complete recipes with quantities and steps, so they pass the collection gate; they simply
+floor. All nine are complete recipes with quantities and steps, so they pass the collection gate; they simply
 carry no numeric end point.
 
-**Group spread**: five Group B pages (DadCooksDinner, American; MadGuru's Italian page; Canadian Food Focus, Canadian; Simply Delicious, South African publication of an Italian dish; Shipley Farms, American farm page), two Group A pages (Pakistani nihari, Taiwanese braised shank), one Group C Moroccan page. No Group D pressure-cooked shank was fetched.
+**Group spread**: five Group B pages (DadCooksDinner, American; MadGuru's Italian page; Canadian Food Focus, Canadian; Simply Delicious, South African publication of an Italian dish; Shipley Farms, American farm page), two Group A pages (Pakistani nihari, Taiwanese braised shank), one Group C Moroccan page, one Group D page (Koolinar, Russian home cooking).
+The Group D record is now filled: Rogozin braises голяшки in a sour-cream and mushroom sauce, 50 minutes under pressure, with no stated release, temperature or doneness test.
+
+## Search log — Group D pass (2026-12-15)
+
+**Terms tried** (Russian, Polish, Swedish, Norwegian, Danish, Ukrainian):
+`говяжья голяшка скороварка рецепт`, `голяшка говяжья скороварка пошаговый рецепт с фото`,
+`"голяшка" "скороварке" рецепт мультиварка тушение говядина автор`, `холодец из говяжьей голяшки в скороварке рецепт`,
+`"в скороварке" голяшка говядина тушеная "минут"`, `povarenok / 1000.menu / iamcook голяшка скороварка`,
+`gicz wołowa szybkowar przepis`, `szybkowar gicz wołowa duszona przepis`, `oxlägg tryckkokare recept`,
+`oksele trykkoker oppskrift`, `oksebov trykkoker opskrift`, `гомілка скороварка рецепт`.
+
+**Fetched and filed**: Koolinar.ru, Алексей Рогозин (record 9 above) — the single new Group D record.
+
+**Fetched and rejected**:
+- Gastronom.ru, «Холодец в скороварке» — https://www.gastronom.ru/recipe/58054/holodec-v-skorovarke (fetched 2026-12-15; published 18 December 2023). Real 2-hour скороварка recipe with quantities and numbered steps, but the cuts are свиная ножка and говяжья рулька (pork trotter, beef knuckle), not shank — wrong cut.
+- Sakhalin-news.ru, «Говяжья голяшка в скороварке: мягкое мясо и насыщенный бульон» — https://sakhalin-news.ru/society/2026/12/12/113083.html (fetched 2026-12-15; dated 12 December 2026). No named author, liquid given only as "in the quantity stated in the cooker's manual", time hedged as «около 50 минут» with no doneness test — rejected under the source rubric (no author or publication of standing).
+- Searched but not filed as records: 1000.menu, iamcook.ru (osssobuko in a мультиварка, no pressure), vkusnyblog.com, nyamkin.ru, gastronom.ru holodets pages — all braised, boiled or non-pressure multicooker, i.e. the wrong method for this leaf.
+- Kept as a next-pass candidate, not filed (mixed meats, device-programme timing): Photorecept.ru, KaterinaNika06, «Рецепт холодца в мультиварке-скороварке» — https://www.photorecept.ru/recipe/recept-xolodca-v-multivarke-skorovarke (fetched 2026-12-15; published 24 November 2018). Contains 1 kg говяжья голяшка на кости in a мультиварка-скороварка with named author, quantities and five numbered steps, and a real doneness cue (meat comes off the bones; the broth sets without gelatine), but it also carries half a chicken and a turkey wing and gives no pressure minutes — only the device's «холодец» programme plus 10 minutes, with a total cook time of 150 minutes.
+
+**Negative searches**: no Polish (`szybkowar` + `gicz wołowa`), Swedish (`tryckkokare` + `oxlägg`), Norwegian or Danish pressure-cooker beef shank recipe was returned in any query run; the Russian-language searches for a pressure-cooked голяшка in the Ukrainian or Belarusian press returned nothing usable.
+
+**Uncertainty notes**:
+- Koolinar states no pressure level (only «под давлением»), no release instruction, no cooker type (stovetop or electric), no doneness cue and no internal temperature; flour, salt, pepper and oil are listed without amounts, and the page's servings field reads 1 portion. Re-fetched 2026-12-15 on the non-www host: the 50-minute statement is confirmed verbatim, so the record stands unchanged and no verification limit remains.
+- Group D is not a guess: the page is a Russian-language Russian home recipe filed under «Кухня: Домашняя».
+
+## Summary
+
+Pressure cooking turns cross-cut beef shank fork-tender in 30–60 minutes at high pressure plus 0–30 minutes of natural release, with the marrow melting into the sauce and the slices holding shape under their string. It is the fastest route to the same collagen conversion a braise needs hours for, and the nine records here are timed by the clock and judged by feel rather than by a probe. Choose it when time is short and the sauce matters; choose a low oven braise when you want a slower, more concentrated sauce.
 
 ## Tree position
 

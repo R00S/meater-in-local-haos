@@ -9,7 +9,7 @@ cut_type: Braising Cuts
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 2
-culinary_groups: [A, B, D]
+culinary_groups: [A, B, C, D]
 -->
 # Beef Shank × Slow Cooker — Recipe Temperature Research
 
@@ -191,6 +191,77 @@ Slowcookern gör samma sak som grytbrässeringen men utan tillsyn: den håller v
 
 ---
 
+### 6. Slow Cooker Adobado Braised Beef Shanks — Rumba Meats®
+**Source**: Rumba Meats® recipe, "Slow Cooker Adobado Braised Beef Shanks"; https://rumbameats.com/recipe/slow-cooker-adobado-braised-beef-shanks (fetched 2026-12-15; published 14 August 2020).
+**Tradition**: Mexican-American adobo home cooking, US producer publication — **Culinary Group B** (Latin American is not named in the protocol's A–D group definitions, so the doubt is recorded). Same publication family and tradition as record 5.
+**Source strength**: producer-owned brand page; no named human author on the page (record 5 on the same site names Oriana Romero, this one does not).
+**Serves**: 4 · **Prep**: 25 min · **Cook**: 6.5 hr (low) plus optional searing
+**Temperature guidance** (as the source states it):
+- "Cover and cook on low heat for 6 hours, or until shanks reach an internal temperature of 160ºF and meat is tender, yet not falling off the bone."
+- 160 °F (71 °C) again — the same figure as record 5, on a second page of the same producer's site, after 6 hours on low and for meat the page says is "not falling off the bone". Recorded as a disagreement with the 92–94 °C band, not averaged.
+
+**Ingredients**
+- Rumba Meats® Beef Cross-Cut Hind Shank (2 packages)
+- ½ cup ancho chili powder
+- 1 quart bone broth
+- ½ cup raisins
+- 1 cup frozen orange juice concentrate, thawed
+- 2 chipotle peppers, from canned chipotle peppers in adobo sauce, roughly chopped
+- 2 tablespoons white vinegar
+- 2 medium yellow onions, thinly sliced
+- 2 tablespoons chopped garlic in water
+- 1 tablespoon cumin
+- Kosher salt to taste
+- Cooked rice, as needed
+
+**Method**
+**Recipe note (the source's own browning instruction):** "To maximize flavor, brown shanks before placing in slow cooker. Heat 2 tablespoons vegetable oil in a skillet, add shanks and cook on medium high heat until browned on both sides, about 4 minutes on each side."
+1. Place beef hind shanks, chili powder, broth, raisins, orange juice concentrate, chipotle peppers, vinegar, onions, garlic and cumin in slow cooker. Season with salt.
+2. Cover and cook on low heat for 6 hours, or until shanks reach an internal temperature of 160ºF and meat is tender, yet not falling off the bone.
+3. Serve shanks over cooked rice, topped with sauce from slow cooker.
+**What the source adds**: a second numeric slow-cooker page from the same producer, again at 160 °F (71 °C), after only 6 hours on low and with the meat explicitly "not falling off the bone" — plus an adobo accent (ancho chili, chipotle, orange juice concentrate, raisins) no other record here uses.
+
+---
+
+### 7. Moroccan Beef Shank — Chef Ali (Whitt's Place)
+**Source**: Chef Ali, "Moroccan Beef Shank", Whitt's Place at Century Farm Meat (Tazewell, Tennessee, US); https://whittsplace.com/recipes/moroccan-beef-shank/ (fetched 2026-12-15; published 7 December 2022).
+**Tradition**: Moroccan (North African), written and published by a US farm-butcher shop — **Culinary Group C** (Moroccan is named in the protocol's Group C definitions). Doubt recorded: the author is a US butcher-shop chef writing a Moroccan-spiced recipe, not a Moroccan cook, so the group follows the recipe's flavour tradition rather than the author's origin.
+**Source strength**: specialist butcher-shop page with a named author (first name only: "Chef Ali").
+**Serves**: 6 · **Prep**: not stated by source · **Cook**: 8–12 hr (low)
+**Temperature guidance** (as the source states it):
+- No internal temperature anywhere on the page: "Cook on low for 8–12 hours, until the meat falls off the bone."
+- **Pull temperature: not stated by source.** Doneness cue, verbatim: "until the meat falls off the bone".
+- **Final serving temperature: not stated by source.**
+- Probe insert: not stated by source — this is a timed, fork-tested slow-cooker page, not a probe method.
+
+**Ingredients**
+- 5–6 pound beef shank (about 2.3–2.7 kg)
+- 2 tablespoons Amish butter
+- 1 large onion, sliced
+- 6 carrots, cut into 1-inch pieces
+- 1 bag chopped dates (no weight given on the page)
+- 2 cans fire-roasted tomatoes
+- 4 tablespoons Hancock Farms honey
+- 4 garlic cloves
+- 2 tsp cinnamon
+- 1 tsp cumin
+- 1 tsp chili powder
+- 1/2 tsp nutmeg
+- 1/2 tsp paprika
+- 1 tsp salt
+- 1 tsp pepper
+- A few dashes of hot sauce
+
+**Method**
+1. Sprinkle the shank with salt and pepper. Melt the butter and brown the shank on all sides in a pan.
+2. In a bowl, mix the spices together along with the honey and tomatoes until combined.
+3. Add the sliced onions, dates, carrots, and the honey-tomato-spice mix to a large slow cooker and top with the shank.
+4. Cook on low for 8–12 hours, until the meat falls off the bone. Mix in the bone marrow from the shank to take it to the next level.
+5. Serve over couscous or mashed potatoes.
+**What the source adds**: the leaf's first Group C record, the widest low-setting window here (8–12 hours) for a whole 5–6 lb shank, a marrow-stirred-into-the-sauce finish, and a sweet-savoury Moroccan spice build (cinnamon, cumin, nutmeg, paprika, dates, honey, fire-roasted tomatoes, hot sauce) — with no number attached.
+
+---
+
 ## Tradition coverage and temperature discussion
 
 | Record | Tradition | Group | Stated pull |
@@ -200,22 +271,59 @@ Slowcookern gör samma sak som grytbrässeringen men utan tillsyn: den håller v
 | Bittman, *How to Cook Everything Fast* | American | B | 92–94 °C |
 | Nguyen, *Vietnamese Food Any Day* (slow-cooker variation) | Vietnamese | A | 92–94 °C |
 | Romero, Rumba Meats | Latin American (Venezuelan), US publication | B | 160 °F (71 °C) |
+| Rumba Meats® test kitchen, Adobado shanks | Mexican-American, US publication | B | 160 °F (71 °C) |
+| Chef Ali, Whitt's Place | Moroccan, US publication | C | not stated by source (falls off the bone) |
 
-**Groups: A, B, D.** Five records. The four book records cook 8–9 hours on LOW and pull at 92–94 °C — the
+**Groups: A, B, C, D.** Seven records. The four book records cook 8–9 hours on LOW and pull at 92–94 °C — the
 tightest agreement in the tree for a slow cooker, and the same band the braise leaf reaches at 150–165 °C.
+**Disagreement**: the two Rumba Meats pages — record 5 (Oriana Romero's red-wine hind shank, 8 hours on low) and
+record 6 (the producer's adobado shanks, 6 hours on low) — are the only slow-cooker pages on this leaf that state
+a numeric internal temperature, and both give 160 °F (71 °C). That is a safety-style figure far below the
+92–94 °C band the four book records pull at, and record 6 states it for meat that is explicitly "not falling off
+the bone"; the two figures are recorded as a disagreement and not averaged — the leaf's 92–94 °C band stands as
+the pulled-shank end point, and 160 °F is kept as what its own sources state.
+Measured against the cut file's `pulled` band (88–96 °C / 190–205 °F), 160 °F clears the cut's 63 °C (145 °F)
+USDA safety floor but sits well below the band the four book records and the cut's own `recommended_doneness`
+describe; the seventh record, Chef Ali's Moroccan shank at Whitt's Place, states no internal temperature at all —
+its cue is "until the meat falls off the bone" after 8–12 hours on low.
 
-**Disagreement**: the fifth record, Oriana Romero's Rumba Meats hind shank, is the only page on this leaf that
-states a numeric internal temperature, and it gives 160 °F (71 °C) after 8 hours on low. That is a safety-style
-figure far below the 92–94 °C band the four book records pull at; it is recorded as a disagreement and not
-averaged — the leaf's 92–94 °C band stands as the pulled-shank end point, and 160 °F is kept as what its own
-source states.
-
-**What the leaf does not carry**: there is no Group C record here, and none of the four book records was written by a
-cook who had to find the end point without a probe. Every one of them builds the probe into the method, which is a
-different proposition from the four slow-cooker pages written for cooks who time it and lift the lid.
+**What the leaf does not carry**: the Group C record that now closes the group spread carries no number, so no
+Group C kitchen on this leaf states a probe or thermometer figure; and none of the four book records was written by a
+cook who had to find the end point without a probe.
+Every one of them builds the probe into the method, which is a
+different proposition from the three US slow-cooker pages written for cooks who time it and lift the lid.
 
 **Caveat**: the records cite published books or adaptations of them; their figures are as the earlier pass
 recorded them and were not re-verified against the printed pages in this pass.
+
+## Summary
+The slow cooker turns cross-cut beef shank into spoon-tender, gelatin-rich meat with almost no attention: sealed, humid heat dissolves the connective-tissue ring while the marrow melts into the braising liquid, and nothing browns on its own. It is an excellent match for this cut if you sear first and accept that the appliance and a fork, not a thermometer, decide when the shank is done. The cook trades the oven braise's crust and stovetop sauce reduction for hands-off hours, and the price is a pot of thin liquid that has to be reduced separately. Choose it when time is plentiful and attention is not; choose the oven or the pressure cooker when you want browning and a tighter, sauce-driven result.
+
+## Collection status and search log
+**Records**: 7 (records 1–7) · **Numeric sources**: 6 (records 1–6) · **Non-numeric comparators**: 1 (record 7, Chef Ali / Whitt's Place — "until the meat falls off the bone", no temperature stated). Groups A, B, C, D.
+**Method-boundary check**: every record above cooks a bone-in cross-cut beef shank in an electric slow cooker on LOW. Pages using another method were kept out of this leaf (Dutch-oven and pot braises, stockpot simmers, pressure-cooker versions).
+
+**Accepted this pass**
+- Rumba Meats® "Slow Cooker Adobado Braised Beef Shanks" (published 14 August 2020) — numeric, 160 °F (71 °C). https://rumbameats.com/recipe/slow-cooker-adobado-braised-beef-shanks
+- Chef Ali, Whitt's Place, "Moroccan Beef Shank" (published 7 December 2022) — Group C, non-numeric. https://whittsplace.com/recipes/moroccan-beef-shank/
+
+**Rejected this pass**
+- lazypotrecipes.com "Slow Cooker Whole Beef Shank Recipe", "Beef Center Cut Shank Slow Cooker Recipe", "Beef Shank Bone-In Slow Cooker Recipe" (credited to Travis Campbell) — three near-identical pages with forward-dated timestamps and no verifiable test record; rejected as unverifiable/suspected generated content even though they state 195–205 °F and 200–205 °F.
+- crockpotdays.com "Osso Bucco Recipe Slow Cooker" — its "200°F / 93°C" is stated as an appliance setting, not an internal temperature; no named author; rejected.
+- meatrecipezone.com "Best Methods for Cooking Beef Shanks" — roundup plus temperature chart, not a recipe record.
+- Girl Carnivore "Slow Cooker Beef Shank Ragu" (Kita Roberts, 25 October 2024) — complete recipe with quantities and numbered steps, but no numeric temperature and the Italian tradition is already carried by record 1; not added.
+- Serious Eats "Slow-Cooker Beef Shank Osso Buco With Lemon-Parsley Gremolata" (Jennifer Olvera, 2014) — complete recipe, Italian tradition, no numeric temperature; not added.
+- ThinkBeef "Moroccan Beef Shank Tagine Style" — Dutch oven, 2¾ hours; wrong method for this leaf.
+- Canadian Living "Slow Cooker Moroccan-Style Lamb Shanks"; Caroha "Braised Moroccan Lamb Shanks" — lamb shank, a different cut.
+
+**Negative searches (2026-12-15)**
+- EN `slow cooker beef shank "internal temperature" 200°F recipe`; `"beef shank" crockpot "195°F" OR "205°F" fork tender`; `slow cooker osso buco beef shank "200 degrees" OR "195 degrees" tested fork tender` — no named-author or named-publication slow-cooker shank recipe stating 190–205 °F; only the rejected pages above and oven-braise pages (Girl Carnivore's braise at 195–205 °F, Grassland Beef roundup).
+- EN `beef council slow cooker beef shank osso buco "195°F" OR "200°F" fork tender` — Beef Loving Texans' beef osso buco is a stockpot simmer with no numeric pull temperature.
+- FR `"jarret de boeuf" slow cooker recette marocain` — no French-language slow-cooker beef shank recipe returned; only English/US pages.
+- EN `slow cooker beef shank Moroccan tagine recipe`; `Taste of Maroc slow cooker beef shank tagine recipe` — no Moroccan slow-cooker beef shank recipe from a Moroccan-food author was found; the only Group C match is the US butcher-shop recipe now recorded as record 7.
+- TR/FA/NG `Turkish slow cooker beef shank recipe`; `Persian slow cooker beef shank recipe mahiche`; `slow cooker beef shank Nigerian recipe` — nothing usable; lamb shanks and pot braises only.
+
+> ⚠️ **Uncertainty**: the group spread is now closed (A, B, C, D), but the Group C record states no internal temperature, so no Group C kitchen on this leaf contributes a number. The only two numeric figures outside the book band are 160 °F (71 °C) from two pages of the same producer site, which is a single source voice, not two independent traditions. No numeric figure has been averaged, converted or invented.
 
 ## Tree position
 
