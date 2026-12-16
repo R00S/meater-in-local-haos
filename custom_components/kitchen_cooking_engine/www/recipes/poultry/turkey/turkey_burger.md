@@ -24,7 +24,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 1766
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 2
@@ -49,16 +48,10 @@ Kalkonburgare görs med fördel på grovmalt kalkonlår, som har mer fett och bi
 - [Grill](./turkey_burger-grill.md) — 4 sources; method profile rewritten 2026-12-15; groups B and D
 - [Pan Fry](./turkey_burger-pan_fry.md) — 4 sources; groups B and D
 
-## Improvement potential
-
-1766
-
-Improvement potential measured 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + 3 finished leaves 288 + 13 leaf recipes 400 [air fryer 5: 144; grill 4: 128; pan fry 4: 128] + 7 leaf groups 224 + 3 leaf descriptions × 2 languages 192 + 2 leaf temperature discussions 64 + 3 leaf behaviour descriptions 96 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1766**.
+## Open gaps
 
 ### Improvement priorities
 
 1. Group C is missing from the whole cut, and the grill and pan-fry leaves cover only Groups B and D. Add a Caribbean, African, Turkish or Levantine turkey burger.
 2. The grill leaf now has its own method profile instead of the cut profile.
 3. Only the air-fryer leaf has Group A (MyIndianStove, 160 °F pull → 165 °F rested). The other leaves remain European/North American.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -24,7 +24,6 @@ doneness:
   max_f: 145
   usda_safe: true
   recommended: true
-improvement_potential: 1919
 cooking_methods_researched: 1 # Survey completed 2026-10-26 on fetched pages. Declared + leafed: oven_roast (rewritten, 4 sources) and smoker (stub replaced, 3 sources, newly registered in the cut file). Queued leads (need full recipe text before declaring): slow_cooker (Spend With Pennies' crock-pot ham was fetched but its card did not render — glaze quantities missing; Kawaling Pinoy links to its own slow-cooker pineapple ham, unfetched), boil/poach as a standalone method (the Danish record boils a smoked ham 35-40 min before glazing and the Filipino record poaches 50-60 min — both are currently recorded inside the oven_roast leaf as first stages rather than as a separate leaf), grill (no fetched record), air_fryer (ham steaks only — a different cut form). Documented searched-negative 2026-10-26: Culinary Group C — a Caribbean Christmas ham search returned only thisbagogirl.com, whose recipe bakes an UNCURED fresh ham to 145 F (a different product), so it is not counted; cookingwithria.com (Trinidad) was fetched and its recipe body did not render.
 quality_assessed: 2026-10-26
 rest_time_min: 10
@@ -80,9 +79,7 @@ Rökt skinka är grisens bakben som saltats och rökts, och den är oftast färd
 - [Smoker](./cured_ham-smoker.md) — 4 sources (US ×3, Canada); ✅ count met, distinct open; carries the 140 °F vs 120 °F divergence
 - [Slow Cooker](./cured_ham-slow_cooker.md) — 4 sources (US ×4); ✅ count met, distinct open; 140 °F consensus with one 145 °F card
 
-## Improvement potential
-
-Improvement potential measured **1919** on 2026-12-15 under the current potential scale. The cut has three finished method leaves — oven roast, smoker and slow cooker — with **12 source records** across **5 culinary-group placements** (oven A/B/D, smoker B, slow cooker B). All three leaves meet the four-record floor. The remaining gaps keep the improvement potential below the top of the scale: Culinary Group C is still absent from the whole cut, there is no Group A record on the moist-heat methods, and `cooking_methods_researched` stays 0 because boil/poach and grill have not been leafed.
+## Open gaps
 
 ### Integrity work recorded this pass
 
@@ -105,5 +102,3 @@ a band the cut does not define (its only range is `heated_through`, 57–63 °C)
 2. Distinct-tradition depth on the smoker and slow-cooker leaves: one UK/European record on each would close the distinct-tradition gate (Canadian Napoleon already gives the smoker two traditions).
 3. Add a fourth method leaf: `boil`/poach is the cheapest because the Danish oven record and the Filipino oven record already contain full boil/poach stages; the smoker leaf could also support a `grill` variant.
 4. The 120 °F finish in smoking-meat.com should be revisited if this cut ever gets a pasteurisation-style doneness pass — it is a legitimate reheat temperature for an already-cooked ham but sits well below the registry's floor.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -47,7 +47,6 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 2399
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-27
 rest_time_min: 5
@@ -71,11 +70,7 @@ Renbiff är en skiva av renfilén eller av sadelryggen, de två snitt som lämpa
 | Grill | [grill](./reindeer_steak-grill.md) | 4 | D (Swedish, Danish, Finnish), B (American) | ✅ count met, distinct met |
 | Pan sear | [pan_sear](./reindeer_steak-pan_sear.md) | 4 | D (Swedish ×2, Finnish ×2) | ✅ count met · ⚠️ distinct row open |
 
-## Improvement potential
-
-**2399** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 192 leaves (grill and pan sear, 96 each), 256 records (four in each leaf at 32 each), 96 culinary groups (two in the grill leaf — Group B and Group D — and one in the pan sear leaf), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from the 54 °C pull to the drying point above 65 °C), and 192 leaf certificate rows (96 for each leaf).
+## Open gaps
 
 ### What is open
 
@@ -83,5 +78,3 @@ The rows it counts: 128 cut file, 192 leaves (grill and pan sear, 96 each), 256 
 2. `cooking_methods_researched` stays 0 — sous vide, smoker and braise for the steak were not searched on 2026-12-14.
 3. The cut file has no recipes of its own.
 4. Culinary Group A and C have no record on this cut of any kind.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

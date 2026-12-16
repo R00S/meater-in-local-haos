@@ -31,7 +31,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: -193
 cooking_methods_researched: 1
 quality_assessed: 2026-11-01
 rest_time_min: 10
@@ -135,49 +134,7 @@ Tjocka revben är den främre delen av grisens revbenkorg — de tjocka revbenen
 Leaves are measured against the gate as revised on 2026-11-01: collection asks for 4–6 fully saved sources, analysis opens at three sources stating a numeric internal temperature, and a source that states no temperature is kept as a comparator instead of being excluded or converted. Nine of the ten leaves now meet the collection count; Charcoal Grill was created at 3 and is the one leaf short. On numbers, Smoke holds 4, Sous Vide 4, Oven Roast 2, Grill 2, and Braise, Slow Cooker, Pressure Cooker and Charcoal Grill hold 1 each — so **Smoke and Sous Vide are the two leaves whose analysis sections are written**, and the other eight keep collecting. Steam and Air Fryer hold none, which is a property of those methods rather than of their sources: neither an air fryer's display nor a steamer's timer is a probe, and the traditions that steam and air-fry ribs do not publish core temperatures.
 
 The pattern is a property of the corpus, not a gap in the search: outside Europe and North America these traditions judge doneness by time and fork-tenderness rather than by a probe. Of the forty-six sources stored across the ten leaves, sixteen state a numeric internal temperature or cook-target temperature (Swedish, Japanese, Thai, Korean, Indian, Levantine, German, Chinese, Brazilian and American traditions among them), while the other thirty state their own cues in their own words — and every search that looked for a core temperature in a language that does not publish one is recorded in the relevant leaf's search log, so the absence is documented rather than assumed.
-## Improvement potential
-
-**−193** — measured 2026-11-01 against `IMPROVEMENT_POTENTIAL_SYSTEM.md`, applying its rows verbatim. The 0–20 value is discarded, and the 95 recorded earlier the same day is withdrawn because it left the Swedish leaf rows out.
-
-| Reduction | Instances | Points | Deducted |
-|---|---|---|---|
-| Cut file exists | 1 | 128 | 128 |
-| Finished cut-method leaves (Smoke, Sous Vide) | 2 | 96 | 192 |
-| Stub cut-method leaves | 8 | 8 | 64 |
-| Verified recipes in this cut file | 0 | 64 + 32 per group | 0 |
-| Verified recipes and culinary groups in the leaves | see the leaf table | 32 + 32 per group | 2 496 |
-| Culinary preferred temperatures of the cut | 1 | 64 | 64 |
-| Safe temperatures | 1 | 32 | 32 |
-| Meat and fat behaviour at different temperatures — cut file, English and Swedish | 2 | 96 | 192 |
-| Meat and fat behaviour at different temperatures — leaf rows, English | 2 | 32 | 64 |
-| Meat and fat behaviour at different temperatures — leaf rows, Swedish | 4 | 32 | 128 |
-| Method and tradition description — leaf rows, English | 2 | 32 | 64 |
-| Method and tradition description — leaf rows, Swedish | 5 | 32 | 160 |
-| Method-specific preferred temperatures — leaf rows, English | 2 | 32 | 64 |
-| Method-specific preferred temperatures — leaf rows, Swedish | 0 | 32 | 0 |
-| **Deducted** | | | **3 648** |
-
-3455 − 3 648 = **−193**. Negative readings are allowed by the system and this one is not clamped.
-
-| Leaf | Recipes | Culinary groups | Deducted |
-|---|---|---|---|
-| Oven Roast | 6 | A/B/C/D | 320 |
-| Grill | 6 | A/B/C/D | 320 |
-| Braise | 6 | A/B/C/D | 320 |
-| Smoke | 5 | A/B/C/D | 288 |
-| Pressure Cooker | 4 | A/B/C/D | 256 |
-| Slow Cooker | 4 | A/B/D | 224 |
-| Sous Vide | 4 | A/B/D | 224 |
-| Air Fryer | 4 | A/B | 192 |
-| Charcoal Grill | 3 | A/B/C | 192 |
-| Steam | 4 | A | 160 |
-| **Leaf total** | | | **2 496** |
-
-Every leaf stays inside the threshold of 8 on both recipe and group counts, so each instance takes the full 32 points and no tiering applies.
-
-**The language rows, measured rather than assumed.** English takes the three leaf rows in Smoke and Sous Vide, the two leaves whose analysis is written. Swedish takes the behaviour row in four: air fryer (set-points 180/190/200 °C and the explicit statement that no source gives a core temperature), smoke (107–130 °C pit), sous vide (63 °C and 75 °C baths) and steam (explicitly no temperature data in any source). Charcoal grill is excluded from that row because its Swedish profile reports carryover as unmeasured without reasoning about temperature at all. Swedish takes the description row in five leaves — air fryer, charcoal grill, smoke, sous vide and steam each name the traditions their method is documented in. No Swedish leaf carries a method-specific preferred-temperature discussion; Smoke and Sous Vide have their consensus sections in English only.
-
-**Why the improvement potential is negative.** The rows add up past the base because ten leaves of fetched, grouped recipes earn 2 496 points by themselves. That is the system working as written, not a reward: the eight leaves whose analysis is withheld still take the 8-point stub reduction, and their missing work has no row that can express it once their recipes are counted.
+## Open gaps
 
 ### Improvement priorities
 

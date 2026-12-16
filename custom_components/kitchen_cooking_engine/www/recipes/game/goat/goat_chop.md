@@ -48,7 +48,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 2351
 cooking_methods_researched: 1 # Survey completed 2026-10-26 on fetched pages. Declared + leafed: grill and pan_sear (both rewritten after their old records failed verification) and oven_broil (discovered this pass, registered in the cut file). Queued leads (no full recipe fetched yet): braise/curry (goat chops cooked in curry are mostly shoulder/leg pieces rather than chops — sinfullyspicy and Yummy Medley both use mixed goat meat), tandoor (no fetchable recipe), smoker (none fetched for chops specifically). Documented searched-negative 2026-10-26: Culinary Group C (African/Caribbean) — the "jerk goat chops" search returned only social-media posts and videos, and the Caribbean Pot site surfaced only its homepage rather than a recipe; Culinary Group D — no Nordic/Baltic goat-chop recipe found at all.
 quality_assessed: 2026-12-12
 rest_time_min: 5
@@ -127,9 +126,7 @@ tjockaste muskeldelen, borta från benet och från fettkanten.
 
 Swedish and Danish names sit in the frontmatter (`name_sv: Getkotlett`, `name_da: Gedekotelet`). No Italian, Turkish or Caribbean name for the chop was taken from a fetched page, so none is written here.
 
-## Improvement potential
-
-2351
+## Open gaps
 
 ### Integrity work recorded this pass
 
@@ -154,5 +151,3 @@ guide without ingredient quantities.
 3. Culinary Group D: essentially a Europe-shaped gap — goat chops are not a Nordic/Baltic dish.
 4. One more record per leaf would clear the two remaining count rows. The grill leaf now meets the gate at four sources after the Vietnamese source was added on 2026-12-12; `pan_sear` sits at three and `oven_broil` at two, and the cheapest fourth pan record is a cast-iron chop from Italy, Greece or Turkey.
 5. Queued leaves: `braise` (mixed-cut goat curries are fetched but no chop-specific braise), `tandoor`, `smoker`.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

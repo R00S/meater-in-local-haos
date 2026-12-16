@@ -9,6 +9,7 @@ cut_type: Braising Cuts
 rest_time_min: 20
 rest_time_max: 30
 carryover_temp_c: 3
+culinary_groups: [A, B, C, D]
 -->
 # Short Ribs × Oven Roast — Recipe Temperature Research
 

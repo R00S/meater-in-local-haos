@@ -26,7 +26,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 1023
 cooking_methods_researched: 0 # A method sweep on 2026-12-14 found grill and sous_vide and both now have leaves, but pressure_cooker, smoker and air_fryer were not searched, so the field stays 0.
 quality_assessed: 2026-04-26
 rest_time_min: 15
@@ -53,17 +52,7 @@ Getskuldra är den övre framdelen med skulderbladet, hårt arbetad och rik på 
 | Slow cooker | [slow_cooker](./goat_shoulder-slow_cooker.md) | 4 (book adaptations of the braise) | ⚠️ distinct row open |
 | Sous vide | [sous_vide](./goat_shoulder-sous_vide.md) | 4 (British, Caribbean, Mexican, US) | ✅ count + distinct met |
 
-## Improvement potential
-
-**1023** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
-is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 480 leaves (five leaves at 96 each — all five now carry four or more fetched records),
-800 records (6, 7, 4, 4 and 4 per leaf at 32 each), 352 culinary groups (three in the braise leaf, three in the oven roast
-leaf, three in the slow cooker leaf, two in the grill leaf — US/British/German and the Indian *raan* — and two in the sous
-vide leaf — British/US and Caribbean/Mexican), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile
-reasons from a 88–93 °C hold to the medium-rare band the cut would be chewy at), and 480 leaf certificate rows (96 for each
-of the five leaves).
+## Open gaps
 
 What is open, and where the next pass would gain most:
 
@@ -76,5 +65,3 @@ What is open, and where the next pass would gain most:
    ingredient list and a temperature was found on 2026-12-14, so the leaf's temperatures are still borrowed.
 4. No Group A record with a temperature exists on this cut: the Indian *raan* on the grill leaf and the two Indian records
    in the oven roast leaf publish no internal temperature, only a fork or bone test.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

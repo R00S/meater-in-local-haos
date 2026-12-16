@@ -35,7 +35,6 @@ doneness:
   max_f: 150
   usda_safe: true
   recommended: true
-improvement_potential: 1462
 cooking_methods_researched: 1 # 2026-10-24: all six declared methods now have leaves built on fetched sources; enum-wide disposition recorded below. Nothing in the fetched set states an internal temperature.
 quality_assessed: 2026-12-12
 rest_time_min: 0
@@ -79,11 +78,7 @@ All six declared methods now have a leaf. Until 2026-12-12 none of the fetched s
 
 `cooking_methods_researched: 1` is set on the strength of that disposition, not because every method has been exhausted: the six declared methods each carry fetched evidence, and the uncollected methods are recorded as leads rather than silently dropped.
 
-## Improvement potential
-
-1462
-
-How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`. The cut's `doneness` block is still inherited guidance rather than a fetched hake figure for most leaves: only `oven_roast` now carries published endpoints (52 °C and 44–50 °C, both Swedish, both added 2026-12-12), and the spread between them is recorded as two textures rather than averaged into one band.
+## Open gaps
 
 ### Improvement priorities
 
@@ -92,5 +87,3 @@ How the number was reached is written in the branch timeline, `docs/22f5f8cd174e
 3. Culinary Group A: look for Indian/Pakistani (e.g. hake/pink perch style), East Asian or Filipino hake recipes as primaries.
 4. Culinary Group D: hake is fished throughout the North Atlantic and Baltic; no Danish/Swedish/Polish hake recipe has been fetched yet.
 5. Watch item: `hake.md` declares six methods and `cooking_data.py` now registers the same six, so panel and engine agree; keep them in step when a method is added.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

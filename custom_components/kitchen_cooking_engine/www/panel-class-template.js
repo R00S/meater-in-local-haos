@@ -26,7 +26,7 @@
 // One entry per live `methods:` slug in the recipe tree; tests/test_catalog_localization.py
 // enforces that coverage. Any unrecognised slug falls back to 'comfort_food'.
 const MEATER_METHOD_TO_AI_STYLE = {
-  oven_roast: 'comfort_food', oven_bake: 'comfort_food', whole_roast: 'comfort_food',
+  oven_roast: 'comfort_food', oven_bake: 'comfort_food', whole_roast: 'comfort_food', salt_bake: 'comfort_food',
   grill: 'barbeque', charcoal_grill: 'barbeque', smoker: 'barbeque',
   pan_fry: 'quick_and_easy', pan_sear: 'quick_and_easy', saute: 'quick_and_easy',
   air_fryer: 'quick_and_easy', oven_broil: 'quick_and_easy',
@@ -1133,6 +1133,10 @@ class KitchenCookingPanel extends LitElement {
 
   _getRecipeTitles() {
     return RECIPE_TITLES_INDEX;
+  }
+
+  _getCulinaryGroups() {
+    return (typeof CUT_CULINARY_GROUPS !== 'undefined') ? CUT_CULINARY_GROUPS : {};
   }
 
   _findCookingEntities() {
@@ -5008,6 +5012,13 @@ class KitchenCookingPanel extends LitElement {
     const selDesc = sel && this._localizedProfile(methodProfiles, sel);
     const selTitles = sel && this._getRecipeTitles()[slug] && this._getRecipeTitles()[slug][sel];
     const selUrl = sel && recipes && recipes[sel];
+    const cutGroupMap = this._getCulinaryGroups()[slug] || {};
+    const selGroups = sel && cutGroupMap[sel];
+    const overviewGroups = cutGroupMap.overview || [];
+    const methodGroups = Object.entries(cutGroupMap)
+      .filter(([key]) => key !== 'overview')
+      .flatMap(([, groups]) => groups || []);
+    const displayGroups = Array.from(new Set([...overviewGroups, ...methodGroups])).sort();
 
     const closeResearch = () => {
       this._selectedResearchMethod = null;
@@ -5024,6 +5035,12 @@ class KitchenCookingPanel extends LitElement {
           ${profile ? html`
             <p style="font-size:0.88em;line-height:1.55;color:var(--secondary-text-color);margin:0 0 12px 0;">
               ${profile}
+            </p>
+          ` : ''}
+
+          ${displayGroups.length > 0 ? html`
+            <p style="font-size:0.8em;color:var(--secondary-text-color);margin:0 0 10px 0;">
+              ${this._t('meater.culinary_groups')}: ${displayGroups.join(', ')}
             </p>
           ` : ''}
 
@@ -5119,6 +5136,12 @@ class KitchenCookingPanel extends LitElement {
             ${selDesc ? html`
               <p style="font-size:0.87em;line-height:1.55;color:var(--secondary-text-color);margin:0 0 12px 0;">
                 ${selDesc}
+              </p>
+            ` : ''}
+
+            ${selGroups && selGroups.length > 0 ? html`
+              <p style="font-size:0.8em;color:var(--secondary-text-color);margin:0 0 10px 0;">
+                ${this._t('meater.culinary_groups')}: ${selGroups.join(', ')}
               </p>
             ` : ''}
 

@@ -32,12 +32,12 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: 594
-cooking_methods_researched: 1 # Complete as of 2026-12-06. Six leaves: oven_roast, air_fryer, saute, grill, simmer and steam. The last open row was the steam/boil family: the butter-steam the third batch found in one American card is now a leaf of its own with six sources in five traditions (Madens Verden DK, Coop SE, A Couple Cooks US, Référentiel Restauration Collective FR with an 85 °C probe, and two Henan 蒸菜 cards from 下厨房 and 美食天下), which is why the flag is finally 1. Plain `boil` is deliberately not a separate leaf: no fetched source boils carrots as a dish in its own right — the boiling that appears in this cut is a parboiling step inside the grill and oven cards, and the glaze family already has `simmer`.
+cooking_methods_researched: 1 # Complete as of 2026-12-06. Six leaves: oven_roast, air_fryer, saute, grill, simmer and steam. The last open row was the steam/boil family: the butter-steam the third batch found in one American card is now a leaf of its own with seven sources in six traditions (Madens Verden DK, Coop SE, A Couple Cooks US, Référentiel Restauration Collective FR with an 85 °C probe, two Henan 蒸菜 cards from 下厨房 and 美食天下, and a Moroccan card added 2026-12-15), which is why the flag is finally 1. Plain `boil` is deliberately not a separate leaf: no fetched source boils carrots as a dish in its own right — the boiling that appears in this cut is a parboiling step inside the grill and oven cards, and the glaze family already has `simmer`.
 quality_assessed: 2026-12-06
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 1
+culinary_groups: [A, B, C, D]
 -->
 # Roasted Carrots — Cut Overview
 
@@ -50,7 +50,7 @@ the carotenoid colour and most of the sugar, and softens first. Cooking a carrot
 problem of evenness rather than of tenderness: whatever cuts the piece thins the core, and whatever
 cooks it must get heat to the core before the cortex dries out or its sugar burns.
 
-All five methods in this cut do that in different ways, and the difference is worth knowing before
+All six methods in this cut do that in different ways, and the difference is worth knowing before
 choosing one. **Oven roast** surrounds the carrot with hot, comparatively still air and one hot tray
 face: the exposed face loses water and browns while the interior softens by conduction, which is why
 half or quartering the carrot is part of the recipe. **Air fryer** does the same thing with air that
@@ -66,15 +66,12 @@ the carrot is cooked in a shallow layer of water, stock or its own juice with bu
 little sugar, and the glaze is what the cooking liquid becomes once the water has gone. **Steam** is
 the sixth and the odd one out: vapour cannot brown anything at all, so it is the only method here that
 keeps the carrot's colour untouched, and it is also the fastest — four to eight minutes in a basket
-over boiling water, three minutes for the flour-dredged Chinese shreds.
+over boiling water for most basket cards (fifteen to twenty for the Moroccan 1 cm rounds), three minutes for the flour-dredged Chinese shreds.
 
 What the carrot gives the cook is sugar and water. Roasting and air frying concentrate the sugar by
 driving water off, which is why a roasted carrot tastes sweeter than a boiled one without anything
 being added; the honey, syrup and sugar in most of the recipes below are there for glaze and colour as
-much as for sweetness. What it does not usually give is an internal-temperature target: only one source
-in this cut states a core figure for a carrot at all — the French catering manual that étuves roots to
-85 °C at the core, filed in the steam leaf — and the doneness bands registered in this file's
-frontmatter are the app's own convention, not a figure any fetched home-cook source publishes. A knife,
+much as for sweetness. What it does not usually give is an internal-temperature target: two sources in this cut state a core figure for a carrot, and they do not agree on a band: the French catering manual étuves roots to **85 °C at the core**, checked with a probe, in the steam leaf — below the `tender` minimum of 90 °C this file registers — while the American grill card in the grill leaf pulls at **195 °F (90.6 °C)** for tender-crisp and up to **200 °F (93.3 °C)** for soft, the first home-cook source here to publish a pull figure, and the bottom of that same band. Neither states a numeric serving temperature, and the doneness bands in this file's frontmatter remain the app's own convention. A knife,
 a fork and the colour of the edges are what the sources actually use.
 
 ## Styckesprofil
@@ -101,20 +98,18 @@ morotens färg orörd, och den är samtidigt snabbast — några minuter i en in
 
 Det moroten bidrar med är socker och vatten: rostning och airfryer driver ut vattnet och koncentrerar
 sötman, och honungen och sirapen i recepten finns där för glans och färg lika mycket som för sötma.
-Rostade morötter ska därför skäras jämnt och kontrolleras med kniv, inte med klocka: någon
-innertemperatur att sikta på finns i praktiken inte i källorna — en kniv, en gaffel och kanternas färg
-är vad de faktiskt använder.
+Rostade morötter ska därför skäras jämnt och kontrolleras med kniv, inte med klocka: två källor anger en kärntemperatur: det franska storköksreceptet 85 °C i kärnan och den amerikanska grillkällan 195–200 °F (90,6–93,3 °C), medan de flesta använder en kniv, en gaffel och kanternas färg.
 
 ## Research files by cooking method
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Oven Roast | `roasted_carrots-oven_roast.md` | ✅ 4 sources (SE, DE, TR, NO) — groups B/C/D, 0 numeric (rebuilt 2026-12-05) |
-| Air Fryer | `roasted_carrots-air_fryer.md` | ✅ 5 sources (FR, UK, CA, NO, TR) — groups B/C/D, 0 numeric (TR added 2026-12-06) |
+| Oven Roast | `roasted_carrots-oven_roast.md` | ✅ 6 sources (SE, DE, TR, NO, JP, US) — groups A/B/C/D, 0 numeric (JP added 2026-12-06, US 2026-12-15) |
+| Air Fryer | `roasted_carrots-air_fryer.md` | ✅ 6 sources (FR, UK, CA, NO, TR, IN) — groups A/B/C/D, 0 numeric (TR 2026-12-06, IN 2026-12-15) |
 | Sauté | `roasted_carrots-saute.md` | ✅ 4 sources (IN, TR, SE, UK) — groups A/B/C/D, 0 numeric (rebuilt 2026-12-05) |
-| Grill | `roasted_carrots-grill.md` | ✅ 4 sources (IN, US, LB, SE) — groups A/B/C/D, 0 numeric (new 2026-12-06) |
+| Grill | `roasted_carrots-grill.md` | ✅ 5 sources (IN, US ×2, LB, SE) — groups A/B/C/D, **1 numeric** (195–200 °F pull, Hey Grill Hey) (new 2026-12-06, US card 2026-12-15) |
 | Simmer | `roasted_carrots-simmer.md` | ✅ 4 sources (FR, AU, DK, UK) — groups B/D, 0 numeric (new 2026-12-06) |
-| Steam | `roasted_carrots-steam.md` | ✅ 6 sources (DK, SE, US, FR, CN ×2) — groups A/B/D, **1 numeric** (85 °C probe) (new 2026-12-06) |
+| Steam | `roasted_carrots-steam.md` | ✅ 7 sources (DK, SE, US, FR, CN ×2, MA) — groups A/B/C/D, **1 numeric** (85 °C probe) (new 2026-12-06, MA 2026-12-15) |
 
 ## Method survey (2026-12-05, closed 2026-12-06)
 
@@ -123,8 +118,7 @@ English. Confirmed with fetched recipes and carrying a leaf: **oven roast**, **a
 (2026-12-05), and **grill**, **simmer** and **steam** (2026-12-06). With six leaves against six
 method slugs the survey is closed and `cooking_methods_researched` is 1.
 
-- **Grill** was researched in English, Swedish and Turkish on 2026-12-06 and registered: four fetched
-  sources (Indian, American, Levantine, Swedish). The Turkish searches (`ızgara havuç`, `mangalda
+- **Grill** was researched in English, Swedish and Turkish on 2026-12-06 and registered: five fetched sources (Indian, two American, Levantine, Swedish); the American grill card publishes a pull temperature, 195–200 °F, and is the cut's first home-cook numeric figure. The Turkish searches (`ızgara havuç`, `mangalda
   havuç`) returned no grilled-carrot recipe at all — Turkish carrot cookery found in this pass is
   fried or glazed — so Group C is carried by a Levantine source instead.
 - **The butter-and-sugar glaze family** (*carottes Vichy*, *carottes glacées*, *glaserede
@@ -132,14 +126,9 @@ method slugs the survey is closed and `cooking_methods_researched` is 1.
   which is what the method actually is: a shallow liquid cook whose liquid is reduced to the glaze.
   Four fetched sources, French, Australian, Danish and British.
 - **Steam was registered on 2026-12-06**, closing the last open row, after the search widened past
-  English and Turkish into Danish, Swedish, French and Chinese. Six fetched sources in five
-  traditions: Madens Verden (DK, butter-steam in a covered pan, 8–10 minutes), Coop (SE, colander over
-  boiling water, 5–8 minutes), A Couple Cooks (US, steamer basket, 4–5 minutes), the Référentiel
-  Restauration Collective (FR, étuvé for 100 covers, **checked with a probe at 85 °C core**) and two
-  Henan *zhēng cài* cards (CN, flour-dredged shredded carrot steamed 3 and 6 minutes). The leaf records
+  English and Turkish into Danish, Swedish, French and Chinese. Seven fetched sources in six traditions: Madens Verden (DK, butter-steam in a covered pan, 8–10 minutes), Coop (SE, colander over boiling water, 5–8 minutes), A Couple Cooks (US, steamer basket, 4–5 minutes), the Référentiel Restauration Collective (FR, étuvé for 100 covers, **checked with a probe at 85 °C core**), two Henan *zhēng cài* cards (CN, flour-dredged shredded carrot steamed 3 and 6 minutes), and a Moroccan card added 2026-12-15 closes Group C. The leaf records
   the three shapes honestly: plain basket steam, butter-steam in a covered pan, and the flour-coated
-  Chinese family, which is the same method used to keep shreds separate. It is the only leaf in this
-  cut with a measured core temperature.
+  Chinese family, which is the same method used to keep shreds separate. It carries the lowest measured core figure in this cut (85 °C); the grill leaf now carries a probed pull figure of 195–200 °F, and no leaf carries a numeric serving temperature.
 - **`boil` stays unregistered, and now on evidence rather than assumption.** No fetched source boils
   carrots as a dish in its own right; the boiling that appears in this cut is a parboiling step inside
   the grill and oven cards, and the shallow-liquid glaze family is already `simmer`. If a later pass
@@ -199,32 +188,8 @@ name the vegetable and then the dish (*rostade morötter*, *ovnsbakte gulrøtter
 the vegetable with the dish named after the pair (*gajar matar ki sabzi*). English is the outlier: its
 recipe vocabulary is about the cut shape (halves, batons, diagonals) rather than about the vegetable.
 
-## Improvement potential
+## Open gaps
 
-594
-
-### Improvement priorities
-
-1. **Culinary Group A in the air-fryer leaf.** Group C was closed on 2026-12-06 by a Turkish card
-   (HavaFritözü, 190 °C, 15 minutes, honey and cumin on before the basket), so that leaf now holds B,
-   C and D. Group A is what remains, and the one candidate read — Piping Pot Curry's Indian-American
-   card, 2026-12-05 — was **not used**: the page gives 12–15 minutes but states no air-fryer
-   temperature at all, and a card without a setting cannot be compared with the five that have one.
-   The Turkish card also sharpened a disagreement the leaf now records: four sources glaze after the
-   basket because honey scorches in fast air, and this one glazes before and is unharmed, which is a
-   difference of quantity rather than of temperature.
-2. **Numeric sources: one, in the steam leaf.** The French catering manual that étuves roots to
-   85 °C core is the only measured figure in the cut, which is why that leaf alone has something to
-   argue from. The other five leaves stay time-plus-colour, and that is the corpus fact rather than a
-   gap: do not convert "soft when a knife enters" into a degree.
-3. **`boil` is not a leaf and now has a reason.** No fetched source boils carrots as a dish; boiling
-   appears only as a parboiling step inside the grill and oven cards. A Dutch or Irish
-   boiled-and-buttered card in three traditions would be the trigger to write a seventh leaf.
-4. **Group C in the steam leaf.** The steam leaf covers A, B and D; Turkish `buğulama havuç` and
-   Moroccan steamed-carrot searches returned nothing with quantities. That is the same Group C gap as
-   in the air-fryer leaf, and one Turkish card would close both.
-5. **Danish sources.** A Danish page (Aamanns, *Glaserede gulerødder i egen juice*) was read on
-   2026-12-06 and added to the language index. `name_da`'s own string, *Bagte gulerødder*, is still not
-   attested by any Danish page read, so it stays a label rather than a quoted term.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+- All six leaves cover Groups A–D. The steam leaf carries the only source-stated core figure (85 °C); the grill leaf adds a home-cook pull of 195–200 °F (90.6–93.3 °C). The other leaves remain time-plus-colour.
+- `boil` is not a separate leaf: no fetched source boils carrots as a dish in its own right; boiling appears only as a parboiling step inside the grill and oven cards.
+- `name_da` *Bagte gulerødder* is still not attested by any Danish page read; it remains a label rather than a quoted retail term.

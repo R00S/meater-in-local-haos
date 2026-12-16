@@ -49,7 +49,6 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 1471
 cooking_methods_researched: 1 # Enum-wide survey 2026-10-26, fetched sources for this exact whole-muscle steak cut. Confirmed+leafed: pan_sear, grill, charcoal_grill, sous_vide (the last discovered this pass, 4 measured sources). Queued leads (widening before leafing): oven_roast/reverse_sear (Primal Bison's "How To Reverse Sear a Bison Steak"; Grillocracy's tri-tip 300 °F oven finish; Vindulge's reverse-sear note), smoker (informal smoke-then-sear posts only: GrillSergeantUSA 225 °F smoke to 110 °F then charcoal vortex sear), braise (highlandsranchfoodie's porter stew uses sirloin steak pieces — queued as a steak-form braise lead), air_fryer (searched 2026-10-26; video/social results only, no fetchable recipe). Documented searched-negative 2026-10-26 for the whole-steak form: slow_cooker, pressure_cooker, simmer, poach, steam, boil — bison appears there only as stew meat, cubes, chuck roast or short ribs (Northstar stew, Noble Irish Stew on cubes, Miller slow-cooker roast), i.e. other cut forms, not this cut.
 quality_assessed: 2026-10-26
 rest_time_min: 5
@@ -108,17 +107,7 @@ Bisonbiff skärs av ryggfilén, entrecôten eller strip loin och är strukturell
 - [Pan Sear](./bison_steak-pan_sear.md) — 5 records (DE ×3 preserved/2 disputed, US ×2 verifiable); ⚠️ verifiability + distinct rows open
 - [Sous Vide](./bison_steak-sous_vide.md) — 4 sources (US ×3, NL); ⚠️ distinct row open (US ×3)
 
-## Improvement potential
-
-**Improvement potential: 1471.** The rows it counts: 128 cut file, 384 four finished leaves (charcoal_grill, grill, pan_sear, sous_vide), 672 records tiered inside each leaf at the eight-record threshold (charcoal 4, grill 5, pan_sear 8, sous_vide 4), 224 culinary groups counted per leaf (charcoal B+D, grill B+A+C, pan_sear B, sous_vide B), 64 cut temperatures, 32 safe temperature, 96 cut behaviour, and 384 leaf certificate rows (method description, method temperatures and behaviour in all four leaves). No recipe is recorded in the cut file itself, so no cut-level recipe or group reduction is taken.
-
-This pass added three fetched US pan-sear records (Souffle Bombay, Miller Bison Meat, Highlands
-Ranch Foodie) to the pan-sear leaf, which now holds eight records and five verifiable ones. Its
-new section shows that the corpus's 46–57 °C spread is the pull-versus-served split rather than a
-disagreement: Miller Bison states its own +5 °F carryover, which is exactly the distance between
-the lowest pull and the highest finished band. The applied target stays at 57 °C (135 °F). All
-three additions are US, so the leaf's distinct-tradition row still fails: it is US ×5 plus three
-unverifiable German preserved records.
+## Open gaps
 
 ### Integrity work recorded this pass (why some rows moved)
 
@@ -147,5 +136,3 @@ Madens-style general chop-pan techniques do not apply here.
 3. Group depth: a second leaf carrying each thin group — e.g. Noble's miso-butter ribeye (A) in pan_sear, a second Suya-adjacent source (C) in charcoal_grill, a Nordic cast-iron source (D) in pan_sear (Reddit's Swedish "Bisonbiff + gjutjärn" thread is an uncounted lead)
 4. Queued method leads to widen next pass: `oven_roast`/reverse_sear (Primal Bison guide; Grillocracy tri-tip oven finish), `smoker` (informal posts), `braise` (highlandsranchfoodie's porter stew with sirloin steak pieces)
 5. Doneness is settled at `medium_rare` (54 °C target) and supported by the corpus; the low-pull (49–52 °C) versus finished (57 °C) school split is recorded in each leaf for a future doneness pass if the whole cut ever needs re-derivation
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

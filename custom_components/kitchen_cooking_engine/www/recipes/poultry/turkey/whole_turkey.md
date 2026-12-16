@@ -32,7 +32,6 @@ doneness:
   max_f: 180
   usda_safe: true
   recommended: true
-improvement_potential: 2726
 cooking_methods_researched: 1
 quality_assessed: 2026-04-26
 rest_time_min: 20
@@ -59,18 +58,10 @@ En hel kalkon ställer samma fråga som en hel kyckling, men i större skala: br
 - [Oven Roast](./whole_turkey-oven_roast.md) — 3 records, no tradition labels and a temperature summary
 - [Smoker](./whole_turkey-smoker.md) — 1 source: Girl Carnivore (225 °F, 25–30 min per lb, thigh pulled at 175 °F and breast at 160 °F, 20 min rest, plus a weight chart)
 
-## Improvement potential
-
-**2726** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3350 for poultry): cut file 128, two leaves at
-8 (neither reaches the four-source gate), 4 leaf recipes 128, 1 leaf culinary-group bonus 32 (B), 2
-leaf method descriptions 64, 2 leaf temperature sections 64, cut preferred temperatures 64, safe
-temperature 32, behaviour 96 (English; the Swedish profile names two degrees but does not reason
-across them).
+## Open gaps
 
 ### Improvement priorities
 
 1. The `## Cut profile` paragraph is printed twice in the English section; the duplicate should go on the next pass
 2. The oven leaf's three records carry no `Culinary Group` labels, so its traditions cannot be counted
 3. `whole_turkey-smoker` was a stub until 2026-12-12 and holds one source; it needs three more, and Groups A, C and D are missing from both leaves
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -9,6 +9,7 @@ cut_type: Braising Cuts
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 2
+culinary_groups: [A, B, D]
 -->
 # Short Ribs × Braise — Recipe Temperature Research
 
@@ -189,7 +190,7 @@ Brässering är den metod revbenssteken är gjord för: i fuktig värme strax un
 | Swedish home | Kicki Malmö (Köket.se / Halv åtta) | Tender, separates from bone | 88–92 °C (190–198 °F) | 86–91 °C (187–196 °F) |
 | Swedish professional × Japanese | Erik Videgård (Köket.se) | Tender but not disintegrating | 88–92 °C (190–198 °F) | 85–90 °C (185–194 °F) |
 
-The observed pull range across all five traditions is **88–94 °C (190–201 °F)**, which maps entirely within the `pulled` doneness band. All five sources target the same physical outcome — collagen fully converted to gelatin, fat rendered, fibres pull-apart tender — and all five arrive at the same internal temperature range regardless of oven temperature or liquid composition. The variation in oven temperature (90 °C overnight to 170 °C) does not affect the final internal meat temperature; only the time required to reach it changes. `recommended_doneness` is `well_done` (the existing `pulled` target at 93 °C / 200 °F is the right coding target for this cut and method).
+The observed pull range across all five traditions is **88–94 °C (190–201 °F)**, which maps entirely within the `pulled` doneness band. All five sources target the same physical outcome — collagen fully converted to gelatin, fat rendered, fibres pull-apart tender — and all five arrive at the same internal temperature range regardless of oven temperature or liquid composition. The variation in oven temperature (90 °C overnight to 170 °C) does not affect the final internal meat temperature; only the time required to reach it changes. `recommended_doneness` is `pulled` (the `pulled` target at 93 °C / 200 °F is the coding target for this cut and method).
 
 ## What makes this method special
 

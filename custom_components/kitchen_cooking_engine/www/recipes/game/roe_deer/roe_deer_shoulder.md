@@ -26,7 +26,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 1199
 cooking_methods_researched: 1 # Surveyed 2026-12-05 and again 2026-12-06 in Swedish, German, French, Austrian, Czech, English, Danish, Norwegian, Italian, Spanish and Turkish. braise, slow_cooker, oven_roast and (since 2026-12-06) pressure_cooker are registered with a leaf each; the pressure-cooker gap the first survey recorded was closed by the French Cookeo corpus. sous_vide was confirmed on 2026-12-06 by a German recipe that cooks this cut by name at 86 °C for twelve hours, and registered. grill was searched again in-language and still has no citable shoulder recipe; smoker, confit and oven_broil likewise. None of the three is registered.
 quality_assessed: 2026-12-06
 rest_time_min: 10
@@ -240,9 +239,7 @@ duszona`, `comber z sarny`), Hungarian (`őz lapocka`, `őzgerinc`), Slovak (`sr
 the oven-roast leaf, but that leaf already carries a Czech source and the braise leaf is full, so it is
 recorded here as the strongest lead for a later pass rather than forced in.
 
-## Improvement potential
-
-1199
+## Open gaps
 
 ### Improvement priorities
 
@@ -274,5 +271,3 @@ recorded here as the strongest lead for a later pass rather than forced in.
    stands on Sweden, Denmark, Norway and the Czech card in the oven leaf. No Finnish shoulder recipe
    was verified (`metsäkauriin lapa` returns nothing publishable) and no Group A or Group C treatment
    of this cut exists in any language searched.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -26,7 +26,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 630
 cooking_methods_researched: 1 # Surveyed 2026-12-05, re-surveyed 2026-12-06 in Swedish, Danish, Turkish, Japanese, Italian, Arabic and English; five methods registered with a leaf each (air_fryer, grill, oven_bake, pan_fry, and simmer, discovered 2026-12-06 — the patty finished in a sauce or broth: Swedish kycklingbiffar i gräddsås, Danish boller i karry, Indian kofta curry, Italian polpette al sugo, Arabic kefta bi salsat al-tamatim). Deep-frying of a breaded patty is real but is a breaded whole-fillet preparation in the Nordic sources read, not this cut. Smoking is real but published only by American pellet-grill sites (BBQ Hero, TopShelf), one tradition, so no smoker leaf was created; sous vide, steam and poach still have no published ground-poultry patty in any language searched.
 quality_assessed: 2026-12-05
 rest_time_min: 2
@@ -169,9 +168,7 @@ its own right rather than a burger; the mince it is made from, *hakket kylling*,
 *μπιφτέκι κοτόπουλου* and the Arabic *كفتة دجاج* were not written into the table: no fetched page in this
 pass defined them, and a name without a source is not a name.
 
-## Improvement potential
-
-630
+## Open gaps
 
 ### Improvement priorities
 
@@ -189,5 +186,3 @@ pass defined them, and a name without a source is not a name.
    steamed Chinese patty (蒸雞肉餅, found in two Taiwanese and Hong Kong cards) is the same problem in
    reverse: two Group A sources and nothing outside East Asia, so it is a documented gap rather than a
    leaf this pass could complete.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

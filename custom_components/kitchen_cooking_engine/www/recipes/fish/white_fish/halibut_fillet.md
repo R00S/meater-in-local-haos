@@ -41,7 +41,6 @@ doneness:
   max_f: 150
   usda_safe: true
   recommended: true
-improvement_potential: 1294
 cooking_methods_researched: 1 # 2026-10-24: survey completed and recorded below; grill, oven_roast, pan_sear and steam all have leaves built on fetched sources. Remaining enum methods recorded as leads, not silently dropped.
 quality_assessed: 2026-10-24
 rest_time_min: 0
@@ -80,15 +79,7 @@ All four declared methods have a leaf and all four meet the 4–6-source collect
 
 `cooking_data.py` was corrected in the same pass: `steam` stays registered because its leaf now exists, while `slow_cooker` and `pressure_cooker` — registered without any evidence, leaf or cut-file entry — were removed. Panel and engine now list the same four methods.
 
-## Improvement potential
-
-**1294** — the base for this category is 3350. The improvement potential falls as the file gains data, so a lower number means less
-is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 384 leaves (four finished), 648 records (six, nine, six and four, tiered at the
-four-record threshold), 320 culinary groups (two, three, three and two), 128 method descriptions, 128
-preferred-temperature discussions (the pan-sear and grill leaves), 64 cut temperatures, 32 safe temperature, 96 cut
-behaviour, 384 leaf certificate rows.
+## Open gaps
 
 What is open, and where the next pass would gain most:
 

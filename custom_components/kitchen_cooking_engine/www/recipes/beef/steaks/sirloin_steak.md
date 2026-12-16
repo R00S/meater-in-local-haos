@@ -60,7 +60,6 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 319
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 5
@@ -86,11 +85,7 @@ Ryggbiffen är den långa ryggmuskeln (*longissimus dorsi*) som sitter mellan en
 - [Pan Fry](./sirloin_steak-pan_fry.md)
 - [Pan Sear](./sirloin_steak-pan_sear.md)
 - [Sous Vide](./sirloin_steak-sous_vide.md)
-## Improvement potential
-
-319
-
-How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
+## Open gaps
 
 ### Improvement priorities
 
@@ -103,5 +98,3 @@ How the number was reached is written in the branch timeline, `docs/22f5f8cd174e
 
 - The `oven_roast` leaf's profile says the low oven is used first; with ICA's record in it the leaf now holds both orders. Its consensus section, when written, has to say which order each record uses.
 - Records 1–5 of every leaf are book citations without a URL.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 2
 rest_time_max: 5
 carryover_temp_c: 0
+culinary_groups: [B]
 -->
 # Monkfish × Sous Vide — Recipe Temperature Research
 

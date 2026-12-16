@@ -41,7 +41,6 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 1847
 cooking_methods_researched: 0 # A sweep on 2026-12-14 found sous_vide and oven-finished steak and both now have leaves, but air_fryer, smoker and braise were not searched, so the field stays 0.
 quality_assessed: 2026-04-27
 rest_time_min: 3
@@ -84,16 +83,7 @@ Strutsbiff skärs av strutsens ytterfilé och top loin och är, trots att struts
 | Pan sear | [pan_sear](./ostrich_steak-pan_sear.md) | 4 (South Africa ×4) | ✅ count met |
 | Sous vide | [sous_vide](./ostrich_steak-sous_vide.md) | 4 (South Africa, US ×2, Belgium) | ✅ count + distinct met |
 
-## Improvement potential
-
-**1847** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
-is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 296 leaves (grill, pan sear and sous vide finished at 96 each; oven roast unfinished at
-8), 448 records (5, 4, 1 and 4 per leaf at 32 each), 224 culinary groups (two in the grill leaf, one in the pan-sear leaf, one
-in the oven-roast leaf, three in the sous vide leaf — South African, US and Belgian), 64 cut temperatures, 32 safe temperature,
-96 cut behaviour (the profile reasons from a 49 °C pull to the 63–65.5 °C figures it rejects), and 320 leaf certificate rows (96
-for each of the grill, pan sear and sous vide leaves, 32 for the oven-roast leaf).
+## Open gaps
 
 ### Improvement priorities
 
@@ -106,5 +96,3 @@ for each of the grill, pan sear and sous vide leaves, 32 for the oven-roast leaf
    The Spruce Eats). The cut keeps 54–57 °C and names the spread.
 4. Group A tradition missing — find a Japanese, Chinese, or SE Asian ostrich recipe. Group D is now partly closed: the German
    cellardoor24 and Chefkoch records are European, though cellardoor24's recipe is South African cuisine.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -25,7 +25,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 1343
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-27
 rest_time_min: 2
@@ -53,9 +52,7 @@ Grislever är ett tvålovat organ som säljs helt eller färdigskuret i tunna sk
 - [Braise](./pork_liver-braise.md) — 4 fetched sources (Groups A, B, D); Group C missing
 - [Oven Bake](./pork_liver-oven_bake.md) — 4 fetched pâté sources (Groups B, D); core temperatures 70–90 °C
 
-## Improvement potential
-
-Improvement potential measured **1343** on 2026-12-15 under the current potential scale. The cut has four finished method leaves — pan fry, pan sear, braise and oven bake — with **18 source records** (10 book-inspired records in the two original leaves plus 8 fetched records) across **11 culinary-group placements** (pan fry A/B/D, pan sear B/C/D, braise A/B/D, oven bake B/D). All four leaves meet the four-record floor. The gaps are Group C on braise, Groups A and C on oven bake, the absence of numeric internal temperatures in the pan and braise records, and the fact that the original pan leaves rely on book-inspired records rather than fetched pages for four of their five entries each. `cooking_methods_researched` remains 0 because grill and separate stir-fry leaves have not been surveyed.
+## Open gaps
 
 ### Improvement priorities
 
@@ -63,5 +60,3 @@ Improvement potential measured **1343** on 2026-12-15 under the current potentia
 2. Replace or supplement the book-inspired pan records with fetched, citable recipes that publish temperatures; the two newly added fetched records (Chinese and Cuban) are time-and-colour only.
 3. Survey remaining methods — grilled liver slices, separate stir-fry leaf, confit/terrine variants — then set `cooking_methods_researched: 1` once complete.
 4. Keep cross-references to the sibling `liver_pork` leaves so the duplicate cut does not drift: both describe the same organ and should not silently duplicate sources.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

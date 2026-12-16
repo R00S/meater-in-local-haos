@@ -19,7 +19,6 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-improvement_potential: 2162
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -40,16 +39,10 @@ Karamelliserade lökar är ingen egen grönsak utan en beredning av den vanliga 
 
 - [Pan Fry](./caramelized_onions-pan_fry.md)
 - [Sauté](./caramelized_onions-saute.md)
-## Improvement potential
-
-2162
-
-Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 2 finished leaves 192 + 8 leaf recipes 192 + 6 leaf groups 160 + 2 leaf descriptions × 2 languages 128 + 4 leaf preferred-temperature languages 128 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **2162**.
+## Open gaps
 
 ### Improvement priorities
 
 1. Group D is missing. Add a Nordic caramelised-onion recipe to one leaf.
 2. No leaf has a temperature consensus table. The pan-fry leaf's English profile was rewritten from the cut's to the method's.
 3. Both leaves still rely on cookbook-inspired records.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

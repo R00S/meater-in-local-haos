@@ -51,7 +51,6 @@ doneness:
   max_f: 187
   usda_safe: true
   recommended: true
-improvement_potential: 934
 cooking_methods_researched: 1 # Surveyed 2026-12-06 in English, Swedish, Danish, French, German, Austrian, Italian, Turkish, Hungarian, Japanese and Chinese; six methods registered with a leaf each (braise, confit, oven_roast, pan_fry, pressure_cooker, sous_vide). Searched and not registered: smoker (every smoking recipe found is for the whole bird and belongs to pheasant_whole), grill (one recipe-database entry for stuffed grilled legs, no named author or publication, and no second grill source), and boiling/steaming (no pheasant-leg recipe found outside the pressure cooker).
 quality_assessed: 2026-12-06
 rest_time_min: 10
@@ -183,9 +182,7 @@ http://www.countryside-alliance.org/library/cuban-mojo-pheasant-legs (fetched 20
 - [Pressure Cooker](./pheasant_leg-pressure_cooker.md)
 - [Sous Vide](./pheasant_leg-sous_vide.md)
 
-## Improvement potential
-
-934
+## Open gaps
 
 ### Improvement priorities
 

@@ -55,7 +55,6 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 2175
 cooking_methods_researched: 1 # 2026-12-14: grill and pan-sear researched in Nigerian, Danish, Turkish, British, Indian, American and Swedish sources and both have gate-meeting leaves. Oven roast and braise named as leads, not searched.
 quality_assessed: 2026-12-14
 rest_time_min: 3
@@ -83,12 +82,7 @@ Höstens grillkväll börjar ofta med lammkotletter: skivor skurna rakt över ko
 
 Both declared methods have a leaf and both meet the 4–6-source gate.
 
-## Improvement potential
-
-**2175** under the current system (base 3455). The improvement potential counts: the cut-file row (128); two finished
-leaves (2 × 96); the leaf recipe rows and their group bonuses (grill 4 × 32 + B,C,D = 224; pan sear
-5 × 32 + A,B,D = 256); cut temperatures (64); safe temperature (32); the behaviour rows in English and
-Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
+## Open gaps
 
 ### Improvement priorities
 
@@ -100,5 +94,3 @@ Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
 3. The grill leaf's Danish record is the only Group D source that publishes a figure; the Swedish one
    is in the pan-sear leaf and publishes none.
 4. No recipe in the cut file itself.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

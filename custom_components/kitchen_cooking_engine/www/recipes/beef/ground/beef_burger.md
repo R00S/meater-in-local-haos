@@ -25,7 +25,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 1983
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 2
@@ -59,15 +58,7 @@ follow Livsmedelsverket rather than USDA.
 - [Grill](./beef_burger-grill.md)
 - [Pan Fry](./beef_burger-pan_fry.md)
 
-## Improvement potential
-
-**1983** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, four leaves at 384
-(all four carry four or five records and pass the four-source gate), 18 leaf records 576, leaf
-culinary-group bonuses 64 (Group B and Group D in the new charcoal leaf; the three older leaves name
-no group), four leaf method descriptions 128, three leaf temperature sections 96 (the air fryer leaf has
-none), cut preferred temperatures 64, safe temperature 32, behaviour 0 (neither profile reasons across
-two temperatures; the English profile names none and the Swedish one states only the 70 °C safety
-figure).
+## Open gaps
 
 ### Improvement priorities
 
@@ -75,5 +66,3 @@ figure).
 2. The air fryer leaf has no temperature section; the grill leaf's consensus table mixes published figures with figures no page states
 3. Groups A and C are missing from all four leaves; the new charcoal leaf adds Group D and states that all four of its sources cook the burger through
 4. `cooking_methods_researched` is still 0 — this pass confirmed charcoal grilling and found no fifth method the tree lacks, but a full survey of burger methods has not been written down here
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

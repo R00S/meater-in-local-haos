@@ -25,7 +25,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 2103
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 30
@@ -51,14 +50,7 @@ Bringa, eller oxbringa, är nötdjurets bröstmuskler och räknas som framdelsk�
 | Slow cooker | [brisket-slow_cooker.md](./brisket-slow_cooker.md) | 5 sources, Group B — 8 h low, pull 195–205 °F |
 | Smoker | [brisket-smoker.md](./brisket-smoker.md) | empty — no records |
 
-## Improvement potential
-
-**2103** — base for meat is 3455. The number falls as the file gains data, so a lower number means less is left
-to add. It is not a quality mark.
-
-What the file already holds: three method files at the gate, fifteen records, two labelled culinary-group
-instances, four method descriptions, two temperature discussions, cut temperatures, the safe temperature and a
-behaviour row for both languages.
+## Open gaps
 
 What is still open, and what would raise the quality of this cut most:
 
@@ -70,5 +62,3 @@ What is still open, and what would raise the quality of this cut most:
 4. **The staged-oven record deserves a second source.** One test kitchen dropped from 325 °F to 250 °F when the
    centre read 180 °F. No other page does that. A second page using a probe to change the oven would turn one
    kitchen's trick into a method.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -35,7 +35,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 863
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 3
@@ -64,11 +63,7 @@ Fläskkotlett är ett tvärsnitt genom kotlettraden, grisens rygg mellan bog och
 - [Pan Sear](./pork_chop-pan_sear.md)
 - [Smoker](./pork_chop-smoker.md) — 4 sources (US ×4); ⚠️ Group B only
 
-## Improvement potential
-
-**Improvement potential: 863** (base 3455, meat). Deducted: 128 cut file; 6 finished leaves × 96 = 576; 24 leaf recipes × 32 = 768; 8 culinary-group placements × 32 = 256; preferred temperatures 64; safe temperature 32; behaviour description EN + SV 192; leaf certificates 6 × 96 = 576. Cut file carries no recipes of its own. Total deducted 2592.
-
-The improvement potential counted: cut file reduction, six finished leaves (air_fryer, grill, oven_roast, pan_fry, pan_sear, smoker), their 24 recipe records and 8 group placements (air_fryer B; grill A/B; oven_roast B; pan_fry A/B; pan_sear B; smoker B), cut-level preferred and safe temperatures, cut behaviour rows in English and Swedish, and one 96 certificate for each finished leaf.
+## Open gaps
 
 ### Improvement priorities
 
@@ -76,5 +71,3 @@ The improvement potential counted: cut file reduction, six finished leaves (air_
 2. Air-fryer, oven-roast and pan-sear leaves are mostly Group B and several older records are adapted from other cuts or "inspired by" sources; add one Group A/C/D recipe to each where real sources exist.
 3. The enum-wide method survey is not recorded as complete (`cooking_methods_researched: 0`): check slow_cooker, pressure_cooker, sous_vide, braise and charcoal_grill for this cut.
 4. Cut file carries no prominent recipes of its own; consider adding verified cut-level recipes across groups.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

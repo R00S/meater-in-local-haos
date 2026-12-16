@@ -35,7 +35,6 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 998
 cooking_methods_researched: 1
 quality_assessed: 2026-12-12
 rest_time_min: 0
@@ -61,18 +60,10 @@ Gös (*Sander lucioperca*) är en stor rovfisk i sjöar och brackvatten och räk
 - [Smoker](./pikeperch-smoker.md)
 - [Sous Vide](./pikeperch-sous_vide.md)
 
-## Improvement potential
-
-998
-
-How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
-
-**Culinary Group C is now represented.** On 2026-12-12 a Turkish *sudak* recipe (Lezzet, tahini-sauce pikeperch baked under foil) was fetched and added to `pikeperch-oven_bake.md` as its fifth source. The earlier note in this file, which said pikeperch was absent from Turkish cooking, was wrong and has been replaced. Group A is still absent.
+## Open gaps
 
 ### Improvement priorities
 
 1. Missing Culinary Group A tradition — search for pikeperch or zander in Chinese, Japanese, or Korean recipe sources; if found, add to any method leaf. The Turkish result shows the earlier "absent from non-European cooking" assumption was a search failure, not a fact.
 2. `oven_bake` is now the only leaf with five sources; the other five sit at four. One more measuring source each — a Polish, Slovak, Dutch or Turkish record — would firm up the 61–62 °C band.
 3. The cut's `methods:` list has never been surveyed method by method in the file itself. The enum-wide check is recorded only in the leaf banners; write it here on the next pass.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -41,7 +41,6 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 2063
 cooking_methods_researched: 1
 quality_assessed: 2026-04-27
 rest_time_min: 5
@@ -65,11 +64,7 @@ Renfilén är den möra, magra muskeln längs var sida av renens ryggrad — *lo
 - [Grill](./reindeer_loin-grill.md) — 2 numeric sources (Sweden, US), below the gate — **created 2026-12-15**
 - [Sous Vide](./reindeer_loin-sous_vide.md) — 2 numeric bath temperatures (49 °C, 59 °C), below the gate — **created 2026-12-15**
 
-## Improvement potential
-
-2063
-
-Improvement potential measured 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. This number measures missing evidence, not quality, and it is not a target. Cut file 128; leaves 208 (oven roast and pan sear at 96 each after meeting the gate; grill and sous vide at 8 each for two sources); leaf recipes 384 (12 recipes, all below the meat threshold within their own leaf); leaf culinary groups 256 (two groups in each of four leaves); leaf method descriptions 64 (two English descriptions in the gated leaves; grill and sous vide have no analysis sections because the collection gate is not met); leaf preferred-temperature discussions 64 (English consensus in oven roast and pan sear); cut preferred temperatures 64; safe temperature 32; cut behaviour 192 (English and Swedish). No leaf behaviour rows are taken.
+## Open gaps
 
 ### Improvement priorities
 
@@ -77,5 +72,3 @@ Improvement potential measured 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md
 2. Group A and C are absent from every leaf; the circumpolar range of reindeer makes those sources rare, but the search is documented
 3. No Group D pan-sear source from Finland/Norway/Sweden beyond the three now present; no British or Central European pan-sear record exists in the leaf yet
 4. `reindeer_steak` sibling leaves still hold older Köket.se material
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

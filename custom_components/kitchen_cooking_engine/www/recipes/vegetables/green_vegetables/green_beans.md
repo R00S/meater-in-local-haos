@@ -30,7 +30,6 @@ doneness:
   max_f: 212
   usda_safe: true
   recommended: true
-improvement_potential: 1602
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -53,16 +52,10 @@ Haricots verts är den späda, gröna brytbönan som i svensk butik säljs färs
 - [Oven Roast](./green_beans-oven_roast.md)
 - [Sauté](./green_beans-saute.md)
 - [Steam](./green_beans-steam.md)
-## Improvement potential
-
-1602
-
-Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 [2×96 + 2×48] + 16 leaf recipes 384 + 9 leaf groups 272 + 4 leaf descriptions × 2 languages 256 + 5 leaf preferred-temperature languages 160 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1602**.
+## Open gaps
 
 ### Improvement priorities
 
 1. Group D is missing. Add a Nordic green-bean recipe to one leaf.
 2. No leaf has a temperature consensus table.
 3. The boil leaf's English profile was rewritten from the cut's to the method's.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

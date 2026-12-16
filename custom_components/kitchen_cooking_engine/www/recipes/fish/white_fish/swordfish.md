@@ -35,7 +35,6 @@ doneness:
   max_f: 150
   usda_safe: true
   recommended: true
-improvement_potential: 886
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-12-12
 rest_time_min: 0
@@ -71,15 +70,7 @@ Svärdfisk (*Xiphias gladius*) är en stor rovfisk från tropiska och tempererad
 - [Oven Bake](./swordfish-oven_bake.md)
 - [Braise](./swordfish-braise.md)
 - [Sous Vide](./swordfish-sous_vide.md)
-## Improvement potential
-
-886
-
-How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
-
-Searched on 2026-12-12 for a second European sous-vide source: the German blog already in the leaf was the only one that surfaced, and the French query ("espadon sous vide") returned only American and UK-adjacent pages. So the US ×4 duplication in `sous_vide` and the BBC ×2 duplication in `pan_sear` are still open, and nothing was added to this cut.
-
-**Remaining wall evidence — none claimed.** The two failed gate rows are ordinary incomplete collection, not hard walls: pan_sear keeps two BBC Good Food recipes (same publisher, one tradition) because both are the leaf's most temperature-explicit primary sources and deleting valid data to pass a metric would degrade it — the honest fix is a future non-British widening; sous_vide's corpus retrieved this session was four American sources plus one German, and a Dutch/French query returned zero results — the honest fix is a future search for UK/European sous-vide sources. Neither row carries a user-approved exception; both are open work.
+## Open gaps
 
 ### Improvement priorities
 

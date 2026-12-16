@@ -40,7 +40,6 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: true
-improvement_potential: 1983
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-10-26
 rest_time_min: 3
@@ -122,16 +121,7 @@ Kängurubiff skärs av rygg och bakdel och är projektets magraste röda kött: 
 - [Pan Sear](./kangaroo_steak-pan_sear.md) — 4 sources (AU ×4); ⚠️ distinct row open; carries the 50–52 °C citation and the hand-firmness doneness test
 - [Sous Vide](./kangaroo_steak-sous_vide.md) — 6 sources (AU ×2, US ×2, UK ×2); ⚠️ distinct row open; the only repeatable bath temperatures on the cut (48 °C to 63 °C, with the Australian kitchens at 54–60 °C)
 
-## Improvement potential
-
-**1983** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
-is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 288 leaves (grill, pan sear and sous vide all finished at 96 each), 480 records (5, 4 and
-6 per leaf at 32 each), 96 culinary groups (one Group B in each leaf — every grill and pan-sear record is Australian, and the
-sous vide leaf's six records are US, UK and Australian, all Group B), 64 cut temperatures, 32 safe temperature, 96 cut
-behaviour (the profile reasons from a 52 °C pull to the 65 °C figure Man Law calls medium), and 288 leaf certificate rows (96
-for each of the three leaves).
+## Open gaps
 
 ### Integrity notes recorded this pass
 
@@ -153,5 +143,3 @@ for each of the three leaves).
    Japan both import kangaroo meat), which needs verification before it can be claimed
 3. **Doneness pass** · Reconcile 50–52 °C (cited Australian practice) and Auspit's 55 °C ceiling with the registry's
    52–57 °C medium-rare band, and decide what to do with Man Law's 65 °C medium / 71 °C well done
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -58,7 +58,6 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 2271
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-12-12
 rest_time_min: 10
@@ -86,11 +85,7 @@ Svenskt Kött beskriver tomahawk som en skiva entrecôte med ett extra långt be
 - [Oven Roast](./tomahawk-oven_roast.md) — 4 sources after 2026-12-12 (DE, AU, IT, ZA), with a temperature consensus section
 - [Pan Sear](./tomahawk-pan_sear.md)
 - [Sous Vide](./tomahawk-sous_vide.md)
-## Improvement potential
-
-2271
-
-Improvement potential measured 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. One of the five leaves meets the 4–6-source gate (`oven_roast`, four sources after the 2026-12-12 pass); the other four hold three sources each and count as unfinished. Leaf recipe rows total 16, leaf culinary-group instances 6 (B and D in `charcoal_grill`, B and C in `oven_roast`, B in `pan_sear` and `sous_vide`; `grill` has no verifiable tradition label in its rows). No leaf carries a method description and only `oven_roast` carries a numeric temperature discussion, so 32-point rows stand open on four leaves. The cut file holds no recipes of its own and its own `## Cut profile` still describes charcoal rather than the cut — that is the largest single piece of work left.
+## Open gaps
 
 ### Improvement priorities
 
@@ -98,5 +93,3 @@ Improvement potential measured 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md
 2. Missing Culinary Group A and Culinary Group C tradition(s) — add Culinary Group A and Culinary Group C source recipes to method leaf files — each tradition needs at least one recipe across the method files
 3. Method file `tomahawk-charcoal_grill.md` copies parent cut profile — rewrite `tomahawk-charcoal_grill.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it. The same applies to this cut file's own `## Cut profile`, which still describes charcoal rather than the cut
 4. `charcoal_grill`, `grill`, `pan_sear` and `sous_vide` hold three sources each and need one more to reach the 4–6-source gate
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

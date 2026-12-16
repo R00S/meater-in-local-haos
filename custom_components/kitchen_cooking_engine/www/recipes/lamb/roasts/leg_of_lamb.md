@@ -56,7 +56,6 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 2231
 cooking_methods_researched: 1 # 2026-12-15: oven_roast and grill leaves hold 4 fetched records each; smoker is registered with a partial leaf (1 record).
 quality_assessed: 2026-12-15
 rest_time_min: 15
@@ -90,9 +89,7 @@ Lammstek är lammets bakdel, oftast benfri i butik och sammansatt av flera muskl
 
 Three declared methods have a leaf; grill and oven roast meet the 4–6-source gate and the smoker leaf is partial. `smoker` is now registered in `methods:`.
 
-## Improvement potential
-
-**2231** under the current system (base 3455). The improvement potential counts: the cut-file row (128); two finished leaves (2 × 96); one partial smoker leaf as a stub (8); the finished leaf recipe rows and their group bonuses (grill 4 × 32 + B,C = 192; oven roast 4 × 32 + A,C,D = 224); cut preferred temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the two finished leaf certificate rows (2 × 96).
+## Open gaps
 
 ### Improvement priorities
 
@@ -100,5 +97,3 @@ Three declared methods have a leaf; grill and oven roast meet the 4–6-source g
 2. Group A is missing from the grill leaf and Group B from the oven leaf; a British or French oven roast and an Indian or Korean grill would close them.
 3. No recipe in the cut file itself.
 4. The oven leaf's Mediterranean Dish record was duplicated and has been merged back to one record; the leaf now counts four unique sources.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

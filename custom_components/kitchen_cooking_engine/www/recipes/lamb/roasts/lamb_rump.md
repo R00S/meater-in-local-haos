@@ -57,7 +57,6 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 1263
 cooking_methods_researched: 1 # Surveyed 2026-12-05 in English, Danish, German, Japanese, Swedish and Turkish, and re-surveyed 2026-12-06 in Swedish, Danish, English, German, French, Japanese and Finnish; four methods registered with a leaf each (grill, oven_roast, pan_sear, sous_vide). The 2026-12-06 serving-temperature re-test added a Finnish pair to the oven leaf (see `## Serving-temperature search`). Braise has one published Australian counter-example (a covered 150 °C braise) recorded as a lead but not registered, since one tradition cannot carry a leaf; slow cooker and pressure cooker re-rejected; air fryer documented as a lead with a second tradition found on 2026-12-06 (NZ) and still blocked by the diversity rule; smoker has two smoke-then-grill cards (NZ, ZA) and no leaf; confit searched and found only for leg and shoulder. A third German-language round on 2026-12-06 added the grill leaf's second pull-plus-served pair (Zeitler, Lammhüfte 57 → 58 °C) and the finding that its *rosa* column is measured after the rest; no new method was confirmed by it.
 quality_assessed: 2026-12-06
 rest_time_min: 5
@@ -163,14 +162,7 @@ The grill leaf is now full at six sources with two pairs, so this pair cannot be
 
 **The identity gap that explains the missing traditions.** In Turkish, Arabic, Persian and North African butchery the top of the leg is not sold as a separate small roast: the leg (*but*, *fakhdh*) is cooked whole or sliced, and the nearest grilled equivalent — Turkish *külbastı* — is a dish name for slices of *kuzu but*. Chinese-language searches for the equivalent (烤羊腿, 羊排) return whole-leg and rib dishes for the same reason. That is why the leaves carry Groups A, B, C and D unevenly: the Japanese rump roast supplies Group A in the oven-roast leaf, the Karoo lamb card supplies Group C in the grill leaf, and no Group C or Group A source exists for pan sear or sous vide. This is documented as a search finding, not claimed as a wall exception.
 
-## Improvement potential
-
-1263
-
-**Improvement potential set 2026-12-06:** 1 295 → **1 263**. One scored change: `lamb_rump-grill.md` gained a sixth
-human-created source, Peter Zeitler's German *Lammhüfte* guide, which adds 32 to that leaf's recipe row
-(threshold 8 for meat, so no tiering applies). No group, temperature, behaviour or description row moved,
-and the tradition added is German, i.e. Group B, which the leaf already held.
+## Open gaps
 
 ### Improvement priorities
 
@@ -225,5 +217,3 @@ consensus` for all four leaves written out above. The carryover measurement on t
 grilled) is recorded as a divergence from the project's 3 °C working value, not applied to the data
 contract. Nothing further can be won by searching: the next value in this cut is either an owner decision
 on the gate, or a new leaf written around numeric sources if that decision allows it.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

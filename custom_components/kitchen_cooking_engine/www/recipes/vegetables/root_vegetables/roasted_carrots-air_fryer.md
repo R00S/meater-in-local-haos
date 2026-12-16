@@ -9,6 +9,7 @@ cut_type: Root Vegetables
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 1
+culinary_groups: [A, B, C, D]
 -->
 # Roasted Carrots × Air Fryer — Recipe Temperature Research
 
@@ -32,8 +33,11 @@ carrot's cortex gives up water quickly and its core does not, so a piece cut too
 blistered outside while still hard at the centre, and there is no tray of oil to buffer the surface.
 The basket geometry decides the result more than the seasoning does: a single layer browns, a piled
 layer steams. Sugar-based glazes behave differently here than in an oven — honey or syrup painted on
-before cooking scorches in the first minutes — which is why two of the sources below toss the glaze
-on after the basket, and one adds it only for the last few minutes.
+before cooking can scorch in the first minutes — and the six sources below handle it differently:
+two toss honey or sugar with the oil before the basket (HavaFritözü, Kuch Pak Raha Hai), one
+glazes after the basket (always use butter), one glazes part-way through (Kitchen Mason), one uses
+no sugar at all (Airfryer-Recette), and Bama mentions liquid honey only in a general tip without
+saying when.
 
 ## Styckesprofil
 
@@ -42,8 +46,10 @@ jämna stavar blir gyllene runt om på en bråkdel av ugnstiden. Det är också 
 avger vatten fort medan kärnan håller kvar sitt, så en för tjock bit blir torr och blåsig utanpå och
 hård inuti, och det finns ingen oljepöl på en plåt som dämpar ytan. Korgens fyllning betyder mer än
 kryddorna: ett lager bryns, en hög ångas. Honung och sirap beter sig annorlunda än i ugnen — penslat
-på före tillagningen bränns det i de första minuterna, och därför vänder två av källorna glaze över
-morötterna efter korgen medan en tillsätter den bara sista minuterna. Känn med en kniv i den
+på före tillagningen kan det brännas i de första minuterna, och de sex källorna gör olika: två blandar
+honung eller socker i oljan före korgen (HavaFritözü, Kuch Pak Raha Hai), en glaserar efter korgen
+(always use butter), en glaserar halvvägs (Kitchen Mason), en använder inget socker alls
+(Airfryer-Recette), och Bama nämner flytande honung bara i ett allmänt tips utan att säga när. Känn med en kniv i den
 tjockaste biten; ytan säger inget om kärnan.
 
 ## Source recipes
@@ -74,7 +80,7 @@ tjockaste biten; ytan säger inget om kärnan.
 
 ### 2. Kitchen Mason — How to Make Air Fryer Carrots (British)
 **Inspired by**: Kitchen Mason, "How to Make Air Fryer Carrots — 3 Different Ways!"; https://kitchenmason.com/air-fryer-carrots-uk (fetched 2026-12-05, HTTP 200)
-**Serves**: 4 · **Prep**: 5 min · **Cook**: 13–18 min · **Rest**: none
+**Serves**: 2 · **Prep**: 8 min · **Cook**: 12–18 min · **Rest**: none
 
 *The British card gives separate timings for halves, batons and diagonals at 180 °C, which makes it the most explicit statement in this leaf that shape, not weight, sets the time.*
 
@@ -124,7 +130,7 @@ tjockaste biten; ytan säger inget om kärnan.
 **Inspired by**: Bama, "Ovnsbakte gulrøtter", air-fryer steps 8–11; https://www.bama.no/oppskrifter/halvparten-gront/ovnsbakte-gulrotter (fetched 2026-12-05, HTTP 200)
 **Serves**: 4 · **Prep**: 10 min · **Cook**: about 15 min · **Rest**: none
 
-*The same Norwegian card that supplies the oven-roast leaf publishes an air-fryer version of the identical dressing at a slightly higher temperature and roughly half the time — the clearest single piece of evidence in this leaf for what the fan does.*
+*The same Norwegian card that supplies the oven-roast leaf publishes an air-fryer version with the same ingredient list at a slightly higher temperature and roughly half the time — the clearest single piece of evidence in this leaf for what the fan does.*
 
 **Ingredients**
 - 600 g carrots
@@ -138,7 +144,7 @@ tjockaste biten; ytan säger inget om kärnan.
 **Method**
 1. Preheat the air fryer to 205 °C, or use its vegetable programme if it has one.
 2. Peel the carrots and halve or quarter them lengthways, or cut even sticks, according to size.
-3. Put them in the basket, drizzle over the oil, honey and lemon juice, season and shake well.
+3. Put them in the basket and shake well; the source's air-fryer tip is to drizzle over a little liquid honey for sweetness. (The olive oil, honey and lemon juice dressing is carried over from the oven version of the same card.)
 4. Air fry about 15 minutes, shaking the basket during the cook; they are done when tender and golden.
 5. Probe the thickest piece, tip at its centre and away from the basket wall. **Pull temperature: not stated by source** — the cue is "møre og gylne" after about 15 minutes.
 6. Sprinkle with cress and hazelnuts and serve. Final serving temperature: **not stated by source**.
@@ -149,7 +155,7 @@ tjockaste biten; ytan säger inget om kärnan.
 **Inspired by**: HavaFritözü.com (Turkish air-fryer recipe guide), "Airfryer'da Ballı Baharatlı Havuç", uses 190 °C; https://havafritozu.com/tarifler/baharatli-havuc/ (fetched 2026-12-06, HTTP 200)
 **Serves**: 3 · **Prep**: 8 min · **Cook**: 15 min · **Rest**: none
 
-*The Turkish card is the one source in this leaf that puts the honey on before the basket rather than after, and states why its version survives it: one teaspoon of honey to four carrots and a tablespoon of oil, tossed cold, then fifteen minutes with a shake halfway — so the sugar is diluted enough to glaze rather than to scorch. It is also the only card here that fixes a shaking point at the midpoint.*
+*The Turkish card puts the honey on before the basket, and states why its version survives it: one teaspoon of honey to four carrots and a tablespoon of oil, tossed cold, then fifteen minutes with a shake halfway — so the sugar is diluted enough to glaze rather than to scorch. It is also the only card here that fixes a shaking point at the midpoint.*
 
 **Ingredients**
 - Carrots 4, cut into finger-thick sticks
@@ -167,40 +173,63 @@ tjockaste biten; ytan säger inget om kärnan.
 
 ---
 
+### 6. Divya Jain / Kuch Pak Raha Hai — Air Fryer Roasted Carrots (Indian)
+**Inspired by**: Divya Jain, "Air Fryer Roasted Carrots", Kuch Pak Raha Hai; https://www.kuchpakrahahai.in/air-fryer-roasted-carrots (fetched 2026-12-15, HTTP 200; posted 24 October 2023)
+**Serves**: not stated on the page · **Prep**: 5 min · **Cook**: 15 min · **Rest**: none
+
+*The Group A card this leaf had recorded as an open search: an Indian vegetarian blog that air-fries ½-inch diagonal rounds at 180 °C and then lifts the basket to 200 °C for the last minute or two to char the edges — the only card here that changes temperature inside one cook, and the leaf's first card from an Indian kitchen.*
+
+**Ingredients**
+- Carrots – 1 pound (500 g)
+- Olive oil or avocado oil – 1 tbsp
+- Crushed black pepper – ¼ tsp
+- Salt – ½ tsp, to taste
+- Honey or brown sugar – 1–2 tsp (optional)
+
+**Method**
+1. Wash the carrots and chop the ends. Peel and cut them at an angle keeping ½ inch thickness, and keep all the pieces a similar size so they cook in the same time.
+2. Mix the oil, salt, black pepper and the brown sugar or honey in a small bowl. Any other seasoning — onion powder, garlic powder, balsamic vinegar — goes in at this step.
+3. Transfer the chopped carrots to a bowl, add the oil mixture and mix well so every slice is coated.
+4. Transfer to the air-fryer basket (some overlapping is fine) and **air fry at 180 °C (360 °F) for 8–10 minutes**, shaking after half the time. To get slightly charred, crisp edges, **raise the temperature to 200 °C (390 °F) for the last 1–2 minutes**.
+5. Check the carrots for tenderness with a fork. Insert the probe into the centre of the thickest slice. **Pull temperature: not stated by source** — the cue is a fork going in without resistance, with optional charred edges.
+6. Transfer to a bowl and garnish with freshly chopped parsley or cilantro before serving. Final serving temperature: **not stated by source**.
+
+**The source's own variations**: "Indian Spiced Carrots" — add cumin powder, red chilli powder, coriander powder or garam masala; honey-glazed — swap the brown sugar for honey or maple syrup, with a little balsamic vinegar for sourness; baby carrots — same time and temperature, whole or halved.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **5 source recipes from five national traditions** (French, British, Canadian,
-Norwegian, Turkish) and **three culinary groups** (B, C, D). Group C arrived on 2026-12-06 with the
-Turkish card, which is the first air-fryer carrot recipe found in that tradition at all. The analysis
-gate is still not met: none of the five states a pull temperature or a numeric final serving
-temperature, and the 190–205 °C in the table are basket settings, not readings of the carrot.
+This leaf holds **6 source recipes from six national traditions** (French, British, Canadian, Norwegian, Turkish, Indian) and **all four culinary groups** (A, B, C, D). Group A arrived on 2026-12-15 with the Indian card and Group C on 2026-12-06 with the Turkish one. The analysis gate is still not met: none of the six states a pull temperature or a numeric final serving temperature, and the 180–205 °C in the table are basket settings, not readings of the carrot.
 
 | Source | Tradition (group) | Air-fryer temperature | Time | Pull stated | Final temperature |
 |--------|-------------------|----------------------|------|-------------|-------------------|
 | Airfryer-Recette | French (B) | 180 °C | 16 min | not stated | not stated |
-| Kitchen Mason | British (B) | 180 °C | 13–18 min by shape | not stated | not stated |
+| Kitchen Mason | British (B) | 180 °C | 12–18 min by shape | not stated | not stated |
 | always use butter | Canadian (B) | 200 °C | 8 min | not stated | not stated |
 | Bama | Norwegian (D) | 205 °C | about 15 min | not stated | not stated |
 | HavaFritözü | Turkish (C) | 190 °C | 15 min | not stated | not stated |
+| Kuch Pak Raha Hai | Indian (A) | 180 °C then 200 °C for the last 1–2 min | 8–10 + 1–2 min | not stated | not stated |
 
 Three things the leaf does establish. First, the temperature spread is narrow (180–205 °C) while the
 time spread is wide (8–18 minutes), and the time spread tracks the cut — 8 minutes for baby carrots,
 16 for 1 cm batons, 18 for halves — not the cook's preference. Second, the Norwegian card is a
-controlled comparison: the identical dressing takes about 25 minutes at 200 °C in an oven and about
-15 minutes at 205 °C in an air fryer. Third, and new with the Turkish card, the leaf now contains
-both answers to the honey problem: four sources put the glaze on after the basket because sugar
-scorches in fast-moving air, and one puts it on before and is unharmed — the difference is quantity
-(1 tsp of honey to 4 carrots) rather than temperature. The leaf records the disagreement instead of
-resolving it, because that is what the sources say.
+controlled comparison: the same ingredient list takes about 25 minutes at 200 °C in an oven and about
+15 minutes at 205 °C in an air fryer. Third, and new with the Turkish and Indian cards, the leaf now contains
+both answers to the honey problem: two cards put the honey or sugar on before the basket
+(HavaFritözü and Kuch Pak Raha Hai), one glazes after the basket (always use butter), one glazes
+part-way through (Kitchen Mason), one uses no sugar at all (Airfryer-Recette), and Bama mentions
+liquid honey only in a general tip without saying when — the leaf records the disagreement rather
+than resolving it, because that is what the sources say.
 
 ## What makes this method special
 
 The air fryer moves heat by forced convection at a speed a domestic oven does not reach, so the
 boundary layer of saturated air that normally insulates a carrot is continuously torn away and
 replaced. Water leaves the surface faster, the surface therefore spends longer above the temperature
-at which sugars brown, and the whole cook shortens — which is why the same dressing that needs half
-an hour in an oven finishes in a quarter of an hour here. The cost is control: the same fast-moving
-air also dries and scorches anything sugar-coated, so glazes move to the end of the cook, and the
+at which sugars brown, and the whole cook shortens — which is why the same carrots that take about 25
+minutes at 200 °C in an oven are done in about 15 minutes at 205 °C here. The cost is control: the same fast-moving
+air also dries and scorches anything sugar-coated, so several sources move the glaze to the end of the cook, and the
 basket's crowding decides whether a batch roasts or steams. Because there is no hot tray in contact
 with the food, browning comes from the air alone and is more even but less deep than a pan-roasted
 carrot's.
@@ -211,7 +240,7 @@ The air fryer roasts carrots fast and evenly, browning every face of an even bat
 of the oven time, and it does so without a tray of hot oil. It suits small quantities and even
 pieces, and punishes thick or crowded ones by drying the outside before the core gives. The cook
 gains speed and evenness and gives up the deep pan-side caramelisation and the tolerance for a big
-batch; glaze after the basket, not before.
+batch; whether the honey goes on before or after the basket is where the sources part company (see the temperature evidence).
 
 ## Collection status and search log
 
@@ -222,17 +251,16 @@ batch; glaze after the basket, not before.
   Norwegian (`airfryer gulrøtter`, found inside the Bama card), German (`Airfryer Möhren`), Swedish
   (`airfryer morötter`), Turkish (`airfryer havuç`, `airfryer havuç tarifi`).
 - **Fetched and read in full (HTTP 200)**: airfryer-recette.fr, kitchenmason.com,
-  alwaysusebutter.com, bama.no (all 2026-12-05); havafritozu.com (2026-12-06).
+  alwaysusebutter.com, bama.no (all 2026-12-05); havafritozu.com (2026-12-06);
+  kuchpakrahahai.in (2026-12-15).
 - **Examined and rejected**: thecookful.com, sweetpeasandsaffron.com and foodnetwork.com (HTTP 403 /
   access denied — could not be read, so not cited), gzrecipes.com (Italian air-fryer carrots, HTTP
   200, but a duplicate Group B card without quantities), downshiftology.com, nomnompaleo.com,
   culinaryhill.com and airfried.com (all US, duplicate tradition and no quantities needed here).
-- **Culinary groups represented**: B (French, British, Canadian), C (Turkish), D (Norwegian).
-  **Group A is absent**: air-fryer carrot recipes in Chinese, Japanese, Indian or Moroccan sources
-  were searched for and none was read — Piping Pot Curry's Indian-American card was read on
-  2026-12-05 and rejected because it states no air-fryer temperature at all. That is recorded as an
-  open search, not as a wall. Group C was closed on 2026-12-06 by the Turkish card.
+- **Culinary groups represented**: A (Indian), B (French, British, Canadian), C (Turkish), D (Norwegian) — **all four**.
+  **Group A closed 2026-12-15** by Kuch Pak Raha Hai (Indian); the earlier Piping Pot Curry card was rejected as a second Indian air-fryer card that gives no probe or serving figure. Group C was closed on 2026-12-06 by the Turkish card.
+- **Negative searches (2026-12-15)**: English and Indian air-fryer carrot searches found the Kuch Pak Raha Hai card; Piping Pot Curry (also 380 °F) was not used because it states no probe or serving temperature and duplicates the Indian tradition already carried by Kuch Pak Raha Hai; no additional numeric air-fryer carrot source was found.
 - **Numeric sources**: 0 — no source states an internal temperature, so the consensus table stays
   closed.
 
-> ⚠️ **COLLECTION COMPLETE (5 sources, five national traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ⚠️ **COLLECTION COMPLETE (6 sources, six national traditions, four groups) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06; Group A card added 2026-12-15.

@@ -60,7 +60,6 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 415
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-27
 rest_time_min: 5
@@ -88,11 +87,7 @@ Ryggbiff, främre delen — *strip loin* i amerikansk styckning, som biff ofta s
 - [Pan Fry](./ny_strip-pan_fry.md)
 - [Pan Sear](./ny_strip-pan_sear.md)
 - [Sous Vide](./ny_strip-sous_vide.md)
-## Improvement potential
-
-415
-
-How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
+## Open gaps
 
 ### Improvement priorities
 

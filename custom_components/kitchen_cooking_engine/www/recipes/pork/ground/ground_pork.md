@@ -25,7 +25,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 1503
 cooking_methods_researched: 0 # Partial survey 2026-12-15: confirmed and leafed braise, pan_fry, grill, steam. Enum-wide survey not yet complete (oven_roast, stir_fry, soup/boil, air_fryer, slow_cooker, pressure_cooker, sous_vide, smoke, poach still unchecked).
 quality_assessed: 2026-04-26
 rest_time_min: 2
@@ -58,11 +57,7 @@ Fläskfärs görs av bog, bringa eller trimmning från grisen och säljs i svens
 - [Pan Fry](./ground_pork-pan_fry.md) — 4 sources (DK, AT, ES/RO, SE); ✅ count met, Groups B/D
 - [Steam](./ground_pork-steam.md) — 4 sources (Cantonese/Chinese ×4); ⚠️ Group A only
 
-## Improvement potential
-
-**Improvement potential: 1503** (base 3455, meat). Deducted: 128 cut file; 4 finished leaves × 96 = 384; 16 leaf recipes × 32 = 512; 8 culinary-group placements × 32 = 256; preferred temperatures 64; safe temperature 32; behaviour description EN + SV 192; leaf certificates 4 × 96 = 384. Cut file carries no recipes of its own. Total deducted 1952.
-
-The improvement potential counted: cut file reduction, four finished leaves (braise, pan_fry, grill, steam), their 16 recipe records and 8 group placements (braise A/B/D, pan_fry B/D, grill A/D, steam A), cut-level preferred and safe temperatures, cut behaviour rows in English and Swedish, and one 96 certificate for each finished leaf (method description, method-specific temperatures, behaviour reasoning).
+## Open gaps
 
 ### Improvement priorities
 
@@ -71,5 +66,3 @@ The improvement potential counted: cut file reduction, four finished leaves (bra
 3. Steam leaf is four Cantonese/Chinese sources (Group A only) — fetch steamed ground-pork recipes from other traditions (e.g. Thai, Filipino, Japanese) or document them as unavailable.
 4. Braise leaf is built from cookbook references and has no internal temperatures — add fetched online sources with method detail and, where available, a Group C recipe.
 5. Oven roasting (meatballs, meatloaf, patties) is a plausible further method and is not yet leafed.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

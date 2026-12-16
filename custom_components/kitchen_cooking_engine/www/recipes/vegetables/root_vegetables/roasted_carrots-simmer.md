@@ -9,6 +9,7 @@ cut_type: Root Vegetables
 rest_time_min: 0
 rest_time_max: 1
 carryover_temp_c: 1
+culinary_groups: [B, D]
 -->
 # Roasted Carrots × Simmer — Recipe Temperature Research
 

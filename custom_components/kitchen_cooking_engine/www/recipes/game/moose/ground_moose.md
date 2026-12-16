@@ -25,7 +25,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 1695
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-10-26
 rest_time_min: 2
@@ -116,15 +115,7 @@ Not derivable by the sweep, recorded here so the next pass inherits it: the elev
 eight Nordic/Russian pan-fry and simmer records plus two Nordic oven records and one grill record; the
 corpus for this cut measures temperatures only in the North American burger and meatloaf records.
 
-## Improvement potential
-
-**1695** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
-is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 384 leaves (all four finished at 96 each), 512 records (four per leaf at 32 each), 160
-culinary groups (one in the pan-fry leaf, one in the grill leaf, two in the oven-bake leaf, one in the simmer leaf), 64 cut
-temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from a 63–65 °C gourmet centre up to the 71 °C
-ground-meat figure), and 384 leaf certificate rows (96 for each leaf).
+## Open gaps
 
 ### Integrity notes recorded this pass
 
@@ -148,7 +139,7 @@ ground-meat figure), and 384 leaf certificate rows (96 for each leaf).
    Group A or C source may simply not exist in a citable form. Record searched-negatives if so.
    **Re-run 2026-12-14:** "moose mince meatballs", "Elch Hackbällchen" and "moose mince cast iron"
    returned no fetchable moose-mince record that is not already on one of the four leaves. This cut
-   is therefore left with its four finished leaves and its improvement potential, and no new record was added —
+   is therefore left with its four finished leaves, and no new record was added —
    a searched-negative is the result, not a reason to pad the leaves.
 2. Distinct-tradition rows: pan_fry needs one non-Nordic source (a German or
    Canadian cast-iron färsbiff), grill needs a non-Canadian burger record, simmer needs one
@@ -158,5 +149,3 @@ ground-meat figure), and 384 leaf certificate rows (96 for each leaf).
    fetched and verified), `air_fryer` (no moose-mince record found yet — searched-negative)
 4. Doneness is settled at `well_done` / 71 °C and the band is defensible; the open question is
    whether the two unsafe sources should be re-checked for updates rather than left as recorded
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

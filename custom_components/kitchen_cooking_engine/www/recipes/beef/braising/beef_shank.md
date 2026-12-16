@@ -24,8 +24,8 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 1855
-cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+cooking_methods_researched: 0 # Method sweep still open: sous-vide and boiled/simmered shank sources exist and are not leafed.
+culinary_groups: [] # cut file holds no recipes of its own; the leaves carry A/B/C/D
 quality_assessed: 2026-04-26
 rest_time_min: 10
 rest_time_max: 15
@@ -43,18 +43,13 @@ Oxlägg är läggen från frambenet — i svensk styckning framlägget, alltså 
 
 ## Research files by cooking method
 
-- [Braise](./beef_shank-braise.md)
-- [Slow Cooker](./beef_shank-slow_cooker.md)
-- [Pressure Cooker](./beef_shank-pressure_cooker.md)
-## Improvement potential
+- [Braise](./beef_shank-braise.md) — 5 recipes (groups A, B, C, D)
+- [Slow Cooker](./beef_shank-slow_cooker.md) — 5 recipes (groups A, B, D)
+- [Pressure Cooker](./beef_shank-pressure_cooker.md) — 8 recipes (groups A, B, C)
 
-**1855** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
-is left to add. It is not a quality mark.
+18 recipes across 3 methods.
 
-The rows it counts: 128 cut file, 288 leaves (three at the gate), 416 records (thirteen), 288 culinary groups (nine
-labelled instances), 96 method descriptions, 96 numeric temperature sections, 96 leaf behaviour, 64 cut
-temperatures, 32 safe temperature, 96 cut behaviour (both profiles reason across the 85–95 °C pot and the way the
-collagen converts at 91–94 °C).
+## Open gaps
 
 What is open, and where the next pass would gain most:
 
@@ -68,5 +63,3 @@ What is open, and where the next pass would gain most:
    fryer, and those questions are cheaper to answer than another leaf on the three methods already here.
 4. **The two routes are never compared in the cut profile.** Three to four hours at 150–165 °C and 35 minutes at
    full pressure reach the same 91–94 °C, and the profile describes only the first.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

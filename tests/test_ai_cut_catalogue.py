@@ -100,11 +100,11 @@ class TechniqueTests(unittest.TestCase):
         self.assertEqual(potato["techniques"][0][0], "air_fryer")
 
     def test_a_leaf_without_research_does_not_take_a_slot(self):
-        slices = catalogue_cuts(["Älgstek"], {"slug": "moose_roast"}, "sv")
-        moose = slices[0]
-        methods = [method for method, _ in moose["techniques"]]
+        slices = catalogue_cuts([], {"slug": "brisket"}, "sv")
+        brisket = slices[0]
+        methods = [method for method, _ in brisket["techniques"]]
         self.assertEqual(methods, ["oven_roast", "braise"])
-        for _, text in moose["techniques"]:
+        for _, text in brisket["techniques"]:
             self.assertNotIn("Research pending", text)
             self.assertTrue(text)
 

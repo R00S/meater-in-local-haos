@@ -47,7 +47,6 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 2143
 cooking_methods_researched: 1 # 2026-10-24: survey completed and recorded below — grill and pan_fry each have a gate-meeting leaf; remaining enum methods dispositioned as leads.
 quality_assessed: 2026-12-14
 rest_time_min: 3
@@ -89,12 +88,7 @@ fetched record and should be treated as inherited text until a source is found.
 rest of the enum has been dispositioned. It does not claim the oven and smoker surveys are
 exhausted.
 
-## Improvement potential
-
-**2143** under the current system (base 3455). The improvement potential counts: the cut-file row (128); two finished
-leaves (2 × 96); the leaf recipe rows and their group bonuses (grill 5 × 32 + A,B,C = 256; pan fry
-5 × 32 + A,B,C = 256); cut temperatures (64); safe temperature (32); the behaviour rows in English and
-Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
+## Open gaps
 
 ### Improvement priorities
 
@@ -107,5 +101,3 @@ Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
 3. The parent's "butter basting" and the pan-fry leaf's butter-free record still do not match; either
    find a basting source or amend the profile sentence.
 4. No recipe in the cut file itself.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

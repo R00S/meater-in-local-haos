@@ -32,7 +32,6 @@ doneness:
   max_f: 190
   usda_safe: true
   recommended: true
-improvement_potential: 2726
 cooking_methods_researched: 1
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -56,17 +55,10 @@ En hel anka är fetare än någon annan stekfågel i vanlig handel, och större 
 - [Oven Roast](./whole_duck-oven_roast.md) — 3 records, no tradition labels and a temperature summary
 - [Smoker](./whole_duck-smoker.md) — 1 source: Winding Creek Ranch (225 °F to 145 °F in the thigh, glazed, then 300 °F to 165 °F in the breast, rest 10–15 min). `smoker` is now registered in `methods:`
 
-## Improvement potential
-
-**2726** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3350 for poultry): cut file 128, two leaves at
-8 (neither reaches the four-source gate), 4 leaf recipes 128, 1 leaf culinary-group bonus 32 (B), 2
-leaf method descriptions 64, 2 leaf temperature sections 64, cut preferred temperatures 64, safe
-temperature 32, behaviour 96 (English; the Swedish profile states no degrees).
+## Open gaps
 
 ### Improvement priorities
 
 1. `whole_duck-smoker` was a stub outside `methods:` until 2026-12-12; it is now registered and holds one source, and needs three more
 2. Groups A, B and C are missing from the oven leaf and A, C and D from the smoker leaf — a Chinese tea-smoked duck is the obvious Group A target for this method
 3. The oven leaf's three records carry no `Culinary Group` labels, and its `## Cut profile` still copies the parent cut
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

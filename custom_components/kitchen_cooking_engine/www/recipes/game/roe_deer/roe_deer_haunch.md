@@ -51,7 +51,6 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 847
 cooking_methods_researched: 1 # Surveyed 2026-12-04, again 2026-12-06 and a third time the same day in German, Austrian, French, Italian, Swedish, Danish, Norwegian, Finnish, Czech, Polish and English. Six methods registered with a leaf each (braise, grill, oven_roast, slow_cooker, smoker, sous_vide). Slow cooker was recorded as unregistered on 2026-12-06 and registered later the same day when two published German recipes for this cut were found. Pressure cooker was searched again on 2026-12-06 in German, Danish, Norwegian, Swedish and Polish and no published recipe for a roe deer haunch was found; confit was searched in French and German and returned nothing for the haunch. Both stay unregistered rather than guessed at.
 quality_assessed: 2026-12-06
 rest_time_min: 10
@@ -209,9 +208,7 @@ survey is repeated here rather than left as it stood.
 - **Confit** was searched the same day in French (`confit de chevreuil`) and German
   (`Rehkeule konfiert`) and returned only braises and civets, no confit of this cut.
 
-## Improvement potential
-
-847
+## Open gaps
 
 ### Improvement priorities
 

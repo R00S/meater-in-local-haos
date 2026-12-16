@@ -49,7 +49,6 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 1975
 cooking_methods_researched: 1
 quality_assessed: 2026-12-12
 rest_time_min: 5
@@ -73,11 +72,7 @@ Lammhalsfilé är den urbenade, rensade muskeln från lammets hals, en lång och
 - [Slow Cooker](./lamb_neck_filet-slow_cooker.md) — 4 sources (Groups B and C); no source states an internal temperature — **filled 2026-12-15**
 - [Oven Roast](./lamb_neck_filet-oven_roast.md) — 2 sources (Groups A and B), below the gate; registered as a discovered method — **created 2026-12-15**
 
-## Improvement potential
-
-1975
-
-Improvement potential measured 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. This number measures missing evidence, not quality, and it is not a target. Cut file 128; leaves 296 (three leaves at 96 for meeting the 4–6-source gate, the new oven-roast leaf at 8 for two sources); leaf recipes 448 (14 recipes, all below the meat threshold within their own leaf); leaf culinary groups 320 (braise 4, pan sear 2, slow cooker 2, oven roast 2); leaf method descriptions 96 (three English descriptions; the two-source oven-roast leaf has no analysis sections because the collection gate is not met); cut preferred temperatures 64; safe temperature 32; cut behaviour 96 (English only; the Swedish profile does not reason about temperature). No leaf has a numeric temperature consensus, so no leaf preferred-temperature row is taken. The South African braise source is now filed as Group C, as the table requires.
+## Open gaps
 
 ### Improvement priorities
 
@@ -85,5 +80,3 @@ Improvement potential measured 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md
 2. Pan-sear leaf has only Groups A and B — find a Group C or D pan-sear recipe
 3. Slow-cooker leaf has only Groups B and C — find a Group A or D slow-cooker recipe
 4. No numeric endpoint in braise, slow cooker or oven roast; the Greek pan-sear source is the only temperature figure
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

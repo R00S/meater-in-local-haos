@@ -31,7 +31,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 2271
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 15
@@ -54,9 +53,7 @@ Färsk skinka är grisens hela bakben, orimmad, med ben, svål och fettkappa kva
 - [Oven Roast](./fresh_ham-oven_roast.md) — 4 fetched sources (Cuban, US ×2, Norwegian); covers Groups B, C and D; ✅ four-record floor, Group A missing
 - [Smoker](./fresh_ham-smoker.md) — 4 fetched sources (US ×4); ⚠️ count met, Group B only; carries the 63 °C sliceable vs 71–88 °C pulled split
 
-## Improvement potential
-
-Improvement potential measured **2271** on 2026-12-15 under the current potential scale. The cut has two finished method leaves — oven roast and smoker — with **8 source records** across **4 culinary-group placements** (oven B/C/D, smoker B). Both leaves meet the four-record floor. The gaps are the missing Culinary Group A tradition, the US-only smoker leaf, and the still-unresearched slow-cooker/grill/braise methods that keep `cooking_methods_researched` at 0.
+## Open gaps
 
 ### Improvement priorities
 
@@ -64,5 +61,3 @@ Improvement potential measured **2271** on 2026-12-15 under the current potentia
 2. Distinct-tradition depth on the smoker leaf: one non-US barbecue record (Canadian, UK, Caribbean or Scandinavian) would close the open distinct-tradition gate.
 3. Survey remaining methods — slow cooker, grill/rotisserie and braise — and either add leaves or record them as searched-negative; then set `cooking_methods_researched: 1`.
 4. Oven leaf: one Group A record and a documented crackling/carryover note for boneless roasts (Matprat) would strengthen the cut-form discussion.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

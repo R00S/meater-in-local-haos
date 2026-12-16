@@ -31,7 +31,6 @@ doneness:
   max_c: 230
   max_f: 450
   usda_safe: true
-improvement_potential: 1066
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -55,16 +54,10 @@ Aubergine är den mörkt violetta frukten av spanskpepparsläktingen *Solanum me
 - [Oven Roast](./eggplant-oven_roast.md)
 - [Pan Fry](./eggplant-pan_fry.md)
 - [Sauté](./eggplant-saute.md)
-## Improvement potential
-
-1066
-
-Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 5 finished leaves 312 [2×96 + 2×48 + 1×24] + 22 leaf recipes 496 [one leaf of 6: 112; four leaves of 4: 96 each] + 10 leaf groups 320 + 5 leaf descriptions × 2 languages 320 + 10 leaf preferred-temperature languages 320 + 2 leaf behaviour descriptions × 2 languages 128 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1066**.
+## Open gaps
 
 ### Improvement priorities
 
 1. The air-fryer leaf was rebuilt on six real fetched recipes after three cookbook adaptations were removed. It is all Group B.
 2. Group D is missing from the whole cut. Add a Nordic eggplant recipe to one leaf.
 3. No leaf has a temperature consensus table. The air-fryer and grill leaves discuss the 60 °C to 95 °C collapse; the other leaves do not.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

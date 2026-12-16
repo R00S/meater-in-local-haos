@@ -254,9 +254,10 @@ class CatalogLocalizationTests(unittest.TestCase):
         }
         # 17 methods were live when this guard was written. The 0.10.2.x research pass
         # registered `poach` and `simmer` on real cuts (hake, mackerel and others), and
-        # both were added to all three i18n files with this bump — keep this in step with
-        # the cut files rather than letting an untranslated method reach the panel.
-        self.assertEqual(len(methods), 20)
+        # 0.11.0.43 registered `salt_bake` on whole salmon. All were added to the three
+        # i18n files — keep this in step with the cut files rather than letting an
+        # untranslated method reach the panel.
+        self.assertEqual(len(methods), 21)
         for path in sorted(I18N_DIR.glob("*.json")):
             translations = json.loads(path.read_text(encoding="utf-8"))
             with self.subTest(language=path.stem):

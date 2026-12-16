@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 0
 rest_time_max: 5
 carryover_temp_c: 1
+culinary_groups: [A, B]
 -->
 # Monkfish × Braise — Recipe Temperature Research
 

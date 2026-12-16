@@ -31,7 +31,6 @@ doneness:
   max_f: 190
   usda_safe: true
   recommended: true
-improvement_potential: 2438
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 20
@@ -54,16 +53,10 @@ En hel gås är den fetaste av de vanliga stekfåglarna: en stor del av vikten �
 
 - [Oven Roast](./whole_goose-oven_roast.md) — 5 sources (UK ×2, Norway, Chinese-American, Russian); groups A/B/D; rebuilt 2026-12-15
 
-## Improvement potential
-
-2438
-
-Improvement potential measured 2026-12-15 under the current system: base 3350 (poultry) − (cut 128 + one finished leaf 96 + 5 leaf recipes 144 [4 at 32 + 1 at 16, threshold 4] + 3 leaf groups 96 + leaf description × 2 languages 64 + leaf temperature discussion 32 + leaf behaviour × 2 languages 64 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 192) = **2438**.
+## Open gaps
 
 ### Improvement priorities
 
 1. Group C is missing. Add a Middle Eastern, Turkish, Persian or North African whole-goose record if one can be fetched; this pass found none.
 2. Only one method is leafed. Confit is documented for goose legs and thighs, not the whole bird; the survey remains open.
 3. The leaf now has five records across Groups A, B and D, with two numeric thigh targets (74–79 °C) and one breast figure (54–57 °C). The temperature summary table is updated for the five records.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

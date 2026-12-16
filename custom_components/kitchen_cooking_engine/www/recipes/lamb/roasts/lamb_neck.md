@@ -24,7 +24,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 1727
 cooking_methods_researched: 1 # 2026-12-15: braise, oven_roast and slow_cooker all have gate-meeting leaves (4–5 records each); the slow-cooker leaf was rebuilt from four real lamb-neck recipes.
 quality_assessed: 2026-12-15
 rest_time_min: 15
@@ -51,9 +50,7 @@ Lammhals skärs som rundlar eller som hel bit med ben och är en av de mest bind
 
 All three declared methods have a leaf and all three meet the 4–6-source gate. The oven leaf now covers Group A; the slow-cooker leaf records the Group A search and the pages it rejected.
 
-## Improvement potential
-
-**1727** under the current system (base 3455). The improvement potential counts: the cut-file row (128); three finished leaves (3 × 96); the leaf recipe rows and their group bonuses (braise 5 × 32 + A,B,C,D = 288; oven roast 5 × 32 + A,B,C = 256; slow cooker 4 × 32 + B,C = 192); cut preferred temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the three leaf certificate rows (3 × 96).
+## Open gaps
 
 ### Improvement priorities
 
@@ -62,5 +59,3 @@ All three declared methods have a leaf and all three meet the 4–6-source gate.
 3. No source in any leaf publishes an internal pull temperature except Chefkoch.de in the oven leaf (85–88 °C); the other leaves record cues as time and texture.
 4. The new Indian oven record serves the boneless fillet pink, so the cut file now states both the pink-fillet and the braised-neck targets.
 5. No recipe in the cut file itself.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

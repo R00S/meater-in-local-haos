@@ -25,7 +25,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 2223
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 15
@@ -49,14 +48,7 @@ Lammbog är lammets framdel — en av de fetaste och mest smakrika detaljerna, m
 - [Braise](./lamb_shoulder-braise.md) — 5 sources: Ottolenghi (160 °C 4½ h + 200 °C 30 min), Simply Beef & Lamb (170 °C 2½–3 h), Food by Maria (175 °C 3–3½ h + 220 °C 30 min), Zafferano & Co. (165 °C 2–2½ h) and Lezzet (180 °C 2–2½ h + 30–40 min). Groups B and C
 - [Slow Cooker](./lamb_shoulder-slow_cooker.md) — 4 sources: BBC Food (high 5–5½ h / low 8–9 h), Slow Cooker Club (low 5½ h / high 4 h, then 190 °C), The Smart Slow Cooker (low 7–9 h to 200–205 °F) and Taming Twins (high 10 h / low 12 h, then 220 °C). All four are Culinary Group B
 
-## Improvement potential
-
-**2223** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, four leaves at
-208 (the oven and smoker leaves have 3 and 1 records and stay below the four-source gate at 8 each;
-braise and slow cooker reach it at 96 each), 13 leaf recipes 416, leaf culinary-group bonuses 128
-(Group B in the smoker and slow cooker leaves, Groups B and C in the braise leaf), 4 leaf method
-descriptions 128, 4 leaf temperature sections 128, cut preferred temperatures 64, safe temperature
-32, no behaviour row (no profile in the cut file reasons across two temperatures).
+## Open gaps
 
 ### Improvement priorities
 
@@ -65,5 +57,3 @@ descriptions 128, 4 leaf temperature sections 128, cut preferred temperatures 64
 3. No braise source states an internal pull temperature; the leaf records the fork as the test and leaves the cut file's 93 °C `pulled` figure unconfirmed by that method
 4. The oven leaf's three records carry no `Culinary Group` labels
 5. Groups A and D are missing from the cut as a whole; a Turkish or Levantine spit-roast shoulder is the obvious Group C/A target for a future pass
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

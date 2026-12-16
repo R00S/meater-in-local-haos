@@ -6,6 +6,7 @@ name: Pork Sausage × Grill
 category: pork
 meat: pig
 cut_type: Ground
+culinary_groups: [A, B, C]
 -->
 # Pork Sausage × Grill — Recipe Temperature Research
 
@@ -21,72 +22,7 @@ Korv på grillen ska värmas genom utan att fjälstret spricker: lägg den över
 
 ## Source recipes
 
-### 1. Grillpølse — sådan griller du pølser (inspired by Madens Verden)
-**Inspired by**: Holger Rørby Madsen, Madensverden.dk; https://madensverden.dk/grillpoelse-saadan-griller-du-poelser/ (fetched 2026-04-24). *"How to grill a sausage so it doesn't burst." Four rules: quality sausage; prick with needle; moderate heat; direct heat without lid.*
-**Serves**: 4 · **Cook**: 10–15 min
-
-**Temperature guidance (from recipe)**: "Sausages risk bursting when they exceed 80 °C internal temperature." Medium direct heat throughout. Turn often. For pork sausages: core must reach 71 °C.
-
-**Key rules from recipe**:
-1. **Buy quality sausages** — cheap ones have lower casing quality.
-2. **Prick with a meat needle** 6–8 times each side before grilling (for standard sausages). For thick sausages (e.g. grillmedister): make 5–6 cross-cuts through the skin on one side.
-3. **Medium heat** — not screaming hot. "Sausages should not be grilled at too much heat — they become too quickly browned on the outside while cold in the centre."
-4. **Direct heat, no lid** — turn often.
-
-**Method**
-1. Prick sausages 6–8 times each side with a meat needle.
-2. Preheat grill to **medium heat** (gas: medium burner; charcoal: wait for coals to be ash-grey).
-3. Place sausages on direct heat. Turn **every 2–3 minutes**.
-4. Grill approximately **10–15 minutes** total (depending on thickness).
-5. Insert MEATER probe. **Pull at 71–73 °C (160–163 °F)**.
-6. Serve immediately with bread, mustard, and remoulade.
-*Final temperature: 73–75 °C (163–167 °F).*
-
----
-
-### 2. Spare Ribs adapted to sausage — Bratwurst vom Grill (inspired by ichkoche.at)
-**Inspired by**: ichkoche.at; https://www.ichkoche.at/spare-ribs-rezept-16908 (referenced for grill method principles). *Austrian grill method: medium direct heat; turn often; baste with sauce in the final minutes for caramelisation.*
-**Serves**: 4 · **Cook**: 12–15 min
-
-**Temperature guidance**: Medium grill heat. Baste with sauce last 5 minutes. Core 71–75 °C.
-
-**Ingredients**
-- Pork sausages (Bratwürste), 2–3 per person
-- BBQ sauce or mustard-based sauce (for last 5 minutes)
-
-**Method**
-1. Preheat grill to medium.
-2. Place sausages. Cook at medium heat approximately **12–15 minutes**, turning every 2–3 minutes.
-3. In the last 5 minutes, baste with BBQ or mustard sauce each time you turn.
-4. Insert MEATER probe. **Pull at 71–73 °C (160–163 °F)**.
-5. Serve with bread, sauerkraut, and mustard.
-*Final temperature: 73–75 °C (163–167 °F).*
-
----
-
-### 3. Bratwurst vom Grill Grundrezept (inspired by Chefkoch.de)
-**Inspired by**: Chefkoch.de; https://www.chefkoch.de/rs/s0/bratwurst+grill/Rezepte.html (referenced 2026-04-24). *German grill sausage basics: grill at moderate heat, turn frequently, never pierce after placement (only before), no foil.*
-**Serves**: 4 · **Cook**: 12–15 min
-
-**Temperature guidance**: "Medium heat throughout; don't overcrowd the grill rack; turn every 2–3 minutes." Core: 71–75 °C.
-
-**Ingredients**
-- Bratwürste (pork sausages), 2 per person
-- Optional: light oil brush on grill grate
-
-**Method**
-1. Do not prick after placing on grill (prick beforehand only).
-2. Preheat grill to **moderate heat**.
-3. Brush grill grate lightly with oil.
-4. Place sausages. Turn **every 2–3 minutes** throughout cooking.
-5. Total time: **12–15 minutes**.
-6. Insert MEATER probe. **Core: 71–73 °C (160–163 °F)**.
-7. Serve in a bread roll (Brötchen) with mustard, ketchup, and onions.
-*Final temperature: 73–75 °C (163–167 °F).*
-
----
-
-### 4. Boerewors (Ben Isham-Smith, The Online Grill, South African braai)
+### 1. Boerewors (Ben Isham-Smith, The Online Grill, South African braai)
 **Source**: Ben Isham-Smith, The Online Grill; https://theonlinegrill.com/boerewors (published 2022-12-06; fetched 2026-12-15). *South African farmer's sausage of beef, pork and pork fat, seasoned with coriander and nutmeg, cooked on a braai at 350°F to 160°F.*
 
 **Servings**: 12 · **Prep**: 2 h 40 min including rest · **Cook**: about 20 min
@@ -118,7 +54,7 @@ Korv på grillen ska värmas genom utan att fjälstret spricker: lägg den över
 
 ---
 
-### 5. Sai Ua (Northern Thai Sausage) (Joshua Bousel, The Meatwave, Thai tradition)
+### 2. Sai Ua (Northern Thai Sausage) (Joshua Bousel, The Meatwave, Thai tradition)
 **Source**: The Meatwave; https://meatwave.com/recipes/homemade-sai-ua-northern-thai-sausage-recipe (published 2024-06-14; fetched 2026-12-15). *Northern Thai herb sausage of pork shoulder and pork fatback, grilled over direct charcoal to 155–160°F.*
 
 **Yield**: 8–10 servings · **Prep**: 1 h 20 min · **Cook**: about 10 min
@@ -128,7 +64,7 @@ Korv på grillen ska värmas genom utan att fjälstret spricker: lägg den över
 **Ingredients**
 - 2½ lbs pork shoulder, diced
 - ¾ lb pork fatback, diced
-- Herb paste: dried puya chillies, lemongrass, galangal, turmeric, shallots, garlic, cilantro stems, makrut lime leaves, palm sugar, Thai shrimp paste and fish sauce
+- Herb paste: 8 dried puya chillies, 3 stalks lemongrass, 2 in. galangal, 3×2 in. turmeric, 2 shallots, 9 garlic cloves, 1 oz cilantro stems, 3 lime leaves, 1 tbsp palm sugar, 1½ tsp shrimp paste, 1 tbsp fish sauce
 - Extra makrut lime leaves and cilantro leaves
 - Kosher salt and Thai toasted chili powder
 
@@ -142,3 +78,54 @@ Korv på grillen ska värmas genom utan att fjälstret spricker: lägg den över
 
 *Final serving temperature: 155–160°F (68–71°C) stated pull.*
 
+---
+
+### 3. Salsiccia grillen (Benny, Grillfürst Magazin, Germany)
+**Source**: Benny, Grillfürst Magazin; https://www.grillfuerst.de/magazin/grillrezepte/salsiccia-grillen (published 2026-10-09, updated 2026-11-20; fetched 2026-12-15).
+**Culinary group**: B · **Source strength**: blog (named author, retailer magazine) · **Serves**: 4 · **Prep**: 20 min · **Cook**: 35 min
+
+**Temperature guidance (from recipe)**: Grill at 160–180 °C with a direct and an indirect zone. Cook the salsiccia in the indirect zone, lid closed, 12–15 minutes, turning every 5 minutes, then brown 2–3 minutes over direct heat, "bis die Kerntemperatur 72 °C erreicht". As a raw pork sausage it must reach 72 °C in the core. Never pierce it; measure from the end face with a thin probe so the skin on the contact side stays intact.
+
+**Ingredients**
+- 8 coarse salsiccia, about 100 g each (800 g)
+- 800 g fresh kale
+- 2 onions
+- 3 garlic cloves
+- 4 tbsp olive oil
+- 150 ml vegetable stock
+- 400 g canned white beans, drained
+- 1 tsp chilli flakes
+- juice of ½ lemon
+- 1 tsp salt
+- ½ tsp coarse black pepper
+- 4 slices white bread, to serve
+
+**Method**
+1. Preheat the grill to 160–180 °C with a direct and an indirect zone; put a cast-iron pan on the side burner or in the indirect zone.
+2. Strip the kale from its stalks, wash and cut into finger-wide strips; dice the onions and garlic.
+3. Sweat onion and garlic in the olive oil, add the chilli flakes, then stir in the kale in batches until it collapses.
+4. Deglaze with 150 ml stock, season with salt, cover and stew 20 minutes, stirring once.
+5. Lay the salsiccia in the indirect zone, close the lid and cook 12–15 minutes, turning every 5 minutes.
+6. Brown the sausages 2–3 minutes over direct heat until the core temperature reaches **72 °C**.
+7. Fold the beans through the kale, season with lemon juice, salt and pepper, and heat for 2 minutes.
+8. Serve the salsiccia on the kale with toasted white bread.
+
+*Final serving temperature: 72 °C core stated pull.*
+
+## Temperature consensus
+
+| Source | Tradition | Stated doneness evidence | Internal/pull temperature |
+|---|---|---|---|
+| The Online Grill (South African braai) | Boerewors on a braai at about 180 °C, 5–8 min per side | 160 °F in the centre | **160 °F (71 °C)** stated |
+| The Meatwave (Thai, Group A) | Sai ua over medium-hot direct charcoal, about 10 min, rest 5 min | 155–160 °F in the centre | **155–160 °F (68–71 °C)** stated |
+| Grillfürst Magazin (Germany) | Salsiccia, indirect 12–15 min then 2–3 min direct | Core temperature 72 °C | **72 °C** core stated |
+
+The stated figures cluster at **71–72 °C** (boerewors 160 °F/71 °C, salsiccia 72 °C core). The Thai sai ua pulls lower, **68–71 °C (155–160 °F)**, because it is sliced after a 5-minute rest; that is a tradition-specific choice for a herb sausage, not a general pork-sausage target, and it is kept as its own figure rather than averaged with the 71–72 °C cluster.
+The Chefkoch.de record is demoted to a source row because its URL is a search-listing page with no recipe content, no quantities, no numbered steps and no temperature. The three verified recipe records state **71–72 °C** (boerewors 71 °C, salsiccia 72 °C) plus the Thai sai ua's 68–71 °C, and the grill leaf's preferred work figure rests on the two stated 71–72 °C sources: **72 °C (162 °F)** core.
+Method-specific preferred guidance: **160–180 °C with a direct and an indirect zone, 12–15 min indirect then 2–3 min direct**, probing from one end to **72 °C**. The leaf now has 3 verified recipe records, below the 4–6-source gate, so the COLLECTION INCOMPLETE warning is restored.
+
+**Out-of-record source row — not a full recipe record:** Chefkoch.de search listing, https://www.chefkoch.de/rs/s0/bratwurst+grill/Rezepte.html (fetched 2026-12-15). The fetched page is a list of recipe links with no ingredient quantities, numbered steps or internal temperature; the earlier adapted record's figures cannot be verified from it. The German *Bratwurst vom Grill* technique is recorded only as a source row, not as a recipe record.
+
+**Out-of-record source row — not a full recipe record:** Holger Rørby Madsen, Madensverden.dk, "Grillpølse — sådan griller du pølser", https://madensverden.dk/grillpoelse-saadan-griller-du-poelser/ (fetched 2026-12-15). A guide with no recipe card, quantities, servings or stated internal temperature: four rules (quality sausage, moderate heat, direct heat with no lid, turn often), 8–12 minutes for pre-cooked sausage and longer for raw, and the author recommends leaving sausages whole and controlling the heat — pricking is described as debated. Recorded as a source row only, not a full recipe record.
+
+> ⚠️ **COLLECTION INCOMPLETE** — 3 of 4–6 required source recipes present.

@@ -33,7 +33,6 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 1814
 cooking_methods_researched: 1
 quality_assessed: 2026-05-31
 rest_time_min: 0
@@ -57,12 +56,7 @@ Sik (*Coregonus* spp.) är en grupp magra, finstrukturerade laxartade fiskar i s
 - [Pan Fry](./whitefish-pan_fry.md) — 4 sources: K-Ruoka (Finnish, weighted skin side first, 1–2 min on the flesh), Küchengötter (German, 4–5 min skin and 2 min mild), Schmeck den Süden (German, Reichenauer Art with sage and cream) and Vroni Lutz on WDR (German, whole floured fish 3–5 min a side in the pan or on the grill). Groups B and D
 - [Smoker](./whitefish-smoker.md) — 4 sources: Fiskskaldjur citing Sjömatsfrämjandet (Swedish, 60–80 °C for 2–4 h, Vättern practice 70–80 °C), K-Ruoka (Finnish, box in a 200 °C gas grill, about 60 °C inside), Kotiliesi (Finnish, about 20 min) and Meillä kotona (Finnish, 15 min plus 10 min standing in the box). Group D only
 
-## Improvement potential
-
-**1814** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3350 for fish): cut file 128, four leaves 384,
-16 leaf records 512, leaf culinary-group bonuses 160 (Groups B and D in the grill and pan fry leaves,
-Group D only in the smoker leaf; the oven bake leaf names no group), four leaf method descriptions 128,
-four leaf temperature sections 128, cut preferred temperatures 64, safe temperature 32, behaviour 0.
+## Open gaps
 
 ### Improvement priorities
 
@@ -74,5 +68,3 @@ four leaf temperature sections 128, cut preferred temperatures 64, safe temperat
    grill and oven bake leaves all judge by the fin or by colour
 4. The cut profile says the fish dries quickly, which is behaviour at one temperature only; a profile
    that compares a short hot cook with a long smoke would earn the behaviour row in both languages
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

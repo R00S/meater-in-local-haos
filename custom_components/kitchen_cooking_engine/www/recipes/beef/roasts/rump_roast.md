@@ -48,7 +48,6 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 2111
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 10
@@ -90,14 +89,7 @@ Rostbiff är den svenska motsvarigheten till amerikansk *rump roast* — ett sty
 | braise | rump_roast-braise.md | ✅ 4 sources (Food Network twice, Kraft Heinz, The Spruce Eats) — Group B |
 | slow_cooker | rump_roast-slow_cooker.md | ✅ 4 sources (The Carefree Kitchen, Taste of Home, Allrecipes, Slow Cooker Club) — Group B |
 
-## Improvement potential
-
-**2111** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3455 for meat): cut file 128, three leaves 288
-(all three pass the four-source gate), 12 leaf records 384, leaf culinary-group bonuses 64 (Group B in
-the braise and slow cooker leaves; the oven roast leaf's four records name no code, only their
-countries), three leaf method descriptions 96, three leaf temperature sections 96, cut preferred
-temperatures 64, safe temperature 32, behaviour 192 (both profiles put moderate dry heat at 60–65 °C
-against a long braise and state what each does to the muscle).
+## Open gaps
 
 ### Improvement priorities
 
@@ -109,5 +101,3 @@ against a long braise and state what each does to the muscle).
    tight-grained joint to falling apart, which the cut profile says the cut does not need
 4. `cooking_methods_researched` stays 0 — the three declared methods now all have leaves, but no survey
    of further rump methods (grill, air fryer, pressure cooker) is written down here
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

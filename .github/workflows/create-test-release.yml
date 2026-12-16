@@ -137,72 +137,81 @@ jobs:
       
       - name: Generate release notes
         id: release_notes
+        env:
+          RELEASE_TYPE: ${{ github.event.inputs.release_type }}
+          TEST_VERSION: ${{ steps.version.outputs.test }}
+          BASE_VERSION: ${{ steps.version.outputs.base }}
+          BRANCH_NAME: ${{ steps.branch.outputs.name }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.sha }}
         run: |
-          if [ "${{ github.event.inputs.release_type }}" = "stable" ]; then
-          cat > release_notes.md << 'EOF'
-          # 🚀 Kitchen Cooking Engine ${{ steps.version.outputs.test }}
+          python3 - <<'PY'
+          import os, re, subprocess
 
-          Production release from `main`.
+          release_type = os.environ["RELEASE_TYPE"]
+          test_version = os.environ["TEST_VERSION"]
+          base_version = os.environ["BASE_VERSION"]
+          branch = os.environ["BRANCH_NAME"]
+          repo = os.environ["REPO"]
+          sha = os.environ["SHA"]
 
-          ## Installation
+          const_text = open("custom_components/kitchen_cooking_engine/const.py", encoding="utf-8").read()
+          match = re.search(r"v(\d+\.\d+\.\d+\.\d+)\s*-\s*(.*?)(?:\s+Previous:|$)", const_text, re.S)
+          whats_new = re.sub(r"\s+", " ", match.group(2).strip()) if match else "See the commit list below."
+          commits = subprocess.check_output(["git", "log", "--oneline", "-10"], text=True).strip()
 
-          - **Marketplace** (Home Assistant 2026.11+): update Kitchen Cooking Engine, then restart Home Assistant.
-          - **HACS** (2026.10 and older): add `https://github.com/${{ github.repository }}` as a custom repository (category Integration), install `${{ steps.version.outputs.test }}`, restart.
-          - **Manual**: `kitchen-cooking-engine-${{ steps.version.outputs.test }}.zip` extracts into `config/custom_components/`.
+          lines = []
+          if release_type == "stable":
+              lines.append(f"# 🚀 Kitchen Cooking Engine {test_version}")
+              lines.append("")
+              lines.append("## What's new")
+              lines.append("")
+              lines.append(whats_new)
+              lines.append("")
+              lines.append("## Installation")
+              lines.append("")
+              lines.append("- **Marketplace** (Home Assistant 2026.11+): update Kitchen Cooking Engine, then restart Home Assistant.")
+              lines.append(f"- **HACS** (2026.10 and older): add `https://github.com/{repo}` as a custom repository (category Integration), install `{test_version}`, restart.")
+              lines.append(f"- **Manual**: `kitchen-cooking-engine-{test_version}.zip` extracts into `config/custom_components/`.")
+              lines.append("")
+              lines.append("## Commits")
+              lines.append("")
+              lines.append("```")
+              lines.append(commits)
+              lines.append("```")
+          else:
+              lines.append(f"# 🧪 Test Release: {test_version}")
+              lines.append("")
+              lines.append(f"**Branch:** `{branch}` · **Base version:** `{base_version}` · **Commit:** `{sha}`")
+              lines.append("")
+              lines.append(f"## What's new in {base_version}")
+              lines.append("")
+              lines.append(whats_new)
+              lines.append("")
+              lines.append("## Installation")
+              lines.append("")
+              lines.append("- **Marketplace** (Home Assistant 2026.11+): update Kitchen Cooking Engine, then restart Home Assistant.")
+              lines.append(f"- **HACS** (2026.10 and older): add `https://github.com/{repo}` as a custom repository (category Integration), install `{test_version}`, restart.")
+              lines.append(f"- **Manual**: `kitchen-cooking-engine-{test_version}.zip` extracts into `config/custom_components/`.")
+              lines.append("")
+              lines.append("## Testing Instructions")
+              lines.append("")
+              lines.append("1. Install this version.")
+              lines.append("2. Restart Home Assistant.")
+              lines.append("3. Test the new features.")
+              lines.append("4. Report any issues on the PR or as GitHub issues.")
+              lines.append("")
+              lines.append("## Recent Commits")
+              lines.append("")
+              lines.append("```")
+              lines.append(commits)
+              lines.append("```")
 
-          ## Commits
-
-          ```
-          $(git log --oneline -10)
-          ```
-          EOF
-          else
-          cat > release_notes.md << 'EOF'
-          # 🧪 Test Release: ${{ steps.version.outputs.test }}
-          
-          **⚠️ This is a TEST release from branch `${{ steps.branch.outputs.name }}`**
-          
-          This release is for testing purposes only and has NOT been merged to the main branch.
-          
-          ## Installation via HACS
-          
-          1. In HACS, go to Integrations
-          2. Click the three dots in the top right corner
-          3. Select "Custom repositories"
-          4. Add this repository URL: `https://github.com/${{ github.repository }}`
-          5. Select category: "Integration"
-          6. Click "Add"
-          7. Find "Kitchen Cooking Engine" and install version `${{ steps.version.outputs.test }}`
-          8. Restart Home Assistant
-          
-          ## What's Included
-          
-          This test release includes all changes from the `${{ steps.branch.outputs.name }}` branch:
-          
-          - Latest commit: `${{ github.sha }}`
-          - Base version: `${{ steps.version.outputs.base }}`
-          - Release type: `${{ github.event.inputs.release_type }}`
-          
-          ## Testing Instructions
-          
-          1. Install this version via HACS
-          2. Restart Home Assistant
-          3. Test the new features
-          4. Report any issues on the PR or as GitHub issues
-          
-          ## Recent Commits
-          
-          ```
-          $(git log --oneline -10)
-          ```
-          
-          ---
-          
-          **Note:** Once testing is complete and issues are resolved, these changes will be merged to main and a production release will be created.
-          EOF
-          fi
-          
-          cat release_notes.md
+          body = "\n".join(lines) + "\n"
+          with open("release_notes.md", "w", encoding="utf-8") as fh:
+              fh.write(body)
+          print(body)
+          PY
       
       - name: Create GitHub Release
         uses: softprops/action-gh-release@v2

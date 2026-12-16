@@ -51,7 +51,6 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 1007
 cooking_methods_researched: 0 # Still 0: the method survey for this cut has not been done. Set to '1' only after the enum-wide survey is complete.
 quality_assessed: 2026-12-12
 rest_time_min: 5
@@ -78,16 +77,10 @@ Formen är jämntjock och flat, vilket gör den lätt att få jämnt tillagad oc
 - [Pan Fry](./flank_steak-pan_fry.md)
 - [Pan Sear](./flank_steak-pan_sear.md)
 - [Sous Vide](./flank_steak-sous_vide.md)
-## Improvement potential
-
-1007
-
-How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
+## Open gaps
 
 ### Improvement priorities
 
 1. Cooking methods not researched — research what cooking methods are appropriate for this cut across culinary traditions; update the `methods:` list in the frontmatter and set `cooking_methods_researched: 1`
 2. Method file `flank_steak-charcoal_grill.md` copies parent cut profile — rewrite `flank_steak-charcoal_grill.md`'s cut profile section with method-specific analysis — what this method does to this cut, carryover behaviour, why it suits it
 3. **Integrity work, highest value (recorded 2026-12-12):** `flank_steak-grill.md` rows 1–5 are cookbook reconstructions with invented probe steps and unverified pull figures. Each needs a fetched page or a replacement. Row 6 (Hank's True BBQ, Sweden) was added on 2026-12-12 and is the leaf's first verified source and its first Culinary Group D record.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

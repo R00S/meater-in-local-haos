@@ -31,7 +31,6 @@ doneness:
   max_c: 230
   max_f: 450
   usda_safe: true
-improvement_potential: 1114
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -55,16 +54,10 @@ Majskolv är i svensk handel nästan alltid sötmajs, importerad större delen a
 - [Grill](./corn_on_cob-grill.md)
 - [Oven Roast](./corn_on_cob-oven_roast.md)
 - [Steam](./corn_on_cob-steam.md)
-## Improvement potential
-
-1114
-
-Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 5 finished leaves 312 [2×96 + 2×48 + 1×24] + 22 leaf recipes 496 [one leaf of 6: 112; four leaves of 4: 96 each] + 10 leaf groups 304 + 5 leaf descriptions × 2 languages 320 + 9 leaf preferred-temperature languages 288 + 7 leaf behaviour languages 224 + cut preferred temperatures 64 + safe temperature 32) = **1114**.
+## Open gaps
 
 ### Improvement priorities
 
 1. Every leaf now has four or more fetched records; the air-fryer leaf replaced four adapted records with six real US air-fryer recipes.
 2. Only the air-fryer and oven leaves publish any core temperature data; boil, grill and steam remain without a consensus table.
 3. The boil leaf still has a profile that needs a check against the general cut profile after the 2026-12-15 cut rewrite.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

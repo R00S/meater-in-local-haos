@@ -24,7 +24,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 1631
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 20
@@ -51,16 +50,10 @@ Fläskbog är grisens framdel — bog, nacke och skulderblad — och säljs som 
 - [Oven Roast](./pork_shoulder-oven_roast.md)
 - [Slow Cooker](./pork_shoulder-slow_cooker.md)
 - [Smoker](./pork_shoulder-smoker.md)
-## Improvement potential
-
-1631
-
-Improvement potential measured 2026-12-15 under the current system: base 3455 (meat) − (cut 128 + 3 finished leaves 288 + 16 leaf recipes 512 + 7 leaf groups 224 + 3 leaf descriptions × 2 languages 192 + 4 leaf preferred-temperature languages 128 + 5 leaf behaviour languages 160 + cut preferred temperatures 64 + safe temperature 32 + cut behaviour 96) = **1631**.
+## Open gaps
 
 ### Improvement priorities
 
 1. Group A is missing. Add an Asian pork-shoulder recipe to one of the three leaves.
 2. The smoke leaf and slow-cooker leaf now carry real US/UK records; the oven leaf has five records.
 3. The three original slow-cooker records are low-oven recipes; six records now use a real slow cooker.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

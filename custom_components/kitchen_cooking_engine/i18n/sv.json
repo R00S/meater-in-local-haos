@@ -173,7 +173,8 @@
     "occasion_today": "Passar nu",
     "cuisine_filter": "Sortera styckena efter ett kök (valfritt)",
     "cuisine_filter_none": "Inget kök — katalogens ordning",
-    "related_cuts": "Andra delar från samma kök"
+    "related_cuts": "Andra delar från samma kök",
+    "culinary_groups": "Kulinariska grupper"
   },
   "ninja": {
     "title": "🥷 Ninja Combi",
@@ -450,7 +451,8 @@
     "steam": "Ångkoka",
     "poach": "Pochera",
     "simmer": "Sjuda",
-    "whole_roast": "Helsteka"
+    "whole_roast": "Helsteka",
+    "salt_bake": "Saltbaka"
   },
   "appliances": {
     "title": "🔧 Köksapparater",

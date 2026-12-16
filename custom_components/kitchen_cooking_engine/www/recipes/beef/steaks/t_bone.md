@@ -58,7 +58,6 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 1183
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-27
 rest_time_min: 5
@@ -84,11 +83,7 @@ T-benstek är en skiva av biffraden där ryggbiffen sitter kvar på benets ena s
 - [Grill](./t_bone-grill.md)
 - [Oven Roast](./t_bone-oven_roast.md)
 - [Pan Sear](./t_bone-pan_sear.md)
-## Improvement potential
-
-1183
-
-How the number was reached is written in he branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
+## Open gaps
 
 ### Improvement priorities
 
@@ -97,5 +92,3 @@ How the number was reached is written in he branch timeline, `docs/22f5f8cd174ec
 3. **Group D is still missing.** The Swedish name is *T-benstek* and the cut is sold in Swedish shops, but no Swedish, Danish or Polish T-bone page was found.
 4. **The method survey is still open.** `cooking_methods_researched` stays 0: the five declared methods were not re-surveyed, and no page found a sixth.
 5. **The Swedish rows are not counted.** Every leaf's `## Styckesprofil` states the method's band and carryover in Swedish, but none argues why the figure belongs to the method, so the Swedish description, temperature and behaviour rows (96 per leaf) are still on the table.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

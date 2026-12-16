@@ -1,8 +1,10 @@
 # Agent notes
 
-## Improvement potential wording
+## Research selection
 
-Call the number **improvement potential**. Never call it a rating, a score or a reading. It measures missing evidence. It is not a target.
+There is no score or improvement-potential number. Choose cut files that have waited the longest since their last update. Run `python3 scripts/oldest_cuts.py` to list them, oldest first. Commit each finished cut and its leaves so its last-update date moves forward.
+
+For a research stint, follow `custom_components/kitchen_cooking_engine/www/recipes/RESEARCH_PROTOCOL_V2.md` and the fixed role instructions in `custom_components/kitchen_cooking_engine/www/recipes/RESEARCH_ROLES/`. The Top agent's first priority is consistency. Pass the role instruction file path word for word; do not paraphrase it. The Planner analyzes the cut and leaves and plans only. The Researcher does the research and writes the files. The Reviewer checks the cut and plan and does not edit. The Top agent monitors the roles and must ask the user before editing any role instruction file.
 
 ## The owner's Home Assistant is reachable
 

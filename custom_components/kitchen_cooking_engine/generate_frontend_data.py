@@ -538,13 +538,15 @@ def build_recipe_index(base_dir, *, recipe_dir=None, url_prefix="recipes"):
         cut_profiles_sv:     {cut_slug: "profile text (sv)"} — from ## Styckesprofil section
         cut_method_profiles: {cut_slug: {method_slug: "en text", method_slug+"_sv": "sv text"}}
         recipe_titles:       {cut_slug: {method_slug: ["title", ...]}}
+        culinary_groups:     {cut_slug: {"overview": ["A", ...], method_slug: ["A", ...]}}
+                             — only files that carry the frontmatter culinary_groups field
     """
     if recipe_dir is None:
         recipe_dir = os.path.join(base_dir, "www", "recipes")
         if not os.path.isdir(recipe_dir):
-            return {}, {}, {}, {}
+            return {}, {}, {}, {}, {}, {}
     elif not os.path.isdir(recipe_dir):
-        return {}, {}, {}, {}
+        return {}, {}, {}, {}, {}, {}
 
     _excluded = {
         "README.md", "RECIPE_COLLECTION_TOR.md",
@@ -556,6 +558,7 @@ def build_recipe_index(base_dir, *, recipe_dir=None, url_prefix="recipes"):
     cut_profiles_sv = {}
     cut_method_profiles = {}
     recipe_titles = {}
+    culinary_groups = {}
 
     _profile_re    = re.compile(r"## Cut profile\n+(.*?)(?=\n\n##|\Z)", re.DOTALL)
     _profile_sv_re = re.compile(r"## Styckesprofil\n+(.*?)(?=\n\n##|\Z)", re.DOTALL)
@@ -590,6 +593,9 @@ def build_recipe_index(base_dir, *, recipe_dir=None, url_prefix="recipes"):
                 m_sv = _profile_sv_re.search(content)
                 if m_sv:
                     cut_profiles_sv[cut_slug] = m_sv.group(1).strip()
+                groups = _parse_culinary_groups(data)
+                if groups is not None:
+                    culinary_groups.setdefault(cut_slug, {})["overview"] = groups
                 continue
 
             # --- Cut-method file ---
@@ -623,6 +629,9 @@ def build_recipe_index(base_dir, *, recipe_dir=None, url_prefix="recipes"):
                 titles = _extract_recipe_titles(content)
                 if titles:
                     recipe_titles.setdefault(cut_slug, {})[method_slug] = titles
+                groups = _parse_culinary_groups(data)
+                if groups is not None:
+                    culinary_groups.setdefault(cut_slug, {})[method_slug] = groups
                 continue
 
             # File has no KCE tag — fall back to filename-based detection for
@@ -644,7 +653,27 @@ def build_recipe_index(base_dir, *, recipe_dir=None, url_prefix="recipes"):
                 if titles:
                     recipe_titles.setdefault(cut_slug, {})[method_slug] = titles
 
-    return recipe_index, cut_profiles, cut_profiles_sv, cut_method_profiles, recipe_titles
+    return recipe_index, cut_profiles, cut_profiles_sv, cut_method_profiles, recipe_titles, culinary_groups
+
+
+def _parse_culinary_groups(data):
+    """Read the machine-readable ``culinary_groups`` frontmatter field.
+
+    Accepts a YAML list (``culinary_groups: [A, B]``) or a comma-separated
+    string. Returns a sorted list of valid groups (A-D), or None when the
+    file predates the field so callers can tell "absent" from "empty".
+    """
+    raw = data.get("culinary_groups") if isinstance(data, dict) else None
+    if raw is None:
+        return None
+    if isinstance(raw, str):
+        items = [part.strip() for part in raw.split(",")]
+    elif isinstance(raw, (list, tuple)):
+        items = [str(part).strip() for part in raw]
+    else:
+        return None
+    valid = sorted({item.upper() for item in items if item.upper() in ("A", "B", "C", "D")})
+    return valid
 
 
 # Catalog labels, icons and colours. The domain data (cuts, methods, doneness
@@ -1217,7 +1246,7 @@ def generate_js_data():
                     print(f"Warning: Could not load translation {filename}: {e}")
 
     # Build recipe index from docs/recipe_research/
-    recipe_index, cut_profiles, cut_profiles_sv, cut_method_profiles, recipe_titles = build_recipe_index(base_dir)
+    recipe_index, cut_profiles, cut_profiles_sv, cut_method_profiles, recipe_titles, cut_culinary_groups = build_recipe_index(base_dir)
     print(f"  Recipe index: {sum(len(v) for v in recipe_index.values())} files across {len(recipe_index)} cuts")
 
     # Build the experimental tree from KCE:CUT tagged cut files
@@ -1334,6 +1363,9 @@ def generate_js_data():
     lines.append("")
     lines.append("// Recipe titles per cut × method: {cut_slug: {method_slug: [title, ...]}}")
     lines.append(f"const RECIPE_TITLES_INDEX = {json.dumps(recipe_titles, indent=2, ensure_ascii=False)};")
+    lines.append("")
+    lines.append("// Culinary groups per cut × method, from frontmatter culinary_groups")
+    lines.append(f"const CUT_CULINARY_GROUPS = {json.dumps(cut_culinary_groups, indent=2, ensure_ascii=False)};")
     lines.append("")
     lines.append("// MEATER tree — built from KCE:CUT tagged cut files")
     lines.append(f"const EXP_TREE = {json.dumps(exp_tree, indent=2, ensure_ascii=False)};")

@@ -23,7 +23,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 2143
 cooking_methods_researched: 1 # Surveyed 2026-12-14: grill and pan_fry both have gate-meeting leaves (5 records each). Oven-baking a patty was not found as a tradition in the fetched record; smoke-cooking a burger patty was not found either.
 quality_assessed: 2026-04-27
 rest_time_min: 2
@@ -53,9 +52,7 @@ Lammburgaren är gjord på malet lamm, oftast bog och hals, med en fetthalt som 
 
 Both declared methods have a leaf and both meet the 4–6-source gate, and both leaves cover all four culinary groups.
 
-## Improvement potential
-
-**2143** under the current system (base 3455). The improvement potential counts: the cut-file row (128); two finished leaves (2 × 96); the leaf recipe rows and their group bonuses (grill 5 × 32 + A,B,C,D = 288; pan fry 5 × 32 + A,B,C,D = 288); safe temperature (32; ground lamb has no culinary preferred temperature separate from the safety figure); the behaviour rows in English and Swedish (2 × 96); and the two leaf certificate rows (2 × 96).
+## Open gaps
 
 ### Improvement priorities
 
@@ -63,5 +60,3 @@ Both declared methods have a leaf and both meet the 4–6-source gate, and both 
 2. Six of the ten leaf records publish no temperature; the four that do all stop at 160 °F / 71 °C. A Swedish or Danish source that probes the patty would show whether Livsmedelsverket's 70 °C is used in practice.
 3. The grill leaf's first three records cook to a 72–74 °C pull (final 74–76 °C) while the two added records and the cut frontmatter stop at 71 °C; the leaf states both bands without averaging them.
 4. No oven-bake leaf was written: an oven-baked lamb burger was not found as a tradition in the fetched record.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

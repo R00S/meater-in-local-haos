@@ -9,29 +9,29 @@ cut_type: Braising Cuts
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 2
+culinary_groups: [A, B, C]
 -->
 # Beef Shank × Pressure Cooker — Recipe Temperature Research
 
 ## Cut profile
 
 The pressure cooker is the shank's shortcut: the same collagen-to-gelatin conversion a Dutch oven needs three to
-four hours for happens in 30–45 minutes at full pressure, because the sealed pot holds the liquid above 100 °C and
+four hours for happens in 30–50 minutes at full pressure (up to 60 minutes for very thick shanks), because the sealed pot holds the liquid above 100 °C and
 drives moisture into the connective tissue. The cut suits the method completely — dense shank is exactly the kind
 of muscle that rewards pressure rather than punishes it, and the marrow bone gives the sauce its body while the
 slices keep their shape under the string. Carryover is zero: the meat stays in the pot until the pressure is
-released, and the five records below all rest it in the sauce, not on a board.
+released, and the eight records below all rest it in the sauce, not on a board.
 
-The finding of this leaf is what the records do *not* say. Five pages, five timings, and **not one of them probes
-the meat**. Pressure cooking is timed by the clock and tested with a fork in every source here; the probe has no
+The finding of this leaf is what the records do *not* say. Eight pages, eight timings, and **not one of them probes the meat**. Pressure cooking is timed by the clock and judged by feel in every source here — a fork, tongs, a knife or "pulls off the bone"; the probe has no
 part in the method as these cooks practise it, and that silence is the open question this leaf leaves behind.
 
 ## Styckesprofil
 
 Tryckkokaren är genvägen för oxlägget: samma omvandling av kollagen till gelatin som en gryta behöver tre till
-fyra timmar för tar 30–45 minuter vid fullt tryck, eftersom den slutna grytan håller vätskan över 100 °C och
+fyra timmar för tar 30–50 minuter vid fullt tryck (upp till 60 minuter för mycket tjocka lägg), eftersom den slutna grytan håller vätskan över 100 °C och
 driver in fukt i bindväven. Lägget passar metoden helt och hållet, och märgbenet ger såsen kropp medan skivorna
 håller formen tack vare snöret runt dem. Eftervärmningen är noll: köttet står kvar i grytan tills trycket släppts.
-Ingen av de fem sidorna mäter innertemperaturen — de tidsstyr och provar med gaffel, och den tystnaden är den
+Ingen av de åtta sidorna mäter innertemperaturen — de tidsstyr och bedömer känslan (gaffel, tång, kniv eller att köttet lossnar från benet), och den tystnaden är den
 öppna fråga som det här bladet lämnar efter sig.
 
 ## Source recipes
@@ -193,14 +193,117 @@ where the other Italian records use white.
 5. **Pull temperature: not stated by source.** The test is the meat falling off the bone.
 6. Reduce the sauce on sauté if it needs thickening. Final serving temperature: **not stated by source**.
 
-**What the source adds**: it is the longest pressure time in the leaf and the only one that releases the pressure
+**What the source adds**: it is the longest single-setting Instant Pot time for a standard shank (45 min; Shipley Farms below reaches 50 min, 60 for thick shanks) and the only one that releases the pressure
 immediately, with no natural release at all — the opposite end of the leaf's release range.
+
+---
+
+### 6. Authentic Beef Nihari — Sarah Mirza (Two Cloves In A Pot)
+**Source**: Sarah Mirza, "Authentic Beef Nihari (Beef Shank Stew)", Two Cloves In A Pot; https://twoclovesinapot.com/authentic-beef-nihari-beef-shank-stew/ (fetched 2026-12-15; published 2 November 2022, modified 5 September 2025).
+**Tradition**: Pakistani (South Asian) · **Culinary Group A**. **Source strength**: blog (named author). **Serves**: 8 · **Prep**: 15 min · **Cook**: 2 h 30 min
+
+**Temperature guidance** (as the source states it):
+- "Close the lid and select pressure for 35 minutes or until the meat is tender. Release the steam, and open the lid of the IP."
+- No release time and no internal temperature are stated.
+
+**Ingredients**
+- 2 lb beef shank, 3–4 inch wide chunks
+- 3 cups water
+- 1 medium onion (for the gravy); ½ medium onion (tempering)
+- ⅓ cup olive oil; ¼ cup olive oil (tempering)
+- 6 tbsp ginger garlic paste
+- 4 whole cloves; 4 green cardamom pods; 8 black peppercorns
+- 2 tsp red chili powder; ¼ tsp garam masala powder
+- ⅔ cup atta flour; 3 long peppers (pepli), crushed
+- 1 tsp salt; 1 stick butter (tempering)
+- Homemade Nihari Masala (4 tbsp for the pressure stage, 3 tbsp for the gravy)
+- Garnish: 1 inch ginger julienne, ½ bunch cilantro, 2 green peppers, ½ lemon
+
+**Method**
+1. Grind the long peppers (pepli) to a powder.
+2. Instant Pot on sauté: boil 3 cups water, whisk in 4 tbsp ginger garlic paste and 4 tbsp nihari masala.
+3. Add the beef shank, seal, **pressure cook 35 minutes (or until the meat is tender)**, release the steam and open. Set the cooker aside, keeping the stock.
+4. In a large pot on medium heat, heat ⅓ cup oil; add cardamom, cloves and black peppercorns; add the onion and sauté until brown.
+5. Add 2 tbsp ginger garlic paste; add only the beef from the cooker (leave the stock behind); add 3 tbsp nihari masala and the red chili powder; turn the stove to low.
+6. Whisk the atta into the cooker's stock with a hand blender until smooth; pour into the pot and bring to a boil (raw atta must not be left uncooked). Return to medium.
+7. Add crushed peppli; simmer 3–5 minutes; add salt, turn off the heat.
+8. Tempering: brown the ½ onion in ¼ cup oil, melt in the butter, pour over the nihari.
+9. Cover and cook on medium-low 15–20 minutes; sprinkle the garam masala on top without mixing; seal the lid with foil and cook on low 20 minutes. Rest off the heat, lid on, 15 minutes. Garnish and serve.
+
+**What the source adds**: the only South Asian record on this leaf; the shank is pressure-cooked then finished as a flour-thickened stew — the pressure stage is 35 minutes, with no stated release time.
+
+### 7. Taiwanese Braised Beef Shank 滷牛腱 — ChihYu Chiang (I Heart Umami)
+**Source**: ChihYu Chiang, "Taiwanese Braised Beef Shank (滷牛腱)", I Heart Umami®; https://iheartumami.com/taiwanese-braised-beef-shank (fetched 2026-12-15; published 20 February 2026).
+**Tradition**: Taiwanese · **Culinary Group A**. **Source strength**: blog (named author). **Serves**: 6 · **Prep**: 20 min · **Pressure**: 35 min · **Natural release**: 25–30 min
+
+**Temperature guidance** (as the source states it):
+- "35 minutes on high pressure in a 6-quart Instant Pot gives the best texture. Let it release naturally — no quick release. Quick release can tighten the meat."
+- "Natural release takes about 25–30 minutes."
+- Doneness cue: "you should be able to lift the whole shank with tongs without it falling apart… firm with a slight bounce — not soft or fragile. A small knife should go in with gentle resistance."
+- No internal temperature is stated. **The target here is tender-but-sliceable (chilled appetiser), not pulled** — a different doneness intent from the rest of the leaf.
+
+**Ingredients**
+- 2–3 whole boneless beef shank, about 12 oz each (牛腱)
+- 3 oz whole garlic cloves (about 10 large); 0.6 oz sliced ginger (6 slices)
+- 4 scallions, whites and greens separated; 1 tbsp neutral oil
+- 1 cinnamon stick (3.25 in); 1 bay leaf; 2 star anise pods
+- Braising liquid: 1 cup beef stock, 1 cup water, ½ cup light soy sauce, ½ cup Taiwanese michu or Shaoxing wine, 1½ tsp coarse sea salt, 2 tsp five-spice powder, 2 tbsp brown sugar (or 3–3½ tbsp rock sugar)
+- Optional: hard-boiled eggs, firm tofu chunks
+- To serve: toasted sesame oil, diced cilantro or green onion
+
+**Method**
+1. Trim the surface silver skin from the shank; leave the shank whole. Poke holes all over with a fork.
+2. Cover the shanks with room-temperature water in a large pot, bring to a boil, then simmer 10 minutes to draw out impurities. Do not rinse afterwards.
+3. Mix all braising-liquid ingredients in a jar and stir until the sugar dissolves.
+4. Instant Pot on SAUTÉ: heat 1 tbsp oil, then add garlic, ginger and scallion whites and stir 2 minutes.
+5. Pour in the braising liquid and scrape the base; press CANCEL.
+6. Add bay leaf, star anise, cinnamon and return the shanks. Seal the lid, valve to SEALING, **MANUAL (high pressure) 35 minutes.**
+7. **Allow natural release 25–30 minutes until fully depressurised — do not quick release.** Open, press CANCEL, flip the shanks so the top side meets the liquid.
+8. Optionally add eggs and tofu; chill in the braising liquid overnight, then slice thin and serve cold or at room temperature with sesame oil and cilantro.
+
+**What the source adds**: the leaf's longest tested natural-release time (25–30 min), an explicit warning against quick release, and a deliberately firm, sliceable end point at 35 minutes. The source's FAQ also advises against cross-cut bone-in shank for this recipe (it "cooks and slices very differently"); the record is a whole boneless shank.
+
+### 8. Beef Shank Soup in a Pressure Cooker — Shipley Farms
+**Source**: Shipley Farms (quote: Gray Shipley), "Beef Shank Soup in a Pressure Cooker"; https://shipleyfarmsbeef.com/recipes/beef-shank-soup-pressure-cooker (fetched 2026-12-15; undated).
+**Tradition**: American farm cooking · **Culinary Group B**. **Source strength**: producer (farm page quoting Gray Shipley). **Serves**: 4–6 · **Prep**: 20 min · **Cook**: about 2 h
+
+**Temperature guidance** (as the source states it):
+- "Lock the lid and cook at high pressure for 50 minutes: 45 minutes for small shanks, 60 for thick ones."
+- "Let the pressure come down naturally for 20 minutes, then release the rest carefully."
+- "A stovetop pressure cooker runs at a higher pressure than an electric one, so take about 10 minutes off each time."
+- Food safety (quoted to USDA FSIS): "145 degrees F, followed by a rest of at least 3 minutes, as the safe minimum internal temperature for whole cuts of beef. Shank cooked under pressure until it falls off the bone is far past that figure."
+- No doneness internal temperature is stated; 145 °F is a regulator safety floor only.
+
+**Ingredients**
+- 2 cross-cut beef shanks (osso buco), 1½–3½ lb total
+- 2 tsp kosher salt, divided, plus more to taste
+- ½ tsp freshly ground black pepper
+- 1 tbsp olive oil or beef tallow
+- 1 large onion, chopped; 4 cloves garlic, smashed
+- 1 tbsp tomato paste
+- 8 cups water, divided
+- 2 bay leaves; 1 tsp dried thyme (or 4 sprigs fresh)
+- 3 carrots, sliced ½ inch thick; 2 celery ribs, sliced
+- 2 medium Yukon Gold potatoes, ¾-inch cubes
+- 2 cups chopped green cabbage
+- 1 tbsp lemon juice or red wine vinegar; 2 tbsp chopped parsley
+
+**Method**
+1. Pat the shanks dry; snip the edge membrane in 3–4 places so they lie flat. Season with 1 tsp salt and the pepper.
+2. Electric PC on Sauté high (or stovetop PC over medium-high): heat the oil and brown the shanks 4–5 minutes per side; set aside.
+3. Cook the onion 4 minutes; add garlic and tomato paste, 1 minute; add 1 cup water and scrape the pot clean.
+4. Return the shanks, add the remaining 7 cups water, bay, thyme and 1 tsp salt, below the max line. **High pressure 50 minutes (45 for small shanks, 60 for thick).**
+5. **Natural release 20 minutes, then release the rest carefully.** Pull the meat off the bones, cut into pieces, push the marrow out and stir it into the broth.
+6. Add carrots, celery, potatoes and cabbage; high pressure 3 minutes, natural release 5 minutes.
+7. Stir the meat back in, simmer on Sauté 2 minutes; season, add lemon juice and parsley.
+
+**What the source adds**: the only thickness-based pressure timings in the leaf (45/50/60 min), the stovetop-vs-electric offset (−10 min), a 2½–3 h stovetop conversion, and the leaf's only quoted regulator figure (USDA FSIS 145 °F), a safety floor.
 
 ---
 
 ## Temperature discussion
 
-Five records, five timings, and no probe among them.
+Eight records, eight timings, and no probe among them.
 
 | Source | Cooker | Pressure time | Release | Stated internal temperature |
 |---|---|---|---|---|
@@ -209,17 +312,24 @@ Five records, five timings, and no probe among them.
 | MadGuru (Moroccan) | either | 35 min | 15 min natural, then manual | none — lifts out clean |
 | Canadian Food Focus | electric | 40 min | 10 min natural, then quick | none |
 | Simply Delicious | Instant Pot | 45 min | quick release only | none |
+| Two Cloves In A Pot (nihari) | Instant Pot | 35 min | not stated | none — "until the meat is tender" |
+| I Heart Umami (Taiwanese) | Instant Pot | 35 min | 25–30 min natural | none — "gentle resistance" (sliceable intent) |
+| Shipley Farms | electric / stovetop | 50 min (45 small, 60 thick; −10 stovetop) | 20 min natural, then quick | none for doneness; quotes USDA FSIS 145 °F safety floor |
 
-**Consensus**: **30–45 minutes at high pressure, plus 0–15 minutes of natural release, and a fork as the only
-test.** The spread is 15 minutes of pressure time and a full 15 minutes of release, and no page offers a number to
-settle it — which is the point of this leaf.
+**Consensus**: **30–50 minutes at high pressure for standard-thickness shanks, up to 60 minutes for very thick ones (spread 30 minutes; about 10 minutes less in a
+stovetop cooker), plus 0–30 minutes of natural release, and feel (not a thermometer) as the only test.** The spread is 30 minutes of
+pressure time, 30 minutes of release and two different doneness intents — fork-tender / falling off the bone
+(Nihari, Shipley Farms, the Italian-osso-buco records) against deliberately firm and sliceable for a chilled
+Taiwanese appetiser (I Heart Umami: 35 minutes, 25–30 minutes natural release, an explicit warning against quick
+release). No page states a doneness internal temperature, and the one regulator figure on the leaf (USDA FSIS
+145 °F, quoted by Shipley Farms) is a safety floor, not an end point.
 
-**Gate note**: four of the five records state no internal temperature at all; the fifth (DadCooksDinner) states
-none either and is kept for its two cooker timings. All five are complete recipes with quantities and steps, so
-they pass the collection gate; they simply carry no numeric end point.
+**Gate note**: none of the eight records states a doneness internal temperature; DadCooksDinner is kept for its
+two cooker timings and Shipley Farms for its thickness-based timings and its quoted USDA FSIS 145 °F safety
+floor. All eight are complete recipes with quantities and steps, so they pass the collection gate; they simply
+carry no numeric end point.
 
-**Group spread**: two Group B Italian pages, one Group B Canadian, one Group B South African publication, one
-Group C Moroccan. No Group A or D pressure-cooked shank was fetched.
+**Group spread**: five Group B pages (DadCooksDinner, American; MadGuru's Italian page; Canadian Food Focus, Canadian; Simply Delicious, South African publication of an Italian dish; Shipley Farms, American farm page), two Group A pages (Pakistani nihari, Taiwanese braised shank), one Group C Moroccan page. No Group D pressure-cooked shank was fetched.
 
 ## Tree position
 

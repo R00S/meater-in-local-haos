@@ -25,7 +25,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 1311
 cooking_methods_researched: 1 # 2026-12-15: braise, oven_roast, slow_cooker and the newly registered pressure_cooker all have leaves; pressure_cooker was found in American, French, Australian and Indian records.
 quality_assessed: 2026-12-15
 rest_time_min: 10
@@ -53,9 +52,7 @@ Lammlägg är underbenet — framlägget — med tät bindväv och märgben, den
 
 All four declared methods have a leaf and all four meet the 4–6-source gate.
 
-## Improvement potential
-
-**1311** under the current system (base 3455). The improvement potential counts: the cut-file row (128); four finished leaves (4 × 96); the leaf recipe rows and their group bonuses (braise 5 × 32 + A,B,C,D = 288; oven roast 4 × 32 + B,C,D = 224; slow cooker 5 × 32 + B,C,D = 256; pressure cooker 4 × 32 + A,B = 192); cut preferred temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the four leaf certificate rows (4 × 96).
+## Open gaps
 
 ### Improvement priorities
 
@@ -63,5 +60,3 @@ All four declared methods have a leaf and all four meet the 4–6-source gate.
 2. The pressure-cooker leaf is owed Groups C and D; no source in it publishes an internal temperature.
 3. The oven-roast leaf is owed Group A; no source in the braise or slow-cooker leaves publishes an internal temperature.
 4. No recipe in the cut file itself.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

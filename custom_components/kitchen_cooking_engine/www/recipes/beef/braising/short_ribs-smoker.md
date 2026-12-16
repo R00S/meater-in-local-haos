@@ -6,6 +6,7 @@ name: Short Ribs × Smoker
 category: beef
 meat: cow
 cut_type: Braising Cuts
+culinary_groups: [B, C, D]
 -->
 # Short Ribs × Smoker — Recipe Temperature Research
 
@@ -141,4 +142,4 @@ Searches were run in the language of each cuisine:
 
 **Why this leaf is separate from `oven_roast`:** the oven leaf cooks the same cut with radiant heat and no smoke, while this one is defined by wood smoke and a 5–10 h hold at 107 °C — a different water-loss and bark regime, not a variation of the same method.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Five source recipes from three culinary groups (B, B, C, D plus one flanken D); the four-group rule is unmet because Group A is missing. Numeric endpoints reach the 3-source analysis gate for the English-cut form.
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Five source recipes from three culinary groups (B ×3, C, D); the four-group rule is unmet because Group A is missing. Numeric endpoints reach the 3-source analysis gate for the English-cut form.

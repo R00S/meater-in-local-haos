@@ -34,7 +34,6 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 1918
 cooking_methods_researched: 1
 quality_assessed: 2026-12-08
 rest_time_min: 0
@@ -144,9 +143,7 @@ box — the Swedish and Danish smoking pages found describe salmon, trout or gen
 German hot-smoking booklet from Deutsche See describes the process (60–100 °C chamber) without a
 redfish recipe.
 
-## Improvement potential
-
-1918
+## Open gaps
 
 ### Improvement priorities
 
@@ -169,5 +166,3 @@ redfish recipe.
    without its leaf is forbidden. Register and write it together, with a Korean or Chinese record.
 6. **The `pan_fry` leaf's inferred temperatures** (60 °C pull, 62 °C served) are not in its sources
    and should be replaced with "not stated by source" the next time that leaf is opened.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

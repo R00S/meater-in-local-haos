@@ -39,7 +39,6 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: -1106
 cooking_methods_researched: 1 # Supported-method inventory reviewed 2026-10-24: all 16 enum methods have research leaves; slow-cooker search found only sauce cooked slowly with mackerel grilled; charcoal is a grill fuel/setup variant.
 quality_assessed: 2026-12-12
 rest_time_min: 2
@@ -78,27 +77,7 @@ Makrill (*Scomber scombrus*) är en slank, stimlevande fisk med blågrön rygg o
 - [Slow Cooker](./mackerel-slow_cooker.md) — no direct slow-cooked fish source found; existing lead slow-cooks sauce and grills fish
 - [Charcoal Grill](./mackerel-charcoal_grill.md) — charcoal documented as grill fuel/setup variant, not separate method
 
-## Improvement potential
-
--1106
-
-Improvement potential measured 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3350 (fish), threshold 4. Nine of the eighteen leaves meet the 4–6-source gate (air_fryer, braise, grill, oven_bake, oven_roast, pan_fry, poach, pressure_cooker, sous_vide) and count as finished; nine count as unfinished. Leaf recipe rows total 55, leaf culinary-group instances 31, eight leaves carry a method description and ten carry a numeric temperature discussion. The cut file holds no recipes and only one doneness band (`well_done`), so the cut-level recipe rows stay empty. The improvement potential is negative because eighteen leaves exist and most are sourced; what holds it up is the nine thin leaves — steam, pan_sear, saute, smoker, simmer, oven_broil, boil, charcoal_grill and the empty slow_cooker — and the absence of a cut-level recipe.
-
-2026-10-24. Four leaves now meet the 4–6-source / four-distinct-tradition gate (grill,
-air_fryer, pan_fry, oven_bake) and braise holds four sources across three traditions. The scale is unchanged and no leaf was credited for anything it does not hold. Context for the earlier
-number: the 2026-05-31 table credited `mackerel-smoker.md` with 3 sources, two of which were uncited
-"inspired by Swedish tradition" composites with invented internal temperatures; those were removed in
-the 2026-10-24 source-integrity repair, so the repaired collection is smaller but every remaining
-source is fetched and citable.
-
-- **Culinary Groups A/B/C/D all covered** across the leaves — A: Japanese (pan_fry, oven_bake, simmer), Korean (grill), Indian (simmer), Indonesian (steam); B: British (oven_bake, smoker), Spanish (grill), US/Eastern-European (smoker); C: Turkish (pan_fry, oven_bake — genuine Group C primaries, fixing the 2026-05-31 gap); D: Swedish (pan_fry, grill).
-- Method inventory includes 18 mackerel research files: 16 supported enum leaves, one investigated but unsupported slow-cooker lead, and one charcoal-grill variant.
-- **USDA safe temperature supported by research evidence** — `mackerel-smoker.md`'s Taste of Artisan source states an explicit 63 °C / 145 °F internal endpoint held 30 minutes, and `mackerel-air_fryer.md`'s Cooking With Claudy source states 145 °F. One fetched source **knowingly sits below that floor**: `mackerel-oven_bake.md`'s Swedish Allt om Mat recipe pulls the fillets at **52 °C**. It is recorded in the leaf, not adopted into the registry, and the cut's doneness block is unchanged — a single sub-safe recipe is a tradition finding, not a target.
-- **Culinary preferred temperatures supported by research evidence** for the `well_done` key (the measured 63 °C endpoint plus convergent full-doneness practice in every source). The `medium` doneness option (57 °C), which had zero fetched-source support, was **retired on 2026-10-24** from this file and from `cooking_data.py`, so the panel now offers only the measured band.
-- Per-method temperature nuance carried by each leaf's own consensus section (all record measured/absent endpoints per method without inference).
-- No description copy-paste: every leaf's `## Cut profile` is method-specific.
-
-Note on definitions: after the retirement the `doneness` block carries only `well_done`, matching `temperature_ranges=[FISH_WELL_DONE]` in `cooking_data.py`; no mismatch found.
+## Open gaps
 
 ### Improvement priorities
 
@@ -107,5 +86,3 @@ Note on definitions: after the retirement the `doneness` block carries only `wel
 3. ~~Resolve the `medium` doneness option~~ — **done 2026-10-24**: retired, because no fetched source cooks mackerel below full doneness. Reopen only if a *measured* medium preparation (tataki, sous vide) is collected.
 4. Deepen Group C beyond Turkey — find a mackerel-specific Moroccan, Egyptian or West African primary (the Cooking With Alia charmoula bake names "any whole fish", so it is a lead, not a source).
 5. The doneness question is open again in a way it was not on 2026-10-24: a measured **52 °C** mackerel bake exists (oven_bake, Swedish). It does not revive the retired `medium` (57 °C) band — 52 °C is lower still and under the safe floor — but a second corroborating measured sub-63 °C source (Nordic or Japanese) would justify *offering* a soft-bake option instead of quietly overriding `well_done`.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

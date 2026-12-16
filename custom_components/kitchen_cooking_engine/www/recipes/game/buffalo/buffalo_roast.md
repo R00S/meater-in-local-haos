@@ -40,7 +40,6 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 2111
 cooking_methods_researched: 1 # Survey re-run 2026-10-26 on fetched pages. Declared + leafed: oven_roast (rewritten, was zero recipes), braise (rewritten, 1 → 3), smoker (discovered this pass and registered in the cut file id 651, which had listed only oven_roast). Queued leads (need sources before declaring): slow_cooker (Food Network's pot roast gives an 8-hour low slow-cooker option inside a braise recipe; Back in Time Bison Ranch's chuck method is "best done in a crock pot" — no standalone slow-cooker bison-roast recipe fetched yet), pressure_cooker (beckandbulow fetches a full Instant Pot bison pot roast, 1 hour high pressure — a second source is needed for a leaf), sous_vide (Bison Ridge Farms states it became their preferred method and links out to a separate recipe not yet fetched), reverse_sear (JH Buffalo's reverse-seared prime rib is a real record, currently filed inside oven_roast because it is an oven method with a 450 °F finish). Documented searched-negative 2026-10-26: Culinary Groups A, C and D — no fetchable bison or water-buffalo roast recipe was found in South/Southeast/East Asian, African/Levantine/Persian or Nordic/Baltic/Slavic traditions; a Moroccan "bison tagine" search returned zero results.
 quality_assessed: 2026-10-26
 rest_time_min: 10
@@ -96,17 +95,7 @@ Buffelstek är en hel muskel från bog, bringa eller bakdel av vattenbuffel, oft
 - [Oven Roast](./buffalo_roast-oven_roast.md) — 3 sources (US ×3); ⚠️ count + distinct rows open; carries the measured 125 → 135 °F carryover and the only separate rare track
 - [Smoker](./buffalo_roast-smoker.md) — 3 sources (US ×3); ⚠️ count + distinct rows open; carries the wrap-at-145-vs-165 °F split
 
-## Improvement potential
-
-**Improvement potential: 2111.** The rows it counts: 128 cut file, 288 three finished leaves (braise, oven_roast, smoker), 352 records tiered inside each leaf (3, 5, 3), 96 culinary groups counted per leaf (Group B in each, one group per leaf), 64 cut temperatures, 32 safe temperature, 96 cut behaviour (the profile reasons from the 52–57 °C premium window to the 91–99 °C fork-tender finish), and 288 leaf certificate rows (all three rows in all three leaves).
-
-This pass added two fetched oven-roast records, Reverent Acres in British Columbia and a British
-home cook's Hampshire-reared topside, which takes that leaf from three records to five and **clears
-the distinct-tradition row it failed in October** (US ×3, Canada ×1, UK ×1). The Canadian record is
-now the lowest pull in the leaf (45–50 °C out of a 400 °F oven) and states its carryover as a range,
-115–120 → 125–130 °F; the British record publishes no temperature and judges doneness by skewer
-and juice clarity. Both are Group B, so no new group is opened, and the braise and smoker leaves
-were not touched this pass — they remain at three US records each.
+## Open gaps
 
 ### Integrity work recorded this pass
 
@@ -132,5 +121,3 @@ instruction pages without ingredient quantities.
 3. The three distinct rows: one Canadian (very plausible — Canadian bison ranching is large and mostly unexplored in this corpus), German or Nordic roast record per leaf would clear them.
 4. Queued leaves: `pressure_cooker` (beckandbulow's Instant Pot bison pot roast is fully fetched and needs one companion source), `slow_cooker` (an 8-hour crock-pot bison chuck recipe), `sous_vide` (Bison Ridge Farms links to its own sous-vide recipe — unfetched).
 5. Data gap worth a future schema pass: braised and smoked roasts finish at 91–99 °C, which no existing doneness band covers. The leaves record the house 93 °C figure; the engine cannot yet express it.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

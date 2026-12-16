@@ -4,11 +4,7 @@
 its evidence allows, observed across this branch.*
 *Written as a reference document to help future agents avoid repeating these errors.*
 
-**Historical scale:** The examples and arithmetic below describe the former 0–20
-system, where lower numbers meant more potential. The current system in
-`IMPROVEMENT_POTENTIAL_SYSTEM.md` has the opposite direction: higher means more potential.
-Retain the lessons about evidence and data integrity, but do not use the old
-numbers or arithmetic to assess or order cuts under the new system.
+**Historical note:** The examples and arithmetic below describe the former 0–20 score system. The 0–20 system has been removed along with the later improvement-potential system; there is now no score. Retain the lessons about evidence and data integrity, but do not use the numbers or arithmetic to assess or order cuts.
 
 ---
 

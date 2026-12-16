@@ -33,7 +33,6 @@ doneness:
   max_f: 180
   usda_safe: true
   recommended: true
-improvement_potential: 2238
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-12-12
 rest_time_min: 2
@@ -58,11 +57,7 @@ Kycklingvingen består av tre delar: den övre enkelbenade delen, mittendelen me
 - [`chicken_wing-grill.md`](chicken_wing-grill.md) — 2 sources, in-progress: Group B (Taste of Home/USA), Group C (Immaculate Bites/Cameroonian)
 - [`chicken_wing-oven_roast.md`](chicken_wing-oven_roast.md) — 2 sources, in-progress: Group B (Taste of Home/USA, 220 °C for 50–60 min) and Group D (Receptfavoriter/Sweden, 250 °C for about 20 min, 70–75 °C at the bone) — **expanded 2026-12-12**
 - [`chicken_wing-smoker.md`](chicken_wing-smoker.md) — stub, no source yet; `smoker` is not in this cut's `methods:` list and stays out of it until a fetched smoker recipe exists
-## Improvement potential
-
-2238
-
-Improvement potential measured 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3350 (poultry), threshold 4. One of the four leaves meets the 4–6-source gate (`air_fryer`, four sources); `grill` and `oven_roast` hold two each and the `smoker` stub holds none, so three leaves count as unfinished. Leaf recipe rows total 8, leaf culinary-group instances 7 (A once, B three times, C twice, D once — Group D entered with the Swedish oven source added 2026-12-12), no leaf carries a method description, three leaves carry a numeric temperature section, and the cut file holds no recipes of its own. Both languages of the cut's behaviour text are earned. The improvement potential rises with every leaf improved, and it stays high because two leaves sit two sources from the gate and five of the eight leaf rows are still open.
+## Open gaps
 
 ### Improvement priorities
 
@@ -70,5 +65,3 @@ Improvement potential measured 2026-12-12 under `IMPROVEMENT_POTENTIAL_SYSTEM.md
 2. Group D tradition missing — find Swedish, Polish, Baltic or Slavic/Ukrainian chicken wing recipe; add to any leaf file (air_fryer, grill, or oven_roast)
 3. **grill leaf in-progress** — add Group A and Group D sources to reach 4+ sources
 4. **oven_roast leaf in-progress** — add Groups A, C, D sources to reach 4+ sources
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -25,7 +25,6 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-improvement_potential: 2127
 cooking_methods_researched: 1
 quality_assessed: 2026-12-12
 rest_time_min: 15
@@ -49,11 +48,7 @@ Hjortbogen är framdelen från skulderbladet ned till armbågen och består av t
 - [Slow Cooker](./venison_shoulder-slow_cooker.md) — 2 sources (Group B: British and American), below the gate — **rewritten 2026-12-15**
 - [Smoker](./venison_shoulder-smoker.md) — 1 source (Group B, American), below the gate; registered as a discovered method — **created 2026-12-15**
 
-## Improvement potential
-
-2127
-
-Improvement potential measured 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md`, base 3455 (meat), threshold 8. This number measures missing evidence, not quality, and it is not a target. Cut file 128; leaves 208 (braise and oven roast at 96 each for meeting the 4–6-source gate; slow cooker 8 for two sources and smoker 8 for one); leaf recipes 384 (12 recipes, each below its own leaf threshold); leaf culinary groups 256 (braise 4, oven roast 2, slow cooker 1, smoker 1); leaf method descriptions 64 (two English descriptions in the gated leaves); leaf preferred-temperature discussion 0 (no leaf has three numeric sources); cut preferred temperatures 64; safe temperature 32; cut behaviour 192 (English and Swedish). The German braise source is corrected from Group D to Group B.
+## Open gaps
 
 ### Improvement priorities
 
@@ -61,5 +56,3 @@ Improvement potential measured 2026-12-15 under `IMPROVEMENT_POTENTIAL_SYSTEM.md
 2. Smoker leaf holds one source — find three more from distinct traditions
 3. No leaf has a numeric temperature consensus; the German oven-roast core of 80–85 °C is the only sourced endpoint
 4. Discovered but not yet registered: pressure-cooker shoulder recipes exist in North American sources; a later pass should register and write that leaf
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

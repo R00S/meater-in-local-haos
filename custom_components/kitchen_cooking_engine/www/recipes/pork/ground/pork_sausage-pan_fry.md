@@ -6,6 +6,7 @@ name: Pork Sausage × Pan Fry
 category: pork
 meat: pig
 cut_type: Ground
+culinary_groups: [A, D]
 -->
 # Pork Sausage × Pan Fry — Recipe Temperature Research
 
@@ -22,67 +23,26 @@ Pannstekning av fläskkorv sker på medelhög värme med lite fett i pannan: kor
 ## Source recipes
 
 ### 1. Sprøde pølser på pande (inspired by Madens Verden)
-**Inspired by**: Holger Rørby Madsen, Madensverden.dk; https://madensverden.dk/saadan-laver-du-sproede-poelser-som-paa-tankstationen/ (referenced 2026-04-24). *"Crispy sausages on the pan like from the petrol station." Method: foil lining, very low heat × 1 hour, turn a few times. The low heat prevents splitting.*
-**Serves**: 2–4 · **Cook**: 45–60 min at low heat
+**Inspired by**: Holger Rørby Madsen, Madensverden.dk; https://madensverden.dk/saadan-laver-du-sproede-poelser-som-paa-tankstationen/ (fetched 2026-12-15). **Culinary group**: D · **Source strength**: blog (named author) · **Serves**: 4 (8 sausages) · **Cook**: about 1 hour or longer, turning no more than every ~10 min · **Rest**: not stated
 
-*Translation: "Place a piece of foil on a pan, heat to low, place sausages on top, cook approximately 1 hour at very low heat, turning a few times. This way the sausages become very crispy — just like at the petrol station."*
+*"Crispy sausages on the pan like from the petrol station." Method: foil lining, very low heat, turn no more than every ~10 minutes. The low heat prevents splitting.*
 
-**Temperature guidance (from recipe)**: Very low heat; total time ~45–60 min; sausages should not exceed 80 °C internally to avoid bursting. Core must reach 71 °C.
+**Temperature guidance (from recipe)**: No internal temperature is stated. Very low heat (level 2–3 of 1–9) in a foil-lined pan, about 1 hour or longer.
+
+**Ingredients**
+- 8 pork sausages
+- Aluminium foil
 
 **Method**
 1. Place a sheet of foil on a non-stick or stainless pan.
 2. Heat to **very low heat**.
-3. Place sausages on the foil. Turn every 10–15 minutes.
-4. Cook **45–60 minutes** at very low heat. Skin becomes evenly crispy all over.
-5. Insert MEATER probe. **Pull at 72–75 °C (162–167 °F)**.
-6. Serve in bread with mustard, ketchup, or remoulade.
-*Final temperature: 73–75 °C (163–167 °F).*
+3. Place sausages on the foil. Turn no more than every ~10 minutes.
+4. Cook **about 1 hour or longer** at very low heat, until the skin is evenly crispy.
+5. Serve in bread with mustard, ketchup, or remoulade. Final serving temperature: **not stated by source**.
 
 ---
 
-### 2. Bratwurst in der Pfanne (inspired by ichkoche.at)
-**Inspired by**: ichkoche.at (general pork in Pfanne methodology, referenced 2026-04-24). *Medium heat, roll in pan with butter; add a splash of water and cover midway to steam-cook the interior; uncover for final 3–4 minutes to crisp the skin.*
-**Serves**: 2 · **Cook**: 15 min
-
-**Temperature guidance**: Medium heat; cover with lid for 8 minutes, then uncover for 5 more minutes. Core: 71–75 °C.
-
-**Ingredients**
-- 4 pork sausages (Bratwürste)
-- 1 tbsp butter or lard
-- Splash of water
-
-**Method**
-1. Heat pan to medium. Add butter.
-2. Place sausages. Brown all around gently — **3–4 minutes total**, rolling frequently.
-3. Add a small splash of water; cover with lid. Cook **8 more minutes** on medium-low.
-4. Remove lid. Cook **3–4 more minutes** at medium heat, rolling for even browning.
-5. Insert MEATER probe. **Core: 71–73 °C (160–163 °F)**.
-6. Serve with Bratkartoffeln and Sauerkraut.
-*Final temperature: 73–75 °C (163–167 °F).*
-
----
-
-### 3. Bratwurst in der Pfanne (inspired by Chefkoch.de)
-**Inspired by**: Chefkoch.de; https://www.chefkoch.de/rs/s0/bratwurst+pfanne/Rezepte.html (referenced 2026-04-24). *German standard: medium-high heat, small amount of oil, brown all sides, then reduce and cook through. Total 12–15 min.*
-**Serves**: 2 · **Cook**: 12–15 min
-
-**Temperature guidance**: Medium-high initially; reduce after browning. Core 71–75 °C.
-
-**Ingredients**
-- 4 Bratwürste
-- 1 tsp neutral oil
-
-**Method**
-1. Heat pan to medium-high. Add oil.
-2. Place sausages. Brown on one side **3 min**, then roll to the next side every 2–3 min.
-3. After all sides browned (~8 min), reduce to medium-low. Cook **5 more minutes**, turning occasionally.
-4. Insert MEATER probe. **Core: 71–73 °C (160–163 °F)**.
-5. Serve in a Brötchen with mustard and onions.
-*Final temperature: 73–75 °C (163–167 °F).*
-
----
-
-### 4. Kiełbasa z patelni (Ostry-Sklep, Poland)
+### 2. Kiełbasa z patelni (Ostry-Sklep, Poland)
 **Source**: Ostry-Sklep.pl; https://ostry-sklep.pl/blog-kielbasa-z-patelni (fetched 2026-12-15). *Polish pan-fried sausage: medium heat, shallow diagonal cuts, 3–4 minutes per side until golden outside and hot inside.*
 
 **Serves**: 4 · **Cook**: 8–12 min
@@ -101,3 +61,55 @@ Pannstekning av fläskkorv sker på medelhög värme med lite fett i pannan: kor
 
 *Final serving temperature: not stated by the source.*
 
+---
+
+### 3. Longganisa (Lalaine Manalo, Kawaling Pinoy, Philippines)
+**Source**: Lalaine Manalo, Kawaling Pinoy; https://www.kawalingpinoy.com/longganisa (posted 2023-09-11; fetched 2026-12-15).
+**Culinary group**: A · **Source strength**: blog (named author) · **Makes**: 2 dozen links · **Prep**: 1 h plus 2 h chilling · **Cook**: 20 min
+
+**Temperature guidance (from recipe)**: No internal temperature is stated. The cue is that the covered simmer continues "until meat is cooked through and liquid is almost absorbed", then the sausages are fried in oil "until sausages are caramelized".
+
+**Ingredients**
+- 2 pounds lean ground pork
+- 1 pound pork fat, minced
+- 1 head garlic, peeled and minced
+- 2 tablespoons soy sauce
+- 2 tablespoons anisado wine
+- 1 tablespoon vinegar
+- ½ cup brown sugar
+- 1 tablespoon salt
+- 1 teaspoon ground black pepper
+- 1 teaspoon paprika
+- hog casings, about 12 to 15 feet
+- 1 cup water
+- 2 tablespoons canola oil
+
+**Method**
+1. Combine the ground pork, pork fat, garlic, soy sauce, anisado wine, vinegar, brown sugar, salt, pepper and paprika; stir until well blended.
+2. Refrigerate about 2 hours so the flavours meld and the meat firms up.
+3. Soak the casings in warm water 30 minutes, drain, and run warm water through them; cut out any leaks.
+4. Fit a funnel to one casing end and pack the pork mixture in gently, leaving about 5 inches free at both ends; tie one end in a double knot or with kitchen twine.
+5. Pinch the sausage every 4 inches and twist one full turn at each pinch, alternating twist direction between links; tie the far end.
+6. Refrigerate in a zip-lock bag overnight, or freeze.
+7. To cook, cut into individual links and prick each once or twice.
+8. Put the links in a pan over medium heat with the 1 cup water, bring to a boil, lower the heat, cover and cook until the meat is cooked through and the liquid is almost absorbed.
+9. Add the oil and continue cooking, stirring regularly, until the sausages are caramelised.
+10. Remove from the pan and serve hot.
+
+*Final serving temperature: not stated by the source.*
+
+## Temperature consensus
+
+| Source | Tradition | Stated doneness evidence | Internal/pull temperature |
+|---|---|---|---|
+| Madensverden (Denmark) | Danish foil-pan sausage, very low heat, about 1 hour or longer | Fetched page states no internal temperature | Not stated |
+| Ostry-Sklep (Poland) | Polish *kiełbasa z patelni*, medium heat, shallow cuts, 8–12 min | Golden outside and hot inside; 8–12 min, thin 5–6 min, thick white sausage 12–15 min | Not stated |
+| Kawaling Pinoy (Philippines, Group A) | Longganisa, simmered covered in water, then fried in oil | "until meat is cooked through and liquid is almost absorbed", then caramelised | Not stated |
+
+All three remaining recipe records are verified fetched pages, and none publishes an internal temperature: Madensverden (Danish, Group D), Ostry-Sklep (Polish, Group D) and Kawaling Pinoy (Filipino, Group A). No fetched source states a pan-fry pull temperature, so the leaf's applied floor is the sausage cut's safe temperature, **71 °C (160 °F)**; earlier adapted figures are treated as a verification limit, not as evidence, and are not averaged into a single number. Method-specific preferred guidance: **medium heat, 8–20 minutes total depending on thickness, with a probe check at 71–72 °C** (the Danish low-heat record's about 1 hour or longer sits outside this range); the covered-simmer-then-fry sequence used by the verified Filipino record is the technique that keeps the casing intact. Groups B and C are missing from the recipe records; 3 sources, Groups A and D.
+
+**Out-of-record source row — not a full recipe record:** ichkoche.at (Austria, German-language heat/pan methodology), no URL recorded (referenced 2026-04-24; could not be fetched 2026-12-15 — verification limit). The earlier adapted Austrian *Bratwurst in der Pfanne* card (medium heat, lidded then uncovered, 15 min) has no ingredient quantities or numbered source steps that could be verified, so it is kept only as a source row and its temperature claims are removed.
+
+**Out-of-record source row — not a full recipe record:** Chefkoch.de search listing, https://www.chefkoch.de/rs/s0/bratwurst+pfanne/Rezepte.html (fetched 2026-12-15). The fetched page is a list of recipe links with no ingredient quantities, numbered steps or internal temperature; the earlier adapted record's figures cannot be verified from it. The German *Bratwurst in der Pfanne* technique is recorded only as a source row, not as a recipe record.
+
+> ⚠️ **COLLECTION INCOMPLETE** — 3 of 4–6 required source recipes present.

@@ -24,7 +24,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 2286
 cooking_methods_researched: 3
 quality_assessed: 2026-04-27
 rest_time_min: 5
@@ -57,21 +56,7 @@ Kycklingfilé med ben — det halverade bröstet med bröstben, revben och skinn
 | Grill | `chicken_breast_bone_in-grill.md` | ✅ 4 sources, Group B — two zones, pull at 160 °F and rest to 165 °F |
 | Oven roast | `chicken_breast_bone_in-oven_roast.md` | ⚠️ 2 sources (A and D), below the gate |
 
-## Improvement potential
-
-**2286** — the base for this category is 3350.
-The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 200 leaves (air fryer and grill at the gate, oven
-roast at two records), 320 records (ten), 128 culinary groups, 96 method descriptions, 96 numeric temperature
-sections, 64 cut temperatures, 32 safe temperature, 0 behaviour.
-
-The two new leaves are the strongest pair here, and they agree with each other: the air-fryer records all stop
-at 165 °F and the grill records pull at 160 °F and rest to 165 °F. Together they give this cut the clearest
-carryover evidence in the chicken chapter — five degrees over five to ten minutes, stated by two pages.
-
-The oven roast leaf is the weak one: two records, Group A and D, and no Group B at all, which is the reverse of
-every other chicken cut in the tree.
+## Open gaps
 
 ### Improvement priorities
 
@@ -80,9 +65,6 @@ every other chicken cut in the tree.
 2. `groups_b_absent` (oven roast) — the only leaf in the cut with no Group B record.
 3. `well_done_unsupported` — nothing here goes above 165 °F, and the cut recommends exactly that, so the
    reading is consistent; the gap is that no record explains why white meat has no margin.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
-
 ## Data state and gaps
 
 <!-- ledger-state: leaves=3 sources=10 silent=0 silent_leaves=0 methods=air_fryer,grill,oven_roast -->

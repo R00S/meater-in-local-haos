@@ -9,6 +9,7 @@ cut_type: Braising Cuts
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 1
+culinary_groups: [A, B, D]
 -->
 # Short Ribs × Pressure Cooker — Recipe Temperature Research
 

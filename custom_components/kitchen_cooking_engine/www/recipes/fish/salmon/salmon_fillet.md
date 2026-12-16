@@ -43,7 +43,6 @@ doneness:
   max_c: 66
   max_f: 150
   usda_safe: true
-improvement_potential: 662
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-05-31
 rest_time_min: 0
@@ -68,11 +67,7 @@ Laxfilén skärs från sidan av fisken, från bakom huvudet till stjärten, med 
 - [Pan Sear](./salmon_fillet-pan_sear.md)
 - [Smoker](./salmon_fillet-smoker.md)
 - [Sous Vide](./salmon_fillet-sous_vide.md)
-## Improvement potential
-
-662
-
-How the number was reached is written in he branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
+## Open gaps
 
 ### Improvement priorities
 
@@ -80,5 +75,3 @@ How the number was reached is written in he branch timeline, `docs/22f5f8cd174ec
 2. **All four culinary groups are covered, but thinly.** Group C is one record (Wolfert's Moroccan `cocotte` in `oven_bake`), Group A is two (Tetsuya in `grill`, Nobu in `pan_sear`) and Group D is four (Redzepi in `grill`, the Swedish and Finnish smokers). Three leaves are Group B only.
 3. **The method survey is still open.** `cooking_methods_researched` stays 0. The file's own note names gravlax, poached salmon in court-bouillon and Japanese teriyaki as candidates; none was researched or written this pass.
 4. **The Swedish rows are not counted.** The `## Styckesprofil` of every leaf states the method's band, but no leaf has a Swedish consensus table or a Swedish argument for its figure, so 96 per leaf remains.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

@@ -41,7 +41,6 @@ doneness:
   max_c: 63
   max_f: 145
   usda_safe: false
-improvement_potential: 1567
 cooking_methods_researched: 1
 quality_assessed: 2026-10-27
 rest_time_min: 15
@@ -89,16 +88,7 @@ måltemperaturen en biffstemperatur och inte en bräseringstemperatur: 58–70 �
 | Slow cooker | [moose_roast-slow_cooker.md](./moose_roast-slow_cooker.md) | ✅ 4 sources (Newfoundland, Canadian, Canadian, US), 2026-12-14 |
 | Smoker | [moose_roast-smoker.md](./moose_roast-smoker.md) | ✅ 5 sources (US ×3, Canadian, Swedish), 2026-12-14 — pit 90–275 °F, pull 52–65.5 °C |
 
-## Improvement potential
-
-**1567** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
-is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 384 leaves (braise, oven roast, slow cooker and smoker all finished at 96 each), 544
-records (4, 4, 4 and 5 per leaf at 32 each), 256 culinary groups (three in the braise leaf, two in the oven roast leaf, one
-in the slow cooker leaf, two in the smoker leaf — four North American records and one Swedish), 64 cut temperatures, 32 safe
-temperature, 96 cut behaviour (the profile reasons from a 58 °C rose centre to the 70 °C the Norwegian sources call fully
-cooked), and 384 leaf certificate rows (96 for each of the four leaves).
+## Open gaps
 
 ### Data state and gaps
 
@@ -120,5 +110,3 @@ cooked), and 384 leaf certificate rows (96 for each of the four leaves).
    91–96 °C), against 58–70 °C on the oven-roast leaf. Both are recorded; the cut's `medium_rare` default still has no
    fetched source that pulls below 58 °C.
 3. Group A and C remain genuinely absent; recorded as searched-negative rather than claimed as walls.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

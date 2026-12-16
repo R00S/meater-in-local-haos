@@ -23,7 +23,6 @@ doneness:
   max_f: 170
   usda_safe: true
   recommended: true
-improvement_potential: 2271
 cooking_methods_researched: 0 # Both declared methods were re-surveyed this pass (four fetched pan-fry records and a grill profile rewrite) but no method survey for missing methods was done, so the field stays 0.
 quality_assessed: 2026-04-26
 rest_time_min: 2
@@ -52,16 +51,7 @@ Bisonburgare mals av bisonkött från bog, bringa eller bakdel och är lika mage
 
 - [Grill](./bison_burger-grill.md) — four fetched records (BBC Good Food, RecipeTin Eats and two others); consensus table present.
 - [Pan Fry](./bison_burger-pan_fry.md) — eight records: four book sources at 60–62 °C plus four fetched web records at 130–140 °F.
-## Improvement potential
-
-**2271** — the base for this category is 3455. The improvement potential falls as the file gains data, so a lower number means less
-is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 192 leaves (two finished), 384 records (four and eight, tiered at the eight-record
-threshold), 96 culinary groups (one in the grill leaf, two in the pan-fry leaf), 64 cut temperatures, 32 safe
-temperature, 96 cut behaviour (the profile reasons from a 63–65 °C gourmet centre to the 71 °C ground-meat figure),
-192 leaf certificate rows, 0 leaf method descriptions for the grill leaf (its profile is not yet method-specific in
-the sense the row asks for — it describes the cut, not the grate).
+## Open gaps
 
 What is open, and where the next pass would gain most:
 

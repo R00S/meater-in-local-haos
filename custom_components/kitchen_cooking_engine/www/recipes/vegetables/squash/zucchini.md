@@ -30,7 +30,6 @@ doneness:
   max_f: 212
   usda_safe: true
   recommended: true
-improvement_potential: 1682
 cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-04-26
 rest_time_min: 0
@@ -53,16 +52,10 @@ Zucchini — även kallad squash — är den unga frukten av *Cucurbita pepo* oc
 - [Grill](./zucchini-grill.md)
 - [Oven Roast](./zucchini-oven_roast.md)
 - [Sauté](./zucchini-saute.md)
-## Improvement potential
-
-1682
-
-Improvement potential measured 2026-12-15 under the current system: base 3282 (vegetables, threshold 2) − (cut 128 + 4 finished leaves 288 [2×96 + 2×48] + 16 leaf recipes 384 + 8 leaf groups 256 + 4 leaf descriptions × 2 languages 256 + 6 leaf preferred-temperature languages 192 + cut preferred temperatures 64 + safe temperature 32) = **1682**.
+## Open gaps
 
 ### Improvement priorities
 
 1. Group D is missing. Add a Nordic zucchini recipe to one leaf.
 2. No leaf has a temperature consensus table.
 3. The air-fryer leaf's English profile was rewritten from the cut's to the method's.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

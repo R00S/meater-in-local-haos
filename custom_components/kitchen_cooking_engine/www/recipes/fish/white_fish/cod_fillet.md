@@ -34,7 +34,6 @@ doneness:
   max_f: 150
   usda_safe: true
   recommended: true
-improvement_potential: 1622
 cooking_methods_researched: 0 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
 quality_assessed: 2026-05-31
 rest_time_min: 0
@@ -59,17 +58,7 @@ Torskfilén skärs från sidorna av atlantisk torsk (*Gadus morhua*): fast, klar
 - [Pan Fry](./cod_fillet-pan_fry.md)
 - [Smoker](./cod_fillet-smoker.md)
 
-## Improvement potential
-
-**1622** under `IMPROVEMENT_POTENTIAL_SYSTEM.md` (base 3350 for fish): cut file 128, five leaves at 480
-(all five carry four or five records and pass the four-source gate), 23 leaf records 736, leaf
-culinary-group bonuses 64 (Group B and Group D in the new oven roast leaf; the four older leaves name
-no group), five leaf method descriptions 160, two leaf temperature sections 64 (oven roast and smoker),
-cut preferred temperatures 64, safe temperature 32, behaviour 0 (the profile gives one threshold, 65 °C,
-and never compares the fish at two temperatures).
-
-Methods survey incomplete — `cooking_methods_researched: 0` still stands: this pass confirmed oven
-roasting and found no method the tree lacks, but a full survey has not been written down here.
+## Open gaps
 
 ### Improvement priorities
 
@@ -77,5 +66,3 @@ roasting and found no method the tree lacks, but a full survey has not been writ
 2. The records in the air fryer, oven bake, pan fry and smoker leaves carry no `Culinary Group` label, so those 19 records count zero groups
 3. The new oven roast leaf states in so many words that no source gives an internal temperature; the 63 °C `well_done` figure therefore rests on the oven bake leaf and USDA alone
 4. Groups A and C are missing from all five leaves
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

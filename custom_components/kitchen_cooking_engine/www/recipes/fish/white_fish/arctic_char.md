@@ -42,7 +42,6 @@ doneness:
   max_c: 68
   max_f: 154
   usda_safe: true
-improvement_potential: 1206
 cooking_methods_researched: 1
 quality_assessed: 2026-12-12
 rest_time_min: 0
@@ -136,15 +135,7 @@ article; the
 fillet-versus-whole-fish split in the numbers is a property of the fish's size, not of the sources'
 opinions, and should not be averaged into one band.
 
-## Improvement potential
-
-1206
-
-How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
-
-Groups A and C absent — arctic char is a cold-water salmonid native to Arctic/subarctic waters with no established culinary tradition in East Asian or African/Caribbean/Arabic cuisines. Points applied pending verification.
-
-**A candidate was rejected on 2026-12-12, not added.** The search for a Swedish smoked-char recipe with an internal target returned two pages that publish "80–100 °C ambient, 50–55 °C inside": kottkoma.com, already rejected by the previous pass as machine-generated, and elsaskantin.se, whose text repeats the same sentences almost word for word. Two sites sharing that wording are one templated source, not two records, so neither is counted and `arctic_char-smoker.md` still holds two char-specific records.
+## Open gaps
 
 ### Improvement priorities
 

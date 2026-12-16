@@ -173,7 +173,8 @@
     "occasion_today": "In season now",
     "cuisine_filter": "Order the cuts by a cuisine (optional)",
     "cuisine_filter_none": "No cuisine — catalogue order",
-    "related_cuts": "Other cuts from these cuisines"
+    "related_cuts": "Other cuts from these cuisines",
+    "culinary_groups": "Culinary groups"
   },
   "ninja": {
     "title": "🥷 Ninja Combi",
@@ -450,7 +451,8 @@
     "steam": "Steam",
     "poach": "Poach",
     "simmer": "Simmer",
-    "whole_roast": "Whole Roast"
+    "whole_roast": "Whole Roast",
+    "salt_bake": "Salt Bake"
   },
   "appliances": {
     "title": "🔧 Kitchen Appliances",

@@ -34,7 +34,6 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 1678
 cooking_methods_researched: 5
 quality_assessed: 2026-05-31
 rest_time_min: 0
@@ -59,20 +58,7 @@ Rödspätta (*Pleuronectes platessa*) är en plattfisk och en av de mest köpta 
 - [Smoker](./plaice-smoker.md) *(1 of 4 sources — gate open)*
 - [Steam](./plaice-steam.md)
 
-## Improvement potential
-
-**1678** — the base for this category is 3350.
-The improvement potential falls as the file gains data, so a lower number means less is left to add. It is not a quality mark.
-
-The rows it counts: 128 cut file, 392 leaves, 576 records (eighteen), 192 culinary groups,
-160 method descriptions, 128 numeric temperature sections, 64 cut temperatures, 32 safe temperature,
-0 behaviour.
-
-The cut is now the best-covered flatfish in the tree: five leaves, five methods, eighteen fetched records.
-What it is not is diverse. Seventeen of the eighteen records are Group B — Swedish, Danish, German, British,
-Norwegian — and the only other is the German record in the steam leaf. Groups A, C and D have nothing except
-the steam leaf's Asian records. `smoker` is the weak method: one record, and every German guide that names
-plaice as smokeable puts it below the fatty species.
+## Open gaps
 
 ### Improvement priorities
 
@@ -85,9 +71,6 @@ plaice as smokeable puts it below the fatty species.
 4. `duplicate_tradition` (oven_bake) — four of four Nordic; the pan_fry and grill leaves now carry German
    and British material the oven leaf could borrow a structure from, but no new oven record was found.
 5. `leaf_without_any_temperature` (steam) — still unread this pass.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
-
 ## Data state and gaps
 
 <!-- ledger-state: leaves=5 sources=18 silent=0 silent_leaves=0 methods=pan_fry,oven_bake,grill,smoker,steam -->

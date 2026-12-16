@@ -9,6 +9,7 @@ cut_type: Root Vegetables
 rest_time_min: 0
 rest_time_max: 1
 carryover_temp_c: 1
+culinary_groups: [A, B, C, D]
 -->
 # Roasted Carrots × Grill — Recipe Temperature Research
 
@@ -28,10 +29,11 @@ carryover_temp_c: 1
 Grilling puts the carrot on bars, in a basket or in a closed pan over radiant heat, so the piece is
 heated from outside by radiation and by contact with metal rather than by moving air, and the sugars
 at the surface caramelise long before the core has softened. That imbalance decides the shape: the
-four sources here either grill carrots whole (thin ones, unpeeled, so the skin holds the moisture in)
-or split and quarter them lengthways so that every piece is the same width, and two of them par-cook
-before the bars — one by a two-minute blanch in the Indian and Swedish tips, one by moving thick
-carrots to indirect heat — because a carrot's thin tip is finished while its shoulder is still raw.
+five sources here either grill carrots whole (thin ones, unpeeled, so the skin holds the moisture in)
+or split and quarter them lengthways so that every piece is the same width, and two of them handle the tip-shoulder gap
+before the bars finish — the Swedish tip parboils about three minutes before grilling, and the
+American two-zone card (Hey Grill Hey) starts the carrots on indirect heat — because a carrot's thin tip is finished while its shoulder is
+still raw.
 
 The carrot has nothing to rest and almost nothing to carry over: it is a taproot of water and sugar
 with no muscle, so the internal temperature climbs slowly while the surface dehydrates, and it stops
@@ -164,12 +166,32 @@ och de behöver inte skalas om skalet är fint.
 
 ---
 
+### 5. Susie Bulloch / Hey Grill Hey — Grilled Carrots with a Balsamic Glaze (American)
+**Inspired by**: Susie Bulloch, "Grilled Carrots with a Balsamic Glaze", Hey Grill Hey; https://heygrillhey.com/grilled-carrots (fetched 2026-12-15, HTTP 200; published 11 December 2019)
+**Serves**: 6 · **Prep**: 10 min · **Cook**: 20 min (the recipe card prints 30 min; the body text says "approximately 20 minutes") · **Rest**: none
+
+*The first source in this leaf to publish a pull temperature for a carrot: 195 °F for tender-crisp, up to 200 °F for soft. The same 450 °F two-zone set-up as the Vindulge card, in the reverse order (indirect then direct), with whole carrots, a brown-sugar rub, a balsamic glaze instead of a butter-honey one, and a thermometer instead of a fork. Both cards are American; this one is in the leaf for the numbers.*
+
+**Ingredients**
+- 2 pounds carrots, carrot tops removed
+- 3 tablespoons brown sugar
+- 2 tablespoons olive oil
+- 1 teaspoon salt
+- 1 teaspoon cracked black pepper
+- 2 tablespoons balsamic glaze
+
+**Method**
+1. Scrub or peel the carrots until they are clean. Lay them out on a large baking sheet, drizzle with the olive oil, season with the salt, pepper and brown sugar, and toss a few times so they are evenly coated.
+2. Preheat the grill to 450 °F (232 °C) for two-zone cooking: one zone with direct heat, one zone with no direct heat.
+3. Place the carrots on the grill grates on the **indirect** side, close the lid and cook for 10 minutes.
+4. Move the carrots to the **direct** heat and cook 3–5 minutes per side, rotating them 3–4 times — about 15–20 minutes in total — until cooked through. **Use a meat thermometer**: "cook your carrots until they reach either 195 degrees F for tender-crisp carrots or up to 200 degrees F for softer carrots." **Pull temperature: 195 °F (90.6 °C) for tender-crisp, up to 200 °F (93.3 °C) for softer — probed.**
+5. Remove the carrots from the grill, drizzle with the balsamic glaze and serve immediately. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **four source recipes from four national traditions and all four culinary groups**
-(A India, B USA, C Levantine, D Sweden), so the collection gate is satisfied. The analysis gate is
-not: no source states a pull temperature or a numeric serving temperature, and none of them probes at
-all — carrots are judged by a fork, a knife and the colour of the edges.
+This leaf holds **five source recipes from four national traditions** (Indian, American ×2, Levantine, Swedish) and all four culinary groups. **One** source states a pull temperature — the American Hey Grill Hey card: 195 °F (90.6 °C) for tender-crisp, up to 200 °F (93.3 °C) for soft, probed — and **no** source states a numeric serving temperature, so the leaf **still opens no `## Temperature consensus`** and the figure is carried as evidence, exactly as the steam leaf carries the French 85 °C. The other four cards judge by fork and colour.
 
 | Source | Tradition (group) | Grill setup | Time | Doneness cue |
 |--------|-------------------|-------------|------|--------------|
@@ -177,14 +199,13 @@ all — carrots are judged by a fork, a knife and the colour of the edges.
 | Mary Cressler | American (B) | 450 °F two-zone, direct then indirect | 12–15 min | fork tender with a nice char |
 | Emily Teel / Mediterranean Dish | Levantine (C) | 400 °F, lid closed, cut-side down | 16–20 min | tender, lightly charred in spots |
 | Ylva Bergqvist / Arla | Swedish (D) | indirect, lid on | about 30 min | soft, turned several times |
+| Susie Bulloch / Hey Grill Hey | American (B) | 450 °F two-zone, indirect 10 min then direct 3–5 min per side | 15–20 min | probed 195 °F tender-crisp, up to 200 °F soft |
 
 The spread is a spread in **heat delivery**, not in degrees: the American source runs the hottest
 grate and finishes with a one-minute glazing under a closed lid; the Levantine source cooks under a
 lid the whole time and is the only one that lays the pieces cut-side down; the Indian source's basket
 tosses the pieces so no face stays long enough to burn; the Swedish source uses indirect heat for
-half an hour and is the only one whose carrots are whole and unpeeled. All four finish by colour and
-by a fork, and the one thing they agree on is that a carrot is done when it is tender, not when it
-reaches a figure.
+half an hour and is the only one whose carrots are whole and unpeeled. Four of the five finish by colour and by a fork; the fifth uses the same two-zone setup (450 °F, indirect then direct) and reads the carrot with a thermometer, which is the leaf's first numeric figure. The remaining four agree that a carrot is done when it is tender.
 
 ## What makes this method special
 
@@ -202,8 +223,7 @@ shines without burning.
 Grilled, a carrot takes on char and smoke that no oven gives it and keeps a firmer bite than a roasted
 one, because the heat is intense and brief. The method suits whole slender carrots and split thick
 ones, needs a basket or careful placement so nothing falls through, and rewards a two-zone fire for
-the pieces that colour too fast. Everything the cook learns here comes from the fork and the edge of
-the carrot; a thermometer is not part of the method in any of these four traditions.
+the pieces that colour too fast. Four of the five cards work by fork and colour; the one that probes (an American two-zone card) pulls at 195–200 °F, and no card states a serving temperature.
 
 ## Collection status and search log
 
@@ -214,10 +234,10 @@ the carrot; a thermometer is not part of the method in any of these four traditi
   Turkish (`ızgara havuç`, `mangalda havuç`) — the Turkish searches returned no grilled-carrot recipe,
   only fried and glazed ones, so Group C is carried by a Levantine source instead.
 - **Fetched and read in full (HTTP 200, 2026-12-06)**: niksharmacooks.com, vindulge.com,
-  themediterraneandish.com, arla.se.
+  themediterraneandish.com, arla.se; heygrillhey.com (2026-12-15).
 - **Examined and not used**: Love and Lemons, A Couple Cooks, The Spruce Eats, Healthy Seasonal
   Recipes, feelgoodfoodie, Good Housekeeping, Bon Appétit, The Kitchn, Castello and
-  bbqingwiththenolands — all US/UK, and the American card is already taken by Vindulge; NYT Cooking's
+  bbqingwiththenolands — all US/UK duplicates, and the leaf already carries two American cards (Vindulge and Hey Grill Hey); NYT Cooking's
   Glazed Grilled Carrots is behind a subscriber wall and could not be read, so it is not cited;
   ica.se and koket.se both carry Swedish grilled-carrot recipes but Arla is the Swedish card here.
 - **Group C note:** *The Mediterranean Dish* is a Levantine-focused publication; the recipe was
@@ -225,6 +245,7 @@ the carrot; a thermometer is not part of the method in any of these four traditi
   (cumin, coriander, labneh, zhoug) are Levantine. It is recorded as a Group C card on that basis, and
   the attribution line names both people.
 - **Culinary groups represented**: A (Indian), B (American), C (Levantine), D (Swedish) — all four.
-- **Numeric sources:** 0. **No `## Temperature consensus` is opened.**
+- **Numeric sources:** 1 (pull only). **No `## Temperature consensus` is opened.**
+- **Negative searches (2026-12-15)**: US and UK grilled-carrot searches found the Hey Grill Hey card; no source gave a numeric serving temperature; no additional numeric Group A or C grilled-carrot source was found.
 
-> ⚠️ **COLLECTION COMPLETE (4 sources, four groups) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ⚠️ **COLLECTION COMPLETE (5 sources, four groups) — ANALYSIS GATE NOT MET (1 numeric source, no numeric serving temperature).** Verified 2026-12-06; US card added 2026-12-15.

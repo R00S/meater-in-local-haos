@@ -34,7 +34,6 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-improvement_potential: 1774
 cooking_methods_researched: 1
 quality_assessed: 2026-12-08
 rest_time_min: 0
@@ -207,31 +206,7 @@ detaljen för överkokning i någon form, och därför slutar `well_done`-interv
 smälter långsamt här: vid de här temperaturerna mjuknar guldsparidens 3–5 % fett och lägger sig på
 gommen men smälter inte ut, så ett torrt resultat kommer av vattenförlust, inte av förlorat fett.
 
-## Improvement potential
-
-1774
-
-Computed with `IMPROVEMENT_POTENTIAL_SYSTEM.md` after the work, category base **3350** (fish and
-poultry) with threshold 4:
-
-| Reductions | Instances | Deducted |
-|---|---|---|
-| The cut file itself | 1 | 128 |
-| Finished leaves | 0 | 0 |
-| Stub (the steam leaf, which is neither finished nor conforming) | 1 | 8 |
-| Recipes verified in this cut file (Greek, Spanish, American) + one culinary group (B) | 3 + 1 | 224 |
-| Recipes and group bonuses in the four new leaves (16 recipes; 8 group instances: two groups in the oven, grill and pan leaves, one each in the charcoal and steam leaves) | 16 + 8 | 768 |
-| Method-specific description and traditions, per leaf | 5 | 160 |
-| Preferred temperatures for the cut (58–60 °C pull, sourced) | 1 | 64 |
-| Safe temperatures (63 °C, sourced) | 1 | 32 |
-| Flesh-behaviour text across temperatures, per language (English, Swedish) | 2 | 192 |
-| **Total** | | **1576** |
-
-`3350 − 1576 = 1774`. **No leaf is claimed as finished:** all four new leaves are collection-complete
-but cannot open a consensus table, because not one of their sixteen sources states an internal
-temperature, and `RECIPE_ANALYSIS_TOR.md` forbids opening it on fewer than three numeric sources. The
-same reason keeps the 32-per-leaf behaviour and preferred-temperature rows unearned. The improvement potential is a
-diagnostic, not a target: it now names a cut whose recipes are collected and whose numbers are not.
+## Open gaps
 
 ### Improvement priorities
 
@@ -254,5 +229,3 @@ diagnostic, not a target: it now names a cut whose recipes are collected and who
    with, then fetched and read. No name for this cut in any Group A language is claimed here.
 4. **A preferred temperature for a dry method.** The 58–60 °C band comes from an American roasting
    page. Nothing in the pan, grill or charcoal corpora gives a figure, so those leaves rest on time.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

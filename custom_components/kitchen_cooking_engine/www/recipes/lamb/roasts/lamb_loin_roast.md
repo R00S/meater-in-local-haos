@@ -46,7 +46,6 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-improvement_potential: 2655
 cooking_methods_researched: 1 # Surveyed 2026-12-14: oven_roast only. A grilling tradition for the loin/saddle was seen in the wider record (Shepherdsong Farm) but that page was not fetched, so grill is not registered.
 quality_assessed: 2026-04-27
 rest_time_min: 10
@@ -73,14 +72,10 @@ Ytterfilé är den benfria kotlettraden — lammets motsvarighet till ryggbiffen
 
 - [`lamb_loin_roast-oven_roast.md`](lamb_loin_roast-oven_roast.md) — 4 verified sources: Group B × 3 (Great British Chefs / Paul Heathcote, Gourmet Traveller AU, D'Artagnan / French *persillade*), Group D × 1 (ICA.se). Groups A and C not covered — see coverage note in leaf.
 
-## Improvement potential
-
-**2655** under the current system (base 3455). The improvement potential counts: the cut-file row (128); one finished leaf (96); the leaf recipe rows and its group bonus (oven roast 4 × 32 + B,D = 192); cut temperatures (64); safe temperature (32); the behaviour rows in English and Swedish (2 × 96); and the one leaf certificate row (96).
+## Open gaps
 
 ### Improvement priorities
 
 1. Groups A and C remain structural gaps: loin is cut to chops in those traditions, as the leaf records.
 2. A New Zealand or Eastern European oven-roast loin would add a second D-type voice to the single Swedish record.
 3. No recipe in the cut file itself.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

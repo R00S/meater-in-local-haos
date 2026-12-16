@@ -32,7 +32,6 @@ doneness:
   max_c: 66
   max_f: 150
   usda_safe: true
-improvement_potential: 2198
 cooking_methods_researched: 1
 quality_assessed: 2026-04-29
 rest_time_min: 0
@@ -61,13 +60,7 @@ Havskräfta (*Nephrops norvegicus*) kallas också sjøkreps i Norge, jomfruhumme
 | Oven roast | [langoustine-oven_roast.md](./langoustine-oven_roast.md) | 4 sources, Group B — 200–225 °C, 3–15 min, white flesh |
 | Boil | [langoustine-boil.md](./langoustine-boil.md) | 4 sources, Group B — 40 s blanch to 5 min, pink shell |
 
-## Improvement potential
-
-**2198** — base for fish is 3350. The number falls as the file gains data, so a lower number means less is left
-to add. It is not a quality mark.
-
-What the file already holds: three method files at the gate, fourteen records, two labelled culinary-group
-instances, three method descriptions, two temperature discussions, cut temperatures and the safe temperature.
+## Open gaps
 
 What is still open, and what would raise the quality of this cut most:
 
@@ -80,5 +73,3 @@ What is still open, and what would raise the quality of this cut most:
 3. **Groups A and C are absent, and the geography explains it.** The species is not fished in those waters. The
    honest route is not a recipe hunt but a note in the file that the gap is permanent, so the next pass does not
    spend search time on it again.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*

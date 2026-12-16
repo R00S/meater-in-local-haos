@@ -54,12 +54,12 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-improvement_potential: 2591
 cooking_methods_researched: 1
 quality_assessed: 2026-04-27
 rest_time_min: 15
 rest_time_max: 30
 carryover_temp_c: 8
+culinary_groups: [] # cut file holds no recipes of its own; the leaf carries A/B/C/D
 -->
 # Roasting Joint — Cut Overview
 
@@ -71,7 +71,7 @@ carryover_temp_c: 8
 
 **Key cooking distinction**: Unlike stewing/braising cuts, roasting joints should not be cooked in liquid — the whole point is dry heat producing a Maillard-browned exterior with a juicy, pink interior. Braising changes the character of the cut entirely, softening it to a "pull apart" texture that is neither desired nor appropriate for a Sunday roast.
 
-**Temperature targets**: Consistently confirmed across culinary traditions — pull at 44–57 °C, serve at 50–63 °C. Lean joints (topside, silverside) should not exceed 57 °C final temperature; rib joints are more forgiving to 60 °C.
+**Temperature targets**: Pull figures cluster at 44–60 °C (the Creole recipe pulls at 55–60 °C); serve range 50–63 °C, whose 63 °C upper bound rests on the Creole final temperature inferred from carryover; the Japanese low-oven source gives no pull and aims for a 55–58 °C centre. Lean joints (topside, silverside): Nagi's doneness table runs up to 57 °C for medium well (not a sourced warning against exceeding it), while the Japanese low-oven lean-round source targets a 55–58 °C centre — the sources disagree and are not averaged; rib joints are more forgiving to 60 °C. A separate Indian chuck-roast source row (out-of-cut shoulder cut) gives a 60–63 °C internal cue and is not counted in the roasting-joint range. Verified joint size spans 0.6–2 kg in the leaf; the 3 kg upper end of the "typically 1–3 kg" claim is not yet evidenced. Rest range 15–30 min covers records 1, 3 and 5; the Danish recipe rests 10 min and Chef Simon states none.
 
 **Probe placement**: Enter from the end of the joint to the geometric centre of the lean section. Stay 2 cm clear of any bones (bone-in rib roast).
 
@@ -83,19 +83,10 @@ Ugnsstek är inget eget snitt i det svenska styckningsschemat, utan ett samlings
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| oven_roast | [roasting_joint-oven_roast.md](roasting_joint-oven_roast.md) | ✅ 4 recipes — Groups B, C, D; Group A gap noted |
+| oven_roast | [roasting_joint-oven_roast.md](roasting_joint-oven_roast.md) | ✅ 5 recipes + 1 out-of-cut source row — Groups A, B, C, D |
 
-## Improvement potential
+## Open gaps
 
-2591
-
-How the number was reached is written in the branch timeline, `docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md`.
-
-### Notes
-
-- `cooking_methods_researched: 1` — oven_roast confirmed as the correct method; braising is not appropriate for roasting joints (no collagen to dissolve)
-- 4 source recipes with explicit figures across Groups B, C, D
-- **Group A, revisited 2026-12-13 and left open.** Japanese and Turkish pages do roast large beef pieces in a domestic oven — a Japanese 1.4 kg beef loin block at 220 °C then 180 °C (kyounoryouri.jp) and a Turkish 1 kg whole ribeye at 200 °C for 45 minutes (lezzet.com.tr) — but both are named cuts with their own files, `sirloin_roast` and `prime_rib`. "Roasting joint" is a British and Australian shopping term with no equivalent umbrella in either kitchen, so neither record belongs here. The gap is the word, not the cooking.
-- Still open: no record in the leaf roasts a joint smaller than 1.3 kg or larger than 1.8 kg, so the leaf's 1–3 kg claim rests on four sources only.
-
-*Improvement potential is recalculated each time a new method leaf is added or the cut profile is updated.*
+- Verified joint size spans 0.6–2 kg in the leaf; the 3 kg upper end of the "typically 1–3 kg" claim is not yet evidenced.
+- Rest range 15–30 min covers records 1, 3 and 5; the Danish recipe rests 10 min and Chef Simon states none.
+- The Indian chuck-roast source row is an out-of-cut shoulder cut and is not counted in the roasting-joint range.
