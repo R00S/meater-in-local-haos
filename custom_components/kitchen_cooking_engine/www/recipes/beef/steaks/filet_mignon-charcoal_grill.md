@@ -6,6 +6,7 @@ name: Filet Mignon / Tenderloin Steak × Charcoal Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, C, D]
 -->
 # Filet Mignon × Charcoal Grill — Recipe Temperature Research
 
@@ -143,6 +144,37 @@ Lägg medaljongen över direktvärme, vänd ofta och håll den borta från de he
 
 ---
 
+---
+
+### 6. Polędwica wołowa z grilla w sosie winnym (Grill360, Poland)
+**Source**: Łukasz Podleś, *Polędwica wołowa z grilla w sosie winnym*, https://grill360.pl/przepis/poledwica-wolowa-z-grilla-w-sosie-winnym (published 2024-07-09; recipe from *Wielka księga grillowania według Webera*, vol. II, pp. 134–136)
+**Serves**: 4 · **Prep**: overnight marinade · **Cook**: 15 min direct + 15–30 min indirect · **Rest**: 5–10 min
+
+**Ingredients**
+- 1.5 kg beef tenderloin (polędwica wołowa), preferably centre cut
+- 1 tbsp coarse sea salt
+- 1 tsp freshly ground black pepper
+- 1 tbsp juniper berries
+- 3 garlic cloves
+- 2 tbsp thyme leaves
+- 2 tbsp rosemary leaves
+- 2 tbsp mint leaves
+- 2 tbsp olive oil
+- For the sauce: 500 ml red wine, 250 ml beef stock, 6 tbsp cold butter, 1 large shallot, 3 thyme sprigs, 1 bay leaf, 1 tsp balsamic vinegar, 1 tsp brown sugar, ½ tsp coarse sea salt, ½ tsp black pepper
+
+**Method**
+1. Trim the tenderloin of silverskin. Crush juniper berries and garlic in a mortar, rub the paste over the meat, cover and refrigerate overnight.
+2. Heat a charcoal grill (Masterbuilt gravity charcoal grill is used) to 220 °C. Tie the tenderloin with kitchen string, tucking in the tail.
+3. Put the tied tenderloin on the hot grate over direct charcoal heat, cover, and cook about 15 minutes, turning 90 degrees 3–4 times.
+4. Meanwhile make the sauce: soften the shallot in 1 tbsp butter, add wine, stock, thyme and bay leaf, boil down to about 250 ml (20–25 min), add vinegar and sugar and reduce to about 120 ml.
+5. After 15 minutes insert the grill probe into the centre of the meat. Move the meat to the upper rack, lower the grill to 180 °C, close the lid.
+6. Cook until the centre reaches **54 °C (129 °F)** for medium, about 15–30 minutes depending on thickness.
+7. Remove and rest on a wooden board 5–10 minutes. Remove string, slice, add resting juices to the sauce and whisk in the remaining cold butter without boiling.
+
+**Pull / target**: **54 °C (129 °F)** for medium. Final serving temperature: **not stated separately**; rest 5–10 minutes.
+
+**Why it belongs here**: the first Group D record in this leaf, cooked on a charcoal grill with a two-zone direct-then-indirect method and a stated probe target.
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -152,13 +184,28 @@ Lägg medaljongen över direktvärme, vänd ofta och håll den borta från de he
 | Argentine (Mallmann) | *Jugoso* / medium-rare | 54–57 °C (129–135 °F) |
 | Japanese (Nobu) | Rare to medium-rare | 52–55 °C (126–131 °F) |
 | Middle Eastern / Israeli (Ottolenghi) | Medium-rare | 54–57 °C (129–135 °F) |
+| Poland (Grill360 / Weber) | Medium | 54 °C (129 °F) internal pull; final not stated separately |
 
-The observed range is **52–57 °C (126–135 °F)** — a narrow band with essentially complete consensus on medium-rare. The slight Japanese offset toward the lower end reflects a cultural preference for rare beef in premium cuts, but even Nobu's target is within the cooking_data.py medium-rare band. No tradition in this leaf targets well-done or medium-well for filet mignon on a charcoal grill. `recommended_doneness` is `medium_rare`.
+The observed range is **52–57 °C (126–135 °F)** — a narrow band with essentially complete consensus on medium-rare. The slight Japanese offset toward the lower end reflects a cultural preference for rare beef in premium cuts, but even Nobu's target is within the cooking_data.py medium-rare band. The Polish record is the only one that explicitly names medium; its 54 °C pull sits inside the same band. No tradition in this leaf targets well-done or medium-well for filet mignon on a charcoal grill. `recommended_doneness` is `medium_rare`.
 
 ## What makes this method special
 Charcoal grilling delivers two mechanisms that no other method combines: intense direct infrared radiation from glowing embers (which achieves faster Maillard browning than gas flames or pans) and hardwood smoke aromatic deposition. For filet mignon, the smoke dimension is particularly valuable because the cut's mild flavour absorbs the volatile aromatic compounds of the charcoal wood, adding depth that the lean muscle tissue cannot produce internally. The two-zone fire setup — direct heat for sear, indirect for gentle finish — is essential for a thick filet mignon to prevent the exterior from carbonising before the interior reaches medium-rare. The radiant heat from charcoal also produces a more evenly distributed crust than gas grill flame ports, which can leave ungrilled gaps between the bars.
 
 ## Summary
-Filet mignon on a charcoal grill achieves the most flavourful expression of this lean, mild cut by adding smoky aromatic complexity from the charcoal wood to the Maillard crust. Every tradition in this leaf — American, Argentine, Japanese, and Middle Eastern — targets medium-rare at 52–57 °C, reflecting the universal understanding that the tenderloin's leanness cannot survive higher temperatures without flavour loss. The two-zone charcoal setup is essential technique for thick filet mignon to avoid charring the exterior while the centre catches up.
+Filet mignon on a charcoal grill achieves the most flavourful expression of this lean, mild cut by adding smoky aromatic complexity from the charcoal wood to the Maillard crust. Every tradition in this leaf — American, Argentine, Japanese, Middle Eastern and Polish — sits within 52–57 °C, reflecting the universal understanding that the tenderloin's leanness cannot survive higher temperatures without flavour loss. The two-zone charcoal setup is essential technique for thick filet mignon to avoid charring the exterior while the centre catches up.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (USA Texas, USA, Argentine, Japanese, Middle Eastern). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Polish (`polędwica wołowa na grillu węglowym przepis`) and Swedish (`oxfilé kolgrill recept`). Accepted the Grill360/Weber Polish charcoal-grill record (Group D). Rejected/not used: gas-grill tenderloin pages and Swedish charcoal-grilling pages without full quantities and numbered steps.
+- **Limits:** Group D is added with record 6; groups A, B and C remain; record 6 is from a Polish translation of a Weber grilling book and uses a charcoal gravity grill.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `filet_mignon` |
+| Method slug | `charcoal_grill` |
+
+> ⚠️ **PARTIAL RESEARCH — Groups and numeric counts are recorded in the cut file.**

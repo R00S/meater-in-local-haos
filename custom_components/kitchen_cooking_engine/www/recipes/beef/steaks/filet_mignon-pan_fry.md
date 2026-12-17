@@ -6,6 +6,7 @@ name: Filet Mignon / Tenderloin Steak × Pan Fry
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, C, D]
 -->
 # Filet Mignon × Pan Fry — Recipe Temperature Research
 
@@ -179,6 +180,33 @@ Till skillnad från pan searing används här mer fett och något lägre värme,
 
 ---
 
+---
+
+### 8. Tavada Bonfile (Mutfak Sırları, Turkey)
+**Source**: Mutfak Sırları, *Tavada Bonfile*, https://mutfaksirlari.com/tavada-bonfile.html (published 2016-03-04; updated 2024-08-04)
+**Serves**: 1 · **Prep**: 10 min · **Cook**: about 5–6 min · **Rest**: none stated
+
+**Ingredients**
+- 1 bonfile per person, about 140 g, 1–1.5 cm thick
+- 1–2 garlic cloves
+- 1 tbsp butter
+- 2–3 sprigs fresh thyme
+- 1 cup olive oil for frying
+
+**Method**
+1. Season both sides of the 1 cm thick bonfile with salt and black pepper.
+2. Heat 1 cup olive oil in a pan until it smokes.
+3. Put in the bonfile and cook 4 minutes in total, turning it.
+4. Take the browned bonfile onto a plate or board.
+5. Pour the olive oil out and put the bonfile back into the hot pan.
+6. Off the heat, add the butter, fresh thyme and garlic (to keep the butter from burning immediately).
+7. Return the pan to the heat and turn the meat on both sides in the butter for 1–2 minutes.
+8. Take onto a cutting board and slice to serve.
+
+**Pull / target**: **not stated by source** — doneness is judged by cooking time and preference. Final serving temperature: **not stated**.
+
+**Why it belongs here**: the first Group C record in this leaf; a Turkish shallow-pan butter-basted bonfile with full quantities and numbered steps but no probe figure.
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -190,13 +218,28 @@ Till skillnad från pan searing används här mer fett och något lägre värme,
 | Australian (Nagi Maehashi) | Medium-rare | 54–57 °C (129–135 °F) |
 | Sweden — ICA | Medium | 58 °C (136 °F) |
 | Sweden — Svenskt Kött | Medium | 56–58 °C (133–136 °F) |
+| Turkey (Mutfak Sırları) | Time only | Not stated by source (4 min plus 1–2 min butter baste) |
 
-The observed range is **51–58 °C (124–136 °F)**, with the French and British sources favouring the rare-to-medium-rare end (51–55 °C) and the American and Australian sources at the medium-rare target (54–57 °C). All traditions are within the cooking_data.py `medium_rare` band. The slight divergence reflects pan-frying tradition: French bistro pan frying runs somewhat rarer than American home cooking. `recommended_doneness` is `medium_rare`.
+The observed numeric range is **51–58 °C (124–136 °F)**, with the French and British sources favouring the rare-to-medium-rare end (51–55 °C) and the American and Australian sources at the medium-rare target (54–57 °C). All traditions are within the cooking_data.py `medium_rare` band. The slight divergence reflects pan-frying tradition: French bistro pan frying runs somewhat rarer than American home cooking. The Turkish record states time only and no internal temperature. `recommended_doneness` is `medium_rare`.
 
 ## What makes this method special
 Pan frying in clarified butter or oil produces full-surface conduction on both flat faces — the broadest possible Maillard crust for a medallion shape. Butter basting (adding whole butter during the cook and tilting the pan to pour it over the steak repeatedly) adds a flavour layer of dairy proteins and milk sugars browning at the pan surface that no other method replicates. For filet mignon, this butter layer is critical to flavour because the lean meat has no fat of its own to caramelise. The pan-fry method is also the most controllable for small, round medallions: the cook can monitor the probe, baste, and adjust heat as a single integrated action with complete visibility into the cooking process.
 
 ## Summary
-Pan-fried filet mignon with butter basting is the classic French bistro preparation of the cut — it delivers a full-contact Maillard crust and the dairy-sweet flavour of browned butter on a cut that would otherwise taste mild without significant added fat. All seven traditions from France, America, Britain, Japan, Australia and Sweden target rare to medium in the 51–58 °C range, with French and British sources favouring the rarer end. The butter basting step is not optional for full flavour — it compensates for the absence of intramuscular fat in the psoas major.
+Pan-fried filet mignon with butter basting is the classic French bistro preparation of the cut — it delivers a full-contact Maillard crust and the dairy-sweet flavour of browned butter on a cut that would otherwise taste mild without significant added fat. The seven numeric traditions from France, America, Britain, Japan, Australia and Sweden target rare to medium in the 51–58 °C range; a Turkish Group C record adds an eighth record judged by time only. The butter basting step is not optional for full flavour — it compensates for the absence of intramuscular fat in the psoas major.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Seven source recipes from three culinary groups (A: Japanese-American; B: French bistro, USA, British, Australian; D: Swedish — ICA and Svenskt Kött). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Turkish (`bonfile tavada tarifi`, `tavada bonfile`) for Group C. Accepted Mutfak Sırları tavada bonfile (Group C). Rejected/not used: Yemek.com bonfile uses a grill pan and belongs to pan_sear; Turkish pages without quantities or numbered steps.
+- **Limits:** Record 8 uses a deep shallow-fry in 1 cup olive oil followed by a butter baste, which sits at the edge of pan frying; it states no internal temperature. Earlier records rest on book citations and two fetched Swedish pages.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `filet_mignon` |
+| Method slug | `pan_fry` |
+
+> ⚠️ **PARTIAL RESEARCH — Groups and numeric counts are recorded in the cut file.**

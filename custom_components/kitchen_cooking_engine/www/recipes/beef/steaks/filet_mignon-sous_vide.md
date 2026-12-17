@@ -9,6 +9,7 @@ cut_type: Steaks
 rest_time_min: 0
 rest_time_max: 3
 carryover_temp_c: 1
+culinary_groups: [A, B, D]
 -->
 # Filet Mignon × Sous Vide — Recipe Temperature Research
 
@@ -137,6 +138,33 @@ Eftersom inget vatten avdunstar blir ytan blek, och en snabb bryning i het panna
 
 ---
 
+---
+
+### 6. Oxfile Sous Vide (Gustav Hassert, SwedEats, Sweden)
+**Source**: Gustav Hassert, SwedEats, *Oxfile Sous Vide Recept*, https://swedeats.se/oxfile-sous-vide-recept (published 2023-05-18)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 2–3 h sous vide + quick sear · **Rest**: a few min
+
+**Ingredients**
+- 4 oxfilé pieces, 200 g each
+- 2 tbsp olive oil
+- 2 sprigs fresh rosemary
+- 2 sprigs fresh thyme
+- 4 garlic cloves, crushed
+- salt and freshly ground black pepper to taste
+
+**Method**
+1. Heat the sous vide water bath to 54 °C for medium-rare or 60 °C for medium.
+2. Season the oxfilé with salt and pepper on both sides. Place each piece in a vacuum bag with a little olive oil, one sprig of rosemary, one of thyme and one crushed garlic clove.
+3. Seal the bags with a vacuum sealer.
+4. Lower the bags into the water bath and cook 2–3 hours.
+5. When the time is up, remove the bags and let the meat rest a few minutes.
+6. Heat a frying pan with a little olive oil on high heat. Take the meat out of the bags and sear quickly on each side for a good crust.
+7. Serve with your favourite sides.
+
+**Cook target**: **54 °C (129 °F) for medium-rare or 60 °C (140 °F) for medium** bath temperature; final serving temperature: **not stated separately**. Probe placement exception: the thermometer is not used inside the sealed bag; bath temperature is the cook target.
+
+**Why it belongs here**: the first Group D record in this leaf; a Swedish sous vide recipe that gives both medium-rare and medium bath temperatures and a 2–3 hour time window.
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -146,13 +174,28 @@ Eftersom inget vatten avdunstar blir ytan blek, och en snabb bryning i het panna
 | British modern (Blumenthal) | Medium-rare (precise) | 55–57 °C (131–135 °F) |
 | Korean (Maangchi) | Medium | 57–59 °C (135–138 °F) |
 | Japanese-Australian (Tetsuya) | Rare to medium-rare (Wagyu) | 52–54 °C (126–129 °F) |
+| Sweden (SwedEats) | Medium-rare or medium | 54 °C or 60 °C bath temperature; final not stated separately |
 
-The observed range is **52–60 °C (126–140 °F)**. The sous vide method makes the temperature targets highly explicit because the bath temperature directly sets the final result. The range represents the widest doneness spread in the filet mignon method series: the Japanese-Australian Wagyu at 52 °C, the American medium-rare at 54 °C, the British precise medium-rare at 55–57 °C, and Keller's deliberately medium at 58–60 °C. All are defensible culinary choices, not errors. `recommended_doneness` is `medium_rare` as the broadest consensus.
+The observed range is **52–60 °C (126–140 °F)**. The sous vide method makes the temperature targets highly explicit because the bath temperature directly sets the final result. The range represents the widest doneness spread in the filet mignon method series: the Japanese-Australian Wagyu at 52 °C, the American medium-rare at 54 °C, the British precise medium-rare at 55–57 °C, and Keller's deliberately medium at 58–60 °C. The Swedish record adds bath temperatures of 54 °C and 60 °C that sit inside this existing span. All are defensible culinary choices, not errors. `recommended_doneness` is `medium_rare` as the broadest consensus.
 
 ## What makes this method special
 Sous vide is uniquely suited to filet mignon because it eliminates the central challenge of cooking a dense, uniform, lean cylinder: the temperature gradient. In any conventional cooking method, the outer layer of a filet mignon reaches the target temperature before the centre — the sous vide bath equalises the temperature across the entire cross-section simultaneously, producing a perfectly uniform colour from surface to centre that is impossible to replicate by pan, grill, or oven. The trade-off is the absence of texture variety: sous vide filet mignon has no natural gradient between a crisp exterior and a softer interior — the sear must be aggressively brief and intense to create that contrast artificially. The sealing environment also retains 100% of the juices that would otherwise be lost during cooking, making a sous vide filet mignon noticeably juicier than the same cut cooked by any other method.
 
 ## Summary
-Sous vide is the only cooking method for filet mignon that guarantees a perfectly uniform edge-to-centre doneness — the bath temperature sets the final result, eliminating the temperature gradient that is an inevitable feature of every other method. The five traditions in this leaf span 52–60 °C, reflecting that sous vide makes temperature choices explicit rather than implicit, and chefs from Keller (58 °C) to Tetsuya (52 °C) deliberately choose different bath temperatures for different results. The finishing sear is mandatory to create the Maillard crust the sealed bag cannot produce.
+Sous vide is the only cooking method for filet mignon that guarantees a perfectly uniform edge-to-centre doneness — the bath temperature sets the final result, eliminating the temperature gradient that is an inevitable feature of every other method. The six traditions in this leaf span 52–60 °C, reflecting that sous vide makes temperature choices explicit rather than implicit, and chefs from Keller (58 °C) to Tetsuya (52 °C) deliberately choose different bath temperatures. The Swedish SwedEats record adds Group D with 54 °C and 60 °C baths; Group C remains open. The finishing sear is mandatory to create the Maillard crust the sealed bag cannot produce.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (USA, French-American, British modern, Korean, Japanese-Australian). Sous vide probe placement exception explicitly noted per TOR requirements — probe cannot be used during sealed-bag cook; bath temperature is the cook target with optional post-sear verification. Each recipe has full ingredients with quantities, numbered method steps, bolded cook target/pull-point, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics. Data applied bullet list is actionable. Summary ≤4 sentences.
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Swedish (`oxfilé sous vide recept`) and Turkish (`bonfile sous vide tarifi`). Accepted SwedEats Swedish sous vide oxfilé (Group D). Rejected/not used: Swedish TV-programme recipes without reproducible temperatures and no qualifying Turkish sous vide filet recipe found.
+- **Limits:** Group C remains open; the Swedish record gives bath temperatures but no separate final serving figure; earlier records rest on book citations.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `filet_mignon` |
+| Method slug | `sous_vide` |
+
+> ⚠️ **PARTIAL RESEARCH — Groups and numeric counts are recorded in the cut file.**
