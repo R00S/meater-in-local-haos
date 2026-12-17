@@ -702,12 +702,20 @@ class KitchenCookingPanel extends LitElement {
 
     // Temperature conversion: "400°F" or "400 °F" → localized
     if (sys.temp_unit !== 'F') {
-      // Convert °F to °C when user wants metric
-      result = result.replace(/(\d+)\s*°\s*F\b/g, (match, fStr) => {
-        const f = parseInt(fStr);
-        const c = Math.round((f - 32) * 5 / 9);
-        return `${c}°C`;
-      });
+      const cVal = (fStr) => Math.round((parseFloat(fStr) - 32) * 5 / 9);
+      const toC = (fStr) => `${cVal(fStr)}°C`;
+      // Drop a Fahrenheit value or range in parentheses when a Celsius
+      // value already precedes it: "63–65 °C (145–149 °F)" → "63–65 °C".
+      result = result.replace(
+        /(°\s*C(?:\*\*)?)\s*\(\s*\d+(?:\.\d+)?(?:\s*[–—-]\s*\d+(?:\.\d+)?)?\s*°\s*F\s*\)/g,
+        '$1'
+      );
+      // Convert remaining °F values and ranges to °C when user wants metric.
+      // A range converts both ends: "145–149 °F" → "63–65°C".
+      result = result.replace(
+        /(\d+(?:\.\d+)?)(?:\s*[–—-]\s*(\d+(?:\.\d+)?))?\s*°\s*F\b/g,
+        (match, f1, f2) => (f2 !== undefined ? `${cVal(f1)}–${cVal(f2)}°C` : toC(f1))
+      );
       // Remove redundant "(200°C)" after we already converted
       result = result.replace(/\s*\(\d+°C\)/g, '');
     }
