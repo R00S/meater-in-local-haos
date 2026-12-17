@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.11.1.3 · Home Assistant 2024.1.0+
+> **Version:** 0.11.1.4 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -809,6 +809,7 @@ mutton shoulder 1815, lamb loin roast 2655.
 0.11.1.1 registers appliance_power_off and appliance_start, so the services advertised in services.yaml can be called from automations and the panel. It also adds a regression test that checks every advertised service is registered.
 0.11.1.2 researches four beef cuts chosen by oldest-updated order: beef shank, brisket, chuck roast and short ribs. Each cut and its leaves were improved with the fixed Planner, Researcher and Reviewer protocol, Reviewer sign-off and zero Swedish-profile errors. Short ribs gained a new grill leaf (43 records across 8 methods); chuck roast gained a smoker leaf and Group D sources; brisket and beef shank gained new records and groups. `cooking_methods_researched` remains 0 where method sweeps are still open.
 0.11.1.3 runs a second IMPROVE_CUT_FILES pass on beef shank, brisket and chuck roast with fresh Planner, Researcher and Reviewer agents in relay mode and Reviewer sign-off. Beef shank gained a steam leaf and new records; brisket gained new records and corrected citations; chuck roast gained records across all four leaves, aligned cut_type and profile ranges, and recorded appliance, contradiction and waiver notes. `cooking_methods_researched` remains 0 where method sweeps are still open.
+0.11.1.4 runs a third IMPROVE_CUT_FILES pass on beef_burger and ground_beef with fresh Planner, Researcher and Reviewer agents in relay mode and Reviewer sign-off. Beef burger gained a rewritten air-fryer record and a new air-fryer record, Group C and D charcoal-grill and pan-fry records, an aligned grill leaf and updated counts (22 records). Ground beef gained oven_bake, air_fryer and smoker leaves (32 records across six methods), Group D grill records, all analysis sections, and a structured cut file; non-recipe source rows were removed on review. `cooking_methods_researched` remains 0 where method sweeps are still open; no User Guide heading used by a GUI help anchor changed.
 
 
 #### Example
