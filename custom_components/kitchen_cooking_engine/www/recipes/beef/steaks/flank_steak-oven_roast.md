@@ -6,6 +6,7 @@ name: Flank Steak × Oven Roast
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, C, D]
 -->
 # Flank Steak × Oven Roast — Recipe Temperature Research
 
@@ -146,6 +147,26 @@ Metoden är skonsammare än glöden, så eftervärmningen är måttlig och steke
 
 ---
 
+---
+
+### 6. Saftig flankstek (Katarina Ekeström / Land, Sweden)
+**Source**: Katarina Ekeström, Land / Landredaktionen, *Saftig flankstek*, https://www.land.se/recept/a/flankstek (fetched 2026-12-17; published 2023-05-12)
+**Culinary group**: D — Swedish (Land)
+**Serves**: 6 · **Prep**: brine cooled to room temperature · **Cook**: oven at 90 °C to 57 °C internal · **Rest**: at least 10 min before carving after cooking; the 1–2 h cooled-brine bath is separate
+
+**Ingredients**
+- 800 g flank steak
+- For the brine: 1 l water, 0.75 dl salt, 1 tbsp sugar, 2 garlic cloves sliced, fresh thyme, fresh rosemary, 8 black peppercorns coarsely crushed
+
+**Method**
+1. Bring the brine ingredients to a quick boil; leave to cool.
+2. Set the oven to 90 °C. Salt the flank steak lightly and brown it in a pan.
+3. Insert a meat thermometer with the tip in the centre of the meat. Put in the oven and take out when the internal temperature reaches 57 °C.
+4. Put the warm meat into the cooled brine. Refrigerate if serving later; leave 1–2 h (if waiting longer, store without brine to avoid over-salting).
+5. Rest the meat at least 10 minutes before carving (the page's tip: *Låt alltid flanksteken vila minst 10 minuter innan den skärs upp efter tillagning*). Slice very thinly across the fibres and serve with accompaniments of choice.
+
+**Pull / target**: **57 °C (135 °F)** internal (the source calls 56–57 °C *saftigt medium*, pink but not raw). Final serving temperature: **not stated separately**; the 1–2 h brine bath follows the oven. **What the source adds**: the first Group D oven-roast record; a Swedish low-oven method at 90 °C to 57 °C in a salt brine.
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -155,13 +176,19 @@ Metoden är skonsammare än glöden, så eftervärmningen är måttlig och steke
 | Middle Eastern (Ottolenghi) | Medium-rare | 56–59 °C (133–138 °F) |
 | French (Julia Child) | *Rosé* / medium-rare | 53–56 °C (127–133 °F) |
 | Korean (Maangchi) | Medium | 59–62 °C (138–144 °F) |
+| Sweden (Land) | *Saftigt medium* | 57 °C internal; final not stated separately |
 
-The observed range is **53–62 °C (127–144 °F)**. The dominant consensus is medium-rare at 53–59 °C across the American, French, and Middle Eastern traditions. The Korean outlier at 59–62 °C reflects a preference for medium when the marinade's caramelised flavour is involved. All sources agree flank steak must be sliced against the grain regardless of doneness. `recommended_doneness` is `medium_rare`.
+The observed range is **53–62 °C (127–144 °F)** across the six numeric records. The dominant consensus is medium-rare at 53–59 °C across the American, French, and Middle Eastern traditions; the Korean outlier at 59–62 °C and the Swedish 57 °C record sit inside the band. All sources agree flank steak must be sliced against the grain regardless of doneness. `recommended_doneness` is `medium_rare`.
 
 ## What makes this method special
 Oven roasting a flank steak (the "London Broil" method) achieves a moderate, even browning across both wide faces of the steak in an enclosed environment that retains moisture better than an open grill. The high-temperature oven (220–260 °C) approximates the browning speed of a grill without the open-air moisture loss, producing a steak that is browned on both faces but notably more moist than the same cut cooked on an outdoor grill. The stovetop pre-sear is essential to achieve Maillard browning before the oven's convective heat can complete the cook — without the sear, an oven alone produces a grey, steamed exterior. For marinated flank steaks, the oven's enclosed environment allows the marinade aromatics to develop more completely during the final stage.
 
 ## Summary
-Oven-roasted flank steak (London Broil) is the indoor equivalent of the charcoal-grilled method, achieving similar browning and doneness through high-oven convective heat and an initial sear. The American and French traditions firmly target medium-rare at 53–59 °C, while the Korean tradition prefers medium at 59–62 °C. As with all flank steak preparations, slicing against the grain is the defining technique that transforms a tough, coarse muscle into an edible, enjoyable cut.
+Oven-roasted flank steak (London Broil) achieves similar browning and doneness through high-oven convective heat and an initial sear. The American and French traditions target medium-rare at 53–59 °C, while the Korean tradition prefers medium at 59–62 °C; the fetched Swedish record adds a 90 °C oven pull at 57 °C (Group D). As with all flank steak preparations, slicing against the grain is the defining technique that transforms a tough, coarse muscle into an edible, enjoyable cut. The 2026-12-17 pass added record 6 and kept the five earlier records as written.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (USA/ATK, USA/Brown, Middle Eastern, French, Korean). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Swedish (`flankstek ugn recept`) and English (`London broil flank steak`). Accepted Katarina Ekeström / Land Swedish saftig flankstek (Group D, 57 °C). Rejected/not used: Living Lekker bavet (broiler method, method boundary), Japanese blog oven pages without quantities or numbered steps, and other pages without full ingredients or a stated internal temperature.
+- **Limits:** the Swedish record uses a 90 °C oven followed by a 1–2 h salt-brine bath, not a conventional dry roast, and gives no separate final serving temperature; records 1–5 remain cookbook reconstructions accepted as written. No numeric Group A or C record was added in this pass.
+
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Six records: records 1–5 are cookbook reconstructions accepted as written and not re-fetched on 2026-12-17; record 6 is a fetched Swedish page (Group D). Earlier check dated 2026-03-04T21:06:31Z.

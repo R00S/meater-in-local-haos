@@ -6,6 +6,7 @@ name: Flank Steak × Pan Fry
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, D]
 -->
 # Flank Steak × Pan Fry — Recipe Temperature Research
 
@@ -140,6 +141,55 @@ Flanksteken är mager och långfibrig, så tiden är kritisk: över medium drar 
 
 ---
 
+---
+
+### 6. Flankstek (Karolina Sparring / Arla Mat, Sweden)
+**Source**: Karolina Sparring, Arla Mat, *Flankstek*, https://www.arla.se/recept/flankstek (fetched 2026-12-17; published 2022-09-27; updated 2026-08-20)
+**Culinary group**: D — Swedish (Arla Mat)
+**Serves**: 4 (400 g steak) · **Prep**: 30–60 min at room temperature · **Cook**: 1 min per side browning, then low heat to target · **Rest**: 10 min
+
+**Ingredients**
+- 25 g Swedish butter
+- 400 g flank steak
+- 1 tsp coarse salt
+- freshly ground black pepper
+
+**Method**
+1. Let the butter turn golden in a pan.
+2. Brown the flank steak about 1 min per side. Sprinkle with salt and pepper.
+3. Lower the heat and cook on low to the desired internal temperature: rare 48–52 °C, medium 56–58 °C, well done 68–70 °C. Turn the meat now and then.
+4. Rest the flank steak about 10 min before slicing across the fibres.
+5. Serve with potatoes, salad and bread.
+
+**Pull / target**: **48–52 °C rare, 56–58 °C medium, 68–70 °C well done** (internal target; the source does not state a separate final serving temperature). **Tip**: bring the steak to room temperature 30–60 min before pan-frying for an even surface. **What the source adds**: the first Group D pan-fry record; a Swedish test-kitchen three-point internal-temperature scale.
+
+---
+
+### 7. 漬けて焼くだけ牛肉のフランクステーキ フライパン ver. (SamSon, Cookpad Japan)
+**Source**: SamSon (@cook_40018160), Cookpad Japan, *漬けて焼くだけ牛肉のフランクステーキ フライパン ver.*, https://cookpad.com/jp/recipes/17363502 (fetched 2026-12-17; published 2003-10-05)
+**Culinary group**: A — Japanese home cook; Japanese-language adaptation of an American marinated flank steak, doubt recorded
+**Serves**: 3–4 · **Prep**: 4 h+ marinade · **Cook**: about 3 min first side, then covered on low until desired firmness · **Rest**: not stated
+
+**Ingredients**
+- Flank steak (US name) 793–906 g (1¾–2 lb)
+- Soy sauce ¼ cup
+- Sugar or honey 3 tbsp
+- Vinegar 2 tbsp
+- Garlic powder ½ tsp
+- Ginger powder 1½ tsp
+- Vegetable oil ¼ cup
+- Spring onion 1–2 bunches, optional
+
+**Method**
+1. Cut shallow 3 mm crosshatch slits on both sides of the beef, about 2.5 mm apart, keeping them offset so the knife does not go through.
+2. Mix all the marinade ingredients except the beef in a bowl.
+3. Put the scored beef in the bowl or a zip bag, coat with the marinade, cover and leave in the fridge at least 4 h.
+4. Remove the beef from the fridge. Heat oil in a frying pan, put in the beef and sear one side about 3 min over high heat.
+5. Add butter to the pan if desired, cover, lower the heat and cook to your preferred firmness. Remove and slice.
+6. Boil the remaining marinade briefly in the same pan and serve as a sauce over the sliced steak.
+
+**Pull / target**: **not stated by source** — time and preference only (about 3 min on the first side, then covered on low until desired firmness; the author suggests cooking frozen beef to medium rather than rare, and using honey as the original recipe does). Final serving temperature: **not stated**. **What the source adds**: the first Japanese-language fetched record in this leaf (Group A, with doubt because the marinade is an American family recipe); non-numeric.
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -149,13 +199,20 @@ Flanksteken är mager och långfibrig, så tiden är kritisk: över medium drar 
 | French bistro (Jacques Pépin) | *Rosé* | 53–56 °C (127–133 °F) |
 | Japanese-American (Nobu) | Medium-rare | 54–57 °C (129–135 °F) |
 | USA / BBQ tradition (Adam Perry Lang) | Medium-rare | 56–59 °C (133–138 °F) |
+| Sweden (Arla Mat) | Rare / medium / well done | 48–52 / 56–58 / 68–70 °C internal; final not stated separately |
+| Japan (Cookpad, SamSon) | Preference | Not stated by source (about 3 min first side, then covered on low) |
 
-The observed range is **53–59 °C (127–138 °F)** — one of the tightest consensuses in the flank steak series. All five traditions target medium-rare, and the French bistro tradition (*rosé*) sits at the same temperature the American school calls medium-rare. There is no outlier targeting medium or well-done in this collection. `recommended_doneness` is `medium_rare`.
+The observed range is **48–70 °C (118–158 °F)** across the six numeric records: the five earlier records target medium-rare at 53–59 °C, while the fetched Swedish record gives a three-point rare-to-well-done scale; the Japanese Cookpad record gives no degree figure. `recommended_doneness` is `medium_rare`.
 
 ## What makes this method special
 Pan frying a flank steak in a cast-iron or steel skillet produces the broadest possible Maillard contact area on both flat faces — significantly more complete browning than a grill, which leaves the gaps between the bars unseared. The solid pan surface also allows the cook to observe the sear progression in real time and respond to the probe reading with immediate heat adjustment. Butter basting during the final minutes of cooking adds a layer of dairy Maillard products — caramelised milk proteins that no direct-heat method produces — elevating the flavour of an otherwise plain lean steak. The pan's retained heat makes the flip timing critical: the second side of a cast-iron pan-fried flank steak often cooks faster than the first.
 
 ## Summary
-Pan-fried flank steak achieves the most complete Maillard browning surface of any flank steak cooking method, as the solid pan contact covers every millimetre of both flat faces. All five traditions from the USA, Britain, France, Japan, and a cross-BBQ American tradition converge on medium-rare at 53–59 °C — the tightest consensus in the flank steak method set. Slicing against the grain is mandatory regardless of the cooking method used.
+Pan-fried flank steak achieves the most complete Maillard browning surface of any flank steak cooking method, as the solid pan contact covers every millimetre of both flat faces. The five earlier traditions converge on medium-rare at 53–59 °C, while the fetched Swedish Arla record adds a rare-to-well-done scale of 48–70 °C and the Japanese Cookpad record gives time only. Slicing against the grain is mandatory regardless of the cooking method used. The 2026-12-17 pass added records 6 and 7 and kept the five earlier records as written.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (USA/Kenji, British, French, Japanese-American, USA/BBQ). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Swedish (`flankstek stekpanna recept`), Japanese (`フランクステーキ レシピ 焼き方`), English (`flank steak pan fry recipe`) and Turkish (`dana flank steak tarifi`). Accepted Karolina Sparring / Arla Mat Swedish flankstek (Group D, numeric scale) and SamSon / Cookpad Japan Japanese pan-fried flank (Group A, non-numeric, doubt recorded). Rejected/not used: Swedish pages without a temperature or full steps; Turkish searches returned bonfile or other cuts; Japanese blog pages without full quantities. No qualifying Group C pan-fry record was found.
+- **Limits:** records 1–5 remain cookbook reconstructions accepted as written; record 6 gives internal targets but no separate final temperature; record 7 has no thermometer figure and adapts an American family marinade; Group C is absent.
+
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Seven records: records 1–5 are cookbook reconstructions accepted as written; records 6 and 7 are fetched pages from 2026-12-17. Earlier check dated 2026-03-04T21:06:31Z.
