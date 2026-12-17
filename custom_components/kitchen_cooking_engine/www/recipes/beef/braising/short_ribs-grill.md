@@ -218,7 +218,7 @@ Grilling gives short ribs two different results depending on the cut's thickness
 ### Method boundary and open gaps
 
 - **Boundary with `smoker`:** this leaf collects recipes written for a grill, including direct high-heat flanken/LA-cut and covered indirect or pellet-grill cooks. Dedicated smoker recipes stay in `short_ribs-smoker.md`. The Danish record uses a wood-pellet grill and is included because the source titles and categorises it as a grill recipe; its 92–93 °C endpoint matches the smoker leaf's plate-rib band.
-- **`pan_fry`:** not opened as a separate leaf here. The cut's gap note cites one Korean Bapsang lead for pan-fried LA-cut ribs; a separate method needs 4–6 sourced recipes, so `pan_fry` remains a gap rather than an empty leaf.
+- **`pan_fry`:** opened as a separate leaf on 2026-12-17 ([short_ribs-pan_fry.md](./short_ribs-pan_fry.md), four records, Groups A and B, no numeric source); the Korean Bapsang pan-fry section is its record 1, so pan-frying stays out of this grill leaf.
 - **No Group A numeric record:** Maangchi is non-numeric, and no Korean or Japanese grilled short-rib page with an internal temperature was found in this pass. Group A is represented by a complete non-numeric record, not by an inferred figure.
 - **No separate probe position in Maangchi or SA Garden and Home:** both sources judge by colour or time; the MEATER probe placement in those records is marked as a KCE check, and both temperature lines say `not stated by source`.
 
@@ -233,4 +233,4 @@ Grilling gives short ribs two different results depending on the cut's thickness
 | File | `short_ribs-grill.md` |
 | Full path | `www/recipes/beef/braising/short_ribs-grill.md` |
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-16T23:55:00Z. All mandatory sections present in order; five records across Culinary Groups A, B, C and D (Korean, American, Mexican, South African, Danish); full ingredients with quantities, numbered method steps, probe instructions and bolded pull/serving lines; three numeric sources (America's Test Kitchen, Food and Deals by Laura, Madformadelskere.dk) with consensus computed over those three only; two non-numeric comparators with source cues; search log, contradictions, method boundary and pan_fry gap recorded.
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-16T23:55:00Z. All mandatory sections present in order; five records across Culinary Groups A, B, C and D (Korean, American, Mexican, South African, Danish); full ingredients with quantities, numbered method steps, probe instructions and bolded pull/serving lines; three numeric sources (America's Test Kitchen, Food and Deals by Laura, Madformadelskere.dk) with consensus computed over those three only; two non-numeric comparators with source cues; search log, contradictions, method boundary and pan_fry pointer recorded.
