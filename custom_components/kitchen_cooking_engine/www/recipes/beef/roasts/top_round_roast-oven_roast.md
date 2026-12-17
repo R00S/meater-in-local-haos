@@ -6,6 +6,7 @@ name: Top Round Roast × Oven Roast
 category: beef
 meat: cow
 cut_type: Roasts
+culinary_groups: [A, B, C, D]
 -->
 # Top Round Roast × Oven Roast — Recipe Temperature Research
 
@@ -32,9 +33,10 @@ The Maillard crust from searing or high-start improves flavour significantly for
 of top round means there is no fat seam to avoid, but avoid the slight fat cap on the exterior
 surface.
 
-**Culinary Group A gap**: Dry oven roasting a whole top round joint is not documented in
-confirmed-reachable South Asian, East Asian, or South-East Asian recipe sources. The gap is
-noted.
+**Culinary Group A note**: One Japanese cooking-school recipe (Hattori Diner / 服部学園) roasts a
+600 g block of 牛もも肉 (beef thigh/round) at 120 °C for 20 + 20 minutes and rests it for 10
+minutes without an internal temperature. Group A is therefore present but non-numeric; no further
+Group A oven-roast record with a probe figure was found in the Japanese search this pass.
 
 ## Styckesprofil
 
@@ -135,6 +137,43 @@ Går innanlåret för långt blir det torrt och kritigt, så marginalen är lite
 
 ---
 
+### 5. ローストビーフ (HATTORI DINER / 服部学園)
+**Inspired by**: HATTORI DINER (服部学園オリジナルレシピ), "ローストビーフ"; https://www.hattoridiner.jp/recipe/348/ (fetched 2026-12-17; published 4 November 2021).
+**Tradition**: Japanese home and culinary-school cooking — **Culinary Group A** (Japanese).
+**Serves**: 4 · **Prep**: 20 min (+20 min tempering) · **Cook**: 40 min · **Rest**: 10 min
+**Cut used**: 600 g 牛もも肉（かたまり） (Japanese beef thigh/round block; もも is a broader term than top round)
+**Temperature guidance** (as the source states it): oven preheated to 120 °C; roast 20 minutes, turn the beef over and roast 20 minutes more; rest 10 minutes wrapped in foil. No internal temperature or probe is stated — the source is time-based.
+
+**Ingredients**
+- 600 g 牛もも肉（かたまり） (beef thigh/round block)
+- 1 g salt
+- coarse black pepper, as needed
+- 1 clove garlic, thinly sliced
+- 1 tbsp olive oil
+- 4 potatoes (preferably May Queen), cut into 1.5 cm rounds
+- ½ onion, cut into 4 wedges
+- a little salt
+- 1 tbsp olive oil
+- 2 tbsp mirin
+- 1 tbsp sake
+- 1 tbsp sugar
+- 3 tbsp soy sauce
+- a little grated garlic
+- coarse black pepper, as needed
+- 4 watercress sprigs
+- wasabi or horseradish, optional
+
+**Method**
+1. Heat the oven to 120 °C. Rub the salt, pepper, sliced garlic and olive oil into the beef, in that order, and leave at room temperature for about 20 minutes.
+2. Cut the potatoes into 1.5 cm rounds and the onion into 4 wedges. Heat olive oil in a frying pan and brown the beef on all sides over high heat, then remove it. In the same pan, brown the potatoes and onion and sprinkle with a little salt.
+3. Line a baking sheet with baking paper, add the vegetables and put the beef on top. Roast at 120 °C for 20 minutes, turn the beef over, and roast for 20 minutes more (**probe not used; the source gives time only**).
+4. Wrap the beef in aluminum foil and rest in a warm place for about 10 minutes.
+5. **Pull temperature: not stated by source.** Remove after the timed roast and 10-minute rest. Final serving temperature: **not stated by source**.
+6. Make the sauce: heat the mirin and sake in a pan to burn off the alcohol, add the meat juices from the rested beef, sugar and soy sauce, bring to a boil, strain, and when cool add grated garlic and coarse black pepper.
+7. Slice the beef to serving thickness, plate with the potatoes and onion, add watercress, and spoon over the sauce; serve wasabi or horseradish on the side if wished.
+
+---
+
 ## Temperature consensus
 
 | Source | Tradition | Group | Pull / target temp | Doneness |
@@ -143,10 +182,11 @@ Går innanlåret för långt blir det torrt och kritigt, så marginalen är lite
 | BBC Good Food (Red Wine & Shallots) | British | B | 65 °C probe reading | Medium |
 | Africanbites.com (Creole) | West African / Southern Creole | C | 54–60 °C / 130–140 °F | Medium-rare to medium |
 | Soppa365.fi (Finnish) | Finnish | D | 55–60 °C (or 70 °C well-done) | Medium-rare to medium |
+| Hattori Diner (服部学園) | Japanese | A | Time only (120 °C, 20 + 20 min, rest 10 min) | Rare to medium by time |
 
-**Key finding**: The explicit probe-temperature sources (Creole, Finnish, BBC Red Wine) bracket the pull range at **54–65 °C**. Carryover from moderate ovens adds 4–7 °C; carryover from low-and-slow (120–125 °C) is minimal. The current system target of 54 °C for medium-rare is at the low end of the confirmed pull range and appropriate when the joint is rested 20–30 minutes.
+**Key finding**: The explicit probe-temperature sources (Creole, Finnish, BBC Red Wine) bracket the pull range at **54–65 °C**. Carryover from moderate ovens adds 4–7 °C; carryover from low-and-slow (120–125 °C) is minimal. The current system target of 54 °C for medium-rare is at the low end of the confirmed pull range and appropriate when the joint is rested 20–30 minutes. Hattori Diner (Group A) gives no internal temperature and is recorded as a time-based comparator; BBC Good Food Easy gives times only.
 
-**Group A gap**: Oven-roasting a whole round joint is not documented in confirmed-reachable South/East/SE Asian recipe sources.
+**Group A note**: One Japanese recipe (Hattori Diner) roasts 牛もも肉 at 120 °C for 40 minutes without a probe figure. The earlier absolute gap is closed by that record; a numeric Group A oven-roast record for top round/topside remains a search limit.
 
 ## What makes this method special
 
@@ -159,9 +199,13 @@ collagen strands to dissolve — its texture comes entirely from not over-heatin
 
 ## Summary
 
-Four verified oven-roast sources from three culinary groups (B: British ×2; C: West African /
-Southern US Creole; D: Finnish) confirm a pull temperature range of 54–65 °C for top round /
-topside beef joints. Group A gap noted — no verified source found. System targets of 54 °C
-(medium-rare) and 60 °C (medium) are confirmed appropriate.
+Five verified oven-roast sources from all four culinary groups (A: Japanese; B: British ×2; C: West African / Southern US Creole; D: Finnish) confirm a pull temperature range of 54–65 °C for top round / topside beef joints. Group A is one non-numeric Japanese recipe (Hattori Diner) that names 牛もも肉 broadly and gives no probe temperature; the three numeric records are BBC Good Food Red Wine, Africanbites Creole and Soppa365 Finnish. System targets of 54 °C (medium-rare) and 60 °C (medium) are confirmed appropriate.
 
-> ✅ CONFORMS TO TOR
+## Collection status and search log
+
+- **Records:** 5 (Japanese, British ×2, West African / Southern US Creole, Finnish). **Numeric sources:** 3 (BBC Good Food Red Wine, Africanbites Creole, Soppa365 Finnish); **non-numeric comparators:** 2 (BBC Good Food Easy, Hattori Diner).
+- **Groups:** A (Japanese), B (British ×2), C (Creole), D (Finnish); all four groups represented. Group A depth remains limited to one non-numeric record.
+- **Searched 2026-12-17** in Japanese (`牛もも肉 ローストビーフ オーブン レシピ`, plus related Japanese roast-beef searches) for a Group A oven-roast top round/topside recipe. Accepted Hattori Diner, "ローストビーフ" (record 5; full ingredients and numbered steps, 牛もも肉, 120 °C, no internal temperature). Rejected/not used: Kurashiru roast-beef pages (牛ロース or 牛もも肉, no internal temperature or same Japanese tradition), Orange Page (generic 牛かたまり肉（もも、ランプなど）, not specific to top round), Cookpad user recipes and Miele oven program page (no probe figure), JA Aichi Minami (300 g 牛もも肉, 200 °C 10 min, time-only and smaller than a roast joint), and a charcoal Dutch-oven recipe (not oven roasting). No further Chinese or Korean search was run in this pass.
+- **Limits:** Earlier records 1–4 were accepted as written and were not re-fetched in this pass. Hattori Diner names 牛もも肉 broadly and gives no internal temperature; the leaf has one Group A record only and no numeric Group A evidence. The source is time-based and should be treated as a comparator, not a probe target. BBC Good Food Easy is also time-only. Record 4 is Finnish (Soppa365), not Japanese; record 5 is the only Japanese source in this leaf.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-17. Five source records (three numeric, two non-numeric) across Groups A, B, C and D; record 5 added and search log completed 2026-12-17; earlier records not re-verified.

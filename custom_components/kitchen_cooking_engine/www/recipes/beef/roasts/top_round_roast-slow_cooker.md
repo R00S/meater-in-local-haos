@@ -9,6 +9,7 @@ cut_type: Roasts
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 3
+culinary_groups: [B]
 -->
 # Top Round Roast × Slow Cooker — Recipe Temperature Research
 
@@ -25,10 +26,10 @@ version of that, and two say it outright.
 
 ## Styckesprofil
 
-Ytterlår är den magraste steken i slow cookerns sortiment, och de fem underlagen delar sig i två läger som inte
+Innanlår är den magraste steken i slow cookerns sortiment, och de fem underlagen delar sig i två läger som inte
 egentligen grälar — de lagar två olika rätter. Tre lagar den till strimlor, på LOW i 8 till 10 timmar, och landar
 på 145–160 °F för skivor eller säger bara "mör". Två lagar den som rosa rostbiff, och en av dem tar upp vid 129 °F
-efter två och en kvart timme. Spannet är 129–160 °F, alltså 17 °C, och orsaken är detaljen: ytterlåret har nästan
+efter två och en kvart timme. Spannet är 129–160 °F, alltså 17 °C, och orsaken är detaljen: innanlåret har nästan
 inget fett eller bindväv som skyddar det, så en lång tillagning som räddar chuck gör det till sågspån. Varje sida
 säger någon version av det, och två säger det rakt ut.
 
@@ -163,6 +164,21 @@ for different plates, and top round's leanness is why the long route is risky.
 
 **Group spread**: four Group B American and one Group B British. No Group A, C or D record was fetched.
 
+## What makes this method special
+
+A slow cooker holds top round in a covered ceramic pot at a low, steady temperature for hours, so the lean muscle cooks gently in its own moisture and added broth without the dry oven air that can toughen it. The long, even heat softens the tight fibres, but because the cut has little fat or connective tissue, timing decides the result: a short cook keeps the centre pink and sliceable, while a long cook turns it tender enough to shred or soft enough to slice thinly. The method gives no crust unless the roast is seared first, but it builds a seasoned broth that becomes gravy or au jus. It has a wide margin only when the cook checks doneness rather than relying on the clock.
+
+## Summary
+
+A slow cooker turns lean top round into either pink sliced roast beef or soft, shreddable pot roast, depending on how long it cooks and how much liquid surrounds it. It is a convenient, forgiving method that keeps the meat moist and produces a built-in gravy, as long as the cook stops at the chosen tenderness instead of leaving the lean cut in too long. The reward is tender beef with little effort; the cost is a pale, soft exterior unless the roast is browned first.
+
+## Collection status and search log
+
+- **Records:** 5 (four American, one British, all Group B). **Numeric sources:** 3 (How We Live, Slow The Cook Down, Yellow Bliss Road); **non-numeric comparators:** 2 (Courtney's Sweets, TipBuzz).
+- **Groups:** B only; Groups A, C and D open.
+- **Searched 2026-12-17** in Swedish (`slow cooker innanlårstek recept`, `"slow cooker" "innanlår" recept`), Danish (`"slow cooker" "okseinderlår" opskrift`, `slow cooker okseinderlår gryde opskrift`), Japanese (`牛もも肉 スロークッカー レシピ`, `牛もも肉 スロークッカー 煮込み`) and Korean (`우둔살 슬로우쿠커`) for Group A, C or D slow-cooker top round/topside recipes. No qualifying non-B recipe was found: results were British/American topside and top round slow-cooker recipes, Danish oven/pot braises, and slow-cooker stews using stewing beef (bov/tykkam) or cubed beef rather than a whole top round roast. Rejected/not used: those stews, generic beef-joint recipes, and non-slow-cooker oven braises. No new record was added in this pass.
+- **Limits:** All five earlier records were accepted as written and were not re-fetched in this pass. The leaf remains Group B only. The two short-cook records (How We Live, Slow The Cook Down) aim at pink slices while the long-cook records give 145–160 °F for slices or fork/tenderness cues; the two doneness camps are kept separate and not averaged. Courtney's Sweets and TipBuzz state no internal temperature.
+
 ## Tree position
 
 | Field | Value |
@@ -173,3 +189,5 @@ for different plates, and top round's leanness is why the long route is risky.
 | Method slug | `slow_cooker` |
 | File | `top_round_roast-slow_cooker.md` |
 | Full path | `www/recipes/beef/roasts/top_round_roast-slow_cooker.md` |
+
+> ⚠️ **PARTIAL RESEARCH — 5 source records; Group B only; Groups A, C and D open; 3 numeric sources, 2 non-numeric.** All five earlier records not re-fetched; search log and uncertainty notes added 2026-12-17.
