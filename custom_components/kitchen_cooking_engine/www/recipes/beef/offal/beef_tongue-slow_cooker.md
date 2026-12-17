@@ -9,6 +9,7 @@ cut_type: Other / Offal
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 2
+culinary_groups: [A, B, D]
 -->
 # Beef Tongue × Slow Cooker — Recipe Temperature Research
 
@@ -153,6 +154,14 @@ of boil-over, and none of the four records tests that claim against a cooker on 
 
 **Caveat**: the records cite published books or adaptations of them; their figures are as the earlier pass recorded
 them and were not re-verified against the printed pages in this pass.
+
+## Collection status and search log
+
+- Records: 4; numeric sources: 4; culinary groups: A, B, D.
+- Searched 2026-12-17 in English, Turkish (yavaş pişirici dana dili), Arabic (طباخ بطيء لسان بقري), Caribbean and Dominican sources for slow-cooker beef tongue. No Group C slow-cooker beef-tongue recipe with full ingredients and numbered steps was found; the results were US, Mexican or Mexican-American slow-cooker recipes, not Group C traditions. Group C remains open.
+- Uncertainty: the four records cite published books or adaptations and were not re-verified; the leaf's own profile claim that there is no boil-over risk is not tested against a HIGH setting by any record.
+
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Four fetched/adjusted book records (four numeric) meet the 4-source floor and cover Groups A, B and D; Group C is absent. No new record was added in the 2026-12-17 pass.
 
 ## Tree position
 

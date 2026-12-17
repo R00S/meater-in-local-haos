@@ -9,6 +9,7 @@ cut_type: Other / Offal
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 3
+culinary_groups: [A, B, D]
 -->
 # Beef Tongue × Grill — Recipe Temperature Research
 
@@ -176,6 +177,37 @@ takes, and the frank note that no Mexican cookbook he owns prints a grilled-tong
 
 ---
 
+### 6. Язык на гриле с пюре (Grilled Beef Tongue with Mashed Potatoes) — gastronom (Гастрономъ)
+**Inspired by**: gastronom, "Язык на гриле с пюре", gastronom.ru; https://www.gastronom.ru/recipe/4167/yazyk-na-grile-s-pyure-iz-kartofelya-i-bazilika (fetched 2026-12-17; published 9 April 2025; source: "Гастрономъ" (64), 2007).
+**Tradition**: Russian — **Culinary Group D** (Russian).
+**Serves**: 6 · **Prep**: not stated · **Cook**: 3 hr (2.5 hr boil + grill)
+
+**Temperature guidance** (as the source states it):
+- "Варите язык 2,5 часа до полной готовности." ("Boil the tongue 2.5 hours until fully cooked.")
+- "немедленно переложите в миску с ледяной водой на 2 минуты" ("immediately transfer to a bowl of ice water for 2 minutes") to peel the skin.
+- "Положите на решетку гриля и обжаривайте с двух сторон по 2 минуты до появления румяной корочки." ("Put on the grill grate and grill on both sides for 2 minutes until a golden crust appears.")
+- No internal temperature is stated.
+
+**Ingredients**
+- 1 beef tongue (Говяжий язык 1 шт.)
+- 2 tbsp refined vegetable oil
+- 0.5 tsp peppercorn mix
+- Salt to taste
+- For the mash: 1 kg potatoes; 250 ml milk; 2 egg yolks; 50 g butter; 40 ml unrefined olive oil; 1 bunch basil; a pinch of grated nutmeg; salt to taste
+
+**Method**
+1. Wash the tongue, put it in a large pot, cover fully with cold water, bring to a boil, salt, skim the foam and lower the heat to minimum. Boil 2.5 hours until fully cooked.
+2. Wash and peel the potatoes, cut into large pieces and boil in salted water over medium heat until soft, about 25 minutes.
+3. Wash and dry the basil, separate the leaves from the stems, blend with the unrefined olive oil until smooth.
+4. Lift the hot tongue from the broth and immediately put it in a bowl of ice water for 2 minutes. Lift the tough skin at the base with a sharp knife and peel it from the whole surface. Cut across into even slices 1.5–2 cm thick.
+5. Drain the potatoes, mash with the egg yolks and softened butter, then add hot milk in parts. Stir in the basil oil and a pinch of nutmeg, salt to taste.
+6. Heat the grill. Brush the tongue slices with vegetable oil and grill on both sides 2 minutes until golden. Crush the peppercorn mix and sprinkle over the hot tongue; serve with the mash.
+7. **Pull temperature: not stated by source.** The cues are the 2.5-hour boil and the golden crust on the grill. Final serving temperature: **not stated by source**.
+
+**What the source adds**: the leaf's first Group D record and first Russian page; the ice-water shock that makes peeling easy, a 2.5-hour boil before a 2-minute-per-side grill finish, and no probe figure.
+
+---
+
 ## Tradition coverage and temperature discussion
 
 | Record | Tradition | Group | Form | Stated pull |
@@ -185,9 +217,9 @@ takes, and the frank note that no Mexican cookbook he owns prints a grilled-tong
 | Allrecipes | American | B | boiled, sliced, 6 min | not stated |
 | Fogo Charcoal | Brazilian-American | B | whole, indirect, probed | 203 °F |
 | Shaw, honest-food.net | Mexican-American | B | simmered, seared hard | not stated |
+| gastronom, Gastronom.ru | Russian | D | boiled 2.5 hr, grilled 2 min/side | not stated |
 
-**Groups: A, B.** No Group C or D record: no Turkish *dil*, no Korean *u-seol gui* page with a grill time and a
-figure was found in this pass, so none is claimed.
+**Groups: A, B, D.** Six records now cover Groups A, B and D. The Russian page adds the Group D record the leaf lacked, still without a probe figure; no Group C record (Turkish *dil* or Korean *u-seol gui* with a grill time) with full ingredients and steps was found in this pass, so Group C remains open.
 
 **The two schools, and the 43 °F between them.** The Japanese record grills raw slices for two minutes and cares
 about nothing but colour. The American and Mexican records simmer first, then finish, and the two that state a
@@ -196,7 +228,15 @@ tongue being warmed and browned, and 203 °F is a whole tongue being taken to th
 leaf also uses. A cook who probes a two-minute gyutan slice with a 203 °F target will burn it.
 
 **What the leaf cannot say**: no page gives minutes per centimetre of slice thickness, so the times here are
-per-record and not a rule.
+per-record and not a rule. The Russian record adds a 2.5-hour boil before a 2-minute-per-side grill finish; it states no internal temperature.
+
+## Collection status and search log
+
+- Records: 6; numeric sources: 2; non-numeric: 4; culinary groups: A, B, D.
+- Searched 2026-12-17 in Turkish (dana dili ızgara), Russian (говяжий язык на гриле) and East Asian grill terms for grilled beef tongue. Found the Gastronom.ru Russian page (Group D); no Group C grilled beef-tongue recipe with full ingredients and numbered steps was found in this pass.
+- Uncertainty: the Russian page states no internal temperature and its 2.5-hour boil plus 2-minute-per-side grill is a time cue only. Group C remains open.
+
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Six fetched records (two numeric, four non-numeric) meet the 4–6-source floor and cover Groups A, B and D; Group C is absent. Record 6 was fetched 2026-12-17; records 1–5 were not re-verified.
 
 ## Tree position
 

@@ -9,6 +9,7 @@ cut_type: Other / Offal
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 2
+culinary_groups: [A, B, C]
 -->
 # Beef Tongue × Braise — Recipe Temperature Research
 
@@ -128,6 +129,38 @@ Bräserad tunga är den svenska standardmetoden: tungan sjuds hel i kryddad vät
 
 ---
 
+### 5. 卤牛舌 (Braised Beef Tongue) — 大猫爪和小猫爪 (下厨房)
+**Inspired by**: 大猫爪和小猫爪, "卤牛舌", 下厨房 (Xiachufang); https://m.xiachufang.com/recipe/100053843 (fetched 2026-12-17; published 20 January 2014).
+**Tradition**: Chinese — **Culinary Group A** (Chinese).
+**Serves**: not stated (one tongue, about 1.6 kg) · **Prep**: not stated · **Cook**: about 1 hr + 1 hr 15 min simmer, then overnight chill
+
+**Temperature guidance** (as the source states it):
+- "放入锅中，加水没过牛舌，大火煮开后，转小火煮一个小时左右。" ("Put in the pot, add water to cover the tongue, bring to a boil over high heat, then turn to low and simmer about one hour.")
+- "大火煮开后转小火，再煮大概一个小时十五分钟至筷子可以轻松地扎进去。" ("Bring to a boil, turn to low, and simmer about one hour fifteen minutes until chopsticks can pierce it easily.")
+- No internal temperature is stated.
+
+**Ingredients**
+- 1 beef tongue, about 1.6 kg (牛舌 一个。我们这个大概1.6kg)
+- 3 dried red chillies (干红辣椒 3根)
+- 1 piece cassia bark (桂皮 1片)
+- 15 Sichuan peppercorns (花椒 15个)
+- 2 star anise (大料 2个)
+- 2 bay leaves (香叶 2片)
+- 3 garlic cloves (大蒜 3瓣)
+- Soy sauce, a little to taste (酱油 少许，看口味)
+
+**Method**
+1. Wash the tongue.
+2. Put it in a pot, add water to cover, bring to a boil over high heat, then turn to low and simmer about 1 hour.
+3. Lift out, rinse in cold water, and peel off the white skin.
+4. Put the peeled tongue in a fresh pot of water with all the seasonings except the garlic and soy sauce; bring to a boil, turn to low, and simmer about 1 hour 15 minutes until chopsticks pierce easily.
+5. Turn off the heat, let cool, and chill the pot in the refrigerator overnight so the flavour penetrates. Next day slice the tongue; crush the garlic and mix with soy sauce as a dipping sauce.
+6. **Pull temperature: not stated by source.** The test is chopsticks piercing the tongue easily. Final serving temperature: **not stated by source**.
+
+**What the source adds**: the leaf's first Group A record and first Chinese braised-tongue page; a two-stage simmer (1 hr to loosen the skin, then 1 hr 15 min in a fresh spiced pot) for an about 1.6 kg tongue, with an overnight chill and no probe figure.
+
+---
+
 ## Tradition coverage and temperature discussion
 
 | Record | Tradition | Group | Stated pull | Stated serve |
@@ -136,16 +169,23 @@ Bräserad tunga är den svenska standardmetoden: tungan sjuds hel i kryddad vät
 | Bourdain & de Meirelles, *Les Halles Cookbook* | French | B | 90–93 °C | 70–75 °C |
 | Kennedy, *The Cuisines of Mexico* | Mexican | B | 90–93 °C | 75–78 °C |
 | Ottolenghi & Tamimi, *Jerusalem* | Levantine | C | 90–93 °C | 70–75 °C |
+| 大猫爪和小猫爪, 下厨房 | Chinese | A | not stated | not stated |
 
-**Groups: B, C.** Four records and a four-degree pull band of 90–94 °C, all of them simmered gently rather than
-boiled — the leaf's own profile says a hard boil toughens the outside before the centre is done, and every record
-here keeps the pot at "the gentlest simmer".
+**Groups: A, B, C.** Five records and a four-degree pull band of 90–94 °C across the four numeric book records; the Chinese record states chopsticks as its test and no temperature. All four numeric records are simmered gently rather than boiled — the leaf's own profile says a hard boil toughens the outside before the centre is done, and every record here reduces the heat to a low simmer. Group D is still absent.
 
 **The second number**: the serve temperature is 70–78 °C, well below the pull, because the tongue is peeled, sliced
 and sauced before it reaches the plate. No record treats the pull figure as an eating temperature.
 
-**Caveat**: the records cite published books; their figures are as the earlier pass recorded them and were not
-re-verified against the printed pages in this pass.
+**Caveat**: records 1–4 cite published books; their figures are as the earlier pass recorded them and were not
+re-verified against the printed pages in this pass. Record 5 was fetched 2026-12-17.
+
+## Collection status and search log
+
+- Records: 5; numeric sources: 4; non-numeric: 1; culinary groups: A, B, C.
+- Searched 2026-12-17 in Chinese (卤牛舌) and Russian (говяжий язык тушёный) for braised beef tongue. Found the Xiachufang Chinese braised tongue (Group A); no Group D braised beef-tongue recipe with full ingredients and numbered steps was found in this pass.
+- Uncertainty: the Chinese page states no internal temperature and gives 1 hr + 1 hr 15 min for an about 1.6 kg tongue, noting the time depends on tongue size and firmness. Group D remains open.
+
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Five fetched records (four numeric book records, one Chinese non-numeric page) meet the 4–6-source floor and cover Groups A, B and C; Group D is absent. Record 5 was fetched 2026-12-17; records 1–4 were not re-verified.
 
 ## Tree position
 
