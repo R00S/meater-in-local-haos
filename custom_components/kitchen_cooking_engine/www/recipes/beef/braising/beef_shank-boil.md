@@ -13,6 +13,8 @@ culinary_groups: [A, B, C, D]
 -->
 # Beef Shank / Osso Buco × Boil — Recipe Temperature Research
 
+> ⚠️ **STATUS: COLLECTION INCOMPLETE** — this leaf holds **7 full source recipes** (Groups A, B, C, D) and **0 numeric temperatures**. The analysis gate stays closed below three numeric sources (`RECIPE_ANALYSIS_TOR.md`, Purpose; Verification Step 2).
+
 ## Cut profile
 Beef shank is the lower leg — foreshank or hindshank — a hard-working muscle wrapped in thick sheets of connective tissue and built around a marrow bone. Boiling is the oldest way to cook it: the cut sits fully submerged in water that never passes the local boiling point, so the collagen in the tendon and periosteum slowly converts to gelatin and the muscle loosens into shreds while the marrow melts into the liquid. Unlike braising, nothing is reduced to a glaze and no crust forms; the reward is a clear, gelatin-rich broth and meat that is served moist from its own cooking liquid. Because the shank is surrounded by water, carryover after the pot comes off the heat is negligible — the liquid buffers the temperature — and the rest that matters is a cool-down in the broth, or a chill that sets the broth to a jelly.
 
@@ -185,9 +187,42 @@ Oxlägg är den nedre delen av fram- eller bakbenet: en hårt arbetad muskel omg
 
 ---
 
+### 7. Italian (delicious. magazine / Chris Leach) — Bollito misto
+**Inspired by**: https://www.deliciousmagazine.co.uk/recipes/bollito-misto/ — Chris Leach (chef at Manteca, London), delicious. magazine, published 2023-11-28; fetched 2026-12-16.
+**Serves**: 6 · **Prep**: 20 min hands-on · **Cook**: 3–4 h simmering (site header; step 1 says 2–3 h for the beef cuts) · **Rest**: up to 24 h in the refrigerator before the chicken step, then 30 min covered warming through
+
+**Ingredients**
+- 4 beef short ribs
+- 2 beef cheeks (about 250 g each)
+- 800 g beef shin or ox tongue
+- 1 cotechino (Italian pork sausage)
+- 1 onion, halved
+- 2 carrots, roughly chopped
+- 2 celery sticks, trimmed and halved
+- 2 turnips, roughly chopped
+- 2 garlic bulbs, halved
+- 6 cloves
+- 10 black peppercorns
+- 2 chicken thighs or legs
+- 2 large chicken breasts
+- a big pinch of salt (given in method step 1)
+- Mostarda di frutta, salsa verde, salsa rossa and/or horseradish sauce, to serve
+
+**Method**
+1. Put the ribs, cheeks, shin/tongue and cotechino in a large pan with the vegetables, spices and a big pinch of salt. Cover with water, bring to the boil over a high heat, reduce to a low simmer and cook gently for 2–3 hours, topping up the water as needed to keep the meat submerged.
+2. After 2 hours, begin checking the meat: it should be completely cooked and very tender; the cook is told not to cook it longer than needed or it will start to turn mushy. Lift each piece out as it is ready into a bowl and spoon over a little of the liquid; strain the liquid into a clean saucepan and reserve the carrots, celery and turnips.
+3. Remove the bones from the short ribs; peel off the tough outer membrane if tongue is used; remove the bones from the shin if it has any. (If making tortellini as well, weigh out roughly 375 g of the beef cuts, return the remaining meat and vegetables to the cooled stock and leave in the refrigerator for up to 24 hours.)
+4. About 1½ hours before serving, bring the liquid back to a gentle simmer. Add the chicken thighs/legs, cover and poach 45 minutes, then add the breasts and cook 15 minutes more. Remove from the heat, return the beef cuts, vegetables and cotechino to the liquid and leave 30 minutes, still covered, to warm through.
+5. Strain off about 1.5 l of stock if making tortellini, then leave the meats and vegetables in the pan with a little liquid to keep warm off the heat.
+6. Lift out all the meats onto a carving board, slice the beef, chicken breasts and cotechino, arrange on a platter with the chicken legs and reserved vegetables, and serve with mostarda di frutta and/or the sauces.
+7. **Pull temperature: not stated by source.** The source's cue is texture only: the meat should be "completely cooked and very tender", and it warns not to cook longer than needed or "it will start to turn mushy".
+8. Final serving temperature: **not stated by source**. The dish is served warm from the pot after the 30-minute covered warming step.
+
+---
+
 ## Temperature consensus — not opened (0 numeric sources)
 
-> ⚠️ **ANALYSIS GATE NOT MET.** This leaf holds 6 full source recipes and **0 numeric sources**: not one of the six pages states an internal or pull temperature. Under `RECIPE_ANALYSIS_TOR.md` (Purpose; Verification Step 2) the `## Temperature consensus` table and its °C range stay unwritten below 3 numeric sources, and no figure is estimated, converted or back-filled from a time. The gap is a corpus fact about boiled shank, not a research failure.
+> ⚠️ **ANALYSIS GATE NOT MET.** This leaf holds 7 full source recipes and **0 numeric sources**: not one of the seven pages states an internal or pull temperature. Under `RECIPE_ANALYSIS_TOR.md` (Purpose; Verification Step 2) the `## Temperature consensus` table and its °C range stay unwritten below 3 numeric sources, and no figure is estimated, converted or back-filled from a time. The gap is a corpus fact about boiled shank, not a research failure.
 
 ### Non-numeric comparators (source's own cue, verbatim sense)
 
@@ -199,8 +234,10 @@ Oxlägg är den nedre delen av fram- eller bakbenet: en hårt arbetad muskel omg
 | German | Beinscheibe | simmer in seasoned water | "meat is soft and the connective tissue around the bone turns gelatinous" (1½ h; FAQ 2–2½ h) | not stated |
 | Turkish | dana incik | pressure 10 min / open pot 1½–2 h | no meat doneness cue beyond "when the meat is cooked" (Et pişince); vegetables "until they soften" (Sebzeler yumuşayıncaya dek) | not stated |
 | Russian | говяжья голяшка | 6–8 h at minimum heat, then reduce | meat shreds off the bone; broth sets to jelly unaided | not stated |
+| Italian | beef shin (one of several cuts in a mixed bollito misto; "800g beef shin or ox tongue") | simmer in water with aromatics, 2–3 h for the beef cuts | "completely cooked and very tender"; "Don't cook it longer than you needed to, otherwise it will start to turn mushy" | not stated |
 
-What the six do agree on is the *time band*: from 1 hour (Japanese, small 1 kg piece, sliced and reheated) to 6–8 hours (Russian, 2 kg on the bone, boiled for gelatine extraction), with 1½–2½ hours as the common middle for eating the meat hot. The disagreement is about purpose, not safety: the long Russian and Filipino boils are extracting collagen into the liquid, the shorter Japanese and German boils are cooking the meat itself. No source in this leaf gives a probe figure, so the cut file's `pulled` doneness band (88–96 °C) rests on the braise and slow-cooker records (with sous-vide bath temperatures as a method-specific target), not on this one.
+What the seven do agree on is the *time band*: from 1 hour (Japanese, small 1 kg piece, sliced and reheated) to 6–8 hours (Russian, 2 kg on the bone, boiled for gelatine extraction), with 1½–2½ hours as the common middle for eating the meat hot, and the Italian bollito misto falling inside that band at 2–3 hours for its beef cuts. The disagreement is about purpose, not safety: the long Russian and Filipino boils are extracting collagen into the liquid, the shorter Japanese and German boils are cooking the meat itself. No source in this leaf gives a probe figure, so the cut file's `pulled` doneness band (88–96 °C) rests on the braise and slow-cooker records (with sous-vide bath temperatures as a method-specific target), not on this one.
+Three non-recipe pages found on 2026-12-16 quote numbers for boiled meat and are kept out of the table because none is a shank probe reading: Matprat.no (Norway) holds the liquid at about 90 °C and prints 85–90 °C for `Kokekjøtt` and for `Knoker`, Italian bollito guidance gives 85–95 °C (and 85–93 °C on an unsigned blog) for the simmering water, and a Swedish producer's boiled-meat table gives an *innertemp* of 85–90 °C for nötbog/högrev and 85 °C for ytterlår, with `Bringa` marked `ej termometer` and no oxlägg row at all.
 
 ## What makes this method special
 Boiling holds the shank at the temperature of the surrounding water, so the meat never exceeds the local boiling point and the collagen in the tendon sheath and periosteum has hours to unwind into gelatin — the same chemistry as braising, but with no evaporation-driven concentration and no Maillard browning, because the surface stays wet and below browning temperature. The marrow bone is an asset unique to this method: its fat and gelatin emulsify into the liquid, which is why boiled shank is simultaneously a meat dish and a stock. Because the shank is a cross-cut with a connective-tissue ring, it holds its shape in the pot and slices cleanly once chilled, which is what makes the Russian jellied version and the cold Japanese *sune-niku* possible. The one variable cooks argue about is starting temperature — cold water for a richer broth, boiling water for a juicier piece of meat — and the German source states that trade-off explicitly.
@@ -210,9 +247,9 @@ Boiling turns beef shank into two things at once: tender, sliceable meat and a c
 
 ## Collection status and search log
 
-- **Records**: 6 full source recipes. **Numeric sources: 0.** Analysis sections not opened (gate: 3 numeric sources).
-- **Culinary groups present**: A (Japanese, Filipino), B (French, German), C (Turkish), D (Russian) → `culinary_groups: [A, B, C, D]`.
-- **Traditions**: Japanese, Filipino, French, German, Turkish, Russian — no two from the same national tradition.
+- **Records**: 7 full source recipes. **Numeric sources: 0.** Analysis sections not opened (gate: 3 numeric sources).
+- **Culinary groups present**: A (Japanese, Filipino), B (French, German, Italian), C (Turkish), D (Russian) → `culinary_groups: [A, B, C, D]`.
+- **Traditions**: Japanese, Filipino, French, German, Italian, Turkish, Russian — no two from the same national tradition.
 - **Searches run (2026-12-15), in-language**:
   - Japanese: `牛腱 煮 レシピ すね肉 煮込み`, `牛すね肉 水煮 レシピ NHK` → kyounoryouri.jp (NHK きょうの料理) accepted; 城戸崎愛 牛すね肉のしょうゆ煮 (same publication, same tradition) not used, one Japanese record only.
   - Chinese: `牛腱 卤 食谱 做法 时间` → meishichina.com and zh.dachu.co results are user-submitted aggregator entries with no named author; rejected under the source rubric. No named-author Chinese boiled-shank source found this pass.
@@ -223,9 +260,16 @@ Boiling turns beef shank into two things at once: tender, sliceable meat and a c
   - Russian: `студень из говяжьей голяшки рецепт`, `холодец из говяжьей голяшки рецепт edimdoma` → gastronom.ru accepted (cites «Коллекция рецептов» № 02 (201), 2015); edimdoma.ru and lakomka.club versions rejected as user/unsigned.
   - Italian: `bollito di manzo garretto ricetta giallozafferano` → ricette.giallozafferano.it/Bollito.html uses biancostato, not shank; the garretto/stinco mentions are guides and anonymous blogs. **No Italian boiled-shank recipe with quantities and steps was accepted** — Group B is carried by France and Germany.
   - English: `bulalo recipe beef shank simmer hours` → kawalingpinoy.com accepted (named author).
+- **Searches run (2026-12-16), in-language, against the plan's two gaps**:
+  - Italian: `bollito di manzo garretto ricetta La Cucina Italiana`, `bollito garretto ricetta temperature interna carne 80 gradi`, `ricetta bollito misto garretto dosi passaggi` → **delicious. magazine `Bollito misto` (recipe by Chris Leach) accepted**; it names 800 g beef shin among the meats and gives full quantities and numbered steps. Rejected: manusmenu.com `Beef Bollito` (Manuela Zangara) — blade, chuck or brisket, with shank only in a variation (different cut); ricette.giallozafferano.it `Bollito misto alla piemontese` (scaramella, tenerone, testina, coda, lingua), lacucinaitaliana.it `Gran bollito misto` (cappello del prete, biancostato di croce), soniaperonaci.it, cookist.it and ricettedellanonna.net (biancostato, cappello del prete, muscolo, spalla), nonnapaperina.it and blog.giallozafferano.it/gastronomylove — none uses shank. Two Italian guidance pages state the simmering water at 85–95 °C (cittadellolio.it) and 85–93 °C (andantecongusto.it, unsigned blog): liquid temperatures, not probe figures, and not full recipes on the cut — logged, not used.
+  - Swedish: `oxlägg kokt recept spad`, `kokt oxlägg recept ICA rotfrukter spad`, `"oxlägg" kokt recept pepparrotssås Arla Coop`, `kokt oxlägg recept spad rotfrukter` → tasteline.com `soppa på oxlägg` is a genuine boiled oxlägg (1.5 kg oxlägg, boiled then simmered about 2.5 h "tills köttet har lossnat från benet") but carries no author byline and is a user-rated site entry; considered and **not** accepted. villatidningen.se, hemmakoket.se (oxlägg med rödvin / oxlägg i ugn) and elsaskantin.se oxlägg recipes are oven braises, not boils. No Swedish boiled oxlägg recipe with a named author or publication was accepted.
+  - Norwegian/Danish: `oksele koking oppskrift oksekjøtt`, `matprat kokt oksele kjøtt og kraft oppskrift`, `"oksele" kogt opskrift Arla samvirke`, `kokt oksele kjernetemperatur oppskrift` → matprat.no's article `Koking av kjøtt` (named publication) gives the method (bring to the boil, skim, hold at about 90 °C until the meat loosens from the bone, about 2 hours; table rows `Kokekjøtt … 85-90 °C i 2-2 1/2 timer` and `Knoker … 85-90 °C i ca. 3 timer`) but it is a method article with a temperature table, not a full shank recipe, and the figure is the water temperature — recorded as a negative numeric search, not a source row and not a pull temperature. matprat.no `Kokt sprengt oksebryst` is brisket (oksebryst), not shank. matprat.no `Langtidskokt oksekjøtt` (NRK) uses høyrygg, kjake, bryst or bog, not shank. No Danish oksele recipe accepted.
+  - Finnish: `naudan potka keitetty resepti lämpötila`, `siikaa sisälämpötila keitetty naudanliha lämpötila` → mtvuutiset.fi / HK `Lihakoulu` describes naudan potka as braising and osso buco material; kotikokki.net and ruokaohjeet.fi hits are user recipes or beef soup without shank and without temperatures. No Finnish boiled potka recipe accepted.
+  - English, numeric search: `boiled beef shank internal temperature 190°F recipe`, `"beef shank" boiled "instant-read thermometer" 200°F tender`, `"beef shin" boiled "internal temperature" recipe` → every numeric hit is braised, smoked, pressure-cooked or sous-vide (therealrecipes.com, girlcarnivore.com, thebigmansworld.com, bonappeteach.com, barbecuefaq.com, bbqhero.com, overthefirecooking.com, amandascookin.com, cookthestory.com, headbangerskitchen.com, summeryule.com) or an unsigned guide page (beefdirect.net, chefsresource.com). The boiled recipes found (cooking.umamidays.com bulalo, taste.com style entries) state no internal temperature. **Still no boiled beef shank source stating an internal or pull temperature.**
+  - Swedish, numeric search: `innertemperatur kokt oxlägg kött grader`, `innertemperatur kokt kött nöt grader recept` → upplandsbondens.se `Koka kött` prints an `Innertemp` table for boiled beef (nötbog/högrev 85–90 grader, fransyska 75 grader, ytterlår 85 grader, bringa `ej termometer`, others) but has no oxlägg row and no quantities or numbered recipe steps; svensktkott.se `Koka kött` lists only bog, bringa and högrev for boiling and gives no number; alltommat.expressen.se's innertemperatur table has no shank row. Cut-level tables for other cuts, logged as negative evidence.
 - **Verification note**: `SOURCE_SURVEY.md` lists `kawaling-pinoy.com` as a network timeout. The live domain is `kawalingpinoy.com` (no hyphen) and it fetched normally on 2026-12-15; the survey entry is stale for this URL, not a contradiction of any record.
-- **Source-strength notes**: the German page is bylined to chef Thomas Sixt but framed as a home cook's account of his coaching session; recorded as written. The Turkish page prints 5 cups of water in the ingredient list and 6 cups in the method; both figures are recorded, not reconciled. The Filipino page's header states 5 hours cook time while its method says 1½–2 hours at a bare simmer; both recorded.
-- **Open gaps for this leaf**: no numeric source anywhere (0/6); no Italian, Chinese, Korean, Indian, North African or Nordic boiled-shank record; no Swedish (Group D home-tradition) boiled oxlägg source was searched this pass beyond the Russian record.
+- **Source-strength notes**: the German page is bylined to chef Thomas Sixt but framed as a home cook's account of his coaching session; recorded as written. The Turkish page prints 5 cups of water in the ingredient list and 6 cups in the method; both figures are recorded, not reconciled. The Filipino page's header states 5 hours cook time while its method says 1½–2 hours at a bare simmer; both recorded. The Italian record is a mixed-meat *bollito misto* in which the shank is one of several cuts, the same shape as the French pot-au-feu record: the ingredient list prints "800g beef shin or ox tongue" while the chef's tip says he cooked short rib, ox cheek and tongue on the day and that "beef shin works well too" — recorded as written, not reconciled. The Italian page's header says 3–4 hours simmering while its step 1 says 2–3 hours; both recorded. No source in this leaf, old or new, states an internal or final serving temperature.
+- **Open gaps for this leaf**: still no numeric source anywhere (0/7) — no boiled-shank page states an internal or pull temperature, and the numbers that exist are the temperature of the simmering liquid (Norway about 90 °C, Italy 85–95 °C) or cut-level tables for other boiled cuts (Sweden, no oxlägg row), none of them a probe reading for shank. The Italian gap is closed by delicious. magazine; still no Chinese, Korean, Indian, North African or Nordic boiled-shank record. Nordic (Group D home-tradition) searches were run this pass in Swedish, Norwegian, Danish and Finnish and accepted nothing: the Swedish oxlägg recipes found are oven braises or an unsigned boiled soup, the Norwegian sources are a method article and a brisket recipe, and no Danish or Finnish boiled shank recipe with a named author or publication was found.
 
 ## Tree position
 
@@ -233,4 +277,4 @@ Boiling turns beef shank into two things at once: tender, sliceable meat and a c
 beef  →  Braising Cuts  →  beef_shank  →  boil
 ```
 
-Sibling leaves: `beef_shank-braise.md`, `beef_shank-slow_cooker.md`, `beef_shank-pressure_cooker.md`, `beef_shank-sous_vide.md`. The cut file lists `boil` in `methods:` and its method table, with 35 records across the five leaves.
+Sibling leaves: `beef_shank-braise.md`, `beef_shank-slow_cooker.md`, `beef_shank-pressure_cooker.md`, `beef_shank-sous_vide.md`, `beef_shank-steam.md`. The cut file lists `boil` in `methods:` and its method table, with 39 records across the six leaves.

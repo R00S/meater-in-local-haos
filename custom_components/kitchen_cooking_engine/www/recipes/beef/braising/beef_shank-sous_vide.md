@@ -202,7 +202,10 @@ in the bag, no separate braise) rather than a low-temperature collagen cook, and
 record at 69 °C is a cold-sliced braise, not a hot osso buco. For `recommended_doneness` the
 numeric sources point to the cut's upper band only for the pot; a sous-vide shank reaches
 "pulled" texture at 57–80 °C given 24–72 h, so the band should be read as a texture
-description, not a bath target.
+description, not a bath target. Two of the six records (Grillfürst Magazin, Stefan Boer) state
+**veal** shank as the cut rather than beef shank; both recipes name that cut and the boundary is
+recorded in the search log, so the range above is read as shank ranges across the two, not as
+beef-only evidence.
 
 ### Non-numeric comparators
 - German (Grillfürst Magazin): **not stated by source** as a sous-vide internal temperature; the
@@ -251,9 +254,33 @@ ahead; choose a braise when you want a darker, deeper sauce and don't mind the p
   Shank"; chef David Deshaies' 36-hour Moroccan-spiced Australian lamb shank) and a braised beef
   shank tagine (ThinkBeef, 2¾ h in the oven) — different cut or different method, so not filed
   here. Group C is therefore **open** for this leaf, not absent.
+- **Group C re-search, 2026-12-16 — still negative.** Run in-language with the cut terms
+  looked up from real pages: Turkish "sous vide dana incik tarifi derece saat", "dana incik sous
+  vide 60 derece 24 saat", "\"sous vide\" dana incik tarifi Turkish recipe blog" (the Turkish
+  name *dana incik* is defined as the shank with its marrow bone on Migros Toptan's cut page,
+  toptan.migros.com.tr/blog/dana-incik/i-42, and used by kasaphan.com.tr); Arabic 「سو فيدي
+  موزة عجل وصفة درجة الحرارة ساعات」, 「ساق بقري سو فيدي مطبخ وصفة حرارة」; Persian
+  「سو وید ماهیچه گوساله دستور پخت دما ساعت」, 「ماهیچه گوساله سو وید دمای 65 درجه」;
+  French/Moroccan "sous vide tajine jarret de boeuf recette température marocain". Every return
+  was English-language Group B, a different cut, or a different animal: Anova "Sous Vide
+  Moroccan Spice Lamb Shank" (150 °F / 65 °C, 48 h) and the foodservice page "Moroccan Spiced
+  Australian Lamb Shank Cooked In 36-hour Sous Vide" (66 °C, 36 h) are **lamb** shank; Amasya
+  Et Ürünleri's "Sous Vide Dana Kaburga Tarifi" (65 °C, 10 h) is dana **kaburga**, beef rib; the
+  Turkish *dana incik* pages returned (kasaphan.com.tr, Migros Toptan) are oven and stovetop
+  braises. A Reddit r/sousvide thread titled 「48 saatlik dana incik」 (66 °C) was rejected — a
+  social-media post with no named author, and its own URL slug identifies the cook as lamb
+  shanks. No Group C sous-vide **beef** shank recipe with a named author or publication, a stated
+  bath temperature and time, quantities and numbered steps was found, so Group C stays **open**
+  and `culinary_groups` stays `[A, B, D]`.
 - **Verification limits / caveats.** (1) Two of six sources cook **veal** shank (Grillfürst,
-  Stefan Boer) — the same cut from a younger animal; the Danish, American, Japanese and Cantonese
-  records use beef shank. (2) Grillfürst Magazin is a named
+  Stefan Boer) — the same cut from a younger animal, and both records name that cut
+  (*Kalbsbeinscheiben*; pink veal shank) rather than beef shank; the Danish, American, Japanese
+  and Cantonese records use beef shank. **Cut-boundary note, 2026-12-16:** the two veal records
+  are earlier accepted records and stay as written, each naming the source's own cut, so the leaf
+  counts **4 of 6 records stated as beef shank** and **2 of 6 stated as veal shank**. The
+  collection ToR requires a source to use this cut for this method rather than a substitution,
+  so new records for this leaf should state beef shank; whether the two veal records stay is a
+  Reviewer call, not a Researcher edit. (2) Grillfürst Magazin is a named
   publication on a retailer domain with no individual author named. (3) No source anywhere states
   a probe or serving temperature for this method, by the nature of a sealed-bag cook.
 - **Rejected.** America's Test Kitchen, "Sous Vide Osso Bucco" (176 °F / 80 °C, 24–26 h, veal
@@ -263,7 +290,13 @@ ahead; choose a braise when you want a darker, deeper sauce and don't mind the p
   named registered dietitian) was kept. Aggregator shank time/temperature charts (amazingfoodmadeeasy,
   redtablemeats) were rejected — charts, not recipes. A 2023 *ScienceDirect* study on sous-vide
   beef shank (55/65/75 °C, 2–24 h) was read as context only; it is research, not a recipe.
-- ⚠️ **STATUS: PARTIAL.** Group C has no record; the cut file now lists `sous_vide` in `methods:` and its method table, with 35 records across the five leaves.
+- ⚠️ **STATUS: COLLECTION INCOMPLETE** — the same wording as the cut file's `⚠️ COLLECTION
+  INCOMPLETE` row for `sous_vide`; the earlier "PARTIAL" marker differed from the cut table and
+  is retired. The leaf still holds six records (the 4–6 target is met) and six numeric bath
+  targets; what stays open is group coverage — **Group C has no record**, and two of the six
+  records state veal shank as the cut. The cut file lists `sous_vide` in `methods:` and in its
+  method table, and now counts 39 recipes across six leaves (braise 7, slow_cooker 7,
+  pressure_cooker 10, sous_vide 6, boil 7, steam 2); the Top agent recounts after this pass.
 
 ## Tree position
 ```
@@ -272,5 +305,7 @@ beef → Braising Cuts → beef_shank → braise            (existing leaf)
 beef → Braising Cuts → beef_shank → slow_cooker       (existing leaf)
 beef → Braising Cuts → beef_shank → pressure_cooker   (existing leaf)
 beef → Braising Cuts → beef_shank → boil              (existing leaf)
+beef → Braising Cuts → beef_shank → steam             (existing leaf, 2 recipes, group A)
 ```
-`cooking_methods_researched` stays 0 while the method sweep (steam, air fryer) is still open.
+`cooking_methods_researched` stays 0 while the method sweep is still open: the `steam` leaf is
+written but partial (2 Group A records, 0 numeric) and the air-fryer shank search is negative.

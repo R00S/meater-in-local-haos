@@ -262,6 +262,30 @@ Slowcookern gör samma sak som grytbrässeringen men utan tillsyn: den håller v
 
 ---
 
+## Temperature consensus
+
+| Tradition | Preferred doneness name | Final serving temp |
+|---|---|---|
+| American — Acheson, *The Chef and the Slow Cooker* | pulled | 85–90 °C / 185–194 °F |
+| Swedish — Nordström (slow-cooker adaptation) | pulled | 85–90 °C / 185–194 °F |
+| American — Bittman, *How to Cook Everything Fast* | pulled | 85–90 °C / 185–194 °F |
+| Vietnamese — Nguyen, *Vietnamese Food Any Day* (slow-cooker variation) | pulled | 85–90 °C / 185–194 °F |
+
+**Numeric sources: 6 of 7.** Four records (1–4) carry both a bolded pull figure and a numeric final serving temperature, so the serving range is computed over them: **85–90 °C**, against a pull of **92–94 °C**. The other two numeric records (Rumba Meats, records 5 and 6) state a pull figure but no serving figure and are listed below.
+
+### Non-numeric comparators
+- **Romero, Rumba Meats (Latin American/Venezuelan home cooking, US publication)** — numeric pull, no serving figure: `160 °F (71 °C)`, `Final serving temperature: not stated by source.` "Cover and cook on low for 8 hours or until shanks are fork-tender and reach an internal temperature of 160ºF."
+- **Rumba Meats® test kitchen, Adobado shanks (Mexican-American, US publication)** — numeric pull, no serving figure: `160 °F (71 °C)`, `Final serving temperature: not stated by source.` "Cover and cook on low heat for 6 hours, or until shanks reach an internal temperature of 160ºF and meat is tender, yet not falling off the bone."
+- **Chef Ali, Whitt's Place (Moroccan, US publication)** — `Pull temperature: not stated by source.` · `Final serving temperature: not stated by source.` "Cook on low for 8–12 hours, until the meat falls off the bone."
+
+Across the seven records the stated pull figures span **71 °C to 94 °C**, and they split into two groups rather than one range: the four book records pull at 92–94 °C and serve at 85–90 °C after a 10–20 minute rest, and the two Rumba Meats pages state 160 °F (71 °C) as their end point. Measured against the cut file's `pulled` doneness band (88–96 °C / 190–205 °F, target 93 °C / 200 °F), the four book figures sit inside the band and the 160 °F figure clears the cut's USDA safety floor of 63 °C (145 °F) but sits well below it; the seventh record gives no number at all. The divergence is a difference of convention and of who is watching the pot: the book records build a probe into the method and state both a pull and a post-rest serving temperature, while the three US slow-cooker pages are written for cooks who time the cook and judge with a fork — and record 6 states its 71 °C for meat it calls "not falling off the bone". `recommended_doneness: pulled` is the key this leaf supports and the figure the four independent traditions agree on; the 160 °F voice is one producer's site, not a separate tradition, so it is recorded as a disagreement outside the band and not averaged.
+
+## What makes this method special
+
+An electric slow cooker is a sealed ceramic crock that holds its liquid at roughly 85–95 °C on LOW for hours with no monitoring and almost no evaporation, so the shank cooks in a humid, steam-tight environment where heat reaches the meat by conduction from the liquid and the connective-tissue ring unwinds into gelatin steadily rather than sharply. Because nothing in the crock can rise above the boiling point of the liquid, the surface of the meat never browns: the Maillard browning and crust an oven braise builds simply cannot form, which is why searing the shanks in a pan before they go in is the only browning the dish will get. The surrounding liquid buffers the crock against temperature swings, so carryover is effectively zero and the end point is set by time and tissue feel rather than by a rest calculation. The sealed environment also means no reduction: the marrow renders into a sauce that stays thin, and the glossy finish has to be built separately in a saucepan. The method therefore needs no doneness band of its own — the cut's `pulled` band (88–96 °C) still describes the shank — but the thermometer is optional here: the four book pages state both a pull and a post-rest serving figure, the two Rumba Meats pages state 160 °F (71 °C) only, and record 7 decides by the clock and a fork.
+
+---
+
 ## Tradition coverage and temperature discussion
 
 | Record | Tradition | Group | Stated pull |
@@ -323,7 +347,15 @@ The slow cooker turns cross-cut beef shank into spoon-tender, gelatin-rich meat 
 - EN `slow cooker beef shank Moroccan tagine recipe`; `Taste of Maroc slow cooker beef shank tagine recipe` — no Moroccan slow-cooker beef shank recipe from a Moroccan-food author was found; the only Group C match is the US butcher-shop recipe now recorded as record 7.
 - TR/FA/NG `Turkish slow cooker beef shank recipe`; `Persian slow cooker beef shank recipe mahiche`; `slow cooker beef shank Nigerian recipe` — nothing usable; lamb shanks and pot braises only.
 
+**Negative searches (2026-12-16)** — Group C numeric gap
+- EN `Moroccan slow cooker beef shank recipe internal temperature`; `"slow cooker" "beef shank" Moroccan recipe "internal temperature"`; `"Moroccan beef" slow cooker shank "cook until" "205°F" OR "200°F" crockpot`; `slow cooker beef shank recipe "until the meat reaches" internal temperature site:tasteofhome.com OR site:foodnetwork.com OR site:allrecipes.com`; `Taste of Home slow cooker beef shank recipe`; `osso buco slow cooker beef shank "195" OR "200" degrees tested recipe author` — no Moroccan, Arabic or Turkish slow-cooker beef shank recipe stating an internal temperature was returned; Chef Ali's Whitt's Place page (record 7) remains the only Group C page for this method.
+- AR `"قدر الطبخ البطيء" لحم موزة وصفة` — negative: no Arabic-language slow-cooker beef shank recipe returned.
+- TR `"yavaş pişirici" dana incik tarif`; `incik yavaş pişirici tarif` — negative: no Turkish-language slow-cooker beef shank recipe returned.
+- Seen in the returned results and not filed: runningtbeef.com "Beef Shank Tacos – Slow Cooker" (published 14 January 2025; "Cook on low 6-8 hours until meat is tender or falling off the bone ( this is usually at an internal temp of approx. 205 F)") — American producer page with no named author, shredded-taco use, and the leaf's American slot already held; cooklikemom.net "Slow Cooker Beef Shank Recipe" (published 12 March 2026; 195–205 °F / 90–96 °C) — no named author, rejected under the source rubric; bbqhustle.com (no numeric end point) and glp1lizardbites.com (first-name byline only, no numeric end point) — rejected. thinkbeef.ca "Moroccan Beef Shank Tagine Style" (Chef Bradley Yip, published 16 July 2025) is Group C Moroccan but a 325 °F oven or stovetop braise — wrong method for this leaf (filed on the braise leaf as record 5).
+
 > ⚠️ **Uncertainty**: the group spread is now closed (A, B, C, D), but the Group C record states no internal temperature, so no Group C kitchen on this leaf contributes a number. The only two numeric figures outside the book band are 160 °F (71 °C) from two pages of the same producer site, which is a single source voice, not two independent traditions. No numeric figure has been averaged, converted or invented.
+
+**Status (2026-12-16)**: `## Temperature consensus` and `## What makes this method special` are now written from the figures already in this leaf. No record was added, replaced or removed, so the counts above stand (7 records, 6 numeric, 1 non-numeric comparator, groups A, B, C, D) and `culinary_groups: [A, B, C, D]` is unchanged. The Group C numeric gap is kept as a recorded uncertainty — searched in English, Arabic and Turkish this pass, not filled by invention. The leaf's warning marker matches the cut file's `⚠️ COLLECTION INCOMPLETE` row: this leaf is still incomplete for Group C numeric evidence.
 
 ## Tree position
 

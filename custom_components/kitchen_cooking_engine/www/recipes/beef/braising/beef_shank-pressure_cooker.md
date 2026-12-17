@@ -12,6 +12,7 @@ carryover_temp_c: 2
 culinary_groups: [A, B, C, D]
 -->
 # Beef Shank × Pressure Cooker — Recipe Temperature Research
+> ⚠️ **STATUS: COLLECTION INCOMPLETE** — this leaf holds **10 full source recipes** (Groups A, B, C, D) and **1 stated doneness internal temperature** (record 10, Rumba Meats: 160 °F / 71 °C, below the cut's 88–96 °C `pulled` band). With one numeric source it stays under the 3-numeric-source analysis gate, so `## Temperature consensus` compares timings and cues rather than opening a °C range (`RECIPE_ANALYSIS_TOR.md`, Purpose; Verification Step 2).
 
 ## Cut profile
 
@@ -20,10 +21,10 @@ four hours for happens in 30–50 minutes at full pressure (up to 60 minutes for
 drives moisture into the connective tissue. The cut suits the method completely — dense shank is exactly the kind
 of muscle that rewards pressure rather than punishes it, and the marrow bone gives the sauce its body while the
 slices keep their shape under the string. Carryover is zero: the meat stays in the pot until the pressure is
-released, and the nine records below all rest it in the sauce, not on a board.
+released, and the ten records below all rest it in the sauce, not on a board.
 
-The finding of this leaf is what the records do *not* say. Nine pages, nine timings, and **not one of them probes the meat**. Pressure cooking is timed by the clock and judged by feel in every source here — a fork, tongs, a knife or "pulls off the bone"; the probe has no
-part in the method as these cooks practise it, and that silence is the open question this leaf leaves behind.
+The finding of this leaf is mostly about what the records do *not* say. Ten pages, ten timings, and **only one of them states a probe figure**: Rumba Meats (record 10) gives 160 °F (71 °C) as the shanks come out of the sauce, beside the cue "Meat is soft and will break up with fork".
+The other nine are timed by the clock and judged by feel — a fork, tongs, a knife or "pulls off the bone" — so the probe still has almost no part in the method as these cooks practise it. That single-page figure sits below the cut's 88–96 °C `pulled` band and is recorded as stated, not averaged; the absence of a second number is the open question this leaf leaves behind.
 
 ## Styckesprofil
 
@@ -31,8 +32,7 @@ Tryckkokaren är genvägen för oxlägget: samma omvandling av kollagen till gel
 fyra timmar för tar 30–50 minuter vid fullt tryck (upp till 60 minuter för mycket tjocka lägg), eftersom den slutna grytan håller vätskan över 100 °C och
 driver in fukt i bindväven. Lägget passar metoden helt och hållet, och märgbenet ger såsen kropp medan skivorna
 håller formen tack vare snöret runt dem. Eftervärmningen är noll: köttet står kvar i grytan tills trycket släppts.
-Ingen av de nio sidorna mäter innertemperaturen — de tidsstyr och bedömer känslan (gaffel, tång, kniv eller att köttet lossnar från benet), och den tystnaden är den
-öppna fråga som det här bladet lämnar efter sig.
+Bara en av de tio sidorna anger en innertemperatur: Rumba Meats (recept 10) ger 160 °F (71 °C) när läggen tas ur såsen, tillsammans med källans känselprov att köttet är mört och går att dra isär med gaffel. De övriga nio tidsstyr och bedömer känslan (gaffel, tång, kniv eller att köttet lossnar från benet). Den siffran ligger under styckets 88–96 °C-band för `pulled` och vägs inte samman med något annat; avsaknaden av en andra siffra är den öppna fråga som det här bladet lämnar efter sig.
 
 ## Source recipes
 
@@ -327,14 +327,59 @@ immediately, with no natural release at all — the opposite end of the leaf's r
 5. Add the sour cream, salt and pepper.
 6. Put the shanks into the pressure-cooker vessel, pour the mushroom sauce over them and add one cup of warm water.
 7. Switch on the pressure cooker and cook **under pressure 50 minutes**.
-**Pull temperature: not stated by source.** No fork, knife or tongs test is given at all — the page stops at the 50-minute timer, so the leaf's nine records still carry no probe figure.
+**Pull temperature: not stated by source.** No fork, knife or tongs test is given at all — the page stops at the 50-minute timer, so this record carries no probe figure.
 **What the source adds**: the leaf's first Group D record, and the only one that pressure-braises shank in a sour-cream and mushroom sauce — a Russian home-kitchen idiom rather than an Italian osso buco. It gives one plain 50 minutes with no thickness split, no cooker-type offset and no release instruction, which sits at the top of the leaf's 30–50 minute band with no stated end point.
+
+---
+
+### 10. Instant Pot® Hind Shank Salsa — Sonila Zarate (Rumba Meats)
+**Source**: Sonila Zarate, "Instant Pot® Hind Shank Salsa", Rumba Meats® (Cargill) *La Familia* recipe series; https://rumbameats.com/lafamilia/instant-pot-hind-shank-salsa (fetched 2026-12-16; published 28 January 2021 per the page's index date — the fetched page carries no visible date).
+**Tradition**: American brand recipe programme (a Cargill beef brand's blogger series), written by an Albanian-born, Miami-based home cook — an Italian-American hind-shank pasta sauce · **Culinary Group B**. **Source strength**: brand recipe page with a named author ("Original Blog & Recipe by Sonila Zarate"). **Serves**: 6 · **Prep**: 20 min · **Cook**: 40 min total (of which 30 min at pressure)
+
+**Temperature guidance** (as the source states it):
+- "Change setting from saute to pressure on high, meat setting. Set for 30 minutes and close lid. Follow safety instructions of your pressure cooker model. Keep in mind that pressure cooker might take 5 minutes or so to pressurize, then the 30-minute countdown will start."
+- "Once cooked, let the pressure cooker depressurize slowly by itself or use steam valve carefully to do it yourself."
+- **Doneness internal temperature: "Internal temperature should be 160°"** — stated by the source at step 11, at the moment the shanks and bones come out of the sauce, alongside the cue "Meat is soft and will break up with fork."
+- This is the leaf's only doneness figure that is not a regulator safety floor; it sits above the USDA FSIS 145 °F floor quoted by Shipley Farms (record 8).
+
+**Ingredients**
+- Rumba Meats® beef cross-cut hind shank — 2 packages (the page's own quantity; no weight given)
+- 5 tomatoes on the vine (soft), puréed
+- 5 garlic cloves, minced
+- 1 yellow onion (medium to big), chopped
+- 1 cup fresh parsley (packed)
+- 3–4 fresh basil leaves
+- 1 green bell pepper
+- 2–3 bay leaves
+- 1 cup chicken stock
+- 3 tbsp extra-virgin olive oil (2 tbsp for searing, 1 tbsp for the vegetables)
+- 1 tsp salt, ½ tsp black pepper (both "adjust to taste")
+- 3 tbsp tomato paste
+- 1 cup green peas (steamed, to serve)
+- 5 oz grated parmesan cheese (to serve, "use to taste")
+
+**Method**
+1. Make sure the hind shanks are thawed.
+2. Prep: wash the tomatoes and green pepper, peel and chop the onion, chop the green bell pepper, mince the garlic, and purée the tomatoes in a food processor.
+3. Unpack the hind shanks and pat them dry with paper towel.
+4. Pressure cooker on **sauté**: brown the shanks on both sides in 2 tbsp olive oil, in sets of two; set aside and cover.
+5. Add the last spoonful of olive oil; sauté the chopped onion and garlic until translucent.
+6. Add the green bell pepper and keep sautéing, mixing with a wooden spoon so the vegetables do not stick to the bottom.
+7. Add the puréed tomatoes, parsley and basil and stir so everything incorporates.
+8. Add the stock, bay leaves, salt, pepper and tomato paste, mix, then return the shanks and push them down so they are covered with sauce.
+9. Switch from sauté to **pressure, high, "meat" setting; 30 minutes**, close the lid (allow about 5 minutes to pressurise before the 30-minute countdown starts).
+10. Vent slowly by itself, or use the steam valve carefully.
+11. Remove the shanks and bones from the sauce. **Pull at 160 °F** (71 °C — converted; the source states Fahrenheit only): "Internal temperature should be 160°", and the meat is "soft and will break up with fork". Cut into bite-size pieces or shred with a fork, return the meat to the sauce, stir and check the salt.
+    Final serving temperature: **not stated by source** (sauce-napped pasta with green peas and parmesan).
+12. Serve the sauce over pasta of your choice; top with steamed green peas and freshly grated parmesan.
+
+**What the source adds**: it closes the gap this leaf was opened for — the first record of the ten to state a **doneness internal temperature (160 °F)** for pressure-cooked beef shank, and the first to pair a probe figure with the fork test rather than the fork alone. Its 30 minutes at high pressure ties DadCooksDinner's 30-minute stovetop time as the shortest on the leaf, it is the only record that names a device *preset* ("meat" setting) instead of a pressure level alone, and it is the only one that leaves the release to the cook's choice ("slowly by itself or use steam valve carefully") instead of prescribing natural or quick. It is also the only record where the shank is pressure-cooked whole in a fresh-tomato, basil and parsley sauce and then shredded back in for pasta.
 
 ---
 
 ## Temperature consensus
 
-Nine records, nine timings, and no probe among them.
+Ten records, ten timings, and one stated doneness internal temperature among them.
 
 | Source | Cooker | Pressure time | Release | Stated internal temperature |
 |---|---|---|---|---|
@@ -347,21 +392,18 @@ Nine records, nine timings, and no probe among them.
 | I Heart Umami (Taiwanese) | Instant Pot | 35 min | 25–30 min natural | none — "gentle resistance" (sliceable intent) |
 | Shipley Farms | electric / stovetop | 50 min (45 small, 60 thick; −10 stovetop) | 20 min natural, then quick | none for doneness; quotes USDA FSIS 145 °F safety floor |
 | Koolinar (Rogozin, Russian) | скороварка (type not stated) | 50 min | not stated | none — no test given |
+| Rumba Meats (Sonila Zarate) | Instant Pot, high, "meat" preset | 30 min | by itself or via steam valve (no time stated) | **160 °F / 71 °C** — the leaf's only doneness figure, stated at the pull (step 11) |
 
-**Consensus**: **30–50 minutes at high pressure for standard-thickness shanks, up to 60 minutes for very thick ones (spread 30 minutes; about 10 minutes less in a
-stovetop cooker), plus 0–30 minutes of natural release, and feel (not a thermometer) as the only test.** The spread is 30 minutes of
-pressure time, 30 minutes of release and two different doneness intents — fork-tender / falling off the bone
-(Nihari, Shipley Farms, the Italian-osso-buco records) against deliberately firm and sliceable for a chilled
-Taiwanese appetiser (I Heart Umami: 35 minutes, 25–30 minutes natural release, an explicit warning against quick
-release). No page states a doneness internal temperature, and the one regulator figure on the leaf (USDA FSIS
-145 °F, quoted by Shipley Farms) is a safety floor, not an end point. The new Group D page (Koolinar) sits at 50 minutes inside the band and states neither a release time nor any test, so the consensus range and the "feel, not a thermometer" finding are unchanged.
+**Consensus**: **30–50 minutes at high pressure for standard-thickness shanks, up to 60 minutes for very thick ones (spread 30 minutes; about 10 minutes less in a stovetop cooker), plus 0–30 minutes of natural release, and — in nine of the ten records — feel rather than a thermometer as the test.** The spread is 30 minutes of pressure time, 30 minutes of release and two different doneness intents — fork-tender / falling off the bone (Nihari, Shipley Farms, the Italian-osso-buco records) against deliberately firm and sliceable for a chilled Taiwanese appetiser (I Heart Umami: 35 minutes, 25–30 minutes natural release, an explicit warning against quick release).
+One page now states a doneness internal temperature: Rumba Meats (record 10) gives **160 °F (71 °C)** at step 11, when the shanks and bones come out of the sauce, beside the cue "Meat is soft and will break up with fork." It is a single-page figure, **below the cut's 88–96 °C (190–205 °F) `pulled` band**, recorded as stated and not averaged with anything; one numeric source cannot open a consensus range (the analysis gate needs three, `RECIPE_ANALYSIS_TOR.md`). The other regulator figure on the leaf (USDA FSIS 145 °F, quoted by Shipley Farms) is a safety floor, not an end point.
+The Group D page (Koolinar) sits at 50 minutes inside the band and states neither a release time nor any test, so the timing range and the "feel, not a thermometer" finding are otherwise unchanged.
 
-**Gate note**: none of the nine records states a doneness internal temperature; DadCooksDinner is kept for its
+**Gate note**: one of the ten records states a doneness internal temperature — Rumba Meats (record 10), 160 °F (71 °C) at the pull — and the other nine state none. The leaf therefore holds one numeric source, stays below the 3-numeric-source analysis gate and opens no consensus range (`RECIPE_ANALYSIS_TOR.md`, Purpose; Verification Step 2). DadCooksDinner is kept for its
 two cooker timings and Shipley Farms for its thickness-based timings and its quoted USDA FSIS 145 °F safety
-floor. All nine are complete recipes with quantities and steps, so they pass the collection gate; they simply
-carry no numeric end point.
+floor. All ten are complete recipes with quantities and steps, so they pass the collection gate; nine carry no numeric end point and one carries a single-page figure below the cut's `pulled` band, so the leaf stays ⚠️ COLLECTION INCOMPLETE.
 
-**Group spread**: five Group B pages (DadCooksDinner, American; MadGuru's Italian page; Canadian Food Focus, Canadian; Simply Delicious, South African publication of an Italian dish; Shipley Farms, American farm page), two Group A pages (Pakistani nihari, Taiwanese braised shank), one Group C Moroccan page, one Group D page (Koolinar, Russian home cooking).
+**Group spread**: six Group B pages (DadCooksDinner, American; MadGuru's Italian page; Canadian Food Focus, Canadian; Simply Delicious, South African publication of an Italian dish; Shipley Farms, American farm page; Rumba Meats, American brand page), two Group A pages (Pakistani nihari, Taiwanese braised shank), one Group C Moroccan page, one Group D page (Koolinar, Russian home cooking).
+**Cut boundary for records 2 and 3**: both MadGuru pages cook **veal** shank slices (osso buco), not beef shank; the boundary is recorded here as a fact about the two records, and record 2's page states the beef adjustment itself ("Extend the pressure time to 40-45 minutes"). No earlier record has been altered.
 The Group D record is now filled: Rogozin braises голяшки in a sour-cream and mushroom sauce, 50 minutes under pressure, with no stated release, temperature or doneness test.
 
 ## Search log — Group D pass (2026-12-15)
@@ -387,9 +429,32 @@ The Group D record is now filled: Rogozin braises голяшки in a sour-cream
 - Koolinar states no pressure level (only «под давлением»), no release instruction, no cooker type (stovetop or electric), no doneness cue and no internal temperature; flour, salt, pepper and oil are listed without amounts, and the page's servings field reads 1 portion. Re-fetched 2026-12-15 on the non-www host: the 50-minute statement is confirmed verbatim, so the record stands unchanged and no verification limit remains.
 - Group D is not a guess: the page is a Russian-language Russian home recipe filed under «Кухня: Домашняя».
 
+## Search log — Group B pass (2026-12-16)
+
+**Accepted (record 10 above)**: Rumba Meats® / Sonila Zarate, "Instant Pot® Hind Shank Salsa" — https://rumbameats.com/lafamilia/instant-pot-hind-shank-salsa (fetched 2026-12-16) — Group B, 30 min high pressure on the device's "meat" preset, release left to the cook, and the leaf's only stated doneness figure, "Internal temperature should be 160°" (160 °F / 71 °C) with "Meat is soft and will break up with fork."
+
+**Rejected this pass**:
+- Kitchendemy, "How to Cook Beef Shank in Pressure Cooker? – Complete Guide" — an AI-style how-to overview with conflicting sibling pages; rejected as AI-generated/unverifiable.
+- EasyCleanCook — anonymous SEO page; no named author or publication.
+- Grillfuerst and Grillcenter-Nord — oven/grill Kerntemperatur charts only, no pressure cooker and no recipe; a temperature chart is not a recipe record.
+- Fork To Spoon, Ninja Foodi osso buco — its 120 °F is a reheating target, not a doneness figure.
+- Shipley Farms, "Osso Buco in the Instant Pot" — quotes only the USDA FSIS 145 °F safety floor and comes from the same farm as record 8.
+- German pressure-cooker shank recipes suppenkochen.de, gernekochen.de, kochtrotz.de, mampfness.de, pfefferrind.de — no internal temperature stated.
+
+**Negative searches (2026-12-16)**:
+- German: `Beinscheiben Schnellkochtopf Rezept Kerntemperatur`, `Beinscheibe Druckkochtopf "Kerntemperatur" Rezept`, `Beinscheibe Schnellkochtopf Rezept Thermometer Kerntemperatur 90 Grad` — no German pressure-cooker beef shank recipe stating a core temperature.
+- Italian: `ossobuco pentola a pressione ricetta temperatura interna carne`, `"ossobuco" "pentola a pressione" ricetta temperatura interna 90 gradi` — nothing.
+- Russian: `говяжья голяшка скороварка "градусов" готовность температура внутри`, `голяшка скороварка рецепт термометр "градусов" температура мяса` — nothing.
+- English: `pressure cooker beef shank internal temperature recipe`, `Instant Pot osso buco beef shank "internal temperature" 200°F tender`, `pressure cooker beef shank recipe "until it reaches" degrees thermometer`, `"pressure cooker" "beef shank" recipe "195°F" OR "200°F" OR "205°F"` — one qualifying hit only (Rumba Meats, record 10).
+
+**Still open**:
+- Record 9 (Koolinar, Rogozin) still lacks a pressure level, release time, cooker type, doneness cue and some quantities (flour, salt, pepper, oil); those fields stay open as recorded and were not filled in.
+- Records 2 and 3 (MadGuru) cook veal shank slices, not beef shank; the veal/beef boundary is recorded, not rewritten.
+- The one stated doneness figure (160 °F / 71 °C) sits below the cut's 88–96 °C `pulled` band and above the USDA FSIS 145 °F safety floor quoted in record 8; no figure has been averaged, converted or invented, and the leaf still cannot open a consensus range (1 of the 3 numeric sources the gate requires).
+
 ## Summary
 
-Pressure cooking turns cross-cut beef shank fork-tender in 30–60 minutes at high pressure plus 0–30 minutes of natural release, with the marrow melting into the sauce and the slices holding shape under their string. It is the fastest route to the same collagen conversion a braise needs hours for, and the nine records here are timed by the clock and judged by feel rather than by a probe. Choose it when time is short and the sauce matters; choose a low oven braise when you want a slower, more concentrated sauce.
+Pressure cooking turns cross-cut beef shank fork-tender in 30–60 minutes at high pressure plus 0–30 minutes of natural release, with the marrow melting into the sauce and the slices holding shape under their string. It is the fastest route to the same collagen conversion a braise needs hours for, and nine of the ten records here are timed by the clock and judged by feel rather than by a probe; the single stated probe figure is below the cut's `pulled` band and was not averaged. Choose it when time is short and the sauce matters; choose a low oven braise when you want a slower, more concentrated sauce.
 
 ## Tree position
 
