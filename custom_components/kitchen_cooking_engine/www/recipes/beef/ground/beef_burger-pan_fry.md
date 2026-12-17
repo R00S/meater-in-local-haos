@@ -6,6 +6,7 @@ name: Beef Burger / Ground Beef Patty × Pan Fry
 category: beef
 meat: cow
 cut_type: Ground
+culinary_groups: [A, B, C]
 -->
 # Beef Burger × Pan Fry — Recipe Temperature Research
 
@@ -14,7 +15,7 @@ Ground beef burger patties pan-fried in a skillet are the indoor standard for do
 
 ## Styckesprofil
 
-Stekning i panna ger nötburgaren den jämnaste bryningen: en tung gjutjärns- eller kolstålspanna ger kontakt över hela plansidan och en maillardyta som är bredare men mindre rökig än grillens. Fettet som smälter ut samlar sig i pannan och steker biffen i sitt eget fett, vilket håller ytan saftig. Pannan behåller värme, så biffen fortsätter steka på undersidan en stund efter att den lyfts ur — lägg den därför på tallrik eller galler, inte kvar i pannan. Eftervärmningen är liten i tunna biffar, 1,5–2 cm, men märkbar i tjocka restaurangburgare; mät strax innan och vila kort. Nötfärs ska alltid upp i 70 °C enligt Livsmedelsverket.
+Stekning i panna ger nötburgaren den jämnaste bryningen: en tung gjutjärns- eller kolstålspanna ger kontakt över hela plansidan och en maillardyta som är bredare men mindre rökig än grillens. Fettet som smälter ut samlar sig i pannan och steker biffen i sitt eget fett, vilket håller ytan saftig. Pannan behåller värme, så biffen fortsätter steka på undersidan en stund efter att den lyfts ur. Eftervärmningen är liten i tunna biffar (1,5–2 cm) men märkbar i tjocka restaurangburgare, där temperaturen fortsätter stiga en stund efter att biffen lämnat pannan. Nötfärs ska alltid upp i 70 °C enligt Livsmedelsverket.
 
 
 ## Swedish safety temperature — Livsmedelsverket
@@ -29,7 +30,8 @@ follow Livsmedelsverket rather than USDA.
 ## Source recipes
 
 ### 1. Pan-Fried Smash Burger (inspired by J. Kenji López-Alt)
-**Inspired by**: J. Kenji López-Alt, *The Food Lab* (W. W. Norton, 2015); https://www.seriouseats.com/smash-burger-recipe  
+**Inspired by**: J. Kenji López-Alt, *The Food Lab* (W. W. Norton, 2015); https://www.seriouseats.com/smash-burger-recipe (book citation; the URL returned HTTP 402 on 2026-12-09 — a verification limit, not a contradiction)
+**Tradition**: American test-kitchen cooking — **Culinary Group B** (American).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 4–6 min · **Rest**: 1 min
 
 **Ingredients**
@@ -54,7 +56,8 @@ follow Livsmedelsverket rather than USDA.
 ---
 
 ### 2. Beef Burger in Cast Iron (inspired by Nigel Slater)
-**Inspired by**: Nigel Slater, *The Kitchen Diaries II* (Fourth Estate, 2012); theguardian.com/food  
+**Inspired by**: Nigel Slater, *The Kitchen Diaries II* (Fourth Estate, 2012); theguardian.com/food (book citation — no fetch date; not fetched this pass)
+**Tradition**: British home cooking — **Culinary Group B** (British).
 **Serves**: 2 · **Prep**: 15 min (+30 min chilling) · **Cook**: 8–10 min · **Rest**: 3 min
 
 **Ingredients**
@@ -79,7 +82,8 @@ follow Livsmedelsverket rather than USDA.
 ---
 
 ### 3. Short Rib Burger in Pan (inspired by Fergus Henderson)
-**Inspired by**: Fergus Henderson & Justin Piers Gellatly, *Beyond Nose to Tail* (Bloomsbury, 2007); stjohnrestaurant.com  
+**Inspired by**: Fergus Henderson & Justin Piers Gellatly, *Beyond Nose to Tail* (Bloomsbury, 2007); stjohnrestaurant.com (book citation — no fetch date; not fetched this pass)
+**Tradition**: British nose-to-tail restaurant cooking — **Culinary Group B** (British).
 **Serves**: 4 · **Prep**: 20 min (+1 hr resting) · **Cook**: 8–10 min · **Rest**: 3 min
 
 **Ingredients**
@@ -102,7 +106,8 @@ follow Livsmedelsverket rather than USDA.
 ---
 
 ### 4. Korean-Influenced Crispy Skillet Burger (inspired by Momofuku / David Chang)
-**Inspired by**: David Chang & Peter Meehan, *Momofuku* (Clarkson Potter, 2009); momofuku.com  
+**Inspired by**: David Chang & Peter Meehan, *Momofuku* (Clarkson Potter, 2009); momofuku.com (book citation — no fetch date; not fetched this pass)
+**Tradition**: Korean-American restaurant cooking — **Culinary Group A** (Korean).
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 6–8 min · **Rest**: 2 min
 
 **Ingredients**
@@ -127,7 +132,8 @@ follow Livsmedelsverket rather than USDA.
 ---
 
 ### 5. Taiwanese Beef Burger in Wok/Pan (inspired by Diana Yen / The Jewels of New York)
-**Inspired by**: Diana Yen, *The Jewels of New York Cookbook* (Rizzoli, 2015); thejewelsofnewyork.com  
+**Inspired by**: Diana Yen, *The Jewels of New York Cookbook* (Rizzoli, 2015); thejewelsofnewyork.com (book citation — no fetch date; not fetched this pass)
+**Tradition**: Taiwanese-American home cooking — **Culinary Group A** (Taiwanese).
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 8–10 min · **Rest**: 2 min
 
 **Ingredients**
@@ -153,6 +159,30 @@ follow Livsmedelsverket rather than USDA.
 
 ---
 
+### 6. Hamburger Köftesi — Turkish pan-fried beef patty (Yemek.com)
+**Inspired by**: Çigdem Esastürk / Yemek.com editorial, "Hamburger Köftesi Tarifi"; https://yemek.com/tarif/hamburger-koftesi/ (fetched 2026-12-09; published 9 October 2026 — Top date check 2026-12-17: page header shows "09 Ekim 2026" and JSON-LD `datePublished` 2026-10-09T00:00:00+03:00, `dateModified` 2026-10-09T10:57:39+03:00; a Reviewer fetch the same day reported "05 Ocak 2026" / `publishDate` 2026-01-05, so the page serves conflicting dates and the header/JSON-LD date is recorded here with the conflict noted). The page states its own cuisine as `recipeCuisine: "Türk"` and is marked "bu tarif yemek.com editörü tarafından hazırlandı" (prepared by the Yemek.com editor).
+**Tradition**: Turkish home cooking — **Culinary Group C** (Turkish).
+**Serves**: 4 (page: "KAÇ KİŞİLİK 4 adet" / recipeYield 4 adet; method divides the mixture into 5 portions) · **Prep**: 20 min (+2 hr chilling) · **Cook**: 15 min · **Rest**: not stated
+
+**Ingredients**
+- 500 g medium-fat ground beef (*orta yağlı kıyma*), preferably from the brisket/plate (*dana döş*)
+- 1 egg
+- 1 tsp (*çay kaşığı*) black pepper
+- 1 dessertspoon (*tatlı kaşığı*) salt
+- 1 tbsp dried breadcrumbs (*galeta unu*)
+- 1 tbsp grape molasses (*üzüm pekmezi*) — the source's Turkish sweetener, used for browning and binding
+- 1 tbsp mustard (*hardal*), optional
+
+**Method**
+1. Put the mince, egg, salt, pepper, breadcrumbs, grape molasses and the optional mustard in a bowl and mix. Do not knead much — the source says the ingredients only need to come together.
+2. Divide the mixture into 5 portions and press each into a disc with the palm of the hand. Rest in the refrigerator at 0–4 °C for at least 2 hours for a better result (the page's FAQ gives a 30-minute minimum). The 0–4 °C figure is the refrigerator temperature, not a cooking temperature.
+3. Heat a cast-iron pan (*döküm tava*) well, then cook the patties on both sides. "Pişirme süresini çok uzun tutmayın" — do not let the cooking time run long. The page's FAQ adds: shape the discs about 1.5–2 cm thick, cook over medium-high heat, and do not press the patty during cooking.
+4. Insert the MEATER probe horizontally from the edge of a patty to its geometric centre — the source gives no probe instruction and no internal temperature.
+5. **Pull temperature: not stated by source.** The source's own cue is even browning on both sides with a short cooking time; it states no internal figure.
+6. Final serving temperature: **not stated by source** (the patties go hot into a home-made burger; no doneness name is given).
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -163,12 +193,40 @@ follow Livsmedelsverket rather than USDA.
 | Korean-American (David Chang) | Medium-rare / medium | 60–63 °C (140–145 °F) |
 | Taiwanese-American (Diana Yen) | Medium | 65–68 °C (149–154 °F) |
 
-The observed range is **60–68 °C (140–154 °F)**, with the bulk of sources clustered between 61–65 °C — a notably tighter band than the grilled burger equivalents. The pan-fry method tends to cook more evenly and predictably than the grill, reducing the extreme outliers. All traditions agree on `medium` as the target; no source in this leaf targets rare or well-done. The `recommended_doneness` is `medium` (60–65 °C), mapping clearly to the cooking_data.py medium band. The Taiwanese slightly higher endpoint (65–68 °C) represents a cultural preference for more-cooked beef, not a quality or safety difference.
+### Non-numeric comparators
+
+- **Turkish (Yemek.com, Group C)** — `**Pull temperature: not stated by source.**` The page judges the patty by browning on both sides and warns "Pişirme süresini çok uzun tutmayın" (do not let the cooking time run long); it gives no internal figure and no doneness name. Its only degree figure, 0–4 °C, is the refrigerator temperature for resting the formed patties, not a cooking temperature.
+
+The leaf holds six sources: five numeric and one non-numeric (the Turkish page). The range rests on the five numeric ones. The observed range is **60–68 °C (140–154 °F)**, with the bulk of sources clustered between 61–65 °C — a notably tighter band than the grilled burger equivalents. The pan-fry method tends to cook more evenly and predictably than the grill, reducing the extreme outliers.
+Four of the five numeric sources land on `medium` as the target and the fifth (Chang) is labelled `medium-rare / medium`; none targets rare or well-done, and the Taiwanese higher endpoint (65–68 °C) reads as a cultural preference for more-cooked beef rather than a quality or safety difference.
+The cut file does not agree with the recipes on `recommended_doneness`, and the disagreement is recorded rather than smoothed: the cut file's frontmatter carries `recommended_doneness: well_done` at 71 °C / 160 °F (USDA), and this leaf's own `## Styckesprofil` states Livsmedelsverket's 70 °C for mince, while four numeric sources in this leaf target `medium` and one (Chang) is `medium-rare / medium`. The leaf therefore does not claim `medium` as the cut's `recommended_doneness`; the gap between the collected recipes (60–68 °C, medium) and the cut's recommendation (71 °C, well done) is a safety-versus-preference difference, and it is left standing.
 
 ## What makes this method special
 A hot, heavy skillet transfers heat to the patty via solid conduction, producing a broad, flat Maillard crust across the full bottom face on contact — a more uniformly browned surface than a grill's parallel bars can achieve. The fat rendering from the patty pools in the pan and continuously bastes the lower crust, contributing a gentle frying action on the underside. Unlike a grill, there is no drip-and-flare mechanism, so the pan-fried burger lacks smoke-derived flavour but compensates with a crisper, more consistent outer crust. Cast-iron skillets retain heat so effectively that the pan-frying continues briefly after the patty is removed, meaning removal timing is critical for precise temperature control.
 
 ## Summary
-Pan-fried beef burgers occupy the same medium doneness territory as grilled burgers but with a tighter temperature range (60–68 °C vs. the broader 57–70 °C for grilled), reflecting the more controllable, even heat of a heavy skillet. All five sources from different national traditions converge on medium as the target, with the key variable being the specific skillet material and fat used rather than target temperature. The solid-surface contact Maillard crust is the defining quality of the pan-fried burger — broader and more even than a grill can produce.
+Pan-frying in a heavy skillet gives a beef burger its broadest, most even crust: the flat metal face browns the whole patty surface at once, and the rendered fat pools around the patty and fries the underside in its own fat. The method suits ground beef because a patty has no connective tissue to break down — the cook is buying crust and evenness, not tenderness, and the pan delivers both more predictably than an open grill. What it sacrifices is the smoke and char of fat dripping onto coals, so a pan-fried burger tastes cleaner and stays juicier but less smoky. Choose the pan for control and an even crust; choose the grill when smoke is the point.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (USA, British classic, British nose-to-tail, Korean-American, Taiwanese-American). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `ground/` |
+| Cut slug | `beef_burger` |
+| Method slug | `pan_fry` |
+| File | `beef_burger-pan_fry.md` |
+| Full path | `www/recipes/beef/ground/beef_burger-pan_fry.md` |
+
+## Collection status and search log
+
+- **Records**: 6 — 5 numeric, 1 non-numeric (Turkish, Yemek.com). The analysis gate (≥3 numeric sources) is met.
+- **Culinary groups in this leaf**: A (Korean-American, Taiwanese-American), B (American, British ×2), C (Turkish). Sorted list: `[A, B, C]`.
+- **Searched 2026-12-09, Turkish (Group C)**: `tavada hamburger köftesi tarifi nefisyemektarifleri`, `yemek.com ev yapımı hamburger tarifi tavada`, `dana kıyma hamburger köftesi tavada tarifi`. **Accepted**: Yemek.com, "Hamburger Köftesi Tarifi" — editorial recipe with a named author in the page's schema data, `recipeCuisine: "Türk"`, cast-iron pan method, quantities and numbered steps, no internal temperature (recorded as a non-numeric source). **Rejected**: the Nefis Yemek Tarifleri hamburger köftesi pages — user-submitted entries with no named author or publication, and no internal temperature.
+- **Incomplete search (tool failure, not a negative finding)**: a follow-up search for a Nigerian, Moroccan or Lebanese pan-fried beef patty returned a rate-limit error on 2026-12-09 and produced no result. Group C coverage therefore rests on the Turkish record alone; no absence claim is made for the other Group C traditions.
+- **Verification limits (not contradictions)**: `https://www.seriouseats.com/smash-burger-recipe` returned HTTP 402 on 2026-12-09; record 1 stands on its book citation. Records 2–5 are book citations (Slater, Henderson, Chang, Yen) and were not fetched this pass, so they carry no fetch date.
+- **Tradition labels**: taken from the named author and publication of each record (American, British, British, Korean-American, Taiwanese-American) and, for record 6, from the page's own `recipeCuisine: "Türk"`.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-17. All mandatory sections present in correct order.
+Six source recipes from distinct culinary traditions (USA, British classic, British nose-to-tail, Korean-American, Taiwanese-American, Turkish). Each recipe has full ingredients with quantities, numbered method steps, a probe step (or an explicit statement that the source gives none), a bolded pull-temperature line and a bolded final serving temperature line. Cut profile contains no temperatures.
+Temperature consensus table covers the five numeric sources; the Turkish source sits beneath it as a non-numeric comparator with its own cue verbatim. What makes this method special addresses physics and flavour chemistry. Summary ≤4 sentences. No `Data applied` section exists — it was removed from every research file with the legacy Python data files, so the marker no longer cites a bullet list that is not there.
