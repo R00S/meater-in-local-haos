@@ -5,11 +5,11 @@ method: oven_roast
 name: Chuck Roast × Oven Roast
 category: beef
 meat: cow
-cut_type: Braising
+cut_type: Braising Cuts
 rest_time_min: 10
 rest_time_max: 30
 carryover_temp_c: 3
-culinary_groups: [B, D]
+culinary_groups: [B, C, D]
 -->
 # Chuck Roast × Oven Roast — Recipe Temperature Research
 
@@ -215,6 +215,74 @@ Högrev kommer från bogen, revben 1–5 och ned mot halsen, där musklerna arbe
 
 ---
 
+### 7. Classic Sunday Pot Roast (Rachel Farnsworth, The Stay At Home Chef)
+**Inspired by**: Rachel Farnsworth, The Stay At Home Chef, "Classic Sunday Pot Roast"; https://thestayathomechef.com/pot-roast/ (fetched 2026-12-17; published 16 January 2019, updated 6 December 2026).
+**Tradition**: American home cooking — **Culinary Group B** (American).
+**Serves**: 8 · **Prep**: 15 min · **Cook**: 3 h
+
+**Temperature guidance** (as the source states it):
+- "Heat oven to 350℉ (175℃)."
+- "Cook 3 hours, or until meat reaches an internal temperature of 202 degrees F and shreds easily with a fork."
+- "Chuck roast is full of connective tissue that only melts once the meat gets past about 195°F. At 202°F, it shreds with a fork."
+
+**Ingredients**
+- 3 to 5 lb (1.4–2.3 kg) beef chuck roast (round or brisket also named as options)
+- 2 tsp salt
+- 1 tsp black pepper
+- 2 tbsp vegetable oil
+- 6 cloves garlic, minced
+- 1 to 2 cups (240–480 ml) red wine, or more beef broth / grape juice
+- 2 cups (480 ml) beef broth
+- ¼ cup (60 ml) Worcestershire sauce
+- 2 large white onions, cut into 2-inch chunks
+- 1 lb (455 g) baby carrots
+- 1 lb (455 g) red potatoes, cut into bite-sized chunks
+- 1 sprig fresh rosemary
+
+**Method**
+1. Heat the oven to 350 °F (175 °C); set a large oven-safe Dutch oven over high heat.
+2. Pat the roast dry, season both sides with the salt and pepper, add the oil to the hot pot and sear, 3–4 minutes per side. Remove to a plate.
+3. Reduce heat to medium, add the garlic and cook 60 seconds, then deglaze with the wine and broth, scraping up the browned bits.
+4. Return the roast, pour the Worcestershire over it, arrange the onions, carrots and potatoes around and on top, and set the rosemary on top.
+5. Cover, transfer to the oven and cook 3 hours, "until meat reaches an internal temperature of 202 degrees F and shreds easily with a fork." Probe placement not stated by source (the source says "the meat" and names no muscle).
+6. **Pull at 202 °F / 94.4 °C.** Remove from the oven, season the vegetables, and serve the shredded roast with the pan juices. Final serving temperature: **202 °F / 94.4 °C** (shredded).
+
+---
+
+### 8. Middle Eastern Oven Braised Chuck Roast (Fatimah Alghweir, FalasteeniFoodie)
+**Inspired by**: Fatimah Alghweir ("Fatimah"), FalasteeniFoodie, "Middle Eastern Chuck Roast (Oven Braised)"; https://falasteenifoodie.com/middle-eastern-chuck-roast-oven-braised/ (fetched 2026-12-17; published 21 December 2024).
+**Tradition**: Palestinian / Levantine home cooking — **Culinary Group C** (Levant). The recipe card's cuisine field reads "American, Middle Eastern"; the author writes from a Palestinian cooking tradition.
+**Serves**: 4 · **Prep**: not stated · **Cook**: 3–4 h
+
+**Temperature guidance** (as the source states it):
+- "Preheat your oven to 325°F (160°C)."
+- "Braise the chuck roast at 325F, nothing higher."
+- "Allow the roast to braise for 3-4 hours ... Mine was pretty fork tender at the 3 hour mark."
+- "Check on the roast at the 3 hour mark! If it pulls apart easily, its done."
+- No internal temperature is stated.
+
+**Ingredients**
+- 3 lb (1.36 kg) chuck roast (boneless preferred; bone-in works)
+- 1 yellow onion, sliced
+- 4 garlic cloves, minced
+- 2 tbsp olive oil
+- 1 cup (240 ml) beef broth
+- 1½ cups (360 ml) water
+- 1 tsp allspice · ½ tsp sumac · ½ tsp turmeric · 1 tsp ground coriander · ½ tsp cumin
+- ½ tsp black pepper · ½ tsp salt, or to taste
+- 4 cardamom pods · 2 bay leaves · 2 cinnamon sticks
+
+**Method**
+1. Heat the oven to 325 °F (160 °C). Combine the allspice, sumac, turmeric, coriander, cumin, pepper and salt and rub over the roast.
+2. Heat the olive oil in an oven-safe Dutch oven over medium-high heat and sear the roast on all sides.
+3. Add the onion, garlic, cardamom pods, bay leaves and cinnamon sticks; stir to bloom the spices.
+4. Deglaze with the broth, scraping the bottom, then add the water and bring to a gentle simmer.
+5. Nestle the roast in the liquid so it comes about halfway up the sides; cover tightly and braise 3–4 hours, checking the liquid level.
+6. **Pull temperature: not stated by source.** The roast is done when it is fork-tender and pulls apart easily; the author says to check at 3 hours.
+7. Lift the roast out and tent with foil; strain the braising liquid and simmer it to a sauce. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -222,29 +290,38 @@ Högrev kommer från bogen, revben 1–5 och ned mot halsen, där musklerna arbe
 | American home cooking (Allrecipes) | Sliced pot roast, 145 °F | 63 °C / 145 °F |
 | Swedish (Köket.se *helstekt högrev*) | Medium, thin-sliced | 64–67 °C / 147–153 °F |
 | German (Emmi *Rinderbraten*) | Leicht rosa bis durch | 65–75 °C / 149–167 °F |
+| American home cooking (The Stay At Home Chef) | Shredded, fork-tender, 202 °F | 94.4 °C / 202 °F |
 
-The leaf holds six sources: three numeric and three non-numeric. The numeric range is **63–75 °C (145–167 °F)**, entirely below the cut's single `pulled` band of 88–96 °C. These three sources are slicing roasts cooked to medium or well done, not pulled beef; the Swedish and German records pull as soon as the probe reaches the slicing target, and the American record rests at 145 °F. The fall-apart finish described by the three non-numeric sources belongs to the cut's `pulled` option, but it has no numeric probe figure in this leaf. The divergence is the finding: oven roasting is used for two distinct dishes, a sliceable roast and a shreddable pot roast, and the leaf keeps both rather than averaging them. `recommended_doneness: pulled` at cut level comes from the fall-apart records and the braise leaf; this leaf records that no numeric oven source supports that band.
+The leaf holds eight sources: four numeric and four non-numeric. The numeric range is **63–94.4 °C (145–202 °F)**.
+Records 3, 5 and 6 are slicing roasts cooked to medium or well done, not pulled beef; the Swedish and German records pull as soon as the probe reaches the slicing target, and the Allrecipes record rests at 145 °F.
+The fall-apart finish described by the four non-numeric sources belongs to the cut's `pulled` option. Record 7 (The Stay At Home Chef) is the one numeric oven source inside the cut's `pulled` band of 88–96 °C: it pulls at 202 °F / 94.4 °C and shreds with a fork, and the source ties the figure to chuck's connective tissue melting once the meat passes about 195 °F. The divergence is the finding: oven roasting is used for two distinct dishes, a sliceable roast and a shreddable pot roast, and the leaf keeps both rather than averaging them.
+`recommended_doneness: pulled` at cut level comes from the fall-apart records and the braise leaf; in this leaf record 7 supports that band numerically at its lower end, while records 1, 2, 4 and 8 support it by texture only.
 
 ### Non-numeric comparators
 
 - **America's Test Kitchen** — "until fully tender and meat fork or sharp knife easily slips in and out of meat, 3 1/2 to 4 hours"; internal temperature not stated in the recipe steps.
 - **Ree Drummond, Food Network** — "The roast is ready when it's fall-apart tender"; internal temperature not stated by source.
 - **Serious Eats** — "braise in oven until roast is fork-tender, 2 hours 45 minutes to 3 hours"; internal temperature not stated by source.
+- **FalasteeniFoodie (Fatimah Alghweir)** — "Allow the roast to braise for 3-4 hours ... Mine was pretty fork tender at the 3 hour mark"; "If it pulls apart easily, its done"; internal temperature not stated by source.
 
 ## What makes this method special
 
 Oven pot roasting wraps the chuck in a closed vessel with a shallow pool of liquid, so the meat cooks in its own steam while the liquid stays just below a simmer. That gentle, humid heat breaks down collagen into gelatin over hours without the dry exterior that an open oven would set first. The initial sear builds a Maillard crust whose browned flavours dissolve into the braising liquid, and the dissolved gelatin gives the same liquid body as a stock reduction. Because the pot holds the steam, the roast self-bastes and stays moist even after its interior passes the slicing range; the trade-off is that the surface never develops a crisp bark, so flavour depth comes from the sear and the sauce rather than from the crust.
+Record 7 puts a number on the upper endpoint: the source names about 195 °F as the point where chuck's connective tissue melts and 202 °F as the temperature at which the meat shreds with a fork, inside the cut's `pulled` band.
 
 ## Summary
 
 Oven roasting turns chuck into either a sliceable Sunday roast or a fork-tender pot roast, depending on how long it stays in the covered pot. The closed vessel holds steam around the collagen-rich shoulder, so the meat softens evenly and the braising liquid becomes a ready-made sauce. It is a strong match for this cut because the same pot handles both the slicing and the shredding finish, and the cook gives up a crisp crust in exchange for moist, tender beef.
+Eight sources cover both finishes, four of them with a probe figure.
 
 ## Collection status and search log
 
-- **Records**: 6 total (4 existing American records completed; 2 new). **Numeric sources**: 3 (Allrecipes, Köket.se, Emmi). **Non-numeric sources**: 3 (America's Test Kitchen, Ree Drummond, Serious Eats).
+- **Records**: 8 total (4 existing American records completed; 4 new). **Numeric sources**: 4 (Allrecipes, Köket.se, Emmi, The Stay At Home Chef).
+**Non-numeric sources**: 4 (America's Test Kitchen, Ree Drummond, Serious Eats, FalasteeniFoodie).
+- **Searches (2026-12-17)**: Accepted The Stay At Home Chef "Classic Sunday Pot Roast" (American, Group B; 202 °F / 94.4 °C, shredded) and FalasteeniFoodie "Middle Eastern Chuck Roast (Oven Braised)" (Palestinian / Levantine, Group C; fork-tender, no internal temperature).
 - **Searches (2026-12-16)**: Swedish `högrev ugn`, `helstekt högrev`, `ugnsgryta högrev`; German `Rinderschulter Braten Ofen Kerntemperatur`, `Rinderbraten Backofen`. Accepted Köket.se "Helstekt högrev" (Swedish, Group D) and Emmi "Rinderbraten im Backofen – klassisch" (German, Group B). Rejected Paleosverige (unnamed author), Recepten.se temperature guide (no recipe) and Grillfuerst Rinderbraten (German numeric recipe, skipped because Emmi already covers the German tradition and the leaf reached six records).
-- **Negative search**: no accessible Group A or Group C oven-roasted whole-chuck recipe with quantities, numbered steps and a temperature was found in this session; the Group C gap remains open.
-- **Verification limits**: Serious Eats blocks direct fetch (403/Datadome), so its record was completed from indexed excerpts; those excerpts list gelatin, garlic, dill, pepperoncini and buttermilk, not the ranch and au jus packets in the earlier condensed line. Allrecipes now lists seven ingredients (oil, chuck roast, onion, garlic, bay leaves, salt, pepper), not the cream of mushroom soup, water and herbs in the earlier line. Both contradictions are recorded for the Reviewer. America's Test Kitchen's note mentions 210 °F, but its recipe steps state no temperature and are treated as non-numeric.
+- **Negative search**: no accessible Group A or Group C oven-roasted whole-chuck recipe with quantities, numbered steps and a temperature was found in the 2026-12-16 session; the Group C gap is now closed by the FalasteeniFoodie record (record 8), which has quantities and numbered steps but no internal temperature. The Group A gap remains open.
+- **Verification limits**: Serious Eats blocks direct fetch (403/Datadome), so its record was completed from indexed excerpts; those excerpts list gelatin, garlic, dill, pepperoncini and buttermilk, not the ranch and au jus packets in the earlier condensed line. Allrecipes now lists seven ingredients (oil, chuck roast, onion, garlic, bay leaves, salt, pepper), not the cream of mushroom soup, water and herbs in the earlier line. Both contradictions are recorded for the Reviewer. America's Test Kitchen's note mentions 210 °F; the page, fetched again 2026-12-17, shows that figure only in its "Why This Recipe Works" section as a development target-and-hold note, above the cut's `pulled` band. Its recipe steps state no temperature, so record 1 stays non-numeric and the 210 °F figure is recorded here as a verification limit.
 
 ## Tree position
 
@@ -257,4 +334,5 @@ Oven roasting turns chuck into either a sliceable Sunday roast or a fork-tender 
 | File | `chuck_roast-oven_roast.md` |
 | Full path | `www/recipes/beef/braising/chuck_roast-oven_roast.md` |
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-16T19:20:00Z. All mandatory sections present in order; six records with full ingredients, numbered steps, probe placement, pull and final serving lines; three numeric sources and three non-numeric comparators; Temperature consensus, What makes this method special and Summary complete; search log records contradictions and verification limits.
+> ⚠️ **CONFORMS TO TOR, with recorded Top waiver** — (record count above the 4–6 band and shared culinary-group traditions retained by Top decision in plan; see Collection status). Verified 2026-12-17.
+All mandatory sections present in order; eight records with full ingredients, numbered steps, probe placement, pull and final serving lines; four numeric sources and four non-numeric comparators; culinary groups B, C and D; Temperature consensus, What makes this method special and Summary complete; search log records contradictions and verification limits.

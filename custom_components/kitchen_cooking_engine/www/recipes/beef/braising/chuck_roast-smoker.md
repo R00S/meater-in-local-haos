@@ -6,7 +6,11 @@ name: Chuck Roast × Smoker
 category: beef
 meat: cow
 cut_type: Braising Cuts
-culinary_groups: [A, B]
+culinary_groups: [A, B, D]
+rest_time_min: 10
+rest_time_max: 20
+carryover_temp_c: 3
+# Rest/carryover note: 10–20 min rest and 3 °C carryover are the cut-level house values inherited from chuck_roast.md, not a source measurement — no source in this leaf states a carryover figure; only record 2 states a rest (15 min vent plus at least 60 min).
 -->
 # Chuck Roast × Smoker — Recipe Temperature Research
 
@@ -155,6 +159,70 @@ Högrev är bogpartiet på nötdjuret, revben 1–5 och ned mot halsen, med tät
 
 ---
 
+### 5. Swedish — Margit Richert, Taffel: BBQ-rökt högrev med ölmarinad och senapsrub (BBQ-smoked chuck with beer marinade and mustard rub)
+**Inspired by**: Margit Richert, Taffel, "BBQ-rök och högrev" (recipe card: "Bbq-rökt högrev med ölmarinad och senapsrub"); https://taffel.se/blog/bbq-rok-och-hogrev (fetched 2026-12-17; published 20 June 2011).
+**Tradition**: Swedish barbecue — **Culinary Group D** (Swedish).
+**Serves**: 8 · **Prep**: not stated by source (marinade simmered 30 min, meat drained 1 h) · **Cook**: at least 8 h · **Rest**: not stated by source
+
+**Temperature guidance** (as the source states it):
+- "Tänd din bbq-rök och rök den på ca 100-120 grader i minst åtta timmar, eller tills köttet är supermört och innertempen är 85 grader ungefär." (light the BBQ smoker and smoke at about 100–120°C for at least eight hours, or until the meat is super-tender and the internal temperature is around 85°C)
+- Author's own alternative if no smoker: "köra besten i ugn på typ 100 grader i åtta timmar eller mer" (oven at about 100°C for eight hours or more) — KCE note: an oven fallback, not the smoked method.
+
+**Ingredients**
+- ca 2 kg prima högrev (about 2 kg prime beef chuck)
+- 5 dl light beer (ljus öl)
+- ½ chopped onion
+- 3 bay leaves
+- 1 crushed garlic clove
+- ½ dl oxtail stock (oxsvansfond)
+- ½ dl light soy sauce
+- ¼ dl Worcestershire sauce
+- 1 tbsp black pepper
+- 1 tbsp sugar
+- 1 tbsp fennel seed
+- 2 tbsp coriander seed
+- 1 tbsp salt
+- 1 dl Dijon mustard
+
+**Method**
+1. Trim and tie the roast if not already done; it must be refrigerator-cold when you inject the marinade.
+2. Boil up the beer, onion, garlic, bay leaves, Worcestershire sauce and soy sauce; simmer 30 min uncovered, then cool in a water bath.
+3. Inject the meat with the marinade along the grain on both sides, holes about 1½ cm apart, a small squirt per hole.
+4. Drain the meat in a colander for 1 h.
+5. Meanwhile crush the pepper, sugar, fennel seed, coriander and salt to a fairly even spice mix in a mortar.
+6. Spread mustard over the meat, then rub in the spice mix.
+7. Light the BBQ smoker and smoke at about 100–120°C for at least 8 h, or until the meat is super-tender and the internal temperature is around 85°C. (Probe position is not named by the source; KCE note: thickest part, away from fat seams.)
+8. **Pull at 85°C.** The source's cue is "supermört" (super-tender) after at least 8 h, with a red smoke ring; slice and serve with coleslaw.
+9. Final serving temperature: **85°C / 185°F** (sliceable — the source's only numeric endpoint; it states no rest and no separate figure after resting).
+
+---
+
+### 6. Swedish — Madeleine Landley, Landleys kök: Rökt högrev (smoked chuck)
+**Inspired by**: Madeleine Landley, Landleys kök, "Rökt högrev med röd linssallad"; https://www.landleyskok.se/recept/rokt-hogrev-med-rod-linssallad (fetched 2026-12-17; published 2020-08-18, updated 2025-01-17).
+**Tradition**: Swedish home smoking — **Culinary Group D** (Swedish).
+**Serves**: 4 · **Prep**: not stated by source · **Cook**: not timed by source (smoked to internal temperature) · **Rest**: not stated by source
+
+**Temperature guidance** (as the source states it):
+- "Rök i 120–130 grader (spraya ytan med äppelsaften ungefär en gång i timmen) tills köttet fått en innertemperatur på cirka 70°C (rökens temp kommer pendla när rökved fylls på)."
+- "Många rekommenderar alldeles för höga innertemperaturer på högrev vid rökning och då blir köttet torrt och tråkigt. Vi röker högreven till cirka 70°C i innertemperatur. Då har den fortfarande kvar saftighet." (about 70°C internal keeps it juicy)
+
+**Ingredients**
+- 500 g högrev (beef chuck)
+- salt, pepper and grill seasoning (kvantiteter ej angivna av källan — quantities not stated by source)
+- A spray bottle of water with a little concentrated apple juice
+- Charcoal, smoking wood (pecan or cherry named on the page) and a thermometer
+- KCE note: the page also gives a red lentil salad, a mint-tarragon crème fraîche and serving quantities for those components; they are side dishes, not part of the smoking method, so they are not listed here.
+
+**Method**
+1. Light charcoal in the offset smoker's firebox and add the smoking wood once a good ember bed has formed; make sure the smoke from the chimney is bluish, i.e. burning with enough oxygen.
+2. Mix the salt, pepper and grill seasoning; turn the meat in the spice mix so the surface is covered.
+3. Smoke at 120–130°C, spraying the surface with the apple juice about once an hour, until the meat reaches an internal temperature of about 70°C. The smoker temperature will swing when wood is added.
+4. **Pull at 70°C.** The source's cue is juiciness — it stops at about 70°C internal precisely because higher internal temperatures dry the chuck out — so this is a sliceable roast, not a pulled-beef endpoint.
+5. Slice and serve with the red lentil salad. (Probe position is not named by the source; KCE note: thickest part, away from fat seams. No resting step and no separate post-rest figure is stated.)
+6. Final serving temperature: **70°C / 158°F** (sliceable).
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -162,25 +230,27 @@ Högrev är bogpartiet på nötdjuret, revben 1–5 och ned mot halsen, med tät
 | American — Clint Cantwell, AmazingRibs.com | sliceable, brisket-like | 82°C / 180°F |
 | British/Scottish — Angus & Oink | pull-apart or sliceable, probe-tender | 90°C / 195°F |
 | Dutch — PitmasterX | pulled, probe-tender | 98°C / 210°F |
+| Swedish — Margit Richert, Taffel | sliceable, "supermört" (super-tender) | 85°C / 185°F |
+| Swedish — Madeleine Landley, Landleys kök | sliceable, kept juicy at a low internal temp | 70°C / 158°F |
 
 ### Non-numeric comparators
 
 - Japanese — Hiroshi Hattori, CLUB SMOKE: smoked at an ambient 70°C, but **pull temperature: not stated by source** and **final serving temperature: not stated by source**. Doneness cue in the source's own words: 「見た目はローストビーフのような仕上がり」 (looks like roast beef) and 「柔らかくてラフロイグのほのかな香り」 (soft, with a faint Laphroaig aroma).
 
-This leaf holds 4 sources; 3 are numeric and the range rests on those 3. The full observed range is **82–98°C**. The cut's `KCE:CUT` block has one doneness band, `pulled` (min 88°C, target 93°C, max 96°C), and the numeric sources spread across it: AmazingRibs stops at 82°C for a sliceable roast below the band, Angus & Oink sits at the lower edge at 90°C, and PitmasterX runs above the top at 98°C for fully pulled beef. The spread is a texture choice, not an error: sliced smoked chuck is judged like brisket at a lower endpoint, while pulled chuck needs further collagen conversion and is probed by feel as much as by number. `recommended_doneness` is **pulled**: two of the three numeric sources (Angus & Oink and PitmasterX) target pulled or pull-apart beef, while the American slicing source is a strong tradition outside the band and is recorded as such.
+This leaf holds 6 sources; 5 are numeric (records 1, 2, 3, 5, 6) and the range rests on those 5, with record 4 as the non-numeric comparator. The full observed range is **70–98°C** (sorted: 70, 82, 85, 90, 98 °C). The cut's `KCE:CUT` block has one doneness band, `pulled` (min 88°C, target 93°C, max 96°C), and the numeric sources spread across it: AmazingRibs stops at 82°C, Richert at 85°C and Landley at 70°C, all sliceable and all below the band's 88°C minimum, Angus & Oink sits at the lower edge at 90°C, and PitmasterX runs above the top at 98°C for fully pulled beef. The spread is a texture choice, not an error: sliced smoked chuck is judged like brisket at a lower endpoint, while pulled chuck needs further collagen conversion and is probed by feel as much as by number. `recommended_doneness` is **pulled**: two of the five numeric sources (Angus & Oink and PitmasterX) target pulled or pull-apart beef, while the American slicing source and both Swedish sources are strong traditions below the band and are recorded as such.
 
 ## What makes this method special
 
-A smoker holds chuck in dry, low ambient heat for many hours, so the surface dehydrates into a dark bark of Maillard products and smoke phenols while heat reaches the centre slowly. Between roughly 65 and 75°C evaporative cooling stalls the rise — the stall — until the surface dries or the meat is wrapped, after which the interior climbs again. That long dwell above 70°C converts the shoulder's collagen to gelatin and renders the intermuscular fat, which faster dry methods cannot achieve without drying the exterior. Wrapping in foil or paper traps steam and braises the meat in its own juices, softening the bark; leaving it unwrapped keeps the crust crisp but lengthens the cook. Carryover is small because ambient heat is low, and the rest relaxes the fibres rather than cooking the centre further.
+A smoker holds chuck in dry, low ambient heat for many hours, so the surface dehydrates into a dark bark of Maillard products and smoke phenols while heat reaches the centre slowly. Between roughly 65 and 75°C evaporative cooling stalls the rise — the stall — until the surface dries or the meat is wrapped, after which the interior climbs again. That long dwell above 70°C converts the shoulder's collagen to gelatin and renders the intermuscular fat, which faster dry methods cannot achieve without drying the exterior. Wrapping in foil or paper traps steam and braises the meat in its own juices, softening the bark; leaving it unwrapped keeps the crust crisp but lengthens the cook. Carryover is small because ambient heat is low, and the rest relaxes the fibres rather than cooking the centre further. Both Swedish sources illustrate the low end of that judgement, stopping at sliceable internal temperatures rather than drying the chuck out.
 
 ## Summary
 
-Smoking turns a tough, collagen-heavy shoulder cut into a dark-barked roast with a smoke ring and a buttery, shreddable interior. It is a strong match for chuck because the long low heat does the collagen work while adding smoke flavour that braising and oven roasting cannot give. The cook gains bark and smoke, and can choose between a sliceable roast and pulled beef; the cost is most of a day at the smoker and a rest. Choose it over braising when you want a crust and smoke rather than a sauce, and plan the cook around the stall and probe feel rather than the clock.
+Smoking turns a tough, collagen-heavy shoulder cut into a dark-barked roast with a smoke ring and a buttery, shreddable interior. It is a strong match for chuck because the long low heat does the collagen work while adding smoke flavour that braising and oven roasting cannot give. The cook gains bark and smoke, and can choose between a sliceable roast and pulled beef; the two Swedish records widen the range downward at sliceable temperatures, while the cost is most of a day at the smoker and a rest. Choose it over braising when you want a crust and smoke rather than a sauce, and plan the cook around the stall and probe feel rather than the clock.
 
 ## Collection status and search log
 
-- **Records**: 4. **Numeric sources**: 3 of 4 (analysis gate of 3 met). **Culinary groups**: A, B.
-- **Fetch date**: 2026-12-16 (all four records; PitmasterX rub recipe also fetched 2026-12-16).
+- **Records**: 6. **Numeric sources**: 5 of 6 (analysis gate of 3 met). **Culinary groups**: A, B, D. **Group C**: still absent.
+- **Fetch date**: 2026-12-16 for records 1–4 (PitmasterX rub recipe also fetched 2026-12-16); 2026-12-17 for records 5–6.
 
 ### Sources accepted
 
@@ -190,6 +260,8 @@ Smoking turns a tough, collagen-heavy shoulder cut into a dark-barked roast with
 | 2 | British/Scottish (B) | Named publication/brand (Angus & Oink); full quantities, 11 numbered steps, smoker and internal temperatures | beef chuck roll | yes — 250°F/120°C smoker, 165°F/65°C check, 195°F/90°C probe-tender pull |
 | 3 | Dutch (B) | Named BBQ publication/chef brand (PitmasterX); meat quantity, rub quantities from the linked PitmasterX rub recipe, 12 numbered steps, smoker and internal temperatures | beef chuck roast | yes — 105°C/221°F smoker, 98°C/210°F pull |
 | 4 | Japanese (A) | Named author (Hiroshi Hattori) and publication (CLUB SMOKE / Smoky Flavor Co., Ltd.); full quantities, numbered steps, ambient smoke temperature | 牛肩ブロック肉 (beef shoulder block) | no — 70°C ambient smoke only; no internal temperature |
+| 5 | Swedish (D) | Named author and food publication (Margit Richert, Taffel); full quantities, numbered steps, smoker and internal temperatures (author's oven fallback noted as a KCE note) | högrev (beef chuck) | yes — 100–120°C smoker for at least 8 h, 85°C/185°F pull |
+| 6 | Swedish (D) | Named author and recipe site (Madeleine Landley, Landleys kök); smoking method with numbered steps and internal temperature, seasoning quantities not stated by source | högrev (beef chuck) | yes — 120–130°C smoker, about 70°C/158°F pull |
 
 ### Sources rejected or limited
 
@@ -203,7 +275,8 @@ Smoking turns a tough, collagen-heavy shoulder cut into a dark-barked roast with
 ### Negative searches (language, terms, outcome)
 
 - **German**: "Smoked Chuck Roast Rezept geräuchert Rinderbraten", "geräucherter Rinderbraten Rezept" — no independent German-language smoked chuck recipe with quantities and a named author; results were translations or retailer/affiliate pages.
-- **Swedish**: "rökt högrev recept", "rökt högrev" — no Swedish-language smoked högrev recipe with quantities; results were braised or oven-cooked högrev.
+- **Swedish (closed 2026-12-17)**: earlier searches for "rökt högrev recept" and "rökt högrev" returned only braised or oven-cooked högrev; the gap is now closed by records 5 and 6 (Taffel, Landleys kök).
+- **2026-12-17 sweep — Turkish, Arabic, Caribbean, Polish, Russian, Norwegian/Danish**: no qualifying full recipe record (quantities plus numbered steps) was found in any of these languages; Turkish remained cured/deli products and general articles, and Group C therefore remains unrepresented. Note: for this sweep the leaf records the languages searched and the outcome; the individual query strings are not carried into the leaf.
 - **Turkish**: "füme dana antrikot tarifi", "füme dana kaburga" — cured or smoked deli products and general articles only; no home-smoked chuck recipe with quantities.
 - **British/Australian**: site:bbcgoodfood.com and site:recipetineats.com "smoked beef chuck roast" — no chuck smoker recipe; brisket, pot roast and stew only.
 - **Dutch/English**: "smoked beef chuck shoulder recipe Dutch BBQ" — PitmasterX found and used; other hits were American translations.
@@ -214,6 +287,9 @@ Smoking turns a tough, collagen-heavy shoulder cut into a dark-barked roast with
 - **Angus & Oink labels the page "Cuisine: American"** but the publication is Scottish. The tradition is recorded as British/Scottish (Group B) from the publication; the source also writes "brisket" once at the 165°F check although the cut is chuck.
 - **PitmasterX's rub is a separate linked recipe.** Its single-batch quantities are included in record 3, but the main recipe does not state how much of the batch to apply to the 9 kg roast.
 - **No source in this leaf states a probe position.** For records 1–3 a KCE note marks the placement as ours (thickest part, away from fat seams). Record 4 has no probe step because the source gives no internal temperature.
-- **Only 3 numeric sources meet the minimum gate.** Group C and Group D have no record in this leaf.
+- **5 of 6 records are numeric, clearing the gate of 3.** Group C still has no record in this leaf; Group D is now covered by records 5 and 6 (Swedish), and the numeric range widens to 70–98°C.
+- **Record 6 does not quantify its seasonings** (salt, pepper and grill seasoning are given without amounts); its ambient and internal temperatures and steps are complete, so it is kept as a full record.
+- **Record 5's author gives an oven fallback** (about 100°C for 8 h or more if you have no smoker); that is not the smoked method and is recorded as a KCE note only.
+- **Rest and carryover figures are house values, not source measurements.** `rest_time_min: 10`, `rest_time_max: 20` and `carryover_temp_c: 3` are inherited from the cut-level house value in `chuck_roast.md`; only record 2 states a rest (15 min vent plus at least 60 min), and no source in this leaf states a carryover temperature.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-16T20:30:00Z. All mandatory sections present in correct order; 4 source records (3 numeric, 1 non-numeric comparator), groups A/B, probe and pull/final-serving lines present, consensus computed over numeric sources only, search log and uncertainty notes complete.
+> ⚠️ **CONFORMS TO TOR, with recorded Top waiver** — (shared culinary-group tradition in records 5–6 retained by Top decision in plan; see Collection status). Verified 2026-12-17. All mandatory sections present in correct order; 6 source records (5 numeric, 1 non-numeric comparator), groups A/B/D (Group C absent), probe and pull/final-serving lines present, consensus computed over numeric sources only (range 70–98°C), rest/carryover frontmatter and note present, search log and uncertainty notes complete.

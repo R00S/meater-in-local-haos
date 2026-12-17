@@ -26,7 +26,7 @@ doneness:
   usda_safe: true
   recommended: true
 cooking_methods_researched: 0 # Method sweep still open: all four declared methods (braise, oven_roast, slow_cooker, smoker) have populated leaves, but sous-vide, pressure-cooker, boil and steam were not surveyed.
-culinary_groups: [] # cut file holds no recipes of its own; the leaves carry A/B/D
+culinary_groups: [] # cut file holds no recipes of its own; the leaves carry A/B/C/D (slow_cooker Group C borrowed)
 quality_assessed: 2026-04-28
 rest_time_min: 10
 rest_time_max: 20
@@ -50,12 +50,12 @@ Högrev har två giltiga slutpunkter: skivbar vid 63 °C (145 °F), som en mediu
 
 | Method | Leaf | Records | Numeric | Non-numeric | Groups | Status |
 |--------|------|---------|---------|-------------|--------|--------|
-| `braise` | [Braise](./chuck_roast-braise.md) | 6 | 5 pull figures | 1 | A, B, D | ✅ COLLECTED (consensus opened) |
-| `oven_roast` | [Oven Roast](./chuck_roast-oven_roast.md) | 6 | 3 pull figures | 3 | B, D | ✅ COLLECTED (consensus opened) |
-| `slow_cooker` | [Slow Cooker](./chuck_roast-slow_cooker.md) | 6 | 3 pull figures | 3 | B, D | ✅ COLLECTED (consensus opened) |
-| `smoker` | [Smoker](./chuck_roast-smoker.md) | 4 | 3 pull figures | 1 | A, B | ✅ COLLECTED (consensus opened) |
+| `braise` | [Braise](./chuck_roast-braise.md) | 7 | 5 pull figures | 2 | A, B, D | ✅ COLLECTED (consensus opened) |
+| `oven_roast` | [Oven Roast](./chuck_roast-oven_roast.md) | 8 | 4 pull figures | 4 | B, C, D | ✅ COLLECTED (consensus opened) |
+| `slow_cooker` | [Slow Cooker](./chuck_roast-slow_cooker.md) | 8 | 3 pull figures | 5 | A, B, C (borrowed), D | ✅ COLLECTED (consensus opened) |
+| `smoker` | [Smoker](./chuck_roast-smoker.md) | 6 | 5 pull figures | 1 | A, B, D | ✅ COLLECTED (consensus opened) |
 
-22 recipes across 4 methods.
+29 recipes across 4 methods.
 
 ## Names for this cut in other languages — reference index
 
@@ -74,43 +74,43 @@ Every name below comes from a source fetched for this cut. It is the search key 
 
 Derived from the records in the four leaves. No figures are averaged, and the cut's own probe target is shown separately from source-stated temperatures.
 
-- **Braise:** 88–96 °C (190–205 °F) across five numeric records (Group A Korean, Group B American, French and British-Italian); the Group D Swedish *kalops* record finishes on a time-and-tenderness cue and states no internal temperature.
-- **Oven roast:** 63–75 °C (145–167 °F) from three numeric records (Group B American and German, Group D Swedish); these are slicing targets below the cut's `pulled` band. Three further Group B records aim at fall-apart beef and test with a fork, but state no internal temperature.
-- **Slow cooker:** 88–96 °C (190–205 °F) from three numeric Group B records; three records (Group B Simple Joy and Dinner then Dessert, Group D Swedish Metro Mode) state no internal temperature. No record states the cooker's own LOW air temperature.
-- **Smoker:** 82–98 °C (180–210 °F) across three numeric records (Group B American at 82 °C for slicing, British/Scottish at 90 °C and Dutch at 98 °C for pulled beef); the Group A Japanese record states no internal temperature.
+- **Braise:** 88–96 °C (190–205 °F) across five numeric records (Group A Korean, Group B American, French and British-Italian); the Group D Swedish *kalops* and the Group A Japanese tomato braise state no internal temperature.
+- **Oven roast:** 63–94.4 °C (145–202 °F) from four numeric records (Group B American and German, Group D Swedish); records 3, 5 and 6 are slicing targets below the cut's `pulled` band, while record 7 (The Stay At Home Chef) at 94.4 °C / 202 °F is the first oven-roast figure inside the band for shredded beef. Four fall-apart records (three Group B and one Group C) state no internal temperature.
+- **Slow cooker:** 88–96 °C (190–205 °F) from three numeric Group B records; five records (Group B Simple Joy and Dinner then Dessert, Group D Swedish Metro Mode, Group A Filipino Manila Spoon, Group C borrowed America's Test Kitchen) state no internal temperature. A KitchenAid KSC700 table puts the LOW programme at 203 °F (95 °C), recorded as an appliance setting, not recipe evidence.
+- **Smoker:** 70–98 °C (158–210 °F) across five numeric records (Group B American at 82 °C for slicing, British/Scottish at 90 °C and Dutch at 98 °C for pulled beef; Group D Swedish at 85 °C and 70 °C for sliceable roast); the Group A Japanese record states no internal temperature.
 
-The cut's `pulled` probe band (88–96 °C / 190–205 °F, target 93 °C / 200 °F) is supported by the braise, slow-cooker and smoker pull records. The oven-roast numeric records sit below it because they describe a slicing finish; the American smoker record at 82 °C is likewise a slicing figure, while the Dutch 98 °C record runs above the band for fully pulled beef. The Swedish, Japanese and fork-tested records that state no internal temperature are not assigned a figure.
+The cut's `pulled` probe band (88–96 °C / 190–205 °F, target 93 °C / 200 °F) is supported by the braise, slow-cooker and smoker pull records and by the oven-roast record 7 at 94.4 °C. The other oven-roast numeric records and the American smoker record at 82 °C sit below it because they describe a slicing finish; the Swedish smoker records at 70 °C and 85 °C are also sliceable, while the Dutch 98 °C record runs above the band for fully pulled beef. The Swedish, Japanese, American, Palestinian, Filipino and Moroccan-spiced records that state no internal temperature are not assigned a figure.
 
 ## Summary
 
-- **Records:** 22 in **4** method leaves — `braise` 6, `oven_roast` 6, `slow_cooker` 6, `smoker` 4.
-- **Leaves:** 4; `methods:` lists `braise`, `oven_roast`, `slow_cooker`, `smoker`, and all four now hold records. The smoker leaf was a stub and is now populated.
-- **Culinary groups present in the leaves:** A, B, D in `braise`; B, D in `oven_roast` and `slow_cooker`; A, B in `smoker`. Group C is still missing from every leaf. This cut file has no recipes of its own, so its `culinary_groups` is `[]`.
-- **Numeric sources:** 5 pull figures in `braise`, 3 in `oven_roast`, 3 in `slow_cooker`, 3 in `smoker`.
-- **Negative searches:** logged in all four leaves; Group C was searched in Turkish and Moroccan for braise and in Swedish/German for oven roast, and missing groups are recorded in each leaf.
-- **Sources accepted this stint:** `braise` 0 new (records 1–5 labelled and dated from the earlier pass, record 6 kept), `oven_roast` 2 new, `slow_cooker` 1 new, `smoker` 4 new; fetched 2026-12-16. Earlier records are accepted as written; some were completed from their cited pages and contradictions are logged in the leaves.
-- **Reviewer sign-off:** 2026-12-16 (round 3, 0 items).
+- **Records:** 29 in **4** method leaves — `braise` 7, `oven_roast` 8, `slow_cooker` 8, `smoker` 6.
+- **Leaves:** 4; `methods:` lists `braise`, `oven_roast`, `slow_cooker`, `smoker`, and all four hold records.
+- **Culinary groups present in the leaves:** A, B, D in `braise`; B, C, D in `oven_roast`; A, B, C (borrowed), D in `slow_cooker`; A, B, D in `smoker`. Group C is present in `oven_roast` and `slow_cooker`, and still missing from `braise` and `smoker`. This cut file has no recipes of its own, so its `culinary_groups` is `[]`.
+- **Numeric sources:** 5 pull figures in `braise`, 4 in `oven_roast`, 3 in `slow_cooker`, 5 in `smoker`.
+- **Negative searches:** logged in all four leaves; the 2026-12-17 pass searched Group C in Persian, Arabic, Turkish and Moroccan French for braise; Korean, Chinese, Polish/Slavic and Caribbean for slow cooker; Turkish, Arabic, Caribbean, Polish, Russian and Norwegian/Danish for smoker; the oven-roast leaf logs a 2026-12-16 Group A/C negative search and accepted two records on 2026-12-17.
+- **Sources accepted this stint:** `braise` 1 new, `oven_roast` 2 new, `slow_cooker` 2 new, `smoker` 2 new; fetched 2026-12-17. Earlier records are accepted as written and were not re-verified.
+- **Reviewer sign-off:** 2026-12-17 (round 5, 0 items).
 
 ## Collection status
 
 | Field | Value |
 |-------|-------|
-| Records | 22 (`braise` 6, `oven_roast` 6, `slow_cooker` 6, `smoker` 4) |
+| Records | 29 (`braise` 7, `oven_roast` 8, `slow_cooker` 8, `smoker` 6) |
 | Method leaves | 4 (`braise`, `oven_roast`, `slow_cooker`, `smoker`) |
-| Culinary groups | A, B, D in `braise`; B, D in `oven_roast` and `slow_cooker`; A, B in `smoker` |
-| Numeric sources | `braise` 5; `oven_roast` 3; `slow_cooker` 3; `smoker` 3 |
+| Culinary groups | A, B, D in `braise`; B, C, D in `oven_roast`; A, B, C (borrowed), D in `slow_cooker`; A, B, D in `smoker` |
+| Numeric sources | `braise` 5; `oven_roast` 4; `slow_cooker` 3; `smoker` 5 |
 | Negative searches | logged in each updated leaf |
 | `cooking_methods_researched` | 0 — method sweep still open (all four declared methods leafed; other enum methods not surveyed) |
 | Leaf warning marker | none |
-| Reviewer sign-off | 2026-12-16 (round 3, 0 items) |
+| Reviewer sign-off | 2026-12-17 (round 5, 0 items) |
 
 ## Open gaps
 
 What is open, and where the next pass would gain most:
 
-1. **Group C is still missing from all four leaves.** The braise leaf's Turkish and Moroccan searches found only cubed meat, loin roasts or whole lamb shoulder; the oven-roast leaf found no accessible Group A or C oven-roasted whole-chuck page; the smoker leaf has no Group C or D record; slow-cooker Group A and C were not searched. The route worth trying is a Turkish or Moroccan page with a whole shoulder, in its own language.
-2. **Oven roast has no numeric fall-apart figure.** The three numeric oven records are slicing targets (63–75 °C) below the cut's `pulled` band, while the three fall-apart records (America's Test Kitchen, Ree Drummond, Serious Eats) state no probe temperature. A numeric oven source that probes to shredding would close the gap.
-3. **Smoker has only three numeric sources and no stated probe placement.** The four records span 82–98 °C across slicing and pulled finishes, and the Group A Japanese record is a cured hot-smoke comparator with no internal temperature. Each numeric record needed a KCE probe-placement note because no source names one.
-4. **Oven-roast source contradictions are recorded, not resolved.** The Allrecipes ingredient list differs from the earlier condensed line (seven ingredients now listed, no cream of mushroom soup), Serious Eats' indexed excerpts list buttermilk and gelatin rather than the ranch and au jus packets, and America's Test Kitchen's note mentions 210 °F while its recipe steps state no temperature.
-5. **Slow-cooker records disagree within their own pages.** Killing Thyme's article text gives about 205 °F while its recipe card gives 190–195 °F; both are kept. No slow-cooker source states the cooker's own LOW air temperature.
+1. **Group C is present only as non-numeric records in two leaves.** Oven roast record 8 (FalasteeniFoodie, Palestinian) and slow-cooker record 8 (America's Test Kitchen, Moroccan-spiced, borrowed) close the gap there, but neither states an internal temperature; braise and smoker still have no Group C record. The 2026-12-17 Group C searches found only cubed meat, loin roasts or whole lamb shoulder; a Group C source with a probe figure remains open.
+2. **Oven roast now has one numeric pulled figure, and four non-numeric fall-apart records.** Record 7 (The Stay At Home Chef) states 202 °F / 94.4 °C for shredded beef; the fall-apart records (America's Test Kitchen, Ree Drummond, Serious Eats, FalasteeniFoodie) still state no internal temperature, and the leaf has no Group A record. A second numeric oven source and a Group A record remain open.
+3. **Smoker has five numeric sources, no Group C record and no stated probe placement.** The six records span 70–98 °C across sliceable and pulled finishes; the Group A Japanese record is a cured hot-smoke comparator with no internal temperature, and the two Swedish records lower the range to 70 °C and 85 °C. Each numeric record needed a KCE probe-placement note because no source names one.
+4. **Oven-roast source contradictions remain recorded as verification limits.** The Allrecipes ingredient list differs from the earlier condensed line (seven ingredients now listed, no cream of mushroom soup); Serious Eats' indexed excerpts list buttermilk and gelatin rather than the ranch and au jus packets; America's Test Kitchen's 210 °F figure appears only in "Why This Recipe Works" as a development target-and-hold note above the band, while its recipe steps state no temperature, so record 1 stays non-numeric.
+5. **Slow-cooker records disagree within their own pages.** Killing Thyme's article text gives about 205 °F while its recipe card gives 190–195 °F; both are kept. No recipe source states the cooker's own LOW air temperature; the KitchenAid KSC700 table puts the LOW programme at 203 °F (95 °C), recorded as an appliance setting, not recipe evidence. Groups A and C each rest on one non-numeric record.
 6. **The method survey beyond the four declared methods is open.** `methods:` lists braise, oven_roast, slow_cooker and smoker; sous-vide, pressure-cooker, boil and steam chuck were not surveyed in this stint, so `cooking_methods_researched` rests on the four declared methods only.

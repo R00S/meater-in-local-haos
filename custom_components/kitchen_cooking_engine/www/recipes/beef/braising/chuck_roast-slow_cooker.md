@@ -5,11 +5,11 @@ method: slow_cooker
 name: Chuck Roast × Slow Cooker
 category: beef
 meat: cow
-cut_type: Braising
+cut_type: Braising Cuts
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 2
-culinary_groups: [B, D]
+culinary_groups: [A, B, C, D] # Group C is a borrowed Moroccan-spiced record published by America's Test Kitchen (record 8).
 -->
 # Chuck Roast × Slow Cooker — Recipe Temperature Research
 
@@ -22,6 +22,8 @@ slow cooker suits it because a covered crock holds a steady, gentle moist heat f
 the exterior, and the liquid surrounds the meat throughout the cook. Carryover after the cook is small: the
 braising liquid and the dense, slowly heated joint hold their temperature, so the rest mainly lets the juices
 settle rather than raising the centre.
+The leaf's eight records cover four culinary groups — A (Filipino), B (American), C (Moroccan-spiced, borrowed from an
+American test kitchen) and D (Swedish) — and every one of them cooks chuck in a covered crock on LOW or HIGH.
 
 ## Styckesprofil
 
@@ -31,7 +33,8 @@ med fett, vilket gör detaljen seg vid snabb värmebehandling men lätt att lös
 tillagning. Slow cookern passar därför: den täckta grytan håller en jämn, låg fuktig värme i timmar utan att ytan
 torkar ut, och köttet ligger omgivet av vätska hela tiden. Eftervärmningen är liten eftersom den täta steken och
 den varma vätskan håller temperaturen kvar; vilan låter mest köttsaften sätta sig. En svensk slowcooker-tradition,
-som Metro Modes högrevsgryta med rotfrukter och kryddpeppar, kryddar på samma sätt med kryddpeppar och lagerblad.
+som Metro Modes högrevsgryta med rotfrukter och kryddpeppar, kryddar på samma sätt med kryddpeppar och lagerblad. Bladet samlar nu åtta recept i fyra kökstraditioner: A (filippinsk),
+B (amerikansk), C (marockanskt kryddad, lånad från ett amerikanskt testkök) och D (svensk), alla tillagade i slow cooker på LOW eller HIGH.
 
 ## Source recipes
 
@@ -155,7 +158,8 @@ som Metro Modes högrevsgryta med rotfrukter och kryddpeppar, kryddar på samma 
 **Temperature guidance** (as the source states it):
 - "cooking on low for 8 hours or on high for 5 hours"
 - Sear "4-5 minutes on each side until it's deeply browned"
-- No internal temperature is stated
+- The recipe card and steps state no internal temperature
+- An author/team reply to a reader comment gives "Rule of thumb is meat is done if inside temperature is between 160 and 170 degrees Fahrenheit (71 and 77 degrees Celsius)." This comment figure is not used as the record's doneness value and conflicts with the leaf's 190–205 °F shredding window.
 
 **Ingredients**
 - 4–5 lb chuck roast; 2 tbsp vegetable oil; 2 tsp kosher salt; 1 tsp coarse ground black pepper; 1 tsp dried thyme
@@ -169,7 +173,7 @@ som Metro Modes högrevsgryta med rotfrukter och kryddpeppar, kryddar på samma 
 4. Cover and cook on LOW 8 h or HIGH 5 h.
 5. In the last hour, mix the cornstarch with cold water and stir into the cooker; or thicken the liquid in a saucepan for 2–3 min.
 6. The source gives no internal temperature and no probe step; if probing, insert the MEATER probe into the centre of the thickest part, clear of fat and bone, and judge by fall-apart texture.
-7. **Pull temperature: not stated by source.** The source times the cook and describes the roast as fall-apart tender. Final serving temperature: **not stated by source**.
+7. **Pull temperature: not stated by source** in the recipe card and steps; a team reply to a reader comment gives 160–170 °F / 71–77 °C, recorded as a contradiction and not used. The source times the cook and describes the roast as fall-apart tender. Final serving temperature: **not stated by source**.
 
 **What the source adds**: it is the only record whose card gives a precise total (8 h 10 min) for the low cook, and the only record that browns in the cooker itself when the cooker can do it.
 
@@ -205,9 +209,64 @@ som Metro Modes högrevsgryta med rotfrukter och kryddpeppar, kryddar på samma 
 
 ---
 
+### 7. Slow Cooker Beef Caldereta (Kalderetang Baka) (Manila Spoon)
+**Inspired by**: Abigail (Manila Spoon), "Slow Cooker Beef Caldereta (Kalderetang Baka)", Manila Spoon; https://www.manilaspoon.com/2017/01/slow-cooker-beef-caldereta-kalderetang-baka.html (fetched 2026-12-17; published 12 January 2017; updated 15 April 2024).
+**Tradition**: Filipino (Philippine) home cooking — **Culinary Group A**. Cut name used by the source: *chuck roast cut into chunks* ("Beef Stew Meat – use chuck roast cut into chunks"). Doubt recorded: the blog is written in English from a Filipino-American kitchen, but the dish, method and authors are Filipino.
+**Serves**: 6–8 · **Prep**: 30 min · **Cook**: 6–8 h low (+30–60 min) · **Rest**: not stated
+
+**Temperature guidance** (as the source states it):
+- "Cover and cook on low until the beef is fork-tender between 6-8 hours"
+- "When the beef is already tender enough to eat (but not falling apart) add the peanut butter and red bell pepper"
+- No internal temperature is stated
+
+**Ingredients**
+- 2.2 lb (1 kg) beef stew meat, chuck roast cut into chunks; 2 tbsp oil; salt and pepper
+- 3 cloves garlic, peeled and crushed; 1 large onion, sliced; 2 plum tomatoes, chopped
+- 2 medium carrots, sliced 1 inch thick; 4 red potatoes, cubed; 2 bay leaves
+- 1 cup beef broth or water; 1 tbsp fish sauce or soy sauce; ½ cup tomato sauce
+- ⅓–½ cup peanut butter (or liver spread "to be more authentic"); 1 red bell pepper, sliced; 1 cup frozen peas; 2 tsp brown sugar (optional)
+
+**Method**
+1. Season the beef chunks with salt and pepper. Sear in hot oil in a large frying pan in batches until browned on all sides; set aside.
+2. In the remaining oil, sauté the garlic, onions and tomatoes 3–4 min, scraping the browned bits from the pan; put the beef and the sautéed vegetables in the slow cooker.
+3. Add the carrots, potatoes and bay leaves; pour in the broth, fish sauce or soy sauce and tomato sauce; stir, cover and cook on LOW until the beef is fork-tender, 6–8 h.
+4. When the beef is tender enough to eat but not falling apart, stir in the peanut butter and red bell pepper, plus the peas and sugar if using; cook 30–60 min more until fully heated through. Serve with steamed rice.
+5. When checking doneness, insert the MEATER probe into the centre of a beef chunk, clear of fat and gristle; the source judges by fork tenderness only.
+6. **Pull temperature: not stated by source.** The source stops at "fork-tender" and "tender enough to eat (but not falling apart)" — deliberately short of shreddable. Final serving temperature: **not stated by source**.
+**What the source adds**: it is the leaf's only Group A record and its only Filipino source, and the only record that finishes with peanut butter (or liver spread), fish sauce and frozen peas and stops short of fall-apart to keep the chunks whole.
+
+---
+
+### 8. Slow-Cooker Moroccan-Spiced Beef Stew (America's Test Kitchen)
+**Inspired by**: Sara Mayer, "Slow-Cooker Moroccan-Spiced Beef Stew", America's Test Kitchen; https://www.americastestkitchen.com/recipes/10252-slow-cooker-moroccan-spiced-beef-stew (fetched 2026-12-17; published 16 October 2019; from *The Complete Slow Cooker*).
+**Tradition**: Moroccan-spiced braise published by an American test kitchen — **Culinary Group C** (Moroccan / Arabic), **borrowed**. Doubt recorded: author and publication are American (Group B); the paprika, garam masala, cayenne, chickpea and dried-fig profile is Moroccan. Cut name used by the source: *boneless beef chuck-eye roast*.
+**Serves**: 6–8 · **Prep**: not stated · **Cook**: 9–10 h low (or 6–7 h high) · **Rest**: not stated
+
+**Temperature guidance** (as the source states it):
+- "Cover and cook until beef is tender, 9 to 10 hours on low or 6 to 7 hours on high"
+- "Brown half of beef on all sides, about 8 minutes"
+- No internal temperature is stated
+
+**Ingredients**
+- 4 lb boneless beef chuck-eye roast, pulled apart at seams, trimmed, cut into 1½-inch pieces; salt and pepper; 2 tbsp vegetable oil (5–7 quart slow cooker)
+- 2 onions, chopped fine; ⅓ cup all-purpose flour; ¼ cup tomato paste; 3 garlic cloves, minced
+- 1 tsp paprika; 1 tsp garam masala; pinch cayenne pepper; 3 cups beef broth; ½ cup dry white wine
+- 2 (15 oz) cans chickpeas, rinsed; 2 carrots, peeled, halved lengthwise, sliced 1 inch thick; 1 cup dried figs, stemmed, cut into ½-inch pieces; 2 bay leaves
+
+**Method**
+1. Pat the beef dry with paper towels and season with salt and pepper. Heat the oil in a 12-inch skillet over medium-high until just smoking; brown half of the beef on all sides, about 8 min, and transfer it to the slow cooker with the remaining uncooked beef.
+2. Cook the onions in the fat left in the skillet over medium heat until softened and lightly browned, about 10 min; stir in the flour, tomato paste, garlic, paprika, garam masala and cayenne and cook about 1 min.
+3. Whisk in the broth and wine, scraping up the browned bits and smoothing out lumps; transfer to the slow cooker.
+4. Stir the chickpeas, carrots, figs and bay leaves into the slow cooker; cover and cook on LOW 9–10 h or HIGH 6–7 h until the beef is tender. Discard the bay leaves, season and serve.
+5. When checking doneness, if probing, insert the MEATER probe into the centre of the thickest piece, clear of fat and gristle; the source judges by tenderness only.
+6. **Pull temperature: not stated by source.** The source stops at "until beef is tender". Final serving temperature: **not stated by source**.
+**What the source adds**: it is the leaf's only Group C record and its only Moroccan-spiced source, and the only record that browns just half the beef, blooms a flour roux with tomato paste, and uses chickpeas, dried figs and garam masala.
+
+---
+
 ## Temperature consensus
 
-Six records: three are numeric (Slow Cooker Chefs, Chef Billy Parisi and Killing Thyme, all Group B) and three are non-numeric (Simple Joy and Dinner, then Dessert, both Group B; Metro Mode, Group D). The analysis gate of three numeric sources is met; the range rests on the numeric records only.
+Eight records: three are numeric (Slow Cooker Chefs, Chef Billy Parisi and Killing Thyme, all Group B) and five are non-numeric (Simple Joy and Dinner, then Dessert, both Group B; Metro Mode, Group D; Manila Spoon, Group A; America's Test Kitchen, Group C borrowed). The analysis gate of three numeric sources is still met, but the numeric evidence has not grown: the range still rests on the three Group B figures alone.
 
 | Source | Group | Setting | Time | Preferred doneness name | Stated pull / final serving temp |
 |---|---|---|---|---|---|
@@ -217,37 +276,54 @@ Six records: three are numeric (Slow Cooker Chefs, Chef Billy Parisi and Killing
 | Killing Thyme | B | LOW (HIGH 5–6 h) | 8 h | Shreddable, tender | 205 °F (96 °C) article; 190–195 °F (88–91 °C) card |
 | Dinner, then Dessert | B | LOW (HIGH 5 h) | 8 h | Fall-apart | not stated by source |
 | Metro Mode (Sweden) | D | LOW (HIGH 5–6 h) | 8–10 h low | Falls apart under a fork | not stated by source |
+| Manila Spoon (Philippines) | A | LOW | 6–8 h (+30–60 min) | Fork-tender, not falling apart | not stated by source |
+| America's Test Kitchen | C (borrowed) | LOW (HIGH 6–7 h) | 9–10 h | Tender | not stated by source |
 
 ### Non-numeric comparators
 
 - **Simple Joy** — "fork-tender, falling apart easily when shredded"; **not stated by source**.
 - **Dinner, then Dessert** — "fall-apart tender"; **not stated by source**.
 - **Metro Mode** — "Tryck på en köttärning med en gaffel, den ska falla isär" (press a meat cube with a fork; it should fall apart); **not stated by source**.
+- **Manila Spoon** — "fork-tender" at 6–8 h on LOW, then deliberately stopped at "tender enough to eat (but not falling apart)" so the caldereta chunks hold their shape; **not stated by source**.
+- **America's Test Kitchen** — "until beef is tender", 9–10 h on LOW or 6–7 h on HIGH; **not stated by source**.
 
-The numeric records span **190–205 °F (88–96 °C)**, which matches the cut's only doneness level, `pulled` (target 93 °C / 200 °F; range 88–96 °C / 190–205 °F). The spread is textural rather than a disagreement about safety or method: Slow Cooker Chefs and Chef Billy Parisi give a window, Killing Thyme gives a single figure in its article text and a lower window in its recipe card, and the three non-numeric records finish on the fork. `recommended_doneness: pulled` is therefore supported by all three numeric records. No source states the slow cooker's own air temperature on LOW, so the leaf records that as a gap rather than guessing.
+The numeric records span **190–205 °F (88–96 °C)**, which matches the cut's only doneness level, `pulled` (target 93 °C / 200 °F; range 88–96 °C / 190–205 °F). The spread is textural rather than a disagreement about safety or method: Slow Cooker Chefs and Chef Billy Parisi give a window, Killing Thyme gives a single figure in its article text and a lower window in its recipe card, and the five non-numeric records finish on the fork or on "tender".
+`recommended_doneness: pulled` is therefore supported by all three numeric records, and no record contradicts it: Manila Spoon stops short of the window on purpose, and America's Test Kitchen stops at "tender".
+
+### LOW-setting note (appliance programmes, not recipe evidence)
+No recipe source in this leaf states the slow cooker's own air temperature on LOW. Manufacturer tables do; these are appliance programme/setting figures, not measured air or meat temperatures:
+- KitchenAid KSC700 table: Low = 203 °F (95 °C), High = 212 °F (100 °C), keep-warm 165 °F (74 °C) — https://producthelp.kitchenaid.com/Countertop_Appliances/Countertop_Cooking/Slow_Cooker/Cooking_Tips/Slow_Cooker_Temperature_Settings_and_Guidelines (fetched 2026-12-17).
+
+The LOW setting is published at **203 °F / 95 °C** for this model. These figures are kept out of the recipe table and are not used as a doneness number; they do not contradict the 88–96 °C (190–205 °F) meat pull window, which is the meat's own internal temperature as the three numeric records state it.
 
 ## What makes this method special
 
-The slow cooker removes the oven's hot-spot risk and turns the cook into a long, covered, moist-heat hold: the meat sits in its own steam and liquid, so the exterior cannot dry out while the dense shoulder collagen slowly hydrolyses to gelatin. That same closed environment means almost no evaporation, so the liquid stays dilute and the dissolved gelatin and rendered fat become the sauce without reduction. The outside gets no Maillard crust unless the cook sears first, so the flavour gain comes from the sear and from aromatics in the liquid rather than from the slow cooker itself. Finally, the long hold gives the cook a wide finish window: the roast can sit at serving temperature for a while without the centre climbing much further, which makes the method forgiving at the end.
+The slow cooker removes the oven's hot-spot risk and turns the cook into a long, covered, moist-heat hold: the meat sits in its own steam and liquid, so the exterior cannot dry out while the dense shoulder collagen slowly hydrolyses to gelatin. That same closed environment means almost no evaporation, so the liquid stays dilute and the dissolved gelatin and rendered fat become the sauce without reduction. The outside gets no Maillard crust unless the cook sears first, so the flavour gain comes from the sear and from aromatics in the liquid rather than from the slow cooker itself. Finally, the long hold gives the cook a wide finish window: the roast can sit at serving temperature for a while without the centre climbing much further, which makes the method forgiving at the end. In manufacturer tables the LOW programme sits near 203 °F (95 °C), just above the meat's 88–96 °C pull window, so a long LOW hold can carry the joint to shreddable without the sauce boiling hard.
 
 ## Summary
 
-The slow cooker turns chuck's dense collagen network into a moist, shreddable roast while the covered crock holds an even, gentle heat for hours. It is a very good match for the cut because the shoulder's connective tissue needs time and moisture more than it needs high heat, and the method supplies both with almost no attention. The cook gives up a crisp crust and some sauce concentration, and gains a forgiving, hands-off braise that finishes on the fork or on a probe at the shredding window.
+The slow cooker turns chuck's dense collagen network into a moist, shreddable roast while the covered crock holds an even, gentle heat for hours. It is a very good match for the cut because the shoulder's connective tissue needs time and moisture more than it needs high heat, and the method supplies both with almost no attention. The cook gives up a crisp crust and some sauce concentration, and gains a forgiving, hands-off braise that finishes on the fork or on a probe at the shredding window. Across the leaf's eight records the guidance repeats: cook on LOW for most of the day, then stop at the fork or at the probe's shredding window.
 
 
 ## Collection status and search log
 
-- **Records**: 6 — five Group B American (Slow Cooker Chefs, Simple Joy, Chef Billy Parisi, Killing Thyme, Dinner then Dessert) and one Group D Swedish (Metro Mode).
-- **Numeric** (state an internal temperature): 3 — Slow Cooker Chefs, Chef Billy Parisi, Killing Thyme (all Group B). **Non-numeric**: 3 — Simple Joy, Dinner then Dessert (Group B), Metro Mode (Group D).
+- **Records**: 8 — five Group B American (Slow Cooker Chefs, Simple Joy, Chef Billy Parisi, Killing Thyme, Dinner then Dessert), one Group D Swedish (Metro Mode), one Group A Filipino (Manila Spoon) and one Group C Moroccan-spiced borrowed record published by an American test kitchen (America's Test Kitchen).
+- **Numeric** (state an internal temperature): 3 — Slow Cooker Chefs, Chef Billy Parisi, Killing Thyme (all Group B).
+**Non-numeric**: 5 — Simple Joy, Dinner then Dessert (Group B), Metro Mode (Group D), Manila Spoon (Group A), America's Test Kitchen (Group C borrowed).
 - **Searched 2026-12-16 in Swedish (Group D)**:
   - `Metro Mode slow cooker chuck roast Swedish högrev slowcooker`, `site:metromode.se slowcooker högrev`, `Metro Mode slowcooker högrev recept`. Accepted: Metro Mode, "Slow cooker-grytor för november – 3 middagar som väntar på dig" (Högrevsgryta med rotfrukter och kryddpeppar), published 30 October 2026. Full quantities, numbered steps, fork doneness cue; no internal temperature stated.
   - Also found: Hemmanytt.se, "Högrev i Slow Cooker" (Swedish, Group D). Not added because the leaf already had its one non-American source and Metro Mode is the same tradition with a complete savoury recipe; kept as a next-pass option.
+- **Searched 2026-12-17 (Group A, Filipino)**:
+Accepted: Abigail (Manila Spoon), "Slow Cooker Beef Caldereta (Kalderetang Baka)", published 12 January 2017, updated 15 April 2024; fetched 2026-12-17. Full quantities, numbered steps, fork doneness cue; no internal temperature stated. Record 7.
+- **Searched 2026-12-17 (Group C, Moroccan / Arabic)**:
+Accepted: Sara Mayer / America's Test Kitchen, "Slow-Cooker Moroccan-Spiced Beef Stew", published 16 October 2019, from *The Complete Slow Cooker*; fetched 2026-12-17. Full quantities, numbered steps; no internal temperature stated. Record 8, kept as Group C **borrowed** because author and publication are American.
+- **Negative 2026-12-17 searches**: Korean, Chinese, Polish/Slavic (optional Group D) and Caribbean (Group C) slow-cooker chuck roasts — no source with a named author, full quantities and numbered steps was found.
 - **Existing five records**: their cited pages were fetched on 2026-12-16 only to complete ingredient lists and numbered steps. Their original fetch dates and temperature evidence were kept. Two source-page discrepancies are recorded in the records and left for the Reviewer:
   - Killing Thyme's article text says about 205 °F for shredding, while its recipe card says 190–195 °F; both are kept.
   - Chef Billy Parisi's current recipe card says 6 servings and 30 min prep; the header has been corrected from the earlier 8 servings and 25 min. Dinner, then Dessert's card gives 8 h low (8 h 10 min total) rather than 8–10 h; that record has been corrected too.
 - **Rejected / not used**: Hemmanytt.se (same Group D tradition, not needed); pages without a named author or without full quantities and numbered steps.
-- **Method boundary check**: passed — all six records are slow-cooker cooks (LOW/HIGH with a covered crock), not oven braises or boils.
-- **Gap**: no source in this leaf states the slow cooker's own LOW air temperature; Group A and Group C slow-cooker chuck records were not searched in this pass.
+- **Method boundary check**: passed — all eight records are slow-cooker cooks (LOW/HIGH with a covered crock), not oven braises or boils.
+- **Gap**: no recipe source in this leaf states the slow cooker's own LOW air temperature (manufacturer setting figures are recorded as a note in the consensus, not as recipe evidence); Groups A and C each rest on a single record; no Korean, Chinese, Polish/Slavic or Caribbean slow-cooker chuck record qualified.
 
 ## Tree position
 
@@ -259,4 +335,5 @@ The slow cooker turns chuck's dense collagen network into a moist, shreddable ro
 | Method slug | `slow_cooker` |
 | File | `chuck_roast-slow_cooker.md` |
 | Full path | `www/recipes/beef/braising/chuck_roast-slow_cooker.md` |
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-16T23:45:00Z. Six source recipes (three numeric and three non-numeric), mandatory sections present in order, `culinary_groups: [B, D]` matching the records, Group D added, search log included. The five existing records were completed from their cited pages; no earlier temperature or attribution was removed.
+> ⚠️ **CONFORMS TO TOR, with recorded Top waiver** — (record count above the 4–6 band and shared culinary-group traditions retained by Top decision in plan; see Collection status). Verified 2026-12-16T23:45:00Z; counts and coverage updated 2026-12-17. Eight source recipes (three numeric and five non-numeric), mandatory sections present in order, `culinary_groups: [A, B, C, D]` matching the records, Groups A and C added, search log included.
+Records 7 (Manila Spoon) and 8 (America's Test Kitchen) were added under Task 4a and only their companion sections are updated here; no earlier temperature or attribution was removed.
