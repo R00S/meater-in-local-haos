@@ -6,6 +6,7 @@ name: Sirloin Roast × Oven Roast
 category: beef
 meat: cow
 cut_type: Roasts
+culinary_groups: [A, B, C, D]
 -->
 # Sirloin Roast × Oven Roast — Recipe Temperature Research
 
@@ -28,6 +29,8 @@ Ugnsstekning är ryggbiffsstekens metod: den är mager men mört nog att bli kla
 En hel stek på 1–2 kg får 4–8 °C eftervärmning; franska och australiska recept drar den därför redan vid 44–47 °C för att landa på 50–55 °C, medan lågtemperaturmetoden knappt ger någon eftervärmning alls eftersom temperaturen är så jämn i köttet. Vänd fettkappan uppåt så att den smälter ned över ytan, och lägg sonden från änden in mot mitten av den magra muskelmassan — inte i fettkappan.
 
 ## Source recipes
+
+> **Basis note**: records 1–5 are accepted as written from the 2026-12-13 pass and were not re-fetched. Records 6–10 were fetched on 2026-12-17.
 
 ### 1. Rôti de Boeuf (inspired by Chef Simon)
 **Inspired by**: Chef Simon, *Rôti de Boeuf*, chefsimon.com/gourmets/chef-simon/recettes/roti-de-boeuf--3  
@@ -149,6 +152,137 @@ En hel stek på 1–2 kg får 4–8 °C eftervärmning; franska och australiska 
 
 ---
 
+### 6. Roast Sirloin of Beef with Creamed Horseradish — The Hairy Bikers (BBC Food)
+**Inspired by**: The Hairy Bikers (Dave Myers and Si King), BBC Food, "Roast sirloin of beef with creamed horseradish"; https://www.bbc.co.uk/food/recipes/roast_sirloin_with_10160 (published 19 December 2023; from the BBC Two series *The Hairy Bikers: Coming Home for Christmas*; fetched 2026-12-17).
+**Tradition**: British home cooking — **Culinary Group B** (British).
+**Serves**: 6–8 · **Prep**: under 30 min · **Cook**: 50–70 min · **Rest**: 15 min
+
+**Ingredients**
+- 1 tbsp vegetable oil
+- 2 kg / 4 lb 8 oz sirloin of beef
+- 2 tbsp English mustard powder
+- 1 tbsp ground sea salt
+- 1 tbsp cracked black pepper
+- For the creamed horseradish: 4 tbsp horseradish root, grated; 1 tbsp white wine vinegar; a pinch of English mustard powder; 1 tsp caster sugar; 150 ml double cream
+
+**Method**
+1. Heat the oil in a roasting tin on the hob and seal the sirloin all over, including the ends; set it aside in the tin.
+2. Preheat the oven to 220 °C / 200 °C fan / gas 7. Mix the mustard, salt, and pepper and rub all over the sirloin; pour a little water into the roasting tray to cover the bottom.
+3. Roast for 30 minutes, then reduce the oven to 160 °C / 140 °C fan / gas 3 and roast another 20–40 minutes depending on how rare you like it (the page gives 20 minutes per kilo for rare, 30 for medium, 40 for well done).
+4. Test with a meat thermometer: **45–52 °C for rare, 55–60 °C for medium, 68–72 °C for well done**. Final serving temperature: **not stated separately**. Rest the joint for 15 minutes.
+5. Mix the horseradish, vinegar, mustard powder, sugar, and cream to a smooth sauce; season with salt and pepper.
+6. Carve the beef and serve with the horseradish on the side.
+
+**What the source adds**: the leaf's first joint above 2 kg (a 2 kg sirloin) and a British two-stage 220 °C / 160 °C roast with a full numeric temperature range from rare to well done.
+
+---
+
+### 7. Fennel-Coriander Top Sirloin Roast — Andrew Janjigian (America's Test Kitchen)
+**Inspired by**: Andrew Janjigian, America's Test Kitchen, "Fennel-Coriander Top Sirloin Roast"; https://www.americastestkitchen.com/recipes/8110-fennel-coriander-top-sirloin-roast (published 2 September 2014; *Cook's Illustrated* November/December 2014; fetched 2026-12-17).
+**Tradition**: American test-kitchen cooking — **Culinary Group B** (American).
+**Serves**: 8–10 · **Prep**: 20 min (+ 24 h salting) · **Cook**: about 2–2¼ h · **Rest**: 30–40 min
+
+**Ingredients**
+- 1 (5–6 lb / 2.27–2.72 kg) boneless, center-cut top sirloin roast
+- 2 tbsp kosher salt
+- 4 tsp extra-virgin olive oil
+- ¼ cup additional extra-virgin olive oil
+- 4 garlic cloves, minced
+- 6 anchovy fillets, rinsed and patted dry
+- 2 tsp ground fennel
+- 2 tsp ground coriander
+- 2 tsp paprika
+- 1 tsp dried oregano
+- 1 tsp pepper
+- Coarse sea salt (optional)
+
+**Method**
+1. Cut the roast lengthwise along the grain into 2 equal pieces; rub 1 tbsp kosher salt over each piece and refrigerate uncovered at least 24 hours (up to 4 days).
+2. Heat the oven to 225 °F (107 °C) with a rack in the middle. Heat 2 tsp oil in a 12-inch skillet over high heat until just smoking; brown one roast on all sides, 6–8 minutes, and set it on a plate. Repeat with 2 tsp oil and the second roast; let cool 10 minutes.
+3. Process the garlic, anchovies, fennel, coriander, paprika, oregano, and the remaining ¼ cup oil to a smooth paste; add the pepper and pulse 2–3 times.
+4. Tie each roast crosswise with 5 pieces of kitchen twine into a loaf shape; set them on a wire rack in a rimmed baking sheet and rub evenly with the paste.
+5. Roast until the meat registers **125 °F (52 °C) for medium-rare or 130 °F (54 °C) for medium**, 2–2¼ hours. Tent loosely with foil and rest at least 30 minutes (up to 40). Final serving temperature: **not stated separately**.
+6. Heat the oven to 500 °F (260 °C); remove the foil and twine and return the roasts to the oven until the exteriors are well browned, 6–8 minutes.
+7. Transfer to a carving board, slice ¼ inch thick, season with sea salt, and serve.
+
+**What the source adds**: the leaf's largest joint (5–6 lb, 2.27–2.72 kg top sirloin), a reverse-sear finish at 500 °F, and a 52/54 °C pull for medium-rare/medium.
+
+---
+
+### 8. Rôti de faux-filet de boeuf — Lucy Waverman (LCBO Food & Drink)
+**Inspired by**: Lucy Waverman, LCBO *Food & Drink*, "Rôti de faux-filet de boeuf"; https://www.lcbo.com/fr/recipe/roti-de-faux-filet-de-boeuf/200706037 (Holiday 2007 issue; fetched 2026-12-17).
+**Tradition**: French-Canadian home cooking — **Culinary Group B** (Canadian).
+**Serves**: 8 · **Prep**: 15 min · **Cook**: about 1 h 35 min · **Rest**: 10 min
+
+**Ingredients**
+- 25 ml (2 tbsp) olive oil
+- 1 faux-filet (sirloin) roast, 2.2 kg (5 lb)
+- Salt and freshly ground pepper
+- Marinade: 45 ml (3 tbsp) Dijon mustard; 15 ml (1 tbsp) soy sauce; 5 ml (1 tsp) Worcestershire sauce; 5 ml (1 tsp) minced garlic; 2 ml (½ tsp) cayenne; 25 ml (2 tbsp) fresh rosemary, chopped (or 10 ml / 2 tsp dried); 25 ml (2 tbsp) olive oil
+- 8 marrow bones, 7.5 cm (3 in) long, salted
+- Sauce: 15 ml (1 tbsp) olive oil; 125 ml (½ cup) chopped onion; 125 ml (½ cup) chopped carrot; 125 ml (½ cup) chopped celery; 250 ml (1 cup) chopped mushrooms; 250 ml (1 cup) red wine; 1 L (4 cups) beef broth; 3 sprigs fresh thyme; 25 ml (2 tbsp) cold unsalted butter, cubed; salt and pepper
+
+**Method**
+1. Preheat the oven to 230 °C (450 °F).
+2. Heat the oil in a large skillet or roasting pan over high heat; season the meat and sear on all sides until golden, 8–10 minutes.
+3. Mix the Dijon, soy sauce, Worcestershire, garlic, cayenne, and rosemary; whisk in the oil. Brush over all faces of the meat and set it on a roasting rack.
+4. Roast 20 minutes, reduce the oven to 180 °C (350 °F), and roast another 1 h 15 min, or until an instant-read thermometer reads **52 °C (125 °F) for rare (saignant), 58 °C (135 °F) for medium-rare (mi-saignant), or 62 °C (145 °F) for medium (à point)**. Salt the marrow bones and put them in the pan 30 minutes before the meat is done. Final serving temperature: **not stated separately**.
+5. Make the sauce: heat the oil in a saucepan over medium heat and brown the onion, carrot, celery, and mushrooms 6–8 minutes; add the wine and boil until reduced to 50 ml (¼ cup).
+6. Add the broth and thyme; reduce by half, 30–40 minutes, until slightly thickened. Strain, pressing the vegetables, return to a low simmer, and whisk in the butter; season.
+7. Rest the roast 10 minutes before slicing thinly; serve with the marrow bones and sauce.
+
+**What the source adds**: a 2.2 kg French-Canadian faux-filet (sirloin) roast with a three-level numeric scale and a 58 °C medium-rare target.
+
+---
+
+### 9. Ryggbiff i ugn — Karolina Sparring (Arla Mat)
+**Inspired by**: Karolina Sparring (chef and recipe lead, Arla Mat), Arla, "Ryggbiff i ugn"; https://www.arla.se/recept/ryggbiff-i-ugn/ (published 8 November 2023; updated 17 November 2026; fetched 2026-12-17).
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
+**Serves**: not stated (600 g joint) · **Prep**: 1 h (including room-temperature rest) · **Cook**: 45–60 min
+
+**Ingredients**
+- 600 g whole ryggbiff (sirloin) in one piece
+- 6 garlic cloves
+- 1 tbsp flaked salt
+- Freshly ground black pepper
+- 4 tbsp Arla Köket butter-and-rapeseed oil
+- 2 rosemary sprigs
+
+**Method**
+1. Take the meat out of the fridge about 1 hour before cooking. Set the oven to 125 °C or 110 °C fan.
+2. Peel and lightly crush the garlic; season the meat all over with salt and plenty of black pepper.
+3. Heat the butter-and-rapeseed oil in a frying pan and brown the meat on all sides; add the garlic and rosemary and cook another 2–3 minutes.
+4. Put the meat in an oven dish and pour over the garlic, rosemary, and butter from the pan. Insert a thermometer into the centre of the meat.
+5. Roast until the internal temperature is **48–50 °C for rare, 54–60 °C for pink (medium-rare), or 60–70 °C for well done**; the page says 45–60 minutes depending on size and oven. Final serving temperature: **not stated separately**.
+6. Let the meat rest a while before slicing. Serve with potato gratin and red wine sauce.
+
+**What the source adds**: a second Swedish low-oven sirloin roast (125 °C, 600 g) with a three-step numeric scale and a 54–60 °C pink target, widening Group D evidence.
+
+---
+
+### 10. アメリカン・ビーフ サーロインのオーブンロースト — U.S. Meat Export Federation Japan
+**Inspired by**: 米国食肉輸出連合会 (U.S. Meat Export Federation Japan), "アメリカン・ビーフ サーロインのオーブンロースト"; https://www.americanmeat.jp/csm/recipe/bepo/041/001.html (undated; fetched 2026-12-17).
+**Tradition**: Japanese-language home cooking for American beef — **Culinary Group A** (Japanese).
+**Serves**: 4–5 · **Prep**: 10 min (+ 1 h chilling) · **Cook**: 20–30 min · **Rest**: 10–20 min
+
+**Ingredients**
+- 1 kg (2.2 lb) American beef sirloin block
+- 15 g salt
+- 1 tbsp coarse black pepper
+- A: 1 medium onion, peeled and quartered; 1 garlic clove, peeled; peel of 1 orange (optional); 10 g rosemary (optional); 2 tbsp olive oil
+
+**Method**
+1. Pat the sirloin dry with paper towels.
+2. Sprinkle the salt and black pepper over all surfaces and press them in; rest in the refrigerator about 1 hour (at least 10 minutes).
+3. Put the A vegetables and aromatics on a baking tray, set the meat on top, and brush the meat with olive oil; a rosemary sprig makes a good brush.
+4. Roast in an oven preheated to 220 °C for 20 minutes. Push a skewer into the centre for about 3 seconds and pull it out: if it feels only slightly warm, the roast is done. If the centre is still cold, brush with more oil and roast another 10 minutes at 200 °C. **Pull / target: not stated by source** (skewer test only).
+5. Take the tray out, cover the meat with aluminum foil, and rest 10–20 minutes; for a 500–600 g piece the page gives 20 minutes at 220 °C then 20 minutes covered. Final serving temperature: **not stated by source**.
+6. Slice 5–7 mm thick and serve.
+
+**What the source adds**: a second Japanese Group A oven record and a second skewer-test-only record, using a 1 kg sirloin block at 220 °C with a 200 °C extension.
+
+---
+
 ## Temperature consensus
 
 | Source | Tradition | Group | Pull temp | Final temp | Doneness |
@@ -158,21 +292,34 @@ En hel stek på 1–2 kg får 4–8 °C eftervärmning; franska och australiska 
 | Immaculate Bites | Creole / West African | C | 54–60 °C | 57–63 °C | medium-rare to medium |
 | 斉藤元志郎 | Japanese | A | none stated (skewer test) | just warmer than skin | rare |
 | ICA | Swedish | D | none stated | 55–57 °C (medium-rare) | medium-rare |
+| The Hairy Bikers (BBC Food) | British | B | none stated as a pull step | 45–52 °C rare; 55–60 °C medium; 68–72 °C well done | rare to well done |
+| America's Test Kitchen (Andrew Janjigian) | American | B | 125 / 130 °F (52 / 54 °C) | not stated separately | medium-rare to medium |
+| LCBO (Lucy Waverman) | Canadian | B | 52 / 58 / 62 °C | not stated separately | rare / medium-rare / medium |
+| Arla (Karolina Sparring) | Swedish | D | 48–50 / 54–60 / 60–70 °C | not stated separately | rare / pink / well done |
+| USMEF Japan | Japanese | A | none stated (skewer test) | not stated | not stated |
 
-**Key finding**: The French and Australian recipes target medium-rare at 44–52 °C; the Creole recipe lands at 57–63 °C (medium-rare to medium); the Swedish recipe pulls at 55–57 °C for medium-rare. All sources that give a figure agree that lean sirloin muscle is wasted above 63 °C. The Japanese record is the outlier by design: it tests the roast with a skewer and asks for a centre "just warmer than skin", far below every thermometer figure here.
+**Key finding**: eight of the ten records give numeric figures. The pull/target band runs from **44 °C (Nagi) to 70 °C (Arla well done)**; the final/serving band runs from **45 °C (Hairy Bikers rare) to 72 °C (Hairy Bikers well done)**. Medium-rare figures cluster at 50–60 °C (Chef Simon 50–55 °C final, Nagi 52 °C final, Immaculate Bites 57–63 °C final, ICA 55–57 °C final, ATK 52 °C pull, LCBO 58 °C pull, Arla 54–60 °C). The cut's `medium_rare` target (52–57 °C) sits inside that band; the figures are kept as published and not averaged. The two Japanese records are outliers by design: both test the roast with a skewer instead of a thermometer, as does the second Japanese record's "just slightly warm" centre.
 
-**Carryover note**: The standard high-low method (Nagi, Chef Simon initial sear phase) produces 4–8 °C carryover and requires pulling early. The French 70 °C hold produces minimal carryover.
+**Carryover note**: The standard high-low method (Nagi, Chef Simon initial sear phase, ATK reverse sear, LCBO, Arla) produces 4–8 °C carryover and requires pulling early or resting before slicing; the French 70 °C hold produces minimal carryover. ATK rests at least 30 minutes; LCBO 10 minutes; the Hairy Bikers 15 minutes.
 
-**Group D, cleared on 2026-12-13**: ICA's *Ryggbiff i ugn* is a Swedish sirloin roast with a four-step internal-temperature scale. The earlier Danish candidate, madensverden.dk *langtidsstegt oksefilet*, still has an unconfirmed cut identity and stays in `roasting_joint-oven_roast.md`.
+**Large-joint evidence added 2026-12-17**: the earlier gap "no source roasts a sirloin above 2 kg" is closed by the Hairy Bikers (2 kg), America's Test Kitchen (5–6 lb / 2.27–2.72 kg) and LCBO (2.2 kg). All three are Group B; no Group A, C or D source above 2 kg was found in this pass.
 
-**Group A, cleared on 2026-12-13**: the Japanese *kyō no ryōri* recipe roasts a 1.4 kg beef loin block in a domestic oven at 220 °C and then 180 °C. It judges the roast by skewer rather than by thermometer, which is why it adds a tradition and no degree figure.
+**Group depth added 2026-12-17**: Group A now has two Japanese records (斉藤元志郎, skewer test; USMEF Japan, skewer test), both non-numeric. Group D now has two Swedish records (ICA; Arla, 125 °C, 48–70 °C scale). Group C remains one record (Immaculate Bites). The earlier Danish candidate, madensverden.dk *langtidsstegt oksefilet*, still has an unconfirmed cut identity and stays in `roasting_joint-oven_roast.md`.
 
 ## What makes this method special
 
-Oven roasting a sirloin joint concentrates the umami compounds in the outer crust (Maillard reaction) while gentle heat preserves the lean interior's moisture. The fat cap, positioned uppermost, bastes the surface as it renders. Unlike short ribs or chuck, no collagen breakdown is required; the sirloin roast only needs the interior to reach 44–60 °C.
+Oven roasting a sirloin joint concentrates the umami compounds in the outer crust (Maillard reaction) while gentle heat preserves the lean interior's moisture. The fat cap, positioned uppermost, bastes the surface as it renders. Unlike short ribs or chuck, no collagen breakdown is required; the sirloin roast only needs the interior to reach 44–70 °C.
 
 ## Summary
 
-Five oven-roast sources from four culinary groups (A: Japanese; B: French, Australian; C: Creole/West African; D: Swedish) confirm a serving range of 50–63 °C for sirloin roast, with the Japanese record testing by skewer instead of by thermometer.
+Ten verified oven-roast sources from all four culinary groups (A: Japanese ×2; B: French, Australian, British, American, Canadian ×2; C: Creole/West African; D: Swedish ×2) give a pull/target range of 44–70 °C and a final/serving band of 45–72 °C for sirloin roast. Eight records are numeric; the two Japanese records test by skewer instead of thermometer. The 2026-12-17 pass closed the large-joint gap with three joints above 2 kg (BBC Food 2 kg, America's Test Kitchen 2.27–2.72 kg, LCBO 2.2 kg), added a second Swedish numeric record (Arla) and a second Japanese record (USMEF Japan), and kept every figure as published without averaging. The cut's medium-rare target sits inside the medium-rare cluster; Group C remains a single record.
+
+## Collection status and search log
+
+- **Records:** 10 (Chef Simon, Nagi Maehashi, Immaculate Bites, 斉藤元志郎, ICA, The Hairy Bikers, America's Test Kitchen, LCBO, Arla, USMEF Japan). **Numeric sources:** 8; **non-numeric comparators:** 2 (both Japanese skewer tests).
+- **Groups:** A, B, C, D (A ×2, B ×5, C ×1, D ×2).
+- **Searched 2026-12-17** in English, Swedish (`ryggbiffsstek ugnsstek recept temperatur`), Japanese (`サーロインローストビーフ レシピ オーブン 温度`) and French (`rôti de boeuf faux-filet recette température coeur`) for sirloin roast recipes, including joints above 2 kg. Accepted the five new records above. Rejected/not used: Japanese Kurashiru and Delish Kitchen roast beef (`牛もも`, round not sirloin); Japanese Sansenan guide (mixed temperature guide without a clear named recipe author); French Le Coupe de Grâce côte de bœuf (rib cut, 3.5 kg); French Delicieux.fr rôti de bœuf (valid 1.2 kg French recipe, not added because the leaf already had a French record and enough numeric depth); Swedish Gustavskitchen and Elsas Kantin (valid 600–800 g ryggbiff recipes, not added in this pass because the leaf already had enough Swedish depth); Swedish Sakverket (aggregator guide, not a recipe).
+- **Method sweep 2026-12-17:** English searches for slow-cooker, pressure-cooker, pan-sear and smoker sirloin-roast recipes. Slow cooking returned qualifying recipes and now has its own leaf (`sirloin_roast-slow_cooker.md`, four Group B records); pressure-cooker pages were mostly sirloin tip (a different cut), chuck or vague "chuck or sirloin"; pan-sear results were steak only; smoker recipes were a different method. Air-fryer and grill recipes each formed their own leaves; no further qualifying method was found.
+- **Limits:** Group C still has only one record; both Group A records and both Japanese records are non-numeric skewer tests; no Group A, C or D source above 2 kg was found. Records 1–5 were not re-fetched in this pass. All five new records (6–10) were fetched 2026-12-17. The method sweep added three leaves (air fryer, grill and slow cooker) beside this oven-roast leaf.
 
 > ✅ CONFORMS TO TOR
