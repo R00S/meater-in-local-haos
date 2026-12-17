@@ -6,6 +6,7 @@ name: Hanger Steak × Charcoal Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, D]
 -->
 # Hanger Steak × Charcoal Grill — Recipe Temperature Research
 
@@ -118,6 +119,44 @@ Charcoal suits the hanger for one reason: the muscle is thin, and a live fire ca
 
 ---
 
+
+---
+
+### 6. Grillad njurtapp med pepparrub i tunnbröd med ostdressing (Scan Sverige Foodservice)
+**Source**: Scan Sverige Foodservice, *Grillad njurtapp med pepparrub i tunnbröd med ostdressing*, https://www.scansverigefoodservice.se/kunskap-och-inspiration/recept/alla-recept/grillad-njurtapp-med-pepparrub-i-tunnbrod-med-ostdressing (published 2026-02-09)
+**Serves**: 10 · **Prep**: not stated · **Cook**: a few min direct + indirect to target · **Rest**: "låt det vila ordentligt" (no time stated)
+
+**Ingredients**
+- 1.5 kg njurtapp
+- 1 tsp black pepper
+- 1 tsp pink pepper
+- 1 tsp dried green pepper
+- 1 tsp Sichuan pepper
+- 2 tsp flaky salt
+- 2 kg beetroots, mixed colours
+- 100 g butter
+- 2 garlic cloves
+- 1 tsp finely chopped thyme
+- Salt
+- 6 dl crème fraîche
+- 3 dl grated mature cheese
+- 1 dl finely chopped herbs (such as thyme and parsley)
+- 10–15 tunnbröd
+
+**Method** (the source gives prose steps; they are numbered here in source order)
+1. Prepare a bed of embers in a grill or similar.
+2. Mortar the peppers with the salt and spread on a large chopping board. Roll the njurtapp in the spices so it is covered.
+3. Put the beetroots directly into the embers for 40–50 minutes until cooked through and soft. Take them out, scrape off the charred surface with a knife, cut into rough pieces and put on a platter.
+4. Melt the butter with grated garlic and pour over the beetroots just before serving.
+5. Mix the crème fraîche, cheese and herbs for the cheese dressing; season with salt and pepper.
+6. Grill the meat a few minutes per side over direct heat so it gets a good grilled surface, then move it to indirect heat.
+7. Let it reach an internal temperature of 56 °C for rare or 62 °C for medium. Let it rest well before slicing very thinly across the muscle fibres.
+8. Melt the butter and lightly fry the sliced garlic and thyme before pouring it over the beetroots. Serve the meat with the beetroots and dressing in tunnbröd.
+
+**Pull / target**: **56 °C for rare or 62 °C for medium** internal temperature; let it rest well. Final serving temperature: **not stated separately**. No grill temperature is stated.
+
+**What the source adds**: the first Group D record in this leaf — a Swedish foodservice recipe cooked over a bed of embers, direct then indirect, with a 56 °C rare and 62 °C medium target; the steps are printed as prose in the source and numbered here in source order.
+
 ## Temperature consensus
 
 | Record | Tradition | Doneness named | Pull | Served at |
@@ -127,11 +166,14 @@ Charcoal suits the hanger for one reason: the muscle is thin, and a live fire ca
 | 3. Lennox Hastie | Australian live fire | medium-rare | 50–52 °C | 54–56 °C |
 | 4. David Tanis | French bistro | *saignant* to *point* | 50–52 °C | 53–56 °C |
 | 5. Bobby Flay | American | medium-rare | 52–54 °C | 55–57 °C |
+| 6. Scan Sverige Foodservice | Swedish | rare / medium | 56 °C rare; 62 °C medium | not stated separately |
 
-The pull figures run **48–54 °C** and the served figures run **53–57 °C** — the widest pull spread in the cut, and it is a
+The five book-citation records pull at **48–54 °C** and serve at **53–57 °C** — the widest pull spread in the cut, and it is a
 carryover argument, not a doneness argument. Mallmann pulls at 48–50 °C because he allows 6–7 °C over quebracho embers;
-Raichlen and Flay pull at 52–54 °C with an American rest of 5 minutes. Every record lands in the same 53–57 °C window on the
-plate, which is the leaf's real consensus.
+Raichlen and Flay pull at 52–54 °C with an American rest of 5 minutes. Every one of those five records lands in the same
+53–57 °C window on the plate. The Swedish Scan record sits above them with a 56 °C rare and 62 °C medium target, taken over
+an ember bed and rested without a stated time; it is a foodservice recipe and states no final figure. Mallmann's Argentine
+record is not assigned to a culinary group because Argentina is not named in the A–D definitions; that doubt is recorded.
 
 ## What makes this method special
 
@@ -142,5 +184,23 @@ pieces — and the coals make the rest matter more than a pan does.
 
 ## Summary
 
-Charcoal grilling is the Argentine and American barbecue route, with pulls from 48 to 54 °C driven by carryover and a common
-53–57 °C serve. Group B is present through four records; no Group A, C or D page could be used.
+Charcoal grilling is the Argentine and American barbecue route in the five book-citation records, with pulls from 48 to 54 °C
+driven by carryover and a common 53–57 °C serve. The 2026-12-17 pass added the Swedish Scan foodservice record (Group D,
+56 °C rare / 62 °C medium), bringing the leaf to six records. Groups A and C remain open; the Argentine Mallmann record is
+unassigned with the doubt recorded. Earlier records were accepted as written and not re-fetched.
+
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Swedish, Danish, Japanese, Korean and Turkish for charcoal-grilled hanger steak. Accepted Scan Sverige Foodservice Swedish njurtapp over embers (Group D). Rejected/not used: Korean charcoal 안창살 blog recipes without a named author or quantities; Japanese charcoal hanger pages without full quantities; Turkish and Danish searches returned no qualifying charcoal hanger recipe; no Group A or Group C charcoal record found.
+- **Limits:** Groups A and C open; the Argentine Mallmann record is unassigned because Argentina is not in the A–D definitions; Scan gives prose steps numbered here in source order and no rest time; records 1–5 are book citations.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `hanger_steak` |
+| Method slug | `charcoal_grill` |
+
+> ⚠️ **PARTIAL RESEARCH — Groups and numeric counts are recorded in the cut file.**

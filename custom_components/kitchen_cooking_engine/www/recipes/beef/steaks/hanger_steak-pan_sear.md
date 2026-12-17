@@ -6,6 +6,7 @@ name: Hanger Steak × Pan Sear
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, D]
 -->
 # Hanger Steak × Pan Sear — Recipe Temperature Research
 
@@ -134,6 +135,34 @@ Vid hög searing i gjutjärn eller kolstål, får njurtappen en mörk skorpa nä
 
 ---
 
+
+---
+
+### 5. Nyretapper (onglet) – slagterens hemmelige udskæring (Martin Villumsen, Rigeligtsmor.dk, Denmark)
+**Source**: Martin Villumsen, Rigeligtsmor.dk, *Nyretapper (onglet) – slagterens hemmelige udskæring*, https://rigeligtsmor.dk/nyretapper-slagterens-hemmelige-udskaering (published 2016-09-27)
+**Serves**: 2 · **Prep**: 10 min · **Cook**: 10 min · **Rest**: about 5 min
+
+**Ingredients**
+- 500 g nyretapper
+- Flavour-neutral oil, for frying
+- 25–50 g butter
+- A small bunch of herbs (such as thyme or rosemary)
+- 2–3 garlic cloves
+- Salt and pepper
+
+**Method**
+1. Cut away any sinew and coarse fat. Split the nyretapper down the middle sinew into two long pieces and cut the sinew completely away.
+2. Season the meat with salt and pepper and let it stand at room temperature 15–30 minutes before cooking.
+3. Heat a cast-iron pan or similar well, add a splash of oil.
+4. Sear the meat relatively hard, without burning it, for a couple of minutes on each side depending on thickness.
+5. Turn the heat down a little and add the butter, herbs and garlic. Baste the meat continuously with the butter using a spoon, turning often so both sides are glazed.
+6. Feel the meat from time to time and take it off while it is still pink inside (the author prefers it bleu, very red).
+7. Rest about 5 minutes ("lad dem hvile i ca. 5 min"), then slice into 1–2 cm thick pieces.
+
+**Pull / target**: **not stated by source** — hard sear for a couple of minutes per side, then butter-basted until still pink; judged by touch and colour. Final serving temperature: **not stated separately (rest about 5 minutes)**.
+
+**What the source adds**: the first Group D record in this leaf — a Danish hard sear in a cast-iron pan, finished with butter, herbs and garlic basting, and a rest of about 5 minutes; no probe figure is printed.
+
 ## Temperature consensus
 
 | Record | Tradition | Doneness named | Pull | Served at |
@@ -142,11 +171,19 @@ Vid hög searing i gjutjärn eller kolstål, får njurtappen en mörk skorpa nä
 | 2. Stéphane Reynaud | French bistro | *saignant* | 50–52 °C | 52–54 °C |
 | 3. Hugh Fearnley-Whittingstall | British | medium-rare to medium | 52–55 °C | 55–58 °C |
 | 4. Deuki Hong and Matt Rodbard | Korean | medium | 57–60 °C | 59–62 °C |
+| 5. Martin Villumsen | Danish | still pink (bleu) | none printed | none printed (rest about 5 min) |
 
 This leaf has the widest spread in the cut: **50–60 °C at the pull**, ten degrees, and the Korean record is the reason. The
 three European records sit inside a 2 °C pull band and use a rest of 3–8 minutes to reach the plate; Hong and Rodbard pull
 7–8 °C higher because the anchang-sal is marinated, sliced thin and wrapped in *ssam*, where a firmer interior is wanted. The
-French record serves lowest (52–54 °C) and the Korean highest (59–62 °C), and both say why.
+French record serves lowest (52–54 °C) and the Korean highest (59–62 °C), and both say why. The 2026-12-17 pass added a
+Danish Group D record (Martin Villumsen) with no printed temperature: a hard cast-iron sear, then butter, herb and garlic
+basting, judged by touch and colour and rested about 5 minutes.
+
+**Method boundary against pan frying**: pan searing here is a hard sear in a very hot, nearly dry pan for a dark crust
+(Kenji's smoking cast-iron pan, Reynaud's 2–3 minutes without moving, Fearnley-Whittingstall's beef dripping, Villumsen's
+hard sear). Pan frying (the separate leaf) is a gentler butter cook for 2–3 minutes or more per side with continuous basting
+and the pan turned into a sauce. The Korean record uses a smoking cast-iron pan and a short glaze, so it stays in pan sear.
 
 ## What makes this method special
 
@@ -158,4 +195,22 @@ four cut against the grain, and all four treat the central sinew as something to
 ## Summary
 
 Pan searing carries four traditions and the widest pull range in the cut, 50–60 °C, because the Korean record cooks for a
-wrapped, marinated dish and the French for *saignant*. Groups A and B are present; C and D are missing.
+wrapped, marinated dish and the French for *saignant*. The 2026-12-17 pass added a Danish Group D record (Martin Villumsen)
+with no printed temperature, bringing the leaf to five records across Groups A, B and D. Group C remains open. Earlier records
+were accepted as written and not re-fetched.
+
+## Collection status and search log
+
+- **Collection:** records 1–4 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Danish, Swedish, Turkish and Japanese for pan-seared hanger steak. Accepted Martin Villumsen / Rigeligtsmor.dk Danish nyretapper (Group D). Rejected/not used: US pan-seared hanger steak pages (Steak Advisor and similar) repeat Group B; Turkish and Japanese searches returned no qualifying Group C or A pan-sear hanger recipe; Danish and Swedish pan-fry records belong in the pan-fry leaf.
+- **Limits:** Group C open; the new Danish record prints no internal temperature; the pan-sear versus pan-fry boundary is stated in the consensus section; the Korean record is counted as Group A; records 1–4 are book citations.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `hanger_steak` |
+| Method slug | `pan_sear` |
+
+> ⚠️ **PARTIAL RESEARCH — Groups and numeric counts are recorded in the cut file.**

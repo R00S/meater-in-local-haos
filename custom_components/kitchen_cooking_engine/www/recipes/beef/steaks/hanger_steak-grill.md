@@ -6,6 +6,7 @@ name: Hanger Steak × Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, C, D]
 -->
 # Hanger Steak × Grill — Recipe Temperature Research
 
@@ -115,6 +116,133 @@ På gas- eller elgrill ger den jämna, kontrollerbara värmen en njurtapp som br
 
 ---
 
+
+---
+
+### 6. Grilled Marinated Hanger Steak Bulgogi-Style (Ming Tsai, Food Network)
+**Source**: Ming Tsai, Food Network, *Grilled Marinated Hanger Steak Bulgogi-Style*, https://www.foodnetwork.com/recipes/grilled-marinated-hanger-steak-bulgogi-style-recipe-1949782 (published 2013-11-23)
+**Serves**: 4 · **Prep**: 10 min (+ overnight marinade) · **Cook**: 10 min · **Rest**: not stated
+
+**Ingredients**
+- ½ cup Korean chile bean paste (*gochu-jan*)
+- 2 tbsp minced garlic
+- 1 tbsp minced ginger
+- ¼ cup rice vinegar
+- ¼ cup sugar
+- ¼ cup thin soy sauce
+- 1 tbsp coarse ground black pepper
+- 1 cup canola oil
+- ¼ cup sesame seed oil
+- 1 cup chopped scallions
+- ⅓ cup chopped cilantro
+- 3 lb hanger steak, sinew removed
+- Sliced green scallions, for garnish
+- Fried shallots, for garnish (optional)
+- **Sides in the source (optional)**: cucumber kimchee, sesame fried rice and gochu-jan sauce; their full ingredient lists and steps are on the page
+
+**Method**
+1. In a food processor, blend the chile paste, garlic, ginger, vinegar, sugar, soy sauce and black pepper. Drizzle in the canola and sesame oils while running, then add the scallions and cilantro. Remove ½ cup marinade and reserve for sauce.
+2. Coat the hanger steak completely with the remaining marinade and let it marinate overnight.
+3. On a hot, oiled grill, season the hanger with salt and grill about 8 minutes for medium-rare.
+4. Slice the steak and serve with the reserved gochu-jan sauce and the sides, garnished with green scallions and fried shallots.
+
+**Pull / target**: **not stated by source** — doneness is given as about 8 minutes on a hot grill for medium-rare. Final serving temperature: **not stated**.
+
+**What the source adds**: a Korean bulgogi-style gochujang marinade for hanger steak, an overnight marinade and a time-only grill cue; an optional kimchee, fried rice and chile sauce make it a full meal.
+
+---
+
+### 7. Korean-Style Grilled Hanger Steak with a Pickle Bar (Sunset Magazine)
+**Source**: Sunset Magazine, *Korean-Style Grilled Hanger Steak & a Pickle Bar for the Beach*, https://sunset.com/recipe/korean-style-grilled-hanger-steak (published 2011-08-17)
+**Serves**: 8 · **Prep**: 1 day (pickles and marinade) · **Cook**: 7–10 min · **Rest**: 10 min
+
+**Ingredients**
+- **Beef**: 1¼ cups low-sodium soy sauce; ½ cup sugar; ¼ cup corn syrup; ⅓ cup rice vinegar; 10 garlic cloves, peeled and chopped; 2 tbsp chopped ginger; 1½ tbsp Asian sesame oil; 1½ tsp pepper; 2 lb hanger steaks (3–4 steaks total)
+- **Pickle bar in the source (optional)**: 3 cups white wine vinegar; 1½ cups unseasoned rice vinegar; 1 cup plus 2 tbsp sugar; 2 tbsp kosher salt; 1 bunch radishes; 1 green kohlrabi; 1 yellow beet; 1 red beet; 6-in. piece daikon; 1 black radish (optional); 2-lb piece seedless watermelon
+
+**Method**
+1. For the pickles (make 1 day ahead): whisk the vinegars, sugar and salt with 3 cups water until the sugar dissolves. Slice the vegetables and watermelon, put them in jars, cover with brine and chill, covered, 1 day.
+2. Marinate the beef: whisk the soy sauce, sugar, corn syrup, rice vinegar, garlic, ginger, sesame oil and pepper with ½ cup water. Put the beef in a resealable bag, add the marinade and chill overnight, turning a couple of times.
+3. Heat the grill to medium-high (450 °F) and oil the grate. Lift the steak from the marinade (discard the marinade). Grill with the lid down, turning as needed, until grill marks appear, 7–10 minutes total for medium-rare.
+4. Transfer to a platter and rest 10 minutes. Slice against the grain (the source warns not to cook it past medium-rare) and serve with the pickle bar.
+
+**Pull / target**: **not stated by source** — a 450 °F grill and 7–10 minutes total for medium-rare. Final serving temperature: **not stated**.
+
+**What the source adds**: a second Korean-style grilled hanger record, this one a soy, ginger and sesame marinade with a 450 °F grill temperature, a 7–10 minute time window and a 10-minute rest; a Korean-American magazine recipe.
+
+---
+
+### 8. Grillad njurtapp (Henrik Mattsson, Receptfavoriter, Sweden)
+**Source**: Henrik Mattsson, Receptfavoriter, *Grillad njurtapp*, https://receptfavoriter.se/recept/grillad-njurtapp.html (published 2016-01-29, updated 2023-01-13)
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 25 min · **Rest**: 5–10 min
+
+**Ingredients**
+- 650 g njurtapp
+- 2 krm salt
+- 2 krm black pepper
+- 2 tbsp olive oil or cooking oil
+- Flaky salt and freshly ground black pepper, to serve
+
+**Method**
+1. Let the meat sit out to become room-temperature while you light the grill.
+2. Rub the njurtapp with salt, pepper and oil.
+3. Grill 2–3 minutes per side so it takes a dark, fine colour without burning.
+4. Move the meat to the side for lower heat and put the lid on if you have one. Grill about 10 minutes more and turn the meat halfway. Use a meat thermometer and cook to 54 °C for rare, 60–65 °C for medium and 70 °C for well done.
+5. Take it off the heat and rest 5–10 minutes.
+6. Slice as thinly as possible on the bias against the grain. Sprinkle with flaky salt and freshly ground black pepper before serving.
+
+**Pull / target**: **54 °C rare; 60–65 °C medium; 70 °C well done** (the source's own labels). Final serving temperature: **not stated separately**.
+
+**What the source adds**: the first Swedish Group D record in this leaf — a direct-then-indirect grill with a thermometer scale of 54 °C rare, 60–65 °C medium and 70 °C well done, and a 5–10 minute rest.
+
+---
+
+### 9. Njurtapp (Henrik Oscarsson, Hank's True BBQ, Sweden)
+**Source**: Henrik Oscarsson, Hank's True BBQ, *Njurtapp*, https://hankstruebbq.com/se/njurtapp (published 2014-11-22)
+**Serves**: 4 · **Prep**: 1 day dry brine · **Cook**: about 1 hr · **Rest**: 10 min
+
+**Ingredients**
+- 1 kg njurtapp
+- 1 tsp salt (for the dry brine)
+- 3 tbsp flaky salt
+
+**Method**
+1. The day before, sprinkle the 1 tsp salt evenly over the meat (a dry brine). Keep it in a plastic bag in the fridge.
+2. Take it out and rub half the flaky salt generously over the inside. Tie the steak tightly with cotton string.
+3. Rub the outside with the rest of the flaky salt. Set the grill up for indirect heat, aiming for about 120–130 °C.
+4. Put the tied steak on the cooler side with a meat thermometer inserted. Cook until it reaches 50 °C; move it to the hot side for a crust and take it off when the internal temperature is 58–60 °C.
+5. Rest 10 minutes. Serve with chimichurri.
+
+**Pull / target**: **50 °C before moving to the hot side; removed at 58–60 °C**. Final serving temperature: **not stated separately**.
+
+**What the source adds**: a Swedish Group D reverse-sear method on the grill: 120–130 °C indirect heat to 50 °C, then a hot-side finish to 58–60 °C and a 10-minute rest; the steak is tied whole and served with chimichurri.
+
+---
+
+### 10. Grillad njurtapp med svensk gremolata (Jennie Walldén and Tommy Myllymäki, Köket.se, Sweden)
+**Source**: Jennie Walldén and Tommy Myllymäki, Köket.se, *Grillad njurtapp med svensk gremolata*, https://www.koket.se/mitt-kok/jennie-wallden/grillad-njurtapp-med-svensk-gremolata (from the TV programme *Mitt kök*)
+**Serves**: 4 · **Prep**: not stated · **Cook**: about 30 min · **Rest**: about 10 min
+
+**Ingredients**
+- 600 g njurtapp, whole
+- 10 cm fresh horseradish
+- Zest of 2 lemons
+- 2 bunches chives
+- 2 dl olive oil
+- 4 heads gem lettuce
+- Olive oil, salt and pepper
+
+**Method**
+1. Grate the lemon zest and horseradish and finely chop the chives; mix with the olive oil and salt. The gremolata is ready.
+2. Halve the lettuce and drizzle with a little olive oil and salt.
+3. Season the meat with salt and pepper and grill over direct heat about 3–4 minutes per side with the lid on. Let it rest about 10 minutes on a board, then cut away the fibres.
+4. Grill the lettuce for a minute until it takes on some colour.
+5. Serve the lettuce and meat together with the gremolata.
+
+**Pull / target**: **not stated by source** — direct-heat time of 3–4 minutes per side with the lid on. Final serving temperature: **not stated (rest about 10 minutes)**.
+
+**What the source adds**: a Swedish Group D TV-chef recipe that grills njurtapp direct with the lid on for 3–4 minutes per side and rests it about 10 minutes, served with a Swedish horseradish, chive and lemon gremolata; no internal temperature is stated.
+
 ## Temperature consensus
 
 | Record | Tradition | Doneness named | Pull | Served at |
@@ -124,11 +252,19 @@ På gas- eller elgrill ger den jämna, kontrollerbara värmen en njurtapp som br
 | 3. Ottolenghi and Scully | Middle Eastern (Israeli) | medium-rare | 52–54 °C | 55–57 °C |
 | 4. April Bloomfield | American-British | medium-rare | 52–54 °C | 55–57 °C |
 | 5. Neil Perry | Australian | medium-rare | 52–54 °C | 55–57 °C |
+| 6. Ming Tsai | Korean-style | medium-rare | time only (about 8 min) | not stated |
+| 7. Sunset Magazine | Korean-style | medium-rare | time only (450 °F, 7–10 min) | not stated |
+| 8. Henrik Mattsson | Swedish | rare / medium / well done | 54 °C rare; 60–65 °C medium; 70 °C well done | not stated (rest 5–10 min) |
+| 9. Henrik Oscarsson | Swedish | medium-rare | 50 °C then 58–60 °C | not stated (rest 10 min) |
+| 10. Jennie Walldén and Tommy Myllymäki | Swedish | not named | time only (3–4 min per side) | not stated (rest 10 min) |
 
-Four of the five records pull at the same **52–54 °C** and serve at **55–57 °C**. The French record is the only one below that
+Four of the five book-citation records pull at **52–54 °C** and serve at **55–57 °C**. The French record is the only one below that
 pair — 50–52 °C pulled, 53–56 °C served — and it is the *saignant* figure that the French bistro tradition in this leaf names.
-The leaf therefore holds one band and one dissenting tradition, not five opinions. No record names medium or well done, and
-none states a grill temperature for the fire itself; the 4–5 °C carryover in the profile is the leaf's own working number.
+The 2026-12-17 pass added two Korean-style records (Ming Tsai; Sunset Magazine), both time-only with no probe figure, and
+three Swedish Group D records: Henrik Mattsson gives 54 °C rare, 60–65 °C medium and 70 °C well done; Henrik Oscarsson pulls
+at 50 °C for indirect heat then removes at 58–60 °C; Jennie Walldén and Tommy Myllymäki give 3–4 minutes per side and no
+temperature. No record other than Mattsson names well done, and none states a grill temperature for the fire itself beyond
+Sunset's 450 °F; the 4–5 °C carryover in the profile is the leaf's own working number.
 
 ## What makes this method special
 
@@ -140,5 +276,25 @@ Eastern record marinates it in cumin and coriander and serves it on spiced yoghu
 
 ## Summary
 
-Direct grilling is the default way with a hanger in this leaf, at a 52–54 °C pull and a 55–57 °C serve, with the French
-*saignant* record 2 °C lower. Group B and Group C are present and Group A and Group D are missing.
+Direct grilling is the default way with a hanger in this leaf, at a 52–54 °C pull and a 55–57 °C serve in the five
+book-citation records, with the French *saignant* record 2 °C lower. The 2026-12-17 pass added two Korean-style Group A
+records (Ming Tsai; Sunset Magazine, time only) and three Swedish Group D records (Henrik Mattsson; Henrik Oscarsson at
+120–130 °C indirect then hot-side to 58–60 °C; Jennie Walldén and Tommy Myllymäki, time only). The leaf now has ten records
+and all four groups A–D; the Ottolenghi and Scully Middle Eastern record is counted as Group C (Levant). Earlier records
+were accepted as written and not re-fetched.
+
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Korean, Japanese, Swedish and Danish for grilled hanger steak. Accepted Ming Tsai (Food Network) and Sunset Magazine Korean-style recipes (Group A), Henrik Mattsson (Receptfavoriter), Henrik Oscarsson (Hank's True BBQ) and Jennie Walldén and Tommy Myllymäki (Köket.se) Swedish recipes (Group D). Rejected/not used: Korean grilled hanger blog pages without named authors or quantities; Swedish grill pages without full quantities; Turkish searches returned no qualifying Group C hanger recipe; Danish grilled nyretapper page was not needed because the Swedish records cover Group D.
+- **Limits:** the Ottolenghi and Scully record is counted as Group C on its Middle Eastern (Israeli/Levant) attribution; two new Korean-style records are time-only with no probe figure; Mattsson's 70 °C well-done figure sits above the cut's usual caution; records 1–5 are book citations.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `hanger_steak` |
+| Method slug | `grill` |
+
+> ⚠️ **PARTIAL RESEARCH — Groups and numeric counts are recorded in the cut file.**
