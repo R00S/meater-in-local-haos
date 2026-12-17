@@ -131,7 +131,12 @@ from pathlib import Path
 import voluptuous as vol
 import yaml as _yaml
 
-from homeassistant.components.frontend import add_extra_js_url, async_register_built_in_panel
+from homeassistant.components.frontend import (
+    add_extra_js_url,
+    async_register_built_in_panel,
+    async_remove_panel,
+    remove_extra_js_url,
+)
 from homeassistant.components.http import StaticPathConfig
 from homeassistant.config_entries import ConfigEntry
 from homeassistant.const import ATTR_ENTITY_ID, Platform
@@ -490,20 +495,24 @@ async def _async_register_panel(hass: HomeAssistant) -> None:
                 "be regenerated. Reinstall the integration; Home Assistant will retry."
             )
         
-        # Register static path to serve the panel JS
-        try:
-            await hass.http.async_register_static_paths([
-                StaticPathConfig(
-                    url_path="/kitchen_cooking_engine_panel",
-                    path=str(www_path),
-                    cache_headers=False,
-                )
-            ])
-        except Exception as e:
-            raise ConfigEntryNotReady(
-                "Could not register the panel static path "
-                f"/kitchen_cooking_engine_panel: {e}"
-            ) from e
+        # Register static path to serve the panel JS. Static paths cannot
+        # be unregistered in Home Assistant, so this is once per HA run
+        # even across entry unload/reload; the flag is never cleared.
+        if not hass.data[DOMAIN].get("static_path_registered"):
+            try:
+                await hass.http.async_register_static_paths([
+                    StaticPathConfig(
+                        url_path="/kitchen_cooking_engine_panel",
+                        path=str(www_path),
+                        cache_headers=False,
+                    )
+                ])
+                hass.data[DOMAIN]["static_path_registered"] = True
+            except Exception as e:
+                raise ConfigEntryNotReady(
+                    "Could not register the panel static path "
+                    f"/kitchen_cooking_engine_panel: {e}"
+                ) from e
         
         # Register the custom panel in the sidebar.
         # Cache-busting is done via ?v=panel_version on the URL.
@@ -539,6 +548,8 @@ async def _async_register_panel(hass: HomeAssistant) -> None:
         # Lovelace resources storage, and works in both storage and YAML mode.
         resource_url = f"/kitchen_cooking_engine_panel/kitchen-cooking-panel.js?v={panel_version}"
         add_extra_js_url(hass, resource_url)
+        # Remember it so unload can remove exactly what was added.
+        hass.data[DOMAIN]["panel_resource_url"] = resource_url
         _LOGGER.info(
             "Kitchen Cooking Engine: Registered extra module URL: %s", resource_url
         )
@@ -621,19 +632,72 @@ async def async_setup_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     return True
 
 
+# Every service this integration registers, for unload cleanup.
+_REGISTERED_SERVICES = (
+    SERVICE_START_COOK,
+    SERVICE_STOP_COOK,
+    SERVICE_START_REST,
+    SERVICE_COMPLETE,
+    SERVICE_SET_NOTES,
+    SERVICE_SET_TARGET,
+    SERVICE_APPLIANCE_POWER_OFF,
+    SERVICE_APPLIANCE_START,
+    SERVICE_START_MULTI_APPLIANCE_COOK,
+    SERVICE_START_SIMPLE_PROBE_COOK,
+)
+
+
+def _async_unregister_services(hass: HomeAssistant) -> None:
+    """Remove every service this integration registered."""
+    for service in _REGISTERED_SERVICES:
+        if hass.services.has_service(DOMAIN, service):
+            hass.services.async_remove(DOMAIN, service)
+
+
 async def async_unload_entry(hass: HomeAssistant, entry: ConfigEntry) -> bool:
     """Handle removal of a config entry."""
     # Phase 3.1: Unload appliance from manager
     from .appliance_manager import get_appliance_manager
-    
+
     manager = get_appliance_manager(hass)
     if manager:
         await manager.async_unload_appliance(entry.entry_id)
         _LOGGER.info("Appliance unloaded: %s", entry.title)
-    
+
     unload_ok = await hass.config_entries.async_unload_platforms(entry, PLATFORMS)
-    if unload_ok:
-        hass.data[DOMAIN].pop(entry.entry_id, None)
+    if not unload_ok:
+        return unload_ok
+
+    domain_data = hass.data.get(DOMAIN, {})
+    domain_data.pop(entry.entry_id, None)
+
+    # Shared registrations (services, panel, panel-data timer, manager)
+    # belong to the integration, not one entry: only tear them down when
+    # the last loaded entry unloads, so other appliances keep working.
+    remaining_entries = [
+        data
+        for data in domain_data.values()
+        if isinstance(data, dict) and "config" in data
+    ]
+    if remaining_entries:
+        return unload_ok
+
+    _async_unregister_services(hass)
+
+    if domain_data.get("panel_registered"):
+        async_remove_panel(hass, "kitchen-cooking")
+        domain_data["panel_registered"] = False
+    resource_url = domain_data.pop("panel_resource_url", None)
+    if resource_url:
+        remove_extra_js_url(hass, resource_url)
+
+    panel_data = domain_data.pop("panel_data_service", None)
+    if panel_data is not None:
+        await panel_data.async_unload()
+    domain_data.pop("appliance_manager", None)
+    # api_registered / static_path_registered deliberately stay set:
+    # HTTP views and static paths cannot be unregistered, and the
+    # once-only guards keep a later setup from stacking duplicates.
     return unload_ok
 
 

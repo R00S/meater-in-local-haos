@@ -58,6 +58,9 @@ class PanelDataService:
         self._features_cache_time: Optional[datetime] = None
         self._recipes_cache_time: Optional[datetime] = None
         
+        # Unsubscribe handle for the periodic cache cleanup timer
+        self._cleanup_unsub = None
+
         # Track changes
         self._appliances_version = 0
         self._recipes_version = 0
@@ -72,15 +75,25 @@ class PanelDataService:
         Returns:
             True if setup successful
         """
-        # Set up periodic cache cleanup (every 5 minutes)
-        async_track_time_interval(
-            self.hass,
-            self._async_cleanup_expired_cache,
-            timedelta(minutes=5)
-        )
-        
+        # Set up periodic cache cleanup (every 5 minutes). Keep the
+        # unsubscribe handle so async_unload can stop the timer; without
+        # it the timer outlives the config entry and stacks on reload.
+        if self._cleanup_unsub is None:
+            self._cleanup_unsub = async_track_time_interval(
+                self.hass,
+                self._async_cleanup_expired_cache,
+                timedelta(minutes=5)
+            )
+
         _LOGGER.info("Panel Data Service setup complete")
         return True
+
+    async def async_unload(self) -> None:
+        """Stop the periodic cache cleanup timer."""
+        if self._cleanup_unsub is not None:
+            self._cleanup_unsub()
+            self._cleanup_unsub = None
+        _LOGGER.info("Panel Data Service unloaded")
     
     async def _async_cleanup_expired_cache(self, now: datetime) -> None:
         """Clean up expired cache entries.

@@ -16,7 +16,7 @@ from aiohttp import web
 from homeassistant.components.http import HomeAssistantView
 from homeassistant.core import HomeAssistant
 
-from .const import DEFAULT_LANGUAGE, SUPPORTED_LANGUAGES
+from .const import DEFAULT_LANGUAGE, DOMAIN, SUPPORTED_LANGUAGES
 from .measurements import DEFAULT_MEASUREMENT_SYSTEM, MEASUREMENT_SYSTEMS
 from .storage import (
     async_load_cook_history,
@@ -44,7 +44,17 @@ _LOGGER = logging.getLogger(__name__)
 
 
 def async_register_api(hass: HomeAssistant) -> None:
-    """Register API endpoints."""
+    """Register API endpoints, once per Home Assistant run.
+
+    Called on every config-entry setup, but HTTP views cannot be
+    unregistered in Home Assistant, so registering again would stack
+    duplicate routes. The flag lives in hass.data and deliberately
+    survives entry unload: the views stay, a later setup reuses them.
+    """
+    domain_data = hass.data.setdefault(DOMAIN, {})
+    if domain_data.get("api_registered"):
+        _LOGGER.debug("Kitchen Cooking Engine: API endpoints already registered")
+        return
     hass.http.register_view(CookHistoryView)
     hass.http.register_view(CookHistoryItemView)
     hass.http.register_view(UserPreferencesView)
@@ -80,6 +90,7 @@ def async_register_api(hass: HomeAssistant) -> None:
     # Active recipe cook state (cross-device visibility)
     hass.http.register_view(ActiveRecipeCookView)
     
+    domain_data["api_registered"] = True
     _LOGGER.info("Kitchen Cooking Engine: API endpoints registered")
 
 
