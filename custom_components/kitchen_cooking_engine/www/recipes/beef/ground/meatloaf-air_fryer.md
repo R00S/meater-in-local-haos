@@ -9,6 +9,7 @@ cut_type: Ground
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
+culinary_groups: [A, B]
 -->
 # Meatloaf × Air Fryer — Recipe Temperature Research
 
@@ -21,7 +22,7 @@ the pan. The same airflow dries the outside faster than an oven does, which is w
 builds a flat loaf rather than a tall one: 1 inch to 2–3 inches thick, 1 pound to 2 pounds, and no
 more, because a thick loaf browns before it is done in the middle.
 
-The numbers in this leaf are tighter than in the oven leaf, and the reason is the same in all six
+The numbers in this leaf are tighter than in the oven leaf, and the reason is the same in all seven
 pages: the clock is short, so the pull is checked rather than timed. Basket temperatures run from
 350 °F to 375 °F (175–190 °C) and the targets from 155 °F to 165 °F (68–74 °C). Ground beef has to
 reach 71 °C; the pages that pull at 155 °F glaze and cook again, and the ones that pull at 165 °F
@@ -212,7 +213,43 @@ håller ihop. Fett som smälter ut samlas under korgen — töm den innan du lyf
 
 ---
 
-## Tradition coverage and temperature discussion
+### 7. Beef Kheema Meatloaf (air fryer) — Urvashi Pitre (TwoSleevers)
+**Inspired by**: Urvashi Pitre, "Air Fryer Meatloaf With Indian Spices | Beef Kheema Meatloaf", TwoSleevers; https://twosleevers.com/air-fryer-kheema-meatloaf (fetched 2026-12-17; first published 20 February 2018, page updated 17 November 2026).
+**Tradition**: Indian (kheema, *minced meat*) — **Culinary Group A**.
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 15 min in the instruction (recipe card lists 18 min) · **Rest**: not stated
+
+**Temperature guidance** (as the source states it):
+- "Set your air fryer to 360F for 15 minutes."
+- "At the end of the cook time, use a meat thermometer, ensure your meatloaf has reached an internal temperature of 160F."
+- The page's recipe card lists "Cook Time: 18 minutes" while the instruction step says 15 minutes; both are recorded as printed.
+
+**Ingredients**
+- 455 g (1 lb) lean ground beef
+- 2 eggs
+- 1 cup onion, diced
+- ¼ cup cilantro, chopped
+- 1 tbsp minced ginger
+- 1 tbsp minced garlic
+- 2 tsp *garam masala* (North Indian spice blend)
+- 1 tsp kosher salt
+- 1 tsp ground turmeric
+- 1 tsp cayenne pepper
+- ½ tsp ground cinnamon
+- ⅛ tsp ground cardamom
+
+**Method**
+1. Combine all the ingredients in a large bowl and mix gently but thoroughly until evenly mixed.
+2. Press the seasoned beef into a heat-safe 8-inch round pan.
+3. Set the air fryer to 360 °F (182 °C) and cook 15 minutes (the recipe card lists 18 minutes).
+4. At the end of the cook time, insert a meat thermometer into the centre of the loaf.
+5. **Pull at 71 °C (160 °F).** The page gives 160 °F as the test that the kheema loaf is done.
+6. Remove the pan, drain the excess fat and liquid, and slice into 4 pieces. Final serving temperature: **71 °C / 160 °F** (firm, spiced, sliceable).
+
+**What the source adds**: the first Culinary Group A record in the leaf, a breadcrumb-free spiced Indian kheema loaf cooked in an 8-inch round pan inside the basket, and a single 360 °F stage with no glaze or rest.
+
+---
+
+## Temperature consensus
 
 | Record | Tradition | Group | Basket | Time | Stated pull | Stated rest |
 |---|---|---|---|---|---|---|
@@ -222,26 +259,35 @@ håller ihop. Fett som smälter ut samlas under korgen — töm den innan du lyf
 | Latimer, Bake It With Love | American | B | 375 °F | 30 + 10 min | 160–165 °F | not stated |
 | McOwen, Foodtastic Mom | American | B | 350 → 400 °F | 30–35 + 5 min | 150 → 160 °F | 5 min |
 | Nora, Savory Nothings | American | B | 350 °F | 15 + 5–15 min | 160 °F | 5–10 min |
+| Pitre, TwoSleevers | Indian | A | 360 °F | 15 min (card 18) | 160 °F | not stated |
 
-**Groups: B only.** Six American pages and no other tradition. The air-fryer loaf is an appliance
-method with no regional kitchen behind it, and this leaf does not claim one.
+All seven records are numeric; the full observed final serving range is **71–74 °C (160–165 °F)**, which lies inside the cut's single `done` band (min 71 / target 71 / max 77 °C) and confirms `recommended_doneness: done` without averaging any source. The divergence is in the basket setting (350–400 °F) and the time (15–40 minutes), not in the final target: every loaf stops at 160–165 °F because the meat is ground beef and the probe, not the clock, decides.
 
-**The spread is 10 °F at the pull and 20 minutes on the clock, and the loaf is what decides.** Every
-page pulls between 160 °F and 165 °F except the two-stage pages, which pull at 150–155 °F and then
-glaze to 165 °F; the final figure is 160–165 °F (71–74 °C) in all six. The time runs from 25 minutes
-in TheCookful's 1 lb, 2-inch loaf to 40 minutes in Bake It With Love's 2 lb, 2–3-inch loaf. Tasty
-Oven states the rule the others only demonstrate: 25–27 minutes for 1 lb, 40–47 minutes for 2 lb.
-A loaf twice the weight takes about twice as long, because the surface-to-centre distance is what
-sets the cook.
+**Groups: A, B.** Six American pages and one Indian kheema loaf. The air-fryer loaf is an appliance method with American pages behind it; the Indian record shapes the same minced-meat loaf with garam masala, turmeric and cardamom and no breadcrumbs or glaze, and it is the leaf's first Group A source.
 
-**What the leaf cannot settle**: no page states a core temperature for the moment the centre is
-safe in terms of thickness, and only Tasty Oven gives a time per pound. The basket temperature also
-matters less than it looks: 350 °F and 375 °F both work, and the pages that failed at higher heat
-failed on the glaze, not the meat.
+**The spread is 10–15 °F at the pull and 25 minutes on the clock, and the loaf is what decides.** Every page pulls between 155 °F and 165 °F except the two-stage pages, which pull at 150–155 °F and then glaze to 165 °F; the final figure is 160–165 °F (71–74 °C) in all seven. The time runs from 15 minutes in Pitre's 1 lb pan loaf to 40 minutes in Bake It With Love's 2 lb, 2–3-inch loaf. Tasty Oven states the rule the others only demonstrate: 25–27 minutes for 1 lb, 40–47 minutes for 2 lb. A loaf twice the weight takes about twice as long, because the surface-to-centre distance is what sets the cook.
 
-**Carryover**: no page measures it, but the three that rest 5–10 minutes all rest for slicing, not
-for heat. A flat loaf loses heat quickly through both faces, so the climb is small — less than the
-5–8 °C the oven leaf carries for a tall loaf.
+**What the leaf cannot settle**: no page states a core temperature for the moment the centre is safe in terms of thickness, and only Tasty Oven gives a time per pound. Pitre's page also contradicts itself on time (15 minutes in the instruction, 18 minutes in the card), and it is the only record that does not rest the loaf. The basket temperature matters less than it looks: 350 °F and 375 °F both work, and the pages that failed at higher heat failed on the glaze, not the meat.
+
+**Carryover**: no page measures it, but the pages that rest 5–10 minutes all rest for slicing, not for heat. A flat loaf loses heat quickly through both faces, so the climb is small — less than the 5–8 °C the oven leaf carries for a tall loaf.
+
+## What makes this method special
+
+An air fryer is a small, fan-driven convection oven, so a meatloaf browns on every exposed face in the time a conventional oven takes to brown only the top. That fast moving air also dries the surface quickly, so every record shapes a flat loaf or a pan loaf rather than a tall one, and the panade or egg binder is what keeps the centre moist. Fat drains out through the basket or collects in the pan instead of standing around the loaf, which makes the crust crisper but also makes the leaner mixes dry out faster. Because the cook is short and the loaf thick, the thermometer is the only reliable test: the pages use 350–400 °F settings and two-stage glazing, and the Indian kheema route adds spice but keeps the same flat pan shape and single-stage cook. Carryover is smaller than in an oven loaf because the shallow shape loses heat quickly, which is why the rests are brief or absent.
+
+## Summary
+
+An air-fryer meatloaf is a flat, firm, well-browned loaf cooked in a countertop basket with moving hot air; the outside sets and darkens while the centre stays moist from the panade or eggs, and the fat drains away rather than pooling around it. It is a good match for this cut when the loaf is shaped flat or in a small pan, because the fan browns all sides quickly and the cook is nearly half an oven cook; a tall free-formed loaf will burn on the outside before the centre is done. The cook gains speed, crust and a lower-fat finish, and gives up some juiciness and a forgiving window: a probe at the centre is the only way to know the loaf is done.
+
+## Collection status and search log
+
+- **Status**: 7 records (7 numeric, 0 non-numeric). Numeric gate cleared (≥3 numeric → `## Temperature consensus` opened). Groups present: **A, B**.
+- **Traditions in this leaf**: American (six pages, B), Indian (one page, A).
+- **Searches (2026-12-17, logged with language and terms)**:
+  - **English (en)** — "air fryer meatloaf Filipino embutido recipe", `"air fryer" embutido filipino recipe`, `"air fryer embutido" OR "embutido in air fryer" recipe`, `"air fryer" "keema" loaf recipe`, `"air fryer" "meatloaf" "South African" OR "Jamaican" recipe`. **Accepted**: Urvashi Pitre, TwoSleevers, "Beef Kheema Meatloaf" (named author, Indian cuisine, quantities and steps, 160 °F internal). **Rejected**: the other returned air-fryer meatloaf pages were American, Canadian or Australian (Group B, already represented); no Filipino, Indonesian, South African, Caribbean or other Group A/C air-fryer meatloaf surfaced.
+  - **Indonesian (id)** — `resep meatloaf air fryer`, `resep rolade daging air fryer`. **Negative**: no named-author Indonesian air-fryer minced-meat loaf recipe returned; the results were search pages and unrelated recipes.
+  - **Turkish (tr)** — `air fryer dalyan köfte`. **Negative**: no Turkish air-fryer dalyan köfte or meatloaf recipe returned.
+- **Open gaps in this leaf**: (1) Group A rests on one Indian record and Group C is absent; (2) no page states a probe figure by loaf thickness; (3) Pitre's page gives 15 minutes in the instructions and 18 minutes in the recipe card, and states no rest; (4) the six American records were not re-verified in this pass (trust-earlier-records rule).
 
 ## Tree position
 
@@ -252,3 +298,5 @@ for heat. A flat loaf loses heat quickly through both faces, so the climb is sma
 | Cut slug | `meatloaf` |
 | Method slug | `air_fryer` |
 | File | `meatloaf-air_fryer.md` |
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-17. 7 records (7 numeric); `## Cut profile`, `## Styckesprofil`, `## Source recipes`, `## Temperature consensus`, `## What makes this method special`, `## Summary`, `## Collection status and search log`, `## Tree position`; every new record has URL, fetch date, tradition and group, quantities, numbered steps, probe step, bolded pull and serving lines, and closing `---`; `culinary_groups: [A, B]` matches the records.
