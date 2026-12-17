@@ -23,7 +23,7 @@ Ugnen är den mest tillgängliga metoden för bringa och används i två former:
 ## Source recipes
 
 ### 1. Oven-Braised Brisket (inspired by J. Kenji López-Alt)
-**Inspired by**: https://www.seriouseats.com/braised-brisket-recipe
+**Inspired by**: J. Kenji López-Alt, Serious Eats — https://www.seriouseats.com/braised-brisket-recipe (publication citation; no fetch date)
 **Tradition**: American test kitchen — **Culinary Group B** (American).
 **Serves**: 8–10 · **Prep**: 20 min (+overnight dry-brine if time allows) · **Cook**: 6–8 hr · **Rest**: 30 min
 
@@ -289,6 +289,24 @@ is the same visual test the numeric sources use alongside their probes.
 - **Corrections made**: the earlier non-conforming doneness label and the deleted schema reference were removed;
   `recommended_doneness` is `pulled`. The stale `✅ CONFORMS TO TOR` block was removed —
   the conformance marker is the Reviewer's to add.
+
+- **Citation-form pass 2026-12-17 (plan Task 3 — no new research)**: every record now carries one
+  citation form. No URL was re-fetched, and no record was added, removed, re-dated or re-evidenced;
+  records stay **6**, numeric **5**, groups `[A, B, C, D]`.
+  - Record 1's bare URL now carries the author and publication its own heading and consensus row
+    already named — J. Kenji López-Alt, Serious Eats — with the same URL and an explicit
+    `(publication citation; no fetch date)` note.
+  - Records 2–5 already carried an explicit book/publication-citation note in place of a fetch date
+    (`book citation; no fetch date`; `publication citation; no fetch date`). Book citations do not
+    require a web fetch under the Collection ToR, so they are unchanged.
+  - **Verification note (open)**: record 1's fetch date cannot be recovered without re-fetching the
+    page, which this plan forbids. The URL was not re-fetched; the missing fetch date is a
+    verification limit, not a defect in the record.
+  - **Secondary web references, left as written**: records 2, 4 and 5 give domain-level locations only
+    (nytimes.com/recipes; maangchi.com/recipe/; ottolenghi.co.uk) with no recipe path. Expanding them
+    would mean re-verifying URLs, which the plan forbids, so they stay a verification limit.
+  - **No search terms were run this pass** (0 accepted, 0 rejected); the plan's acceptance criterion
+    forbids re-researching any record.
 
 ## Tree position
 

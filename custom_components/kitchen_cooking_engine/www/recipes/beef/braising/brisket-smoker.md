@@ -10,7 +10,7 @@ culinary_groups: [A, B, C, D]
 -->
 # Brisket × Smoker — Recipe Temperature Research
 
-✅ **STATUS: COLLECTED — 5 records (5 numeric), groups A/B/C/D, Reviewer sign-off 2026-12-16**
+✅ **STATUS: COLLECTED — 5 records (5 numeric), groups A/B/C/D, Reviewer sign-off 2026-12-17 (round 2, 0 items)**
 
 ## Cut profile
 
@@ -24,6 +24,7 @@ Bringan sitter på bröstkorgen och består av två muskler, den magra flat och 
 
 ### 1. American (Texas) — Jennifer Segal, Once Upon a Chef: Smoked Brisket
 **Inspired by**: https://www.onceuponachef.com/recipes/smoked-brisket.html (fetched 2026-12-12)
+**Tradition**: American (Texas) barbecue — **Culinary Group B** (American).
 **Serves**: 12–16 · **Prep**: 20 min (+24–36 h dry brine) · **Cook**: 600–840 min · **Rest**: 60–180 min
 
 **Ingredients**
@@ -52,6 +53,7 @@ Bringan sitter på bröstkorgen och består av två muskler, den magra flat och 
 
 ### 2. Jamaican — Steven Raichlen, Barbecue Bible: Jamaican Jerk Brisket
 **Inspired by**: https://barbecuebible.com/recipe/jamaican-jerk-brisket (fetched 2026-12-12)
+**Tradition**: Jamaican jerk barbecue — **Culinary Group C** (Caribbean; documented by American author Steven Raichlen, see uncertainty notes).
 **Serves**: not stated (one 12–14 lb packer) · **Prep**: 30 min (+6 h to overnight marinade) · **Cook**: 600–720 min · **Rest**: 60–120 min
 
 **Ingredients**
@@ -75,6 +77,7 @@ Bringan sitter på bröstkorgen och består av två muskler, den magra flat och 
 
 ### 3. Taiwanese — QUBE BBQ, 風味實驗室: 煙燻牛胸肉 Brisket 新手教學 (2 kg, 7 steps)
 **Inspired by**: https://www.qube-bbq.com/bbq-guide/first-brisket-beginner-guide (fetched 2026-12-12)
+**Tradition**: Taiwanese barbecue — **Culinary Group A** (Taiwanese; publication's local tradition, see uncertainty notes).
 **Serves**: 4–5 (2 kg raw yields about 1 kg cooked) · **Prep**: 30 min (+overnight chill) · **Cook**: 360–540 min · **Rest**: 60 min+
 
 **Ingredients**
@@ -98,6 +101,7 @@ Bringan sitter på bröstkorgen och består av två muskler, den magra flat och 
 
 ### 4. South African — Megamaster: Smoked Brisket
 **Inspired by**: https://megamaster.co.za/blogs/dinner/smoked-brisket (fetched 2026-12-12)
+**Tradition**: South African barbecue — **Culinary Group C** (South African; see uncertainty notes on this group).
 **Serves**: 8–10 · **Prep**: 60 min (+1 h rub rest) · **Cook**: 480–540 min · **Rest**: 60 min
 
 **Ingredients**
@@ -125,6 +129,7 @@ Bringan sitter på bröstkorgen och består av två muskler, den magra flat och 
 
 ### 5. Polish — Borniak: Wędzony Brisket
 **Inspired by**: https://borniak.com/pl/recipes/bbq-recipes/smoked-brisket (fetched 2026-12-12)
+**Tradition**: Polish smoked brisket — **Culinary Group D** (Polish; see uncertainty notes).
 **Serves**: not stated · **Prep**: 24 h cure · **Cook**: 300 min smoke, up to 1080 min total · **Rest**: not stated by source
 
 **Ingredients**
@@ -155,15 +160,15 @@ Bringan sitter på bröstkorgen och består av två muskler, den magra flat och 
 
 ## Temperature consensus
 
-| Tradition | Preferred doneness name | Final serving temp |
-|-----------|------------------------|--------------------|
-| American (Texas) — Jennifer Segal | pulled, sliceable-tender | 95°C / 203°F |
-| Jamaican — Steven Raichlen | very tender, sliceable | 96°C / 205°F |
-| Taiwanese — QUBE BBQ | pulled (probe-tender) | 93–96°C / 200–205°F |
-| South African — Megamaster | sliceable-tender | 93°C / 199°F |
-| Polish — Borniak | pull-apart tender | 95°C / 203°F |
+| Tradition | Group | Preferred doneness name | Final serving temp |
+|-----------|-------|------------------------|--------------------|
+| American (Texas) — Jennifer Segal | B | pulled, sliceable-tender | 95°C / 203°F |
+| Jamaican — Steven Raichlen | C | very tender, sliceable | 96°C / 205°F |
+| Taiwanese — QUBE BBQ | A | pulled (probe-tender) | 93–96°C / 200–205°F |
+| South African — Megamaster | C | sliceable-tender | 93°C / 199°F |
+| Polish — Borniak | D | pull-apart tender | 95°C / 203°F |
 
-This leaf holds 5 sources and all 5 are numeric, so the range rests on all of them. The full observed range is 93–96°C, and every source sits in the top half of the cut's `pulled` band (min 88, target 93, max 96). The spread is not error: Megamaster stops at 93°C for sliceable slices, while the Jamaican and Taiwanese sources run to 96°C for full gelatin conversion, and the Taiwanese source states outright that probe feel outranks the reading (93°C is its sliceable end, 96°C its fully pulled end). `recommended_doneness` is **pulled**, with 93–96°C as the working window; the only tradition outside the band is none — but a sliceable goal at 90°C sits below it. Sources were not averaged.
+This leaf holds 5 sources and all 5 are numeric, so the range rests on all of them. The full observed range is 93–96°C, and every source sits in the top half of the cut's `pulled` band (min 88, target 93, max 96). The spread is not error: Megamaster stops at 93°C for sliceable slices, while the Jamaican and Taiwanese sources run to 96°C for full gelatin conversion, and the Taiwanese source states outright that probe feel outranks the reading (93°C is its sliceable end, 96°C its fully pulled end). `recommended_doneness` is **pulled**, with 93–96°C as the working window. No record in this leaf falls outside the band: the lowest figure here, 93°C, is the band's target rather than its floor, and no source in this leaf stops at a sliceable goal below it. Sources were not averaged.
 
 ## What makes this method special
 

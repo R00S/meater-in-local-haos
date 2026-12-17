@@ -9,7 +9,7 @@ cut_type: Braising
 rest_time_min: 10
 rest_time_max: 30
 carryover_temp_c: 3
-culinary_groups: [B, C, D]
+culinary_groups: [A, B, C, D]
 -->
 # Brisket × Braise — Recipe Temperature Research
 
@@ -17,26 +17,31 @@ culinary_groups: [B, C, D]
 
 The oven braise is the Jewish-American brisket of the Friday table and the French *boeuf braisé* rolled into one:
 season, sear, set the meat on a bed of onion and wine or broth, cover, and let it go for three and a half to five
-hours. Seven records now sit below: five American — two naming a pull temperature (America's Test Kitchen and The
-Modern Proper), three finishing on a fork — plus one Swedish and one Turkish braise that state no internal
-temperature at all.
+hours. Nine records now sit below across four culinary groups: five American (Group B) — two naming a pull temperature
+(America's Test Kitchen and The Modern Proper), three finishing on a fork — plus one Chinese (Group A), one Turkish
+(Group C), one Swedish and one Russian (Group D), none of which state an internal temperature at all. The Chinese
+and Russian pages are borrowed-dish records: published in their own language for their own readership but cooking
+the American brisket, and both doubts are recorded in the records.
 
 The argument is the interesting part. One test kitchen found 325 °F for five hours gave tender but dry meat, then
 landed on a staged cook — 325 °F until the meat reads 180 °F, then 250 °F until it reads 200 °F, about four hours
-in total. A home site pulls anywhere from 190 °F to 200 °F and says 200 is the tender, moist spot. A third never
-probes at all and tests with a fork. So the leaf carries a probe range of 190–200 °F and a fork test, and records
+in total — and it is still the only record that stages the oven on the probe. The Russian record stages on the
+clock instead: 180 °C uncovered for an hour, then 150 °C covered for three. A home site pulls anywhere from 190 °F to 200 °F and says 200 is the tender, moist spot. Three records never
+probe at all and test with a fork or by softness. So the leaf carries a probe range of 190–200 °F and a fork test, and records
 that the two do not always agree.
 
 ## Styckesprofil
 
 Ugnsbräsering är den judisk-amerikanska brisket som står på fredagsbordet och den franska bräserade oxen i samma
 metod: krydda, bryn, lägg köttet på en bädd av lök och vin eller buljong, lock på och tre och en halv till fem
-timmar i ugnen. Underlagen är numera sju: fem amerikanska — två som anger en innertemperatur (America's Test Kitchen och
-Modern Proper), tre som provar med gaffel — och två, en svensk och en turkisk, som inte anger någon
-innertemperatur alls. Ett testkök hittade att fem timmar vid 325 °F gav mört men torrt kött, och landade i en tvåstegstillagning
-— 325 °F tills köttet visar 180 °F, sedan 250 °F tills det visar 200 °F, ungefär fyra timmar totalt. En hemsida
-drar var som helst mellan 190 och 200 °F och säger att 200 är den möra, saftiga punkten. En tredje använder aldrig
-termometer och provar med gaffel. Bladet bär därför spannet 190–200 °F och gaffelprovet, och skriver att de två inte
+timmar i ugnen. Underlagen är numera nio i fyra grupper: fem amerikanska (grupp B) — två som anger en innertemperatur (America's
+Test Kitchen och Modern Proper), tre som provar med gaffel — en kinesisk (grupp A), en turkisk (grupp C), en
+svensk och en rysk (grupp D), ingen av dem med någon innertemperatur. Den kinesiska och den ryska sidan är lånade
+rätter: publicerade på sitt eget språk men lagar den amerikanska brisketen, och tvivlen står i posterna. Ett testkök hittade att fem timmar vid 325 °F gav mört men torrt kött, och landade i en tvåstegstillagning
+— 325 °F tills köttet visar 180 °F, sedan 250 °F tills det visar 200 °F, ungefär fyra timmar totalt, och det är fortfarande den enda posten som styr ugnen efter termometern; den ryska
+posten styr efter klockan i stället: 180 °C utan lock i en timme, sedan 150 °C med lock i tre. En hemsida
+drar var som helst mellan 190 och 200 °F och säger att 200 är den möra, saftiga punkten. Tre poster använder aldrig
+termometer utan provar med gaffel eller känner mjukheten. Bladet bär därför spannet 190–200 °F och gaffelprovet, och skriver att de två inte
 alltid är överens.
 
 ## Source recipes
@@ -232,11 +237,71 @@ file's language index; no equivalence asserted here).
 **What the source adds**: the leaf's lowest oven (130 °C) and its only Turkish-language record, and the only one that
 rests the whole joint 10 minutes before slicing on the bias; it states no serving count.
 
+
+### 8. Braised beef brisket / 焖牛腩 (Alvin的美味厨房, 美食天下 / Meishichina)
+**Inspired by**: Alvin的美味厨房 ("Alvin's Delicious Kitchen"), "Braised beef brisket / 焖牛腩", 美食天下 (Meishichina);
+https://home.meishichina.com/recipe-104108.html (fetched 2026-12-17; published 11 December 2012).
+**Tradition**: Chinese home cooking, published in Chinese for a Chinese readership — **Culinary Group A** (East Asian).
+Cut name used by the source: *牛腩* (beef brisket).
+**Doubt recorded**: the page is Chinese-language and Chinese-published, but the dish it cooks is a Western braise — the platform files it under 西餐 ("Western food") and tags it 外国美食 ("foreign cuisine"), the author calls it a 烤炖菜 ("roast-braise") and buys Italian canned plum tomatoes. The author name is a site pseudonym; the named publication is 美食天下.
+**Serves**: not stated (at least 1.5 斤 / ~750 g brisket) · **Prep**: 15 min salt rest · **Cook**: 3 h
+
+**Temperature guidance** (as the source states it):
+- "覆锡纸后放入烤箱，130度上下火3h" — cover with foil and into the oven at 130 °C top-and-bottom heat for 3 h
+- "倒入高汤至差1cm没过肉块" — pour in stock to 1 cm below the top of the meat
+- "开锅前1h放入胡萝卜" — add the carrot an hour before the end
+- No internal temperature is stated. The author's own argument for the low oven: "长时间低于沸点的烹饪可以使鲜味成分顺利提取的同时保证肉质软嫩不干"
+
+**Ingredients**
+- Beef brisket (*牛腩肉*) at least 750 g (1.5 斤)
+- Canned peeled tomatoes, as needed; onion, 1; garlic cloves, 4; red chilli, as needed; white button mushrooms, 5; carrot, as needed
+- Stock, as needed; 1 bay leaf; 1 tsp dark brown sugar; 1 tbsp flour; 1 star anise; cinnamon (optional)
+- Sea salt, freshly ground black pepper, butter, olive oil — all "as needed" (适量), the site's own habit
+**Method**
+1. Cut the brisket into large chunks (small pieces dry out), season both faces generously with sea salt and black pepper, rest 15 min, then pat off the drawn moisture.
+2. Slice the onion, cut the mushrooms thick, cut the carrot into irregular rolls; pulse the peeled tomatoes three times in a food processor (or crush with a whisk), keeping the texture.
+3. Heat olive oil and butter; cook the onion to a caramel colour, 10–15 min. Add the brisket and turn it to a light caramel, stir in the brown sugar, sprinkle over the flour and cook until the flour turns translucent and coats the meat.
+4. Add the mushrooms, ~3 min; then the tomatoes, bay leaf and star anise, and fry until the tomato has cooked out and the pan is nearly dry.
+5. Pour in the stock to 1 cm below the top of the meat, season with salt, cover the pot with foil and braise at 130 °C for 3 h, adding the carrot in the last hour.
+6. **Pull temperature: not stated by source.** The source fixes 130 °C for 3 h and never probes; a probe, if used, goes into the thick end of the flat, clear of the fat seam and the thin tapered end.
+7. Serve with white rice and coriander leaves.
+Final serving temperature: **not stated by source**.
+**What the source adds**: the leaf's first Group A record and its only Chinese-language source; a joint-lowest oven (130 °C conventional, level with the Turkish record); the only braise here thickened with flour and sweetened with brown sugar; and the only one that argues the case for staying below the boil in print.
+
+---
+
+### 9. Говяжья грудинка в духовке по-техасски (Гранд Кулинар, recipe by Tom Perini)
+**Inspired by**: Гранд Кулинар (Grand Kulinar), "Говяжья грудинка в духовке по-техасски", recipe credited to Том Перини (Tom Perini, Perini Ranch, Buffalo Gap, Texas);
+https://grandkulinar.ru/2551-govyazhya-grudinka-v-duhovke-po-tehasski.html (fetched 2026-12-17; no publication date shown).
+**Tradition**: Russian-language publication for a Russian readership — **Culinary Group D** (Russian).
+Cut name used by the source: *говяжья грудинка*, glossed by the page as *брискет (brisket)*.
+**Doubt recorded**: the page is Russian-language and Russian-published, but both the recipe and its credited author are American (Texas); the site files it under Американская кухня ("American cuisine"). Borrowed-dish record on the same footing as the Turkish one above.
+**Serves**: 10 · **Prep**: not stated · **Cook**: 4 h 10 min (1 h + 3 h)
+
+**Temperature guidance** (as the source states it):
+- "Разогрейте духовку до 180°С" — oven at 180 °C (about 356 °F)
+- "поставьте в форму для запекания и поставьте в духовку, не накрывая, на 1 ч" — uncovered for 1 h
+- "Уменьшите температуру в духовке до 150°С, плотно накройте форму и продолжайте готовить в течение 3 ч. или до мягкости грудинки" — drop the oven to 150 °C (about 302 °F), cover tightly and cook 3 h or until the brisket is tender
+- No internal temperature is stated
+
+**Ingredients**
+- 1.8 kg prepared beef brisket
+- 1.5 cups (375 ml) beef stock, plus water to 1.5 cm depth in the pan
+- 2 tbsp chilli powder; 2 tbsp salt; 1 tbsp garlic powder; 1 tbsp onion powder; 1 tbsp ground black pepper; 1 tbsp sugar; 2 tsp mustard powder; 1 crushed bay leaf
+**Method**
+1. Heat the oven to 180 °C. Mix the chilli powder, salt, garlic and onion powders, pepper, sugar, mustard powder and bay leaf, and rub both sides of the raw brisket with the mix.
+2. Set the brisket in a roasting pan and cook it uncovered for 1 h.
+3. Pour the beef stock into the pan and add water to 1.5 cm depth.
+4. Lower the oven to 150 °C, cover the pan tightly and cook 3 h more, or until the brisket is tender.
+5. **Pull temperature: not stated by source.** The source judges by the clock and by softness alone; a probe, if used, goes into the thick centre of the flat, away from the fat seam and the thin end.
+6. Trim the fat, slice thinly across the grain, pour the pan juices over and serve. Final serving temperature: **not stated by source**.
+**What the source adds**: the leaf's first Russian-language record and the only one that runs 1 h uncovered at 180 °C before dropping to 150 °C covered — a staged oven driven by the clock rather than by the probe, which is the direct contrast to the America's Test Kitchen record; and its only braise built on a chilli-powder dry rub with no onion, carrot or wine.
+
 ---
 
 ## Temperature discussion
 
-Seven records now, one cut, and two arguments: what the meat should read, and whether to probe at all.
+Nine records now, one cut, and two arguments: what the meat should read, and whether to probe at all.
 
 | Source | Group | Oven | Time | Stated internal temperature |
 |---|---|---|---|---|
@@ -247,37 +312,67 @@ Seven records now, one cut, and two arguments: what the meat should read, and wh
 | Martha Stewart | B | 325 °F | ~3½ h | none |
 | Markiz Talhaoui Tainton (Köket.se) | D | 140 °C fan | ~4 h | none — fork test |
 | Macrocenter (Turkey) | C | 130 °C | 3 h + 10 min rest | none — time and basting |
+| Alvin的美味厨房 (Meishichina) | A | 130 °C | 3 h | none — foil-covered, fixed time |
+| Гранд Кулинар (Tom Perini) | D | 180 °C → 150 °C | 1 h + 3 h | none — clock and softness |
 
-**Observed range (evidence, not a consensus)**: **250–325 °F where a Fahrenheit oven is given (130 °C and 140 °C fan in the Turkish and Swedish
-records), covered or uncovered, three to five hours, and a pull at 190–200 °F where a probe is used at all.** The
+**Observed range (evidence, not a consensus)**: **250–325 °F where a Fahrenheit oven is given (130 °C in the Turkish and Chinese records, and 140 °C fan, 150 °C and 180 °C in the Swedish and
+Russian ones), covered or uncovered, three to five hours, and a pull at 190–200 °F where a probe is used at all.** The
 test-kitchen record is the only one that explains why: at 200 °F the collagen has given way and the meat still
-holds water, and the two-stage oven is how you reach it without drying the outside. The two new records do not
-contradict that range — they sit inside it and decline to name an end point, finishing on a fork (Swedish) and on
-three hours of covered braising with hourly basting (Turkish).
+holds water, and the two-stage oven is how you reach it without drying the outside. The four non-numeric records added since the
+first pass do not contradict that range — they sit inside it and decline to name an end point, finishing on a fork
+(Swedish), on three hours of covered braising with hourly basting (Turkish), on three hours foil-covered at a fixed
+130 °C (Chinese) and on an hour uncovered at 180 °C then three covered at 150 °C "until the brisket is tender"
+(Russian).
 
-**Numeric probe line**: 2 of the 7 records state an internal temperature — America's Test Kitchen (180 °F to
-switch the oven, 200 °F to pull) and The Modern Proper (190–200 °F). The other five, including both new records,
-state none. The 190–200 °F range therefore rests on two sources, one of them a single test kitchen, and
+**Numeric probe line**: 2 of the 9 records state an internal temperature — America's Test Kitchen (180 °F to
+switch the oven, 200 °F to pull) and The Modern Proper (190–200 °F). The other seven (three Group B, one Group A, one Group C, two Group D) state none. The 190–200 °F range therefore rests on two sources, one of them a single test kitchen, and
 `RECIPE_ANALYSIS_TOR.md` requires three numeric sources before `## Temperature consensus` may be opened: the range
-is recorded here as evidence, not as a consensus table, and no serving temperature is inferred for the five
+is recorded here as evidence, not as a consensus table, and no serving temperature is inferred for the seven
 non-numeric records.
 
-**Group spread**: five Group B (American), one Group C (Turkish — a Turkish-language, Turkish-published recipe for
-the American brisket; the doubt is recorded in the record), one Group D (Swedish). Group A was not searched in this
-pass and no absence claim is made for it. Boiled Swedish *bringa* / *Pepparrotskött* was checked and left out on
-method grounds: it is a boil, not an oven braise.
+**Group spread**: five Group B (American), one Group A (Chinese — a Chinese-language, Chinese-published recipe for
+the American brisket, filed by its platform under 西餐 "Western food"; the doubt is recorded in the record), one
+Group C (Turkish — the same kind of borrowing), two Group D (Swedish, and a Russian-language page credited to Tom
+Perini of Texas; the doubt is recorded in the record). Groups A–D are now all present and no group is missing. Boiled Swedish *bringa* / *Pepparrotskött* was checked and left out on
+method grounds: it is a boil, not an oven braise; pulled *oxbringa* was rejected for the same reason (an oven roast).
 
-> ⚠️ STATUS: INCOMPLETE COLLECTION — 7 records, 2 numeric. The analysis gate (3 numeric sources) is not met, so no
-> `## Temperature consensus` table is opened and no figure is invented for the five sources that state none.
+> ⚠️ STATUS: INCOMPLETE COLLECTION — 9 records, 2 numeric, culinary groups A–D. The analysis gate (3 numeric
+> sources) is not met, so no `## Temperature consensus` table is opened and no figure is invented for the seven
+> sources that state none.
+
+## What makes this method special
+Braising is the brisket's home method because it works with the cut instead of against it: a long, low, covered
+cook in liquid turns the flat's collagen into gelatin and lets the point melt its fat into the sauce, so the joint
+forgives its own size and shape and makes its own gravy. Across the nine records the shape of the method is almost
+fixed — season, sear, set the meat on aromatics with liquid partway up, lid on, three to five hours — and the
+disagreement is about the end point and the oven. One test kitchen stages on the probe; the Russian record stages
+on the clock (180 °C uncovered, then 150 °C covered); the rest run one low oven and judge at the end — by fork
+(Swedish), by hourly basting (Turkish), by the clock alone (Chinese). The cost of the method is a soft crust and
+no early signal, which is why the probe line here rests on two of nine sources and the `## Temperature consensus`
+gate is still open.
 
 ## Collection status and search log
 
-- **Records**: 7 — five Group B, one Group C, one Group D. **Numeric** (state an internal temperature): 2 —
-  America's Test Kitchen, The Modern Proper. **Non-numeric**: 5 — Kevin Is Cooking, Bon Appétit, Martha Stewart,
-  Köket.se (Swedish), Macrocenter (Turkish).
-- **Count note**: the leaf now holds 7 records, one above the 4–6 collection band, because the plan named both a
-  Group C and a Group D gap and the five Group B records were neither removed nor re-researched. Recorded, not
-  hidden.
+- **Records**: 9 — five Group B, one Group A, one Group C, two Group D. **Numeric** (state an internal
+  temperature): 2 — America's Test Kitchen, The Modern Proper.
+**Non-numeric**: 7 — Kevin Is Cooking, Bon Appétit, Martha Stewart,
+  Köket.se (Swedish), Macrocenter (Turkish), 美食天下 / Meishichina (Chinese), Гранд Кулинар (Russian).
+- **Count note**: the leaf now holds 9 records, three above the 4–6 collection band, because earlier plans named
+  Group A, Group C and Group D gaps and the five Group B records were neither removed nor re-researched. Recorded,
+  not hidden.
+- **Searched 2026-12-17, each tradition in its own language (this pass)**:
+  - Chinese — accepted: 美食天下 / Meishichina, "Braised beef brisket / 焖牛腩" by Alvin的美味厨房
+    (`home.meishichina.com/recipe-104108.html`), the leaf's first Group A record.
+  - Russian — accepted: Гранд Кулинар, "Говяжья грудинка в духовке по-техасски"
+    (`grandkulinar.ru/2551-govyazhya-grudinka-v-duhovke-po-tehasski.html`), credited to Tom Perini, the leaf's
+    first Russian record.
+  - Japanese, Korean, Polish, French — **negative**: no qualifying oven-braised brisket recipe with quantities and
+    numbered steps found in those languages; nothing to cite. The plan extract names only these languages for the
+    pass, so no query strings are recorded here.
+  - English, probe-staged — **negative**: no further source that stages the oven on the probe was found; America's
+    Test Kitchen remains the only probe-staged record, against the clock-staged Russian one.
+  - Uncertainty logged, not hidden: records 8 and 9 are Chinese- and Russian-published pages cooking the American
+    brisket (Meishichina files its under 西餐 "Western food"; Гранд Кулинар files its under Американская кухня).
 - **Searched 2026-12-13, each tradition in its own language**:
   - Swedish: `bräserad bringa recept ugn innertemperatur`, `oxbringa bräserad recept`,
     `brässerad bringa ugn recept`. Accepted: koket.se (Markiz Talhaoui Tainton, TV4 *Nyhetsmorgon*).
@@ -296,7 +391,8 @@ method grounds: it is a boil, not an oven braise.
   grounds (an oven roast, not a braise) — the page names Henrik Mattsson and is accepted in the oven_roast leaf
   as record 6, so the leaves differ on method, not authorship; hagshult.se, bbqlovers.se, elsaskantin.se and Big Green Egg Sweden (smoker, not
   braise).
-- **Method boundary check**: passed — both new records are liquid braises in a covered vessel in the oven. Boiled
+- **Method boundary check**: passed — every record is a liquid oven braise, covered or uncovered (the Chinese one
+  foil-covered, the Russian one covered after an hour uncovered). Boiled
   *bringa* / *Pepparrotskött* (e.g. Per Morberg's oxbringa, koket.se) is a boil and is not filed here.
 - **Cut-file follow-up**: the Turkish butcher's name *döş* was added to `brisket.md`'s "Names for this cut in other
   languages" index when the cut file was updated.
@@ -307,7 +403,9 @@ A long covered braise is what turns the brisket's collagen into gelatin, so a fl
 and tough collapses into shreddable beef while the point melts its fat into the sauce. This is the cut's home
 method for a reason: it forgives size and shape, it needs only a pot, and it makes its own sauce. The cost is time
 and a softer crust — everything is judged at the end, with a fork or with a probe, and the sources here disagree
-about which. Choose it over roasting or smoking when tenderness and sauce matter more than bark.
+about which. Choose it over roasting or smoking when tenderness and sauce matter more than bark. Collection status: 9 records,
+2 numeric, culinary groups A–D — ⚠️ COLLECTION INCOMPLETE, the three-numeric gate for `## Temperature consensus`
+is still unmet.
 
 ## Tree position
 
