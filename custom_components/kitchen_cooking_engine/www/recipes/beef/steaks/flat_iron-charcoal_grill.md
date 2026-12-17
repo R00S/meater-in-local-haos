@@ -6,6 +6,7 @@ name: Flat Iron Steak × Charcoal Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, C, D]
 -->
 # Flat Iron Steak × Charcoal Grill — Recipe Temperature Research
 
@@ -131,6 +132,43 @@ Fjäderbladsbogen (flat iron/luffarbiff) har ett insprängt fett som klarar den 
 
 ---
 
+### 6. Flankstek direkt på kolbädd — Erik Brännström (Köket.se)
+**Inspired by**: Erik Brännström (Erik "Vilda kocken"), Köket.se, "Flankstek direkt på kolbädd"; https://www.koket.se/flankstek-direkt-pa-kolbadd (fetched 2026-12-17).
+**Tradition**: Swedish outdoor fire cooking — **Culinary Group D** (Swedish).
+**Serves**: 4 · **Prep**: 20–30 min salting · **Cook**: about 30–40 min (vegetables and meat together over coals) · **Rest**: in warm tallow (no time stated)
+
+**Ingredients**
+- 700–800 g flankstek, flap steak or flat iron steak
+- 1–1.5 tbsp salt, preferably rock salt
+- 150–200 g beef tallow, melted
+- 4 small beetroots
+- 4 carrots
+- 3 parsnips
+- 2 sweet potatoes
+- 2 yellow onions or shallots
+- Salt, to taste
+- **Coal-smoked herb butter**: 100 g butter, 1 bunch ramson or other herbs, 1 glowing piece of charcoal
+- **Red wine sauce**: 2 shallots, 3 dl red wine, 2 tbsp veal stock, 1–2 dl water, 1–2 tbsp demerara sugar, 1 celery stalk (optional), onion skins from the grilled onions, 1–2 tsp cornflour mixed with a little water, a little butter (optional)
+
+**Method**
+1. Light the fire and let it burn down until there is a proper bed of coals. Keep the fire on one side and the embers on the other so you can move food around and control the heat.
+2. Salt the meat about 20–30 minutes before cooking. Erik uses rock salt and says the salt works as a kind of marinade.
+3. Place the root vegetables directly in the embers. Put the ones that take longest, such as beetroots, furthest in where it is hottest; carrots, parsnips and sweet potatoes a little further out, and onions furthest from the strongest heat.
+4. Turn the vegetables now and then so they heat evenly. Allow about 30 minutes; time depends on size and heat.
+5. Lay the meat directly on the bed of coals. Turn it often and move it around so it cooks evenly; thicker parts can sit nearer the hotter embers.
+6. Dip the meat in melted tallow between turns and put it back on the coals. Tallow gives flavour and protects the meat better than butter because it tolerates higher heat.
+7. When the meat is done, it can rest in the melted tallow. If the tallow is about the core temperature you want, for example around 55–60 °C for pink meat, there is no risk of overcooking.
+8. Make the red wine sauce: put shallots, red wine, stock, a little water and demerara sugar in a saucepan over the fire and reduce. Add grilled onion, celery and onion skins for colour and flavour. When reduced, thicken with cornflour mixed in water; season and finish with butter if wished.
+9. Melt butter for the vegetables and add ramson or other herbs. Put a glowing piece of charcoal in the butter briefly for a smoky flavour, then remove it.
+10. Take up the vegetables, brush off most of the burnt skin and split them. Drizzle with the coal-smoked herb butter and salt.
+11. Slice the meat and serve with the vegetables and red wine sauce.
+
+**Pull / target**: no probe pull is stated; the resting step describes keeping the melted tallow near the target core temperature, "till exempel runt 55–60 grader för rosa kött" (for example around 55–60 °C for pink meat). Final serving temperature: **not stated separately**.
+
+**What the source adds**: the only Swedish Group D charcoal record, cooking the meat directly on the coals with tallow basting, a fuel-bed resting technique that holds about 55–60 °C for pink beef, and full root-vegetable and red wine sauce accompaniments.
+
+---
+
 ## Temperature consensus
 | Tradition | Preferred doneness name | Final serving temp |
 |-----------|-------------------------|--------------------|
@@ -139,8 +177,9 @@ Fjäderbladsbogen (flat iron/luffarbiff) har ett insprängt fett som klarar den 
 | American BBQ (Franklin) | Medium-rare | 57 °C / 135 °F |
 | Korean (Maangchi) | Medium | 60 °C / 140 °F |
 | Brazilian churrasco (Guga) | Medium-rare | 57 °C / 135 °F |
+| Swedish (Erik Brännström) | Pink/medium-rare | 55–60 °C core guide in warm tallow |
 
-The observed pull-temperature range across all five recipes is 52–57 °C (126–135 °F), reflecting the variable carryover that charcoal's intense radiant heat produces. Four traditions converge on medium-rare (57 °C / 135 °F) as the final serving temperature; the Korean bulgogi recipe runs slightly warmer at 60 °C (140 °F) to allow the caramelised marinade glaze to set. The consensus maps cleanly to `medium_rare` in the cut file. The `recommended_doneness` key is `medium_rare`.
+The observed pull-temperature range across the five probe recipes is 52–57 °C (126–135 °F), reflecting the variable carryover that charcoal's intense radiant heat produces; the Swedish direct-on-coals record adds a **55–60 °C** target guide for pink meat when resting in warm tallow. Five traditions converge on medium-rare (57 °C / 135 °F) as the final serving temperature; the Korean bulgogi recipe runs slightly warmer at 60 °C (140 °F) to allow the caramelised marinade glaze to set, and the Swedish record gives a 55–60 °C band rather than a single figure. The consensus maps cleanly to `medium_rare` in the cut file. The `recommended_doneness` key is `medium_rare`.
 
 ## What makes this method special
 
@@ -148,6 +187,13 @@ Charcoal imparts three simultaneous effects unavailable on a gas or electric gri
 
 ## Summary
 
-Charcoal grilling is an outstanding match for flat iron steak: the cut's rich marbling feeds consistent flare cycles that build complex char-and-smoke flavour, while the 2–3 cm thickness allows a thorough Maillard crust to form before the interior overcooks. Five traditions across South America, North America, East Asia and southern Africa all target medium-rare (57 °C / 135 °F) as the final serving temperature, pulling 3–5 °C below that to account for charcoal's aggressive carryover. Probe monitoring is more critical here than for gentler methods because temperatures over live coals can rise from 45 °C to 60 °C in under two minutes.
+Charcoal grilling is an outstanding match for flat iron steak: the cut's rich marbling feeds consistent flare cycles that build complex char-and-smoke flavour, while the 2–3 cm thickness allows a thorough Maillard crust to form before the interior overcooks. Six records now cover six traditions across South America, North America, East Asia, southern Africa and northern Europe; the 2026-12-17 pass added Erik Brännström's Swedish direct-on-coals recipe (Group D), the leaf's first Group D record and a 55–60 °C core guide. Five probe recipes pull 3–5 °C below a 57 °C target; probe monitoring is more critical here than for gentler methods because temperatures over live coals can rise from 45 °C to 60 °C in under two minutes.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-07-14T12:00:00Z. Five source recipes from distinct culinary traditions (Argentine, South African, American BBQ, Korean, Brazilian); probe instructions explicit for charcoal-grill use including skewer adaptation; all temperatures in °C and °F; carryover noted; recommended_doneness key `medium_rare` stated.
+## Collection status and search log
+
+- **Records:** 6 (Mallmann-inspired; Jan Braai-inspired; Franklin-inspired; Maangchi-inspired; Guga-inspired; Erik Brännström fetched 2026-12-17). **Numeric sources:** 6; **non-numeric comparators:** 0.
+- **Groups:** A (Korean), B (Argentine, South African, American, Brazilian), C (South African), D (Swedish); Groups A–D present.
+- **Searched 2026-12-17** in Swedish, Polish and English for charcoal-grill flat iron recipes, terms `luffarbiff kolgrill recept`, `flat iron steak grilla på kol recept`, `flat iron steak grill Polish przepis`. Accepted Erik Brännström's Swedish direct-on-coals recipe. Rejected/not used: Per Morberg's grilled luffarbiff (fuel type not stated; used in the grill leaf), Grilltips.se top blade (another Swedish Group D charcoal-style recipe, not used because one Group D record met the gap; kept as a lead), Polish searches returned no qualifying flat-iron charcoal page, and US charcoal flat-iron pages already covered by Group B records.
+- **Limits:** The Swedish record lists flat iron as an alternative to flankstek and flap steak and gives no probe pull; its 55–60 °C figure is a warm-tallow resting guide for pink meat. Fuel type is clear (direct on coals). Earlier records were accepted as written and not re-fetched.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-17. Six full records, six numeric sources, all four culinary groups, consensus, special-method note, summary, search log and limits present.

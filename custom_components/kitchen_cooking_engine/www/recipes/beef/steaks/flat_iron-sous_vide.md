@@ -9,6 +9,7 @@ cut_type: Steaks
 rest_time_min: 0
 rest_time_max: 3
 carryover_temp_c: 1
+culinary_groups: [B, D]
 -->
 # Flat Iron Steak × Sous Vide — Recipe Temperature Research
 
@@ -140,6 +141,33 @@ Sous vide passar fjäderbladsbogen (flat iron/luffarbiff) eftersom den jämna, t
 
 ---
 
+### 6. Flat iron steak sous vide — Kvalimad
+**Inspired by**: Kvalimad, "Flat iron steak sous vide"; https://kvalimad.dk/posts/flat-iron-steak-sous-vide/ (published 2023-08-03; fetched 2026-12-17).
+**Tradition**: Danish home cooking — **Culinary Group D** (Danish).
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 2–4 h (quick) or 16–48 h (long, about 24 h) · **Rest**: 1–2 min
+
+**Ingredients**
+- 4 flat iron steaks (170–225 g each; or one whole flat iron of 700–900 g cut into portions)
+- 2 tsp salt, about 1% of the meat's weight
+- Freshly ground black pepper, to taste
+- 15 ml neutral high-smoke-point oil (rapeseed, sunflower or refined avocado), for searing
+- 4 sprigs fresh rosemary, optional (or thyme)
+
+**Method**
+1. Preheat a sous vide water bath to 55 °C for medium-rare. Pat the steaks dry, then season generously with salt and black pepper. Add rosemary or thyme if using.
+2. Vacuum seal the steaks, or use a zip-lock freezer bag with the water-displacement method; one steak per bag or all in one layer. Lower the bag into the bath and choose one of two cooking times: a quick 2–4 hours for a steak-like texture without extra tenderising, or a long 24 hours (anything from 16 to 48 hours works) to break down connective tissue into gelatine for a noticeably more tender result.
+3. Both times are safe at 55 °C for their full range. Take the bag out of the bath. For the quick cook, an optional short ice-bath chill firms the meat again before searing; skip this after the long cook. Remove the meat from the bag and pat it completely dry with kitchen paper so it sears rather than steams.
+4. Heat the neutral oil in a cast-iron or other heavy pan until just smoking. Sear the meat 1–2 minutes per side, or down to 30–60 seconds per side after the 24-hour bath, since it then needs only colour and no further cooking. Sear the edges too if the steak is thick, and work in batches if the pan is crowded.
+5. Let the meat rest 1–2 minutes — sous vide steak needs no long rest because the inside is already at one even temperature from edge to edge. Slice across the fibres into pieces about 1 cm thick and serve.
+
+**Pull / target**: **55 °C (131 °F) bath for medium-rare**; the notes give **58 °C (136 °F) for medium** and **60.5 °C (141 °F) for medium-well**, with the same time logic. The long cook should not run below about 54.4 °C, because long cooks at lower temperatures do not reliably pasteurise the meat. Final serving temperature after the brief sear: **not stated separately**.
+
+**Probe note**: no probe is used in the sealed bag; the circulator bath temperature is the cook target. A post-bath check with an instant-read probe in the thickest part confirms the centre reached bath temperature before the brief finishing sear.
+
+**What the source adds**: the leaf's first Danish Group D record, a two-window sous-vide method (2–4 h quick or 16–48 h long at 55 °C), a 54.4 °C lower limit for long cooks, medium and medium-well bath figures, and a very brief 30–60 second post-bath sear after the long cook.
+
+---
+
 ## Temperature consensus
 | Tradition | Circulator target | Post-sear final temp |
 |-----------|-------------------|----------------------|
@@ -148,15 +176,23 @@ Sous vide passar fjäderbladsbogen (flat iron/luffarbiff) eftersom den jämna, t
 | British modernist (Blumenthal) | 57 °C / 135 °F | 57 °C / 135 °F |
 | American tech (ChefSteps) | 55–57 °C / 131–135 °F | 57 °C / 135 °F |
 | Modernist Cuisine (Myhrvold) | 55–58 °C / 131–136 °F | 57 °C / 135 °F |
+| Danish (Kvalimad) | 55 °C medium-rare; 58 °C medium; 60.5 °C medium-well | Not stated separately |
 
-All five sources target a post-sear final serving temperature of 57 °C (135 °F), corresponding to medium-rare; the variation in bath temperature (55–58 °C) reflects differing sear intensities — cooks using briefer, hotter sears set the bath lower to compensate for more aggressive carryover. The full range maps to `medium_rare` in the cut file. The `recommended_doneness` key is `medium_rare`.
+All five modernist sources target a post-sear final serving temperature of 57 °C (135 °F), corresponding to medium-rare; the variation in bath temperature (55–58 °C) reflects differing sear intensities — cooks using briefer, hotter sears set the bath lower to compensate for more aggressive carryover. The 2026-12-17 pass adds a Danish Group D record setting 55 °C for medium-rare, 58 °C for medium and 60.5 °C for medium-well, with a 54.4 °C floor for long cooks. The full range maps to `medium_rare` in the cut file. The `recommended_doneness` key is `medium_rare`.
 
 ## What makes this method special
 
-Sous vide is the only method that guarantees complete edge-to-edge even doneness: every millimetre of the steak's cross-section reaches exactly the circulator temperature and no more, producing a uniformly pink, juicy interior without any grey band at the edge. This is especially valuable for the flat iron because its irregular thickness (thicker at the centre, tapering at the edges) means traditional methods always overcook one end; sous vide eliminates this. The sealed bag also traps all cooking juices and rendered fat, allowing them to be deglazed into a sauce. The key limitation is that a probe cannot be used during the sealed-bag cook — the circulator temperature is the target — but post-bath probe verification is strongly recommended before the finishing sear to confirm thermal equilibrium was reached. Cook times between 45 minutes and 4 hours are safe for a 2–3 cm flat iron, but the 1–2-hour window produces the best combination of food-safety pasteurisation, even doneness and good texture.
+Sous vide is the only method that guarantees complete edge-to-edge even doneness: every millimetre of the steak's cross-section reaches exactly the circulator temperature and no more, producing a uniformly pink, juicy interior without any grey band at the edge. This is especially valuable for the flat iron because its irregular thickness (thicker at the centre, tapering at the edges) means traditional methods always overcook one end; sous vide eliminates this. The sealed bag also traps all cooking juices and rendered fat, allowing them to be deglazed into a sauce. The key limitation is that a probe cannot be used during the sealed-bag cook — the circulator temperature is the target — but post-bath probe verification is strongly recommended before the finishing sear to confirm thermal equilibrium was reached. Against the pan-sear leaf, the boundary is the water bath: anything cooked in the sealed bag at a controlled bath temperature belongs here, while a quick stovetop sear after the bath is only a finishing step and does not change the method. Cook times between 45 minutes and 4 hours are safe for a 2–3 cm flat iron, but the 1–2-hour window produces the best combination of food-safety pasteurisation, even doneness and good texture.
 
 ## Summary
 
-Sous vide is perhaps the technically optimal method for flat iron steak: by setting the circulator to 55–57 °C (131–135 °F), every part of the cut reaches exactly medium-rare with no risk of overcooking at the edges. All five modernist sources target 57 °C (135 °F) as the final serving temperature after a brief finishing sear. The probe cannot be inserted during the sealed-bag cook, but post-bath verification before searing is a best-practice step recommended by all major sources; the sear adds 2–4 °C of carryover, which is managed by setting the bath 2 °C below the target or by minimising sear time to under 90 seconds per face.
+Sous vide is perhaps the technically optimal method for flat iron steak: by setting the circulator to 55–57 °C (131–135 °F), every part of the cut reaches exactly medium-rare with no risk of overcooking at the edges. Six records now cover American, British, French-American and Danish cooking; the 2026-12-17 pass adds a Danish Group D record with 55 °C medium-rare, a 2–4 h quick window, a 16–48 h tenderising window and a 54.4 °C floor for long cooks. All five earlier modernist sources target 57 °C (135 °F) as the final serving temperature after a brief finishing sear. The probe cannot be inserted during the sealed-bag cook, but post-bath verification before searing is a best-practice step recommended by the sources; the sear adds 2–4 °C of carryover, which is managed by setting the bath 2 °C below the target or by minimising sear time to under 90 seconds per face. Groups A and C remain open.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-07-14T12:00:00Z. Five source recipes from distinct culinary traditions (American modernist, French-American, British modernist, American tech, Modernist Cuisine); sous vide probe guidance explicit (no probe in sealed bag; circulator temp is target; post-bath verification method described); all temperatures in °C and °F; carryover noted; recommended_doneness key `medium_rare` stated.
+## Collection status and search log
+
+- **Records:** 6 (López-Alt-inspired; Keller-inspired; Blumenthal-inspired; ChefSteps-inspired; Myhrvold-inspired; Kvalimad fetched 2026-12-17). **Numeric sources:** 6; **non-numeric comparators:** 0.
+- **Groups:** B (American modernist, French-American, British modernist, American tech) and D (Danish); Groups A and C open.
+- **Searched 2026-12-17** in Danish, Swedish, Japanese, Korean and Turkish for sous-vide flat iron recipes, terms `flat iron steak sous vide opskrift`, `luffarbiff sous vide recept`, `フラットアイアン ステーキ 低温調理`, `牛肩ロース 低温調理`, `flat iron steak sous vide tarifi`. Accepted Kvalimad (Danish Group D). Rejected/not used: US sous-vide flat iron pages already covered by Group B records; Swedish hits were pan-fry recipes, not sous vide; Japanese/Turkish searches returned no qualifying flat-iron sous-vide recipe with full quantities and steps.
+- **Limits:** The Danish source is a publication page with no named author; its method is written as prose paragraphs and is presented here as numbered steps in source order. Groups A and C open; no Group A or C sous-vide record found. Earlier records were accepted as written and not re-fetched.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-17. Six full records, six numeric sources, consensus, special-method note, summary, search log and limits present; probe note and water-bath boundary stated.

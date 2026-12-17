@@ -6,6 +6,7 @@ name: Flat Iron Steak × Oven Roast
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, D]
 -->
 # Flat Iron Steak × Oven Roast — Recipe Temperature Research
 
@@ -139,6 +140,34 @@ Ugnsstekning av fjäderbladsbogen (flat iron/luffarbiff) görs med fördel som o
 
 ---
 
+### 6. Flat iron steak — Opskrifter For Alle
+**Inspired by**: Opskrifter For Alle, "Flat iron steak – nem opskrift trin for trin"; https://opskrifter-for-alle.dk/flat-iron-steak (published 2026-09-10; updated 2026-12-12; fetched 2026-12-17).
+**Tradition**: Danish home cooking — **Culinary Group D** (Danish).
+**Serves**: 4 · **Prep**: 30 min room-temperature rest + 10 min · **Cook**: 2 min per side sear + 5–6 min oven · **Rest**: 5 min
+
+**Ingredients**
+- 800 g flat iron steak (2 pieces of about 400 g each, 2–3 cm thick)
+- 2 tbsp olive oil
+- 30 g butter
+- 2 garlic cloves
+- 2 sprigs rosemary
+- 1 tsp salt
+- 1 tsp freshly ground pepper
+
+**Method**
+1. Leave the meat on the counter for about 30 minutes so it is not ice-cold. Heat the oven to 200 °C (180 °C fan). Pat the meat completely dry with kitchen paper and season both sides with salt and pepper.
+2. Heat the olive oil in a heavy pan over high heat until it just begins to smoke. Sear the meat 2 minutes on each side until it has a deep brown crust.
+3. Lower the heat to medium. Add butter, sliced garlic and rosemary, and spoon the melted butter over the meat for about 30 seconds.
+4. Move the meat to a roasting tin or ovenproof pan and put it in the middle of the oven for 5–6 minutes. Insert the meat thermometer in the thickest part. Take it out at 52–54 °C for pink.
+5. Put the meat on a cutting board and let it rest without a lid for 5 minutes. The temperature rises a couple of degrees and the juices distribute.
+6. Find the direction of the fibres and cut the meat into thin slices across them. Pour the buttery juices that ran out over the slices and serve at once.
+
+**Pull / target**: **52–54 °C (126–129 °F) for pink**, rising about 2–4 °C during the 5-minute rest to **55–58 °C (131–136 °F)**; the FAQ gives **57–58 °C** for medium. Final serving temperature: **55–58 °C after rest**.
+
+**What the source adds**: the leaf's first Danish Group D record and a sear-then-oven hybrid (stovetop crust followed by 5–6 minutes in a 200 °C oven) with both a pink pull band and a medium figure.
+
+---
+
 ## Temperature consensus
 | Tradition | Preferred doneness name | Final serving temp |
 |-----------|-------------------------|--------------------|
@@ -147,8 +176,9 @@ Ugnsstekning av fjäderbladsbogen (flat iron/luffarbiff) görs med fördel som o
 | French (Julia Child) | Medium-rare | 57 °C / 135 °F |
 | Italian (Marcella Hazan) | Medium-rare | 57 °C / 135 °F |
 | British (Nigel Slater) | Medium-rare | 57 °C / 135 °F |
+| Danish (Opskrifter For Alle) | Pink | 52–54 °C pull; 55–58 °C after rest |
 
-All five traditions converge on medium-rare (57 °C / 135 °F) as the final serving temperature, with pull temperatures ranging from 50–56 °C (122–133 °F) depending on whether a finishing sear follows the oven stage. The two-stage reverse-sear recipes pull from the oven at 50–54 °C and read their final probe temperature after searing; single-stage high-heat oven recipes pull at 54 °C. The full range maps to the `medium_rare` key in the cut file. The `recommended_doneness` key is `medium_rare`.
+Five traditions converge on medium-rare (57 °C / 135 °F) as the final serving temperature, with pull temperatures ranging from 50–56 °C (122–133 °F) depending on whether a finishing sear follows the oven stage. The 2026-12-17 pass adds a Danish sear-then-oven record pulling at 52–54 °C for pink and resting to 55–58 °C. The two-stage reverse-sear recipes pull from the oven at 50–54 °C and read their final probe temperature after searing; single-stage high-heat oven recipes pull at 54 °C. The full range maps to the `medium_rare` key in the cut file. The `recommended_doneness` key is `medium_rare`.
 
 ## What makes this method special
 
@@ -156,6 +186,14 @@ Oven roasting — particularly the reverse-sear approach — produces edge-to-ed
 
 ## Summary
 
-Oven roasting, whether by the reverse-sear or direct high-heat approach, is an excellent match for flat iron steak because both methods produce even, controllable doneness across the full thickness of the cut. Five traditions from the US, UK, France and Italy all target medium-rare (57 °C / 135 °F), confirming the consensus across European and North American culinary cultures. A probe is essential because the oven's enclosed heat can mislead timing-based estimates, particularly at low temperatures where a few degrees' difference in the cabinet thermometer reading can shift cook time significantly.
+Oven roasting, whether by the reverse-sear or direct high-heat approach, is an excellent match for flat iron steak because both methods produce even, controllable doneness across the full thickness of the cut. Six records now cover American, British, French, Italian and Danish cooking; the 2026-12-17 pass added a Danish sear-then-oven recipe (Group D) pulling at 52–54 °C and resting to 55–58 °C. Five traditions target medium-rare (57 °C / 135 °F). A probe is essential because the oven's enclosed heat can mislead timing-based estimates, particularly at low temperatures where a few degrees' difference in the cabinet thermometer reading can shift cook time significantly. The boundary against the pan-sear leaf is the finishing stage: this leaf's hybrid sears first and finishes in the oven, while pan sear finishes on the stovetop.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-07-14T12:00:00Z. Five source recipes from distinct culinary traditions (American, British modernist, French, Italian, British); probe instructions explicit for oven roast and reverse-sear use; all temperatures in °C and °F; carryover noted; recommended_doneness key `medium_rare` stated.
+## Collection status and search log
+
+- **Records:** 6 (ATK-inspired; Blumenthal-inspired; Child-inspired; Hazan-inspired; Slater-inspired; Opskrifter For Alle fetched 2026-12-17). **Numeric sources:** 6; **non-numeric comparators:** 0.
+- **Groups:** B (American, British modernist, French, Italian, British) and D (Danish); Groups A and C open.
+- **Searched 2026-12-17** in Swedish, Danish, Japanese and Turkish for oven-roast flat iron recipes, terms `flat iron steak ugn recept luffarbiff`, `flat iron steak i ugn recept`, `flat iron steak fırında tarif`. Accepted Opskrifter For Alle (Danish Group D). Rejected/not used: Swedish Koket.se Fredrik Malmstedt flat iron (grilled first then finished in a 95 °C oven, more a grill hybrid; no Group change), Swedish Koket.se Caroline flat iron (sear then oven at about 55 °C but amateur TV recipe without quantities and no source temperature), Danish Madensverden flat iron (pan or grill, not oven), and Japanese/Turkish 牛肩ロース or bonfile oven pages with no full flat-iron recipe or no quantities.
+- **Method sweep (2026-12-17):** smoking and broiling appeared as full-recipe leads (Smoking-Meat smoked flat iron steaks, A Grill for All Seasons smoked flat iron steak, Just Great Steaks smoked flat iron steak; My Chicago Steak broiled/broiled-guide flat iron, The Daily Meal broiled flat iron steak, Healthy Recipes Blog broiled flat iron) but were not fetched to four full records in this pass. No new leaf was created and `cooking_methods_researched` stays 0.
+- **Limits:** Group D rests on one Danish hybrid recipe; no Group A or C oven-roast record was found. Earlier records were accepted as written and not re-fetched.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-17. Six full records, six numeric sources, consensus, special-method note, summary, search log and limits present.

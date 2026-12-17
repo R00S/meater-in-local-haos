@@ -6,6 +6,7 @@ name: Flat Iron Steak × Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, C, D]
 -->
 # Flat Iron Steak × Grill (Gas/Electric) — Recipe Temperature Research
 
@@ -130,6 +131,56 @@ På gas- eller elgrill får fjäderbladsbogen (flat iron/luffarbiff) en jämn oc
 
 ---
 
+### 6. 魚焼きグリルでアメリカン・ビーフ肩ロースのお手軽ステーキ — 井上かなえ (USMEF Japan)
+**Inspired by**: 井上かなえ (Kanae Inoue), アメリカンビーフ＆アメリカンポーク公式サイト (USMEF Japan), "魚焼きグリルでアメリカン・ビーフ肩ロースのお手軽ステーキ"; https://www.americanmeat.jp/csm/recipe/inoue_tour/005.html (fetched 2026-12-17).
+**Tradition**: Japanese home cooking — **Culinary Group A** (Japanese).
+**Serves**: 2 · **Prep**: 30 min room-temperature rest · **Cook**: 6 min · **Rest**: about 15 min in foil
+
+**Ingredients**
+- 1 American beef shoulder loin steak (肩ロース, steak cut, about 1.5 cm thick), about 500 g
+- Salt and black pepper, a little of each
+- 3 tbsp fried onions
+- **A**: ½ tsp grated garlic, 1 tsp mirin, 1 tsp rice vinegar, 1 tbsp soy sauce
+
+**Method**
+1. Take the beef out of the fridge 30 minutes before cooking and bring it to room temperature. Sprinkle salt and black pepper on both sides.
+2. Preheat the fish grill (魚焼きグリル) on high for 1 minute. Put the meat on the grill and cook on high for 6 minutes. Meanwhile prepare aluminium foil and mix the **A** ingredients in a small dish.
+3. Move the cooked meat onto the foil, pour over **A** and scatter with fried onions. Wrap in the foil and let it rest about 15 minutes so the flavours absorb.
+4. Cut diagonally into thin slices, arrange on a plate and pour over the sauce.
+
+**Pull / target**: **not stated by source** — doneness is judged by the 6-minute high-heat fish-grill cook and the 15-minute foil rest. Final serving temperature: **not stated**.
+
+**What the source adds**: a Japanese Group A fish-grill method (household 魚焼きグリル) for a 1.5 cm shoulder-loin steak, with a soy-mirin-vinegar sauce and fried-onion finish; no internal temperature is given.
+
+---
+
+### 7. Grillad luffarbiff (Flat Iron Steak) — Per Morberg (Köket.se)
+**Inspired by**: Per Morberg, Köket.se, "Grillad luffarbiff (Flat Iron Steak)"; https://www.koket.se/per_morberg/varmratter/kott/grillad_luffarbiff__flat_iron_steak_ (fetched 2026-12-17).
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 3–4 min per side · **Rest**: 10 min
+
+**Ingredients**
+- 700–800 g luffarbiff (flat iron steak), or a whole beef rib roast cut into 3 cm steaks
+- 3 tbsp olive oil
+- Salt
+- Coarsely ground black pepper
+- **Garlic butter**: 100 g softened butter, 4 garlic cloves (preferably fresh), salt, freshly ground pepper, a few drops of lemon juice
+- **Gravy**: 2 shallots, 2 tbsp butter, 1 dl red wine, 4 dl veal stock (reduced homemade), salt, white pepper
+- Cooked summer vegetables (e.g. beetroot, carrots, shredded leek and chives), to serve
+
+**Method**
+1. Rub the meat with olive oil and season well with salt and pepper.
+2. Grill outdoors on a grill, or indoors in a pan over medium heat, for 3–4 minutes on each side, or until the meat reaches 58–62 °C depending on how red you want it. (If using beef rib, cut into 3 cm thick slices, flatten them and grill.)
+3. Let the luffarbiff rest 10 minutes before cutting into thin slices and serving with the garlic butter, gravy and cooked summer vegetables.
+4. **Garlic butter**: mix all ingredients in a bowl and leave the butter out so it softens easily when placed on the meat.
+5. **Gravy**: chop the shallots and sweat them soft in butter in a saucepan. Add the wine and stock and bring to a boil. Simmer a few minutes, then season with salt and pepper.
+
+**Pull / target**: **58–62 °C (136–144 °F)** depending on how red the meat is wanted; no separate final serving temperature is stated. Rest 10 minutes.
+
+**What the source adds**: the leaf's first Swedish Group D record, a full luffarbiff grill (or pan) recipe with garlic butter and red wine gravy, and a 58–62 °C doneness band. The source says outdoor grill or indoor pan but does not name the fuel (gas, electric or charcoal), so the fuel type is a boundary limit.
+
+---
+
 ## Temperature consensus
 | Tradition | Preferred doneness name | Final serving temp |
 |-----------|-------------------------|--------------------|
@@ -138,8 +189,10 @@ På gas- eller elgrill får fjäderbladsbogen (flat iron/luffarbiff) en jämn oc
 | North African (Claudia Roden) | Medium-rare | 57 °C / 135 °F |
 | Spanish/Basque (José Pizarro) | Medium-rare | 57 °C / 135 °F |
 | Israeli/Levantine (Ottolenghi) | Medium-rare | 57 °C / 135 °F |
+| Japanese (井上かなえ / USMEF) | Time only | Not stated |
+| Swedish (Per Morberg) | Pink to medium-rare | 58–62 °C / 136–144 °F |
 
-All five traditions converge on medium-rare (57 °C / 135 °F) as the preferred final serving temperature, with a consistent pull point of 54 °C (130 °F) allowing 2–3 °C of carryover. Gas grilling's consistent heat produces tighter temperature control than charcoal, resulting in less variation in pull temperature across cultures. The consensus maps precisely to the `medium_rare` key in the cut file. The `recommended_doneness` key is `medium_rare`.
+Five records converge on medium-rare (57 °C / 135 °F) as the preferred final serving temperature, with a consistent pull point of 54 °C (130 °F) allowing 2–3 °C of carryover. The 2026-12-17 pass adds a Japanese fish-grill record with time only (Group A) and a Swedish luffarbiff grill-or-pan record giving 58–62 °C depending on redness (Group D). The consensus still maps to the `medium_rare` key in the cut file; the `recommended_doneness` key is `medium_rare`.
 
 ## What makes this method special
 
@@ -147,6 +200,13 @@ Gas grilling provides the high-temperature dry heat needed for rapid Maillard br
 
 ## Summary
 
-Gas grilling is one of the most reliable methods for flat iron steak: five traditions from four continents converge identically on medium-rare (57 °C / 135 °F), pulled at 54 °C (130 °F). The cut's marbling tolerates the intense grate heat well, producing a flavourful crust without drying the interior; at 2–3 cm thickness it cooks through in 8–10 minutes, matching the natural window of a gas grill's direct-heat zone. The method's controllability makes it forgiving enough for marinated and spice-crusted preparations from diverse culinary traditions.
+Gas grilling is one of the most reliable methods for flat iron steak: five traditions from four continents converge identically on medium-rare (57 °C / 135 °F), pulled at 54 °C (130 °F). The 2026-12-17 pass added a Japanese fish-grill record with no internal temperature (Group A) and a Swedish luffarbiff grill-or-pan record giving 58–62 °C (Group D), bringing the leaf to seven records and all four culinary groups. The cut's marbling tolerates the intense grate heat well, producing a flavourful crust without drying the interior; at 2–3 cm thickness it cooks through in 8–10 minutes, matching the natural window of a gas grill's direct-heat zone. The method's controllability makes it forgiving enough for marinated and spice-crusted preparations from diverse culinary traditions.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-07-14T12:00:00Z. Five source recipes from distinct culinary traditions (American, British/Italian, North African, Spanish/Basque, Israeli/Levantine); probe instructions explicit for gas grill use; all temperatures in °C and °F; carryover noted; recommended_doneness key `medium_rare` stated.
+## Collection status and search log
+
+- **Records:** 7 (Flay-inspired; Oliver-inspired; Roden-inspired; Pizarro-inspired; Ottolenghi-inspired; 井上かなえ/USMEF fetched 2026-12-17; Per Morberg fetched 2026-12-17). **Numeric sources:** 6; **non-numeric comparators:** 1 (Japanese fish-grill record).
+- **Groups:** A (Japanese), B (American, British/Italian, Spanish/Basque), C (North African, Israeli/Levantine), D (Swedish); Groups A–D present.
+- **Searched 2026-12-17** in Japanese, Swedish and English for gas/electric and fish-grill flat iron recipes, terms `フラットアイアンステーキ レシピ グリル`, `牛肩ロース ステーキ グリル レシピ 焼き方`, `luffarbiff gasolgrill recept`, `grillad luffarbiff gasgrill`. Accepted USMEF Japan (Group A, 魚焼きグリル) and Per Morberg (Group D, outdoor grill or pan). Rejected/not used: Koket.se Jennie Walldén grilled luffarbiff (direct over embers, no quantities, more charcoal than gas; not a full record), Fredrik Malmstedt flat iron (grilled then finished in a 95 °C oven; hybrid, no pure gas-grill record), Danish Madensverden flat iron (grill section gives time but no numbered steps and no fuel type), other Japanese 牛肩ロース pan recipes (belong in pan-fry leaf), and Turkish bonfile pages (different cut).
+- **Limits:** Per Morberg does not name gas, electric or charcoal fuel and offers a pan alternative; both it and the USMEF fish-grill record are kept here with that boundary stated. The USMEF record uses 牛肩ロース (shoulder loin), a broader cut name than flat iron. Earlier records were accepted as written and not re-fetched.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-17. Seven full records, six numeric sources and one non-numeric comparator, all four culinary groups, consensus, special-method note, summary, search log and limits present.
