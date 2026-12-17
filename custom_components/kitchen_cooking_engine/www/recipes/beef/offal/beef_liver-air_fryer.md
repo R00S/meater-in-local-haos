@@ -9,6 +9,7 @@ cut_type: Other / Offal
 rest_time_min: 5
 rest_time_max: 5
 carryover_temp_c: 2
+culinary_groups: [B, D]
 -->
 # Beef Liver × Air Fryer — Recipe Temperature Research
 
@@ -24,8 +25,10 @@ fat layer to protect it, so the window between "browned" and "grey and chalky" i
 below answers that with a thermometer and a rest, and the American pages set their target at 165 °F rather than
 the 160 °F they print for other beef.
 
-The method has no tradition behind it. It is a 2020s appliance method, written in English by American food blogs
-and one German grill retailer; there is no regional kitchen to search for it in.
+The method is a 2020s appliance method, written in English by American food blogs and in German by
+one grill retailer; the 2026-12-17 pass added one Russian air-grill page, which bakes in lidded pots
+rather than a basket. No regional kitchen owns the basket technique, and no Group A or C air-fryer
+liver page was found.
 
 ## Styckesprofil
 
@@ -150,6 +153,40 @@ this leaf.
 
 ---
 
+### 5. Говяжья печень в аэрогриле — Александра Максимова (Лефуд)
+**Inspired by**: Александра Максимова, "Говяжья печень в аэрогриле", lefood.menu; https://lefood.menu/recipes/govyazhya-pechen-v-aerogrile (fetched 2026-12-17; published 13 October 2026).
+**Tradition**: Russian — **Culinary Group D** (Russian).
+**Serves**: 4 · **Prep**: 30 min soak + 20 min active · **Cook**: 30 min · **Rest**: 5 min
+
+**Temperature guidance** (as the source states it):
+- "Разогрейте аэрогриль до 180°C." ("Preheat the air grill to 180 °C.")
+- "Поставьте горшочки без крышек на нижнюю решетку и готовьте 10 минут при 180°C..." ("Put the pots without lids on the lower rack and cook 10 minutes at 180 °C...")
+- "Запекайте печень на нижней решетке аэрогриля 20 минут при 180°C. Проверьте готовность: ... температура в центре самого крупного кусочка - достигнуть 71°C; на разрезе не должно быть сырого темно-красного участка или крови." ("Bake the liver on the lower rack of the air grill for 20 minutes at 180 °C. Check doneness: ... the temperature in the centre of the largest piece must reach 71 °C; there must be no raw dark-red area or blood when cut.")
+- "Достаньте горшочки из аэрогриля и оставьте под крышками на 5 минут..." ("Take the pots out and leave them covered for 5 minutes.")
+
+**Ingredients**
+- 600 g beef liver, chilled
+- 2 large onions (250 g), thinly sliced into half-rings
+- 100 g sour cream, 20% fat
+- 30 g ketchup (about 2 tbsp)
+- 500 ml milk, for soaking
+- 2 bay leaves (optional)
+- 1 tsp salt (or to taste)
+- 0.5 tsp ground black pepper (or to taste)
+- 1 tsp vegetable oil, for greasing the pots
+
+**Method**
+1. Clean the liver of membranes and ducts, soak in milk 30 minutes, drain, dry, and cut into 1.5–2 cm pieces.
+2. Preheat the air grill to 180 °C. Toss the sliced onion with oil and place in two greased ovenproof pots; bake uncovered on the lower rack 10 minutes at 180 °C until soft and lightly golden.
+3. Mix sour cream, ketchup, salt and pepper; add the liver and stir to coat.
+4. Put the liver and sauce over the onion in the pots, add a bay leaf to each, and cover with lids.
+5. Bake on the lower rack of the air grill 20 minutes at 180 °C. Insert a probe into the largest piece. **Pull at 71 °C (160 °F)** — the source's stated centre target; there must be no raw dark-red area or blood.
+6. Remove the pots and rest covered 5 minutes. Remove bay leaves and serve hot. Final serving temperature: **71 °C / 160 °F** (source's centre target; rested 5 minutes).
+
+**What the source adds**: the leaf's first Group D record and its first Russian page, with a stated 71 °C centre target; it also flags the appliance boundary — a Russian *аэрогриль* is a countertop convection air oven, and this dish bakes in two lidded ceramic pots with a sour-cream sauce on the rack, not in a basket.
+
+---
+
 ## Tradition coverage and temperature discussion
 
 | Record | Tradition | Group | Basket temperature | Time | Stated pull |
@@ -158,19 +195,30 @@ this leaf.
 | The Top Meal | American | B | 400 °F | 12 min | 160–165 °F |
 | Red Table Meats | American | B | 400 °F | 4–12 min by doneness | 160 °F floor |
 | Grillfürst | German | B | 200 °C | 6–8 min | 60 °C |
+| Максимова, Лефуд | Russian | D | 180 °C | 10 + 20 min | 71 °C |
 
-**Groups: B only.** Four pages, two countries, one culinary group — and that is the honest coverage of an appliance
-method that no regional kitchen owns. A Group A, C or D air-fryer liver page was not found in this pass.
+**Groups: B, D.** Five pages, three countries and two culinary groups — an appliance method that no regional
+kitchen owns, now with one Russian air-grill page. The Russian record is flagged: an *аэрогриль* is a countertop
+convection air oven, and this dish bakes in lidded ceramic pots with a sauce, not in a basket. No Group A or C
+air-fryer liver page was found in this pass.
 
 **The disagreement is 14 °C, and it is about flour and time, not about liver.** The three American pages run the
 basket at 400 °F for 12 minutes and pull at 160–165 °F. The German page dusts the slices with flour, runs 200 °C
-for 6–8 minutes, and pulls beef liver at 60 °C. Both describe a browned outside and a moist centre; they differ in
-how much they fear the centre. The American figure is the USDA organ-meat floor, the German one is the same
-60 °C the German grill page uses on a grate. The appliance does not decide the number — the country's rule does.
+for 6–8 minutes, and pulls beef liver at 60 °C. The Russian air-grill page joins the American end at 71 °C, in a
+covered pot with sour cream and ketchup rather than a basket. Both sides describe a browned outside and a moist
+centre; they differ in how much they fear the centre. The American and Russian figures sit at the 71 °C organ-meat
+floor, the German one at the 60 °C it also uses on a grate. The appliance does not decide the number — the
+country's rule does.
 
 **What the leaf cannot settle**: whether 12 minutes at 400 °F for a 1 cm slice is a recipe or a way of not
 thinking about thickness. Only Red Table Meats varies the time by doneness, and it is the only page whose range
 covers both the 4-minute and the 12-minute cooks.
+
+## Collection status and search log
+
+- Records: 5; numeric sources: 5; culinary groups: B, D.
+- Searched 2026-12-17 in English, Chinese (空气炸锅 牛肝), Japanese (牛レバー エアフライヤー), German (Rinderleber Airfryer), Swedish (nötlever airfryer), Turkish (dana ciğeri air fryer) and Russian (говяжья печень в аэрогриле). Found the Russian air-grill recipe; no Group A or C air-fryer beef liver recipe with quantities and numbered steps.
+- Uncertainty: the Russian *аэрогриль* is a countertop convection air oven and the recipe bakes in lidded pots, not a basket; flagged in record 5. `## Temperature consensus` is not opened because the leaf's numeric records disagree by 14 °C and the appliance form differs; the range is left as recorded, not averaged.
 
 ## Tree position
 

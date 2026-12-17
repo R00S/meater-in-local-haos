@@ -9,12 +9,13 @@ cut_type: Other / Offal
 rest_time_min: 2
 rest_time_max: 5
 carryover_temp_c: 3
+culinary_groups: [A, B, C, D]
 -->
 # Beef Liver × Grill — Recipe Temperature Research
 
 ## Cut profile
 
-Grilled liver is the method the cut profile in the parent file claims for the eastern Mediterranean and South
+Grilled liver is the method this leaf's earlier profile claimed for the eastern Mediterranean and South
 Asia, and this leaf at last has pages behind part of that claim. The technique is a hard sear on a hot grate over
 coals: 2 cm slices at 230–260 °C, or 3 cm cubes on skewers with tail fat between them, for three to five minutes a
 side. Salt goes on after grilling, never before, because salt draws water to the surface and the slice then
@@ -210,6 +211,64 @@ skewers.
 
 ---
 
+### 7. Qurbani ki Beef Kaleji — Asfa (Kfoods)
+**Inspired by**: Asfa, "Qurbani ki Beef Kaleji", Kfoods.com; https://kfoods.com/recipes/qurbani-ki-beef-kaleji_rid1320 (fetched 2026-12-17).
+**Tradition**: Pakistani — **Culinary Group A** (Pakistani).
+**Serves**: 4 · **Prep**: overnight marination · **Cook**: 20 min
+
+**Temperature guidance** (as the source states it):
+- "Put on skewer, brush with oil and grill for approximately 10 to 20 minutes on charcoal or gas flame."
+- "Kaleji should be slightly spongy when done."
+- No internal temperature is stated.
+
+**Ingredients**
+- 500 g beef liver (kaleji)
+- 1 tsp ginger paste; 1 tsp garlic paste
+- 1/2 tsp kachri/tenderizer
+- 1/2 tsp coriander powder; 1/2 tsp turmeric; 1/2 tsp garam masala; 1 tsp chilli powder
+- 2 lemons, juice
+- Salt to taste; oil for brushing
+
+**Method**
+1. Make a paste of all spices and lemon juice and marinate the liver in it overnight.
+2. Thread on skewers and brush with oil.
+3. Grill approximately 10–20 minutes on charcoal or gas flame.
+4. **Pull temperature: not stated by source.** The doneness cue is "slightly spongy when done".
+5. Serve with green chutney mixed with a little yogurt. Final serving temperature: **not stated by source**.
+
+**What the source adds**: the leaf's first Group A record — a Pakistani beef kaleji skewer with an overnight spice-and-lemon marinade and a "slightly spongy" cue instead of a number.
+
+---
+
+### 8. Grilled Calf's or Beef Liver with Mujdei — Kukla (Food52)
+**Inspired by**: Kukla, "Grilled Calf's or Beef Liver Served With A Famous Romanian Sauce Mujdei", Food52; https://food52.com/recipes/21974-grilled-calf-s-or-beef-liver-served-with-a-famous-romanian-sauce-mujdei (fetched 2026-12-17; published 20 August 2019).
+**Tradition**: Romanian — **Culinary Group D** (Eastern Europe).
+**Serves**: 4–6 · **Prep**: 2 h marinating + 30 min sauce · **Cook**: about 6 min · **Rest**: 10–15 min
+
+**Temperature guidance** (as the source states it):
+- "Preheat a charcoal or gas grill to medium-high."
+- "Grill until liver is browned, for about 3 minutes per side. Turn once. Do not overcook; it should be still pink inside."
+- No internal temperature is stated.
+
+**Ingredients**
+- 2 lb calf's or beef liver, cut into 1–1.5 inch thick slices
+- Marinade: juice of 2 lemons; 3 tbsp olive oil; 1/2 cup dry sherry wine; 1 tsp fresh ginger, finely ground; 1/4 tsp red pepper flakes; 2 tbsp fresh parsley, chopped
+- 1/2 cup melted butter
+- Salt and freshly ground pepper
+- Mujdei: 1 bunch parsley, finely chopped; 1 bunch dill, finely chopped; 2–3 large garlic cloves, minced; 1/4 cup sherry vinegar; about 1 1/2 tsp coarse salt; 1/2 tsp red pepper flakes; 1/2 tsp black pepper; 1/2 cup strong chicken broth
+
+**Method**
+1. Make the mujdei: mix parsley, dill, garlic, vinegar, salt, peppers and broth; let sit 30 minutes.
+2. Mix the marinade ingredients, pour over liver, cover and chill about 2 hours.
+3. Preheat a charcoal or gas grill to medium-high. Remove liver, discard marinade, dry well.
+4. Dip slices in melted butter and place on the grill about 4 inches above the fire.
+5. Grill about 3 minutes per side, turning once. **Pull temperature: not stated by source.** The cue is "still pink inside".
+6. Remove, season with salt and pepper, tent with foil 10–15 minutes, slice on the bias if desired, and serve with mujdei. Final serving temperature: **not stated by source**.
+
+**What the source adds**: the leaf's first Group D record (Romanian, Eastern Europe) and a second butter-dipped grill method; it states a 3-minute-per-side time and a pink-centre cue, not a probe figure.
+
+---
+
 ## Tradition coverage and temperature discussion
 
 | Record | Tradition | Group | Heat and time | Stated pull |
@@ -220,11 +279,13 @@ skewers.
 | Give Recipe | Turkish | C | hot charcoal, ~5 min total | not stated |
 | WW TASTE | South African | C | medium-hot braai, ~8–10 min | not stated |
 | EatingWell | Persian | C | high, 3–5 min total | not stated |
+| Asfa, Kfoods | Pakistani | A | charcoal or gas flame, 10–20 min | not stated |
+| Kukla, Food52 | Romanian | D | medium-high, ~3 min/side | not stated |
 
-**Groups: B, C.** That is the first leaf in this cut with a Group C record, and it takes the cut's own claim about
-Turkish liver off the shelf and onto a fetched page. Group A is still missing: the South Asian grilled liver the
-parent profile names was searched and not found on a page that prints a method and a time, so it is named here as
-open rather than filled.
+**Groups: A, B, C, D.** Eight records now cover all four culinary groups: the European and American probe pages,
+three Group C skewer traditions, the first Group A record (Asfa's Pakistani beef kaleji) and the first Group D
+record (Kukla's Romanian mujdei-grilled liver). The South Asian grilled liver the earlier profile named is now
+present in a fetched Pakistani record; it prints a "slightly spongy" cue, not a temperature.
 
 **The disagreement is 13 °C and it splits by continent.** The German and Dutch pages pull beef and calf liver at
 58–60 °C and call 70 °C "durch" (done) — a point they treat as overcooked. The American page pulls at 160 °F
@@ -233,9 +294,16 @@ temperature. The Turkish and South African pages state no figure at all and judg
 same target the Europeans print: browned outside, pink inside. So the sources agree about the dish and disagree
 about the number, and the number follows the food-safety rule of the country that prints it, not the liver.
 
-**What this leaf settles for the cut**: the parent file's pan-fry leaf says no source in it prints a probe figure.
-Here, two do. Grilled liver is therefore the one place in the beef-liver tree where a temperature row has a real
-page behind it.
+**What this leaf settles for the cut**: the pan-fry leaf previously had no source-stated probe figure; the
+2026-12-17 pass added one there (Mein Kochbuch, 70 °C). Here, two pages print probe figures (Grillfürst and
+Peter's Farm) and the American page prints 160 °F. Grilled liver is therefore one of two leaves in the beef-liver
+tree with source-stated temperature rows.
+
+## Collection status and search log
+
+- Records: 8; numeric sources: 3 (Grillfürst, Peter's Farm, Girls Can Grill); non-numeric: 5; culinary groups: A, B, C, D.
+- Searched 2026-12-17 in English, Urdu/Pakistani, Romanian, Polish and Russian sources for grilled beef liver. Found Asfa's Pakistani beef kaleji (Group A) and Kukla's Romanian grilled liver with mujdei (Group D); Group D assignment follows the project's Eastern Europe definition.
+- Uncertainty: kfoods and Food52 are named publications with named contributors (Asfa, Kukla), but neither gives an internal temperature; the leaf still has no Group A or D numeric source.
 
 ## Tree position
 
