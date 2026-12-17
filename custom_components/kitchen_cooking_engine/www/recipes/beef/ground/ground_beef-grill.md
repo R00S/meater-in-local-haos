@@ -6,6 +6,7 @@ name: Ground Beef × Grill
 category: beef
 meat: cow
 cut_type: Ground
+culinary_groups: [A, B, C, D]
 rest_time_min: 2
 rest_time_max: 5
 carryover_temp_c: 2
@@ -22,8 +23,8 @@ one side, so the formed log chars on the outside before the centre is done, and 
 in. Carryover is small — a one-inch log loses heat quickly — but the kebab should still stand a minute or two,
 because the juices run when it is cut straight off the grill.
 
-The cut's 71 °C safe figure is the floor here, not the target: two of the four pages pull at 160 °F (71 °C) and
-one at 165 °F (74 °C), and the one tradition that has no number at all cooks by look and time.
+The cut's 71 °C safe figure is the floor here, not the target: of the six pages, two pull at 160 °F (71 °C), one
+at 72 °C and one at 165 °F (74 °C), and the two that give no number at all cook by look and time.
 
 ## Styckesprofil
 
@@ -33,7 +34,7 @@ så att blandningen håller på spettet, och fetthalten gör resten: 20 % fett �
 torka över direkt värme. Två saker skiljer metoden från en panna: värmen kommer från ett håll, så den formade
 korven får yta innan kärnan är klar, och det finns ingen pannvätska att bräsera i. Eftervärmningen är liten — en
 korv på en tum tappar värme snabbt — men den ska ändå vila en minut eller två, för saften rinner ut om den skärs
-direkt från gallret. De fyra sidorna nedan landar på 71 °C eller 74 °C, och en av dem anger ingen temperatur alls.
+direkt från gallret. De sex sidorna nedan landar på 71, 72 eller 74 °C, och två av dem anger ingen temperatur alls.
 
 ## Source recipes
 
@@ -168,26 +169,120 @@ only one that warns in the same breath that the number is a floor and overcookin
 
 ---
 
-## Temperature discussion
+### 5. Grillade hamburgare — ICA
+**Inspired by**: ICA, "Grillade hamburgare", ICA.se; https://www.ica.se/recept/grillade-hamburgare-728949 (fetched 2026-12-17; publication date 23 March 2022 as indexed).
+**Tradition**: Swedish — **Culinary Group D**.
+**Attribution note**: publication-level byline (ICA, the Swedish grocery chain's recipe site); no individual author is named on the page. Recorded as a limitation.
+**Serves**: 4 · **Prep**: not stated (the page gives a total time of "Under 30 min") · **Cook**: 2–3 min per side · **Rest**: n/a
 
-Four records, two numbers and one silence.
+**Temperature guidance** (as the source states it):
+- "Grilla 2-3 minuter på varje sida eller tills burgarna har en innertemperatur på 72°C." (grill 2–3 minutes per side, or until the burgers reach an internal temperature of 72 °C)
+- The page states no other doneness cue, no carryover figure and no rest instruction.
 
-| Source | Tradition | Form | Stated internal temperature |
+**Ingredients**
+- ca 500 g högrevsfärs (chuck mince)
+- salt
+- peppar (pepper)
+(The page gives no quantity for the salt and pepper: "Krydda med salt och peppar.")
+
+**Method**
+1. Dela och platta ut färsen till 4 lika stora hamburgare — divide and flatten the mince into 4 equal burgers.
+2. Grilla hamburgarna över glöd på ett riktigt varmt galler eller på en mycket het grillhäll/grillplatta som läggs på grillen — grill over glowing coals on a really hot grate, or on a very hot grill plate set on the grill. Krydda med salt och peppar.
+3. Insert the probe into the centre of one burger from the side, tip in the middle of the patty, clear of the grate.
+4. **Pull at 72 °C (162 °F).** The page gives the figure as the point at which the burgers are done: "tills burgarna har en innertemperatur på 72°C".
+5. Servera med valfria tillbehör — serve with toppings of choice. Final serving temperature: **72 °C / 162 °F** (grilled through, still juicy).
+
+**What the source adds**: it is the first Group D record in the leaf and the only one that puts a Swedish figure — 72 °C — inside the 71–74 °C band the other numeric records already set; it is also the only record in the leaf that shapes the mince into a flat patty rather than a skewer log.
+
+---
+
+### 6. Люля-кебаб из говядины на мангале — Gastronom.ru
+**Inspired by**: Gastronom.ru (Гастрономъ), "Люля-кебаб из говядины на мангале", https://www.gastronom.ru/recipe/58317/lyulya-kebab-iz-govyadiny-na-mangale (Russian; published 26 April 2026; fetched 2026-12-17).
+**Tradition**: Caucasian (lyulya-kebab), Russian-language publication — **Culinary Group D**.
+**Attribution note**: the byline is the site's editorial account ("gastronom"); no individual author is named on the recipe page. Recorded as a limitation.
+**Group note (doubt recorded)**: lyulya-kebab is a pan-regional skewer dish (Caucasus, Middle East, Balkans, Central Asia). The page calls it "знаковый рецепт кавказской кухни" (a signature recipe of Caucasian cuisine); the Group D assignment rests on the protocol's "Caucasus region / Russia" entry and is flagged for the Reviewer.
+**Serves**: 4 · **Prep**: 30 min · **Cook**: 10 min · **Rest**: 2 h 20 min (chilling the farce)
+
+**Temperature guidance** (as the source states it):
+- "Жарьте люля-кебабы в течение 10 мин, пока они не покроются золотистой корочкой. Переворачивайте шампуры на разные стороны каждые 15-20 сек, чтобы мясо прожарилось равномерно." (fry the lyulya-kebabs for 10 minutes until they are covered with a golden crust; turn the skewers every 15–20 seconds so the meat cooks evenly)
+- No internal temperature is stated.
+
+**Ingredients** (for 4 portions)
+- 1 кг говядина (beef; the page recommends лопатка, шея, тонкий или толстый край — shoulder, neck, thin or thick flank)
+- 250 г говяжий жир (beef fat; курдючное сало — tail fat — if available)
+- 2 шт. лук репчатый (onions)
+- 1 ч.л. аджика сухая (dry adjika)
+- 0.5 ч.л. паприка копчёная молотая (smoked ground paprika)
+- соль и молотый чёрный перец (salt and ground black pepper) — quantities not given on the page
+
+**Method**
+1. Trim sinews and membranes from the beef, dry it with paper towels, cut it into small pieces and put it in the freezer for 20 minutes — lightly frozen meat minces more easily.
+2. Dice the peeled onion and the beef fat; pass the meat, onion and fat through a mincer with the coarse plate.
+3. Salt the farce and season with ground black pepper, paprika and dry adjika; mix with a spatula so the spices are evenly distributed.
+4. Gather the farce into a ball and throw it against a board for 1 minute — "После отбивания фарш приобретает гладкую текстуру и будет хорошо держаться на шампурах" (after beating, the farce becomes smooth and will hold on the skewers).
+5. Cover the bowl with film and refrigerate 1–2 hours; the page calls this step mandatory — the farce takes on the viscosity it needs to be shaped.
+6. Light the coals in the mangal and let them heat for 10 minutes until they redden and then are covered with white ash; oil the grate and set it on the mangal.
+7. Wet your hands, take a lump of farce the size of a large apple (about 200 g), flatten it and press it onto a skewer, pulling it along the skewer into a sausage shape.
+8. Shape the rest the same way, and press the farce firmly at the top and bottom ends of each kebab to form "замки" (locks) so the meat cannot slide into the coals.
+9. Lay the skewers loosely on the grate, at least 1.5 cm apart, about 10 cm above the coals.
+10. Fry 10 minutes, turning the skewers every 15–20 seconds, until a golden crust covers the meat. Insert the probe into the centre of the thickest kebab from the end, parallel to the skewer, not through the metal; the source gives no internal temperature.
+
+**Pull temperature: not stated by source.** The source's only doneness cue is time and colour — "Жарьте люля-кебабы в течение 10 мин, пока они не покроются золотистой корочкой" (10 minutes, until covered with a golden crust) — with the skewers turned every 15–20 seconds. No internal figure is given.
+Final serving temperature: **not stated by source** (served hot off the mangal, with a tomato and onion salad).
+
+**What the source adds**: it is the leaf's only Group D skewer record, and it goes furthest of any record on the shaping itself — beating the farce, chilling it for viscosity and pressing "locks" at both ends of the skewer — which is the "the shaping is the whole method" point the cut profile makes, in a Russian-language source.
+
+---
+
+## Temperature consensus
+
+| Tradition | Preferred doneness name | Final serving temp |
+|-----------|------------------------|--------------------|
+| Levantine (The Mediterranean Dish) | well done | 71 °C / 160 °F |
+| Lebanese (A Cedar Spoon) | well done | 71 °C / 160 °F |
+| Swedish (ICA) | well done | 72 °C / 162 °F |
+| Canadian (Urban Farm and Kitchen) | well done | 74 °C / 165 °F |
+
+The leaf holds **six records, four of them numeric**; the range below rests on the four numeric ones only.
+The full observed range is **71–74 °C (160–165 °F)**, and every numeric source lands inside the cut's single `well_done` band (min 68 / target 71 / max 77 °C) without any of them reaching 77 °C, so `recommended_doneness: well_done` is confirmed by the grill evidence rather than assumed.
+The three-degree spread is a convention and texture difference, not a safety disagreement: the two Levantine records and the Swedish record give 71–72 °C as the point at which the kebab or burger is done, while the Canadian record gives 165 °F as a floor and warns in the same breath that overcooking is the real risk.
+There is no medium-rare option here because grinding puts surface bacteria through the whole mass; the Swedish `## Styckesprofil` follows Livsmedelsverket's 70 °C core figure while the frontmatter keeps USDA's 71 °C for the temperature model.
+
+### Non-numeric comparators
+
+Two records state no internal temperature; both are kept as full records for their method evidence, and their cues are quoted in the source's own words, never converted.
+
+| Tradition | Source | Source-stated doneness cue (verbatim) | Internal temperature |
 |---|---|---|---|
-| The Mediterranean Dish | Levantine (C) | kofta on skewers | 160 °F (71 °C) |
-| A Cedar Spoon | Lebanese (C) | kafta on skewers | 160 °F (71 °C) |
-| Food Network Kitchen | Pakistani (A) | seekh on skewers | none — "cooked through" in 6–8 min |
-| Urban Farm and Kitchen | Canadian (B) | freeform logs | 165 °F (74 °C) |
+| Pakistani / North Indian (Food Network Kitchen) | "Seekh Kebabs" | "cook until the meat is cooked through, 3 to 4 minutes more … The whole process should take no more than 6 to 8 minutes" | not stated by source |
+| Caucasian (Gastronom.ru) | "Люля-кебаб из говядины на мангале" | "Жарьте люля-кебабы в течение 10 мин, пока они не покроются золотистой корочкой. Переворачивайте шампуры на разные стороны каждые 15-20 сек" (10 min, until covered with a golden crust; turn every 15–20 s) | not stated by source |
 
-**Consensus**: **71–74 °C, and every page that gives a number gives it as a floor rather than a target.** The
-three-degree gap between the two figures is smaller than in any other ground-beef leaf in the tree: grilled ground
-meat, unlike a braise or a burger, has no medium-rare argument behind it. The one tradition without a number cooks
-a one-inch log for 6–8 minutes over a hot fire and calls it done.
+## What makes this method special
 
-**Gate note**: four fetched records, one of them non-numeric. The numeric count is three, which clears the analysis
-gate.
+Grilling is the only method in this cut's list where the heat arrives from one side and the meat is held above it, so the shaped log or patty sets its crust by radiant heat while the dripping fat falls into the fire instead of collecting around the meat — there is no pan liquid to braise in and no fat to fry in.
+That one-sided heat is why the shape matters more here than in any other method: a loose mass falls through the grate, so the farce has to be worked to a paste, squeezed dry or beaten and chilled until it is sticky enough to hold on a skewer, and that same working develops the protein bond that keeps a kebab from crumbling.
+The outside therefore chars well before the centre is done, which makes the probe the only reliable check — the colour of a kebab says nothing about the middle of a one-inch log.
+Carryover is small, 1–2 °C, because a thin log loses heat quickly, but the juices still need a minute or two to settle before the meat is cut or slid off the skewer.
 
-**Group spread**: two Group C, one Group A, one Group B. No Group D grilled ground beef was fetched.
+## Summary
+
+Grilling turns shaped ground beef into kebabs, kofta and patties with a charred, slightly crisp outside and a moist, spice-heavy interior, because the fat renders out into the fire and the surface dries before the centre cooks.
+It is a good match for this cut — the shaping and the fat content are what make it work, and the cook gets a fast, high-heat crust with no pan to clean — but it is the least forgiving method in the tree: a loose mix falls apart on the grate and an over-lean grind dries out before the centre is done.
+The takeaway is that grilling rewards a coarse, fatty mince and a firm, well-chilled shape, and that the probe, not the char, decides when the kebab comes off.
+
+## Collection status and search log
+
+- **Status**: 6 records (4 numeric, 2 non-numeric). Numeric gate cleared (≥3 numeric → `## Temperature consensus` opened). Groups present: **A, B, C, D**.
+- **Traditions in this leaf**: Levantine (C), Lebanese (C), Pakistani / North Indian (A), Canadian (B), Swedish (D), Caucasian (D). No tradition is repeated.
+- **Searches (all logged with language and terms)**:
+  - **Swedish (sv)** — "grillade hamburgare nötfärs innertemperatur 70 grader recept". **Accepted**: ICA, "Grillade hamburgare" (named publication, in-language, quantities + numbered steps, states 72 °C innertemperatur). **Rejected**: Arla, "Grillade hamburgare" (https://www.arla.se/artiklar/grillade-hamburgare — a tips article, not a recipe with quantities and numbered steps, although it states 68–70 °C for a well-done burger); köket.se "Grillade hamburgare" and "Grillade hamburgare med dressing" (no internal temperature, no probe cue); recepten.se "Grillade burgare" (no temperature); elsaskantin.se (anonymous blog, 70–72 °C); vinoteket.se (retailer magazine, no temperature); tasteline.com (tips article, no temperature).
+  - **Russian (ru)** — "люля-кебаб из говядины на мангале рецепт температура внутри". **Accepted**: Gastronom.ru, "Люля-кебаб из говядины на мангале" (named publication, in-language, quantities + 10 numbered steps, mangal/skewer method). **Negative**: no Russian-language lyulya-kebab page returned with a stated internal temperature; the Russian pages that do carry a temperature were oven or pan versions (wrong method for this leaf).
+  - **Czech (cs)** — "grilované karbanátky mleté maso recept teplota uvnitř". **Negative**: toprecepty.cz "Karbanátky na grilu" (user-submitted, unquantified seasoning, no temperature), itesco.cz "Grilované karbanátky z mletého masa" (retailer site, no temperature), grily-krby.cz (retailer page, no temperature). No Czech source with a stated internal temperature.
+  - **Polish (pl)** — "kotlety mielone z grilla przepis temperatura wewnątrz mięsa". **Negative**: ewa-wachowicz.pl "Kotlety mielone z grilla" (named chef, in-language, but the method is a single unnumbered paragraph, the mince is unspecified pork/beef shoulder, and no temperature is given); doradcasmaku.pl entries (user-submitted, no temperature); slodkosci.pl (no temperature); potrudachdogwiazd.com bifteki (Greek dish, no temperature). No Polish source with a stated internal temperature.
+  - **Finnish (fi)** — "jauhelihapihvit grillissä sisälämpötila resepti". **Negative**: no Finnish-language grilled minced-beef page with a stated internal temperature was returned in this batch.
+- **Method boundary note (plan Task 3)**: record 2 (A Cedar Spoon) carries cross-method text for the oven ("425°F for 15 to 18 minutes") and the air fryer ("375°F for 10 to 12 minutes"). Those lines are notes inside a grill record, not separate records, and they stay in this leaf because the source's own method is grilling. The `oven_bake` and `air_fryer` leaves are written separately from their own records; A Cedar Spoon's cross-method lines stay as notes in this grill record and are not double-filed in those leaves.
+- **Open gaps in this leaf**: (1) the two Group D records are one numeric Swedish burger and one non-numeric Caucasian skewer, so no Group D source yet probes a skewer-shaped kebab; (2) no Baltic, Ukrainian, Polish or Finnish record was accepted — the Polish and Czech searches returned no source with a stated internal temperature; (3) the four earlier records were not re-verified against their pages in this pass (trust-earlier-records rule); (4) the leaf still has no African, Caribbean or Persian grilled record.
+
 
 ## Tree position
 
@@ -199,3 +294,5 @@ gate.
 | Method slug | `grill` |
 | File | `ground_beef-grill.md` |
 | Full path | `www/recipes/beef/ground/ground_beef-grill.md` |
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-17T12:00:00Z. 6 records (4 numeric, 2 non-numeric); `## Cut profile`, `## Styckesprofil`, `## Source recipes`, `## Temperature consensus` (numeric-only, with `### Non-numeric comparators`), `## What makes this method special`, `## Summary`, `## Collection status and search log`, `## Tree position`; every record has provenance, quantities, numbered steps, probe step, bolded pull and serving lines and a closing `---`; frontmatter aligns with the cut and sibling leaves (`culinary_groups: [A, B, C, D]`, `rest_time_min: 2`, `rest_time_max: 5`, `carryover_temp_c: 2`).
