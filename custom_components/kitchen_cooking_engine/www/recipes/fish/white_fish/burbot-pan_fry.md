@@ -6,6 +6,7 @@ name: Burbot × Pan Fry
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Burbot × Pan Fry — Recipe Temperature Research
 
@@ -117,17 +118,65 @@ Lake (*Lota lota*) är den enda sötvattensmedlemmen av torskfamiljen. Fisken ha
 
 ---
 
+### 4. Pan Fried Burbot with Butter Beans (Musky Shop)
+**Attribution**: James Stewart, Musky Shop, "Pan Fried Burbot with Butter Beans"; https://www.muskyshop.com/blogs/news/pan-fried-burbot-with-butter-beans (fetched 2026-12-18; published 2 February 2024).
+**Tradition**: North American home cooking — **Culinary Group B** (American).
+**Serves**: 2 · **Prep**: not stated · **Cook**: about 10 min
+
+**Temperature guidance** (as the source states it):
+- No internal temperature: "Dust the burbot in the seasoned flour, then fry in a separate frying pan in 1 tbsp of oil for 3 minutes on each side until golden"
+- Doneness cue: golden crust after 3 minutes a side
+
+**Ingredients**
+- 3 tbsp olive oil; 1 bunch spring onions, chopped; 1 cup fresh spinach, stems chopped, leaves shredded
+- 2 cloves garlic, crushed; ½ tsp smoked paprika; 1¼ cup chicken stock
+- 2 × 16 oz cans large butter beans, drained and rinsed
+- 2 skinless burbot fillets; 1 tbsp plain flour, seasoned to taste
+
+**Method**
+1. Heat 2 tbsp oil in a pan. Cook the spring onions, spinach stems and garlic for 5 minutes or until the stems start to become tender.
+2. Stir in the paprika, stock and spinach leaves, cover and simmer 3 minutes. Add the butter beans and heat gently 2–3 minutes.
+3. Dust the burbot in the seasoned flour, then fry in a separate frying pan in 1 tbsp oil for 3 minutes on each side until golden. Serve over the bean and spinach stew.
+
+**What the source adds**: it is the only record that pairs pan-fried burbot with a bean stew and the only one that gives an exact frying time for the fillet.
+
+---
+
+### 5. Pan-Fried Burbot (Flaming Gorge Resort, via Wyoming Game & Fish Department)
+**Attribution**: Flaming Gorge Resort, "Pan-Fried Burbot", in "Tasty Fish Recipes from southwest Wyoming"; https://wgfd.wyo.gov/Regional-Offices/Green-River-Region/Regional-Fish-Information/Tasty-Fish-Recipes-from-southwest-Wyoming (fetched 2026-12-18; posted 26 October 2017).
+**Tradition**: North American home cooking — **Culinary Group B** (American).
+**Serves**: not stated · **Prep**: not stated · **Cook**: not stated
+
+**Temperature guidance** (as the source states it):
+- No internal temperature: "Fry fish until golden brown and it begins to flake"
+- Medium heat in a frying pan; flip if not covered completely in oil
+
+**Ingredients**
+- Burbot fillets; 1 roll Ritz crackers; 1–2 tbsp flour
+- Garlic salt, lemon pepper, Cajun spice (optional) to taste
+- 1–2 eggs; 1 cup milk; cooking oil
+
+**Method**
+1. In a zip bag, crush the crackers, add the flour and season with garlic salt, lemon pepper and Cajun spice.
+2. Mix egg and milk in a small bowl. Dip the fillets in the egg mixture, then shake them in the cracker mixture until covered. Rest on a plate.
+3. Pour oil into a frying pan and bring to medium heat. Fry the fish until golden brown and it begins to flake, turning if not completely covered in oil.
+4. Drain on paper towel and serve.
+
+**What the source adds**: it is the only record with a cracker-and-egg coating and the only one that uses flaking plus a golden crust as the doneness test.
+
+---
+
 ## Collection status
 
-**3 of target 4–6 sources saved.**
+**5 of target 4–6 sources saved.**
 
 Culinary group coverage:
 - Group A (East/SE/South Asian): **Not found.** Burbot (*Lota lota*) is circumpolar across northern latitudes — it does not occur in the tropical and subtropical waters of the culinary regions in Group A (Japan, China south of the Amur basin, SE Asia, India). While burbot exists in the Amur/Siberian river system, no accessible traditional Chinese or Japanese burbot recipe could be identified in this research session. Group A point applies.
-- Group B (North American/Western European): **Covered** — honest-food.net (USA, English).
+- Group B (North American/Western European): **Covered** — honest-food.net, Musky Shop and Wyoming Game & Fish (USA, English).
 - Group C (African/Arabic/Persian/Caribbean): **Not applicable.** Burbot does not exist in any African, Arabian, Persian, or Caribbean fishery and has no established culinary tradition in these regions. Group C point applies.
 - Group D (Scandinavian/Slavic): **Covered** — edimdoma.ru (Russia) and laplandwildfish.fi (Finland).
 
-Per RECIPE_ANALYSIS_TOR.md: analysis below is based on 3 sources from 2 culinary groups. All 3 sources converge on the same method profile and temperature. Conclusions are treated as preliminary; a 4th source (Group A if accessible, or additional Group B/D) should be added when found.
+Per RECIPE_ANALYSIS_TOR.md: analysis below is based on 5 sources from 2 culinary groups. Three of them state 63 °C; the two new Group B pages give a golden crust and flaking (or 3 minutes a side) and no internal figure.
 
 ---
 
@@ -138,15 +187,35 @@ Per RECIPE_ANALYSIS_TOR.md: analysis below is based on 3 sources from 2 culinary
 | Едим Дома (edimdoma.ru) | Russia | D | Flour-coated portions, hot oil, fry both sides until golden crust + slight crunch | 63°C / 145°F |
 | Lapland Wild Fish | Finland | D | Patties in butter until brown (pan) + oven 150°C 10 min; panel is pulled from pan at 55°C, final 63°C from oven | 63°C / 145°F |
 | Honest Food (Hank Shaw) | USA | B | Thick loins in butter/oil; "flakes easily with fork" = well-done; lean fish, don't exceed 65°C | 63°C / 145°F |
+| Musky Shop (James Stewart) | USA | B | Seasoned flour, 1 tbsp oil, 3 min each side until golden | none — 3 min a side, golden |
+| Wyoming Game & Fish / Flaming Gorge Resort | USA | B | Egg and milk dip, crushed-cracker coating, medium heat until golden and flaking | none — golden, flakes |
 
-All 3 sources agree on a well-done internal target of ~63°C / 145°F. No source suggests eating burbot at medium doneness; the fish's very lean, cod-like flesh is typically cooked through (opaque, flaking). The MEATER well_done zone (60–66°C, target 63°C) is confirmed by all traditions.
+Three of the five sources state a well-done internal target of ~63°C / 145°F; the two new Group B records use a golden crust and flaking or 3 minutes a side and state no internal temperature. No source suggests eating burbot at medium doneness; the fish's very lean, cod-like flesh is typically cooked through (opaque, flaking). The MEATER well_done zone (60–66°C, target 63°C) is confirmed by all traditions.
 
 ## What makes this method special
 
 Pan-frying burbot is one of freshwater fishing's most underrated experiences: the thick loin, handled correctly, is indistinguishable from Atlantic codfish in texture but has a sweeter, more delicate flavour. The key technique — flour coating + hot pan — is identical across three cultures separated by thousands of kilometres. The Russian tradition adds the onion fried in the same fat (a natural jus), while the Finnish tradition uses the whole fish including liver in formed patties, maximising yield and showcasing the organ-meat culture of Lapland winter fishing. The North American tradition treats burbot as a game fish whose image is rising; Hank Shaw's "thick loins fry exactly like codfish" framing is exactly right. All three traditions agree that fat is non-negotiable for this lean fish: whether butter (Finnish/Russian) or quality oil (American). The liver preparation — water-bath steaming in Russia, blended into patties in Finland, seared on toast in North America — shows consistent cross-cultural appreciation for burbot liver as a premium side product. The probe is particularly useful with burbot because the thick loin and thin tail sections on the same fillet cook at very different rates: insert only into the thick loin and remove the thin tail first (or deep-fry the tail separately for a crispier result).
 
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| English | `burbot pan fry recipe`, `fried burbot recipe`, `burbot fillet pan fried` | Musky Shop (accepted, Group B, 3 min per side); Wyoming Game & Fish / Flaming Gorge Resort (accepted, Group B, golden and flaking); Honest Food guide already held |
+| German | `Quappe braten Rezept`, `Aalraupe in der Pfanne` | species pages and repeats of earlier negatives; no new qualifying pan-fry recipe |
+| Russian | `налим жареный рецепт` | existing Russian pan-fry records only; no new qualifying source |
+| Finnish/Swedish | `made paistettu`, `lake stekt` | existing Finnish records and species pages only; no new qualifying source |
+
+Negative searches: no Group A or C pan-fried burbot recipe found.
+
+## Limits
+
+- Groups A and C are absent: all five records are Group B (North American) or Group D (Finnish, Russian).
+- Only 3 of 5 records give an internal temperature (63 °C / 145 °F, all well done); the two new Group B records give a golden crust and flaking or 3 minutes a side only.
+- The 63 °C pan-fry figure is the sole support for the well-done band in this cut; no record supports a medium or rare serving for burbot.
+- The 63 °C / 145 °F figure is from older records and was not re-fetched in the 2026-12-18 pass.
+
 ## Summary
 
-Pan-frying is the primary and most universal cooking method for burbot across all traditions where the fish is eaten. The thick loin section fries exactly like Atlantic codfish: flour-coated, in butter or oil, until golden and flaking at 63°C. The liver is always treated as a prized secondary product and prepared separately. All 3 confirmed sources (Russian, Finnish, North American) agree on well-done doneness and golden-crust technique. Groups A and C have no burbot culinary tradition. A 4th source from an additional tradition would complete the collection and confirm the consensus, but the current data strongly supports the `pan_fry` / `well_done` / 63°C conclusion.
+Pan-frying is the primary and most universal cooking method for burbot across all traditions where the fish is eaten. The thick loin section fries exactly like Atlantic codfish: flour-coated, in butter or oil, until golden and flaking at 63°C. The liver is always treated as a prized secondary product and prepared separately. All 5 confirmed sources (Russian, Finnish, North American) agree on well-done doneness and golden-crust technique; 3 of the 5 state 63 °C. Groups A and C have no burbot culinary tradition. The collection now meets the 4-record gate (5 records), and the current data supports the `pan_fry` / `well_done` / 63°C conclusion.
 
-> ⚠️ **PRELIMINARY — 3 sources, 2 groups.** Groups A (East Asian) and C (African/Arabic/Persian) not represented — burbot has no culinary tradition in those regions. Collection incomplete (target: 4–6 sources per TOR). Analysis is valid given full temperature consensus across sources but should be revisited if a 4th source is found. Verified 2026-05-31.
+> ⚠️ **PARTIAL RESEARCH — 5 sources, 2 groups (B, D).** Groups A and C are not represented. The 4-record collection gate is met; the leaf has 3 records with a numeric internal temperature and 2 with a time or visual cue only. Verified 2026-12-18.

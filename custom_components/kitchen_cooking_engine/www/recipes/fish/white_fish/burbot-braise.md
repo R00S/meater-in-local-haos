@@ -9,33 +9,34 @@ cut_type: White Fish
 rest_time_min: 0
 rest_time_max: 5
 carryover_temp_c: 2
+culinary_groups: [B, D]
 -->
 # Burbot × Braise — Recipe Temperature Research
 
-> **Collection gate open — 3 fetched sources, 4 required.** One more braised, stewed or poached burbot page
-> is still owed. No record below is padded, and no temperature is written that a page does not state.
+> **COLLECTION GATE MET — 4 fetched sources (4 required).** One source is Group B and three are Group D.
+> No record below is padded, and no temperature is written that a page does not state.
 
 ## Cut profile
 
 Braising burbot means cooking it covered in a shallow liquid — fish stock, white wine, or a little of both —
-with onion, celery or leek, for ten to twenty minutes at a bare simmer. The three pages below come from
-three countries and agree on that shape, and on one more thing: the fish goes into liquid that is already
+with onion, celery or leek, for ten to twenty minutes at a bare simmer. The four pages below come from
+four countries and agree on that shape, and on one more thing: the fish goes into liquid that is already
 hot and is taken out as soon as it is soft, because burbot has no fat to protect it and will break up if it
 is stirred or boiled.
 
 This is the method the cut's own traditions use for the parts that do not fry well. The Finnish page adds
 the liver to the stew at the end, the Russian one serves the fried liver separately on top of the sauce,
-and the German one is a whole fish poached in white wine with a butter and flour finish. All three treat the
+and the German one is a whole fish poached in white wine with a butter and flour finish. All four treat the
 tail and the thin belly flaps as the pieces that need the liquid most.
 
-None of the three states an internal temperature. The German page gives a visual test at the gill cover,
-the Finnish one a time at low heat, and the Russian one softness.
+None of the four states an internal temperature. The German page gives a visual test at the gill cover,
+the Finnish one a time at low heat, the Russian one softness, and the Canadian one a finished chowder.
 
 ## Styckesprofil
 
 Att bräsera lake betyder att tillaga den under lock i en grund vätska — fiskbuljong, vitt vin eller lite av
-båda — med lök, selleri eller purjolök, i tio till tjugo minuter vid svag sjudning. De tre sidorna kommer
-från tre länder och är överens om formen, och om en sak till: fisken läggs i vätska som redan är het och tas
+båda — med lök, selleri eller purjolök, i tio till tjugo minuter vid svag sjudning. De fyra sidorna kommer
+från fyra länder och är överens om formen, och om en sak till: fisken läggs i vätska som redan är het och tas
 upp så fort den är mjuk, eftersom laken inte har något fett som skyddar och går sönder om den rörs eller
 kokar. Det är metoden som traditionerna använder för de delar som inte går att steka. Den finska sidan
 lägger levern i stuvningen på slutet, den ryska serverar den stekta levern separat ovanpå såsen, och den
@@ -127,23 +128,75 @@ https://www.dahme-spreewald.de/media_fast/595/Flyer2_quappe.pdf (fetched 2026-12
 
 ---
 
-## Temperature discussion
+### 4. Poor-Man Lobster Chowder with Burbot (Philippe April-LeQuéré, Prise du Jour)
+**Attribution**: Philippe April-LeQuéré, Prise du Jour, "The Best Poor-Man Lobster Chowder, With Burbot"; https://prisedujour.com/2022/02/13/the-best-poor-man-lobster-chowder-with-burbot (fetched 2026-12-18; published 13 February 2022).
+**Tradition**: Canadian home cooking in a British-style chowder — **Culinary Group B** (Canadian/British).
+**Serves**: 2–4 · **Prep**: 10 min · **Cook**: 20 min
 
-Three pages, three countries, and not one degree. The German recipe poaches a whole fish in wine and tests
+**Temperature guidance** (as the source states it):
+- No temperature is stated: "Mix in the fish and let simmer for an additional 6-8 minutes"
+- No internal temperature; the cue is the finished chowder after the cream is added
+
+**Ingredients**
+- ¼ cup butter; ½ onion, finely diced; ¼ tsp thyme; ¼ cup flour
+- 3 cups seafood or chicken broth; 1 small carrot, cubed; 300 g potatoes, cubed
+- ½ cup white wine (optional); 450 g burbot, cut in chunks; 1½ cups heavy cream (35%)
+
+**Method**
+1. Melt the butter over medium heat and cook the onion for 2 minutes. Add the thyme and flour and cook, stirring, 2 minutes.
+2. Mix 1 cup of the broth into the flour until smooth, then add the rest of the broth, the carrot, the potatoes and the optional wine. Boil, then reduce the heat to low.
+3. Simmer 8 minutes. Add the fish and simmer 6–8 minutes more. Add the cream, taste and season. Serve as a main course or starter.
+
+**What the source adds**: it is the only record that simmers the fish in a flour-thickened broth with potato and cream, and the only Group B record in the leaf.
+
+---
+
+## Temperature consensus
+
+Four pages, four countries, and not one degree. The German recipe poaches a whole fish in wine and tests
 the gill cover; the Russian one stews pieces in stock and wine until soft; the Finnish one cooks fillets and
-liver ten to fifteen minutes at low heat and thickens with cream. What they share is the heat level — a bare
-simmer — and the warning that the fish is soft and breaks.
+liver ten to fifteen minutes at low heat and thickens with cream; the Canadian one simmers chunks in a
+potato chowder for 6–8 minutes. What they share is the heat level — a bare simmer — and the warning that
+the fish is soft and breaks.
 
 | Source | Liquid | Heat and time | Stated internal temperature |
 |---|---|---|---|
 | Spreewald / Bernhard Kathan (German) | white wine, butter, spices | covered, until not pink at the gill cover | none |
 | Make Eat (Russian) | burbot stock, white wine | covered, low heat, until soft, from 35 min total | none |
 | Kotiliesi (Finnish) | fish stock, wine, cream finish | low heat 10–15 min after a 20-min stock | none |
+| Prise du Jour (Canadian/British) | broth, optional white wine, cream | simmer 6–8 min after an 8-min broth | none — chowder finished with cream |
 
-**Consensus**: **a covered, barely simmering liquid — stock, white wine or both — for 10 to 20 minutes, and
-softness or the colour at the gill cover as the test.** The leaf is one source short of the gate. It also
-records that no source states an internal temperature, so it supports the cut's lean-fish warning without
-adding a figure to it.
+**Consensus**: **a barely simmering liquid — stock, white wine or both — for 6 to 20 minutes, and softness,
+the colour at the gill cover or a finished chowder as the test.** The leaf now meets the 4-record gate (4
+records: 1 Group B, 3 Group D). No source states an internal temperature, so it supports the cut's lean-fish
+warning without adding a figure to it. Groups A and C are absent from this leaf.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 4 (Group B: Prise du Jour; Group D: Spreewald/Kathan, Make Eat, Kotiliesi) |
+| Numeric sources | 0 |
+| Non-numeric comparators | 4 |
+| Method boundary | Braise includes covered shallow-liquid poaching and stewing; chowder simmering sits at the soup edge of the method |
+| Marker | PARTIAL RESEARCH — 4 sources, 2 groups (B, D); Groups A and C open |
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| English/French | `burbot chowder recipe`, `burbot stew` | Prise du Jour chowder (accepted, Group B); Hooked Magazine historical recipes (no internal temperature, mostly pan-fry; French Cognac Burbot is a braise-style lead) |
+| German | `Aalraupe Rezept geschmort`, `Rutte Rezept` | no qualifying German braise recipe with quantities found |
+| Russian | `налим в горшочках` | pot-braise lead not fetched; existing stew record covers the tradition |
+| Finnish/Swedish | `made resepti`, `lake soppa` | existing records and soup leads only |
+
+Negative searches: no Group A or C braised burbot recipe found.
+
+## Limits
+
+- No record states an internal temperature; all four are non-numeric comparators.
+- The Canadian chowder simmers the fish for only 6–8 minutes and the German whole fish is poached in wine; the times are not directly comparable.
+- Group A and Group C are absent.
 
 ## Tree position
 

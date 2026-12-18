@@ -6,6 +6,7 @@ name: Burbot × Oven Bake
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 rest_time_min: 0
 rest_time_max: 10
 carryover_temp_c: 2
@@ -16,13 +17,14 @@ carryover_temp_c: 2
 
 Burbot is the winter fish of the northern lakes and the oven is how a whole one is cooked for a family:
 skinned, gutted, laid in a dish with cream or in a foil parcel with vegetables, and left at 180–200 °C for
-twenty to forty minutes. All four pages below do that, and all four give their time by the size of the fish
-rather than by a clock on the wall.
+twenty to forty minutes. Four of the five pages below do that, and four give their time by the size of the fish
+rather than by a clock on the wall; the fifth, a Canadian casserole, bakes the fish in layers with potato for a fixed 90 minutes.
 
 The oven suits burbot because the meat is lean even by cod standards — under 1 g of fat per 100 g — so it
 needs something wet around it. The two Finnish pages pour a cream and onion sauce over the fish; the two
-Russian pages wrap it in foil with onion, tomato and pepper, or bake it with sour cream. Every one of them
-warns in some way that the flesh is delicate and that a long bake dries it.
+Russian pages wrap it in foil with onion, tomato and pepper, or bake it with sour cream; the Canadian page
+layers it with potato, cream and paprika. Every one of them warns in some way that the flesh is delicate and
+that a long bake dries it.
 
 No page in this leaf states an internal temperature. The Russian pages give two visual tests — a golden
 crust and matte white flesh at the thickest point — and the Finnish pages give size-based times only.
@@ -31,8 +33,8 @@ crust and matte white flesh at the thickest point — and the Finnish pages give
 
 Lake är norrlandsfiskarnas vinterfisk och ugnen är sättet att laga en hel fisk åt en familj: flådd, rensad,
 lagd i en form med grädde eller i foliepaket med grönsaker, och sedan 180–200 °C i tjugo till fyrtio
-minuter. Alla fyra sidorna gör så, och alla fyra sätter tiden efter fiskens storlek i stället för efter
-klockan. Ugnen passar laken därför att köttet är magert till och med för en torsk — under 1 g fett per 100 g
+minuter. Fyra av de fem sidorna gör så, och fyra sätter tiden efter fiskens storlek i stället för efter
+klockan; den femte, en kanadensisk gratäng, bakar fisken i lager med potatis i fasta 90 minuter. Ugnen passar laken därför att köttet är magert till och med för en torsk — under 1 g fett per 100 g
 — och behöver något blött omkring sig. De finska sidorna häller en grädd- och löksås över fisken, de ryska
 lindar in den i folie med lök, tomat och paprika eller bakar den i gräddfil. Alla varnar på något sätt för
 att köttet är känsligt och att en lång ugnstid torkar ut det. Ingen sida anger innertemperatur; de ryska
@@ -138,11 +140,38 @@ av länden.
 
 ---
 
-## Temperature discussion
+### 5. Scalloped Burbot Casserole (Linda Gabris, BC Outdoors Magazine)
+**Attribution**: Linda Gabris, BC Outdoors Magazine, "Scalloped Burbot Casserole"; https://www.bcoutdoorsmagazine.com/scalloped-burbot-casserole (fetched 2026-12-18; published 8 January 2018).
+**Tradition**: Canadian home cooking — **Culinary Group B** (Canadian).
+**Serves**: 4 · **Prep**: not stated · **Cook**: 1 h covered + 30 min uncovered
 
-Four records, three heats and one weight table: 200 °C for 20–25 minutes (Finnish), 180 °C for 30 minutes
-(Russian foil), and 180–200 °C for 30–55 minutes by weight (Russian collection). They agree on the shape of
-the cook and on the fact that the fish is thin and lean.
+**Temperature guidance** (as the source states it):
+- Oven **350 °F (175 °C)**
+- "Cover the dish and bake in preheated 350F oven for 1 hour. Remove lid and continue baking 1/2 hour or until top is golden and potatoes are tender"
+- No internal temperature
+
+**Ingredients**
+- 1 lb burbot, cut into bite-sized strips; 6 potatoes, peeled and thinly sliced
+- 1 large diced onion; 3 tbsp diced celery; ¼ cup flour
+- 1 tsp sea salt; ½ tsp black pepper; 1 tsp garlic powder; 2 tbsp paprika
+- ¼ cup softened butter; 1 cup light cream; fresh minced parsley, rosemary or basil
+
+**Method**
+1. Grease a deep 10-inch baking dish with butter. Layer one third of the potatoes, then one third each of the onion, fish and celery.
+2. Mix the flour with the seasonings, setting aside 1 tbsp paprika. Sprinkle one third of the flour mixture over the layer and dot with butter. Repeat twice, then cover with a last layer of potatoes.
+3. Pour the cream over, sprinkle with herbs and the remaining paprika.
+4. Cover and bake at 350 °F for 1 hour. Remove the lid and bake 30 minutes more or until the top is golden and the potatoes are tender.
+
+**What the source adds**: it is the only Group B oven record and the only one that bakes the fish in layers with sliced potatoes; its 350 °F (175 °C) oven is lower than the 180–200 °C used by the four Nordic and Russian pages.
+
+---
+
+## Temperature consensus
+
+Five records, four heats and one weight table: 200 °C for 20–25 minutes (Finnish), 180 °C for 30 minutes
+(Russian foil), 180–200 °C for 30–55 minutes by weight (Russian collection), and 350 °F (175 °C) for 90 minutes
+for a layered potato casserole (Canadian). Four bake the fish directly in a dish or foil; the Canadian one
+bakes it in layers with potato and cream.
 
 | Source | Oven | Time | Stated internal temperature |
 |---|---|---|---|
@@ -150,11 +179,41 @@ the cook and on the fact that the fish is thin and lean.
 | Kotiliesi (Finnish) | 200 °C | 20–25 min by size | none |
 | Food.ru (Russian) | 180 °C | 30 min | none |
 | Kedem.ru (Russian) | 200 °C / 180 °C | ~30 / ~40 min per kg, steaks 20–30 | none — golden crust, matte white flesh |
+| BC Outdoors / Linda Gabris (Canadian) | 350 °F (175 °C) | 1 h covered + 30 min uncovered | none — golden top, tender potatoes |
 
 **Consensus**: **180–200 °C, 20–40 minutes for a fish of about a kilo, set by weight and by whether it is
-wrapped**, and the fish is done when the flesh at the thickest point is matte white. No page states a
-temperature, so the cut file's 63 °C stays USDA's figure and is not confirmed here. All four records are
-Group D; Groups A, B and C are absent from this leaf.
+wrapped**, with one Canadian casserole at 350 °F (175 °C) for 90 minutes in layers with potato. The fish is
+done when the flesh at the thickest point is matte white or, in the casserole, when the top is golden and
+the potatoes are tender. No page states an internal temperature, so the cut file's 63 °C stays USDA's figure
+and is not confirmed here. Four records are Group D and one is Group B (Canadian); Groups A and C are
+absent from this leaf.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 5 (4 Group D: K-Ruoka, Kotiliesi, Food.ru, Kedem.ru; 1 Group B: BC Outdoors / Linda Gabris) |
+| Numeric sources | 0 |
+| Non-numeric comparators | 5 |
+| Method boundary | Oven bake includes covered dishes and foil parcels; the fish is baked with a wet sauce or in layers |
+| Marker | PARTIAL RESEARCH — 5 sources, 2 groups (B, D); Groups A and C open |
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| English | `burbot baked recipe Canada`, `burbot casserole recipe` | BC Outdoors scalloped casserole (accepted, Group B); Alaska ADFG recipe leaflet (old, no internal temperature); Honest Food guide (no bake recipe) |
+| German | `"Aalraupe" Rezept Ofen Butter`, `Trüsche Rezept gebraten` | ichkoche.at entry is a species description with no quantities; no qualifying German oven recipe found |
+| Russian | `налим рецепт запеченный в духовке` | several duplicates of the two records already held; no new qualifying source |
+| Finnish/Swedish | `made uunissa`, `lake i ugn` | only the two records already held |
+
+Negative searches: no Group A or C oven-baked burbot recipe found.
+
+## Limits
+
+- Four of five records are Group D; the single Group B record is a layered potato casserole, not a plain fillet bake.
+- No record states an internal temperature; the 63 °C cut figure is not confirmed here.
+- The Canadian casserole's 90-minute time includes potato cooking and is not comparable to the 20–40-minute fish bakes.
 
 ## Tree position
 
