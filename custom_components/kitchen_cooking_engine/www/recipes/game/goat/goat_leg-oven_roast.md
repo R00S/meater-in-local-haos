@@ -6,6 +6,7 @@ name: Goat Leg Roast × Oven Roast
 category: game
 meat: goat
 cut_type: Goat
+culinary_groups: [A, B, C, D]
 -->
 # Goat Leg × Oven Roast — Recipe Temperature Research
 
@@ -18,17 +19,19 @@ cut_type: Goat
 | Cut slug | `goat_leg` |
 | Method slug | `oven_roast` |
 | File | `goat_leg-oven_roast.md` |
-| Full path | `docs/recipe_research/game/goat/goat_leg-oven_roast.md` |
+| Full path | `www/recipes/game/goat/goat_leg-oven_roast.md` |
 
 ## Cut profile
 
 Whole roasted goat leg is festive cooking in Germany (Ziegenkeule), Greece (katsiki-style
-roasts), South Asia (raan), the Caribbean and Russia. The cut is lean-ish and collagen-heavy,
-so every fetched source protects it the same way — a long covered or foil-wrapped phase at
-moderate heat (130–200 °C) for 2–3½ hours, then an uncovered finish for colour. Acid or
-dairy marinades (buttermilk, yoghurt, lemon) precede nearly all of them to temper gaminess.
-Two of the four fetched sources publish internal-temperature guidance (≈70 °C for goat, and
-160–165 °F general fork-tender guidance); the others cook to time and bone separation.
+roasts), South Asia (raan), southern Africa, Tunisia and Russia. The cut is lean-ish and
+collagen-heavy, with a bone running through the thickest muscles, so oven roasting suits it
+as a slow, gentle cook that gives the connective tissue time to soften and lets the assertive
+gaminess mellow. Acid or dairy marinades (buttermilk, yoghurt, lemon) precede most of the
+fetched recipes, while the southern African record uses an orange-and-spice paste and the
+Tunisian-style one a harissa coat overnight. Carryover is significant: the bone and the
+thickness of a whole leg hold heat, so a long rest continues the rise after the roast leaves
+the oven.
 
 **Source-integrity note (2026-10-24):** the previous version of this leaf recorded invented
 pull and final-temperature steps ("Verify 80 °C", "Pull at 80–82 °C", "Final temperature:
@@ -184,6 +187,83 @@ Final serving temperature: not stated for the oven method; the page's general gu
 
 ---
 
+### 5. Roast Goat Leg — Freda Muyambo / My Burnt Orange
+**Inspired by**: https://www.myburntorange.com/roast-goat-leg (fetched 2026-12-18; published 2011-12-27). Freda Muyambo, My Burnt Orange; southern African tradition (the author frames the dish as an African Christmas feast and cites friends in Botswana choosing goats for the celebration). Cut: "Leg of goat (about 2 to 3kg)".
+
+**Serves**: not stated · **Prep**: 24–48 h marinade · **Cook**: 4 h at 160 °C · **Rest**: not stated
+
+**Ingredients**
+- Leg of goat (about 2–3 kg)
+- 2 oranges (juice and zest; the author also added the zest of 1 lemon)
+- Dried chilli flakes, as much as you like (or 1 scotch bonnet pepper, or *kpakpo shito*, a small Ghanaian chilli)
+- 1-inch piece fresh ginger
+- 1 tsp smoked paprika
+- 1 tsp ground coriander (the author notes she had run out)
+- 1 tsp cumin
+- 1 tsp sea salt
+- 2–3 cloves garlic
+- A pinch of ground clove
+- 4 tbsp olive oil
+- 1 tsp rosemary sprigs (as the post gives it)
+- 1 tsp fresh thyme
+- 500 ml chicken stock
+- 4 oranges, tangerines or clementines
+
+**Method**
+1. Blitz all the marinade ingredients into a paste.
+2. Place the goat in a bag, coat it with the marinade, and leave it to marinate for **24–48 hours**.
+3. Preheat the oven to **160 °C**. Place the goat and all the marinade in a baking pan, add the 500 ml chicken stock, and place the whole oranges around the goat.
+4. **Cover with foil and roast for 4 hours**, turning the goat occasionally.
+5. To serve, garnish with fresh herbs and spoon the reduced roasting juices over the roast.
+
+**Probe and endpoint**: no probe step. **no internal temperature stated** — the endpoint is 4 hours covered at 160 °C, turning the goat occasionally, and reduced pan juices at serving.
+Final serving temperature: **not stated by source**.
+
+---
+
+### 6. Tunisian Style Roasted Goat Leg — Stryker Farm
+**Inspired by**: https://www.strykerfarm.com/tunisian-style-roasted-goat-leg.html (fetched 2026-12-18; printer-friendly PDF at https://www.strykerfarm.com/uploads/2/4/1/3/24130089/tunisianstyleroastedgoatleg.pdf). Stryker Farm (a Pennsylvania goat and pork farm; no individual author is named); Tunisian-style tradition. Cut: "Stryker Farm goat bone-in leg roast" (weight not stated).
+
+**Serves**: 4 · **Prep**: overnight harissa marinade · **Cook**: about 3 h as stated (15 min at 425 °F + 2 h at 275 °F) · **Rest**: 10 min
+
+**Ingredients**
+- 1 bone-in goat leg roast (weight not stated)
+- 4 small ripe tomatoes, cored and cut into quarters
+- 3 small onions, peeled and cut into ½-inch wedges
+- 6 garlic cloves
+- 2 tbsp extra-virgin olive oil
+- Kosher salt and freshly ground black pepper (no quantity stated)
+- 1 cup dry white vermouth, dry white wine, or water
+
+*Harissa*
+- About 10 dried red chilies
+- 1 tsp coriander seeds
+- ½ tsp cumin
+- ¼ tsp caraway seeds
+- 2 garlic cloves, coarsely chopped
+- 1 tbsp cilantro leaves
+- Juice of 1 lemon
+- 2 tsp Celtic salt or 1 tsp sea salt
+- 3 tbsp extra-virgin olive oil, plus more as needed
+
+**Method**
+1. Make the harissa: put the dried chilies in a bowl and soak them in boiling water for **30 minutes**. Wearing gloves, drain them, remove the stems and knock out most of the seeds.
+2. Grind the coriander and cumin seeds with a mortar and pestle or a spice grinder. Add the chilies, ground seeds and the remaining harissa ingredients to a food processor and blend until a paste forms. Set aside, or store in a jar under olive oil for up to a week.
+3. With a sharp boning knife, trim the leg of large portions of fat and the shiny membrane; leave a little fat.
+4. Coat the leg generously with the harissa on both sides. Place it in a shallow roasting pan and refrigerate **overnight**.
+5. Allow about **3 hours of cook time**. Preheat the oven to **425 °F**.
+6. Core the tomatoes and chop the onions; toss them with olive oil, salt and pepper and set aside.
+7. Place the goat in the oven for **15 minutes** of high-heat roasting.
+8. Turn the oven down to **275 °F**, pull out the pan, pour the vermouth over the leg and add the oiled vegetables.
+9. **Baste the meat with the pan juices every 20 minutes for 2 hours**; after the first hour, flip the leg over to the other side.
+10. Insert the thermometer in the thickest part of the leg, away from the bone. **Pull at 65.5 °C** (150 °F) — the page says the leg is ready when the thermometer reads 150 °F in the thickest part.
+11. Rest the leg **10 minutes** before carving; serve with couscous and a squeeze of fresh lemon.
+
+**Probe and endpoint**: the source gives a numeric thermometer endpoint — **150 °F (65.5 °C)** in the thickest part of the leg — before a 10-minute rest.
+Final serving temperature: **not stated by source** (rest 10 minutes; final temperature not given).
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -192,28 +272,49 @@ Final serving temperature: not stated for the oven method; the page's general gu
 | Greek (The Hungry Bites) | "fall-off-the-bone tender"; guidance ≈160 °F for goat | ~70 °C / 160 °F (page guidance) |
 | Russian (iamcook / Сибирячка) | "juices run clear" knife test | Not stated |
 | Indian-Pakistani (Untold Recipes By Nosheen, raan) | "ideal cooking temperature"; general guidance 160–165 °F fork-tender | 71–74 °C / 160–165 °F (page guidance, not oven-method-specific) |
+| Southern African (My Burnt Orange, roast goat leg) | Not stated — 4 h covered at 160 °C, turning occasionally | Not stated |
+| Tunisian-style (Stryker Farm, harissa-marinated bone-in leg) | Thermometer reads 150 °F in the thickest part; 10 min rest | Not stated |
 
 The observed range across the fetched sources where temperatures are stated is
-**70–74 °C (160–165 °F)** as internal *guidance*, with two of four sources silent and working
-to time or bone separation. Both numeric figures sit in the `well_done` band (68–77 °C) of
-the cut file's doneness options and above the 63 °C safe line — consistent with the long-roast
-practice every source shares. The variation is in what is measured: the Greek source states a
-goat-specific figure (and, notably, a lower lamb figure of 145 °F, showing it treats goat as
-the better-done meat); the raan source's number is general fork-tender guidance rather than
-the oven method's own endpoint. No source supports a pink roast-goat target for this method.
+**65.5–74 °C (150–165 °F)**: two sources give internal *guidance* (about 70 °C for goat;
+160–165 °F general fork-tender guidance) and the Tunisian-style record gives a
+**150 °F (65.5 °C) thermometer endpoint** in the thickest part with a 10-minute rest. Two
+sources are silent and work to time or bone separation (German, Russian), and one (southern
+African) is silent and cooks 4 hours covered at 160 °C to reduced pan juices. The Tunisian
+endpoint sits below the 70–74 °C guidance but above the cut's 63 °C safe line; it is a pull
+reading, not a final serving figure, and no carryover number is invented for it. Both
+numeric guidance figures sit in the `well_done` band (68–77 °C) of the cut file's doneness
+options, and the 65.5 °C pull is just below that band — consistent with the long-roast
+practice all six sources share. The variation is in what is measured: the Greek source
+states a goat-specific figure (and, notably, a lower lamb figure of 145 °F, showing it
+treats goat as the better-done meat); the raan source's number is general fork-tender
+guidance rather than the oven method's own endpoint. No source supports a pink roast-goat
+target for this method.
 
 ## What makes this method special
 
-Oven roasting a whole goat leg is a two-phase operation every fetched source converges on:
-hours of gentle covered heat to convert the leg's collagen and protect its lean muscle from
-drying, then an uncovered blast to build the crust the covered phase cannot. The bone-in leg
-(the Greek source is explicit about it) buffers the thick muscles near the joint, which is
-why times run 2.5–3.5 hours even at moderate oven settings. Marinades do double duty here —
-dairy or acid tenderising the surface and tempering the goat's assertive flavour compounds
-before the long cook mellow them further.
+Oven roasting a whole goat leg is mostly a two-phase operation: hours of gentle heat to
+convert the leg's collagen and protect its lean muscle from drying, then a hotter uncovered
+finish to build the crust the gentler phase does not. The Tunisian-style record inverts the
+order — a hot opening blast, then a long low roast basted every 20 minutes — and the southern
+African record stays covered for the whole four hours, so the covered-then-uncovered pattern
+is the majority, not a rule. The bone-in leg (the Greek source is explicit about it) buffers
+the thick muscles near the joint, which is why times run 2.5–4 hours even at moderate oven
+settings. Marinades do double duty here — dairy or acid, or an orange-and-spice or harissa
+coat — tenderising the surface and tempering the goat's assertive flavour compounds before
+the long cook mellow them further.
 
 ## Summary
 
-Oven roasting suits whole goat leg well: covered slow heat tenderises the collagen-heavy cut, and an uncovered finish supplies the crust and glaze. Four traditions — German, Greek, Russian, South Asian — converge on the same two-phase architecture and on well-done results. The only measured guidance (70–74 °C) supports the file's well-done recommendation for this method; the invented pull figures of the previous version are gone.
+Oven roasting suits whole goat leg well: long gentle heat tenderises the collagen-heavy cut, and a hotter uncovered finish supplies the crust. Six traditions — German, Greek, Russian, South Asian, southern African and Tunisian-style — cover all four culinary groups and agree on well-done, tender results over 2.5 to 4 hours. The measured guidance (70–74 °C) sits in the well-done band, while one record pulls at 150 °F (65.5 °C) in the thickest part and rests 10 minutes without stating a final figure. The remaining sources cook to time, clear juices or reduced pan juices, and the invented pull figures of the previous version stay gone.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-10-24. Four fetched source recipes (Groups A, B ×2 distinct national traditions, D) with full ingredient lists, numbered methods, explicit endpoint statements (two numeric guidance figures, two qualitative, none invented), temperature-consensus table covering all four sources, method-specific analysis, actionable cooking_data.py note and ≤4-sentence summary. Integrity repair recorded in the cut profile: invented pull/final temperatures and the fabricated asun record removed; seco de chivo reclassified to `goat_leg-braise.md`.
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-18. Six fetched source recipes (Groups A, B ×2 distinct national traditions, C ×2, D) with full ingredient lists, numbered methods, explicit endpoint statements (two numeric guidance figures, one numeric pull temperature, three qualitative; none invented), temperature-consensus table covering all six sources, method-specific analysis and ≤4-sentence summary. Integrity repair recorded in the cut profile: invented pull/final temperatures and the fabricated asun record removed; seco de chivo reclassified to `goat_leg-braise.md`. Expanded 2026-12-18 with two Group C records.
+
+## Collection status and search log
+
+- **Created 2026-10-24; expanded 2026-12-18.** Two Group C records were added on 2026-12-18: Freda Muyambo / My Burnt Orange *Roast Goat Leg* (southern African tradition, Group C, no published temperature) and Stryker Farm *Tunisian Style Roasted Goat Leg* (Tunisian-style tradition, Group C, 150 °F / 65.5 °C thermometer endpoint). The earlier four records were accepted as written; no earlier URL was re-verified.
+- **Fetched and read (HTTP 200, 2026-12-18):** myburntorange.com/roast-goat-leg; strykerfarm.com/tunisian-style-roasted-goat-leg.html (printer-friendly PDF at strykerfarm.com/uploads/2/4/1/3/24130089/tunisianstyleroastedgoatleg.pdf).
+- **Searched 2026-12-18 (Group C and numeric evidence):** English *oven roasted leg of goat recipe Caribbean*, *roast goat leg oven recipe Nigerian OR Ethiopian OR Moroccan*, *oven roast leg of goat recipe internal temperature 160°F 170°F*, *Moroccan roasted goat leg recipe*, *roast leg of goat recipe Arabic*; Turkish *fırında keçi but tarifi*, *fırında keçi but tarifi sıcaklık iç sıcaklık*; Arabic *فخذ لحم الماعز في الفرن وصفة*. These returned the two Group C recipes above; many other results were **lamb** leg roasts (Moroccan mechoui, Middle Eastern roasted leg of lamb) or Group A/B repeats (Pakistani/Nepali raan, US goat leg).
+- **Logged but not counted:** News Americas Now *Caribbean Roasted Leg of Goat* (2024-12-25; unsigned news-site recipe with no named author and seasoning given as "to taste"); Of Goats and Greens *Moroccan Mechoui* (2018-09-21; leg of lamb, not goat); Afrifoodnetwork *Mechoui Recipe* (2022-06-13; leg of lamb, not goat); Fauzia's Kitchen Fun *Roast Leg of Lamb/Goat* (2016-09-10; Pakistani, Group A already represented, goat only as an alternative to lamb); Kathmandu Post *How to roast a leg of goat (or lamb)* (2019-09-26; Nepali, Group A already represented, no internal temperature); Andrew Zimmern *Cumin-Crusted Goat Leg* (2015-02-19; US, Group B already represented, 145 °F pull then 15-minute rest — duplicate group); Chefadora *Slow-Roasted Goat Leg with Honey Glaze* (2024-11-12; unattributed aggregator-style page, no named author).
+- **Culinary groups represented:** A (Indian/Pakistani, record 4), B (German, record 1; Greek, record 2), C (southern African, record 5; Tunisian-style, record 6), D (Russian, record 3). All four groups present.
+
