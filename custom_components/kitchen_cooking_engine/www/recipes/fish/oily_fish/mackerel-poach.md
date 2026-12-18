@@ -6,6 +6,7 @@ name: Mackerel × Poach
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [A, B, D]
 -->
 # Mackerel × Poach — Recipe Temperature Research
 
@@ -112,6 +113,43 @@ Att pocheras är ett milt sätt att tillaga makrill: filéerna läggs i sjudande
 
 ---
 
+### 6. Miljöfiskbilen — Inkokt makrill med pepparrotsgrädde
+**Inspired by**: https://miljofiskbilen.se/blogs/recept/inkokt-makrill (fetched 2026-12-18; published 2026-04-02). Swedish fish retailer recipe (Svenska ishavet AB), no individual author named. Cut: 600 g skin-on mackerel fillets.
+
+**Serves**: 4 · **Prep**: not stated · **Cook**: about 45 min plus at least 2 h chilling · **Rest**: chilled at least 2 h
+
+**Ingredients**
+- 600 g mackerel fillets with skin; 5 dl water; 2 dl dry white wine; 1 yellow onion, sliced; 1 carrot, sliced; 1 bay leaf; 5 white peppercorns; 5 allspice berries; 1 tsp salt; juice of ½ lemon
+- Horseradish cream: 2 dl crème fraîche (34%); 2–3 tbsp grated fresh horseradish; 1 tsp lemon juice; ½ tsp sugar; salt and white pepper; 2 tbsp finely chopped chives
+- Pickled beetroot: 2 cooked beetroots, thinly sliced; ½ dl red wine vinegar; ½ dl water; 2 tbsp sugar; ½ tsp salt; 3 whole allspice berries
+- To serve: rye bread or crispbread, butter, chives and horseradish
+
+**Method**
+1. For the beetroot, boil vinegar, water, sugar, salt and allspice until the sugar dissolves; pour over the beetroot and let cool. Refrigerate (ideally the day before).
+2. Put water, wine, onion, carrot, bay leaf, peppercorns, salt and lemon juice in a wide pan; boil and simmer 5 minutes.
+3. Add the fillets skin side down; the liquid should just cover the fish (add a little water if needed). Simmer over low heat 6–8 minutes, until the flesh has just set; do not overcook.
+4. Lift the fish carefully with a slotted spoon into a dish. Strain the broth and pour a little over the fish; cool and refrigerate at least 2 hours.
+5. Mix crème fraîche with grated horseradish, lemon juice and sugar; season with salt and white pepper; stir in chives just before serving.
+6. Serve the chilled fish with horseradish cream, pickled beetroot, rye bread and butter.
+**Pull temperature: not stated by source.** Endpoint is 6–8 minutes gentle simmer until the flesh has just set.
+Final serving temperature: **not stated by source** (served chilled).
+
+---
+
 ## Summary
 
-Five fetched pages document mackerel poaching: whole-fish Japanese-style court-bouillon, Irish residual-heat poaching, British fillet poaching in stock, Atlantic Canadian oven poaching and oil poaching. The species is often unspecified, and the official Atlantic Canadian source lacks an individual byline; no recipe-specific internal temperature consensus can be drawn. **PARTIAL RESEARCH**: method confirmed, but source criteria and tradition diversity need deeper validation.
+Six fetched pages document mackerel poaching: whole-fish Japanese-style court-bouillon, Irish residual-heat poaching, British fillet poaching in stock, Atlantic Canadian oven poaching, oil poaching and a Swedish chilled inkokt fillet in wine broth (fetched 2026-12-18). The species is often unspecified, and the official Atlantic Canadian source lacks an individual byline; no recipe-specific internal temperature consensus can be drawn. **PARTIAL RESEARCH**: method confirmed with six records, but source criteria and tradition diversity still need deeper validation.
+
+## Method boundary
+
+Gentle near-boiling or residual-heat cooking in enough liquid to cover, including oil poaching, belongs here. Rolling or named boiling belongs in `mackerel-boil.md`; covered sauce simmering belongs in `mackerel-simmer.md`; steaming belongs in `mackerel-steam.md`.
+
+## Collection status and search log
+
+- **Records:** 6; **numeric sources:** 0; **non-numeric comparators:** 6.
+- **Groups:** A (Los Angeles Times Japanese-style; Umami Days Filipino), B (Irish Examiner Irish; Great British Chefs British; Seafood from Canada Canadian), D (Miljöfiskbilen Swedish).
+- **Searched 2026-12-18** in Swedish for inkokt makrill; accepted Miljöfiskbilen Swedish chilled inkokt fillet in wine broth. Rejected: pages without quantities; raw-cured gravlax recipes (not cooked).
+- **Limits:** no source states an internal temperature; the Canadian official source has no individual byline; the Swedish source is a retailer recipe with no named author.
+- Searched 2026-12-18 in English, Swedish, Danish, German, Russian, Chinese, Japanese, Turkish, Italian and French for new mackerel records; new sources fetched 2026-12-18. Earlier records are accepted as written and were not re-fetched.
+
+⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** 6 records (US/Japanese-style, Irish, British, Canadian, Filipino, Swedish), 0 numeric; no internal temperature stated.

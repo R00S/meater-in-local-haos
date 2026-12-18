@@ -6,6 +6,7 @@ name: Mackerel × Boil
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [A, B, D]
 -->
 # Mackerel × Boil — Recipe Temperature Research
 
@@ -77,10 +78,46 @@ Kokning av makrill förekommer i recept från flera håll, men instruktionerna v
 
 ---
 
+### 4. Leif Mannerström / Mannerströms Bästa — Inkokt makrill
+**Inspired by**: Leif Mannerström, *Mannerströms Bästa* (cookbook); recipe on Recipify, https://recipify.com/sv/recept/leif-mannerstrom/inkokt-makrill (fetched 2026-12-18; page dated 2025-04-10). Swedish tradition. Source cut: 1 kg fresh mackerel, cleaned and cut into 4–5 cm pieces.
+
+**Serves**: 4 · **Prep**: not stated · **Cook**: about 45 min including broth · **Rest**: cool in broth, served cold
+
+**Ingredients**
+- 1 kg fresh mackerel; 1½ l water; 1 yellow onion, sliced; 2 carrots, sliced; 1 dl white wine vinegar
+- 10 white peppercorns; 10 allspice berries; 10 pink peppercorns; 2 whole cloves; 1 bunch dill; 2 bay leaves; white part of 1 leek; 2 gelatine sheets
+- ⅔ tbsp salt; ½ tbsp lemon juice
+- To serve: new potatoes, dill, dill mayonnaise, pressgurka (pressed cucumber)
+
+**Method**
+1. Clean and rinse the mackerel; scrape out any membranes with a knife; cut into 4–5 cm pieces.
+2. Slice onion and carrots. Bring water, vinegar, onion, carrot, peppercorns, allspice, pink pepper, cloves, dill, bay leaves, leek, gelatine, salt and lemon juice to the boil; simmer about 5 minutes.
+3. Add the mackerel pieces to the simmering broth and bring to the boil again. Simmer on low heat for 2–3 minutes.
+4. Skim well to remove fat and impurities. Take the pan off the heat and let the fish cool in the broth; store cold until serving.
+5. Serve with boiled new potatoes rolled in chopped dill, dill mayonnaise and pickled cucumber.
+**Pull temperature: not stated by source.** The source gives a 2–3 minute gentle simmer after the broth returns to the boil, not an internal temperature.
+Final serving temperature: **not stated by source**. Fish is served cold.
+
+---
+
 ## Method disposition
 
 The historical cookbook sources establish the named boiled-mackerel tradition, but their exact species is unspecified and one source cooks gently near boiling. The Guardian recipe calls its dish “hard-boiled” but its method is initial boil followed by lively simmer. This confirms a real boiling-category lead and clearly documents overlap with simmering; it does not justify claiming that modern Atlantic or Indian mackerel recipes routinely use a sustained rolling boil. No internal temperatures are stated.
 
 ## Summary
 
-Boiled mackerel is evidenced in historical cookery, while contemporary fish stews commonly transition from an initial boil to simmer. `boil` is a credible cut-method lead, but the currently fetched evidence is not sufficient for a robust modern, species-specific method leaf or temperature analysis. **PARTIAL RESEARCH**.
+Boiled mackerel is evidenced in historical cookery and in a modern named Swedish cookbook recipe for *inkokt makrill* (Mannerström, fetched 2026-12-18), while contemporary fish stews commonly transition from an initial boil to simmer. Four records are now collected, but the historical sources rarely name the species and no source states an internal temperature, so the leaf remains **PARTIAL RESEARCH**.
+
+## Method boundary
+
+Sustained or gently simmered cooking in a large body of liquid where boiling is the named method belongs here. Gentle near-boiling and cold-serving poaching belongs in `mackerel-poach.md`; covered sauce simmering belongs in `mackerel-simmer.md`; pressure-steamed fish belongs in `mackerel-pressure_cooker.md`.
+
+## Collection status and search log
+
+- **Records:** 4; **numeric sources:** 0; **non-numeric comparators:** 4.
+- **Groups:** A (Guardian Korean), B (Eliza Leslie US; Isabella Beeton British), D (Leif Mannerström Swedish).
+- **Searched 2026-12-18** in Swedish for inkokt/kokt makrill; accepted Mannerström (*Mannerströms Bästa*, via Recipify). Rejected: modern boiled-mackerel blogs without quantities; one Guardian record is still classified as simmer in its disposition.
+- **Limits:** no internal temperature; species unspecified in the historical records; Group C open.
+- Searched 2026-12-18 in English, Swedish, Danish, German, Russian, Chinese, Japanese, Turkish, Italian and French for new mackerel records; new sources fetched 2026-12-18. Earlier records are accepted as written and were not re-fetched.
+
+⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** 4 records (US, British, Korean, Swedish), 0 numeric; no source states an internal temperature.

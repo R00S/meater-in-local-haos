@@ -6,6 +6,7 @@ name: Mackerel × Smoker
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [B, D]
 -->
 # Mackerel × Smoker — Recipe Temperature Research
 
@@ -81,21 +82,42 @@ Final serving temperature: **63°C / 145°F** (as stated by the source; the 30-m
 
 ---
 
+### 3. Brian Lind Busch / TBS Grillshop — Varmrøget makrel (Hot-smoked mackerel)
+**Inspired by**: https://tbsgrillshop.dk/upload_dir/pics/media/roege-opskrifter-/TBSGRILLSHOP--varmroeget-makral.pdf (fetched 2026-12-18; dated 2025-01-16). Danish tradition; recipe by Brian Lind Busch. Cut: 20 mackerels, filleted.
+
+**Serves**: not stated · **Prep**: 20–40 min salting · **Cook**: 1½ h hot smoke · **Rest**: none stated
+
+**Ingredients**
+- 20 mackerels, filleted and cleaned of blood and impurities
+- 100 g fine salt; 20 g brown sugar; 40 g pepper mix; 4 g thyme
+
+**Method**
+1. Fillet and clean the mackerels; lay them in a dish or on a large plate. Mix the salt, sugar, pepper mix and thyme in a small bowl and sprinkle evenly over the fillets.
+2. Let them salt for 20–40 minutes.
+3. Set the smoker to 75–100 °C and start the smoke about 15 minutes after the fish goes in. Lay the salted mackerels on a non-stick grill mat sprayed with baking spray or brushed with oil.
+4. Hot-smoke for 1½ hours, or until golden and tender; the source suggests a core temperature of **62–64 °C**.
+**Pull temperature: source prefers a core temperature of 62–64 °C** (no probe-placement instruction); the main endpoint is 1½ hours until golden and tender. The source says "gerne til en kernetemperatur på 62-64°" (preferably to a core temperature of 62–64 °C).
+Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
 |-----------|------------------------|--------------------|
 | British (Jamie Oliver / Weber, applewood reservoir) | "just cooked through" — visual | Not stated |
 | American / Eastern European (Taste of Artisan, staged smoke) | "reach 145F (63C) and hold" | 63 °C / 145 °F |
+| Danish (Brian Lind Busch / TBS Grillshop) | Core temperature 62–64 °C preferred; golden and tender | Not stated |
 
-The observed range across the fetched sources where temperatures are stated is a single value:
-**63 °C / 145 °F** — exactly the USDA safe minimum for fish and the cut file's `well_done`
-target. The British source is silent and visual. This is the collection's only measured
-endpoint for mackerel, and it lands on the safe floor rather than above it: the Taste of
-Artisan schedule's goal is pasteurisation-by-hold (30 minutes at 63 °C) plus colour
-development, not a higher texture temperature. The divergence within the method is structural
-(staged 30 → 50 → 80 °C chamber ramp vs single medium-low reservoir), not in doneness goal.
-The `medium` doneness option in the cut file has no support from any smoked-mackerel source.
+The observed range across the fetched sources where internal targets are stated is
+**62–64 °C** (Danish source 62–64 °C core; Taste of Artisan 63 °C held 30 minutes). That range
+spans the USDA safe minimum for fish (63 °C) and the cut file's `well_done` floor. The British
+source is silent and visual. The Taste of Artisan schedule's goal is pasteurisation-by-hold
+(30 minutes at 63 °C) plus colour development; the Danish recipe targets a core of 62–64 °C
+and otherwise judges by colour and time (1½ h). The divergence within the method is structural
+(staged 30 → 50 → 80 °C chamber ramp, 75–100 °C smoke cabinet, or single medium-low reservoir),
+not in doneness goal. The `medium` doneness option in the cut file has no support from any
+smoked-mackerel source.
 
 ## What makes this method special
 
@@ -108,6 +130,18 @@ dry, ramp, then hold at 63 °C — which no quick-cook method for this cut requi
 
 ## Summary
 
-Hot smoking suits mackerel better than almost any other cut: its fat carries smoke deep into the flesh and the finished fish keeps for days. The one measured source pulls and holds at exactly 145 °F — the safe floor — while the British source trusts visual doneness. It is a strong match and the collection's only temperature-bearing method so far.
+Hot smoking suits mackerel better than almost any other cut: its fat carries smoke deep into the flesh and the finished fish keeps for days. Two sources state internal targets (62–64 °C core in the Danish recipe; 63 °C held 30 minutes in Taste of Artisan), while the British source trusts visual doneness. It is a strong match and one of the few temperature-bearing methods for this cut.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Two fetched recipes (Groups B ×2 — British and American/Eastern-European) with full ingredients and methods; the 4–6-source threshold and full tradition-diversity gate are not met. The two composite "Swedish tradition" entries from the previous version (no citable URL, invented internal figures) were removed on 2026-10-24 as source-integrity violations.
+## Method boundary
+
+Hot smoking in a dedicated smoker or enclosed grill belongs here. Direct grilling belongs in `mackerel-grill.md`; charcoal-grill setup variants belong in `mackerel-charcoal_grill.md`; top-heat oven broiling belongs in `mackerel-oven_broil.md`.
+
+## Collection status and search log
+
+- **Records:** 3; **numeric sources:** 2 (Taste of Artisan 63 °C; TBS Grillshop 62–64 °C core target); **non-numeric comparators:** 1 (Jamie Oliver / Weber).
+- **Groups:** B (Jamie Oliver / Weber British; Taste of Artisan American/Eastern European), D (TBS Grillshop / Brian Lind Busch Danish).
+- **Searched 2026-12-18** in Danish, Swedish, Norwegian and Russian; accepted TBS Grillshop / Brian Lind Busch Danish hot-smoked mackerel. Rejected: brand-blog recipes (Bradley Smoker), duplicate Danish page (Lystfiskerguiden), Russian hot-smoke pages (Group D duplicate tradition or no quantities).
+- **Limits:** below the 4-record gate; Groups A and C open; no fresh source gives a probe placement.
+- Searched 2026-12-18 in English, Swedish, Danish, German, Russian, Chinese, Japanese, Turkish, Italian and French for new mackerel records; new sources fetched 2026-12-18. Earlier records are accepted as written and were not re-fetched.
+
+⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** 3 records (British, American/Eastern-European, Danish), 1 numeric (Taste of Artisan 63 °C; Danish 62–64 °C); below the 4-record gate.

@@ -6,6 +6,7 @@ name: Mackerel × Grill
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [A, B, C]
 -->
 # Mackerel × Grill — Recipe Temperature Research
 
@@ -176,4 +177,15 @@ the fillet is thin enough that a minute too long turns crisp skin into dry flesh
 times and a visual check at the bone matter more than any timer. The takeaway: grill mackerel hard
 and brief, skin-side down first, and take it off the moment the flesh at the spine turns opaque.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-10-25. All mandatory sections present in correct order. Five fetched, citable source recipes from distinct culinary traditions (African-diaspora, Spanish, Korean, Vietnamese, US test kitchen); four of them cook mackerel of this cut's genus, and the fifth (Epicurious, Spanish mackerel) is retained only as a flagged method lead. Each recipe has full ingredients with quantities and numbered method steps; each has an explicit probe/endpoint line stating honestly that the source publishes no internal temperature. Cut profile is method-specific and carries no temperatures. Temperature consensus table covers all five sources and states plainly that the observed range is empty, with the practice-based mapping to `well_done` declared as practice rather than measurement. What makes this method special addresses physics (radiant gradient, fat rendering, absent thermal buffer). Data applied bullet list is actionable and declines an override. Summary is ≤4 sentences and does not restate the table.
+## Method boundary
+
+Direct outdoor or indoor grill heat belongs here. Charcoal-only variants sit in `mackerel-charcoal_grill.md`; top-element broiling belongs in `mackerel-oven_broil.md`; smoke-chamber cooking belongs in `mackerel-smoker.md`; pan-searing belongs in `mackerel-pan_sear.md`.
+
+## Collection status and search log
+
+- **Records:** 5; **numeric sources:** 0; **non-numeric comparators:** 5 (one flagged Spanish-mackerel lead, Epicurious).
+- **Groups:** A (Korean Bapsang; Delightful Plate Vietnamese), B (Directo al Paladar Spanish; Epicurious US), C (Immaculate Bites African-diaspora).
+- **Limits:** Group D is open; no source states an internal temperature; the Epicurious record uses Spanish mackerel.
+- Searched 2026-12-18 in English, Swedish, Danish, German, Russian, Chinese, Japanese, Turkish, Italian and French for new mackerel records; new sources fetched 2026-12-18. Earlier records are accepted as written and were not re-fetched.
+
+✅ **CONFORMS TO TOR** — 5 records, 1 flagged Spanish-mackerel lead, Groups A, B, C.

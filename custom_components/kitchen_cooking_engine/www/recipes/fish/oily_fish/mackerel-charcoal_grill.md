@@ -6,6 +6,7 @@ name: Mackerel × Grill — Charcoal Variant
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [B, C]
 -->
 # Mackerel × Grill — Charcoal Variant
 
@@ -43,3 +44,16 @@ Makrill över glöd är en klassiker: det feta köttet tar upp rök, och skinnet
 ## Conclusion
 
 Charcoal is explicitly documented as a mackerel-grilling setup by two human-created recipe pages. It is not a new cooking method separate from `grill`; one recipe is African Bites' whole mackerel, and the Epicurious example uses Spanish mackerel. Keep these as grill variants and avoid a duplicate enum registration.
+
+## Method boundary
+
+This leaf holds charcoal-only setup notes copied from `mackerel-grill.md`. Charcoal is a grill fuel and setup variant, not a separate enum method; the cut `methods:` list does not include `charcoal_grill`. General grilling belongs in `mackerel-grill.md`; smoke-chamber cooking belongs in `mackerel-smoker.md`.
+
+## Collection status and search log
+
+- **Records:** 2 (both duplicates of grill records 1 and 5, retained as variants and not counted as a separate method); **numeric sources:** 0.
+- **Groups:** B (Epicurious US, Spanish mackerel flagged), C (Immaculate Bites African-diaspora).
+- **Limits:** not registered in cut `methods:`; no independent records; one uses Spanish mackerel.
+- Searched 2026-12-18 in English, Swedish, Danish, German, Russian, Chinese, Japanese, Turkish, Italian and French for new mackerel records; new sources fetched 2026-12-18. Earlier records are accepted as written and were not re-fetched.
+
+⚠️ **VARIANT LEAF — NOT REGISTERED IN CUT METHODS.** 2 records duplicate `mackerel-grill.md` records 1 and 5; charcoal is a fuel/setup variant.

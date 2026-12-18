@@ -6,6 +6,7 @@ name: Mackerel × Air Fryer
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [A, B, C]
 -->
 # Mackerel × Air Fryer — Recipe Temperature Research
 
@@ -173,4 +174,15 @@ deglazing that the Swedish pan-fry tradition relies on.
 
 Air-frying is the clean, modern stand-in for the pan-fry: hot circulated air crisps the skin and drops most of the rendered fat away, in 8–20 minutes depending on whether the fish is filleted, cut into steaks or left whole. It suits this oily cut well for weeknight cooking, and the spiced Indian and Nigerian marinades show it takes strong seasoning without losing the fish. The one measured source pulls at 145 °F, the safe floor, so the method's target is identical to every other mackerel method collected so far.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-10-25. 4 fully saved source recipes from 4 distinct traditions (JP-labelled, UK, African/American, South Indian); 4–6-source and tradition-diversity gates met; temperature consensus table covers all four and states the single observed value (63 °C / 145 °F) while recording three published absences rather than inferring them; all mandatory sections present in order; no synthesised composite recipe; no invented temperature.
+## Method boundary
+
+Air-fried recipes belong here when the basket circulating hot air is the cooking medium. Recipes shallow-fried or seared in a pan belong in `mackerel-pan_fry.md` or `mackerel-pan_sear.md`; oven-baked fillets belong in `mackerel-oven_bake.md`.
+
+## Collection status and search log
+
+- **Records:** 4; **numeric sources:** 1 (Cooking With Claudy, 63 °C / 145 °F); **non-numeric comparators:** 3.
+- **Groups:** A (Tiffy Cooks Japanese-labelled; Kannamma Cooks South Indian), B (Feast Glorious Feast British), C (Cooking With Claudy African/American).
+- **Limits:** no new recipe was added in this pass; Group D is open; three sources state no internal temperature.
+- Searched 2026-12-18 in English, Swedish, Danish, German, Russian, Chinese, Japanese, Turkish, Italian and French for new mackerel records; new sources fetched 2026-12-18. Earlier records are accepted as written and were not re-fetched.
+
+✅ **CONFORMS TO TOR** — 4 records, 1 numeric (63 °C / 145 °F), Groups A, B, C.

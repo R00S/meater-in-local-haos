@@ -6,6 +6,7 @@ name: Mackerel × Oven Broil
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [A, B]
 -->
 # Mackerel × Oven Broil — Recipe Temperature Research
 
@@ -77,6 +78,26 @@ Grillning i ugn ger makrillen brynt yta ovanifrån utan galler: filén läggs p�
 
 ---
 
+### 4. Toni Lydecker / Tavola Talk — Greek-Style Mackerel with Mustard Sauce
+**Inspired by**: https://tavolatalk.com/greek-style-mackerel-with-mustard-sauce (fetched 2026-12-18; published 2018-01-12). Greek island tradition (Naxos); author Toni Lydecker.
+
+**Serves**: 4 · **Prep**: 25 min listed (plus 1 hour salt rest in the method) · **Cook**: 8–10 min · **Rest**: none
+
+**Ingredients**
+- 1½ tsp coarse sea salt; ¼ tsp freshly ground black pepper; 1 tsp dried oregano
+- 1½ lb (680 g) mackerel fillets
+- 1/3 cup extra-virgin olive oil; 1 tbsp fresh lemon juice; 1 tbsp Dijon mustard; zest of ½ lemon; 1 garlic clove, cut into slivers
+
+**Method**
+1. Combine salt, pepper and oregano; rub over the fish surface. Let it stand at room temperature for an hour.
+2. Blend 1/3 cup olive oil with the lemon juice, mustard, lemon zest and garlic until smooth and emulsified. Season lightly with salt and pepper.
+3. Set the oven to broil, or prepare a hot fire on a grill. Place the fish skin side down on a well-oiled grill pan in the top third of the oven (or on a clean, oiled grill grate). Broil or grill until just cooked through, 8–10 minutes.
+4. Arrange on a platter and drizzle with the mustard sauce.
+**Pull temperature: not stated by source.** Endpoint is 8–10 minutes under the broiler until just cooked through.
+Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Recipe | Published endpoint | Internal temperature |
@@ -84,9 +105,24 @@ Grillning i ugn ger makrillen brynt yta ovanifrån utan galler: filén läggs p�
 | Bon Appétit | 6–8 min, center just opaque | Not stated |
 | Seafood Nutrition Partnership / NOAA adaptation | 8–10 min, flakes with fork | Not stated |
 | Just One Cookbook | 15–20 min, blistered/browned surface | Not stated |
+| Toni Lydecker / Tavola Talk (Greek) | 8–10 min under broiler, just cooked through | Not stated |
 
-The three fetched pages establish oven broiling as a mackerel method, but none gives an internal temperature. Time varies with portion and broiler setup; no numeric doneness target is inferred. Tradition and source-type diversity are inadequate for full TOR completion.
+The four fetched pages establish oven broiling as a mackerel method, but none gives an internal temperature. Time varies with portion and broiler setup; no numeric doneness target is inferred. Two sources are US (Bon Appétit and Seafood Nutrition Partnership/NOAA) and share a national tradition; the Greek and Japanese sources add two more. Tradition and source-type diversity remain partial under the ToR.
 
 ## Summary
 
-Oven broiling is directly documented for mackerel fillets in US and Japanese sources, with short high-top-heat cooks and visual endpoints only. The method is now registered separately from outdoor grill and oven bake. **PARTIAL RESEARCH**: sources are not sufficiently diverse to meet the full collection gate, and no internal temperature is stated.
+Oven broiling is directly documented for mackerel fillets in US, Greek and Japanese sources, with short high-top-heat cooks and visual endpoints only. The method is registered separately from outdoor grill and oven bake. **PARTIAL RESEARCH**: four records are collected, but two share the US tradition and no source states an internal temperature.
+
+## Method boundary
+
+Top-element or top-heat oven broiling belongs here. Set-temperature baking belongs in `mackerel-oven_bake.md`; whole-fish roasting belongs in `mackerel-oven_roast.md`; outdoor grilling belongs in `mackerel-grill.md`.
+
+## Collection status and search log
+
+- **Records:** 4; **numeric sources:** 0; **non-numeric comparators:** 4.
+- **Groups:** A (Just One Cookbook Japanese), B (Bon Appétit US; Seafood Nutrition Partnership/NOAA US; Toni Lydecker Greek).
+- **Searched 2026-12-18** in English and Greek-adjacent food writing; accepted Toni Lydecker / Tavola Talk Greek-style broiled mackerel. Rejected: paywalled NYT pages with insufficient visible method; NOAA duplication.
+- **Limits:** two US sources share one national tradition; no source states an internal temperature.
+- Searched 2026-12-18 in English, Swedish, Danish, German, Russian, Chinese, Japanese, Turkish, Italian and French for new mackerel records; new sources fetched 2026-12-18. Earlier records are accepted as written and were not re-fetched.
+
+⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** 4 records (US ×2, Japanese, Greek), 0 numeric; no internal temperature stated.

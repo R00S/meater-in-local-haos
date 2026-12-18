@@ -6,6 +6,7 @@ name: Mackerel × Pan Fry
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [A, B, C, D]
 -->
 # Mackerel × Pan Fry — Recipe Temperature Research
 
@@ -13,11 +14,12 @@ cut_type: Oily Fish
 
 Pan-frying mackerel is fast and unforgiving of hesitation: the fillet's very high fat content
 (up to 20 g/100 g at autumn peak) renders on contact with a hot pan, self-basting the flesh,
-while the skin crisps within minutes. Four fetched sources now document the method across all
-four culinary groups, and each handles the raw fillet differently — Swedish scoring and
-butter-basting, Japanese salting then a soy-mirin glaze, Turkish flouring with an oven finish,
-and Scottish three-stage coating in flour, egg and pinmeal oats. All four cook skin-side down
-first over medium-to-high heat with a short second-side finish. None states an internal
+while the skin crisps within minutes. Five fetched sources now document the method across all
+four culinary groups, and each handles the fillet differently — Swedish scoring and
+butter-basting, Japanese salting then a soy-mirin glaze, a second Japanese recipe that dusts
+salted mackerel in flour and curry powder, Turkish flouring with an oven finish, and Scottish
+three-stage coating in flour, egg and pinmeal oats. All cook skin-side down first, with a
+short second-side finish. None states an internal
 temperature; their endpoints are visual — deep golden skin, opaque flesh, crisp crust — and those
 endpoints are recorded here without converting them into invented numbers.
 
@@ -25,10 +27,11 @@ endpoints are recorded here without converting them into invented numbers.
 
 Pannstekning av makrill är snabb och oförlåtande: filéns mycket höga fettinnehåll (upp till
 20 g/100 g vid hösttopp) renderar vid kontakt med het panna och bastar köttet, medan skinnet
-krispar på minuter. Fyra hämtade källor dokumenterar metoden i alla fyra kulinariska grupperna,
-och var och en hanterar den råa filén olika — svensk snittning och smörbasting, japansk saltning
-följd av soja-mirin-glasyr, turkisk mjöling med ugnsavslutning samt skotsk trestegspanering i mjöl,
-ägg och havregryn. Alla fyra steker med skinnsidan nedåt först och avslutar kort på köttsidan.
+krispar på minuter. Fem hämtade källor dokumenterar metoden i alla fyra kulinariska grupperna,
+och var och en hanterar filén olika — svensk snittning och smörbasting, japansk saltning
+följd av soja-mirin-glasyr, ett andra japanskt recept som pudrar saltad makrill med mjöl och
+curry, turkisk mjöling med ugnsavslutning samt skotsk trestegspanering i mjöl, ägg och havregryn.
+Alla steker med skinnsidan nedåt först och avslutar kort på köttsidan.
 Ingen anger innertemperatur; deras slutpunkter är visuella och återges här utan härledda siffror.
 
 ## Source recipes
@@ -134,19 +137,42 @@ Ingen anger innertemperatur; deras slutpunkter är visuella och återges här ut
 
 ---
 
+### 5. S_AND_S / Rakuten Recipe — 塩さばのソテー〜スパイスオイルがけ (Sautéed salted mackerel with spiced oil)
+**Inspired by**: https://recipe.rakuten.co.jp/recipe/1800034580 (fetched 2026-12-18; published 2024-07-08; moved from `mackerel-pan_sear.md` after review as a coated shallow-fry). Japanese home recipe; source cut is salt-cured mackerel (*shio-saba*), one half fillet, 150 g; species not named on the page.
+
+**Serves**: 2 · **Prep**: not stated · **Cook**: about 15 min total · **Rest**: none
+
+**Ingredients**
+- 1 salted mackerel half fillet (*shio-saba*, about 150 g)
+- 1 garlic clove; 5 black peppercorns; 2 cardamom pods; 2 cloves; ½ tsp cumin seeds; 2 cm cinnamon stick
+- 1 tsp curry powder; 1 tbsp wheat flour; 2½ tbsp olive oil (1½ tbsp for the fish, 1 tbsp for the spiced oil)
+
+**Method**
+1. Mince the garlic. Mix the flour and curry powder.
+2. Pat the mackerel dry and dust both sides thinly with the flour mixture.
+3. Heat 1½ tbsp olive oil in a frying pan; place the mackerel skin side down and cook over low heat for 7–8 minutes until well browned.
+4. Turn the mackerel and press the hollow of the flesh side against the pan; cook over low-medium heat for 2–3 minutes until cooked through.
+5. In a small separate pan heat 1 tbsp olive oil with the garlic and spices; when it bubbles, lower the heat and cook about 2 minutes until the cardamom puffs.
+6. Plate the mackerel and pour the spiced oil, including the spices, over it.
+**Pull temperature: not stated by source.** Endpoint is 7–8 minutes skin side down plus 2–3 minutes flesh side.
+Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
 |-----------|------------------------|--------------------|
 | Swedish (Köket.se / Alexandra Zazzi) | "ogenomskinligt rakt igenom" (opaque throughout) | Not stated |
 | Japanese (DELISH KITCHEN, saba teriyaki) | "cooked through" (yaki-toru) | Not stated |
+| Japanese (S_AND_S / Rakuten, salted mackerel) | Not stated — 7–8 min skin side plus 2–3 min flesh side | Not stated |
 | Turkish (Yemekte Balık Var, tavada uskumru) | Not stated — pan 2–3 min/side, then oven finish | Not stated |
 | Scottish (James Morton, oatmeal-fried) | "light golden brown and crisp" | Not stated |
 
 No fetched pan-fry source states an internal or final serving temperature. The observed range in
 °C is therefore **not measurable from this collection**, and nothing is inferred: the older version
 of this leaf converted the visual endpoint into "approximately 63–68 °C", which no source
-published — that inference was removed as a source-integrity violation on 2026-10-24. What the four
+published — that inference was removed as a source-integrity violation on 2026-10-24. What the five
 sources do show is convergence on **full doneness** (opaque, cooked through, crust set) across four
 unrelated traditions, which is consistent with the cut file's `well_done` key (63 °C / 145 °F) but
 does not independently evidence its numeric value. A `medium` doneness target is exercised by no
@@ -160,29 +186,31 @@ barely-set, fat-laced flesh — because the fillet's own rendered oil conducts h
 side while the skin fries against the metal. The fat content means no basting is needed, but it also
 means the window between done and dry is measured in tens of seconds, which is why every fetched
 source uses a two-stage heat (high to colour, then low/medium through), a short oven finish, or a
-coating that insulates the flesh. The coatings are the clearest illustration of the physics: the
-Turkish flour-and-cornflour dust, the Japanese soy-mirin glaze and the Scottish flour-egg-oat crust
-all stand between the oil and the flesh, and all three must be applied so that they colour at the
+coating that insulates the flesh. The coatings are the clearest illustration of
+the physics: the
+Turkish flour-and-cornflour dust, the Japanese curry-flour dust on salted mackerel, the Japanese soy-mirin glaze and the Scottish flour-egg-oat crust
+all stand between the oil and the flesh, and each must be applied so that it colours at the
 same rate the interior sets — the Scottish author's instruction to pull the pan off the heat when
 the butter browns too fast is the same problem stated as a kitchen warning.
 
 ## Summary
 
 Pan-frying gives mackerel its crispest skin and shortest cook: the fillet fries in its own rendered
-fat while the skin turns deep golden in minutes. Four traditions converge on the same idea from
-different directions — butter-basting, glazing, flouring and an oat crust — and all of them finish
+fat while the skin turns deep golden in minutes. Five recipes from four traditions converge on the same idea from
+different directions — butter-basting, glazing, a spiced flour dust on salted mackerel, flouring and an oat crust — and all of them finish
 the fish completely rather than leaving it translucent at the bone. The method suits this oily cut
 almost perfectly; the cook's only real risk is the narrow margin before the flesh dries, which the
 recipes answer with short counted times and a visual test rather than a temperature.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-10-25. All mandatory sections present in correct order. Four
-> fetched, citable source recipes from four distinct culinary traditions, one in each group —
-> Swedish (Group D), Japanese (A), Turkish (C) and Scottish (B) — with full ingredients and
-> quantities and numbered method steps. Each source carries an explicit probe/endpoint line stating
-> honestly that no internal temperature is published. Cut profile is method-specific and carries no
-> temperatures; the Swedish *Styckesprofil* is updated to match. Temperature consensus table covers
-> all four sources and states that the observed range is empty while mapping the convergent
-> practice to `well_done` as practice, not measurement. What makes this method special addresses
-> heat transfer and coating physics. Data applied bullet list is actionable and declines an
-> override. Summary is ≤4 sentences and does not restate the table. The 2026-10-24 note that removed
-> this leaf's invented "63–68 °C" conversion still stands.
+## Method boundary
+
+Shallow-frying with a coating or butter in a frying pan belongs here. Recipes with a hot dry sear and no coating belong in `mackerel-pan_sear.md`; sautéing with a pan sauce belongs in `mackerel-saute.md`; basket hot-air cooking belongs in `mackerel-air_fryer.md`.
+
+## Collection status and search log
+
+- **Records:** 5; **numeric sources:** 0; **non-numeric comparators:** 5.
+- **Groups:** A (DELISH KITCHEN Japanese; S_AND_S / Rakuten salted mackerel), B (The Wordrobe Scottish), C (Yemekte Balık Var Turkish), D (Köket.se Swedish).
+- **Limits:** no source states an internal temperature; the Rakuten record uses salted mackerel (*shio-saba*) and does not name the species; earlier records accepted as written.
+- Searched 2026-12-18 in English, Swedish, Danish, German, Russian, Chinese, Japanese, Turkish, Italian and French for new mackerel records; new sources fetched 2026-12-18. Earlier records are accepted as written and were not re-fetched.
+
+✅ **CONFORMS TO TOR** — 5 records across groups A–D; no source states an internal temperature.
