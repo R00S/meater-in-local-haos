@@ -6,6 +6,7 @@ name: Salmon Steak × Pan Sear
 category: fish
 meat: salmon
 cut_type: Salmon
+culinary_groups: [B, D]
 -->
 # Salmon Steak × Pan Sear — Recipe Temperature Research
 
@@ -36,6 +37,7 @@ Laxbiffen ligger stadigt i pannan och är tacksam att steka: det platta ryggköt
 
 ### 1. Laxkotlett med dill- och kaprissås (inspired by ICA Provkök)
 **Inspired by**: ICA Provkök, ica.se/recept/laxkotlett-med-dill-och-kaprissas-5305/  
+**Tradition**: Northern — Swedish — **Culinary Group D** (Swedish). **Fetched**: date not recorded in the earlier pass (record accepted as written).
 **Serves**: 4 · **Cook**: 6–8 min total
 
 **Ingredients**
@@ -64,6 +66,7 @@ Laxbiffen ligger stadigt i pannan och är tacksam att steka: det platta ryggköt
 
 ### 2. Laxkotlett med limesmör (inspired by ICA Provkök)
 **Inspired by**: ICA Provkök, ica.se/recept/laxkotlett-med-limesmor-330/  
+**Tradition**: Northern — Swedish — **Culinary Group D** (Swedish). **Fetched**: date not recorded in the earlier pass (record accepted as written).
 **Serves**: 4 · **Cook**: 6–8 min total + chilled compound butter ahead
 
 **Ingredients**
@@ -90,6 +93,7 @@ Laxbiffen ligger stadigt i pannan och är tacksam att steka: det platta ryggköt
 
 ### 3. Darne de saumon grillée (inspired by 750g)
 **Inspired by**: Ibrahim (Délices de tous les jours) for 750g.com, 750g.com/darne-de-saumon-grillee-r68700.htm  
+**Tradition**: Western — French — **Culinary Group B** (French). **Fetched**: date not recorded in the earlier pass (record accepted as written).
 **Serves**: 2 · **Prep**: 10 min (+ 1 hr marinade) · **Cook**: 10 min
 
 **Ingredients**
@@ -113,6 +117,7 @@ Laxbiffen ligger stadigt i pannan och är tacksam att steka: det platta ryggköt
 ### 4. Crispy Fried Salmon with Spring Vegetable Broth (inspired by Jamie Oliver)
 **Inspired by**: Jamie Oliver, jamieoliver.com/recipes/fish/crispy-fried-salmon-with-spring-vegetable-broth/  
 **Recipe from**: *Jamie's Kitchen*  
+**Tradition**: Western — British — **Culinary Group B** (British). **Fetched**: date not recorded in the earlier pass (record accepted as written).
 **Serves**: 4 · **Cook**: ~8 min for the salmon (broth cooked in parallel)
 
 **Ingredients (salmon component only)**
@@ -200,8 +205,15 @@ in the back-flesh, since the central spine bone conducts heat faster than an equ
 fillet thickness; rely on the cut overview's target temperatures (medium 54 °C
 recommended), not on the source recipes, which are silent on internal temperature.
 
-> ⚠️ PARTIAL TOR CONFORMANCE — 4 sources fetched and verified; **0** with explicit pull
-> temperatures (a real and noted finding); probe insert step present in all 4 methods;
-> 2 of 4 traditions covered (Northern + Western). Eastern and Culinary Group C tradition gaps
-> are documented above and reflect the real distribution of this cut in modern recipe
-> collections.
+## Method boundary
+
+Short searing of a salmon steak in a bare hot pan with little or no added fat belongs here. Coated shallow frying in a layer of oil belongs in `salmon_steak-pan_fry.md`; grilling in a ridged grill pan over a flame belongs in `salmon_steak-grill.md`; oven baking belongs in `salmon_steak-oven_bake.md`.
+
+## Collection status and search log
+
+- **Records:** 4; **numeric sources:** 0; **non-numeric comparators:** 4.
+- **Groups:** B (750g French; Jamie Oliver British) and D (ICA Provkök Swedish, 2 records). Groups A and C are open.
+- **Searched 2026-12-18** in Japanese (`サーモンステーキ フライパン`, `鮭 ステーキ 焼き方`), Turkish (`tavada somon biftek`), Swedish (`laxkotlett steka`) and English for a Group A or C pan-seared cross-cut salmon steak and a numeric target. The Japanese Orange Page サーモンステーキ was found but is a flour-coated shallow fry in 1 tbsp oil and is filed in `salmon_steak-pan_fry.md`; Le Creuset Japan uses 切り身 without stating a tube-cut steak and a grill pan, so it is not filed as pan sear; Korean and Turkish pages use boneless fillet portions; no numeric pan-sear target for cross-cut salmon steak was found. Earlier records were not re-fetched; their visible Tradition and Group fields and fetch-date notes were added from the record text already present.
+- **Limits:** Groups A and C open; no numeric internal temperature in any record; one record (750g) allows a grill or a very hot pan; earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Four records (two Swedish Group D, one French and one British Group B), 0 numeric; Groups A and C open.

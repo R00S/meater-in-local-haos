@@ -6,6 +6,7 @@ name: Salmon Steak × Oven Bake
 category: fish
 meat: salmon
 cut_type: Salmon
+culinary_groups: [B, D]
 -->
 # Salmon Steak × Oven Bake — Recipe Temperature Research
 
@@ -39,6 +40,7 @@ En laxbiff är ett tvärsnitt genom hela fisken, vinkelrätt mot ryggraden, med 
 
 ### 1. Darne de saumon en papillote facile (inspired by CuisineAZ)
 **Inspired by**: CuisineAZ, cuisineaz.com/recettes/darne-de-saumon-en-papillote-facile-120710.aspx  
+**Tradition**: Western — French — **Culinary Group B** (French). **Fetched**: date not recorded in the earlier pass (record accepted as written).
 **Serves**: 4 · **Prep**: 5 min · **Cook**: 25–30 min · **Total**: 35 min
 
 **Ingredients**
@@ -62,6 +64,7 @@ En laxbiff är ett tvärsnitt genom hela fisken, vinkelrätt mot ryggraden, med 
 
 ### 2. Darne de saumon citronnée au four de grand-mère (inspired by CuisineAZ)
 **Inspired by**: CuisineAZ, cuisineaz.com/recettes/darne-de-saumon-citronee-au-four-de-grand-mere-76799.aspx  
+**Tradition**: Western — French — **Culinary Group B** (French). **Fetched**: date not recorded in the earlier pass (record accepted as written).
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 20 min
 
 **Ingredients**
@@ -88,6 +91,7 @@ En laxbiff är ett tvärsnitt genom hela fisken, vinkelrätt mot ryggraden, med 
 
 ### 3. Laxkotletter med grönsaker (inspired by Tasteline)
 **Inspired by**: Tasteline, tasteline.com/recept/laxkotletter-med-gronsaker/  
+**Tradition**: Northern — Swedish — **Culinary Group D** (Swedish). **Fetched**: date not recorded in the earlier pass (record accepted as written).
 **Serves**: 4 · **Cook**: 10–15 min in foil
 
 **Ingredients**
@@ -112,6 +116,7 @@ En laxbiff är ett tvärsnitt genom hela fisken, vinkelrätt mot ryggraden, med 
 
 ### 4. Ugnsbakad laxkotlett med gorgonzola (inspired by Matklubben)
 **Inspired by**: Matklubben, matklubben.se/recept/ugnsbakad-laxkotlett-med-gorgonzola/  
+**Tradition**: Northern — Swedish — **Culinary Group D** (Swedish). **Fetched**: date not recorded in the earlier pass (record accepted as written).
 **Serves**: 4 · **Cook**: 20 min
 
 **Ingredients**
@@ -138,10 +143,10 @@ En laxbiff är ett tvärsnitt genom hela fisken, vinkelrätt mot ryggraden, med 
 
 | Tradition | Recipe | Oven temp | Cook time | Explicit pull temp |
 |-----------|--------|-----------|-----------|---------------------|
-| Western (French, CuisineAZ papillote) | 180 °C | 25–30 min | Not given (visual: pale pink centre) |
-| Western (French, CuisineAZ citronée) | 200 °C | 20 min | **≈ 60 °C / 140 °F** (page FAQ) |
-| Northern (Swedish, Tasteline) | 250 °C | 10–15 min in foil | Not given |
-| Northern (Swedish, Matklubben) | 200 °C | 20 min | Not given |
+| Western (French, CuisineAZ) | Darne de saumon en papillote facile | 180 °C | 25–30 min | Not given (visual: pale pink centre) |
+| Western (French, CuisineAZ) | Darne de saumon citronnée au four de grand-mère | 200 °C | 20 min | **≈ 60 °C / 140 °F** (page FAQ) |
+| Northern (Swedish, Tasteline) | Laxkotletter med grönsaker | 250 °C | 10–15 min in foil | Not given |
+| Northern (Swedish, Matklubben) | Ugnsbakad laxkotlett med gorgonzola | 200 °C | 20 min | Not given |
 
 The full observed range of stated internal temperatures is exactly **one data point**:
 ≈ 60 °C from CuisineAZ's grand-mère citronée recipe. That value sits at the upper end
@@ -200,8 +205,15 @@ The MEATER probe is most valuable for the open-dish preparations, where the abse
 steam protection makes the back-flesh easier to tip into well-done in the final
 minutes.
 
-> ⚠️ PARTIAL TOR CONFORMANCE — 4 sources fetched and verified; **1** with an explicit
-> pull temperature (CuisineAZ citronée: ≈ 60 °C); probe insert step present in all 4
-> methods; 2 of 4 traditions covered (Northern + Western). Eastern and Southern
-> tradition gaps are documented above and reflect the real distribution of this cut
-> in modern recipe collections.
+## Method boundary
+
+Baking a salmon steak in an oven dish, on a tray, or sealed in parchment or foil (en papillote) belongs here. Broiling under the oven's top element belongs in `salmon_steak-oven_broil.md`; grilling over a direct flame belongs in `salmon_steak-grill.md`; air-frying belongs in `salmon_steak-air_fryer.md`; pan frying belongs in `salmon_steak-pan_fry.md`.
+
+## Collection status and search log
+
+- **Records:** 4; **numeric sources:** 1 (CuisineAZ citronée, ≈ 60 °C / 140 °F); **non-numeric comparators:** 3.
+- **Groups:** B (CuisineAZ French, 2 records) and D (Tasteline and Matklubben, Swedish, 2 records). Groups A and C are open.
+- **Searched 2026-12-18** in Japanese (`サーモンステーキ オーブン 筒切り`, `鮭 筒切り オーブン焼き`), Turkish (`fırında somon biftek`), Swedish (`laxkotlett ugn recept`) and English. No qualifying Group A or C oven-baked cross-cut salmon steak was found: Japanese oven pages use fillets or foil parcels without the 筒切り steak cut; Turkish pages use somon fileto or generic slices rather than bone-in steaks; Swedish results were pan-fried or the two records already held. Earlier records were not re-fetched; their visible Tradition and Group fields and fetch-date notes were added from the record text already present.
+- **Limits:** Groups A and C open; only 1 numeric source; the numeric 60 °C target is above the cut's recommended 54 °C; earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Four records (two French Group B, two Swedish Group D), one numeric (CuisineAZ citronée ≈ 60 °C / 140 °F); Groups A and C open.

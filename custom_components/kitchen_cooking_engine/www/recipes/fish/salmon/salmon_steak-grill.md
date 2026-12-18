@@ -9,28 +9,31 @@ cut_type: Salmon
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 3
+culinary_groups: [B, D]
 -->
 # Salmon Steak × Grill — Recipe Temperature Research
 
 ## Cut profile
 
 A salmon steak sits on a grill better than a fillet because the bone and the ring of skin hold it together, and the
-five records below all rely on that. They agree on the technique — hot grate, a few minutes a side, then finish
+six records below all rely on that. They agree on the technique — hot grate, a few minutes a side, then finish
 with the lid down — and they disagree sharply on the pull, which runs from 110 °F to 145 °F.
 
 That spread is 19 °C, and it is the most useful thing in the leaf. The two test kitchens pull at 110–125 °F and call
 it medium-rare; the two consumer pages pull at 125–145 °F; the plank record wants 145 °F and twenty to thirty
-minutes over indirect heat, which is a different dish. The leaf keeps all of them and says which is which, because
-the cut file's recommended 54 °C sits in the middle of the range and nothing here settles it.
+minutes over indirect heat, which is a different dish; and the Swedish record grills 2–3 minutes a side without a
+stated thermometer figure. The leaf keeps all of them and says which is which, because the cut file's recommended
+54 °C sits in the middle of the range and nothing here settles it.
 
 ## Styckesprofil
 
-En laxbiff ligger bättre på grill än en filé eftersom benet och skinnringen håller ihop den, och de fem underlagen
+En laxbiff ligger bättre på grill än en filé eftersom benet och skinnringen håller ihop den, och de sex underlagen
 litar alla på det. De är överens om tekniken — het rost, några minuter per sida, sedan klart med locket på — och
 oense om uttaget, som går från 110 till 145 °F. Spannet är 19 °C och det är bladets mest användbara sak. Två testkök
 tar upp vid 110–125 °F och kallar det medium-rare; två konsumentsidor tar upp vid 125–145 °F; plankunderlaget vill
-ha 145 °F och tjugo till trettio minuter över indirekt värme, vilket är en annan rätt. Bladet behåller alla och
-säger vilken som är vilken, för detaljens rekommenderade 54 °C ligger mitt i spannet och inget här avgör saken.
+ha 145 °F och tjugo till trettio minuter över indirekt värme, vilket är en annan rätt; och det svenska underlaget
+grillar 2–3 minuter per sida utan angiven termometermätning. Bladet behåller alla och säger vilken som är vilken,
+för detaljens rekommenderade 54 °C ligger mitt i spannet och inget här avgör saken.
 
 ## Source recipes
 
@@ -144,9 +147,35 @@ säger vilken som är vilken, för detaljens rekommenderade 54 °C ligger mitt i
 
 ---
 
-## Temperature discussion
+### 6. Köket.se — Grillad laxkotlett med kryddsmör och ratatouille
+**Inspired by**: https://www.koket.se/grillad-laxkotlett-med-kryddsmor-och-ratatouille (fetched 2026-12-18; publication date not shown on the page). Köket.se (TV4 recipe site); Swedish home-cooking tradition (Culinary Group D).
+**Tradition**: Northern — Swedish — **Culinary Group D** (Swedish).
+**Serves**: 4 · **Prep**: not stated · **Cook**: 2–3 min per side · **Rest**: none stated
 
-Five records, two schools.
+**Temperature guidance** (as the source states it):
+- "Pensla laxkotletterna på båda sidor med olja. Krydda med salt och peppar."
+- "Grilla 2-3 minuter på var sida. Du kan grilla på utegrill eller i grillpanna. Laxkotletter kan även stekas i stekpanna."
+- No internal temperature is given.
+
+**Ingredients**
+- 4 laxkotletter (salmon steaks)
+- Oil, to brush
+- Salt; white pepper
+- Herb butter: 125 g butter; 2 tbsp pressed lemon juice; 2 tbsp finely chopped parsley
+- Ratatouille: 1 yellow onion; 1 aubergine; 1 zucchini; 2 tbsp olive oil; 1 bunch fresh parsley; 2 tomatoes, peeled; 1 clove garlic; 0.5 pinch thyme; salt; white pepper
+
+**Method**
+1. For the herb butter, stir together the butter, lemon juice and chopped parsley. Roll into a log in greaseproof paper and keep in the freezer until serving.
+2. For the ratatouille, roughly chop the onion, aubergine and courgette and fry in the olive oil for a few minutes without browning. Add the chopped parsley, roughly cut tomatoes, crushed garlic and thyme and cook a further 5 minutes. Season with salt and pepper.
+3. Brush the salmon steaks on both sides with oil and season with salt and pepper. Grill **2–3 minutes per side**. The page says you can use an outdoor grill or a grill pan, and that salmon steaks can also be pan-fried.
+
+**What the source adds**: it is the first Group D record in this leaf, the only Swedish record, and the only one that gives a herb butter and a ratatouille alongside the grilled steak. It gives no internal temperature.
+
+---
+
+## Temperature consensus
+
+Six records, two schools.
 
 | Source | Heat | Time | Stated internal temperature |
 |---|---|---|---|
@@ -155,13 +184,32 @@ Five records, two schools.
 | The Perfect Tide | medium, lid down | 4–6 min a side | 145 °F |
 | Napoleon | 400 °F griddle | 2–4 min a side | 125–145 °F |
 | The Spruce Eats (plank) | indirect only | 20–30 min | 145 °F |
+| Köket.se (Swedish laxkotlett) | direct grill or grill pan | 2–3 min per side | not stated |
 
-**Consensus**: none on the pull. Two test kitchens say 110–125 °F for medium-rare; three consumer pages say 125–145 °F.
-What they share is the shape of the cook: sear over direct heat, finish with the lid down, and probe the centre away
+**Consensus**: none on the pull. Two test kitchens say 110–125 °F for medium-rare; three consumer pages say 125–145 °F;
+the Swedish record gives only 2–3 minutes per side and no probe target.
+What they share is the shape of the cook: direct heat on both sides, often the lid down, and probe the centre away
 from the bone. The cut's 54 °C sits between the two schools, and this leaf does not close the gap.
 
-**Group spread**: four Group B American and one Group B Canadian. No Group A, C or D grilled salmon steak was
-fetched, which matches the cut file's note that the steak has been displaced by the fillet in most traditions.
+**Group spread**: five Group B records (four American, one Canadian) and one Group D Swedish record. No Group A or C
+grilled salmon steak was fetched; those groups remain open for this leaf.
+
+## Summary
+
+Six fetched recipes document grilled salmon steaks: five Group B records from American and Canadian sources and one Swedish Group D record from Köket.se. The pull range stays wide — 110–125 °F from the two test kitchens, 125–145 °F from the consumer pages, and no thermometer target from the Swedish recipe. Direct heat, a few minutes per side, lid down and probing away from the bone are the shared technique; the leaf does not close the pull gap and remains partial on Groups A and C.
+
+## Method boundary
+
+Grilling a salmon steak over an outdoor grill, gas or charcoal grate, or in a ridged grill pan over a flame belongs here. Coated shallow frying in a pan belongs in `salmon_steak-pan_fry.md`; short bare hot-pan searing belongs in `salmon_steak-pan_sear.md`; oven baking belongs in `salmon_steak-oven_bake.md`; hot smoking over sawdust belongs in `salmon_steak-smoker.md`.
+
+## Collection status and search log
+
+- **Records:** 6; **numeric sources:** 5; **non-numeric comparators:** 1 (Köket.se).
+- **Groups:** B (America's Test Kitchen, Serious Eats, The Perfect Tide, The Spruce Eats, Napoleon) and D (Köket.se). Groups A and C are open.
+- **Searched 2026-12-18** in English (`grilled salmon steaks`), Swedish (`laxkotlett grill recept`, `grillad laxkotlett`) and Japanese/Turkish for Groups A and C. Accepted Köket.se Swedish laxkotlett. Rejected/not used: Folk o Folk Swedish grilled laxkotlett with mango (only 2–3 min per side, less complete method); Köket.se grilled laxkotlett with wild rice (similar Swedish recipe, fewer details); DinVinguide grilled laxkotlett (chef recipe, but ingredients are partly for sides and the cooking instruction is short); English and Australian grilled salmon steak pages that repeat the Group B tradition; NYT Cooking grilled salmon steaks (paywalled, ingredient list only in snippet); Turkish grilled salmon pages that use fillets, not cross-cut steak.
+- **Limits:** Groups A and C open; one non-numeric record; the leaf has no Group C or Group A example; earlier records were accepted as written and were not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Six records (five Group B, one Group D), five numeric; Groups A and C open.
 
 ## Tree position
 
