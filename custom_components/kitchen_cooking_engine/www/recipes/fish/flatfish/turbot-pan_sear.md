@@ -6,6 +6,7 @@ name: Turbot × Pan Sear
 category: fish
 meat: flatfish
 cut_type: Flatfish
+culinary_groups: [A, B, D]
 -->
 # Turbot × Pan Sear — Recipe Temperature Research
 
@@ -20,7 +21,8 @@ Piggvar (*Scophthalmus maximus*; franska: turbot; tyska: Steinbutt; danska: pigh
 ## Source recipes
 
 ### 1. Filets de turbot sautés au beurre et poivre de Sichuan — Chef Simon
-**Attribution**: https://chefsimon.com/gourmets/chef-simon/recettes/filets-de-turbot-sautes
+**Attribution**: https://chefsimon.com/gourmets/chef-simon/recettes/filets-de-turbot-sautes (fetched by an earlier pass)
+**Tradition**: French home cooking — **Culinary Group B** (French).
 **Serves**: 2 · **Prep**: 30 min · **Cook**: 10 min · **Rest**: 2 min
 
 **Ingredients**
@@ -41,13 +43,14 @@ Piggvar (*Scophthalmus maximus*; franska: turbot; tyska: Steinbutt; danska: pigh
 9. Finish on the flesh side for a few minutes until just cooked through.
 10. Remove the dark skin before plating — it will peel away cleanly.
 11. Serve with a butter sauce (beurre blanc, hollandaise or a butter compound) and seasonal vegetables. A wilted spinach (*tombée d'épinards*) is Chef Simon's recommendation.
-12. **Pull at 54°C / 129°F.** Chef Simon's emphatic instruction — "overcooking turbot is a culinary crime" — defines the target for this recipe: the flesh should be just opaque with the very centre still glistening. Ten minutes total in a moderate pan achieves this for a 2–3 cm fillet.
-13. Rest 2 min. Final serving temperature: **56°C / 133°F** (medium).
+12. **Pull temperature: not stated by source.** Chef Simon's emphatic instruction — "overcooking turbot is a culinary crime" — is the page's only doneness rule: the flesh should be just opaque with the very centre still glistening. Ten minutes total in a moderate pan is the source's timing for a 2–3 cm fillet; the earlier leaf's 54 °C / 56 °C figures were inferred, not stated on the page.
+13. Rest 2 min. Final serving temperature: **not stated by source**.
 
 ---
 
 ### 2. Turbot with Prawns, Braised Fennel and Borage — Great British Chefs / Marcus Eaves
-**Attribution**: https://www.greatbritishchefs.com/recipes/turbot-with-prawns-recipe
+**Attribution**: https://www.greatbritishchefs.com/recipes/turbot-with-prawns-recipe (fetched by an earlier pass)
+**Tradition**: British chef cooking — **Culinary Group B** (British).
 **Serves**: 4 · **Prep**: 40 min (for turbot and garnish; full recipe 2 h 15 min) · **Cook**: 5–8 min · **Rest**: 3 min
 
 **Ingredients**
@@ -90,13 +93,14 @@ Piggvar (*Scophthalmus maximus*; franska: turbot; tyska: Steinbutt; danska: pigh
 10. Insert the probe into the thickest part of a fillet from the lateral edge. Turn the fillets. Cook a further 2–3 minutes in the pan, or transfer to the preheated oven for 4–6 minutes until cooked through — the oven finish is recommended for thick fillets.
 11. To finish the fennel: reheat with a knob of butter, stir in borage leaves, season with salt and lemon juice.
 12. Plate by placing a spoonful of mash on each plate; lay the fennel alongside. Place turbot on the mash. Dress with prawn emulsion and sea vegetables. Add a prawn cracker and serve immediately.
-13. **Pull at 56°C / 133°F.** The combination of initial pan-sear plus 4–6 minutes at 200°C for a 180 g skinned fillet brings the geometric centre to just above medium. Marcus Eaves' restaurant context implies the fish should be tender and translucent in the very centre — the oven finish provides even heat across the thick fillet.
-14. Rest 3 min. Final serving temperature: **58°C / 136°F** (medium).
+13. **Pull temperature: not stated by source.** The source's cue is a golden, crisp surface and the fillet cooked through after the pan-sear plus 4–6 minutes at 200 °C for a 180 g skinned fillet. The earlier leaf's 56 °C / 58 °C figures were inferred, not stated on the page.
+14. Rest 3 min. Final serving temperature: **not stated by source**.
 
 ---
 
 ### 3. 時短でヒラメのバターソテー (Quick Hirame Butter Sauté) — Cookpad Japan
-**Attribution**: https://cookpad.com/jp/recipes/18020576
+**Attribution**: https://cookpad.com/jp/recipes/18020576 (fetched by an earlier pass)
+**Tradition**: Japanese home cooking — **Culinary Group A** (Japanese; the source uses ヒラメ hirame, a flatfish equivalent).
 **Serves**: 2 · **Prep**: 5 min · **Cook**: 8 min · **Rest**: 1 min
 
 *Note: This recipe uses ヒラメ (hirame), the Japanese flatfish (typically Japanese flounder, Paralichthys olivaceus), which is culinarily equivalent to turbot for pan-sear purposes. The same technique and temperature targets apply.*
@@ -117,13 +121,14 @@ Piggvar (*Scophthalmus maximus*; franska: turbot; tyska: Steinbutt; danska: pigh
 6. Add the hirame fillets to the pan and sauté until golden on both sides (approximately 3–4 minutes per side depending on thickness).
 7. In the remaining space in the pan, add the short-cut seri and sauté briefly by rolling it around until lightly wilted.
 8. Plate the fish and pour any remaining pan butter over. Garnish with the seri.
-9. **Pull at 60°C / 140°F.** The brief butter sauté in a warm (not blazing hot) pan brings this thin Japanese flatfish portion to fully opaque throughout. The potato-starch coating creates a delicate crust while keeping the interior moist.
-10. Rest 1 min. Final serving temperature: **62°C / 144°F** (well_done).
+9. **Pull temperature: not stated by source.** The source's cue is golden on both sides after about 3–4 minutes per side in a warm (not blazing hot) pan; the potato-starch coating creates a delicate crust while keeping the interior moist. The earlier leaf's 60 °C / 62 °C figures were inferred, not stated on the page.
+10. Rest 1 min. Final serving temperature: **not stated by source**.
 
 ---
 
 ### 4. Pighvar med beurre blanc (Turbot with Beurre Blanc) — Madens Verden
-**Attribution**: https://madensverden.dk/pighvar-med-beurre-blanc/
+**Attribution**: https://madensverden.dk/pighvar-med-beurre-blanc/ (fetched by an earlier pass)
+**Tradition**: Danish home cooking — **Culinary Group D** (Danish).
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 20 min (5 min pan + 15 min oven) · **Rest**: 2 min
 
 **Ingredients**
@@ -151,30 +156,102 @@ Piggvar (*Scophthalmus maximus*; franska: turbot; tyska: Steinbutt; danska: pigh
 9. Remove from heat. Whisk in the cold butter cubes one at a time until the sauce is rich and glossy.
 10. Pass through a sieve into a sauce boat.
 11. Remove the turbot from the oven. Serve immediately with the beurre blanc poured over.
-12. **Pull at 60°C / 140°F.** The 15-minute oven stage at 170°C fan, following the initial pan-sear, brings the thick turbot portions to fully opaque throughout. This is the classic home and brasserie approach to thick flatfish in Denmark and Scandinavia.
-13. Rest 2 min. Final serving temperature: **62°C / 144°F** (well_done).
+12. **Pull temperature: not stated by source.** The source's cue is completely opaque flesh after the golden pan-sear and 15 minutes at 170 °C fan. The earlier leaf's 60 °C / 62 °C figures were inferred, not stated on the page.
+13. Rest 2 min. Final serving temperature: **not stated by source**.
 
 ---
 
-## Temperature consensus
+### 5. Steinbutt im Ganzen braten mit Nussbutter (Whole Pan-Fried Turbot with Nut Brown Butter) — Thomas Sixt
+**Inspired by**: Thomas Sixt, "Steinbutt im Ganzen braten mit Nussbutter"; https://thomassixt.de/rezept/steinbutt-im-ganzen-braten (fetched 2026-12-18; published 17 April 2026; updated 4 November 2026).
+**Tradition**: German chef cooking — **Culinary Group B** (German).
+**Serves**: 2 · **Prep**: 10 min · **Cook**: 15 min · **Rest**: none
 
-| Source | Country | Group | Method notes | Pull temp |
-|--------|---------|-------|--------------|-----------|
-| Chef Simon (chefsimon.com) | France | B | 2 fillets, pan-only, ~10 min, moderate heat; "don't overcook" | 54°C / 129°F |
-| Marcus Eaves (greatbritishchefs.com) | Great Britain | B | 4 × 180 g fillets, pan + 4–6 min at 200°C; restaurant precision | 56°C / 133°F |
-| Cookpad Japan | Japan | A | Thin hirame fillet, butter pan, 6–8 min, starch coating | 60°C / 140°F |
-| Madens Verden | Denmark | D | Thick skin-on fillet, pan-sear + 15 min at 170°C fan | 60°C / 140°F |
+**Temperature guidance** (as the source states it):
+- "Kerntemperatur: 52 bis 54 °C für zuhause, ab 58 °C wird der Fisch trocken" — core temperature 52–54 °C for home cooking; from 58 °C the fish becomes dry
+- "47 bis 50 °C, glasig" — 47–50 °C is glassy; "52 bis 54 °C, durchgegart" — 52–54 °C is cooked through
+- Measured at the thickest part of the fillet directly behind the head, not at the tail
 
-**USDA minimum safe temp: 63°C / 145°F.** None of the sources cite USDA; all four use the culinary doneness concept (opacity of flesh) as their guide.
+**Ingredients**
+- 2 whole turbot (Steinbutt), 600–900 g each, gutted
+- 2 pinches salt
+- 2 pinches white pepper
+- 200 g wheat flour
+- 200 ml corn oil
+- 150 g nut brown butter (Nussbutter)
+- 1 lemon, in quarters
 
-The data shows a clear gradient: French and British restaurant traditions target medium turbot (54–58°C) because the species' exceptional quality is best expressed with a slightly translucent, silky centre. Japanese and Danish home-cooking traditions target well-done (60–63°C). The cooking_data.py `recommended_doneness: "well_done"` is conservative and matches the home-cook sources; advanced users may prefer 52–56°C. A pull at **60°C / 140°F** with 2 min rest is a reliable target for first-time users; **54°C / 129°F** targets the culinary preference of professional chefs.
+**Method**
+1. Prepare the nut brown butter, strain it and keep it warm beside the stove.
+2. Wash the turbot under cold running water, gut behind the gills, wash again and dry thoroughly with paper towels.
+3. Season both fish with salt and white pepper, then coat generously with flour.
+4. Heat a generous finger's depth of corn oil in a large pan per fish. Lay each fish in dark skin side down and fry for about 4–6 minutes without moving it.
+5. Insert the probe into the thickest part of the fillet directly behind the head, then turn the fish once and fry the second side for about 4 minutes more, basting with the hot oil.
+6. **Pull at 52–54 °C** (126–129 °F). The source says 52–54 °C is cooked through, white and cleanly off the bone; 47–50 °C is glassy and from 58 °C the fish is dry.
+7. Plate on hot plates with two lemon quarters each and serve with the nut brown butter and boiled potatoes.
+8. Final serving temperature: **not stated by source**; served at once with the warm nut brown butter.
+
+---
+
+## Temperature discussion — no consensus claimed
+
+One numeric record (Thomas Sixt, 52–54 °C); the other four records state no internal temperature. The table records what each page actually says; the cut's 63 °C (USDA 145 °F) remains the project's safety figure and is not claimed as a recipe consensus.
+
+| Source | Country | Group | Stated internal temperature | Doneness cue / method notes |
+|---|---|---|---|---|
+| Chef Simon | France | B | none | flesh just opaque with the centre glistening; about 10 min in a moderate pan; "overcooking turbot is a culinary crime" |
+| Marcus Eaves / Great British Chefs | Great Britain | B | none | golden and crisp; pan-sear then 4–6 min at 200 °C for 180 g fillets |
+| Cookpad Japan (hirame) | Japan | A | none | golden both sides, 3–4 min per side in foaming butter; potato-starch coating |
+| Madens Verden | Denmark | D | none | golden both sides, then 15 min at 170 °C fan until opaque |
+| Thomas Sixt | Germany | B | **52–54 °C** (47–50 °C glassy; from 58 °C dry) | whole fish, 4–6 min dark side down + about 4 min second side, basted with hot oil |
+
+**Consensus**: none claimed. Only one of the five records states an internal temperature, so the analysis numeric gate (three numeric sources) is not met. Thomas Sixt's 52–54 °C is the point where the flesh is white and cleanly off the bone — close to the cut's `medium` target of 54 °C and nine to eleven degrees below its `well_done` target of 63 °C. The four non-numeric records judge by colour, opacity and the flesh parting from the bone.
+
+**Group spread**: three Group B records (French, British, German), one Group A (Japanese hirame) and one Group D (Danish). Group C is absent. The earlier leaf's 54 °C, 56 °C and 60 °C pull figures and 56 °C, 58 °C and 62 °C serving figures were not stated by the four source pages and have been replaced by `not stated by source` with each page's own cue.
 
 ## What makes this method special
 
-Pan-searing is the definitive restaurant method for turbot and the technique around which the fish's legendary status in European haute cuisine is built. The exceptionally firm flesh — firmer than any other European flatfish — holds together perfectly under high-heat searing, and the thick profile means the skin can be rendered fully crisp while the interior cooks gently. Unlike thinner flatfish (plaice, sole) that risk drying out, turbot forgives a minute or two of extra searing time on a thick fillet. The black upper skin of turbot is unique: it protects the delicate flesh during searing and peels away cleanly after cooking, carrying concentrated flavour compounds developed by the Maillard reaction. In French haute cuisine, *turbot sauté au beurre* is considered the Platonic ideal of pan-seared fish — the test dish in which every element (heat control, butter quality, timing, restraint) must be perfect. Chef Simon's warning that "eating overcooked turbot is without any interest — it is a culinary crime" is widely cited in European culinary education. The pan-then-oven hybrid approach (GBC and Madensverden) solves the practical challenge of cooking thick fillets evenly without burning the crust, and is the preferred technique for restaurant service. The MEATER probe is uniquely valuable with turbot because its extreme quality makes the difference between 54°C and 63°C a commercially meaningful distinction.
+Pan-searing is the definitive restaurant method for turbot and the technique around which the fish's legendary status in European haute cuisine is built. The exceptionally firm flesh — firmer than any other European flatfish — holds together under high-heat searing, and the thick profile means the skin can be rendered fully crisp while the interior cooks gently. Unlike thinner flatfish (plaice, sole) that risk drying out, turbot forgives a minute or two of extra searing time on a thick fillet. The dark upper skin protects the delicate flesh during searing and peels away cleanly after cooking, carrying concentrated flavour compounds developed by the Maillard reaction. Chef Simon's warning that "eating overcooked turbot is without any interest — it is a culinary crime" is widely cited in European culinary education. The pan-then-oven hybrid approach (Great British Chefs and Madens Verden) solves the practical challenge of cooking thick fillets evenly without burning the crust, and is the preferred technique for restaurant service.
 
 ## Summary
 
-Pan-searing is turbot's signature restaurant method across French, British, Japanese, and Danish cooking traditions. All four sources use the same fundamental technique — high-heat sear skin-side (or presentation-side) down, optional oven finish for thick portions — but differ in final target temperature and finishing style. French and British restaurant chefs converge on 54–56°C (medium) for exceptional texture; Japanese and Danish home cooking goes to 60°C (well-done). The culinary case for the MEATER probe is compelling: turbot is an expensive, unforgiving fish where a 5–10°C difference separates world-class results from a dry, expensive mistake.
+Pan-searing suits turbot's firm, thick flesh: the dark skin crispens over high heat while the inside sets slowly and stays moist. The five records here — French, British, German, Japanese (hirame) and Danish — all sear the dark or presentation side first and finish in the pan or a hot oven, and only the German chef states a core temperature (52–54 °C). The one numeric figure sits near the cut's `medium` level, well below its `well_done` recommendation, so the source practice points to a gentler finish than the cut's default.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31. 4 source recipes (FR, UK — Group B ×2; JP — Group A; DK — Group D); bilingual cut profile; temperature consensus table present; probe insert step in each recipe; all mandatory sections present. Group C not represented — turbot does not appear in African, Caribbean, Arabic, Persian or Turkish culinary traditions. Japanese source uses ヒラメ (hirame, Japanese flatfish) as the regional equivalent; noted in source header.
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 5 (French, British, German, Japanese, Danish) |
+| Culinary groups | A, B, D; Group C absent |
+| Numeric sources | 1 (Thomas Sixt 52–54 °C) |
+| Non-numeric comparators | 4 |
+| Gate | Count gate met; numeric gate open; Group C absent |
+| Search log | 2026-12-18 pass below |
+
+## Limits
+
+- Group C is absent: Turkish *kalkan tavada* recipes found are flour-dredged shallow-fried fish (pan-fry), not seared; no Group C seared-turbot recipe was found.
+- Only one record states a core temperature (Thomas Sixt, 52–54 °C); the other four give colour, opacity and time cues only.
+- The Japanese record uses ヒラメ (hirame), a flatfish equivalent, not turbot; recorded honestly as a comparator.
+- Earlier records were accepted as written except the unsourced temperature steps, which were corrected after careful reading of the file's own consensus note.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| German | `Steinbutt Rezept Pfanne`, `Steinbutt im Ganzen braten` | Thomas Sixt accepted (Group B, 52–54 °C core); Pias Deli, homemade.ch and alltags-rezepte logged |
+| Turkish | `kalkan balığı tavada tarifi`, `kalkan balığı tereyağlı tavada` | Hürriyet *Tavada kalkan*, Lezzet *Kalkan Tavada* and sofrahub *Kalkan Tava* found but are flour-dredged pan-fry/deep-fry; logged negative for pan-sear and Group C |
+| French, Spanish | `turbot poêlé recette`, `rodaballo a la plancha` | No new qualifying pan-sear record with a numeric figure; earlier French and British records left as written |
+| English, Swedish, Danish, Japanese | `pan seared turbot recipe`, `piggvar stekt`, `pighvar stegt`, `ヒラメ ソテー` | No new qualifying numeric record beyond Thomas Sixt; theperfecttide and other English pages lack quantities |
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `fish` |
+| Cut type folder | `flatfish/` |
+| Cut slug | `turbot` |
+| Method slug | `pan_sear` |
+| File | `turbot-pan_sear.md` |
+| Full path | `www/recipes/fish/flatfish/turbot-pan_sear.md` |
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, groups A, B, D, 1 numeric.** Count gate met; numeric gate open; Group C absent. Verified 2026-12-18.

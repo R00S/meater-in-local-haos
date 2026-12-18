@@ -6,6 +6,7 @@ name: Turbot × Oven Bake
 category: fish
 meat: flatfish
 cut_type: Flatfish
+culinary_groups: [A, B, C, D]
 -->
 # Turbot × Oven Bake — Recipe Temperature Research
 
@@ -20,7 +21,8 @@ Piggvar (*Scophthalmus maximus*; franska: turbot; tyska: Steinbutt; danska: pigh
 ## Source recipes
 
 ### 1. Turbot on the Bone with Parsley, Lemon and Garlic Dressing — Great British Chefs / Tom Brown
-**Attribution**: https://www.greatbritishchefs.com/recipes/baked-turbot-on-the-bone-recipe
+**Attribution**: https://www.greatbritishchefs.com/recipes/baked-turbot-on-the-bone-recipe (fetched by an earlier pass)
+**Tradition**: British chef cooking — **Culinary Group B** (British).
 **Serves**: 8 · **Prep**: 40 min · **Cook**: 5–8 min at 200°C · **Rest**: 3 min
 
 **Ingredients**
@@ -57,13 +59,14 @@ Piggvar (*Scophthalmus maximus*; franska: turbot; tyska: Steinbutt; danska: pigh
 10. Check doneness by pressing the back of a spoon along the bone of the fish. If you feel resistance, the fish needs a little longer. When the flesh yields with no spring-back, it is ready.
 11. Rest for approximately 3 minutes, then peel away and discard the skins.
 12. Serve by spooning mashed potato onto each plate, lay leeks to one side, place turbot tronçon on top, drizzle herb dressing around the plate. Garnish with chopped curly parsley.
-13. **Pull at 56°C / 133°F.** Tom Brown's "no resistance" press-test along the bone corresponds to flesh at ~56–58°C — just cooked through with a moist, yielding centre. The 200°C oven for only 5 minutes is designed for 180 g bone-in tronçons, where direct oven heat from all sides reaches the centre quickly. Michelin-star context implies medium-done turbot.
-14. Rest 3 min. Final serving temperature: **58°C / 136°F** (medium).
+13. **Pull temperature: not stated by source.** Tom Brown's cue is the "no resistance" press-test along the bone: when the flesh yields with no spring-back it is ready. The 200 °C oven for only 5 minutes is designed for 180 g bone-in tronçons, and the fish rests 3 minutes before the skins are peeled away. The earlier leaf's 56 °C / 58 °C figures were inferred, not stated on the page.
+14. Rest 3 min. Final serving temperature: **not stated by source**.
 
 ---
 
 ### 2. Rombo al forno (Baked Turbot) — GialloZafferano (Italy)
-**Attribution**: https://www.giallozafferano.com/recipes/baked-turbot.html
+**Attribution**: https://www.giallozafferano.com/recipes/baked-turbot.html (fetched by an earlier pass)
+**Tradition**: Italian home cooking — **Culinary Group B** (Italian).
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 25–30 min at 200°C · **Rest**: 2 min
 
 **Ingredients**
@@ -90,13 +93,14 @@ Piggvar (*Scophthalmus maximus*; franska: turbot; tyska: Steinbutt; danska: pigh
 10. Insert the probe into the thickest part of the fish from behind the dorsal fin, angling toward the centre above the spine.
 11. Bake for 25–30 minutes at 200°C. The turbot is ready when the skin lifts cleanly away with a fork.
 12. To plate, distribute the roasted vegetables on each plate, lay the turbot fillet on top, and spoon over the cooking juices.
-13. **Pull at 60°C / 140°F.** The 25–30 minutes at 200°C for a whole 1.2–1.5 kg turbot produces fully opaque, moist flesh throughout. The "skin lifts with a fork" test corresponds approximately to 60–63°C. Italian home cooking prioritises fully cooked fish; the GialloZafferano recipe is designed for everyday family cooking.
-14. Rest 2 min. Final serving temperature: **62°C / 144°F** (well_done).
+13. **Pull temperature: not stated by source.** The source's cue is that the skin lifts cleanly away with a fork after 25–30 minutes at 200 °C for a whole 1.2–1.5 kg turbot, with fully opaque, moist flesh. The earlier leaf's 60 °C / 62 °C figures were inferred, not stated on the page.
+14. Rest 2 min. Final serving temperature: **not stated by source**.
 
 ---
 
 ### 3. 簡単★ヒラメのシンプル・オーブン焼き (Easy Simple Oven-Baked Hirame) — Cookpad Japan / 遥月
-**Attribution**: https://cookpad.com/jp/recipes/25238565
+**Attribution**: https://cookpad.com/jp/recipes/25238565 (fetched by an earlier pass)
+**Tradition**: Japanese home cooking — **Culinary Group A** (Japanese; the source uses ヒラメ hirame, a flatfish equivalent).
 **Serves**: 2–4 · **Prep**: 10 min · **Cook**: 30 min at 200°C · **Rest**: 2 min
 
 *Note: This recipe uses ヒラメ (hirame, Japanese flatfish — typically Japanese flounder, Paralichthys olivaceus, or stone flounder イシビラメ), a culinarily equivalent flatfish to turbot for oven-bake purposes. The author notes カレイや他のお魚でも良い (flounder or other fish work equally well).*
@@ -126,16 +130,17 @@ Piggvar (*Scophthalmus maximus*; franska: turbot; tyska: Steinbutt; danska: pigh
 8. Insert the probe into the thickest part of the fish (just behind the head, above the spine) from the side.
 9. Bake at 200°C for 30 minutes.
 10. When done, the flesh will naturally separate along the score lines, making it easy to serve at the table. Season the potatoes and tomatoes with salt.
-11. **Pull at 60°C / 140°F.** A whole hirame baked uncovered at 200°C for 30 minutes is taken to full doneness throughout. Japanese home-cook standard for whole baked flatfish is well-done (fully opaque, firm); 30 minutes at 200°C without foil achieves approximately 60–63°C at the thickest point.
-12. Rest 2 min. Final serving temperature: **62°C / 144°F** (well_done).
+11. **Pull temperature: not stated by source.** The source's cue is that the flesh separates naturally along the score lines after 30 minutes at 200 °C, and the fish is served at the table. The earlier leaf's 60 °C / 62 °C figures were inferred, not stated on the page.
+12. Rest 2 min. Final serving temperature: **not stated by source**.
 
 ---
 
 ### 4. Dampet pighvar (Foil-Steamed Turbot) — Madens Verden
-**Attribution**: https://madensverden.dk/dampet-pighvar/
+**Attribution**: https://madensverden.dk/dampet-pighvar/ (fetched by an earlier pass)
+**Tradition**: Danish home cooking — **Culinary Group D** (Danish).
 **Serves**: 2 (1 kg fish; double for 4 servings) · **Prep**: 10 min · **Cook**: 35–40 min at 200°C fan · **Rest**: 2 min
 
-*Note: This recipe uses the Danish technique of sealing the fish in foil with wine and herbs and baking in the oven — effectively en papillote (oven-steamed). The primary heat source is the oven; the foil traps steam from the wine and cooking juices. In cooking_data.py, turbot has no separate steam method; en papillote falls under oven_bake.*
+*Note: This recipe uses the Danish technique of sealing the fish in foil with wine and herbs and baking in the oven — effectively en papillote (oven-steamed). The primary heat source is the oven; the foil traps steam from the wine and cooking juices. The leaf files it under oven_bake because the primary heat source is the oven; the separate steam leaf covers true steam and the Turkish buğulama.*
 
 **Ingredients**
 - 1 whole turbot (*pighvar*), approximately 1 kg, gutted and rinsed
@@ -160,30 +165,168 @@ Piggvar (*Scophthalmus maximus*; franska: turbot; tyska: Steinbutt; danska: pigh
 9. Bake in the oven (or over indirect heat on the grill) for 35–40 minutes. Timing depends on the size of the fish — a 1 kg fish takes approximately 35–40 minutes.
 10. Remove from the oven. Open the foil carefully — there will be hot steam. Serve directly from the foil onto plates, scraping aside the skin and serving the moist white flesh.
 11. Note: *"Åbn pakken og server straks. Skrab skindet til side og nyd det lyse og smagfulde kød. Husk, at der er kød på begge sider af benene."* (Open the packet and serve immediately. Scrape the skin aside and enjoy the pale, flavourful flesh. Remember, there is meat on both sides of the bones.)
-12. **Pull at 60°C / 140°F.** Steaming at 200°C for 35–40 minutes in a sealed foil packet brings a 1 kg whole turbot to well-done throughout. The foil-steam environment distributes heat gently but thoroughly; 60°C pull / 62°C serving is safe and accurate for this method.
-13. Rest 2 min. Final serving temperature: **62°C / 144°F** (well_done).
+12. **Pull temperature: not stated by source.** The source's cue is to open the foil packet carefully, scrape the skin aside and serve the pale, moist flesh; the fish is ready after 35–40 minutes at 200 °C fan in a sealed foil packet. The earlier leaf's 60 °C / 62 °C figures were inferred, not stated on the page.
+13. Rest 2 min. Final serving temperature: **not stated by source**.
 
 ---
 
-## Temperature consensus
+### 5. Fırında Sebzeli Kalkan Balığı (Baked Turbot with Vegetables) — Lezzet / Selin Hıdır
+**Inspired by**: Selin Hıdır, Lezzet, "Fırında Sebzeli Kalkan Balığı Tarifi"; https://www.lezzet.com.tr/yemek-tarifleri/et-yemekleri/balik-yemekleri/firinda-sebzeli-kalkan-baligi-tarifi (fetched 2026-12-18; updated 26 November 2026).
+**Tradition**: Turkish home cooking — **Culinary Group C** (Turkish).
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 30 min · **Rest**: none
 
-| Source | Country | Group | Method notes | Pull temp |
-|--------|---------|-------|--------------|-----------|
-| Tom Brown (greatbritishchefs.com) | Great Britain | B | 180 g bone-in tronçons, 200°C, ~5 min; Michelin-star doneness check | 56°C / 133°F |
-| GialloZafferano | Italy | B | Whole fish ~1.3 kg, 200°C, 25–30 min, open dish on lemon slices | 60°C / 140°F |
-| Cookpad Japan (遥月) | Japan | A | Whole hirame, 200°C, 30 min, simple olive oil and garlic | 60°C / 140°F |
-| Madens Verden | Denmark | D | Whole fish ~1 kg, sealed foil at 200°C fan, 35–40 min (en papillote) | 60°C / 140°F |
+**Temperature guidance** (as the source states it):
+- "Önceden ısıtılmış 200 derecelik fırında 25–30 dakika, balık ve sebzeler yumuşayıncaya kadar pişirin" — bake in a preheated 200 °C oven for 25–30 minutes until the fish and vegetables are soft
+- No internal temperature; the page judges by the fish and vegetables softening in the dish
 
-**USDA minimum safe temp: 63°C / 145°F.** No source cites an internal temperature — all use the "flesh lifts from bone", "skin peels easily", or "spoon-press test" as doneness indicators.
+**Ingredients**
+- 1 whole turbot (kalkan balığı), about 800–1000 g, cleaned and filleted
+- 2 tbsp olive oil
+- 1 onion, sliced into rings
+- 1 carrot, thinly sliced
+- 1 red capia pepper, in strips
+- 1 courgette, in strips
+- 2 garlic cloves, crushed
+- 1 lemon, sliced
+- Salt and black pepper
+- 1 tsp thyme or fresh rosemary
+- ½ glass hot water or fish stock
+- Fresh parsley, to serve
 
-The only divergence is between restaurant tronçons (GBC, 5 min, ~56°C) and whole-fish home-baking (all others, 25–40 min, ~60°C). This reflects the difference in mass: a 180 g bone-in steak heats through much faster than a 1–1.5 kg whole fish. Both approaches converge on the same sensory description: firm but yielding, opaque throughout, skin lifts cleanly. A **pull temperature of 60°C / 140°F** with 2 minutes rest is the practical target for whole turbot; **56°C / 133°F** is appropriate for thin tronçons in a restaurant oven context. All oven bake methods use 200°C as the standard temperature; no source uses a lower temperature (unlike the pan_sear method where 170°C appears for finishing).
+**Method**
+1. Spread the onion, carrot, pepper and courgette on a baking tray; drizzle with olive oil and sprinkle with salt and pepper.
+2. Lay the fish on top of the vegetables, put the garlic and lemon slices inside and on top, and scatter with thyme or rosemary. Insert the probe into the thickest part of the fish.
+3. Add the hot water or fish stock to the tray; it keeps the fish from drying out and helps the vegetables soften.
+4. Bake in a preheated 200 °C oven for 25–30 minutes, until the fish and vegetables are soft.
+5. Scatter with fresh parsley and serve hot.
+6. **Pull temperature: not stated by source.** The source's cues are 200 °C for 25–30 minutes and the fish and vegetables softening.
+7. Final serving temperature: **not stated by source**.
+
+---
+
+### 6. Rodaballo al horno (Oven-Baked Turbot) — Gallina Blanca
+**Inspired by**: Gallina Blanca, "Rodaballo al horno"; https://www.gallinablanca.es/receta/rodaballo-al-horno (fetched 2026-12-18; published 3 April 2012).
+**Tradition**: Spanish home cooking — **Culinary Group B** (Spanish).
+**Serves**: 3 · **Prep**: not stated · **Cook**: 20–25 min at 180 °C (plus 10–12 min potato pre-fry) · **Rest**: 3–4 min
+
+**Temperature guidance** (as the source states it):
+- "Hornea a 180 °C, calor arriba y abajo, durante unos 20 o 25 minutos" — bake at 180 °C, top and bottom heat, for about 20–25 minutes
+- "Si tienes termómetro, el centro debe llegar al menos a 60 °C" — if you have a thermometer, the centre must reach at least 60 °C
+- "deja reposar el rodaballo 3 o 4 minutos sin tocarlo" — rest 3–4 minutes out of the oven
+
+**Ingredients**
+- 1 whole turbot (rodaballo), about 1.5 kg, cleaned
+- 1 kg Galician potatoes, peeled and sliced ½ cm thick
+- 2 glasses extra virgin olive oil, for pre-frying
+- 1 tbsp margarine or butter
+- 1 red pepper, in strips
+- 1 tsp smoked seed oil
+- 2 garlic cloves, sliced
+- 1 red onion, in fine julienne
+- 2 ripe kumato tomatoes, chopped
+- Maldon or coarse salt, to taste
+- Freshly ground black pepper, to taste
+
+**Method**
+1. Preheat the oven to 180 °C, top and bottom heat. Peel and slice the potatoes ½ cm thick, dry them, and pre-fry them in batches in the oil over medium heat for about 10–12 minutes without letting them brown; drain and spread over a lightly oiled baking tray. Season.
+2. Remove most of the oil, leaving about 3 tbsp; gently poach the sliced garlic and red onion for 6–8 minutes, then add the pepper strips and chopped tomato and sauté for 4–5 minutes. Spread the sofrito over the potatoes.
+3. Clean and dry the turbot, make 3–4 diagonal cuts in the dark skin without reaching the spine, and season both sides with salt and pepper. Lay it dark skin up on the potato bed.
+4. Dot with the margarine and drizzle with the smoked seed oil. Insert the probe into the thickest part next to the central spine.
+5. Bake at 180 °C for 20–25 minutes; start checking at 20 minutes and give at most 5 more. The fish is ready when a knife tip beside the central spine meets flesh that separates easily, white and opaque but still glossy, and the probe reads at least 60 °C.
+6. Rest 3–4 minutes out of the oven; lift the two upper fillets, remove the spine and serve with the juices from the tray.
+7. **Pull at 60 °C** (140 °F) minimum at the centre, measured with a thermometer; the source's sensory test is a knife beside the spine and white, opaque, glossy flesh.
+8. Rest 3–4 min. Final serving temperature: **not stated by source**.
+
+---
+
+### 7. Steinbutt aus dem Ofen (Oven-Baked Turbot) — HOMEMADE / Richi Kägi
+**Inspired by**: Richi Kägi, HOMEMADE, "Steinbutt aus dem Ofen"; https://www.homemade.ch/rezepte/steinbutt-aus-dem-ofen (fetched 2026-12-18; no publication date stated).
+**Tradition**: Swiss home cooking — **Culinary Group B** (German-speaking Swiss).
+**Serves**: 4 (as a main; at least 2.5 kg fish) · **Prep**: 10 min · **Cook**: 25 min for 1.5 kg, +10 min per extra kg · **Rest**: none stated
+
+**Temperature guidance** (as the source states it):
+- "Backofen auf 160° C Ober-/Unterhitze vorheizen" — preheat the oven to 160 °C top and bottom heat
+- "Ein Fisch von 1,5 Kilo braucht 25 Minuten. Für jedes Kilo mehr 10 Minuten länger im Ofen lassen" — 25 minutes for a 1.5 kg fish, 10 minutes more per extra kilo
+- "Die ideale Kerntemperatur liegt zwischen 55 und 60° C" — the ideal core temperature is between 55 and 60 °C; probe the thickest part after 20 minutes
+
+**Ingredients**
+- 1 whole turbot with skin, gutted (at least 1.5 kg; 2.5 kg for four as a main)
+- 100 ml extra virgin olive oil
+- Coarse sea salt
+- To serve: fleur de sel, olive oil or lemon olive oil, lemon quarters (amounts not stated by source)
+
+**Method**
+1. Take the turbot out of the fridge two hours before cooking. Preheat the oven to 160 °C top and bottom heat. Score the top of the fish several times with a sharp knife so the heat reaches the centre more evenly.
+2. Scatter olive oil and salt on a large baking tray, lay the fish on it and rub the top with salt and olive oil.
+3. Bake on the middle shelf for 25 minutes for a 1.5 kg fish, plus 10 minutes for each extra kilo. Insert the probe into the thickest part after 20 minutes.
+4. **Pull at 55–60 °C** (131–140 °F). The source gives 55–60 °C as the ideal core temperature and says the fish is done when the flesh is easy to lift from the bones.
+5. Push the outer bones and fins aside, pull off the skin, and lift the two upper fillets; remove the backbone and lift the two lower fillets. Season with fleur de sel and olive oil and serve with lemon quarters.
+6. Final serving temperature: **not stated by source**.
+
+---
+
+## Temperature discussion — no consensus claimed
+
+Two numeric records (Gallina Blanca, homemade.ch); the other five state no internal temperature. The table records what each page actually says; the cut's 63 °C (USDA 145 °F) remains the project's safety figure and is not claimed as a recipe consensus.
+
+| Source | Country | Group | Stated internal temperature | Doneness cue / method notes |
+|---|---|---|---|---|
+| Tom Brown / Great British Chefs | Great Britain | B | none | spoon press along the bone yields with no spring-back; 180 g tronçons, 200 °C, 5 min, rest 3 min |
+| GialloZafferano | Italy | B | none | skin lifts cleanly with a fork; whole 1.2–1.5 kg, 200 °C, 25–30 min |
+| Cookpad Japan (hirame) | Japan | A | none | flesh separates along score lines; whole hirame, 200 °C, 30 min |
+| Madens Verden | Denmark | D | none | skin scrapes off, pale moist flesh; 200 °C fan, 35–40 min in sealed foil |
+| Lezzet | Turkey | C | none | fish and vegetables soft; 200 °C, 25–30 min |
+| Gallina Blanca | Spain | B | **at least 60 °C** | centre must reach at least 60 °C; 180 °C, 20–25 min; rest 3–4 min |
+| homemade.ch | Switzerland | B | **55–60 °C** ideal core | 160 °C, 25 min for 1.5 kg +10 min per extra kg; probe after 20 min |
+
+**Consensus**: none claimed. Only two of the seven records state a core temperature, so the analysis numeric gate (three numeric sources) is not met. The two figures — Gallina Blanca's minimum 60 °C and homemade.ch's ideal 55–60 °C — sit just below or at the lower edge of the cut's `well_done` target of 63 °C and above its `medium` target of 54 °C. The earlier four records' 56 °C, 60 °C and 62 °C pull and serving figures were not stated on their pages and have been replaced by `not stated by source` with each page's own cue.
+
+**Group spread**: all four groups appear — Group B four times (British, Italian, Spanish, Swiss), Group A once (Japanese hirame), Group C once (Turkish) and Group D once (Danish).
 
 ## What makes this method special
 
-Oven baking is the democratic counterpart to pan-searing for turbot: it demands less technique, less active attention, and less risk of burning a premium fish, making it the dominant home-cooking method across northern Europe. A whole turbot baked in the oven is a showpiece dish — the large diamond shape, presented at the table still in its foil packet or on the baking tray, has the ceremonial quality of a carved roast. In Scandinavian cooking, the foil-baked whole turbot (*dampet pighvar*) is a traditional dinner-party centrepiece. In Italian coastal cooking, *rombo al forno* with seasonal vegetables is the everyday version of the same philosophy: simplicity allows the fish's naturally sweet, firm flesh to dominate. The 200°C standard appears in all four traditions without exception — this is the point at which a whole fish bakes without steaming but without burning, the crust sets, and the flesh conducts heat evenly to the centre in 25–40 minutes. The MEATER probe transforms the oven bake method for whole fish: the traditional doneness test (skin peeling, bone pressing) requires opening the oven and handling the hot fish, which collapses the steam in a foil packet or disturbs a skin that took 25 minutes to crisp. Probing from the start means the fish can be pulled at exact temperature without any interruption.
+Oven baking is the democratic counterpart to pan-searing for turbot: it demands less technique, less active attention, and less risk of burning a premium fish, making it the dominant home-cooking method across northern and southern Europe and Turkey. A whole turbot baked in the oven is a showpiece dish — the large diamond shape, presented at the table still in its foil packet or on the baking tray, has the ceremonial quality of a carved roast. In Scandinavian cooking, the foil-baked whole turbot (*dampet pighvar*) is a traditional dinner-party centrepiece; in Italian and Spanish coastal cooking, *rombo al forno* and *rodaballo al horno* on a bed of vegetables are the everyday versions of the same philosophy. The seven records use 160–220 °C: 160 °C for a slow whole fish in Switzerland, 180 °C for the Spanish potato bed, 200 °C for the British, Italian, Japanese and Turkish dishes, and 220 °C for the Danish two-stage bake. The oven is where a probe helps most on a whole fish, because the traditional tests (skin peeling, bone pressing) mean opening the oven and handling a hot fish.
 
 ## Summary
 
-Oven baking is turbot's primary home-cooking method across British, Italian, Japanese, and Danish traditions. All four sources use 200°C as the standard baking temperature. Whole fish require 25–40 minutes depending on size and method (foil vs. open); bone-in tronçons require only 5–8 minutes at the same temperature. The consensus final temperature is 60°C for whole fish (well-done, fully opaque); restaurant tronçons are taken slightly lower (56°C). The MEATER probe eliminates the need for intrusive doneness tests on a sealed foil packet or freshly-crisped skin.
+Oven baking is turbot's primary home-cooking method across British, Italian, Japanese, Danish, Turkish, Spanish and Swiss traditions. The seven records range from 180 g bone-in tronçons in 5 minutes at 200 °C to a 1.5 kg whole fish at 160 °C for 25 minutes, with 180–220 °C used for whole fish on beds of potatoes, vegetables or foil. Only two records state a core temperature (at least 60 °C in Spain, 55–60 °C in Switzerland), both near the cut's medium band rather than its 63 °C well_done target. The probe removes the need for intrusive skin and bone tests on a sealed packet or crisp skin.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31. 4 source recipes (UK, IT — Group B ×2; JP — Group A; DK — Group D); bilingual cut profile; temperature consensus table present; probe insert step in each recipe; all mandatory sections present. Group C not represented — turbot is not a traditional ingredient in African, Caribbean, Arabic, Persian, or Turkish cuisines. Japanese source uses ヒラメ (hirame, Japanese flatfish) as the regional equivalent; author confirms other fish including flounder are equivalent; noted in source header.
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 7 (British, Italian, Japanese, Danish, Turkish, Spanish, Swiss) |
+| Culinary groups | A, B, C, D — all four present |
+| Numeric sources | 2 (Gallina Blanca 60 °C minimum; homemade.ch 55–60 °C ideal) |
+| Non-numeric comparators | 5 |
+| Gate | Count gate met; all four groups present; numeric gate open |
+| Search log | 2026-12-18 pass below |
+
+## Limits
+
+- Only two of the seven records state a core temperature; the other five give time, colour and knife cues only.
+- The Japanese record uses ヒラメ (hirame), a flatfish equivalent, not turbot; recorded as a comparator.
+- The Danish record's 220 °C two-stage bake is the hottest oven in the leaf and remains an outlier against 160–200 °C elsewhere.
+- Earlier records were accepted as written except the unsourced temperature steps, which were corrected after careful reading of the file's own consensus note; the four earlier URLs were not re-fetched.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Turkish | `kalkan balığı tarifi fırın`, `fırında kalkan balığı` | Lezzet *Fırında Sebzeli Kalkan Balığı* accepted (Group C, 200 °C, 25–30 min, no internal temp); hayfene, yemek.com, sosy.co and other Turkish oven pages logged |
+| Spanish | `rodaballo receta horno` | Gallina Blanca *Rodaballo al horno* accepted (Group B, at least 60 °C); El cocinero casero, ABC, La Vanguardia, Directo al Paladar and others logged |
+| German (Swiss) | `Steinbutt Ofen`, `Steinbutt aus dem Ofen` | homemade.ch / Richi Kägi accepted (Group B, 160 °C, 55–60 °C ideal core); Pias Deli, Stern, Lüske, Thomas Sixt and others logged |
+| English, Swedish, Danish, French, Italian | `baked turbot recipe`, `piggvar ugn`, `pighvar ovn`, `turbot au four` | No new qualifying record beyond the four earlier scenes; Swedish Sjöfolket/Köket.se and Danish madklassen logged as more Group D leads |
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `fish` |
+| Cut type folder | `flatfish/` |
+| Cut slug | `turbot` |
+| Method slug | `oven_bake` |
+| File | `turbot-oven_bake.md` |
+| Full path | `www/recipes/fish/flatfish/turbot-oven_bake.md` |
+
+> ⚠️ **PARTIAL RESEARCH — 7 records, all four groups, 2 numeric.** Count gate and group coverage met; the numeric gate is open and no temperature range is claimed. Verified 2026-12-18.
