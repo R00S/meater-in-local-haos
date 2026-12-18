@@ -6,6 +6,7 @@ name: Swordfish × Charcoal Grill
 category: fish
 meat: other_sea_fish
 cut_type: Other Sea Fish
+culinary_groups: [B, C]
 -->
 # Swordfish × Charcoal Grill — Recipe Temperature Research
 
@@ -24,7 +25,7 @@ same medium/well-done split seen across the cut.
 
 ## Styckesprofil
 
-Varianten av grillning som sker över glödande kol: svärdisk får strålevärme underifrån plus
+Varianten av grillning som sker över glödande kol: svärdfisk får strålevärme underifrån plus
 rökfenoler som gasgrill aldrig ger. Två former dominerar: turkiska *izgara*-spett hållna
 10–13 cm över glöden i ~8 minuter, och hela steaks som steks 4–7 minuter per sida över ett
 tvåzonskolbädd. Det täta, icke-flaggande köttet gör spettformen möjlig — bitarna stannar på
@@ -35,6 +36,7 @@ detaljist) — samma medium/well-done-split som i resten av snittet.
 
 ### 1. Yummy Istanbul — Izgara Kılıç Kebabı (Turkish Char-Grilled Swordfish Shish Kebab)
 **Inspired by**: https://yummyistanbul.com/turkish-swordfish-shish-kebab-recipe/ (fetched 2026-10-25). Yummy Istanbul food-tours recipe library (Istanbul).
+**Tradition**: Turkish *izgara* charcoal grilling — **Culinary Group C** (Turkish).
 **Serves**: 4–6 · **Prep**: ~15 min · **Cook**: ~8 min · **Rest**: not stated
 
 **Ingredients**
@@ -53,6 +55,7 @@ detaljist) — samma medium/well-done-split som i resten av snittet.
 
 ### 2. SnS Grills — Best Swordfish Recipe: Grilled Swordfish with Lemon Caper Butter Sauce
 **Inspired by**: https://snsgrills.com/pages/swordfish (fetched 2026-10-25). SnS Grills (US charcoal-grill manufacturer) recipe site; Slow 'N Sear charcoal-kettle method.
+**Tradition**: American kettle-charcoal cooking — **Culinary Group B** (American).
 **Serves**: not stated (steaks by count) · **Prep**: dry brine 1 h–1 day · **Cook**: ~8–10 min · **Rest**: a few minutes
 
 **Ingredients**
@@ -71,6 +74,7 @@ detaljist) — samma medium/well-done-split som i resten av snittet.
 
 ### 3. North Coast Seafoods — Simple Grilled Swordfish Recipe
 **Inspired by**: https://www.northcoastseafoods.com/blogs/in-the-kitchen/simple-grilled-swordfish-recipe (fetched 2026-10-25). North Coast Seafoods (Canadian seafood retailer) cooking guide.
+**Tradition**: Canadian retail guidance — **Culinary Group B** (Canadian).
 **Serves**: not stated · **Prep**: ~15 min (incl. 20 min grill preheat) · **Cook**: ~8–9 min · **Rest**: carryover noted
 
 **Ingredients**
@@ -89,6 +93,7 @@ detaljist) — samma medium/well-done-split som i resten av snittet.
 
 ### 4. Thomas Sixt — Schwertfischfilet grillen: einfach und saftig
 **Inspired by**: https://thomassixt.de/rezept/schwertfischfilet-grillen/ (fetched 2026-10-25). German cooking-school site (chef Thomas Sixt, "Die Kochschule ohne Rezepte").
+**Tradition**: German cooking-school grilling — **Culinary Group B** (German).
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 15 min · **Rest**: optional hold at 100 °C oven
 
 **Ingredients**
@@ -149,4 +154,18 @@ measured sources agree the centre should come off at 54–58 °C for juice, with
 voice quoting the safer 63 °C line. It rewards attention: the direct phase is short, and the
 difference between a great and a ruined swordfish here is about ten degrees and two minutes.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-10-25. Four fully saved source recipes from four distinct national/regional traditions (Turkish, American, Canadian, German); 4–6-source gate and distinct-tradition gate met; every recipe has attribution, serves/prep/cook line, quantities, numbered steps and an explicit probe/endpoint line (the Turkish source publishes no temperature and says so; none inferred); consensus table covers all four sources and states the observed 54–63 °C range honestly; method-specific cut profile (skewer vs. two-zone forms); "What makes this method special" covers radiant heat, smoke deposition and the two-zone rationale; Data applied is actionable; Summary ≤4 sentences without restating the table. Culinary Groups covered here: B (US, Canada, Germany), C (Turkey); Groups A and D are leaf-level gaps, covered at cut level by the Indian/Japanese and Russian sources.
+## Collection status and search log
+
+- **Created 2026-10-25; minor update 2026-12-18.** No new record was added this pass.
+- **Searched 2026-12-18:** Turkish (*kılıçbalığı mangal ızgara tarifi*), Japanese (*めかじき 炭火焼き*), Russian (*рыба-меч на углях*) and Swedish (*svärdfisk kol*) for a Group A or Group D charcoal-grilled swordfish recipe; the hits were Group B/C duplicates or pages without full quantities.
+- **Culinary groups represented:** B (American, Canadian, German), C (Turkish). **Groups A and D are absent.**
+- **Numeric sources:** 3 of 4 (American 54–57 °C, Canadian 63 °C, German 55–58 °C). The Turkish record states no internal temperature.
+- **Rejected or logged:** the remaining search hits duplicated the American or Turkish traditions. Earlier records were accepted as written; no earlier URL was re-verified.
+
+## Limits
+
+- Groups A and D are absent from this leaf.
+- The Turkish record states no temperature; the other three are numeric.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, groups B and C.** Count gate met; analysis gate met (3 numeric, 1 non-numeric); Groups A and D absent. Updated 2026-12-18.

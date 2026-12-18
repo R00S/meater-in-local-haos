@@ -6,6 +6,7 @@ name: Swordfish × Oven Bake
 category: fish
 meat: other_sea_fish
 cut_type: Other Sea Fish
+culinary_groups: [A, B, D]
 -->
 # Swordfish × Oven Bake — Recipe Temperature Research
 
@@ -28,13 +29,14 @@ Ugnsbakning omger steaken med luft i stället för yta eller låga: de hämtade 
 använder tre konfigurationer — allt-i-ett plåtbakning med ströbrödskorpa (italiensk), en
 tvåstegs stekning följd av ugn (rysansk), en snabb glaserad bakning under grillelement
 (japansk stil) och en safig täckt bakning där fisken sjäder i sin tomatlökssås (grekisk
-*plaki*). Alla landar i 15–25 minuter vid 204–220 °C. Metodens fördel för svärdisk är
+*plaki*). Alla landar i 15–25 minuter vid 204–220 °C. Metodens fördel för svärdfisk är
 jämnhet; risken är att steg för steg närma sig opacitet utan skorpa att distrahera.
 
 ## Source recipes
 
 ### 1. Lidia — Baked Swordfish (Lidia Bastianich)
 **Inspired by**: https://lidiasitaly.com/recipes/baked-swordfish-2/ (fetched 2026-10-25). Lidia Bastianich, *Lidia's Commonsense Italian Cooking* (named chef/cookbook).
+**Tradition**: Italian sheet-pan baking — **Culinary Group B** (Italian).
 **Serves**: 6 · **Prep**: ~15 min · **Cook**: ~25 min (10 min tomatoes + 15 min fish) · **Rest**: not stated
 
 **Ingredients**
@@ -54,6 +56,7 @@ jämnhet; risken är att steg för steg närma sig opacitet utan skorpa att dist
 
 ### 2. Tokyo Recipes by Nadia (Emi Matsuyama) — Запечённая рыба-меч с мисо, майонезом и сыром (Baked Swordfish with Miso, Mayonnaise and Cheese)
 **Inspired by**: https://tokyo-recipes.com/ru/user/113/recipe/160 (fetched 2026-10-25). Tokyo Recipes by Nadia; author Emi Matsuyama describes Korean roots and Japanese-family home cooking; Japanese-style *yakumi* topping bake.
+**Tradition**: Japanese-style topping bake — **Culinary Group A** (Japanese/Korean-Japanese).
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 8–10 min · **Rest**: not stated
 
 **Ingredients**
@@ -72,6 +75,7 @@ jämnhet; risken är att steg för steg närma sig opacitet utan skorpa att dist
 
 ### 3. Povar.ru (Marina Nemets) — Меч-рыба в духовке (Swordfish in the Oven)
 **Inspired by**: https://m.povar.ru/recipes/mech-ryba_v_duhovke-56577.html (fetched 2026-10-25). Russian recipe platform Повар.ру; unattributed house recipe by Marina Nemets.
+**Tradition**: Russian two-stage sear and roast — **Culinary Group D** (Russian).
 **Serves**: 4 · **Prep**: ~15 min · **Cook**: ~14 min (2 × 2 min sear + 10 min oven) · **Rest**: not stated
 
 **Ingredients**
@@ -90,6 +94,7 @@ jämnhet; risken är att steg för steg närma sig opacitet utan skorpa att dist
 
 ### 4. The Mediterranean Dish (Suzy Karadsheh) — Greek Fish with Tomatoes and Onions (Psari Plaki)
 **Inspired by**: https://www.themediterraneandish.com/baked-greek-fish-psari-plaki/ (fetched 2026-10-25). The Mediterranean Dish (US-published Greek-food specialist). **Method lead flagged**: the source names halibut or cod as its fish and does not name swordfish; the *plaki* genre is documented here for firm fish generally and applied to this cut as a flagged lead, not as a swordfish recipe.
+**Tradition**: Greek *plaki* (US-published) — **Culinary Group B** (Greek).
 **Serves**: 6 · **Prep**: ~15 min · **Cook**: 25 min total (10 min sauce + 10–15 min bake) · **Rest**: not stated
 
 **Ingredients**
@@ -151,4 +156,19 @@ measured source puts the finish at 60–63 °C, comfortably at the well-done end
 range. Choose the oven when you want even, forgiving results or a sauce-baked dish, and a
 probe if you want it moister than "cooked through".
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-10-25. Four fully saved source recipes from four distinct national/regional traditions (Italian, Japanese/Korean-Japanese, Russian, Greek); 4–6-source gate and distinct-tradition gate met; every recipe has attribution, serves/prep/cook line, quantities, numbered steps and an explicit probe/endpoint line (three sources publish no temperature and say so; none inferred); the Greek source's non-naming of swordfish is flagged in-line as a method lead rather than passed off as a cut recipe; consensus table covers all four sources and states that the observed range rests on one measured source; method-specific cut profile covering all three oven configurations; "What makes this method special" addresses the surface-to-centre gradient physics; Data applied is actionable (adds `oven_bake`); Summary ≤4 sentences without restating the table. Culinary Groups covered here: B (Italy, Greece), A (Japan), D (Russia); Group C is a leaf-level gap, covered at cut level by the Turkish/Trinidadian/Moroccan sources.
+## Collection status and search log
+
+- **Created 2026-10-25; minor update 2026-12-18.** No new record was added this pass.
+- **Searched 2026-12-18:** Turkish (*kılıç balığı fırında tarif*, *fırında kılıç balığı sebzeli tarif*), Arabic and North African terms for a Group C oven-baked swordfish recipe; the Turkish hits were either oven-grilled skewers or a general cooking guide without full recipe quantities, so none was accepted.
+- **Culinary groups represented:** A (Japanese-style bake), B (Italian, Greek/US-published), D (Russian). **Group C is absent.**
+- **Numeric sources:** 1 of 4 (Greek *plaki* 60–63 °C). The other three state no internal temperature.
+- **Rejected or logged:** the Turkish skewer page (*Fırında Kılıç Balığı Şiş*) is an oven-grill skewer recipe, not a bake, and was left out; no Group C bake with full quantities was found. Earlier records were accepted as written; no earlier URL was re-verified.
+
+## Limits
+
+- Group C is absent from this leaf.
+- The Greek *plaki* record is a flagged method lead: the source names halibut or cod rather than swordfish.
+- Only one of four records is numeric, so the consensus rests on one measured source.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, groups A, B and D.** Count gate met; analysis gate not met (1 numeric of 4); Group C absent. Updated 2026-12-18.

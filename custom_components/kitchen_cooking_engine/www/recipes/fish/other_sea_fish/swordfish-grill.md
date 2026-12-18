@@ -6,6 +6,7 @@ name: Swordfish × Grill
 category: fish
 meat: other_sea_fish
 cut_type: Other Sea Fish
+culinary_groups: [A, B, C, D]
 -->
 # Swordfish × Grill — Recipe Temperature Research
 
@@ -24,7 +25,7 @@ grilling on chunks (India, Caribbean, Turkey) shortens the exposure per piece; w
 
 ## Styckesprofil
 
-Grillning är svärdiskens mest internationella metod: köttets täta, icke-flaggande struktur
+Grillning är svärdfiskens mest internationella metod: köttets täta, icke-flaggande struktur
 håller ihop över risten och på spett, vilket en vanlig vitfisk inte gör. Steaks på 2–3 cm
 grillas 3–7 minuter per sida på hög värme; risken är övergången från genomskinlig mitt till
 kallig torrhet, som sker snabbt över ~60 °C. De amerikanska termometerstyrda källorna drar
@@ -35,6 +36,7 @@ genomskinlighet utan termometer.
 
 ### 1. Saveur — Grilled Swordfish Kebabs (machli kebab)
 **Inspired by**: https://www.saveur.com/grilled-swordfish-kebabs-recipe/ (fetched 2026-10-25). Saveur; recipe by chef Meherwan Irani (Chai Pani Restaurant Group), featured in "6 Magnificent Indian Grilling Recipes You Can Pull Off Indoors or Outdoors."
+**Tradition**: Indian grilling — **Culinary Group A** (Indian).
 **Serves**: not stated (2 lb fish, ten 8-inch skewers) · **Prep**: ~10 min + 30 min skewer soak · **Cook**: 4–6 min · **Rest**: not stated
 
 **Ingredients**
@@ -55,6 +57,7 @@ genomskinlighet utan termometer.
 
 ### 2. Girl With The Iron Cast — Marinated Grilled Swordfish with Olive Chimichurri
 **Inspired by**: https://www.girlwiththeironcast.com/marinated-grilled-swordfish-with-olive-chimichurri/ (fetched 2026-10-25). American food blog "Girl With The Iron Cast" (Stephanie); author learned the method at a Long Island fish market.
+**Tradition**: American grilling — **Culinary Group B** (American).
 **Serves**: 2 · **Prep**: 15 min marinating · **Cook**: ~10 min · **Rest**: 10 min
 
 **Ingredients**
@@ -73,6 +76,7 @@ genomskinlighet utan termometer.
 
 ### 3. Steven Raichlen, Barbecue Bible — Trinidadian Grilled Swordfish
 **Inspired by**: https://barbecuebible.com/recipe/trinidadian-grilled-swordfish/ (fetched 2026-10-25). Steven Raichlen's Barbecue Bible (named cookbook/author); Caribbean (Trinidad) tradition, "Method: Direct grilling".
+**Tradition**: Trinidadian/Caribbean grilling — **Culinary Group C** (Caribbean).
 **Serves**: 4 · **Prep**: 2–4 h marinating (+ bakes dough rising) · **Cook**: 6–10 min · **Rest**: not stated
 
 **Ingredients**
@@ -94,6 +98,7 @@ genomskinlighet utan termometer.
 
 ### 4. Weber Grill Original (DE) — Schwertfisch-Offensive mit Tomaten-Paprika-Sauce und Oliven
 **Inspired by**: https://www.weber.com/DE/de/rezepte/fisch-schalentiere/schwertfisch-offensive-mit-tomaten-paprika-sauce-und-oliven/weber-58766.html (fetched 2026-10-25). Weber Grill Original German recipe site.
+**Tradition**: German grilling — **Culinary Group B** (German).
 **Serves**: 4 · **Prep**: 30 min · **Cook**: 15–19 min grill · **Rest**: not stated
 
 **Ingredients**
@@ -110,6 +115,28 @@ genomskinlighet utan termometer.
 
 ---
 
+### 5. Grillad svärdfisk med Passion Island salsa och rostad sötpotatis — Köket.se / Leila Lindholm (Sweden)
+**Inspired by**: Leila Lindholm, Köket.se, "Grillad svärdfisk med Passion Island salsa och rostad sötpotatis"; https://www.koket.se/leila_lindholm/varmratter/fisk_och_skaldjur/grillad_svardfisk_med_passion_island_salsa_och_rostad_sotpotatis (fetched 2026-12-18; no publication date stated).
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
+**Serves**: 8 · **Prep**: not stated · **Cook**: not timed · **Rest**: not stated
+
+**Ingredients**
+- 1.28 kg swordfish (*svärdfisk*)
+- Olive oil, flaked salt, freshly ground black pepper
+- **Salsa**: 2 mangoes; 1 papaya; 500 g cherry tomatoes on the vine; 3 avocados; 1 bunch fresh mint; juice of 2 limes; 2 tbsp olive oil; 2 dl cooked black beans
+- Roasted sweet potato, to serve (the page names it but gives no ingredients for it)
+
+**Method**
+1. Peel and dice the mango and papaya into 1 cm pieces.
+2. Halve the cherry tomatoes and dice the avocado.
+3. Chop the mint, put everything in a bowl and pour over the lime juice and olive oil. Wait with the seasoning and mixing until just before serving; mix gently and briefly so it does not become a mash.
+4. Slice the swordfish into 8 pieces and rub them with olive oil, salt and pepper.
+5. Grill the fish in a smoking-hot grill pan and serve with the salsa and roasted sweet potato.
+6. Insert the probe into the thickest part of a fish slice from the side before grilling. **Pull temperature: not stated by source.** The source's cue is the smoking-hot grill pan; it gives no time or core temperature.
+7. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Source | Tradition | Stated doneness evidence | Internal/pull temperature |
@@ -118,16 +145,17 @@ genomskinlighet utan termometer.
 | Girl With The Iron Cast (US) | American thermometer-guided | Firm yet flaky, no longer translucent; instant-read checked | **130 °F (54 °C)** pull, bands to 140–145 °F (60–63 °C); serves ~140 °F (60 °C) |
 | Raichlen (Trinidad/Caribbean) | Caribbean | 3–5 min per side, knife-pierce "cooked through" | Not stated |
 | Weber DE (Germany) | German | 5–7 min, "no longer glassy but still juicy" at the core | Not stated |
+| Köket.se / Leila Lindholm (Sweden) | Swedish | Sliced and grilled in a smoking-hot grill pan; no time stated | Not stated |
 
-Only one of the four sources (the American) publishes numbers: a **54–63 °C (130–145 °F)**
-pull window with serving at ~60 °C after rest. The other three stop at time plus a visual or
+Only one of the five sources (the American) publishes numbers: a **54–63 °C (130–145 °F)**
+pull window with serving at ~60 °C after rest. The other four stop at time plus a visual or
 tactile endpoint, so the full observed numerical range across this leaf is **54–63 °C** —
 spanning `FISH_MEDIUM` (54 °C target) to `FISH_WELL_DONE` (63 °C), with the practice-based
-"cooked through" endpoints of the Caribbean and Indian sources mapping to `well_done` by
+"cooked through" endpoints of the Caribbean, Indian and Swedish sources mapping to `well_done` by
 convention rather than measurement. The variation is driven by endpoint convention, not by
 disagreement about the fish: probe-guided sources pull early and let carryover finish the
 job; time-guided sources cook until opacity and never see a number. `recommended_doneness`
-for the method stays **`well_done`** — three of four sources cook to "cooked through", and
+for the method stays **`well_done`** — four of five sources cook to "cooked through", and
 the US source's 54–57 °C medium band is recorded as a strong tradition sitting outside it.
 
 ## What makes this method special
@@ -154,4 +182,19 @@ chalky. The sources split between probe-guided pulling at 54 °C and cooking by 
 "cooked through". Choose this method when you want crust and smoke, and keep a thermometer
 handy if you want it moist.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-10-25. Four fully saved source recipes from four distinct national/regional traditions (Indian, American, Trinidadian-Caribbean, German); 4–6-source gate and distinct-tradition gate met; every recipe has attribution, serves/prep/cook line, quantities, numbered steps and an explicit probe/endpoint line (sources publishing no temperature say so, none inferred); consensus table covers all four sources and states the observed range honestly; method-specific cut profile; "What makes this method special" addresses radiant-heat physics and flesh structure; Data applied is actionable; Summary ≤4 sentences and does not restate the table. Culinary Groups covered here: A (Indian), B (American, German), C (Trinidadian-Caribbean); Group D is a leaf-level gap, covered at cut level by the Russian oven-bake source.
+## Collection status and search log
+
+- **Created 2026-10-25; expanded 2026-12-18.** The Swedish record (Köket.se / Leila Lindholm) was added on 2026-12-18 as the first Group D record.
+- **Fetched and read (HTTP 200, 2026-12-18):** koket.se/leila_lindholm/varmratter/fisk_och_skaldjur/grillad_svardfisk_med_passion_island_salsa_och_rostad_sotpotatis (Swedish).
+- **Searched 2026-12-18:** Swedish (*grillad svärdfisk recept*), Danish and Norwegian for a Group D grilled swordfish record; the Köket.se record was accepted. Other Swedish hits (iform.se, tasteline.com) were incomplete or used tonic/fish substitutions and were logged.
+- **Culinary groups represented:** A (Indian), B (American, German), C (Caribbean), D (Swedish).
+- **Numeric sources:** 1 of 5 (American 54 °C pull, bands to 63 °C). The other four state no internal temperature.
+- **Rejected or logged:** the remaining search hits were Group B pages that duplicate the American tradition. Earlier records were accepted as written; no earlier URL was re-verified.
+
+## Limits
+
+- The Swedish record states no time or core temperature; it is a smoking-hot grill-pan method.
+- Only one of five records is numeric, so no temperature consensus range is claimed.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, groups A, B, C and D.** Count gate met; analysis gate not met (1 numeric of 5). Updated 2026-12-18.

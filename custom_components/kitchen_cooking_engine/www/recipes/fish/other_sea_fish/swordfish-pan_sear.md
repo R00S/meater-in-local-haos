@@ -6,6 +6,7 @@ name: Swordfish Steak × Pan Sear
 category: fish
 meat: other_sea_fish
 cut_type: Other Sea Fish
+culinary_groups: [A, B, C]
 -->
 # Swordfish × Pan Sear — Recipe Temperature Research
 
@@ -14,11 +15,11 @@ cut_type: Other Sea Fish
 | Field | Value |
 |-------|-------|
 | Category | `fish` |
-| Cut type folder | `white_fish/` |
+| Cut type folder | `other_sea_fish/` |
 | Cut slug | `swordfish` |
 | Method slug | `pan_sear` |
 | File | `swordfish-pan_sear.md` |
-| Full path | `docs/recipe_research/fish/white_fish/swordfish-pan_sear.md` |
+| Full path | `www/recipes/fish/other_sea_fish/swordfish-pan_sear.md` |
 
 ## Cut profile
 
@@ -43,13 +44,14 @@ translucent at the very centre, preferred by Italian and Mediterranean cooks); 5
 
 ## Styckesprofil
 
-Svärdfisk (*Xiphias gladius*, italiensk: pesce spada, turkisk: kılıçbalığı, svenska: svärdfisk, spansk: pez espada) är en stor, köttrik havsfisk med kompakt, tät, biff-liknande kött och mild, lätt söt smak. Till skillnad från de flesta vitfiskar flinkar inte svärdisk — det är ett tätt, fast kött som skärs i skivor och tillagas som en biff. Pannsearing ger bäst resultat: het panna, 3–4 minuter per sida. Innertemperatur: 57–63 °C.
+Svärdfisk (*Xiphias gladius*, italiensk: pesce spada, turkisk: kılıçbalığı, svenska: svärdfisk, spansk: pez espada) är en stor, köttrik havsfisk med kompakt, tät, biff-liknande kött och mild, lätt söt smak. Till skillnad från de flesta vitfiskar flinkar inte svärdfisk — det är ett tätt, fast kött som skärs i skivor och tillagas som en biff. Pannsearing ger bäst resultat: het panna, 3–4 minuter per sida. Innertemperatur: 57–63 °C.
 
 ## Source recipes
 
 ### 1. Griddled Swordfish with Pineapple & Chilli Salsa (inspired by BBC Good Food)
 **Inspired by**: BBC Good Food;
 bbcgoodfood.com/recipes/griddled-swordfish-pineapple-chilli-salsa (fetched 2026-04-24)
+**Tradition**: British home cooking — **Culinary Group B** (British).
 **Serves**: 4 · **Prep**: 30 min + 1 h marinating · **Cook**: 2–3 min
 
 **Ingredients**
@@ -94,6 +96,7 @@ bbcgoodfood.com/recipes/griddled-swordfish-pineapple-chilli-salsa (fetched 2026-
 ### 2. Seared Swordfish with Mango Salsa (inspired by BBC Good Food)
 **Inspired by**: BBC Good Food magazine, June 2007;
 bbcgoodfood.com/recipes/seared-swordfish-mango-salsa (fetched 2026-04-24)
+**Tradition**: British home cooking — **Culinary Group B** (British).
 **Serves**: 2 · **Cook**: 6 min
 
 **Ingredients**
@@ -125,6 +128,7 @@ bbcgoodfood.com/recipes/seared-swordfish-mango-salsa (fetched 2026-04-24)
 ### 3. Pesce Spada in Padella con Capperi e Olive / Pan-Seared Swordfish with Capers and Olives (inspired by Giallozafferano)
 **Inspired by**: Giallozafferano (Italian culinary media);
 ricette.giallozafferano.it/Pesce-spada-in-padella.html (fetched 2026-04-24)
+**Tradition**: Italian cooking — **Culinary Group B** (Italian).
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 10 min
 
 **Ingredients**
@@ -161,6 +165,7 @@ ricette.giallozafferano.it/Pesce-spada-in-padella.html (fetched 2026-04-24)
 
 ### 4. Epicurious — Pan-Roasted Swordfish Steaks with Mixed-Peppercorn Butter
 **Inspired by**: https://www.epicurious.com/recipes/food/views/pan-roasted-swordfish-steaks-with-mixed-peppercorn-butter-232695 (fetched 2026-10-25). Epicurious (Condé Nast); recipe first printed August 2005.
+**Tradition**: American cooking — **Culinary Group B** (American).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: ~15 min (3 min stovetop + 8–10 min oven) · **Rest**: while sauce is made
 
 **Ingredients**
@@ -181,6 +186,7 @@ ricette.giallozafferano.it/Pesce-spada-in-padella.html (fetched 2026-04-24)
 
 ### 5. Spain on a Fork — Pan Grilled Swordfish (Emperador a la Plancha)
 **Inspired by**: https://spainonafork.com/grilled-swordfish/ (fetched 2026-10-25). Spain on a Fork (Albert Bevia); Spanish *a la plancha* tradition — "in Spain, most fish dishes are cooked a la plancha, which means to cook on a hot surface with little or no oil."
+**Tradition**: Spanish *a la plancha* cooking — **Culinary Group B** (Spanish).
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 10 min · **Rest**: not stated
 
 **Ingredients**
@@ -198,6 +204,52 @@ ricette.giallozafferano.it/Pesce-spada-in-padella.html (fetched 2026-04-24)
 
 ---
 
+### 6. Izgara Kılıç Balığı — Reşat Balık Şefleri (Turkey)
+**Inspired by**: Reşat Balık Şefleri, "Izgara Kılıç Balığı"; https://www.resatbalik.com/post/izgara-k%C4%B1l%C4%B1%C3%A7-bal%C4%B1%C4%9F%C4%B1 (fetched 2026-12-18; published 2021-03-24).
+**Tradition**: Turkish fishmonger/chef cooking — **Culinary Group C** (Turkish).
+**Serves**: not stated (300 g fillet) · **Prep**: 10 min (+ 1 h marinating) · **Cook**: 5–6 min · **Rest**: not stated
+
+**Ingredients**
+- 300 g swordfish fillet (*kılıç balığı fileto*)
+- 1 garlic clove
+- 3 tbsp wine (*şarap*)
+- 1 tbsp olive oil
+- 1 tsp dried thyme (*kekik*)
+- 1 tsp grated lemon zest
+- 1 tsp lemon juice
+- Salt and black pepper
+
+**Method**
+1. Crush the garlic well.
+2. Mix the wine, olive oil, fresh lemon juice, lemon zest, garlic, thyme, salt and pepper in a bowl.
+3. Put the fish fillet in the marinade, cover with cling film and marinate in the refrigerator for about one hour.
+4. Cook the marinated fish in a very hot pan without moving it for 2–3 minutes, turn it and cook the other side for 2–3 minutes (5–6 minutes in total). The source gives no temperature.
+5. Insert the probe into the thickest part of the fillet from the side before cooking. **Pull temperature: not stated by source.** The source's cue is the seared surface and 5–6 minutes total in a very hot pan.
+6. Final serving temperature: **not stated by source**.
+7. Serve at once.
+
+---
+
+### 7. カジキのソテー（カジキのステーキ レモンパセリソース）— オレンジページ / 小林まさみ (Japan)
+**Inspired by**: 小林まさみ (Masami Kobayashi), オレンジページnet, "フライパンで焼くだけ簡単！『カジキのソテー』のレシピ"; https://www.orangepage.net/news-daily/27395 (fetched 2026-12-18; published 2024-04-26, updated 2025-05-24; from *Orange Page*, 2 May 2024 issue).
+**Tradition**: Japanese home cooking — **Culinary Group A** (Japanese).
+**Serves**: 2 · **Prep**: 10 min salting/resting · **Cook**: 5–6 min · **Rest**: not stated
+
+**Ingredients**
+- 2 swordfish steaks (*mekajiki no kirimi*), about 250 g
+- Salt (about 1/3 tsp), sake (1/2 tbsp), pepper, flour, salad oil (1/2 tbsp), butter (1 1/2 tbsp)
+- Lettuce leaves (3 leaves, about 70 g), lemon slices (2)
+- **Lemon-parsley sauce**: chopped parsley (2 tbsp), lemon juice (1 tbsp), water (1 tbsp), soy sauce (1/4 tsp), salt (2 pinches), sugar (2 pinches)
+
+**Method**
+1. Sprinkle the swordfish with salt and sake and leave at room temperature for 10 minutes. Pat dry, season with pepper and dust lightly with flour. Shred the lettuce and spread it on the plates. Mix the sauce ingredients except the parsley.
+2. Heat 1/2 tbsp salad oil in a frying pan over medium heat, add the fish and cook for 3–4 minutes. When browned, turn it, lower the heat and cook for about 2 minutes; lift onto the lettuce.
+3. Wipe excess oil from the pan, melt 1 1/2 tbsp butter over medium heat, add the sauce ingredients and parsley, bring briefly to a simmer and pour over the fish. Serve with the twisted lemon slices.
+4. Insert the probe into the thickest part from the side before cooking. **Pull temperature: not stated by source.** The source's cue is the golden surface after 3–4 minutes plus about 2 minutes on low heat.
+5. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Source | Pull temperature | Tradition / method |
@@ -207,12 +259,14 @@ ricette.giallozafferano.it/Pesce-spada-in-padella.html (fetched 2026-04-24)
 | Giallozafferano (Italian/Sicilian) | 55–58 °C | 3–4 min + 2–3 min on medium-high heat |
 | Epicurious (American) | 54–63 °C (130–145 °F stated band) | 3 min stovetop + 8–10 min oven, pull just shy of target |
 | Spain on a Fork (Spanish) | not stated | 3 + 2 min on a very hot plancha |
+| Reşat Balık Şefleri (Turkish) | not stated | 2–3 + 2–3 min in a very hot pan after 1 h in wine marinade |
+| Orange Page / 小林まさみ (Japanese) | not stated | 3–4 min + about 2 min, flour-dusted, butter sauce |
 
-Four of the five sources publish numbers: the full observed range is **52–63 °C (125–145 °F)**
+Four of the seven sources publish numbers: the full observed range is **52–63 °C (125–145 °F)**
 — 52–57 °C and 57–60 °C from the two British griddle recipes, 55–58 °C from the Italian
 source, and the American source's wide 130–145 °F (54–63 °C) band with an explicit "pull just
-shy and let carryover finish" instruction; the Spanish *plancha* source gives time only
-(3+2 minutes) and no temperature. Mapped to the cut file, the European cluster sits in
+shy and let carryover finish" instruction; the Spanish *plancha*, Turkish pan and Japanese sauté sources give time only
+(3+2 minutes, 5–6 minutes, and 3–4 plus about 2 minutes) and no temperature. Mapped to the cut file, the European cluster sits in
 `FISH_MEDIUM` (52–57 °C) and `FISH_MEDIUM`'s upper edge / `FISH_WELL_DONE`'s lower edge
 (57–60 °C), while the American band spans both and ends at `FISH_WELL_DONE` (63 °C). The
 divergence is convention, not disagreement: every source wants the flesh just set, no longer
@@ -241,10 +295,25 @@ very-hot 1-minute variant bets everything on timing.
 Pan searing treats a swordfish steak like a piece of meat: a very hot pan, three or four
 minutes a side, and a browned crust around a centre that is still soft. It is a very good
 match — the firm, non-flaking flesh is one of the few fish structures that survives hard
-handling and fast browning — and the five sources agree the fish should come off just set
-and moist, whether they judge by colour (the British and Italian cooks) or by thermometer
+handling and fast browning — and the seven sources agree the fish should come off just set
+and moist, whether they judge by colour (the British, Italian, Turkish and Japanese cooks) or by thermometer
 (the American). The one thing the method punishes is hesitation: the difference between a
 perfectly pink-centred swordfish and a dry one is about ten degrees and a minute or two.
 Choose it for crust and speed; have a probe ready if the stakes matter.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Widened 2026-10-25 from three to five fully saved source recipes (added Epicurious, American, and Spain on a Fork, Spanish); the 4–6-source count passes, every recipe carries attribution, serves/prep/cook line, quantities, numbered steps, a probe/endpoint line and a stated pull temperature (all five publish temperatures — none inferred), and the consensus table covers all five. The distinct-tradition gate fails on one count only: two of the five sources are British (BBC Good Food ×2, the same publisher and national tradition — labelled British/tropical and British/Caribbean by their flavour profiles, but one tradition for the gate). Both are retained rather than deleted: they are the leaf's earliest, most temperature-explicit primary sources and the gate is recorded as failed instead of passed by removing valid data. Culinary Groups covered here: B (US, UK, Italy, Spain); Groups A, C and D are leaf-level gaps, covered at cut level by the grill, charcoal-grill, braise and oven-bake leaves.
+## Collection status and search log
+
+- **Created 2026-10-25; expanded 2026-12-18.** Two records were added on 2026-12-18: Reşat Balık Şefleri (Turkish, Group C) and Orange Page / 小林まさみ (Japanese, Group A). The Tree position path was corrected from the old `white_fish/` path.
+- **Fetched and read (HTTP 200, 2026-12-18):** resatbalik.com/post/izgara-k%C4%B1l%C4%B1%C3%A7-bal%C4%B1%C4%9F%C4%B1 (Turkish), orangepage.net/news-daily/27395 (Japanese).
+- **Searched 2026-12-18:** Turkish (*kılıç balığı tavada nasıl pişirilir*), Japanese (*めかじき フライパン レシピ 切り身*), Swedish and Danish for a Group D pan-seared swordfish record. No qualifying Group D record was found.
+- **Culinary groups represented:** A (Japanese), B (British ×2, Italian, American, Spanish), C (Turkish). **Group D is absent.**
+- **Numeric sources:** 4 of 7 (British 52–57 °C and 57–60 °C, Italian 55–58 °C, American 54–63 °C band). The Spanish, Turkish and Japanese records state no internal temperature.
+- **Rejected or logged:** other American pan-sear pages (bakeitwithlove.com, americastestkitchen.com) are Group B duplicates; Turkish *levrek* pages are sea bass, not swordfish. Earlier records were accepted as written; no earlier URL was re-verified.
+
+## Limits
+
+- Two of the five Group B records are British (BBC Good Food ×2), so the distinct-tradition gate is still failed on that count.
+- Group D is absent from this leaf.
+- The Swedish profile keeps the house guidance from the cut; the four sourced figures are 52–63 °C.
+
+> ⚠️ **PARTIAL RESEARCH — 7 records, groups A, B and C.** Count gate met; analysis gate met (4 numeric, 3 non-numeric); Group D absent. Updated 2026-12-18.

@@ -6,6 +6,7 @@ name: Swordfish × Sous Vide
 category: fish
 meat: other_sea_fish
 cut_type: Other Sea Fish
+culinary_groups: [B]
 -->
 # Swordfish × Sous Vide — Recipe Temperature Research
 
@@ -24,11 +25,11 @@ crust unless you add one afterwards.
 
 ## Styckesprofil
 
-Sous vide håller svärdisk på exakt en temperatur kant till kant i 20–45 minuter; de flesta
+Sous vide håller svärdfisk på exakt en temperatur kant till kant i 20–45 minuter; de flesta
 källorna avslutar med 1–2 minuters stekning för ytsmak. Hämtade källor klusterar vid
 54,4–55,5 °C (amerikansk konsensus om medium, saftig), med två avvikare: en tysk hemmakok
 på 59 °C i 20 minuter följd av hård stekning i gjutjärn, och en amerikansk källa på 49 °C
-i 45 minuter. Svärdisk passar metoden eftersom det täta köttet håller ihop under det långa
+i 45 minuter. Svärdfisk passar metoden eftersom det täta köttet håller ihop under det långa
 badet och eftersom överkokningsrisken (kalligt över ~60 °C) är exakt vad ett temperaturlåst
 bad eliminerar. Kompromissen är ytan: ingen skorpa utan efterföljande stekning.
 
@@ -36,6 +37,7 @@ bad eliminerar. Kompromissen är ytan: ingen skorpa utan efterföljande stekning
 
 ### 1. Anova Culinary (Emily Farris & Jeff Akin) — Sous Vide Swordfish
 **Inspired by**: https://recipes.anovaculinary.com/recipe/sous-vide-swordfish-1 (fetched 2026-10-25). Anova Culinary (US precision-cooker maker); 929 ratings.
+**Tradition**: American modernist cooking — **Culinary Group B** (American).
 **Serves**: 2 · **Prep**: 15 min · **Cook**: 30 min (up to 45) + 1–2 min sear · **Rest**: 5 min
 
 **Ingredients**
@@ -54,6 +56,7 @@ bad eliminerar. Kompromissen är ytan: ingen skorpa utan efterföljande stekning
 
 ### 2. Anova Culinary (Chef Jen Carroll, Philadelphia) — Olive Oil Sous Vide Swordfish
 **Inspired by**: https://recipes.anovaculinary.com/recipe/olive-oil-sous-vide-swordfish (fetched 2026-10-25). Anova Culinary; recipe by Top Chef's Jen Carroll, framed as "very similar to an olive oil poach but much more controlled & exact".
+**Tradition**: American chef cooking — **Culinary Group B** (American).
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 30 min (+5–10 for thicker) + ≤1 min sear · **Rest**: not stated
 
 **Ingredients**
@@ -71,6 +74,7 @@ bad eliminerar. Kompromissen är ytan: ingen skorpa utan efterföljande stekning
 
 ### 3. Amazing Food Made Easy (Jason Logsdon) — Sous Vide Swordfish
 **Inspired by**: https://www.amazingfoodmadeeasy.com/info/modernist-recipes/more/sous-vide-swordfish-recipe (fetched 2026-10-25). Modernist cooking site; author of ten sous vide cookbooks.
+**Tradition**: American modernist cooking — **Culinary Group B** (American).
 **Serves**: 2 · **Prep**: 15 min · **Cook**: 15–30 min · **Rest**: not stated
 
 **Ingredients**
@@ -88,6 +92,7 @@ bad eliminerar. Kompromissen är ytan: ingen skorpa utan efterföljande stekning
 
 ### 4. Went Here 8 This — Sous Vide Swordfish with Grapefruit and Shallot Sauce
 **Inspired by**: https://www.wenthere8this.com/sous-vide-swordfish/ (fetched 2026-10-25). American food blog "Went Here 8 This".
+**Tradition**: American home cooking — **Culinary Group B** (American).
 **Serves**: not stated (2 pieces) · **Prep**: not stated · **Cook**: 45 min · **Rest**: not stated
 
 **Ingredients**
@@ -105,6 +110,7 @@ bad eliminerar. Kompromissen är ytan: ingen skorpa utan efterföljande stekning
 
 ### 5. eatdrinkcooking (toko) — crispy swordfish – krosser Schwertfisch, sous-vide
 **Inspired by**: http://eatdrinkcooking.blogspot.com/2015/03/crispy-swordfish-krosser-schwertfisch.html (fetched 2026-10-25). German home-cooking blog (German-language recipe, two-phase sous vide + cast-iron finish).
+**Tradition**: German home cooking — **Culinary Group B** (German).
 **Serves**: 4 · **Prep**: ~1 h marinating + vegetable prep · **Cook**: 20 min bath + 80 s sear · **Rest**: 2 min ice-water stop
 
 **Ingredients**
@@ -167,4 +173,18 @@ The trade is that the fish comes out of the bag uniform and ungilded, so the sea
 isn't optional if you want browning. Choose it when precision and juiciness matter more than
 smoke or char.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Five fetched source recipes meet the 4–6 count and every recipe is complete (attribution, quantities, numbered steps, stated bath/pull temperatures in all five — none inferred), but the distinct-tradition gate fails: four of the five sources are American (the swordfish sous vide recipe corpus retrieved this session was overwhelmingly US-published — Anova ×2, Amazing Food Made Easy, Went Here 8 This), with only one German source breaking the duplication. Searches for UK, French, Dutch and Australian sous vide swordfish returned nothing fetchable (one query returned zero results). The leaf is recorded rather than padded or trimmed: dropping valid sources to pass a metric or inventing traditions would both degrade the data. Culinary Groups A, C and D are absent from this leaf (Group B only). Method discovered 2026-10-25 and registered in `cooking_data.py`.
+## Collection status and search log
+
+- **Created 2026-10-25; minor update 2026-12-18.** No new record was added this pass.
+- **Searched 2026-12-18:** Swedish (*svärdfisk sous vide recept*), Dutch, French and UK terms for a sous-vide swordfish recipe outside the American and German sources; the hits were US/Canadian pages (Anova, Amazing Food Made Easy, Went Here 8 This, JustPlainCooking, Stefan's Gourmet Blog) or hybrid grill recipes, so no new tradition was accepted.
+- **Culinary groups represented:** B only (American ×4, German). **Groups A, C and D are absent.**
+- **Numeric sources:** 5 of 5 (bath settings 49–59 °C).
+- **Rejected or logged:** the Canadian and hybrid grill/sous-vide pages were not accepted as new distinct traditions; the four-American duplication is recorded, not padded. Earlier records were accepted as written; no earlier URL was re-verified.
+
+## Limits
+
+- Groups A, C and D are absent from this leaf.
+- Four of the five records are American, so the distinct-tradition gate fails.
+- The German record is the only non-US source.
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, Group B only.** Count gate met; analysis gate met (5 numeric); Groups A, C and D absent. Updated 2026-12-18.

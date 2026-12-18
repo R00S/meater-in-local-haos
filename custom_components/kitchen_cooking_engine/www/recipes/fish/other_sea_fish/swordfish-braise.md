@@ -6,6 +6,7 @@ name: Swordfish × Braise
 category: fish
 meat: other_sea_fish
 cut_type: Other Sea Fish
+culinary_groups: [A, B, C]
 -->
 # Swordfish × Braise — Recipe Temperature Research
 
@@ -25,19 +26,20 @@ Only one of four sources states a temperature (60 °C / 140 °F).
 
 ## Styckesprofil
 
-Bräsering tillagar svärdisk i en grund sås på mild värme — motsatsen till stekning: i
+Bräsering tillagar svärdfisk i en grund sås på mild värme — motsatsen till stekning: i
 stället för att skydda uteytan med skorpa skyddar vätskan insidan från att överskjuda.
 Källorna spänner fyra traditioner av samma idé: sicilianska *alla ghiotta* (korta steka,
 sedan täckt i tomat-oliv-kaparsås), madeiransk/portugisisk *estufado* (fisk stuvad 20
 minuter på tomat-vin-bas), kinesisk röd brasering (sötstark soss, här med konstant
 sousvide-bad) och marockansk *chermoula*-gryta (fisk bakad över kryddad grönsakssäng).
 Det täta köttet gör metoden möjlig: 20–35 minuter fukt vore trasigt för flaggfisk, men
-svärdisk blir kvar i tjocka, saftiga flagor. Enda mätta källan anger 60 °C (140 °F).
+svärdfisk blir kvar i tjocka, saftiga flagor. Enda mätta källan anger 60 °C (140 °F).
 
 ## Source recipes
 
 ### 1. Caroline's Cooking — Sicilian Swordfish with Olives and Capers (Pesce Spada alla Ghiotta)
 **Inspired by**: https://www.carolinescooking.com/swordfish-with-olives-and-capers-pesce-spada-alla-ghiotta/ (fetched 2026-10-25). Caroline's Cooking; classic Sicilian (also Calabrian) dish, recipe tagged Cuisine: Italian.
+**Tradition**: Italian *alla ghiotta* cooking — **Culinary Group B** (Italian/Sicilian).
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 25 min · **Rest**: not stated
 
 **Ingredients**
@@ -58,6 +60,8 @@ svärdisk blir kvar i tjocka, saftiga flagor. Enda mätta källan anger 60 °C (
 ---
 
 ### 2. Portuguese Cooking (Ana) — Peixe Espada Estufado de Madeira (Black Scabbard Stew of Madeira)
+**Inspired by**: Portuguese Cooking (Ana), "Peixe Espada Estufado de Madeira (Black Scabbard Stew of Madeira)". The earlier record has no URL line; the page was not re-verified on 2026-12-18 (verification limit).
+**Tradition**: Portuguese *estufado* cooking — **Culinary Group B** (Portuguese/Madeiran).
 **Serves**: 6 · **Prep**: ~15 min · **Cook**: ~25 min · **Rest**: not stated
 
 **Ingredients**
@@ -79,6 +83,7 @@ svärdisk blir kvar i tjocka, saftiga flagor. Enda mätta källan anger 60 °C (
 
 ### 3. Anova Culinary (Chef Nicole Poirier, San Francisco) — Sous Vide Red Braised Swordfish Steak
 **Inspired by**: https://recipes.anovaculinary.com/recipe/sous-vide-red-braised-swordfish-steak (fetched 2026-10-25). Anova Culinary recipe platform; the page frames it explicitly as "Red braising is a traditional Chinese cooking method used for all proteins, but deep water fish steaks or filets take especially well to it."
+**Tradition**: Chinese red-braise tradition (US platform) — **Culinary Group A** (Chinese).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 30 min · **Rest**: not stated
 
 **Ingredients**
@@ -99,6 +104,7 @@ svärdisk blir kvar i tjocka, saftiga flagor. Enda mätta källan anger 60 °C (
 
 ### 4. The Delicious Crescent (Roxana Begum PhD, RD) — Moroccan Fish Stew With Chermoula
 **Inspired by**: https://www.thedeliciouscrescent.com/moroccan-chermoula-fish-stew/ (fetched 2026-10-25). The Delicious Crescent; author states she learned the tagine method from her Moroccan neighbour. **Method lead flagged**: the source names firm white fish (cod, haddock, halibut, "or similar") and does not name swordfish; retained as a flagged *chermoula*-stew method lead for firm fish, not as a cut recipe.
+**Tradition**: Moroccan *chermoula* stew — **Culinary Group C** (Moroccan).
 **Serves**: 5 · **Prep**: 20 min (+ optional 1 h marinating) · **Cook**: 35 min · **Rest**: brief
 
 **Ingredients**
@@ -161,4 +167,19 @@ its own; the trade is giving up the seared surface and the firm steak bite. All 
 cook the fish through rather than to a blush, and the one that measures does so at a gentle
 60 °C. Pick this method for flavour and forgiveness, not for char.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-10-25. Four fully saved source recipes from four distinct national/regional traditions (Italian/Sicilian, Portuguese/Madeiran, Chinese red-braise, Moroccan); 4–6-source gate and distinct-tradition gate met; every recipe has attribution, serves/prep/cook line, quantities, numbered steps and an explicit probe/endpoint line (three sources publish no temperature and say so; none inferred); the Moroccan source's non-naming of swordfish is flagged in-line as a method lead rather than passed off as a cut recipe; consensus table covers all four sources and states that the observed value rests on one measured source; method-specific cut profile; "What makes this method special" addresses the ceiling-temperature physics of the liquid medium; Data applied is actionable (adds `braise`); Summary ≤4 sentences without restating the table. Culinary Groups covered here: B (Italy, Portugal), A (China), C (Morocco); Group D is a leaf-level gap, covered at cut level by the Russian oven source.
+## Collection status and search log
+
+- **Created 2026-10-25; minor update 2026-12-18.** No new record was added this pass. Record 2 (Portuguese Cooking) had no visible attribution line; a note recording the missing URL is added as a verification limit rather than an invented URL.
+- **Searched 2026-12-18:** Russian (*рыба-меч тушеная с овощами рецепт*, *рыба-меч тушеная в томатном соусе*), Polish and Swedish for a Group D braised swordfish recipe; the Russian hits were generic white-fish stews (pike-perch, cod, pollock), not swordfish.
+- **Culinary groups represented:** A (Chinese red-braise), B (Italian/Sicilian, Portuguese/Madeiran), C (Moroccan). **Group D is absent.**
+- **Numeric sources:** 1 of 4 (Anova 60 °C bath). The other three state no internal temperature.
+- **Rejected or logged:** the Russian stew recipes name other fish and were rejected; no Group D braised swordfish recipe was found. Earlier records were accepted as written; no earlier URL was re-verified.
+
+## Limits
+
+- Group D is absent from this leaf.
+- The Moroccan source is a flagged method lead: it names firm white fish, not swordfish.
+- Record 2 has no URL line in the earlier record; that is a verification limit.
+- Only one of four records is numeric, so the consensus rests on one measured source.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, groups A, B and C.** Count gate met; analysis gate not met (1 numeric of 4); Group D absent. Updated 2026-12-18.
