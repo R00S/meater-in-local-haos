@@ -6,6 +6,7 @@ name: Picanha × Pan Sear
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, D]
 -->
 # Picanha × Pan Sear — Recipe Temperature Research
 
@@ -133,6 +134,29 @@ Pannsearing är det snabbaste sättet att få picanhas fettkappa karamelliserad:
 
 ---
 
+### 6. Picanha med tabbouleh och avokadoröra (Gårdssällskapet, Sweden)
+**Source**: Gårdssällskapet, "Picanha med tabbouleh och avokadoröra", https://www.gardssallskapet.se/kottguiden/recept/picanha-med-tabbouleh-och-avokadorora (published 2019-01-21, fetched 2026-12-18)
+**Group**: D (Swedish)
+**Serves**: 4–5 · **Prep**: about 30 min total · **Cook**: about 7–8 min per side · **Rest**: not stated
+
+**Ingredients**
+- Picanha: 900 g picanha; dried herb seasoning
+- Tabbouleh: 2 dl bulgur; 1 vegetable stock cube; 250 g cherry tomatoes; 10 cm cucumber; a generous bunch flat-leaf parsley; 2 tbsp olive oil; squeezed lemon juice
+- Avocado cream: chili flakes; squeezed lime; herb salt and black pepper (from the method)
+
+**Method**
+1. Season the picanha with salt, black pepper and a little dried herb seasoning (for example basil, thyme and oregano).
+2. Heat butter and oil in a frying pan. Put the picanha in the pan and fry for about 7–8 minutes per side until it reaches an internal temperature of 58 °C.
+3. Cook the bulgur according to the packet instructions (swap the salt for a stock cube if liked) and let it cool slightly.
+4. Finely chop the tomatoes, cucumber and parsley. Mix with olive oil, lemon juice, salt and black pepper.
+5. Halve the avocados, remove the stones, scoop the flesh into a bowl and mash it with a fork. Season with herb salt, chili flakes, black pepper and a little squeezed lime.
+
+**Temperature guidance**: pan-fry about 7–8 minutes per side to an internal temperature of 58 °C. No separate serving temperature printed.
+
+**What the source adds**: a Swedish pan-fried whole picanha at 58 °C, the first Group D record in this leaf. The source lists avocado, oil and butter in the method but not their amounts in the ingredient list; it gives no rest time.
+
+---
+
 ## Temperature consensus
 
 | Record | Tradition | Doneness named | Pull | Served at |
@@ -142,10 +166,11 @@ Pannsearing är det snabbaste sättet att få picanhas fettkappa karamelliserad:
 | 3. Gordon Ramsay | British restaurant | medium-rare | 52–54 °C | 55–57 °C |
 | 4. Nobu Matsuhisa | Japanese-Brazilian | medium-rare | 52–54 °C | 55–57 °C |
 | 5. Donna Hay | Australian | medium-rare | 52–54 °C | 55–57 °C |
+| 6. Gårdssällskapet | Swedish | not named, 58 °C | 58 °C core | not stated separately |
 
-Four of five records pull at **52–54 °C** and serve at 55–57 °C. Mallmann's 50–52 °C is the exception and it is the *jugoso*
-figure; he also notes that the fat keeps rendering during the rest, which is why he pulls early. The spread on the plate is
-53–57 °C.
+Four of five early records pull at **52–54 °C** and serve at 55–57 °C. Mallmann's 50–52 °C is the exception and it is the
+*jugoso* figure; he also notes that the fat keeps rendering during the rest, which is why he pulls early. The Swedish
+record pulls at 58 °C, so the numeric pull/target range is 50–58 °C and the spread on the plate, where stated, is 53–57 °C.
 
 ## What makes this method special
 
@@ -155,5 +180,31 @@ less added fat than a lean steak does.
 
 ## Summary
 
-Pan searing picanha is a 52–54 °C pull and a 55–57 °C serve on four of five records, with the Argentine *jugoso* record 2 °C
-lower. Groups A and B are present; C and D are missing.
+Pan searing picanha is a 52–54 °C pull and a 55–57 °C serve on four of five early records, with the Argentine *jugoso*
+record 2 °C lower. The 2026-12-18 pass added the Swedish Gårdssällskapet pan-fried picanha (Group D, 58 °C core), bringing
+the leaf to six records, all numeric. Groups A, B and D are present; Group C remains open. Earlier records were accepted as
+written and not re-fetched.
+
+## Method boundary
+
+This leaf covers recipes cooked to target in the pan, whether a hot-fat sear or butter-basted finish. Recipes that start
+in the pan and finish in the oven belong in `picanha-oven_roast.md`; breaded or deep-fried pan recipes are not pan searing.
+Pan-fried or shallow-fried recipes are not pan searing and belong in a separate `pan_fry` leaf where a cut has one, not in
+this leaf. Picanha has no pan-fry leaf; record 6 (Gårdssällskapet) is kept here as the pan-cooked record, and any future
+shallow-fried or breaded recipe belongs in a separate pan-fry leaf.
+
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-18. Searched 2026-12-18 in Turkish and Swedish for missing groups. Accepted Gårdssällskapet Swedish pan-fried picanha (Group D, 58 °C). Rejected/not used: Turkish picanha pages (Tarif Dolabı) give grill and oven options and are recorded in the oven leaf; Turkish guide pages without quantities; no qualifying Group C pan-sear picanha recipe found.
+- **Limits:** Group C open; record 6 lists avocado, oil and butter in the method without ingredient amounts, gives no rest time and no serving temperature; records 1–5 are book citations without URLs.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `picanha` |
+| Method slug | `pan_sear` |
+
+> ⚠️ **PARTIAL RESEARCH — Groups and numeric counts are recorded in the cut file.**

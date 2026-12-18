@@ -6,6 +6,7 @@ name: Picanha × Charcoal Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, D]
 -->
 # Picanha × Charcoal Grill — Recipe Temperature Research
 
@@ -143,6 +144,35 @@ Picanha over live charcoal is the definitive Brazilian *churrasco* preparation �
 
 ---
 
+### 7. Grillad picanha på Big Green Egg (Big Green Egg Sverige, Sweden)
+**Source**: Big Green Egg Sverige, "Grillad picanha", https://www.biggreenegg.eu/se/inspiration/recept/grillad-picanha (published 2021-05-11, fetched 2026-12-18)
+**Group**: D (Swedish)
+**Serves**: 6 · **Prep**: 15 min · **Cook**: about 80 min · **Rest**: about 10 min
+
+**Ingredients**
+- 1 rostlock med kappa (picanha), about 1.2 kg
+- 2 cloves fresh garlic
+- 1 sprig thyme
+- 1 sprig rosemary
+- 1 tbsp olive oil
+- sea salt flakes
+- freshly ground black pepper
+
+**Method**
+1. Light the charcoal in the Big Green Egg and heat it with the convEGGtor, a drip pan and the grid on top to 140 °C.
+2. Score a crosshatch into the fat cap. Peel and crush the garlic cloves and chop them finely. Strip and chop the thyme and rosemary leaves.
+3. Rub the meat all over with olive oil, garlic and herbs. Season with sea salt flakes and freshly ground black pepper.
+4. Put the meat fat-cap up on the grid, insert the probe into the centre, close the lid and cook at 140 °C for about 60 minutes until the core reaches 48 °C.
+5. Take the meat out, cover it loosely with aluminium foil and let it rest. Remove the grid, drip pan and convEGGtor, fit the cast iron grid and raise the Egg to 200 °C.
+6. Put the meat back on the grid fat-cap down and grill it crisp for about 2–3 minutes, moving it often and turning it briefly on the meat side.
+7. Take the picanha out and rest it about 10 minutes, loosely covered with foil, before slicing.
+
+**Temperature guidance**: 48 °C core target in the 140 °C covered kamado stage (about 60 min), then a 2–3 minute crisp sear fat-cap down at 200 °C. No final serving temperature is printed.
+
+**What the source adds**: a Swedish charcoal kamado recipe that pulls at 48 °C before a short high-heat sear on the cast iron grid; it uses the Swedish retail name *rostlock med kappa* and gives the first Group D record in this leaf.
+
+---
+
 ## Temperature consensus
 
 | Record | Tradition | Doneness named | Pull | Served at |
@@ -153,10 +183,9 @@ Picanha over live charcoal is the definitive Brazilian *churrasco* preparation �
 | 4. Bobby Flay | American | medium-rare | 52 °C | 54–56 °C |
 | 5. Nobu Matsuhisa | Japanese-Brazilian | medium-rare | 50–52 °C | 54–56 °C |
 | 6. ICA | Swedish | medium-rare, no figure | none printed | none printed |
+| 7. Big Green Egg Sverige | Swedish kamado | not named (48 °C core before sear) | 48 °C core | none printed |
 
-Five records pull between **49 and 52 °C** and all five serve at **54–56 °C** — the tightest agreement in the cut. The
-carryover from a charcoal fire is the reason the pulls sit 3–5 °C under the plate. ICA's Swedish page grills the meat whole
-and then in slices and prints no core figure at all, only "until medium rare".
+Six numeric records pull between **48 and 52 °C** and the five that print a serving figure serve at **54–56 °C** — the tightest agreement in the cut. The carryover from a charcoal fire is the reason the five book-record pulls sit 3–5 °C under the plate; Big Green Egg pulls at 48 °C and finishes with a 200 °C crisp sear without printing a final figure. ICA's Swedish page grills the meat whole and then in slices and prints no core figure at all, only "until medium rare".
 
 ## What makes this method special
 
@@ -166,5 +195,27 @@ ponzu, or ICA's Swedish dip sauce — and in whether the meat is grilled whole o
 
 ## Summary
 
-Charcoal grilling is the picanha method with the tightest consensus: 49–52 °C at the pull, 54–56 °C on the plate, five
-records. Groups A and B are present; C and D are missing from this leaf.
+Charcoal grilling is the picanha method with the tightest consensus: 48–52 °C at the pull, 54–56 °C on the plate. The
+2026-12-18 pass added the Swedish Big Green Egg kamado record (Group D, 48 °C core before a 200 °C sear), bringing the leaf
+to seven records (six numeric, one non-numeric). Groups A, B and D are present; Group C remains open. Earlier records were
+accepted as written and not re-fetched.
+
+## Method boundary
+
+This leaf covers charcoal and wood-ember cooking, including kamado and direct-on-coals recipes. Gas grill and general grill recipes belong in `picanha-grill.md`; oven and pan recipes sit in their own leaves.
+
+## Collection status and search log
+
+- **Collection:** records 1–6 accepted as written and not re-fetched on 2026-12-18. Searched 2026-12-18 in Swedish, Turkish, Japanese and Danish for charcoal picanha. Accepted Big Green Egg Sverige Swedish kamado recipe (Group D, charcoal, 48 °C core then 200 °C sear). Rejected/not used: Turkish picanha pages (Tarif Dolabı) do not name charcoal fuel and are recorded in the oven leaf; Swedish grill pages without full quantities or tied to gas; no qualifying Group C charcoal picanha recipe found.
+- **Limits:** Group C open; ICA prints no temperature; records 1–5 are book citations without URLs; Big Green Egg states no final serving temperature and no charcoal weight; the Argentine/Brazilian records are not assigned to Group C because Brazil and Argentina are not named in the A–D definitions.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `picanha` |
+| Method slug | `charcoal_grill` |
+
+> ⚠️ **PARTIAL RESEARCH — Groups and numeric counts are recorded in the cut file.**
