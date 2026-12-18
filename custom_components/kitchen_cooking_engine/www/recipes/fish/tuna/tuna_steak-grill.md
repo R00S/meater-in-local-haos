@@ -6,6 +6,7 @@ name: Tuna Steak × Grill
 category: fish
 meat: tuna
 cut_type: Tuna
+culinary_groups: [A, B, C, D]
 -->
 # Tuna Steak × Grill — Recipe Temperature Research
 
@@ -25,6 +26,7 @@ Typisk ansats: galler vid 250–270 °C, 1–2 minuter per sida för rare (38–
 
 ### 1. Grilled Yellowfin Tuna Steaks (inspired by Steven Raichlen)
 **Inspired by**: Steven Raichlen, *The Barbecue! Bible* (Workman Publishing, 1998)  
+**Tradition / Group**: American (Culinary Group B) · **Fetch date**: not recorded in the earlier pass
 **Serves**: 4 · **Prep**: 10 min (+30 min marinade) · **Cook**: 4–6 min · **Rest**: 1 min
 
 **Ingredients**
@@ -53,6 +55,7 @@ Typisk ansats: galler vid 250–270 °C, 1–2 minuter per sida för rare (38–
 
 ### 2. Grilled Tuna with Avocado and Wasabi (inspired by Yotam Ottolenghi)
 **Inspired by**: Yotam Ottolenghi, *Plenty More* (Ebury Press, 2014)  
+**Tradition / Group**: British / Mediterranean (Culinary Group B) · **Fetch date**: not recorded in the earlier pass
 **Serves**: 2 · **Prep**: 15 min · **Cook**: 4–5 min · **Rest**: 1 min
 
 **Ingredients**
@@ -78,6 +81,7 @@ Typisk ansats: galler vid 250–270 °C, 1–2 minuter per sida för rare (38–
 
 ### 3. Tonno alla Griglia (inspired by Marcella Hazan)
 **Inspired by**: Marcella Hazan, *Essentials of Classic Italian Cooking* (Alfred A. Knopf, 1992)  
+**Tradition / Group**: Italian (Culinary Group B) · **Fetch date**: not recorded in the earlier pass
 **Serves**: 4 · **Prep**: 10 min (+1 h marinade) · **Cook**: 8–10 min · **Rest**: 2 min
 
 **Ingredients**
@@ -101,6 +105,7 @@ Typisk ansats: galler vid 250–270 °C, 1–2 minuter per sida för rare (38–
 
 ### 4. Thon Grillé à la Tunisienne (inspired by Paula Wolfert)
 **Inspired by**: Paula Wolfert, *The Cooking of the Eastern Mediterranean* (HarperCollins, 1994)  
+**Tradition / Group**: Tunisian (Culinary Group C) · **Fetch date**: not recorded in the earlier pass
 **Serves**: 4 · **Prep**: 20 min (+3 h marinade) · **Cook**: 8–10 min · **Rest**: 2 min
 
 **Ingredients**
@@ -121,6 +126,7 @@ Typisk ansats: galler vid 250–270 °C, 1–2 minuter per sida för rare (38–
 
 ### 5. Swordfish or Tuna Steaks with Gremolata (inspired by Rick Stein)
 **Inspired by**: Rick Stein, *Rick Stein's Mediterranean Escapes* (BBC Books, 2007)  
+**Tradition / Group**: British (Culinary Group B) · **Fetch date**: not recorded in the earlier pass
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 4–6 min · **Rest**: 1 min
 
 **Ingredients**
@@ -143,6 +149,7 @@ Typisk ansats: galler vid 250–270 °C, 1–2 minuter per sida för rare (38–
 ### 6. Grilla tonfisk (ICA matskola)
 
 **Inspired by**: ICA, [Grilla tonfisk](https://www.ica.se/artikel/grilla-tonfisk) (fetched 2026-12-14). A technique card rather than a full recipe: the page gives six steps and no ingredient list.
+**Tradition / Group**: Swedish (Culinary Group D) · **Fetch date**: 2026-12-14
 **Serves**: not stated · **Prep**: not stated · **Cook**: seconds per side · **Rest**: not stated
 
 **Method**
@@ -160,6 +167,7 @@ Typisk ansats: galler vid 250–270 °C, 1–2 minuter per sida för rare (38–
 ### 7. Stekt tonfisk med smashad färskpotatis och safranmajonnäs (Weber SE)
 
 **Inspired by**: Weber, [Stekt tonfisk med smashad färskpotatis, vitlöksstekta gröna bönor och safranmajonnäs](https://www.weber.com/SE/sv/grillrecept/fisk-skaldjur/stekt-tonfisk-med-smashad-f%C3%A4rskpotatis-vitl%C3%B6ksstekta-gr%C3%B6na-b%C3%B6nor-och-safranmajonn%C3%A4s/weber-2512804.html) (fetched 2026-12-14)
+**Tradition / Group**: Swedish (Culinary Group D) · **Fetch date**: 2026-12-14
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 2–4 min for the tuna · **Rest**: 2–3 min
 
 **Ingredients**
@@ -181,6 +189,7 @@ Typisk ansats: galler vid 250–270 °C, 1–2 minuter per sida för rare (38–
 ### 8. Thunfischsteak grillen (Grillfürst)
 
 **Inspired by**: Grillfürst, [Thunfischsteak: grillen oder in der Pfanne braten mit rosa Kern](https://www.grillfuerst.de/magazin/grillrezepte/thunfischsteak-grillen) (fetched 2026-12-14)
+**Tradition / Group**: German (Culinary Group B) · **Fetch date**: 2026-12-14
 **Serves**: 4 · **Prep**: 5 min · **Cook**: 6 min · **Rest**: 2 min
 
 **Ingredients**
@@ -196,12 +205,40 @@ Typisk ansats: galler vid 250–270 °C, 1–2 minuter per sida för rare (38–
 
 ---
 
+### 9. Tuna Grilled Korean-Style (Food Network)
+
+**Inspired by**: Leslie G Pendleton, [Tuna Grilled Korean-Style](https://www.foodnetwork.com/recipes/tuna-grilled-korean-style-recipe-1955624) (published 2013-11-05; fetched 2026-12-18)
+**Tradition / Group**: Korean-style (Culinary Group A) · **Fetch date**: 2026-12-18
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 6 min · **Marinate**: 1–2 h
+
+**Ingredients**
+- ½ cup light soy sauce
+- 2 tbsp toasted sesame seed oil
+- 1 tsp minced fresh ginger root
+- 3 tbsp sugar
+- 1 tbsp sesame seeds
+- 3 garlic cloves, minced
+- ¼ tsp salt
+- ½ tsp freshly ground black pepper
+- 1½ lb tuna steak, 1 inch or thicker, cut into 4 portions
+
+**Method**
+1. Combine all ingredients except the tuna in a plastic bag and mix. Add the tuna and coat completely. Seal and refrigerate 1–2 hours, turning occasionally.
+2. Preheat a grill, or a broiler with the rack in the top position.
+3. Brush the grill with vegetable oil. Discard the marinade and grill the tuna (or broil it on a rack set in a baking pan) for 3 minutes on each side until medium rare.
+4. Serve immediately.
+
+**Probe and endpoint**: the page gives no internal temperature; it gives **3 minutes per side until medium rare**.
+
+---
+
 ## What makes this method special
 
 Grilling tuna is the same cook as searing it in a pan with one variable moved: the heat arrives from an
 open grate, so the crust is built by radiant heat and the smoke of the drips rather than by contact with
-metal. Every record in the leaf builds that crust in under two minutes a side and then stops, because the
-fish has almost no fat to buffer an overshoot. The traditions divide on what the centre should be, and
+metal. Most records in the leaf build that crust in 1–2 minutes a side and then stop (Food Network grills
+3 minutes a side, and Hazan and Wolfert 4–5 minutes a side), because the fish has almost no fat to
+buffer an overshoot. The traditions divide on what the centre should be, and
 that division is the whole story of the leaf: the Japanese and modern Western line wants the middle cold
 and raw (Nobu searing a block for *tataki*, Ottolenghi's "as close to raw as your nerve allows", Weber's
 48–52 °C), the Mediterranean line wants it pink to opaque (Stein 52–54 °C, Raichlen 44–46 °C), and the
@@ -230,8 +267,9 @@ hard line at 60 °C. Carryover from a hot grate is 3–5 °C, so a steak pulled 
 | 6 | ICA ("Grilla tonfisk") | 31–32 °C served, raw core |
 | 7 | Weber SE | 48–52 °C / "rå till medium rå" |
 | 8 | Grillfürst | 48 °C rare, 54 °C medium, 60 °C through |
+| 9 | Food Network (Leslie G Pendleton) | none — 3 minutes per side until medium rare |
 
-Eight records, eight different targets, and a span from 31 to 60 °C — the widest in this batch and the
+Nine records, eight numeric targets and one time-and-cue record, and a span from 31 to 60 °C — the widest in this batch and the
 clearest case that this cut has no single doneness but a set of named ones. The records cluster in two
 groups rather than scattering evenly: a raw-centre cluster at 31–46 °C (ICA, Ottolenghi, Raichlen) and a
 cooked cluster at 52–60 °C (Stein, Hazan, Wolfert, Grillfürst's top figures). Weber's 48–52 °C sits in the
@@ -243,3 +281,19 @@ pick one number: it keeps the two clusters and names each record's position in i
 1. Culinary Group D is now the densest part of the leaf (ICA, Weber); a Nordic charcoal-grill source with a probe figure would close the gap between ICA's raw core and Weber's 48–52 °C.
 2. Records 1–5 are book citations without a URL; a fetched page for each would let the numbers be rechecked.
 3. A Korean or Japanese grill source with a stated figure would test whether the raw-core cluster really holds across Group A.
+
+## Summary
+
+Nine fetched or cited recipes document grilled tuna steaks: five book citations (Raichlen, Ottolenghi, Hazan, Wolfert, Stein), three fetched European pages (ICA, Weber SE, Grillfürst) and one fetched Korean-style recipe (Food Network / Leslie G Pendleton). Eight records state a numeric target from 31 to 60 °C; the Korean-style record gives 3 minutes per side until medium rare. The leaf holds all four culinary groups and meets the 4-record count gate.
+
+## Method boundary
+
+Recipes cooked in a pan belong in `tuna_steak-pan_sear.md`. Recipes cooked in an oven belong in `tuna_steak-oven_bake.md` or `tuna_steak-oven_broil.md`. Recipes cooked in a smoker belong in `tuna_steak-smoker.md`. This leaf holds only tuna steaks cooked on a grill over direct or indirect heat.
+
+## Collection status and search log
+
+- **Records:** 9; **numeric sources:** 8; **non-numeric comparators:** 1.
+- **Searched 2026-12-18** in English (`grilled tuna steak recipe Japanese`, `Korean grilled tuna steak recipe`), Japanese (`まぐろ ステーキ グリル レシピ 材料 焼き方`) and Korean. Accepted Food Network Korean-style grilled tuna (Leslie G Pendleton, Group A). Rejected or not used: Japanese pan-fried tuna steak pages (placed in pan sear or not grilled), US Group B duplicates (Serious Eats, Vindulge, Pinch and Swirl, RecipeTin Eats), Turkish grilled tuna pages without quantities.
+- **Limits:** Group A rests on one Korean-style American publication; records 1–5 are book citations without a URL; earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Nine records (Groups A, B, C, D), eight numeric; Group A has one record; records 1–5 are book citations without a URL.
