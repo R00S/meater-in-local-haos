@@ -15,6 +15,7 @@ doneness:
   target_f: 122
   min_c: 50
   min_f: 122
+culinary_groups: [A, B, C, D]
 -->
 # Tomahawk × Oven Roast — Recipe Temperature Research
 
@@ -132,6 +133,64 @@ Ugnsstekning av tomahawk är omvänd searing i sin renaste form: låg ugn först
 
 ---
 
+### 5. Tomahawk steak i ovn ved 120 grader og brunet på pande med smør (MadGuru, Denmark)
+**Source**: Christian Nielsen (editor), MadGuru, *Tomahawk steak i ovn ved 120 grader og brunet på pande med smør*, https://madguru.dk/opskrift/tomahawk-steak-i-ovn-ved-120-grader-og-brunet-paa-pande-med-smoer/ (published 2026-11-30, fetched 2026-12-18)
+**Serves**: 4 · **Prep**: 1–2 h tempering · **Cook**: about 1 h oven at 110–120 °C + 6 min sear · **Rest**: 10–15 min
+
+**Ingredients**
+- 1 tomahawk steak, 1.2–1.5 kg
+- 1 tbsp (15 g) coarse salt
+- 1 tsp (5 g) freshly ground pepper
+- 50 g butter
+- 2 garlic cloves (10 g)
+- 3 sprigs fresh thyme
+- 1 tbsp neutral oil
+
+**Method**
+1. Take the tomahawk out of the fridge 1–2 hours ahead, pat it dry and season all sides with salt and pepper.
+2. Preheat the oven to 110–120 °C. Put the tomahawk on a rack over a baking tray and insert a thermometer into the thickest part of the meat, not into the gap between meat and bone.
+3. Bake until the core is about 50 °C; the source says this often takes about an hour, but follow the thermometer.
+4. Take it out and rest 5 minutes while a large cast-iron pan heats until glowing with the oil.
+5. Sear the tomahawk 1–2 minutes per side and on the thick edges. Add the butter, crushed garlic and thyme, and spoon the butter over the meat.
+6. Rest 10–15 minutes loosely covered. Cut the rib free and slice across the grain.
+
+**Pull / target**: **about 50 °C (122 °F)** out of the oven. After the sear and rest the core is **52–54 °C (126–129 °F) for red** and **56–58 °C (131–136 °F) for medium**. Final serving temperature: **52–54 °C red, 56–58 °C medium after rest**.
+
+**What the source adds**: a Danish Group D oven reverse-sear record with full quantities; it bakes at 110–120 °C to a 50 °C core, finishes in a cast-iron pan with butter, garlic and thyme, and gives explicit red and medium figures after the 10–15-minute rest.
+
+---
+
+### 6. 特大トマホークステーキのグリル～オリーブ香る３種のソース～ (J-オイルミルズ, Japan)
+**Source**: J-オイルミルズ (JOYL), *特大トマホークステーキのグリル～オリーブ香る３種のソース～*, https://www.j-oil.com/recipe/article/recipe_002624.html (undated, fetched 2026-12-18)
+**Serves**: not stated (1 kg bone-in rib roast) · **Prep**: not stated · **Cook**: sear + 10 min at 180 °C, rest 10 min, repeated twice, then 10 min more in the oven
+
+**Ingredients**
+- About 1 kg bone-in rib roast (骨付きリブロース), tomahawk cut
+- 15 g serba chico (セルバチコ)
+- 1 potato
+- 1 sprig rosemary
+- 1 wedge lemon
+- 1 tbsp brandy
+- A little flour
+- Salt and black pepper
+- AJINOMOTO olive oil, as needed, plus extra virgin olive oil to finish
+- **Wasabi ponzu sauce**: 50 ml ponzu; 50 g olive oil; 15 g wasabi
+- **Garlic butter sauce**: 30 g minced garlic; 10 g minced parsley; 50 g unsalted butter; 2 tbsp olive oil; ½ tsp salt
+- **Red wine sauce**: ¼ onion, minced; 100 ml red wine; 2 tbsp olive oil; 1 tsp whole-grain mustard; 1 tsp honey; 1 tsp tomato ketchup; 1 tsp Worcestershire sauce; a pinch of consommé granules
+
+**Method**
+1. Season the beef with salt and black pepper, sear the surface well and scent it with brandy. Bake in an oven at 180 °C for 10 minutes, rest 10 minutes, and repeat this twice; finish with 10 minutes in the oven, check the doneness and add a few minutes if needed.
+2. Cut the potato into pieces and boil in salted water for 7 minutes. Dry and lightly dust with salt and flour.
+3. Line a tray with baking paper, drizzle olive oil and heat the tray in the 180 °C oven. When the oil is hot, add the potato and rosemary and roast about 30 minutes until coloured.
+4. Make the three sauces: mix the wasabi ponzu ingredients; fry the garlic and add the garlic butter ingredients; fry the onion, add the red wine and reduce a little, then add the red wine sauce ingredients.
+5. Plate the beef, potatoes and serba chico; add lemon and the sauces, and finish with a drizzle of extra virgin olive oil.
+
+**Pull / target**: **not stated by source** — doneness is judged by the repeated 180 °C bake and rest and checked at the end. Final serving temperature: **not stated separately**.
+
+**What the source adds**: the first Japanese Group A oven record; it sears the beef, then bakes and rests in repeated 10-minute stages at 180 °C, and serves it with three sauces. It gives no internal temperature.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Oven or low-heat stage | Stated pull | Stated final |
@@ -140,12 +199,34 @@ Ugnsstekning av tomahawk är omvänd searing i sin renaste form: låg ugn först
 | Australian reverse sear (RecipeTin Eats) | 140 °C / 120 °C fan, 40–45 min | 50 °C, sear to 55 °C | 57 °C after rest |
 | Italian grill with warm rest (GialloZafferano) | grilled, then 10 min covered | 53 °C | 55–60 °C |
 | South African reverse sear (Woolworths TASTE) | 120 °C oven or indirect braai, 45–60 min | 50–52 °C | not printed |
+| Danish oven reverse sear (MadGuru) | 110–120 °C, about 1 h | 50 °C | 52–54 °C red; 56–58 °C medium |
+| Japanese oven-sear (J-OL) | 180 °C, sear then repeated 10 min bake + 10 min rest, final 10 min | not stated | not stated |
 
-All four fetched sources converge on the same two-stage logic and on a pull in the low 50s:
+The five numeric sources converge on the same two-stage logic and on a pull in the low 50s:
 50–55 °C out of the first stage, then a hard sear and a rest that add the remaining degrees to
-55–60 °C. The first-stage temperature is not what they agree on — it ranges from 90 °C to
+52–60 °C. The first-stage temperature is not what they agree on — it ranges from 90 °C to
 140 °C — because for a steak this thick the interior is driven by time at a low ambient
 temperature rather than by a single setting; the German page simply holds it longer at the lowest
-setting. Nothing in the four supports holding past 60 °C for medium-rare, and only the German
-page gives a time without a probe figure as its primary endpoint, which is why it is the least
-reliable of the four for this cut.
+setting. The Danish page gives 52–54 °C red and 56–58 °C medium after the sear and rest; the
+Japanese page prints no internal temperature, so it is kept as a non-numeric comparator. Nothing
+in the five numeric records supports holding past 60 °C for medium-rare, and only the German page
+gives a time without a probe figure as its primary endpoint.
+
+## What makes this method special
+
+The oven gives a thick tomahawk a steady, controlled low stage without the flare-ups of a grill. The German and Danish records hold 90–120 °C until the centre reaches 50–55 °C, then finish in a screaming-hot pan with oil, butter, garlic and thyme; the Australian reverse sear and the South African record use 120–140 °C and finish under a hot grill or in a pan. The Japanese record sears first, then bakes and rests in repeated 10-minute stages at 180 °C, a sear-first variation with no probe figure.
+
+## Summary
+
+Oven roasting is recorded in six records, five numeric and one non-numeric, across all four culinary groups. Numeric pulls run 50–55 °C out of the oven and final/served figures 52–60 °C. Groups A (J-OL, non-numeric), B (Chefkoch.de, RecipeTin Eats, GialloZafferano), C (Woolworths TASTE) and D (MadGuru) are present. The leaf covers oven-first reverse sear and sear-then-oven recipes; recipes cooked entirely on a grill belong in `tomahawk-grill.md` or `tomahawk-charcoal_grill.md`.
+
+## Collection status and search log
+
+- **Records:** 6 (records 1–4 accepted as written; record 5 MadGuru and record 6 J-OL fetched 2026-12-18). **Numeric sources:** 5; **non-numeric comparators:** 1 (J-OL).
+- **Groups:** A (J-OL), B (Chefkoch.de, RecipeTin Eats, GialloZafferano), C (Woolworths TASTE), D (MadGuru); all four present.
+- **Searched 2026-12-18** in Japanese, Danish, Swedish, German and English for oven tomahawk recipes, terms `トマホークステーキ オーブン`, `tomahawk steak i ovn`, `tomahawk ugn recept` and `tomahawk steak oven`. Accepted MadGuru (Danish Group D) and J-OL (Japanese Group A). Rejected/not used: Wholesome Yum (American Group B duplicate), sabotenfree Japanese oven page (ingredient list is only oil and seasoning, no full quantities), and earlier records were accepted as written.
+- **Method sweep 2026-12-18:** smoking produced full-recipe leads (Omaha Steaks, Bonappeteach, Smoking-Meat, Mad Backyard, Winding Creek Ranch, Girls Can Grill) but none was fetched to four records; air-frying searches returned no qualifying beef tomahawk recipe; slow cooking and braising returned no qualifying recipe. No new method was registered and `cooking_methods_researched` stays 0.
+- **Method boundary:** this leaf covers oven roasting, including reverse sear with an oven low stage and sear-then-oven recipes; recipes cooked entirely on a grill belong in `tomahawk-grill.md` or `tomahawk-charcoal_grill.md`, and pan-seared recipes are in `tomahawk-pan_sear.md`.
+- **Limits:** the J-OL record is non-numeric and gives no serving count; earlier records are book or web reconstructions without full URLs and were accepted as written.
+
+> ✅ **CONFORMS TO TOR — 6 records, 5 numeric, 1 non-numeric, Groups A–D; consensus, search log and limits present.**
