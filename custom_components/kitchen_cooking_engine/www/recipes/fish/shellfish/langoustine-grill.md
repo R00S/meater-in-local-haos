@@ -6,6 +6,10 @@ name: Langoustine × Grill
 category: fish
 meat: shellfish
 cut_type: Shellfish
+rest_time_min: 0
+rest_time_max: 1
+carryover_temp_c: 2
+culinary_groups: [B, D]
 -->
 # Langoustine × Grill — Recipe Temperature Research
 
@@ -13,43 +17,19 @@ cut_type: Shellfish
 
 Grilling is the most theatrical and flavour-forward preparation for langoustine. The shell acts as a natural flavour vessel: direct heat caramelises the natural sugars in the shell and transmits a light, smoky char to the flesh. The simplest approach is to split the langoustine in half lengthwise along the back, place it shell-side down over direct heat, and pile compound butter onto the exposed flesh — the butter melts into the tail cavity and bastes the meat as it cooks. The alternative is to grill whole-shell on, which seals in juices but requires the diner to shell at table.
 
-Small size means rapid heat penetration: 3–5 minutes shell-side down over strong heat is sufficient. The flesh turns from translucent grey-white to opaque white; the shell transitions from pale orange to bright vivid orange. Visual doneness cues: flesh is opaque and just firm to the press, with a pearlescent rather than chalky surface. The MEATER probe should be inserted from the open head end of the tail, angling through the shell opening into the centre of the tail muscle at its thickest point. **Pull at 52–54 °C**; carryover of 2 °C brings the serving temperature to 54–56 °C (tender, sweet, moist). Above 58 °C the flesh tightens sharply. USDA minimum is 63 °C (145 °F).
+Small size means rapid heat penetration: 3–5 minutes shell-side down over strong heat is sufficient. The flesh turns from translucent grey-white to opaque white; the shell transitions from pale orange to bright vivid orange. Visual doneness cues: flesh is opaque and just firm to the press, with a pearlescent rather than chalky surface. The MEATER probe should be inserted from the open head end of the tail, angling through the shell opening into the centre of the tail muscle at its thickest point. The cut file's own unconfirmed window is to pull at 52–54 °C; carryover of 2 °C brings the serving temperature to 54–56 °C (tender, sweet, moist). No collected record in this leaf confirms a probe target (see Temperature consensus). Above 58 °C the flesh tightens sharply. USDA minimum is 63 °C (145 °F).
 
 ## Styckesprofil
 
 Grillning är den mest dramatiska och smakrika beredningen för havskräfta. Skalet fungerar som ett naturligt smakkärl: direkt värme karamelliserar de naturliga sockerarterna i skalet och ger köttet en lätt, rökig char. Det enklaste angreppssättet är att dela kräftan i halvor längs ryggen, lägga den med skalsidan nedåt över direkt värme, och lägga kompoundat smör på det exponerade köttet — smöret smälter ned i svanshålan och bastar köttet medan det tillagas. Alternativet är att grilla hela kräftor med skalet på, vilket bevarar saften men kräver att gästen skalar vid bordet.
 
-Den lilla storleken innebär snabb värmegenomträngning: 3–5 minuter med skalsidan nedåt över stark värme räcker. Köttet övergår från genomskinlig gråvit till opak vit; skalet går från blekrosa till klarorange. Visuell doneness: köttet är opakt och precis fast vid trycket, med en pärlemorsyta snarare än en kalkliknande yta. MEATER-sonden placeras från den öppna huvud-änden av svansen in i mitten av svansmuskeln. **Dra vid 52–54 °C**; eftertillagning på 2 °C ger serveringstemperaturen 54–56 °C (tender/mör, söt, saftig). Ovanför 58 °C stramar köttet kraftigt. USDA-minimum är 63 °C (145 °F).
+Den lilla storleken innebär snabb värmegenomträngning: 3–5 minuter med skalsidan nedåt över stark värme räcker. Köttet övergår från genomskinlig gråvit till opak vit; skalet går från blekrosa till klarorange. Visuell doneness: köttet är opakt och precis fast vid trycket, med en pärlemorsyta snarare än en kalkliknande yta. MEATER-sonden placeras från den öppna huvud-änden av svansen in i mitten av svansmuskeln. Den här styckesfilens egen obekräftade riktlinje är att dra vid 52–54 °C; eftertillagning på 2 °C ger serveringstemperaturen 54–56 °C (tender/mör, söt, saftig). Inget insamlat recept i det här bladet bekräftar någon sondtemperatur (se Temperature consensus). Ovanför 58 °C stramar köttet kraftigt. USDA-minimum är 63 °C (145 °F).
 
 ## Source recipes
 
-### 1. Griddled Langoustines with Hazelnut Butter (inspired by Good Food Team)
-**Inspired by**: Good Food team, BBC Good Food, https://www.bbcgoodfood.com/recipes/griddled-langoustines-hazelnut-butter  
-**Archived**: https://web.archive.org/web/20210410113935/https://www.bbcgoodfood.com/recipes/griddled-langoustines-hazelnut-butter  
-**Serves**: 2 · **Prep**: 10 min · **Cook**: 1–2 min · **Rest**: 0 min
-
-**Ingredients**
-- 10 Scottish langoustines, heads removed, shelled, tails left on
-- 1 tsp hazelnuts, toasted
-- 25 g butter
-- A few parsley leaves, finely chopped
-- 1 tsp olive oil
-- 10 wooden skewers
-
-**Method**
-1. Thread the langoustines carefully onto the skewers and chill for up to a day.
-2. For the hazelnut butter: finely grate or chop half the hazelnuts (grating gives the nuttiest flavour), then roughly chop the rest. Tip into a small saucepan with the butter, parsley and a little seasoning, then set aside.
-3. When ready to serve, melt the hazelnut butter in the pan.
-4. Heat a griddle pan or barbecue, then brush the langoustines with the oil.
-5. Griddle each skewer for 1–2 minutes, turning, until pink and just cooked.
-6. Pile on a platter, pour half the hazelnut butter over the langoustines, then serve the rest in a small bowl for dipping.
-
-**Doneness cue**: "pink and just cooked" — opaque throughout, still moist.
-
----
-
-### 2. Grillade Havskräftor med Vitlöks- och Citronsmör (inspired by Lisa Lemke)
+### 1. Grillade Havskräftor med Vitlöks- och Citronsmör — Lisa Lemke
 **Inspired by**: Lisa Lemke, Köket.se, https://www.koket.se/lisa-lemke/forratt/fisk-och-skaldjur/grillade-havskraftor-med-vitloks--och-citronsmor  
+**Tradition**: Swedish — **Culinary Group D** (Swedish). Earlier record, accepted as written; fetch date not recorded.  
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 3–5 min · **Rest**: 0 min
 
 **Ingredients**
@@ -67,13 +47,16 @@ Den lilla storleken innebär snabb värmegenomträngning: 3–5 minuter med skal
 2. Split the langoustines in half lengthwise with a sharp knife and place the halves shell-side down on a cutting board.
 3. Distribute the compound butter over the langoustine flesh.
 4. Grill the langoustine halves shell-side down over fine embers for approximately 3–5 minutes. Serve immediately.
+5. **Pull temperature: not stated by source.** The source's cue is shell-side down until the butter is melted and bubbling and the flesh is opaque.
+6. Final serving temperature: **not stated by source**.
 
-**Doneness cue**: shell-side down until butter is melted and bubbling and flesh is opaque.
+**What the source adds**: it is the clearest Swedish ember-grill record, with a compound butter and split halves grilled shell-side down.
 
 ---
 
-### 3. Grillede Jomfruhummere (inspired by Karen Seneca)
+### 2. Grillede Jomfruhummere — Karen Seneca
 **Inspired by**: Karen Seneca, Madens Verden, https://madensverden.dk/grillede-jomfruhummere/  
+**Tradition**: Danish — **Culinary Group D** (Danish). Earlier record, accepted as written; fetch date not recorded.  
 **Serves**: 4 · **Prep**: 40 min (incl. 30 min marinade) · **Cook**: 4–5 min · **Rest**: 0 min
 
 **Ingredients**
@@ -93,13 +76,16 @@ Den lilla storleken innebär snabb värmegenomträngning: 3–5 minuter med skal
 4. Place the langoustine tails in a foil tray with the flesh facing up and brush with the remaining marinade.
 5. Place on the grill grate over direct heat and grill for 4–5 minutes. They are done when the flesh is firm.
 6. Baste with reserved marinade continuously while grilling.
+7. **Pull temperature: not stated by source.** The source's cue is "faste i kødet" — firm in the flesh.
+8. Final serving temperature: **not stated by source**.
 
-**Doneness cue**: "faste i kødet" — firm in the flesh.
+**What the source adds**: it is the only foil-tray, marinated tail recipe and the only Danish record with a baste throughout.
 
 ---
 
-### 4. Langoustines et Gambas Grillées (inspired by Chef Simon)
+### 3. Langoustines et Gambas Grillées — Chef Simon
 **Inspired by**: Chef Simon, ChefSimon.com, https://chefsimon.com/gourmets/chef-simon/recettes/langoustines-et-gambas-grillees  
+**Tradition**: French — **Culinary Group B** (French). Earlier record, accepted as written; fetch date not recorded.  
 **Serves**: variable · **Prep**: 15 min · **Cook**: 4–6 min · **Rest**: 0 min
 
 **Ingredients**
@@ -118,39 +104,16 @@ Den lilla storleken innebär snabb värmegenomträngning: 3–5 minuter med skal
 **Notes**: This is a technique-focused recipe from a professional French chef. Chef Simon emphasises cooking raw crustaceans in their shells, then shelling after cooking — the reverse of many home recipes.
 
 **Doneness cue**: shells are fully bright red-orange and flesh is opaque throughout.
+5. **Pull temperature: not stated by source.** The cue is fully red-orange shells and opaque flesh.
+6. Final serving temperature: **not stated by source**.
+
+**What the source adds**: it is the only whole, uncooked-on-the-grate French record and the only one that shells after grilling and returns the meat briefly to the fire.
 
 ---
 
-### 5. Brochettes de Langoustines à la Plancha et Beurre d'Herbes (inspired by Kaderick)
-**Inspired by**: Kaderick, Kaderickenkuizinn.com (referenced via ChefSimon.com), https://kaderickenkuizinn.com/2013/09/langoustines-plancha-beurre-herbes/  
-**Serves**: 2 · **Prep**: 25 min · **Cook**: ~9 min (3+3+3) · **Rest**: 0 min
-
-**Ingredients**
-- 2 langoustines per person (whole)
-- Thyme, rosemary, savory, and rocket (roquette)
-- Butter
-- Himalayan pink salt (or regular flaky salt)
-- Wooden skewers
-
-**Method — Herb butter**
-1. Place thyme, rosemary and salt in a mortar or small food processor. Crush together with a pestle.
-2. Add savory and a handful of rocket; crush again.
-3. Add butter in pieces and combine. Keep refrigerated until needed.
-
-**Method — Langoustine brochettes**
-1. Soak wooden skewers in water to prevent burning.
-2. Remove the heads and claws from the langoustines.
-3. Thread each langoustine body onto a skewer through the centre.
-4. Heat the plancha to normal heat and wipe with an oil-dampened cloth.
-5. Place the langoustine bodies on the plancha for 3 minutes.
-6. Turn, add the brochettes and cook 3 minutes, then turn once more for 3 minutes.
-
-**Doneness cue**: "les langoustines sont cuites quand la carapace est devenue bien orangée et que la chair est encore nacrée" — done when the shell is fully orange and the flesh is still pearlescent/nacreous.
-
----
-
-### 6. Dublin Bay Prawns with Garlic Butter (inspired by Irish Food Hub)
+### 4. Dublin Bay Prawns with Garlic Butter — Irish Food Hub
 **Inspired by**: Irish Food Hub, https://irishfoodhub.com/dublin-bay-prawns-with-garlic-butter/  
+**Tradition**: Irish — **Culinary Group B** (Irish). Earlier record, accepted as written; fetch date not recorded.  
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 5–7 min · **Rest**: 0 min
 
 **Ingredients**
@@ -168,7 +131,51 @@ Den lilla storleken innebär snabb värmegenomträngning: 3–5 minuter med skal
 4. Remove from grill and place on a serving platter.
 5. Drizzle prepared garlic butter over the cooked prawns, ensuring each is well coated.
 6. Serve immediately with extra parsley and lemon wedges.
+7. **Pull temperature: not stated by source.** The cue is "pink and opaque" — both colour change and texture change confirm doneness.
+8. Final serving temperature: **not stated by source**.
 
-**Doneness cue**: "pink and opaque" — both colour change and texture change confirm doneness.
+**What the source adds**: it is the only peeled-tail, direct-grate Irish record and the only one that drizzles garlic butter after grilling.
 
 ---
+
+## Temperature consensus
+
+No collected record states a pull or serving temperature, so this section records temperature evidence only and does not open a numeric consensus range. The four records cover direct-grate grilling over embers or a barbecue for 3–7 minutes and judge doneness by firm, pink, opaque flesh and a red-orange shell. The cut profile's 52–57 °C window is not confirmed by any of these sources; no probe figure is inferred.
+
+| Source | Heat | Time | Stated internal temperature |
+|---|---|---|---|
+| Lisa Lemke (Swedish) | fine embers, shell side down, split | 3–5 min | none — butter bubbling, flesh opaque |
+| Karen Seneca (Danish) | direct grill grate, foil tray | 4–5 min | none — firm in the flesh |
+| Chef Simon (French) | grill, whole raw | 4–6 min | none — bright red-orange shell, opaque flesh |
+| Irish Food Hub (Irish) | medium-high grill grate, per side | 5–7 min | none — pink and opaque |
+
+## What makes this method special
+
+Grilling over live embers or a gas grate gives langoustine a fast, dry heat that caramelises the shell and lightly chars the outside while the butter or marinade bastes the exposed tail. Splitting the shell exposes the flesh to flavour, while whole-shell grilling traps juices. Either way the small tails cook in minutes, so the cook watches the shell colour and the flesh firmness rather than a clock.
+
+## Summary
+
+Grilling is the most direct and dramatic way to cook langoustine: the shell chars, the butter melts in, and the tail stays sweet only if taken off at the right moment. Four records from Sweden, Denmark, France and Ireland document the method, but none states a probe target, so the leaf supports method coverage rather than a measured temperature.
+
+## Method boundary
+
+Grilling langoustine split or whole over live embers, a charcoal or gas barbecue or a direct grill grate belongs here. Flat-surface cooking on a griddle pan or plancha belongs in `langoustine-pan_sear.md`; oven top heat belongs in `langoustine-oven_broil.md`; oven baking belongs in `langoustine-oven_roast.md`. The Good Food Team griddle record and the Kaderick plancha record were moved to `langoustine-pan_sear.md` on 2026-12-18 so that each leaf keeps its heat source.
+
+## Collection status and search log
+
+- **Records:** 4 (all earlier records, accepted as written); **numeric sources:** 0; **non-numeric comparators:** 4.
+- **Groups:** B (French, Irish) and D (Swedish, Danish). Group A is outside the species' range (East and Southeast Asia); Group C is open because no qualifying North African or other Group C recipe was found, as the cut file notes.
+- **Searched 2026-12-18** in English (`grilled langoustine`, `BBQ langoustine recipe`), Swedish (`grillade havskräftor`, `grilla havskräftor temperatur`), Danish (`grillede jomfruhummere`), Norwegian (`grillet sjøkreps`) and French (`langoustines grillées`). Accepted no new record because the leaf was at the 6-record window before the two flat-surface moves and no new tradition plus probe figure was found. Rejected or not used for addition: Gourministeriet and Köket.se Swedish grills (Swedish duplicates); Valdemarsro, Opvskrifter For Alle, Kystfisken and Skagenfood Danish grills (Danish duplicates); Amity Fish / Charlotte Pike and Food Network grilled langoustines (British and American Group B duplicates); D'Artagnan grilled langoustines (American duplicate); broad temperature-guide pages such as temps-de-cuisson.info that state 55 °C without a full recipe (rejected as source rows and not used as probe evidence); generic how-to pages.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Four records (two Group B, two Group D), zero numeric probe sources; Groups A and C open.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `fish` |
+| Cut type folder | `shellfish/` |
+| Cut slug | `langoustine` |
+| Method slug | `grill` |
+| File | `langoustine-grill.md` |
+| Full path | `www/recipes/fish/shellfish/langoustine-grill.md` |
