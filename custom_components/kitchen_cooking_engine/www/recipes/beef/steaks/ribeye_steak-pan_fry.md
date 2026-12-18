@@ -6,6 +6,7 @@ name: Ribeye Steak × Pan Fry
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, D]
 -->
 # Ribeye Steak × Pan Fry — Recipe Temperature Research
 
@@ -110,13 +111,55 @@ Pannstekning är den klassiska svenska serveringen av entrecôte: en skiva på 1
 6. Slice thickly against the grain and serve.
 *Final resting temperature: 50–60 °C (122–140 °F) depending on doneness.*
 
-## Tree position
+---
 
-| Field | Value |
-|-------|-------|
-| Category | `beef` |
-| Cut type folder | `steaks/` |
-| Cut slug | `ribeye_steak` |
-| Method slug | `pan_fry` |
-| File | `ribeye_steak-pan_fry.md` |
-| Full path | `docs/recipe_research/beef/steaks/ribeye_steak-pan_fry.md` |
+### 4. Stekt entrecôte (inspired by Arla)
+**Inspired by**: Karolina Sparring, Arla Mat; https://www.arla.se/recept/stekt-entrecote/ (published 2023-11-08, updated 2026-08-20, fetched 2026-12-18). *Swedish pan-fried entrecôte: sliced steaks browned in oil, basted with butter, garlic and rosemary, and checked with a digital thermometer against a three-band temperature guide.*
+**Serves**: 4 · **Prep**: about 30 min tempering · **Cook**: not timed (page lists 15 min total) · **Rest**: a while (not timed)
+
+**Temperature guidance (from recipe)**: Use a digital kitchen thermometer: **medium/medium rare 52–54 °C (red), 55–60 °C (pink) and 63–65 °C (well done)**. Rest the meat for a while before serving; no separate final serving temperature is printed.
+
+**Ingredients**
+- 4 slices entrecôte, 150 g each
+- Salt and black pepper
+- 1 tbsp cooking oil
+- 25 g butter (Svenskt Smör from Arla)
+- 2 garlic cloves
+- 2 sprigs fresh rosemary
+
+**Method**
+1. Take the entrecôte out in time to come to room temperature, about 30 minutes for sliced steaks. Dry with kitchen paper and season with salt and freshly ground black pepper.
+2. Heat the oil in a frying pan. Fry the entrecôte over high heat on both sides until well coloured. Add the butter, crushed garlic cloves and rosemary and baste the meat with the butter while it cooks.
+3. Check the internal temperature with a digital thermometer: **medium/medium rare 52–54 °C (red), 55–60 °C (pink) or 63–65 °C (well done)**.
+4. Let the entrecôte rest for a while before serving. **Final serving temperature: not stated separately.** Serve with roasted vegetables, potatoes and béarnaise sauce.
+
+**Pull / target**: **52–54 °C (medium/medium rare), 55–60 °C (pink), 63–65 °C (well done)**. Final serving temperature: **not stated separately**. Rest is not timed.
+
+**What the source adds**: a Swedish Group D pan-fry record with a 15-minute header time, butter-garlic-rosemary basting and a simple three-band thermometer guide. It does not time the rest or print a separate serving temperature.
+
+---
+
+## Temperature consensus
+
+| Tradition | Source | Setting | Pull / target | Final serving |
+|-----------|--------|---------|---------------|---------------|
+| Austrian | ichkoche.at | 3–4 min per side, then 120 °C oven rest | 52–54 °C | 54–57 °C |
+| Greek | Argiro.gr | Cast-iron pan, butter basting | 54 °C medium | 57 °C |
+| British | BBC Good Food | Butter-basted pan, 4–10 min | 48 °C rare, 58 °C medium | 50–60 °C |
+| Swedish | Arla (Karolina Sparring) | High heat in oil, then butter, garlic and rosemary | 52–54 °C medium/medium rare, 55–60 °C pink, 63–65 °C well done | Not stated separately |
+
+The four records give a pull or target band of **48–65 °C (118–149 °F)** across the doneness levels, with medium-rare around 52–57 °C and final serving figures of 50–60 °C where stated. All four are numeric. The Austrian record finishes briefly in a warm oven; the Greek, British and Swedish records stay in the pan and baste with butter. The range is not averaged. Groups B and D are present; Groups A and C are open.
+
+## Summary
+
+Pan frying suits ribeye because the marbled fat renders into the pan and keeps the meat juicy while the surface browns in oil and butter. Four full records now cover Austrian, Greek, British and Swedish pan-fried ribeye, all numeric, with pull or target figures of 52–54 °C for medium-rare and a full 48–65 °C band across doneness levels. The 2026-12-18 pass added the Swedish Arla record (Group D) and removed the stray Tree position table. This leaf covers cooking in a thin layer of fat with basting; hard-sear methods belong in `ribeye_steak-pan_sear.md`, and recipes finished mostly in the oven belong in `ribeye_steak-oven_roast.md`. Groups A and C remain open.
+
+## Collection status and search log
+
+- **Records:** 4 (Austrian ichkoche.at-inspired; Greek Argiro.gr-inspired; British BBC Good Food-inspired; Swedish Arla fetched 2026-12-18). **Numeric sources:** 4; **non-numeric comparators:** 0.
+- **Groups:** B (Austrian, Greek, British), D (Swedish); Groups A and C open.
+- **Searched 2026-12-18** in Swedish, Danish, Turkish, Japanese and English for pan-fried ribeye recipes, terms `entrecôte steka i panna`, `entrecôte pande steg`, `antrikot tavada` and `pan fried ribeye steak`. Accepted Arla (Swedish Group D). Rejected/not used: ICA, Land, Villalivet and Vinoteket Swedish pages (same Group D tradition and duplicates), Madguru Danish butter-basted recipe (Group D duplicate), Nefis Döküm Tavada Antrikot (pan sear leaf), and earlier Austrian, Greek and British records already present.
+- **Method boundary:** this leaf covers pan frying in a thin layer of oil or butter, including butter basting. Hard-sear recipes over high heat with little fat belong in `ribeye_steak-pan_sear.md`; recipes cooked mostly in the oven belong in `ribeye_steak-oven_roast.md`. Record 1 rests briefly in a 120 °C oven but is fried on the stovetop and stays here.
+- **Limits:** Groups A and C open; record 4 does not time the rest; earlier records were accepted as written and not re-fetched.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-18. Four full records, four numeric sources, consensus, summary, search log, method boundary and limits present; stray Tree position table removed.

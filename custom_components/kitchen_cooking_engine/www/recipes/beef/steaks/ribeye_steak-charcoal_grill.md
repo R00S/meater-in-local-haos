@@ -6,6 +6,7 @@ name: Ribeye Steak × Charcoal Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, C, D]
 -->
 # Ribeye Steak × Charcoal Grill — Recipe Temperature Research
 
@@ -100,3 +101,65 @@ Target internal temperatures (charcoal grill):
 6. Add fleur de sal only after pulling from the grill.
 7. Rest 2–3 minutes. Serve whole or sliced with a wine-strawberry sauce or simply with good olive oil.
 *Final resting temperature: 55–58 °C (131–136 °F).*
+
+---
+
+### 4. Chimichurri Soslu Tütsülenmiş ve Izgara Antrikot (inspired by Big Green Egg Türkiye)
+**Inspired by**: Big Green Egg Türkiye; https://www.biggreenegg.eu/tr/tarif/detay/chimichurri-soslu-tutsulenmis-izgara-antrikot (published 2026-07-03, fetched 2026-12-18). *Turkish charcoal-kamado recipe: a 700 g whole antrikot is smoked indirectly to 25 °C, sliced into four steaks, then grilled at 180 °C to 52 °C and served with chimichurri.*
+**Serves**: 4 · **Prep**: 20 min · **Cook**: about 100 min · **Rest**: 5–10 min
+
+*Translation: Smoked and grilled ribeye with chimichurri sauce. The source calls the combination of indirect cooking and grilling a reverse sear.*
+
+**Temperature guidance (from recipe)**: Heat the kamado to 150 °C and smoke the whole roast indirectly over charcoal with pecan wood chips until the core reaches 25 °C (45–75 minutes). Then raise the kamado to 180 °C, preheat the cast-iron grid about 10 minutes, and grill the four steaks for 1.5–2 minutes per quarter turn, twice per side, until the core reaches **52 °C for medium-rare**.
+
+**Ingredients**
+- 700 g whole beef antrikot
+- Sea salt flakes and black pepper, to taste
+
+*Chimichurri:*
+- 1 bunch parsley
+- ½ bunch thyme
+- 1 garlic clove
+- ½ red Spanish chilli pepper
+- ½ lemon
+- 5 tbsp red wine vinegar
+- 100 ml olive oil
+
+**Method**
+1. Light the charcoal in the kamado and heat it to 150 °C. Meanwhile chop the parsley and thyme, mince the garlic and chilli, and grate the lemon zest. Squeeze the lemon juice, add 1 tbsp to the bowl, then add the remaining chimichurri ingredients and salt and pepper to taste. Set aside.
+2. Season the antrikot with salt and black pepper. Fit the drip tray and stainless-steel grid, scatter a small handful of pecan wood chips over the glowing coals, and place the roast on the grid. Close the lid and smoke until the core reaches 25 °C; the heat deflector drops the kamado to about 100 °C. This can take 45–75 minutes depending on thickness and starting temperature.
+3. Remove the roast to a board. Remove the stainless grid, drip tray and deflector, fit the cast-iron grid, close the lid and raise the temperature to 180 °C. Preheat the grid about 10 minutes.
+4. Cut the antrikot into four equal steaks and season with sea salt flakes. Grill with the lid closed for 1.5–2 minutes, rotate each steak a quarter turn and grill 1.5–2 minutes more. Flip and repeat twice, 1.5–2 minutes per quarter turn, until the core reaches **52 °C (126 °F) for medium-rare**.
+5. Move the steaks to a board, cover loosely with aluminium foil and rest 5–10 minutes.
+6. Slice the steaks thinly and serve with the chimichurri. **Final serving temperature: not stated separately.**
+
+**Pull / target**: **52 °C (126 °F) for medium-rare** at the end of the grill stage. Final serving temperature: **not stated separately**.
+
+**What the source adds**: a Turkish charcoal-kamado recipe that combines an indirect smoke stage with a direct grill sear, gives a numeric 52 °C medium-rare target and a 5–10 minute rest, and supplies a fresh chimichurri. The smoke stage is flagged at the method boundary: pure smoking has no leaf yet.
+
+---
+
+## Temperature consensus
+
+| Tradition | Source | Fire and setting | Pull / target | Final serving |
+|-----------|--------|------------------|---------------|---------------|
+| Italian | GialloZafferano (Cecchini) | Oak and holm-oak charcoal, 8 min per side | 50–53 °C al sangue | 52–57 °C |
+| Danish | Madensverden (Madsen) | Charcoal (adapted from gas), turn every 30 s, 6–8 min | 52–54 °C | 55–57 °C |
+| Spanish | Directo al Paladar | Charcoal or plancha, 2–3 min per side | 52–55 °C | 55–58 °C |
+| Turkish | Big Green Egg Türkiye | Kamado charcoal: smoke to 25 °C, then grill at 180 °C | 52 °C medium-rare | Not stated separately |
+
+The four records put the charcoal pull or target band at **50–55 °C (122–131 °F)**, with final serving figures of 52–58 °C where stated. All four are numeric. The Italian source targets traditional *al sangue* at the cool end; the Danish and Spanish sources rest to medium-rare; the Turkish kamado recipe pulls at 52 °C and serves without a separate final figure. The range is not averaged. Groups B, C and D are present; Group A is open.
+
+## Summary
+
+Charcoal grilling suits ribeye because the radiant heat and rendered fat build a dark crust while the marbling keeps the centre juicy. Four full records now cover Italian, Danish, Spanish and Turkish charcoal cooking, all numeric, with pulls or targets of 50–55 °C and finals of 52–58 °C where stated. The 2026-12-18 pass added the Turkish Big Green Egg kamado record (Group C), which smokes the whole roast briefly before slicing and grilling it to 52 °C. This leaf covers charcoal, wood embers and kamado cooking; gas or unspecified grills belong in `ribeye_steak-grill.md`. Group A remains open.
+
+## Collection status and search log
+
+- **Records:** 4 (Italian GialloZafferano-inspired; Danish Madensverden-inspired; Spanish Directo al Paladar-inspired; Turkish Big Green Egg Türkiye fetched 2026-12-18). **Numeric sources:** 4; **non-numeric comparators:** 0.
+- **Groups:** B (Italian, Danish, Spanish), C (Turkish), D (Danish); Group A open.
+- **Searched 2026-12-18** in Turkish, Japanese, Swedish and English for charcoal-grilled ribeye recipes, terms `antrikot kömür ızgarada`, `antrikot mangal`, `リブアイ 炭火焼き`, `entrecôte kolgrill` and `charcoal grilled ribeye`. Accepted Big Green Egg Türkiye. Rejected/not used: Lezzet Izgarada Dana Antrikot (mangal, full ingredients but no times or temperatures; weaker than the accepted record), Emiroğlu blog (guide without full quantities and numbered steps), Allrecipes charcoal-grilled ribeye (Group B duplicate), Turkish gas-grill and pan pages.
+- **Method boundary:** this leaf covers charcoal, wood-ember and kamado cooking; gas or general grill recipes belong in `ribeye_steak-grill.md`. Record 4 uses an indirect smoke stage before the direct grill; it stays here as a charcoal-grilled steak recipe, while a pure smoking method stays an unverified lead logged in the cut and oven leaf. Record 2 is a gas-grill method adapted to charcoal and is flagged.
+- **Limits:** Group A open; record 4 gives no separate serving temperature and includes a smoking stage; record 2 was written for gas and applied to charcoal. Earlier records were accepted as written and not re-fetched.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-18. Four full records, four numeric sources, consensus, summary, search log, method boundary and limits present.

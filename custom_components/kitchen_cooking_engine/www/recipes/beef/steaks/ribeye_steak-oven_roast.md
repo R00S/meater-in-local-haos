@@ -6,6 +6,7 @@ name: Ribeye Steak × Oven Roast
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, D]
 -->
 # Ribeye Steak × Oven Roast — Recipe Temperature Research
 
@@ -104,3 +105,62 @@ Ugnsstekning av entrecôte fungerar eftersom marmoreringen är en inbyggd termis
 7. Warm serving plates in the oven or microwave during the oven phase.
 8. Serve immediately with sauce of choice.
 *Final resting temperature: 57–60 °C (135–140 °F).*
+
+---
+
+### 4. Entrecôte i ugn (inspired by Arla)
+**Inspired by**: Karolina Sparring, Arla Mat; https://www.arla.se/recept/entrecote-i-ugn/ (published 2023-09-24, updated 2026-11-18, fetched 2026-12-18). *Swedish oven roast: a 1 kg entrecôte is seared on the stovetop with garlic, thyme and butter, then finished in a 150 °C oven to 55–58 °C and rested 15 minutes.*
+**Serves**: 4 · **Prep**: 20 min (+30 min tempering) · **Cook**: about 30 min · **Rest**: about 15 min
+
+**Temperature guidance (from recipe)**: Sear the meat on all sides over high heat, then add butter, garlic and thyme, lower the heat and baste for 4–5 minutes. Finish in the middle of the oven at 150 °C (135 °C fan) to the desired internal temperature, **55 °C for rare to 58 °C for medium**; cooking time depends on the size of the piece. Baste now and then with the juices, and rest about 15 minutes before slicing.
+
+**Ingredients**
+- 1 kg entrecôte, in one piece
+- 8 garlic cloves
+- ½ bunch fresh thyme
+- 1 tbsp flaky salt
+- Freshly ground black pepper
+- 2 tbsp cooking oil
+- 100 g butter (Svenskt Smör from Arla)
+
+**Method**
+1. Take the entrecôte out at least 30 minutes before cooking and let it come to room temperature.
+2. Set the oven to 150 °C or 135 °C fan.
+3. Peel and crush the garlic cloves. Chop the thyme roughly.
+4. Dry the entrecôte with kitchen paper. Salt and pepper it all over.
+5. Heat the oil in a frying pan. Brown the meat thoroughly on all sides over high heat. Lower the temperature, add the butter, garlic and thyme, and baste the meat with the herb butter for 4–5 minutes.
+6. Lift the meat out of the pan into an ovenproof dish and pour the herb butter over it.
+7. Cook in the middle of the oven to the desired internal temperature, **55 °C (rare) to 58 °C (medium)**. Cooking time varies with the size of the piece. Baste occasionally with the juices that form.
+8. Let the entrecôte rest for about 15 minutes before slicing. **Final serving temperature: not stated separately.**
+
+**Pull / target**: **55–58 °C (131–136 °F)**, rare to medium. Final serving temperature: **not stated separately**. Rest about 15 minutes.
+
+**What the source adds**: a Swedish Group D sear-then-oven recipe that gives a clear 55–58 °C target, a 150 °C oven (135 °C fan), a 4–5 minute butter-baste on the stovetop and a 15-minute rest for a 1 kg piece. It states no time in the oven because the time varies with the size of the joint.
+
+---
+
+## Temperature consensus
+
+| Tradition | Source | Oven setting | Pull / target | Final serving |
+|-----------|--------|--------------|---------------|---------------|
+| Austrian | ichkoche.at | 120 °C after a hot-pan sear | 52–54 °C | 54–57 °C |
+| British | BBC Good Food | 200 °C fan for 15 min after a pan sear | 52–54 °C | 57–60 °C |
+| German | Chefkoch.de | 85 °C for 45–50 min after a 2-min sear | 54–57 °C | 57–60 °C |
+| Swedish | Arla (Karolina Sparring) | 150 °C (135 °C fan) after a butter-basted sear | 55–58 °C rare to medium | Not stated separately |
+
+The four records give a pull or target band of **52–58 °C (126–136 °F)**, with final serving figures of 54–60 °C where stated. All four are numeric. The Austrian and British pages use a hot pan sear then a short oven finish; the German page uses a very low 85 °C oven; the Swedish page sears with butter, garlic and thyme and finishes at 150 °C. The range is not averaged. Groups B and D are present; Groups A and C are open.
+
+## Summary
+
+Oven roasting works for ribeye because the heavy marbling buffers the heat and keeps the centre juicy while the surface browns. Four full records now cover Austrian, British, German and Swedish oven methods, all numeric, with pulls or targets of 52–58 °C and finals of 54–60 °C where stated. The 2026-12-18 pass added the Swedish Arla record (Group D), which sears on the stovetop and finishes at 150 °C to 55–58 °C with a 15-minute rest. This leaf covers sear-then-oven and low-oven roasts; recipes cooked entirely in a pan belong in `ribeye_steak-pan_sear.md` or `ribeye_steak-pan_fry.md`. Groups A and C remain open.
+
+## Collection status and search log
+
+- **Records:** 4 (Austrian ichkoche.at-inspired; British BBC Good Food-inspired; German Chefkoch.de-inspired; Swedish Arla fetched 2026-12-18). **Numeric sources:** 4; **non-numeric comparators:** 0.
+- **Groups:** B (Austrian, British, German), D (Swedish); Groups A and C open.
+- **Searched 2026-12-18** in Swedish, Turkish, Japanese and English for oven-roast ribeye recipes, terms `entrecôte i ugn`, `dana antrikot fırında`, `リブアイ オーブン ロースト` and `ribeye steak oven roast`. Accepted Arla (Swedish Group D). Rejected/not used: Turkish Lezzet Bütün Antrikot and other Turkish oven pages seen in the search results (not fetched in this pass; Group C oven remains a lead), US and British ribeye roast pages (Group B duplicates or no new tradition), and Japanese oven pages without a full ribeye recipe.
+- **Method sweep (2026-12-18):** smoking, broiling, slow cooking and rotisserie all appeared as full-recipe leads — smoked ribeye (Food Doodles, Sip Bite Go, Blackberry Babe, Love Bakes Good Cakes), broiled ribeye (The Roasted Root, Dinner then Dessert), slow-cooker ribeye (Marie Marino, Kitchprep, ReadySetFeast, Eat Healthy 365) and rotisserie ribeye (DadCooksDinner ×2, Bush Cooking, BBQGuys). None was fetched to four full records in this pass, so no new leaf was created and `cooking_methods_researched` stays 0.
+- **Method boundary:** this leaf covers sear-then-oven and oven-roast recipes, including reverse-sear hybrids. Recipes cooked entirely in a pan belong in `ribeye_steak-pan_sear.md` or `ribeye_steak-pan_fry.md`. The boundaries with charcoal grill and smoker are the cooking chamber: oven-roast recipes stay here.
+- **Limits:** Groups A and C open; all records numeric; earlier records were accepted as written and not re-fetched.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-18. Four full records, four numeric sources, consensus, summary, search log, method boundary and limits present; Groups A and C remain open.

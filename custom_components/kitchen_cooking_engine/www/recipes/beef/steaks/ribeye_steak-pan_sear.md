@@ -6,6 +6,7 @@ name: Ribeye Steak × Pan Sear
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, C]
 -->
 # Ribeye Steak × Pan Sear — Recipe Temperature Research
 
@@ -146,6 +147,39 @@ Pansearing är entrecôtens paradmetod: när ytan möter en rykande het gjutjär
 
 ---
 
+### 6. Döküm Tavada Antrikot (Steak) (inspired by Nefis Yemek Tarifleri)
+**Inspired by**: cuma polat, Nefis Yemek Tarifleri; https://www.nefisyemektarifleri.com/dokum-tavada-antrikot-steak/ (published 2015-10-20, updated 2024-05-09, fetched 2026-12-18). *Turkish cast-iron grill-pan antrikot: 3 cm steaks marinated with olive oil, mustard, salt and pepper, seared in a very hot dry pan, then finished with butter and a 10-minute rest.*
+**Serves**: 1–2 · **Prep**: 15 min · **Cook**: 10 min · **Rest**: 10 min
+
+*Translation: Antrikot (steak) in a cast-iron pan. The source says the rest is mandatory.*
+
+**Temperature guidance (from recipe)**: Heat a dry cast-iron pan over high heat for at least 10 minutes, then lower to medium and cook the steaks: 3 minutes untouched, then 2 more minutes after a 45-degree turn; flip, brush with butter and continue 3 minutes, then 1 more minute for medium or 2–3 minutes more for well done, turning 45 degrees. Brush the second side with butter and cook 20–30 seconds. No internal temperature is stated.
+
+**Ingredients**
+- 2 beef antrikot steaks, 300 g each (600 g total), about 3 cm thick
+- 2 tsp salt
+- Freshly ground black pepper
+- 1 tbsp olive oil
+- 1 tsp mustard
+- 1 tbsp butter
+
+**Method**
+1. If the steaks are in the refrigerator, bring them to room temperature for at least 20 minutes.
+2. Heat a cast-iron pan over high heat without fat for at least 10 minutes.
+3. Meanwhile rub the steaks with olive oil, mustard, salt and black pepper.
+4. Lower the pan to medium heat and place the steaks parallel to the grill ridges.
+5. Cook one side undisturbed for 3 minutes, then turn the steak 45 degrees and cook 2 minutes more.
+6. Flip the steak and brush the cooked side with butter.
+7. Cook 3 minutes parallel to the ridges, then continue 1 minute more for medium or 2–3 minutes more for well done, turning 45 degrees to make diamond grill marks.
+8. Brush the second side with butter and cook about 20–30 seconds on the grill ridges.
+9. Remove the steaks and rest 10 minutes (the source says this must be done). **Final serving temperature: not stated by source.**
+
+**Pull / target**: **not stated by source** — heat, time and visual cues only. Final serving temperature: **not stated by source**. Rest 10 minutes.
+
+**What the source adds**: a Turkish Group C cast-iron grill-pan sear with mustard in the rub, a dry preheat, a butter-brushed finish and a mandatory 10-minute rest; it gives no probe figure and is the leaf's single non-numeric comparator.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Chef / Source | Preferred doneness | Pull temperature | Final serving temp |
@@ -155,8 +189,9 @@ Pansearing är entrecôtens paradmetod: när ytan möter en rykande het gjutjär
 | French classical | Jacques Pépin | *Saignant* | 50–52 °C (122–126 °F) | 52–54 °C (126–130 °F) |
 | Japanese (A5 Wagyu) | Nobu Matsuhisa | Rare | 44–47 °C (112–117 °F) | 46–49 °C (115–120 °F) |
 | Australian | Stephanie Alexander | Medium-rare | 52–54 °C (126–130 °F) | 55–58 °C (131–136 °F) |
+| Turkish | cuma polat (Nefis Yemek Tarifleri) | Medium by time | Not stated by source | Not stated separately |
 
-The observed pull range across all five traditions is **44–54 °C (112–130 °F)**. Removing the Wagyu outlier — a deliberate premium-product preference driven by the physics of high-marbling fat rather than a cultural difference in doneness philosophy — the mainstream consensus for standard ribeye tightens sharply to **49–54 °C pull → 52–58 °C final serving temperature**, which places the recommended result solidly in medium-rare. The American and Australian traditions favour the warmer end of medium-rare (55–58 °C final), the French classical the cooler end (*saignant*, 52–54 °C), and the British/French restaurant tradition sits in the middle. All mainstream sources agree that ribeye should not be served above medium. `recommended_doneness` is `medium_rare`.
+The observed pull range across the five numeric traditions is **44–54 °C (112–130 °F)**. Removing the Wagyu outlier — a deliberate premium-product preference driven by the physics of high-marbling fat rather than a cultural difference in doneness philosophy — the mainstream consensus for standard ribeye tightens sharply to **49–54 °C pull → 52–58 °C final serving temperature**, which places the recommended result solidly in medium-rare. The American and Australian traditions favour the warmer end of medium-rare (55–58 °C final), the French classical the cooler end (*saignant*, 52–54 °C), and the British/French restaurant tradition sits in the middle. The Turkish record gives time and visual cues only and is the leaf's single non-numeric comparator. All mainstream numeric sources agree that ribeye should not be served above medium. `recommended_doneness` is `medium_rare`.
 
 ## What makes this method special
 
@@ -166,6 +201,17 @@ The two dominant technique variants documented in the source recipes (rapid-flip
 
 ## Summary
 
-Pan searing is the definitive indoor method for ribeye: the extreme conductive heat of a preheated cast-iron or carbon-steel pan drives the Maillard reaction across the fat-rich exterior, producing a deeply caramelised crust that the cut's intramuscular fat enriches from within — a combination no leaner steak can replicate in a pan. Four mainstream traditions (American, British/French restaurant, French classical, Australian) agree on medium-rare as the target, with final serving temperatures clustered at 52–58 °C; the Japanese A5 Wagyu preparation targets rare (46–49 °C) for fat-preservation reasons specific to ultra-high marbling. For standard ribeye the MEATER pull target is 49–54 °C, with carryover of 3–5 °C bringing the result to medium-rare without overshooting.
+Pan searing is the definitive indoor method for ribeye: the extreme conductive heat of a preheated cast-iron or carbon-steel pan drives the Maillard reaction across the fat-rich exterior, producing a deeply caramelised crust that the cut's intramuscular fat enriches from within. Five numeric traditions (American, British/French restaurant, French classical, Japanese, Australian) and one non-numeric Turkish record now appear in this leaf; the numeric sources agree on medium-rare for standard ribeye with final serving temperatures clustered at 52–58 °C, while the Japanese A5 Wagyu preparation targets rare (46–49 °C) for fat-preservation reasons specific to ultra-high marbling. The 2026-12-18 pass added Nefis Yemek Tarifleri's Turkish cast-iron grill-pan record (Group C), which gives time and visual cues only. For standard ribeye the MEATER pull target is 49–54 °C, with carryover of 3–5 °C bringing the result to medium-rare without overshooting.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-04-27. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (American, British/French restaurant, French classical, Japanese, Australian). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insertion instruction, bolded pull temperature in °C and °F, and bolded final serving temperature. Cut profile is method-specific and does not repeat the parent cut index. Temperature consensus table covers all five sources with analysis. What makes this method special addresses physics and flavour chemistry. Summary ≤4 sentences.
+## Method boundary
+
+This leaf covers high-heat direct-contact searing in a hot cast-iron or carbon-steel pan, including grill-pan searing. Pan frying in a shallow layer of oil or butter at moderate heat belongs in `ribeye_steak-pan_fry.md`; recipes cooked mostly in the oven belong in `ribeye_steak-oven_roast.md`. Record 6 cooks in a cast-iron grill pan on the stove and stays here at the sear boundary.
+
+## Collection status and search log
+
+- **Records:** 6 (American J. Kenji López-Alt-inspired; British/French restaurant Gordon Ramsay-inspired; French classical Jacques Pépin-inspired; Japanese A5 Wagyu Nobu Matsuhisa-inspired; Australian Stephanie Alexander-inspired; Turkish Nefis Yemek Tarifleri / cuma polat fetched 2026-12-18). **Numeric sources:** 5; **non-numeric comparators:** 1.
+- **Groups:** A (Japanese), B (American, British/French restaurant, French classical, Australian), C (Turkish); Group D open.
+- **Searched 2026-12-18** in Turkish, Swedish, Danish and English for pan-seared ribeye recipes, terms `antrikot tavada mühürleme`, `entrecôte panna stek`, `entrecôte stegepande` and `pan seared ribeye steak`. Accepted Nefis Yemek Tarifleri (Turkish Group C). Rejected/not used: JustRecipes Turkish translation of a generic pan-seared ribeye (aggregated translation, no named author), Carrefoursa and Yemekte Keyif Var grill-pan recipes (more pan-fry/grill), Swedish Arla stekt entrecôte (pan-fry leaf), and duplicates from the American and European book records.
+- **Limits:** Group D open; record 6 gives no internal temperature and uses a grill pan; earlier records are book citations or earlier fetches and were accepted as written, not re-fetched.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-18. Six full records, five numeric sources and one non-numeric comparator, method-specific profile, consensus, special-method note, summary, method boundary, search log and limits present; Group D remains open.
