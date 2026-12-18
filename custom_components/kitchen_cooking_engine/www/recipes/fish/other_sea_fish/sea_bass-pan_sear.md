@@ -6,6 +6,7 @@ name: Sea Bass × Pan Sear
 category: fish
 meat: other_sea_fish
 cut_type: Other Sea Fish
+culinary_groups: [B]
 -->
 # Sea Bass × Pan Sear — Recipe Temperature Research
 
@@ -16,12 +17,14 @@ surface, and sea bass skin is the reason the technique is associated with this f
 scaled, and collagen-dense enough to crisp in three minutes, but thin enough to scorch if
 the pan is not watched. Its flesh is lean (well under 5 % fat), so there is almost no
 rendered fat to baste the upward face — the fillet cooks from below and the second side
-needs a third to a half of the first side's time. All three fetched sources work skin-side
+needs a third to a half of the first side's time. All four fetched sources work skin-side
 down on a preheated pan and flip once: an Australian general-fillet technique (2 + 2 min
 for 1 cm fillets), a Greek chef's skin-on fillet sear (3 min + under 2 min, pressed with a
-spatula), and an Italian household version that dusts the fillets in flour first (2–3 min +
-1–2 min). None of the three publishes an internal temperature; all three judge doneness by
-opacity or by time. Probe laterally from the thick edge, not from above — a 25 mm fillet
+spatula), an Italian household version that dusts the fillets in flour first (2–3 min +
+1–2 min), and an American home recipe that finishes the fillets with a garlic, lemon and
+white wine pan sauce (3–4 min + 2–3 min). Three of the four publish no internal temperature;
+the American record states 145 °F (63 °C) in the thickest part, and the others judge doneness
+by opacity or by time. Probe laterally from the thick edge, not from above — a 25 mm fillet
 has no vertical room for a probe.
 
 ## Styckesprofil
@@ -30,17 +33,20 @@ Pannan är den enda metoden där skinnet ligger i oavbruten kontakt med en het y
 havsabborrens tunna, fjällade skinn är anledningen till att metoden förknippas med fisken:
 det blir knaprigt på tre minuter men bränns om pannan är för het. Köttet är magert (klart
 under 5 % fett), så det finns nästan inget fett som bastar ovansidan — filén tillagas
-underifrån och andra sidan behöver en tredjedel till hälften av första sidans tid. Alla tre
+underifrån och andra sidan behöver en tredjedel till hälften av första sidans tid. Alla fyra
 hämtade källor steker skinnsidan ned i förvärmd panna och vänder en gång: australisk
 allmän filéteknik (2 + 2 min för 1 cm filéer), grekisk kockstekning av skinnfilé (3 min +
-under 2 min, pressad med spatel) och en italiensk hushållsvariant där filéerna mjölas först
-(2–3 min + 1–2 min). Ingen av de tre publicerar innertemperatur; alla bedömer genom tid
-eller genomskinlighet. Sond från den tjocka kanten, aldrig uppifrån.
+under 2 min, pressad med spatel), en italiensk hushållsvariant där filéerna mjölas först
+(2–3 min + 1–2 min) och ett amerikanskt hemrecept som avslutar med en pannsås på vitlök,
+citron och vitt vin (3–4 min + 2–3 min). Tre av de fyra publicerar ingen innertemperatur; det
+amerikanska underlaget anger 145 °F (63 °C) i den tjockaste delen, och de andra bedömer genom
+tid eller genomskinlighet. Sond från den tjocka kanten, aldrig uppifrån.
 
 ## Source recipes
 
 ### 1. RecipeTin Eats — Crispy Pan Fried Fish (Nagi Maehashi)
 **Inspired by**: https://www.recipetineats.com/crispy-pan-fried-fish/ (fetched 2026-10-26). Nagi Maehashi, RecipeTin Eats (Australian home-cooking publication).
+**Tradition**: Australian home cooking — **Culinary Group B** (Australian).
 **Serves**: 2 · **Prep**: 3 min · **Cook**: 5 min · **Rest**: not stated
 
 **Ingredients**
@@ -63,6 +69,7 @@ eller genomskinlighet. Sond från den tjocka kanten, aldrig uppifrån.
 
 ### 2. Argiro Barbarigou — Λαβράκι σοτέ (Lavraki sauté, Greek)
 **Inspired by**: https://www.argiro.gr/recipe/lavraki-sote/ (fetched 2026-10-26). Argiro Barbarigou, argiro.gr (Greek chef and television cook; the source names the dish *σοτέ*, "sauté", but its technique is a skin-side-down sear with a single flip).
+**Tradition**: Greek home cooking — **Culinary Group B** (Greek).
 **Serves**: 4 · **Prep**: not stated · **Cook**: under 5 min · **Rest**: not stated
 
 **Ingredients**
@@ -83,6 +90,7 @@ eller genomskinlighet. Sond från den tjocka kanten, aldrig uppifrån.
 
 ### 3. Ioincucina (Cookaround blog) — Filetti di branzino al limone in padella (Italian)
 **Inspired by**: https://blog.cookaround.com/ioincucina/ricetta-filetti-di-branzino-al-limone-in-padella/ (fetched 2026-10-26). Ioincucina, Cookaround community blog (Italian).
+**Tradition**: Italian home cooking — **Culinary Group B** (Italian).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 15 min · **Rest**: "a few seconds" under a lid
 
 **Ingredients**
@@ -103,6 +111,37 @@ eller genomskinlighet. Sond från den tjocka kanten, aldrig uppifrån.
 
 ---
 
+### 4. Crispy Pan Fried Sea Bass — Tasting with Tina (Christina Musgrave, US)
+**Inspired by**: Christina Musgrave, Tasting with Tina, "Crispy Pan Fried Sea Bass"; https://tastingwithtina.com/pan-fried-sea-bass (fetched 2026-12-18; published 2022-04-24, modified 2026-09-10).
+**Tradition**: American/Mediterranean home cooking — **Culinary Group B** (American).
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 10 min · **Rest**: not stated
+
+**Temperature guidance** (as the source states it):
+- "cook undisturbed for 3-4 minutes, or until the skin is crisp and the fish releases easily from the pan. Flip, add the butter, and cook for another 2-3 minutes, depending on the thickness of the fillet"
+- "The fish is done when the thickest part reaches **145°F**" (63 °C)
+- The recipe card gives "3 minutes per side" and a 5-minute sauce reduction
+
+**Ingredients**
+- 1½ lb sea bass fillets (skin-on for the crispiest result)
+- 2 tbsp olive oil
+- 1 tbsp unsalted butter
+- ½ tsp salt
+- ½ tsp black pepper
+- 3 garlic cloves, minced
+- 1 cup dry white wine
+- 1 tbsp lemon juice
+- Fresh parsley, for serving
+
+**Method**
+1. Pat the sea bass fillets dry with paper towels. Sprinkle both sides with salt and pepper.
+2. Heat a large frying pan or cast-iron skillet over medium-high heat. Add the olive oil and heat until shimmering.
+3. Add the sea bass skin-side down and cook undisturbed for 3–4 minutes, until the skin is crisp and the fish releases easily. Flip, add the butter, and cook another 2–3 minutes depending on thickness.
+4. Remove the fish from the pan. Add the garlic, white wine and lemon juice; bring to a simmer and reduce for 5 minutes.
+5. Top the fish with the white wine sauce and fresh parsley; serve with lemon slices.
+6. **Pull at 145 °F (63 °C)** — the source's stated internal temperature. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Source | Published pull / doneness signal | Tradition and technique |
@@ -110,21 +149,23 @@ eller genomskinlighet. Sond från den tjocka kanten, aldrig uppifrån.
 | RecipeTin Eats (Australia) | No temperature; "more than 5 minutes = overcooked"; 2 + 2 min for 1 cm fillets | Flour-dusted, heavy skillet, medium-high, one flip |
 | Argiro Barbarigou (Greece) | No temperature; ready when the flesh is no longer translucent; 3 min + <2 min | Skin-on fillet, non-stick pan, medium-high, pressed with a spatula |
 | Ioincucina / Cookaround (Italy) | No temperature; 2–3 min + 1–2 min; golden crust and short time | Flour-dusted fillet, garlic and oil, high then lower heat, lemon off the heat |
+| Tasting with Tina (US) | **145 °F / 63 °C** in the thickest part, verbatim; 3–4 min + 2–3 min | Skin-on fillet, olive oil and butter, medium-high, one flip, white wine sauce |
 
-All three sources are time-and-appearance cooks: **not one of them publishes an internal
-temperature**, so this leaf can offer no observed temperature spread from its own sources —
-the finding is that the stovetop pan tradition for sea bass is entirely visual. What the
-three do agree on is the **one-and-a-half to two-to-one ratio** between the skin side and
-the flesh side (2 : 2 for a 1 cm generic fillet, 3 : <2 for a skin-on fillet, 2–3 : 1–2 for
-a floured one) and on a **single flip**. The Australian source is the only one that scales
-by thickness (3 + 3 min at 2 cm), which matters for this cut because a whole butterflied
-fish is closer to 2 cm than to 1 cm. Mapping to the engine: the 60 °C (140 °F) pull that
-sits in `FISH_MEDIUM`/`FISH_WELL_DONE` between them is **house guidance**, not a source
-value; the USDA 63 °C (145 °F) line is the cut's safety floor, and every source here cooks
-past the translucent stage that the Greek source uses as its endpoint. `recommended_doneness`
-for this method: **`well_done`**, matching the cut — the sources' cues (opaque flesh, no
-translucency, set crust) all describe fully cooked fish, and the Greek source explicitly
-rejects translucency.
+One of the four records publishes an internal temperature — the American one states **145 °F
+(63 °C)**, exactly the cut's `usda_safe_c` — while the other three are time-and-appearance
+cooks with no number. There is therefore no observed temperature spread to compare and no
+consensus range is claimed. What all four agree on is the **one-and-a-half to two-to-one
+ratio** between the skin side and the flesh side (2 : 2 for a 1 cm generic fillet, 3 : <2 for
+a skin-on fillet, 2–3 : 1–2 for a floured one, 3–4 : 2–3 for the American fillet) and on a
+**single flip**. The Australian source is the only one that scales by thickness (3 + 3 min at
+2 cm), which matters for this cut because a whole butterflied fish is closer to 2 cm than to
+1 cm. Mapping to the engine: the 60 °C (140 °F) pull that sits in `FISH_MEDIUM` /
+`FISH_WELL_DONE` between them is **house guidance**, not a source value; the American source's
+145 °F (63 °C) and the USDA 63 °C (145 °F) line are the cut's safety floor, and every source
+here cooks past the translucent stage that the Greek source uses as its endpoint.
+`recommended_doneness` for this method: **`well_done`**, matching the cut — the sources' cues
+(opaque flesh, no translucency, set crust, 145 °F) all describe fully cooked fish, and the
+Greek source explicitly rejects translucency.
 
 ## What makes this method special
 
@@ -139,17 +180,45 @@ layer that browns earlier than skin, buying crust at a lower pan temperature, at
 the shatter-crisp skin the Greek version insists on. Because there is no basting fat from
 above, carryover is small but real — the thin fillet keeps cooking in its own heat for the
 minute or two before it reaches the plate, which is why pulling at 60 °C rather than 63 °C
-is the practical move.
+is the practical move. The American record is the only one that names a number (145 °F) and
+adds a quick white wine pan sauce while the fish rests.
 
 ## Summary
 
 Pan-searing is the fastest way to cook a sea bass fillet and the only one that gives the
-skin a chance to crisp: three minutes skin-side down, under two minutes on the flesh side,
-one flip, no moving the fish until it releases. The lean flesh has no fat of its own to
-protect the upper face, so the flesh side gets a third to half the time of the skin side, and
-thickness — not weight — sets the clock. It is an excellent match for this cut when the fish
-is filleted and the skin is intact; without skin, or with a flour dusting, you trade the
-shatter for a softer golden crust. Judge it by opacity rather than by the clock once you know
-your pan, and probe from the edge if you want a number.
+skin a chance to crisp: three to four minutes skin-side down, under three minutes on the
+flesh side, one flip, no moving the fish until it releases. The lean flesh has no fat of its
+own to protect the upper face, so the flesh side gets a third to half the time of the skin
+side, and thickness — not weight — sets the clock. It is an excellent match for this cut when
+the fish is filleted and the skin is intact; without skin, or with a flour dusting, you trade
+the shatter for a softer golden crust. Judge it by opacity rather than by the clock once you
+know your pan, and probe from the edge if you want a number — the American source pulls at
+145 °F (63 °C).
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-10-26. Three fully saved source recipes from three distinct national traditions (Australia, Greece, Italy); the 4–6-source gate is **not** met (3) and is recorded as an open point rather than padded — a fourth European pan recipe was sought and not found fetchable this pass (BBC Good Food's pan-fried sea bass now returns only its subscription banner, GialloZafferano's *branzino in padella* returns a teaser body, Nefis Yemek Tarifleri's *tavada fileto levrek* renders its ingredient list in a widget that the fetch does not capture, and Cookaround's other branzino pan pages are community reprints of the one cited). Distinct-tradition gate met (AU/GR/IT). Every recipe carries attribution with fetch date, serves/prep/cook/rest line, quantities, numbered steps and an explicit pull line; **none of the three sources publishes an internal temperature**, and each says so in its own row, with the 60 °C pull marked as house guidance rather than passed off as a source value. Method-specific cut profile distinct from the parent hub and from the sibling leaves; "What makes this method special" covers the one-sided conduction gradient and carryover; Data applied is actionable; Summary ≤4 sentences without restating the table. Culinary Groups covered here: B (Australia, Greece, Italy); A, C and D are covered at cut level by the `steam` (China, Thailand, Japan), `grill` (Turkey) and `oven_roast` (Russia, Sweden) leaves.
+## Collection status and search log
+
+- **Created 2026-12-08; fourth (American) record added 2026-12-18.** The first three records
+  are Australian, Greek and Italian; the fourth was fetched and read on 2026-12-18.
+- **Fetched and read (HTTP 200, 2026-10-26):** recipetineats.com/crispy-pan-fried-fish
+  (Australia), argiro.gr/recipe/lavraki-sote (Greece), blog.cookaround.com/ioincucina/ricetta-filetti-di-branzino-al-limone-in-padella
+  (Italy).
+- **Fetched and read (HTTP 200, 2026-12-18):** tastingwithtina.com/pan-fried-sea-bass (US).
+- **Searched 2026-12-18:** English (`pan seared sea bass internal temperature 145 recipe`).
+  Found and examined: themediterraneandish.com pan-seared sea bass (also 145 °F, but a second
+  US/Mediterranean source of the same tradition), knowseafood.com pan-seared sea bass,
+  bakeitwithlove.com pan-seared sea bass, dummyinthekitchen.com pan-seared sea bass (not
+  fetched). No Group A, C or D pan-seared sea bass record was found this pass.
+- **Culinary groups represented:** B only (Australia, Greece, Italy, US). **Groups A, C and D
+  are absent.**
+- **Numeric sources:** **1** of 4 (US 145 °F / 63 °C). **No consensus range is claimed**
+  because the gate is three.
+
+## Limits
+
+- Group B only; Groups A, C and D are absent.
+- Only one of four records states an internal temperature; the others give time and visual
+  cues only.
+- Earlier records were accepted as written and not re-fetched; the American record is new
+  this pass and was fetched on 2026-12-18.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, Group B only.** Count gate met; numeric gate open (1 numeric of 4); Groups A, C and D absent. Updated 2026-12-18.
