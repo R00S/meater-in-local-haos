@@ -7,6 +7,7 @@ name_da: Sej
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 usda_safe_c: 63
 usda_safe_f: 145
 recommended_doneness: well_done
@@ -34,7 +35,7 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-cooking_methods_researched: 1
+cooking_methods_researched: 0 # Surveyed 2026-12-18: five methods have leaves (pan_fry, oven_bake, air_fryer, smoker, grill). Steam, poach, sous_vide, oven_broil, braise, boil and deep fry were not searched to a conclusion, so the field stays 0.
 quality_assessed: 2026-12-08
 rest_time_min: 0
 rest_time_max: 2
@@ -70,15 +71,41 @@ sidan.
 
 ## Research files by cooking method
 
-| Method | Leaf file | Status |
-|--------|-----------|--------|
-| Pan fry | [pollock-pan_fry.md](./pollock-pan_fry.md) | ⚠️ Partial — 3 sources (B: German, French; D: Swedish), **below the four-source floor**, 0 numeric sources (2026-12-08) |
-| Oven bake | [pollock-oven_bake.md](./pollock-oven_bake.md) | ✅ Collection gate met — 4 sources in 4 traditions (B: French, German; D: Swedish, Norwegian), 0 numeric sources, no consensus table (2026-12-08) |
-| Air fryer | [pollock-air_fryer.md](./pollock-air_fryer.md) | ⚠️ Stub — searched negative, no credible recipe for this cut (2026-12-08) |
-| Smoker | [pollock-smoker.md](./pollock-smoker.md) | ⚠️ Stub — searched negative for home hot-smoking; industrial cold-smoke evidence recorded (2026-12-08) |
-| Grill | [pollock-grill.md](./pollock-grill.md) | ⚠️ **Needs recreation** — 4 records but every pull figure written as 60 °C, which is a normalisation of the sources rather than what they say (checked 2026-12-08) |
+| Method | Leaf file | Records | Numeric | Non-numeric | Culinary groups | Pull/serving range (numeric sources only) | Status |
+|---|---|---|---|---|---|---|---|
+| Pan fry | [pollock-pan_fry.md](./pollock-pan_fry.md) | 4 | 0 | 4 | B, D | — | ✅ 4 records, gate met; Groups A and C open |
+| Oven bake | [pollock-oven_bake.md](./pollock-oven_bake.md) | 4 | 0 | 4 | B, D | — | ✅ 4 records, gate met; Groups A and C open |
+| Air fryer | [pollock-air_fryer.md](./pollock-air_fryer.md) | 1 | 1 | 0 | B | 70 °C for at least 2 minutes (safety directive) | ⚠️ 1 of 4 records; gate open |
+| Smoker | [pollock-smoker.md](./pollock-smoker.md) | 0 | 0 | 0 | — | — | ⚠️ Stub, 0 of 4 records; searched negative |
+| Grill | [pollock-grill.md](./pollock-grill.md) | 3 | 1 | 2 | B, D | 37 °C (Köket.se, deliberate chef exception) | ⚠️ 3 of 4 records; gate open |
+| **Total** | | **12** | **2** | **10** | **B, D** | — | 5 of 5 declared leaves present |
 
-## Names for this cut in other languages — reference index
+Counts read from the five leaf files after the 2026-12-18 pass: **12 records** (pan_fry 4, oven_bake 4, grill 3, air_fryer 1, smoker 0), **2 numeric sources** and **10 non-numeric comparators**, with 7 group instances. The pass added 3 fetched records (1 pan fry Dutch, 1 grill German, 1 air fryer; all fetched 2026-12-18), verified the two grill records, named the culinary groups on every record, gave every leaf `culinary_groups`, Tradition/Group lines, a consensus heading, Collection status, dated search log, `## Limits` and a PARTIAL marker, and rewrote this cut from the leaves. Earlier records were accepted as written and not re-fetched.
+
+## Temperature consensus
+
+The records do not support one band. Only two of twelve records state a temperature figure, and both are exceptions rather than a norm: Köket.se's Swedish grilled *sejrygg* gives a deliberate **37 °C** pink-centre pull under cured pork, and Kochzauber's air-fryer recipe gives a thermometer safety directive of **70 °C for at least 2 minutes**. Everything else cooks by time, colour and flake; eat.de's 55 °C glassy / 60 °C done is general guidance, not a recipe step, and the cut's frontmatter keeps `well_done` (63 °C target) as the safe recommendation. No leaf has the three numeric sources a consensus needs, so none claims one.
+
+## Summary
+
+Pollock (saithe, *Pollachius virens*) is cooked five ways in this tree: pan fry, oven bake, air fryer, smoker and grill. The five leaves hold **12 source records** across Groups B and D: pan_fry has 4 records in four traditions, oven_bake 4 in four traditions, grill 3 in three traditions, air_fryer 1 record, and smoker remains a searched-negative stub. The 2026-12-18 pass added the Dutch Food and Friends pan-fry, the German Simfisch.de grilled recipe and the Kochzauber air-fryer recipe, and cleaned the stale 60 °C normalisation from the cut's status and ledger. `cooking_methods_researched` stays 0 because the method survey is open.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Leaf records | 12 across five leaves (pan_fry 4, oven_bake 4, grill 3, air_fryer 1, smoker 0) |
+| Cut own recipes | 3 (not counted as leaf records; `culinary_groups: [B, D]`) |
+| Method leaves | 5 files, all registered in `methods:` |
+| Culinary groups | B and D across the leaves; Groups A and C absent |
+| Numeric sources | 2 (grill 1, air_fryer 1) |
+| Non-numeric comparators | 10 (pan_fry 4, oven_bake 4, grill 2) |
+| Language index | 7 verified rows |
+| Reviewer sign-off | signed off 2026-12-18 (0 items) |
+
+`cooking_methods_researched` is **0**: the 2026-12-18 pass searched the declared methods and recorded the results, but steam, poach, sous vide, oven broil, braise, boil and deep fry were not searched to a conclusion; no lead is claimed for them.
+
+### Names for this cut in other languages — reference index
 
 Every name below comes from a source fetched for this cut, and the status says what that source's
 cutting lines do. The species question is the whole point of this table: three separate fish are sold
@@ -86,9 +113,10 @@ under names that sound like "pollock".
 
 | Group | Language / region | Name | What the source says it is | Status |
 |---|---|---|---|---|
-| B | German | Seelachs; Köhler; Kohlfisch | eat.de: "Beim Seelachs handelt es sich eigentlich um den Köhler oder Kohlfisch (Pollachius virens)" — the trade name is marketing, the fish is this one (fetched 2026-12-08) | this cut |
+| B | German | Seelachs; Köhler; Kohlfisch | eat.de: "Beim Seelachs handelt es sich eigentlich um den Köhler oder Kohlfisch (Pollachius virens)" — the trade name is marketing, the fish is this one (fetched 2026-12-08); Simfisch.de grilled recipe uses Seelachsfilets (fetched 2026-12-18) | this cut |
 | B | French | lieu noir; "colin noir" (improper) | Régal: "le lieu noir, parfois improprement appelé colin noir", a gadid without the cod's barbel, distinct from cabillaud and from *colin d'Alaska* (fetched 2026-12-08) | this cut |
 | B | English (Britain) | pollock | Raymond Blanc's British-published recipe uses "pollock fillet" for a French repertoire dish (fetched 2026-12-08); in British trade use "pollock" normally means *Pollachius pollachius* | named comparator — the source's word, not proven to be this species |
+| B | Dutch | koolvis | Food and Friends *Gebakken koolvis* names koolvis fillets for this cut (fetched 2026-12-18) | this cut |
 | D | Danish | mørksej (against lyssej) | Skagenfood: mørksej has a faint grey-pink cast, is lean, and has a stronger, more marked flavour than lyssej; good fried, grilled, breadcrumbed or baked (fetched 2026-12-08) | this cut; lyssej is the other species |
 | D | Norwegian | sei | Godt.no and Godfisk use "sei" and "seifilet" for the fillet this cut describes (fetched 2026-12-08) | this cut |
 | D | Swedish | sej, sejfilé, sejrygg | Köket.se uses sejfilé for the fillet and sejrygg for the bone-in back (fetched 2026-12-08) | this cut |
@@ -103,6 +131,7 @@ records which one a recipe means rather than translating "sej" loosely.
 ### 1. Stekt sej med romsås och dillgurka (Swedish)
 **Inspired by**: Tareq Taylor, Köket.se (TV4), *Kökets middag*;
 https://www.koket.se/stekt-sej-med-romsas-och-dillgurka (fetched 2026-12-08, HTTP 200).
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 6 min · **Rest**: 2 min
 
 **Ingredients**
@@ -130,6 +159,7 @@ https://www.koket.se/stekt-sej-med-romsas-och-dillgurka (fetched 2026-12-08, HTT
 ### 2. Ovnsbakt sei med kryddersmør (Norwegian)
 **Inspired by**: Lise Finckenhagen, Godt.no (VG), published 2019-11-22;
 https://www.godt.no/oppskrifter/fisk/9023/ovnsbakt-sei (fetched 2026-12-08, HTTP 200).
+**Tradition**: Norwegian home cooking — **Culinary Group D** (Norwegian).
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 55 min · **Rest**: not stated by source
 
 **Ingredients**
@@ -153,6 +183,7 @@ https://www.godt.no/oppskrifter/fisk/9023/ovnsbakt-sei (fetched 2026-12-08, HTTP
 **Inspired by**: Manuella Chantepie and Pauline Guillet, Régal n°111, updated 2023-03-07;
 http://www.regal.fr/recettes/poissons-crustaces-et-fruits-de-mer/papillote-de-filet-de-lieu-noir-au-fenouil-pamplemousse-et-sauce-au-beurre-1076629
 (fetched 2026-12-08, HTTP 200).
+**Tradition**: French home cooking — **Culinary Group B** (French).
 **Serves**: 4 · **Prep**: 25 min · **Cook**: 8–10 min · **Rest**: not stated by source
 
 **Ingredients**
@@ -175,11 +206,13 @@ http://www.regal.fr/recettes/poissons-crustaces-et-fruits-de-mer/papillote-de-fi
 
 ## How this fish behaves at temperature
 
-The cut has one number verified from a fetched source and one older reference, and they disagree by a
+The cut has two verified numbers from fetched sources and one older reference, and they disagree by a
 few degrees — which is the useful part. eat.de states, for this species, **55 °C "schön glasig"** and
 **60 °C "durchgegart"** (fetched 2026-12-08), and the 2026-10-26 ledger of this file records a Swedish
 reference, godfisk.nu citing svenskfisk.se, giving **about 52 °C** for white fish such as cod, pollock
-and saithe, +4 °C for a whole fish. The USDA safe minimum carried in the frontmatter is 63 °C.
+and saithe, +4 °C for a whole fish. Köket.se's grilled *sejrygg* gives a deliberate **37 °C** (fetched
+2026-12-08), and Kochzauber's air-fryer recipe gives a **70 °C for at least 2 minutes** safety directive
+(fetched 2026-12-18). The USDA safe minimum carried in the frontmatter is 63 °C.
 
 What happens between those numbers is the same for every method in this cut. Saithe is roughly 78 %
 water and 1–2 % fat, with a fine, short muscle fibre and very little connective tissue, so there is
@@ -199,35 +232,32 @@ Carryover is small but not zero: the fillet is thin, so 1–2 °C after it leave
 the rest time in the frontmatter is 0–2 minutes. That is why the `well_done` band tops out at 68 °C
 rather than running higher: on a fish this lean, the gap between "done" and "dry" is about five degrees.
 
+## Method survey
+
+`cooking_methods_researched: 0` records that the survey is still open. The 2026-12-18 pass searched the five declared methods (pan fry, oven bake, air fryer, smoker, grill) and logged what was found and rejected in each leaf. **Steam, poach, sous vide, oven broil, braise, boil and deep fry were not searched to a conclusion in this pass and no lead is claimed for them.** No new method leaf was created.
+
 ## Open gaps
 
-### Improvement priorities
+1. **Smoker is still a stub (0 of 4 records).** Hot-smoked saithe searches in 2026-12-08 and 2026-12-18 found only general guides and FAO cold-smoking evidence, not a named recipe; a Nordic cookbook chapter is needed.
+2. **Air fryer has 1 of 4 records** (Kochzauber, Group B), so its gate is open.
+3. **Grill has 3 of 4 records** (British, Swedish, German); it needs one more tradition-distinct record and at least two more numeric sources before a consensus could be opened.
+4. **Groups A and C are absent from every leaf**; saithe is a North Atlantic species and in-language searches returned no qualifying recipe.
+5. **Numeric evidence is thin:** 2 of 12 records state a figure (37 °C chef exception in grill; 70 °C safety directive in air fryer), and none supports the 60 °C or 63 °C targets directly.
+6. **Oven bake has 0 numeric sources** and its four records are all Group B or D.
+7. **Method survey open:** steam, poach, sous vide, oven broil, braise, boil and deep fry were not searched to a conclusion; `cooking_methods_researched` stays 0.
+8. **Earlier records were accepted as written and not re-fetched;** the 2026-12-08 records carry their original fetch dates.
 
-0. **Recreate `grill`.** Its four records each carry a pull figure of exactly 60 °C, which is the
-   normalisation of four different sources, not what any of them wrote. It needs four freshly fetched
-   records with their own numbers, or honest "not stated" markers.
-1. **`pan_fry` needs a fourth tradition.** The Danish and Norwegian leads are recorded in the leaf and
-   both failed the same way: their ingredient lists are scripted and unreadable to a fetch. A Dutch
-   (koolvis) or Icelandic (ufsi) source with a readable list closes the floor.
-2. **`smoker` and `air_fryer` are stubs.** The smoker gap is a real tradition (Norwegian and German
-   cold-smoked saithe) that a cookbook search can fill; the air-fryer gap may be genuinely empty.
-3. **No leaf has a numeric source.** Every fetched recipe cooks this fish by time and flake. A numeric
-   consensus for this cut will need a source that states a pull figure — a chef's book or a
-   temperature guide with a recipe attached — not a conversion of the times already held.
 ## Data state and gaps
 
-<!-- ledger-state: leaves=5 sources=3+10+0+0+4 = 17 methods=pan_fry,oven_bake,air_fryer,smoker,grill -->
+<!-- ledger-state: leaves=5 sources=4+4+1+0+3 = 12 methods=pan_fry,oven_bake,air_fryer,smoker,grill -->
 
-State on 2026-12-08: five declared methods, five leaf files. `oven_bake` meets the collection floor
-(4 sources, 4 traditions); `pan_fry` holds 3 and is short of it; `air_fryer` and `smoker` are searched
-negatives; `grill` exists but its temperature record is not trustworthy. The cut file itself now holds
-three saved recipes.
+State on 2026-12-18: five declared methods, five leaf files. pan_fry and oven_bake meet the collection floor (4 records each); grill holds 3; air_fryer holds 1; smoker is a searched-negative stub. The cut file itself holds three saved recipes (not counted as leaf records).
 
 | gap | status | evidence | effort | yield |
 |---|---|---|---|---|
-| `hub_method_without_leaf:oven_bake` | **closed 2026-12-08** | 4 fetched records: koket.se (SE), godt.no (NO), regal.fr (FR), eat.de (DE) | — | done |
-| `hub_method_without_leaf:pan_fry` | **created, short of the floor** | koket.se (SE), eat.de (DE), The Happy Foodie / Raymond Blanc (FR, comparator species); 0 numeric | S | one readable Danish, Dutch or Icelandic source |
-| `hub_method_without_leaf:air_fryer` | **stub, searched negative** | no credible recipe for this cut in six languages; the fish-finger cards are the other species | M | low until a named source publishes one |
-| `hub_method_without_leaf:smoker` | **stub, searched negative** | FAO processing document (27 °C, 3–5 h) proves the tradition but is not a recipe | M | a Nordic cookbook smoking chapter |
-| `grill_temperatures_normalised` | **open, flag** | all four records state 60 °C pull / 62 °C served, which no source can all have said independently | M | recreate the leaf from fresh fetches |
-| `oven_bake_range_conflict` | **recorded, not settled** | the 2026-10-26 ledger's 46–48 °C core at 170 °C (56kilo.se, page now HTTP 404) against eat.de's 55 °C glassy / 60 °C done | S | one numeric source with a recipe attached |
+| `leaf_below_gate:smoker` | open | 0 records; searched negative 2026-12-08 and 2026-12-18 | M | a Nordic cookbook smoking chapter |
+| `leaf_below_gate:air_fryer` | open | 1 record, Kochzauber Group B | M | three more qualifying records |
+| `leaf_below_gate:grill` | open | 3 records, one numeric (37 °C) | M | one more tradition and two numeric sources |
+| `groups_a_c_absent` | open | all records are Group B or D | L | no qualifying recipe in those traditions |
+| `numeric_evidence_thin` | open | 2 of 12 records; no leaf has 3 numeric sources | M | chef or test-kitchen recipes with pull figures |
+| `method_survey_open` | open | `cooking_methods_researched: 0` | L | search the undeclared methods to a conclusion |

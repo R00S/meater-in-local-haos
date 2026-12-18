@@ -6,6 +6,7 @@ name: Pollock × Grill
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Pollock × Grill — Recipe Temperature Research
 
@@ -20,7 +21,8 @@ Sej är en mager, fast nordatlantisk torskfisk med vit till ljus fiskkött och n
 ## Source recipes
 
 ### 1. Grilled pollock with wild garlic crust and tomato fondue — Robert Thompson, Great British Chefs (UK)
-**Inspired by**: Robert Thompson, "Grilled pollock with wild garlic crust and tomato fondue", Great British Chefs, first published 2018-04-18; https://www.greatbritishchefs.com/recipes/grilled-pollock-recipe-wild-garlic-crust (fetched 2026-12-08, HTTP 200). *The chef's own technique note: the crust insulates the top, so the fish finishes under the grill and then 2–3 minutes in a 180 °C oven. **Culinary Group B**.*
+**Inspired by**: Robert Thompson, "Grilled pollock with wild garlic crust and tomato fondue", Great British Chefs, first published 2018-04-18; https://www.greatbritishchefs.com/recipes/grilled-pollock-recipe-wild-garlic-crust (fetched 2026-12-08, HTTP 200). *The chef's own technique note: the crust insulates the top, so the fish finishes under the grill and then 2–3 minutes in a 180 °C oven.*
+**Tradition**: British chef cooking — **Culinary Group B** (British).
 **Serves**: 4 · **Prep**: 2 h (crust chills 1 h) · **Cook**: grill to colour + 2–3 min oven · **Rest**: not stated by source
 
 **Ingredients**
@@ -46,7 +48,8 @@ Sej är en mager, fast nordatlantisk torskfisk med vit till ljus fiskkött och n
 ---
 
 ### 2. Grillad sejrygg med sidfläsk — Tommy Myllymäki, Köket.se (Sweden)
-**Inspired by**: Tommy Myllymäki, "Grillad sejrygg med sidfläsk", Köket.se (TV4), from the series *Mitt kök – Sverigeresan*; https://www.koket.se/mitt-kok---sverigeresan/tommy-myllymaki/grillad-sejrygg-med-sidflask (fetched 2026-12-08, HTTP 200). *The one numeric figure in this leaf, and it is a chef's deliberate low figure: the source writes "grilla fisken på medelhög värme tills den har 37 grader i kärntemperatur". **Culinary Group D**.*
+**Inspired by**: Tommy Myllymäki, "Grillad sejrygg med sidfläsk", Köket.se (TV4), from the series *Mitt kök – Sverigeresan*; https://www.koket.se/mitt-kok---sverigeresan/tommy-myllymaki/grillad-sejrygg-med-sidflask (fetched 2026-12-08, HTTP 200). *The one numeric figure in this leaf, and it is a chef's deliberate low figure: the source writes "grilla fisken på medelhög värme tills den har 37 grader i kärntemperatur".*
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
 **Serves**: 4 · **Prep**: 15 min · **Cook**: about 20–25 min · **Rest**: not stated by source
 
 **Ingredients**
@@ -77,14 +80,41 @@ Sej är en mager, fast nordatlantisk torskfisk med vit till ljus fiskkött och n
 
 ---
 
-## Temperature evidence — the gate is not met
+---
 
-Two fetched records, two traditions (British, Swedish) and two culinary groups (B, D); one of the two is numeric. Under `RECIPE_ANALYSIS_TOR.md` a consensus table needs at least three numeric sources, so none is opened.
+### 3. Gegrillter Seelachs mit Zitronensaft und Petersilie (German)
+**Inspired by**: Simfisch.de editorial, "Gegrillter Seelachs mit Zitronensaft und Petersilie", simfisch.de, publication date not stated, last updated 2021-04-29; https://www.simfisch.de/gegrillter-seelachs-rezept (fetched 2026-12-18, HTTP 200). *The German trade name Seelachs is this cut, Pollachius virens; the recipe grills four fillets about five minutes a side and gives no internal temperature.*
+**Tradition**: German home cooking — **Culinary Group B** (German).
+**Serves**: 4 · **Prep**: not stated by source · **Cook**: about 10 min · **Rest**: not stated by source
+
+**Ingredients**
+- 4 medium saithe fillets (Seelachsfilets)
+- 1–2 tbsp olive oil
+- 1 pinch garlic powder
+- 1 tbsp chopped parsley
+- 1 pinch black pepper
+- 1 knife-tip salt
+- a little lemon juice
+
+**Method**
+1. Wash the fillets and sprinkle with lemon juice.
+2. Chop the parsley finely and massage it gently onto the raw fish; season with pepper, salt and garlic powder, and brush on the olive oil so the fish does not stick.
+3. Bring the grill up to temperature and grill the fillets evenly for about **5 minutes on each side**.
+4. Take care when serving that the cooked fish does not break apart; potatoes with the remaining parsley suit it as a side.
+5. **Pull temperature: not stated by source.** The cue is 5 minutes a side on a hot grill.
+6. *Final serving temperature: **not stated by source**.*
+
+---
+
+## Temperature consensus — no consensus claimed
+
+Three fetched records, three traditions (British, Swedish, German) and two culinary groups (B, D); one of the three is numeric. Under `RECIPE_ANALYSIS_TOR.md` a consensus table needs at least three numeric sources, so no temperature consensus is claimed.
 
 | Source | Tradition (group) | Method shape | Pull figure | Served figure |
 |---|---|---|---|---|
 | Robert Thompson / Great British Chefs | British (B) | crust, hot grill to colour, 2–3 min at 180 °C | not stated | not stated |
 | Tommy Myllymäki / Köket.se | Swedish (D) | bacon wrap, medium-high grill, garlic-butter baste | 37 °C (99 °F) | not stated |
+| Simfisch.de | German (B) | flourless herbed fillets, direct grill | 5 min a side; not stated | not stated |
 
 The single number is the finding, and it is a warning rather than a target: 37 °C is a chef's
 warm-pink centre, chosen for a fillet wrapped in cured pork and served immediately, and it sits 26 °C
@@ -104,9 +134,10 @@ pass quickly.
 
 ## Summary
 
-Two fetched records show grilling used on this fish only with a protective layer — a wild garlic crust
-in a British chef's kitchen and a cured-pork wrap in a Swedish one. Neither page gives a served
-temperature, and only the Swedish one gives a pull figure at all, a deliberate 37 °C for a pink centre.
+Three fetched records show grilling used on this fish with fat or protection — a wild garlic crust
+in a British chef's kitchen, a cured-pork wrap in a Swedish one, and oil-brushed herbed fillets in a
+German one. None gives a served temperature, and only the Swedish one gives a pull figure at all, a
+deliberate 37 °C for a pink centre.
 So grilling suits pollock as long as the cook supplies the fat the fish lacks, and the leaf carries no
 consensus band because the corpus does not support one.
 
@@ -126,6 +157,15 @@ consensus band because the corpus does not support one.
   German (*Seelachs grillen*), English (*grilled pollock*), French (*lieu noir grillé*).
 - **Culinary groups:** B (British), D (Swedish). **Groups A and C absent**; no in-language search in
   this pass returned a grilled saithe recipe from either.
-- **Numeric sources: 1.** No `## Temperature consensus` is opened.
+- **2026-12-18 pass:** added Simfisch.de German *Gegrillter Seelachs* (Group B, full quantities and steps, 5 min a side, no internal temperature). Searched English (*grilled pollock*, *grilled coley*), German (*Seelachs grillen*), Swedish/Norwegian/French; examined and not counted: Grillfürst German recipe (author Benny, 55/60 °C core, but ingredient amounts incomplete), Seafood from Norway grilled saithe (ingredient quantities not rendered), HelloFresh grilled coley (oven grill/broiler method, boundary), Global Seafoods (Alaska pollock, different species), gutekueche and Cook & Soul German pages (no core figure or incomplete).
+- **Culinary groups:** B (British, German), D (Swedish). **Groups A and C absent**.
+- **Numeric sources: 1.** No temperature consensus is claimed; the leaf is still below the four-source gate (3 of 4).
 
-> ⚠️ **COLLECTION GATE NOT MET (2 sources of 4) — ANALYSIS GATE NOT MET (1 numeric source of 3).** Verified 2026-12-08. The leaf needs two more tradition-distinct records, and at least two of the three must state a numeric figure, before a consensus table can be opened.
+## Limits
+
+- Below the four-record gate: 3 records, 3 traditions, groups B and D only.
+- Groups A and C are absent.
+- Only 1 numeric source (37 °C, a deliberate chef exception); no consensus claimed.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **COLLECTION GATE NOT MET (3 sources of 4) — PARTIAL RESEARCH — 3 records, groups B and D.** 1 numeric source (37 °C); Groups A and C absent. Verified 2026-12-18.

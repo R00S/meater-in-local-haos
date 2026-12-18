@@ -6,6 +6,7 @@ name: Pollock × Oven Bake
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Pollock × Oven Bake — Recipe Temperature Research
 
@@ -39,6 +40,7 @@ Eftervärmen är liten men verklig: filén är tunn, den kommer ut ur en 180–2
 **Inspired by**: Tommy Myllymäki, "Ugnsbakad sej med potage på potatis- och purjolök", Köket.se
 (TV4), series *Kökets middag*; https://www.koket.se/ugnsbakad-sej-med-potage-pa-potatis-och-purjolok
 (fetched 2026-12-08, HTTP 200).
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 10–15 min · **Rest**: not stated by source
 
 **Ingredients**
@@ -69,6 +71,7 @@ Eftervärmen är liten men verklig: filén är tunn, den kommer ut ur en 180–2
 ### 2. Ovnsbakt sei med kryddersmør (Norwegian)
 **Inspired by**: Lise Finckenhagen, "Ovnsbakt sei med kryddersmør", Godt.no (VG), published
 2019-11-22; https://www.godt.no/oppskrifter/fisk/9023/ovnsbakt-sei (fetched 2026-12-08, HTTP 200).
+**Tradition**: Norwegian home cooking — **Culinary Group D** (Norwegian).
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 55 min total · **Rest**: not stated by source
 
 **Ingredients**
@@ -104,6 +107,7 @@ pamplemousse et sauce au beurre", Régal (Régal n°111), updated 2023-03-07;
 http://www.regal.fr/recettes/poissons-crustaces-et-fruits-de-mer/papillote-de-filet-de-lieu-noir-au-fenouil-pamplemousse-et-sauce-au-beurre-1076629
 (fetched 2026-12-08, HTTP 200). *The page names the species question itself: lieu noir, "parfois
 improprement appelé colin noir", is a gadid distinct from cabillaud and from the *colin d'Alaska*.*
+**Tradition**: French home cooking — **Culinary Group B** (French).
 **Serves**: 4 · **Prep**: 25 min · **Cook**: 8–10 min · **Rest**: not stated by source
 
 **Ingredients**
@@ -134,6 +138,7 @@ improprement appelé colin noir", is a gadid distinct from cabillaud and from th
 eat.de, published 2026-02-20; https://eat.de/rezept/seelachs-mit-gemuese-aus-dem-backofen (fetched
 2026-12-08, HTTP 200). *The page states the species and the trap in one line: "Der Seelachs oder auch
 Köhler genannt … du darfst ihn auch nicht mit dem Alaska-Seelachs verwechseln."*
+**Tradition**: German home cooking — **Culinary Group B** (German).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 25 min · **Rest**: not stated by source
 
 **Ingredients**
@@ -164,11 +169,11 @@ Köhler genannt … du darfst ihn auch nicht mit dem Alaska-Seelachs verwechseln
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+## Temperature consensus — no consensus claimed
 
 Four records, four national traditions (Swedish, Norwegian, French, German) across two culinary groups
 (B and D). **Numeric sources: 0** — no source states a pull figure and a served figure, so the table
-below records oven settings and times only, and `## Temperature consensus` is not opened.
+below records oven settings and times only, and no temperature consensus is claimed.
 
 | Source | Tradition (group) | Oven | Time | Doneness cue | Served figure |
 |---|---|---|---|---|---|
@@ -217,10 +222,18 @@ than in target doneness.
 - **Searched in the language of each cuisine:** Swedish (*ugnsbakad sej*, *sej i ugn*), Norwegian
   (*ovnsbakt sei*), Danish (*sej i ovn*), German (*Seelachs aus dem Ofen*), French (*lieu noir au
   four*, *lieu noir en papillote*), English (*baked pollock*, *baked coley*).
+- **2026-12-18 pass:** no numeric oven-baked saithe recipe with both a pull figure and a full ingredient list was found. Searches in Dutch (*koolvis oven*), German (*Seelachs Backofen Kerntemperatur*), English (*baked pollock 145 internal*), Swedish/Norwegian/French returned: US Alaska-pollock recipes (a different species, *Gadus chalcogrammus* — not counted); House of Meats baked pollock (Michigan shop recipe, generic pollock, 145 °F, not counted as a shop brand page); Deutsche See and eat.de German bakes already held or without a core figure; roemertopf and daskochrezept German bakes without a core figure. Negative result logged: the numeric gap stays open.
 - **Culinary groups represented:** B (French, German), D (Swedish, Norwegian). **Groups A and C are
   absent** — this species does not occur in Group A or Group C waters and no recipe was found in those
   languages. A searched negative for this pass.
-- **Numeric sources: 0.** No `## Temperature consensus` is opened; the leaf holds four collected
+- **Numeric sources: 0.** No temperature consensus is claimed; the leaf holds four collected
   recipes, which meets the collection floor.
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (2 groups, 0 numeric sources).** Verified 2026-12-08. Every source states an oven setting and a time; none states a pull or served figure.
+## Limits
+
+- Groups A and C are absent; the leaf holds Groups B and D only.
+- No record states an own pull temperature; all four cook by time and flake.
+- Oven settings span 180–200 °C and times 8–20 min; no temperature consensus is claimed.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — PARTIAL RESEARCH — 4 records, groups B and D.** 0 page-stated numeric records; Groups A and C absent. Verified 2026-12-18.

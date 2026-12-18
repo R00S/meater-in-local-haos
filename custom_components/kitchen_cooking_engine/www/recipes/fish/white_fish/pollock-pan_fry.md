@@ -6,13 +6,14 @@ name: Pollock × Pan Fry
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Pollock × Pan Fry — Recipe Temperature Research
 
-> **Three records, three kitchen traditions, and not one pull figure.** The saithe fillet is thin,
-> lean and quick, and every one of these sources cooks it by the clock — 2 to 4 minutes a side — and
-> judges doneness by colour and flake. The leaf is below the four-source floor and holds **zero
-> numeric sources**, so `## Temperature consensus` is not opened.
+> **Four records, four kitchen traditions, and not one pull figure.** The saithe fillet is thin,
+> lean and quick, and every one of these sources cooks it by the clock — 1 to 5 minutes a side — and
+> judges doneness by colour and flake. The leaf meets the four-source floor and holds **zero
+> numeric sources**, so no temperature consensus is claimed.
 
 ## Cut profile
 
@@ -39,6 +40,7 @@ högst ett par minuter — så det är pannan, inte vilan, som avgör när fiske
 **Inspired by**: Tareq Taylor, "Stekt sej med romsås och dillgurka", Köket.se (TV4), published in the
 series *Kökets middag*; https://www.koket.se/stekt-sej-med-romsas-och-dillgurka (fetched 2026-12-08,
 HTTP 200). *The fish is named sejfilé, the Swedish trade name for this cut.*
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 6 min · **Rest**: 2 min
 
 **Ingredients**
@@ -80,6 +82,7 @@ gelingt er perfekt", eat.de, published 2023-03-10, updated 2026-06-22;
 https://eat.de/rezept/seelachsfilet-in-der-pfanne-braten/ (fetched 2026-12-08, HTTP 200). *The page
 states its own species: "Beim Seelachs handelt es sich eigentlich um den Köhler oder Kohlfisch
 (Pollachius virens)" — so its Seelachs is this cut.*
+**Tradition**: German home cooking — **Culinary Group B** (German).
 **Serves**: 4 · **Prep**: 7 min · **Cook**: 8 min · **Rest**: not stated by source
 
 **Ingredients**
@@ -110,6 +113,7 @@ published on The Happy Foodie (Penguin); https://thehappyfoodie.co.uk/recipes/pa
 (fetched 2026-12-08, HTTP 200). *Named comparator in one respect: the fillet is called "pollock",
 which in Britain is normally *Pollachius pollachius*, not this cut's *Pollachius virens*; the chef
 himself calls the dish "part of a classic French repertoire".*
+**Tradition**: French repertoire cooked in Britain — **Culinary Group B** (French).
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 12 min · **Rest**: 5 min
 
 **Ingredients**
@@ -138,25 +142,44 @@ himself calls the dish "part of a classic French repertoire".*
 9. Deglaze the pan with the stock, boil to a coating consistency, add rosemary for a minute, strain,
    then add the capers and lemon juice. Serve the fish on the purée with the sauce around.
 
+### 4. Gebakken koolvis (Dutch)
+**Inspired by**: Food and Friends (editorial), "Gebakken koolvis", foodandfriends.nl, published 2012-06-20; https://foodandfriends.nl/recepten/gebakken-koolvis/ (fetched 2026-12-18, HTTP 200). *The Dutch trade name koolvis is this cut, Pollachius virens; the recipe is two skin-on fillets fried skin-side down and finished opaque.*
+**Tradition**: Dutch home cooking — **Culinary Group B** (Dutch).
+**Serves**: 2 · **Prep**: not stated by source · **Cook**: 4–6 min · **Rest**: not stated by source
+
+**Ingredients**
+- 1 tsp flour
+- 2 koolvis fillets of 120 g each, skin on
+- 2 tsp olive oil
+- salt and pepper
+
+**Method**
+1. Mix the flour with a little salt and pepper on a plate and lay the fish on it skin-side down.
+2. Heat the oil in a non-stick frying pan. Lay the fillets in skin-side down and fry for **3–5 minutes** until they are almost no longer translucent. Turn them and fry for about **1 minute** more.
+3. The fillets are done when they are opaque. The source's test is a metal skewer pushed into the thickest part for 10 seconds: if it feels cold, fry a little longer; if warm, the fish is done.
+4. **Pull temperature: not stated by source.** The cues are opacity and the warm-skewer test.
+5. *Final serving temperature: **not stated by source**.*
+
 ---
 
-## Temperature evidence — the consensus gate is not met
+## Temperature consensus — no consensus claimed
 
-Three records in three traditions (Swedish, German, French) across two culinary groups (B and D).
+Four records in four traditions (Swedish, German, French, Dutch) across two culinary groups (B and D).
 Only one of them states any core temperature at all, and that one states it as general guidance
-rather than as a pull step in its recipe. **Numeric sources: 0.** `## Temperature consensus` is
-therefore not opened.
+rather than as a pull step in its recipe. **Numeric sources: 0**, so no temperature consensus is claimed.
 
 | Source | Tradition (group) | Heat | Time | Core figure stated | Served figure |
 |---|---|---|---|---|---|
 | Köket.se / Tareq Taylor | Swedish (D) | medium-high pan, butter + oil | 3 min a side | none | not stated |
-| eat.de / Christopher | German (B) | medium pan, butter | 3–4 min a side | 55 °C glassy / 60 °C done (guidance section, 160–180 °C fat) | not stated |
+| eat.de / Christopher | German (B) | medium pan, butter | 3–4 min a side | 55 °C glassy / 60 °C done (guidance, 160–180 °C fat) | not stated |
 | Raymond Blanc / The Happy Foodie | French (B) | pan then oven at 190 °C | 2–3 min a side + 5–7 min | none | not stated |
+| Food and Friends | Dutch (B) | non-stick pan, olive oil | 3–5 min skin side + 1 min | none | not stated |
 
-What the three do agree on is the shape of the cook, not a number: a thin floured fillet, a fat hot
-enough to colour it before the centre sets, a very short pan time, and either a rest or a brief oven
-finish. The one number in the leaf — 60 °C for "done" — sits above the 57 °C `medium` target in the
-cut file and agrees with its `well_done` band, but a single guidance figure is not a consensus.
+What the four agree on is the shape of the cook, not a number: a thin floured fillet, a fat hot
+enough to colour it before the centre sets, a very short pan time, and an opaque flake. The one
+number in the leaf — 60 °C for "done" — sits above the 57 °C `medium` target in the cut file and
+agrees with its `well_done` band, but a single guidance figure is not a consensus.
+
 
 ## What makes this method special
 
@@ -170,8 +193,8 @@ almost no connective tissue to hold water and no carryover to finish the job aft
 
 ## Summary
 
-Pan-frying saithe is a short, hot operation on a thin floured fillet: the Swedish, German and French
-records all colour it in butter for a few minutes a side and none of them cooks it by probe. The
+Pan-frying saithe is a short, hot operation on a thin floured fillet: the Swedish, German, French and
+Dutch records all colour it in a few minutes a side and none of them cooks it by probe. The
 crust is what the method buys and the margin is what it costs, since the lean fillet dries within a
 minute of being done.
 
@@ -194,7 +217,14 @@ minute of being done.
 - **Culinary groups represented:** B (German, French), D (Swedish). **Groups A and C are absent** —
   saithe is a North Atlantic species that does not occur in Group A or Group C waters, and no recipe
   for it was found in those languages. That is a searched negative for this pass, not an approved wall.
-- **Numeric sources: 0.** The leaf is also **below the four-source floor** (three records). It is kept
-  as a partial leaf rather than padded with a fourth tradition's recipe for a different species.
+- **2026-12-18 pass:** added Food and Friends Dutch *Gebakken koolvis* (Group B, full quantities and numbered steps, fetched HTTP 200); Dutch searches (*koolvis bakken*, *gebakken koolvis*) found it alongside leads from vlijtigehuismus.nl and gehaktbrood.eu (not needed). Danish and Norwegian leads above still hide their ingredient lists.
+- **Numeric sources: 0.** The leaf now meets the four-source floor with four records in four traditions; no numeric consensus is claimed.
 
-> ⚠️ **COLLECTION GATE NOT MET (3 sources, 3 traditions) — ANALYSIS GATE NOT MET (2 groups, 0 numeric sources).** Verified 2026-12-08. Danish and Norwegian leads are recorded above; both need a readable ingredient list.
+## Limits
+
+- Groups A and C are absent; the leaf holds Groups B and D only.
+- No record states an own pull temperature; eat.de's 55/60 °C is general guidance, not a recipe step.
+- The Dutch record gives no preparation time and only a warm-skewer/opacity cue.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — PARTIAL RESEARCH — 4 records, groups B and D.** 0 page-stated numeric records; Groups A and C absent. Verified 2026-12-18.

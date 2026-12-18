@@ -14,6 +14,7 @@ name: Pollock × Smoker
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: []
 -->
 # Pollock × Smoker — No Recipes Found
 
@@ -62,4 +63,22 @@ future pass should look for in cookbooks.
 - Conclusion: no credible human-created home hot-smoking recipe for this cut was found. The method
   stays registered; the leaf stays a stub.
 
-> ⚠️ **STUB — SEARCHED NEGATIVE, 2026-12-08.** Not a finished leaf; it earns the stub reduction only.
+- **Searched 2026-12-18:** *hot smoked saithe pollock recipe brine cure temperature* (English); *røkt sej oppskrift*, *varmrøkt sej* (Norwegian); *rökt sej recept*, *varmrökta* (Swedish); *røget sej* (Danish); *geräucherter Seelachs*, *Köhler räuchern* (German). Found only general hot-smoking guides (foodlovermagazine masterclass; UC ANR *Smoking Fish at Home—Safely* with 150–160 °F internal safety guidance), FAO processing evidence already held, and salmon/other-species recipes; no named-source hot-smoked saithe recipe. Negative result; the stub stays.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 0 (stub) |
+| Culinary groups | none (`[]`); Groups A, B, C and D absent |
+| Numeric sources | 0 |
+| Non-numeric comparators | 0 |
+| Gate | Collection gate open (0 of 4 records) |
+
+## Limits
+
+- The leaf is a stub: no source recipe, no group coverage, no numeric source.
+- FAO cold-smoking evidence (27 °C for 3–5 h) is a processing specification, not a recipe.
+- Earlier searches were accepted as logged.
+
+> ⚠️ **STUB — PARTIAL RESEARCH — 0 records.** Collection gate open (0 of 4); searched negative 2026-12-08 and 2026-12-18. Verified 2026-12-18.
