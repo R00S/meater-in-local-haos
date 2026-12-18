@@ -6,22 +6,24 @@ name: Sole × Pan Fry
 category: fish
 meat: flatfish
 cut_type: Flatfish
+culinary_groups: [A, B, C, D]
 -->
 # Sole × Pan Fry — Recipe Temperature Research
 
 ## Cut profile
 
-European sole (*Solea solea*, Dover sole) has very white, exceptionally delicate flesh with a mild sweet flavour and a low fat content of 1–2 g per 100 g. Pan-frying whole sole or sole fillets in clarified butter (*sole meunière* / *Seezunge Müllerin Art*) is the most famous preparation in the European fine-dining tradition — arguably the defining French fish dish. The technique is simple: the skin is removed, the fish is dusted in flour, fried in butter until golden, and finished with a beurre noisette (brown butter) and lemon. The flour creates a thin crisp crust that seals the delicate flesh. Sole is typically sold whole (200–500 g) with the dark upper skin and white lower skin both removed before cooking. Because the flesh is so thin and the fish so flat, cooking times are very short — 2–4 minutes per side. Sole is not suitable for high-heat searing due to its extreme delicacy; a medium to medium-high pan with butter rather than oil is standard. Probe placement: insert from the thickest edge (near the pectoral fin end) into the upper fillet, parallel to the bone, avoiding the central spine.
+European sole (*Solea solea*, Dover sole) has very white, exceptionally delicate flesh with a mild sweet flavour and a low fat content of 1–2 g per 100 g. Pan-frying whole sole or sole fillets in butter (*sole meunière* / *Seezunge Müllerin Art*) is the most famous preparation in the European fine-dining tradition — arguably the defining French fish dish. The technique is simple: the skin is removed, the fish is dusted in flour, fried in butter until golden, and finished with brown butter (*beurre noisette*) and lemon; the Japanese and Turkish pages in this leaf use the same flour-and-pan idea with soy, sesame oil or olive oil. The flour creates a thin crisp crust that seals the delicate flesh. Sole is typically sold whole (200–500 g) with the dark upper skin and white lower skin both removed before cooking. Because the flesh is so thin and the fish so flat, cooking times are very short, and the finish is judged by colour and by a skewer sliding into the thickest flesh rather than by a core temperature. Sole is not suitable for high-heat searing due to its extreme delicacy; a medium to medium-high pan with butter rather than oil is standard. Probe placement: insert from the thickest edge (near the pectoral fin end) into the upper fillet, parallel to the bone, avoiding the central spine.
 
 ## Styckesprofil
 
-Sjötunga (*Solea solea*, Dover sole) har kritvitt, ytterst delikat kött med mild söt smak och lågt fettinnehåll (1–2 g/100 g). Pannstekning hel sjötunga eller sjötungefileter i klarat smör (*sole meunière* / *Seezunge Müllerin Art*) är den mest berömda beredningen i europeisk finmatlagning — ett av det franska kökets signaturrätter. Tekniken är enkel: huden avlägsnas, fisken pudras med mjöl, steks i smör tills gyllenbrun och avslutas med beurre noisette (nötterbrun smör) och citron. Mjölet bildar en tunn knaprig skorpa som förseglar det delikata köttet. Sjötunga säljs vanligtvis hel (200–500 g) med både mörk och vit hud borttagen före tillagning. Eftersom köttet är mycket tunt och fisken plan är tillagningstiden mycket kort — 2–4 minuter per sida. Sond placeras från tjockaste kanten (nära bröstfenans sida) in i överfilén, parallellt med benet, utan att träffa mittenbenet.
+Sjötunga (*Solea solea*, Dover sole) har kritvitt, ytterst delikat kött med mild söt smak och lågt fettinnehåll (1–2 g/100 g). Pannstekning hel sjötunga eller sjötungefileter i smör (*sole meunière* / *Seezunge Müllerin Art*) är den mest berömda beredningen i europeisk finmatlagning — ett av det franska kökets signaturrätter. Tekniken är enkel: huden avlägsnas, fisken pudras med mjöl, steks i smör tills gyllenbrun och avslutas med beurre noisette (nötterbrun smör) och citron; de japanska och turkiska sidorna i bladet använder samma mjöl-och-panna-idé med soja, sesamolja eller olivolja. Mjölet bildar en tunn knaprig skorpa som förseglar det delikata köttet. Sjötunga säljs vanligtvis hel (200–500 g) med både mörk och vit hud borttagen före tillagning. Eftersom köttet är mycket tunt och fisken plan är tillagningstiden mycket kort, och slutpunkten bedöms på färg och på att en träpinne glider in i det tjockaste köttet, inte på kärntemperatur. Sond placeras från tjockaste kanten (nära bröstfenans sida) in i överfilén, parallellt med benet, utan att träffa mittenbenet.
 
 ## Source recipes
 
 ### 1. Sole Meunière — BBC Good Food
-**Attribution**: https://www.bbcgoodfood.com/recipes/sole-meuniere
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 6–8 min · **Rest**: none (serve immediately)
+**Inspired by**: https://www.bbcgoodfood.com/recipes/sole-meuniere (fetched 2026-12-18; recipe from Good Food magazine, September 2005; page published 30 January 2008)
+**Tradition**: British home cooking — **Culinary Group B** (British).
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 7 min · **Rest**: none (serve immediately)
 
 **Ingredients**
 - 4 fillets sole or plaice, skin-on (about 140 g / 5 oz each)
@@ -43,14 +45,15 @@ Sjötunga (*Solea solea*, Dover sole) har kritvitt, ytterst delikat kött med mi
 8. Return pan to heat; add butter. Heat until it melts and begins to turn a light brown.
 9. Mix in the lemon juice and capers, if using. Swirl in pan for a few seconds.
 10. Return fish to pan; spoon juices over. Serve immediately.
-11. **Pull at 60°C / 140°F.** The thin sole fillets cook very rapidly at medium-high heat; 2 minutes per side is sufficient for 140 g fillets. The probe confirms the centre is done without opening the crust.
-12. Final serving temperature: **62°C / 144°F** (well_done).
+11. **Pull temperature: not stated by source.** The page's test is colour: golden on the second side, after 2 minutes skin-side down and 1–2 minutes on the other side.
+12. Final serving temperature: **not stated by source**.
 
 ---
 
 ### 2. Seezunge Müllerin Art (Sole Müllerin Art) — Chefkoch.de
-**Attribution**: https://www.chefkoch.de/rezepte/724811175204415/Seezunge-Muellerin-Art.html
-**Serves**: 2 · **Prep**: 10 min · **Cook**: 15 min · **Rest**: none
+**Inspired by**: https://www.chefkoch.de/rezepte/724811175204415/Seezunge-Muellerin-Art.html (fetched 2026-12-18; recipe by juti, created 30 March 2007)
+**Tradition**: German home cooking — **Culinary Group B** (German).
+**Serves**: 2 · **Prep**: not stated · **Cook**: 25 min · **Rest**: none
 
 **Ingredients**
 - 2 whole Dover sole (Seezungen), gutted and skinned
@@ -69,13 +72,14 @@ Sjötunga (*Solea solea*, Dover sole) har kritvitt, ytterst delikat kött med mi
 6. Meanwhile, heat the remaining butter in a small saucepan until it begins to turn hazelnut brown and smells nutty.
 7. Add the chopped parsley; let it foam once, then immediately place the pan in cold water to stop browning.
 8. Plate the sole on warmed plates; spoon the parsley brown butter (*Petersilienbutter*) over the fish.
-9. **Pull at 60°C / 140°F.** Three to four minutes per side in butter gives a whole sole at this weight a gentle, even cook. The probe confirms centre doneness without guessing.
-10. Final serving temperature: **62°C / 144°F** (well_done).
+9. **Pull temperature: not stated by source.** The page's cue is golden colour after 3–4 minutes on each side in butter.
+10. Final serving temperature: **not stated by source**.
 
 ---
 
 ### 3. Sogliola alla Mugnaia (Sole Meunière Italian-Style) — GialloZafferano
-**Attribution**: https://ricette.giallozafferano.it/Sogliola-alla-mugnaia.html
+**Inspired by**: https://ricette.giallozafferano.it/Sogliola-alla-mugnaia.html (fetched 2026-12-18; recipe by Sebastian Fitarau, published 8 October 2007)
+**Tradition**: Italian home cooking — **Culinary Group B** (Italian).
 **Serves**: 4 · **Prep**: 30 min · **Cook**: 10 min · **Rest**: none
 
 **Ingredients**
@@ -97,13 +101,14 @@ Sjötunga (*Solea solea*, Dover sole) har kritvitt, ytterst delikat kött med mi
 8. Add lemon zest and juice to the pan; season with salt and pepper.
 9. Grind pepper over; emulsify off the heat to create a sauce (*a fuoco spento*).
 10. Finely chop parsley; sprinkle over the sole. Pour the lemon-butter sauce over the fish.
-11. **Pull at 60°C / 140°F.** Four to five minutes per side in foaming butter reaches the thin sole flesh throughout; the probe confirms the centre before saucing.
-12. Final serving temperature: **62°C / 144°F** (well_done).
+11. **Pull temperature: not stated by source.** The test is golden colour, 4–5 minutes per side in foaming butter basted over the fish.
+12. Final serving temperature: **not stated by source**.
 
 ---
 
 ### 4. Seezunge à la Meunière — ichkoche.at
-**Attribution**: https://www.ichkoche.at/seezunge-a-la-meuniere-rezept-3007
+**Inspired by**: https://www.ichkoche.at/seezunge-a-la-meuniere-rezept-3007 (fetched 2026-12-18; published 18 May 2007; recipe from *Die Mittelmeer Küche*, Haslauer / Wagner, Styriabooks)
+**Tradition**: Austrian home cooking — **Culinary Group B** (Austrian/German).
 **Serves**: 4 · **Prep**: 15 min · **Cook**: ~7 min · **Rest**: none
 
 **Ingredients**
@@ -129,28 +134,156 @@ Sjötunga (*Solea solea*, Dover sole) har kritvitt, ytterst delikat kött med mi
 9. Spoon foaming butter over the fish repeatedly.
 10. After approximately 5 minutes from turning, stir in lemon juice and torn parsley.
 11. Season with sea salt and pepper. Serve directly from the pan.
-12. **Pull at 60°C / 140°F.** The total cook time of approximately 7 minutes with basting butter gives even, gentle heat. The probe confirms doneness in the thickest part.
-13. Final serving temperature: **62°C / 144°F** (well_done).
+12. **Pull temperature: not stated by source.** The stated cue is a total cook time of about 7 minutes with foaming butter basted over the fish.
+13. Final serving temperature: **not stated by source**.
 
 ---
 
-## Temperature consensus
+### 5. 「ナベノイズム」のムニエル (Nabeno-Ism Sole Meunière) — dancyu
+**Inspired by**: https://dancyu.jp/recipe/2020_00003057.html (fetched 2026-12-18; published 2 April 2020; chef Yuichiro Watanabe, Restaurant Nabeno-Ism; text by Ayako Endo)
+**Tradition**: Japanese chef cooking — **Culinary Group A** (Japanese).
+**Serves**: 1 · **Prep**: not stated · **Cook**: not timed · **Rest**: none
 
-| Source | Country | Method notes | Pull temp |
-|--------|---------|--------------|-----------|
-| BBC Good Food | Great Britain | Skin-on fillets, medium-high oil + butter, 2 min per side | 60°C / 140°F |
-| Chefkoch.de | Germany | Whole sole, half butter, 3–4 min per side | 60°C / 140°F |
-| GialloZafferano | Italy | Whole sole, foaming butter, 4–5 min per side, lemon zest | 60°C / 140°F |
-| ichkoche.at | Austria | Whole sole, olive oil then butter, ~7 min total, basted | 60°C / 140°F |
+**Temperature guidance** (as the source states it):
+- 「この状態の温度は約140℃」 — the foaming butter should be kept at about 140 °C while the sole cooks; add cultured butter by the tablespoon when the foam thins and the temperature rises
+- No internal temperature; doneness is checked by pushing a metal skewer into the thickest part of the flesh — it slides in easily when done
 
-All four sources converge on 60°C pull. Cooking time variation (4–10 min total) reflects whether the fish is cooked as fillets (faster) or whole (longer). The probe eliminates the guesswork of cooking a thin, expensive fish by time alone.
+**Ingredients**
+- 1 whole sole (舌平目), head and guts removed, both skins removed, fins trimmed
+- Salt, to season
+- White pepper, to season (lightly)
+- Cake flour and bread flour, equal amounts, for dredging
+- 1 tbsp clarified butter
+- 1 tbsp white sesame oil
+- Cultured butter, as needed (about 1½ tbsp to start, more by the tablespoon while cooking, 1 tbsp for the sauce)
+- ½ lemon
 
-## What makes this method special
+**Method**
+1. Pat the sole dry; season both sides with salt (a little more on the thickest flesh) and a little white pepper.
+2. Mix equal amounts of cake flour and bread flour; coat the sole all over, tap off excess, then brush off so a thin, even veil remains.
+3. Have the clarified butter ready; heat the clarified butter and white sesame oil in an oval frying pan over low-medium heat until melted.
+4. Add 1½ tbsp cultured butter; when it foams finely, lay the sole presentation-side down, thick head end first. The fat should come about one quarter of the way up the fish.
+5. Insert the probe from the thickest edge into the upper fillet, parallel to the central bone.
+6. Hold the butter at a fine mousse-like foam, about 140 °C, basting mostly the thick head end; when the foam grows and fades, add 1 tbsp cultured butter to bring the temperature down.
+7. Gently slide a spatula under the fish to let foam reach the underside; when the underside is well coloured, turn once and continue basting.
+8. **Pull temperature: not stated by source.** The cue is the butter turning slightly brown and a metal skewer sliding easily into the thickest flesh; the source judges by colour and by the skewer.
+9. Remove the sole to a rack. Add 1 tbsp cultured butter to the pan, season with salt and white pepper, brown lightly, take off the heat and stir in squeezed lemon juice; spoon the sauce over the sole and serve.
+10. Final serving temperature: **not stated by source**.
 
-*Sole meunière* is widely regarded as the founding recipe of classical French cuisine in the common imagination — Julia Child famously described her first sole meunière in Rouen as a revelation. The combination of flour-dusted sole, foaming butter, and lemon is perfectly calibrated to the fish: the flour creates a golden crust that concentrates the delicate surface flavour while the interior stays moist. Brown butter (*beurre noisette*) adds a nutty depth that complements sole's subtle sweetness without overwhelming it. The whole technique is completed in one pan in under 10 minutes. Pan-frying is the dominant and most celebrated method for sole across all four European cooking traditions examined here; each country's version is distinctive in its specific ratios and finishing, but the core technique is identical. The MEATER probe is especially useful with sole because the very thin flesh and flat shape make it difficult to judge doneness by pressing alone.
+---
+
+### 6. Dil Balığı (Pan-Fried Sole) — Lezzet
+**Inspired by**: https://www.lezzet.com.tr/yemek-tarifleri/et-yemekleri/balik-yemekleri/dil-baligi (fetched 2026-12-18; by Selin Hıdır; updated 26 November 2026)
+**Tradition**: Turkish home cooking — **Culinary Group C** (Turkish).
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 15 min · **Rest**: none
+
+**Ingredients**
+- 4 sole fillets (dil balığı filetosu)
+- 2 tbsp flour (un)
+- 3 tbsp olive oil or butter (zeytinyağı veya tereyağı)
+- 1 lemon, juice
+- Salt
+- Black pepper
+- Parsley, finely chopped
+
+**Method**
+1. Wash the sole fillets and dry them well with kitchen paper.
+2. Season both sides with salt and black pepper.
+3. Put the flour on a wide plate, coat the fillets and shake off the excess.
+4. Heat the olive oil or butter in a wide pan.
+5. Insert the probe from the thickest part of a fillet, parallel to the central bone.
+6. Cook over medium heat for about 3–4 minutes on each side until golden; the source warns that high heat burns the outside before the inside is done.
+7. Lift the fish to a plate, drizzle with lemon juice and scatter with chopped parsley; serve hot.
+8. **Pull temperature: not stated by source.** The stated cue is golden on both sides after about 3–4 minutes per side over medium heat.
+9. Final serving temperature: **not stated by source**.
+
+---
+
+### 7. Helstekt Sjötunga (Pan-Fried Whole Sole) — Långbro värdshus
+**Inspired by**: https://langbrovardshus.se/koket/recept/helstekt-sjotunga (fetched 2026-12-18; published 11 January 2020; recipe from Långbro värdshus, Stockholm)
+**Tradition**: Swedish restaurant cooking — **Culinary Group D** (Swedish).
+**Serves**: 4 · **Prep**: not stated · **Cook**: about 14 min · **Rest**: a few minutes on paper
+
+**Ingredients**
+- 4 whole sole (sjötunga), cleaned and skinned without heads
+- Plain flour and breadcrumbs for coating (amounts not stated by source)
+- 100 g butter
+- Oil for the pan
+- Salt and white pepper
+
+**Method**
+1. Rinse the sole, cut off any remaining head and remove blood; pat dry.
+2. Turn the fish in plain flour and breadcrumbs.
+3. Brown the butter in the pan and lay the fish in carefully so the butter does not splash.
+4. Fry golden on medium heat for about 6–7 minutes before turning, basting constantly with butter and seasoning with salt and pepper.
+5. Insert the probe from the thickest edge into the upper fillet, parallel to the central bone.
+6. Turn and fry gently for about 6–7 minutes on the second side; the fish is done when the fillets begin to release from each other.
+7. Lift out and rest on buttered paper. Lift the fillets from the bones with knives or spatulas, remove the bone ring, put the fish back together on a tray and warm in a 200 °C oven for a few minutes before serving.
+8. **Pull temperature: not stated by source.** The stated cue is the fillets beginning to release from each other, after about 6–7 minutes per side.
+9. Final serving temperature: **not stated by source**.
+
+---
+
+## Temperature discussion — no consensus claimed
+
+All seven records are non-numeric: none of the source pages states an internal temperature for the fish. The table records what each page actually says; the cut's 63 °C (USDA 145 °F) remains the project's safety figure and is not claimed as a recipe consensus.
+
+| Source | Country | Stated internal temperature | Doneness cue |
+|---|---|---|---|
+| BBC Good Food | Great Britain | none | golden on the second side, 2 min skin-side down + 1–2 min |
+| Chefkoch | Germany | none | golden, 3–4 min per side in butter |
+| GialloZafferano | Italy | none | golden, 4–5 min per side basted with foaming butter |
+| ichkoche.at | Austria | none | about 7 min total, butter foamed not browned |
+| dancyu (Nabeno-Ism) | Japan | none — pan butter about 140 °C | skewer slides easily into the thickest flesh; butter foam turns slightly brown |
+| Lezzet | Turkey | none | golden both sides, 3–4 min per side over medium heat |
+| Långbro värdshus | Sweden | none | fillets begin to release from each other, 6–7 min per side |
+
+**Group spread**: all four groups appear — four Group B records (British, German, Italian, Austrian), one Group A (Japanese), one Group C (Turkish) and one Group D (Swedish). No numeric source is present in this leaf, so the analysis numeric gate is not met and no temperature range is claimed.
 
 ## Summary
 
-Pan-frying in butter (*meunière* style) is the definitive cooking method for sole across British, German, Italian, and Austrian traditions. All four sources use the same principle — flour, foaming butter, lemon — and all target a 60°C pull where the flesh is just cooked through and beginning to pull away from the bone. The method is fast, elegant, and unforgiving of overcooking; the MEATER probe is the ideal guard against the dry, tough result that ruins this premium fish.
+Seven records show pan-frying sole as a quick, fat-basted cook judged by colour rather than by a thermometer: British, German, Italian and Austrian *meunière* recipes, a Japanese chef's clarified-butter and sesame-oil version, a Turkish olive-oil/butter version and a Swedish breadcrumbed restaurant recipe. None of the seven states an internal temperature; the earlier leaf's 60 °C pull and 62 °C serving claims were not in any of the four earlier sources and have been removed. Pan-frying suits sole because the thin flesh sets in minutes and the flour-and-butter crust protects it from drying; the cook's risk is carrying the fish past golden into dry.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31. 4 source recipes (GB/DE/IT/AT — all Group B Western European); bilingual cut profile; temperature consensus 60°C / 140°F; probe insert step present in each recipe; all mandatory sections present. All 4 recipes use sole or Dover sole explicitly. Group B broadly represented with 4 different European countries; sole meunière is inherently a Western European tradition with no strong Group A/C/D parallel.
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 7 (British, German, Italian, Austrian, Japanese, Turkish, Swedish) |
+| Culinary groups | A, B, C, D — all four present |
+| Numeric sources | 0 |
+| Non-numeric comparators | 7 |
+| Gate | Count gate met; all four groups present; numeric gate open |
+| Search log | 2026-12-18 pass below |
+
+## Limits
+
+- No record states an internal temperature; the 60 °C / 62 °C claims from the earlier version were not sourced and were removed this pass.
+- The dancyu page gives a pan-butter temperature of about 140 °C, which is a pan figure, not a core temperature.
+- The Långbro värdshus page does not give weights for the flour and breadcrumbs used for coating.
+- Earlier records were accepted as written except for the unsourced temperature steps, which were corrected after fetching the four pages.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| English | fetched BBC Good Food sole meunière page | Page states no internal temperature; only colour/time cues; corrected the record |
+| German | fetched Chefkoch Seezunge Müllerin Art | Page states no internal temperature; corrected the record |
+| Italian | fetched GialloZafferano Sogliola alla mugnaia | Page states no internal temperature; corrected the record |
+| German (AT) | fetched ichkoche.at Seezunge à la meunière | Page states no internal temperature; corrected the record |
+| Japanese | `舌平目 ムニエル レシピ`, `舌平目 グリル レシピ`, `舌平目 煮付け レシピ` | dancyu (Nabeno-Ism) accepted (Group A, pan about 140 °C, no internal temperature); All About, Oceans Nadia and Cookpad found and logged as duplicates of the same tradition |
+| Turkish | `dil balığı tarifi tavada`, `dil balığı ızgara tarifi` | Lezzet accepted (Group C, no internal temperature); yemek.com how-to article and other Turkish pages logged |
+| Swedish | `sjötunga recept`, `sjötunga recept ugn stekt sjötunga` | Långbro värdshus accepted (Group D, no internal temperature); ICA, Tasteline and Elsas Kantin logged as more Group D leads |
+| Danish, Norwegian, Finnish | `søtunge opskrift`, `meriantura resepti` | No qualifying pan-fry record with a temperature; Danish and Finnish pages logged |
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `fish` |
+| Cut type folder | `flatfish/` |
+| Cut slug | `sole` |
+| Method slug | `pan_fry` |
+| File | `sole-pan_fry.md` |
+| Full path | `www/recipes/fish/flatfish/sole-pan_fry.md` |
+
+> ⚠️ **PARTIAL RESEARCH — 7 records, all four groups, 0 numeric.** Count gate and group coverage met; no source states an internal temperature. Verified 2026-12-18.
