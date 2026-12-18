@@ -6,12 +6,13 @@ name: New York Strip × Air Fryer
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, D]
 -->
 # Ny Strip × Air Fryer — Recipe Temperature Research
 
 ## Cut profile
 
-New York strip steak cooked in an air fryer is exposed to intense circulated hot air in a compact basket — the result approximates oven roasting but faster, with the hot air producing a slightly crisped exterior. For a steak, the air fryer is not a substitute for a screaming-hot cast-iron sear; it produces a dryer crust than a pan sear but is convenient for a one-appliance preparation. The strip's firm, moderate-marbling muscle responds well to air fryer temperatures — typically 200–220 °C for 8–12 minutes. Many recipes recommend a brief stovetop or broiler finish after the air fryer step to develop a true Maillard crust. Carryover from the air fryer basket is 3–5 °C. The technique is most common in home-cooking publications from the 2020s.
+New York strip steak cooked in an air fryer is exposed to intense circulated hot air in a compact basket — the result approximates oven roasting but faster, with the hot air producing a slightly crisped exterior. For a steak, the air fryer is not a substitute for a screaming-hot cast-iron sear; it produces a dryer crust than a pan sear but is convenient for a one-appliance preparation. The strip's firm, moderate-marbling muscle responds well to air fryer temperatures — typically 200–220 °C for 8–12 minutes. Many recipes recommend a brief stovetop or broiler finish after the air fryer step to develop a true Maillard crust. Carryover from the air fryer basket is 3–5 °C. The technique is most common in home-cooking publications from the 2020s. Recipes cooked in a conventional oven belong in `ny_strip-oven_roast.md`; this leaf covers basket air-frying only.
 
 ## Styckesprofil
 
@@ -123,19 +124,42 @@ Airfryern ger en New York strip (ryggbiff) jämn, cirkulerande hetta i en liten 
 
 ---
 
+### 6. Biff i airfryer (Airfryer Receptbok, Sweden)
+**Source**: Airfryer Receptbok (Redaktionen), *Biff i airfryer – ryggbiff och entrecote på 10 minuter*, https://airfryer-receptbok.se/biff-i-airfryer (published 2025-03-14, updated 2026-12-13)
+**Serves**: 2 · **Prep**: 5 min (+20–30 min tempering) · **Cook**: 10 min · **Rest**: 5 min
+
+**Ingredients**
+- 2 ryggbiffar eller entrecoter (cirka 200 g styck, 2,5 cm tjocka)
+- 1 msk rapsolja
+- 1 tsk flingsalt
+- 1 tsk grovmalen svartpeppar
+
+**Method**
+1. Temper steaks 20–30 min before cooking; pat the surface dry with kitchen paper because moisture stops browning.
+2. Preheat the air fryer at 200 °C for 5 minutes so the basket is very hot.
+3. Brush the meat with a thin film of oil and press flaky salt and coarse-ground pepper on both sides.
+4. Place the steaks a few centimetres apart. Cook 10 minutes and turn after 5; for 1.5–2 cm thick steaks 6–7 minutes is enough.
+5. Insert a steak thermometer from the side into the centre. Pull at **54–55 °C** to reach about **57 °C** while resting; for rare pull at 50 °C and for medium at 60 °C.
+6. Rest 5 minutes on a plate loosely covered with foil; slice across the fibres.
+
+**Pull / target**: **54–55 °C (129–131 °F)** for medium-rare; rare 50 °C, medium 60 °C. Final serving temperature: **about 57 °C / 135 °F** after the 5-minute rest.
+
+**What the source adds**: the first Swedish Group D air-fryer record for ryggbiff, with a thermometer pull-to-rest rule inside the same 52–57 °C band as the other five records, plus explicit rare and medium pull points.
+
+---
+
 ## Temperature consensus
 
-| Record | Tradition | Doneness named | Pull | Served at |
-|---|---|---|---|---|
-| 1. America's Test Kitchen | American | medium-rare | 52–54 °C | 55–57 °C |
-| 2. Jamie Oliver | British | medium-rare | 52–54 °C | 55–57 °C |
-| 3. Donna Hay | Australian | medium-rare | 52–54 °C | 55–57 °C |
-| 4. Nigella Lawson | British | medium-rare | 52–54 °C | 55–57 °C |
-| 5. Neil Perry | Australian | medium-rare | 52–54 °C | 55–57 °C |
+| Record | Tradition | Group | Doneness named | Pull | Served at |
+|---|---|---|---|---|---|
+| 1. America's Test Kitchen | American | B | medium-rare | 52–54 °C | 55–57 °C |
+| 2. Jamie Oliver | British | B | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Donna Hay | Australian | B | medium-rare | 52–54 °C | 55–57 °C |
+| 4. Nigella Lawson | British | B | medium-rare | 52–54 °C | 55–57 °C |
+| 5. Neil Perry | Australian | B | medium-rare | 52–54 °C | 55–57 °C |
+| 6. Airfryer Receptbok | Swedish | D | medium-rare (also rare, medium) | 54–55 °C (rare 50, medium 60) | about 57 °C |
 
-This is the most uniform leaf in the cut: all five records pull at **52–54 °C** and serve at **55–57 °C**. The air fryer
-moves heat by forced convection, so the surface dries and browns while the core climbs at a steady rate, and every record
-rests 5 minutes. No page names another doneness.
+Six records pull at **52–55 °C** and serve at **55–57 °C**. The five British, American and Australian records pull at 52–54 °C and serve at 55–57 °C; the Swedish record pulls at 54–55 °C and lands at about 57 °C after a 5-minute rest, with rare (pull 50 °C) and medium (pull 60 °C) printed beside it. The air fryer moves heat by forced convection, so the surface dries and browns while the core climbs at a steady rate, and every record rests 5 minutes. No record averages the figures.
 
 ## What makes this method special
 
@@ -146,5 +170,20 @@ does not render into a dry basket.
 
 ## Summary
 
-Air frying is a single band, 52–54 °C pulled and 55–57 °C served, on five records from three countries. Group B only;
-Groups A, C and D are missing.
+Air frying is a single medium-rare band, 52–55 °C pulled and 55–57 °C served, on six records from four countries (American, British, Australian, Swedish). The 2026-12-17 pass added Airfryer Receptbok (Swedish Group D, record 6), which also prints rare and medium pull points. Groups B and D are present; Groups A and C are open. Earlier records were accepted as written and not re-fetched.
+
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Swedish and Chinese for air-fryer ryggbiff / New York strip. Accepted Airfryer Receptbok (Swedish, Group D; record 6). Rejected/not used: Honest Food Talks, "气炸锅牛排" (Chinese-language page but labels its cuisine American, uses New York strip among ribeye and tri-tip, 205 °C 12 min, no internal temperature; American-style method with no Chinese cut name, so it is not Group A evidence); Electrolux air-fryer beef guide (generic entrecôte/ryggbiff, no cut-specific internal target beyond a doneness list) and Adam Thulin's Philips air-fryer PDF (sparse steps, no rendered quantities).
+- **Limits:** Groups A and C open; all six records are numeric; record 6 is a site publication credited to "Redaktionen" with no named human author and gives a wider rare-to-medium scale than the other five; earlier records are book citations without URLs.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `ny_strip` |
+| Method slug | `air_fryer` |
+
+> ⚠️ **PARTIAL RESEARCH — Groups A and C are open; numeric counts are recorded in the cut file.**

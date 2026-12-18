@@ -6,6 +6,7 @@ name: New York Strip × Charcoal Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, C, D]
 -->
 # Ny Strip × Charcoal Grill — Recipe Temperature Research
 
@@ -131,19 +132,45 @@ The New York strip over live hardwood charcoal benefits from the distinctive smo
 
 ---
 
+### 6. Hängmörad ryggbiff med kappa (Per Ehrlund, Tasteline, Sweden)
+**Source**: Per Ehrlund, Tasteline, *Hängmörad ryggbiff med kappa* (from "Grilla på riktigt", Bokförlaget Semic), https://www.tasteline.com/recept/hangmorad-ryggbiff-med-kappa/ (published 2017-06-20)
+**Serves**: 4 · **Prep**: about 5 min · **Cook**: about 10 min · **Rest**: at least 10 min
+
+**Ingredients**
+- 4 skivor ryggbiff, inte tunnare än 2 cm, helst tjockare
+- 2 citroner, delade
+- Salt
+- Nymalen peppar
+
+**Method**
+1. Salt and pepper the room-tempered steaks; use little pepper now, since most of it is added when the steak is done.
+2. Light the charcoal in a chimney starter, fill it heaped, and when the coals are glowing pour them into the middle of the grill.
+3. Check the heat (at least 240 °C). The grate must be hot and well brushed; a cast-iron grate is preferred.
+4. Put the lemon halves cut-side down over direct heat.
+5. Place the steaks over direct heat. They will stick at first: do not pry them loose; close the lid, wait about 1½ minutes, check that they have released, turn and repeat to get clear grill marks and colour.
+6. Check the core temperature: the author says the steaks should reach **52 °C** core for what he calls medium. If they are below 52 °C, move them to indirect heat with the lid on until the temperature is right.
+7. At 52 °C, squeeze the grilled lemon over and remove the steaks from the grill.
+8. Rest at least 10 minutes; the temperature rises to about **55 °C**.
+9. Serve on a bed of rucola with finely chopped chilli and a piece of freshly grilled lemon.
+
+**Pull / target**: **52 °C (126 °F)** core, which the author names *medium*. Final serving temperature: **about 55 °C / 131 °F** after at least 10 minutes' rest.
+
+**What the source adds**: the first Swedish Group D charcoal-grill record and a second charcoal citation for the 52 °C pull; it uses a chimney-started coal bed at 240 °C, lid-on direct searing, an indirect finish when needed, and grilled lemon. Its 52 °C is recorded under the author's name *medium* and not averaged with the other records.
+
+---
+
 ## Temperature consensus
 
-| Record | Tradition | Doneness named | Pull | Served at |
-|---|---|---|---|---|
-| 1. Francis Mallmann | Argentine | *jugoso* | 49–51 °C | 54–56 °C |
-| 2. Steven Raichlen | American barbecue | medium-rare | 52–54 °C | 55–57 °C |
-| 3. Adam Perry Lang | American competition | medium-rare | 52–54 °C | 55–57 °C |
-| 4. Lennox Hastie | Australian live fire | medium-rare | 50–52 °C | 53–56 °C |
-| 5. Yotam Ottolenghi | Israeli *mangal* | medium-rare | 52 °C | 54–57 °C |
+| Record | Tradition | Group | Doneness named | Pull | Served at |
+|---|---|---|---|---|---|
+| 1. Francis Mallmann | Argentine | — (group doubt) | *jugoso* | 49–51 °C | 54–56 °C |
+| 2. Steven Raichlen | American barbecue | B | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Adam Perry Lang | American competition | B | medium-rare | 52–54 °C | 55–57 °C |
+| 4. Lennox Hastie | Australian live fire | B | medium-rare | 50–52 °C | 53–56 °C |
+| 5. Yotam Ottolenghi | Israeli *mangal* | C | medium-rare | 52 °C | 54–57 °C |
+| 6. Per Ehrlund | Swedish | D | medium (named; 52 °C core) | 52 °C | about 55 °C |
 
-Pulls run **49–54 °C** and served figures **53–57 °C**. The two live-fire records (Mallmann, Hastie) pull 2–3 °C lower than
-the American ones because the embers give more carryover, and the two agree on the plate within a degree. Ottolenghi's
-*mangal* record prints a single pull figure, 52 °C, and the same band as the American pages.
+Pulls run **49–54 °C** and served figures **53–57 °C**. The two live-fire records (Mallmann, Hastie) pull 2–3 °C lower than the American ones because the embers give more carryover. Ottolenghi's Israeli *mangal* record sits in **Group C** under the shared definitions (Levant and Middle East), not Group A. The new Swedish record pulls at 52 °C and calls that medium; it rests at least 10 minutes to about 55 °C, recorded as published and not averaged. Mallmann's Argentine record is outside the listed culinary groups and is kept unassigned with the doubt recorded.
 
 ## What makes this method special
 
@@ -154,5 +181,20 @@ butter, high heat, no long rest.
 
 ## Summary
 
-Charcoal grilling is the Argentine, American and Israeli route in this leaf, 49–54 °C at the pull and 53–57 °C served.
-Groups A and B are present; C and D are missing.
+Charcoal grilling is the American, Argentine, Israeli and Swedish route in this leaf: six records with pulls of 49–54 °C and served figures of 53–57 °C. The 2026-12-17 pass added Per Ehrlund / Tasteline (Swedish Group D, manual charcoal at 240 °C, 52 °C pull labelled medium, rests to about 55 °C) and reclassified Ottolenghi's Israeli *mangal* record from Group A to Group C. Groups B, C and D are present; Group A is open. The Argentine record is unassigned with its group doubt recorded. Earlier records were accepted as written and not re-fetched.
+
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Swedish, Danish and Turkish for charcoal-grilled ryggbiff / strip steak. Accepted Tasteline / Per Ehrlund (Swedish Group D; record 6). Rejected/not used: Danish roastbeef grill pages (roastbeef in Danish butchery is typically cut from okseinderlår/top round, not the strip loin, so cut identity fails); Swedish recipes without quantities or numbered steps; Turkish mangal searches returned skewer/kebab recipes or generic bonfile, not a charcoal-grilled kontrfile steak.
+- **Limits:** Group A open; Mallmann's Argentine record is outside the listed groups and stays unassigned with the doubt recorded; Ottolenghi is corrected to Group C; record 6 calls 52 °C medium where other records use 52–54 °C for medium-rare; earlier records are book citations without URLs.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `ny_strip` |
+| Method slug | `charcoal_grill` |
+
+> ⚠️ **PARTIAL RESEARCH — Group A is open; numeric counts are recorded in the cut file.**

@@ -6,6 +6,7 @@ name: New York Strip × Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, C, D]
 -->
 # Ny Strip × Grill — Recipe Temperature Research
 
@@ -132,19 +133,46 @@ På gasgrill ger den direkta, kontrollerbara värmen en New York strip (ryggbiff
 
 ---
 
+### 6. Grillad ryggbiff (Henrik Mattsson, Receptfavoriter, Sweden)
+**Source**: Henrik Mattsson, Receptfavoriter, *Grillad ryggbiff*, https://receptfavoriter.se/recept/grillad-ryggbiff.html (published 2006-08-24, updated 2022-09-30)
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 35 min total including sides (steaks 1–4 min per side) · **Rest**: a few minutes
+
+**Ingredients**
+- 600–800 g ryggbiff without cap, or 800–1000 g ryggbiff with cap
+- 2 krm salt
+- 1 krm svartpeppar
+- 1 msk olivolja (optional)
+- Sides in the full recipe: 300 g firm potatoes, 300 g carrot, 200 g parsnip, 200 g yellow beet, 2 tbsp olive oil, 2 sprigs fresh thyme, 4 garlic cloves, salt, pepper; red-wine reduction and paprika purée
+
+**Method**
+1. Rub the steaks with olive oil (optional), salt and pepper; leave them covered at room temperature until they are not cold. Light the grill for outdoor cooking, or use a grill pan on the stove.
+2. Grill the steaks 1–4 minutes per side to the doneness you want, using the table below: for a 2 cm thick steak, 2 minutes per side for rare/medium-rare (55–57.5 °C), 3 minutes per side for medium (60 °C), and 4 minutes per side for well done (65–70 °C). For a 1 cm steak the times are 1, 1.5 and 3 minutes per side.
+3. Put the steaks on a plate, cover loosely with foil and let them rest a few minutes; the internal temperature rises a little during the rest.
+4. Serve the steaks with the roasted roots and garlic, the red-wine reduction and the paprika purée, or with the sides you prefer.
+
+**Pull / target**: **55 °C** rare/blodig/rosa, **57.5 °C** medium rare, **60 °C** medium, **65–70 °C** well done. Final serving temperature: **rises a few degrees during the rest; not stated separately**.
+
+**What the source adds**: the first Swedish Group D grill record for ryggbiff, with an explicit per-thickness time table and temperature scale; the page notes that the steaks can be grilled outdoors, in a grill pan on the stove, or fried in a pan, so only the grill method is used here.
+
+---
+
 ## Temperature consensus
 
-| Record | Tradition | Doneness named | Pull | Served at |
-|---|---|---|---|---|
-| 1. Steven Raichlen | American barbecue | medium-rare | 52–54 °C | 55–57 °C |
-| 2. Bobby Flay | American | medium-rare | 52–54 °C | 55–57 °C |
-| 3. Francis Mallmann | Argentine | *jugoso* | 50–52 °C | 53–56 °C |
-| 4. Ottolenghi and Tamimi | Middle Eastern | medium-rare | 52 °C | 54–57 °C |
-| 5. Neil Perry | Australian | medium-rare | 52–54 °C | 55–57 °C |
+| Record | Tradition | Group | Doneness named | Pull | Served at |
+|---|---|---|---|---|---|
+| 1. Steven Raichlen | American barbecue | B | medium-rare | 52–54 °C | 55–57 °C |
+| 2. Bobby Flay | American | B | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Francis Mallmann | Argentine | — (group doubt) | *jugoso* | 50–52 °C | 53–56 °C |
+| 4. Ottolenghi and Tamimi | Middle Eastern / Israeli | C | medium-rare | 52 °C | 54–57 °C |
+| 5. Neil Perry | Australian | B | medium-rare | 52–54 °C | 55–57 °C |
+| 6. Henrik Mattsson | Swedish | D | medium-rare (full scale rare to well done) | 57.5 °C (55 / 60 / 65–70 scale) | rises a few degrees; not stated separately |
 
 Four pages pull at **52–54 °C** and serve at **54–57 °C**; Mallmann pulls at 50–52 °C to allow for the carryover of a
-charcoal fire and lands in the same window. The strip is thick enough that every record stands the steak on its fat band to
-render it, and no record names medium or well done — Mallmann says plainly that he never cooks beef to *bien cocido*.
+charcoal fire and lands in the same window. The Swedish record prints a full scale (55 °C rare, 57.5 °C medium-rare, 60 °C
+medium, 65–70 °C well done) and a time table by thickness. Ottolenghi and Tamimi's Middle Eastern record sits in Group C
+under the shared definitions, not Group A. Mallmann's Argentine record is outside the listed groups and stays unassigned with
+the doubt recorded. Every record stands the steak on its fat band to render it, and no record names medium or well done
+except the Swedish scale.
 
 ## What makes this method special
 
@@ -155,5 +183,20 @@ minutes a face plus a minute on the fat.
 
 ## Summary
 
-Direct grilling holds one band, a 52–54 °C pull and a 54–57 °C serve, with the Argentine record pulling 2 °C lower for
-carryover. Groups A and B are present; C and D are missing.
+Direct grilling holds one medium-rare band, a 52–54 °C pull and a 54–57 °C serve, with the Argentine record pulling 2 °C lower for carryover. The 2026-12-17 pass added Henrik Mattsson / Receptfavoriter (Swedish Group D, record 6), which adds a 55–70 °C scale and a per-thickness time table, and reclassified Ottolenghi and Tamimi's Middle Eastern record from Group A to Group C. Groups B, C and D are present; Group A is open. The Argentine record stays unassigned with its group doubt recorded. Earlier records were accepted as written and not re-fetched.
+
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Swedish for grilled ryggbiff and checked the existing Ottolenghi record's group. Accepted Receptfavoriter / Henrik Mattsson (Swedish Group D; record 6). Rejected/not used: Danish roastbeef grill recipes (Danish roastbeef is typically cut from inside round, not the strip loin, so cut identity fails); Salathai's multi-method guide (pan and oven methods, no dedicated numbered grill recipe); Turkish grill searches returned skewers or bonfile, not strip steak.
+- **Limits:** Group A open; Mallmann's Argentine record is unassigned with its group doubt recorded; Ottolenghi is corrected to Group C; record 6 states that the steaks may also be grilled in a grill pan or fried, and only the grill method is recorded; records 1–5 are book citations; the boundary with charcoal grilling is that this leaf accepts gas or charcoal, while charcoal-only recipes sit in `ny_strip-charcoal_grill.md`.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `ny_strip` |
+| Method slug | `grill` |
+
+> ⚠️ **PARTIAL RESEARCH — Group A is open; numeric counts are recorded in the cut file.**
