@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 1
+culinary_groups: [B]
 -->
 # Mahi Mahi × Air Fryer — Recipe Temperature Research
 
@@ -104,7 +105,7 @@ som läggs in fryst.
 
 ---
 
-## Temperature discussion
+## Temperature consensus
 
 Three records, one heat and two pull figures.
 
@@ -117,7 +118,43 @@ Three records, one heat and two pull figures.
 **Consensus**: **200 °C for 8–12 minutes, single layer, turned once.** The pull figure is either 137 °F or
 145 °F, and the leaf records both rather than choosing. It is one record short of the gate.
 
-**Group spread**: all three records are Group B.
+**Group spread**: all three records are Group B; Groups A, C and D are absent.
+
+## Summary
+
+Air-frying mahi mahi is documented by three American pages that agree on 400 °F / 200 °C, a single layer and a turn, and disagree on the pull figure — 145 °F, 137 °F or none. The leaf holds 3 of the 4 records needed for the gate and Group B only; the 2026-12-18 pass searched Swedish, UK, Australian, French, Japanese, Chinese, Korean, Turkish and Arabic air-fryer pages and found no qualifying non-American recipe with quantities and numbered steps.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 3 (all Group B, American) |
+| Culinary groups | B only; Groups A, C and D absent |
+| Numeric sources | 2 (145 °F, 137 °F) |
+| Non-numeric comparators | 1 |
+| Gate | Open — 1 record short of 4 |
+| Search log | 2026-12-18 pass below |
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| English (US, UK, Australia, Canada) | `air fryer mahi mahi recipe`, `air fryer mahi mahi UK`, `air fryer mahi mahi Australia` | US repeats of the three records plus other US pages (Im Hungry for That, Air Frying Foodie, Everyday Family Cooking, Thyme and Joy and others); no qualifying UK, Australian or Canadian page with quantities and numbered steps |
+| Swedish / Norwegian / Danish | `airfryer mahi mahi recept`, `mahi mahi airfryer` | no mahi mahi air-fryer recipe found; pages were other fish or general guides |
+| French | `mahi mahi air fryer recette` | no qualifying recipe found |
+| Japanese / Chinese / Korean | `mahi mahi air fryer recipe` plus Japanese and Korean queries | no qualifying recipe with quantities and numbered steps found |
+| Turkish / Arabic | `air fryer mahi mahi tarifi`, `ماهي ماهي` | no qualifying recipe found |
+
+Negative searches: no Group A, C or D air-fryer mahi mahi recipe found.
+
+## Limits
+
+- The collection gate is open: 3 of 4 records.
+- All three records are American Group B; Groups A, C and D are absent.
+- The pull figures disagree (145 °F against 137 °F, and one source gives none); the leaf records both figures and does not average them.
+- Older records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 3 records, Group B only.** Gate open (4 required); Groups A, C and D absent; 2 numeric records (145 °F, 137 °F) and 1 non-numeric. Verified 2026-12-18.
 
 ## Tree position
 

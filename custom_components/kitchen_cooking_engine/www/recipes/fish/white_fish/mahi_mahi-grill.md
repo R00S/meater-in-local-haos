@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 2
 rest_time_max: 3
 carryover_temp_c: 2
+culinary_groups: [B]
 -->
 # Mahi Mahi × Grill — Recipe Temperature Research
 
@@ -150,7 +151,7 @@ rosten två gånger, och två förklarar varför: en mager och mjuk filé fastna
 
 ---
 
-## Temperature discussion
+## Temperature consensus
 
 Five records, one heat band and a 15 °F spread of pull figures.
 
@@ -166,7 +167,42 @@ Five records, one heat band and a 15 °F spread of pull figures.
 that flakes.** The pull figures disagree by fifteen degrees and the leaf leaves them disagreeing: 130 °F is one
 cook's preference, 145 °F is the safety figure, and three pages trust the flake.
 
-**Group spread**: all five records are Group B.
+**Group spread**: all five records are Group B; Groups A, C and D are absent.
+
+## Summary
+
+Grilling mahi mahi is documented by five American pages that agree on a hot, twice-oiled grate at 425–450 °F, four to six minutes a side, one turn and a fish that flakes. They disagree on the pull figure by 15 °F — 145 °F, 130 °F, and three pages that use flake alone — and the leaf keeps that disagreement. The 2026-12-18 pass searched for non-American grilled mahi mahi recipes and found no qualifying source with a named author, quantities and numbered steps in Groups A, C or D.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 5 (all Group B, American) |
+| Culinary groups | B only; Groups A, C and D absent |
+| Numeric sources | 2 (145 °F, 130 °F) |
+| Non-numeric comparators | 3 |
+| Gate | Met at 5 records |
+| Search log | 2026-12-18 pass below |
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| English (US, UK, Australia, Canada) | `grilled mahi mahi recipe Australian`, `grilled mahi mahi UK`, `grilled mahi mahi recipe` | US pages (The Kitchn, Killing Thyme, Two Purple Figs, The Big Man's World, Honest Cooking and others); no qualifying Australian, UK or Canadian source with a named author and quantities |
+| Pacific Islands | `grilled mahi mahi Hawaiian`, `Pacific island grilled mahimahi` | Pacific Island Recipe page (anonymous site, updated 2026-11-09, no named author) and Arteflame brand blog (Hawaiian glaze); not counted for the leaf standard |
+| German / Swedish / Norwegian / Danish | `mahi mahi grillen Rezept`, `mahi mahi grillad recept` | species pages and repeats of US recipes; no qualifying recipe found |
+| Japanese / Turkish / Arabic | `mahi mahi grill Japanese`, `ızgara mahi mahi`, `مشوي ماهي ماهي` | no qualifying recipe with quantities and numbered steps found |
+
+Negative searches: no qualifying Group A, C or D grilled mahi mahi recipe found.
+
+## Limits
+
+- All five records are American Group B; Groups A, C and D are absent.
+- The pull figures disagree by 15 °F (145 °F, 130 °F, and flake only); the leaf keeps them disagreeing and does not average them.
+- No non-American grilled recipe met the record standard; the Pacific Island page and the Arteflame brand blog are logged as leads only.
+- Older records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, Group B only.** Count gate met; Groups A, C and D absent; 2 numeric records (145 °F, 130 °F) and 3 non-numeric. Verified 2026-12-18.
 
 ## Tree position
 

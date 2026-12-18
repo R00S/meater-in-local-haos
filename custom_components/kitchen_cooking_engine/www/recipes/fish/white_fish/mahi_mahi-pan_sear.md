@@ -6,6 +6,7 @@ name: Mahi-Mahi × Pan Sear
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [A, B, C]
 -->
 # Mahi-Mahi × Pan Sear — Recipe Temperature Research
 
@@ -13,16 +14,17 @@ cut_type: White Fish
 
 Pan searing mahi-mahi produces a beautifully golden, Maillard-browned crust on the firm flesh. A hot cast-iron or stainless pan with a small amount of oil (200–210 °C surface) sears the flat face of a 2–3 cm fillet in 3–4 minutes; flip for 2–3 minutes on the second side. The firm flesh holds together and does not curl or flake apart during the sear, unlike more delicate white fish. The natural moisture and moderate fat content prevent drying out at a moderate pull temperature.
 
-MEATER probe inserted from the thin end of the fillet, parallel to the flesh, into the thickest point. Pull at 58–60 °C; carryover 3–4 °C brings it to 61–63 °C. Flesh transitions from moist-and-flaky to dry and stringy above 65 °C — pull early.
+MEATER probe inserted from the thin end of the fillet, parallel to the flesh, into the thickest point. The book records pull at 60–62 °C and give serving figures of 62–66 °C after a 2-minute rest; one fetched British recipe gives 2–3 minutes a side and judges by desired doneness. Flesh turns dry and stringy above 65 °C — pull early.
 
 ## Styckesprofil
 
-Pannsearing av mahi-mahi ger en vackert guldbryn, Maillard-brynnad krusta på det fasta köttet. En het gjutjärns- eller rostfrihetspanna med en liten mängd olja (200–210 °C yttemperatur) sears den plana sidan av en 2–3 cm filé på 3–4 minuter; vänd för 2–3 minuter. Innertemperatur: 60–63 °C. Mahi-mahi är känslig för överkokad — det torra vita köttet torkar snabbt över 65 °C.
+Pannsearing av mahi-mahi ger en vackert guldbryn, Maillard-brynnad krusta på det fasta köttet. En het gjutjärns- eller rostfrihetspanna med en liten mängd olja (200–210 °C yttemperatur) sears den plana sidan av en 2–3 cm filé på 3–4 minuter; vänd för 2–3 minuter. Innertemperatur: 60–62 °C, med 62–66 °C vid servering efter vila. Mahi-mahi är känslig för överkokad — det torra vita köttet torkar snabbt över 65 °C.
 
 ## Source recipes
 
 ### 1. Blackened Mahi-Mahi (inspired by Emeril Lagasse)
 **Inspired by**: Emeril Lagasse, *Louisiana Real and Rustic* (William Morrow, 1996)  
+**Tradition**: Louisiana Creole — **Culinary Group B** (American).
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 6–8 min · **Rest**: 2 min
 
 **Ingredients**
@@ -47,6 +49,7 @@ Pannsearing av mahi-mahi ger en vackert guldbryn, Maillard-brynnad krusta på de
 
 ### 2. Pan-Fried Mahi-Mahi with Mango Salsa (inspired by Rick Stein)
 **Inspired by**: Rick Stein, *Far Eastern Odyssey* (BBC Books, 2009)  
+**Tradition**: British food writing, Caribbean standard — **Culinary Group B** (British publication).
 **Serves**: 2 · **Prep**: 15 min · **Cook**: 7–8 min · **Rest**: 2 min
 
 **Ingredients**
@@ -69,6 +72,7 @@ Pannsearing av mahi-mahi ger en vackert guldbryn, Maillard-brynnad krusta på de
 
 ### 3. Pan-Seared Mahi-Mahi with Dried Miso (inspired by Nobu Matsuhisa)
 **Inspired by**: Nobu Matsuhisa, *Nobu Miami: The Party Cookbook* (Kodansha International, 2009)  
+**Tradition**: Japanese-Hawaiian — **Culinary Group A** (Japanese-Hawaiian).
 **Serves**: 2 · **Prep**: 10 min (+2 h marinade) · **Cook**: 6–7 min · **Rest**: 2 min
 
 **Ingredients**
@@ -89,6 +93,7 @@ Pannsearing av mahi-mahi ger en vackert guldbryn, Maillard-brynnad krusta på de
 
 ### 4. Pan-Fried Mahi-Mahi with Preserved Lemon (inspired by Yotam Ottolenghi)
 **Inspired by**: Yotam Ottolenghi, *Plenty More* (Ebury Press, 2014)  
+**Tradition**: Levantine-inspired British cooking — **Culinary Group C** (Levantine inspiration, UK publication).
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 7–8 min · **Rest**: 2 min
 
 **Ingredients**
@@ -113,6 +118,7 @@ Pannsearing av mahi-mahi ger en vackert guldbryn, Maillard-brynnad krusta på de
 
 ### 5. Seared Mahi-Mahi with Lime Butter (inspired by Donna Hay)
 **Inspired by**: Donna Hay, *Simple Dinners* (HarperCollins Australia, 2011)  
+**Tradition**: Australian home cooking — **Culinary Group B** (Australian).
 **Serves**: 2 · **Prep**: 5 min · **Cook**: 7–8 min · **Rest**: 2 min
 
 **Ingredients**
@@ -132,5 +138,75 @@ Pannsearing av mahi-mahi ger en vackert guldbryn, Maillard-brynnad krusta på de
 5. Cook 3–4 minutes per side.
 6. **Pull at 62 °C (144 °F).** Hay's standard: fully cooked, moist large flakes.
 7. Rest 2 minutes. Place a disc of lime butter on each fillet to melt. Final serving temperature: **64–66 °C / 147–151 °F** (fully cooked, Australian standard).
+
+---
+
+### 6. Pan Seared Mahi Mahi (Seafresh, by Marie Rayner)
+**Inspired by**: Marie Rayner, "Pan Seared Mahi Mahi", Seafresh UK, published 2019-09-14; https://www.seafreshuk.com/recipe/pan-seared-mahi-mahi (fetched 2026-12-18, HTTP 200). *A dry-spiced fillet seared in a heavy pan for 2–3 minutes a side, judged by desired doneness.*
+**Tradition**: British home cooking — **Culinary Group B** (British).
+**Serves**: 4 · **Prep**: not stated · **Cook**: 4–6 min · **Rest**: rests while it sits (time not stated)
+
+**Temperature guidance** (as the source states it):
+- "cook for 2 to 3 minutes per side, or until the fish reaches your desired level of doneness, bearing in mind that it will continue to cook while it sits"
+- No internal temperature
+
+**Ingredients**
+- 4 mahi mahi fillets (each about 4–6 ounces)
+- 1 1/2 tsp smoked Spanish paprika
+- 1 tsp dark soft brown sugar
+- 1/2 tsp garlic powder
+- 1/2 tsp onion powder
+- 1/2 tsp fine sea salt
+- 3/4 tsp ground cumin
+- 1/4 tsp chili powder
+- 1/4 tsp ground black pepper
+- 1/4 tsp dried oregano
+- 1 TBS light olive oil for frying
+
+**Method**
+1. Mix the paprika, sugar, garlic powder, onion powder, salt, cumin, chili powder, black pepper and oregano in a small bowl; sprinkle over both sides of each fillet and rub it in.
+2. Heat the oil in a large heavy-based pan over medium-high heat; add the fillets presentation side down and cook 2–3 minutes per side, or until the fish reaches the desired doneness.
+3. Serve hot; the carryover while it sits will continue the cooking.
+
+**What the source adds**: it is the only fetched pan-sear recipe in the leaf (the other five are book-derived) and the shortest sear time, recommending a doneness cue rather than a probe figure.
+
+## Temperature consensus
+
+Six records, two registers. The five book-derived records pull at 60–62 °C and give serving figures of 62–66 °C after a 2-minute rest; one fetched British recipe gives 2–3 minutes a side and judges by desired doneness, with no internal figure. No average is taken: the leaf states the book figures and the fetched time cue side by side. The cut's well-done band (63 °C target) sits at the top of the serving figures.
+
+## Summary
+
+Pan-searing mahi-mahi is documented by five book-derived recipes (Louisiana Creole, British-Caribbean, Japanese-Hawaiian, Levantine-inspired British and Australian) and one fetched British recipe (Seafresh). The five books give 60–62 °C pulls and 62–66 °C serving figures; the fetched recipe gives 2–3 minutes a side and a desired-doneness cue only. Groups A, B and C are present; Group D is absent. The leaf meets the count gate at 6 records, 5 of them numeric.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 6 |
+| Culinary groups | A, B and C; Group D absent |
+| Numeric sources | 5 (book-derived pulls and serving figures) |
+| Non-numeric comparators | 1 (Seafresh, time and doneness cue only) |
+| Gate | Met at 6 records |
+| Search log | 2026-12-18 pass below |
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| English | `pan seared mahi mahi recipe`, `pan fried mahi mahi recipe UK` | Seafresh UK (Marie Rayner, accepted, Group B, 2–3 minutes a side); many US pages already represented or Group B duplicates; Honest Cooking Caribbean page not needed |
+| Japanese / Korean / Chinese | `mahi mahi pan seared Japanese`, `mahi mahi Japanese recipe` | no qualifying pan-sear recipe with quantities and numbered steps found |
+| Turkish / Arabic | `tavada mahi mahi`, `مقلي ماهي ماهي` | no qualifying recipe found |
+| Swedish / Nordic | `mahi mahi stekt recept`, `pannstekt mahi mahi` | no qualifying recipe found |
+
+Negative searches: no Group D pan-seared mahi mahi recipe found.
+
+## Limits
+
+- Group D is absent; the leaf holds Groups A, B and C only.
+- Five of the six records are book-derived citations without URLs and were accepted as written; only the Seafresh record was fetched on 2026-12-18.
+- Only the five book records give numeric figures; the fetched British record gives no internal temperature.
+- The profile previously stated 58–60 °C while the records gave 60–62 °C pulls; the profile now matches the records.
+
+> ⚠️ **PARTIAL RESEARCH — 6 records, groups A, B and C.** Count gate met; Group D absent; 5 numeric records and 1 non-numeric (time and cue only). Five records are book-derived and not re-fetched; one fetched 2026-12-18. Verified 2026-12-18.
 
 ---
