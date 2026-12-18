@@ -6,6 +6,7 @@ name: Whitefish × Pan Fry
 category: fish
 meat: salmonids
 cut_type: Salmonids
+culinary_groups: [B, D]
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 2
@@ -14,34 +15,36 @@ carryover_temp_c: 2
 
 ## Cut profile
 
-Pan frying is the everyday method for whitefish around the Baltic and the Alpine lakes, and the four
-pages below are almost the same recipe written in two languages: fillets with the skin left on, dried
-well, salted, turned in flour or not, laid skin side down in butter or butterschmalz, and finished in
-one to five minutes on the flesh side. The skin is the whole point. Whitefish carries 2–5 g of fat per
-100 g, which is more than cod but still lean, and the skin both protects the flesh from the pan and
+Pan frying is the everyday method for whitefish around the Baltic and the Alpine lakes, and the five
+pages below are almost the same recipe written in several languages: fillets with the skin left on,
+dried well, salted, turned in flour or not, laid skin side down in butter or butterschmalz, and finished
+in one to five minutes on the flesh side. The skin is the whole point. Whitefish carries 2–5 g of fat
+per 100 g, which is more than cod but still lean, and the skin both protects the flesh from the pan and
 gives the dish its crispness; Finnish cooks go further and press the fillet down with a weight so the
 skin cannot curl.
 
 The Alpine pages treat the fish as a whole: a 300 g Renke or Felchen is gutted, filled with parsley and
 lemon, floured and fried whole in butter, ten minutes a side or twenty minutes with turning and
 basting. The Finnish page works with portioned fillets and gives a firm rule — a few minutes on the
-skin, one to two minutes on the flesh, and the fish should still be juicy inside.
+skin, one to two minutes on the flesh, and the fish should still be juicy inside. The American retailer
+page adds the only probe figure in the leaf: 145 °F (63 °C) at the thickest part.
 
-Not one of the four records states an internal temperature. Every one judges by colour, by the flesh
-lifting from the bone, or by sight through the side of the fillet.
+Only one of the five records states an internal temperature. The other four judge by colour, by the
+flesh lifting from the bone, or by sight through the side of the fillet.
 
 ## Styckesprofil
 
-Pannstekning är vardagsmetoden för sik kring Östersjön och i Alpländerna, och de fyra sidorna är nästan
-samma recept på två språk: filéer med skinnet kvar, väl torkade, saltade, vända i mjöl eller inte, lagda
-med skinnsidan ned i smör eller butterschmalz och färdiga på en till fem minuter på köttsidan. Skinnet är
-hela poängen. Siken har mer fett än torsken men är ändå mager, och skinnet skyddar köttet mot pannan och
-ger det krispiga ytan; finska kockar lägger ett tryck ovanpå filén så att skinnet inte krullar sig.
-Alpsidorna behandlar fisken hel: en sik på 300 g rensas, fylls med persilja och citron, mjölas och steks
-hel i smör, tio minuter per sida eller tjugo minuter med vändning och ösning. Den finska sidan arbetar
-med portionsfiléer och ger en fast regel — några minuter på skinnsidan, en till två minuter på köttsidan,
-och fisken ska fortfarande vara saftig inuti. Ingen av källorna anger innertemperatur; de bedömer färg,
-flagor och hur köttet släpper från benet. Sonden sätts i den tjockaste delen av filén.
+Pannstekning är vardagsmetoden för sik kring Östersjön och i Alpländerna, och de fem sidorna är nästan
+samma recept på flera språk: filéer med skinnet kvar, väl torkade, saltade, vända i mjöl eller inte,
+lagda med skinnsidan ned i smör eller butterschmalz och färdiga på en till fem minuter på köttsidan.
+Skinnet är hela poängen. Siken har mer fett än torsken men är ändå mager, och skinnet skyddar köttet mot
+pannan och ger det krispiga ytan; finska kockar lägger ett tryck ovanpå filén så att skinnet inte
+krullar sig. Alpsidorna behandlar fisken hel: en sik på 300 g rensas, fylls med persilja och citron,
+mjölas och steks hel i smör, tio minuter per sida eller tjugo minuter med vändning och ösning. Den
+finska sidan arbetar med portionsfiléer och ger en fast regel — några minuter på skinnsidan, en till två
+minuter på köttsidan, och fisken ska fortfarande vara saftig inuti. Den amerikanska sidan är den enda
+som anger en innertemperatur: 145 °F (63 °C) i den tjockaste delen. Sonden sätts i den tjockaste delen
+av filén.
 
 ## Source recipes
 
@@ -152,12 +155,46 @@ the only whole-fish pan version at this size in the collection — two 300 g fis
 
 ---
 
-## Temperature discussion
+### 5. Crispy Pan-Fried Walleye, Perch or White Fish (Oceanside Seafood)
+**Inspired by**: Oceanside Seafood, "Crispy Pan-Fried Walleye, Perch or White Fish"; https://oceansideseafood.market/blogs/recipes/crispy-pan-fried-fish-recipe (fetched 2026-12-18; published 4 March 2025; no author byline).
+**Tradition**: American home-fish-fry cooking — **Culinary Group B** (American).
+**Serves**: 4 · **Prep**: 10 min · **Cook**: about 10 min · **Rest**: not stated
 
-None of the four pages gives a degree, an oven setting or a probe figure. What they give is time and
-heat words: a few minutes on the skin and 1–2 minutes on the flesh (K-Ruoka), 4–5 plus 2 minutes
-(Küchengötter), 3–5 minutes a side for a whole flour-dusted fish (WDR), and about 10 minutes simmering
-in cream (Schmeck den Süden).
+**Temperature guidance** (as the source states it):
+- "Heat oil in a heavy skillet over medium heat to about 350°F" — oil at about 350 °F (177 °C)
+- "Cook about 3–5 minutes on the first side, until golden and ready to release. Turn once with a broad
+  spatula. Cook another 3–5 minutes, adjusting for thickness, until the thickest part reaches 145°F"
+  — 145 °F (63 °C)
+- Boundary note: the title lists walleye, perch or white fish, and the ingredients say "mild white fish
+  fillets"; whitefish is one named option, not the only species
+
+**Ingredients**
+- 4 mild white fish fillets, 4–8 oz each
+- Salt and pepper to taste
+- ½ cup all-purpose flour; 1 tsp Old Bay or paprika
+- 4 tbsp avocado oil (or a high-smoke-point oil)
+
+**Method**
+1. Pat the thawed fish dry. Combine the flour with Old Bay or paprika; season the fish with salt and
+   pepper.
+2. Lightly coat both sides of each fillet in the flour mixture and shake off the excess.
+3. Heat the oil in a heavy skillet over medium heat to about 350 °F. Add the fish without crowding.
+4. Cook about 3–5 minutes on the first side, until golden and ready to release. Turn once with a broad
+   spatula.
+5. Cook another 3–5 minutes, adjusting for thickness, until the thickest part reaches 145 °F (63 °C).
+   Drain briefly and serve immediately.
+
+**What the source adds**: it is the only record in the leaf with a stated internal temperature and the
+only American record.
+
+---
+
+## Temperature consensus
+
+Only the American record gives a degree: 145 °F (63 °C) at the thickest part after 3–5 minutes a side in
+oil at about 350 °F. The four European records give heat words and minutes: a few minutes on the skin
+and 1–2 minutes on the flesh (K-Ruoka), 4–5 plus 2 minutes (Küchengötter), 3–5 minutes a side for a whole
+flour-dusted fish (WDR), and about 10 minutes simmering in cream (Schmeck den Süden).
 
 | Source | Fish | Pan time | Stated internal temperature |
 |---|---|---|---|
@@ -165,19 +202,58 @@ in cream (Schmeck den Süden).
 | Küchengötter (German) | fillet | 4–5 min skin + 2 min mild | none |
 | Schmeck den Süden (German) | fillet, floured, in cream | brown + ~10 min simmer | none |
 | WDR / Vroni Lutz (German) | 2 whole 300 g fish, floured | 3–5 min a side | none |
+| Oceanside Seafood (American) | fillets, flour-coated, 350 °F oil | 3–5 min a side | **145 °F (63 °C)** |
 
 **Consensus**: **skin side first, flesh side last, 5–10 minutes in the pan for fillets and 6–10 for a
-whole small fish, with the skin left on and the pan never above medium.** The leaf confirms the cut
-file's method order and its warning about dryness, and it confirms no temperature: the 63 °C
-`well_done` figure in the cut file is USDA's and is not supported by any page in this leaf.
+whole small fish, with the skin left on and the pan never above medium.** One American record pulls at
+145 °F (63 °C) in oil at about 350 °F, which matches the cut file's `well_done` target; the four
+European records state no temperature and judge by colour, juiciness or flaking. The leaf confirms the
+cut file's method order and its warning about dryness, and it keeps the 63 °C figure as the single
+probe-based endpoint rather than as a consensus of all five sources.
+
+## What makes this method special
+
+Pan frying gives whitefish a crisp skin and a browned butter or cream flavour in minutes, and the
+shallow fat layer transfers heat fast enough to set the thin belly flap before the thicker loin dries
+out. The skin acts as a barrier that keeps the delicate flesh intact while it cooks; pressing the fillet
+down fights the curl that would leave the centre uncrisped. The same thinness that makes the method fast
+also makes it unforgiving: a minute too long turns the flakes dry, which is why every European record
+uses a short time, medium heat, or a creamy liquid finish, and why the American record relies on a probe.
+
+## Summary
+
+Pan frying is the everyday whitefish method around the Baltic and the Alpine lakes: skin-on fillets or
+small whole fish, dried and salted, cooked skin side down in butter or oil. The five records come from
+Finland, Germany (three records) and the United States — groups B and D. The leaf has one numeric source
+(American, 145 °F / 63 °C) and four time-and-colour records. Groups A and C are absent.
+
+## Collection status and search log
+
+- **Created 2026-10-25; expanded 2026-12-18.** One record was added on 2026-12-18: Oceanside Seafood's
+  *Crispy Pan-Fried Walleye, Perch or White Fish* (American, the first numeric record in the leaf).
+- **Fetched and read (HTTP 200, 2026-12-18):** oceansideseafood.market/blogs/recipes/crispy-pan-fried-fish-recipe (English). Earlier records were accepted as written; no earlier URL was re-verified.
+- **Searched 2026-12-18:** English terms for whitefish pan-fry with an internal temperature; a US recipe with 145 °F was accepted. Finnish (siika, paistaminen), German (Renke, Pfanne) and Japanese/Chinese terms were searched for Group A or Group C records; none with whitefish and full quantities was found. Other hits were generic "white fish" recipes using cod, haddock or tilapia, or Canadian lake-whitefish pages with no internal temperature (PurePac, Penguin Random House Canada — Michael Smith), logged as negative.
+- **Culinary groups represented:** B (German, American), D (Finnish). Groups A and C are absent.
+- **Numeric sources:** 1 of 5 (American 145 °F / 63 °C). The other four state no internal temperature.
+- **Rejected or logged:** PurePac *Crispy Panfried Lake Whitefish* (Canadian, no internal temperature or heat figure; would repeat group B); Michael Smith / Penguin Random House Canada *Pan-Fried Whitefish* (Canadian, 2–3 minutes a side, no temperature); generic white-fish skillet recipes that use cod or haddock rather than whitefish.
+
+## Limits
+
+- Groups A and C are absent; no whitefish pan-fry record was found in either group.
+- Only one of five records is numeric, and its title lists walleye, perch or white fish — the species is
+  not exclusively whitefish.
+- The WDR record gives the pan version as an alternative to grilling.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, groups B and D.** Count gate met; analysis gate not met (1 numeric of 5). Groups A and C absent. Updated 2026-12-18.
 
 ## Tree position
 
 | Field | Value |
 |-------|-------|
 | Category | `fish` |
-| Cut type folder | `white_fish/` |
+| Cut type folder | `salmonids/` |
 | Cut slug | `whitefish` |
 | Method slug | `pan_fry` |
 | File | `whitefish-pan_fry.md` |
-| Full path | `www/recipes/fish/white_fish/whitefish-pan_fry.md` |
+| Full path | `www/recipes/fish/salmonids/whitefish-pan_fry.md` |

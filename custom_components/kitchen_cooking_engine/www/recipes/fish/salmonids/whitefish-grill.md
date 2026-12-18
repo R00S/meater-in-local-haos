@@ -6,6 +6,7 @@ name: Whitefish × Grill
 category: fish
 meat: salmonids
 cut_type: Salmonids
+culinary_groups: [A, B, D]
 rest_time_min: 0
 rest_time_max: 5
 carryover_temp_c: 2
@@ -14,30 +15,46 @@ carryover_temp_c: 2
 
 ## Cut profile
 
-Whitefish is one of the few freshwater fish that is better on the grill than in the pan, and the four
-pages below say why in the same words: the fish carries enough fat (2–5 g per 100 g) to stay moist over
-embers, and its skin holds the flesh together on a grate. Finnish cooks grill the fillet in a hinged
-basket, skin side down, and turn it for seconds only; the Alpine pages grill a whole gutted Renke with
-herbs in the belly, eight to nine minutes a side at about 200 °C, or butterflied over charcoal.
+Whitefish is one of the few freshwater fish that is better on the grill than in the pan. The European
+records give the reasons: the fish carries enough fat (2–5 g per 100 g) to stay moist over embers, and
+its skin holds the flesh together on a grate. Finnish cooks grill the fillet in a hinged basket, skin
+side down, and turn it for seconds only; the Alpine pages grill a whole gutted Renke with herbs in the
+belly, eight to nine minutes a side at about 200 °C, or butterflied over charcoal. A Finnish
+grill-brand page puts a whole, lemon-and-dill-stuffed fish in a gridiron over medium heat, with an
+optional overnight brine. The Japanese soy-sake marinade adds a gentler path: a short soak and a quick
+grill, with the onion and carrot sautéed separately.
 
-The technique is the same in both traditions: dry the skin, salt it, keep it down towards the heat, and
-stop as soon as the thin belly flap has gone from translucent to white. Every one of the four records
-warns against overcooking in some form, and none of them grills whitefish without its skin.
+For the four European records the technique agrees: dry the skin, salt it, keep it down towards the
+heat, and stop as soon as the thin belly flap has gone from translucent to white. Those records warn
+against overcooking, and those that name skin grill it skin on. The Mustang Grill page gives no
+skin-side or belly-flap cue and judges by the dorsal fin or the core temperature; the Kikkoman page
+states neither skin side nor a time cue, only a 20-minute minimum.
 
-One page gives a temperature and it is not a grate figure: Sikke Sumari's whole fish can be cooked in
-the smoker box, on the grill or in a 200 °C oven for about 25 minutes. No fetched record states an
-internal temperature for a grilled whitefish.
+Three records give a heat-related figure: Schilling's whole fish over direct heat at about 200 °C,
+Mustang Grill's whole fish in a gridiron at a core temperature of 50–55 °C (122–131 °F), and Sikke
+Sumari's 200 °C oven alternative (not the grill) for about 25 minutes. The rest state no grill heat.
 
 ## Styckesprofil
 
-Sik är en av få sötvattenfiskar som blir bättre på grill än i panna, och sidorna säger varför med samma
-ord: fisken har tillräckligt med fett för att hålla sig saftig över glöden, och skinnet håller ihop
-köttet på gallret. Finska kockar grillar filén i halster med skinnsidan ned och vänder den bara några
-sekunder; alpsidorna grillar en hel, rensad sik med örter i buken, åtta till nio minuter per sida vid
-omkring 200 °C, eller fjärilsöppnad över kol. Tekniken är densamma i båda traditionerna: torka skinnet,
-salta det, håll det mot värmen och sluta så fort den tunna bukfliken skiftat från genomskinlig till vit.
-Alla fyra sidorna varnar för överstekning, och ingen grillar sik utan skinn. Sonden sätts i den tjockaste
-delen bakom huvudet på hel fisk, mitt i filén på en file.
+Sik är en av få sötvattenfiskar som blir bättre på grill än i panna. De europeiska sidorna ger
+skälen: fisken har tillräckligt med fett (2–5 g per 100 g) för att hålla sig saftig över glöden, och
+skinnet håller ihop köttet på gallret. Finska kockar grillar filén i halster med skinnsidan ned och
+vänder den bara några sekunder; alpsidorna grillar en hel, rensad sik med örter i buken, åtta till nio
+minuter per sida vid omkring 200 °C, eller fjärilsöppnad över kol. En finsk grillvarumärkessida lägger
+en hel, citron- och dillfylld fisk i halster över medelvärme, med en valfri brine över natten. Den
+japanska soja-sakemarinaden ger en mildare väg: en kort marinad och snabb grillning, med lök och morot
+stekta vid sidan om.
+
+För de fyra europeiska sidorna är tekniken densamma: torka skinnet, salta det, håll det mot värmen och
+sluta så fort den tunna bukfliken skiftat från genomskinlig till vit. De varnar för överstekning, och de
+som nämner skinn grillar med skinn. Mustang Grill anger ingen skinnsida och ingen bukfliksledtråd utan
+bedömer efter ryggfenan eller kärntemperaturen; Kikkoman anger varken skinnsida eller tidsledtråd,
+bara minst 20 minuter.
+
+Tre sidor anger en värmeuppgift: Schillings hela fisk över direkt värme vid omkring 200 °C, Mustang
+Grills hela fisk i halster vid en kärntemperatur på 50–55 °C (122–131 °F), och Sikke Sumaris 200 °C
+ugnsalternativ (inte grillen) i omkring 25 minuter. Övriga anger ingen grillvärme. Sonden sätts i den
+tjockaste delen bakom huvudet på hel fisk, mitt i filén på en filé.
 
 ## Source recipes
 
@@ -152,12 +169,71 @@ for timing, and it is recorded here as stating none.
 
 ---
 
-## Temperature discussion
+### 5. Whitefish cooked in a gridiron (Mustang Grill)
+**Inspired by**: Mustang Grill (Tammer Brands Oy, Finland), "Whitefish cooked in a gridiron"; https://mustang-grill.com/en/recipes/whitefish-cooked-in-a-gridiron (fetched 2026-12-18; page dated 24 January 2022; no author byline. Company origin from mustang-grill.com/en/our-story: Tammer Brands Oy, Tampere, Finland).
+**Tradition**: Finnish grill-brand recipe — **Culinary Group D** (Finnish).
+**Serves**: not stated · **Prep**: optional overnight brine · **Cook**: 25–40 min
 
-Only one number in the leaf is about heat: "about 200 °C" at the grate for a whole gutted fish, eight to
-nine minutes a side. The Finnish basket method gives minutes and a colour cue, the whole fish gives about
-25 minutes in whichever heat source is used, and the butterflied charcoal recipe refuses to give a time
-at all.
+**Temperature guidance** (as the source states it):
+- No grate temperature is given: "Grill the whole whitefish with medium heat for approx. 25–40 minutes
+  depending on the size of the fish"
+- "The fish is cooked and juicy when the dorsal fin comes out easily when pulled or the inner
+  temperature is 50–55 degrees Celsius"
+- So the page gives a lower core figure than the cut's `medium` minimum (54 °C)
+
+**Ingredients**
+- 1 whole whitefish, descaled and gutted; 1 lemon; 1 bundle of dill
+- Salt and white pepper from a grinder
+- Optional brine: 10 dl water and 1 dl salt (10 % brine), overnight in the refrigerator
+
+**Method**
+1. Season the whitefish inside and out with salt and pepper; alternatively leave it overnight in the
+   10 % brine in the refrigerator.
+2. Slice the lemon and cut the dill into whole stems; put both inside the fish.
+3. Place the fish in a fish gridiron.
+4. Grill whole on medium heat for about 25–40 minutes, depending on size. Done when the dorsal fin
+   pulls out easily or the inner temperature is 50–55 °C.
+
+**What the source adds**: it is the first record in the leaf with a stated core temperature and the
+only one with a gridiron brine option. It is a third Finnish record, so it repeats the Finnish
+tradition already in the leaf.
+
+---
+
+### 6. Grilled Whitefish (Kikkoman Corporation)
+**Inspired by**: Kikkoman Corporation, "Grilled Whitefish", Kikkoman Global Cookbook; https://www.kikkoman.com/en/cookbook/recipe/00000546.html (fetched 2026-12-18; page dated 30 July 2026; no author byline).
+**Tradition**: Japanese home-cooking style (soy sauce, sake, ginger) — **Culinary Group A** (Japanese).
+**Serves**: 2 · **Prep**: about 20 min soak · **Cook**: 20 min+
+
+**Temperature guidance** (as the source states it):
+- No heat level and no internal temperature are stated; the page prints "Cooking time: 20min+"
+  (soaking time not included)
+- Steps stop at "Grill the whitefish and place on a plate" — the fish is judged by eye, no probe
+- The recipe names the cut only as "whitefish (fillet, 80g/2.8oz.)" without naming a species
+
+**Ingredients**
+- 2 whitefish fillets, 80 g / 2.8 oz each
+- 1/2 onion; a few slices of carrot; 1/2 tsp sesame seed oil
+- Seasoning (A): 2/3 tsp Kikkoman soy sauce, 1 tsp sake, a dash of grated ginger
+- Seasoning (B): 2 tsp Kikkoman soy sauce, 2 tsp sugar
+
+**Method**
+1. Soak the whitefish in (A) for about 20 minutes.
+2. Thinly slice the onion diagonally; cut the carrot into strips.
+3. Grill the whitefish and place on a plate.
+4. Fry the onion and carrot in sesame seed oil, season with (B), and place on top of the fish.
+
+**What the source adds**: it is the only Group A record in the leaf and the only one that uses a
+soy-sake-ginger marinade with a separate sautéed vegetable topping.
+
+---
+
+## Temperature consensus
+
+Only one record states a core temperature, and one other states a grate temperature. The Finnish
+basket method gives minutes and a colour cue, the whole fish gives about 25 minutes in whichever heat
+source is used, the butterflied charcoal recipe refuses to give a time at all, and the Japanese page
+gives only a minimum cooking time.
 
 | Source | Heat | Time | Stated internal temperature |
 |---|---|---|---|
@@ -165,19 +241,72 @@ at all.
 | Kotiliesi / Jouni Kuru (Finnish) | not stated | few min skin + seconds flesh | none — belly flap turns pale |
 | Kotiliesi / Sikke Sumari (Finnish) | smoker box, grill or 200 °C oven | ~25 min | none — dorsal fin test |
 | FIRE&FOOD (German) | charcoal, direct | "individuell" | none |
+| Mustang Grill (Finnish) | medium heat, whole fish in gridiron | 25–40 min | **50–55 °C (122–131 °F)** inner, or dorsal fin test |
+| Kikkoman Corporation (Japanese) | not stated | 20min+ (plus 20 min soak) | none |
 
-**Consensus**: **direct heat around 200 °C, whole fish 8–9 minutes a side or about 25 minutes, skin on
-and skin down, judged by the dorsal fin or by the colour of the belly flap.** The leaf states that no
-source gives an internal temperature, so the cut file's 63 °C remains USDA's figure and not a grill
-finding.
+**Consensus**: **the European records grill skin on and skin down over direct or medium heat — whole
+fish 8–9 minutes a side at about 200 °C, 25–40 minutes in a gridiron, or about 25 minutes in a closed
+grill — judged by the dorsal fin or by the colour of the belly flap; the Japanese record gives no heat
+and only a 20-minute minimum.** The single core figure is Mustang Grill's **50–55 °C (122–131 °F)**,
+which sits below the cut file's `medium` minimum of 54 °C and well below its 63 °C `well_done` target;
+the leaf records that figure as the Finnish grill-brand practice, not as a safety target. The cut's
+63 °C remains USDA's figure and is not stated by any grill record here.
+
+## What makes this method special
+
+Grilling whitefish works because the fish is lean but not dry, and the skin holds the delicate flesh
+together on the grate while the fat under the skin bastes it. Open grill heat also drives off surface
+moisture quickly, so the skin crisps before the thin belly flap overcooks — the reason the European
+records keep the skin on and start skin side down. Whole fish in a gridiron or basket can be turned
+without breaking; fillets need only seconds on the flesh side. The narrow margin between translucent
+and dry is why the records rely on the dorsal fin, the belly flap colour, or a low core temperature
+target rather than a long cook.
+
+## Summary
+
+Grilling is a strong match for whitefish: the fish keeps its shape on the grate, the skin crisps, and
+the mild flesh takes smoke or a soy-sake marinade well. The six records cover German, Finnish and
+Japanese traditions, and groups A, B and D are represented; group C is absent. Only one record gives a core temperature (Mustang Grill, 50–55 °C), so the method has a
+numeric anchor below the cut's `well_done` target and no consensus range above it. Group A and the
+first core temperature were added on 2026-12-18.
+
+## Collection status and search log
+
+- **Created 2026-10-25; expanded 2026-12-18.** Two records were added on 2026-12-18: Mustang Grill's
+  gridiron whole fish (Finnish, first numeric record) and Kikkoman's Grilled Whitefish (Japanese,
+  first Group A record).
+- **Fetched and read (HTTP 200, 2026-12-18):** mustang-grill.com/en/recipes/whitefish-cooked-in-a-gridiron
+  (English page, Finnish brand; company origin confirmed at mustang-grill.com/en/our-story);
+  kikkoman.com/en/cookbook/recipe/00000546.html (English page, Kikkoman Corporation).
+- **Searched 2026-12-18:** Japanese and Chinese terms for grilled whitefish (ホワイトフィッシュ, 白鲑) and
+  English/Finnish terms for a numeric core temperature; the Kikkoman page was accepted as the Group A
+  record, the Mustang page as the numeric record. Finnish pages found for grilled siika were already
+  represented or lacked quantities.
+- **Culinary groups represented:** A (Japanese), B (German), D (Finnish). Group C is absent.
+- **Numeric sources:** 1 of 6 (Mustang Grill 50–55 °C). The other five state no internal temperature.
+- **Rejected or logged:** Kikkoman's "Baked Whitefish" page (method ambiguous, not a grill recipe);
+  Japanese shirauo (シラウオ) recipes (icefish, not Coregonus whitefish); Chinese 高白鲑 news pages
+  (no quantities or numbered steps). Earlier records were accepted as written; no earlier URL was
+  re-verified.
+
+## Limits
+
+- Group C has no record, and no Group C grilled whitefish source was found.
+- Mustang Grill is a third Finnish record, so the leaf repeats the Finnish tradition.
+- Only one of six records is numeric, so no temperature consensus range is claimed; Mustang's
+  50–55 °C is below the cut's `medium` band.
+- The Kikkoman record names only "whitefish (fillet)" without a species and gives no heat level.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 6 records, groups A, B and D.** Count gate met; analysis gate not met (1 numeric of 6). Group C absent. Updated 2026-12-18.
 
 ## Tree position
 
 | Field | Value |
 |-------|-------|
 | Category | `fish` |
-| Cut type folder | `white_fish/` |
+| Cut type folder | `salmonids/` |
 | Cut slug | `whitefish` |
 | Method slug | `grill` |
 | File | `whitefish-grill.md` |
-| Full path | `www/recipes/fish/white_fish/whitefish-grill.md` |
+| Full path | `www/recipes/fish/salmonids/whitefish-grill.md` |
