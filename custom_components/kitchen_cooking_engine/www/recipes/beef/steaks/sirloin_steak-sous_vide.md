@@ -6,6 +6,7 @@ name: Sirloin Steak × Sous Vide
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, D]
 rest_time_min: 0
 rest_time_max: 3
 carryover_temp_c: 1
@@ -112,6 +113,32 @@ Sous vide passar ryggbiffen särskilt bra eftersom den fasta, magra muskeln svar
 3. Remove; pat dry. Sear 60–90 seconds per side.
 4. **Bath temperature: 54 °C (130 °F).** Perry's Australian standard: medium-rare. Final serving temperature: **54 °C / 130 °F** at the core (medium-rare, Australian premium standard).
 
+### 6. Hel ryggbiff sous vide (Frida Jakobsson, Hemmanytt.se, Sweden)
+**Source**: Frida Jakobsson, Hemmanytt.se, *Hel ryggbiff sous vide – Recept*, https://www.hemmanytt.se/recept/hel-ryggbiff-sous-vide (published 2021-10-19, fetched 2026-12-18)
+**Serves**: 2 · **Prep**: 5 min · **Cook**: 1 h at 57 °C for a 2.5 cm ryggbiff (1.5 h for 4 cm, 2 h for 5 cm) · **Rest**: not stated (10 min ice bath before searing)
+
+**Ingredients**
+- 1 whole ryggbiff, about 500 g, about 2.5 cm thick
+- ½ tsp coarse salt, or to taste
+- ½ tsp black pepper, or to taste
+- 1 tbsp olive oil
+- 2 garlic cloves, pressed
+- Fresh thyme or rosemary, optional
+
+**Method**
+1. Preheat the sous-vide water bath to 57 °C for medium-rare. The page's chart gives 54 °C rare, 57 °C medium-rare, 63 °C medium, 68 °C medium-well and 73 °C well done.
+2. Rub the beef with ½ tbsp of the oil on all sides. Season both sides with salt, pepper, pressed garlic and optional herbs.
+3. Put the seasoned ryggbiff in a sous-vide bag or zip-lock bag and seal it; lower it into the water bath so it is fully submerged. Cook 1 hour for a 2.5 cm thick piece (1.5 hours for 4 cm, 2 hours for 5 cm).
+4. When the timer ends, transfer the bag to the fridge or an ice bath for about 10 minutes. Remove the beef from the bag and dry the surface thoroughly with kitchen paper; season again if needed.
+5. Heat the frying pan over medium-high heat and add the remaining olive oil. Sear the beef about 1 minute per side (the page notes a quick sear on the grill also works).
+6. Slice across the fibres and serve with potatoes and vegetables.
+
+**Pull / target**: **bath temperature = core target**: 54 °C rare, 57 °C medium-rare, 63 °C medium, 68 °C medium-well and 73 °C well done. Final serving temperature: **not stated separately** (the core stays at the bath temperature; the sear warms only the surface).
+
+**Probe note**: the circulator bath is the cook target; a probe cannot be inserted into the sealed bag and is used only after the bath if wanted. The page states no rest time after the sear.
+
+**What the source adds**: the first Swedish Group D sous-vide record; a 500 g ryggbiff at 57 °C for 1 hour, a 10-minute ice bath, a 1-minute-per-side pan sear and a full 54–73 °C bath-temperature chart.
+
 ---
 
 ## Temperature consensus
@@ -123,18 +150,32 @@ Sous vide passar ryggbiffen särskilt bra eftersom den fasta, magra muskeln svar
 | 3. Heston Blumenthal | British | medium-rare | 55 °C | 55 °C at the core |
 | 4. Grant Achatz | American modernist | medium-rare | 54 °C | 54 °C at the core |
 | 5. Neil Perry | Australian | medium-rare | 54 °C | 54 °C at the core |
+| 6. Frida Jakobsson / Hemmanytt | Swedish | medium-rare (full scale) | 57 °C (54–73 °C scale) | 57 °C at the core |
 
-The bath is the serving figure, so the leaf's range is the **54–57.5 °C** it sets. Three records choose 54 °C, Blumenthal 55 °C
-and Keller 57.5 °C for a medium interior. The sear after the bath adds 2–3 °C to the surface and nothing to the core, and no
-record rests the steak afterwards.
+The bath is the serving figure, so the leaf's range across the five earlier records is the **54–57.5 °C** it sets. Three
+records choose 54 °C, Blumenthal 55 °C and Keller 57.5 °C for a medium interior. The Swedish record adds a full 54–73 °C
+scale and chooses 57 °C for medium-rare, with 1 hour for a 2.5 cm piece and a 10-minute ice bath before the sear. The sear
+after the bath adds 2–3 °C to the surface and nothing to the core, and no record rests the steak afterwards.
 
 ## What makes this method special
 
 Sirloin is a lean, firm muscle, and a long bath at 54 °C does what a pan cannot: it holds the core while the connective tissue
 in the tougher end softens, so a cheaper cut eats like a better one. Every record here finishes in a very hot pan for 60–90
-seconds a face, and every one notes that the probe cannot go into a sealed bag.
+seconds a face, while the Swedish record uses about 1 minute per side, and every one notes that the probe cannot go into a sealed bag. The Swedish page also chills the bag for 10 minutes before drying and searing.
 
 ## Summary
 
-Sous vide sets the sirloin at 54–57.5 °C and serves it there, with 54 °C the majority and no carryover to allow for. Group B
-only; Groups A, C and D are missing.
+Sous vide sets the sirloin at 54–57.5 °C in the five earlier records and serves it there, with 54 °C the majority and no
+carryover to allow for; the Swedish record adds a full 54–73 °C chart and cooks a 2.5 cm ryggbiff at 57 °C for 1 hour.
+Groups B and D are present; Groups A and C are open. This leaf covers the water bath and the post-bath sear; recipes cooked
+entirely in a pan or oven belong in their own leaves.
+
+## Collection status and search log
+
+- **Records:** 6 (records 1–5 accepted as written; record 6 Frida Jakobsson / Hemmanytt fetched 2026-12-18). **Numeric sources:** 6; **non-numeric comparators:** 0.
+- **Groups:** B (Kenji López-Alt, Keller, Blumenthal, Achatz, Perry), D (Hemmanytt); Groups A and C open.
+- **Searched 2026-12-18** in Swedish, Japanese, Turkish and English for sous-vide sirloin recipes, terms `ryggbiff sous vide`, `サーロイン 低温調理`, `kontrfile sous vide` and `sous vide sirloin steak`. Accepted Frida Jakobsson / Hemmanytt (Swedish Group D). Rejected/not used: SwedEats and sousvidetemperatur.se Swedish pages (not fetched; Group D duplicates), US pages (Group B duplicates), and no qualifying Group A or C page found.
+- **Method boundary:** this leaf covers the sous-vide water bath and its post-bath sear; recipes cooked entirely in a pan, oven or air fryer belong in their own leaves.
+- **Limits:** Groups A and C open; earlier records are book citations without URLs and were accepted as written; record 6 states no post-sear rest time and no separate serving temperature.
+
+> ⚠️ **PARTIAL RESEARCH — Groups A and C are open; numeric counts are recorded in the cut file.**

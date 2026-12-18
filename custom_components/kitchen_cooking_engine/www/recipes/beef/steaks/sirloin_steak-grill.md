@@ -6,6 +6,7 @@ name: Sirloin Steak × Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, C, D]
 -->
 # Sirloin Steak × Grill — Recipe Temperature Research
 
@@ -130,6 +131,26 @@ På grill är ryggbiffen ett av de vanligaste snitten i amerikansk BBQ, sydameri
 5. **Pull at 52–54 °C (126–130 °F).** Perry's Australian standard: medium-rare.
 6. Rest 5 minutes. Dress herb salad; serve alongside. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, Australian standard).
 
+### 6. Grillad ryggbiff med bearnaise och klyftpotatis (Madeleine Landley, Landleys Kök, Sweden)
+**Source**: Madeleine Landley, Landleys Kök, *Grillad ryggbiff med bearnaise och klyftpotatis*, https://www.landleyskok.se/recept/grillad-ryggbiff-med-bearnaise-och-klyftpotatis (published 2018-07-26, updated 2026-08-27, fetched 2026-12-18)
+**Serves**: 4 · **Prep**: about 15 min (+ a couple of hours marinating, plus 1 h tempering) · **Cook**: not timed · **Rest**: not stated
+
+**Ingredients**
+- 4 slices ryggbiff, about 600–800 g
+- Grill oil (amount not stated)
+- Salt and pepper
+- **To serve:** 800 g firm potatoes; 0.5 dl rapeseed oil; 2 tsp grill seasoning; salt and pepper; 0.5 dl almonds; 5 pieces sun-dried tomatoes; 2 tbsp chopped parsley; 1 jar bearnaise sauce; a handful of cherry tomatoes; 1 bag mixed salad
+
+**Method**
+1. Slice the meat into 1–1.5 cm thick slices if it is in one piece. Put the meat in a bag with the grill oil, close the bag and massage so the oil coats the meat. Leave in a cool place for a couple of hours. Take the meat out one hour before grilling.
+2. Rub the potatoes clean and cut them into wedges. Spread on a baking tray, drizzle with oil and season. Roast at 225 °C top/bottom heat or 200 °C fan for about 30–40 minutes until done, stirring halfway. Chop the almonds, sun-dried tomatoes and parsley and sprinkle over the hot potatoes.
+3. Grill the meat to an internal temperature of about 62 °C. Brush with the grill oil and season during grilling.
+4. Serve with bearnaise, tomatoes and salad.
+
+**Pull / target**: **about 62 °C (144 °F)**. Final serving temperature: **not stated separately**. Rest time: **not stated**.
+
+**What the source adds**: the first Swedish Group D grill record; it marinates four ryggbiff slices in grill oil, grills them to a single 62 °C target and serves them with bearnaise and roast potato wedges. It states no rest time and no resting temperature.
+
 ---
 
 ## Temperature consensus
@@ -138,21 +159,36 @@ På grill är ryggbiffen ett av de vanligaste snitten i amerikansk BBQ, sydameri
 |---|---|---|---|---|
 | 1. Steven Raichlen | American barbecue | medium-rare | 52–54 °C | 55–57 °C |
 | 2. Francis Mallmann | Argentine asado | *jugoso* | 49–51 °C | 54–56 °C |
-| 3. Ottolenghi and Tamimi | Middle Eastern | medium-rare | 52 °C | 54–57 °C |
+| 3. Ottolenghi and Tamimi | Middle Eastern (Levant, Group C) | medium-rare | 52 °C | 54–57 °C |
 | 4. Bobby Flay | American | medium-rare | 52–54 °C | 55–57 °C |
 | 5. Neil Perry | Australian | medium-rare | 52–54 °C | 55–57 °C |
+| 6. Madeleine Landley / Landleys Kök | Swedish | not named (62 °C target) | 62 °C | not stated separately |
 
 Four pages pull at **52–54 °C** and serve at 54–57 °C. Mallmann's 49–51 °C is the asado figure and it is lower for one
-reason he states himself: a charcoal fire carries over more than a pan does. Ottolenghi and Perry each print a single pull
-figure, 52 °C, and land in the same band.
+reason he states himself: a charcoal fire carries over more than a pan does. Ottolenghi and Tamimi's Middle Eastern
+(Levantine) record is Group C and Perry's single 52 °C pull lands in the same band. The Swedish page sets a single 62 °C
+target for marinated slices and prints no rest time or serving figure.
 
 ## What makes this method special
 
 Sirloin is the leaner half of the strip family and the grill suits it because the cut is wide and flat: a hard sear on both
 faces in the first minutes, then a shorter finish than a ribeye needs. The records differ in the marinade and the sauce —
-chimichurri, a herb salsa, a red chimichurri, a spice rub, a herb salad — and all of them name medium-rare.
+chimichurri, a herb salsa, a red chimichurri, a spice rub, a herb salad and Swedish grill oil — and most name medium-rare,
+while the Swedish record gives only a 62 °C target.
 
 ## Summary
 
-Direct grilling is a 52–54 °C pull and a 54–57 °C serve on four of five records, with the Argentine asado 2–3 °C lower.
-Groups A and B are present; C and D are missing.
+Direct grilling is a 52–54 °C pull and a 54–57 °C serve on four records, with the Argentine asado 2–3 °C lower and the
+Swedish record at a single 62 °C target. Groups B, C and D are present; Group A is open. Mallmann's Argentine asado record
+stays outside the A–D groups. This leaf covers gas and general grilling; charcoal and wood-ember recipes belong in
+`sirloin_steak-charcoal_grill.md`.
+
+## Collection status and search log
+
+- **Records:** 6 (records 1–5 accepted as written; record 6 Madeleine Landley / Landleys Kök fetched 2026-12-18). **Numeric sources:** 6; **non-numeric comparators:** 0.
+- **Groups:** B (Raichlen, Flay, Perry), C (Ottolenghi and Tamimi, Levant; corrected from the earlier Group A/B summary), D (Landleys Kök); Group A open; Mallmann's Argentine record is outside the A–D groups.
+- **Searched 2026-12-18** in Swedish, Japanese, Turkish and English for grilled sirloin recipes, terms `ryggbiff grill recept`, `サーロインステーキ グリル`, `kontrfile ızgara` and `sirloin steak grill recipe`. Accepted Madeleine Landley / Landleys Kök (Swedish Group D). Rejected/not used: Receptfavoriter Grillad ryggbiff (Group D duplicate, not fetched), ICA Hel grillad ryggbiff and Scan Hel grillad ryggbiff (2 kg whole roast with mixed gas or indirect coals), and no qualifying Group A page found.
+- **Method boundary:** this leaf covers gas and general grilling; charcoal and wood-ember recipes belong in `sirloin_steak-charcoal_grill.md`, and oven-roast recipes belong in `sirloin_steak-oven_roast.md`.
+- **Limits:** Group A open; the Argentine record is unassigned; earlier records are book citations without URLs and were accepted as written; record 6 gives no rest time, no serving temperature and no named doneness.
+
+> ⚠️ **PARTIAL RESEARCH — Group A is open; numeric counts are recorded in the cut file.**

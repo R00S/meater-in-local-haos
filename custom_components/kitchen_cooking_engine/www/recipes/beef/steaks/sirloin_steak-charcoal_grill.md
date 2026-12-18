@@ -6,6 +6,7 @@ name: Sirloin Steak × Charcoal Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, D]
 -->
 # Sirloin Steak × Charcoal Grill — Recipe Temperature Research
 
@@ -122,6 +123,26 @@ Sirloin steak over live charcoal acquires the distinctive smokiness and char fla
 6. **Pull at 52–54 °C (126–130 °F).** Flay's standard: medium-rare.
 7. Rest 5 minutes. Top with chipotle butter. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, American Southwest standard).
 
+### 6. Kolgrillad ryggbiff (Conny Arvidsson, Grilltips, Sweden)
+**Source**: Conny Arvidsson, Grilltips.se, *Kolgrillad ryggbiff – så grillar du den perfekt över glöd*, https://grilltips.se/grillrecept/kott/grillad-ryggbiff (published 2018-01-11, updated 2026-05-27, fetched 2026-12-18)
+**Serves**: not stated (600 g ryggbiff) · **Prep**: not stated · **Cook**: about 30 min · **Rest**: 5–10 min
+
+**Ingredients**
+- 600 g ryggbiff
+- 6 potatoes, 10 mushrooms, baby spinach, cherry tomatoes (side dishes)
+- Salt, pepper, garlic powder and rosemary
+- Butter, olive oil, Japanese soy and paprika powder for the side dishes
+
+**Method**
+1. Prepare the grill for indirect cooking at about 130–150 °C and cut the ryggbiff into slices about 3–4 cm thick.
+2. Season both sides with salt, pepper and a little garlic powder. Let the meat sit at room temperature while the grill gets ready.
+3. When the coals are ready and the grill holds a steady temperature, grill the meat indirectly with the lid closed until it is a few degrees below the target. The author aims for about 48–50 °C before the direct grilling and uses a thermometer.
+4. Take the ryggbiff off and let it rest beside the grill while the direct zone heats up. Sear the meat hard directly over the coals, about 1 minute per side, turning the edges with tongs for colour. Rest 5–10 minutes before serving.
+
+**Pull / target**: **48–50 °C (118–122 °F) before the direct sear**; the page's doneness guide is rare 48–51 °C, medium-rare 52–55 °C, medium 56–59 °C and medium-well 60–62 °C, and it notes the temperature rises a few degrees while resting. Final serving temperature: **not stated separately**.
+
+**What the source adds**: the first Swedish Group D charcoal record; it is a reverse-sear cook over charcoal (indirect 130–150 °C to 48–50 °C, then a hard 1-minute-per-side sear over the coals) with a 5–10 minute rest and a four-step doneness guide.
+
 ---
 
 ## Temperature consensus
@@ -133,19 +154,34 @@ Sirloin steak over live charcoal acquires the distinctive smokiness and char fla
 | 3. Maangchi | Korean | fully cooked | 57–60 °C | 60–62 °C |
 | 4. Lennox Hastie | Australian live fire | medium-rare | 50–52 °C | 54–56 °C |
 | 5. Bobby Flay | American Southwest | medium-rare | 52–54 °C | 55–57 °C |
+| 6. Conny Arvidsson / Grilltips | Swedish charcoal | medium-rare (guide) | 48–50 °C before sear (guide 48–62 °C) | not stated separately |
 
 The Korean record is the outlier of the whole cut: **57–60 °C pulled and 60–62 °C served**, six to ten degrees above the
 others. It is not a mistake in the leaf — Maangchi cooks a glazed, thin-cut sirloin for Korean barbecue, where the soy and
 sugar glaze caramelises and the meat is eaten fully cooked in a lettuce wrap. The other four run 48–54 °C at the pull and
-54–57 °C on the plate.
+54–57 °C on the plate. The Swedish record adds a reverse-sear charcoal method (indirect at 130–150 °C to 48–50 °C, a hard
+sear over the coals, and a 5–10 minute rest) with a 48–62 °C doneness guide and no separate serving figure.
 
 ## What makes this method special
 
 Charcoal is the method this cut shares with picanha and skirt, and the leaf shows why the same fire gives three different
 answers: the Argentine pulls early for carryover, the American pulls at the medium-rare band, and the Korean cooks through
-because the dish is a glaze and a wrap, not a steak on a plate.
+because the dish is a glaze and a wrap, not a steak on a plate. The Swedish record uses the same charcoal fire in two stages:
+a gentle indirect phase first, then a hard sear over the glowing coals.
 
 ## Summary
 
-Charcoal grilling holds a 48–54 °C pull and a 54–57 °C serve on four records, and one Korean record at 57–62 °C that is a
-different dish. Groups A and B are present; C and D are missing.
+Charcoal grilling holds a 48–54 °C pull and a 54–57 °C serve on four records, one Korean record at 57–62 °C that is a
+different dish, and a Swedish reverse-sear record at 48–50 °C before the final sear with a 5–10 minute rest. Groups A, B
+and D are present; Group C is open. Mallmann's Argentine asado record stays outside the A–D groups. This leaf covers
+charcoal and wood-ember cooking; gas or general grill recipes belong in `sirloin_steak-grill.md`.
+
+## Collection status and search log
+
+- **Records:** 6 (records 1–5 accepted as written; record 6 Conny Arvidsson / Grilltips fetched 2026-12-18). **Numeric sources:** 6; **non-numeric comparators:** 0.
+- **Groups:** A (Maangchi), B (Raichlen, Hastie, Flay), D (Grilltips); Group C open; Mallmann's Argentine asado record is outside the A–D groups.
+- **Searched 2026-12-18** in Swedish, Turkish and English for charcoal-grilled sirloin recipes, terms `ryggbiff kolgrill`, `kontrfile kömür ızgara` and `sirloin steak charcoal grill`. Accepted Conny Arvidsson / Grilltips (Swedish Group D). Rejected/not used: ICA Hel grillad ryggbiff (2 kg whole roast cooked on a gas grill or over indirect coals, not charcoal-only), Turkish hits that were pan-cooked or gas-grill recipes, and no qualifying Group C charcoal recipe found.
+- **Method boundary:** this leaf covers charcoal and wood-ember cooking (including direct-on-coals and kamado styles); gas or general grill recipes belong in `sirloin_steak-grill.md`.
+- **Limits:** Group C open; the Argentine record is unassigned; earlier records are book citations without URLs and were accepted as written; record 6 gives no serving count, no separate serving temperature and no named doneness.
+
+> ⚠️ **PARTIAL RESEARCH — Group C is open; numeric counts are recorded in the cut file.**

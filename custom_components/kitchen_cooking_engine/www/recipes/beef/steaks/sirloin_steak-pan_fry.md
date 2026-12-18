@@ -6,6 +6,7 @@ name: Sirloin Steak × Pan Fry
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, D]
 -->
 # Sirloin Steak × Pan Fry — Recipe Temperature Research
 
@@ -121,6 +122,29 @@ Pannstekning av ryggbiff sker på måttlig till hög värme med lite fett i pann
 4. **Pull at 52–54 °C (126–130 °F).** Perry's Australian standard: medium-rare.
 5. Rest 5 minutes. Top with bone marrow butter to melt over the resting steak. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, Australian premium standard).
 
+### 6. Stekt ryggbiff (Karolina Sparring, Arla Mat, Sweden)
+**Source**: Karolina Sparring, Arla Mat, *Stekt ryggbiff*, https://www.arla.se/recept/stekt-ryggbiff (published 2023-11-22, updated 2026-10-23, fetched 2026-12-18)
+**Serves**: 4 · **Prep**: 30 min (+30 min tempering) · **Cook**: about 3 min per side (page total 20 min) · **Rest**: about 5 min (up to 10 min for thicker slices)
+
+**Ingredients**
+- 4 slices ryggbiff, 150 g each
+- Salt and black pepper
+- 1 tbsp cooking oil
+- 25 g Swedish butter
+- 2 garlic cloves
+- 2 sprigs fresh thyme
+- Crushed pink pepper
+
+**Method**
+1. Take the beef out about 30 minutes before cooking so it comes to room temperature. Dry with kitchen paper and season with salt and freshly ground black pepper.
+2. Heat the oil in a frying pan. Fry the ryggbiff over high heat on both sides until nicely coloured, about 3 minutes per side, depending on doneness. 50 °C = rare, 55 °C = medium rare, 60 °C = medium and 65 °C = medium well. Add the butter, crushed garlic and thyme, and baste the meat with the butter while frying.
+3. Check the temperature with a digital kitchen thermometer. Let the beef rest a while before serving and sprinkle with crushed pink pepper.
+4. Serve with flavoured butter, potato gratin, red wine sauce and tomato salad.
+
+**Pull / target**: **50 °C rare, 55 °C medium rare, 60 °C medium and 65 °C medium well**. Final serving temperature: **not stated separately**. The page's tips say to rest about 5 minutes, or up to 10 minutes for thicker slices.
+
+**What the source adds**: the first Swedish Group D pan-fry record; a four-step temperature scale (50/55/60/65 °C), butter, garlic and thyme basting over high heat, and a 5–10 minute rest for 150 g slices.
+
 ---
 
 ## Temperature consensus
@@ -132,17 +156,31 @@ Pannstekning av ryggbiff sker på måttlig till hög värme med lite fett i pann
 | 3. Nigella Lawson | British contemporary | medium-rare | 52–54 °C | 55–57 °C |
 | 4. Nobu Matsuhisa | Japanese | medium-rare | 52–54 °C | 55–57 °C |
 | 5. Neil Perry | Australian | medium-rare | 52–54 °C | 55–57 °C |
+| 6. Karolina Sparring / Arla | Swedish | four-step scale | 50–65 °C scale | not stated separately |
 
 Four records pull at **52–54 °C** and serve at 55–57 °C; Child's French record pulls and serves 2 °C lower as *saignant*. The
-leaf is the tightest in the cut at the plate, a 4 °C band, and every record rests 5 minutes and finishes the pan with butter.
+old five records are the tightest group in the cut at the plate, a 4 °C band, and every one rests 5 minutes and finishes the
+pan with butter. The Swedish record adds a full 50–65 °C scale (50 rare, 55 medium rare, 60 medium, 65 medium well) with a
+5–10 minute rest.
 
 ## What makes this method special
 
 Pan frying is the mildest heat in the cut: moderate to high, a little fat as a buffer, and two minutes of basting at the end
 with butter, garlic and thyme. That gentleness matters for a lean cut, and the profiles in this leaf say so — the basting is
-there to put back what the sirloin does not have.
+there to put back what the sirloin does not have. The Swedish record uses the same butter-basting finish over high heat.
 
 ## Summary
 
-Pan frying is the tightest leaf in the cut, 52–54 °C pulled and 55–57 °C served on four records, with the French *saignant*
-record 2 °C lower. Groups A and B are present; C and D are missing.
+Pan frying is 52–54 °C pulled and 55–57 °C served on four records, with the French *saignant* record 2 °C lower, and a
+Swedish record that prints a full 50–65 °C scale. Groups A, B and D are present; Group C is open. This leaf covers pan frying
+with fat in a moderately hot pan; dry, very hot pan searing belongs in `sirloin_steak-pan_sear.md`.
+
+## Collection status and search log
+
+- **Records:** 6 (records 1–5 accepted as written; record 6 Karolina Sparring / Arla fetched 2026-12-18). **Numeric sources:** 6; **non-numeric comparators:** 0.
+- **Groups:** A (Nobu Matsuhisa), B (Delia Smith, Julia Child, Nigella Lawson, Neil Perry), D (Arla); Group C open.
+- **Searched 2026-12-18** in Swedish, Turkish and English for pan-fried sirloin recipes, terms `ryggbiff stekt panna`, `kontrfile tavada` and `sirloin steak pan fry`. Accepted Karolina Sparring / Arla (Swedish Group D). Rejected/not used: Inkbird Swedish pan recipe (brand blog translated from an American post, Group B duplicate), Receptfavoriter Stekt ryggbiff (no temperatures, not fetched), and no qualifying Group C page found.
+- **Method boundary:** this leaf covers pan frying with fat in a moderately hot pan; dry, very hot pan searing belongs in `sirloin_steak-pan_sear.md`, and recipes finished in the oven belong in `sirloin_steak-oven_roast.md`.
+- **Limits:** Group C open; earlier records are book citations without URLs and were accepted as written; record 6 states the rest as "a while" and gives 5–10 minutes in its tips.
+
+> ⚠️ **PARTIAL RESEARCH — Group C is open; numeric counts are recorded in the cut file.**

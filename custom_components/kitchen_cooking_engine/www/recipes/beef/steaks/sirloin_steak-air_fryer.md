@@ -6,6 +6,7 @@ name: Sirloin Steak × Air Fryer
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, C, D]
 -->
 # Sirloin Steak × Air Fryer — Recipe Temperature Research
 
@@ -114,6 +115,31 @@ Airfryern tillagar ryggbiffen med snabb, het luftcirkulation — i praktiken en 
 5. **Pull at 54–57 °C (130–135 °F).** Samuelsson's preference for spiced beef: medium, allowing the bold spice flavour to meld with a fully warmed interior.
 6. Rest 5 minutes. Final serving temperature: **57–60 °C / 135–140 °F** (medium, Ethiopian-American standard).
 
+### 6. Oxbiff i airfryer (Airfryer Receptbok, Sweden)
+**Source**: Redaktionen, Airfryer Receptbok, *Oxbiff i airfryer – rosa biffar och tider för varje stekgrad*, https://airfryer-receptbok.se/oxbiff-i-airfryer/ (published 2025-03-11, updated 2026-12-13, fetched 2026-12-18)
+**Serves**: 2 · **Prep**: 5 min (+30 min tempering) · **Cook**: 8–10 min at 200 °C · **Rest**: 5 min
+
+**Ingredients**
+- 2 oxbiffar av ryggbiff, about 2.5 cm thick, 200 g each
+- 1 tsp rapeseed oil
+- ¾ tsp flaky salt
+- ½ tsp coarsely ground black pepper
+- 20 g butter
+- 1 garlic clove
+- 2 sprigs fresh thyme
+
+**Method**
+1. Take the steaks out of the fridge 30 minutes before cooking. Dry them thoroughly with kitchen paper.
+2. Brush the steaks thinly with oil and sprinkle flaky salt and black pepper on both sides.
+3. Preheat the air fryer to 200 °C for 5 minutes.
+4. Place the steaks side by side in the basket. Cook at 200 °C for 8–10 minutes, turning after 4 minutes.
+5. Check the temperature with a probe from the side into the centre: 52 °C is rare, 57 °C is pink and juicy, 63 °C is medium and 70 °C is well done. The page also gives times for 1.5 cm and 4 cm steaks.
+6. Put the steaks on a warm plate. Crush the garlic and add it with the butter and thyme on top. Rest 5 minutes while the butter melts, then slice across the fibres.
+
+**Pull / target**: **57 °C (135 °F)** for pink and juicy, with 52 °C rare, 63 °C medium and 70 °C well done; the page notes the temperature rises 2–3 °C during the 5-minute rest, so pull just before the target. Final serving temperature: **not stated separately**.
+
+**What the source adds**: the first Swedish Group D air-fryer record; it gives a full doneness table, a 5-minute butter-and-thyme rest and a 2–3 °C carryover note for a 2.5 cm ryggbiff.
+
 ---
 
 ## Temperature consensus
@@ -125,18 +151,33 @@ Airfryern tillagar ryggbiffen med snabb, het luftcirkulation — i praktiken en 
 | 3. Donna Hay | Australian | medium-rare | 52–54 °C | 55–57 °C |
 | 4. Nigella Lawson | British | medium-rare | 52–54 °C | 55–57 °C |
 | 5. Marcus Samuelsson | Ethiopian-American | medium | 54–57 °C | 57–60 °C |
+| 6. Airfryer Receptbok | Swedish | pink (57 °C; full scale) | 52–70 °C scale | not stated separately (2–3 °C rise in 5 min rest) |
 
 Four records pull at **52–54 °C** and serve at 55–57 °C. Samuelsson's berbere record is 2–3 °C above them and it says why:
 the spice paste is cooked against the meat and a fully warmed interior carries the flavour better. It is the only Group C
-record in the cut's air-fryer leaf.
+record in the cut's air-fryer leaf. The Swedish record adds a full 52–70 °C scale (52 rare, 57 pink, 63 medium, 70 well
+done) for a 2.5 cm ryggbiff, with 2–3 °C carryover during a 5-minute butter rest.
 
 ## What makes this method special
 
 An air fryer browns a sirloin without a pan of fat, which matters for a lean cut that has little of its own. The four
 European and Australian records finish it with a butter or a sauce — herb butter, chimichurri, mustard cream — and the
-Ethiopian-American record uses a spiced paste instead, which is the leaf's one non-Western method.
+Ethiopian-American record uses a spiced paste instead, which is the leaf's one non-Western method. The Swedish record
+rests the steaks under garlic, butter and thyme in the basket's residual heat.
 
 ## Summary
 
-Air frying is a 52–54 °C pull and a 55–57 °C serve on four records, with the berbere record at 54–60 °C. Groups B and C
-are present; A and D are missing.
+Air frying is a 52–54 °C pull and a 55–57 °C serve on four records, with the berbere record at 54–57 °C pull and 57–60 °C
+serve. The Swedish record adds a 52–70 °C doneness scale centred on 57 °C for pink, with 2–3 °C carryover during a
+5-minute rest. Groups B, C and D are present; Group A is open. This leaf covers basket air-frying; recipes cooked in a
+conventional oven belong in `sirloin_steak-oven_roast.md`.
+
+## Collection status and search log
+
+- **Records:** 6 (records 1–5 accepted as written; record 6 Airfryer Receptbok fetched 2026-12-18). **Numeric sources:** 6; **non-numeric comparators:** 0.
+- **Groups:** B (America's Test Kitchen, Jamie Oliver, Donna Hay, Nigella Lawson), C (Marcus Samuelsson), D (Airfryer Receptbok); Group A open.
+- **Searched 2026-12-18** in Swedish, Japanese and English for air-fryer sirloin recipes, terms `ryggbiff airfryer`, `サーロインステーキ エアフライヤー` and `air fryer sirloin steak`. Accepted Airfryer Receptbok (Swedish Group D). Rejected/not used: Typhur Swedish page (recipe title says oxfilé and uses tenderloin), US and British air-fryer pages (Group B duplicates), and no qualifying Group A page found.
+- **Method boundary:** this leaf covers basket air-frying; recipes cooked in a conventional oven belong in `sirloin_steak-oven_roast.md`, and pan-seared or pan-fried recipes belong in `sirloin_steak-pan_sear.md` or `sirloin_steak-pan_fry.md`.
+- **Limits:** Group A open; earlier records are book citations without URLs and were accepted as written; the Swedish record states no separate serving temperature.
+
+> ⚠️ **PARTIAL RESEARCH — Group A is open; numeric counts are recorded in the cut file.**
