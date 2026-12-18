@@ -6,7 +6,7 @@ name: Brown Trout × Grill
 category: fish
 meat: salmonids
 cut_type: Salmonids
-culinary_groups: [B]
+culinary_groups: [B, D]
 rest_time_min: 0
 rest_time_max: 3
 carryover_temp_c: 2
@@ -16,10 +16,11 @@ carryover_temp_c: 2
 ## Cut profile
 
 Trout on the grill is a short, hot cook over a moderate fire, and the four German and Swiss pages below
-agree on nearly every number even though they disagree on the fish's thickest point. All four are
-written for a whole gutted fish of 250–350 g per person; all four put the grate at 150–200 °C; all four
-warn that trout burns above 230 °C; and three of the four give an internal temperature, at 55 °C, 65 °C
-and 65–70 °C.
+grill whole trout even though they give different grate temperatures and pull figures. Three of the
+four state a grate temperature between 150 and 200 °C (Blick states none), only Grillfürst warns that
+trout burns above 230 °C, and all four give an internal temperature: 55–60 °C, 65 °C, 65 °C and
+65–70 °C. The Finnish page added on 2026-12-18 grills a whole taimen on gentle heat for about 30
+minutes with lemon, herbs, onion and butter inside, and gives no temperature at all.
 
 The method suits trout because the fish is fatty enough to survive dry heat and its skin holds the
 flesh on the grate, so the cook is about keeping the heat down and turning once. Where the sources
@@ -28,23 +29,28 @@ moist, while the magazine pages want 65 °C and up and judge by the dorsal fin. 
 question the cut file's three doneness bands answer, and the leaf records both answers rather than
 picking one.
 
-No record in this leaf is from a culinary group other than B: the German-language grill press is where
-written trout-on-the-grate recipes are, and that is what the collection found.
+No record in this leaf is from Group A or Group C: the German-language grill press is where written
+trout-on-the-grate recipes are, and the Finnish magazine gives one Group D record.
 
 ## Styckesprofil
 
-Öring på grill är en kort och het tillagning över måttlig glöd, och de tyska och schweiziska sidorna är
-överens om nästan varje siffra även om de är oense om fiskens tjockaste punkt. Alla är skrivna för en hel,
-rensad fisk på 250–350 g per person, alla lägger gallret på 150–200 °C, alla varnar för att forellen
-brinner vid över 230 °C, och tre av fyra anger innertemperatur. Metoden passar öringen därför att fisken
-är fet nog för torr värme och skinnet håller den på gallret, så arbetet handlar om att hålla värmen nere
-och vända en gång. Skillnaden ligger i de sista tio graderna: den ena sidan tar av fisken vid 55–60 °C och
-serverar den saftig, medan tidskrifterna vill ha 65 °C och mer och bedömer med ryggfenan. Sonden sätts i
-den tjockaste delen, nära ryggraden.
+Öring på grill är en kort och het tillagning över måttlig glöd, och de tyska och schweiziska sidorna
+grillar hel fisk men anger olika gallertemperaturer och olika innertemperaturer. Tre av fyra anger en
+gallertemperatur mellan 150 och 200 °C (Blick anger ingen), bara Grillfürst varnar för att forellen
+brinner vid över 230 °C, och alla fyra anger innertemperatur: 55–60 °C, 65 °C, 65 °C och 65–70 °C. Den
+finska sidan som lades till 2026-12-18 grillar en hel taimen på mjuk värme i cirka 30 minuter med
+citron, örter, lök och smör i buken, och anger ingen temperatur alls. Metoden passar öringen därför att fisken är fet nog för torr
+värme och skinnet håller den på gallret, så arbetet handlar om att hålla värmen nere och vända en gång.
+Skillnaden ligger i de sista tio graderna: den ena sidan tar av fisken vid 55–60 °C och serverar den
+saftig, medan tidskrifterna vill ha 65 °C och mer och bedömer med ryggfenan. Sonden sätts i den tjockaste
+delen, nära ryggraden.
 
 ## Species scope
 
-This leaf sits under **Brown Trout / Öring** (*Salmo trutta*). The source recipes below say “trout” or “Forelle” and do not identify the species. They support the method, but they are not proof that every source used *Salmo trutta*.
+This leaf sits under **Brown Trout / Öring** (*Salmo trutta*). The German, Swiss and Finnish source
+recipes below say “trout”, “Forelle” or “taimen” and do not identify the species. The Finnish page uses
+*taimen*, the Finnish name for brown trout, but does not name the species in Latin. They support the
+method, but they are not proof that every source used *Salmo trutta*.
 
 ## Source recipes
 
@@ -138,11 +144,38 @@ This leaf sits under **Brown Trout / Öring** (*Salmo trutta*). The source recip
 
 ---
 
-## Temperature discussion
+### 5. Kokonaisena grillattu taimen (Kaisa Nieminen, Kotiliesi)
+**Inspired by**: Kaisa Nieminen, Kotiliesi 10/17, "Kokonaisena grillattu taimen"; https://kotiliesi.fi/resepti/kokonaisena-grillattu-taimen (fetched 2026-12-18; published 8 June 2017).
+**Tradition**: Finnish home cooking — **Culinary Group D** (Finnish).
+**Serves**: 4 · **Prep**: not stated · **Cook**: 30–60 min
 
-The four records put the grate between 150 and 200 °C and the whole fish between 10 and 25 minutes, and
-the internal figures split into two positions: 55–60 °C from the equipment page that sears and finishes
-indirect, and 65 °C or 65–70 °C from the three that grill over direct heat and test the fin.
+**Temperature guidance** (as the source states it):
+- No grill temperature and no internal temperature are stated; "miedolla lämmöllä noin 30 minuuttia kalan paksuudesta riippuen" — on gentle heat for about 30 minutes depending on the thickness of the fish
+- "Käännä kala paistamisen aikana kahta lastaa apuna käyttäen" — turn the fish with two spatulas; or wrap it in foil and turn at about 15 minutes
+- No doneness cue beyond the time and the gentle heat
+
+**Ingredients**
+- 1 fresh trout (taimen); 1–2 tsp fine sea salt; ½ tsp black pepper; 1 lemon
+- Fresh herbs: dill, parsley, chives; 1 dl summer onion (kesäsipuli); 50 g butter
+
+**Method**
+1. Wash the trout and dry it with paper towel. Cut a few slits at the thickest part so it cooks evenly; leave the head, back and fins on.
+2. Salt and pepper the fish all over, inside the belly too.
+3. Fill the fish: slice the lemon and put it in with the herbs; chop the onion and add it with thin slices of butter.
+4. Heat the grill and oil the basket or grate well. Grill on gentle heat for about 30 minutes depending on thickness, turning with two spatulas. Alternatively wrap the fish in foil and turn at about 15 minutes.
+5. **Pull temperature: not stated by source.** Done by time on gentle heat; the page gives no probe step.
+6. Final serving temperature: **not stated by source**.
+
+**What the source adds**: it is the only record that uses the Finnish name *taimen*, turns with two spatulas, and gives a foil alternative with its own turning time. It is the first Group D record in the leaf.
+
+---
+
+## Temperature consensus
+
+The four records that state an internal temperature put the grate between 150 and 200 °C and the whole
+fish between 10 and 25 minutes; their figures split into two positions: 55–60 °C from the equipment page
+that sears and finishes indirect, and 65 °C or 65–70 °C from the three that grill over direct heat and
+test the fin. The Finnish record added on 2026-12-18 states no temperature and is a comparator.
 
 | Source | Grate | Time | Stated internal temperature |
 |---|---|---|---|
@@ -150,19 +183,65 @@ indirect, and 65 °C or 65–70 °C from the three that grill over direct heat a
 | Grillfürst (German) | 160–180 °C | 10–15 min whole, 6–8 fillet | **65 °C** |
 | BURNHARD (German) | 150 °C indirect after a sear | about 20 min | **55–60 °C** |
 | Blick (Swiss) | not stated, not close to the coals | 10 min a side | **65–70 °C** |
+| Kotiliesi / Kaisa Nieminen (Finnish) | not stated, gentle heat | about 30 min | none — time on gentle heat only (non-numeric comparator) |
 
 **Consensus**: **160–200 °C at the grate, 10–20 minutes for a whole 300 g fish, turned once, judged at
-the thickest point near the spine.** The leaf supports the cut file's `medium` band of 52–57 °C at its
-top and its `well_done` 60–66 °C band at its bottom; the 65–70 °C figure sits in the well-done band. The
-leaf records both positions and states that group A, C and D are absent from it.
+the thickest point near the spine; the Finnish record adds a gentler whole-fish cook of about 30 minutes
+with no temperature.** The leaf supports the cut file's `medium` band of 52–57 °C at its top and its
+`well_done` 60–66 °C band at its bottom; the 65–70 °C figure sits in the well-done band. The leaf
+records both positions and states that group A and group C are absent from it.
+
+## What makes this method special
+
+Grilling cooks trout from the outside in over a dry, moderate fire, so the skin dries and crisps while
+the flesh just under it cooks in its own juices. Whole fish are protected by their skin and by the
+herbs and butter or lemon stuffed in the belly; a hinged basket or two spatulas keep the delicate fish
+from breaking when it is turned. The narrow window between tender and dry is why the records either
+watch the dorsal fin, keep the grate low, or pull at a core figure between 55 and 70 °C. The Finnish
+foil option trades the crisp skin for a gentler, slower cook.
+
+## Summary
+
+Grilling suits brown trout because the whole fish holds together on the grate and the skin crisps
+before the lean flesh dries out. The leaf holds five records: four German and Swiss records that give
+core figures from 55 to 70 °C, and one Finnish whole-fish record that cooks on gentle heat and gives no
+temperature. Groups B and D are represented; groups A and C are absent. The Finnish record was added
+on 2026-12-18.
+
+## Collection status and search log
+
+- **Created 2026-12-12; expanded 2026-12-18.** One record was added on 2026-12-18: Kaisa Nieminen's
+  *Kokonaisena grillattu taimen* in Kotiliesi (Finnish, first Group D record, non-numeric).
+- **Fetched and read (HTTP 200, 2026-12-18):** kotiliesi.fi/resepti/kokonaisena-grillattu-taimen
+  (Finnish). The four earlier records were accepted as written; no earlier URL was re-verified.
+- **Searched 2026-12-18:** Finnish terms for grilled taimen (taimen grilli, kokonaisena grillattu
+  taimen); the Kotiliesi page was accepted. Japanese (ブラウントラウト, 鱒の塩焼き) and Turkish (ızgara
+  alabalık) searches were also run: they returned restaurant or travel pages, article pages without
+  full quantities, or rainbow/salmon-trout recipes, so no Group A or Group C record was accepted.
+- **Culinary groups represented:** B (German, Swiss), D (Finnish). Groups A and C are absent.
+- **Numeric sources:** 4 of 5 (LECKER about 65 °C, Grillfürst 65 °C, BURNHARD 55–60 °C, Blick 65–70 °C).
+  The Kotiliesi record states no internal temperature.
+- **Rejected or logged:** Japanese brown-trout articles (kurashi-no.jp, magazine.tsuritickets.com) gave
+  method prose without full quantities; a Japanese grilled-trout page named rainbow trout (ニジマス);
+  Turkish grilled-trout search results were restaurant/travel pages without a full recipe.
+
+## Limits
+
+- Groups A and C are absent; no qualifying Group A or Group C grilled brown-trout recipe with full
+  quantities was found in the 2026-12-18 searches.
+- The Kotiliesi record states no temperature and no doneness cue beyond gentle heat and time.
+- All five records name the fish as trout, Forelle or taimen without a Latin species name.
+- The four earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, groups B and D.** Count gate met; analysis gate met (4 numeric of 5). Groups A and C absent. Updated 2026-12-18.
 
 ## Tree position
 
 | Field | Value |
 |-------|-------|
 | Category | `fish` |
-| Cut type folder | `white_fish/` |
+| Cut type folder | `salmonids/` |
 | Cut slug | `trout` |
 | Method slug | `grill` |
 | File | `trout-grill.md` |
-| Full path | `www/recipes/fish/white_fish/trout-grill.md` |
+| Full path | `www/recipes/fish/salmonids/trout-grill.md` |

@@ -6,7 +6,7 @@ name: Brown Trout × Oven Roast
 category: fish
 meat: salmonids
 cut_type: Salmonids
-culinary_groups: [B]
+culinary_groups: [B, C]
 rest_time_min: 0
 rest_time_max: 3
 carryover_temp_c: 2
@@ -18,7 +18,8 @@ carryover_temp_c: 2
 Whole trout roasted open in a hot oven is the fastest way to cook the fish for several people, and the
 four pages below show the same cook at four heats: 220 °C for 15 minutes in Switzerland, 220 °C for 25–35
 minutes in Germany, 200 °C for 25–30 minutes wrapped in parchment, and 150 °C for 30 minutes on a bed of
-onion and white wine in France.
+onion and white wine in France. The Turkish record added on 2026-12-18 bakes two whole fish on a clay
+tile at 200 °C for 20 minutes and is the only record that states an internal temperature, 63 °C.
 
 The pattern is the one the cut file already states. Trout is thin, so time follows thickness rather than
 weight, and the difference between a 15-minute fish and a 35-minute fish is the oven, not the recipe. The
@@ -26,24 +27,32 @@ German page with the longest cook is also the only one that wraps the fish, and 
 fish on a wet bed, both of which slow the heat down. The oven also browns the skin, which is why three of
 the four keep the fish uncovered.
 
-Only one page states a doneness rule that is not a clock and it is the eye test: white, milky eyes mean
-the fish is done, clear glassy ones mean it is not. No page in the leaf states an internal temperature.
+Three of the earlier pages give a visual cue beyond the clock: white, milky eyes (Thomas Sixt), white
+non-glassy flesh with bones that lift out (LECKER), and flesh that comes away easily (Cuisine
+Actuelle); Migusto gives only the time. The Turkish tile record adds a probe figure; the other four
+state no internal temperature.
 
 ## Styckesprofil
 
 Hel öring som rostas öppen i het ugn är det snabbaste sättet att laga fisken åt flera, och sidorna visar
 samma tillagning vid fyra värmenivåer: 220 °C i 15 minuter i Schweiz, 220 °C i 25–35 minuter i Tyskland,
 200 °C i 25–30 minuter i bakpapper, och 150 °C i 30 minuter på en bädd av lök och vitt vin i Frankrike.
-Mönstret är det som står i styckesfilen: öringen är tunn, så tiden följer tjockleken och inte vikten, och
-skillnaden mellan en fisk på 15 minuter och en på 35 är ugnen, inte receptet. Den tyska sidan med den
-längsta tiden lindar också in fisken, och den franska lägger den på en blöt bädd, vilket båda saktar ner
-värmen. Ugnen bryner skinnet, och därför är tre av fyra fiskar otäckta. Bara en sida ger ett annat prov än
-klockan, och det ärögat: vita, mjölkiga ögon betyder klar fisk, klara och glasiga betyder inte klar. Sonden
-sätts i den tjockaste delen bakom huvudet.
+Den turkiska sidan som lades till 2026-12-18 bakar två hela fiskar på en lertakplatta i 200 °C i 20
+minuter och är den enda som anger en innertemperatur, 63 °C. Mönstret är det som står i styckesfilen:
+öringen är tunn, så tiden följer tjockleken och inte vikten, och skillnaden mellan en fisk på 15 minuter
+och en på 35 är ugnen, inte receptet. Den tyska sidan med den längsta tiden lindar också in fisken, och
+den franska lägger den på en blöt bädd, vilket båda saktar ner värmen. Ugnen bryner skinnet, och därför
+är tre av fyra fiskar otäckta. Tre av de tidigare sidorna ger ett visuellt prov utöver klockan: vita,
+mjölkiga ögon (Thomas Sixt), vitt kött som inte är glasigt och ben som lossnar lätt (LECKER), och kött
+som lättar (Cuisine Actuelle); Migusto anger bara tiden. Den turkiska takplattan ger en sondmätning;
+övriga fyra anger ingen innertemperatur. Sonden sätts i den tjockaste delen bakom huvudet.
 
 ## Species scope
 
-This leaf sits under **Brown Trout / Öring** (*Salmo trutta*). The source recipes below say “trout” or “Forelle” and do not identify the species. They support the method, but they are not proof that every source used *Salmo trutta*.
+This leaf sits under **Brown Trout / Öring** (*Salmo trutta*). The source recipes below say “trout”,
+“Forelle”, “truite” or “alabalık” and do not identify the species in Latin; the Turkish page links its
+“alabalık” ingredient to a rainbow-trout entry. They support the method, but they are not proof that
+every source used *Salmo trutta*.
 
 ## Source recipes
 
@@ -143,10 +152,38 @@ This leaf sits under **Brown Trout / Öring** (*Salmo trutta*). The source recip
 
 ---
 
-## Temperature discussion
+### 5. Kiremitte Alabalık (Taste of Türkiye)
+**Inspired by**: Taste of Türkiye, "Kiremitte Alabalık" (Kocaeli usulü); https://tasteofturkiye.org/tr/recipes/kocaeli-kiremitte-alabalik/ (fetched 2026-12-18; page updated 5 December 2026; no author byline).
+**Tradition**: Turkish home cooking, Kocaeli / Maşukiye tile bake — **Culinary Group C** (Turkish).
+**Serves**: 2 · **Prep**: 15 min · **Cook**: 20 min · **Rest**: 10 min
+
+**Temperature guidance** (as the source states it):
+- Oven **200 °C**; 20 minutes
+- "derisi kızarıp en kalın yerinde iç sıcaklığı 63°C'ye ulaşana, eti çatalla kolayca ayrılana kadar" — bake until the skin is browned and the internal temperature at the thickest part reaches **63 °C (145 °F)** and the flesh separates easily with a fork
+- Rest 10 minutes; the tile holds heat and keeps cooking the fish after it leaves the oven
+
+**Ingredients**
+- 2 whole trout (alabalık), cleaned, 250 g each
+- 4 garlic cloves, crushed; ¼ cup olive oil; 1 tsp (6 g) salt; ½ tsp (1.2 g) black pepper
+
+**Method**
+1. Heat the oven to 200 °C. Oil a tile or shallow clay baking dish with 1 tbsp of the olive oil.
+2. Mix the crushed garlic with the remaining olive oil, salt and pepper in a small bowl; leave 10 minutes for the garlic to settle.
+3. Dry the fish. Brush them inside and out with the oil from the top of the bowl; spoon the garlic from the bottom into each belly.
+4. Place the fish side by side on the oiled tile and bake for 20 minutes, until the skin is browned and the internal temperature at the thickest part reaches 63 °C (145 °F) and the flesh separates easily with a fork.
+5. **Pull at 63 °C (145 °F)** at the thickest part, or when the flesh separates easily with a fork.
+6. Rest 10 minutes on the hot tile; serve hot on the tile.
+7. Final serving temperature: **not stated by source**.
+
+**What the source adds**: it is the only record in the leaf that states an internal temperature, the only Turkish record, and the first Group C record. The page links its ingredient "alabalık" to a rainbow-trout ingredient entry, so the source names trout generically rather than *Salmo trutta*.
+
+---
+
+## Temperature consensus
 
 The same fish is roasted at four heats and the times run with them: 15 minutes at 220 °C, 25–30 minutes at
 200 °C wrapped in paper, 25–35 minutes at 220 °C for 300–500 g, and 30 minutes at 150 °C on a wet bed.
+The Turkish tile record bakes at 200 °C for 20 minutes and states an internal temperature.
 
 | Source | Oven | Time | Stated internal temperature |
 |---|---|---|---|
@@ -154,19 +191,66 @@ The same fish is roasted at four heats and the times run with them: 15 minutes a
 | LECKER (German) | 200 °C, fan 180 °C | 25–30 min, wrapped in parchment | none — flesh white, bones lift |
 | Cuisine Actuelle (French) | 150 °C | 30 min, turned at 15 | none — flesh comes away easily |
 | Migusto / Migros (Swiss) | 220 °C | about 15 min for 250 g | none |
+| Taste of Türkiye (Turkish) | 200 °C on a clay tile | 20 min, rest 10 min | **63 °C (145 °F)** at the thickest part |
 
 **Consensus**: **150–220 °C, 15–35 minutes, set by the thinness of the fish and by whether it is wrapped
-or on a wet bed.** No page states an internal temperature, so the cut file's bands are not confirmed
-here; the leaf says that plainly and gives the two visual tests — white eyes and white, non-glassy flesh
-— as what the sources actually use. Groups A, C and D are absent from this leaf.
+or on a wet bed.** Four records state no internal temperature and use the eye, white flesh or the clock;
+the Turkish tile record gives the single numeric anchor, **63 °C (145 °F)**, which matches the cut file's
+`well_done` target. Groups A and D are absent from this leaf.
+
+## What makes this method special
+
+Roasting trout whole in the oven surrounds a thin fish with even dry heat, so the skin browns while the
+flesh steams gently inside its own skin and the filling in the belly. Wrapping the fish in parchment or
+setting it on a wet bed lowers the effective heat and slows moisture loss, while an open roast at 220 °C
+browns faster and cooks in about 15 minutes. Because the fish is thin, the cook is governed by thickness
+and by the covering rather than by weight. The single internal figure in the leaf shows that the centre
+reaches well-done temperatures while the skin and herbs keep the flesh moist.
+
+## Summary
+
+Oven roasting is a good match for brown trout because the whole fish cooks evenly, the skin browns, and
+the belly can be filled with lemon, herbs or garlic. The leaf holds five records from Germany, France,
+Switzerland and Turkey; four judge by time or appearance, and the Turkish tile record states an internal
+temperature of 63 °C. Groups B and C are represented; groups A and D are absent. The Turkish record was
+added on 2026-12-18.
+
+## Collection status and search log
+
+- **Created 2026-12-12; expanded 2026-12-18.** One record was added on 2026-12-18: Taste of Türkiye's
+  *Kiremitte Alabalık* (Turkish, first Group C record, first and only numeric record).
+- **Fetched and read (HTTP 200, 2026-12-18):** tasteofturkiye.org/tr/recipes/kocaeli-kiremitte-alabalik
+  (Turkish). The four earlier records were accepted as written; no earlier URL was re-verified.
+- **Searched 2026-12-18:** Turkish terms for oven-baked whole trout (fırında alabalık, kiremitte
+  alabalık); in-language Japanese (ブラウントラウト, 褐鳟 做法 烤箱) and Finnish (taimen uunissa) searches
+  returned article pages without full quantities, rainbow/salmon trout, or no qualifying oven recipe, so
+  no Group A or Group D record was accepted.
+- **Culinary groups represented:** B (German, French, Swiss), C (Turkish). Groups A and D are absent.
+- **Numeric sources:** 1 of 5 (Taste of Türkiye 63 °C / 145 °F at the thickest part). The other four state
+  no internal temperature.
+- **Rejected or logged:** Yemek Sözlük *Fırında Alabalık* (Turkish, 200 °C 20–25 min, no internal
+  temperature — duplicate Turkish tradition, so logged rather than added); US baked-trout pages found in
+  the English search (Inspired Taste, Plating Pixels and others) were not fetched or used because they
+  name rainbow trout or repeat Group B; Japanese brown-trout articles gave method prose without full
+  quantities.
+
+## Limits
+
+- Groups A and D are absent.
+- Four of five records state no internal temperature; only the Turkish tile record gives a numeric anchor.
+- The Turkish page links "alabalık" to a rainbow-trout ingredient entry and gives no author byline.
+- All five records name the fish as trout, Forelle, truite or alabalık without a Latin species name.
+- The four earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, groups B and C.** Count gate met; analysis gate not met (1 numeric of 5). Groups A and D absent. Updated 2026-12-18.
 
 ## Tree position
 
 | Field | Value |
 |-------|-------|
 | Category | `fish` |
-| Cut type folder | `white_fish/` |
+| Cut type folder | `salmonids/` |
 | Cut slug | `trout` |
 | Method slug | `oven_roast` |
 | File | `trout-oven_roast.md` |
-| Full path | `www/recipes/fish/white_fish/trout-oven_roast.md` |
+| Full path | `www/recipes/fish/salmonids/trout-oven_roast.md` |

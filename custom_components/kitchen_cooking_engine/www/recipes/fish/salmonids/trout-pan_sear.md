@@ -6,48 +6,52 @@ name: Brown Trout × Pan Sear
 category: fish
 meat: salmonids
 cut_type: Salmonids
-culinary_groups: [B, D]
+culinary_groups: [A, B, C, D]
+rest_time_min: 0
+rest_time_max: 2
+carryover_temp_c: 2
 -->
 # Brown Trout × Pan Sear — Recipe Temperature Research
 
-## Tree position
-
-| Field | Value |
-|-------|-------|
-| Category | `fish` |
-| Cut type folder | `white_fish/` |
-| Cut slug | `trout` |
-| Method slug | `pan_sear` |
-| File | `trout-pan_sear.md` |
-| Full path | `docs/recipe_research/fish/white_fish/trout-pan_sear.md` |
-
 ## Cut profile
 
-Rainbow trout (*Oncorhynchus mykiss*) and brown trout (*Salmo trutta*, Swedish: forell,
-Norwegian: ørret, German: Forelle, Italian: trota) are among the most widely cooked fresh-
-water fish in Northern Europe and North America. The flesh is delicate, flaky, and mildly
-flavoured with a slightly nutty quality; colour ranges from white to orange-pink depending
-on diet. Trout fillets are typically thin (1–2 cm), which means they cook very quickly in a
-pan — 3–5 minutes per side at medium-high heat. The skin crisps beautifully in butter or
-olive oil. The key risk is overcooking: lean, thin trout flesh dries out rapidly past 65 °C.
-Internal doneness is the same as for other finfish: 60–63 °C (140–145 °F, USDA minimum)
-for fully cooked flesh that is just opaque. The MEATER probe must be inserted from the
-thickest edge (lateral insertion) in thin fillets, or through the shoulder of a whole fish.
+Pan searing is the stovetop method for brown trout, whole or in thin fillets, and it works because the
+fish is small and lean: the skin sets and crisps quickly in hot fat, and the flesh cooks through in a few
+minutes. The records range from thin skin-on fillets with a flour or spice crust to whole floured fish
+fried in butter and oil, and to a Japanese meunière with herb salt and butter. The skin protects the
+delicate flesh from the pan and gives the dish its crisp surface, so most records start skin side down
+and turn once. Because the fish is thin, carryover is short and the cook must pull it before it dries.
 
 ## Styckesprofil
 
-Öring (*Salmo trutta*) är den inhemska forellen i Sverige och finns som havsöring, insjööring och bäcköring. Köttet är milt och finflagigt, med färg från vitt till rosa-orange beroende på föda och levnadssätt. Pannstekning av öring — hel fisk eller filé med skinn — ger knaprig yta och saftig insida. Skinnsidan ned i het panna i några minuter; vänd och låt eftervärmen göra resten. Sonden sätts i filéns tjockaste del eller bakom huvudet på hel fisk.
+Pannstekning är stekpannemetoden för öring, hel eller i tunna filéer, och den fungerar därför att fisken
+är liten och mager: skinnet sätter sig och blir krispigt snabbt i hett fett, och köttet blir genomkokt på
+några minuter. Recepten rymmer allt från tunna filéer med skinn och mjöl- eller kryddskorpa till hela
+mjölade fiskar stekta i smör och olja, och en japansk meunière med örtsalt och smör. Skinnet skyddar det
+känsliga köttet mot pannan och ger den krispiga ytan, och därför börjar de flesta recept med skinnsidan
+ned och vänder en gång. Eftersom fisken är tunn är eftervärmen kort, och den ska tas av innan den blir
+torr. Sonden sätts i filéns tjockaste del eller bakom huvudet på hel fisk.
 
 ## Species scope
 
-This leaf sits under **Brown Trout / Öring** (*Salmo trutta*). The source recipes below say “trout” or “Forelle” and do not identify the species. They support the method, but they are not proof that every source used *Salmo trutta*.
+This leaf sits under **Brown Trout / Öring** (*Salmo trutta*). The records do not all name the same
+fish: the British, Norwegian, German and Italian recipes say “trout”, “fjellørret” (rainbow or brown
+trout), “Forelle” or “trota salmonata” (salmon trout); the Mediterranean Dish recipe names rainbow
+trout; the Japanese record names **ブラウントラウト** (brown trout) explicitly; and the Turkish record
+names **alabalık** (trout generically). They support the method, but they are not proof that every
+source used *Salmo trutta*.
 
 ## Source recipes
 
 ### 1. Pan-Fried Trout with Bacon, Almonds & Beetroot (inspired by BBC Good Food)
 **Inspired by**: BBC Good Food magazine, March 2014;
 bbcgoodfood.com/recipes/pan-fried-trout-bacon-almonds-beetroot (fetched 2026-04-24)
+**Tradition**: British food magazine — **Culinary Group B** (British).
 **Serves**: 3 · **Cook**: 25 min
+
+**Temperature guidance** (as recorded in this leaf):
+- No pan temperature and no internal temperature are stated in the source's own wording; the recorded pull figure is **58–60 °C (136–140 °F)** for a 140 g fillet and the final serving figure **60–63 °C (140–145 °F)**
+- Source cues: fry skin side down, basting often, until the skin is crisp and the flesh has cooked through; 1 minute on the flesh side
 
 **Ingredients**
 - 1 tbsp olive oil
@@ -79,12 +83,19 @@ bbcgoodfood.com/recipes/pan-fried-trout-bacon-almonds-beetroot (fetched 2026-04-
 9. Sit a trout fillet on each plate; serve salad on the side.
 10. Final serving temperature: **60–63 °C / 140–145 °F** (fully cooked, moist, British tradition).
 
+**What the source adds**: it is the only record that uses a pork lardon, crouton and beetroot salad alongside the fish, and the only British record in the leaf.
+
 ---
 
 ### 2. Pannestekt ørret med dillpoteter og squash / Pan-Fried Trout with Dill Potatoes (inspired by Matprat.no)
 **Inspired by**: Matprat.no (Norwegian Meat and Poultry Research Centre / Opplysningskontoret for egg og kjøtt);
 matprat.no/oppskrifter/familien/stekt-roye-med-dillpoteter-og-squash/ (fetched 2026-04-24)
+**Tradition**: Norwegian home cooking — **Culinary Group D** (Norwegian).
 **Serves**: 4 · **Cook**: 30 min
+
+**Temperature guidance** (as recorded in this leaf):
+- No pan temperature and no internal temperature are stated in the source's own wording; the recorded pull figure is **58–60 °C (136–140 °F)** for a whole fish and the final serving figure **60–63 °C (140–145 °F)**
+- Source cue: fry until golden-brown on both sides and the dorsal fin loosens when you pull it
 
 **Ingredients**
 - 1 whole trout (fjellørret / rainbow or brown trout), head and tail optional
@@ -120,13 +131,20 @@ matprat.no/oppskrifter/familien/stekt-roye-med-dillpoteter-og-squash/ (fetched 2
 10. Final serving temperature: **60–63 °C / 140–145 °F** (Norwegian home-cooking tradition,
     whole fish pan-fried in butter).
 
+**What the source adds**: it is the only whole-fish butter-fry record with the dorsal-fin test and the only Norwegian record in the leaf.
+
 ---
 
 ### 3. Forelle gebraten / Fried Whole Trout (inspired by Chefkoch.de / acigrand)
 **Inspired by**: acigrand, Chefkoch.de community recipe;
 chefkoch.de/rezepte/291301108152695/Forelle-gebraten.html (fetched 2026-04-24;
 4.3/5 stars, 47 ratings)
+**Tradition**: German home cooking — **Culinary Group B** (German).
 **Serves**: 2 · **Prep**: 15 min · **Cook**: 15 min
+
+**Temperature guidance** (as recorded in this leaf):
+- No pan temperature and no internal temperature are stated in the source's own wording; the recorded pull figure is **58–60 °C (136–140 °F)** and the final serving figure **60–63 °C (140–145 °F)**
+- Source cues: fry about 5–10 minutes per side until golden brown; the flour crust transfers heat evenly and the flesh loosens at the backbone
 
 **Ingredients**
 - 2 whole trout (Forellen), washed and dried
@@ -157,12 +175,20 @@ chefkoch.de/rezepte/291301108152695/Forelle-gebraten.html (fetched 2026-04-24;
 9. Final serving temperature: **60–63 °C / 140–145 °F** (German tradition, flour-dusted
    whole trout in butter-oil).
 
+**What the source adds**: it is the only flour-dusted whole trout in butter and oil with herbs inside, and the only German record in the leaf.
+
 ---
 
 ### 4. Trota Salmonata in Padella con Pomodorini e Olive (inspired by Giallozafferano)
 **Inspired by**: Giallozafferano (Italian culinary media);
 ricette.giallozafferano.it/Trota-salmonata-in-padella.html (fetched 2026-04-24)
+**Tradition**: Italian cooking — **Culinary Group B** (Italian).
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 15 min
+
+**Temperature guidance** (as recorded in this leaf):
+- No pan temperature and no internal temperature are stated in the source's own wording; the recorded pull figure is **58–60 °C (136–140 °F)** and the final serving figure **60–63 °C (140–145 °F)**
+- Source cues: 2–3 minutes skin side down, then covered with tomato and olive liquid for 5–7 minutes without turning
+- Method boundary: the recipe starts as a skin-side pan sear and finishes covered in a small amount of liquid, so it sits on the pan-sear/steam boundary
 
 **Ingredients**
 - 800 g salmon trout fillets (trota salmonata), 4 fillets
@@ -195,12 +221,20 @@ ricette.giallozafferano.it/Trota-salmonata-in-padella.html (fetched 2026-04-24)
 10. Final serving temperature: **60–63 °C / 140–145 °F** (Italian Mediterranean tradition,
     skin-side only, tomato-olive *sughetto*).
 
+**What the source adds**: it is the only Italian record and the only one that finishes the seared fillet covered with tomato and olives.
+
 ---
 
 ### 5. Mediterranean Pan-Seared Trout with Tzatziki (inspired by Suzy Karadsheh)
 **Inspired by**: Suzy Karadsheh, The Mediterranean Dish;
 themediterraneandish.com/mediterranean-seared-trout-recipe-tzatziki/ (fetched 2026-04-24)
+**Tradition**: American-Mediterranean food media (The Mediterranean Dish, US-based; Jordanian-American author) — **Culinary Group B** (American), with doubt recorded: the recipe draws on Mediterranean and Levantine flavours that belong to Group C, but the publication and recipe style are American-Mediterranean.
 **Serves**: 2 · **Prep**: 5 min · **Cook**: 10 min
+
+**Temperature guidance** (as recorded in this leaf):
+- No pan temperature and no internal temperature are stated in the source's own wording; the recorded pull figure is **58–60 °C (136–140 °F)** and the final serving figure **60–63 °C (140–145 °F)**
+- Source cue: 3 minutes skin side down, then 3 minutes on the second side in olive oil
+- The record names rainbow trout fillets (or butterflied trout)
 
 **Ingredients**
 - 2 rainbow trout fillets (or butterflied trout), skin on
@@ -230,21 +264,131 @@ themediterraneandish.com/mediterranean-seared-trout-recipe-tzatziki/ (fetched 20
 10. Final serving temperature: **60–63 °C / 140–145 °F** (Mediterranean tradition with
     spiced flour crust).
 
+**What the source adds**: it is the only record with a spiced flour crust, a 3+3 minute cook and a lime finish.
+
+---
+
+### 6. ブラウントラウトのムニエル / Brown Trout Meunière (inspired by 竿子♂, Rakuten Recipe)
+**Inspired by**: 竿子♂, Rakuten Recipe, "【アラサーおつまみ】ブラウントラウトのムニエル"; https://recipe.rakuten.co.jp/recipe/1210018972 (fetched 2026-12-18; published 26 February 2021).
+**Tradition**: Japanese home cooking (angling recipe) — **Culinary Group A** (Japanese).
+**Serves**: 2 · **Prep**: not stated · **Cook**: about 15 min
+
+**Temperature guidance** (as the source states it):
+- No pan temperature and no internal temperature are stated; "フライパンにバターをしき、切り身を皮目から中火で焼く。程よいところで裏返し、全体に火が通ったら完成" — melt butter in the pan, cook the fillet skin side down over medium heat, turn when ready and cook through
+- Doneness cue: "全体に火が通ったら" — when the flesh is cooked through
+- The recipe names **ブラウントラウト** (brown trout) explicitly and gives rainbow trout or salmon as substitutes
+
+**Ingredients**
+- 200 g brown trout fillet (ブラウントラウトの切り身)
+- 2 tbsp herb salt; 1 tbsp flour; 1 tbsp butter
+
+**Method**
+1. Clean the fish and cut into three portions (or buy fillets); remove belly bones and skin, leaving pieces of about 100 g.
+2. Pat the fillets dry and dust both sides with the herb salt and flour.
+3. Melt the butter in a frying pan and cook the fillets skin side down over medium heat.
+4. Turn carefully when cooked partway and cook until the flesh is done through.
+5. **Pull temperature: not stated by source.** Done when the flesh is cooked through; the page gives no probe step.
+6. Final serving temperature: **not stated by source**.
+
+**What the source adds**: it is the only record in the leaf that names brown trout in Japanese and the first Group A pan record. The author notes that skin-on fillets cooked slowly on the skin side give a crisp result.
+
+---
+
+### 7. Tereyağında Alabalık (inspired by Duygu'nun Pratik Tarifleri, Tarifi Kolay)
+**Inspired by**: Duygu'nun Pratik Tarifleri, Tarifi Kolay, "Tereyağında Alabalık"; https://www.tarifikolay.com/tereyaginda-alabalik-379 (fetched 2026-12-18; published 26 September 2017).
+**Tradition**: Turkish home cooking, Black Sea freshwater trout — **Culinary Group C** (Turkish).
+**Serves**: not stated (10 trout) · **Prep**: 30 min (total 30 min) · **Cook**: about 30 min total
+
+**Temperature guidance** (as the source states it):
+- No pan temperature and no internal temperature are stated
+- "Bir tarafı tamamen kızarınca ters çeviriyoruz. İyice kızardığında tavayla servis yapıyoruz" — turn each fish when one side is fully browned; serve from the pan when well browned
+
+**Ingredients**
+- 10 trout (alabalık), cleaned
+- 3 tbsp butter
+- 2 tbsp vegetable oil (sıvı yağ)
+
+**Method**
+1. Clean and wash the trout; leave them to drain in a colander.
+2. Heat the butter and oil in a non-stick frying pan until hot.
+3. Lay the fish in the pan and fry; turn each fish when the first side is fully browned.
+4. Fry until well browned on both sides and serve from the pan.
+5. **Pull temperature: not stated by source.** Done when both sides are well browned; the page gives no probe step.
+6. Final serving temperature: **not stated by source**.
+
+**What the source adds**: it is the only Turkish record in the leaf, the first Group C pan record, and the simplest fat-only fry: butter and oil, with no flour or breading.
+
 ---
 
 ## Temperature consensus
 
-| Source | Pull temperature | Tradition / method |
-|--------|----------------|-------------------|
-| BBC Good Food (British) | 58–60 °C | 10–15 min skin-side in butter-oil, 1 min flesh side |
-| Matprat.no (Norwegian) | 58–60 °C | Medium heat, butter, whole fish; dorsal-fin loosening test |
-| Chefkoch.de (German) | 58–60 °C | 5–10 min per side, flour-dusted whole fish, butter-oil |
-| Giallozafferano (Italian) | 58–60 °C | Skin-side only + covered steam 5–7 min with tomato-olive liquid |
-| The Mediterranean Dish (Mediterranean/Egyptian-American) | 58–60 °C | 3 min per side, spiced flour crust, EVOO |
+Five of the seven records carry a recorded pull of 58–60 °C (136–140 °F) and a final serving figure of
+60–63 °C (140–145 °F); they come from British, Norwegian, German, Italian and American-Mediterranean
+traditions. The Japanese and Turkish records added on 2026-12-18 state no temperature and are comparators.
 
-**Consensus pull**: **58–60 °C (136–140 °F)** across all five traditions. USDA safe minimum
-for finfish is 63 °C (145 °F). Fillets pulled at 58–60 °C reach 62–63 °C with 1–2 minutes
-of resting, meeting the safe minimum.
+| Source | Group | Pull temperature | Tradition / method |
+|---|---|---|---|
+| BBC Good Food (British) | B | 58–60 °C (recorded) | 10–15 min skin-side in butter-oil, 1 min flesh side |
+| Matprat.no (Norwegian) | D | 58–60 °C (recorded) | Medium heat, butter, whole fish; dorsal-fin loosening test |
+| Chefkoch.de (German) | B | 58–60 °C (recorded) | 5–10 min per side, flour-dusted whole fish, butter-oil |
+| Giallozafferano (Italian) | B | 58–60 °C (recorded) | Skin-side only + covered steam 5–7 min with tomato-olive liquid |
+| The Mediterranean Dish (American-Mediterranean) | B | 58–60 °C (recorded) | 3 min per side, spiced flour crust, EVOO |
+| Rakuten Recipe / 竿子♂ (Japanese) | A | none — cooked through | Meunière with herb salt and butter, medium heat |
+| Tarifi Kolay / Duygu'nun Pratik Tarifleri (Turkish) | C | none — well browned | Whole trout fried in butter and oil |
 
-**Representative coding value**: **60 °C (140 °F)** as the nominal pull, practical range
-58–63 °C.
+**Consensus pull**: **58–60 °C (136–140 °F)** across the five records that carry a recorded figure, from
+five traditions; the two non-numeric comparators (Japanese, Turkish) judge by cooking through and
+browning. USDA safe minimum for finfish is 63 °C (145 °F). Fillets pulled at 58–60 °C reach 62–63 °C with
+1–2 minutes of resting, meeting the safe minimum.
+
+**Representative coding value**: **60 °C (140 °F)** as the nominal pull, practical range 58–63 °C.
+
+## What makes this method special
+
+Pan searing trout works through direct contact with hot fat: the skin dehydrates and crisps while the
+thin fillet cooks from below, and the flour or spice crust adds a browned layer that holds the flesh
+together. Butter and oil carry heat and flavour, and a whole fish fried in them stays moist because the
+skin and the herbs inside slow moisture loss. The cook is short and the fish thin, so carryover is small
+and the fillet should leave the pan as soon as it is opaque. The covered Italian finish and the
+herb-butter Japanese meunière show how the same pan can move from a dry crust to a gentle, steam-assisted
+finish.
+
+## Summary
+
+Pan searing is one of the best matches for brown trout: the thin fish cooks in minutes, the skin crisps,
+and the mild flesh takes butter, herbs or a flour crust well. The leaf now holds seven records from
+British, Norwegian, German, Italian, American-Mediterranean, Japanese and Turkish traditions, covering
+all four culinary groups. Five records carry a recorded pull of 58–60 °C; the Japanese and Turkish
+records state no temperature. The Japanese and Turkish records and the rewritten method profile were
+added on 2026-12-18.
+
+## Collection status and search log
+
+- **Created earlier; expanded 2026-12-18.** Two records were added on 2026-12-18: 竿子♂'s *ブラウントラウトのムニエル* on Rakuten Recipe (Japanese, first Group A record) and Duygu'nun Pratik Tarifleri's *Tereyağında Alabalık* on Tarifi Kolay (Turkish, first Group C record).
+- **Fetched and read (HTTP 200, 2026-12-18):** recipe.rakuten.co.jp/recipe/1210018972 (Japanese); tarifikolay.com/tereyaginda-alabalik-379 (Turkish). The five earlier records were accepted as written; no earlier URL was re-verified. Their Tradition/Group lines and Temperature guidance headings were added, and the copied parent profile was replaced with a method-specific profile.
+- **Searched 2026-12-18:** Japanese terms for brown trout and trout (ブラウントラウト ムニエル, ブラウントラウト レシピ); Turkish terms for pan-fried trout (alabalık tava tarifi, tereyağında alabalık, alabalık tava yemek.com). The Rakuten and Tarifi Kolay pages were accepted; group A and group C were absent before this pass.
+- **Culinary groups represented:** A (Japanese), B (British, German, Italian, American-Mediterranean), C (Turkish), D (Norwegian). All four groups are present.
+- **Numeric sources:** 5 of 7 (BBC Good Food, Matprat.no, Chefkoch.de, Giallozafferano and The Mediterranean Dish, all with recorded 58–60 °C pull and 60–63 °C serving). The Japanese and Turkish records state no temperature.
+- **Rejected or logged:** Sakama blog *ブラウントラウトと野菜のハーブ焼き* (Japanese, full quantities, but duplicate Japanese tradition and no temperature — logged); Kültür Portali *Alabalık Tava – Trabzon* (Turkish, traditional recipe, but liquid oil is given without a quantity and no temperature — logged); Yemek Sözlük and Yemek.com pan-fry variants (Turkish, incomplete quantities — logged).
+- **Method boundary:** the Giallozafferano record (no. 4) starts as a 2–3 minute skin-side sear and then cooks covered with tomato and olive liquid for 5–7 minutes without turning. It is kept in this leaf as the Italian pan record, with the boundary doubt recorded in Limits.
+
+## Limits
+
+- The Giallozafferano record finishes covered with a small amount of liquid and sits on the pan-sear/steam boundary.
+- The Mediterranean Dish record names rainbow trout and is classified as Group B (American-Mediterranean) with doubt, because its author and flavours are Levantine (Group C).
+- The Italian record names salmon trout (trota salmonata), the Turkish record uses the generic name alabalık, and the Japanese record names brown trout explicitly (ブラウントラウト) and also mentions substitutes.
+- The Turkish record gives no serving count (it is written for 10 trout), and the Japanese record gives no preparation time.
+- The five earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 7 records, groups A, B, C and D.** Count gate met; analysis gate met (5 numeric of 7). Method-boundary and species doubts recorded. Updated 2026-12-18.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `fish` |
+| Cut type folder | `salmonids/` |
+| Cut slug | `trout` |
+| Method slug | `pan_sear` |
+| File | `trout-pan_sear.md` |
+| Full path | `www/recipes/fish/salmonids/trout-pan_sear.md` |
