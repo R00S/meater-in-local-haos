@@ -6,6 +6,7 @@ name: Goat Chop × Grill
 category: game
 meat: goat
 cut_type: Goat
+culinary_groups: [A, B, C]
 -->
 # Goat Chop × Grill — Recipe Temperature Research
 
@@ -123,6 +124,24 @@ Getkotlett på grill ska ha hög direkt värme och kort tid: kotletten är liten
 
 ---
 
+### 5. Katie at the Kitchen Door (US blog, Oman-inspired; adapted from Bruce Aidells) — Mint-and-Sumac Grilled Goat Chops with Tahini Sauce
+**Inspired by**: https://katieatthekitchendoor.com/2014/03/09/a-trip-to-oman-mint-and-sumac-grilled-goat-chops-with-tahini-sauce (fetched 2026-12-18, published 2014-03-09). Katie at the Kitchen Door (US food blog; the post is written by Trevor about a meal in **Muscat, Oman**, and the recipe is adapted from Bruce Aidells' *The Great Meat Cookbook*). Omani/Arabic grill tradition — **Culinary Group C** source. **Adaptation flag**: the recipe is an American cookbook adaptation inspired by a mixed tabletop grill of kebabs, lamb sausage and goat chops eaten in Oman, so the spice rub is a US cookbook formula written from that meal. The page publishes no Arabic or Omani name for the dish.
+**Serves**: 2 · **Prep/Marinate**: about 2 h in the fridge · **Cook**: about 10 min · **Rest**: a couple of minutes
+
+**Ingredients**
+- For the chops: 2 small garlic cloves, peeled and chopped; ½ cup parsley, chopped; 2 tbsp fresh mint, chopped; 1 tbsp sumac; 2 tbsp olive oil; 1 tsp salt; 1 tsp ground black pepper; ½ tsp cayenne pepper; 2 tsp sweet Hungarian paprika; 1 tsp ground cumin; 1 tsp turmeric; 1 tsp fennel seeds; ⅛ tsp ground cinnamon
+- 4–6 small goat chops (about 1 lb / 450 g in total)
+- For the tahini sauce: 2 tbsp tahini; 3 tbsp fresh lemon juice; 3 tbsp extra-virgin olive oil; 1 tbsp water (or more if needed); salt
+
+**Method**
+1. In a mortar and pestle, grind the olive oil, garlic, mint, parsley, sumac and fennel to a rough paste with no large chunks. Add the remaining spices and mix to a uniform consistency.
+2. Trim the chops of any silver skin or ragged edges, then coat them with the rub. Leave covered in the fridge **about 2 hours**.
+3. For the tahini sauce, whisk the tahini, lemon juice, olive oil and water until smooth and lump-free; it should have a syrupy consistency. Season with salt.
+4. Grill the chops over **medium-high heat for about 5 minutes per side for medium-rare (125–130 °F internal temperature)** — the source's own figure.
+5. Rest the chops **a couple of minutes** after removing from the heat, then drizzle with the tahini sauce. Final serving temperature: **not stated beyond the pull figure**.
+
+---
+
 ## Temperature consensus
 
 | Source | Tradition | Fire | Published doneness evidence |
@@ -131,24 +150,28 @@ Getkotlett på grill ska ha hög direkt värme och kort tid: kotletten är liten
 | Butter Over Bae (Pakistan) | Pakistani *chaap*, steamed then charred | grill pan, high heat | **No number** — fork test, then char |
 | Forager Chef (US) | US dry-brine, hot grate | hot grill, 3–4 min/side | **130 °F (54 °C)** medium-rare–medium; **135 °F (57 °C)** medium–medium-well |
 | Viet World Kitchen (Vietnam) | Vietnamese galangal–lemongrass paste, high direct heat | high grill, 6–8 min, moved often | **No number** — "nick the flesh to test"; author aims for **medium rare** |
+| Katie at the Kitchen Door (Oman-inspired, adapted from Bruce Aidells) | Omani/Arabic grill, mint–sumac rub, tahini sauce | medium-high grill, ~5 min/side | **125–130 °F (52–54 °C)** internal for medium-rare |
 
-Only one of the four records publishes a pull temperature, and its labels sit **lower** than the
-US convention: the same chef calls 130 °F "medium-rare to medium" and 135 °F "medium to
-medium-well". The two silent records are just as informative in a different way — both judge
-doneness by **touch or by a fork**, and both describe the finished chop as pink inside (Italy) or
-fork-tender before charring (Pakistan), which places them in the same 54–60 °C territory rather
+Two of the five records publish a pull temperature, and both sit **lower** than the
+US convention: the US chef calls 130 °F "medium-rare to medium" and 135 °F "medium to
+medium-well", and the Omani-inspired record calls 125–130 °F "medium-rare". The three silent
+records are just as informative in a different way — they judge
+doneness by **touch, by a fork or by a nick in the flesh**, and the Italian and Pakistani records
+describe the finished chop as pink inside (Italy) or
+fork-tender before charring (Pakistan), which places them in the same 52–60 °C territory rather
 than the 68–74 °C range the cut's old profile claimed. Mapping to the engine: this corpus lands
 in the `medium_rare` and `medium` bands (52–63 °C), **not** in `well_done` (68–77 °C), and that
 disagreement with the cut's `recommended_doneness` is recorded in the hub rather than papered
 over. `recommended_doneness` for this method: **`medium_rare`** (52–57 °C) for thin rib chops,
-moving to `medium` for thicker loin chops. The Vietnamese record joins the two silent ones and
-makes the pattern stronger: three of four kitchens grill a small chop for 6–10 minutes and finish it
-by eye, and the only thermometer in the leaf belongs to the US dry-brine recipe.
+moving to `medium` for thicker loin chops. The Vietnamese and Omani records join the silent
+ones and make the pattern stronger: four of five kitchens grill a small chop for 6–10 minutes and
+finish it by eye or with a thermometer, and the two thermometers in the leaf belong to the US
+dry-brine recipe and the Omani-inspired mint-and-sumac recipe.
 
 ## What makes this method special
 
 Grilling a goat chop is a race between crust and centre on a piece of meat with almost no fat
-buffer. The three records solve it in three different ways, and the differences are the method's
+buffer. The five records solve it in different ways, and the differences are the method's
 craft. The Italian record sears over a heap of coals and then **retreats to a thin coal bed** to
 finish — a two-zone fire built specifically because the chops are small enough to burn before they
 are done, and it leaves the marinade on for the crust. The Pakistani record inverts the order
@@ -161,9 +184,13 @@ the chop as a small piece of meat: the paste carries **no acid at all** — gala
 garlic, shallot, sesame, fish sauce and a little brown sugar — and the work of tenderising is left to
 the aromatics and to a short, hot cook, not to a marinade that partly cooks the surface. It is also
 the only record that says out loud what to do when you are unsure: **nick the flesh and look**.
-What all four share is that the grill is used at high heat for a very short time and that none of
+The Omani-inspired record adds a fifth idea — a **fresh herb-and-spice rub** (mint, parsley, sumac,
+garlic, fennel, paprika, cumin, turmeric and cinnamon) ground to a rough paste, rested two hours in
+the fridge, then grilled about five minutes a side and finished with a lemon-tahini sauce — and it
+is the only record in the leaf that calls the pull temperature for **medium-rare at 125–130 °F**.
+What all five share is that the grill is used at high heat for a very short time and that none of
 them trusts the clock: the signals are finger pressure, a fork, a nick in the flesh, or a thermometer
-pulled 5 °F under target. The flare-up risk from rendering fat is the one hazard two of them name
+pulled just below target. The flare-up risk from rendering fat is the one hazard two of them name
 explicitly.
 
 ## Summary
@@ -172,7 +199,17 @@ Grill goat chops hot and fast — 2–4 minutes a side on a 2.5 cm chop — over
 crust forms before the lean centre overshoots. Marinate 1½–2 hours in lemon, garlic, oregano and
 olive oil, or dry-brine overnight and grill bare; either way pull at 130–135 °F and rest five minutes. The Pakistani route simmers the chops first and only chars them at the end; the
 Vietnamese route coats them in a galangal–lemongrass paste for an hour or two and grills them hard
-for 6–8 minutes. Every source judges doneness by touch, fork, a nick in the flesh or a thermometer,
+for 6–8 minutes. The Omani-inspired route rubs the chops with mint, sumac and warm spices, rests
+them two hours, grills them about five minutes a side to 125–130 °F and serves them with a
+tahini-lemon sauce. Every source judges doneness by touch, fork, a nick in the flesh or a thermometer,
 and every one of them expects pink.
 
-> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Four fully saved source recipes (The Splendid Table, Butter Over Bae, Forager Chef, Viet World Kitchen). The 4–6-source collection gate is **met**; the four-distinct-tradition gate is **met** (Italy, Pakistan, US, Vietnam) and the leaf now spans Culinary Groups A and B. Temperature evidence is thin and honestly so: only one of the four publishes a pull figure (130/135 °F) and the other three are finger, fork and nick-the-flesh records, quoted verbatim with their own words. **Integrity work this leaf carries**: the file it replaces contained three records that do not survive a check — a BBC Good Food page cited as a goat-chop recipe but actually a slow-cooked **pulled shoulder kebab** (a different cut), an African Bites link to a **lamb-chop** recipe presented as goat, and a Caribbean Pot URL that was the site's homepage rather than a recipe; all three also carried the same invented **72–74 °C pull**, and the whole leaf was a near-copy of the pan_sear leaf's profile. All of it is retracted; nothing here is inherited. Uncounted reference: BillyDoe Meats' grilling guide (450–500 °F grate, 2–3 min/side, pull 135–140 °F medium-rare, 145 °F medium, rest 3 min, two-zone method) — fetched this pass, a producer guide without ingredient quantities. Culinary Groups covered here: A (Pakistan), B (Italy, US); Group C is absent cut-wide and Group D is absent too (recorded in the hub). Leaf rewritten 2026-10-26.
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Five fully saved source recipes (The Splendid Table, Butter Over Bae, Forager Chef, Viet World Kitchen, Katie at the Kitchen Door). The 4–6-source collection gate is **met**; the distinct-tradition gate is **met** (Italy, Pakistan, US, Vietnam, Omani-inspired) and the leaf now spans Culinary Groups A, B and C. Temperature evidence is thin and honestly so: only two of the five publish a pull figure (130/135 °F US; 125–130 °F Omani-inspired) and the other three are finger, fork and nick-the-flesh records, quoted verbatim with their own words. **Integrity work this leaf carries**: the file it replaces contained three records that do not survive a check — a BBC Good Food page cited as a goat-chop recipe but actually a slow-cooked **pulled shoulder kebab** (a different cut), an African Bites link to a **lamb-chop** recipe presented as goat, and a Caribbean Pot URL that was the site's homepage rather than a recipe; all three also carried the same invented **72–74 °C pull**, and the whole leaf was a near-copy of the pan_sear leaf's profile. All of it is retracted; nothing here is inherited. Uncounted reference: BillyDoe Meats' grilling guide (450–500 °F grate, 2–3 min/side, pull 135–140 °F medium-rare, 145 °F medium, rest 3 min, two-zone method) — fetched this pass, a producer guide without ingredient quantities. Culinary Groups covered here: A (Pakistan, Vietnam), B (Italy, US), C (Omani-inspired); Group D is absent (recorded in the hub). Record 5 added 2026-12-18; leaf rewritten 2026-10-26.
+
+## Collection status and search log
+
+- **Created earlier; expanded 2026-12-18.** One record was added on 2026-12-18: Katie at the Kitchen Door *Mint-and-Sumac Grilled Goat Chops with Tahini Sauce* (Omani-inspired, Group C, first Group C record in this leaf). The earlier four records were accepted as written; no earlier URL was re-verified.
+- **Fetched and read (HTTP 200, 2026-12-18):** katieatthekitchendoor.com/2014/03/09/a-trip-to-oman-mint-and-sumac-grilled-goat-chops-with-tahini-sauce (published 2014-03-09; recipe adapted from Bruce Aidells' *The Great Meat Cookbook*).
+- **Searched 2026-12-18 (Group C/D and missing traditions):** English *grilled goat chops recipe Moroccan*, *Turkish grilled goat chops recipe*, *jerk goat chops recipe grilled*, *Caribbean grilled goat chops recipe*, *South African braai goat chops recipe*, *Nigerian grilled goat chops recipe* — found the Omani-inspired record (counted) and Kitchen Exile's Nigerian suya grilled goat chops; Group D searches returned no qualifying goat-chop recipe.
+- **Logged but not counted:** Kitchen Exile *Suya grilled goat chops* (2022-01-07; Nigerian/West African suya tradition, 8 kid goat chops, suya rub with gram quantities, direct 200 °C, 2 min/side for medium-rare — an unsigned blog post with no named human author, no numbered steps and no internal temperature; not counted to keep the leaf at five); Classic Bakes *Grilled Goat Meat Recipe* (2026-03-15; jerk goat loin, no named author, content-farm pattern, no temperature — rejected); CaribbeanPot *Succulent Grilled Leg of Goat* (2018-08-16; different cut — leg); Woolworths TASTE *Braaied mutton chops* (2022-11-15; mutton, not goat); IOL *Spicy fried goat chops* (2016-11-13; fried, not grilled); unescoref.org *Asun* (2026-06-01; boiled then grilled chunks, not chops); Sekai Gohan *Nyama Choma* (2026-10-22; unsourced large bone-in goat pieces, not chops).
+- **Culinary groups represented:** A (Pakistan, Vietnam), B (Italy, US), C (Omani-inspired). Group D absent.
