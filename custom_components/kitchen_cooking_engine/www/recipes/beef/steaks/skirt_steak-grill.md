@@ -6,6 +6,7 @@ name: Skirt Steak × Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, C, D]
 -->
 # Skirt Steak × Grill — Recipe Temperature Research
 
@@ -116,6 +117,28 @@ På gasolgrill kräver mellangärdet maximal direkt värme: alla brännare på h
 5. **Pull at 52–54 °C (126–130 °F).** Ottolenghi's standard: medium-rare.
 6. Rest 5 minutes. Slice thin on a bias; drizzle with pomegranate dressing. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, Middle Eastern tradition).
 
+### 6. Balsamicomarinerad skirt steak med grillad krossad potatis och olivaioli (Weber Sverige)
+**Source**: Weber Sverige, *Balsamicomarinerad skirt steak med grillad krossad potatis och olivaioli*, https://www.weber.com/SE/sv/grillrecept/biff/balsamicomarinerad-skirt-steak-med-grillad-krossad-potatis-och-olivaioli/weber-2002951.html (published 2020-05-25)
+**Serves**: 4 · **Prep**: 15 min (+30 min–2 h marinade) · **Cook**: 15 min · **Rest**: 3–5 min
+
+**Ingredients**
+- 2 skirt steaks, about 350 g each (700 g total), excess fat trimmed
+- Marinade: 5 tbsp (75 ml) aged balsamic vinegar; 4 tbsp (60 ml) extra-virgin olive oil; 4 tbsp chopped fresh rosemary leaves
+- Potatoes: 500 g small potatoes; 2 tbsp (30 ml) extra-virgin olive oil; kosher salt and freshly ground black pepper
+- Aioli: 125 ml good-quality mayonnaise; 1 tbsp black olive tapenade; 1 tsp fresh lemon juice; 1 tsp pressed garlic
+
+**Method**
+1. Whisk the marinade ingredients in a large bowl or dish. Cut the steaks into 30 cm lengths, coat them, cover, and keep cool for at least 30 minutes or up to 2 hours.
+2. Boil the potatoes in heavily salted water (100 g salt per 240 ml water) until tender, 20–30 minutes. Drain and cool until easy to handle, press each to about 2 cm thick, brush with oil and season.
+3. Mix the aioli ingredients in a bowl, cover, and keep cool until serving.
+4. Preheat the grill on high heat for 15–20 minutes with the lid closed, then brush the grate clean. Set up for direct high heat at 230–290 °C.
+5. Take the steaks out of the marinade, pat dry and season both sides with salt and pepper. Grill over direct high heat with the lid closed as much as possible until the desired doneness, 6–8 minutes for medium rare, turning once. Grill the potatoes alongside for about 5 minutes until coloured and crisp, turning once.
+6. Rest the steak 3–5 minutes, slice diagonally into ½ cm slices, and serve with the potatoes and aioli.
+
+**Pull / target**: **not stated by source** — the source gives no probe step or internal temperature; 6–8 minutes for medium rare at 230–290 °C grill heat is its doneness cue. Final serving temperature: **not stated**.
+
+**Why it belongs here**: the first Group D record in this leaf; a Swedish Weber recipe for skirt steak with full quantities, numbered steps, direct-grill heat and time cue, but no internal temperature.
+
 ---
 
 ## Temperature consensus
@@ -127,10 +150,11 @@ På gasolgrill kräver mellangärdet maximal direkt värme: alla brännare på h
 | 3. Francis Mallmann | Argentine-Brazilian | *jugoso* | 50–52 °C | 54–56 °C |
 | 4. Steven Raichlen | American barbecue | medium-rare | 52–54 °C | 55–57 °C |
 | 5. Ottolenghi and Tamimi | Middle Eastern | medium-rare | 52–54 °C | 55–57 °C |
+| 6. Weber Sverige | Swedish | medium-rare (6–8 min) | not stated | not stated |
 
 Four records pull at **52–54 °C** and serve at 55–57 °C; Mallmann's *jugoso* record pulls 2 °C lower and serves at 54–56 °C.
-The leaf's own note puts the pull at 49–54 °C with 4–5 °C of carryover, which is the same arithmetic every record uses. No
-page names medium or well done.
+The Swedish Weber record gives a grill temperature of 230–290 °C, 6–8 minutes for medium-rare and a 3–5 minute rest, but no
+internal temperature. No page names medium or well done.
 
 ## What makes this method special
 
@@ -141,4 +165,26 @@ against the grain and serves it immediately, because the cut toughens as it stan
 ## Summary
 
 Grilling is the skirt's most common method here, one band at 52–54 °C pulled and 55–57 °C served, with the Argentine record
-2 °C lower. Groups B and C are present; A and D are missing.
+2 °C lower and the Swedish record adding a time cue from Group D. Groups B, C and D are present; A is missing.
+
+
+## Method boundary
+
+This leaf covers general and gas-grill skirt steak recipes where the grill is the heat source. Charcoal-only and live-coals
+recipes belong in `skirt_steak-charcoal_grill.md`.
+
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-18. Searched 2026-12-18 in Swedish (`mellangärde grillat recept`, `skirt steak recept`), Japanese (`牛ハラミ グリル レシピ`) and Polish/Russian (`skirt steak przepis patelnia`, `скёрт стейк рецепт`). Accepted Weber Sverige (Swedish Group D). The Broil King Sverige Swedish Banh Mi page (2025-04-02) was also fetched and has full quantities and numbered steps, but is non-numeric and repeats the same Swedish tradition, so it was not added. Rejected/not used: pages without full quantities or numbered steps, recipes for flank or ribeye, and fuel-unspecified grills. No qualifying Group A grill recipe was found.
+- **Limits:** record 6 is non-numeric (time and grill heat only); records 1–5 are book citations. The leaf has 6 records, 5 numeric and one non-numeric; Group A remains open.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `skirt_steak` |
+| Method slug | `grill` |
+
+> ⚠️ **PARTIAL RESEARCH — Group A is open; counts are recorded in the cut file.**
