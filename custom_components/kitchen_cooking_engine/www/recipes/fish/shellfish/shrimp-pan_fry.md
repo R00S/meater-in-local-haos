@@ -6,6 +6,7 @@ name: Shrimp × Pan Fry
 category: fish
 meat: shellfish
 cut_type: Shellfish
+culinary_groups: [A, B, C, D]
 -->
 # Shrimp × Pan Fry — Recipe Temperature Research
 
@@ -21,6 +22,7 @@ Räkor är färdiga på ett par minuter i en het panna, och det är hela utmanin
 
 ### 1. Sautéed Shrimp in Garlic Butter (inspired by Julia Child)
 **Inspired by**: Julia Child, *The Way to Cook* (Alfred A. Knopf, 1989)  
+**Tradition / Group**: French (Culinary Group B) · **Fetch date**: book citation, not fetched
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 4–5 min · **Rest**: 1 min
 
 **Ingredients**
@@ -49,6 +51,7 @@ Räkor är färdiga på ett par minuter i en het panna, och det är hela utmanin
 
 ### 2. Spicy Garlic Sautéed Shrimp (inspired by Nobu Matsuhisa)
 **Inspired by**: Nobu Matsuhisa and Mark Edwards, *Nobu: The Cookbook* (Kodansha International, 2001)  
+**Tradition / Group**: Japanese (Culinary Group A) · **Fetch date**: book citation, not fetched
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 3–4 min · **Rest**: 1 min
 
 **Ingredients**
@@ -78,6 +81,7 @@ Räkor är färdiga på ett par minuter i en het panna, och det är hela utmanin
 
 ### 3. Prawns with Harissa and Preserved Lemon (inspired by Yotam Ottolenghi)
 **Inspired by**: Yotam Ottolenghi and Sami Tamimi, *Jerusalem* (Ebury Press, 2012)  
+**Tradition / Group**: Levantine (Culinary Group C) · **Fetch date**: book citation, not fetched
 **Serves**: 4 · **Prep**: 15 min (+1 h marinade) · **Cook**: 4–5 min · **Rest**: 1 min
 
 **Ingredients**
@@ -104,6 +108,7 @@ Räkor är färdiga på ett par minuter i en het panna, och det är hela utmanin
 
 ### 4. Pan-Fried King Prawns with Ginger and Spring Onion (inspired by Rick Stein)
 **Inspired by**: Rick Stein, *Far Eastern Odyssey* (BBC Books, 2009)  
+**Tradition / Group**: Cantonese (Culinary Group A) · **Fetch date**: book citation, not fetched
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 4–5 min · **Rest**: 1 min
 
 **Ingredients**
@@ -131,6 +136,7 @@ Räkor är färdiga på ett par minuter i en het panna, och det är hela utmanin
 
 ### 5. Chilli and Lime Sautéed Prawns (inspired by Donna Hay)
 **Inspired by**: Donna Hay, *Simple Dinners* (HarperCollins Australia, 2011)  
+**Tradition / Group**: Australian (Culinary Group B) · **Fetch date**: book citation, not fetched
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 3–4 min · **Rest**: 1 min
 
 **Ingredients**
@@ -157,6 +163,7 @@ Räkor är färdiga på ett par minuter i en het panna, och det är hela utmanin
 ### 6. Heta räkor (ICA)
 
 **Inspired by**: ICA, [Heta räkor](https://www.ica.se/recept/heta-rakor-730314) (fetched 2026-12-14)
+**Tradition / Group**: Swedish (Culinary Group D) · **Fetch date**: 2026-12-14
 **Serves**: 4 · **Prep**: 10 min · **Cook**: "hastigt" (briefly) · **Rest**: none stated
 
 **Ingredients**
@@ -184,6 +191,7 @@ Räkor är färdiga på ett par minuter i en het panna, och det är hela utmanin
 ### 7. Prawns Koh Phi Phi (Köket.se, from *Halv åtta hos mig*)
 
 **Inspired by**: Alexander, Eskilstuna, [Prawns Koh Phi Phi](https://www.koket.se/alexander---eskilstuna/forratt/fisk-och-skaldjur/prawns-koh-phi-phi) (fetched 2026-12-14). Thai-inspired, from the TV programme *Halv åtta hos mig*; the site states that amateur cooks composed the recipe and that it cannot vouch for it.
+**Tradition / Group**: Swedish / Thai-inspired (Culinary Group D) · **Fetch date**: 2026-12-14
 **Serves**: 4–6 · **Prep**: 20 min · **Cook**: about 4 min · **Rest**: none stated
 
 **Ingredients**
@@ -207,14 +215,45 @@ Räkor är färdiga på ett par minuter i en het panna, och det är hela utmanin
 
 ---
 
+### 8. Karides Tava (Selin Hıdır, Lezzet)
+
+**Inspired by**: Selin Hıdır, [Karides Tava](https://www.lezzet.com.tr/yemek-tarifleri/diger-tarifler/kizartma-tarifleri/karides-tava) (updated 2023-02-03; fetched 2026-12-18)
+**Tradition / Group**: Turkish (Culinary Group C) · **Fetch date**: 2026-12-18
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 10 min · **Rest**: none stated
+
+**Ingredients**
+- 600 g jumbo shrimp
+- 2 garlic cloves
+- 3 tbsp butter
+- 2 red peppers
+- 1 tbsp soy sauce
+- ¼ bunch parsley
+- 1 lemon
+- 1 tsp freshly ground black pepper
+
+**Method**
+1. Wash the shrimp well, carefully remove the shells below the head, and pull out the vein with a toothpick.
+2. Wash the shrimp again and dry them with paper towels.
+3. Grate the lemon zest and finely chop the parsley and garlic; slice the red peppers into small pieces.
+4. Melt the butter in a pan, add the garlic and sauté.
+5. Add the shrimp and sauté, then add the red pepper and keep stirring.
+6. Near the end of cooking, add the lemon zest, soy sauce, parsley and black pepper and stir.
+7. Serve hot.
+
+**Pull temperature: not stated by source.** Published cue: sauté until the shrimp are cooked through; the source gives no internal temperature.
+**Probe and endpoint**: no probe step and no internal temperature.
+Final serving temperature: **not stated by source**.
+
+---
+
 ## What makes this method special
 
-Pan frying is the method that gives shrimp its crust, and the leaf spans five culinary traditions that
-use it for five different ends: garlic butter and wine (Child, French), soy, sake and mirin with the
+Pan frying is the method that gives shrimp its crust, and the leaf spans eight culinary traditions that
+use it for different ends: garlic butter and wine (Child, French), soy, sake and mirin with the
 shell left on (Nobu, Japanese), harissa and preserved lemon (Ottolenghi, Levantine), the Cantonese wok
 with ginger and spring onion (Stein), chilli and lime over jasmine rice (Hay, Australian), and a hot
-chilli-garlic oil poured over at the end (ICA), plus a Thai-spiced wok version (Köket). The shared
-technique is identical in all seven: dry the shrimp, use a very hot pan, keep them in one layer or fry in
+chilli-garlic oil poured over at the end (ICA), a Thai-spiced wok version (Köket), and a Turkish
+butter-sautéed version with red pepper and soy (Lezzet). The shared technique is identical in all eight: dry the shrimp, use a very hot pan, keep them in one layer or fry in
 batches, and take them off while they are still just firm. What separates the records is what happens
 *after* the shrimp come off the heat — everything from a 30-second wine deglaze to a spooned-over chilli
 oil — and none of that changes the pull temperature.
@@ -222,7 +261,7 @@ oil — and none of that changes the pull temperature.
 ### How shrimp behave as they heat
 
 The tail muscle is translucent grey-blue and soft up to about 50 °C, where the protein begins to
-denature; by 60 °C it is opaque, firm and snappy, and that is where five of the seven records pull it.
+denature; by 60 °C it is opaque, firm and snappy, and that is where five of the eight records pull it.
 Between 60 and 65 °C it stays edible but loses sweetness; past about 65 °C the fibres contract hard,
 water is squeezed out and the bite turns rubbery — the "O" shape that every shrimp cook watches for.
 Carryover is only 2–3 °C because the muscle is small, so a shrimp pulled at 60 °C is served at about
@@ -239,15 +278,39 @@ Carryover is only 2–3 °C because the muscle is small, so a shrimp pulled at 6
 | 5 | Hay, *Simple Dinners* | 60–62 °C / 140–144 °F | bright pink-orange, just firm |
 | 6 | ICA ("Heta räkor") | none — "stek hastigt" | not described |
 | 7 | Köket ("Prawns Koh Phi Phi") | none — about 4 minutes | not described |
+| 8 | Lezzet (Selin Hıdır) | none — sauté until cooked through | not described |
 
-Five of the seven records pull at 60–62 °C, and they come from five different traditions — the tightest
-agreement of any leaf in this batch. The two fetched Swedish recipes publish no figure and work to time
+Five of the eight records state a pull: four at 60–62 °C and one at 60 °C, and they come from five
+different traditions — the tightest agreement of any leaf in this batch. The three fetched recipes publish no figure and work to time
 instead ("fry briefly", "about 4 minutes"), which is the same window seen from the pan rather than from
 the probe. Nothing in the leaf supports a pull above 62 °C: even the Cantonese wok record, which cooks at
 the highest heat, stops there.
 
+## Summary
+
+Eight records document pan-fried shrimp across all four culinary groups: five book citations (Julia Child, French; Nobu Matsuhisa, Japanese; Ottolenghi and Tamimi, Levantine; Rick Stein, Cantonese; Donna Hay, Australian) that state 60–62 °C pulls (one at 60 °C), two fetched Swedish recipes (ICA and Köket) that work to time, and one fetched Turkish recipe (Selin Hıdır, Lezzet) that adds a second Group C record. The leaf meets the 4–6-record gate and holds Groups A, B, C and D.
+
+## Method boundary
+
+Recipes cooked over a grill belong in `shrimp-grill.md`; recipes cooked in boiling liquid belong in `shrimp-boil.md`; recipes cooked in a closed oven belong in `shrimp-oven_bake.md` if that leaf exists. This leaf holds only shrimp cooked in a pan with oil or butter.
+
+## Collection status and search log
+
+- **Records:** 8; **numeric sources:** 5 (book records); **non-numeric comparators:** 3 (ICA, Köket, Lezzet).
+- **Culinary groups:** A, B, C, D.
+- **Searched 2026-12-18** in Turkish and English for a Group C pan-fried shrimp recipe and in Swedish for a measured Swedish pan-fried shrimp recipe. Accepted Selin Hıdır / Lezzet (Turkish, Group C). Rejected or not used: US and Australian duplicates, brand pages, generic guides and recipes without quantities. No measured Swedish pan-fried shrimp recipe was found.
+- **Limits:** records 1–5 are book citations without a URL; the three fetched records give no internal temperature; the 60–62 °C band rests on the book records only; earlier records were not re-fetched.
+
+## Open gaps
+
+1. **Group C breadth:** the leaf now has two Group C records (Levantine and Turkish); no African, Caribbean or Persian pan-fried shrimp source is in the leaf.
+2. **No measured Swedish source:** the two Group D records state time only; a Swedish recipe with a probe target was not found.
+3. **Book citations:** records 1–5 are book citations without a URL; a fetched page for each would let the numbers be rechecked.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Eight records, five numeric; Groups A–D present; Group C has two records; no measured Swedish source.
+
 ## Improvement priorities
 
-1. Culinary Group C: the harissa record is Levantine; no African, Caribbean or Persian pan-fried shrimp source is in the leaf.
+1. Culinary Group C: the harissa record is Levantine and the new Lezzet record is Turkish; no African, Caribbean or Persian pan-fried shrimp source is in the leaf.
 2. A measured Swedish source would let the two Group D records state a pull instead of a time.
 3. Records 1–5 are book citations without a URL; a fetched page for each would let the numbers be rechecked.
