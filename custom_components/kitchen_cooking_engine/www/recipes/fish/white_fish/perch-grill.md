@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 1
+culinary_groups: [B, D]
 -->
 # Perch × Grill — Recipe Temperature Research
 
@@ -159,7 +160,7 @@ the grate instead of wrapping it.
 
 ---
 
-## Temperature discussion
+## Temperature consensus — no consensus claimed
 
 The four records do not agree on a temperature because only one of them states one. Grillkung puts the
 fish at 50–52 °C in a foil parcel with potato, wine and butter at about 200 °C grill heat. På tallriken
@@ -178,6 +179,41 @@ is wrapped or bare.** One single figure of 50–52 °C exists and it sits below 
 band (52–60 °C); it is a single Swedish home source, not a consensus, so the cut file's bands are not
 changed by it. Three of four records judge doneness by the flesh and the fin, and the leaf records that
 rather than inventing a pull temperature.
+
+## Summary
+
+Four fetched sources in three traditions (Swedish and Finland-Swedish Group D, German Group B) grill perch only wrapped in foil over embers or bare at low heat; three judge by the fin, the flesh or the skin, and one Swedish home page (Grillkung) states 50–52 °C "at its best". That single figure sits below the cut's medium band and is not a consensus. Groups A and C are absent.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 4 (Sweden ×2, Finland-Swedish, Germany) |
+| Culinary groups | B and D; Groups A and C absent |
+| Numeric sources (page-stated internal temperature) | 1 (Grillkung 50–52 °C) |
+| Non-numeric comparators | 3 |
+| Gate | Count gate met; four records in three traditions (three Group D records: two Swedish and one Finland-Swedish; one German Group B) |
+| Search log | 2026-12-18 pass below |
+
+## Limits
+
+- Groups A and C are absent; no qualifying East Asian or Turkish grilled perch recipe with quantities and numbered steps was found.
+- Only one record states an internal temperature (50–52 °C, a single Swedish home source); three give a fin, flesh or skin cue only.
+- Three of the four records are Group D (two Swedish, one Finland-Swedish) and one is German Group B, so the leaf covers three traditions rather than four.
+- The 160–200 °C heat range is a grill setting, not an internal temperature; foil parcels and bare fish are different setups and are not averaged.
+- Earlier records were accepted as written and not re-fetched.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Turkish | `tatlı su levreği ızgara tarifi` | no qualifying grilled freshwater perch recipe with quantities and steps; Turkish pages found were sea bass or species pages |
+| Chinese / Japanese / Korean | `河鲈 烤`, `パーチ 塩焼き`, `유럽농어 구이` | no qualifying Group A grilled perch recipe; results were sea bass or general fish guides |
+| German / Swedish / Finnish | old records checked for further numeric evidence | no new numeric source; existing four records only |
+
+Negative searches: no Group A or C grilled perch record; no second numeric source. The Chinese/Korean results for "perch" usually name sea bass or other species, not *Perca fluviatilis*.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, groups B and D.** Groups A and C absent; 1 numeric record (Grillkung 50–52 °C); three non-numeric. Verified 2026-12-18.
 
 ## Tree position
 

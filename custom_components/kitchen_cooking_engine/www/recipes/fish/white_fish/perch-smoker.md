@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 1
+culinary_groups: [B, D]
 -->
 # Perch × Smoker — Recipe Temperature Research
 
@@ -152,7 +153,7 @@ uses a smoking bag in a domestic oven, which is the method most home cooks actua
 
 ---
 
-## Temperature discussion
+## Temperature consensus — no consensus claimed
 
 The two German and two Finnish approaches differ on what the heat is. Fisherman's Partner hot-smokes at
 80–100 °C in a cabinet for 30–45 minutes after a long brine. K-Ruoka wants the smoker at about 100 °C and
@@ -169,6 +170,41 @@ minutes or 40–45 minutes per kilo of fish. The overlap is real: 80–100 °C, 
 **Consensus**: **80–100 °C, 15–45 minutes, salt before the fire (one Finnish page salts after), and the
 fish is done when the dorsal fin pulls out.** The leaf records that no page states an internal
 temperature, and that the 40–45 minutes per kilo rule is the only way any of them scales the cook.
+
+## Summary
+
+Four fetched sources in two traditions (German smokehouse Group B, Finnish box and bag smokers Group D) hot-smoke perch at 80–100 °C for 15–45 minutes, always salted or brined, and judge doneness by the dorsal fin or by handling the fish. None states an internal temperature. Groups A and C are absent; no Group A smoked perch recipe was found.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 4 (Germany ×1, Finland ×3) |
+| Culinary groups | B and D; Groups A and C absent |
+| Numeric sources (page-stated internal temperature) | 0 |
+| Non-numeric comparators | 4 |
+| Gate | Count gate met; two traditions only |
+| Search log | 2026-12-18 pass below |
+
+## Limits
+
+- Groups A and C are absent; no qualifying Chinese, Japanese, Korean or Turkish smoked perch recipe with quantities and numbered steps was found.
+- No page states an internal temperature; the 80–100 °C figures are smoke-cabinet or box heat, not a fish core target, and are not compared with USDA internal-temperature guidance as if they were core readings.
+- Food-safety guidance noted for reference only (not a recipe record): hot-smoked fish guidance generally uses a 145–160 °F internal floor; this leaf records no measured core figure for perch.
+- Earlier records were accepted as written and not re-fetched.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Chinese / Japanese / Korean | `河鲈 熏鱼`, `鲈鱼 熏鱼 家常 做法`, `パーチ 燻製`, `유럽농어 훈제` | no qualifying Group A smoked perch recipe; results were other fish (grass carp, hair-tail, mackerel) or general smoked-fish science, not *Perca fluviatilis* |
+| Turkish | `tatlı su levreği füme`, `tatlı su levreği tütsüleme` | no qualifying Group C smoked perch recipe found |
+| German / Finnish | old records checked for numeric smoke or internal temperatures | smoke heat 80–100 °C only; no internal temperature stated |
+| English | `smoked perch recipe internal temperature` | American Group B/British Columbia perch recipes and general smoking guides; no non-B record and no group A/C record |
+
+Negative searches: no Group A or C smoked perch record; no internal temperature. The Chinese smoked-fish pages found were for Shanghai-style deep-fried then sauced fish or other species, not a hot-smoked European perch.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, groups B and D.** Groups A and C absent; 0 numeric records. Verified 2026-12-18.
 
 ## Tree position
 

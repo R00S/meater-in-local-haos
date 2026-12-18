@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 0
 rest_time_max: 5
 carryover_temp_c: 2
+culinary_groups: [B, D]
 -->
 # Perch × Oven Bake — Recipe Temperature Research
 
@@ -156,7 +157,7 @@ only brine — the three things that let a 500 g fish be done in twenty minutes 
 
 ---
 
-## Temperature discussion
+## Temperature consensus — no consensus claimed
 
 Three of the four records put the oven at 200 °C and one at 225 °C with the grill element. The times run
 from 20 to 40 minutes and the cause is the size of the fish, not a disagreement: 1 kg of fillet in a
@@ -174,6 +175,41 @@ gratin at 200 °C for 30 minutes, a 1.2 kg whole fish basted for 40, four whole 
 the dish.** Not one record states an internal temperature: all four test with the dorsal fin, with the
 colour of the flesh or with the clock. The cut file's 63 °C `well_done` therefore has no support in this
 leaf, and the leaf says so rather than borrowing a figure from the pan-fry leaf.
+
+## Summary
+
+Four fetched sources in two traditions (German Group B, Finnish Group D) bake perch at 200–225 °C for 20–40 minutes, always with butter, liquid or vegetables so the lean fish does not dry; none states an internal temperature, and all four judge by the dorsal fin, the colour or the clock. Groups A and C are absent.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 4 (Germany ×2, Finland ×2) |
+| Culinary groups | B and D; Groups A and C absent |
+| Numeric sources (page-stated internal temperature) | 0 |
+| Non-numeric comparators | 4 |
+| Gate | Count gate met; two traditions only |
+| Search log | 2026-12-18 pass below |
+
+## Limits
+
+- Groups A and C are absent; no qualifying East Asian or Turkish oven-baked perch recipe was found.
+- No page states an internal temperature; the leaf gives oven heat and time only.
+- One record uses the top grill element (Meillä kotona) and is kept as an oven-bake hybrid with that boundary noted.
+- Earlier records were accepted as written and not re-fetched.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Turkish | `tatlısu levreği fırında tarif` | no qualifying Turkish oven-baked freshwater perch recipe with quantities and numbered steps |
+| Chinese / Japanese / Korean | `河鲈 烤`, `パーチ オーブン`, `유럽농어 오븐` | no qualifying Group A oven-baked perch recipe; results were sea bass or other species |
+| English | `baked perch recipe internal temperature` | only combined perch/other-fish or ocean perch recipes; no non-B numeric source and no group A/C record |
+| German / Finnish | old records checked for a stated internal temperature | none stated; existing four records only |
+
+Negative searches: no Group A or C oven-baked perch record; no stated internal temperature. The English and Asian searches mostly returned ocean perch or sea bass, not *Perca fluviatilis*.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, groups B and D.** Groups A and C absent; 0 numeric records. Verified 2026-12-18.
 
 ## Tree position
 
