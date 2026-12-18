@@ -2,10 +2,11 @@
 type: cut_method
 slug: buffalo_burger
 method: air_fryer
-name: Burger × Air Fryer
+name: Buffalo Burger × Air Fryer
 category: game
 meat: buffalo
 cut_type: Buffalo
+culinary_groups: [B]
 -->
 # Buffalo Burger × Air Fryer — Recipe Temperature Research
 
@@ -15,13 +16,13 @@ An air fryer is a small, fast convection oven, and for a ground bison patty that
 method's physics rather than its timing: 190–205 °C air moves across both faces at once, so the
 patty browns without being turned, and the perforated basket lets the small amount of rendered
 fat drain away instead of frying the crust in it. The cut is the same lean coarse-ground bison
-— 90/10 in two of these four recipes, unstated in the other two — formed into patties of 115 g
+— 90/10 in one of these four recipes (Basil and Bubbly), unstated in the other three — formed into patties of 115 g
 to 170 g and roughly 1.3 to 2 cm thick. Lean bison is unusually well suited to this box
 because the thing that usually goes wrong in an air fryer, a greasy crust steaming in its own
 fat, cannot happen; the thing that goes wrong instead is the opposite, over-drying, because
-moving air strips moisture from a surface with very little fat to lose. Two of the four sources
-solve that with a binder (egg and breadcrumbs, or egg and Italian seasoning) and the other two
-cook the bare patty and rely on a shorter time. Carryover is minimal — the patty is thin, the
+moving air strips moisture from a surface with very little fat to lose. One of the four sources
+solves that with a binder (egg, breadcrumbs and Italian seasoning together) and the other three
+cook the bare patty and rely on a shorter time or a thicker patty. Carryover is minimal — the patty is thin, the
 cook is short, and the basket is already cooling as it comes out — so the reading at removal is
 close to the reading at the table.
 
@@ -32,7 +33,8 @@ Buffelburgare i airfryer fungerar eftersom korgen ger snabb ytvärmning runt en 
 ## Source recipes
 
 ### 1. The Top Meal (US) — Juicy Air Fryer Bison Burgers
-**Inspired by**: https://thetopmeal.com/air-fryer-bison-burgers/ (fetched 2026-10-26). The Top Meal (US recipe blog). US home air-fryer tradition — **Culinary Group B** source.
+**Inspired by**: https://thetopmeal.com/air-fryer-bison-burgers/ (fetched 2026-10-26). The Top Meal (US recipe blog).
+**Tradition**: US home air-fryer recipe blog — **Culinary Group B** (American).
 **Serves**: 4 · **Prep**: 5 min · **Cook**: 8 min · **Rest**: 2 min
 
 **Ingredients**
@@ -58,7 +60,8 @@ Buffelburgare i airfryer fungerar eftersom korgen ger snabb ytvärmning runt en 
 ---
 
 ### 2. Bucket List Tummy (Sarah Schlichter, MPH RDN, US) — Air Fryer Bison Burgers
-**Inspired by**: https://www.bucketlisttummy.com/air-fryer-bison-burgers/ (fetched 2026-10-26). Bucket List Tummy (US registered-dietitian food blog). US home air-fryer tradition — **Culinary Group B** source.
+**Inspired by**: https://www.bucketlisttummy.com/air-fryer-bison-burgers/ (fetched 2026-10-26). Bucket List Tummy (US registered-dietitian food blog).
+**Tradition**: US home air-fryer registered-dietitian blog — **Culinary Group B** (American).
 **Serves**: 5 (recipe card) / 4–5 patties · **Prep**: 5 min · **Cook**: 10 min · **Rest**: not stated
 
 **Ingredients**
@@ -84,7 +87,8 @@ Buffelburgare i airfryer fungerar eftersom korgen ger snabb ytvärmning runt en 
 ---
 
 ### 3. Summer Yule (Summer Yule, MS RDN, US) — Air Fryer Bison Burgers
-**Inspired by**: https://summeryule.com/bison-burgers-air-fryer/ (fetched 2026-10-26). Summer Yule (US registered-dietitian food site). US home air-fryer tradition — **Culinary Group B** source. **Form flag**: this record cooks a **ready-made 6-ounce, ½-inch bison patty** with no seasoning and no binder, so it is the corpus's bare-patty control.
+**Inspired by**: https://summeryule.com/bison-burgers-air-fryer/ (fetched 2026-10-26). Summer Yule (US registered-dietitian food site).
+**Tradition**: US home air-fryer registered-dietitian site — **Culinary Group B** (American). **Form flag**: this record cooks a **ready-made 6-ounce, ½-inch bison patty** with no seasoning and no binder, so it is the corpus's bare-patty control.
 **Serves**: 1 · **Prep**: none · **Cook**: 8–13 min · **Rest**: not stated
 
 **Ingredients**
@@ -102,7 +106,8 @@ Buffelburgare i airfryer fungerar eftersom korgen ger snabb ytvärmning runt en 
 ---
 
 ### 4. Basil and Bubbly (Marianne, US) — Bison Burgers (air-fryer method)
-**Inspired by**: https://basilandbubbly.com/bison-burgers/ (fetched 2026-10-26). Basil and Bubbly (US home-cooking blog). US home air-fryer tradition — **Culinary Group B** source. **Multi-method flag**: the page also gives skillet and grill instructions (skillet 2 min/side, grill 475 °F for 2–3 + 2 min, with the advice to "use a charcoal grill instead of a gas grill" for best flavour); this record covers its **air-fryer** section, and those two variants are noted in the summary rather than counted as separate records.
+**Inspired by**: https://basilandbubbly.com/bison-burgers/ (fetched 2026-10-26). Basil and Bubbly (US home-cooking blog).
+**Tradition**: US home air-fryer cooking blog — **Culinary Group B** (American). **Multi-method flag**: the page also gives skillet and grill instructions (skillet 2 min/side, grill 475 °F for 2–3 + 2 min, with the advice to "use a charcoal grill instead of a gas grill" for best flavour); this record covers its **air-fryer** section, and those two variants are noted in the summary rather than counted as separate records.
 **Serves**: 3 · **Prep**: 6 min · **Cook**: 7 min · **Rest**: not stated
 
 **Ingredients**
@@ -156,9 +161,9 @@ cannot do that, and it matters for a patty that would otherwise dry on the expos
 Second, **the basket drains**: rendered fat falls away, so the crust is built by hot air and
 Maillard browning rather than by frying, which is why the bare-patty record here needs no oil
 at all and still browns. Third, **the air is drying**, and that is where the lean bison problem
-returns in a new form — the two sources that add a binder (egg with breadcrumbs; egg with
-Italian seasoning) are not adding flavour so much as insurance, and the two that do not are
-either cooking a thicker manufactured patty or cooking it for less time. The setting spread is
+returns in a new form — the one source that adds a binder (egg with breadcrumbs and Italian
+seasoning) is not adding flavour so much as insurance, and the other three either cook a
+thicker manufactured patty or cook it for less time. The setting spread is
 narrow (370–400 °F) and the time spread is not (7–13 minutes for very similar patties), which
 tells you the appliance's real variable is the basket's airflow and load rather than the
 dial — one source notes its small basket fits a single burger while its air-fryer oven takes
@@ -173,4 +178,30 @@ gives a 145–160 °F range, and one prefers 145 °F and calls 160 °F dry. Prob
 into the centre, treat the times as machine-specific, and add a binder if the patty is bare
 lean bison. The cheese trick — one minute in the switched-off basket — is worth keeping.
 
-> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Four fully saved source recipes, so the 4–6-source count gate is met, but **all four are US** — the distinct-tradition gate fails and no second national tradition was found for this appliance (it is a recent, largely North American home appliance; the search returned no non-US air-fryer bison recipe). Temperature evidence is the strongest of this cut's leaves: every one of the four publishes a value, all four are quoted verbatim, and two of the authors are registered dietitians stating the food-safety reasoning. The 63 °C-versus-71 °C split is recorded as a genuine disagreement rather than averaged into a single house number. Culinary Group covered here: B only (US) — Groups C and D come from the grill and pan_fry leaves, Group A is absent cut-wide (documented negative search). Leaf created 2026-10-26; `air_fryer` newly declared for this cut.
+## Collection status and search log
+
+- **Created 2026-10-26; reviewed 2026-12-18.** Four records remain: The Top Meal, Bucket List Tummy, Summer Yule and Basil and Bubbly, all US air-fryer pages. No record was added or removed on 2026-12-18; the earlier records were accepted as written and not re-fetched. Their Tradition/Group lines were standardized and `culinary_groups: [B]` was added.
+- **Searched 2026-12-18:** non-US air-fryer bison or buffalo burger sources were sought in Swedish (*buffelburgare airfryer*, *airfryer buffelburgare*), Danish (*bisonburger airfryer opskrift*, *airfryer bisonburger*), Finnish (*biisoniburgeri airfryer resepti*), German (*Bisonburger Heißluftfritteuse Rezept*, *Büffelburger Airfryer*), Dutch (*bizonburger airfryer recept*), Japanese (*バイソンバーガー エアフライヤー レシピ*, *バイソン バーガー ノンフライヤー*), Turkish (*bizon burger airfryer tarifi*) and Spanish (*búfalo hamburguesa air fryer receta*). No full air-fryer bison or buffalo burger recipe from a Group A, C or D tradition was found.
+- **Rejected or logged:** MadGuru *Bisonburgeren med karamelliserede løg og gruyère* (Danish Group D bison burger, but pan-fried, not air-fried; logged as a pan-fry lead), Carnes Camponatura *Burger de búfalo* (Spanish, pan-cooked, no air-fryer method); US duplicate air-fryer bison pages (Allrecipes, Bex's Kitchen, Fork to Spoon, Thyme & Joy, Thyme and Joy, Healthful Blondie, Everyday Family Cooking, 2 Cookin' Mamas, House of Nash Eats) and air-fried *buffalo chicken* burgers (not bison, not this cut).
+- **Culinary groups represented:** B only (US). Groups A, C and D are absent.
+- **Numeric sources:** 4 of 4 (The Top Meal 160 °F / 71 °C; Bucket List Tummy 145–160 °F / 63–71 °C; Summer Yule 160 °F / 71 °C; Basil and Bubbly 145 °F / 63 °C preferred, USDA 160 °F acknowledged).
+
+## Limits
+
+- All four records are from the United States (Group B); the distinct-tradition gate fails. No Group A, C or D air-fryer bison or buffalo burger recipe with full quantities was found on 2026-12-18; the appliance is recent and largely North American in the searched web corpus, and Danish and Spanish bison/buffalo burger pages found were pan-fried, not air-fried.
+- The 2026-12-18 search found no new record; the leaf keeps its four earlier records, which were not re-fetched.
+- The 63–71 °C split between records is recorded as a disagreement; two records state the USDA 71 °C figure as the requirement, one gives the 63–71 °C interval, and one prefers 63 °C while acknowledging 71 °C.
+- Basil and Bubbly records lean 90/10 bison; the other three sources state no lean ratio (The Top Meal, Bucket List Tummy, and Summer Yule's ready-made 6-ounce bare patty), and Basil and Bubbly also gives skillet and grill variants that are not counted here.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, group B only.** Count gate met; analysis gate met (4 numeric of 4). Groups A, C and D absent; distinct-tradition gate fails (US ×4). Updated 2026-12-18.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `game` |
+| Cut type folder | `buffalo/` |
+| Cut slug | `buffalo_burger` |
+| Method slug | `air_fryer` |
+| File | `buffalo_burger-air_fryer.md` |
+| Full path | `www/recipes/game/buffalo/buffalo_burger-air_fryer.md` |

@@ -2,25 +2,29 @@
 type: cut_method
 slug: buffalo_burger
 method: grill
-name: Burger × Grill
+name: Buffalo Burger × Grill
 category: game
 meat: buffalo
 cut_type: Buffalo
+culinary_groups: [B, C, D]
 -->
 # Buffalo Burger × Grill — Recipe Temperature Research
 
 ## Cut profile
 
-Grill heat is the reference method for this cut in its home continent, and the fetched sources are unanimous about why: a ground patty has no fat cap and no connective tissue to protect it, so the only variables are patty thickness, fire temperature and how long you leave it. The patty is built from lean ground bison — the Traeger recipe names **94 % lean** explicitly — and two of the four sources bind it before it ever reaches the grate, one with egg and panko, which is a structural fix rather than a flavour one: lean bison mince has so little fat that a bare patty can crumble on the turn. Carryover is small but real and both numeric sources measure it: the meat is thin, the fire is hot, and the observed rise is a few degrees over a short rest, which is why one source deliberately pulls early and lets the rest finish the job. The method's characteristic failure is not burning but drying — the fire is the least forgiving place for a meat with this little internal fat.
+Grill heat is the reference method for this cut in its home continent, and the fetched sources are united about why: a ground patty has no fat cap and no connective tissue to protect it, so only patty thickness, fire temperature and time on the grate matter. The leaf holds **six fully counted records** from five traditions (US ×2, German, Danish, Levantine, Swedish) plus one uncounted temperature-only record (Hey Grill Hey, US). The patty is lean ground bison — the Traeger recipe names **94 % lean** explicitly — and only the Levantine kafta binds the mince with grated onion, garlic and parsley while the uncounted US record uses egg and panko; the counted American, German and Danish records leave the meat bare or nearly bare and rely on gentle handling and, in the German record, a 20-minute chill of the formed patties. Lean bison mince has so little fat that a bare patty can crumble on the turn, which is why the two grilled kafta and patty schools solve the same structural problem in different ways.
+
+Carryover is small but real and one counted source measures it: the uncounted Hey Grill Hey record separates pull from final (155 °F to 160 °F), and the counted Simply Whisked and Wrågården records state 71 °C and at least 70 °C respectively. The German Kochgourmet record adds a much lower core guidance of 56–58 °C, recorded as stated and not averaged with the 70–71 °C figures. The method's characteristic failure is not burning but drying — the fire is the least forgiving place for a meat with this little internal fat.
 
 ## Styckesprofil
 
-Buffelburgare över direkt glöd: forma 1,5–2 cm tjocka biffar med en grop i mitten, pensla lätt med olja och grilla några minuter per sida. Vattenbuffel är mager, så ytan bryns snabbt medan insidan lätt blir torr — vänd en gång och ta av tidigt. Malet kött ska vara genomstekt.
+Buffelburgare görs oftast av mald amerikansk bison men kan också vara vattenbuffel (carabeef). Köttet är magert, så ytan bryns snabbt medan insidan lätt blir torr. Forma biffar på 1,5–2 cm med en grop i mitten, låt dem gärna vila kallt en stund, pensla lätt med olja och grilla på hög till medelhög direkt värme några minuter per sida. Vänd en gång och ta av biffarna i tid. Sonden sticks in från sidan till mitten av den tjockaste biffen. Malet kött ska vara genomstekt: Livsmedelsverket anger 70 °C för köttfärs. USDA anger 71 °C för malet kött, och danska tips påminner om 75 °C för malet kött. Låt biffarna vila kort efter grillen.
 
 ## Source recipes
 
 ### 1. Simply Whisked (Melissa Belanger, US) — Grilled Bison Burgers
-**Inspired by**: https://www.simplywhisked.com/grilled-bison-burgers/ (fetched 2026-10-26). Simply Whisked (US home-cooking blog). US backyard-grill tradition — **Culinary Group B** source.
+**Inspired by**: https://www.simplywhisked.com/grilled-bison-burgers/ (fetched 2026-10-26). Simply Whisked (US home-cooking blog).
+**Tradition**: US backyard-grill home cooking — **Culinary Group B** (American).
 **Serves**: 8 · **Prep**: 10 min · **Cook**: 10 min · **Rest**: not stated
 
 **Ingredients**
@@ -42,7 +46,9 @@ Buffelburgare över direkt glöd: forma 1,5–2 cm tjocka biffar med en grop i m
 ---
 
 ### 2. Traeger Kitchen (US) — Smoked Bison Burgers (pellet grill on High)
-**Inspired by**: https://www.traeger.com/recipes/smoky-bison-burgers (fetched 2026-10-26). Traeger Grills test kitchen, hickory pellets. US wood-pellet live-fire tradition — **Culinary Group B** source. **Naming note**: the page is titled "Smoked Bison Burgers" but its own steps set the grill to **High / 450 °F (232 °C)** and cook 5 minutes per side — it is a hot pellet-grill recipe, so it is filed here in `grill`, not in `smoker`.
+**Inspired by**: https://www.traeger.com/recipes/smoky-bison-burgers (fetched 2026-10-26). Traeger Grills test kitchen, hickory pellets.
+**Tradition**: US wood-pellet live-fire cooking — **Culinary Group B** (American).
+**Naming note**: the page is titled "Smoked Bison Burgers" but its own steps set the grill to **High / 450 °F (232 °C)** and cook 5 minutes per side — it is a hot pellet-grill recipe, so it is filed here in `grill`, not in `smoker`.
 **Serves**: 4 (eight 4-inch patties, two per bun) · **Prep**: 15 min · **Cook**: 35 min (incl. onions) · **Rest**: not stated
 
 **Ingredients**
@@ -63,7 +69,9 @@ Buffelburgare över direkt glöd: forma 1,5–2 cm tjocka biffar med en grop i m
 ---
 
 ### 3. Jackson Hole Buffalo Meat (Courtney Johnston, US kitchen / Levantine tradition) — Bison Kafta
-**Inspired by**: https://jhbuffalomeat.com/blogs/news/bison-kafta (fetched 2026-10-26). Jackson Hole Buffalo Meat recipe blog, "Cuisine: Mediterranean". Levantine *kafta/kofta* tradition applied to ground buffalo — **Culinary Group C** source. **Form flag**: the mixture is formed into **eight oblong kafta on skewers**, not round burger patties. It is kept because it is a fully recorded, genuinely buffalo-based Levantine ground-meat recipe, and because the lean-bison problem it solves (onion, herbs and a short chill to hold the lean mince together) is the same problem the patty sources solve with egg and breadcrumbs.
+**Inspired by**: https://jhbuffalomeat.com/blogs/news/bison-kafta (fetched 2026-10-26). Jackson Hole Buffalo Meat recipe blog, "Cuisine: Mediterranean".
+**Tradition**: Levantine *kafta/kofta* tradition applied to ground buffalo — **Culinary Group C** (Levantine).
+**Form flag**: the mixture is formed into **eight oblong kafta on skewers**, not round burger patties. It is kept because it is a fully recorded, genuinely buffalo-based Levantine ground-meat recipe, and because the lean-bison problem it solves (onion, herbs and a short chill to hold the lean mince together) is the same problem the patty sources solve with egg and breadcrumbs.
 **Serves**: 4–6 · **Prep**: 20 min (+10 min chilling) · **Cook**: 10 min · **Rest**: 5 min
 
 **Ingredients**
@@ -89,7 +97,9 @@ Buffelburgare över direkt glöd: forma 1,5–2 cm tjocka biffar med en grop i m
 ---
 
 ### 4. Wrågården i Falköping (Sweden) — Bisonburgare (grill section)
-**Inspired by**: https://wragarden.se/vara-produkter-du-hittar-vara-produkter-hos/bisonburgare/ (fetched 2026-10-26). Wrågården, a Swedish bison farm in Falköping, publishing cooking instructions for its own bison-burger product. Swedish farm-producer tradition — **Culinary Group D** source. **Multi-method flag**: the page carries both a grill and a pan-fry section; this record covers the **grill** section (the pan-fry section is recorded in the `pan_fry` leaf). **Composition flag**: the product is **60 % Swedish bison, 40 % Swedish pork**, salt and pepper — a mixed patty, not pure bison, so its juiciness cannot be read across to a 94 %-lean bison patty.
+**Inspired by**: https://wragarden.se/vara-produkter-du-hittar-vara-produkter-hos/bisonburgare/ (fetched 2026-10-26). Wrågården, a Swedish bison farm in Falköping, publishing cooking instructions for its own bison-burger product.
+**Tradition**: Swedish farm-producer cooking — **Culinary Group D** (Swedish).
+**Multi-method flag**: the page carries both a grill and a pan-fry section; this record covers the **grill** section (the pan-fry section is recorded in the `pan_fry` leaf). **Composition flag**: the product is **60 % Swedish bison, 40 % Swedish pork**, salt and pepper — a mixed patty, not pure bison, so its juiciness cannot be read across to a 94 %-lean bison patty.
 **Serves**: not stated · **Prep**: not stated · **Cook**: 9–12 min · **Rest**: not stated
 
 **Ingredients**
@@ -108,7 +118,9 @@ Buffelburgare över direkt glöd: forma 1,5–2 cm tjocka biffar med en grop i m
 ---
 
 ### 5. Hey Grill Hey (Susie Bulloch, US) — Grilled Ranch Bison Burger — **temperature statement only, not counted toward the source gate**
-**Inspired by**: https://heygrillhey.com/bison-burger/ (fetched 2026-10-26, published 2021-05-12). US barbecue blog. **Integrity note**: the page's recipe card did not render in the fetched text, so the ingredient **quantities could not be read**; under this project's rules the record cannot count as a fully saved source recipe. It is kept because it is the one fetched grill source that states a **pull-versus-final** relationship explicitly, which the temperature discussion below depends on.
+**Inspired by**: https://heygrillhey.com/bison-burger/ (fetched 2026-10-26, published 2021-05-12). US barbecue blog.
+**Tradition**: US barbecue blog cooking — **Culinary Group B** (American).
+**Integrity note**: the page's recipe card did not render in the fetched text, so the ingredient **quantities could not be read**; under this project's rules the record cannot count as a fully saved source recipe. It is kept because it is the one fetched grill source that states a **pull-versus-final** relationship explicitly, which the temperature discussion below depends on.
 **Serves**: not stated · **Prep**: not stated · **Cook**: 8 min · **Rest**: not stated
 
 **Method (as published in the page body)**
@@ -121,6 +133,60 @@ Buffelburgare över direkt glöd: forma 1,5–2 cm tjocka biffar med en grop i m
 
 ---
 
+### 6. Bison Burger (Kochgourmet)
+**Inspired by**: Kochgourmet, "Bison Burger"; https://www.kochgourmet.com/rezepte/bison-burger (fetched 2026-12-18; published 12 March 2026, updated 14 December 2026).
+**Tradition**: German grilling / gourmet burger recipe — **Culinary Group B** (German).
+**Serves**: 4 · **Prep**: 45 min · **Cook**: 25 min
+
+**Temperature guidance** (as the source states it):
+- Preheat the grill to high, direct heat; grill the patties **2–3 minutes per side**, turning only once
+- Step 6 note: "Eine Kerntemperatur von etwa **56–58 °C** sorgt für saftige Patties mit vollem Aroma" — a core temperature of about 56–58 °C gives juicy patties; this is well below the 70–71 °C ground-meat figures used by the other sources
+- Formed patties rest about **20 minutes** in the fridge before grilling
+
+**Ingredients**
+- 700 g bison meat (top round, without fat and sinews, medium-ground)
+- 1 white or red onion; 2 tomatoes; 4 burger buns; 4 tbsp butter; 4 slices Cheddar
+- 8 tbsp avocado sauce; 4 tbsp barbecue sauce
+
+**Method**
+1. Knead the ground bison thoroughly but quickly. Shape into 4 equal patties, place on a plate, cover with cling film and rest about 20 minutes in the fridge.
+2. Peel and finely slice the onion; wash and slice the tomatoes; halve the buns and spread the cut sides thinly with butter.
+3. Preheat the grill to high direct heat. Grill the patties 2–3 minutes per side, turning only once. Put a slice of Cheddar on each about 1 minute before the end of cooking and let it melt.
+4. Toast the bun halves cut-side down on the grill until golden.
+5. Spread avocado sauce on the bottom buns; add the patties, tomato and onion slices and barbecue sauce; close and serve at once.
+6. **Pull guidance:** the source note gives about **56–58 °C (133–136 °F)** core for juicy patties; it names no probe step and no US safe figure.
+
+**What the source adds**: it is the first German record in the leaf, it gives a fridge-rest step and it states a core figure (56–58 °C) at the rare end that sits below the 70–71 °C figures of the other sources.
+
+---
+
+### 7. Bison burger with bacon, blue cheese and grilled red onion rings (MadGuru)
+**Inspired by**: Christian Nielsen (editor), MadGuru, "Bison burger with bacon, blue cheese and grilled red onion rings"; https://madguru.dk/opskrift/bisonburger-med-bacon-blaaskimmelost-og-grillede-roedloegsringe?lang=en (fetched 2026-12-18; published 30 November 2026).
+**Tradition**: Danish food media — **Culinary Group D** (Danish).
+**Serves**: 4 · **Prep**: not stated · **Cook**: 30 min total
+
+**Temperature guidance** (as the source states it):
+- Preheat the grill to medium-high and prepare for direct grilling; grill the patties **4–5 minutes per side**
+- No core temperature is given in the recipe; the "Good to know" note says the recipe gives no core temperature and refers to the Danish authority's **75 °C** for minced meat
+- "Bison is lean, so do not cook it longer than needed" — cook the patties through
+
+**Ingredients**
+- 680 g ground bison meat
+- 1 tsp minced garlic; salt and pepper to taste
+- 1 red onion, sliced into rings; 4 burger buns; 4 slices bacon, cooked crisp; 4 lettuce leaves; blue cheese to taste
+
+**Method**
+1. Preheat the grill to medium-high and prepare for direct grilling.
+2. Combine the meat, garlic, salt and pepper in a bowl and mix well. Form patties from the mixture.
+3. Grill the patties 4–5 minutes per side.
+4. Toast the buns on the grill for 30 seconds. Grill the onion slices for 2 minutes.
+5. Assemble the burgers with lettuce, patty, bacon, grilled onion and blue cheese. Serve immediately.
+6. **Pull temperature: not stated by source.** The recipe gives no core temperature; its tips note refers to the Danish authority's 75 °C for minced meat.
+
+**What the source adds**: it is the first Danish record in the leaf, grills onion rings beside the patties, and cites the Danish authority's 75 °C for minced meat without making it the recipe's own target.
+
+---
+
 ## Temperature consensus
 
 | Source | Tradition | Published doneness evidence | Internal temperature |
@@ -129,12 +195,20 @@ Buffelburgare över direkt glöd: forma 1,5–2 cm tjocka biffar med en grop i m
 | Traeger Kitchen (US) | US pellet grill on High | 450 °F, 5 min/side, cheese last 2 min | Not stated |
 | Bison Kafta (Levantine) | Levantine kafta on skewers | 450–500 °F, 6–8 + 3–4 min, "cooked through" | Not stated |
 | Wrågården (Sweden) | Swedish farm producer, grey-white embers | 3 min, then turns, 9–11 min thawed / 12 min frozen | **at least 70 °C (158 °F)** — the source's own floor |
+| Kochgourmet (German) | German home-gourmet grilling, high direct heat | 2–3 min/side, 20 min fridge rest | **about 56–58 °C (133–136 °F)** core guidance — below the ground-meat figures |
+| MadGuru (Danish) | Danish food media, medium-high direct grill | 4–5 min/side; buns 30 s; onion 2 min | Not stated; tips cite the Danish authority's 75 °C for minced meat without making it a recipe target |
 | Hey Grill Hey (US, not counted) | US gas grill, egg + panko binder | 400 °F, 6 + 2 min | **pull 155 °F (68 °C) → final 160 °F (71 °C)** |
 
-Two measured rows and one verbal rule. The measured target is **70–71 °C (158–160 °F)**: the
-Swedish producer's published floor of 70 °C and the US blog's **pull at 155 °F, rest to
-160 °F**, which is a genuinely useful piece of data — the only source in the corpus that
-separates the number on the thermometer at removal from the number that matters at the table.
+Three counted rows carry a source-stated figure, and one uncounted record adds a measured
+pull-to-rest pair. The measured high target is **70–71 °C (158–160 °F)**: the Swedish
+producer's published floor of 70 °C, Simply Whisked's 160 °F endpoint, and the uncounted US
+blog's **pull at 155 °F, rest to 160 °F**, which is a genuinely useful piece of data — the only
+source in the corpus that separates the number on the thermometer at removal from the number
+that matters at the table. The German Kochgourmet row is the low outlier: its 56–58 °C core
+sits at rare/medium-rare and well below the 63 °C US safe figure for whole muscle and the
+71 °C ground-meat standard; it is recorded as stated and not averaged with the 70–71 °C
+records. The Danish tips cite the Danish authority's 75 °C for minced meat without making it
+the recipe's own target.
 Mapping to the engine, the cut's `usda_safe_c` of 71 °C sits at the top of that window and
 inside `DONENESS_WELL_DONE` (68–77 °C, target 71), so no override is justified. The
 disagreement worth recording is the *ceiling*, not the target: Hey Grill Hey says plainly
@@ -142,34 +216,76 @@ disagreement worth recording is the *ceiling*, not the target: Hey Grill Hey say
 cooked" leads with 160 °F as the recommendation — the same number used as a floor by one
 writer and a stop-line by the other. `recommended_doneness` for this method: **`well_done`**,
 matching the cut — with the note that this leaf's corpus contains no grilled patty cooked
-below 155 °F, unlike the cut's steak form, where rare is normal.
+below 155 °F except the German 56–58 °C guidance, unlike the cut's steak form, where rare is
+normal.
 
 ## What makes this method special
 
 A grill cooks a patty from one side only, by radiation and convection, and that decides
 everything else. The top face dries while the bottom face chars, so the patty has to be
-turned — and every source here turns exactly once (Traeger and Simply Whisked) or builds the
-turn into a two-stage timing (Hey Grill Hey's 6 + 2). Fat loss is the real mechanism: a lean
+turned — and most sources here turn once (Traeger and Simply Whisked) or build the
+turn into a two-stage timing (Hey Grill Hey's 6 + 2), while Wrågården turns the patties a few
+more times and the kafta record flips once when the meat releases from the grate. Fat loss is the real mechanism: a lean
 bison patty drips very little, so there is no flare-up problem and, equally, no basting fat
 running back over the surface, which is why the binder question becomes the method's central
-craft argument. The four sources split cleanly into two schools — **bind it** (egg and panko,
-or onion and herbs with a ten-minute chill) versus **leave it bare** (salt, pepper and a
-450 °F fire, Traeger's eight thin patties) — and the bare school compensates by making the
-patties thinner and the fire hotter, so the inside is done before the outside has time to
-dry. The Swedish row adds the one thing the US rows do not discuss: a mixed bison-and-pork
-patty, which is how a producer solves the lean problem at the product level rather than at
-the mixing bowl. Carryover is small here and one source quantifies it — 155 °F to 160 °F
-over the rest — which is worth knowing because it is exactly the allowance that lets a lean
-patty come off the fire still juicy.
+craft argument. The counted sources split into two schools — **bind it** (grated onion, garlic and parsley in
+the Levantine kafta, with a ten-minute chill) versus **leave it bare or nearly bare** (salt,
+pepper and a 450 °F fire for Traeger's eight thin patties; garlic and seasoning only for
+MadGuru; salt, mustard, Worcestershire and garlic for Simply Whisked) — and the bare school
+compensates by making the patties thinner and the fire hotter, so the inside is done before
+the outside has time to dry. The uncounted US record uses egg and panko to bind. The German
+Kochgourmet row rests the formed patties 20 minutes in the fridge, the only counted source
+with that step. The Swedish row adds the one thing the US rows do not discuss: a mixed
+bison-and-pork patty, which is how a producer solves the lean problem at the product level
+rather than at the mixing bowl. Carryover is small here and one source quantifies it —
+155 °F to 160 °F over the rest — which is worth knowing because it is exactly the allowance
+that lets a lean patty come off the fire still juicy.
 
 ## Summary
 
 Grilling a bison burger is a short, hot cook with one turn: 400–450 °F, 5–6 minutes a side,
-cheese in the last minute. The bison is lean enough that the craft question is whether to bind
-it — egg and panko, or grated onion and herbs with a short chill — or to go bare and thin, as
-the pellet-grill source does with eight 4-inch patties. Probe from the side into the centre
-and pull at **155 °F**, letting the rest carry it to **160 °F**; the Swedish producer's
-published floor of 70 °C says the same thing in metric. Do not push past 160 °F: there is no
-fat reserve to forgive it.
+cheese in the last minute. The leaf now holds **seven records** (six counted from five
+traditions, US ×2, German, Danish, Levantine and Swedish, plus one uncounted temperature-only
+record from Hey Grill Hey, US), covering culinary groups B, C and D; group A is absent. The
+bison is lean enough that the craft question is whether to bind it — grated onion and herbs
+in the kafta, or egg and panko in the uncounted US record — or to go bare and thin, as the
+pellet-grill source does with eight 4-inch patties. Probe from the side into the centre and
+pull at **155 °F**, letting the rest carry it to **160 °F**; Simply Whisked's 160 °F and the
+Swedish producer's floor of 70 °C say the same thing. The German Kochgourmet record states a
+much lower 56–58 °C core guidance, and the Danish MadGuru recipe gives no core temperature
+while its tips cite the Danish authority's 75 °C for minced meat. Do not push past 160 °F:
+there is no fat reserve to forgive it.
 
-> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Four fully saved source recipes (Simply Whisked, Traeger, Bison Kafta, Wrågården) plus one temperature-only record excluded from the gate (Hey Grill Hey — recipe card did not render, so no quantities). The 4–6-source count gate is met and the distinct-tradition gate is met (US, Levantine, Swedish). Two of the four counted records carry flags in-line: the kafta is skewered oblong kafta rather than a round patty, and the Swedish product is a 60/40 bison–pork blend. Temperature evidence: three sources publish a value for the meat (70 °C floor; 155 → 160 °F pull/final; 160 °F endpoint) and are quoted verbatim; Traeger and the kafta publish none and say so in their rows, with their pull lines marked house guidance. Integrity work this leaf carries: the pre-ToR version of this file gave all three of its sources **the same invented 70–72 °C pull** — including a BBC beef-burger page that publishes no bison temperature and a Chefkoch page that now returns **403** (re-fetched 2026-10-26, still 403; recorded, not worked around). Those invented numbers are retracted; nothing in this file is carried over from the old version. Failed fetches this pass: chefkoch.de (403), bbqguys.com (403), allrecipes.com (403). Culinary Groups covered here: B (US), C (Levantine), D (Sweden). Group A is absent and is the cut's remaining gap — South and Southeast Asian buffalo-mince patty recipes were searched for (carabeef/carabao, Indian and Nepali buffalo mince) and **only social-media posts were found, no fetchable recipe**; documented as a negative search rather than filled with a beef recipe. Leaf rewritten 2026-10-26.
+## Collection status and search log
+
+- **Created earlier; expanded 2026-12-18.** Two records were added on 2026-12-18: Kochgourmet's *Bison Burger* (German, Group B, first German record) and Christian Nielsen / MadGuru's *Bison burger with bacon, blue cheese and grilled red onion rings* (Danish, Group D, first Danish record).
+- **Fetched and read (HTTP 200, 2026-12-18):** kochgourmet.com/rezepte/bison-burger (German; published 12 March 2026, updated 14 December 2026) and madguru.dk/opskrift/bisonburger-med-bacon-blaaskimmelost-og-grillede-roedloegsringe?lang=en (Danish source, English page; editor Christian Nielsen; published 30 November 2026). The five earlier records were accepted as written; no earlier URL was re-verified. Their Tradition/Group lines were added.
+- **Searched 2026-12-18:** Group A terms — carabeef/carabao burger, water buffalo patty grill, Indian and Nepali buffalo-mince patty, Indonesian *daging kerbau burger*, Filipino carabao burger, Japanese バイソン; plus German (bizonburger grillen, bison hackfleisch burger), Turkish (bizon burger ızgara) and Danish (bisonburger) queries. No qualifying Group A grilled buffalo patty recipe with full quantities was found. The Indonesian *Sate Kerbau Kudus* (Sekai Gohan) is a full minced-water-buffalo recipe, but it is published as an oven bake at 375 °F / 190 °C with charcoal grilling only as an FAQ alternative, and it is skewered satay rather than a patty, so it is logged as a method-boundary lead and not counted. The German Kochgourmet and Danish MadGuru pages were accepted.
+- **Culinary groups represented:** B (US ×2, German), C (Levantine), D (Swedish, Danish). Group A is absent.
+- **Numeric sources:** 3 of the 6 counted records state an internal figure (Simply Whisked 160 °F / 71 °C; Wrågården at least 70 °C; Kochgourmet 56–58 °C), plus the uncounted Hey Grill Hey record (pull 155 °F → final 160 °F). Traeger, Bison Kafta and MadGuru are non-numeric comparators; MadGuru's tips cite the Danish authority's 75 °C for minced meat.
+- **Rejected or logged:** In the Kitch (US, Group B duplicate); Bison Basics (US duplicate); America's Test Kitchen, Dish 'n' the Kitchen, Eat North / Quench, Nexgrill, Allrecipes, Umami, Primal Pioneer, The Fresh Cooky, Food Network and other US pages (Group B duplicates or no new tradition); OTTO GOURMET (German, but built from bought pre-formed patties and gives no core temperature — logged); LivingBBQ.de (German, grills patties and finishes indirect; duplicate German tradition, logged); Noble Premium Bison *Turkish Bison Islak Burger* (Canadian authors cook in a cast-iron skillet on a grill; pan/grill and tradition doubt, logged); Sekai Gohan *Sate Kerbau Kudus* (Indonesian, full minced water-buffalo recipe but oven-baked primary method and skewered form; boundary lead, logged); The Meat Brothers India buffalo-mince page (product page with a quick beef-mince burger recipe, no buffalo-specific quantities; logged); Turkish and Japanese searches returned no qualifying in-language bison burger recipe.
+- **Integrity work this leaf carries:** the pre-ToR version of this file gave all three of its sources **the same invented 70–72 °C pull** — including a BBC beef-burger page that publishes no bison temperature and a Chefkoch page that now returns **403** (re-fetched 2026-10-26, still 403; recorded, not worked around). Those invented numbers are retracted; nothing in this file is carried over from the old version.
+
+## Limits
+
+- Group A is absent. In-language South, Southeast and East Asian searches (carabeef/carabao, Indian and Nepali buffalo mince, Indonesian *daging kerbau*, Filipino carabao, Japanese バイソン) found no qualifying grilled buffalo patty recipe with full quantities; the Indonesian *Sate Kerbau Kudus* is oven-baked as published, with charcoal only as an FAQ alternative, and is skewered, so it is logged rather than counted.
+- Count gate met (6 fully counted records plus 1 uncounted temperature-only record); distinct-tradition gate met (US ×2, German, Danish, Levantine, Swedish).
+- The Levantine kafta is skewered oblong kafta rather than a round patty, and the Swedish Wrågården product is a 60/40 bison–pork blend; both are flagged in-line and kept as written.
+- The German Kochgourmet record gives about 56–58 °C core guidance, below the 63 °C whole-muscle safe figure and the 71 °C ground-meat standard; it is recorded as stated and not averaged with the 70–71 °C records.
+- The Danish MadGuru recipe gives no core temperature and no probe step; its tips cite the Danish authority's 75 °C for minced meat. Salt, pepper and blue cheese are listed "to taste", and the recipe gives no prep time.
+- The uncounted Hey Grill Hey record has no readable quantities (recipe card did not render) and is excluded from the source gate; its pull-to-rest statement is used only as a temperature note.
+- Traeger and the kafta state no internal temperature; their rows mark the 71 °C pull as house guidance. Kochgourmet states a core figure without a probe-insertion step, and MadGuru states none; no probe step was invented.
+- The five earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 7 records (6 counted + 1 temperature-only), groups B, C and D.** Count gate met; distinct-tradition gate met (US, German, Danish, Levantine, Swedish). Group A absent; 3 of 6 counted records state an internal figure (71 °C, ≥70 °C, 56–58 °C) plus the uncounted 155→160 °F record; kafta is skewered and the Swedish product is a 60/40 bison–pork blend. Updated 2026-12-18.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `game` |
+| Cut type folder | `buffalo/` |
+| Cut slug | `buffalo_burger` |
+| Method slug | `grill` |
+| File | `buffalo_burger-grill.md` |
+| Full path | `www/recipes/game/buffalo/buffalo_burger-grill.md` |
