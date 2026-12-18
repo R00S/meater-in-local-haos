@@ -6,6 +6,7 @@ name: Salmon Fillet × Smoker
 category: fish
 meat: salmon
 cut_type: Salmon
+culinary_groups: [A, B, D]
 -->
 # Salmon Fillet × Smoker — Recipe Temperature Research
 
@@ -159,6 +160,31 @@ Varmrökt laxfilé är ett av de mest utövade användningarna av den kompakta b
 
 ---
 
+### 6. 鮭の燻製（フライパン燻製） — 黒田民子 / All About
+**Inspired by**: https://allabout.co.jp/gm/gc/303218/ (fetched 2026-12-18; page updated 2023-12-12, published 2010-09-24). 黒田民子 (Tamiko Kuroda), Home Made Cooking guide for All About (オールアバウト); Japanese home-smoking tradition (Culinary Group A). Hot-smoked in a frying pan with roasted green tea and rock sugar.
+
+**Serves**: not stated (2 salmon fillets) · **Prep**: overnight dehydration in the fridge · **Cook**: about 20 min smoking after smoking starts (about 5 min to first smoke) · **Rest**: none stated (the source gives no rest time)
+
+**Ingredients**
+- 2 salmon fillets (切り身 2切れ)
+- Salt, a little (少々; omitted if using lightly salted salmon)
+- Black pepper, a little (少々)
+- Roasted green tea (ほうじ茶), 30 g
+- Rock sugar (ザラメ糖), 3 tbsp
+- Aluminium foil and a wire rack for the frying pan
+
+**Method**
+1. Sprinkle both sides of the salmon with salt and black pepper (if using pre-salted salmon, sprinkle only the pepper).
+2. Wrap the salmon in a dehydration sheet and leave in the refrigerator overnight to draw out moisture.
+3. Line a deep frying pan and the inside of its lid with aluminium foil. Spread the roasted green tea and rock sugar evenly over the base and set a wire rack on top.
+4. Place the salmon on the rack and set over medium heat. After about 5 minutes, when smoke appears, cover the pan and smoke over low heat for **about 20 minutes**.
+5. The salmon is done when it is glossy amber and fragrant with roasted-tea smoke. The guide advises checking that smoke is present and keeping the fish clean and well handled.
+
+**Probe and endpoint**: no probe step. **Pull temperature: not stated by source.** Endpoint is about 20 minutes over low heat once smoke begins, with an amber glazed surface; no internal temperature is given.
+Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Source | Country | Device | Chamber temp | Pull temp |
@@ -168,10 +194,27 @@ Varmrökt laxfilé är ett av de mest utövade användningarna av den kompakta b
 | Soppa365 / birch leaf | FI | Savustuslaatikko | ~90–100 °C | ~63 °C at 10–15 min |
 | Kotikokki.net / campfire | FI | Savustuspönttö | campfire ~90–110 °C | ~63–68 °C at 30–45 min |
 | Camerons Products | NA | Camerons Stovetop Smoker | medium burner | ~63–66 °C at 17–20 min |
-| Minmadopskrift.dk | DK | Røgeovn | 60–70 °C | n/a (time-based) |
+| 黒田民子 / All About (JP) | JP | Frying pan with hojicha + sugar | low heat | ~20 min, no number |
 
 **Consensus pull range**: **63 °C / 145 °F** (USDA minimum for fish, fully opaque, large flakes). Swedish style optionally pulled at **50–57 °C** for a softer, moister varmrökt texture. Hot smoking is a full-doneness method — no medium-rare option in the smoker cooking path.
 
 ## What makes this method special
 
-Hot smoking a salmon fillet is the Scandinavian and Finnish table-top smoke: a lidded box with sawdust in the base and the fillet on a rack above it, set over a hob burner or a campfire. The box is the tradition — the Swedish **röklåda** and **ABU-röken**, the Finnish **savustuslaatikko** and **savustuspönttö**, the Danish **røgekasse**, and the same idea sold as the Camerons Stovetop Smoker in North America. Sweden smokes over alder with juniper and bay in the cure; Finland adds birch leaves and a sugar cube to the chips; North America uses alder or oak. Because the box is small, the cook holds the chamber with the burner rather than an oven setting, and the fillet is finished by time plus a probe in its thickest part. Two donenesses live inside the one method: the soft *varmrökt* fillet, pink and yielding at the centre, and the fully set fillet that flakes — the records disagree about which one "smoked salmon" means, not about how the box works. The foil-in-pan record is the same method with kitchen foil standing in for the box.
+Hot smoking a salmon fillet is the Scandinavian and Finnish table-top smoke: a lidded box with sawdust in the base and the fillet on a rack above it, set over a hob burner or a campfire. The box is the tradition — the Swedish **röklåda** and **ABU-röken**, the Finnish **savustuslaatikko** and **savustuspönttö**, the Danish **røgekasse**, and the same idea sold as the Camerons Stovetop Smoker in North America. Sweden smokes over alder with juniper and bay in the cure; Finland adds birch leaves and a sugar cube to the chips; North America uses alder or oak. Because the box is small, the cook holds the chamber with the burner rather than an oven setting, and the fillet is finished by time plus a probe in its thickest part. Two donenesses live inside the one method: the soft *varmrökt* fillet, pink and yielding at the centre, and the fully set fillet that flakes — the records disagree about which one "smoked salmon" means, not about how the box works. The foil-in-pan record is the same method with kitchen foil standing in for the box; the Japanese record uses a frying pan lined with foil, roasted green tea and rock sugar, so the smoke comes from tea and caramelised sugar instead of wood chips.
+
+## Summary
+
+Hot-smoked salmon fillet is a 50–66 °C pull in the numeric records, with the Scandinavian and Finnish records splitting between a soft *varmrökt* centre and a fully set, flaky fish; a sixth fetched Japanese recipe hot-smokes fillets in a foil-lined frying pan over roasted green tea and rock sugar for about 20 minutes and states no internal temperature. Groups A, B and D are present; Group C is missing.
+
+## Method boundary
+
+Hot smoking salmon fillet in a smoker, smoking box or foil-lined pan with a smoke source (wood chips, tea and sugar) belongs here. Cold smoking and cold curing are not thermal cooking methods and are not this leaf; grilling belongs in `salmon_fillet-grill.md`; oven baking belongs in `salmon_fillet-oven_bake.md`; pan searing belongs in `salmon_fillet-pan_sear.md`.
+
+## Collection status and search log
+
+- **Records:** 6 (5 earlier, 1 fetched 2026-12-18); **numeric sources:** 5; **non-numeric comparators:** 1.
+- **Groups:** A (All About / 黒田民子 Japan), B (North American Camerons), D (Swedish and Finnish records). Group C is open.
+- **Searched 2026-12-18** in Japanese (`鮭 燻製`, `鮭 熱燻`, `サーモン 燻製`) and English; accepted 黒田民子's frying-pan smoked salmon for All About. Rejected: Kunsei-Smoke 塩鮭 recipe (fish quantity omitted); ws-plan salted-salmon hot-smoke page (only salted fillets, seasonings unquantified); kunsei-smoke salmon jerky and salmon belly pages (different preparation or cut); BONIQ 38 °C smoke-powder salmon (cured cold preparation, not hot smoke); Bradley Smoker brand recipes (brand blog).
+- **Limits:** Group C open; the Japanese record states no internal temperature; the earlier consensus row for Minmadopskrift.dk had no matching source recipe and was removed.
+
+⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** 6 records (Japanese, North American, Swedish, Finnish), 5 numeric; Group C open.

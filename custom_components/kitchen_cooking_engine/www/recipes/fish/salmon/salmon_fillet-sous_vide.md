@@ -6,6 +6,7 @@ name: Salmon Fillet × Sous Vide
 category: fish
 meat: salmon
 cut_type: Salmon
+culinary_groups: [A, B]
 rest_time_min: 0
 rest_time_max: 3
 carryover_temp_c: 1
@@ -130,6 +131,30 @@ Sous vide ger laxfilén mest kontroll: filén försluts i vakuumpåse och hålls
 
 ---
 
+### 6. 65℃ サラダフィッシュ サーモン — 小野寺桂子 / BONIQ
+**Inspired by**: https://boniq.jp/recipe?p=15019&post_type=recipe (fetched 2026-12-18). 小野寺桂子 (Keiko Onodera), BONIQ official low-temperature cooking recipe site; Japanese home-cooking tradition (Culinary Group A). Written for raw-consumption (sashimi-grade) Atlantic salmon and eaten cold as a salad fish.
+
+**Serves**: 2 portions (80 g each) · **Prep**: 20 min salt rest plus cooling · **Cook**: 1 h 20 min at 65 °C · **Rest**: ice-water chill
+
+**Ingredients**
+- 160 g raw-consumption Atlantic salmon block (厚さ2.5 cm), skin and bones removed, cut into two 80 g pieces
+- Salt, 1/3 tsp (1.5 g, about 1% of the salmon's weight)
+- Coarse black pepper, 1/3 tsp (about 15 peppercorns), crushed
+- Lemon juice, 1/2 tsp
+
+**Method**
+1. Set a sous-vide circulator to **65 °C** and run for **1 h 20 min**.
+2. If the salmon has skin or bones, remove them; cut into two 80 g pieces. Salt both sides evenly and leave 20 minutes; then wipe the moisture from the surface with paper towel.
+3. Crush the peppercorns in cling film with a rolling pin and coat the salmon surface with the crushed pepper.
+4. Put each salmon piece into its own heat-safe vacuum bag and divide the 1/2 tsp lemon juice between the two bags; remove the air while submerging and seal so the pieces are fully immersed in the bath.
+5. Cook at **65 °C for 1 h 20 min**. When the timer sounds, remove the bags and cool them in ice water until completely cold.
+6. Serve cold, straight from the bag or over salad. The page states the recipe keeps about 3 days refrigerated and about 1 month frozen.
+
+**Note for MEATER probe**: a probe cannot be inserted during the sealed-bag cook. The **65 °C** bath set temperature is the cook target and the page's stated serving temperature; the source also warns that low-temperature cooking is not sterilisation and tells readers to follow its fish heating-time table.
+Final serving temperature: **65 °C / 149 °F** (bath set temperature, served cold after chilling).
+
+---
+
 ## Temperature consensus
 
 | Record | Tradition | Doneness named | Bath (= core) | Served at |
@@ -139,9 +164,10 @@ Sous vide ger laxfilén mest kontroll: filén försluts i vakuumpåse och hålls
 | 3. Heston Blumenthal | British | medium-well | 56 °C | 56 °C |
 | 4. Joël Robuchon | French classical | *mi-cuit* | 48 °C | 48 °C |
 | 5. Donna Hay | Australian | medium | 52 °C | 52 °C |
+| 6. 小野寺桂子 / BONIQ | Japanese | fully set, salad fish | 65 °C | 65 °C (served cold) |
 
-The bath is the serving figure, so this leaf is the widest in the cut at the low end: **48–56 °C**. Robuchon's 48 °C is
-*mi-cuit* and he says it is for sashimi-grade fish only; Blumenthal's 56 °C is the firmest and the only medium-well figure.
+The bath is the serving figure, so this leaf spans the widest range in the cut: **48–65 °C** once the Japanese recipe is counted. Robuchon's 48 °C is
+*mi-cuit* and he says it is for sashimi-grade fish only; Blumenthal's 56 °C is the firmest of the original five; the Japanese BONIQ recipe cooks at 65 °C for 1 h 20 min, serving the salmon cold as a firm salad fish.
 Three records land on 52 °C, which is the cut's medium band.
 
 ## What makes this method special
@@ -152,5 +178,17 @@ go into a sealed bag — the circulator's set temperature is the target.
 
 ## Summary
 
-Sous vide holds salmon at 48–56 °C and serves it at the same figure, with 52 °C the majority. Group B only; Groups A, C and
-D are missing.
+Sous vide holds salmon at 48–65 °C and serves it at the same figure (the bath set temperature), with 52 °C the majority; the Japanese BONIQ recipe at 65 °C is the firmest and is served cold. Groups A and B are present; Groups C and D are missing.
+
+## Method boundary
+
+Sealing salmon fillet in a vacuum bag and cooking it in a temperature-controlled water bath belongs here. Low-temperature oven cooking belongs in `salmon_fillet-oven_bake.md`; steaming belongs in `salmon_fillet-steam.md`; any post-bath sear is a finish to this method, not a separate leaf.
+
+## Collection status and search log
+
+- **Records:** 6 (5 earlier, 1 fetched 2026-12-18); **numeric sources:** 6 (bath temperatures); **non-numeric comparators:** 0.
+- **Groups:** A (BONIQ Japan), B (US, British, French, Australian). Groups C and D are open.
+- **Searched 2026-12-18** in Japanese (`低温調理 サーモン`, `サーモン 低温調理`) and Swedish (`sous vide lax`); accepted 小野寺桂子's 65 °C BONIQ recipe. Rejected: BONIQ 43 °C / 40 °C raw-consumption recipes (intended as raw/sashimi textures below cooked range; could be added as comparators but not used here); INKBIRD Japanese/Swedish retailer blog (brand blog, duplicate instruction set); Swedish sous-vide temperature guide pages (generic guides without full recipes); Serious Eats guide (English Group B duplicate).
+- **Limits:** Groups C and D open; the Japanese record warns about low-temperature safety and gives 65 °C for 1 h 20 min.
+
+⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** 6 records (Japanese, US, British, French, Australian), 6 numeric bath temperatures; Groups C and D open.

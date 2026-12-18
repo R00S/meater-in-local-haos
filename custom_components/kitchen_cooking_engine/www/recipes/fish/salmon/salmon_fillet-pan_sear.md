@@ -6,6 +6,7 @@ name: Salmon Fillet × Pan Sear
 category: fish
 meat: salmon
 cut_type: Salmon
+culinary_groups: [A, B, C]
 -->
 # Salmon Fillet × Pan Sear — Recipe Temperature Research
 
@@ -139,6 +140,31 @@ Pannstekning är laxfiléns bästa vardagsmetod: en het gjutjärns- eller kolst�
 
 ---
 
+### 6. Çıtır Somon — İçim
+**Inspired by**: https://www.icim.com.tr/tarifler/citir-somon-tarifi (fetched 2026-12-18). İçim (Turkish dairy brand) recipe site, recipe presented for İçim Paket Tereyağı; Turkish home-cooking tradition (Culinary Group C). Publication names no individual author.
+
+**Serves**: 2 · **Prep**: 15 min (page: hazırlık süresi) · **Cook**: skin side 5–7 min plus 1–2 min · **Rest**: 2 min
+
+**Ingredients**
+- 2 fresh salmon fillets, skin on
+- 50 g butter (İçim Paket Tereyağı)
+- 1 tbsp olive oil
+- 1 tsp salt
+- 1/2 tsp freshly ground black pepper
+
+**Method**
+1. Dry the salmon fillets thoroughly with paper towel; this is what makes the skin crisp. Season both sides with salt and pepper.
+2. Heat a wide frying pan over medium-high heat and add the olive oil.
+3. Place the fillets skin side down and cook for **5–7 minutes**, until the skin is completely crisp and golden.
+4. Add the butter to the pan. When it melts, turn the salmon and cook the flesh side for **1–2 minutes** more; the page states that an internal temperature of **50–52 °C** is enough.
+5. Remove the salmon from the pan and rest for **2 minutes** so the juices redistribute.
+
+**Pull at 50–52 °C (122–126 °F)** as stated by the source — the page gives the internal temperature without naming probe placement; measure at the thickest part of the fillet.
+**Probe and endpoint**: no probe step in the source; the internal target is 50–52 °C after 5–7 minutes skin side and 1–2 minutes flesh side.
+Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Record | Tradition | Doneness named | Pull | Served at |
@@ -148,8 +174,9 @@ Pannstekning är laxfiléns bästa vardagsmetod: en het gjutjärns- eller kolst�
 | 3. Nobu Matsuhisa | Japanese | medium | 52–54 °C | 54–57 °C |
 | 4. Heston Blumenthal | British | medium-rare | 48–50 °C | 50–52 °C |
 | 5. Neil Perry | Australian | medium | 52–54 °C | 55–57 °C |
+| 6. İçim | Turkish | internal 50–52 °C stated | 50–52 °C | not stated |
 
-Pulls run **48–54 °C** and every record serves inside **50–57 °C**. Blumenthal is the lowest and says why — he holds that
+Pulls run **48–54 °C** among the six numeric records and every record that gives a serving figure serves inside **50–57 °C**. Blumenthal is the lowest and says why — he holds that
 salmon's protein is at its best just below conventional medium-rare — and Nobu and Perry are the warmest because a miso or a
 herb crust keeps cooking after the fillet leaves the pan.
 
@@ -161,5 +188,17 @@ the crust does not steam.
 
 ## Summary
 
-Pan searing is a 48–54 °C pull and a 50–57 °C serve, with skin-side-down crispness the shared technique. Groups A and B are
-present; C and D are missing.
+Pan searing is a 48–54 °C pull and a 50–57 °C serve, with skin-side-down crispness the shared technique. A sixth fetched Turkish brand recipe cooks the skin side 5–7 minutes and states 50–52 °C. Groups A, B and C are present; D is missing.
+
+## Method boundary
+
+Short high-heat searing of salmon fillet in a pan with a thin film of oil belongs here. Coated shallow frying belongs in `salmon_fillet-pan_fry.md` when that leaf exists; oven baking belongs in `salmon_fillet-oven_bake.md`; grilling belongs in `salmon_fillet-grill.md`; air frying belongs in `salmon_fillet-air_fryer.md`.
+
+## Collection status and search log
+
+- **Records:** 6 (5 earlier, 1 fetched 2026-12-18); **numeric sources:** 6; **non-numeric comparators:** 0.
+- **Groups:** A (Nobu Japanese), B (US, French, British, Australian), C (İçim Turkish). Group D is open.
+- **Searched 2026-12-18** in Turkish (`tavada somon`, `çıtır somon`) and English; accepted İçim's Çıtır Somon. Rejected: Yemek.com tavada somon (marinade and browning only, no internal temperature; less detailed), Lezzet tavada mühürlenmiş somon (similar Group C, but İçim has explicit 50–52 °C), tarifikolay and baliktarifi pages (coated or low-detail).
+- **Limits:** Group D open; the Turkish record gives no serving temperature.
+
+⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** 6 records (Japanese, US, French, British, Australian, Turkish), 6 numeric; Group D open.

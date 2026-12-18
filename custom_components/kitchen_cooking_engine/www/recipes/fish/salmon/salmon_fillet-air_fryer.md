@@ -6,6 +6,7 @@ name: Salmon Fillet × Air Fryer
 category: fish
 meat: salmon
 cut_type: Salmon
+culinary_groups: [A, B]
 -->
 # Salmon Fillet × Air Fryer — Recipe Temperature Research
 
@@ -137,6 +138,30 @@ Laxfilén blir bra i airfryer: den snabba varmluftscirkulationen i en liten korg
 
 ---
 
+### 6. 鮭のムニエル — T-fal Japan official air-fryer recipe
+**Inspired by**: https://www.t-fal.co.jp/cooking-appliances/airfryer/recipe/8219_01 (fetched 2026-12-18). T-fal Japan official recipe site, recipe for the T-fal infrared-heating air fryer 6 L; Japanese home-kitchen tradition (Culinary Group A). Manufacturer publication, no individual author named.
+
+**Serves**: 4 · **Prep**: not stated · **Cook**: 13 min · **Rest**: none stated
+
+**Ingredients**
+- 4 salmon fillets (鮭の切り身), about 100 g each
+- Salt and pepper, as needed (塩こしょう 少々)
+- Cake flour, 4 tsp (薄力粉 小さじ4)
+- Butter, 20 g, cut into small pieces
+- 1 sheet of cooking parchment
+- Accompaniment of choice, optional
+
+**Method**
+1. Pat the salmon gently dry with paper towel, season on both sides with salt and pepper, and dust both sides with the cake flour; the page advises coating the skin side carefully so the flour covers it evenly.
+2. Line the air-fryer basket with the parchment, arrange the fillets skin side up and place the butter pieces on top.
+3. Select grill mode, **200 °C**, **13 minutes**, and start. The page notes that the grill time should be adjusted for the thickness and size of the fish.
+4. When the air fryer signals, plate the salmon and serve.
+
+**Probe and endpoint**: no probe step. **Pull temperature: not stated by source.** Endpoint is 13 minutes at 200 °C; no internal temperature or serving temperature is given.
+Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Record | Tradition | Doneness named | Pull | Served at |
@@ -146,8 +171,9 @@ Laxfilén blir bra i airfryer: den snabba varmluftscirkulationen i en liten korg
 | 3. Jamie Oliver | British | medium | 52–55 °C | 55–57 °C |
 | 4. Nigella Lawson | British | medium | 52 °C | 54–55 °C |
 | 5. Donna Hay | Australian | medium | 54 °C | 56–57 °C |
+| 6. T-fal Japan | Japanese | not stated | not stated | not stated |
 
-All five pull between **52 and 55 °C** and serve at **54–58 °C**. The two records that pull at 54 °C (McKinnon, Hay) both
+All five numeric records pull between **52 and 55 °C** and serve at **54–58 °C**. The T-fal Japan record states no internal temperature; its setting is 200 °C for 13 minutes. The two records that pull at 54 °C (McKinnon, Hay) both
 carry a glaze, and both say the same thing: the glaze hides the visual cue, so the probe is the only reliable indicator.
 
 ## What makes this method special
@@ -158,5 +184,17 @@ miso, lemon — because the machine takes moisture out of the surface.
 
 ## Summary
 
-Air frying salmon is a 52–55 °C pull and a 54–58 °C serve, with glazed records at the top. Group B only; Groups A, C and D
-are missing.
+Air frying salmon is a 52–55 °C pull and a 54–58 °C serve among the five numeric sources, with glazed records at the top; a sixth fetched Japanese manufacturer recipe gives only a 200 °C, 13-minute setting. Groups A and B are present; Groups C and D are missing.
+
+## Method boundary
+
+Cooking salmon fillet in a circulating hot-air basket belongs here. Baking in a conventional oven belongs in `salmon_fillet-oven_bake.md`; direct radiant heat under a broiler belongs in `salmon_fillet-oven_broil.md`; searing in a pan belongs in `salmon_fillet-pan_sear.md`.
+
+## Collection status and search log
+
+- **Records:** 6 (5 earlier, 1 fetched 2026-12-18); **numeric sources:** 5; **non-numeric comparators:** 1.
+- **Groups:** A (T-fal Japan), B (US, Australian, British records). Groups C and D are open.
+- **Searched 2026-12-18** in Japanese (`サーモン エアフライヤー`, `鮭 ノンフライヤー`) and English; accepted the T-fal Japan official 鮭のムニエル air-fryer recipe. Rejected: Cookpad Japan air-fryer salmon (seasonings given as 適宜, not quantified); Marc Winer Japanese pages (French author translated into Japanese, not a Japanese tradition source); 10000recipe Japanese pages (Korean platform translations); US air-fryer salmon pages duplicating Group B.
+- **Limits:** six records, but Groups C and D open; one record gives no internal temperature.
+
+⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** 6 records (Japanese, US, Australian, British), 5 numeric; Groups C and D open.

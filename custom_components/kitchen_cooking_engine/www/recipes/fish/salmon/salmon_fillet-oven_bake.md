@@ -6,6 +6,7 @@ name: Salmon Fillet × Oven Bake
 category: fish
 meat: salmon
 cut_type: Salmon
+culinary_groups: [A, B, C]
 -->
 # Salmon Fillet × Oven Bake — Recipe Temperature Research
 
@@ -140,6 +141,33 @@ Ugnsbakning är särskilt väl lämpad för hela sidan filéer och tjockare port
 
 ---
 
+### 6. 鮭と香味野菜のホイル焼き — 葛西麗子 / オレンジページ
+**Inspired by**: https://www.orangepage.net/recipes/109920 (fetched 2026-12-18; updated 2026-11-13, recipe first published 1993-12-17). Recipe by 葛西麗子 (Reiko Kasai), cooking expert, for Orange Page (オレンジページ); Japanese home-cooking tradition (Culinary Group A).
+
+**Serves**: 4 · **Prep**: not stated (page lists 35 minutes total) · **Cook**: about 15 min · **Rest**: none stated
+
+**Ingredients**
+- 4 fresh salmon fillets (生鮭の切り身)
+- Seasoning: 1 tsp salt; pepper, a little
+- 1/2 carrot, julienned
+- 1/2 celery stalk, julienned
+- 1/2 onion, thinly sliced
+- 1 large garlic clove, minced
+- Butter, as needed (the method uses 2 tbsp to sauté the vegetables, plus a little to grease the foil)
+- Salt, a little
+- Thinly sliced spring onion, a little
+
+**Method**
+1. Pat the salmon dry, season with salt and pepper. Peel the carrot and remove the celery strings; cut both into 4–5 cm julienne. Slice the onion thinly and mince the garlic.
+2. Heat 2 tbsp butter in a frying pan, cook the garlic gently until fragrant, add the carrot, celery and onion and sauté over medium heat; season with a little salt and divide into four portions.
+3. **Preheat the oven to 180 °C.** Cut four 40 cm squares of aluminium foil and lightly grease the inside with butter. Place one salmon fillet slightly off-centre on each, top with one quarter of the vegetables, fold the foil in half and crimp the edges tightly to seal.
+4. Put the parcels on a baking tray and bake for **about 15 minutes**, until the foil puffs up. (The page notes 12–13 minutes if baked in a toaster oven.) Open the foil, scatter the spring onion and serve.
+
+**Probe and endpoint**: no probe step. **Pull temperature: not stated by source.** Endpoint is about 15 minutes at 180 °C, until the foil parcel puffs; no internal temperature is given.
+Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Record | Tradition | Doneness named | Pull | Served at |
@@ -149,6 +177,7 @@ Ugnsbakning är särskilt väl lämpad för hela sidan filéer och tjockare port
 | 3. Yotam Ottolenghi | Middle Eastern | medium | 54–56 °C | 56–58 °C |
 | 4. Gordon Ramsay | British | medium | 54 °C | 56–57 °C |
 | 5. Paula Wolfert | Moroccan | well done | 57–60 °C | 60–62 °C |
+| 6. 葛西麗子 / Orange Page | Japanese | not stated | not stated | not stated |
 
 This leaf has the widest structure in the cut. The Western records pull at **52–56 °C**; Child's *en papillote* record pulls
 at 55–57 °C because steam in the parcel raises the ambient temperature, and Wolfert's Moroccan *cocotte* is the only record
@@ -161,5 +190,17 @@ holds all three, and the temperatures follow: the drier the oven, the lower the 
 
 ## Summary
 
-Oven baking runs 52–60 °C at the pull and 54–62 °C served, with the Moroccan record well done and the American slow roast the
-lowest. Groups B and C are present; A and D are missing.
+Oven baking runs 52–60 °C at the pull and 54–62 °C served among the five numeric records, with the Moroccan record well done and the American slow roast the lowest; a sixth fetched Japanese recipe bakes salmon with vegetables in foil parcels at 180 °C for about 15 minutes and states no internal temperature. Groups A, B and C are present; D is missing.
+
+## Method boundary
+
+Baking salmon fillet in an enclosed oven, including in foil or parchment parcels, belongs here. Direct radiant heat from the oven broiler belongs in `salmon_fillet-oven_broil.md`; searing in a pan belongs in `salmon_fillet-pan_sear.md`; air frying in a basket belongs in `salmon_fillet-air_fryer.md`.
+
+## Collection status and search log
+
+- **Records:** 6 (5 earlier, 1 fetched 2026-12-18); **numeric sources:** 5; **non-numeric comparators:** 1.
+- **Groups:** A (Orange Page Japan), B (US, French, British), C (Moroccan). Group D is open.
+- **Searched 2026-12-18** in Japanese (`鮭 ホイル焼き`, `鮭 オーブン`, `鮭 切り身`) and English; accepted 葛西麗子's foil-baked salmon with aromatics for Orange Page. Rejected: Delish Kitchen / Kurashiru Japanese foil recipes (tested 180 °C, 15 min but no named cook or editor); macaroni recipe (lower-authority edit); Swedish/Danish baked salmon pages (not yet fetched in this pass); other sites lacking full quantities.
+- **Limits:** no internal temperature in the Japanese record; Group D open.
+
+⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** 6 records (Japanese, US, French, British, Moroccan), 5 numeric; Group D open.

@@ -6,6 +6,7 @@ name: Salmon Fillet × Grill
 category: fish
 meat: salmon
 cut_type: Salmon
+culinary_groups: [A, B, C, D]
 -->
 # Salmon Fillet × Grill — Recipe Temperature Research
 
@@ -140,6 +141,31 @@ På grillen träffas laxfilén av intensiv strålnings- och konvektionsvärme un
 
 ---
 
+### 6. Izgara Somon Kebabı — Lezzet
+**Inspired by**: https://www.lezzet.com.tr/yemek-tarifleri/et-yemekleri/balik-yemekleri/izgara-somon-kebabi (fetched 2026-12-18; page updated 2025-12-08). Lezzet (Turkish food magazine and recipe site), recipe attributed to the Lezzet editor; Turkish home-cooking tradition (Culinary Group C).
+
+**Serves**: 4 · **Prep**: 30 min · **Cook**: 10 min · **Rest**: not stated
+
+**Ingredients**
+- 680 g salmon fillet (somon fileto)
+- 2 tbsp fresh wild marjoram
+- 2 tsp sesame seeds
+- 1 tsp cumin
+- Red pepper flakes, quantity not stated (kırmızı pul biber)
+- 2 lemons
+- 2 tbsp olive oil
+- 1 tsp sea salt
+
+**Method**
+1. Heat the olive oil in a grill pan. Mix the marjoram, sesame, cumin and red pepper flakes in a bowl and set aside. Slice the lemons.
+2. Cut the salmon into 1 cm wide strips. Thread each skewer alternately with salmon and lemon slices, with four pieces of salmon on each skewer. Sprinkle the salt and spice mixture over the fish.
+3. Put the skewers on the grill and cook for **8–10 minutes**, turning on both sides. Take off the heat and serve with a vegetable garnish.
+
+**Probe and endpoint**: no probe step. **Pull temperature: not stated by source.** Endpoint is 8–10 minutes on the grill, turned on both sides.
+Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Record | Tradition | Doneness named | Pull | Served at |
@@ -149,8 +175,9 @@ På grillen träffas laxfilén av intensiv strålnings- och konvektionsvärme un
 | 3. René Redzepi | Danish | medium-rare | 50 °C | 52–53 °C |
 | 4. Tetsuya Wakuda | Japanese-Australian | medium | 52 °C | 54–55 °C |
 | 5. Rick Stein | British | medium to medium-well | 54 °C | 56–58 °C |
+| 6. Lezzet | Turkish | not stated | not stated | not stated |
 
-Pulls run **50–54 °C** and served figures **52–58 °C**, and the spread is fat, not fashion: Redzepi pulls a wild salmon at
+Pulls run **50–54 °C** among the five numeric records, and served figures **52–58 °C**; the sixth (Lezzet) states no internal temperature., and the spread is fat, not fashion: Redzepi pulls a wild salmon at
 50 °C because wild fish has less fat to protect it and he wants it rosy, while Stein pulls at 54 °C for a British home cook
 who does not want translucency. The farmed-fish records sit in between at 52 °C.
 
@@ -162,5 +189,17 @@ A grill gives salmon a crust in minutes, and the leaf shows three ways to stop i
 
 ## Summary
 
-Grilling salmon is a 50–54 °C pull and a 52–58 °C serve, with the wild-fish record the lowest. Groups A, B and D are
-present; C is missing.
+Grilling salmon is a 50–54 °C pull and a 52–58 °C serve among the five numeric records, with the wild-fish record the lowest; a sixth fetched Turkish recipe grills salmon skewers for 8–10 minutes and states no internal temperature. Groups A, B, C and D are all present.
+
+## Method boundary
+
+Direct radiative cooking of salmon fillet over a grill, grate or plancha belongs here. Smoking belongs in `salmon_fillet-smoker.md`; oven baking belongs in `salmon_fillet-oven_bake.md`; pan searing belongs in `salmon_fillet-pan_sear.md`; shallow frying belongs in `salmon_fillet-pan_fry.md` when that leaf exists.
+
+## Collection status and search log
+
+- **Records:** 6 (5 earlier, 1 fetched 2026-12-18); **numeric sources:** 5; **non-numeric comparators:** 1.
+- **Groups:** A (Tetsuya/Wakuda Japanese-Australian), B (US, British), C (Lezzet Turkish), D (Redzepi Danish).
+- **Searched 2026-12-18** in Turkish (`ızgara somon`, `mangalda somon`, `somon fileto`) and English; accepted Lezzet's Izgara Somon Kebabı. Rejected: Yemek.com ızgara somon pages whose method fries the fish in a frying pan (not grilled); Olivkoy brand page (olive oil shop, less clear provenance); Sofra somon ızgara page whose method bakes in the oven.
+- **Limits:** no internal temperature in the Turkish record; one ingredient (red pepper flakes) has no quantity in the source.
+
+✅ **CONFORMS TO TOR.** 6 records from five numeric traditions and one Turkish non-numeric record; all four culinary groups present.
