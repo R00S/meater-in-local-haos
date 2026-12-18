@@ -1074,7 +1074,7 @@ Place the file at:
 custom_components/kitchen_cooking_engine/www/recipes/<category>/<cut_type>/{slug}-{method}.md
 ```
 
-For example, a hake leaf belongs in `fish/white_fish/`, while a bone-in chicken thigh leaf belongs in `poultry/chicken/`. The parent cut overview lists its method leaves under **Research files by cooking method**.
+For example, a hake leaf belongs in `fish/gadoids/`, while a bone-in chicken thigh leaf belongs in `poultry/chicken/`. The parent cut overview lists its method leaves under **Research files by cooking method**.
 
 The file must start with a `<!-- KCE:CUT_METHOD … -->` YAML block:
 

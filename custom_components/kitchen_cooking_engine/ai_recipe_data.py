@@ -246,7 +246,7 @@ PROTEIN_TO_SUBCAT = {
     "turkey": "poultry", "duck": "poultry", "goose": "poultry",
     # Fish & seafood
     "fish": "fish", "salmon": "fish", "cod": "fish", "tuna": "fish",
-    "herring": "fish", "trout": "fish", "mackerel": "fish", "sardines": "fish",
+    "herring": "fish", "trout": "fish", "rainbow_trout": "fish", "mackerel": "fish", "sardines": "fish",
     "catfish": "fish", "anchovies": "fish", "mussels": "fish",
     "crab": "fish", "shrimp": "fish", "lobster": "fish", "prawns": "fish",
     "clams": "fish", "octopus": "fish", "canned_tuna": "fish",

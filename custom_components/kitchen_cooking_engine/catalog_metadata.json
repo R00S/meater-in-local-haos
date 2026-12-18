@@ -157,10 +157,6 @@
       "sv": "Rotfrukter",
       "da": "Rodfrugter"
     },
-    "salmon": {
-      "sv": "Lax",
-      "da": "Laks"
-    },
     "shellfish": {
       "sv": "Skaldjur",
       "da": "Skaldyr"
@@ -185,13 +181,29 @@
       "sv": "Hjort",
       "da": "Hjort"
     },
-    "white_fish": {
-      "sv": "Vit fisk",
-      "da": "Hvid fisk"
-    },
     "wild_boar": {
       "sv": "Vildsvin",
       "da": "Vildsvin"
+    },
+    "salmonids": {
+      "sv": "Laxfiskar",
+      "da": "Laksefisk"
+    },
+    "gadoids": {
+      "sv": "Torskfiskar",
+      "da": "Torskefisk"
+    },
+    "flatfish": {
+      "sv": "Plattfiskar",
+      "da": "Fladfisk"
+    },
+    "other_sea_fish": {
+      "sv": "Övrig havsfisk",
+      "da": "Anden havfisk"
+    },
+    "freshwater_fish": {
+      "sv": "Insjöfisk",
+      "da": "Ferskvandsfisk"
     }
   },
   "cut_types": {
@@ -329,10 +341,6 @@
       "sv": "Rotfrukter",
       "da": "Rodfrugter"
     },
-    "Salmon": {
-      "sv": "Lax",
-      "da": "Laks"
-    },
     "Shellfish": {
       "sv": "Skaldjur",
       "da": "Skaldyr"
@@ -361,10 +369,6 @@
       "sv": "Hjort",
       "da": "Hjort"
     },
-    "White Fish": {
-      "sv": "Vit fisk",
-      "da": "Hvid fisk"
-    },
     "Whole": {
       "sv": "Hel",
       "da": "Hel"
@@ -372,6 +376,26 @@
     "Wild Boar": {
       "sv": "Vildsvin",
       "da": "Vildsvin"
+    },
+    "Salmonids": {
+      "sv": "Laxfiskar",
+      "da": "Laksefisk"
+    },
+    "Gadoids": {
+      "sv": "Torskfiskar",
+      "da": "Torskefisk"
+    },
+    "Flatfish": {
+      "sv": "Plattfiskar",
+      "da": "Fladfisk"
+    },
+    "Other Sea Fish": {
+      "sv": "Övrig havsfisk",
+      "da": "Anden havfisk"
+    },
+    "Freshwater Fish": {
+      "sv": "Insjöfisk",
+      "da": "Ferskvandsfisk"
     }
   },
   "doneness": {
