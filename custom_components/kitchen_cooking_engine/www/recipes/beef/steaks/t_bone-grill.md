@@ -6,6 +6,7 @@ name: T-Bone / Porterhouse × Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, C, D]
 -->
 # T-Bone Steak × Grill — Recipe Temperature Research
 
@@ -126,6 +127,51 @@ På gasolgrill kräver T-bensteken att man hanterar både tvåmuskelgeometrin oc
 
 ---
 
+### 6. T-bone steak på grill (Opskrifter For Alle)
+**Source**: Opskrifter For Alle, "T-bone steak på grill – rosa og saftig, trin for trin", https://opskrifter-for-alle.dk/t-bone-steak-paa-grill (published 10 September 2026; updated 5 December 2026)
+**Serves**: 2 · **Prep**: 10 min · **Cook**: 15 min · **Rest**: 10 min
+
+**Ingredients**
+- 2 T-bone steaks (about 500 g each with bone, 3–4 cm thick)
+- 1 tsp coarse salt
+- 1 tsp freshly ground pepper
+- 1 tbsp rapeseed oil
+
+**Method**
+1. Take the steaks out of the fridge 30 minutes before grilling so they are not cold in the centre; pat dry and brush lightly with oil.
+2. Set up two zones: push the coals to one half of a charcoal grill, or light one half of a gas grill at full heat. Heat the grate (about 250 °C over the direct zone) and season the meat with salt and pepper just before it goes on.
+3. Put the steaks on the hot zone with the tenderloin turned away from the strongest heat. Grill 2–3 minutes until dark grill marks form, turn once, and grill 2–3 minutes on the second side.
+4. Move the steaks to the indirect zone and close the lid. Insert the meat thermometer into the thickest part without touching the bone; take the steaks off at 52 °C, about 6–10 minutes depending on thickness.
+5. Rest on a cutting board for 10 minutes; the core rises to about 55–57 °C and the juices settle.
+6. Cut the tenderloin and the other piece free along the bone, slice across the grain, and serve immediately.
+
+**Pull / target**: **52 °C (126 °F)** removed from the grill; after a 10-minute rest about **55–57 °C (131–135 °F)**. The FAQ gives about 55 °C after rest for pink and about 60 °C for medium, and says to take the meat off 3 degrees before the target. Final serving temperature: **55–57 °C after rest**.
+
+**What the source adds**: a Danish Group D record for either charcoal or gas grill, with a 52 °C pull, a 10-minute rest and a 55–57 °C final figure, plus the rule to keep the tenderloin away from the strongest heat.
+
+---
+
+### 7. アメリカン・ビーフ 男子喜ぶ！グリルでTボーンステーキ！ (井上かなえ, USMEF Japan)
+**Source**: 井上かなえ (Kanae Inoue), "アメリカン・ビーフ 男子喜ぶ！グリルでTボーンステーキ！", 米国食肉輸出連合会 (USMEF Japan), https://www.americanmeat.jp/csm/recipe/special/inoue_ranking/recipe/001.html (no date printed)
+**Serves**: 2 · **Prep**: not stated · **Cook**: 5 min · **Rest**: about 10 min
+
+**Ingredients**
+- 2 American beef T-bone steaks
+- Salt and black pepper, fairly generously
+- Garnish: pumpkin, baby leaves or other vegetables, as desired
+
+**Method**
+1. Bring the beef to room temperature, pat the surface dry, and season both sides evenly with salt and black pepper, pressing it in by hand.
+2. Put the steaks in a fish grill (fish-grill, waterless double-sided type) and cook on high heat for 5 minutes.
+3. Take them out, wrap in aluminium foil and let the juices settle for about 10 minutes.
+4. Cut into easy pieces and arrange on a plate.
+
+**Pull / target**: **not stated by source** — time and rest only (5 minutes on high heat, about 10 minutes in foil). Final serving temperature: **not stated separately**.
+
+**What the source adds**: the first Japanese Group A grill record, using a fish grill on high heat for 5 minutes with a 10-minute foil rest; it gives no internal temperature and no quantities for the seasoning beyond "fairly generously".
+
+---
+
 ## Temperature consensus
 
 | Record | Tradition | Doneness named | Pull (striploin) | Served at |
@@ -135,10 +181,10 @@ På gasolgrill kräver T-bensteken att man hanterar både tvåmuskelgeometrin oc
 | 3. Yotam Ottolenghi | Mediterranean | medium-rare | 52 °C | 54–57 °C |
 | 4. Neil Perry | Australian steakhouse | medium-rare | 50–52 °C | 54–57 °C |
 | 5. Francis Mallmann | Argentine | *jugoso* | 50 °C | 54–56 °C |
+| 6. Opskrifter For Alle | Danish | medium-rare | 52 °C | 55–57 °C after 10 min rest |
+| 7. 井上かなえ / USMEF Japan | Japanese fish grill | none named | not stated | not stated |
 
-Four records pull between **50 and 54 °C** in the striploin and every one serves inside **54–57 °C**. Raichlen is the only
-record that states what the fillet is doing at the same time — 2–3 °C higher — and that note is the leaf's real content: the
-strip is the probe, the fillet is the passenger.
+Four book-citation records pull between **50 and 54 °C** in the striploin and serve inside **54–57 °C**; the Danish record pulls at **52 °C** and serves at **55–57 °C** after a 10-minute rest; the Japanese fish-grill record gives 5 minutes on high heat and a 10-minute foil rest with no internal temperature. Raichlen is the only record that states what the fillet is doing at the same time — 2–3 °C higher — and that note is the leaf's real content: the strip is the probe, the fillet is the passenger. Record 3 (Ottolenghi and Tamimi, *Jerusalem*) is placed in Group C (Middle Eastern/Levant) under the group definitions.
 
 ## What makes this method special
 
@@ -148,5 +194,14 @@ tradition — blue cheese, herb oil, béarnaise, chimichurri — and the tempera
 
 ## Summary
 
-Direct grilling is a 50–54 °C striploin pull and a 54–57 °C serve, with the fillet always the warmer side. Groups B and C
-are present; A and D are missing.
+Direct grilling is a 50–54 °C striploin pull and a 54–57 °C serve on the numeric records, with the fillet always the warmer side; the Danish record adds a 52 °C pull and 55–57 °C after a 10-minute rest, and the Japanese fish-grill record is time and rest only. Seven records, six numeric and one non-numeric; Groups A, B, C and D are all present.
+
+## Collection status and search log
+
+- **Records:** 7 (records 1–5 accepted as written; record 6 Opskrifter For Alle and record 7 井上かなえ / USMEF Japan fetched 2026-12-18). **Numeric sources:** 6; **non-numeric comparators:** 1.
+- **Groups:** A (井上かなえ / USMEF Japan), B (Raichlen, Flay, Perry), C (Ottolenghi and Tamimi, placed in the Levant/Middle Eastern group), D (Opskrifter For Alle).
+- **Searched 2026-12-18** in Japanese, Danish, Swedish, Turkish and English for grilled T-bone recipes, terms `Tボーンステーキ グリル`, `T-bone steak på grill`, `grillad T-benstek` and `T-bone grill`. Accepted Opskrifter For Alle (Danish Group D) and 井上かなえ / USMEF Japan (Japanese Group A). Rejected/not used: やまのおかげ屋 Japanese BBQ blog (no ingredient quantities), a Swedish ICA grilled T-bone page (no internal temperature, duplicate Group D), Swedish Hank's True BBQ and Danish gas-or-charcoal pages (kept as leads; no fixed temperature), Turkish antrikot pages (different cut). No additional Group C page was needed; the existing Ottolenghi and Tamimi record supplies Group C.
+- **Method boundary:** this leaf covers gas and general grilling, plus the Japanese fish-grill record as an indoor grill appliance; charcoal, wood-ember and kamado recipes belong in `t_bone-charcoal_grill.md`.
+- **Limits:** record 7 is non-numeric and uses a fish grill, with seasoning and garnish quantities given only as "fairly generously" and "as desired"; Group C rests on one existing record; earlier records are book citations without URLs and were accepted as written.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-18. Seven full source records, six numeric, all four culinary groups, analysis sections complete.

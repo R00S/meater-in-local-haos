@@ -6,6 +6,7 @@ name: T-Bone / Porterhouse × Oven Roast
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, D]
 -->
 # T-Bone Steak × Oven Roast — Recipe Temperature Research
 
@@ -124,19 +125,44 @@ Ugnsstekning av T-benstek fungerar bäst som omvänd searing: först 120–135 �
 
 ---
 
+### 6. T-bone steak brunet og bagt på rist ved 180 grader (Christian Nielsen, MadGuru)
+**Source**: Christian Nielsen (Redaktør), "T-bone steak brunet og bagt på rist ved 180 grader med bordelaisesauce", https://madguru.dk/opskrift/t-bone-steak-brunet-og-bagt-paa-rist-ved-180-grader-med-bordelaisesauce (published 30 November 2026)
+**Serves**: 4 · **Time**: 1 h 42 min total · **Cook**: 5–7 min oven after a 1-min-per-side sear · **Rest**: not stated
+
+**Ingredients**
+- 4 T-bone steaks, 300–400 g each
+- 1 bunch fresh thyme
+- 1 tbsp rapeseed oil
+- **Potato fondants**: 6 baking potatoes (900 g); 1 tbsp rapeseed oil; 2 garlic cloves (10 g); 5 thyme sprigs; 2 dl chicken stock
+- **Bordelaise sauce**: 2 shallots (50 g); 2 garlic cloves (10 g); 6 thyme sprigs; 2 bay leaves; 1 bottle red wine; 1 dl (100 g) red wine vinegar; 5 dl chicken or veal stock; 2 shallots (50 g) for garnish; 1 dl (100 g) port; 50 g beef marrow; 50 g cold butter in small cubes; 1 tbsp gastrik; a pinch of salt and pepper
+
+**Method**
+1. Chop 2 shallots and the garlic; sweat in a little oil without browning. Add thyme, bay leaves, red wine and red wine vinegar and reduce to one third (about 15 minutes).
+2. Add the stock and reduce until thick, glossy and concentrated; strain into a saucepan (about 30 minutes).
+3. Chop the remaining 2 shallots, put them in a pot with the port and reduce until the onions begin to caramelise. Blanch the marrow 30 seconds in lightly salted boiling water and slice it thinly (about 10 minutes).
+4. Peel the potatoes and halve them into 12 small fondants. Brown well in oil, add whole garlic cloves, thyme and chicken stock, season, and braise in the oven at 170 °C for 20–25 minutes, turning 3–4 times (about 30 minutes).
+5. Score the fat edge of each T-bone. Brown the steaks in a hot pan with a little oil, about 1 minute per side, until golden (about 5 minutes).
+6. Put the steaks on a rack over a baking tray, season with salt, pepper and thyme, and bake at 180 °C for 5–7 minutes.
+7. Whisk the cold butter into the warm sauce; adjust with salt, pepper and gastrik. Stir in the caramelised onions and marrow and simmer 1 minute. Serve with the steaks and potato fondants (about 5 minutes).
+
+**Pull / target**: **not stated by source** — time only (180 °C for 5–7 minutes after a 1-minute-per-side pan sear). The recipe says explicitly that it gives no core temperature. Final serving temperature: **not stated separately**.
+
+**What the source adds**: the first Danish Group D oven record, a sear-then-oven method at 180 °C for 5–7 minutes on a rack, with a full four-serving dinner recipe but no core temperature, no rest time and a visible note that the steak rests before slicing.
+
+---
+
 ## Temperature consensus
 
 | Record | Tradition | Doneness named | Pull (striploin) | Served at |
 |---|---|---|---|---|
-| 1. America's Test Kitchen (reverse sear) | American | medium-rare | not printed | 53–57 °C |
+| 1. America's Test Kitchen (reverse sear) | American | medium-rare | 48–50 °C | 53–57 °C |
 | 2. Gordon Ramsay | British restaurant | medium-rare | 50–52 °C | 54–57 °C |
 | 3. Heston Blumenthal (ultra-low) | British | medium-rare | 52 °C, equal to the oven | 52 °C |
 | 4. Alice Waters | Californian | medium-rare | 52 °C | 55–57 °C |
 | 5. Fergus Henderson | British | rare to medium-rare | 50–52 °C | 53–56 °C |
+| 6. Christian Nielsen / MadGuru | Danish | medium-rare ("mediumrød") | not stated | not stated |
 
-Four records pull between **50 and 52 °C** in the striploin; Blumenthal's 52 °C oven cannot take the core above its own
-temperature, so his pull and his serving figure are the same. ATK's reverse-sear record prints no pull at all and only a
-53–57 °C serving band, which is recorded here as a page that prints none rather than given a borrowed figure.
+All five earlier records print a pull, spanning **48–52 °C** in the striploin: ATK pulls at **48–50 °C** from the low oven and serves at 53–57 °C; Blumenthal's 52 °C oven cannot take the core above its own temperature, so his pull and his serving figure are the same. The Danish record is time only (180 °C for 5–7 minutes after a 1-minute-per-side sear) and states no core temperature or serving figure.
 
 ## What makes this method special
 
@@ -146,5 +172,15 @@ in the strip and a rest of 5 minutes.
 
 ## Summary
 
-Oven roasting is a 50–52 °C striploin pull and a 52–57 °C serve, with one record printing no pull. Group B only; Groups A,
-C and D are missing.
+Oven roasting is a 48–52 °C striploin pull and a 52–57 °C serve on the five numeric records; one Danish record adds a sear-then-oven method at 180 °C for 5–7 minutes with no core figure. Six records, five numeric and one non-numeric; Groups B and D are present; Groups A and C are open.
+
+## Collection status and search log
+
+- **Records:** 6 (records 1–5 accepted as written; record 6 Christian Nielsen / MadGuru fetched 2026-12-18). **Numeric sources:** 5; **non-numeric comparators:** 1.
+- **Groups:** B (the five earlier records), D (MadGuru, Danish); Groups A and C open.
+- **Searched 2026-12-18** in Danish, Swedish, Japanese, Turkish and English for oven-roast T-bone recipes, terms `T-bone steak i ovn`, `T-benstek ugn`, `Tボーンステーキ オーブン` and `T-bone steak fırında`. Accepted Christian Nielsen / MadGuru (Danish Group D). Rejected/not used: Danish Crown T-bone (pan recipe recorded in `t_bone-pan_sear.md`; its oven variant is noted but no separate record); やまのおかげ屋 Japanese oven method (no ingredient quantities, only a short home-cook aside); Turkish pages returned no qualifying T-bone oven recipe; no qualifying Group A or Group C page fetched.
+- **Sweep 2026-12-18:** other common T-bone methods were checked. Sous vide produced several full-recipe leads (IzzyCooking, GastroFun, Sip Bite Go, Nem-madplan, Sousvidekenner, MyChicagoSteak, Anova, Grillfürst); broiling produced MyChicagoSteak and similar leads; pan-fried and slow-cooker searches returned overlapping pan-sear pages or no qualifying T-bone recipe. None was fetched to four records, so no new leaf was registered and `cooking_methods_researched` stays 0.
+- **Method boundary:** this leaf covers sear-then-oven and reverse-sear cooking; recipes cooked entirely in a pan belong in `t_bone-pan_sear.md`, and grilled recipes belong in `t_bone-grill.md` or `t_bone-charcoal_grill.md`.
+- **Limits:** Groups A and C open; record 6 is a full four-serving dinner recipe whose steak step is short, and it prints no core temperature or rest time; ATK's consensus pull was corrected to its own 48–50 °C step; earlier records are book citations without URLs and were accepted as written.
+
+> ⚠️ **PARTIAL RESEARCH — Groups A and C are open; counts are recorded in the cut file.**
