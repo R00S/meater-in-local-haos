@@ -6,6 +6,7 @@ name: Cod Fillet × Pan Fry
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Cod Fillet × Pan Fry — Recipe Temperature Research
 
@@ -22,7 +23,8 @@ En lätt beläggning av kryddad mjöl eller det nakna köttet fungerar båda —
 ## Source recipes
 
 ### 1. Fish and Chips at Home (inspired by Heston Blumenthal)
-**Inspired by**: Heston Blumenthal, *Heston Blumenthal at Home* (Bloomsbury Publishing, 2011)  
+**Inspired by**: Heston Blumenthal, *Heston Blumenthal at Home* (Bloomsbury Publishing, 2011)
+**Tradition**: British fish-and-chips tradition — **Culinary Group B** (British). **Source**: book citation — no URL; earlier record accepted as written. **Boundary**: battered and fried in deep or shallow oil, not plain pan-fried fillet; kept as a comparator.
 **Serves**: 2 · **Prep**: 30 min (+30 min rest for batter) · **Cook**: 8–10 min · **Rest**: 2 min
 
 **Ingredients**
@@ -45,7 +47,8 @@ En lätt beläggning av kryddad mjöl eller det nakna köttet fungerar båda —
 ---
 
 ### 2. Filets de Poisson Sautés au Beurre (inspired by Julia Child)
-**Inspired by**: Julia Child, *Mastering the Art of French Cooking, Volume 1* (Alfred A. Knopf, 1961)  
+**Inspired by**: Julia Child, *Mastering the Art of French Cooking, Volume 1* (Alfred A. Knopf, 1961)
+**Tradition**: French classical cooking — **Culinary Group B** (French). **Source**: book citation — no URL; earlier record accepted as written.
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 6–8 min · **Rest**: 2 min
 
 **Ingredients**
@@ -71,7 +74,8 @@ En lätt beläggning av kryddad mjöl eller det nakna köttet fungerar båda —
 ---
 
 ### 3. Pan-Fried Cod with Lemon and Capers (inspired by Rick Stein)
-**Inspired by**: Rick Stein, *Rick Stein's Seafood* (BBC Books, 2001)  
+**Inspired by**: Rick Stein, *Rick Stein's Seafood* (BBC Books, 2001)
+**Tradition**: British seafood cooking — **Culinary Group B** (British). **Source**: book citation — no URL; earlier record accepted as written.
 **Serves**: 2 · **Prep**: 5 min · **Cook**: 7–8 min · **Rest**: 2 min
 
 **Ingredients**
@@ -97,7 +101,8 @@ En lätt beläggning av kryddad mjöl eller det nakna köttet fungerar båda —
 ---
 
 ### 4. Pan-Fried Blue Cod with Yuzu Butter (inspired by Tetsuya Wakuda)
-**Inspired by**: Tetsuya Wakuda, *Tetsuya* (Penguin Australia, 2000)  
+**Inspired by**: Tetsuya Wakuda, *Tetsuya* (Penguin Australia, 2000)
+**Tradition**: Australian-Japanese cooking — **Culinary Group B** (Australian, with yuzu accent). **Source**: book citation — no URL; earlier record accepted as written.
 **Serves**: 2 · **Prep**: 10 min (+1 h dry cure) · **Cook**: 7–8 min · **Rest**: 2 min
 
 **Ingredients**
@@ -121,7 +126,8 @@ En lätt beläggning av kryddad mjöl eller det nakna köttet fungerar båda —
 ---
 
 ### 5. Sole Meunière (inspired by Jacques Pépin)
-**Inspired by**: Jacques Pépin, *New Complete Techniques* (Black Dog & Leventhal Publishers, 2012), based on *La Technique* (1976)  
+**Inspired by**: Jacques Pépin, *New Complete Techniques* (Black Dog & Leventhal Publishers, 2012), based on *La Technique* (1976)
+**Tradition**: French classical *meunière* — **Culinary Group B** (French). **Source**: book citation — no URL; earlier record accepted as written. **Boundary**: the technique is *meunière* (flour, butter, lemon, parsley); the source is written for Dover sole and adapted to cod fillet, so it is kept as a comparator.
 **Serves**: 2 · **Prep**: 8 min · **Cook**: 6–8 min · **Rest**: 2 min
 
 **Ingredients**
@@ -144,3 +150,66 @@ En lätt beläggning av kryddad mjöl eller det nakna köttet fungerar båda —
 8. Remove to warm plates. Wipe the pan clean. Add whole butter; heat until nut-brown and fragrant. Add lemon juice; it will sizzle. Scatter parsley; pour *beurre meunière* over fillets. Final serving temperature: **62–65 °C / 144–149 °F** (fully cooked, French classical standard).
 
 ---
+
+### 6. Stekt torsk med dillmajonnäs (Vasafiskerian, Sweden)
+**Source**: Vasafiskerian, "Stekt torsk med dillmajonnäs"; https://vasafiskerian.se/blogs/recept/stekt-torsk-med-dillmajonnas (fetched 2026-12-18; published 19 March 2024).
+**Tradition**: Swedish everyday home cooking — **Culinary Group D** (Swedish).
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 12 min (20 min total in the source)
+
+**Temperature guidance** (as the source states it):
+- Pan-fry in butter and oil over **medium heat**, **3–4 minutes per side**, until golden brown and cooked through
+- No internal temperature and no probe cue; the recipe judges by colour and by being cooked through
+
+**Ingredients**
+- 4 cod fillets (about 150 g per portion)
+- 1 dl plain flour; 1 tsp salt; 1 pinch white pepper
+- 1 egg
+- 2 dl breadcrumbs
+- 2 tbsp butter; 1 tbsp oil
+- **Dill mayonnaise**: 1 dl mayonnaise; ½ dl finely chopped dill; 1 tbsp lemon juice; 1 tsp sugar; salt and pepper
+
+**Method**
+1. Mix flour, salt and pepper on a plate.
+2. Beat the egg on another plate.
+3. Put the breadcrumbs on a third plate.
+4. Coat the cod fillets in the flour mixture, then in the egg, and lastly in the breadcrumbs.
+5. Heat the butter and oil in a frying pan over medium heat.
+6. Fry the cod fillets about 3–4 minutes per side, until golden brown and cooked through.
+7. Mix the mayonnaise, dill, lemon juice, sugar, salt and pepper into a dill mayonnaise.
+8. Serve the fried cod with dill mayonnaise, boiled potatoes and a green salad.
+
+**What the source adds**: it is the first Group D pan-fry record in the leaf and the first plain Swedish breaded fillet; it gives a time-per-side cue but no internal temperature.
+
+---
+
+## Temperature consensus
+
+The six records all describe a quick pan-fry in fat with a thin flour, crumb or batter coating, but they differ in how they judge doneness. The five book-derived records give **60–65 °C** pull figures — Blumenthal 63–65 °C (battered), Child 60–62 °C, Stein 62–64 °C, Tetsuya 60 °C and Pépin 60–62 °C — while the new Swedish record (Vasafiskerian) gives no internal temperature and relies on 3–4 minutes per side at medium heat, golden brown and cooked through. Cooking times across the leaf are **2–5 minutes per side**, depending on thickness and coating. The leaf keeps the book pulls as the numeric record and the Swedish time cue as the Group D practice; it does not average them into one figure.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Swedish | `stekt torskfilé recept`, `stekt torsk panna` | Vasafiskerian stekt torsk med dillmajonnäs (accepted, Group D, 3–4 min per side, no internal temperature); Linas Matkasse, Tina, Köket, ICA, Tasteline, Bakstunden, Zeinas Kitchen (full or partial recipes, no internal temperature); Lisa Elmqvist (gravy-brined, no internal temperature) |
+| English | `pan fried cod recipe`, `pan fried cod temperature` | Group B recipes (Delicious Little Bites, Well Plated, A Couple Cooks, Umami Girl, Great British Chefs 63 °C) — not collected; no Group A or C recipe found |
+| Japanese | `たら フライパン 焼き レシピ`, `たらのピカタ焼き` | 京都河市水産 たらのピカタ焼 (Group A, egg-coated pan-fry, 2+2 minutes, no internal temperature); logged as a lead, not collected |
+| Turkish / Arabic | `pan fried cod Turkish`, `سمك القد المقلي` | no qualifying Group C pan-fried cod fillet recipe found |
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 6 (5 book-derived, 1 fetched 2026-12-18) |
+| Culinary groups | B (5), D (1, Vasafiskerian); Group A and C absent |
+| Numeric sources | 5 (all five book-derived records) |
+| Non-numeric comparators | 1 (Vasafiskerian, time and colour cue) |
+| Reviewer sign-off | pending |
+
+## Limits
+
+- Group A and Group C are absent; one Group A lead (京都河市水産 たらのピカタ焼) was found but not fetched to record standard.
+- Five records are book-derived adaptations, not fetched recipes; they are accepted as written from earlier stints.
+- The battered record (§1) and the *meunière* record (§5) sit across method boundaries: the first is deep or shallow frying in batter, and the fifth is a sole dish adapted to cod.
+- The Swedish Group D record gives no internal temperature; the 60–65 °C pull range rests only on the five book-derived records.
+
+> ⚠️ **PARTIAL RESEARCH — 6 records, 2 groups (B, D).** Groups A and C are absent; the battered record (§1) and the *meunière* record (§5) sit across method boundaries. Verified 2026-12-18.

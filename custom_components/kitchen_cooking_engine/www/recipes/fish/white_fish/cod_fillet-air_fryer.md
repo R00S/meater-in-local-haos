@@ -6,6 +6,7 @@ name: Cod Fillet × Air Fryer
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, C, D]
 -->
 # Cod Fillet × Air Fryer — Recipe Temperature Research
 
@@ -22,6 +23,8 @@ Torskens magra kött (< 1% fett) reagerar bra eftersom den forcerade luftcirkula
 ## Source recipes
 
 ### 1. Air-Fryer Cod (inspired by America's Test Kitchen)
+**Inspired by**: America's Test Kitchen, *The Complete Light Cookbook* (America's Test Kitchen, 2016); recipe adapted for air fryer.
+**Tradition**: American test kitchen — **Culinary Group B** (American). **Source**: book citation — no URL; earlier record accepted as written.
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 12–15 min · **Rest**: 2 min
 
 **Ingredients**
@@ -49,7 +52,8 @@ Torskens magra kött (< 1% fett) reagerar bra eftersom den forcerade luftcirkula
 ---
 
 ### 2. Air-Fryer Fish Fingers (inspired by Jamie Oliver)
-**Inspired by**: Jamie Oliver, *7 Ways* (Michael Joseph / Penguin, 2020); adapted for air fryer  
+**Inspired by**: Jamie Oliver, *7 Ways* (Michael Joseph / Penguin, 2020); adapted for air fryer
+**Tradition**: British home cooking — **Culinary Group B** (British). **Source**: book citation — no URL; earlier record accepted as written.
 **Serves**: 2 · **Prep**: 15 min · **Cook**: 10–12 min · **Rest**: 2 min
 
 **Ingredients**
@@ -76,7 +80,8 @@ Torskens magra kött (< 1% fett) reagerar bra eftersom den forcerade luftcirkula
 ---
 
 ### 3. Lemon-Herb Air-Fryer Cod (inspired by Donna Hay)
-**Inspired by**: Donna Hay, *The Fast 400 Cookbook* (HarperCollins Australia, 2020)  
+**Inspired by**: Donna Hay, *The Fast 400 Cookbook* (HarperCollins Australia, 2020)
+**Tradition**: Australian home cooking — **Culinary Group B** (Australian). **Source**: book citation — no URL; earlier record accepted as written.
 **Serves**: 2 · **Prep**: 5 min · **Cook**: 12–14 min · **Rest**: 2 min
 
 **Ingredients**
@@ -100,7 +105,8 @@ Torskens magra kött (< 1% fett) reagerar bra eftersom den forcerade luftcirkula
 ---
 
 ### 4. Spiced Air-Fryer Cod with Tahini (inspired by Ottolenghi)
-**Inspired by**: Yotam Ottolenghi, *Simple* (Ebury Press, 2018), adapted for air fryer  
+**Inspired by**: Yotam Ottolenghi, *Simple* (Ebury Press, 2018), adapted for air fryer
+**Tradition**: Levantine-inspired British cooking — **Culinary Group C** (Levantine inspiration, UK publication). **Source**: book citation — no URL; earlier record accepted as written.
 **Serves**: 2 · **Prep**: 10 min (+20 min marinade) · **Cook**: 12–14 min · **Rest**: 2 min
 
 **Ingredients**
@@ -125,7 +131,8 @@ Torskens magra kött (< 1% fett) reagerar bra eftersom den forcerade luftcirkula
 ---
 
 ### 5. Air-Fryer Berbere-Spiced Cod (inspired by Marcus Samuelsson)
-**Inspired by**: Marcus Samuelsson, *The Soul of a New Cuisine: A Discovery of the Foods and Flavors of Africa* (John Wiley & Sons, 2006); adapted technique for air fryer  
+**Inspired by**: Marcus Samuelsson, *The Soul of a New Cuisine: A Discovery of the Foods and Flavors of Africa* (John Wiley & Sons, 2006); adapted technique for air fryer
+**Tradition**: Ethiopian-inspired cooking — **Culinary Group C** (African, Ethiopian berbere). **Source**: book citation — no URL; earlier record accepted as written.
 **Serves**: 2 · **Prep**: 10 min (+1 h marination) · **Cook**: 12–14 min · **Rest**: 2 min
 
 **Ingredients**
@@ -147,3 +154,66 @@ Torskens magra kött (< 1% fett) reagerar bra eftersom den forcerade luftcirkula
 7. Rest 2 minutes. Serve with yoghurt if desired to balance the heat. Final serving temperature: **65–67 °C / 149–153 °F** (fully cooked, boldly spiced, Ethiopian-American standard).
 
 ---
+
+### 6. Torskfilé i airfryer (Hemmaköket, Sweden)
+**Source**: Hemmaköket, "Torskfilé i airfryer: 200 °C i 10 min – enkelt recept"; https://hemmakoket.se/torskfile-i-airfryer (fetched 2026-12-18; updated 7 December 2026; published 3 September 2026).
+**Tradition**: Swedish everyday home cooking — **Culinary Group D** (Swedish).
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 10 min · **Rest**: 2 min
+
+**Temperature guidance** (as the source states it):
+- Air fryer **200 °C**
+- Cook **10 minutes**; thin pieces can be done at 8 minutes, thick pieces may need 12 minutes
+- Fish is done when opaque and flaking, or when a thermometer reads **54–56 °C**; rest 2 minutes
+- No oven or smoker setting; no higher pull temperature given
+
+**Ingredients**
+- 600 g cod fillet (4 pieces of about 150 g each)
+- 1 tbsp olive oil
+- ½ tsp salt
+- ¼ tsp black pepper
+- 1 tsp lemon pepper
+- 1 lemon, to serve
+
+**Method**
+1. Dry the cod fillet with kitchen paper. Cut it into 4 pieces of even thickness so they finish together. If frozen, thaw in the fridge first.
+2. Brush the pieces with olive oil on both sides. Sprinkle with salt, black pepper and lemon pepper.
+3. Put the pieces in a single layer in the basket with a little space so the air can circulate. If they do not all fit, cook in two batches.
+4. Cook at 200 °C for 10 minutes. Thin pieces may be ready at 8 minutes; thick pieces may need 12 minutes.
+5. The fish is done when the flesh is opaque and flakes, or when the thermometer reads 54–56 °C. Rest 2 minutes and serve with lemon and, for example, mashed potato or salad.
+
+**What the source adds**: it is the first Group D air-fryer record in this leaf and the first that gives a Swedish pull figure (54–56 °C) for a plain, uncoated fillet. It also says plainly that thin tail pieces finish sooner and that the thermometer reading is the safeguard against drying out.
+
+---
+
+## Temperature consensus
+
+All six records in this leaf use the air fryer as a convection oven and judge cod by a low-to-moderate internal pull. The older book-derived records cluster at **60–65 °C** (ATK 62–64 °C, Oliver 63–65 °C, Hay 62 °C, Ottolenghi 62–64 °C, Samuelsson 63–65 °C); the new Swedish record (Hemmaköket) pulls at **54–56 °C**, in line with the Swedish oven records in the oven-bake leaf and below the 60–63 °C typical of the book records. Set temperatures are **190–200 °C** for 10–15 minutes, with thicker fillets needing the longer time. No record gives a carryover figure beyond the 2–3 °C in the cut profile; the Swedish record rests 2 minutes. The leaf does not choose a single band: it records the 54–56 °C pull for a plain fillet and the 60–65 °C pulls for crumbed or spiced fillets, and lets the cut consensus explain the difference.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| English | `air fryer cod recipe`, `air fryer cod fillet temperature` | many Group B recipes (Feast Glorious Feast, Arla UK, airfryereats, Everyday Family Cooking and others); no Group A or C recipe found |
+| Swedish | `airfryer torskfilé recept`, `torsk i airfryer` | Hemmaköket torskfilé i airfryer (accepted, Group D, 54–56 °C); Arla torsk i airfryer (52 °C, duplicate brand page); airfryer-receptbok table (no full recipe) |
+| Japanese / Chinese / Korean | `たら エアフライヤー レシピ`, `空气炸锅 鳕鱼`, `에어프라이어 대구` | no qualifying Group A air-fryer cod fillet recipe with quantities and numbered steps found |
+| Turkish / Arabic | `air fryer cod Turkish`, `سمك القد المقلي الهوائي` | no qualifying Group C air-fryer cod fillet recipe found |
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 6 (5 book-derived, 1 fetched 2026-12-18) |
+| Culinary groups | B (3), C (2), D (1, Hemmaköket); Groups B, C and D present, Group A absent |
+| Numeric sources | 6 (all six give a pull range) |
+| Non-numeric comparators | 0 |
+| Reviewer sign-off | pending |
+
+## Limits
+
+- Group A is absent: no Japanese, Chinese or Korean air-fryer cod fillet recipe with quantities and numbered steps was found.
+- Five records are book-derived adaptations, not fetched recipes; they are accepted as written from earlier stints.
+- The 54–56 °C pull comes from one Swedish source; the 60–65 °C pulls come from five book-derived records, so the true spread is wider than a single kitchen's practice.
+- Air-fryer basket size and wattage differ between machines; the Swedish source itself says times vary and recommends a thermometer.
+- The leaf does not state an internal temperature for every fillet shape; it gives the range 54–56 °C for plain fillets and 62–65 °C for coated or spiced fillets.
+
+> ⚠️ **PARTIAL RESEARCH — 6 records, 3 groups (B, C, D).** Group A is absent. Five records are book-derived adaptations accepted as written; one record (Hemmaköket) was fetched 2026-12-18 and gives 54–56 °C. Verified 2026-12-18.

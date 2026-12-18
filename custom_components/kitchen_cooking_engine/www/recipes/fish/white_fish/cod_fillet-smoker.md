@@ -6,6 +6,7 @@ name: Cod Fillet × Smoker
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Cod Fillet × Smoker — Recipe Temperature Research
 
@@ -15,18 +16,19 @@ Hot-smoked cod fillet is a well-documented tradition across Scandinavia, Denmark
 
 The compact table-top smoker (Swedish: **röklåda** / **ABU-röken**; Finnish: **savustuslaatikko**; Danish: **røgekasse**; Norwegian: **røykeboks**; North American: **Camerons Stovetop Smoker**) is well-suited to cod fillets — the device's 80–100 °C chamber temperature and 20–40 minute cook time produce a delicate hot-smoked cod without the drying risk of longer, hotter BBQ smoking sessions. Cod's mild flavour absorbs smoke readily; alder is the classic Nordic choice, cherry or apple wood for a sweeter American style.
 
-In Scandinavia, varmrökt / varmrøget torsk is documented in Swedish fishing guides and Danish outdoor cooking resources. The UK tradition centres on heavily brined and smoke-dried cod (Finnan haddie / smoked cod fillet in milk) — this is a different, longer cold-smoke tradition; the hot-smoked röklåda version is more Scandinavian in character. For portion fillets (150–250 g), hot-smoking time in the röklåda is **20–35 minutes** at 80–100 °C to reach internal **63 °C / 145 °F** (USDA minimum for fish). Thicker portions (30–40 mm) may require 35–45 minutes.
+In Scandinavia, varmrökt / varmrøget torsk is documented in Swedish fishing guides and Danish outdoor cooking resources. The UK tradition centres on heavily brined and smoke-dried cod (Finnan haddie / smoked cod fillet in milk) — this is a different, longer cold-smoke tradition; the hot-smoked röklåda version is more Scandinavian in character. For portion fillets (150–250 g), hot-smoking time in the röklåda is **20–35 minutes** at 80–100 °C to reach internal **63 °C / 145 °F** (USDA minimum for fish). Thicker portions (30–40 mm) may require 35–45 minutes. A Swedish kamado recipe (Big Green Egg Sverige, fetched 2026-12-18) smokes 200 g loin fillets at 120 °C for 35–45 minutes to a 62 °C core, a hotter chamber and a close pull figure.
 
 Probe placement: insert the probe horizontally into the thickest part of the fillet from the side (lateral insertion), keeping the tip away from the skin and at the centre of the deepest flesh cross-section.
 
 ## Styckesprofil
 
-Varmrökt torskfilé är en välkänd beredning i Skandinavien, Danmark och UK; North American BBQ-kultur har också börjat omfamna det. Torsk är mager (under 1% fett), vilket gör att den saknar det självbastande skydd som fet fisk (lax, makrill) har under rökning. Rimning — kort torrsaltning eller vattenlag — är avgörande för att fisken ska behålla fukt under rökningstiden. I röklådan vid 80–100 °C kammartemperatur tar en 150–250 g portionsfilé ca 20–35 minuter för att nå innertemperatur 63 °C. Alder (al) är det klassiska nordiska trävalget. Sond insatt horisontellt från sidan in i tjockaste tvärsnitt, med spetsen fri från skinn och ben.
+Varmrökt torskfilé är en välkänd beredning i Skandinavien, Danmark och UK; North American BBQ-kultur har också börjat omfamna det. Torsk är mager (under 1% fett), vilket gör att den saknar det självbastande skydd som fet fisk (lax, makrill) har under rökning. Rimning — kort torrsaltning eller vattenlag — är avgörande för att fisken ska behålla fukt under rökningstiden. I röklådan vid 80–100 °C kammartemperatur tar en 150–250 g portionsfilé ca 20–35 minuter för att nå innertemperatur 63 °C. Alder (al) är det klassiska nordiska trävalget. Sond insatt horisontellt från sidan in i tjockaste tvärsnitt, med spetsen fri från skinn och ben. Ett svenskt kamadorecept (Big Green Egg Sverige, hämtat 2026-12-18) röker 200 g torskrygg i 35–45 minuter vid 120 °C till 62 °C i kärnan.
 
 ## Source recipes
 
 ### 1. Dry-Brined Smoked Cod — North American pellet/box smoker (inspired by A Grill for All Seasons)
 **Inspired by**: A Grill for All Seasons — https://agrillforallseasons.com/smoked-cod/ (fetched 2026-05-31). North American outdoor smoker recipe, cherry wood chips, dry brine of equal parts salt and sugar, 225 °F (107 °C) smoker temperature, internal 145 °F (63 °C). Directly applicable to Camerons Stovetop Smoker or ABU-röken equivalent (reduce time proportionally).
+**Tradition**: North American outdoor smoking — **Culinary Group B** (North American). **Source**: https://agrillforallseasons.com/smoked-cod/ (fetched 2026-05-31; earlier record accepted as written).
 **Serves**: 2–3 · **Prep**: 5 min + 1 h dry brine · **Cook**: ~60 min at 225 °F (or 20–30 min in compact smoker at 90–100 °C) · **Rest**: 3–5 min
 
 **Temperature guidance (from recipe)**: Smoker at **225 °F / 107 °C**. Smoke for approximately **60 minutes** until internal temperature reaches **145 °F / 63 °C**. "Thin fillets make the cooking process go very quickly." For a compact ABU-röken / Camerons box at 90–100 °C, scale down to approximately **20–30 minutes** for a 200 g portion fillet.
@@ -52,6 +54,7 @@ Varmrökt torskfilé är en välkänd beredning i Skandinavien, Danmark och UK; 
 
 ### 2. Ginger-Soy Smoked Cod — Asian-inspired North American smoker (inspired by Simply Meat Smoking)
 **Inspired by**: Simply Meat Smoking — https://www.simplymeatsmoking.com/smoked-seafood/smoked-cod/ (fetched 2026-05-31). North American pellet/cabinet smoker recipe with an Asian-influenced marinade (ginger ale, soy sauce, brown sugar, garlic). Smoker at 180 °F (82 °C), internal 140 °F (60 °C).
+**Tradition**: North American smoking with an Asian-inspired marinade — **Culinary Group B** (North American). **Source**: https://www.simplymeatsmoking.com/smoked-seafood/smoked-cod/ (fetched 2026-05-31; earlier record accepted as written).
 **Serves**: 2–3 · **Prep**: 10 min + 1 h marinade · **Cook**: 2–3 h at 180 °F (or 30–40 min in compact smoker) · **Rest**: 3 min
 
 **Temperature guidance (from recipe)**: Smoker at **180 °F / 82 °C**. Smoke for **2–3 hours** until internal reaches **140 °F / 60 °C**. "Lower and slower = more smoky flavour." For a compact ABU-röken equivalent at 90–100 °C, scale to approximately **30–40 minutes**; pull at **63 °C / 145 °F** for full USDA safety.
@@ -76,6 +79,7 @@ Varmrökt torskfilé är en välkänd beredning i Skandinavien, Danmark och UK; 
 
 ### 3. Smoked White Fish Fillets — North American Camerons Stovetop Smoker (inspired by Camerons Products)
 **Inspired by**: Camerons Products — https://cameronsproducts.com/fish-fillets/ (fetched 2026-05-31). The Camerons Stovetop Smoker is the North American direct equivalent of the ABU-röken: a stainless lidded box with sawdust tray, wire rack, and drip tray, placed on a kitchen stovetop. This recipe covers any mild white fish fillet — catfish, orange roughy, and equivalently cod, pollock, and saithe.
+**Tradition**: North American stovetop smoking (Camerons box) — **Culinary Group B** (North American). **Source**: https://cameronsproducts.com/fish-fillets/ (fetched 2026-05-31; earlier record accepted as written).
 **Serves**: 2–3 · **Prep**: 5 min · **Cook**: 15–20 min per 450 g · **Rest**: 3 min
 
 **Temperature guidance (from recipe)**: Smoke over **medium stovetop heat** at **15–20 minutes per 450 g (1 lb)**. For a 250 g cod fillet: approximately **8–12 minutes**. No internal temperature stated; "the fish will have a subtle earthy flavour." At visual doneness (opaque, flakes easily), internal is approximately **63–66 °C / 145–151 °F**.
@@ -101,6 +105,7 @@ Varmrökt torskfilé är en välkänd beredning i Skandinavien, Danmark och UK; 
 
 ### 4. Varmrökt torskfilé i röklåda — Swedish ABU-röken adaptation (inspired by Swedish outdoor cooking tradition)
 **Inspired by**: Swedish outdoor cooking and fishing tradition — method summarised from general principles documented in Swedish fishing guides and the ABU Garcia / röklåda user tradition (cross-referenced with Köket.se and ICA recipe catalogue; widely documented 2026-05-31). The ABU-röken and generic röklåda are documented extensively for white fish (torsk, abborre, sik) in Swedish fishing and outdoor cooking literature.
+**Tradition**: Swedish outdoor smoking (ABU-röken / röklåda) — **Culinary Group D** (Swedish). **Source integrity limit**: this record has no URL, no fetch date and no named author in the earlier record; it is an unsourced summary kept as written and is not counted as a fetched source. The 2026-12-18 pass added a fetched Swedish record (§5) to give Group D a sourced entry.
 **Serves**: 2–3 · **Prep**: 10 min + 30–60 min dry-salt · **Cook**: 20–35 min · **Rest**: 5 min
 
 **Temperature guidance**: ABU-röken chamber reaches 90–100 °C. A 200–250 g cod fillet reaches internal **63 °C / 145 °F** in approximately **20–30 minutes** at this chamber temperature. Thicker portions (35–40 mm) may require 30–35 minutes.
@@ -126,6 +131,29 @@ Varmrökt torskfilé är en välkänd beredning i Skandinavien, Danmark och UK; 
 
 ---
 
+### 5. Rökt torskfilé (Big Green Egg Sverige, Sweden)
+**Source**: Big Green Egg Sverige, "Röka torsk på Big Green Egg"; https://www.biggreenegg.eu/se/inspiration/recept/rokt-torskfile (fetched 2026-12-18; published 10 June 2020).
+**Tradition**: Swedish kamado smoking — **Culinary Group D** (Swedish).
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 35–45 min
+
+**Temperature guidance** (as the source states it):
+- Smoker (Big Green Egg kamado) at **120 °C** maximum
+- Smoke **35–45 minutes** until the fish reaches a core temperature of **62 °C**; check with an instant-read thermometer
+- Mesquite wood chunk; indirect heat with convEGGtor
+
+**Ingredients**
+- 4 cod loin fillets (*torskryggfiléer*) of 200 g each, skin on
+- 1 mesquite wood chunk
+
+**Method**
+1. Light the charcoal in the Big Green Egg with a firelighter to create a hot spot. Heat the Egg to 120 °C.
+2. Place a mesquite wood chunk on the hot spot. Fit the convEGGtor, the grid and the Perforated Half Grid, and lay the cod fillets skin-side down on the grid.
+3. Close the lid. The Egg temperature will drop at first; adjust it to a maximum of 120 °C.
+4. Smoke the cod fillets for 35–45 minutes until they reach a core temperature of 62 °C. Check the core temperature with an instant-read thermometer.
+5. Serve the smoked cod with, for example, antiboise and ratatouille.
+
+**What the source adds**: it is the first fully sourced Group D smoker record in the leaf, with a URL, publication date, quantities, numbered steps, a chamber temperature (120 °C) and an explicit core target (62 °C). It is a manufacturer's recipe page, not a test kitchen, so the 62 °C is the brand's recommendation, not a regulator floor.
+
 ## Temperature consensus
 
 | Source | Country | Device | Chamber temp | Pull temp |
@@ -133,6 +161,34 @@ Varmrökt torskfilé är en välkänd beredning i Skandinavien, Danmark och UK; 
 | A Grill for All Seasons | NA | Pellet/outdoor smoker | 225 °F / 107 °C | **145 °F / 63 °C** (explicit) |
 | Simply Meat Smoking | NA | Cabinet/pellet smoker | 180 °F / 82 °C | **140 °F / 60 °C** (explicit) |
 | Camerons Products | NA | Stovetop smoker | medium burner (~90–100 °C) | ~63–66 °C visual |
-| Swedish outdoor tradition | SE | ABU-röken / röklåda | 90–100 °C | ~63 °C at 20–30 min |
+| Swedish outdoor tradition (unsourced earlier record) | SE | ABU-röken / röklåda | 90–100 °C | ~63 °C at 20–30 min |
+| Big Green Egg Sverige | SE | Kamado (Big Green Egg) | 120 °C | **62 °C** (explicit) |
 
-**Consensus pull range**: **63 °C / 145 °F** (USDA minimum for fish). Simply Meat Smoking targets 140 °F / 60 °C; all others target 145 °F / 63 °C or use visual cues that correspond to ~63–66 °C. For lean cod, precision matters — pull at 63 °C and rest immediately; do not hold above 68 °C as the flesh dries rapidly.
+**Consensus pull range**: **60–63 °C**, with the two explicit North American records at 60 °C and 63 °C and the Swedish kamado record at 62 °C; the stovetop and ABU-röken records use visual cues around 63–66 °C. The four fetched records agree within a narrow 3 °C band around 62 °C. The earlier unsourced Swedish record is kept but marked as having no URL or author, and it is not used to establish the band. For lean cod, precision matters — pull at 60–63 °C and rest immediately; do not hold above 68 °C as the flesh dries rapidly.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Swedish | `varmrökt torsk recept`, `rökt torskfilé röklåda`, `rökt torsk Big Green Egg` | Big Green Egg Sverige rökt torskfilé (accepted, Group D, 120 °C, 62 °C); DinVinguide rökt torsk (röklåda to 37 °C, unfinished weight, not collected); Gustavs Kitchen (ingredient page, no recipe) |
+| Finnish | `savustettu turska resepti` | no qualifying Finnish hot-smoked cod recipe with quantities and numbered steps found |
+| Danish / Norwegian | `varmrøget torsk opskrift`, `røkt torsk oppskrift` | no qualifying Danish or Norwegian hot-smoked cod recipe found |
+| English | `hot smoked cod recipe`, `smoked cod temperature` | Chisel and Fork (225 °F, pull 135–140 °F), Bonappeteach (200 °F, 140 °F), Barbecook (80 °C, 1 h), Great British Chefs (chef recipe, no smoker temperature) — Group B and not collected; no Group A or C recipe found |
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 5 (3 earlier fetched North American records, 1 unsourced earlier Swedish record, 1 fetched 2026-12-18) |
+| Culinary groups | B (A Grill for All Seasons, Simply Meat Smoking, Camerons), D (earlier Swedish record, Big Green Egg Sverige); Groups A and C absent |
+| Numeric sources | 4 (A Grill for All Seasons 63 °C, Simply Meat Smoking 60 °C, Camerons 63–66 °C visual, Big Green Egg 62 °C; the earlier Swedish record is unsourced and not counted) |
+| Non-numeric comparators | 1 (earlier unsourced Swedish record) |
+| Reviewer sign-off | pending |
+
+## Limits
+
+- Groups A and C are absent: no Japanese, Chinese, Korean, Turkish or Arabic hot-smoked cod recipe with quantities and numbered steps was found.
+- The earlier Swedish ABU-röken record (§4) has no URL, fetch date or author and is kept only with an explicit source-integrity limit; it is not counted as a fetched source.
+- The Big Green Egg record is a manufacturer's recipe page, not a test kitchen; its 62 °C pull is a brand recommendation, not a safety floor.
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, 2 groups (B, D).** Groups A and C are absent; record §4 is an unsourced earlier summary kept only with a source-integrity limit. Verified 2026-12-18.

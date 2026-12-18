@@ -6,6 +6,7 @@ name: Cod Fillet × Oven Bake
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [A, B, C, D]
 -->
 # Cod Fillet × Oven Bake — Recipe Temperature Research
 
@@ -22,7 +23,8 @@ Att tillsätta en panko- eller ströbrödstopping, ett citronsmörsdrix, eller e
 ## Source recipes
 
 ### 1. Baked Cod with Crispy Panko Crust (inspired by America's Test Kitchen)
-**Inspired by**: America's Test Kitchen, *The Complete Light Cookbook* (America's Test Kitchen, 2016); americastestkitchen.com/recipes/8527-baked-cod  
+**Inspired by**: America's Test Kitchen, *The Complete Light Cookbook* (America's Test Kitchen, 2016); americastestkitchen.com/recipes/8527-baked-cod
+**Tradition**: American test kitchen — **Culinary Group B** (American). **Source**: book citation with website reference; earlier record accepted as written.
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 15–18 min · **Rest**: 3 min
 
 **Ingredients**
@@ -49,7 +51,8 @@ Att tillsätta en panko- eller ströbrödstopping, ett citronsmörsdrix, eller e
 ---
 
 ### 2. Bacalhau à Gomes de Sá (inspired by Rick Stein)
-**Inspired by**: Rick Stein, *Rick Stein's Long Weekends* (BBC Books, 2016)  
+**Inspired by**: Rick Stein, *Rick Stein's Long Weekends* (BBC Books, 2016)
+**Tradition**: Portuguese salt-cod home cooking — **Culinary Group B** (Portuguese). **Source**: book citation — no URL; earlier record accepted as written. **Boundary**: uses salt cod (*bacalhau*) in a layered dish, not fresh cod fillet; kept as a comparator, not a fresh-fillet bake.
 **Serves**: 4 · **Prep**: 24 h soaking (salt cod) + 20 min prep · **Cook**: 30–35 min · **Rest**: 5 min
 
 **Ingredients**
@@ -77,7 +80,8 @@ Att tillsätta en panko- eller ströbrödstopping, ett citronsmörsdrix, eller e
 ---
 
 ### 3. Baked Cod with Tahini and Sumac (inspired by Yotam Ottolenghi)
-**Inspired by**: Yotam Ottolenghi, *Simple* (Ebury Press, 2018)  
+**Inspired by**: Yotam Ottolenghi, *Simple* (Ebury Press, 2018)
+**Tradition**: Levantine-inspired British cooking — **Culinary Group C** (Levantine inspiration, UK publication). **Source**: book citation — no URL; earlier record accepted as written.
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 15–18 min · **Rest**: 3 min
 
 **Ingredients**
@@ -101,7 +105,8 @@ Att tillsätta en panko- eller ströbrödstopping, ett citronsmörsdrix, eller e
 ---
 
 ### 4. Merluzzo al Forno con Pomodoro (inspired by Marcella Hazan)
-**Inspired by**: Marcella Hazan, *Essentials of Classic Italian Cooking* (Alfred A. Knopf, 1992)  
+**Inspired by**: Marcella Hazan, *Essentials of Classic Italian Cooking* (Alfred A. Knopf, 1992)
+**Tradition**: Italian home cooking — **Culinary Group B** (Italian). **Source**: book citation — no URL; earlier record accepted as written.
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 20–25 min · **Rest**: 3 min
 
 **Ingredients**
@@ -127,7 +132,8 @@ Att tillsätta en panko- eller ströbrödstopping, ett citronsmörsdrix, eller e
 ---
 
 ### 5. Lemon-Herb Baked Cod (inspired by Donna Hay)
-**Inspired by**: Donna Hay, *Fresh and Light* (HarperCollins Australia, 2012)  
+**Inspired by**: Donna Hay, *Fresh and Light* (HarperCollins Australia, 2012)
+**Tradition**: Australian home cooking — **Culinary Group B** (Australian). **Source**: book citation — no URL; earlier record accepted as written.
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 15–18 min · **Rest**: 2 min
 
 **Ingredients**
@@ -150,3 +156,123 @@ Att tillsätta en panko- eller ströbrödstopping, ett citronsmörsdrix, eller e
 7. Rest 2 minutes. Serve with steamed greens. Final serving temperature: **64–66 °C / 147–151 °F** (fully cooked, fragrant with herbs and lemon).
 
 ---
+
+### 6. Ugnsbakad torsk med äggsås (ICA, Sweden)
+**Source**: ICA, "Ugnsbakad torsk med äggsås"; https://www.ica.se/recept/ugnsbakad-torsk-med-aggsas-725376 (fetched 2026-12-18; from *Buffé* no. 4, 2019; published 10 April 2019).
+**Tradition**: Swedish husmanskost — **Culinary Group D** (Swedish).
+**Serves**: 4 · **Prep**: 10 min + 10 min brine · **Cook**: about 15 min
+
+**Temperature guidance** (as the source states it):
+- Oven **200 °C**, conventional top and bottom heat
+- Bake in the middle of the oven **about 15 minutes**, covered with foil, "eller tills fisken har en innertemperatur på 56°C" — or until the fish reaches an internal temperature of **56 °C**
+- No carryover figure is given; rest is not specified
+
+**Ingredients**
+- 500 g cod (preferably loin fillet; or haddock or coley)
+- 1 litre water; ½ dl salt; 2 tbsp chopped dill
+- 25 g butter
+- **Egg sauce**: 25 g butter; 2 tbsp plain flour; 2½ dl whipping cream; 2 dl milk (3%); 1 tsp finely grated lemon zest; ½ tsp salt; 2 pinches white pepper; 3 hard-boiled eggs; 2 dl chopped parsley
+- Boiled potatoes, to serve
+
+**Method**
+1. Set the oven to 200 °C, top and bottom heat.
+2. Cut the cod into 4 pieces. Whisk water and salt until the salt dissolves. Add the cod and dill and brine for 10 minutes.
+3. Lift out the cod, rinse quickly in cold water and put it in an oven dish. Dot with butter and pour ½ dl water into the bottom of the dish. Cover with aluminium foil.
+4. Bake in the middle of the oven about 15 minutes, or until the fish has an internal temperature of 56 °C.
+5. Egg sauce: melt the butter in a saucepan and stir in the flour. Add cream, milk and lemon zest while whisking. Bring to the boil and simmer gently for a few minutes, stirring. Season with salt and pepper.
+6. Chop the eggs and stir them in with the parsley. Serve the fish with the sauce and boiled potatoes.
+
+**What the source adds**: it is a Group D oven-bake record with a numeric Swedish pull target (56 °C) and a clear method boundary — the fish is brined, covered and baked in a little water, so it steams more than it roasts.
+
+---
+
+### 7. たらのオーブン焼き (Yukiyo, Nadia, Japan)
+**Source**: Yukiyo (Artist Yukiyo), "【たらのオーブン焼き】オーブン（トースターでも）におまかせ", Recipe Site Nadia; https://oceans-nadia.com/user/719553/recipe/513667 (fetched 2026-12-18; recipe ID 513667; posted and updated 6 November 2025).
+**Tradition**: Japanese home cooking — **Culinary Group A** (Japanese).
+**Serves**: 2 · **Prep**: about 5 min · **Cook**: 10 min
+
+**Temperature guidance** (as the source states it):
+- Oven (or oven toaster) preheated to **210 °C**
+- Bake **10 minutes**
+- No internal temperature is given; the recipe judges by the crumb topping browning and the fish being cooked through
+
+**Ingredients**
+- 2 pieces of cod (*tara*)
+- A little pepper
+- **A**: ¼ cup breadcrumbs; 2 tbsp Parmesan cheese; 1 tbsp mayonnaise; 5 g butter; 1 tsp dried thyme (or dried oregano); a little salt; a little Worcestershire sauce
+
+**Method**
+1. Bring the butter to room temperature so it is soft. Preheat the oven (or oven toaster) to 210 °C.
+2. Dry the cod well with kitchen paper and dust with pepper.
+3. Line a baking sheet with parchment and place the cod on it. Mix the A ingredients (breadcrumbs, Parmesan, mayonnaise, butter, thyme, salt and Worcestershire sauce) well and press the mixture onto the cod.
+4. Bake in the 210 °C oven for 10 minutes.
+5. Serve with lemon juice if liked.
+
+**What the source adds**: it is the only Group A baked cod record in the leaf and the only one that uses a mayonnaise-Parmesan crumb and a very hot 210 °C oven for a short 10 minutes. It gives no internal temperature.
+
+---
+
+### 8. Turkish-Style Baked Cod (Shadi HasanzadeNemati, Unicorns in the Kitchen)
+**Source**: Shadi HasanzadeNemati, "Easy Baked Cod Recipe Turkish Style", Unicorns in the Kitchen; https://www.unicornsinthekitchen.com/turkish-baked-cod-recipe/ (fetched 2026-12-18; published 12 July 2019, updated 19 May 2021).
+**Tradition**: Turkish home cooking — **Culinary Group C** (Turkish).
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 25 min (30 min total in card; FAQ says 18–20 min)
+
+**Temperature guidance** (as the source states it):
+- Oven **375 °F (190 °C)**
+- Bake **25 minutes** in the recipe card; the FAQ says about **18–20 minutes** at 375 °F depending on thickness
+- Done when the fish is completely white and flakes easily; no internal temperature is given
+
+**Ingredients**
+- 2 tbsp olive oil
+- 1 onion, chopped
+- 5 cloves garlic, minced
+- 1 red bell pepper, chopped
+- 1 green bell pepper, chopped
+- 4 Roma tomatoes, chopped
+- ½ tsp salt; 1 tsp dried oregano; ¼ tsp black pepper
+- 2 lb (about 900 g) cod fillets
+- 2 lemons, sliced
+
+**Method**
+1. Preheat the oven to 375 °F.
+2. Heat the olive oil in a pan over medium heat. Sauté the onion and garlic until translucent. Add the chopped bell pepper and tomatoes and cook until the tomatoes are soft.
+3. Add the salt, pepper and oregano and stir well.
+4. Transfer the vegetables to an oven-safe dish.
+5. Sprinkle salt and pepper on the cod fillets. Place the fillets on top of the vegetables and top with lemon slices.
+6. Bake for 25 minutes until the fish is fully cooked, white and flaky. Serve with your favourite side dish.
+
+**What the source adds**: it is the first Group C baked cod record in the leaf, a Turkish vegetable-base bake at 375 °F, and the first with two different time figures in the recipe card and FAQ. It gives no internal temperature.
+
+---
+
+## Temperature consensus
+
+The eight records divide cleanly by tradition and by whether the cook uses a thermometer. The five book-derived records all state a pull range (ATK 62–64 °C, Stein 65–68 °C, Ottolenghi 62–64 °C, Hazan 63–65 °C, Hay 62 °C); the Swedish ICA record gives **56 °C**. The Japanese and Turkish records give no internal temperature. Oven settings run from **190 °C** (Stein and the Turkish bake) through **200–210 °C** to **220 °C** (ATK, crusted), with times from **10 minutes** (Japanese crumbed cod at 210 °C) to **35–40 minutes** (whole salt cod). The ICA figure agrees with the Swedish oven records in the oven-roast leaf: a fresh fillet pulled at about 56 °C is the Swedish practice, while the book-derived records pull at 62–65 °C. The salt-cod record (Stein) is a layered reheated dish and sits outside the fresh-fillet range; the new Turkish and Japanese records are sight-judged and add no number.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Swedish | `ugnsbakad torsk recept`, `ugnsbakad torsk innertemperatur` | ICA ugnsbakad torsk med äggsås (accepted, Group D, 56 °C); Hemköp, Köket, Tina Nordström, HelloFresh (no internal temperature or duplicate) |
+| Japanese | `たら オーブン 焼き レシピ`, `たら パン粉焼き` | Nadia たらのオーブン焼き (accepted, Group A, 210 °C 10 min, no internal temperature) |
+| Turkish | `Turkish baked cod recipe`, `fırında morina tarifi` | Unicorns in the Kitchen Turkish baked cod (accepted, Group C, 375 °F, no internal temperature); Piquant Post (brand blend, not used) |
+| English / German / Portuguese / Italian | `baked cod recipe`, `Kabeljau Ofen Rezept`, `bacalhau assado` | Group B recipes already held or duplicates; no new qualifying source |
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 8 (5 book-derived, 3 fetched 2026-12-18) |
+| Culinary groups | A (Nadia), B (ATK, Stein, Hazan, Hay), C (Ottolenghi, Turkish), D (ICA) |
+| Numeric sources | 6 (ATK, Stein, Ottolenghi, Hazan and Hay book ranges; ICA 56 °C) |
+| Non-numeric comparators | 2 (Nadia, Turkish) |
+| Reviewer sign-off | pending |
+
+## Limits
+
+- The salt-cod record (Stein, §2) is a layered *bacalhau* dish, not a fresh cod fillet bake; it is kept as a comparator for the wider baked-cod tradition and not counted as a fresh-fillet record.
+- The Nadia (Japanese) and Turkish records give no internal temperature; only the Swedish ICA record in this leaf gives a numeric pull (56 °C), while the book-derived records give 62–68 °C.
+- The five book-derived records are not fetched recipes; they are accepted as written from earlier stints.
+- Groups A, B, C and D are now all present in this leaf, but Group A and Group C each have only one record.
+
+> ⚠️ **PARTIAL RESEARCH — 8 records, 4 groups (A, B, C, D).** Groups A and C each have one record; the salt-cod record (§2) is a boundary comparator, not fresh cod fillet. Verified 2026-12-18.

@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 2
+culinary_groups: [B, D]
 -->
 # Cod Fillet × Oven Roast — Recipe Temperature Research
 
@@ -16,30 +17,33 @@ carryover_temp_c: 2
 
 Oven roasting a cod fillet is the same oven as oven baking, used the other way round: the fillet goes
 into a hot oven on top of vegetables, a tomato base or a breadcrumb crust, and the heat comes from a
-hot dish and a hot oven rather than from a tray in a moderate one. The four fetched pages run 175 °C to
+hot dish and a hot oven rather than from a tray in a moderate one. The five fetched pages run 150 °C to
 200 °C, and the time is set by the thickness of the piece, not by the clock: ten to twelve minutes for
-a thin loin lying on fried tomato, fifteen minutes for four small pieces under a crumb, thirty-five to
-forty minutes for a whole desalted salt-cod fillet under a vegetable crust.
+a thin loin lying on fried tomato, fifteen minutes for four small pieces under a crumb or for a Swedish
+cod loin at 150 °C, and thirty-five to forty minutes for a whole desalted salt-cod fillet under a
+vegetable crust.
 
 The method suits cod because the flesh is lean and has no fat of its own: the topping and the oil in the
 dish do the basting that the fish cannot do for itself, and the fish sits in contact with a hot, wet base
 instead of a dry pan. The risk is the same in every record — cod goes from flaking to dry quickly, so the
 thicker the piece the more the cook has to check rather than trust the time.
 
-No fetched record states an internal temperature. Every one of them judges by sight, by the flesh turning
-opaque and flaking, or by the crust colouring. The 63 °C the cut file records for `well_done` is therefore
-not confirmed by this leaf; it remains the figure from the oven bake leaf and from USDA.
+The four earlier records give no internal temperature and judge by sight, by the flesh turning opaque
+and flaking, or by the crust colouring. The 2026-12-18 pass added one Swedish record (Tina Nordström) that
+gives a pull range of 48–50 °C; the 63 °C the cut file records for `well_done` stays unconfirmed in this
+leaf and rests on the oven bake leaf and USDA.
 
 ## Styckesprofil
 
 Ugnsrostad torskfilé läggs i en het ugnsform ovanpå grönsaker, en tomatsås eller under en ströcrust, och
 värmen kommer från den heta formen och den heta ugnen snarare än från en plåt i måttlig värme. Ugnen ligger
-på 175–200 °C och tiden styrs av tjockleken: en tunn lomo på tomatsås blir klar på tio till tolv minuter,
-fyra små bitar under crust på ungefär en kvart, medan en hel utvattnad klippfiskfilé under grönsaker behöver
-35–40 minuter. Metoden passar torsken just för att köttet är magert: det är toppingen och oljan i formen som
+på 150–200 °C och tiden styrs av tjockleken: en tunn lomo på tomatsås blir klar på tio till tolv minuter,
+fyra små bitar under crust eller en svensk torskrygg på 150 °C på ungefär en kvart, medan en hel utvattnad
+klippfiskfilé under grönsaker behöver 35–40 minuter. Metoden passar torsken just för att köttet är magert: det är toppingen och oljan i formen som
 håller fisken saftig, och fisken ligger mot en het, fuktig botten i stället för i en torr panna. Risken är
 densamma i alla recept — torsken går snabbt från flagig till torr, så kontrollera hellre än lita på klockan.
-Ingen av källorna anger innertemperatur; de bedömer färg och flagor. Sonden sätts i den tjockaste delen.
+De fyra tidigare källorna anger ingen innertemperatur; de bedömer färg och flagor. Passet 2026-12-18 lade
+till Tina Nordströms svenska recept, som ger 48–50 °C i innertemperatur. Sonden sätts i den tjockaste delen.
 
 ## Source recipes
 
@@ -163,7 +167,35 @@ rather than on the recipe.
 
 ---
 
-## Temperature discussion
+### 5. Ugnsbakad torskrygg (Tina Nordström, Sweden)
+**Source**: Tina Nordström, "Ugnsbakad torskrygg"; https://tina.se/ugnsbakad-torskrygg (fetched 2026-12-18; published 5 February 2026).
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
+**Serves**: 4 · **Cook**: about 15 min
+
+**Temperature guidance** (as the source states it):
+- Oven **150 °C**, no fan
+- Bake about **15 minutes**, depending on thickness; use a thermometer if possible
+- The source says the cod is juiciest at an internal temperature of **48–50 °C**; rest covered with baking paper after baking
+
+**Ingredients**
+- 700 g cod loin (*torskrygg*)
+- 3–4 garlic cloves
+- Olive oil
+- Sea salt
+- ½ lemon
+
+**Method**
+1. Set the oven to 150 °C without fan.
+2. Put the fish in an oven dish and drizzle with olive oil. Crush the garlic cloves and rub them into the fish; leave the cloves in the dish.
+3. Salt and bake in the oven about 15 minutes depending on thickness. Use a thermometer if possible; the cod is juiciest at an internal temperature of 48–50 °C.
+4. Take the fish out and let it rest covered with baking paper while you finish the accompaniments.
+5. Serving: pull off the skin, salt and squeeze lemon over. Spoon the fish juices over the fish.
+
+**What the source adds**: it is the first record in this leaf with a numeric internal temperature and a
+second Group D record. It uses a low 150 °C oven and a 48–50 °C pull, in line with the Swedish low-oven
+figures in the oven bake and air fryer leaves, and well below the 63 °C `well_done` target.
+
+## Temperature consensus
 
 The four records put the oven between 175 °C and 200 °C and the cook between 10 and 60 minutes, and the
 two figures move together: the hotter and thinner the piece, the shorter the time. Ten to twelve minutes
@@ -171,10 +203,14 @@ at 190 °C for a loin on fried tomato, fifteen minutes at 175 °C for small piec
 35–40 minutes at 200 °C for a whole salt-cod fillet with vegetables around it are not disagreements about
 heat; they are three different thicknesses and three different dishes.
 
-What all four share is the way the fish is protected. Every record puts something between the dry oven air
+The new Swedish record (Tina Nordström) adds a fifth data point: 150 °C for about 15 minutes, pull at
+**48–50 °C**, and rest covered. It is the only record in this leaf that states an internal temperature.
+
+What all five share is the way the fish is protected. Every record puts something between the dry oven air
 and the flesh — a crumb, a sofrito, a bread base, a mustard emulsion — because cod has under 1 % fat and
-nothing of its own to baste with. Every record also judges by eye: "until cooked through", "until it
-colours", "check from time to time". Not one gives an internal pull temperature.
+nothing of its own to baste with. Four of the five records judge by eye: "until cooked through", "until it
+colours", "check from time to time". Only the Swedish Tina Nordström record gives an internal pull temperature
+(48–50 °C).
 
 | Source | Oven | Time | Dish |
 |--------|------|------|------|
@@ -182,10 +218,37 @@ colours", "check from time to time". Not one gives an internal pull temperature.
 | El Mundo (Spanish) | 190 °C | 10–12 min | loins on fried tomato under a sofrito |
 | Teleculinária (Portuguese) | 185 °C | until golden, 1 h total | salt-cod steaks on a bread and spinach base |
 | GialloZafferano (Italian) | 200 °C | 35–40 min | salt-cod fillet with sprouts and mustard |
+| Tina Nordström (Swedish) | 150 °C | about 15 min | cod loin with garlic and olive oil, rested covered |
 
-**Consensus**: **175–200 °C, 10–40 minutes of actual oven time**, set by the thickness of the piece and
-by whether the fish is fresh or desalted. Done when the flesh is opaque and flakes. No internal
-temperature is stated by any of the four, so the cut file's 63 °C stays unconfirmed here.
+**Consensus**: **150–200 °C, 10–40 minutes of actual oven time**, set by the thickness of the piece and
+by whether the fish is fresh or desalted. Done when the flesh is opaque and flakes, or at 48–50 °C in the
+one Swedish record that uses a thermometer. The cut file's 63 °C is not confirmed by this leaf.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Swedish | `ugnsrostad torsk`, `ugnsbakad torskrygg innertemperatur` | Tina Nordström ugnsbakad torskrygg (accepted, Group D, 150 °C, 48–50 °C); Köket ugnsbakad torskrygg (47–56 °C, lead, not collected); recept.se, ICA, Hemköp, Arla, Koket, Zeinas Kitchen (full or partial recipes, no numeric pull or duplicate) |
+| Japanese | `たら オーブン 焼き レシピ` | Nadia たらのオーブン焼き (Group A, oven bake leaf, no internal temperature); no separate oven-roast group A record |
+| Turkish / Arabic | `fırında morina tarifi`, `roasted cod Turkish` | Unicorns in the Kitchen Turkish baked cod (Group C, oven bake leaf, no internal temperature); no separate group C oven-roast record |
+| English / German / Portuguese / Italian | `oven roasted cod recipe`, `Kabeljau braten Ofen` | ABC coriander-crust cod (Australian, Group B, 250 °C 7–8 min, no internal temperature), June Oven (no temperature), Spain on a Fork (Spanish, no internal temperature); not collected |
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 5 (4 earlier fetched, 1 fetched 2026-12-18) |
+| Culinary groups | B (El Mundo, Teleculinária, GialloZafferano), D (Norrmejerier, Tina Nordström); Groups A and C absent |
+| Numeric sources | 1 (Tina Nordström, 48–50 °C) |
+| Non-numeric comparators | 4 (Norrmejerier, El Mundo, Teleculinária, GialloZafferano) |
+| Reviewer sign-off | pending |
+
+## Limits
+
+- Groups A and C are absent; the Japanese and Turkish records found this pass are oven bakes and sit in the oven-bake leaf.
+- Only 1 of 5 records states an internal temperature (Tina Nordström, 48–50 °C); the other four judge by sight and flake.
+- The 63 °C `well_done` figure is not confirmed by this leaf; it rests on the oven-bake leaf and USDA.
+- Three of the four earlier records are Portuguese, Spanish or Italian salt-cod/white-fish dishes; only Norrmejerier and Tina Nordström are Swedish fresh-cod records.
 
 ## Tree position
 
@@ -197,3 +260,5 @@ temperature is stated by any of the four, so the cut file's 63 °C stays unconfi
 | Method slug | `oven_roast` |
 | File | `cod_fillet-oven_roast.md` |
 | Full path | `www/recipes/fish/white_fish/cod_fillet-oven_roast.md` |
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, 2 groups (B, D).** Groups A and C are absent; only one record (Tina Nordström) gives an internal temperature. Verified 2026-12-18.
