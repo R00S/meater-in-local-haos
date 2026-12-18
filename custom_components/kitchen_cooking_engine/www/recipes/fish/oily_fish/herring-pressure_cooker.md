@@ -6,6 +6,7 @@ name: Herring × Pressure Cooker
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [A, B, D]
 -->
 # Herring × Pressure Cooker — Recipe Temperature Research
 
@@ -135,4 +136,15 @@ A pressure cooker holds its contents at roughly 115–121 °C instead of 100 °C
 
 Pressure cooking is the method that makes herring's bones edible: the sealed pot pushes the cooking temperature well past boiling, the collagen in the small bones turns to gelatin, and a fish normally eaten around the skeleton can be eaten through it. That makes it an excellent match for this cut, and a better one than long simmering, which dries the flesh before the bones give way. The cost is control — the flesh is soft, and the sources disagree by a factor of six on how long it should stay under pressure, from a fifteen-minute Korean batch to a hundred-minute canned jar, so the cook is choosing a texture rather than following a rule. Judge it by the bones, and pull early rather than late.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-10-25. Four fully saved source recipes from four national traditions (Japan — Group A, Korea — Group A, Russia — Group D, United States — Group B); the 4–6-source gate and the tradition-diversity requirement are met; the consensus table uses the TOR columns and records that no source states a temperature, with no value inferred; all mandatory sections present in order; no synthesised composite recipe and no invented temperature. Three limitations are stated in the leaf rather than smoothed over: the Korean contributor was unsure whether her fish was herring or capelin, the American source is a first-person community-forum recipe with two contrary reports in the same thread, and no Group C source exists for this method.
+## Method boundary
+
+This leaf covers herring cooked under pressure in a pressure cooker, pressure rice cooker or pressure canner. Boiling in an open pot or brine belongs in `herring-boil.md`; stovetop simmering in a sauce belongs in `herring-braise.md`; baking in an oven belongs in `herring-oven_bake.md`.
+
+## Collection status and search log
+
+- **Records:** 4 (all earlier records accepted as written; none added 2026-12-18). **Numeric internal-temperature sources:** 0; **non-numeric records:** 4.
+- **Groups:** A (Japan, Korea), B (United States), D (Russia). Group C is open.
+- **Searched 2026-12-18** in Turkish (`ringa balığı konserve düdüklü`, `tütsülenmiş ringa tarifi`), Arabic and Japanese for a Group C pressure-cooker herring recipe. No qualifying Group C recipe was found; Turkish results named other fish or were translated Russian pages. The earlier sweep of Turkish, Italian, Spanish, Serbian, Polish, Norwegian, Swedish and Chinese searches remains recorded above. The leaf stays at 4 records with Group C open.
+- **Limits:** Group C open; no source gives a pull temperature; the Korean contributor was unsure whether her fish was herring or capelin; the American source is a first-person community-forum recipe.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-10-25, sections and search log completed 2026-12-18. Four fully saved source recipes from four national traditions (Japan — Group A, Korea — Group A, Russia — Group D, United States — Group B); the 4–6-source gate and the tradition-diversity requirement are met; the consensus table uses the TOR columns and records that no source states a temperature, with no value inferred; all mandatory sections present in order; no synthesised composite recipe and no invented temperature. Three limitations are stated in the leaf rather than smoothed over: the Korean contributor was unsure whether her fish was herring or capelin, the American source is a first-person community-forum recipe with two contrary reports in the same thread, and no Group C source exists for this method.

@@ -6,6 +6,7 @@ name: Herring × Grill
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [A, B, C, D]
 -->
 # Herring × Grill — Recipe Temperature Research
 
@@ -114,4 +115,15 @@ Direct radiant heat renders herring's abundant subcutaneous fat as it cooks, eff
 
 Grilling blisters herring's skin and lets its own rendered fat baste the flesh, so a very fatty fish comes out crisp outside and moist inside within minutes — a strong match for this cut, and the reason scoring the flanks matters more here than on a lean fish. The British, Japanese, Russian and Egyptian sources reach that same physical result on entirely different equipment, from a domestic hot grill to a bare dry pan, which suggests the method tolerates substitution well. What none of them offers is a probe target: every cook judges by char, opacity, and the skin lifting away from the flesh. So grill herring by watching the surface and pulling early rather than waiting for a number that no tradition supplies.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-10-25. Four fully saved source recipes across four distinct traditions and all four culinary groups (UK — B, Japan — A, Russia — D, Egypt — C); the 4–6-source gate and the tradition-diversity requirement are met; the consensus table uses the TOR columns and records that no source states a temperature, with no value inferred; all mandatory sections present in order; no synthesised composite recipe and no invented temperature. The Egyptian source works from hot-smoked fish rather than fresh, and that limitation is stated in the leaf rather than smoothed over.
+## Method boundary
+
+This leaf covers herring cooked over coals, an open fire, a grill rack or a domestic hot grill (broiler), including the Egyptian *rangah* reheated on a dry pan or under an oven grill. Recipes cooked in a pan with fat belong in `herring-pan_fry.md`; baking in an oven belongs in `herring-oven_bake.md`; smoking in a smoker cabinet belongs in `herring-smoker.md`; braising in sauce belongs in `herring-braise.md`.
+
+## Collection status and search log
+
+- **Records:** 4 (all earlier records accepted as written; none added 2026-12-18). **Numeric internal-temperature sources:** 0; **non-numeric records:** 4.
+- **Groups:** A (Japan), B (UK), C (Egypt), D (Russia) — all four groups present.
+- **Searched 2026-12-18** in Portuguese and Turkish (`ringa balığı ızgara`) for further grilled herring recipes and in Japanese (`にしん 焼き レシピ`). No new record was added: the leaf is at the 4-record gate with four traditions and all four groups; Japanese results named Pacific herring (*nishin*) and Turkish results named other fish. Earlier negative searches for the two Dutch leads remain recorded above.
+- **Limits:** no source states a pull temperature; the Egyptian source starts from already-smoked fish and has no printed ingredient quantities for the grilled method; the Russian charcoal source gives no duration. Earlier records were accepted as written.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-10-25, sections and search log completed 2026-12-18. Four fully saved source recipes across four distinct traditions and all four culinary groups (UK — B, Japan — A, Russia — D, Egypt — C); the 4–6-source gate and the tradition-diversity requirement are met; the consensus table uses the TOR columns and records that no source states a temperature, with no value inferred; all mandatory sections present in order; no synthesised composite recipe and no invented temperature. The Egyptian source works from hot-smoked fish rather than fresh, and that limitation is stated in the leaf rather than smoothed over.

@@ -6,6 +6,7 @@ name: Herring × Oven Bake
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [B, D]
 -->
 # Herring × Oven Bake — Recipe Temperature Research
 
@@ -129,6 +130,17 @@ Ugnsbakad sill passar den rullade formen: fjärilsfiléer fylls med senap, örte
 ## What makes this method special
 
 The rolled format gives herring two protective layers (its own skin-out roll plus pancetta) while the hot oven crisps the exposed fat — the interior effectively steams in rendered herring oil, which is why a 220 °C oven cannot dry it the way it would a lean fish. The method trades the pan's contact crust for an evenly crisped wrap and hands-off scaling for a crowd. The Swedish cream bake shows the other face of the same oven: with the fish laid in a dish and the cream added halfway through, the oven works as a gentle braise, so a fish that was salted and cured finishes soft rather than crisp and the onion and cream carry the salt.
+
+## Method boundary
+
+This leaf covers herring baked in an oven: rolled fillets, whole fish baked in wine, a covered spice-and-wine bake and cream-baked salt herring. Recipes where the fish simmers in a sauce or on a vegetable bed in a pan belong in `herring-braise.md`; pan-frying belongs in `herring-pan_fry.md`; grilling under a hot grill belongs in `herring-grill.md`; hot-smoking belongs in `herring-smoker.md`.
+
+## Collection status and search log
+
+- **Records:** 4 (all earlier records accepted as written; none added 2026-12-18). **Numeric internal-temperature sources:** 0; **non-numeric records:** 4.
+- **Groups:** B (UK, US-published) and D (Russia, Sweden). Groups A and C are open.
+- **Searched 2026-12-18** in Japanese (`にしん オーブン焼き`, `にしん 焼き レシピ`), Turkish (`fırında ringa balığı tarifi`, `ringa fırında`), Polish, German and English. No qualifying Group A or C oven-baked herring recipe was found: Japanese results named Pacific herring or were grill/pan recipes; Turkish results were machine translations without a named author or recipes for other fish; a British blog lead was a duplicate Group B source. The leaf stays at 4 records, Groups B and D, with Groups A and C open.
+- **Limits:** Groups A and C open; no source gives a pull temperature; the US-published source is served chilled; the Swedish source starts from cured salt herring.
 
 ## Summary
 
