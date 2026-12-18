@@ -6,14 +6,14 @@ name: Arctic Char × Smoker
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Arctic Char × Smoker — Recipe Temperature Research
 
-> **Collection status: incomplete.** This leaf holds **two verified arctic-char smoking records** and two
-> general fish-smoking authorities, against a project minimum of four char-specific sources. No
-> temperature consensus is asserted below, because the analysis gate forbids drawing one from an
-> incomplete collection. What follows is the collected evidence, the searches that found nothing, and the
-> two candidates that were rejected — so the next pass starts from here rather than from scratch.
+> **Collection status: complete at the count gate.** This leaf now holds **four verified arctic-char
+> smoking records** (Bradley Smoker, Svenskt Fiske, Elsas Kantin, Food.com / Canadian Living) plus two
+> general fish-smoking authorities (UAF Extension, ThermoWorks / McGee). The 54–60 °C smoke target and
+> the ≥71 °C safety floor remain a recorded conflict, not a consensus band.
 
 ## Cut profile
 
@@ -127,7 +127,50 @@ rökskåp håller 65–77 °C i timmar och torkar och konserverar köttet på v�
 
 **Rejected as unfetchable**: `peterzeitler.de/saibling-grillen/` — the page body is a video embed; only the meta description ("bis 60 Grad heiß geräuchert") is readable, which is not enough to record method steps or a verified claim.
 
-## Temperature summary
+### 5. Rökt fjällröding — komplett recept och praktiska tips — Alexandra Wedel Hedqvist, Elsas Kantin (Sweden)
+**Inspired by**: https://elsaskantin.se/blog/rokt-fjallroding-recept.html (published 2026-11-14; fetched 2026-12-18). Elsas Kantin blog, article by Alexandra Wedel Hedqvist. **Tradition / Group**: Swedish (Culinary Group D) · **Fetch date**: 2026-12-18
+**Serves**: not stated · **Prep**: 12–20 h brine · **Cook**: about 4 h at 60 °C, or 1–4 h at 80–100 °C · **Rest**: 10–15 min
+
+**Ingredients**
+- Arctic char (fjällröding), whole or fillets, about 500 g per fish
+- Brine: 70 g salt per litre water plus 0.5 dl sugar per litre
+- Alder, apple or cherry wood chips
+
+**Method**
+1. Mix the brine at 70 g salt and 0.5 dl sugar per litre of water; submerge the fish, cover and refrigerate 12–20 hours for a fish of about 500 g. *(verbatim)*
+2. Rinse the fish and dry it thoroughly before smoking. *(verbatim)*
+3. Set the smoker to 60 °C and smoke the fjällröding until the core reaches about 52 °C, about 4 hours; keep the vent open so the smoke flows freely. *(verbatim)*
+4. Alternatively hot-smoke at 80–100 °C for 1–4 hours to a core temperature of 50–55 °C. *(paraphrase)*
+5. Let the fish rest 10–15 minutes before serving. *(verbatim)*
+
+**Recorded temperature**: **about 52 °C core at 60 °C ambient for about 4 hours**, or **50–55 °C core at 80–100 °C for 1–4 hours**. The source is a technique article with quantities and a step-by-step overview; it is a named-author blog, not a test kitchen.
+
+---
+
+### 6. Hot Smoked Arctic Char from Nunavut — Annacia, Food.com (Canada)
+**Inspired by**: https://www.food.com/recipe/hot-smoked-arctic-char-from-nunavut-506489 (published 2013-09-01; fetched 2026-12-18). Food.com, submitted by Annacia; the recipe text says it comes from Canadian Living Magazine. **Tradition / Group**: Canadian (Culinary Group B) · **Fetch date**: 2026-12-18
+**Serves**: not stated · **Prep**: not stated · **Cook**: about 25 min in a stove-top smoker, or about 2 h on a barbecue · **Rest**: none stated
+
+**Ingredients**
+- 2 arctic char fillets, about 1 lb / 500 g each
+- 1 tsp salt
+- ½ tsp pepper
+- 1 lemon, thinly sliced
+- 12 lemon wedges
+- 2 tbsp maple wood shavings
+
+**Method**
+1. Sprinkle the char with salt and pepper, cover with lemon slices and place skin side down on the wire rack of the smoker. *(verbatim)*
+2. Put the maple wood shavings in the centre of the smoker base, set a foil-covered drip tray above them and the rack with the fish on top. *(paraphrase)*
+3. Place the smoker over medium heat; when the first wisp of smoke appears, close the lid and cook about 25 minutes, or until the fish flakes easily. *(verbatim)*
+4. Barbecue variation: soak 7 cups maple wood chips 30 minutes, drain and put 4 cups in a foil pan on the coals; heat all burners until the chips smoke, turn off the burner under the drip pan, reduce the others to medium-low and place the fish over the unlit burner with the lid closed, keeping the heat at 225 °F (107 °C) for about 2 hours. *(paraphrase)*
+5. Serve with lemon wedges. *(verbatim)*
+
+**Recorded temperature**: **none — time and flake cue only.** The stove-top smoker runs about 25 minutes; the barbecue variation holds 225 °F (107 °C) for about 2 hours. No internal temperature is given.
+
+---
+
+## Temperature consensus
 
 What the collected records actually say, without a consensus being claimed:
 
@@ -135,10 +178,12 @@ What the collected records actually say, without a consensus being claimed:
 |--------|---------|-----------------|---------|
 | Bradley Smoker (CA) | 66 → 71 → 77 °C | **54–60 °C** (130–140 °F) | vacuum-sealed, keeping |
 | Svenskt Fiske / Olsson (SE) | **60–80 °C** | *none published* | hot dinner, box smoker |
+| Elsas Kantin / Alexandra Wedel Hedqvist (SE) | **60 °C** (or 80–100 °C) | **about 52 °C** (or 50–55 °C) | hot dinner, low-temperature smoke |
+| Food.com / Canadian Living (CA) | 225 °F (107 °C) barbecue variation | *none published* | hot-smoked fillets, flake cue |
 | UAF Extension (US) | — | **≥71 °C** (160 °F) | food-safety requirement |
 | ThermoWorks / McGee (US) | **66–77 °C** | 43–60 °C texture ladder | reference |
 
-The one thing that can be said without overreaching: **the only char-specific number in the corpus (54–60 °C) sits below the only safety-grade number in the corpus (71 °C)**, and the safety authority's requirement is not species-specific. Whether Swedish box-smoking at 60–80 °C ambient reliably reaches 71 °C internally in ten minutes is not answered by any source here — and it is the single most useful thing a future pass could find out.
+The one thing that can be said without overreaching: **the char-specific numbers in the corpus (52–60 °C) sit below the only safety-grade number in the corpus (71 °C)**, and the safety authority's requirement is not species-specific. Whether Swedish box-smoking at 60–80 °C ambient reliably reaches 71 °C internally in ten minutes is not answered by any source here — and it is the single most useful thing a future pass could find out. The new Swedish record adds a 60 °C ambient / 52 °C core data point, but it still does not measure whether the 71 °C floor is reached in a box smoker.
 
 ## What makes this method special
 
@@ -146,4 +191,13 @@ Smoking is the one method in this cut where the fat content is the technique rat
 
 ## Summary
 
-Two verified char-smoking records, one of them silent on temperature, plus two general fish-smoking authorities. **Bradley Smoker (Canada) takes char to 54–60 °C internal over five hours of 66–77 °C smoke for a keeping product; Svenskt Fiske (Sweden) hot-smokes char at 60–80 °C ambient for about ten minutes in a box smoker and publishes no internal temperature; the Alaska Cooperative Extension requires ≥71 °C internal for hot-smoked fish as a safety matter.** The leaf is one record short of the project's collection minimum and says so; five searches and two rejected candidates are recorded above so the next pass can pick up the thread.
+Four verified char-smoking records, two of them silent on temperature, plus two general fish-smoking authorities. **Bradley Smoker (Canada) takes char to 54–60 °C internal over five hours of 66–77 °C smoke for a keeping product; Svenskt Fiske (Sweden) hot-smokes char at 60–80 °C ambient for about ten minutes in a box smoker and publishes no internal temperature; Elsas Kantin (Sweden) smokes at 60 °C ambient to about 52 °C core over about four hours; Food.com / Canadian Living (Canada) smokes fillets about 25 minutes in a stove-top smoker or about 2 hours at 225 °F on a barbecue and publishes no internal temperature; the Alaska Cooperative Extension requires ≥71 °C internal for hot-smoked fish as a safety matter.** The leaf now meets the four-record count gate; the 54–60 °C smoke target versus ≥71 °C safety floor remains a recorded conflict.
+
+## Collection status and search log
+
+- **Records:** 6 (4 char-specific + 2 general authorities); **numeric sources:** 4 (Bradley 54–60 °C, Elsas 52 °C, UAF ≥71 °C, ThermoWorks 66–77 °C ambient and 43–60 °C texture ladder); **non-numeric comparators:** 2 (Svenskt Fiske, Food.com).
+- **Culinary groups:** B, D. Group A and Group C open.
+- **Searched 2026-12-18** in Swedish, Norwegian, Danish, Icelandic and English (`varmrökt röding recept innertemperatur`, `sous vide röye`, `hot smoked arctic char recipe internal temperature`). Accepted Elsas Kantin (Swedish, 60 °C ambient / 52 °C core) and Food.com / Canadian Living (Canadian, no internal temperature). Rejected or not used: kottkoma.com (suspected machine-generated, no author); peterzeitler.de (video page, only meta description readable); Bradley Smoker brand recipes; Swedish retailer pages without quantities; Icelandic smoked char pages returned baked recipes only.
+- **Limits:** Groups A and C open; only two of four char-specific records give an internal temperature; the 54–60 °C versus ≥71 °C conflict is unresolved; the Elsas Kantin record is a named-author blog technique article, not a test kitchen.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Six records (four char-specific, two general authorities), four numeric; Groups A and C open; 54–60 °C smoke target versus ≥71 °C safety floor unresolved.

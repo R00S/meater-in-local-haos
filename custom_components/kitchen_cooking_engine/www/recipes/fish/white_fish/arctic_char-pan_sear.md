@@ -6,6 +6,7 @@ name: Arctic Char × Pan Sear
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Arctic Char × Pan Sear — Recipe Temperature Research
 
@@ -20,7 +21,7 @@ Röding är en kallvattenslaxfisk med fastare och finare kött än lax samt rena
 ## Source recipes
 
 ### 1. Skinnstekt röding med råstekt sparris — Köket.se
-**Inspired by**: https://www.koket.se/skinnstekt-roding-med-rastekt-sparris
+**Inspired by**: https://www.koket.se/skinnstekt-roding-med-rastekt-sparris (fetched 2026-10-26). **Tradition / Group**: Swedish (Culinary Group D) · **Fetch date**: 2026-10-26
 **Serves**: 4 · **Prep**: not stated · **Cook**: not stated · **Rest**: 2 min
 
 **Ingredients**
@@ -58,7 +59,7 @@ Röding är en kallvattenslaxfisk med fastare och finare kött än lax samt rena
 ---
 
 ### 2. Gebratener Saibling — ichkoche.at
-**Inspired by**: https://www.ichkoche.at/gebratener-saibling-rezept-7366
+**Inspired by**: https://www.ichkoche.at/gebratener-saibling-rezept-7366 (fetched 2026-10-26). **Tradition / Group**: Austrian (Culinary Group B) · **Fetch date**: 2026-10-26
 **Serves**: 4 · **Prep**: not stated · **Cook**: 12-15 min · **Rest**: 2 min
 
 **Ingredients**
@@ -82,7 +83,7 @@ Röding är en kallvattenslaxfisk med fastare och finare kött än lax samt rena
 ---
 
 ### 3. Auf der Haut gebratenes Filet vom Saibling — Chefkoch.de
-**Inspired by**: https://www.chefkoch.de/rezepte/867671192186244/Auf-der-Haut-gebratenes-Filet-vom-Saibling.html
+**Inspired by**: https://www.chefkoch.de/rezepte/867671192186244/Auf-der-Haut-gebratenes-Filet-vom-Saibling.html (fetched 2026-10-26). **Tradition / Group**: German (Culinary Group B) · **Fetch date**: 2026-10-26
 **Serves**: 4 · **Prep**: 60 min · **Cook**: not stated · **Rest**: 1 min
 
 **Ingredients**
@@ -113,7 +114,7 @@ Röding är en kallvattenslaxfisk med fastare och finare kött än lax samt rena
 ---
 
 ### 4. Omble chevalier et sa sauce au cresson — Chef Simon / Mimm
-**Inspired by**: https://chefsimon.com/gourmets/mimm/recettes/omble-chevalier-et-sa-sauce-au-cresson--2
+**Inspired by**: https://chefsimon.com/gourmets/mimm/recettes/omble-chevalier-et-sa-sauce-au-cresson--2 (fetched 2026-10-26). **Tradition / Group**: French (Culinary Group B) · **Fetch date**: 2026-10-26
 **Serves**: 2 · **Prep**: 15 min · **Cook**: 15 min · **Rest**: 2 min
 
 **Ingredients**
@@ -158,4 +159,11 @@ Pan searing gives arctic char something oven methods cannot: a strongly differen
 
 Pan searing is a strong match for arctic char because it crisps the skin quickly while preserving the fish’s delicate, salmonid flesh. The best-supported everyday result is medium, around the mid-50s °C pull range for fillets, with hotter whole-fish versions sitting as a traditional but less common outlier.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31T08:10:00Z. 4 source recipes (SE/AT/DE/FR); cut profile is method-specific (not a copy of the parent); temperature consensus 54–61°C; probe insert step present in each recipe; all mandatory sections present. Groups A and C not represented (Arctic char is not a traditional ingredient in East Asian, African, or Latin American cuisines).
+## Collection status and search log
+
+- **Records:** 4; **numeric sources:** 4; **non-numeric comparators:** 0.
+- **Culinary groups:** B, D. Group A and Group C open.
+- **Searched 2026-12-18** in English, Japanese, Turkish and Swedish (`arctic char pan sear recipe`, `arctic char teriyaki`, `arctic char Moroccan OR Turkish recipe`). No qualifying Group A or Group C pan-seared arctic char recipe was found. Pickled Plum teriyaki arctic char and GradFood soy-sesame arctic char are American publications using Japanese-style glazes (Group B, not Group A tradition sources); Farm Boy pan-fried arctic char is Canadian (Group B); Turkish pages checked used trout or generic fish without quantities.
+- **Limits:** Groups A and C open; four records from three Group B countries and one Group D country; no Group A or Group C record.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Four records (three Group B, one Group D), four numeric; Groups A and C open; searches found no qualifying Group A or Group C pan-seared char recipe.

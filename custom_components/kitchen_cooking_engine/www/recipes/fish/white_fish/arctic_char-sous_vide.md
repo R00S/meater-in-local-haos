@@ -6,6 +6,7 @@ name: Arctic Char × Sous Vide
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B]
 -->
 # Arctic Char × Sous Vide — Recipe Temperature Research
 
@@ -134,7 +135,7 @@ under pastörisering, så fisken måste hålla råvarukvalitet.
 
 ---
 
-## Temperature summary
+## Temperature consensus
 
 | Bath temperature | Time | Source | Purpose / texture |
 |------------------|------|--------|-------------------|
@@ -158,3 +159,12 @@ Char is a fish whose best texture lives in a temperature range that conventional
 ## Summary
 
 Four records: a technique chart covering **40–60 °C in five labelled texture steps (25–45 min)**, a French restaurant at **48 °C / 20 min**, a French home cook at **52 °C / 20 min**, and one professional **72 °C / 60 min** recipe that only exists because the fish is shredded afterwards. The serving window the corpus supports is **48–55 °C**, the safety caveat is universal (no pasteurisation; sashimi-grade fish required), and no source gives a time-by-thickness.
+
+## Collection status and search log
+
+- **Records:** 4; **numeric sources:** 4; **non-numeric comparators:** 0.
+- **Culinary groups:** B only. Groups A, C and D open.
+- **Searched 2026-12-18** in Swedish, Norwegian, Danish, French and English (`sous vide röding recept temperatur`, `sous vide røye OR fjeldørred`, `omble chevalier sous vide recette chef`). No qualifying Group D, Group A or Group C sous-vide arctic char recipe was found. Swedish results were a temperature table (sousvide.nu: röding 43–49 °C, 20–35 min) without ingredients or steps, and generic guides; Norwegian and Danish results were other species. French named-chef results were vacuum-sealed steam-oven recipes (Thuriès / Vincent Favre Félix, 53 °C for 3 minutes in a steam oven) or gravlax cured under vacuum, not water-bath sous vide; they are logged as leads, not records.
+- **Limits:** Group B only; the Cuisine Passion record has no verifiable byline; no time-by-thickness data; no named French water-bath sous-vide source was found to replace or corroborate the unverified byline.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Four records, all Group B, all numeric; Groups A, C and D open; one unverified byline; no time-by-thickness data.

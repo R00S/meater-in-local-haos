@@ -6,6 +6,7 @@ name: Arctic Char × Grill
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [A, B, D]
 -->
 # Arctic Char × Grill — Recipe Temperature Research
 
@@ -153,7 +154,7 @@ och 60 °C som färdig**. Sonden sätts i den tjockaste delen av ryggen, intill 
 
 ---
 
-## Temperature summary
+## Temperature consensus
 
 Grilled arctic char, as published:
 
@@ -176,3 +177,12 @@ Grilling is where char's size becomes an asset: the fish is small enough to cook
 ## Summary
 
 Five records, four of them publishing a temperature: **45 °C for a direct-grilled fillet, 50–54 °C for a stuffed whole fish over indirect heat, and 55–60 °C named as the glassy-to-done transition** by the one German source that describes a spectrum. The Japanese entry documents a charcoal salt-grill tradition in the same genus with no temperature at all — evidence for Group A coverage, not a datum. Pull placement is consistent wherever it is stated: thickest part of the back, beside the backbone.
+
+## Collection status and search log
+
+- **Records:** 5; **numeric sources:** 4; **non-numeric comparators:** 1 (MAFF Japan).
+- **Culinary groups:** A, B, D. Group C open.
+- **Searched 2026-12-18** in English, Turkish, Japanese and Swedish (`arctic char grilled recipe`, `arctic char Moroccan OR Turkish recipe`, `arctic char Japanese`). No qualifying Group C grilled arctic char recipe was found. Canadian Living grilled arctic char with tahini sauce is a Canadian publication (Group B); Turkish grilled fish pages checked used trout or sea bass without quantities; Japanese pages returned iwana (same genus, already record 5) or fillet recipes.
+- **Limits:** Group C open; four numeric records from Swedish (×3) and German (×1) sources; the Japanese record is silent on temperature; earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Five records (three Swedish Group D, one German Group B, one Japanese Group A), four numeric; Group C open.

@@ -6,6 +6,7 @@ name: Arctic Char × Oven Bake
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Arctic Char × Oven Bake — Recipe Temperature Research
 
@@ -144,7 +145,54 @@ tar filén cirka 40 minuter och kan inte skena, vid 175 °C tar den 12–15 minu
 
 ---
 
-## Temperature summary
+### 6. Saibling aus dem Ofen: so wird er knusprig & zart — Michael (recipe) and Maria (text), eat.de (Germany)
+**Inspired by**: https://eat.de/rezept/saibling-aus-dem-ofen-so-wird-er-knusprig-zart/ (updated 2026-04-07; fetched 2026-12-18). eat.de, recipe developed and cooked by Michael, text by Maria. **Tradition / Group**: German (Culinary Group B) · **Fetch date**: 2026-12-18
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 25 min · **Rest**: none stated
+
+**Ingredients**
+- 2 arctic char (Saiblinge), about 400 g each
+- 1 organic lemon
+- 2 rosemary sprigs
+- 4 thyme sprigs
+- 2 tbsp butter
+- salt and pepper
+
+**Method**
+1. Preheat the oven to **180 °C top/bottom heat** and line a baking sheet with baking paper. *(verbatim)*
+2. Rinse the char inside and out with cold water and pat dry. *(paraphrase)*
+3. Cut off the fins with scissors; check that the gills are removed. *(paraphrase)*
+4. Season the char inside and out with salt and pepper, score each side 3 times and place on the baking sheet. *(paraphrase)*
+5. Wash the lemon, grate the zest into a small pan, peel and slice the lemon; wash the herbs and fill the fish with lemon slices and herbs. *(paraphrase)*
+6. Add the butter to the pan and melt it; brush the char on both sides with the lemon butter and bake in the oven for **about 25 minutes** until tender and crisp. *(paraphrase)*
+
+**Recorded temperature**: **65 °C core temperature** is given as the point at which Saibling is perfectly cooked. The oven setting is 180 °C top/bottom heat for about 25 minutes.
+
+---
+
+### 7. Saibling mit Semmelkren an Rotkraut-Buttersud — Jörg Bruch, SPAR.at (Austria)
+**Inspired by**: https://www.spar.at/mahlzeit/rezepte/beliebte-rezepte/fisch/saibling-mit-semmelkren-an-rotkraut-buttersud (fetched 2026-12-18). SPAR.at / Mahlzeit!, recipe by Jörg Bruch. **Tradition / Group**: Austrian (Culinary Group B) · **Fetch date**: 2026-12-18
+**Serves**: 4 · **Prep**: 35 min · **Cook**: 25 min · **Rest**: can hold 10–20 min at about 50 °C
+
+**Ingredients**
+- **Char**: 400 g arctic char fillets, a little butter, salt
+- **Red cabbage butter broth**: 300 g red cabbage, finely sliced; 1 apple; 750 g red wine; 100 g apple juice; 400 g water; 30 g lingonberries; 1 clove; ½ bay leaf; 2 onions, finely sliced; 200 g butter; 1 tsp sugar; a little apple vinegar; nutmeg; honey; salt
+- **Semmelkren**: 90 g vegetable stock; 30 g cream; 50 g bread dumpling cubes; horseradish cream (optional); salt; nutmeg; lemon juice (optional); chives
+- **To serve**: caviar, chives
+
+**Method**
+1. Brush plates with butter and salt them. Cut the fillets into 8 equal pieces and lay them skin side down on a porcelain plate. *(verbatim)*
+2. Salt lightly on top, cover with cling film so the film touches the fish, and cook in the oven at **60–65 °C for about 25 minutes**. At a core temperature of **45 °C** the fish is glassy; at **50 °C** it is done. *(verbatim)*
+3. Turn the fish, carefully pull off the skin and season with flake salt. *(verbatim)*
+4. The fish can be kept warm covered for 10–20 minutes at about 50 °C. *(verbatim)*
+5. For the red cabbage, caramelise the sugar, deglaze with 150 g butter, add the cabbage, apple, onion, lingonberries and spices, pour in the red wine, water and apple juice and simmer until the cabbage is soft; remove clove and bay leaf, blend and pass through a fine sieve, boil again, reduce if needed and season with vinegar, salt, nutmeg and honey; just before serving whisk in the remaining cold butter. *(paraphrase)*
+6. For the Semmelkren, boil the stock and cream, season well, stir in the bread cubes, take off the heat and leave about 3 minutes; add plenty of chopped chives before serving. *(paraphrase)*
+7. Plate 2 tbsp Semmelkren, 1 tbsp pickled radish, the char, caviar and chives, and pour the red cabbage broth around. *(paraphrase)*
+
+**Recorded temperature**: **45 °C glassy / 50 °C done**, in an oven at **60–65 °C** for about 25 minutes. This is the lowest oven setting in the leaf and the clearest statement of a glassy-to-done transition for baked char.
+
+---
+
+## Temperature consensus
 
 Baked arctic char fillet, as published:
 
@@ -154,11 +202,13 @@ Baked arctic char fillet, as published:
 | 100 °C | **45–50 °C** | Arla (SE) | tray-baked fillets |
 | 150 °C fan | **42 °C** | Catarina König (SE) | fillets in oiled dish |
 | 175 °C | **48 °C** | Matfiskodlarna (SE) | fillets, skin side down |
+| 60–65 °C | **45 °C glassy / 50 °C done** | SPAR.at / Jörg Bruch (AT) | fillets on a plate, covered |
+| 180 °C | **65 °C core** | eat.de / Michael and Maria (DE) | whole char, scored, lemon butter |
 | 204 °C | *no temperature* | Skipper Otto (CA) | fillet, flake test |
 
-**What this supports.** The recorded targets cluster at **42–52 °C**, i.e. below this cut's `medium` target of 54 °C everywhere except the cold-dish record. Four independent Swedish sources — a dairy test kitchen, a competition-winning chef, a newspaper food desk and the fish farmers' association — land inside a 10-degree window while using oven settings from 75 °C to 175 °C. That is the strongest consensus in the whole cut.
+**What this supports.** The recorded targets now span **42–65 °C**: four Swedish records at 42–52 °C, the Austrian record at 45 °C glassy / 50 °C done, and the German record at 65 °C core. The four Swedish sources still form the tightest cluster (42–52 °C across ovens from 75 °C to 175 °C), while the two new Group B records widen the range at both ends: the Austrian low-oven method sits at the bottom, and the German 180 °C whole-fish method at the top.
 
-**What it does not support.** Nothing here evidences `well_done` for oven baking, and the single non-Nordic source publishes no number at all, so the method's evidence base is four Swedish records. The correlation between oven temperature and pull temperature is *not* simple either: the 75 °C oven takes the fish to 52 °C and the 175 °C oven to 48 °C, which is explained by purpose (cold dish vs hot dinner) rather than by physics.
+**What it does not support.** Nothing here evidences `well_done` for oven baking except the German 65 °C core figure; the single Canadian source publishes no number at all. The correlation between oven temperature and pull temperature is *not* simple: the 60–65 °C oven takes the fish to 45–50 °C, the 75 °C oven to 52 °C and the 180 °C oven to 65 °C, which is explained by purpose (cold dish, low-oven fillet, whole fish) rather than by physics.
 
 ## What makes this method special
 
@@ -166,4 +216,13 @@ Oven baking is the only method in this cut where the cook can be careless about 
 
 ## Summary
 
-Five records, four with a number: **42 °C, 45–50 °C, 48 °C and 52 °C**, from ovens at 150 °C fan, 100 °C, 175 °C and 75 °C respectively, plus one Canadian 204 °C bake that judges by flake. The agreement among four unrelated Swedish institutions on a 42–52 °C window for a baked char fillet is the most consistent temperature evidence anywhere in this cut; the absence of any non-Nordic number is the method's clearest gap.
+Seven records, six with a number: **42 °C, 45–50 °C, 48 °C and 52 °C** from the four Swedish records, **45 °C glassy / 50 °C done** from the Austrian low-oven record, and **65 °C core** from the German whole-fish record, plus one Canadian 204 °C bake that judges by flake. The agreement among four unrelated Swedish institutions on a 42–52 °C window for a baked char fillet remains the most consistent temperature evidence anywhere in this cut; the two Group B records add a second tradition with numbers and widen the range to 42–65 °C.
+
+## Collection status and search log
+
+- **Records:** 7; **numeric sources:** 6; **non-numeric comparators:** 1 (Skipper Otto).
+- **Culinary groups:** B, D. Group A and Group C open.
+- **Searched 2026-12-18** in German, French, English and Japanese (`Saibling Rezept Ofen Innentemperatur`, `omble chevalier recette four température à cœur`, `arctic char oven bake recipe`). Accepted eat.de (German, 65 °C core) and SPAR.at (Austrian, 45/50 °C). Rejected or not used: Chefkoch and Cook & Soul German Saibling recipes (no internal temperature); Migros *omble chevalier* recipes (no internal temperature); Raymer Aquaculture and Radio-Canada French recipes (whole stuffed fish, 68 °C or no probe); Japanese arctic char oven pages (unquantified or no oven time/temperature). No qualifying Group A or Group C oven-baked char recipe was found.
+- **Limits:** Groups A and C open; four of seven records Swedish; one non-numeric record; earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Seven records (four Swedish Group D, two German/Austrian Group B, one Canadian Group B), six numeric; Groups A and C open.
