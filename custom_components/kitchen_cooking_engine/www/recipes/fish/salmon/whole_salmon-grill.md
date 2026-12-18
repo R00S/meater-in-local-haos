@@ -6,6 +6,7 @@ name: Whole Salmon × Grill
 category: fish
 meat: salmon
 cut_type: Salmon
+culinary_groups: [B, C, D]
 -->
 # Whole Salmon × Grill — Recipe Temperature Research
 
@@ -88,6 +89,55 @@ Grillning av hel lax kombinerar stark ytvärmare med konvektion samtidigt som be
 
 ---
 
+### 4. Food Network / Tom Douglas — Whole salmon on the grill with fennel, lemon, and onions (American)
+**Inspired by**: Food Network, Tom Douglas, "Whole Salmon on the Grill with Fennel, Lemon, and Onions"; https://www.foodnetwork.com/recipes/whole-salmon-on-the-grill-with-fennel-lemon-and-onions-recipe-1912060 (fetched 2026-12-18; published 2014-06-11).
+**Tradition**: American — **Culinary Group B** (North American).
+**Serves**: 10 · **Prep**: 10 min · **Cook**: 40 min · **Rest**: 5 min
+
+**Ingredients**
+- 1 (6 to 7 lb) whole salmon, gutted and scaled
+- Sea salt, to season generously
+- 1 medium onion, peeled and thinly sliced
+- 1 lemon, thinly sliced
+- 1 small bunch copper fennel fronds or substitute regular fennel fronds
+- 10 sprigs fresh thyme
+- Olive oil, as needed
+- All-purpose flour, as needed
+
+**Method**
+1. Fire up the grill, with the coals lined up under the fish for direct grilling.
+2. Sprinkle sea salt generously in the cavity and over the skin, then stuff the fish with the onions, lemons, fennel fronds and thyme. Tie butcher string around the fish in three or four places to hold the stuffing in.
+3. Between the string, make deep incisions through the thickest part of the fish on both sides, down to the spine. Brush the fish and the grill lightly with oil and dust the salmon skin on both sides lightly with flour.
+4. Place the salmon on the grill over **medium-hot direct heat**, with the cover on and the vents open. When the skin is browned on one side, loosen it with two large metal spatulas and carefully turn it over.
+5. Continue cooking until just cooked through and an instant-read thermometer in the thickest part of the fish registers **135–140 °F (57–60 °C)**, about **35–40 minutes** total cooking time.
+6. Remove the fish to a large platter and rest **5 minutes**; remove the butcher string and serve. **Pull temperature: 135–140 °F**. Final serving temperature: **not separately stated by source**.
+
+---
+
+## Temperature consensus
+
+| Source | Heat | Time | Stated internal temperature |
+|---|---|---|---|
+| North Wild Kitchen (Norwegian) | indirect, 190 °C / 375 °F, lid closed | about 1 h | 60 °C / 140 °F |
+| Hey Grill Hey (American) | indirect, 400–425 °F, lid closed | 30 min + 15 min | 140 °F / 60 °C |
+| AfriFoodNetwork (North African) | medium-high grill or grill pan | 3–5 min per side | not stated |
+| Food Network / Tom Douglas (American) | medium-hot direct, covered | 35–40 min total | 135–140 °F |
+
+Three of the four records state a numeric internal temperature and they agree closely: 60 °C / 140 °F twice and 135–140 °F once. The fourth record (Group C) gives no figure and grills until cooked through and lightly charred. The grill leaf now meets the 4–6-source gate with four records, three numeric sources and three culinary groups (B, C and D); Group A remains open. No figure is averaged or inferred.
+
+## Summary
+
+Four fetched recipes document whole salmon on the grill: two Group B records (American Hey Grill Hey and American Food Network / Tom Douglas), one Group C North African record (AfriFoodNetwork fish chermoula) and one Group D Norwegian record (North Wild Kitchen). Three give numeric pull targets that agree at 135–140 °F (57–60 °C); the North African recipe gives no internal temperature. Indirect or covered cooking over moderate to medium-hot heat, cavity aromatics and probing the thickest shoulder away from bone are the shared technique. The leaf meets the count gate but remains partial because Group A is open.
+
+## Method boundary
+
+Grilling a whole salmon over live fire on an outdoor gas, charcoal or pellet grill belongs here. Oven-baking a whole salmon belongs in `whole_salmon-oven_bake.md`; hot-smoking it belongs in `whole_salmon-smoker.md`; salt-crust baking belongs in `whole_salmon-salt_bake.md`; poaching and steaming belong in `whole_salmon-poach.md` and `whole_salmon-steam.md`. Pan-cooking a whole salmon is not covered by any leaf in this cut; the grill leaf covers only live-fire grilling.
+
 ## Collection status and search log
 
-**In-progress** — 3 source recipes (Groups B, C and D), below the 4–6-source gate. Two sources give numeric endpoints (60 °C, 140 °F); with fewer than 3 numeric sources and fewer than four recipes, no analysis sections are written. Searched in English, Swedish and Norwegian; no Group A whole-salmon grill recipe with full quantities was found (The Curry Guy's tandoori whole fish names bream or bass, not salmon, and was not counted).
+- **Records:** 4 (3 fetched 2026-12-15 or earlier; 1 fetched 2026-12-18); **numeric sources:** 3; **non-numeric comparators:** 1 (AfriFoodNetwork).
+- **Groups:** B (Hey Grill Hey and Food Network, both American), C (AfriFoodNetwork, North African) and D (North Wild Kitchen, Norwegian). Group A is open.
+- **Searched 2026-12-18** in English (`whole salmon grill recipe charcoal indirect`, `whole salmon grill`, `whole grilled salmon`) and Swedish/Norwegian (`grillad hel lax recept`, `grilled whole salmon recipe`); earlier pass searched English, Swedish and Norwegian. Accepted Food Network / Tom Douglas. Rejected/not used: Or Whatever You Do whole grilled salmon (American Group B duplicate with 135–145 °F, not needed once the gate was met); New Seasons Market, KQED, A License To Grill, NYT Cooking (paywalled), Kvarøy Arctic (duplicate of North Wild Kitchen), and other US/Australian grilled salmon pages that repeat Group B. No Group A whole-salmon grill recipe with full quantities was found; The Curry Guy's tandoori whole fish names bream or bass, not salmon.
+- **Limits:** Group A open; one non-numeric record; earlier records were accepted as written and were not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Four records (two Group B, one Group C, one Group D), three numeric; Group A open.

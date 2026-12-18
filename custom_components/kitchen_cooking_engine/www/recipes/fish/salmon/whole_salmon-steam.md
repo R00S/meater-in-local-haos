@@ -6,6 +6,7 @@ name: Whole Salmon × Steam
 category: fish
 meat: salmon
 cut_type: Salmon
+culinary_groups: [B]
 -->
 # Whole Salmon × Steam — Recipe Temperature Research
 
@@ -44,6 +45,44 @@ Steaming a whole salmon in a fish kettle or large roasting tin with a shallow la
 
 ---
 
+### 2. Tassal FoodService — Whole steamed salmon with shiitake mushrooms, soy and ginger (Australian)
+**Inspired by**: Tassal FoodService, "Whole Steamed Salmon with Shiitake Mushrooms, Soy and Ginger"; https://tassalfoodservice.com.au/recipes/whole-steamed-salmon-with-shiitake-mushrooms-soy-and-ginger (fetched 2026-12-18; published 2022-08-26).
+**Tradition**: Australian seafood-company recipe with Chinese-style sauce — **Culinary Group B** (Australian publication).
+**Serves**: 10 · **Prep**: not stated · **Cook**: 40 min total (30 min steam) · **Rest**: none
+
+**Ingredients**
+- 1 whole Tassal salmon (3–4 kg), cleaned, scaled and gutted
+- Sea salt, to season
+- 100 g spring onions
+- 25 g garlic cloves, sliced
+- 25 g fresh ginger, sliced
+- 125 ml Chinese cooking wine
+- For the sauce: 60 ml oil; 200 g shiitake mushrooms, sliced; 125 ml tamari; 125 ml Shaoxing wine; 30 g white sugar; 70 g fermented black beans, rinsed
+- To garnish: spring onions, sliced; coriander sprigs; julienne ginger; long red chilli, sliced; 20 ml sesame oil
+
+**Method**
+1. Wash the salmon and pat dry. Make 7 cuts across the fish on an angle and season with salt.
+2. Spread spring onions on a perforated steamer tray and lay the fish on top. Stuff the cavity with ginger and garlic; add the wine.
+3. Place the salmon in the oven at **200 °C or use the steam setting** and cook for **30 minutes**. Test and continue to cook if necessary until fully cooked.
+4. Heat the oil in a pan and cook the shiitake mushrooms until softened.
+5. Mix the tamari, Shaoxing wine and sugar; add to the pan with the black beans and cook until reduced and thickened.
+6. Remove the fish, place on a serving platter, pour over the sauce and add the garnish. **Pull temperature: not stated by source** — the source steams 30 minutes and tests for doneness. Final serving temperature: **not stated by source**.
+
+---
+
+## Summary
+
+Two fetched Australian recipes document steaming a whole salmon: Australian Gluten-Free Life Magazine (Sophie Hansen recipe, Group B) steams a 3 kg fish over 2 cm of water in a covered fish kettle for 50 minutes with herbs and lemon and serves it with dill sauce; Tassal FoodService (Group B) steams a 3–4 kg fish for 30 minutes on a perforated tray with ginger, garlic and Chinese cooking wine and serves it with a shiitake, tamari and fermented black bean sauce. Neither states an internal temperature. Both records are Group B; the leaf holds 2 records, below the 4–6-source gate, and Groups A, C and D are open.
+
+## Method boundary
+
+Steaming a whole salmon on a rack or perforated tray above a shallow layer of water, or in an oven steam setting, belongs here. Immersing the fish in liquid belongs in `whole_salmon-poach.md`; baking it in foil or an open tray belongs in `whole_salmon-oven_bake.md`; baking in a salt crust belongs in `whole_salmon-salt_bake.md`; hot-smoking belongs in `whole_salmon-smoker.md`; grilling belongs in `whole_salmon-grill.md`.
+
 ## Collection status and search log
 
-**In-progress** — 1 source recipe (Group B, Australian), below the 4–6-source gate. Registered as a discovered method on 2026-12-15. Searched in English and Swedish; no Group A/C/D whole-salmon steaming recipe with full quantities was found (Asian steamed-salmon recipes found were fillets, not whole fish). No analysis sections are written below the gate.
+- **Records:** 2 (1 earlier, fetched 2026-12-15; 1 fetched 2026-12-18); **numeric sources:** 0; **non-numeric comparators:** 2.
+- **Groups:** B only (both Australian). Groups A, C and D are open.
+- **Searched 2026-12-18** in English (`steamed whole salmon recipe`, `whole salmon steamed in fish kettle`, `whole steamed salmon recipe dill OR hollandaise OR kettle`), Chinese (`清蒸三文鱼 整条 做法 姜葱`, `蒸全三文鱼 做法`), Swedish (`ångad hel lax recept hel fisk`) and French (`saumon entier vapeur recette`). Accepted Tassal FoodService. Rejected/not used: Made With Lau steamed salmon (1 lb fillet, not whole fish); Epicurious whole steamed salmon (fetched page shows yield and one preparation sentence only, not a full ingredient list and numbered steps); Greedy Girl Gourmet, Serious Eats, Savor the Best, Food & Wine, Nut Free Wok, Bristol Bay Sockeye and Season & Serve steamed salmon (fillets or steaks, not whole fish); Rouxbe, A Foodcentric Life and Country Grocer (fillets); Chinese whole-fish steamed recipes (Woks of Life, Red House Spice, ATK, Bon Appétit, NYT, The Sound of Cooking, Smelly Lunchbox) use striped bass, sea bass, snapper, tilapia or generic whole fish, not salmon. No Group A, C or D whole-salmon steaming recipe with full quantities was found.
+- **Limits:** 2 records only, below the 4–6 gate; no internal temperature; only Group B; earlier records were accepted as written and were not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Two records, both Group B, no numeric internal temperature; below the 4–6-source gate and Groups A, C and D open.

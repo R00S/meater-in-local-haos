@@ -6,6 +6,7 @@ name: Whole Salmon × Oven Bake
 category: fish
 meat: salmon
 cut_type: Salmon
+culinary_groups: [B, C, D]
 -->
 # Whole Salmon × Oven Bake — Recipe Temperature Research
 
@@ -123,16 +124,63 @@ Ugnsbakning av hel lax bygger på konvektionsvärme runt fisken samtidigt som å
 
 ---
 
+### 5. Cosette's Kitchen — How to Cook Whole Salmon in the Oven (Middle Eastern flavors) (Lebanese-American)
+**Inspired by**: Cosette Posko, Cosette's Kitchen, "How to Cook Whole Salmon in the Oven (Middle Eastern Flavors)"; https://cosetteskitchen.com/how-to-cook-whole-salmon-in-the-oven (fetched 2026-12-18; published 2022-04-01, updated 2025-05-21).
+**Tradition**: Middle Eastern flavours (Lebanese category, Lebanese-American author) — **Culinary Group C** (Middle Eastern).
+**Serves**: 2 whole salmon (2.5–3 lb / about 1.1–1.4 kg each) · **Prep**: 15 min · **Cook**: 20–30 min · **Rest**: 5–10 min
+
+**Ingredients**
+- (2) 2.5/3 lb whole salmon, gutted and descaled
+- 4 lemons, divided
+- 2 tsp kosher salt
+- 2 tsp sumac spice
+- 1½ tsp Aleppo pepper
+- 1 tsp black pepper
+- ½ bunch fresh flat-leaf parsley (about 1 cup), stems removed
+- ½ bunch fresh dill (about ½ cup), stems removed, plus extra for stuffing
+- ¼ cup olive oil
+- 8 whole cloves garlic
+
+**Method**
+1. Preheat the oven to **425 °F (218 °C)** with the rack in the centre.
+2. Blend the juice of 2 lemons, salt, sumac, Aleppo pepper, black pepper, parsley, dill, olive oil and garlic to a paste or rub.
+3. Ensure the fish are gutted and descaled. Line a large sheet pan with heavy-duty foil.
+4. Make 4–6 diagonal incisions on each side of each fish, about ½ inch deep. Coat the cavity and exterior with the rub, filling the incisions. Slice the remaining 2 lemons and insert the slices into each cavity with extra dill.
+5. Bake on the middle rack for **20–30 minutes at 425 °F**. In the last few minutes, optionally broil the skin for 2–3 minutes for extra char.
+6. Probe the thickest point, just under where the head was removed. The source wants **125–140 °F**, aiming for **125 °F**; it calls 110–125 °F medium-rare, 125–140 °F medium to well done, and more than 140 °F overcooked. **Pull temperature: 125–140 °F (aim 125 °F)**. Rest **5–10 minutes**; final serving temperature follows the carryover from the rest, not separately stated.
+7. Serve with the pan juices and extra lemon.
+
+---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Petuna | Australian | time and residual heat | not stated | not stated |
+| 2. SuperValu | Irish (Indian-spiced) | time and skin colour | not stated | not stated |
+| 3. Nosaiba's Food | Lebanese | knife test | not stated | not stated |
+| 4. Hvide Sande Røgeri | Danish | time | not stated | not stated |
+| 5. Cosette's Kitchen | Lebanese-American | 125–140 °F; aim 125 °F; 110–125 °F medium-rare; avoid above 140 °F | 125–140 °F (aim 125 °F) | not separately stated |
+
+One of the five records states a numeric internal target: Cosette's Kitchen gives 125–140 °F, aims for 125 °F, calls 110–125 °F medium-rare and warns that above 140 °F the fish is overcooked. The other four give time, skin colour, a knife or skewer test, or residual heat and state no internal temperature. No consensus on a single figure can be drawn from one numeric source; the range is recorded as stated, without averaging.
+
 ## What makes this method special
 
-Oven baking a whole salmon uses the cavity and foil to hold steam around the thick shoulder while the tail finishes earlier, so the fish is cooked by gentle surrounding heat rather than direct radiation. The four sources show parcel baking at 180–200 °C, an Indian-spiced yogurt marinade, a Lebanese herb-and-fennel tray at maximum heat and a Danish sour-cream and dill tray. All four state no internal temperature; their cues are time, skin colour and the warm-knife test.
+Oven baking a whole salmon uses the cavity and foil to hold steam around the thick shoulder while the tail finishes earlier, so the fish is cooked by gentle surrounding heat rather than direct radiation. The five sources show parcel baking at 180–200 °C, an Indian-spiced yogurt marinade, a Lebanese herb-and-fennel tray at maximum heat, a Danish sour-cream and dill tray, and a Lebanese-American sumac and Aleppo pepper rub roasted at 425 °F. One source gives a numeric internal target (125–140 °F, aiming 125 °F); the other four rely on time, skin colour and the warm-knife test.
 
 ## Summary
 
-Oven baking is the most forgiving way to cook a whole salmon: foil or a covered tray keeps the flesh moist while the shoulder cooks through, and the fish can wait briefly before serving. It suits a whole fish for a crowd, though the tail can overcook before the thick part is done. Use a moderate oven and check the shoulder, not the thin tail.
+Oven baking is the most forgiving way to cook a whole salmon: foil or a covered tray keeps the flesh moist while the shoulder cooks through, and the fish can wait briefly before serving. Five fetched records cover it: Australian and Irish (Group B), Lebanese and Lebanese-American (Group C) and Danish (Group D). One record, Cosette's Kitchen, states a numeric pull range of 125–140 °F (aim 125 °F); the other four give no internal temperature. Group A is open; the leaf meets the 5-record count gate.
+
+## Method boundary
+
+Baking a whole salmon in an oven, open or in a foil parcel or covered tray, belongs here. Baking it encased in a salt crust belongs in `whole_salmon-salt_bake.md`; cooking it over live fire belongs in `whole_salmon-grill.md`; hot-smoking belongs in `whole_salmon-smoker.md`; poaching in liquid belongs in `whole_salmon-poach.md`; steaming over water belongs in `whole_salmon-steam.md`.
 
 ## Collection status and search log
 
-**Collection complete for the 4–6-source gate** — 4 source recipes (three Group B, one Group C, one Group D? actually two Group B, one C, one D), each with full ingredients and numbered steps. No source states an internal temperature, so no `## Temperature consensus` is opened. The earlier records without complete quantities were replaced by these fetched recipes. Searched in English, Danish and Swedish; no Group A primary whole-salmon oven recipe was found.
+- **Records:** 5 (4 fetched 2026-12-15; 1 fetched 2026-12-18); **numeric sources:** 1 (Cosette's Kitchen); **non-numeric comparators:** 4.
+- **Groups:** two Group B (Petuna Australian, SuperValu Irish publication), two Group C (Nosaiba's Food Lebanese, Cosette's Kitchen Middle Eastern/Lebanese category) and one Group D (Hvide Sande Røgeri Danish). Group A is open.
+- **Searched 2026-12-18** in English (`whole salmon baked recipe`, `baked whole salmon recipe temperature`), Swedish and Danish (earlier pass), Chinese (`烤三文鱼 整条 烤箱 做法`, `整条三文鱼 烤箱 做法 腌料`), Japanese (`鮭 一尾 オーブン レシピ`) and Turkish (`fırında bütün somon tarifi`, `bütün somon fırında tarif malzemeleri`). Accepted Cosette's Kitchen. Rejected/not used: BBC cooking a whole salmon (British Group B duplicate, no numeric target); Eating Richly and Savor the Best (US Group B duplicates, already enough records); Turkish fırında somon recipes (all use fillet or slices, not whole fish); Chinese and Japanese hits (fillet, steak or foil-parcel recipes, not whole salmon); other US/Australian whole-salmon pages repeat Group B.
+- **Limits:** Group A open; only one numeric record; four of five records state no internal temperature; earlier records were accepted as written and were not re-fetched.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-15. Four complete source recipes, method description and summary written; no consensus because no source gives a numeric endpoint.
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Five records (two Group B, two Group C, one Group D), one numeric; Group A open.
