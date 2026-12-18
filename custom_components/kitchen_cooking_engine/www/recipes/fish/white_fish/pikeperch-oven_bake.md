@@ -6,6 +6,7 @@ name: Pikeperch × Oven Bake
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, C, D]
 -->
 # Pikeperch × Oven Bake — Recipe Temperature Research
 
@@ -21,6 +22,8 @@ Ugnsstekning passar gös väl eftersom den torra, inneslutna värmen kan tillaga
 
 ### 1. Ugnsbakad hel gös med citron och örter — ICA.se
 **Inspired by**: https://www.ica.se/recept/ugnsbakad-gos-med-citron-och-ort/
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 30–35 min · **Rest**: 5 min
 
 **Ingredients**
@@ -49,6 +52,8 @@ Ugnsstekning passar gös väl eftersom den torra, inneslutna värmen kan tillaga
 
 ### 2. Zander im Ofen mit Sauerrahm und Zwiebeln — Chefkoch.de
 **Inspired by**: https://www.chefkoch.de/rezepte/1064181210218734/Zander-im-Ofen-mit-Sauerrahm.html
+**Tradition**: German home cooking — **Culinary Group B** (German).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 25–30 min · **Rest**: 3 min
 
 **Ingredients**
@@ -75,6 +80,9 @@ Ugnsstekning passar gös väl eftersom den torra, inneslutna värmen kan tillaga
 
 ### 3. Sandre au four à la façon alsacienne — Marmiton.org
 **Inspired by**: https://www.marmiton.org/recettes/recette_sandre-au-four-alsacien_28491.aspx
+**Tradition**: French home cooking — **Culinary Group B** (French).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
+Boundary note: the fish cooks in Riesling and stock in the oven, on the poach/oven-bake boundary; it is counted in oven_bake as an oven dish.
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 25 min · **Rest**: 3 min
 
 **Ingredients**
@@ -102,6 +110,8 @@ Ugnsstekning passar gös väl eftersom den torra, inneslutna värmen kan tillaga
 
 ### 4. Pečený candát se zeleninou — Recepty.cz
 **Inspired by**: https://www.recepty.cz/recept/peceny-candat-se-zeleninou-92135
+**Tradition**: Czech home cooking — **Culinary Group B** (Czech).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 30–35 min · **Rest**: 5 min
 
 **Ingredients**
@@ -132,6 +142,7 @@ Ugnsstekning passar gös väl eftersom den torra, inneslutna värmen kan tillaga
 
 ### 5. Tahin Soslu Sudak — Lezzet (Turkey)
 **Inspired by**: https://lezzet.com.tr/yemek-tarifleri/et-yemekleri/balik-yemekleri/tahin-soslu-sudak (fetched 2026-12-12; page updated 2025-12-08). Lezzet, a Turkish food magazine and recipe site. Turkish oven tradition — **Culinary Group C** source, the first in this leaf.
+**Tradition**: Turkish home cooking — **Culinary Group C** (Turkish). Fetched 2026-12-12. Boundary note: the foil-covered dish steams the fish in its own moisture, on the oven-bake/steam boundary; counted in oven_bake as a foil-baked dish.
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 15 min · **Rest**: not stated
 
 **Ingredients**
@@ -172,4 +183,33 @@ Oven baking allows pikeperch to be cooked whole — the most impressive presenta
 
 Oven baking is the versatile, low-intervention pikeperch method used from Sweden to the Czech Republic. Swedish, German, French and Czech sources all converge on 61–62 °C pull with well_done as the natural finish for this lean freshwater fish. The method shines most in whole-fish presentations where the probe removes all uncertainty about the dense shoulder section reaching safe temperature.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31, fifth source added 2026-12-12. 5 source recipes (SE/DE/FR/CZ/TR); cut profile is method-specific (not a copy of the parent); temperature consensus 61–62 °C from the four measuring records; probe insert step present in each of the four original recipes, and the Turkish record states no probe step because it publishes no internal target; all mandatory sections present. **Culinary Group C is now represented** by the Turkish source; Group A is still absent, and this leaf no longer claims that pikeperch is absent from Turkish cooking.
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 5 |
+| Culinary groups | B, C, D; Groups A and C absent |
+| Numeric sources | 4 |
+| Non-numeric comparators | 1 |
+| Gate state | Count gate met; Groups A and C absent |
+| Source notes | Earlier records accepted as written; fetch dates not recorded unless stated |
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Chinese | `梭鲈 食谱 煎 烤`, `梭鲈鱼 红烧 OR 清蒸 OR 香煎`, `zander recipe Chinese cooking` | no qualifying Group A pikeperch recipe with quantities and numbered steps found |
+| Japanese | `パイクパーチ レシピ`, `パイクパーチ ソテー OR ムニエル レシピ` | no qualifying Group A pikeperch recipe found; results were other fish or generic pages |
+| Korean | `파이크퍼치 조리법`, `zander Korean recipe` | no qualifying Group A pikeperch recipe found |
+| English | `pikeperch recipe`, `zander recipe` | Hank's True BBQ pan-fried pikeperch (48–52 °C), MSC oven-baked pikeperch (50–55 °C) and Grillfürst sous-vide zander (52 °C) and others were logged as leads only, not counted |
+
+Negative searches: no qualifying Group A or Group C pikeperch recipe found for this method.
+
+## Limits
+
+- Groups A and C are absent: no qualifying pikeperch recipe from those traditions was found in the 2026-12-18 searches.
+- Only 4 of 5 records give an internal temperature; the Turkish record gives no internal figure.
+- Earlier records were accepted as written and not re-fetched.
+- Boundary and hybrid notes are recorded in the individual records where they apply.
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, groups B, C, D.** Count gate met; Groups A and C absent; numeric sources 4 of 5; earlier records accepted as written. Verified 2026-12-18.

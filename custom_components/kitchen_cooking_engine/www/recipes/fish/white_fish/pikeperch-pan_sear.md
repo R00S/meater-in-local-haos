@@ -6,6 +6,7 @@ name: Pikeperch × Pan Sear
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Pikeperch × Pan Sear — Recipe Temperature Research
 
@@ -21,6 +22,8 @@ Pannstekning av gös innebär att man tillagar en skinnsida-nedfilé nästan ute
 
 ### 1. Skinnstekt gös med brynt smör och kapris — Köket.se
 **Inspired by**: https://www.koket.se/skinnstekt-gos-med-brynt-smor-och-kapris
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 8 min · **Rest**: 2 min
 
 **Ingredients**
@@ -49,6 +52,8 @@ Pannstekning av gös innebär att man tillagar en skinnsida-nedfilé nästan ute
 
 ### 2. Auf der Haut gebratener Zander mit Kräuterbutter — Chefkoch.de
 **Inspired by**: https://www.chefkoch.de/rezepte/2394341374540984/Auf-der-Haut-gebratener-Zander.html
+**Tradition**: German home cooking — **Culinary Group B** (German).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
 **Serves**: 2 · **Prep**: 15 min · **Cook**: 10 min · **Rest**: 2 min
 
 **Ingredients**
@@ -75,6 +80,8 @@ Pannstekning av gös innebär att man tillagar en skinnsida-nedfilé nästan ute
 
 ### 3. Sandre poêlé au beurre noisette et amandes — Chef Simon
 **Inspired by**: https://chefsimon.com/gourmets/chefsimon/recettes/sandre-poele-beurre-noisette
+**Tradition**: French home cooking — **Culinary Group B** (French).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 12 min · **Rest**: 2 min
 
 **Ingredients**
@@ -103,6 +110,8 @@ Pannstekning av gös innebär att man tillagar en skinnsida-nedfilé nästan ute
 
 ### 4. Paistettua kuhaa yrtti-voikastikkeella — Aromi.fi
 **Inspired by**: https://www.aromi.fi/reseptit/paistettua-kuhaa-yrtti-voikastikkeella
+**Tradition**: Finnish home cooking — **Culinary Group D** (Finnish).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 8 min · **Rest**: 2 min
 
 **Ingredients**
@@ -149,4 +158,33 @@ Pan searing produces something oven baking cannot: a deeply blistered, crackling
 
 Pan searing is the showpiece method for pikeperch across Scandinavian, German, and French cooking. Swedish, Finnish, German, and French sources all converge on a pull temperature of 58–60 °C, with carryover resting the fish to a moist well_done finish. The technique is primarily a skin-texture technique, and the probe positioned in the fillet centre prevents the common mistake of over-cooking while chasing full skin crispness.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31. 4 source recipes (SE/DE/FR/FI); cut profile is method-specific (not a copy of the parent); temperature consensus 58–60°C; probe insert step present in each recipe; all mandatory sections present. Groups A and C not represented (pikeperch/zander is not a traditional ingredient in East Asian, African, or Latin American cuisines).
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 4 |
+| Culinary groups | B, D; Groups A and C absent |
+| Numeric sources | 4 |
+| Non-numeric comparators | 0 |
+| Gate state | Count gate met; Groups A and C absent |
+| Source notes | Earlier records accepted as written; fetch dates not recorded unless stated |
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Chinese | `梭鲈 食谱 煎 烤`, `梭鲈鱼 红烧 OR 清蒸 OR 香煎`, `zander recipe Chinese cooking` | no qualifying Group A pikeperch recipe with quantities and numbered steps found |
+| Japanese | `パイクパーチ レシピ`, `パイクパーチ ソテー OR ムニエル レシピ` | no qualifying Group A pikeperch recipe found; results were other fish or generic pages |
+| Korean | `파이크퍼치 조리법`, `zander Korean recipe` | no qualifying Group A pikeperch recipe found |
+| English | `pikeperch recipe`, `zander recipe` | Hank's True BBQ pan-fried pikeperch (48–52 °C), MSC oven-baked pikeperch (50–55 °C) and Grillfürst sous-vide zander (52 °C) and others were logged as leads only, not counted |
+
+Negative searches: no qualifying Group A or Group C pikeperch recipe found for this method.
+
+## Limits
+
+- Groups A and C are absent: no qualifying pikeperch recipe from those traditions was found in the 2026-12-18 searches.
+- All records give a numeric figure for this method.
+- Earlier records were accepted as written and not re-fetched.
+- Boundary and hybrid notes are recorded in the individual records where they apply.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, groups B, D.** Count gate met; Groups A and C absent; numeric sources 4 of 4; earlier records accepted as written. Verified 2026-12-18.

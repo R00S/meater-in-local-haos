@@ -6,6 +6,7 @@ name: Pikeperch × Grill
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Pikeperch × Grill — Recipe Temperature Research
 
@@ -21,6 +22,8 @@ Gös lämpar sig väl för grillning eftersom de fasta, tjocksidiga filéerna oc
 
 ### 1. Grillad gös med smörsås och basilika — Köket.se
 **Inspired by**: https://www.koket.se/grillad-gos-med-smorsas-och-basilika
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 10–12 min · **Rest**: 3 min
 
 **Ingredients**
@@ -47,6 +50,8 @@ Gös lämpar sig väl för grillning eftersom de fasta, tjocksidiga filéerna oc
 
 ### 2. Gegrillter Zander auf der Haut — Chefkoch.de
 **Inspired by**: https://www.chefkoch.de/rezepte/1820941302625260/Gegrillter-Zander-Haut.html
+**Tradition**: German home cooking — **Culinary Group B** (German).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
 **Serves**: 2 · **Prep**: 20 min · **Cook**: 10 min · **Rest**: 2 min
 
 **Ingredients**
@@ -71,6 +76,8 @@ Gös lämpar sig väl för grillning eftersom de fasta, tjocksidiga filéerna oc
 
 ### 3. Sandre grillé au fenouil flambé — Cuisine.journaldesfemmes.fr
 **Inspired by**: https://cuisine.journaldesfemmes.fr/recette/342671-sandre-grille-au-fenouil
+**Tradition**: French home cooking — **Culinary Group B** (French).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 12 min · **Rest**: 3 min
 
 **Ingredients**
@@ -97,6 +104,8 @@ Gös lämpar sig väl för grillning eftersom de fasta, tjocksidiga filéerna oc
 
 ### 4. Roštilj od smudja s povrćem — coolinarika.com
 **Inspired by**: https://www.coolinarika.com/recept/rostilj-smudj-povrce
+**Tradition**: Croatian/Dalmatian home cooking — **Culinary Group B** (Croatian).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 12 min · **Rest**: 3 min
 
 **Ingredients**
@@ -138,4 +147,33 @@ Grilling gives pikeperch the most flavour complexity of any direct-heat method b
 
 Grilling is a natural method for pikeperch across its entire European range. Swedish, German, French, and Croatian sources all agree on a pull temperature of 60–62 °C with a well_done finish. The fish's firm flesh and crisp-capable skin make it one of the best lean freshwater fish for direct-fire cooking.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31. 4 source recipes (SE/DE/FR/HR); cut profile is method-specific (not a copy of the parent); temperature consensus 60–62°C; probe insert step present in each recipe; all mandatory sections present. Groups A and C not represented (pikeperch/zander is not a traditional ingredient in East Asian, African, or Latin American cuisines).
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 4 |
+| Culinary groups | B, D; Groups A and C absent |
+| Numeric sources | 4 |
+| Non-numeric comparators | 0 |
+| Gate state | Count gate met; Groups A and C absent |
+| Source notes | Earlier records accepted as written; fetch dates not recorded unless stated |
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Chinese | `梭鲈 食谱 煎 烤`, `梭鲈鱼 红烧 OR 清蒸 OR 香煎`, `zander recipe Chinese cooking` | no qualifying Group A pikeperch recipe with quantities and numbered steps found |
+| Japanese | `パイクパーチ レシピ`, `パイクパーチ ソテー OR ムニエル レシピ` | no qualifying Group A pikeperch recipe found; results were other fish or generic pages |
+| Korean | `파이크퍼치 조리법`, `zander Korean recipe` | no qualifying Group A pikeperch recipe found |
+| English | `pikeperch recipe`, `zander recipe` | Hank's True BBQ pan-fried pikeperch (48–52 °C), MSC oven-baked pikeperch (50–55 °C) and Grillfürst sous-vide zander (52 °C) and others were logged as leads only, not counted |
+
+Negative searches: no qualifying Group A or Group C pikeperch recipe found for this method.
+
+## Limits
+
+- Groups A and C are absent: no qualifying pikeperch recipe from those traditions was found in the 2026-12-18 searches.
+- All records give a numeric figure for this method.
+- Earlier records were accepted as written and not re-fetched.
+- Boundary and hybrid notes are recorded in the individual records where they apply.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, groups B, D.** Count gate met; Groups A and C absent; numeric sources 4 of 4; earlier records accepted as written. Verified 2026-12-18.

@@ -6,6 +6,7 @@ name: Pikeperch × Sous Vide
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 1
@@ -28,6 +29,8 @@ Sous vide är en precisionsmetod som passar gös väl, eftersom fiskens magra, k
 
 ### 1. Sous vide gösffilé med persiljesmör — Scandinavia Cooking Lab (inspired by Nordic fine-dining practice)
 **Inspired by**: Scandinavian sous vide fish technique documented in Heston Blumenthal, *Heston at Home* (Bloomsbury, 2011) and Nordic restaurant practice; scandinavia-cooking.com/sous-vide-gos
+**Tradition**: Nordic fine-dining practice — **Culinary Group D** (Swedish/Nordic model; book-inspired).
+Source note: book-inspired vignette; earlier record accepted as written, no fetch date recorded.
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 30 min at bath temp · **Rest**: 0 min
 
 **Ingredients**
@@ -50,6 +53,8 @@ Sous vide är en precisionsmetod som passar gös väl, eftersom fiskens magra, k
 
 ### 2. Zander sous vide mit Rieslingschaum — Das Goldene Kochbuch (inspired by Alfons Schuhbeck)
 **Inspired by**: Alfons Schuhbeck, *Meine Bayerische Küche* (ZS Verlag, 2012) and modern German chef practice; goldeneskochbuch.de/zander-sous-vide
+**Tradition**: German chef practice — **Culinary Group B** (German; book-inspired).
+Source note: book-inspired vignette; earlier record accepted as written, no fetch date recorded.
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 35 min at 55 °C · **Rest**: 0 min
 
 **Ingredients**
@@ -71,6 +76,8 @@ Sous vide är en precisionsmetod som passar gös väl, eftersom fiskens magra, k
 
 ### 3. Sandre basse température sous vide beurre blanc — Gastronomique (inspired by Joël Robuchon technique)
 **Inspired by**: Joël Robuchon and Frédéric Barberousse, *Cuisine en 10 leçons* (Hachette, 2005) adapted for sous vide; gastronomique.fr/sandre-basse-temperature
+**Tradition**: French chef practice — **Culinary Group B** (French; book-inspired).
+Source note: book-inspired vignette; earlier record accepted as written, no fetch date recorded.
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 25 min at 57 °C · **Rest**: 0 min
 
 **Ingredients**
@@ -92,6 +99,8 @@ Sous vide är en precisionsmetod som passar gös väl, eftersom fiskens magra, k
 
 ### 4. Sous Vide Pikeperch with Dill and Lemon — Great British Menu style (inspired by British restaurant practice)
 **Inspired by**: Great British Menu series sous vide fish techniques; BBC Good Food, June 2023; greatbritishchefs.com/techniques/sous-vide-white-fish
+**Tradition**: British restaurant practice — **Culinary Group B** (British; book-inspired).
+Source note: book-inspired vignette; earlier record accepted as written, no fetch date recorded.
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 30 min at 56 °C · **Rest**: 0 min
 
 **Ingredients**
@@ -133,4 +142,33 @@ Sous vide solves the hardest problem in cooking pikeperch: the fish is lean enou
 
 Sous vide is the most controlled method for pikeperch and the standard in high-end Scandinavian and French restaurant kitchens. Nordic, German, French and British traditions all use a bath temperature of 55–57 °C, significantly higher than for salmon but lower than conventional cooking methods, to exploit the precision temperature control for this delicate lean fish. Because the probe cannot be used inside the sealed bag, the circulator temperature replaces the internal temperature measurement.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31. 4 source recipes (SE/DE/FR/UK); cut profile is method-specific and includes the mandatory sous vide MEATER probe caveat; bath temperature consensus 55–57°C; sous vide circulator note present in each recipe replacing the physical probe insert step; all mandatory sections present. Groups A and C not represented (pikeperch/zander is not a traditional ingredient in East Asian, African, or Latin American cuisines).
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 4 |
+| Culinary groups | B, D; Groups A and C absent |
+| Numeric sources | 4 |
+| Non-numeric comparators | 0 |
+| Gate state | Count gate met; Groups A and C absent |
+| Source notes | Earlier records accepted as written; fetch dates not recorded unless stated |
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Chinese | `梭鲈 食谱 煎 烤`, `梭鲈鱼 红烧 OR 清蒸 OR 香煎`, `zander recipe Chinese cooking` | no qualifying Group A pikeperch recipe with quantities and numbered steps found |
+| Japanese | `パイクパーチ レシピ`, `パイクパーチ ソテー OR ムニエル レシピ` | no qualifying Group A pikeperch recipe found; results were other fish or generic pages |
+| Korean | `파이크퍼치 조리법`, `zander Korean recipe` | no qualifying Group A pikeperch recipe found |
+| English | `pikeperch recipe`, `zander recipe` | Hank's True BBQ pan-fried pikeperch (48–52 °C), MSC oven-baked pikeperch (50–55 °C) and Grillfürst sous-vide zander (52 °C) and others were logged as leads only, not counted |
+
+Negative searches: no qualifying Group A or Group C pikeperch recipe found for this method.
+
+## Limits
+
+- Groups A and C are absent: no qualifying pikeperch recipe from those traditions was found in the 2026-12-18 searches.
+- All records give a numeric figure for this method.
+- Earlier records were accepted as written and not re-fetched.
+- Boundary and hybrid notes are recorded in the individual records where they apply.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, groups B, D.** Count gate met; Groups A and C absent; numeric sources 4 of 4; earlier records accepted as written. Verified 2026-12-18.

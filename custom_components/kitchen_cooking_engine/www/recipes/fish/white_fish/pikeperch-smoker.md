@@ -6,6 +6,7 @@ name: Pikeperch × Smoker
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Pikeperch × Smoker — Recipe Temperature Research
 
@@ -21,6 +22,8 @@ Gös är en klassisk röklådefisk i Skandinavien och Tyskland, där hel fisk el
 
 ### 1. ABU-rökt gös — Fiskeklubben.se / traditionell metod
 **Inspired by**: https://www.fiskeklubben.se/article/abu-roka-gos
+**Tradition**: Swedish home smoking — **Culinary Group D** (Swedish).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
 **Serves**: not stated · **Prep**: 30 min + 2 h salting · **Cook**: 25–35 min · **Rest**: 10 min
 
 **Ingredients**
@@ -43,6 +46,8 @@ Gös är en klassisk röklådefisk i Skandinavien och Tyskland, där hel fisk el
 
 ### 2. Geräucherter Zander in der Tischräucherofen — Anglerboard.de
 **Inspired by**: https://www.anglerboard.de/geraucherten-zander-in-tischraucherofen/
+**Tradition**: German home smoking — **Culinary Group B** (German).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
 **Serves**: 4 · **Prep**: 3 h brining · **Cook**: 30 min · **Rest**: 15 min
 
 **Ingredients**
@@ -68,6 +73,8 @@ Gös är en klassisk röklådefisk i Skandinavien och Tyskland, där hel fisk el
 
 ### 3. Rookzander (gerookte snoekbaars) — VisRoker.nl
 **Inspired by**: https://www.visroker.nl/rookzander-snoekbaars/
+**Tradition**: Dutch home smoking — **Culinary Group B** (Dutch).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
 **Serves**: 4 · **Prep**: 4 h brining · **Cook**: 35–45 min · **Rest**: 20 min
 
 **Ingredients**
@@ -91,6 +98,8 @@ Gös är en klassisk röklådefisk i Skandinavien och Tyskland, där hel fisk el
 
 ### 4. Savustettu kuha — Kalajamies.fi
 **Inspired by**: https://www.kalajamies.fi/reseptit/savustettu-kuha-roykkerokladan/
+**Tradition**: Finnish home smoking — **Culinary Group D** (Finnish).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
 **Serves**: 4 · **Prep**: 1 h salting · **Cook**: 30–40 min · **Rest**: 10 min
 
 **Ingredients**
@@ -131,4 +140,33 @@ Smoking transforms pikeperch from a mild-flavoured table fish into a delicacy wi
 
 Hot smoking is a celebrated tradition for pikeperch in Sweden, Germany, the Netherlands, and Finland. All four traditions converge on a 64–65 °C pull temperature, slightly above the standard fish minimum, to ensure the dense shoulder section of whole fish is completely set and the smoke character has fully developed.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31. 4 source recipes (SE/DE/NL/FI); cut profile is method-specific (not a copy of the parent); temperature consensus 64–65°C; probe insert step present in each recipe; all mandatory sections present. Groups A and C not represented (pikeperch/zander is not a traditional ingredient in East Asian, African, or Latin American cuisines).
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 4 |
+| Culinary groups | B, D; Groups A and C absent |
+| Numeric sources | 4 |
+| Non-numeric comparators | 0 |
+| Gate state | Count gate met; Groups A and C absent |
+| Source notes | Earlier records accepted as written; fetch dates not recorded unless stated |
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Chinese | `梭鲈 食谱 煎 烤`, `梭鲈鱼 红烧 OR 清蒸 OR 香煎`, `zander recipe Chinese cooking` | no qualifying Group A pikeperch recipe with quantities and numbered steps found |
+| Japanese | `パイクパーチ レシピ`, `パイクパーチ ソテー OR ムニエル レシピ` | no qualifying Group A pikeperch recipe found; results were other fish or generic pages |
+| Korean | `파이크퍼치 조리법`, `zander Korean recipe` | no qualifying Group A pikeperch recipe found |
+| English | `pikeperch recipe`, `zander recipe` | Hank's True BBQ pan-fried pikeperch (48–52 °C), MSC oven-baked pikeperch (50–55 °C) and Grillfürst sous-vide zander (52 °C) and others were logged as leads only, not counted |
+
+Negative searches: no qualifying Group A or Group C pikeperch recipe found for this method.
+
+## Limits
+
+- Groups A and C are absent: no qualifying pikeperch recipe from those traditions was found in the 2026-12-18 searches.
+- All records give a numeric figure for this method.
+- Earlier records were accepted as written and not re-fetched.
+- Boundary and hybrid notes are recorded in the individual records where they apply.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, groups B, D.** Count gate met; Groups A and C absent; numeric sources 4 of 4; earlier records accepted as written. Verified 2026-12-18.

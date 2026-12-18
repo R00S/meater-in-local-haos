@@ -6,6 +6,7 @@ name: Pikeperch × Pan Fry
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Pikeperch × Pan Fry — Recipe Temperature Research
 
@@ -21,6 +22,8 @@ Gös är en mager sötvattensfisk med tjocka, vita filéer som håller ihop bät
 
 ### 1. Stekt gös med tillbehör — Köket.se
 **Inspired by**: https://www.koket.se/stekt-gos-med-tillbehor
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
 **Serves**: not stated · **Prep**: not stated · **Cook**: not stated · **Rest**: 2 min
 
 **Ingredients**
@@ -57,6 +60,8 @@ Gös är en mager sötvattensfisk med tjocka, vita filéer som håller ihop bät
 
 ### 2. Gebratener Zander — Chefkoch.de
 **Inspired by**: https://www.chefkoch.de/rezepte/1907311310977628/Gebratener-Zander.html
+**Tradition**: German home cooking — **Culinary Group B** (German).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 5 min · **Rest**: 1 min
 
 **Ingredients**
@@ -83,6 +88,8 @@ Gös är en mager sötvattensfisk med tjocka, vita filéer som håller ihop bät
 
 ### 3. Stegt sandart — Kogebog.dk
 **Inspired by**: https://www.kogebog.dk/518/stegt-sandart
+**Tradition**: Danish home cooking — **Culinary Group D** (Danish).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
 **Serves**: 2 · **Prep**: not stated · **Cook**: 20 min total · **Rest**: 1 min
 
 **Ingredients**
@@ -107,6 +114,9 @@ Gös är en mager sötvattensfisk med tjocka, vita filéer som håller ihop bät
 
 ### 4. Pavés de sandre au vin du Jura et jeunes poireaux braisés — Chef Simon / Tumay
 **Inspired by**: https://chefsimon.com/gourmets/tumay/recettes/paves-de-sandre-au-vin-du-jura-et-jeunes-poireaux-braises
+**Tradition**: French home cooking — **Culinary Group B** (French).
+**Fetch date**: not recorded in the earlier pass; accepted as written.
+Boundary note: the fish is pan-fried; the braised leeks are a side dish, not a braise of the fish.
 **Serves**: 2 · **Prep**: 30 min · **Cook**: 35 min · **Rest**: 5 min
 
 **Ingredients**
@@ -161,4 +171,33 @@ Pan frying gives pikeperch a thin browned crust without needing the longer dryin
 
 Pan frying is an excellent match for pikeperch because it browns the exterior quickly while keeping the interior cohesive and juicy. Across Swedish, German, Danish and French sources, the fish is consistently finished just below or at the low-60s °C range, which supports the current well_done recommendation for this very lean freshwater species.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31T08:10:00Z. 4 source recipes (SE/DE/DK/FR); cut profile is method-specific (not a copy of the parent); temperature consensus 59–61°C; probe insert step present in each recipe; all mandatory sections present. Groups A and C not represented (pikeperch/zander is not a traditional ingredient in East Asian, African, or Latin American cuisines).
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 4 |
+| Culinary groups | B, D; Groups A and C absent |
+| Numeric sources | 4 |
+| Non-numeric comparators | 0 |
+| Gate state | Count gate met; Groups A and C absent |
+| Source notes | Earlier records accepted as written; fetch dates not recorded unless stated |
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Chinese | `梭鲈 食谱 煎 烤`, `梭鲈鱼 红烧 OR 清蒸 OR 香煎`, `zander recipe Chinese cooking` | no qualifying Group A pikeperch recipe with quantities and numbered steps found |
+| Japanese | `パイクパーチ レシピ`, `パイクパーチ ソテー OR ムニエル レシピ` | no qualifying Group A pikeperch recipe found; results were other fish or generic pages |
+| Korean | `파이크퍼치 조리법`, `zander Korean recipe` | no qualifying Group A pikeperch recipe found |
+| English | `pikeperch recipe`, `zander recipe` | Hank's True BBQ pan-fried pikeperch (48–52 °C), MSC oven-baked pikeperch (50–55 °C) and Grillfürst sous-vide zander (52 °C) and others were logged as leads only, not counted |
+
+Negative searches: no qualifying Group A or Group C pikeperch recipe found for this method.
+
+## Limits
+
+- Groups A and C are absent: no qualifying pikeperch recipe from those traditions was found in the 2026-12-18 searches.
+- All records give a numeric figure for this method.
+- Earlier records were accepted as written and not re-fetched.
+- Boundary and hybrid notes are recorded in the individual records where they apply.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, groups B, D.** Count gate met; Groups A and C absent; numeric sources 4 of 4; earlier records accepted as written. Verified 2026-12-18.
