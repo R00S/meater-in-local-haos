@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 2
 rest_time_max: 5
 carryover_temp_c: 1
+culinary_groups: [B, C, D]
 -->
 # Gilt-Head Bream × Oven Bake — Recipe Temperature Research
 
@@ -153,26 +154,80 @@ den italienska lyfter den på potatis.
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+### 5. Greek oven baked sea bream (Tsipoura sto fourno) (Greek, Billie Bitzas / Mia Kouppa)
+**Inspired by**: Billie Bitzas, «Greek oven baked sea bream (Tsipoura sto fourno)», Mia Kouppa, published 2026-09-06; https://miakouppa.com/greek-baked-sea-bream/ (fetched 2026-12-18, HTTP 200). *A whole 500 g bream baked in a parchment-and-foil packet at 190 °C, opened for the last few minutes; the only oven record with a stated 63 °C target.*
+**Tradition**: Greek home cooking — **Culinary Group B** (Greek).
+**Serves**: 2 · **Prep**: 15 min · **Cook**: 35 min · **Rest**: not stated by source
 
-The collection floor is met: four sources in four traditions — Greek, Spanish and Italian (Group B)
-and Turkish (Group C) — on a cut whose home is the Mediterranean. The analysis gate is not: under
-`RECIPE_ANALYSIS_TOR.md` a numeric source must state a pull figure and a served figure, and **none of
-the four does**. The table holds what each source does state.
+**Ingredients**
+- 1 sea bream, about 500 g, cleaned and scaled
+- ½ tsp dried Greek oregano
+- ½ tsp salt
+- ¼ tsp black pepper
+- 1 tsp fresh thyme leaves
+- 3–4 sprigs fresh thyme
+- 1 garlic clove, thinly sliced
+- 1 lemon, sliced, plus 1 tbsp lemon juice (and 1½ tsp for the sauce)
+- 1½ tbsp olive oil
+- For the sauce: reserved cooking juices, 1 tbsp olive oil, 1½ tsp lemon juice, ¼ tsp dried oregano
 
-| Source | Tradition | Oven | Time | Fish size | Stated doneness test |
-|---|---|---|---|---|---|
-| Argiro Barbarigou | Greek (B) | 200 °C fan | 20 min | 500–600 g each | none stated; "do not overcook" |
-| Selin Hıdır / Lezzet | Turkish (B) | 200 °C | 25–30 min | about 400 g | flesh separates easily from the bone |
-| Lauren Aloise / Spanish Sabores | Spanish (B) | 140 °C | 40–45 min | about 600 g each | "fully cooked"; larger fish longer |
-| Sonia Peronaci / GialloZafferano | Italian (B) | 180 °C static | 40 min | about 900 g | time depends on size |
+**Method**
+1. Pat the fish dry and make 2–3 shallow diagonal slits on each side.
+2. Season inside and out, including the slits, with oregano, salt, pepper and thyme leaves; put the garlic, 2 lemon slices and thyme sprigs in the cavity.
+3. Lay foil on the worktop with parchment over it, arrange 3–4 lemon slices on the parchment and set the fish on top; drizzle with olive oil and lemon juice.
+4. Fold and seal the parchment and foil around the fish and place on a baking sheet.
+5. Bake in the centre of a **190 °C (375 °F)** oven for **25–30 minutes**.
+6. Open the packet to expose the top of the fish and return to the oven for **5–7 minutes** until cooked through and lightly coloured; broil briefly for more colour if wanted.
+7. Reserve the juices, mix with olive oil, lemon juice and oregano, and spoon over the fish. The source's doneness check: opaque flesh that separates from the backbone, or **145 °F (63 °C)** in the thickest part with a thermometer.
 
-**No `## Temperature consensus` is opened.** The spread in oven setting (140–200 °C) and in time
-(20–45 minutes) is not a disagreement about doneness at all — it is the same fish cooked at four
-heat-transfer rates, each with a time that fits its own oven and its own fish weight. The Greek
-200 °C fan for 20 minutes and the Spanish 140 °C for 45 minutes both produce a whole baked bream;
-what separates them is skin colour and how much of the belly flavour the slower oven keeps. What
-none of them supplies is a number, and this leaf will not invent one to fill the gap.
+---
+
+### 6. Guldsparid i ugn med citron och oregano (Swedish, Metro Mode)
+**Inspired by**: Metro Mode, «Guldsparid i ugn – så bakar du hel tsipoura med citron och oregano», published 2026-12-11; https://metromode.se/mat-och-dryck/grekisk-guldsparid-i-ugn-saftig-tsipoura-med-citron-och-oregano/ (fetched 2026-12-18, HTTP 200). *Swedish home cooking of whole guldsparid in a tight parchment packet at 220 °C, opened at the end for colour; no internal temperature stated.*
+**Tradition**: Swedish home cooking (Greek-inspired) — **Culinary Group D** (Swedish).
+**Serves**: 2 · **Prep**: about 15 min · **Cook**: about 28 min · **Rest**: not stated by source
+
+**Ingredients**
+- 2 guldsparider, 400–500 g each, scaled and cleaned
+- 1 lemon, thinly sliced
+- 2 garlic cloves, thinly sliced
+- 2 tsp dried oregano
+- 3 tbsp olive oil
+- Flaky salt and black pepper
+- Ladolemono: 4 tbsp olive oil, juice of 1 lemon (about 3 tbsp), juices from the packets
+- 1 lemon in wedges to serve
+
+**Method**
+1. Heat the oven to **220 °C**.
+2. Rinse the fish inside and out, dry well, and cut 2–3 diagonal slits through the skin to the bone on both sides.
+3. Put each fish on its own sheet of parchment on a baking tray; season cavity, slits and skin with salt and pepper.
+4. Fill the cavities with garlic, half the lemon slices and 1 tsp oregano; lay the remaining lemon slices on top and drizzle with 3 tbsp olive oil.
+5. Fold the parchment tight and bake in the middle of the oven for **about 20 minutes**.
+6. Open the packets carefully, fold back the paper and bake **5–8 minutes** more until the skin has coloured. Done when the flesh at the backbone is white and releases easily from the bone.
+7. Whisk the packet juices with 4 tbsp olive oil, lemon juice and the rest of the oregano; spoon over the fish and serve with lemon wedges.
+
+---
+
+## Temperature consensus
+
+The collection floor is met: six sources in four traditions — Greek, Spanish and Italian (Group B),
+Turkish (Group C) and Swedish (Group D). **One source states a numeric target**: Mia Kouppa gives
+**145 °F (63 °C)** in the thickest part for a whole 500 g bream baked at 190 °C. The other five give
+times and sensory cues only.
+
+| Source | Tradition | Oven | Time | Fish size | Internal target | Stated doneness test |
+|---|---|---|---|---|---|---|
+| Argiro Barbarigou | Greek (B) | 200 °C fan | 20 min | 500–600 g each | not stated | none stated; "do not overcook" |
+| Selin Hıdır / Lezzet | Turkish (C) | 200 °C | 25–30 min | about 400 g | not stated | flesh separates easily from the bone |
+| Lauren Aloise / Spanish Sabores | Spanish (B) | 140 °C | 40–45 min | about 600 g each | not stated | "fully cooked"; larger fish longer |
+| Sonia Peronaci / GialloZafferano | Italian (B) | 180 °C static | 40 min | about 900 g | not stated | time depends on size |
+| Billie Bitzas / Mia Kouppa | Greek (B) | 190 °C | 25–30 + 5–7 min | about 500 g | **145 °F (63 °C)** | opaque flesh separates from the backbone |
+| Metro Mode | Swedish (D) | 220 °C | about 20 + 5–8 min | 400–500 g each | not stated | flesh at backbone white, releases easily |
+
+One numeric source cannot carry a consensus band on its own, but it matches the cut's `well_done`
+target of 63 °C and the USDA safety floor. The spread in oven setting (140–220 °C) and time (20–45
+minutes) is not a disagreement about doneness: it is the same fish cooked at different heat-transfer
+rates and sizes, each with a time that fits its own oven and fish weight.
 
 ## What makes this method special
 
@@ -213,7 +268,15 @@ should read.
   excludes); akispetretzikis.com (Greek, but blocked — HTTP 403 to this sandbox); thespruceeats.com
   (HTTP 402); gastronomos.gr (Greek, fetched but Italian/Greek pair already complete for a
   four-source leaf).
-- **Culinary groups represented:** B (Greek, Spanish, Italian) and C (Turkish). **Groups A and D are
-  absent** for this method. That is a searched negative, not a wall: no East Asian, Nordic or Baltic
-  oven-baked gilt-head bream recipe was found in this pass.
-- **Numeric sources:** **0.** No `## Temperature consensus` is opened.
+- **Culinary groups represented:** B (Greek, Spanish, Italian), C (Turkish) and D (Swedish). **Group A is absent** for this method.
+- **Added 2026-12-18:** Mia Kouppa Greek oven baked sea bream (Greek, Group B, 145 °F / 63 °C; fetched 2026-12-18, HTTP 200); Metro Mode guldsparid i ugn (Swedish, Group D, no internal temperature; fetched 2026-12-18, HTTP 200).
+- **Numeric sources:** 1 (Mia Kouppa 63 °C).
+
+## Limits
+
+- Group A is absent; Groups B, C and D are present.
+- Only 1 of 6 records states an internal temperature (Mia Kouppa, 63 °C); the other five give oven settings, times and sensory cues.
+- The Swedish Group D record gives no internal temperature and the cut's own American roast recipe states 58–60 °C, so the numeric range across the cut remains wide.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 6 records, groups B, C and D.** Group A absent; 1 numeric record (63 °C). Verified 2026-12-18.

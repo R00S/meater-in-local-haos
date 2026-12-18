@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 1
 rest_time_max: 2
 carryover_temp_c: 1
+culinary_groups: [B, C]
 -->
 # Gilt-Head Bream × Pan Sear — Recipe Temperature Research
 
@@ -130,7 +131,30 @@ två spadar och den turkiska väntar tills huvudet, den del som tar längst tid,
 
 ---
 
-### 4. Dorada a la plancha (Spanish, Sofía de la Torre / Bon Viveur)
+### 4. Dorada à la plancha with charred lemon and olive oil (Andalusian, Nick Toorn / Toorn at Table)
+**Inspired by**: Nick Toorn, «Dorada à la plancha with charred lemon and olive oil», Toorn at Table (Costa del Sol private chef), undated page; https://toornattable.com/recipes/dorada-plancha (fetched 2026-12-18, HTTP 200). *A whole dorada on a hot plancha, untouched for 4–5 minutes a side, with a stated 55 °C core temperature.*
+**Tradition**: Andalusian beach-bar cooking (Costa del Sol) — **Culinary Group B** (Spanish, published in English).
+**Serves**: 2 · **Prep**: 5 min · **Cook**: 8–9 min · **Rest**: 1 min on the plate
+
+**Ingredients**
+- 1 whole dorada (sea bream), about 600–700 g, scaled and gutted
+- Olive oil, as needed
+- Coarse sea salt and black pepper
+- 1 lemon, halved
+- 2 sprigs thyme
+- To finish: fruity extra-virgin olive oil, fleur de sel, flat parsley
+
+**Method**
+1. Heat a plancha or cast-iron plate until blue-smoke hot; a hot cast-iron pan works too.
+2. Pat the fish dry, salt the cavity, slip in the thyme, rub the outside with olive oil and salt it hard.
+3. Lay the fish on the iron and do not touch it for **4–5 minutes**; the skin grips and releases itself.
+4. Place the lemon halves cut-side down on the iron and let them caramelise.
+5. Flip the fish with two spatulas and cook **another 3–4 minutes**. **Core temperature 55 °C.** Done when the dorsal fin pulls out cleanly; wait one more minute on the plate.
+6. Serve on a long platter with green olive oil, fleur de sel, the grilled lemon and parsley.
+
+---
+
+### 5. Dorada a la plancha (Spanish, Sofía de la Torre / Bon Viveur)
 **Inspired by**: Sofía de la Torre, «Dorada a la plancha», Bon Viveur, updated 2022-05-26; https://bonviveur.com/es/recetas/dorada-a-la-plancha (fetched 2026-12-08, HTTP 200). *Two skin-on loins from an 800 g fish, three minutes a side, and the clearest statement of the rule the whole leaf turns on: do not move the fish until the skin side is done.*
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 6 min · **Rest**: not stated by source
 
@@ -153,26 +177,28 @@ två spadar och den turkiska väntar tills huvudet, den del som tar längst tid,
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+## Temperature consensus
 
-Four sources, four traditions — Italian, British and Spanish (Group B) and Turkish (Group C) — and
+Five sources, four traditions — Italian, British and Spanish (Group B) and Turkish (Group C) — and
 four different ideas of what a pan is for: a lidded pan with vegetables, a hot pan for floured fillets, a high-heat
-pan for a whole fish, and a very hot *plancha* for two loins. **None of the four states an internal
-temperature**, so under `RECIPE_ANALYSIS_TOR.md` no `## Temperature consensus` is opened.
+pan for a whole fish, and a very hot *plancha* for two loins or a whole fish. **One source states an
+internal temperature**: Toorn at Table pulls a whole plancha dorada at **55 °C core** after 4–5 + 3–4
+minutes, judged also by the dorsal fin pulling out cleanly. The other four give times and sensory cues only.
 
-| Source | Tradition | Cut cooked | Heat | Time | Stated doneness test |
-|---|---|---|---|---|---|
-| GialloZafferano | Italian (B) | whole, 1100 g | medium, lidded | 7 + 7 min | none stated |
-| Cornwall Good Seafood Guide | British (B) | fillets | moderate, open | 2 + 2 min | crisp skin, firm flesh |
-| Kevserin Mutfağı | Turkish (B) | whole | high, open | not stated | golden outside, white through, head last |
-| Bon Viveur | Spanish (B) | 2 loins, 800 g fish | very hot, open | 3 + 3 min | "respect the point" |
+| Source | Tradition | Cut cooked | Heat | Time | Internal target | Stated doneness test |
+|---|---|---|---|---|---|---|
+| GialloZafferano | Italian (B) | whole, 1100 g | medium, lidded | 7 + 7 min | not stated | none stated |
+| Cornwall Good Seafood Guide | British (B) | fillets | moderate, open | 2 + 2 min | not stated | crisp skin, firm flesh |
+| Kevserin Mutfağı | Turkish (C) | whole | high, open | not stated | not stated | golden outside, white through, head last |
+| Bon Viveur | Spanish (B) | 2 loins, 800 g fish | very hot, open | 3 + 3 min | not stated | "respect the point" |
+| Toorn at Table | Andalusian/Spanish (B) | whole, 600–700 g | blue-smoke hot plancha | 4–5 + 3–4 min | **55 °C core** | dorsal fin pulls out cleanly |
 
 The times differ by a factor of three and the reason is not disagreement about doneness: a lidded pan
 at medium heat, an open pan at moderate heat on a floured fillet and an open pan at high heat on a
-whole fish are three different heat-transfer regimes. What none of them measures is the centre of the
-shoulder, which is the only point in a whole bream where the flesh is thick enough to lag. The
-`well_done` band in the cut file (60–68 °C, target 63 °C) is the number this leaf has to offer, and
-it comes from the cut file rather than from any of these four pages.
+whole fish are three different heat-transfer regimes. The single probe figure, 55 °C from the plancha,
+sits in the cut's `medium` band (target 57 °C, range 54–60 °C) and below the `well_done` band
+(60–68 °C, target 63 °C); the other four sources measure nothing. The shoulder behind the head is the
+only point in a whole bream where the flesh is thick enough to lag.
 
 ## What makes this method special
 
@@ -214,4 +240,14 @@ should measure.
   author — not a named authority); akispetretzikis.com (Greek, HTTP 403 to this sandbox).
 - **Culinary groups represented:** B (Italian, British, Spanish) and C (Turkish). A and D are absent
   for this method — a searched negative, not a wall.
-- **Numeric sources:** **0.** No `## Temperature consensus` is opened.
+- **Added 2026-12-18:** Toorn at Table dorada à la plancha (Andalusian, Group B, 55 °C core; fetched 2026-12-18, HTTP 200).
+- **Numeric sources:** 1 (Toorn at Table 55 °C core). One source is enough to record its figure; the other four remain non-numeric.
+
+## Limits
+
+- Groups A and D are absent; the leaf holds Groups B and C only.
+- Only 1 of 5 records states an internal temperature (Toorn at Table, 55 °C); the other four give times and sensory cues.
+- The 55 °C figure comes from a single private-chef page with no publication date and no test-kitchen backing; it sits below the cut's `well_done` target.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, groups B and C.** Groups A and D absent; 1 numeric record (55 °C). Verified 2026-12-18.

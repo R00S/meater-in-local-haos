@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 2
 rest_time_max: 5
 carryover_temp_c: 1
+culinary_groups: [B, D]
 -->
 # Gilt-Head Bream × Charcoal Grill — Recipe Temperature Research
 
@@ -148,26 +149,72 @@ genomskinlig — precis det misslyckande den grekiska källan namnger.
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+### 5. Grilled whole sea bream in tomato sauce (European, Big Green Egg)
+**Inspired by**: Big Green Egg Europe, «Grilled whole sea bream in tomato sauce», published 2021-08-25; https://www.biggreenegg.eu/en/inspiration/recipes/grilled-whole-sea-bream-in-tomato-sauce (fetched 2026-12-18, HTTP 200). *Three whole bream char-grilled over charcoal in a kamado at 220 °C, then finished over tomato sauce until the core reaches 65 °C.*
+**Tradition**: European kamado charcoal grilling — **Culinary Group B** (European equipment brand recipe).
+**Serves**: 4–6 · **Prep**: 20 min · **Cook**: 75 min · **Rest**: not stated by source
 
-Four sources, four traditions (Greek, Spanish, Italian, French), all Group B, and four different
-relationships with the fire: over coals turned regularly, on grey coals untouched for eight minutes a
-side, over burning coals turned every so often, and in a basket at two heights. **No source states a
-pull or a served temperature**, so no `## Temperature consensus` is opened.
+**Ingredients**
+- 3 black sea bream, about 600 g each
+- 3 cloves garlic
+- 3 sprigs thyme, plus 3 extra for the dish
+- 3 sprigs rosemary, plus 3 extra for the dish
+- 2 tbsp olive oil, plus extra for greasing
+- Tomato sauce: 2 large white onions, 2 cloves garlic, 1 sprig thyme, 1 sprig rosemary, 8 tomatoes, 100 ml olive oil, 3 bay leaves
+- Vegetables: 12 bunched carrots, 2 tbsp olive oil
 
-| Source | Tradition | Fish | Fire state | Time | Stated doneness test |
-|---|---|---|---|---|---|
-| Monastic Republic (Athos) | Greek (B) | whole | coals, moderate | not stated | skin takes a rosy-golden colour; fire not too hot |
-| Directo al Paladar | Spanish (B) | 800 g, opened | coals grey under ash | 7–8 min a side | inside cooked, outside golden |
-| Galbani | Italian (B) | 300 g each | *brace ardente* | 10–15 min | none stated |
-| Line Lisbonne | French (B) | 900 g–1 kg, opened | glowing, no flames | 7–8 + 3–4 + 2 min | knife point at the central bone |
+**Method**
+1. Light the charcoal in a Big Green Egg and heat with the stainless steel grid to **200 °C**.
+2. For the sauce, put an ovenproof dish on the grill, fry the onion, garlic and herbs in the olive oil until translucent, add the tomatoes, bay leaves and 100 ml water, and simmer 15–20 minutes with the lid closed.
+3. Roast carrot parcels on the grill for 10–12 minutes; remove the sauce and carrots.
+4. Fit the cast-iron grid, raise the temperature to **220 °C** and preheat for at least 10 minutes.
+5. Slash each sea bream 5 times on both sides, stuff with garlic and herbs, coat with oil, salt and pepper.
+6. Oil the grid and grill the fish about **5 minutes per side**; grill the carrots 2–3 minutes per side.
+7. Put the grilled fish on the tomato sauce in the dish with the extra herbs and carrots, close the lid and cook **10–15 minutes more until the fish reaches a core temperature of 65 °C**.
+8. Serve from the dish.
 
-The disagreement is about the fire, not about the fish: the same 300 g bream over burning coals takes
-10–15 minutes turned often, while an 800 g bream over ash-covered coals takes 16 minutes turned once.
-The Greek warning and the Spanish ash rule are the same instruction from two directions — a fire that
-is too hot browns the skin before the shoulder is done, and the shoulder is the part a probe is for.
-The cut's `well_done` band (60–68 °C, target 63 °C) is the only number this leaf can offer, and it
-comes from the cut file, not from these pages.
+---
+
+### 6. Grillad guldsparid (Swedish, Hank's True BBQ)
+**Inspired by**: Hank's True BBQ (Swedish barbecue site), «Grillad guldsparid (seabream)», published 2016-07-25; https://hankstruebbq.com/se/grillad-guldsparid-seabream (fetched 2026-12-18, HTTP 200). *One whole guldsparid cooked indirect in a kettle grill with the lid on at 150–180 °C, pulled at 50–53 °C beside the spine; the source gives the charcoal kettle method.*
+**Tradition**: Swedish barbecue — **Culinary Group D** (Swedish).
+**Serves**: 2 · **Prep**: not stated · **Cook**: 30–40 min · **Rest**: not stated by source
+
+**Ingredients**
+- 1 guldsparid, about 800–1000 g for two
+- 0.5–1 tsp salt
+
+**Method**
+1. Gut (if needed), rinse in cold water and pat the fish dry.
+2. Start the grill for **indirect heat** at about **150–180 °C**, a little higher than usual; with a kettle grill use the snake method.
+3. Lay the fish on the grate and put the lid on.
+4. Cook **about 30–40 minutes**, until the internal temperature beside the spine (in the middle of the fish, not near the dorsal fin) reaches **about 50–53 °C**.
+5. Skin the fish from the belly up toward the dorsal fin with a knife and fork, salt and serve.
+
+---
+
+## Temperature consensus
+
+Six sources in four traditions — Greek, Spanish, Italian and French (Group B), plus European kamado
+and Swedish (Group D for Hank's True BBQ; Big Green Egg recorded as Group B) — with two numeric
+records: **Big Green Egg pulls at 65 °C core** after 5 minutes a side over 220 °C charcoal plus
+10–15 minutes in a covered dish, and **Hank's True BBQ pulls at 50–53 °C** beside the spine after
+30–40 minutes indirect at 150–180 °C. The other four give fire states, times and sensory cues only.
+
+| Source | Tradition | Fish | Fire state | Time | Internal target | Stated doneness test |
+|---|---|---|---|---|---|---|
+| Monastic Republic (Athos) | Greek (B) | whole | coals, moderate | not stated | not stated | skin takes a rosy-golden colour; fire not too hot |
+| Directo al Paladar | Spanish (B) | 800 g, opened | coals grey under ash | 7–8 min a side | not stated | inside cooked, outside golden |
+| Galbani | Italian (B) | 300 g each | *brace ardente* | 10–15 min | not stated | none stated |
+| Line Lisbonne | French (B) | 900 g–1 kg, opened | glowing, no flames | 7–8 + 3–4 + 2 min | not stated | knife point at the central bone |
+| Big Green Egg Europe | European (B) | 600 g each | kamado charcoal, 200–220 °C | 5 min a side + 10–15 min covered | **65 °C core** | thermometer reading |
+| Hank's True BBQ | Swedish (D) | 800–1000 g whole | kettle charcoal, indirect 150–180 °C | 30–40 min | **50–53 °C** beside spine | thermometer reading |
+
+The two probe figures sit far apart — 50–53 °C from indirect low-heat kettle cooking and 65 °C from
+high-heat kamado grilling finished in sauce — and both are reported as the source's own pull point.
+The disagreement among the rest is about the fire, not the fish: the same 300 g bream over burning
+coals takes 10–15 minutes turned often, while an 800 g bream over ash-covered coals takes 16
+minutes turned once. The shoulder is the part a probe is for.
 
 ## What makes this method special
 
@@ -208,6 +255,16 @@ point a probe should measure.
   technique with a named author and full steps); coolinarika.com (Croatian, community aggregator,
   excluded); esk.gov.tr (Turkish state meat-and-milk authority — a cooking guide, not a recipe);
   arteflame.com (a grill manufacturer's marketing page).
-- **Culinary groups represented:** B only (Greek, Spanish, Italian, French). A, C and D are absent
-  for this method — a searched negative, not a wall.
-- **Numeric sources:** **0.** No `## Temperature consensus` is opened.
+- **Culinary groups represented:** B (Greek, Spanish, Italian, French, European kamado recipe) and D (Swedish). Groups A and C are absent.
+- **Added 2026-12-18:** Big Green Egg Europe grilled whole sea bream (European kamado, Group B, charcoal, 65 °C core; fetched 2026-12-18, HTTP 200); Hank's True BBQ grillad guldsparid (Swedish, Group D, kettle charcoal indirect, 50–53 °C; fetched 2026-12-18, HTTP 200).
+- **Fuel boundary:** this leaf holds recipes that cook over glowing charcoal or coals. The grill leaf holds recipes whose fuel is gas, electric or unspecified.
+- **Numeric sources:** 2 (Big Green Egg 65 °C; Hank's True BBQ 50–53 °C).
+
+## Limits
+
+- Groups A and C are absent; the leaf holds Groups B and D only.
+- 2 of 6 records state an internal temperature, and they sit far apart (50–53 °C versus 65 °C) because the cooking setups differ (indirect low kettle versus high kamado then covered in sauce).
+- The Big Green Egg record is a brand's recipe page, not an independent test kitchen; the Hank's True BBQ record has only two ingredients and is a minimal method card.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 6 records, groups B and D.** Groups A and C absent; 2 numeric records (50–53 °C, 65 °C). Verified 2026-12-18.

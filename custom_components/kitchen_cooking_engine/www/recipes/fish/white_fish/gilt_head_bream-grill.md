@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 1
 rest_time_max: 3
 carryover_temp_c: 1
+culinary_groups: [B, C]
 -->
 # Gilt-Head Bream × Grill — Recipe Temperature Research
 
@@ -144,26 +145,47 @@ men det släpper också ut saft.
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+### 5. Grilled Sea Bream (Orata) (American/Mediterranean, Mediterranean Taste)
+**Inspired by**: Mediterranean Taste, «Grilled Sea Bream (Orata)», published 2022-08-04; https://mediterraneantaste.com/grilled-sea-bream-orata/ (fetched 2026-12-18, HTTP 200). *Whole gilt-head bream grilled 8–10 minutes a side, with a stated 145 °F (63 °C) internal temperature; written for a gas or charcoal grill.*
+**Tradition**: Mediterranean home grilling (American food site, Italian-style recipe) — **Culinary Group B** (American publication).
+**Serves**: 2 · **Prep**: 5 min · **Cook**: 20 min · **Rest**: not stated by source
 
-Four sources, four traditions — Portuguese, Italian and Spanish (Group B) and Turkish (Group C). All
-four are numeric about **time** and silent about **temperature**: no page fetched for this leaf states a pull
-figure or a served figure. Under `RECIPE_ANALYSIS_TOR.md` that means **no `## Temperature
-consensus`**, and the table records what each source does say.
+**Ingredients**
+- 2 whole sea bream, about 450 g each, gutted and cleaned, scales left on
+- Salt
+- 4 sprigs fresh rosemary
+- 1 lemon
+- 1 tbsp extra-virgin olive oil
 
-| Source | Tradition | Fish size | Time | Turn | Stated doneness test |
-|---|---|---|---|---|---|
-| Continente | Portuguese (B) | not stated | 5–6 min a side | implied | "bem cozinhado" (well cooked) |
-| Agrodolce | Italian (B) | 1–1.5 kg | 10 min per 2.5 cm thickness | once | skin and flesh at the bone |
-| Lezzet | Turkish (B) | 500 g | 10 min a side | implied | none stated |
-| ¡HOLA! Cocina | Spanish (B) | 600 g each | 10 min a side | implied | none stated |
+**Method**
+1. Remove the fish from the fridge 20 minutes before cooking.
+2. Start the grill: a gas grill at **400 °F (200 °C)**, or a charcoal grill with coals left about 20–25 minutes until covered in grey ash.
+3. Rinse and pat the fish dry, season inside and out, stuff the cavity with rosemary and 2 lemon slices, and brush all over with olive oil.
+4. Place on the hot grill away from direct flame and away from the hottest coals; cook **8–10 minutes**.
+5. Turn carefully with a metal spatula and cook **8–10 minutes more**, until the fish reaches **145 °F (63 °C)** in the thickest part or flakes easily from the central spine.
+6. Serve with lemon wedges, olive oil and herbs.
+
+---
+
+## Temperature consensus
+
+Five sources, four traditions — Portuguese, Italian and Spanish (Group B) and Turkish (Group C) —
+with one American/Mediterranean record (Group B). **One states an internal temperature**:
+Mediterranean Taste gives **145 °F (63 °C)** in the thickest part after about 8–10 minutes a side. The
+other four are numeric about **time** and silent about temperature.
+
+| Source | Tradition | Fish size | Time | Turn | Internal target | Stated doneness test |
+|---|---|---|---|---|---|---|
+| Continente | Portuguese (B) | not stated | 5–6 min a side | implied | not stated | "bem cozinhado" (well cooked) |
+| Agrodolce | Italian (B) | 1–1.5 kg | 10 min per 2.5 cm thickness | once | not stated | skin and flesh at the bone |
+| Lezzet | Turkish (C) | 500 g | 10 min a side | implied | not stated | none stated |
+| ¡HOLA! Cocina | Spanish (B) | 600 g each | 10 min a side | implied | not stated | none stated |
+| Mediterranean Taste | American/Mediterranean (B) | about 450 g each | 8–10 min a side | once | **145 °F (63 °C)** | thickest part or flakes from spine |
 
 The spread is real and it is not noise: the Portuguese 5–6 minutes a side and the Turkish/Spanish 10
 minutes a side differ by more than a factor of one and a half on fish of similar size, and the
-Italian thickness rule is the only one that scales. What all four share is the thing a probe is for —
-none of them can tell a cook when the centre of a 600 g fish on the bone has actually reached
-temperature. The cut's own `well_done` band (60–68 °C, target 63 °C) is the only number available to
-this leaf and it comes from the cut file, not from these sources.
+Italian thickness rule is the only one that scales. The single numeric record matches the cut's own
+`well_done` band (60–68 °C, target 63 °C); it is one record, not a consensus band.
 
 ## What makes this method special
 
@@ -201,6 +223,16 @@ holding a probe, the shoulder behind the head is the only point worth measuring.
   grill-then-oven); migusto.migros.ch (Swiss-Italian, redundant beside the Italian source);
   coolinarika.com and nefisyemektarifleri.com (community aggregators, excluded by the collection
   ToR).
-- **Culinary groups represented:** B (Portuguese, Italian, Spanish) and C (Turkish). A and D are
-  absent for this method — a searched negative, not a wall.
-- **Numeric sources:** **0.** No `## Temperature consensus` is opened.
+- **Culinary groups represented:** B (Portuguese, Italian, Spanish, American) and C (Turkish). A and D are absent for this method.
+- **Added 2026-12-18:** Mediterranean Taste grilled sea bream (American/Mediterranean, Group B, 145 °F / 63 °C; fetched 2026-12-18, HTTP 200). The same site was logged as a Greek-labelled exclusion on 2026-12-08; here it is recorded as what it is, an American Group B site, not as a Greek source.
+- **Numeric sources:** 1 (Mediterranean Taste 63 °C).
+
+## Limits
+
+- Groups A and D are absent; the leaf holds Groups B and C only.
+- Only 1 of 5 records states an internal temperature (Mediterranean Taste, 63 °C); the other four give times and sensory cues.
+- The numeric record is a US food site describing Italian-style grilling, not a regional primary source.
+- Fuel is not specified for every record; the charcoal leaf holds the explicit charcoal recipes.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, groups B and C.** Groups A and D absent; 1 numeric record (63 °C). Verified 2026-12-18.

@@ -7,6 +7,7 @@ name_da: Guldbrasen
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B]
 usda_safe_c: 63
 usda_safe_f: 145
 recommended_doneness: well_done
@@ -34,7 +35,7 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-cooking_methods_researched: 1
+cooking_methods_researched: 0 # Surveyed 2026-12-18: five methods have leaves (pan_sear, oven_bake, grill, charcoal_grill, steam). Poach, sous_vide, air_fryer, oven_broil, braise, boil and deep fry were not searched to a conclusion, so the field stays 0.
 quality_assessed: 2026-12-08
 rest_time_min: 0
 rest_time_max: 3
@@ -52,13 +53,37 @@ Guldsparid (*Sparus aurata*) är en hög och rund medelhavssparid, uppkallad eft
 
 ## Research files by cooking method
 
-| Method | Leaf file | Status |
-|--------|-----------|--------|
-| Pan sear | [gilt_head_bream-pan_sear.md](./gilt_head_bream-pan_sear.md) | ✅ Collection complete — 4 sources (Italian, British, Turkish, Spanish), groups B and C; no source states an internal temperature, so the analysis gate is not met (2026-12-08) |
-| Oven bake | [gilt_head_bream-oven_bake.md](./gilt_head_bream-oven_bake.md) | ✅ Collection complete — 4 sources (Greek, Turkish, Spanish, Italian), groups B and C, oven settings 140–200 °C; analysis gate not met (2026-12-08) |
-| Grill | [gilt_head_bream-grill.md](./gilt_head_bream-grill.md) | ✅ Collection complete — 4 sources (Portuguese, Italian, Turkish, Spanish), groups B and C, 5–6 to 10 min a side; analysis gate not met (2026-12-08) |
-| Charcoal grill | [gilt_head_bream-charcoal_grill.md](./gilt_head_bream-charcoal_grill.md) | ✅ Collection complete — 4 sources (Greek, Spanish, Italian, French), Group B, fire state per source; analysis gate not met (2026-12-08) |
-| Steam | [gilt_head_bream-steam.md](./gilt_head_bream-steam.md) | ⚠️ Partial — 2 sources (Austrian, Spanish), **below the four-source floor**; three earlier sources removed 2026-12-08 for cooking another fish or being anonymous (2026-12-08) |
+| Method | Leaf | Records | Numeric | Non-numeric | Culinary groups | Pull/serving range (numeric sources only) | Status |
+|---|---|---|---|---|---|---|---|
+| Pan sear | [pan_sear](./gilt_head_bream-pan_sear.md) | 5 | 1 | 4 | B, C | 55 °C core (Toorn at Table) | ✅ 5 records, gate met; Groups A and D open |
+| Oven bake | [oven_bake](./gilt_head_bream-oven_bake.md) | 6 | 1 | 5 | B, C, D | 145 °F / 63 °C (Mia Kouppa) | ✅ 6 records, gate met; Group A open |
+| Grill | [grill](./gilt_head_bream-grill.md) | 5 | 1 | 4 | B, C | 145 °F / 63 °C (Mediterranean Taste) | ✅ 5 records, gate met; Groups A and D open |
+| Charcoal grill | [charcoal_grill](./gilt_head_bream-charcoal_grill.md) | 6 | 2 | 4 | B, D | 65 °C core (Big Green Egg); 50–53 °C (Hank's True BBQ) | ✅ 6 records, gate met; Groups A and C open |
+| Steam | [steam](./gilt_head_bream-steam.md) | 4 | 0 | 4 | A, B | — | ✅ 4 records, gate met; Groups C and D open; no numeric source |
+
+Counts read from the five leaf files after the 2026-12-18 pass: **26 leaf records**, **5 numeric sources** and **21 non-numeric comparators**. The cut also holds **3 own source recipes** (Greek, Spanish, American), all Group B, so its own `culinary_groups` is `[B]`. The pass added 8 fetched records (1 pan sear, 2 oven bake, 1 grill, 2 charcoal grill, 2 steam), brought the steam leaf to the four-record gate, gave every leaf `culinary_groups`, Tradition/Group lines, a consensus section or numeric statement, search log, limits and a marker, and corrected the Turkish Group C labels in the pan-sear, oven-bake and grill tables. Earlier records are accepted as written and were not re-fetched.
+
+## Temperature consensus
+
+The leaves do not agree on one band because the cut mixes raw-pull and well-done practice. The numeric records are few and split: the pan-sear plancha pulls at **55 °C core**; the kettle-grilled Swedish char at **50–53 °C**; the Greek covered oven bake, the American grill and the flat-cut own roast recipe give **63 °C**; the kamado charcoal bream finishes at **65 °C core** in sauce; and the cut's own American roast recipe pulls at **58–60 °C** with carryover. The `well_done` band (60–68 °C, target 63 °C) is supported by the 63 °C records and the USDA floor, while the 50–55 °C pulls sit in the `medium` band. Each leaf keeps its own figures; no single band is forced across all methods.
+
+## Summary
+
+Gilt-head bream is cooked in five declared ways in this tree — pan sear, oven bake, grill, charcoal grill and steam — and the five leaves hold **26 records** across Groups A, B, C and D, plus 3 own source recipes on the cut (all Group B). The 2026-12-18 pass added 8 fetched records: a plancha dorada at 55 °C core (Toorn at Table, Group B) to pan sear; a Greek packet-baked bream at 63 °C (Mia Kouppa, Group B) and a Swedish guldsparid i ugn (Metro Mode, Group D) to oven bake; a Mediterranean Taste grill record at 63 °C (Group B) to grill; a Big Green Egg kamado charcoal bream at 65 °C core (Group B) and a Swedish kettle-grilled guldsparid at 50–53 °C (Hank's True BBQ, Group D) to charcoal grill; and a British Chinese-flavoured steamed bream (BBC Food, Group B) and a Cantonese-style steamed bream (Kikkoman UK, recorded as Group A) to steam. Steam now meets the four-record gate. `cooking_methods_researched` stays 0 because the method sweep is open.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Own source recipes | 3 (Greek, Spanish, American; all Group B) |
+| Leaf records | 26 across five leaves (pan_sear 5, oven_bake 6, grill 5, charcoal_grill 6, steam 4) |
+| Method leaves | 5 files, all registered in `methods:` |
+| Culinary groups | Cut own recipes B; leaves A, B, C, D across them |
+| Numeric sources | 5 (pan_sear 1, oven_bake 1, grill 1, charcoal_grill 2, steam 0) |
+| Non-numeric comparators | 21 (pan_sear 4, oven_bake 5, grill 4, charcoal_grill 4, steam 4) |
+| Reviewer sign-off | signed off 2026-12-18 (0 items) |
+
+`cooking_methods_researched` is **0**: the 2026-12-18 pass searched the remaining fish methods and found no new qualifying method for this cut. Poach, sous-vide, air-fryer, oven-broil, braise, boil and deep fry were not searched to a conclusion. The charcoal leaf is separated from the grill leaf by fuel: charcoal and coals here, gas/electric/unspecified in `grill`.
 
 ## Names for this cut in other languages — reference index
 
@@ -208,24 +233,9 @@ gommen men smälter inte ut, så ett torrt resultat kommer av vattenförlust, in
 
 ## Open gaps
 
-### Improvement priorities
-
-0. **`steam` leaf — two sources, four owed.** The two that survived 2026-12-08 are Austrian and
-   Spanish. Group A is the cheapest gain: a Cantonese *qing zheng* page that names gilt-head bream
-   (not sea bass) would open the group, and a Turkish *buğulama* written for çipura would add a
-   second. Until then the leaf carries a gate notice and no consensus table.
-1. **More Group C, and the Levant specifically.** The cut's twenty-three pages reach only two groups: B for
-   everything except the three Turkish pages, which are Group C. Gilt-head bream is a Levantine and
-   North African fish as much as a Greek one —
-   *دنيس* (Egyptian), *قجاج* (Tunisian), Moroccan *dorade* with chermoula — and none has been fetched.
-   Group C is represented by Turkish alone, so a Levantine or North African page would be the first
-   second tradition in it, and the first page in this cut from outside Europe and North America.
-2. **Group D.** Norwegian, Danish and Swedish fish counters sell this fish year-round (it is
-   `guldsparid` in Swedish), so a Scandinavian oven or pan page should be findable; the Swedish
-   sources searched in this pass were a meal-kit card and a fishmonger's page, neither acceptable.
-3. **Group A elsewhere.** Only the steam leaf's failed Cantonese and Thai records ever touched Group
-   A, and both cooked another fish. Whether East Asian kitchens name this species at all is unknown:
-   the Chinese and Japanese names would have to be looked up in a real source first, then searched
-   with, then fetched and read. No name for this cut in any Group A language is claimed here.
-4. **A preferred temperature for a dry method.** The 58–60 °C band comes from an American roasting
-   page. Nothing in the pan, grill or charcoal corpora gives a figure, so those leaves rest on time.
+1. **Numeric evidence is thin.** Only 5 of 26 leaf records state an internal temperature: pan_sear 1 (55 °C), oven_bake 1 (63 °C), grill 1 (63 °C), charcoal_grill 2 (50–53 °C and 65 °C), steam 0. The five figures are not a single band; the steam leaf has no numeric source.
+2. **Group A is thin and a judgment call.** Group A appears only in steam (Kikkoman UK Cantonese-style steamed bream, published in the UK and written by a British food writer), assigned by cooking tradition. Pan sear, oven bake, grill and charcoal grill have no Group A record.
+3. **Group D is partial.** Group D appears in oven bake (Swedish Metro Mode) and charcoal grill (Swedish Hank's True BBQ only); pan sear, grill and steam have no Group D record.
+4. **Group C is partial.** Group C appears in pan sear, oven bake and grill (Turkish records), but not in charcoal grill or steam.
+5. **Method survey open.** `cooking_methods_researched` stays 0; poach, sous-vide, air-fryer, oven-broil, braise, boil and deep fry were not searched to a conclusion. No new method leaf was created.
+6. **Source details and limits.** Earlier records were accepted as written and not re-fetched. The Toorn at Table page has no publication date and is a private-chef site; the Big Green Egg record is a brand recipe page; the Hank's True BBQ record has only two ingredients; the Single Group A steam record is a UK-published Cantonese-style recipe; the PDO/regional caveat stands that Turkish *çipura*, Greek *tsipoura*, Spanish *dorada* and Italian *orata* are the same species while French *dorade grise* is not.

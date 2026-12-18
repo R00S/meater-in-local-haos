@@ -9,16 +9,14 @@ cut_type: White Fish
 rest_time_min: 1
 rest_time_max: 3
 carryover_temp_c: 1
+culinary_groups: [A, B]
 -->
 # Gilt-Head Bream × Steam — Recipe Temperature Research
 
-> **Rewritten 2026-12-08. Two sources, and the collection gate is not met.** The previous version of
-> this leaf held four recipes; three of them did not survive re-checking. Two cooked a different fish
-> (sea bass and barramundi) and one came from an anonymous aggregator contributor, and all four
-> carried a `**Pull at 60°C**` step that no source states — for the Austrian recipe 60 °C is the
-> **oven setting**, not a reading. Those lines are removed rather than restated, and the two sources
-> that do cook this fish by steam are below. Four sources are owed before this leaf can be called
-> collected.
+> **Updated 2026-12-18. Four sources: the collection gate is met.** Two fetched steamed sea bream
+> records were added this pass — a British Chinese-flavoured whole steamed bream and a Cantonese-style
+> whole bream from Kikkoman UK — alongside the Austrian and Spanish records kept from 2026-12-08.
+> No source states an internal temperature, so no consensus table is opened.
 
 ## Cut profile
 
@@ -100,22 +98,88 @@ huvudet är den enda punkten i fisken som är tjock nog att ligga efter stjärte
 
 ---
 
-## Temperature evidence — the collection gate is not met
+### 3. Whole steamed sea bream with ginger, citrus and chilli and sticky rice (British, James Tanner / BBC Food)
+**Inspired by**: James Tanner, «Whole steamed sea bream with ginger, citrus and chilli and sticky rice», BBC Food, from *Saturday Kitchen* (2007–16), page dated 2011-12-30; https://www.bbc.co.uk/food/recipes/whole_steamed_sea_bream_67892 (fetched 2026-12-18, HTTP 200). *Two whole bream steamed over a bamboo steamer, with Chinese flavours and a sticky-rice colander on a second pan.*
+**Tradition**: British cooking with Chinese flavours — **Culinary Group B** (British publication).
+**Serves**: 4 · **Prep**: 30 min–1 h · **Cook**: 30 min–1 h · **Rest**: not stated by source
 
-Two sources in two traditions (Austrian, Spanish), both Group B. Four are owed, so the collection
-gate is not met and **no `## Temperature consensus` is opened** — and even with four, the analysis
-gate needs three numeric sources, which this method does not currently have.
+**Ingredients**
+- 2 × 600 g whole sea bream, scaled, gutted and gills removed
+- 1 tbsp fish sauce
+- 2 tbsp Shaoxing rice wine
+- 1 tbsp oyster sauce
+- 1 tbsp fresh ginger, grated
+- 2 red chillies, sliced
+- 1 orange, juice only
+- 2 limes, zested and segmented
+- 2 tbsp chopped garlic chives
+- 6 kaffir lime leaves
+- 2 spring onions, sliced
+- 1 tsp ground Sichuan peppercorns
+- 1 lemongrass stalk, trimmed and finely chopped
+- 400 g sticky Asian rice, soaked at least 3 hours and rinsed
+- 2 tbsp caster sugar
+- A handful coriander cress
+- 1 tbsp toasted sesame seeds
+- 2 tsp sesame oil
+
+**Method**
+1. Remove the fins and trim the tail with scissors; make a few diagonal slashes on each side of each fish.
+2. Mix the fish sauce, rice wine, oyster sauce, half the ginger, half the chillies, orange juice, lime zest and half the garlic chives as a marinade.
+3. Rip the kaffir lime leaves, mix with the remaining ginger, garlic chives and the white parts of the spring onion, and pack inside each belly cavity.
+4. Set two large saucepans with about 5 cm water each on the hob and bring to a simmer; put a bamboo steamer with a lightly oiled deep plate in one, and a muslin-lined colander in the other.
+5. Put the fish on the oiled plate, drizzle over the marinade, scatter the Sichuan peppercorns and lemongrass, cover and steam gently for **about 20 minutes** or until the fish is just cooked through.
+6. Put the soaked rice in the muslin-lined colander, cover and cook 20–30 minutes until tender, stirring halfway with a fork.
+7. While the fish and rice steam, boil the sugar with about a cup of water and pour the syrup over the lime segments.
+8. Check the fish by sliding a skewer or chopstick into the fleshy part of the back.
+9. Lift the fish onto a platter, pour over the juices and scatter the spring onion greens, lime segments, coriander cress and sesame seeds; finish with sesame oil and serve the rice alongside.
+
+---
+
+### 4. Cantonese Steamed Whole Sea Bream (British/Cantonese, Melissa Thompson / Kikkoman UK)
+**Inspired by**: Melissa Thompson (Fowl Mouths Food), «Cantonese Steamed Whole Sea Bream», Kikkoman UK, published 2024-05-27; https://www.kikkoman.co.uk/recipes/detail/cantonese-steamed-whole-sea-bream (fetched 2026-12-18, HTTP 200). *A whole bream steamed over chopsticks so the steam reaches underneath, then dressed with sizzling oil and soy.*
+**Tradition**: Cantonese-style steaming, published in the UK — **Culinary Group A** (Cantonese cooking tradition; UK publication, a judgment call).
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 20 min · **Rest**: not stated by source
+
+**Ingredients**
+- 1 whole sea bream
+- 1 tsp unrefined sea salt
+- 1 tbsp Shaoxing rice wine
+- 3 stalks spring onions, 1 finely shredded
+- 3 tbsp Kikkoman Naturally Brewed Soy Sauce
+- 2 tsp unrefined light brown sugar
+- 1 tsp sesame oil
+- 2 tbsp groundnut oil
+- 1 inch piece ginger, finely shredded
+- A handful chopped coriander leaves
+
+**Method**
+1. Wash the fish and pat dry; rub salt and rice wine inside and out, including the belly.
+2. Place the fish over two chopsticks or two spring onion stalks on a plate so steam circulates underneath.
+3. Put a rack in a wok or pot over boiling water, set the plate on the rack above the water, cover and steam over high heat until just cooked, **about 18 minutes**.
+4. Transfer the fish carefully to a new plate.
+5. Stir the soy sauce, sugar and sesame oil together and drizzle over the fish; scatter the spring onions and ginger on top.
+6. Heat the groundnut oil until smoking and pour it immediately over the fish; garnish with coriander and serve with steamed rice.
+
+---
+
+## Temperature evidence — four sources, no internal temperature
+
+Four sources now meet the collection gate: Austrian and Spanish (Group B), British (Group B) and a
+Cantonese-style recipe for whole sea bream published in the UK (recorded as Group A by cooking
+tradition). **No source states an internal temperature**, so no `## Temperature consensus` is opened.
 
 | Source | Tradition | Form cooked | Environment | Time | Stated doneness test |
 |---|---|---|---|---|---|
 | Gerasimos Kavalieris / ichkoche.at | Austrian (B) | fillets, filmed tray | fan oven 60 °C | 15–18 min | none stated |
 | Virginia / Claudia&Julia | Spanish (B) | whole 400 g, opened | steam pan, 90–100 °C at the lid | 12 min | none stated; "fish tolerates overcooking badly" |
+| James Tanner / BBC Food | British, Chinese flavours (B) | whole 600 g each, opened at the belly | bamboo steamer and muslin-lined colander | about 20 min | skewer into the back of the fish comes out clean |
+| Melissa Thompson / Kikkoman UK | Cantonese-style, UK publication (A) | whole | rack in a wok/pot over boiling water, high heat | about 18 min | "until just cooked" |
 
-The two environments are not the same thing at all, and that is the useful finding: a 60 °C fan oven
-with a filmed tray cooks the fish in air that has been humidified by its own vapour, while a steam
-pan cooks it in vapour at 90–100 °C. Both land in a time band of about a quarter of an hour, which
-suggests the fish, not the equipment, sets the clock. Neither gives a core figure, so the cut's own
-`well_done` band (60–68 °C, target 63 °C) is the only number this leaf can offer.
+The environments are not the same thing at all: a 60 °C fan oven with a filmed tray cooks the fish in
+air humidified by its own vapour, while steam pans cook it in vapour at boiling point. All four land
+in a time band of about 12–20 minutes and none gives a core figure, so the cut's own `well_done` band
+(60–68 °C, target 63 °C) is the only number this leaf can offer.
 
 ## What makes this method special
 
@@ -159,10 +223,15 @@ crisp skin to tell the cook when to stop. This leaf is the cut's thinnest: four 
   read in summary: it is a covered-pan vegetable braise with a cup of water rather than a steamer
   recipe, and the page carries no named author); gastronomixs.com (Dutch chef-education site, a
   component for ten fish with no home-scale quantities); kochbar.de (anonymous community entry).
-- **Still owed:** two more sources in two further traditions, ideally one Group A (a Cantonese
-  *qing zheng* written for bream specifically) and one Group C or D. Without them this leaf stays
-  below the four-source floor and cannot open a consensus table.
-- **Numeric sources:** **0.** No `## Temperature consensus` is opened, and the
-  `⚠️ COLLECTION GATE NOT MET` notice stands.
+- **Added 2026-12-18:** BBC Food whole steamed sea bream (James Tanner, British with Chinese flavours, Group B; fetched 2026-12-18, HTTP 200); Kikkoman UK Cantonese steamed whole sea bream (Melissa Thompson, Cantonese method, UK publication, recorded as Group A; fetched 2026-12-18, HTTP 200).
+- **Still owed:** a numeric steam record and a Group C or D steam record. The collection gate is now met at 4 of 4.
+- **Numeric sources:** 0. No `## Temperature consensus` is opened.
 
-> ⚠️ **COLLECTION GATE NOT MET (2 of 4 sources) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-08. Groups A, C and D absent; the two sources held are Austrian and Spanish, both Group B.
+## Limits
+
+- No source states an internal temperature; all four give time and sensory cues only.
+- Group C and Group D are absent. The one Group A record is a Cantonese-style recipe published by a UK soy-sauce brand and written by a British food writer; it is assigned to Group A by cooking tradition, a judgment call.
+- The gate is met at the minimum of 4 records; a numeric source and a Group C/D record are still owed.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 4 sources, collection gate met (4 of 4) — analysis gate not met (0 numeric sources).** Groups A and B present; Groups C and D absent. Verified 2026-12-18.
