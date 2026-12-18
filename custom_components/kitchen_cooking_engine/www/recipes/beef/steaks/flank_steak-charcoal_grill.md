@@ -6,11 +6,12 @@ name: Flank Steak × Charcoal Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, C, D]
 -->
 # Flank Steak × Charcoal Grill — Recipe Temperature Research
 
 ## Cut profile
-Flank steak is a flat, thin muscle cut from the abdominal wall of the animal (the flank primal), with long, coarse muscle fibres running visibly along its length. The cut is lean, relatively tough, and has minimal intramuscular fat — it lacks the marbling of a ribeye but compensates with bold, beefy flavour. Charcoal grilling is the quintessential method for flank steak: the high, direct radiant heat from glowing embers creates a rapid, intense Maillard crust across the wide flat surface before the interior has time to overcook. Flank steak must be cooked quickly over very high heat and sliced thinly across the grain for tenderness — cooking it slowly defeats the purpose. Carryover is minimal in a thin flank steak, but because it is typically cooked over extremely high heat, the brief internal temperature rise after removal from the grill can bring the steak from medium-rare to medium if not watched carefully.
+Flank steak is a flat, thin muscle from the abdominal wall with long, coarse fibres visible across its face and almost no intramuscular fat. Charcoal grilling suits this shape: glowing embers give intense radiant heat that browns the broad, flat surfaces quickly, so the crust forms before the thin centre overcooks. The heat is also uneven and can flare, so the practical technique is a two-zone fire — sear over the coals, then move the steak to the cooler side if the surface colours too fast. Carryover is small in a thin steak, but the embers are hot enough that the last few degrees pass quickly; take the steak off early and rest it briefly. Slice thinly across the grain.
 
 ## Styckesprofil
 
@@ -143,6 +144,29 @@ Lägg den över direktvärmen, vänd en gång och flytta den åt sidan om ytan b
 
 ---
 
+---
+
+### 6. Grillad flankstek med krossad färskpotatis och jordgubbssalsa (Madeleine Landley, Svenskt Kött, Sweden)
+**Source**: Madeleine Landley, Svenskt Kött, *Grillad flankstek med krossad färskpotatis och jordgubbssalsa*, https://svensktkott.se/recept/grillad-flankstek-med-krossad-farskpotatis-och-jordgubbssalsa/ (fetched 2026-12-17; published 2024-06-14)
+**Culinary group**: D — Swedish (Svenskt Kött, Madeleine Landley)
+**Serves**: 4 · **Prep**: not stated separately · **Cook**: grill, time not stated · **Rest**: 10 min
+
+**Ingredients**
+- For the steak: 700–800 g flankstek, onion powder, chilli flakes, rapeseed oil, salt, black pepper
+- For the strawberry salsa: 200 g strawberries, 200 g baby plum tomatoes (about 10), ½ red onion, 20 mint leaves, 1 tbsp cold-pressed olive oil, salt, black pepper
+- For the crushed new potatoes: 800 g new potatoes, rapeseed oil, salt
+
+**Method**
+1. Make the salsa: hull and dice the strawberries and tomatoes, chop the red onion and mint, and mix with the oil, salt and pepper. Keep cool until serving.
+2. Cook the potatoes in salted water until soft, drain, crush gently in a roasting tin with oil and salt, and roast at 275 °C for 15–20 min until coloured.
+3. Trim the flank steak of any membrane, rub with oil and dust with onion powder, chilli flakes and salt.
+4. Light the grill. If using charcoal, wood or briquettes, put them at one end for a hotter and a cooler zone and wait for good embers.
+5. Put the steak on the grill and cook first over higher heat to colour it, then lower the heat or move it to the cooler side for indirect heat. Turn regularly.
+6. Grill until the internal temperature reaches 50 °C. Grind black pepper over at the end.
+7. Rest 10 min, then slice into 5 mm slices and season the cut surfaces with salt and pepper.
+
+**Pull / target**: **50 °C (122 °F)** internal, pulled about 2 °C below the final serving temperature; final serving temperature **not stated separately**. **What the source adds**: a Swedish charcoal-grill page (Group D) with explicit two-zone ember instructions and a 50 °C pull; the article notes meat rises about 2 °C after cooking and that the thermometer, not time, decides.
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -152,13 +176,19 @@ Lägg den över direktvärmen, vänd en gång och flytta den åt sidan om ytan b
 | Middle Eastern (Ottolenghi) | Medium-rare | 57–60 °C (135–140 °F) |
 | Japanese-Californian (Nobu) | Medium-rare | 54–57 °C (129–135 °F) |
 | Tex-Mex (Treviño) | Medium (*carne asada*) | 62–65 °C (144–149 °F) |
+| Sweden (Svenskt Kött) | Medium-rare (implicit; pull) | 50 °C pull; final not stated separately |
 
-The observed range is **54–65 °C (129–149 °F)**. Four of five traditions cluster at medium-rare (54–60 °C), with the Tex-Mex carne asada tradition deliberately running slightly higher at 62–65 °C. This reflects a genuine cultural difference: carne asada sliced for tacos is traditionally more cooked than a steakhouse flank steak. The core steakhouse and restaurant school consensus is firmly medium-rare at 54–60 °C. `recommended_doneness` is `medium_rare`.
+The observed range is **50–65 °C (122–149 °F)**. Four of the five earlier traditions cluster at medium-rare (54–60 °C), with the Tex-Mex carne asada tradition deliberately running slightly higher at 62–65 °C; the fetched Swedish record adds a 50 °C pull, about 2 °C below its unspecified final temperature. This reflects a genuine cultural difference: carne asada sliced for tacos is traditionally more cooked than a steakhouse flank steak. The core steakhouse and restaurant school consensus is firmly medium-rare at 54–60 °C. `recommended_doneness` is `medium_rare`.
 
 ## What makes this method special
 Charcoal grilling is the canonical method for flank steak because the cut requires the fastest, most intense possible heat to develop a crust before the thin, lean cross-section is overcooked. The radiant infrared heat from glowing charcoal embers is the most intense cooking heat available domestically and in outdoor cooking — significantly hotter than gas grill grates — and this intensity is exactly what a thin, flat, flavourful-but-lean flank steak needs. The hardwood smoke aromatics complement the beefy flavour of flank steak more than they do the milder flavour of a tenderloin cut. The mandatory rest and cross-grain slicing are as important as the cook — a flank steak improperly sliced with the grain becomes nearly unchewable regardless of doneness.
 
 ## Summary
-Charcoal-grilled flank steak is served medium-rare at 54–60 °C across four of five culinary traditions surveyed, with the Tex-Mex carne asada tradition deliberately targeting medium at 62–65 °C. The charcoal grill is the ideal method for this lean, flat cut because its intensity creates a crust before the interior overcooks — a critical requirement for a steak with no fat buffer. Slicing thinly against the grain is not optional: it is the technique that makes flank steak edible at any temperature.
+Charcoal-grilled flank steak is served medium-rare across the earlier records, with a 50–65 °C (122–149 °F) range once the fetched Swedish 50 °C pull is included; the Tex-Mex carne asada tradition deliberately targets medium at 62–65 °C. The charcoal grill is the ideal method for this lean, flat cut because its intensity creates a crust before the interior overcooks — a critical requirement for a steak with no fat buffer. The 2026-12-17 pass rewrote the copied profile for charcoal, added the fetched Swedish Svenskt Kött record (Group D) and kept records 1–5 as written. Slicing thinly against the grain remains the technique that makes flank steak edible at any temperature.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (Argentine, USA Texas, Middle Eastern, Japanese-Californian, Tex-Mex). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Swedish (`flankstek recept grill kol`) and English (`charcoal grilled flank steak recipe`). Accepted Madeleine Landley / Svenskt Kött Swedish flankstek (Group D). Rejected/not used: America's Test Kitchen charcoal-grilled flank steak (no named author, only salt and pepper, no probe figure); Girl Carnivore charcoal-grilled bavette (page defines bavette as bottom sirloin near the flank, so cut identity is ambiguous); pages without full ingredients or numbered steps.
+- **Limits:** record 6 gives a 50 °C pull but no separate final serving temperature; the profile is method-specific while records 1–5 remain cookbook reconstructions without fetched pages. Group B includes the Argentine record with doubt because South America is not named in the group definitions.
+
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Six records: records 1–5 are cookbook reconstructions accepted as written and not re-fetched on 2026-12-17; record 6 is a fetched Swedish page. Earlier check dated 2026-03-04T21:06:31Z.

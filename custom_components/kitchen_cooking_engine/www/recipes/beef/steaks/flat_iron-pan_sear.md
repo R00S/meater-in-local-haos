@@ -6,6 +6,7 @@ name: Flat Iron Steak × Pan Sear
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, D]
 -->
 # Flat Iron Steak × Pan Sear — Recipe Temperature Research
 
@@ -157,10 +158,17 @@ The observed pull-temperature range is 52–53 °C (126–127 °F), reflecting t
 
 ## What makes this method special
 
-Pan searing at maximum heat concentrates all the energy of the method in the first few minutes, driving the most intense Maillard reaction possible on a flat surface: caramelised proteins and browning sugars produce a crust with bitterness, depth and caramel notes that no gentler method achieves. The flat iron's fat content is a specific asset here — the intramuscular fat flows into the hot pan and joins the butter-basting cycle, creating a self-basting internal mechanism while the exterior crust forms. The cook must work precisely with a probe because the temperature window is narrow: at 260–280 °C pan surface temperatures the core can rise 10 °C in under 90 seconds. The frequent-flip technique (Kenji's method) reduces the grey band beneath the crust by distributing heat evenly, while the single-flip restaurant approach (Ramsay) prioritises crust depth on each face. Both are valid approaches for the flat iron's thickness.
+Pan searing at maximum heat concentrates all the energy of the method in the first few minutes, driving the most intense Maillard reaction possible on a flat surface: caramelised proteins and browning sugars produce a crust with bitterness, depth and caramel notes that no gentler method achieves. The flat iron's fat content is a specific asset here — the intramuscular fat flows into the hot pan and joins the butter-basting cycle, creating a self-basting internal mechanism while the exterior crust forms. The cook must work precisely with a probe because the temperature window is narrow: at 260–280 °C pan surface temperatures the core can rise 10 °C in under 90 seconds. The frequent-flip technique (Kenji's method) reduces the grey band beneath the crust by distributing heat evenly, while the single-flip restaurant approach (Ramsay) prioritises crust depth on each face. Both are valid approaches for the flat iron's thickness. Against the pan-fry leaf, the boundary is the heat level and finish: pan searing uses a screaming-hot pan and a short, crust-focused sear, while pan frying uses moderate-to-high heat, longer butter basting and often a pan sauce.
 
 ## Summary
 
-Pan searing is the pre-eminent restaurant method for flat iron steak: five traditions from the US, UK, Japan, Spain and Scandinavia all target medium-rare (55–57 °C / 131–135 °F), pulled at 52–53 °C (126–127 °F) to account for the aggressive carryover of a screaming-hot pan. The cut's marbling and even thickness make it ideal for the method — it sears confidently without curling, and the fat sustains the basting cycle. A probe is mandatory here because the cook window between perfect and overdone at maximum heat can be under two minutes.
+Pan searing is the pre-eminent restaurant method for flat iron steak: five traditions from the US, UK, Japan, Spain and Scandinavia all target medium-rare (55–57 °C / 131–135 °F), pulled at 52–53 °C (126–127 °F) to account for the aggressive carryover of a screaming-hot pan. The cut's marbling and even thickness make it ideal for the method — it sears confidently without curling, and the fat sustains the basting cycle. A probe is mandatory here because the cook window between perfect and overdone at maximum heat can be under two minutes. Group C remains open.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-07-14T12:00:00Z. Five source recipes from distinct culinary traditions (American, British/French restaurant, Japanese, Spanish, Nordic); probe instructions explicit for high-heat pan-sear use; all temperatures in °C and °F; carryover noted; recommended_doneness key `medium_rare` stated.
+## Collection status and search log
+
+- **Records:** 5 (López-Alt-inspired; Ramsay-inspired; Nobu-inspired; José Andrés-inspired; Redzepi-inspired). **Numeric sources:** 5; **non-numeric comparators:** 0.
+- **Groups:** A (Japanese), B (American, British/French, Spanish), D (Nordic); Group C open.
+- **Searched 2026-12-17** in Turkish, Arabic and English for pan-sear flat iron recipes, terms `flat iron steak tavada tarif`, `flat iron steak Turkish recipe pan sear`, `flat iron steak Arabic recipe`, `pan seared flat iron steak`. Accepted no new record. Rejected/not used: Turkish dana nuar and bonfile pages (different cut, no flat iron name), US pan-seared flat iron pages (Group B duplicate and no new tradition), Arabic steak pages without flat-iron cut identity or without quantities and numbered steps.
+- **Limits:** Group C open; no qualifying Turkish, Arabic, Persian or North African pan-sear flat-iron recipe found. The leaf's records were accepted as written and not re-fetched.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-17. Five full records, five numeric sources, consensus, special-method note, summary, search log and limits present.

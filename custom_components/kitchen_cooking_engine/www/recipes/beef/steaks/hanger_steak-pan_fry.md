@@ -6,6 +6,7 @@ name: Hanger Steak × Pan Fry
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, D]
 -->
 # Hanger Steak × Pan Fry — Recipe Temperature Research
 
@@ -152,6 +153,87 @@ I panna steks njurtappen på medelhög värme i smör, gärna med en krossad vit
 
 ---
 
+
+---
+
+### 7. Njurtapp med smashed potatoes och svampsås (Gröna gårdar, Sweden)
+**Source**: Gröna gårdar, *Njurtapp med smashed potatoes och svampsås*, https://gronagardar.se/blogs/recept/njurtapp-med-smashed-potatoes-och-svampsas (published 2026-06-02)
+**Serves**: 4 · **Prep**: not stated · **Cook**: about 45 min total · **Rest**: 10 min
+
+**Ingredients**
+- **Beef**: 800 g njurtapp; rapeseed oil and butter; salt; black pepper
+- **Smashed potatoes**: 4 portions baby potatoes; butter; a few sprigs fresh thyme; salt and pepper
+- **Mushroom sauce**: 100 g forest mushrooms; 2 shallots; a knob of butter; 3 dl whipping cream; salt; freshly ground black pepper
+
+**Method**
+1. Take the meat out so it becomes room-temperature. Heat the oven to 225 °C.
+2. Boil the potatoes until almost tender. While they cook, split the njurtapp lengthwise and cut away the sinew.
+3. Salt and pepper the meat. Put the boiled potatoes in a dish or on a tray and press them lightly with a fork; top with a knob of butter, fresh thyme, salt and pepper and roast until coloured.
+4. Chop the shallots and slice the mushrooms for the sauce.
+5. Brown the meat in rapeseed oil and butter, then baste it with butter to about 60 °C internal temperature, or to the doneness you want. You can also brown the meat in a pan and finish it in the oven.
+6. Rest the meat 10 minutes before serving.
+7. Brown the shallots and mushrooms in butter in the same pan as the njurtapp, add the cream and season with salt and pepper; simmer to the consistency you want.
+8. Slice the meat across the grain and serve with the potatoes and mushroom sauce.
+
+**Pull / target**: **about 60 °C internal temperature** (or desired doneness). Final serving temperature: **not stated separately**.
+
+**What the source adds**: a Swedish Group D pan-fry record with butter basting to about 60 °C, a 10-minute rest and an optional pan-then-oven finish; the recipe gives full quantities for potatoes and mushroom sauce.
+
+---
+
+### 8. Nyretapper (Holger Rørby Madsen, Madens Verden, Denmark)
+**Source**: Holger Rørby Madsen, Madens Verden, *Nyretapper – opskrift, stegetid og de gode tips*, https://madensverden.dk/nyretapper/ (published 2020-02-18, updated 2025-11-03)
+**Serves**: 4 · **Prep**: 1 hr · **Cook**: 10 min · **Rest**: 5 min
+
+**Ingredients**
+- 2 nyretapper (about 400 g each)
+- Olive oil
+- 50 g butter
+- 2 tbsp thyme leaves
+- 3 garlic cloves
+- Salt and freshly ground pepper
+
+**Method**
+1. Prepare the two nyretapper an hour before cooking: trim them as described on the page, season with salt and freshly ground pepper on all sides and let them rest on a plate at room temperature.
+2. Chop the thyme and finely slice the garlic.
+3. Heat a pan well; the nyretapper are cooked over high heat.
+4. Add a small splash of olive oil and brown the nyretapper on all sides, about 1 minute.
+5. Add the thyme and garlic, shake the pan a little, then add the 50 g butter in rough cubes and let it melt.
+6. Cook the nyretapper about 3–4 minutes per side depending on how red or cooked you want the meat, basting with the melted butter as you go.
+7. Rest 5 minutes on a cutting board, season with freshly ground pepper, slice thinly across the grain and serve with a little of the pan juices.
+
+**Pull / target**: **not stated by source** — time and basting only (about 3–4 minutes per side). Final serving temperature: **not stated separately (rest 5 minutes)**.
+
+**What the source adds**: a Danish Group D pan-fry record that browns the meat on high heat for about 1 minute, then adds butter, thyme and garlic and cooks 3–4 minutes per side with butter basting; no internal temperature is printed.
+
+---
+
+### 9. Nyretapper – Bedste tilberedning af stykket onglet (Søren Willadsen, Gastromad.dk, Denmark)
+**Source**: Søren Willadsen, Gastromad.dk, *Nyretapper – Bedste tilberedning af stykket onglet*, https://gastromad.dk/nyretapper (published 2014-02-06)
+**Serves**: 2 · **Prep**: 25 min · **Cook**: 35 min · **Rest**: 5 min
+
+**Ingredients**
+- 1 nyretapper
+- 4 baking potatoes
+- ¼ celeriac
+- 1 bunch mixed salad leaves
+- 1 tbsp olive oil
+- 1 tbsp white wine vinegar
+- ½ tbsp Dijon mustard
+- Oil and a couple of knobs of butter, for frying the meat
+- Salt and pepper
+
+**Method**
+1. Peel the potatoes and celeriac, cut into long sticks, boil until tender in plenty of water, about 5 minutes, drain well and fry in a deep pan of oil until golden.
+2. Mix the olive oil, vinegar and mustard at room temperature for the vinaigrette, season with salt and pepper and toss with the salad.
+3. If there is a sinew along the nyretapper, cut it off. Take the nyretapper out of the fridge at least 30 minutes before cooking and season with salt and pepper.
+4. Heat a pan to high heat, add a little oil and then a couple of knobs of butter. Fry the nyretapper 5–8 minutes on each side.
+5. Let it rest 5 minutes, then cut into pieces about 1.5 cm thick. Serve on the salad with the fries and béarnaise sauce.
+
+**Pull / target**: the page says to check the temperature so it does not exceed **54 °C (129 °F)** ("Man kan altid tjekke temperaturen på dem som ikke skal overstige 54 grader"); it prints no pull figure. Final serving temperature: **not stated separately (rest 5 minutes)**.
+
+**What the source adds**: a second Danish Group D pan-fry record, with a longer 5–8 minute per side cook in oil and butter, a 5-minute rest, a 54 °C ceiling for the meat and a full salad-and-fries plate.
+
 ## Temperature consensus
 
 | Record | Tradition | Doneness named | Pull | Served at |
@@ -162,11 +244,22 @@ I panna steks njurtappen på medelhög värme i smör, gärna med en krossad vit
 | 4. David Tanis | French bistro | *saignant* | 50–52 °C | 53–56 °C |
 | 5. April Bloomfield | American-British | medium-rare | 52–54 °C | 55–57 °C |
 | 6. French Cooking Academy | French home teaching | medium-rare as a ceiling | none printed | none printed |
+| 7. Gröna gårdar | Swedish | not named | about 60 °C internal | not stated separately (rest 10 min) |
+| 8. Holger Rørby Madsen | Danish | not named | none printed | none printed (rest 5 min) |
+| 9. Søren Willadsen | Danish | not named | do not exceed 54 °C | not stated (rest 5 min) |
 
-Five of the six records print a figure and they split cleanly by tradition: the French and British pull at **50–52 °C**, the
-American at **52–54 °C**, and no one serves above 57 °C. The sixth record, the only URL-bearing one in the leaf, prints no
-number at all and states the doneness as a ceiling — "do not cook it past medium rare" — and keeps the meat warm in a
-70–90 °C oven instead of resting it, which is the only figure in the leaf that is not a core temperature.
+Five of the six earlier records print a figure and they split cleanly by tradition: the French and British pull at **50–52 °C**,
+the American at **52–54 °C**, and no one serves above 57 °C. The sixth earlier record, the only URL-bearing one before this
+pass, prints no number at all and states the doneness as a ceiling — "do not cook it past medium rare" — and keeps the meat
+warm in a 70–90 °C oven instead of resting it. The 2026-12-17 pass added three Group D records: Gröna gårdar bastes to about
+60 °C and rests 10 minutes; Holger Rørby Madsen prints no internal temperature; Søren Willadsen gives a 54 °C ceiling
+("Man kan altid tjekke temperaturen på dem som ikke skal overstige 54 grader") and cooks 5–8 minutes per side with butter
+while Madsen cooks 3–4 minutes per side. The numeric band is unchanged at 50–54 °C pull and 53–57 °C serve.
+
+**Method boundary against pan searing**: pan frying here is a butter-based cook at moderate heat, 2–3 minutes or more per
+side, often with continuous basting and the pan used for a sauce. Pan searing (the separate leaf) is a hard, dry, smoking
+sear for a dark crust. The two Danish records start on high heat and then lower it and add butter; they are kept in pan fry
+because they finish in butter for several minutes and describe no dry-sear crust.
 
 ## What makes this method special
 
@@ -178,4 +271,22 @@ warm in a low oven rather than letting it cool on the counter.
 ## Summary
 
 Pan frying is the French and British route in this leaf, at a 50–52 °C pull and a 53–57 °C serve, and its one URL-bearing
-record prints none. Group B only; Groups A, C and D are missing.
+book-era record prints none. The 2026-12-17 pass added three Swedish and Danish Group D records (Gröna gårdar; Holger Rørby
+Madsen; Søren Willadsen), two of them numeric — Gröna gårdar at about 60 °C and Søren Willadsen with a 54 °C ceiling; the
+leaf now has nine records, seven numeric, across Groups B and D. Groups A and C remain open. Earlier records were accepted as written and not re-fetched.
+
+## Collection status and search log
+
+- **Collection:** records 1–6 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Swedish, Danish, Japanese, Korean and Turkish for pan-fried hanger steak. Accepted Gröna gårdar (Group D), Holger Rørby Madsen (Group D) and Søren Willadsen (Group D). Rejected/not used: Korean 10000recipe pan-fried 안창살 used pre-marinated packaged meat with no quantities for the marinade; Japanese and Turkish searches returned no qualifying pan-fried hanger recipe; larger Korean and Japanese hanger recipes found were grill or pan-sear dishes and belong in those leaves.
+- **Limits:** Groups A and C open; one new Danish record (Holger Rørby Madsen) prints no internal temperature and Søren Willadsen gives a 54 °C ceiling; the pan-fry versus pan-sear boundary is stated in the consensus section; records 1–6 are book or teaching citations.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `hanger_steak` |
+| Method slug | `pan_fry` |
+
+> ⚠️ **PARTIAL RESEARCH — Groups and numeric counts are recorded in the cut file.**

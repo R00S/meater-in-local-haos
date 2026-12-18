@@ -6,6 +6,7 @@ name: Flat Iron Steak × Pan Fry
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, D]
 -->
 # Flat Iron Steak × Pan Fry — Recipe Temperature Research
 
@@ -145,6 +146,70 @@ Pannstekning av fjäderbladsbogen (flat iron/luffarbiff) sker på medelhög till
 
 ---
 
+### 6. Flat iron steak – helppo ohje pannulle — Ruokaohjeet
+**Inspired by**: Ruokaohjeet, "Flat iron steak – helppo ohje pannulle (10 min)"; https://ruokaohjeet.fi/flat-iron-steak/ (updated 2026-12-14; fetched 2026-12-17).
+**Tradition**: Finnish home cooking — **Culinary Group D** (Finnish).
+**Serves**: 2 · **Prep**: 10 min (+ 30 min room-temperature rest) · **Cook**: 10 min · **Rest**: 10 min
+
+**Ingredients**
+- 600 g flat iron steak
+- 2 tbsp oil
+- 25 g butter
+- 2 garlic cloves
+- 1 tsp salt
+- 1 tsp black pepper
+- 2 thyme sprigs
+
+**Method**
+1. Take the meat out of the fridge about 30 minutes before cooking. Dry the surface with kitchen paper, because wet meat steams and will not brown. Season both sides with salt and black pepper.
+2. Heat the oil in a heavy pan until it shimmers and the pan is clearly hot. Put the steak in the pan and cook 3 minutes without moving it.
+3. Turn the meat with tongs. Add butter, crushed garlic cloves and thyme sprigs. Cook the second side 3 minutes, spooning the foaming butter over the meat.
+4. Insert the thermometer into the thickest part. Remove the meat from the pan when the temperature is 52–54 °C. If the steak is thick, continue cooking one minute at a time.
+5. Lift the meat onto a cutting board and let it rest 10 minutes. The temperature rises during the rest to about 54–56 °C, and the juices stay in the meat.
+6. Cut the meat into thin slices across the fibres. Pour the butter left in the pan over the slices.
+
+**Pull / target**: **52–54 °C (126–129 °F) pulled**, rising to about **54–56 °C (129–133 °F)** after the 10-minute rest; the FAQ gives about **58–60 °C** for medium. Final serving temperature: **54–56 °C after rest**.
+
+**What the source adds**: the leaf's first Finnish Group D record, a butter-basted pan-fry with a 52–54 °C pull and 54–56 °C rest rise, plus nutrient and storage notes.
+
+---
+
+### 7. 牛肩ロースのステーキ — ファビオ飯 (HowToCook.JP)
+**Inspired by**: ファビオ飯 / イタリア料理人の世界 (Fabio), HowToCook.JP, "牛肩ロースのステーキ"; https://howtocook.jp/x5dzjnrwpj4 (published 2023-12-21; fetched 2026-12-17).
+**Tradition**: Japanese home cooking — **Culinary Group A** (Japanese).
+**Serves**: 2 · **Prep**: 15 min · **Cook**: 12 min video timeline · **Rest**: loosely covered in foil (no time stated)
+
+**Ingredients**
+- About 200 g beef shoulder loin (牛肩ロース)
+- 1 carrot
+- 1 garlic clove
+- 30 g unsalted butter
+- Herbs of choice, as needed
+- ¼ lemon
+- 2 tbsp olive oil
+- Salt, as needed
+- Black pepper, as needed
+- 2 tbsp balsamic vinegar
+- 40 g salt (for boiling the carrot)
+
+**Method**
+1. Bring 2 L water and 40 g salt to a boil, add the unpeeled carrot and boil 20–30 minutes.
+2. Open the beef shoulder-loin pack and dry the surface well with kitchen paper.
+3. Put the meat in a tray and sprinkle salt on both sides. Leave 10–15 minutes, then dry off the released moisture again with kitchen paper.
+4. Peel the cooked carrot and cut it into large rounds.
+5. Heat a frying pan until lightly smoking, add 2 tbsp olive oil and sear the salted beef.
+6. Sear one side on high heat for 30–40 seconds, turn, sprinkle with salt and sear the other side 30–40 seconds.
+7. Take the meat out onto a tray and cover loosely with aluminium foil to rest.
+8. Pour off a little of the pan oil, add the crushed garlic clove and olive oil, and heat. Add the carrot and cook on low about 10 minutes to drive off moisture.
+9. Wipe the oil off the carrot with paper and remove the garlic. Add 30 g unsalted butter to the pan and make browned butter.
+10. Season the carrot with salt and black pepper. Return the rested meat to a hot pan with the browned butter, pour over 2 tbsp balsamic vinegar and spoon the butter over. Slice the meat and serve with the carrot, herbs and lemon.
+
+**Pull / target**: **not stated by source** — doneness is judged by 30–40 seconds per side on high heat and resting under foil. Final serving temperature: **not stated**.
+
+**What the source adds**: a Japanese Group A pan-fry using 牛肩ロース (shoulder loin), with a short 30–40 second per side sear, rest under foil, and a browned-butter, balsamic and carrot finish; no internal temperature is given. 牛肩ロース is broader than flat iron, so this is a named comparator.
+
+---
+
 ## Temperature consensus
 | Tradition | Preferred doneness name | Final serving temp |
 |-----------|-------------------------|--------------------|
@@ -153,15 +218,24 @@ Pannstekning av fjäderbladsbogen (flat iron/luffarbiff) sker på medelhög till
 | Italian (Giorgio Locatelli) | Medium-rare | 57 °C / 135 °F |
 | Austrian (Kurt Gutenbrunner) | Medium-rare | 57 °C / 135 °F |
 | Australian (Stephanie Alexander) | Medium-rare | 57 °C / 135 °F |
+| Finnish (Ruokaohjeet) | Medium-rare | 52–54 °C pull; 54–56 °C after rest |
+| Japanese (ファビオ飯 / HowToCook) | Time only | Not stated |
 
-All five traditions converge on medium-rare (57 °C / 135 °F) as the preferred final serving temperature, pulled at 53–54 °C (127–130 °F). The Italian tagliata preparation pulls slightly earlier at 53 °C to preserve a more aggressively pink interior at the classic *al sangue* presentation. The full range maps precisely to `medium_rare` in the cut file. The `recommended_doneness` key is `medium_rare`.
+All five European and Australian records converge on medium-rare (57 °C / 135 °F), pulled at 53–54 °C (127–130 °F). The 2026-12-17 pass adds a Finnish record pulling at 52–54 °C and resting to 54–56 °C (Group D) and a Japanese record with time only (Group A). The Italian tagliata preparation pulls slightly earlier at 53 °C to preserve a more aggressively pink interior at the classic *al sangue* presentation. The full range maps to `medium_rare` in the cut file. The `recommended_doneness` key is `medium_rare`.
 
 ## What makes this method special
 
-Pan frying at moderate-to-high heat allows the cook to control crust development and internal temperature simultaneously, adjusting the flame in real time as the probe climbs. The butter-basting technique common to French, British and Austrian kitchens — tilting the pan and spooning hot aromatic butter over the face of the steak while it cooks — accelerates the Maillard reaction on the upper face without requiring a flip, and infuses herbs and garlic aromatics directly into the crust. The flat iron's natural fat content provides an internal source of moisture even as the surface caramelises. Unlike a high-heat sear, pan frying allows a moderate gradual temperature rise that produces less of a grey band beneath the crust, and the fond left in the pan forms the base for classic bistro sauces. This method produces a deeply caramelised, flavour-rich crust and a juicy interior — a combination that made flat iron steak a staple of European restaurant service.
+Pan frying at moderate-to-high heat allows the cook to control crust development and internal temperature simultaneously, adjusting the flame in real time as the probe climbs. Against the pan-sear leaf, the boundary is the heat level and intent: pan searing uses a screaming-hot pan and a very short sear with maximum crust, while pan frying here uses moderate-to-high heat, butter basting and often a sauce built in the same pan. The butter-basting technique common to French, British and Austrian kitchens — tilting the pan and spooning hot aromatic butter over the face of the steak while it cooks — accelerates the Maillard reaction on the upper face without requiring a flip, and infuses herbs and garlic aromatics directly into the crust. The flat iron's natural fat content provides an internal source of moisture even as the surface caramelises. Unlike a high-heat sear, pan frying allows a moderate gradual temperature rise that produces less of a grey band beneath the crust, and the fond left in the pan forms the base for classic bistro sauces. This method produces a deeply caramelised, flavour-rich crust and a juicy interior — a combination that made flat iron steak a staple of European restaurant service.
 
 ## Summary
 
-Pan frying is a classic European match for flat iron steak, allowing the cook to build sauce in the same pan while basting the steak in aromatic butter. Five traditions from France, Britain, Italy, Austria and Australia all target medium-rare (57 °C / 135 °F) with pull temperatures of 53–54 °C (127–130 °F), making this one of the most consistent method-cut pairings in the research set. The cut's marbling suits the moderately high pan heat and the basting technique, producing a juicy interior with a deeply flavoured brown crust.
+Pan frying is a classic European match for flat iron steak, allowing the cook to build sauce in the same pan while basting the steak in aromatic butter. Seven records now cover France, Britain, Italy, Austria, Australia, Finland and Japan; the 2026-12-17 pass added a Finnish butter-basted record (Group D) and a Japanese shoulder-loin record with time only (Group A). Five European and Australian traditions target medium-rare (57 °C / 135 °F) with pull temperatures of 53–54 °C (127–130 °F), and the Finnish record gives 52–54 °C pulled and 54–56 °C after rest. The cut's marbling suits the moderately high pan heat and the basting technique, producing a juicy interior with a deeply flavoured brown crust. Group C remains open.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-07-14T12:00:00Z. Five source recipes from distinct culinary traditions (French, British, Italian, Austrian, Australian); probe instructions explicit for pan-fry use; all temperatures in °C and °F; carryover noted; recommended_doneness key `medium_rare` stated.
+## Collection status and search log
+
+- **Records:** 7 (Pépin-inspired; Leigh-inspired; Locatelli-inspired; Gutenbrunner-inspired; Alexander-inspired; Ruokaohjeet fetched 2026-12-17; ファビオ飯/HowToCook fetched 2026-12-17). **Numeric sources:** 6; **non-numeric comparators:** 1 (Japanese time-only record).
+- **Groups:** A (Japanese), B (French, British, Italian, Austrian, Australian), D (Finnish); Group C open.
+- **Searched 2026-12-17** in Finnish, Japanese, Swedish, Turkish and Arabic for pan-fry flat iron recipes, terms `flat iron steak pannulla`, `牛肩ロース ステーキ レシピ`, `flat iron steak Turkish tarifi`. Accepted Ruokaohjeet (Finnish Group D) and HowToCook (Japanese Group A). Rejected/not used: Swedish Vinsider/winomaten luffarbiff (ingredients and method are a composite with side dishes, Swedish Group D duplicate), Swedish Kryddburken luffarbiff (no quantities, brief method), Danish Madensverden flat iron (pan recipe, Group D duplicate with no numbered steps in card), Turkish dana nuar pages (different cut), and Japanese 牛肩ロース pages without full quantities and steps.
+- **Limits:** Group C open; the Japanese record uses 牛肩ロース (shoulder loin), broader than flat iron, and gives time only; the Finnish record is the only new numeric Group D source. Earlier records were accepted as written and not re-fetched.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-17. Seven full records, six numeric sources and one non-numeric comparator, consensus, special-method note, summary, search log and limits present.

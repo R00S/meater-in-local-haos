@@ -6,6 +6,7 @@ name: Picanha × Oven Roast
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, C, D]
 -->
 # Picanha × Oven Roast — Recipe Temperature Research
 
@@ -127,6 +128,94 @@ Ugnsstekning passar hel picanha särskilt bra som omvänd stekning: 120–140 °
 
 ---
 
+### 6. ピッカーニャ・ローストビーフ (Meat Express, Japan)
+**Source**: Meat Express, "ピッカーニャ・ローストビーフとタコスのレシピ", https://meatexpress.jp/ja/%E3%83%94%E3%83%83%E3%82%AB%E3%83%BC%E3%83%8B%E3%83%A3%E3%83%BB%E3%83%AD%E3%83%BC%E3%82%B9%E3%83%88%E3%83%93%E3%83%BC%E3%83%95%E3%81%A8%E3%82%BF%E3%82%B3%E3%82%B9%E3%81%AE%E3%83%AC%E3%82%B7%E3%83%94 (published 2024-07-29, fetched 2026-12-18)
+**Group**: A (Japanese)
+**Serves**: not stated · **Prep**: not stated · **Cook**: about 30 min in the oven after searing · **Rest**: 10 min
+
+**Ingredients**
+- 1 kg picanha block (ピッカーニャブロック 1kg)
+- coarse salt
+- black pepper
+- olive oil, 1/2 tbsp
+
+**Method**
+1. If the picanha has an irregular shape, tie it with kitchen twine so it slices evenly after roasting.
+2. Season the whole picanha generously all over with coarse salt and black pepper.
+3. Heat the oven to 160 °C. Heat a frying pan over high heat and add 1/2 tbsp olive oil. Put the picanha in the pan fat-side down and sear for 1 minute 30 seconds until the fat is golden and crisp. Flip and sear the other side for 30 seconds.
+4. Move the seared picanha to a foil-lined baking tray. Roast in the preheated oven for about 30 minutes, or until the internal temperature reaches 50 °C (medium-rare); use a meat thermometer.
+5. Rest the roast for 10 minutes. Slice thinly against the grain. Adjust salt if needed. Serve with chimichurri or garlic butter sauce.
+6. A taco variation follows on the same page using the sliced roast; it is not part of this oven record.
+
+**Temperature guidance**: oven 160 °C, sear 1 min 30 s fat side + 30 s other side, pull at 50 °C (medium-rare), rest 10 min. No separate serving temperature printed.
+
+**What the source adds**: a Japanese sear-then-oven picanha roast, numeric at 50 °C medium-rare, and the first Group A record in this leaf.
+
+---
+
+### 7. Pikanya (Picanha) Tarifi (Gökhan Şef, Tarif Dolabı, Turkey)
+**Source**: Gökhan Şef, "Pikanya (Picanha) Tarifi", Tarif Dolabı, https://www.tarifdolabi.com/2024/07/16/picanha-tarifi (published 2024-07-16, fetched 2026-12-18)
+**Group**: C (Turkish)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 20–30 min · **Rest**: 10 min
+
+**Ingredients**
+- 1 kg picanha (dana nuar, with the fat layer on)
+- 1 tsp coarse sea salt
+- 1 tsp freshly ground black pepper
+- 1 tbsp olive oil (optional)
+
+**Method**
+1. Take the meat from the fridge and let it stand at room temperature for 20–30 minutes so it cooks more evenly.
+2. Put the meat fat-side up on a board. Rub both sides with sea salt and freshly ground black pepper. Rub with a little olive oil if a richer flavour is wanted.
+3. For the oven: preheat the oven to 200 °C. Put the picanha in an ovenproof pan or tray and cook on the middle rack for 20–30 minutes. For medium, the internal temperature should be about 60 °C.
+4. Rest the picanha for 10 minutes under aluminium foil.
+5. Slice into thin slices and serve.
+
+**Temperature guidance**: oven 200 °C, 20–30 min, internal about 60 °C for medium, rest 10 min. No separate serving temperature printed.
+
+**What the source adds**: a Turkish home recipe using the name *pikanya* and *dana nuar*, with a numeric 60 °C medium oven target; it gives the first Group C record in this leaf. The page also prints a grill option (high heat, fat side down, 10–15 minutes per side); only the oven method is recorded here.
+
+---
+
+### 8. Grillad eller ugnsstekt picanha med smashed potatoes (Gårdssällskapet, Sweden)
+**Source**: Gårdssällskapet, "Grillad eller ugnsstekt picanha med smashed potatoes och andra tillbehör", https://www.gardssallskapet.se/kottguiden/recept/grillad-picanha (published 2023-07-04, fetched 2026-12-18)
+**Group**: D (Swedish)
+**Serves**: 4 · **Prep**: not timed · **Cook**: about 1.5 h total (meat at 125 °C) · **Rest**: wrapped in foil, not timed
+
+**Ingredients**
+- Meat: 1 picanha, about 1 kg; 1 garlic clove; thyme; salt
+- Potatoes: 8 firm potatoes; 1 dl finely grated parmesan; butter for dotting; flaky salt; black pepper
+- Asparagus: 1 bunch green asparagus; 1 dl finely grated parmesan; flaky salt and pepper; melted butter
+- Tomatoes: 250 g cherry tomatoes, halved; 2 garlic cloves, sliced; 1 tbsp balsamic vinegar
+
+**Method**
+1. Bring the meat out in good time so it reaches room temperature. Score the fat cap and salt it.
+2. Boil the potatoes until soft in lightly salted water.
+3. Set the oven to 125 °C.
+4. Pat the meat dry and heat olive oil in a frying pan.
+5. Fry the meat fat-cap down for a few minutes, turn and fry the other side.
+6. Add butter, a garlic clove and thyme.
+7. Fry for another minute.
+8. Put everything in an oven dish and insert a meat thermometer.
+9. Let the meat reach 57 °C.
+10. Wrap it in foil and rest.
+11. Raise the oven temperature to 250 °C.
+12. Smash the boiled potatoes with a spoon or potato masher.
+13. Top with parmesan, butter, flaky salt and pepper.
+14. Put the potatoes in the oven for about 20 minutes until coloured.
+15. Cut the woody ends off the asparagus.
+16. Fry it soft in plenty of butter and sprinkle with parmesan before serving, or grill it and brush with melted butter.
+17. Halve the tomatoes and slice the garlic; heat olive oil in a pan and fry them soft.
+18. Drizzle with balsamic vinegar.
+19. When the meat has rested, slice it against the muscle fibres.
+20. Serve the meat with potatoes, tomatoes, asparagus and béarnaise sauce.
+
+**Temperature guidance**: oven 125 °C until the core reaches 57 °C, then wrapped in foil to rest; no rest time and no separate serving temperature printed. The side dishes bake at 250 °C for about 20 minutes.
+
+**What the source adds**: a Swedish sear-then-low-oven picanha at 57 °C, using the name *picanha* with Swedish sides; it gives the first Group D record in this leaf. The page title offers grilled or oven-baked picanha; the oven steps (3–10) are recorded here. The source uses olive oil in the method (step 4) and butter (step 6) without amounts in the ingredient list; it gives no rest time or serving temperature.
+
+---
+
 ## Temperature consensus
 
 | Record | Tradition | Doneness named | Pull | Served at |
@@ -136,10 +225,14 @@ Ugnsstekning passar hel picanha särskilt bra som omvänd stekning: 120–140 °
 | 3. Heston Blumenthal | British | medium-rare | 48–50 °C from a 120 °C oven | 54–56 °C |
 | 4. Neil Perry | Australian | medium-rare | 52–54 °C | 55–57 °C |
 | 5. Donna Hay | Australian | medium-rare | 52–54 °C | 55–57 °C |
+| 6. Meat Express | Japanese | medium-rare | 50 °C | not stated separately |
+| 7. Gökhan Şef / Tarif Dolabı | Turkish | medium | about 60 °C target in the oven | not stated separately |
+| 8. Gårdssällskapet | Swedish | not named, 57 °C | 57 °C in the oven | not stated separately |
 
 Three records pull at **52–54 °C** and serve at 55–57 °C. The two that pull at 48–50 °C do it because a sear follows, and
-ATK states both numbers — 48–50 °C if the roast is seared afterwards, 52–54 °C if it is not. Nothing in the leaf targets
-above 57 °C.
+ATK states both numbers — 48–50 °C if the roast is seared afterwards, 52–54 °C if it is not. The 2026-12-18 records add a
+50 °C Japanese pull, a 60 °C Turkish medium target and a 57 °C Swedish pull, so the numeric pull/target range is 48–60 °C;
+where a serving figure is printed it is 54–57 °C. Nothing in the leaf targets above 60 °C.
 
 ## What makes this method special
 
@@ -149,5 +242,29 @@ cap face down last for the crackling the cut is known for.
 
 ## Summary
 
-Oven roasting runs 48–54 °C at the pull and 54–57 °C on the plate, with the lower pulls tied to a sear. Group B only; Groups
-A, C and D are missing.
+Oven roasting runs 48–60 °C at the pull or target and 54–57 °C on the plate where stated, with the lower pulls tied to a sear.
+The 2026-12-18 pass added three fetched records: Meat Express Japanese sear-then-oven (Group A, 50 °C), Gökhan Şef /
+Tarif Dolabı Turkish oven (Group C, 60 °C medium) and Gårdssällskapet Swedish sear-then-low-oven (Group D, 57 °C), bringing
+the leaf to eight records, all numeric and all four groups. Earlier records were accepted as written and not re-fetched.
+
+## Method boundary
+
+This leaf covers sear-then-oven and oven-then-sear (reverse sear) recipes, including a brief stovetop sear used only to
+finish the crust after roasting. Recipes cooked entirely in the pan belong in `picanha-pan_sear.md`; grill and charcoal
+recipes sit in their own leaves. The Turkish record prints an alternative grill method that is not recorded here.
+
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-18. Searched 2026-12-18 in Japanese, Turkish and Swedish for missing groups. Accepted Meat Express Japanese ピッカーニャ・ローストビーフ (Group A, 50 °C), Gökhan Şef / Tarif Dolabı Turkish pikanya (Group C, 60 °C medium) and Gårdssällskapet Swedish ugnsstekt picanha (Group D, 57 °C). Rejected/not used: Japanese picanha taco pages with no oven temperature; Turkish guide pages without quantities; Swedish picanha pages using pork or lacking numbered steps; no qualifying non-numeric oven comparator found.
+- **Limits:** no non-numeric oven comparator; record 7 gives an oven target of about 60 °C and also prints a grill option not recorded here; record 8 uses olive oil and butter in the method without ingredient amounts and gives no rest time or serving temperature; records 1–5 are book citations without URLs. The 2026-12-18 method sweep found air-frying and sous-vide leads, while slow cooking and rotisserie returned no qualifying record; no new method was fetched to four records, so `cooking_methods_researched` stays 0.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `picanha` |
+| Method slug | `oven_roast` |
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-18. 8 records (8 numeric, 0 non-numeric); `## Cut profile`, `## Styckesprofil`, `## Source recipes`, `## Temperature consensus`, `## What makes this method special`, `## Summary`, `## Method boundary`, `## Collection status and search log`, `## Tree position`; every new record has URL, fetch date, group, quantities, numbered steps, a temperature guidance line where stated, and a closing `---`; `culinary_groups: [A, B, C, D]` matches the records.

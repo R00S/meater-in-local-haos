@@ -89,9 +89,8 @@ class CatalogLocalizationTests(unittest.TestCase):
             cls.generated_panel = panel_path.read_text(encoding="utf-8")
 
     def test_canonical_cut_names_have_danish_parity(self) -> None:
-        # 193 after roe deer (3 cuts) and pheasant (2 cuts) were added on 2026-12-04,
-        # and pheasant_leg in the 0.10.7.4 research pass on 2026-12-06.
-        self.assertEqual(len(self.overviews), 193)
+        # 194 after rainbow_trout was added on 2026-12-18.
+        self.assertEqual(len(self.overviews), 194)
         missing = [
             str(path.relative_to(ROOT))
             for path, data in self.overviews
@@ -106,14 +105,13 @@ class CatalogLocalizationTests(unittest.TestCase):
         cuts = [cut for cut_type in cut_types for cut in cut_type["cuts"]]
 
         self.assertEqual(len(categories), 7)
-        self.assertEqual(len(meats), 37)
-        # 49 since mutton (får) moved from the one "Mutton" group to Kotletter/Stekar,
-        # matching how the lamb cuts are grouped.
-        self.assertEqual(len(cut_types), 51)
-        # 41: "Mutton" is no longer a live grouping (får uses Kotletter/Stekar).
-        self.assertEqual(len({cut_type["name"] for cut_type in cut_types}), 43)
-        # 193 after roe deer and pheasant were added on 2026-12-04, and pheasant_leg on 2026-12-06.
-        self.assertEqual(len(cuts), 193)
+        self.assertEqual(len(meats), 40)
+        # 54 after the fish tree was split into eight culinary groups on 2026-12-18.
+        self.assertEqual(len(cut_types), 54)
+        # 46 after the fish tree split replaced Salmon and White Fish with five new groups.
+        self.assertEqual(len({cut_type["name"] for cut_type in cut_types}), 46)
+        # 194 after rainbow_trout was added on 2026-12-18.
+        self.assertEqual(len(cuts), 194)
 
         for collection in (categories, meats, cut_types, cuts):
             self.assertTrue(all(item.get("name_da") for item in collection))
@@ -148,8 +146,8 @@ class CatalogLocalizationTests(unittest.TestCase):
         )
 
         protein_cuts = [cut for cuts in self.protein_subcats.values() for cut in cuts]
-        # 166 after roe deer and pheasant were added on 2026-12-04, and pheasant_leg on 2026-12-06.
-        self.assertEqual(len(protein_cuts), 166)
+        # 167 after rainbow_trout was added on 2026-12-18.
+        self.assertEqual(len(protein_cuts), 167)
         self.assertTrue(all(cut.get("name_da") for cut in protein_cuts))
         self.assertEqual(set(self.protein_labels_da), set(self.protein_subcats))
         self.assertTrue(all(self.protein_labels_da.values()))

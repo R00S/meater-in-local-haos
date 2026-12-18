@@ -6,6 +6,7 @@ name: Mackerel × Oven Bake
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [A, B, C, D]
 -->
 # Mackerel × Oven Bake — Recipe Temperature Research
 
@@ -181,14 +182,15 @@ the rest of the cut is built around. The takeaway for a cook: the oven gives you
 first whether you want the Swedish barely-set result or a fully set, flaking fillet, because those
 are two different temperatures, not two descriptions of the same one.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-10-25. All mandatory sections present in correct order. Four
-> fetched, citable source recipes from four distinct culinary traditions, one in each group —
-> Japanese (Group A), British (B), Turkish (C, a genuine mackerel primary) and Swedish (D) — with
-> full ingredients and quantities and numbered method steps. Each source carries an explicit
-> probe/endpoint line; three record a published absence and the Swedish source records a measured
-> 52 °C. Cut profile is method-specific and carries no invented temperatures; the *Styckesprofil*
-> matches. Temperature consensus table covers all four sources, states the observed range as the
-> single point 52 °C, and explains why it cannot be mapped to a doneness key or used as an override.
-> What makes this method special addresses the physics of the three tray forms. Data applied bullet
-> list is actionable and explicitly declines to adopt the 52 °C figure. Summary is ≤4 sentences and
-> does not restate the table.
+## Method boundary
+
+Oven-baked mackerel in a set-temperature oven belongs here. Top-heat broiling belongs in `mackerel-oven_broil.md`; whole fish roasted over vegetables belongs in `mackerel-oven_roast.md`. The 52 °C Swedish endpoint is kept as stated; it is not an override of the 63 °C safe floor.
+
+## Collection status and search log
+
+- **Records:** 4; **numeric sources:** 1 (Allt om Mat Swedish 52 °C); **non-numeric comparators:** 3.
+- **Groups:** A (Just One Cookbook Japanese), B (BBC Good Food British adaptation of chermoula), C (Yemek Turkish), D (Allt om Mat Swedish).
+- **Limits:** the 52 °C endpoint is below the 63 °C safe floor and is recorded as published, not recommended; other three sources state no internal temperature.
+- Searched 2026-12-18 in English, Swedish, Danish, German, Russian, Chinese, Japanese, Turkish, Italian and French for new mackerel records; new sources fetched 2026-12-18. Earlier records are accepted as written and were not re-fetched.
+
+✅ **CONFORMS TO TOR** — 4 records, 1 numeric (Swedish Allt om Mat 52 °C oven door-open point), Groups A, B, C, D.

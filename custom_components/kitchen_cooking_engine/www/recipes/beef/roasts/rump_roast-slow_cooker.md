@@ -6,6 +6,7 @@ name: Rump Roast × Slow Cooker
 category: beef
 meat: cow
 cut_type: Roasts
+culinary_groups: [B, D]
 rest_time_min: 15
 rest_time_max: 30
 carryover_temp_c: 5
@@ -14,17 +15,19 @@ carryover_temp_c: 5
 
 ## Cut profile
 
-The slow cooker does to rump what a covered pot does, only more so, and the four pages below split into
-two groups that do not agree on what the dish should be. The American pages cook a 1.4–2.3 kg joint on
-low for eight to ten hours and want it to shred; they state 190–205 °F (88–96 °C) inside for that, and one
-of them accepts 145 °F as the minimum only because that is the food-safety floor, not the texture target.
-The British page cooks a 1 kg rolled topside — the same muscle group under the British name — for five
-hours on low with wine and stock, and gives 50 °C, 60 °C and 70 °C as rare, medium and well done, which
-is a roast beef result, not a pulled one.
+The slow cooker does to rump what a covered pot does, only more so, and the five pages below split into
+three positions. The American pages cook a 1.4–2.3 kg joint on low for eight to ten hours and want it to
+shred; they state 190–205 °F (88–96 °C) inside for that, and one of them accepts 145 °F as the minimum
+only because that is the food-safety floor, not the texture target. The British page cooks a 1 kg rolled
+topside — the same muscle group under the British name — for five hours on low with wine and stock, and
+gives 50 °C, 60 °C and 70 °C as rare, medium and well done, which is a roast beef result, not a pulled
+one. The fifth record, a Swedish sjömansbiff in the slow cooker, layers thin slices of rump with potato
+and onion in porter for six hours and states no internal temperature at all.
 
 That split is the honest content of this leaf. A lean, tight-grained joint in a slow cooker will reach
 either end, and which one the cook gets depends on the hours, not on the machine: five hours gives
-sliceable beef, nine hours gives shreds. Both are in the collection and both are labelled.
+sliceable beef, nine hours gives shreds. Both are in the collection and both are labelled; the Swedish
+layered dish is kept as a non-numeric comparator.
 
 ## Styckesprofil
 
@@ -133,11 +136,43 @@ beror på timmarna, inte på maskinen. Sonden sätts i mitten av steken, borta f
 
 ---
 
+### 5. Sjömansbiff in Slow Cooker — Swedish Sailor's Beef (Drygast, Food by Drygast)
+**Inspired by**: Drygast, "Sjömansbiff in slow cooker", Food by Drygast, https://foodbydrygast.com/en/recipe/sjomansbiff_slow_cooker (published 2 October 2022; fetched 2026-12-17).
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 360 min (6 h on low) · **Rest**: not stated
+
+**Ingredients**
+- 600 g beef rump, cut into thin slices
+- 50 g butter (80% fat)
+- 800 g potatoes, peeled and sliced about 0.5 cm thick
+- 400 g (4 pcs) yellow onion, roughly chopped
+- 4 g (1 tsp) dried thyme
+- 4 g (4 pcs) bay leaves
+- 10 g (1) beef bouillon cube
+- 200 g (2 dl) water
+- 330 g (3.3 dl) porter beer
+- 12 g (2 tsp) salt
+- 12 g (2 tsp) black pepper
+
+**Method**
+1. Peel and slice the potatoes about 0.5 cm thick and keep them in a bowl of water.
+2. Brown the thin beef slices in batches in a frying pan with some of the butter; set aside.
+3. Fry the chopped onion in the same pan with the rest of the butter, dissolving the bouillon cube in a little water in the pan if wanted; set aside.
+4. Layer potato, onion and beef alternately in the slow cooker, starting and finishing with potato.
+5. Add the remaining ingredients and cook on the low setting for 6 hours. Insert a probe into the centre of the beef layer before cooking. **Pull temperature: not stated by source.** The source's cue is that the meat is tender and the potatoes are perfect after 6 hours. Final serving temperature: **not stated by source**.
+6. Serve as is or with cooked vegetables or pickled cucumber; garnish with parsley.
+
+**What the source adds**: the leaf's first Group D record and its first Swedish recipe — a layered sjömansbiff of thin-sliced rump, potato and onion cooked with porter for 6 hours, with no internal temperature; the author notes rump is interchangeable with inside/outside round or beef knuckle here.
+
+---
+
 ## Temperature discussion
 
-Two positions, both sourced. The shredding position: 8–10 hours on low, 88–96 °C inside, fall-apart.
+Three positions, all sourced. The shredding position: 8–10 hours on low, 88–96 °C inside, fall-apart.
 The roasting position: 5 hours on low for a 1 kg joint, 50 / 60 / 70 °C for rare, medium and well done,
-rested 30 minutes. Allrecipes sits between them with 9–10 hours and 63 °C as a minimum.
+rested 30 minutes. Allrecipes sits between them with 9–10 hours and 63 °C as a minimum. The Swedish
+sjömansbiff is a third route — thin-sliced rump layered with potato and onion in porter for 6 hours — and
+states no internal temperature.
 
 | Source | Setting and time | Stated internal temperature |
 |---|---|---|
@@ -145,10 +180,37 @@ rested 30 minutes. Allrecipes sits between them with 9–10 hours and 63 °C as 
 | Slow Cooker Club (British) | low 5 h or high 3 h, 1 kg topside | **50 / 60 / 70 °C** for rare, medium, well done |
 | Taste of Home (American) | low about 8 h | none |
 | Allrecipes (American) | low 9–10 h | **at least 145 °F / 63 °C**, a safety floor |
+| Drygast, Food by Drygast (Swedish) | low 6 h, 600 g beef rump layered with potato and onion | none |
 
 **Consensus**: **low heat, five hours for sliceable beef to eight or ten hours for shreds, with the
-temperature rising the whole time.** The leaf states the split instead of averaging it, and it records
-that no source gives a slow cooker's own temperature because the machine sets it.
+temperature rising the whole time.** The leaf states the split instead of averaging it, the Swedish
+six-hour layered dish is recorded as a non-numeric comparator, and it records that no source gives a
+slow cooker's own temperature because the machine sets it. Groups: B, D; Groups A and C remain open.
+
+## What makes this method special
+
+The slow cooker is a sealed, moist, low-temperature environment: it cannot brown the surface, but it
+holds the lean rump joint in its own steam and liquid for hours, so the modest connective tissue softens
+and the grain becomes sliceable or shreddable depending on time. The American pages use that to turn the
+joint into pulled beef, while the British page pulls it out at five hours for rare-to-medium roast-beef
+slices, and the Swedish sjömansbiff layers thin slices with potato and onion so the starch and meat cook
+together in one pot. The cook trades a crust for convenience and a sauce built from the collected juices;
+a quick sear or a few minutes under the grill restores colour when wanted.
+
+## Summary
+
+A slow cooker turns lean rump into either sliceable roast beef or fall-apart shreds, and the records show
+that the difference is mostly time: about five hours on low gives slices, eight to ten gives shreds. It
+is a convenient match for a cut that dries out in dry heat, but it sacrifices the brown crust, so a sear
+or a finish under the grill helps. The leaf keeps the sliceable and shredded positions separate and adds
+the Swedish layered sjömansbiff as a non-numeric route.
+
+## Collection status and search log
+
+- **Records:** 5 (4 American/British, 1 Swedish). **Numeric sources:** 3 (The Carefree Kitchen, Slow Cooker Club, Allrecipes); **non-numeric comparators:** 2 (Taste of Home, Drygast).
+- **Groups:** B (American/British), D (Swedish); Groups A and C open.
+- **Searched 2026-12-17** in Japanese (`スロークッカー 牛もも肉`), Chinese (`慢炖锅 牛臀肉`), Turkish (`yavaş pişirici dana but`), German (`Schongarer Rinderbraten`) and English for slow-cooker rump/topside recipes. Accepted the Swedish Food by Drygast sjömansbiff (Group D). Rejected/not used: German quick-german-recipes "Rinderschmorbraten im Schongarer" is German (Group B, already represented) and its ingredient is beef roast without a rump-specific cut; Japanese, Chinese and Turkish searches returned no qualifying rump/topside slow-cooker recipe; Korean slow-cooker beef uses chuck cubes, not rump.
+- **Limits:** Record 5 was fetched 2026-12-17; earlier records 1–4 are accepted as written and were not re-fetched in this pass. No Group A or Group C slow-cooker rump recipe with full ingredients and numbered steps was found; the leaf meets the four-record floor and keeps 3 numeric sources.
 
 ## Tree position
 
@@ -160,3 +222,5 @@ that no source gives a slow cooker's own temperature because the machine sets it
 | Method slug | `slow_cooker` |
 | File | `rump_roast-slow_cooker.md` |
 | Full path | `www/recipes/beef/roasts/rump_roast-slow_cooker.md` |
+
+> ⚠️ **PARTIAL RESEARCH — 5 source records; Groups B and D; Groups A and C open; 3 numeric sources, 2 non-numeric.** Earlier records 1–4 not re-fetched; record 5 fetched 2026-12-17.

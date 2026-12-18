@@ -240,6 +240,7 @@ _PROTEIN_NAME_PATTERNS = [
     (r'\bmallard\b',       'poultry', 'mallard'),
     # Fish & seafood (specific species / types first, generic "fish" last)
     (r'\bsalmon\b',        'fish',    'salmon'),
+    (r'\brainbow\s*trout\b', 'fish',  'rainbow_trout'),
     (r'\btrout\b',         'fish',    'trout'),
     (r'\bherring\b',       'fish',    'herring'),
     (r'\bmackerel\b',      'fish',    'mackerel'),

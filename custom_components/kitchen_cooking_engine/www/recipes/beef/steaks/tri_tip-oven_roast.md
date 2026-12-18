@@ -6,6 +6,7 @@ name: Tri-Tip × Oven Roast
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, D]
 # Method pull targets from this leaf's own research (below). They are lower than the
 # cut's served band because an oven-roasted tri-tip rests 20–30 min and rises 8–10 °C;
 # the panel/HA/Android use these as this method's probe target and the rest brings the
@@ -141,3 +142,60 @@ Ugnsstekning passar tri-tip eftersom biten är mager med måttlig marmorering: e
 8. Return vegetables to oven to brown while beef rests.
 9. Slice very thinly against the grain. Serve with roasted vegetables and optional gravy (deglaze skillet with beef stock).
 *Final resting temperature: 52 °C (125 °F).*
+
+---
+
+### 4. トライティップのローストビーフ (skydaddy, Cookpad)
+**Source**: skydaddy (@skydad), "トライティップのローストビーフ", Cookpad, https://cookpad.com/jp/recipes/17967225 (published 10 May 2010; fetched 2026-12-18)
+**Serves**: 3–4 · **Prep**: 6 h marinade + 1 h de-chill · **Cook**: 10 min at 230 °C, then 150 °C to target · **Rest**: about 15 min
+
+**Ingredients**
+- 1 tri-tip (トライ・ティップ), about 1 kg
+- **Marinade:** 1/2 cup red wine; 1/8 cup rice vinegar; 1 tbsp soy sauce; 1/4 tbsp salt; 1–2 garlic cloves; 1/2 tsp thyme; 1/2 tsp rosemary; 1/2 tsp mustard powder; cayenne pepper, to taste; coarse black pepper, to taste
+
+**Method**
+1. Mix the marinade in a zip-lock bag, add the meat and rub it well; expel the air, close the bag and leave it in the fridge 6 hours, fat side up.
+2. Take the meat out 1 hour before roasting and preheat the oven to **230 °C (450 °F)**.
+3. Remove the meat from the bag, pat it lightly with kitchen paper, insert a thermometer into the centre and put it on a roasting rack.
+4. Roast for 10 minutes, then lower the oven to **150 °C (300 °F)** and remove the meat when it reaches the desired temperature.
+5. The source's guide is **57 °C (135 °F) for medium-rare and 63 °C (145 °F) for medium**.
+6. Rest about 15 minutes, then slice thinly and serve, with grainy mustard if wished.
+7. The source notes that tri-tip is the triangular block continuing from the sirloin, that the thin part cooks faster than the thick part, and that the thick part will be medium-rare while the thin part is nearer medium.
+
+**Pull / target**: **57 °C (135 °F) for medium-rare, 63 °C (145 °F) for medium**, as the source prints its guide; the thermometer goes in the centre. Final serving temperature: **not stated separately**; rest about 15 minutes.
+
+**What the source adds**: the first Group A oven-roast record, a Japanese home-cook Cookpad recipe with a high-then-low oven (230 °C for 10 minutes, then 150 °C) and printed 57/63 °C targets.
+
+---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Final/served |
+|---|---|---|---|---|
+| 1. Immaculate Bites | American | medium-rare | 57 °C | 57–60 °C |
+| 2. Madens Verden | Danish | medium-rare | 56 °C | 58–60 °C |
+| 3. RecipeTin Eats | Australian | medium-rare | 44 °C (chart 44/50/60 °C) | 52 °C (chart 52/58/68 °C) |
+| 4. skydaddy / Cookpad | Japanese | medium-rare to medium | 57 °C medium-rare / 63 °C medium | not stated separately |
+
+The four records span a pull/target range of **44–63 °C** and a served range of **52–60 °C** where stated. RecipeTin Eats pulls lowest (44 °C) and relies on a 20–30 minute rest to reach 52 °C; the two European-adapted and Japanese records pull at 56–57 °C for medium-rare, and the Japanese record adds 63 °C for medium. The spread is driven by the oven schedule and the rest length, not by disagreement about what medium-rare means.
+
+## What makes this method special
+
+Oven roasting surrounds the whole triangular roast with even dry heat, so the thick heel and the thin point come up at different rates and naturally give a spread of doneness. The low-and-slow and high-then-low schedules both rely on a long rest to finish the carryover, and the fat cap bastes the surface as it renders. Probing the thickest part is essential because the tapered end always runs ahead.
+
+## Summary
+
+Oven roasting makes a tri-tip forgiving of an uneven shape: the thick centre stays pink while the thin end goes nearer medium, and a long rest carries the temperature up into the serving band. Four records span a pull/target range of 44–63 °C and a served range of 52–60 °C where stated; Groups A, B and D are present, and Group C remains open.
+
+## Method boundary
+
+This leaf covers roasting in an enclosed oven, including sear-then-oven and reverse-sear schedules and the high-then-low oven method. A steak cooked entirely in a pan belongs in `tri_tip-pan_sear.md`; smoke from a smoker chamber belongs in `tri_tip-smoker.md`.
+
+## Collection status and search log
+
+- **Records:** 4 (records 1–3 accepted as written; record 4 Cookpad fetched 2026-12-18). **Numeric sources:** 4; **non-numeric comparators:** 0.
+- **Groups:** A (skydaddy / Cookpad), B (Immaculate Bites, RecipeTin Eats), D (Madens Verden).
+- **Searched 2026-12-18** in Japanese (`トライチップ レシピ 牛肉`, `トライティップ ローストビーフ`), Swedish, Danish and English for oven-roast tri-tip recipes. Accepted Cookpad skydaddy (Japanese Group A). Rejected/not used: an INKBIRD Japanese oven-roast article (retailer brand guide with no named human author), Japanese blog pages without quantities, and German/Swiss oven recipes (Group B duplicates); no qualifying Group C oven-roast recipe was found.
+- **Limits:** Group C remains open; record 4 is a home-cook Cookpad post with a pen-name author, gives no final serving temperature and only an approximate meat weight; earlier records are accepted as written.
+
+> ⚠️ **PARTIAL RESEARCH — Group C is open; counts are recorded in the cut file.**

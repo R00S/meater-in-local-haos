@@ -9,6 +9,7 @@ cut_type: Other / Offal
 rest_time_min: 15
 rest_time_max: 30
 carryover_temp_c: 4
+culinary_groups: [B]
 -->
 # Beef Tongue × Smoker — Recipe Temperature Research
 
@@ -16,8 +17,8 @@ carryover_temp_c: 4
 
 A smoked tongue is a braise with smoke on it. The muscle is dense, collagen-rich and wrapped in a
 skin that must come off before or after the cook, so no page here simply puts a raw tongue on a
-grate and waits: four of the five simmer, brine or cure it first, and the fifth skins it raw with a
-knife. What the smoker adds is a dry, salty surface and a bark, and what it takes away is the liquid
+grate and waits: four of the six simmer, brine or cure it first, and the other two skin it raw
+with a knife. What the smoker adds is a dry, salty surface and a bark, and what it takes away is the liquid
 that keeps the tongue from drying while the collagen dissolves.
 
 That is why the leaf splits into two ends. The low end is a tongue that is already cooked — simmered
@@ -29,8 +30,8 @@ stages of the same argument.
 
 ## Styckesprofil
 
-Rökt tunga är i praktiken en brässerad tunga med rök på: fyra av fem källor sjuder, saltar eller
-gravning först, och den femte skär bort skinnet rått. Röken ger en torr, salt yta och en skorpa, men
+Rökt tunga är i praktiken en brässerad tunga med rök på: fyra av sex källor sjuder, saltar eller
+gravar först, och de två andra skär bort skinnet rått. Röken ger en torr, salt yta och en skorpa, men
 den tar också bort den vätska som håller tungan mör medan kollagenet löses upp. Därför går källorna
 åt två håll: antingen röks en redan kokt och skinnad tunga kort till 65 °C och skivas kall, eller så
 röks tungan hela vägen till 88–96 °C så att kollagenet faller sönder och köttet kan hackas. Skinnet
@@ -181,6 +182,44 @@ and the only one that holds the wrapped tongue for an hour after it reaches temp
 
 ---
 
+### 6. Rinderzunge zubereiten: kochen, häuten und räuchern — Benny (Grillfürst)
+**Inspired by**: Benny, "Rinderzunge zubereiten: kochen, häuten und räuchern", Grillfürst; https://www.grillfuerst.de/magazin/grillrezepte/rinderzunge-zubereiten (fetched 2026-12-17; published 28 September 2026; updated 4 November 2026).
+**Tradition**: German — **Culinary Group B** (German).
+**Serves**: 4 · **Prep**: 30 min · **Cook**: 2.5–3 hr simmer + about 60 min smoke + 2 min per side sear; rest 10 min
+
+**Temperature guidance** (as the source states it):
+- "Die Zunge 2,5 bis 3 Stunden ziehen lassen, bis sich die Spitze weich einstechen lässt und das Thermometer im dicken Ende um 90 °C zeigt." ("Let the tongue steep 2.5 to 3 hours until the tip pierces softly and the thermometer in the thick end reads around 90 °C.")
+- "Den Grill auf 110 bis 120 °C einregeln." ("Set the grill/smoker to 110 to 120 °C.")
+- "Bei 110 bis 120 °C etwa 60 Minuten räuchern." ("Smoke at 110 to 120 °C for about 60 minutes.")
+- "Die Zunge auf die direkte Seite über die Glut legen und 2 Minuten pro Seite angrillen ... Danach 10 Minuten ruhen lassen." ("Put the tongue on the direct side over the coals and sear 2 minutes per side ... Then rest 10 minutes.")
+- The 90 °C figure is the core in the broth before smoking; no internal temperature is stated for the smoke or sear stage.
+
+**Ingredients**
+- 1.5 kg fresh uncured beef tongue, 1.2–1.5 kg (Rinderzunge frisch und ungepökelt)
+- 1 bunch soup vegetables (Suppengrün), roughly cut
+- 1 onion, halved with skin
+- 3 dried bay leaves
+- 1 tsp black peppercorns
+- 2 tbsp salt for the broth (omit for cured tongue)
+- 1 tbsp rapeseed oil for rubbing
+- 3 tbsp beef BBQ rub (or sweet paprika with pepper and garlic powder)
+- 100 g beech smoking chips
+- Green salsa: 1 bunch flat parsley; 2 tbsp capers; 2 pickles, finely chopped; 1 garlic clove, finely chopped; 100 ml olive oil; 2 tbsp white wine vinegar
+- Horseradish cream: 200 ml whipping cream; 3 tbsp horseradish from a jar
+
+**Method**
+1. Brush the tongue under cold running water. Put it with the soup vegetables, onion, bay leaves, peppercorns and 2 tbsp salt in a large pot, cover with cold water, bring to a boil, skim the grey foam and reduce the heat to just under a simmer. Let it steep 2.5–3 hours until the tip is soft and the thermometer in the thick end reads around 90 °C.
+2. About 30 minutes before the end, heat the smoker or set up an indirect grill at 110–120 °C; prepare the beech chips.
+3. Lift the tongue out and skin it immediately while hot. Cut the throat, fat and cartilage from the rear end. Strain the broth and keep it for soup or sauce.
+4. Pat the skinned tongue dry, rub thinly with rapeseed oil and coat with the rub. Smoke on the indirect side at 110–120 °C for about 60 minutes. Meanwhile mix the green salsa and whip the cream with horseradish.
+5. Put the tongue over the direct coals and sear 2 minutes per side until the rub darkens. Rest 10 minutes.
+6. Serve whole or slice across the grain 3–5 mm thick at the table with the green salsa and horseradish cream.
+7. **Pull temperature: 90 °C (194 °F) in the thick end after the simmer**, per the source's stated thermometer reading; the smoke adds flavour to an already-cooked tongue. Final serving temperature: **not stated by source**.
+
+**What the source adds**: it states a 90 °C core in the broth before smoking and then smokes the already-cooked tongue for about 60 minutes at 110–120 °C — the same cold-end-of-the-band dish as the British ice-pan page, in a different tradition.
+
+---
+
 ## Tradition coverage and temperature discussion
 
 | Record | Tradition | Group | Pit | Time | Stated pull |
@@ -190,9 +229,9 @@ and the only one that holds the wrapped tongue for an hour after it reaches temp
 | Carne Diem | American | B | 250–275 °F | 2–3 h (after 5-day cure) | 193 °F |
 | One Stop Halal | American | B | 225 °F | 4–5 h (after 2–3 h simmer) | 190 °F |
 | FIRE&FOOD | German | B | 100–110 → 120 °C | 2½–3 h + 2½–3 h | 65–70 → 97–98 °C |
+| Benny, Grillfürst | German | B | 110–120 °C | 2½–3 h simmer + 60 min smoke | 90 °C in broth, then no smoke figure |
 
-**Groups: B only.** Five pages from three countries and one culinary group. No Group A, C or D
-smoked-tongue page was found in this pass, so none is claimed.
+**Group: B.** Six pages now cover Group B only. The Grillfürst page adds a 90 °C core in the broth before the smoke. No Group A, C or D smoked-tongue page with full ingredients and numbered steps was found in this pass, so all three remain open.
 
 **The spread is 55 °F, and it is not a disagreement about safety — it is two dishes.** Fine Dining
 Lovers takes a simmered, peeled tongue to 150 °F (65 °C) and serves it cold and sliced; FIRE&FOOD
@@ -208,7 +247,17 @@ that take four to six hours, and the hot ones are the ones that take two to thre
 
 **What the leaf cannot say**: no page gives minutes per kilo for a smoked tongue, and the tongues
 here run 1.4–1.8 kg with no time scaling between them. Skin on or off is also unsettled — one page
-skins raw, three simmer and peel, one boils ten minutes to loosen the skin.
+skins raw, three simmer and peel, one boils ten minutes to loosen the skin. The German record adds
+a 90 °C core reading in the broth before a 60-minute smoke; it states no internal temperature once
+the tongue is in the smoker.
+
+## Collection status and search log
+
+- Records: 6; numeric sources: 6; culinary groups: B.
+- Searched 2026-12-17 in German (geräucherte Rinderzunge), Russian (копчёный говяжий язык) and Chinese (熏牛舌) for smoked beef tongue. Found the Grillfürst German page (Group B); no Group A, C or D smoked beef-tongue recipe with full ingredients and numbered steps was found in this pass.
+- Uncertainty: the Grillfürst record's 90 °C is a broth-simmer core, not a smoker-stage reading; the recipe smokes an already-cooked tongue to flavour it. Groups A, C and D remain open, and no page gives minutes per kilo.
+
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Six fetched records (six numeric) meet the 4–6-source floor and cover Group B only; Groups A, C and D are absent. Record 6 was fetched 2026-12-17; records 1–5 were not re-verified.
 
 ## Tree position
 

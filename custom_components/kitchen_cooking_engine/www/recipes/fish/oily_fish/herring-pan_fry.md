@@ -6,6 +6,7 @@ name: Herring × Pan Fry
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [A, B, D]
 -->
 # Herring × Pan Fry — Recipe Temperature Research
 
@@ -113,6 +114,31 @@ Pannstekt sill förekommer i flera skepnader: i Sverige som rågpanerade, ihopla
 
 ---
 
+### 7. Martina Kittler / NDR — Gebratene Heringe mit Sauerkrautsalat (Pan-fried herring with sauerkraut salad)
+**Inspired by**: http://www.ndr.de/ratgeber/kochen/rezepte/Gebratene-Heringe-mit-Sauerkrautsalat,rezept5210.html (fetched 2026-12-18; published 2023-01-25). Recipe by Martina Kittler on NDR.de (North German public broadcaster), filed as North German cuisine. German tradition (Culinary Group B).
+**Serves**: not stated (recipe shown for 200 g fish) · **Prep**: included in 40 min total · **Cook**: 8–10 min per side · **Rest**: not stated
+
+**Ingredients**
+- 200 g fresh herring, cleaned (*küchenfertige Heringe*)
+- 2 tbsp lemon juice
+- Salt; pepper from the mill
+- 1 mini romaine lettuce; 1 small radicchio; 1 stick celery; 1 yellow pepper; 1 small red onion
+- 1 tbsp apple cider vinegar; 1 tbsp cold-pressed rapeseed oil
+- 200 g sauerkraut (from fresh bag or jar)
+- 1 tbsp spelt flour type 1050 (or almond flour)
+- 1 tbsp olive oil
+- 50 g sour cream (10 % fat); ½ bunch chives
+
+**Method**
+1. Wash the herring inside and outside and pat dry; sprinkle inside and outside with two-thirds of the lemon juice and season with salt and pepper.
+2. Tear the lettuces into bite-size pieces; slice the celery thinly; dice the pepper about 1 cm; peel and finely dice the onion. Whisk vinegar, salt, pepper and rapeseed oil in a salad bowl, add the prepared vegetables and sauerkraut and toss.
+3. Mix the flour with a little salt and pepper on a plate. Heat the olive oil in a large non-stick pan, coat the herrings all over in flour and fry **8–10 minutes on each side until golden brown**.
+4. Mix the sour cream with the remaining lemon juice, salt and pepper; snip the chives and stir in. Serve the fried herring with the sauerkraut salad and the sour-cream dip.
+
+**Probe and endpoint**: no probe step; **no internal temperature stated**. The endpoint is golden-brown fish after 8–10 minutes per side.
+
+---
+
 ## Temperature consensus
 
 | Source | Stated method/endpoint | Internal/pull temperature |
@@ -123,8 +149,9 @@ Pannstekt sill förekommer i flera skepnader: i Sverige som rågpanerade, ihopla
 | Madens Verden (DK) | Existing record; page returned 404 in this session | Not verified (lead) |
 | Chefkoch.de (DE) | Existing record; page returned 403 in this session | Not verified (lead) |
 | Seafood from the Faroe Islands / Gutti Winther (FO) | Folded rye-flour fillets fried in browned butter, 4–5 min/side, golden crisp skin | Not stated |
+| Martina Kittler / NDR (DE) | Whole floured herring fried 8–10 min per side in olive oil; golden brown | Not stated |
 
-Four recipes were fetched and verified from four distinct national/territorial traditions — Swedish (Group D), Russian (D), Japanese (A) and Faroese (Nordic). The two older Danish/German entries remain **source leads** because their pages were inaccessible (404/403); their copied recipe content and unsupported temperature inferences were removed earlier and are not counted. **No fetched source states an internal or serving temperature**, so the observed range is empty and no numeric consensus exists — none is inferred. The collection now meets the 4-source gate with four distinct traditions. Technique converges on hot fat and a short cook; the variation is in the coating (rye flour, wheat flour, breadcrumbs) and the shape (whole, fillet, folded butterfly).
+Five recipes were fetched and verified from five distinct national/territorial traditions — Swedish (Group D), Russian (D), Japanese (A), Faroese (D, Nordic; counted as its own tradition, distinct from Sweden) and German (B). The two older Danish/German entries remain **source leads** because their pages were inaccessible (404/403); their copied recipe content and unsupported temperature inferences were removed earlier and are not counted. **No fetched source states an internal or serving temperature**, so the observed range is empty and no numeric consensus exists — none is inferred. The collection meets the 4–6-source gate with five distinct traditions and three culinary groups (A, B, D); **Group C is open**. Technique converges on hot fat and a short cook; the variation is in the coating (rye flour, wheat flour, breadcrumbs, spelt flour) and the shape (whole, fillet, folded butterfly).
 
 ## What makes this method special
 
@@ -132,16 +159,17 @@ Pan-frying exposes the herring skin directly to a hot cooking surface, browning 
 
 ## Summary
 
-Pan-frying herring gives its oily skin a crisp, golden crust in minutes while the small fillet stays moist — from paired breaded fillets to whole floured fish and folded butterfly fillets across four traditions. It suits this fast-cooking oily cut well, but none of the fetched recipes measures the endpoint, so the cook judges doneness by colour and flaking rather than a thermometer. The technique's constant is hot fat and a short cook; what varies is only the coating and the shape.
+Pan-frying herring gives its oily skin a crisp, golden crust in minutes while the small fillet stays moist — from paired breaded fillets to whole floured fish and folded butterfly fillets across five traditions. It suits this fast-cooking oily cut well, but none of the fetched recipes measures the endpoint, so the cook judges doneness by colour and flaking rather than a thermometer. The technique's constant is hot fat and a short cook; what varies is only the coating and the shape.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-10-25. All mandatory sections present in correct order. Four
-> fetched, citable source recipes from four distinct national/territorial traditions — Swedish,
-> Russian, Japanese and Faroese (Faroe Islands ≠ Sweden; counted distinct per the collection's
-> national-tradition rule, the same reading under which the mackerel grill leaf counts American and
-> Greek as distinct). Full ingredients and numbered steps for each; each carries an explicit
-> endpoint line stating honestly that no internal temperature is published. The two inaccessible
-> Danish/German records are retained as **leads**, not counted as sources. Cut profile is
-> method-specific and carries no invented temperatures. Temperature consensus table covers all four
-> fetched sources and states plainly that the observed range is empty. What makes this method special
-> is present and actionable. Summary is ≤4 sentences and does not
-> restate the table.
+## Method boundary
+
+This leaf covers herring cooked in a pan with a layer of fat: shallow-frying, butter-frying and pan-frying coated fillets or whole fish. Recipes cooked in a covered pan with a sauce or over vegetables belong in `herring-braise.md`; cooking in an oven belongs in `herring-oven_bake.md`; an air fryer belongs in `herring-air_fryer.md`; a dry pan used only to reheat smoked fish belongs in `herring-grill.md` (the Egyptian *rangah* record).
+
+## Collection status and search log
+
+- **Records:** 5 full fetched recipes plus 2 leads (record 7 NDR German added 2026-12-18; records 2, 3, 5, 6 earlier, accepted as written; the 2 leads are not counted). **Numeric internal-temperature sources:** 0; **non-numeric records:** 5.
+- **Groups:** A (Japan), B (Germany), D (Sweden, Russia, Faroe Islands). Group C is open.
+- **Searched 2026-12-18** in German (`gebratene Heringe Rezept`, `gebratener Hering`), Dutch (`gebakken haring`), English (`fried herring recipe`) and Turkish. Accepted Martina Kittler's NDR recipe for *Gebratene Heringe mit Sauerkrautsalat*, which adds Group B. Rejected/not used: kitchen gossip and anonymous copies of the inaccessible Chefkoch/Madens Verden leads; Dutch pages that reprinted the Swedish recipe; Turkish results for other fish; German *Brathering* pages (fried then cold-pickled, but their pickling stage is cold preservation and the source duplicates Group B without adding a new tradition).
+- **Limits:** Group C open; no source gives a pull temperature; two earlier leads (Madens Verden 404, Chefkoch 403) remain unverified; the Faroese record is counted as Group D with the doubt noted.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Five fetched source recipes from five distinct traditions (Swedish, Russian, Japanese, Faroese, German) meet the 4–6-source gate and cover Groups A, B and D, but Group C is open and no source states a probe temperature. Earlier conforms statement superseded by the 2026-12-18 recount.

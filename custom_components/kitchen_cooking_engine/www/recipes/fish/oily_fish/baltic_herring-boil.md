@@ -6,6 +6,7 @@ name: Baltic Herring × Boil
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [D]
 -->
 # Baltic Herring × Boil — Recipe Temperature Research
 
@@ -176,7 +177,7 @@ Kokning är den vardagliga metoden på båda sidor Bottenviken: salt strömming 
 | Kalanduse teabekeskus (EE) | Fish added near the end; ready when dumplings rise; soup held 60–70 °C | Not stated |
 | nra.lv (LV) | Fish cooked briefly in the vegetable broth; "take care not to let it fall apart" | Not stated |
 
-No fetched source states an internal or final serving temperature. The observed process window is qualitative: the fish goes into liquid that is at or near boiling and is cooked "until soft", "a few minutes on gentle heat", or by standing off the heat — every source explicitly warns against vigorous boiling once the fish is in (Pro Kala verbatim: *älä keitä, ettei kala hajoa*; nra.lv: take care not to let the fish fall apart). No temperature range or `recommended_doneness` key can be derived. The 60–70 °C figure in the Estonian source is a soup-holding step after cooking, not a fish doneness target. Tradition coverage: Swedish archival ×1, Finnish ×3 (documented same-tradition duplication), Estonian ×1, Latvian ×1 — four distinct traditions of the Baltic name pool. Culinary Groups A, B and C are not represented in this leaf.
+No fetched source states an internal or final serving temperature. The observed process window is qualitative: the fish goes into liquid that is at or near boiling and is cooked "until soft", "a few minutes on gentle heat", or by standing off the heat — every source explicitly warns against vigorous boiling once the fish is in (Pro Kala verbatim: *älä keitä, ettei kala hajoa*; nra.lv: take care not to let the fish fall apart). No temperature range or `recommended_doneness` key can be derived. The 60–70 °C figure in the Estonian source is a soup-holding step after cooking, not a fish doneness target. Tradition coverage: Swedish archival ×1, Finnish ×3 (documented same-tradition duplication), Estonian ×1, Latvian ×1 — four distinct traditions of the Baltic name pool. Culinary group D only; Groups A, B and C are open.
 
 ## What makes this method special
 
@@ -186,4 +187,15 @@ Boiling/simmering strömming is the zero-waste one-pot method: the fish seasons 
 
 Boiled or simmered strömming is the everyday preparation across the Baltic: barrel-salted fish or fresh silakka/räim/reņģe cooked gently in broth with potatoes and vegetables, the liquid reused as soup, sauce or drink. The six fetched sources agree that the fish must never boil hard once it is in the liquid and that the endpoint is soft flesh or dumplings rising, but none publishes a fish temperature, so this leaf adds method coverage and documented traditions, not a temperature recommendation.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Six fetched sources (SE archival method documentation, FI ×3, EE, LV) cover the kokt saltströmming / silakkakeitto tradition. The source-count gate is met at the 6-source window, but the distinct-tradition gate still fails on the Finnish duplication. That gate row is covered by the user-approved corpus-saturation exception (2026-10-25, recorded in `baltic_herring.md`): the only fix would be deleting an already-fetched Finnish primary source, and all fetched sources are kept in place. No source gives a pull temperature. Estonian and Latvian boiled-herring sources were searched and added 2026-10-25.
+## Method boundary
+
+This leaf covers fish simmered or steeped in a liquid broth or soup, including milk-thickened soups. A recipe baked in a sauce in the oven belongs in `baltic_herring-braise.md`; steaming over potatoes in a pot without liquid is a boil-family stovetop method and has no record here; frying and grilling belong in their own leaves.
+
+## Collection status and search log
+
+- **Records:** 6 (all earlier records accepted as written; none added 2026-12-18). **Numeric internal-temperature sources:** 0; **non-numeric records:** 6.
+- **Groups:** D only (Sweden archival, Finland ×3, Estonia, Latvia). Groups A, B and C are open.
+- **Searched 2026-12-18** in Japanese (`ニシン 煮付け レシピ 醤油`, `ニシン 煮物 レシピ`), Turkish (`ringa haşlama tarifi`, `balık buğulama soğanlı tarif`) and English (`boiled herring recipe parsley sauce traditional British`). No qualifying Group A or C boiled Baltic herring recipe was found: Japanese results name Pacific herring (*nishin*, *Clupea pallasii*), a different species, and Turkish results were sea bass/bream dishes. A Group B lead was fetched: Rigby's Encyclopaedia of the Herring, "Boiled Herrings" (https://www.herripedia.com/recipes-from-the-herring-board, fetched 2026-12-18) — salt, vinegar and water, simmer 12–15 min, mustard or parsley sauce — kept as an uncollected lead because the leaf is at the 6-source window; it is an old cookbook/encyclopaedia recipe without a named human author and states no internal temperature.
+- **Limits:** Groups A, B and C open; no source gives a fish pull temperature; the 60–70 °C Estonian figure is a soup-holding step, not a fish endpoint.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Six fetched sources (SE archival method documentation, FI ×3, EE, LV) cover the kokt saltströmming / silakkakeitto tradition. The source-count gate is met at the 6-source window, but Groups A, B and C are open, the distinct-tradition gate still fails on the Finnish duplication, and no source gives a pull temperature. That distinct-tradition gate row is covered by the user-approved corpus-saturation exception (2026-10-25, recorded in `baltic_herring.md`): the only fix would be deleting an already-fetched Finnish primary source, and all fetched sources are kept in place. Estonian and Latvian boiled-herring sources were searched and added 2026-10-25.

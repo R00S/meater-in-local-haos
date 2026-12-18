@@ -6,12 +6,13 @@ name: Flat Iron Steak × Air Fryer
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B]
 -->
 # Flat Iron Steak × Air Fryer — Recipe Temperature Research
 
 ## Cut profile
 
-The flat iron steak is taken from the infraspinatus muscle of the beef shoulder blade, separated from the central band of tough gristle that runs through the full top blade. Because the infraspinatus performs relatively little work, it retains outstanding intramuscular fat for a non-loin cut, producing deeply beefy, slightly buttery flavour comparable to ribeye at a fraction of the cost. Individual steaks are typically 200–350 g and 2–3 cm thick — a dimension that fits the air fryer's compact hot-air cabinet well. The air fryer's high-velocity convection at 200–205 °C dries the surface rapidly and drives the Maillard reaction without a dedicated grill or stovetop. Carryover is moderate, typically 2–3 °C after leaving the basket, so pulling 3 °C below the intended serving temperature is standard practice.
+The flat iron steak comes from the infraspinatus muscle of the beef shoulder blade and carries strong marbling for a non-loin cut. For the air fryer, its 2–3 cm thickness and flat, even face are the decisive features: the basket's high-velocity convection at 200–205 °C dries and browns both faces in about 8–12 minutes with one flip, without a separate stove sear. The compact chamber heats quickly and the margin between 54 °C and 63 °C can close in under two minutes at full power, so the leaf's records all use a probe. Carryover is about 2–3 °C after leaving the basket, so pulling about 3 °C below the serving target is standard.
 
 ## Styckesprofil
 
@@ -161,10 +162,17 @@ The observed pull-temperature range is 54–57 °C (130–135 °F), with final s
 
 ## What makes this method special
 
-The air fryer's high-velocity convection circulates air at 200–205 °C around the steak's entire surface simultaneously, producing a dry, Maillard-browned crust without a dedicated grill or the smoke of stovetop searing. The compact chamber accumulates heat rapidly, shortening the cook window and making active probe monitoring essential — the gap between 54 °C and 63 °C can close in under two minutes at full power. Steak elevation in the perforated basket allows air to circulate beneath as well as above, achieving even browning on both faces with a single flip. The flat iron's 2–3 cm thickness is well-matched to the air fryer's thermal penetration: thinner steaks overcook before the exterior browns, while cuts thicker than 4 cm may need a warm-oven finishing stage. Compared with pan-searing, the air fryer produces a slightly less intense Maillard crust but significantly less smoke and splatter, making it practical for home kitchens without range hoods.
+The air fryer's high-velocity convection circulates air at 200–205 °C around the steak's entire surface simultaneously, producing a dry, Maillard-browned crust without a dedicated grill or the smoke of stovetop searing. The compact chamber accumulates heat rapidly, shortening the cook window and making active probe monitoring essential — the gap between 54 °C and 63 °C can close in under two minutes at full power. Steak elevation in the perforated basket allows air to circulate beneath as well as above, achieving even browning on both faces with a single flip. The flat iron's 2–3 cm thickness is well-matched to the air fryer's thermal penetration: thinner steaks overcook before the exterior browns, while cuts thicker than 4 cm may need a warm-oven finishing stage. Compared with pan-searing, the air fryer produces a slightly less intense Maillard crust but significantly less smoke and splatter, making it practical for home kitchens without range hoods. Against the oven-roast leaf, the air fryer uses a small, fast-moving air stream in a compact basket rather than a static oven cabinet; the boundary is the appliance and basket, not the dry-heat principle.
 
 ## Summary
 
-The air fryer is a genuine match for flat iron steak: the cut's moderate thickness and strong marbling allow it to reach medium-rare (57 °C / 135 °F) in approximately 10 minutes at 200–205 °C without drying out. Five culinary traditions spanning American, British, Australian, Korean and Mexican cooking converge on a pull window of 54–57 °C (130–135 °F). A probe inserted before cooking begins is critical because the narrow window between perfect and overdone can close in under two minutes at air-fryer temperatures.
+The air fryer is a genuine match for flat iron steak: the cut's moderate thickness and strong marbling allow it to reach medium-rare (57 °C / 135 °F) in approximately 10 minutes at 200–205 °C without drying out. Five culinary traditions spanning American, British, Australian, Korean and Mexican cooking converge on a pull window of 54–57 °C (130–135 °F). A probe inserted before cooking begins is critical because the narrow window between perfect and overdone can close in under two minutes at air-fryer temperatures. Groups A and B are present; Groups C and D remain open.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-07-14T12:00:00Z. Five source recipes from distinct culinary traditions (American, British, Australian, Korean, Mexican); probe instructions explicit for air-fryer basket use; all temperatures in °C and °F; carryover noted; recommended_doneness key `medium_rare` stated.
+## Collection status and search log
+
+- **Records:** 5 (American Serious Eats-inspired; British Nigella-inspired; Australian Donna Hay-inspired; Korean Maangchi-inspired; Mexican Bayless-inspired). **Numeric sources:** 5; **non-numeric comparators:** 0.
+- **Groups:** A (Korean), B (American, British, Australian, Mexican); Groups C and D open.
+- **Searched 2026-12-17** in English, Swedish, Danish and Turkish for air-fryer flat iron recipes, terms `luffarbiff airfryer`, `flat iron airfryer opskrift`, `airfryer flat iron steak Turkish tarifi`, `air fryer flat iron steak halal Turkish recipe`, and Arabic/Persian/North African equivalents. Accepted the five records above. Rejected/not used: Danish Madensverden flat iron (pan and grill, not air fryer); Danish Nogetiovnen flanksteak i airfryer and Swedish Airfryer Receptbok flankstek/biff/oxbiff (flank steak or ryggbiff, not flat iron); Airfryerkogebogen T-bone/flank pages (different cut); US American air-fryer flat iron pages already represented by the Group B records or with no new tradition.
+- **Limits:** Groups A and B only; no fetched Swedish, Danish, Turkish, Arabic, Persian or North African air-fryer flat-iron recipe with full quantities and numbered steps; the Swedish/Danish hits were flank steak or other cuts. All records were fetched in this pass or earlier and were not re-fetched.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-17. Five full records, five numeric sources, method-specific profile, consensus, special-method note, summary, search log and limits present; profile no longer copies the parent cut.

@@ -6,6 +6,7 @@ name: Filet Mignon / Tenderloin Steak × Air Fryer
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, D]
 -->
 # Filet Mignon × Air Fryer — Recipe Temperature Research
 
@@ -138,6 +139,33 @@ Filéns mörhet gör den förlåtande mot metoden, men den tål inte överhettni
 
 ---
 
+---
+
+### 6. Oxfilé i airfryer (Airfryer Receptbok, Sweden)
+**Source**: Airfryer Receptbok (Redaktionen), *Oxfilé i airfryer*, https://airfryer-receptbok.se/oxfile-i-airfryer/ (published 2025-03-12; updated 2026-12-13)
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 20–25 min at 180 °C · **Rest**: 10 min
+
+**Ingredients**
+- 700 g oxfilé, mittbit
+- 1 msk rapsolja
+- 1 tsk salt
+- 1 tsk grovmalen svartpeppar
+- ½ tsk torkad timjan
+- 25 g smör
+- 1 vitlöksklyfta
+
+**Method**
+1. Take the oxfilé out of the fridge 30 minutes ahead. Trim sinews, pat dry, and tie with kitchen string every 3 cm for an even round shape.
+2. Brush the fillet with oil and rub in salt, black pepper and thyme on all sides.
+3. Preheat the air fryer to 180 °C for 3 minutes.
+4. Put the fillet in the basket and insert a meat thermometer in the centre of the thickest part. Cook 20–25 minutes, turning after 10 minutes, and take it out at 54–55 °C.
+5. Melt the butter with the crushed garlic, place the fillet on a board and brush with the garlic butter. Rest under loosely laid foil for 10 minutes; the core rises to about 57 °C.
+6. Remove the string and slice 1–1.5 cm thick.
+
+**Pull / target**: **54–55 °C (129–131 °F)**; final after rest: **about 57 °C (135 °F)**. The source points to Swedish Livsmedelsverket guidance that whole beef can be served pink because surface bacteria are killed during cooking.
+
+**Why it belongs here**: the first Group D record in this leaf; it is a whole tied centre cut rather than a medallion, and gives both a pull figure and a rest rise.
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -147,13 +175,28 @@ Filéns mörhet gör den förlåtande mot metoden, men den tål inte överhettni
 | British (BBC Good Food) | Medium-rare | 55–57 °C (131–135 °F) |
 | Australian (RecipeTin Eats) | Medium-rare | 55–58 °C (131–136 °F) |
 | Korean (Maangchi) | Medium | 57–60 °C (135–140 °F) |
+| Sweden (Airfryer Receptbok) | Medium-rare (rosa) | 57 °C (135 °F) after 10 min rest (pull 54–55 °C) |
 
-The observed range is **54–60 °C (129–140 °F)**. The tight 54–58 °C cluster across four traditions confirms medium-rare as the near-universal target for filet mignon regardless of cooking method. The Korean endpoint at 57–60 °C represents a deliberate preference for medium in a context where the soy-sugar marinade's flavour integrates better at slightly higher temperatures. All sources are within the `medium_rare` to `medium` range in the cut file. `recommended_doneness` is `medium_rare` as the broadest consensus.
+The observed range is **54–60 °C (129–140 °F)**. The Swedish record pulls at 54–55 °C and rests to 57 °C, inside the same band. The tight 54–58 °C cluster across four traditions confirms medium-rare as the near-universal target for filet mignon regardless of cooking method. The Korean endpoint at 57–60 °C represents a deliberate preference for medium in a context where the soy-sugar marinade's flavour integrates better at slightly higher temperatures. All sources are within the `medium_rare` to `medium` range in the cut file. `recommended_doneness` is `medium_rare` as the broadest consensus.
 
 ## What makes this method special
 The air fryer applies convective hot air at 200–230 °C in an enclosed, low-volume chamber, producing surface browning via Maillard reaction through convective heat transfer rather than direct conduction or radiant heat. For filet mignon specifically, the enclosed, even heat distribution of the air fryer is advantageous: the steak cooks with relatively uniform heat from all sides, reducing the edge-overcooking that a single-surface pan sear can cause. The steak never sits in pooled fat, which means the exterior stays drier and crispier than a butter-basted pan method; the trade-off is the absence of the butter-basting flavour layer. Air fryer steaks require minimal attention — no flipping management, no fat temperature monitoring — making this the most accessible high-heat steak method.
 
 ## Summary
-Air fryer filet mignon is a practical indoor alternative to pan searing that produces a respectable Maillard crust via hot-air convection with minimal hands-on attention. The target temperature across all five traditions is firmly medium-rare at 54–58 °C — identical to the pan sear and grill targets for this cut — because filet mignon's leanness and premium quality make higher doneness a quality loss in every culinary tradition. The only notable outlier is the Korean tradition, which deliberately targets medium to harmonise with a soy-sugar marinade.
+Air fryer filet mignon is a practical indoor alternative to pan searing that produces a respectable Maillard crust via hot-air convection with minimal hands-on attention. The target temperature across all five traditions is firmly medium-rare at 54–58 °C — identical to the pan sear and grill targets for this cut — because filet mignon's leanness and premium quality make higher doneness a quality loss in every culinary tradition. The only notable outlier is the Korean tradition, which deliberately targets medium to harmonise with a soy-sugar marinade. A Swedish Group D record adds a tied whole centre cut pulled at 54–55 °C and rested to 57 °C; Groups C and D depth remain open.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (American home, American technical, British, Australian, Korean). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Swedish (`oxfilé airfryer recept`) and Turkish (`airfryer bonfile`, `fırında bonfile tarifi`). Accepted the Swedish Airfryer Receptbok oxfilé record (Group D). Rejected/not used: Swedish oxfilé recipes without numbered steps or cut identity, and no qualifying Group C air-fryer filet recipe.
+- **Limits:** Group C remains open; record 6 is a tied centre cut cooked at 180 °C rather than a single steak; earlier records rest on book citations.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `filet_mignon` |
+| Method slug | `air_fryer` |
+
+> ⚠️ **PARTIAL RESEARCH — Groups and numeric counts are recorded in the cut file.**

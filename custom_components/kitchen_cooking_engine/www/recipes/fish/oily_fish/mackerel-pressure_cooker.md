@@ -6,6 +6,7 @@ name: Mackerel × Pressure Cooker
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [A, B]
 -->
 # Mackerel × Pressure Cooker — Recipe Temperature Research
 
@@ -112,3 +113,16 @@ Four fetched recipe pages explicitly use a pressure cooker for mackerel, so pres
 ## Summary
 
 Mackerel pressure cooking is real but heterogeneous: French and Japanese pages pressure-cook fish briefly, a Korean home recipe cooks pieces with kimchi, and a Goan/Indian recipe pressure-processes Bangda for soft bones. The enum method is supported by direct recipe evidence; endpoints remain exactly as each source reports. **PARTIAL RESEARCH**: source diversity and ingredient precision are below the full collection gate.
+
+## Method boundary
+
+Pressure-steamed or pressure-braised mackerel belongs here. Steaming in an open steamer or foil parcel belongs in `mackerel-steam.md`; covered simmering belongs in `mackerel-simmer.md`; stovetop braising belongs in `mackerel-braise.md`.
+
+## Collection status and search log
+
+- **Records:** 4; **numeric sources:** 0; **non-numeric comparators:** 4.
+- **Groups:** A (Cookpad Japanese; 10K Recipe Korean; Big Fat Tummy Goan/Indian), B (Pressure Cooker Recipes French).
+- **Limits:** no internal temperature or numeric pressure stated; species unstated in three records; Groups C and D open.
+- Searched 2026-12-18 in English, Swedish, Danish, German, Russian, Chinese, Japanese, Turkish, Italian and French for new mackerel records; new sources fetched 2026-12-18. Earlier records are accepted as written and were not re-fetched.
+
+⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** 4 records (French, Japanese, Korean, Goan/Indian); 0 numeric; no internal temperature stated.

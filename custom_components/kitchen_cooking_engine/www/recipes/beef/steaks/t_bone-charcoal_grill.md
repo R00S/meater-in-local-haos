@@ -6,6 +6,7 @@ name: T-Bone / Porterhouse × Charcoal Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, D]
 -->
 # T-Bone Steak × Charcoal Grill — Recipe Temperature Research
 
@@ -126,6 +127,27 @@ A T-bone steak over live charcoal is one of the iconic preparations of American 
 
 ---
 
+### 6. Grilla T-benstekar (Big Green Egg Sverige)
+**Source**: Big Green Egg Sverige, "Grilla T-benstekar", https://www.biggreenegg.eu/se/inspiration/recept/t-benstekar (published 28 March 2019)
+**Serves**: 6 · **Prep**: 20 min · **Cook**: about 10 min · **Rest**: a few minutes (not timed)
+
+**Ingredients**
+- 4 T-bone steaks, about 750 g each (a little over 2.5 cm thick)
+- Salt
+- Optional from Tips: finely chopped garlic and rosemary mixed with olive oil, for brushing
+
+**Method**
+1. Light the charcoal in the Big Green Egg and heat with the Cast Iron Grid to 250 °C. Take out only the steaks you are about to cook.
+2. Season the steaks with salt and place on the grid. Close the lid and grill about 2 minutes; turn a quarter turn and grill 2 minutes more for a diamond pattern.
+3. Flip and repeat on the other side so both sides have a pattern and the core reaches about 52 °C (medium rare). Close the lid between stages.
+4. Rest a few minutes, slice, and season with extra salt and pepper to taste.
+
+**Pull / target**: **about 52 °C (126 °F) core, medium rare**; the page's temperature table gives rare 48–50 °C, medium rare 51–53 °C, medium 54–57 °C, medium well 58–62 °C and well done above 63 °C. Final serving temperature: **not stated separately**.
+
+**What the source adds**: the first Swedish Group D charcoal/kamado record, a 250 °C direct grill of about 4 minutes per side to a 52 °C core, and a Swedish core-temperature table; the rest is untimed and the ingredient list is only steaks and salt (optional herb oil in Tips).
+
+---
+
 ## Temperature consensus
 
 | Record | Tradition | Doneness named | Pull (striploin) | Served at |
@@ -135,10 +157,11 @@ A T-bone steak over live charcoal is one of the iconic preparations of American 
 | 3. Lennox Hastie | Australian live fire | medium-rare | 50–52 °C | 54–57 °C |
 | 4. Bobby Flay | American | medium-rare | 52–54 °C | 55–57 °C |
 | 5. Neil Perry | Australian | medium-rare | 50–52 °C | 54–57 °C |
+| 6. Big Green Egg Sverige | Swedish kamado | medium-rare | about 52 °C (table 48–50 rare to >63 well done) | not stated separately |
 
 Pulls run **49–54 °C** and served figures **54–57 °C**. Mallmann's 49–51 °C is the earliest and he says why: quebracho embers
 give 6–7 °C of carryover, and the T-bone's bone slows the centre. Raichlen pulls one degree later than he does on a gas grill
-for the same reason. Every record lands inside 54–57 °C.
+for the same reason. The five book-citation records land inside 54–57 °C served; the Swedish kamado record gives a 52 °C core target and a full doneness table but no serving figure, and its rest is untimed.
 
 ## What makes this method special
 
@@ -149,5 +172,14 @@ colours.
 
 ## Summary
 
-Charcoal grilling is 49–54 °C at the striploin pull and 54–57 °C served, with the Argentine record earliest for carryover.
-Group B only; Groups A, C and D are missing.
+Charcoal grilling is 49–54 °C at the striploin pull and 54–57 °C served on the five book-citation records, with the Argentine record earliest for carryover; the Swedish kamado record targets about 52 °C. Six records, six numeric. Groups B and D are present; Groups A and C are open.
+
+## Collection status and search log
+
+- **Records:** 6 (records 1–5 accepted as written; record 6 Big Green Egg Sverige fetched 2026-12-18). **Numeric sources:** 6; **non-numeric comparators:** 0.
+- **Groups:** B (the five earlier records), D (Big Green Egg Sverige); Groups A and C open.
+- **Searched 2026-12-18** in Japanese, Swedish, Danish, Turkish and English for charcoal-grill T-bone recipes, terms `Tボーンステーキ 炭火`, `T-benstek kolgrill`, `T-bone kulgrill` and `T-bone charcoal grill`. Accepted Big Green Egg Sverige (Swedish Group D). Rejected/not used: Japanese BBQ blog pages without ingredient quantities (やまのおかげ屋 and a fire-pit recipe, kept as leads); a Swedish Hank's True BBQ page (gas/general grill, no fuel stated; kept as a lead for the grill leaf); Danish pages that combine gas and charcoal guidance (grill leaf, not charcoal-only); Turkish antrikot pages (different cut). No qualifying Group A or Group C charcoal T-bone page was fetched.
+- **Method boundary:** this leaf covers charcoal, wood-ember and kamado cooking; gas and general grill recipes belong in `t_bone-grill.md`.
+- **Limits:** Groups A and C open; record 6 has a minimal ingredient list (steaks and salt, with optional herb oil in Tips) and an untimed rest; earlier records are book citations without URLs and were accepted as written.
+
+> ⚠️ **PARTIAL RESEARCH — Groups A and C are open; counts are recorded in the cut file.**

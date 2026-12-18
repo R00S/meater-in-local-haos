@@ -6,6 +6,7 @@ name: Mackerel × Slow Cooker
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: []
 -->
 # Mackerel × Slow Cooker — Recipe Temperature Research
 
@@ -40,3 +41,16 @@ The strongest accessible recipe lead uses a slow cooker for tomato sauce but gri
 
 Slow cooker passar egentligen bättre för kött än för makrill; den långa, fuktiga värmen gör att den möra fisken faller sönder helt. Vill du ändå använda den, lägg fisken i en form ovanpå en bädd av grönsaker, håll tiden kort och ta upp filéerna så snart de är ogenomskinliga.
 
+## Method boundary
+
+Direct slow-cooker mackerel recipes belong here if a credible source is found. Sauce cooked in a slow cooker while the mackerel is grilled separately belongs in `mackerel-grill.md`, because the slow cooker is not the fish method.
+
+## Collection status and search log
+
+- **Records:** 0; **numeric sources:** 0; **non-numeric comparators:** 0.
+- **Groups:** none (`[]`).
+- **Searched 2026-12-18** in English and Swedish for direct slow-cooker mackerel recipes; no credible primary was found. The existing lead (Russell Hobbs UK), which grills the fish and slow-cooks only the sauce, is not a slow-cooked mackerel recipe.
+- **Limits:** the cut `methods:` list does not include `slow_cooker`; this leaf stays a documented negative.
+- Searched 2026-12-18 in English, Swedish, Danish, German, Russian, Chinese, Japanese, Turkish, Italian and French for new mackerel records; new sources fetched 2026-12-18. Earlier records are accepted as written and were not re-fetched.
+
+⚠️ **NEGATIVE SEARCH — NO CREDIBLE RECIPES FOUND.** 0 records; not registered in cut `methods:`.

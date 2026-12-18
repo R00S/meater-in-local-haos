@@ -6,6 +6,7 @@ name: Tomahawk Steak × Pan Sear
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B]
 -->
 # Tomahawk × Pan Sear — Recipe Temperature Research
 
@@ -90,3 +91,65 @@ Tomahawken är för stor för en vanlig stekpanna, så pannsearing handlar om at
 6. Rest on rack 3 minutes. Serves at 57 °C (135 °F).
 7. Slice 1 cm thick. Serve with Cowboy Butter or steak sauce.
 *Final resting temperature: 57–60 °C (135–140 °F).*
+
+---
+
+### 4. Tomahawk Steak in der Pfanne braten (eat.de)
+**Source**: Michael (recipe developed and prepared) and Maria (text), eat.de, *Tomahawk Steak in der Pfanne braten*, https://eat.de/rezept/tomahawk-steak-in-der-pfanne-braten (updated 2026-08-31, fetched 2026-12-18)
+**Serves**: 3 · **Prep**: 5 min (plus 30 min tempering) · **Cook**: 45 min · **Rest**: 2–3 min
+
+**Temperature guidance (from recipe)**: Sear all sides 3 minutes each, then finish in a 160 °C oven about 35 minutes to an ideal core temperature of 56 °C. The page's doneness table gives rare 48–50 °C, medium-rare 51–54 °C, medium 54–59 °C and well done 60–62 °C, and recommends medium at 56 °C. Rest 2–3 minutes.
+
+**Ingredients**
+- 1400 g tomahawk steak
+- 2 tbsp sunflower oil
+- 2 tbsp butter
+- 2 garlic cloves, pressed
+- 2 rosemary sprigs
+- 4 tbsp thyme
+- Salt
+- Pepper
+
+**Method**
+1. Temper the steak about 30 minutes at room temperature; pat it dry. Preheat the oven to 160 °C top/bottom heat.
+2. Rub the steak with sunflower oil and salt on all sides.
+3. Heat a cast-iron pan on high. Sear the steak on all sides for 3 minutes each, about 6 minutes total.
+4. Reduce the heat and add the butter, pressed garlic cloves and herbs. Baste the steak with the melted butter.
+5. Put the steak on a baking tray, pour the butter over it and place the herbs and garlic on the meat. Add some pepper.
+6. Insert a meat thermometer and cook in the oven about 35 minutes to the ideal core temperature of 56 °C.
+7. Remove from the oven and rest 2–3 minutes. Cut the meat from the bone and slice across the fibres.
+
+**Pull / target**: **56 °C (133 °F)** core for medium; the source's doneness table gives rare 48–50 °C, medium-rare 51–54 °C, medium 54–59 °C and well done 60–62 °C. Final serving temperature: **not stated separately**.
+
+**What the source adds**: a complete German pan-sear-then-oven record with weighed ingredients, seven numbered steps, a 56 °C medium target, a full doneness scale and a short 2–3 minute rest; no separate serving figure is printed.
+
+---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull / target | Served at |
+|---|---|---|---|---|
+| 1. ichkoche.at | Austrian | medium-rare to medium | 53–55 °C | 55–58 °C |
+| 2. Chefkoch.de | German | medium-rare to medium | 52 °C oven, sear to 55 °C | 55–58 °C |
+| 3. RecipeTin Eats | Australian | medium-rare | 55 °C | 57–60 °C |
+| 4. eat.de | German | medium (also doneness scale) | 56 °C core | not stated separately |
+
+Four numeric records give pull/target figures of **52–56 °C** and served figures of **55–60 °C** where stated. The four records finish differently — records 1, 2 and 4 sear first and finish in the oven, while record 3 roasts low first and finishes under the broiler — but they agree on the low-to-mid-50s pull and the 55–60 °C served band. The figures are kept as written and not averaged.
+
+## What makes this method special
+
+A tomahawk is too long for an ordinary pan, so the pan in these records is a large cast-iron or heavy skillet with the bone over the edge or the steak moved into the oven after searing. Butter basting in records 2 and 4 gives the lean eye and fat cap flavour while the thick centre warms.
+
+## Summary
+
+Pan searing is recorded in four numeric records, all Group B. Pull/target figures are 52–56 °C and served figures 55–60 °C where stated; record 4 adds a complete German pan-sear-then-oven recipe with a 56 °C medium target and a seven-step method. This leaf covers recipes whose defining step is a hot-pan sear or pan finish; pan-fried or shallow-fried recipes belong in a pan-fry leaf where one exists, and oven-first reverse sear belongs in `tomahawk-oven_roast.md`. Groups A, C and D are open.
+
+## Collection status and search log
+
+- **Records:** 4 (records 1–3 accepted as written; record 4 eat.de fetched 2026-12-18). **Numeric sources:** 4; **non-numeric comparators:** 0.
+- **Groups:** B (ichkoche.at, Chefkoch.de, RecipeTin Eats, eat.de); Groups A, C and D open.
+- **Searched 2026-12-18** in Japanese, Turkish, Swedish, German and English for pan-seared tomahawk recipes, terms `トマホークステーキ フライパン`, `tomahawk tavada`, `tomahawk panna recept`, `Tomahawk Steak Pfanne` and `tomahawk pan sear`. Accepted eat.de (German, Group B). Replaced 10000recipe (Korean platform, Japanese page) because its shallow-oil covered pan method is pan frying, not pan searing. Rejected/not used: Kokaihop Swedish page (one step, salt unquantified), note.com Japanese page (prose method, no meat quantity), Gotuimo Ukrainian platform page (no named author, no probe target), Turkish tavada pages with generic antrikot and no tomahawk name, and Swedish steak guides without full recipes. No qualifying Group A, C or D pan-sear record found.
+- **Method boundary:** this leaf covers hot-pan searing and pan-finished tomahawk recipes (including sear-then-oven and reverse-sear-with-pan-finish records kept as written); recipes cooked entirely in a pan with a shallow layer of oil belong in a pan-fry leaf where one exists, and oven-first reverse sear belongs in `tomahawk-oven_roast.md`.
+- **Limits:** Groups A, C and D open; record 4 gives a 56 °C core target and no separate serving figure, with a short 2–3 minute rest; earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — Groups A, C and D are open; numeric counts are recorded in the cut file.**

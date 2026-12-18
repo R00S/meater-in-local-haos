@@ -6,6 +6,7 @@ name: Picanha × Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, D]
 -->
 # Picanha × Grill — Recipe Temperature Research
 
@@ -150,7 +151,29 @@ På gasgrill blir picanha enklare att styra men tappar kolets rök: den jämna v
 4. Put the lid on while grilling, but watch that dripping fat does not catch fire. Grind black pepper over at the end.
 5. Rest 15 minutes, then cut into 1 cm slices and salt and pepper the cut faces.
 
-**Why it belongs here**: the Swedish meat industry's own kitchen grills picanha to 54 °C and rests it fifteen minutes, which is the lowest serving figure in this leaf and the first Group D record in it. It also treats the cut's Swedish identity — rostlock med kappa — as the same piece, which is how a Swedish shopper finds it.
+**Why it belongs here**: the Swedish meat industry's own kitchen grills picanha to 54 °C and rests it fifteen minutes, which is the lowest core target in this leaf and the first Group D record in it. It also treats the cut's Swedish identity — rostlock med kappa — as the same piece, which is how a Swedish shopper finds it.
+
+---
+
+### 7. picanhaピッカーニャのBBQ (Yokchina, Cookpad Japan)
+**Source**: Yokchina (@cook_40054558), "picanhaピッカーニャのBBQ", Cookpad, https://cookpad.com/jp/recipes/21653449 (published 2024-01-08, fetched 2026-12-18)
+**Group**: A (Japanese)
+**Serves**: 4 · **Prep**: not stated · **Cook**: not stated · **Rest**: not stated
+
+**Ingredients**
+- 500–600 g picanha
+- salt, to taste
+- farofa, to serve (linked recipe)
+- vinaigrette (vinagrete), to serve (linked recipe)
+- garlic rice, to serve (linked recipe)
+
+**Method**
+1. Slice the meat and grill it, then sprinkle it with salt.
+2. Serve with farofa, vinaigrette and garlic rice.
+
+**Doneness**: not named. The source prints no internal temperature and no cooking time.
+
+**What the source adds**: a Japanese home-cook Cookpad recipe that grills sliced picanha simply with salt and serves it with farofa, vinaigrette and garlic rice. It gives the first Group A record in this leaf and is a non-numeric comparator. The source's remaining numbered entries explain picanha and guaraná rather than cooking steps; salt and side quantities are given only as 適量 (to taste).
 
 ---
 
@@ -163,12 +186,19 @@ På gasgrill blir picanha enklare att styra men tappar kolets rök: den jämna v
 | 3. Jock Zonfrillo | Australian | medium-rare | 52 °C | 55–57 °C |
 | 4. Bobby Flay | American | medium-rare | 52–54 °C | 55–57 °C |
 | 5. Neil Perry | Australian | medium-rare | 52 °C | 55–57 °C |
-| 6. Svenskt Kött | Swedish | not named, 54 °C core | 54 °C core | 54 °C after a 15-minute rest |
+| 6. Svenskt Kött | Swedish | not named, 54 °C core | 54 °C core | not stated separately (54 °C core before rest) |
+| 7. Yokchina (Cookpad) | Japanese home BBQ | not named | not stated | not stated |
 
 The leaf holds two bands. The churrasco record pulls at 50–52 °C and serves at 54–56 °C; the American and Australian records
 pull at 52–54 °C and serve at 55–57 °C; and the Swedish meat-industry record grills to a **54 °C core** and rests fifteen
-minutes, which lands it in the middle of both. The two South American-derived records are the lowest, which fits the cut's
-origin.
+minutes, which lands it in the middle of both. The Japanese Cookpad record gives no temperature or time and is kept as a
+non-numeric comparator. The South American-derived churrasco record is the lowest, which fits the cut's origin.
+
+## Method boundary
+
+This leaf covers gas and general grill recipes. Recipes tied to live charcoal belong in `picanha-charcoal_grill.md`; record 1
+(Mallmann's Parilla) uses hardwood charcoal or wood embers and is kept here as the leaf's long-standing book-citation record,
+with the overlap stated rather than hidden. The Swedish Big Green Egg charcoal-kamado recipe sits in the charcoal leaf.
 
 ## What makes this method special
 
@@ -179,4 +209,22 @@ the same piece as *rostlock med kappa* and cuts the salted faces after the rest.
 ## Summary
 
 Grilling picanha runs from a 50–52 °C *jugoso* pull to a 54 °C Swedish core, with everything served between 54 and 57 °C.
-Groups B and D are present; A and C are missing.
+The 2026-12-18 pass added a Japanese Cookpad home-BBQ record (Group A, non-numeric), bringing the leaf to seven records (six
+numeric, one non-numeric). Groups A, B and D are present; Group C remains open. Earlier records were accepted as written and
+not re-fetched.
+
+## Collection status and search log
+
+- **Collection:** records 1–6 accepted as written and not re-fetched on 2026-12-18. Searched 2026-12-18 in Japanese and Turkish for missing groups. Accepted Yokchina's Japanese Cookpad picanha BBQ (Group A, non-numeric comparator). Rejected/not used: Turkish picanha page (Tarif Dolabı) records a grill option but is placed in the oven leaf to avoid duplication; Turkish and Japanese pages without full quantities or without a named author; no qualifying Group C grill picanha recipe found.
+- **Limits:** Group C open; record 7 is non-numeric and gives salt and sides only as 適量 (to taste) with no time; record 1 uses charcoal or wood embers although the leaf is the general grill leaf; records 1–5 are book citations without URLs.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `picanha` |
+| Method slug | `grill` |
+
+> ⚠️ **PARTIAL RESEARCH — Groups and numeric counts are recorded in the cut file.**

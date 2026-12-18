@@ -6,6 +6,7 @@ name: Mackerel × Simmer
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [A, B, D]
 -->
 # Mackerel × Simmer — Recipe Temperature Research
 
@@ -102,20 +103,66 @@ Att sjuda makrill i en mustig sås eller tomatsås är vanligt i Medelhavsköken
 
 ---
 
+### 3. Юлия Р. / Food.ru — Скумбрия тушёная с овощами и специей (Stewed mackerel with vegetables and spice)
+**Inspired by**: https://food.ru/recipes/273554-skumbriia-tushenaia-s-ovoshchami-i-spetsiei-1778509306 (fetched 2026-12-18; published 2026-06-24). Russian home recipe by reader-author Юлия Р.; site labels cuisine international, written in Russian. Cut: 1 whole mackerel, 400 g.
+
+**Serves**: not stated · **Prep**: 20 min · **Cook**: 20 min covered · **Rest**: none
+
+**Ingredients**
+- 1 mackerel (about 400 g); 2 glasses water (400 g)
+- 1 carrot (100 g); 1 onion (80 g); 3 tbsp refined sunflower oil (51 g)
+- Salt to taste; fish seasoning 2 pinches (2 g)
+
+**Method**
+1. Grate the carrot; cut the onion into half-rings.
+2. Cut off head, tail and fins; split and gut the fish; remove the dark membrane inside; rinse in cold water.
+3. Heat the oil in a frying pan and fry the vegetables about 4 minutes, stirring, until golden.
+4. Pour in the water and lay the fish in the pan. Cover, bring to the boil and cook over medium heat.
+5. After 10 minutes turn the fish, add salt and the fish seasoning, and cook 10 minutes more, covered.
+6. Serve hot or cold, with mashed potato, rice or vegetable salad.
+**Pull temperature: not stated by source.** Endpoint is 20 minutes covered over medium heat.
+Final serving temperature: **not stated by source**.
+
+---
+
+### 4. GialloZafferano — Sgombro in padella (Mackerel in a pan)
+**Inspired by**: https://www.giallozafferano.com/recipes/Mackerel-in-a-pan.html (fetched 2026-12-18; page updated 2026-10-27; GialloZafferano editorial recipe, no individual author credited; the page notes AI translation may have been used). Cut: 600 g cleaned mackerel fillets.
+
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 25 min · **Rest**: none
+
+**Ingredients**
+- 600 g mackerel fillets, cleaned; 300 g cherry tomatoes; 100 g tomato purée
+- 40 g black olives; 30 g raisins; 25 g pine nuts; 20 g salted capers, rinsed; 1 garlic clove
+- 30 g dry white wine; parsley; extra-virgin olive oil; fine salt; black pepper
+
+**Method**
+1. Remove any bones from the fillets with tweezers. Halve the cherry tomatoes.
+2. Lightly brown the garlic in olive oil in a large skillet; add the tomatoes, salt and pepper and brown briefly.
+3. Add the tomato passata and cook over medium-low heat about 10 minutes.
+4. Add the rinsed capers, pine nuts, raisins and olives; stir. Lay the fillets skin side down, not overlapping; pour in the wine; cover and cook over low heat 10 minutes more.
+5. Finish with chopped parsley and serve.
+**Pull temperature: not stated by source.** Endpoint is 10 minutes covered over low heat, with the fish finished by the sauce rather than direct heat.
+Final serving temperature: **not stated by source**. Counted in this leaf as a covered-sauce simmer; the leaf boundary records the overlap with `braise`.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
 |-----------|------------------------|--------------------|
 | Japanese (Just One Cookbook, saba misoni) | Not stated — 13–15 min gentle simmer with drop lid | Not stated |
 | Indian / Kerala (Something's Cooking, ayala curry) | Not stated — 10–15 min covered in boiling gravy | Not stated |
+| Russian (Юлия Р. / Food.ru, stewed with vegetables) | Not stated — 20 min covered over medium heat | Not stated |
+| Italian (GialloZafferano, sgombro in padella) | Not stated — 10 min covered over low heat | Not stated |
 
-Neither fetched simmer source states an internal temperature; the observed numeric range does
-not exist and none is inferred. Both sources converge on **complete doneness** by time and by
-the sauce's own reduction — in simmering, the fish cannot exceed the liquid's temperature, so
-the endpoint is bounded by the broth's simmer (roughly 85–95 °C) regardless. The variation
-between the two sources is in technique rather than doneness: the Japanese source controls
-evaporation with a drop lid and finishes with a two-stage miso addition; the Indian source
-controls it with a covered pot and a souring agent (coccum) that firms the flesh.
+None of the four fetched simmer sources states an internal temperature; the observed numeric
+range does not exist and none is inferred. All four converge on **complete doneness** by time
+and by the sauce's own reduction — in simmering, the fish cannot exceed the liquid's
+temperature, so the endpoint is bounded by the broth's simmer regardless. The variation is in
+technique rather than doneness: the Japanese source uses a drop lid and two-stage miso; the
+Indian source uses a covered pot and a souring agent; the Russian source fries aromatics first
+and turns the fish once; the Italian source simmers the fish gently in a covered sweet-sour
+tomato sauce.
 
 ## What makes this method special
 
@@ -128,6 +175,18 @@ forgiving method in this collection.
 
 ## Summary
 
-Simmering turns mackerel's fragility into an advantage: the fish poaches gently in miso broth or spiced curry, staying silky where dry heat would break it. Japanese and Indian kitchens converge on the same architecture — seasoned liquid first, fish in last, time-based finish. It is arguably the best structural match for the cut, though both sources leave the endpoint unmeasured.
+Simmering turns mackerel's fragility into an advantage: the fish cooks gently in miso broth, spiced curry, vegetable broth or covered tomato sauce, staying silky where dry heat would break it. Japanese, Indian, Russian and Italian kitchens follow the same architecture — seasoned liquid first, fish in last, time-based finish. It is one of the best structural matches for the cut, though none of the four sources measures the endpoint.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Two fetched recipes (Groups A ×2 — Japanese and Indian, distinct national traditions); the 4–6-source threshold is not met and no source states an internal temperature. Method discovered 2026-10-24 and registered in `cooking_data.py`.
+## Method boundary
+
+Gentle covered cooking in a shallow sauce or broth belongs here. Boiling in a deep pot belongs in `mackerel-boil.md`; poaching in a water bath belongs in `mackerel-poach.md`; steaming belongs in `mackerel-steam.md`; pressure cooking belongs in `mackerel-pressure_cooker.md`.
+
+## Collection status and search log
+
+- **Records:** 4; **numeric sources:** 0; **non-numeric comparators:** 4.
+- **Groups:** A (Just One Cookbook Japanese; Something's Cooking Indian), B (GialloZafferano Italian), D (Юлия Р. / Food.ru Russian).
+- **Searched 2026-12-18** in Russian and Italian; accepted Food.ru Russian stewed mackerel and GialloZafferano Italian sgombro in padella (covered-sauce simmer, boundary overlap with braise). Rejected: Thai pla thu tom khem (unnamed blog); generic fish stew pages.
+- **Limits:** no internal temperature; the Italian source is a covered tomato-sauce cook close to braise; Group C open.
+- Searched 2026-12-18 in English, Swedish, Danish, German, Russian, Chinese, Japanese, Turkish, Italian and French for new mackerel records; new sources fetched 2026-12-18. Earlier records are accepted as written and were not re-fetched.
+
+⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** 4 records (Japanese, Indian, Russian, Italian), 0 numeric; no internal temperature stated.

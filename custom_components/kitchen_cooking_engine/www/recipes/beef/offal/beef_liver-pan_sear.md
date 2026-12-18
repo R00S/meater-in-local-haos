@@ -6,20 +6,23 @@ name: Beef Liver × Pan Sear
 category: beef
 meat: cow
 cut_type: Other / Offal
+culinary_groups: [B, C, D]
 -->
 # Beef Liver × Pan Sear — Recipe Temperature Research
 
 ## Cut profile
 
-Pan searing liver (without onions) is the faster, more minimalist method — and the approach used in South Asian, East African, and South American traditions where bold spice marinades replace the European onion-sauce approach. Very hot, dry or lightly oiled cast-iron or stainless pan; liver slices (6–8 mm) go in to sear hard without moving for 2 minutes per side. The goal is a deep brown Maillard crust on both faces with a faint pink interior — the same visual target as the pan-fry method but achieved without the onions and deglazing step.
+Pan searing liver (without onions) is the faster, more minimalist method: a very hot, dry or lightly oiled cast-iron or stainless pan, liver slices (6–8 mm) seared hard without moving for about 2 minutes per side, aiming for a deep brown crust on both faces with a faint pink interior and no onion or deglazing step. The earlier profile claimed this was the approach of South Asian, East African and South American traditions, but no fetched Group A or South American record is in the leaf; the one Group C record added in the 2026-12-17 pass is Persian and uses a medium-heat spiced shallow fry rather than a hard sear.
 
-MEATER probe inserted sideways through the thickest point of the slice. Pull at 62–63 °C; carryover 1–2 °C. The slices are best served directly from the pan — no resting required since there is nothing for the thin slices to redistribute.
+MEATER probe inserted sideways through the thickest point of the slice. Pull at 62–63 °C is the project's general thin-slice guidance, not a figure stated by any source in this leaf; carryover 1–2 °C. The slices are best served directly from the pan — no resting required since there is nothing for the thin slices to redistribute.
 
 ## Styckesprofil
 
 Pannstek utan lök är den snabbare varianten: bara het panna, smör eller olja och leverskivarna, utan lök och utan avglasning. Den passar när levern är av god kvalitet och ska smaka av sig själv, och den ställer högre krav på värmen — pannan ska vara riktigt het så att ytan bryns på 60–90 sekunder per sida för tunna skivor, annars hinner kärnan bli grå innan skorpan bildats. Mät från sidan och ta levern medan kärnan fortfarande är rosa; genomstekt lever är redan torr. Det finns inget att låta vila — skivorna är för tunna för att temperaturen ska hinna jämna ut sig, och eftervärmningen stannar på 1–2 °C.
 
 ## Source recipes
+
+> ⚠ **Rendering note for records 1–4.** These records come from earlier passes as cookbook adaptations. None of the cited books was fetched in this pass, and the °C figures in their pull and serving lines are the project's rendering of the cooks' colour cues, not quotations; no fetched source in this leaf states a probe pull temperature. Record 5 (Ioana Fields) also states no figure.
 
 ### 1. Calf's Liver, Bacon and Onions (inspired by Fergus Henderson)
 **Inspired by**: Fergus Henderson, *The Whole Beast: Nose to Tail Eating* (Macmillan, 1999/2004); stjohnrestaurant.com  
@@ -125,6 +128,37 @@ Pannstek utan lök är den snabbare varianten: bara het panna, smör eller olja 
 
 ---
 
+### 5. Jigar (Persian-style beef liver) — Ioana Fields
+**Inspired by**: Ioana Fields, "Jigar (Persian-style beef liver)", ioanafields.com; https://ioanafields.com/health-blog/jigar-persian-style-liver (fetched 2026-12-17; published 27 December 2025).
+**Tradition**: Persian — **Culinary Group C** (Persian).
+**Serves**: not stated · **Prep**: 30 min soak + 10 min · **Cook**: 8–10 min · **Rest**: none
+
+**Temperature guidance** (as the source states it):
+- "Heat a thin layer of oil in a skillet over medium heat."
+- "Add the liver pieces in a single layer and fry for about 4–5 minutes per side, until brown on the outside but still tender and juicy inside. (Cooking time may vary depending on size—cut one piece to check doneness.)"
+- No internal temperature is stated.
+
+**Ingredients**
+- 700 g beef liver, cut into 1-inch cubes
+- 1 tsp garlic powder; 1 tsp salt; 1 tsp ground black pepper
+- 1 tsp cumin powder; 1 tsp turmeric powder; 1 tsp sumac powder
+- 1 tbsp tapioca starch, for coating
+- Oil, as needed for frying
+- Seltzer (sparkling water), for soaking
+
+**Method**
+1. Rinse the beef liver well and cut into 1-inch cubes.
+2. Cover with seltzer water and soak 30 minutes; drain and pat dry thoroughly.
+3. Mix garlic powder, salt, pepper, turmeric, sumac and cumin; coat the liver pieces.
+4. Sprinkle tapioca starch over the liver and toss gently until lightly coated.
+5. Heat a thin layer of oil in a skillet over medium heat. Add liver in a single layer and fry about 4–5 minutes per side, until brown outside and tender and juicy inside. Do not crowd the pan.
+6. Insert a probe into the thickest cube. **Pull temperature: not stated by source.** The cue is brown outside and tender, juicy inside; cut one piece to check doneness.
+7. Serve immediately. Final serving temperature: **not stated by source**.
+
+**What the source adds**: the leaf's first Group C record and first Persian page — a no-onion spiced shallow fry with sumac and turmeric, the closest fetched match to the leaf's original "bold spice marinade" claim; it states no probe figure.
+
+---
+
 ## Tradition coverage
 
 | Record | Tradition | Group | Doneness in the source's words |
@@ -133,14 +167,21 @@ Pannstek utan lök är den snabbare varianten: bara het panna, smör eller olja 
 | Bourdain & de Meirelles, *Les Halles Cookbook* | French | B | "rose au milieu" |
 | Pizarro, *Spanish Flavours* | Spanish | B | "rosado pero no crudo" |
 | Nilsson, *Faviken* / *The Nordic Cookbook* | Swedish | D | "blank rosa" |
+| Ioana Fields, ioanafields.com | Persian | C | "brown on the outside but still tender and juicy inside" |
 
-**Groups: B, D.** Four European sears and a real disagreement about how pink: Nilsson pulls coolest (56–58 °C in the
-entry above), Henderson and Bourdain a little higher (58–61 °C), Pizarro highest (60–63 °C).
+**Groups: B, C, D.** Five records. The European book records disagree about how pink (their °C lines are project
+renderings, not source-stated figures); the Persian record is the first Group C entry and the first non-European
+one, and it states no number at all.
 
-**What the leaf does not carry**: no Group A and no Group C record, even though the leaf's own cut profile names
-South Asian, East African and South American traditions and says their spice marinades are what replaces the
-European onion. The profile's claim is unsupported by the sources under it — the gap is named here rather than
-filled.
+**What the leaf does not carry**: no Group A and no South American record, despite the leaf's earlier cut profile
+claiming South Asian, East African and South American traditions. That profile claim was unsupported and has been
+corrected to state what the fetched sources actually show. The gap is recorded here rather than filled.
+
+## Collection status and search log
+
+- Records: 5; source-stated numeric sources: 0; non-numeric: 5; culinary groups: B, C, D.
+- Searched 2026-12-17 in English, Persian, Spanish, Kenyan/East African, Indian and Pakistani sources for a pan-seared beef liver recipe without onion. Found Ioana Fields's Persian-style jigar; no qualifying Group A South Asian or South American record was found, and the South American group is not defined in the project's A–D table.
+- Uncertainty: Ioana Fields is a health blog and labels the recipe "Persian-style", not a Persian publication; it is a weaker authority than a cookbook and is recorded as such. Entries 1–4 come from earlier cookbook adaptations not fetched in this pass; their °C figures are project renderings of colour cues, not source statements.
 
 ## Tree position
 

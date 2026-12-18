@@ -6,6 +6,7 @@ name: Flank Steak × Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, D]
 -->
 # Flank Steak × Grill — Recipe Temperature Research
 
@@ -164,6 +165,34 @@ Flanksteken är mager och grovfibrig, och en marinad med syra gör mer nytta än
 
 ---
 
+---
+
+### 7. Grillad flankstek (ICA, Sweden)
+**Source**: ICA, *Grillad flankstek*, https://www.ica.se/recept/grillad-flankstek-625664 (fetched 2026-12-17; published 2008-06-10, from Buffé no. 6, 2008)
+**Culinary group**: D — Swedish (ICA)
+**Serves**: 4 · **Prep**: at least 1 h marinade · **Cook**: about 10 min (5 min per side) · **Rest**: 10 min
+
+**Ingredients**
+- 2 garlic cloves
+- 3 spring onions
+- ½ dl Japanese soy sauce
+- ¾ dl fresh orange juice
+- ½ tbsp paprika
+- 2 tbsp olive oil
+- ½ tsp salt
+- 2 pinches black pepper
+- 700 g flank steak (or thick-cut steak)
+- To serve: lime wedges, extra spring onions
+
+**Method**
+1. Peel and chop the garlic; trim and slice the spring onions.
+2. Mix soy, orange juice, paprika, olive oil, garlic, spring onion, salt and pepper for the marinade.
+3. Put the meat in a plastic bag, pour in the marinade, and leave in the fridge for at least 1 h, preferably longer.
+4. Strain the marinade and boil it down to about half in a saucepan.
+5. Pat the meat dry. Grill about 5 min on each side. Rest 10 min, slice thinly on the bias, spoon over the reduced marinade and serve garnished with lime and spring onion.
+
+**Pull / target**: **not stated by source** — time only (about 5 min per side). Final serving temperature: **not stated**. **What the source adds**: the first fetched Swedish grill record with full quantities and numbered steps; non-numeric, Group D.
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -174,10 +203,9 @@ Flanksteken är mager och grovfibrig, och en marinad med syra gör mer nytta än
 | British modern (Blumenthal) | Medium-rare | 54–57 °C (129–135 °F) |
 | Korean (Maangchi) | Medium | 59–62 °C (138–144 °F) |
 | Swedish barbecue (Hank's True BBQ) | A ceiling, not a target | **no higher than 54–56 °C** |
+| Sweden (ICA) | Not stated | Time only: about 5 min per side; rest 10 min |
 
-The observed range is **54–62 °C (129–144 °F)**, and the Swedish record added on 2026-12-12 puts a
-ceiling at the bottom of it: above 54–56 °C the author says the steak turns very tough. That is the same
-place the American and British rows sit, and it is 5–6 °C below the Mexican and Korean rows.
+The observed range is **54–62 °C (129–144 °F)** across the six numeric records, and the Swedish record added on 2026-12-12 puts a ceiling at the bottom of it: above 54–56 °C the author says the steak turns very tough. That is the same place the American and British rows sit, and it is 5–6 °C below the Mexican and Korean rows. The fetched ICA record (record 7) states time only and no internal temperature.
 
 **Integrity flag on rows 1–5 (recorded 2026-12-12, not repaired).** Rows 1–5 are written as
 "inspired by" reconstructions of cookbook recipes (America's Test Kitchen, Bobby Flay, Rick Bayless,
@@ -194,6 +222,11 @@ than removed. The American/British cluster at 54–60 °C and the Mexican/Korean
 Gas grill heat is ideal for flank steak because the controllable, consistent heat across a wide cooking surface allows the cook to use the entire flat face of the steak at once. Unlike charcoal, gas heat can be turned down instantly — reducing the risk of taking a thin steak from medium-rare to well-done in seconds. The two-zone setup is the key technique: the direct zone creates the sear on both faces, and the indirect zone provides a safe harbour where the probe can catch up to the target without surface burning. For marinated flank steaks, the gas grill's cleaner flavour profile allows the marinade aromatics to be the dominant flavour, without charcoal smoke competition.
 
 ## Summary
-Gas-grilled flank steak achieves a controllable, clean-heat sear that is the reliable domestic alternative to charcoal for this thin, lean cut. The American and British traditions target medium-rare at 54–60 °C, while the Mexican and Korean traditions favour medium at 59–62 °C — a genuine cultural difference in how grilled beef is served when it accompanies sauces, tortillas, or rice. Slicing thinly across the grain remains the mandatory finishing step regardless of tradition.
+Gas-grilled flank steak achieves a controllable, clean-heat sear that is the reliable domestic alternative to charcoal for this thin, lean cut. The American and British traditions target medium-rare at 54–60 °C, while the Mexican and Korean traditions favour medium at 59–62 °C — a genuine cultural difference in how grilled beef is served when it accompanies sauces, tortillas, or rice. The 2026-12-17 pass added a fetched ICA Swedish record (Group D) with quantities and steps but no temperature, and kept rows 1–5 flagged. Slicing thinly across the grain remains the mandatory finishing step regardless of tradition.
 
-> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Six records, one of them verified on 2026-12-12 (Hank's True BBQ, Sweden) and five reconstructed from cookbooks without a fetched page — see the integrity flag above the banner. Verified 2026-03-04T21:06:31Z under the older check. All mandatory sections present in correct order. Six source recipes nominally from distinct culinary traditions (USA/ATK, USA/Flay, Mexican, British modern, Korean, Swedish). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and still flagged as unfetched cookbook reconstructions (see the integrity flag); record 6 fetched 2026-12-12. Searched 2026-12-17 in Swedish (`flankstek grill recept`), English (`grilled flank steak recipe`), Japanese (`フランクステーキ グリル レシピ`) and Turkish (`bavette tarifi dana ızgara`). Accepted ICA Swedish grillad flankstek (Group D, non-numeric). Rejected/not used: America's Test Kitchen gas-grilled flank steak (no named author, only salt and pepper, no probe figure); INKBIRD Japanese grilled flank (equipment-brand Japanese translation of a Western recipe; Group A attribution uncertain); Turkish searches returned bonfile or other cuts, not flank. No qualifying Group C grill record was found.
+- **Limits:** records 1–5 remain unverified cookbook reconstructions; Group C is absent; record 7 gives time only and no internal temperature; the Korean Group A row comes from an unfetched reconstruction.
+
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Seven records: record 6 verified on 2026-12-12 (Hank's True BBQ, Sweden), record 7 verified on 2026-12-17 (ICA, Sweden), and five reconstructed from cookbooks without a fetched page — see the integrity flag above. Earlier check dated 2026-03-04T21:06:31Z.

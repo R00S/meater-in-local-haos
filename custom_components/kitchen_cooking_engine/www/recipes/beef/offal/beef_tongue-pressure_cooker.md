@@ -9,6 +9,7 @@ cut_type: Other / Offal
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 2
+culinary_groups: [A, B, C, D]
 -->
 # Beef Tongue × Pressure Cooker — Recipe Temperature Research
 
@@ -176,6 +177,32 @@ that states both a stovetop-cooker and an electric-cooker figure side by side.
 
 ---
 
+### 6. Düdüklüde dil haşlama (Pressure-cooked beef tongue) — uskumru (Klasik Tatlar)
+**Inspired by**: uskumru, "dil haşlama", Klasik Tatlar; https://www.klasiktatlar.com/dil-haslama-12341.html (fetched 2026-12-17; published 25 July 2021).
+**Tradition**: Turkish — **Culinary Group C** (Turkish).
+**Serves**: not stated (one tongue, 1600 g) · **Prep**: not stated · **Cook**: 40 min in pressure cooker
+
+**Temperature guidance** (as the source states it):
+- "Düdüklü tencerede dana dili çabuk haşlanır." ("Beef tongue boils quickly in a pressure cooker.")
+- "Üstte görünen dili lastik contalı Termo marka düdüklü tencerede, normal ısı ayarında 40 dakikada haşladım." ("I boiled the tongue shown above in a Termo pressure cooker with a rubber seal, at the normal heat setting, in 40 minutes.")
+- No internal temperature is stated.
+
+**Ingredients**
+- 1 beef tongue, 1600 g (1 adet dana dili (1600 gr.))
+- 7 glasses water, 1.4 L (7 su bardağı su (1.4 Litre))
+- 1 teaspoon salt (1 tatlı kaşığı tuz)
+
+**Method**
+1. Wash and drain the tongue, then cut it into pieces 6–7 cm in size.
+2. Put the tongue pieces in the pressure cooker, add 7 glasses of cold water and the salt.
+3. Follow the pressure cooker instructions and the beef cooking time; the source cooked it at the normal heat setting for 40 minutes.
+4. When the pieces have cooled enough not to burn, peel off the hard skin and discard it.
+5. **Pull temperature: not stated by source.** The test is the pressure time and the tongue becoming easy to handle and skin. Final serving temperature: **not stated by source**.
+
+**What the source adds**: the leaf's first Group C record and first Turkish page; a 40-minute stovetop pressure cook for a 1.6 kg tongue cut into 6–7 cm pieces, with no probe figure, widening the clock comparison at the 1.6 kg size.
+
+---
+
 ## Tradition coverage and temperature discussion
 
 | Record | Tradition | Group | Pressure time | Stated pull |
@@ -185,9 +212,10 @@ that states both a stovetop-cooker and an electric-cooker figure side by side.
 | Rumba Meats | Mexican-American | B | 60–75 min (3 lb) | 160 °F |
 | Abby's Hearth | Indian | A | 45 min (par-cook) | not stated |
 | Celebration In My Kitchen | Indian (Goan) | A | 40 min / 20 min IP | not stated |
+| uskumru, Klasik Tatlar | Turkish | C | 40 min (1.6 kg) | not stated |
 
-**Groups: A, B, D.** Three continents and no Group C record. The leaf does cover every group from A to D except C,
-and the Goan and Indian pages are par-cooks that go on to a roast, so only three of the five records cook the
+**Groups: A, B, C, D.** Six records now cover all four culinary groups. The Turkish page fills the Group C gap,
+and the Goan and Indian pages are par-cooks that go on to a roast, so only four of the six records cook the
 tongue through in the pot.
 
 **The disagreement is the clock, and it is enormous**: 20 minutes to 90 minutes for tongues of 1–1.8 kg. Weight
@@ -196,8 +224,16 @@ electric Instant Pot, and the Goan page says so by giving 40 minutes for one and
 an internal temperature as its test except Rumba's FAQ, which gives 160 °F (71 °C) — far below the 90–95 °C the
 braise leaf in this cut pulls at, because a pressure-cooked tongue is peeled, sliced and often finished again.
 
-**What no page answers**: whether a pressure-cooked tongue should be pulled by temperature at all. Four of five
-cooks say no — the knife decides.
+**What no page answers**: whether a pressure-cooked tongue should be pulled by temperature at all. Five of six
+cooks say no — the knife or clock decides; only Rumba's FAQ prints 160 °F (71 °C).
+
+## Collection status and search log
+
+- Records: 6; numeric sources: 1; non-numeric: 5; culinary groups: A, B, C, D.
+- Searched 2026-12-17 in Turkish (düdüklüde dil haşlama), Persian and Arabic for pressure-cooked beef tongue. Found the Klasik Tatlar Turkish page (Group C, 1.6 kg, 40 min); no probe figure was found.
+- Uncertainty: only Rumba Meats prints an internal temperature (160 °F / 71 °C, in its FAQ); the other five records judge by knife, fork or clock. The 40-minute Turkish figure is for a stovetop pressure cooker at normal heat and a 1.6 kg tongue cut into 6–7 cm pieces.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-17. Six fetched records across all four culinary groups (A: Indian ×2; B: European, Mexican-American; C: Turkish; D: Ukrainian-American), `culinary_groups: [A, B, C, D]` matching the records, full ingredients and numbered steps, probe/not-stated lines, search log and uncertainty notes complete; only one source-stated numeric figure remains.
 
 ## Tree position
 

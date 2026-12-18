@@ -9,6 +9,7 @@ cut_type: Ground
 rest_time_min: 5
 rest_time_max: 20
 carryover_temp_c: 5
+culinary_groups: [B]
 -->
 # Meatloaf × Smoker — Recipe Temperature Research
 
@@ -191,7 +192,7 @@ only one that warns that colour is not a doneness test.
 
 ---
 
-## Tradition coverage and temperature discussion
+## Temperature consensus
 
 | Record | Tradition | Group | Pit temperature | Stated pull | Stated rest |
 |---|---|---|---|---|---|
@@ -200,6 +201,8 @@ only one that warns that colour is not a doneness test.
 | Pryles, jesspryles.com | American barbecue (Texas) | B | 250 °F | 165 °F | not stated |
 | Grilling, Smoking, Living | American barbecue | B | 225 °F | 160 °F | not stated |
 | Beef. It's What's For Dinner | American | B | 250–275 °F | 160 °F | 10 min |
+
+All five records are numeric; the full observed final serving range is **71–74 °C (160–165 °F)**, which falls inside the cut's `done` band (min 71 / target 71 / max 77 °C) and confirms `recommended_doneness: done`. The disagreement is 5 °F at the pull: two pages stop at 160 °F (71 °C) and three at 165 °F (74 °C), all at or above the USDA floor, so the difference is preference, not safety — the 165 °F pages want a firmer slice, the 160 °F pages want it juicier.
 
 **Groups: B.** Five American pages, and that is the whole tradition coverage of this method. No Group A, C or D
 source was found that smokes a bound minced-meat loaf, and none is claimed here.
@@ -213,6 +216,24 @@ loaf, so no minutes-per-kilo rate can be derived from them.
 **Carryover**: the leaf profile in the cut file says 5–8 °C for an oven loaf. No page here measures carryover on a
 smoker. The 165 °F pulls therefore sit further above the 71 °C floor than the numbers alone suggest.
 
+## What makes this method special
+
+Smoking cooks a meatloaf by low indirect heat and wood smoke, usually at 105–135 °C (220–275 °F), which is far below the oven temperature the loaf was designed for. The lower heat gives the surface hours of smoke exposure while the centre is still raw, forming a dark bark and a smoke ring that an oven loaf never gets; it also means the fat renders slowly and the loaf stays moist, provided the binder holds. The loaf must sit on a rack or in a perforated basket so smoke reaches the underside, and the glaze goes on late or in stages because a sugar glaze applied at the start would burn before the centre is done. Because the cook is long and the pit temperature varies, the probe at the centre is the only reliable endpoint; the American barbecue pages all use it.
+
+## Summary
+
+A smoked meatloaf is a firm, smoky, bark-covered loaf cooked slowly over indirect wood heat, with a moist interior and a darker crust than an oven loaf. It is a good match for this cut when the cook wants barbecue flavour and has the time, especially with a beef-and-pork mix and a binder that holds through a long cook; a lean single-meat loaf can dry out before the centre is done. The cook gains smoke flavour and a substantial bark, and gives up speed and a crisp oven crust; glazing late and probing the centre are what keep the loaf from burning or drying.
+
+## Collection status and search log
+
+- **Status**: 5 records (5 numeric, 0 non-numeric). Numeric gate cleared (≥3 numeric → `## Temperature consensus` opened). Groups present: **B**.
+- **Traditions in this leaf**: American (five pages, B).
+- **Searches (2026-12-17, logged with language and terms)**:
+  - **English (en)** — "smoked meatloaf recipe non-American Caribbean South African", "smoked meatloaf braai recipe", "smoked embutido recipe", `"smoked embutido" OR "smoked meatloaf" Filipino OR Indian OR Caribbean OR African recipe`, `"smoked meatloaf" site:.za OR site:.in OR site:.ph OR site:.id`, `"smoked meatloaf" Nigerian OR Ethiopian OR Moroccan OR Lebanese recipe`. **Negative**: all returned pages were American barbecue or Australian (The Que Club, Group B) or tagged American (Immaculate Bites / African Bites labels its smoked meatloaf as American, Group B); no qualifying Group A or C smoked bound minced-meat loaf was found. No record was added.
+  - **Afrikaans / Turkish / Indonesian (multi)** — `smoked meatloaf recipe Afrikaans "vleisbrood" OR Turkish "füme" OR Indonesian "asap"`. **Negative**: no relevant non-US smoked meatloaf recipe returned.
+  - **Persian (fa)** — `ریختن کباب تابه ای دودی OR smoked کوفته`. **Negative**: no relevant Persian smoked meatloaf recipe returned.
+- **Open gaps in this leaf**: (1) no Group A, C or D record; the 2026-12-17 searches in English and target languages found none; (2) no page measures carryover on a smoker; (3) two records use mixed beef-and-pork mince and two give no weight, so no minutes-per-kilo rate can be derived; (4) the five American records were not re-verified in this pass (trust-earlier-records rule).
+
 ## Tree position
 
 | Field | Value |
@@ -222,3 +243,5 @@ smoker. The 165 °F pulls therefore sit further above the 71 °C floor than the 
 | Cut slug | `meatloaf` |
 | Method slug | `smoker` |
 | File | `meatloaf-smoker.md` |
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-17. 5 records (5 numeric, 0 non-numeric); `## Cut profile`, `## Styckesprofil`, `## Source recipes`, `## Temperature consensus`, `## What makes this method special`, `## Summary`, `## Collection status and search log`, `## Tree position`; `culinary_groups: [B]` matches the records; Group A/C negative searches logged.

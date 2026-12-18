@@ -25,7 +25,8 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-cooking_methods_researched: 1
+cooking_methods_researched: 1 # All four declared methods (braise, oven_roast, slow_cooker, smoker) have populated leaves; other enum methods were not surveyed.
+culinary_groups: [] # cut file holds no recipes of its own; the leaves carry A/B/C/D
 quality_assessed: 2026-04-29
 rest_time_min: 30
 rest_time_max: 60
@@ -43,22 +44,68 @@ Bringa, eller oxbringa, är nötdjurets bröstmuskler och räknas som framdelsk�
 
 ## Research files by cooking method
 
-| Method | Leaf file | Status |
-|--------|-----------|--------|
-| Oven roast | [brisket-oven_roast.md](./brisket-oven_roast.md) | 5 sources — no group label (debt) |
-| Braise | [brisket-braise.md](./brisket-braise.md) | 5 sources, Group B — 250–325 °F, 3½–5 h, pull 190–200 °F |
-| Slow cooker | [brisket-slow_cooker.md](./brisket-slow_cooker.md) | 5 sources, Group B — 8 h low, pull 195–205 °F |
-| Smoker | [brisket-smoker.md](./brisket-smoker.md) | empty — no records |
+| Method | Leaf | Records | Numeric | Non-numeric | Groups | Status |
+|--------|------|---------|---------|-------------|--------|--------|
+| `oven_roast` | [Oven Roast](./brisket-oven_roast.md) | 6 | 5 pull figures | 1 | A, B, C, D | ✅ COLLECTED (consensus opened) |
+| `braise` | [Braise](./brisket-braise.md) | 9 | 2 pull figures | 7 | A, B, C, D | ⚠️ COLLECTION INCOMPLETE |
+| `slow_cooker` | [Slow Cooker](./brisket-slow_cooker.md) | 8 | 3 pull figures | 5 | A, B, C, D | ⚠️ COLLECTION INCOMPLETE |
+| `smoker` | [Smoker](./brisket-smoker.md) | 5 | 5 pull figures | 0 | A, B, C, D | ✅ COLLECTED (consensus opened) |
+
+28 recipes across 4 methods.
+
+## Names for this cut in other languages — reference index
+
+Every name below comes from a source fetched for this cut. It is the search key for the next pass, not a glossary.
+
+| Group | Language / region | Name | What the source says it is | Status |
+|---|---|---|---|---|
+| D | Swedish | oxbringa, bringa | Köket.se (Markiz Talhaoui Tainton) uses *oxbringa* and allows *högrev*; Receptfavoriter (Henrik Mattsson) titles *Pulled oxbringa* and names *lägg*, *högrev* and *ytterlår* as equivalents; the braise leaf records *oxbringa* for this cut | this cut |
+| D | Danish | oksebryst (brisket) | MadGuru (Christian Nielsen) uses *oksebryst (brisket)* in a Texas-style slow-cooker recipe, fetched 2026-12-13 | this cut |
+| C | Turkish | döş | The Macrocenter braise record, fetched 2026-12-13, gives *döş* as the Turkish butchers' term for this body region, though the recipe headword is *dana brisket*; no equivalence is asserted | body-region name, not a direct cut equivalence |
+| D | Polish | mostek wołowy | Borniak's smoker record, fetched 2026-12-12, uses *mostek wołowy* for brisket | this cut |
+| A | Chinese (Traditional) | 牛胸肉 | QUBE BBQ's smoker record, fetched 2026-12-12, uses 牛胸肉 / brisket for the packer cut | this cut |
+| A | Korean | 차돌양지 | ezhomecooking.net reserve source, fetched 2026-12-12, uses 차돌양지 for brisket | named comparator, held as reserve and not promoted to a record |
+
+## Temperature consensus
+
+Derived from the records in the four leaves. No figures are averaged, and the cut's own probe target is shown separately from source-stated temperatures.
+
+- **Oven roast:** 88–93 °C (190–200 °F) across five numeric records (Group A Korean, B American/Jewish-American/British, C Middle Eastern); the Group D Swedish record states no internal temperature and finishes on the fork.
+- **Braise:** 190–200 °F (88–93 °C) from two numeric Group B records; the other seven records (three Group B, one Group A Chinese, one Group C Turkish, two Group D Swedish and Russian) state no internal temperature.
+- **Slow cooker:** 190–205 °F (88–96 °C) from three numeric Group B records; five records (Group B Southern Living and Meat Supermarket, Group A Chinese Oh Snap! Let's Eat!, Group C Immaculate Bites, Group D Danish MadGuru) state no internal temperature.
+- **Smoker:** 93–96 °C (199–205 °F) across all five numeric records (Texas, Jamaican, Taiwanese, South African, Polish); all sit in the top half of the cut's `pulled` band.
+
+The cut's `pulled` probe band (88–96 °C / 190–205 °F, target 93 °C / 200 °F) is supported by all four leaves where numbers are stated: the low end matches braise and oven roast, the high end matches slow cooker and smoker. The wider ceiling is the shredding end of slow-cooker brisket, not a disagreement. The seven braise records and five slow-cooker records that state no internal temperature are not assigned a figure.
+
+## Summary
+
+- **Records:** 28 in **4** method leaves — `oven_roast` 6, `braise` 9, `slow_cooker` 8, `smoker` 5.
+- **Leaves:** 4; `methods:` lists `braise`, `oven_roast`, `slow_cooker`, `smoker`, and all four now hold records.
+- **Culinary groups present in the leaves:** A, B, C, D in all four leaves (oven_roast, braise, slow_cooker, smoker). This cut file has no recipes of its own, so its `culinary_groups` is `[]`.
+- **Numeric sources:** 5 pull figures in oven_roast, 2 in braise, 3 in slow_cooker, 5 in smoker.
+- **Negative searches:** logged in each updated leaf (braise, slow_cooker, smoker, oven_roast).
+- **Sources accepted this stint:** braise 2 and slow_cooker 2 new records fetched 2026-12-17; smoker and oven_roast had wording/field updates only. Earlier records are accepted as written and were not re-verified.
+- **Reviewer sign-off:** 2026-12-17 (round 2, 0 items); previous review 2026-12-16 (round 6, 0 items).
+
+## Collection status
+
+| Field | Value |
+|-------|-------|
+| Records | 28 (oven_roast 6, braise 9, slow_cooker 8, smoker 5) |
+| Method leaves | 4 (`oven_roast`, `braise`, `slow_cooker`, `smoker`) |
+| Culinary groups | A, B, C, D in all four leaves (`oven_roast`, `braise`, `slow_cooker`, `smoker`) |
+| Numeric sources | oven_roast 5; braise 2; slow_cooker 3; smoker 5 |
+| Negative searches | logged in each updated leaf |
+| `cooking_methods_researched` | 1 — all four declared methods have populated leaves; other enum methods were not surveyed |
+| Leaf warning marker | ⚠️ COLLECTION INCOMPLETE in `braise` and `slow_cooker` only |
+| Reviewer sign-off | 2026-12-17 (round 2, 0 items) |
 
 ## Open gaps
 
-What is still open, and what would raise the quality of this cut most:
+What is open, and where the next pass would gain most:
 
-1. **The smoker file is empty.** `brisket-smoker.md` holds no records, and smoked brisket is the preparation this
-   cut is most famous for. That is the single largest hole in the file.
-2. **`brisket-oven_roast.md` names no tradition.** Five records and no group labels.
-3. **Group D is still missing, and the reason is real.** *Pepparrotskött* and *bringa* are boiled or simmered, not
-   oven-roasted, so a Swedish braise or boil page would be the honest target, not another American site.
-4. **The staged-oven record deserves a second source.** One test kitchen dropped from 325 °F to 250 °F when the
-   centre read 180 °F. No other page does that. A second page using a probe to change the oven would turn one
-   kitchen's trick into a method.
+1. **The braise leaf does not meet the analysis gate.** Nine records across Groups A–D, but only two state an internal temperature (both Group B: America's Test Kitchen and The Modern Proper); seven records, including the Group A Chinese, Group C Turkish and Group D Swedish and Russian records, state none. A third numeric braise source — ideally outside Group B — would close the gap.
+2. **The slow-cooker leaf's numeric evidence is all Group B.** Eight records across Groups A–D; the Group A Chinese and Group C West African-published records added on 2026-12-17 state no internal temperature, so all three numeric records remain Group B. A numeric source outside Group B would widen the probe base.
+3. **Oven-roast fetch dates are uneven.** Every record now has one citation form, but records 1–5 cite books or publications without a fetch date; the missing fetch dates are verification limits (record 1's URL was not re-fetched), and the group labels are on every record.
+4. **The staged-oven record deserves a second source.** One test kitchen dropped from 325 °F to 250 °F when the centre read 180 °F. No other page does that; the Russian record stages on the clock (180 °C uncovered, then 150 °C covered), not on the probe. A second page using a probe to change the oven would turn one kitchen's trick into a method.
+5. **The method survey beyond the four declared methods is open.** `methods:` lists braise, oven_roast, slow_cooker and smoker; sous-vide, boil, pressure-cooker and steam brisket were not surveyed in this stint, so `cooking_methods_researched` rests on the four declared methods only.

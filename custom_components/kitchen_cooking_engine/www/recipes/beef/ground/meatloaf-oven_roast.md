@@ -6,6 +6,7 @@ name: Meatloaf × Oven Roast
 category: beef
 meat: cow
 cut_type: Ground
+culinary_groups: [A, B, C, D]
 -->
 # Meatloaf × Oven Roast — Recipe Temperature Research
 
@@ -30,6 +31,7 @@ follow Livsmedelsverket rather than USDA.
 
 ### 1. Classic Meatloaf with Bacon Topping (inspired by America's Test Kitchen)
 **Inspired by**: America's Test Kitchen, *The Cook's Illustrated Cookbook* (America's Test Kitchen, 2011); cooksillustrated.com  
+**Tradition**: American — **Culinary Group B**. **Source basis**: published book citation; no URL or fetch date in this pass.
 **Serves**: 6–8 · **Prep**: 25 min · **Cook**: 60–75 min · **Rest**: 10 min
 
 **Ingredients**
@@ -64,6 +66,7 @@ follow Livsmedelsverket rather than USDA.
 
 ### 2. Köttfärslimpa (inspired by Tina Nordström)
 **Inspired by**: Tina Nordström, *Tina lagar svenskt* (Bonniers Förlag, 2009); köket.se  
+**Tradition**: Swedish — **Culinary Group D**. **Source basis**: published book citation; no URL or fetch date in this pass.
 **Serves**: 6 · **Prep**: 20 min · **Cook**: 50–60 min · **Rest**: 10 min
 
 **Ingredients**
@@ -95,6 +98,7 @@ follow Livsmedelsverket rather than USDA.
 
 ### 3. Italian-Inspired Meatloaf with Fennel & Sun-Dried Tomato (inspired by Nigella Lawson)
 **Inspired by**: Nigella Lawson, *Feast: Food to Celebrate Life* (Chatto & Windus, 2004); nigella.com/recipes  
+**Tradition**: British (Italian-inspired) — **Culinary Group B**. **Source basis**: published book citation; no URL or fetch date in this pass.
 **Serves**: 6 · **Prep**: 25 min · **Cook**: 60 min · **Rest**: 10 min
 
 **Ingredients**
@@ -127,6 +131,7 @@ follow Livsmedelsverket rather than USDA.
 
 ### 4. Roasted Vegetable Meatloaf (inspired by Ina Garten)
 **Inspired by**: Ina Garten, *Barefoot Contessa Back to Basics* (Clarkson Potter, 2008); barefootcontessa.com  
+**Tradition**: American — **Culinary Group B**. **Source basis**: published book citation; no URL or fetch date in this pass.
 **Serves**: 8 · **Prep**: 35 min · **Cook**: 75 min · **Rest**: 15 min
 
 **Ingredients**
@@ -161,7 +166,91 @@ follow Livsmedelsverket rather than USDA.
 
 ---
 
-## Tradition coverage and temperature discussion
+### 5. Pork Embutido (Filipino-style Meatloaf) — Lalaine Manalo (Kawaling Pinoy)
+**Inspired by**: Lalaine Manalo, "Pork Embutido (Filipino-style Meatloaf)", Kawaling Pinoy; https://www.kawalingpinoy.com/pork-embutido (published 7 March 2017, updated 14 September 2021; fetched 2026-12-17).
+**Tradition**: Filipino — **Culinary Group A**.
+**Serves**: 8 · **Prep**: 20 min · **Cook**: 1 hr (total 1 hr 20 min) · **Rest**: 8–10 min before opening the foil; 3–5 min before slicing after the optional fry
+
+**Temperature guidance** (as the source states it):
+- "Preheat oven to 375 F."
+- "Bake in the oven for about 50 to 60 minutes or a thermometer inserted in the center reads 160 F."
+- "Remove from the heat and let stand for about 8 to 10 minutes before opening the foil."
+- "Let stand for about 3 to 5 minutes before slicing into desired thickness."
+
+**Ingredients**
+- canola oil, about 1 tablespoon, for the pan
+- 1 onion, peeled and chopped
+- 1 ½ pounds (680 g) ground pork
+- 1 cup crushed pineapple, drained
+- 1 large carrot, peeled and shredded
+- ¼ cup raisins
+- ¼ cup *banana ketchup* (Filipino banana-based ketchup)
+- 3 eggs, well-beaten
+- 2 teaspoons salt
+- 1 teaspoon pepper
+- **Filling**: 3 eggs, hard-boiled, peeled and quartered; 3 *Vienna sausages* (small canned sausages), cut into four lengthwise
+
+**Method**
+1. Preheat the oven to 375 °F (190 °C).
+2. Heat about 1 tablespoon oil in a pan over medium heat; cook the onion until softened, then remove and cool completely.
+3. In a large bowl, combine the ground pork, crushed pineapple, carrots, sautéed onion, raisins, banana ketchup, beaten eggs, salt and pepper; mix until evenly distributed.
+4. Spread one third of the pork mixture on the centre of a 12-inch sheet of aluminium foil in a rectangle. Arrange the sliced hard-boiled eggs and Vienna sausages in the middle.
+5. Roll the mixture into a log about 3 inches in diameter, wrap the foil around it and crimp the ends tightly; double-wrap the roll with foil. Repeat with the remaining mixture.
+6. Put about 2 inches of water in a roasting pan, set a rack on top, and arrange the foil-wrapped rolls on the rack.
+7. Bake 50–60 minutes. Insert a thermometer into the centre of the loaf; **pull at 160 °F (71 °C)** — the source states "a thermometer inserted in the center reads 160 F".
+8. Remove from the oven and stand 8–10 minutes before opening the foil. Cool completely before the optional step of frying in 1 inch of hot oil until lightly browned on all sides, then stand 3–5 minutes and slice. Final serving temperature: **160 °F / 71 °C** (set, sliceable, slightly sweet from pineapple and banana ketchup).
+
+**What the source adds**: the first Group A record in the leaf, a foil-wrapped Filipino embutido log cooked in a water bath, with hard-boiled eggs and Vienna sausage in the centre and no breadcrumbs — eggs alone bind the pork.
+
+---
+
+### 6. Dalyan Köfte — Meatloaf with Boiled Eggs, Peas and Carrots — Ozlem Warren (Ozlem's Turkish Table)
+**Inspired by**: Ozlem Warren, "Dalyan Köfte – Meatloaf with boiled eggs, peas and carrots", Ozlem's Turkish Table; https://ozlemsturkishtable.com/2023/04/dalyan-kofte-meatloaf-with-boiled-eggs-peas-and-carrots (published 7 April 2023; fetched 2026-12-17).
+**Tradition**: Turkish — **Culinary Group C**.
+**Serves**: 6–8 · **Prep**: not stated (plus 1 hr rest in the fridge) · **Cook**: 45–50 min · **Rest**: 5–8 min
+
+**Temperature guidance** (as the source states it):
+- "Preheat fan oven to 180C/350F."
+- "Bake in the preheated oven for 45-50 minutes, until lightly browned at top and the meat is cooked."
+- "Take the cooked meatloaf out of the oven, rest for 5 - 8 minutes (this will make the slicing easier)."
+- No internal temperature is stated.
+
+**Ingredients**
+- 5 medium eggs, hard-boiled and peeled
+- For the köfte/meatloaf mixture:
+  - 1 kg (2 lb 3 oz) minced/ground beef (5–10 % fat)
+  - 2 medium onions, grated
+  - 2 medium eggs (save 1 egg white to glaze the meatloaf later)
+  - 60 g (2 oz) breadcrumbs
+  - 1 tsp *pul biber* (Turkish chilli flakes)
+  - 1 tsp ground cumin
+  - Sea salt and freshly ground black pepper to taste
+- For the rest:
+  - 2 medium carrots, trimmed and cut into pea-size pieces
+  - 255 g (9 oz) fresh or frozen peas
+  - 4 garlic cloves, finely chopped
+  - 2 tbsp double concentrated tomato paste
+  - 2 tbsp olive oil
+  - 255 ml (9 fl oz) water
+  - Sea salt and freshly ground black pepper to taste
+- Chunks of bread, rice or mashed potatoes, to serve
+
+**Method**
+1. Simmer the diced carrots in plenty of hot water, partially covered, for 10 minutes until partially cooked and still with a bite; drain and set aside.
+2. Put all the köfte ingredients in a large mixing bowl, saving 1 egg white, season with salt and pepper, and knead with your hands 2–3 minutes until well mixed. Shape into a large loaf, cover with cling film and rest in the fridge for 1 hour.
+3. Preheat a fan oven to 180 °C (350 °F) and put baking paper on a large tray; keep a small bowl of water with a drizzle of olive oil to help shape the loaf.
+4. Put the rested meatloaf on the paper and press it into a 35 × 28 cm rectangle about 1 cm high. Lay the peeled boiled eggs in a horizontal line across the centre, spread 3 tbsp carrots and 3 tbsp peas on both sides of the eggs, and leave 3 cm clear at both ends.
+5. Roll the meatloaf sheet tightly over the filling with the help of the baking paper, tuck and seal both ends, and brush the top and sides liberally with the reserved egg white.
+6. Bake 45–50 minutes, until lightly browned on top and the meat is cooked.
+7. While it bakes, make the sauce: heat the olive oil in a wide pan, stir in the garlic and tomato paste and cook 2 minutes over medium-high heat; add the remaining carrots and peas, pour in the water, season and bring to a boil, then simmer 4–5 minutes until the peas and carrots are cooked but not mushy.
+8. Insert a probe into the centre of the loaf; **pull temperature: not stated by source.** The source's only doneness cue is "until lightly browned at top and the meat is cooked."
+9. Take the loaf out, rest 5–8 minutes, slice thickly and serve with the hot peas and carrots in tomato sauce. Final serving temperature: **not stated by source**.
+
+**What the source adds**: the first Group C record in the leaf, a Turkish dalyan köfte rolled around boiled eggs, peas and carrots, baked at 180 °C fan for 45–50 minutes; it is the leaf's only non-numeric record and its only record with a vegetable filling.
+
+---
+
+## Temperature consensus
 
 | Record | Tradition | Group | Stated pull | Stated serve |
 |---|---|---|---|---|
@@ -169,17 +258,43 @@ follow Livsmedelsverket rather than USDA.
 | Nordström, *Tina lagar svenskt* | Swedish | D | 68–72 °C | 72–75 °C |
 | Lawson, *Feast* | British | B | 70–72 °C | 74–77 °C |
 | Garten, *Barefoot Contessa Back to Basics* | American | B | 68–70 °C | 72–74 °C |
+| Manalo, Kawaling Pinoy | Filipino | A | 71 °C (160 °F) | 71 °C (160 °F) |
+| Warren, Ozlem's Turkish Table | Turkish | C | not stated by source | not stated by source |
 
-**Groups: B, D.** One leaf, one method, and a 4 °C band at the pull (68–72 °C) that widens to 6 °C at the plate
-(71–77 °C) — because the four records carry different carryover figures, from 5 °C in the ATK loaf to 7 °C in
-Nigella's.
+The leaf holds **six records, five of them numeric**; the range below rests on the five numeric ones only. The numeric pull band is **68–72 °C (155–162 °F)**, and the numeric final serving range is **71–77 °C (160–170 °F)**, widening at the plate because the four book records carry different carryover figures (5–7 °C) and the Filipino embutido serves at its pull temperature of 71 °C. All five numeric records' final serving ranges sit in the cut's `done` band (min 71 / target 71 / max 77 °C), and the pull end of ATK/Garten (68–70 °C) sits below the target by design before carryover; `recommended_doneness: done` remains the match. The Turkish dalyan köfte is non-numeric and is listed as a comparator, not counted in the range.
+
+### Non-numeric comparators
+
+| Tradition | Source | Source-stated doneness cue (verbatim) | Internal temperature |
+|---|---|---|---|
+| Turkish (Ozlem Warren) | Ozlem's Turkish Table, "Dalyan Köfte – Meatloaf with boiled eggs, peas and carrots" | "Bake in the preheated oven for 45-50 minutes, until lightly browned at top and the meat is cooked." | not stated by source |
+
+**Groups: A, B, C, D.** Six records across five traditions — American (two), Swedish, British, Filipino and Turkish. The numeric pull band is 68–72 °C and the plate range 71–77 °C; the Turkish dalyan köfte states no internal temperature, so it sits outside the numeric range.
 
 **The disagreement worth keeping**: ATK and Garten both pull at 68–70 °C and both warn that going higher gives a
 chalky slice; Nigella pulls two degrees higher and says the Parmesan and sun-dried tomato hold the moisture that
-makes it safe. The loaf, not the number, decides.
+makes it safe. The Filipino embutido probes at 160 °F (71 °C) and serves at that temperature, in the middle of the
+book range. The loaf, not the number, decides.
 
-**Caveat**: the records cite published books; their figures are as the earlier pass recorded them and were not
-re-verified against the printed pages in this pass.
+**Caveat**: records 1–4 cite published books; their figures are as the earlier pass recorded them and were not
+re-verified against the printed pages in this pass. Records 5–6 were fetched on 2026-12-17.
+
+## What makes this method special
+
+Oven roasting surrounds the loaf with dry, moderate air, so the surface browns and sets while the centre heats by conduction through the dense minced meat. That is why the oven method allows a taller, free-formed loaf than an air fryer or a slow cooker, and why the binder matters: a panade or egg holds moisture while the crust forms. The leaf also shows the two oven routes: a free loaf on a rack or sheet (the four book records), and a foil-wrapped embutido log baked in a water bath, where steam inside the foil sets the loaf more gently and the water bath keeps the bottom from drying. The Turkish dalyan köfte adds a third route — a rolled loaf with a boiled-egg and vegetable filling — baked until lightly browned and rested before slicing. Carryover is larger than in the flat air-fryer loaf because the taller mass stores heat, which is why the book records pull a few degrees below their serving target and rest for 10–15 minutes.
+
+## Summary
+
+An oven-roasted meatloaf is a browned, firm loaf with a set crust and a moist, sliceable centre, cooked by dry oven heat around a free-formed or pan-shaped mass. It is the classic match for this cut because the moderate oven gives the centre time to reach safe temperature without burning the surface, and the shape can be tall enough to feed a family; the foil-wrapped water-bath method slows the surface browning for a softer, more delicate embutido. The cook gains a crisp exterior and a predictable bake, and gives up some speed compared with an air fryer and some moisture control compared with a slow cooker; resting and probing at the centre are what protect the slice.
+
+## Collection status and search log
+
+- **Status**: 6 records (5 numeric, 1 non-numeric). Numeric gate cleared (≥3 numeric → `## Temperature consensus` opened). Groups present: **A, B, C, D**.
+- **Traditions in this leaf**: American (two book records, B), Swedish (book, D), British (book, B), Filipino (fetched, A), Turkish (fetched, C).
+- **Searches (2026-12-17, logged with language and terms)**:
+  - **English / Filipino (en)** — "filipino embutido recipe baked meatloaf oven temperature", "embutido recipe Filipino style meatloaf", "Pork Embutido Filipino-style Meatloaf". **Accepted**: Lalaine Manalo, Kawaling Pinoy, "Pork Embutido (Filipino-style Meatloaf)" (named author, full quantities and steps, 375 °F, 160 °F centre). **Rejected/not stored**: Serious Eats, "Embutido (Filipino-Style Meatloaf)" by Yana Gilbuena (page fetch returned only partial ingredient text; not used), NYT Cooking, Bon Appétit, Epicurious, The Spruce Eats, Manila Spoon and Panlasang Pinoy embutido pages (returned in results but not needed once the leaf reached six records; the Kawaling Pinoy page was the complete named-author fetch).
+  - **Turkish (tr)** — `dalyan köfte tarifi fırında iç malzeme havuç yumurta`, `site:nefisyemektarifleri.com dalyan köfte`, `site:yemek.com dalyan köfte`. **Accepted**: Ozlem Warren, Ozlem's Turkish Table, "Dalyan Köfte – Meatloaf with boiled eggs, peas and carrots" (named author, full quantities and numbered steps, oven 180 °C fan 45–50 min, no internal temperature). **Rejected/not stored**: yemek.com "Dalyan Köfte" (chef Yasemin Gürsürer; full recipe, 190 °C fan 45 + 15 min, no internal temperature), TahtaKepçe, Kevser'in Mutfağı, Gastromanya, Bidokunuş and Petit Gourmets dalyan köfte pages (not needed once the leaf reached six records; Ozlem Warren's page was selected for its English-language notes and explicit rest step).
+- **Open gaps in this leaf**: (1) Group C rests on one non-numeric Turkish record; no second Group C oven record; (2) Group D rests on one book record (Swedish) not re-verified in this pass; (3) records 1–4 are book citations without URLs or fetch dates; (4) the Turkish record states no internal temperature, so the leaf's numeric range still rests on five records.
 
 ## Tree position
 
@@ -190,3 +305,5 @@ re-verified against the printed pages in this pass.
 | Cut slug | `meatloaf` |
 | Method slug | `oven_roast` |
 | File | `meatloaf-oven_roast.md` |
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-17. 6 records (5 numeric, 1 non-numeric); `## Cut profile`, `## Styckesprofil`, `## Source recipes`, `## Temperature consensus` (with non-numeric comparator block), `## What makes this method special`, `## Summary`, `## Collection status and search log`, `## Tree position`; every new record has URL, fetch date, tradition and group, quantities, numbered steps, probe step, bolded pull and serving lines, and closing `---`; `culinary_groups: [A, B, C, D]` matches the records.

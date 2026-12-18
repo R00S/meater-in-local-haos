@@ -6,6 +6,7 @@ name: Eel × Grill
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [A, B, C, D]
 -->
 # Eel × Grill — Recipe Temperature Research
 
@@ -113,6 +114,26 @@ Grillad ål är en av världens mest betydelsefulla fiskrätter: den japanska *u
 
 ---
 
+### 5. Grilovaný úhoř — Ekucharka.cz (Czech grilled eel)
+**Inspired by**: https://www.ekucharka.cz/recept/2707-grilovany-uhor (fetched 2026-12-18). Ekucharka.cz user recipe by Petuler, published 18 July 2020; Czech tradition. Note: the source keeps the skin on for grilling and gives no internal temperature, so none is inferred.
+**Serves**: 2 · **Prep**: 15 min · **Cook**: 20 min · **Rest**: not stated
+
+**Ingredients**
+- 1 smaller eel (*úhoř*), about 50–60 cm, gutted, skin left on
+- 2 tsp fish seasoning (*koření na ryby*)
+- 2 tbsp lemon juice
+- salt, to taste
+
+**Method**
+1. Gut the eel: cut from the vent to the head, remove all innards, rinse well and cut into larger chunks. The skin does not need to be removed for grilling.
+2. Salt the chunks, sprinkle with lemon juice and fish seasoning, and let them rest while the grill heats.
+3. Grill over a hot grill for about 10 minutes per side.
+4. Insert the probe lengthwise into the thickest chunk from the cut end to check doneness.
+5. **Pull temperature: not stated by source.** The source gives no internal temperature or explicit pull point; do not infer one from the stated time.
+6. Serve with vegetables, grilled courgette, bread and lemon. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Source | Country | Method notes | Pull temp |
@@ -124,12 +145,25 @@ Grillad ål är en av världens mest betydelsefulla fiskrätter: den japanska *u
 
 The observed pull range is **65–68°C**. The Japanese kabayaki tradition uses multiple glaze-and-grill passes and a steaming step that drive the internal temperature higher than direct European grilling; the Dutch, German and Turkish methods all converge at 65 °C. All traditions treat the eel as a fully rendered, well_done fish rather than a medium-finish product. The fat content of eel gives it wide tolerance at these temperatures without drying.
 
+**Non-numeric comparator (not in the range):** Ekucharka.cz (Czech Republic, Group D) grills one 50–60 cm eel about 10 minutes per side and states no internal temperature. It is kept as a comparator beside the table, not as a consensus row.
+
 ## What makes this method special
 
 Grilling activates eel's fat in a way no other method does: the heat renders subcutaneous fat into the flesh from both outside and inside simultaneously, while the grill surface crisps the exterior. In Japanese kabayaki, this fat-rendering is deliberately managed through the steaming step, which disperses the liquefied fat evenly through the flesh before the final glaze passes. In European grilling, the same fat self-bastes the sections during cooking, producing a rich, robust character that pairs naturally with acidic sauces (mustard, lemon, sumac). Grilled eel is also the best use case for the MEATER probe's lengthwise insertion technique along the body axis.
 
 ## Summary
 
-Grilling is one of the most important eel methods globally. Japanese kabayaki (Group A), Dutch, German and Turkish (Group C) sources all finish at 65–68 °C, confirming well_done as the correct recommendation. The fat content of eel is the key structural difference from lean white fish: it allows extended direct-heat exposure without drying, making grilling an exceptional match for this species.
+Grilling is one of the most important eel methods globally. Japanese kabayaki (Group A), Dutch and German grilling (Group B) and Turkish ızgara (Group C) finish at 65–68 °C, confirming well_done as the correct recommendation, and a Czech recipe adds the Group D tradition without a stated internal temperature. The fat content of eel is the key structural difference from lean white fish: it allows extended direct-heat exposure without drying, making grilling an exceptional match for this species.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31. 4 source recipes (JP/NL/DE/TR); cut profile is method-specific (not a copy of the parent); temperature consensus 65–68°C; probe insert step present in each recipe; all mandatory sections present. **Group A covered**: Japanese unagi kabayaki (source 1). **Group C covered**: Turkish yılan balığı ızgara (source 4).
+## Method boundary
+
+This leaf covers eel cooked over direct heat on a charcoal, gas or mangal grill, including skewers and a grill basket. A recipe cooked in a pan with a small amount of fat belongs in `eel-pan_fry.md`; an oven dish belongs in `eel-oven_bake.md`; a smoker chamber belongs in `eel-smoker.md`; and a liquid braise belongs in `eel-braise.md`.
+
+## Collection status and search log
+
+- **Records:** 5 (records 1–4 accepted as written; record 5 added 2026-12-18). **Numeric internal-temperature sources:** 4; **non-numeric comparators:** 1.
+- **Groups:** A (Japan), B (Netherlands, Germany), C (Turkey), D (Czech Republic). All four groups are present in this leaf.
+- **Searched 2026-12-18** in Swedish (`grillad ål recept`), Czech (`grilovaný úhoř recept`) and Polish (`węgorz z grilla przepis`). Swedish results were salmon, beef and smoked-eel salad pages; the Czech result (Ekucharka.cz, Petuler) was accepted as record 5. No further qualifying Polish grilled eel recipe was found.
+- **Limits:** the Czech record states no internal temperature; records 1–3 are book-inspired or untraceable adapters accepted as written; Group D rests on one source.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Five records cover Groups A, B, C and D, but only four are numeric and records 1–3 are book-inspired adapters; the Czech comparator states no temperature. The collection gate is met at 5 records.

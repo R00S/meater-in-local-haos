@@ -6,6 +6,7 @@ name: Flank Steak × Sous Vide
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, D]
 rest_time_min: 0
 rest_time_max: 3
 carryover_temp_c: 1
@@ -151,6 +152,35 @@ I det förseglade påset avdunstar ingenting, så steken behåller sin saft. Eft
 
 ---
 
+---
+
+### 6. Flankstek sous vide (Frida Jakobsson, Hemmanytt.se, Sweden)
+**Source**: Frida Jakobsson, Hemmanytt.se, *Flankstek sous vide*, https://www.hemmanytt.se/recept/flankstek-sous-vide (fetched 2026-12-17; published 2021-11-18)
+**Culinary group**: D — Swedish (Hemmanytt.se)
+**Serves**: 4 · **Prep**: 10 min + 4–6 h marinade (up to 24 h) · **Cook**: sous vide 2 h at 55 °C (1½ h if 1–1.2 cm thick; 2–2½ h if thicker) · **Rest**: not stated
+
+**Ingredients**
+- 600 g flank steak, about 1–2 cm thick
+- salt and pepper
+- ½ dl olive oil
+- ½ dl balsamic vinegar (good quality)
+- 1 tbsp coarse-grained old-fashioned mustard
+- ½ tsp garlic powder
+- 1 tsp dried rosemary
+- 1 tsp dried thyme
+
+**Method**
+1. Set the sous vide water to 55 °C for medium rare; it takes about 15 min to reach temperature.
+2. Make the marinade: combine all marinade ingredients in a small saucepan. Pour half into a zip bag and keep the other half in the pan for a glaze.
+3. Season the steak, score it all over with a small sharp knife so the marinade can seep in, put it in the bag with the marinade, seal and massage, and marinate in the fridge 4–6 h (or up to 24 h).
+4. Vacuum-seal, or use a large zip bag with the water-displacement method after removing the steak from the marinade and patting off excess. Put the bag(s) in the water bath. Cook 1½ h if the steak is about 1–1.2 cm thick, or 2–2½ h if thicker.
+5. While the steak cooks, boil the remaining marinade, lower the heat to medium and reduce until it coats the back of a spoon.
+6. Finish: heat a grill to high or a frying pan 10 min before the steak is done. Remove from the bag, pat dry, spray with oil, season lightly, and sear 1 min per side on the grill or in the pan (1–2 tsp oil, medium-high, 1 min per side).
+7. **Probe note**: Circulator temperature is the cook target; after the bath, insert the probe at the thick end to confirm centre temperature before the post-bath sear.
+8. Slice thinly and spoon over the glaze.
+
+**Pull / target**: **55 °C (131 °F)** water bath for medium rare; cook 1½–2½ h depending on thickness. Final serving temperature: **not stated separately**. **What the source adds**: the first Group D sous-vide record; a Swedish home-cooking page with quantities and numbered steps, a longer marinade, and a 55 °C bath.
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -160,13 +190,19 @@ I det förseglade påset avdunstar ingenting, så steken behåller sin saft. Eft
 | British modernist (Blumenthal) | Medium-rare | 55–57 °C (131–135 °F) |
 | Korean-American (Chang) | Medium | 57–60 °C (135–140 °F) |
 | Mexican (Olvera) | Medium-rare | 55–58 °C (131–136 °F) |
+| Sweden (Hemmanytt.se) | Medium-rare | 55 °C bath for 1½–2½ h; final not stated separately |
 
-The observed range spans **54–60 °C (129–140 °F)**. The tightest cluster sits at 54–57 °C, representing the American, British, and Mexican traditions that prioritise maximum tenderness from fibre relaxation. Keller and Chang sit slightly higher at 57–60 °C, reflecting a French preference for a firmer, yielding texture and a Korean tradition that accepts medium doneness. The sous vide bath time interacts with temperature: lower temperatures (54–55 °C) generally require longer holds (2–3 hours) to achieve the same fibre relaxation that higher temperatures (57 °C) can achieve in 1–1.5 hours. `recommended_doneness` is `medium_rare` across all five traditions, with Keller/Chang at the upper end of that band.
+The observed range spans **54–60 °C (129–140 °F)**. The tightest cluster sits at 54–57 °C, representing the American, British, and Mexican traditions that prioritise maximum tenderness from fibre relaxation, and the fetched Swedish record adds 55 °C. Keller and Chang sit slightly higher at 57–60 °C, reflecting a French preference for a firmer, yielding texture and a Korean tradition that accepts medium doneness. The sous vide bath time interacts with temperature: lower temperatures (54–55 °C) generally require longer holds (2–3 hours) to achieve the same fibre relaxation that higher temperatures (57 °C) can achieve in 1–1.5 hours. `recommended_doneness` is `medium_rare` across all traditions, with Keller/Chang at the upper end of that band.
 
 ## What makes this method special
-Sous vide uniquely separates the temperature target from the time target for flank steak: in any other method, reaching 54 °C takes seconds and leaves no time for fibre relaxation, but in a water bath, the steak can hold at 54 °C for two hours, allowing enzymatic and structural changes that no pan or grill can replicate. The result is a cut that is tender from the inside out, not just from slicing technique. The sealed-bag environment also prevents the moisture loss that makes high-heat methods so time-critical for lean flank — the bag retains every drop of juice. The post-bath sear is technically optional (though universally recommended for crust and flavour): the cook is already done by the time the steak hits the pan.
+Sous vide uniquely separates the temperature target from the time target for flank steak: in any other method, reaching 54 °C takes seconds and leaves no time for fibre relaxation, but in a water bath, the steak can hold at 54 °C for two hours, allowing enzymatic and structural changes that no pan or grill can replicate. The result is a cut that is tender from the inside out, not just from slicing technique. The sealed-bag environment also prevents the moisture loss that makes high-heat methods so time-critical for lean flank — the bag retains every drop of juice. The post-bath sear is technically optional (though universally recommended for crust and flavour): the cook is already done by the time the steak hits the pan. **Method boundary**: sous vide here means the steak is vacuum-sealed and cooked in a temperature-controlled water bath; a marinade before bagging is part of preparation. A brief grill or pan sear after the bath is a finishing step, not a separate cooking method, and a steak cooked only in a pan or oven does not belong to this leaf.
 
 ## Summary
-Sous vide is the best method for achieving consistent tenderness in flank steak because the extended hold at a precise temperature relaxes the coarse muscle fibres without the moisture loss that ruins this lean cut at high heat. The five traditions converge on 54–57 °C for 1.5–3 hours, with the key variable being time rather than temperature — longer holds at 54–55 °C produce the same result as shorter holds at 57 °C. All traditions finish with a brief post-bath sear for crust, and all slice against the grain.
+Sous vide is the best method for achieving consistent tenderness in flank steak because the extended hold at a precise temperature relaxes the coarse muscle fibres without the moisture loss that ruins this lean cut at high heat. The traditions converge on 54–57 °C for 1.5–3 hours, with the fetched Swedish record at 55 °C for 1½–2½ h; the key variable is time as much as temperature. All traditions finish with a brief post-bath sear for crust, and all slice against the grain. The 2026-12-17 pass added record 6 and kept the five earlier records as written.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:35:00Z. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (USA/Kenji, French modernist, British modernist, Korean-American, Mexican). Each recipe has full ingredients with quantities, numbered method steps, explicit probe note addressing sous vide exception, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Swedish (`flankstek sous vide recept`), English (`sous vide flank steak`) and Japanese (`フランクステーキ 低温調理`). Accepted Frida Jakobsson / Hemmanytt.se Swedish flankstek sous vide (Group D, 55 °C). Rejected/not used: INKBIRD Japanese sous-vide flank page (equipment-brand blog, Group A attribution uncertain), US sous-vide pages in the existing Group B tradition, and pages without full quantities or numbered steps. No qualifying Group C sous-vide flank record was found.
+- **Limits:** records 1–5 remain cookbook reconstructions accepted as written; record 6 marinates before bagging and can sear on a grill or in a pan; it gives no separate final serving temperature; Group C is absent. The water bath is the cook; the post-bath grill or pan sear is only a finish.
+
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Six records: records 1–5 are cookbook reconstructions accepted as written; record 6 is a fetched Swedish page from 2026-12-17. Earlier check dated 2026-03-04T21:35:00Z.

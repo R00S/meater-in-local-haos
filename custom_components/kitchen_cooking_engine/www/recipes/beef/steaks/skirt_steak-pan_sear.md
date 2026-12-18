@@ -6,6 +6,7 @@ name: Skirt Steak × Pan Sear
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, C, D]
 -->
 # Skirt Steak × Pan Sear — Recipe Temperature Research
 
@@ -116,6 +117,29 @@ Pannsearing i gjutjärn eller rostfritt stål ger mellangärdet den mest koncent
 5. **Pull at 54–57 °C (130–135 °F).** Samuelsson's Ethiopian-American standard: medium, allowing the bold berbere spice to caramelise fully against the meat.
 6. Rest 3 minutes. Slice; serve with injera. Final serving temperature: **57–60 °C / 135–140 °F** (medium, Ethiopian-American standard).
 
+### 6. Skirt steak w azjatyckim stylu BBQ (BBQ.pl, Poland)
+**Source**: BBQ.pl, *Skirt steak w azjatyckim stylu BBQ*, https://bbq.pl/skirt-steak-w-azjatyckim-stylu-bbq (published 2021-02-15)
+**Serves**: 4 · **Prep**: 10 min (+ at least 6 h marinade) · **Cook**: 10–13 min (recipe card lists 35 min) · **Rest**: not stated
+
+**Ingredients**
+- 1 skirt steak, about 700 g, cut into 2 portions
+- 80 ml (⅓ cup) soy sauce
+- 80 ml (⅓ cup) dark brown BBQ sauce
+- 2 tbsp creamy peanut butter
+- ½ tsp garlic powder
+- 8 scallion leaves, split lengthwise
+- Equipment: thick-bottomed grill pan and meat tongs; the source also allows a grill grate
+
+**Method**
+1. Take the steak from the fridge and cut it into 2 portions of about 300 g each.
+2. Mix the soy sauce, BBQ sauce, peanut butter and garlic powder. Put the steaks and marinade in a zip bag, coat evenly, seal, and marinate at least 6 hours in the fridge (overnight is fine), turning now and then.
+3. Remove the steaks from the bag and wipe off excess marinade. Cook them in a thick grill pan (the source also allows a grill grate or grill) for 10–13 minutes, turning now and then, to medium-rare (62 °C) or medium (71 °C). Put the scallion leaves on the meat for the last 3 minutes.
+4. Slice the steak into thin slices across the grain and serve with the scallion.
+
+**Pull / target**: **62 °C (144 °F) for medium-rare to 71 °C (160 °F) for medium**, as the source prints its doneness temperatures; no probe placement is stated. Final serving temperature: **not stated separately**.
+
+**Why it belongs here**: the first Group D record in this leaf; a Polish skirt steak recipe with full quantities, an internal temperature target and a thick grill pan, with a grill-grate alternative noted in the Limits.
+
 ---
 
 ## Temperature consensus
@@ -127,10 +151,13 @@ Pannsearing i gjutjärn eller rostfritt stål ger mellangärdet den mest koncent
 | 3. Nobu Matsuhisa | Japanese | medium-rare | 52–54 °C | 55–57 °C |
 | 4. Fergus Henderson | British | medium-rare | 50–52 °C | 53–56 °C |
 | 5. Marcus Samuelsson | Ethiopian-American | medium | 54–57 °C | 57–60 °C |
+| 6. BBQ.pl | Polish | medium-rare to medium | 62–71 °C target | not stated |
 
-Three records pull at **52–54 °C**. The two ends of the leaf are the interesting ones: Henderson serves at 53–56 °C — the
-lowest plate figure in the cut — and Samuelsson at 57–60 °C, because the berbere spice is cooked against the meat and a
-medium interior is wanted. Kennedy notes that in taco service the same cut is often taken to 57 °C.
+Three records pull at **52–54 °C**. The two ends of the numeric plate figures are interesting: Henderson serves at 53–56 °C —
+the lowest plate figure in the cut — and Samuelsson at 57–60 °C, because the berbere spice is cooked against the meat and a
+medium interior is wanted. Kennedy notes that in taco service the same cut is often taken to 57 °C. The Polish record prints
+62 °C for medium-rare and 71 °C for medium as its internal targets, with no separate serving figure; those numbers sit
+above the rest and are recorded as written.
 
 ## What makes this method special
 
@@ -140,5 +167,28 @@ runs along the short dimension of this cut — and serves it within a few minute
 
 ## Summary
 
-Pan searing spans the cut's widest plate range, 53–60 °C, on five records from four traditions. Groups A, B and C are
-present; D is missing.
+Pan searing spans a pull/target range of 50–71 °C and a serving range of 53–60 °C where stated, on six
+records. Groups A, B, C and D are all present.
+
+
+## Method boundary
+
+Pan searing uses a dry or near-dry pan at maximum heat for a short crust; recipes cooked through in a moderate oil film or
+on a flat comal belong in `skirt_steak-pan_fry.md`. The Polish record is kept here because its equipment is a heavy grill
+pan; the source also allows a grill grate, which belongs with the grill method if a grill is used instead.
+
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-18. Searched 2026-12-18 in Polish (`skirt steak przepis patelnia`, `skirt steak na patelni`), Swedish (`mellangärde stekpanna recept`, `skirt steak stekpanna`), Danish and Norwegian (`skirt steak pande opskrift`, `mellomgulv oppskrift stekepanne`) and Russian (`покромка стейк рецепт сковорода`, `скёрт стейк рецепт`). Accepted BBQ.pl (Polish Group D). Rejected/not used: Steak-out.dk Danish outside/inside skirt pages give a pan/grill method but no ingredient quantities; Russian eda.rambler gives a cast-iron skillet recipe by Maria Larionova but calls the cut пашина (flank/plate) and gives no temperature; Norwegian Matprat.no skillet pages use oil and butter and fit pan frying; Grandkulinar Russian pages are translations with no named human author; other English pan-sear pages repeat Group B.
+- **Limits:** record 6 uses a thick grill pan with a grill-grate alternative and gives 62–71 °C target temperatures without a rest time or serving figure; records 1–5 are book citations. The leaf has 6 records, 6 numeric, all four culinary groups.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `skirt_steak` |
+| Method slug | `pan_sear` |
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-18. Six full source records, six numeric, all four culinary groups, analysis sections complete.

@@ -6,6 +6,7 @@ name: Beef Tenderloin Roast × Grill
 category: beef
 meat: cow
 cut_type: Roasts
+culinary_groups: [A, B, C, D]
 -->
 # Beef Tenderloin Roast × Grill — Recipe Temperature Research
 
@@ -21,6 +22,7 @@ På grillen tillagas en hel oxfilé i två steg: först färg på direkt värme,
 
 ### 1. Grillad oxfilé (ICA, Sweden)
 **Source**: ICA, *Grillad oxfilé*, https://www.ica.se/recept/grillad-oxfile-728919  
+**Tradition**: Swedish — **Culinary Group D** (Swedish).  
 **Serves**: 4 · **Prep**: 10 min · **Cook**: under 30 min · **Rest**: none stated
 
 **Ingredients**
@@ -41,6 +43,7 @@ På grillen tillagas en hel oxfilé i två steg: först färg på direkt värme,
 
 ### 2. Helgrillad oxfilé (Hank's True BBQ, Sweden)
 **Source**: Hank's True BBQ (Henrik Oscarsson), *Helgrillad oxfilé*, https://hankstruebbq.com/se/helgrillad-oxfile  
+**Tradition**: Swedish — **Culinary Group D** (Swedish).  
 **Serves**: 12 · **Prep**: 10 min · **Cook**: about 1 hour · **Rest**: 20–30 min
 
 **Ingredients**
@@ -62,6 +65,7 @@ På grillen tillagas en hel oxfilé i två steg: först färg på direkt värme,
 
 ### 3. Grillad hel oxfilé (Tasteline, Sweden)
 **Source**: Tasteline, *Grillad hel oxfilé*, https://www.tasteline.com/recept/grillad-hel-oxfile  
+**Tradition**: Swedish — **Culinary Group D** (Swedish).  
 **Serves**: 4 · **Prep**: 15 min · **Cook**: about 1 hour · **Rest**: in foil, time not stated
 
 **Ingredients**
@@ -87,6 +91,7 @@ På grillen tillagas en hel oxfilé i två steg: först färg på direkt värme,
 
 ### 4. Chargrilled beef eye fillet (Tasman Butchers, Australia)
 **Source**: Tasman Butchers, *Chargrilled beef eye fillet*, https://tasmanbutchers.com.au/our-recipes/chargrilled-beef-eye-fillet  
+**Tradition**: Australian — **Culinary Group B** (Australian).  
 **Serves**: 6 · **Prep**: 25 min · **Cook**: 45 min · **Rest**: 10 min
 
 **Ingredients**
@@ -108,6 +113,7 @@ På grillen tillagas en hel oxfilé i två steg: först färg på direkt värme,
 
 ### 5. Reverse-Seared Beef Fillet (Weber, Australia)
 **Source**: Weber Australia (Laura Romeo), *Reverse-Seared Beef Fillet, Tuna Tonnato and Roasted Shallots*, https://anz.weber.com/en-au/blogs/recipes/reverse-seared-beef-fillet-tuna-tonnato-and-roasted-shallots  
+**Tradition**: Australian — **Culinary Group B** (Australian).  
 **Serves**: 6 · **Prep**: 60 min · **Cook**: 1 hr 30 min · **Rest**: while the barbecue heats for the sear
 
 **Ingredients**
@@ -130,6 +136,66 @@ På grillen tillagas en hel oxfilé i två steg: först färg på direkt värme,
 
 ---
 
+### 6. Hardallı Peynirli Dana Bonfile (İçim, Turkey)
+**Source**: İçim, *Hardallı Peynirli Dana Bonfile Tarifi*, https://www.icim.com.tr/tarifler/hardalli-peynirli-dana-bonfile-tarifi (fetched 2026-12-17).  
+**Tradition**: Turkish — **Culinary Group C** (Turkish).  
+**Serves**: 4 · **Prep**: total 65 min · **Cook**: about 30 min on the grill + 4 min in the oven · **Rest**: 15 min
+
+**Ingredients**
+- 5 kg beef tenderloin (*dana bonfile*)
+- 1 tsp salt
+- 1 tsp freshly ground black pepper
+- 2 tbsp chopped parsley
+- 2 tbsp chopped fresh thyme
+- 1 tbsp fresh rosemary
+- 4 tbsp Dijon mustard
+- 3 tbsp İçim cream cheese
+- 1 tbsp olive oil
+
+**Method**
+1. Rub the tenderloin all over with salt, pepper and olive oil.
+2. Heat the grill to high and put the seasoned tenderloin on the grill grates.
+3. Grill about 30 minutes, turning, until it reaches medium doneness (*orta pişmiş*).
+4. Remove from the grill and rest on a cutting board 15 minutes.
+5. Lay a wide piece of cling film on the worktop and scatter the parsley, thyme and rosemary over it.
+6. Coat the rested, warm tenderloin with Dijon mustard and then cream cheese; wrap it in the herb cling film and leave 5 minutes.
+7. Heat the oven to 150 °C and put the unwrapped tenderloin on a paper-lined tray.
+8. Bake 4 minutes at 150 °C.
+9. Slice and serve hot.
+
+**Pull temperature: not stated by source.** The only doneness cue is "orta pişmiş" (medium) after about 30 minutes on the grill. Final serving temperature: **not stated by source**.
+
+**What the source adds**: the leaf's first Group C and first Turkish record, and a whole tenderloin cooked directly on a high grill and then given a 4-minute 150 °C oven finish to set a mustard–cream-cheese coating. The grill is the main cook; the oven step is a finish, not a second roasting method. The 5 kg quantity is a food-service batch, and the source prints no probe figure.
+
+---
+
+### 7. 【BBQ日誌】牛ヒレ肉のロースト (肉焼きおじさん, Japan)
+**Source**: 肉焼きおじさん, *【BBQ日誌】牛ヒレ肉のロースト*, https://note.com/29yaki/n/ncab07c5c9443 (published 2026-01-12; fetched 2026-12-17).  
+**Tradition**: Japanese home barbecue — **Culinary Group A** (Japanese).  
+**Serves**: not stated (800 g fillet) · **Prep**: salt cure overnight; setup time not stated by source · **Cook**: about 1–2 hr indirect + 1–2 min turns direct · **Rest**: at least a few minutes, ideally 10–15 min
+
+**Ingredients**
+- 800 g beef fillet (牛ヒレ肉), trimmed and tied
+- 8 g salt (1% of the meat weight)
+- unsalted butter, for the flavoured butter (quantity not stated by source)
+- black pepper, herbs, garlic and mustard, to taste (source gives no quantities)
+
+**Method**
+1. Pat the fillet dry, trim excess fat and sinew, tie it with butcher's string into an even shape, rub with 8 g salt, and keep uncovered in the fridge overnight.
+2. Soften unsalted butter and mix in black pepper, herbs, garlic and mustard to taste; chill until firm.
+3. Light a small chimney of charcoal in a kettle grill and set a two-zone fire with the coals on one side; wait until the indirect zone is about 105 °C (target 100–120 °C).
+4. Put the fillet on the indirect side away from the coals, close the lid, and cook until the centre reaches 40 °C (the cook took about 90 minutes from 7 °C).
+5. Move the fillet to a tray and cover with foil; add charcoal to the direct zone and bring it up to high heat.
+6. Sear the fillet on all surfaces over the direct zone, turning every 1–2 minutes, until well browned and the centre reaches 46–52 °C (the cook stopped at 50 °C, stating that above 52 °C enters medium).
+7. Put the fillet back on the tray, top with the flavoured butter and cover with foil to melt it; rest at least a few minutes, ideally 10–15 minutes.
+8. Slice and serve.
+
+**Pull temperature: 46–52 °C (115–126 °F) target at the centre; the cook reached 50 °C (122 °F).** The source provides no separate final serving figure. It notes that its salt rub was 8 g per 800 g and that next time it would use 0.8% salt.
+
+**What the source adds**: the leaf's first Group A and first Japanese record, a whole 800 g fillet cooked by two-zone reverse sear on a kettle grill (100–120 °C indirect to 40 °C, then direct sear to 50 °C) with a flavoured-butter finish. The source does not quantify the butter or seasonings and gives no separate serving temperature.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -139,13 +205,23 @@ På grillen tillagas en hel oxfilé i två steg: först färg på direkt värme,
 | Sweden — Tasteline (stuffed whole) | Not named | 58–60 °C |
 | Australian (Tasman Butchers) | Medium-rare | 56–58 °C pull, 62–65 °C after the rest |
 | Australian (Weber, reverse sear) | Rare to medium-rare | 40–44 °C pull, then a 4-minute sear (serving figure not stated) |
+| Turkish — İçim (whole fillet, grill then 4-min oven finish) | Medium (*orta pişmiş*) | not stated by source |
+| Japanese — 肉焼きおじさん (whole fillet, reverse sear) | Rare to medium-rare | 46–52 °C target pull (cook reached 50 °C; rest 10–15 min, no separate serving figure) |
 
-The figures a page calls a target run from **56 to 60 °C** across the four records that name a serving point, and the Australian butcher's rest takes its 56–58 °C up to 62–65 °C. The two Swedish whole-fillet cooks and the Australian butcher agree within four degrees; ICA's sliced version sits at the top of that band because each slice is thin and there is no whole roast to carry over. Weber's 40–44 °C belongs to a different question — how far below the serving point a reverse-seared fillet is pulled — and is not comparable with the rest. Nothing in this leaf targets well done, and no page states a figure for rare on the barbecue. Group A and Group C are missing from this leaf.
+The pull and target figures run from **56 to 60 °C** across the four Swedish and Australian records, and after the rest the serving figures run from 58 to 65 °C: the Australian butcher's rest takes its 56–58 °C up to 62–65 °C. The two Swedish whole-fillet cooks and the Australian butcher agree within four degrees; ICA's sliced version sits at the top of that band because each slice is thin and there is no whole roast to carry over. Weber's 40–44 °C and the Japanese record's 46–52 °C belong to a different question — how far below the serving point a reverse-seared fillet is pulled — and are not comparable with the serving figures. The Japanese cook reached 50 °C after a 100–120 °C indirect cook and then a direct sear, and states no separate serving temperature. The Turkish page names only "medium" and gives no figure; its high-heat grill is the main cook, with a 4-minute 150 °C oven finish to set the coating. Nothing in this leaf targets well done. The leaf now has seven records from Groups A, B, C and D: six numeric and one Turkish non-numeric comparator.
 
 ## What makes this method special
 
-Grilling a whole fillet is a contest between a fire that wants to colour the surface fast and a muscle that has no fat to protect it. Direct heat gives the bark in minutes; the indirect zone finishes the centre without burning the outside. Every kitchen here resolves the uneven shape first, by folding and tying the tail or by slicing the fillet before it goes on, because the grill punishes a taper more than an oven does. The fire also makes carryover visible: a fillet roasted at 110–130 °C under a lid climbs two or three degrees, one seared at 290 °C keeps climbing, and one sliced before grilling barely climbs at all.
+Grilling a whole fillet is a contest between a fire that wants to colour the surface fast and a muscle that has no fat to protect it. Direct heat gives the bark in minutes; the indirect zone finishes the centre without burning the outside. Every kitchen here resolves the uneven shape first, by folding and tying the tail or by slicing the fillet before it goes on, because the grill punishes a taper more than an oven does. The two new records show the same two-heat logic from opposite ends: the Japanese page roasts indirectly at 100–120 °C to 40 °C and finishes with a hard direct sear, while the Turkish page grills a whole fillet over high heat and sets its coating with a brief 150 °C oven finish. The fire also makes carryover visible: a fillet roasted at 110–130 °C under a lid climbs two or three degrees, one seared at 290 °C keeps climbing, and one sliced before grilling barely climbs at all.
 
 ## Summary
 
-Whole-fillet grilling is done in two heats — direct then indirect, or indirect then a final sear — and every record here ties or slices the fillet to even out its taper first. Targets run from 56 to 60 °C, with the Australian butcher taking its 56–58 °C to 62–65 °C during the rest, and no page targets well done. The leaf has Group B and Group D records only; no Japanese, Korean or Group C page could be read for a whole fillet on a barbecue.
+Whole-fillet grilling is done in two heats — direct then indirect, indirect then a final sear, or a high-heat grill with a brief oven finish — and every record here ties or slices the fillet to even out its taper first. The four Swedish and Australian pull and target figures run from 56 to 60 °C, with the Australian butcher taking its 56–58 °C to 62–65 °C during the rest; the Japanese reverse-sear pulls at 46–52 °C (50 °C reached), and the Turkish record names "medium" with no figure. The leaf now holds seven records from all four culinary groups: A (Japanese), B (Australian), C (Turkish, non-numeric) and D (Swedish).
+
+## Collection status and search log
+
+- Records: 7; numeric sources: 6; non-numeric: 1; culinary groups: A, B, C, D.
+- Searched 2026-12-17 in Japanese (牛ヒレ 塊 グリル, 牛ヒレ肉 バーベキュー レシピ, 牛フィレ 炭火 グリル レシピ) and Turkish (dana bonfile bütün ızgara tarifi, bütün bonfile mangal tarifi, bütün bonfile ızgara tarifi mangalda) for whole beef tenderloin on the grill. Found the note.com Japanese reverse-sear (Group A) and the İçim Turkish grilled whole tenderloin (Group C). Rejected: sliced bonfile steak recipes (Yemek.com, Gastro Tarifler), cube skewers (Sofra teriyaki bonfile şiş), and a Turkish whole-fillet oven recipe (Sofra Kekikli Biberiyeli Bütün Bonfile) that is oven-roasted, not grilled.
+- Uncertainty: the Japanese blog gives no quantities for its butter or seasonings and no separate serving figure; its salt was 8 g per 800 g with the author proposing 0.8% next time. The Turkish recipe is a 5 kg food-service batch that states "medium" only, gives no internal temperature, and uses a 4-minute oven finish. Records 1–5 were not re-verified in this pass; records 6–7 were fetched 2026-12-17.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-17. Seven records (six numeric, one Turkish non-numeric) meet the 4–6-source floor and cover Groups A, B, C and D; `culinary_groups: [A, B, C, D]` matches the records. New records 6–7 have full ingredients, numbered steps and probe/not-stated lines; records 1–5 carry tradition/group labels and were not re-verified. Search log and uncertainty notes complete.

@@ -6,6 +6,7 @@ name: New York Strip × Pan Sear
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, C, D]
 -->
 # Ny Strip × Pan Sear — Recipe Temperature Research
 
@@ -146,27 +147,107 @@ Hög searing i gjutjärn eller kolstål ger New York strip (ryggbiff) en mörk, 
 
 ---
 
+### 6. Kontrfile Tarifi: Yumuşacık Tavada Pişirme (Halil Şımır, Gezginbirchef, Turkey)
+**Source**: Halil Şımır, Gezginbirchef, *Kontrfile Tarifi: Yumuşacık Tavada Pişirme*, https://gezginbirchef.com/tavada-kontrfile-tarifi (published 2023-10-15)
+**Serves**: 4 · **Prep**: 125 min (including 2–4 h marinade) · **Cook**: 5 min · **Rest**: 3–4 min
+
+**Ingredients**
+- 4 slices kontrfile
+- Salt
+- Black pepper
+- Liquid oil
+- 2 tbsp butter
+- 2 sprigs rosemary
+- 2 garlic cloves
+
+**Method**
+1. Put the kontrfile slices on a plate and coat both sides evenly with salt, black pepper and liquid oil so every surface is covered.
+2. Cover with plastic film and keep in the fridge at least 2 hours, ideally 3–4 hours, so the meat softens and the seasoning penetrates.
+3. Take the meat out 15–20 minutes before cooking to bring it to room temperature.
+4. Heat a wide pan (cast iron or heavy base) over high heat until very hot. Place the slices in the pan and cook each side exactly 1 minute without moving them.
+5. Add butter, crushed garlic and rosemary; spoon the foaming butter over the meat and cook 1 minute more.
+6. Remove the meat to a serving plate, cover loosely with foil and rest 3–4 minutes.
+7. Serve warm with the butter sauce from the pan spooned over.
+
+**Pull / target**: **not stated by source** — heat and time only. The page's FAQ says 1 minute per side over high heat plus resting gives medium, and 30 seconds more per side gives a more cooked result. Final serving temperature: **not stated separately**.
+
+**What the source adds**: the first Turkish Group C pan-sear record; it seals each side for exactly 1 minute over high heat, adds butter, garlic and rosemary for 1 minute more, and judges medium by time rather than a thermometer.
+
+---
+
+### 7. Ryggbiff - Så lyckas du varje gång! (Monica Söderberg, Salathai, Sweden)
+**Source**: Monica Söderberg, Salathai, *Ryggbiff - Så lyckas du varje gång!*, https://salathai.se/ryggbiff-sa-lyckas-du-varje-gang (published 2026-05-17)
+**Serves**: 2 · **Prep**: 20–30 min tempering (+ optional 30–60 min salting) · **Cook**: 1.5–3 min per side · **Rest**: 5–8 min
+
+**Ingredients**
+- 2 ryggbiffar, 180–220 g each, 2.5–4 cm thick
+- 2 tsp fine salt
+- Freshly ground black pepper
+- 1 tbsp neutral oil
+- 25 g butter
+- 2 garlic cloves, lightly crushed
+- 2 sprigs thyme or rosemary
+
+**Method**
+1. Dry the meat thoroughly with kitchen paper.
+2. Salt the meat shortly before cooking, or 30–60 minutes before for a drier, more concentrated surface.
+3. Heat the pan properly hot before the meat goes in.
+4. Add the oil and the ryggbiff; leave it still until it has a clear sear.
+5. Cook normally 1.5–3 minutes per side depending on thickness.
+6. Lower the heat slightly, add butter, garlic and herbs, and baste the meat for the last minute.
+7. Rest the meat 5–8 minutes (table: rare pull 48–50 °C, after rest 50–52 °C; medium-rare pull 52–54 °C, after rest 54–56 °C; medium pull 56–58 °C, after rest 58–60 °C; well done 65 °C+ pull, 67 °C+ after rest). Slice across the fibres.
+
+**Pull / target**: **52–54 °C (126–129 °F)** for medium-rare, with a full table: rare 48–50 °C pull (50–52 °C after rest), medium 56–58 °C pull (58–60 °C after rest), well done 65 °C+ pull (67 °C+ after rest). Final serving temperature: **54–56 °C / 129–133 °F** for medium-rare after the 5–8 minute rest.
+
+**What the source adds**: the first Swedish Group D pan-sear record; it sears the steak in a very hot pan, bastes with butter, garlic and herbs, and gives a pull-and-after-rest temperature table. The article also covers oven and grill methods; only the pan-sear method is recorded here.
+
+---
+
 ## Temperature consensus
 
-| Record | Tradition | Doneness named | Pull | Served at |
-|---|---|---|---|---|
-| 1. Kenji López-Alt | American | medium-rare | 52–54 °C | 54–57 °C |
-| 2. Gordon Ramsay | British restaurant | medium-rare | 52–54 °C | 55–57 °C |
-| 3. Jacques Pépin | French classical | *saignant* | 50–52 °C | 52–55 °C |
-| 4. Heston Blumenthal | British | medium-rare | 49–51 °C | 52–54 °C |
-| 5. Neil Perry | Australian | medium-rare | 52–54 °C | 55–58 °C |
+| Record | Tradition | Group | Doneness named | Pull | Served at |
+|---|---|---|---|---|---|
+| 1. Kenji López-Alt | American | B | medium-rare | 52–54 °C | 54–57 °C |
+| 2. Gordon Ramsay | British restaurant | B | medium-rare | 52–54 °C | 55–57 °C |
+| 3. Jacques Pépin | French classical | B | *saignant* | 50–52 °C | 52–55 °C |
+| 4. Heston Blumenthal | British | B | medium-rare | 49–51 °C | 52–54 °C |
+| 5. Neil Perry | Australian | B | medium-rare | 52–54 °C | 55–58 °C |
+| 6. Halil Şımır / Gezginbirchef | Turkish | C | medium by time | not stated by source | not stated separately |
+| 7. Monica Söderberg / Salathai | Swedish | D | medium-rare (full scale) | 52–54 °C (48–65 °C scale) | 54–56 °C (50–67 °C after rest) |
 
-Three records pull at **52–54 °C** and serve at 54–57 °C. The two that pull lower do it for different reasons: Pépin for the
-French *saignant* interior, Blumenthal because he trusts five minutes of rest to lift a 49–51 °C centre to medium-rare. The
-leaf spans 49–58 °C on the plate, the widest in the cut, and every record rests 5 minutes.
+Three old records pull at **52–54 °C** and serve at 54–57 °C. The two that pull lower do it for different reasons: Pépin for
+the French *saignant* interior, Blumenthal because he trusts five minutes of rest to lift a 49–51 °C centre to medium-rare.
+The Swedish record gives 52–54 °C pull for 54–56 °C after rest, inside the same band, and adds the full rare-to-well-done
+scale. The Turkish record gives no internal temperature and judges medium by 1 minute per side over high heat. Across the
+numeric records the pull is **49–54 °C** and the served figure is **52–58 °C**.
 
 ## What makes this method special
 
 A pan sears the strip's fat band and both faces in one vessel, and the leaf's records all baste with foaming butter, garlic
 and thyme in the last minute. The difference between them is technique, not temperature: Kenji flips every 30 seconds,
-Ramsay and Pépin sear static, and Blumenthal drives the pan as hot as it will go for a minute a side.
+Ramsay and Pépin sear static, and Blumenthal drives the pan as hot as it will go for a minute a side. The boundary with pan
+frying is that pan searing uses a very hot pan and a short cook to form a crust (Kenji, Ramsay, Pépin, Blumenthal, Perry, and
+the Turkish and Swedish records here), while the longer, fat-based frying recipes sit in `ny_strip-pan_fry.md`.
 
 ## Summary
 
-Pan searing is the tightest cluster in the cut at the pull (49–54 °C) with the widest serve (52–58 °C). Group B only; Groups
-A, C and D are missing.
+Pan searing is the tightest old cluster in the cut at the pull (49–54 °C) with the widest serve (52–58 °C). The 2026-12-17
+pass added Halil Şımır / Gezginbirchef (Turkish Group C, record 6, time only) and Monica Söderberg / Salathai (Swedish Group
+D, record 7, with a pull-and-after-rest table). Groups B, C and D are present; Group A is open. Earlier records were accepted
+as written and not re-fetched.
+
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Turkish and Swedish for pan-seared kontrfile / ryggbiff. Accepted Halil Şımır / Gezginbirchef (Turkish Group C; record 6) and Monica Söderberg / Salathai (Swedish Group D; record 7). Rejected/not used: Turkish Yemek.com recipes are pan-fried and belong in the pan-fry leaf; Swedish recipe aggregator pages without a named author or with no sear time; no qualifying Group A page found.
+- **Limits:** Group A open; record 6 is non-numeric; record 7 comes from a multi-method guide and only its pan-sear section is used; the boundary with pan frying is stated in the consensus section; records 1–5 are book citations.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `ny_strip` |
+| Method slug | `pan_sear` |
+
+> ⚠️ **PARTIAL RESEARCH — Group A is open; numeric counts are recorded in the cut file.**

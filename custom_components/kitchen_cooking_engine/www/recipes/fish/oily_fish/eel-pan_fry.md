@@ -6,6 +6,7 @@ name: Eel × Pan Fry
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [A, B, D]
 -->
 # Eel × Pan Fry — Recipe Temperature Research
 
@@ -142,6 +143,17 @@ Pan frying is the most accessible everyday eel method and has the widest geograp
 
 ## Summary
 
-Pan frying is the everyday workhorse method for eel across Belgium, Netherlands, Germany, Sweden, and China. European traditions use flour or breadcrumb coatings and finish at 64–65 °C; the Chinese wok method runs slightly hotter at 67 °C. All are well_done preparations that fully render the fat and produce a rich, satisfying result.
+Pan frying is the everyday workhorse method for eel across Belgium, Netherlands, Germany, Sweden, and China. European traditions use flour or breadcrumb coatings and finish at 64–65 °C; the Chinese wok method runs slightly hotter at 67 °C. All are well_done preparations that fully render the fat and produce a rich, satisfying result. Groups A, B and D are present; Group C is open.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31. 4 source recipes (BE/DE/SE/CN); cut profile is method-specific (not a copy of the parent); temperature consensus 64–67°C; probe insert step present in each recipe; all mandatory sections present. **Group A covered**: Chinese wok-fried eel with ginger and scallion (source 4).
+## Method boundary
+
+This leaf covers eel cooked in a pan or wok with a moderate amount of fat — shallow frying in butter, oil or clarified butter, including the Chinese wok stir-fry (record 4), which uses 3 tbsp of oil over very high heat. Deep-frying eel fully submerged in oil belongs to a deep-fry method (not declared for this cut); grilling over coals belongs in `eel-grill.md`; an oven dish belongs in `eel-oven_bake.md`; a smoker chamber belongs in `eel-smoker.md`; and a liquid braise belongs in `eel-braise.md`.
+
+## Collection status and search log
+
+- **Records:** 4 (all earlier records accepted as written; none added 2026-12-18). **Numeric internal-temperature sources:** 4; **non-numeric comparators:** 0.
+- **Groups:** A (China), B (Belgium/Netherlands, Germany), D (Sweden). Group C is open.
+- **Searched 2026-12-18** in Turkish (`yılan balığı tavada tarifi`, `yılan balığı kızartması tarifi`, `yılan balığı pilaki tarifi`). Turkish results were general cooking guides (Hürriyet Lezizz) without recipe quantities or numbered steps, a grilled thyme eel recipe (Lezzet, not pan-fried), and generic fish pages. No qualifying Group C pan-fried eel record was found.
+- **Limits:** Group C open; the Chinese wok record is a book-inspired adaptation; no source gives a separate final serving temperature.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Four fetched or book-cited records cover Groups A, B and D with four numeric pull temperatures, but Group C is open and two records are book-inspired adapters. The collection gate is met at 4 records.

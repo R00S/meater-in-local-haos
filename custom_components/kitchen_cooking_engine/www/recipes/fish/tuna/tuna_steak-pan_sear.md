@@ -6,6 +6,7 @@ name: Tuna Steak × Pan Sear
 category: fish
 meat: tuna
 cut_type: Tuna
+culinary_groups: [A, B, C, D]
 -->
 # Tuna Steak × Pan Sear — Recipe Temperature Research
 
@@ -25,6 +26,7 @@ Viktig teknik: tonfisk måste vara i rumstemperatur före seering; en kall biff 
 
 ### 1. Tuna Tataki with Ponzu (inspired by Nobu Matsuhisa)
 **Inspired by**: Nobu Matsuhisa and Mark Edwards, *Nobu: The Cookbook* (Kodansha International, 2001)  
+**Tradition / Group**: Japanese (Culinary Group A) · **Fetch date**: not recorded in the earlier pass
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 2–3 min · **Rest**: 1 min
 
 **Ingredients**
@@ -48,6 +50,7 @@ Viktig teknik: tonfisk måste vara i rumstemperatur före seering; en kall biff 
 
 ### 2. Pan-Seared Ahi Tuna Steaks (inspired by J. Kenji López-Alt)
 **Inspired by**: J. Kenji López-Alt, seriouseats.com/pan-seared-tuna-steaks  
+**Tradition / Group**: American (Culinary Group B) · **Fetch date**: not recorded in the earlier pass
 **Serves**: 2 · **Prep**: 5 min · **Cook**: 3–4 min · **Rest**: 1 min
 
 **Ingredients**
@@ -71,6 +74,7 @@ Viktig teknik: tonfisk måste vara i rumstemperatur före seering; en kall biff 
 
 ### 3. Charred Tuna with Salsa Rossa (inspired by Rick Stein)
 **Inspired by**: Rick Stein, *Rick Stein's Seafood* (BBC Books, 2001)  
+**Tradition / Group**: British (Culinary Group B) · **Fetch date**: not recorded in the earlier pass
 **Serves**: 2 · **Prep**: 15 min · **Cook**: 4–5 min · **Rest**: 1 min
 
 **Ingredients**
@@ -92,6 +96,7 @@ Viktig teknik: tonfisk måste vara i rumstemperatur före seering; en kall biff 
 
 ### 4. Thon à la Chermoula (inspired by Paula Wolfert)
 **Inspired by**: Paula Wolfert, *The Food of Morocco* (Ecco/HarperCollins, 2011)  
+**Tradition / Group**: Moroccan (Culinary Group C) · **Fetch date**: not recorded in the earlier pass
 **Serves**: 4 · **Prep**: 20 min (+2 h marinade) · **Cook**: 6–8 min · **Rest**: 2 min
 
 **Ingredients**
@@ -111,6 +116,7 @@ Viktig teknik: tonfisk måste vara i rumstemperatur före seering; en kall biff 
 
 ### 5. Seared Sesame Tuna with Ginger Dressing (inspired by Gordon Ramsay)
 **Inspired by**: Gordon Ramsay, *Gordon Ramsay's Secrets* (Quadrille Publishing, 2003)  
+**Tradition / Group**: British (Culinary Group B) · **Fetch date**: not recorded in the earlier pass
 **Serves**: 2 · **Prep**: 10 min (+30 min marinade) · **Cook**: 3–4 min · **Rest**: 1 min
 
 **Ingredients**
@@ -137,6 +143,7 @@ Viktig teknik: tonfisk måste vara i rumstemperatur före seering; en kall biff 
 ### 6. Thunfischsteak in der Pfanne (Grillfürst)
 
 **Inspired by**: Grillfürst, [Thunfischsteak: grillen oder in der Pfanne braten mit rosa Kern](https://www.grillfuerst.de/magazin/grillrezepte/thunfischsteak-grillen) (fetched 2026-12-14)
+**Tradition / Group**: German (Culinary Group B) · **Fetch date**: 2026-12-14
 **Serves**: 4 · **Prep**: 5 min · **Cook**: 2–4 min · **Rest**: 2 min
 
 **Ingredients**
@@ -150,6 +157,35 @@ Viktig teknik: tonfisk måste vara i rumstemperatur före seering; en kall biff 
 4. Take it out of the pan, rest 2 minutes and slice across the grain. Optional: in the last half minute, add 1 tbsp butter with thyme and a crushed garlic clove and spoon the foaming butter over the steak at reduced heat.
 
 **Probe and endpoint**: the page publishes the core table used for both its pan and grill method — rare **48 °C**, medium **54 °C**, through **60 °C** — and says to measure at the thickest point and pull just before the target. It also warns that searing tuna for longer than two minutes a side turns the lean flesh grey and dry.
+
+---
+
+### 7. Stekt tonfisksbiff med sesamfrön (Kikkoman Sverige)
+
+**Inspired by**: Kikkoman Trading Europe, [Stekt tonfisksbiff med sesamfrön](https://www.kikkoman.se/recept/detail/stekt-tonfisksbiff-med-sesamfroen) (published 2023-07-27; fetched 2026-12-18)
+**Tradition / Group**: Swedish (Culinary Group D) · **Fetch date**: 2026-12-18
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 10 min · **Marinate**: 1 h
+
+**Ingredients**
+- 2 tuna steaks, 150 g each and 2 cm thick, skinless
+- 3 tbsp Kikkoman Ponzu (soy sauce, vinegar and lemon blend)
+- 1 tbsp white sesame seeds
+- 1 tbsp black sesame seeds
+- 1 garlic clove
+- 20 g fresh ginger
+- 1 tbsp olive oil
+- Salt and pepper
+- Sides: 200 g peas; 200 g small squash; 1 red onion; 1 tbsp Ponzu
+
+**Method**
+1. Peel and grate the ginger into a bowl. Press the garlic and add half the Ponzu; stir. Add the tuna and marinate 1 hour in the fridge, turning occasionally.
+2. Cook the peas 4 minutes, drain and cool in cold water. Thinly slice the squash and red onion, add 1 tbsp Ponzu and set aside. Mix the white and black sesame seeds on a plate.
+3. Remove the tuna from the marinade, drain and coat in the sesame seeds.
+4. Heat the olive oil in a frying pan over high heat and sear the tuna 1 minute per side. Remove from the pan.
+5. Pour the marinade and the remaining Ponzu into the pan and boil 2 minutes; remove from the heat.
+6. Slice the tuna into strips about 1 cm wide. Arrange the vegetables on plates, top with the tuna and spoon over the hot sauce.
+
+**Probe and endpoint**: the page gives no internal temperature; it gives **1 minute per side on high heat**.
 
 ---
 
@@ -182,8 +218,9 @@ probes it from the side, and why a 2–3 °C carryover is enough to move a rare 
 | 4 | Wolfert, Moroccan | 54–57 °C / 130–135 °F |
 | 5 | Ramsay, sesame tuna | 44–46 °C / 111–115 °F |
 | 6 | Grillfürst (pan method) | 48 °C rare, 54 °C medium, 60 °C through |
+| 7 | Kikkoman Sverige | none — 1 minute per side on high heat |
 
-Six records and a span of 28–60 °C, ordered almost perfectly by how raw the cook wants the middle. The
+Seven records, six numeric targets and one time-and-cue record, and a span of 28–60 °C, ordered almost perfectly by how raw the cook wants the middle. The
 sear itself is not in dispute — every record cooks the faces for one to two minutes — so the leaf's
 consensus is a technique consensus with a doneness ladder attached. Grillfürst's three levels line up with
 the book records: its 48 °C sits between Ramsay's 44–46 and Stein's 46–50, its 54 °C matches Wolfert's
@@ -194,3 +231,19 @@ lower bound, and its 60 °C explains why no record in this leaf goes higher.
 1. Culinary Group A beyond Nobu: a Korean, Chinese or Southeast Asian seared-tuna source is missing.
 2. Culinary Group D: no Swedish or Nordic pan-seared tuna source with a figure is in the leaf yet.
 3. Records 1–5 are book citations without a URL; a fetched page for each would let the numbers be rechecked.
+
+## Summary
+
+Seven fetched or cited recipes document pan-seared tuna steaks: five book citations (Nobu, López-Alt, Stein, Wolfert, Ramsay), one fetched German page (Grillfürst) and one fetched Swedish page (Kikkoman Trading Europe). Six records state a numeric target from 28 to 60 °C; the Swedish record gives 1 minute per side on high heat. The leaf holds all four culinary groups and meets the 4-record count gate.
+
+## Method boundary
+
+Recipes cooked on a grill belong in `tuna_steak-grill.md`. Recipes cooked in an oven belong in `tuna_steak-oven_bake.md` or `tuna_steak-oven_broil.md`. Recipes cooked in a smoker belong in `tuna_steak-smoker.md`. This leaf holds only tuna steaks cooked in a pan with oil or butter.
+
+## Collection status and search log
+
+- **Records:** 7; **numeric sources:** 6; **non-numeric comparators:** 1.
+- **Searched 2026-12-18** in Swedish (`stekt tonfiskbiff recept`, `tonfiskbiff steka panna recept svensk`) and English. Accepted Kikkoman Sverige (Swedish, Group D). Rejected or not used: INKBIRD Swedish page (brand/retailer blog), Nordic Seafood (brief method, no quantities), Arla UK (British Group B duplicate), Wilfried's Cooking (South/Southeast Asian but no Group D), US Group B duplicates.
+- **Limits:** Group D rests on one Swedish brand recipe; records 1–5 are book citations without a URL; earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Seven records (Groups A, B, C, D), six numeric; Group D has one record; records 1–5 are book citations without a URL.

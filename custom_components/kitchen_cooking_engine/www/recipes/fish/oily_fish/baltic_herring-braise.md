@@ -6,12 +6,13 @@ name: Baltic Herring × Braise
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [D]
 -->
 # Baltic Herring × Braise — Recipe Temperature Research
 
 ## Cut profile
 
-Braising/stewing Baltic herring (Russian *salaka* тушёная, Latvian *reņģes sautētas*) is the moist-heat method of the eastern Baltic: cleaned fish are laid over a bed of slowly stewed vegetables or onion, a small amount of liquid or cream is added, and the fish cooks covered or in sauce at gentle heat until the flesh flakes. The method suits this small fish precisely because it is forgiving — no crust to protect, no fillet to tear (the pan-fry failure mode), and the sauce buffers the lean flesh from overshooting. The two Russian sources are stovetop stews with the lid on; the Latvian source names its dish *sautētas* (stewed) and executes the braise in the oven at 200 °C in cream — recorded below exactly as published. None of the fetched sources states an internal pull temperature; every one uses time and texture ("until the fish is done", "do not stir") as the endpoint, and none is inferred here.
+Braising/stewing Baltic herring (Russian *salaka* тушёная, Latvian *reņģes sautētas*) is the moist-heat method of the eastern Baltic: cleaned fish are laid over a bed of slowly stewed vegetables or onion, a small amount of liquid or cream is added, and the fish cooks covered or in sauce at gentle heat until the flesh flakes. The method suits this small fish precisely because it is forgiving — no crust to protect, no fillet to tear (the pan-fry failure mode), and the sauce buffers the lean flesh from overshooting. The two Russian sources are stovetop stews with the lid on; the Latvian source names its dish *sautētas* (stewed) and executes the braise in the oven at 200 °C in cream, and the Estonian DIGAR recipe lays räim in an oven dish under a flour-thickened sauce — recorded below exactly as published. None of the fetched sources states an internal pull temperature; every one uses time and texture ("until the fish is done", "do not stir") as the endpoint, and none is inferred here.
 
 ## Styckesprofil
 
@@ -84,6 +85,31 @@ Bräsering är den östra Östersjöns metod — rysk *salaka* och lettisk *reņ
 
 ---
 
+### 4. DIGAR archive (National Library of Estonia) — Kastmes hautatud räimed (Herrings stewed in sauce)
+**Inspired by**: http://www.digar.ee/arhiiv/et/download/240125 (fetched 2026-12-18). Estonian article "Valik roogi värskest räimest", National Library of Estonia DIGAR digital archive, dated 2011-03-25, p. 200 ("Köök"); unattributed menu-style recipe collection. Species note: *räim* = Baltic herring — the Estonian name in the cut's verified name pool.
+**Serves**: not stated · **Prep**: not stated · **Cook**: about 30 min at medium oven heat · **Rest**: not stated
+
+**Ingredients**
+- 700 g räim (Baltic herring)
+- Salt
+- Vinegar (6% stated in the method)
+- 1 onion
+- 1 tbsp butter
+- 2 tbsp wheat flour
+- 2 dl fish stock
+- 1 dl coffee cream
+- 1 egg yolk
+
+**Method**
+1. Clean the fish. Boil the washed heads and bones with a little water and half the onion to make a stock; strain.
+2. Melt the butter in a saucepan, stir in the flour, then add the strained stock, the cream and finally the loosened egg yolk.
+3. Sprinkle the herring fillets with salt and vinegar (6%).
+4. Grease an oven dish, lay the opened/broken fish in it, scatter half the chopped onion on top and pour over the sauce made in step 2. If desired, sprinkle a little more flour on the sauce and add butter pieces.
+5. Bake at medium oven heat for about **30 minutes**. The page gives no numeric oven setting and no internal temperature or pull point; do not infer either.
+6. Serve with boiled rice or potatoes and a raw salad. The source states no final serving temperature.
+
+---
+
 ## Temperature consensus
 
 | Source | Stated doneness evidence | Internal/pull temperature |
@@ -91,8 +117,9 @@ Bräsering är den östra Östersjöns metod — rysk *salaka* och lettisk *reņ
 | Povar.ru (RU) | Covered stew ~20 min + 5 min uncovered, medium/low heat | Not stated |
 | iamcook.ru (RU) | Covered stew ~10 min over low heat; "do not stir" | Not stated |
 | nra.lv (LV) | Uncovered oven braise at 200 °C "until done"; article advises ≤20–30 min | Not stated |
+| DIGAR archive (EE) | Oven braise under flour-thickened sauce, about 30 min at "medium heat" | Not stated |
 
-No fetched source states an internal or final serving temperature. The observed cook window is **10–25 minutes** of moist heat after the fish enters the sauce (the Latvian oven form is un-timed in its own step text), driven by whether the fish is layered whole (Russian, ~20 min) or as fillets laid into sauce (Russian, ~10 min) or cream-covered in the oven (Latvian). All three sources share the same endpoint logic: time plus "the fish is done", never a probe. No temperature range or `recommended_doneness` key can be derived from this leaf. Tradition coverage: Russian ×2 (documented same-tradition duplication) and Latvian ×1 — Culinary Group D throughout; Groups A, B and C are not represented.
+No fetched source states an internal or final serving temperature. The observed cook window is **10–25 minutes** of moist heat after the fish enters the sauce on the stovetop (the Latvian oven form is un-timed in its own step text), plus about **30 minutes** in the oven for the Estonian sauce-braised räim. The window is driven by whether the fish is layered whole (Russian, ~20 min), as fillets laid into sauce (Russian, ~10 min), cream-covered in the oven (Latvian) or under a flour-thickened sauce in the oven (Estonian, ~30 min). All four sources share the same endpoint logic: time plus "the fish is done", never a probe. No temperature range or `recommended_doneness` key can be derived from this leaf. Tradition coverage: Russian ×2 (documented same-tradition duplication), Latvian ×1 and Estonian ×1 — three traditions, Culinary Group D throughout; Groups A, B and C are open.
 
 ## What makes this method special
 
@@ -100,6 +127,17 @@ Braising is the only method in this cut's inventory that protects the fish with 
 
 ## Summary
 
-Braised Baltic herring is the eastern-Baltic gentle method: fish laid over stewed vegetables or onion, cooked covered or in cream sauce until flaking, with a 10–25 minute window and no probe anywhere in the sources. The three fetched recipes (Russian ×2, Latvian) confirm the method and document the shared technique of never stirring the fish once it is in the sauce, but publish no temperatures, so this leaf adds method coverage and documented traditions rather than a temperature recommendation.
+Braised Baltic herring is the eastern-Baltic gentle method: fish laid over stewed vegetables or onion, cooked covered or in sauce until flaking, with a 10–25 minute stovetop window, about 30 minutes in the oven for the Estonian sauce-braised form, and no probe anywhere in the sources. The four fetched recipes (Russian ×2, Latvian, Estonian) confirm the method and document the shared technique of cooking the fish gently in sauce, but publish no temperatures, so this leaf adds method coverage and documented traditions rather than a temperature recommendation.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Three fetched source recipes (RU ×2, LV ×1) document braised/stewed Baltic herring. The 4–6-source threshold is not met (3 sources), the distinct-tradition gate fails on the Russian duplication, and no source gives a pull temperature. No Estonian (*hautatud räim*), Finnish or Polish braised-Baltic-herring recipe was verifiable this session: a DIGAR newspaper-archive hit for *Hautatud räim hapukoorekastmes* did not expose its recipe text and is recorded as an uncollected lead, not as source data. Method discovered 2026-10-25 and registered in `cooking_data.py`.
+## Method boundary
+
+This leaf covers fish cooked in a covered sauce or vegetable bed, whether on the stovetop or in the oven, including the Latvian cream-braised and Estonian sauce-braised oven forms as their sources present them. Uncovered oven trays and casseroles belong in `baltic_herring-oven_bake.md`; simmering in a broth or soup belongs in `baltic_herring-boil.md`; frying belongs in `baltic_herring-pan_fry.md`.
+
+## Collection status and search log
+
+- **Records:** 4 (records 1–3 accepted as written; record 4 DIGAR fetched 2026-12-18). **Numeric internal-temperature sources:** 0; **non-numeric records:** 4.
+- **Groups:** D only (Russia ×2, Latvia, Estonia). Groups A, B and C are open.
+- **Searched 2026-12-18** in Estonian (`hautatud räim hapukoorekastmes retsept`, `hautatud räim retsept hapukoor`, `räim hautis kartuliga retsept`), Turkish (`ringa haşlama tarifi`) and Japanese (`ニシン 煮付け レシピ`). Accepted the DIGAR archive article "Valik roogi värskest räimest" with the recipe *Kastmes hautatud räimed*, which brings the leaf to the 4-record gate. Rejected/not used: Japanese *nishin* recipes (Pacific herring, different species); Turkish results (sea bass/bream dishes, not herring); no qualifying Group A, B or C braised Baltic herring recipe was found. The earlier DIGAR lead *Hautatud räim hapukoorekastmes* is distinct from the fetched article and remains unverified as its own recipe text.
+- **Limits:** Groups A, B and C open; no source gives a pull temperature; the Estonian article is unattributed and gives "medium oven heat" without a numeric setting.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Four fetched source recipes (RU ×2, LV ×1, EE ×1) document braised/stewed Baltic herring. The 4–6-source threshold is met at 4 records and three traditions, but Groups A, B and C are open and no source gives a pull temperature. Method discovered 2026-10-25 and registered in `cooking_data.py`.

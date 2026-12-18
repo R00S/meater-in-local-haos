@@ -9,6 +9,7 @@ cut_type: Other / Offal
 rest_time_min: 2
 rest_time_max: 5
 carryover_temp_c: 1
+culinary_groups: [A, B, D]
 -->
 # Beef Liver × Boil — Recipe Temperature Research
 
@@ -181,6 +182,39 @@ leaf that belongs to the liver product itself, 80 °C.
 served hot as a dish of its own, and the only one from a Mediterranean kitchen — the boil as a
 de-flavoring step rather than a pâté step.
 
+### 6. Beef Liver Curry (Kolija Bhuna) — Cookish Creation
+**Inspired by**: Cookish Creation, "Beef Liver Curry | Kolija Bhuna", cookishcreation.com; https://cookishcreation.com/beef-liver-curry-kolija-bhuna/ (fetched 2026-12-17; published 15 June 2022). Bangladeshi/Indian home recipe; no named author on the page.
+**Tradition**: Bangladeshi — **Culinary Group A** (Bangladeshi).
+**Serves**: 5 · **Prep**: 15 min · **Cook**: 1 h 40 min
+
+**Temperature guidance** (as the source states it):
+- "In a pan boil 6-7 cups of water. Wash the liver very well and cut it into cube sizes. Add them to the boiling water. Turn off the heat and leave it in boiling water for 30 minutes."
+- "After 30 mins, remove the liver from the water. Rinse well with water."
+- "Cook for 10 mins on medium flame" ... "cook for 30 mins on medium flame."
+- No internal temperature is stated.
+
+**Ingredients**
+- 1 kg beef liver, cut into cubes
+- 1/3 cup oil
+- 4–5 cardamom pods; 2–1 bay leaves; 10–12 black peppercorns; 2–1 cinnamon pieces
+- 1/2 tbsp salt
+- 1 cup onion, sliced/chopped; 1/4 cup onion paste
+- 1 tbsp ginger paste; 1 tbsp garlic paste; 1 tsp cumin paste
+- 1/2 tbsp turmeric powder; 1 tbsp chili powder; 1 tsp coriander powder
+- 3 cups water; 5–6 green chilies; 1 tsp fried cumin powder
+
+**Method**
+1. Boil 6–7 cups water in a pan. Wash the liver well, cut into cubes, add to the boiling water, turn off the heat and leave 30 minutes.
+2. Drain the liver and rinse well with water.
+3. Heat the oil; add bay leaves, cinnamon, cardamom and black pepper and stir briefly.
+4. Add the chopped onion and stir until slightly brown, adding salt; add the onion paste and stir until the raw smell goes. Add garlic, ginger and cumin pastes; stir. Add a little water, red chili, coriander and turmeric and stir until the raw smell disappears.
+5. Add the liver, mix, cover and cook 10 minutes on medium heat, stirring occasionally.
+6. Add 3 cups hot water and the green chilies; cook covered 30 minutes on medium heat, stirring occasionally.
+7. Remove the lid and cook until the water dries to the desired level; add fried cumin powder, mix and cook 2–1 minutes.
+8. Serve hot. Insert a probe into a liver cube. **Pull temperature: not stated by source.** The source's cues are the 30-minute off-heat steep and the 30-minute covered simmer; it prints no core figure. Final serving temperature: **not stated by source**.
+
+**What the source adds**: the boil leaf's first Group A record — a Bangladeshi/Indian *kolija bhuna* that steeps beef liver in freshly boiled water with the heat off for 30 minutes, then finishes it in a spice curry; it prints no core temperature.
+
 ---
 
 ## Tradition coverage and temperature discussion
@@ -192,9 +226,9 @@ de-flavoring step rather than a pâté step.
 | EdimDoma | Russian | D | hot water to the boil | 15 min | not stated |
 | Mårtenssons kök | Swedish | D | boiling water poured over | 10 min (scald) | 80 °C in the baked pastej |
 | Minaki, Kalofagas | Greek | B | water, lemon, bay | 15 min | not stated |
+| Cookish Creation | Bangladeshi | A | boiling water, heat off | 30 min steep + 30 min simmer | not stated |
 
-**Groups: B, D.** No Group A and no Group C record: no East Asian, African, Arabic or Persian page
-that boils beef liver was found in this pass, so none is claimed.
+**Groups: A, B, D.** No Group C record: no African, Arabic or Persian page that boils beef liver was found in this pass, so none is claimed.
 
 **The clock runs from 8 to 40 minutes and the liquid is the only thing that explains it.** Marianski
 poaches 1 cm slices at a measured 90 °C for 8–10 minutes — the thinnest pieces and the shortest
@@ -204,12 +238,18 @@ pull the heat down so it only simmers, and EdimDoma says why — a hard boil dri
 
 **No page states a core temperature for the liver itself.** The only interior figures in the leaf are
 for what the liver becomes: 68–70 °C in Marianski's sausage and 80 °C in the Swedish baked pastej,
-and the Swedish one is the paste, not the liver. So the leaf records five times and two product
+and the Swedish one is the paste, not the liver. So the leaf records six times and two product
 figures, and it does not invent a liver figure to fill the gap. That is the honest state of this
 method: it is judged by time and by the look of the cut face, not by a probe.
 
 **What the leaf cannot say**: whether 8 minutes and 40 minutes produce the same degree of set. Both
 are followed by grinding, so both work in their dish, and no source compares them.
+
+## Collection status and search log
+
+- Records: 6; numeric product figures: 2 (Marianski sausage 68–70 °C, Mårtenssons pastej 80 °C); non-numeric: 4; culinary groups: A, B, D. No liver core figure in any record.
+- Searched 2026-12-17 in Chinese (白灼牛肝, 牛肝汤), Japanese (牛レバー 茹でる), Korean (소간 삶기), Turkish (dana ciğeri haşlama), Arabic (كبد بقري مسلوق), Persian (جگر آب پز) and English/African sources. Found the Bangladeshi/Indian beef liver boil-then-curry record (Cookish Creation); no Group C boiled beef liver recipe with quantities and numbered steps.
+- Uncertainty: Cookish Creation has no named author on the page (named publication only); the recipe steeps the liver off the heat then simmers it in curry, so the boil is a first stage. No source states a liver core temperature; the two numeric figures belong to the sausage and pastej products.
 
 ## Tree position
 

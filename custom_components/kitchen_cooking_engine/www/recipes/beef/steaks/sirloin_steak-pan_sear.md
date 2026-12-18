@@ -6,6 +6,7 @@ name: Sirloin Steak × Pan Sear
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, C]
 -->
 # Sirloin Steak × Pan Sear — Recipe Temperature Research
 
@@ -131,6 +132,32 @@ Pannsearing kräver en torr, mycket het panna av gjutjärn eller rostfritt stål
 6. **Pull at 52–54 °C (126–130 °F).** Alexander's Australian standard for sirloin is medium-rare.
 7. Rest 5 minutes. Squeeze lemon over; scatter herbs. Final serving temperature: **55–57 °C / 131–135 °F** (medium-rare, Australian standard).
 
+### 6. Kontrfile Tarifi: Yumuşacık Tavada Pişirme (Halil Şımır, Gezginbirchef, Turkey)
+**Source**: Halil Şımır, Gezginbirchef, *Kontrfile Tarifi: Yumuşacık Tavada Pişirme*, https://gezginbirchef.com/tavada-kontrfile-tarifi (published 2023-10-15; updated 2026-08-02; fetched 2026-12-18)
+**Serves**: 4 · **Prep**: 20 min at room temperature (+2–4 h marinating; recipe card 125 min) · **Cook**: 8 min (2–3 min per side, fat cap 30–40 s, 1 min baste) · **Rest**: at least 5 min
+
+**Ingredients**
+- 4 slices kontrfile, each about 200 g and 2–2.5 cm thick
+- 1 tsp coarse sea salt
+- 1/2 tsp freshly ground black pepper
+- 2 tbsp liquid oil
+- 2 tbsp butter
+- 2 rosemary sprigs
+- 2 garlic cloves
+
+**Method**
+1. Dry the kontrfile slices with paper towel, put them on a plate, and rub both sides equally with coarse sea salt, black pepper and liquid oil; do not skip the fat cap.
+2. Cover the meat with plastic film and keep it in the fridge at least 2 hours, preferably 3–4 hours.
+3. Take the meat out 20 minutes before cooking and dry any surface moisture again with paper towel.
+4. Heat a wide cast-iron or thick-bottomed pan over high heat until lightly smoking. Put at most two slices in the pan and cook the first side without touching for 2–3 minutes. Turn with tongs and cook the second side 2–3 minutes; for medium add 1 minute per side. Finally turn the meat on its side and press the fat cap into the pan for 30–40 seconds.
+5. Lower the heat to medium; add the butter, crushed garlic and rosemary sprigs. Tilt the pan and spoon the melted butter over the meat for 1 minute. If you have a thermometer, measure the thickest part: pull at 53–54 °C for medium-rare or 58–60 °C for medium; for a person in a risk group pull at 61–62 °C, which reaches 63 °C while resting.
+6. Transfer the meat to a board or warm plate, cover loosely with foil and rest at least 5 minutes; the internal temperature rises 2–3 °C.
+7. Serve hot, whole or sliced against the grain, and spoon the butter sauce from the pan over the meat.
+
+**Pull / target**: **53–54 °C (127–129 °F) for medium-rare; 58–60 °C (136–140 °F) for medium; 61–62 °C (142–144 °F) for risk groups, reaching 63 °C while resting.** The FAQ prints a second pull scale: rare 50–52 °C, medium-rare 55–57 °C, medium 60–63 °C, with the same 2–3 °C rise during the rest. Final serving temperature: **not stated separately**.
+
+**What the source adds**: the first Turkish Group C pan-sear record; a hot cast-iron pan sear of 2–3 minutes per side, the fat cap pressed 30–40 seconds, a butter-garlic-rosemary baste for 1 minute and a rest of at least 5 minutes. The page prints weights, thickness, spoon amounts and internal temperature pull figures; its FAQ adds a broader 50–63 °C scale.
+
 ---
 
 ## Temperature consensus
@@ -142,18 +169,31 @@ Pannsearing kräver en torr, mycket het panna av gjutjärn eller rostfritt stål
 | 3. Nobu Matsuhisa | Japanese | medium | 54–57 °C | 57–60 °C |
 | 4. Francis Mallmann | Argentine | *jugoso* | 50–52 °C | 53–56 °C |
 | 5. Stephanie Alexander | Australian | medium-rare | 52–54 °C | 55–57 °C |
+| 6. Halil Şımır / Gezginbirchef | Turkish | medium-rare / medium / risk group | 53–54 °C medium-rare; 58–60 °C medium; 61–62 °C risk group | not stated separately |
 
-Three records pull at **52–54 °C**. The two ends are the useful ones: Mallmann serves at 53–56 °C for *jugoso* and Nobu at
-57–60 °C, because his teriyaki glaze hides the visual cues and he relies on the probe instead. Kenji's note is specific to
-this cut: past medium-rare the sirloin degrades faster than a ribeye does.
+Five earlier records pull at **50–57 °C** and serve at 53–60 °C: Mallmann serves at 53–56 °C for *jugoso*, while Nobu
+at 57–60 °C is the warmest medium target, because his teriyaki glaze hides the visual cues and he relies on the probe instead. The Turkish record adds pull figures of 53–54 °C for medium-rare, 58–60 °C for medium and 61–62 °C for risk groups, with a wider 50–63 °C scale in its FAQ. Kenji's note is specific
+to this cut: past medium-rare the sirloin degrades faster than a ribeye does.
 
 ## What makes this method special
 
 A pan at maximum heat gives the sirloin the crust its lean surface needs before the interior passes the band, and every
 record here sears in oil first and adds butter at the end. The leaf is also the one that shows how a glaze changes the
-target — Nobu's teriyaki is the only record in the cut that deliberately cooks to medium.
+target — Nobu's teriyaki is the only record in the cut that deliberately cooks to medium. The Turkish record sears 2–3 minutes per side,
+presses the fat cap 30–40 seconds and finishes with a rosemary-garlic butter baste.
 
 ## Summary
 
-Pan searing is 50–57 °C at the pull and 53–60 °C on the plate, with the glaze record the warmest. Groups A and B are
-present; C and D are missing.
+Pan searing is 50–60 °C at the pull (61–62 °C for risk groups) and 53–60 °C on the plate, with the glaze record the warmest; the Turkish Group C record adds 53–54 °C medium-rare and 58–60 °C medium pulls with a 50–63 °C FAQ scale. Groups A, B and C are present;
+Group D is open. This leaf covers dry, very hot pan searing; pan frying with fat in a moderately hot pan belongs in
+`sirloin_steak-pan_fry.md`, and recipes finished in the oven belong in `sirloin_steak-oven_roast.md`.
+
+## Collection status and search log
+
+- **Records:** 6 (records 1–5 accepted as written; record 6 Halil Şımır / Gezginbirchef fetched 2026-12-18). **Numeric sources:** 6; **non-numeric comparators:** 0.
+- **Groups:** A (Nobu Matsuhisa), B (Kenji López-Alt, Gordon Ramsay, Stephanie Alexander, and the unassigned Argentine Mallmann record), C (Gezginbirchef); Group D open.
+- **Searched 2026-12-18** in Turkish, Swedish and English for pan-seared sirloin recipes, terms `kontrfile tavada yüksek ateş`, `ryggbiff stekpanna hög värme` and `sirloin steak pan sear`. Accepted Halil Şımır / Gezginbirchef (Turkish Group C). Rejected/not used: Yemek.com kontrfile (pan-fried, belongs in the pan-fry leaf), Swedish pan-fry pages (Group D duplicates), and no qualifying Swedish Group D pan-sear page fetched.
+- **Method boundary:** this leaf covers dry, very hot pan searing; pan frying with fat belongs in `sirloin_steak-pan_fry.md`, and oven-finished recipes belong in `sirloin_steak-oven_roast.md`.
+- **Limits:** Group D open; the Argentine Mallmann record is outside the A–D groups; earlier records are book citations without URLs and were accepted as written; record 6 prints no separate serving figure and gives two pull scales (method and FAQ).
+
+> ⚠️ **PARTIAL RESEARCH — Group D is open; numeric counts are recorded in the cut file.**

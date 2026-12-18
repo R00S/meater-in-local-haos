@@ -6,6 +6,7 @@ name: Round Roast × Oven Roast
 category: beef
 meat: cow
 cut_type: Roasts
+culinary_groups: [A, B, C, D]
 -->
 # Round Roast × Oven Roast — Recipe Temperature Research
 
@@ -26,8 +27,9 @@ and the round becomes sliceable; above ~68 °C the roast turns dry.
 round, and top sirloin roast as interchangeable in a round-roast recipe — confirming that the
 same method and temperature targets apply across these sub-cuts.
 
-**Culinary Group A gap**: Dry oven roasting a whole round joint is not documented in
-confirmed-reachable South Asian, East Asian, or South-East Asian recipe sources.
+**Culinary Group A coverage**: The Japanese record (Yamasa) marinates 牛もも肉 in moromi
+and roasts it in a combi oven's hot-air mode with a core probe, a gentle oven route rather
+than a hot sear; it closes the leaf's former Group A gap.
 
 ## Styckesprofil
 
@@ -109,6 +111,35 @@ Ugnsstekning är det snällaste sättet att hantera baklårets magra muskler, me
 
 ---
 
+### 5. もろみ漬け和風ローストビーフ (Moromi-Marinated Japanese-Style Roast Beef) — Yamasa (ヤマサ醤油)
+**Source**: ヤマサ醤油株式会社 (Yamasa Soy Sauce Co., Ltd.), Happy Recipe, "もろみ漬け和風ローストビーフ", https://recipe.yamasa.com/recipes/5162 (published 2023-03-20; fetched 2026-12-17).
+**Tradition**: Japanese — **Culinary Group A** (Japanese). Cut name used by the source: 牛肉（もも） (beef round/thigh).
+**Serves**: 4 · **Prep**: overnight marinade · **Cook**: 90 min
+**Cut-form and appliance flag**: The recipe uses a commercial steam-convection oven (スチームコンベクション) in hot-air mode with a hotel pan, not a home oven; the heat is dry hot air, so it is recorded under `oven_roast`.
+
+**Temperature guidance** (as the source states it):
+- "スチームコンベクションにホテルパンを入れ、食材の中心に芯温センターを真横から指し、ホットエアモード90℃で芯温が56℃になるまで調理する。" — put the hotel pan in the steam convection oven, insert the core-temperature probe sideways into the centre, and cook in hot-air mode at 90 °C until the core reaches 56 °C.
+
+**Ingredients**
+- 牛肉（もも） (beef round/thigh) 500 g
+- ヤマサ 旨味ギュッとMOROMI醤（もろみジャン） 100 g, for the marinade
+- サラダ油 (salad oil) 15 g
+- 大根 (daikon) 40 g
+- ヤマサ 旨味ギュッとMOROMI醤 10 g, for serving
+- すだち (sudachi) 30 g
+- パセリ 5 g
+
+**Method**
+1. Marinate the beef round in the moromi seasoning overnight.
+2. Heat salad oil in a frying pan and brown the surface of the beef.
+3. Line a hotel pan with baking paper, set a rack, and place the beef on it.
+4. Put the pan in the steam convection oven, insert the core probe sideways into the centre, and cook in hot-air mode at 90 °C until the core temperature reaches 56 °C. **Pull at 56 °C** (133 °F).
+5. Slice and arrange on a plate; serve grated daikon topped with the moromi seasoning, with sudachi and parsley. Final serving temperature: **not stated by source** (sliced after reaching a 56 °C core).
+
+**What the source adds**: the leaf's first Group A record and its first combi-oven hot-air route; the source gives a probe target (56 °C core) rather than a time.
+
+---
+
 ## Temperature consensus
 
 | Source | Tradition | Group | Pull / target temp | Doneness |
@@ -117,13 +148,16 @@ Ugnsstekning är det snällaste sättet att hantera baklårets magra muskler, me
 | BBC Good Food (Red Wine) | British | B | 65 °C | Medium |
 | Africanbites.com | West African / S. US Creole | C | 54–60 °C / 130–140 °F | Medium-rare to medium |
 | Soppa365.fi | Finnish | D | 55–60 °C | Medium-rare to medium |
+| Yamasa (ヤマサ醤油) | Japanese | A | 56 °C core | Medium-rare |
 
 **Key finding**: Explicit probe temperatures cluster at **54–65 °C** pull for medium-rare to
 medium. The current system target of 54 °C (medium-rare) is at the low end of the range and is
 appropriate as a probe-pull target with 20–30 minutes resting. All sources agree that above
 68–70 °C the round becomes dry and loses quality.
 
-**Group A gap**: No verified oven-roast recipe for round-area beef in South/East/SE Asian sources.
+**Group coverage**: Groups A, B, C and D are present (Yamasa Japanese A; BBC Good Food British
+B×2; Africanbites West African / Southern US Creole C; Soppa365 Finnish D). Four of the five
+records state a numeric internal temperature; BBC Good Food (Easy) gives times only.
 
 ## What makes this method special
 
@@ -135,8 +169,27 @@ is critical to monitor — especially in high-start methods.
 
 ## Summary
 
-Four verified oven-roast sources from three culinary groups (B: British ×2; C: West African /
-Southern Creole; D: Finnish) confirm a pull temperature range of 54–65 °C for round/topside
-beef joints. Group A gap is noted. System targets are confirmed appropriate.
+Five verified oven-roast sources from four culinary groups (A: Yamasa Japanese; B: British ×2;
+C: West African / Southern Creole; D: Finnish) confirm a pull temperature range of 54–65 °C
+for round/topside beef joints. Four records state a numeric internal temperature and one (BBC
+Good Food Easy) states times only. The Group A gap is closed; system targets are confirmed
+appropriate.
 
-> ✅ CONFORMS TO TOR
+## Collection status and search log
+
+**Have: 5 sources — Japanese (Group A), British ×2 (Group B), West African / Southern US Creole (Group C), Finnish (Group D). Numeric internal temperatures: 4 of 5 (BBC Easy states times only).**
+
+### Searches run 2026-12-17
+
+- **Japanese:** `牛もも肉 ローストビーフ オーブン 焼き上がり温度 レシピ`, `ローストビーフ 牛もも 芯温 55℃ レシピ`. Accepted Yamasa recipe (full ingredients and numbered steps, 90 °C hot-air mode, 56 °C core). Considered but not added: HATTORI DINER recipe (full ingredients/steps, no internal temperature; 120 °C oven, 20+20 min), Kurashiru oven roast (120 °C, 25 min, no internal temperature), and gagalog recipe (120 °C, 55–58 °C target; same Japanese tradition as Yamasa). Rejected/not used: sliced steak and pan-only recipes.
+- **Chinese / Korean / South-East Asian:** searches returned no further qualifying whole-round oven-roast recipe with full ingredients and numbered steps; Group A coverage rests on the Japanese record.
+- **English:** earlier records accepted as written; no re-verification of old URLs.
+
+### Limits and uncertainties
+
+- **Group A is one Japanese record.** It uses a commercial steam-convection oven in hot-air mode rather than a home oven; the cut-form flag is recorded in the record.
+- **Record 1 states times only.** BBC Good Food (Easy) has no probe figure and is a non-numeric comparator, not counted in the range.
+- **Record 3 is West African / Southern US Creole (Group C)** as written by the earlier pass; the source page is africanbites.com.
+- **Method boundary:** Yamasa's hot-air mode is dry convection heat and belongs to `oven_roast`; recipes braised or pan-fried are excluded.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-17. Five source records (four numeric, one time-only) across Groups A, B, C and D; Yamasa added 2026-12-17; earlier records not re-verified.

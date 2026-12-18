@@ -11,9 +11,12 @@ usda_safe_c: 71
 usda_safe_f: 160
 recommended_doneness: well_done
 methods:
+- air_fryer
 - braise
 - grill
+- oven_bake
 - pan_fry
+- smoker
 doneness:
 - name: well_done
   target_c: 71
@@ -29,6 +32,7 @@ quality_assessed: 2026-04-26
 rest_time_min: 2
 rest_time_max: 5
 carryover_temp_c: 2
+culinary_groups: [A, B, C, D]
 -->
 # Ground Beef — Cut Overview
 
@@ -52,19 +56,79 @@ follow Livsmedelsverket rather than USDA.
 
 ## Research files by cooking method
 
-- [Braise](./ground_beef-braise.md)
-- [Grill](./ground_beef-grill.md)
-- [Pan Fry](./ground_beef-pan_fry.md)
+| Leaf | Records | Numeric | Non-numeric | Culinary groups | Final serving range (numeric sources only) | Status |
+|------|---------|---------|-------------|-----------------|--------------------------------------------|--------|
+| [Air Fryer](./ground_beef-air_fryer.md) | 5 | 4 | 1 | A, B, C, D | 71 °C (160 °F) | Research applied 2026-12-17; every numeric record stops on the USDA floor; appliance air setting 175–200 °C; Group C record non-numeric; Conforms to ToR (2026-12-17) |
+| [Braise](./ground_beef-braise.md) | 6 | 5 | 1 | A, B, C, D | 71–92 °C (160–198 °F) | Research applied 2026-12-17; one meat-probe record (Canada Beef 71 °C), four sauce-simmer records, one non-numeric Group C record; Conforms to ToR (2026-12-17) |
+| [Grill](./ground_beef-grill.md) | 6 | 4 | 2 | A, B, C, D | 71–74 °C (160–165 °F) | Research applied 2026-12-17; Group D added (Swedish ICA 72 °C numeric; Caucasian Gastronom.ru lyulya-kebab non-numeric); analysis sections, comparator block, search log and marker added; Conforms to ToR (2026-12-17) |
+| [Oven Bake](./ground_beef-oven_bake.md) | 4 | 3 | 1 | B, C, D | 70–71 °C (158–160 °F) | Research applied 2026-12-17; Group A absent (Pakistani seekh-kebab lead logged); Conforms to ToR (2026-12-17) |
+| [Pan Fry](./ground_beef-pan_fry.md) | 6 | 4 | 2 | A, B, C, D | 71–75 °C (160–167 °F) | Research applied 2026-12-17; Group C added (Turkish, Arabic/Levantine, both non-numeric); no recipe states a pan surface temperature; non-recipe heat guidance rejected and not stored; Conforms to ToR (2026-12-17) |
+| [Smoker](./ground_beef-smoker.md) | 5 | 5 | 0 | B, D | 65–75 °C (149–167 °F) | Research applied 2026-12-17; four records 71–75 °C inside the well_done band; Hank's True BBQ (65 °C) below both Livsmedelsverket 70 °C and USDA 71 °C, flagged and not adopted; no Group A or C; Conforms to ToR (2026-12-17) |
+| **Total** | **32** | **25** | **7** | **A, B, C, D** | — | 6 of 6 declared leaves present |
+
+Counts read from the six leaves as they stand after the 2026-12-17 pass: **32 records**, **25 numeric sources**, **7 non-numeric comparators**, **4 culinary groups** (A, B, C, D) and **6 leaf files**. Every method declared in `methods:` has a leaf. Record-level source URLs are in the leaves' own records and search logs.
+
+## Temperature consensus
+
+The six leaves do not share one range, and no figure is averaged here. Each leaf's range rests on its own numeric sources only:
+
+| Leaf | Numeric sources | Final serving range | Why the method sits where it does |
+|------|-----------------|---------------------|-----------------------------------|
+| Braise | 5 of 6 | 71–92 °C (160–198 °F) | Four records report a sauce at the simmer (86–92 °C), not the meat; only Canada Beef probes the meat, at 71 °C. The Ethiopian Group C record is non-numeric. |
+| Grill | 4 of 6 | 71–74 °C (160–165 °F) | Shaped ground beef on skewers and patties; the four numeric sources give 71–74 °C, and the Pakistani and Caucasian records state no internal temperature. |
+| Pan Fry | 4 of 6 | 71–75 °C (160–167 °F) | Continuous contact with hot metal; the four numeric book records sit in a four-degree band at 71–75 °C, and the two Group C records are non-numeric. |
+| Oven Bake | 3 of 4 | 70–71 °C (158–160 °F) | Dry oven air gives no liquid to overshoot in; the US test kitchen gives 160 °F and the German and Swedish pages give 70 °C, and the Arabic tray is non-numeric. |
+| Air Fryer | 4 of 5 | 71 °C (160 °F) | Fan-driven hot air; every numeric record stops on the USDA floor at 160 °F / 71 °C while the appliance setting runs 175–200 °C. The Turkish köfte is non-numeric. |
+| Smoker | 5 of 5 | 65–75 °C (149–167 °F) | Low pit heat (107–145 °C) forms a bark and a pink smoke ring; four records sit 71–75 °C on or above the floor, and the Swedish record at 65 °C sits below both Livsmedelsverket and USDA and is flagged, not adopted. |
+
+Across the 25 numeric sources the observed range is **65–92 °C (149–198 °F)**, but neither end is a normal meat target: the 86–92 °C end is a sauce-simmer temperature, not a meat end point, and the 65 °C end is one Swedish smoker record below the safety floor. The meat-probing figures in the corpus run **65–75 °C**, with the lowest conforming meat end point in five of the six leaves at 70–71 °C; the pan-fry and smoker records reach 75 °C, and no leaf averages its spread. The cut's frontmatter keeps `well_done` at 71 °C / 160 °F (USDA) and the Swedish `## Styckesprofil` states Livsmedelsverket's 70 °C for mince; the leaf evidence does not contradict that floor and does not supply a higher meat target.
+
+## Summary
+
+Ground beef is cooked six ways in this tree — air fryer, braise, grill, oven bake, pan fry and smoker — and the six leaves hold 32 source records from all four culinary groups, 25 of them numeric.
+Braise turns the mince into a sauce and mostly measures the sauce; only one record probes the meat and it lands on the 71 °C floor. Grill shapes the mince into kebabs and patties and logs 71–74 °C; pan fry browns it in a hot pan and logs 71–75 °C; oven bake sets a shaped mass in dry air and logs 70–71 °C; air fryer browns shaped pieces in a fan-driven basket and stops on 71 °C in every numeric record.
+The smoker leaf adds five numeric records from 65 to 75 °C, with its Swedish 65 °C record flagged as below both safety floors.
+The method survey left leads for further methods (broil, sous-vide, pressure cooker, deep fry, steam), but no leaf was written for them in this pass, so `cooking_methods_researched` stays 0.
+
+## Collection status
+
+| Field | Value |
+|-------|-------|
+| Records | 32 (air_fryer 5, braise 6, grill 6, oven_bake 4, pan_fry 6, smoker 5) |
+| Method leaves | 6 (`air_fryer`, `braise`, `grill`, `oven_bake`, `pan_fry`, `smoker`) |
+| Culinary groups | A, B, C, D across the leaves; air_fryer A, B, C, D; braise A, B, C, D; grill A, B, C, D; oven_bake B, C, D; pan_fry A, B, C, D; smoker B, D |
+| Numeric sources | 25 (air_fryer 4, braise 5, grill 4, oven_bake 3, pan_fry 4, smoker 5) |
+| Non-numeric comparators | 7 (air_fryer 1, braise 1, grill 2, oven_bake 1, pan_fry 2, smoker 0) |
+| Negative searches | logged in all six leaves |
+| `cooking_methods_researched` | 0 — leads for broil, sous_vide, pressure_cooker, deep_fry and steam recorded, no leaves yet |
+| Leaf warning marker | none — every leaf clears the 3-numeric-source gate |
+| Reviewer sign-off | 2026-12-17 (round 2, 0 items) |
+
+## Names for this cut in other languages — reference index
+
+Partial. Only names attested in the sources and searches gathered so far; the rest of the index is an open gap.
+
+| Language | Name | Attested in |
+|----------|------|-------------|
+| English | ground beef, minced beef | frontmatter; all English-language sources |
+| Swedish | nötfärs, köttfärs, blandfärs, högrevsfärs | frontmatter; Swedish sources; ICA (grill); Koktips (oven bake) |
+| Danish | hakket oksekød | frontmatter |
+| Turkish | kıyma, köfte | Refika Birgül; Lezzet (air fryer); Task 2 searches |
+| Arabic | لحم مفروم, كفتة | Layalina; Sayidaty Kitchen (oven bake) |
+| Amharic | ምንቸት አብሽ (minchet abish) | HabeshaSphere |
+| Chinese (Cantonese) | 免治牛肉, 蒸牛肉餅 | Task 1 method-sweep leads |
+| German | Hackfleisch, Hackbraten, Frikadellen | Familienkost (oven bake); Grillfürst (smoker) |
+| French | steak haché | marcwiner.com (air fryer) |
+| Russian | фарш, люля-кебаб | Gastronom.ru (grill) |
+
 ## Open gaps
 
 What is open, and where the next pass would gain most:
 
-1. **The grill leaf has no Group D record.** Two Levantine pages, one Pakistani and one Canadian: three groups but
-   nothing from the Nordic or Slavic side, where ground meat is shaped and grilled as well.
-2. **The braise leaf measures the sauce, not the meat.** Its 86–92 °C band is a simmer temperature, and no record
-   says how far past the 71 °C floor the beef actually went. A page that probes a ragù would be new information.
-3. **Nobody states a pan temperature**, in any leaf. Four pan-fry records say "hot" or "shimmering" and give no
-   surface reading, which is the one number the method turns on.
-4. **The method survey is not finished.** `cooking_methods_researched` stays 0: braise, grill and pan fry are
-   written up, but oven bake, smoker and air fryer are unasked — and the Lebanese page describes an oven and an air
-   fryer route that belong in their own leaves, not in the grill leaf.
+1. **Oven bake leaf has no Group A record and one non-numeric Group C record.** The Pakistani oven-baked seekh kebab (Chili to Choc) is logged as a lead; no Italian, Greek, Japanese, Chinese, African, Caribbean or Persian oven-bake record yet; the German and Swedish records use blended or optionally blended mince and both state Celsius only; the ATK record browns in a skillet before the oven stage.
+2. **Air fryer leaf has one non-numeric Group C record and no pull above the floor.** The Turkish Akçaabat köfte is non-numeric; Group A rests on the single Indian record; no African, Caribbean or Persian air-fryer record; every numeric record stops at 160 °F / 71 °C; Kemperyd's "160°F (70°C)" and Pitre's 15-vs-18-minute cook time are contradictions inside the sources; Winer's page was read in Japanese; the /ja/ page bylines 18 September 2026 while its metadata gives `publishDate: 2026-08-25`, and the French/English original was not fetched, so its URL and date remain unconfirmed; Spend With Pennies' page carries metadata `publishDate: 2025-01-29` with a byline date of 15 April 2026.
+3. **Smoker leaf has no Group A or Group C record, and one record below the safety floor.** No Group A or C smoker record; dum ka keema (pot-coal smoke-finishing) is a lead for a separate smoke-finish method, not a smoker record; Hank's True BBQ (Swedish) pulls at 65 °C, below Livsmedelsverket's 70 °C and USDA's 71 °C, kept as a flagged record and not adopted; two records use mixed beef-and-pork mince and two carry publication bylines; The Que Club's printed "75 °C (165 °F)" is internally inconsistent; America's Test Kitchen "Smoked Burgers" was not readable in full; no pit temperature is stated in both °F and °C.
+4. **Grill leaf has two Group D records, one numeric burger and one non-numeric Caucasian skewer.** No Group D record probes a skewer-shaped kebab; no Baltic, Ukrainian, Polish or Finnish record was accepted; no African, Caribbean or Persian grilled record; the ICA and Gastronom.ru records give salt and pepper without quantities; Gastronom.ru's lyulya-kebab group assignment rests on the protocol's "Caucasus region / Russia" entry (doubt recorded); A Cedar Spoon's oven and air-fryer lines remain cross-method notes in the grill record.
+5. **Braise leaf still measures the sauce in four of five numeric records.** Canada Beef (record 5) probes the meat at 71 °C; records 1–4 state 86–92 °C sauce-simmer figures. Group C is present only as a non-numeric Ethiopian record (HabeshaSphere), and the Task 2 search log is truncated after the Turkish searches because the research reply was cut off.
+6. **Pan-fry leaf has no pan surface temperature in any record.** No pan-fried ground-beef recipe states a pan surface temperature or measurable pan-heat cue; a 204–232 °C (400–450 °F) sear band appears in general heat guidance, but it is a non-recipe temperature reference, rejected under the source rubric and held only as a worksheet note; the two Group C records (Turkish Refika Birgül, Arabic/Levantine Layalina) are non-numeric, and Persian/African/Caribbean pan-fry sources remain open.
+7. **Method survey left leads beyond the six registered leaves.** The sweep confirmed `oven_bake`, `air_fryer` and `smoker` (now leaves) and found leads for `broil`, `sous_vide`, `pressure_cooker`, `deep_fry` and `steam`; on Top's plan amendment only the three plan-named leaves were written. `methods:` lists the six registered leaves; the other methods are leads, not registered leaves, and `cooking_methods_researched` stays 0.

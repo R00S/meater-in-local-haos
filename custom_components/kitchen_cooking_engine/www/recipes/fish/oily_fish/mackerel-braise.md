@@ -6,6 +6,7 @@ name: Mackerel × Braise
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [A, B]
 -->
 # Mackerel × Braise — Recipe Temperature Research
 
@@ -113,6 +114,27 @@ Bräsering tillagar makrillen i lite vätska under lock, så att fisken blir kla
 
 ---
 
+### 5. 鹿呦呦美食 / 美食天下 — 红烧马鲛鱼 (Red-braised mackerel)
+**Inspired by**: https://home.meishichina.com/recipe-591132.html (fetched 2026-12-18; published 2021-04-24). Chinese home cooking; *马鲛鱼* is Spanish mackerel (*Scomberomorus*), not Atlantic mackerel — species noted.
+
+**Serves**: not stated · **Prep**: 30 min marinade · **Cook**: about 10 min stated · **Rest**: none
+
+**Ingredients**
+- 500 g 马鲛鱼 (Spanish mackerel); cooking oil
+- 1 spring onion; 1 piece fresh ginger; 1 red chilli; 4 garlic cloves
+- 1 tbsp light soy sauce; ½ tbsp dark soy sauce; 1 tbsp Shaoxing cooking wine; a little water
+
+**Method**
+1. Clean the fish; marinate half an hour with shredded ginger and cooking wine. Slice garlic, shred ginger, chop the white of the spring onion and cut chilli into sections.
+2. Heat oil; pat the fish dry; fry the fish, turning only after one side sets, until golden on both sides. Remove and set aside.
+3. Heat oil and fry scallion, ginger and garlic until fragrant. Splash light soy sauce around the edge of the wok.
+4. Return the fish to the wok; add a little water, the cooking wine and dark soy sauce for colour; add chilli, cover and braise for 2 minutes.
+5. Reduce the sauce over high heat and scatter spring onion over. The source says no extra salt is needed because the soy sauces are already salty.
+**Pull temperature: not stated by source.** Endpoint is a 2-minute covered braise and a reduced sauce.
+Final serving temperature: **not stated by source**.
+
+---
+
 ## Method note
 
 Across the three traditions the liquid quantity is the method variable, not the temperature: the
@@ -133,15 +155,22 @@ caramel), not doneness.
 Braising turns mackerel into something almost unlike grilled mackerel: the flesh loosens into soft
 flakes and the fat that would crisp on a grill instead dissolves into the sauce, so the dish tastes
 rich rather than sharp. It is a strong match for this cut's oiliness and a poor match for its
-delicacy — all four sources handle the fish by leaving it undisturbed, layering it above a
+delicacy — all five sources handle the fish by leaving it undisturbed, layering it above a
 vegetable bed or resting it on a sauce, because stirring would break it apart. The cook trades the
 crisp skin of dry heat for a sauce that carries the fish's fat, and gains a dish that keeps and
 reheats. The key takeaway: keep the liquid below the top of the fish, cook it gently, and judge
 doneness by the vegetables, not by the clock.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Four fetched recipes with full ingredients and
-> methods from three distinct culinary traditions (Korean ×2, Italian, Vietnamese). The 4–6-source
-> count is met, but the tradition-diversity gate is not: two sources are Korean, and no source
-> states an internal temperature. The Italian *pizzaiola* is a shallow covered sauce-cook rather
-> than a submerge-braise and is flagged as such; the Vietnamese source gives no clock time and no
-> quantities for shallots/garlic. Expanded from two Korean sources on 2026-10-25.
+## Method boundary
+
+Low-liquid covered cooking belongs here. A shallow covered tomato-sauce simmer is shared with `mackerel-simmer.md`; pressure-cooked mackerel belongs in `mackerel-pressure_cooker.md`.
+
+## Collection status and search log
+
+- **Records:** 5; **numeric sources:** 0; **non-numeric comparators:** 5.
+- **Groups:** A (two Korean records; Vietnamese; Chinese), B (Italian).
+- **Searched 2026-12-18** in Chinese (`红烧鲭鱼`, `红烧马鲛鱼`) and English; accepted 鹿呦呦美食 / 美食天下 Chinese red-braised mackerel (Spanish mackerel, species flagged), giving a fourth distinct tradition. Rejected: Thai pla thu tom khem (unnamed blog, date ambiguity); generic braised-fish pages without quantities.
+- **Limits:** Korean tradition still appears twice; no source states an internal temperature; the Chinese record uses Spanish mackerel.
+- Searched 2026-12-18 in English, Swedish, Danish, German, Russian, Chinese, Japanese, Turkish, Italian and French for new mackerel records; new sources fetched 2026-12-18. Earlier records are accepted as written and were not re-fetched.
+
+⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** 5 records from four traditions (Korean ×2, Italian, Vietnamese, Chinese); 0 numeric; no internal temperature stated.

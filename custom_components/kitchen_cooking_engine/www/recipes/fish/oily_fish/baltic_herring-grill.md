@@ -6,6 +6,7 @@ name: Baltic Herring × Grill
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [B, D]
 -->
 # Baltic Herring × Grill — Recipe Temperature Research
 
@@ -140,7 +141,7 @@ Grillad strömming har två äldre svenska former: *glödstekt*, där fisken lä
 | Balti Jaama Turg (EE) | About 5 min per side in a fish-grill basket | Not stated |
 | EdimDoma (RU) | "A few minutes" on grey-ashed coals; knife test at the thickest part | Not stated |
 
-The full observed range of stated grill times is **3–5 minutes per side** (plus the unquantified archival practice and the Russian source's "a few minutes"). All six sources agree on the endpoint being visual or tactile — skin crisped, flesh opaque, meat separating from the bone — and none states an internal or final serving temperature, so no temperature range or `recommended_doneness` key can be derived from this leaf. Tradition coverage: Swedish ×3 (one of them archival method documentation), North American ×1 (Group B), Estonian ×1, Russian ×1 — same-tradition duplication is documented rather than hidden. Culinary Groups A and C are not represented.
+The full observed range of stated grill times is **3–5 minutes per side** (plus the unquantified archival practice and the Russian source's "a few minutes"). All six sources agree on the endpoint being visual or tactile — skin crisped, flesh opaque, meat separating from the bone — and none states an internal or final serving temperature, so no temperature range or `recommended_doneness` key can be derived from this leaf. Tradition coverage: Swedish ×3 (one of them archival method documentation), North American ×1 (Group B), Estonian ×1, Russian ×1 — same-tradition duplication is documented rather than hidden. Culinary Groups B and D are present; Groups A and C are open.
 
 ## What makes this method special
 
@@ -150,4 +151,15 @@ Cooking directly on embers or over a high grill is the most intense heat applica
 
 Grilled strömming is the fisherman's preparation: whole small fish salted briefly, then straight onto embers or a hot grill for three to five minutes a side and eaten immediately. The six fetched sources — archival Swedish practice, two modern Swedish recipes, Canadian, Estonian and Russian — agree on the technique and the visual endpoint but publish no measured data, so this leaf adds method coverage and documented traditions, not a temperature recommendation.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Six fetched sources (SE ×3 incl. archival method documentation, CA, EE, RU) cover the glödstekt/halstrad tradition. The source-count gate is met at the 6-source window, but the distinct-tradition gate still fails on the Swedish duplication. That gate row is covered by the user-approved corpus-saturation exception (2026-10-25, recorded in `baltic_herring.md`): the only fix would be deleting an already-fetched Swedish primary source, and all fetched sources are kept in place. No source gives a pull temperature. Estonian and Russian grilled-silakka/salaka recipes were searched and added 2026-10-25.
+## Method boundary
+
+This leaf covers fish cooked over embers, an open fire or a grill rack, including a fish-grill basket. A recipe cooked in a pan belongs in `baltic_herring-pan_fry.md`; cooking in an oven belongs in `baltic_herring-oven_bake.md`; smoking in a smoker chamber belongs in `baltic_herring-smoker.md`; and simmering in liquid belongs in `baltic_herring-boil.md` or `baltic_herring-braise.md`.
+
+## Collection status and search log
+
+- **Records:** 6 (all earlier records accepted as written; none added 2026-12-18). **Numeric internal-temperature sources:** 0; **non-numeric records:** 6.
+- **Groups:** B (What's Up Yukon, Canadian), D (Matkult.se, Köket.se, Lisa Elmqvist, Balti Jaama Turg, EdimDoma). Groups A and C are open.
+- **Searched 2026-12-18** in Japanese (`ニシン 塩焼き`, `ニシン フライパン レシピ`) and Turkish (`levrek ızgara`, `çipura ızgara`, `ringa balığı ızgara`). No qualifying Group A or C grilled Baltic herring recipe was found: Japanese results name Pacific herring (*nishin*, *Clupea pallasii*), a different species, and Turkish results were sea bass and sea bream recipes, not herring. No new record was added; the leaf is at the 6-source window.
+- **Limits:** Groups A and C open; no source gives a pull temperature; earlier Estonian and Russian records were accepted as written.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Six fetched sources (SE ×3 incl. archival method documentation, CA, EE, RU) cover the glödstekt/halstrad tradition. The source-count gate is met at the 6-source window, but Groups A and C are open, the distinct-tradition gate still fails on the Swedish duplication, and no source gives a pull temperature. That distinct-tradition gate row is covered by the user-approved corpus-saturation exception (2026-10-25, recorded in `baltic_herring.md`): the only fix would be deleting an already-fetched Swedish primary source, and all fetched sources are kept in place. Estonian and Russian grilled-silakka/salaka recipes were searched and added 2026-10-25.

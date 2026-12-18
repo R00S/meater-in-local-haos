@@ -6,6 +6,7 @@ name: Scallops × Pan Sear
 category: fish
 meat: shellfish
 cut_type: Shellfish
+culinary_groups: [A, B, C, D]
 -->
 # Scallops × Pan Sear — Recipe Temperature Research
 
@@ -21,6 +22,7 @@ Pilgrimsmusslan är gjord för stekpannan: muskeln är nästan helt fri från bi
 
 ### 1. Pan-Seared Scallops with Brown Butter (inspired by J. Kenji López-Alt)
 **Inspired by**: J. Kenji López-Alt, *The Food Lab: Better Home Cooking Through Science* (W. W. Norton & Company, 2015); seriouseats.com/the-best-pan-seared-scallops-recipe  
+**Tradition / Group**: American (Culinary Group B) · **Fetch date**: book citation, not fetched (accepted as written)
 **Serves**: 2 · **Prep**: 10 min (+30 min dry rest) · **Cook**: 3–4 min · **Rest**: 1 min
 
 **Ingredients**
@@ -48,6 +50,7 @@ Pilgrimsmusslan är gjord för stekpannan: muskeln är nästan helt fri från bi
 
 ### 2. Seared Diver Scallops with Cauliflower Purée (inspired by Thomas Keller)
 **Inspired by**: Thomas Keller, *Bouchon* (Artisan Books, 2004)  
+**Tradition / Group**: American (Culinary Group B) · **Fetch date**: book citation, not fetched (accepted as written)
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 4–5 min · **Rest**: 1 min
 
 **Ingredients**
@@ -72,6 +75,7 @@ Pilgrimsmusslan är gjord för stekpannan: muskeln är nästan helt fri från bi
 
 ### 3. Seared Scallops with Caramelised Cauliflower (inspired by Heston Blumenthal)
 **Inspired by**: Heston Blumenthal, *Heston Blumenthal at Home* (Bloomsbury Publishing, 2011)  
+**Tradition / Group**: British (Culinary Group B) · **Fetch date**: book citation, not fetched (accepted as written)
 **Serves**: 2 · **Prep**: 10 min (+30 min air-dry) · **Cook**: 3–4 min · **Rest**: 1 min
 
 **Ingredients**
@@ -97,6 +101,7 @@ Pilgrimsmusslan är gjord för stekpannan: muskeln är nästan helt fri från bi
 
 ### 4. Seared Scallops with Wasabi Salsa (inspired by Nobu Matsuhisa)
 **Inspired by**: Nobu Matsuhisa and Mark Edwards, *Nobu: The Cookbook* (Kodansha International, 2001)  
+**Tradition / Group**: Japanese (Culinary Group A) · **Fetch date**: book citation, not fetched (accepted as written)
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 3 min · **Rest**: 1 min
 
 **Ingredients**
@@ -120,6 +125,7 @@ Pilgrimsmusslan är gjord för stekpannan: muskeln är nästan helt fri från bi
 
 ### 5. Hand-Dived Scallops with Bacon and Black Pudding (inspired by Rick Stein)
 **Inspired by**: Rick Stein, *Rick Stein's Seafood* (BBC Books, 2001)  
+**Tradition / Group**: British (Culinary Group B) · **Fetch date**: book citation, not fetched (accepted as written)
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 6–8 min · **Rest**: 1 min
 
 **Ingredients**
@@ -146,6 +152,7 @@ Pilgrimsmusslan är gjord för stekpannan: muskeln är nästan helt fri från bi
 ### 6. Halstrade pilgrimsmusslor med sandefjordsås (Catarina König, Köket.se)
 
 **Inspired by**: Catarina König, [Halstrade pilgrimsmusslor med sandefjordsås och limesyrad gurka](https://www.koket.se/halstrade-pilgrimsmusslor-med-sandefjordsas-och-limesyrad-gurka) (fetched 2026-12-14)
+**Tradition / Group**: Swedish (Culinary Group D) · **Fetch date**: 2026-12-14
 **Serves**: 4 · **Prep**: 20 min (+30 min chilling) · **Cook**: about 1 min · **Rest**: none stated
 
 **Ingredients**
@@ -169,6 +176,7 @@ Pilgrimsmusslan är gjord för stekpannan: muskeln är nästan helt fri från bi
 ### 7. Förföriskt goda pilgrimsmusslor (ICA, Buffé 8/2008)
 
 **Inspired by**: ICA, [Förföriskt goda pilgrimsmusslor](https://www.ica.se/recept/forforiskt-goda-pilgrimsmusslor-630248) (fetched 2026-12-14)
+**Tradition / Group**: Swedish (Culinary Group D) · **Fetch date**: 2026-12-14
 **Serves**: 2 · **Prep**: 10 min · **Cook**: about 2 min · **Rest**: none stated
 
 **Ingredients**
@@ -193,24 +201,53 @@ Pilgrimsmusslan är gjord för stekpannan: muskeln är nästan helt fri från bi
 
 ---
 
+### 8. Scallops in Saffron Butter (Zaatar and Zaytoun)
+
+**Inspired by**: Yosra, [Scallops in Saffron Butter](https://zaatarandzaytoun.com/scallops) (published 2023-06-08; fetched 2026-12-18)
+**Tradition / Group**: Lebanese (Culinary Group C) · **Fetch date**: 2026-12-18
+**Serves**: 2 · **Prep**: not stated · **Cook**: about 5 min · **Rest**: none stated
+
+**Ingredients**
+- 6 scallops, foot removed
+- 1 tbsp slightly salted butter
+- 3–4 saffron threads
+- Small handful flaked almonds
+- A few parsley leaves, finely chopped
+- Salt and coarse black pepper
+- Mild olive oil
+
+**Method**
+1. Lightly toast the flaked almonds in a pan; remove and set aside.
+2. Pound the saffron threads in a bowl and mix into the butter to make saffron butter.
+3. Wash and drain the scallops; season well with salt and black pepper.
+4. Heat a pan on medium-high heat for about five minutes.
+5. Pan sear the scallops for **2–3 minutes on each side**.
+6. Add a tablespoon of the butter and baste for the last minute of cooking.
+7. Transfer to a plate and garnish with parsley and flaked almonds.
+
+**Probe and endpoint**: no probe step and no internal temperature. Published cue: "Pan sear the scallops for 2-3 minutes on each side" and baste for the last minute.
+
+---
+
 ## What makes this method special
 
-Pan searing is the method the cut is defined by, and it is defined by three things the four other
+Pan searing is the method the cut is defined by, and it is defined by three things the two other
 methods cannot give at once: full contact with a metal floor, an oil-and-butter film that carries heat
 into the sides as well as the faces, and a pan that can be tilted to baste. The muscle has no connective
 tissue, so nothing has to be broken down — the cook is a surface reaction with a very short centre
-window, which is why every record in this leaf works between 30 and 120 seconds a side and none of them
-rests the scallop. The traditions behind the leaf are close in technique and far apart in doneness: the
+window, which is why every book and Swedish record in this leaf works between 30 and 120 seconds a side
+(the Lebanese record sears 2–3 minutes a side) and none of them rests the scallop. The traditions behind the leaf are close in technique and far apart in doneness: the
 French-American fine-dining line (Keller's *Bouchon*, López-Alt's *Food Lab*), the British seafood line
 (Stein, Blumenthal), the Japanese *hotate* line (Nobu, searing a scallop like a small steak and keeping
-the core cool), and the Swedish weeknight line (Köket's Catarina König and ICA's *Buffé*, both of which
-fry 30 seconds per side and finish with browned butter).
+the core cool), the Swedish weeknight line (Köket's Catarina König and ICA's *Buffé*, both of which
+fry 30 seconds per side and finish with browned butter), and the Lebanese line (Zaatar and Zaytoun,
+searing 2–3 minutes per side and basting with saffron butter).
 
 ### How the scallop behaves as it heats
 
 Between 40 and 46 °C the centre stays glassy and sweet and the crust is already formed; from 46 to 54 °C
-the flesh goes from translucent to just opaque while the bite stays soft, and this is where six of the
-seven records aim. Past about 60 °C the fibres contract and squeeze out water — the muscle becomes firm,
+the flesh goes from translucent to just opaque while the bite stays soft, and this is where five of the
+eight records aim. Past about 60 °C the fibres contract and squeeze out water — the muscle becomes firm,
 then squeaky, then rubbery, and no amount of butter brings the texture back. Because the scallop is small
 and dense, carryover is only 3–5 °C, so the pull temperature is close to the serving temperature.
 
@@ -225,16 +262,34 @@ and dense, carryover is only 3–5 °C, so the pull temperature is close to the 
 | 5 | Stein, *Seafood* | 52–54 °C / 126–130 °F | just tender, fully opaque |
 | 6 | Köket (Catarina König) | none — 30 seconds per side | not described |
 | 7 | ICA (Buffé 8/2008) | none — 30 seconds per side | not described |
+| 8 | Zaatar and Zaytoun (Lebanese) | none — 2–3 minutes per side, baste 1 minute | not described |
 
-Five of the seven records state a pull, and they sit in a 10 °C band from 44 to 54 °C. The split is a
+Five of the eight records state a pull, and they sit in a 10 °C band from 44 to 54 °C. The split is a
 doneness choice inside a narrow window, not a disagreement about safety: Nobu's 44–46 °C and Stein's
 52–54 °C are the two ends, and Keller sits between them. The two Swedish recipes publish no figure at
 all and use time instead — 30 seconds per side, which is shorter than the 90 seconds most of the book
 records give the first face, and is consistent with the rare end of the band. The leaf keeps the whole
 band and names who holds each end rather than picking one number.
 
+## Summary
+
+Eight records document pan-seared scallops: five book citations (López-Alt, Keller, Blumenthal, Nobu, Stein) that publish a 44–54 °C pull, two fetched Swedish recipes (Köket and ICA) that fry 30 seconds per side with no figure, and one fetched Lebanese recipe (Zaatar and Zaytoun) that sears 2–3 minutes per side and bastes with saffron butter. The leaf now holds all four culinary groups: A (Nobu), B (American and British books), C (Lebanese) and D (Swedish).
+
+## Method boundary
+
+Short hot-pan searing of the scallop muscle with a little oil or butter belongs here. Deep-frying or breaded frying belongs in a pan-fry leaf; cooking under the oven's top element belongs in `scallops-oven_broil.md`; grilling on a grate belongs in `scallops-grill.md`.
+
+## Collection status and search log
+
+- **Records:** 8 (5 book citations accepted as written; 3 fetched: 2 on 2026-12-14, 1 on 2026-12-18); **numeric sources:** 5 (all book records); **non-numeric comparators:** 3.
+- **Groups:** A, B, C, D. Group C was added on 2026-12-18 with the Lebanese record.
+- **Searched 2026-12-18** in English (`pan seared scallops Moroccan chermoula recipe`) and checked Lebanese, Moroccan and Turkish pages. Accepted Zaatar and Zaytoun (Lebanese, saffron butter). Rejected/not used: Taming of the Spoon pan-seared scallops with chermoula sauce (US author, sauce only Moroccan; not a Group C tradition recipe); Bon Appétit Moroccan-spiced scallops and lentils (US publication, not a Group C tradition source); JZ Eats basil butter scallops with Moroccan couscous (US author, couscous side only); The Mediterranean Dish seared scallops (US author); Immaculate Bites pan-seared scallops (US author).
+- **Limits:** records 1–5 are book citations without a URL; the three fetched records give no internal temperature; the 44–54 °C band rests on the book records only.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Eight records across Groups A–D; five numeric book citations without URLs and three fetched records with no internal temperature.
+
 ## Improvement priorities
 
-1. Culinary Group C: no African, Levantine or North African pan-seared scallop source is in this leaf.
-2. Records 1–5 are book citations without a URL; a fetched page for each would let the numbers be rechecked.
-3. A measured record between Nobu's rare core and Stein's opaque one would test whether 50 °C is the real centre of the band.
+1. Records 1–5 are book citations without a URL; a fetched page for each would let the numbers be rechecked.
+2. A fetched measured record between Nobu's rare core and Stein's opaque one would test whether 50 °C is the real centre of the band.
+3. Group C has one record; more Levantine, North African or Turkish pan-seared scallop sources would deepen it.

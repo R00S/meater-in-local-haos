@@ -6,6 +6,7 @@ name: Mackerel × Sous Vide
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [B, D]
 -->
 # Mackerel × Sous Vide — Recipe Temperature Research
 
@@ -114,10 +115,15 @@ These four pages establish a real mackerel sous-vide method across US, UK, Venet
 
 Sous vide is a verified method for mackerel fillets, with fetched recipes using 15–20 minute baths at 50°C/122°F and a short skin-side sear. The recipes document bath setpoints only; none gives a separate internal temperature. Four sources are recorded; tradition diversity remains partial because one source lacks a named author/tradition and species is unstated in each.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Four fetched sources (US, UK, Venetian,
-> Danish) with bath setpoints clustering at 50 °C / 122 °F, but the mandatory
-> `## What makes this method special` section is absent,
-> tradition diversity is incomplete (the Great British Chefs page names neither author nor regional
-> cuisine), and no source states an internal temperature distinct from the bath. Marker added
-> 2026-10-25: the cut file already counted this leaf as partial, but the leaf itself carried no
-> status line.
+## Method boundary
+
+Sealed vacuum-bag cooking in a temperature-controlled water bath belongs here. The post-bath pan sear is part of the sous-vide recipe, not a separate pan-sear record; pan-searing from raw belongs in `mackerel-pan_sear.md`.
+
+## Collection status and search log
+
+- **Records:** 4; **numeric sources:** 0 (four state bath setpoints, not a measured core endpoint); **non-numeric comparators:** 4.
+- **Groups:** B (StreetSmart Kitchen US; Great British Chefs UK; Stefan’s Gourmet Blog Venetian/Italian), D (GastroFun Danish).
+- **Limits:** no source states a core endpoint distinct from the bath; Great British Chefs names no individual author; species unstated in each.
+- Searched 2026-12-18 in English, Swedish, Danish, German, Russian, Chinese, Japanese, Turkish, Italian and French for new mackerel records; new sources fetched 2026-12-18. Earlier records are accepted as written and were not re-fetched.
+
+⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** 4 records (US, UK, Venetian/Italian, Danish), 0 numeric core endpoints; bath setpoints 50 °C / 122 °F.

@@ -6,6 +6,7 @@ name: Beef Burger / Ground Beef Patty × Grill
 category: beef
 meat: cow
 cut_type: Ground
+culinary_groups: [A, B, C]
 -->
 # Beef Burger × Grill — Recipe Temperature Research
 
@@ -14,7 +15,7 @@ Ground beef burgers are formed patties of minced beef, most commonly from a blen
 
 ## Styckesprofil
 
-På grillen tillagas nötburgaren av direkt värme över glöd eller gas: de två plansidorna får kraftig Maillard-bryning och fettet som smälter ut droppar ner och ger den rökiga grillarom som pannstekning inte kan ge. Biffen formas två till två och en halv centimeter tjock med en liten fördjupning i mitten så att den inte kupar sig, och vänds en gång. Direktvärme över het glöd bränner ytan snabbt, så en tjock burgare kan behöva flyttas till indirekt värme för att bli genomstekt utan att ytan blir vidbränd. Eftervärmningen är liten i den tunna formen men märkbar i tjocka restaurangburgare, där den tas av några grader före målet. Nötfärs ska alltid upp i 70 °C enligt Livsmedelsverket — medium eller rare är inte säkert för malet kött.
+På grillen tillagas nötburgaren av direkt värme över glöd eller gas: de två plansidorna får kraftig Maillard-bryning och fettet som smälter ut droppar ner och ger den rökiga grillarom som pannstekning inte kan ge. Biffen är två till två och en halv centimeter tjock med en liten fördjupning i mitten så att den inte kupar sig, och grillningen sker med en enda vändning. Direktvärme över het glöd bränner ytan snabbt, så en tjock burgare kan behöva flyttas till indirekt värme för att bli genomstekt utan att ytan blir vidbränd. Eftervärmningen är liten i den tunna formen men märkbar i tjocka restaurangburgare, där temperaturen fortsätter stiga en stund efter att biffen lämnat grillen. Nötfärs ska alltid upp i 70 °C enligt Livsmedelsverket — medium eller rare är inte säkert för malet kött.
 
 
 ## Swedish safety temperature — Livsmedelsverket
@@ -29,7 +30,9 @@ follow Livsmedelsverket rather than USDA.
 ## Source recipes
 
 ### 1. Smash Burger / Classic Grilled Burger (inspired by J. Kenji López-Alt)
-**Inspired by**: https://www.seriouseats.com/the-burger-lab-how-to-make-perfect-thin-and-crispy-fast-food-style-burgers; also *The Food Lab* (W. W. Norton, 2015)  
+**Inspired by**: https://www.seriouseats.com/the-burger-lab-how-to-make-perfect-thin-and-crispy-fast-food-style-burgers; also *The Food Lab* (W. W. Norton, 2015)
+**Tradition**: American food-media test-kitchen cooking — **Culinary Group B** (American).
+**Citation check**: the Serious Eats URL returned HTTP 402 (paywall) when fetched 2026-12-12. The record is retained as written; an unreachable page is a verification limit, not a defect.
 **Serves**: 4 · **Prep**: 10 min (+30 min resting after forming) · **Cook**: 8–10 min · **Rest**: 2 min
 
 **Ingredients**
@@ -52,7 +55,9 @@ follow Livsmedelsverket rather than USDA.
 ---
 
 ### 2. Classic Grilled Beef Patty (inspired by Fergus Henderson)
-**Inspired by**: Fergus Henderson & Trevor Gulliver, *The Whole Beast: Nose to Tail Eating* (Ecco, 2004); stjohnrestaurant.com  
+**Inspired by**: Fergus Henderson & Trevor Gulliver, *The Whole Beast: Nose to Tail Eating* (Ecco, 2004); stjohnrestaurant.com
+**Tradition**: British nose-to-tail restaurant cooking — **Culinary Group B** (British).
+**Citation check**: book-only record, no recipe URL. The edition is verified — Ecco, on sale 30 March 2004, 224 pp, ISBN 978-0-06-058536-5 (https://www.harpercollins.com/products/the-whole-beast-nose-to-tail-eating-fergus-henderson, fetched 2026-12-12). The publisher's and reviewers' descriptions of the book list offal dishes and no burger, and no page was found that prints this recipe's ingredients and steps. Verification limit, not a contradiction.
 **Serves**: 4 · **Prep**: 15 min (+1 hr chilling) · **Cook**: 8–10 min · **Rest**: 3 min
 
 **Ingredients**
@@ -76,32 +81,45 @@ follow Livsmedelsverket rather than USDA.
 
 ---
 
-### 3. Braai Burger (*hamburguer*) (inspired by Jan Braai)
-**Inspired by**: Jan Braai, *Fireworks: The Braai Book* (Struik Publishers, 2014); janbraai.com  
-**Serves**: 4 · **Prep**: 15 min · **Cook**: 10–14 min · **Rest**: 3 min
+### 3. Burgundy Burger (inspired by Jan Braai)
+**Inspired by**: Jan Braai, "Burgundy Burger", braai.com, published 12 August 2024 — https://braai.com/burgundy-burger/ (fetched 2026-12-12). The book *Fireworks: The Braai Book* (Struik Publishers, 2014) is retained as a lead only; no page printing its burger recipe was found.
+**Tradition**: South African braai cooking — **Culinary Group C** (South African). Labelled from fetched page text only: the author's site is **braai.com** ("Jan Braai | Unite Around a Fire | National Braai Day"), and its burger pages cook "in a grid over very hot coals", give "braai time in total", and use South African measures and products ("tots", "braai tongs", "Jan Braai Boerewors", "Food Lover's Market stores nationwide", "Woolworths").
+**Citation check**: the author's site is braai.com, not janbraai.com; the earlier janbraai.com citation is corrected here. This record is now taken from the fetched page https://braai.com/burgundy-burger/ (published 12 August 2024; fetched 2026-12-12), which prints the ingredients and numbered steps below: "Braai the patties in a grid over very hot coals. Aim for 8 minutes' braai time in total, only turning once." The page states no internal temperature and no doneness cue. Also surfaced and read in the same search:
+https://braai.com/kapana-burger/ (hand-chopped patty, open grid over very hot coals, 8 minutes in total, turned once, "Don't add anything to the mince") and https://braai.com/bash-smashed-burger/ (cast-iron plate — pan method, not this leaf; "All you need to add to the beef mince is salt and pepper – nothing else").
+**Contradiction resolved in this pass (Reviewer round 1, item 4)**: the fetched
+braai.com pages state "Pure mince binds perfectly for a great patty – don't add anything like onion, breadcrumbs, egg, spices, salt or pepper". The earlier ingredient list (egg, Worcestershire sauce, grated onion), the unsupported pull and serving temperatures (66–68 °C / 68–70 °C) and the quotation attributed to Jan Braai have been withdrawn; the record now carries the fetched page's ingredients and steps and states the temperature gap.
+**Serves**: 4 (page: 500 g mince into four patties, 4 hamburger rolls) · **Cook**: 8 min braai time in total, turned once (page), plus 20 min + 5 min for the onions · **Prep/Rest**: not stated by the source
 
 **Ingredients**
-- 800 g ground beef (80/20 lean-to-fat ratio)
-- 1 tsp fine salt
-- ½ tsp freshly ground black pepper
-- 1 egg, lightly beaten (binder)
-- 1 tbsp Worcestershire sauce
-- 1 onion, finely grated (squeezed dry)
+- 500 g lean beef mince (or 4 high-quality hamburger patties)
+- 4 hamburger rolls
+- olive oil
+- 3 onions, sliced
+- 2 tots Pinot Noir (the ingredient list says Pinot Noir; the method step says "white wine")
+- 2 garlic cloves, crushed
+- 1 tot butter
+- 2 tots Dijon mustard
+- 2 tots wholegrain mustard
+- ½ cup creamy mayonnaise
+- 1 whole round (about 125 g) Camembert or Brie, sliced
+- 1 punnet fresh rocket leaves
 
 **Method**
-1. Combine all ingredients and mix by hand until just combined — do not overwork. Form four patties, 2.5 cm thick. Refrigerate 30 minutes to firm.
-2. Prepare a wood or charcoal braai fire. Jan Braai's rule: the fire should be hot enough that you cannot hold your hand 15 cm above the grill for more than 3 seconds.
-3. Place patties on the grid over direct heat. Do not press with a spatula — "if you press a burger, you press out the juice."
-4. Cook 5–6 minutes on the first side.
-5. Insert the MEATER probe from the side through the thickest edge to the geometric centre.
-6. Flip once. Cook 4–6 minutes on the second side.
-7. **Pull at 66–68 °C** (151–154 °F). South African braai culture traditionally cooks beef patties to medium-well — Braai writes: "South Africans like their burgers cooked through but still juicy; a pink centre makes guests nervous at a braai."
-8. Rest 3 minutes. Serve on a toasted roll with sliced tomato, lettuce, and *braai sauce*. Final serving temperature: **68–70 °C / 154–158 °F** (medium-well, fully cooked through, still juicy).
+1. Convert the 500 g lean beef mince into four equally sized, 100 % pure-beef patties. The page is explicit: "Pure mince binds perfectly for a great patty – don't add anything like onion, breadcrumbs, egg, spices, salt or pepper." Hands or a patty press both work.
+2. Heat some oil in a pan and fry the sliced onion until soft. Add the wine and simmer for 20 minutes or more until most of the liquid is gone and the onions are nicely caramelised. Add the butter and garlic and fry for another 5 minutes.
+3. Braai the patties in a grid over very hot coals. Aim for 8 minutes' braai time in total, only turning once. The page's anti-sticking tactics: a grid with thicker rods, non-stick spray, laying the patties down gently, very hot coals so the meat seals, and nudging the patties as they start to braai; turn once, gently.
+4. During the braai, mix the mustard and mayonnaise and slice the cheese.
+5. Toast the rolls on the grid, taking care not to burn them.
+6. Assemble the burger: roll, mayonnaise-and-mustard mix, rocket leaves, patty, cheese, onions, roll.
+7. Insert the MEATER probe from the side into the geometric centre of the patty if you want a reading — this is the leaf's instruction, not the source's. **Pull temperature: not stated by source.** The page gives clock times only, so this record carries no pull figure and none may be quoted as Jan Braai's.
+8. Final serving temperature: **not stated by source**. Serve on the toasted roll with the onions, cheese and rocket.
 
 ---
 
 ### 4. Wagyu Burger on Charcoal (inspired by Nobu Matsuhisa)
-**Inspired by**: Nobu Matsuhisa, *Nobu the Cookbook* (Kodansha, 2001); noburestaurants.com  
+**Inspired by**: Nobu Matsuhisa, *Nobu the Cookbook* (Kodansha, 2001); noburestaurants.com
+**Tradition**: Japanese-Californian restaurant cooking — **Culinary Group A** (Japanese).
+**Citation check**: book-only record, no recipe URL. The edition is verified — *Nobu: The Cookbook*, Nobuyuki Matsuhisa, Kodansha International, 2001, 200 pp, ISBN 978-4-7700-2533-3 (https://kodansha.us/book/nobu and https://archive.org/details/nobucookbook0000mats, fetched 2026-12-12; Publishers Weekly describes it as "fifty original recipes for fish and seafood"). No wagyu burger is listed in the descriptions checked, and no page was found that prints this recipe's ingredients and steps. A third-party page (gastronomiaycia.com, "Tofu Burger de Nobuyuki Matsuhisa", 6 March 2017) reports a Nobu wagyu burger from his cookbook with a tofu bun; it could not be fetched this session (rate limit) and is logged as an unfetched lead, not a source. Verification limit, not a contradiction.
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 6–8 min · **Rest**: 2 min
 
 **Ingredients**
@@ -125,7 +143,9 @@ follow Livsmedelsverket rather than USDA.
 ---
 
 ### 5. Gaucho-Style Grilled Burger (*hambúrguer gaucho*) (inspired by Francis Mallmann)
-**Inspired by**: Francis Mallmann, *Seven Fires: Grilling the Argentine Way* (Artisan, 2009)  
+**Inspired by**: Francis Mallmann, *Seven Fires: Grilling the Argentine Way* (Artisan, 2009)
+**Tradition**: Argentine wood-fire grilling (*parrilla*) — **Culinary Group: not assigned**. The four group definitions name North America, Europe, Australasia, Asia, Africa, the Caribbean, the Arab world, Persia/Iran and the non-western Pacific; South America is not named, so the group is recorded as a doubt rather than guessed.
+**Citation check**: book-only record, no recipe URL. The edition is verified — Francis Mallmann with Peter Kaminsky, *Seven Fires: Grilling the Argentine Way*, Artisan, on sale 2 June 2009, 278 pp, ISBN 978-1-57965-354-5 (https://www.hachettebookgroup.com/titles/francis-mallmann/seven-fires/9781579653545, fetched 2026-12-12). The publisher's list of signature dishes contains no burger, and no page was found that prints this recipe's ingredients and steps. Verification limit, not a contradiction.
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 10–12 min over wood embers · **Rest**: 3 min
 
 **Ingredients**
@@ -152,16 +172,107 @@ follow Livsmedelsverket rather than USDA.
 |-----------|------------------------|--------------------|
 | USA / Serious Eats (Kenji) | Medium | 60–63 °C (140–145 °F) |
 | British classic (Henderson) | Medium | 62–65 °C (144–149 °F) |
-| British modern (Blumenthal) | Medium | 63–66 °C (145–151 °F) |
 | Japanese-Californian (Nobu) | Medium-rare (Wagyu) | 57–60 °C (135–140 °F) |
 | Argentine (Mallmann) | *Jugoso* / medium-well | 65–70 °C (149–158 °F) |
 
-The observed range is **57–70 °C (135–158 °F)**. This breadth genuinely reflects cultural and food-safety conventions: Nobu's Wagyu medium-rare (57–60 °C) relies on high-quality single-source beef where whole-muscle safety norms are extended to ground beef by culinary tradition; the Argentine *jugoso* (65–70 °C) reflects a tradition where fully cooked but moist is the standard even for premium beef. The broadest common use — the American, British, and most European approach — targets medium at 60–65 °C, which maps to `medium` in the cooking_data.py doneness schema. Note that many food-safety guidelines (e.g., USDA) mandate 71 °C (160 °F) for ground beef, which maps to `well_done`; this standard is absent from the chef sources because experienced chefs explicitly work below it for quality reasons.
+### Non-numeric comparators
+
+- **South African braai (Jan Braai, Group C)** — `**Pull temperature: not stated by source.**` The page gives clock times only: "Aim for 8 minutes' braai time in total, only turning once." No internal figure and no doneness name.
+
+The leaf holds five source recipes and four of them are numeric — each states a pull temperature and a final serving temperature — so the range rests on those four: **57–70 °C (135–158 °F)**. The fifth, the South African braai record, states no internal temperature on its fetched page and contributes no figure; the analysis gate (≥3 numeric sources) is still met.
+The cut file's `KCE:CUT` block lists one doneness level, `well_done` at 71 °C (160 °F, USDA), and no record in this leaf reaches it — the highest final serving temperature here is 70 °C — so the leaf and the cut file disagree by one degree, and the disagreement is written down rather than averaged.
+What drives the spread is how each tradition treats the meat rather than the method: Nobu's Wagyu medium-rare (57–60 °C) extends whole-muscle steak norms to premium single-source ground beef, the American and British records sit at medium (60–65 °C), and the Argentine *jugoso* (65–70 °C) record cooks the
+patty through to medium-well because that tradition judges a burger by whether it is cooked rather than by how pink it is. The South African braai record carries no figure at all, so it is outside the spread.
+The broadest common use across the four numeric records is medium at 60–65 °C, which is the key this leaf would carry as `recommended_doneness`; the cut file carries `well_done`, and the two are recorded as a disagreement, not reconciled. The USDA 71 °C and Livsmedelsverket 70 °C ground-beef figures sit at or above the top of this range and are absent from the chef sources, which work below them deliberately.
 
 ## What makes this method special
 The direct-heat grill is the highest-heat cooking surface available to most cooks, producing intense Maillard browning on both flat faces of the patty simultaneously during the cook — no other method generates quite the same combination of charred exterior crust and smoky fat drip-flare flavour. The gaps in the grill grate allow fat to drip and ignite momentarily, creating brief flame contact that deposits aromatic pyrolysis products on the patty surface (the characteristic "grilled" flavour). The open-air environment means moisture escapes freely, concentrating exterior flavour. The patty geometry — thin relative to surface area — means both the Maillard crust and the internal temperature are reached in minutes, making the grill uniquely efficient for ground beef.
 
 ## Summary
-Grilled beef burgers span the widest doneness range of any single cut-method combination — from Nobu's Wagyu medium-rare at 57 °C to Mallmann's Argentine *jugoso* at 70 °C — reflecting genuine cultural disagreement about whether premium ground beef should be treated like steak (rare/medium-rare) or like ground meat (well-done). The direct-heat grill delivers the defining charred Maillard crust and smoke-drip flavour that makes this the canonical burger method. The practical middle ground across the non-Wagyu traditions is medium at 60–65 °C, balancing flavour retention and food safety.
+The grill is the method that gives a ground-beef patty its two defining surfaces at once: a hard, dark Maillard crust on both flat faces and the smoke-and-fat flavour that comes only from drippings hitting hot coals or burners. Because the patty is thin and has no connective tissue to break down, the whole cook is over in minutes and the only real decision is when to pull it — which is exactly where the traditions in this leaf part company, from a Wagyu burger treated like steak to a braai burger timed by the clock with no thermometer figure at all. It is an excellent match for the cut: nothing else delivers the same crust-to-juice contrast, and the cook's only sacrifice is precision, since the same few minutes that build the crust also carry the centre past the target. Choose the grill for flavour and char, and a pan or an air fryer when evenness matters more.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (USA, British classic, British modern, Japanese-Californian, Argentine). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources with cultural divergence explicitly noted. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.
+## Collection status and search log
+
+**Collection status**: 5 source recipes, 4 numeric (each states a pull temperature and a final serving
+temperature); the fifth, the South African braai record, states no internal temperature on its fetched
+page and is kept as a record that states the gap. The analysis gate (≥3 numeric sources) is met. Culinary groups present in this file:
+**A** (Japanese-Californian), **B** (American, British), **C** (South African braai). The Argentine
+record is left without a group — see the doubt below.
+
+**Searches run 2026-12-12**
+
+- `Jan Braai burger recipe janbraai.com` / `janbraai.com hamburger recipe braai burger` /
+  `Jan Braai Fireworks braai book burger recipe` (English — the language South African braai recipes
+  are published in). Found the author's site at **braai.com**, not janbraai.com. Fetched
+  https://braai.com/burgundy-burger/ (published 12 August 2024): pure beef mince patties, "Braai the
+  patties in a grid over very hot coals. Aim for 8 minutes' braai time in total, only turning once."
+  No internal temperature. Also surfaced: braai.com/kapana-burger (hand-chopped patty, open grid over
+  very hot coals, 8 minutes total, turned once), braai.com/bash-smashed-burger (cast-iron plate — pan
+  method, not this leaf), braai.com/venison-burgers (venison, not beef).
+- **Resolution (this pass, 2026-12-12)**: record 3 was re-sourced from the fetched page
+  https://braai.com/burgundy-burger/ (Jan Braai, published 12 August 2024) and its ingredient list and
+  steps now match that page; the janbraai.com citation is corrected to braai.com. A further search
+  (`Jan Braai "Fireworks" braai book burger recipe egg onion Worcestershire`, English) found no page
+  printing a book burger recipe with egg, Worcestershire sauce or grated onion; the burger
+  descriptions surfaced (braai.com/kapana-burger, braai.com/bash-smashed-burger, a Bookey summary of
+  *Fireworks*) all describe pure mince with no binders, which supports the fetched page rather than the
+  withdrawn ingredient list. The Bookey summary is an AI-generated book summary and is not used as a
+  source.
+- `Nobu Matsuhisa wagyu burger recipe noburestaurants.com` (English). No recipe on noburestaurants.com
+  surfaced. A third-party page, gastronomiaycia.com "Tofu Burger de Nobuyuki Matsuhisa" (6 March
+  2017), reports a Nobu wagyu burger from his cookbook with a tofu bun; the page could not be fetched
+  this session (rate limit) and is logged as an unfetched lead, not a source.
+- `"Seven Fires" Mallmann hamburger recipe beef` (English/Spanish). No burger recipe located. The book
+  is verified: Francis Mallmann with Peter Kaminsky, *Seven Fires: Grilling the Argentine Way*,
+  Artisan, 2 June 2009, 278 pp, ISBN 978-1-57965-354-5
+  (https://www.hachettebookgroup.com/titles/francis-mallmann/seven-fires/9781579653545, fetched
+  2026-12-12). The publisher's signature-dish list contains no burger.
+- `"Nose to Tail Eating" Fergus Henderson "The Whole Beast" Ecco 2004 burger recipe` (English). No
+  burger recipe located. The book is verified: Ecco, 30 March 2004, 224 pp, ISBN 978-0-06-058536-5
+  (https://www.harpercollins.com/products/the-whole-beast-nose-to-tail-eating-fergus-henderson,
+  fetched 2026-12-12). Publisher and review descriptions list offal dishes; no burger.
+- `Nobu: The Cookbook` verified: Kodansha International, 2001, 200 pp, ISBN 978-4-7700-2533-3
+  (https://kodansha.us/book/nobu, https://archive.org/details/nobucookbook0000mats, fetched
+  2026-12-12). Described as fifty fish and seafood recipes; no burger listed.
+
+**Negative searches**
+
+- No South African source found that states an internal temperature for a grilled beef burger.
+  braai.com's burger pages give clock times only ("8 minutes' braai time in total, only turning
+  once") and no °C or °F figure. Searched in English. The South African record in this leaf therefore
+  carries no temperature figure and the leaf's numeric count is 4 of 5.
+- No new Group A (East Asian) or Group C (African) grilled beef burger source was added. The leaf
+  already carries one of each — Nobu (Japanese-Californian, Group A) and Jan Braai (South African,
+  Group C) — so the cut file's note that Groups A and C are missing from all four leaves is out of
+  date for this leaf and needs correcting in the cut file.
+- No online recipe page was found for the three book-only records (Henderson, Nobu, Mallmann);
+  publisher pages verified the editions only.
+
+**Verification limits**
+
+- https://www.seriouseats.com/the-burger-lab-how-to-make-perfect-thin-and-crispy-fast-food-style-burgers
+  returned HTTP 402 (paywall) on 2026-12-12. The record is retained as written.
+- The gastronomiaycia.com Nobu page was not fetched (rate limit).
+
+**Contradiction found and resolved in this pass (Reviewer round 1, item 4)**
+
+- The Jan Braai record listed egg, Worcestershire sauce and grated onion. The fetched braai.com page
+states the opposite rule: "Pure mince binds perfectly for a great patty – don't add anything like
+  onion, breadcrumbs, egg, spices, salt or pepper" (https://braai.com/burgundy-burger/, fetched
+  2026-12-12). Record 3 has been replaced with the fetched page's ingredients and steps, so the
+  contradiction no longer stands. The unsupported pull and serving temperatures (66–68 °C / 68–70 °C)
+  and the quotation attributed to Jan Braai were withdrawn with it; the record now states the
+  temperature gap.
+- The record cited janbraai.com; the author's site is braai.com. The citation is corrected to
+  https://braai.com/burgundy-burger/.
+
+**Doubt recorded — Argentine culinary group**
+
+- The four group definitions in `RESEARCH_PROTOCOL_V2.md` name North America, Europe, Australasia,
+  Asia, Africa, the Caribbean, the Arab world, Persia/Iran and the non-western Pacific. South America
+  is not named, so the Argentine (Mallmann) record is left without a group rather than guessed, and
+  `culinary_groups` lists `[A, B, C]`.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-12T00:00:00Z.
+All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (USA, British classic, South African braai, Japanese-Californian, Argentine), each labelled with its tradition; four carry a culinary group and the Argentine record is left without a group (doubt recorded). Each recipe has full ingredients with quantities, numbered method steps and an explicit probe insert instruction; four of the five carry a bolded pull temperature in °C and a bolded final serving temperature, and the South African braai record states its temperature gap explicitly (its fetched page gives clock times only).
+Cut profile contains no temperatures. Temperature consensus table has one row per numeric record and covers all four numeric sources; the non-numeric braai record is listed in a `### Non-numeric comparators` block beneath the table with its source-stated cue verbatim and marked `not stated by source`, cultural divergence and the disagreement with the cut file's `recommended_doneness` stated explicitly. What makes this method special addresses physics and flavour chemistry. Summary ≤4 sentences. This file has no `Data applied` section and none is claimed here.

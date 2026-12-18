@@ -6,6 +6,7 @@ name: Filet Mignon / Tenderloin Steak × Pan Sear
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, C, D]
 -->
 # Filet Mignon × Pan Sear — Recipe Temperature Research
 
@@ -134,6 +135,52 @@ Filén behöver ingen tid för mörhet, bara för temperatur, och den är mör r
 
 ---
 
+---
+
+### 6. Bonfile (Leyla Günbay, Yemek.com, Turkey)
+**Source**: Leyla Günbay, *Bonfile*, https://yemek.com/tarif/bonfile-1/ (published 2023-12-22; updated 2026-11-25)
+**Serves**: 3 · **Prep**: 30 min · **Cook**: 15 min · **Rest**: not stated
+
+**Ingredients**
+- 3 slices dana bonfile
+- 3 tbsp olive oil
+- 2 sprigs fresh thyme
+- 1 tsp salt
+- 1 tsp butter
+
+**Method**
+1. Rub the bonfile slices with olive oil and fresh thyme. Leave 20–30 minutes to marinate.
+2. Heat a grill pan and put in the slices.
+3. Cook each side 3–4 minutes, until the desired doneness is reached.
+4. Add the butter after cooking to lift the flavour, and serve hot.
+
+**Pull / target**: **not stated by source** — doneness judged by time and preference (3–4 minutes per side). Final serving temperature: **not stated**.
+
+**Why it belongs here**: the first Group C record in this leaf; a simple Turkish grill-pan sear with full quantities and numbered steps but no probe figure.
+
+---
+
+### 7. Grundrecept: Stekt oxfilé i skivor (Gunilla Blixt, Sweden)
+**Source**: Gunilla Blixt, *Grundrecept: Stekt oxfilé i skivor*, https://gunillablixt.se/receptarkiv/stekt-oxfile-skivor (published 2019-08-13)
+**Serves**: 4 · **Prep**: room-temperature tempering · **Cook**: 2–3 min per side · **Rest**: not stated
+
+**Ingredients**
+- 4 oxfilé slices, 120 g each
+- salt and ground white or black pepper
+- butter for frying
+- Equipment: cast-iron frying pan
+
+**Method**
+1. Bring the meat to room temperature. Pat dry and season with salt and pepper.
+2. Heat the pan well and add butter. When the butter stops sizzling, add the meat; cover no more than two-thirds of the pan.
+3. Sear both sides and baste with the browned butter.
+4. To finish in the pan: lower the heat and cook 2–3 minutes per side, turning when the juices rise to the surface. The source reads doneness from the juices: lightly red/pink about 60 °C, clear pink about 65 °C, fully clear about 70 °C.
+5. Alternatively finish in an oven preheated to 160 °C with a meat thermometer in the centre; the author takes it out at 68 °C for a rosy, juicy result.
+
+**Pull / target**: **about 60 °C for lightly pink, 65 °C for clear pink, 70 °C for well done**, or 68 °C in the oven finish. Final serving temperature: **not stated separately**.
+
+**Why it belongs here**: the first Group D record in this leaf; a Swedish home-cooking teacher's grundrecept that gives a juice-reading scale with degree figures alongside pan timing.
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -143,13 +190,29 @@ Filén behöver ingen tid för mörhet, bara för temperatur, och den är mör r
 | British (Ferguson Henderson) | *Saignant* to *rosé* | 52–54 °C (126–129 °F) |
 | Japanese (Nobu Matsuhisa) | Rare to medium-rare (Wagyu) | 49–52 °C (120–126 °F) |
 | Japanese-Australian (Adam Liaw) | Medium-rare | 54–57 °C (129–135 °F) |
+| Turkey (Yemek.com) | Time only | Not stated by source (3–4 min per side) |
+| Sweden (Gunilla Blixt) | Lightly pink / clear pink / well done | about 60 / 65 / 70 °C juice-reading cue; oven finish 68 °C |
 
-The observed range is **49–57 °C (120–135 °F)**. The core consensus — American, Australian, French, and British — clusters at 52–57 °C (medium-rare). The Japanese Wagyu outlier at 49–52 °C is a deliberate premium-product preference, not a cultural difference in doneness philosophy. All traditions agree that filet mignon should not be cooked above medium. `recommended_doneness` is `medium_rare`.
+The observed numeric range is **49–70 °C (120–158 °F)** across rare to well done; the Turkish record uses time only. The core consensus — American, Australian, French, and British — clusters at 52–57 °C (medium-rare). The Japanese Wagyu outlier at 49–52 °C is a deliberate premium-product preference, not a cultural difference in doneness philosophy. The Turkish record gives time only, and the Swedish record adds a 60–70 °C cue scale for pink to well-done slices. `recommended_doneness` is `medium_rare`.
 
 ## What makes this method special
 Pan searing at very high heat (dry or near-dry pan) produces the most intense, darkest Maillard crust of any stovetop method — the very dry contact surface between the steak face and the superheated metal creates a narrow zone of extreme dehydration and browning without pooled fat moderating the temperature. For lean filet mignon, this crust is the primary flavour contribution — the interior has little flavour to give. The rapid-flip technique (Kenji's method) distributes crust development across both faces simultaneously and reduces the temperature gradient between surface and centre, producing more even medium-rare throughout. Butter basting adds dairy browning that the lean exterior cannot produce from rendered fat.
 
 ## Summary
-Pan-seared filet mignon is the classic indoor preparation of the cut — hot, dry pan contact produces the darkest Maillard crust of any stovetop method, compensating for the absence of intrinsic fat flavour in the lean psoas major. Five traditions across the USA, France, Britain, Japan, and Australia all target medium-rare at 49–57 °C, with the Wagyu Japanese tradition at the rare end and the American and Australian traditions at the upper medium-rare end. Precise temperature management is more critical for filet mignon than any other steak because the lean, fine-grained muscle transitions from perfect to dry and grey across a narrow window.
+Pan-seared filet mignon is the classic indoor preparation of the cut — hot, dry pan contact produces the darkest Maillard crust of any stovetop method, compensating for the absence of intrinsic fat flavour in the lean psoas major. The five earlier traditions across the USA, France, Britain, Japan and Australia target medium-rare at 49–57 °C; the Turkish record adds Group C with time only and the Swedish record adds Group D with 60–70 °C cues. Precise temperature management is more critical for filet mignon than any other steak because the lean, fine-grained muscle transitions from perfect to dry and grey across a narrow window.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (USA, French-American, British, Japanese, Japanese-Australian). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Turkish (`bonfile tavada tarifi`, `bonfile mühürleme`) and Swedish (`oxfilé panna recept`). Accepted Yemek.com Turkish bonfile (Group C) and Gunilla Blixt Swedish stekt oxfilé (Group D). Rejected/not used: Gustavs Kitchen page returned 404; Turkish pages without quantities and Swedish pages without numbered steps.
+- **Limits:** Record 6 is time-only and uses a grill pan; record 7 finishes either in the pan or in a 160 °C oven and reads doneness from juices and degrees; earlier records rest on book citations.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `filet_mignon` |
+| Method slug | `pan_sear` |
+
+> ⚠️ **PARTIAL RESEARCH — Groups and numeric counts are recorded in the cut file.**

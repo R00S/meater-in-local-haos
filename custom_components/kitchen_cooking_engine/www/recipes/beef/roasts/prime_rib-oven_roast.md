@@ -6,6 +6,7 @@ name: Prime Rib / Standing Rib Roast × Oven Roast
 category: beef
 meat: cow
 cut_type: Roasts
+culinary_groups: [A, B, C, D]
 -->
 # Prime Rib × Oven Roast — Recipe Temperature Research
 
@@ -23,8 +24,11 @@ Ugnsstekning är entrecôtestekens metod framför alla andra: den långsamma str
 
 ## Source recipes
 
+> ⚠ **Basis note for records 1–5.** These records come from earlier passes as cookbook adaptations; their book citations (and the URLs printed beside records 1–4) were not re-verified against the printed pages in this pass. Records 6–8 were fetched on 2026-12-17.
+
 ### 1. Reverse-Sear Prime Rib (inspired by J. Kenji López-Alt)
 **Inspired by**: J. Kenji López-Alt, *The Food Lab* (W. W. Norton, 2015); https://www.seriouseats.com/perfect-prime-rib-beef-recipe  
+**Tradition**: American (USA) — **Culinary Group B** (American). Cut name used by the source: bone-in prime rib roast (3 rib bones).
 **Serves**: 6–8 · **Prep**: 20 min (+overnight dry-brine) · **Cook**: 3–5 hr low oven + 15 min high sear · **Rest**: 20 min
 
 **Ingredients**
@@ -47,6 +51,7 @@ Ugnsstekning är entrecôtestekens metod framför alla andra: den långsamma str
 
 ### 2. Traditional High-Heat Prime Rib (inspired by Alton Brown)
 **Inspired by**: Alton Brown, *Good Eats: The Return* (Abrams, 2019); foodnetwork.com/recipes/alton-brown/  
+**Tradition**: American (USA) — **Culinary Group B** (American). Cut name used by the source: prime rib roast.
 **Serves**: 6 · **Prep**: 20 min (+1 hr tempering) · **Cook**: 20 min + 1.5–2 hr · **Rest**: 30 min
 
 **Ingredients**
@@ -71,6 +76,7 @@ Ugnsstekning är entrecôtestekens metod framför alla andra: den långsamma str
 
 ### 3. Standing Rib Roast (inspired by Gordon Ramsay)
 **Inspired by**: Gordon Ramsay, *Gordon Ramsay's Ultimate Cookery Course* (Hodder & Stoughton, 2012); gordonramsay.com/recipes/  
+**Tradition**: British — **Culinary Group B** (British). Cut name used by the source: three-rib prime rib / standing rib roast.
 **Serves**: 6–8 · **Prep**: 25 min (+1 hr tempering) · **Cook**: 1.5–2 hr · **Rest**: 30 min
 
 **Ingredients**
@@ -97,6 +103,7 @@ Ugnsstekning är entrecôtestekens metod framför alla andra: den långsamma str
 
 ### 4. Côte de Bœuf Rôtie (inspired by Michel Roux)
 **Inspired by**: Michel Roux, *The French Kitchen* (Weidenfeld & Nicolson, 2013); michelroux.co.uk  
+**Tradition**: French — **Culinary Group B** (French). Cut name used by the source: côte de bœuf (prime rib).
 **Serves**: 6 · **Prep**: 15 min (+2 hr tempering) · **Cook**: 45–60 min · **Rest**: 20 min
 
 **Ingredients**
@@ -121,6 +128,7 @@ Ugnsstekning är entrecôtestekens metod framför alla andra: den långsamma str
 
 ### 5. Texas Prime Rib in the Oven (Pit-to-Oven adaptation) (inspired by Aaron Franklin)
 **Inspired by**: Aaron Franklin & Jordan Mackay, *Franklin Steak* (Ten Speed Press, 2019)  
+**Tradition**: American (Texas) — **Culinary Group B** (American). Cut name used by the source: prime rib.
 **Serves**: 8 · **Prep**: 30 min (+overnight salting) · **Cook**: 4–6 hr + 15 min high-heat finish · **Rest**: 30 min
 
 **Ingredients**
@@ -143,6 +151,7 @@ Ugnsstekning är entrecôtestekens metod framför alla andra: den långsamma str
 
 ### 6. Bütün Antrikot (Lezzet, Turkey)
 **Source**: Lezzet, *Bütün Antrikot*, https://www.lezzet.com.tr/yemek-tarifleri/et-yemekleri/kirmizi-et-tarifleri/butun-antrikot  
+**Tradition**: Turkish — **Culinary Group C** (Turkish). Cut name used by the source: bütün antrikot (boneless ribeye).  
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 45 min + 5–10 min · **Rest**: none stated
 
 **Ingredients**
@@ -161,6 +170,72 @@ Ugnsstekning är entrecôtestekens metod framför alla andra: den långsamma str
 
 ---
 
+### 7. 絶品！ご馳走ローストビーフ — Madoka's Kitchen (Japan)
+**Source**: Madoka's Kitchen (まどか), "絶品！ご馳走ローストビーフ", https://www.madokaskitchen.com/recipe/roastbeef (published 2021-12-30; fetched 2026-12-17).
+**Tradition**: Japanese home cooking — **Culinary Group A** (Japanese). Cut name used by the source: 牛肉（プライムリブ） (beef prime rib).
+**Serves**: 12 · **Prep**: 1–2 h tempering + 30 min seasoning · **Cook**: 30 min at 220 °C + 1.5–2 h at 120 °C · **Rest**: 30 min
+
+**Temperature guidance** (as the source states it):
+- "オーブンを425F（220℃）に余熱" — preheat the oven to 220 °C; roast 30 minutes at high heat.
+- "オーブンの温度を250F（120℃）に下げて、じっくりと1時間半~2時間ロースト" — lower to 120 °C and roast 1.5–2 hours.
+- "肉内部の温度が140-145F（60℃強）になったら頃合いです。" — the roast is ready when its internal temperature reaches 140–145 °F (the source glosses this as "a little over 60 °C").
+- Rest wrapped in foil for 30 minutes.
+
+**Ingredients**
+- 牛肉（プライムリブ） 1.5–2.0 kg (beef prime rib)
+- 塩 13–18 g (salt, slightly less than 1 % of the meat's weight)
+- オリーブオイル 大さじ3 (olive oil, 3 tbsp)
+- にんにく 3かけ (garlic, 3 cloves)
+- For the sauce: にんにく 1かけ (1 garlic clove), 玉ねぎすりおろし 大さじ1 (grated onion, 1 tbsp), オリーブオイル 大さじ1 (olive oil, 1 tbsp), 赤ワイン 大さじ3 (red wine, 3 tbsp), バルサミコ酢 小匙1 (balsamic vinegar, 1 tsp), はちみつ 小匙1 (honey, 1 tsp), ビーフブロス＋水 合わせて160 ml (beef stock plus water, 160 ml total), 塩コショウ 適量 (salt and pepper, to taste), 醤油 小匙1/2 (soy sauce, ½ tsp), ローストした後に出た肉汁 (roasting juices), optional りんごすりおろし 大さじ1 (grated apple, 1 tbsp)
+
+**Method**
+1. Take the beef out of the fridge 1–2 hours before roasting and bring it towards room temperature. About 30 minutes before roasting, rub the salt over the whole piece.
+2. Rub olive oil over the meat, insert slivers of sliced garlic if desired, put it in a sealed bag or container and leave 30 minutes.
+3. Preheat the oven to 220 °C (425 °F). Put the meat fat-side up directly on the middle oven rack with a tray underneath to catch drips, and roast 30 minutes at high heat.
+4. Lower the oven to 120 °C (250 °F) and roast 1.5–2 hours; the source suggests brushing grainy mustard on the fat once during this stage for extra flavour.
+5. Check the centre: "肉内部の温度が140-145F（60℃強）になったら頃合いです" — pull at 140–145 °F (about 60 °C or a little above, as the source glosses it).
+6. Wrap the meat in aluminium foil and rest 30 minutes.
+7. While the meat rests, make the sauce from the strained pan juices, garlic, grated onion, olive oil, red wine, balsamic vinegar, honey, beef stock and water, soy sauce, salt and pepper; slice the meat and serve with the sauce and optional lemon or horseradish.
+
+**What the source adds**: the leaf's first Group A record and its first Japanese-language prime rib recipe; a 220 °C high start, 120 °C finish and 140–145 °F internal endpoint with a soy-sauce pan sauce.
+
+---
+
+### 8. Ростбиф, приготовленный низкотемпературным способом — Gastronom.ru (Russia)
+**Source**: Gastronom.ru (gastronom), "Ростбиф, приготовленный низкотемпературным способом", https://www.gastronom.ru/recipe/32079/rostbif-prigotovlennyj-nizkotemperaturnym-sposobom (published 2026-01-08; fetched 2026-12-17).
+**Tradition**: Russian — **Culinary Group D** (Russian). Cut name used by the source: говядина для ростбифа (филейный или тонкий край) на кости — beef for roast beef (fillet or thin edge/rib) on the bone.
+**Serves**: 15 · **Prep**: at least 1 h out of the fridge · **Cook**: 4 h · **Rest**: 20 min
+
+**Temperature guidance** (as the source states it):
+- Preheat oven to 200 °C for the vegetables, then lower to 110 °C.
+- "Запекайте мясо из расчета 30 минут на каждые 450 г веса, пока температура внутри куска не достигнет 62 C." — bake at 30 minutes per 450 g until the temperature inside the piece reaches 62 °C.
+- "Можно выключить духовку через 2 часа и оставить мясо в остывающей духовке." — the oven may be turned off after 2 hours and the meat left in the cooling oven.
+- Rest under foil for 20 minutes; no separate serving temperature is stated.
+
+**Ingredients**
+- 4.5 kg говядины для ростбифа (филейный или тонкий край) на кости (beef for roast beef, fillet or thin edge, on the bone)
+- 2 ст.л. растительного масла (2 tbsp vegetable oil)
+- соль (salt) and перец (pepper, per method step 4)
+- 2 луковицы (2 onions)
+- 3 черешка сельдерея (3 celery stalks)
+- 2 небольших моркови (2 small carrots)
+- 5 побегов тимьяна (5 thyme sprigs, optional)
+- 2 головки чеснока (2 heads garlic)
+- 1 стакан воды (1 cup water)
+- 3–5 стеблей петрушки (3–5 parsley stems)
+
+**Method**
+1. Take the meat out of the refrigerator at least 1 hour before cooking.
+2. Preheat the oven to 200 °C. Halve the peeled onions and carrots, halve the garlic lengthwise and cut the celery into 5–7 cm pieces. Put the vegetables, parsley stems and thyme in a large roasting pan, roast 15–20 minutes until browned, then lower the oven to 110 °C.
+3. Cut the meat off the rib bones and dry it with paper towels. Heat the oil in a large roasting pan over moderate heat and brown the meat on all sides; pour off the rendered fat.
+4. Season the meat with salt and pepper, tie it back to the rib bones with kitchen twine, set it on the roasted vegetables, add the water and put the pan in the oven. Bake 30 minutes per 450 g until the internal temperature reaches 62 °C; the oven may be turned off after 2 hours and the meat left to finish in the cooling oven.
+5. Take the meat out, cover with foil and rest 20 minutes.
+6. Remove the twine and bones, slice across the grain 1.5–2 cm thick, and serve with Yorkshire pudding and celery and green peas.
+
+**What the source adds**: the leaf's first Group D record and its first Russian-language recipe; a 4.5 kg bone-in rib roast seared then roasted at 110 °C to a 62 °C core, tied back to its ribs and rested 20 minutes. The page is tagged English cuisine by the publication, but it is a Russian-language Gastronom.ru recipe and is recorded here as Russian (Group D) on that basis.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -171,13 +246,32 @@ Ugnsstekning är entrecôtestekens metod framför alla andra: den långsamma str
 | French (Michel Roux) | *Saignant* to *rosé* | 50–54 °C (122–129 °F) |
 | USA / Texas (Aaron Franklin) | Medium-rare | 54–57 °C (129–135 °F) |
 | Turkey (Lezzet) — Group C | none stated | none stated; 200 °C for 45 min |
+| Japan (Madoka's Kitchen) — Group A | source says 140–145 °F / 60 °C+ | 60–63 °C (140–145 °F) |
+| Russia (Gastronom.ru) — Group D | none named | pulled at 62 °C; final serving temperature not stated |
 
-The observed range is **50–60 °C (122–140 °F)** across the five records that state a figure; the Turkish record states none, so Group C is represented by method and timing only. The tight clustering of American and French sources at 50–57 °C makes this one of the clearest medium-rare consensus findings in the beef category. The higher British endpoint (55–60 °C) represents a slight cultural preference for what is often marketed as "medium" in British restaurants, though it overlaps with the American medium-rare band. The French are the clearest outlier, targeting a distinctly rare *saignant* at the lower end; this is a genuine cultural difference in what a properly cooked prime rib looks like. `recommended_doneness` is `medium_rare`, representing the broadest consensus; the French tradition sits at the rare-to-medium-rare border.
+The observed range is **50–63 °C (122–145 °F)** across the seven records that state a figure; the Turkish record states none, so Group C is represented by method and timing only. The Japanese record states 140–145 °F and the Russian record pulls at 62 °C, extending the upper end of the band past the British 55–60 °C. The tight clustering of American and French sources at 50–57 °C makes this one of the clearest medium-rare consensus findings in the beef category. The higher British endpoint (55–60 °C) represents a slight cultural preference for what is often marketed as "medium" in British restaurants, though it overlaps with the American medium-rare band. The French are the clearest outlier, targeting a distinctly rare *saignant* at the lower end; this is a genuine cultural difference in what a properly cooked prime rib looks like. `recommended_doneness` is `medium_rare`, representing the broadest consensus; the French tradition sits at the rare-to-medium-rare border.
 
 ## What makes this method special
 Prime rib is the ideal candidate for the reverse-sear method because its size (2.5–5 kg) makes even temperature distribution through the mass a genuine engineering challenge — a conventional high-heat roast would cook the outer 3 cm before heat reached the centre. The low oven creates a nearly flat temperature gradient that allows the entire eye muscle to reach the target doneness simultaneously, while the high-heat finish stage achieves the fat rendering and Maillard browning in the final minutes without overcooking the edge. The bone-in format slows heat penetration near the bones (bone is a poor heat conductor), creating a zone of slightly cooler, slower-cooked meat around each rib that many connoisseurs specifically prize. The self-basting fat cap renders continuously throughout the low-heat stage, continuously moistening the exterior.
 
 ## Summary
-Prime rib oven roast is the defining large-format beef preparation, with a near-universal cross-cultural consensus at medium-rare (50–57 °C) across American, British, French, and Texas pit traditions. The reverse-sear method (very low oven followed by a high-heat crust finish) is the modern technique that best solves the size problem of prime rib — ensuring a uniform rosy interior from bone to edge. The substantial carryover in a large bone-in roast makes the pull temperature several degrees below the final serving temperature, and the 30-minute rest is not optional.
+Prime rib oven roast is the defining large-format beef preparation, with the core traditions clustering at medium-rare (50–57 °C) across American, British, French, and Texas pit traditions, and Japanese and Russian records extending the observed range to 63 °C. The reverse-sear method (very low oven followed by a high-heat crust finish) is the modern technique that best solves the size problem of prime rib — ensuring a uniform rosy interior from bone to edge. The substantial carryover in a large bone-in roast makes the pull temperature several degrees below the final serving temperature, and the 30-minute rest is not optional. The 2026-12-17 pass added Japanese (Group A) and Russian (Group D) records, completing four-group coverage in this leaf.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Six source recipes from four culinary groups (A: none; B: USA reverse-sear, USA traditional, British, French, USA Texas; C: Turkish). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.
+## Collection status and search log
+
+**Have: 8 records — 7 with URLs (including the four earlier book entries that print a URL) and 1 book entry without a URL; 7 numeric and 1 non-numeric.** Groups A, B, C and D are all present: records 1–5 are earlier book citations, all Group B (USA, British, French), Lezzet is Group C (Turkish), Madoka's Kitchen is Group A (Japanese) and Gastronom.ru is Group D (Russian). The 4–6-source floor is exceeded and all four culinary groups are covered; records 1–5 remain book citations not re-verified against printed pages in this pass.
+
+### Searches run 2026-12-17
+
+- **Japanese / Group A:** `ローストビーフ リブロース 塊 焼き方 温度 レシピ`, `プライムリブ ローストビーフ レシピ 温度`, `牛肉 プライムリブ 塊 オーブン 温度`. Accepted Madoka's Kitchen (full quantities, numbered steps, 140–145 °F internal). Rejected as secondary or insufficient: Cookpad 骨付きプライムリブ (named author, full recipe, but time-only and no internal temperature; not added), American Meat Japan リブロースのローストビーフ (USMEF Japanese-language page, skewer cue and no internal temperature; American beef council publication, not added), southern-kitchen.com (translated American recipe, no named author).
+- **Russian / Group D:** `вырезка ростбиф на ребрах духовка температура рецепт`, `ростбиф говядина на кости ребро температура в духовке`. Accepted Gastronom.ru low-temperature rib roast (full quantities, six steps, 110 °C to 62 °C). Rejected: edimdoma.ru and gipfel.ru (no rib cut or no internal temperature), vkusvill.ru (tenderloin, not rib roast), herringinfurs.blogspot.com (no quantities for temperature endpoint, unnamed blog).
+- **Group C numeric:** Turkish `antrikot fırında iç sıcaklık`, `bütün antrikot fırında iç sıcaklık`, `bütün dana antrikot fırında iç sıcaklık`, `"antrikot" fırında "iç sıcaklığı"`; Arabic `روست بيف درجة الحرارة الداخلية 60 ضلوع وصفة`, `"درجة الحرارة الداخلية" لحم ضلوع بالفرن وصفة`; Persian `رست بیف دمای داخلی 60 درجه دستور پخت`, `رست بیف گوشت گاو در فر دمای داخلی 55 درجه`. Findings: Turkish whole-antrikot recipes (Lezzet, Arda'nın Mutfağı) give oven temperature and clock only; the Turkish results with a numeric internal temperature were sliced antrikot steaks, not a whole rib roast; Arabic and Persian results were translations of Australian/US recipes or did not state a numeric internal temperature. **No qualifying Group C oven-roast rib roast with a numeric internal temperature was found; Group C stays non-numeric.**
+
+### Limits and uncertainties
+
+- **Records 1–5** are earlier book adaptations; their printed URLs beside records 1–4 were not re-verified in this pass and record 5 has no URL. They are trusted as written under the trust rule.
+- **Record 6 (Lezzet)** states no internal temperature and no rest time; it is kept as the Group C non-numeric comparator.
+- **Record 8 (Gastronom.ru)** is a Russian-language publication whose page tags the recipe under English cuisine; its group assignment follows the publication language and Russian tradition (Group D), and the tagging difference is recorded rather than hidden.
+- **Method boundary:** all eight records cook a whole rib roast in an enclosed oven; no record belongs to grill or smoker.
+
+> ✅ **CONFORMS TO TOR (updated 2026-12-17)** — Eight source recipes from four culinary groups (A: Japanese Madoka's Kitchen; B: USA reverse-sear, USA traditional, British, French, USA Texas; C: Turkish Lezzet; D: Russian Gastronom.ru). Seven records state a numeric internal temperature; record 6 states none and is kept as a non-numeric comparator. Records 1–5 are book citations not re-verified in this pass. Cut profile and Styckesprofil present; temperature consensus compares all numeric records without averaging; search log and uncertainty notes included.

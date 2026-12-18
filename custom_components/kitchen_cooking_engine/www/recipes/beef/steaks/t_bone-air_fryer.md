@@ -6,6 +6,7 @@ name: T-Bone / Porterhouse × Air Fryer
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, D]
 -->
 # T-Bone Steak × Air Fryer — Recipe Temperature Research
 
@@ -116,6 +117,34 @@ Airfryer fungerar för T-benstek upp till ungefär 3 cm och 700 g — benet gör
 
 ---
 
+### 6. T-bone in the airfryer (Morten Jensen, Airfryerkogebogen.dk)
+**Source**: Morten Jensen, "T-bone in the airfryer – juicy steak with a perfect crust in 15 minutes", https://airfryerkogebogen.dk/en/t-bone-in-the-airfryer-juicy-steak-with-a-perfect-crust-in-15-minutes (published 24 May 2026; updated 29 August 2026)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 12 min · **Rest**: 5 min
+
+**Ingredients**
+- 4 T-bone steaks (about 350 g each, ideally 2.5–3 cm thick)
+- 2 tbsp olive oil, for brushing
+- 2 tsp coarse sea salt
+- 1 tsp freshly ground black pepper
+- 2 cloves garlic, crushed
+- 2 sprigs fresh rosemary
+- 2 tbsp butter, for topping
+- 1 tsp fresh thyme, chopped
+
+**Method**
+1. Take the steaks out of the fridge 30–45 minutes before cooking to temper them; pat them thoroughly dry on both sides.
+2. Brush both sides with olive oil and season with salt and pepper.
+3. Preheat the airfryer to 200 °C for 3–4 minutes.
+4. Put the steaks in the basket in a single layer without touching; cook in two batches if the basket is too small.
+5. Cook at 200 °C for 10–12 minutes for medium-rare, flipping halfway. The author's test with a 3 cm steak in a Cosori Dual Blaze at 200 °C used 6 minutes per side, 12 minutes total, and the core reached 55 °C. Use a meat thermometer in the thickest part, close to the bone on the strip side.
+6. While the steaks are warm, top with butter, garlic, rosemary and thyme; cover loosely with foil and rest 5 minutes. Serve.
+
+**Pull / target**: **52–54 °C rare, 55–57 °C medium-rare, 60–63 °C medium**; the FAQ also advises pulling 2–3 °C below the target because the core rises during the rest. Author's test: **55 °C at 12 minutes** for a 3 cm steak. Final serving temperature: **not stated separately**.
+
+**What the source adds**: the first Danish Group D air-fryer record and a numeric 52–63 °C air-fryer scale, with a measured 55 °C core at 12 minutes, a 5-minute butter-and-herb rest, and an explicit instruction to measure on the strip side close to the bone. The page lists its cuisine as American, Danish.
+
+---
+
 ## Temperature consensus
 
 | Record | Tradition | Doneness named | Pull (striploin) | Served at |
@@ -125,10 +154,9 @@ Airfryer fungerar för T-benstek upp till ungefär 3 cm och 700 g — benet gör
 | 3. Gordon Ramsay | British | medium-rare | 50–52 °C | 54–57 °C |
 | 4. Donna Hay | Australian | medium-rare | 50–52 °C | 54–57 °C |
 | 5. Nigella Lawson | British | medium-rare | 50–52 °C | 54–57 °C |
+| 6. Morten Jensen / Airfryerkogebogen.dk | Danish | medium-rare (also rare, medium) | 55–57 °C (52–54 rare, 60–63 medium) | not stated separately |
 
-All five records pull at **50–52 °C in the striploin** and serve at **54–57 °C** — the most uniform leaf in this cut. Every
-one probes the strip side, not the fillet, because the fillet runs 2–3 °C hotter in the same steak and would be at medium by
-the time the strip is medium-rare.
+Five records pull at **50–52 °C in the striploin** and serve at **54–57 °C**; the Danish record gives a **52–63 °C** scale (52–54 °C rare, 55–57 °C medium-rare, 60–63 °C medium) and measured 55 °C at 12 minutes for a 3 cm steak. Every record probes the strip side, not the fillet, because the fillet runs 2–3 °C hotter in the same steak and would be at medium by the time the strip is medium-rare. The Danish page also advises pulling 2–3 °C below the target, which sits beside its own 55–57 °C medium-rare band; both are recorded as printed.
 
 ## What makes this method special
 
@@ -138,5 +166,14 @@ what a bone-in steak needs when there is no pan to baste it in; every record res
 
 ## Summary
 
-Air frying is one band, 50–52 °C pulled in the striploin and 54–57 °C served, on five records. Group B only; Groups A, C
-and D are missing.
+Air frying is a **50–52 °C** striploin pull and **54–57 °C** serve on five records, plus the Danish record's 52–63 °C scale and 55 °C test; six records, six numeric. Groups B and D are present; Groups A and C are open.
+
+## Collection status and search log
+
+- **Records:** 6 (records 1–5 accepted as written; record 6 Morten Jensen / Airfryerkogebogen.dk fetched 2026-12-18). **Numeric sources:** 6; **non-numeric comparators:** 0.
+- **Groups:** B (the five earlier records), D (Airfryerkogebogen.dk, Danish publication); Groups A and C open.
+- **Searched 2026-12-18** in Japanese, Korean, Swedish and English for air-fryer T-bone recipes, terms `Tボーンステーキ エアフライヤー`, `티본 스테이크 에어프라이어`, `T-benstek airfryer` and `T-bone steak air fryer`. Accepted Morten Jensen / Airfryerkogebogen.dk (Danish Group D). Rejected/not used: a Korean 10000recipe steam-air-fryer recipe (partial amounts, unquantified sauces, non-numeric; kept as a lead); English-language North American air-fryer pages (Group B duplicates); no qualifying Group A or C page fetched.
+- **Method boundary:** this leaf covers basket air-frying only; conventional oven, reverse-sear and oven-finished recipes belong in `t_bone-oven_roast.md`.
+- **Limits:** Groups A and C open; record 6 is a Danish publication that labels its cuisine American, Danish; it prints both core targets and a pull-2–3 °C rule; earlier records are book citations without URLs and were accepted as written.
+
+> ⚠️ **PARTIAL RESEARCH — Groups A and C are open; counts are recorded in the cut file.**

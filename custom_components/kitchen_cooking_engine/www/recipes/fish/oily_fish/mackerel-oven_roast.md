@@ -6,6 +6,7 @@ name: Mackerel × Oven Roast
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [B, C]
 -->
 # Mackerel × Oven Roast — Recipe Temperature Research
 
@@ -112,3 +113,16 @@ The four sources use oven settings of 350°F, 425°F/220°C, 440°F/225°C and 4
 ## Summary
 
 Whole mackerel oven roasting is supported by four fetched recipe pages across Mediterranean, Greek-inspired and Italian-inspired preparations. Their oven conditions vary substantially, but none gives an internal endpoint. **PARTIAL RESEARCH**: species specificity and culinary-tradition diversity are not fully resolved.
+
+## Method boundary
+
+Whole fish roasted in an oven with vegetables or aromatics belongs here. Fillets baked in a tray belong in `mackerel-oven_bake.md`; top-heat broiling belongs in `mackerel-oven_broil.md`.
+
+## Collection status and search log
+
+- **Records:** 4; **numeric sources:** 0; **non-numeric comparators:** 4.
+- **Groups:** B (Sea Forager US; Diane Kochilas Greek; Stefan Italian), C (The Mediterranean Dish Mediterranean/Egyptian family context).
+- **Limits:** no source states an internal temperature; species unspecified in three records; tradition diversity partial.
+- Searched 2026-12-18 in English, Swedish, Danish, German, Russian, Chinese, Japanese, Turkish, Italian and French for new mackerel records; new sources fetched 2026-12-18. Earlier records are accepted as written and were not re-fetched.
+
+⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** 4 records (US, Mediterranean/Egyptian, Greek, Italian); 0 numeric; no internal temperature stated.

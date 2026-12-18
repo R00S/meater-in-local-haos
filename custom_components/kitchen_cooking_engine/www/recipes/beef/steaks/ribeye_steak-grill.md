@@ -6,6 +6,7 @@ name: Ribeye Steak × Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, C, D]
 -->
 # Ribeye Steak × Grill — Recipe Temperature Research
 
@@ -127,3 +128,58 @@ På gasgrill är entrecôte tacksam: marmoreringen smälter och bastar köttet i
 6. Transfer to a chopping board; rest a few minutes. Season with salt and a drizzle of olive oil; massage in by hand.
 7. Carve: cut filetto from controfiletto alongside the bone. Serve immediately, bone upright.
 *Final resting temperature: 55–60 °C (131–140 °F).*
+
+---
+
+### 5. Antrikot Izgara (inspired by Yemekte Keyif Var)
+**Inspired by**: Yemekte Keyif Var; https://yemektekeyifvar.com/et-tarifleri/antrikot-izgara (published 2019-06-05, fetched 2026-12-18). *Turkish grilled antrikot: two slices marinated overnight with olive oil, rosemary and thyme, then grilled 4 minutes per side. No named author on the fetched page.*
+**Serves**: 2 · **Prep**: 10 min (+1 day marinade) · **Cook**: 10 min · **Rest**: not stated
+
+*Translation: Grilled ribeye — a recipe for those who like their meat tender; quick and healthy.*
+
+**Temperature guidance (from recipe)**: Preheat the grill on high heat, place the antrikot and lower the heat to medium. Cook 4 minutes on each side. No internal temperature is stated.
+
+**Ingredients**
+- 400 g beef antrikot (two slices)
+- 5 tbsp olive oil
+- 4 sprigs rosemary
+- ½ tsp salt
+- ½ tsp black pepper
+- 4 sprigs fresh thyme
+
+**Method**
+1. Put the two antrikot slices in a bowl, season both sides with salt and black pepper, place a sprig each of rosemary and thyme on top, pour over the olive oil, cover and refrigerate for 1 day.
+2. Preheat the grill on high heat, then place the antrikot on it and lower the heat to medium.
+3. Cook 4 minutes on each side and serve. **Final serving temperature: not stated by source.**
+
+**Pull / target**: **not stated by source** — time only (4 minutes per side). Final serving temperature: **not stated by source**. No rest is stated.
+
+**What the source adds**: a Turkish Group C grill recipe with an overnight olive-oil and herb marinade and a simple 4-minutes-per-side method; it names no internal temperature and does not state what fuel the grill uses, so the boundary note records the uncertainty.
+
+---
+
+## Temperature consensus
+
+| Tradition | Source | Setting | Pull / target | Final serving |
+|-----------|--------|---------|---------------|---------------|
+| Danish | Madensverden (Madsen) | Gas grill, turn every 30 s, 6–8 min | 52–54 °C | 55–57 °C |
+| Spanish | Directo al Paladar | Griddle/plancha or grill, 2–3 min per side | 52–54 °C | 55–58 °C |
+| Chinese-American | The Woks of Life (Leung family) | Gas grill on maximum, soy-butter glaze | 52–54 °C | 55–57 °C |
+| Italian | GialloZafferano (Cecchini) | Charcoal/brace, 8 min per side | 52–55 °C | 55–60 °C |
+| Turkish | Yemekte Keyif Var | Grill, fuel not stated, 4 min per side | Not stated (time only) | Not stated |
+
+The five records put the grill pull or target band at **52–55 °C (126–131 °F)**, with final serving figures of 55–60 °C where stated. Four records are numeric and all four pull at 52–54 °C or 52–55 °C for medium-rare; the Turkish record gives time only and is the leaf's non-numeric comparator. The range is not averaged. Groups B, C and D are present; Group A is open.
+
+## Summary
+
+Grilling ribeye over gas or an unspecified grill relies on the cut's marbling to stay juicy through direct radiant heat. Five full records now cover Danish, Spanish, Chinese-American, Italian and Turkish cooking; four are numeric and pull at 52–55 °C for medium-rare, and the Turkish record gives 4 minutes per side with no internal temperature. The 2026-12-18 pass added the Turkish Yemekte Keyif Var record (Group C). This leaf covers gas and general grills; charcoal-only and kamado recipes belong in `ribeye_steak-charcoal_grill.md`, and flat griddle or plancha-seared steaks sit at the boundary with pan sear. Group A remains open.
+
+## Collection status and search log
+
+- **Records:** 5 (Danish Madensverden-inspired; Spanish Directo al Paladar-inspired; Chinese-American The Woks of Life-inspired; Italian GialloZafferano-inspired; Turkish Yemekte Keyif Var fetched 2026-12-18). **Numeric sources:** 4; **non-numeric comparators:** 1.
+- **Groups:** B (Spanish, Chinese-American, Italian), C (Turkish), D (Danish); Group A open.
+- **Searched 2026-12-18** in Turkish, Japanese, Swedish and English for grilled ribeye recipes, terms `antrikot ızgara`, `リブアイステーキ グリル`, `entrecôte grillad` and `grilled ribeye steak`. Accepted Yemekte Keyif Var. Rejected/not used: Lezzet Izgarada Dana Antrikot (charcoal mangal, not this leaf), Carrefoursa Izgara Antrikot (uses a stove-top grill pan, closer to pan sear), Nefis Döküm Tavada Antrikot (pan sear leaf), Big Green Egg Türkiye (charcoal leaf), and Japanese grill hits that gave no quantities and numbered steps or were pan recipes.
+- **Method boundary:** this leaf covers gas grills and general or unspecified grill recipes. Charcoal, wood-ember and kamado recipes belong in `ribeye_steak-charcoal_grill.md`. Record 2 was cooked on a plancha/griddle and record 3 over charcoal in its original; both are kept as cross-listed grill records with that boundary stated, while charcoal-only pages stay in the charcoal leaf.
+- **Limits:** Group A open; record 5 names no fuel type, gives no internal temperature and states no rest; several records cross the charcoal or plancha boundary. Earlier records were accepted as written and not re-fetched.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-18. Five full records, four numeric sources and one non-numeric comparator, consensus, summary, search log, method boundary and limits present; Group A remains open.

@@ -9,6 +9,7 @@ cut_type: Steaks
 rest_time_min: 0
 rest_time_max: 3
 carryover_temp_c: 1
+culinary_groups: [B, D]
 -->
 # Ny Strip × Sous Vide — Recipe Temperature Research
 
@@ -137,27 +138,74 @@ Sous vide ger New York strip (ryggbiff) en kärna som är rosa från kant till k
 
 ---
 
+### 6. Ryggbiff Sous Vide Recept (Gustav Hassert, SwedEats, Sweden)
+**Source**: Gustav Hassert, SwedEats, *Ryggbiff Sous Vide Recept*, https://swedeats.se/ryggbiff-sous-vide-recept/ (published 2023-05-18)
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 1–4 h at bath temperature, then a quick sear · **Rest**: a few minutes
+
+**Ingredients**
+- 2 ryggbiffar, about 200 g each
+- 2 garlic cloves
+- 2 tbsp olive oil
+- Fresh rosemary
+- Salt and pepper
+
+**Method**
+1. Set the sous vide circulator to the temperature for the doneness you want; for medium-rare set it to **56 °C**.
+2. Season the ryggbiffar with salt and pepper on both sides.
+3. Put each steak in a vacuum bag with one garlic clove and one rosemary sprig; seal with a vacuum sealer.
+4. When the water bath has reached the set temperature, lower the bags into the water. Cook at least 1 hour but no more than 4 hours.
+5. **Note for the MEATER probe**: no probe can go into the sealed bag. The bath temperature is the cook target; the probe is used only after the bath, as a post-bath check before searing.
+6. Take the bags out, remove the steaks and pat them dry with kitchen paper.
+7. Heat olive oil in a frying pan over high heat and brown the steaks quickly on each side for colour.
+8. Rest the meat a few minutes before slicing; serve with your favourite sauce and sides.
+
+**Bath temperature**: **56 °C (133 °F)** for medium-rare. Final serving temperature: **56 °C / 133 °F** at the core after the rest; the sear warms only the surface.
+
+**What the source adds**: the first Swedish Group D sous-vide record for ryggbiff, with garlic and rosemary in each bag, a 1–4 hour window and a 56 °C medium-rare bath; it matches the leaf's 54–58 °C band and adds a quick high-heat pan finish.
+
+---
+
 ## Temperature consensus
 
-| Record | Tradition | Doneness named | Bath (= core) | Served at |
-|---|---|---|---|---|
-| 1. Kenji López-Alt | American | medium-rare | 54 °C | 54 °C at the core |
-| 2. Thomas Keller | American modernist | medium | 58 °C | 58 °C at the core |
-| 3. Heston Blumenthal | British | medium-rare to medium | 56 °C | 56 °C at the core |
-| 4. Grant Achatz | American modernist | medium-rare | 54 °C | 54 °C at the core |
-| 5. Neil Perry | Australian | medium-rare | 54 °C | 54 °C at the core |
+| Record | Tradition | Group | Doneness named | Bath (= core) | Served at |
+|---|---|---|---|---|---|
+| 1. Kenji López-Alt | American | B | medium-rare | 54 °C | 54 °C at the core |
+| 2. Thomas Keller | American modernist | B | medium | 58 °C | 58 °C at the core |
+| 3. Heston Blumenthal | British | B | medium-rare to medium | 56 °C | 56 °C at the core |
+| 4. Grant Achatz | American modernist | B | medium-rare | 54 °C | 54 °C at the core |
+| 5. Neil Perry | Australian | B | medium-rare | 54 °C | 54 °C at the core |
+| 6. Gustav Hassert / SwedEats | Swedish | D | medium-rare | 56 °C | 56 °C at the core |
 
 Sous vide is the one leaf where the set temperature is the serving temperature: the bath cannot overshoot, so the figures run
-**54–58 °C** and the sear only warms the surface. Three of five records choose 54 °C, the same pull the pan and grill records
-use; Keller's 58 °C is the only medium figure in the cut and he states that it is a deliberate choice.
+**54–58 °C** and the sear only warms the surface. Three of five old records choose 54 °C, the same pull the pan and grill
+records use; Keller's 58 °C is the only medium figure in the cut, and the new Swedish record sets 56 °C for medium-rare.
 
 ## What makes this method special
 
 The bath removes the variable the rest of the cut argues about — carryover. A 54 °C bath holds the core at 54 °C however long
 the steak stays in it, so the cook is a choice of texture and time, not a race to pull early. Every record finishes with a
-60–90 second sear in a very hot pan for the crust the water cannot give.
+60–90 second sear in a very hot pan for the crust the water cannot give. The boundary with pan searing is that the bath
+cooks the steak here and the post-bath sear is only a surface finish; recipes where the pan does the cooking sit in
+`ny_strip-pan_sear.md`.
 
 ## Summary
 
-Sous vide sets the strip at 54–58 °C and serves it at that figure, with 54 °C the majority. Group B only; Groups A, C and D
-are missing.
+Sous vide sets the strip at 54–58 °C and serves it at that figure, with 54 °C the majority and 56 °C for the new Swedish
+record. The 2026-12-17 pass added Gustav Hassert / SwedEats (Swedish Group D, record 6, 56 °C bath for 1–4 hours and a quick
+sear). Groups B and D are present; Groups A and C are open. Earlier records were accepted as written and not re-fetched.
+
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Swedish and Turkish for sous-vide ryggbiff / kontrfile. Accepted Gustav Hassert / SwedEats (Swedish Group D; record 6). Rejected/not used: Swedish sous-vide temperature guides without a full recipe or named author; Turkish and East Asian searches returned no qualifying sous-vide strip steak (many pages are equipment guides or use other cuts).
+- **Limits:** Groups A and C open; all six records are numeric; record 6 is a site recipe with a named author and a 1–4 hour window; every record carries the probe note (the circulator is the cook target, the probe is only a post-bath check); records 1–5 are book citations.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `ny_strip` |
+| Method slug | `sous_vide` |
+
+> ⚠️ **PARTIAL RESEARCH — Groups A and C are open; numeric counts are recorded in the cut file.**

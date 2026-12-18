@@ -6,6 +6,7 @@ name: Beef Liver × Pan Fry
 category: beef
 meat: cow
 cut_type: Other / Offal
+culinary_groups: [A, B, C, D]
 -->
 # Beef Liver × Pan Fry — Recipe Temperature Research
 
@@ -13,13 +14,15 @@ cut_type: Other / Offal
 
 Pan frying liver is the classic European preparation — and the caramelised onion is inseparable from it in British, French (*foie de veau à la lyonnaise*), German (*Leber Berliner Art*), and Polish (*wątróbka z cebulą*) traditions. Sequence: soften sliced onions (8–10 min, medium heat) until golden; remove; wipe pan; increase to medium-high; add butter/oil; fry the liver slices 2–3 min per side until browned and just pink in the centre; deglaze with wine or stock; return onions.
 
-The onion-liver interaction is important: onions going into the pan before the liver means the flavours integrate in the pan juices. MEATER probe inserted sideways through the centre of a 6–8 mm slice. Pull at 62–63 °C; carryover 1–2 °C. Serve immediately — liver continues cooking on the plate from retained heat.
+The onion-liver interaction is important: onions going into the pan before the liver means the flavours integrate in the pan juices. MEATER probe inserted sideways through the centre of a 6–8 mm slice. Pull at 62–63 °C is the project's general thin-slice guidance, not a figure stated by any source in this leaf; carryover 1–2 °C. Serve immediately — liver continues cooking on the plate from retained heat.
 
 ## Styckesprofil
 
 Pannstekt lever med lök är den svenska husmanskostversionen — stekt nötlever i gräddsås, med bacon, kapris eller lingon som balans till den järnrika smaken. Lägg löken i pannan först och låt den bli gyllene på måttlig värme; höj sedan värmen och stek leverskivorna 2–3 minuter per sida så att ytan bryns utan att kärnan torkar. Skivorna är tunna, 6–10 mm, så värmen går snabbt in: mät från sidan och ta levern medan kärnan fortfarande är rosa, eller låt den gå längre om den ska vara genomstekt — men inte längre än att den fortfarande är saftig. Eftervärmningen är 1–2 °C, och levern fortsätter att steka på tallriken — servera den därför direkt.
 
 ## Source recipes
+
+> ⚠ **Rendering note for records 1–5.** These records come from earlier passes as book or blog adaptations. No source in records 1–5 explicitly states a probe pull temperature; the °C figures in their pull and serving lines are the project's rendering of the cooks' colour cues, not quotations. Record 6 (Mein Kochbuch) is the first source-stated numeric figure in this leaf.
 
 ### 1. Fegato di Manzo alla Veneziana (inspired by Marcella Hazan)
 **Inspired by**: Marcella Hazan, *Essentials of Classic Italian Cooking* (Knopf, 1992)  
@@ -42,7 +45,7 @@ Pannstekt lever med lök är den svenska husmanskostversionen — stekt nötleve
 3. Increase heat to high. Add the remaining oil. When shimmering, lay liver slices in a single layer.
 4. Insert the MEATER probe horizontally into the centre slice, with the tip at the geometric centre of the slice (parallel to the pan).
 5. Cook 60–90 seconds until the underside is well browned. Flip; cook another 45–60 seconds.
-6. **Pull at 60–63 °C (140–145 °F).** Hazan stresses that liver should be "rosato al centro" — pink at the centre — and that overcooking by even 10 seconds turns the slice grainy.
+6. **Pull at 60–63 °C (140–145 °F)** *(project rendering, not source-stated)*. Hazan stresses that liver should be "rosato al centro" — pink at the centre — and that overcooking by even 10 seconds turns the slice grainy.
 7. Return onions to the pan; toss briefly to coat the liver. Add vinegar; let it sizzle 5 seconds. Sprinkle with parsley. Final serving temperature: **62–65 °C / 144–149 °F** (faint pink centre, sweet caramelised onions).
 
 ---
@@ -71,7 +74,7 @@ Pannstekt lever med lök är den svenska husmanskostversionen — stekt nötleve
 3. Heat oil and butter together in a wide heavy frying pan over high heat until the butter foam subsides.
 4. Lay slices in the pan in a single layer (work in batches if needed). Insert the MEATER probe horizontally into the centre slice, tip at the geometric centre.
 5. Cook 60–90 seconds on the first side until deeply browned. Flip; cook another 60 seconds.
-6. **Pull at 60–63 °C (140–145 °F).** Henry calls this "rose-pink in the centre" — the spice crust must be deeply browned but the interior still soft and bouncing back to gentle pressure.
+6. **Pull at 60–63 °C (140–145 °F)** *(project rendering, not source-stated)*. Henry calls this "rose-pink in the centre" — the spice crust must be deeply browned but the interior still soft and bouncing back to gentle pressure.
 7. Splash with vinegar; remove from pan; rest 60 seconds. Final serving temperature: **62–65 °C / 144–149 °F** (spice-crusted, just-pink centre).
 
 ---
@@ -103,7 +106,7 @@ Pannstekt lever med lök är den svenska husmanskostversionen — stekt nötleve
 4. Add the liver cubes. Insert the MEATER probe into the largest central cube.
 5. Stir-fry 90–120 seconds — the cubes will sear and seal on the outside.
 6. Add yoghurt and salt; cook another 60–90 seconds, stirring constantly.
-7. **Pull at 63–66 °C (145–151 °F).** Jaffrey's *kaleji* is fully cooked but still tender — the cubes should be just firm to the touch with a pale rose centre.
+7. **Pull at 63–66 °C (145–151 °F)** *(project rendering, not source-stated)*. Jaffrey's *kaleji* is fully cooked but still tender — the cubes should be just firm to the touch with a pale rose centre.
 8. Off the heat, sprinkle with garam masala and coriander. Final serving temperature: **65–68 °C / 149–154 °F** (spice-crusted, succulent).
 
 ---
@@ -131,7 +134,7 @@ Pannstekt lever med lök är den svenska husmanskostversionen — stekt nötleve
 4. In the same pan, melt the remaining 25 g butter over high heat until foam subsides.
 5. Lay slices in the pan in a single layer. Insert the MEATER probe horizontally into the centre slice, tip at geometric centre.
 6. Cook 60 seconds; flip; cook another 60 seconds.
-7. **Pull at 60–63 °C (140–145 °F).** Nordström's *stekt lever* is "rosa men inte rå" — pink but not raw — the Swedish home standard.
+7. **Pull at 60–63 °C (140–145 °F)** *(project rendering, not source-stated)*. Nordström's *stekt lever* is "rosa men inte rå" — pink but not raw — the Swedish home standard.
 8. Return onions to the pan; toss briefly. Splash with vinegar and Worcestershire. Sprinkle with parsley. Serve with potatismos and rårörda lingon. Final serving temperature: **62–65 °C / 144–149 °F**.
 
 ---
@@ -166,22 +169,55 @@ Pannstekt lever med lök är den svenska husmanskostversionen — stekt nötleve
 9. Add oil or butter; sauté onions with thyme 10–15 minutes until softened. Add garlic and Creole seasoning; cook 5 more minutes.
 10. Optional: add tomatoes and broth; simmer 10 minutes.
 11. Return liver to the pan; cook 2–3 minutes to reheat.
-12. **Pull when just pink inside** — Imma's guidance: "a hint of pink left on the inside." Equivalent to **62–65 °C / 144–149 °F**.
+12. **Pull when just pink inside** — Imma's guidance: "a hint of pink left on the inside." Equivalent to **62–65 °C / 144–149 °F** *(project rendering, not source-stated)*.
 13. Adjust seasoning; serve with rice, roasted or mashed potatoes.
+
+---
+
+### 6. Pan-Fried Beef Liver like Grandma's — Sylvia Maria Falbesoner (Mein Kochbuch)
+**Inspired by**: Sylvia Maria Falbesoner, "Pan-Fried Beef Liver like Grandma's - buttery tender", Mein Kochbuch; https://mein-kochbuch.eu/en-us/pan-fry-liver (fetched 2026-12-17; published 29 August 2023).
+**Tradition**: Austrian (Tyrol) — **Culinary Group B** (Austrian/Central European).
+**Serves**: 4 · **Prep**: 30 min · **Cook**: 35 min (includes sides) · **Rest**: none
+
+**Temperature guidance** (as the source states it):
+- "It should be just cooked through; a slightly pink center is acceptable, around 158 °F (70 °C)."
+- "Internal temperature: Beef liver: approx. 160 °F (well done, slight pink center allowed)"
+- "Cook the liver thoroughly until just done inside at about 158 °F (70 °C); it should not be bloody."
+
+**Ingredients**
+- 500 g beef liver
+- 1 tbsp baking soda (for tenderizing)
+- 125 g all-purpose flour
+- 45 g butter (for frying)
+- 5–6 carrots; 4–5 potatoes; 120 ml heavy cream; salt, pepper and nutmeg (for the mash)
+- 2 onions; 2 apples; 100 g bacon (for the onion-apple-bacon mixture)
+
+**Method**
+1. Remove all veins and thin membranes from the liver; slice into finger-thick slices, about 1/2 inch thick.
+2. Rub the liver with 1 tbsp baking soda and let sit a few minutes.
+3. Rinse thoroughly under cold running water in a strainer and pat the pieces dry.
+4. Coat the liver on all sides with flour and shake off the excess.
+5. Melt butter in a pan and sauté the floured liver over medium heat; do not cook too long.
+6. Insert a probe into the centre of a slice. **Pull at 70 °C (158 °F)** — a slightly pink centre is acceptable, not bloody.
+7. Meanwhile make the mash from peeled potatoes and carrots; slice the apples and prepare the onion-apple-bacon mixture for the side. Salt the liver only after searing.
+8. Serve the liver with the onion-apple-bacon mixture and mashed potatoes and carrots. Final serving temperature: **70 °C / 158 °F** (slightly pink centre).
+
+**What the source adds**: the leaf's first source-stated numeric figure (70 °C / 158 °F, with a stated safe internal temperature of about 160 °F) and its first Austrian record; it also teaches a baking-soda tenderising soak rather than milk.
 
 ---
 
 ## Temperature data table
 
-> ⚠ Provisional — no source in this leaf explicitly states a probe pull temperature. All sources use visual or time-based doneness ("pink in the centre", "rosa men inte rå", "hint of pink"). These correspond to 60–65°C for a faint pink centre based on the MEATER pull recommendations for thin liver slices.
+> ⚠ **Temperature figures in records 1–5 are project renderings, not source statements.** No source in records 1–5 explicitly states a probe pull temperature; the °C values in their entries and in the table below render the cooks' colour cues and are not quotations. Record 6 (Mein Kochbuch) is the first and only source-stated numeric figure in this leaf: 70 °C / 158 °F, with a stated safe internal temperature of about 160 °F. The leaf holds six records and only one source-stated numeric temperature, below the three-numeric-source gate, so no `## Temperature consensus` is opened.
 
 | Source | Country | Pan heat | Slice thickness | Time per side | Pull indication |
 |--------|---------|----------|----------------|---------------|----------------|
-| Marcella Hazan | Italian (Venetian) | High | 6 mm | 60–90 sec | "rosato al centro" (60–63°C) |
-| Diana Henry | British | High | 5–6 mm | 3 min/side | no pink (well done, ~65–70°C) |
-| Madhur Jaffrey | North Indian | High | cubed | 90–120 sec stir-fry | "just firm" 63–66°C stated |
-| Tina Nordström | Swedish | High | 6 mm | 60 sec/side | "rosa men inte rå" (60–63°C) |
-| Imma Adamu | West African/Afro-Caribbean | Medium-high | sliced | 3 min/side | "hint of pink" (≈62–65°C) |
+| Marcella Hazan | Italian (Venetian) | High | 6 mm | 60–90 sec | "rosato al centro" (project rendering 60–63 °C) |
+| Diana Henry | British | High | 5–6 mm | 3 min/side | no pink (well done; project rendering ~65–70 °C) |
+| Madhur Jaffrey | North Indian | High | cubed | 90–120 sec stir-fry | "just firm" (project rendering 63–66 °C) |
+| Tina Nordström | Swedish | High | 6 mm | 60 sec/side | "rosa men inte rå" (project rendering 60–63 °C) |
+| Imma Adamu | West African/Afro-Caribbean | Medium-high | sliced | 3 min/side | "hint of pink" (project rendering ≈62–65 °C) |
+| Sylvia Maria Falbesoner, Mein Kochbuch | Austrian | Medium | 1/2 inch | short sauté (until just cooked) | **70 °C / 158 °F stated by source** (slightly pink centre; safe internal ~160 °F) |
 
 ## Tradition coverage
 
@@ -192,15 +228,21 @@ Pannstekt lever med lök är den svenska husmanskostversionen — stekt nötleve
 | Jaffrey, *Madhur Jaffrey's Indian Cookery* | Indian | A | "just firm", pale rose centre |
 | Nordström, *Tina lagar svenskt* | Swedish | D | "rosa men inte rå" |
 | Adamu, AfricanBites | West African / Afro-Caribbean | C | "a hint of pink left on the inside" |
+| Falbesoner, Mein Kochbuch | Austrian | B | "slightly pink center is acceptable, around 158 °F (70 °C)" |
 
-**Groups: A, B, C, D.** Five records, five countries, and not one source-stated number between them: every cook in
-this leaf judges liver by colour and by the give of the slice under a finger.
+**Groups: A, B, C, D.** Six records, five countries and all four culinary groups. Records 1–5 state colour cues only;
+record 6 is the first page in this leaf to print a probe figure.
 
-**The unresolved contradiction in this leaf**: the recipe entries above carry pull figures of 60–66 °C, and the
-table under them warns in so many words that "no source in this leaf explicitly states a probe pull temperature".
-Both statements cannot stand. The honest reading is that the °C figures are the project's rendering of the cooks'
-colour cues, not quotations, and this leaf therefore earns no row for source-stated preferred temperatures until a
-page is fetched that prints one.
+**The contradiction is resolved by labelling, not deletion**: the recipe entries 1–5 carry project-rendered °C
+figures beside the cooks' colour cues, and the table above now marks which figures are renderings and which is the
+single source-stated number (Mein Kochbuch, 70 °C). No earlier record is removed; the leaf still has only one
+source-stated numeric source and therefore still opens no `## Temperature consensus`.
+
+## Collection status and search log
+
+- Records: 6; source-stated numeric sources: 1 (Mein Kochbuch, 70 °C / 158 °F); non-numeric: 5; culinary groups: A, B, C, D.
+- Searched 2026-12-17 in English, German (Leber Kerntemperatur Rezept), Swedish (stekt lever innertemperatur) and broader European sources. Found Mein Kochbuch's Austrian recipe with 70 °C / 158 °F; no second source-stated numeric pan-fry liver figure was found in this pass.
+- Uncertainty: records 1–5 are book/blog adaptations not re-fetched in this pass (trust rule); their °C figures are project renderings of colour cues, labelled in the entries and table. Only one source-stated numeric figure keeps the consensus gate closed.
 
 ## Tree position
 

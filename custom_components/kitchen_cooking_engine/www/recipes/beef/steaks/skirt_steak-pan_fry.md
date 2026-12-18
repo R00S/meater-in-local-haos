@@ -6,6 +6,7 @@ name: Skirt Steak × Pan Fry
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, C, D]
 -->
 # Skirt Steak × Pan Fry — Recipe Temperature Research
 
@@ -169,3 +170,25 @@ technical instruction.
 
 Pan frying holds the cut's full four-group spread and its widest temperature range, 52–65 °C on the plate. Groups A, B, C
 and D are all present.
+
+
+## Method boundary
+
+Pan frying cooks the skirt through in a moderate oil film, on a flat comal or in a frying pan or wok. Dry or near-dry
+high-heat contact searing belongs in `skirt_steak-pan_sear.md`.
+
+## Collection status and search log
+
+- **Collection:** records 1–6 accepted as written and not re-fetched on 2026-12-18. Searched 2026-12-18 in Swedish (`mellangärde stekpanna recept`, `mellangärde recept`), Danish and Norwegian (`mellemgulv opskrift`, `mellomgulv oppskrift stekepanne`) and Finnish (`skirt steak resepti pannu`). No new record was added. The Norwegian Matprat.no skillet recipes (skirt steak and brie salad; skirt steak sandwich) have full quantities and steps, but they use oil and butter and are non-numeric, and this leaf already holds its Group D record. Rejected/not used: Svenskt Kött's fajitas page is already record 6; other Swedish, Danish and Finnish results were flank steak, general beef guides, or lacked quantities.
+- **Limits:** record 2 (Tropp) gives only an estimated pull temperature from colour and texture, not a probe reading; record 6 (Svenskt Kött) gives no core temperature and sets doneness by 7 minutes a side and a 10-minute rest; records 1–5 rest on book citations. The leaf has 6 records, 5 numeric, all four culinary groups.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `skirt_steak` |
+| Method slug | `pan_fry` |
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-18. Six full source records, five numeric, all four culinary groups, analysis sections complete.

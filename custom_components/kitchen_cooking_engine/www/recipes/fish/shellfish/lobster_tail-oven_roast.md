@@ -6,6 +6,7 @@ name: Lobster Tail × Oven Roast
 category: fish
 meat: shellfish
 cut_type: Shellfish
+culinary_groups: [A, B, D]
 -->
 # Lobster Tail × Oven Roast — Recipe Temperature Research
 
@@ -13,7 +14,7 @@ cut_type: Shellfish
 
 Oven roasting lobster tail uses indirect heat and is more gentle than grilling — no risk of grill-stick, better control, and easier for home cooks. The tail is butterflied (or cut in half lengthwise) and placed flesh-up in a roasting dish. Oven at 200–220 °C (400–425 °F); total cook time 12–15 min for a standard 170–200 g tail. Basting with butter, garlic, and herbs is essential — the flesh has no fat of its own and will dry out quickly without constant basting.
 
-MEATER probe inserted from the tail end horizontally into the thickest cross-section of flesh. Pull at 56–58 °C; carryover 2–3 °C in the oven roast environment (less aggressive carryover than grill). Above 63 °C: rubbery and dry.
+MEATER probe inserted from the tail end horizontally into the thickest cross-section of flesh. Pull at 55–58 °C; carryover 2–3 °C in the oven roast environment (less aggressive carryover than grill). Above 63 °C: rubbery and dry.
 
 ## Styckesprofil
 
@@ -23,6 +24,7 @@ Ugnsstekning av hummersvans använder indirekt värme och är varsam jämfört m
 
 ### 1. Oven-Roasted Lobster Tails with Beurre Monté (American haute cuisine) (inspired by Thomas Keller)
 **Inspired by**: Thomas Keller, *The French Laundry Cookbook* (Artisan, 1999) (the oven-roast variant of his butter-poached technique); thomaskeller.com  
+**Tradition**: American haute cuisine — **Culinary Group B** (American). Earlier record, accepted as written; book citation, fetch date not recorded.  
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 9 min · **Rest**: 2 min
 
 **Ingredients**
@@ -50,6 +52,7 @@ Ugnsstekning av hummersvans använder indirekt värme och är varsam jämfört m
 
 ### 2. Ugnsbakade Hummerstjärtar med Dillsmör (inspired by Tina Nordström)
 **Inspired by**: Tina Nordström, *Tina lagar svenskt* (Bonniers Förlag, 2009); köket.se — hummer chapter  
+**Tradition**: Swedish — **Culinary Group D** (Swedish). Earlier record, accepted as written; book citation, fetch date not recorded.  
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 9 min · **Rest**: 2 min
 
 **Ingredients**
@@ -77,6 +80,7 @@ Ugnsstekning av hummersvans använder indirekt värme och är varsam jämfört m
 
 ### 3. Oven-Roasted Lobster Tails with Garlic & Parsley (inspired by Rick Stein)
 **Inspired by**: Rick Stein, *Rick Stein's Seafood* (BBC Books, 2001); rickstein.com  
+**Tradition**: British — **Culinary Group B** (British). Earlier record, accepted as written; book citation, fetch date not recorded.  
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 9 min · **Rest**: 2 min
 
 **Ingredients**
@@ -103,6 +107,7 @@ Ugnsstekning av hummersvans använder indirekt värme och är varsam jämfört m
 
 ### 4. Roasted Lobster Tails with Vanilla Beurre Blanc (French haute cuisine) (inspired by Eric Ripert)
 **Inspired by**: Eric Ripert, *Avec Eric* (Wiley, 2010) (and recurring at Le Bernardin tasting menus); le-bernardin.com  
+**Tradition**: French haute cuisine — **Culinary Group B** (French). Earlier record, accepted as written; book citation, fetch date not recorded.  
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 9 min · **Rest**: 2 min
 
 **Ingredients**
@@ -124,6 +129,31 @@ Ugnsstekning av hummersvans använder indirekt värme och är varsam jämfört m
 
 ---
 
+### 5. 烤龍蝦尾 — Baked Lobster Tails with Garlic Butter (Lazy Cook's Recipes)
+**Inspired by**: Lazy Cook's Recipes (懶人廚房), https://www.lazycookrecipes.com/post/baked_lobster_tails (published 5 March 2021; fetched 2026-12-18).  
+**Tradition**: Hong Kong / Cantonese — **Culinary Group A** (Hong Kong).  
+**Serves**: 2 · **Prep**: 5 min · **Cook**: 15 min · **Rest**: not stated
+
+**Ingredients**
+- 2 lobster tails
+- 5 cloves garlic
+- 60 g unsalted butter
+- 1 tablespoon dried parsley
+- ¼ teaspoon salt
+- ¼ teaspoon black pepper
+
+**Method**
+1. Preheat the oven to 180 °C (360 °F).
+2. Cut down the centre of each lobster shell to the tail with scissors, separate the meat from both sides of the shell and lift the meat up.
+3. Mix the 60 g unsalted butter, minced garlic (5 cloves), ¼ teaspoon salt, ¼ teaspoon black pepper and 1 tablespoon dried parsley into a garlic butter.
+4. Spread the garlic butter over the lobster meat, place the tails on a baking tray and bake at 180 °C (360 °F) for 15 minutes.
+5. **Pull temperature: not stated by source.** The source's cue is a 15-minute bake at 180 °C; it states the meat is tender and juicy but gives no probe or colour cue.
+6. Serve immediately. Final serving temperature: **not stated by source**.
+
+**What the source adds**: it is the only Hong Kong record and the only Group A record, baking tails with a garlic-parsley butter at a lower oven setting for a longer time.
+
+---
+
 ## Temperature consensus
 
 | Record | Tradition | Doneness named | Pull | Served at |
@@ -132,10 +162,11 @@ Ugnsstekning av hummersvans använder indirekt värme och är varsam jämfört m
 | 2. Tina Nordström | Swedish | opaque, juicy | 55–58 °C | 57–60 °C |
 | 3. Rick Stein | British | opaque white, juicy | 55–58 °C | 57–60 °C |
 | 4. Eric Ripert | French haute cuisine | just set | 55–58 °C | 57–60 °C |
+| 5. Lazy Cook's Recipes | Hong Kong | tender and juicy (no probe cue) | not stated | not stated |
 
-All four records print the same pair — **55–58 °C pulled and 57–60 °C served** — which makes this the most settled leaf
-in the cut. The oven's carryover is smaller than a grill's (2–3 °C rather than 3–4 °C), which is why the oven figures sit
-about 3 °C below the grilled ones.
+All four earlier records print the same pair — **55–58 °C pulled and 57–60 °C served** — which makes this the most settled numeric pair
+in the cut. The fifth record, a Hong Kong garlic-butter bake, gives 180 °C for 15 minutes and no probe figure, so the numeric range stays
+55–58 °C pull and 57–60 °C serve on four records. The oven's carryover is smaller than a grill's (2–3 °C rather than 3–4 °C), which is why the oven figures sit about 3 °C below the grilled ones.
 
 ## What makes this method special
 
@@ -145,5 +176,27 @@ while the centre is still slightly translucent, because the shell keeps cooking 
 
 ## Summary
 
-Oven roasting is one pair of figures on four records, 55–58 °C at the pull and 57–60 °C on the plate. Groups B and D are
-present; A and C are missing.
+Oven roasting is one pair of figures on four records, 55–58 °C at the pull and 57–60 °C on the plate, plus one Hong Kong garlic-butter bake with no probe figure. Groups A, B and D are present; Group C is still missing.
+
+## Method boundary
+
+Roasting split or whole lobster tails on a tray in a dry oven belongs here. Direct grilling over a grate belongs in `lobster_tail-grill.md`; top-heat broiling belongs in an oven-broil leaf if one is added; searing in a skillet belongs in `lobster_tail-pan_sear.md`; cooking in a sealed bag in a water bath belongs in `lobster_tail-sous_vide.md`; steaming over boiling water belongs in `lobster_tail-steam.md`.
+
+## Collection status and search log
+
+- **Records:** 5 (four earlier records accepted as written, one fetched 2026-12-18); **numeric sources:** 4; **non-numeric comparators:** 1.
+- **Groups:** A (Hong Kong), B (American, British, French) and D (Swedish). Group C is open.
+- **Searched 2026-12-18** in Chinese (`烤龍蝦尾`, `蒜蓉牛油焗龍蝦尾`, `芝士焗龍蝦尾`), Japanese (`ロブスターテール オーブン焼き`, `オマール海老 オーブン焼き`), Turkish (`fırında ıstakoz kuyruğu`) and Swedish (`ugnsbakad hummersvans`). Accepted Lazy Cook's Recipes. Rejected or not used: hotlobster.jp oven-baked lobster (shop recipe with several unquantified ingredients); シェフごはん / 嶋倉秀一 oven lobster (named chef but no oven temperature or time); Cook1Cook baked lobster-tail recipes (user/brand submissions, e.g. Toshiba appliance page); Isti Dining Table cheese-baked lobster (whole lobster, not tail); Delish Kitchen lobster gratin (boiled lobster meat, not raw tail); Turkish Petite Gourmets oven lobster tails (machine-translated page with mixed English steps); Turkish yemek.com recipe (boil then oven or grill, mixed method); US baked lobster tail pages (Group B duplicates).
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Five records (one Group A, three Group B, one Group D), four numeric; Group C open.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `fish` |
+| Cut type folder | `shellfish/` |
+| Cut slug | `lobster_tail` |
+| Method slug | `oven_roast` |
+| File | `lobster_tail-oven_roast.md` |
+| Full path | `www/recipes/fish/shellfish/lobster_tail-oven_roast.md` |

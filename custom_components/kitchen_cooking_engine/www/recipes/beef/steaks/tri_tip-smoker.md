@@ -6,6 +6,7 @@ name: Tri-Tip × Smoker
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, D]
 -->
 # Tri Tip × Smoker — Recipe Temperature Research
 
@@ -105,3 +106,67 @@ Långsam rökning vid 107–120 °C passar tri-tip utmärkt: det magra köttet t
 
 **Note for MEATER use**: Insert probe before placing in smoker. Set bath probe alert at **54 °C** for medium-rare. The MEATER ambient temperature sensor will monitor the smoker chamber temperature (target: 107–120 °C / 225–250 °F). If smoker temperature deviates, the ambient reading will alert you.
 *Final internal temperature: 57–63 °C (135–145 °F) for medium.*
+
+---
+
+### 4. Tri-Tip Brisket Style (BBQLovers)
+**Source**: Björn Mineur, "Tri-Tip Brisket Style", BBQLovers, https://bbqlovers.se/tri-tip-brisket-style (published 15 September 2020; updated 12 September 2026; fetched 2026-12-18)
+**Serves**: not stated · **Prep**: about 1 h rub rest · **Cook**: about 5 h · **Rest**: at least 1 h
+
+**Ingredients**
+- 1 tri-tip (weight not stated)
+- Flaky or coarse salt (rub mixed roughly 50/50 with pepper; exact weights not given)
+- Black pepper
+- Paprika powder ("a little", for colour)
+- Garlic powder ("a little")
+- Oak smoking wood (or favourite wood)
+
+**Method**
+1. Set up the grill or smoker for indirect cooking at about **100–125 °C (210–255 °F)**.
+2. Trim the tri-tip if the fat cap is very thick, but leave a good layer; remove any hard fat.
+3. Mix roughly 50% coarsely ground salt and 50% black pepper; add a little paprika (for colour) and a little garlic powder.
+4. Rub the tri-tip well with the mix about 1 hour before it goes on the grill.
+5. Add a few wood chunks to the coals and place the meat on the grill.
+6. Cook at low temperature until the internal temperature is about **93 °C**.
+7. When it reaches about **70 °C** and the bark looks good, wrap it in butcher paper and let it continue on the grill for extra juiciness.
+8. When the meat reaches 93 °C (after about 5 hours), rest at least **1 hour** before serving.
+9. Slice the meat from the tip towards the point where it meets the thicker part; where the fibres change direction, slice the other way.
+10. Serve.
+
+**Pull / target**: **about 93 °C (199 °F) core**; the source wraps at about 70 °C (158 °F) and rests at least 1 hour. Final serving temperature: **not stated separately**.
+
+**What the source adds**: the first Swedish Group D smoker recipe and a brisket-style cook — oak smoke at 100–125 °C, butcher-paper wrap at about 70 °C, pull at 93 °C and a one-hour rest; it gives no spice weights and no meat weight.
+
+---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull/target | Final/served |
+|---|---|---|---|---|
+| 1. Immaculate Bites | American | medium (chart rare to well done) | 57 °C medium (chart 52–54 °C medium-rare) | 60–63 °C |
+| 2. Madens Verden (oven analogue) | Danish | medium-rare | 56 °C | 58–60 °C |
+| 3. BBC Good Food (reference page) | British | medium-rare to medium | 54–57 °C / 57–63 °C (reference) | 57–63 °C (reference) |
+| 4. BBQLovers | Swedish | brisket-style tender (none named) | 93 °C | not stated separately |
+
+The classic smoke-to-medium records pull at **56–57 °C** and serve at **58–63 °C** where stated; the reference page gives 54–57 °C for medium-rare and 57–63 °C for medium. The Swedish brisket-style record is a different texture goal: it smokes to **93 °C** for a tender, sliceable-to-shreddable result after wrapping at about 70 °C and resting at least an hour. The two goals are kept separate and not averaged.
+
+## What makes this method special
+
+Smoking surrounds the lean roast with low, steady wood smoke so the surface dries into a bark while the inside heats gently and evenly. The classic route takes the tri-tip to medium-rare like a roast; the brisket-style route pushes through the stall, wraps in butcher paper and carries the meat to 93 °C so the fibres break down into a pot-roast texture. Wood smoke and a long rest are the defining features, and the probe in the thickest part decides when to pull.
+
+## Summary
+
+Smoking gives the tri-tip a smoky crust and a gentle, even cook: pulled near 56–57 °C it slices pink like roast beef, and cooked brisket-style to 93 °C it becomes soft and shreddable. Four records cover three numeric sources and one reference page; Groups B and D are present, and Groups A and C remain open.
+
+## Method boundary
+
+This leaf covers cooking in a smoker chamber with wood smoke (pellet, charcoal or electric). Record 2 is an oven analogue kept as written, not a smoker recipe; a direct or two-zone grill cook belongs in `tri_tip-grill.md` or `tri_tip-charcoal_grill.md`. The brisket-style smoked record is kept here as a smoker variant.
+
+## Collection status and search log
+
+- **Records:** 4 (records 1–3 accepted as written; record 4 BBQLovers fetched 2026-12-18). **Numeric sources:** 3; **non-numeric comparators:** 1 (the BBC reference page, which has no ingredients or numbered method).
+- **Groups:** B (Immaculate Bites, BBC Good Food), D (Madens Verden, BBQLovers).
+- **Searched 2026-12-18** in Swedish (`tri-tip rökning recept`), Danish (`tri-tip smoker opskrift`), German (`Tri-Tip geräuchert Rezept`) and English for smoker tri-tip recipes. Accepted BBQLovers (Swedish Group D). Rejected/not used: Bradley Smoker Europe Danish page (brand blog with no named author and a duplicate Danish Group D; seen in results, not fetched), German Typhur page (retailer blog), German BBQ Pit pastrami (cured dish, not plain smoked tri-tip), and US smoker pages (Group B duplicates); no qualifying Group A or C smoker recipe was found.
+- **Limits:** Groups A and C remain open; record 2 is an oven analogue; record 3 is a reference page without ingredients or a numbered method; record 4 gives no spice weights, no meat weight and no final serving temperature; earlier records are accepted as written.
+
+> ⚠️ **PARTIAL RESEARCH — Groups A and C are open; counts are recorded in the cut file.**

@@ -6,20 +6,19 @@ name: Tomahawk Steak × Charcoal Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, D]
 -->
 # Tomahawk × Charcoal Grill — Recipe Temperature Research
 
 ## Cut profile
 
-The tomahawk over charcoal is the premier outdoor cooking experience — the enormous bone handle allows it to stand upright beside the coals for resting. Charcoal-grilled tomahawk requires the same reverse-sear principle as gas grill: indirect heat to bring the core up safely, then direct high heat for the crust. The Maillard reaction on the fat-cap over charcoal produces flavour compounds unavailable from gas. Use hardwood charcoal (oak, holm oak, beech) for best flavour.
+Charcoal grilling cooks a tomahawk over a two-zone fire: the glowing embers give high direct heat for a dark crust while the cooler side lets the thick 5–8 cm steak warm slowly without a wide grey band. The long rib bone works as a handle to move and turn the steak, and the fat cap renders over the coals and feeds the crust. For a steak this thick the practical method is reverse sear — indirect heat first, then a short hard sear — or a short sear followed by an indirect finish. Hardwood charcoal, lump or briquettes, gives the embers that drive the crust; the probe goes into the thickest lean part, away from the bone, and the carryover is about 5 °C.
 
-Target internal temperatures (charcoal grill):
-- Medium-rare: **core 55–57 °C (131–135 °F)** · pull at **52–54 °C (126–129 °F)**
-- Medium: **core 60–63 °C (140–145 °F)**
+Numeric records on this leaf pull at 52–55 °C and serve at 54–60 °C where stated, with one Swedish kettle record pulling at a 55 °C core and giving no separate serving figure.
 
 ## Styckesprofil
 
-Över träkol blir tomahawken en av de starkaste utomhusupplevelserna: det långa benet gör att steken kan ställas upprätt mot glöden när den vilar. Metoden är densamma som på gasol — indirekt värme för att föra kärnan upp säkert, sedan direkt hög värme för skorpan — men kolelden ger en bryning på fettkappan som gasol inte kan matcha. Använd hård vedkol av ek, stenek eller bok för bästa smak. Kärnan ska nå 55–57 °C och dragtemperaturen ligga på 52–54 °C för medium-rare, med märkbar eftervärmning för ett exemplar på 1,5–2 kg.
+Över träkol blir tomahawken en av de starkaste utomhusupplevelserna: det långa benet gör att steken kan ställas upprätt mot glöden när den vilar. Metoden är densamma som på gasol — indirekt värme för att föra kärnan upp säkert, sedan direkt hög värme för skorpan — men kolelden ger en bryning på fettkappan som gasol inte kan matcha. Använd hård vedkol av ek, stenek eller bok för bästa smak. Dra steken vid 52–55 °C i kärnan och sikta på 54–60 °C efter vila där det anges för medium-rare, med märkbar eftervärmning för ett exemplar på 1,2–1,5 kg.
 
 ## Source recipes
 
@@ -93,3 +92,56 @@ Target internal temperatures (charcoal grill):
 6. Add freshly ground pepper after pulling (pepper burns on charcoal).
 7. Rest 5 minutes with a large knob of butter melting on top. Serve carved at the table.
 *Final resting temperature: 55–57 °C (131–135 °F).*
+
+---
+
+### 4. Tomahawk Steak (Hank's True BBQ, Sweden)
+**Source**: Henrik Oscarsson, Hank's True BBQ, *Tomahawk Steak*, https://hankstruebbq.com/se/tomahawk-steak (published 2017-07-14, fetched 2026-12-18)
+**Serves**: 2 · **Prep**: dry brine a few hours to overnight · **Cook**: about 1 h 30 min · **Rest**: 5 min
+
+**Ingredients**
+- 1.5 kg tomahawk steak (*tomahawk-stek*)
+- 1 tsp salt
+
+**Method**
+1. Apply a dry salt brine a few hours before cooking, or the night before.
+2. Light the grill for indirect heat and hold it at about 110–130 °C; on a kettle grill use the snake method or bank the coals to one side.
+3. Put the steak on the grate over the cool side, close the lid, and add a few wood chunks for smoke if you wish.
+4. Cook until the centre reaches 55 °C; the source says a steak this size takes about 1.5 hours.
+5. Take the steak off, stoke the coals to full heat, then put the steak back and sear it 30 seconds per side, turning a couple of times, until the surface is crusted.
+6. Rest 5 minutes on a plate before carving.
+
+**Pull / target**: **55 °C (131 °F) core** before the final sear; rest 5 minutes. Final serving temperature: **not stated separately**. The source gives only salt as seasoning and no oil, pepper or butter.
+
+**What the source adds**: the first Swedish Group D charcoal-kettle record; it combines a dry salt brine, a 110–130 °C indirect stage to a 55 °C core, a 30-second-per-side ember sear and a 5-minute rest.
+
+---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull / core | Served at |
+|---|---|---|---|---|
+| 1. GialloZafferano | Italian | medium-rare to medium | 53–55 °C | 55–60 °C |
+| 2. Chefkoch.de | German | medium-rare (52–55 °C core) | 52 °C | 54–57 °C |
+| 3. Madens Verden (adapted) | Danish | medium-rare | 52–54 °C | 55–57 °C |
+| 4. Hank's True BBQ | Swedish | medium-rare (55 °C core) | 55 °C core | not stated separately |
+
+Four numeric records pull or reach core between **52 and 55 °C** and serve at 54–60 °C where stated. The Swedish kettle record sits at the top of the pull range at 55 °C and prints no separate serving figure; the others rest 5–10 minutes and gain 2–3 °C. The sources disagree on sear order — records 1–2 sear first then move to indirect heat, while record 4 cooks indirect first and sears at the end — and both orders are kept as written.
+
+## What makes this method special
+
+Charcoal gives a tomahawk two things a gas grill cannot: embers hot enough to crust the fat cap in seconds and a smoky aroma that reaches the meat during the covered indirect stage. The dry-brined Swedish kettle method puts the whole cook on one grill — indirect at 110–130 °C to a 55 °C core, then embers at full heat for 30 seconds per side.
+
+## Summary
+
+Charcoal grilling is recorded in four numeric records across Groups B and D, with a pull or core of 52–55 °C and a served range of 54–60 °C where stated. The leaf covers charcoal and wood-ember cooking on a kettle, kamado or two-zone grill; gas and general grill recipes belong in `tomahawk-grill.md`. Groups A and C are open.
+
+## Collection status and search log
+
+- **Records:** 4 (records 1–3 accepted as written; record 4 Hank's True BBQ fetched 2026-12-18). **Numeric sources:** 4; **non-numeric comparators:** 0.
+- **Groups:** B (GialloZafferano, Chefkoch.de, Madens Verden), D (Hank's True BBQ); Groups A and C open.
+- **Searched 2026-12-18** in Swedish, Japanese, Turkish and English for charcoal, kamado and kettle tomahawk recipes, terms `tomahawk kolgrill`, `tomahawk 炭火`, `tomahawk mangal` and `tomahawk charcoal grill`. Accepted Hank's True BBQ (Swedish Group D). Rejected/not used: Drizzle Me Skinny Weber kettle (American Group B duplicate), Over The Fire Cooking and The Mountain Kitchen (American Group B duplicates), and no qualifying Group A or C charcoal record found.
+- **Method boundary:** this leaf covers charcoal and wood-ember cooking (kettle, kamado, direct-on-coals and two-zone charcoal); gas and general grill recipes belong in `tomahawk-grill.md`.
+- **Limits:** Groups A and C open; record 4 gives only salt as seasoning, writes its steps as a bullet list and does not time the sear or state a serving temperature; earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — Groups A and C are open; numeric counts are recorded in the cut file.**

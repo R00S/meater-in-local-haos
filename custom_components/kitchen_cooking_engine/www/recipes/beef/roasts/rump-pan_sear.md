@@ -6,6 +6,7 @@ name: Rump × Pan Sear
 category: beef
 meat: cow
 cut_type: Roasts
+culinary_groups: [A, B, D]
 -->
 # Rump (Beef) × Pan Sear — Recipe Temperature Research
 
@@ -28,13 +29,13 @@ basting. Rump releases significant fat during cooking which helps baste the exte
 geometric centre, avoiding the fat seam where present. Because rump is a composite of 2–3
 muscles, insert the probe so it reads the interior of the thickest muscle mass.
 
-**Culinary Group A gap**: Pan-searing a thick whole rump steak (Western style) is not a
-documented primary tradition in confirmed-reachable South Asian, East Asian, or SE Asian
-recipe sources. Filipino bistek tagalog uses thin-sliced round cuts, not thick rump steaks —
-it would belong to a separate "braise" or "stir_fry" method leaf.
+**Culinary Group A record**: the 2026-12-17 pass added a Japanese pan-sear recipe (dancyu,
+Akiko Sakata) using 牛ランプ肉, so Group A is no longer absent.
 
-**Culinary Group C gap**: No confirmed rump steak pan-sear recipe was found on cheftariq.com,
-marocmama.com, or africanbites.com after URL probing.
+**Culinary Group C gap**: no qualifying rump steak pan-sear recipe with numbered steps was
+found in the 2026-12-17 Persian and Turkish searches; a Persian veal rump page (Beytoote)
+was found but its instructions are prose paragraphs without numbered steps, so it is left as
+a lead rather than a full record.
 
 ## Styckesprofil
 
@@ -44,6 +45,7 @@ Pannstekning passar rumpsteken bäst: den är mör nog att klara hög direkt vä
 
 ### 1. Rump Steak (inspired by Good Food)
 **Inspired by**: Good Food magazine; bbcgoodfood.com/recipes/rump-steak  
+**Tradition**: British — **Culinary Group B**. **Basis**: earlier record; not re-fetched in this pass.
 **Serves**: 2 · **Prep**: 5 min · **Cook**: 3–8 min
 
 **Ingredients**
@@ -66,6 +68,7 @@ Pannstekning passar rumpsteken bäst: den är mör nog att klara hög direkt vä
 
 ### 2. Rumpstek à la Bercy (inspired by Köket.se)
 **Inspired by**: Köket.se, koket.se/rumpstek-a-la-bercy  
+**Tradition**: Swedish — **Culinary Group D**. **Basis**: earlier record; not re-fetched in this pass.
 **Serves**: 4 · **Cut used**: 4 rumpstekar (200 g each)
 
 **Ingredients**
@@ -97,6 +100,7 @@ Pannstekning passar rumpsteken bäst: den är mör nog att klara hög direkt vä
 
 ### 3. Thai Beef with Coconut Dressing (Thai-inspired, Group B source) (inspired by Good Food)
 **Inspired by**: Good Food magazine, September 2013; bbcgoodfood.com/recipes/thai-beef-coconut-dressing  
+**Tradition**: British (Thai-inspired) — **Culinary Group B**. **Basis**: earlier record; not re-fetched in this pass.
 **Serves**: 2 · **Cut used**: 250 g **beef steak (we used rump)**
 
 **Ingredients**
@@ -121,6 +125,7 @@ Pannstekning passar rumpsteken bäst: den är mör nog att klara hög direkt vä
 
 ### 4. Mexican Steak with Beans (Mexican-inspired, Group B source) (inspired by Good Food)
 **Inspired by**: Good Food magazine, July 2012; bbcgoodfood.com/recipes/mexican-steak-homemade-refried-beans  
+**Tradition**: British (Mexican-inspired) — **Culinary Group B**. **Basis**: earlier record; not re-fetched in this pass.
 **Serves**: 2 · **Cut used**: 2 small **sirloin or rump steaks**, or 1 large
 
 **Ingredients**
@@ -142,6 +147,31 @@ Pannstekning passar rumpsteken bäst: den är mör nog att klara hög direkt vä
 
 ---
 
+### 5. ランプ肉のステーキをジューシーに焼くには？ (Dancyu, Akiko Sakata)
+**Source**: 坂田阿希子 (Akiko Sakata), "ランプ肉のステーキをジューシーに焼くには？", https://dancyu.jp/recipe/2020_00003501.html (published 2020-07-15; text by 吉田彩乃) (fetched 2026-12-17). *Japanese home recipe; rump steak (牛ランプ肉, 2.5 cm thick) seared hard in a frying pan and basted with the pan oil.*
+**Tradition**: Japanese — **Culinary Group A**.
+**Serves: 3–4 · Prep: 2–3 h tempering · Cook: not stated · Rest: 5 min**
+
+**Temperature guidance (from recipe)**: No internal temperature is stated. The source uses visual and touch cues: brown both faces "かっちりと" (firmly) over high heat, baste with the oil in the tilted pan, and press the meat lightly with a finger — "ややしっかりとした弾力が出ればOK" (a slightly firm springiness means it is done); adjust for the meat's thickness.
+
+**Ingredients**
+- 牛ランプ肉 2枚（200g×2）ステーキ用, about 2.5 cm thick
+- オリーブオイル 大さじ2
+- 塩 適量
+- 黒胡椒 適量
+- マスタード 適量
+
+**Method**
+1. Bring the beef out of the fridge 2–3 hours before cooking to come fully to room temperature; do not salt until just before cooking.
+2. Season both sides with salt and black pepper. Heat a frying pan well, add the olive oil and put in the meat.
+3. Over high heat, sear both faces firmly; then use tongs to stand the meat up and brown the sides.
+4. Tilt the pan and baste the meat with the oil while it cooks, so the heat reaches the centre; press lightly with a finger — slightly firm springiness means done. Adjust for thickness.
+5. Do not slice immediately; rest 5 minutes, then slice and serve with mustard. The plate can be warmed in the oven.
+
+**What the source adds**: the first Group A pan-sear record in the leaf, and a cooking cue by finger springiness rather than a probe figure; it also uses only oil, salt, pepper and mustard.
+
+---
+
 ## Temperature consensus
 
 | Source | Tradition | Group | Pan temp / timing | Target temp |
@@ -150,14 +180,13 @@ Pannstekning passar rumpsteken bäst: den är mör nog att klara hög direkt vä
 | Köket.se (Rumpstek à la Bercy) | Swedish | D | Hot frying pan, ~2 min/side | "Rosa"/pink = medium-rare (no probe) |
 | BBC Good Food (Thai Beef) | British (Thai-inspired) | B | Medium-high, 2 min/side | Medium-rare (no probe temp given) |
 | BBC Good Food (Mexican Steak) | British (Mexican-inspired) | B | Griddle/frying pan, 2 min/side | "To your liking" (no probe temp) |
+| Dancyu (Akiko Sakata) | Japanese | A | High heat, oil-basted; 2.5 cm steak | No probe; finger-springiness cue |
 
-**Key finding**: The one recipe that gives explicit probe temperatures (BBC Good Food, "Rump Steak") confirms **50°C for rare, 60°C for medium, 70°C for well done**. The other three sources align with the 2 min/side timing for medium-rare, which for a 2–3 cm rump steak corresponds to approximately 50–55 °C final (before resting). The system target of **54 °C for medium-rare** is at the centre of this range and is appropriate for pan_sear of rump steak.
+**Key finding**: The one recipe that gives explicit probe temperatures (BBC Good Food, "Rump Steak") confirms **50°C for rare, 60°C for medium, 70°C for well done**. The other four sources — Swedish, British (Thai-inspired and Mexican-inspired) and Japanese — give time or sensory cues only; the Japanese record uses finger springiness and does not publish a probe figure. The system target of **54 °C for medium-rare** sits inside the range of the one numerical source and is appropriate for pan_sear of rump steak.
 
 **Carryover**: For a thin steak (2–3 cm) in a very hot pan, carryover is 2–4 °C. The BBC probe target of 50°C for rare assumes a rest of 5 min, after which it reaches ~54–55 °C — consistent with the `medium_rare: 54°C` target.
 
-**Group A gap**: Thick-cut rump steak pan-sear is not a documented primary tradition in confirmed-reachable South/East/SE Asian sources.
-
-**Group C gap**: No rump steak pan-sear recipe found on confirmed-reachable Middle Eastern, African, or Caribbean sites after URL probing.
+**Group C gap**: No qualifying rump steak pan-sear recipe with numbered steps was found in the 2026-12-17 Persian and Turkish searches; the Persian Beytoote veal rump page uses prose instructions and remains a lead.
 
 ## What makes this method special
 
@@ -173,9 +202,16 @@ is continuously spooned over the steak during the final minutes.
 
 ## Summary
 
-Four verified pan_sear sources for rump steak: three from British culinary tradition (Group B,
-BBC Good Food) covering classic British, Thai-inspired, and Mexican-inspired preparations; one
-from Swedish tradition (Group D, Köket.se). Groups A and C gap is honest — thick-cut rump
-steak pan-sear is a primarily Western/Scandinavian method. System targets confirmed.
+Five pan_sear records for rump steak: three from British tradition (Group B, BBC Good Food)
+covering classic British, Thai-inspired, and Mexican-inspired preparations; one from Swedish
+tradition (Group D, Köket.se); and one from Japanese tradition (Group A, dancyu / Akiko Sakata).
+Only the BBC Good Food record states probe temperatures (50/60/70 °C); the Japanese record uses
+a finger-springiness cue. Group C remains open after a negative Persian/Turkish search.
 
-> ✅ CONFORMS TO TOR
+## Search log and limits
+
+- **Searched 2026-12-17** in Japanese (`ランプステーキ レシピ 焼き方 温度`, `牛ランプ ロースト レシピ`), Turkish (`dana kalça biftek tavada tarifi`, `dana but biftek tarifi`) and Persian (`راسته گوساله سرخ کردن دستور پخت`). Accepted the Japanese dancyu recipe (Group A). Rejected/not used: other Japanese rump-steak pages that gave no probe or repeated the same pan-sear method, and the Persian Beytoote veal rump page because its instructions are prose paragraphs without numbered steps.
+- **Limits:** earlier records 1–4 were not re-fetched in this pass; Group C remains open; the leaf has one source-stated numeric figure (BBC Good Food), below the three-source consensus gate, and the Japanese and Swedish records give no probe figure.
+- **Method boundary:** all five records are pan-seared or fried steak recipes; the Köket.se Bercy sauce is a pan sauce and does not change the method.
+
+> ⚠️ **PARTIAL RESEARCH — 5 source records; Groups A, B and D; Group C open; one source-stated numeric figure (below the three-source gate).** Earlier records 1–4 not re-fetched; record 5 fetched 2026-12-17.

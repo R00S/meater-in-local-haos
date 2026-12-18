@@ -6,6 +6,7 @@ name: Skirt Steak × Charcoal Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B]
 -->
 # Skirt Steak × Charcoal Grill — Recipe Temperature Research
 
@@ -125,6 +126,28 @@ Skirt steak over live charcoal is arguably its highest form — in taquero tradi
 6. **Pull at 49–51 °C (120–124 °F).** Hastie's live-fire target for thin cuts: medium-rare with very high carryover allowance.
 7. Rest 3 minutes. Slice thin. Final serving temperature: **54–56 °C / 130–133 °F** (medium-rare, Australian live-fire tradition).
 
+### 6. 牛ハラミ一本漬け焼き (BBQ HACK, Japan)
+**Source**: BBQ HACK編集部, *牛ハラミ一本漬け焼き（初級バーベキューレシピ）*, https://bbqhack.net/column/35 (published 2022-07-08; updated 2022-09-29)
+**Serves**: 5 · **Prep**: 10 min (+30 min marinade) · **Cook**: not timed (until cooked through over two-zone charcoal) · **Rest**: not stated
+
+**Ingredients**
+- 500 g 牛ハラミブロック (beef harami block, skin removed)
+- 30 ml (大さじ2) 焼肉のたれ (yakiniku sauce)
+- 15 ml (大さじ1) ごま油 (sesame oil)
+- 15 ml (大さじ1) 牛肉だし粉末調味料 (powdered beef stock seasoning)
+- Charcoal, a grill grate and a heatproof BBQ cover or lid
+
+**Method**
+1. Pat the harami block dry with kitchen paper, score a crosshatch on both sides, and trim any skin, sinew or excess fat.
+2. Put the beef, yakiniku sauce, sesame oil and beef stock powder in a zip bag, massage to coat, and leave in a cool place for about 30 minutes.
+3. Arrange the charcoal in two side walls with no coal in the centre. Put the block over the strong-heat side and sear the surface lightly, turning to stop it burning.
+4. Move the block to the low-heat side, put on the BBQ cover, and cook slowly away from the coals.
+5. When the meat is cooked through, cut it with kitchen scissors on the grate and serve.
+
+**Pull / target**: **not stated by source** — the source gives no probe step or internal temperature and judges by the surface colour and "中まで火が通ったら" (when cooked through). Final serving temperature: **not stated**.
+
+**Why it belongs here**: the first Group A record in this leaf and the only non-numeric one; a Japanese charcoal two-zone recipe with full quantities and numbered steps but no probe figure. It names the cut 牛ハラミ (harami); the cutting lines are not stated, so it is treated as a skirt/harami comparator.
+
 ---
 
 ## Temperature consensus
@@ -136,10 +159,12 @@ Skirt steak over live charcoal is arguably its highest form — in taquero tradi
 | 3. Steven Raichlen | American barbecue | medium-rare | 50–52 °C | 54–56 °C |
 | 4. Bobby Flay | American Southwest | medium-rare | 50–52 °C | 54–56 °C |
 | 5. Lennox Hastie | Australian live fire | medium-rare | 49–51 °C | 54–56 °C |
+| 6. BBQ HACK編集部 | Japanese charcoal (*牛ハラミ*) | not stated (cooked through) | not stated | not stated |
 
-This is the tightest leaf in the cut on the plate: all five records serve at **54–56 °C**. The pulls run 48–52 °C because
+The five numeric records keep the tightest plate range in the cut: all serve at **54–56 °C**. The pulls run 48–52 °C because
 the carryover over live coals is the largest of any method here — 5–7 °C, and Mallmann's quebracho fire the hottest — so the
-earlier pull is an allowance, not a different doneness.
+earlier pull is an allowance, not a different doneness. The Japanese record is non-numeric: it gives a two-zone charcoal
+method and a cooked-through cue but no probe figure. No page names medium or well done.
 
 ## What makes this method special
 
@@ -149,5 +174,28 @@ mesquite record is the only one that names its wood.
 
 ## Summary
 
-Charcoal grilling gives the skirt its widest carryover allowance and its narrowest serve, 54–56 °C on all five records.
-Group B only is present on the plate; A, C and D are missing.
+Charcoal grilling gives the skirt its widest carryover allowance and its narrowest serve, 54–56 °C on the five numeric
+records, with the Japanese charcoal record adding a time-and-colour method from Group A. Groups A and B are present; C and D
+are missing.
+
+
+## Method boundary
+
+This leaf covers skirt steak cooked over charcoal or wood coals, including direct-on-coals and two-zone setups. Recipes
+using a gas grill, or a grill whose fuel is not stated, belong in `skirt_steak-grill.md`.
+
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-18. Searched 2026-12-18 in Japanese (`牛ハラミ 炭火焼き レシピ`, `牛ハラミ グリル レシピ`), Swedish (`mellangärde kolgrill recept`, `mellangärde grillat recept`) and Turkish (`antrikot ızgara tarifi`, `diyafram eti tarifi`). Accepted BBQ HACK (Japanese Group A). Rejected/not used: Turkish antrikot pages are ribeye, not skirt; Turkish diyafram results were butcher product pages with no recipe; Swedish charcoal results were beef guides or other cuts without full quantities and numbered steps. No qualifying Group C or D charcoal recipe was found.
+- **Limits:** record 6 is non-numeric (no probe step or internal temperature) and uses charcoal only; records 1–5 are book citations. The leaf has 6 records, 5 numeric and one non-numeric; Groups C and D remain open.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `skirt_steak` |
+| Method slug | `charcoal_grill` |
+
+> ⚠️ **PARTIAL RESEARCH — Groups C and D are open; counts are recorded in the cut file.**

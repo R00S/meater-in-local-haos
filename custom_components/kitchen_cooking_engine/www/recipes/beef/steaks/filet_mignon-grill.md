@@ -6,6 +6,7 @@ name: Filet Mignon / Tenderloin Steak × Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [A, B, D]
 -->
 # Filet Mignon × Grill — Recipe Temperature Research
 
@@ -139,6 +140,29 @@ Eftersom filén saknar marmorering som skyddar mot värme torkar den ut snabbt �
 
 ---
 
+---
+
+### 6. Grillad oxfilé (ICA, Sweden)
+**Source**: ICA / tidningen Buffé, *Grillad oxfilé*, https://www.ica.se/recept/grillad-oxfile-728919 (published 2022-01-25)
+**Serves**: 4 · **Prep**: a few minutes tempering · **Cook**: about 5 min indirect after searing · **Rest**: not stated
+
+**Ingredients**
+- 600 g oxfilé, preferably Swedish
+- ½ tbsp oil
+- salt
+- pepper
+
+**Method**
+1. Let the meat stand at room temperature a little while before grilling.
+2. Cut the meat into 3 cm thick slices.
+3. Rub the oil into the meat and grill first over direct heat until the slices take on good colour.
+4. Move the slices to indirect heat and grill about 5 minutes, or until the internal temperature is 58 °C for medium.
+5. Season with salt and pepper and serve.
+
+**Pull / target**: **58 °C (136 °F)** for medium. Final serving temperature: **not stated separately**.
+
+**Why it belongs here**: the first Group D record in this leaf; a Swedish supermarket recipe that gives a single probe figure (58 °C for medium) and an explicit two-zone grill method.
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -148,13 +172,28 @@ Eftersom filén saknar marmorering som skyddar mot värme torkar den ut snabbt �
 | British (Nigel Slater) | Medium-rare | 55–57 °C (131–135 °F) |
 | Catalan (Ferran Adrià) | Medium-rare | 54–57 °C (129–135 °F) |
 | Korean (Maangchi) | Medium | 57–60 °C (135–140 °F) |
+| Sweden (ICA / Buffé) | Medium | 58 °C (136 °F) internal pull; final not stated separately |
 
-The observed range is **54–60 °C (129–140 °F)**, with four of five traditions clustering tightly at 54–57 °C (medium-rare). The Korean outlier at 57–60 °C reflects a deliberate preference for medium in a marinated context, not a quality difference. `recommended_doneness` is `medium_rare`.
+The observed range is **54–60 °C (129–140 °F)**, with four of six traditions clustering at 54–57 °C (medium-rare) and two medium records at 58–60 °C. The Korean record (57–60 °C) and the Swedish ICA record (58 °C) reflect a deliberate choice of medium, not a quality difference. `recommended_doneness` is `medium_rare`.
 
 ## What makes this method special
 A gas grill provides consistent, adjustable heat across a wide cooking zone, enabling both the direct-heat sear and indirect-heat finishing in a single cook session with minimal intervention. For filet mignon, the two-zone setup is particularly valuable: the direct zone creates the necessary Maillard crust on a lean cut that has no fat to self-baste, while the indirect zone allows the interior temperature to rise gently to the target without surface carbonisation. Gas grill flavour is cleaner and more neutral than charcoal — the steak's flavour is not supplemented by smoke aromatics, making seasoning and any finishing butter or sauce the primary flavour contributors.
 
 ## Summary
-Gas-grilled filet mignon is the most controllable high-heat outdoor method for this delicate cut — the adjustable, clean heat of a gas grill allows precise two-zone management without the charcoal smoke variable. Four of five traditions across America, Britain, and Catalonia target medium-rare at 54–57 °C, with the Korean tradition slightly higher at 57–60 °C. The absence of fat or connective tissue in filet mignon makes temperature accuracy more important than for any other beef cut.
+Gas-grilled filet mignon is the most controllable high-heat outdoor method for this delicate cut — the adjustable, clean heat of a gas grill allows precise two-zone management without the charcoal smoke variable. Four of six traditions across America, Britain, Catalonia and Australia target medium-rare at 54–57 °C, while the Korean and Swedish records choose medium at 58–60 °C. Group D is added by the ICA record. The absence of fat or connective tissue in filet mignon makes temperature accuracy more important than for any other beef cut.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-03-04T21:06:31Z. All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (USA/ATK, USA/Garten, British, Catalan, Korean). Each recipe has full ingredients with quantities, numbered method steps, explicit probe insert instruction, bolded pull temperature in °C, and bolded final serving temperature. Cut profile contains no temperatures. Temperature consensus table covers all sources. What makes this method special addresses physics and flavour chemistry. Data applied bullet list is actionable. Summary ≤4 sentences.
+## Collection status and search log
+
+- **Collection:** records 1–5 accepted as written and not re-fetched on 2026-12-17. Searched 2026-12-17 in Swedish (`oxfilé grill recept`) and Turkish (`bonfile ızgara tarifi`, `izgara bonfile nasıl yapılır`). Accepted the Swedish ICA grilled oxfilé record (Group D). Rejected/not used: Turkish grilled bonfile recipes that use a pan or finish in the oven, and pages without quantities or numbered steps.
+- **Limits:** Group C remains open; record 6 uses a grill without naming gas or charcoal and is placed here as a general grill record; the earlier records rest on book citations.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `beef` |
+| Cut type folder | `steaks/` |
+| Cut slug | `filet_mignon` |
+| Method slug | `grill` |
+
+> ⚠️ **PARTIAL RESEARCH — Groups and numeric counts are recorded in the cut file.**

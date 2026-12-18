@@ -6,12 +6,13 @@ name: Baltic Herring × Smoker
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [D]
 -->
 # Baltic Herring × Smoker — Recipe Temperature Research
 
 ## Cut profile
 
-Smoking Baltic herring (strömming) has its own Swedish name: the product is *böckling* (hot-smoked strömming or herring; the word is borrowed from Dutch, "little buck"). Larger strömming are the traditional choice for smoking — small summer fish are fried instead. Smoking here is primarily a flavour and preservation method: Swedish food-culture documentation records cold smoking at about 20 °C for 8–10 days (the oldest method) and hot smoking at 75–85 °C for a few hours, in both cases combined with salting or drying; the Estonian archive gives 70–80 °C for a few hours after a 10% brine and drying, and the Russian recipe distinguishes cold smoking (35–45 °C, 2 h) from hot smoking (90–110 °C, 30 min). Hot smoking coagulates the protein and gives the fish a cooked character. No fetched source states an internal pull temperature for the fish, and none is inferred here; the smoking-chamber figures are the sources' own stated process temperatures.
+Smoking Baltic herring (strömming) has its own Swedish name: the product is *böckling* (hot-smoked strömming or herring; the word is borrowed from Dutch, "little buck"). Larger strömming are the traditional choice for smoking — small summer fish are fried instead. Smoking here is primarily a flavour and preservation method: Swedish food-culture documentation records cold smoking at about 20 °C for 8–10 days (the oldest method) and hot smoking at 75–85 °C for a few hours, in both cases combined with salting or drying; the Estonian archive gives 70–80 °C for a few hours after a 10% brine and drying, the Russian recipe distinguishes cold smoking (35–45 °C, 2 h) from hot smoking (90–110 °C, 30 min), and a modern Swedish blog recipe hot-smokes whole herring at 60 °C for 3–3.5 h. Hot smoking coagulates the protein and gives the fish a cooked character. No fetched source states an internal pull temperature for the fish, and none is inferred here; the smoking-chamber figures are the sources' own stated process temperatures.
 
 ## Styckesprofil
 
@@ -83,6 +84,23 @@ Varmrökt strömming heter **böckling** — ordet är inlånat från nederländ
 
 ---
 
+### 5. Thomas Karlstein (Karlstein.nu) — Böckling – varmrökt sill
+**Inspired by**: https://karlstein.nu/bockling-varmrokt-sill (fetched 2026-12-18). Swedish food blog by Thomas Karlstein (food writer); the post discloses it is a sponsored collaboration with Bradley Smoker. Species note: the page uses fresh herring (*sill*); in a comment the author says strömming works "only in an emergency" — not species-explicit for the Baltic subspecies.
+**Serves**: not stated (10 fish, about 1.6 kg) · **Prep**: brine 3–4 h · **Cook**: smoke at 60 °C for 3–3.5 h · **Rest**: hangs in the smoker until slightly cooled
+
+**Ingredients**
+- 10 fresh uncleaned herrings (*färska orensade sillar*, about 1.6 kg)
+- 14% salt brine (by weight): 3 L water, 293 g iodine-free salt (60%), 195 g nitrite salt (40%), 3 dl sugar
+
+**Method**
+1. Bring the water, salts and sugar to a simmer and stir until all is dissolved. Cool. Put the rinsed herrings in the brine and leave 3–4 h.
+2. Start the smoke at **60 °C**; the author says alder briquets work well for fish.
+3. Dry the fish thoroughly with paper — the surface must be completely dry for good colour. Hang by the eye or through the gills, or lay on racks.
+4. Smoke **3–3.5 h** depending on thickness. Turn off smoke and heat and leave the fish in the closed smoker until slightly cooled.
+5. Serve at once or wrap in butcher paper and keep cold; the page says nitrite salt extends keeping slightly and the fish is best within a few days. The source states no internal fish temperature or final serving temperature; do not infer one.
+
+---
+
 ## Temperature consensus
 
 | Source | Stated process evidence | Internal/pull temperature |
@@ -91,8 +109,9 @@ Varmrökt strömming heter **böckling** — ordet är inlånat från nederländ
 | Recepten.se (SE) | Smoking documented as a suitable method; larger fish used; no parameters | Not stated |
 | Perekrestok (RU) | Cold smoke 2 h at 35–45 °C (10% brine 5–8 h); hot smoke 30 min at 90–110 °C | Not stated |
 | Pühajärve Kalapäev (EE) | 10% brine, dry, smoke 70–80 °C a few hours with alder/juniper/heather | Not stated |
+| Thomas Karlstein (SE) | 14% brine 3–4 h, smoke 60 °C for 3–3.5 h | Not stated |
 
-The four fetched sources document the smoking process temperatures but no fish internal temperature or measured final serving temperature. The 75–85 °C / 70–80 °C / 90–110 °C hot-smoke chamber figures are process settings, not pull targets, and must not be converted into ones. No source states an internal or final serving temperature, so no temperature range or `recommended_doneness` key can be derived. Tradition coverage: Swedish ×2, Estonian ×1, Russian ×1 (EE/RU hot-smoke chamber windows overlap the Swedish one at 70–85 °C / 75–85 °C). Culinary Groups A, B, C absent. The previous version of this leaf asserted a "12–20 min, pull at 63 °C" ABU-röken profile summarised from unspecified print literature; that unsourced claim has been removed — the numbers could not be traced to a fetchable source and violated the project's source-integrity rule.
+The five fetched sources document the smoking process temperatures but no fish internal temperature or measured final serving temperature. The 60 °C / 70–85 °C / 70–80 °C / 90–110 °C hot-smoke chamber figures are process settings, not pull targets, and must not be converted into ones. No source states an internal or final serving temperature, so no temperature range or `recommended_doneness` key can be derived. Tradition coverage: Swedish ×3 (one sponsored blog recipe), Estonian ×1, Russian ×1. Culinary group D only; Groups A, B and C open. The previous version of this leaf asserted a "12–20 min, pull at 63 °C" ABU-röken profile summarised from unspecified print literature; that unsourced claim has been removed — the numbers could not be traced to a fetchable source and violated the project's source-integrity rule.
 
 ## What makes this method special
 
@@ -100,6 +119,17 @@ Hot smoking cooks and seasons Baltic herring at once: the 75–85 °C chamber is
 
 ## Summary
 
-Smoked strömming is böckling: hot-smoked at 70–85 °C over a few hours after salting, it is a cooked, smoke-seasoned product with its own Swedish name — and the Estonian and Russian sources show the same brine-then-smoke pattern with overlapping chamber windows. The fetched documentation confirms the method and its process temperatures but publishes no probe target, so this leaf supports method coverage and records the published absences.
+Smoked strömming is böckling: hot-smoked at 60–85 °C over a few hours after salting, it is a cooked, smoke-seasoned product with its own Swedish name — and the Estonian and Russian sources show the same brine-then-smoke pattern with overlapping chamber windows. The fetched documentation confirms the method and its process temperatures but publishes no probe target, so this leaf supports method coverage and records the published absences.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Four fetched sources (SE ×2, EE, RU) document smoking of strömming/salaka/räim. The source-count gate is at the lower 4-source bound and the distinct-tradition gate is met (3 traditions), but no source gives a pull temperature and the sources are method documentation rather than full recipes with quantities. Culinary Groups A, B, C absent. The Estonian 70–80 °C and Russian 90–110 °C chamber windows were added 2026-10-25 from the fetched EE/RU sources.
+## Method boundary
+
+This leaf covers hot and cold smoking in a smoker chamber. Fish cooked in an oven, including oven-baked böckling dishes, belongs in `baltic_herring-oven_bake.md`; pan-frying belongs in `baltic_herring-pan_fry.md`; grilling over embers belongs in `baltic_herring-grill.md`. Salting, pickling and fermenting are preservation methods, not smoked-leaf records.
+
+## Collection status and search log
+
+- **Records:** 5 (records 1–4 accepted as written; record 5 Karlstein.nu fetched 2026-12-18). **Numeric internal-temperature sources:** 0; **non-numeric records:** 5.
+- **Groups:** D only (Sweden ×3, Estonia, Russia). Groups A, B and C are open.
+- **Searched 2026-12-18** in Swedish, Estonian (`suitsutatud räim retsept`, `kuumsuitsutatud räim retsept soolvesi`) and Finnish (`savustettu silakka resepti`, `savustettu silakka ruokaohje`). Accepted Karlstein.nu (Swedish full recipe with quantities, brine and 60 °C / 3–3.5 h smoking). Rejected/not used: FisHub "Smoked Baltic Herring at Home" (translated from kolizhanka.net.ua; no named author and salt left "to taste"); Smokai.se "Rökt Böckling" (commercial smoker-site page without full hot-smoke time and temperature); Smokeking.ee and Bradley Smoker brand pages (brand content); Finnish Martat and Kotivinkki pages (smoked fish used as an ingredient, not a smoking recipe); a Japanese *nishin* recipe is Pacific herring and was not collected. No qualifying Group A, B or C smoking recipe was found.
+- **Limits:** Group A, B and C open; record 5 uses plain herring (*sill*), not species-explicit Baltic herring; the post is sponsored by Bradley Smoker; two earlier sources are method documentation without full quantities; no source gives a fish pull temperature.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Five fetched sources (SE ×3, EE, RU) document smoking of strömming/salaka/räim. The source-count gate is met at 5 records and the distinct-tradition gate is met (3 traditions), but no source gives a pull temperature and Groups A, B and C are open. The Estonian 70–80 °C and Russian 90–110 °C chamber windows were added 2026-10-25; the Swedish full recipe at 60 °C was added 2026-12-18.
