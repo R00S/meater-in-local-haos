@@ -1494,11 +1494,14 @@ def regenerate_panel(output_path=None, copy_android=True, update_const_version=T
  * Temperature values are suggestions based on cooking style, not just safety.
  */
 
+// LitElement is bundled locally (www/lit-element-bundle.js, the same
+// lit-element@2.4.0 bundle the Android app ships) so the panel works
+// with no internet access. Do not point this back at a CDN.
 import {{
   LitElement,
   html,
   css,
-}} from "https://unpkg.com/lit-element@2.4.0/lit-element.js?module";
+}} from "./lit-element-bundle.js";
 
 
 """
@@ -1576,21 +1579,12 @@ import {{
         os.path.join(base_dir, "..", "..", "android", "app", "src", "main", "assets")
     )
     if copy_android and os.path.isdir(android_assets):
-        # Write Android-specific copy with CDN import replaced by local asset.
-        # kitchen-cooking-panel.js imports LitElement from https://unpkg.com/…
-        # which requires internet access and is forbidden per ToR §4.2.
-        # The Android copy imports from ./lit-element-bundle.js instead
-        # (a bundled file tracked in git alongside this generator).
-        with open(panel_file, "r", encoding="utf-8") as _f:
-            _panel_src = _f.read()
-        _panel_android = _panel_src.replace(
-            '"https://unpkg.com/lit-element@2.4.0/lit-element.js?module"',
-            '"./lit-element-bundle.js"'
-        )
+        # The panel imports LitElement from ./lit-element-bundle.js, which
+        # both www/ and the Android assets ship, so the Android copy needs
+        # no import rewrite and works with no internet access (ToR §4.2).
         android_panel = os.path.join(android_assets, "kitchen-cooking-panel.js")
-        with open(android_panel, "w", encoding="utf-8") as _f:
-            _f.write(_panel_android)
-        print(f"Copied panel JS to Android assets ({android_assets}) [CDN import rewritten to local]")
+        _shutil.copyfile(panel_file, android_panel)
+        print(f"Copied panel JS to Android assets ({android_assets})")
         # Also copy the recipe .md files so the Android app can display recipe content.
         recipes_src = os.path.join(base_dir, "www", "recipes")
         recipes_dst = os.path.join(android_assets, "recipes")
