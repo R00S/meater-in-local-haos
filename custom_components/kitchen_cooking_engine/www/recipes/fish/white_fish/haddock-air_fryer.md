@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 2
+culinary_groups: [B]
 -->
 # Haddock × Air Fryer — Recipe Temperature Research
 
@@ -144,7 +145,7 @@ doneness-nivå.
 
 ---
 
-## Temperature discussion
+## Temperature consensus
 
 Five records, two styles and one agreed figure.
 
@@ -172,3 +173,31 @@ is the other end: no page states what a haddock reads when it is pulled early, s
 | Method slug | `air_fryer` |
 | File | `haddock-air_fryer.md` |
 | Full path | `www/recipes/fish/white_fish/haddock-air_fryer.md` |
+
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 5 |
+| Culinary groups | B only; Groups A, C and D absent |
+| Numeric sources | 3 |
+| Non-numeric comparators | 2 |
+| Gate | Count gate met |
+| Search log | 2026-12-18 pass below |
+
+## Limits
+
+- All five records are Group B (two British, three American); Groups A, C and D are absent.
+- Three records state 145 °F; two state no internal temperature. No record tests a lower medium pull, so the cut's 130 °F band has no air-fryer source.
+- Two records are bare fillets and three are breaded or crumbed; breading is not separated as a boundary comparator because all are air-fryer haddock recipes.
+- Earlier records were accepted as written and not re-fetched.
+
+## Search log (2026-12-18)
+
+- **English:** British and American air-fryer haddock cards were checked; the five records already held cover the Group B results; no new qualifying record found.
+- **Japanese/Chinese/Korean:** たら エアフライヤー, 鳕鱼 空气炸锅 and 대구 에어프라이어 returned no qualifying haddock fillet recipe with quantities and numbered steps.
+- **Turkish/Arabic:** *air fryer mezgit* and سمك القد returned other species or general guides; no Group C record.
+- **Swedish/Norwegian/Danish/Russian:** *kolja airfryer*, *hyse airfryer* and *пикша в аэрогриле* returned no qualifying recipe.
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, Group B only.** Count gate met; Groups A, C and D absent; 3 numeric records (145 °F) and 2 non-numeric. Verified 2026-12-18.
