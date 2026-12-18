@@ -7,6 +7,7 @@ name_da: Rødfisk
 category: fish
 meat: other_sea_fish
 cut_type: Other Sea Fish
+culinary_groups: []
 usda_safe_c: 63
 usda_safe_f: 145
 recommended_doneness: well_done
@@ -16,6 +17,7 @@ methods:
 - oven_bake
 - grill
 - smoker
+- simmer
 doneness:
 - name: medium
   target_c: 57
@@ -34,7 +36,7 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-cooking_methods_researched: 1
+cooking_methods_researched: 0
 quality_assessed: 2026-12-08
 rest_time_min: 0
 rest_time_max: 3
@@ -77,23 +79,24 @@ utan att tappa sin egen smak.
 
 ## Research files by cooking method
 
-| Method | Leaf file | Status |
-|--------|-----------|--------|
-| Pan fry | [redfish-pan_fry.md](./redfish-pan_fry.md) | ✅ Complete — 4 sources (B: DE, AT, AU; D: DK), CONFORMS TO TOR (2026-05-31); its stated 60 °C pull is an inferred figure, see the note below |
-| Pan sear | [redfish-pan_sear.md](./redfish-pan_sear.md) | ⚠️ Partial — 3 sources (D ×2, B), 2 numeric (SE 50 °C, QC 71 °C), Group A and C missing (2026-12-08) |
-| Oven bake | [redfish-oven_bake.md](./redfish-oven_bake.md) | ⚠️ Partial — 4 sources, 4 traditions (B ×3, D), **0 numeric** (2026-12-08) |
-| Grill | [redfish-grill.md](./redfish-grill.md) | ⚠️ Partial — 2 of 4 sources (B, A), 1 numeric (DE 54 / 60 °C), Groups C and D missing (2026-12-08) |
-| Smoker | — | ❌ No leaf. No redfish-specific hot-smoking recipe was found in Swedish, Danish, German or Icelandic searches on 2026-12-08 (see the priorities) |
+| Method | Leaf file | Records | Numeric | Groups | Status |
+|---|---|---|---|---|---|
+| Pan fry | [redfish-pan_fry.md](./redfish-pan_fry.md) | 5 | 0 | A, B, D | ⚠️ 5 records, gate met; 0 numeric; Group C absent |
+| Pan sear | [redfish-pan_sear.md](./redfish-pan_sear.md) | 5 | 3 | A, B, D | ⚠️ 5 records, gates met; Group C absent |
+| Oven bake | [redfish-oven_bake.md](./redfish-oven_bake.md) | 5 | 1 | B, D | ⚠️ 5 records, gate met; numeric below gate; Groups A and C absent |
+| Grill | [redfish-grill.md](./redfish-grill.md) | 4 | 2 | A, B, D | ⚠️ 4 records, gate met; numeric below gate; Group C absent |
+| Smoker | [redfish-smoker.md](./redfish-smoker.md) | 0 | 0 | — | ❌ Searched-negative stub; no weighed hot-smoking recipe found |
+| Simmer | [redfish-simmer.md](./redfish-simmer.md) | 4 | 0 | A, D | ⚠️ 4 records (new leaf), gate met; Groups B and C absent |
+| **Total** | **6 leaf files** | **23** | **6** | **A, B, D** | 5 methods with records; 1 searched-negative stub; Group C absent everywhere |
 
-> **Note on the pan_fry leaf's 60 °C.** That leaf states 60 °C / 140 °F for all four sources and a
-> "62 °C final serving temperature". None of its four sources states an internal figure, so those
-> numbers are the leaf's own inference rather than sourced data. They are left untouched here
-> because correcting them is its own job, but they should not be read as evidence.
+> **Note on the pan_fry temperatures.** The 2026-12-18 pass re-fetched the four earlier `pan_fry`
+> pages and replaced their unsourced 60 °C / 140 °F pull and 62 °C serving claims with `not stated by
+> source` and each page's own cue. Those figures should not be read as evidence.
 
 ## Names for this cut in other languages — reference index
 
-Every name below comes from a page fetched for this cut on 2026-12-08. It is the search key for the
-next pass, not a glossary, and the status column says what the source itself shows.
+Every name below comes from a page fetched for this cut on 2026-12-08 or 2026-12-18. It is the search
+key for the next pass, not a glossary, and the status column says what the source itself shows.
 
 | Group | Language / region | Name | What the source says it is | Status |
 |---|---|---|---|---|
@@ -104,11 +107,12 @@ next pass, not a glossary, and the status column says what the source itself sho
 | B | French | sébaste, dorade sébaste | CuisineAZ titles the dish "Dorade sébaste entière au four" and glosses the fish as "également appelé un sébaste", white flesh, slightly rosy skin (fetched 2026-12-08) | this cut |
 | B | French (Canada) | sébaste | Aliments du Québec names Québec sébaste from the Gulf of St Lawrence, "reconnaissable à sa peau rouge et à ses grands yeux" (fetched 2026-12-08) | this cut |
 | D | Polish | karmazyn | DoradcaSmaku and mamawkuchni both cook "karmazyn" / "filety z karmazyna" and neither states a species or a cutting line (both fetched 2026-12-08) | comparator — the Polish trade name for Sebastes, but no source fetched here proves the species |
-| A | Japanese | 赤魚 (*akauo*), 赤魚切身 | Co-op Kobe sells "骨取り赤魚切身" for a foil-grill; Ajinomoto recipes "赤魚の煮付け" with no species line (both fetched 2026-12-08) | comparator — the Japanese counter name for red-fleshed Sebastes, species not stated by either source |
+| D | Russian | морской окунь | Shuba.life titles "Филе морского окуня, тушеное с картофелем и овощами" and gives no species line; the Russian name also covers sea bass (fetched 2026-12-18) | comparator — the Russian name for sea perch/redfish; species not stated |
+| A | Japanese | 赤魚 (*akauo*), 赤魚切身 | Co-op Kobe sells "骨取り赤魚切身" for a foil-grill; Ajinomoto, デリッシュキッチン and macaroni publish "赤魚の煮付け" with no species line (fetched 2026-12-08 and 2026-12-18) | comparator — the Japanese counter name for red-fleshed Sebastes, species not stated by the sources |
 | B | Spanish | gallineta | PequeRecetas and alsurdelsur.net both cook "gallineta" but name no species; in Spain the word is used for *Helicolenus dactylopterus* as well (search snippets 2026-12-08, pages not used) | named comparator — **not** used as a source, because the species is not established |
 
 Two cautions belong with the table. The Japanese 赤魚 is a market name — literally "red fish" — and the
-two pages fetched here never say which *Sebastes* it is, so the index records it as a comparator and
+pages fetched here never say which *Sebastes* it is, so the index records it as a comparator and
 not as this cut. The Spanish *gallineta* is the sharper warning: it is the word a Spanish fishmonger
 uses for a fish that may be neither this species nor this family, and nothing in this file rests on it.
 
@@ -143,26 +147,72 @@ box — the Swedish and Danish smoking pages found describe salmon, trout or gen
 German hot-smoking booklet from Deutsche See describes the process (60–100 °C chamber) without a
 redfish recipe.
 
+## Summary
+
+Redfish is cooked here by pan frying, pan searing, oven baking, grilling, hot smoking and simmering.
+The five leaves with records hold **23 records** across culinary groups A, B and D; the `smoker`
+leaf is a searched-negative stub. The 2026-12-18 pass added the new `simmer` leaf (three Japanese
+home recipes and one Russian-language Ukrainian recipe), expanded `pan_sear` (Spanish numeric record
+and Japanese sauté) and `grill` (Swedish and Danish records), added an American numeric oven-bake
+record, and corrected the unsourced temperature claims in the earlier `pan_fry` records to `not stated by source`. `cooking_methods_researched` stays 0 because the
+method survey is open; Group C is absent from every leaf with records and the smoker leaf still has
+no recipe.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 23 across five leaves (pan_fry 5, pan_sear 5, oven_bake 5, grill 4, simmer 4) + smoker stub 0 |
+| Method leaves | 6 files, all registered in `methods:` (five with records, one searched-negative stub) |
+| Culinary groups | A, B, D across the leaves; Group C absent; cut own recipes `[]` |
+| Numeric sources | 6 (pan_sear 3, oven_bake 1, grill 2) |
+| Non-numeric comparators | 17 (pan_fry 5, pan_sear 2, oven_bake 4, grill 2, simmer 4) |
+| Reviewer sign-off | signed off 2026-12-18 (0 items) |
+
+`cooking_methods_researched` is **0**: the 2026-12-18 pass added `simmer` as a sixth method. **Steam**,
+**sous vide**, **air fryer**, **oven broil**, **braise** and **deep fry** were not searched to a
+conclusion in this pass and no lead is claimed for them.
+
+## Method survey
+
+`cooking_methods_researched: 0` records that the survey is still open. The declared methods are now
+`pan_fry`, `pan_sear`, `oven_bake`, `grill`, `smoker` and `simmer`. The 2026-12-18 pass searched the
+missing simmer material and added the leaf; the smoker method still has only a searched-negative
+stub. **Air fryer**, **oven broil**, **braise**, **deep fry**, **steam** and **sous vide** were not
+searched to a conclusion.
+
 ## Open gaps
 
-### Improvement priorities
+1. **Smoker has a stub and no recipe.** No weighed hot-smoking recipe for redfish (*Sebastes*) was
+   found in Swedish, Norwegian, Danish, German, English or Korean searches on 2026-12-08 and
+   2026-12-18; German and Nordic trade products are attested, but a named smokehouse's recipe sheet
+   is still needed to close the leaf.
+2. **Group C is absent from every leaf with records.** No Turkish, Arabic, Persian, North African or
+   other Group C redfish recipe was found for any method in this pass; *kalkan* in Turkish is turbot,
+   not redfish.
+3. **Only `pan_sear` reaches the three-numeric analysis gate.** `pan_sear` has 3 numeric of 5; `grill`
+   has 2 of 4; `oven_bake` has 1 of 5; `pan_fry` and `simmer` have 0; `smoker` has none. The smoker,
+   grill, oven bake, pan fry and simmer leaves need more numeric sources before a consensus range can
+   be stated.
+4. **The doneness conflict stays open.** Numeric sources range from 50 °C (Swedish pan sear) and
+   54–60 °C (German grill) to 63 °C (Spanish pan sear, American oven bake) and 71 °C (Québec pan
+   sear), against the cut's `well_done` target of 63 °C; the cut's `medium_rare` and `medium` levels
+   match the lower end.
+5. **`simmer` is dominated by one tradition.** Three of its four records are Japanese and one is
+   Russian-language Ukrainian; a Chinese or Korean recipe with full quantities and a species line
+   would strengthen it, and Groups B and C are absent.
 
-1. **Smoker has no leaf and no source.** This is the largest single gap: five declared methods, four
-   with a leaf, and the fifth with a searched negative rather than a recipe. Nordic fish smokeries sell
-   hot-smoked *uer* and *rødfisk*, so a producer's own recipe sheet or a named smokehouse's method is
-   the most likely place to close it.
-2. **`grill` needs two more sources** (it has two of four) and one of them should be Group C or D; the
-   Norwegian seafood council's grilled-uer card is the obvious first attempt, and its quantities are
-   the thing to get past.
-3. **`oven_bake` has four sources and no number.** It needs one numeric source — a British or American
-   food-media card that states a core temperature for ocean perch/redfish would close the analysis
-   gate without another Group B oven card being added.
-4. **`pan_sear` needs one more numeric source** and a Group A record; the Japanese simmered *akauo*
-   material found this pass is a different method and does not help this leaf.
-5. **A simmer leaf is owed but not yet written.** Japanese 煮付け (*nitsuke*, simmered in soy, mirin
-   and sake) is a real and common preparation for 赤魚 and is missing from `methods:`. One source was
-   fetched this pass (Ajinomoto, 7–8 minutes under a drop lid, fetched 2026-12-08); it is not
-   registered as a method yet because a single source cannot fill a leaf, and registering a method
-   without its leaf is forbidden. Register and write it together, with a Korean or Chinese record.
-6. **The `pan_fry` leaf's inferred temperatures** (60 °C pull, 62 °C served) are not in its sources
-   and should be replaced with "not stated by source" the next time that leaf is opened.
+## Data state and gaps
+
+<!-- ledger-state: leaves=6 sources=23 silent=0 silent_leaves=1 methods=pan_fry,pan_sear,oven_bake,grill,smoker,simmer -->
+
+State on 2026-12-18: six leaf files (five with records, one searched-negative stub), 23 records,
+6 numeric sources, 17 non-numeric comparators, and culinary groups A, B and D across the leaves
+(the cut itself has no own recipes, so `culinary_groups: []`). Group C is absent everywhere.
+
+| gap | status | evidence | effort | yield |
+|---|---|---|---|---|
+| `smoker_no_recipe` | searched-negative | stub with 0 records after 2026-12-08 and 2026-12-18 searches | L | a named smokehouse's redfish recipe |
+| `group_c_absent` | searched-negative | no Group C record in any leaf | L | one Group C redfish recipe |
+| `numeric_below_gate` | open | only pan_sear has 3 numeric; grill 2, oven_bake 1, pan_fry 0, simmer 0 | M | numeric sources for the open leaves |
+| `simmer_single_tradition` | open | three Japanese records and one Russian-language Ukrainian record | M | a Chinese or Korean simmer recipe with quantities |

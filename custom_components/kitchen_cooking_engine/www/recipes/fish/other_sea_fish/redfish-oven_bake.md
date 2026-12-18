@@ -6,13 +6,15 @@ name: Redfish × Oven Bake
 category: fish
 meat: other_sea_fish
 cut_type: Other Sea Fish
+culinary_groups: [B, D]
 -->
 # Redfish × Oven Bake — Recipe Temperature Research
 
-> **Four fetched records, four traditions, and not one of them states an internal temperature.**
-> German, Danish, French and Polish kitchens all bake this fish by oven setting and minutes, and all
-> four decide doneness by the flesh turning opaque and flaking. `## Temperature consensus` is
-> therefore not opened; the leaf records what the sources do state, and nothing more.
+> **Five fetched records, five traditions, and only one states an internal temperature.** German,
+> Danish, French and Polish kitchens bake this fish by oven setting and minutes and decide doneness
+> by the flesh turning opaque and flaking; an American ocean-perch page gives 145 °F / 63 °C. With
+> one numeric source the three-source analysis gate is not met and `## Temperature consensus` is not
+> opened.
 
 ## Cut profile
 
@@ -44,6 +46,7 @@ spröda i stället för mjuka.
 2023-01-27 and updated 2026-07-30; https://eat.de/rezept/rotbarschfilet-im-backofen (fetched
 2026-12-08, HTTP 200). *The fish is baked on top of a tray of pre-roasted vegetables, so the fillet
 takes heat from below as well as from the air.*
+**Tradition**: German home cooking — **Culinary Group B** (German).
 **Serves**: 2 · **Prep**: 20 min · **Cook**: 32 min (20 min vegetables + 10–12 min fish) · **Rest**:
 not stated by source
 
@@ -85,6 +88,7 @@ not stated by source
 http://www.arla.dk/opskrifter/rodfisk-med-lun-salat (fetched 2026-12-08, HTTP 200). *A whole fish
 at 250 °C for about twenty minutes, with a note that skinless fillets of the same species need only
 8–10 minutes at that heat.*
+**Tradition**: Danish home cooking — **Culinary Group D** (Danish).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 20 min · **Rest**: not stated by source
 
 **Ingredients**
@@ -125,6 +129,7 @@ at 250 °C for about twenty minutes, with a note that skinless fillets of the sa
 https://www.cuisineaz.com/recettes/dorade-sebaste-entiere-au-four-110904.aspx (fetched 2026-12-08,
 HTTP 200). *The source's own gloss is that this fish is "également appelé un sébaste", with white
 flesh and slightly rosy skin.*
+**Tradition**: French home cooking — **Culinary Group B** (French).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 25 min · **Rest**: not stated by source
 
 **Ingredients**
@@ -156,6 +161,7 @@ flesh and slightly rosy skin.*
 Błażej2; https://www.doradcasmaku.pl/przepis-pieczony-karmazyn-z-sosem-pieczarkowym-173612 (fetched
 2026-12-08, HTTP 200). *The page's printed oven figure reads "17S°C", a typographic corruption of
 175 °C; the leaf records it as 175 °C and says so rather than quietly correcting it.*
+**Tradition**: Polish home cooking — **Culinary Group B** (Polish).
 **Serves**: 3–4 · **Prep**: 15 min · **Cook**: 20 min · **Rest**: not stated by source
 
 **Ingredients**
@@ -186,11 +192,37 @@ Błażej2; https://www.doradcasmaku.pl/przepis-pieczony-karmazyn-z-sosem-pieczar
 
 ---
 
+### 5. Baked Ocean Perch Recipe — This Healthy Table
+**Inspired by**: Emily Wilson, This Healthy Table, "Baked Ocean Perch Recipe"; https://thishealthytable.com/blog/baked-ocean-perch-recipe (fetched 2026-12-18; published 2023-04-21, modified 2025-05-06).
+**Tradition**: American home cooking — **Culinary Group B** (American).
+**Serves**: 3 · **Prep**: 5 min · **Cook**: 20 min · **Rest**: none
+
+**Ingredients**
+- 1½ lb (680 g) ocean perch fillets
+- 1 tbsp olive oil
+- 1 tsp kosher salt
+- 1 tsp dried mustard
+- ½ tsp smoked paprika
+- ¼ tsp crushed red pepper flakes
+- ¼ tsp black pepper
+
+**Method**
+1. Preheat the oven to 350 °F (175 °C); pat the fish dry with paper towels.
+2. Combine the salt, mustard, paprika, black pepper and red pepper flakes in a bowl and stir.
+3. Place the fillets on a parchment-lined baking sheet or a greased baking dish; brush the tops with the oil and sprinkle the seasoning over the fish, rubbing it in gently.
+4. Insert the probe into the thickest part of a fillet from the side, before baking.
+5. Bake for 15–20 minutes, until the fish reaches an internal temperature of 145 °F on an instant-read thermometer and flakes apart easily with a fork.
+6. **Pull at 63 °C (145 °F).** The recipe's own figure is an internal temperature of 145 °F on an instant-read thermometer, with flesh that flakes apart easily with a fork.
+7. Final serving temperature: **not stated by source**.
+8. The page notes the fish can also be pan-fried in a large frying pan for 3–5 minutes on both sides; that variation is not counted here as pan-fry evidence.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-Four sources, four traditions (German, Danish, French, Polish) across two culinary groups (B: German,
-French, Polish; D: Danish). The collection floor is met in count and in traditions. The analysis gate
-is not: **no source states a pull temperature or a served temperature.**
+Five sources, five traditions (German, Danish, French, Polish, American) across two culinary groups
+(B: German, French, Polish, American; D: Danish). The collection floor is met in count and in
+traditions. The analysis gate is not: **one numeric source of five, below the three-numeric gate.**
 
 | Source | Tradition (group) | Oven setting | Time | Stated doneness cue | Served figure |
 |---|---|---|---|---|---|
@@ -198,13 +230,15 @@ is not: **no source states a pull temperature or a served temperature.**
 | Arla | Danish (D) | 250 °C fan, whole fish | about 20 min (fillets 8–10 min) | "just baked through" | not stated |
 | CuisineAZ | French (B) | 200 °C | 25 min, whole fish | none | not stated |
 | DoradcaSmaku | Polish (B) | 175 °C | 20 min, fillets | none | not stated |
+| This Healthy Table | American (B) | 350 °F (175 °C) | 15–20 min, fillets | **145 °F / 63 °C** internal | not stated |
 
-What the four do show is how far the oven settings and times spread for the same fish: 175–250 °C and
+What the five show is how far the oven settings and times spread for the same fish: 175–250 °C and
 10–25 minutes, and the spread is explained by the shape rather than by disagreement about doneness. A
 1.2–1.3 kg whole fish needs the hot, short bake the Danish and French cards give it; a 10–20 mm fillet
-is done in ten minutes at 180–175 °C, and the Danish source says so explicitly in its own fillet note.
-Every one of them leaves the internal temperature to the cook's judgement, which is precisely the gap
-a probe fills.
+is done in ten to twenty minutes at 175–180 °C, and the Danish source says so explicitly in its own
+fillet note. The American record is the only one that gives a core figure (145 °F / 63 °C); it is for
+ocean perch, a Pacific *Sebastes* closely related to redfish, and the page gives no final serving
+temperature. One numeric source is not enough to state a per-leaf consensus range.
 
 ## What makes this method special
 
@@ -221,34 +255,44 @@ rescue an overshoot.
 
 ## Summary
 
-Four national kitchens bake redfish almost without technique: vegetables or fennel underneath, salt,
-lemon and butter on top, and 10–25 minutes at 175–250 °C depending on whether it is a fillet or a
-whole fish. None of them names an internal temperature, which is why a probe is the one addition this
-method actually needs; the flesh goes from translucent to opaque inside a couple of minutes and the
-oven gives no signal when it happens.
+Five kitchens in German, Danish, French, Polish and American traditions bake redfish almost without
+technique: vegetables or fennel underneath, salt, lemon and butter on top, and 10–25 minutes at
+175–250 °C depending on whether it is a fillet or a whole fish. Only the American ocean-perch page
+names an internal temperature (145 °F / 63 °C); the others give cues, which is why a probe is the one
+addition this method actually needs — the flesh goes from translucent to opaque inside a couple of
+minutes and the oven gives no signal when it happens.
 
 ## Collection status and search log
 
-- **Created 2026-12-08.** The cut file had listed `oven_bake` as a missing leaf since the previous
-  pass; this pass wrote it from four pages it fetched and read itself.
+- **Created 2026-12-08; expanded 2026-12-18.** The leaf now holds five records across two culinary groups.
+- **Fetched and read (HTTP 200, 2026-12-18):** thishealthytable.com/blog/baked-ocean-perch-recipe
+  (American, Emily Wilson, numeric 145 °F / 63 °C).
 - **Fetched and read (HTTP 200, 2026-12-08):** eat.de/rezept/rotbarschfilet-im-backofen (German),
   arla.dk/opskrifter/rodfisk-med-lun-salat (Danish), cuisineaz.com/recettes/dorade-sebaste-entiere-au-four
   (French), doradcasmaku.pl/przepis-pieczony-karmazyn-z-sosem-pieczarkowym (Polish).
 - **Searched in the language of each cuisine:** German (*Rotbarschfilet im Ofen Rezept*), Danish
   (*rødfisk i ovn opskrift*), Swedish (*uer i ugn*), Norwegian (*uer i form*), Polish (*karmazyn w
   piekarniku*), French (*sébaste au four*), Icelandic (*karfi í ofni*), Japanese (*赤魚 味噌マヨ
-  ホイル焼き*).
+  ホイル焼き*), English (*baked ocean perch internal temperature*).
 - **Examined and not used:** godfisk.no's *Uer i form* (Norwegian, 200 °C) publishes its ingredient
   quantities behind a "show ingredients" control that the fetch did not reach, so it cannot be saved
   with quantities and is recorded here as a lead. spreewald-info.de's *Rotbarschfilet im Ofen
   gebacken* gives 220 °C for about 60 minutes for a cheese-topped casserole — a different dish, and
   German in any case. bofrost.de's foil recipe is a producer's card with 180 °C and 15 minutes; it
-  would duplicate the German row.
-- **Culinary groups represented:** B (German, French, Polish), D (Danish). **Groups A and C are
-  absent** from this leaf. The Japanese foil-baked akauo card is a grill recipe and belongs to
+  would duplicate the German row. The Spruce Eats *Baked Redfish Fillets* and Groomer's Seafood
+  pages use American red drum (*Sciaenops ocellatus*), which the cut explicitly excludes; cookgem.com
+  repeats the same ocean-perch recipe as This Healthy Table and was counted once.
+- **Culinary groups represented:** B (German, French, Polish, American), D (Danish). **Groups A and C
+  are absent** from this leaf. The Japanese foil-baked akauo card is a grill recipe and belongs to
   `redfish-grill.md`; no Japanese, Chinese or Korean oven-baked redfish recipe was fetched, and no
   Group C one was found.
-- **Numeric sources:** **0** (oven settings and minutes are not core temperatures). **No
-  `## Temperature consensus` is opened.**
+- **Numeric sources:** **1** of 5 (American ocean perch, 145 °F / 63 °C). **No
+  `## Temperature consensus` is opened**, because the gate is three.
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (2 groups, 0 numeric sources).** Verified 2026-12-08. Group A and Group C are the missing groups; every source states an oven setting and a time and none states an internal or serving temperature.
+## Limits
+
+- Group A and Group C are absent; Groups B and D are present.
+- Only one of five records states an internal temperature; it is for ocean perch (a Pacific *Sebastes*), not the North Atlantic species named in the cut, and the cut's own gap notes accept ocean perch as the equivalent.
+- The four earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, groups B and D.** Count gate met; analysis gate not met (1 numeric, 4 non-numeric); Groups A and C absent. Updated 2026-12-18. Verified 2026-12-18.
