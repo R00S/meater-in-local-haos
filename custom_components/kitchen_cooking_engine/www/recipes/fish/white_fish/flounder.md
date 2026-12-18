@@ -7,6 +7,7 @@ name_da: Skrubbe
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: []
 usda_safe_c: 63
 usda_safe_f: 145
 recommended_doneness: well_done
@@ -34,7 +35,7 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-cooking_methods_researched: 1
+cooking_methods_researched: 0 # Surveyed 2026-12-18: five methods have leaves (pan_fry, grill, oven_bake, smoker, steam). Poach, sous_vide, air_fryer, oven_broil, braise, boil, deep_fry, pressure_cooker and slow_cooker were not searched to a conclusion; braise has leads only.
 quality_assessed: 2026-12-08
 rest_time_min: 0
 rest_time_max: 2
@@ -157,13 +158,50 @@ named beside it; these cards are here because they are the dishes a cook looks f
 
 ## Research files by cooking method
 
-| Method | Leaf file | Status |
-|--------|-----------|--------|
-| Pan fry | [flounder-pan_fry.md](./flounder-pan_fry.md) | ⚠️ Partial — 3 sources (B German, D Swedish, A Japanese), **collection gate not met**, 0 numeric sources (2026-12-08) |
-| Grill | [flounder-grill.md](./flounder-grill.md) | ⚠️ Partial — 1 source (B Swiss), collection gate not met, 0 numeric sources (2026-12-08) |
-| Oven bake | [flounder-oven_bake.md](./flounder-oven_bake.md) | ⚠️ Partial — 3 sources (D Russian, D Danish, C Turkish), collection gate not met, 0 numeric sources (2026-12-08) |
-| Smoker | [flounder-smoker.md](./flounder-smoker.md) | ⚠️ Partial — 1 source (D Polish), collection gate not met, 0 numeric sources (2026-12-08) |
-| Steam | [flounder-steam.md](./flounder-steam.md) | ⚠️ Partial — 4 sources (A Chinese, A Thai, A Vietnamese, B German), Group C and D absent, no consensus table (written before 2026-12-08) |
+| Method | Leaf | Records | Numeric | Non-numeric | Culinary groups | Pull/serving range (numeric sources only) | Status |
+|---|---|---|---|---|---|---|---|
+| Pan fry | [pan_fry](./flounder-pan_fry.md) | 5 | 1 | 4 | A, B, C, D | 140–145 °F (60–63 °C) (Killing Thyme) | ✅ 5 records, gate met; 1 numeric |
+| Grill | [grill](./flounder-grill.md) | 4 | 0 | 4 | B, C | — | ✅ 4 records, gate met; Groups A and D open |
+| Oven bake | [oven_bake](./flounder-oven_bake.md) | 5 | 2 | 3 | B, C, D | 140–145 °F (60–63 °C) (two American cards) | ✅ 5 records, gate met; Group A open |
+| Smoker | [smoker](./flounder-smoker.md) | 2 | 1 | 1 | D | 55 °C (Strandhøst, Danish) | ⚠️ 2 of 4 records; gate open |
+| Steam | [steam](./flounder-steam.md) | 5 | 4 | 1 | A, B, C | 60 °C (four earlier records) | ✅ 5 records, gate met; Group D open |
+| **Total** | **5 leaves** | **21** | **8** | **13** | **A, B, C, D** | — | 5 of 5 declared leaves present |
+
+Counts read from the five leaf files after the 2026-12-18 pass: **21 records** (pan_fry 5, grill 4, oven_bake 5, smoker 2, steam 5), **8 numeric sources** and **13 non-numeric comparators**. The pass added 9 fetched records (2 pan fry, 3 grill, 2 oven bake, 1 smoker, 1 steam), added `culinary_groups` to the cut and all five leaves, and gave every leaf a consensus, collection status and search log, limits and limits marker. Earlier records are accepted as written and were not re-fetched.
+
+## Temperature consensus
+
+The 21 records divide into three groups. **Oven baking and pan frying now have numeric American fillet cards at 140–145 °F (60–63 °C)**; the Danish smoker card gives **55 °C at the centre**; and the four earlier steam records all state **60 °C**. Together these sit at the top of the cut's *medium* band (54–60 °C) and the low end of *well done* (60–68 °C). The remaining records — the German, Swedish, Japanese and Turkish pan-fry cards, the Swiss, Australian and Turkish grill cards, the Russian, Danish and Turkish oven cards, and the Polish smoker card — give no internal figure and judge by eye or time. No source supports a pull below 54 °C; the cut's `recommended_doneness: well_done` is consistent with the 63 °C figures, while the 55–60 °C readings sit just below the 63 °C target.
+
+## Summary
+
+Flounder is cooked five ways in this tree: pan fry, grill, oven bake, smoke and steam. The five
+leaves hold **21 source records** across Groups A, B, C and D. The 2026-12-18 pass added 9 fetched
+records: two pan-fry cards (Killing Thyme, USA, 140–145 °F; Yemek.com, Turkey), three grill cards
+(Lennox Hastie, Australian; Sydney Fish Market, Australian; Yemek.com, Turkey), two oven-bake cards
+(Bake It With Love and Berly's Kitchen, both USA, 140–145 °F), one Danish smoked flounder card
+(Strandhøst, 55 °C) and one Turkish steamed flounder card (Lezzet). The pan-fry, grill and oven-bake
+leaves now meet the four-record collection gate; smoker stands at 2 of 4 and stays open. Group D is
+absent from grill and steam; Group A is absent from grill, oven bake and smoker.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 21 across five leaves (pan_fry 5, grill 4, oven_bake 5, smoker 2, steam 5) |
+| Method leaves | 5 files, all registered in `methods:` |
+| Culinary groups | A, B, C, D across the leaves; cut own recipes `[]` |
+| Numeric sources | 8 (pan_fry 1, oven_bake 2, smoker 1, steam 4) |
+| Non-numeric comparators | 13 (pan_fry 4, grill 4, oven_bake 3, smoker 1, steam 1) |
+| Reviewer sign-off | signed off 2026-12-18 (0 items) |
+
+`cooking_methods_researched` is **0**: the 2026-12-18 pass checked the remaining fish methods and
+found no qualifying recipe set to register. Braise has leads only — 下厨房 103761504 (Chinese 红烧鲽鱼,
+from the earlier cut), Jipbap Mama's Japanese-style braised flounder (Medium), a Gajami-jorim Korean
+braised flounder card and a 10000recipe Korean braised flounder card — none fetched to record standard
+in this pass. Air fryer returned American recipes (The Big Man's World, Everyday Family Cooking) as
+leads, not fetched. Poach, sous vide, oven broil, boil, deep fry, pressure cooker and slow cooker were
+not searched to a conclusion.
 
 ## Names for this cut in other languages — reference index
 
@@ -187,23 +225,9 @@ recipes because they are flatfish recipes from those traditions, and says so whe
 
 ## Open gaps
 
-### Improvement priorities
-
-1. **Every leaf is below the four-source collection gate.** Pan fry and oven bake have three, grill and
-   smoker have one each, and steam has four but no consensus. The fastest real gain is one fetched
-   source in a missing tradition per leaf — Group C in `pan_fry`, Group A or B in `oven_bake`, three
-   traditions in `grill`, three in `smoker`.
-2. **The Scandinavian box-smoking card the cut profile claims has never been sourced.** *Abu-röken* and
-   *røgekasse* smoking are named in the profile as traditional; no Swedish, Danish, Norwegian or
-   Finnish card with ingredients and steps was found in this pass. Either a source is fetched or the
-   claim is a description of equipment, and `flounder-smoker.md` now says exactly that.
-3. **No leaf holds a numeric source.** Fifteen fetched cards in this cut state zero core temperatures
-   between them — the fish is judged by eye everywhere it is cooked. A thermometer-based source in any
-   tradition (a chef's recipe, a cookbook, a test-kitchen card) would open the first consensus table in
-   the cut and is worth more than three more time-and-colour cards.
-4. **A `braise` leaf may be owed.** 下厨房 103761504 (红烧鲽鱼, Chinese) pans the fish for colour and
-   then braises it for 10–15 minutes; braising is not in `methods:`. One card is not enough to register
-   a method, and it is recorded here so the next pass can look for the second and third.
-5. **Group C exists in one leaf only** (Turkish oven bake) and Group A in two (Japanese pan fry, the
-   Chinese, Thai and Vietnamese steam cards). A South Asian, Levantine or African flounder record would
-   change the cut more than another north-European one.
+1. **Smoker is below the four-source gate.** It has 2 of 4 records, both Group D (Polish, Danish), and only the Danish card gives a core temperature (55 °C). The Scandinavian box-smoking claim in the profile now has one Danish source (smoke oven or kettle grill), but no Swedish, Norwegian or Finnish recipe was fetched.
+2. **Numeric evidence is thin.** 8 of 21 records give an internal temperature: 4 earlier steam records at 60 °C, 2 American oven-bake cards at 140–145 °F (60–63 °C), 1 American pan-fry card at 140–145 °F and 1 Danish smoker card at 55 °C. Grill has no numeric source. The 60 °C steam figures and 55 °C smoker figure sit at or just below the cut's 63 °C *well done* target; the 140–145 °F figures match it.
+3. **Group coverage.** Group A exists only in pan fry (Japanese) and steam (Chinese, Thai, Vietnamese); Group B only in pan fry, grill, oven bake and the earlier steam record; Group C only in pan fry, grill, oven bake and steam (Turkish); Group D only in pan fry, oven bake, smoker and the earlier steam records. Group D is absent from grill and steam; Group A is absent from grill, oven bake and smoker.
+4. **Braise may be owed, and the method sweep is open.** Braise has leads (下厨房 103761504, Jipbap Mama Japanese-style, Gajami-jorim Korean, 10000recipe Korean) but no fetched leaf; air fryer has leads (The Big Man's World, Everyday Family Cooking); poach, sous vide, oven broil, boil, deep fry, pressure cooker and slow cooker were not searched to a conclusion. `cooking_methods_researched` stays 0.
+5. **Source limits.** The earlier steam records state 60 °C uniformly and were accepted as written and not re-fetched; the Danish smoker card prints "55 g i midten" (read as 55 grader), does not name wood, and is a home-catch article; the Turkish records use dil balığı, which the Turkish oven source itself equates with "flounder or sole", so species equivalence is not proven; the German Scholle record uses plaice.
+6. **Boundary leads and rejections.** Food & Wine grilled whole flatfish was fetched but returned partial directions and was not counted; NYT is paywalled; Global Seafoods and Pearl Seafoods are shop blogs with no named author; Dan Hunter's vine-smoked flounder is a wood-fire barbecue method, logged as a grill/smoke lead; Sjællands Spisekammer "Hel ovndampet skrubbe" is oven-baked at 190 °C despite its name and was not counted as steam.

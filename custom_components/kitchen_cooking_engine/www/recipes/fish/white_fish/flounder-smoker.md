@@ -9,14 +9,14 @@ cut_type: White Fish
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 1
+culinary_groups: [D]
 -->
 # Flounder × Smoker — Recipe Temperature Research
 
-> **One fetched source — a Polish chef's hot-smoking method published in a German barbecue magazine —
-> and it is the only card this pass could read in full.** The cut file has long claimed box-smoking
-> (*abu-röken*, *røgekasse*) as a Scandinavian and Baltic tradition; the claim survives on the strength
-> of the technique being real, not on the strength of a fetched Scandinavian recipe, and the leaf says
-> so. Collection gate: **1 of 4**.
+> **Two fetched sources in two Nordic traditions — a Polish chef's hot-smoking method published in a
+> German barbecue magazine, and a Danish salt-and-hot-smoke card that gives 55 °C at the centre.**
+> The Danish card supplies the first sourced Nordic hot-smoking record the cut profile claimed.
+> Collection gate: **2 of 4** — still open.
 
 ## Cut profile
 
@@ -62,22 +62,47 @@ rökt flundra äts varm eller kall och vilotiden är nedkylningen.
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+## Temperature consensus
 
-One source, one tradition (Polish, culinary group D) and **zero numeric pull or serving figures**.
-The card does give three chamber temperatures — 45–50 °C to dry, 50–60 °C to colour, 70–80 °C to
-finish — and those are oven settings rather than measurements of the fish, so under
-`RECIPE_ANALYSIS_TOR.md` they cannot open a consensus table. What they do show is where hot-smoking
-sits relative to the cut's own bands: a 70–80 °C chamber is above the 60–68 °C *well done* band, so a
-flounder smoked this way passes the band before the smoke stage ends and is, in temperature terms,
-overcooked by the same definition a pan would fail on. That is not a fault in the recipe — smoked
-fish is meant to be firmer and drier — but it is the reason the two methods cannot share a target.
+Two sources, both culinary group D (Polish, Danish) and **one numeric pull figure**. The Danish
+Strandhøst card gives **55 °C at the centre** after 15–20 minutes of hot smoking. The FIRE&FOOD card
+gives three chamber temperatures — 45–50 °C to dry, 50–60 °C to colour, 70–80 °C to finish — and no
+core reading.
 
-The Scandinavian side of the claim remains unverified. The cut profile has described *abu-röken* and
-*røgekasse* smoking as traditional since the file was written, and this pass could not fetch a
-Swedish, Danish, Norwegian or Finnish box-smoked flounder card with ingredients and steps; the search
-log records what was tried. Until one is in the leaf, the tradition is a statement about equipment,
-not a sourced record.
+| Source | Country | Method notes | Pull temp |
+|---|---|---|---|
+| Strandhøst (Danish) | Denmark | whole salted scored flounder, air-dried, hot-smoked 15–20 min | 55 °C at centre |
+| FIRE&FOOD (Krzysztof Lesniewski) | Poland | 12 h brine, dried 30 min, 50–60 °C then 70–80 °C 20–30 min | none — colour and time |
+
+The two sit in different parts of the cut's bands. The Danish 55 °C central reading is at the top of
+*medium* (54–60 °C), while the Polish 70–80 °C chamber runs above the 60–68 °C *well done* band and
+leaves the fish to firm and dry. That is not a fault in either recipe — smoked fish is meant to be
+firmer — but it is why the two methods cannot share one target. The Danish card is a home-catch
+article from a coastal food site, not a test kitchen; it is counted because it is a complete,
+fetched Nordic hot-smoking record.
+
+### 2. Røget Skrubbe (Danish, Strandhøst)
+**Inspired by**: "Røget Skrubbe", Strandhøst (now Naturhøst), published 2018-11-06; https://strandhoest.dk/roeget-skrubbe (fetched 2026-12-18, HTTP 200). *A Danish coastal article: salted, air-dried whole skrubbe hot-smoked in a smoke oven or kettle grill for 15–20 minutes, done at 55 °C in the centre. The source notes hot-smoking skrubbe is a standard preparation in Finland too.*
+**Tradition**: Danish coastal home smoking — **Culinary Group D** (Danish).
+**Serves**: not stated (1 fish) · **Prep**: 3–4 h salting + 2–3 h drying · **Cook**: 15–20 min · **Rest**: cool before serving
+
+**Ingredients**
+- 1 skrubbe (flounder), cleaned, skin left on
+- Coarse salt
+- Smoke oven or kettle grill (the source names no specific wood)
+
+**Method**
+1. Clean the fish but leave the skin on; cut several slits in the skin on the upper side.
+2. Salt both sides generously with coarse salt and sprinkle a little inside the belly.
+3. Leave in the refrigerator at least **3–4 hours**; rinse off the salt and dry well.
+4. Air-dry the fish in sun and wind **2–3 hours**, until the skin is dry.
+5. Hot-smoke in a smoke oven or kettle grill **15–20 minutes** at high heat.
+6. The fish is done when it is **55 °C in the centre** (the source prints "55 g i midten", read as 55 grader) and lightly golden.
+7. Probe: insert into the thickest part beside the spine.
+8. Pull temperature: **55 °C** at the centre.
+9. Serve with rye bread and cold butter or a potato salad. Final serving temperature: not stated by source.
+
+---
 
 ## What makes this method special
 
@@ -91,26 +116,26 @@ flounder and a day of smoking, not for a single fish at dinner.
 
 ## Summary
 
-Smoking suits flounder as a way to keep and flavour it rather than as a way to cook it delicately: a
-twelve-hour brine, half an hour of drying and a two-stage smoke at 50–60 then 70–80 °C gives a firm,
-coloured fish that eats well cold. The probe has little to say here, because the chamber runs above the
-cut's own doneness band and the texture is set by the cure. One Polish card is all this pass could
-fetch; the Scandinavian box-smoking the cut file claims is still owed a source.
+Smoking suits flounder as a way to keep and flavour it: a twelve-hour brine and a two-stage smoke at
+50–60 then 70–80 °C gives a firm coloured fish that eats well cold, while the Danish method salts
+and air-dries a whole fish and hot-smokes it for 15–20 minutes to 55 °C at the centre. Two Nordic
+sources now support the cut profile's hot-smoking claim, but the collection gate is still open at
+2 of 4 records and both are Group D.
 
 ## Collection status and search log
 
-- **Created 2026-12-08.** One recipe fetched and read in full (HTTP 200): fire-food.com (Polish chef,
-  German magazine).
-- **Searched in the language of each cuisine:** German (*geräucherte Flunder*, *Flunder räuchern*),
-  Danish (*røget skrubbe*), Swedish (*rökt flundra*, *abu-rök*), Finnish (*savustettu kampela*),
-  Russian (*копченая камбала*, *камбала горячего копчения*), Polish (*wędzona flądra*), English
-  (*smoked flounder*).
-- **Examined and not used:** meatsandsausages.com/fish/smoked-fish/flounder gives cold- and hot-smoked
-  flounder procedures (80° brine, 60 minutes at 185 °F/85 °C) and is a genuine smoking reference, but
-  it is a technique sheet rather than a recipe from a named kitchen, so it is recorded here as a
-  comparator and not counted as a source. allrecipes.com's Texas smoked flounder is an anonymous
-  aggregator entry. The Russian queries returned hot-smoked mackerel and trout cards, not flounder.
-- **Culinary groups represented:** D (Polish). **Groups A, B and C are absent.**
-- **Numeric sources:** **0.** **No `## Temperature consensus` is opened.**
+- **Created 2026-12-08; updated 2026-12-18.** Two recipes fetched and read in full (HTTP 200): fire-food.com (Polish chef, German magazine) and strandhoest.dk (Danish).
+- **Searched 2026-12-18:** Danish (*røget skrubbe*), Swedish (*rökt flundra*, *röklåda*), Finnish (*savustettu kampela*), German (*geräucherte Flunder*), Polish (*wędzona flądra*), Russian and English (*smoked flounder recipe*, *hot smoked flounder recipe*). The Danish query returned Strandhøst (accepted, Group D, 55 °C); searches also returned Fire & Food repeats and technique articles.
+- **Examined and not used:** meatsandsausages.com (technique sheet, comparator, not counted); allrecipes.com Texas Smoked Flounder (anonymous aggregator); Global Seafoods and Pearl Seafoods (shop blogs, no named author); ASF Smokers brand recipe; Dan Hunter's vine-smoked flounder (wood-fire barbecue, not a chamber smoker — logged as a grill/smoke lead); slowfoxes.com Baltic flounder article (description, no recipe); Smaka Sverige and Gotland brochure (product/culture notes, no recipe).
+- **Culinary groups represented:** D (Polish, Danish). **Groups A, B and C are absent.**
+- **Numeric sources:** 1 (Strandhøst, 55 °C at centre); 1 non-numeric.
 
-> ⚠️ **COLLECTION GATE NOT MET (1 of 4 sources, 1 tradition) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-08. The Scandinavian box-smoking card the cut profile describes is the most valuable missing record in this cut.
+## Limits
+
+- The collection gate is still open: 2 of 4 records, both Group D (Polish, Danish).
+- Only the Danish home-catch card gives an internal temperature (55 °C); the Polish card gives chamber temperatures only.
+- The Danish card prints "55 g i midten" (a unit typo read as 55 grader) and does not name smoking wood.
+- The cut profile's box-smoking claim now has one Danish source (smoke oven or kettle grill), but no Swedish, Norwegian or Finnish recipe was fetched.
+- The earlier Polish record was accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 2 of 4 records, 1 group (D); 1 numeric source.** Collection gate not met; analysis gate not met. Verified 2026-12-18.

@@ -9,12 +9,14 @@ cut_type: White Fish
 rest_time_min: 0
 rest_time_max: 1
 carryover_temp_c: 1
+culinary_groups: [A, B, C, D]
 -->
 # Flounder × Pan Fry — Recipe Temperature Research
 
-> **Three fetched sources, three traditions (German, Swedish, Japanese), and not one of them owns a
-> thermometer.** All three judge the fish by the look of the crust and by whether the flesh parts
-> from the bone, so no `## Temperature consensus` is opened. Culinary Group C is absent.
+> **Five fetched sources, five traditions (German, Swedish, Japanese, Turkish, American), and one of
+> them owns a thermometer.** Four judge the fish by the look of the crust and by whether the flesh
+> parts from the bone; the American card gives 140–145 °F (60–63 °C). Culinary groups A, B, C and D
+> are all represented.
 
 ## Cut profile
 
@@ -121,22 +123,89 @@ en grad på tallriken, och en hel fisk ännu mindre.
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+## Temperature consensus
 
-Three sources in three traditions and three culinary groups (B German, D Swedish, A Japanese) meet
-the collection floor in traditions but **no source states an internal temperature at all**: zero
-numeric sources, against the three the analysis gate needs. Every doneness cue in the leaf is a
-visual or tactile one — golden crust, flesh parting from the bone, flesh shrinking — so no
-`## Temperature consensus` table is opened and no range is written.
+Five sources, five traditions and four culinary groups (B German, B American, D Swedish, A Japanese,
+C Turkish) meet the collection floor. **One source states an internal temperature**: Killing Thyme
+gives 140–145 °F (60–63 °C) for thin flounder fillets after 2 minutes a side. The other four give
+visual or tactile cues only — golden crust, flesh parting from the bone, flesh shrinking.
 
-What the three do agree on is the clock, and the clock is the temperature evidence a probe can be
-checked against. The German pan stage is 4–5 minutes a side for a whole fish and then 8–10 minutes at
-90 °C; the Swedish fillet is "a couple of minutes" a side; the Japanese 140 g bone-in fish is 5
-minutes covered on one side and 4–5 on the other. A whole flounder is therefore cooked in nine to
-twenty minutes depending on whether the pan is the whole method or only the crust, and a thin fillet
-in four to six. For the cut's own bands — 54–60 °C for *medium*, 60–68 °C for *well done* — that
-timing means the fish crosses from one band to the other inside the last minute, which is why every
-source falls back on looking rather than measuring.
+| Source | Country | Method notes | Pull temp |
+|---|---|---|---|
+| Killing Thyme (Dana Sandonato) | USA | 2 boneless fillets, flour dredge, 2 min/side | 140–145 °F (60–63 °C) |
+| Koch für 2! | Germany | whole fish, flour, 4–5 min/side + 90 °C oven 8–10 min | none — golden skin |
+| Köket.se (Catarina König) | Sweden | panko fillet, a couple of minutes per side | none — cooked through |
+| Tsuruya (chef Yamada) | Japan | 140 g bone-in karei, 5 + 4–5 min covered | none — flesh shrunk |
+| Yemek.com | Turkey | 2 dil balığı, flour, 4 min/side | none — golden |
+
+The clock is the common evidence a probe can be checked against. The German pan stage is 4–5 minutes
+a side for a whole fish and then 8–10 minutes at 90 °C; the Swedish fillet is "a couple of minutes"
+a side; the Japanese 140 g bone-in fish is 5 minutes covered on one side and 4–5 on the other; the
+American fillets are 2 minutes a side; the Turkish fish 4 minutes a side. A whole flounder is cooked
+in nine to twenty minutes depending on whether the pan is the whole method or only the crust, and a
+thin fillet in four to eight. For the cut's own bands — 54–60 °C for *medium*, 60–68 °C for *well
+done* — the single numeric record sits at the low end of *well done*, and the timing means the fish
+crosses from one band to the other inside the last minute.
+
+### 4. Pan-Fried Flounder With Creamy Lemon Caper Sauce (American, Dana Sandonato / Killing Thyme)
+**Inspired by**: Dana Sandonato, "Pan-Fried Flounder With Creamy Lemon Caper Sauce", Killing Thyme, published 2024-03-07; https://www.killingthyme.net/pan-fried-flounder-with-creamy-lemon-caper-sauce/ (fetched 2026-12-18, HTTP 200). *A thin fillet dredged in seasoned flour, pan-fried for two minutes a side and given an explicit 140–145 °F pull.*
+**Tradition**: American home cooking — **Culinary Group B** (American).
+**Serves**: 2 · **Prep**: 10 min · **Cook**: 10 min · **Rest**: none
+
+**Ingredients**
+- 2 boneless, skinless flounder fillets
+- Sea salt and cracked black pepper
+- 1/2 cup all-purpose flour
+- 1 teaspoon garlic powder
+- 1 teaspoon onion powder
+- 2 tablespoons butter, divided
+- 1 tablespoon extra-virgin olive oil
+- 2 garlic cloves, minced
+- 1/2 cup dry white wine
+- 1/2 cup chicken broth
+- 1 lemon, juiced and zested
+- 3 tablespoons drained capers
+- 1/2 cup heavy cream
+- Chopped fresh parsley, for garnish
+
+**Method**
+1. Mix the flour, garlic powder and onion powder in a shallow dish. Pat the fillets dry, season with salt and pepper, and dredge each in the flour mixture.
+2. Warm the cream in a microwave for 15–30 seconds; keep it warm, not hot.
+3. Melt 1 tablespoon butter in a large skillet over medium heat, stir in the olive oil and lower the heat to medium. Add the fillets, shaking off excess flour.
+4. Cook **about 2 minutes** until lightly golden, turn carefully and cook **about 2 minutes** more, until the fillets reach **140–145 °F (60–63 °C)** on a meat thermometer.
+5. Transfer the fillets to a paper-towel-lined plate. Add the remaining butter to the pan, then the garlic for 30 seconds, then the wine; simmer and deglaze.
+6. Off the heat, add the broth, lemon juice, zest and capers. Stir in the cream, return to medium-low and simmer until it thickens slightly. Return the fish to the pan and spoon the sauce over.
+7. Probe: insert the thermometer into the centre of the thickest fillet before removing it from the pan.
+8. Pull temperature: **140–145 °F (60–63 °C)**.
+9. Final serving temperature: not stated by source; served immediately, sauced.
+
+---
+
+### 5. Tavada Dil Balığı (Turkish, Yemek.com)
+**Inspired by**: Yemek.com editor, "Dil Balığı Nasıl Pişirilir? Tava, Fırın ve Izgarada Dil Balığı", Yemek.com, published 2025-06-16; https://yemek.com/dil-baligi-nasil-pisirilir/ (fetched 2026-12-18, HTTP 200). *The Turkish home method: whole cleaned dil balığı, skinned, dusted in seasoned flour and fried four minutes a side in olive oil.*
+**Tradition**: Turkish home cooking — **Culinary Group C** (Turkish).
+**Serves**: 2 · **Prep**: not stated · **Cook**: about 8 min · **Rest**: none
+
+**Ingredients**
+- 2 medium dil balığı (tongue-shaped flatfish), cleaned and skinned
+- 4 tablespoons flour
+- 1 teaspoon salt
+- 1 teaspoon black pepper
+- 1 teaspoon red pepper flakes
+- 1 teaspoon garlic powder (optional)
+- 4 tablespoons olive oil, for frying
+
+**Method**
+1. Mix the flour, salt, pepper, red pepper flakes and optional garlic powder on a wide plate.
+2. Dredge both sides of the cleaned fish in the seasoned flour.
+3. Heat the olive oil in a wide pan over medium heat.
+4. Lay the fish in the pan and fry each side **about 4 minutes**, until golden.
+5. Drain the fried fish on paper towel and serve hot with lemon slices and rocket.
+6. Probe: insert into the thickest part beside the spine after turning.
+7. Pull temperature: not stated by source; the cue is golden colour and about 4 minutes a side.
+8. Final serving temperature: not stated by source.
+
+---
 
 ## What makes this method special
 
@@ -150,33 +219,28 @@ fish releases, so the surface browns instead of steaming, and it delivers fat to
 almost none of its own. What the method costs is any tolerance for error, and what it buys is the
 fastest route to a crisp skin on the leanest flatfish in the northern European catch.
 
+## Collection status and search log
+
+- **Created 2026-12-08; updated 2026-12-18.** Five recipes fetched and read in full (HTTP 200): koch-fuer-2.de (German), koket.se (Swedish), tsuruya-corp.co.jp (Japanese), killingthyme.net (American) and yemek.com (Turkish).
+- **Searched 2026-12-18:** English (*pan fried flounder recipe*, *fried flounder recipe*), Turkish (*dil balığı tava tarifi*, *pisi balığı tava tarifi*), German, Russian and Finnish/Swedish pages were checked in the same pass. The Turkish search returned the Yemek.com dil balığı page (accepted, Group C); English returned Killing Thyme (accepted, Group B, numeric) plus Food Network, City Fish Market, Mac's Seafood and other Group B cards not needed.
+- **Examined and not used:** 下厨房 recipe 103761504 (红烧鲽鱼) is a braise and stays a lead for a `braise` leaf; Turkish kolaylezzet.com, lezzet.com.tr and nazlim.net pan-fry cards overlap the accepted Yemek.com recipe and were not added; Food Network, Martha Giddens Nesbit and Mac's Seafood cards are more American Group B duplicates.
+- **Culinary groups represented:** A (Japanese), B (German, American), C (Turkish), D (Swedish).
+- **Numeric sources:** 1 (Killing Thyme, 140–145 °F / 60–63 °C); 4 non-numeric.
+
+## Limits
+
+- Only 1 of 5 records gives an internal temperature; the other four rely on colour, texture and time.
+- The single numeric record is American and covers thin skinless fillets; it does not cover whole fish.
+- Group A has one record (Japanese, non-numeric); Group C has one record (Turkish, non-numeric).
+- The earlier records were accepted as written and were not re-fetched in this pass.
+
 ## Summary
 
 Pan-frying suits flounder because the fish is two centimetres thick and almost fat-free: a hot pan
-with butter sets the flesh before it can dry and gives the skin a crust in four to five minutes a
-side. The cost is a narrow window — the same thinness that makes it fast makes it unforgiving, and
-every fetched source judges the moment by eye because a probe reading arrives after the decision. It
-is the method to choose when the fish is very fresh and the meal is quick, and the one to avoid when
-the cook cannot watch the pan.
+with butter or oil sets the flesh before it can dry and gives the skin a crust in two to five minutes
+a side. Five fetched recipes from five traditions now fill the collection floor: whole flour-dusted
+fish in Germany, panko fillets in Sweden, butter-basted bone-in karei in Japan, flour-dredged fillets
+with 140–145 °F in America, and seasoned whole dil balığı in Turkey. Only one records an internal
+temperature; the rest judge by eye.
 
-## Collection status and search log
-
-- **Created 2026-12-08** for the cut file's first owed leaf. Three recipes fetched and read in full
-  (HTTP 200): koch-fuer-2.de (German), koket.se (Swedish), tsuruya-corp.co.jp (Japanese).
-- **Searched in the language of each cuisine:** English (*pan fried flounder*, *flounder meunière*),
-  German (*Scholle Müllerin Art*, *Flunder braten*), Swedish (*stekt flundra*, *panerad flundra*),
-  Japanese (*カレイ ムニエル*), Chinese (*香煎鲽鱼*), Turkish (*pisi balığı tava*), Russian (*камбала
-  жареная*).
-- **Examined and not used:** 下厨房 recipe 103761504 (红烧鲽鱼) was fetched in full and is a real
-  Chinese flounder dish, but its own method pans the fish for colour and then braises it for 10–15
-  minutes in a seasoned liquid. That is a **braise**, and it is recorded here as a lead for a
-  `braise` leaf rather than counted as a pan-fry source. Cookpad and E・レシピ gave several Japanese
-  meunière cards; only one source per tradition is allowed, so the Tsuruya hospital-chef card was
-  kept.
-- **Culinary groups represented:** A (Japanese), B (German), D (Swedish). **Group C is absent** — no
-  Turkish, Levantine, North African or South African pan-fried flounder recipe was found in this
-  pass; the Turkish sources located by search are oven recipes and are in
-  `flounder-oven_bake.md`. That is a searched negative, not a wall.
-- **Numeric sources:** **0.** **No `## Temperature consensus` is opened.**
-
-> ⚠️ **COLLECTION GATE NOT MET (3 of 4 sources, 3 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-08. A fourth tradition, ideally Group C, and any source stating a core temperature are what this leaf is owed next.
+> ⚠️ **PARTIAL RESEARCH — 5 records, 4 groups (A, B, C, D); 1 numeric source.** Collection gate met; analysis gate not met (1 of 3 numeric sources). Verified 2026-12-18.

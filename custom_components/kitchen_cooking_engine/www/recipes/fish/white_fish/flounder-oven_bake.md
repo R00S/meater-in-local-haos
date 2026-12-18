@@ -9,14 +9,14 @@ cut_type: White Fish
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 1
+culinary_groups: [B, C, D]
 -->
 # Flounder × Oven Bake — Recipe Temperature Research
 
-> **Three fetched sources in three traditions — Russian, Danish and Turkish — and two of them give an
-> oven setting but no core reading.** Oven baking a whole flounder is a northern European and
-> Levantine household method, and each of these sources treats the oven as a way to cook the fish
-> unattended rather than to hit a number. Culinary groups D (Russian, Danish) and C (Turkish) are
-> represented; **A and B are absent**.
+> **Five fetched sources in four traditions — Russian, Danish, Turkish and American — and two of
+> them give a core reading.** Oven baking a whole or filleted flounder is a northern European,
+> Levantine and North American household method. Culinary groups B (American), C (Turkish) and D
+> (Russian, Danish) are represented; **Group A is absent**.
 
 ## Cut profile
 
@@ -119,20 +119,78 @@ grad: massan är liten, skinnet håller lite värme och fisken serveras direkt f
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+## Temperature consensus
 
-Three sources, three traditions, two culinary groups (D Russian, D Danish, C Turkish) and **zero
-numeric sources**: the Russian source gives an oven setting and a hard half-hour ceiling, the Danish
-one 180 °C for 15–20 minutes, the Turkish 200 °C for 15–20 minutes. None states a core or serving
-temperature, so `## Temperature consensus` is not opened.
+Five sources in four traditions and three culinary groups (D Russian, D Danish, C Turkish, B
+American) meet the collection floor. **Two sources state a core reading**: Bake It With Love gives
+145 °F (63 °C) at 425 °F (218 °C) for 15 minutes, and Berly's Kitchen gives 140–145 °F (60–63 °C)
+at 325 °F for 15–20 minutes. The other three give oven settings and time only.
 
-The three settings still disagree in a way worth recording, because they bracket what a thin fish can
-take. At 180 °C with a cream sauce over it, the Danish fish is in the oven for 15–20 minutes and is
-protected by the liquid; at 200 °C with only a vegetable bed, the Turkish fillets take the same time;
-at 220 °C a whole fish on bare paper takes 30 minutes and the source warns that anything longer dries
-it out — and a reader reports that at 25 minutes it is already falling apart. For a cut whose *well
-done* band runs 60–68 °C, that spread says the oven is being used as a timer, not as a thermostat:
-the fish crosses the band at some unknown point inside the window and the sources watch the skin.
+| Source | Country | Method notes | Pull temp |
+|---|---|---|---|
+| Bake It With Love (Angela Latimer) | USA | panko-parmesan fillets, 425 °F / 218 °C, 15 min | 145 °F (63 °C) |
+| Berly's Kitchen (Kimberly Vargo) | USA | lemon-garlic butter fillets, 325 °F, 15–20 min | 140–145 °F (60–63 °C) |
+| Gastronom.ru | Russia | whole fish, 220 °C, 5 + 25 min | none — half-hour ceiling |
+| Simfisch.de | Denmark | whole fish in mustard-cream sauce, 180 °C, 15–20 min | none — time only |
+| Turkish Food & Recipes | Turkey | fillets on vegetables, 200 °C, 15–20 min | none — light golden |
+
+The settings bracket what a thin fish can take. At 180 °C with a cream sauce over it, the Danish fish
+is in the oven for 15–20 minutes; at 200 °C with only a vegetable bed, the Turkish fillets take the
+same time; at 220 °C a whole fish on bare paper takes 30 minutes and the source warns that anything
+longer dries it out; the American cards use 325 °F for 15–20 minutes or 425 °F for 15 minutes and
+both pull at 140–145 °F / 63 °C. That places the American fillets at the low end of the cut's
+*well done* band (60–68 °C); the other sources leave the crossing point unknown.
+
+### 4. Panko-Crusted Baked Flounder (American, Angela Latimer / Bake It With Love)
+**Inspired by**: Angela Latimer, "Panko-Crusted Baked Flounder", Bake It With Love, published 2021-11-04, updated 2023-12-28; https://bakeitwithlove.com/baked-flounder/ (fetched 2026-12-18, HTTP 200). *A panko and Parmesan crust over flounder fillets at 425 °F, pulled at 145 °F.*
+**Tradition**: American home cooking — **Culinary Group B** (American).
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 15 min · **Rest**: none
+
+**Ingredients**
+- 2 lbs flounder fillets, thawed if frozen
+- 1/2 cup Panko breadcrumbs
+- 1/2 cup grated Parmesan cheese
+- 1 1/2 tablespoons extra-virgin olive oil
+- Salt and pepper, to taste
+- Lemon wedges, to serve
+
+**Method**
+1. Preheat the oven to **425 °F (218 °C)** and pat the fillets thoroughly dry with paper towel.
+2. Place the fillets on a parchment-lined baking sheet and season with salt and pepper.
+3. Mix the panko, Parmesan and olive oil in a small bowl until the crumbs are slightly moistened; sprinkle over the fillets.
+4. Bake in the centre of the oven for **15 minutes**, or until the fish reaches **145 °F (63 °C)** and is opaque and flaky.
+5. Probe: insert into the thickest part of the centre fillet at 15 minutes.
+6. Pull temperature: **145 °F (63 °C)** (USDA safety figure the source cites).
+7. Serve immediately with lemon wedges. Final serving temperature: not stated by source.
+
+---
+
+### 5. Baked Flounder with Lemon Garlic Butter (American, Kimberly Vargo / Berly's Kitchen)
+**Inspired by**: Kimberly Vargo, "Baked Flounder Recipe", Berly's Kitchen, published 2021-01-31, updated 2026-09-05; https://www.berlyskitchen.com/baked-flounder/ (fetched 2026-12-18, HTTP 200). *Thin fillets baked low at 325 °F in lemon-garlic butter and pulled at 140–145 °F.*
+**Tradition**: American home cooking — **Culinary Group B** (American).
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 20 min · **Rest**: none
+
+**Ingredients**
+- 4 tablespoons unsalted butter, melted
+- 2 tablespoons freshly squeezed lemon juice
+- 2 teaspoons garlic cloves, minced
+- 1/2 teaspoon salt, or to taste
+- 1/4 teaspoon black pepper
+- 1/4 teaspoon onion powder
+- 1 lb flounder fillets, patted dry
+- 1/2 teaspoon smoked paprika
+- Fresh parsley and lemon, to serve
+
+**Method**
+1. Preheat the oven to **325 °F** and butter a 9 × 13-inch baking dish.
+2. Whisk the butter, lemon juice, garlic, onion powder, salt and pepper in a small bowl.
+3. Lay the fillets in the dish, pour the lemon-garlic butter over them and sprinkle with smoked paprika.
+4. Bake **15–20 minutes** (a few minutes more for thick fillets), until the fish flakes easily and reaches **140–145 °F (60–63 °C)** on an instant-read thermometer.
+5. Probe: insert into the centre of the thickest fillet at 15 minutes.
+6. Pull temperature: **140–145 °F (60–63 °C)**.
+7. Garnish with parsley and lemon and serve hot. Final serving temperature: not stated by source.
+
+---
 
 ## What makes this method special
 
@@ -147,28 +205,25 @@ pan gives, with no crust at all — a method for a whole fish and a tray, not fo
 
 ## Summary
 
-Oven baking suits flounder when the fish is whole and the cook wants to put it in and leave it: a bed
-of vegetables or a cream sauce keeps the thin flesh from drying, and fifteen to thirty minutes at 180
-to 220 °C is the whole technique. The price is the crust and any precision — the top fillet and the
-tail reach doneness at different moments and no fetched source measures either. It is the method for
-a whole fish on a weekday, not for the moment when the fish must be exact.
+Oven baking suits flounder when the fish is whole or in thin fillets and the cook wants to put it in
+and leave it: a bed of vegetables, a butter sauce or a panko crust keeps the thin flesh from drying.
+Five sources in four traditions now meet the collection floor, and two American cards state a pull
+of 140–145 °F (60–63 °C) while the Russian, Danish and Turkish cards cook by time and appearance.
+Group A is still absent.
 
 ## Collection status and search log
 
-- **Created 2026-12-08.** Three recipes fetched and read in full (HTTP 200): gastronom.ru (Russian),
-  simfisch.de (Danish classic), turkishfoodandrecipes.com (Turkish).
-- **Searched in the language of each cuisine:** Russian (*камбала в духовке*, *камбала в фольге*),
-  Turkish (*fırında dil balığı*, *pisi balığı fırında*), German and Danish (*gebackene Flunder*,
-  *bagt skrubbe*), Swedish (*ugnsbakad flundra*), Finnish (*kampela uunissa*), English (*baked
-  flounder*).
-- **Examined and not used:** iamcook.ru (Камбала в духовке в фольге) and cookinero.com are both real
-  cards but Russian and "European" respectively; the leaf already has a Russian source, and cookinero
-  carries no named author or national kitchen. food.com, allrecipes.com and recipes.net are excluded
-  as anonymous aggregators under the collection ToR. thepompeople.com (crumb-topped baked flounder,
-  425 °F) is an American shop recipe and was left for a later Group B record rather than counted now.
-- **Culinary groups represented:** D (Russian, Danish), C (Turkish). **Groups A and B are absent** —
-  no Chinese, Japanese, Korean, British, French or Italian oven-baked flounder recipe was fetched in
-  this pass. That is a searched negative, not a wall.
-- **Numeric sources:** **0.** **No `## Temperature consensus` is opened.**
+- **Created 2026-12-08; updated 2026-12-18.** Five recipes fetched and read in full (HTTP 200): gastronom.ru (Russian), simfisch.de (Danish classic), turkishfoodandrecipes.com (Turkish), bakeitwithlove.com and berlyskitchen.com (both American).
+- **Searched 2026-12-18:** English (*baked flounder recipe*, *baked flounder internal temperature*), Japanese/Chinese/Korean and other pages were checked. English returned Bake It With Love and Berly's Kitchen (accepted, Group B, both numeric) plus Killing Thyme, Wild Game & Fish, Cucina by Elena and other American cards not needed.
+- **Examined and not used:** iamcook.ru and cookinero.com (no named author or national kitchen); food.com, allrecipes.com and recipes.net (anonymous aggregators); thepompeople.com and the additional American cards found this pass (Group B duplicates); no qualifying Group A oven-baked flounder card was fetched.
+- **Culinary groups represented:** B (American), C (Turkish), D (Russian, Danish). **Group A is absent.**
+- **Numeric sources:** 2 (Bake It With Love 145 °F / 63 °C; Berly's Kitchen 140–145 °F / 60–63 °C); 3 non-numeric.
 
-> ⚠️ **COLLECTION GATE NOT MET (3 of 4 sources, 3 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-08. A Group A or B source is the next record this leaf needs.
+## Limits
+
+- Only 2 of 5 records give an internal temperature; both are American fillet recipes.
+- Group A is absent; Groups C and D have one or two records each.
+- The 220 °C Russian whole-fish record gives a half-hour ceiling rather than a core figure.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, 4 traditions, 3 groups (B, C, D); 2 numeric sources.** Collection gate met; analysis gate not met (2 of 3 numeric sources). Verified 2026-12-18.

@@ -6,6 +6,10 @@ name: Flounder × Steam
 category: fish
 meat: white_fish
 cut_type: White Fish
+rest_time_min: 0
+rest_time_max: 2
+carryover_temp_c: 1
+culinary_groups: [A, B, C]
 -->
 # Flounder × Steam — Recipe Temperature Research
 
@@ -136,6 +140,35 @@ Flundra är en mager, delikat plattfisk med söt, mild vit fiskkött och en tunn
 
 ---
 
+### 5. Sebzeli Dil Balığı Buğulama (Turkish, Lezzet)
+**Attribution**: Lezzet, "Sebzeli Dil Balığı Buğulama", published 2016-10-12, updated 2025-12-07; https://lezzet.com.tr/yemek-tarifleri/salata-ve-meze-tarifleri/meze-tarifleri/sebzeli-dil-baligi-bugulama (fetched 2026-12-18, HTTP 200). *Rolled dil balığı fillets and vegetables steamed in a steamer insert over boiling water, dressed with olive oil, lemon and pul biber.*
+**Tradition**: Turkish home cooking — **Culinary Group C** (Turkish).
+**Serves**: 4 · **Prep**: 10 min + 20 min resting · **Cook**: 20 min · **Rest**: none
+
+**Ingredients**
+- 2 dil balığı fillets
+- 4–6 Brussels sprouts
+- 1 carrot
+- 7–8 broccoli pieces
+- 1 courgette
+- 1 red pepper
+- 1 coffee cup olive oil
+- 1 lemon
+- 1 teaspoon red pepper flakes (pul biber)
+- 1 teaspoon salt
+
+**Method**
+1. Cut the fillets in half lengthways, sprinkle with salt, roll them up and pin with toothpicks; rest about 20 minutes.
+2. Trim the Brussels sprouts in a cross and soak in water; grate the carrot and slice the courgette and pepper finely.
+3. Put the fish rolls on the steamer insert, scatter the carrot, broccoli, Brussels sprouts, courgette and pepper over them and sprinkle with salt.
+4. Fill the pot with water just below the steamer insert, cover and steam over medium heat about **20 minutes**, until the fish and vegetables are tender; add hot water if it runs dry.
+5. Mix the olive oil, lemon juice, salt and red pepper flakes and pour over the steamed fish and vegetables; serve.
+6. Probe: insert through a fish roll into the thickest part.
+7. Pull temperature: not stated by source; the cue is that the fish and vegetables are tender.
+8. Final serving temperature: not stated by source.
+
+---
+
 ## Temperature consensus
 
 | Source | Country | Method notes | Pull temp |
@@ -144,8 +177,9 @@ Flundra är en mager, delikat plattfisk med söt, mild vit fiskkött och en tunn
 | 196 Flavors | Thailand/France | Bamboo steamer, 15 min | 60°C / 140°F |
 | Viet World Kitchen | Vietnam/USA | Microwave steam, flounder explicitly, 3–5 min | 60°C / 140°F |
 | Chefkoch.de | Germany | Steam oven (Dampfgarer), 25–30 min, flatfish | 60°C / 140°F |
+| Lezzet (Turkish) | Turkey | Steamer insert over boiling water, rolled fillets, 20 min | none — tender cue |
 
-All four sources converge on 60°C pull. The wide range of steam times (3–30 min) reflects differences in equipment and fish thickness, not differences in target temperature. The probe removes this ambiguity completely.
+The four earlier records converge on a 60 °C pull; the 2026-12-18 Turkish record gives no internal temperature and relies on tenderness after about 20 minutes of steaming. The wide range of steam times (3–30 min) reflects differences in equipment and fish thickness. The earlier records were accepted as written and not re-fetched.
 
 ## What makes this method special
 
@@ -153,6 +187,24 @@ Steaming is arguably the optimal method for flounder: the fish's extreme thinnes
 
 ## Summary
 
-Steaming is widely used for flounder across Chinese, Vietnamese, Thai and German traditions. All four sources pull at 60°C, use aromatic additions to perfume the delicate flesh, and serve immediately. The extreme flatness of flounder is an advantage — steam reaches the centre quickly regardless of method.
+Steaming is widely used for flounder across Chinese, Vietnamese, Thai, German and Turkish traditions.
+The four earlier sources record a 60 °C pull; the new Turkish card steams rolled fillets and
+vegetables over boiling water for about 20 minutes and judges by tenderness, with no internal
+figure. The extreme flatness of flounder is an advantage — steam reaches the centre quickly whatever
+the equipment.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31. 4 source recipes (CN / TH / VN–CN / DE); cut profile is method-specific; temperature consensus 60°C; probe insert step present in each recipe; all mandatory sections present. Groups A (East/SE Asian) and B (Western European/North American) represented. Flounder is named explicitly in recipe 1 (woksoflife.com) and recipe 3 (vietworldkitchen.com).
+## Collection status and search log
+
+- **Created before 2026-12-08; updated 2026-12-18.** The four earlier records were accepted as written and not re-fetched. One new recipe was fetched and read in full (HTTP 200) on 2026-12-18: lezzet.com.tr (Turkish).
+- **Searched 2026-12-18:** Turkish (*dil balığı buğulama tarifi*), Danish (*dampet skrubbe*, *ovndampet skrubbe*), Swedish (*ångkokt flundra*), Finnish (*höyrytetty kampela*), English and Japanese pages were checked. Turkish returned Lezzet (accepted, Group C); Danish returned Sjællands Spisekammer "Hel ovndampet skrubbe" (oven-baked at 190 °C despite the name, so not counted here); Japanese returned Kikkoman steamed flounder (Group A, not needed).
+- **Examined and not used:** Sjællands Spisekammer (oven-baked, not steamed); Kikkoman (Group A duplicate); RNZ Carolyn King and ATK (Group B duplicates); America's Test Kitchen card gives no numeric figure; Lidl foil-pouch recipe (brand page); several Turkish fish buğulama pages use sea bass or generic fish, not dil balığı.
+- **Culinary groups represented:** A (Chinese, Thai, Vietnamese/Chinese, Japanese not counted), B (German), C (Turkish). **Group D is absent.**
+- **Numeric sources:** 4, all earlier records at 60 °C; new record non-numeric.
+
+## Limits
+
+- Group D is absent; the Danish oven-steam card turned out to be an oven bake and was not counted.
+- Only the four earlier records give a numeric pull (60 °C, accepted as written and not re-fetched); the new Turkish record gives no internal temperature.
+- The Turkish recipe is a covered-pot steam insert over boiling water, a different equipment class from bamboo steamers and steam ovens.
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, 3 groups (A, B, C); 4 numeric sources (earlier records, not re-fetched).** Collection gate met; Group D absent. Verified 2026-12-18.
