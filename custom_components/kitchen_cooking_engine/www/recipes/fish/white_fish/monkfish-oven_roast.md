@@ -39,6 +39,7 @@ eller ett foliepaket — eftersom köttet inte bryner sig själv.
 
 ### 1. Ugnsbakad marulksfilé med potatispuré — Köket.se / Martin Persson (Sweden)
 **Inspired by**: https://www.koket.se/martin_persson/huvudratter/fisk_och_skaldjur/ugnsbakad_marulksfile_med_potatispure (fetched 2026-10-26). Köket.se recipe by Martin Persson from *Halv åtta hos mig*; the site notes the recipes come from amateur cooks and does not vouch for them. **Culinary Group D**.
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
 **Serves**: 4 · **Prep**: not stated · **Cook**: not stated · **Rest**: none stated
 
 **Ingredients**
@@ -58,6 +59,7 @@ eller ett foliepaket — eftersom köttet inte bryner sig själv.
 
 ### 2. Ugnsbakad marulk med citronsmör — Mårtenssons Kök (Sweden)
 **Inspired by**: https://www.martenssonskok.se/2014/09/ugnsbakad-marulk-med-citronsmor-och.html (fetched 2026-10-26). A Swedish home-cooking blog written by two named authors. **Culinary Group D**.
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
 **Serves**: 2 · **Prep**: 20 min brine + searing · **Cook**: 20–30 min · **Rest**: none stated
 
 **Ingredients**
@@ -80,6 +82,7 @@ eller ett foliepaket — eftersom köttet inte bryner sig själv.
 
 ### 3. Sandefjordsås och marulk — Lagat & Klart / Andreas Domeij (Sweden/Norway)
 **Inspired by**: https://lagatochklart.nu/recept/sandefjordsas-och-marulk (fetched 2026-10-26), published 2020-08-24 and tagged Norwegian. **Culinary Group D**.
+**Tradition**: Swedish/Norwegian home cooking — **Culinary Group D** (Swedish/Norwegian).
 **Serves**: 5 · **Prep**: not stated · **Cook**: ~50 min · **Rest**: none stated
 
 **Ingredients**
@@ -98,6 +101,7 @@ eller ett foliepaket — eftersom köttet inte bryner sig själv.
 
 ### 4. Rana pescatrice al forno (Lotte au four) — GialloZafferano / Sebastian Fitarau (Italy)
 **Inspired by**: https://www.giallozafferano.fr/recettes/lotte-au-four.html (Italian original: ricette.giallozafferano.it/Rana-pescatrice-al-forno.html), published 2025-11-04 by Sebastian Fitarau (fetched 2026-12-08, HTTP 200). *Wrapped in lard and seared first, then 20 minutes in a fan oven — the Italian answer to the same browning problem, with a fat the Nordic records do not use.* **Culinary Group B**.
+**Tradition**: Italian home cooking — **Culinary Group B** (Italian).
 **Serves**: 4 · **Prep**: 30 min · **Cook**: 30 min · **Rest**: none stated
 
 **Ingredients**
@@ -120,6 +124,7 @@ eller ett foliepaket — eftersom köttet inte bryner sig själv.
 
 ### 5. Lotte cuisson au four — Toqués 2 Cuisine / Chantal (France)
 **Inspired by**: https://www.toques2cuisine.com/2023/12/lotte-cuisson-au-four.html, published 2023-12-29 by Chantal (fetched 2026-12-08, HTTP 200). *A covered dish for the first half and uncovered for the second, with citrus and coriander — a French home treatment written after buying a whole lotte in Lagos market.* **Culinary Group B**.
+**Tradition**: French home cooking — **Culinary Group B** (French).
 **Serves**: 2 · **Prep**: 15 min · **Cook**: 30 min · **Rest**: none stated
 
 **Ingredients**
@@ -142,6 +147,7 @@ eller ett foliepaket — eftersom köttet inte bryner sig själv.
 
 ### 6. Rape al horno 'A Taberna' — Divina Cocina / Pati Ventana (Spain)
 **Inspired by**: https://www.divinacocina.es/rape-al-horno, a recipe from the restaurant A Taberna in Ourense published by Pati Ventana (fetched 2026-12-08, HTTP 200). *Seared for no more than two minutes a side, then finished on a potato base under an American sauce — the Spanish restaurant version of the same two-stage idea.* **Culinary Group B**.
+**Tradition**: Spanish restaurant cooking — **Culinary Group B** (Spanish).
 **Serves**: 2–3 · **Prep**: 15 min · **Cook**: 20 min · **Rest**: none stated
 
 **Ingredients**
@@ -233,4 +239,19 @@ recommended doneness, and the one kitchen that went higher says the lower number
   pan, grill or pot cooking, not oven roasting.
 - **Numeric sources:** **3** of 6 (46 °C, 50 °C, 52 °C), plus one non-numeric reference band.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-08. Six records in three traditions (D ×3, B ×3), three numeric sources and a published reference band, consensus table with the non-numeric records as comparators, method-specific profiles in both languages, probe steps in every recipe, `recommended_doneness` identified with rationale. Groups A and C remain absent and are recorded as a searched negative in this leaf's search log.
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-18. Six records in three traditions (D ×3, B ×3), three numeric sources and a published reference band, consensus table with the non-numeric records as comparators, method-specific profiles in both languages, probe steps in every recipe, `recommended_doneness` identified with rationale. Groups A and C remain absent and are recorded as a searched negative in this leaf's search log.
+
+## Limits
+
+- Groups A and C are absent; the leaf holds Groups B (Italian, French, Spanish) and D (Swedish ×2, Swedish/Norwegian).
+- Only 3 of 6 records are numeric (46 °C, 50 °C, 52 °C), all Nordic; the Italian, French and Spanish records give no internal temperature.
+- The Spanish restaurant record (Divina Cocina) sears first, then bakes on potato; the Italian record wraps in lard and sears first (hybrid boundary labels kept).
+- Earlier records were accepted as written and not re-fetched.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Turkish/Arabic | `fener balığı fırında`, `monkfish baked` | no qualifying Group C oven recipe found |
+| Japanese/Korean/Chinese | `アンコウ オーブン`, `아귀 오븐`, `鮟鱇 烤` | no qualifying Group A oven recipe found |
+| English/Nordic | `baked monkfish recipe`, `marulk i ugn` | existing records and repeats only |

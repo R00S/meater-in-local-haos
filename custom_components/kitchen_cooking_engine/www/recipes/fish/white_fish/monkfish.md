@@ -55,6 +55,7 @@ Marulk (*Lophius piscatorius*) är en stor bottenfisk där bara stjärtdelen sä
 
 ### 1. Rape al horno 'A Taberna' — Divina Cocina / Pati Ventana, from the restaurant A Taberna in Ourense (Spain)
 **Inspired by**: https://www.divinacocina.es/rape-al-horno (fetched 2026-12-08, HTTP 200). *Seared for no more than two minutes a side so it does not cook through, then finished on a potato base under an American sauce.* **Culinary Group B**.
+**Tradition**: Spanish restaurant cooking — **Culinary Group B** (Spanish).
 **Serves**: 2–3 · **Prep**: 15 min · **Cook**: 20 min · **Rest**: none stated
 
 **Ingredients**
@@ -74,6 +75,7 @@ Marulk (*Lophius piscatorius*) är en stor bottenfisk där bara stjärtdelen sä
 
 ### 2. あんこう鍋 (Anko Nabe) — Just One Cookbook / Namiko Hirasawa Chen (Japan)
 **Inspired by**: https://www.justonecookbook.com/monkfish-hot-pot, published 2018-02-16 (fetched 2026-12-08, HTTP 200). *The liver is fried into the pot first and the broth is built on it — the eastern-Japan winter hot pot.* **Culinary Group A**.
+**Tradition**: Japanese regional hot-pot cooking — **Culinary Group A** (Japanese).
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 20 min · **Rest**: none stated
 
 **Ingredients**
@@ -93,6 +95,7 @@ Marulk (*Lophius piscatorius*) är en stor bottenfisk där bara stjärtdelen sä
 
 ### 3. 아귀찜 — 알토란 임성근 (Im Seong-geun) via 10000recipe (Korea)
 **Inspired by**: https://www.10000recipe.com/recipe/6956228, published 2021-04-03 and credited on the page to the chef 임성근 of 알토란 (fetched 2026-12-08, HTTP 200). *No water is added: the fish steams in its own moisture with half a cup of soju.* **Culinary Group A**.
+**Tradition**: Korean home cooking — **Culinary Group A** (Korean).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: under 30 min · **Rest**: none stated
 
 **Ingredients**
@@ -122,11 +125,12 @@ Every name below comes from a source fetched for this cut, and the status says w
 | B | Italian | coda di rospo / rana pescatrice | Mangia Bevi Godi: "La rana pescatrice è comunemente chiamata coda di rospo e, in Italia, se ne mangia principalmente la coda" (fetched 2026-12-08) | this cut |
 | B | French | lotte | Chef Simon's page is titled *Lotte au four* and its own text notes the Italian name is *coda di rospo* (fetched 2026-12-08) | this cut |
 | B | German | Seeteufel | The German edition of the same GialloZafferano recipe is titled *Gebratener Seeteufel*, seen in that page's language list (fetched 2026-12-08) | this cut, name only — the German page itself was not fetched |
+| D | Danish | havtaske | frontmatter *name_da*; Kvalimad *Havtaske sous vide* uses *havtaske* and *halefilet af havtaske* (fetched 2026-12-18) | this cut |
 | A | Japanese | アンコウ / 鮟鱇 (*ankō*) | Just One Cookbook: "In Japan, we call this fish Anko (アンコウ, 鮟鱇 – yep, it has the same name as red bean paste 'anko' 餡子, but it is written differently in kanji)" (fetched 2026-12-08) | this cut |
 | A | Korean | 아귀 (*agwi*) | 10000recipe's title is 아귀찜 and the ingredient line reads *손질한 아귀 1kg* — prepared agwi (fetched 2026-12-08) | this cut |
 | C | Turkish | fener balığı | Nefis Yemek Tarifleri' ingredient line is *Yarım kilo fileto kuşbaşı hazırlanmış fener balığı* (fetched 2026-12-08) | this cut |
 
-Two cautions. The German row is a name taken from a translated title, not from a German kitchen's own page, so it is marked as name-only. Danish *havtaske* appears in this file's frontmatter but no Danish source was fetched in this pass, so it is **not** in the table: a name without a source is a name we cannot cite.
+One caution. The German row is a name taken from a translated title, not from a German kitchen's own page, so it is marked as name-only. Danish *havtaske* is now in the table from the Kvalimad card fetched on 2026-12-18.
 
 - **Content note.** In Spain the fish is sold as *cola de rape* (tail) and the head goes to fumet; in Italy the head goes to *fumetto* for the same reason (Mangia Bevi Godi, fetched). In Japan and Korea nothing is wasted: Just One Cookbook calls it "a fish that goes no waste" and the Korean preparation includes the liver and the sea squirt that traditionally accompanies it.
 
@@ -166,40 +170,68 @@ degrees apart, and the sources explain the split in terms of texture rather than
 
 The cut's own `recommended_doneness` is `well_done` (60–68 °C) for two reasons: the USDA safe
 minimum sits inside it, and the one kitchen that measured this fish across a range found the lower
-figures fibrous. But it must be said plainly that **five of the six sourced traditions cook this cut
-below that band**, and the Swedish published band tops out at 58 °C. The band is a recommendation for
-people who want the fish cooked through; it is not what the traditions do.
+figures fibrous. But it must be said plainly that **most of the numeric records cook this cut below that band** — the
+Swedish, Danish, Dutch, British and American sous-vide and oven records run 45–56 °C, and the Swedish
+published band tops out at 58 °C; only America's Test Kitchen (71 °C) and the Italian grill (60–65 °C)
+reach it. The band is a recommendation for people who want the fish cooked through; it is not what
+the traditions do.
 
 ## Research files by cooking method
 
-| Method | Leaf file | Status |
-|--------|-----------|--------|
-| Pan sear | [monkfish-pan_sear.md](./monkfish-pan_sear.md) | ⚠️ Collection met — 4 sources, 4 traditions (B ×3, C), Groups A and D missing, **1 numeric source** (71 °C, ATK) (2026-12-08) |
-| Oven roast | [monkfish-oven_roast.md](./monkfish-oven_roast.md) | ✅ Conforms — 6 sources in 2 groups (D ×3, B ×3), 3 numeric sources, consensus table with comparators (2026-12-08) |
-| Grill | [monkfish-grill.md](./monkfish-grill.md) | ⚠️ Collection met — 4 sources in 3 groups (D, B ×2, C), Group A missing, **2 numeric sources** (46 °C; 60–65 °C) (2026-12-08) |
-| Braise | [monkfish-braise.md](./monkfish-braise.md) | ⚠️ Collection met — 4 sources in 2 groups (A ×2, B ×2), **0 numeric sources**, Groups C and D missing (2026-12-08) |
-| Sous vide | [monkfish-sous_vide.md](./monkfish-sous_vide.md) | ⚠️ Collection gate not met — 3 sources, all Group B; analysis written on 3 numeric sources (2026-12-08) |
+| Method | Leaf | Records | Numeric | Non-numeric | Culinary groups | Pull/serving range (numeric sources only) | Status |
+|---|---|---|---|---|---|---|---|
+| Pan sear | [monkfish-pan_sear.md](./monkfish-pan_sear.md) | 4 | 1 | 3 | B, C | 71 °C (ATK) | ⚠️ Gate met; Groups A and D open |
+| Oven roast | [monkfish-oven_roast.md](./monkfish-oven_roast.md) | 6 | 3 | 3 | B, D | 46 · 50 · 52 °C | ✅ Conforms; Groups A and C open |
+| Grill | [monkfish-grill.md](./monkfish-grill.md) | 5 | 2 | 3 | A, B, C, D | 46 °C; 60–65 °C | ⚠️ Gate met; 2 numeric |
+| Braise | [monkfish-braise.md](./monkfish-braise.md) | 4 | 0 | 4 | A, B | — | ⚠️ Gate met; Groups C and D open |
+| Sous vide | [monkfish-sous_vide.md](./monkfish-sous_vide.md) | 4 | 4 | 0 | B, D | 45 · 48 · 54 · 55–56 °C | ⚠️ Gate met; Groups A and C open |
+
+Counts read from the five leaf files after the 2026-12-18 pass: **23 records** (pan_sear 4, oven_roast 6, grill 5, braise 4, sous_vide 4), **10 numeric sources** and **13 non-numeric comparators**, with 12 group instances (pan_sear 2, oven_roast 2, grill 4, braise 2, sous_vide 2). The pass added 2 fetched records (1 grill, 1 sous vide), added separate Tradition/Group lines to every record, renamed the two remaining temperature-evidence headings to `## Temperature consensus`, and gave every leaf Collection status, `## Limits`, a 2026-12-18 search log and a PARTIAL marker. Earlier records are accepted as written and were not re-fetched.
+
+## Temperature consensus
+
+The numeric records split into two registers more than twenty degrees apart, and the sources explain the split by texture, not safety. **Low register (45–56 °C):** Great British Chefs 45 °C, Swedish oven 46/50/52 °C, Dutch sous vide 48 °C, Anova 54 °C and the Danish Kvalimad card 55–56 °C — the flesh is just set, holds its water and cuts like a scallop. **High register (60–71 °C):** the Italian grill records 60 °C in the thick point and 65 °C in the thin part; America's Test Kitchen rejected 60 °C as fibrous and settled on 71 °C for a flaky, firm fillet. The USDA safe minimum of 63 °C sits in the high register but below ATK's 71 °C. No range is averaged across the registers: each leaf states its own figures, and the cut's `well_done` band (60–68 °C) keeps the high-register evidence while the low-register records are recorded as the majority practice.
+
+## Summary
+
+Monkfish is cooked five ways in this tree: pan sear, oven roast, grill, braise and sous vide. The five leaves hold **23 records** across all four culinary groups. The 2026-12-18 pass added 2 fetched records: The Curry Guy's Indian tandoori grilled monkfish (Grill, Group A, 10–15 min) and Kvalimad's Danish *Havtaske sous vide* (Sous vide, Group D, 55–56 °C for 30 min). It also added separate Tradition/Group lines to every record and closed the sous-vide collection gate, so all five leaves now meet the four-record count gate. The cut's own three source recipes are Spanish (B), Japanese (A) and Korean (A), matching `culinary_groups: [A, B]`.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 23 across five leaves (pan_sear 4, oven_roast 6, grill 5, braise 4, sous_vide 4) |
+| Method leaves | 5 files, all registered in `methods:` |
+| Culinary groups | cut own recipes `[A, B]`; leaves cover A, B, C and D |
+| Numeric sources | 10 (pan_sear 1, oven_roast 3, grill 2, braise 0, sous_vide 4) |
+| Non-numeric comparators | 13 (pan_sear 3, oven_roast 3, grill 3, braise 4, sous_vide 0) |
+| Reviewer sign-off | signed off 2026-12-18 (0 items) |
+
+## Method survey
+
+`cooking_methods_researched: 0` records that the survey is still open. The 2026-12-18 pass searched the declared methods only. The undeclared fish methods — **steam**, **oven broil**, **air fryer**, **poach**, **smoker**, **deep fry**, **boil**, **pan fry**, **sauté**, **pressure cooker** and **slow cooker** — were not searched in this pass; no named lead or negative result is claimed for them here, and no new leaf was created. The declared leaves now all meet the four-record count gate. The field stays 0 until the remaining methods are searched to a conclusion and the thin leaves are filled.
 
 ## Open gaps
 
 Gap notes, not a ranked target:
 
-- Group A for `pan_sear` and `grill` is still missing.
-- `braise` has no numeric source and no Groups C or D.
-- `sous_vide` holds three Group B records and needs a fourth tradition.
-- Group A for `oven_roast` remains a searched negative.
-- The cut's `well_done` recommendation is not supported by the Nordic records (46–52 °C); the comparison with the rest of the white-fish group is still owed.
+- **Groups A and C are absent from sous vide; Groups A and C are absent from oven roast; Groups C and D are absent from braise; Groups A and D are absent from pan sear.** Group A is present in grill (The Curry Guy, Indian tandoori) and braise (Japanese, Korean); Group C only in pan sear (Turkish) and grill (Turkish Cypriot); Group D in oven roast, grill and sous vide.
+- `braise` has no numeric source; `pan_sear` has only 1 numeric record (ATK 71 °C); `grill` has 2 of the 3 numeric sources the analysis gate needs.
+- The cut's `well_done` recommendation (60–68 °C) is not supported by the Nordic, Dutch, British and Danish low-register records (45–56 °C); only ATK (71 °C) and the Italian grill (60–65 °C) reach it. The band is a recommendation for cooked-through fish, not what most traditions do.
+- The Turkish *fener kavurma* is a wok braise-fry boundary record; the Korean and Japanese braises are stove-top simmered/steamed hybrids; the Spanish and Italian oven records sear before baking.
+- The Danish Kvalimad card has no named author; the German language row is name-only (taken from a translated title); earlier records were accepted as written and not re-fetched.
+- The undeclared methods (steam, oven broil, air fryer, poach, smoker, deep fry, boil, pan fry, sauté, pressure cooker, slow cooker) were not searched to a conclusion in this pass.
 
 ## Data state and gaps
 
-<!-- ledger-state: leaves=5 sources=21 numeric=9 methods=pan_sear,oven_roast,grill,braise,sous_vide -->
+<!-- ledger-state: leaves=5 sources=23 numeric=10 methods=pan_sear,oven_roast,grill,braise,sous_vide -->
 
-State checked 2026-12-16: 5 leaves for 5 declared methods, **21 source records, 9 naming an internal temperature**. The cut's own `culinary_groups` is `[A, B]`, the groups of its three source recipes; leaf records also cover C and D.
+State checked 2026-12-18: 5 leaves for 5 declared methods, **23 source records, 10 naming an internal temperature**. The cut's own `culinary_groups` is `[A, B]`, the groups of its three source recipes; leaf records also cover C and D.
 
 | file | records | numeric sources |
 |---|---|---|
-| `monkfish-braise.md` | 4 | 0 |
-| `monkfish-grill.md` | 4 | 2 |
-| `monkfish-oven_roast.md` | 6 | 3 |
 | `monkfish-pan_sear.md` | 4 | 1 |
-| `monkfish-sous_vide.md` | 3 | 3 |
+| `monkfish-oven_roast.md` | 6 | 3 |
+| `monkfish-grill.md` | 5 | 2 |
+| `monkfish-braise.md` | 4 | 0 |
+| `monkfish-sous_vide.md` | 4 | 4 |

@@ -9,7 +9,7 @@ cut_type: White Fish
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 2
-culinary_groups: [B, C, D]
+culinary_groups: [A, B, C, D]
 -->
 # Monkfish × Grill — Recipe Temperature Research
 
@@ -41,6 +41,7 @@ tjockaste skivan, parallellt med benet om benet är kvar.
 
 ### 1. Grillad marulk med chimichurri — ISFISK (Sweden)
 **Inspired by**: https://isfisk.se/blogs/nyheter/grillad-marulk-med-chimichurri, published 2021-04-15 by the fishmonger ISFISK Stockholm (fetched 2026-12-08, HTTP 200). *Whole fish, salted for an hour, then a low grill at no more than 120 °C to a core of about 46 °C, with a hot pan or grill for colour at the end.* **Culinary Group D**.
+**Tradition**: Swedish fishmonger cooking — **Culinary Group D** (Swedish).
 **Serves**: not stated · **Prep**: 1 h brine · **Cook**: until 46 °C core · **Rest**: "let it lie a while" in foil
 
 **Ingredients**
@@ -62,6 +63,7 @@ tjockaste skivan, parallellt med benet om benet är kvar.
 
 ### 2. Coda di rospo alla griglia (o alla piastra) — Mangia Bevi Godi / Gianni Polesello (Italy)
 **Inspired by**: https://www.mangiabevigodi.it/coda-di-rospo-alla-griglia, published 2018-06-19 by Gianni Polesello (fetched 2026-12-08, HTTP 200). *A Venetian mixed-grill classic, and the only record here that names two core readings for the same fish: 60 °C in the thickest point, 65 °C in the thinner one.* **Culinary Group B**.
+**Tradition**: Italian grilling — **Culinary Group B** (Italian).
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 10 min · **Rest**: none stated
 
 **Ingredients**
@@ -84,6 +86,7 @@ tjockaste skivan, parallellt med benet om benet är kvar.
 
 ### 3. Grillade of monkfish tail with roasted red pepper sauce and olive oil mash — BBC Food / Rick Stein (UK)
 **Inspired by**: https://www.bbc.co.uk/food/recipes/grillade_of_monkfish_52256, from *Rick Stein's Cornwall*, published 2022-01-11 (fetched 2026-12-08, HTTP 200). *No temperature at all: the fish goes on a barbecue heated 40 minutes ahead and comes off after about ten minutes of regular turning.* **Culinary Group B**.
+**Tradition**: British home cooking — **Culinary Group B** (British).
 **Serves**: 2 · **Prep**: under 30 min · **Cook**: 30–60 min · **Rest**: none stated
 
 **Ingredients**
@@ -106,6 +109,7 @@ tjockaste skivan, parallellt med benet om benet är kvar.
 
 ### 4. Monkfish, citrus, urfa chilli dressing and coriander — Great British Chefs / Selin Kiazim (Turkish Cypriot)
 **Inspired by**: https://www.greatbritishchefs.com/recipes/grilled-monkfish-citrus-caramel-recipe, published 2019-07-18 by Selin Kiazim, whose cooking draws on her Turkish Cypriot heritage (fetched 2026-12-08, HTTP 200). *Four to five minutes a side over grey coals, then a ten-minute rest — the longest rest in the leaf.* **Culinary Group C**.
+**Tradition**: Turkish Cypriot chef cooking — **Culinary Group C** (Turkish Cypriot).
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 8–10 min · **Rest**: 10 min
 
 **Ingredients**
@@ -126,16 +130,50 @@ tjockaste skivan, parallellt med benet om benet är kvar.
 
 ---
 
+### 5. Grilled Monkfish with Vegetables (Tandoori Monkfish) — The Curry Guy / Dan Toombs (UK)
+**Inspired by**: https://greatcurryrecipes.net/2012/10/12/an-easy-monkfish-duo/, published 2012-10-12, modified 2025-04-09, by Dan Toombs (fetched 2026-12-18, HTTP 200). *Monkfish and vegetables marinated in yoghurt and Indian spices, skewered and charred in a tandoor or over charcoal for 10–15 minutes, basted with ghee.*
+**Tradition**: Indian tandoori cooking — **Culinary Group A** (Indian; British publication).
+**Serves**: 4 · **Prep**: 15 min + 20 min marinade · **Cook**: 10–15 min · **Rest**: none
+
+**Ingredients**
+- 750 g monkfish tail, cut into large bite-sized pieces
+- Salt and pepper to taste
+- 1 red onion, quartered and divided into petals
+- ½ green bell pepper, cut to similar size
+- ½ red bell pepper, cut to similar size
+- 3 tbsp coriander (cilantro), finely chopped
+- 1 tbsp Kashmiri chilli powder
+- 1 tbsp ground coriander
+- 1 tbsp ground cumin
+- 1½ tbsp toasted gram flour
+- 2 tbsp garlic and ginger paste
+- Juice of 1 lemon
+- 3 tbsp Greek yoghurt, whisked
+- 3 tbsp melted ghee
+- Flaky salt, 2 limes quartered
+
+**Method**
+1. Toast the gram flour in a dry frying pan over medium heat until fragrant and a couple of shades darker; set aside.
+2. Season the monkfish with salt and pepper, then whisk all the marinade ingredients together until smooth.
+3. Coat the monkfish, peppers and onion in the marinade and leave for about 20 minutes (or cook straight away).
+4. Set up a barbecue for direct heat, or prepare a tandoor; skewer the marinated fish and vegetables. For a tandoor, push a half potato onto each skewer end to stop the pieces sliding into the fire.
+5. Cook for **10–15 minutes**, turning the skewers from time to time for an even cook. When the fish is almost cooked, baste with the melted ghee; some ghee dripping into the fire is intended to smoke the fish.
+6. Season with flaky salt and serve with lime wedges. In a comment reply the author says the fish itself takes only about 6–7 minutes depending on the size of the chunks.
+7. **Pull temperature: not stated by source** — charred outside and cooked through, with a 10–15 minute time cue. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
 |-----------|------------------------|--------------------|
 | Swedish (D) | just-set, sliceable | **46 °C / 115 °F** (core at pull) |
 | Italian (B) | cooked through, still moist | **60 °C / 140 °F** in the thick point (65 °C in the thin part) |
+| Indian (A) | charred and cooked through | no figure — 10–15 min, or 6–7 min in the author's comment |
 
 Two numeric sources, not the three the analysis gate requires, so this is not a consensus table in
 the ToR sense — it is the leaf's whole numeric evidence, listed in the required shape so the gap is
-visible. British and Turkish Cypriot records carry no numbers at all. Across the two numbers the
+visible. British, Turkish Cypriot and Indian records carry no numbers at all. Across the two numbers the
 range is **46–65 °C**, a spread of 19 degrees on one species by one method; the Swedish record uses a
 **low grill, no hotter than 120 °C**, and holds the fish there until the core reaches 46 °C, which
 produces a tail that is just set and slices like lobster. The Italian record grills hard — 4–5
@@ -160,11 +198,11 @@ cosmetic on a grill either; left on, it contracts over the bars and lifts the fl
 
 ## Summary
 
-Four traditions grill this cut, and the numbers they give are 19 degrees apart. The Swedish fishmonger
+Five traditions grill this cut, and the numbers they give are 19 degrees apart. The Swedish fishmonger
 holds the grill at or below 120 °C to a 46 °C core and finishes with a hot pan for colour; the Italian
 Venetian card grills hard for four to five minutes a side and measures 60 °C in the thick point; the
-British and Turkish Cypriot chefs use no thermometer and judge by firmness and bar marks, with rests of
-nothing and ten minutes respectively. Grilling flatters the cut's density — it will not fall apart on
+British, Turkish Cypriot and Indian cooks use no thermometer and judge by firmness, bar marks or time,
+with rests of nothing, ten minutes and nothing respectively. Grilling flatters the cut's density — it will not fall apart on
 the bars — but it gives the cook the least control of the centre of any method here, so probe the
 thickest point and expect the thin end to be ahead of it.
 
@@ -183,9 +221,35 @@ thickest point and expect the thin end to be ahead of it.
   manufacturer's card rather than a kitchen's; portugalresident.com's baked/BBQ monkfish (a column
   recipe, no quantities for the fish, and the parcel method is closer to baking); greatcurryrecipes.net
   (blocked, HTTP 403).
-- **Culinary groups represented:** D (Swedish), B (Italian, British), C (Turkish Cypriot). **Group A
-  is absent** — no Japanese, Korean or Chinese grilled monkfish page with a readable recipe was found
-  in this pass; the Japanese material found is hot pot, and it sits in `monkfish-braise.md`.
-- **Numeric sources:** **2** of 4 (46 °C; 60–65 °C). Below the three the analysis gate needs.
+- **Culinary groups represented:** D (Swedish), B (Italian, British), C (Turkish Cypriot) and A
+  (Indian, The Curry Guy, fetched 2026-12-18). All four groups are now present; the Indian record is
+  a tandoor/charcoal skewer recipe from a British publication.
+- **Numeric sources:** **2** of 5 (46 °C; 60–65 °C). Below the three the analysis gate needs.
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (3 groups, 2 numeric sources).** Verified 2026-12-08. Group A and one more numeric source are what the leaf still owes.
+## Limits
+
+- All four groups are present (A, B, C, D) across five records; B has two records (Italian, British).
+- Only 2 of 5 records are numeric (46 °C; 60–65 °C) — the three others judge by firmness or time.
+- The Indian record gives no internal temperature and the author's comment narrows the fish time to
+  6–7 minutes; the Turkish Cypriot record is a chef's barbecue card, not a home tradition.
+- Earlier records were accepted as written and not re-fetched in this pass.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| English | `grilled monkfish recipe`, `tandoori monkfish recipe` | The Curry Guy grilled tandoori monkfish (accepted, Group A, Indian tradition, 10–15 min); Brian Sirois grilled monkfish (Group B duplicate, 130 °F); Faroese Seafood (Group D duplicate); NYT Hanoi-style (paywalled) |
+| Japanese/Korean/Chinese | `アンコウ 焼き`, `아귀 구이`, `鮟鱇 烤` | no qualifying Group A East Asian grilled monkfish recipe found; the Indian tandoori card closes Group A |
+| Swedish/Nordic | `marulk grillad` | repeats of ISFISK and existing Nordic leads only |
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 5 (Swedish, Italian, British, Turkish Cypriot, Indian) |
+| Culinary groups | A, B, C, D |
+| Numeric sources | 2 |
+| Non-numeric comparators | 3 |
+| Gate | Collection gate met; analysis gate not met (2 of the 3 numeric sources required) |
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, groups A–D.** Collection gate met; 2 numeric records (46 °C; 60–65 °C); one more numeric source is still owed. Verified 2026-12-18.

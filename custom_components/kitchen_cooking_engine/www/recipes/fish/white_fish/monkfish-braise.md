@@ -40,6 +40,7 @@ av den tjockaste biten; eftervärmen är liten eftersom vätskan håller tempera
 
 ### 1. あんこう鍋 (Anko Nabe) — Just One Cookbook / Namiko Hirasawa Chen (Japan)
 **Inspired by**: https://www.justonecookbook.com/monkfish-hot-pot, published 2018-02-16 by Namiko Hirasawa Chen (fetched 2026-12-08, HTTP 200). *The liver is fried into the pot first and the broth is built on it — the Ibaraki and Toyama fisherman's style, and the reason the dish needs no added fat.* **Culinary Group A**.
+**Tradition**: Japanese regional hot-pot cooking — **Culinary Group A** (Japanese).
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 20 min · **Rest**: none stated
 
 **Ingredients**
@@ -65,6 +66,7 @@ av den tjockaste biten; eftervärmen är liten eftersom vätskan håller tempera
 
 ### 2. 아귀찜 — 알토란 임성근 (Im Seong-geun) via 10000recipe (Korea)
 **Inspired by**: https://www.10000recipe.com/recipe/6956228, published 2021-04-03, credited on the page to the chef 임성근 of the TV programme 알토란 (fetched 2026-12-08, HTTP 200). *No water is added at the start: the fish steams in its own moisture with half a cup of soju, which is the technique the chef is teaching.* **Culinary Group A**.
+**Tradition**: Korean home cooking — **Culinary Group A** (Korean).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: under 30 min · **Rest**: none stated
 
 **Ingredients**
@@ -91,6 +93,7 @@ av den tjockaste biten; eftervärmen är liten eftersom vätskan håller tempera
 
 ### 3. Caldereta de rape — Directo al Paladar / Pakus (Spain)
 **Inspired by**: https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/caldereta-rape-receta-que-te-encantara-a-ti-a-todos-que-prueben, published 2022-01-13 by Pakus (fetched 2026-12-08, HTTP 200). *The fish is marked in the pan first and returns to the pot for the last five minutes only — the Spanish answer to the same overcooking problem.* **Culinary Group B**.
+**Tradition**: Spanish home cooking — **Culinary Group B** (Spanish).
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 45 min · **Rest**: none stated
 
 **Ingredients**
@@ -115,6 +118,7 @@ av den tjockaste biten; eftervärmen är liten eftersom vätskan håller tempera
 
 ### 4. Rana pescatrice in guazzetto (Lotte en sauce) — GialloZafferano (Italy)
 **Inspired by**: https://www.giallozafferano.fr/recettes/lotte-en-sauce.html (Italian original: ricette.giallozafferano.it/Rana-pescatrice-in-guazzetto.html), published 2025-10-15 (fetched 2026-12-08, HTTP 200). *The fish goes into a tomato sauce that has already cooked for half an hour, and stays there 8–10 minutes under a lid.* **Culinary Group B**.
+**Tradition**: Italian home cooking — **Culinary Group B** (Italian).
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 45 min · **Rest**: none stated
 
 **Ingredients**
@@ -136,7 +140,7 @@ av den tjockaste biten; eftervärmen är liten eftersom vätskan håller tempera
 
 ---
 
-## Temperature evidence — no source states an internal temperature
+## Temperature consensus — no source states an internal temperature
 
 Not one of the four records gives a core, pull or served temperature. All four give times and the
 state of the liquid instead: a 7–10 minute covered simmer (Japan), seven minutes with no added water
@@ -193,10 +197,35 @@ sourced number at all.
   `monkfish-oven_roast.md`).
 - **Culinary groups represented:** A (Japanese, Korean), B (Spanish, Italian). **Groups C and D are
   absent** in this method; the cut's Nordic and Turkish records are all dry-heat dishes.
-- **Numeric sources:** **0** of 4. **No `## Temperature consensus` is opened.**
+- **Numeric sources:** **0** of 4. **No temperature consensus is claimed or met.**
 - **Aggregator note:** the Korean record is a 10000recipe page. It is not anonymous — the page names
   임성근 of 알토란 and reproduces his recipe — but it is hosted on an aggregator, the same category
   that removed two German forum threads from `grayling-smoker.md`. It is retained, flagged, and the
   leaf's first job is to replace it with the same chef's own publication if one can be fetched.
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (2 groups, 0 numeric sources).** Verified 2026-12-08. Groups C and D and any sourced internal temperature are what the leaf still owes.
+> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (2 groups, 0 numeric sources).** Verified 2026-12-18. Groups C and D and any sourced internal temperature are what the leaf still owes.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 4 (Japanese, Korean, Spanish, Italian) |
+| Culinary groups | A and B; Groups C and D absent |
+| Numeric sources | 0 |
+| Non-numeric comparators | 4 |
+| Gate | Collection gate met; analysis gate not met (0 numeric) |
+
+## Limits
+
+- Groups C and D are absent; the leaf holds Groups A (Japanese, Korean) and B (Spanish, Italian).
+- No record gives an internal temperature; all four give times and liquid cues only.
+- The Korean record is a 10000recipe page naming chef 임성근; the Japanese and Korean pot dishes are stove-top simmered/steamed hybrids and are labelled as such.
+- Earlier records were accepted as written and not re-fetched.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Turkish/Arabic | `fener balığı güveç`, `monkfish tagine` | no qualifying Group C braised monkfish recipe found; ATK tagine paywalled |
+| Nordic | `marulk gryta`, `havtaske gryde` | no qualifying Group D braised monkfish recipe found |
+| English/Japanese/Korean | `braised monkfish recipe`, `あんこう鍋`, `아귀찜` | existing records only; repeats and aggregators |

@@ -40,6 +40,7 @@ ungefär två grader under folie på fem minuter.
 
 ### 1. Rape a la plancha — Directo al Paladar / Mesa Cero Chefs (Spain)
 **Inspired by**: https://www.directoalpaladar.com/recetas-de-pescados-y-mariscos/rape-a-plancha-receta-facil-pescado-perfecto-para-sarten, published 2022-10-08 by Mesa Cero Chefs y Jaime de las Heras (fetched 2026-12-08, HTTP 200). *The source's whole argument is that the second side finishes in residual heat after the gas is turned off.* **Culinary Group B**.
+**Tradition**: Spanish home cooking — **Culinary Group B** (Spanish).
 **Serves**: 1 · **Prep**: not stated · **Cook**: 10 min · **Rest**: none stated
 
 **Ingredients**
@@ -59,6 +60,7 @@ ungefär två grader under folie på fem minuter.
 
 ### 2. Pan-Roasted Monkfish with Oregano–Black Olive Relish — America's Test Kitchen (USA)
 **Inspired by**: https://www.americastestkitchen.com/recipes/11953-pan-roasted-monkfish-with-oregano-black-olive-relish, published 2019-08-06 (fetched 2026-12-08, HTTP 200). *The only source in this leaf that states a core temperature, and it is 29 °C above what the Swedish grill records in the cut's other leaves; the kitchen says why — 140 °F was fibrous and spongy for this fish.* **Culinary Group B**.
+**Tradition**: American test-kitchen cooking — **Culinary Group B** (American).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 12–16 min · **Rest**: 5 min
 
 **Ingredients**
@@ -84,6 +86,7 @@ ungefär två grader under folie på fem minuter.
 
 ### 3. Fener Kavurma — Nefis Yemek Tarifleri / Neşe'nin Sağlıklı Mutfağı (Turkey)
 **Inspired by**: https://www.nefisyemektarifleri.com/fener-kavurma, published 2015-12-22 by the contributor Neşe Sunar, updated 2025-12-23 (fetched 2026-12-08, HTTP 200). *A wok braise-fry of cubed fener balığı, ten minutes at medium heat — the Turkish home treatment of this fish, and a record that no internal temperature is used in the tradition.* **Culinary Group C**.
+**Tradition**: Turkish home cooking — **Culinary Group C** (Turkish; wok braise-fry boundary record).
 **Serves**: 2–4 · **Prep**: 5 min · **Cook**: 20 min · **Rest**: none stated
 
 **Ingredients**
@@ -106,6 +109,7 @@ ungefär två grader under folie på fem minuter.
 
 ### 4. Pan-fried monkfish with potato rosti, buttered leeks and fennel — BBC Food / Suzie Lee (UK)
 **Inspired by**: https://www.bbc.co.uk/food/recipes/pan_fried_monkfish_69541, from *Suzie Lee's Great Food Made Simple*, published 2025-01-30 (fetched 2026-12-08, HTTP 200). *The butter-baste is explicit: press the fillets flat so the edges do not curl, then spoon foaming butter over them for the second half.* **Culinary Group B**.
+**Tradition**: British home cooking — **Culinary Group B** (British).
 **Serves**: 2 · **Prep**: 20 min · **Cook**: 30–40 min · **Rest**: none stated
 
 **Ingredients**
@@ -126,7 +130,7 @@ ungefär två grader under folie på fem minuter.
 
 ---
 
-## Temperature evidence — one numeric source, so no consensus table
+## Temperature consensus — one numeric source, so no consensus claimed
 
 | Source | Tradition (group) | Stated figure | Kind of figure | Time |
 |---|---|---|---|---|
@@ -135,7 +139,7 @@ ungefär två grader under folie på fem minuter.
 | Nefis Yemek Tarifleri | Turkish (C) | none | ten minutes at medium heat | 20 min total |
 | BBC Food / Suzie Lee | British (B) | none | 6–8 min total, firm to the touch | 30–40 min total |
 
-Only one of the four states a core temperature, so `## Temperature consensus` is not opened: a range
+Only one of the four states a core temperature, so no temperature consensus is claimed: a range
 needs three numeric sources (`RECIPE_ANALYSIS_TOR.md`). The single number is a real disagreement with
 the rest of this cut's leaves rather than an outlier to be averaged away. ATK tested *downwards* from
 its usual white-fish target, found 60 °C fibrous, mealy and spongy, and moved **up** to 71 °C for
@@ -184,6 +188,31 @@ probe matters more here than in the oven.
 - **Culinary groups represented:** B (Spanish, American, British) and C (Turkish). **Groups A and D
   are absent** — no East Asian pan-fried monkfish record was fetched, and the cut's Nordic material
   is all oven, grill or sous vide.
-- **Numeric sources:** **1** of 4. **No `## Temperature consensus`.**
+- **Numeric sources:** **1** of 4. No temperature consensus is claimed.
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (2 groups, 1 numeric source).** Verified 2026-12-08. Group A and a second numeric source are the leaf's first jobs.
+> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (2 groups, 1 numeric source).** Verified 2026-12-18. Groups A and D and a second numeric source are still owed.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 4 (Spanish, American, Turkish, British) |
+| Culinary groups | B and C; Groups A and D absent |
+| Numeric sources | 1 (America's Test Kitchen 71 °C) |
+| Non-numeric comparators | 3 |
+| Gate | Collection gate met; analysis gate not met (1 of 3 numeric required) |
+
+## Limits
+
+- Groups A and D are absent; the leaf holds Groups B (Spanish, American, British) and C (Turkish).
+- Only 1 of 4 records states an internal temperature (ATK 71 °C); the other three judge by time, colour or firmness.
+- The Turkish *fener kavurma* is a wok braise-fry boundary record (cubed fish, ten minutes at medium heat) and is counted with that label.
+- Earlier records were accepted as written and not re-fetched.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| English | `pan seared monkfish recipe`, `pan fried monkfish temperature` | repeats of existing records and Group B cards; no new qualifying numeric or Group A/D source |
+| Spanish/Italian/Turkish/Greek | `rape a la plancha`, `coda di rospo in padella`, `fener balığı tava` | existing records and species pages only |
+| Japanese/Korean/Chinese/Nordic | `アンコウ ソテー`, `아귀 구이`, `marulk stekt` | no qualifying Group A or D pan-sear recipe found |

@@ -9,7 +9,7 @@ cut_type: White Fish
 rest_time_min: 2
 rest_time_max: 5
 carryover_temp_c: 0
-culinary_groups: [B]
+culinary_groups: [B, D]
 -->
 # Monkfish × Sous Vide — Recipe Temperature Research
 
@@ -37,6 +37,7 @@ vatten fisken avger.
 
 ### 1. Monkfish Wrapped in Parma Ham with Red Wine Jus, Lemon Sabayon and Cockles — Great British Chefs / Chris Horridge (UK)
 **Inspired by**: https://www.greatbritishchefs.com/recipes/monkfish-wrapped-in-parma-ham-cockles, by Chris Horridge (fetched by an earlier pass; verified again 2026-12-08). *The lowest bath in the leaf, and the only one that wraps the fish before bagging.* **Culinary Group B**.
+**Tradition**: British chef cooking — **Culinary Group B** (British).
 **Serves**: 4 · **Prep**: about 90 min including components · **Cook**: 15 min in the bath · **Rest**: 3 min
 
 **Ingredients (fish and bath stage)**
@@ -56,7 +57,8 @@ vatten fisken avger.
 ---
 
 ### 2. Sous Vide Monkfish Medallions — Anova Culinary (USA)
-**Inspired by**: https://recipes.anovaculinary.com/recipe/sous-vide-monkfish-medallions, Anova Culinary's recipe library (fetched by an earlier pass; verified again 2026-12-08). *Thirty minutes at 54 °C, then a brown-butter sear — the highest bath in the leaf.* **Culinary Group B**.
+**Inspired by**: https://recipes.anovaculinary.com/recipe/sous-vide-monkfish-medallions, Anova Culinary's recipe library (fetched by an earlier pass; verified again 2026-12-08). *Thirty minutes at 54 °C, then a brown-butter sear.* **Culinary Group B**.
+**Tradition**: American test-kitchen cooking — **Culinary Group B** (American).
 **Serves**: 2 · **Prep**: 10 min · **Cook**: 30 min in the bath · **Rest**: 2 min
 
 **Ingredients**
@@ -78,6 +80,7 @@ vatten fisken avger.
 
 ### 3. Monkfish With Prosciutto Sous Vide — Stefan's Gourmet Blog / Stefan Boer (Netherlands)
 **Inspired by**: https://stefangourmet.com/2022/11/11/monkfish-with-prosciutto-sous-vide, published 2022-11-11 by Stefan Boer, a Dutch cookery writer whose blog documents his own tested cooking (fetched 2026-12-08, HTTP 200). *The only record here that cools the bag in water before the sear, and the only one that states why: to stop the fish drying out in the pan.* **Culinary Group B**.
+**Tradition**: Dutch home cooking — **Culinary Group B** (Dutch).
 **Serves**: 2 · **Prep**: 1 h dry brine + 10 min · **Cook**: 30 min in the bath · **Rest**: 5 min cooling, then sear
 
 **Ingredients**
@@ -99,6 +102,30 @@ vatten fisken avger.
 
 ---
 
+### 4. Havtaske sous vide — Kvalimad (Denmark)
+**Inspired by**: https://kvalimad.dk/posts/havtaske-sous-vide, published 2020-09-11 (fetched 2026-12-18, HTTP 200). *Danish monkfish tail fillets cooked at 55–56 °C for 30 minutes, then browned in nut-brown butter; the site author is not named.*
+**Tradition**: Danish home cooking — **Culinary Group D** (Danish).
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 30 min in the bath + 4–5 min sear · **Rest**: short
+
+**Ingredients**
+- 4 monkfish tail fillets (*havtaske*), 150–180 g each
+- Salt and freshly ground pepper
+- 1 tbsp neutral oil, in the vacuum bag (optional)
+- 75 g unsalted butter
+- 1 tbsp fresh parsley, chopped
+- 1 garlic clove, lightly crushed (optional)
+
+**Method**
+1. Pat the fillets completely dry and season them with salt and pepper on all sides.
+2. Preheat the sous-vide water bath to **55–56 °C**. Put the fillets in one or more vacuum bags in a single layer so they do not overlap; add the oil and garlic if used and vacuum-seal.
+3. Lower the bag or bags into the water bath and cook for **30 minutes**.
+4. Take the bag out, remove the fillets carefully and pat them completely dry — the source calls this decisive for a good crust.
+5. Melt the butter in a large pan over medium-high heat and let it simmer until it stops foaming and turns nut-brown. Sear the fillets in the butter, turning once, for **about 4–5 minutes** total until golden on both sides.
+6. Rest briefly, pour a little browned butter over, sprinkle with parsley and pepper, and serve at once.
+7. **Pull temperature: 55–56 °C** (the bath setting; the source also notes 50–52 °C for a more delicate, lightly raw texture, or 56–58 °C for 45–60 minutes for a firmer, more cooked result). Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -106,14 +133,16 @@ vatten fisken avger.
 | British (Great British Chefs / Horridge) | just set, silky | **45 °C / 113 °F** |
 | Dutch (Stefan's Gourmet Blog) | just set | **48 °C / 118 °F** (at the end of the bag) |
 | American (Anova Culinary) | medium, firm but moist | **54 °C / 129 °F** |
+| Danish (Kvalimad) | firm, cooked through | **55–56 °C / 131–133 °F** (bath) |
 
-Three numeric sources, which is the analysis gate; all three numbers are bath settings, which for
+Four numeric sources, which is the analysis gate; all four numbers are bath settings, which for
 sous vide is also the core the fish reaches once it has equilibrated. The full observed range is
-**45–54 °C**, nine degrees, and the divergence is deliberate rather than contradictory: the British
+**45–56 °C**, eleven degrees, and the divergence is deliberate rather than contradictory: the British
 chef wraps the fish in cured ham and cooks it as briefly as he can, the Dutch writer dry-brines and
 cools the bag before the sear so the fish survives the pan, and the American card sears in brown
 butter and wants a firmer medallion. All three sit at or below the cut's `medium` target of 57 °C
-and well below the recommended `well_done` band of 60–68 °C — which makes sous vide the second
+and well below the recommended `well_done` band of 60–68 °C; the Danish home card at 55–56 °C leans
+firmer and notes 50–52 °C for a softer texture or 56–58 °C for 45–60 minutes — which makes sous vide the second
 method in this cut, after oven roasting, where the sourced practice and the cut's own recommendation
 point in different directions. The `well_done` recommendation is carried by the pan-sear leaf, where
 America's Test Kitchen measured 71 °C as the point at which this fish stops being fibrous; the bath
@@ -136,9 +165,10 @@ hour mark does start to firm up, as one of the sources' own notes says.
 
 ## Summary
 
-Three baths, three traditions, nine degrees apart: 45 °C for a ham-wrapped tail cooked in fifteen
-minutes, 48 °C for a dry-brined fillet cooked for thirty and chilled before the sear, and 54 °C for a
-medallion seared in brown butter. Sous vide suits this cut better than any other method for control,
+Four baths, four traditions, eleven degrees apart: 45 °C for a ham-wrapped tail cooked in fifteen
+minutes, 48 °C for a dry-brined fillet cooked for thirty and chilled before the sear, 54 °C for a
+medallion seared in brown butter, and 55–56 °C for a Danish tail fillet cooked for thirty and browned
+in nut-brown butter. Sous vide suits this cut better than any other method for control,
 because the fish cannot overshoot and the membrane is the only thing that can ruin it, but it is also
 the method that flattens the difference between just-set and cooked once the fish has been seared
 anyway. All three sit below the cut's own recommended doneness, which is the leaf's clearest finding.
@@ -162,10 +192,27 @@ anyway. All three sit below the cut's own recommended doneness, which is the lea
   genuinely useful measured series from 45 to 62 °C by the same author, not counted as a separate
   source because it is the same tradition and the same writer, but it corroborates the range: 48 °C
   was his preferred texture and 62 °C "drier, but still juicy").
-- **Culinary groups represented:** B (British, Dutch, American). **Groups A, C and D are absent** —
-  no sous-vide monkfish recipe was found in Japanese, Korean, Chinese, Turkish, Arabic or Nordic
-  sources, and that is a searched negative, not a wall. Under the group-bonus rule this leaf earns
-  nothing beyond Group B.
-- **Numeric sources:** **3** of 3.
+- **Culinary groups represented:** B (British, Dutch, American) and D (Danish, Kvalimad, fetched
+  2026-12-18). **Groups A and C are absent** — searched negative. The 2026-12-18 pass searched Danish,
+  Swedish, Norwegian, Finnish, Japanese, Korean, Chinese and Turkish and added the Kvalimad card.
+- **Numeric sources:** **4** of 4.
 
-> ⚠️ **COLLECTION GATE NOT MET (3 sources, 3 traditions) — ANALYSIS WRITTEN ON 3 NUMERIC SOURCES.** Verified 2026-12-08. A fourth tradition is the leaf's first job; a Group A, C or D sous-vide monkfish recipe would close it.
+## Limits
+
+- The collection gate is met (4 records, 4 traditions: B ×3, D ×1); Groups A and C are absent.
+- All four records are numeric, and every figure is a bath setting rather than a probed core; the
+  Danish prose also gives 50–52 °C and 56–58 °C alternatives, recorded in its record.
+- The Danish source is a site article with no named author; the British recipe (2015) and Anova card
+  were accepted from an earlier pass and not re-fetched.
+- The British chef record (45 °C) is the lowest bath; the range is 45–56 °C and is not averaged.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Danish | `havtaske sous vide` | Kvalimad *Havtaske sous vide* (accepted, Group D, 55–56 °C, 30 min) |
+| Swedish/Norwegian/Finnish | `marulk sous vide`, `havtaske sous vide`, `merikrotti sous vide` | no qualifying Group D recipe beyond Kvalimad; repeats and tables only |
+| English | `sous vide monkfish recipe` | Amazing Food Made Easy dashi recipe (Group B, already represented); Suvie brand guide (not a recipe); sousvidetools masala (Group B duplicate) |
+| Japanese/Korean/Chinese/Turkish | `アンコウ 低温調理`, `아귀 수비드`, `鮟鱇 舒肥`, `fener balığı sous vide` | no qualifying Group A or C recipe found |
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, groups B and D.** Collection gate met; 4 numeric; Groups A and C absent; bath settings only. Verified 2026-12-18.
