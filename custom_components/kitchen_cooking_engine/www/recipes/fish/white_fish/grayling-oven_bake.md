@@ -6,6 +6,7 @@ name: Grayling × Oven Bake
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Grayling × Oven Bake — Recipe Temperature Research
 
@@ -20,6 +21,7 @@ Europeisk harr (*Thymallus thymallus*) är en mager, ömtålig flodlaxfisk som t
 ## Source recipes
 
 ### 1. Pelles Fiske — Pelles skinkharr
+**Tradition**: Swedish fishing cooking — **Culinary Group D** (Swedish).
 **Inspired by**: http://www.pelles-fiske.se/recept/skinkharr.html (fetched 2026-10-23). Swedish fishing and outdoor-cooking recipe site; the page gives no individual author. The recipe is explicitly aimed at frozen harr fillet.
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 15 min at 225 °C · **Rest**: not stated
 
@@ -42,6 +44,8 @@ Europeisk harr (*Thymallus thymallus*) är en mager, ömtålig flodlaxfisk som t
 ---
 
 ### 2. The Big Fat Mushroom Hunter — Salt Baked Grayling
+**Tradition**: British home cooking — **Culinary Group B** (British).
+**Source note**: earlier record accepted as written; no URL, fetch date or author was recorded in the leaf, and no matching page was located in the 2026-12-18 pass. It is kept at that strength and marked in `## Limits`.
 **Serves**: not stated · **Prep**: salt-crust mixing and stuffing · **Cook**: 35–40 min at 220 °C · **Rest**: not stated
 
 **Ingredients**
@@ -63,6 +67,7 @@ Europeisk harr (*Thymallus thymallus*) är en mager, ömtålig flodlaxfisk som t
 ---
 
 ### 3. Russian (Дикое Качество, Yekaterinburg) — Хариус в фолие
+**Tradition**: Russian supplier recipe — **Culinary Group D** (Russian).
 **Inspired by**: https://dikoekachestvo.ru/retsepty/gotovim_rybu/kharius-v-folge/ (fetched 2026-11-01). A fish supplier's recipe page: whole grayling in a double layer of foil with lemon, bay and olive oil, baked at 170 °C and then flashed under the grill for a crust.
 **Serves**: not stated (2 fish) · **Prep**: 30 min marinade · **Cook**: about 20 min at 170 °C + 5–6 min grill · **Rest**: not stated
 
@@ -92,6 +97,7 @@ Notes: the page gives an oven temperature and a separate grill stage but no inte
 ---
 
 ### 4. Lipani na másle pečení v alobalu — Rybářský rozcestník (Czech)
+**Tradition**: Czech angling cooking — **Culinary Group B** (Czech).
 **Inspired by**: https://www.rybarskyrozcestnik.cz/recepty/lipani-na-masle-peceni-v-alobalu/ (fetched 2026-12-06). Czech angling magazine's recipe page; author shown as *george*. The page bakes the parcels on a hot grill and adds that the same parcels can be baked in the oven.
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 20 min · **Rest**: not stated
 
@@ -113,7 +119,7 @@ Notes: the page gives an oven temperature and a separate grill stage but no inte
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+## Temperature consensus — the consensus gate is not met
 
 | Source | Stated doneness evidence | Internal/pull temperature |
 |---|---|---|
@@ -164,3 +170,17 @@ Oven baking suits grayling when the fish is shielded — ham, garlic-and-herb st
   Czech foil-parcel card ever needs replacing.
 - **Where the leaf stands:** four sources, four traditions, Groups B and D, no numeric source. Both
   collection rules are met for the first time; the analysis gate stays shut.
+
+## Limits
+
+- Groups A and C are absent; the leaf holds Groups B and D only.
+- No source states an internal pull temperature or served figure; four records are non-numeric.
+- Record §2 (The Big Fat Mushroom Hunter — Salt Baked Grayling) has no URL, fetch date or author and is kept only with the source note above.
+- The leaf sits at the four-source floor; a fifth tradition is still owed.
+- Older records were accepted as written and not re-fetched.
+
+## Search log (2026-12-18)
+
+- **Searched:** Chinese (茴鱼 烤鱼), Turkish (gölge balığı fırında), Japanese, English (baked grayling, baked stuffed grayling), and a lookup for record §2. Peak District Online's *Baked Stuffed Grayling* (https://www.peakdistrictonline.co.uk/baked-stuffed-grayling, fetched 2026-12-18) was read but not banked because it is a second British source and would repeat the tradition; it gives a moderate oven for about 30 minutes and 2 oz butter, no internal temperature. No qualifying Group A or C oven-baked grayling recipe was found, and record §2's source page was not located.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, groups B and D.** Groups A and C absent; no numeric source; record §2 lacks source fields. Verified 2026-12-18.

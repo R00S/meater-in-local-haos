@@ -6,6 +6,7 @@ name: Grayling × Grill
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Grayling × Grill — Recipe Temperature Research
 
@@ -20,6 +21,7 @@ Europeisk harr (*Thymallus thymallus*) är en mager, finstrukturerad flodlaxfisk
 ## Source recipes
 
 ### 1. Chef Phil Yeomans / Andrej Cooks Fish — European Grayling Part 2 (plancha)
+**Tradition**: British chef cooking — **Culinary Group B** (British).
 **Inspired by**: https://andrejcooksfish.co.uk/videos/european-grayling-2/ (fetched 2026-10-23). UK catch-and-cook episode filmed at Season Cookery School, Lainston House, Hampshire; chef and pit master Phil Yeomans.
 **Serves**: 2 · **Prep**: filleting and tying, not timed · **Cook**: 7–8 min · **Rest**: not stated
 
@@ -40,6 +42,7 @@ Europeisk harr (*Thymallus thymallus*) är en mager, finstrukturerad flodlaxfisk
 ---
 
 ### 2. Pelles Fiske — Harr på macka
+**Tradition**: Swedish fishing cooking — **Culinary Group D** (Swedish).
 **Inspired by**: http://www.pelles-fiske.se/recept/harrmacka.html (fetched 2026-10-23). Swedish fishing and outdoor-cooking recipe site; the page gives no individual author.
 **Serves**: not stated · **Prep**: not stated · **Cook**: until grilled through; duration not stated · **Rest**: not stated
 
@@ -61,6 +64,7 @@ Europeisk harr (*Thymallus thymallus*) är en mager, finstrukturerad flodlaxfisk
 ---
 
 ### 3. Lipan na grilu — Rybářský rozcestník (Czech)
+**Tradition**: Czech angling cooking — **Culinary Group B** (Czech).
 **Inspired by**: https://www.rybarskyrozcestnik.cz/recepty/lipan-na-grilu/ (fetched 2026-12-06). Czech angling magazine's recipe page; author shown as *george*.
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 25 min total · **Rest**: not stated
 
@@ -85,6 +89,7 @@ Europeisk harr (*Thymallus thymallus*) är en mager, finstrukturerad flodlaxfisk
 ---
 
 ### 4. Hagymás pér fóliában — Grocceni (Hungarian)
+**Tradition**: Hungarian campfire cooking — **Culinary Group B** (Hungarian).
 **Inspired by**: Grocceni, *Hagymás pér fóliában* (onion grayling in foil); http://grocceni.com/recept/hagymasperfoliaban.html (fetched 2026-12-06). A Hungarian grill-and-campfire recipe collection; no individual author is named, and the page names the fish as *pénzes pér*.
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 20 min · **Rest**: not stated
 
@@ -107,7 +112,7 @@ Europeisk harr (*Thymallus thymallus*) är en mager, finstrukturerad flodlaxfisk
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+## Temperature consensus — the consensus gate is not met
 
 | Source | Stated doneness evidence | Internal/pull temperature |
 |---|---|---|
@@ -118,13 +123,13 @@ Europeisk harr (*Thymallus thymallus*) är en mager, finstrukturerad flodlaxfisk
 
 The four fetched sources give times and visual/qualitative endpoints only. No internal or final serving temperature is stated, so no temperature range, doneness band, or recommended doneness key can be derived from this leaf. The one measured-temperature grayling grill precedent located during the wider survey (Andrej Cooks Fish Part 1, recorded in the smoker leaf) belongs to a different method and is not imported here. This leaf records recipe evidence only and justifies no temperature change.
 
-### Collection status and search log (2026-12-06)
+### Collection status and search log (2026-12-06, collection status)
 
 - **Have (2026-12-06):** 4 fetched sources in four traditions — UK (plancha), Swedish (whole fish over *glöd*), Czech (breadcrumbed on a grate) and Hungarian (paprika-onion stuffed, in foil on embers). Numeric sources: 0, so the section above is temperature **evidence**, not a consensus. The collection gate (4–6 recipes, no two from one tradition) is met; the analysis gate is not.
 - **Searched this pass and not found:** German and Austrian (`Äsche grillen`, `Äsche vom Grill`) — the German-language pages that mention Äsche give a fish-lexicon rule of thumb (six to seven minutes per side) or a pan recipe, not a grilled recipe with quantities, and the Austrian `Gegrillte Ährenfische` on ichkoche.at is *Atherina* (sand smelt), a different species, so it was rejected rather than used; Finnish (`harjus grillissä`, `hiillostettu harjus`) — the sources describe ember grilling of whitefish and salmon and name grayling only as suited to `nuotiokala`, without a recipe; Polish (`lipień z grilla`), Hungarian (`pénzes pér grillezve`) and French (`ombre grillé`) — species pages and one cured-fillet dish, no grilled recipe; Russian (`хариус на решётке`) — the hits were a VK social post and a forum thread on a fishing site, neither of which is a named-author source.
 - **Counted and not filed:** one Russian recipe for grayling roasted on a stick over taiga coals (Алексей Пестов, cookingman.ru) describes the operation but gives no quantities and no time; the page could not be fetched in full this pass, so it is logged here as a lead rather than used.
 
-### Collection status and search log (2026-12-06)
+### Collection status and search log (2026-12-06, fourth-tradition search)
 
 - **Added:** Grocceni, *Hagymás pér fóliában* (HU) — the fourth tradition and the fourth source, so this leaf now clears the collection gate.
 - **Searched this pass and not found, with what was rejected:** Swiss and Austrian (*Äsche grilliert*, *Äsche vom Grill*) — fooby.ch states that grilled Äsche is "ein echter Genuss" without a recipe, migusto and Gutekueche.ch publish trout, pike-perch and flounder, and ichkoche.at's *Gegrillte Ährenfische* is *Atherina*; a Swiss fishing magazine's "Äsche: Rezept für Winterfänge" (petri-heil.ch, 2014) is a float-fishing article, not a recipe. Finnish (*harjus grillissä*, *harjuksen savustus*) — species pages and a smoked-bream blog, no grilled grayling. Polish (*lipień z grilla*), Romanian (*lipan la grătar*), Bulgarian (*липан на скара*) and Slovak (*lipeň na grile*) — species profiles, no recipe naming the fish. Hungarian (*pér hal recept*, *pénzes pér grillezve*) — this is where the one new source was found, and the rest of the Hungarian hits were species pages that state the fish is best baked or grilled without giving a recipe.
@@ -137,4 +142,18 @@ Grilling exposes grayling to intense radiant heat, crisping the skin and adding 
 
 Grilling grayling gives crisp, scorched skin and a short, high-heat cook that flatters the delicate flesh if it is watched minute by minute. Four traditions cook it this way — a British plancha, a Swedish ember grill, a Czech breadcrumbed grate and a Hungarian foil package on coals — but not one of them states a probe target, so this leaf supports method coverage rather than a temperature recommendation.
 
-> ✅ **COLLECTION GATE MET — ANALYSIS GATE NOT MET.** Four fetched sources in four traditions (UK, Sweden, Czech, Hungary — Groups B and D) document grayling grilled on a plancha, over embers, breadcrumbed on a grate and stuffed in foil on coals: the 4–6-source, one-source-per-tradition gate is met. No source gives an internal pull temperature or a served figure, so no `## Temperature consensus` can be opened and Groups A and C remain absent from every leaf of this cut. The Hungarian source was added on 2026-12-06; see the search log for the languages searched without a fifth tradition.
+> ✅ **COLLECTION GATE MET — ANALYSIS GATE NOT MET.** Four fetched sources in four traditions (UK, Sweden, Czech, Hungary — Groups B and D) document grayling grilled on a plancha, over embers, breadcrumbed on a grate and stuffed in foil on coals: the 4–6-source, one-source-per-tradition gate is met. No source gives an internal pull temperature or a served figure, so no temperature consensus is claimed or met and Groups A and C remain absent from every leaf of this cut. The Hungarian source was added on 2026-12-06; see the search log for the languages searched without a fifth tradition.
+
+## Limits
+
+- Groups A and C are absent; the leaf holds Groups B and D only.
+- No source states an internal pull temperature or served figure; four records are non-numeric.
+- The Hungarian record is a foil-on-embers variant rather than an open grate; the Czech record gives no time or endpoint.
+- Older records were accepted as written and not re-fetched.
+
+## Search log (2026-12-18)
+
+- **Searched:** Chinese (茴鱼 烤), Turkish (gölge balığı ızgara), Hungarian (pénzes pér grillezve), Finnish, English for grilled grayling in Group A or C and for numeric temperatures. No qualifying Group A or C grilled grayling recipe with quantities and numbered steps was found; Hungarian returns were species pages only.
+- **Reference only:** Professional Secrets (Swedish fish guide) gives 48–52 °C for harr without a grilling recipe, logged in the cut consensus rather than counted here.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, groups B and D.** Groups A and C absent; no numeric source. Verified 2026-12-18.

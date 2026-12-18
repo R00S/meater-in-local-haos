@@ -6,6 +6,7 @@ name: Grayling × Poach
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Grayling × Poach — Recipe Temperature Research
 
@@ -20,6 +21,7 @@ Pochering är det skonsammaste sättet att tillaga harr: den hela eller fileade 
 ## Source recipes
 
 ### 1. Swedish (Köket.se, "Halv åtta hos mig", Helge) — harr kokt i kryddspad
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
 **Inspired by**: Köket.se (Sweden); https://www.koket.se/fyrklover-i-de-nordiska-fargerna (fetched 2026-11-01). *Whole 350 g harr cooked with whole trout in a spiced court-bouillon (salt, white and allspice peppercorns, bay, clove, onion, parsley stalks) for 3 minutes on the heat and then 8–10 minutes off the heat with the lid on. States 55 °C at the thickest point as the doneness point. Köket.se notes that the recipe comes from an amateur cooking programme and that the site cannot vouch for it — recorded with that caveat.*
 **Serves**: 4 (as part of a starter) · **Prep**: broth simmered 10 min · **Cook**: 3 min on heat + 8–10 min off · **Rest**: not stated
 
@@ -43,6 +45,7 @@ Pochering är det skonsammaste sättet att tillaga harr: den hela eller fileade 
 ---
 
 ### 2. Harr med sennep og rødløk — Norwegian recipe sheet (Norwegian)
+**Tradition**: Norwegian home cooking — **Culinary Group D** (Norwegian).
 **Inspired by**: https://static1.squarespace.com/static/6862801c8abbec0fef7b79f1/t/688b24452483cd07ec24b5f1/1753949253696/Oppskrifter+harr.pdf (fetched 2026-12-06). An anonymous Norwegian grayling recipe sheet published as a PDF; the same sheet supplies the boil leaf's ten-minute *trekke* recipe.
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 10 min in the sauce · **Rest**: not stated
 
@@ -66,6 +69,7 @@ Pochering är det skonsammaste sättet att tillaga harr: den hela eller fileade 
 ---
 
 ### 3. Francis Delmas / L'Ander, Saint-Flour — L'ombre des Sapins (French)
+**Tradition**: French restaurant cooking — **Culinary Group B** (French).
 **Inspired by**: The Forest Time (Forêt Investissement), *L'ombre des Sapins, Saint-Jacques sur son chemin*, recipe by Francis Delmas of restaurant L'Ander in Saint-Flour, a Toque d'Auvergne chef, published 28 June 2019; https://www.the-forest-time.com/fr/lombre-des-sapins-saint-jacques-sur-son-chemin-546743250 (fetched 2026-12-06). *The magazine's own framing: a rare Auvergne river fish, filleted boneless, worked as a restaurant plate.*
 **Serves**: 4 · **Prep**: filleting and rolling in film · **Cook**: about 2 min on each face · **Rest**: held warm
 
@@ -87,6 +91,7 @@ Pochering är det skonsammaste sättet att tillaga harr: den hela eller fileade 
 ---
 
 ### 4. Äsche in heißer Salz-Zitronen-Garflüssigkeit — Lebensmittellexikon.de (German reference work)
+**Tradition**: German reference work — **Culinary Group B** (German).
 **Inspired by**: Lebensmittellexikon.de, *Äsche*, https://www.lebensmittellexikon.de/a0000370.php (fetched 2026-12-06), whose "Verwendung" paragraph is drawn from Christian Teubner, Ralph Bürgin, Holger Hofmann, Kurt Lillelund, Anton Mosimann, Fritz Terofal and Michael Türkay, *Seafood: Kochbuch und Lexikon von Fisch und Meeresfrüchten* (Gräfe & Unzer, 1998). **A reference-work description, not a kitchen card:** the page prints no quantities, no servings and no numbered steps, and none have been supplied here. It is banked because it is the only German-language source found that poaches this species by name, and because its 12–20-minute range is the source's own.
 **Serves**: not stated · **Prep**: the fish gutted and cleaned · **Cook**: 12–20 min, depending on size · **Rest**: not stated
 
@@ -105,7 +110,7 @@ Pochering är det skonsammaste sättet att tillaga harr: den hela eller fileade 
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+## Temperature consensus — the consensus gate is not met
 
 | Source | Stated doneness evidence | Internal temperature |
 |---|---|---|
@@ -152,3 +157,16 @@ Poaching cooks grayling in an aromatic liquid without the browned crust of fryin
 - **Have at that point:** 3 fetched sources — Swedish (Sjöstrand court-bouillon), Swedish (Köket.se spiced *spad*, 55 °C), Norwegian (cream and mustard). Numeric sources: 1, and no served figure.
 - **Searched and not found:** German and Austrian (`Äsche blau`, `Äsche pochiert`); French (`ombre commun court-bouillon`) — the only grayling recipe found then was a cured fillet with courgettes; Czech (`lipan v rosolu`, `lipan vařený`); Finnish (`harjus keitetty`) and Hungarian (`főtt pénzes pér`) — species pages only.
 - **Why this leaf is the hardest of the six:** poaching a 300 g river fish is a restaurant-technique question, and the traditions that publish court-bouillon (French, German) publish it for trout and carp.
+
+## Limits
+
+- Groups A and C are absent; the leaf holds Groups B and D only.
+- One numeric figure only (Swedish Köket.se 55 °C); the other three records are qualitative or time-based.
+- The German record is a reference-work description with no quantities or numbered steps, accepted as written at that strength.
+- Older records were accepted as written and not re-fetched.
+
+## Search log (2026-12-18)
+
+- **Searched:** Chinese (茴鱼 蒸/清蒸), Turkish (gölge balığı buğulama), Japanese, and French/German professional terms (`ombre commun pochage`, `Äsche pochieren`) for a Group A/C poached grayling recipe or a numeric temperature. Results were species pages, other fish, or repeats of the existing records; no qualifying new recipe was found.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, groups B and D.** Groups A and C absent; one numeric record (55 °C). Verified 2026-12-18.

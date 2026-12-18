@@ -6,6 +6,7 @@ name: Grayling × Pan Fry
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Grayling × Pan Fry — Recipe Temperature Research
 
@@ -20,6 +21,7 @@ Europeisk harr (*Thymallus thymallus*, tyska *Äsche*) är en mager och ömtåli
 ## Source recipes
 
 ### 1. Gebratene Äsche mit Zitronen-Kräuterbutter — Angeln.at
+**Tradition**: Austrian home cooking — **Culinary Group B** (Austrian).
 **Inspired by**: https://www.angeln.at/fischrezepte/rezept-aesche.html (fetched 2026-10-23). Recipe page; no named author is shown.
 **Serves**: 2 · **Prep**: not stated · **Cook**: 8–10 min · **Rest**: not stated
 
@@ -42,6 +44,7 @@ Europeisk harr (*Thymallus thymallus*, tyska *Äsche*) är en mager och ömtåli
 ---
 
 ### 2. Lipani na sardeli — Rybářský rozcestník (Czech)
+**Tradition**: Czech angling cooking — **Culinary Group B** (Czech).
 **Inspired by**: https://www.rybarskyrozcestnik.cz/recepty/lipani-na-sardeli/ (fetched 2026-12-06). Czech angling magazine's recipe page; author shown as *george*. *Lipan* is the Czech name for grayling.
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 30 min total · **Rest**: not stated
 
@@ -68,6 +71,7 @@ Europeisk harr (*Thymallus thymallus*, tyska *Äsche*) är en mager och ömtåli
 ---
 
 ### 3. Harr med bacon — Mats Sjöstrand / Rackelhane
+**Tradition**: Swedish fishing cooking — **Culinary Group D** (Swedish).
 **Inspired by**: http://rackelhane.se/swe/1403.htm (fetched 2026-10-23). Swedish fishing magazine page credited © Mats Sjöstrand 2010.
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 8 min · **Rest**: not stated
 
@@ -91,6 +95,7 @@ Europeisk harr (*Thymallus thymallus*, tyska *Äsche*) är en mager och ömtåli
 ---
 
 ### 4. Russian (1000.menu, author "Teena") — Хариус жареный
+**Tradition**: Russian home cooking — **Culinary Group D** (Russian).
 **Inspired by**: https://1000.menu/cooking/19359-xarius-jarenyi (fetched 2026-11-01). Russian recipe site; whole gutted grayling salted and peppered for 40–45 minutes, dredged in flour and fried in hot vegetable oil.
 **Serves**: 4 · **Prep**: 40–45 min salting · **Cook**: 4–7 min per side · **Rest**: not stated
 
@@ -113,6 +118,7 @@ Notes: no internal temperature and no visual doneness cue beyond the crust; the 
 
 **Final serving temperature: not stated by source**.
 ### 5. Polish (DoradcaSmaku.pl) — Lipień z tymiankiem
+**Tradition**: Polish home cooking — **Culinary Group B** (Polish).
 **Inspired by**: https://www.doradcasmaku.pl/przepis-lipien-z-tymiankiem-25475 (fetched 2026-11-01). A very short Polish reader-submitted recipe: *lipień* is the Polish name for grayling.
 **Serves**: not stated · **Prep**: not stated · **Cook**: not stated · **Rest**: not stated
 
@@ -138,6 +144,7 @@ Notes: the page is a stub — no quantities, no times, no endpoint. It is record
 ---
 
 ### 6. Janne Pekkala — Kullanruskeaa harjusta (Finnish, *Tuikki*)
+**Tradition**: Finnish fishing cooking — **Culinary Group D** (Finnish).
 **Inspired by**: Metsähallitus, *Tuikki* 2018 — *Metsähallituksen lehti kalastajille*, tenth-anniversary issue, "Juhlaruoka: Kullanruskeaa harjusta", recipe by the television chef **Janne Pekkala**, text Aku Ahlholm, photographs Teija Soini; https://julkaisut.metsa.fi/wp-content/uploads/sites/2/2023/09/tuikki2018.pdf (fetched 2026-12-06). A jubilee recipe commissioned by the Finnish state forestry agency's fishing magazine from a named cook.
 **Serves**: 4 (about 200 g of fish per diner — the source's own sizing) · **Prep**: 20 min salting · **Cook**: about 5 min · **Rest**: not stated
 
@@ -167,7 +174,33 @@ Notes: the page is a stub — no quantities, no times, no endpoint. It is record
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+### Boundary comparator (not counted) — 茴魚 — 煎炸 (Chinese encyclopedia entry, 百科知識中文網)
+**Tradition**: Chinese preparation — **Culinary Group A** (Chinese), not counted.
+**Inspired by**: 百科知識中文網 (jendow.com.tw), entry «茴魚», section «烹飪方法» → «煎炸»; https://www.jendow.com.tw/wiki/%E8%8C%B4%E9%AD%9A (fetched 2026-12-18, HTTP 200). An encyclopedia entry describing a Chinese preparation for 茴魚; it names no author and is cited at that strength. *Not counted as a pan_fry record: the fish is coated and deep-fried, then dipped in a sweet-sour sauce (a deep-fry method boundary mismatch), the source gives no quantities for most ingredients, and it names 二名法 Thymallus arcticus Pallas (種 北極茴魚), a different species from this cut's Thymallus thymallus. Retained as a comparator only.*
+**Serves**: not stated · **Prep**: 10 min marinating · **Cook**: not stated (golden and set protein) · **Rest**: cool before serving
+
+**Ingredients**
+- Fresh 茴魚 (grayling), quantity not stated (the source says a batch of 7–8 small fish)
+- Ginger shreds
+- Honey (or sugar), rice vinegar, lemon juice
+- Pepper, salt
+- Cooking wine
+- Potato starch and flour, in equal parts for coating
+- Oil, for frying
+
+**Method**
+1. Rinse the fish; pull out the head, gills and innards, then drain.
+2. Marinate with ginger shreds and cooking wine for **10 minutes**.
+3. Mix the sauce: ginger shreds, rice vinegar, pepper, honey, lemon juice and salt to taste, thinned with a little warm water.
+4. Mix potato starch and flour with salt; coat the fish inside and out.
+5. Heat the oil to about 70–80% (source: *七八成热*) and fry the fish until the protein sets and the surface is light golden; drain briefly, then dip the hot fish in the sauce so it is coated.
+6. Cool and refrigerate; serve cold with extra lemon juice. **Pull temperature: not stated by source** — no time or internal figure is given.
+
+**Final serving temperature: not stated by source**.
+
+---
+
+## Temperature consensus — the consensus gate is not met
 
 | Source | Stated doneness evidence | Internal/pull temperature |
 |---|---|---|
@@ -178,7 +211,7 @@ Notes: the page is a stub — no quantities, no times, no endpoint. It is record
 | DoradcaSmaku (PL) | Fried in olive oil with butter; no time given | Not stated |
 | Janne Pekkala / *Tuikki* (FI) | Floured fish into nut-brown butter, basted, about 5 min; egg-and-bread crust poured over | Not stated |
 
-Six sources now span six distinct traditions — Austrian, Czech, Swedish, Russian, Polish and Finnish — inside Culinary Groups B (Austrian, Czech, Polish) and D (Swedish, Russian, Finnish), and none of them gives an internal-temperature datum: four state times only (one of those a size-dependent range), one gives no time at all, and one states nothing beyond the fat it is fried in. **This pass carried the 2026-12-06 audit correction through.** The leaf previously claimed six traditions including a German one, but its second "German" entry was Bobby Bräuer's Austrian page, so the leaf held two Austrians and five traditions. That duplicate card has been replaced by Janne Pekkala's Finnish jubilee recipe, which is why the leaf now reads six traditions without a repetition. The six sources do not establish a temperature range or a recommended doneness key, and none is inferred. The Polish source is recorded at its actual strength — a four-line page with no quantities or timings — because dressing it up would corrupt the evidence.
+Six counted sources span six distinct traditions — Austrian, Czech, Swedish, Russian, Polish and Finnish — inside Culinary Groups B (Austrian, Czech, Polish) and D (Swedish, Russian, Finnish). The Chinese encyclopedia entry fetched on 2026-12-18 is retained only as a non-counted boundary comparator (deep-fried, no quantities, Thymallus arcticus), so Group A is absent. None of the counted sources gives an internal-temperature datum: four state times only (one of those a size-dependent range), one gives no time at all, and one states nothing beyond the fat it is fried in. **This pass carried the 2026-12-06 audit correction through.** The leaf previously claimed six traditions including a German one, but its second "German" entry was Bobby Bräuer's Austrian page, so the leaf held two Austrians and five traditions. That duplicate card has been replaced by Janne Pekkala's Finnish jubilee recipe, which is why the leaf now reads six traditions without a repetition. The six counted sources do not establish a temperature range or a recommended doneness key, and none is inferred. The Polish source is recorded at its actual strength — a four-line page with no quantities or timings — because dressing it up would corrupt the evidence.
 
 ## What makes this method special
 
@@ -188,7 +221,7 @@ Pan-frying puts the small fish in direct contact with hot fat, browning the skin
 
 Pan-frying gives grayling a quickly browned exterior while keeping the delicate fish preparation simple. Six fetched recipes document Austrian, Czech, Swedish, Russian, Polish and Finnish approaches, but none states an internal pull temperature, so they support the method's culinary relevance rather than a temperature setting for the app.
 
-> ✅ **COLLECTION GATE MET — ANALYSIS GATE NOT MET.** Six fetched source pages in six distinct traditions (Austrian, Czech, Swedish, Russian, Polish, Finnish) meet both the 4–6-source count and the no-two-from-one-tradition rule — the Austrian pair found by the 2026-12-06 audit was closed in this pass by replacing Bobby Bräuer's card with Janne Pekkala's Finnish *Tuikki* recipe. The leaf spans only Culinary Groups B and D; Groups A and C remain absent with in-language searches logged, some quantities are unstated, the Polish source states neither timings nor quantities, and no source gives an internal pull temperature or a served figure, so no `## Temperature consensus` can be opened.
+> ✅ **COLLECTION GATE MET — ANALYSIS GATE NOT MET.** Six fetched sources in six distinct traditions (Austrian, Czech, Swedish, Russian, Polish, Finnish) meet the count and no-two-from-one-tradition rules. The leaf spans Culinary Groups B (Austrian, Czech, Polish) and D (Swedish, Russian, Finnish); Groups A and C remain absent with in-language searches logged. A Chinese encyclopedia entry (茴魚, 煎炸, Thymallus arcticus) fetched on 2026-12-18 is kept only as a non-counted boundary comparator: deep-fried, no quantities, different species. Some quantities are unstated, the Polish source states no timings, and no source gives an internal pull temperature or a served figure, so no temperature consensus is claimed or met.
 
 ### Collection status and search log (2026-12-06, the duplicate-tradition pass)
 
@@ -207,3 +240,17 @@ Pan-frying gives grayling a quickly browned exterior while keeping the delicate 
   Slovenian and Croatian (*lipan na žaru*, *lipljen na tavici*) — species pages, no pan recipe.
 - **Where the leaf stands:** six sources, six traditions, Groups B and D, no numeric source, and the count and
   diversity rules both met for the first time.
+
+## Limits
+
+- Groups A and C are absent; the leaf holds Groups B and D only. The Chinese 茴魚 entry is a non-counted comparator.
+- No source states an internal pull temperature or served figure; six records are non-numeric.
+- The Polish record is a stub with no quantities or timings; the Chinese comparator gives no quantities and no time.
+- Older records were accepted as written and not re-fetched.
+
+## Search log (2026-12-18)
+
+- **Searched:** Chinese (茴鱼 做法, 煎炸, 红烧), Russian (хариус жареный), English (grayling pan fry), plus Group C leads. The Chinese encyclopedia entry (茴魚, 煎炸, Thymallus arcticus) was demoted to a non-counted boundary comparator after review because it is deep-fried, gives no quantities and names a different species; no qualifying Group A or Group C pan-fried grayling recipe with quantities was found.
+- **Reference only:** Professional Secrets (Swedish fish guide, http://www.professionalsecrets.se/harr.html, fetched 2026-12-18) gives 48–52 °C as the right internal temperature for harr but publishes no recipe, so it is logged here and in the cut consensus rather than counted as a source record.
+
+> ⚠️ **PARTIAL RESEARCH — 6 records, groups B and D.** Groups A and C absent; no numeric source. One Chinese comparator not counted. Verified 2026-12-18.

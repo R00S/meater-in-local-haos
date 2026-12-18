@@ -6,6 +6,7 @@ name: Grayling × Smoker
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Grayling × Smoker — Recipe Temperature Research
 
@@ -20,6 +21,7 @@ Europeisk harr (*Thymallus thymallus*) är en mager, ömtålig flodlaxfisk. Det 
 ## Source recipes
 
 ### 1. Chef Phil Yeomans / Andrej Cooks Fish — European Grayling Part 1 (cedar plank)
+**Tradition**: British chef cooking — **Culinary Group B** (British).
 **Inspired by**: https://andrejcooksfish.co.uk/videos/european-grayling/ (fetched 2026-10-23). UK catch-and-cook episode filmed at Season Cookery School, Lainston House, Hampshire; chef and pit master Phil Yeomans.
 **Serves**: 2 · **Prep**: filleting plus ember-charring of vegetables · **Cook**: about 5 min in the smoker · **Rest**: not stated
 
@@ -44,6 +46,7 @@ Europeisk harr (*Thymallus thymallus*) är en mager, ömtålig flodlaxfisk. Det 
 ---
 
 ### 2. Копчение хариуса (inspired by Рыболовный клуб «Тугун», Красноярск)
+**Tradition**: Russian fishing-club cooking — **Culinary Group D** (Russian).
 **Inspired by**: https://www.bylkov.ru/publ/20-1-0-698 (fetched 2026-11-01; Russian fishing-club field account, Group D; non-numeric)
 **Serves**: not stated — the batch described is 12–16 fish · **Prep**: salting 8–10 h or overnight, then air-drying about a day · **Cook**: about 1 h in the smoker · **Rest**: 10 min in the smoker, then cooling on parchment
 
@@ -65,7 +68,7 @@ Europeisk harr (*Thymallus thymallus*) är en mager, ömtålig flodlaxfisk. Det 
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+## Temperature consensus — the consensus gate is not met
 
 | Source | Stated doneness evidence | Internal/pull temperature |
 |---|---|---|
@@ -190,4 +193,15 @@ Hot smoking on a cedar plank cooks grayling with convective heat and wood smoke 
 
 Smoking grayling on a cedar plank seasons the mild flesh with wood smoke while a short cook keeps it moist — a good match for a lean fish that dries quickly under harsher heat. The one verified professional source pulls at 55 °C, below the recorded safe-temperature line, which makes the method promising for the temperature model but under-evidenced today.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Two fetched sources — one UK (Group B) with an explicit 55 °C core and one Russian field account (Group D) with no figure — document hot smoking of this species. The 4–6-source, four-distinct-tradition gate is not met, and in-language searches in thirteen languages across five passes — including the angling press, regional food archives, box-smoker manuals and, in this pass, two German-language angler forums that do smoke Äsche but are not citable under the source criteria — found no third tradition; see the search logs. Scandinavian box-smoker (*abu-röken*) practice is referenced in the cut overview but no fetched species-specific recipe with quantities has been located. Continue collection before drawing analysis conclusions or calling this leaf complete.
+> ⚠️ **PARTIAL RESEARCH — 2 of 4 records (Groups B and D).** Gate open; Groups A and C absent; one numeric record (55 °C). The earlier search logs below record the negative searches in thirteen languages across five passes; the 2026-12-18 pass added no qualifying source. Continue collection before drawing analysis conclusions or calling this leaf complete.
+## Limits
+
+- The collection gate is still open: 2 of 4 records, one UK (Group B) and one Russian (Group D).
+- Groups A and C are absent; the leaf holds Groups B and D only.
+- One numeric record only (55 °C core, UK); the Russian field account has no figure.
+- Older records were accepted as written and not re-fetched.
+
+## Search log (2026-12-18)
+
+- **Searched:** Finnish (`savustettu harjus`, `savuharjus`, `harjus savustuspöntössä`), Swedish (`rökt harr`, `varmrökt harr`, `harr i röklåda`), Norwegian (`røykte harr`), Danish, German (`Äsche räuchern`), Polish (`wędzony lipień`), Czech (`kouřený lipan`), English (`smoked grayling recipe`, `hot smoked grayling brine`), and Chinese for Group A. The results were species pages, other fish (salmon, whitefish, trout, perch), or general fish-smoking guides; no third-tradition smoked grayling recipe with quantities and numbered steps was found. Group C searches returned no grayling recipe.
+- **Reference only:** University of Alaska Fairbanks, *Smoking Fish at Home* (FNH-00325), names grayling as a lean fish that brines quickly and requires a 160 °F internal temperature, but gives no grayling recipe; it is a safety reference, not a counted record.

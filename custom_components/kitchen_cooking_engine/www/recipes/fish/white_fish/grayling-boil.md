@@ -6,6 +6,7 @@ name: Grayling × Boil
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [D]
 -->
 # Grayling × Boil — Recipe Temperature Research
 
@@ -20,6 +21,7 @@ Kokt harr är ovanligt men fungerar: fisken läggs hel och rensad i lätt saltat
 ## Source recipes
 
 ### 1. Pelles Fiske — Kokt harr i bit
+**Tradition**: Swedish fishing cooking — **Culinary Group D** (Swedish).
 **Inspired by**: http://www.pelles-fiske.se/recept/kokt.html (fetched 2026-10-23). Swedish fishing and outdoor-fishing recipe site; the page gives no individual author for this recipe.
 **Serves**: 2–3 · **Prep**: not stated · **Cook**: until flesh releases from bones; duration not stated · **Rest**: not stated
 
@@ -39,6 +41,7 @@ Kokt harr är ovanligt men fungerar: fisken läggs hel och rensad i lätt saltat
 ---
 
 ### 2. Mats Sjöstrand / Flugfiskemagasinet Rackelhanen — harr kokt i court-bouillon
+**Tradition**: Swedish angling cooking — **Culinary Group D** (Swedish).
 **Inspired by**: http://rackelhane.se/swe/1403.htm (fetched 2026-10-23). “Recept på harr,” credited © Mats Sjöstrand 2010; a Swedish angling-magazine recipe page.
 **Serves**: not stated · **Prep**: broth simmer at least 20 min · **Cook**: gently simmer until done; duration not stated · **Rest**: not stated
 
@@ -65,6 +68,7 @@ Kokt harr är ovanligt men fungerar: fisken läggs hel och rensad i lätt saltat
 ---
 
 ### 3. Kokt harr — Norwegian recipe sheet (Norwegian)
+**Tradition**: Norwegian home cooking — **Culinary Group D** (Norwegian).
 **Inspired by**: https://static1.squarespace.com/static/6862801c8abbec0fef7b79f1/t/688b24452483cd07ec24b5f1/1753949253696/Oppskrifter+harr.pdf (fetched 2026-12-06). An anonymous Norwegian grayling recipe sheet published as a PDF; no author or club name is printed on it, and it is cited at that strength.
 **Serves**: 4 · **Prep**: not stated · **Cook**: 10 min in the water · **Rest**: not stated
 
@@ -95,6 +99,7 @@ Kokt harr är ovanligt men fungerar: fisken läggs hel och rensad i lätt saltat
 ---
 
 ### 4. Уха из хариуса — Азбука рецептов (Russian)
+**Tradition**: Russian camping cooking — **Culinary Group D** (Russian).
 **Inspired by**: https://azbyka.ru/recept/uha-iz-hariusa (fetched 2026-12-06). «Азбука рецептов» (azbyka.ru), *Уха из хариуса*, published 10 June 2022 in the site's Походные рецепты (camping recipes) section; the page names no individual author and is cited at that strength, like the Norwegian sheet above.
 **Serves**: not stated — the source measures the fish as "as much as fits in the pot" · **Prep**: 30 min · **Cook**: about 1 h · **Rest**: not stated
 
@@ -123,7 +128,7 @@ Kokt harr är ovanligt men fungerar: fisken läggs hel och rensad i lätt saltat
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+## Temperature consensus — the consensus gate is not met
 
 The two directly fetched Swedish sources describe endpoints rather than thermometer targets: Pelles Fiske boils pieces until flesh releases from the bones; Sjöstrand/Rackelhanen brings the court-bouillon nearly back to a boil and then gently simmers the fish. The Norwegian sheet, added 2026-12-06, is the first source in this leaf that states a duration — ten minutes of drawing for 3–4 cm slices — and it too gives no internal temperature. The Russian уха added the same day is the fourth source and the third tradition: it boils the heads and tails for fifteen minutes and the bodies for ten, and states no internal temperature either. **None of the four states a fish internal temperature or a measured final serving temperature**, so no numerical range, doneness band, or recommended doneness can be derived. The sources now cover three traditions — Swedish (two of them), Norwegian and Russian — all in Group D, so the 4–6-source count is met and the four-distinct-tradition gate is still one short. The two Swedish recipes remain a diversity breach in their own right: they are different preparations by different authors, but they do not give the leaf a second tradition. Note also that the Sjöstrand court-bouillon recipe appeared in both this leaf and `grayling-poach.md`, because the source treats simmering and poaching as the same operation; it is one source, not two. On 2026-12-06 the poach leaf dropped its copy — it had made that leaf hold two Swedish sources, which the collection ToR forbids — so the recipe is now counted once, here.
 
@@ -179,28 +184,26 @@ Boiling transfers heat through seasoned water, cooking small pieces evenly witho
 
 Boiling cooks grayling pieces gently in seasoned water and offers an uncomplicated lakeside preparation. It avoids the crust and smoke of dry-heat methods, and the only verified endpoints are qualitative, so this evidence establishes culinary use but not a temperature recommendation.
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Four fetched recipes document grayling boiled or drawn in liquid — two Swedish, one Norwegian and one Russian (the Russian one a two-stage fish soup). The 4–6-source count is met; the four-distinct-tradition gate is not (three traditions, and two of the four sources are Swedish — a breach named and reasoned out under "Wall exception" below, not omitted). Only two of the four state a duration and none states an internal pull temperature, so the analysis gate stays shut. Groups A and C are absent.
+> ⚠️ **PARTIAL RESEARCH — 4 records, Group D only.** Count gate met; four-tradition gate not met (Swedish pair under the wall exception above); Groups A, B and C absent; no numeric source. The wall exception and searches below record the negative searches; the 2026-12-18 pass added no qualifying fourth tradition.
 
-### Collection status and search log (2026-12-06) — the non-recipe sources pass
+## Collection status
 
-- **Searched in the Baltic and the Balkans, nothing found:** Estonian (*harjus supp*, *harjus keetmine*)
-  returns kalapeedia.ee's species entry, which lists the Estonian folk names (*ärn, harjakas, õrn,
-  hõbeforell*) and says the flesh is highly regarded, and no recipe; Latvian (*zivju zupa*) and Croatian
-  (*riblja juha*) return fish soups written for cod, halibut or generic white fish, never grayling.
-- **Norwegian seafood council (godfisk.no):** its white-fish soup cards name hyse, torsk and steinbit, not
-  harr, and the page's own tip is that "other white fish" can be substituted — a substitution note is not
-  a recipe for this species, so nothing was banked.
-- **Finnish regional food archive (italappi.fi):** the site has a grayling card, *Suolattua harjusta*
-  (https://italappi.fi/reseptit/suolattua-harjusta, fetched 2026-12-06) — a 500 g fillet with 2 tbsp
-  coarse salt and 1 tbsp sugar, cured 12–18 hours for a thin fillet. That is a **cure**, not a boil, and
-  it belongs to the curing note in the cut file. The site's *Kalapottu* and *Siikaressu* are generic fish
-  and whitefish cards.
-- **Where this leaf stands:** four sources, three traditions, no numeric source. The count gate is met and
-  the diversity gate is one tradition short — the same shape as before, now with the extra searches
-  written down rather than repeated next time.
+| Item | Value |
+|---|---|
+| Records | 4 (Swedish ×2, Norwegian, Russian) |
+| Culinary groups | D only; Groups A, B and C absent |
+| Numeric sources | 0 |
+| Non-numeric comparators | 4 |
+| Gate | Count gate met; four-tradition gate not met (Swedish pair held by the wall exception above) |
+| Search log | 2026-12-18 pass below |
 
-### Collection status and search log (2026-12-06)
+## Limits
 
-- **Have:** 4 fetched sources — Swedish (Pelles Fiske, whole fish in pieces), Swedish (Sjöstrand, court-bouillon — the same source that appears in `grayling-poach.md`), Norwegian (the anonymous sheet, ten minutes of *trekke*), Russian (Азбука рецептов, two-stage уха). Numeric sources: 0.
-- **Added this pass:** the Russian soup, which is the leaf's first non-Nordic source.
-- **Searched and not found this pass:** Czech (`lipan vařený`, `rybí polévka lipan`) — the Czech recipe bank has a grilled, a breadcrumbed pan and a foil-baked lipan but no boiled one, and its species atlas says only that lipan *can* be boiled, stewed or fried without giving a recipe; Finnish (`harjuskeitto`, `kalakeitto harjus`) — every kalakeitto recipe found is written for salmon, whitefish or pike, with grayling named only in species pages; German (`Äsche gekocht`, `Äsche blau`) — the *blau* poaching tradition is published for trout, carp and tench, and no fetched page poaches an Äsche; Polish (`lipień gotowany`) and Hungarian (`főtt pénzes pér`) — species pages only.
+- Groups A, B and C are absent; the leaf holds Group D only (Swedish ×2, Norwegian, Russian).
+- The Swedish pair breaches the no-repeat rule and is held by the written wall exception above.
+- No source states an internal pull temperature or served figure; four records are non-numeric; only two state a duration.
+- Older records were accepted as written and not re-fetched.
+
+## Search log (2026-12-18)
+
+- **Searched:** Danish (`kogt harr`), Finnish (`keitetty harjus`, `harjuskeitto`), German (`Äsche gekocht`), Czech, Polish, Hungarian, Italian, French, Turkish, Arabic and Chinese for a fourth non-Swedish boiled grayling tradition and for Group A/C. Results were species pages, other species, or repeats of the existing Swedish, Norwegian and Russian records; no new qualifying recipe was found. The Swedish wall exception stays.
