@@ -6,6 +6,7 @@ name: Hake × Oven Roast
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, D]
 -->
 # Hake × Oven Roast — Recipe Temperature Research
 
@@ -21,6 +22,7 @@ Ugnsrostning passar kummel när man vill ha en mild, saftig filé utan att stå 
 
 ### 1. Mitch Tonks / Marine Stewardship Council — Basque-style Hake with Garlic and Sauce Romesco
 **Inspired by**: https://www.msc.org/what-you-can-do/sustainable-fish-seafood-recipes/recipe/sa-basque-style-hake-with-garlic-and-sauce-romesco (fetched 2026-10-24). The page attributes the recipe to Mitch Tonks, United Kingdom, and *The SA Ocean Cookbook 2024*; its name is explicitly “Basque-style,” not a claim of a traditional Basque-authored recipe.
+**Tradition**: British publication, Basque-style sear-and-roast — **Culinary Group B** (British).
 
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 20 min · **Rest**: not stated
 
@@ -43,6 +45,7 @@ Ugnsrostning passar kummel när man vill ha en mild, saftig filé utan att stå 
 
 ### 2. Johans mat (Johan Linnarsson, Sweden) — Kummel i ugn med goda tillbehör
 **Inspired by**: https://www.johansmat.se/kummel-ugn-med-goda-tillbehor/ (fetched 2026-12-12, published 2017-04-16). Johan Linnarsson, Swedish food blog. **Culinary Group D** source (Swedish).
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 30 min vegetables + about 20 min fish · **Rest**: not stated
 
 **Ingredients**
@@ -64,6 +67,7 @@ Ugnsrostning passar kummel när man vill ha en mild, saftig filé utan att stå 
 
 ### 3. Arla Mat (Sweden) — Smörbakad kummel med habanero och avokado
 **Inspired by**: https://www.arla.se/recept/smorbakad-kummel-med-habanero-och-avokado/ (fetched 2026-12-12, published 2016-01-18, page last updated 2026-03-27). Arla Mat, the Swedish dairy co-operative's recipe kitchen; the page carries Thomas Sjögren, Årets Kock 2015, in its chef series. **Culinary Group D** source (Swedish).
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
 **Serves**: not stated · **Prep**: not stated · **Cook**: about 25 min · **Rest**: not stated
 
 **Ingredients**
@@ -83,10 +87,68 @@ Ugnsrostning passar kummel när man vill ha en mild, saftig filé utan att stå 
 
 ---
 
-## Evidence limits
+### 4. Baked Hake with Brown Butter and Samphire Dressing — Paul Ainsworth
+**Inspired by**: BBC Food, Paul Ainsworth, "Baked hake with brown butter and samphire dressing", published 2024-01-27; https://www.bbc.co.uk/food/recipes/baked_hake_with_brown_03292 (fetched 2026-12-18, HTTP 200). *Four hake fillets brushed with brown butter and baked at 195 °C to a stated 45 °C internal temperature.*
+**Tradition**: British restaurant-style home cooking — **Culinary Group B** (British).
+**Serves**: 4 · **Prep**: 1–2 h (optional brine) · **Cook**: 7 min for the fish (plus croûtons and sauce) · **Rest**: 2–3 min
 
-Three fetched recipes verify oven roasting of hake, from two countries and two method habits: a UK-authored Basque-style sear-and-roast at 200 °C with no number, and two Swedish recipes at 150 °C and 125 °C that publish 52 °C and 44–50 °C. That is still below the 4–6-source gate and the four-tradition gate (Groups B and D only), and the spread inside the Swedish pair — 44–50 °C against 52 °C — is wide enough that the leaf records it as two textures rather than one target.
+**Ingredients**
+- 4 hake fillets, about 180–200 g each
+- 250 g unsalted butter, diced
+- Olive oil; 1 small shallot, finely diced; 1 garlic clove, finely chopped
+- 50 g samphire; 1 tbsp lemon juice; ½ tsp chopped dried seaweed salad
+- 1 tsp chopped chives; 1 tsp chopped flatleaf parsley; zest of ½ lemon and ½ lime
+- Salt and freshly ground black pepper
+- Optional brine: 100 g table salt, 40 g caster sugar, 6 thyme sprigs, 6 rosemary sprigs, 4 garlic cloves, 5 black peppercorns, 5 coriander seeds, 2 litres water
+- Croûtons: ½ tbsp olive oil, 200 g day-old bread, 2 pinches sea salt, 3 pinches ground mace, 40 g salted butter, 1 garlic clove
+
+**Method**
+1. Optional brine: simmer the brine ingredients with 2 litres water until dissolved, cool, add the fillets for 1 hour, then pat dry.
+2. Croûtons: heat the oil, toss the torn bread with salt and mace, add butter and garlic when golden, and drain on kitchen paper.
+3. Brown the 250 g butter in a pan until foamy and golden, strain into a bowl, cool and refrigerate until set, then whisk smooth.
+4. Preheat the oven to 195 °C (175 °C fan/gas 5½). Put the fillets on a baking tray, season if not brined, spoon the brown butter generously over each fillet, and bake 7 minutes or until the internal temperature reaches 45 °C.
+5. Cook the shallot and garlic in olive oil 2–3 minutes; add the pan butter and fish juices. Rest the fish 2–3 minutes while finishing the sauce with samphire, lemon juice, seaweed, chives, parsley and pepper.
+6. Serve the hake with the dressing, croûtons and citrus zests.
+
+**Probe and endpoint**: the source's own figure, **45 °C internal** after 7 minutes in a 195 °C oven (a food thermometer is named). Rest 2–3 minutes off the tray.
+
+---
+
+## Temperature consensus
+
+Four fetched recipes now verify oven roasting of hake, from three countries and two method habits: a UK-authored Basque-style sear-and-roast at 200 °C with no number (Basque-style), two Swedish recipes at 150 °C and 125 °C that publish 52 °C and 44–50 °C, and a British 195 °C brown-butter bake that publishes 45 °C. The published figures form a low band of **44–52 °C** across three records, all deliberately below the cut's 60–63 °C default; the seared-and-roasted record gives no number. The leaf records the spread as slow, low-oven cooking textures rather than one universal target, and no figure is imported from another leaf.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 4 (UK Basque-style, Swedish ×2, British) |
+| Culinary groups | B and D; Groups A and C absent |
+| Numeric sources | 3 (45 °C, 52 °C, 44–50 °C) |
+| Non-numeric comparators | 1 (MSC/Tonks, "just cooked through") |
+| Gate | Count gate met; analysis gate met for the low-oven band (3 numeric records) |
+| Search log | 2026-12-18 pass below |
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| English | `baked hake fillet recipe oven temperature`, `baked hake internal temperature` | BBC Food Paul Ainsworth baked hake (accepted, Group B, **45 °C internal**); Spanish Sabores merluza encebollada (60 °C, not needed); The Top Meal (63 °C, Group B duplicate); Food From Portugal, Krumpli and others not needed |
+| Spanish/Portuguese | `merluza al horno receta`, `pescada no forno` | Spanish Sabores and Food From Portugal recipes with oven times but no new tradition for the gate; no new Group A or C source |
+| Swedish/Danish/Norwegian | `kummel i ugn`, `kulmule i ovn` | existing Swedish records and species pages only; no new qualifying source |
+| Turkish, Arabic, South Asian | `hake oven recipe`, `merluza horno` | no qualifying Group A or C oven-roast recipe found |
+
+Negative searches: no Group A or C oven-roasted hake recipe was found.
+
+## Limits
+
+- Groups A and C are absent: the records are British and Swedish only (Groups B and D).
+- One record (MSC/Tonks) gives no internal temperature.
+- The published figures are all low (44–52 °C), below the cut's 60–63 °C default; they are recorded with that caveat and not averaged into a single target.
+- Older records were accepted as written and not re-fetched.
 
 ## Summary
 
-Oven-roasted hake is cooked two ways: seared first and finished hot, or laid in a cool oven and brought up slowly under butter or vegetables. The Swedish recipes are the only ones that measure, and they pull at 44–50 °C and 52 °C, so the leaf's usable band is 44–52 °C for a slowly roasted fillet; the seared Basque-style record gives no number at all. **PARTIAL RESEARCH**: three sources, below the required collection gate.
+Oven-roasted hake is cooked two ways: seared first and finished hot, or laid in a cool-to-moderate oven and brought up under butter or vegetables. Three of the four records measure: 44–50 °C and 52 °C in the Swedish pair, and 45 °C in the British BBC bake; the seared Basque-style record gives no number at all. The count gate is now met at four, and the low-oven band is **44–52 °C**.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, groups B and D.** Count gate met; Groups A and C absent; 3 numeric records (45 °C, 52 °C, 44–50 °C) and 1 non-numeric. Earlier records not re-fetched; updated 2026-12-18. Verified 2026-12-18.

@@ -6,6 +6,7 @@ name: Hake Fillet × Simmer
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [A, B, C]
 -->
 # Hake × Simmer — Recipe Temperature Research
 
@@ -43,6 +44,7 @@ Kummel i en sjudande sås är klassiskt i Baskien och Portugal: filéerna läggs
 
 ### 1. Hake in Green Sauce (Merluza en salsa verde) — Alba Luna Meyer
 **Inspired by**: Recipes From Europe; https://www.recipesfromeurope.com/hake-in-green-sauce/ (fetched 2026-10-24). Basque/Spanish.
+**Tradition**: Basque/Spanish home cooking — **Culinary Group B** (Spanish).
 
 **Serves**: 4 · **Prep**: 10 minutes · **Cook**: about 20 minutes · **Rest**: not stated
 
@@ -66,6 +68,7 @@ Kummel i en sjudande sås är klassiskt i Baskien och Portugal: filéerna läggs
 
 ### 2. Pescado en Salsa Verde (Fish in Green Sauce) — Laylita
 **Inspired by**: Laylita's Recipes; https://www.laylita.com/recipes/pescado-en-salsa-verde-fish-in-green-sauce/ (fetched 2026-10-24). The page identifies the dish as traditional Spanish and names hake/*merluza* as the fish.
+**Tradition**: Spanish home cooking — **Culinary Group B** (Spanish).
 
 **Serves**: 4 · **Prep**: 10 minutes · **Cook**: about 15 minutes · **Rest**: not stated
 
@@ -89,6 +92,7 @@ Kummel i en sjudande sås är klassiskt i Baskien och Portugal: filéerna läggs
 
 ### 3. Ecuadorian Sudado de Pescado (Fish Stew with Plantains) — Laylita
 **Inspired by**: Laylita's Recipes; https://www.laylita.com/recipes/ecuadorian-sudado-de-pescado-fish-stew-plantains/ (fetched 2026-10-24). The fish list explicitly includes hake.
+**Tradition**: Ecuadorian home cooking — **Culinary Group C** (Latin American; not named in the protocol's A–D definitions, so the doubt is recorded).
 
 **Serves**: 4 · **Prep**: 15 minutes · **Cook**: about 30 minutes · **Rest**: not stated
 
@@ -114,6 +118,7 @@ Kummel i en sjudande sås är klassiskt i Baskien och Portugal: filéerna läggs
 
 ### 4. Hake and Potato Potjie (Stew) — Georgia East
 **Inspired by**: Marine Stewardship Council, *The SA Ocean Cookbook*; https://www.msc.org/what-you-can-do/sustainable-fish-seafood-recipes/recipe/hake-and-potato-potjie-stew (fetched 2026-10-24). South African.
+**Tradition**: South African potjie cooking — **Culinary Group C** (South African).
 
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 30 minutes · **Rest**: not stated
 
@@ -139,6 +144,7 @@ Kummel i en sjudande sås är klassiskt i Baskien och Portugal: filéerna läggs
 
 ### 5. Fresh Hake Curry — Dan Toombs
 **Inspired by**: The Curry Guy / Great Curry Recipes; https://greatcurryrecipes.net/2012/04/17/hake-curry/ (fetched 2026-10-24). UK-published Indian-restaurant-style recipe; the page describes the method as a mix of authentic Indian and restaurant-style curry.
+**Tradition**: UK-published Indian-restaurant cooking — **Culinary Group A** (South Asian cooking tradition, UK publication).
 
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 30 minutes · **Rest**: not stated
 
@@ -163,6 +169,7 @@ Kummel i en sjudande sås är klassiskt i Baskien och Portugal: filéerna läggs
 
 ### 6. Nigerian Fish Stew — My Active Kitchen
 **Inspired by**: My Active Kitchen; https://www.myactivekitchen.com/nigerian-fish-stew-recipe/ (fetched 2026-10-24). The page lists hake among the fish that work.
+**Tradition**: Nigerian home cooking — **Culinary Group C** (Nigerian).
 
 **Serves**: 6 · **Prep**: 30 minutes marinade · **Cook**: about 35 minutes · **Rest**: not stated
 
@@ -191,8 +198,42 @@ Six fetched recipes; four put raw or briefly seared hake into a sauce (Basque ×
 
 Simmering suits hake because the sauce does the work the fish cannot do for itself: a lean fillet gives up moisture fast in dry heat, but in a covered pan the sauce keeps the surface wet and the gentle heat sets the flesh before it can dry. It is also the only method here that produces a complete dish from one pan — sauce, fish and often the starch (potatoes, plantains) all in the same vessel. The risk is mechanical: hake separates along its seams, so a vigorous simmer breaks the portions up, which is why every source lowers the heat and covers the pan.
 
+## Temperature consensus
+
+No source in this leaf publishes an internal pull temperature or a served figure. The cues are time and visual: 2–10 minutes once the fish enters the sauce, until it flakes or is just cooked through. A temperature consensus is therefore not claimed; the leaf records recipe evidence only and justifies no temperature change.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 6 (Basque/Spanish, Spanish, Ecuadorian, South African, UK-published Indian-restaurant, Nigerian) |
+| Culinary groups | A, B, C; Group D absent |
+| Numeric sources | 0 |
+| Non-numeric comparators | 6 |
+| Gate | Count gate met; analysis gate not met (no numeric source; two records are hybrids) |
+| Search log | 2026-12-18 pass below |
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| English | `hake stew recipe`, `braised hake internal temperature` | no new qualifying source with an internal temperature; braise leads (Djurenko braised hake) logged separately |
+| Spanish/Portuguese | `merluza en salsa verde`, `pescada guisada` | existing Basque/Spanish records and repeats only; no numeric source |
+| French | `merlu mijoté` | no qualifying French simmered hake recipe found |
+| Nordic, Turkish, Arabic, South Asian | `kummel gryta`, `hake curry` | no qualifying Group D simmered hake recipe found; existing UK-published Indian curry retained |
+
+Negative searches: no source publishes an internal temperature for simmered hake; no Group D simmered hake recipe found.
+
+## Limits
+
+- No source publishes an internal pull temperature or served figure.
+- Group D is absent; Groups A, B and C are represented.
+- Two records (UK-Indian curry, Nigerian stew) are hybrids that brown or grill the fish before simmering.
+- The two Basque records are a same-tradition pair, not independent traditions; the Ecuadorian record is placed in Group C with the Latin America doubt recorded.
+- Older records were accepted as written and not re-fetched.
+
 ## Summary
 
 Simmered hake is a fast, covered, sauce-first method: build the base, lay the fish on it, and cook 5–10 minutes to a visual flake cue. Six fetched sources across Basque, Ecuadorian, South African, Nigerian and UK-Indian practice, none of which publishes an internal temperature.
 
-> ✅ Collection gate met by count — six fetched sources, four direct and two hybrid; no source states an internal temperature, so no temperature consensus is drawn.
+> ⚠️ **PARTIAL RESEARCH — 6 records, groups A, B and C.** Count gate met; analysis gate not met; Group D absent; no numeric source (0 numeric, 6 non-numeric). Earlier records not re-fetched; updated 2026-12-18. Verified 2026-12-18.

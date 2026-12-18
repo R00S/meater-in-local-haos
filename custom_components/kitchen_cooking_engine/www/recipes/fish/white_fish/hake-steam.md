@@ -6,6 +6,7 @@ name: Hake × Steam
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B]
 -->
 # Hake × Steam — Recipe Temperature Research
 
@@ -21,6 +22,7 @@ Hake's lean, tender flakes cook quickly in moist heat; steaming avoids a browned
 
 ### 1. Charo Val — Steamed Hake and Vegetables
 **Inspired by**: Marine Stewardship Council, *The SA Ocean Cookbook 2024*, recipe by Charo Val (fetched 2026-10-24): https://www.msc.org/what-you-can-do/sustainable-fish-seafood-recipes/recipe/sa-steamed-hake-and-vegetables
+**Tradition**: Spanish home cooking (MSC Ocean Cookbook) — **Culinary Group B** (Spanish).
 **Serves**: 2 · **Prep**: 60 min · **Cook**: 8–10 min · **Rest**: not stated
 
 **Ingredients**
@@ -39,6 +41,7 @@ Hake's lean, tender flakes cook quickly in moist heat; steaming avoids a browned
 
 ### 2. Jakub Baster — Steamed Hake with English Peas
 **Inspired by**: StarChefs, chef Jakub Baster of Yingtao, New York (fetched 2026-10-24): https://www.starchefs.com/recipes/steamed-hake
+**Tradition**: American restaurant cooking — **Culinary Group B** (American).
 **Serves**: 4 · **Prep**: not stated · **Cook**: 10 min steaming plus component preparation · **Rest**: not stated
 
 **Ingredients**
@@ -60,6 +63,7 @@ Hake's lean, tender flakes cook quickly in moist heat; steaming avoids a browned
 
 ### 3. Dominic Franks — Steamed Sticky Hake with Ginger, Soy and Garlic
 **Inspired by**: Dom in the Kitchen (fetched 2026-10-24): https://www.dominthekitchen.com/2021/05/steamed-sticky-hake-with-ginger-soy-and-garlic.html
+**Tradition**: British home cooking — **Culinary Group B** (British).
 **Serves**: 2 · **Prep**: not stated · **Cook**: 15 min · **Rest**: not stated
 
 **Ingredients**
@@ -77,8 +81,64 @@ Hake's lean, tender flakes cook quickly in moist heat; steaming avoids a browned
 
 ---
 
-## Evidence limits
+### 4. Steamed Hake with Mustard and Chive Dressing — Irish Heart Foundation
+**Inspired by**: Irish Heart Foundation, "Steamed Hake with Mustard and Chive Dressing", published 2017-06-12; https://irishheart.ie/recipes/steamed-hake-mustard-chive-dressing-serves-4-fish-main (fetched 2026-12-18, HTTP 200). *Hake steamed in parchment parcels over simmering water, served with a mustard and chive dressing.*
+**Tradition**: Irish home cooking — **Culinary Group B** (Irish).
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 10 min · **Rest**: none
 
-Three directly fetched hake recipes confirm steamer, bamboo-steamer and sealed-parcel methods. None publishes an internal-temperature endpoint, so no pull temperature, final serving temperature or consensus is inferred. The collection remains partial and its three recipes do not satisfy the four-to-six-source gate.
+**Ingredients**
+- 4 x 175 g hake fillets, preferably centre cut, pin bones removed
+- 1 tsp fresh chives, snipped, plus 1–2 tbsp for the dressing
+- A little olive oil; freshly ground black pepper
+- Dressing: 2 tbsp wholegrain mustard, 1½ tbsp white-wine vinegar, 2 tbsp olive oil
+- Steamed baby new potatoes and spinach, to serve
 
-> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Three verified sources; fourth distinct source and source-published internal-temperature evidence remain uncollected.
+**Method**
+1. Cut four sheets of parchment paper, brush lightly with olive oil, season with pepper and scatter chives over them.
+2. Place one hake fillet on each sheet; fold in the sides to enclose the fish and twist the edges to seal.
+3. Put the parcels in a large steamer set over a pan of simmering water, cover with a tight-fitting lid and steam 5–6 minutes.
+4. Blend the mustard and vinegar, then pour in the oil in a steady stream while whisking; season with pepper and stir in the chives.
+5. Serve the hake on warmed plates with the dressing spooned over, and the potatoes and spinach alongside.
+
+**Probe and endpoint**: no probe step or internal temperature. Published cue: "The hake should flake slightly when pierced with the tip of a sharp knife, but it should still be moist."
+
+---
+
+## Temperature consensus
+
+No source in this leaf publishes an internal pull temperature or a served figure. The cues are time and visual: 8–10 minutes in a steamer (Spain), 10 minutes in a bamboo steamer until cooked through (US), a 10 + 5 minute sealed oven parcel (UK), and 5–6 minutes in parchment parcels until the fish flakes slightly (Ireland). A temperature consensus is therefore not claimed; the leaf records recipe evidence only.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 4 (Spanish, American, British, Irish) |
+| Culinary groups | B only; Groups A, C and D absent |
+| Numeric sources | 0 |
+| Non-numeric comparators | 4 |
+| Gate | Count gate met; analysis gate not met (no numeric source; all records Group B) |
+| Search log | 2026-12-18 pass below |
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| English | `steamed hake fillet recipe`, `steamed hake parcels` | Irish Heart Foundation steamed hake parcels (accepted, Group B, 5–6 min, flake cue); Mary Contini (Herald Scotland) and WWF SASSI Asian-steamed hake logged as leads; Walter Purkis and London Economic recipes not needed |
+| French | `merlu vapeur recette` | no qualifying French steamed hake recipe found |
+| Spanish/Portuguese | `merluza al vapor`, `pescada a vapor` | existing Spanish record and repeats only; no new numeric source |
+| Nordic, Turkish, Arabic, South Asian | `kummel ångad`, `buğulama hake` | species pages and other fish only; no qualifying Group A, C or D steamed hake recipe found |
+
+Negative searches: no source publishes an internal temperature for steamed hake; no Group A, C or D steamed hake recipe found.
+
+## Limits
+
+- Groups A, C and D are absent: all four records are Group B (Spanish, American, British, Irish).
+- No source publishes an internal pull temperature or served figure.
+- One record (Dom in the Kitchen, §3) is a sealed foil-and-parchment oven parcel rather than a stovetop steamer; it is retained as parcel-steaming evidence.
+- Older records were accepted as written and not re-fetched.
+
+## Summary
+
+Four directly fetched hake recipes confirm steamer, bamboo-steamer, sealed-parcel and stovetop parchment-parcel methods (count gate met). None publishes an internal-temperature endpoint, so no pull temperature, final serving temperature or temperature consensus is inferred.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, Group B only.** Count gate met; Groups A, C and D absent; no numeric source (0 numeric, 4 non-numeric). Earlier records not re-fetched; updated 2026-12-18. Verified 2026-12-18.

@@ -6,6 +6,7 @@ name: Hake Fillet × Poach
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [B, C]
 -->
 # Hake × Poach — Recipe Temperature Research
 
@@ -44,6 +45,7 @@ Pochering är skonsamt mot kummelns lösa flagor: filén läggs i sjudande salta
 
 ### 1. Poached Hake with Honey and Soy Vinaigrette and Quick-Pickled Mushrooms — Michael Caines
 **Inspired by**: Great British Chefs; https://www.greatbritishchefs.com/recipes/poached-hake-recipe-soy-vinaigrette (fetched 2026-10-24). UK publication, Chinese five-spice/soy influence.
+**Tradition**: British publication, soy and five-spice court-bouillon — **Culinary Group B** (British publication).
 
 **Serves**: 4 · **Prep**: not stated · **Cook**: 2 minutes off the heat plus component work · **Rest**: not stated
 
@@ -66,6 +68,7 @@ Pochering är skonsamt mot kummelns lösa flagor: filén läggs i sjudande salta
 
 ### 2. Poached Hake — Reesha Chibba
 **Inspired by**: On The Board; https://www.ontheboard.co.za/blog/poached-hake (fetched 2026-10-24). South African site; coconut-milk poach.
+**Tradition**: South African home cooking — **Culinary Group C** (South African).
 
 **Serves**: 4 · **Prep**: not stated · **Cook**: 10 minutes · **Rest**: 2 minutes
 
@@ -88,6 +91,7 @@ Pochering är skonsamt mot kummelns lösa flagor: filén läggs i sjudande salta
 
 ### 3. Poached Hake with a Simple Tomato Sauce — Atlantis of Kilmore Quay
 **Inspired by**: Atlantis of Kilmore Quay; https://www.atlantisofkilmorequay.ie/recipes/poached-hake-with-a-simple-tomato-sauce/ (fetched 2026-10-24). Irish seafood recipe.
+**Tradition**: Irish home cooking — **Culinary Group B** (Irish).
 
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 17 minutes · **Rest**: not stated
 
@@ -111,6 +115,7 @@ Pochering är skonsamt mot kummelns lösa flagor: filén läggs i sjudande salta
 
 ### 4. Fresh Hake Poached in Onion, Garlic and Tomato Sauce — Maria Lawton
 **Inspired by**: Azorean Greenbean; https://azoreangreenbean.com/fresh-hake-recipe/ (fetched 2026-10-24). Portuguese/Azorean family cooking; the page lists "cod or hake".
+**Tradition**: Portuguese/Azorean family cooking — **Culinary Group B** (Portuguese).
 
 **Serves**: 6 · **Prep**: not stated · **Cook**: about 40 minutes total · **Rest**: not stated
 
@@ -132,6 +137,7 @@ Pochering är skonsamt mot kummelns lösa flagor: filén läggs i sjudande salta
 
 ### 5. Coconut Poached Hake — Food Lover's Market
 **Inspired by**: Food Lover's Market; https://foodloversmarket.co.za/recipe/coconut-poached-hake/ (fetched 2026-10-24). South African publication, tagged Asian/Mediterranean.
+**Tradition**: South African publication, coconut-milk poach — **Culinary Group C** (South African publication).
 
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 15 minutes · **Rest**: not stated
 
@@ -154,6 +160,7 @@ Pochering är skonsamt mot kummelns lösa flagor: filén läggs i sjudande salta
 
 ### 6. Colin poché, sauce crémeuse aux herbes — WW France
 **Inspired by**: WW France; https://www.weightwatchers.com/fr/recette/colin-poche-sauce-cremeuse-aux-herbes/5625ad5db7878c0b34e74a66 (fetched 2026-10-24).
+**Tradition**: French home cooking — **Culinary Group B** (French).
 
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 25 minutes · **Rest**: 30 minutes (court-bouillon)
 
@@ -180,8 +187,41 @@ Five of the six fetched recipes name hake explicitly (Great British Chefs, On Th
 
 Poaching is the only hake method in this collection where the fish never meets hot fat. That matters for a fillet this lean and this soft: there is no crust to set the surface, so the cook has to rely on the liquid temperature and a short clock instead — and every source compensates with a strongly flavoured broth or sauce (soy and honey, coconut and lemongrass, tomato and paprika, herb cream). Court-bouillon poaching also gives a second product, the cooking liquor, which the French source turns into the sauce itself. The cost is that poached hake has no browning at all, so it depends on the sauce for contrast.
 
+## Temperature consensus
+
+No source in this leaf publishes an internal pull temperature or a served figure. The cues are time and visual: 2 minutes off the heat after the stock boils, 10 minutes covered in coconut milk, 15 minutes covered on tomato sauce, 5–10 minutes covered until flaking, 8–10 minutes until firm but flaky, and 10 minutes on low in court-bouillon. A temperature consensus is therefore not claimed; the leaf records recipe evidence only and justifies no temperature change.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 6 (British, South African ×2, Irish, Portuguese/Azorean, French-ambiguous) |
+| Culinary groups | B and C; Groups A and D absent |
+| Numeric sources | 0 |
+| Non-numeric comparators | 6 |
+| Gate | Count gate met; analysis gate not met (no numeric source) |
+| Search log | 2026-12-18 pass below |
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| English | `poached hake recipe`, `poached hake internal temperature` | no new qualifying source with an internal temperature; earlier six records repeated |
+| French | `colin poché température`, `merlu poché` | species ambiguity noted for the WW France record; no numeric source |
+| Spanish/Portuguese | `merluza al vapor`, `pescada cozida` | species pages and repeats only; no new qualifying source |
+| Nordic, Turkish, Arabic, South Asian | `kummel pocherad`, `hake poach` | no qualifying Group A or D poached hake recipe found |
+
+Negative searches: no source publishes an internal temperature for poached hake; no Group A or D poached hake recipe found.
+
+## Limits
+
+- No source publishes an internal pull temperature or served figure.
+- Groups A and D are absent; only Groups B and C are represented.
+- One record (WW France, §6) names *colin*, which can mean pollock or hake; kept with the species caveat.
+- Older records were accepted as written and not re-fetched.
+
 ## Summary
 
 Poached hake divides into court-bouillon poaching in a deep flavoured bath (2–15 minutes depending on the source and the vessel) and sauce poaching on a shallow base (5–15 minutes covered). Six fetched sources, five of them hake-specific, meet the collection count; none supplies an internal temperature, so the leaf records method and timing evidence only.
 
-> ✅ Collection gate met — six fetched sources (UK, ZA ×2, IE, PT/Azores, FR-ambiguous); no source states an internal temperature, so no temperature consensus is drawn.
+> ⚠️ **PARTIAL RESEARCH — 6 records, groups B and C.** Count gate met; analysis gate not met; Groups A and D absent; no numeric source (0 numeric, 6 non-numeric). Earlier records not re-fetched; updated 2026-12-18. Verified 2026-12-18.
