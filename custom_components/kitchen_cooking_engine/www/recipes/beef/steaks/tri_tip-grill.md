@@ -6,6 +6,7 @@ name: Tri-Tip × Grill
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, D]
 -->
 # Tri Tip × Grill — Recipe Temperature Research
 
@@ -126,21 +127,76 @@ På grill mår tri-tip bäst av två zoner: direkt värme för skorpan och indir
 
 ---
 
+### 5. Helgrillad Tri-tip med chipotle & sötpotatis (Gröna gårdar)
+**Source**: Gröna gårdar, "Helgrillad Tri-tip med chipotle & sötpotatis", https://gronagardar.se/blogs/recept/helgrillad-tri-tip-med-chipotle-sotpotatis (published 3 June 2026; fetched 2026-12-18)
+**Serves**: 4 · **Prep**: 30 min rest · **Cook**: about 60 min · **Rest**: 15 min
+
+**Ingredients**
+- 800 g tri-tip
+- **Marinade:** 2 chipotle chillies (smoked chilli); 1 organic lime, zest and juice; 2 tbsp rapeseed oil; 2 garlic cloves; 1 tbsp soy sauce; ½ tsp ground cumin; ½ tsp paprika powder; freshly ground black pepper
+- **Side:** 700 g sweet potato; 1 tbsp rapeseed oil; flaky salt
+- Padrón peppers, and a sauce or coleslaw, to serve
+
+**Method**
+1. Blend the marinade ingredients in a mixer or with a stick blender. Rub the meat with the mixture and leave it about 30 minutes.
+2. Grill the meat on both sides until the internal temperature reaches about **56–57 °C**.
+3. Rest the meat in foil about 15 minutes before slicing.
+4. Set the oven to 225 °C. Peel and slice the sweet potato, toss with the oil in a roasting tray and roast 20–25 minutes until coloured.
+5. Grill the Padrón peppers quickly on the remaining heat.
+6. Serve with a sauce or coleslaw.
+
+**Pull / target**: **56–57 °C (133–135 °F) core** on the grill; no probe placement is stated. Final serving temperature: **not stated separately**; rest 15 minutes.
+
+**What the source adds**: the first Swedish Group D grill record, with a chipotle-lime rub and a measured 56–57 °C target; the side-dish method is included, but there is no probe placement or separate serving figure.
+
+---
+
+---
+
 ## Temperature consensus
 
-| Tradition | Stated pull | Stated final |
-|-----------|-------------|--------------|
-| Danish indirect gas grill (Madens Verden) | 56 °C core | 58–60 °C after a 15 min rest |
-| US / Eastern-European oven method cooked on the grill (Immaculate Bites) | 57 °C | 58–62 °C |
-| German constant-turn grill (Chefkoch.de) | 54–57 °C core | 57–60 °C |
-| Californian Santa Maria (bbqtritip.com) | 125–130 °F / 52–54 °C | 130–135 °F / 54–57 °C |
+| Record | Tradition | Stated pull | Stated final |
+|-----------|-------------|-------------|--------------|
+| 1. Madens Verden | Danish indirect grill | 56 °C core | 58–60 °C after a 15 min rest |
+| 2. Immaculate Bites | US / Eastern-European oven method cooked on the grill | 57 °C | 58–62 °C |
+| 3. Chefkoch.de | German constant-turn grill | 54–57 °C core | 57–60 °C |
+| 4. bbqtritip.com | Californian Santa Maria | 125–130 °F / 52–54 °C | 130–135 °F / 54–57 °C |
+| 5. Gröna gårdar | Swedish grill | 56–57 °C core | not stated separately; rest 15 min |
 
-Four fetched sources agree on the shape of the cook and differ by a few degrees on the number.
+Five fetched sources agree on the shape of the cook and differ by a few degrees on the number.
 The two that sear first and finish indirect — the Californian original and the adapted oven method —
-pull lowest (52–54 °C and 57 °C), while the all-indirect Danish cook pulls at 56 °C and the
-constant-turn German method reads 54–57 °C at the core before a 2–4 minute foil rest. Every
-source expects a 3–5 °C climb during the rest, and none recommends going past 57 °C for
-medium-rare: the Californian page says outright that the whole lean roast is separated from
-overcooked by about 10 °F. Thickness is the reason the numbers scatter — the tapered end of the
-triangle reaches target long before the centre, so each source's figure is really a reading of the
-thickest part.
+pull lowest (52–54 °C and 57 °C), while the all-indirect Danish cook pulls at 56 °C, the
+constant-turn German method reads 54–57 °C at the core before a 2–4 minute foil rest, and the
+Swedish record targets 56–57 °C and rests 15 minutes. The pull/target range is **52–57 °C** and the
+served range is **54–62 °C** where stated. Thickness is the reason the numbers scatter — the tapered
+end of the triangle reaches target long before the centre, so each source's figure is really a
+reading of the thickest part.
+
+## What makes this method special
+
+A general grill gives the tri-tip a two-zone cook — direct heat for the crust, indirect heat for the
+lean interior — without committing to charcoal or a smoker. The tapered shape means the point runs
+hotter than the heel, so the probe goes in the thickest part and the thin end is parked away from
+the heat. The rubs range from a simple salt-and-pepper Santa Maria mix to a smoky chipotle-lime paste.
+
+## Summary
+
+Grilling a tri-tip works best as a two-zone cook that builds a crust first and finishes gently, so the
+lean centre stays pink while the thin point does not dry out. Five records cover a pull/target range of
+52–57 °C and a served range of 54–62 °C where stated; Groups B and D are present, and Groups A and C
+remain open.
+
+## Method boundary
+
+This leaf covers general or gas grilling and recipes that do not name a charcoal or wood fuel. Charcoal-only
+and kamado recipes belong in `tri_tip-charcoal_grill.md`; a smoker chamber belongs in `tri_tip-smoker.md`; recipes
+cooked entirely in a pan belong in `tri_tip-pan_sear.md`.
+
+## Collection status and search log
+
+- **Records:** 5 (records 1–4 accepted as written; record 5 Gröna gårdar fetched 2026-12-18). **Numeric sources:** 5; **non-numeric comparators:** 0.
+- **Groups:** B (Immaculate Bites, Chefkoch.de, bbqtritip.com), D (Madens Verden, Gröna gårdar).
+- **Searched 2026-12-18** in Swedish (`tri-tip grill`, `rostlock med kappa grill`), German (`Tri-Tip grillen`), Japanese (`トライティップ グリル`) and English for grill recipes. Accepted Gröna gårdar (Swedish Group D). Rejected/not used: German Grillfürst and Don Carne pages (German Group B duplicates; the Grillfürst page is used only for the German name in the cut), US grill pages (Group B duplicates), and a Japanese charcoal-grill blog (soy marinade without a measured soy amount and prose steps); no qualifying Group A or C grill recipe was found.
+- **Limits:** Groups A and C remain open; record 5 gives no probe placement or final serving temperature, and earlier book/online records are accepted as written.
+
+> ⚠️ **PARTIAL RESEARCH — Groups A and C are open; counts are recorded in the cut file.**

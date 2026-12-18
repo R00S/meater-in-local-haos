@@ -6,6 +6,7 @@ name: Tri-Tip × Sous Vide
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, D]
 rest_time_min: 0
 rest_time_max: 3
 carryover_temp_c: 1
@@ -101,3 +102,64 @@ Sous vide passar tri-tip eftersom den långa, exakta temperaturen jämnar ut ett
 6. Insert MEATER probe. **Core reads 54–57 °C (129–135 °F)**.
 7. No resting needed — juices are already redistributed from the bath. Slice immediately against the grain.
 *Final core temperature: 55–57 °C (131–135 °F).*
+
+---
+
+### 4. Trip Tip Sous Vide barbecue (Recept by Axenhorn)
+**Source**: christopher, "Trip Tip Sous Vide barbecue", Recept by Axenhorn, https://www.axenhorn.se/recipe/trip-tip-sous-vide-barbecue (published 28 August 2017; updated 10 October 2017; fetched 2026-12-18)
+**Serves**: not stated · **Prep**: 15 min · **Cook**: about 6 h in the bath + sear · **Rest**: about 10 min
+
+**Ingredients**
+- 1 kg tri-tip
+- 2 tsp flaky salt
+- 1 tsp freshly ground black pepper
+- 2 tsp muscovado sugar
+- 1 dl (100 ml) barbecue sauce
+
+**Method**
+1. Set the water bath to **54.4 °C**.
+2. Rub half the salt and pepper over the meat. Put the meat in a vacuum bag or zip-lock bag with half the barbecue sauce and seal.
+3. Cook about **6 hours** in the water bath.
+4. Remove the meat and dry it with kitchen paper. Brush it with the remaining barbecue sauce and season with the remaining salt and pepper.
+5. Finish by searing on a hot surface in a frying pan or on a very hot grill, for a crust.
+6. Rest about 10 minutes, slice and serve.
+
+**Probe note**: as a sealed-bag cook, the circulator temperature (54.4 °C) is the cook target; no probe can be inserted during the bath, and the recipe prints no post-bath internal temperature check. The step 5 sear is for the crust only.
+
+**Pull / target**: **54.4 °C (130 °F) bath for about 6 hours**. Final serving temperature: **not stated separately**; rest about 10 minutes.
+
+**What the source adds**: the first Swedish Group D sous-vide record — 54.4 °C for 6 hours with barbecue sauce in the bag, then a pan or grill sear and a 10-minute rest; it gives no post-bath internal check and no serving count.
+
+---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Bath target | Final/core |
+|---|---|---|---|---|
+| 1. Madens Verden | Danish | medium-rare | 56 °C, 3 h | 56–58 °C |
+| 2. ichkoche.at | Austrian | none named | 60 °C, 3 h | 58–62 °C |
+| 3. GialloZafferano | Italian | medium-rare | 55 °C, 3 h | 55–57 °C |
+| 4. Axenhorn | Swedish | none named | 54.4 °C, 6 h | not stated separately |
+
+The four records span a bath range of **54.4–60 °C** and a final/core range of **55–62 °C** where stated. The Swedish record uses the lowest bath and the longest time (6 hours); the others run about 3 hours, with the Austrian recipe at the top of the bath range. The bath target is the cook temperature, so disagreement here is a doneness choice, not a probe error.
+
+## What makes this method special
+
+A sous-vide bath holds the tri-tip at one exact temperature for hours, so the thick heel and thin point come out evenly cooked and the lean muscle stays juicy. A short hard sear after the bath gives the crust that the wet bath cannot, and the final temperature is set by the bath rather than by carryover. The probe has no role during the cook; it only checks after the bath if the cook wants a reading.
+
+## Summary
+
+Sous vide turns the uneven tri-tip into an edge-to-edge pink roast by holding the whole piece at one precise bath temperature, then a quick sear adds the crust. Four records cover a bath range of 54.4–60 °C and a final range of 55–62 °C where stated; Groups B and D are present, and Groups A and C remain open.
+
+## Method boundary
+
+This leaf covers sealed-bag cooking in a temperature-controlled water bath; the circulator is the cook target, and the probe is only a post-bath check. Post-bath searing in a pan or on a grill is part of the sous-vide recipe and not a pan-sear or grill record. Recipes cooked only in an oven, pan or grill belong in their own leaves.
+
+## Collection status and search log
+
+- **Records:** 4 (records 1–3 accepted as written; record 4 Axenhorn fetched 2026-12-18). **Numeric sources:** 4; **non-numeric comparators:** 0.
+- **Groups:** B (ichkoche.at, GialloZafferano), D (Madens Verden, Axenhorn).
+- **Searched 2026-12-18** in Swedish (`tri-tip sous vide`, `trip tip sous vide`), Japanese (`トライチップ 低温調理`), Danish and English for sous-vide tri-tip recipes. Accepted Axenhorn (Swedish Group D). Rejected/not used: an INKBIRD Japanese sous-vide article (retailer brand blog with no named human author), US/English sous-vide pages (Group B duplicates), and pages adapted from other cuts; no qualifying Group A or C sous-vide recipe was found.
+- **Limits:** Groups A and C remain open; record 4 gives no serving count and no post-bath internal temperature; records 1–3 are accepted as written (records 2–3 are adaptations of other steaks to tri-tip).
+
+> ⚠️ **PARTIAL RESEARCH — Groups A and C are open; counts are recorded in the cut file.**

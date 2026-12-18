@@ -6,6 +6,7 @@ name: Tri-Tip × Pan Sear
 category: beef
 meat: cow
 cut_type: Steaks
+culinary_groups: [B, D]
 -->
 # Tri Tip × Pan Sear — Recipe Temperature Research
 
@@ -97,3 +98,59 @@ Pannsearing av tri-tip kan göras på två sätt: hel stek som bryns runtom och 
 6. Rest 5 minutes. Slice in half at the seam, then slice each half against the grain.
 7. Reduce reserved marinade in a saucepan to a sauce. Drizzle over.
 *Final resting temperature: 58–62 °C (136–144 °F).*
+
+---
+
+### 4. Tri tip (Hank's True BBQ)
+**Source**: Hank's True BBQ, "Tri tip", https://hankstruebbq.com/se/tri-tip (published 15 September 2018; fetched 2026-12-18)
+**Serves**: 4 · **Prep**: 2 h–overnight dry brine · **Cook**: about 1 h 30 min · **Rest**: not timed (rest on board until the temperature drops 1–2 °C)
+
+**Ingredients**
+- 700–900 g tri-tip
+- 1 tsp salt
+
+**Method**
+1. Trim any thin membranes from the surface. Sprinkle the salt evenly over the meat and dry-brine it in the fridge overnight, or at least 2 hours.
+2. Set the oven to top and bottom heat, **120 °C**. Put the meat on a baking sheet in the middle of the oven and insert a thermometer in the thickest part.
+3. The target is 56–58 °C, but because this is a reverse sear, take the meat out earlier, typically at **52–53 °C**.
+4. Put the meat on a plate or board, still with the thermometer in, and watch until the temperature drops 1–2 °C.
+5. Meanwhile heat a frying pan on the stove until very hot. Sear the meat on all sides, turning often, until it has a good crust and the internal temperature is **56–58 °C**; it is then done.
+6. Slice and serve, cutting across the fibres; the fibres run in different directions in a tri-tip, so check the grain.
+
+**Pull / target**: **52–53 °C (126–127 °F) from the oven, then 56–58 °C (133–136 °F) after the pan sear**. Final serving temperature: **56–58 °C / 133–136 °F** (medium-rare) at the end of the sear; no separate resting time is printed.
+
+**What the source adds**: the first Swedish Group D pan-sear record and a reverse sear finished in the pan — 120 °C oven to 52–53 °C, waiting for a 1–2 °C drop, then a very hot pan sear to 56–58 °C; only the salt is quantified, the source mentions no pan fat, and no timed rest is given.
+
+---
+
+## Temperature consensus
+
+| Record | Tradition | Doneness named | Pull | Served at |
+|---|---|---|---|---|
+| 1. Chefkoch.de | German | medium | 54–57 °C | 57–60 °C |
+| 2. Madens Verden | Danish | medium-rare | 54–56 °C | 56–59 °C |
+| 3. Immaculate Bites | American | medium-rare | 57 °C | 58–62 °C |
+| 4. Hank's True BBQ | Swedish | medium-rare | 52–53 °C oven, 56–58 °C after sear | 56–58 °C |
+
+Four records cover a pull/target range of **52–57 °C** and a served range of **56–62 °C**. The Swedish reverse-sear record pulls lowest from the oven (52–53 °C) and finishes in the pan at 56–58 °C; the other three sear in the pan from the start and rest a few minutes. The numbers sit close together because the lean cut dries out above medium.
+
+## What makes this method special
+
+The pan gives the tri-tip a hard, dark crust without lighting a grill, and a whole roast can be seared on all sides or sliced into steaks first. Because the triangle is thicker at the heel, the probe in the thickest part decides when to pull. The first three records use a hot pan with a thin film of fat; the reverse-sear record adds an oven stage first and keeps the final sear in the pan, naming no added fat.
+
+## Summary
+
+Pan searing suits the small roast or thick steak cut from the tri-tip, giving a dark crust and a pink, sliceable centre without a grill. Four records span a pull/target range of 52–57 °C and a served range of 56–62 °C; Groups B and D are present, and Groups A and C remain open.
+
+## Method boundary
+
+This leaf covers searing in a hot pan with a thin film of oil, including sear-then-oven recipes and a reverse sear whose final browning is in the pan. Shallow- or deep-fried recipes belong in a pan-fry leaf if one is added; a roast cooked entirely in the oven belongs in `tri_tip-oven_roast.md`.
+
+## Collection status and search log
+
+- **Records:** 4 (records 1–3 accepted as written; record 4 Hank's True BBQ fetched 2026-12-18). **Numeric sources:** 4; **non-numeric comparators:** 0.
+- **Groups:** B (Chefkoch.de, Immaculate Bites), D (Madens Verden, Hank's True BBQ).
+- **Searched 2026-12-18** in Swedish (`tri-tip stekpanna`, `rostlock med kappa panna`), German (`Bürgermeisterstück Pfanne`), Japanese (`トライティップ ステーキ フライパン`), Turkish and English for pan-sear tri-tip recipes. Accepted Hank's True BBQ (Swedish Group D). Rejected/not used: German cookandsoul.de, filetsteak.org and gernekochen.de sear-then-oven pages (German Group B duplicates), US pan-seared/oven-finished pages (Group B duplicates), and Turkish generic antrikot pages (different cut); no qualifying Group A or C pan-sear recipe was found.
+- **Limits:** Groups A and C remain open; record 4 quantifies only the salt, mentions no pan fat and gives no timed rest, and is a reverse sear finished in the pan; earlier records are accepted as written.
+
+> ⚠️ **PARTIAL RESEARCH — Groups A and C are open; counts are recorded in the cut file.**
