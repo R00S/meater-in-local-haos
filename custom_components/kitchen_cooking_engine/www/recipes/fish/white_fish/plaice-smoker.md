@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 2
+culinary_groups: [B]
 -->
 # Plaice × Smoker — Recipe Temperature Research
 
@@ -72,7 +73,7 @@ Sonden sätts i den tjockaste delen av den övre filén.
 
 ---
 
-## Temperature discussion
+## Temperature consensus — one record, no consensus claimed
 
 One record is not a consensus, and this leaf does not pretend otherwise.
 
@@ -90,6 +91,44 @@ is a plaice recipe, so none is counted as a record here.
 *Räucherscholle* production or smokehouse page with a time, a British hot-smoked flatfish recipe, and a fourth
 from any Group A, C or D kitchen. Until then the cut's `smoker` line stays declared.
 
+## Summary
+
+One fetched hot-smoked plaice recipe exists in this pass: a German home wok-smoke (Küchengötter,
+Wacholder-Schollen), brined overnight, air-dried one hour and smoked 30 minutes at falling heat from
+90 °C. It states no core temperature. German guides name plaice as smokeable but give no recipe, and
+searches in Danish, Swedish, Finnish, Polish, English and Dutch returned no second qualifying recipe,
+so the leaf stays at 1 of 4 records and Group B only.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 1 (German) |
+| Culinary groups | B only; Groups A, C and D absent |
+| Numeric sources | 0 |
+| Non-numeric comparators | 1 |
+| Gate | Open — 1 of 4 records |
+| Search log | 2026-12-18 pass below |
+
+## Limits
+
+- Count gate open: 1 of 4 records; a second record from a different tradition is owed.
+- No record gives an internal temperature; the 90 °C figure is the wok's starting heat, not a core target.
+- Groups A, C and D are absent.
+- Earlier records were accepted as written and not re-fetched.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| German | `Räucherscholle Rezept`, `Scholle räuchern` | Küchengötter record already held; Anglerboard and Grillsportverein forum posts (anonymous, no quantities) and NDR general article logged; commercial *Räucherscholle* pages are product pages, not recipes |
+| Danish | `røget rødspætte opskrift` | no recipe with quantities and numbered steps; only pan-fried and species pages |
+| Swedish, Finnish, Norwegian | `rökt rödspätta`, `savustettu kampela` | no smoked plaice recipe found |
+| English, Dutch, Polish | hot-smoked plaice | no qualifying recipe found |
+
+**What would close this leaf:** three more fetched smoking recipes with quantities and numbered steps, ideally
+German *Räucherscholle*, Danish *røget rødspætte*, Swedish *rökt rödspätta*, or a Group A/C/D kitchen.
+
 ## Tree position
 
 | Field | Value |
@@ -100,3 +139,5 @@ from any Group A, C or D kitchen. Until then the cut's `smoker` line stays decla
 | Method slug | `smoker` |
 | File | `plaice-smoker.md` |
 | Full path | `www/recipes/fish/white_fish/plaice-smoker.md` |
+
+> ⚠️ **PARTIAL RESEARCH — 1 record, Group B only.** Collection gate open (1 of 4 records); Groups A, C and D absent; no numeric source. Verified 2026-12-18.

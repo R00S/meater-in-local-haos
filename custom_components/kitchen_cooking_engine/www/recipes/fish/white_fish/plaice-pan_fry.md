@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 1
+culinary_groups: [B, D]
 -->
 # Plaice × Pan Fry — Recipe Temperature Research
 
@@ -46,7 +47,7 @@ en fisk som släpper pannan innan den vänds. Sonden sätts i den tjockaste dele
 
 ### 1. Stekt rödspätta (SwedishFood.com)
 **Inspired by**: John Duxbury, SwedishFood.com, "Plaice, fried (Stekt rödspätta)"; https://www.swedishfood.com/mains/plaice-fried (fetched 2026-12-12; published 4 May 2013).
-**Tradition**: Swedish home cooking — **Culinary Group B** (Swedish).
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
 **Serves**: 2 · **Prep**: 5 min · **Cook**: 15 min
 
 **Temperature guidance** (as the source states it):
@@ -72,7 +73,7 @@ en fisk som släpper pannan innan den vänds. Sonden sätts i den tjockaste dele
 
 ### 2. Panerad rödspätta (Arla Sweden)
 **Inspired by**: Arla, "Panerad rödspätta"; http://www.arla.se/recept/panerad-rodspatta (fetched 2026-12-12; published 24 September 2023).
-**Tradition**: Swedish home cooking — **Culinary Group B** (Swedish).
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 5 min
 
 **Temperature guidance** (as the source states it):
@@ -96,7 +97,7 @@ en fisk som släpper pannan innan den vänds. Sonden sätts i den tjockaste dele
 
 ### 3. Stegte rødspætter (Arla Denmark)
 **Inspired by**: Arla, "Stegte rødspætter"; https://www.arla.dk/opskrifter/stegte-rodspatter (fetched 2026-12-12; published 20 March 2013).
-**Tradition**: Danish home cooking — **Culinary Group B** (Danish).
+**Tradition**: Danish home cooking — **Culinary Group D** (Danish).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 20 min
 
 **Temperature guidance** (as the source states it):
@@ -145,7 +146,7 @@ en fisk som släpper pannan innan den vänds. Sonden sätts i den tjockaste dele
 
 ### 5. Stegt rødspætte med persillesauce (Valdemarsro)
 **Inspired by**: Valdemarsro, "Stegt rødspætte med persillesauce"; https://www.valdemarsro.dk/stegt-roedspaette (fetched 2026-12-12; published 31 May 2021).
-**Tradition**: Danish home cooking — **Culinary Group B** (Danish).
+**Tradition**: Danish home cooking — **Culinary Group D** (Danish).
 **Serves**: 4 · **Prep**: 45 min · **Cook**: 45 min total
 
 **Temperature guidance** (as the source states it):
@@ -167,7 +168,7 @@ en fisk som släpper pannan innan den vänds. Sonden sätts i den tjockaste dele
 
 ---
 
-## Temperature discussion
+## Temperature consensus — no consensus claimed
 
 Five records, no probe. What they agree on is the sequence and the fat, and what they disagree on is time per
 side, which follows from whole fish against fillets.
@@ -185,8 +186,41 @@ butter with a little oil; turn only when the fish releases.** The spread of four
 the five records is not a disagreement about doneness but about thickness, and every page uses a visual test
 rather than a number.
 
-**Group spread**: all five records are Group B (Swedish, Danish, German). The leaf has no Group A, C or D
-record, and that is recorded in the cut file as debt rather than repaired here.
+**Group spread**: four records are Group D (Swedish ×2, Danish ×2) and one is Group B (German). The leaf has
+no Group A or C record, and that is recorded in the cut file as debt rather than repaired here.
+
+## Summary
+
+Five records, no page-stated internal temperature. Whole plaice of 300–400 g fries 5–8 minutes a side
+at medium to medium-high heat; thin fillets take 1–2 minutes a side. Butter, with a little oil to keep it
+from burning, is the fat in four of five records. Every page tests by eye — golden crust, firm white flesh,
+a fish that moves freely before the turn. Four records are Group D (Swedish, Danish) and one is Group B
+(German).
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 5 (Swedish ×2, Danish ×2, German) |
+| Culinary groups | B and D; Groups A and C absent |
+| Numeric sources | 0 page-stated internal temperatures |
+| Non-numeric comparators | 5 |
+| Gate | Count gate met; four traditions not met |
+| Search log | 2026-12-18 pass below |
+
+## Limits
+
+- Groups A and C are absent: four records Group D, one Group B.
+- No page states an internal temperature; all five judge by eye or time.
+- The 100 °C oven figure in the Danish Arla record is a holding temperature, not an internal target.
+- Earlier records were accepted as written and not re-fetched.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| English, German, Danish, Swedish, Dutch | pan-fried plaice recipes | existing five records confirmed; no new numeric source and no qualifying Group A/C pan-fried plaice recipe found |
+| Polish, Finnish, Turkish, Arabic | *smażony gładzica*, *paistettu kampela*, *tavada dil balığı*, *سمك موسى مقلي* | species pages and other flatfish; no qualifying plaice recipe with quantities and numbered steps |
 
 ## Tree position
 
@@ -198,3 +232,5 @@ record, and that is recorded in the cut file as debt rather than repaired here.
 | Method slug | `pan_fry` |
 | File | `plaice-pan_fry.md` |
 | Full path | `www/recipes/fish/white_fish/plaice-pan_fry.md` |
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, groups B and D.** Count gate met; Groups A and C absent; 0 numeric records. Verified 2026-12-18.

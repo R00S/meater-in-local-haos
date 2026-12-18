@@ -6,6 +6,10 @@ name: Plaice × Oven Bake
 category: fish
 meat: white_fish
 cut_type: White Fish
+rest_time_min: 0
+rest_time_max: 2
+carryover_temp_c: 1
+culinary_groups: [B, D]
 -->
 # Plaice × Oven Bake — Recipe Temperature Research
 
@@ -38,6 +42,7 @@ krullar sig i värmen — en krullad plattfisk lyfter sin tjockaste del från pl
 
 ### 1. Ugnsstekt rödspätta med skogschampinjoner och kapris — Tina Nordström (Sweden)
 **Inspired by**: https://tina.se/ugnsstekt-rodspatta-med-skogschampinjoner-och-kapris/ (fetched 2026-10-26). Tina Nordström, Swedish chef and television cook; recipe on her own site. **Culinary Group D**.
+**Tradition**: Swedish chef cooking — **Culinary Group D** (Swedish).
 **Serves**: 4 · **Prep**: not stated · **Cook**: ~15 min · **Rest**: none stated
 
 **Ingredients**
@@ -63,6 +68,7 @@ krullar sig i värmen — en krullad plattfisk lyfter sin tjockaste del från pl
 
 ### 2. Rödspätta — Tasteline ingredient guide (Sweden)
 **Inspired by**: https://www.tasteline.com/ingrediens/rodspatta/ (fetched 2026-10-26). Tasteline (Swedish recipe site), editorial ingredient page with photography and styling by Lisa Löwenborg. **Culinary Group D**.
+**Tradition**: Swedish editorial house rule — **Culinary Group D** (Swedish).
 **Applies to**: 85 published plaice recipes indexed on the page
 
 **Facts as published**
@@ -76,6 +82,7 @@ krullar sig i värmen — en krullad plattfisk lyfter sin tjockaste del från pl
 
 ### 3. Helstekt rödspätta med pepparrotssmör och rödbetor — Allt om Mat / Mitt kök, Annika Broman (Sweden)
 **Inspired by**: https://alltommat.expressen.se/recept/helstekt-rodspatta-med-pepparrotssmor-rodbetor/ (fetched 2026-10-26). Allt om Mat (Expressen), recipe from *Mitt kök* by Annika Broman, 3.6/5 from 69 votes. **Culinary Group D**.
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
 **Serves**: 4 · **Prep**: not stated · **Cook**: 15–20 min in the oven after searing · **Rest**: none stated
 
 **Ingredients**
@@ -100,6 +107,7 @@ krullar sig i värmen — en krullad plattfisk lyfter sin tjockaste del från pl
 
 ### 4. Hel rødspætte i ovn — Holger Rørby Madsen, Madens Verden (Denmark)
 **Inspired by**: https://madensverden.dk/hel-roedspaette-i-ovn-2/ (fetched 2026-10-26). Madens Verden, Danish recipe site, 4.5/5 from 13 votes; recipe and video by Holger Rørby Madsen. **Culinary Group D**.
+**Tradition**: Danish home cooking — **Culinary Group D** (Danish).
 **Serves**: 4 (one fish per person) · **Prep**: 10 min · **Cook**: 20 min · **Rest**: none stated
 
 **Ingredients**
@@ -121,7 +129,32 @@ krullar sig i värmen — en krullad plattfisk lyfter sin tjockaste del från pl
 
 ---
 
-## Temperature summary
+### 5. Scholle im Backofen mit Parmesan-Panko-Kruste — Elle Republic (Germany)
+**Inspired by**: Elle Republic, "Scholle im Backofen mit Parmesan-Panko-Kruste"; https://ellerepublic.de/scholle-im-backofen/ (fetched 2026-12-18; published 2021-10-27). Author credited as Elle.
+**Tradition**: German home cooking — **Culinary Group B** (German).
+**Serves**: 4 as a side, 2 as a main · **Prep**: 15 min · **Cook**: 15 min · **Rest**: 2–3 min
+
+**Ingredients**
+- 4 plaice fillets (Scholle), about 450 g
+- Salt and freshly ground pepper
+- 30 g Parmesan, freshly grated
+- 20 g panko or coarse breadcrumbs
+- 2 tbsp unsalted butter, melted
+- 1 tbsp extra-virgin olive oil, plus more for the pan
+- For the salad: 1 large cucumber, 3 handfuls peas, 2 radishes, mint, arugula, lemon juice, sea salt, pepper
+
+**Method**
+1. Preheat the oven to **220 °C** (fan 200 °C). *(verbatim)*
+2. Rinse the fillets, pat dry, season with salt and pepper, and lay them side by side in an oiled baking dish. *(verbatim)*
+3. Mix Parmesan with panko, then stir in melted butter and olive oil; spread evenly over the fillets. *(verbatim)*
+4. Bake about **15 minutes**, depending on fillet thickness, until the fish is cooked through and the crust golden. Rest 2–3 minutes before serving. *(verbatim)*
+5. Meanwhile prepare the cucumber-pea-radish salad with mint, arugula and lemon, and serve alongside. *(paraphrase)*
+
+**Recorded temperature**: **none published** — a 220 °C oven and about 15 minutes, judged by the crust and by the fish being cooked through. This is the leaf's first non-Nordic record and breaks the all-Nordic duplication.
+
+---
+
+## Temperature consensus — one editorial figure below, no consensus claimed
 
 | Oven | Recorded temperature | Source | Form |
 |------|----------------------|--------|------|
@@ -130,9 +163,9 @@ krullar sig i värmen — en krullad plattfisk lyfter sin tjockaste del från pl
 | 80 °C | *none published* | Allt om Mat / Broman (SE) | seared first, held to finish |
 | 210 °C fan | *none published* | Madens Verden (DK) | whole fish, 20 min fixed |
 
-**What this supports.** Two independent numbers, **48 °C at the bone and 50–52 °C in the flesh**, from a chef and a recipe publication — consistent once the probe site is accounted for, since the bone runs a degree or two behind the flesh. Both sit below the cut's `well_done` target of 63 °C, which the hub currently recommends; nothing in this leaf evidences 63 °C for baked plaice.
+**What this supports.** Two independent numbers, **48 °C at the bone and 50–52 °C in the flesh**, from a chef and a recipe publication — consistent once the probe site is accounted for, since the bone runs a degree or two behind the flesh. Both sit below the cut's `well_done` target of 63 °C, which the hub currently recommends; nothing in this leaf evidences 63 °C for baked plaice. The fifth record (Elle Republic, German) publishes no internal temperature, so it adds a tradition but not a number.
 
-**What it does not support, and why this leaf is thin.** Only two of four records publish any number, and **all four are Nordic** (three Swedish, one Danish) — a `duplicate_tradition` gap. The two silent records are not sloppy: both are explicit that plaice is done by feel ("fast och stunsig") or by a fixed time, which is what a 3–5 cm fish invites. A German *Scholle*, Dutch *schol* or British plaice record with a temperature would give this leaf a second tradition and a fourth number.
+**What it does not support, and why this leaf is thin.** Only two of five records publish any number. Four are Nordic (three Swedish, one Danish) and one is German (Elle Republic); the duplicate-Nordic gap is partly eased but the leaf still has no Group A or C record and no second numeric tradition. The silent records are not sloppy: they are explicit that plaice is done by feel ("fast och stunsig"), by a fixed time, or by a golden crust, which is what a 3–5 cm fish invites.
 
 ## What makes this method special
 
@@ -140,4 +173,33 @@ Oven baking is the least interventionist way to cook a flatfish, and the records
 
 ## Summary
 
-Four records, two with a number: **48 °C at the bone from a Swedish chef's 225 °C bake, and 50–52 °C as Tasteline's house rule** for plaice however it is cooked. Two Danish and Swedish records bake whole plaice at 210–225 °C or hold it at 80 °C and publish no internal temperature at all, judging by feel and time. All four are Nordic, which is the leaf's clearest gap, and all four slit the backbone first so the fish does not curl.
+Five records, two with a number: **48 °C at the bone from a Swedish chef's 225 °C bake, and 50–52 °C as Tasteline's house rule** for plaice however it is cooked. Two Swedish records and one German record publish no internal temperature, judging by feel, time or a golden crust; the fifth record is a German panko-crusted bake at 220 °C for 15 minutes. Nordic records still dominate (four of five), and all four Nordic whole-fish records slit the backbone first so the fish does not curl.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 5 (Swedish ×3, Danish ×1, German ×1) |
+| Culinary groups | B and D; Groups A and C absent |
+| Numeric sources | 2 (Tina Nordström 48 °C at the bone; Tasteline 50–52 °C) |
+| Non-numeric comparators | 3 (Allt om Mat; Madens Verden; Elle Republic) |
+| Gate | Count gate met; duplicate-Nordic mostly broken by the German record |
+| Search log | 2026-12-18 pass below |
+
+## Limits
+
+- Groups A and C are absent: four records Group D, one Group B.
+- Only two of five records state an internal temperature; neither is above 52 °C.
+- Four of five records are still Nordic; the German record adds a second tradition but no number.
+- The Tasteline figure is an editorial house rule, not a single tested recipe.
+- Earlier records were accepted as written and not re-fetched.
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| German | `Scholle Ofen Rezept`, `Scholle backen Temperatur` | Elle Republic (accepted, Group B, 220 °C, 15 min, no internal temperature); NDR, Edeka, eatsmarter, Alltagsrezepte and Lieferservice leads logged; none states an internal temperature |
+| English, Dutch | baked plaice recipes | Group B duplicates and no qualifying Group A/C recipe found |
+| Polish, Finnish, Turkish, Arabic | oven-baked plaice | species pages and other flatfish only |
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, groups B and D.** Count gate met; Groups A and C absent; 2 numeric records (48 °C at the bone, 50–52 °C editorial); duplicate-Nordic mostly broken by one German record. Verified 2026-12-18.
