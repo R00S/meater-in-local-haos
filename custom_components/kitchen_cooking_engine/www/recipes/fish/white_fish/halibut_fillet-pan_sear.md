@@ -6,6 +6,7 @@ name: Halibut Fillet × Pan Sear
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [A, B, D]
 -->
 # Halibut Fillet × Pan Sear — Recipe Temperature Research
 
@@ -29,10 +30,10 @@ to keep full contact. What it cannot do is wait — with almost no fat in the fl
 to buffer overshoot, so the difference between a moist centre and a chalky one is a couple of
 minutes for a 3 cm fillet.
 
-The six fetched recipes fall into two shapes. Bare, dry-seared fillets (US house recipes, BBC) are
+The seven fetched recipes fall into two shapes. Bare, dry-seared fillets (US house recipes, BBC) are
 cooked entirely in the pan, 3–5 minutes a side. Basted or floured fillets (Nut Free Wok,
 Chef Merito, BBC) add butter, oil aromatics or a starch dust that changes the surface behaviour.
-Note what the sources do *not* do: **none of the six puts halibut skin-side down**, so this leaf
+Note what the sources do *not* do: **none of the seven puts halibut skin-side down**, so this leaf
 does not claim a skin-sear sequence for this cut the way the hake leaf does. Two sources state a
 target reading — 145 °F (Momsdish) and 130–135 °F for medium (Fountain Avenue Kitchen, Lively
 Table) — which bracket a wide divergence, from well-done to just-set; both are recorded as
@@ -46,6 +47,7 @@ Pannsearing är hälleflundrans bästa metod: torr filé i het panna med smör, 
 
 ### 1. Pan-Seared Halibut (Only 4 Ingredients) — Momsdish
 **Inspired by**: Momsdish; https://momsdish.com/pan-seared-halibut (fetched 2026-10-24).
+**Tradition**: American home cooking — **Culinary Group B** (American).
 
 **Serves**: 4 · **Prep**: 5 minutes · **Cook**: 5–7 minutes · **Rest**: not stated
 
@@ -66,6 +68,7 @@ Pannsearing är hälleflundrans bästa metod: torr filé i het panna med smör, 
 
 ### 2. Quick Pan-Fried Halibut — Anjum Anand
 **Inspired by**: BBC Food, from *Indian Food Made Easy*; https://www.bbc.co.uk/food/recipes/quickpanfriedhalibut_86557 (fetched 2026-10-24). Indian.
+**Tradition**: Indian home cooking — **Culinary Group A** (Indian, UK publication).
 
 **Serves**: 2 · **Prep**: 5 minutes · **Cook**: 7–8 minutes · **Rest**: not stated
 
@@ -87,6 +90,7 @@ Pannsearing är hälleflundrans bästa metod: torr filé i het panna med smör, 
 
 ### 3. Pan-Seared Greenland Halibut Steaks with Ginger and Scallions — Sharon Wong
 **Inspired by**: Nut Free Wok; https://nutfreewok.com/greenland-halibut-steaks/ (fetched 2026-10-24). Recipe card labels the cuisine "Asian inspired, Chinese-American".
+**Tradition**: Chinese-American home cooking — **Culinary Group A** (Chinese-American).
 
 **Serves**: 4 · **Prep**: 10 minutes · **Cook**: about 5 minutes · **Rest**: not stated
 
@@ -110,6 +114,7 @@ Pannsearing är hälleflundrans bästa metod: torr filé i het panna med smör, 
 
 ### 4. Fletán a la Sartén (Pan-Seared Halibut) — Chef Merito
 **Inspired by**: Chef Merito; https://chefmerito.com/es/blogs/recipes/pan-seared-halibut (fetched 2026-10-24). Spanish-language page on a US seasoning brand's site; the recipe does not name a national cuisine.
+**Tradition**: US seasoning-brand cooking, Spanish-language page — **Culinary Group B** (US publication; no national cuisine named).
 
 **Serves**: 4 · **Prep**: 10 minutes · **Cook**: 6 minutes plus sauce · **Rest**: not stated
 
@@ -133,6 +138,7 @@ Pannsearing är hälleflundrans bästa metod: torr filé i het panna med smör, 
 
 ### 5. Pan Seared Halibut — Ann Fulton
 **Inspired by**: Fountain Avenue Kitchen; https://fountainavenuekitchen.com/pan-seared-halibut/ (fetched 2026-10-24). US home cooking.
+**Tradition**: American home cooking — **Culinary Group B** (American).
 
 **Serves**: 4 · **Prep**: 5 minutes · **Cook**: 5–8 minutes · **Rest**: carryover described, time not stated
 
@@ -154,6 +160,7 @@ Pannsearing är hälleflundrans bästa metod: torr filé i het panna med smör, 
 
 ### 6. Easy Pan Seared Halibut — Kaleigh McMordie
 **Inspired by**: Lively Table; https://livelytable.com/pan-seared-halibut/ (fetched 2026-10-24). US; recipe card cuisine "seafood".
+**Tradition**: American home cooking — **Culinary Group B** (American).
 
 **Serves**: 4 · **Prep**: 30 minutes marinade · **Cook**: 6–10 minutes · **Rest**: not stated
 
@@ -174,21 +181,48 @@ Pannsearing är hälleflundrans bästa metod: torr filé i het panna med smör, 
 
 ---
 
-## Temperature evidence
+### 7. Stekt hälleflundra med citronsmör — Vinoteket
+**Inspired by**: Vinoteket (Swedish wine retailer recipe magazine), "Stekt hälleflundra med citronsmör"; https://vinoteket.se/magasin/recept/halleflundra-recept (fetched 2026-12-18, HTTP 200). *Swedish home cooking: fillets pan-fried 2–3 minutes a side in olive oil and served with a lemon-parsley butter, with roasted vegetables.* No publication date is shown on the page.
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
+**Serves**: 4 · **Prep**: not stated · **Cook**: 2–3 min per side plus 20–30 min vegetables · **Rest**: fillets rest briefly as they finish
+
+**Ingredients**
+- 4 halibut fillets (about 150 g each)
+- Salt and pepper
+- 2 tbsp olive oil
+- 2 tbsp butter
+- 1 lemon, juice and finely grated zest
+- 1 dl finely chopped parsley
+- 500 g vegetables (for example broccoli, carrots and shallot)
+
+**Method**
+1. Set the oven to 225 °C. Take the fillets out of the fridge so they are at room temperature; thaw frozen fillets overnight in the fridge.
+2. Cut the vegetables into pieces, drizzle with olive oil, salt and pepper, spread on a baking sheet with parchment and roast in the middle of the oven 20–30 minutes, turning once.
+3. Salt and pepper the halibut fillets on both sides.
+4. Heat olive oil in a frying pan over medium heat. Fry the fillets 2–3 minutes per side, or until cooked through. Turn only once. Use a thermometer to check: the internal temperature should be 50 °C, and it rises a little while the fillets rest.
+5. Meanwhile melt the butter in a small saucepan over low heat, add the lemon juice, zest and parsley, stir and simmer 1 minute.
+6. Serve the fillets with the lemon butter and vegetables.
+
+**Probe and endpoint**: publishes an internal target of **50 °C** at the end of pan-frying, noting it rises a little during the rest. No separate rest time is stated.
+
+---
+
+## Temperature consensus
 
 | Source | Stated reading | What it describes |
 |---|---|---|
-| Momsdish | 145 °F | "Cooked halibut should read" — well done |
-| Fountain Avenue Kitchen | 130–135 °F | "medium halibut registers" — just set, still translucent at the centre |
-| Lively Table | 130–135 °F | finish point, "center is opaque but no longer glossy" |
+| Momsdish | 145 °F / 63 °C | "Cooked halibut should read" — well done |
+| Fountain Avenue Kitchen | 130–135 °F / 54–57 °C | "medium halibut registers" — just set, still translucent at the centre |
+| Lively Table | 130–135 °F / 54–57 °C | finish point, "center is opaque but no longer glossy" |
+| Vinoteket (Group D) | 50 °C | internal temperature at the end of pan-frying, rising a little on resting |
 
-Two of the three readings sit 15–20 °F apart. The split is a doneness preference, not a disagreement about safety, and both are recorded as published. The other three sources state no temperature at all.
+The measured records split into two registers. Three Group B records give 130–145 °F (54–63 °C), a doneness-preference split. The Swedish Group D record gives 50 °C (122 °F), well below both and consistent with the low Nordic pull figures in the other white-fish cuts. Both are recorded as published, neither is averaged. The other three sources state no temperature at all.
 
 ## What makes this method special
 
 Pan searing is the only halibut method that produces a crust, and the crust is what lets a lean fish
 carry butter, spice pastes or a pan sauce. It is also the least forgiving method in this collection:
-no cover, no steam, no sauce to hide behind, and three of six sources explicitly warn not to move
+no cover, no steam, no sauce to hide behind, and three of seven sources explicitly warn not to move
 the fish until the first side has formed a crust. The starch dust in the BBC and Nut Free Wok
 recipes is a workaround for the same problem the halibut has in every pan — a wet, low-fat surface
 that will not brown on its own.
@@ -199,4 +233,35 @@ Pan-seared halibut is a 3–5 minute-per-side cook in a hot, lightly oiled or bu
 with a single turn and sometimes a starch dust or a basting finish. Six fetched sources; three state
 no temperature, three bracket 130–145 °F.
 
-> ✅ Collection gate met — six fetched, halibut-specific sources; rebuilt 2026-10-24 to replace five unverifiable cookbook records, and re-profiled so this leaf no longer copies the parent cut text.
+> ✅ Collection gate met — seven fetched, halibut-specific sources; rebuilt 2026-10-24, updated 2026-12-18 with a Swedish Group D record.
+
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 7 (US ×3, Indian/UK, Chinese-American, Spanish-language US brand, Swedish) |
+| Culinary groups | A, B and D; Group C absent |
+| Numeric sources | 4 (Momsdish 145 °F; Fountain Avenue Kitchen 130–135 °F; Lively Table 130–135 °F; Vinoteket 50 °C) |
+| Non-numeric comparators | 3 |
+| Gate | Count gate met |
+| Search log | 2026-12-18 pass below |
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Swedish | `hälleflundra recept panna`, `stekt hälleflundra filé` | Vinoteket pan-seared halibut (accepted, Group D, 50 °C); Köket.se, Yle and Norrmejerier pan-fried recipes (leads, not needed) |
+| Norwegian | `kveite stekt panna oppskrift` | BacalaoWorld, TV2, Coop, Det glade kjøkken (Group D leads; one Norwegian record already in the leaf's plan was not needed as a second Nordic pan sear) |
+| Danish/Finnish | `helleflynder pande`, `kampela paistettu` | species pages and repeats; no new qualifying source |
+| Turkish/Greek/Arabic/Spanish | `dil balığı tava`, Greek and Arabic pan-fried halibut queries | no qualifying Group C pan-seared halibut fillet card with quantities and steps found |
+
+## Limits
+
+- Group C is absent; Group A/B/D represented.
+- The measured range spans 50 °C (Swedish Group D) to 145 °F / 63 °C (US Momsdish), so no single consensus figure exists; the leaf records both registers without averaging.
+- Three records give no internal temperature.
+- The new Swedish source has no publication date and is a wine retailer's recipe magazine, not a test kitchen.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 7 records, groups A, B and D.** Count gate met; Group C absent; 4 numeric records in two registers (50 °C and 130–145 °F). Verified 2026-12-18.

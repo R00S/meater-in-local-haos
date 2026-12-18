@@ -6,6 +6,7 @@ name: Halibut Fillet × Steam
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [A, B]
 -->
 # Halibut Fillet × Steam — Recipe Temperature Research
 
@@ -30,8 +31,8 @@ explicitly — because steam transfers heat more slowly than a pan, and a thicke
 at the edges before the centre. The classic finish is the Cantonese one: hot oil poured over
 ginger and scallion, and a soy/rice-wine dressing.
 
-Four fetched sources (Cantonese, Chinese-Malaysian, Thai, US-Asian-inspired). None publishes an
-internal temperature; every source uses time plus a physical test.
+Five fetched sources (Cantonese, Chinese-Malaysian, Thai, US-Asian-inspired, British restaurant).
+None publishes an internal temperature; every source uses time plus a physical test or a closed-steamer rest.
 
 ## Styckesprofil
 
@@ -41,6 +42,7 @@ internal temperature; every source uses time plus a physical test.
 
 ### 1. Steamed Halibut with Ginger and Scallions — Sally Ling
 **Inspired by**: Family Focus Blog, recipe from *Dumpling Daughter* by Sally Ling; https://familyfocusblog.com/recipe-for-steamed-halibut-with-ginger-and-scallions/ (fetched 2026-10-24). Chinese/Cantonese.
+**Tradition**: Chinese/Cantonese home cooking — **Culinary Group A** (Chinese/Cantonese).
 
 **Serves**: 4 · **Prep**: not stated · **Cook**: 8–10 minutes · **Rest**: not stated
 
@@ -64,6 +66,7 @@ internal temperature; every source uses time plus a physical test.
 
 ### 2. Steamed Halibut Fillet with Chinese Rice Wine — Otto Goh
 **Inspired by**: Marine Stewardship Council, *The Ocean Cookbook 2024*; https://www.msc.org/what-you-can-do/sustainable-fish-seafood-recipes/recipe/steamed-halibut-fillet-with-chinese-rice-wine (fetched 2026-10-24). Chinese-style, Malaysia-based chef.
+**Tradition**: Chinese-style cooking — **Culinary Group A** (Chinese-style, Malaysia-based chef).
 
 **Serves**: 2 · **Prep**: 15 minutes · **Cook**: 8 minutes plus 2–3 minutes resting in steam · **Rest**: 2–3 minutes in the steamer
 
@@ -86,6 +89,7 @@ internal temperature; every source uses time plus a physical test.
 
 ### 3. Steamed Halibut Flashed with Thai Bird-Kaffir Lime Oil — Ming Tsai
 **Inspired by**: Food Network; https://www.foodnetwork.com/recipes/steamed-halibut-thai-bird-kaffir-lime-oil-turmeric-fried-rice-long-bean-salad-recipe-1924616 (fetched 2026-10-24). Thai.
+**Tradition**: Thai cooking — **Culinary Group A** (Thai).
 
 **Serves**: 4 · **Prep**: 20 minutes brine · **Cook**: 8–10 minutes · **Rest**: not stated
 
@@ -108,6 +112,7 @@ internal temperature; every source uses time plus a physical test.
 
 ### 4. Steamed Halibut with Mushroom Broth — Coastal Seafoods
 **Inspired by**: Coastal Seafoods (Minneapolis); http://www.coastalseafoods.com/blog/steamed-halibut-with-mushroom-broth (fetched 2026-10-24). Asian-inspired; no country stated.
+**Tradition**: Asian-inspired American cooking — **Culinary Group A** (Asian-inspired; no country stated).
 
 **Serves**: 2–4 · **Prep**: 10 minutes · **Cook**: 5–10 minutes · **Rest**: not stated
 
@@ -128,12 +133,38 @@ internal temperature; every source uses time plus a physical test.
 
 ---
 
-## Evidence limits
+### 5. Steamed Halibut and Rye Crispies — Phil Fanning / Great British Chefs
+**Inspired by**: Phil Fanning, "Steamed halibut and rye crispies", Great British Chefs, first published 2015; https://www.greatbritishchefs.com/recipes/steamed-halibut-rye-crispies-recipe (fetched 2026-12-18, HTTP 200). *A restaurant-style British dish: brined halibut loin steamed under cling film in a covered roasting tray with onion juice, served with rye crispies and pickled fennel.*
+**Tradition**: British restaurant cooking — **Culinary Group B** (British).
+**Serves**: 4 · **Prep**: 6 h overall including pickling and onion juice · **Cook**: 4–5 min steaming · **Rest**: none stated
 
-Four fetched recipes; three are Chinese or Chinese-derived and one is Asian-inspired without a named
-country, so tradition diversity is weaker than the count suggests. **None publishes an internal
-temperature**; the sources rely on 5–10 minutes of steam, a skewer test, or a carryover rest in the
-closed steamer.
+**Ingredients**
+- Steamed halibut: 400 g halibut fillet; 350 g water; 10 g grey salt; 15 g lemon zest; 2.5 g dill seeds; 15 g dried kombu; 50 g gorse flowers
+- Brown onion juice: 4 onions, peeled; 35 g dried kombu; 1 sprig rosemary; soy sauce to taste
+- Braised kombu: 50 g kombu; 2 star anise; 1 tbsp extra virgin olive oil
+- Rye crispies: 45 g medium crispbread; 45 g potato flour; 155 g soda water; vegetable oil for frying
+- Pickled fennel and wild garlic buds: 150 g white wine; 85 g white wine vinegar; 350 g water; 10 g salt; 38 g sugar; 2 g dill seeds; 5 g lemon zest; 5 g tarragon; 10 g gorse flowers; 100 g fennel, finely sliced; 100 g wild garlic buds
+- To plate: wild garlic leaves; 3 g bottarga; 1 tsp fennel pollen; 1 handful chive flowers; fennel fronds
+
+**Method**
+1. For the pickled fennel and wild garlic buds, bring all ingredients except the fennel and buds to the boil, cool, add the vegetables and refrigerate in a sterilised jar at least one week.
+2. Preheat the oven to 160 °C. Bake the onions 6 hours, squeeze out the juice, warm it with the kombu and rosemary for 20 minutes, strain and season with soy.
+3. Braise the kombu with the onion juice, olive oil and star anise, covered, 4 hours; cool and cut into 3 cm rounds.
+4. Blend the crispbread to a powder, mix with potato flour and soda water, and fry droplets at 160 °C; drain.
+5. Bring the water, salt, lemon zest, dill seeds and kombu to the boil, add the gorse flowers and cool. Brine the halibut 1 hour, pat dry and cut into 4 × 100 g pieces.
+6. Place the portions in a small roasting tray lined with greaseproof paper, add 3–4 tbsp brown onion juice, cover with cling film, bring to a simmer on the hob, take off the heat and steam under the cling film 4–5 minutes.
+7. Blanch wild garlic leaves; mix the rye crispies with bottarga, fennel pollen and chive flowers; plate the halibut and spoon over a little more onion sauce.
+
+**Probe and endpoint**: no probe step and no internal temperature. The control is 4–5 minutes off the heat under cling film, after the tray is brought to a simmer.
+
+---
+
+## Temperature consensus
+
+Five fetched recipes; three are Chinese or Chinese-derived, one is Asian-inspired without a named
+country and one is a British restaurant dish, so tradition diversity is still weighted toward
+Chinese-derived cooking. **None publishes an internal temperature**; the sources rely on 4–10 minutes
+of steam, a skewer test, or a carryover rest in the closed steamer.
 
 ## What makes this method special
 
@@ -146,8 +177,38 @@ plate, not in the pan.
 
 ## Summary
 
-Steamed halibut is an 8–10 minute, covered, single-layer cook finished with hot oil and a soy or
-rice-wine dressing, with the closed-steamer rest used as carryover. Four fetched sources, none with
-an internal temperature.
+Steamed halibut is a covered, single-layer cook — 4–10 minutes depending on the source — finished
+with hot oil and a soy or rice-wine dressing, with the closed-steamer rest used as carryover. Five
+fetched sources, none with an internal temperature.
 
-> ✅ Collection gate met by count — four fetched sources (Cantonese, Chinese-Malaysian, Thai, US-Asian-inspired); no source states an internal temperature, and tradition diversity is weaker than the count.
+> ⚠️ **PARTIAL RESEARCH — 5 records, Groups A and B.** Count gate met; Groups C and D absent; no numeric source; tradition diversity is weighted toward Chinese-derived cooking. Verified 2026-12-18.
+
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 5 (Cantonese, Chinese-Malaysian, Thai, US-Asian-inspired, British) |
+| Culinary groups | A and B; Groups C and D absent |
+| Numeric sources | 0 |
+| Non-numeric comparators | 5 |
+| Gate | Count gate met |
+| Search log | 2026-12-18 pass below |
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Swedish | `ångad hälleflundra recept`, `ångkokt hälleflundra filé` | fisk.se ångad flundrafilé (flounder, not halibut); Tasteline ångkokt fiskfilé (generic cod/halibut, no halibut-specific quantities); no qualifying halibut-specific Swedish steamed recipe |
+| Norwegian | `dampkoke kveite oppskrift damp` | Matprat dampet kveite (Group D, but ingredient list incomplete for beans/stock); Seafood from Norway steamed halibut (Group D, 80 °C/8 min to 45 °C core, but ingredient list not shown); no full-quantity record accepted |
+| Danish | `dampet helleflynder opskrift dampkog` | Madensverden dampet hellefisk i ovn (oven-steamed hybrid, no internal temperature; not counted); other hits species pages |
+| English | `halibut steamed recipe internal temperature 145°F` | Great British Chefs Phil Fanning steamed halibut (accepted, Group B); MSC, Leite's Culinaria, Food Network, Alaska Gold, Sunset (leads/repeats) |
+| Chinese/Japanese/Korean/Thai/Vietnamese/Turkish/Arabic | steamed halibut queries | repeats and species pages; no qualifying Group C or D full recipe |
+
+## Limits
+
+- Groups C and D are absent; only A and B represented.
+- No source states an internal temperature.
+- Three of five records are Chinese or Chinese-derived; tradition diversity is weak.
+- Two Group D steamed candidates were read but not counted: Matprat (missing quantities for beans and stock) and Seafood from Norway (no ingredient list, though it states 45 °C core at 80 °C steam).
+- Earlier records were accepted as written and not re-fetched.

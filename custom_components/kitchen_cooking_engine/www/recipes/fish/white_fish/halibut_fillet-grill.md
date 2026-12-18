@@ -6,6 +6,7 @@ name: Halibut Fillet × Grill
 category: fish
 meat: white_fish
 cut_type: White Fish
+culinary_groups: [A, B, C, D]
 -->
 # Halibut Fillet × Grill — Recipe Temperature Research
 
@@ -41,6 +42,7 @@ Hälleflundran är fast nog att grillas som en stek: pensla filén med olja, lä
 
 ### 1. Grilled Halibut with Chermoula over Moroccan-spiced Couscous — Erin Berdan
 **Inspired by**: White Plate Blank Slate; https://whiteplateblankslate.com/grilled-halibut/ (fetched 2026-10-24). Moroccan-style.
+**Tradition**: Moroccan-style home cooking — **Culinary Group C** (Moroccan-style).
 
 **Serves**: 4 · **Prep**: not stated · **Cook**: 8–10 minutes · **Rest**: not stated
 
@@ -62,6 +64,7 @@ Hälleflundran är fast nog att grillas som en stek: pensla filén med olja, lä
 
 ### 2. Grilled Halibut with Tatsoi and Spicy Thai Chiles — Bon Appétit
 **Inspired by**: Bon Appétit; https://www.bonappetit.com/recipe/grilled-halibut-with-tatsoi-and-spicy-thai-chiles (fetched 2026-10-24). Thai-style.
+**Tradition**: Thai-style cooking — **Culinary Group A** (Thai-style, US publication).
 
 **Serves**: 4 · **Prep**: 20 minutes · **Cook**: 8 minutes · **Rest**: not stated
 
@@ -84,6 +87,7 @@ Hälleflundran är fast nog att grillas som en stek: pensla filén med olja, lä
 
 ### 3. Grilled Halibut, Eggplant and Baby Bok Choy with Korean Barbecue Sauce — Bon Appétit
 **Inspired by**: Bon Appétit; https://www.bonappetit.com/recipe/grilled-halibut-eggplant-and-baby-bok-choy-with-korean-barbecue-sauce (fetched 2026-10-24). Korean-barbecue style.
+**Tradition**: Korean-barbecue-style cooking — **Culinary Group A** (Korean-style, US publication).
 
 **Serves**: 4 · **Prep**: 15 minutes · **Cook**: about 7 minutes for the fish · **Rest**: not stated
 
@@ -105,6 +109,7 @@ Hälleflundran är fast nog att grillas som en stek: pensla filén med olja, lä
 
 ### 4. Nhoam Trey Mhasamout (Grilled Halibut Salad) — Chanthy Yen
 **Inspired by**: Bon Appétit; https://www.bonappetit.com/recipe/nhoam-trey-mhasamout-grilled-halibut-salad (fetched 2026-10-24). Cambodian.
+**Tradition**: Cambodian cooking — **Culinary Group A** (Cambodian).
 
 **Serves**: 4 · **Prep**: 20 minutes · **Cook**: about 5 minutes · **Rest**: not stated
 
@@ -125,6 +130,7 @@ Hälleflundran är fast nog att grillas som en stek: pensla filén med olja, lä
 
 ### 5. Jamaican Jerk Halibut with Pico de Gallo — Traeger Kitchen
 **Inspired by**: Traeger; https://www.traeger.com/recipes/jamaican-jerk-halibut-pico-de-gallo (fetched 2026-10-24). Jamaican-jerk-inspired.
+**Tradition**: Jamaican-jerk-inspired cooking — **Culinary Group C** (Jamaican-inspired, US publication).
 
 **Serves**: 4 · **Prep**: 2 hours marinade · **Cook**: 12–14 minutes · **Rest**: not stated
 
@@ -147,6 +153,7 @@ Hälleflundran är fast nog att grillas som en stek: pensla filén med olja, lä
 ### 6. Grilled Halibut — Wholesome Yum
 
 **Inspired by**: Wholesome Yum, [Grilled Halibut](https://www.wholesomeyum.com/grilled-halibut) (fetched 2026-12-14)
+**Tradition**: American home cooking — **Culinary Group B** (American).
 
 **Ingredients** (as stated): halibut fillets; olive oil; lemon juice; garlic powder; salt; pepper. Rest 5 minutes.
 
@@ -163,6 +170,7 @@ Hälleflundran är fast nog att grillas som en stek: pensla filén med olja, lä
 ### 7. Grilled Halibut — The Mom 100
 
 **Inspired by**: The Mom 100, [Grilled Halibut Recipe](https://themom100.com/recipe/grilled-halibut) (fetched 2026-12-14)
+**Tradition**: American home cooking — **Culinary Group B** (American).
 
 **Ingredients** (as stated): halibut fillets; olive oil; salt; pepper; lemon. Rest not stated.
 
@@ -179,6 +187,7 @@ Hälleflundran är fast nog att grillas som en stek: pensla filén med olja, lä
 ### 8. Grilled Halibut — Grilled on a Dime
 
 **Inspired by**: Grilled on a Dime, [Grilled Halibut](https://grillonadime.com/grilled-halibut) (fetched 2026-12-14)
+**Tradition**: American home cooking — **Culinary Group B** (American).
 
 **Ingredients** (as stated): halibut fillets; a seasoning mix; melted butter with lemon juice; olive oil for the grates. Rest 5 minutes.
 
@@ -195,6 +204,7 @@ Hälleflundran är fast nog att grillas som en stek: pensla filén med olja, lä
 ### 9. Easy Grilled Halibut — A Couple Cooks
 
 **Inspired by**: A Couple Cooks, [Easy Grilled Halibut Recipe](https://www.acouplecooks.com/grilled-halibut-recipe) (fetched 2026-12-14). Only the method and its figures were read from this page; its ingredient list was not recorded.
+**Tradition**: American home cooking — **Culinary Group B** (American).
 
 **Method**
 1. Grill at medium-high heat, 375–450 °F, on the grates rather than on foil.
@@ -202,6 +212,39 @@ Hälleflundran är fast nog att grillas som en stek: pensla filén med olja, lä
 3. In the page's own FAQ the pull figure is lower than the finish figure: take it off at **130–135 °F**, because “carryover cooking will bring it up to a perfect 140 °F as it rests”.
 
 **Probe and endpoint**: the only record in this leaf that separates a pull figure (130–135 °F) from a rest-finish figure (140 °F), and the only one that reasons about carryover.
+
+---
+
+### 10. Grillad hälleflundra med ljummen vårsallad — Fiskbilen.se
+**Inspired by**: Fiskbilen.se (Swedish fishmonger), "Grillad hälleflundra med ljummen vårsallad"; https://fiskbilen.se/recept/grillad-halleflundra-ljummen-varsallad (fetched 2026-12-18, HTTP 200; published 2020-04-20). *Swedish grill recipe: brined halibut cutlets grilled quickly on both sides to 50 °C and rested to about 54 °C, served with a warm spring salad.*
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
+**Serves**: 4 · **Prep**: 30–45 min brining · **Cook**: about 45 min total · **Rest**: rests from 50 °C to about 54 °C
+
+**Ingredients**
+- 800 g halibut cutlet (*kotlett*)
+- 2 baby gem lettuces
+- 1 bunch spring onions
+- 1 bunch asparagus
+- 1 small bunch dill, picked
+- 10 cherry tomatoes, halved
+- 2 tbsp capers
+- 1 lemon
+- 2 dl crème fraîche
+- Salt and pepper
+- Brine: 1 litre water, 0.5 dl salt
+
+**Method**
+1. Make the brine by whisking 0.5 dl salt into 1 litre water until dissolved. Put the halibut in a bowl or dish, cover with the brine and leave 30–45 minutes.
+2. Light the grill.
+3. Halve the lettuces lengthways, trim the asparagus ends and remove root threads from the spring onions. Toss the lettuce, spring onions and asparagus with a little olive oil and salt.
+4. Mix the crème fraîche with grated lemon zest, salt and pepper.
+5. Pour off the brine, pat the fish pieces dry and rub them with a little oil.
+6. Grill the onions, asparagus and lettuce; the lettuce and asparagus only need a little colour, the onions can go longer. Set the vegetables aside.
+7. Grill the halibut quickly on both sides until it reaches an internal temperature of 50 °C. Squeeze over a little lemon and let the fish rest to about 54 °C.
+8. Cut the vegetables into smaller pieces and mix with the tomatoes, dill, capers and a little white wine vinegar.
+9. Serve together with a glass of cold white wine.
+
+**Probe and endpoint**: publishes a two-stage internal figure — **50 °C** on the grill, resting to about **54 °C**. It specifies cutlet (*kotlett*), a cross-section cut with bone/skin, not a boneless fillet; no time per side is given.
 
 ---
 
@@ -237,3 +280,34 @@ Nine fetched sources: five across Groups A, B and C that state no figure, and fo
 publish the 135–140 °F band, one of which separates a 130–135 °F pull from a 140 °F carryover finish.
 
 > ✅ Collection gate met — nine fetched, halibut-specific sources. The temperature consensus above rests on the four measured records and says so.
+
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 10 (Moroccan-style, Thai, Korean, Cambodian, Jamaican-jerk, four US, Swedish) |
+| Culinary groups | A, B, C and D |
+| Numeric sources | 5 (Wholesome Yum, The Mom 100, Grilled on a Dime, A Couple Cooks, Fiskbilen) |
+| Non-numeric comparators | 5 |
+| Gate | Count gate met |
+| Search log | 2026-12-18 pass below |
+
+## Search log (2026-12-18)
+
+| Language | Queries | Result |
+|---|---|---|
+| Swedish | `grillad hälleflundra filé recept svensk` | Fiskbilen grilled halibut with warm spring salad (accepted, Group D, 50→54 °C, cutlet caveat); Allt om Mat, Köket.se, Tasteline, Roots By 3N and Sunwind grill recipes (leads, not needed) |
+| Danish | `helleflynder grill opskrift` | Alcayaga and Aarstiderne whole-fish/steak recipes (leads; not fillet) |
+| Norwegian/Finnish/Icelandic | `grill kveite oppskrift`, `grillattu kampela` | repeats and species pages; no new qualifying numeric Group D source needed |
+| Greek/Turkish/Arabic | grilled halibut queries | no qualifying Group D or numeric Group A/C card found beyond the existing records |
+
+## Limits
+
+- Records 6–10 are newer than records 1–5 and use a shorter format; records 1–5 were accepted as written.
+- Two Bon Appétit recipes (records 2 and 3) are one publisher, so the group-diverse five are not five independent editorial traditions.
+- A Couple Cooks (record 9) has only the method and figures recorded; its ingredient list was not recorded.
+- The new Swedish source (record 10) uses halibut cutlets rather than boneless fillet; the method and figures apply to the same fish, and the cutlet caveat is recorded.
+- The five numeric records split 130–140 °F (US) versus 50→54 °C (Swedish), two registers with no averaging.
+
+> ⚠️ **PARTIAL RESEARCH — 10 records, groups A, B, C and D.** Count gate met; 5 numeric records in two registers; publisher overlap in records 2–3; record 9 lacks an ingredient list. Verified 2026-12-18.
