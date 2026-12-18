@@ -9,9 +9,21 @@ cut_type: Goat
 rest_time_min: 10
 rest_time_max: 30
 carryover_temp_c: 3
+culinary_groups: [A, B]
 -->
 
 # Goat Shoulder × Grill — Recipe Temperature Research
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `game` |
+| Cut type folder | `goat/` |
+| Cut slug | `goat_shoulder` |
+| Method slug | `grill` |
+| File | `goat_shoulder-grill.md` |
+| Full path | `www/recipes/game/goat/goat_shoulder-grill.md` |
 
 ## Cut profile
 
@@ -22,9 +34,11 @@ hours of dry, moving heat — the leg would dry out — and the slashes or deep 
 paste reach the meat rather than sit on the skin.
 
 Four fetched records now sit on the leaf, and they agree on the setup far more than on the number. All four cook **indirect**
-at **130–150 °C** for **3 to 5 hours**, and three of the four publish no internal temperature at all: they finish on a fork
-test, a bone test or a timer. Only Our Everyday Life gives a figure, and it is 68 °C, the slicing band, not the 88–96 °C the
-cut's `pulled` default asks for.
+at **130–150 °C** for **3 to 5 hours**, and none of the four publishes a finished pulled-band internal temperature: they
+finish on a fork test, a bone test or a timer. Our Everyday Life gives a finish figure of 68 °C, the slicing band, and The
+BBQ Magazine gives a 75 °C wrap point before handing the finish to the MEATER app — neither is the 88–96 °C the cut's
+`pulled` default asks for. A search on 2026-12-18 for a grilled goat shoulder record with a pulled-band figure or a
+Group C/D tradition found no qualifying source (see the search log below).
 
 ## Styckesprofil
 
@@ -120,7 +134,7 @@ turns a 68 °C slice into a pulled shoulder.*
 *Internal temperature: **none published.** Three hours at 130 °C indirect, basted by the wine and the sugar glaze, is the
 whole instruction; the page slices the meat, so it is working to a slicing texture rather than a pulled one.*
 
-## Temperature summary
+## Temperature consensus
 
 | Source | Published target | Setup | Timing |
 |--------|------------------|-------|--------|
@@ -134,7 +148,69 @@ the part the tradition leaves out. Where a figure exists it is a slicing figure 
 this leaf pulls the shoulder at the cut's 88–96 °C without moving it into a covered pot or foil for the second half. The
 leaf therefore supports the cut's `pulled` default only through the wrap-and-hold step, not through the open grill.
 
-**What this leaf does not settle.** A British kettle-smoker record was fetched and belongs to a *smoker* leaf this cut does
-not have: KungFuBBQ cooked a treacle-glazed shoulder at **225 °F for 9 hours to 90 °C internal** (fetched 2026-12-14,
-https://kungfubbq.co.uk/bbq11217-smoked-goat-shoulder). It is the only fetched goat record that reaches the cut's pulled
-band on dry heat, and it is recorded here as a lead rather than counted as a grill record.
+**What this leaf does not settle.** A British kettle-smoker record belongs to the *smoker* leaf this cut now has
+(`goat_shoulder-smoker.md`, created 2026-12-18): KungFuBBQ cooked a treacle-glazed shoulder at **225 °F for 9 hours to
+90 °C internal** (fetched 2026-12-14, https://kungfubbq.co.uk/bbq11217-smoked-goat-shoulder). It is the only fetched goat
+record that reaches the cut's pulled band on dry heat; in the smoker leaf it is verified but logged as not counted because
+it is a cook log with no ingredient quantities or numbered steps, and it is not counted as a grill record here.
+
+## Summary
+
+Grilling a goat shoulder is an indirect, low-and-slow cook in this leaf: all four records work at 130–150 °C for 3–5 hours,
+with a pan or tray under the meat and a basting step. The four records span an American home-cooking guide (Our Everyday
+Life, Group B), an Indian *raan* cooked in a British kamado (Big Green Egg / James Whetlor, Group A dish / Group B
+kitchen), a British barbecue guide that wraps at 75 °C and finishes by probe app (The BBQ Magazine, Group B) and a German
+magazine recipe cooked in a tray with wine (FIRE&FOOD, Group B). Only one finish number appears — 68 °C from Our Everyday
+Life, a slicing temperature — and one wrap point, 75 °C. No record gives the 88–96 °C pulled band on the open grill; the
+two records that pull the shoulder move it to foil or a covered pot for the second half. A 2026-12-18 search for a
+pulled-band grill figure or a Group C/D record found no qualifying source. Group C and Group D are absent, and the leaf
+is marked partial for numeric evidence.
+
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Four records (Groups A dish ×1, B ×3), all fetched
+2026-12-14 with URLs, quantities and methods. The 4–6-source collection gate is met and the distinct-tradition row is
+met, but only one record states an internal finish figure (68 °C, a slicing temperature) and one states a wrap point
+(75 °C); no source gives a pulled-band figure of 88–96 °C for the grill, and Groups C and D are absent. A 2026-12-18
+search added no qualifying record. The kettle-smoker lead (KungFuBBQ, 90 °C) belongs to a smoker leaf, not this one.
+
+## Collection status and search log
+
+- **Searched 2026-12-18 (Task 2: numeric pulled-band figure, Groups C and D):** English *grilled goat shoulder internal
+temperature 200°F pulled*, *"goat shoulder" grill recipe internal temperature 195 200 205*, *jerk goat shoulder recipe
+grill internal temperature 195 200*, *grilled goat shoulder recipe "90°C" OR "93°C" OR "95°C"*, *goat shoulder charcoal
+grill pulled 195°F recipe bone-in*, *"grilled goat shoulder" recipe -smoked -smoker thermometer*, *Kaluhi's Kitchen nyama
+choma goat recipe*, *nyama choma goat shoulder recipe chef author*; Spanish *hombro de cabra a la parrilla receta
+temperatura interna*, *paleta de cabra a la parrilla receta tiempo temperatura*; Portuguese/Spanish *cabra asada a la
+parrilla hombro receta*; French *chèvre épaule grillée recette température*; German *Ziegenschulter grillen Rezept
+indirekt Temperatur*; Greek *κατσίκι σπάλα σχάρα συνταγή*; Russian *козье плечо на гриле рецепт температура*; Swedish
+*grillad getbog recept*; Polish *łopatka kozia grill przepis*; Arabic *كتف ماعز مشوي على الفحم وصفة*; Turkish *keçi omuz
+ızgara tarifi*.
+- **Negative result:** no authored grilled/indirect goat shoulder recipe with quantities, numbered steps and a numeric
+internal temperature in the 88–96 °C band was found, and no Group C or Group D grilled goat shoulder recipe with
+quantities and numbered steps was found. Results were smoker recipes, lamb shoulder, goat leg or whole kid, or pages
+without a named author or with claimed credentials that could not be verified.
+- **Fetched 2026-12-18, logged but not counted:**
+  - Arteflame, *Slow Grilled Goat (Albanian Style)*, Michiel Schuitemaker (updated 2026-11-09): cut is "1 whole goat
+    leg or shoulder" (leg or shoulder, not shoulder alone); numeric target 145–160 °F (63–71 °C) for medium to well done,
+    a slicing figure outside the pulled band; the second half cooks on a flat-top griddle. Not counted.
+  - Chef Lola's Kitchen, *Nyama Choma (Kenyan Grilled Meat)*, Lola Osinkolu (2023-05-10, updated 2026-11-10): the recipe
+    uses goat ribs and bone-in cubed goat meat; shoulder is named only as an optional butcher cut. Cut is not shoulder
+    alone, and no internal temperature is given. Not counted.
+  - RecettesAfricaines.com, *Ntaba* (DR Congo, 2026-11-01): 900 g boneless goat shoulder pieces simmered 1 h 30 then
+    grilled 8–12 minutes; no thermometer, no numbered steps, and the site calls the quantities and sequence an
+    "editorial proposal". Weak source; not counted.
+  - Lumina Recipes, *Mbuzi Choma*, Lumina Liu (2025-03-06): Kenyan bone-in goat shoulder chunks at 180 °C to 71 °C
+    (160 °F), but the author's claimed chef credentials could not be verified and the page reads as generated content.
+    Not counted.
+  - DishNomad, Sekai Gohan, My Viet Kitchen, My Cooking Calendar, Turbo Kitchen and My Royal Chef nyama choma pages:
+    no named human author or content-farm pages; not counted.
+  - The Guardian / Brad McDonald smoked goat shoulder (90 °C/195 °F, 2016-07-07), KungFuBBQ (90 °C, 2017-11-10) and
+    other smoker/covered-barbecue pages: smoker method, not grill; left to the smoker task.
+  - Lamb shoulder, goat leg and whole kid grilled pages (CaribbeanPot, Shepherd Song Farm, Xawaash, Arteflame alone):
+    different cut; not counted.
+
+## Limits
+
+- Only one record gives a finish number (68 °C, slicing) and one a wrap point (75 °C); no record gives the 88–96 °C
+  pulled band on the open grill.
+- Group C and Group D are absent; the 2026-12-18 searches in Spanish, French, German, Greek, Russian, Swedish, Polish,
+  Arabic and Turkish found no qualifying Group C/D grilled goat shoulder recipe.

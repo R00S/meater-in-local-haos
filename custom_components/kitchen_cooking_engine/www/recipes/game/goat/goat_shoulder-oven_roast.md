@@ -6,6 +6,7 @@ name: Goat Shoulder × Oven Roast
 category: game
 meat: goat
 cut_type: Goat
+culinary_groups: [A, B, C]
 -->
 # Goat Shoulder × Oven Roast — Recipe Temperature Research
 
@@ -18,7 +19,7 @@ cut_type: Goat
 | Cut slug | `goat_shoulder` |
 | Method slug | `oven_roast` |
 | File | `goat_shoulder-oven_roast.md` |
-| Full path | `docs/recipe_research/game/goat/goat_shoulder-oven_roast.md` |
+| Full path | `www/recipes/game/goat/goat_shoulder-oven_roast.md` |
 
 ## Cut profile
 
@@ -35,7 +36,8 @@ Innertemperatur: **82–88 °C (180–190 °F)** för pull-apart. Eftertillagnin
 ## Source recipes
 
 ### 1. Jamaican Curry Goat (inspired by African Bites)
-**Inspired by**: Africanbites.com; https://www.africanbites.com/jamaican-curry-goat/ (fetched 2026-04-24)
+**Inspired by**: Africanbites.com; https://www.africanbites.com/jamaican-curry-goat/ (fetched 2026-04-24)  
+**Tradition**: Jamaican — **Culinary Group C**.  
 **Serves**: 6 · **Prep**: 30 min + overnight marinade · **Cook**: 2–2.5 hrs
 
 *Jamaican curry goat is one of the most beloved dishes of the Caribbean diaspora.*
@@ -65,7 +67,8 @@ Innertemperatur: **82–88 °C (180–190 °F)** för pull-apart. Eftertillagnin
 ---
 
 ### 2. Rogan Josh (Kashmir/Indian goat shoulder) (inspired by IndianHealthyRecipes.com)
-**Inspired by**: Indianhealthyrecipes.com; https://www.indianhealthyrecipes.com/rogan-josh/ (fetched 2026-04-24)
+**Inspired by**: Indianhealthyrecipes.com; https://www.indianhealthyrecipes.com/rogan-josh/ (fetched 2026-04-24)  
+**Tradition**: Kashmiri / Indian — **Culinary Group A**.  
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 1 hr 30 min
 
 *Rogan Josh is a flagship Kashmiri dish, traditionally made with goat shoulder on the bone.*
@@ -99,7 +102,8 @@ Innertemperatur: **82–88 °C (180–190 °F)** för pull-apart. Eftertillagnin
 ---
 
 ### 3. Fırında Kuzu Omuz (Turkish goat/lamb shoulder) (inspired by Nefisyemektarifleri.com)
-**Inspired by**: Nefisyemektarifleri.com; https://www.nefisyemektarifleri.com/firinda-kuzu-omuz/ (web search 2026-04-24)
+**Inspired by**: Nefisyemektarifleri.com; https://www.nefisyemektarifleri.com/firinda-kuzu-omuz/ (web search 2026-04-24)  
+**Tradition**: Turkish — **Culinary Group C**.  
 **Serves**: 4–6 · **Prep**: 20 min · **Cook**: 3 hrs
 
 *Translation: Oven-roasted goat (or lamb) shoulder, Turkish style.*
@@ -217,8 +221,34 @@ fetched corpus roasts a goat shoulder to the low eighties and calls that fork-te
 The gap is recorded here rather than closed, because the three records that name 82–85 °C are also the three that cook on a
 stovetop rather than in an oven.
 
+A search on 2026-12-18 for a Group D goat shoulder oven recipe, or for a fetched recipe stating a pulled-band figure (88–96 °C),
+found neither. The only candidate that mentioned a pulled-band figure — a Comoros goat shoulder at 90–95 °C — was rejected
+because it names no author, says it has not been kitchen-tested and claims no documented local tradition.
+
 ## What makes this method special
 An oven roast is a humidity problem for this cut. Goat shoulder has enough fat to survive a roast — unlike the leg — but not
 enough to baste itself through three or four hours of dry oven air, so every fetched record puts liquid in the pan, covers
 the meat, or both. The three oven strategies (BBC's staged 200/140/220 °C, the US 400 → 325 °F wine braise, MLA's 60 % steam)
 are three answers to the same question, and none of them changes the target temperature — only the time and the surface.
+
+## Summary
+
+Oven roasting gives the goat shoulder a browned, seasoned crust and meat that pulls apart from the bone, with the pan covered or steamed for most of the cook so the dense shoulder muscle does not dry out. Seven records across Groups A, B and C cover the method: Jamaican, Kashmiri/Indian, Turkish, Caribbean, Lebanese-style, US and Australasian. The oven evidence is promising but thin — only one fetched oven record names an internal temperature, and it is below the cut's own pulled target — while the three low-eighties figures come from earlier covered-pot records accepted as written. It is a good match for this collagen-rich cut; the next useful source is an oven-roasted shoulder pulled in the `pulled` band.
+
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Seven records (Groups A ×1, B ×2, C ×4 — record 5 is a Lebanese dish cooked in a North American kitchen; the four earlier records 1–4 were left as written). Collection gate met (7 records), full ingredient lists and numbered steps, and `culinary_groups` added 2026-12-18. Gaps: Group D is absent; only one fetched oven record publishes an internal temperature (82 °C, record 6), below the cut's `pulled` band, and no fetched record states a pulled-band figure; earlier records 1–2 are covered-pot cooks recorded in this leaf by an earlier agent and are accepted as written; Tree position corrected to `www/recipes/...` on 2026-12-18.
+
+## Collection status and search log
+
+- **Updated 2026-12-18.** No new records added. Tree position path corrected from `docs/recipe_research/...` to `www/recipes/...`; `culinary_groups: [A, B, C]` added; tradition and group labels added to records 1–3 from the pages already named there; Summary, warning marker and this collection status added. Records 1–7 were not rewritten and old URLs were not re-verified (trust rule).
+- **Fetched and read (2026-12-18):** recettesafricaines.com/en/recettes/2096120589 — goat shoulder roasted with cumin and onions, Comoros. **Rejected:** it names no author, says "this contemporary creation has not yet been kitchen-tested" and claims no documented local tradition; a single sentence mentions 90–95 °C for this kind of long cook, but it is not a recipe record under the source rubric.
+- **Searched 2026-12-18 (Group D and numeric pulled-band evidence):** English *goat shoulder roast recipe internal temperature 190°F pulled*, *roasted goat shoulder 195 F fork tender recipe*, *goat shoulder roast thermometer 200F recipe*, *roasted goat shoulder recipe 195°F internal temperature*, *oven roasted goat shoulder stock and wine 190 F pull recipe*, *goat shoulder roast "195" OR "200" OR "205" internal temperature recipe oven*, *"goat shoulder" roast "internal temperature" recipe*, *goat shoulder roast recipe "88" OR "90" OR "93" OR "95" internal temperature oven*, *Hank Shaw goat shoulder roast recipe*, *"goat shoulder" roast "meat thermometer" recipe "°C" OR "°F"*; Russian *козья лопатка запеченная в духовке рецепт*, *"козья лопатка" в духовке рецепт*, *"козлятина" "лопатка" духовка рецепт*, *"козье" OR "козлячья" OR "козья" лопатка запечь духовка рецепт*, *баранина лопатка в духовке рецепт с внутренней температурой*; Swedish/Norwegian/Danish *getbog i ugn recept*, *"getbog" OR "getboge" ugn recept*, *getbog i ugn recept getkött*; Polish *łopatka kozia w piekarniku przepis*, *łopatka kozia pieczona w piekarniku przepis*; Georgian *თხის ბეჭი ღუმელში რეცეპტი*, *თხის მხარი ან თხის ბეჭი ღუმელში*; Bulgarian *козе рамо в фурна рецепта*, *козе плешка в фурна рецепта*; Serbian/Croatian *kozje pleće u pećnici recept*; Spanish *cabrito al horno receta temperatura interna 90 grados*.
+- **Negative results:** no goat-specific Group D oven-roasted shoulder recipe with a named author and quantities/steps was found. Russian results were lamb shoulder (*баранья лопатка*: gastronom.ru, lifehacker.ru, povar.ru, ovkuse.ru, iamcook.ru) or goat leg (*козья нога*: iamcook.ru, food.ru, forum.kozovod.com — a forum post, not a publication, and no quantities for most items). Scandinavian, Polish, Georgian, Bulgarian, Serbian/Croatian searches returned no qualifying goat shoulder recipe. English searches returned mostly pages already recorded or duplicates of them (Practical Self Reliance, Shepherd Song Farm dry-rubbed, Good Living with Mae — a copy of Our Everyday Life, Duck and Roses, IOL Jenny Kay, White Oak Pastures, Sour and Sweets): none publishes a pulled-band internal temperature. No page fetched on 2026-12-18 supplies a numeric pulled-band oven figure.
+- **Culinary groups represented:** A (Kashmiri/Indian, record 2), B (US, record 6; Australasian, record 7; record 5 notes a North American kitchen), C (Jamaican, record 1; Turkish, record 3; Caribbean, record 4; Lebanese, record 5). Group D absent.
+
+## Limits
+
+- Group D is absent; no Russian, Scandinavian, Polish, Georgian, Bulgarian or Serbian/Croatian goat shoulder oven recipe qualified on 2026-12-18.
+- Only record 6 (US, Our Everyday Life) publishes an oven internal figure, 180 °F / 82 °C, which is below the cut's `pulled` band (88–96 °C). No fetched record states a pulled-band temperature.
+- Records 1 and 2 are covered stovetop-pot cooks, listed in the leaf's own consensus table as stovetop; they are earlier records accepted as written under the trust rule and are not moved or re-researched here.
+- Record 5 is labelled a Lebanese-spiced dish cooked in a North American kitchen (Group C dish, Group B kitchen) and is counted as Group C for its Lebanese tradition.
+- The Comoros page that mentioned 90–95 °C was rejected (no named author, not kitchen-tested, no documented local tradition).

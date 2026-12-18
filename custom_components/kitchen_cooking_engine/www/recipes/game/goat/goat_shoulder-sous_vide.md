@@ -6,12 +6,24 @@ name: Goat Shoulder × Sous Vide
 category: game
 meat: goat
 cut_type: Goat
+culinary_groups: [B, C]
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 2
 -->
 
 # Goat Shoulder × Sous Vide — Recipe Temperature Research
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `game` |
+| Cut type folder | `goat/` |
+| Cut slug | `goat_shoulder` |
+| Method slug | `sous_vide` |
+| File | `goat_shoulder-sous_vide.md` |
+| Full path | `www/recipes/game/goat/goat_shoulder-sous_vide.md` |
 
 ## Cut profile
 
@@ -113,14 +125,14 @@ record written by a cook who grew up eating the cut.*
 *Internal temperature: **82 °C / 24 hours** — one degree below the Great British Chefs figure, from a home kitchen, and
 the record that shows the high band is not a restaurant-only choice. The meat is shredded by the sauce, not sliced.*
 
-## Temperature summary
+## Temperature consensus
 
-| Source | Bath temperature | Time | Finish |
-|--------|------------------|------|--------|
-| Great British Chefs (Mangeolles, UK) | **83 °C** | 16 h | shredded, pressed, chilled |
-| I Sugar Coat It (Caribbean) | **57 °C** (or 83 °C / 16 h) | 24 h | browned at 450 °F, gravy from the bag |
-| SousVide Supreme (Mexican birria) | **61 °C** | 72 h | shredded, juices reduced |
-| Anova Culinary (US) | **82 °C** | 24 h | finished in a tomato-yoghurt curry |
+| Tradition | Group | Preferred doneness name | Final serving temp |
+|-----------|-------|------------------------|--------------------|
+| British (Kevin Mangeolles, Great British Chefs) | B | Not stated — water bath 83 °C for 16 h, then shredded and pressed | Not stated |
+| Caribbean (Jacquee, I Sugar Coat It) | C | Not stated — water bath 57 °C for 24 h (or 83 °C for 16 h), then browned at 450 °F | Not stated |
+| Mexican (Sally MacColl, SousVide Supreme) | C | Not stated — water bath 61 °C for 72 h, then shredded | Not stated |
+| US (Christina Wylie, Anova Culinary) | B | Not stated — water bath 82 °C for 24 h, then finished in a curry | Not stated |
 
 **Conclusion for this leaf:** the cut has **two sous vide bands, not one** — **57–61 °C for 24–72 hours** gives a
 fork-tender, pink shoulder that slices or shreds with resistance, and **82–83 °C for 16–24 hours** gives one that falls
@@ -128,6 +140,28 @@ apart. Both are below the braise leaf's 91–93 °C, because in a water bath the
 spot to push the outside past the inside. The cut's `pulled` default is met by the high band; the low band is what a cook
 who wants slices should use, and until this leaf existed the cut did not record that choice at all.
 
-**Groups:** British (B), Caribbean (C), Mexican (C) and US (B) — two culinary groups, four records, so both the count and
-the distinct row are met. What remains open is a Nordic, Slavic or South Asian sous vide goat record; the 2026-12-14 sweep
-found German, Swedish and French pages for lamb and mutton shoulder but none for goat.
+All four records are numeric through their water-bath settings and times; none states an internal or final serving temperature, so the numbers above are the bath settings the sources publish, not probe readings, and the 26 °C spread between the two bands is recorded as the sources give it, not averaged.
+
+## What makes this method special
+
+Sous vide holds a whole goat shoulder at one exact water temperature for a day or more, so the dense collagen has time to soften without the moisture loss of an oven or the pot hot spot of a braise. The bath can stop low, at 57–61 °C, and still give a fork-tender pink shoulder after 24–72 hours, or it can hold at 82–83 °C for 16–24 hours and give meat that falls apart; no other method on this cut offers that choice. The sealed bag gives no crust at all, so each cook restores the surface in a hot oven, a skillet or a sauce, and the bag juices carry the spice and seasoning. It is the most precise way to cook the cut, at the cost of a sear and of very long times.
+
+## Summary
+
+Sous vide turns goat shoulder into a set-and-hold cook: a sealed bag in a water bath softens the shoulder's collagen over many hours and keeps it moist, then a hot sear or sauce finishes the outside. It suits the cut well because the shoulder needs long, gentle heat, and the bath lets the cook pick between a pink sliceable shoulder and a falling-apart pulled one. The trade is time and a missing crust, both easy to manage.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-18. Four fetched source recipes (British, Caribbean, Mexican, US), full ingredients and numbered methods, `culinary_groups: [B, C]`, consensus table covering all four numeric records and method analysis. The numeric evidence is water-bath temperatures and times; no source states an internal or final serving temperature.
+
+## Collection status and search log
+
+- **Updated 2026-12-18.** The four earlier records were accepted as written and not re-fetched. Added `culinary_groups: [B, C]`, Tree position, consensus heading and table, method analysis, Summary, conformance marker and this search log.
+- **Searched 2026-12-18 (Group A):** English *sous vide goat shoulder recipe*, *sous vide goat shoulder Indian recipe*, *sous vide mutton shoulder Indian recipe*, *sous vide mutton raan shoulder time temperature*, *sous vide goat shoulder biryani curry recipe time*, *sous vide raan recipe*, *sous vide goat shoulder Asian recipe*, *sous vide goat shoulder Pakistani recipe*, *site:recipes.anovaculinary.com goat shoulder*; Chinese *真空低温 羊肉 肩 食谱 sous vide*; Japanese *低温調理 羊 肩 レシピ*.
+- **Negative finding:** no Group A (South Asian, Southeast Asian, East Asian or Mongolian) sous vide goat shoulder recipe with full ingredients and numbered steps was found. Results for Group A searches were lamb or mutton shoulder recipes (Anova Culinary *Sous Vide Lamb with Rogan Josh-Style Sauce*; Anova Culinary *Sous Vide Lamb Shoulder*; sousvidetools *Sous Vide Shoulder of Lamb* with masala butter; *Lamb Shoulder in Massaman Curry Sous Vide* by Chef Yakup, lamb; Went Here 8 This *Sous Vide Lamb Shoulder*; StreetSmart Kitchen lamb shoulder), beef chuck sous vide and general meat guides; none of them cooks goat shoulder.
+- **Logged but not counted:** Anova Culinary *Sous Vide Lamb with Rogan Josh-Style Sauce* (lamb shoulder, Indian-spiced, Group A style but lamb, not goat); sousvidetools *Sous Vide Shoulder of Lamb* (lamb, 56 °C / 72 h); Chef Yakup *Massaman Lamb Shoulder Sous Vide* (lamb, 85 °C / 12 h); Shepherd Song Farm *Sous Vide Lamb Shanks* (lamb, a different cut); Great British Chefs *How to Cook Venison Shoulder Sous Vide* (venison, not goat); Stefan's Gourmet Blog lamb shoulder with goat cheese (lamb, cheese is goat); Greedy Gourmet lamb shoulder; Anova Culinary *Sous Vide Goat Curry* is already record 4 on this leaf.
+- **Culinary groups represented:** B (British, US), C (Caribbean, Mexican). Group A and Group D absent.
+
+## Limits
+
+- No Group A or Group D sous vide goat shoulder recipe was found; Group A searches on 2026-12-18 returned lamb shoulder recipes only (including Indian-spiced lamb), and the 2026-12-14 sweep found German, Swedish and French lamb and mutton shoulder pages but no goat.
+- No source states an internal or final serving temperature; the numeric evidence is water-bath settings and times only.
+- The four records cover two bands (57–61 °C and 82–83 °C); the spread is the texture choice, not a disagreement, and it is not averaged.
