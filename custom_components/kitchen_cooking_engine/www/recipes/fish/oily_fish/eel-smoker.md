@@ -6,6 +6,7 @@ name: Eel × Smoker
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [B, D]
 -->
 # Eel × Smoker — Recipe Temperature Research
 
@@ -128,6 +129,17 @@ Smoking changes eel more dramatically than it changes most fish. The long dry-sm
 
 ## Summary
 
-Smoker is a natural method for eel because it slowly renders the fish’s heavy fat load while building the signature sweet-smoky flavour. Swedish, Dutch, German and Russian sources all converge on a fully cooked finish in the mid-60s °C, making well_done the correct recommendation for this cut-method pair.
+Smoker is a natural method for eel because it slowly renders the fish’s heavy fat load while building the signature sweet-smoky flavour. Swedish, Dutch, German and Russian sources all converge on a fully cooked finish in the mid-60s °C, making well_done the correct recommendation for this cut-method pair. Groups B and D are present; Groups A and C are open.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31T08:10:00Z. 4 source recipes (SE/NL/DE/RU); cut profile is method-specific (not a copy of the parent); temperature consensus 64–65°C; probe insert step present in each recipe; all mandatory sections present. Group A (Japanese eel kabayaki/unaju) and Group C not represented in this leaf — future eel method leaves should include these traditions.
+## Method boundary
+
+This leaf covers eel hot-smoked in a smoker, smokehouse or smoking oven with wood or smoke dust, including long brine-and-smoke house processes. Eel cooked in a covered kettle barbecue without a designed smoking phase belongs in `eel-grill.md`; an oven dish belongs in `eel-oven_bake.md`; pan-frying belongs in `eel-pan_fry.md`; and a liquid braise belongs in `eel-braise.md`.
+
+## Collection status and search log
+
+- **Records:** 4 (all earlier records accepted as written; none added 2026-12-18). **Numeric internal-temperature sources:** 4; **non-numeric comparators:** 0.
+- **Groups:** B (Netherlands, Germany), D (Sweden, Russia). Groups A and C are open.
+- **Searched 2026-12-18** in Japanese (`うなぎ 燻製 レシピ`, `うなぎ 燻製 作り方`) and Turkish (`yılan balığı füme`, `yılan balığı fırında tarifi`). Japanese results smoke pre-grilled *shiriyaki* or *kabayaki* eel portions (Panasonic Cooking, kenshi2009, kunsei blogs) as a snack or topping: they are processing steps using a pre-cooked product, not a raw-eel recipe with full quantities, and one is a brand appliance recipe; no qualifying raw-eel Group A smoker record was found. Turkish searches returned no smoked eel recipe with quantities and steps. No Group C record was found.
+- **Limits:** Groups A and C open; record 1 is a heritage smokehouse description and record 4 lacks weights and prep times; earlier records were not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Four records cover Groups B and D with four numeric pull temperatures, but Groups A and C are open and records 1 and 4 carry incomplete quantities. The collection gate is met at 4 records.

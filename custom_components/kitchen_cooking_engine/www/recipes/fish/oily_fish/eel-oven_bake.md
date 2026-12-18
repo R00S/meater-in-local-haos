@@ -6,6 +6,7 @@ name: Eel × Oven Bake
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [A, B, D]
 -->
 # Eel × Oven Bake — Recipe Temperature Research
 
@@ -122,6 +123,29 @@ Ugnsbakad ål är det mildare alternativet till grill och panna och är starkast
 
 ---
 
+### 5. Węgorz pieczony — Wędkarski Świat (Polish baked eel)
+**Inspired by**: https://wedkarskiswiat.pl/atlas-ryb/wegorz (fetched 2026-12-18). Hubert Pankiewicz, *Wędkarski Świat* (Polish monthly fishing magazine), 28 September 2019. The recipe is printed in the species article; the source gives no internal temperature, so none is inferred.
+**Serves**: not stated · **Prep**: not stated · **Cook**: 25–30 min · **Rest**: not stated
+
+**Ingredients**
+- 1 eel (*węgorz*), cleaned, skinned and boned
+- 2 tbsp olive oil
+- 1 tsp salt
+- ½ tsp freshly ground black pepper
+- 2 garlic cloves, finely chopped
+- 1 lemon, sliced
+
+**Method**
+1. Clean the fish, removing the skin and bones.
+2. Mix the olive oil, salt, pepper and chopped garlic in a bowl and rub the mixture well into the fish.
+3. Line a baking tray with aluminium foil and arrange the lemon slices on the bottom.
+4. Lay the fish on the lemon slices and put the remaining slices on top.
+5. Bake at 200 °C for about 25–30 minutes until the eel flesh is tender and well baked. Insert the probe lengthwise into the thickest part before baking to check doneness.
+6. **Pull temperature: not stated by source.** The source gives no internal temperature or explicit pull point; do not infer one from the stated time.
+7. Serve hot, decorated with fresh herbs or with vegetables. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Source | Country | Method notes | Pull temp |
@@ -131,7 +155,9 @@ Ugnsbakad ål är det mildare alternativet till grill och panna och är starkast
 | Desmet (inspired) | Belgium | Sections in white wine and green herbs, uncovered | 64°C / 147°F |
 | Kurihara (inspired) | Japan 🇯🇵 | Butterflied, oven-adapted kabayaki with tare | 67°C / 153°F |
 
-The observed pull range is **64–67°C**. Italian, German and Belgian oven baking converges on 64–65 °C; the Japanese oven-adapted kabayaki runs slightly higher because of the multiple glaze-and-bake passes and the high oven temperature used to caramelise the tare coating. All traditions finish eel as a fully rendered, well_done preparation.
+The observed pull range is **64–67°C**. Italian, German and Belgian oven baking converges on 64–65 °C; the Japanese oven-adapted kabayaki runs slightly higher because of the multiple glaze-and-bake passes and the high oven temperature used to caramelise the tare coating. All traditions finish eel as a fully rendered, well_done preparation. The Polish record is non-numeric and sits beside the numeric table as a comparator.
+
+**Non-numeric comparator (not in the range):** Hubert Pankiewicz / Wędkarski Świat (Poland, Group D) bakes one eel on lemon slices at 200 °C for 25–30 minutes until tender and states no internal temperature.
 
 ## What makes this method special
 
@@ -139,6 +165,17 @@ Oven baking is the most traditional eel preparation in Italy, where the fish is 
 
 ## Summary
 
-Oven baking is the dominant eel method in Italian cuisine and a well-established preparation in Germany and Belgium. Italian, German, Belgian and Japanese sources all finish at 64–67 °C, with the Japanese oven-adapted kabayaki running slightly higher due to the caramelised tare. Well_done is the correct recommendation across all oven-baked eel traditions.
+Oven baking is the dominant eel method in Italian cuisine and a well-established preparation in Germany, Belgium and Japan, with a Polish baked-eel recipe adding Group D. The four numeric sources finish at 64–67 °C, with the Japanese oven-adapted kabayaki running slightly higher due to the caramelised tare; the Polish recipe gives no internal temperature. Well_done is the correct recommendation across all oven-baked eel traditions.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31. 4 source recipes (IT/DE/BE/JP); cut profile is method-specific (not a copy of the parent); temperature consensus 64–67°C; probe insert step present in each recipe; all mandatory sections present. **Group A covered**: Japanese oven-adapted kabayaki (source 4).
+## Method boundary
+
+This leaf covers eel baked in an oven in a covered or open dish, on a tray or on skewers, with or without sauce. A fish cooked entirely in a pan belongs in `eel-pan_fry.md`; eel finished over direct grill heat belongs in `eel-grill.md`; a smoker chamber belongs in `eel-smoker.md`; and a liquid braise on the hob belongs in `eel-braise.md`.
+
+## Collection status and search log
+
+- **Records:** 5 (records 1–4 accepted as written; record 5 added 2026-12-18). **Numeric internal-temperature sources:** 4; **non-numeric comparators:** 1.
+- **Groups:** A (Japan), B (Germany, Belgium, Italy), D (Poland). Group C is open.
+- **Searched 2026-12-18** in Swedish (`ugnsbakad ål recept`, `ugnsstekt ål recept`), Danish (`bagt ål opskrift ovn`), Polish (`węgorz z pieca pieczony przepis`, `węgorz w piekarniku przepis`) and Turkish (`yılan balığı fırında tarifi malzemeler`). The Polish recipe in Wędkarski Świat was accepted as record 5. A Swedish Kokaihop recipe (Anel-Nevs) was rejected because egg, breadcrumbs, margarine, salt and pepper carry no quantities; a Czech/Hürriyet guide gave only unquantified method prose; Turkish results were general guides without full recipe quantities; a Danish page (excitedfood.com) was rejected as an unattributed sister translation. No qualifying Group C record was found.
+- **Limits:** Group C open; the Polish record states no internal temperature, no servings and no prep or rest time; records 1–4 are book-inspired or untraceable adapters accepted as written.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Five records cover Groups A, B and D with four numeric pull temperatures, but Group C is open and the Polish record states no internal temperature. The collection gate is met at 5 records.

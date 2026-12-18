@@ -6,6 +6,7 @@ name: Eel × Braise
 category: fish
 meat: oily_fish
 cut_type: Oily Fish
+culinary_groups: [A, B, D]
 -->
 # Eel × Braise — Recipe Temperature Research
 
@@ -142,6 +143,29 @@ Bräserad ål är en av de stora bortglömda traditionerna: belgisk *paling in '
 
 ---
 
+### 5. Węgorz duszony w winie — Czystejeziora.pl (Polish eel braised in wine)
+**Inspired by**: https://czystejeziora.pl/5-pomyslow-na-dania-z-wegorza (fetched 2026-12-18). Czystejeziora.pl editorial, "5 pomysłów na dania z węgorza", 26 February 2025; Polish tradition. The source gives no internal temperature, so none is inferred.
+**Serves**: not stated · **Prep**: not stated · **Cook**: 20–25 min · **Rest**: not stated
+
+**Ingredients**
+- 500 g eel (*węgorz*), cleaned and cut into pieces
+- 1 onion, chopped
+- 2 garlic cloves, chopped
+- 150 ml dry white wine
+- 2 tbsp olive oil
+- 2 tbsp fresh thyme
+- salt and pepper, to taste
+
+**Method**
+1. Clean the eel, cut it into pieces and season with salt and pepper.
+2. Heat the olive oil in a pan and fry the chopped onion and garlic until soft.
+3. Add the eel pieces and fry until the fish is lightly browned.
+4. Pour in the white wine, add the fresh thyme and braise over low heat for 20–25 minutes until the eel is soft and the sauce has an intense flavour. Insert the probe lengthwise from the cut end of the thickest piece before the braise to check doneness.
+5. **Pull temperature: not stated by source.** The source gives no internal temperature or explicit pull point; do not infer one from the stated time.
+6. Serve with buckwheat groats or rice. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Source | Country | Method notes | Pull temp |
@@ -151,7 +175,9 @@ Bräserad ål är en av de stora bortglömda traditionerna: belgisk *paling in '
 | Dunlop (inspired) | China 🇨🇳 | Soy-sugar red braise, 20 min covered | 72°C / 162°F |
 | Ada Boni (inspired) | Italy | Tomato braise with white wine, 20–25 min | 70°C / 158°F |
 
-The observed pull range is **68–72°C**. This is higher than for pan-fried, oven-baked or grilled eel (64–68 °C) because the liquid-immersed braise brings the eel into extended contact with heat sufficient to penetrate even the thickest sections deeply and render the collagen fully. The Chinese red-braise runs hottest because the uncovered reduction phase concentrates heat around the eel sections in the final minutes. All traditions represent well_done preparations.
+The observed pull range is **68–72°C**. This is higher than for pan-fried, oven-baked or grilled eel (64–68 °C) because the liquid-immersed braise brings the eel into extended contact with heat sufficient to penetrate even the thickest sections deeply and render the collagen fully. The Chinese red-braise runs hottest because the uncovered reduction phase concentrates heat around the eel sections in the final minutes. All traditions represent well_done preparations. The Polish record is non-numeric and sits beside the numeric table as a comparator.
+
+**Non-numeric comparator (not in the range):** Czystejeziora.pl (Poland, Group D) browns 500 g eel with onion and garlic, adds white wine and thyme and braises 20–25 minutes, stating no internal temperature.
 
 ## What makes this method special
 
@@ -159,6 +185,17 @@ Braising is the only method that produces a genuine sauce from the eel itself. T
 
 ## Summary
 
-Braising is one of the oldest and most important eel cooking traditions. Belgian *paling in 't groen* (Group A by geographic proximity; Flemish national dish), French *matelote d'anguille*, Chinese 红烧鳗鱼 (Group A), and Italian *anguille in umido* all finish at 68–72 °C. The braising method maximises the flavour contribution of eel's unique collagen-and-fat profile by turning both into the sauce.
+Braising is one of the oldest and most important eel cooking traditions. Belgian *paling in 't groen* (Group B; Flemish national dish), French *matelote d'anguille* (Group B), Chinese 红烧鳗鱼 (Group A), and Italian *anguille in umido* (Group B) all finish at 68–72 °C, and a Polish wine braise adds Group D without a stated internal temperature. The braising method maximises the flavour contribution of eel's unique collagen-and-fat profile by turning both into the sauce.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-05-31. 4 source recipes (BE/FR/CN/IT); cut profile is method-specific (not a copy of the parent); temperature consensus 68–72°C; probe insert step present in each recipe; all mandatory sections present. **Group A covered**: Chinese 红烧鳗鱼 hóngshāo mán yú (source 3).
+## Method boundary
+
+This leaf covers eel browned or laid in a pan and then simmered gently in a flavoured liquid, covered or uncovered, for 15–30 minutes. Eel simply poached or boiled in salted or vegetable stock without browning (for example Swedish *inkokt ål* or Polish boiled eel in dill sauce) belongs to a boil method leaf, which is not declared for this cut; eel cooked in the oven belongs in `eel-oven_bake.md`; and pan-frying without a braising liquid belongs in `eel-pan_fry.md`.
+
+## Collection status and search log
+
+- **Records:** 5 (records 1–4 accepted as written; record 5 added 2026-12-18). **Numeric internal-temperature sources:** 4; **non-numeric comparators:** 1.
+- **Groups:** A (China), B (Belgium, France, Italy), D (Poland). Group C is open.
+- **Searched 2026-12-18** in Polish (`węgorz w sosie przepis duszony`, `węgorz duszony przepis`), Swedish (`inkokt ål recept`), Danish (`dansk ål i sovs opskrift`) and Turkish (`yılan balığı buğulama tarifi`, `yılan balığı tencere yemeği`). The Polish Czystejeziora.pl wine braise was accepted as record 5. Polish boiled recipes (kuchnia.now.pl, Olga Smile) and Swedish *inkokt ål* results were liquid-simmered dishes without browning and are left for a boil-method leaf; Turkish results were grilled thyme eel or general guides without braised recipe quantities. No qualifying Group C record was found.
+- **Limits:** Group C open; the Polish record gives no servings, prep or rest time; records 1–4 are book-inspired adapters accepted as written.
+
+> ⚠️ **PARTIAL RESEARCH — NOT CONFORMS TO TOR.** Five records cover Groups A, B and D with four numeric pull temperatures, but Group C is open and the Polish record states no internal temperature. The collection gate is met at 5 records.
