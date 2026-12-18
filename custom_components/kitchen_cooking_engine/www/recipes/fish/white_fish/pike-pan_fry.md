@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 0
 rest_time_max: 3
 carryover_temp_c: 2
+culinary_groups: [D]
 -->
 # Pike × Pan Fry — Recipe Temperature Research
 
@@ -40,6 +41,7 @@ eller två grader under sin egen skorpa.
 
 ### 1. Panerad gäddfilé med brynt smör, rödbeta och kapris (Swedish, Katarina Ekeström / Land)
 **Inspired by**: Katarina Ekeström, "Gilla gädda, eller?", Land (Lantbrukarnas Riksförbund), published 2015-12-26; https://blogg.land.se/skog-till-bord/gadda (fetched 2026-12-08, HTTP 200). *The author's own preparation is the whole point of the record: the fillet is cut so that the Y-bones are left whole and in a row, then breaded without egg and finished in a low oven — the only source in this leaf that states a core temperature.*
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
 **Serves**: 3–4 · **Prep**: about 60 min with the one-hour brine · **Cook**: a few minutes in butter + 100 °C oven · **Rest**: not stated by source
 
 **Ingredients**
@@ -64,6 +66,7 @@ eller två grader under sin egen skorpa.
 
 ### 2. Štika na másle (Czech, Rybářský rozcestník)
 **Inspired by**: Rybářský rozcestník, "Štika na másle", published 2019-01-05; https://www.rybarskyrozcestnik.cz/recepty/stika-na-masle (fetched 2026-12-08, HTTP 200). *The Czech fishing public's own house version: skin on, cumin, five minutes a side, served the moment it leaves the pan.*
+**Tradition**: Czech fishing-house cooking — **Culinary Group D** (Czech).
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 10 min · **Rest**: none — served at once
 
 **Ingredients**
@@ -86,6 +89,7 @@ eller två grader under sin egen skorpa.
 
 ### 3. Paistettu hauki, parsasalsa ja kermainen yrttikastike (Finnish, Albert Franch Sunyer / Soppa365)
 **Inspired by**: Albert Franch Sunyer, "Paistettu hauki, paahdettu roomansalaatti, parsasalsa ja kermainen yrttikastike", Glorian ruoka & viini / Soppa365, published 2022-06-23; https://www.soppa365.fi/reseptit/kala-juhli-ja-nauti/paistettu-hauki-paahdettu-roomansalaatti-parsasalsa-ja-kermainen (fetched 2026-12-08, HTTP 200). *A restaurant chef's answer to the bone problem: the fillet is rolled from the thin, bony side so the bones sit innermost, tied, fried and finished in the oven.*
+**Tradition**: Finnish chef cooking — **Culinary Group D** (Finnish).
 **Serves**: 4–6 · **Prep**: about 60 min including the herb oil · **Cook**: a few minutes in the pan + 4–5 min at 160 °C · **Rest**: not stated by source
 
 **Ingredients**
@@ -111,6 +115,7 @@ eller två grader under sin egen skorpa.
 
 ### 4. Stegt gedde (Danish, Sussi / SOHV)
 **Inspired by**: Sussi, "Stegt gedde – nem opskrift på friskfanget geddefilet", SOHV.dk, published 2025-07-29; https://sohv.dk/stegt-gedde-nem-opskrift-paa-friskfanget-geddefilet (fetched 2026-12-08, HTTP 200). *A camper-kitchen record of a Swedish-caught pike: two to three minutes a side in plenty of butter, and an explicit warning not to go past "just cooked".*
+**Tradition**: Danish home cooking — **Culinary Group D** (Danish).
 **Serves**: not stated · **Prep**: a few minutes · **Cook**: 4–6 min · **Rest**: not stated
 
 **Ingredients**
@@ -132,18 +137,18 @@ eller två grader under sin egen skorpa.
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+## Temperature consensus — one numeric source, no consensus claimed
 
-The collection floor is met: four sources in four traditions (Swedish, Czech, Finnish, Danish) across
-two culinary groups (A Finnish; D Swedish, Czech, Danish). Under `RECIPE_ANALYSIS_TOR.md` a numeric
-source must state a bolded pull figure **and** a numeric final serving temperature. **One of the four
-does, and it states only the pull.** `## Temperature consensus` is therefore not opened.
+The collection floor is met: four sources in four traditions (Swedish, Czech, Finnish, Danish), all
+four in Culinary Group D. Under `RECIPE_ANALYSIS_TOR.md` a numeric source must state a bolded pull
+figure **and** a numeric final serving temperature. **One of the four states a pull figure, and none
+states a served figure.** No temperature consensus is claimed.
 
 | Source | Tradition (group) | Heat | Time | Stated finish |
 |---|---|---|---|---|
 | Katarina Ekeström / Land | Swedish (D) | butter, then 100 °C oven | a few min + oven | **56 °C core** in the largest piece |
 | Rybářský rozcestník | Czech (D) | oil + butter | 5 min a side, skin down first | not stated |
-| Albert Franch Sunyer / Soppa365 | Finnish (A) | rapeseed oil + butter, then 160 °C oven | a few min + 4–5 min | not stated; "translucent and juicy in the middle" |
+| Albert Franch Sunyer / Soppa365 | Finnish (D) | rapeseed oil + butter, then 160 °C oven | a few min + 4–5 min | not stated; "translucent and juicy in the middle" |
 | Sussi / SOHV | Danish (D) | plenty of butter | 2–3 min a side | not stated; "just cooked through" |
 
 The one number, **56 °C**, is below the cut's own `well_done` band (60–68 °C) and inside `medium`
@@ -195,10 +200,17 @@ translucent to chalk quickly, which is why the pan suits pike only when the cook
   (doradcasmaku.pl, uwielbiam.pl, smaker.pl) are all anonymous community submissions or brand
   sites, so no Polish record was taken; the absence of a fifth tradition is a source-quality limit,
   not a search limit.
-- **Culinary groups represented:** A (Finnish), D (Swedish, Czech, Danish). Groups B and C are
+- **Culinary groups represented:** D only (Swedish, Czech, Finnish, Danish). Groups A, B and C are
   absent from this leaf — the German and Polish pages that would have covered B were excluded on
   source quality, and no Turkish, Arabic or North African fried-pike recipe was found in this pass.
-- **Numeric sources:** **1** (Land, 56 °C pull, no served figure). **No `## Temperature consensus` is
-  opened.**
+- **Numeric sources:** **1** (Land, 56 °C pull, no served figure). No temperature consensus is
+  claimed.
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (2 groups, 1 numeric source).** Verified 2026-12-08. Groups B and C absent; three of four sources state no temperature.
+## Limits
+
+- Groups A, B and C are absent: all four records are Culinary Group D.
+- Only one record states a temperature (Land, 56 °C pull); the other three give time and appearance cues.
+- The 56 °C figure sits in the cut's medium band, not its well_done band; no source here supports the well_done target.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, 4 traditions, Group D only; 1 numeric source (56 °C pull).** Verified 2026-12-18. Groups A, B and C absent; three of four sources state no temperature; no consensus claimed.

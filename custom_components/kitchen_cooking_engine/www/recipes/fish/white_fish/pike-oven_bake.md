@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 0
 rest_time_max: 3
 carryover_temp_c: 2
+culinary_groups: [B, D]
 -->
 # Pike × Oven Bake — Recipe Temperature Research
 
@@ -39,6 +40,7 @@ där skelettet fortsätter ge värme efter att formen lämnat ugnen.
 
 ### 1. Ugnsbakad hel gädda (Swedish, Pelle Johansson / Köket.se)
 **Inspired by**: Pelle Johansson, "Ugnsbakad hel gädda", Köket.se (TV4/Schibsted), published without a date on the page; https://www.koket.se/pelle_johansson/huvudratter/fisk_och_skaldjur/ugnsbakad_hel_gadda (fetched 2026-12-08, HTTP 200). *The title says whole fish and the ingredient list says 700 g of scaled pike back piece — the record keeps the source's own words and notes the difference.*
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 15–20 min · **Rest**: not stated by source
 
 **Ingredients**
@@ -69,6 +71,7 @@ där skelettet fortsätter ge värme efter att formen lämnat ugnen.
 
 ### 2. Štika na másle a bylinkách (Czech, Rybářský rozcestník)
 **Inspired by**: Rybářský rozcestník, "Štika na másle a bylinkách", published 2019-10-30; https://www.rybarskyrozcestnik.cz/recepty/stika-na-masle-a-bylinkach (fetched 2026-12-08, HTTP 200). *A whole pike cut into thick horseshoes and baked under wine, butter and herbs, basted with its own juices — the plainest version of the method in the leaf.*
+**Tradition**: Czech fishing-house cooking — **Culinary Group D** (Czech).
 **Serves**: not stated (one 1.5–2 kg fish) · **Prep**: 15 min · **Cook**: 30 min · **Rest**: not stated
 
 **Ingredients**
@@ -90,6 +93,7 @@ där skelettet fortsätter ge värme efter att formen lämnat ugnen.
 
 ### 3. Szczupak pieczony (Polish, Moje Gotowanie / Burda Media)
 **Inspired by**: Moje Gotowanie (Burda Media Polska), "Szczupak pieczony", published 2021-12-01; https://www.mojegotowanie.pl/przepis/szczupak-pieczony-na-masle (fetched 2026-12-08, HTTP 200). *Thick slices, an hour in the fridge with lemon and parsley, then foil over the dish — and the source's own note that the foil comes off at the end for a crisp skin.*
+**Tradition**: Polish home cooking — **Culinary Group D** (Polish).
 **Serves**: 4 · **Prep**: 15 min + 1 h in the fridge · **Cook**: about 25 min · **Rest**: not stated
 
 **Ingredients**
@@ -111,6 +115,7 @@ där skelettet fortsätter ge värme efter att formen lämnat ugnen.
 
 ### 4. Baked Pike with Vegetables and White Wine (Romanian, Adina Beck / Where Is My Spoon)
 **Inspired by**: Adina Beck, "Baked Pike Recipe", Where Is My Spoon, published 2020-07-06 and last modified 2024-07-03; https://whereismyspoon.co/oven-baked-pike-with-vegetables-and-white-wine-romanian-recipe (fetched 2026-12-08, HTTP 200). *A Dobrogea (Danube Delta / Black Sea) household recipe: the vegetables roast for half an hour first and the thick fish slices go in on top of them for the last twenty minutes.*
+**Tradition**: Romanian Dobrogea household cooking — **Culinary Group D** (Romanian).
 **Serves**: 4 · **Prep**: 30 min · **Cook**: 45 min · **Rest**: not stated by source
 
 **Ingredients**
@@ -139,12 +144,38 @@ där skelettet fortsätter ge värme efter att formen lämnat ugnen.
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+### 5. Baked Northern Pike Recipe (American, Tatiana / The Top Meal)
+**Inspired by**: Tatiana, "Baked Northern Pike Recipe", The Top Meal, published 2022-06-30; https://thetopmeal.com/baked-northern-pike-recipe (fetched 2026-12-18, HTTP 200). *Pike steaks under a sour-cream, water and oregano sauce, baked uncovered at 375 °F to an explicit 145 °F internal temperature.*
+**Tradition**: American home cooking — **Culinary Group B** (American).
+**Serves**: 5 · **Prep**: 10 min · **Cook**: 30 min · **Rest**: not stated
 
-Four sources, four traditions (Swedish, Czech, Polish, Romanian), all four in culinary Group D —
-Sweden and Romania are Group D by the project's definitions, and Czech and Polish are Slavic. Every
-one of them states an **oven** temperature and a time; **none states a core temperature or a served
-figure**, so `## Temperature consensus` is not opened.
+**Ingredients**
+- 1 northern pike, cleaned and cut into steaks
+- 1 teaspoon salt
+- Black pepper
+- Oil spray
+- 1 cup sour cream
+- 1 cup water
+- ½ teaspoon dried oregano
+- Chopped green onions
+- 1 teaspoon garlic powder
+
+**Method**
+1. Preheat the oven to **375 °F (190 °C)**. Line a baking dish with foil and spray it with oil.
+2. Cut the cleaned fish into even pieces and season with garlic powder, salt and black pepper.
+3. Place the fish in the dish and cover with the mixture of sour cream, water and oregano.
+4. Bake uncovered for **30 minutes**, then scatter with chopped green onions.
+5. **Pull temperature: 145 °F (63 °C) internal.** The recipe states that fully cooked white fish should reach 145 °F and warns against overbaking because pike dries quickly.
+6. *Final serving temperature: **not stated by source**.*
+
+---
+
+## Temperature consensus — one numeric source, no consensus claimed
+
+Five sources in five traditions: Swedish, Czech, Polish, Romanian (all Group D) and American
+(Group B). Four state an **oven** temperature and a time without a core reading; **one (The Top Meal)
+states an internal temperature of 145 °F (63 °C)**. One numeric record is not a consensus, so no
+temperature consensus is claimed.
 
 | Source | Tradition (group) | Oven | Time | Stated finish |
 |---|---|---|---|---|
@@ -152,14 +183,12 @@ figure**, so `## Temperature consensus` is not opened.
 | Rybářský rozcestník | Czech (D) | 180 °C | 30 min, basted | not stated |
 | Moje Gotowanie | Polish (D) | 190 °C | ~25 min under foil | not stated |
 | Adina Beck / Where Is My Spoon | Romanian (D) | 180 °C | veg 30 min + fish 20–25 min | not stated; "flaky but not overcooked" |
+| Tatiana / The Top Meal | American (B) | 375 °F (190 °C) | 30 min uncovered | **145 °F (63 °C) internal** |
 
-The four oven settings span **180–200 °C** and the times run from fifteen minutes for a 700 g back
-piece to thirty minutes for thick horseshoes of a two-kilo fish. That spread is not a disagreement
-about doneness; it is four different geometries — a back piece, horseshoes, 3 cm slices, 5 cm slices
-— being cooked in four different ovens. The one thing all four agree on is that the fish is a
-fifteen-to-thirty-minute object at these settings, which is exactly the time in which a lean fillet
-goes past opaque, and none of them can say where opaque is in degrees. This leaf therefore states
-the geometry and the oven, and leaves the internal figure to the probe.
+The oven settings span **180–200 °C (350–375 °F)** and the times run from fifteen minutes for a
+700 g back piece to thirty minutes for thick steaks or horseshoes. The single numeric record lands
+at the cut's `well_done` target (63 °C), while the other four describe doneness by time and flaking;
+no source here supports the cut's 57 °C medium target.
 
 ## What makes this method special
 
@@ -199,11 +228,16 @@ juicy, and the same pike five minutes too long does not.
   core temperature. If a later pass finds the page, it is the first record to add. Albert.cz's
   *Štika na másle a bylinkách* (fetched by title only in search results, not read) is a retail
   version of the same Czech recipe and was dropped for the same tradition as the fishing-house one.
-- **Culinary groups represented:** D only (Swedish, Czech, Polish, Romanian). Groups A, B and C are
-  absent — no East Asian, Western European or African/Arabic baked-pike record was found in this
-  pass; the Italian and Greek material searched surfaced sea pike (*štika mořská* / *luccio*), a
-  different fish, and was not used.
-- **Numeric sources: 0.** No source states a bolded pull figure and a served figure. **No
-  `## Temperature consensus` is opened.**
+- **Culinary groups represented (2026-12-18):** D (Swedish, Czech, Polish, Romanian) and B
+  (American, The Top Meal, added this pass). Groups A and C are absent.
+- **Numeric sources:** 1 (The Top Meal, 145 °F / 63 °C internal); the other four give oven settings
+  and times only. No temperature consensus is claimed.
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (1 group, 0 numeric sources).** Verified 2026-12-08. Every source gives an oven setting only.
+## Limits
+
+- Groups A and C are absent.
+- Only one record states an internal temperature (The Top Meal, 145 °F / 63 °C); the other four give oven settings and times.
+- The single numeric record supports the `well_done` target only; no oven record supports the `medium` band.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 5 records, 5 traditions, groups B and D; 1 numeric source (145 °F / 63 °C).** Verified 2026-12-18. Groups A and C absent; one numeric record, no consensus claimed.

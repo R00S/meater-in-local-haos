@@ -35,11 +35,12 @@ doneness:
   max_f: 154
   usda_safe: true
   recommended: true
-cooking_methods_researched: 1
+cooking_methods_researched: 0 # Surveyed 2026-12-18: six methods have leaves (pan_fry, oven_bake, grill, smoker, braise, poach). Steam, oven broil, air fryer, deep fry, boil, saute, pressure cooker and slow cooker were not searched to a conclusion, so the field stays 0.
 quality_assessed: 2026-12-08
 rest_time_min: 0
 rest_time_max: 3
 carryover_temp_c: 2
+culinary_groups: [D]
 -->
 # Pike — Cut Overview
 
@@ -53,23 +54,25 @@ Gädda (*Esox lucius*) är en stor, mager sötvattensrovfisk med mycket låg fet
 
 ## Research files by cooking method
 
-| Method | Leaf file | Status |
-|--------|-----------|--------|
-| Pan fry | [pike-pan_fry.md](./pike-pan_fry.md) | ✅ Collection gate met — 4 sources in 4 traditions (SE, CZ, FI, DK), 1 numeric source (56 °C pull), no consensus table (2026-12-08) |
-| Oven bake | [pike-oven_bake.md](./pike-oven_bake.md) | ✅ Collection gate met — 4 sources in 4 traditions (SE, CZ, PL, RO), every one an oven setting only, 0 numeric (2026-12-08) |
-| Grill | [pike-grill.md](./pike-grill.md) | ✅ Collection gate met — 4 sources in 4 traditions (SE, DE, CH, US), three of them foil-wrapped, 0 numeric (2026-12-08) |
-| Smoker | — | ⚠️ No leaf. The method is real and named in this file, but no pass has yet fetched four credible tradition-distinct smoked-pike records (2026-12-08) |
-| Braise | [pike-braise.md](./pike-braise.md) | ⚠️ Partial — 4 records, but **two are German (Chefkoch.de)**, which breaks the one-tradition-per-leaf rule; no core temperature in any record (needs repair, 2026-12-08) |
-| Poach (new) | [pike-poach.md](./pike-poach.md) | ✅ Collection gate met — 4 sources in 4 traditions (FR quenelles, FI quenelles, SE quenelles, Ashkenazi gefilte fish), 0 numeric (2026-12-08) |
+| Leaf | Records | Numeric | Non-numeric | Culinary groups | Pull/serving range (numeric sources only) | Status |
+|---|---|---|---|---|---|---|
+| [pan_fry](./pike-pan_fry.md) | 4 | 1 | 3 | D | 56 °C pull (Land) | ✅ 4 records, 4 traditions, gate met; Groups A, B and C open |
+| [oven_bake](./pike-oven_bake.md) | 5 | 1 | 4 | B, D | 145 °F / 63 °C (The Top Meal) | ✅ 5 records, gate met; Groups A and C open |
+| [grill](./pike-grill.md) | 4 | 0 | 4 | B, D | — | ✅ 4 records, gate met; Groups A and C open |
+| [smoker](./pike-smoker.md) | 4 | 0 | 4 | B, D | — | ✅ 4 records, 4 traditions, gate met; Groups A and C open |
+| [braise](./pike-braise.md) | 4 | 0 | 4 | B, D | — | ✅ 4 records, 4 traditions, gate met (repaired 2026-12-18); Groups A and C open |
+| [poach](./pike-poach.md) | 4 | 0 | 4 | B, D | — | ✅ 4 records, gate met; Groups A and C open |
+| **Total** | **25** | **2** | **23** | **B, D** | — | 6 of 6 declared leaves present |
 
-`poach` was registered 2026-12-08: the cut profile had described quenelles and gefilte fish since it
-was written while the method list did not carry the method they belong to, so no leaf could exist for
-them. The method is now in `methods:` and its leaf records four traditions.
+Counts read from the six leaf files after the 2026-12-18 pass: **25 records** (pan_fry 4, oven_bake 5, grill 4, smoker 4, braise 4, poach 4), **2 numeric sources** and **23 non-numeric comparators**, with 11 group instances. The pass fetched 6 new records (1 oven bake, 4 smoker recipes replacing the stub, and 1 Russian braise replacing the duplicate German braise record), for a net gain of 5 leaf records (20 → 25); it repaired the braise leaf, filled the smoker leaf, added `culinary_groups` to the cut (`[D]` for its 3 own recipes) and all six leaves, added Tradition/Group lines to every record, and recounted the Finnish records as Group D.
+
+`poach` was registered 2026-12-08 and has four traditions. `smoker` was a stub until 2026-12-18; it now holds four named-source records from four traditions and is declared in `methods:`.
 
 ## Source recipes
 
 ### 1. Stekt gäddfilé med ansjovissås (Swedish, Norrmejerier)
 **Inspired by**: Norrmejerier, "Stekt gäddfilé med ansjovissås", published 2006-06-22; https://www.norrmejerier.se/goda-recept/stekt-gaddfile-med-ansjovissas (fetched 2026-12-08, HTTP 200). *The northern Swedish dairy co-operative's own household version, and the clearest statement in the corpus of why pike is fried: "gädda är bra att steka och om man lär sig fiskens anatomi är det lätt att ta bort y-benen".*
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
 **Serves**: 2, 4 or 6 depending on how many cans of anchovy are used · **Prep**: 10 min · **Cook**: about 15 min · **Rest**: not stated by source
 
 **Ingredients**
@@ -94,6 +97,7 @@ them. The method is now in `methods:` and its leaf records four traditions.
 
 ### 2. Haukipihvit (Finnish, Inka Valima / Soppa365)
 **Inspired by**: Inka Valima, "Haukipihvit", Glorian ruoka & viini / Soppa365, published 2022-12-30; https://www.soppa365.fi/reseptit/kala-juhli-ja-nauti/haukipihvit (fetched 2026-12-08, HTTP 200). *The Finnish answer to the bones is the mincer: the fillets are puréed bones and all, and the source says so outright — "fileet soseutetaan ruotoineen päivineen".*
+**Tradition**: Finnish home cooking — **Culinary Group D** (Finnish).
 **Serves**: 4 (16 patties) · **Prep**: 60 min + 45 min resting · **Cook**: about 10 min in the pan, or 20 min at 200 °C · **Rest**: not stated by source
 
 **Ingredients**
@@ -122,6 +126,7 @@ them. The method is now in `methods:` and its leaf records four traditions.
 
 ### 3. Щука, запечённая в духовке со сметаной и овощами (Russian, Sergei Djurenko)
 **Inspired by**: Sergei Djurenko, "Щука запеченная в духовке", Djurenko.com (author's recipe site, cooking since 2009), published 2017-06-24; https://www.djurenko.com/cooking/osnovnye-blyuda/schuka-zapechennaya-v-duhovke.html (fetched 2026-12-08, HTTP 200). *The only source in this cut that reasons about time from a food-safety position: because pike is a freshwater fish, it holds the dish for a minimum of thirty minutes after the sour-cream sauce comes to the boil.*
+**Tradition**: Russian home cooking — **Culinary Group D** (Russian).
 **Serves**: 2 · **Prep**: 30 min · **Cook**: up to 1 hour · **Rest**: served at once — the author notes the fish stiffens as it cools
 
 **Ingredients**
@@ -204,6 +209,57 @@ dess filer.
   filé i 180–200 grader når dit på några minuter; en hel fisk på benet gör det inte, och därför går
   ugnsfilens tider från femton minuter för en ryggbit till en timme för en fylld fisk.
 
+## Temperature consensus
+
+The cut has **2 numeric sources in 25 leaf records**, and they point at different endpoints: Katarina
+Ekeström / Land pulls pan-fried pike at **56 °C** (inside the cut's `medium` band), and Tatiana / The
+Top Meal gives **145 °F / 63 °C** internal for oven-baked pike (the `well_done` target). No leaf has
+three numeric sources, so no leaf claims a temperature consensus. The two figures are kept side by
+side rather than averaged: the single 56 °C pull is a Swedish cook's own preference, and the single
+63 °C figure is a US food-safety endpoint. The remaining 23 records describe doneness by time, colour
+and texture (opaque, flaking, golden) and give oven, grill or smoker settings only. The cut's
+`recommended_doneness: well_done` is supported by the single 63 °C record and by the general safety
+figure, not by a numeric consensus.
+
+## Summary
+
+Pike is cooked six ways in this tree: pan fry, oven bake, grill, smoke, braise and poach. The six
+leaves hold **25 source records** in thirteen national traditions (Swedish, Czech, Finnish, Danish,
+Polish, Romanian, German, Swiss, American, Canadian, French, Russian, Ashkenazi Jewish) across
+Culinary Groups B and D. The 2026-12-18 pass added one American oven-bake record with a 145 °F
+internal target (The Top Meal), filled the smoker leaf with four named-source recipes (Swedish,
+Finnish, American, Canadian), repaired the braise leaf by replacing the duplicate German record with
+Sergei Djurenko's Russian sour-cream pike, removed the unsupported 62–63 °C pull figures from the
+braise records and consensus, added `culinary_groups` to the cut and all leaves, added Tradition/Group
+lines to every record, and corrected the Finnish records from Group A to Group D. Groups A and C are
+absent from every leaf. `cooking_methods_researched` is 0 because the method survey stays open.
+
+## Collection status
+
+| Item | Value |
+|---|---|
+| Records | 25 across six leaves (pan_fry 4, oven_bake 5, grill 4, smoker 4, braise 4, poach 4) |
+| Method leaves | 6 files, all registered in `methods:` |
+| Culinary groups | B, D across the leaves; cut own recipes `[D]` (Swedish, Finnish, Russian); Groups A and C absent |
+| Numeric sources | 2 (pan_fry 1, oven_bake 1) |
+| Non-numeric comparators | 23 (pan_fry 3, oven_bake 4, grill 4, smoker 4, braise 4, poach 4) |
+| Reviewer sign-off | signed off 2026-12-18 (0 items) |
+
+`cooking_methods_researched` is **0**: the 2026-12-18 pass searched the declared methods and recorded
+the undeclared methods as not searched to a conclusion (steam, oven broil, air fryer, deep fry, boil,
+sauté, pressure cooker and slow cooker), so the field stays 0.
+
+## Method survey
+
+The 2026-12-18 pass searched the declared methods and recorded named leads for the undeclared fish
+methods. **Oven bake** returned The Top Meal (accepted, American, numeric 145 °F). **Smoker** returned
+four qualifying named-source recipes (Receptfavoriter, Pro Kala, Outdoor Life, Everydaylillie;
+accepted), plus logged leads (Backcountry Hunters & Anglers, North Dakota Game & Fish, Northern Wilds,
+Chillen-und-Grillen, kolba.ru). **Braise** returned Sergei Djurenko's Russian sour-cream pike
+(accepted). **Steam**, **oven broil**, **air fryer**, **poach**, **deep fry**, **boil**, **pan fry**,
+**sauté**, **pressure cooker** and **slow cooker** were not searched to a conclusion in this pass and no
+lead is claimed for them. No new leaf was created.
+
 ## Names for this cut in other languages — reference index
 
 Every name below comes from a source fetched for this cut, and the status says what that source's
@@ -211,7 +267,7 @@ cutting lines do. It is the search key for the next pass, not a glossary.
 
 | Group | Language / region | Name | What the source says it is | Status |
 |---|---|---|---|---|
-| A | Finnish | hauki, haukifilee | Soppa365's recipes are titled *Haukipihvit* and *Paistettu hauki* and buy "haukifileetä", pike fillet (fetched 2026-12-08) | this cut |
+| D | Finnish | hauki, haukifilee | Soppa365's recipes are titled *Haukipihvit* and *Paistettu hauki* and buy "haukifileetä", pike fillet (fetched 2026-12-08) | this cut |
 | B | English (North America) | northern pike, pike | Jeff Evans Fishing titles the dish *Nate's Grilled Northern Pike* and calls for "boneless northern pike fillets" (fetched 2026-12-08) | this cut |
 | B | German | Hecht, Hechtfilet | EDEKA's *Gegrillter Hecht* buys "Hechtfilets", pike fillets (fetched 2026-12-08) | this cut |
 | B | French | brochet | Saveur's title is *Quenelles de Brochet*, with "skinless, boneless pike or sole" in the ingredients (fetched 2026-12-08) | this cut |
@@ -230,47 +286,25 @@ confirm a separate usage.
 
 ## Open gaps
 
-### Improvement priorities
+1. **Groups A and C are absent from every leaf.** The earlier pass marked the Finnish records as Group A; Finland is defined as Group D in the project definitions, so those records are now Group D and the cut has no Group A record at all. No Turkish, Arabic, Persian, North African or South African pike record has been found in any pass. The South African *snoek* material that surfaces in searches is a different fish. An in-language search for Turkish (*turna*, *sudak*), Arabic, Persian, Chinese (白斑狗鱼) and Japanese (カワマス) is owed before any absence claim is repeated.
+2. **Numeric evidence is thin: 2 of 25 records.** Pan-fry has 1 numeric source (Land, 56 °C pull); oven bake has 1 (The Top Meal, 145 °F / 63 °C); grill, smoker, braise and poach have 0. No leaf has three numeric sources, so no leaf claims a temperature consensus. The two figures sit in different bands (medium versus well_done) and are kept side by side.
+3. **Smoker leaf is new and thin.** It has 4 named-source records from 4 traditions (Swedish, Finnish, American, Canadian) and meets the count gate, but none states an internal temperature. American and Canadian are counted as separate national traditions within Group B. Pro Kala has no named individual author and no smoker temperature; Everydaylillie is authored by first name only; the Everydaylillie fish photo was questioned in comments as possibly a musky, and the author answered that it was a northern pike.
+4. **Braise leaf was repaired from a duplicate-tradition breach.** The duplicate German Chefkoch record was replaced with Sergei Djurenko's Russian *Щука в сметане* (fetched 2026-12-18), and the unsupported 62–63 °C pull/serving figures were removed from the remaining records and from the consensus section. The leaf now has 4 records in 4 traditions (German/Alsatian, French, Swedish, Russian), Groups B and D, 0 numeric.
+5. **Group coverage inside leaves:** pan_fry is Group D only; oven_bake has 4 Group D and 1 Group B; grill, smoker, braise and poach have Groups B and D. Group C is absent everywhere and Group A is absent everywhere.
+6. **Method survey open.** `cooking_methods_researched` stays 0; steam, oven broil, air fryer, deep fry, boil, sauté, pressure cooker and slow cooker were not searched to a conclusion. No new leaf was created.
+7. **Earlier records and source details.** Earlier records were accepted as written and not re-fetched; the three cut recipes date from 2026-12-08 (Swedish, Finnish, Russian). The earlier braise records 1–3 were not re-fetched in this pass; their unsupported temperature claims were removed.
 
-0. **`braise` leaf is in breach of the one-tradition rule.** It holds two Chefkoch.de records — one
-   Alsatian *matelote* and one cream-and-pepper braise — so it has two German sources and its
-   `CONFORMS TO TOR` marker is not true. Moreover its four records all show a 62–63 °C pull that the
-   fetched German and French pages do not state; that consensus table needs re-deriving from the
-   sources or removing. This is the first job on the cut, and it is a repair rather than an
-   improvement.
-1. **`smoker` has no leaf.** The method is named in this file and the smoking tradition for pike is
-   real (hot-smoked whole gädda in Scandinavia, копчёная щука in Russia, geräucherter Hecht in
-   Germany), but this pass fetched no four tradition-distinct records of recipe quality. The German
-   hot-smoke base recipe (raeucherwiki.de) and the Russian hot-smoke pages are manufacturer and
-   community material and need a named-author equivalent before a leaf can be written.
-2. **No leaf has three numeric sources, and only one leaf has any.** Four of the six leaves hold no
-   core temperature at all, which is why none can open `## Temperature consensus`. The cheapest next
-   numbers are: the missing johansmat.se baked whole pike (54 °C next to the bone, quoted in this
-   file's older data-state table from a snippet and **not verifiable this pass**), and any smoked or
-   grilled pike source that states a core figure — smoked fish is the most likely place for one.
-3. **Culinary Group C is absent from the whole cut.** No Turkish, Arabic, Persian, North African or
-   South African pike record has been found in any pass. The South African *snoek* material that
-   surfaces in searches is a different fish and is recorded here so a later pass does not mistake it
-   for pike. An in-language search (Turkish *turna*, *sudak*; Arabic; Persian) is owed before any
-   absence claim is repeated.
-4. **Group A is thin.** It rests on Finnish records alone. Chinese and Japanese pike material
-   (白斑狗鱼, カワカマス) was not searched in-language in this pass; the older note in this file
-   claimed East Asian pike "exists in Chinese freshwater fishing" without a fetched source, and that
-   claim has been removed rather than repeated.
 ## Data state and gaps
 
-<!-- ledger-state: leaves=6 sources=24 silent=0 silent_leaves=0 methods=pan_fry,oven_bake,grill,smoker,braise,poach -->
+<!-- ledger-state: leaves=6 sources=25 silent=0 silent_leaves=0 methods=pan_fry,oven_bake,grill,smoker,braise,poach -->
 
-State on 2026-12-08: six leaves, 24 source recipes, five collection gates met, one method
-(`smoker`) still without a leaf, one leaf (`braise`) in breach of the one-tradition rule, and **one
-numeric source in the whole cut** (Land's 56 °C pull). The earlier state table's claims are now
-resolved: `pan_fry`, `oven_bake` and `grill` are written; the johansmat.se 54 °C figure remains
-unverified and is not carried into any leaf.
+State on 2026-12-18: six leaves, 25 source recipes, all six collection gates met, two numeric
+sources, no leaf with a numeric consensus, Groups B and D across the leaves, Groups A and C absent.
 
 | gap | status | evidence | effort | yield |
 |---|---|---|---|---|
-| `braise` duplicate tradition | open, regression | two Chefkoch.de records in one leaf; consensus table states 62–63 °C which the fetched pages do not | S | replacing one German record with a Scandinavian or Jewish braise makes the leaf honest again |
-| `hub_method_without_leaf:smoker` | open | smoking is named in this file's profile; no fetched four-tradition corpus this pass | M | a smoked-pike leaf, or a documented searched negative |
-| `numeric_sources:4 of 6 leaves` | open | pan_fry 1, oven_bake 0, grill 0, poach 0, braise 0 (as stated) | M | any leaf reaching 3 numeric sources can open a consensus table |
-| `group_c_absent` | open | no pike record from Group C in any leaf; the Turkish/Arabic in-language search is owed | M | a Group C record would be the cut's first |
-| `group_a_thin` | open | Finnish only; the older Chinese claim was unsourced and is removed | M | a Chinese or Japanese pike record |
+| `braise` duplicate tradition | closed 2026-12-18 | duplicate German record replaced by Russian Djurenko; unsupported 62–63 °C claims removed | — | closed |
+| `smoker` stub | closed 2026-12-18 | four named-source records from four traditions added | — | closed |
+| `numeric_sources_thin` | open | 2 numeric sources in 25 records (pan_fry 1, oven_bake 1) | M | any leaf reaching 3 numeric sources can open a consensus table |
+| `group_a_c_absent` | open | no pike record from Group A or C in any leaf | M | a Group A or C record would be the cut's first |
+| `method_survey_open` | open | cooking_methods_researched 0; undeclared methods not searched to a conclusion | M | added leaves or documented negatives |

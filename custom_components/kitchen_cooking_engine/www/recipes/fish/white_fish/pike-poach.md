@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 2
 rest_time_max: 10
 carryover_temp_c: 1
+culinary_groups: [B, D]
 -->
 # Pike × Poach — Recipe Temperature Research
 
@@ -43,6 +44,7 @@ kall.
 
 ### 1. Quenelles de Brochet, Sauce Nantua (French, Daniel Boulud / Saveur)
 **Inspired by**: Daniel Boulud, "Pike Cakes With Crayfish Sauce (Quenelles de Brochet)", Saveur, published 2016-04-26; https://www.saveur.com/pike-quenelles-sauce-nantua-recipe (fetched 2026-12-08, HTTP 200). *The Lyon classic from a chef who made two hundred a week as an apprentice: a cream mousse rested overnight, rolled in film and poached at a bare simmer.*
+**Tradition**: French Lyonnaise chef cooking — **Culinary Group B** (French).
 **Serves**: 4 · **Prep**: overnight rest · **Cook**: about 45 min poaching + 20 min in the oven · **Rest**: 5 min, then an ice bath
 
 **Ingredients**
@@ -79,6 +81,7 @@ kall.
 gäddqueneller", Strömsö, Svenska Yle, published 2019-10-02; https://yle.fi/a/7-1417031 (fetched
 2026-12-08, HTTP 200). *An Escoffier-derived quenelle in a modern Nordic version, with a panade and
 whipped egg white, boiled straight from the freezer and gratinated under a white-wine sauce.*
+**Tradition**: Finnish chef cooking — **Culinary Group D** (Finnish).
 **Serves**: not stated (about 4) · **Prep**: 30 min plus chilling · **Cook**: about 5 min in water + 15–20 min gratin · **Rest**: not stated
 
 **Ingredients**
@@ -107,6 +110,7 @@ whipped egg white, boiled straight from the freezer and gratinated under a white
 
 ### 3. Gäddqueneller (Swedish, Svenska Dagbladet / Skebobruk via Tasteline)
 **Inspired by**: Svenska Dagbladet, "Gäddqueneller" (recipe credited Skebobruk), Tasteline, published 2010-11-12; https://www.tasteline.com/recept/gaddqueneller (fetched 2026-12-08, HTTP 200). *The smallest recipe in the leaf — 100 g of pike, one yolk and cream — and the only one that poaches in a water bath inside a 120 °C oven, which is the gentlest poach here.*
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 15 min · **Rest**: not stated
 
 **Ingredients**
@@ -132,6 +136,7 @@ whipped egg white, boiled straight from the freezer and gratinated under a white
 
 ### 4. Gefilte Fish (Ashkenazi Jewish, Joan Nathan)
 **Inspired by**: Joan Nathan, "Gefilte Fish" (from *The New York Times*, 2016-04-13, reprinted on the author's site); http://joannathan.com/gefilte-fish (fetched 2026-12-08, HTTP 200). *The Ashkenazi answer to the bone problem: pike is one of the two fish in the forcemeat, poached as patties in a vegetable court-bouillon for twenty minutes and served cold with horseradish.*
+**Tradition**: Ashkenazi Jewish cooking — **Culinary Group D** (Eastern European Jewish).
 **Serves**: not stated (about 12 patties) · **Prep**: 30 min · **Cook**: about 20 min · **Rest**: served warm or at room temperature
 
 **Ingredients**
@@ -163,17 +168,17 @@ whipped egg white, boiled straight from the freezer and gratinated under a white
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+## Temperature consensus — no consensus claimed
 
 Four sources, four traditions (French, Finnish, Swedish, Ashkenazi Jewish) and two culinary groups
-(B French; D Finnish, Swedish, Jewish — Ashkenazi Jewish cooking is an Eastern European tradition).
-Every one is a poach, and **none states a core temperature**: a poached forcemeat is controlled by
-the liquid and by setting, not by a probe. `## Temperature consensus` is therefore not opened.
+(B French; D Finnish, Swedish, Ashkenazi Jewish). Every one is a poach, and **none states a core
+temperature**: a poached forcemeat is controlled by the liquid and by setting, not by a probe. No
+temperature consensus is claimed.
 
 | Source | Tradition (group) | Liquid and heat | Time | Stated finish |
 |---|---|---|---|---|
 | Daniel Boulud / Saveur | French (B) | water at a low simmer, weighted | 45 min, then 190 °C / 218 °C oven | not stated; "until set" |
-| Anders Samuelsson / Yle | Finnish (A→D boundary; see note) | boiling water, from frozen | ~5 min, then 180 °C gratin | not stated |
+| Anders Samuelsson / Yle | Finnish (D) | boiling water, from frozen | ~5 min, then 180 °C gratin | not stated |
 | Svenska Dagbladet / Skebobruk | Swedish (D) | water bath in a 120 °C oven | 15 min | not stated |
 | Joan Nathan | Ashkenazi Jewish (D) | simmering vegetable court-bouillon | ~20 min | not stated; "until firm" |
 
@@ -182,10 +187,9 @@ different ways — a bare simmer, a rolling boil, a 120 °C oven water bath, a v
 times differ by a factor of nine for what is physically the same operation. The Swedish water bath at
 120 °C cannot exceed about 100 °C in the water and is the most controlled; the Finnish five-minute
 boil from frozen is the fastest and relies on the small size of the quenelle. Second, the Finnish
-record sits on the boundary between Group A and Group D: it is published by the Swedish-language
-service of the Finnish national broadcaster, written by a Finland-Swedish chef, in a recipe explicitly
-derived from Escoffier. The leaf records it as Finnish and does not claim Group A coverage on its
-strength.
+record is published by the Swedish-language service of the Finnish national broadcaster and written by
+a Finland-Swedish chef; by the project's definitions Finland is Culinary Group D, so the record is
+counted in Group D and no Group A coverage is claimed.
 
 ## What makes this method special
 
@@ -230,7 +234,14 @@ give it a crust.
   record.
 - **Culinary groups represented:** B (French), D (Finnish, Swedish, Ashkenazi Jewish). Groups A and
   C are absent; no East Asian or African/Arabic poached-pike record was found.
-- **Numeric sources: 0** (a poached forcemeat has no pull figure in any of these four sources). **No
-  `## Temperature consensus` is opened.**
+- **Numeric sources: 0** (a poached forcemeat has no pull figure in any of these four sources). No
+  temperature consensus is claimed.
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (2 groups, 0 numeric sources).** Verified 2026-12-08. New method registered in the cut file.
+## Limits
+
+- Groups A and C are absent.
+- No record states an internal temperature; all four give liquid, heat and time or setting cues.
+- The Finnish record is Group D by the project's definitions (Finland is listed under D), not Group A.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, 4 traditions, groups B and D; 0 numeric sources.** Verified 2026-12-18. Groups A and C absent; no source states a core or served temperature.

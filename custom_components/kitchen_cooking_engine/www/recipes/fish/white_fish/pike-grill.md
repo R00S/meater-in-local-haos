@@ -9,6 +9,7 @@ cut_type: White Fish
 rest_time_min: 0
 rest_time_max: 3
 carryover_temp_c: 2
+culinary_groups: [B, D]
 -->
 # Pike × Grill — Recipe Temperature Research
 
@@ -42,6 +43,7 @@ fortsätter koka efter att paketet tagits av.
 
 ### 1. Grillad gädda med rödvinssås, sardellsmör och mangold (Swedish, Tasteline)
 **Inspired by**: Tasteline, "Grillad gädda med rödvinssås, sardellsmör och mangold", published 2009-03-26; https://www.tasteline.com/recept/grillad-gadda-med-rodvinssas-sardellsmor-och-mangold (fetched 2026-12-08, HTTP 200). *A grill-pan start and a 150 °C oven finish, with the source's own note that the bones are easier to remove once the fish is cooked.*
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
 **Serves**: 4 · **Prep**: 30 min · **Cook**: about 15 min · **Rest**: not stated by source
 
 **Ingredients**
@@ -66,6 +68,7 @@ fortsätter koka efter att paketet tagits av.
 
 ### 2. Gegrillter Hecht (German, EDEKA Rezeptwelt)
 **Inspired by**: EDEKA Rezeptwelt, "Gegrillter Hecht", published 2024-07-02; https://www.edeka.de/rezeptwelt/rezepte/gegrillter-hecht/ (fetched 2026-12-08, HTTP 200). *One-centimetre steaks, three minutes a side — the shortest cook in the leaf and the only record that treats pike as a fast grill cut.*
+**Tradition**: German home grilling — **Culinary Group B** (German).
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 10 min · **Rest**: not stated
 
 **Ingredients**
@@ -88,6 +91,7 @@ fortsätter koka efter att paketet tagits av.
 
 ### 3. Hecht in Folie gegrillt (Swiss, Gutekueche.ch)
 **Inspired by**: Gutekueche.ch, "Hecht in Folie gegrillt", published 2022-07-20; https://www.gutekueche.ch/hecht-in-folie-gegrillt-rezept-19339 (fetched 2026-12-08, HTTP 200). *Three layers of foil, a vegetable bed and a medium grill for about half an hour, checked every ten minutes — the Swiss home answer to a fish that sticks.*
+**Tradition**: Swiss home grilling — **Culinary Group B** (Swiss).
 **Serves**: 4 · **Prep**: 20 min · **Cook**: about 30 min · **Rest**: not stated
 
 **Ingredients**
@@ -114,6 +118,7 @@ fortsätter koka efter att paketet tagits av.
 
 ### 4. Nate's Grilled Northern Pike (American, Nate Berg via Jeff Evans Fishing)
 **Inspired by**: Nate Berg (Babe Winkelman Productions), recorded by Jeff Evans, "Nate's Grilled Northern Pike", Jeff Evans Fishing, published 2013-06-11; https://jeffevansfishing.com/2013/06/11/nates-grilled-northern-pike (fetched 2026-12-08, HTTP 200). *The Wisconsin guide's foil boat at a hot 425 °F, ten minutes, "or until fish flakes".*
+**Tradition**: American Great Lakes fishing — **Culinary Group B** (American).
 **Serves**: not stated · **Prep**: 10 min · **Cook**: 10 min · **Rest**: not stated
 
 **Ingredients**
@@ -135,11 +140,11 @@ fortsätter koka efter att paketet tagits av.
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+## Temperature consensus — no consensus claimed
 
-Four sources, four traditions (Swedish, German, Swiss, American) and one culinary group (B). Every
-one states a heat level and a time; **none states a core temperature or a served figure**, so
-`## Temperature consensus` is not opened.
+Four sources, four traditions (Swedish, German, Swiss, American) across two culinary groups
+(Swedish D; German, Swiss and American B). Every one states a heat level and a time; **none states
+a core temperature or a served figure**, so no temperature consensus is claimed.
 
 | Source | Tradition (group) | Heat | Time | Shape | Stated finish |
 |---|---|---|---|---|---|
@@ -192,10 +197,17 @@ cut thin or protected, because it has no fat of its own to keep it from drying.
   user card *Hechtfilet, gebraten* was excluded as an anonymous aggregator entry. pro-fishing.de's
   angling-blog grilled pike (fetched in search results, not read in full) is German, the same
   tradition as EDEKA, and was dropped for that reason rather than for quality.
-- **Culinary groups represented:** B only (German, Swiss, American) plus Swedish (D). Groups A and C
+- **Culinary groups represented:** B (German, Swiss, American) and D (Swedish). Groups A and C
   are absent; no East Asian or African/Arabic grilled-pike recipe was found in this pass. A South
   African *snoek* grill recipe was seen in search results and **not** used: snoek (*Thyrsites atun*)
   is a different fish, and the cut file's language index records that distinction.
-- **Numeric sources: 0.** **No `## Temperature consensus` is opened.**
+- **Numeric sources: 0.** No temperature consensus is claimed.
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (2 groups, 0 numeric sources).** Verified 2026-12-08. No source states a core or served temperature.
+## Limits
+
+- Groups A and C are absent.
+- No record states an internal temperature or a served figure; all four give heat settings and times.
+- Three of four records seal the fish in foil or a pan; only the German record grills uncovered, and it cuts the fish to 1 cm.
+- Earlier records were accepted as written and not re-fetched.
+
+> ⚠️ **PARTIAL RESEARCH — 4 records, 4 traditions, groups B and D; 0 numeric sources.** Verified 2026-12-18. Groups A and C absent; no source states a core or served temperature.
