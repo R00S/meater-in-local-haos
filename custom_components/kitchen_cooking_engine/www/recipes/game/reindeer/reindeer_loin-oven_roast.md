@@ -9,6 +9,7 @@ cut_type: Reindeer
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
+culinary_groups: [B, D]
 -->
 # Reindeer Loin × Oven Roast — Recipe Temperature Research
 
@@ -136,6 +137,34 @@ toast in the same 10–15 minutes.
 
 ---
 
+### 5. Matprat — Reinsdyrfilet med rødbetpuré (Norwegian)
+**Inspired by**: Matprat, "Reinsdyrfilet med rødbetpuré" (Reindeer fillet with beetroot purée); https://www.matprat.no/oppskrifter/gjester/reinsdyrfilet-med-rodbetpure/ (fetched 2026-12-19). Norwegian; translated here.
+**Tradition**: Norwegian home cooking — **Culinary Group D** (Nordic).
+**Serves**: not stated by source · **Prep**: 40–60 min total · **Cook**: 125 °C oven about 20 min · **Rest**: 5 min
+
+**Temperature guidance** (as the source states it):
+- Oven: **125 °C** for about **20 minutes**, with a meat thermometer in the dish
+- Core temperature: **53–55 °C** lightly cooked, **60 °C** medium, **65–70 °C** medium plus, **75 °C** well done
+- Rest **5 minutes** before slicing
+
+**Ingredients**
+- 200 g reindeer outer fillet (*ytrefilet av reinsdyr*)
+- ½ tsp salt, ¼ tsp pepper, 2 tbsp butter for frying
+- Beetroot purée: 250 g beetroot, 1 tbsp butter, ½ tsp salt, ¼ tsp pepper
+- Blueberry-braised swede: 150 g swede, 1 tbsp butter, 1 dl blueberry juice, ½ dl frozen blueberries (optional), ¼ tsp salt, ¼ tsp pepper
+- Garnish: ½ pack freeze-dried raspberries (42 g pack), 50 g shaved raw swede, 2 sprigs fresh dill
+
+**Method**
+1. Wash the beetroots and boil them about 1 hour until just tender. Peel carefully, cut into pieces and blend to a smooth purée; season with butter, salt and pepper. The purée can be made ahead and reheated.
+2. Trim any sinews from the reindeer fillets and season with salt and pepper. Brown the fillets on both sides in a hot frying pan with butter.
+3. Put the fillets in an ovenproof dish and insert a meat thermometer. Bake at **125 °C** for about **20 minutes**. At a core temperature of **60 °C** the fillet is medium; **65–70 °C** is medium plus. Rest **5 minutes** before slicing.
+4. Peel the swede and cut it into cubes then triangles. Melt butter in a deep frying pan, fry the swede quickly over high heat until golden but still firm, add the blueberry juice and frozen blueberries and turn the pieces in the reduced juice; season.
+5. Grind the freeze-dried raspberries to a fine powder and sieve out the seeds. Plate the reindeer fillet with the beetroot purée, braised swede, shaved raw swede, raspberry powder and dill.
+
+**Pull temperature: 60 °C** for medium (the source also states **53–55 °C** lightly cooked, **65–70 °C** medium plus and **75 °C** well done). Final serving temperature: **not stated by source** after the 5-minute rest.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -144,17 +173,20 @@ toast in the same 10–15 minutes.
 | Lapin Liha (Finland, D) | medium-rare | 56 °C pull |
 | UAF / Kapi'olani (US, B) | medium-rare | 130 °F (54 °C) pull |
 | The Wine Society (UK/Sweden, B) | not stated | not stated |
+| Matprat (Norway, D) | medium | 60 °C core for medium (53–55 lightly cooked; 65–70 medium plus) |
 
-Four sources; three are numeric (Sweden, Finland, US) and one states no temperature. The numeric range is **50–56 °C** at the pull. The two Nordic sources sit at the rare end (50–52 °C after rest in Sweden; 56 °C in Finland), while the US source pulls at 54 °C and rests 5 minutes. The spread follows the low oven temperatures: 125 °C in Sweden, 110 °C in Finland and 300 °F in the US. `medium_rare` best represents the broad common use; the Swedish recipe is the rare outlier.
+Five sources; four are numeric (Sweden, Finland, US, Norway) and one states no temperature. The numeric range at the pull or core is **50–60 °C** for the recipes’ medium-rare to medium targets, with the Norwegian source also naming a 65–70 °C medium-plus band. The two Nordic sources sit at the rare end (50–52 °C after rest in Sweden; 56 °C in Finland), while the US source pulls at 54 °C and the Norwegian source gives 60 °C for medium. The spread follows the low oven temperatures: 125 °C in Sweden and Norway, 110 °C in Finland and 300 °F in the US. `medium_rare` best represents the broad common use; the Swedish recipe is the rare outlier and the Norwegian source is the firmest of the numeric rows.
 
 ## What makes this method special
-An oven-roast reindeer loin is a small, lean fillet finished at low to moderate heat: the low oven (110–150 °C) sets the outer layer gently while the probe watch stops the centre before it dries. The loin has almost no fat, so the difference between a juicy rare centre and a dry one is only a few degrees, and a high oven would overcook the outside before the middle is ready. The four sources show the Nordic low-oven route with juniper, cream and berries, and the American maple-Dijon route at 300 °F.
+An oven-roast reindeer loin is a small, lean fillet finished at low to moderate heat: the low oven (110–150 °C) sets the outer layer gently while the probe watch stops the centre before it dries. The loin has almost no fat, so the difference between a juicy rare centre and a dry one is only a few degrees, and a high oven would overcook the outside before the middle is ready. The five sources show the Nordic low-oven route with juniper, cream, beetroot and berries, the Norwegian 125 °C route to 60 °C, and the American maple-Dijon route at 300 °F.
 
 ## Summary
 Oven roasting gives reindeer loin a fine, even rose centre and a clean, gamey flavour with very little fat to mask it. It is a good match for the loin when the oven is low and a probe is used; the cost is that the fillet needs watching because it passes from rare to dry quickly. Serve it with berries, mushrooms or a game sauce.
 
 ## Collection status and search log
 
-**Collection complete for the 4–6-source gate** — 4 source recipes (three Group D or B numeric; one non-numeric). Groups A and C were searched; no reindeer-loin recipe from those groups was found, because reindeer husbandry is circumpolar. Three numeric sources allow `## Temperature consensus`.
+**Collection complete for the 4–6-source gate** — 5 source recipes (four numeric: Sweden, Finland, US, Norway; one non-numeric: UK publication of a Swedish recipe). Groups B and D are present; Groups A and C remain absent.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-15. Four source recipes with full ingredients and numbered steps; three numeric sources in consensus; method description and summary written.
+**Search log 2026-12-19**: searched English (reindeer tenderloin oven roast recipe), Swedish (renfilé ugnsrost), German (rentierfilet ofen), and Japanese (トナカイ ロース, トナカイ フィレ, トナカイ ロースト) for a new tradition or Group A/C record. Norwegian searches (reinsdyrfilet, ytreffilet av reinsdyr) found the Matprat recipe added as record 5. Japanese results were Finnish reindeer dishes, reindeer-shaped party food, or deer (鹿肉) recipes, not a Japanese reindeer-loin recipe. Group C was not found in the earlier searches of 2026-12-15 and no new Group C source appeared. Rejected candidates this pass: a Japanese deer roast (different animal), a Japanese recipe using beef as a reindeer substitute (different cut), and a Norwegian whole-roast leg (different cut).
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-19. Five source recipes with full ingredients and numbered steps; four numeric sources in consensus; method description and summary written.

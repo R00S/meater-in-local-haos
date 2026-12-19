@@ -9,6 +9,7 @@ cut_type: Reindeer
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
+culinary_groups: [B, D]
 -->
 # Reindeer Loin × Sous Vide — Recipe Temperature Research
 
@@ -64,7 +65,37 @@ Sous vide ger renfilén en jämn temperatur från kant till kärna innan ytan br
 
 ---
 
+### 3. Veljekset Rönkä — Poron sisäfile sous vide (Finnish)
+**Inspired by**: Veljekset Rönkä Oy, "Poron sisäfile sous vide"; https://ronka.fi/resepti/poron-sisafile-sous-vide/ (fetched 2026-12-19; published 23 June 2025). Finnish; translated here.
+**Tradition**: Finnish Lapland — **Culinary Group D** (Nordic).
+**Serves**: not stated (one 150 g Rönkä reindeer inner fillet; the source notes two fillets can be prepared the same way) · **Prep**: not stated · **Cook**: 2 h bath + quick sear · **Rest**: not stated
+
+**Ingredients**
+- 1 Rönkä reindeer inner fillet (150 g frozen pack)
+- 1 tbsp coarse salt
+- 1 tsp black pepper
+- ½ tsp white pepper
+- Butter for frying (amount not stated by source)
+
+**Method**
+1. Dry the inner fillet carefully with paper towel. Rub the seasonings over the surface, leaving out the butter.
+2. Set the sous-vide circulator to **58 °C / 136 °F**. Vacuum-seal the seasoned fillets, or use zip bags and press the air out by submerging them; keep water out of the bags.
+3. Put the sealed fillets in the warm water and set the timer for **2 hours**. The circulator temperature is the cook target; no probe is inserted in the sealed bag.
+4. After 2 hours, remove from the water, open the bags and pat the meat dry.
+5. Heat a cast-iron pan to a little above medium heat, add plenty of butter, and brown the fillets quickly; baste them with butter while frying. Slice thinly and arrange on plates.
+6. Serve with Lappish Puikula potatoes, for example as mash, and pickled red onion.
+
+**Pull temperature: not stated by source.** The recipe gives a 58 °C bath for 2 hours and no probe step. Final serving temperature: **not stated by source**; the bath sets the centre at 58 °C.
+
+---
+
 ## Collection status and search log
 
-**In-progress** — 2 source recipes (Groups B and D), below the 4–6-source gate. Two numeric bath temperatures (49 °C and 59 °C) but no `## Temperature consensus` because fewer than 3 numeric sources. Searched in English, German and Swedish; no Group A or C sous-vide reindeer-loin recipe was found.
+**In-progress** — 3 source recipes (Groups B and D), below the 4–6-source gate. Three numeric bath temperatures (49 °C, 59 °C and 58 °C), but no `## Temperature consensus` because the collection gate is not met. Searched on 2026-12-19 in English, German, Swedish, Finnish, Norwegian and Japanese for sous-vide reindeer loin/fillet; no Group A or Group C recipe was found. A fourth qualifying recipe was not found.
+
+**Rejected candidates (2026-12-19)**: Reko Ren's Swedish sous-vide temperature guide (temperature chart, no ingredients or numbered steps); Anova's Swedish "Renentrecote" (rib eye from reindeer, not the loin); SousVide Supreme / Lars Ringnes' Norwegian "Reindeer with Creamy Chanterelle Stew" (reindeer inside round, not the loin); and several venison, elk and wild boar sous-vide recipes (wrong animal or cut).
+
+## Search limits
+
+The leaf remains below the 4–6-source gate with three numeric records. Reindeer husbandry is circumpolar, and searches in the languages of Groups A and C returned no reindeer-loin sous-vide recipe. The Finnish record is the only new qualifying full recipe found in this pass.
 "}

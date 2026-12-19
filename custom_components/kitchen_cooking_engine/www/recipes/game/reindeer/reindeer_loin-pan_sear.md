@@ -9,6 +9,7 @@ cut_type: Reindeer
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
+culinary_groups: [B, D]
 -->
 # Reindeer Loin × Pan Sear — Recipe Temperature Research
 
@@ -131,6 +132,34 @@ at 125 °C, which is the same idea at a slightly hotter oven.
 
 ---
 
+### 5. iceland.de — Rentiersteaks mit Rotweinsauce (German publication of an Icelandic reindeer recipe)
+**Inspired by**: iceland.de, "Island: Rentiersteaks mit Rotweinsauce" (Iceland: reindeer steaks with red wine sauce); https://www.iceland.de/island-aktiv/islaendisch-kochen/fleisch/rentiersteaks-mit-rotweinsauce (fetched 2026-12-19). German; translated here.
+**Tradition**: German-language publication about Icelandic reindeer cooking — **Culinary Group B** (German publication; the recipe describes Icelandic reindeer).
+**Serves**: 4 (four steaks) · **Prep**: not stated by source · **Cook**: 8–10 min in the oven after searing · **Rest**: not stated by source
+
+**Ingredients**
+- 800 g reindeer fillet
+- Salt and pepper
+- 4 tbsp oil
+- 1 finely chopped onion
+- 1 tsp dried thyme
+- 1 bay leaf
+- 250 ml dry red wine
+- 1 tbsp balsamic vinegar
+- 350 ml game stock
+- 50 g cold butter
+
+**Method**
+1. Cut the fillet into four equally thick slices and trim away fat and sinews.
+2. Preheat the oven to **180 °C**.
+3. Heat 2 tbsp oil in a frying pan and brown the steaks on both sides over high heat.
+4. Put the steaks in an ovenproof dish. Insert the probe into the thickest part of a steak. Bake about **8–10 minutes**. **Pull temperature: not stated by source** — the source gives only the oven time. Final serving temperature: **not stated by source**.
+5. Add the remaining 2 tbsp oil to the frying pan and sweat the onion with the thyme and bay leaf. Add the red wine and vinegar and reduce by about half.
+6. Add the game stock, season with salt and pepper and reduce again for 2 minutes. Strain the sauce, return it to the pan and take it off the heat.
+7. Whisk the cold butter into the sauce in small pieces. Serve the steaks with the sauce and caramelised potatoes.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -140,16 +169,20 @@ at 125 °C, which is the same idea at a slightly hotter oven.
 | Swedish Wild (Sweden, D) | medium-rare | 52–53 °C pull, 56 °C after rest |
 | UAF / Kapi'olani (US, B) | medium-rare | 130 °F (54 °C) pull |
 
+**Non-numeric comparator (not in the range):** iceland.de (German publication of an Icelandic reindeer recipe) browns four steaks in a pan and finishes them 8–10 minutes in a 180 °C oven; it gives no internal temperature or resting time.
+
 Four numeric sources; the full observed serving range is **45–60 °C** (with the Finnish source offering a 60–65 °C medium-plus band). All four sit around medium-rare, with the Norwegian source at the rare end and the Finnish source deliberately offering higher bands. The variation is driven by the cut's leanness and the cook's tolerance for a firmer centre. `medium_rare` represents the broad common use.
 
 ## What makes this method special
-Pan-searing a reindeer loin is a very short, hot cook: the loin is lean and fine-grained, so a butter-basted sear of two to three minutes sets a brown surface while the centre stays rare. The low fat means carryover is small but real; resting under paper or a towel lets the centre rise a few degrees to the serving point. The four sources show Finnish banded alarms, Norwegian butter-basting, Swedish pan-searing to 56 °C and an American spice-crusted version.
+Pan-searing a reindeer loin is a very short, hot cook: the loin is lean and fine-grained, so a butter-basted sear of two to three minutes sets a brown surface while the centre stays rare. The low fat means carryover is small but real; resting under paper or a towel lets the centre rise a few degrees to the serving point. The five sources show Finnish banded alarms, Norwegian butter-basting, Swedish pan-searing to 56 °C, an American spice-crusted version and a German-published Icelandic pan-seared steak finished briefly in a hot oven.
 
 ## Summary
 Pan-searing gives reindeer loin a brown crust and a juicy, rosy centre in minutes, with the loin's clean game flavour at the front. It is the best quick method for this cut if the fillet is at room temperature and the pan is hot; the risk is that a few extra seconds push it from rare to dry. Rest it briefly and serve with berries, mushrooms or game sauce.
 
 ## Collection status and search log
 
-**Collection complete for the 4–6-source gate** — 4 numeric source recipes (three Group D, one Group B). Groups A and C were searched; no reindeer-loin recipe from those groups was found. `## Temperature consensus` is written over all four numeric sources.
+**Collection complete for the 4–6-source gate** — 5 source recipes (four numeric: Finland, Norway, Sweden, US; one non-numeric: German publication about Icelandic reindeer). Groups B and D are present; Groups A and C remain absent. `## Temperature consensus` is written over the four numeric sources, with the non-numeric source listed as a comparator.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-15. Four numeric source recipes with full ingredients and numbered steps; consensus, method description and summary written.
+**Search log 2026-12-19**: searched French (filet de renne poêlé), German (rentierfilet braten pfanne, Rentiersteaks mit Rotweinsauce), Norwegian (reinsdyrfilet) and Japanese (トナカイ フィレ ソテー, トナカイ ロース) for a new tradition or Group A/C record. German searches found the iceland.de steak recipe added as record 5. Norwegian results found oven-finished fillet recipes from Matprat and godt.no; both use a hot-pan sear then a low oven, and the oven-roast leaf is the closer home for their long oven phase. Japanese results were Finnish reindeer dishes, reindeer-shaped party food, or deer (鹿肉) recipes, not a Japanese reindeer-loin recipe. Group C was not found in the earlier searches of 2026-12-15 and no new Group C source appeared. Rejected candidates this pass: a Japanese recipe using beef as a reindeer substitute (different cut), a United States website recipe that uses the same tradition already represented, and an anonymous meat-retailer recipe with no named publication.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-19. Five source recipes with full ingredients and numbered steps; four numeric sources in consensus and one non-numeric comparator; method description and summary written.
