@@ -6,6 +6,7 @@ name: Ostrich Steak × Sous Vide
 category: game
 meat: ostrich
 cut_type: Ostrich
+culinary_groups: [B, C]
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 1
@@ -113,7 +114,7 @@ disaster.*
 *Internal temperature: **57 °C / 59 °C for 20 minutes** — the shortest hold on the leaf, and the record that shows the
 time is set by thickness, not by tenderness: ostrich steak is thin, and 20 minutes is enough to equalise it.*
 
-## Temperature summary
+## Temperature consensus
 
 | Source | Bath temperature | Time | Sear |
 |--------|------------------|------|------|
@@ -128,6 +129,16 @@ Eats call medium rare on the grill leaf, and the one record that admits to cooki
 disaster. The method's own rule is the useful finding: the bath sets the doneness, the sear is 15 seconds to 3 minutes, and
 time follows thickness — 20 minutes for a thin steak, up to 3 hours for a thick one.
 
-**Groups:** South African (C), US (B ×2) and Belgian (B) — three culinary groups in four records, so the count and the
-distinct rows are both met. A Group A or D sous vide ostrich recipe was searched for on 2026-12-14 and not found; the
-Japanese and South-East Asian pages that mention ostrich do not cook it sous vide.
+## Summary
+
+Sous vide gives this lean steak a controlled, edge-to-edge pink centre, and a very short sear afterward builds the crust without drying the meat. The bath sets the doneness, and the sear only needs seconds to a few minutes per side. It suits ostrich because the meat has no fat to protect it and fails quickly on dry heat. The main variables are bath temperature, 52–59 °C across the records, and time, which follows thickness.
+
+## Collection status and search log
+
+**Updated 2026-12-19.** Four records: South African (Drizzle and Dip, Group C), US (Cannundrums, Group B; Gourmet De-Constructed, Group B) and Belgian (Gourmantissimes, Group B). **Four records; four numeric sources; Groups B and C** (two culinary groups, not three). The 4–6-record floor and the three-numeric-source gate are met, so `## Temperature consensus` covers all four records.
+
+- **Searched 2026-12-19 (Group A and Group D sous vide ostrich steak):** Japanese — *ダチョウ肉 低温調理 ステーキ レシピ*, *ダチョウ ステーキ 低温 調理 温度*, *ダチョウ肉 真空調理*, *ダチョウ フィレ 低温調理 レシピ*; Chinese — *鸵鸟肉 低温慢煮 牛排 食谱*, *鸵鸟 牛排 sous vide*, *鸵鸟肉 真空低温*; Korean — *타조 스테이크 수비드 레시피*, *타조고기 수비드*; Russian — *страус стейк су-вид рецепт*, *мясо страуса sous vide рецепт*, *стейк из страуса су вид*; Czech — *pštrosí steak sous vide recept*, *pštrosí maso sous vide*; Swedish — *strutsfilé sous vide recept*, *strutsbiff sous vide*, *ostrich steak sous vide svensk recept*. No Group A or Group D sous vide ostrich steak recipe with quantities and numbered steps was found; Japanese, Chinese, Korean, Czech and Swedish pages found cook ostrich by pan-sear, grill or oven only. This adds to the 2026-12-14 negative search in the same languages.
+- **Logged but not counted:** izborsk-ostrich.ru restaurant menu (Russia) — lists an ostrich steak "по технологии су-вид" (sous vide) as a dish with no recipe; stоewer.ru steak sous-vide guide (Russia) — uses beef steak, not ostrich; dalslandsstruts.se, rinkebykottochvilt.se and svenskstruts.se (Sweden) — oven, pan and gravad ostrich recipes, no sous vide.
+
+> ⚠️ **Gate notice** — four records, two culinary groups (B and C), four numeric sources. Count and numeric rows are met; the
+> distinct-tradition row is met, but no Group A or Group D record exists on this leaf.

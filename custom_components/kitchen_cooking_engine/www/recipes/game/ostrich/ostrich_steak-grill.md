@@ -9,6 +9,7 @@ cut_type: Ostrich
 rest_time_min: 4
 rest_time_max: 10
 carryover_temp_c: 4
+culinary_groups: [B, C, D]
 -->
 
 # Ostrich Steak × Grill — Recipe Temperature Research
@@ -23,8 +24,10 @@ couple of minutes wide.
 The grill-specific problem is the grate. A zero-fat steak sticks to an unoiled grill and tears; both South African records and
 both US records say to oil the grates and oil the meat before it goes down. The second grill-specific point is the temperature
 spread the leaf records: 55–58 °C on a South African braai, 51–54 °C pulled on a US gas grill, 63 °C in a restaurant recipe
-and 150 °F in an older American one. That is a 16-degree disagreement about the same word, medium-rare, and it is the most
-important thing this leaf carries.
+(recorded on the oven-roast leaf) and 150 °F in an older American one. That is a 16-degree disagreement about the same word,
+medium-rare, and it is the most important thing this leaf carries. A Swedish producer folder adds the Group D voice: slice the
+steak 1 cm thick, flatten it, and grill it over low heat only until it is still pink inside, because ostrich cooked through is
+dry and tasteless.
 
 ## Styckesprofil
 
@@ -132,7 +135,28 @@ because the measurement rules trust earlier verification; its 52 °C pull agrees
 
 *Integrity note: web-search citation, not re-fetched on 2026-12-14, kept under the same rule as record 4.*
 
-## Temperature summary
+---
+
+### 6. Svensk Struts / Erik Olofsson — Grillad struts med wokade grönsaker (Swedish)
+**Inspired by**: Svensk Struts (svenskstruts.se), recipe folder "Strutskött — lätt och läckert", chef Erik Olofsson, April 2012; http://svenskstruts.se/wordpress/wp-content/uploads/2020/07/Receptfolder.pdf (fetched 2026-12-19; published April 2012). Cut: "500–600 g strutsfilé eller biff". **Tradition**: Swedish — **Culinary Group D** (Nordic).
+**Serves**: 4 · **Prep**: not stated · **Cook**: not stated (potato wedges and wok vegetables follow the package directions) · **Rest**: not stated
+
+**Ingredients**
+- 500–600 g ostrich fillet or steak (*strutsfilé eller biff*)
+- 1 tbsp rapeseed oil · salt and black pepper
+- 1 bag potato wedges (*potatisklyftor*)
+- Wok vegetables: 1 tbsp rapeseed oil · 1 bag wok vegetables · about 4 dl broccoli florets · 1–2 yellow onions, sliced · 1–2 tbsp grated fresh ginger · 1–2 garlic cloves, finely chopped · salt, black pepper and soy sauce
+
+**Method**
+1. Cut the ostrich fillet or steak into **1 cm thick slices** and flatten them lightly with your hand. Rub them with a little oil, salt and black pepper and set aside.
+2. Heat the potato wedges according to the instructions on the package.
+3. Wok the vegetables in the rapeseed oil and season with the grated ginger, garlic, salt, pepper and soy sauce.
+4. Grill the ostrich slices last. Insert the probe into the centre of the thickest slice. **Pull temperature: not stated by source** — the folder says "grilla köttet under svag värme så mycket att det fortfarande är rosa inuti" (grill the meat over low heat only until it is still pink inside), and warns that ostrich grilled or fried through becomes dry and tasteless.
+5. Serve the grilled ostrich at once with the wok vegetables and potato wedges. Final serving temperature: **not stated by source**.
+
+*No internal temperature is published for this grilled recipe; the doneness cue is the pink interior. The same folder gives 58–60 °C for a roasted ostrich joint and 60–63 °C for a bacon-wrapped fillet in the oven, but neither figure belongs to this grill method.*
+
+## Temperature consensus
 
 | Source | Published target | Setup | Timing | Group |
 |--------|------------------|-------|--------|-------|
@@ -141,13 +165,34 @@ because the measurement rules trust earlier verification; its 52 °C pull agrees
 | The Spruce Eats (US) | **at least 150 °F (65.5 °C)** | medium-high, oiled grates | 5–6 min/side | B |
 | Klein Karoo (South Africa) | **52 °C pull** | very high braai | 2–3 min/side | C |
 | OstrichFarming.co.na (Namibia) | **52–54 °C pull** | hot grill | 2–3 min/side | C |
+| Svensk Struts / Erik Olofsson (Sweden) | **none** — still pink inside | low heat, 1 cm slices | not stated | D |
 
-**Conclusion for this leaf:** five records and one clear split. The South African and Namibian records and the US grilling
+**Conclusion for this leaf:** six records and one clear split. The South African and Namibian records and the US grilling
 site all land at **49–58 °C pulled**, which serves at **52–58 °C**; the Spruce Eats page says **at least 65.5 °C** and Gusto TV's
 restaurant recipe (recorded on the oven-roast leaf) says **63 °C**. The leaf treats the 63–65.5 °C pair as a poultry-trained
-scale rather than a medium-rare target, and the cut keeps 54–57 °C. The technique side is unanimous: oil the grate and the
-meat, cook two to five minutes a side, rest, slice across the grain.
+scale rather than a medium-rare target, and the cut keeps 54–57 °C. Five records state a number; the Swedish record states none
+and judges doneness by a pink centre. The technique side is unanimous: oil the grate and the meat, cook quickly over hot heat
+or gently over low heat for thin slices, rest, slice across the grain.
 
-> ⚠️ **Gate notice** — five records and two culinary groups (Group C and Group B), so the count and distinct rows are met. Two
-> of the five are 2026-04-24 web-search citations that were not re-fetched; three were fetched on 2026-12-14 and are cited by
-> URL. The leaf previously carried a Chefkoch category-page URL in place of a recipe; that record is replaced by record 1.
+## Summary
+
+Grilling gives ostrich steak a quick browned crust while the lean centre stays pink, and it suits the meat when the grate is oiled and the cook stops early. The records run from a high-heat South African braai and American gas grills to a Swedish low-heat grill for thin slices, and they agree that overcooked ostrich turns dry and tasteless.
+
+## Collection status and search log
+
+**Collection count 2026-12-19:** 6 records (4–6-source floor met; 5 numeric sources — analysis gate met). Groups: C (South Africa ×2, Namibia), B (US ×2), D (Sweden). Group A absent.
+
+**Searched 2026-12-19:** Japanese — "ダチョウ ステーキ グリル レシピ", "ダチョウ肉 グリル レシピ 網焼き ステーキ", "ダチョウ肉 バーベキュー 炭火 焼き方 レシピ"; Korean — "타조 고기 구이 레시피"; Chinese — "鸵鸟肉 烧烤 牛排 食谱", "鸵鸟肉 烤串 做法"; Polish — "grillowany stek z mięsa strusiego przepis"; Russian — "стейк из страуса на гриле рецепт"; Swedish — "strutsbiff grillrecept", "grillad strutsbiff recept"; English — "grilled ostrich steak recipe", "grilled ostrich recipe internal temperature".
+
+- **Added:** Svensk Struts / Erik Olofsson, "Grillad struts med wokade grönsaker" (Swedish, Group D, no internal temperature) — record 6.
+- **Logged but not counted:**
+  - Strusia Kraina & MOBAX (Polish ostrich producer, "Stek ze strusia z grilla", 2017-11-02) — a real Group D grilled ostrich steak recipe with quantities and times (4 + 5 min) but no internal temperature; not added because the leaf reached the 4–6-record ceiling with the Swedish record. Candidate for a future pass.
+  - Smachno (Ukrainian site, "Стейк из страусиного мяса от Владимира Горянского", 2008-05-30) — a Group D charcoal-grilled ostrich fillet recipe by actor Volodymyr Horyansky with quantities, but no internal temperature and "medium" only by eye; not added for the same record-ceiling reason.
+  - Bonapeti, "Marinated Grilled Ostrich Steak" (Bulgarian, 2023-06-05) — anonymous user submission ("Potrebitel#240543"), weak source.
+  - Hanako Web (2020-05-21) — Japanese BBQ researcher's ostrich steak is pan-fried with butter, not grilled; dacho-farm.jp, ozdacho.com and gourmet-recipe.com — Japanese pan-fried ostrich steak recipes (pan_sear work, not this leaf).
+  - andmore.tabechoku.com (2021-12-11) and irodorino-mori.life (2021-10-30) — Japanese charcoal-grilled ostrich skewers, but the ingredient amounts are "適量" (to taste/as needed) with no quantities, so not full recipe records. oyajinokodo.com, sushi-blog.com, sfphes.org — general tasting notes or no full recipe with quantities.
+  - Cape Karoo Meat, "Grilled Ostrich Steak with Lemon and Sage Crust" — South African (same Group C tradition already present) and a crust finished under the grill element, not steak on the grate.
+  - American Ostrich Farms, "Simply Grilled Ostrich Steak" — US (Group B already present) and no internal temperature in the snippet; no room under the six-record ceiling.
+  - No Chinese-language or Korean-language grilled ostrich steak recipe with quantities and numbered steps was found.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-19. Six source recipes with ingredients and numbered steps; Group D added; summary and search log written.
