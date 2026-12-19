@@ -6,6 +6,7 @@ name: Rabbit Saddle × Pan Sear
 category: game
 meat: rabbit
 cut_type: Rabbit
+culinary_groups: [A, B, D]
 -->
 # Rabbit Saddle × Pan Sear — Recipe Temperature Research
 
@@ -155,6 +156,77 @@ Italian home-cooking rabbit technique
 
 ---
 
+### 5. Comber z królika w szynce dojrzewającej z sosem malinowym (rabbit saddle wrapped in cured ham with raspberry sauce) (inspired by Karol Okrasa)
+**Inspired by**: Karol Okrasa, *Okrasa Łamie Przepisy*, Odcinek 71 "Królik po polsku"; https://karolokrasa.pl/przepisy/odcinek-71 (fetched 2026-12-19; published 2019-12-05)
+**Culinary tradition**: Polish (Group D)
+**Serves**: not stated (the page lists four rabbit saddles as an ingredient) · **Prep**: not stated · **Cook**: 3–4 min in the oven, then pan-fried until golden on each side · **Rest**: set aside to rest, not timed
+
+*Translation: Rabbit saddle in cured ham with raspberry sauce.*
+
+**Ingredients**
+- 4 trimmed rabbit saddles (4 wytrybowane combry z królika)
+- 1 bunch fresh thyme (świeży tymianek)
+- 1 lemon (grated zest)
+- 6 slices cured ham (dojrzewająca szynka)
+- 3 spring onions (cebule dymki)
+- 1 tbsp honey
+- 150 g fresh raspberries
+- 100 ml white wine vinegar
+- 1 tbsp Dijon mustard
+- 50 g mixed salad leaves
+- Salt and pepper, olive oil
+
+**Method**
+1. Chop the fresh thyme, add the grated lemon zest and pepper, pour in olive oil and crush everything with a knife on a board into a thick paste. Coat the rabbit saddles thoroughly in this marinade.
+2. Arrange two saddles together, folding the head end to the tail end; lay overlapping slices of cured ham on a board and wrap the marinated saddles tightly in the ham.
+3. Put baking paper in an ovenproof dish, drizzle it with a little olive oil, arrange the saddles and put the dish in an oven preheated to **160–180 °C for 3–4 minutes**, so the ham tightens around the saddles.
+4. Finish the ham-wrapped saddles in a pan with olive oil until **golden on each side**. A few sprigs of fresh thyme can be added to the pan. Set the cooked saddles aside to rest.
+5. Cut the spring onions in half lengthwise and fry them briefly in the same pan after the rabbit.
+6. For the raspberry sauce: put 1 tbsp honey in the pan, and when it melts add the raspberries; when they soften, pour in the white wine vinegar, reduce until the vinegar evaporates and season with grated lemon zest.
+7. Put the mustard in a tall container, squeeze in the lemon juice, add the warm raspberries from the pan and blend to a smooth mass; then pour in the olive oil in a thin stream and blend until silky.
+8. Cut the ham-wrapped saddles into pieces, arrange them on the salad leaves, add the fried spring onions and spoon the raspberry sauce over.
+
+Insert the probe into the centre of one saddle, through the ham wrap. **Pull temperature: not stated by source.** The page gives no internal temperature and judges doneness by the 3–4 minute oven set, the golden colour on each side and the rest. Final serving temperature: **not stated by source**.
+
+**Notes**: the recipe is a hybrid — a brief 3–4 minute oven set to firm the ham, then pan-frying in olive oil for the colour. It is filed under pan searing because the browning and finishing happen in the pan. The author's tip says slices of cured pork belly (dojrzewający boczek) can replace the ham.
+
+---
+
+### 6. 兎肉のソテー～蒼兎～ (sautéed rabbit) (inspired by 瑠璃鳥。, Cookpad Japan)
+**Inspired by**: 瑠璃鳥。 (Rurichō), "兎肉のソテー～蒼兎～", Cookpad Japan; https://cookpad.com/jp/recipes/18699291 (fetched 2026-12-19; published 2013-07-14). The author notes the rabbit is American rabbit meat with the bone in the back, about 300 g per pack.
+**Culinary tradition**: Japanese (Group A) — home-cook recipe published in Japanese
+**Serves**: not stated (one pack of about 300 g) · **Prep**: not stated · **Cook**: not timed
+
+*Translation: Sautéed rabbit — rabbit back meat pan-fried, then steamed with sake, served with a blueberry sauce and a carrot garnish.*
+
+**Ingredients**
+- Rabbit back meat, bone-in (兎の背肉) — one pack of about 300 g, cut as desired (適当にカット)
+- Salt and pepper — a light sprinkle (少なめにパッパ)
+- Sake (酒) — about 100 cc
+- Water — about 50 cc
+- Carrot — a few thin shavings peeled with a peeler
+- Sesame seeds and salt — about two pinches each for the carrot
+- Blueberry jam (ブルーベリージャム) — about 3 spoons (スプーン３杯分くらい)
+- Red wine, white wine, sake or water — about the same amount as the jam
+- Soy sauce — about 3 cc
+- Butter — one knob (ひとかけ)
+- Vinegar — slightly less than the soy sauce
+
+**Method**
+1. Cut the rabbit back meat (背肉) into pieces.
+2. Sprinkle the cut meat with salt and pepper.
+3. Heat oil in a frying pan and fry the meat. Cook one side well first, then turn and cook gently.
+4. Turn up the heat, sprinkle the meat with the sake mixed with a little water for steaming, cover the pan and steam.
+5. After a short time blood came out, so the author turned the meat and cooked it a little longer; the meat is judged done when it stops releasing blood. (The author's own note: "兎肉わからん" — "I do not really know rabbit meat.")
+6. Shave the carrot thinly with a peeler into shreds, soak in water, drain well, toss with sesame and salt and put on a plate.
+7. Remove the meat to the plate. Add all the sauce ingredients except the butter to the same oil in the pan, reduce, then melt in the butter and pour over the meat.
+
+Insert the probe into the centre of the thickest piece. **Pull temperature: not stated by source.** The page gives no internal temperature; the author judged doneness by the blood that appeared when the meat was turned. Final serving temperature: **not stated by source.**
+
+**Notes**: the author says the amounts are home-cook approximations (分量適当) and to adjust by taste; the meat quantity is taken from the introduction (背中骨付き, about 300 g per pack). The pan-frying is followed by a short covered steam with sake and water. It is filed under pan searing because the primary cooking and browning are in the pan.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -164,7 +236,12 @@ Italian home-cooking rabbit technique
 | French (The French Cooking Academy) | medium (*rosé*) | 65–67°C / 149–153°F |
 | Italian / Italian-American (Bastianich) | well done | 70–73°C / 158–163°F |
 
-**Full observed range: 60–73°C at the saddle.** The lowest temperatures (60–62°C)
+### Non-numeric comparators
+
+- **Polish (Group D)** — Karol Okrasa, *Comber z królika w szynce dojrzewającej z sosem malinowym*: no internal temperature; 3–4 minutes in a 160–180 °C oven, then pan-fried in olive oil until golden on each side, then rested. **Not stated by source.**
+- **Japanese (Group A)** — 瑠璃鳥。, Cookpad Japan, *兎肉のソテー～蒼兎～*: no internal temperature; pan-fried with one side well coloured, turned and cooked gently, then covered with sake and water to steam; doneness judged by the meat no longer releasing blood. **Not stated by source.**
+
+**Full observed range: 60–73°C at the saddle.** The two added records (Polish and Japanese) state no internal temperature and add no figure to the range, which rests on the four numeric records. The lowest temperatures (60–62°C)
 come from the US wild-game tradition, where the saddle is treated more like
 venison loin — barely pink and pulled immediately to prevent dryness. The French
 and British traditions converge on 64–67°C — a *rosé* interior, the European
@@ -199,3 +276,22 @@ failing to brown it. Choose 60–65°C if you follow the European *rosé* tradit
 for farmed rabbit; target 71°C if you prefer USDA-safe fully cooked. Either way,
 3–5 minutes on each side plus a brief rest is all this cut needs — and all it can
 tolerate.
+
+## Collection status and search log
+
+**Collection count 2026-12-19:** 6 records (4–6-source floor met; 4 numeric sources — analysis gate met). Groups: B (US, British, French, Italian), D (Polish), A (Japanese). Group C is not present.
+
+**Searched 2026-12-19:** Polish — "comber z królika patelnia przepis", "królik smażony na patelni przepis", "comber z królika przepis"; Japanese — "うさぎ 背肉 ソテー フライパン レシピ", "うさぎ ソテー レシピ 作り方", "兎肉のソテー クックパッド"; Chinese — "香煎兔里脊 做法", "香煎兔肉 做法", "干煎兔肉 菜谱", "煎兔柳 食谱", "煎兔里脊 菜谱 美食天下", "兔排 香煎 做法步骤", "煎兔肉 家常做法 下厨房", "爆炒兔里脊 做法"; Russian — "кролик на сковороде рецепт жареный кролик", "филе кролика на сковороде рецепт пошагово", "кролик филе обжарить сковорода рецепт автор"; Turkish — "tavada tavşan kızartma tarifi", "tavada tavşan bonfile kızartma tarifi", "tavşan bonfile tarifi", "tavşan sote tarifi tavada"; Arabic — "أرانب مقلية مقلاة وصفة", "أرنب مقلي بالزبدة وصفة", "أرنب مقلي على النار وصفة مكونات", "أرنب مقلي مقلاة زيت زيتون"; Georgian — "კურდღელი შემწვარი რეცეპტი"; English — "georgian rabbit stew pan fried recipe", "stekanina od zeca recept".
+
+- **Added:** Karol Okrasa, *Comber z królika w szynce dojrzewającej z sosem malinowym* (Polish, Group D, no internal temperature) — record 5; 瑠璃鳥。, *兎肉のソテー～蒼兎～* (Japanese, Group A, no internal temperature) — record 6.
+- **Logged but not counted:**
+  - Russian: iamcook.ru "Кролик жареный на сковороде", lefood.menu "Жареный кролик на сковороде", eda.rambler.ru "Кролик на сковороде", gastronom.ru "Кролик на сковороде с оливками" and "Кролик, тушенный в сметане на сковороде", 1000.menu "Жареный кролик на сковороде с луком" and "Кролик в сметане на сковороде", chefmarket.ru, gotovim-doma.ru, povar.ru, t-j.ru — these use whole jointed rabbit or unnamed rabbit pieces, not the saddle or loin; several are stewed or braised under a lid after browning, and none names the saddle or gives an internal temperature. Not added as the cut is not the saddle.
+  - Chinese: the searches returned whole-rabbit chopped dishes (冷吃兔, 干锅兔丁, 麻辣兔, 家常炒兔肉) and whole-rabbit roasting (烤兔肉), not a pan-seared saddle or loin; no Chinese recipe naming 兔里脊, 兔柳 or 兔排 was found.
+  - Turkish: sofrá.com.tr "Tavşan Yahni", harbiyiyorum.com "Tencerede Tavşan" and osmanlimutfagim "Tavşan Yahnisi" are braised or pot-roasted whole rabbit, not pan-seared saddle; no Turkish pan-fried saddle recipe was found.
+  - Arabic: results were braised or roasted whole rabbit (La Cuisine de Bernard prune rabbit, Foochia roast) or Group B French pages; no Arabic pan-seared rabbit saddle recipe was found.
+  - Georgian: the Georgian-language search returned no pan-fried rabbit saddle recipe.
+  - Polish: doradcasmaku.pl "Comber z królika w panierce z orzechów włoskich…" (Kuchnia Marty) is breaded with walnuts and finished in a 160 °C oven for 10 minutes — a breaded pan-fry/oven hybrid, logged only; przyslijprzepis.pl "COMBER z królika" pan-fries then bakes 60 minutes at 170–180 °C — an oven finish, not pan searing; karolokrasa.pl recipes 2 and 3 of the same episode use other cuts (boneless rabbit meat, legs and feet), not the saddle.
+  - English / Group B: US and UK pan-fried rabbit loin pages (Pekin the Chef / The Court of Two Sisters, Tasting Table, Epicurious) repeat Group B traditions already present in the leaf.
+- **Uncertainty:** the Japanese record gives home-cook approximations for its quantities and judges doneness only by the blood that appears when turned; it is recorded as Group A as the only Group A pan-sear source found. The Polish record is an oven-then-pan hybrid and states no internal temperature. No Group C pan-seared saddle recipe was found; the numeric range stays on the four existing records.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-19. Six source recipes with ingredients and numbered steps; Group A and Group D added; `culinary_groups`, Temperature consensus, non-numeric comparators, Summary and search log updated.

@@ -6,6 +6,7 @@ name: Rabbit Saddle × Oven Roast
 category: game
 meat: rabbit
 cut_type: Rabbit
+culinary_groups: [A, B, D]
 -->
 # Rabbit Saddle × Oven Roast — Recipe Temperature Research
 
@@ -170,6 +171,75 @@ roasting style adapted for Middle Eastern home cooks
 
 ---
 
+### 5. うさぎの背肉料理 (classical French rabbit saddle with mushroom farce) (inspired by Top Trading, 私のレシピノート)
+**Inspired by**: Top Trading Co., Ltd. (トップ・トレーディング株式会社), 私のレシピノート, "うさぎの背肉料理" (classical French recipe, スペイン産ラパン P.A.C.); https://toptrading.co.jp/pages/183 (fetched 2026-12-19; published 2024-04-12)
+**Culinary tradition**: Japanese (Group A) — Japanese-language publication of a classical French preparation; the French technique is stated on the page
+**Serves**: 4 (two saddles) · **Prep**: not stated · **Cook**: 20–30 min in the oven (plus jus and garnish) · **Rest**: rested under foil, untimed
+
+*Translation: Rabbit saddle dish — boned saddle wrapped in pork caul fat around a mushroom farce and kidneys, roasted and served with rabbit jus, tomato confit, peas and braised lettuce.*
+
+**Ingredients**
+- 2 whole rabbits, jointed, to give 2 saddles (ウサギ背肉…2羽分), plus bones and trimmings for the jus
+- **Farce**: meat from the front legs and thighs 180 g (ウサギの前脚、モモ肉); egg 1/3; butter 15 g; button mushrooms, finely chopped, 60 g (シャンピニオン); dried porcini, soaked and chopped, 15 g (ポルチーニ); porcini soaking liquid 50 ml; shallot, finely chopped, 15 g (エシャロット); fines herbes 5 g (フィーヌ・ゼルブ); tomato confit 6 pieces (トマトのコンフィ)
+- Rabbit kidneys 4 (ウサギの腎臓); pork caul fat 2 sheets, 30 × 25 cm (豚の網脂); butter 40 g; grapeseed oil 20 ml; rosemary 2 sprigs; salt and pepper
+- **Rabbit jus**: rabbit bones and trimmings 500 g; onion, 1 cm dice, 30 g; carrot, 1 cm dice, 30 g; celery, 1 cm dice, 15 g; garlic 2 cloves, skin on and crushed; white wine 100 ml; veal stock 600 ml (フォン・ド・ヴォ); bouquet garni 1; grapeseed oil 30 ml
+- **To serve**: tomato confit 12 pieces; romaine lettuce hearts 4 (ロメーヌ・レタスの芯); rabbit liver 2, rosemary 4 sprigs, cognac 30 ml, butter 10 g; shelled green peas 260 g, bacon 40 g, onion 30 g, romaine lettuce 60 g, chicken/veal stock 300 ml, bouquet garni 1, butter 30 g
+
+**Method**
+1. Joint a whole rabbit into the two saddles, front legs and thighs (step 1). Set the spine and trimmings aside for the jus. Remove any excess fat from the saddle.
+2. Make the rabbit jus: fry the chopped bones and trimmings in grapeseed oil until well coloured; add onion, carrot, celery and garlic and fry again; deglaze with white wine; add the veal stock and bouquet garni and simmer gently for 40 minutes; strain.
+3. Make the mushroom duxelle: sauté the shallot, button mushrooms and porcini in butter; season; add the porcini soaking liquid and reduce to dry; cool.
+4. Mince the front leg and thigh meat, season, beat in the egg, then mix in the duxelle, fines herbes and chopped tomato confit. Fry a small spoonful to check the seasoning.
+5. Cut the rabbit liver into pieces and thread onto rosemary skewers; season, together with the kidneys. Sear both quickly in butter and flambé with cognac.
+6. Lay each boned saddle skin side down and open out the fillets; season; spread half the farce over the centre and lay two kidneys lengthwise along it. Fold the fillets and belly flaps over the filling.
+7. Shape, season, wrap the whole roll in pork caul fat and tie with string.
+8. Heat 20 g butter and the grapeseed oil in a frying pan and colour the rolled saddle all over, basting with the butter.
+9. Transfer the saddle with its butter to an oven dish, add the remaining 20 g butter and the rosemary, and roast at **180 °C for 20–30 minutes**, basting during cooking. Insert the probe into the thickest part of the loin, through the caul and farce. **Pull temperature: not stated by source.** The page gives no internal temperature and judges doneness by the oven time and by resting the roast; its note says to take the saddle out slightly before it is fully done so that carryover completes the cooking under foil.
+10. Rest the roast on a rack covered with aluminium foil while the garnish is finished; slice into 1 cm medallions, reheat the jus, and serve with the peas, braised lettuce and tomato confit.
+
+Final serving temperature: **not stated by source**.
+
+**Notes**: the page is a Japanese-language recipe notebook published by the Japanese food importer Top Trading, presenting a classical French preparation (its ingredient list uses French terms such as farce, duxelle, jus and fond). It is recorded as a Japanese (Group A) source because it was published in Japanese for Japanese cooks, with the French origin stated; the review may weigh that origin differently. The page's own roasting note is qualitative: remove slightly before done and let carryover finish under foil.
+
+---
+
+### 6. Salviaspäckad kaninsadel med kantareller och sparris (sage-larded rabbit saddle with chanterelles and asparagus) (inspired by Aftonbladet)
+**Inspired by**: Aftonbladet (Swedish national newspaper, food section), "Salviaspäckad kaninsadel med kantareller och sparris"; https://www.aftonbladet.se/matdryck/a/On3KLw (fetched 2026-12-19; published 2001-08-26)
+**Culinary tradition**: Swedish (Group D)
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 8 min in a low oven after pan-searing · **Rest**: rested before slicing, untimed
+
+*Translation: Sage-larded rabbit saddle with chanterelles and asparagus — boned saddle rolls wrapped around sage and spinach, pan-seared, finished in a 100 °C oven and served with a sage jus.*
+
+**Ingredients**
+- 2 rabbit saddles (kaninsadlar)
+- 100 g rinsed spinach leaves (bladspenat)
+- 16 sage leaves (salviablad), stems kept for the sauce
+- 20 green asparagus spears, peeled and blanched (sparris)
+- 200 g chanterelles, trimmed and rinsed (kantareller)
+- 1 dl white wine
+- 100 g butter
+- 1 shallot, peeled and finely chopped
+- 20 parsley leaves, cut in julienne
+- 3 tbsp olive oil
+- 1 dl rabbit stock (or 1 chicken stock cube and water)
+- 1 garlic clove, peeled
+- Salt and pepper
+
+**Method**
+1. Bone out the saddles so that each person gets an outer and an inner fillet, but keep the protective top fat layer ("kappan") on.
+2. Heat 1 tbsp olive oil in a frying pan, spear the garlic clove on a fork, put in the spinach and stir quickly with the garlic; season with salt and pepper and chill.
+3. Lay out four rabbit portions; season the meat with salt and pepper.
+4. Put three sage leaves and some of the spinach on each portion; roll each half saddle up and tie with kitchen string; chill.
+5. Sauté the chanterelles with the shallot in 1 tbsp olive oil and 1 tbsp butter; season and stir in the parsley julienne.
+6. Sauté the asparagus in 1 tbsp butter; season.
+7. Sauté the rolls in the rest of the olive oil until coloured on all sides. Lift them into a **100 °C oven for 8 minutes**. Insert the probe into the centre of one roll. **Pull temperature: not stated by source.** The article gives no internal temperature and uses the low oven and the then rest to finish the meat.
+8. Pour off the fat from the pan, add the sage stems and the white wine, simmer, add the rabbit stock and simmer for 2 minutes more; season and strain.
+9. Let the rolls rest, then cut each in two. Arrange with the asparagus and chanterelles on four plates, whisk 1 tbsp butter into the sauce and spoon it over.
+
+Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -179,17 +249,25 @@ roasting style adapted for Middle Eastern home cooks
 | Canadian-French (Dairy Farmers of Canada) | medium (*rosé*) | 65–67°C / 149–153°F |
 | British / Middle East (BBC Good Food) | medium-well | 67–70°C / 153–158°F |
 
-**Full observed range: 65–70°C at the saddle.** Oven roasting narrows the
+### Non-numeric comparators
+
+- **Japanese (Group A)** — Top Trading, 私のレシピノート, *うさぎの背肉料理*: no internal temperature; a stuffed, caul-wrapped saddle roasted at 180 °C for 20–30 minutes, with the page's qualitative note to pull slightly before done and let carryover finish under foil. **Not stated by source.**
+- **Swedish (Group D)** — Aftonbladet, *Salviaspäckad kaninsadel med kantareller och sparris*: no internal temperature; boned, stuffed rolls pan-seared and finished in a 100 °C oven for 8 minutes, then rested. **Not stated by source.**
+
+**Full observed numeric range: 65–70°C at the saddle.** Oven roasting narrows the
 temperature spread compared with pan searing: the gentle, even heat of the oven
 does not permit the very-low-pull approach of wild-game pan searing (57–60°C),
 because the oven surface cannot create an instantaneous crust without some time
-in the heat. All four traditions here cluster between 63–70°C — a *rosé* to
+in the heat. The four numeric traditions here cluster between 63–70°C — a *rosé* to
 medium-well window — which corresponds to `"medium"` (63°C) and `"well_done"`
 (71°C) in the data model. No source targets below 63°C for oven-roasted saddle.
 The stuffed/rolled preparations naturally run slightly warmer (68–70°C) because
 the stuffing delays heat penetration, requiring longer oven time. The broadest
 consensus for `recommended_doneness` is `"well_done"` (71°C) for plain saddle;
 stuffed preparations settle at 67–70°C (medium-well, approaching well done).
+The two new records (Japanese and Swedish) give no internal temperature; they
+are listed above as comparators and add no figure to the range, which rests on
+the four numeric records.
 
 ## What makes this method special
 
@@ -213,3 +291,34 @@ choice for stuffed or bone-in preparations where a flat pan cannot reach all
 surfaces. The heat is gentle enough for the belly flaps to self-baste the loins
 throughout the cook, but the oven must still be hot (190–220°C) to brown the
 exterior before the lean meat dries — long, slow roasting has no place here.
+Six records now cover the method: four numeric Group B traditions (US,
+French, Canadian-French, British/Middle East) plus two non-numeric comparators,
+a Japanese-language publication of a classical French stuffed saddle at 180 °C
+and a Swedish newspaper recipe that sears sage-larded rolls and finishes them
+at 100 °C. The four numeric sources set the 65–70 °C serving range; the two
+non-numeric records widen the tradition coverage without adding a figure.
+
+## Collection status and search log
+
+**Collection count 2026-12-19:** 6 records (4–6-source floor met; 4 numeric sources — analysis gate met). Groups: B (US, French, Canadian-French, British/Middle East), A (Japanese), D (Swedish). No Group C record found.
+
+**Searched 2026-12-19:** Japanese — "うさぎ ロースト レシピ オーブン うさぎ肉 塩 こしょう", "うさぎのロースト レシピ うさぎ肉 バター オーブン 200度", "うさぎ 背肉 ロースト レシピ 材料 グラム", "うさぎ 背肉 ロースト レシピ 180℃"; Chinese — "烤兔里脊 烤箱 做法 配料 克", "兔里脊 烤 做法 烤箱 温度", "烤兔 烤箱 食谱 做法 兔里脊 分量 克"; Swedish — "kaninsadel recept ugn", "kaninrygg recept ugn", "kaninsadel recept ugn -emerils"; Russian — "кролик в духовке рецепт седло кролика ингредиенты граммы", "седло кролика рецепт духовка"; Polish — "comber królika w piekarniku przepis składniki gramy"; Turkish — "tavşan sırtı fırında tarifi", "tavşan bonfile fırında tarifi", "tavşan sırtı tarifi"; Arabic — "أرنب في الفرن وصفة صينية أرنب مشوي مقادير خطوات", "أرنب محشي في الفرن وصفة مقادير بالجرام خطوات"; Georgian — "კურდღელი ღუმელში რეცეპტი", "კურდღლის ღუმელში რეცეპტი".
+
+- **Added:** Top Trading, 私のレシピノート, "うさぎの背肉料理" (Japanese, Group A, no internal temperature) — record 5; Aftonbladet, "Salviaspäckad kaninsadel med kantareller och sparris" (Swedish, Group D, no internal temperature) — record 6.
+- **Logged but not counted:**
+  - Polish: Nestlé Professional "Comber z królika faszerowany suszonymi śliwkami" (Group D, quantities and steps) gives a 160 °C oven finish but no oven time and no internal temperature; Karol Okrasa's "Comber z królika w szynce dojrzewającej" (Poland, Group D) bakes 3–4 minutes at 160–180 °C then finishes in a pan, which belongs to pan searing; Karol Okrasa's and other Polish comber recipes were left out as the six-record ceiling was reached by the Japanese and Swedish records.
+  - Arabic: rehanaproducts.com "أرنب محشي" (stuffed whole rabbit, 180 °C for 45 minutes) is a whole stuffed rabbit, not the saddle; other Arabic oven-rabbit recipes are whole-rabbit recipes without the saddle cut.
+  - Chinese: 下厨房 "手撕烤兔（烤箱）" and other 烤兔/烤兔腿 recipes are whole or leg rabbit and mostly list seasonings 適量 ("to taste"), so they fail the ingredient-quantity or cut requirement.
+  - Russian: djurenko.com and menunedeli.ru oven-rabbit recipes use the whole or jointed rabbit (legs and thighs), not the saddle; the only Russian "седло" oven recipe found was for lamb.
+  - Turkish: fırında tavşan searches return whole or jointed rabbit; no Turkish saddle oven recipe with measured quantities found.
+  - Georgian: no Georgian-language oven-roast rabbit saddle recipe found.
+  - English/Group B: further US, UK, French and Canadian oven-roast saddle pages repeat traditions already in the leaf or give no measured quantities.
+- **Uncertainty:** record 5 is a Japanese-language publication of a classical French preparation, filed as Group A under the same reading used for a Japanese adaptation of a French recipe in the rabbit_legs oven-roast leaf; the review may weigh the French origin differently. The Swedish record finishes at a very low 100 °C oven after pan-searing; it is kept in the oven-roast leaf because the final cooking stage is in the oven and the recipe is presented as a roasted saddle, but it sits near the pan-sear boundary. No Group C record with the saddle cut was found.
+
+## Limits
+
+- Four records carry a numeric temperature (all Group B); the two added records (Japanese Group A, Swedish Group D) state no internal temperature, so no new numeric comparison is possible.
+- The leaf still has no Group C record.
+- Earlier records (1–4) predate the `culinary_groups` field and carry no separate URL or group line; they are left as written.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-19. Six source recipes with ingredients and numbered steps; Group A and Group D added; Temperature consensus, comparators, What makes this method special, Summary, search log and Limits written.
