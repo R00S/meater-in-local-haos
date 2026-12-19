@@ -6,6 +6,7 @@ name: Moose Steak × Sous Vide
 category: game
 meat: moose
 cut_type: Moose
+culinary_groups: [B, D]
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 1
@@ -288,10 +289,30 @@ the numbers, and the two written for moose come from one Norwegian and one Finni
   a 20-second sear (Realtree) — the first is now carried by the French and Swiss cards at the same
   54 °C and the second by the Norwegian card's 20-second sear. The leaf holds **five sources in five
   traditions** and needs no exception row.
+- **Fifth pass, 2026-12-19 — no new source in a new tradition, and no pull-plus-served figure.**
+  Searched in-language: English (`moose steak sous vide recipe temperature`, `moose steak sous
+  vide pull temperature serve`, `sous vide moose tenderloin steak recipe`), Swedish (`älgbiff sous
+  vide recept temperatur`, `algbiff sous vide temperatur kärntemperatur`), Norwegian (`elgbiff sous
+  vide oppskrift`, `elgbiff sous vide kjernetemperatur`), Finnish (`hirven sisäfile sous vide`,
+  `hirvipihvi sous vide`), German (`Elch Steak Sous Vide Rezept`), Russian (`лосятина су-вид
+  рецепт температура`, `лосятина sous vide стейк`), Estonian (`põdraliha sous vide retsept`) and
+  Danish (`elgkød sous vide opskrift`). Results read and not cited: metsastajalehti.fi *Lahtivajalta
+  pannulle – hirven ulkofilee* (2026-04-17, Finnish outer fillet at about 55 °C for about 7 h) and
+  the same publication's *Mureaa lihaa sous vidella* guidance piece (3 cm `hirven ulkofilee` at
+  55 °C for 2–4 h) are **Finnish**, the tradition kettunet already holds, so neither is added under
+  the one-source-per-tradition rule; rudfossmat.no's sous-vide page gives `elg` inner/outer fillet
+  at 52–54 °C for at most 1 h as a **temperature table with no recipe**, excluded (and Norwegian
+  again); matly.no, oppskrifterlavkarbo.no and kalaskocken.nu are temperature charts or guides with
+  no recipe, excluded; prisedujour.com's *Sous-Vide Moose Roast* (55 °C, 4–12 h) and the already
+  logged matgleden.no and hemmanytt.se cards cook **roasts**; jahtimedia.fi's *Peuraa sous vide* is
+  roe deer, and the American elk and venison cards that returned (Anova, Peak to Plate, American
+  Hunter, Mountaingirl, Realtree, onX, A Duck's Oven) repeat the **American** tradition already
+  held by Field & Stream. No moose steak sous-vide source in a new tradition and no source stating
+  both a pull and a served figure was found; the gap notes below stand.
 - **Culinary groups represented:** B (American, French, Swiss) and D (Norwegian, Finnish). **Groups A
   and C are empty**; Japanese and Chinese searches return venison (鹿肉) rather than moose, and no
   Group C cuisine cooks *Alces alces*.
 - **Numeric sources:** **0** (bath temperatures are cook targets, and no source states a served
   figure). **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION GATE MET (5 sources, 5 traditions) — ANALYSIS GATE NOT MET (2 groups, 0 numeric sources, 2 sources for the animal itself, 3 named comparators).** Verified 2026-12-06; the tradition duplication that this line used to report was removed in the fourth pass the same day.
+> ⚠️ **COLLECTION GATE MET (5 sources, 5 traditions) — ANALYSIS GATE NOT MET (2 groups, 0 numeric sources, 2 sources for the animal itself, 3 named comparators).** Verified 2026-12-06 and re-checked 2026-12-19 (fifth pass found no new source); the tradition duplication that this line used to report was removed in the fourth pass on 2026-12-06. `culinary_groups: [B, D]` added 2026-12-19.

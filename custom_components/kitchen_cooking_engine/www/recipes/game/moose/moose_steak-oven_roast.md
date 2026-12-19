@@ -9,6 +9,7 @@ cut_type: Moose
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 4
+culinary_groups: [B, D]
 -->
 # Moose Steak × Oven Roast — Recipe Temperature Research
 
@@ -188,13 +189,39 @@ tjockaste muskeldelen, aldrig i fett eller ben.
 
 ---
 
+### 6. Мясо лося в духовке (Russian, Антон Сорока / Povar.ru)
+**Inspired by**: Антон Сорока (Anton Soroka), Povar.ru; https://povar.ru/recipes/myaso_losya_v_duhovke-60022.html (published 2017-08-04, fetched 2026-12-19, HTTP 200). Named author on a recipe publication.
+**Serves**: 5 · **Prep**: not stated separately (total stated time 50 min) · **Cook**: 10 min at 260 °C, then 10 min in the oven with the heat off · **Rest**: 10–15 min under foil
+
+**Ingredients**
+- 0.5 kg moose tenderloin (*вырезка лося*)
+- 4 garlic cloves
+- 2 sprigs fresh rosemary
+- 3 tbsp olive oil
+- 1 tsp salt
+- 1 tsp ground black pepper
+- 6 slices bacon
+
+**Method**
+1. Wash the meat and pat it dry with paper towels. Oil an oven dish, put the meat in it and rub both sides with olive oil, salt and pepper. Scatter the chopped garlic and rosemary over the top.
+2. Because the meat is lean, wrap it carefully in the thick slices of bacon. Put it in an oven preheated to **260 °C** for 10 minutes, then turn the oven off and leave the meat inside for another 10 minutes: the source states that the internal temperature should reach **60 °C (140 °F)**.
+3. **Pull at 60 °C (140 °F)** — the source's own figure, given as the core to reach before the oven is switched off.
+4. Take the dish out of the oven, cover the meat with foil and leave it for **10–15 minutes**. Remove the bacon slices and cut the tenderloin into pieces.
+5. No probe placement is stated; if a probe is used, insert it into the centre of the tenderloin.
+
+*Final serving temperature: **not stated by source** (the meat rests 10–15 minutes under foil and the page gives no post-rest figure).*
+
+*This is the Russian card in the leaf: a whole tenderloin baked fast and then left in the cooling oven, wrapped in bacon because the meat is lean. It is the same piece shape as the Swedish and Finnish fillet cards, and it is the leaf's first Russian record.*
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-Five sources, five traditions. **Four of them give a pull figure** (Swedish 57 °C, Finnish 55 °C,
-Estonian 65 °C, Norwegian 55 °C) and **one states a served figure as well** (Norwegian, 56 °C after the
-rest) — so by the strict definition in `RECIPE_ANALYSIS_TOR.md` this leaf holds **one** numeric source
-where the analysis gate wants three. `## Temperature consensus` therefore stays closed, and every figure
-the leaf does hold is set out here.
+Six sources, six traditions. **Five of them give a pull figure** (Swedish 57 °C, Finnish 55 °C,
+Estonian 65 °C, Norwegian 55 °C, Russian 60 °C) and **one states a served figure as well** (Norwegian,
+56 °C after the rest) — so by the strict definition in `RECIPE_ANALYSIS_TOR.md` this leaf holds **one**
+numeric source where the analysis gate wants three. `## Temperature consensus` therefore stays closed,
+and every figure the leaf does hold is set out here.
 
 | Source | Tradition (group) | Pull figure | What the oven does | Served figure |
 |---|---|---|---|---|
@@ -203,6 +230,7 @@ the leaf does hold is set out here.
 | Rimi | Estonian (D) | **65 °C** core | 90 °C for about 6 h, then a hot brine overnight | not stated (served cold) |
 | Taste of Home | Canadian (B) | not stated by source | roasted until tender, judged by feel | not stated |
 | Gladkokken | Norwegian (D) | **55 °C** (131 °F) | 120 °C oven until the core reads 55 °C, then a 10 min rest | **56 °C** (133 °F) after the rest |
+| Povar.ru | Russian (D) | **60 °C** (140 °F) | 260 °C for 10 min, then 10 min with the oven off, wrapped in bacon | not stated |
 
 **This leaf now holds the first source in the whole cut that states a served figure.** The Norwegian
 tenderloin card probes at 55 °C, rests ten minutes and says plainly that the core then reaches 56 °C and
@@ -211,8 +239,8 @@ asks for — and it is one source, where the rule wants three, so the section st
 is recorded here as what it is: the cut's first measured serving point, one degree above the pull, which
 is also the smallest carryover figure any source in this cut implies.
 
-The four pull figures span **55–65 °C**, and that range is wide for a reason that is not disagreement about doneness:
-the two fillet sources roast a small piece fast and pull in the medium band, while the Estonian card
+The five pull figures span **55–65 °C**, and that range is wide for a reason that is not disagreement about doneness:
+the fillet sources and the Russian tenderloin card roast a small piece fast and pull between 55 and 60 °C, while the Estonian card
 roasts a frozen piece for six hours at 90 °C to a core high enough to slice cold the next day. The two
 are different products — a hot roast and a brined cold cut — and the leaf keeps both rather than
 averaging them into a number that describes neither. The Canadian card is collected in full and marked
@@ -247,9 +275,9 @@ shows how far that can be taken when the slice is thin and eaten cold.
 
 ## Collection status and search log
 
-- **Sources saved**: 5 — Swedish (Foodfolder), Finnish (Meillä kotona), Canadian (Taste of Home, recipe by Chris Mountain of Innisfail, Alberta), Norwegian (Gladkokken) and Estonian (Rimi). Five different traditions.
-- **Numeric sources**: **1** in the strict sense of `RECIPE_ANALYSIS_TOR.md` — Gladkokken (Norwegian), which states a pull of 55 °C **and** a served figure of 56 °C after the rest. Four sources give a pull without a served figure (Swedish 57 °C, Finnish 55 °C, Estonian 65 °C core; the Canadian card gives none at all). **Three numeric sources are the analysis gate**, so `## Temperature consensus` remains closed; the difference from the previous reading of this leaf is that the missing served figure now exists in the corpus, in one tradition, and the leaf stops describing it as absent.
-- **Culinary groups represented**: B (Canadian) and D (Swedish, Finnish, Norwegian, Estonian).
+- **Sources saved**: 6 — Swedish (Foodfolder), Finnish (Meillä kotona), Canadian (Taste of Home, recipe by Chris Mountain of Innisfail, Alberta), Norwegian (Gladkokken), Estonian (Rimi) and Russian (Povar.ru, recipe by Антон Сорока / Anton Soroka). Six different traditions.
+- **Numeric sources**: **1** in the strict sense of `RECIPE_ANALYSIS_TOR.md` — Gladkokken (Norwegian), which states a pull of 55 °C **and** a served figure of 56 °C after the rest. Four sources give a pull without a served figure (Swedish 57 °C, Finnish 55 °C, Estonian 65 °C core, Russian 60 °C; the Canadian card gives none at all). **Three numeric sources are the analysis gate**, so `## Temperature consensus` remains closed; the difference from the previous reading of this leaf is that the missing served figure now exists in the corpus, in one tradition, and the leaf stops describing it as absent.
+- **Culinary groups represented**: B (Canadian) and D (Swedish, Finnish, Norwegian, Estonian, Russian).
 - **Searches run** (2026-12-05, curl, HTTP status recorded; the Estonian and German searches on 2026-12-06 are listed below):
   - Swedish: `älgfilé ugn`, `älgryggbiff ugn`, `älgstek i ugn` — foodfolder.se (200), koket.se (200, two oven recipes; one sears and finishes at 120 °C to 55–57 °C and was left out to keep one Swedish source per leaf), arla.se (200, roast rather than steak), swedishwild.se (200, a 2 kg roast rather than a steak).
   - Finnish: `hirvipaisti`, `hirvenfilee uuni` — meillakotona.fi (200), wotkins.fi (200, sear and 180 °C to 58 °C; left out for the same one-tradition reason), viinilehti.fi (200), arla.fi (200, roast).
@@ -257,11 +285,12 @@ shows how far that can be taken when the slice is thin and eaten cold.
   - Canadian/American: `moose steak oven temperature`, `elk steak oven baked` — tasteofhome.com (200), thespruceeats.com (402), recipes.net (a how-to article, not a recipe), dinewild.com (200, no internal figure, same tradition as Taste of Home), food.com (excluded: anonymous aggregator).
   - German: `Elchsteak Ofen`, `Elchbraten` — gutekueche.ch (200, a leg roast, not a steak), chefkoch.de (search pages only).
   - **Second pass, 2026-12-06 — Estonian and German.** Estonian `põdraliha ahjus`, `ahjus küpsetatud põdraliha`, `põdraliha steik` — rimi.ee (200, kept as source 5, the leaf's fourth source that states a pull figure and its first Estonian one). German `Elchsteaks Ofen`, `Elchsteak Rezept` — **chefkoch.de "Elchsteaks von Liesbeth" (200) was read and is not cited**: it is a user recipe tagged "Rezept aus Canada" with no internal temperature, it bakes beef-sized steaks for two hours at 160 °C, and the page's own commenters dispute that time (one reports pulling them after 40 minutes). A source its own readers do not trust is not a source. The German oven steak therefore still does not exist in the corpus.
+  - **Third pass, 2026-12-19 — served figures and new traditions.** Searches for a source that states both a pull and a served figure in another tradition: Swedish `älgbiff ugn innertemperatur`, `älgryggbiff ugn innertemperatur`, `älgfilé ugn innertemperatur eftervärme servering`, Finnish `hirvenfilee uuni sisälämpötila`, `hirvenfilee uunissa resepti`, German `Elchsteak Ofen Kerntemperatur`, `Elchbiff Ofen`, Danish `elgbøf i ovn`, English `moose steak oven pull temperature rest served temperature` and Russian `лосятина в духовке температура`. **No further source states a served figure.** Rejected or excluded: swedishwild.com / swedishwild.de *Älgstek* (English page titled "Moose steak"; 53 °C pull, served 56–58 °C) is a 2 kg top round roast and belongs to `moose_roast`; tendy.se *Älgstek* is a 1.2–1.5 kg roast; gardssallskapet.se *Älgryggbiff* gives an oven pull of 57 °C and a 55–60 °C serving recommendation but is a producer guide with no quantities and no numbered steps; koket.se *Helstekt älgryggbiff* and hemmanytt.se *Älgfilé i ugn* are Swedish and give no served figure; kreivinkeittio.fi *Hirven ulkofilee uunissa*, anna.fi *Hirven sisäfilee* and kotikokki.net *Haudutettu hirven vasan ulkofilee* are Finnish and give no served figure; kb.nimrods.ai is an AI knowledge-base page and is rejected. **Accepted:** povar.ru *Мясо лося в духовке* (Russian, Group D), a full recipe with a 60 °C pull and no served figure, added as source 6; it is the leaf's first Russian record.
 
 ## What this leaf still needs
 
-1. **Two more sources with a served figure.** Gladkokken (Norwegian) now states both a pull of 55 °C and a served figure of 56 °C, so the wall is no longer "no served figure exists" but "only one source gives one". Two more — a Finnish, Swedish or German card that probes and then says what it serves at — would open `## Temperature consensus`; that is the most valuable single addition left to this cut.
+1. **Two more sources with a served figure.** Gladkokken (Norwegian) now states both a pull of 55 °C and a served figure of 56 °C, so the wall is no longer "no served figure exists" but "only one source gives one". Two more — a Finnish, Swedish, German or Russian card that probes and then says what it serves at — would open `## Temperature consensus`; the Russian Povar.ru card added on 2026-12-19 gives a 60 °C pull only. That is the most valuable single addition left to this cut.
 2. A Group A or C oven treatment, if one exists in-language; Chinese, Japanese, Turkish and Arabic searches have returned nothing for this cut.
 3. A German oven steak: the German sources found roast a whole `Elchbraten` from the leg, which is the `moose_roast` cut and is already documented there, and the one German-language steak card found is Canadian and disputed by its own commenters.
 
-> ⚠️ **COLLECTION GATE MET (5 sources, 5 traditions) — ANALYSIS GATE NOT MET (1 numeric source: pull *and* served figure; four further sources give a pull only).** Verified 2026-12-06. Consensus closed by the three-numeric-source rule; evidence, method analysis and summary written above.
+> ⚠️ **COLLECTION GATE MET (6 sources, 6 traditions) — ANALYSIS GATE NOT MET (1 numeric source: pull *and* served figure; four further sources give a pull only; the Canadian card gives none).** Verified 2026-12-19. Consensus closed by the three-numeric-source rule; evidence, method analysis and summary written above.

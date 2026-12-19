@@ -6,6 +6,7 @@ name: Moose Steak × Smoker
 category: game
 meat: moose
 cut_type: Moose
+culinary_groups: [B, D]
 rest_time_min: 15
 rest_time_max: 20
 carryover_temp_c: 4
@@ -15,7 +16,8 @@ carryover_temp_c: 4
 > **Partial leaf — and the survey says why.** Two verified sources, one of them numeric. A second
 > search on 2026-12-06 looked for the smoked moose records the collection needs and found that every
 > one it could cite is **roast-shaped**: the published smoked moose recipes are whole joints
-> (`moose_roast`), not steaks, and they belong to that cut's stub leaf rather than here. Filling this leaf would mean
+> (`moose_roast`), not steaks, and they belong to that cut's smoker leaf (`moose_roast-smoker.md`, which now holds six
+> smoked-roast records) rather than here. Filling this leaf would mean
 > filing another cut's recipes, so it stays at two sources and says so.
 
 ## Tree position
@@ -177,14 +179,44 @@ a different cut with its own file.
   - **bbqhero.com** (US): a "Smoked Moose Steak" page stating a 225 °F pit and a 125 °F pull before a
     direct sear, but the page names no author and no publication, so it is not cited.
   The first three are `moose_roast` recipes and are recorded here only as a pointer: that cut's
-  `moose_roast-smoker.md` is a stub, and these three would fill it. They are **not** filed in this
-  leaf, because a joint smoked to 125–135 °F or to 160 °F is not a steak cook and the project's rule
-  is one cut per file. Filling the steak leaf with them would have made a partial look finished.
+  `moose_roast-smoker.md` now holds six smoked-roast records (Bowhunter, MatPrat and four more, added
+  2026-12-14 and 2026-12-19). They are **not** filed in this leaf, because a joint smoked to 125–135 °F
+  or to 160 °F is not a steak cook and the project's rule is one cut per file. Filling the steak leaf
+  with them would have made a partial look finished.
 - **Searches run** (2026-12-05, curl, HTTP status recorded):
   - American: `smoked elk backstrap`, `smoked moose steak` — thedudeblog.com (200) was kept; bbqhero.com (403) states a 225 °F pit and a 125 → 135 °F two-stage pull in the search index but could not be read, so it is not cited; arteflame.com rejected as AI-assisted.
   - Finnish: `savustettu hirvenliha`, `savuhirvi` — jahtimedia.fi (200) kept; meillakotona.fi (200) is a smoking guide with temperatures rather than a recipe, and was not counted; yle.fi (200) is a news article quoting a smokehouse master at 72 °C, also not a recipe.
   - Norwegian: `røkt elg` — matprat.no `Røkt elgstek` (200) smokes a whole roast (*elgstek*) in a covered pot, a different cut, so it was not used for this leaf.
   - Swedish: `rökt älgfilé`, `varmrökt älg` — no Swedish recipe for a smoked moose steak was found in this pass.
+- **Re-search, 2026-12-19 — no new qualifying source.** The leaf was searched again for a third
+  steak-shaped smoked moose source from a tradition other than American and Finnish, with these
+  terms and results:
+  - Swedish: `rökt älgfilé recept varmrökt älgbiff`, `varmrökt älgfilé innertemperatur recept` —
+    hits were hot-smoked moose heart (Bradley Smoker, a different cut) and a Swedish Wild shop listing
+    for a cold-served hot-smoked rump; no recipe for a hot-smoked moose steak.
+  - Norwegian: `røkt elgbiff oppskrift smoker` — *Røkt elgstek* cards (MatPrat, Godt, Oppskriftskroken,
+    Dutch Oven Norge), all whole joints of `moose_roast`; no smoked `elgbiff`.
+  - Danish: `røget elg bøf opskrift` — only Bradley Smoker's smoked moose heart and beef-steak recipes;
+    no Danish smoked moose steak.
+  - Finnish: `savustettu hirven pihvi resepti savupönttö`, `savustettu hirvenfilee pihvi sisälämpötila` —
+    only the existing Jahtimedia cured fillet; other hits are pan-seared, oven-roasted or stewed moose.
+  - Estonian: `suitsutatud põdraliha steik retsept` — no smoked moose recipe; hits were beef steaks and
+    Rimi's oven-baked `põdraliha` (oven-roast leaf).
+  - German: `geräuchertes Elchsteak Rezept` — no German smoked moose steak; hits were grilled
+    `Elchsteak` cards and an oven-baked `Elchbraten` roast.
+  - Russian: `копченое мясо лося стейк рецепт` — no smoked moose steak recipe; hits were stews, baked
+    moose, cutlets and generic `лосятина` guides.
+  - English: `smoked moose steak recipe internal temperature`, `smoked moose backstrap steak recipe` —
+    the same non-qualifying hits as before and two new rejects: **Basques Charcoal**
+    (`smoked-beef-jerky-style-moose-strips`) is a Canadian jerky-strip recipe with no internal
+    temperature, not a steak; **Smokehouse Products / Hunt Alaska** (`cold-smoked-elk-steaks`) is an
+    American cold-smoke elk comparator that repeats the American tradition already in the leaf. The
+    bbqhero.com "Smoked Moose Steak" page (225 °F pit, 125 °F pull then sear, 135 °F, rest to 140 °F)
+    still names no author or publication and remains uncited. A Smoking Meat Forums thread
+    (`smoked-a-moose-steak`) has no quantities or numbered recipe and is rejected as a forum post.
+  - Group A and Group C: no Japanese, Chinese, Korean, African, Caribbean, Arabic or Persian source
+    appeared for a smoked moose steak; the cut's searched-negative note stands.
+- **Culinary groups**: B (American) and D (Finnish); `culinary_groups: [B, D]` in the frontmatter.
 
 ## What this leaf still needs
 
@@ -197,8 +229,8 @@ a different cut with its own file.
    other leaf covers curing. If a curing method is ever registered, this source moves there.
 3. A Group A or C smoked treatment, if one exists in-language; none was found, and no Group A or C
    cuisine cooks *Alces alces*.
-4. **The pointer that matters more than this leaf:** the three roast-shaped sources logged above belong
-   in `moose_roast-smoker.md`, which is a stub. That is the higher-value collection, and it is the
-   sibling cut's file, so it was reported rather than written here.
+4. **The sibling cut's file:** the three roast-shaped sources logged above belong in
+   `moose_roast-smoker.md`, which now holds six smoked-roast records. That collection is the sibling
+   cut's file, so it was reported rather than written here.
 
-> ⚠️ **PARTIAL LEAF (2 sources, 2 traditions) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-06. Every further smoked-moose recipe in print cooks a joint, which is `moose_roast`; evidence, method analysis and summary written above.
+> ⚠️ **PARTIAL LEAF (2 sources, 2 traditions) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-06; re-searched 2026-12-19 with no new qualifying source. Every further smoked-moose recipe in print cooks a joint, which is `moose_roast`; evidence, method analysis and summary written above.

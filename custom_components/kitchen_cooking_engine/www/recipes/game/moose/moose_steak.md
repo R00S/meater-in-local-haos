@@ -16,6 +16,7 @@ methods:
 - pan_sear
 - smoker
 - sous_vide
+culinary_groups: [B, D]
 doneness:
 - name: rare
   target_c: 49
@@ -50,8 +51,8 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-cooking_methods_researched: 1
-quality_assessed: 2026-12-06
+cooking_methods_researched: 0
+quality_assessed: 2026-12-19
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
@@ -115,15 +116,65 @@ and the one that adds fat from outside instead of trusting the cut's own.
 Moose steak in a 52/54/58/60 °C bath for 90 minutes with 20 seconds of sear per side — the only fetched
 source that cooks this cut sous vide, with a table the author credits to Modernist Cuisine.
 
+## Summary
+
+Moose steak is a lean, fine-fibred cut with 1–3 % fat, so every method on this cut protects the
+surface and pulls early. The research covers five declared methods — grill, oven roast, pan sear,
+smoker and sous vide — across five leaves and **23 recipe records**. **Grill** (6 records, Groups B
+and D; 3 numeric) pulls at **50–55 °C** across three traditions, with no served figure. **Oven
+roast** (6 records, Groups B and D; 1 strict numeric source) holds five pulls from **55 to 65 °C**
+and the cut's only pull-plus-served pair, the Norwegian Gladkokken card at 55 → 56 °C. **Pan sear**
+(4 records, Groups B and D; 1 numeric) pulls at **52 °C** in the one source that probes the pan.
+**Smoker** (2 records, Groups B and D; 1 numeric) pulls at **54 °C**; the leaf is partial, below the
+4–6-record floor, because every further smoked moose recipe in print cooks a joint for
+`moose_roast`. **Sous vide** (5 records, Groups B and D; 0 numeric) cooks at bath settings of
+**46–60 °C**, with two sources for the animal itself (Norwegian, Finnish) and three named
+comparators. Total records that state a temperature: 10; strict pull-plus-served numeric sources: 1
+(oven roast). No leaf meets the three-numeric-source gate, so no leaf opens a consensus.
+`cooking_methods_researched` stays 0 because the smoker leaf is still below the record floor.
+Groups B and D are present; Groups A and C are absent and recorded as searched-negative.
+
+## Temperature consensus
+
+No leaf has three numeric sources, and only one source in the cut states both a pull and a served
+figure, so no method opens a leaf consensus. The published figures are set out as recorded and never
+averaged:
+
+| Method | Published internal figures | How the methods compare |
+|--------|----------------------------|-------------------------|
+| Grill | 3 numeric pulls: **50–55 °C** (Swedish 55 °C, American 54 °C, Russian 50–52 °C); no served figure | Three traditions converge on a pull in the low 50s and call the band above it overcooked; consensus closed (no served figure) |
+| Oven roast | 5 pulls: **55–65 °C**; 1 served figure: **56 °C** (Norwegian, after a 55 °C pull) | Fillet cards pull at 55–60 °C; the Estonian cold-cut card pulls at 65 °C. Consensus closed (1 strict numeric source, gate wants three) |
+| Pan sear | 1 numeric pull: **52 °C** (American) | The single probing source; the three Nordic records cook by eye or by time. Consensus closed (1 numeric source) |
+| Smoker | 1 numeric pull: **54 °C** (American) | One source points; the Finnish record smokes a salt-cured fillet served cold. Consensus closed (partial leaf, 2 records) |
+| Sous vide | Bath settings only: **46–60 °C** (Norwegian table 52/54/58/60 °C, Finnish 56 °C, comparators 46 °C and 54 °C) | Two moose sources differ by four degrees; bath temperatures are cook targets, not pull figures. Consensus closed (0 numeric sources) |
+
+Across the leaves the pull figures run **50–65 °C**, and the sous-vide baths sit at **52–60 °C** for
+moose. The cut's `recommended_doneness` of `medium_rare` 54 °C lies inside the grill pull band
+(50–55 °C) and matches the Norwegian sous-vide medium-rare bath (54 °C); the default is left
+unchanged. The disagreement is real: the high pulls cook a different product (the Estonian cold cut)
+or a different piece size, and the pan and smoker leaves hold one probing source each.
+
 ## Research files by cooking method
 
-| Method | Leaf file | Status |
-|--------|-----------|--------|
-| Grill | `moose_steak-grill.md` | 5 sources (SE, FI, US, DE, CA); 2 numeric — consensus gate not open |
-| Pan Sear | `moose_steak-pan_sear.md` | 4 sources (NO, US, FI, SE); 1 numeric — consensus gate not open |
-| Oven Roast | `moose_steak-oven_roast.md` | 5 sources (SE, FI, CA, NO, EE); **1 numeric in the strict sense — the cut's only source with both a pull (55 °C) and a served figure (56 °C)** |
-| Smoker | `moose_steak-smoker.md` | ⚠️ partial by evidence: 2 sources (US, FI), 1 numeric — see below |
-| Sous Vide | `moose_steak-sous_vide.md` | 5 sources in 5 traditions: **2 of the animal itself** (NO, FI) + 3 named comparators, one each (US venison, FR roe deer ribs, CH roe deer fillet); 2 groups, 0 numeric |
+| Method | Leaf | Records | Numeric records | Groups | Gate status |
+|--------|------|---------|-----------------|--------|-------------|
+| Grill | [grill](./moose_steak-grill.md) | 6 (Swedish, Finnish, American, German, Canadian, Russian) | 3 (50–55 °C pull; no served figure) | B, D | count + distinct met; three numeric pulls, no served figure; consensus closed |
+| Oven roast | [oven_roast](./moose_steak-oven_roast.md) | 6 (Swedish, Finnish, Canadian, Norwegian, Estonian, Russian) | 1 strict (55 → 56 °C); 5 pulls total (55–65 °C) | B, D | count + distinct met; 1 strict numeric source, gate wants three; consensus closed |
+| Pan sear | [pan_sear](./moose_steak-pan_sear.md) | 4 (Norwegian, American, Finnish, Swedish) | 1 (52 °C pull) | B, D | count + distinct met; 1 numeric; consensus closed |
+| Smoker | [smoker](./moose_steak-smoker.md) | 2 (American, Finnish) | 1 (54 °C pull) | B, D | ⚠️ partial: below the 4–6-record floor; consensus closed |
+| Sous vide | [sous_vide](./moose_steak-sous_vide.md) | 5 (Norwegian, Finnish moose; American, French, Swiss comparators) | 0 (bath settings 46–60 °C are cook targets) | B, D | count + distinct met; 0 numeric; consensus closed |
+
+Collection status: 23 records across 5 leaves. Records that state a temperature: 10 (grill 3, oven
+roast 5, pan sear 1, smoker 1, sous vide 0); non-numeric records: 13. A 2026-12-19 pass added one
+Russian card to grill (Whogrill, 50–52 °C pull) and one Russian card to oven roast (Povar.ru, 60 °C
+pull); the pan-sear, smoker and sous-vide leaves added no record and log their negative searches.
+`cooking_methods_researched` is 0 because the smoker leaf is still below the 4–6-record floor; the
+other four leaves have 4–6 records. Groups B and D are present; Groups A and C are
+searched-negative and absent.
+
+| Item | Value |
+|---|---|
+| Reviewer sign-off | signed off 2026-12-19 (0 items) |
 
 `oven_roast` and `smoker` were discovered and registered on 2026-12-05: the Nordic sources sear the
 steak and finish it in a 100–225 °C oven (koket, wotkins, viinilehti, meillakotona, matprat's
@@ -137,7 +188,7 @@ for about two hours (kettunet.com), so two of the leaf's five sources now cook t
 remaining three are named comparators and the leaf says so. Those three were all **American** until
 the same afternoon, when the leaf was read against the source-selection gate instead of against its
 figures and found to break the one-source-per-tradition rule; two of them were replaced with a
-French and a Swiss card, so the leaf now holds one source per tradition (see the addendum below).
+French and a Swiss card, so the leaf now holds one source per tradition.
 No third moose source exists in Swedish, Norwegian, Finnish, German or Russian — every further hit
 cooks a roast.
 
@@ -169,8 +220,10 @@ has no leaf for it — that is a gap in another file, not evidence for this one.
 The **smoker** leaf stays at two sources for a reason rather than for want of searching: three more
 written smoked-moose recipes were read in full on 2026-12-06 and every one of them smokes a **whole joint**
 (Bowhunter 125 → 135 °F, Ontario OUT OF DOORS 160 °F, MatPrat's *røkt elgstek* at 65 °C), which is
-the `moose_roast` cut. They are logged in the smoker leaf as a pointer to that cut's stub, not filed
-here.
+the `moose_roast` cut. They are logged in the smoker leaf as a pointer to that cut, whose
+`moose_roast-smoker.md` now holds six smoked-roast records, not filed here. A 2026-12-19 re-search in
+Swedish, Norwegian, Danish, Finnish, Estonian, German, Russian and English found no new
+steak-shaped smoked moose source.
 
 ## Names for this cut in other languages — reference index
 
@@ -188,7 +241,7 @@ here.
 | B | German | Elchsteak | moose steak, 200 g pieces, grilled (GuteKueche.de) | this cut |
 | B | English (North America) | elk backstrap steak | the backstrap of elk (*Cervus canadensis*), cooked and pulled at 130 °F; anatomically the same muscle as moose ytterfilé but a different species | named comparator |
 | D | Estonian | põdraliha | "moose meat", the word Rimi's recipe bank uses for the 1 kg piece it bakes at 90 °C to a 65 °C core and then brines overnight and slices thin | generic only (a piece, not a named steak cut) |
-| D | Russian | лосятина | "moose meat", with no cutting line: Russian sources use it for stew, canned meat and whole baked pieces | generic only |
+| D | Russian | лосятина | "moose meat"; Russian sources use it for stew, canned meat and whole baked pieces, and the two Russian steak cards found on 2026-12-19 use it as the dish name with вырезка as the cut | generic only |
 | A | Japanese | ヘラジカ / オオシカ | moose, glossed by the source as Finnish *hirvi* and cooked in a Finnish manner | generic only |
 
 **Evidence and caveats.** The Swedish and Norwegian names are the sources' own words on pages fetched
@@ -198,107 +251,41 @@ gardssallskapet.se as "älgryggbiff eller älgytterfilé … den detalj från ä
 cuts the Finnish recipes buy; *hirven vasan file* is kettunet.com's own phrase for the calf's inner
 fillet that it cooks sous vide whole before slicing it into steaks. German *Elchsteak* is the recipe title on gutekueche.de. The English
 *elk backstrap* is a different species and is listed as a comparator only — the American leaves say so
-in each source entry. Russian *лосятина* is a meat name, not a cut: the Russian pages read in this pass
-(stew, tushonka, whole baked pieces in foil) give no cutting line, so it stays `generic only`, and no
-Russian steak recipe was found to fill the row. Japanese *ヘラジカ* is the animal's name, attested on a
+in each source entry. Russian *лосятина* is a meat name, not a cut: the Russian pages read on 2026-12-05
+(stew, tushonka, whole baked pieces in foil) give no cutting line, so it stays `generic only`; the two
+Russian steak cards found on 2026-12-19 (Whogrill grill, Povar.ru oven roast) use лосятина as the dish
+name and вырезка as the cut. Japanese *ヘラジカ* is the animal's name, attested on a
 Japanese-language page that cooks Finnish moose; it is not a Japanese cut name and is therefore
 `generic only`. The Chinese-language searches returned 鹿肉 (venison) recipes rather than 驼鹿 (moose),
 so no Chinese row is written — a name was not guessed to fill it.
 
 ## Open gaps
 
-### Improvement priorities
+### Data state and gaps
 
-1. Open the temperature consensus in the grill, pan-sear and oven-roast leaves. **A served figure now
-   exists in the cut, once**: Gladkokken's Norwegian tenderloin card (oven roast) probes at 55 °C, rests
-   ten minutes and states that it reaches **56 °C**, which is what it serves. That makes it the cut's
-   only numeric source under the strict rule, so the oven-roast leaf needs **two more** sources that
-   state both figures, and the grill and pan-sear leaves need a served figure on top of the pull they
-   already hold (two pulls and one pull respectively). The gate asks for three such sources per leaf.
-   The German *Elchsteak* pages give times and oven settings but no core reading,
-   and the Swedish producer pages give a pull (53 °C at Swedish Wild) with a served range (56–58 °C)
-   only for a 2 kg roast, which is the `moose_roast` cut.
-2. **Smoker — closed by evidence, not by neglect.** Three more smoked-moose recipes were read in
-   full on 2026-12-06 and every one smokes a joint (Bowhunter 125 → 135 °F, Ontario OUT OF DOORS
-   160 °F, MatPrat's *røkt elgstek* at 65 °C), so this leaf stays at two sources and logs them as a
-   pointer.
-   The debt they represent is the sibling's: `moose_roast-smoker.md` is a stub and those three sources
-   would fill it. That is another cut's file and is flagged rather than written here.
-3. **Sous vide holds two moose sources and would like a third.** The Norwegian CremaCafe page and the
-   Finnish kettunet page both cook this animal (52–60 °C and 56 °C). The three comparators are now
-   one per tradition — American venison, French roe deer ribs, Swiss roe deer fillet, the last two
-   added on 2026-12-06 when the leaf was found to hold three American cards — so they no longer
-   strain the diversity gate, but a third moose source would still be worth more than any of them.
-   hemmanytt.se, feeders.se, ekomatvin.se, matgleden.no and metsastysjakalastus.fi all publish moose
-   sous-vide and all cook *älgstek* / *hirvenpaisti*, which is `moose_roast`. Swedish, German and
-   Russian searches for a moose **steak** in a bath return nothing new.
-4. Cover Culinary Group A and Group C honestly: Japanese, Chinese and Korean searches were run in
-   language and returned venison (鹿肉) rather than moose; Group C cuisines do not cook *Alces alces*.
-   Both rows are empty and searched, not declared walls.
-5. Decide whether the Finnish salt-cured fillet, given half an hour in a heated smoke box and served
-   cold, is a smoking method or belongs in a curing method of its own; it is the only source in the
-   tree that cooks this cut by curing, and the leaf records it as the odd one out. No source for a
-   separate curing method was found, and the tree has no `curing` slug, so it stays where the source
-   itself puts it.
-### Handover to `moose_roast` — checked 2026-12-06
+| Gap | Status | Evidence |
+|---|---|---|
+| `group_A_absent` | searched-negative | Japanese, Korean and Chinese searches return venison or a Finnish-manner home cook, not a Group A treatment; *Alces alces* is not a Group A meat |
+| `group_C_absent` | searched-negative | no Group C cuisine cooks *Alces alces* |
+| `smoker_leaf_partial` | open | the smoker leaf has 2 records (American, Finnish), below the 4–6-record floor, and 1 numeric pull (54 °C); every further smoked moose recipe found smokes a whole joint for `moose_roast` |
+| `grill_served_figure` | open | grill holds 3 numeric pulls (50–55 °C) and no served figure; three numeric sources with both a pull and a served figure are needed to open consensus |
+| `oven_roast_served_figure` | open | oven roast holds 1 strict numeric source (Gladkokken 55 → 56 °C) and needs two more sources that state both a pull and a served figure |
+| `pan_sear_numeric` | open | pan sear holds 1 numeric pull (52 °C) from the American source; the three Nordic records are non-numeric |
+| `sous_vide_numeric` | open | sous vide holds 0 numeric sources; bath settings are cook targets; only two of its five sources cook moose itself |
+| `cooking_methods_researched` | open | stays 0 because the smoker leaf is below the 4–6-record floor; the other four declared methods have leaves with 4–6 records |
+| `well_done_band` | open | the Finnish and Swedish oven cards give 60–65 °C for well done, but the frontmatter has no `well_done` band; adding one needs target, minimum and maximum values the evidence does not set |
+| `smoker_curing_boundary` | open | the Finnish salt-cured fillet given half an hour in a heated smoke box and served cold is recorded as smoker because the source calls the process smoking and no `curing` method exists in the tree |
 
-This cut has been researched in four consecutive sessions. The list below is what the survey turned up
-that belongs to the **roast** cut and is therefore not filed here; it is written down so the next agent
-does not search it again for `moose_steak`.
+### Remaining uncertainty
 
-- **Smoked joints.** Bowhunter (125 → 135 °F), Ontario OUT OF DOORS (160 °F) and MatPrat's *røkt elgstek*
-  (65 °C) all smoke a whole joint. `moose_roast-smoker.md` is still a stub and these would fill it.
-- **The displaced plank card.** MatPrat's plank steak was replaced by Gladkokken's card in
-  `moose_steak-oven_roast.md` on 2026-12-06, because a second Norwegian source would have broken the
-  one-tradition-per-leaf rule and Gladkokken carried the served figure the cut was missing. The plank
-  recipe itself is unfiled and is a roast-shaped cook.
-- **Sous vide roasts.** feeders.se (*älgstek sous vide*, *tjälknöl på älg med sous vide*, both read
-  2026-12-06), hemmanytt.se, ekomatvin.se, matgleden.no and metsastysjakalastus.fi all publish moose
-  sous vide, and all of them cook *älgstek* / *hirvenpaisti* — the roast, not a steak.
-- **Stews.** Every moose braise found (North Wild Kitchen, NJFF, Tine, Godt, Det glade kjøkken,
-  semiswede, Kotiliesi, Alko) starts from *grytekjøtt*, *lapa*, *bog* or *kulmapaisti*.
-- **Ground moose.** Norma Precision's *moose Salisbury steak* (52 °C pulled, 54 °C served) is made from
-  500 g minced moose and belongs to the ground-moose file, which has its own leaves.
+- **Method comparison:** the oven-roast Estonian card is a cold-served brined cut and its 65 °C pull is a different product from the fillet cards pulled at 55–60 °C; no average is taken.
+- **Sous vide comparators:** three of the five sous-vide records (American venison, French roe deer ribs, Swiss roe deer fillet) are named comparators, not moose; the leaf states this.
+- **Smoker:** the Finnish record is a short smoke on a cure, not a hot-smoked steak; the American record smokes an elk backstrap, a named comparator.
+- **Culinary groups:** Groups A and C remain absent and searched-negative; no source was found in this pass.
+- **Integrity:** earlier records on all five leaves are accepted as written. New records added on 2026-12-19 are Whogrill (grill, Russian, 50–52 °C pull) and Povar.ru (oven roast, Russian, 60 °C pull); the pan-sear, smoker and sous-vide leaves added no record and log their negative searches.
 
-Two searches were closed for **this** cut and should not be repeated: a third moose sous-vide source
-(three sessions, Swedish/Norwegian/Finnish/German/Russian/English, none exists — every further hit cooks
-a roast), and a moose source stating both a pull and a served figure (one found, Gladkokken; no second).
+### Handover to `moose_roast`
 
-### State of the cut — certified 2026-12-06
-
-Five leaves, five traditions at or above the floor, and **nothing left that a search can fix**. Five
-sessions have now covered this cut: four hunted sources and one repaired what the hunting had got wrong,
-and this pass re-fetched all twenty-one cited pages and corrected the last drifts it found (six cards
-whose servings or times the sources do not state, an American comparator whose substitution list had been
-extended with species the page never names, a Finnish card attributed to the wrong byline, a sous-vide
-card cooking for two hours that this file had recorded as one, and an arithmetic slip in the pan-sear
-profile where a 52 °C pull plus 3 °C of carryover was called "medium" when the file's own band makes it
-medium-rare). What remains is structural, and it is written down here so it is not searched again:
-
-- **Consensus cannot open from this corpus.** The analysis gate wants three sources per leaf that state
-  both a pull and a served figure. The cut holds exactly one — Gladkokken, 55 → 56 °C — and the two
-  Nordic traditions that publish this cut publish it by eye, by beading juice and by the clock. A
-  percentage over sources that never measure cannot be manufactured, and the four `## Temperature
-  evidence` sections are the honest record of that.
-- **Groups A and C are empty by fact.** Japanese, Chinese and Korean searches return venison (鹿肉), not
-  moose, and no Group C cuisine cooks *Alces alces*. The rows stay empty and marked as searched.
-- **The smoker leaf is a partial by evidence**, and the three roast-shaped smoked recipes it logged are
-  the sibling cut's collection, not this one's.
-
-### Addendum 2026-12-06 (later the same day) — one gate breach found and fixed
-
-The certification pass above re-read all five leaves for their *figures*. Read instead against the
-source-selection gate, the sous-vide leaf failed it: three of its five sources were American
-(Field & Stream, Anova Culinary, Realtree) where `RECIPE_COLLECTION_TOR.md` allows one source per
-national or regional tradition in a leaf. The two duplicate American cards were removed and replaced
-by the **French** 61°Degrés card (roe deer ribs, 54 °C for 4 h, ice bath, blowtorch or very hot oil)
-and the **Swiss** star chef Markus Ries's roe deer fillet (54 °C for about 45 min, hot-pan sear),
-both fetched and read on 2026-12-06. The leaf now holds five sources in five traditions, and the
-other four leaves (`grill`, `pan_sear`, `oven_roast`, `smoker`) were checked tradition by tradition
-in the same pass and already held one source per tradition. Nothing else in this cut changed: the
-structural walls below stand, and no figure in the corpus gained a served temperature.
-
-**So the next pass should not open this cut again.** The value in `game/moose/` now sits in two other
-files: `moose_roast-smoker.md`, which is still a stub while three fully read sources wait for it, and the
-ground-moose leaves. A sixth pass over `moose_steak.md` would repeat the searches listed above and add
-nothing but words.
+- **Smoked joints.** Bowhunter (125 → 135 °F), Ontario OUT OF DOORS (160 °F) and MatPrat's *røkt elgstek* (65 °C) smoke a whole joint; `moose_roast-smoker.md` now holds six smoked-roast records. The 2026-12-19 re-search found no further steak-shaped smoked source.
+- **Sous vide roasts.** feeders.se, hemmanytt.se, ekomatvin.se, matgleden.no and metsastysjakalastus.fi cook *älgstek* / *hirvenpaisti* sous vide, the roast cut.
+- **Stews and ground moose.** Every moose braise found starts from *grytekjøtt*, *lapa*, *bog* or *kulmapaisti*; minced moose belongs to `ground_moose`.
