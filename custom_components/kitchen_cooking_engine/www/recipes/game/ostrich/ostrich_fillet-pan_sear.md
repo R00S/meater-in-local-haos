@@ -9,16 +9,17 @@ cut_type: Ostrich
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
+culinary_groups: [A, B, C, D]
 -->
 # Ostrich Fillet × Pan Sear — Recipe Temperature Research
 
 ## Cut profile
 
-The ostrich fillet is a lean, fine-grained muscle with almost no intramuscular fat, so pan-searing works best in a very hot, oiled pan that browns the surface quickly. A grey, steaming pan gives a grey, steamed fillet. Cooks treat the fillet like a lean beef tenderloin: bring it to room temperature, sear two to four minutes a side, and stop while the centre is still pink. The sources give a wide range — 52–54 °C in the American guide, 57–58 °C after rest in the Swedish recipe and 63 °C in the British chef's recipe — because the fillet dries quickly above medium.
+The ostrich fillet is a lean, fine-grained muscle with almost no intramuscular fat, so pan-searing works best in a very hot, oiled pan that browns the surface quickly. A grey, steaming pan gives a grey, steamed fillet. Cooks treat the fillet like a lean beef tenderloin: bring it to room temperature, sear two to four minutes a side, and stop while the centre is still pink. The sources give a wide range — 52–54 °C in the American guide, 57–58 °C after rest in the Swedish recipe and 63 °C in the British chef's recipe — because the fillet dries quickly above medium. A South African home-cooking recipe fries the steaks in olive oil with thyme and garlic and judges them by colour.
 
 ## Styckesprofil
 
-Strutsfilén är mager och finfibrig, med nästan inget intramuskulärt fett. Pannstek den därför i en mycket het, oljad panna som bryner ytan snabbt; en ljummen panna ger grått kött. Låt filén bli rumsvarm, bryn två till fyra minuter per sida och ta av den medan mitten är rosa. Källorna ger 52–54 °C i den amerikanska guiden, 57–58 °C efter vila i det svenska receptet och 63 °C i det brittiska kockreceptet — filén torkar snabbt över medium.
+Strutsfilén är mager och finfibrig, med nästan inget intramuskulärt fett. Pannstek den därför i en mycket het, oljad panna som bryner ytan snabbt; en ljummen panna ger grått kött. Låt filén bli rumsvarm, bryn två till fyra minuter per sida och ta av den medan mitten är rosa. Källorna ger 52–54 °C i den amerikanska guiden, 57–58 °C efter vila i det svenska receptet och 63 °C i det brittiska kockreceptet — filén torkar snabbt över medium. Ett sydafrikanskt recept steker skivorna i olivolja med timjan och vitlök och bedömer dem på färgen.
 
 ## Source recipes
 
@@ -109,6 +110,26 @@ Strutsfilén är mager och finfibrig, med nästan inget intramuskulärt fett. Pa
 
 ---
 
+### 5. Mpho Tshukudu / News24 — Juicy pan-fried ostrich steaks (South African)
+**Inspired by**: Mpho Tshukudu, News24, "Juicy pan-fried ostrich steaks"; https://www.news24.com/life/food/recipes/juicy-pan-fried-ostrich-steaks-20251202-0537 (fetched 2026-12-19; published 2025-12-02).
+**Tradition**: South African — **Culinary Group C** (African).
+**Serves**: not stated · **Prep**: not stated · **Cook**: about 4 min · **Rest**: none stated
+
+**Ingredients**
+- 500 g ostrich steaks
+- Sea salt and crushed red, black or mixed peppercorns, to taste
+- 2 tbsp extra-virgin olive oil
+- A few sprigs fresh thyme
+- 1 clove garlic, finely chopped and rested for 10 minutes
+
+**Method**
+1. Coat the ostrich steaks with sea salt and crushed peppercorns.
+2. Gently heat the olive oil, thyme and garlic in a cast-iron pan. When the garlic is fragrant, add the steaks and fry until nicely browned on both sides — about **2 minutes per side** for medium-rare. Do not cook too long or the lean meat dries out.
+3. Insert the probe into the thickest part of the steak. **Pull temperature: not stated by source** — the source uses time and colour. Final serving temperature: **not stated by source**.
+4. Remove the steaks from the pan, season if needed and serve immediately. For medium, the source halves the thickness of the steak before seasoning.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -117,17 +138,20 @@ Strutsfilén är mager och finfibrig, med nästan inget intramuskulärt fett. Pa
 | Great British Chefs (UK, B) | medium | 63 °C inside |
 | Köket.se (Sweden, D) | medium | 57–58 °C after rest |
 | Dacho Farm (Japan, A) | medium-rare to medium | not stated |
+| News24 / Mpho Tshukudu (South Africa, C) | medium-rare to medium | not stated |
 
-Four sources; three are numeric (US, UK, Sweden). The numeric range is **52–63 °C**. The American guide sits at the rare end, the Swedish recipe at 57–58 °C, and the British chef at 63 °C. The spread reflects the fillet's leanness and each cook's tolerance for a firmer centre. `medium_rare` represents the broad common use, with the British source as the medium outlier.
+Five sources; three are numeric (US, UK, Sweden). The numeric range is **52–63 °C**. The American guide sits at the rare end, the Swedish recipe at 57–58 °C, and the British chef at 63 °C. The spread reflects the fillet's leanness and each cook's tolerance for a firmer centre. `medium_rare` represents the broad common use, with the British source as the medium outlier. The Japanese and South African recipes are non-numeric comparators: the Japanese farm uses time and colour, and the South African recipe fries about 2 minutes a side for medium-rare.
 
 ## What makes this method special
-Pan-searing is the direct, high-heat way to cook an ostrich fillet: a hot oiled pan builds a brown crust in minutes while the lean centre stays pink, and the fillet's low fat means the cook has a narrow window before it dries. The American guide rests it tented and pulls at 52–54 °C; the Swedish recipe bastes with thyme butter and rests to 57–58 °C; the British chef cooks 2 minutes a side to 63 °C; and the Japanese farm relies on time and a short rest. All four treat the fillet like lean beef rather than poultry.
+Pan-searing is the direct, high-heat way to cook an ostrich fillet: a hot oiled pan builds a brown crust in minutes while the lean centre stays pink, and the fillet's low fat means the cook has a narrow window before it dries. The American guide rests it tented and pulls at 52–54 °C; the Swedish recipe bastes with thyme butter and rests to 57–58 °C; the British chef cooks 2 minutes a side to 63 °C; the Japanese farm relies on time and a short rest; and the South African home-cooking recipe fries the steaks in olive oil with thyme and garlic for about 2 minutes a side and judges them by colour. All five treat the fillet like lean beef rather than poultry.
 
 ## Summary
-Pan-searing gives ostrich fillet a dark crust and a juicy, rosy centre in about five minutes, which suits its fine grain and low fat. It is a good match for the fillet when the pan is very hot and the cook stops early; the risk is overcooking, because the meat turns dry and liver-like above medium. Rest it briefly and slice across the grain.
+Pan-searing gives ostrich fillet a dark crust and a juicy, rosy centre in about five minutes, which suits its fine grain and low fat. It is a good match for the fillet when the pan is very hot and the cook stops early; the risk is overcooking, because the meat turns dry and liver-like above medium. South African and Japanese cooks pan-fry the steaks with thyme and garlic or with oil over medium heat. Rest it briefly and slice across the grain.
 
 ## Collection status and search log
 
-**Collection complete for the 4–6-source gate** — 4 source recipes from Groups A, B and D; three numeric sources (US, UK, Sweden). `## Temperature consensus` is written over the numeric sources. Searched in English, Swedish, German and Japanese; no Group C pan-sear fillet recipe with full quantities was found in this pass.
+**Collection complete for the 4–6-source gate** — 5 source recipes from Groups A, B, C and D; three numeric sources (US, UK, Sweden). `## Temperature consensus` is written over the numeric sources. A 2026-12-15 pass searched in English, Swedish, German and Japanese and found no Group C pan-sear fillet recipe with full quantities.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-15. Four source recipes with full ingredients and numbered steps; consensus, method description and summary written; the earlier unsourced 54–57 °C profile figures are replaced with the sourced range.", "allowMultiple": false}]
+**2026-12-19 search:** English ("pan-fried ostrich steak South African", "ostrich fillet pan fry south africa braai", "ostrich steak pan seared Moroccan Lebanese recipe"), Afrikaans ("volstruisfilet pan gebraai resep"), Turkish ("ostrich fillet tavada"), Arabic ("ستيك نعام") and French ("filet d'autruche poêlé"). One qualifying Group C source was found and added: Mpho Tshukudu, News24 (South Africa), full quantities, numbered steps, no internal temperature. Other South African candidates were read and rejected as duplicates of the same South African tradition or as incomplete: TASTE / Phillippa Cheifitz "Pan-fried ostrich steaks with ginger and gooseberries" (2013; no internal temperature), Cape Karoo Meat / Tersia de Wet "Ostrich Pepper Fillet" (no internal temperature), Woolworths TASTE "Seared ostrich with griddled pap", southafrica.co.za / David Finlayson "Pan-fried herbed ostrich fillet" (seasonings without quantities), Discovery "Pan-grilled ostrich fillet" PDF (visual guide, not a full text recipe) and The Stellenbosch Collection PDF (no quantities for seasonings, no serving yield). No Turkish, Arabic or French pan-sear ostrich fillet recipe with full quantities and numbered steps was found; the eCook meal-kit cards ("Moroccan ostrich fillet bowl", "Harissa ostrich fillet") were rejected as meal-kit marketing cards without a named author, and cookgem.com, ostrichpro.com and theroasteddad.com as unnamed or blog sources repeating the American tradition.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-15; fifth source added 2026-12-19. Five source recipes with full ingredients and numbered steps; consensus, method description and summary written; the earlier unsourced 54–57 °C profile figures are replaced with the sourced range.", "allowMultiple": false}]
