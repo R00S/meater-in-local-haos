@@ -6,6 +6,7 @@ name: Kangaroo Steak × Grill
 category: game
 meat: kangaroo
 cut_type: Kangaroo
+culinary_groups: [A, B]
 -->
 # Kangaroo Steak × Grill — Recipe Temperature Research
 
@@ -16,14 +17,16 @@ crust on the outside in two to three minutes, which is all the cooking a 2 cm st
 can take before it tightens. The Australian sources treat the barbecue as the default cooking
 appliance rather than a weekend special — one of them opens by pointing out that grilling
 kangaroo is bound up with national barbecue culture — and they all preheat hard, oil the grates,
-and cook in minutes.
+and cook in minutes. A Korean source treats the same lean rump differently: sliced thin, marinated
+overnight in a bulgogi-style sauce and grilled fast on a barbecue.
 
-The numeric evidence on this leaf is **weaker than on the pan**: none of the three records
-publishes an internal temperature. What they do publish is grate temperature (**375–400 °F /
-190–200 °C**) and three different timings (2–3 min/side; 3–4 min/side; 40 min indirect + 3 min/side
-for a whole smoked fillet). The one number that would matter — the pull temperature — is absent,
-which is why the cut's band has to be carried by the pan-sear leaf's 50–52 °C citation and by
-generic game guidance.
+Seven records sit on the leaf: six Australian and one Korean. Three of them publish an internal
+temperature — **Auspit** pulls at **52 °C** with **55 °C** as the ceiling, **Man Law BBQ** sets
+**65 °C for medium** and **71 °C for well done**, and **Australian Meats** pulls at **57 °C** for
+medium-rare. The other four publish grate or method cues instead: Grillhound's grate temperature
+(375–400 °F / 190–200 °C), an indirect smoke followed by a direct sear (Craig Cooks), a timing of
+3–4 min/side with a 10-minute rest (K-ROO) and about 5 minutes on the barbecue for the marinated
+Korean bulgogi.
 
 ## Styckesprofil
 
@@ -140,20 +143,117 @@ grate temperature, which is flagged rather than filled in.*
 
 ---
 
-## Temperature summary
+### 6. My Korean Kitchen (Korean) — Korean Style Kangaroo Meat BBQ (bulgogi)
+**Inspired by**: https://mykoreankitchen.com/kangaroo-meat-bulgogi-bbq/ (fetched 2026-12-19). My Korean Kitchen, by Sue Pressey, published 2013-01-26, updated 2022-08-03. Korean barbecue tradition — **Culinary Group A** (East Asian) source; the cook adapted her beef bulgogi recipe for kangaroo rump.
+**Serves**: 2–3 · **Prep**: overnight marinade (the author marinated 32 h) + 30 min tempering · **Cook**: about 5 min
 
-| Source | Published target | Grate / setup | Timing | Tradition |
-|--------|------------------|---------------|--------|-----------|
-| Grillhound | **none** | 375–400 °F (190–200 °C), medium-high | 2–3 min/side | Australian |
-| Craig Cooks (KIA recipe) | **none** | indirect with hickory smoke, then direct | 40 min + 3 min/side | Australian |
-| K-ROO | **none** | medium-high barbecue | 3–4 min/side, rest 10 min | Australian |
-| Man Law BBQ | **65 °C medium / 71 °C well done** | 225 °C (450 °F) seal, then 160 °C (320 °F) | turn when moisture pools | Australian |
-| Auspit | **52 °C pull, 55 °C ceiling** | spit over the fire, probe constantly | minutes | Australian |
+**Ingredients**
+- 500 g kangaroo rump steak, thinly sliced
+- A dash of sesame oil
+- 5 dried bay leaves
+- Marinade: 4½ tbsp soy sauce, 2 tbsp dark brown sugar, 2 tbsp rice wine, 40 g grated onion, 60 g grated apple, 1 tbsp minced garlic, 5 g minced ginger, 10 whole black peppercorns
 
-**Conclusion for this leaf:** five Australian sources, and the numbers only arrived in December 2026. Two of the five publish
-an internal temperature, and they sit **13 °C apart** — Auspit's 52 °C pull against Man Law's 65 °C medium. That is not a
-measurement disagreement but a definition one: Auspit is cooking to a medium-rare centre and calls 55 °C the ceiling, while
-Man Law is describing the same meat against a beef scale on which 65 °C reads medium. The technique consensus is still the
-durable part — preheat hard, oil the grates, cook in minutes, rest — and the leaf's new figures now make the cut's 52–57 °C
-band defensible from Australian sources rather than from a citation alone. All five records are Australian, so the
-distinct-tradition row stays open.
+**Method**
+1. Rinse the meat in cold water and pat it dry with kitchen paper.
+2. Blend the marinade ingredients with a hand mixer. Put the meat in a sealable container, add the marinade and mix thoroughly; lay the bay leaves on top, cover and refrigerate overnight.
+3. Take the meat out 30 minutes before cooking, add a dash of sesame oil and mix well.
+4. Cook the meat on a barbecue, about 5 minutes (the author notes the typical recommendation for kangaroo is about 1 minute per side).
+5. **Pull temperature: not stated by source.** The cook says the meat stayed tender even when cooked close to well done, and notes the general advice to cook kangaroo no more than medium-rare. Final serving temperature: **not stated by source**.
+
+*Internal temperature: none published. This is the only record on the leaf from a Group A kitchen, and
+the only one that marinates thinly sliced rump overnight and grills it in about five minutes.*
+
+---
+
+### 7. Australian Meats (Australia) — Paroo Kangaroo with Street BBQ Brazilian Asado Rub and Grilled Green Sauce
+**Inspired by**: https://australianmeats.com.au/blogs/recipes/paroo-kangaroo-with-street-bbq-brazilian-asado-rub-grilled-green-sauce (fetched 2026-12-19). Australian Meats, by Rachael Trott, published 2024-06-04. Australian contemporary barbecue tradition — **Culinary Group B** source.
+**Serves**: 2–3 · **Prep**: 10 min + 1 h at room temperature · **Cook**: 15 min · **Rest**: 5 min
+
+**Ingredients**
+- 1 × 500 g pack Paroo kangaroo striploin
+- Street BBQ Brazilian Asado rub, to season (quantity not stated)
+- 120 ml extra-virgin olive oil
+- 4 spring onions · 2 habanero chillies
+- 2 cups mixed chopped dill, coriander, parsley and mint
+- 1 tbsp capers
+- Juice of 1 lemon
+
+**Method**
+1. Pat the striploin dry, cover it and leave it on the bench for about 1 hour to come to room temperature.
+2. Fire up a barbecue to hot. Lightly oil both sides of the striploin, season both sides with the Asado rub and let it stand 5 minutes.
+3. Lightly oil both sides again and place on the barbecue. Cook each side 4–7 minutes or until the internal temperature reaches 57 °C.
+4. For the green sauce, char the spring onions lightly and cook the chillies until soft; chop them roughly with the herbs and capers, season with more Asado rub, add the lemon juice and mix in the oil to a dressing.
+5. Insert the probe into the thickest part of the striploin. **Pull at 57 °C** (135 °F) for medium-rare. Rest 5 minutes. Final serving temperature: **not stated by source** after the rest.
+6. Carve the kangaroo, spoon the green sauce into a bowl, add the carved meat and spoon the rest of the sauce over.
+
+*Internal temperature: **57 °C pull**, the author's own medium-rare target. It is the third
+Australian source on the leaf to publish an internal figure, after Auspit's 52 °C pull and
+55 °C ceiling and Man Law BBQ's 65 °C medium / 71 °C well done.*
+
+---
+
+## Temperature consensus
+
+| Tradition | Preferred doneness name | Final serving temp |
+|-----------|------------------------|--------------------|
+| Australia — Auspit | medium-rare | 52 °C pull, 55 °C ceiling; final not stated |
+| Australia — Man Law BBQ | medium | 65 °C medium / 71 °C well done; final not stated |
+| Australia — Australian Meats | medium-rare | 57 °C pull; final not stated |
+
+### Non-numeric comparators
+
+- **Grillhound (Australia, B)** — `**Pull temperature: not stated by source.**` Grate 375–400 °F (190–200 °C), 2–3 min/side; "Rest before serving."
+- **Craig Cooks / KIA recipe (Australia, B)** — `**Pull temperature: not stated by source.**` 40 min indirect over hickory smoke, then 3 min/side direct; "a bit crispy on the outside and tender in the middle."
+- **K-ROO (Australia, B)** — `**Pull temperature: not stated by source.**` 3–4 min/side "for medium rare", rest 10 min under foil.
+- **My Korean Kitchen (Korean, A)** — `**Pull temperature: not stated by source.**` About 5 min on the barbecue; the author cooked it "close to well done" and found it tender, and notes the general advice not to cook kangaroo past medium-rare.
+
+Seven sources; three are numeric (all Australian Group B) and the other four are non-numeric comparators. The numeric
+sources state pull or target temperatures of **52 °C, 57 °C, 65 °C and 71 °C**, with a final serving temperature stated by
+none of them. The cut's `medium_rare` band (52–57 °C) matches Auspit's 52 °C pull and Australian Meats' 57 °C target;
+Man Law's 65 °C medium sits above the cut's 57–63 °C medium band and 71 °C sits in the well-done range. Auspit and Man
+Law are **13 °C apart** at the medium point because they define doneness differently — Auspit describes a medium-rare
+centre and calls 55 °C the ceiling, while Man Law measures the same meat against a beef scale where 65 °C reads medium.
+The numeric sources are not averaged. `medium_rare` best represents the broadest common use, and the Korean source is a
+non-numeric comparator.
+
+## What makes this method special
+
+Grilling gives kangaroo steak a fast, smoky brown crust from direct contact with a hot oiled grate while the very lean
+centre stays pink. Because the meat has almost no fat to slow heat transfer or baste the surface, the cook is short and
+the window between browned and dry is narrow. The Korean bulgogi-style source shows a second route to the same result:
+thin slices marinated overnight and grilled for a few minutes, where the marinade holds moisture. One Australian record
+treats the meat differently, with a long indirect smoke and a short direct finish.
+
+## Summary
+
+Grilling gives kangaroo steak a quick browned crust and keeps the centre pink when the grate is hot and the cook stops
+early. It suits this lean cut because a short cook avoids drying, but the meat turns tough if it stays on too long.
+Skewers and thin strips cook even faster than a whole steak, and a short rest before slicing lets the juices settle.
+
+## Collection status and search log
+
+**Collection complete for the 4–6-source gate** — 7 source recipes (six Australian, **Culinary Group B**; one Korean,
+**Culinary Group A**); three numeric sources (Auspit 52/55 °C, Man Law 65/71 °C, Australian Meats 57 °C), so
+`## Temperature consensus` is written over the three numeric sources. The leaf has one record more than the 4–6 floor
+because two added records fill the Group A and numeric-source gaps at the same time; earlier records are kept as
+written. Record 7 lists the Asado rub "to season" without a quantity, and record 6 lists "a dash" of sesame oil, both
+as the source prints them.
+
+Negative searches on 2026-12-19, in-language: Swedish (*känguru stek grilla recept temperatur*, *grillad känguru*;
+checked doftochsmak.se and linsalusen.se), Norwegian (*kenguru stek grill oppskrift*; edelsmatvin.blogspot.com is
+pan-fried), Danish (*kænguru steak grill opskrift temperatur*), Finnish, Russian (*кенгуру стейк гриль рецепт*),
+Indonesian (*resep bakar daging kangguru*), Japanese (*カンガルー ステーキ グリル レシピ 温度*, *カンガルー 焼肉 バーベキュー*;
+wholemeat.jp is pan-fried), South African English (*kangaroo braai recipe South Africa*; no kangaroo braai recipe at
+afrifoodnetwork.com or taste.co.za), German (*känguru steak grillen rezept*). No Group C or Group D grill recipe
+qualified; no second Group A recipe qualified.
+
+Rejected or not counted: **ichkoche.at** (Austrian book recipe by Adi Bittermann & Adi Matzek, 58 °C core, direct and
+indirect grill, 250–280 °C — the page prints only the book reference and no ingredient list or quantities, so it is not
+a full record); **bbqpit.de** (German, Thorsten Brandenburg, 55 °C pull after direct sear and 7–8 min indirect — the
+ingredients have no quantities); **linsalusen.se** (Swedish blog, no quantities and no temperature);
+**doftochsmak.se** (Swedish blog, grilled kangaroo but no meat quantities, no numbered steps and no temperature);
+**STOV BBQ** (Australian sandwich recipe, no named author and loose quantities); **madguru.dk** (pan-sear method, not
+grill); **grillfuerst.ch / grillfuerst.de** (temperature charts, not recipes).
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-19. Seven source recipes with ingredients and numbered steps; consensus
+> written over three numeric sources; method description, summary, search log and `culinary_groups: [A, B]` added.

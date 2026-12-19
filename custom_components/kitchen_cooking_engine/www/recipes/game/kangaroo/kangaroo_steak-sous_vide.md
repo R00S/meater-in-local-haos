@@ -9,9 +9,21 @@ cut_type: Kangaroo
 rest_time_min: 3
 rest_time_max: 10
 carryover_temp_c: 1
+culinary_groups: [B]
 -->
 
 # Kangaroo Steak × Sous Vide — Recipe Temperature Research
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `game` |
+| Cut type folder | `kangaroo/` |
+| Cut slug | `kangaroo_steak` |
+| Method slug | `sous_vide` |
+| File | `kangaroo_steak-sous_vide.md` |
+| Full path | `www/recipes/game/kangaroo/kangaroo_steak-sous_vide.md` |
 
 ## Cut profile
 
@@ -154,7 +166,7 @@ the meat is already cooked long before the collagen has softened.*
 cook calls the result "perhaps a little over done" and says "next time I will try cooking to 60 °C". It is the only
 fetched account of what happens to kangaroo above the 55 °C ceiling Auspit sets.*
 
-## Temperature summary
+## Temperature consensus
 
 | Source | Bath temperature | Time | Sear | Rest |
 |--------|------------------|------|------|------|
@@ -169,11 +181,62 @@ fetched account of what happens to kangaroo above the 55 °C ceiling Auspit sets
 Australian kitchens sit — **54 °C to 60 °C**, which agrees with Auspit's 52 °C pull and 55 °C ceiling from the grill leaf.
 The two US pages hold the meat 4–6 °C lower and shorter, and the one cook who went to 63 °C called it overdone. The
 technique is uniform across all six: seal, hold, dry the surface, sear hard for half a minute to three minutes, rest, slice
-across the grain.
+across the grain. The 48–63 °C spread is a disagreement between kitchens, recorded as published and **not averaged**;
+these figures are water-bath settings, not probe targets.
 
-> ⚠️ **Gate notice** — six records, so the count row is met, but every one of them is **Culinary Group B** (US, US, UK, AU,
-> AU, UK), so the distinct row stays open. A sous vide kangaroo record from a Group A, C or D kitchen was searched for on
-> 2026-12-14 and not found.
+## Summary
+
+Six full recipe records, all Group B (US ×2, UK ×2, AU ×2), so the count row is met but the distinct-tradition row is open.
+All six publish a water-bath temperature and time (**48 °C / 2 h**, **50 °C / 2 h**, **54 °C / 90 min**, **55 °C / 6 h**,
+**60 °C / 12 h or 30 min**, **63 °C / 3 h**); none states a probe target or final serving temperature, so the bath setting
+is the cook target. The Australian professional kitchens sit at **54–60 °C**, the two US pages at 48–50 °C, and the one
+UK cook who went to 63 °C called the result slightly overdone. Searches on 2026-12-19 in Japanese, Chinese, Korean,
+Indonesian/Malay, Swedish, Norwegian, Danish, Finnish, Polish, Russian, German, Arabic, Turkish and South African terms
+found no qualifying Group A, C or D sous-vide kangaroo steak recipe.
+
+> ⚠️ **PARTIAL RESEARCH — DOES NOT CONFORM TO TOR.** Six full recipe records with ingredients and numbered methods,
+> so the count row is met; every one is Group B, so the distinct-tradition row stays open. All six give water-bath
+> temperature and time but none gives an internal probe or final serving temperature. No Group A, C or D source was
+> found on 2026-12-14 or 2026-12-19.
+
+## Collection status and search log
+
+- **Edited 2026-12-19.** Six records counted: Anova Culinary (US, 48 °C / 2 h), Simply Meat Smoking (US, 50 °C / 2 h),
+  The Gordon / TAFE NSW (AU, 54 °C / 90 min), Dom in the Kitchen (UK, 55 °C / 6 h), Daniel Ridgeway / *Roo Cipes*
+  (AU, 60 °C / 12 h and 30 min), The Crazy Kitchen (UK, 63 °C / 3 h). All fetched 2026-12-14; earlier records left as written.
+- **Searched 2026-12-14 (English and source languages):** no Group A, C or D sous-vide kangaroo record found.
+- **Searched 2026-12-19 (Japanese, Indonesian, Chinese, Korean, Thai, Vietnamese, Hindi/English, Swedish, Danish,
+  Norwegian, Polish, Russian, German, Arabic, Turkish, South African, English):** *sous vide kangaroo steak recipe
+  Indonesian Japanese South African Swedish*; *sous vide kangaroo steak kängurubiff recept*; *sous vide känguru OR
+  kænguru OR kenguru OR kangur steak*; *sous vide kangaroo South African OR Moroccan OR Turkish OR Lebanese OR Egyptian OR
+  Nigerian*; *カンガルー 低温調理 OR 真空調理 レシピ 時間 温度*; *"kangaroo" "sous vide" Japanese recipe カンガルー 低温調理
+  レシピ*; *"sous vide" kangaroo fillet recipe Chinese OR Korean OR Thai OR Vietnamese OR Indian*; *"sous vide" kangaroo
+  recipe Japanese yuzu miso OR ponzu OR tataki 低温調理*. No qualifying Group A, C or D full recipe found.
+- **Fetched and read (2026-12-19), logged but not counted:**
+  - Medium / Daisuke Maki, *カンガルー肉をanovaでやる* (2017-09-16, Japanese cook) — Japanese (Group A) home account:
+    **57 °C for 2 hours** in an Anova, served with demiglace sauce. No ingredient quantities and no numbered steps, so it is
+    a cook log, not a full recipe record.
+  - note.com / 竹谷隆司 (Ryuji Takeya), *【たべもののこと】カンガルーのロースト（その２）* (2023-11-05, Japanese chef) —
+    essay on low-temperature cooking of kangaroo for a restaurant menu; no quantities and no numbered steps.
+  - Cookidoo / Thermomix, *Sous vide kangaroo with rosemary* (r554107 / r562501), Polish and Australian sites — the recipe
+    is the Group B Thermomix Australia/New Zealand collection recipe translated onto other language sites; method steps
+    are behind a free-account login and no bath temperature is visible in the page text. Not counted; tradition is
+    Australasian, not Polish.
+  - Foodfreaks.dk, *Sous vide tider på vildtkød og specialkød* — Danish (Group D) temperature/time chart only
+    ("Kænguru Steaks 1 cm tykke 56° – 2 timer"); no ingredients or steps, so not a recipe record.
+  - Stefan's Gourmet Blog, *Kangaroo Tataki with Ponzu Dressing* (2024-11-15) — Japanese-inspired tataki; the method is
+    searing/slicing, not sous vide, and the blog is not a Group A kitchen; belongs to no leaf here.
+- **Culinary groups represented:** B (US ×2, UK ×2, AU ×2). Groups A, C and D absent.
+
+## Limits
+
+- Six counted records; the distinct-tradition gate is open (every record is Group B).
+- No source states an internal probe target or final serving temperature; the 48–63 °C figures are water-bath settings,
+  not probe targets, so the leaf cannot supply a probe-temperature consensus.
+- No qualifying sous-vide source outside Group B was found after searching on 2026-12-14 and again on 2026-12-19 in
+  Japanese, Indonesian/Malay, Chinese, Korean, Thai, Vietnamese, Swedish, Danish, Norwegian, Finnish, Polish, Russian,
+  German, Arabic, Turkish and South African terms; the gap is recorded, not filled.
+- Groups A, C and D are absent.
 
 ### Records fetched and not used
 
