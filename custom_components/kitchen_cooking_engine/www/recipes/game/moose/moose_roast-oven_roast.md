@@ -6,6 +6,7 @@ name: Moose Roast × Oven Roast
 category: game
 meat: moose
 cut_type: Moose
+culinary_groups: [B, D]
 rest_time_min: 15
 rest_time_max: 30
 carryover_temp_c: 6
@@ -20,11 +21,13 @@ dries while the centre is still cold. Every source in this leaf solves that the 
 (100–160 °C) and a covered or liquid-lined vessel — so "oven roast" here means a semi-dry roast in a pan full
 of water, wine or cream, not a free-standing roast on a rack.
 
-What the temperature data shows is a much wider spread than any braise: the sources pull between 58 and 70 °C,
-and the spread is cultural rather than technical. Finnish and Swedish game kitchens serve moose *rose*
-(58–62 °C), the Norwegian tradition calls 65 °C medium and 70 °C fully cooked, and the German cream-braised
-version sits at 62–68 °C. A probe user needs to decide which tradition they are cooking before choosing a
-target, because the same roast is "done" across a 12-degree band.
+What the temperature data shows is a much wider spread than any braise: the four European sources pull between
+58 and 70 °C for sliceable roasts, and the US Dutch-oven recipe goes to 77 °C when the cook wants shreddable
+meat. The spread is cultural rather than technical. Finnish and Swedish game kitchens serve moose *rose*
+(58–62 °C), the Norwegian tradition calls 65 °C medium and 70 °C fully cooked, the German cream-braised
+version sits at 62–68 °C, and the US recipe gives 63 °C as the minimum and 77 °C for pulled meat. A probe
+user needs to decide which tradition they are cooking before choosing a target, because the same roast is
+"done" across a 19-degree band.
 
 Carryover is larger than in a lidded braise: the roast leaves a 100–160 °C oven and rests uncovered, and 5–8 °C
 of climb is normal over a 20-minute rest on a 1.2–2 kg piece. Probe from the thick end into the centre of the
@@ -36,7 +39,8 @@ Ugnsrostning är den metod de nordiska köken faktiskt använder på en älgstek
 1–3 % fett ger ingen buffert mot ugnsluften. Alla källor här löser det likadant — låg ugn (100–160 °C) och en
 form med vatten, vin eller grädde. Spridningen i temperatur är stor: finska och svenska viltskök serverar
 älgen rosa (58–62 °C), den norska traditionen kallar 65 °C medium och 70 °C genomstekt, och den tyska
-gräddbräserade varianten ligger på 62–68 °C. Eftervärme 5–8 °C på en ostekt stek under 20 minuter.
+gräddbräserade varianten ligger på 62–68 °C. Den amerikanska grytsteken anger 63 °C som minimum och 77 °C
+för att dra isär köttet. Eftervärme 5–8 °C på en ostekt stek under 20 minuter.
 
 ## Source recipes
 
@@ -152,6 +156,39 @@ gräddbräserade varianten ligger på 62–68 °C. Eftervärme 5–8 °C på en 
 
 ---
 
+### 5. US — Moose Roast With Gravy (inspired by Laura Ascher, Cast Iron Skillet Cooking)
+**Inspired by**: https://www.castironskilletcooking.com/moose-roast (fetched 2026-12-19). Cast Iron Skillet Cooking (US), recipe by Laura Ascher, published 2023-11-16, updated 2026-12-01, 5/5 from 8 votes. US home-cooking tradition — **Culinary Group B** source.
+**Serves**: 8 · **Prep**: 10 min · **Cook**: 3 h · **Rest**: 30 min
+
+**Ingredients**
+- 3 lb (1.36 kg) boneless moose roast
+- 2 tbsp olive oil
+- 1 tsp sea salt
+- ½ tsp ground black pepper
+- ½ tsp dried thyme
+- ½ tsp dried minced garlic
+- ½ tsp dried minced onion
+- 2 cups beef broth
+- ¼ cup soy sauce
+- 1 tbsp Worcestershire sauce
+- 1 onion, cut into large pieces
+- 4–5 carrots, peeled and cut into thirds
+- 2 medium potatoes, chopped
+- About 1/8 cup flour, for the optional gravy
+
+**Method**
+1. Preheat the oven to **300 °F (149 °C)**. Coat the roast in olive oil, then combine the salt, pepper, thyme, garlic and onion and rub the mixture over the meat.
+2. Heat a Dutch oven and sear the roast on all sides, 1–2 minutes per side, until a thick crust forms; remove the roast.
+3. Layer the onion in the bottom of the Dutch oven, set the roast on top and arrange the carrots and potatoes around it. Whisk the broth, soy sauce and Worcestershire together and pour over the roast.
+4. Cover the pot and bake at **300 °F** for **3 hours**. The page says to remove the roast a degree or two before the desired internal temperature is reached.
+5. Insert an instant-read thermometer into the centre of the roast. **Pull at 63 °C** (145 °F) as the minimum, or **77 °C** (170 °F) for shredding — the page gives 145 °F as the minimum internal temperature and says the author cooked this roast to 170 °F because that is "perfect for shredding the meat."
+6. Rest **30 minutes** before carving and serving. Final serving temperature: **not stated by source**.
+7. For the optional gravy, remove the roast and vegetables, leave about 2 cups of broth in the pot, simmer on the stove, whisk in about 1/8 cup flour and cook until thickened.
+
+*Internal temperature: the page gives **145 °F (63 °C)** as the minimum and **170 °F (77 °C)** as the author's own shredding target; it gives no final serving temperature, and the 30-minute rest is unmeasured.*
+
+---
+
 ## Temperature consensus
 
 | Tradition | Source | Oven | Pull temperature | Final serving temp |
@@ -160,12 +197,17 @@ gräddbräserade varianten ligger på 62–68 °C. Eftervärme 5–8 °C på en 
 | Swedish | Svensk Jakt, *Klassisk älgstek* | 80 °C fan / 100 °C | **60–62 °C** | 63–66 °C |
 | Norwegian | Godt.no / Opplysningskontoret for egg og kjøtt | 125 °C, open dish with water | **65 °C** medium / 70 °C fully cooked | 68 °C |
 | Finnish | Annika Elomaa, Meillä kotona | 125 °C, open dish, basted | **58–60 °C** pink / 64 °C cooked through | 61–63 °C |
+| US | Cast Iron Skillet Cooking, *Moose Roast With Gravy* | 300 °F (149 °C), lidded Dutch oven | **63 °C / 145 °F** minimum or **77 °C / 170 °F** for shredding | not stated |
 
-The spread is **58–70 °C**, and it is not a disagreement about physics — it is four traditions drawing the
-line differently on the same lean meat. The Finnish and Swedish targets (58–62 °C) are the lowest and would be
-called rare on any beef scale; the Norwegian 65 °C is what most of Europe calls medium; the German 62 °C sits
-between them. Oven temperature varies by 60 degrees (100 °C to 160 °C) and has no visible effect on the
-target — it only sets the time, from 1.5 hours to 2.5.
+The full observed range across the five numeric sources is **58–77 °C**: 58–70 °C for the four European
+records, plus the US Dutch-oven recipe's 145 °F (63 °C) minimum and 170 °F (77 °C) shredding target. It is not
+a disagreement about physics — it is five traditions drawing the line differently on the same lean meat. The
+Finnish and Swedish targets (58–62 °C) are the lowest and would be called rare on any beef scale; the
+Norwegian 65 °C is what most of Europe calls medium; the German 62 °C sits between them; and the US target is
+either a 63 °C minimum or 77 °C for pulled meat. Oven temperature varies from 100 °C to 160 °C
+(the US Dutch oven runs at 149 °C) and has no visible effect on the target — it only sets the time, from 1.5
+hours to 3. The cut's `medium_rare` 54 °C default is below every numeric source in this leaf, whose lowest
+pull figure is 58 °C.
 
 Two practical notes that only appear in the sources: the Swedish recipe uses a *fan* oven at 80 °C, which is
 the lowest setting in this leaf and relies on the roast's own thermal mass to finish; and the Finnish recipe
@@ -177,19 +219,46 @@ on the carryover you will see at the probe.
 Oven roasting with a liquid-lined dish is a hybrid: the meat surface is in air, so it browns and concentrates,
 but the pan sits in water, wine or cream, so the air in the oven is humid and the roast does not desiccate.
 For a 1–3 % fat cut that humidity is the difference between a sliceable roast and a dry one. The other
-structural point is heat transfer: at 100–125 °C the oven is barely above the target internal temperature, so
+structural point is heat transfer: at 100–160 °C the oven is barely above the target internal temperature, so
 the roast approaches its pull point asymptotically — the last three degrees take as long as the first thirty,
 which is why every source tells you to use a thermometer rather than a clock.
 
 ## Summary
 
-Four oven-roast traditions pull a moose roast between 58 and 70 °C, and the 12-degree spread is cultural, not
-technical: Finnish and Swedish game kitchens serve it pink at 58–62 °C, the Norwegian source calls 65 °C medium
-and 70 °C fully cooked, and the German cream-braised version sits at 62–68 °C. Oven temperature varies from
-100 °C to 160 °C with no effect on the target — only on the time. Every source agrees on the technique (low
-oven, liquid in the pan, thermometer mandatory) and on nothing else.
+Five oven-roast traditions pull a moose roast across a wide band, and the spread is cultural, not technical:
+Finnish and Swedish game kitchens serve it pink at 58–62 °C, the Norwegian source calls 65 °C medium and 70 °C
+fully cooked, the German cream-braised version sits at 62–68 °C, and the US Dutch-oven recipe gives 63 °C as the
+minimum and 77 °C for shredding. Oven temperature varies from 100 °C to 160 °C with no effect on the
+target — only on the time. Every source agrees on the technique (low oven, liquid in the pan, thermometer
+mandatory) and on nothing else. The cut's 54 °C medium-rare default is below all five sources, so the cook
+must choose a tradition before probing.
 
-> ⚠️ **TOR compliance note** — four sources, four traditions (German, Swedish, Norwegian, Finnish), all four
-> fetched 2026-10-27 and cited by URL, full quantities, numbered steps and a probe step in each. This file
-> replaces three earlier records whose citations were a category page and a web-search summary, and an
-> invented "Temperature summary" table that no source supported.
+## Collection status and search log
+
+**Collection complete for the 4–6-source gate** — five source recipes (German **B**, US **B**, Swedish **D**,
+Norwegian **D**, Finnish **D**); five numeric sources, so `## Temperature consensus` is written over all five.
+No non-numeric comparators. Earlier records are kept as written. Verification limit: the four earlier records
+do not carry individual fetch dates; the leaf's TOR compliance note records 2026-10-27 as their fetch date,
+and they were not re-fetched on 2026-12-19. The new US record was fetched 2026-12-19.
+
+Searches on 2026-12-19, in-language: Swedish (*älgstek ugn recept*), Norwegian (*elgstek ovn oppskrift*),
+Finnish (*hirvipaisti uuni resepti*), French (*rôti d'orignal au four recette*), Russian (*запеченная
+лосятина в духовке рецепт*) and English (*moose roast oven recipe*). The English query returned the US Cast
+Iron Skillet Cooking record added as record 5. These searches returned no Group A or Group C source; the cut
+records both groups as searched-negative.
+
+Rejected or not counted: **sail.ca** (French-Canadian stuffed rolled moose roast, 2021; prints 140 °F / 62 °C
+but its step 8 says to wait for that temperature and step 9 then says to cook 90 minutes, so the stopping
+point is contradictory, and several ingredients are unquantified); **lecamp.tv** (Quebec chef Frédéric Cyr,
+*Rôti d'orignal*; full ingredients and steps but no internal temperature, no probe step and no doneness cue
+beyond 15 minutes per 454 g); **newscancook.com** (Andreas Viestad, Norwegian roast at 140 °F / 60 °C; same
+Norwegian tradition as the existing Godt.no record, so it fails the distinct-tradition rule);
+**all-about-moose.com** (oven-baked moose roast page has no quantities or full numbered recipe); and
+Swedish/Finnish results (*swedishwild.com*, *hemmanytt.se*, *receptladan.se*, *elsaskantin.se*,
+*kokaihop.se*, *recepten.se*, *sweetfoodomine.com*) that repeat the Swedish or Finnish traditions already
+present.
+
+> ⚠️ **TOR compliance note** — five sources, five traditions (German, Swedish, Norwegian, Finnish, US); four
+> fetched 2026-10-27 and the US record fetched 2026-12-19, all cited by URL with full quantities, numbered
+> steps and a probe step in each. This file replaces three earlier records whose citations were a category
+> page and a web-search summary, and an invented "Temperature summary" table that no source supported.

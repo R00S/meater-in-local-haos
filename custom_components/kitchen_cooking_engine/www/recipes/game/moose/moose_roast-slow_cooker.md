@@ -6,6 +6,7 @@ name: Moose Roast × Slow Cooker
 category: game
 meat: moose
 cut_type: Moose
+culinary_groups: [B]
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 3
@@ -16,7 +17,7 @@ carryover_temp_c: 3
 ## Cut profile
 
 The slow cooker is the one method on this cut that abandons the steak targets entirely. An oven roast pulls a moose haunch
-at 58–70 °C; a slow cooker holds it at 88–96 °C for eight hours and serves it shredded. That is not a contradiction — it is a
+at 58–77 °C; a slow cooker holds it at 91–96 °C for several hours (5–10 hours in the timed records) and serves it shredded. That is not a contradiction — it is a
 different dish. The lean, finely-fibred haunch will not hydrolyse into pulled meat at 65 °C, and the slow cooker is the only
 appliance in a home kitchen that can hold a wet 90 °C environment unattended for a working day.
 
@@ -27,7 +28,7 @@ exposed top braises in steam instead of boiling.
 
 ## Styckesprofil
 
-Slow cooker på älgstek lämnar biffemperaturerna helt: här hålls steken i 88–96 °C i åtta timmar och serveras riven. Den
+Slow cooker på älgstek lämnar biffemperaturerna helt: här hålls steken i 91–96 °C i flera timmar (5–10 timmar i de recept som anger tid) och serveras riven. Den
 magra bakdelen blir inte gaffelmör vid 65 °C, och långkokaren är det enda hemma-apparat som klarar en blöt, jämn värme en
 hel arbetsdag utan tillsyn. Bryn steken först i panna — långkokaren kan inte skapa yta — och lägg grönsaker under köttet så
 att steken ångar i stället för att koka. Mät i den tjockaste delen mot slutet.
@@ -96,7 +97,7 @@ att steken ångar i stället för att koka. Mät i den tjockaste delen mot slute
 4. Cook on **LOW: 7–8 h for 2–3 lb, 8–9 h for 3–4 lb, 9–10 h for 4–5 lb**. Keep the lid on for the first 6 hours.
 5. **An instant-read thermometer should read 195–205 °F (91–96 °C)** in the thickest part, with a fork twisting through with almost no resistance. Rest 15 minutes, then thicken the liquid with the cornstarch slurry.
 
-*Internal temperature: **195–205 °F / 91–96 °C** — by far the highest figure on this cut, and the only fetched record that\nnames the collagen-breakdown range rather than a doneness preference. The page's cook's note is also the leaf's best\nbutchery point: take the outer silverskin off (it never breaks down and squeezes the roast), but leave the internal seams,\nwhich are what melt.*
+*Internal temperature: **195–205 °F / 91–96 °C** — by far the highest figure on this cut, and the only fetched record that names the collagen-breakdown range rather than a doneness preference. The page's cook's note is also the leaf's best butchery point: take the outer silverskin off (it never breaks down and squeezes the roast), but leave the internal seams, which are what melt.*
 
 ---
 
@@ -113,9 +114,9 @@ att steken ångar i stället för att koka. Mät i den tjockaste delen mot slute
 1. Heat the oil in a large skillet over medium-high, brown the roast on all sides and transfer it to a slow cooker.
 2. Add the onion soup mix and apple juice, cover and cook on low until tender.
 
-*Internal temperature: **none published**, and the page prints no timing beyond "low" — the shortest record on the leaf. It is\nincluded because apple juice and a soup-mix envelope is a genuinely different braise liquid from the wine, mead and stock of\nthe other three, and it is the only 4 lb record.*
+*Internal temperature: **none published**, and the page prints no timing beyond "low" — the shortest record on the leaf. It is included because apple juice and a soup-mix envelope is a genuinely different braise liquid from the wine, mead and stock of the other three, and it is the only 4 lb record.*
 
-## Temperature consensus
+## Temperature evidence
 
 | Tradition | Source | Cycle | Internal figure | Finish test |
 |-----------|--------|-------|-----------------|-------------|
@@ -124,9 +125,25 @@ att steken ångar i stället för att koka. Mät i den tjockaste delen mot slute
 | US | Hunting Magazine | LOW 7–10 h by weight | **195–205 °F / 91–96 °C** | fork twist |
 | North American | Allrecipes | low, untimed | **none** | tender |
 
-**Conclusion for this leaf:** four records, one published internal range, and that range is 91–96 °C — twenty to thirty\ndegrees above every oven-roast figure on this cut. The split is real and it is about the dish, not the meat: a slow-cooked\nmoose roast is pulled, and a pulled roast has to pass the collagen window. Three of the four records publish no temperature\nat all and judge by the fork, which is consistent with the rest of the cut's North American corpus.
+**Conclusion for this leaf (no consensus claimed):** four records, one published internal range, and that range is 91–96 °C — 14–38 °C above the 58–77 °C oven-roast band on this cut. Only one record is numeric, so the leaf stands below the three-numeric gate and opens no consensus. The split is real and it is about the dish, not the meat: a slow-cooked moose roast is pulled, and a pulled roast has to pass the collagen window. Three of the four records publish no temperature at all and judge by the fork, which is consistent with the rest of the cut's North American corpus.
 
 ## What makes this method special
 
-A slow cooker turns the moose roast's weakness into the method. In an oven the 1–3 % fat is a liability: the surface dries\nbefore the centre is done. In a sealed pot at 90 °C there is no evaporation at all, so the liability disappears and the only\nremaining variable is time — eight hours at a wet 90 °C will break down connective tissue that a 65 °C oven roast leaves\nintact. That is why the targets diverge so sharply between this leaf and the oven-roast leaf, and why both are correct for
+A slow cooker turns the moose roast's weakness into the method. In an oven the 1–3 % fat is a liability: the surface dries before the centre is done. In a sealed pot at 90 °C there is no evaporation at all, so the liability disappears and the only remaining variable is time — eight hours at a wet 90 °C will break down connective tissue that a 65 °C oven roast leaves intact. That is why the targets diverge so sharply between this leaf and the oven-roast leaf, and why both are correct for
 their own dish.
+
+## Summary
+
+Slow cooking turns a lean moose roast into tender, shreddable meat while keeping the surface moist and unattended. It suits this cut when the goal is a pot roast or pulled meat with gravy, not a sliceable pink centre. Because moose has little fat, browning the roast first and adding a flavourful liquid do most of the work.
+
+## Collection status and search log
+
+**Collection gate: four records, one numeric.** The leaf holds four full North American records (all Group B) and one published internal temperature (Hunting Magazine, 195–205 °F / 91–96 °C). Group D is absent and the leaf stands below the three-numeric-source gate, so no temperature consensus is claimed.
+
+Searched on 2026-12-19 in Swedish (*långkokt älgstek slow cooker recept*, *långkok älgstek crockpot recept*, `"älgstek" "slow cooker"`, `"älgstek" crockpot`, `"älgstek" "långkokare"`, `"slowcooker" "älg"`), Norwegian (`slowcooker elgstek oppskrift`, `"elgstek" "slow cooker"`, `"elgstek" "slowcooker"`, `"slow cooker" elgstek norsk oppskrift`), Danish (`"elgsteg" "slow cooker"`, `"elgsteg" "slowcooker"`, `"elgsteg" "crockpot"`), Finnish (`hirvenpaisti slow cooker resepti`, `"hirvenpaisti" "slow cooker"`, `"hirvenpaisti" haudutuspata`, `"hirvipaisti" "haudutuspata"`) and Russian (`лосятина медленноварка рецепт`, `"медленноварка" лосятина`, `"slow cooker" лосятина`, `лосятина в мультиварке`).
+
+No Group D slow-cooker moose roast with full quantities, numbered steps and a temperature or clear doneness cue was found. The Swedish blog Cecilia Folkesson, *Älgstek i crockpot* (2016-04-23), is a real Swedish crockpot recipe but was rejected: the roast has no weight, the butter and pepper have no quantities, and the page gives no probe step, temperature or doneness cue beyond an 8-hour Low timer. Swedish, Norwegian, Finnish and Danish hits were oven roasts, clay-pot roasts, pot braises or slow-cooker beef recipes; Russian hits were *мультиварка* (multicooker) recipes, not slow-cooker roasts, and none named a doneness temperature. No record was added.
+
+> ⚠️ **Gate notice** — four records meet the count row, but the leaf is Group B only, has one numeric record (below the three-numeric gate) and no Group A, C or D record; the numeric-consensus and group-diversity rows stay open.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-19. Four source recipes with full ingredients and numbered steps; no inferred temperatures; collection status and search log recorded.

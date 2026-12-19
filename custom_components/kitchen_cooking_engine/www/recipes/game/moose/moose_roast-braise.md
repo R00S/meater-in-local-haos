@@ -6,6 +6,7 @@ name: Moose Roast × Braise
 category: game
 meat: moose
 cut_type: Moose
+culinary_groups: [B, D]
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 4
@@ -171,27 +172,48 @@ quantities, and because the tradition's silence on temperature is itself a data 
 
 ---
 
+### 5. Norwegian — Elgstek i jerngryte (TINE)
+**Inspired by**: https://www.tine.no/oppskrifter/middag-og-hovedretter/kjott/elgstek (fetched 2026-12-19). TINE, published 2018-09-05. Norwegian home-cooking tradition — **Culinary Group D** source.
+**Serves**: 8 · **Prep**: not stated · **Cook**: 2 h 10 min
+
+**Ingredients**
+- For the roast: 2 kg moose roast (*elgstek*), 2 tbsp TINE butter, 10 juniper berries (*einebær*), ½ tsp salt, 1 tsp freshly ground pepper, 8 dl water
+- Potatoes and vegetables: 16 medium potatoes, 1 cauliflower, 6 carrots, sliced, 500 g green beans
+- Sauce: 2 tubs TINE Lett Crème Fraîche 17 %, 20 g TINE Gudbrandsdalsost, 3 tsp lingonberry or rowanberry jelly, 2 tbsp plain flour, 2 dl meat stock or water, 1 tsp gravy browning
+
+**Method**
+1. Dry the roast with kitchen paper. Brown the butter in an iron pot, brown the meat on high heat, then pull the pot off the burner and sprinkle over the chopped juniper, salt and pepper.
+2. Pour boiling water beside the meat in the pot. Let the roast simmer under a lid on low heat, turning it every hour. It is done when the core temperature reads **65 °C**; allow at least 1 hour of cooking per kg of meat.
+3. For the sauce, remove the roast from the pot and add the crème fraîche, brown cheese and jelly. Bring to a boil, stir in a thickening of flour and stock or water, and simmer about 10 minutes. Season with salt and pepper, and add gravy browning if a darker sauce is wanted.
+4. Boil the potatoes until tender, 20–30 minutes. Cut the cauliflower and carrots into pieces and boil them with the green beans for 6–8 minutes.
+5. Slice the roast thinly, spoon a little sauce over it and serve with the potatoes, vegetables and the rest of the sauce in a jug.
+
+The page's tip repeats the target: use a roasting thermometer and remove the roast at about **63–65 °C** (145–149 °F) for a juicy, delicately pink cut surface; above that the meat becomes more well done, grey and drier.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Source | Pot / vessel | Oven or heat | Pull temperature | Final serving temp |
 |-----------|--------|--------------|--------------|------------------|--------------------|
 | Swedish home | Tobbe, Tobbes kök (2012) | Open oven dish, wine | 120 °C | **65 °C** pink / 70 °C well done | 67 °C |
 | Norwegian | Godt.no / Opplysningskontoret for egg og kjøtt | Clay pot, lidded | 125 °C, cold start | **65 °C** medium / 70 °C well done | 67–68 °C |
+| Norwegian (stovetop) | TINE, *Elgstek* (2018) | Iron pot, lidded | low stovetop heat | **65 °C** core (63–65 °C tip) | not published |
 | Canadian | All-About-Moose.com (BC) | Dutch oven, lidded | 250 °F (121 °C) | **63 °C** stated minimum | 66 °C |
 | Russian | Екатерина Фесенко, Povar.ru | Stovetop pot, lidded | lowest flame | **not published** | not published |
 
-The three numeric sources bracket **63–70 °C**, and the two Nordic sources agree exactly: 65 °C is the
-pink/medium target and 70 °C is fully cooked. That is a *doneness* disagreement with the cut's own coding,
-not between the cooks — every one of them is cooking this roast like a steak, not like a beef short rib. The
-Canadian number is different in kind: 145 °F is the North American minimum internal temperature for whole-muscle
-red meat, and the author applies it to game as a floor rather than choosing it as a doneness preference. The
-Russian source is the honest counter-example of the set — it braises for two and a half hours and never
-mentions a thermometer at all.
+The four numeric sources bracket **63–70 °C**, and all three Nordic sources agree on 65 °C as the pink/medium
+target: the Swedish and Godt.no sources add 70 °C for fully cooked, and TINE gives a 63–65 °C pull window.
+That is a *doneness* disagreement with the cut's own coding, not between the cooks — every one of them is
+cooking this roast like a steak, not like a beef short rib. The Canadian number is different in kind: 145 °F is
+the North American minimum internal temperature for whole-muscle red meat, and the author applies it to game as
+a floor rather than choosing it as a doneness preference. The Russian source is the honest counter-example of
+the set — it braises for two and a half hours and never mentions a thermometer at all.
 
 The practical reading for a probe: a moose roast in a covered pot will sit at 60–63 °C for a long time on its
-way to 65 °C because the pot is at 120–125 °C, so the last three degrees are slow and the roast must be
-watched rather than timed. Pulling at 65 °C and resting under the lid lands at 67–68 °C, which is what both
-Nordic sources serve.
+way to 65 °C because the pot and liquid are only just above the target, so the last three degrees are slow and
+the roast must be watched rather than timed. Pulling at 65 °C and resting under the lid lands at 67–68 °C in
+the Nordic recipes that state a serving temperature.
 
 ## What makes this method special
 
@@ -207,13 +229,32 @@ at 63–70 °C instead of the 88–96 °C a beef short rib demands.
 ## Summary
 
 Braising suits the moose roast because its 1–3 % fat leaves nothing to protect it from dry oven air, and a
-lidded pot replaces the surface water an open oven removes. All three sources that publish numbers pull
-between 63 and 70 °C, treating the roast as a lean steak rather than a collagen cut, and the two Nordic
-sources agree exactly on 65 °C pink / 70 °C fully cooked. The Russian source braises the same cut for two and
-a half hours with no thermometer at all, which is the tradition-level disagreement this leaf records rather
-than resolves.
+lidded pot replaces the surface water an open oven removes. All four sources that publish numbers pull
+between 63 and 70 °C, treating the roast as a lean steak rather than a collagen cut, and the three Nordic
+sources agree on 65 °C as the pink/medium target; the Swedish and Godt.no sources add 70 °C for fully cooked,
+and TINE gives a 63–65 °C window. The Russian source braises the same cut for two and a half hours with no
+thermometer at all, which is the tradition-level disagreement this leaf records rather than resolves.
 
-> ⚠️ **TOR compliance note** — four sources, four traditions (Swedish, Norwegian, Canadian, Russian), full
+> ⚠️ **TOR compliance note** — five sources, four traditions (Swedish, Norwegian ×2, Canadian, Russian), full
 > quantities and numbered steps, probe placement stated in each numeric record, bolded pull temperatures and
 > final serving temperatures where the source supports them. Record 4 publishes no temperature, which is
 > stated in the record rather than filled in.
+
+## Search log (2026-12-19)
+
+| Language | Queries | Result |
+|---|---|---|
+| Swedish | `bräserad älgstek recept ugnstid innertemperatur` | Långbro värdshus (2020) braised moose roast with quantities and steps, but no temperature and a repeat of the Swedish tradition already in the leaf — rejected; other results were oven roasts |
+| Norwegian | `elgstek gryte oppskrift steketermometer innertemperatur` | TINE *Elgstek* (2018) stovetop iron-pot braise with 65 °C core (63–65 °C tip) — accepted as record 5; other results were oven roasts, stews or existing sources |
+| Russian | `тушеная лосятина рецепт с температурой термометр` | no new qualifying braise recipe with a published internal temperature; results were stews in a slow cooker or multicooker, or the existing Povar.ru source |
+
+Negative searches: no Group A or Group C braised moose roast recipe found; the cut's existing note records both
+groups as searched-negative.
+
+## Limits
+
+- Records 1–4 were written before fetch dates were recorded in this leaf; their URLs and claims are accepted as
+  written, and their missing fetch dates are a verification limit rather than a defect.
+- Record 4 (Russian) publishes no internal temperature; it stays as a non-numeric comparator.
+- TINE has no named human author, but it is a named publication with full quantities and numbered steps.
+- Group A and Group C are absent from this leaf.
