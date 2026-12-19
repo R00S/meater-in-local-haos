@@ -452,7 +452,10 @@
     "poach": "Pochera",
     "simmer": "Sjuda",
     "whole_roast": "Helsteka",
-    "salt_bake": "Saltbaka"
+    "salt_bake": "Saltbaka",
+    "cure": "Grava",
+    "deep_fry": "Fritera",
+    "stir_fry": "Woka"
   },
   "appliances": {
     "title": "🔧 Köksapparater",

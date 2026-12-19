@@ -452,7 +452,10 @@
     "poach": "Poach",
     "simmer": "Simmer",
     "whole_roast": "Whole Roast",
-    "salt_bake": "Salt Bake"
+    "salt_bake": "Salt Bake",
+    "cure": "Cure",
+    "deep_fry": "Deep Fry",
+    "stir_fry": "Stir Fry"
   },
   "appliances": {
     "title": "🔧 Kitchen Appliances",

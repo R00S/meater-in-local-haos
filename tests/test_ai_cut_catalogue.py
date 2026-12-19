@@ -100,12 +100,13 @@ class TechniqueTests(unittest.TestCase):
         self.assertEqual(potato["techniques"][0][0], "air_fryer")
 
     def test_a_leaf_without_research_does_not_take_a_slot(self):
-        # brisket-smoker is now collected; reindeer_roast still has a stub smoker
-        # leaf and a missing braise leaf, so only oven_roast should take a slot.
+        # brisket-smoker is now collected; reindeer_roast has four methods, and
+        # the braise leaf now has research, so oven_roast and braise take a slot.
+        # The smoker leaf is still a stub and must not take one.
         slices = catalogue_cuts([], {"slug": "reindeer_roast"}, "sv")
         reindeer = slices[0]
         methods = [method for method, _ in reindeer["techniques"]]
-        self.assertEqual(methods, ["oven_roast"])
+        self.assertEqual(methods, ["oven_roast", "braise"])
         for _, text in reindeer["techniques"]:
             self.assertNotIn("Research pending", text)
             self.assertTrue(text)

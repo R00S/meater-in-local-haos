@@ -224,7 +224,7 @@ SUPPORTED_LANGUAGES = ("en", "sv", "da")
 #   3. __init__.py line 4    → Last Change: v...
 #   4. const.py line 4       → Last Change: v...
 #   PANEL_VERSION below is auto-incremented — do NOT edit manually.
-PANEL_VERSION = "6a874ea793"
+PANEL_VERSION = "c733d95773"
 
 # Configuration keys
 CONF_TEMPERATURE_SENSOR = "temperature_sensor"

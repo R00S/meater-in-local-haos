@@ -452,7 +452,10 @@
     "poach": "Pochering",
     "simmer": "Simring",
     "whole_roast": "Helstegning",
-    "salt_bake": "Saltbagning"
+    "salt_bake": "Saltbagning",
+    "cure": "Gravning",
+    "deep_fry": "Friturestegning",
+    "stir_fry": "Wokning"
   },
   "appliances": {
     "title": "🔧 Køkkenapparater",
