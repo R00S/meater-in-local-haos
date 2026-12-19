@@ -63,6 +63,7 @@ code was copied from either; the patterns (calling the scan callback directly ra
 than marshalling to the main thread, and restarting on `SCAN_FAILED_ALREADY_STARTED`)
 are reimplemented.
 
-The Android app bundles `lit-element-bundle.js`, built from `lit-element@2.4.0` and
-its dependencies. Those packages are BSD-3-Clause and their licence headers are
-preserved inside the bundle, as Polymer's licence requires.
+The Android app and the Home Assistant panel bundle `lit-element-bundle.js`,
+built from `lit-element@2.4.0` and its dependencies. Those packages are
+BSD-3-Clause and their licence headers are preserved inside the bundle, as
+Polymer's licence requires.
