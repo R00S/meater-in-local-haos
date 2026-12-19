@@ -9,16 +9,17 @@ cut_type: Kangaroo
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
+culinary_groups: [A, B, C, D]
 -->
 # Kangaroo Fillet × Grill — Recipe Temperature Research
 
 ## Cut profile
 
-Grilling kangaroo fillet needs a hot, oiled grate and a short cook. The fillet is extremely lean, so the grate must be preheated and oiled before the meat goes on; a lukewarm grill stews the surface before it browns. The sources give a range of 55–65 °C, with Australian butcher guidance at 57 °C and a Japanese-style tare recipe at 55–60 °C. Carryover is small because the fillet is thin and lean; rest it briefly covered.
+Grilling kangaroo fillet needs a hot, oiled grate and a short cook. The fillet is extremely lean, so the grate must be preheated and oiled before the meat goes on; a lukewarm grill stews the surface before it browns. The sources give a range of 55–66 °C, with Australian butcher guidance at 57 °C, a Japanese-style tare recipe at 55–60 °C, a US chart up to 66 °C and a Swedish butcher recipe at 57 °C. Carryover is small because the fillet is thin and lean; rest it briefly covered.
 
 ## Styckesprofil
 
-Grillning av kängurufilé kräver ett hett, oljat galler och en kort tid. Filén är mycket mager, så gallret måste förvärmas och oljas innan köttet läggs på; en ljummen grill ångkokar ytan innan den bryns. Källorna ger 55–65 °C, med australisk slaktarriktlinje vid 57 °C och ett japanskt inspirerat recept vid 55–60 °C. Eftervärmen är liten eftersom filén är tunn och mager; vila den kort täckt.
+Grillning av kängurufilé kräver ett hett, oljat galler och en kort tid. Filén är mycket mager, så gallret måste förvärmas och oljas innan köttet läggs på; en ljummen grill ångkokar ytan innan den bryns. Källorna ger 55–66 °C, med australisk slaktarriktlinje vid 57 °C, ett japanskt inspirerat recept vid 55–60 °C, en amerikansk tabell upp till 66 °C och ett svenskt slaktarrecept vid 57 °C. Eftervärmen är liten eftersom filén är tunn och mager; vila den kort täckt.
 
 ## Source recipes
 
@@ -100,6 +101,35 @@ Grillning av kängurufilé kräver ett hett, oljat galler och en kort tid. Filé
 
 ---
 
+### 5. Freddevidgrillen / Butchers Avenue — Grillad kängurufilé med hasselbackspotatis och rödvinsås (Swedish)
+**Inspired by**: Freddevidgrillen, Butchers Avenue (JLAM Meat AB), "Grillad kängurufilé med hasselbackspotatis och rödvinsås"; https://butchersavenue.se/blogs/news/test (fetched 2026-12-19).
+**Tradition**: Swedish — **Culinary Group D** (Scandinavian).
+**Serves**: 4 · **Prep**: not stated · **Cook**: about 1.5 h total (potatoes 50–60 min) · **Rest**: not stated
+
+**Ingredients**
+- 800 g kangaroo fillet (*kängurufilé*)
+- 12 firm potatoes
+- 2 shallots
+- 1 carrot
+- 3 dl red wine
+- 3 dl veal stock (diluted)
+- 1 thyme sprig, 2 bay leaves
+- Cornflour (*majsstärkelse*), to thicken — quantity not stated
+- Butter, salt, black pepper, paprika powder, breadcrumbs (*ströbröd*), garlic — quantities not stated by source
+
+**Method**
+1. Make the red-wine sauce: chop the 2 shallots and 1 carrot and fry in butter for a few minutes.
+2. Add 3 dl red wine and reduce by half; strain and return the liquid to the pot.
+3. Add 3 dl veal stock, 2 bay leaves and 1 thyme sprig; simmer 30 minutes. Season with salt and black pepper and thicken with cornflour.
+4. For the hasselback potatoes, heat the oven to 225 °C. Peel the 12 potatoes and cut thin slices without cutting all the way through.
+5. Put the potatoes cut side up in a baking dish; season with salt, black pepper and paprika, dot with butter and sprinkle with breadcrumbs. Bake 50–60 minutes until soft and golden, basting with butter.
+6. Take the kangaroo fillet out of the fridge and let it come to room temperature; salt the meat.
+7. Grill the meat until it has a good surface. Transfer it to a cast-iron dish with butter, crushed garlic and fresh thyme. Baste with the butter and cook until the internal temperature reaches 57 °C.
+8. Insert the probe into the thickest part of the fillet. **Pull at 57 °C** (135 °F). Let the meat rest before slicing. Final serving temperature: **not stated by source**.
+9. Serve the kangaroo with the hasselback potatoes and red-wine sauce.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -108,18 +138,19 @@ Grillning av kängurufilé kräver ett hett, oljat galler och en kort tid. Filé
 | Andy Cooks (Australia, A) | medium-rare | 55–60 °C pull |
 | Marx Foods (US, B) | rare to medium-rare | 135–150 °F (57–66 °C) |
 | The Spice Adventuress (North African, C) | medium-rare to medium | not stated |
+| Butchers Avenue / Freddevidgrillen (Sweden, D) | medium-rare | 57 °C pull |
 
-Four sources; three are numeric (Australia, Australia-style tare, US). The numeric range is **55–66 °C**. The lower end is the Australian butcher's 57 °C and the Japanese-style tare at 55–60 °C; the US chart runs up to 150 °F for medium-rare. `medium_rare` best represents the common use.
+Five sources; four are numeric (Australia, Australia-style tare, US, Sweden). The numeric range is **55–66 °C**. The lower end is the Australian butcher's 57 °C, the Japanese-style tare at 55–60 °C and the Swedish butcher recipe at 57 °C; the US chart runs up to 150 °F for medium-rare. `medium_rare` best represents the common use.
 
 ## What makes this method special
-Grilling gives kangaroo fillet a fast, smoky brown crust while the very lean centre stays pink. The fillet's lack of fat means the grill must be hot and oiled; skewers cook faster than whole loins, and the Japanese-style tare and North African chermoula add flavour without requiring a marinade that would cure the meat. The Australian butcher source and the US chart both give medium-rare numbers, while the chermoula source cooks by time.
+Grilling gives kangaroo fillet a fast, smoky brown crust while the very lean centre stays pink. The fillet's lack of fat means the grill must be hot and oiled; skewers cook faster than whole loins, and the Japanese-style tare and North African chermoula add flavour without requiring a marinade that would cure the meat. The Australian butcher source, the US chart and the Swedish butcher recipe give medium-rare numbers, while the chermoula source cooks by time. The Swedish recipe grills the fillet for surface colour and finishes it in a cast-iron dish, basting with butter and thyme until the internal temperature reaches 57 °C.
 
 ## Summary
 Grilling is a quick, high-heat way to cook kangaroo fillet with a browned crust and a rosy centre. It is a good match when a hot, oiled grill is ready and the cook stops early; the lean meat dries if it is left past medium. Skewers need less time than whole loins, so watch the thickness.
 
 ## Collection status and search log
 
-**Collection complete for the 4–6-source gate** — 4 source recipes (Groups A, B and C); three numeric sources. `## Temperature consensus` is written over the numeric sources. Searched in English, Swedish, German and Norwegian; no Group D grill recipe for kangaroo fillet was found.
+**Collection complete for the 4–6-source gate** — 5 source recipes (Groups A, B, C and D); four numeric sources. `## Temperature consensus` is written over the numeric sources. Group D was searched in Swedish (*kängurufilé grill*, *grillad känguru*; checked butchersavenue.se, koket.se, linsalusen.se), Norwegian (*kengurufilet grill*, *kenguruspyd*), Danish (*kænguru fillet grill*; spiseliv.dk was a braised dish), Finnish (*kengurun filepihvit*; kotikokki.net was pan-fried), Polish (*stek z kangura grill*; kawiarnia2pietro.pl uses a grill pan and gives no quantities), Czech and Russian (*кенгуру филе гриль*); one Swedish butcher recipe qualified. Earlier Group D searches in English, German and Norwegian were negative. The Swedish recipe lists salt, pepper, paprika, breadcrumbs, butter, garlic and cornflour without quantities; the record states this and adds none.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-15. Four source recipes with full ingredients and numbered steps; consensus, method description and summary written; unsourced 230–260 °C profile figures removed.
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-19. Five source recipes with full ingredients and numbered steps; consensus, method description and summary updated; Group D record and `culinary_groups` added.
 "}

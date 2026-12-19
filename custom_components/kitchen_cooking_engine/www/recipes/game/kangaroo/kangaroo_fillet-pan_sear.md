@@ -9,6 +9,7 @@ cut_type: Kangaroo
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
+culinary_groups: [A, B, D]
 -->
 # Kangaroo Fillet × Pan Sear — Recipe Temperature Research
 
@@ -140,7 +141,54 @@ Ryggsträngen är ännu tunnare än känguru-rumps, varför timingprecision är 
 
 ---
 
-### 4. Edels Mat — Kengurufilet med grønnsaker, fløtegratinerte poteter og portvinsaus (Norwegian)
+### 4. Ben Starr — Kangaroo Loin with Mushroom Sauce (American)
+**Inspired by**: Ben Starr, The Ultimate Food Geek, "Kangaroo Loin with Mushroom Sauce"; https://ultimatefoodgeek.com/2013/05/04/kangaroo-loin-with-mushroom-sauce (fetched 2026-12-19).
+**Tradition**: American — **Culinary Group B** (North American).
+**Serves**: 4 loins · **Prep**: 15 min + 2–3 h brining · **Cook**: about 1 min sear per side + 20–30 min oven · **Rest**: at least 10 min
+
+**Ingredients**
+- 4 kangaroo loins
+- Brine: 2 quarts (about 1.9 L) water, 3/4 cup (about 225 g) kosher salt, 1/4 cup (about 50 g) sugar, a handful of ice cubes
+- Dredge: 1/2 cup (about 60 g) all-purpose flour, 2 tbsp garlic powder, 2 tbsp coarsely ground black pepper
+- 2 tbsp canola oil, 2 tbsp unsalted butter
+- 1 lb (about 450 g) sliced mushrooms, a little olive oil
+- 2 shallots, minced, 1 cup (240 ml) white wine, 4 cups (about 950 ml) unsalted chicken stock
+- Beurre manié: 2 tbsp all-purpose flour, 2 tbsp unsalted butter
+
+**Method**
+1. Whisk the water, salt and sugar until dissolved, add the ice, and brine the loins in the fridge for 2–3 hours. Drain and discard the brine.
+2. Mix the flour, garlic powder and black pepper, and dredge the loins. Heat the heaviest cast-iron skillet over high heat until screaming hot, add the canola oil and butter, and sear the loins one at a time for about 60 seconds per side until browned. Set them aside.
+3. Preheat the oven to 325 °F (about 163 °C). In the same skillet over medium-high heat, brown the mushrooms in batches with a little salt, remove them, then cook the shallots in a little olive oil until golden-brown. Add the wine, scrape the pan, reduce until nearly evaporated, add the stock and boil rapidly until reduced by half.
+4. Insert a probe thermometer into the thickest part of the loin; if the loins differ in size, put the probe in the smallest one. Roast the loins in the 325 °F oven until the internal temperature reaches 120 °F.
+5. **Pull at 49 °C (120 °F).** The author says the meat coasts to rare to medium-rare during rest; pull at 115 °F for rare or up to 125 °F for medium-rare to medium. Final serving temperature: **not stated by source** after the rest.
+6. Rest the loins for at least 10 minutes before removing the thermometer or slicing. Meanwhile, mash the beurre manié and whisk it into the reduced sauce a little at a time until thickened, return the mushrooms and keep warm.
+7. Slice the rested loins and spoon the mushroom sauce over them.
+
+---
+
+### 5. Don Keebles — Kangaroo Fillet with Wild Meat Pepper Jus (New Zealand)
+**Inspired by**: Don Keebles, Glasseye Creek, "Kangaroo Fillet with Wild Meat Pepper Jus"; https://www.glasseyecreek.co.nz/blogs/recipes/kangaroo-fillet-with-wild-meat-pepper-jus (fetched 2026-12-19).
+**Tradition**: New Zealand — **Culinary Group B** (Australasian).
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 2–4 min per side · **Rest**: 8–10 min
+
+**Ingredients**
+- 800 g kangaroo fillet, trimmed
+- 2 tsp coarsely cracked black pepper, 3 garlic cloves, crushed
+- 80 ml Glasseye Creek Wild Meat Sauce
+- 150 ml red wine, 250 ml reduced-salt beef or game stock
+- 40 g butter, 2 tbsp olive oil
+- 800 g baby potatoes, halved, sea salt and freshly ground black pepper
+
+**Method**
+1. Season the kangaroo fillet with salt, cracked pepper and crushed garlic, and rub with the olive oil. Sear in a very hot heavy pan for 2–4 minutes per side, depending on thickness.
+2. Insert the probe into the thickest part of the fillet. **Pull temperature: not stated by source.** The source cooks by thickness and time (2–4 minutes per side). Final serving temperature: **not stated by source**.
+3. Transfer the meat to a warm plate and rest for 8–10 minutes. Pour off excess fat from the pan, add the wine and scrape the pan, then boil until reduced by two-thirds. Add the stock and the Wild Meat Sauce and simmer until lightly syrupy.
+4. Remove from the heat, whisk in the cold butter a little at a time, taste before adding salt and keep warm without boiling.
+5. Slice the rested fillet across the grain and serve with the potatoes, vegetables and the red-wine jus.
+
+---
+
+### 6. Edels Mat — Kengurufilet med grønnsaker, fløtegratinerte poteter og portvinsaus (Norwegian)
 **Inspired by**: Edels Mat, "Kengurufilet med grønnsaker, fløtegratinerte poteter & portvinsaus"; https://edelsmatvin.blogspot.com/2022/04/kangaroo-kengurufilet-med-grnnsaker.html (fetched 2026-12-15).
 **Tradition**: Norwegian — **Culinary Group D** (Nordic).
 **Serves**: 4 · **Prep**: 20 min · **Cook**: about 6 min · **Rest**: 5–10 min
@@ -162,13 +210,13 @@ Ryggsträngen är ännu tunnare än känguru-rumps, varför timingprecision är 
 ---
 
 ## What makes this method special
-Pan-searing is the direct, high-heat way to cook kangaroo fillet: a very hot pan sets a dark crust in minutes while the very lean, fine-grained centre stays rare to medium. The fillet has no fat cap to protect it, so the sear must be quick and the rest short. The four sources show a German plum-sauce pan roast, an Australian Cabernet-marinated backstrap, a Japanese tataki seared briefly and served rare, and a Norwegian pan-fry at 57 °C. Only the Norwegian source states a core temperature; the others cook by time and visual cues.
+Pan-searing is the direct, high-heat way to cook kangaroo fillet: a very hot pan sets a dark crust in minutes while the very lean, fine-grained centre stays rare to medium. The fillet has no fat cap to protect it, so the sear must be quick and the rest short. The six sources show a German plum-sauce pan roast, an Australian Cabernet-marinated backstrap, a Japanese tataki seared briefly and served rare, an American brined loin seared in cast iron and finished in the oven, a Norwegian pan-fry at 57 °C, and a New Zealand fillet with a pepper jus. Two sources state a pull temperature (Norway 57 °C; America 49 °C / 120 °F); the others cook by time and visual cues.
 
 ## Summary
-Pan-searing gives kangaroo fillet a dark crust and a juicy, rosy centre in a few minutes, which suits its very lean, tender grain. It is a good match for the fillet when the pan is very hot and the cook stops early; the risk is drying the meat beyond medium. Rest briefly and slice across the grain.
+Pan-searing gives kangaroo fillet a dark crust and a juicy, rosy centre in a few minutes, which suits its very lean, tender grain. It is a good match for the fillet when the pan is very hot and the cook stops early; the risk is drying the meat beyond medium. Rest briefly and slice across the grain. Six records cover Groups A, B and D; the German and American recipes finish the seared fillet briefly in the oven, and no Group C pan-sear source was found.
 
 ## Collection status and search log
 
-**Collection complete for the 4–6-source gate** — 4 source recipes (Groups A, B and D); one numeric source (Norway, 57 °C). With fewer than 3 numeric sources, no `## Temperature consensus` is opened. The German source is corrected from Group D to Group B (Germany is Central Europe), and its inferred temperature note is removed. Searched in English, German, Norwegian, Japanese and Swedish; no Group C pan-sear kangaroo fillet recipe with full quantities was found.
+**Collection complete for the 4–6-source gate** — 6 source recipes (Groups A, B and D); two sources state a pull temperature (Norway 57 °C; America 49 °C / 120 °F), and only the Norwegian states a final serving temperature. The leaf has two numeric sources, below the three-numeric-source gate, so no `## Temperature consensus` is opened. The German source is corrected from Group D to Group B (Germany is Central Europe), and its inferred temperature note is removed. Searched in English, German, Norwegian, Japanese and Swedish on the first pass; searched again on 2026-12-19 in Arabic, Turkish, Persian, Afrikaans, French, German and Japanese for a Group C and further numeric pan-sear kangaroo fillet recipe, with no qualifying Group C source found. Rejected: Travel Food Atlas (no named author), My Viet Kitchen (no named author, possible generated content), SBS and MasterChef Australian recipes (same Australian tradition as record 2), French aggregator pages with no named author, and flavour365/wildrangelife/kitchenpanguide/chef'sresource (unnamed or generated-style guide pages).
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-15. Four source recipes with full ingredients and numbered steps; method description and summary written; inferred temperatures removed.
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-19. Six source recipes with full ingredients and numbered steps; method description and summary written; inferred temperatures removed.
