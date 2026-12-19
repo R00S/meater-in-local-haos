@@ -6,6 +6,7 @@ name: Minced Moose × Oven Bake
 category: game
 meat: moose
 cut_type: Moose
+culinary_groups: [B, D]
 -->
 # Minced Moose × Oven Bake — Recipe Temperature Research
 
@@ -14,19 +15,20 @@ cut_type: Moose
 The oven is where minced moose is stretched into a loaf or a layered casserole, and that changes
 the temperature problem completely. A patty in a pan is thin and fast; a meatloaf is a 1–1.5 kg
 mass of lean meat, breadcrumbs, egg and milk, and it heats slowly enough that the outside dries
-and browns long before the centre is safe. Every one of the four fetched records answers that
-with the same two moves: a **wet panade** (breadcrumbs soaked in milk or cream, plus egg) to hold
-water inside a meat that has almost none, and a **glaze or cheese crust applied late**, so the
-top does not burn while the middle catches up.
+and browns long before the centre is safe. Every one of the five fetched records answers that
+with a **wet panade** (breadcrumbs soaked in milk or cream, plus egg) to hold water inside a meat
+that has almost none, and four of them add a **glaze, cheese crust or bacon wrap**, so the top
+does not burn while the middle catches up.
 
 The temperature evidence here is the most instructive of any leaf on this cut, because it
 **contradicts itself**. One Canadian moose site instructs the reader to bake until the loaf
 reaches **150 °F**, which is 10 °F *below* the USDA ground-meat minimum; a US cast-iron cooking
-site using the same kind of loaf says plainly that ground moose **must** reach **160 °F**. Both
-pages are describing lean wild mince in a loaf pan. The cut file follows the 160 °F / 71 °C rule
-because ground meat has no surface-only safety margin, and records the 150 °F instruction as a
-divergence rather than adopting it. The two Nordic records publish no internal temperature at
-all.
+site using the same kind of loaf says plainly that ground moose **must** reach **160 °F**; and a
+Swedish home-cooking site probes an älgfärslimpa after half the bake and takes it out at
+**72 °C**. All three pages are describing lean wild mince in a loaf or a dish. The cut file
+follows the 160 °F / 71 °C rule because ground meat has no surface-only safety margin, and
+records the 150 °F instruction as a divergence rather than adopting it. The two remaining Nordic
+records publish no internal temperature at all.
 
 ## Styckesprofil
 
@@ -125,17 +127,102 @@ cooking through.*
 
 ---
 
-## Temperature summary
+### 5. Receptfavoriter (Sweden) — Älgfärslimpa
+**Inspired by**: https://receptfavoriter.se/recept/aelgfaerslimpa.html (fetched 2026-12-19). Receptfavoriter (Swedish recipe site, run since 2003 by Henrik Mattsson, food writer and cook with a fil. kand. in meal science from Grythyttan; 4.2/5 from 55 votes), published 2013-10-21, updated 2020-12-16. Swedish home-cooking tradition — **Culinary Group D** source.
+**Serves**: 5 · **Prep**: 15 min · **Cook**: about 45 min
 
-| Source | Published target | Method shape | Tradition |
-|--------|------------------|--------------|-----------|
-| All-About-Moose (CA) | **150 °F / 65.6 °C** — below the USDA ground minimum | loaf, 350 °F, 50 + 10 min | Canadian |
-| Cast Iron Skillet Cooking (US) | **160 °F / 71 °C** minimum, stated | casserole, 400 °F, 30 + 20 min | US |
-| Kulinaari (FI) | **none** | layered kiusaus, 200 °C, ~1 h | Finnish |
-| Norrmejerier (SE) | **none** | pan-fry then gratinate 10 min at 200 °C | Swedish |
+**Ingredients**
+- 500 g game mince (*viltfärs*), here moose mince
+- 4 tbsp breadcrumbs · 1½ dl cream · 2 eggs · 3 tbsp grated yellow onion
+- 1 pinch black pepper · 1½ tsp salt
+- 7 slices bacon · 1 tbsp rapeseed oil or butter for the dish · 1 dl chopped parsley, to garnish
+- **Game sauce**: 2 dl roasting juices · 3 dl cream · 4 juniper berries · 2 tbsp redcurrant jelly · 2 tbsp whey butter (*messmör*, optional) · 2 pinches salt · 1 pinch white or black pepper · 2 tbsp flour · 2 tbsp butter · 2 tbsp light Japanese soy or 1 tsp Chinese soy
+- **Roasted root vegetables**: 1 carrot · 100 g celeriac · 100 g swede
+- **To serve**: mashed potato for 5 · 2 dl lingonberry jam · 65 g baby spinach
 
-**Conclusion for this leaf:** two of four sources publish a number and they disagree by 10 °F.
-The cut follows the 160 °F / 71 °C ground-meat minimum. The convergent technique finding is that
-an oven-baked minced moose dish needs a wet panade and a late-applied crust, and that the oven
-form (loaf, casserole, layered kiusaus) is a Northern European and North American family-food
-form rather than a restaurant one.
+**Method**
+1. Heat the oven to **200 °C**.
+2. Mix the cream, eggs and breadcrumbs in a bowl and let the crumbs swell.
+3. Peel and grate the onion; work it into the crumb mixture with the mince, salt and pepper.
+4. Form the mixture into a loaf about 25 × 15 cm.
+5. Grease an oven dish; lay the bacon slices across the base with their ends hanging over the sides. Set the loaf on the bacon and fold the bacon up along its edges.
+6. Bake the loaf in the middle of the oven for **about 45 minutes**.
+7. Insert a roasting thermometer into the centre of the loaf after half the bake time. **Pull at 72 °C** (162 °F) — the source says to take the loaf out when it holds 72 grader internal temperature. That figure sits just above Livsmedelsverket's 70 °C and the USDA 71 °C ground-meat floors.
+8. Take out the loaf and let it cool slightly; skim off the foam at the edges and garnish with parsley. Final serving temperature: **not stated by source**.
+9. For the game sauce, brown the butter and flour, whisk in the roasting juices, add the cream and simmer about 5 minutes; crush the juniper berries and add them with the jelly, whey butter and soy; season and simmer a further 3–5 minutes.
+10. Slice the loaf and serve with mashed potato, the game sauce, roasted root vegetables, spinach and lingonberry jam.
+
+*Internal temperature: **72 °C**, the only Group D record on this leaf to publish a number and the
+only numeric source above the USDA minimum. The page gives no final serving temperature and no
+rest time beyond letting the loaf cool slightly.*
+
+---
+
+## Temperature consensus
+
+| Tradition | Preferred doneness name | Final serving temp |
+|-----------|------------------------|--------------------|
+| Canada — All-About-Moose | not named; targets 150 °F (flagged unsafe) | 65.6 °C / 150 °F internal; final not stated |
+| US — Cast Iron Skillet Cooking | not named; "minimum of 160°F" | 71 °C / 160 °F minimum; final not stated |
+| Sweden — Receptfavoriter | not named; "genomstekt", 72 °C internal | 72 °C / 162 °F internal; final not stated |
+
+### Non-numeric comparators
+
+- **Kulinaari (Finland, D)** — `**Pull temperature: not stated by source.**` Baked at 200 °C for about one hour; the cue is the hour, with cream and the potato layer buffering the lean meat from the dry oven air.
+- **Norrmejerier (Sweden, D)** — `**Pull temperature: not stated by source.**` Patties pan-fried first, then gratinated about 10 minutes at 200 °C with cream and Västerbotten cheese.
+
+Five sources; three are numeric (two Group B, one Group D) and the other two are non-numeric
+comparators. The numeric sources state internal targets of **65.6 °C, 71 °C and 72 °C** — a 6.4 °C
+spread. The Canadian 65.6 °C sits 5.6 °C below the USDA ground-meat minimum and is recorded,
+not adopted. The two safe figures, 71 °C and 72 °C, lie within one degree of each other and
+agree with Livsmedelsverket's 70 °C ground-meat floor. The numeric sources are not averaged.
+`well_done` (target 71 °C / 160 °F, band 68–77 °C) best represents the usable evidence: the US
+minimum and the Swedish 72 °C both fall inside the band, while the Canadian figure falls below
+it and is flagged unsafe.
+
+## What makes this method special
+
+Oven baking surrounds a formed mass of mince with dry, indirect heat, so the surface sets,
+browns and glazes while the centre is still catching up. Lean moose mince has little fat to
+hold water, so the wet panade and the fat in a glaze, cheese crust or bacon wrap do the
+moisture work that the meat cannot. The oven form — a loaf, a casserole or a layered kiusaus —
+is a Northern European and North American family-food shape rather than a restaurant one, and
+it is forgiving of timing only until the centre passes the ground-meat target.
+
+## Summary
+
+Oven baking turns minced moose into a loaf, casserole or layered bake, where dry oven air can
+pull moisture out of very lean meat. The recipes that work add a wet panade and fat, cheese or
+a bacon wrap to keep it moist, and they finish when the centre is fully cooked. It is a good
+family-dinner match for lean game mince, but the cook must probe the centre, because the
+surface browns well before the middle is safe.
+
+## Collection status and search log
+
+**Collection complete for the 4–6-source gate** — 5 source recipes (Canada **B**, US **B**,
+Finland **D**, Sweden **D** ×2); three numeric sources (All-About-Moose 150 °F, Cast Iron
+Skillet Cooking 160 °F, Receptfavoriter 72 °C), so `## Temperature consensus` is written over
+the three numeric sources; two non-numeric comparators. Earlier records are kept as written;
+the new record 5 fills the numeric Group D gap.
+
+Negative searches on 2026-12-19, in-language: Swedish (*älgfärslimpa ugn innertemperatur*,
+*älgfärs i ugn innertemperatur 70 grader recept*; searched ica.se, tasteline.com, elsaskantin.se,
+land.se), Finnish (*hirven jauheliha uunissa lämpötila resepti*, *hirvikiusaus*,
+*hirvenlihamureke ohje sisälämpötila*; searched anna.fi, reseptiohje.com, martat.fi,
+meillakotona.fi, hirvikartano.fi), Norwegian (*elgfarse i ovn oppskrift kjernetemperatur*,
+*elgkarbonader*; searched matprat.no, detsoteliv.no, johnings.no), German
+(*Elchhackbraten Rezept Kerntemperatur*). No Group A or Group C oven-baked moose mince recipe
+qualified; no second numeric Group D record beyond Receptfavoriter was found.
+
+Rejected or not counted: **elsaskantin.se** (Swedish älgfärslimpa, no internal temperature in the
+recipe text); **swedteam.com** (Swedish älgfärsbiffar with an oven finish, states 56 °C internal —
+unsafe for ground meat, not adopted); **land.se** (Swedish älgfärsbiffar, pan-fried then finished
+in the oven at 75–100 °C with no internal temperature); **johnings.no** (Norwegian elgkarbonader,
+72 °C but simmered in a sauce on the stove, not oven-baked); **detsoteliv.no** (Norwegian
+elgkarbonader pan-fried then held in a 120 °C oven with no internal temperature — a second Group D
+comparator would add no numeric evidence); **k-stone/grillfuerst and other Hackbraten pages**
+(generic beef/pork mince, not moose).
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-19. Five source recipes with ingredients and numbered
+> steps; consensus written over three numeric sources; method description, summary, search log
+> and `culinary_groups: [B, D]` added.

@@ -6,6 +6,7 @@ name: Minced Moose × Pan Fry
 category: game
 meat: moose
 cut_type: Moose
+culinary_groups: [B, D]
 -->
 # Minced Moose × Pan Fry — Recipe Temperature Research
 
@@ -13,20 +14,24 @@ cut_type: Moose
 
 Pan-frying is the default method for minced moose because the meat has no fat to baste itself
 with: a hot pan and a fat that is added on purpose (butter, bacon fat, cheese, cream) are the
-only things standing between lean moose mince and a dry, crumbly patty. All four fetched
-records build the same structure — a panade of breadcrumbs and cream (Swedish) or milk, a
-binding of egg, onion and warm spice (juniper, thyme), and a two-stage cook: a hard sear for
-colour, then either a lowered pan with a lid or a few minutes in a sauce. That second stage is
-the method's real signature here, not a garnish: three of the four sources finish the patties
-under a lid or in liquid, which is how a very lean mince is brought to a safe centre without
-the surface drying out.
+only things standing between lean moose mince and a dry, crumbly patty. Four of the five
+records — the Swedish, Danish and Russian ones — build the same structure: a panade of
+breadcrumbs and cream (Swedish) or milk, a binding of egg, onion and warm spice (juniper,
+thyme), and a two-stage cook: a hard sear for colour, then either a lowered pan with a lid or
+a few minutes in a sauce. That second stage is the method's real signature here, not a
+garnish: three of those four finish the patties under a lid or in liquid, which is how a very
+lean mince is brought to a safe centre without the surface drying out. The fifth record, a
+Canadian cast-iron skillet burger, takes the simpler route: bacon and its fat mixed into the
+mince, then a straight sear of about four minutes per side.
 
-**Temperature evidence is the surprise of this leaf.** Not one of the four sources publishes an
-internal temperature, and none of them uses a probe. They judge by colour and time — "tills de
-fått fin färg", "helt gennemstegte", "hautua", "до готовности" — which means the pan-fry corpus
-gives us technique and ingredient ratios but **no measurement at all**. The 71 °C / 160 °F
-ground-meat target used by this cut therefore comes from the USDA rule and from the two
-North American records in the `oven_bake` and `grill` leaves, not from these pages.
+**Temperature evidence is the surprise of this leaf.** The four Nordic and Russian records
+publish no internal temperature, and none of them uses a probe; they judge by colour and time —
+"tills de fått fin färg", "helt gennemstegte", "hautua", "до готовности". The Canadian record is
+the exception: it probes the centre of the patty with an instant-read thermometer and gives
+**165 °F (74 °C)** as the fully cooked target, a figure above the cut's 160 °F frontmatter
+minimum. One numeric record is below the three-numeric analysis gate, so this leaf still opens
+no temperature consensus; the 71 °C / 160 °F the cut carries comes from the USDA ground-meat
+rule and from the North American records in the `oven_bake` and `grill` leaves.
 
 ## Styckesprofil
 
@@ -127,7 +132,32 @@ same two-stage cook as the Swedish and Danish records, arrived at independently.
 
 ---
 
-## Temperature summary
+### 5. Girl Heart Food (Canada) — Moose Burger Recipe
+**Inspired by**: https://girlheartfood.com/moose-burger-recipe (fetched 2026-12-19). Girl Heart Food, by Dawn (Newfoundland and Labrador), published 2020-06-19. Canadian home-cooking tradition — **Culinary Group B** (North American) source.
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 25 min
+
+**Ingredients**
+- ¼ lb bacon, cut into lardons (about 4 slices)
+- 1 lb ground moose meat
+- 1 tsp Worcestershire sauce · 1 tsp onion powder · ¾ tsp salt · ½ tsp freshly ground black pepper
+- ½ tsp mustard powder · ½ tsp garlic powder · ¼ tsp smoked paprika
+- 4 hamburger buns, toasted if desired
+- About 1 tsp reserved bacon grease (or olive oil) for the skillet; optional 1–2 tbsp cooled bacon grease or melted butter for the mixture
+
+**Method**
+1. Fry the bacon lardons in a 12-inch cast-iron skillet over medium heat until cooked but not fully crispy. Transfer the bacon to a plate and pour off the grease, keeping it for the pan.
+2. In a bowl, mix the moose meat with the Worcestershire sauce, onion powder, salt, black pepper, mustard powder, garlic powder and smoked paprika.
+3. Mix in the cooked bacon and form four patties, about 4 oz (115 g) each and about 4 inches across. The page's note: add 1–2 tbsp of slightly cooled bacon grease or melted butter to the mixture for more moisture.
+4. Heat about 1 tsp of the reserved bacon grease (or olive oil) in the cast-iron skillet over medium heat. Cook two patties at a time, leaving a little space between them.
+5. Cook for 4 minutes, until the burgers are well seared on the bottom, then flip and cook another 4 minutes or until fully cooked through.
+6. Insert an instant-read thermometer into the centre of a patty and **pull at 165 °F (74 °C)** — the source's stated internal target for fully cooked moose burgers.
+7. Repeat with the remaining patties and serve on the buns with your favourite toppings. Final serving temperature: **not stated by source** after standing.
+
+*Internal temperature: **165 °F (74 °C)** at the centre, checked with an instant-read meat thermometer — the source's fully-cooked target, 5 °F above the cut's 160 °F frontmatter minimum. This is the leaf's only numeric record, its first non-Nordic record and its first that uses a probe; the source also allows grilling, and the recipe is counted here as pan-fry.*
+
+---
+
+## Temperature evidence
 
 | Source | Published pull temp | Doneness cue used | Tradition |
 |--------|--------------------|-------------------|-----------|
@@ -135,10 +165,56 @@ same two-stage cook as the Swedish and Danish records, arrived at independently.
 | Köket / Morberg (SE) | **none** | 3–4 min/side, then lower heat | Swedish |
 | Webopskrifter.dk (DK) | **none** | lid on, "helt gennemstegte" | Danish |
 | Gastronom.ru (RU) | **none** | 4–5 min/side + 10–15 min covered | Russian |
+| Girl Heart Food (CA) | **165 °F / 74 °C**, probed in the centre | instant-read thermometer | Canadian |
 
-**Conclusion for this leaf:** the pan-fry corpus is a technique source, not a temperature source.
-Nothing here should be used to justify a pull temperature; the cut's 71 °C / 160 °F floor is
-carried by the USDA ground-meat rule and by the two records that do publish a number in the
-`oven_bake` and `grill` leaves. The convergent technique finding — lean moose mince is always
-finished under a lid, in sauce, or after a hard sear plus lowered heat — is recorded here as the
-method's own contribution.
+**Conclusion for this leaf:** five records, one of them numeric (Girl Heart Food, 165 °F /
+74 °C). That figure is the source's own fully-cooked target and sits 5 °F above the cut's
+160 °F frontmatter minimum; it is recorded as published and not averaged with anything. The
+other four records are non-numeric comparators: the Nordic and Russian pan-fry corpus gives
+technique and ingredient ratios but no measurement. Nothing here should be used to justify a
+pull temperature on its own; the cut's 71 °C / 160 °F floor is carried by the USDA ground-meat
+rule and by the North American records in the `oven_bake` and `grill` leaves. The convergent
+technique finding — lean moose mince is finished under a lid, in sauce, or after a hard sear
+plus lowered heat, with fat or a panade built in — is recorded here as the method's own
+contribution.
+
+## Summary
+
+Pan-frying gives minced moose a browned crust and a moist, crumbly interior when fat or a
+panade is mixed in first. It suits this very lean mince better than dry high heat, because a
+brief sear followed by a lid, sauce or lowered heat brings the centre to a safe temperature
+without drying the surface. The leaf now pairs four Nordic and Russian stovetop recipes with
+one Canadian cast-iron burger, which is also the only record that probes the meat.
+
+## Collection status and search log
+
+**Collection complete for the 4–6-source gate** — five source recipes (Groups B and D; four
+Nordic/Russian, one Canadian). Only one record publishes an internal temperature (Girl Heart
+Food, 165 °F / 74 °C), so the leaf stands below the three-numeric-source gate and no
+`## Temperature consensus` is opened.
+
+Searched on 2026-12-19 in German (*Elchfrikadellen Rezept*, *Elch Hackfleisch Pfanne Rezept
+Frikadellen*, *Elchfleisch Hackfleisch Rezept Pfanne*, *Elchfleisch Frikadellen*, *Elchfleisch
+Hackbällchen Rezept*, `site:chefkoch.de Elchfrikadellen OR Elchbouletten`) and English
+(*pan fried moose burger recipe internal temperature*, *moose meatballs pan fry recipe ground
+moose*, *ground moose patties skillet recipe*, *moose meatballs skillet recipe 160°F*,
+*pan-fried moose meatballs cast iron*). No German-tradition moose-mince recipe was found: the
+German-language moose pages are translations or Swedish/Norwegian recipes (VisitNorway.de's
+*Elchfleisch-Frikadellen* is Matprat.no's Norwegian *elgkarbonader*; swedishwild.de and Berliner
+Kurier carry Swedish recipes; mahtava.de's *Elchburger* is Norwegian), and generic German
+*Frikadellen* recipes use mixed pork and beef mince, not moose. Wald-zu-tisch's
+*Rehfrikadellen* and Tendy's *Hirschfrikadellen* use roe deer and venison, not moose. Not
+counted: Earth, Food, and Fire (Markus Mueller, Prince Edward Island; pan-fry or barbecue,
+165 °F) and The Intrepid Eater (Adam Berkelmans, Ontario; cast-iron sear, 145 °F) because both
+would repeat the Canadian tradition just added, and the Intrepid Eater's 145 °F sits below the
+ground-meat floor; Foods + Feels (Tara Klippert; cast-iron skillet, 165 °F, labelled American)
+would repeat Group B North America for the same reason. Boundary check: Girl Heart Food's
+recipe is a cast-iron skillet pan-fry; the page allows grilling as an alternative, and the
+recipe is counted here as pan-fry, not grill.
+
+> ⚠️ **Gate notice** — five records meet the count row and the leaf covers Groups B and D, but
+> only one is numeric and no Group A or Group C pan-fry record has been found; the
+> three-numeric and consensus rows stay open.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-19. Five source recipes with full ingredients and
+> numbered steps; no inferred temperatures; collection status and search log recorded.
