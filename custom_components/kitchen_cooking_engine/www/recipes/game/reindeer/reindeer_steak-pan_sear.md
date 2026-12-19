@@ -6,6 +6,7 @@ name: Reindeer Steak × Pan Sear
 category: game
 meat: reindeer
 cut_type: Reindeer
+culinary_groups: [B, D]
 -->
 # Reindeer Steak × Pan Sear — Recipe Temperature Research
 
@@ -159,6 +160,61 @@ Pan searing passar renbiffen: het panna med smör, biffen ska ligga still tills 
 
 ---
 
+### 5. Spiced reindeer with peach and cranberry compote (inspired by Chef Alan Tsuchiyama, University of Alaska Fairbanks / Kapi'olani Community College)
+**Inspired by**: University of Alaska Fairbanks Reindeer Research Program and Kapi'olani Community College, Chef Alan Tsuchiyama, recipe #40, *Reindeer Recipes* (MP 2015-01), p. 40; https://www.uaf.edu/afes/publications/database/miscellaneous-publications/files/pdfs/MP_2015-01.pdf (published 2017; fetched 2026-12-19)
+**Tradition**: American (Alaska / Pacific Rim) — **Culinary Group B**
+**Serves**: 4 · **Prep**: not stated by source · **Cook**: pan-seared in butter · **Rest**: a few minutes
+
+*The first numeric Group B record in this leaf: a dry toasted-spice rub on reindeer tenderloin, browned in butter and pulled at 130 °F, served with a peach and cranberry compote and a fennel-arugula salad.*
+
+**Ingredients**
+- 4 × 4 oz reindeer tenderloin
+- 2 tsp whole cumin, toasted and ground
+- 2 tsp whole coriander seed, toasted and ground
+- 1 tsp whole fennel seed, toasted and ground
+- 2 tsp dried thyme
+- 2 tsp dried oregano
+- ¼ tsp cayenne pepper
+- ¼ tsp black pepper
+- Salt
+- 1 oz butter
+
+**Method**
+1. Mix all the spices and the salt together.
+2. Season the reindeer with the spice mix.
+3. Brown the reindeer in butter and cook until it reaches **130 °F (54 °C)** internal temperature.
+4. Insert the probe into the thickest part of the fillet. **Pull at 54 °C (130 °F)**.
+5. Remove from the heat, rest for a few minutes and slice. Final serving temperature: **not stated by source**. Serve with the peach and cranberry compote and the fennel-arugula salad.
+
+**Notes**: the source is a university reindeer programme cookbook written with a chef instructor from Hawaii, so its spice rub is Pacific Rim rather than Nordic — the reason it is a separate tradition in this leaf. The PDF text read for this record gives the meat section in full; the compote and salad sections follow it in the book.
+
+---
+
+### 6. Tenderloin of reindeer (inspired by Gunnar Jensen, Maku restaurant, Sorrisniva, via Visit Norway)
+**Inspired by**: Visit Norway, "The Norwegian Cookbook": Gunnar Jensen, Maku restaurant, Sorrisniva Wilderness Lodge, Alta, "Reinsdyr – Tenderloin of reindeer"; https://www.visitnorway.com/things-to-do/food-and-drink/the-norwegian-cookbook/tenderloin-of-reindeer (fetched 2026-12-19)
+**Tradition**: Norwegian — **Culinary Group D** (Nordic)
+**Serves**: 4 · **Prep**: 5 min salting · **Cook**: about 3 min in the pan, plus 30 s basting · **Rest**: until fully rested
+
+*A chef's pan-only version: the tenderloin is turned every minute for 3 minutes, then basted off the heat with foaming butter, thyme and garlic, and served rare.*
+
+**Ingredients**
+- Reindeer tenderloin, 150–200 g per portion (4 portions)
+- Salt
+- 1 tbsp sunflower oil
+- 1 tbsp butter
+- 1 tbsp thyme
+- 2 cloves garlic
+
+**Method**
+1. Salt the meat about 5 minutes before frying. Heat a frying pan to medium-high heat. Add a little sunflower oil and add the meat to the pan. Turn the meat over roughly every minute.
+2. After 3 minutes, add the thyme, butter and garlic to the frying pan and remove from the heat, scooping the melted butter and herbs over the meat for about 30 seconds.
+3. Insert the probe into the thickest part of the tenderloin. **Pull temperature: not stated by source.** The source judges the meat by the rested serving figure it gives in the next step.
+4. Rest the meat. Final serving temperature: **45–50 °C / 113–122 °F** (rare) when fully rested, in the source's own words.
+
+**Notes**: this is the lowest rested target in the leaf, and the source states it as the temperature the meat should have once rested rather than as a pull figure, so the record is kept beside the consensus table as a comparator and not inside the numeric range. It agrees with the leaf's Nordic records that the pan is hot and the time short; it disagrees with them by stopping lower.
+
+---
+
 ## Temperature consensus
 
 | Source | Tradition | Pan heat | Time | Pull temperature |
@@ -166,11 +222,30 @@ Pan searing passar renbiffen: het panna med smör, biffen ska ligga still tills 
 | Köket.se, *Renfilé med blåbärssås* | Swedish (D) | high, then 125 °C oven | sear, then oven to core | **52 °C** |
 | Köket.se, *Reninnanlår à la Norrland* | Swedish (D) | high, then 100 °C oven | sear, then oven to core | **60 °C** |
 | Kotikokki.net | Finnish (D) | high, butter and juniper | 2 min per side | **52–55 °C** |
-| Lapin Liha | Finnish (D) | 7 of 9 | a couple of minutes | no figure published |
+| UAF / Kapi'olani, *Spiced Reindeer* | American (B) | butter, browning heat not stated | until 130 °F | **54 °C** |
 
-Three of the four records pull a reindeer steak at 52–55 °C, and the fourth — the Norrland inside round, which is a roast rather than a steak — goes to 60 °C in a 100 °C oven. Every record is Nordic, so this leaf is a single culinary group however deep it gets, and nothing here speaks for how a non-Nordic kitchen treats the cut.
+Three of the four numeric records pull a reindeer steak at 52–54 °C, and the fourth — the Norrland inside round, which is a roast rather than a steak — goes to 60 °C in a 100 °C oven. The numeric spread is **52–60 °C**. Five of the six records are Nordic; the Alaskan-American chef's record at 54 °C sits inside the Nordic cluster, so it breaks the single-group wall without widening the range.
+
+### Non-numeric records (comparators)
+
+- **Lapin Liha, *Steaks from reindeer tenderloin*** (Finnish, Group D): hot pan at setting 7 of 9, a couple of minutes, basted; no internal temperature and no rest stated.
+- **Visit Norway / Gunnar Jensen, *Tenderloin of reindeer*** (Norwegian, Group D): medium-high pan for 3 minutes, turned every minute, basted off the heat; no pull temperature stated. The source gives **45–50 °C** as the temperature the meat should have when fully rested — the lowest rested target in the leaf, kept out of the numeric range because no pull figure is stated.
+
+**Method-boundary note**: records 1 and 2 are seared in a pan and then finished in a low oven (125 °C and 100 °C) rather than on the hob alone, and record 2 is written for inside round (*innanlår*) as well as saddle. Both were accepted by an earlier pass and are kept here; the boundary finding is reported to the Top agent.
 
 The method's own reason for the low figure is the pan. A steak 2–3 cm thick takes a crust in 2–3 minutes at high heat, and the centre is still 15–20 °C below the surface temperature when the crust forms; the rest — 3–10 minutes depending on the record — finishes it. Carryover on a pan-seared reindeer steak is 3 °C, so a 52 °C pull lands at 55 °C, which is the middle of the cut's medium-rare band.
+
+## Summary
+
+Pan searing is the quickest Nordic way with a reindeer steak: a hot buttered pan, two to three minutes a side, and a short rest. The four numeric records span 52–60 °C pulled, with the Nordic records at 52–60 °C and the Alaskan-American record at 54 °C. Two records state no pull figure: one trusts the eye alone, and a Norwegian chef gives 45–50 °C as the rested target. The cut's `medium_rare` default is supported at 52–55 °C pulled, resting to 55–57 °C.
+
+## Collection status and search log
+
+**Collection met the 4–6-source floor** — 6 source recipes (four numeric: Köket.se ×2, Kotikokki.net, UAF / Kapi'olani; two non-numeric: Lapin Liha, Visit Norway / Gunnar Jensen). Groups B and D present; Groups A and C absent.
+
+**Search log 2026-12-19**: searched English (caribou steak pan fry recipe Canada, reindeer steak recipe British chef), German (Rentiersteak braten Rezept Pfanne, Chefkoch), Norwegian (rensdyrbøf steking, reinsdyrbiff), Swedish (renbiff panna smör), Finnish (poronlihapihvi pannulla), Japanese (トナカイ ステーキ フライパン) and Chinese (驯鹿 牛排 煎) for a Group A, B or C pan-seared reindeer or caribou steak. Japanese and Chinese searches returned venison (鹿肉, a different animal) recipes, not reindeer or caribou; no Group A or Group C reindeer steak record was found. Rejected candidates: gutekueche.ch "Rentiersteak" (Swiss recipe site, no named author, no temperature, and it labels the dish Scandinavian); oppskriftskroken.no "Reinsdyrbiff" (a republishing of Matprat's Norwegian recipe with no internal temperature); Our Everyday Life pan-frying section (the same author and article already recorded in this cut's grill leaf); RecipeLand, Water and Woods and Brian's Belly (anonymous recipe aggregator entries, no temperature); annarbor.com and mikeandsandy.us tenderloin (seared then oven-finished); Visit Norway "Inside round of Reindeer from Finnmark" (seared then finished in an 80–120 °C oven); north-slope.org "Wyoming Tuttu Steak" (no temperature, method given as grill, broil or fry).
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-19. Six source recipes with full ingredients and numbered steps; four numeric sources in consensus; summary, search log and status written.
 
 | Doneness | Renfilé | Ren stekdetaljer |
 |----------|---------|-----------------|

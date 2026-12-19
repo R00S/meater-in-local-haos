@@ -6,6 +6,7 @@ name: Reindeer Steak × Grill
 category: game
 meat: reindeer
 cut_type: Reindeer
+culinary_groups: [B, D]
 -->
 # Reindeer Steak × Grill — Recipe Temperature Research
 
@@ -100,7 +101,7 @@ Renbiff på grill ska ha riktigt het yta och kort tid: pensla med olja, salta st
 **Serves**: 2–4 · **Prep**: 30 min out of the fridge · **Cook**: 10–12 min
 **Culinary tradition**: American (Group B)
 
-*The only Group B record on this cut: season with thyme and pepper, medium-high direct heat, 5–6 minutes a side.*
+*The only numeric Group B record in this leaf: season with thyme and pepper, medium-high direct heat, 5–6 minutes a side.*
 
 **Ingredients**
 - Reindeer steaks
@@ -118,6 +119,78 @@ Renbiff på grill ska ha riktigt het yta och kort tid: pensla med olja, salta st
 
 ---
 
+### 5. Martin Gagné — Grillade de caribou et son jus de cervidé réduit à l'épinette noire (French-Canadian)
+**Inspired by**: Martin Gagné, Recettes-de-chefs.ca; http://recettes-de-chefs.ca/martin-gagne/grillade-de-caribou-et-son-jus-de-cervide-reduit-a-lepinette-noire (fetched 2026-12-19; no publish date shown)
+**Tradition**: French-Canadian / Quebec — **Culinary Group B** (North American)
+**Serves**: 2 · **Prep**: 15 min · **Cook**: 8 min · **Rest**: not stated
+
+*Caribou medallions from wild caribou hunted by Inuit cooperatives in northern Canada; the chef says the recipe is ideal on the barbecue.*
+
+**Ingredients**
+- 2 caribou medallions (médaillons de caribou)
+- Steak spice (quantity not stated by source)
+- ¼ cup red wine
+- 1 grey shallot
+- 1 cup game stock
+- 1 drop black spruce essence (essence d'épinette noire)
+- 1 packet dried morels, rehydrated in water (use the soaking liquid in the sauce)
+- 2 portobello mushrooms
+- Duck fat for cooking (quantity not stated by source)
+
+**Method**
+1. Pat the caribou medallions dry and brush them on both sides with steak spice.
+2. Rehydrate the morels in water for 10 minutes; reserve the soaking liquid.
+3. Grill the medallions on the barbecue with duck fat over high heat; the source also allows a frying pan. Sear well on each side.
+4. **Pull temperature: not stated by source.** The source's own cue is *« la cuisson doit être saignante »* — the meat must be rare.
+5. In the same fat, soften the grey shallot with the portobello mushrooms (keep the mushroom caps whole) and add one drop of black spruce essence.
+6. Deglaze with the red wine and the game stock; reduce by half with the morel soaking liquid.
+7. Serve the medallions with the sauce, for example with potato gratin and small honey-glazed carrots.
+*Final serving temperature: **not stated by source** (rare).*
+
+**Notes**: the author is a Quebec chef cooking wild products of the hunters and gatherers of Quebec; the page publishes no probe figure and judges the meat only by colour and feel. This is a non-numeric comparator in the leaf.
+
+---
+
+### 6. Chef Alan Tsuchiyama / University of Alaska Fairbanks — Grilled Cabernet-Marinated Reindeer (Alaskan / Pacific Rim)
+**Inspired by**: Chef Alan Tsuchiyama, *Reindeer Recipes*, University of Alaska Fairbanks Agricultural and Forestry Experiment Station, MP 2015-01; https://www.uaf.edu/afes/publications/database/miscellaneous-publications/files/pdfs/MP_2015-01.pdf (fetched 2026-12-19; foreword by Greg Finstad, director, Reindeer Research Program; recipes developed at the Culinary Institute of the Pacific, Kapiʻolani Community College, University of Hawaii)
+**Tradition**: Alaskan / Pacific Rim American — **Culinary Group B** (North American; second Group B record in this leaf, from the Pacific Rim rather than the continental United States)
+**Serves**: 4 (yield) · **Prep**: overnight marinade · **Cook**: on the grill · **Rest**: 5 min
+
+**Ingredients — the reindeer**
+- 4 × 4 oz reindeer tenderloin
+- 4 sage leaves, chopped
+- 1 sprig rosemary, chopped
+- 6 mint leaves, chopped
+- 1 sprig thyme, chopped
+- 1 tbsp garlic, chopped
+- ¼ oz shallots, chopped
+- 2 oz red wine
+- 1 oz olive oil
+- Salt and pepper to taste
+
+*Garlic chive butter:*
+- 4 oz butter, softened
+- ½ oz garlic chives, finely chopped
+- ¼ oz lemon juice
+- 1 tbsp shallots, chopped
+- 1 tbsp garlic, chopped
+- ½ tsp Worcestershire sauce
+- ½ tsp Dijon mustard
+- Salt and pepper to taste
+
+**Method**
+1. Mix the sage, rosemary, mint, thyme, garlic, shallots, red wine and olive oil to make a marinade.
+2. Marinate the reindeer overnight.
+3. Season the reindeer with salt and pepper.
+4. **Pull temperature: not stated by source.** Insert a probe in the thickest part of the tenderloin if using one; the source says only to grill to the desired doneness.
+5. Rest the reindeer for five minutes and slice.
+6. For the butter, mix all the butter ingredients, heat in a pan until very soft but not melted, and drizzle over the reindeer.
+*Final serving temperature: **not stated by source**.*
+
+**Notes**: a university experiment-station publication that pairs Alaskan reindeer with a Hawaiian-Pacific culinary-institute recipe. It gives full quantities and steps and an explicit five-minute rest, but no internal temperature. Non-numeric comparator.
+
+---
+
 ## Temperature consensus
 
 | Source | Tradition | Grate heat | Time per side | Pull temperature |
@@ -127,7 +200,9 @@ Renbiff på grill ska ha riktigt het yta och kort tid: pensla med olja, salta st
 | Kotikokki.net | Finnish (D) | hot | 2–3 min | **52–54 °C** |
 | Our Everyday Life | American (B) | medium-high | 5–6 min | **54–60 °C** |
 
-All four records agree on the shape of the cook — direct heat, a few minutes a side, a short rest — and disagree only about where to stop. The three Nordic records cluster at 52–54 °C, which is rare by any beef standard; the American one runs 54–60 °C and calls the top of that band medium. The cut file's `medium_rare` band is 52–57 °C, so it sits across the middle of the four, and the honest reading of this leaf is that a grill cook should pull at 52 °C for the Nordic result and at 56–57 °C for the American one.
+The four numeric records agree on the shape of the cook — direct heat, a few minutes a side, a short rest — and disagree only about where to stop. The three Nordic records cluster at 52–54 °C, which is rare by any beef standard; the American one runs 54–60 °C and calls the top of that band medium. The cut file's `medium_rare` band is 52–57 °C, so it sits across the middle of the four, and the honest reading of this leaf is that a grill cook should pull at 52 °C for the Nordic result and at 56–57 °C for the American one.
+
+Two further records give no internal temperature and sit outside the numeric range as comparators: Martin Gagné (French-Canadian, Group B) sears the medallions hard on the barbecue and calls them *saignante* — rare; Chef Alan Tsuchiyama / University of Alaska Fairbanks (Alaskan / Pacific Rim, Group B) marinates tenderloin overnight and says only "grill to desired doneness", then rests five minutes. Both agree with the numeric records on the short, hot, direct-heat shape of the cook and on a brief rest.
 
 A second, quieter finding: the grate heat and the time per side move together. The three Nordic records use a hot grate and two to three minutes a side; the American record drops to medium-high and doubles the time. Lean reindeer tolerates both, but a hot grate gives the narrower grey band under the crust.
 
@@ -136,3 +211,25 @@ A second, quieter finding: the grate heat and the time per side move together. T
 | Rare | 52 °C (126 °F) | 55 °C (131 °F) |
 | Medium | 57 °C (135 °F) | 62 °C (144 °F) |
 | Well done | 65 °C (149 °F) | 68 °C (154 °F) |
+
+## What makes this method special
+
+Grilling a reindeer steak is a very short, hot cook over direct fire: the steak is thin and has almost no intramuscular fat, so a hard sear sets a brown crust on both sides while the centre stays rosy. The sources show Nordic cooks using a hot grate for two to three minutes a side, a continental American guide dropping the heat and doubling the time, a Quebec chef searing caribou medallions on the barbecue and judging them by eye, and an Alaskan–Hawaiian marinade for tenderloin. Because there is no fat layer to buffer the heat, the window between medium-rare and dry is narrow, and a short rest on a warm plate is what finishes the cook.
+
+## Summary
+
+Grilling gives a reindeer steak a charred, smoky crust and a juicy rosy centre in a few minutes. It is a good match for this lean cut as long as the fire is hot, the steak is turned once and it comes off early; leave it longer and it turns dry and livery. Rest it briefly and serve with lingonberry or cloudberry jam.
+
+## Collection status and search log
+
+**Collection complete for the 4–6-source gate** — 6 source recipes (four numeric: Sweden, Denmark, Finland, American; two non-numeric: French-Canadian, Alaskan/Pacific Rim; Groups B and D).
+
+Search log 2026-12-19: searched in Swedish, Norwegian, Finnish, German, French, Japanese, Chinese and Arabic for grilled reindeer or caribou steak; terms included *grillad renbiff recept temperatur*, *grillet reinsdyrbiff grill*, *poropihvi grilli resepti*, *Rentiersteak grillen Kerntemperatur*, *grillade de caribou*, *トナカイ 肉 グリル レシピ*, *驯鹿肉 烤 食谱* and *لحم الرنة مشوي وصفة*. English searches included *grilled caribou steak recipe temperature*, *grilled reindeer steak recipe temperature medium rare* and *caribou steak grill recipe Alaska*.
+
+Accepted: Martin Gagné, Recettes-de-chefs.ca (French-Canadian, Group B, non-numeric); Chef Alan Tsuchiyama / University of Alaska Fairbanks MP 2015-01 (Alaskan/Pacific Rim, Group B, non-numeric).
+
+Rejected or not used: Arteflame grill-blog recipes (three SEO-style posts by Michiel Schuitemaker, all published or updated the same day with product promotion and generic "Swedish/Finnish/Norwegian style" framing; not used as sources); RecipeLand and BigOven "Grilled Caribou Steaks" (user-submitted aggregation, no named author or publication); creatable.de "Gebranntes Rentier in Biermarinade" (bot-verification wall, page could not be read); grillfuerst.de and grill-kenner.de (temperature guides without a full recipe); gutekueche.ch (pan-sear, not grill); Franchi Food Academy (grilled reindeer inner thighs, a different cut); chefkoch.de search (roast recipes only, no grilled reindeer steak); UAF recipes #21 and #24 (pan-fry and pan-sear, other leaves). No Group A or C grilled reindeer or caribou steak recipe was found in the Japanese, Chinese or Arabic searches; no German full grilled reindeer steak recipe was found.
+
+**Limits**: no Group A or C record; the two Group B records are both non-numeric, so the numeric range still rests on the three Nordic records and one continental American record; reindeer is a circumpolar meat.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-19. Six source recipes with full ingredients and numbered steps; four numeric sources in consensus; method description and summary written.
