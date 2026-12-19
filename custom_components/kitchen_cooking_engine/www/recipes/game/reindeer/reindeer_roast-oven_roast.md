@@ -6,6 +6,7 @@ name: Reindeer Roast × Oven Roast
 category: game
 meat: reindeer
 cut_type: Reindeer
+culinary_groups: [B, D]
 -->
 # Reindeer Roast × Oven Roast — Recipe Temperature Research
 
@@ -205,6 +206,35 @@ från silverhinnan och från skarven mellan innanlår och ytterlår.
 
 ---
 
+### 6. Slow-Roasted Reindeer (Albert Eiríksson, Albert eldar)
+**Inspired by**: Albert Eiríksson, "Slow-Roasted Reindeer", Albert eldar (Icelandic recipe site); https://alberteldar.is/en/2026/09/21/slow-roasted-reindeer (published 2026-09-21; fetched 2026-12-19)
+**Tradition**: Icelandic home cooking — **Culinary Group D** (Scandinavian/Nordic)
+**Serves**: not stated by source (2.2 kg roast) · **Prep**: not stated by source · **Cook**: 3 hr 10 min in three oven stages · **Rest**: about 10 min
+
+*A whole 2.2 kg reindeer roast cooked from cold in three rising oven stages without a hob sear, seasoned with juniper, thyme and blueberries.*
+
+**Temperature guidance** (as the source states it):
+- Oven stages: **50 °C (120 °F) for 2 hours**, then **80 °C (175 °F) for 40 minutes**, then **120 °C (250 °F) for about 30 minutes**
+- No internal temperature stated by the source
+- Rest about **10 minutes** before slicing
+
+**Ingredients**
+- 2.2 kg reindeer roast
+- ⅓ dl juniper berries, crushed · 2 tbsp thyme · 2–3 tbsp game seasoning
+- Blueberries, to taste · salt and freshly ground black pepper · 1 dl oil
+- To serve: festive salad, sweet potato mash, mushroom sauce with blueberry jam
+
+**Method**
+1. Take the reindeer out of the refrigerator and season it with the crushed juniper berries, thyme, game seasoning, blueberries, salt and pepper.
+2. Pour the oil into the bottom of an ovenproof dish and place the meat in the dish.
+3. Cook at **50 °C (120 °F) for 2 hours**. Increase the oven temperature to **80 °C (175 °F)** and cook for a further **40 minutes**. Finally, increase the temperature to **120 °C (250 °F)** and cook for approximately **30 minutes** more.
+4. Remove the meat from the oven and rest it about **10 minutes** before slicing.
+5. Serve with a festive salad, sweet potato mash and mushroom sauce with blueberry jam.
+
+**Notes**: the author notes that he usually sears reindeer in a pan first, but skipped that step this time and cooked slowly at low temperature; the result was tender and juicy. It is the only Icelandic record on this leaf and gives oven temperatures and times only, with no probe figure.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Source | Oven | Pull temperature | Final serving temp |
@@ -214,12 +244,39 @@ från silverhinnan och från skarven mellan innanlår och ytterlår.
 | Norwegian | NJFF, *Reinsdyrstek* | 125 °C | **58–62 °C** medium, 70 °C medium-plus, 75 °C fully cooked | 65–66 °C |
 | Finnish | Lapin Liha, rump roast | 150 °C after searing | **54 °C** | rest 5–10 min |
 | Gwich'in (Yukon) | Old Crow, *Caribou Roast with Gravy* | 250 °F (121 °C), covered | no figure — 3–4 hr by time | — |
+| Icelandic | Albert eldar, *Slow-Roasted Reindeer* | 50 → 80 → 120 °C, unseared | no figure — 3 hr 10 min by time | 10 min |
 
 The numeric spread is **54–75 °C**, and the widest single scale is still the Norwegian one, which offers four bands from 55 °C to 75 °C for the same joint. Reindeer is not a meat with a consensus temperature; it is a meat with a consensus *technique* — sear, low oven, thermometer — and a cultural argument about where to stop. Lapin Liha's 54 °C is the low end and is tied to a 250 g portion that is mostly surface; the Swedish source stops at 60 °C and calls it done; the Finnish four-hour *poronpaisti* runs to 65–70 °C; the Norwegian hunters' body publishes 75 °C as "fully cooked" while recommending 58–62 °C for the table. The Gwich'in record adds a fifth position without a number: cover the pot, cook three to four hours, and lay the animal's own back fat over the lean roast.
 
 For a probe user the practical target is 60–62 °C pulled, resting to 64–66 °C. Above 70 °C the roast loses the
 quality that makes it worth cooking at all, which is why the 75 °C band exists as a preference rather than a
-recommendation.
+recommendation. The Icelandic record adds a sixth position without a probe figure: no sear, three rising oven
+stages from 50 °C to 120 °C, and time alone as the doneness cue; its low start is consistent with the Nordic
+low-oven advice, and it cannot be compared as a pull temperature because it states none.
+
+## Summary
+
+Oven roasting is the festive Nordic method for a reindeer roast: sear a lean tied round (or cook it unseared as
+in the Icelandic record), then roast slowly at 100–150 °C and stop short of drying the meat. The five numeric
+records span 54–75 °C and the widest Norwegian scale offers four bands; the two non-numeric records (Gwich'in
+and Icelandic) cook by time. The cut's `medium_rare` default is supported at 54–60 °C pulled, resting to 63–66 °C.
+
+## Collection status and search log
+
+**Collection met the 4–6-source floor** — 6 source recipes (four numeric: Köket.se, HS.fi, NJFF, Lapin Liha; two
+non-numeric: Old Crow, Albert eldar). Groups B and D present; Groups A and C absent.
+
+**Search log 2026-12-19**: searched Japanese (トナカイ 肉 ロースト, トナカイ オーブン), Chinese (驯鹿肉 烤 食谱),
+English (reindeer roast recipe Japanese, slow roasted reindeer), Norwegian (reinsdyrstek), Swedish (renstek ugn)
+and Icelandic for a Group A or C oven-roast record. The Icelandic recipe (Albert eldar) was added as record 6.
+Japanese searches returned Finnish reindeer dishes, a Japanese venison roast (鹿肉, different animal), and
+reindeer-themed party food; Chinese searches returned venison or no reindeer recipe. Masalamagic "Spicy reindeer
+roast" was not counted: the page names no human author, and the recipe is a spiced Norwegian Christmas roast
+whose culinary group is unclear. Group C was not found in the earlier searches and no new Group C source
+appeared.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-19. Six source recipes with full ingredients and numbered steps;
+> four numeric sources in consensus; summary, search log and status written.
 
 ## Rejected source (2026-12-14)
 
