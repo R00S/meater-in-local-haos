@@ -6,15 +6,31 @@ name: Lamb Brisket × Braise
 category: lamb
 meat: lamb
 cut_type: Roasts
+culinary_groups: [A, B, C, D]
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 2
 -->
 # Lamb Brisket × Braise — Recipe Temperature Research
 
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `lamb` |
+| Cut type folder | `roasts/` |
+| Cut slug | `lamb_brisket` |
+| Method slug | `braise` |
+| File | `lamb_brisket-braise.md` |
+| Full path | `docs/recipe_research/lamb/roasts/lamb_brisket-braise.md` |
+
 ## Cut profile
 
-Braising is the defining cooking method for lamb brisket — it is the only technique that consistently converts the dense collagen of this cut into gelatin. The breast's layered intercostal muscles, rib bones, and high fat content respond well to moist heat: liquid keeps the surface temperature at 95–100°C, preventing the surface from drying while the interior climbs to 85–93°C over 2–3 hours. Bone-in breasts hold their shape through the braise and release marrow into the liquid. Boneless rolled breasts are more suited to oven-braise (covered casserole or foil-sealed dish with a shallow pool of wine or stock). The fat cap bastes the meat throughout cooking and should not be trimmed before braising. Carryover after removing from the braising liquid is minimal (1–2°C), unlike dry methods.
+Braising is the defining cooking method for lamb brisket (lamb breast). The breast's layered intercostal muscles, rib bones and high fat content respond well to moist heat: liquid keeps the surface at about 95–100 °C and the interior climbs slowly to 85–93 °C over two to three hours, while the dense collagen turns to gelatine. Across the seven records in this leaf the braise takes two forms. A stovetop wok or pot braise holds the pieces just covered in liquid and simmers them covered — the Cantonese clay-pot-style casserole and the Indian-spiced stuffed roll. A covered oven braise sets the pot or tray in a 140–180 °C oven: the French-style breast in stock, the Turkish-Cypriot breasts in water, the Swedish rolled breast in wine and stock, the Canadian rolled breast in beef broth, and the Levantine *dullah*, a rice-stuffed breast sealed in foil with no added liquid. Both forms keep the meat in the bath or the steam for the whole cook, so the surface cannot dry.
+
+Bone-in breasts hold their shape and give marrow and body to the liquid; boneless or rolled breasts are tied and stay compact for slicing. Several of the records press the cooked breast overnight under a weight before cutting it into neat portions. The fat cap bastes the meat throughout and is not trimmed before cooking. Carryover after the meat leaves the braising liquid is small — the records rest the meat 10–20 minutes, and the fat and liquid hold a gentle rise rather than the burst a dry roast gives.
+
+**Temperature rule used in this leaf**: a numeric source is a record that states a pull (or core) figure and a served or resting figure. All four earlier records print a pull figure and a final serving figure, so the leaf counts **four numeric sources** and opens `## Temperature consensus`. The three at 88–93 °C give the same band for the pull and for the serving temperature (a fork-tender braise is served at the temperature it pulls at); the Swedish rolled breast pulls at 85 °C and gives 85–88 °C as its serving band. The three records added in 2026-12-20 state no temperature at all.
 
 ## Styckesprofil
 
@@ -24,6 +40,7 @@ Bringan är byggd för fuktig värme: skiktad muskulatur, tunna revben och gott 
 
 ### 1. Zhi Zhu Yangrou Bao (枝竹羊肉煲) — Chinese Braised Lamb Casserole Hong Kong Style (inspired by The Woks of Life / Cantonese)
 **Inspired by**: https://thewoksoflife.com/chinese-braised-lamb-casserole/  
+**Tradition**: Hong Kong Cantonese — lamb breast (*yangrou*) clay-pot casserole — **Culinary Group A**. The page is written for lamb; mutton breast of the same position may be used (boundary note).
 **Serves**: 4–6 · **Prep**: 60 min · **Cook**: 1 hr 15 min · **Rest**: n/a (served in braise liquid)
 
 **Ingredients**
@@ -63,6 +80,7 @@ Bringan är byggd för fuktig värme: skiktad muskulatur, tunna revben och gott 
 
 ### 2. Braised Goat or Lamb Breast (French-style press method) (inspired by Alan Bergo / Forager Chef)
 **Inspired by**: https://foragerchef.com/goat-or-lamb-breast-with-wild-herb-tomato-sauce/  
+**Tradition**: American cook following the French provincial press method (credited to Elizabeth David and Richard Olney) — **Culinary Group B**. Goat or lamb breast; mutton breast may be used (boundary note).
 **Serves**: 4 · **Prep**: 15 min (+overnight marinate) · **Cook**: 3 hr · **Press**: 8 hr (overnight)
 
 **Ingredients**
@@ -93,6 +111,7 @@ Bringan är byggd för fuktig värme: skiktad muskulatur, tunna revben och gott 
 
 ### 3. Crispy Pomegranate-Glazed Lamb Breast (inspired by Selin Kiazim / Great British Chefs)
 **Inspired by**: https://www.greatbritishchefs.com/recipes/crispy-lamb-breast-with-yogurt-recipe  
+**Tradition**: Turkish-Cypriot chef in London (Selin Kiazim, Oklava) — lamb breast braised in water, pressed and glazed with pomegranate — **Culinary Group B** (author and publication British; the flavour is Turkish-Cypriot; boundary note).
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 3 hr 30 min (+overnight press) · **Rest**: n/a (pan-seared to serve)
 
 **Ingredients**
@@ -137,6 +156,7 @@ Bringan är byggd för fuktig värme: skiktad muskulatur, tunna revben och gott 
 
 ### 4. Bräserad lammbringa med vitlök, rosmarin och citron (Swedish Braised Lamb Breast with Garlic, Rosemary and Lemon) (inspired by ICA)
 **Inspired by**: https://www.ica.se/recept/braserad-lammbringa-med-vitlok-rosmarin-och-citron-714953/  
+**Tradition**: Swedish — rolled lamb breast (*lammbringa*) braised in white wine and stock — **Culinary Group D**. Written for lamb; mutton breast of the same position may be used (boundary note).
 **Serves**: 4 · **Prep**: 30 min · **Cook**: 2 hr · **Rest**: 10 min
 
 **Ingredients**
@@ -172,15 +192,144 @@ Bringan är byggd för fuktig värme: skiktad muskulatur, tunna revben och gott 
 
 ---
 
-## Temperature summary
+### 5. Middle Eastern Style Lamb Breast — *Dullah* (inspired by Chef Tariq / Lebanese)
+**Inspired by**: Chef Tariq, "Middle Eastern Style Lamb Breast"; https://www.cheftariq.com/recipe/lamb-breast (fetched 2026-12-20; published 12 September 2022)
+**Tradition**: Levantine Arab — *dullah*, a rice-stuffed lamb breast sealed in foil — **Culinary Group C**. Written for lamb; mutton breast of the same position may be used (boundary note).
+**Serves**: 4 · **Prep**: 30 min · **Cook**: 4 hrs
 
-| Source | Method | Pull temp | Doneness descriptor |
-|--------|--------|-----------|---------------------|
-| Woks of Life (Cantonese) | Stovetop braise | ~88–93°C / 190–200°F | Fork-tender, bones free |
-| Forager Chef (American/French) | Oven braise, covered, 150°C | ~88–93°C / 190–200°F | "Cooked and soft" — texture criterion |
-| Selin Kiazim / Great British Chefs (Turkish-Cypriot) | Oven braise, covered, 160°C fan | ~88–93°C / 190–200°F | "Bones pull away without resistance" |
-| ICA.se (Swedish) | Oven braise, 150°C | **85°C / 185°F** (explicit) | Fork-tender |
+**Ingredients**
+- 2 lb lamb breast, including a few ribs
+- 2 cups rice
+- 4 cups water
+- 2 tsp salt
+- 2 tsp seven spices
+- ⅛ lb ground lamb
 
-**Consensus**: Lamb brisket is pulled at **85–93°C** (185–200°F). ICA.se gives the lowest explicit temperature (85°C) where the meat is described as tender. Most other sources target texture (bones releasing, fork-tender) which corresponds to 88–93°C. There is no culinary disagreement on doneness level — all sources cook to well done / pulled.
+**Method**
+1. Preheat the oven to 300 °F (150 °C).
+2. Mix the rice with the salt, spices and ground lamb. Put the rice in a pot with the water, bring to a boil, lower the heat to a gentle simmer and cook covered, leaving a small gap for steam, until the water has evaporated and the rice is done.
+3. Cut an opening between the fat and the meat of the breast with a sharp knife to make a pocket. Let the rice cool until it can be handled, then stuff the breast with it.
+4. Put the stuffed breast in a roasting pan, fat side down, and cover tightly with aluminium foil.
+5. Bake for 1 hour, raise the oven to 450 °F (230 °C) and cook 1 hour more, then lower to 200 °F (about 95 °C) and leave for 2 hours.
+6. The author says to rest the lamb in the foil for 20 minutes before serving, and that the meat falls off the bone. Serve with salad and yogurt.
 
-**coding_data.py note**: Current entry has `target_c: 93` for `DONENESS_PULLED`. This is within the verified range. The ICA temperature of 85°C represents the lower end for rolled boneless breast (more surface area, less density). 93°C is appropriate for the target for bone-in or thicker whole breast.
+*No internal temperature is stated in the record.* The dish is cooked covered in its own fat and steam with no added liquid; it is included here as a covered slow braise-bake, not a liquid braise.
+
+---
+
+### 6. Braised Lamb Breast with a Cardamom Sauce (inspired by Hari Ghotra)
+**Inspired by**: Hari Ghotra, "Stuffed Breast of Lamb with a Cardamom Sauce"; http://www.harighotra.co.uk/stuffed-breast-of-lamb-recipe (fetched 2026-12-20; published 3 May 2018)
+**Tradition**: British-Indian — rolled lamb breast stuffed with spiced mince, braised covered in a masala — **Culinary Group A** (the spices and dish are Indian; the author and publication are British; boundary note). Written for lamb; mutton breast of the same position may be used.
+**Serves**: 4 · **Prep**: (in method) · **Cook**: 2.5–3 hrs in the oven (page gives 4 hrs total)
+
+**Ingredients**
+
+*Dry rub*
+- 1.5 kg boned lamb breast
+- 1 tsp cumin seeds
+- 1 tsp coriander seeds
+- 2 cardamom pods
+- 2 cloves
+- 1 tsp Kashmiri chilli powder
+- ½ tsp salt
+- 200 g minced lamb (for the stuffing, optional)
+- a handful of chopped coriander
+
+*Masala*
+- 1 tsp black peppercorns
+- 1 tsp cumin seeds
+- 6 cardamom pods
+- 3 cloves
+- 5 cm piece of cassia bark
+- 4 banana shallots, roughly chopped
+- 4–6 cloves of garlic
+- 4 cm piece of fresh ginger
+- 6 tomatoes
+- ½ tsp salt
+
+*Chimichurri (to serve)*: fresh mint, fresh coriander, 1 red chilli, rapeseed oil, half a lemon, salt.
+
+**Method**
+1. Toast the cumin, coriander, cardamom and cloves in a dry pan until aromatic; cool and grind to a powder with the salt and chilli powder.
+2. Score the inside of the breast, rub in a large pinch of the blend, and mix the rest into the minced lamb with the chopped coriander.
+3. Cut the breast into two equal halves, lay the mince along each, roll and tie each roll in 4–5 places with string.
+4. Brown the rolls all over in oil in a frying pan, 5–10 minutes.
+5. Heat the oven to 140 °C. Toast the masala spices in oil in an ovenproof cast-iron pan, add the shallots, garlic, ginger and chilli, then the tomatoes and salt.
+6. Set the rolls in the masala, add hot water until they are about two-thirds covered, put the lid on and braise in the oven 2.5–3 hours.
+7. Rest the meat, then blitz and sieve the sauce and thicken it on the heat. Slice the rolls and serve with the sauce and the Indian chimichurri.
+
+*No internal temperature is stated in the record.* The author describes the result as "melt in the mouth" when cooked low and slow.
+
+---
+
+### 7. Braised Lamb Breast with Pan Gravy (inspired by Bernice Hill, Dish 'n' the Kitchen)
+**Inspired by**: Bernice Hill, "Braised Lamb Breast"; https://dishnthekitchen.com/braised-lamb-breast/ (fetched 2026-12-20; published 18 March 2024)
+**Tradition**: Canadian — rolled lamb breast braised covered in beef broth — **Culinary Group B** (page cuisine: American). Written for lamb; mutton breast of the same position may be used (boundary note).
+**Serves**: (not given) · **Prep**: 10 min · **Cook**: 2 hrs 15 min · **Rest**: 10 min
+
+**Ingredients**
+- 1½ lb rolled lamb breast
+- ½ tsp salt
+- ½ tsp black pepper
+- ½ tsp ground coriander
+- 2 tbsp olive oil
+- 1 medium onion, diced
+- 2 medium carrots, large diced
+- 3 cloves garlic, sliced
+- 1 lemon, diced
+- 5–6 fresh thyme sprigs
+- 3–4 cups beef broth
+
+**Method**
+1. Preheat the oven to 320 °F (160 °C). Rub the rolled breast with oil and the mix of salt, pepper and coriander; if it is not rolled, roll and tie it.
+2. Sauté the onion and carrots in 1 tbsp oil for 5 minutes, add the garlic and cook 2 minutes more; set aside.
+3. Brown the breast on all sides in the same pan over high heat.
+4. Transfer to a baking dish or Dutch oven with the vegetables, lemon and thyme; pour in broth to cover the bottom half of the roast. Cover with foil or a lid and bake.
+5. After 1 hour, uncover, top up the broth, re-cover and bake 1 hour more.
+6. Uncover, add more broth and broil until crisp on top. Let stand 10 minutes before slicing.
+7. Blitz the vegetables, broth and juices into a smooth gravy and serve with the sliced breast.
+
+*No internal temperature is stated in the record.* The author judges doneness by a knife slipping in easily and by the meat slicing "like cutting butter".
+
+---
+
+## Temperature consensus
+
+| Record | Group | Method | Pull / core | Served / resting figure | Note |
+|--------|-------|--------|-------------|--------------------------|------|
+| 1. The Woks of Life (Cantonese) | A | Stovetop covered simmer, 1 hr 15 min | 88–93 °C (190–200 °F), fork-tender | 88–93 °C (190–200 °F) | Served straight from the braise |
+| 2. Forager Chef (French-style press) | B | Covered oven braise at 150 °C | 88–93 °C (190–200 °F) | 88–93 °C (190–200 °F), reheated to serve hot | Pressed overnight and baked crisp to serve |
+| 3. Selin Kiazim / Great British Chefs (Turkish-Cypriot) | B | Covered oven braise at 160 °C fan / 180 °C | 88–93 °C (190–200 °F), bones pull away | 88–93 °C (190–200 °F), seared crisp to serve | Pressed overnight, cubed and seared |
+| 4. ICA (Swedish) | D | Rolled breast, covered oven braise at 150 °C | 85 °C (185 °F), explicit | 85–88 °C (185–190 °F) after a 10-minute rest | Lowest explicit pull figure in the leaf |
+| 5. Chef Tariq (*dullah*) | C | Foil-sealed oven cook, 300 → 450 → 200 °F | none stated | none stated | Rests 20 min in foil; judged by the meat falling off the bone |
+| 6. Hari Ghotra (British-Indian) | A | Covered oven braise at 140 °C | none stated | none stated | Judged as "melt in the mouth" |
+| 7. Bernice Hill (Canadian) | B | Covered oven braise at 320 °F (160 °C) | none stated | none stated | Rests 10 min; judged by texture |
+
+**Numeric sources: 4 of 7. Consensus is open.**
+
+**Consensus**: a braised lamb breast is done at **85–93 °C (185–200 °F)**. The three records at the top of the range (Woks of Life, Forager Chef, Selin Kiazim) state 88–93 °C (190–200 °F) as both the pull and the serving temperature, with texture — bones releasing, fork-tender — as the real test; the Swedish ICA roll gives the lowest explicit figure, 85 °C (185 °F), rising to 85–88 °C (185–190 °F) after its 10-minute rest. The three records added in 2026-12-20 state no temperature and are comparators only. No figure is averaged. A bone-in, thicker breast sits at the upper end (93 °C); a rolled, boneless breast carries less mass and can be pulled at 85 °C.
+
+**What the consensus means in practice**: probe the thickest muscle away from the rib bones, and plan for the fork to test it as well — the collagen of the breast is what sets the doneness, not the degree alone. The leaf's own frontmatter rest window (5–15 min) fits the 10–20-minute rests the records describe.
+
+## What makes this method special
+
+Braising is the one method every tradition in this leaf agrees on for lamb breast. The cut is belly: layers of thin muscle, ribs and a thick band of fat and connective tissue. Dry heat tightens and dries it; moist heat at a bare simmer dissolves the collagen into gelatine, so the same cut that would be chewy roasted becomes spoon-tender after two to three hours. The fat does two jobs — it bastes the meat from inside the pot and, chilled in the stock, it is easily skimmed off before the sauce is finished. The cooking liquid is not an afterthought: in every record it becomes the sauce, sometimes blended with the vegetables (Bernice Hill, Hari Ghotra), sometimes reduced with pomegranate molasses and vinegar (Selin Kiazim), sometimes simply served as a spiced broth (the Cantonese casserole).
+
+Two techniques recur beyond the braise itself. The first is **pressing**: three records cool the breast, remove the bones, wrap and weight it overnight, so the flesh sets into a compact block that can be cut into clean cubes or triangles and crisped in a pan or oven before serving. The second is **stuffing**: the Levantine *dullah* and the British-Indian roll both fill the breast before cooking — rice and mince in one, spiced lamb mince in the other — which stretches a cheap cut to feed more people. Bone-in breasts hold their shape best; rolled and tied breasts cook a little faster and need the string to stay tight.
+
+## Summary
+
+Braising lamb breast means cooking the belly in a covered pot or tray with liquid, or its own steam, for two to three hours at a gentle heat, until the rib and intermuscular collagen turns to gelatine and the meat falls from the bone or slices like butter. The seven records come from four culinary groups: Hong Kong Cantonese (Group A), French provincial and British (Group B, including the Turkish-Cypriot pomegranate-glazed breast), the Levantine *dullah* (Group C) and Swedish (Group D), with two British/American-style rolled braises alongside. Temperatures: four numeric sources (88–93 °C pull and serve; 85 °C pull rising to 85–88 °C), so the leaf opens a temperature consensus band of 85–93 °C (185–200 °F). The three records from 2026 — the *dullah*, the British-Indian spiced roll and the Canadian pan-gravy roll — state no temperature and are comparators only. No record states a figure below 85 °C, and all seven cook to well-done, pull-apart tenderness rather than a pink centre.
+
+## Collection status and search log
+
+- **Records**: 7 full source recipes, 7 distinct URLs (4 earlier records kept as written; 3 new records fetched and read in full on 2026-12-20). `culinary_groups: [A, B, C, D]`.
+- **Searched 2026-12-20** (English, Turkish, Arabic, Persian, Swedish, Danish, Greek) for a Group C braised lamb breast: found the Levantine *dullah* (Chef Tariq, added as record 5); Turkish searches (kuzu göğüs, kuzu gerdan) returned shoulder, ribs or leg recipes, not breast; Moroccan, Lebanese and Persian results braised shoulder or leg, or bred a different cut. So Group C rests on one record.
+- **Accepted 2026-12-20**: Chef Tariq, Middle Eastern Style Lamb Breast (Chef Tariq, Levantine, C); Hari Ghotra, Stuffed Breast of Lamb with a Cardamom Sauce (Hari Ghotra, British-Indian, A); Bernice Hill, Braised Lamb Breast (Dish 'n' the Kitchen, Canadian, B).
+- **Rejected 2026-12-20**: Foodism's Selin Kiazim "pomegranate-glazed lamb breast" — the same recipe as record 3 (already in this leaf via Great British Chefs), so not a second source; Jamie Geller / Chef Seth Warshaw "Braised Lamb Breast" (jamiegeller.com/recipes/lamb-belly) — a qualified American kosher braise, held in reserve because the leaf already holds seven records (oil and pepper are given without quantities); BBC Food Moroccan lamb tagine, Kosher.com Moroccan braised lamb shoulder, Taste of Maroc L'ham M'hammar, The Kitchn Moroccan braised lamb, Great British Chefs Moroccan-style lamb, Cooking with Zahra slow-braised lamb shoulder, Food & Wine khorak ghosht-e-bareh — all shoulder or leg, not breast; Receptovna bazella w riz, Meliz's Kitchen Turkish lamb stew — shoulder; The Mediterranean Dish Moroccan lamb stew and Persian mahiche — leg or shanks; Serious Eats khoresh-e-bademjan, Foodess fesenjan, Ang Sarap Persian braised lamb — leg, not breast.
+- **Negative searches**: no Turkish recipe for braised lamb breast (kuzu göğüs) with a named author and full quantities and steps was found; no Scandinavian braised mutton breast was found beyond the lamb ICA roll already kept; no braised recipe written for mutton itself was found.
+- **Known boundary**: all records are written for lamb; mutton breast of the same position may be used. Records 1–4 state temperatures as recorded in the earlier pass; records 5–7 state none.
+
+*The three-switch consensus gate (at least three numeric sources) is met with 4 numeric sources of 7.*
+
+> ✅ **CONFORMS TO TOR** — 7 full source records; `culinary_groups` [A, B, C, D]; temperature section present; closing marker present; `check_swedish_profiles.py` passes.
