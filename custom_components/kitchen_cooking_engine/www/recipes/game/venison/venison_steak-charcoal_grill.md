@@ -6,6 +6,7 @@ name: Venison Steak × Charcoal Grill
 category: game
 meat: venison
 cut_type: Venison
+culinary_groups: [B, C, D]
 -->
 # Venison Steak × Charcoal Grill — Recipe Temperature Research
 
@@ -23,12 +24,15 @@ cut_type: Venison
 ## Cut profile (method-specific)
 
 Charcoal is the method the American hunting-and-barbecue record reaches for when it wants a venison
-steak to taste of fire, and the four records here agree on the shape of the cook: a **very hot bed of
-coals, 400–500 °F (200–260 °C)**, two to four minutes a side, and a pull between **120 and 130 °F
-(49–54 °C)**. HowToBBQRight works at 475–500 °F over coals with a GrillGrate and pulls at 120 °F for
-rare; Kamado Joe sets a ceramic cooker to 450–500 °F and pulls at 125–130 °F; Oklahoma Joe's sears two
-minutes a side over coals and then moves the meat to the cold side to reach 130 °F; Napoleon sears in
-one-minute turns at 400 °F and pulls at 120–125 °F.
+steak to taste of fire, and the six records here share the shape of the cook: a **very hot bed of
+coals, 400–500 °F (200–260 °C)**, two to four minutes a side over the coals (or a minute or two in the Swedish and South
+African records), and a pull between **120 and 133 °F (49–56 °C)**. HowToBBQRight works at 475–500 °F
+over coals with a GrillGrate and pulls at 120 °F for rare; Kamado Joe sets a ceramic cooker to
+450–500 °F and pulls at 125–130 °F; Oklahoma Joe's sears two minutes a side over coals and then moves
+the meat to the cold side to reach 130 °F; Napoleon sears in one-minute turns at 400 °F and pulls at
+120–125 °F. The Swedish Jakt & Jägare record grills a flattened fallow-deer haunch beside the coals
+to 54–56 °C, and the South African braai record turns the meat continuously over high charcoal heat
+and asks for it rare without a number.
 
 The cut is why the numbers are so low and the heat so high. A backstrap or haunch steak has almost no
 intramuscular fat, so the window between rare and grey is a couple of minutes; a hot fire builds the
@@ -126,6 +130,62 @@ minuter ändå.
 
 ---
 
+### 5. Grillad hjort i tomatsallad (inspired by Jakt & Jägare)
+**Inspired by**: Catarina Bennetoft, Jakt & Jägare (Jägarnas Riksförbund), "Grillad hjort i tomatsallad"; https://www.jaktojagare.se/mat/grillad-hjort-i-tomatsallad (fetched 2026-12-20; published 2026-06-04 in Jakt & Jägare #5.2026). Swedish.
+**Serves**: 4–6 · **Prep**: 10 min · **Cook**: not stated (grilled beside the coals) · **Rest**: at least 10 min
+
+**Ingredients**
+- 500–800 g venison haunch (*ytterlår av dovhjort*, outer thigh of fallow deer), at room temperature
+- 1 tsp salt
+- ½ tsp freshly ground black pepper
+- 1 small red onion
+- ½ dl white wine vinegar
+- ¾ dl olive oil, preferably extra virgin
+- 1 tbsp Dijon mustard
+- ½–1 tsp salt
+- 2 g freshly ground black pepper (2 krm)
+- 500 g mixed tomatoes, ideally in several colours
+- 2 avocados
+- ½ dl chopped dill
+- 2 tsp tarragon
+- Bread, to serve
+
+**Method**
+1. Light the grill and flatten the haunch slightly with the base of a saucepan, with a sheet of baking paper between.
+2. Season the meat all over with salt and pepper. Grill it on both sides until it takes colour. Insert the probe thermometer and continue grilling beside the coals until the centre reaches the target.
+3. Peel and finely chop the red onion, mix it with the vinegar and let it stand 10 minutes so the onion softens and takes flavour.
+4. Add the olive oil, mustard, salt and pepper to the dressing.
+5. Cut the tomatoes into halves or uneven pieces; halve and slice the avocados.
+6. Slice the rested meat. Toss the tomatoes and avocado with the dressing, add the chopped dill and tarragon, arrange the salad on a platter, distribute the meat over it and serve at once with bread.
+
+**Tradition**: Swedish — **Culinary Group D** (Scandinavian).
+**Probe and endpoint**: explicit — insert the thermometer after the meat is coloured and continue grilling beside the coals to **54–56 °C (129–133 °F)**. Rest at least 10 minutes (the source also allows letting the meat cool completely if preparing ahead). Final serving temperature: **not stated by source**.
+
+---
+
+### 6. Harissa Grilled Venison (inspired by Woolworths TASTE)
+**Inspired by**: Vusi Ndlovu, Woolworths TASTE, "Harissa grilled venison"; https://taste.co.za/recipes/harissa-grilled-venison/ (fetched 2026-12-20; published 2024-02-12). South African.
+**Serves**: 4–6 · **Prep**: 5 min · **Cook**: 5 min
+
+**Ingredients**
+- 500 g venison (the author prefers springbok loin; ostrich also works)
+- 4 tbsp canola oil
+- Salt, to taste
+- 5 tbsp harissa spice rub
+- 1 Hass avocado
+- Dressing: 90 g gooseberries; 3 cups fynbos vinegar; salt, to taste
+
+**Method**
+1. Prepare a braai with charcoal. Rub the venison with the canola oil, then season with salt and the harissa rub. Set aside.
+2. To make the dressing, blister the gooseberries in a sieve or pan over the fire. Blend them with the vinegar, adjusting with water to a sweet, slightly tart dressing.
+3. Grill the venison over high heat, turning continuously. The meat should be rare. Rest it in a warm place.
+4. Thinly slice the avocado onto a plate, slice the venison thinly and arrange it on top of the avocado. Season with salt and drizzle over the dressing.
+
+**Tradition**: South African braai — **Culinary Group C** (African).
+**Probe and endpoint**: the source gives no probe step and no number; it judges doneness by colour — "the meat should be rare". **Pull temperature: not stated by source.** Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature evidence
 
 | Source | Grate temperature | Pull temperature | Tradition |
@@ -134,22 +194,58 @@ minuter ändå.
 | Oklahoma Joe's | coals, two-zone | 130 °F | American |
 | Kamado Joe | 450–500 °F | 120 °F rare, 125–130 °F medium rare | American |
 | Napoleon | 400 °F | 120–125 °F → 130–135 °F rested | Canadian |
+| Jakt & Jägare | beside the coals (no grate figure) | 54–56 °C (129–133 °F), rested at least 10 min | Swedish |
+| Woolworths TASTE | high heat over charcoal | none stated — "the meat should be rare" | South African |
 
-Four published figures inside a 10 °F band, all from Group B, and one of the four says plainly that
-its figures do not apply to hunted meat. The leaf records the band and the caveat.
+Five records state a numeric pull: the four North American figures sit inside a 10 °F band, and the
+Swedish record pulls at 54–56 °C (129–133 °F), at the top of that band and slightly above it. The
+South African braai record states only "the meat should be rare" and gives no number. One of the North
+American records says plainly that its figures do not apply to hunted meat; the leaf records the band
+and the caveat.
 
 ## What makes this method special
 
 Charcoal gives this cut two things a gas grill and a pan do not: radiant heat from below that is hot
 enough to crust a lean steak in ninety seconds, and a second, cooler zone on the same fire to finish
-it. Every record here uses both — the two-zone set-up, the move to the cold side, the closed lid — and
-every one of them pulls at 120–130 °F, which is 10–20 °F below what the same cooks would take a beef
-steak to. The method's weakness is the same as its strength: the fire is hottest exactly where the
-steak is thinnest, so the timing is measured in half-minutes.
+it. Most records here use both — the two-zone set-up, the move to the cold side, the closed lid — and
+every numeric record pulls at 120–133 °F, which is 10–20 °F below what the same cooks would take a beef
+steak to. The Swedish and South African records show the same fire used hotter and faster: a minute or
+two a side beside or over the coals, with the meat turned continuously. The method's weakness is the
+same as its strength: the fire is hottest exactly where the steak is thinnest, so the timing is measured
+in half-minutes.
 
 ## Summary
 
-Charcoal-grilled venison steak is a 400–500 °F direct cook of 2–4 minutes a side, often finished on
-the cool side of the same fire, pulled at 120–130 °F. Four fetched sources, all North American.
+Charcoal-grilled venison steak is a direct cook over a very hot bed of coals, two to four minutes a
+side in the North American records and a minute or two a side in the Swedish and South African ones,
+often finished on the cool side of the same fire. Six fetched sources — American ×3, Canadian,
+Swedish and South African — pull between 120 and 133 °F or simply ask for the meat rare, and one North
+American source warns that its figures do not apply to hunted meat.
 
-> ✅ Collection gate met — four fetched sources (American ×3, Canadian ×1); all four publish a target reading inside a 10 °F band, and one states its figures do not apply to hunted meat.
+## Collection status and search log
+
+**Collection complete for the 4–6-source gate** — 6 source recipes (American ×3, Canadian, Swedish and South African; Groups B, C and D). Five records state a numeric pull (the four North American records and the Swedish record at 54–56 °C); the South African record gives a doneness cue only. The leaf carries `## Temperature evidence` rather than a `## Temperature consensus`.
+
+Searched in-language on 2026-12-20: Swedish (`hjortbiff kolgrill`, `hjortfilé grillat recept innertemperatur kolgrill`, `grillad hjortbiff glöd`, `site:koket.se hjort grill`), Norwegian (`grillet hjortefilét kull oppskrift`, `site:matprat.no hjort grill`, `hjortebiff grill oppskrift`), German (`Rehsteak Holzkohlegrill Rezept`, `site:chefkoch.de Rehsteak Holzkohle Grill`, `Hirschsteak Grill Rezept Kohle`), Japanese (`鹿肉 炭火焼き レシピ ステーキ`, `site:cookpad.com/jp 鹿肉 炭火焼き`, `鹿ロース 炭火 塩 レシピ`), Turkish (`geyik eti ızgara tarifi`), French (`chevreuil grillé charbon de bois recette`), English (`venison charcoal grill Moroccan recipe`), plus German and Swedish recipe-site searches.
+
+Fetched and read in full on 2026-12-20: Jakt & Jägare; Woolworths TASTE; BBQLovers; Big Green Egg Sweden; Küchengötter; Grillfürst; Wald zu Tisch (Grillrausch); Appetitt; NJFF; Recipify (Magnus Widegren); Provinum. Earlier records 1–4 were kept as written under the trust rule.
+
+Examined and not used:
+- Big Green Egg Sweden, "Venison steak" (https://www.biggreenegg.eu/se/inspiration/recept/venison-steak; charcoal, 1.5 kg hjortfilé, 250 °C, no internal temperature): the page still carries the Dutch word *Hertenbiefstuk* as a leftover label, so the recipe looks translated and its tradition is uncertain.
+- BBQLovers, "Grillad hjortfilé med bakade majrovor, rödvinssås och picklade lingon" (https://bbqlovers.se/grillad-hjortfile-med-bakade-majrovor-rodvinssas-och-picklade-lingon/; Swedish, charcoal, 51–52 °C): gives no weight or quantity for the venison fillet; left out rather than invent an amount.
+- Recipify / Magnus Widegren, "Grillad hjortfilé" (https://recipify.com/sv/recept/merik-widegren/grillad-hjortfile; Swedish, 55 °C): cooks on a hot grill with a warming rack and names no charcoal; method boundary.
+- Provinum / Matlagerskan, "Grillad hjortfilé med pepparsås" (https://provinum.se/gastronomi/grillad-hjortfile-med-pepparsas-och-friterade-pepparstran; Swedish, 56 °C): pan-sears in butter and finishes in a 125 °C oven; not charcoal.
+- Appetitt, "Grillet hjortebiff, gressløk og einebærrømme" (https://www.appetitt.no/oppskrifter/hovedretter/vilt/grillet-hjortebiff-med-gresslok-og-einebarrom; Norwegian, full quantities, 2–3 min a side): no internal temperature and no charcoal named.
+- NJFF / Anine Gutubakken Byles, "Grille biff av vilt" (https://www.njff.no/mat/grille-biff-av-vilt; Norwegian, charcoal zone advice, 53–55 °C rare and 58–60 °C medium): a general how-to guide rather than a recipe; its only quantified component is the grill oil.
+- Küchengötter, "Gegrillte Rehsteaks" (https://www.kuechengoetter.de/rezepte/gegrillte-rehsteaks-51544; German, charcoal aroma, 12 slices from the haunch, 2–3 min a side): no internal temperature or doneness cue.
+- Grillfürst / Benny, "Rehsteak vom Grill" (https://www.grillfuerst.de/magazin/grillrezepte/rehsteak; German, 55–59 °C core, 45–60 seconds a side): names a hot grill but no charcoal; method boundary.
+- Wald zu Tisch / Grillrausch, "Rehfilet vom Grill mit Blaukraut im Apfel und Knöpfle" (https://wald-zu-tisch.de/blog/rezepte/rehfilet-vom-grill-mit-blaukraut-im-apfel-und-knoepfle; German, charcoal grill then 100 °C oven to 55–58 °C): most side ingredients are unquantified and the main cook is finished in the oven.
+- USA Kulinarisch, "Hirschsteaks" (https://www.usa-kulinarisch.de/rezept/hirschsteaks; charcoal, 5 min a side): written as a Native American recipe and duplicate North American tradition.
+- Seeland, "Grillad dovhjortsfilé" (https://www.seeland.com/sv-se/grillad-dovhjortsfile; Swedish, 54 °C): meat, cauliflower and onion have no quantities.
+- Receptbloggen, "Grillad hjortfilé…" (https://receptbloggen.com/grillad-hjortytterfile-med-mandelpotatisbakelse-kantarell-och-svartvinbarssas; Swedish, 55 °C): only “grill or fry” and no charcoal named.
+
+**Negative searches:** no Group A (Japanese, Chinese, Korean, Thai, Vietnamese, Indian) charcoal-grilled venison steak recipe with full quantities was found — the Japanese results were pan-fry, oven-roast and restaurant articles. No Group C charcoal venison steak recipe was found beyond the South African braai. No Danish or Finnish charcoal venison steak recipe was found, and the Norwegian results were a magazine recipe without a temperature and a hunter-association guide. **Sources with a pull figure:** 5 (four North American and the Swedish record). **Sources with a numeric pull and a numeric served temperature:** 1 (Napoleon; the other three North American records give a pull only). No `## Temperature consensus` is opened; the leaf carries a temperature evidence table and states the disagreement.
+
+> ✅ Collection gate met — six fetched sources (American ×3, Canadian ×1, Swedish ×1, South African ×1); four North American sources publish a target reading inside a 10 °F band, the Swedish source pulls at 54–56 °C (129–133 °F) beside the coals, and the South African source states only "the meat should be rare". One of the North American sources states its figures do not apply to hunted meat.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-20. Six fetched source recipes (American ×3, Canadian, Swedish and South African; Groups B, C and D); `culinary_groups: [B, C, D]`, method-special section, Summary, temperature evidence and search log written.

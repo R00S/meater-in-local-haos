@@ -6,6 +6,7 @@ name: Venison Steak × Pan Sear
 category: game
 meat: venison
 cut_type: Venison
+culinary_groups: [A, B, C, D]
 -->
 # Venison Steak × Pan Sear — Recipe Temperature Research
 
@@ -133,6 +134,7 @@ Pan searing är den vanligaste metoden för hjortbiff i Sverige: het panna med s
 8. Strain the pan juices into a small saucepan. Whisk in flour and bring to a simmer; stir in cream or white wine if desired. Adjust seasoning.
 9. Slice the venison and serve with boiled potatoes and the pan sauce.
 *Final resting temperature: 63–65°C (145–149°F).*
+*Method boundary: the fetched Tasteline page browns the joint and then braises it covered on the stovetop for at least 45 minutes per kilogram; it is a stovetop braise, not a pan sear. The record is kept here as an earlier pass wrote it, and the boundary is recorded as a gap.*
 
 ---
 
@@ -198,6 +200,7 @@ Pan searing är den vanligaste metoden för hjortbiff i Sverige: het panna med s
 9. Return to the pan with remaining 50 g butter; sear at high heat for 1 minute per side to finish the crust.
 10. Slice and serve with the reduced pan jus, roasted carrots and asparagus.
 *Final resting temperature after second sear: 57–60°C (135–140°F).*
+*Method boundary: the fetched GialloZafferano page sears the fillet in butter and then roasts it in a static oven at 80 °C for 10–15 minutes; it is a pan sear finished in the oven. The record is kept here as an earlier pass wrote it, and the boundary is recorded as a gap.*
 
 ---
 
@@ -254,6 +257,39 @@ Pan searing är den vanligaste metoden för hjortbiff i Sverige: het panna med s
 
 ---
 
+### 8. Persian Saffron Venison Cutlets with Garlic Butter and Sumac (inspired by Hami Sharafi)
+**Inspired by**: Hami Sharafi, I Got It From My Maman; https://www.hamisharafi.com/free-recipes/persian-saffron-venison-cutlets (fetched 2026-12-20). Persian.
+**Serves**: 2 · **Prep**: 10 min (+ 3–4 h marinade) · **Cook**: about 10 min · **Rest**: 5 min
+
+*The cut's first Group C record. The author writes that the dish is not a traditional Iranian dish but a "Persianised" one — British venison cutlets cooked with the onion-juice and saffron marinade of kabab barg (the Persian lamb fillet kabab). The cut is a bone-in rack cutlet (venison chop), about 2–3 cm thick.*
+
+**Ingredients**
+- 4 bone-in venison cutlets (rack cutlets), about 2–3 cm / 1 inch thick
+- 1 medium onion (about 150 g), grated for juice
+- ½ tsp freshly ground black pepper
+- ½ tsp fine sea salt
+- 2 tbsp olive oil
+- 30 g unsalted butter
+- 3 garlic cloves, lightly crushed
+- ¼ tsp ground saffron, bloomed in 2 ice cubes
+- 1 tbsp finely chopped flat-leaf parsley
+- ½ tsp sumac
+- A pinch of flaky sea salt
+
+**Method**
+1. Sprinkle the ground saffron over the ice cubes and let them melt into about 2 tbsp saffron water.
+2. Grate the onion and press it through a fine sieve to get about 4 tbsp onion juice; discard the pulp.
+3. Mix the onion juice, saffron water and black pepper. Add the cutlets, turn to coat, cover and refrigerate 3–4 hours, turning once halfway.
+4. Take the cutlets out 20–30 minutes before cooking, pat them completely dry and season with the salt.
+5. Heat the oil in a heavy-based frying pan over medium-high heat. Using tongs, hold the cutlets upright with the fatty edge against the pan 1–2 minutes, until golden and crisp.
+6. Lay the cutlets flat and sear 2–3 minutes per side, without moving them, until deep golden brown.
+7. Insert a meat thermometer into the thickest part, away from the bone. Turn the heat to medium, add the butter and garlic, and baste the cutlets with the foaming butter for 1–2 minutes.
+8. **Pull at 52–54 °C (126–129 °F)** for medium-rare, or **57 °C (135 °F)** for medium. Move the cutlets to a warm plate, spoon the garlic butter over, and rest 5 minutes; the page says they rise a few degrees while they rest.
+9. Scatter with parsley, sumac and flaky salt and serve.
+*Final serving temperature: **not stated by source** (the page says the cutlets go up a few degrees during the 5-minute rest).*
+
+---
+
 ## Temperature consensus
 
 | Source | Pull temperature | Method |
@@ -265,7 +301,26 @@ Pan searing är den vanligaste metoden för hjortbiff i Sverige: het panna med s
 | GialloZafferano (Italy) | 48°C pull → 57°C rested | Pan sear + low oven |
 | The Rustic Elk (USA) | 47–52°C pull → 54°C rested | Cast iron pan sear |
 | MOMIJI (Japan) | 75°C centre, held 1 min | Pan fry, 3 + 2 min, foil rest |
+| Hami Sharafi (Persian) | 52–54°C (126–129°F) pull, 57°C (135°F) medium; served temperature not stated | Pan sear, garlic-butter baste, 5-min rest |
 
-**Consensus pull**: 54–57°C (130–135°F) for medium-rare. Nordic tradition runs slightly higher (60°C/140°F). Italian tradition pulls lower with longer rest. The Japanese record is the outlier and is not a preference: it is the 75 °C / 1 minute rule that Japanese game catering applies, and it sits 18 °C above the European band. The leaf records it as published and does not average it in.
+**Consensus pull**: 54–57°C (130–135°F) for medium-rare. Nordic tradition runs slightly higher (60°C/140°F). Italian tradition pulls lower with longer rest. The leaf holds eight records; seven state both a pull and a final serving temperature, and the Persian record states a pull only and says the cutlets rise a few degrees during the rest without a number. The Persian pull of 52–54 °C sits at the low end of the band. The Japanese record is the outlier and is not a preference: it is the 75 °C / 1 minute rule that Japanese game catering applies, and it sits 18 °C above the European band. The leaf records it as published and does not average it in.
 
 **Representative coding value**: 55°C (131°F)
+
+## What makes this method special
+
+Pan-searing a lean venison steak is a race between crust formation and the grey band just under the surface. Because there is almost no marbling to absorb heat, the centre temperature climbs fast, so a smoking-hot pan for 2–3 minutes per side builds the Maillard crust before the middle overshoots medium-rare. Basting with foaming butter or resting the steak in a warm sauce adds fat and carries the centre up a few degrees without raising the pan heat. The method also lets the cook baste, render a fatty edge or finish in a low oven when the steak is thick, which is why several records here are sear-and-finish cooks rather than pure pan fries.
+
+## Summary
+
+Pan-searing gives a lean venison steak the deep crust it needs in a few minutes a side, and the cook must pull it early because it dries fast above medium. It is one of the best matches for this cut when the steak is 2–3 cm thick and even; thicker joints or bone-in cutlets need a butter baste or a short low-oven finish to reach the centre evenly.
+
+## Collection status and search log
+
+- Searched 2026-12-20 for Group C pan-seared venison steak in Turkish ("geyik eti biftek tarifi", "geyik eti kızartma tavada", "geyik bifteği tarifi") and Arabic ("لحم غزال مقلي مقادير طريقة التحضير", "شريحة لحم الغزلان المقلي"): no full recipe with quantities and numbered steps for venison; Turkish hits were generic beef biftek recipes or descriptive pages on how to cook geyik eti.
+- Searched Persian ("گوزن گوشت ماهیچه تابه دستور پخت") and found the Hami Sharafi Persian saffron venison cutlet recipe, added as record 8 (Group C, pull-only).
+- Searched French and English for Moroccan/North African venison steak ("recette steak chevreuil poêle marocaine", "venison steak ras el hanout recipe pan"): only Group B French chevreuil recipes and a tagine, not a pan-seared steak.
+- Checked the method boundary of records 3 and 5 at their source pages (2026-12-20); both are recorded as kept from an earlier pass with a boundary note.
+- No numeric served temperature was stated by the Persian source; its pull figure is recorded as published and not converted.
+
+> ✅ Collection gate met — eight fetched sources (UK, Norway, Sweden, Germany, Italy, USA, Japan, Persian); seven have a pull and a served figure, one is pull-only; Group C closed by the Persian record; the Japanese 75 °C rule stays stated as an outlier and is not averaged in.

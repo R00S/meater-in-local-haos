@@ -6,6 +6,7 @@ name: Venison Steak × Grill
 category: game
 meat: venison
 cut_type: Venison
+culinary_groups: [B, D]
 -->
 # Venison Steak × Grill — Recipe Temperature Research
 
@@ -185,3 +186,25 @@ Grillad hjortbiff kräver riktigt het grill, så att ytan bryns innan mitten hin
 **Consensus pull**: 54–57°C (130–135°F) for medium-rare across all traditions.
 
 **Representative coding value**: 55°C (131°F)
+
+## What makes this method special
+
+Grilling puts the venison directly over radiant heat from below, so the surface dehydrates and browns quickly while the inside is still rare; on a lean cut with almost no marbling this happens faster than for beef, and the window between a good crust and an overcooked centre is short. Leaving the lid open is the defining habit in the records: trapped steam would cook the steak like an oven and soften the crust. The method adds smoke and char that a pan cannot give, and the grate's marks and the even thickness of a backstrap or loin help the steak cook uniformly. A short rest lets the juices settle, and because the meat is so lean the cook must protect it with oil, butter or a short marinade rather than relying on its own fat.
+
+## Summary
+
+Grilling cooks a lean venison steak hot and fast: the grate builds a smoky, caramelised crust in minutes while the centre stays pink, and an open lid keeps the meat from steaming. It suits backstrap, loin and haunch steaks when the cook watches the temperature closely, because the fat is too thin to protect the meat from drying. The gain is a crisp, smoky surface; the risk is a grey, dry centre a few minutes past medium-rare. Grilling rewards a probe and a short rest.
+
+## Method boundary notes
+
+- **Record 4 (Bara en kaka till, Sweden)** — the page's recipe is a pan sear followed by an oven roast at 125 °C; it adds that grilling the venison fillet is a quicker alternative ("vill du snabba på processen och grilla hjortfilén går det också jättebra") without giving a grill temperature or a doneness cue for that variant. The record is kept as written; the documented cook is pan plus oven, not a grill cook.
+- **Record 5 (Matprat, Norway)** — the page browns the steaks in a frying pan and finishes them on a soaked wooden plank in the oven at 200 °C for 8 minutes; no grill step appears on the page. The record is kept as written; its documented cook is pan plus oven.
+
+## Collection status and search log
+
+- **Five records**, Groups B and D (UK, USA, Germany, Sweden, Norway). All five state a pull temperature and a resting range, so the leaf has **five numeric sources** and the analysis gate is met.
+- **Searched in-language (2026-12-20):** English (`grilled venison steak`, `grilled venison backstrap`, `charcoal grilled venison`), Japanese (`鹿肉 グリル`, `鹿肉 バーベキュー`, `鹿肉 炭火焼き`, `エゾシカ ステーキ 焼き方`, `鹿肉 焼き肉`), Korean (`사슴고기 구이`, `사슴고기 스테이크`, `노루고기 구이`), Chinese (`烤鹿肉 烧烤`, `烤鹿肉串`, `炭烤鹿肉`), Turkish (`geyik eti ızgara`, `geyik eti mangal`, `geyik eti tarifi`), Arabic (`لحم الغزلان مشوي`, `لحم الأيل مشوي`), Swedish (`hjortfilé grillad`) and German (`Rehsteak grillen`).
+- **Examined and not used:** shop.jaeger.co.jp "美味しいステーキの焼き方 グリル編" (pan sear then 2 minutes in a fish grill; seasoning is salt and pepper only with no meat or salt quantities, and the cook is mainly a pan sear); chikatoshoukai.com (guide, oven method, no recipe quantities); momiji-otsuchideer.com yaki-niku (guide, no recipe with quantities); nikudo.jp Ezo deer BBQ (charcoal-grilled shoulder roast — shoulder cut and charcoal method); 東広島ジビエセンター recipe7 (front leg on charcoal, no ingredient quantities); ameblo norinoririx 鹿肩肉のシシカバブ (personal blog, shoulder cut, not steak); note.com 鹿肉串 (paid article, only the introduction is readable); yankitchen.com 烤鹿肉串 (Chinese-language, pan-fried in a cast-iron skillet, not grilled); dachu.co 烤鹿肉 recipes (anonymous recipe aggregator, oven); mirrormedia.mg 烤鹿肉 (Taiwanese, oven roast); taste.co.za, Vusi Ndlovu, "Harissa grilled venison" (South African, Group C, full recipe — cooked on a **charcoal braai**, so it belongs to the charcoal_grill leaf for this cut, not this grill leaf; reported to the Top agent); Turkish geyik eti results (yemeksozluk.com, lezzet.com.tr, nefisyemektarifi.com — guides, not full recipes); Arabic searches returned beef steak recipes, not venison.
+- **Negative searches:** no full Group A or Group C recipe for this grill leaf was found, so both groups remain absent. In particular, Japanese and Korean cooks reached for the pan, the oven or a fish grill rather than a gas or general grill for venison steak, and Turkish and Arabic searches found no native venison grill recipe with quantities.
+
+> ✅ Collection gate met — five fetched sources (UK, USA, Germany, Sweden, Norway); all five publish a pull temperature and a resting range. Two records (Sweden and Norway) document pan-and-oven cooks and are kept with boundary notes. No Group A or Group C full recipe was found for this method.
