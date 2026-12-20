@@ -9,12 +9,13 @@ cut_type: Chops
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 2
+culinary_groups: [A, B, C, D]
 -->
 # Lamb Neck Filet × Braise — Recipe Temperature Research
 
 ## Cut profile
 
-Lamb neck fillet braised in aromatic liquid becomes remarkably tender. The neck muscles, densely packed with connective tissue and worked continuously in life, require 2–3 hours of gentle moist-heat cooking to convert the collagen to gelatin and render the fibres soft. The resulting braise is intensely flavoured — the gelatin from the collagen enriches the braising liquid into a glossy, body-coating sauce. The fillet takes flavouring particularly well: wine, herbs, aromatics, and stock all penetrate the cylindrical muscle during the long braise. In South African and British traditions, the neck is braised in red wine with carrots, celery, and tomato paste. In Turkish and Middle Eastern traditions, the neck is braised with spices (cinnamon, allspice, cumin) and fresh tomatoes, often over couscous.
+Lamb neck fillet braised in aromatic liquid becomes remarkably tender. The neck muscles, densely packed with connective tissue and worked continuously in life, require 2–3 hours of gentle moist-heat cooking to convert the collagen to gelatin and render the fibres soft. The resulting braise is intensely flavoured — the gelatin from the collagen enriches the braising liquid into a glossy, body-coating sauce. The fillet takes flavouring particularly well: wine, herbs, aromatics, and stock all penetrate the cylindrical muscle during the long braise. The five sources show the range: a French-inspired South African red-wine braise with carrots, celery and tomato paste; a Moroccan-inspired British tagine with apricots, preserved lemon and couscous; a Danish red-wine braise with ramsons and root vegetables; a Chettinad curry that simmers the neck in spiced water before finishing it in a wet masala; and a Turkish oven bake (*fırında kuzu gerdan*) where bone-in neck pieces are marinated with onion, olive oil and thyme and baked covered under baking paper in a tomato-paste sauce. In the Turkish recipe the neck is served with rice pilaf, not couscous; in the British tagine the couscous is a serving suggestion. The neck is a working muscle, so every source relies on long gentle heat and fork- or pull-apart tenderness rather than a pink centre.
 
 ## Styckesprofil
 
@@ -136,14 +137,60 @@ Halsfilén är smal och full av bindväv, och i vätska mjuknar den till något 
 
 ---
 
+### 5. Yemek.com — Fırında Kuzu Gerdan (Turkish baked lamb neck)
+**Inspired by**: Ege Şahin / Yemek.com editor, "Fırında Kuzu Gerdan Tarifi", Yemek.com, 19 June 2023; https://yemek.com/tarif/firinda-kuzu-gerdan (fetched 2026-12-20).
+**Tradition**: Turkish home cooking — **Culinary Group C** (the page's recipe schema names the cuisine "Türk"). *Boundary note:* the recipe uses bone-in lamb neck pieces (*kuzu gerdan*), the same neck cut as the rest of this leaf, baked covered under baking paper in a tomato-paste sauce — a Turkish oven braise rather than a pot-on-the-hob braise.
+**Serves**: 6 · **Prep**: 20 min + at least 1 h marinade · **Cook**: 74 min (60 min covered + 15 min uncovered) · **Rest**: none
+
+**Ingredients**
+- 6 pieces lamb neck (kuzu gerdan)
+- 1 onion, grated
+- 6 garlic cloves
+- 3 tbsp olive oil
+- 6 cherry tomatoes
+- 1 potato
+- 6 sprigs fresh thyme
+- A pinch of pul biber (chilli flakes), black pepper and salt
+- Sauce: ½ tbsp tomato paste; ½ tea glass hot water; 1 tsp salt; 1 tsp black pepper
+
+**Method**
+1. Grate the onion; add the olive oil and spices and mix.
+2. Add the lamb necks and toss to coat; cover with cling film and rest in the fridge for at least 1 hour.
+3. Put the coarsely chopped vegetables in a baking dish.
+4. Mix them together.
+5. Add the lamb necks and mix all the ingredients; pour the sauce over, cover with baking paper and bake in a preheated 200 °C oven for 60 minutes. Remove the baking paper for the last 15 minutes and continue baking.
+6. Serve hot, with rice pilaf.
+
+**Probe and endpoint**: no probe step and **no internal temperature stated**. The source gives oven temperature (200 °C), time (60 + 15 minutes) and the instruction that the necks become soft (*yumuşacık*). Final serving temperature: **not stated by source**.
+
+---
+
+## Temperature evidence — the consensus gate is not met
+
+| Source | Tradition / group | Cut and pot | Heat and time | Pull or core figure | Served figure |
+|--------|-------------------|-------------|---------------|---------------------|---------------|
+| Simply Delicious / Alida Ryder | South African, C | Lamb neck on the bone, sliced | 160 °C oven, 2–2.5 h covered (optional 200 °C for 10–15 min) | not stated (fork-tender test) | none stated |
+| Mary Berry / BBC Food | British (Moroccan-inspired), B | 1 kg lamb neck fillet, 2–3 cm pieces | 150 °C oven, about 1½ h covered | not stated (tender test) | none stated |
+| Danske Slagtehuse | Danish, D | 2 lamb neck fillets, 8 pieces | Bare simmer on the hob, about 2 h | not stated (tender test) | none stated |
+| Tony Jackman / Daily Maverick | Chettinad, Indian, A | 1 kg lamb neck (and ribs), chunks | Simmer about 2 h, then 30–45 min in masala | not stated (perfectly tender test) | none stated |
+| Yemek.com / Ege Şahin | Turkish, C | 6 bone-in lamb necks (kuzu gerdan) | 200 °C oven, 60 min covered + 15 min uncovered | not stated (softness test) | none stated |
+
+All five source recipes cook the neck by time and tenderness and none states a pull temperature or a served temperature. **Numeric sources: 0**, so no `## Temperature consensus` is opened and no figure is averaged. A search in English, Turkish, Danish, Swedish and Arabic-range terms on 2026-12-20 found no braised lamb neck recipe that states both a pull and a served temperature.
+
 ## What makes this method special
-Braising is the method that changes lamb neck fillet most: the neck is dense and rich in collagen, and two hours in a covered pot at 150–160 °C converts that collagen to gelatin, so the meat turns silky and the liquid becomes a glossy sauce. The cut is never dried out because it sits in liquid, and the long time lets wine, spices and aromatics penetrate the cylinder of muscle. The four sources show the range: a French-inspired South African red-wine braise, a Moroccan-inspired British tagine, a Danish ramsons and red-wine braise and a Chettinad curry that simmers the neck in spiced water before finishing it in a wet masala. None of the four states an internal temperature; all four give timing and tenderness as the endpoint.
+Braising is the method that changes lamb neck fillet most: the neck is dense and rich in collagen, and two hours in a covered pot at 150–160 °C converts that collagen to gelatin, so the meat turns silky and the liquid becomes a glossy sauce. The cut is never dried out because it sits in liquid, and the long time lets wine, spices and aromatics penetrate the cylinder of muscle. The five sources show the range: a French-inspired South African red-wine braise, a Moroccan-inspired British tagine, a Danish ramsons and red-wine braise, a Chettinad curry that simmers the neck in spiced water before finishing it in a wet masala, and a Turkish oven bake of bone-in neck pieces covered in baking paper with a tomato-paste sauce. None of the five states an internal temperature; all five give timing and tenderness as the endpoint.
 
 ## Summary
-Braising turns the tough, connective-tissue-rich neck fillet into a tender, deeply flavoured cut with a sauce built in the same pot. It is the best match for the fillet when the goal is fork-tender meat rather than a pink centre; the only cost is time. Use it when you can give the pot two hours and want the neck's collagen to do the work.
+Braising turns the tough, connective-tissue-rich neck into a tender, deeply flavoured cut with a sauce built in the same pot. It is the best match for the neck fillet when the goal is fork-tender meat rather than a pink centre; the only cost is time. Use it when you can give the pot two hours and want the neck's collagen to do the work.
 
 ## Collection status and search log
 
-**Collection complete for the 4–6-source gate** — 4 source recipes, one from each culinary group (A, B, C, D). No source states an internal temperature, so the leaf has 0 numeric sources and no `## Temperature consensus` section is opened. Searched in English, Danish and Swedish; the Danish source was found in Danish. Groups A and D were the hardest to fill for this method; both are present.
+**Collection complete for the 4–6-source gate** — 5 source recipes across all four culinary groups (A: Chettinad Indian; B: British Moroccan-inspired tagine; C: South African red-wine braise and Turkish oven bake; D: Danish ramsons braise). No source states an internal temperature, so the leaf has 0 numeric sources and no `## Temperature consensus` section is opened; the leaf keeps `## Temperature evidence — the consensus gate is not met`.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-15. Four source recipes with full ingredients, numbered steps and honest not-stated temperature markers; method description and summary written; no consensus because no source gives a numeric endpoint.
+- **Searched in-language (2026-12-20):** English (`braised lamb neck fillet recipe`, `braised lamb neck fillet internal temperature`), Turkish (`kuzu gerdan fırın tarifi`, `kuzu boyun tarifi`, `kuzu gerdan düdüklü`), Danish and Swedish terms via existing records.
+- **Accepted this pass:** Yemek.com / Ege Şahin, "Fırında Kuzu Gerdan" (Turkish, bone-in lamb neck baked covered in tomato-paste sauce; full quantities and numbered steps; no internal temperature stated).
+- **Examined and not used:** Cuisine Fiend, "Slow cooked lamb neck fillet" (British, Anna Gaze; lamb neck fillets braised with Middle Eastern spices at 160 °C; Middle Eastern flavour rather than a primary Group C recipe, so not added on top of the existing Group B tagine); Country Valley Foods, "Braised Lamb Neck Fillets with Red Wine & Shallots" (retail recipe, no named author, only four steps); The Black Farmer, "Lamb Neck Fillet and Potato Stew" (synthetic-looking safety-endpoint text, 75 °C hold, no pull/served pair); meatandmelt.com, "Braised Lamb Neck Roast" (states 195 °F for fork-tender meat in a Q&A but gives no probe step or served figure, and is a roast of the whole neck); Nigel Barden / Sally Clarke and Nigel Slater (Guardian) braises (British, Group B duplicates, no temperature); thomasjosephbutchery.co.uk and craftbeering.com braises (no named author or no temperature); Great British Chefs lamb neck with butter beans (roasted/pan-finished fillet, not a braise); Godfreys.co temperature chart (butcher guide, not a recipe); Turkish home-cooking sites (rumma.org, nefisemektarifleri, lezzet, cumhuriyet, bidokunus, ellerimesaglik, ferishtah) bake *kuzu gerdan* on the bone with vegetables or in a pressure cooker, but none gives a complete measured recipe with a named author and numbered steps except Yemek.com; the pressure-cooker versions belong to another method.
+- **Negative searches:** no braised lamb neck recipe with a stated internal temperature (pull plus served) was found in English, Turkish, Danish or Swedish; no Middle Eastern (Arabic, Levantine, Persian) braised neck-fillet recipe met the source standard in this pass. The Turkish record is bone-in neck (*gerdan*), as noted at record 5.
+- **Temperature figures:** none stated by any of the five sources. **Numeric sources: 0.** No `## Temperature consensus` is opened.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-20. Five source recipes with full ingredients, numbered steps and honest not-stated temperature markers; `culinary_groups: [A, B, C, D]` matches the records; temperature-evidence section and search log present; no consensus because no source gives a numeric endpoint.
