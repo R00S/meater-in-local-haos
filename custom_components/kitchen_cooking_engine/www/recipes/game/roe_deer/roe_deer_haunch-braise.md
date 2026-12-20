@@ -9,6 +9,7 @@ cut_type: Roe Deer
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 2
+culinary_groups: [B, D]
 -->
 # Roe Deer Haunch × Braise — Recipe Temperature Research
 
@@ -229,14 +230,53 @@ och inte en rosa kärntemperatur. Låt grytan vila en stund innan servering så 
 
 ---
 
+### 7. Servus in Stadt & Land — In Heu geschmorter Rehbraten (Austrian)
+**Inspired by**: Servus in Stadt & Land, May 2023 issue, "In Heu geschmorter Rehbraten"; https://www.servus.com/r/in-heu-geschmorter-rehbraten (fetched 2026-12-20, HTTP 200)
+**Serves**: 4 · **Prep**: 30 min · **Cook**: 30 min at 180 °C + about 2 h 30 min at 120 °C · **Rest**: held warm on the oven rack at 90 °C while the sauce is made
+
+*The Austrian magazine's version ties a boneless haunch (Rehschlögel), buries it under dried hay in a covered roasting dish (Rein) and finishes it low in the oven.*
+
+**Ingredients**
+- 1.3 kg boneless roe deer haunch (*Rehschlögel*)
+- 5 juniper berries
+- 3 allspice berries
+- 1 tsp coriander seeds
+- Salt and pepper
+- 150 g onions
+- 100 g carrots
+- 2 sticks celery
+- 100 g leek
+- 2–3 garlic cloves
+- 2 tbsp frying oil
+- 1 tbsp tomato paste
+- 125 ml red wine
+- 400 ml game stock
+- 3 thin slices smoked bacon
+- 4 handfuls dried hay
+- Cornflour to thicken the sauce
+
+**Method**
+1. Heat the oven to 180 °C fan.
+2. Tie the haunch tightly with kitchen string. Crush the juniper, allspice and coriander in a mortar and rub the meat with the spices, salt and pepper.
+3. Peel the onions and carrots and cut them with the celery and leek into about 2 cm pieces. Peel and quarter the garlic.
+4. In an ovenproof roasting dish (*Rein*) brown the meat in oil on all sides, covered, then set it aside.
+5. Brown the vegetables hard in the roasting juices, add the tomato paste and fry briefly. Pour in the red wine and game stock and bring once to the boil.
+6. Put the haunch back in the dish, cover it with the bacon slices and bury it completely under the hay.
+7. Put the lid on and braise the haunch in the oven for 30 minutes. Lower the temperature to 120 °C and finish the braise in about 2 h 30 min. Check the core temperature in the thickest part of the meat away from the bone: **Pull at 70–75 °C** (158–167 °F) — the source's stated core target.
+8. Remove the haunch from the dish, clean off the hay and keep it warm on the oven rack at 90 °C.
+9. Strain the game sauce through a sieve into a pan, reduce by one third, thicken with cornflour and season. Final serving temperature: **not stated by source**.
+10. Slice the haunch and serve with the sauce, spinach spätzle and lingonberry compote.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **6 source recipes from six culinary groups and six traditions** (German, French,
-Italian, Swedish, Czech, British), so the collection gate is satisfied. The analysis gate is not:
+This leaf holds **7 source recipes from seven traditions** (German, French, Italian, Swedish,
+Czech, British, Austrian), so the collection gate is satisfied. The analysis gate is not:
 `RECIPE_ANALYSIS_TOR.md` opens `## Temperature consensus` only with at least three numeric sources,
 and a numeric source must state both a bolded pull temperature and a numeric final serving
-temperature. **None of the six does** — and that is the finding for this method, not a gap to be
-papered over:
+temperature. **None of the seven states a final serving temperature** — and that is the finding for
+this method, not a gap to be papered over:
 
 | Source | Tradition | Internal temperature | Done cue the source gives |
 |--------|-----------|----------------------|---------------------------|
@@ -246,14 +286,17 @@ papered over:
 | Svenska Yle | Swedish | not stated | "falla sönder i munnen", 2 h 30 |
 | Potten & Pannen | Czech | not stated | meat falling apart, about 5 h |
 | Big Green Egg UK | British | not stated | "until tender", about 2 h |
+| Servus in Stadt & Land | Austrian | ca. 70–75 °C core | core temperature reaches 70–75 °C, about 3 h |
 
-The six sources agree on the physics while disagreeing on nothing measurable: the pot is held
-somewhere between 130 and 180 °C of oven or dome heat, the liquid never exceeds about 100 °C, and
-the meat is done when the seams between the haunch's muscles have given way. That is a texture
-endpoint at roughly 90–95 °C core — the band the sibling shoulder leaf documents — but no source
-here states it, so this leaf does not claim it as sourced. The one thing the sources do state
-differently is time: the Czech oven braise is 5 hours at 130 °C for 700 g, the French 2½ hours on
-top of the stove, and the German 2–3 hours — longer and gentler for the smaller piece.
+The Austrian source is the only one of the seven that puts a number on the pot: 70–75 °C in the core
+after about three hours, mostly at 120 °C. The other six give texture cues only. The sources agree
+on the physics while disagreeing on nothing measurable: the pot is held somewhere between 120 and
+180 °C of oven or dome heat, the liquid never exceeds about 100 °C, and the meat is done when the
+seams between the haunch's muscles have given way. That is a texture endpoint at roughly 90–95 °C
+core — the band the sibling shoulder leaf documents — but no source here states it, so this leaf
+does not claim it as sourced. The one thing the sources do state differently is time: the Czech
+oven braise is 5 hours at 130 °C for 700 g, the French 2½ hours on top of the stove, and the German
+2–3 hours — longer and gentler for the smaller piece.
 
 ## What makes this method special
 
@@ -275,8 +318,8 @@ Braising turns a roe deer haunch into a soft, spoonable roast under a wine sauce
 covered in liquid until the seams between the leg muscles dissolve. It is the right method for an
 old animal or an uneven leg and the wrong one for a cook who wants a pink centre, since the meat is
 carried well past medium-rare by design. The cook trades the roasted crust and the pink core for
-tenderness and a sauce the leg makes almost by itself, and the thermometer is of little help: the
-fork, or the way the meat leaves the bone, is the instrument here.
+tenderness and a sauce the leg makes almost by itself, and the thermometer is of limited help: most
+sources judge it by the fork, or by the way the meat leaves the bone.
 
 ## Collection status and search log
 
@@ -295,11 +338,35 @@ fork, or the way the meat leaves the bone, is the instrument here.
   chefkoch.de *geschmorte Rehkeule* were read as background but both are retailer/community pages
   and the six named sources above cover the traditions; eat.de's *Rehkeule mit Knochen schmoren*
   wraps the meat in foil and is an oven roast in disguise.
-- **Culinary groups represented:** B (German, French, Italian, British), D (Swedish), and Czech is
-  Group D by the project's own definition (Slavic) — so this leaf is B + D. **Group A and Group C
-  are empty**: roe deer is not cooked in South, Southeast or East Asian cuisines, and North African
-  and Levantine traditions braise lamb or goat rather than roe deer. Both rows are recorded as
-  empty after in-language searches, not claimed as a wall.
+- **2026-12-20 pass.** Added the Austrian magazine recipe (Servus in Stadt & Land, a 1.3 kg boneless
+  Rehschlögel braised under hay, core 70–75 °C) as record 7, and added `culinary_groups: [B, D]` to
+  the frontmatter. No `## Temperature consensus` is opened: still 0 numeric sources, because no
+  source states a final serving temperature.
+- **Searched in-language (2026-12-20):** German/Austrian (`Rehkeule schmoren Kerntemperatur`,
+  `Rehschlögel geschmort Kerntemperatur`), French (`civet de chevreuil cuissot température à cœur`,
+  `cuissot de chevreuil en cocotte température`), Italian (`brasato capriolo coscia temperatura
+  interna`), Swedish (`rådjursstek bräserad innertemperatur`), Czech (`srnčí kýta na víně teplota`),
+  Polish (`udziec sarny duszony temperatura`), Danish (`braiseret rådyrkølle kernetemperatur`),
+  Turkish (`karaca güveç iç sıcaklık`), Japanese (`ノロジカ 煮込み 内部温度`), Chinese (`狍子肉 红烧
+  内部温度`) and Arabic (`لحم الغزال مطبق درجة الحرارة`). No recipe in a tradition not already in the
+  leaf was found that states both a pull and a final serving temperature.
+- **Examined and not used (2026-12-20):** Grillfürst Magazin, *Rehkeule mit Apfelsauce* (German,
+  braised at 150 °C to 85 °C core, full recipe, but the same German tradition as the DJV record and
+  no served temperature, so not added as a record); La Table des Amis, *Cuissot de chevreuil en
+  cocotte* (French blog, an anonymous "ancien chef", gives 68–72 °C only as a safety target, no
+  named author; rejected); Falstaff, *Braised Roe Deer Haunch with Apples, Redcurrants and Spices*
+  (Austrian, 7 h braise, no temperature stated); Huntrexia, *Braised Venison Roast in a Dutch Oven*
+  and *Red Wine Braised Roe Deer Stew* (unattributed adaptation for English-speaking cooks, no
+  temperature; rejected); zazzeranoandco.com, *Cervo Brasato al Barolo* (red deer, not roe deer, no
+  named publication; rejected). Polish results were oven roasts, not braises. Turkish, Japanese,
+  Chinese and Arabic searches returned only generic deer stews (loin jibuni, unnamed "deer meat"
+  hongshao, a karaca ingredient article) with no roe deer haunch braise and no quantities, steps and
+  temperature together.
+- **Culinary groups represented:** B (German, French, Italian, British, Austrian), D (Swedish), and
+  Czech is Group D by the project's own definition (Slavic) — so this leaf is B + D. **Group A and
+  Group C are empty**: roe deer is not cooked in South, Southeast or East Asian cuisines, and North
+  African and Levantine traditions braise lamb or goat rather than roe deer. Both rows are recorded
+  as empty after in-language searches, not claimed as a wall.
 - **Numeric sources:** 0. **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION GATE MET (6 sources, 6 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-05.
+> ⚠️ **COLLECTION GATE MET (7 sources, 7 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-20.

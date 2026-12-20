@@ -6,6 +6,7 @@ name: Roe Deer Haunch × Grill
 category: game
 meat: roe_deer
 cut_type: Roe Deer
+culinary_groups: [B, D]
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 3
@@ -30,11 +31,12 @@ directly for colour, then moved to the indirect side where 120–180 °C of air 
 The heat is the same as an oven's, but the fire adds two things the oven does not — a draught that
 dries the surface quickly, and smoke that settles into the thin fat layer under the skin. Because
 the haunch is a cone with almost no internal fat, the direct phase is short and the indirect phase
-is where the cook either wins or dries the leg out; every German and Austrian source here treats
-the probe as compulsory and says so in the strongest terms. The other constant is the glaze: honey
-butter, apple glaze or a sugar-and-spice rub, applied in layers every half hour, which is what gives
-the joint a crust without a pan. Carry-over is 2–3 °C on a piece this size, so the sources pull
-between 53 and 65 °C and none of them serves it straight off the bars.
+is where the cook either wins or dries the leg out; the German and Austrian sources here treat the
+probe as compulsory and say so in the strongest terms, and the Norwegian magazine recipe gives core
+figures for pulling. The other common feature is the glaze in most of these recipes: honey butter,
+apple glaze or a sugar-and-spice rub, applied in layers every half hour, which gives the joint a
+crust without a pan; the Norwegian recipe leaves the leg unglazed. Carry-over is 2–3 °C on a piece
+this size, so the sources pull between 52 and 68 °C and none of them serves it straight off the bars.
 
 ## Styckesprofil
 
@@ -46,7 +48,7 @@ eget fett är den direkta fasen kort och den indirekta avgör om steken blir saf
 tyska och österrikiska källor här behandlar termometern som obligatorisk och säger det rakt ut. Det
 andra återkommande draget är glasyren — honungssmör, äppelglasyr eller en kryddrub med socker — som
 penslas på i lager varje halvtimme och ger skorpa utan panna. Eftervärmen i ett stycke av den här
-storleken är 2–3 grader, så källorna tar av steken mellan 53 och 65 grader och ingen av dem serverar
+storleken är 2–3 grader, så källorna tar av steken mellan 52 och 68 grader och ingen av dem serverar
 den direkt från gallret.
 
 ## Source recipes
@@ -178,11 +180,39 @@ den direkt från gallret.
 
 ---
 
+### 6. Audun Aagre and Tommy Østhagen / Jakt & Fiske (NJFF) — Enkel bukk på grillen (Norwegian)
+**Inspired by**: Audun Aagre and Tommy Østhagen, "Enkel bukk på grillen", Jakt & Fiske (Norges Jeger- og Fiskerforbund); https://jaktogfiske.njff.no/matoppskrift-radyr/enkel-bukk-pa-grillen/119828 (fetched 2026-12-20, HTTP 200)
+**Serves**: not stated · **Prep**: not stated · **Cook**: 50–60 min · **Rest**: 15 min
+
+*The Norwegian hunting magazine's whole-leg method: the unglazed leg is grilled at about 200 °C with the lid down, with potatoes and new cabbage beside it, and the source gives both the pull and the core temperature the rest produces.*
+
+**Ingredients**
+- 1 roe deer hind leg (*lår av rådyr*)
+- 2 whole new cabbages (*nykål*; pointed cabbage works, white cabbage does not)
+- 4 large potatoes
+- 2 red onions
+- Oil for frying (quantity not stated by source)
+- Salt and pepper (quantity not stated by source)
+- Herb butter: 100 g butter, at room temperature
+- 2–3 tsp fresh herbs, e.g. ramson (*ramsløk*)
+- Juice of half a lemon
+
+**Method**
+1. Rub the leg with oil, salt and pepper. Put the potatoes on coarse salt in a steel tray or ovenproof dish, unwrapped; without a tray, dip the potatoes in water, rub them with fine salt and use folded aluminium foil as the base.
+2. Set the grill (or oven) to about 200 °C and put in the leg, the cabbage and the potatoes. Keep the grill lid down as much as possible for circulating heat, check regularly so nothing burns, turn the leg a few times and cook it over indirect heat.
+3. Cook 50–60 minutes, depending on the size of the leg. Check the core temperature with a meat thermometer (the source gives core figures but no probe-placement instruction).
+4. **Pull at 52 °C** (126 °F), then rest 15 minutes: the source states that the core temperature then lands at around 56 °C. If you prefer more done meat, pull at 56 °C (133 °F), which lands at 60 °C; the source advises against going higher.
+5. While the meat rests, make the herb butter: blend the room-temperature butter and herbs, then season with the lemon juice.
+6. **Final serving temperature: 56 °C / 133 °F** (pink, medium-rare) after the 15-minute rest — the source's own figure; the alternative 56 °C pull gives 60 °C / 140 °F. Serve with the potatoes, halved cabbage and raw red onion.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **5 source recipes from two countries** (Austria ×2, Germany ×3). The collection
-gate is met in count but not in diversity — every source is Group B — and the analysis gate is not
-met: only **one** source states both a pull temperature and a numeric temperature after resting.
+This leaf holds **6 source recipes from three countries** (Austria ×2, Germany ×3, Norway ×1). The
+collection gate is met in count and the tradition-diversity row is met by Groups B and D, but the
+analysis gate is not met: only **two** sources state both a pull temperature and a numeric
+temperature after resting.
 
 | Source | Country | Pull / core temperature | Setup | Figure after the rest |
 |---|---|---|---|---|
@@ -191,23 +221,27 @@ met: only **one** source states both a pull temperature and a numeric temperatur
 | DJV | DE | 68 °C, held ≥10 min | indirect 180 °C, just under 1.5 h | none stated |
 | eat.de | DE | 63–65 °C | 250 °C sear, 200 °C covered 70–90 min | none stated |
 | GuteKüche.at | AT | about 65 °C | indirect 140 °C, 1.5 h | none stated |
+| Jakt & Fiske / NJFF | NO | 52 °C (alternative 56 °C) | indirect about 200 °C, lid down, 50–60 min | **56 °C after 15 min** (60 °C with the 56 °C pull) |
 
-The five sources disagree by 15 °C at the pull, and the disagreement is legible: the two Austrian
-recipes and the grill magazine aim at a pink centre (53–60 °C), while the DJV and eat.de go to
-63–68 °C, which is well done for this animal. The Austrian source is also the only one that states
-the figure the rest produces, which is why it is the leaf's single numeric entry and why no
-`## Temperature consensus` is opened — three numeric sources are required and one is present.
+The six sources disagree by 16 °C at the pull, and the disagreement is legible: the two Austrian
+recipes, the grill magazine and the Norwegian magazine aim at a pink centre (52–60 °C), while the
+DJV and eat.de go to 63–68 °C, which is well done for this animal. Two sources state the figure
+the rest produces — the Austrian leg at 53 → 57 °C and the Norwegian leg at 52 → 56 °C — which is
+why the leaf has two numeric entries and still no `## Temperature consensus`: three numeric
+sources are required and two are present.
 
-**Representative coding value**: 57 °C, medium-rare (the Austrian source's post-rest figure).
+**Representative coding value**: 57 °C, medium-rare (the Austrian source's post-rest figure; the
+Norwegian source lands at 56 °C).
 
 ## What makes this method special
 
 Grilling a haunch is oven roasting with two extra variables: an unstable heat source and a draught.
-The instability is the reason every source here insists on a probe — a kettle grill at "120 °C" is
-120 °C at the lid and 200 °C six centimetres lower, and a joint of this shape will find the hot
-spot. The draught is why all five glaze: a honey-butter or sugar rub holds moisture at the surface
-for the twenty minutes between bastings and then caramelises, which is a crust the oven cannot give
-because the oven has no fire under it. The smoke is the third difference and the least discussed by
+The instability is the reason the German and Austrian sources insist on a probe — a kettle grill at
+"120 °C" is 120 °C at the lid and 200 °C six centimetres lower, and a joint of this shape will find
+the hot spot. The draught is why most of them glaze: a honey-butter or sugar rub holds moisture at
+the surface for the twenty minutes between bastings and then caramelises, which is a crust the oven
+cannot give because the oven has no fire under it; the Norwegian magazine recipe instead cooks the
+bare leg with root vegetables and cabbage beside it. The smoke is the third difference and the least discussed by
 the sources: it works on the thin subcutaneous fat, not on the lean, which is why the boned leg the
 DJV uses takes the flavour differently from the bone-in legs the others grill. Where the method
 genuinely differs from the oven is the sear: the direct phase lasts minutes, so the Maillard crust
@@ -218,8 +252,9 @@ vegetables under the meat in the eat.de recipe.
 ## Summary
 
 Grilled, a roe deer haunch is a glazed, smoke-scented joint with a thin dark crust and a pink centre,
-cooked by air and fire rather than by a pan. It suits a bone-in leg with the hock removed and a cook
-who keeps the lid down and the probe in; it punishes anyone who treats the grill as hotter-is-faster,
+cooked by air and fire rather than by a pan; the Norwegian version skips the glaze and grills the
+bare leg with potatoes and new cabbage. It suits a bone-in leg with the hock removed and a cook who
+keeps the lid down and the probe in; it punishes anyone who treats the grill as hotter-is-faster,
 which is the failure the German sources name explicitly. The cook gains smoke and a glaze and gives
 up the oven's steadiness — the same leg that is perfect at 57 °C is grey by 65 °C.
 
@@ -243,6 +278,27 @@ up the oven's steadiness — the same leg that is perfect at 57 °C is grey by 6
   grilling a rådyrkølle (brown direct, finish indirect under the lid, measure in several muscles) but
   publishes no grill recipe with its own figures, so it is cited in the cut file's survey rather than
   counted here. No Swedish or Norwegian published grill recipe for the haunch could be fetched.
-- **Numeric sources:** 1 (Jagdfakten). **No `## Temperature consensus` is opened.**
+- **Searched again 2026-12-20 in-language (Group D):** Norwegian (`rådyr grillet lår oppskrift
+  kjernetemperatur`, `rådyrlår grill grader hviler`), Danish (`rådyrkølle grill opskrift
+  kerntemperatur`, `rådyrkølle grill kernetemperatur hvil grader`), Swedish (`grillad rådjursstek
+  recept kärntemperatur`, `grillad rådjursstek 56 grader vila`), Finnish (`metsäkauris paahtopaisti
+  grilli ohje`, `metsäkauris paisti grilli lämpötila resepti`) and Polish (`udziec sarny grill
+  przepis temperatura`, `udziec sarny grilla przepis temperatura mięsa`). Group A and C were checked
+  in Japanese (`ノロジカ 腿 グリル 焼き方 温度`) and Arabic (`فخذ غزال مشوي على الفحم وصفة درجة الحرارة`);
+  no roe deer haunch recipe was found.
+- **Added 2026-12-20:** Jakt & Fiske / NJFF, "Enkel bukk på grillen" by Audun Aagre and Tommy
+  Østhagen (Norwegian, Group D) — 52 °C pull, about 56 °C after 15 minutes' rest; the leaf's
+  second numeric source.
+- **Examined and not used on 2026-12-20:** grillkung.se (Swedish, ambassador Jens Niklasson:
+  indirect 130 °C, pull about 56 °C, rested 20 minutes, no numeric served figure — a full recipe
+  left out because the leaf reached six records); jacobkamman.dk (Danish personal blog: steps but
+  almost no ingredient quantities and no core figure); dk-kogebogen.dk (anonymous user-submitted
+  recipe, no core figure); kokaihop.se (Swedish user recipe, one-step method, no rested figure);
+  latwe-przepisy.pl (Polish brand page with no named human author, gives 56–58 °C pull and 3–5 °C
+  carry-over but no served figure); monolith-grill.com/pl (Polish translation of a German kamado
+  recipe, Group B); matochodla.blogspot.com (personal blog, 56 °C pull, no rested figure);
+  peterzeitler.de and altomjagt.dk (temperature guides, not recipes); somersetgrill.com (British,
+  Group B duplicate).
+- **Numeric sources:** 2 (Jagdfakten and NJFF). **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION GATE MET IN COUNT (5 sources) — TRADITION DIVERSITY ROW NOT MET (Group B only) AND ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-06.
+> ⚠️ **COLLECTION GATE MET IN COUNT (6 sources) — TRADITION DIVERSITY ROW MET (Groups B and D) — ANALYSIS GATE NOT MET (2 numeric sources).** Verified 2026-12-20.

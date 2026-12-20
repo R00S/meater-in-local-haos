@@ -6,6 +6,7 @@ name: Roe Deer Haunch × Smoker
 category: game
 meat: roe_deer
 cut_type: Roe Deer
+culinary_groups: [B, D]
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 3
@@ -162,26 +163,54 @@ så stadigt att känslan inte säger kocken något.
 
 ---
 
+### 6. Mikael Eriksson / Svenska Jägareförbundet — Varmrökt gravad rådjursstek med enbär och skogstoner (Swedish)
+**Inspired by**: Viltmat, Svenska Jägareförbundet — "Varmrökt gravad rådjursstek med enbär och skogstoner", Mikael Eriksson, from the kitchen at Öster Malma; https://viltmat.jagareforbundet.se/recept/varmrokt-gravad-radjursstek-med-enbar (fetched 2026-12-20, HTTP 200)
+**Serves**: 4 · **Prep**: 48 h curing + at least 12 h drying · **Cook**: about 3 h at 54 °C · **Rest**: until sliced (duration not stated)
+
+*The Swedish hunting association's chef cures a netted roe deer roast with juniper, thyme and lemon, dries it, then warm-smokes it gently at 54 °C to a rosy 54–56 °C and serves it cold or lukewarm in thin slices.*
+
+**Ingredients**
+- 800 g roe deer roast (*stek av rådjur*), netted or tied
+- 2 tbsp salt
+- 1 tbsp caster sugar
+- 1 tsp crushed juniper berries
+- 1 tsp coarsely ground black pepper
+- 1 tbsp finely chopped fresh thyme
+- Zest of 1 organic lemon
+- Alder, apple or juniper wood chips or shavings for smoking
+
+**Method**
+1. Mix the curing spices: stir together the salt, sugar, crushed juniper, black pepper, thyme and lemon zest in a bowl.
+2. Tie the roast with butcher's twine if it is not already netted, so it keeps its shape through the cure and the smoke. Rub the curing mix over the whole roast, put it in a plastic or vacuum bag and cure in the refrigerator for 48 hours, turning once halfway.
+3. Rinse off the curing mix and dry the roast thoroughly with kitchen paper. Let it air-dry uncovered in the refrigerator for at least 12 hours.
+4. Warm-smoke the roast at 54 °C for about 3 hours, using alder or juniper for a classic smoke flavour. **Pull at 54–56 °C** inner temperature — the source's stated target ("tills innertemperaturen når ca 54–56°C"); the source gives the target but not the probe position. Let it rest before slicing.
+5. Slice thinly and serve cold or lukewarm, on a game platter, as a starter or with spring vegetables. Final serving temperature: **not stated by source** — the source serves the roast cold or lukewarm.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **5 sources across four traditions** (German ×2, Polish, American, Canadian). The
-collection floor and the diversity row are met; the analysis gate is not, because the two sources
-that state a temperature *after* resting both cook white-tailed deer rather than roe deer, and no
-roe deer source here states a served figure.
+This leaf holds **6 sources across five traditions** (German ×2, Polish, Swedish, American,
+Canadian). The collection floor and the diversity row are met; the analysis gate is not, because
+the two sources that state a temperature *after* resting both cook white-tailed deer rather than
+roe deer, and no roe deer source here states a served figure. The 2026-12-20 pass added the first
+Swedish recipe, a cured warm-smoked roast pulled at 54–56 °C.
 
 | Source | Country | Cut | Pull temperature | Served temperature | Method |
 |---|---|---|---|---|---|
 | JÄGER | DE | roe deer leg, boned and seared | 65 °C | not stated | kettle grill, coals one side |
 | Grillfürst | DE | roe deer leg on the bone, 2 kg | 58–60 °C | not stated | 110–120 °C, 3–4 h |
 | Kuroń | PL | roe deer haunch, cured | 68–70 °C after poaching | not stated (served cold) | 50–60 °C smoke 6–8 h, then 75–80 °C water |
+| Svenska Jägareförbundet | SE | roe deer roast, 800 g, cured | 54–56 °C | not stated (served cold or lukewarm) | 54 °C smoke about 3 h |
 | Food for Hunters | US | whitetail haunch, boned (comparator) | 125 °F / 52 °C | **135 °F / 57 °C** after foil | 275 °F, about 1 h |
 | N. A. Outdoorsman | CA | whitetail bottom round of the leg (comparator) | 135 °F / 57 °C | **145 °F / 63 °C** after rest | 225 °F pellet smoker |
 
 The spread is the finding. The two German sources want 58–65 °C, the Polish one takes the cured
-haunch to 68–70 °C and serves it cold, and the two North American sources pull at 52–57 °C and let
+haunch to 68–70 °C and serves it cold, the Swedish one warm-smokes its cured roast to 54–56 °C
+and serves it cold or lukewarm, and the two North American sources pull at 52–57 °C and let
 carryover finish at 57–63 °C. That is not one method with a disagreement about numbers; it is two
-different products — a hot-smoked roast and a cured cold cut — plus the American barbecue school,
-which pulls earlier than any European source here.
+different products — a hot-smoked roast and a cured cut (cold-smoked in Poland, warm-smoked in
+Sweden) — plus the American barbecue school, which pulls earlier than any European source here.
 
 **Representative coding value**: none. No roe deer source states both a pull and a served figure, so
 no representative value is recorded for this leaf.
@@ -201,29 +230,44 @@ gives up the roast altogether.
 ## Summary
 
 Smoked, a roe deer haunch is either a gentle long cook that gives the leg an even pink centre and a
-smoky rind, at the price of the crust a grill or an oven would give it, or a cured cold cut that
-keeps for days and is sliced thin. It suits a bone-in leg, a mild wood and a cook with three hours to
-spare; it does not suit anyone hoping the smoke will compensate for a leg that was not trimmed of its
-membranes. Four of the five sources put a probe in the meat and rest it before carving — the Polish
-cured haunch is the exception, because it is cooled, not rested — and the two that name a served
-figure are cooking a different species and say so.
+smoky rind, at the price of the crust a grill or an oven would give it, or a cured cut that keeps
+for days and is sliced thin — cold-smoked in Poland, warm-smoked in Sweden to a rosy 54–56 °C. It
+suits a bone-in leg, a mild wood and a cook with three hours to spare; it does not suit anyone
+hoping the smoke will compensate for a leg that was not trimmed of its membranes. Four of the six
+sources put a probe in the meat and the Swedish source states a target inner temperature without a
+probe step. Five rest the meat before slicing — the Polish cured haunch is cooled and served cold
+instead — and the two that name a served figure are cooking a different species and say so.
 
 ## Collection status and search log
 
 - **Created 2026-12-06 as a two-source partial; rebuilt 2026-12-06** to five sources across four
-  traditions (DE ×2, PL, US, CA). The collection floor and the diversity row are now met; the
-  analysis gate is not, and the leaf says which figures are roe deer and which are comparators.
-- **Searched in-language:** German (`Rehkeule räuchern Kugelgrill`, `Rehkeule im Smoker`), Polish
-  (`wędzona udziec sarny`, `udziec sarni wędzony`), Danish (`rådyrkølle røget`), Swedish (`rökt
-  rådjursstek`), Norwegian (`røkt rådyrlår`), English (`smoked venison haunch`).
+  traditions (DE ×2, PL, US, CA); **expanded 2026-12-20** with one Swedish source to six records
+  across five traditions (DE ×2, PL, SE, US, CA). The collection floor and the diversity row are
+  met; the analysis gate is not, and the leaf says which figures are roe deer and which are
+  comparators.
+- **Searched in-language:** German (`Rehkeule räuchern Kugelgrill`, `Rehkeule im Smoker`),
+  Polish (`wędzona udziec sarny`, `udziec sarni wędzony`), Danish (`rådyrkølle røget`), Swedish
+  (`rökt rådjursstek`, `rökt rådjur`), Norwegian (`røkt rådyrlår`, `røkt rådyrkølle`), Finnish
+  (`savustettu metsäkauris`), English (`smoked venison haunch`).
 - **Fetched and read in full (HTTP 200, 2026-12-06):** jaegermagazin.de (pages 1–4), grillfuerst.de,
   kuron.com.pl, foodforhunters.blogspot.com, northamerican-outdoorsman.com.
+- **Fetched and read in full (HTTP 200, 2026-12-20):** viltmat.jagareforbundet.se (Mikael Eriksson,
+  Svenska Jägareförbundet).
 - **Examined and not used:** the Grillfürst grill recipe (collected in the grill leaf, not duplicated
   here); jagdfakten.at's remark that a lightly smoked whole haunch is "ein Highlight" (a sentence,
   not a recipe); foragerchef.com's smoked venison leg (brined, 225 °F to 130–135 °F), which is a US
   recipe of the same shape as Food for Hunters and would have duplicated the tradition without
-  adding a figure; no Nordic smoked roe deer haunch recipe could be fetched in Danish, Swedish or
-  Norwegian.
+  adding a figure; the Chefkoch.de recipe "Rehkeule im Kräutermantel aus dem Smoker" (Kevin-Lindt,
+  120 °C, 70–75 °C core, no rest or served figure), which would be a third German source in a
+  tradition already present and adds no numeric evidence beyond the two German records; the
+  Swedish blog Bara Riktig Mat (Anders Johansson, 2015), which describes hot-smoking roe deer legs
+  at 90–120 °C to 70–75 °C in prose but gives no quantities or numbered steps for the roast itself;
+  woodfire-recipes.com (Marc Lindqvist, 2026), a Ninja Woodfire oven-roast page on a large
+  unattributed-content site (1,465 articles) with no smoking method beyond a Woodfire flavor option;
+  no Danish, Norwegian or Finnish published smoked roe deer haunch recipe could be fetched.
 - **Numeric sources:** 2 state both a pull and a served figure, and both are white-tailed deer
-  comparators; the Polish source states a core target for its poaching step but serves the meat cold.
+  comparators; the Polish source states a core target for its poaching step but serves the meat cold;
+  the Swedish source states a roe deer pull of 54–56 °C but no served figure.
   **No `## Temperature consensus` is opened.**
+
+> ⚠️ **COLLECTION AND DIVERSITY ROWS MET (6 sources, five traditions) — ANALYSIS GATE NOT MET (no roe deer served figure).** Verified 2026-12-20.

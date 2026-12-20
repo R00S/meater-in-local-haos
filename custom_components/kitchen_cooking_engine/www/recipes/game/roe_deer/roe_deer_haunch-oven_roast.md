@@ -9,6 +9,7 @@ cut_type: Roe Deer
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 4
+culinary_groups: [B, D]
 -->
 # Roe Deer Haunch × Oven Roast — Recipe Temperature Research
 
@@ -220,7 +221,7 @@ vila under folie i 15–20 minuter.
 **Inspired by**: GECO / RWS GmbH, "Teglia di cosciotto di capriolo in crosta di erbe aromatiche e verdure al forno"; https://geco-ammunition.com/it/geco-world/blog/wild-game-recipes/wild-game-recipes-detail/leg-of-venison-with-herb-crust-and-oven-vegetables-from-the-tray (fetched 2026-12-11, HTTP 200)
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 1 h (45 min meat, then 20–30 min with the vegetables) · **Rest**: not stated by source
 
-*The leaf's first Italian source and its second numeric one: a boned haunch under a herb, garlic and
+*The leaf's first Italian source: a boned haunch under a herb, garlic and
 breadcrumb crust, roasted on the tray with pumpkin, potatoes, figs and feta at 160 °C, with one plain
 sentence as the endpoint — "Il cosciotto deve aver raggiunto una temperatura interna di 60 gradi
 Celsius". That is a rosé pull inside this cut's medium band, and it comes from a hunting-culture
@@ -243,24 +244,81 @@ publication rather than a restaurant.*
 
 ---
 
+### 9. Metsäkaurispaisti ja madeirakastike (Joakim Ignatius / Prunkan tarha, Meillä kotona, Finnish)
+**Inspired by**: Joakim Ignatius / Prunkan tarha, "Metsäkaurispaisti ja madeirakastike", Meillä kotona (Maku, Otavamedia); https://www.meillakotona.fi/reseptit/metsakaurispaisti-ja-madeirakastike (published 24 November 2009; fetched 2026-12-20, HTTP 200). Finnish; translated here. Cut: *metsäkaurispaisti* (roe deer roast); the source names the animal and the 2,500 g roast but not the muscle.
+**Tradition**: Finnish home cooking — **Culinary Group D** (Nordic).
+**Serves**: 6 · **Prep**: 40 min active · **Cook**: 1 h 30 min passive (2 h 10 min total) · **Rest**: at least 15 min
+
+*The leaf's first Finnish source: the roast is covered with fresh rosemary and bacon to protect the very lean meat in the low oven, and pulled at 57 °C for a rosy centre — the same figure Land's Swedish recipe gives.*
+
+**Ingredients**
+- 2500 g metsäkaurista (roe deer roast, bone-in)
+- 1 tbsp rapeseed oil (plus butter for browning)
+- 1 tsp salt, 1 tsp black pepper
+- 200 g bacon, in slices
+- 2½ dl fresh rosemary (about 2 bunches)
+- *Vegetable side*: 4 carrots, 100 g cashew nuts, 50 g sun-dried tomatoes
+- *Sauce*: 2 dl demi-glace, 1 dl madeira wine
+
+**Method**
+1. Heat a knob of butter or a little oil in a large frying pan or cast-iron pot, brown the roast carefully on all sides, lift it out and let it cool.
+2. Rub salt and pepper over the surface, then cover the roast with fresh rosemary sprigs and bacon slices so that it does not dry out in the oven.
+3. Put the roast into a 100–120 °C oven with a meat thermometer. **When the thermometer shows 57 °C the roast is rosy inside** (135 °F); for a more done roast the source gives 60–63 °C.
+4. Take the metsäkaurispaisti out of the oven, wrap it in aluminium foil and then wrap the whole parcel in a towel. Let it rest, that is carry over, for at least 15 minutes. Final serving temperature: **not stated by source**.
+5. Make the vegetable side: heat the oil from the sun-dried tomatoes in a pan, peel and shred the carrots, and fry the carrot strips, cashew nuts and chopped sun-dried tomatoes for about 5 minutes.
+6. Heat the demi-glace, add the madeira wine and let the sauce bubble for a moment.
+7. Slice the roast and serve it with the madeira sauce, the vegetable side and boiled rice.
+
+---
+
+### 10. Rehkeule bei Niedrigtemperatur rosa im Ofen (VictoryCooks, German)
+**Inspired by**: VictoryCooks (editorial team), "Rehkeule Rezept: bei Niedrigtemperatur rosa im Ofen mit Rotweinsauce und dunkler Gewürzkruste"; https://victorycooks.de/rehkeule-rezept-bei-niedrigtemperatur-rosa-im-ofen-mit-rotweinsauce-und-dunkler-gewuerzkruste (published 14 December 2026; fetched 2026-12-20, HTTP 200). German; translated here. Cut: *Rehkeule* (roe deer haunch with bone, about 2 kg).
+**Tradition**: German home cooking — **Culinary Group B** (Western/Central European).
+**Serves**: 6 · **Prep**: 30 min + 1 h seasoning · **Cook**: about 3 h 20 min · **Rest**: 20 min under foil, then 8 min at 230 °C
+
+*The leaf's first numeric source: the source states both the pull (60 °C) and the temperature at the table (about 62 °C), and it also records the 70 °C-for-two-minutes BfR line for game. The authors describe the recipe's own tradition — hunting circles say 57 °C is zartrosa while cookbooks give 58–60 °C — and choose the upper end.*
+
+**Ingredients**
+- 1 Rehkeule with bone, about 2 kg
+- 15 juniper berries, 2 tsp black peppercorns, 2 tsp salt, 2 rosemary sprigs
+- 3 tbsp rapeseed oil (1 tbsp for the rub, 2 tbsp for searing)
+- *Red wine sauce*: 2 onions (about 200 g), 2 carrots (about 150 g), 150 g celeriac, 2 garlic cloves, 2 tbsp tomato paste, 500 ml dry red wine, 600 ml game stock, 6 juniper berries, 2 bay leaves, 1 tbsp redcurrant jelly, 2 tsp cornflour, ½ tsp salt
+
+**Method**
+1. Pat the haunch dry; pull off the silverskin and thick tendons with a sharp knife. Cut the top in a crosshatch about 1 cm deep at 4–5 cm spacing.
+2. Crush the juniper berries and peppercorns coarsely. Chop the needles of 2 rosemary sprigs, mix with 2 tsp salt and 1 tbsp oil, rub over the haunch and into the cuts. Leave covered in the fridge at least 1 hour, up to 24 hours.
+3. Heat the oven to 100 °C top and bottom heat, with a rack on the middle shelf and a baking tray one shelf below. Sear the haunch in 2 tbsp hot oil in a roasting tin for 10–12 minutes until the crust is almost black.
+4. Insert the probe into the thickest part to the centre, not touching the bone. Cook on the rack at **100 °C** without a lid, about 2¼–3 hours for 2 kg, until the core reaches 60 °C; start measuring regularly after 2 hours. For well done, leave it until 70 °C and hold that temperature for 2 minutes.
+5. For the sauce, roast the chopped onion, carrot and celeriac in the roasting tin with the meat juices for 10 minutes; add garlic and tomato paste and roast 2 minutes more. Deglaze with 250 ml red wine and reduce almost completely, add the rest of the wine and reduce by half.
+6. Add the game stock, crushed juniper and bay leaf and simmer gently, uncovered, for 40 minutes. Strain, press the vegetables, reduce to about 500 ml and take off the heat.
+7. **Pull at 60 °C** (140 °F) and rest the haunch loosely covered with foil for 20 minutes; heat the oven to 230 °C in the meantime and add the tray juices to the sauce.
+8. Remove the foil and return the haunch to the hot oven for 8 minutes to crisp the crust.
+9. Bring the sauce to the boil with the resting juices, stir in the jelly and the cornflour slurry and cook for 1 minute; season.
+10. Slice across the grain into 1 cm slices and serve with the hot sauce. **At the table the core is about 62 °C** (144 °F) after the rest.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **8 source recipes from seven countries** (Swedish ×2, German, French, Austrian, Danish,
-Norwegian, Italian) and all eight are oven roasts of the haunch. `RECIPE_ANALYSIS_TOR.md` opens `## Temperature consensus` only with at least
+This leaf holds **10 source recipes from eight countries** (Swedish ×2, German ×2, French, Austrian,
+Danish, Norwegian, Italian, Finnish) and all ten are oven roasts of the haunch. `RECIPE_ANALYSIS_TOR.md` opens `## Temperature consensus` only with at least
 three *numeric* sources, and a numeric source must state a bolded pull temperature **and** a numeric
-final serving temperature after resting. **No source in this leaf states a rested serving
-temperature**, so the gate stays closed; what the sources do state is recorded here in their own
-terms:
+final serving temperature after resting. **One source in this leaf states both a pull and a served
+temperature** — VictoryCooks (DE), 60 °C out of the oven and about 62 °C at the table — so the
+numeric set counts 1 of 3 and the gate stays closed. The Finnish source adds a pull (57 °C) without a
+served figure. What the sources do state is recorded here in their own terms:
 
-| Source | Country | Pull / core temperature | Oven |
-|---|---|---|---|
-| Köket.se, Mannerström | SE | ca 55 °C for pink | 175 °C, 45–50 min for 2 kg |
-| Land, Ekeström | SE | 57 °C | 150 °C |
-| Chefkoch, Rehkeule | DE | ca 70 °C | 250 °C sear, then 75–80 °C overnight |
-| LT1, Rehschlögel | AT | 52–56 °C | 90 °C fan, then seared in butter |
-| Altomjagt.dk, rådyrkølle | DK | at least 70 °C throughout, held 2 min | 150 °C |
-| NJFF, rådyrstek | NO | 55 / 56–65 / 70 / 75 °C scale | 125 °C, 2–3 h |
-| GECO, cosciotto in crosta | IT | 60 °C | 160 °C, 45 min + 20–30 min |
+| Source | Country | Pull / core temperature | Served temperature | Oven |
+|---|---|---|---|---|
+| Köket.se, Mannerström | SE | ca 55 °C for pink | not stated | 175 °C, 45–50 min for 2 kg |
+| Land, Ekeström | SE | 57 °C | not stated | 150 °C |
+| Chefkoch, Rehkeule | DE | ca 70 °C | not stated | 250 °C sear, then 75–80 °C overnight |
+| LT1, Rehschlögel | AT | 52–56 °C | not stated | 90 °C fan, then seared in butter |
+| Altomjagt.dk, rådyrkølle | DK | at least 70 °C throughout, held 2 min | not stated | 150 °C |
+| NJFF, rådyrstek | NO | 55 / 56–65 / 70 / 75 °C scale | not stated | 125 °C, 2–3 h |
+| GECO, cosciotto in crosta | IT | 60 °C | not stated | 160 °C, 45 min + 20–30 min |
+| Meillä kotona / Maku, metsäkaurispaisti | FI | 57 °C (60–63 °C for more done) | not stated | 100–120 °C |
+| VictoryCooks, Rehkeule | DE | 60 °C | about 62 °C at the table | 100 °C, then 8 min at 230 °C after the rest |
 
 ### Non-numeric comparators
 
@@ -270,8 +328,11 @@ terms:
   rather than a cuisson. Its 70 °C-for-two-minutes rule is the Danish food-authority reading of
   game, and the page says in as many words that the pink 55–60 °C figures circulating in recipes are
   a culinary result and not the same guarantee.
+- **Meillä kotona / Maku (FI), metsäkaurispaisti** — a pull figure only (57 °C, or 60–63 °C for more
+  done); the source rests the roast at least 15 minutes in foil and a towel but gives no temperature
+  after the rest.
 
-**The finding**: pull temperatures for a pink haunch sit between **52 and 57 °C**, and the Austrian
+**The finding**: pull temperatures for a pink haunch sit between **52 and 60 °C**, and the Austrian
 low-oven method lands inside that band from below while the Swedish 150–175 °C roasts land at its
 top. The German 70 °C is a different dish by design — a long, low cook for a firm slice — and the two
 schools are recorded separately rather than averaged. The gap of nearly 20 °C between the pink
@@ -313,16 +374,37 @@ probe and the rest, not the clock, decide the result.
   `Rehschlögel`, `Kerntemperatur`), Austrian (`Rehschlögel im Rohr`), Czech (`srnčí kýta pečená`),
   Danish (`rådyrkølle i ovn`), Norwegian (`rådyrstek`, `rådyrstek oppskrift ovn`), French (`gigue de
   chevreuil`), Swedish (`rådjursstek ugn`).
+- **Searched 2026-12-20:** Finnish (`metsäkauris paahtopaisti uuni resepti`, `metsäkauriin takapaisti
+  uunissa lämpötila`, `metsäkaurispaisti ohje uuni`, `kaurispaisti`), German (`Rehkeule Kerntemperatur
+  "nach dem Ruhen"`, `"beim Servieren"`), Swedish (`rådjursstek eftervila innertemperatur`) and
+  English (`roe deer haunch roast recipe internal temperature rest serve degrees`). Also searched
+  Group A and C languages: Japanese (`鹿肉 ロース オーブン レシピ 温度`), Chinese (`鹿腿 烤箱 食谱
+  温度`), Turkish (`karaca but kızartma fırında tarif`) and Arabic; the Japanese hits were sika deer
+  loin or leg roasts, not roe deer haunch, and no Group A or C roe deer haunch recipe was found, so
+  those rows stay empty.
 - **Fetched in full (HTTP 200):** koket.se, land.se, chefkoch.de, marmiton.org (2026-12-04);
-  lt1.at (2026-12-05); altomjagt.dk, njff.no (2026-12-06).
+  lt1.at (2026-12-05); altomjagt.dk, njff.no (2026-12-06); meillakotona.fi, victorycooks.de
+  (2026-12-20).
 - **Examined and not used:** fleisch24.at's *Rehschlögel* (a shop page with 56–58 °C guidance rather
   than a recipe), oelmuehle-solling.de (producer page), pottenpannen.cz's Czech haunch (a covered
-  braise, stored in the braise leaf).
+  braise, stored in the braise leaf); grillfuerst.de's *Rehkeule mit Apfelsauce* (a braised Dutch-oven
+  and oven recipe; its boneless pink line gives 52 °C pulled and 56 °C after 10 minutes' rest, but
+  that is guidance beside a braise, not a full oven-roast recipe); fieldandflower.co.uk's *Roast
+  venison haunch* (a full British farm recipe with 53 °C pulled and 58 °C after a long rest, but
+  the species is only "venison", not named as roe deer); anna.fi's *Kaurispaisti ja viskikastike*
+  (the animal is named only as `kauris`, no internal temperature); br.de's *Rehkeule* (58 °C core,
+  10 min rest, no served figure), weinblattl.at (58 °C, 15 min rest, no served figure), falstaff
+  (55 °C) and viltbilen.se (56 °C, 10 min rest, no served figure) — none adds a rested serving
+  figure; metsastajalehti.fi's *Metsäkaurispaisti* (a pot braise of the leg, belongs to the braise
+  leaf); kotiliesi.fi's *Metsäkauris ja hiillosjuurekset* (the sisäpaisti grilled as steaks, not an
+  oven roast).
 - **Diversity resolved 2026-12-06:** the leaf kept its two Swedish sources and gained a Danish one
   (altomjagt.dk) and a Norwegian one (NJFF), so the one-source-per-tradition row is now met by six
-  countries rather than by deleting heartland evidence.
-- **Unresolved gate item:** no source states a rested serving temperature, so the numeric set is
-  still empty — and the Danish source makes that a considered position rather than an omission.
-- **Numeric sources:** 0 (no source states a rested serving temperature).
+  countries rather than by deleting heartland evidence. **2026-12-20:** a Finnish source (Meillä
+  kotona) and a second German source (VictoryCooks) bring the leaf to eight countries.
+- **Numeric gate:** VictoryCooks (DE) states a pull (60 °C) and a served temperature (about 62 °C),
+  so the leaf now has 1 numeric source of the 3 needed; the Finnish source gives a pull only, and no
+  other source states a rested serving figure.
+- **Numeric sources:** 1 (VictoryCooks, DE: 60 °C pull, about 62 °C at the table).
 
-> ⚠️ **7 SOURCES FROM SIX COUNTRIES — COLLECTION AND DIVERSITY ROWS MET; ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ⚠️ **10 SOURCES FROM EIGHT COUNTRIES — COLLECTION AND DIVERSITY ROWS MET; ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-20.

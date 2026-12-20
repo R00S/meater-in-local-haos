@@ -52,10 +52,11 @@ doneness:
   max_f: 155
   usda_safe: true
 cooking_methods_researched: 1 # Surveyed 2026-12-04, again 2026-12-06 and a third time the same day in German, Austrian, French, Italian, Swedish, Danish, Norwegian, Finnish, Czech, Polish and English. Six methods registered with a leaf each (braise, grill, oven_roast, slow_cooker, smoker, sous_vide). Slow cooker was recorded as unregistered on 2026-12-06 and registered later the same day when two published German recipes for this cut were found. Pressure cooker was searched again on 2026-12-06 in German, Danish, Norwegian, Swedish and Polish and no published recipe for a roe deer haunch was found; confit was searched in French and German and returned nothing for the haunch. Both stay unregistered rather than guessed at.
-quality_assessed: 2026-12-06
+quality_assessed: 2026-12-20
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 4
+culinary_groups: [B, D]
 -->
 # Roe Deer Haunch — Cut Overview
 
@@ -90,6 +91,16 @@ ugn, eller bräserar den i rödvin tills den faller isär. Eftersom rådjursstek
 brässering fettas upp med bacon, fläsk eller smör. Låt steken vila 10–20 minuter — en hel stek tappar
 mer värme än en filé och eftervärmningen kan bli 3–5 grader.
 
+## Summary
+
+The haunch is the hind leg of a roe deer — a small, lean, uneven cut that roasts to a pink centre at
+55–57 °C in Nordic kitchens, braises to falling tenderness in German, French, Italian, Czech and
+Austrian pots, and is also grilled, smoked, slow-cooked and cooked sous vide. Six methods have a
+leaf, each holding between five and ten source recipes. The cut is cooked in Group B and Group D
+traditions only: South Asian, Southeast Asian, East Asian, North African and Levantine kitchens do
+not cook roe deer. No leaf reaches the three-numeric-source gate, so no leaf opens its own
+`## Temperature consensus`.
+
 ## Behaviour across temperatures
 
 | Core temperature | What the meat does |
@@ -116,6 +127,9 @@ dish — long, low heat gives a firm, sliceable result rather than a pink centre
 home-cooking figure of 70–75 °C for the saddle shows the same national split.
 
 **Representative coding value**: 57 °C, medium-rare.
+
+This table is the cut-level summary. Leaf-level temperature evidence sits in each leaf; no leaf
+reaches the three-numeric-source gate for its own `## Temperature consensus`.
 
 ## Prominent recipes
 
@@ -147,8 +161,8 @@ sauce built on the reduced marinade and hot chestnuts.
 **Source**: Jagdfakten.at; https://www.jagdfakten.at/wir-grillen-wild (fetched 2026-12-06) · **Serves** 4
 A bone-in haunch rubbed with a butter, apple-vinegar, green-pepper, honey and apple-juice paste and
 grilled indirectly at 160 °C in a roasting basket, glazed several times, **pulled at 53 °C and rested
-15 minutes to 57 °C** — the only recipe in this cut that states both the pull and the temperature
-the rest produces.
+15 minutes to 57 °C** — one of three recipes in this cut that state both the pull and the
+temperature the rest produces.
 
 ## Names for this cut in other languages
 
@@ -164,45 +178,67 @@ the rest produces.
 | Danish | rådyrkølle | Altomjagt.dk — "Rådyrkølle er baglåret fra rådyret", "en kølle med ben på cirka 1,3 kg"; https://altomjagt.dk/opskrifter-og-tilberedning/raadyrkoelle |
 | Polish | udziec sarny; udziec sarni | Jakub Kuroń — "1 udziec z sarny (ok. 1,5–2 kg)", headed *Udziec sarni wędzony*; https://kuron.com.pl/artykuly/przepisy/dziczyzna/udziec-sarni-wedzony |
 | German (Austria) | Rehschlögel; Schale, Frikandeau, Huft | LT1 — "600g Rehschlögel (Schale, Frikandeau oder Huft)", the Austrian name for the haunch and its three boneless muscles; https://www.lt1.at/rezept/rosa-gebratenes-reh-mit-herbstlicher-kuerbis-maroni |
+| Finnish | metsäkaurispaisti | Meillä kotona (Maku), Joakim Ignatius / Prunkan tarha — *Metsäkaurispaisti ja madeirakastike*, cut given as "metsäkaurispaisti"; https://www.meillakotona.fi/reseptit/metsakaurispaisti-ja-madeirakastike |
+| Italian | cosciotto di capriolo | GECO / RWS GmbH — *Teglia di cosciotto di capriolo in crosta di erbe aromatiche*; https://geco-ammunition.com/it/geco-world/blog/wild-game-recipes/wild-game-recipes-detail/leg-of-venison-with-herb-crust-and-oven-vegetables-from-the-tray |
 
 ## Research files by cooking method
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Oven Roast | `roe_deer_haunch-oven_roast.md` | 8 sources, seven countries (SE ×2, DE, FR, AT, DK, NO, IT) — collection and diversity rows met, numeric gate open |
-| Braise | `roe_deer_haunch-braise.md` | ✅ Collection gate met — 6 sources (DE, FR, IT, SE, CZ, UK), 0 numeric |
-| Grill | `roe_deer_haunch-grill.md` | 5 sources (AT ×2, DE ×3) — count met, Group B only, 1 numeric |
-| Slow Cooker | `roe_deer_haunch-slow_cooker.md` | ⚠️ Partial — 3 sources (DE ×2, IT), still one short of the collection floor |
-| Smoker | `roe_deer_haunch-smoker.md` | 5 sources, four countries (DE ×2, PL, US, CA) — collection and diversity rows met, 2 numeric comparators |
-| Sous Vide | `roe_deer_haunch-sous_vide.md` | ⚠️ Partial — 3 source recipes (DE ×2, UK) + 3 guidance sources |
+| Oven Roast | `roe_deer_haunch-oven_roast.md` | 10 sources, eight countries (SE ×2, DE ×2, FR, AT, DK, NO, IT, FI) — collection and diversity rows met, 1 numeric |
+| Braise | `roe_deer_haunch-braise.md` | Collection gate met — 7 sources, seven traditions (DE, FR, IT, SE, CZ, UK, AT), 0 numeric |
+| Grill | `roe_deer_haunch-grill.md` | Collection gate met — 6 sources, three countries (AT ×2, DE ×3, NO), Groups B and D, 2 numeric |
+| Slow Cooker | `roe_deer_haunch-slow_cooker.md` | Collection gate met — 5 sources, three traditions (DE ×2, IT ×2, US), all Group B, 0 numeric |
+| Smoker | `roe_deer_haunch-smoker.md` | Collection and diversity rows met — 6 sources, five traditions (DE ×2, PL, SE, US, CA), Groups B and D, no roe deer served figure |
+| Sous Vide | `roe_deer_haunch-sous_vide.md` | Collection and diversity rows met — 5 recipes (DE ×2, UK, IT, NO) + 4 guidance sources, Groups B and D, no roe deer served figure |
 
-## Method survey (2026-12-06)
+## Status by leaf
 
-Five methods are now confirmed with published recipes for this cut and each has a leaf:
-**oven_roast**, **braise**, **grill**, **smoker** and **sous_vide**. The three last were recorded as
-searched-and-absent in the first pass on 2026-12-05; the second pass found them, which is why the
-survey is repeated here rather than left as it stood.
+| Method | Leaf | Records | Culinary groups | Numeric sources |
+|--------|------|---------|-----------------|-----------------|
+| Braise | `roe_deer_haunch-braise.md` | 7 | B, D | 0 |
+| Grill | `roe_deer_haunch-grill.md` | 6 | B, D | 2 |
+| Oven Roast | `roe_deer_haunch-oven_roast.md` | 10 | B, D | 1 |
+| Slow Cooker | `roe_deer_haunch-slow_cooker.md` | 5 | B | 0 |
+| Smoker | `roe_deer_haunch-smoker.md` | 6 | B, D | 0 roe deer served figures (2 whitetail comparators state one) |
+| Sous Vide | `roe_deer_haunch-sous_vide.md` | 5 recipes + 4 guidance | B, D | 0 roe deer (1 British comparator gives 54–60 °C at serving) |
+
+| Item | Value |
+|---|---|
+| Reviewer sign-off | signed off 2026-12-20 (0 items) |
+
+## Method survey (2026-12-06; leaves expanded 2026-12-20)
+
+Six methods are confirmed with published recipes for this cut and each has a leaf: **oven_roast**,
+**braise**, **grill**, **smoker**, **sous_vide** and **slow_cooker**. On 2026-12-20 every leaf was
+expanded: braise gained an Austrian hay-braised recipe (7 sources); grill gained a Norwegian NJFF
+recipe with pull and rest figures (6 sources, Group D added); oven roast gained a Finnish recipe and
+a German low-temperature recipe with pull and served figures (10 sources); slow cooker gained an
+Italian and an American recipe (5 sources, floor met); smoker gained a Swedish warm-smoked cured
+recipe (6 sources); sous vide gained an Italian restaurant recipe and a Norwegian rundbiff recipe
+(5 recipes plus guidance, floor met). `cooking_methods_researched` stays 1: the six registered
+methods are the full set found in all passes, and the two unregistered candidates below remain
+unregistered.
 
 - **Grill** was dismissed in the first pass because the only recipes then found were anonymous
   blogs. They exist in named sources: a master butcher interviewed by Jagdfakten.at, the German
-  hunting association (DJV), Grillfürst's tested recipe, eat.de and GuteKüche.at. Group D is thin
-  here — Altomjagt.dk describes the grill method for a rådyrkølle (brown direct, finish indirect,
-  measure in several muscles) without publishing figures, so it is cited as the Danish note on the
-  method rather than counted as a recipe.
-- **Smoker** was a two-source German partial on the first pass and is now five sources across four
-  traditions: the two German ones, a Polish cured-and-cold-smoked haunch (Kuroń) and two North
-  American hot-smoke legs (Food for Hunters, North American Outdoorsman) that are labelled as
-  white-tailed deer comparators because the animal is not roe deer. The leaf now records that these
-  are two different products, not one method with a spread.
-- **Sous vide** has two German recipes for the haunch itself, one British haunch-steak recipe and
-  three German guidance sources, including Gamecooling's band of 56–58 °C for 4–6 hours. The Nordic
+  hunting association (DJV), Grillfürst's tested recipe, eat.de and GuteKüche.at; the 2026-12-20
+  pass added the Norwegian hunting association's recipe (Jakt & Fiske / NJFF).
+- **Smoker** was a two-source German partial on the first pass and is now six sources across five
+  traditions: two German, a Polish cured-and-cold-smoked haunch (Kuroń), a Swedish warm-smoked cured
+  haunch (Svenska Jägareförbundet) and two North American hot-smoke legs (Food for Hunters, North
+  American Outdoorsman) labelled as white-tailed deer comparators because the animal is not roe
+  deer. The leaf records that these are two different products, not one method with a spread.
+- **Sous vide** has two German recipes for the haunch itself, one British haunch-steak recipe, an
+  Italian restaurant recipe for haunch medallions (Innesti, 2026-12-20) and a Norwegian recipe for
+  the rundbiff muscle from the haunch (NJFF, 2026-12-20), plus four guidance sources. The Nordic
   sous-vide pages found (Stefan's Gourmet Blog, Bara Riktig Mat) are saddle and fillet recipes and
   belong to `roe_deer_saddle`.
 - **Slow cooker** was recorded as unregistered earlier on 2026-12-06 and is now registered: two
   published German recipes cook a roe deer haunch in the appliance (kuechenlatein.com, 6 h on LOW;
-  Wildhunter Germany, 10 h on LOW). The Anglophone slow-cooker venison pages were read and rejected
-  because they cook shoulder or neck — Supergolden Bakes says so in its own text — so the leaf is a
-  two-source partial from one tradition and says that too.
+  Wildhunter Germany, 10 h on LOW), an Italian recipe cooks it in pieces on HIGH (ViaggiandoMangiando,
+  4 h 30 min) and the 2026-12-20 pass added Gennaro Contaldo's Tuscan-style stew (LOW 8–9 h) and Mary
+  Dolson's stout stew (HIGH 4–6 h).
 - **Pressure cooker** was searched again on 2026-12-06 in German (`Rehkeule Schnellkochtopf`), Danish,
   Norwegian, Swedish and Polish and returned no published recipe for this cut; it stays unregistered.
 - **Confit** was searched the same day in French (`confit de chevreuil`) and German
@@ -210,38 +246,33 @@ survey is repeated here rather than left as it stood.
 
 ## Open gaps
 
-### Improvement priorities
-
-1. **The numeric gate is open in one leaf only.** The grill leaf's Austrian source states both the
-   pull (53 °C) and the temperature after resting (57 °C); no other leaf has a source that does, so no
-   `## Temperature consensus` is opened anywhere. The 2026-12-11 pass added a second numeric oven source
-   — GECO's Italian haunch, "una temperatura interna di 60 gradi Celsius" — so the oven leaf now rests on
-   two numbers instead of one. A third source written as pull-plus-rested-temperature would open its
-   table; the Italian page gives the pull only.
-2. **Resolved 2026-12-06:** the oven leaf's diversity row. It kept both Swedish recipes and gained a
-   Danish (Altomjagt.dk) and a Norwegian (NJFF) one, giving seven sources from six countries.
-3. **Resolved 2026-12-06:** the missing Norwegian recipe. NJFF publishes a `rådyrstek` with a
-   four-level core scale. Finnish haunch recipes are still missing — the Finnish source here (Svenska
-   Yle) is Finland-Swedish.
-4. **Groups A and C are empty in every leaf.** Roe deer is not cooked in South, Southeast or East
-   Asian cuisines, and North African and Levantine traditions braise lamb or goat rather than roe
-   deer. Searches were run in Japanese, Chinese, Turkish and Arabic across two passes; the rows stay
-   empty rather than being declared a wall.
-5. **Safety reference partly resolved.** USDA's tables do not carry roe deer, but the Danish page
-   supplies the BfR framing used for game — 70 °C throughout for two minutes — which is now recorded
-   in the oven leaf. The cut's own `usda_safe_c` of 63 °C remains the app's convention, not a
-   published figure for this species.
-6. **Two additions on 2026-12-11.** The **slow cooker** leaf gained its first non-German source (Selene
-   Coccato / ViaggiandoMangiando on the GialloZafferano blog: a haunch in pieces, marinated 8–10 h in red
-   wine, then HIGH for 4 h 30 min), which fixes its one-tradition row but leaves it one source short of
-   the floor; Danish, Norwegian and Swedish searches for the appliance still returned nothing for this
-   cut. The **oven roast** leaf gained the Italian GECO herb-crust haunch at 160 °C to a 60 °C core.
-   The **sous-vide** leaf was not changed: an Italian restaurant page (Innesti, medallions from the
-   coscia at 48 °C for 20 minutes) was found in search but not fetched, so it is recorded as a lead
-   rather than cited.
-7. **The partials, after the 2026-12-06 second pass:** the smoker leaf is rebuilt to five sources
-   across four traditions and is no longer a collection partial, though its two numeric comparators
-   are white-tailed deer. The **slow cooker** leaf is the new partial (two German sources, one
-   tradition) and the **sous-vide** leaf is still one (three recipes, two traditions). A Nordic or
-   Central European slow-cooker haunch recipe and a French, Italian or Nordic haunch sous-vide recipe
-   are what would close them, and both were searched without result.
+- **No leaf reaches its numeric gate.** No leaf has three sources that state both a pull and a
+  served or rested temperature. Each leaf's own status: braise 0 numeric (the Austrian
+  Servus recipe gives a 70–75 °C core, no served figure); grill 2 numeric (Austria 53 → 57 °C after
+  rest; Norway 52 → 56 °C after rest), one short of three; oven roast 1 numeric (VictoryCooks, 60 °C
+  pull, about 62 °C at the table); slow cooker 0 numeric and no core temperature at all; smoker 3
+  roe deer pull figures (54–56 °C Swedish, 58–60 °C Grillfürst, 68–70 °C Kuroń) and 0 served
+  figures, with two white-tailed deer comparators that state served figures; sous vide 0 roe deer
+  served figures, with one British haunch-steak comparator (54–60 °C at serving).
+- **Groups A and C are empty in every leaf.** Roe deer is not cooked in South, Southeast or East
+  Asian cuisines, and North African and Levantine traditions braise lamb or goat rather than roe
+  deer. Searches were run in Japanese, Chinese, Turkish and Arabic across three passes, including
+  2026-12-20; the rows stay empty rather than being declared a wall.
+- **Braise:** 7 records from seven traditions, 0 numeric, no served temperature in any source.
+- **Grill:** 6 records (AT ×2, DE ×3, NO ×1), Groups B and D; 2 numeric, no Group A or C source.
+- **Oven roast:** 10 records from eight countries, including the Finnish Meillä kotona recipe;
+  1 numeric (VictoryCooks). A Finnish recipe with a served temperature was not found; the
+  Finland-Swedish Svenska Yle recipe is braised and sits in the braise leaf.
+- **Slow cooker:** 5 records, all Group B (German ×2, Italian ×2, American ×1); no Nordic or Group D
+  source, no numeric source, and cook times disagree from 4 h to 10 h.
+- **Smoker:** 6 records, five traditions (German ×2, Polish, Swedish, US, Canadian); two North
+  American records are white-tailed deer comparators; no roe deer served figure.
+- **Sous vide:** 5 recipes plus 4 guidance sources, four traditions (German ×2, British, Italian,
+  Norwegian); two are named comparators (British haunch steak, Norwegian rundbiff); no roe deer
+  served figure.
+- **Safety reference partly resolved.** USDA's tables do not carry roe deer, but the Danish page
+  supplies the BfR framing used for game — 70 °C throughout for two minutes — which is recorded in
+  the oven leaf. The cut's own `usda_safe_c` of 63 °C remains the app's convention, not a published
+  figure for this species.
+- **Pressure cooker and confit** stay unregistered: searched in multiple languages and no published
+  recipe for a roe deer haunch was found.
