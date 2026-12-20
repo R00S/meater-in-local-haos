@@ -9,6 +9,7 @@ cut_type: Roe Deer
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
+culinary_groups: [A, B, D]
 -->
 # Roe Deer Saddle × Pan Sear — Recipe Temperature Research
 
@@ -171,6 +172,53 @@ den övre kanten av intervallet just för att vilan höjer temperaturen.
 
 ---
 
+### 6. 鹿肉のポワレ (inspired by 国産ジビエ認証機構 / Japan Gibier Certification Organization) (Japanese, venison loin or thigh — named comparator)
+**Inspired by**: 一般社団法人 国産ジビエ認証機構 (Japan Gibier Certification Organization), "鹿肉のポワレ【ジビエの基本レシピ】", published 27 October 2022; https://www.cert-gibier.or.jp/recipe/8025 (fetched 2026-12-20, HTTP 200). *The source says only 鹿肉 (venison) and recommends 鹿ロース (loin) or モモ (thigh); the species is not named, so it is recorded as a named comparator for the roe deer saddle, not as roe deer evidence.*
+**Serves**: 4 · **Prep**: not stated · **Cook**: not stated (butter-basted; the source gives no clock time)
+
+**Ingredients**
+- 400 g venison loin (ロース) or thigh (モモ), in four 100 g portions
+- Salt and pepper, to taste
+- 30 g unsalted butter (the source's guide: 30–40 g butter per 100 g meat)
+
+**Method**
+1. Season the venison with salt and pepper.
+2. Put the unsalted butter in a cold frying pan and heat over low heat. When the butter has melted, add the meat.
+3. Spoon the melted butter over the meat continuously. Once the surface turns whitish from the butter's heat, turn the meat and keep basting — about 30 spoonfuls in all, in four to five turns per side. Do not let the butter burn.
+4. Test the centre by pushing a metal skewer into the meat for 4–5 seconds and touching it to the lower lip: if it feels hotter than body temperature (a slight sting), the centre is hot through. The source also quotes the Japanese Ministry of Health, Labour and Welfare rule: heat the centre to 75 °C for 1 minute, or an equivalent — 70 °C for 3 min, 69 °C for 4 min, 68 °C for 5 min, 67 °C for 8 min, 66 °C for 11 min, 65 °C for 15 min.
+5. Turn off the heat and rest the meat in the pan for the same time it was cooked; a heatproof dish can be used instead.
+6. **Pull temperature: not stated by source.** The only heat figures are the Ministry's safety conditions above, which are a safety floor, not a pull target; the source's doneness cue is the skewer-lip test. No served temperature is given.
+
+---
+
+### 7. Roe deer fillet with coppa, new potatoes, spring onion and salsa verde (inspired by Nikolaj Juel-Christiansen and Columbus Leth, Härkila) (Danish)
+**Inspired by**: Nikolaj Juel-Christiansen (chef and cookbook author) and Columbus Leth (photographer), "Roe deer fillet with coppa, new potatoes, spring onion and salsa verde", Härkila (Outfit International A/S, Denmark); https://harkila.com/en/explore/wild-game-recipe-roe-deer (fetched 2026-12-20, HTTP 200)
+**Serves**: 4 · **Prep**: not stated · **Cook**: 7–10 min in a 200 °C oven · **Rest**: 10–15 min
+
+**Ingredients**
+- 1 full saddle/fillet of roe deer, fillets cut from the bone
+- 1 sprig of rosemary, 2 cloves of garlic, thinly sliced
+- 15 slices of coppa (or Parma ham, pancetta or bacon)
+- Olive oil, salt and pepper
+- 200 ml red wine
+- 200 ml game, veal or chicken stock
+- 50 g unsalted butter
+
+*Salsa verde:* 2 handfuls flat-leaf parsley, 1 handful mint, 1 handful basil, 1 tbsp red wine vinegar, 1 tbsp Dijon mustard, 1 tbsp capers, 7 anchovies, 1 clove garlic, juice of 1 lemon, olive oil, salt and pepper.
+*To serve:* 500 g new potatoes, 2 good handfuls of spring onions, salt.
+
+**Method**
+1. Heat the oven to 200 °C. Cut the fillets from the bone, remove all tendons and fat, make small incisions on the outside, insert garlic slices and rosemary sprigs, and season with salt and pepper.
+2. Lay the 15 coppa slices out in three overlapping rows of five, place the two fillets in the middle, fold the ham around the meat and tie with butcher's twine.
+3. Heat a frying pan or roasting pan on the hob over high heat, add a little oil and brown the meat all over until the coppa is golden. Add the red wine and put the pan in the oven.
+4. After 5 minutes turn the fillet and return the pan to the oven. Check the core temperature after 7 minutes: **it should be 52–55 °C**. If not there yet, give it a little longer and check regularly, because it rises quickly at the end.
+5. Wrap the roast in tin foil and a clean tea towel and **rest 10–15 minutes**.
+6. Reduce the game stock by two-thirds in the roasting pan, whisk in the butter, season and add the meat juices after resting.
+7. Boil the new potatoes in salted water until they retain some bite, and blanch the spring onions for 1 minute. Slice the meat into 2 cm slices and serve with potatoes, spring onions, sauce and salsa verde.
+8. **Final serving temperature: not stated by source.** The source gives the 52–55 °C core pull and the 10–15-minute rest; it states no figure after the rest.
+
+---
+
 ## Temperature consensus
 
 | Source | Country | Pull temperature | Stage |
@@ -180,15 +228,18 @@ den övre kanten av intervallet just för att vilan höjer temperaturen.
 | SalzburgerLand | AT | 56–58 °C | 80 °C oven, 10 min, covered |
 | Vadkonyha | HU | no figure given | Pan only, 4 min per side, 5–10 min rest |
 | Dolomiti.it | IT | no figure given | Pan, then a "moderate" oven, 50 min |
+| Japan Gibier Certification Organization | JP | no figure given | Butter-basted in a pan, low heat |
+| Härkila | DK | 52–55 °C | 200 °C oven, 7–10 min, rest 10–15 min |
 
-**Consensus pull**: 56–58 °C, from three numeric sources in three traditions and two more that cook the
-same way without a probe. The Swedish card sits at the top of the band (58 °C) and the German and
-Austrian ones just below it, which the rest explains: the Germans wrap and rest 8 minutes and rely on
-2–3 °C of carry-over, and the Austrian card finishes at only 80 °C, the lowest oven in this leaf, so it
-needs the full 56–58 °C in the meat before it comes out. The Hungarian card is the leaf's first Group D
-source outside Sweden and the only one that never uses an oven at all; the Italian card is the leaf's
-only Group B source from outside the German-speaking Alps and the only one that gives no heat setting
-whatsoever.
+**Consensus pull**: 52–58 °C, from four numeric sources in four traditions and three more that cook the
+same way without a probe. The German, Swedish and Austrian cards cluster at 56–58 °C — the Swedish
+card sits at the top of the band (58 °C) — while the Danish Härkila card pulls lower, 52–55 °C, and
+rests 10–15 minutes, so the spread follows the stated rest and is not averaged. The Austrian card
+finishes at only 80 °C, the lowest oven in the numeric group, so it needs the full 56–58 °C in the
+meat before it comes out. The Hungarian card is the only one that never uses an oven at all; the
+Italian card gives no heat setting whatsoever; the Japanese card is the leaf's first Group A source
+and a butter-basted pan-only comparator whose species is unnamed. No source in the leaf states a
+served temperature after the rest.
 
 **Repair, 2026-12-06.** The leaf held six sources, four German (Grillfürst, WEIDEWILD, eat.de,
 Brotwein) and two Swedish (ICA, Jakt & Jägare) — a breach of the one-source-per-tradition rule in both
@@ -200,3 +251,47 @@ it out at 54–58 °C") from a 120 °C fan oven, Brotwein at 58–62 °C for pin
 & Jägare at 58 °C from a pan with no oven stage.
 
 **Representative coding value**: 56 °C, medium-rare.
+
+## Summary
+
+Pan-searing is the fastest way to a crust on a roe deer saddle: the loins are small and fatless, so a
+hard sear in butter or clarified butter gives colour while the centre stays pink in minutes. Most
+cooks here brown the meat in a pan and finish it in a low oven (140–200 °C) until it reaches a core
+temperature; one card stays entirely in the pan, one gives no heat setting at all, and the Japanese
+comparator butter-bastes from a cold pan on low heat. Seven source recipes from seven traditions
+(Germany, Sweden, Austria, Hungary, Italy, Japan, Denmark) carry the method, four of them numeric,
+and the pulled figures span 52–58 °C. No source states a temperature after the rest.
+
+## Collection status and search log
+
+**Collection complete for the 4–6-source gate** — 7 source recipes (four numeric: Germany, Sweden,
+Austria, Denmark; three non-numeric: Hungary, Italy, Japan; Groups A, B and D; one named comparator,
+Japanese).
+
+- **Created 2026-12-06.** The leaf was rebuilt the same day after four German and two Swedish cards
+  broke the one-source-per-tradition rule (see the Repair note under Temperature consensus).
+- **Searched in-language (2026-12-20):** Japanese (`ノロジカ ロース フライパン 焼く 温度 レシピ`),
+  Turkish (`karaca sırtı tavada tarif sıcaklık`, `geyik sırtı tavada kızartma tarifi tereyağı`,
+  `geyik bonfile tavada pişirme sıcaklık`), Arabic (`ظبي أو غزال لحم ظهر مقلي مقلاة وصفة`),
+  Chinese (`狍子 里脊 煎 做法 温度`), Georgian (`შვლის ზურგი შემწვარი რეცეპტი`), plus English and
+  German searches for a pan-seared saddle with a served or rested temperature.
+- **Added 2026-12-20:** 国産ジビエ認証機構 (Japan Gibier Certification Organization), 鹿肉のポワレ
+  (Japanese, Group A, named comparator, no pull figure; the source quotes the Ministry of Health
+  safety conditions) — the leaf's first Group A record; Nikolaj Juel-Christiansen and Columbus Leth,
+  Härkila (Danish, Group D), roe deer fillet with coppa, pull 52–55 °C after 7–10 minutes in a 200 °C
+  oven, rest 10–15 minutes — the fourth numeric source and second new tradition.
+- **Examined and not used:** Gary MacLean, The Staff Canteen (British, pan seared then 180 °C oven
+  4–6 minutes, full recipe but no temperature or rest figure; new Group B tradition but no numeric
+  evidence); Paul Welburn, Great British Chefs (British, species named only as "venison", no internal
+  temperature); relaxedrecipes.com (a "re-invented from cooking shows" MasterChef UK page, no named
+  author, rejected as a re-written content site); yumsto.com and kitchennmbrs.app (ingredient and
+  technique encyclopedia pages, not a named author's recipe); chateaulasuite.com (red deer saddle,
+  roe deer mentioned only in a FAQ); harvestingnature.com (JP Yampey, Swabian, 56 °C pull, pan then
+  120 °C oven — German tradition already in the leaf).
+- **Negative searches:** no Turkish, Arabic, Chinese, Georgian or Korean pan-seared roe deer saddle
+  recipe was found, so Group C stays empty. No source found states a served or rested temperature
+  after the pan-sear and rest; the numeric pulls remain the only figures.
+- **Limits:** Group C absent; one record is a named comparator (Japanese, species unnamed); no
+  served temperature in any of the seven sources.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-20. Seven source recipes with full ingredients and numbered steps; four numeric sources in consensus; Groups A, B and D present; no served temperature stated.

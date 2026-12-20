@@ -7,13 +7,16 @@ name_da: Rådyrryg
 category: game
 meat: roe_deer
 cut_type: Roe Deer
+culinary_groups: [A, B, D]
 usda_safe_c: 63
 usda_safe_f: 145
 recommended_doneness: medium_rare
 methods:
+- braise
 - grill
 - oven_roast
 - pan_sear
+- smoker
 - sous_vide
 doneness:
 - name: rare
@@ -49,8 +52,8 @@ doneness:
   max_c: 68
   max_f: 155
   usda_safe: true
-cooking_methods_researched: 1
-quality_assessed: 2026-12-06
+cooking_methods_researched: 0 # Swept 2026-12-06 and again 2026-12-20 in German, Swedish, Norwegian, Danish, Finnish, Polish, Czech, Hungarian, French, Italian, Dutch and English. Six methods registered with a leaf each (braise, grill, oven_roast, pan_sear, smoker, sous_vide). Slow cooker was searched again on 2026-12-20 in German and Swedish without a published saddle recipe; pressure cooker was not separately searched. Set to 0 because pressure cooker is not searched and the smoker leaf is below the 4–6-record floor.
+quality_assessed: 2026-12-20
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
@@ -87,6 +90,32 @@ grilla den över direkt värme och flytta den till indirekt värme. Mät i den t
 sadeln vid 55 °C för rosa; räkna med ett par graders eftervärmning och låt den vila 5–10 minuter
 under folie innan du skär loss köttet från benet och skivar det på tvären. Stekt över 62 °C blir
 rådjurssadeln torr och får en besk, leveraktig ton — hellre lite blodig än genomstekt.
+
+## Summary
+
+The saddle is the smallest and most tender cut of the roe deer — the two loins and the two inner
+fillets on the spine. Because it has almost no fat and no tough tissue, every registered method is
+a short cook to a core temperature: grill, oven roast, pan sear and sous vide, and since the
+2026-12-20 sweep also smoker (one German barbecue recipe, below the 4–6-record floor) and braise
+(four roaster recipes: German, Swiss, Polish and Czech). The cut now has six leaves and 32 records. It is cooked in Group A, Group B and Group D
+traditions: Group B and D dominate, and the pan-sear leaf holds one Japanese Group A record (a
+named comparator whose species is unnamed). Group C is absent. No source in any leaf states a
+served or rested temperature; the leaves compare pull or bath figures only.
+
+## Status by leaf
+
+| Method | Leaf | Records | Culinary groups | Numeric sources |
+|--------|------|---------|-----------------|-----------------|
+| Braise | `roe_deer_saddle-braise.md` | 4 | B, D | 0 |
+| Grill | `roe_deer_saddle-grill.md` | 6 | B, D | 5 pull (French record states no figure) |
+| Oven Roast | `roe_deer_saddle-oven_roast.md` | 8 | B, D | 6 pull (two records state no figure) |
+| Pan Sear | `roe_deer_saddle-pan_sear.md` | 7 | A, B, D | 4 pull (three records state no figure) |
+| Smoker | `roe_deer_saddle-smoker.md` | 1 | B | 1 pull, 0 served (below floor) |
+| Sous Vide | `roe_deer_saddle-sous_vide.md` | 6 | B, D | 6 bath figures, 0 served |
+
+| Item | Value |
+|---|---|
+| Reviewer sign-off | signed off 2026-12-20 (0 items) |
 
 ## Behaviour across temperatures
 
@@ -131,6 +160,13 @@ the band.
 correct. The Norwegian home-cook page is the outlier at 70–75 °C — a genuinely different national
 expectation, recorded rather than smoothed away — and the Italian sous-vide figure of 64 °C is a
 chef's choice for a plated dish, not the consensus.
+
+Leaf-level tables now hold the current records: grill pulls 45–56 °C from five numeric sources (the
+French record states no figure), oven roast 50–58 °C from six numeric sources (the Norwegian
+70–75 °C outlier is kept), pan sear 52–58 °C from four numeric sources, sous vide baths 53–58 °C
+from six numeric sources (the Italian 64 °C outlier is kept), smoker one numeric pull at 60 °C,
+and braise has 0 numeric sources. No leaf states a served or rested temperature, so every
+leaf table compares pull or bath figures only.
 
 Rows in this table come from the wider survey the cut has gathered across passes; the leaf tables list
 only the sources each leaf currently holds. Where the two differ it is because a page was removed from a
@@ -191,9 +227,10 @@ Looked up, not guessed. Each row carries the source that states the term.
 | Danish | dyreryg (a roe deer back) | Gastromand — "1 dyreryg rådyr", "Trim dyreryggen"; https://gastromand.dk/grillet-dyreryg/ |
 | Hungarian | őzgerinc | Vadkonyha — "1 csomag Vadkonyha őzgerinc"; https://vadkonyha.hu/ozgerinc-sult-fuszeres-szilvamartassal-es-rosztivel |
 | Italian | sella di capriolo | Dolomiti.it, "Roast Roe Deer Saddle Recipe", illustration captioned *sella di capriolo al forno*; https://www.dolomiti.it/en/recipes/roast-roe-deer-saddle |
+| Norwegian | rådyrsadel | Matoppskrift.no — "1,5 kg rådyrsadel", ingredient "rådyr"; https://www.matoppskrift.no/oppskrift/raadyrsadel |
 
-Norwegian cut names were **not** verified in this pass: only reindeer cut terms (Matprat) were
-retrievable, and reindeer vocabulary is not transferred to rådyr here.
+The Norwegian name `rådyrsadel` was verified on 2026-12-20 from the Matoppskrift.no record; the
+Norwegian temperature source is that same page, whose 70–75 °C target is the national outlier.
 
 The Hungarian row needs a warning attached: **őzgerinc** is also the name of the ribbed, saddle-shaped
 baking mould, and Hungarian searches for the word return mostly cake recipes ("csirkemell
@@ -201,7 +238,21 @@ baking mould, and Hungarian searches for the word return mostly cake recipes ("c
 ingredient is a vacuum-packed saddle from the brand. A later pass searching Hungarian should add
 `filé`, `sült` or `vad` to the query.
 
-## What this pass changed (2026-12-06)
+## Method survey (2026-12-20)
+
+A method sweep on 2026-12-20 confirmed six methods with published recipes for this cut and a leaf
+each: **grill**, **oven_roast**, **pan_sear**, **sous_vide**, **smoker** and **braise**. Smoker,
+searched without result on 2026-12-06, now has one German barbecue recipe (pull 60 °C, no served
+figure); it is below the 4–6-record floor and Group B only, because every other smoked recipe
+found was German too. Braise is new as a registered method: four roaster recipes from four
+traditions (German, Swiss, Polish, Czech), [B, D], none stating a probe or served figure. Slow cooker
+was searched in German, Swedish and other languages and returned no published roe deer saddle
+recipe; pressure cooker was not separately searched. Searches were run in German, Swedish,
+Norwegian, Danish, Finnish, Polish, Czech, Hungarian, French, Italian, Dutch and English.
+`cooking_methods_researched` is 0 because pressure cooker was not searched and the smoker leaf is
+below the 4–6-record floor.
+
+### What the 2026-12-06 pass changed
 
 Three of the four leaves were carrying duplicate traditions — the grill leaf held **four German sources**
 and the pan-sear leaf four German and two Swedish — which breaks the rule that no two sources may share
@@ -210,28 +261,54 @@ from Poland, Denmark, Hungary, Austria and Italy were added, all fetched and rea
 oven-roast leaf gained the Polish Selgros card (55 °C at 150 °C for portions), the sous-vide leaf gained
 Wojciech Modest Amaro's 56 °C/45-minute bone-in saddle, the grill leaf gained Gastromand's Danish back
 (55 °C), and the pan-sear leaf gained an Austrian card (56–58 °C from an 80 °C finish), a Hungarian one
-and an Italian one. Groups now stand at B (Germany, Switzerland/French, Belgium, Britain, Austria,
-Italy) and D (Sweden, Norway, Denmark, Poland, Hungary); **A and C remain empty**, which is a search
-finding about the species rather than a decision.
+and an Italian one. After that pass the groups stood at B (Germany, Switzerland/French, Belgium,
+Britain, Austria, Italy) and D (Sweden, Norway, Denmark, Poland, Hungary); A and C were then empty.
+The 2026-12-20 pan-sear pass added the first Group A record (a Japanese comparator); Group C remains
+empty.
 
-No method slug was added or removed: the four registered methods are the four the research confirms.
-`smoker` was searched again (German "Rehrücken smoken", Swedish "rådjursrygg rökt", Polish and Danish
-equivalents) and still returns no citable saddle recipe — as before, that is why it is not registered.
+At that time no method slug was added or removed. On 2026-12-20 the sweep reopened smoker and found
+one qualifying German recipe (below the floor), and found four qualifying braise recipes, so both
+methods are now registered.
 
 ## Research files by cooking method
 
-- [Grill](./roe_deer_saddle-grill.md)
-- [Oven Roast](./roe_deer_saddle-oven_roast.md)
-- [Pan Sear](./roe_deer_saddle-pan_sear.md)
-- [Sous Vide](./roe_deer_saddle-sous_vide.md)
+| Method | Leaf | Records | Culinary groups | Numeric sources |
+|--------|------|---------|-----------------|-----------------|
+| Braise | [braise](./roe_deer_saddle-braise.md) | 4 | B, D | 0 |
+| Grill | [grill](./roe_deer_saddle-grill.md) | 6 | B, D | 5 pull |
+| Oven Roast | [oven_roast](./roe_deer_saddle-oven_roast.md) | 8 | B, D | 6 pull |
+| Pan Sear | [pan_sear](./roe_deer_saddle-pan_sear.md) | 7 | A, B, D | 4 pull |
+| Smoker | [smoker](./roe_deer_saddle-smoker.md) | 1 | B | 1 pull, 0 served |
+| Sous Vide | [sous_vide](./roe_deer_saddle-sous_vide.md) | 6 | B, D | 6 bath, 0 served |
+
+Collection status: **32 records across 6 leaves**. Records that state a numeric pull or bath figure:
+**22** (grill 5, oven roast 6, pan sear 4, smoker 1, sous vide 6); numeric records in braise: 0.
+A 2026-12-20 pass added 13 records: two to grill (Kamado Bono, Poland, pull 45 °C; Chassons.com /
+Baudouin de Saint Léger, France, no internal temperature), two to oven roast (ICA, Sweden, pull
+58 °C; Klosterhedens Vildt, Denmark, pull 54–56 °C), two to pan sear (Japan Gibier Certification
+Organization, Japan, Group A comparator, no pull figure; Härkila / Nikolaj Juel-Christiansen and
+Columbus Leth, Denmark, pull 52–55 °C), two to sous vide (Bara Riktig Mat / Anders Johansson,
+Sweden, 58 °C bath; Kenwood Club / Stephan Kleintopf, Swiss French, 54 °C bath), and five across two
+new method-sweep leaves — smoker (1, German) and braise (4: German, Swiss, Polish, Czech). The sweep
+registered `smoker` and `braise` in `methods:`. `cooking_methods_researched` is 0 because pressure
+cooker was not searched and the smoker leaf is below the 4–6-record floor.
 
 ## Open gaps
 
-### Improvement priorities
-
-1. Culinary groups A and C are absent: no verified roe deer saddle recipe was found in a South
-   Asian, East Asian, Middle Eastern or African tradition. Georgian and Turkish game cooking are
-   the most likely next searches (in Georgian and Turkish, not English).
-2. Smoker/BBQ leaf: no roe deer saddle source was found that smokes the cut; the German and
-   Swedish sources all grill or roast. Worth another pass in German ("Rehrücken smoken").
-3. Norwegian cut terminology and a Norwegian saddle temperature source still missing.
+- **Group C is absent and Group A has one record.** One Japanese Group A record sits in the pan-sear
+  leaf (Japan Gibier Certification Organization, a named comparator whose species is unnamed and
+  which states no pull figure). No verified roe deer saddle recipe was found in a South Asian, East
+  Asian, Middle Eastern or African tradition; searches in Turkish, Arabic, Chinese, Japanese, Korean,
+  Persian and Georgian returned no qualifying source.
+- **No served or rested temperature.** No source in any leaf states a numeric served or rested
+  temperature for roe deer; the leaf tables compare pull or bath figures only, and the smoker and
+  braise leaves keep the analysis gate open.
+- **Smoker leaf is below the floor and single-tradition.** It holds one German record (pull 60 °C,
+  no served figure); no non-German smoked roe deer saddle recipe was found. Braise has four records
+  from four traditions (German, Swiss, Polish, Czech) and 0 numeric sources; the Czech record is a
+  red-wine oven braise with no time or temperature.
+- **No slow-cooker or pressure-cooker leaf.** Searches in German and Swedish found no published
+  slow-cooker roe deer saddle recipe, and pressure cooker was not separately searched this pass.
+- **Resolved 2026-12-20:** the Norwegian cut name is verified as `rådyrsadel` (Matoppskrift.no), and
+  the oven-roast leaf holds a Norwegian temperature source (Matoppskrift, 70–75 °C, the national
+  outlier).
