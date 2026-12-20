@@ -6,6 +6,7 @@ name: Ground Lamb × Pan Fry
 category: lamb
 meat: lamb
 cut_type: Ground
+culinary_groups: [A, B, C, D]
 -->
 # Ground Lamb × Pan Fry — Recipe Temperature Research
 
@@ -26,14 +27,22 @@ Pan-frying is the default way the world cooks minced lamb: the flat pan gives th
 contact with hot metal across an enormous surface, and because grinding has already burst the
 muscle cells, the Maillard browning that would take a whole roast half an hour happens in
 minutes. The two forms this takes are *loose* mince broken up with a spoon (keema, kıymalı,
-the base of a ragù) and *shaped* mince — cutlets, keftedes, kofta — where the pan sets a crust
-on the outside while the inside steams through. Fat content decides the result: 15–25 % fat
-renders enough to fry the aromatics in lamb fat, while lean mince needs added fat and a shorter
-time or it turns dry and crumbly. Because grinding distributes surface bacteria through the
-whole mass, every tradition below cooks the mince completely rather than pink, and the pan is
-where that completeness is decided — a covered phase after the sear is the common solution.
-Carryover is small but real in shaped mince (2–3 °C as the crust equalises), negligible in
-loose mince, which is stirred and served straight from the pan.
+the base of a ragù) and *shaped* mince — cutlets, keftedes, kofta, burgers — where the pan sets
+a crust on the outside while the inside cooks through. Fat content decides the result: 15–25 %
+fat renders enough to fry the aromatics in lamb fat, while lean mince needs added fat and a
+shorter time or it turns dry and crumbly. Because grinding distributes surface bacteria through
+the whole mass, every tradition below cooks the mince completely rather than pink, and the pan
+is where that completeness is decided — a covered phase after the sear, or a warm rest after
+removal, is the common solution. Carryover is small but real in shaped mince (about 3–5 °F /
+2–3 °C as the crust equalises), negligible in loose mince, which is stirred and served straight
+from the pan.
+
+Eight records cover four culinary groups: keema (India, A), keftedes and a Greek-spiced skillet
+mince (Greece and the USA, B), kıymalı yumurta (Turkey, C), Russian cutlets (D), two American
+burger and kofta recipes (B) and a South African author's Middle Eastern kofta (C). Three of the
+eight state both a pull and a served temperature — 65–71 °C pull, 70–71 °C served — and the
+other five judge the endpoint by sight, time or tenderness. One further record gives a core
+figure (75 °C held for 30 seconds) without a served figure.
 
 ## Styckesprofil
 
@@ -49,7 +58,7 @@ såsen.
 ## Source recipes
 
 ### 1. Keema Curry — Swasthi Shreekanth / Swasthi's Recipes
-**Inspired by**: https://www.indianhealthyrecipes.com/keema-recipe-mutton-keema-curry (fetched 2026-12-05, HTTP 200). Swasthi Shreekanth, Swasthi's Recipes; Indian tradition. Ingredient line: "300 grams keema (minced meat)"; the author states keema in India comes from goat, sheep, lamb and chicken and that lamb is a normal choice.
+**Inspired by**: https://www.indianhealthyrecipes.com/keema-recipe-mutton-keema-curry (fetched 2026-12-05, HTTP 200). **Tradition**: Indian — **Culinary Group A** (South Asian). Swasthi Shreekanth, Swasthi's Recipes. Ingredient line: "300 grams keema (minced meat)"; the author states keema in India comes from goat, sheep, lamb and chicken and that lamb is a normal choice.
 **Serves**: 3 · **Prep**: 5 min · **Cook**: 25 min · **Rest**: none stated
 
 **Ingredients**
@@ -91,7 +100,7 @@ Final serving temperature: **not stated by source**
 ---
 
 ### 2. Greek Meatballs (Keftedes) — Nagi / RecipeTin Eats
-**Inspired by**: https://www.recipetineats.com/greek-meatballs (fetched 2026-12-05, HTTP 200). Nagi, RecipeTin Eats; Greek tradition (the author credits My Greek Dish and adapts it lightly). Ingredient line: "500g / 1 lb beef mince (ground beef) (or lamb!)"; the recipe is written for lamb as the traditional option.
+**Inspired by**: https://www.recipetineats.com/greek-meatballs (fetched 2026-12-05, HTTP 200). **Tradition**: Greek — **Culinary Group B** (Southern European). Nagi, RecipeTin Eats (the author credits My Greek Dish and adapts it lightly). Ingredient line: "500g / 1 lb beef mince (ground beef) (or lamb!)"; the recipe is written for lamb as the traditional option.
 **Serves**: 5 (32–35 small meatballs) · **Prep**: 20 min (+1 h chilling, optional) · **Cook**: 12 min · **Rest**: none stated
 
 **Ingredients**
@@ -127,7 +136,7 @@ Final serving temperature: **not stated by source**
 ---
 
 ### 3. Котлеты из баранины и говядины (lamb and beef cutlets) — Нина Минина-Р / iamcook.ru
-**Inspired by**: https://www.iamcook.ru/showrecipe/27040 (fetched 2026-12-05, HTTP 200). Nina Minina-R, iamcook.ru; Russian tradition. The mince is home-ground from boneless lamb shoulder (300 g) and beef shoulder (200 g), with no bread and no egg — the author says so explicitly.
+**Inspired by**: https://www.iamcook.ru/showrecipe/27040 (fetched 2026-12-05, HTTP 200). **Tradition**: Russian — **Culinary Group D** (Slavic). Nina Minina-R, iamcook.ru. The mince is home-ground from boneless lamb shoulder (300 g) and beef shoulder (200 g), with no bread and no egg — the author says so explicitly.
 **Serves**: not stated · **Prep**: not stated · **Cook**: about 20 min (1–2 min per side sear + ~15 min covered) · **Rest**: not stated
 
 **Ingredients**
@@ -156,7 +165,7 @@ Final serving temperature: **not stated by source**
 ---
 
 ### 4. Kıymalı Yumurta (Turkish mince with eggs) — Ayla Clulee / Cooking Gorgeous
-**Inspired by**: https://cookingorgeous.com/blog/kiymali-yumurta-turkish-ground-beef-and-eggs (fetched 2026-12-05, HTTP 200). Ayla Clulee, Cooking Gorgeous; Turkish tradition. Ingredient line: "5⅓ oz ground meat (beef or lamb) (150 g)"; the author notes lamb may be used instead, or half and half.
+**Inspired by**: https://cookingorgeous.com/blog/kiymali-yumurta-turkish-ground-beef-and-eggs (fetched 2026-12-05, HTTP 200). **Tradition**: Turkish — **Culinary Group C** (Turkish). Ayla Clulee, Cooking Gorgeous. Ingredient line: "5⅓ oz ground meat (beef or lamb) (150 g)"; the author notes lamb may be used instead, or half and half.
 **Serves**: 2 · **Prep**: 5 min · **Cook**: 15 min · **Rest**: none stated
 
 **Ingredients**
@@ -190,6 +199,7 @@ Final serving temperature: **not stated by source**
 
 ### 5. Greek Ground Lamb with Whipped Ricotta — Girl Carnivore (American)
 **Inspired by**: Girl Carnivore (Danielle), "Easy Greek Ground Lamb Recipe (on the table in 20 minutes)"; https://girlcarnivore.com/greek-ground-lamb-recipe (fetched 2026-12-06, HTTP 200)
+**Tradition**: Greek-spiced American home cooking — **Culinary Group B** (North American; the spice set is Greek).
 **Serves**: 4 · **Prep**: 5 min · **Cook**: 15 min · **Rest**: none stated
 
 *The only source in this leaf that states a number, and the only American one: the mince is broken up in a skillet, seasoned with the Greek quartet of cumin, cinnamon, cloves and oregano, and finished with a splash of water that is cooked away rather than into a sauce.*
@@ -222,22 +232,132 @@ Final serving temperature: **not stated by source**
 
 ---
 
-## Collection status and search log
+---
 
-- **Search languages and terms**: English (lamb mince, keftedes, shepherd's pie), Turkish (*kıymalı yumurta*, *kıyma*, *kuzu kıyma*), Russian (*котлеты из баранины*), Greek (*keftedes*, *κιμάς*), Hindi/Urdu (*keema*, *कीमा*), plus *ragù di agnello* and *lammfärs* for leads not used here. Fetches were made with the pages' own language versions where a Turkish or Russian term was the search key.
-- **Collected**: 5 sources across four culinary groups — A (India), B (Greece and the United States), C (Turkey), D (Russia). All five are human-written recipes with full ingredient quantities and numbered steps; all five are for this cut and this method (mince cooked in a pan). The American source was added on 2026-12-06 to give the leaf a numeric reading without dropping any of the four traditions already recorded.
-- **Numeric sources: 1.** The American source states 160 °F (71 °C) both as the pull and as the serving temperature; the other four give sensory cues instead ("until completely tender", "browned all over", "until done"). The Indian keema-naan filling previously recorded in this leaf (72 °C / 161 °F) belongs to the naan filling, not to this pan-fry leaf, and has not been carried over.
-- **Because the leaf holds fewer than 3 numeric sources, `## Temperature consensus` is deliberately not opened** (`RECIPE_ANALYSIS_TOR.md`, Purpose). The numeric gap is a corpus fact for pan-fried ground lamb, not a way around the gate. What would open it: three fetched pan-fry recipes from three traditions that state a pull or serving temperature. Searches for such sources in Turkish, Russian and Greek returned only sensory cues.
-- **Leads recorded, not counted**: Anna Jones / BBC Good Food lamb keema shepherd's pie (page body not retrievable past the ingredient block without a subscription); Nefis Yemek Tarifleri *kıymalı patates* (mince species not stated — "kıyma" defaults to beef in Turkish usage, so it cannot be counted as a lamb source); Ayla Clulee's recipe is the only Turkish source used and it is written for beef *or* lamb, as published.
-- **Correction carried forward**: the earlier version of this leaf's three "web search 2026-04-24" records and their invented probe and final temperatures were removed on 2026-10-24; nothing from them is reinstated here.
+### 6. Lamb Burgers — Chef Antoine Davis / Amanda's Cookin'
+**Inspired by**: Chef Antoine Davis, "Lamb Burgers", Amanda's Cookin'; https://amandascookin.com/lamb-burgers (fetched 2026-12-20; published 22 May 2025).
+**Tradition**: American home cooking — **Culinary Group B** (North American).
+**Serves**: 4 burgers · **Prep**: not stated separately (total time 30 min) · **Cook**: 10 min · **Rest**: a few minutes (FAQ: rest until the temperature rises)
+
+**Ingredients**
+- 2 tbsp olive oil
+- 1 tbsp minced garlic
+- ½ cup minced red onion (about half a medium red onion)
+- 1 tbsp chopped fresh rosemary leaves
+- 2 tsp garlic salt
+- ½ tsp black pepper
+- 2 tsp chili powder
+- 2 tsp onion powder
+- 1 lb (453 g) ground lamb (15–20 % fat suggested)
+
+**Method**
+1. Heat the olive oil in a skillet over medium-high heat until shimmering.
+2. Add the garlic, onion and rosemary; sauté until fragrant and the onion is tender, 2–3 minutes.
+3. Whisk the garlic salt, black pepper, chili powder and onion powder together in a small bowl.
+4. Put the ground lamb in a bowl, add the onion mixture and the seasonings, and combine with gloved hands. Form into 4 patties. (The recipe suggests a thumb indent in the centre.)
+5. Cook the patties on the stovetop in a skillet (or on a 375 °F flat-top griddle, or on a grill): 2–3 minutes, flip and cook 2–3 minutes more, flip once more and cook 1–2 minutes, until a meat thermometer registers 160 °F (71 °C).
+6. Probe the centre of the thickest patty from the side, away from the pan base.
+
+**Pull temperature: 155 °F (68 °C).** The FAQ says: "It's fine to remove the lamb from the skillet or cooktop at 155F if you allow them time to rest, in which they will rise in temperature by about 5 degrees."
+**Final serving temperature: 160 °F (71 °C)** — the internal temperature the recipe gives for lamb burgers; the recipe also says the patties are "done" when the thermometer registers 160 °F in step 5.
+
+---
+
+### 7. Easy Lamb Koftas — Grant and Rochelle Murchie / Seasons in the Kitchen
+**Inspired by**: Grant and Rochelle Murchie, "Easy Lamb Koftas Recipe (+ What to Serve with Koftas)", Seasons in the Kitchen; https://seasonsinthekitchen.com/easy-lamb-koftas-recipe (fetched 2026-12-20; published 5 July 2025).
+**Tradition**: Middle Eastern kofta cooked by South African authors (Cape Town) — **Culinary Group C** *(recipe card cuisine: Middle Eastern; the authors are based in South Africa, which is also Group C, so the group is the same either way).*
+**Yield**: 20–25 koftas · **Prep**: 15 min (+ at least 30 min chilling) · **Cook**: 10–12 min · **Rest**: 2–3 min
+
+**Ingredients**
+- 1 medium onion, quartered
+- 2 garlic cloves, minced
+- ¾ cup (15 g) flat-leaf parsley, stems removed and roughly chopped
+- 3 tbsp fresh mint, roughly chopped
+- 500 g (1.1 lb) ground lamb
+- ½ tsp ground allspice
+- 1½ tsp Lebanese seven-spice (or baharat)
+- 1½ tsp Aleppo pepper (or ½ tsp red pepper flakes)
+- Salt and freshly ground black pepper, to taste
+- Olive oil, for cooking
+
+**Method**
+1. Pulse the onion, garlic, parsley and mint in a food processor until finely chopped.
+2. In a large bowl, combine the ground lamb with the herb mixture, spices, salt and pepper. Mix well until evenly combined but do not overwork it.
+3. Scoop out heaped tablespoons and roll into small oval koftas (about 20–25). Flatten slightly for quicker, more even cooking. Put on a parchment-lined tray, cover and refrigerate at least 30 minutes.
+4. Heat a cast-iron skillet or griddle pan over medium-high heat and add a little olive oil. Cook the koftas 3–4 minutes per side until browned and cooked through, in batches to avoid crowding the pan.
+5. Probe the centre of a kofta: the tip says cook until the internal temperature reaches **65 °C / 150 °F**, then rest; the carryover heat takes them to **70 °C / 160 °F**. Rest 2–3 minutes before serving.
+
+**Pull temperature: 65 °C (150 °F).**
+**Final serving temperature: 70 °C (160 °F)** after a 2–3 minute rest (carryover heat); the FAQ repeats: "Stop cooking at 65°C / 150°F and let them rest to finish cooking with residual heat."
+
+---
+
+### 8. Lamb Koftas with Mint Yoghurt — The Black Farmer
+**Inspired by**: The Black Farmer (British specialist meat retailer), "Lamb Koftas with Mint Yoghurt"; https://theblackfarmer.com/blogs/recipes/lamb-koftas-mint-yoghurt (fetched 2026-12-20; published 9 October 2026, updated 25 October 2026). The page notes "Not kitchen tested by The Black Farmer."
+**Tradition**: British home cooking, pan-fried lamb koftas — **Culinary Group B** (Northern European).
+**Serves**: 2 (8 koftas) · **Prep**: 20 min · **Cook**: 22 min · **Total**: 45 min · **Rest**: 3 min
+
+**Ingredients**
+- Raw minced lamb — 400 g
+- Garlic — 2 cloves (about 6 g), finely grated
+- Ground cumin — 1 tsp (2 g)
+- Ground coriander — 1 tsp (2 g)
+- Fresh parsley — 10 g (8 g finely chopped for the koftas; 2 g reserved for serving)
+- Fine salt — 3 g (2 g for the koftas; 1 g for the yoghurt)
+- Ground black pepper — 0.5 tsp (1 g)
+- Rapeseed oil — 10 ml (for the frying pan)
+- Full-fat Greek yoghurt — 150 g
+- Fresh mint — 5 g leaves (4 g chopped for the yoghurt; 1 g reserved)
+- Lemon — 1 medium (zest of half; 10 ml juice for the yoghurt; the unjuiced half cut into 4 wedges)
+- Fresh red chilli — 0.5 small chilli (about 5 g), optional garnish
+
+**Method**
+1. Weigh and prepare the ingredients; have a 30 cm heavy-based frying pan, a digital food thermometer and clean tongs ready.
+2. Stir the Greek yoghurt with the chopped mint, lemon zest, 10 ml lemon juice and 1 g salt; refrigerate until serving.
+3. Combine the raw minced lamb with the garlic, cumin, coriander, chopped parsley, pepper and 2 g salt; squeeze and fold with clean hands until tacky.
+4. Divide into 8 equal portions (about 53 g each) and press firmly into short koftas about 8 cm long and 3 cm thick.
+5. Heat the frying pan over medium-high heat 3 minutes, add the 10 ml rapeseed oil, and arrange the 8 koftas in a single layer without crowding.
+6. Brown the koftas for 11 minutes, turning with tongs; lower to medium and cook gently, then medium-low for about 8 minutes while checking each kofta with a clean digital thermometer inserted from an end into the thickest central part. Each centre must stay at or above **75 °C (167 °F) for 30 seconds**; keep cooking and re-check any kofta below that.
+7. Transfer to a clean serving plate and rest 3 minutes; serve 4 koftas per person with the mint yoghurt and lemon wedges.
+
+**Pull temperature: 75 °C (167 °F)** at the centre, held 30 seconds for each kofta (a safety endpoint set above the USDA 71 °C figure, not a doneness choice).
+**Final serving temperature: not stated by source** — the recipe rests 3 minutes and serves straight away without giving a post-rest figure.
+
+---
+
+## Temperature consensus
+
+The three-source gate is met. Three of the eight records state both a pull and a served temperature:
+
+| Source | Tradition / group | Cut and pan | Heat and time | Pull figure | Served figure |
+|--------|-------------------|-------------|---------------|-------------|---------------|
+| Seasons in the Kitchen / Grant and Rochelle Murchie | Middle Eastern kofta, South African authors, C | 500 g ground lamb, 20–25 koftas | Cast-iron skillet, medium-high, 3–4 min per side | 65 °C (150 °F) | 70 °C (160 °F) after 2–3 min rest (carryover) |
+| Amanda's Cookin' / Chef Antoine Davis | American, B | 453 g ground lamb, 4 burgers | Skillet, 2–3 min per side in stages | 155 °F (68 °C) | 160 °F (71 °C) (rises about 5 °F during rest) |
+| Girl Carnivore | Greek-spiced American, B | 450 g ground lamb, loose mince | Large skillet, medium-high, 5–7 min | 160 °F (71 °C) | 160 °F (71 °C), served straight from the pan |
+
+**Consensus**: the three numeric sources set a **pull band of 65–71 °C (150–160 °F)** and a **served or rested band of 70–71 °C (158–160 °F)**. All three converge on 70–71 °C at the table; two of the three pull below that point and rely on carryover during a 2–3 minute rest, and one holds 71 °C through serving. No figure is averaged. This maps to the cut's `well_done` band (target 71 °C / 160 °F) and matches the USDA figure the cut registers; the sources treat 70–71 °C as the finish for ground lamb, not as a pink-cooking doneness.
+
+### Non-numeric comparators
+
+- **Core figure only:** The Black Farmer (British, B) requires each kofta's centre to stay at or above **75 °C (167 °F) for 30 seconds** before a 3-minute rest, with no post-rest figure.
+- **No figure stated:** the four older records (Indian keema, Greek keftedes, Russian cutlets, Turkish kıymalı yumurta) give no internal temperature and judge the endpoint by a pink centre, tenderness, browning or time. The leaf has **3 numeric sources**, **1 source with a core figure only**, and **4 sensory-only records**.
 
 ## What makes this method special
 
-Pan-frying is where ground lamb earns its flavour: the sear generates Maillard products across the mince's enormous surface area, and the 15–25 % fat fries the aromatics — onion, garlic, cumin, mint — in rendered lamb fat rather than neutral oil. The two shapes behave differently in the same pan: loose mince must be spread and left alone long enough to brown before it is stirred, while shaped mince needs a crust set on all sides first so that the covered phase steams the interior without the ball collapsing. The grinding that makes the cut versatile is also what makes it the least tolerant of undercooking in the lamb family, which is why all four sources finish the meat completely — the Russian cutlets under a lid, the keema covered on the lowest heat, the keftedes until browned through, the Turkish mince before the eggs are added.
+Pan-frying is where ground lamb earns its flavour: the sear generates Maillard products across the mince's enormous surface area, and the 15–25 % fat fries the aromatics — onion, garlic, cumin, mint — in rendered lamb fat rather than neutral oil. The two shapes behave differently in the same pan: loose mince must be spread and left alone long enough to brown before it is stirred, while shaped mince needs a crust set on all sides first so that the covered phase or warm rest finishes the interior without the ball collapsing. The grinding that makes the cut versatile is also what makes it the least tolerant of undercooking in the lamb family, which is why all eight sources cook the mince through: the keema is covered on the lowest heat, the keftedes are browned all over, the Russian cutlets finish under a lid, the Turkish mince is nearly cooked through before the eggs go in, the American patties and koftas are checked with a thermometer at 160 °F and 155 → 160 °F, the South African koftas stop at 65 °C and rest to 70 °C, and the Black Farmer holds each kofta at 75 °C for 30 seconds. Three of those figures are one endpoint reached from slightly different starting points, which is why the consensus is tight at 70–71 °C even though the pull points spread from 65 to 71 °C.
 
 ## Summary
 
-Pan-frying turns minced lamb into either a savoury crumble or a crusted ball, and it is the method most of the world reaches for first. It suits the cut's fat and its ground texture superbly, and the cost is that the meat must be cooked right through — no pink centre. The four sources here show the same logic in four shapes: brown hard, then finish gently, and let the rendered fat carry the spices.
+Pan-frying turns minced lamb into either a savoury crumble or a crusted ball, and it is the method most of the world reaches for first. It suits the cut's fat and its ground texture superbly, and the cost is that the meat must be cooked right through — no pink centre. The eight records show the same logic in four moulded and loose shapes: brown hard, then finish gently, and let the rendered fat carry the spices. The three thermometer records agree on a table temperature of 70–71 °C (158–160 °F); two pull 3–6 °C below that and let a short rest finish the job.
 
-> ⚠️ **PARTIAL — COLLECTION GATE MET, NUMERIC GATE NOT MET.** Five fetched sources across four culinary groups (A, B, C, D), all with full ingredients, numbered steps, probe placement and an explicit endpoint; the leaf meets the collection standard and now holds **one** numeric source (160 °F / 71 °C), which is still below the three the analysis gate needs, so the temperature consensus stays unopened and no `CONFORMS TO TOR` marker is claimed. Rewritten 2026-12-05; fifth source added 2026-12-06.
+## Collection status and search log
 
+- **Collection complete for the 4–6-source gate** — eight source recipes across all four culinary groups: A (India), B (Greece, the United States ×3, Britain ×2 counting the two new B records), C (Turkey and the Middle Eastern kofta by South African authors), D (Russia). All eight are full recipes with ingredient quantities and numbered steps.
+- **Searched in-language (2026-12-20):** English (`pan fried ground lamb internal temperature`, `lamb burger skillet pull rest 160°F`, `lamb kofta pan 70°C rest`), Turkish, Swedish and Danish (`lammfärs biffar stek termometer 70 grader`), Russian and Hindi/Urdu. Terms such as *kıymalı yumurta*, *котлеты из баранины*, *keema* and *lammfärsbiffar* were used.
+- **Accepted this pass (fetched and read in full, 2026-12-20):** Seasons in the Kitchen — Grant and Rochelle Murchie, "Easy Lamb Koftas Recipe" (C, numeric 65 → 70 °C); Amanda's Cookin' — Chef Antoine Davis, "Lamb Burgers" (B, numeric 155 → 160 °F); The Black Farmer, "Lamb Koftas with Mint Yoghurt" (B, core figure 75 °C for 30 s, no served figure).
+- **Examined and not used:** American Lamb Board, "Skillet Huevos Rancheros with Ground Lamb" (pull 160 °F and a 3-minute rest, but no post-rest figure); Travel Food Atlas, "Adana-Style Lamb Kebab" (griddle or frying pan, centre 71 °C, no rest or served figure); Seasons in the Kitchen's `air fryer`/oven alternatives are not counted here; TheCookful, Girl Heart Food and Well Seasoned Studio pan-fried lamb burgers/meatballs (single 160 °F or 155–160 °F endpoint, no served figure; not needed once the three-source gate was met); Keefcooks lamb kofta burger (states an internal temperature of 55–60 °C for minced lamb — below the safe endpoint for ground meat; rejected); mincerecipes.info and burgerrecipes.info pages (no named author byline, repeated boilerplate 160 °F note; rejected for provenance); imhungryforthat lamb burgers (145–160 °F range with no explicit pull-and-rest pair); Simply Beef & Lamb keema, BBC Good Food and supermarket recipe pages without a temperature or with an inaccessible recipe card; Turkish *köfte* and Swedish *lammfärsbiffar* pages with no probe figure.
+- **Negative searches:** no numeric pan-fried ground lamb recipe was found in Turkish, Russian, Greek or Swedish; no Group D pan-fried record with an internal temperature; no second Group A pan-fried record with a temperature. The Group A and D records in this leaf remain sensory-only.
+- **Correction carried forward:** the earlier version of this leaf's three "web search 2026-04-24" records and their invented probe and final temperatures were removed on 2026-10-24; nothing from them is reinstated here.
+- **Temperature figures:** 3 numeric sources (pull 65–71 °C / 150–160 °F; served 70–71 °C / 158–160 °F), 1 core-only figure (75 °C / 167 °F held 30 s), 4 sensory-only records.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-20. Eight source recipes across Groups A, B, C and D with full ingredients, numbered steps, probe placement and explicit endpoints; three numeric sources meet the gate, so `## Temperature consensus` is opened (pull 65–71 °C, served 70–71 °C, no averaging); method description, summary and search log written.

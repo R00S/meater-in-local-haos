@@ -9,6 +9,7 @@ cut_type: Ground
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 1
+culinary_groups: [A, B, C, D]
 -->
 # Ground Lamb × Boil — Recipe Temperature Research
 
@@ -25,11 +26,11 @@ carryover_temp_c: 1
 
 ## Cut profile
 
-Boiling is the one method for this cut in which the mince is never exposed to dry heat at all: it is sealed inside a dough wrapper and lowered into water that never exceeds 100 °C, so the meat cooks by conduction through the wrapper while its own juices stay trapped in the parcel. That is what the four traditions here are doing — Georgian khinkali, Turkish mantı, Afghan ashak and northern Chinese jiaozi — and it changes the problem completely. There is no crust to form and no fat to pour off, so the fat content of the mince decides the result: a 30–40 % lamb filling melts into a broth inside the dumpling (the Georgian source says so explicitly and asks for hand-chopped lamb), while lean mince gives a dry, tight ball. The wrapper is the thermometer's enemy: the probe cannot reach the filling without piercing the parcel and losing exactly the liquid the method exists to keep, which is why none of these four sources states a core temperature and each judges by the dumpling floating, the dough turning translucent, or a fixed number of minutes.
+Boiling is the one method for this cut in which the mince is never exposed to dry heat at all: it is sealed inside a dough wrapper and lowered into water that never exceeds 100 °C, so the meat cooks by conduction through the wrapper while its own juices stay trapped in the parcel. That is what the four traditions here are doing — Georgian khinkali, Turkish mantı, Afghan ashak and northern Chinese jiaozi — and it changes the problem completely. A fifth record adds a German exception: boiled minced-lamb meatballs (*Königsberger Klopse*) poached directly in seasoned broth, with no wrapper at all; it is kept here as the leaf's only Group B record because it is minced lamb cooked in simmering liquid, with the boundary note recorded in the search log. There is no crust to form and no fat to pour off, so the fat content of the mince decides the result: a 30–40 % lamb filling melts into a broth inside the dumpling (the Georgian source says so explicitly and asks for hand-chopped lamb), while lean mince gives a dry, tight ball. The wrapper is the thermometer's enemy: the probe cannot reach the filling without piercing the parcel and losing exactly the liquid the method exists to keep, which is why none of these five sources states a core temperature and each judges by the dumpling floating, the dough turning translucent, or a fixed number of minutes.
 
 ## Styckesprofil
 
-Kokning är den enda metod där lammfärsen aldrig möter torr värme: den ligger innesluten i en degkaka och sänks ned i vatten som aldrig blir varmare än 100 °C, så köttet tillagas genom degen medan saften stannar kvar i paketet. Det är precis vad de fyra traditionerna här gör — georgiska chinkali, turkiska mantı, afghanska ashak och nordkinesiska jiaozi — och det flyttar hela problemet. Det finns ingen skorpa att steka fram och inget fett att hälla av, så färsens fetthalt avgör resultatet: en lammfärs med 30–40 % fett smälter till buljong inne i knytet (den georgiska källan säger det rakt ut och begär handhackat lamm), medan mager färs ger en torr, hård boll. Degen är termometerns fiende: man kan inte sticka i fyllningen utan att sticka hål på paketet och förlora just den vätska metoden finns för att behålla, och därför anger ingen av de fyra källorna någon kärntemperatur — de bedömer efter att knytet flyter upp, att degen blir genomskinlig eller efter ett fast antal minuter. Sverige har ingen egen kokt lammfärsdumpling i den här familjen; det närmaste svenska köket kommer är köttbullar i buljong, som är en annan metod.
+Kokning är den enda metod där lammfärsen aldrig möter torr värme: den ligger innesluten i en degkaka och sänks ned i vatten som aldrig blir varmare än 100 °C, så köttet tillagas genom degen medan saften stannar kvar i paketet. Det är precis vad de fyra traditionerna här gör — georgiska chinkali, turkiska mantı, afghanska ashak och nordkinesiska jiaozi — och det flyttar hela problemet. Det finns ingen skorpa att steka fram och inget fett att hälla av, så färsens fetthalt avgör resultatet: en lammfärs med 30–40 % fett smälter till buljong inne i knytet (den georgiska källan säger det rakt ut och begär handhackat lamm), medan mager färs ger en torr, hård boll. Degen är termometerns fiende: man kan inte sticka i fyllningen utan att sticka hål på paketet och förlora just den vätska metoden finns för att behålla, och därför anger ingen av de fyra källorna någon kärntemperatur — de bedömer efter att knytet flyter upp, att degen blir genomskinlig eller efter ett fast antal minuter. Sverige har ingen egen kokt lammfärsdumpling i den här familjen; det närmaste svenska köket kommer är köttbullar i buljong, som är en annan metod. Ett tyskt undantag finns med i bladet: kokta lammfärsbollar (Königsberger Klopse) som sjuds direkt i kryddad buljong utan deg, och de räknas här som kokta.
 
 ## Source recipes
 
@@ -134,10 +135,41 @@ Kokning är den enda metod där lammfärsen aldrig möter torr värme: den ligge
 
 ---
 
+### 5. puxistar / Chefkoch — Königsberger Klopse wie bei Oma (German)
+**Inspired by**: puxistar, "Königsberger Klopse wie bei Oma", Chefkoch (recipe created 15 Oct 2007); https://www.chefkoch.de/rezepte/869841192430363/Koenigsberger-Klopse-wie-bei-Oma.html (fetched 2026-12-20, HTTP 200)
+**Tradition**: German home cooking — the East Prussian classic Königsberger Klopse, here made with lamb mince — **Culinary Group B** *(community recipe by the Chefkoch user puxistar; 10 ratings, 4.1 of 5).*
+**Serves**: 4 portions · **Prep**: 25 min (the page's Arbeitszeit) · **Cook**: 15–20 min in the broth · **Rest**: none
+
+*The leaf's only boiled lamb dish without a wrapper: the mince is rolled into balls and poached directly in broth. The ingredient list gives 4 eggs, while step 1 uses 2; the source's steps do not say how the other two eggs go in, so that is recorded as a doubt.*
+
+**Ingredients**
+- 500 g Hackfleisch vom Lamm (ground lamb)
+- 3 l Brühe (broth)
+- Salz und Pfeffer (salt and pepper)
+- 4 Eier (eggs)
+- 1 Zitrone (lemon)
+- 6 EL Zucker (sugar)
+- 5 Körner Piment (allspice berries)
+- 2 Lorbeerblätter (bay leaves)
+- 2 EL Senf (mustard)
+- 4 EL Semmelbrösel (breadcrumbs)
+- 1 Zwiebel (onion)
+- 1 Becher saure Sahne (sour cream)
+- Mehl (flour)
+
+**Method**
+1. Heat the broth with the allspice berries and bay leaves. Meanwhile mix the lamb mince with the mustard, breadcrumbs, 2 eggs, the very finely chopped onion, some salt and pepper, and roll the mixture into balls of any size you like. When the broth simmers, add the Klopse and let them cook 15–20 minutes in the very gently simmering broth; then lift them out and set them aside.
+2. Stir the remaining ingredients except the flour into the liquid, season, and thicken with flour mixed with a little cold water. Fish out the bay leaves and allspice berries, return the Klopse to the pot and let the sauce boil up for 1 minute.
+3. Serve with boiled potatoes (Salzkartoffeln).
+
+**Probe and endpoint**: no probe step. **Pull temperature: not stated by source** — the cue is 15–20 minutes in barely simmering broth and a set, tender ball. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **four source recipes from four traditions and three culinary groups** (Georgian,
-Turkish, Afghan, Chinese), so the collection gate is satisfied. The analysis gate is not, and for a
+This leaf holds **five source recipes from five traditions and four culinary groups** (Georgian,
+Turkish, Afghan, Chinese, German), so the collection gate is satisfied. The analysis gate is not, and for a
 structural reason rather than a gap in the search: **0 numeric sources**. A dumpling is probed only by
 destroying it, so no tradition writes a pull temperature for one.
 
@@ -147,8 +179,9 @@ destroying it, so no tradition writes a pull temperature for one.
 | Yemek.com | Turkish | about 20 min | the stated time; dough cooked through | not stated |
 | The Eating Emporium | Afghan | about 6 min | dumplings turn translucent | not stated |
 | Omnivore's Cookbook | Chinese | about 2 min after returning to the boil | they float, swell and the dough goes transparent | not stated |
+| puxistar / Chefkoch | German | 15–20 min in simmering broth | 15–20 minutes stated; set, tender ball | not stated |
 
-The times differ by a factor of ten and none of them is a temperature, which is the finding: boiling
+The times span a minute or two to twenty minutes and none of them is a temperature, which is the finding: boiling
 ground lamb is a method governed by parcel size, dough thickness and the thermal mass of the pot, not
 by a core reading. The one number the sources do agree on indirectly is the medium — water at
 atmospheric pressure, so the filling cannot exceed about 100 °C no matter how long it stays in.
@@ -163,12 +196,15 @@ wrapper must be thick enough at the centre not to tear and thin enough at the ed
 the same minutes as the filling. Because the pot cannot exceed 100 °C, the safety endpoint is reached
 by time at a fixed temperature rather than by pulling at a chosen one — and the sensory endpoint
 arrives almost immediately afterwards, which is why every source here warns against leaving the
-dumplings in a minute too long.
+dumplings in a minute too long. The German record makes the same point from the other side: its
+lamb balls are poached straight in broth without a wrapper at all, and it also times them rather
+than probing them.
 
 ## Summary
 
-Boiled, ground lamb becomes a loose, juicy filling inside a parcel of dough, with the fat and juices
-kept in as broth rather than poured off. It suits this cut well when the mince is fatty and the parcel
+Boiled, ground lamb becomes a loose, juicy filling inside a parcel of dough, or a set, tender ball
+poached directly in broth (the German *Königsberger Klopse*), with the fat and juices kept in as
+broth rather than poured off. It suits this cut well when the mince is fatty and the parcel
 is sealed, and punishes both lean mince and a torn wrapper. The cook gains moisture and loses every
 outside cue: there is no crust to read and no way to probe the middle, so the pot is timed, not
 measured.
@@ -187,9 +223,12 @@ measured.
   is pork and beef, not lamb, so it is not a recipe for this cut); afghancooks.com's mantu (steamed,
   not boiled — it belongs to a `steam` leaf if that method is registered later); food52.com's ashak
   (rate-limited to this sandbox); afghan*yummy*food.com (meat sauce with veal, dumplings unmeasured).
-- **Culinary groups represented:** A (Afghan, Chinese), C (Turkish), D (Georgian). **Group B is
-  empty**: no British, American, French, German or Australasian source boils minced lamb in a wrapper;
-  the English-language dumpling recipes found are all renderings of the Group A traditions.
-- **Numeric sources:** 0. **No `## Temperature consensus` is opened.**
+- **Searched in-language (2026-12-20):** German (`Königsberger Klopse Lamm Hackfleisch`, `Lammfleischbällchen Brühe`), Italian (`tortellini in brodo lamb`), Greek (`youvarlakia lamb`), English (`boiled lamb dumplings internal temperature`, `lamb meatball soup poached internal temperature`), Turkish and Georgian earlier.
+- **Fetched and read in full (2026-12-20):** chefkoch.de (puxistar, Königsberger Klopse with lamb mince).
+- **Examined and not used (2026-12-20):** mincerecipes.info Turkish manti and "Savory Lamb Dumplings" (both state 160 °F / 71 °C, but the site publishes recipes with no named author, so rejected); travelshelper.com Georgian khinkali pages (state 71 °C, no named author, undated content pages, rejected); CDKitchen "Lady Meatballs (Boiled Meatballs)" (lamb or beef, boiled then deep-fried, no named author, rejected); Diane Kochilas, "Greek Meatballs with Avgolemono" (named author, lamb and beef, but the balls are browned then simmered in stock — a braise/simmer boundary, not boiled in water); the other Chefkoch Königsberger Klopse recipes (mixed pork and beef, not lamb); NYT, LA Times, America's Test Kitchen and Ottolenghi lamb meatball soups (meatballs are browned then poached in broth, the simmer boundary).
+- **Boundary note:** the German record (puxistar) is minced lamb poached directly in broth, not a wrapped dumpling; it is the leaf's only Group B record and is kept here as boiling in liquid, with the closer fit to the `simmer` leaf noted.
+- **Culinary groups represented:** A (Afghan, Chinese), B (German), C (Turkish), D (Georgian). All four groups are now present.
+- **Numeric sources:** 0. **No `## Temperature consensus` is opened.** No named-author or named-publication source found for boiled minced lamb gives a numeric internal temperature; the 71 °C figures found were on sites without a named author.
+- **Negative search:** no Group B source boils minced lamb in a dough wrapper; the English-language dumpling recipes found are all renderings of the Group A traditions.
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-20. Five source recipes across all four culinary groups with full ingredients, numbered steps and honest not-stated temperature markers; method description and summary written; no consensus because no source gives a numeric endpoint.

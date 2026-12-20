@@ -6,6 +6,7 @@ name: Ground Lamb × Grill
 category: lamb
 meat: lamb
 cut_type: Ground
+culinary_groups: [A, B, C, D]
 -->
 # Ground Lamb × Grill — Recipe Temperature Research
 
@@ -28,10 +29,13 @@ minutes of kneading develop the protein that binds it — otherwise the portion 
 grates. What the grill gives that a pan cannot is rendered fat dripping into the coals and coming
 back as smoke, plus a char on a surface that is exposed on all sides at once. The skewered
 traditions deliberately keep the layer thin (1–2 cm) so the inside is cooked by the time the
-outside chars; the American and Iranian sources both put the endpoint at 71 °C / 160 °F for
-ground lamb, while the Turkish and Indian sources leave doneness to the cook's eye and hand.
-Fat drips make flare-ups the characteristic hazard, so the recipes either raise the skewers above
-the grate or move the portions to the cooler side once the crust is set.
+outside chars; the two American recipes and the Iranian source put the endpoint at 71 °C / 160 °F
+for ground lamb, while the Turkish, Indian and Swedish sources leave doneness to the cook's eye
+and hand. Fat drips make flare-ups the characteristic hazard, so the recipes either raise the
+skewers above the grate, sear over direct heat and finish on the cooler side, or turn the skewers
+from the first minute so no side cooks through and falls off. The six records come from four
+culinary groups: Turkish and Iranian (Group C), Indian (Group A), American (Group B) and Swedish
+(Group D).
 
 ## Styckesprofil
 
@@ -191,22 +195,103 @@ Final serving temperature: **not stated by source**
 
 ---
 
+### 5. Grilled Lamb Kofta Kebabs (inspired by Flavor the Moments)
+**Inspired by**: Marcie, "Grilled Lamb Kofta Kebabs", Flavor the Moments; https://flavorthemoments.com/grilled-lamb-kofta-kebabs (fetched 2026-12-20; published 8 July 2025).
+**Tradition**: American home cooking with a Middle Eastern spice palette — **Culinary Group B** (American author and site; the recipe card's Cuisine field says "Middle Eastern", and the author serves the kebabs as an American grilling dish with Greek tzatziki).
+**Serves**: 4 · **Prep**: 10 min · **Cook**: about 12–15 min · **Rest**: 5 min
+
+*Ground lamb mixed with grated onion, cilantro, breadcrumbs, cumin, smoked paprika, cinnamon, sumac and cayenne, shaped into eight oblong logs, seared over direct heat and finished on the cooler side of the grill to 160 °F.*
+
+**Ingredients**
+- 1 lb (450 g) ground lamb
+- ½ onion, grated
+- 3 cloves garlic, minced
+- ¼ cup cilantro leaves, finely chopped
+- ¼ cup breadcrumbs
+- 1½ tsp ground cumin
+- 1½ tsp smoked paprika
+- 1 tsp ground cinnamon
+- 1 tsp sea salt
+- 1 tsp sumac
+- ½ tsp cayenne pepper
+- Greek tzatziki, to serve (optional)
+
+**Method**
+1. Put the ground lamb in a medium bowl; add the onion, garlic, cilantro and breadcrumbs and set aside.
+2. Stir the cumin, smoked paprika, cinnamon, sumac, sea salt and cayenne pepper together in a small bowl.
+3. Add the seasoning to the lamb and combine gently by hand, being careful not to over-mix the meat.
+4. Preheat the grill to medium-high. Divide the lamb mixture into eight equal balls and form them into sausage shapes about 1 inch thick and 4 inches long. Skewer each kofta on wood or metal skewers (soak wooden skewers for about 1 hour first).
+5. Oil the grill grates, or brush oil directly on both sides of the koftas. Sear over direct heat on both sides until grill marks form and they flip easily, about 1–2 minutes per side. Turn off one burner and move the koftas to the cool section.
+6. Continue cooking over indirect heat for about 10 more minutes, turning once or twice, until a meat thermometer inserted into the centre registers **160 °F**. Remove from the heat and let rest **5 minutes**.
+7. Serve with Greek tzatziki.
+
+**Probe and endpoint**: explicit — "a meat thermometer inserted into the center registers 160 degrees. Remove from heat and allow to rest 5 minutes." (The FAQ says to rest 5–10 minutes before serving.) **Pull temperature: 160 °F / 71 °C.** Final serving temperature: **160 °F / 71 °C** (ground-meat endpoint as stated by the source; no separate carryover figure is given).
+
+---
+
+### 6. Lammkebab på grillen (inspired by Grillkung / Magnus Bjerden)
+**Inspired by**: Magnus Bjerden (@maglas_bbq), "Lammkebab på grillen", Grillkung; https://www.grillkung.se/sidor/lammkebab (fetched 2026-12-20; no date on the page).
+**Tradition**: Swedish barbecue home cooking — **Culinary Group D** (Swedish).
+**Serves**: not stated · **Prep**: about 40 min (including 20 min chilling) · **Cook**: about 3–4 min · **Rest**: none stated
+
+*Swedish lamb mince (lammfärs) blended with onion, garlic, coriander, parsley, eggs and cumin, chilled, pressed around oiled skewers and grilled for a few minutes.*
+
+**Ingredients**
+- 1 kg lammfärs (lamb mince)
+- 1 large yellow onion
+- 4 garlic cloves
+- ½ bunch fresh coriander
+- ½ bunch fresh parsley
+- 2 whole eggs
+- 1 tbsp paprika powder
+- Black pepper, to taste
+- 1 tbsp ground cumin
+- 1–2 tsp sambal oelek
+- Olive oil, for the skewers
+
+**Method**
+1. Chop the onion, garlic, coriander and parsley, then blend them to a smooth paste.
+2. Pour the paste into the bowl with the lamb mince.
+3. Add all the other ingredients to the mince and work it into a smooth, tacky mixture.
+4. Put the mixture in the fridge for about **20 minutes** so that it rests and firms up.
+5. Oil the skewers with olive oil and shape small sausages with wet hands; press the mince around the skewers so that it holds (the author suggests shaping any leftover mince as small sausages to grill as well).
+6. Grill for about **3–4 minutes** until the surface has a nice colour. Serve with olives, tzatziki and salad.
+
+**Probe and endpoint**: no probe step and **no internal temperature stated**; the page judges by grill time and a browned surface ("grilla ca 3-4 minuter tills ni får en trevlig yta efter smak och tycke"). **Pull temperature: not stated by source.** Final serving temperature: **not stated by source**. Boundary note: the page gives only about 3–4 minutes of grill time for raw lamb mince on skewers and no probe check; recorded as written.
+
+---
+
+## Temperature consensus
+
+| Source | Tradition / group | Cut and grill | Heat and time | Pull temperature | Final serving temperature |
+|--------|-------------------|---------------|---------------|------------------|---------------------------|
+| Kabob Koobideh / Persian Mama | Iranian, C | 680 g beef + 450 g lamb mince, onion pulp, egg, sumac and turmeric, ten skewers | Coals grey and ashed, skewers held above the grate on metal pipes, about 10–15 min, turned from the start | 71 °C (160 °F) at the last turn, probe from the side away from the skewer | 71 °C (160 °F) — the author's stated inside temperature for grilled ground meat; brushed with butter after grilling, no separate carryover figure |
+| Grilled Lamb Koftas / American Lamb Board | American, B | 900 g ground lamb, pine nuts, onion, mint and warm spices, 10–12 koftas | Medium-high direct heat, turned every 4–6 min, 8–12 min total | 71 °C (160 °F) at the centre | 71 °C (160 °F) — stated USDA ground-lamb endpoint; no rest stated |
+| Grilled Lamb Kofta Kebabs / Flavor the Moments | American, B | 450 g ground lamb, onion, cilantro, breadcrumbs, cumin, smoked paprika, cinnamon and sumac, eight logs | Medium-high direct heat 1–2 min per side, then indirect heat about 10 min | 160 °F / 71 °C by meat thermometer in the centre | 160 °F / 71 °C — ground-meat endpoint; rest 5 min (FAQ says 5–10 min), no separate carryover figure |
+
+### Non-numeric comparators
+
+- **Adana Kebab / An Edible Mosaic (Turkish, C)** — no temperature stated; judged by a charred outside and the cook's preferred doneness (about 15–18 minutes for three large skewers).
+- **Lamb seekh kebab / Vivek Singh, BBC Food (Indian, A)** — no temperature stated; 6–8 minutes over the barbecue or grill, turned regularly.
+- **Lammkebab på grillen / Grillkung (Swedish, D)** — no temperature stated; about 3–4 minutes on skewers until the surface colours.
+
+**Consensus**: six records from four culinary groups (Turkish and Iranian, C; Indian, A; American, B twice; Swedish, D). Three state a numeric endpoint, and all three give the same figure: a pull of **71 °C (160 °F)** and the same **71 °C (160 °F)** as the finished ground-meat endpoint, which is the USDA ground-lamb line and the cut's own `well_done` target. Flavor the Moments adds a 5-minute rest but states no higher carryover figure; Persian Mama brushes with butter after grilling; the American Lamb Board gives no rest. The other three records (Adana, seekh kebab, Swedish lammkebab) state no temperature and are recorded as comparators. No range can be computed from three sources that agree at one point, and nothing is averaged.
+
 ## Collection status and search log
 
-- **Search languages and terms**: English (*lamb kofta*, *seekh kebab*, *ground lamb skewers*), Turkish (*Adana kebab*, *kıyma*), Persian (*kabob koobideh*, *کباب کوبیده*), Hindi/Urdu (*seekh kebab*). Bulgarian *kebapche* was researched and rejected: every fetched recipe (djurenko.com, lacademie.com, dinnerbydennis.com, tastybg.com) is pork-and-beef, not lamb, so it does not belong in this leaf.
-- **Collected**: 4 sources from four national traditions — Turkey (C), Iran (C), India (A), USA (B). No two share a national tradition; the two Group C sources are distinct nations and count once for the group bonus.
-- **Numeric sources: 2** — Persian Mama (160 °F / 71 °C stated as the inside temperature for grilled ground beef) and the American Lamb Board (160 °F stated as the pull point). Adana and the BBC seekh kebab state no temperature.
-- **`## Temperature consensus` is deliberately not opened**: the analysis gate needs at least 3 numeric sources and this leaf holds 2 (`RECIPE_ANALYSIS_TOR.md`, Purpose). The two figures that do exist agree exactly at 71 °C / 160 °F, which is the USDA ground-meat line also recorded in the cut's frontmatter; no range can be computed from agreement between two sources, and none is invented.
-- **Leads recorded, not counted**: Australian Lamb's kofta recipes (australianlamb.com.au) give times only, no internal temperature; taste.com.au kofta (Emma Braz) likewise; Coles "Easy lamb koftas" is cooked in a frying pan, so it belongs to `pan_fry`, not here. A UK charcoal-BBQ recipe (saltbuttersmoke.com) states 75 °C / 167 °F for lamb meatballs on skewers — a named-author blog, kept as a lead rather than a source because a fifth source was not needed to clear the collection gate.
-- **Boundary note**: grilled lamb *burgers* and named *kofta* preparations have their own cut files (`lamb_burger`, `lamb_kofta`). This leaf covers skewered and log-shaped grilled lamb mince as such.
+- **Search languages and terms (2026-12-20):** English (*lamb kofta*, *lamb kebab internal temperature*, *grilled lamb kofta*), Swedish (*lammfärs grillspett*, *lammkebab grill*), Russian (*люля-кебаб из баранины*, *шашлык из баранины фарш*), Turkish (*Adana kebab*, *kıyma*), Persian (*kabob koobideh*), Hindi/Urdu (*seekh kebab*).
+- **Collected:** 6 sources from four culinary groups — Turkey (C), Iran (C), India (A), USA (B ×2) and Sweden (D). The 2026-12-20 pass added two records: Flavor the Moments (American, B, numeric) and Grillkung / Magnus Bjerden (Swedish, D, no temperature). The four existing records are kept as written and labelled with their traditions and groups.
+- **Numeric sources: 3** — Persian Mama (71 °C / 160 °F), American Lamb Board (71 °C / 160 °F) and Flavor the Moments (160 °F / 71 °C). The gate of three numeric sources is met, so `## Temperature consensus` is opened at the single agreed figure of 71 °C / 160 °F; no figure is averaged. Adana, the BBC seekh kebab and the Swedish lammkebab state no temperature and are listed as non-numeric comparators.
+- **Examined and not used:** Sergey Zatolokin, "Люля-кебаб из баранины на мангале", ovkuse.ru (Russian, Group D) — a full recipe (2 kg lamb, 300 g fat tail, onion, coriander, cumin), but it minces whole lamb with fat tail rather than using prepared mince and states no temperature; kept as a lead. Grill Girl (Robyn), "Lamb Kofta Kebabs" (American) — states a 160 °F pull and a 10-minute foil rest without a served figure; not needed once the leaf reached six records. Spoon Fork Bacon, "Lamb Kofta" — cooked in a grill pan (the `pan_fry` boundary). Bulgarian *kebapche* pages (djurenko.com, lacademie.com, dinnerbydennis.com, tastybg.com) are pork-and-beef, not lamb. Australian Lamb and taste.com.au kofta give times only, no internal temperature; Coles "Easy lamb koftas" is cooked in a frying pan (`pan_fry`).
+- **Negative searches:** no qualified numeric grilling source from Group D (Swedish, Danish, Norwegian, Polish or Russian recipes gave no internal temperature); no other Group A, B or C numeric grilling source beyond the three counted; the Swedish Grillkung recipe is the only qualified Group D grill record found — no Danish, Norwegian, Polish or Russian full-quantity grilling recipe with a temperature was found.
+- **Boundary notes:** grilled lamb *burgers* and named *kofta* preparations have their own cut files (`lamb_burger`, `lamb_kofta`). This leaf covers skewered and log-shaped grilled lamb mince as such. Flavor the Moments is an American recipe with a Middle Eastern spice palette, counted as Group B; Grillkung uses prepared Swedish lamb mince (*lammfärs*) and its 3–4 minute grill time has no probe check; recorded as written.
 
 ## What makes this method special
 
-Direct fire does two things to minced lamb that no pan does. First, the fat that renders out drips into the coals and returns as smoke, which is why the Turkish and Iranian versions taste of fire rather than of spices alone. Second, the heat arrives from below while the top of a thin layer is still raw, so the crust sets before the interior overcooks — provided the layer is thin and the skewer is wide enough to hold it. The binding step is where grill-specific skill lives: onion pulp and salt, kneaded until tacky, is the difference between a kebab that holds and one that falls into the fire, and the American recipe adds ground pine nuts for the same purpose. The characteristic failure is a flare-up from dripping fat, and every source answers it by controlling height or heat rather than by changing the meat.
+Direct fire does two things to minced lamb that no pan does. First, the fat that renders out drips into the coals and returns as smoke, which is why the Turkish and Iranian versions taste of fire rather than of spices alone. Second, the heat arrives from below while the top of a thin layer is still raw, so the crust sets before the interior overcooks — provided the layer is thin and the skewer is wide enough to hold it. The binding step is where grill-specific skill lives: onion pulp and salt, kneaded until tacky, is the difference between a kebab that holds and one that falls into the fire, and the American recipe adds ground pine nuts for the same purpose. The records show two ways to control the fire: skewers held above the coals on metal pipes (the Iranian recipe), or a sear over direct heat followed by an indirect finish on the cooler side (the Flavor the Moments recipe). The six records come from four culinary groups — Turkish and Iranian, Indian, American and Swedish.
 
 ## Summary
 
-Grilling is the method that gives minced lamb a crust and a smoke note in one pass, on skewers, on pipes above the coals, or as logs on a hot grate. It suits the cut because the fat that would pool in a pan drips away and flavours the fire instead. The trade is that binding and thickness decide everything: shape it thin, knead it sticky, and cook it right through.
+Grilling is the method that gives minced lamb a crust and a smoke note in one pass, on skewers, on pipes above the coals, or as logs on a hot grate. It suits the cut because the fat that would pool in a pan drips away and flavours the fire instead. The trade is that binding and thickness decide everything: shape it thin, knead it sticky, and cook it right through. The six records come from four culinary groups (Turkish and Iranian, Indian, American and Swedish), and three of them state the same 71 °C / 160 °F endpoint, so the leaf opens a temperature consensus at that single figure.
 
-> ⚠️ **PARTIAL — COLLECTION GATE MET, NUMERIC GATE NOT MET.** Four fetched sources from four national traditions (Turkey, Iran, India, USA) with full ingredients, numbered steps, probe placement and explicit endpoints; 2 of the 4 state an internal temperature (both 71 °C / 160 °F), one short of the three the analysis gate requires, so the consensus table is deliberately unopened and no `CONFORMS TO TOR` marker is claimed. Rewritten 2026-12-05.
-
+> ✅ **CONFORMS TO TOR — Verified 2026-12-20.** Six source recipes with full ingredients, numbered methods and probe placement; `culinary_groups: [A, B, C, D]`, Cut profile, temperature consensus, method-special section, Summary and search log updated; consensus opened on three numeric sources that agree at 71 °C / 160 °F; no figure is averaged.

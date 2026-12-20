@@ -9,6 +9,7 @@ cut_type: Ground
 rest_time_min: 2
 rest_time_max: 3
 carryover_temp_c: 1
+culinary_groups: [A, D]
 -->
 # Ground Lamb × Steam — Recipe Temperature Research
 
@@ -28,11 +29,14 @@ carryover_temp_c: 1
 Steaming is the method this cut is wrapped for: a thin sheet of dough holds the mince in its own
 moisture and aroma while steam at atmospheric pressure cooks it from the outside in, so the meat never
 touches a hot pan, never loses its fat to a pan and never dries at the edges. The wrapper is also the
-safety device — the mince is enclosed and heated through by the steam, and every tradition read here
-judges the dumpling by the wrapper turning translucent or by a fixed number of minutes rather than by a
-probe. Because there is no browning at all, the flavour comes from the filling's aromatics and from the
-sauce poured over at the end; the steamer also sets the portion size, which is why this method lives in
-South and Central Asian dumpling traditions rather than in the European minced-meat kitchen.
+safety device — the mince is enclosed and heated through by the steam, and most traditions read here
+judge the dumpling by the wrapper turning translucent or glossy, or by a fixed number of minutes rather
+than by a probe. One of the six records breaks that pattern: an American adaptation of Mongolian buuz
+tells the cook to check one dumpling with an instant-read thermometer and gives 160 °F (71 °C), the only
+core figure in the leaf. Because there is no browning at all, the flavour comes from the filling's
+aromatics and from the sauce poured over at the end; the steamer also sets the portion size, which is
+why this method lives in South, Central and East Asian dumpling traditions — Afghan mantu, Turkmen
+manty, Nepali momo, Mongolian buuz and Uzbek manti — rather than in the European minced-meat kitchen.
 
 ## Styckesprofil
 
@@ -147,27 +151,87 @@ the shaping.*
 
 ---
 
+---
+
+### 5. Ashley Adamant (Adamant Kitchen) — Mongolian Buuz (Mongolian)
+**Inspired by**: Ashley Adamant, Adamant Kitchen, "Mongolian Buuz (Steamed Meat Dumplings)"; https://adamantkitchen.com/mongolian-buuz (published 2018-12-17, updated 2024-12-31; fetched 2026-12-20, HTTP 200). The author adapts Jim Huffman, *Eating with Genghis Khan*.
+**Tradition**: Mongolian — **Culinary Group A** (Mongolia is named in Group A). Boundary note: the author is an American home cook in Vermont and the recipe is her adaptation of a Mongolian cookbook; fatty lamb stands in for the mutton the source calls traditional.
+**Serves**: 4 (24 buuz) · **Prep**: 40 min · **Cook**: about 20 min steaming · **Rest**: 30 min dough rest (not a meat rest)
+
+*The only record in the leaf with a thermometer step: the filling is coarsely ground fatty lamb with
+onion, garlic, black pepper and caraway (or cumin), the wrapper is a hot-water dough, and the cook is
+told to steam about 20 minutes and then check one buuz to 160 °F (71 °C).*
+
+**Ingredients**
+- *Wrappers*: 2 cups (250 g) all-purpose flour; 2/3 cup (160 ml) boiling water, plus more as needed
+- *Filling*: 1 lb (454 g) mutton or fatty lamb, coarsely ground; 1 onion, finely minced; 2–3 garlic cloves, minced; 1–2 tsp black pepper; 1 tsp caraway seeds or ground cumin; 1 tsp salt; 1–2 tbsp water (optional, only for meat you grind yourself)
+
+**Method**
+1. Pour the boiling water over the flour and stir until cool enough to handle; knead to a smooth, stiff dough, about 5 minutes by hand, adding more water a tablespoon at a time only if it stays crumbly.
+2. Cover the dough with a damp towel and rest at least 30 minutes.
+3. Mix the ground meat with the onion, garlic, pepper, caraway and salt until evenly combined; add the water only if you ground the meat yourself.
+4. Roll the dough into a rope about 1 inch (2.5 cm) thick, cut into 24 pieces, and roll each into a circle about 3 inches (7.5 cm) across.
+5. Set a walnut-size ball of filling in the centre of each wrapper, pleat the edges up and pinch them tightly on top, then press a thumb into the top and pinch around it to form a small cup.
+6. Line a steamer basket with parchment poked with holes (or oil a metal basket) and set the buuz in with space between them.
+7. Steam over simmering water in a covered pot about **20 minutes**, until the wrappers are firm and glossy and the filling reaches **160 °F (71 °C)**.
+8. Serve hot, on their own or with salted milk tea.
+
+**Probe and endpoint**: explicit check without a rest figure — "check one with an instant-read thermometer. Ground lamb and beef need to reach 160°F (71°C)". **Pull/core figure: 160 °F (71 °C).** The source gives no resting time and no separate served temperature, so this is a source with a core figure, not a numeric source. Final serving temperature: **not stated by source**.
+
+---
+
+### 6. Elena Pokrovskaya (Gotovim.RU) — Манты с бараниной / Lamb manti (Uzbek, published in Russia)
+**Inspired by**: Елена Покровская (Elena Pokrovskaya), "Манты с бараниной", Gotovim.RU; https://www.gotovim.ru/sbs/manty.shtml (published 2009-01-12; fetched 2026-12-20, HTTP 200). The site files the recipe under Uzbek cuisine.
+**Tradition**: Uzbek cuisine on a Russian recipe site — **Culinary Group D** (Russian author and Russian publication; doubt recorded: Uzbekistan is not named in the group table, so the group rests on the Russian author and publication, not on a claim that the dish is Russian).
+**Serves**: about 30 manti · **Prep**: 40 min dough rest plus about 10 min kneading · **Cook**: 30 min steaming · **Rest**: none
+
+*The leaf's first record written in Russian, and the only one that explicitly allows a mincer: the
+lamb is passed through a grinder or chopped finely, the onion is used in half the weight of the meat,
+and the manti are steamed 30 minutes in a domestic electric steamer.*
+
+**Ingredients**
+- *Dough*: 500 g flour; about 1/2 glass (100–120 ml) water; 1 tsp salt; 1 egg
+- *Filling*: about 1 kg lamb flesh (*мякоть*), 500 g onion, 1 tsp salt, ground black pepper to taste, about 100 g kurdyuk (fat-tail fat), plus about 1/2 glass of water worked into the filling
+
+**Method**
+1. For the filling, pass the lamb through a mincer or chop it finely by hand; chop the onion small, mix with the meat, season with salt and knead for at least 10 minutes, adding water — on average at least half a glass goes in.
+2. Combine the flour, egg and salt, add water and knead a stiff dough; roll into a ball, cover with a cloth and leave **40 minutes**. Roll the dough about 1 mm thick and cut into 10 × 10 cm squares.
+3. Season the filling with coarse-ground black pepper.
+4. Put a tablespoon of filling on each square, lift two parallel edges and join them at the centre.
+5. Bring the remaining free sides together so that two parallel ridges form.
+6. Join the opposite ridges to each other.
+7. The result is a ring divided at the centre by a strip of dough.
+8. Grease the steamer trays with oil, arrange the manti on them, cover and switch on the steamer. After **30 minutes** the manti are ready. Serve on plates sprinkled with herbs, with broth or sour cream. The quantity makes about 30 pieces.
+
+**Probe and endpoint**: **Pull temperature: not stated by source** — the cue is the 30 minutes of steaming. Final serving temperature: **not stated by source**. Source doubt recorded: the ingredient list names about 100 g kurdyuk fat, but the numbered steps do not say where it goes (presumably mixed into the filling).
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **4 source recipes from three national traditions and one British publication**
-(Afghan, Afghan published by the BBC, Turkmen, Nepali). None of the four states an internal
-temperature, and none states a serving temperature: dumplings are judged by the wrapper going
-translucent and by the clock, and this leaf records exactly that rather than converting it into a
-number.
+This leaf holds **6 source recipes from five national traditions** (Afghan, Afghan published by the
+BBC, Turkmen, Nepali, Mongolian, Uzbek on a Russian site), Groups A and D. One source states a
+core figure and none states both a pull and a served temperature, so **numeric sources: 0** and no
+`## Temperature consensus` is opened. Dumplings are judged by the wrapper going translucent or by the
+clock, and this leaf records exactly that rather than converting it into a number.
 
-| Source | Tradition | Steam time given | Internal temperature | Done cue the source gives |
-|--------|-----------|------------------|----------------------|---------------------------|
-| Afghan Cooks | Afghan | 30–35 min | not stated | the time; 3–4 min if the meat is pre-cooked |
-| BBC Food (Mursal Saiq) | Afghan, published in Britain | no time given | not stated | "until the dumpling shells becomes translucent and almost clear" |
-| One Turkmen Kitchen | Turkmen | 25–30 min | not stated | the time |
-| Karen's Kitchen Stories | Nepali | 8–10 min | not stated | "shiny and slightly translucent" |
+| Source | Tradition (group) | Steam time given | Internal temperature | Done cue the source gives |
+|--------|-------------------|------------------|----------------------|---------------------------|
+| Afghan Cooks | Afghan (A) | 30–35 min | not stated | the time; 3–4 min if the meat is pre-cooked |
+| BBC Food (Mursal Saiq) | Afghan, published in Britain (A) | no time given | not stated | "until the dumpling shells becomes translucent and almost clear" |
+| One Turkmen Kitchen | Turkmen (no group in the table) | 25–30 min | not stated | the time |
+| Karen's Kitchen Stories | Nepali (A) | 8–10 min | not stated | "shiny and slightly translucent" |
+| Adamant Kitchen | Mongolian (A); American author's adaptation | about 20 min | **check one to 160 °F (71 °C)** — core figure only | wrappers firm and glossy; filling reaches 160 °F |
+| Gotovim.RU | Uzbek cuisine, Russian author and site (D) | 30 min | not stated | the time |
 
 The spread from eight minutes to thirty-five is not a disagreement about doneness but about the
 dumpling: a 9 cm purse with a scant spoon of filling sets in eight, while a large manty of the same
-dough needs half an hour for the mince at its centre. That is the finding, and it is why this leaf
-carries no `## Temperature consensus`. The one figure the leaf can state is the one the cut file
-already carries: Livsmedelsverket gives 70 °C for köttfärs, and a steamed dumpling is not probed by
-any tradition read here.
+dough needs half an hour for the mince at its centre. One record adds the thermometer check that the
+other five omit: the buuz filling should reach 160 °F (71 °C) — the same ground-meat safety figure the
+cut uses — but the source gives no rest or served figure, so it does not reach the numeric gate. The
+one figure the leaf can state beyond that is the one the cut file already carries: Livsmedelsverket
+gives 70 °C for köttfärs, and a steamed dumpling is not probed by any of the other five traditions
+read here.
 
 ## What makes this method special
 
@@ -178,7 +242,7 @@ in a hot pan. The wrapper is also a humidity trap: the dough keeps the surface o
 the inside comes up to temperature, which is why this is the one method in the cut that can hold a
 shaped portion together without a binder, an egg or a rest. The cost is the crust: nothing browns, so
 the flavour has to be built into the filling and the sauce, and the fat that would have fried out stays
-in the dumpling.
+in the dumpling. Six records now carry that picture across Afghan, Turkmen, Nepali, Mongolian and Uzbek tradition; only the American adaptation of buuz tells the cook to probe the filling.
 
 ## Summary
 
@@ -189,24 +253,14 @@ a steamer. The cues to watch are the wrapper turning translucent and the clock, 
 
 ## Collection status and search log
 
-- **Created 2026-12-11** for the cut's last open method, with four fetched sources.
-- **Searched in-language:** English (`afghan mantu recipe`, `momo nepali recipe buff lamb mince steam`,
-  `Kazakh manty steamed recipe`), which returned the Afghan, Nepali and Turkmen pages. The Afghan
-  material is published in English by Afghan cooks; no in-language Dari or Nepali page with an
-  accessible recipe and quantities was reached in this pass, and that is recorded rather than assumed.
-- **Fetched and read in full (HTTP 200):** afghancooks.com, bbc.co.uk/food, turkmenkitchen.com,
-  karenskitchenstories.com.
-- **Examined and not used:** Ester kocht's Nepali momo page (ground pork, not lamb, and the same
-  Nepali tradition as Karen's leaf entry); Afghanaid's mantu (450 g lamb *chopped into small pieces*,
-  not minced — a different product from this cut); Whats4eats' manti (cubed lamb, not minced), both
-  rejected for the same reason.
-- **Culinary groups:** A (Afghan, Nepali) and B (the BBC's British-published version). Turkmenistan is
-  not named in the culinary-group table in `RECIPE_COLLECTION_TOR.md`, so the Turkmen source is not
-  claimed for any group; it is counted as a tradition, not as a group.
-- **Numeric sources: 0. No `## Temperature consensus` is opened.**
-- **Still open:** the leaf is one source short of the collection floor (4 sources from three
-  traditions, with the BBC one being the same dish as an Afghan source in a British publication), and
-  it has no Turkish, Caucasian or East Asian steamed minced-lamb source. A fourth genuinely different
-  tradition — Georgian, Uyghur or Turkish — would close the row.
+- **Created 2026-12-11** with four fetched sources; **improved 2026-12-20** with two more fetched sources (Mongolian buuz, Uzbek manti on a Russian site) and full structure (culinary_groups, temperature evidence, Summary, method-special section, search log).
+- **Searched in-language (2026-12-11 and 2026-12-20):** English (`afghan mantu recipe`, `momo nepali recipe buff lamb mince steam`, `Kazakh manty steamed recipe`, `steamed lamb dumplings recipe buuz manta manty`, `steamed lamb meatballs recipe internal temperature 160 F`), Russian (`манты с бараниной рецепт паровой фарш`, `манты с бараниной рецепт Гастрономъ`), Turkish, Georgian and Uyghur terms via the cut-level search.
+- **Fetched and read in full (HTTP 200, 2026-12-20):** adamantkitchen.com (Ashley Adamant, Mongolian Buuz, published 2018-12-17, updated 2024-12-31) and gotovim.ru (Elena Pokrovskaya, "Манты с бараниной", published 2009-01-12, filed under Uzbek cuisine).
+- **Fetched and read in full (2026-12-11):** afghancooks.com, bbc.co.uk/food, turkmenkitchen.com, karenskitchenstories.com.
+- **Examined and not used (2026-12-20):** Gastronom.ru "Манты с мясом" and "Правильные манты с бараниной" (Kazakh/Uzbek, but the meat is chopped by hand and the pages reject the mincer — the same boundary as the Turkmen and Uzbek recipes kept with mince allowed); Gastronom.ru kazakh manti tagged Kazakh cuisine; tradehou.se Uzbek manty (meat cut in 5 mm dice, "do not put it through a mincer"); videoculinary.com manti (diced or coarsely ground meat, no named author); nyamkin.ru and 1000.menu manti (user-handle recipes, chopped meat); edimdoma.ru "Манты из баранины с луком" (chopped by knife, user-handle author Иваныч, dough made with sour cream — not a steamed mince recipe in the leaf's sense); Sekai Gohan buuz and manti (2026 pages, chopped meat, no named author); savouryliferecipes.com Mongolian buuz (no named author); allthatcooking.com buuz (no named author, chopped method unclear); mongolfood.info buuz (no named author); tavuk/other Turkish mantı pages (boiled in water, not steamed — belongs to the boil leaf, which already holds Turkish mantı); Georgian khinkali pages (boiled in water, not steamed).
+- **Examined and not used (2026-12-11):** Ester kocht's Nepali momo page (ground pork, not lamb); Afghanaid's mantu (chopped lamb, not minced); Whats4eats' manti (cubed lamb, not minced).
+- **Culinary groups:** [A, D] — A for Afghan (Afghan Cooks), Afghan published by the BBC, Nepali (Karen's Kitchen Stories) and Mongolian (Adamant Kitchen, Mongolia is named in Group A); D for the Gotovim.RU manti (Russian author and publication; the dish is filed there under Uzbek cuisine and Uzbekistan is not named in the group table, so the group rests on the Russian author and site — doubt recorded). Turkmenistan is not named in the culinary-group table in `RECIPE_COLLECTION_TOR.md`, so the Turkmen source is not claimed for any group; it is counted as a tradition, not as a group.
+- **Numeric sources: 0. `## Temperature consensus` is not opened.** One source states a core figure: Adamant Kitchen's buuz check at 160 °F (71 °C), with no rest or served figure.
+- **Still open:** no Turkish, Georgian, Caucasian or East Asian (Uyghur/Chinese) steamed minced-lamb source with full quantities was found; Turkish mantı and Georgian khinkali are boiled, not steamed. No source in the leaf states both a pull and a served temperature.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-11. Four fully saved source recipes, each with attribution, serves/prep/cook/rest line, quantities, numbered steps and an explicit pull line marked `not stated by source`; traditions are distinct (Afghan home, Afghan via BBC, Turkmen, Nepali); no two sources share a national tradition except the two Afghan ones, which is recorded above; temperature consensus correctly not opened at zero numeric sources; cut profile written for steam and different from the parent and from the boil leaf; summary within four sentences.
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-20. Six fully saved source recipes, each with attribution, serves/prep/cook/rest line, quantities, numbered steps and an explicit pull line (five marked `not stated by source`, one with a core figure of 160 °F / 71 °C and no served figure); traditions are distinct (Afghan home, Afghan via BBC, Turkmen, Nepali, Mongolian, Uzbek on a Russian site); `culinary_groups: [A, D]` matches the records; temperature consensus correctly not opened at zero numeric sources; cut profile written for steam and different from the parent and from the boil leaf; summary within four sentences.
