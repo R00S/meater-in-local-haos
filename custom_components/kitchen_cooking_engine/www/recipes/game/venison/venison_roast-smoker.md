@@ -6,6 +6,7 @@ name: Venison Roast × Smoker
 category: game
 meat: venison
 cut_type: Venison
+culinary_groups: [B, D]
 -->
 # Venison Roast × Smoker — Recipe Temperature Research
 
@@ -28,7 +29,9 @@ Smoking a venison haunch splits into two dishes that share a fire and nothing el
 Winding Creek Ranch all sit in that school, and their figures span 120–145 °F. The second is
 **barbecue**: MeatEater's Texas-style bottom round goes in at 180 °F, is mopped and wrapped, and is
 pulled at **180–190 °F** after 8–12 hours, because the aim is pulled meat, not slices. The two
-targets are 60 °F apart and no source acknowledges the other.
+targets are 60 °F apart and no source acknowledges the other. A Swedish record (Hank's True BBQ,
+fallow deer silverside) sits at the low end of the sliceable school, smoking at 120–150 °C to a
+55 °C (131 °F) core and then searing, which shows the pull-early school is not only American.
 
 The cut explains the split. A haunch is lean enough that a long cook without a cure dries it out, so
 the smoke-roasting school either cures it first (Shaw: 1 % salt and 1 % sugar, a week to ten days) or
@@ -121,6 +124,25 @@ muskeln, aldrig mot benet, och räkna med att temperaturen stiger under folien.
 
 ---
 
+### 5. Rökt hjortinnanlår (inspired by Hank's True BBQ)
+**Inspired by**: Henrik "Hank" Oscarsson, Hank's True BBQ; https://hankstruebbq.com/se/rokt-hjortinnanlar (fetched 2026-12-20; published 26 November 2014). Swedish.
+**Serves**: 4 · **Prep**: 5 min + overnight dry brine · **Cook**: 1 h (+30 min to heat the grill)
+
+**Ingredients**
+- 1 kg venison silverside / inside thigh (*hjortinnanlår* from fallow deer)
+- 1 tsp salt
+- 3 pieces apple wood
+
+**Method**
+1. Trim the meat if needed, pat it dry and put it in a dry salt brine the evening before (1 tsp salt).
+2. Set up the grill for indirect heat at **120–150 °C** and put 3 pieces of apple wood on the embers.
+3. Put the meat on the cooler side with a thermometer inserted in the meat, close the lid and smoke until the core reaches 55 °C. (The source says "termometer i" and does not state the exact probe placement.)
+4. **Pull at 55 °C** (131 °F). Sear the meat on the hot side of the grill over direct heat to give it a crust.
+5. Wrap in aluminium foil and a towel and rest **15–20 minutes**. Unwrap, slice thinly and serve.
+Final serving temperature: **not stated by source**
+
+---
+
 ## Temperature evidence
 
 | Source | Chamber | Pull temperature | Aim |
@@ -129,9 +151,11 @@ muskeln, aldrig mot benet, och räkna med att temperaturen stiger under folien.
 | Food for Hunters | 275 °F | 125 °F → 135 °F rested | sliceable |
 | Winding Creek Ranch | 250 °F then "Smoke" | 135–145 °F | sliceable |
 | MeatEater | 180 °F then 200 °F | 180–190 °F | pulled |
+| Hank's True BBQ | 120–150 °C (indirect) | 55 °C (131 °F) | sliceable, seared after smoking |
 
 A 60 °F spread between the lowest and highest pull, and the two clusters are different dishes. The
-leaf records both rather than averaging them.
+leaf records both rather than averaging them. The Swedish record sits with the sliceable school at
+55 °C, close to Hank Shaw's preferred 130 °F.
 
 ## What makes this method special
 
@@ -145,6 +169,16 @@ early and rested long, while the barbecue version deliberately ignores them.
 ## Summary
 
 Smoked venison haunch is either a 175–275 °F smoke-roast pulled at 120–145 °F, or an 8–12 hour
-barbecue pulled at 180–190 °F. Four fetched sources, all American, all publishing a figure.
+barbecue pulled at 180–190 °F. Five fetched sources — four American and one Swedish — and every
+one publishes a figure.
 
-> ✅ Collection gate met — four fetched sources (all American, Group B); every one publishes a target reading, and the two schools sit 60 °F apart, recorded rather than reconciled.
+## Collection status and search log
+
+- **Updated 2026-12-20** with a fifth record, Hank's True BBQ (Swedish, fallow deer silverside at 55 °C core, Group D). The leaf now holds five sources (four American, one Swedish) in Groups B and D. Collection floor met (5 of 4–6). No `## Temperature consensus` opened: one numeric source (Food for Hunters, 135 °F after rest) is below the three needed; five records publish a pull or core figure.
+- **Searched in-language (2026-12-20):** Swedish (`rökt hjortstek`, `rökt hjortinnanlår`, `rökt hjort`), Norwegian (`røkt hjortestek`, `røkt hjort`), Danish (`røget hjortesteg`, `røget hjort`), Finnish (`savustettu hirvenpaisti`, `savustettu peuranpaisti`), Japanese (`鹿肉 燻製 ロースト`, `鹿肉 燻製 ブロック`), Chinese (`熏鹿肉 食谱`), German (`Hirschkeule smoken`, `Hirschbraten räuchern`), English (`smoked venison roast UK`).
+- **Fetched and read in full (2026-12-20):** hankstruebbq.com (and its `om-sajten` author page, identifying Henrik "Hank" Oscarsson), peatshop.com.
+- **Examined and not used:** Peat Shop, "鹿肉の燻製作り方レシピ" (https://www.peatshop.com/smoke/smoked-venison.htm; Japanese hot-smoked venison block with quantities and steps, but the cut is a generic 鹿肉ブロック "venison block" with no cutting line and the page gives no internal temperature, only a 100 °C smoke chamber; a smoking-chip retailer's guide); aitoaarkiruokaa.fi, "Hirvenpaisti ja Muurikka sähkösavustin" (Finnish, but *hirvi* is elk, not venison); Hadatomohiro, "燻製鹿肉ジャーキー" (Japanese jerky, not a roast); Hank's True BBQ, "Grillad hjortstek med kafferub" (Swedish, but indirect grill at 120 °C with no smoke — grill method, not smoker); MasterClass, Forager Chef, BBQ Hero, Miss Allie's Kitchen, TheOnlineGrill, North American Outdoorsman, The Cagle Diaries, Kleinworth, Simply Meat Smoking and Virginia DWR (American duplicate tradition, several on loin or backstrap); Great British Chefs, "Smoked Venison Recipe" (British duplicate tradition, roe deer loin cooked in a water bath and hay-smoked).
+- **Negative searches:** no full Norwegian, Danish or Finnish smoked venison roast recipe with quantities and numbered steps was found; no Chinese or other Group A/C smoked venison roast recipe was found in the searches above; the only Japanese candidate was the generic-block shop guide recorded above. German searches returned oven and rotisserie venison recipes, not a smoked roast.
+- **Sources with a pull/core figure:** 5 (120–140 °F, 125 °F, 135–145 °F, 180–190 °F, 55 °C / 131 °F); **numeric sources:** 1 (Food for Hunters, 135 °F after the foil rest). **No `## Temperature consensus` is opened.**
+
+> ✅ Collection gate met — five fetched sources (four American, one Swedish; Groups B and D); every one publishes a target reading, and the two schools sit 60 °F apart, recorded rather than reconciled. Analysis gate not met (1 numeric source, below 3) — no consensus opened. Verified 2026-12-20.

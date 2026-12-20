@@ -6,6 +6,7 @@ name: Venison Roast × Braise
 category: game
 meat: venison
 cut_type: Venison
+culinary_groups: [A, B, D]
 -->
 # Venison Roast × Braise — Recipe Temperature Research
 
@@ -23,13 +24,15 @@ cut_type: Venison
 ## Cut profile (method-specific)
 
 A covered pot is the one method that lets a venison haunch be cooked *through* instead of pulled
-pink, and the four records here show the two schools that follow from that. The German records braise
+pink, and the five records here show the two schools that follow from that. The German records braise
 at **150–160 °C** for 1½–2 hours and treat the joint as a roast that happens to sit in liquid: Brotwein
 calls 58–62 °C "rosa" and 65 °C "gar", while Weidewild insists a Schmorbraten is *durchgegart* and
 quotes the German BfR figure of **70 °C for two minutes**. Brigitte's roe-deer version goes hotter
 still — **200 °C, 180 °C fan, two hours under the lid** — and publishes no core temperature at all.
 The Swedish record (Arla) is a stew rather than a joint: 4 cm cubes, simmered 1½–2 hours until they
-fall apart, with no thermometer anywhere in the method.
+fall apart, with no thermometer anywhere in the method. The Taiwanese record (iCook) is a red-braised
+pot of cut chunks in a soy, bean-paste and rice-wine sauce, boiled 10 minutes and then simmered 1 hour
+on the stove, with no thermometer either.
 
 What the method does to this cut is mechanical. Venison haunch carries little intramuscular fat and a
 lot of collagen around the *semimembranosus* and the shank end; a wet, covered cook at 150–160 °C
@@ -135,7 +138,33 @@ minuter i sin sås innan den skärs.
 
 ---
 
-## Temperature evidence
+### 5. 紅燒鹿肉 (Red-braised venison) (inspired by 泰雅媽媽《哈必瑪蜜》, iCook)
+**Inspired by**: 泰雅媽媽《哈必瑪蜜》 (Atayal mother), iCook 愛料理; https://icook.tw/recipes/279427 (fetched 2026-12-20; published 2018-12-21).
+**Serves**: 4 · **Time**: 90 min
+
+**Tradition**: Taiwanese (Atayal indigenous home cooking) — **Culinary Group A**.
+
+**Temperature guidance** (as the source states it):
+- No oven and no probe temperature; doneness is by time and texture: high boil 10 minutes, then low simmer 1 hour.
+- Its tip says venison takes longer to soften, and that after 1 hour on low heat the pot can be moved to an electric rice cooker (電鍋) for a softer texture.
+
+**Ingredients**
+- 700 g venison (鹿肉), cut into bite-size pieces
+- ½ onion (200 g), 1 carrot (300 g), 70 g spring onion, 1 chilli, 30 g ginger
+- 3 tbsp rice wine (米酒), splashed in while stir-frying
+- Seasoning: 2 tbsp spicy bean paste (辣豆瓣醬, *doubanjiang*), 3 tbsp soy sauce, 1 tbsp vegetarian oyster sauce (素蠔油), 1 tbsp ketchup, water to cover
+
+**Method**
+1. Cut the venison into bite-size pieces and blanch in boiling water to remove blood; drain. Wash and cut the spring onion, ginger, chilli, onion and carrot into pieces (discard the chilli seeds for less heat).
+2. Heat oil in a wok and fry the spring onion, ginger and chilli until fragrant.
+3. Add the onion and fry until fragrant.
+4. Add the venison and stir-fry; splash the rice wine along the edge of the wok, stir about 3 minutes, add the carrot, then add the seasonings in order and stir-fry 1 minute.
+5. Slowly add water until it covers the ingredients; boil over high heat 10 minutes, then turn to low heat and simmer 1 hour. Probe insertion is not described by the source. **Pull temperature: not stated by source.** The source's cue is the 10-minute boil plus 1-hour simmer, and its tip says to braise further in an electric rice cooker (電鍋) for a softer texture.
+6. Final serving temperature: **not stated by source**. Spoon the meat and braising sauce over rice.
+
+---
+
+## Temperature evidence — the consensus gate is not met
 
 | Source | Stated reading | Tradition |
 |---|---|---|
@@ -143,8 +172,15 @@ minuter i sin sås innan den skärs.
 | Weidewild | at least 70 °C for 2 minutes (BfR) | German |
 | Brigitte | none stated; 2 h at 200 °C | German |
 | Arla | none stated; 1½–2 h simmer | Swedish |
+| 泰雅媽媽 (iCook) | none stated; 10 min boil + 1 h low simmer | Taiwanese |
 
-Two published figures 8–12 °C apart, and two records that publish none. The gap is not a disagreement
+This leaf holds five source recipes from four traditions (German, Swedish, Taiwanese). **Two records
+state a core figure** (Brotwein 58–62 °C pink; Weidewild 70 °C for two minutes) and three state none.
+`RECIPE_ANALYSIS_TOR.md` opens `## Temperature consensus` only with at least three numeric sources,
+each giving both a pull step and a numeric final serving temperature; none of the five gives a served
+figure, so the gate stays closed and the figures are recorded here in the sources' own terms.
+
+Two published figures 8–12 °C apart, and three records that publish none. The gap is not a disagreement
 about safety but about what the dish is: Brotwein's 58–62 °C band is a roast that happens to be
 covered, Weidewild's 70 °C is a braise proper. Both are recorded as published.
 
@@ -161,7 +197,45 @@ record here browns hard first and then relies on the sauce for the rest.
 ## Summary
 
 Braised venison haunch is a covered, 150–200 °C cook of 1½–2 hours, browned first, sitting half in
-wine and stock, and served grey rather than pink. Four fetched sources: three German and one Swedish.
-Two publish a figure (58–62 °C pink; 70 °C for two minutes) and two publish none.
+wine and stock, and served grey rather than pink; the East Asian variant simmers cut chunks in a
+soy-and-bean-paste sauce on the stove. Five fetched sources: three German, one Swedish and one
+Taiwanese. Two publish a core figure (58–62 °C pink; 70 °C for two minutes) and three publish none.
 
-> ✅ Collection gate met — four fetched sources (German ×3, Swedish ×1); two publish a target reading and they diverge by 8–12 °C, recorded rather than reconciled. Groups A and C are absent from this leaf.
+## Collection status and search log
+
+- **Rebuilt 2026-12-20.** The leaf held four records (German ×3, Swedish ×1) and lacked
+  `culinary_groups`, a proper temperature-evidence heading and a search log. One full record was added
+  from a fetched page: iCook / 泰雅媽媽《哈必瑪蜜》 (Taiwanese red-braised venison). Earlier records
+  were left as written.
+- **Searched in-language (2026-12-20):** Chinese (`红烧鹿肉 做法`, `鹿肉 炖 做法 下厨房`), Japanese
+  (`鹿肉 煮込み レシピ`), Turkish (`geyik eti yahnisi`, `geyik eti yemeği tarifi`), Arabic
+  (`لحم الغزال طاجين مطبوخ`, `طاجين لحم الغزال بالزيتون`), Persian (`گوشت آهو خورشتی دستور پخت`),
+  Dutch (`hertenstoof recept`), Polish (`pieczeń z jelenia duszona`) and French (`daube de cerf`).
+- **Fetched and read in full (2026-12-20):** icook.tw (record 5); cert-gibier.or.jp recipe 1718
+  (Japanese 鹿肉のやわらか煮込み, read and set aside — its venison is cooked in a pressure cooker for
+  25 minutes and then formed into croquettes, so it belongs to the pressure-cooker method, not to a
+  covered-pot braise).
+- **Examined and not used:** dachu.co 紅燒鹿肉 (Taiwanese recipe aggregator with no named author and
+  no quantities for some minor items); m.xiachufang.com 红焖鹿肉 (anonymous user recipe, quantities not
+  stated in the printed steps); Harvesting Nature and Church Farm Oxford venison tagines (English-language
+  sites, author outside the Moroccan tradition and no core temperature); Turkish, Arabic, Persian, Dutch,
+  Polish and French braised-venison recipes all used beef, lamb or venison pieces with no named author
+  or no quantities — Group C produced no qualifying venison braise.
+- **Culinary groups represented:** A (Taiwanese), B (German) and D (Swedish). **Group C is empty:** the
+  in-language Arabic, Turkish and Persian searches returned no braised venison recipe with a named author
+  and full quantities — a search finding, not a claim about the world.
+- **Searched 2026-12-20 for a served or rested temperature.** None of the five sources states a served
+  figure after resting. **Sources with a core/pull figure:** 2 (Brotwein, Weidewild); **numeric sources:**
+  0 (no served figure). **No `## Temperature consensus` is opened.**
+
+## Open gaps
+
+1. No source in this leaf states a served or rested temperature, so the analysis gate is not met and no
+   temperature consensus can be opened.
+2. The 58–62 °C versus 70 °C split for a braised haunch is still unresolved; no fetched source says
+   which endpoint the dish is meant to reach.
+3. Group C has no record; the in-language Arabic, Turkish and Persian searches returned no qualifying
+   source.
+4. Three of the five records (Brigitte, Arla, iCook) give time and texture only and no internal temperature.
+
+> ✅ Collection gate met — five fetched sources (German ×3, Swedish ×1, Taiwanese ×1); two publish a core reading and they diverge by 8–12 °C, recorded rather than reconciled. Group C is absent from this leaf; analysis gate not met (2 records with a core figure, no served figure). Verified 2026-12-20.
