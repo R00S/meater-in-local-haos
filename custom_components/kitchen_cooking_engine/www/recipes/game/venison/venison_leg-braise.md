@@ -6,6 +6,7 @@ name: Leg × Braise
 category: game
 meat: venison
 cut_type: Venison
+culinary_groups: [B, D]
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 2
@@ -24,7 +25,7 @@ Bräserat hjortlår tar hand om de grövre delarna av bakdelen: bryn bitarna run
 
 ### 1. Rehkeule geschmort (Braised Venison Leg) (inspired by Chefkoch.de)
 **Inspired by**: https://www.chefkoch.de/rezepte/1281101233494814/Rehkeule-geschmort.html  
-**Tradition**: German home cooking — **Culinary Group D** (Scandinavian/Baltic/Slavic/Central European)  
+**Tradition**: German home cooking — **Culinary Group B** (North American/Western/Southern/Central European)  
 **Rating**: 4.9/5 stars (34 reviews) — one of the highest-rated venison recipes on Chefkoch  
 **Serves**: 6 · **Prep**: 45 min · **Cook**: 1 hr 45 min · **Total**: 2 hr 30 min
 
@@ -93,18 +94,160 @@ recipe asks for "at least" that, and the German record above reaches 80–90 °C
 
 ---
 
-> ⚠️ **COLLECTION INCOMPLETE** — 2 of 4–6 required source recipes present.
-> Missing: Culinary Group A (East/South/SE Asian) and Group C (African/Middle Eastern/Caribbean).
-> The Balkan group assignment is a doubt recorded in the cut file, not a settled fact.
+### 3. Aglaé Blin-Gayet — Cuissot de chevreuil à la cuiller (French)
+**Inspired by**: Aglaé Blin-Gayet, Cuisine Actuelle (Prisma Media), "Cuissot de chevreuil à la cuiller"; https://www.cuisineactuelle.fr/recettes/cuissot-de-chevreuil-a-la-cuiller-246059 (fetched 2026-12-20; page updated 15/01/2025)
+**Tradition**: French home cooking — **Culinary Group B** (North American/Western/Southern/Central European)  
+**Serves**: 4 · **Prep**: 30 min (+ 1 h at room temperature) · **Cook**: 6 h over two days (5 h + 1 h) · **Rest**: 5 min listed
 
-## Temperature consensus
+*The title means "spoon-tender venison haunch": a whole 2.8 kg leg cooked in a lidded casserole so
+slowly at 90 °C that it is served with a spoon. The source does not say in words to put the lid on
+the cocotte; commenters on the page say so too. The method is written for two days: cook 5 h, cool,
+chill overnight, then return to a 120 °C oven for 1 h.*
 
-| Source | Country | Oven | Time | Internal |
-|--------|---------|------|------|----------|
+**Ingredients**
+- 1 shortened venison haunch (*cuissot de chevreuil raccourci*), 2.8 kg
+- 4 carrots, 4 onions, 2 garlic cloves
+- 1 tbsp thyme, 1 bay leaf, 1 tbsp oregano
+- 50 cl red wine
+- 2 tbsp oil
+- 1 tbsp redcurrant jelly
+- ½ lemon
+- Salt, cracked black pepper
+
+**Method**
+1. Peel and finely chop the garlic. Mix the thyme, crumbled bay leaf, oregano, cracked pepper and salt. Rub the haunch with the mix and leave it 1 h at room temperature.
+2. Peel and slice the carrots and onions.
+3. Heat the oven to **90 °C** (gas 2/3). Heat the oil in a casserole over medium heat and brown the haunch 10 min, turning. Lift it out.
+4. Discard the fat, add the carrots and onions and cook 3–5 min. Set the haunch back on the vegetable bed. Pour over the wine and enough water that the haunch is immersed to three quarters of its height. Put the casserole in the oven and cook **5 h**, basting regularly. Cool, then keep cold until the next day.
+5. Next day heat the oven to **120 °C** (gas 4). Skim the fat from the juices and return the haunch to the oven for **1 h**.
+6. Lift out the haunch. Boil the juices until syrupy, stir in the redcurrant jelly, adjust the seasoning and finish with a squeeze of lemon. Coat the haunch with the sauce and serve very hot.
+
+**Probe note**: insert the probe into the thickest part of the haunch, clear of the bone, before it
+goes into the oven. **Pull temperature: not stated by source** — the test is the 5 h + 1 h cook at
+90 °C and 120 °C, and the "à la cuiller" result. Final serving temperature: **not stated by source**.
+
+
+---
+
+### 4. Per Morberg — Hjortstek med hasselbackspotatis (Swedish)
+**Inspired by**: Per Morberg, Vinochmatguiden, "Hjortstek med hasselbackspotatis"; https://www.vinochmatguiden.se/skriv-ut/recept/per-morberg/hjortstek-med-hasselbackspotatis (fetched 2026-12-20)
+**Tradition**: Swedish home cooking — **Culinary Group D** (Scandinavian/Baltic/Slavic/Eastern Europe)  
+**Serves**: 6 · **Prep**: not stated · **Cook**: about 2 h on the hob (190 min total with the potatoes) · **Rest**: not stated
+
+*The source uses fallow deer roast (*dovhjortsstek*), 1 kg boneless and tied, cooked in a pot on the
+stove, covered, in red wine and water with juniper and bay, until it yields. The page names the cut
+only as a roast (*stek*), not as a leg; the cut is recorded as the source gives it, and the doubt is
+noted below.*
+
+**Ingredients**
+- 1 kg boneless fallow deer roast (*dovhjortsstek*)
+- Salt and pepper
+- 2 tbsp butter, for frying
+- 1 carrot, 1 yellow onion, 1 piece of celeriac
+- 3 sprigs thyme, 3 dried bay leaves, 8 juniper berries
+- 4 dl red wine, 4 dl water, 1 tbsp tomato purée
+- *Sauce*: 5 dl of the juices from the roast, 2 dl whipping cream, salt and pepper, 1 tbsp blackcurrant or rowanberry jelly to taste
+- *Hasselback potatoes (side)*: 8 medium firm potatoes, 50 g melted butter, 1 tsp salt, 2 tbsp breadcrumbs
+
+**Method**
+1. Tie the roast with kitchen twine and rub it with salt and pepper. Brown it all round in butter in a heavy pot.
+2. Peel and cut the carrot and onion; peel and roughly cut the celeriac. Put them all in the pot with the thyme, bay leaves, juniper berries, red wine and water. Whisk in the tomato purée. Simmer on low heat **under a lid for about 2 h**.
+3. Meanwhile heat the oven to 225 °C and make the hasselback potatoes: peel and slice each potato almost through, set them cut side up in a dish, brush with butter, salt and scatter breadcrumbs; bake about 50 min.
+4. Strain the juices into a saucepan, boil down to 5 dl, add the cream and boil about 10 min more. Season with salt, pepper and a little jelly; thicken with light sauce flour if wanted.
+5. Serve the roast with the sauce, the hasselback potatoes and boiled Brussels sprouts.
+
+**Probe note**: insert the probe into the thickest part of the roast, clear of bone, once it is
+simmering. **Pull temperature: not stated by source** — the cue is the 2 h covered simmer until the
+roast yields. Final serving temperature: **not stated by source**.
+
+
+---
+
+> ✅ **COLLECTION GATE MET** — 4 of 4–6 source recipes present (Germany, UK-published Balkan,
+> France, Sweden), Groups B and D. Missing: Culinary Group A (East/South/SE Asian) and
+> Group C (African/Middle Eastern/Caribbean). The Balkan group assignment is a doubt recorded in the
+> cut file, not a settled fact. The analysis gate is not met (0 numeric sources, no served figure).
+
+## Temperature evidence — the analysis gate is not met
+
+This leaf holds **four sources from four traditions** (Germany, UK-published Balkan, France, Sweden —
+Groups B and D), so the collection gate is satisfied. The analysis gate is not: a numeric source must
+state both a pull temperature and a numeric final serving temperature, and **none of the four does**.
+`## Temperature consensus` therefore stays closed, and what the sources actually say is recorded here
+instead:
+
+| Source | Country | Heat | Time | Internal / serving |
+|--------|---------|------|------|--------------------|
 | Chefkoch (home cook) | Germany | 200 °C then 160 °C, lidded | 1–1.5 h | none stated; about 80–90 °C by inference |
 | Swaledale / *The Balkan Kitchen* | UK-published Balkan | 170 °C fan, lidded | 1–1.25 h, then 15 min open | at least 70 °C |
+| Cuisine Actuelle, Blin-Gayet | France | 90 °C then 120 °C next day, casserole | 5 h + 1 h | not stated |
+| Vinochmatguiden, Morberg | Sweden | hob, low, lidded | about 2 h | not stated |
 
-The two braises differ by 10 °C in oven setting and by about 30 minutes, and only one of them states
-a target. What they agree on is the shape of the cook: brown first, cover, keep the liquid under a
-third of the joint, then uncover at the end. The 70 °C floor is the lower of the two endpoints and
-belongs to the shorter cook; the German leg, cooked longer, passes it well before it is done.
+The four braises disagree on heat in the way a braise always does: three oven recipes set the oven
+at 160–170 °C and at 90–120 °C, the one hob recipe names no number at all, and only one source
+states an internal target (at least 70 °C). They agree on the shape of the cook: brown first, cover,
+sit half to three quarters deep in liquid, then serve when a fork or spoon gives way. The 70 °C
+figure is a tenderness floor for a one-hour braise, and the German leg, cooked longer, reaches it
+well before it is done. No source in this leaf states a final serving temperature, and no
+`recommended_doneness` is claimed.
+
+## What makes this method special
+
+Braising is the only method here that holds the venison leg in liquid for hours, so the tough
+connective tissue around the muscles dissolves into gelatin while the lean meat stays moist under
+the covered pot. The liquid — wine, stock or both — doubles as the sauce, which is why every
+tradition strains and reduces it after cooking. Browning the whole leg first builds a dark crust
+before the steam takes over, and barding or covering protects the surface that sits above the
+liquid. What the cook gives up is a pink centre and a crisp roast crust; what the cook gains is a
+fall-apart joint or spoon-tender stew with a sauce built in the same pot.
+
+## Summary
+
+Braising turns a venison haunch into a covered, wine-and-stock cook of 1 to 6 hours at 90–200 °C. The
+four sources span a German home braise, a Balkan bacon-wrapped haunch, a French two-day spoon-tender
+leg at 90 °C and a Swedish fallow-deer pot roast. Every one browns the meat first, covers the pot,
+sits the meat in liquid and judges the result by give rather than by a number. It suits the leg
+because long wet heat dissolves its connective tissue and the pot makes the sauce; the cook trades
+a pink centre and crisp crust for a yielding joint.
+
+## Collection status and search log
+
+- **Extended 2026-12-20.** The leaf previously held two sources (German, UK-published Balkan) and no
+  `culinary_groups`, search log or Summary. Two sources were added — France and Sweden — so the leaf
+  now holds four sources from four traditions, Groups B and D. The German record's Group label was
+  corrected from D to B (Germany is Central European = Group B under `RESEARCH_PROTOCOL_V2.md`); the
+  Balkan record keeps its recorded doubt. A Dutch *hertenstoof* (Uit Paulines Keuken) was drafted for
+  this pass and then removed: Dutch butchery sources define *hertensukade* / *sukade* as shoulder
+  meat, not leg, so it is not a record for this cut. The Swedish record (Per Morberg) names the cut
+  only as *dovhjortsstek* (fallow deer roast), not as a leg; it is kept as the source gives it and
+  the doubt is recorded here.
+- **Searched in-language:** German ("Rehkeule geschmort", "Rehkeule Rezept"), Swedish ("hjortlår
+  bräserat", "hjortstek med hasselbackspotatis", "hjortstek recept"), Danish ("hjortekølle braiseret",
+  "dyrekølle gryde", "krondyrkølle gryde"), Norwegian ("hjortelår braisert", "hjortelegg"), Finnish
+  ("hirvenpaisti"), French ("cuissot de chevreuil civet", "cuissot de chevreuil à la cuiller"), Dutch
+  ("hertenbout stoofpot", "hertenstoof"), Polish ("udziec jelenia duszony"), Italian ("cosciotto di
+  cervo brasato"), Spanish ("pierna de ciervo guisada"), Chinese ("鹿腿 红烧"), Turkish and Arabic
+  (venison leg stew searches).
+- **Examined and not used:** Danmarks Jægerforbund and danske named outlets carry no braised whole-leg
+  card; **Altomjagt.dk** (*Dyrekølle i ovn*) is open-oven roasting, not braising, and the site states
+  its text is largely AI-assisted; **dk-kogebogen.dk** (*Krondyrkølle i gryde*) and **madabc.dk** are
+  anonymous community cards; **klosterhedensvildt.dk** (*Braiseret krondyr inderlår med kanel og
+  portvin*) is a real Danish braise and states a core of **52–55 °C** after about 35 min at 180 °C, but
+  gives no amounts for the aromatics, butter or seasoning, so it was left out rather than written with
+  missing quantities; its 52–55 °C figure is recorded here as a lead. **zafferanoandco.com** (*Cervo
+  brasato al Barolo*, core 90 °C) names only "Chef Gianluca" with no surname and could not be
+  verified as a human-written source, so it was rejected. **norsktradisjonsmat.no** (*Hjortelegg*),
+  **recipify.com** (Leif Mannerström, *Brässerat hjortlägg*) and **austria.info** (Richard Rauch and
+  Katharina Seiser) use shanks or shoulder, not the whole leg, so they do not file here. The French
+  page's own comments note that the lid and the fate of the vegetables are not stated; the record
+  repeats that uncertainty.
+- **Group coverage:** B (Germany, UK-published Balkan, France) and D (Sweden). Groups A
+  and C absent — in-language searches in Chinese, Turkish and Arabic found only cubed venison
+  home-cooking posts without named authority, no braised leg recipe; recorded as a search finding,
+  not claimed as a wall.
+- **Still owed:** three numeric sources and a served temperature before `## Temperature consensus`
+  can open. The leaf's only target is the 70 °C floor; a source that probes a braised leg and states
+  what it serves at would start the temperature comparison.
+
+> ✅ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (0 numeric sources, no served figure).** Verified 2026-12-20.
+
