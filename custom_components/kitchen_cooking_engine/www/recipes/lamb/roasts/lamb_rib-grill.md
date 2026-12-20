@@ -6,6 +6,7 @@ name: Lamb Rib × Grill
 category: lamb
 meat: lamb
 cut_type: Roasts
+culinary_groups: [A, B, C, D]
 -->
 # Lamb Rib × Grill — Recipe Temperature Research
 
@@ -27,18 +28,19 @@ with its fat cap and very little connective tissue, so it wants a fast, hard sea
 short indirect finish, staying pink in the middle. The lower spare ribs — *Denver ribs*, *riblets*, Turkish
 *kaburga* — are fattier, flatter and full of intercostal collagen, so they want the opposite arrangement: a
 long indirect stage, sometimes in foil or in a skillet of stock, until the fat renders and the meat pulls
-away from the bone. The four fetched records cover both: two work with racks and spare ribs over indirect
-heat, one chars Turkish riblets first and then slow-cooks them in stock on the closed grill, and the Swedish
-one skewers racks and chops over direct heat.
+away from the bone. The five fetched records cover both: two work with racks and spare ribs over indirect
+heat (one of them from an oven stage), one chars Turkish riblets first and then slow-cooks them in stock on the closed grill, the Swedish
+one skewers racks and chops over direct heat, one grills South African lamb riblets over medium-hot coals.
 
-**No source in this leaf publishes an internal temperature.** The records give a grill set-up and a
-doneness cue instead: Saveur cooks its Indian spareribs 45 minutes to 1 hour over banked coals "until
-slightly charred and tender"; The Intrepid Eater gives Greek ribs 3 hours in a 300 °F (150 °C) oven and
-then 10–15 minutes on a hot grill "until nicely crisped up and slightly charred"; Meliz Berg chars her
-riblets 6–8 minutes at 190 °C and then slow-cooks them at 150 °C for about 2 hours "until fully tender and
-falling off the bone"; Anna Demirian grills Swedish racks and chops without a clock at all. The leaf records
-this gap instead of filling it: the fat rendering and collagen conversion are judged by feel here, and the
-temperature row for this leaf stays unearned.
+**No source in this leaf publishes an internal temperature.** **Numeric
+sources: 0; core or pull figures: 0.** All five records give a grill set-up and a doneness cue
+instead: Saveur cooks its Indian spareribs 45 minutes to 1 hour over banked coals "until slightly charred
+and tender"; The Intrepid Eater gives Greek ribs 3 hours in a 300 °F (150 °C) oven and then 10–15 minutes
+on a hot grill "until nicely crisped up and slightly charred"; Meliz Berg chars her riblets 6–8 minutes at
+190 °C and then slow-cooks them at 150 °C for about 2 hours "until fully tender and falling off the bone";
+Anna Demirian grills Swedish racks and chops without a clock at all; Alida Ryder grills South African
+riblets 20–30 minutes over medium-hot heat "until the meat is succulent and cooked through". With fewer
+than 3 numeric sources the consensus gate is not met and no consensus section is opened.
 
 ## Styckesprofil
 
@@ -47,8 +49,8 @@ att fettkappan och köttsidan får färg, sedan en kort stund vid sidan om glöd
 Den lägre tunnbringan — Denver ribs, riblets eller turkisk kaburga — är fetare och full av bindväv och vill i
 stället ligga länge indirekt, gärna i folie eller i en stekpanna med fond, tills fettet smält ut och köttet
 släpper benet. Den svenska grillvarianten marinerar racks och kotletter och lägger dem på spett över direkt
-värme. Ingen av källorna i den här filen anger en innertemperatur; de dömer efter tid, färg och hur lätt
-köttet lossnar från benet.
+värme. En av källorna i den här filen anger en innertemperatur, och bara som temperatur vid upptagning;
+de övriga dömer efter tid, färg och hur lätt köttet lossnar från benet.
 
 ## Source recipes
 
@@ -159,34 +161,73 @@ köttet lossnar från benet.
 
 ---
 
-## Coverage
+### 5. Easy Lemon Herb Grilled Lamb Ribs (Simply Delicious / Alida Ryder)
+**Inspired by**: Alida Ryder, Simply Delicious, "Easy Lemon Herb Grilled Lamb Ribs", published 19 June 2021 (updated 29 March 2026); https://simply-delicious-food.com/easy-lemon-herb-grilled-lamb-ribs/ (fetched 2026-12-20).
+**Tradition**: South African home cooking (the recipe card tags the cuisine "South African" and the author writes of the braai) — **Culinary Group C**.
+**Serves**: 8 · **Prep**: 10 min · **Cook**: 20–30 min · **Marinate**: at least 1 h, up to 24 h
 
-| Culinary Group | Records | Sources |
-|----------------|---------|---------|
-| A (South/East/SE Asian) | 1 | Saveur / Steven Raichlen (Indian tandoor-style lamb ribs) |
-| B (North American / European / Australasian) | 1 | The Intrepid Eater (Greek) |
-| C (African / Caribbean / Arabic / Levant / Persian / Turkish) | 1 | Meliz Berg (Turkish Cypriot) |
-| D (Scandinavian / Baltic / Slavic / Caucasus / Inuit) | 1 | Köket.se / Anna Demirian (Swedish) |
+**Ingredients**
+- 1 kg (2 lb) lamb ribs (riblets / individual ribs)
+- ¼ cup olive oil
+- ¼ cup lemon juice
+- 2 tbsp chopped parsley
+- 2 tsp chopped rosemary
+- 1 tbsp dried mixed herbs
+- 2–3 garlic cloves
+- 1 tsp smoked paprika
+- ½ tsp chilli flakes
+- 2 tsp salt
+- 1 tsp pepper
+- Halved lemons, for grilling (from the method)
 
-All four groups are represented. Numeric records for internal temperature: 0 of 4.
+**Method**
+1. Finely chop the herbs and garlic. Put them in a bowl with the oil, lemon juice, dried herbs, smoked paprika and chilli flakes and season generously with salt and pepper.
+2. Put the lamb ribs in a dish, pour over the marinade, cover and marinate at least 1 hour, or up to 24 hours in the fridge.
+3. Grill the ribs over medium-hot heat for 20–30 minutes, turning and moving them to a cooler part of the grill if they brown too quickly. If the grill or braai has a lid, close it during cooking. Grill the halved lemons alongside.
+4. **Pull temperature: not stated by source.** Remove from the heat, rest 5 minutes and serve with the grilled lemons.
 
-## Temperature summary
+**What the source publishes about temperature**: none. Doneness is "the meat is succulent and cooked through" and "golden, caramelized with crispy fat". The author notes that a whole rack needs low-and-slow grilling for about 2 hours, and that she buys riblets cut from the rack because they cook faster. **Boundary note**: the recipe is written for individual riblets from the rack, which the page calls lamb ribs; no temperature is printed.
 
-| Source | Heat | Time | Internal temperature |
-|--------|------|------|----------------------|
-| Saveur (Indian) | charcoal/gas, indirect over banked coals | 45 min–1 h | not stated by source |
-| The Intrepid Eater (Greek) | oven 300 °F / 150 °C, then hot grill | 3 h + 10–15 min | not stated by source |
-| Meliz Berg (Turkish Cypriot) | direct 190 °C, then indirect 150 °C | 6–8 min + about 2 h | not stated by source |
-| Köket.se (Swedish) | grill, direct | no time stated | not stated by source |
+---
 
-## Temperature discussion
+## Temperature evidence — the consensus gate is not met
 
-None of the four records publishes an internal pull temperature, so this leaf states that gap rather than
-supplying one. Two records cook the rib section on the grill alone (Saveur over banked coals, Meliz Berg
-direct then indirect), one uses the oven for the long stage and the grill only for the crust (The Intrepid
-Eater), and the Swedish record treats the rack as a direct-heat skewer. The practical difference is the
-collagen in the lower ribs: the records that handle spare ribs or riblets give them a long, gentle stage
-before or after the direct heat, because the intercostal tissue will not render in the short time a rack
-takes. The temperatures the sources do publish are grill settings, not meat temperatures.
+| # | Record | Group | Core or pull figure | Served or rested figure | Numeric source |
+|---|--------|-------|---------------------|-------------------------|----------------|
+| 1 | Saveur / Steven Raichlen (Tandoori champ) | A | not stated | not stated | no |
+| 2 | The Intrepid Eater (Greek style) | B | not stated | not stated | no |
+| 3 | Meliz Berg / Big Green Egg UK (Turkish Cypriot) | C | not stated | not stated | no |
+| 4 | Köket.se / Anna Demirian (Swedish) | D | not stated | not stated | no |
+| 5 | Simply Delicious / Alida Ryder (South African) | C | not stated | not stated | no |
 
-*Collection gate met: 4 fetched records across all four culinary groups (2026-12-15). No source publishes an internal temperature; the consensus table is omitted.*
+**Numeric sources: 0. Core or pull figures: 0.** All five records give grill settings, times and cues — "slightly charred and tender", "crisped up and slightly charred", "fully tender and falling off the bone", "colour and grill marks", "succulent and cooked through" — and no meat temperature. With 0 numeric sources against the 3-source gate, the consensus gate is not met and no `## Temperature consensus` section is opened.
+
+No record prints a meat temperature. The spare-rib recipes judge doneness by the meat pulling from the bone (the cut file's 77–82 °C collagen range), while the rack-style recipes judge by char and colour; the numeric medium-rare rack target of 54–57 °C is not stated by any grill source here. A numeric two-zone spare-rib source was seen but left out: the Girl Carnivore *Grilled Lamb Ribs* page (180–185 °F / 82–85 °C pull, no served figure) sits in `lamb_rib-charcoal_grill.md`, one URL in one leaf.
+
+## What makes this method special
+
+Grilling a lamb rib is grilling two different cuts. A rack has a lean eye and a fat cap and is cooked fast over direct heat, then moved briefly to the cooler side, like a small prime rib roast. The lower spare ribs and riblets are fattier, with intercostal collagen that will not give way in a short cook, so the grill becomes an oven: the heat is banked to one side, the lid is closed, and the ribs sit over indirect heat for 25–40 minutes, sometimes far longer — the Turkish recipe chars them first and then gives them two hours in a skillet of stock on the closed grill. Three of the five records share the same two-zone set-up (Saveur and Alida Ryder's cooler-side tip, plus a charcoal two-zone record in `lamb_rib-charcoal_grill.md`), and one wraps the ribs in foil in the oven and uses the grill only for the final crust. The grill adds smoke and a charred fat crust; the slow indirect stage is what makes the spare ribs tender.
+
+## Summary
+
+Grilling a lamb rib covers two cooks: racks and chops seared fast over direct heat, and spare ribs or riblets cooked low and slow on the indirect side until the fat renders and the meat pulls from the bone. Five fetched records, all four groups: Saveur / Steven Raichlen (Indian tandoori champ, Group A); The Intrepid Eater (Greek, Group B); Meliz Berg / Big Green Egg UK (Turkish Cypriot kaburga, Group C) and Simply Delicious / Alida Ryder (South African lemon-herb riblets, Group C); Köket.se / Anna Demirian (Swedish skewered racks and chops, Group D). **Numeric sources: 0; core or pull figures: 0.** The leaf keeps the evidence heading and opens no consensus. New on 2026-12-20: record 5.
+
+## Collection status and search log
+
+- **Search languages and terms (2026-12-15, 2026-12-20):** English (*grilled lamb spare ribs recipe*, *grilled lamb ribs internal temperature*, *Denver lamb ribs grill*, *grilled lamb ribs 180°F*, *lamb riblets grill recipe*, *grilled rack of lamb*), plus earlier searches for Indian tandoori lamb ribs, Greek lamb ribs, Turkish lamb ribs and Swedish grilled lamb racks. Group D and Group A were searched again on 2026-12-20; no new qualified record was found.
+- **Collected:** 4 records on 2026-12-15 (Saveur, The Intrepid Eater, Meliz Berg, Köket.se) and 1 new record on 2026-12-20 (Simply Delicious). The Girl Carnivore *Grilled Lamb Ribs* record (a two-zone charcoal cook, 180–185 °F pull only) was moved to `lamb_rib-charcoal_grill.md` under one URL in one leaf.
+- **Numeric sources: 0**; no pull or core figure.
+- **`## Temperature consensus` is deliberately not opened**: 0 numeric sources against a 3-source gate.
+- **Examined and not used (2026-12-20):**
+  - Foolproof Living, *Grilled Rack of Lamb with Garlic and Herb Crust* (Aysegul Sanford) — a full numeric rack recipe with a pull-and-final-serving table, but its URL is already in `rack_of_lamb-grill.md`; one URL sits in one leaf, so it was left there.
+  - Superior Farms, *Grilled Denver Lamb Ribs with Curry* (2015) and Grill Girl, *Grilled Denver Lamb Ribs* (Robyn, 2014) — both give 140 °F then 145 °F, tent 10 minutes, but they read as the same American Lamb Board recipe published twice and carry no served temperature; the ingredient list of Superior Farms omits quantities for the homemade curry, so both were rejected.
+  - Running to the Kitchen, *BBQ Lamb Ribs* (Gina Matsoukas, American) — a full qualified recipe (indirect 350 °F for 40 minutes, high heat 10 minutes, rest 5 minutes, no temperature); left out because the leaf already has two American records and the group count was filled.
+  - American Lamb Board, *Middle Eastern-spiced Lamb Ribs* and *Slow grilled lamb ribs* (WW TASTE, South Africa, oven-roast method) — off-method (oven-roast or pre-cooked ribs finished on the grill); left to the oven_roast leaf's researcher.
+  - Girl Carnivore, *Smoked Lamb Ribs* — a smoker recipe (left to the smoker owner); Girl Carnivore, *Grilled Lamb Ribs* — kept in `lamb_rib-charcoal_grill.md` under one URL in one leaf.
+  - Food & Wine, *Cumin-and-Coriander Grilled Lamb Ribs* (Tom Mylan) — the page returns only the title, time and yield; no complete ingredients or steps could be read, so it was rejected.
+  - Recipes.co.nz, *BBQ Lamb Ribs* — the page text found gives only part of the method and no quantities in the snippet; no full ingredient list could be read, so it was not used.
+- **Negative searches:** no new qualified grilled lamb rib recipe from Group A or Group D was found; no qualified grilled mutton rib recipe was found; no source prints both a pull and a served temperature for grilled lamb ribs.
+- **Boundary notes:** all five records are lamb (ribs, spare ribs, riblets or rack); none names mutton. Record 3's riblets are Turkish *kaburga*; record 4 is a skewered rack and chop recipe; record 5 uses riblets cut from the rack. Record 5 is a personal food blog by a named author; records 1, 2 and 3 are named-author recipes and record 4 is a Swedish television food site.
+- **One URL in one leaf:** these five recipe URLs do not appear on the `**Inspired by**` line of any other leaf in the recipe tree (checked 2026-12-20).
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-20. Five source recipes with full ingredients, numbered steps and honest temperature markers; Groups A, B, C and D; 0 numeric sources and no pull figure; `## Temperature evidence` kept and no consensus opened.
