@@ -1,0 +1,67 @@
+# Training config for openWakeWord train.py
+# Model: "Hey Buffy"
+# Run from a machine/Colab with openwakeword installed (see hey_buffy_training.ipynb).
+
+model_name: "hey_buffy"
+
+target_phrase:
+  - "hey buffy"
+
+# Phrases that sound close to "hey buffy" but must not trigger.
+custom_negative_phrases:
+  - "hey buddy"
+  - "hey bobby"
+  - "hey baby"
+  - "hey barbie"
+  - "hey fluffy"
+  - "hey muffin"
+  - "hey puppy"
+  - "hey daffy"
+  - "hey puffy"
+  - "buffy"
+  - "buffet"
+  - "hey lucky"
+
+# Positives. The openWakeWord config recommends at least 20,000; raise to 50,000+
+# if the first model misses too often.
+n_samples: 20000
+n_samples_val: 2000
+
+tts_batch_size: 50
+augmentation_batch_size: 16
+
+piper_sample_generator_path: "./piper-sample-generator"
+output_dir: "./hey_buffy_model"
+
+rir_paths:
+  - "./mit_rirs"
+background_paths:
+  - "./audioset_16k"
+  - "./fma"
+background_paths_duplication_rate:
+  - 1
+  - 1
+
+# ~11 hours of speech/noise/music features for false-positive validation
+false_positive_validation_data_path: "./validation_set_features.npy"
+augmentation_rounds: 1
+
+# ~2,000 hours of pre-computed negatives
+feature_data_files:
+  "ACAV100M_sample": "./openwakeword_features_ACAV100M_2000_hrs_16bit.npy"
+
+batch_n_per_class:
+  "ACAV100M_sample": 1024
+  "adversarial_negative": 50
+  "positive": 50
+
+model_type: "dnn"
+layer_size: 32
+
+steps: 30000
+max_negative_weight: 1500
+target_false_positives_per_hour: 0.2
+
+# Metrics the notebook uses for early stopping (see official notebook).
+target_accuracy: 0.7
+target_recall: 0.5
