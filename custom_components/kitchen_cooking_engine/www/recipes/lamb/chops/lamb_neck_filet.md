@@ -120,7 +120,7 @@ Only `pan_sear` holds a numeric source: the Greek souvlaki pulls at 58 °C (136 
 
 | Item | Value |
 |---|---|
-| Reviewer sign-off | Withheld at round 3 — one small timing text fix applied after round 3 (2026-12-20); no round 4 per the 3-round limit |
+| Reviewer sign-off | Signed off — round 4 (2026-12-20) |
 
 ## Names for this cut in other languages — reference index
 
