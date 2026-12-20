@@ -7,14 +7,24 @@ name_da: Fårekotelet
 category: lamb
 meat: mutton
 cut_type: Chops
+culinary_groups: [A, B, C, D]
 usda_safe_c: 63
 usda_safe_f: 145
 recommended_doneness: medium_rare
 methods:
+- air_fryer
 - braise
+- charcoal_grill
 - grill
+- oven_bake
+- oven_broil
 - oven_roast
+- pan_fry
 - pan_sear
+- pressure_cooker
+- simmer
+- slow_cooker
+- smoker
 - sous_vide
 doneness:
 - name: rare
@@ -58,8 +68,8 @@ doneness:
   max_c: 77
   max_f: 170
   usda_safe: true
-cooking_methods_researched: 1 # Surveyed 2026-12-05, again 2026-12-06, and a third time 2026-12-06 in English, French, Danish, Norwegian, Swedish, Turkish, Moroccan French, Hindi/Urdu, Tamil, Georgian, Finnish, Russian and Icelandic. Five methods registered with a leaf each (braise, grill, oven_roast, pan_sear, sous_vide); the third pass added no method, only sources: a Swedish industry card in pan_sear and an Italian card in oven_roast. Confirmed but unregistered: charcoal/braai (South African braai culture; no fetched recipe), and pressure-cooking, which is stored inside the braise leaf because both Indian sources use a pressure cooker for the chop rather than as a separate method. Swedish *bräsera* is confirmed for this cut by Svenskt Kött's cutting page ("kan även bräseras i vin") but no published Swedish braised-chop recipe exists in what those searches returned, so the braise leaf's Group D row stays open.
-quality_assessed: 2026-12-05
+cooking_methods_researched: 1 # Surveyed 2026-12-05 and 2026-12-06, then swept 2026-12-20 in English, Swedish, Danish, Norwegian, Finnish, Icelandic, French, German, Italian, Greek, Turkish, Moroccan French, Arabic, Persian, Hindi/Urdu, Tamil, Russian and Afrikaans against the sibling lamb method list (air-fryer, boil, charcoal-grill, oven-bake, oven-broil, pan-fry, poach, pressure-cooker, saute, simmer, slow-cooker, smoker, steam). Fourteen methods registered with a leaf each: the five earlier ones (braise, grill, oven_roast, pan_sear, sous_vide) plus air_fryer, charcoal_grill, oven_bake, oven_broil, pan_fry, pressure_cooker, simmer, slow_cooker and smoker. Confirmed but unregistered: charcoal/braai is now registered as `charcoal_grill` (South African braai chop records found); pressure-cooking is now its own `pressure_cooker` leaf. No qualified recipe found for boil, saute, poach or steam; the cut states this plainly.
+quality_assessed: 2026-12-20
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
@@ -85,12 +95,12 @@ Fårkotlett skärs av revbenen eller ryggen på ett får som är äldre än ett 
 ### Jaffna-style grilled mutton chops (Sri Lankan Tamil, Cynthia Shanmugalingam)
 **Source**: Great British Chefs; https://www.greatbritishchefs.com/recipes/jaffna-grilled-mutton-chops-recipe (fetched 2026-12-05) · **Serves** 2
 Chops rubbed with a house-roasted Jaffna curry powder and grilled 10 minutes under radiant heat, rested
-10 minutes — the northern Tamil reading of the cut, and the only Group A card among these four.
+10 minutes — the northern Tamil reading of the cut, and a Group A card.
 
 ### Mutton chaap (Mughlai, Ruby Pathak / Archana's Kitchen)
 **Source**: archanaskitchen.com; https://www.archanaskitchen.com/recipe/mutton-chaap-recipe (fetched 2026-12-05) · **Serves** 2–3
 Ribs marinated two hours in curd and warm spices, then pressure-cooked with browned onions until the
-meat leaves the bone — restaurant Mughlai cooking, where the chop is braised rather than grilled.
+meat leaves the bone — restaurant Mughlai cooking, where the chop is pressure-cooked rather than grilled.
 
 ### Double-cut roasted lamb chops (American, Chef Martin / ThermoWorks)
 **Source**: thermoworks.com; https://www.thermoworks.com/blogs/thermoblog/lamb-chops-recipe (fetched 2026-12-05) · **Serves** 4
@@ -103,15 +113,52 @@ final targets.
 French-trimmed mutton loin chops fried hard for 10 minutes and rested 5, served with a cavolo nero
 dressing — the pan method the cut's British tradition keeps.
 
+## Summary
+
+Fourteen leaves now record 82 source recipes across Culinary Groups A, B, C and D, and every leaf holds at least four qualified records. The methods fall into three families. The **hot and dry** methods are pan_sear (9), grill (8), charcoal_grill (4), oven_roast (10), oven_broil (5), pan_fry (5) and air_fryer (4): the chop browns on both faces or under fierce heat and is stopped at a probe target. The **sweated and gentle** methods are sous_vide (7), oven_bake (5), smoker (4), braise (7), simmer (5), slow_cooker (4) and pressure_cooker (5): the chop cooks in a bath, a covered oven, smoke, a liquid or a sealed pot, and the cook gives up the hard crust or uses a final sear to get it back. Three leaves reach the three-source consensus gate under the pull-plus-served rule: oven_roast (4 numeric sources), grill (3) and pan_sear (3). The other eleven leaves keep `## Temperature evidence — the consensus gate is not met`; no figure is averaged. `boil`, `saute`, `poach` and `steam` were searched and no qualified mutton or lamb chop recipe was found. `cooking_methods_researched: 1`.
+
+**Numeric convention.** For this cut a numeric source states a pull (or core-check) figure and a separate final or served temperature. A single pull, core or bath figure without a served figure is recorded as a source with a pull/core or bath figure, not a numeric source. Under this convention grill holds three numeric sources (one of them, GrillinFools, states the same 125 °F as pull and as serving), oven_roast four, and pan_sear three; smoker and air_fryer hold one each, and the remaining leaves hold core, pull or bath figures only or none.
+
+## Temperature evidence
+
+| Leaf | Records | Groups | Numeric sources (pull + served) | Sources with a pull/core or bath figure | Stated targets | Served figure |
+|---|---|---|---|---|---|---|
+| Air Fryer | 4 | B | 1 | 4 | core 130–145 °F (54–63 °C) | 145 °F (63 °C) after 5 min rest for one record |
+| Braise | 7 | A, B, C, D | 0 | 0 | none stated | none stated |
+| Charcoal Grill | 4 | B, C | 0 | 1 | core about 120 °F rare, 130 °F medium (one record) | none stated |
+| Grill | 8 | A, B, C, D | 3 | 6 | pull 49–60 °C (120–140 °F) | 52–63 °C (125–145 °F) band, three records |
+| Oven Bake | 5 | A, B, D | 0 | 1 | core 120–125 °F (49–52 °C) | none stated |
+| Oven Broil | 5 | B | 0 | 1 | pull 135 °F medium rare, 145 °F medium | none stated |
+| Oven Roast | 10 | A, B, C, D | 4 | 7 | pull 41–57 °C (105–135 °F); Turkish pull 57–60 °C | 56–63 °C (132–145 °F) band, four records |
+| Pan Fry | 5 | B, D | 0 | 2 | core 130–145 °F (54–63 °C) | none stated |
+| Pan Sear | 9 | A, B, C, D | 3 | 5 | pull 52–57 °C (125–135 °F); core 62–63 °C | 57–63 °C (135–145 °F) band after 3–5 min rest, three records |
+| Pressure Cooker | 5 | A, B | 0 | 0 | none stated | none stated |
+| Simmer | 5 | A, B, C | 0 | 0 | none stated | none stated |
+| Slow Cooker | 4 | B | 0 | 0 | none stated | none stated |
+| Smoker | 4 | B | 1 | 4 | pull 120–135 °F (49–57 °C) | about 140 °F (60 °C) after 5 min rest for one record |
+| Sous Vide | 7 | A, B, C, D | 0 | 7 (bath) | bath 55–56.7 °C (130–134 °F), 0.5–4 h | none stated |
+
+**Oven roast** opens a `## Temperature consensus`: four American records pair a pull with a served or rested figure — Chef Martin 49 → 56 °C, Chef Fausett 135 → 145 °F, Feifer 115 → 132 °F and Savory Thoughts 135 → 145 °F; the pull band is 105–135 °F (41–57 °C) and the final band 132–145 °F (56–63 °C). **Grill** opens consensus on three Group B records — GrillinFools 125 °F pull and about 125 °F serving (the same figure), Craft Beering 120–125 → 125–130 °F, and How To Feed A Loon about 140 → 145 °F; pull band 49–60 °C (120–140 °F), served band 52–63 °C (125–145 °F). **Pan sear** opens consensus on three records — Krumpli 52–54 → 57–60 °C, Savor the Best 125 → 135 °F and The Mediterranean Dish 135 °F → 140–145 °F; pull band 52–57 °C (125–135 °F), post-rest band 57–63 °C (135–145 °F). Smoker and air_fryer each hold one numeric source (Mad Backyard 135 → about 140 °F after rest; RecipeTeacher 135 → 145 °F), below the gate. The seven sous-vide records state a bath only; braise, simmer, pressure_cooker and slow_cooker state no temperature figure at all; charcoal_grill, oven_bake, oven_broil and pan_fry give one or two core or pull figures only. The smoke record Vindulge gives 120 °F pulled and 125 °F after the sear, not a served figure. No figure is averaged and no figure was invented.
+
 ## Research files by cooking method
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Pan Sear | `mutton_chop-pan_sear.md` | 5 sources — GB, AU, IN (Tamil Nadu), NO, SE; groups A, B, D; one numeric source (the Australian table); the Swedish card adds the publisher's cut-temperature convention, not a figure of its own |
-| Grill | `mutton_chop-grill.md` | 5 sources — LK (Sri Lankan Tamil), US, MA, DK, NO; groups A, B, C, D; no numeric source |
-| Oven Roast | `mutton_chop-oven_roast.md` | 5 sources — US, TR, SE, IN, IT; groups A, B, C, D; 1 numeric source (pull-and-served pair) |
-| Braise | `mutton_chop-braise.md` | 4 sources — IN (Mughlai), PK, IE, MA; groups A, B, C; Group D still absent, no numeric source |
-| Sous Vide | `mutton_chop-sous_vide.md` | 4 sources — US, FR, GB, DK; groups B, D; no numeric source (a bath is not a pull-and-served pair) |
+| Air Fryer | `mutton_chop-air_fryer.md` | ✅ 4 sources (American ×4 = B), **Group B only**, 4 core/pull figures (130–145 °F), 1 numeric source (135 → 145 °F) — collection floor met, `## Temperature evidence`, no consensus (2026-12-20) |
+| Braise | `mutton_chop-braise.md` | ✅ 7 sources (Pakistani A ×1, Irish and Australian ×3 = B, Moroccan C ×1, Danish D ×1), Groups A–D, 0 numeric sources — collection floor met, `## Temperature evidence`, no consensus (2026-12-20) |
+| Charcoal Grill | `mutton_chop-charcoal_grill.md` | ✅ 4 sources (American ×1 = B; South African ×3 = C), Groups B, C, 1 core figure (about 120 °F rare, 130 °F medium), 0 numeric sources — collection floor met, `## Temperature evidence`, no consensus (2026-12-20) |
+| Grill | `mutton_chop-grill.md` | ✅ 8 sources (Sri Lankan Tamil A ×1, American ×4 including one Greek-American = B, Moroccan C ×1, Danish and Norwegian = D), Groups A–D, **3 numeric sources** (consensus opened) plus 3 pull-only and 2 no-figure records (2026-12-20) |
+| Oven Bake | `mutton_chop-oven_bake.md` | ✅ 5 sources (Pakistani A ×1; British, Greek and New Zealand = B; Danish D ×1), Groups A, B, D, **Group C absent**, 1 core figure (120–125 °F), 0 numeric sources — collection floor met, `## Temperature evidence`, no consensus (2026-12-20) |
+| Oven Broil | `mutton_chop-oven_broil.md` | ✅ 5 sources (American ×5 = B), **Group B only**, 1 core/pull record (135 °F medium rare, 145 °F medium), 0 numeric sources — collection floor met, `## Temperature evidence`, no consensus (2026-12-20) |
+| Oven Roast | `mutton_chop-oven_roast.md` | ✅ 10 sources (Indian A ×1; American ×5, Italian and Greek = B; Turkish C ×1; Swedish D ×1), Groups A–D, **4 numeric sources** (consensus opened) plus 3 core/pull-only and 3 no-figure records (2026-12-20) |
+| Pan Fry | `mutton_chop-pan_fry.md` | ✅ 5 sources (Icelandic-tradition D ×1; Italian-Tuscan and American ×3 = B), Groups B, D, 2 core figures (130–145 °F), 0 numeric sources — collection floor met, `## Temperature evidence`, no consensus (2026-12-20) |
+| Pan Sear | `mutton_chop-pan_sear.md` | ✅ 9 sources (Tamil Nadu A ×1; British ×2, Australian, Greek and American = B; Lebanese C ×1; Norwegian and Swedish = D), Groups A–D, **3 numeric sources** (consensus opened) plus 1 pull-only and 1 core-only record (2026-12-20) |
+| Pressure Cooker | `mutton_chop-pressure_cooker.md` | ✅ 5 sources (Indian ×4 = A; American French-style = B), Groups A, B, 0 numeric sources — collection floor met, `## Temperature evidence`, no consensus (2026-12-20) |
+| Simmer | `mutton_chop-simmer.md` | ✅ 5 sources (Pakistani ×2 = A; Australian ×1 = B; Caribbean and South African = C), Groups A, B, C, 0 numeric sources — collection floor met, `## Temperature evidence`, no consensus (2026-12-20) |
+| Slow Cooker | `mutton_chop-slow_cooker.md` | ✅ 4 sources (Australian ×3, American ×1 = B), **Group B only**, 0 numeric sources — collection floor met, `## Temperature evidence`, no consensus (2026-12-20) |
+| Smoker | `mutton_chop-smoker.md` | ✅ 4 sources (American ×4 = B), **Group B only**, 4 pull/core figures (120–135 °F), 1 numeric source (135 → about 140 °F) — collection floor met, `## Temperature evidence`, no consensus (2026-12-20) |
+| Sous Vide | `mutton_chop-sous_vide.md` | ✅ 7 sources (Indian-spiced American chef A ×1; American ×2 (one Armenian-inspired), French and British = B; Moroccan-spiced C ×1; Danish D ×1), Groups A–D, 7 bath figures (55–56.7 °C), 0 numeric sources — collection floor met, `## Temperature evidence`, no consensus (2026-12-20) |
+| Reviewer sign-off | Signed off — round 2 (2026-12-20) | |
 
 ## Names for this cut in other languages — reference index
 
@@ -124,32 +171,33 @@ dressing — the pan method the cut's British tradition keeps.
 | D | Danish | lammekotelet | Madens Verden, FAQ: "Lammekoteletter sidder på ryggen af lammet … de skæres typisk fra sadelstykket … nemlig rygkoteletter og koteletter af lammekam" (read 2026-12-06) | comparator |
 | D | Danish | lammekotelet | Lurpak recipe title "Lammekoteletter", chops about 2.5 cm thick fried 3 minutes a side until pink in the middle | comparator |
 | C | Turkish | kuzu pirzola | Cooking Gorgeous: "Pirzola is the Turkish word for a chop, usually a lamb rib chop… Firinda means in the oven" | named comparator |
+| D | Danish | langtidsbraiserede lammekoteletter | Viretta recipe title, "Langtidsbraiserede lammekoteletter" — chops from neck or shoulder braised low and covered in a cast-iron pot for about 2 h (read 2026-12-20) | comparator |
+| D | Swedish | lammkotletter med ugnsbakade grönsaker | Coop recipe title, "Lammkotletter med ugnsbakade grönsaker" — lamb chops baked at 225 °C for 15–20 minutes on a vegetable gratin (read 2026-12-20) | comparator |
 | B | Greek | paidakia | My Greek Dish recipe title "Greek Lamb Chops with Roast Potatoes (Paidakia)" — the page was not read in full in this pass | unverified |
 
 The index is the search key for the next pass, not a claim of anatomical equivalence. German *Hammelkotelett* was used as a search term but no fetched source this pass defined it, so it is not listed. Norwegian and Danish *lammekotelett* name the lamb chop of the same position; neither source distinguishes mutton, and the Swedish *fårkotlett* is the name this project uses for the older animal's chop.
 
+## Method sweep (2026-12-20)
+
+- **Confirmed and added this pass:** `air_fryer` (4 records), `charcoal_grill` (4), `oven_bake` (5), `oven_broil` (5), `pan_fry` (5), `pressure_cooker` (5), `simmer` (5), `slow_cooker` (4) and `smoker` (4). The cut's earlier note that charcoal/braai was confirmed but unregistered is now closed: South African braai chop recipes were fetched and `charcoal_grill` has its own leaf. The pressure-cooked chop formerly stored inside the braise leaf (Archana's Kitchen mutton chaap) moved to the new `pressure_cooker` leaf.
+- **Existing leaves improved:** braise 4 → 7 (Group D filled by a Danish covered-pot recipe), grill 5 → 8 (consensus opened), oven_roast 5 → 10 (consensus opened), pan_sear 5 → 9 (Group C filled, consensus opened), sous_vide 4 → 7.
+- **Asked, no qualified source, no leaf:** `boil` (no qualified boiled mutton or lamb chop recipe), `saute` (one qualified lead, Dish NZ's ras el hanout chops, overlaps `pan_sear` and is below the floor), `poach` (no qualified poached chop recipe; the poached results were shoulder, leg or whole leg), `steam` (no qualified steamed chop recipe; kfoods' "Steamed Mutton Chops" is a foil-wrapped oven bake, filed in `oven_bake`).
+- **Negative searches:** no qualified source was found for air_fryer, oven_broil, slow_cooker and smoker Groups other than B; charcoal_grill, pan_fry and pressure_cooker Groups C or D (and charcoal_grill Group A); oven_bake Group C; simmer Group D; oven_roast, grill, pan_sear, braise and sous_vide hold all four groups. No mutton-specific record was found for air_fryer, oven_broil, slow_cooker, smoker or sous_vide; most records are lamb chops of the same position with boundary notes. The method sweep is complete, so `cooking_methods_researched: 1`.
+
+## What this pass changed (2026-12-20)
+
+- Rebuilt the cut file: added `culinary_groups`, `## Summary`, the 14-row `## Temperature evidence` table, the 14-leaf status table with a reviewer row, the method sweep note, this pass summary and rewritten Open gaps; `quality_assessed: 2026-12-20`; `cooking_methods_researched: 1` with a current comment. `## Styckesprofil` is unchanged.
+- Grew the cut from 5 leaves and 23 records to 14 leaves and 82 records; 59 new full records were fetched and read on 2026-12-20, and the 23 earlier records were kept.
+- Rebuilt the five existing leaves to the current structure (Summary, What makes this method special, temperature section, search log, closing conformance marker) and labelled every record's tradition and culinary group.
+- Opened `## Temperature consensus` in oven_roast, grill and pan_sear only; no consensus is opened in the other eleven leaves.
+
 ## Open gaps
 
-### Improvement priorities
-
-1. **No leaf holds three numeric sources**, so no temperature consensus table can be opened on this
-   cut. What the leaves need is a tradition whose recipe states both a pull and a rested serving
-   temperature; of the twelve traditions now fetched across the five leaves, exactly one (the
-   American steakhouse card in `oven_roast`, 120 → 132 °F) states both. The French-language
-   candidates found in the 2026-12-06 pass were a rack rather than a chop (Viande Suisse, 54 →
-   60 °C), an unattributed site with the right numbers (recettescarnees.com, 57 → 60 °C — rejected
-   because nobody is named behind it) and a magazine recipe with no figure at all (Cuisine
-   Actuelle). A named French or Swiss **chop** card carrying both figures is the highest-value
-   document this cut could gain, and it is a specific enough target to search for again.
-2. **Group D in the braise leaf is the thinnest row left, and three more languages have now been
-   tried for it.** Danish and Norwegian braised chops are published as oven bakes with vegetables;
-   the one covered-pot Nordic card that was fetchable sits on an anonymous community site, which
-   the source rules exclude. The 2026-12-06 pass added Finnish (Yhteishyvä's *Karitsanpotkat
-   padassa*, Maku's *Haudutetut karitsanpotkat* — both **shanks**), Russian (arborio.ru's braised
-   **ribs**, gastronom.ru's Uzbek kazan-kabob of rib meat, vkusnyblog's **shanks**) and Icelandic
-   searches, and every one of them braises a different piece of the animal. Svenskt Kött confirms
-   in print that this cut *can* be braised in wine, which makes the gap a publishing gap rather
-   than a culinary one: the tradition braises the chop, it just does not put it on a recipe page.
-3. **Confirmed but unregistered: charcoal/braai chop.** South African braai culture is documented in editorial surveys but no fetched recipe exists yet; a real one would add Group C to the grill leaf and settle whether `charcoal_grill` deserves its own method rather than being stored under `grill`.
-4. **Pressure-cooked chop is stored inside the braise leaf**, not as its own method: both Indian sources reach the braise by pressure cooker, and a separate leaf would have to draw four sources from one national tradition.
-5. The Swedish profile states no degree, which is correct: no fetched source gives a Swedish recommendation for mutton, and the frontmatter's USDA values are not Swedish figures.
+1. **Three leaves reach the consensus gate, eleven do not.** Oven_roast (4 numeric), grill (3) and pan_sear (3) open consensus; smoker and air_fryer hold one numeric source each and stay closed. The grill consensus counts GrillinFools, which states 125 °F as both the pull and the serving; the smoker numeric rests on Mad Backyard's "rise about 5 °F more while resting" to about 140 °F. If a Reviewer rejects either reading, that leaf falls further below the gate. No numeric source exists in braise, simmer, pressure_cooker, slow_cooker or sous_vide, and charcoal_grill, oven_bake, oven_broil and pan_fry give core or pull figures only. A named French or Swiss chop card carrying pull and served figures remains the highest-value document this cut could gain.
+2. **Asked methods with no leaf:** `boil`, `saute`, `poach` and `steam`. No qualified recipe was found in any of them; the search logs name the rejected leads. The single `saute` lead (Dish NZ) belongs to the `pan_sear` technique.
+3. **Group coverage is uneven.** Braise, grill, oven_roast, pan_sear and sous_vide hold all four culinary groups. Air_fryer, oven_broil, slow_cooker and smoker are Group B only; charcoal_grill is B and C; pan_fry is B and D; pressure_cooker is A and B; simmer is A, B and C; oven_bake is A, B and D (no Group C).
+4. **Most records are lamb chops of the same position, not mutton.** True mutton or older-animal records include the Jaffna mutton chop, GrillinFools' mutton chops, the Woolworths TASTE braaied mutton chops, kfoods' mutton chops, Archana's Kitchen mutton chaap, Sumayya Usmani's mutton chop karhai and the Tamil Nadu Arcot mutton chops. The other leaves carry boundary notes. No mutton-specific record was found for air_fryer, oven_broil, slow_cooker, smoker or sous_vide.
+5. **Group D in braise is filled but thin.** One Danish covered-pot recipe (Viretta) now sits in braise; earlier Finnish, Norwegian and Russian searches found shanks or baked chops, not braised chops. Group D elsewhere rests on Danish, Norwegian and Swedish lamb chop cards.
+6. **One old URL overlap is left as it was.** The grill record from madensverden.dk (fetched 2026-12-06, before this pass) also appears in two `lamb/chops` leaves. It was not created this pass and is kept under the trust rule; the 2026-12-20 work has one URL in one leaf.
+7. **Boundary labels to check.** The sous-vide leaf labels the Madras-spiced American chef as Group A and the Moroccan-spiced Anova chef as Group C, both with boundary notes; the smoker numeric and the grill same-figure pull/serving record are flagged above.
+8. The Swedish profile states no degree, which is correct: no fetched source gives a Swedish recommendation for mutton, and the frontmatter's USDA values are not Swedish figures.

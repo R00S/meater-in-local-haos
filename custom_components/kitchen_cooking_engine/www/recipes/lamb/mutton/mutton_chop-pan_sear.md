@@ -6,6 +6,7 @@ name: Mutton Chop × Pan Sear
 category: lamb
 meat: mutton
 cut_type: Chops
+culinary_groups: [A, B, C, D]
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
@@ -25,7 +26,9 @@ carryover_temp_c: 3
 
 ## Cut profile
 
-Pan searing cooks a mutton chop in a film of hot fat on a thick base, so the whole lower face of the chop is in contact with metal at 180–200 °C while the upper face is exposed to air — the driest, fastest browning of any stovetop method. On mutton that contact matters more than on lamb: the fat seam is harder and needs to be stood on its edge first so it renders before the lean eye is overdone, which is why the traditions in this leaf either cut a nick in the fat band or start the chop fat-side down. The pan also traps the browned butter and meat juices that become the sauce, and every source here builds something in them — a rosemary gravy, a mustard butter, a reduced yoghurt sauce, mustard and sage. The chop is thin and the pan is hot, so carryover is small but not negligible, around 3 °C in five minutes. Probe the thickest part of the eye from the side, halfway between bone and surface, and never into the fat band.
+Pan searing cooks a mutton chop in a film of hot fat on a thick base, so the whole lower face of the chop is in contact with metal at 180–200 °C while the upper face is exposed to air — the driest, fastest browning of any stovetop method. On mutton that contact matters more than on lamb: the fat seam is harder and needs to be stood on its edge first so it renders before the lean eye is overdone, which is why the traditions in this leaf either cut a nick in the fat band or start the chop fat-side down. The pan also traps the browned butter and meat juices that become the sauce, and most sources here build something in them — a rosemary gravy, a mustard butter, a port sauce, or the reduced cooking liquid from a pressure-cooked chop — while the Swedish and Lebanese cards serve the chops with simple accompaniments instead. The chop is thin and the pan is hot, so carryover is small but not negligible: the sources of the 2026-12-20 pass put it at 3–5 °C over 2–5 minutes. Probe the thickest part of the eye from the side, halfway between bone and surface, and never into the fat band.
+
+Four recipes added on 2026-12-20 widen the leaf: Greek pan-seared rib chops with a feta-mint sauce by Marilena Leavitt (The Mediterranean Dish), British double loin Barnsley chops with a port sauce by Brian Jones (Krumpli), an American garlic-herb seared loin chop with pan gravy by Pat Nyswonger (Savor the Best), and Lebanese chops with a dried-mint dry rub by Maureen Abood. The Greek, British and American cards each state a pull figure and an after-rest figure and set the leaf's temperature consensus; the Lebanese card gives a single core figure. The Barnsley chop is a thick double loin chop and the other three new cards use lamb rib or loin chops, all kept with a boundary note.
 
 ## Styckesprofil
 
@@ -175,42 +178,137 @@ Fårkotlett i panna ska stekas hårt och snabbt: lägg kotletten på fettkanten 
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+### 6. Marilena Leavitt — Greek pan seared lamb chops with feta mint sauce and za'atar flatbread (Greek)
+**Inspired by**: The Mediterranean Dish, Marilena Leavitt (reviewed by Suzy Karadsheh), "Pan Seared Lamb Chops with Feta Mint Sauce and Za'atar Flatbread"; https://www.themediterraneandish.com/pan-seared-lamb-chops/ (fetched 2026-12-20)
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 15 min · **Rest**: 3 min (from the page's resting guide)
 
-This leaf holds **5 source recipes** from five national traditions. Only one of them states an
-internal temperature in its own recipe (the Australian table, 50–75 °C by doneness), and **none
-states a numeric final serving temperature after resting**. Under `RECIPE_ANALYSIS_TOR.md` a
-numeric source needs both, so this leaf holds **zero numeric sources** and the
-`## Temperature consensus` table stays closed.
+*The Greek-American card: rib chops seared in olive oil infused with garlic, thyme and rosemary, rested under foil until the core rises 5–10 °F, and served with a feta-mint yogurt sauce and za'atar flatbread. The page gives a pull-and-rest temperature guide keyed to doneness.*
 
-| Source | Tradition | Pull stated | Final serving temperature |
-|--------|-----------|-------------|---------------------------|
-| Tebbutt | British (Group B) | not stated — 3–4 min/side, "cooked to medium" | not stated |
-| Maehashi | Australian (Group B) | 62 °C / 145 °F for medium rare (table 50–75 °C) | not stated |
-| Vinodh | Indian, Tamil Nadu (Group A) | not stated — "well done", falling off the bone | not stated |
-| MatPrat | Norwegian (Group D) | not stated — colour plus 2–3 min under a lid | not stated |
-| Svenskt Kött | Swedish (Group D) | not stated in the recipe — publisher's cutting page gives 54–56 °C rare, 56–58 °C medium, 70 °C well done | not stated |
+**Ingredients**
+- 8 lamb rib chops (3/4–1 inch thick), trimmed
+- 1¼ tsp kosher salt
+- ½ tsp dried oregano
+- ¼ tsp freshly ground black pepper
+- Extra virgin olive oil, for pan-searing (about ¼ cup)
+- 3 medium garlic cloves, smashed
+- 2 sprigs fresh thyme
+- 2 sprigs fresh rosemary
+- 2 medium lemons, one sliced, one zested
+- *Feta mint sauce (optional)*: 4 oz feta cheese, crumbled; ½ cup plain Greek yogurt; 1 tbsp extra virgin olive oil; 1 tsp lemon zest; 1½ tbsp fresh lemon juice; 1 garlic clove, grated; 1 tbsp fresh mint, minced; kosher salt and black pepper
+- *Flatbread (optional)*: 4 pita breads; extra virgin olive oil; za'atar
 
-The Swedish row is the one that has to be read carefully. **Svenskt Kött's recipe gives no
-number**; the numbers above come from the same publisher's cutting-detail page for
-*lammkotletter*, which prints a three-row innertemperatur table and the advice to take the meat
-off the heat before it reaches the target because the core keeps rising — 1–2 °C on small pieces,
-3–5 °C on large ones. That is a national industry body publishing a cut-temperature convention,
-which is a different kind of evidence from a recipe that tells you what to probe for, and it is
-counted as neither a pull nor a served figure here. Its numbers are nonetheless the closest thing
-the leaf has to a Group D benchmark, and they sit two degrees under the Australian card's
-62 °C-for-medium-rare and four under this project's own 54 °C medium-rare target at the top of
-the rare band.
+**Method**
+1. Preheat the oven to 350 °F. Crumble the feta and mash it with the yogurt, olive oil, lemon zest and juice, grated garlic and mint; season and keep cold. Brush the pita with oil and sprinkle with za'atar.
+2. Pat the chops dry and season both sides with salt, oregano and pepper.
+3. Place a large heavy skillet (cast iron if you have it) over medium heat. Add about ¼ cup olive oil, the smashed garlic, thyme and rosemary; cook 1 minute to infuse the oil.
+4. Raise the heat to medium-high. Add the chops in a single layer and cook 2–3 minutes on the first side until golden brown.
+5. Turn and cook about 2 minutes more. Insert the probe into the thickest part of the chop. **Pull at 135 °F (57 °C)** for medium rare; thick chops may need 1–2 minutes more. **Pull temperature for medium 150 °F (65 °C); for well done 160 °F (71 °C).**
+6. Transfer to a platter, spoon over the pan juices, scatter the garlic and herbs, cover with foil and rest. The page says the internal temperature rises by at least 5 °F and up to 10 °F during the rest; its resting guide gives **140–145 °F (60–63 °C) after 3 minutes for medium rare**, close to 160 °F after 3 minutes for medium, and close to 170 °F after 3 minutes for well done.
+7. Meanwhile toast the pita about 5 minutes, sear the lemon slices in the skillet, and serve with the sauce and lemon zest.
 
-The one number that does exist is worth recording against the cut file: the Australian source marks **62 °C as medium rare**, while this project's cut file puts medium rare at 54 °C and treats 60 °C as medium. Two traditions, one pan, four degrees apart in what they call the same word — the divergence is the finding, and it is why the cut file's `recommended_doneness` should not be read as a universal.
+---
+
+### 7. Brian Jones — Barnsley chops with lamb port sauce (British)
+**Inspired by**: Krumpli, Brian Jones, "Barnsley Chops with Lamb Port Sauce"; https://www.krumpli.co.uk/barnsley-chops-recipe/ (fetched 2026-12-20)
+**Serves**: 2 · **Prep**: 5 min · **Cook**: 30 min · **Rest**: 5 min
+
+*The British reading of the thick chop: a Barnsley chop, a double loin chop cut across the saddle, its fat rind seared first, then the faces browned in butter with garlic and rosemary and basted, rested under foil while a port sauce is built in the pan. The card states the pull and the after-rest temperature for each doneness.*
+
+**Ingredients**
+- 2 Barnsley chops, 25–35 mm (1–1½ inch) thick
+- 1 tbsp cooking oil
+- 1 tsp salt
+- 50 g butter (3 tbsp + 1 tsp)
+- 2 sprigs rosemary
+- 2 garlic cloves, bashed
+- 1 tbsp plain flour
+- 175 ml ruby port
+- 250 ml lamb stock
+- Cooking twine (optional)
+
+**Method**
+1. Tie the chops around the edge with twine to hold their round shape (optional). Rub with oil and season with salt, especially the rind.
+2. Heat a 28 cm frying pan (not non-stick) over medium to medium-high. Sear the rind of the chops all over until it browns and the fat begins to render, 7–10 minutes.
+3. Reduce the port and lamb stock in a small saucepan to about 150 ml.
+4. Flip the chops onto one side and cook 8–10 minutes until nicely dark. Flip again, add the butter, garlic and rosemary, and baste with the foaming butter for 3–4 minutes more.
+5. Insert the probe into the centre of the chop, clear of the bone. The notes aim for medium rare with a **pull at 52–54 °C (125–129 °F) before resting**; the card says to remove the meat 3–5 °C below the target because it rises 3–5 °C during rest.
+6. Rest on a board under foil for 5 minutes. **After resting the card gives 57–60 °C (135–140 °F) for medium rare, 52–55 °C for very pink, and 70–71 °C for well done.**
+7. Stir the flour into the pan, add the reduced port and stock, and simmer 2–3 minutes. Strain, remove the twine and serve the sauce with the chops.
+
+---
+
+### 8. Pat Nyswonger — Pan seared lamb chops with pan gravy (American)
+**Inspired by**: Savor the Best, Pat Nyswonger (Savor the Best, Pat and Dahn), "Pan Seared Lamb Chops"; https://savorthebest.com/pan-seared-lamb-chops (fetched 2026-12-20)
+**Serves**: 4 · **Prep**: 15 min (+ 30–60 min marinating) · **Cook**: 8 min · **Rest**: 5 min
+
+*An American home-cook card: thick loin chops marinated in garlic, rosemary, lemon and olive oil, seared hard in a cast-iron skillet, rested under foil, and served with a gravy made from the pan drippings, butter, flour, beef broth, white wine, Worcestershire sauce and Dijon mustard. The card gives a pull figure and a 10-degree rest rise.*
+
+**Ingredients**
+- 2 lb (900 g) lamb loin chops, 8 chops about 1¼ inches thick
+- *Marinade*: 4 garlic cloves, grated or minced; 1 tbsp fresh rosemary, chopped; 1 tsp salt; ¼ tsp ground black pepper; ¼ cup fresh lemon juice; ⅓ cup olive oil
+- *Sauce*: 3 tbsp butter; 3 tbsp all-purpose flour; 2 cups beef broth; ½ cup dry white wine; 1 tsp Dijon mustard; 1 tbsp Worcestershire sauce; fresh rosemary sprigs, to garnish
+
+**Method**
+1. Pat the chops dry and lay them in a flat dish. Whisk the marinade and pour over, turning to coat; refrigerate 30–60 minutes.
+2. Lift the chops from the marinade, let the excess drip off and bring to room temperature, about 30–45 minutes. Brush off loose garlic and rosemary so they do not burn.
+3. Heat a heavy-bottomed skillet over medium-high heat. Sear the chops about 4 minutes on the first side until a rich brown crust forms. Flip and sear about 3 minutes more. Insert the probe into the thickest part of the chop. **Pull at 125 °F (52 °C) for medium rare, or 135 °F (57 °C) for medium** as printed by the source.
+4. Transfer to a plate, cover with foil and rest 5 minutes. The card's target note says the 125 °F medium-rare pull rises about 10 degrees to **135 °F (57 °C) after resting**, and that residual cooking adds 10–15 degrees. The same card's notes list a separate after-resting table (medium-rare 120–125 °F, medium 130–135 °F, medium-well 140–145 °F) that does not agree with that target; both figures are recorded as printed.
+5. Make the sauce in the same pan with butter, flour, beef broth, white wine, Worcestershire sauce and mustard; simmer 2–3 minutes. Serve the chops with the gravy.
+
+---
+
+### 9. Maureen Abood — Pan seared lamb chops with mint salt dry rub (Lebanese)
+**Inspired by**: Maureen Abood, "Pan Seared Lamb Chops (with Mint Salt Dry Rub)"; https://maureenabood.com/seared-lamb-chops-with-mint-salt-dry-rub (fetched 2026-12-20)
+**Serves**: 6 · **Prep**: 1 hr · **Cook**: 40 min · **Rest**: a few minutes
+
+*The Lebanese-American card: loin or rib chops 1–1.5 inches thick rubbed with crushed dried mint, granulated garlic and sea salt, seared in a mix of olive oil and butter, turned onto the fatty sides to render, and finished with a drizzle of olive oil and more mint salt.*
+
+**Ingredients**
+- 12 lamb chops (loin or rib chops, 1–1.5 inches thick)
+- 3 tbsp crushed dried mint
+- 1 tbsp granulated garlic powder
+- 1 tbsp sea salt
+- ¼ cup extra virgin olive oil
+- ¼ cup butter
+- Extra virgin olive oil, for finishing
+
+**Method**
+1. Pat the chops dry. Mix the mint, garlic powder and salt and rub the chops liberally on all sides. Rest up to an hour, or cover and refrigerate overnight, then bring to room temperature.
+2. Heat half the olive oil and half the butter in a heavy sauté pan over medium-high until the butter melts and is hot but not smoking.
+3. Lay half the chops in the pan in a single layer; adjust the heat down if needed so they sizzle but do not smoke.
+4. Cook until deep golden brown, about 5 minutes. Flip and cook to the desired doneness. Check with an instant-read thermometer: the page says to aim for your desired doneness, **typically an internal temperature of 145 °F (63 °C) for medium rare** as printed. The recipe card adds, as written, "for medium rare, cook for about 15–20 minutes" after the flip; the body text gives 3–4 minutes on the first side. Both are printed that way.
+5. Turn the chops to sear the fatty sides until golden and partly rendered. Move to a platter, repeat with the remaining chops and fat.
+6. Rest on a serving plate for a few minutes so the juices redistribute. Final serving temperature: **not stated by source**. Drizzle with extra virgin olive oil, dust with more mint salt and serve.
+
+
+---
+
+## Temperature consensus
+
+| Source | Tradition / group | Cut and pan | Heat and time | Pull temperature | Final serving temperature |
+|--------|-------------------|-------------|---------------|------------------|---------------------------|
+| Brian Jones (Krumpli) | British, B | 2 Barnsley chops (thick double loin chops), 25–35 mm | Rind seared 7–10 min, then one side 8–10 min, flip, butter-baste 3–4 min | 52–54 °C (125–129 °F) before resting | 57–60 °C (135–140 °F) after 5 min rest for medium rare; 70–71 °C for well done |
+| Marilena Leavitt (The Mediterranean Dish) | Greek, B | 8 lamb rib chops, 3/4–1 inch thick, in garlic-herb olive oil | Medium-high, 2–3 min first side, about 2 min second side | 135 °F (57 °C) for medium rare; 150 °F medium; 160 °F well done | 140–145 °F (60–63 °C) after 3 min rest for medium rare; close to 160 °F medium; close to 170 °F well done |
+| Pat Nyswonger (Savor the Best) | American, B | 8 lamb loin chops, about 1¼ inches thick, garlic-herb marinade | Medium-high, about 4 min first side, 3 min second side | 125 °F (52 °C) for medium rare; 135 °F medium | 135 °F (57 °C) after 5 min rest for medium rare (about a 10-degree rise); the card's separate after-rest table gives 120–125 °F |
+
+### Non-numeric comparators
+
+- **Matt Tebbutt, fried mutton chops (British, B)** — no temperature; 3–4 minutes a side, "cooked to medium".
+- **Nagi Maehashi, lamb chops with rosemary gravy (Australian, B)** — a pull figure only: 62 °C (145 °F as printed) for medium rare; the leaf's own table gives 50–75 °C by doneness; rest 3 minutes, no served figure.
+- **Suguna Vinodh, Arcot mutton chops (Indian, A)** — no temperature; pressure-cooked, then seared on a griddle and basted with the reduced sauce.
+- **MatPrat, lammekoteletter med sennepsmør (Norwegian, D)** — no temperature; seared, then 2–3 minutes under a lid.
+- **Svenskt Kött, rosmarinmarinerade lammkotletter (Swedish, D)** — no figure in the recipe; the publisher's cutting page gives 54–56 °C rare, 56–58 °C medium and 70 °C well done as a convention.
+- **Maureen Abood, pan seared lamb chops with mint salt dry rub (Lebanese, C)** — a core figure only: typically 145 °F (63 °C) for medium rare as printed; rest a few minutes, no served figure.
+
+**Consensus**: five recipes state a temperature figure, three of them with a pull-and-rest pair; a sixth card (Swedish) carries its publisher's cut-temperature convention but no figure in the recipe. The nine records cover four culinary groups (India, A; Britain, Greece, Australia and the USA, B; Lebanon, C; Norway and Sweden, D). Three records state a pull figure and a post-rest figure: Jones (British) pulls at **52–54 °C (125–129 °F)** and serves **57–60 °C (135–140 °F)** after a 5-minute rest; Nyswonger (American) pulls at **125 °F (52 °C)** and serves **135 °F (57 °C)** after a 5-minute rest; Leavitt (Greek) pulls at **135 °F (57 °C)** and serves **140–145 °F (60–63 °C)** after a 3-minute rest. The pull band is therefore **52–57 °C (125–135 °F)** and the post-rest band **57–63 °C (135–145 °F)** for medium rare, a rise of about 3–5 °C over 3–5 minutes. No figure is averaged. The two European cards agree at both ends; the American card sits at the low end of the pull band and its own after-rest table (120–125 °F) contradicts its 135 °F target, so the target is used and the table is recorded. The Greek card is the hottest of the three, with a pull at the top of the band and a served figure three degrees above the British card. The Australian pull of 62 °C for medium rare, and this project's 54 °C medium-rare target, both sit above the pull band; the Swedish convention of 54–56 °C for rare is close to the consensus pull band's centre.
 
 ## What makes this method special
 
-A pan transfers heat by conduction through the film of fat under the chop, which is roughly ten times faster than the oven's convecting air, so the crust forms before the interior has moved — a chop seared 3–4 minutes a side is still rosy at the bone. The metal also holds the rendered fat against the meat instead of letting it drip away, so the surface fries in its own fat and the lean eye, which has almost no intramuscular fat of its own, stays lubricated from outside. Mutton's harder fat seam needs the edge-down start and the nick in the band; without them the chop cups and only the centre of the face contacts the pan. The juices that escape caramelise in the pan and become the sauce, which is why every source here finishes with something poured back over the chop rather than serving it dry.
+A pan transfers heat by conduction through the film of fat under the chop, which is roughly ten times faster than the oven's convecting air, so the crust forms before the interior has moved — a chop seared 3–4 minutes a side is still rosy at the bone. The metal also holds the rendered fat against the meat instead of letting it drip away, so the surface fries in its own fat and the lean eye, which has almost no intramuscular fat of its own, stays lubricated from outside. Mutton's harder fat seam needs the edge-down start — the nick in the band, or the rind and fatty sides seared first as the British and Lebanese cards do; without that the chop cups and only the centre of the face contacts the pan. The juices that escape caramelise in the pan and become the sauce, which is why most sources here finish with something poured back over the chop rather than serving it dry, and the two that do not (the Swedish potato compote and the Lebanese dry rub) still baste or dress the chops with the fat they were cooked in.
 
 ## Summary
 
-Pan searing is the fastest way to get a mutton chop browned on both faces with a rosy centre, and the pan catches the fat and juices that make the sauce — the reason British, Australian, Tamil and Norwegian cooks all end up doing something with the drippings. It suits loin and rib chops, and it is unforgiving on thin ones: the difference between medium rare and grey is about 90 seconds a side. The cook gains speed, crust and a built-in sauce and gives up the margin for error that a low oven provides.
+Pan searing is the fastest way to get a mutton chop browned on both faces with a rosy centre, and the pan catches the fat and juices that make the sauce — the reason British, Australian, Tamil, Norwegian, Swedish, Greek, American and Lebanese cooks all end up doing something with the drippings. It suits loin and rib chops, and it is unforgiving on thin ones: the difference between medium rare and grey is about 90 seconds a side. The cook gains speed, crust and a built-in sauce and gives up the margin for error that a low oven provides.
 
 ## Collection status and search log
 
@@ -231,6 +329,11 @@ Pan searing is the fastest way to get a mutton chop browned on both faces with a
   oven-baked respectively, and are stored in the sibling leaves — and no Moroccan, Turkish or
   West African pan-seared chop has been found in any language searched so far.
 - **Mutton vs lamb**: only the British source names mutton; the Australian, Indian and Norwegian sources are written for lamb or goat chops of the same position. They are stored as their traditions' pan-seared chop, not as mutton-specific recipes.
-- **Not found**: any pan-sear source that states both a pull and a final serving temperature, which is what keeps this leaf's consensus table closed.
+- **Third pass 2026-12-20.** Searched in English (*pan seared lamb chops pull temperature rest*, *pan fried lamb chops internal temperature after resting*, *lamb chops pan seared internal temperature rest Moroccan OR Turkish OR Persian*, *turkish lamb chops skillet*, *Lebanese pan seared lamb chops*, *Barnsley chops pan fried*). Fetched and read in full: Marilena Leavitt (The Mediterranean Dish, Greek, Group B, numeric), Brian Jones (Krumpli, British, Group B, numeric), Pat Nyswonger (Savor the Best, American, Group B, numeric) and Maureen Abood (Lebanese, Group C, core figure only). The 4-source floor was already met; the pass raises the leaf to **9 records** and fills Group C.
+- **Examined and not used in the 2026-12-20 pass:** Where Is My Spoon, Adina Beck, "Fried Lamb Chops" (https://whereismyspoon.co/pan-fried-lamb-chops; US blog, the same text and the same before/after temperature table as her Turkish chops card already held in `lamb_chops-pan_sear.md` — duplicate content, not reused); Turkish Style Cooking, "Basic Lamb Chops" (no named author; no temperature); The Fast Recipe, "Turkish Lamb Chops" (already in `lamb_chops-pan_sear.md`); Zaatar and Zaytoun, "Lebanese lamb chops" (seared 2 minutes a side then baked 15–30 minutes — an oven finish, and the author is a pseudonymous blog); Bake It With Love, "Pan Seared Lamb Chops" (pull 125 °F and a general carryover note, no after-rest figure); Amanda's Cookin, "Lamb Loin Chops" (135 °F pull and "should rise around 10 degrees", no stated after-rest figure); Purely Wholesome "Pan Seared Lamb Chops" and The Yum Yum Club "Lamb Loin Chops" (no named author or AI-style content sites); Ahead of Thyme "Persian Style Lamb Chops" (skillet then oven, no temperature) and Great British Recipes "Pan Fried Barnsley Chops" (no named author, no temperature).
+- **Culinary groups present**: A (Indian), B (British, Australian, Greek, American), C (Lebanese), D (Norwegian, Swedish). All four groups are present.
+- **Numeric sources: 3** — Brian Jones (Krumpli, British), Marilena Leavitt (The Mediterranean Dish, Greek) and Pat Nyswonger (Savor the Best, American), each stating a pull figure and an after-rest figure. The three-source gate is met, so `## Temperature consensus` is opened; no figure is averaged. The other six records are listed as comparators.
+- **Mutton vs lamb**: only the British Tebbutt card names mutton; the other cards are written for lamb chops or a Barnsley chop of the same position, stored with a boundary note as their traditions' pan-seared chop.
+- **Negative searches**: no numeric pan-seared chop source from Group A, C or D; no Turkish, Moroccan, Persian or Arabic pan-seared chop among a named author with full quantities beyond Maureen Abood's Lebanese card; no pan-seared mutton-specific recipe outside the BBC card.
 
-> ⚠️ **COLLECTION COMPLETE (5 sources, 5 traditions) — analysis gate not met (0 numeric sources).** Verified 2026-12-06.
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-20. Nine source recipes with full ingredients, numbered steps and honest temperature markers; Groups A, B, C and D; 3 numeric sources (pull 52–57 °C / 125–135 °F, post-rest 57–63 °C / 135–145 °F), so `## Temperature consensus` is opened; `culinary_groups`, Summary, method-special section, temperature section and search log updated.
