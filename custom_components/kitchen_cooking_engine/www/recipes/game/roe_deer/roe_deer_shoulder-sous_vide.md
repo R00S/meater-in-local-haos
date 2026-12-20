@@ -6,6 +6,7 @@ name: Roe Deer Shoulder × Sous Vide
 category: game
 meat: roe_deer
 cut_type: Roe Deer
+culinary_groups: [B]
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 2
@@ -255,7 +256,26 @@ deer, and none of them says what the meat is served at.
 - **Group coverage:** Group B only (Germany, Britain, United States, France). Groups A, C and D are
   absent: no Scandinavian, Slavic, Arabic or Asian sous-vide recipe for this cut was found in language,
   and no Group A or C cuisine cooks roe deer at all. Recorded as a search finding.
-- **Still owed:** a second source that cooks **roe deer** rather than generic venison, and any source at
-  all that states a served temperature. Both were searched for in this pass and neither was found.
+- **Re-checked 2026-12-20.** Searched in-language again for a second sous-vide source that names
+  roe deer shoulder and for any served temperature. Swedish ("rådjursbog sous vide", "rådjursbog sous
+  vide recept temperatur"), Danish ("rådyrbov sous vide", "rådyrbov sous vide opskrift"), Norwegian
+  ("rådyrbog sous vide", "rådyrbog sous vide oppskrift"), Czech ("srnčí plec sous vide", "srnčí plec
+  sous vide recept"), Polish ("łopatka sarny sous vide", "łopatka sarny sous vide przepis"), Hungarian
+  ("őz lapocka sous vide", "őz lapocka sous vide recept"), Italian ("spalla di capriolo sottovuoto
+  ricetta", "spalla di capriolo sous vide"), French ("épaule de chevreuil sous vide", "épaule de
+  chevreuil basse température") and German ("Rehschulter sous vide Kerntemperatur servieren") returned
+  roe deer **loin, saddle, backstrap and ribs** under sous vide (NJFF, Bara Riktig Mat, Kvalifood,
+  Kvalimad, Sous vide 2.0, 61°Degrés) but no shoulder recipe in any of those languages, and no served
+  temperature anywhere.
+- **Examined and not used (2026-12-20):** the LANDIG game sous-vide table, republished by LAVA
+  Australia (la-va.com.au/sous-vide-venison-and-game), lists roe deer shoulder at **55–57 °C for
+  8–10 h**, but it is a guidance table with no ingredients or numbered steps, so it is not a recipe
+  record. Stefan's Gourmet Blog's "Venison Shoulder Sous-Vide" (2015-05-13) is a New Zealand farmed
+  venison bolar roast at 55 °C for 8 h, species not named and no quantities given, so it is rejected;
+  the Czech, Polish, Hungarian and Italian searches returned only shoulder braises, not sous-vide
+  shoulder recipes.
+- **Still owed:** a second source that cooks **roe deer** rather than generic venison, any source at
+  all that states a served temperature, and any Group D or Group A/C source. All were searched for in
+  this pass and none was found.
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — Group B only, 1 roe-deer source, 0 numeric sources with a served figure, so the analysis gate is not met.** Verified 2026-12-06, later pass.
+> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — Group B only, 1 roe-deer source, 0 numeric sources with a served figure, so the analysis gate is not met.** Re-checked 2026-12-20; no new source qualified.

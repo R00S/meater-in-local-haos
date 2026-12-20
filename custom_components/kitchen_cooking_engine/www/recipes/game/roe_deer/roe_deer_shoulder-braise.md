@@ -6,6 +6,7 @@ name: Roe Deer Shoulder × Braise
 category: game
 meat: roe_deer
 cut_type: Roe Deer
+culinary_groups: [B, D]
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 2
@@ -336,8 +337,24 @@ limited use: the pot decides, and the fork confirms.
   elderflower and pear juice and a teaspoon of honey — is recorded here so the treatment is not lost
   from the tree, and the cut overview no longer promotes it. The leaf stands at six sources in six
   traditions.
+- **Re-searched 2026-12-20 (fourth pass).** No record was added: the leaf is at the six-source
+  ceiling with six distinct traditions, and no new source both named this cut and stated a served
+  temperature. The Rohlik.cz Czech card (*Srnčí na hříbkách*, Roman Vaněk) was retried and is still
+  truncated behind the page's "show more" control after the first three steps, so it remains
+  uncited. Searched in-language without a served figure: Czech ("srnčí plec na vině dusená teplota
+  vnitřní", "srnčí plec" recipes), Swedish ("rådjursbog innertemperatur bräserad gryta"), Danish
+  ("rådyrbov braiseret opskrift kerntemperatur"), Norwegian ("rådyrbog braisert oppskrift"), German
+  ("Rehschulter geschmort Kerntemperatur servieren"), French ("épaule de chevreuil braisée
+  température à cœur servir"), English ("braised venison shoulder internal temperature serve"),
+  Polish ("łopatka sarny" duszona), Hungarian ("őz lapocka" recept) and Finnish ("metsäkauriin lapa"
+  resepti). Full Polish, Hungarian and Finnish braise cards exist (smaker.pl *Duszona łopatka z
+  sarny*, mesterszakacs.hu *Káposztával töltött őzlapocka*, NordicHunt's cast-iron-pot Finnish
+  shoulder) but none states a core or served figure, so none displaced a source at the ceiling.
+  German grillfuerst.de magazine cards (*Rehbraten*, *Reh-Schäufele*) now state 80–85 °C and 85 °C
+  core, and a Danish Altomjagt pulled-shoulder card states at least 75 °C, but both duplicate a
+  tradition already in this leaf (Germany, Denmark), so they were not added.
 - **Still owed:** a third numeric source and, with it, a served figure. The two new numbers are a
   safety floor and a pulled target; a source that probes a braised shoulder and then states what it
   serves at would let `## Temperature consensus` open.
 
-> ✅ **COLLECTION GATE MET (6 sources, 6 traditions) — ANALYSIS GATE NOT MET (2 numeric sources, no served figure).** Verified 2026-12-06, third pass.
+> ✅ **COLLECTION GATE MET (6 sources, 6 traditions) — ANALYSIS GATE NOT MET (2 numeric sources, no served figure).** Verified 2026-12-20, fourth pass.

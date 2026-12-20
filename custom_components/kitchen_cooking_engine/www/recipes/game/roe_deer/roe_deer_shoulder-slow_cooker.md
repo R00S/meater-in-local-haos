@@ -9,6 +9,7 @@ cut_type: Roe Deer
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 2
+culinary_groups: [B]
 -->
 # Roe Deer Shoulder × Slow Cooker — Recipe Temperature Research
 
@@ -27,10 +28,10 @@ carryover_temp_c: 2
 
 A roe deer shoulder is the one cut of the animal that a crock pot can genuinely improve: the blade
 muscles are laced with collagen and wrapped in silverskin that no amount of searing will soften, and
-the appliance holds the meat a few degrees under a simmer for seven to nine hours, which is long
+the appliance holds the meat a few degrees under a simmer for six to nine hours, which is long
 enough to convert that collagen and short enough that a one-kilo shoulder still holds its shape.
 Three structural consequences follow. There is no browning at all, so every source here sears the
-joint first or builds the missing roast flavour from wine, soy, hoisin or cider. The meat sits in
+joint first or builds the missing roast flavour from wine, soy, hoisin, cider or smoked paprika. The meat sits in
 liquid for its whole cook, so the surface never dries even though the joint is 1–3 % fat, and the
 shoulder, unlike the haunch, has no rosy band worth protecting — it is a pulled texture from the
 start. And because the pot's water bath caps the meat near 95 °C while the appliance cycles, the
@@ -41,9 +42,9 @@ its own liquid, so a shoulder probed just short of the target finishes the cook 
 
 En rådjursbog är den enda detaljen på djuret som en slow cooker faktiskt kan förbättra: bogbladets
 muskler är genomdragna av bindväv och hinnor som ingen bryning mjukar upp, och apparaten håller köttet
-strax under sjudning i sju till nio timmar, vilket räcker för att lösa upp bindväven och är kort nog
+strax under sjudning i sex till nio timmar, vilket räcker för att lösa upp bindväven och är kort nog
 att en bog på ett kilo behåller formen. Tre saker följer av det. Ingen yta bryns, så varje källa här
-bryner bogen först eller bygger den rostade smaken av vin, soja, hoisin eller cider. Köttet ligger i
+bryner bogen först eller bygger den rostade smaken av vin, soja, hoisin, cider eller rökt paprika. Köttet ligger i
 vätska hela tiden, så ytan torkar aldrig trots att bogen bara har ett par procent fett, och till
 skillnad från steken har bogen ingen rosa kärna att skydda — den ska falla isär från början. Sonden
 sätts i den tjockaste muskeldelen före locket läggs på, och eftervärmen är liten men verklig:
@@ -149,55 +150,74 @@ temperaturen stiger några grader medan bogen vilar i sin egen sky.
 
 ---
 
-### 4. Caryn Anderson — How to Cook Venison Shoulder Roast in a Slow Cooker (American)
-**Inspired by**: Caryn Anderson, Our Everyday Life, "How to Cook Venison Shoulder Roast in a Slow Cooker"; https://oureverydaylife.com/cook-venison-shoulder-roast-slow-cooker-35312.html (fetched 2026-12-06, HTTP 200)
-**Serves**: not stated · **Prep**: not stated · **Cook**: 1 h on high + 7–8 h on low · **Rest**: not stated
+### 4. Claudia Salzmann — Rehgulasch aus dem Slow Cooker – Özpörkelt gulyka (German, Hungarian-style gulyás)
+**Inspired by**: Claudia Salzmann, Gernekochen – Mit Wein genießen, "Rehgulasch aus dem Slow Cooker – Özpörkelt gulyka"; https://gerne-kochen.de/gallery/wildgerichte/rehgulasch-aus-dem-slow-cooker (fetched 2026-12-20)
+**Serves**: 4 · **Prep**: not stated · **Cook**: 8 h · **Rest**: not stated
 
-*A how-to rather than a cook's recipe, and the only source in this leaf that states a target temperature at all: an hour on high, seven to eight on low, and a thermometer at 160 °F.*
+*The ingredient line reads "1 kg Rehfleisch aus Schulter oder Keule" — roe deer meat from shoulder or haunch — and the German food blog cooks it as a Hungarian-style gulyás in the crock pot.*
 
 **Ingredients**
-- 1 venison shoulder roast
-- Salt, black pepper and chopped thyme and sage, or a dry rub of garlic powder, onion powder, brown sugar, cayenne and dry mustard
-- Cooking liquid: stock, wine or beer (or a sauce of equal parts ketchup, brown sugar and cider vinegar with mustard and cayenne)
-- Optional vegetables: acorn squash, carrots, Brussels sprouts
+- 1 kg roe deer meat from shoulder or haunch, cut into large cubes
+- 100 g smoked bacon (Räucherspeck), diced, plus a little extra for frying
+- 1 large green bell pepper, deseeded and cut into strips
+- 1 large white onion, peeled and chopped
+- 2 small red onions (listed among the ingredients; the steps do not say where they go)
+- 2–3 garlic cloves (optional)
+- 1 tbsp tomato paste
+- 1 tsp sweet Hungarian paprika powder
+- 1 tsp smoked paprika "La Vera"
+- 3 tbsp red wine vinegar or balsamic vinegar
+- 2 tsp coconut blossom sugar
+- 2 jars (400 ml each) wild stock (Wildfond)
+- Dry red wine, a generous splash for deglazing
+- Water, to top up in the crock pot
+- Salt and black pepper from the mill
+- For the flour butter: 2 tbsp flour and 2 tbsp butter (mixed and chilled 45 min)
+
+*The source also gives a separate Spätzle-dumpling side (semolina, eggs, water or milk, salt, brown butter, soured cream, parsley) served with the gulyás.*
+
 **Method**
-1. Trim the visible fat and connective tissue from the outside of the roast and pat it dry.
-2. Season it simply with salt, pepper and herbs, or with the dry rub.
-3. Put the roast in the slow cooker with the cooking liquid — enough to cook it in a moist environment — and any vegetables underneath.
-4. Cook on high 1 hour, then turn to low and cook 7–8 hours. Insert the probe at the end: **Pull at 160 °F (71 °C)** — the source's only figure, given as the minimum the shoulder must read.
-5. Final serving temperature: **not stated separately by source**; the 160 °F is read at the end of the cook.
-6. The source adds that a shoulder too big for the pot should be cut into uniform pieces, and that an overnight acidic marinade reduces gaminess.
+1. Pat the meat dry and cut it into large cubes. Wash and dry the bell pepper, remove the core and cut it into strips; peel and chop the white onion; dice the bacon. Mix the flour and butter for the flour butter and chill it 45 minutes ahead.
+2. Fry the diced bacon over medium heat — not higher — in an iron pan, then add the chopped white onion and let it sweat briefly.
+3. Push the pan contents to the side, raise the heat to three-quarters, brown the tomato paste in the centre, then mix it with the other ingredients.
+4. Deglaze with a generous splash of red wine and let it come briefly to the boil; season with the sweet and smoked paprika, salt and pepper, and tip the pan contents into the slow cooker.
+5. Wipe the pan with bacon, heat it on high, and brown the meat in batches (at least 2 cm between pieces) on all sides; add the meat to the slow cooker.
+6. Deglaze the pan drippings with another splash of wine and pour them over the meat.
+7. Add the pepper strips to the slow cooker, top up with 400 ml wild stock and water until the ingredients are about 80 % covered, put the lid on and cook on LOW (stated as about 80–85 °C) for 8 hours. Keep the lid on throughout the cook.
+8. Before the lid goes on, insert the probe into the thickest piece of shoulder, away from the bone. **Pull temperature: not stated by source** — the source cooks by time only (8 h on LOW) and calls the result "butterzart" (butter-tender); it gives no internal figure.
+9. Make the flour butter and the separate Spätzle-dumpling side while the gulyás cooks (the source finishes the sauce with small pieces of the chilled flour butter). Final serving temperature: **not stated by source**.
+10. Serve the gulyás with the dumplings and soured cream, as the source directs.
 
 ---
 
 ## Temperature evidence — the analysis gate is not met
 
-This leaf holds **4 of the 4–6 sources** the collection gate asks for, from three national traditions
-(US, UK, NZ — all Group B), with the American tradition carrying two of the four cards.
+This leaf holds **4 of the 4–6 sources** the collection gate asks for, from four national traditions
+(US, UK, NZ, Germany — all Group B), with no repeated tradition.
 
-**A breach this leaf carries openly.** Four sources is the floor and three traditions is everything the
-in-language search produced, so two of the four American cards share a tradition — the duplication
-`RECIPE_ANALYSIS_TOR.md` forbids. The alternatives were worse: dropping the American how-to would take
-the leaf below four sources *and* remove its only numeric one, while the two further American cards
-that were examined (Miss Allie's Kitchen, The Magical Slow Cooker) would deepen the same duplication.
-It is recorded here as an unresolved breach rather than repaired by deleting a source, and a fourth
-tradition is the leaf's still-owed item. One of the four states an internal temperature (Our Everyday Life's
-160 °F), so under `RECIPE_ANALYSIS_TOR.md` the leaf holds **one numeric source** and
-`## Temperature consensus` stays closed. What the sources do say, in their own terms:
+**The duplicate-US breach is repaired.** The earlier American how-to (Our Everyday Life) shared its
+tradition with source 1 and was a "how to cook" overview article rather than a cook's recipe, so it
+was replaced by a fourth tradition, the German food blog Gernekochen's slow-cooker roe deer gulyás.
+That removes the duplication `RECIPE_ANALYSIS_TOR.md` forbids while keeping the leaf at the
+four-source floor. It also removes the leaf's only numeric source: the how-to's 160 °F (71 °C) floor
+is noted in the search log below but is no longer counted as a record, so the leaf now holds **zero
+numeric sources** and `## Temperature consensus` stays closed. What the sources do say, in their own
+terms:
 
 | Source | Tradition | Time and setting | Internal temperature | Doneness cue |
 |--------|-----------|------------------|----------------------|--------------|
 | The Wild Game Gourmet | US | LOW 7–9 h | not stated | "a fork slides into the meat easily … begins to pull apart" |
 | Supergolden Bakes | UK | LOW 8–9 h | not stated | "until the meat is tender" |
 | NZ Herald (Delaney Mes) | NZ | low 6–8 h, or overnight | not stated | shreds with two forks |
-| Our Everyday Life | US | HIGH 1 h, then LOW 7–8 h | 160 °F (71 °C) | fork-tender and at least that figure |
+| Gernekochen (Claudia Salzmann) | DE | LOW (about 80–85 °C setting) 8 h | not stated | "butterzart" (butter-tender) |
 
-The finding is a genuine one: three of the four sources cook by time and fork, and only the
-American how-to gives a figure at all — and its 160 °F is a floor, not a texture target. That is
-consistent with the appliance's physics — a crock pot on LOW cycles the crock between roughly 88 and
-96 °C, the band where collagen converts — but the leaf cannot claim a measured figure it has not got,
-so the cut file's `pulled` band at 93 °C remains the coding of Hank Shaw's covered oven in the braise
-leaf, not of anything measured here.
+The finding is a genuine one: all four sources cook by time and fork, and none states an internal
+temperature or a serving figure. The German recipe is the only one that gives a temperature at all,
+and it is the slow cooker's LOW setting (about 80–85 °C), not a core reading. That is consistent with
+the appliance's physics — a crock pot on LOW cycles the crock between roughly 88 and 96 °C, the band
+where collagen converts — but the leaf cannot claim a measured figure it has not got, so the cut
+file's `pulled` band at 93 °C remains the coding of Hank Shaw's covered oven in the braise leaf, not
+of anything measured here.
 
 ## What makes this method special
 
@@ -207,15 +227,16 @@ into the 100s the way an uncovered pot on a stove can. That gentleness matters m
 for beef, because the shoulder has almost no fat to insulate the fibres — at a hard boil they contract
 and squeeze out water in minutes, while at a tremble they hold it for hours while the collagen around
 the blade turns to gelatine. The cost is flavour: without a Maillard stage the meat tastes of its
-liquid, which is why all three sources here are built around a strong braising medium — soy, hoisin and
+liquid, which is why all four sources here are built around a strong braising medium — soy, hoisin and
 warm spice in the American version, red wine and redcurrant in the British, red wine and guava jelly in
-the New Zealand one. The method also has no way to tell you when it is done: the fork is the instrument,
+the New Zealand one, and smoked bacon, paprika, tomato paste and wild stock in the German-Hungarian
+gulyás. The method also has no way to tell you when it is done: the fork is the instrument,
 and the probe, if used at all, only confirms that the meat has passed the safe zone long ago.
 
 ## Summary
 
 A slow cooker turns a roe deer shoulder into shreddable meat with no attention: sear it, put it in a
-flavoured liquid and leave it for seven to nine hours. It suits the cut better than any dry heat,
+flavoured liquid and leave it for six to nine hours. It suits the cut better than any dry heat,
 because the collagen needs exactly that long, wet, sub-boiling treatment, and the shoulder has no
 rosy interior worth protecting. The cook gains convenience and a guaranteed tender result and gives up
 crust, control and any useful temperature reading — the fork decides, not the thermometer.
@@ -223,25 +244,39 @@ crust, control and any useful temperature reading — the fork decides, not the 
 ## Collection status and search log
 
 - **Rebuilt 2026-12-05** from a one-source stub; the leaf then held three sources. **Extended
-  2026-12-06** with a fourth, the American how-to that states 160 °F — the leaf's only numeric source.
+  2026-12-06** with a fourth, the American how-to that stated 160 °F — the leaf's only numeric source.
+- **Extended 2026-12-20** with a fourth tradition, Claudia Salzmann's German slow-cooker roe deer
+  gulyás (gerne-kochen.de), fetched and read in full. To repair the duplicate-US breach recorded on
+  2026-12-06, the earlier American how-to (Our Everyday Life) was removed: it shared the US tradition
+  with source 1 and was a how-to overview rather than a cook's recipe. Its 160 °F (71 °C) floor is
+  recorded here as the withdrawn numeric figure and is no longer counted as a record.
 - **Searched in-language:** English ("slow cooker venison shoulder", "crockpot deer roast", "slow
-  cooked venison shoulder"), Swedish ("rådjursbog slow cooker", "rådjursgryta slowcooker"), German
-  ("Rehschulter Slow Cooker", "Schongarer Reh", "Rehgulasch aus dem Crock Pot"), Danish and
-  Norwegian equivalents.
-- **Fetched and read in full (HTTP 200, 2026-12-06):** oureverydaylife.com. Previously fetched:
-  supergoldenbakes.com, nzherald.co.nz (recipe card including the ingredient list).
-  thewildgamegourmet.com was fetched in the 2026-12-04 pass and returned HTTP 403 to this sandbox on
-  2026-12-05; its content is recorded from that fetch.
-- **Examined and not used:** Miss Allie's Kitchen and The Magical Slow Cooker (US, same tradition as
-  source 1); a German crock-pot *Rehgulasch* on the wunderkessel.de forum and a *Rehlasagne* reader
-  recipe on slowcooker.de — both community posts with no named author or editorial authority, so
-  neither is citable under the source rules; Hedgecombers and Great British Recipes slow-cook
-  venison **shanks**, not the shoulder, so they document a different cut.
-- **Group coverage:** Group B only (US, UK, NZ). Groups A, C and D are absent: no Scandinavian,
-  German, French, Arabic or Asian slow-cooker recipe for this cut was found in-language, and no
-  Group A/C cuisine cooks roe deer at all. That is a search finding recorded here, not a wall.
-- **Still owed:** a fourth tradition. A Swedish or German crock-pot shoulder recipe from an edited
-  source is the likeliest way to get it; the 2026-12-06 search found a German slow-cooker **haunch**
-  (kuechenlatein.com) and none for the shoulder, so the tradition gap remains.
+  cooked venison shoulder", "slow cooker venison shoulder recipe temperature probe"), Swedish
+  ("rådjursbog slow cooker", "rådjursgryta slowcooker", "rådjursbog slowcooker recept"), German
+  ("Rehschulter Slow Cooker", "Schongarer Reh", "Rehgulasch aus dem Crock Pot", "Rehfleisch
+  Slow Cooker Schulter"), Danish ("rådyrbov slow cooker", "slowcooker hjortebov opskrift"), Norwegian
+  ("rådyrbov slow cooker oppskrift"), Polish ("łopatka sarny wolnowar", "łopatka sarny wolnowar
+  przepis"), Czech ("srnčí plec pomalý hrnec"), Hungarian ("őz lapocka lassúfőző"), Dutch
+  ("reeschouder slowcooker") and Italian ("spalla di capriolo slow cooker ricetta").
+- **Fetched and read in full (HTTP 200, 2026-12-20):** gerne-kochen.de (recipe page, plus the site's
+  Impressum and about pages for the named editorially responsible author). Previously fetched:
+  oureverydaylife.com (now withdrawn, see above), supergoldenbakes.com, nzherald.co.nz (recipe card
+  including the ingredient list). thewildgamegourmet.com was fetched in the 2026-12-04 pass and
+  returned HTTP 403 to this sandbox on 2026-12-05; its content is recorded from that fetch.
+- **Examined and not used:** kuechenlatein.com's German slow-cooker *Rehkeule* (haunch, not shoulder);
+  slowcooker.de's *Rehlasagne* reader recipe (community post, no named author); Iwona Wierzbicka's
+  Polish slow-cooker *gulasz z sarny* (cut named as *karkówka* — neck — not shoulder); Millbank
+  Venison's *Pulled Venison* (UK slow-cooker shoulder, would duplicate the UK tradition);
+  ShootingUK's venison shoulder (oven, not slow cooker); Miss Allie's Kitchen, The Magical Slow
+  Cooker and other US crock-pot cards (same tradition as source 1); a German crock-pot *Rehgulasch*
+  on the wunderkessel.de forum (community post, no named author); Hedgecombers and Great British
+  Recipes slow-cook venison **shanks**, not the shoulder, so they document a different cut.
+- **Group coverage:** Group B only (US, UK, NZ, DE). Groups A, C and D are absent: no Scandinavian,
+  Polish, Czech, Italian, Arabic or Asian slow-cooker recipe for this cut was found in-language, and
+  no Group A/C cuisine cooks roe deer at all. That is a search finding recorded here, not a wall.
+- **Still owed:** a Group D tradition (Swedish, Danish, Norwegian or Polish slow-cooker shoulder
+  recipe from an edited source) and numeric evidence: the leaf now has zero sources that state an
+  internal or serving temperature, so three numeric sources are needed before `## Temperature
+  consensus` can open.
 
-> ⚠️ **COLLECTION FLOOR MET (4 sources, 3 traditions, one tradition repeated — breach recorded above) — Group B only, 1 numeric source, so the analysis gate is not met.** Verified 2026-12-06.
+> ⚠️ **COLLECTION FLOOR MET (4 sources, 4 traditions, no duplicate) — Group B only, 0 numeric sources, so the analysis gate is not met.** Verified 2026-12-20.

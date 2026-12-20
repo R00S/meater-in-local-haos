@@ -9,6 +9,7 @@ cut_type: Roe Deer
 rest_time_min: 5
 rest_time_max: 30
 carryover_temp_c: 3
+culinary_groups: [B, D]
 -->
 # Roe Deer Shoulder × Oven Roast — Recipe Temperature Research
 
@@ -25,17 +26,18 @@ carryover_temp_c: 3
 
 ## Cut profile
 
-Roasting the shoulder in the oven is the method the German, American, Norwegian, French and Czech
-kitchens use when the joint is to be served whole rather than as a stew, and the five sources here
-split into the two answers the oven allows. Three of them roast the meat in dry air — the German one
-bones the shoulder out and gives it three hours at 80 °C on a rack, the American one sears it in an
-oven-safe pan and finishes it uncovered at 190 °C, the Norwegian one dry-brines a whole bone-in
-shoulder overnight and roasts it at 160 °C — and all three stop the joint by core temperature (55 or
-65 °C German, 70 °C American, 54 °C Norwegian). The other two sear hard first and then put a lid on: the French-Canadian one
+Roasting the shoulder in the oven is the method the German, American, Norwegian, French-Canadian,
+Czech and Danish kitchens use when the joint is to be served whole rather than as a stew, and the six
+sources here split into the two answers the oven allows. Three of them roast the meat in dry air — the
+German one bones the shoulder out and gives it three hours at 80 °C on a rack, the American one sears
+it in an oven-safe pan and finishes it uncovered at 190 °C, the Norwegian one dry-brines a whole
+bone-in shoulder overnight and roasts it at 160 °C — and all three stop the joint by core temperature
+(55 or 65 °C German, 70 °C American, 54 °C Norwegian). The other three put a lid on: the French-Canadian one
 browns a two-kilo bone-in shoulder at 230 °C for half an hour, drops the oven to 150 °C and roasts it
 half-submerged in red wine for three to four hours before twenty minutes uncovered at 220 °C for a
 crust; the Czech one gives it twenty minutes at 220 °C, then a covered hour with spiced wine poured
-over it, and rests it half an hour. The difference between the two families is what the oven is doing:
+over it, and rests it half an hour; the Danish one roasts a whole shoulder covered at 100 °C for five
+to six hours in cream, sherry and bouillon and pulls it into strands. The difference between the two families is what the oven is doing:
 in the dry one it is a slow, even heat that must not overshoot a pink core, and in the covered one it
 is simply a gentler hob under a pot that has already been deglazed — the second family is a braise with
 the oven as the heat source, and the braise leaf of this cut collects the stovetop versions of the same
@@ -46,16 +48,17 @@ from going grey at the outside while the middle is still cool.
 
 ## Styckesprofil
 
-Att ugnssteka rådjursbogen är metoden de tyska, amerikanska, franska och tjeckiska köken tar till när
-hela detaljen ska serveras i ett stycke i stället för som gryta, och de fem källorna här delar sig i
-ugnen två svar. Tre av dem steker i torr luft — den tyska benar ur bogen och ger den tre timmar på
+Att ugnssteka rådjursbogen är metoden de tyska, amerikanska, norska, fransk-kanadensiska, tjeckiska
+och danska köken tar till när hela detaljen ska serveras i ett stycke i stället för som gryta, och de
+sex källorna här delar sig i ugnen två svar. Tre av dem steker i torr luft — den tyska benar ur bogen och ger den tre timmar på
 galler i 80 grader, den amerikanska bryner den i en ugnsfast panna och avslutar utan lock i 190 grader,
 och den norska saltar en hel bog med ben över natten och ugnssteker den i 160 grader — och alla tre
-stoppar steken på kärntemperatur. De andra två bryner hårt först och lägger sedan på locket:
-den fransk-kanadensiska bryner en bogen på två kilo med ben i 230 grader en halvtimme, sänker ugnen
-till 150 grader och låter den gå halvt nedsänkt i rödvin i tre till fyra timmar innan tjugo minuter
-utan lock i 220 grader ger skorpa, och den tjeckiska ger den tjugo minuter i 220 grader och sedan en
-täckt timme med kryddat vin över. Skillnaden mellan familjerna är vad ugnen gör: i den torra är den en
+stoppar steken på kärntemperatur. De andra tre lägger på locket: den fransk-kanadensiska
+bryner en bogen på två kilo med ben i 230 grader en halvtimme, sänker ugnen till 150 grader och låter
+den gå halvt nedsänkt i rödvin i tre till fyra timmar innan tjugo minuter utan lock i 220 grader ger
+skorpa, den tjeckiska ger den tjugo minuter i 220 grader och sedan en täckt timme med kryddat vin över,
+och den danska ugnssteker en hel bog täckt i 100 grader i fem till sex timmar med grädde, sherry och
+buljong och drar isär den i strimlor. Skillnaden mellan familjerna är vad ugnen gör: i den torra är den en
 långsam, jämn värme som inte får springa förbi en rosa kärna, och i den täckta är den bara en mildare
 platta under en gryta som redan fått sin stekyta — den familjen är en brässering med ugnen som
 värmekälla. Ingen källa här ugnssteker bogen utan lock i normal ugnsvärme till genomstekt; detaljen
@@ -319,7 +322,20 @@ makes its own.
   which is Slavic under the project's own definition). **Groups A and C are empty**: roe deer is a
   European species and the in-language searches in Japanese, Chinese, Arabic and Turkish returned
   nothing for this cut — a search finding, not a claim about the world.
+- **Searched 2026-12-20 for a served or rested temperature.** German (`Rehschulter Kerntemperatur
+  nach dem Ruhen servieren`, `Rehschulter Rezept Kerntemperatur servieren nach Ruhezeit`), Swedish
+  (`rådjursbog ugnsstekt innertemperatur`, `rådjursbog ugn`), Norwegian (`rådyrbog stekt i ovn
+  kjernetemperatur`), Czech (`srnčí plec pečená v troubě teplota po odpočinku`) and English/French
+  (`roe deer shoulder oven roast recipe core temperature rest serve Celsius`, `épaule de chevreuil
+  rôtie au four température de service`) searches returned no oven-roast roe deer shoulder recipe that
+  states what the joint serves at after resting. The closest pages are guides or other cuts: German
+  grillfuerst.de's *Rehschulter Rezept* (85 °C core, 15 min rest, German — duplicate tradition and no
+  served figure), Swedish professionalsecrets.se's *Rådjursbog* guide (55–60 °C target, 10 min rest, no
+  quantities or steps) and Swedish carinasrecept's *Rådjursbog i stekpåse* (oven bag at 150 °C, 2–2.5 h,
+  fork-tender, no core figure). The last is a real Swedish full recipe and the strongest lead if a
+  seventh source ever replaces one under the rules; the leaf is at its six-source ceiling and no
+  earlier record is rewritten.
 - **Numeric sources:** 3. **No `## Temperature consensus` is opened**, because none of the three
   states a served figure alongside its pull.
 
-> ⚠️ **COLLECTION GATE MET (6 sources, 6 traditions) — ANALYSIS GATE NOT MET (3 numeric sources, no served figure).** Verified 2026-12-06, later pass.
+> ⚠️ **COLLECTION GATE MET (6 sources, 6 traditions) — ANALYSIS GATE NOT MET (3 numeric sources, no served figure).** Verified 2026-12-20.

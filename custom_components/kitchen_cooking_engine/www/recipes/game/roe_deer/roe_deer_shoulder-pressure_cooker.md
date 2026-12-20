@@ -6,6 +6,7 @@ name: Roe Deer Shoulder × Pressure Cooker
 category: game
 meat: roe_deer
 cut_type: Roe Deer
+culinary_groups: [B, D]
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 2
@@ -27,28 +28,31 @@ carryover_temp_c: 2
 
 A pressure cooker is the modern French answer to the shoulder and the one method in this cut that
 finishes a whole joint in under an hour: the Cookeo, Moulinex's electric pressure multicooker, is
-sold with venison shoulder as one of its own recipes, and three French sources here cook the cut in
-it for 35, 40 and 45 minutes where the oven and the crock pot need three to eight hours. The physics
-are the reason. In a sealed pot the liquid is held at about 120 °C instead of 100 °C, and collagen
-hydrolyses on a curve that roughly halves its time for every ten degrees, so the shoulder's seams give
-way inside the hour. What the method takes away is the two things a braise gets for free: there is no
-evaporation, so the sauce stays thin and has to be floured or finished with a liaison, and there is no
-way to probe the meat during the cook, so every source judges by the time it states and by the fork
-afterwards. The browning still has to be done first, in the appliance's *dorure* mode or in a pan, and
-every source here does it — the pressure stage does not brown anything, it only softens.
+sold with venison shoulder as one of its own recipes, and the French and Danish sources here cook
+the cut in it for 40 and 45 minutes where the oven and the crock pot need three to eight hours. The
+physics are the reason. In a sealed pot the liquid is held at about 120 °C instead of 100 °C, and
+collagen hydrolyses on a curve that roughly halves its time for every ten degrees, so the shoulder's
+seams give way inside the hour. What the method takes away is the two things a braise gets for free:
+there is no evaporation, so the sauce stays thin and has to be floured or finished with a liaison,
+and there is no way to probe the meat during the cook, so every source judges by the time it states
+and by the fork afterwards. The browning is usually done first, in the appliance's *dorure* mode or
+in a pan — four of the five sources here do it — though the Danish blanquette recipe skips it and
+lays bacon over the shoulder to colour the fond instead; the pressure stage does not brown anything,
+it only softens.
 
 ## Styckesprofil
 
 Tryckkokaren är det moderna franska svaret på rådjursbogen och den enda metoden i den här detaljen som
 blir klar med en hel stek på under timmen: Cookeo, Moulinex elektriska tryckkokare, säljs med
-rådjursbog som ett av sina egna recept, och tre franska källor här tillagar detaljen i den på 35, 40
-och 45 minuter där ugnen och slow cookern behöver tre till åtta timmar. Fysiken är skälet. I en sluten
-gryta hålls vätskan kring 120 grader i stället för 100, och bindväven löses upp betydligt fortare, så
-bogens sömmar ger med sig inom timmen. Det metoden tar bort är de två saker en brässering får gratis:
-ingen vätska avdunstar, så såsen förblir tunn och måste redas eller avslutas med en redning, och köttet
-kan inte mätas under koket, så varje källa dömer efter den tid den anger och efter gaffeln bagefter.
-Stekytan måste fortfarande tas först, i apparatens *dorure*-läge eller i en panna, och alla källor här
-gör det — trycksteget bryner ingenting, det mjukar bara upp.
+rådjursbog som ett av sina egna recept, och de franska och danska källorna här tillagar detaljen i den
+på 40 respektive 45 minuter där ugnen och slow cookern behöver tre till åtta timmar. Fysiken är
+skälet. I en sluten gryta hålls vätskan kring 120 grader i stället för 100, och bindväven löses upp
+betydligt fortare, så bogens sömmar ger med sig inom timmen. Det metoden tar bort är de två saker en
+brässering får gratis: ingen vätska avdunstar, så såsen förblir tunn och måste redas eller avslutas
+med en redning, och köttet kan inte mätas under koket, så varje källa dömer efter den tid den anger
+och efter gaffeln bagefter. Stekytan brukar tas först, i apparatens *dorure*-läge eller i en panna —
+fyra av de fem källorna här gör det — men det danska blanquette-receptet hoppar över det och lägger
+bacon över bogen i stället; trycksteget bryner ingenting, det mjukar bara upp.
 
 ## Source recipes
 
@@ -163,9 +167,39 @@ gör det — trycksteget bryner ingenting, det mjukar bara upp.
 
 ---
 
+### 5. Jens Folke (Køkkenkemisten) / GastroFun.dk — Rådyrbov med Blanquette sauce og vilde svampe (Danish)
+**Inspired by**: GastroFun.dk, Jens Folke (Køkkenkemisten), "Rådyrbov med Blanquette sauce og vilde svampe"; https://gastrofun.dk/opskrift/raadyrbov-med-blanquette-sauce-og-vilde-svampe (fetched 2026-12-20, HTTP 200)
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 45 min at pressure (120 °C / 2 atm) · **Rest**: 10 min for the sauce
+
+*The Danish answer, from food writer Jens Folke on GastroFun.dk: a whole rådyrbov trimmed to fit the pressure cooker, rubbed with crushed juniper, salt and pepper, covered with bacon and cooked 45 minutes at 120 °C, served with a blanquette sauce of the pressure-cooker fond, port and wild mushrooms. The only thermometer figures it states are for the sauce, not the meat.*
+
+**Ingredients**
+- 1 whole roe deer shoulder (rådyrbov), trimmed of membranes and sinews and cut at the heel and shoulder blade to fit the pot
+- 4 slices bacon, preferably homemade
+- 6 juniper berries, crushed
+- 4 bay leaves
+- 3 dl strong game stock (or water plus red wine)
+- Salt and pepper
+- For the blanquette sauce: 3 dl stock from the pressure cooker, ½ dl port or Madeira, 100 g finely sliced fried wild mushrooms, 150 ml crème fraîche 38 %, 1 carton egg yolks, 15 ml lemon juice, salt and pepper
+
+**Method**
+1. Free the shoulder of membranes and sinews, and cut it at the heel and at the shoulder blade so it fits in the pressure cooker; clip the top of the shank if it is too long for the pot.
+2. Rub the shoulder with crushed juniper, salt and pepper.
+3. Put the shoulder in the pressure cooker, cover it with the bacon and pour in the stock.
+4. Bring the cooker to 120 °C (2 atm) as quickly as possible and cook the meat for 45 minutes; let the cooker cool, take the meat out and keep it warm under foil.
+5. Taste the stock and reduce it if needed; measure out the 3 dl for the sauce.
+6. Mix the crème fraîche, egg yolks and lemon juice in a bowl.
+7. Bring the fond to the boil with the port and check that it reaches more than 95 °C so the alcohol evaporates; pour 1 dl of the boiling fond into the crème fraîche mixture and stir smooth, then take the pan off the heat and return everything to the pan.
+8. Fry the mushrooms with bacon in a little butter and add them to the sauce; heat the sauce gently, stirring, to 83–84 °C so it thickens without splitting, then leave it covered for 10 minutes before serving.
+9. Insert the probe into the thickest part of the shoulder once the pot is open: **Pull temperature: not stated by source** — the source gives the 45 minutes at 120 °C and no core figure for the meat; the 83–84 °C reading belongs to the sauce.
+10. Final serving temperature: **not stated by source**. Serve the shoulder with the blanquette sauce, new potatoes and seasonal vegetables.
+
+
+---
+
 ## Temperature evidence — the analysis gate is not met
 
-This leaf holds **four source recipes from four national traditions** (one French, one American, one German, one Austrian), so the collection floor is met in both count and diversity. **Groups are still B only**, because every one of those four traditions is Western or Central European; no Nordic, Slavic, Asian, Arabic or African pressure-cooked roe deer shoulder was found. None of the four states a core temperature: a pressure cooker cannot be opened mid-cook, and all four therefore give a time at pressure instead. `## Temperature consensus` cannot open, and there is nothing numeric to put in it.
+This leaf holds **five source recipes from five national traditions** (one French, one American, one German, one Austrian, one Danish), so the collection floor is met in both count and diversity. **Groups B and D** are represented: the Danish GastroFun recipe added on 2026-12-20 closes the Group B-only gap the earlier passes recorded. Groups A and C are still empty, because no Asian, Arabic or African pressure-cooked roe deer shoulder was found. None of the five states a core temperature for the meat: a pressure cooker cannot be opened mid-cook, and all five therefore give a time at pressure instead. `## Temperature consensus` cannot open, and there is nothing numeric to put in it — the 83–84 °C that GastroFun checks is the liaison temperature of the sauce, not the shoulder.
 
 The leaf was at six sources until 2026-12-06 and three of those were French — the Moulinex Cookeo card, a second Cookeo card from recettescookeo.com and a third from chefcookeo.fr. Three publishers of the same French domestic tradition is exactly the duplication the analysis checklist forbids, so the two subsidiary Cookeo cards were removed and the Moulinex card kept as the tradition's representative (it is the appliance maker's own publication and the one the others follow). Their timings are recorded here so the figures stay in the tree: Recettes Cookeo's *épaule façon bourguignon au vin blanc* gives 45 minutes at pressure and Chef Cookéo's *ragoût de chevreuil* gives 35.
 
@@ -177,9 +211,9 @@ The leaf was at six sources until 2026-12-06 and three of those were French — 
 | Harvesting Nature | American (B) | 55 min high | 1.1 kg roast | not stated |
 | Fissler | German (B) | 20–25 min at setting 3 | 750 g, 3 cm cubes | not stated |
 | Diener | Austrian (B) | 8–10 min at level 2 | 400–500 g, 2 cm cubes | not stated |
+| GastroFun (Jens Folke) | Danish (D) | 45 min at 120 °C (2 atm) | 1 whole shoulder | not stated (83–84 °C is the sauce's liaison temperature) |
 
-The French and American times line up with the mass: 35 minutes for 800 g in pieces, 40 for 900 g
-whole, 45 for 750 g with flour and wine, 55 for a 1.1 kg joint. The two German-language cards break
+The French, American and Danish times line up with the mass: 35 minutes for 800 g in pieces, 40 for 900 g whole, 45 for 750 g with flour and wine, 45 for a whole shoulder at 120 °C in the Danish recipe (with bacon and stock), 55 for a 1.1 kg joint. The two German-language cards break
 that pattern in the opposite direction and are worth recording for it: Fissler gives the same 750 g as
 the French source and only 20–25 minutes, and Diener gives 8–10 minutes for cubes half the size. The
 honest reading is that the pressure time in this corpus tracks **the size of the pieces** far more than
@@ -220,26 +254,45 @@ gains a weeknight dish and loses the crust, the reduction, and any temperature t
   and carried three French cards, which breaks the one-source-per-tradition rule. The two subsidiary
   Cookeo cards were removed and the Moulinex original kept, so the leaf now holds four sources in four
   traditions — at the floor, with the same group spread as before.
-- **Searched in-language (2026-12-06):** French (`épaule de chevreuil Cookeo`, `épaule de chevreuil
-  cocotte minute`, `ragoût de chevreuil cookeo`), German (`Rehschulter Schnellkochtopf`, `Rehschulter
-  Dampfkochtopf`, `Rehschulter Drucktopf`), Austrian, Swedish (`rådjursbog tryckkokare`), Danish
-  (`rådyrbov trykkoger`), Czech and Slovak (`srnec plec tlakový hrnec`, `srnčia plec tlakový
-  hrniec`), Italian (`capriolo pentola a pressione spalla`), English (`venison shoulder pressure
-  cooker`, `instant pot venison roast`).
+- **Extended 2026-12-20 (fourth pass).** Added the Danish GastroFun.dk recipe (Jens Folke /
+  Køkkenkemisten), which cooks a whole rådyrbov 45 minutes at 120 °C and closes the Group B-only gap:
+  the leaf now holds five sources in five traditions and Groups B and D.
+- **Searched in-language (2026-12-06, and again 2026-12-20):** French (`épaule de chevreuil Cookeo`,
+  `épaule de chevreuil cocotte minute`, `ragoût de chevreuil cookeo`), German (`Rehschulter
+  Schnellkochtopf`, `Rehschulter Dampfkochtopf`, `Rehschulter Drucktopf`), Austrian, Swedish
+  (`rådjursbog tryckkokare`, `rådjursbog tryckkokare recept`), Danish (`rådyrbov trykkoger`,
+  `rådyrbov trykkoger gryde opskrift`), Norwegian (`rådyrbov trykkoker`), Finnish (`metsäkauriin
+  lapa painekattila`, `metsäkauriin lapa resepti painekattila`), Czech (`srnčí plec tlakový hrnec`,
+  `srnčí plec papiňák`), Slovak (`srnčia plec tlakový hrniec`), Polish (`łopatka sarny szybkowar`,
+  `łopatka sarny przepis duszona`), Hungarian (`őz lapocka kuktában`, `őz lapocka recept kuktában`),
+  Italian (`spalla di capriolo pentola a pressione`, `capriolo pentola a pressione spalla`), Russian
+  (`косуля лопатка скороварка`, `косуля лопатка мультиварка скороварка`), English (`venison shoulder
+  pressure cooker`, `instant pot venison roast`).
 - **Fetched and read in full (HTTP 200, 2026-12-06):** moulinex.fr, recettescookeo.com,
-  chefcookeo.fr, harvestingnature.com, fissler.com, diener.cc.
+  chefcookeo.fr, harvestingnature.com, fissler.com, diener.cc. **Fetched 2026-12-20:** gastrofun.dk.
 - **Examined and not used:** marchedici.fr's Cookeo paragraph (a guide repeating the Moulinex
   figures, not a recipe); recipenames.com, tastyoven.com, windingcreekranch.org and
   pressurecookingtoday.com (all American Instant Pot venison roasts with no cut named, and the last
   is a stew); kitchendemy.com (a time table, not a recipe); ljv-nrw.de's *Rehbraten im
   Schnellkochtopf* (25–40 min) cooks a whole 3 kg haunch roast, not a shoulder, so it belongs to
-  `roe_deer_haunch` and not here; the Czech, Slovak, Italian, Swedish and Danish searches returned no
-  pressure-cooked shoulder at all — the appliance simply is not part of those game kitchens in
-  published form.
-- **Culinary groups represented:** **B only** (French, American, German, Austrian). **Groups A, C and
-  D are empty**: no Nordic, Slavic, Asian, Arabic or African pressure-cooked roe deer shoulder was
-  found in any language searched. The four traditions now satisfy the diversity gate; the group
-  spread does not, and that is the leaf's remaining open gap.
+  `roe_deer_haunch` and not here; dk-kogebogen.dk's *Dyregryde i trykkoger* (a generic "dyrekød fra
+  bov eller kølle", not roe deer shoulder named, no author and no temperature, and 15–20 min);
+  nonsolorate.altervista.org's *Spezzatino di capriolo in pentola a pressione* (Italian, Group B,
+  roe deer stew meat not named as shoulder, a personal blog with no named author, and no core
+  temperature — the 60 minutes at pressure is recorded here as the only Italian pressure-cooker
+  lead); Polish smaker.pl and przyslijprzepis.pl *łopatka z sarny* (braised in cast iron, not a
+  pressure cooker); Hungarian mesterszakacs.hu *Káposztával töltött őzlapocka* and gasztrotrend.hu
+  *Kukoricás őzragu* (stuffed/braised, not pressure-cooked); Finnish ripaustryffelia.wordpress.com
+  and nordichunt.blogspot.com metsäkauriin lapa (oven and cast iron, not pressure-cooked); Slovak
+  svetreceptov.blogspot.com *Jelenie rezne v tlakovom hrnci* (red deer, not roe deer shoulder);
+  Russian kalashnikov.club *Охотничья кастрюля*, gastronom.ru, povar.ru and cookingman.ru
+  (kazan, pan or oven, not a pressure cooker). The Czech, Slovak, Italian, Swedish, Norwegian,
+  Finnish, Polish, Hungarian and Russian searches on 2026-12-20 returned no further
+  pressure-cooked roe deer shoulder.
+- **Culinary groups represented:** **B and D** (French, American, German, Austrian, Danish).
+  **Groups A and C are empty**: no Asian, Arabic or African pressure-cooked roe deer shoulder was
+  found in any language searched. The diversity gate and Group D are now met; Group A, Group C and
+  a core temperature figure remain the leaf's open gaps.
 - **Numeric sources:** 0. **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions, Group B only) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06, third pass.
+> ⚠️ **COLLECTION GATE MET (5 sources, 5 traditions, Groups B and D) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-20, fourth pass.
