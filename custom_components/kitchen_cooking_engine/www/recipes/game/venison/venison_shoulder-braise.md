@@ -6,6 +6,7 @@ name: Shoulder × Braise
 category: game
 meat: venison
 cut_type: Venison
+culinary_groups: [A, B, C, D]
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 2
@@ -14,11 +15,11 @@ carryover_temp_c: 2
 
 ## Cut profile
 
-Venison shoulder braised low and slow becomes fall-apart tender as the substantial collagen content (higher than in the leg or loin) converts to gelatin over 1.5–3 hours of gentle moist-heat cooking. The typical European method: sear all over in hot oil to develop colour and Maillard flavour, then braise covered in a roasting pan with vegetables, wine, berry juice or stock at 150–170°C / 300–340°F. British tradition often cubes the shoulder for a casserole/stew rather than braising it whole. German tradition (*Rehschulter geschmort*) typically keeps the shoulder bone-in and uses juniper berries, game herbs (thyme, rosemary), and elderberry or pear juice as the braising medium. No probe temperature target for pulled results — the meat is done when it is fork-tender and falling away from the bone; at this stage internal temperature is typically 85–95°C / 185–203°F.
+The venison shoulder is the forequarter of the deer, a hard-working group of muscles around the shoulder blade with dense connective tissue and little intramuscular fat. Braising suits it because hours in a covered pot at low heat convert that collagen to gelatin, so the meat turns fork-tender and the cooking liquid becomes a sauce. Sear the shoulder first for colour, then cook it covered with wine, stock, vegetables and aromatics; the cut is judged mostly by texture rather than by a pink centre. Carryover is small because the meat sits in hot liquid.
 
 ## Styckesprofil
 
-Bräserad hjortbog är den mest smakrika delen av djuret och den som belönar lång tillagning bäst: bindväven i den hårt arbetade framdelen omvandlas till gelatin under 1,5–3 timmar vid 160–170 °C i täckt gryta. Bryn bogen runt om i het olja först, så att Maillard-aromer och färg byggs upp, och bräsera sedan med rödvin, viltfond, lök, morot, enbär och rosmarin. Innertemperatur: **85–95 °C** när köttet faller av benet. Sond i den tjockaste muskeln, borta från skulderbladsbenet, och eftervärmning är försumbar eftersom köttet ligger i vätska.
+Hjortbogen är framdelen från skulderbladet ned till armbågen, en hårt arbetad muskelgrupp med tät bindväv och litet intramuskulärt fett. Bräsering passar därför att lång tid i täckt gryta vid låg värme omvandlar bindväven till gelatin, så att köttet blir mört och faller isär och kokvätskan blir sås. Bryn bogen först för färg och låt den sedan gå täckt med vin, fond, rotfrukter och kryddor; köttet bedöms mest med gaffelprov snarare än efter rosa kärna. Eftervärmningen är liten eftersom köttet ligger i het vätska.
 
 
 ## Source recipes
@@ -160,14 +161,61 @@ Bräserad hjortbog är den mest smakrika delen av djuret och den som belönar l�
 
 ---
 
+### 6. Josh Auerhammer — Stuffed venison shoulder (American)
+**Inspired by**: Josh Auerhammer, Flathead Beacon, "Stuffed Venison Shoulder"; https://flatheadbeacon.com/2011/09/18/stuffed-venison-shoulder/ (fetched 2026-12-20; published 2011-09-18).
+**Tradition**: American — **Culinary Group B** (North American).
+**Serves**: not stated · **Prep**: not stated · **Cook**: until 135–140 °F · **Rest**: 10 min
+
+**Ingredients**
+- 1 venison shoulder (blade roast)
+- 1 bottle red wine
+- 2 cups wild rice, cooked
+- 1 medium onion, diced
+- 8 ounces wild or cultivated mushrooms, roughly chopped
+- 2 cloves garlic, minced
+- 1/4 cup parsley, chopped
+- 2 eggs
+- 1 rosemary sprig
+- Coarse sea salt and cracked black pepper
+
+**Method**
+1. Slowly cook the onion, mushrooms and garlic until just translucent; cool to room temperature, then mix with the wild rice, parsley and eggs and refrigerate.
+2. Preheat the oven to **250 °F**. Cut the shoulder horizontally almost in half and open it flat (butterfly cut).
+3. Spread the rice mixture over the butterflied roast within 1 inch of the edges, roll the meat around the filling and tie it with butcher's twine.
+4. Heat a large casserole on the stove, season the venison heavily with salt and pepper and sear it on the outside until golden brown.
+5. Reduce the heat, add the rosemary and carefully pour the bottle of wine over the roast. Cover with a tight lid and place in the oven.
+6. Cook until the centre reaches **135–140 °F (57–60 °C)**. **Pull at 57–60 °C** (135–140 °F). The source gives no probe-placement instruction, so insert the probe into the thickest part of the meat, away from bone and stuffing.
+7. Rest **10 minutes**. **Final serving temperature: not stated by source.** Remove the twine, slice the roast into 1–1.5-inch pieces, reduce the wine by two-thirds, strain and serve with vegetables and the wine reduction.
+
+---
+
+## Temperature evidence — the consensus gate is not met
+
+| Source | Stated reading | Tradition |
+|---|---|---|
+| BBC Good Food | none stated; fork-tender after 1½ h at 180 °C | British |
+| Chefkoch.de | none stated; 1½–2 h at 160 °C | German |
+| Jenny Nguyen-Wheatley | none stated; 2–2.5 h at 175 °C | Vietnamese |
+| Hank Shaw | none stated; 3–10 h at 200 °F (93 °C) | Senegalese |
+| Marie Svarcova | none stated; 2.5 h at 160–170 °C | Czech |
+| Josh Auerhammer / Flathead Beacon | **pull 135–140 °F (57–60 °C)**, rest 10 min; served temperature not stated | American |
+
+Six records cover four culinary groups (A, B, C, D). **One record states a pull/core figure** (Flathead Beacon, 57–60 °C for a stuffed, rolled shoulder) and five state none. No record gives a numeric final serving temperature, so under `RECIPE_ANALYSIS_TOR.md` this leaf has zero numeric sources and `## Temperature consensus` is not opened.
+
 ## What makes this method special
-Braising is the method that tames the venison shoulder's dense connective tissue: hours in a covered pot at 150–180 °C turn the collagen into gelatin, so the meat falls from the bone and the liquid becomes a glossy sauce. The shoulder's strong game flavour stands up to red wine, juniper, berries and spice; the five sources show a British casserole, a German elderberry-and-pear braise, a Vietnamese bò kho-style stew with lemongrass and five-spice, a Senegalese mustard-and-cumin roast and a Czech game-spice braise. None states an internal temperature; all use time and tenderness.
+Braising is the method that tames the venison shoulder's dense connective tissue: hours in a covered pot at low heat turn the collagen into gelatin, so the meat falls from the bone and the liquid becomes a glossy sauce. The shoulder's strong game flavour stands up to red wine, juniper, berries and spice; the six sources show a British casserole, a German elderberry-and-pear braise, a Vietnamese bò kho-style stew with lemongrass and five-spice, a Senegalese mustard-and-cumin roast, a Czech game-spice braise and an American stuffed, rolled shoulder pulled at 57–60 °C for slicing. Five sources use time and tenderness only; the sixth gives the sole core figure.
 
 ## Summary
-Braising turns the tough, collagen-rich venison shoulder into tender, shreddable meat in a deeply flavoured sauce. It is the best match for the shoulder when the goal is pulled or fork-tender meat; the cost is hours of cooking. Brown the meat first and keep the pot covered.
+Braising turns the tough, collagen-rich venison shoulder into tender, shreddable meat in a deeply flavoured sauce, or into a sliceable stuffed roll when the shoulder is butterflied and pulled lower. It is the best match for the shoulder when the goal is fork-tender meat; the cost is hours of cooking. Brown the meat first and keep the pot covered. Six fetched sources cover Groups A–D; one gives a pull figure (57–60 °C) and none gives a served temperature.
 
 ## Collection status and search log
 
-**Collection complete for the 4–6-source gate** — 5 source recipes covering all four culinary groups (A, B, C, D). No source states an internal temperature, so no `## Temperature consensus` is opened. The German Chefkoch source is corrected from Group D to Group B (Germany is Central Europe). Searched in English, German, Czech, French and Vietnamese.
+**Collection complete for the 4–6-source gate** — 6 source recipes covering all four culinary groups (A, B, C, D). One source gives a pull/core figure (Flathead Beacon, 57–60 °C); no source gives a numeric served temperature, so the analysis gate is not met and no `## Temperature consensus` is opened. The German Chefkoch source is corrected from Group D to Group B (Germany is Central Europe).
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-15. Five source recipes with full ingredients and numbered steps; method description and summary written; no consensus because no source gives a numeric endpoint.
+- **Searched in-language (2026-12-20):** English (`braised venison shoulder internal temperature`, `venison shoulder braise 195°F 200°F 90°C`), German (`Rehschulter schmoren Kerntemperatur Rezept`, `Rehschulter Rezept 80 °C 85 °C Kerntemperatur Zutaten`), French (`épaule de chevreuil braisée température à cœur recette`), Czech (`srnčí plec dušená teplota vnitřní recept`), Swedish (`hjortbog bräsera 85 grader recept`) and Danish/Norwegian (`hjortebog` / `hjortebov` braiseret kjernetemperatur opskrift).
+- **Fetched and read in full (2026-12-20):** Flathead Beacon, Josh Auerhammer, *Stuffed Venison Shoulder* (record 6; American, full quantities, numbered steps, pull 135–140 °F / 57–60 °C, rest 10 min).
+- **Examined and not used:** Oberpfalz Beef *Rehschulter mit Knochen* (German butcher page gives a core figure of about 85 °C but no ingredient quantities, so it is not a full recipe record); Grillfürst *Rehbraten Rezept* (German, full recipe with 80–85 °C core, but Germany is already represented in this leaf and a second German record would breach the distinct-tradition rule); Hunting Magazine, Bobby Thompson, *Venison Blade Roast* (American, full recipe with 195–205 °F, but the same American tradition as record 6 and no place left inside the 4–6-source gate); WildJaeger and Alber der Metzger (German, no core figure or duplicate tradition); EatHealthy365 and Sauce Recipes Lab (unnamed or weak author signals, not used).
+- **Searched 2026-12-20 for a served or rested temperature.** None of the six sources states a served figure after resting. **Sources with a core/pull figure:** 1 (Flathead Beacon); **numeric sources:** 0 (no served figure). **No `## Temperature consensus` is opened.**
+- **Gaps recorded:** the former unsourced 85–95 °C profile statement was removed; the six records now support only the single 57–60 °C pull from record 6, and five records publish no internal temperature.
+
+> ✅ Collection gate met — six fetched sources covering Groups A–D; one gives a pull/core figure (57–60 °C) and five give none; no served figure, so the analysis gate is not met. Verified 2026-12-20.
