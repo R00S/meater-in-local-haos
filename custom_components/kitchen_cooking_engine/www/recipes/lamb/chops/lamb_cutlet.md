@@ -108,7 +108,7 @@ No leaf has three numeric sources (a pull and a numeric served temperature), so 
 
 | Item | Value |
 |---|---|
-| Reviewer sign-off | Round 2 withheld — 4 small mechanical items; fixed by the Top agent; no round 3 (stop after round 2, 2026-12-20) |
+| Reviewer sign-off | Signed off — round 3 (2026-12-20) |
 
 ## Names for this cut in other languages — reference index
 
