@@ -9,21 +9,28 @@ cut_type: Chops & Tenderloin
 rest_time_min: 0
 rest_time_max: 3
 carryover_temp_c: 1
+culinary_groups: [A, B, D]
 -->
 # Pork Tenderloin × Sous Vide — Recipe Temperature Research
 
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `pork` |
+| Cut type folder | `chops/` |
+| Cut slug | `pork_tenderloin` |
+| Method slug | `sous_vide` |
+| File | `pork_tenderloin-sous_vide.md` |
+| Full path | `www/recipes/pork/chops/pork_tenderloin-sous_vide.md` |
+
 ## Cut profile
 
-The tenderloin is the cut that gains most from a water bath, because it is the cut with the least
-margin: no fat cover, uniform fine fibres, and a range of about ten degrees between pink and dry. A
-bath holds the whole piece at one temperature, so the difference between the outside and the centre —
-the thing that ruins a pan-seared fillet's tapered tip — disappears.
+The tenderloin is the cut that gains most from a water bath, because it is the cut with the least margin: no fat cover, uniform fine fibres, and a range of about ten degrees between pink and dry. A bath holds the whole piece at one temperature, so the difference between the outside and the centre — the thing that ruins a pan-seared fillet's tapered tip — disappears.
 
-The piece is also small and even enough that the bath never has to be long: every source here cooks it
-in one to four hours, and three of the five settle on ninety minutes. Because nothing evaporates
-inside the bag, there is no carryover to speak of (1–2 °C) and no need for the long rest a roasted
-tenderloin wants; the crust, when it comes, is a thirty-second-per-side sear on a dry surface after the
-bath, and the sources are unanimous that the meat must be patted dry first or it steams.
+The piece is also small and even enough that the bath never has to be long: every record here cooks it in one to four hours, and most settle on about two hours. The five records set the bath at 58–60 °C (136–140 °F). Because nothing evaporates inside the bag, there is no carryover to speak of (1–2 °C) and no need for the long rest a roasted tenderloin wants; the crust, when it comes, is a short sear on a dry surface after the bath, and the sources are clear that the meat must be patted dry first or it steams.
+
+**Numeric sources: 0. Pull or core figures: 0. Bath figures: 5.** No record states both a pull (or core) figure and a separate served or rested temperature, and no record prints a meat temperature at all. Every number is a bath setting, quoted as such; the water is not the meat. The consensus gate of three numeric sources is not met, so no `## Temperature consensus` section is opened.
 
 ## Styckesprofil
 
@@ -39,95 +46,36 @@ först, annars ångas det i stället för att brynas.
 ## Source recipes
 
 ### 1. Holger Rørby Madsen / Madens Verden — Svinemørbrad sous vide (Danish)
-**Inspired by**: Holger Rørby Madsen, "Svinemørbrad sous vide", Madensverden.dk; https://madensverden.dk/svinemoerbrad-sous-vide/ (fetched 2026-04-24)
-**Serves**: 4 · **Prep**: 10 min · **Cook**: 1 h 30 min bath + 5 min sear · **Rest**: briefly
 
-*The Danish home-cooking site's version, and the coolest bath in the leaf at 58 °C, finished on a
-screaming grill or pan with barbecue sauce brushed on at every turn — the sauce is the crust here, not
-just a glaze.*
+**Inspired by**: Holger Rørby Madsen, "Svinemørbrad sous vide (opskrift med tid og temperatur)", Madensverden.dk; https://madensverden.dk/svinemoerbrad-sous-vide/ (fetched 2026-04-24; re-fetched 2026-12-21).
+**Tradition**: Danish home sous-vide cooking of pork tenderloin finished on the grill or pan with barbecue marinade — **Culinary Group D** (Danish). Named author (Holger Rørby Madsen).
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 1 h 30 min bath + browning · **Rest**: not stated
 
 **Ingredients**
-- 1 pork tenderloin, silverskin removed
+- 1 pork tenderloin
 - Salt and freshly ground pepper
 - 2 rosemary sprigs
 - 2 thyme sprigs
-- 1 portion barbecue sauce, for finishing
+- 1 portion barbecue marinade (from the site's own recipe)
 
 **Method**
-1. Remove the silverskin, season the tenderloin with salt and pepper and vacuum-seal it with the
-   rosemary and thyme.
-2. Set the circulator to **58 °C** and cook the bag **1 hour 30 minutes**; the bath temperature is the
-   cook target because no probe can enter a sealed bag.
-3. Make the sauce while it cooks. Remove the meat, pat it completely dry — moisture prevents a crust.
-4. Heat a grill or pan until screaming hot and brown the tenderloin quickly on all sides, brushing with
-   sauce at each turn.
-5. **Pull at 58–60 °C** (136–140 °F) at the end of the sear — the meat is already cooked and needs only
-   colour. Final serving temperature: **not stated by source** beyond that band; rest briefly, slice
-   diagonally and serve with grilled potatoes.
+1. Set the sous-vide circulator to **58 °C** and the timer to **1 hour 30 minutes**.
+2. Trim the tenderloin of silverskin and fat; season with salt and pepper and lay the rosemary and thyme over it.
+3. Put the tenderloin in a vacuum bag and seal it fully.
+4. Cook the bag for 1½ hours.
+5. Make the barbecue marinade while the meat cooks.
+6. Finish the tenderloin either on the grill over direct heat or in a pan, to give it a seared crust, brushing with the barbecue marinade as it browns.
+7. Serve with the site's roasted garlic potatoes and a salad.
+
+**What the source publishes about temperature**: the bath setting of 58 °C for 1 h 30 min and the note that the meat is already cooked so it only needs browning. No meat-core pull temperature and no served temperature are printed. **Bath figure: 58 °C. Pull figure: none. Served figure: none. Not numeric.**
 
 ---
 
-### 2. ichkoche.at — Schweinefilet sous vide (Austrian)
-**Inspired by**: ichkoche.at, "Schweinefilet im Speckmantel", adapted to sous vide; https://www.ichkoche.at/schweinefilet-im-speckmantel-rezept-13540 (fetched 2026-04-24)
-**Serves**: 2–3 · **Prep**: 10 min · **Cook**: 1 h 30 min bath + 5 min finish · **Rest**: not stated by source
+### 2. Salt Pepper Skillet — Sous vide pork tenderloin (American)
 
-*The Austrian card bags the fillet with shallots, butter and thyme and turns the bag juices into a
-shallot sauce with beef stock — the only source in the leaf that treats the bag liquid as the sauce
-base rather than discarding it.*
-
-**Ingredients**
-- 1 pork tenderloin
-- 2 shallots, quartered
-- 30 g butter
-- 2 thyme sprigs
-- Salt and pepper
-- 100 ml beef stock
-- 20 g cold butter, for the sauce
-
-**Method**
-1. Season the tenderloin and vacuum-seal it with the shallots, butter and thyme.
-2. Set the circulator to **60 °C** and cook **1 hour 30 minutes**; the bath is the cook target.
-3. Strain and reserve the bag juices.
-4. Pat the tenderloin dry, heat a pan until screaming hot with a little oil and sear **1 minute per
-   side** on all sides.
-5. **Pull at 60–63 °C** (140–145 °F) after the sear — the source's core figure. Final serving temperature: **not stated by source**.
-6. Deglaze the pan with the bag juices and stock, reduce, and finish with the cold butter. Slice and
-   serve with the shallot sauce and Bratkartoffeln.
-
----
-
-### 3. Il mattino ha l'uovo in bocca / GialloZafferano Blog — Filetto di maiale sous vide (Italian)
-**Inspired by**: GialloZafferano Blog, "La bistecca perfetta sous vide"; https://blog.giallozafferano.it/ilmattinohaluovoinbocca/la-bistecca-perfetta-sousvide-cottura-sottovuoto/ (referenced 2026-04-24)
-**Serves**: 2 · **Prep**: 5 min · **Cook**: 1 h 30 min–2 h bath + 2 min sear · **Rest**: none
-
-*An Italian blog adaptation of the technique to pork fillet: 60 °C for one and a half to two hours,
-then sixty seconds a side in cast iron, and the flat statement that no resting is needed because the
-juices never moved.*
-
-**Ingredients**
-- 1 pork tenderloin
-- Coarse salt and black pepper, generous
-- Neutral seed oil, for searing
-- Optional: rosemary and garlic in the bag
-
-**Method**
-1. Season the tenderloin generously and vacuum-seal it, with the herbs if using.
-2. Set the circulator to **60 °C** and cook **1.5–2 hours**; the bath is the cook target.
-3. Remove, pat very dry.
-4. Heat a cast-iron pan until screaming hot, add a thin layer of seed oil and sear **60 seconds per
-   side** on all four sides.
-5. **Pull at 60–63 °C** (140–145 °F) — the source's core figure after the sear. Final serving temperature: **not stated by source**; the source states that no resting is needed and slices
-   immediately.
-
----
-
-### 4. Salt Pepper Skillet — Sous vide pork tenderloin (American)
-**Inspired by**: Salt Pepper Skillet, "Sous Vide Pork Tenderloin", 14 February 2019; https://saltpepperskillet.com/sous-vide-pork-tenderloin (fetched 2026-12-06, HTTP 200)
+**Inspired by**: Salt Pepper Skillet, "Sous Vide Pork Tenderloin", 14 February 2019; https://saltpepperskillet.com/sous-vide-pork-tenderloin (fetched 2026-12-06, HTTP 200).
+**Tradition**: American home sous-vide cooking with a butter-basted skillet sear — **Culinary Group B** (American). Author of the Salt Pepper Skillet site.
 **Serves**: 4 · **Prep**: 5 min · **Cook**: 1–4 h bath + 2 min sear · **Rest**: a few minutes
-
-*The American home-cooking reference for the method, built around a doneness chart rather than a
-single temperature: 130 °F, 139 °F and 160 °F for one to four hours, with 139 °F called "medium
-(best)" and the sear done in butter with thyme and rosemary basted over the meat.*
 
 **Ingredients**
 - 450–680 g whole pork tenderloin
@@ -137,25 +85,20 @@ single temperature: 130 °F, 139 °F and 160 °F for one to four hours, with 139
 - Butter, for basting
 
 **Method**
-1. Heat the water bath to **139 °F (59 °C)**, or to the chart temperature for the texture wanted;
-   the bath is the cook target.
-2. Season the tenderloin very liberally and bag it with thyme and rosemary on each side. Seal and cook
-   1 to 4 hours — the source's own recommendation is 1½ hours.
-3. Remove from the bag, pat dry. Heat a heavy skillet over high heat with enough canola oil to coat the
-   bottom and sear **30 seconds per side**, two minutes in total, adding butter and more herbs and
-   basting as it browns.
-4. **Pull at 139 °F** (59 °C) — the bath figure, which the sear moves by only a degree or two.
-   Final serving temperature: **not stated by source**; rest a few minutes and slice.
+1. Heat the water bath to **139 °F (59 °C)**, or to the chart temperature for the texture wanted (the chart gives 130 °F, 139 °F and 160 °F for 1–4 hours, with 139 °F called "medium (best)").
+2. Season the tenderloin very liberally and bag it with thyme and rosemary on each side. Seal and cook 1 to 4 hours — the author's own recommendation is 1½ hours.
+3. Remove from the bag and pat dry. Heat a heavy skillet over high heat with enough canola oil to coat the bottom and sear **30 seconds per side**, two minutes in total, adding butter and more herbs and basting as it browns.
+4. Rest a few minutes and slice.
+
+**What the source publishes about temperature**: the bath settings (130 °F, 139 °F and 160 °F for 1–4 hours; recommended 139 °F for 1½ hours) and the 30-seconds-per-side sear. No meat-core pull temperature and no served temperature are printed. **Bath figure: 59 °C (139 °F; chart 130–160 °F). Pull figure: none. Served figure: none. Not numeric.**
 
 ---
 
-### 5. Fiona Maclean / London-Unattached — Sous-vide pork tenderloin with Dijon cream sauce (British)
-**Inspired by**: Fiona Maclean, "Sous-Vide Pork Tenderloin with Dijon Mustard Cream Sauce", London-Unattached, 14 April 2020; https://www.london-unattached.com/sous-vide-pork-tenderloin (fetched 2026-12-06, HTTP 200)
-**Serves**: 2 · **Prep**: 10 min · **Cook**: 1 h 15 min bath + sear · **Rest**: while the sauce is made
+### 3. Fiona Maclean / London-Unattached — Sous-vide pork tenderloin with Dijon cream sauce (British)
 
-*A restaurant-shaped British version for a small 250 g fillet: 60 °C for 75 minutes (the recipe card
-says 59 °C for at least an hour and up to four), then browned in butter and served with a mustard and
-cream pan sauce. It is the only source here that pairs the bath with a sauce built in the searing pan.*
+**Inspired by**: Fiona Maclean, "Sous-Vide Pork Tenderloin with Dijon Mustard Cream Sauce", London-Unattached, 14 April 2020; https://www.london-unattached.com/sous-vide-pork-tenderloin (fetched 2026-12-06, HTTP 200).
+**Tradition**: British home sous-vide cooking with a Dijon cream pan sauce — **Culinary Group B** (British). Named author (Fiona Maclean).
+**Serves**: 2 · **Prep**: 10 min · **Cook**: 1 h 15 min bath + sear · **Rest**: while the sauce is made
 
 **Ingredients**
 - 250 g pork tenderloin
@@ -171,90 +114,110 @@ cream pan sauce. It is the only source here that pairs the bath with a sauce bui
 
 **Method**
 1. Season the tenderloin, press the thyme and rosemary against it and vacuum-seal.
-2. Cook in a **59–60 °C** bath for at least one hour and up to four — the author's own cook was
-   **60 °C for 75 minutes**; the bath is the cook target.
-3. Ten minutes before serving, melt the butter in a skillet large enough for the whole fillet and
-   soften the shallot; set it aside.
+2. Cook in a **59–60 °C** bath for at least one hour and up to four — the author's own cook was **60 °C for 75 minutes**.
+3. Ten minutes before serving, melt the butter in a skillet large enough for the whole fillet and soften the shallot; set it aside.
 4. Remove the pork from the bag, pat it dry, and brown it on all sides in the butter.
-5. **Pull at 59–60 °C** — the bath figure, with no separate core measurement given. Final serving temperature: **not stated by source**; the meat rests while the sauce is made.
-6. Deglaze with the stock or wine, stir in the mustard and reduce, then take off the heat and add the
-   cream and parsley. Slice into thick medallions and spoon the sauce over.
+5. The meat rests while the sauce is made. Deglaze with the stock or wine, stir in the mustard and reduce, then take off the heat and add the cream and parsley. Slice into thick medallions and spoon the sauce over.
+
+**What the source publishes about temperature**: the bath setting of 59–60 °C for 1–4 hours (author's cook 60 °C for 75 minutes) and the butter sear. No meat-core pull temperature and no served temperature are printed. **Bath figure: 59–60 °C. Pull figure: none. Served figure: none. Not numeric.**
 
 ---
+
+### 4. Gustav Hassert / SwedEats — Fläskfilé sous vide (Swedish)
+
+**Inspired by**: Gustav Hassert, "Fläskfilé Sous Vide Recept", SwedEats; https://swedeats.se/flaskfile-sous-vide-recept (published 18 May 2023; fetched 2026-12-21).
+**Tradition**: Swedish home sous-vide cooking of *fläskfilé* with a quick olive-oil pan sear — **Culinary Group D** (Swedish). Named author (Gustav Hassert).
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 2 h bath + a few min sear · **Rest**: a few minutes
+
+**Ingredients**
+- 1 kg pork tenderloin (*fläskfilé*)
+- 2 garlic cloves, crushed
+- A few sprigs fresh rosemary or thyme
+- 2 tbsp olive oil, for searing
+- Salt and pepper to taste
+
+**Method**
+1. Set the sous-vide water bath to **60 °C**.
+2. Cut the tenderloin into equal pieces if it is long; season each piece generously with salt and pepper.
+3. Place the meat in vacuum bags with the crushed garlic and herbs; seal the bags well.
+4. When the water reaches 60 °C, lower the bags into the water, fully submerged, and cook for **2 hours**.
+5. Remove the bags, cut them open, take out the pieces and dry them thoroughly with kitchen paper.
+6. Heat olive oil in a frying pan over high heat; sear the pieces quickly on all sides until golden, a few minutes.
+7. Let them rest a few minutes before slicing; serve with sauces and sides.
+
+**What the source publishes about temperature**: the bath setting of 60 °C for 2 hours and the note that 60 °C gives a juicy, lightly pink result for *fläskfilé*. No meat-core pull temperature and no served temperature are printed. **Bath figure: 60 °C. Pull figure: none. Served figure: none. Not numeric.**
+
+---
+
+### 5. Christian Nielsen / MadGuru — Kinesisk char siu-svinemørbrad fra sous vide (Cantonese dish)
+
+**Inspired by**: Christian Nielsen (editor), "Kinesisk char siu-svinemørbrad fra sous vide", MadGuru.dk; https://madguru.dk/opskrift/char-siu-sous-vide (published 18 August 2026; fetched 2026-12-21).
+**Tradition**: Cantonese char siu marinade and glaze applied to pork tenderloin cooked sous vide, with a pan or air-fryer finish — **Culinary Group A** (by the Cantonese dish). Boundary note: Danish recipe site and editor, labelled by the dish; the page notes that the traditional cut is fatty pork neck or shoulder and that tenderloin is the quicker home version.
+**Serves**: 4 · **Prep**: not stated (+ at least 2 h marinate) · **Cook**: 2 h bath + about 10 min finish · **Rest**: 5 min
+
+**Ingredients**
+- 700 g pork tenderloin (*svinemørbrad*)
+- 3 tbsp (45 g) hoisin sauce
+- 2 tbsp (30 g) soy sauce
+- 2 tbsp honey
+- 1 tbsp Shaoxing wine (or dry sherry)
+- 1 tsp five-spice powder
+- 3 garlic cloves (15 g), finely grated
+- 1 tbsp (15 g) ginger, finely grated
+- ¼ tsp red food colouring (optional)
+- 2 tbsp honey, for the glaze
+- 1 tsp sesame oil
+- 2 spring onions (20 g), to garnish
+- 1 tsp (5 g) toasted sesame seeds
+
+**Method**
+1. Trim the tenderloin of sinew and cut it in two if needed to fit the vacuum bag.
+2. Mix hoisin, soy, honey, Shaoxing wine, five-spice, garlic, ginger and optional food colouring; rub the marinade well into the meat.
+3. Put the meat and marinade in a vacuum bag and marinate in the fridge for at least 2 hours, ideally overnight.
+4. Vacuum-seal and cook sous vide at **60 °C for 2 hours** — the long time is for the marinade, not for tenderising.
+5. Remove the meat, pat it dry and keep the warm bag juices; boil them with 2 tbsp honey for about 5 minutes to make a light syrup glaze.
+6. Pan finish: brown the tenderloin in a hot oiled pan for 1–2 minutes per side, brushing with the glaze until the surface is glossy and lightly charred at the edges. Alternative air-fryer finish: 200 °C for 6–8 minutes, turning and brushing halfway.
+7. Rest the meat **5 minutes**, slice on a bias and drizzle with sesame oil; garnish with spring onion and toasted sesame seeds.
+
+**What the source publishes about temperature**: the bath setting of 60 °C for 2 hours, the 5-minute rest, the 200 °C air-fryer option and the pan finish. No meat-core pull temperature and no served temperature are printed. **Bath figure: 60 °C. Pull figure: none. Served figure: none. Not numeric.**
 
 ---
 
 ## Temperature evidence — the consensus gate is not met
 
-Five recipes from five traditions (Danish, Austrian, Italian, American, British). All five state a bath
-temperature, which in sous vide *is* the core temperature, and **none states what the meat is served
-at**, so the pull-plus-served pair the analysis gate asks for exists in none of them:
+| # | Record | Group | Pull or core figure | Served or rested figure | Bath figure | Numeric source |
+|---|--------|-------|---------------------|-------------------------|-------------|----------------|
+| 1 | Holger Rørby Madsen / Madens Verden (Danish) | D | not stated | not stated | 58 °C, 1 h 30 min | no |
+| 2 | Salt Pepper Skillet (American) | B | not stated | not stated | 59 °C (139 °F), 1–4 h (1½ h recommended); chart 130–160 °F | no |
+| 3 | Fiona Maclean / London-Unattached (British) | B | not stated | not stated | 59–60 °C, 1–4 h (author 60 °C, 75 min) | no |
+| 4 | Gustav Hassert / SwedEats (Swedish) | D | not stated | not stated | 60 °C, 2 h | no |
+| 5 | Christian Nielsen / MadGuru (Cantonese dish) | A | not stated | not stated | 60 °C, 2 h | no |
 
-| Source | Tradition | Bath temperature | Time | Core figure after sear |
-|--------|-----------|------------------|------|------------------------|
-| Madens Verden | Danish | **58 °C** | 1 h 30 min | 58–60 °C |
-| ichkoche.at | Austrian | **60 °C** | 1 h 30 min | 60–63 °C |
-| GialloZafferano blog | Italian | **60 °C** | 1.5–2 h | 60–63 °C |
-| Salt Pepper Skillet | American | **139 °F / 59 °C** | 1–4 h (1½ recommended) | 139 °F |
-| London-Unattached | British | **59–60 °C** | 1 h 15 min–4 h | 59–60 °C |
-
-The finding is how tight the agreement is: four of the five sit between 58 and 60 °C, which is the top
-of the pink band and below the 63 °C the cut file carries as its safe figure — and each of them says
-why in its own way, that the bath makes the safety question a time-and-temperature one rather than a
-colour one. The American source is the only one that publishes a range rather than a point, and it is
-also the only one that recommends a specific sear for crust rather than for cooking. Where the sources
-genuinely disagree is time: 75 minutes at one end and four hours at the other, for the same 60 °C.
-
-### Non-numeric comparators
-
-None. Every source states a bath temperature; none states a served figure.
+**Numeric sources: 0. Pull or core figures: 0. Bath figures: 5.** Five fetched recipes from three culinary groups (Danish, Swedish, American, British; Cantonese dish on a Danish site). All five state a bath temperature, which in sous vide is the cook target, and none states what the meat is served at after the sear, so the pull-plus-served pair the analysis gate asks for exists in none of them. With 0 numeric sources against the 3-source gate, no `## Temperature consensus` section is opened. The bath spread is 58–60 °C (136–140 °F) — tightly grouped at the top of the pink band and below the cut's 63 °C US (USDA) safe figure — and cook times run from 1 hour to 4 hours. Group C is absent and stated plainly.
 
 ## What makes this method special
 
-Sous vide is the only method in this cut where the cook chooses a final internal temperature before
-starting and then cannot overshoot it. For a muscle this lean that matters more than for any other
-pork cut: a pan-seared tenderloin is pink in the middle and grey at the tip because heat arrives from
-outside, and a bath removes that gradient entirely. The method also decouples doneness from time, which
-is why the sources can disagree about ninety minutes versus four hours without disagreeing about the
-result — pasteurisation is a function of temperature held, and once the centre is at 59–60 °C the
-remaining hours change texture only marginally.
+Sous vide is the only method in this cut where the cook chooses a final internal temperature before starting and then cannot overshoot it. For a muscle this lean that matters more than for any other pork cut: a pan-seared tenderloin is pink in the middle and grey at the tip because heat arrives from outside, and a bath removes that gradient entirely. The method also decouples doneness from time, which is why the sources can disagree about ninety minutes versus four hours without disagreeing about the result — pasteurisation is a function of temperature held, and once the centre is at 59–60 °C the remaining hours change texture only marginally.
 
-What it cannot do is produce a crust. Every one of the five recipes ends with a dry surface and a very
-hot pan or grill, and three of them explicitly warn that a wet fillet steams instead of browning. The
-sear contributes one or two degrees at most, which is why the leaf's carryover figure is the lowest of
-any method for this cut.
+What it cannot do is produce a crust. Every one of the five recipes ends with a dry surface and a very hot pan, grill or air fryer, and several explicitly warn that a wet fillet steams instead of browning. The sear contributes one or two degrees at most, which is why the leaf's carryover figure is the lowest of any method for this cut. The Cantonese char siu record shows how far the method stretches: a marinated tenderloin cooked at 60 °C for two hours takes its glaze and char in a few minutes on the pan or in the air fryer.
 
 ## Summary
 
-A water bath cooks a pork tenderloin evenly from edge to centre at a temperature chosen in advance —
-58–60 °C in four of these five recipes — and leaves the crust to a fast sear afterwards. It is the
-method that best fits a cut with no fat and no margin, and the one that makes the thermometer least
-necessary during the cook and most necessary when deciding the number. What the cook gives up is
-browning time and the fond that a pan-built sauce depends on, which is why two of the five sources
-build their sauce in the searing pan.
+A water bath cooks a pork tenderloin evenly from edge to centre at a temperature chosen in advance — 58–60 °C in all five recipes here — and leaves the crust to a fast sear afterwards. Five fetched records from three groups: Madens Verden and SwedEats (Group D, Danish and Swedish), Salt Pepper Skillet and London-Unattached (Group B, American and British) and MadGuru's Cantonese char siu (Group A by the dish). **Numeric sources: 0; pull or core figures: 0; bath figures: 5.** The consensus gate is not met and no consensus section is opened. The 4-record floor is met. Group C is absent.
 
 ## Collection status and search log
 
-- **Leaf rebuilt 2026-12-06.** It held three sources and no analysis sections; two sources were added
-  (American, British) and the leaf now carries the mandatory analysis sections.
-- **Searched in-language (2026-12-06):** English (`sous vide pork tenderloin`), Danish
-  (`svinemørbrad sous vide`), German (`Schweinefilet sous vide Kerntemperatur`), Swedish
-  (`fläskfilé sous vide temperatur`), French (`filet mignon de porc sous vide température`), Italian
-  (`filetto di maiale sous vide`).
-- **Fetched and read in full (HTTP 200, 2026-12-06):** saltpepperskillet.com, london-unattached.com.
-  The Danish, Austrian and Italian recipes were collected on 2026-04-24 and are retained as verified.
-- **Examined and not used:** seriouseats.com's *Sous Vide Pork Tenderloin* (a doneness chart with a
-  three-step method and no quantities — a temperature guide rather than a full recipe);
-  americastestkitchen.com's sous vide tenderloin steaks (paywalled, and American like Salt Pepper
-  Skillet); thebigmansworld.com, joyfilledeats.com, holmescooks.com and sabrinacurrie.com (all
-  American or Canadian Anglophone home blogs, i.e. traditions already represented).
-- **Searched and found absent:** no Group A or Group C sous-vide recipe for this cut was found in
-  Chinese, Japanese, Thai, Turkish or Arabic — the appliance is not part of those traditions'
-  published repertoire for pork fillet. No Group D source beyond the Danish one was fetched; Swedish
-  and Norwegian pages found were oven and grill recipes.
-- **Culinary groups represented:** B (Austrian, Italian, American, British), D (Danish).
-- **Numeric sources:** 0 in the analysis-gate sense — bath temperatures are cook targets, and no source
-  pairs a pull with a served figure.
+- **Leaf rebuilt 2026-12-21** in the current leaf structure; `## Styckesprofil` kept byte-identical to HEAD.
+- **Searched in-language (2026-12-21):** Swedish (*fläskfilé sous vide temperatur tid*), Danish (*sous vide svinemørbrad opskrift tid temperatur*), plus Chinese char siu terms.
+- **Collected (2026-12-21):** 5 records on 5 distinct URLs — Madens Verden / Holger Rørby Madsen (re-fetched today), Salt Pepper Skillet and London-Unattached (fetched 2026-12-06, kept as written), and two new records fetched and read in full today: SwedEats / Gustav Hassert and MadGuru / Christian Nielsen (char siu).
+- **Removed in dedup and honesty fixes (2026-12-21):**
+  - ichkoche.at "Schweinefilet im Speckmantel" — the URL is kept only in `pork_tenderloin-oven_roast` (in-cut duplicate).
+  - GialloZafferano Blog "La bistecca perfetta sous vide" — re-fetched today: the page is a beef *controfiletto di manzo* recipe (55 °C, 2 h), not a pork tenderloin recipe. It is also on `ribeye_steak-sous_vide`, `tomahawk-sous_vide` and `tri_tip-sous_vide` in the beef tree. The earlier record's pork adaptation and 60 °C figure were not printed by the source, so the record is removed from this leaf.
+  - Inserted probe steps and "Final serving temperature" lines in the kept records were removed or replaced by "not stated by source".
+- **Examined and not used:** 40 Aprons, Savor the Best, Sabrina Currie, The Big Man's World, America's Test Kitchen, Serious Eats/Anova cards and Kvalifood (all American, Canadian or British cards in Group B, already represented); matplatsen.net (Swedish, 65–70 °C) and GastroFun/MadGuru plain tenderloin (Danish, 59–60 °C) left as extra Group D cards to keep the leaf at five; Inkbird (brand card, no named author).
+- **Negative searches:** no Group C (African, Caribbean, Arabic, Turkish or Persian) sous-vide pork tenderloin recipe with a full recipe and bath setting was found; no sous-vide source prints a served temperature after the sear; no source states both a pull/core figure and a served figure.
+- **Cross-cut overlap declaration:** none remains in this leaf after the GialloZafferano removal. The ichkoche.at Speckmantel URL is recorded in this cut only in `oven_roast` (in-cut, deduped).
+- **Culinary groups represented:** A (Cantonese char siu dish), B (American, British), D (Danish, Swedish). Group C absent.
+- **Numeric sources:** 0 in the analysis-gate sense — bath temperatures are cook targets, and no source pairs a pull with a served figure.
 
-> ⚠️ **COLLECTION GATE MET (5 sources, 5 traditions) — ANALYSIS GATE NOT MET (bath temperatures only,
-> no pull-plus-served pair).** Verified 2026-12-06.
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-21. Five source recipes with full ingredients, numbered steps and honest temperature markers; Groups A, B and D; 0 numeric sources, 0 pull or core figures and 5 bath figures; `## Temperature evidence` kept and no consensus opened.
