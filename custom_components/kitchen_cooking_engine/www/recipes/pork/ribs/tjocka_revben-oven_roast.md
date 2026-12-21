@@ -6,12 +6,32 @@ name: Tjocka Revben × Oven Roast
 category: pork
 meat: pig
 cut_type: Ribs
+culinary_groups: [A, B, C, D]
 -->
 # Tjocka Revben × Oven Roast — Recipe Temperature Research
 
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `pork` |
+| Cut type folder | `ribs/` |
+| Cut slug | `tjocka_revben` |
+| Method slug | `oven_roast` |
+| File | `tjocka_revben-oven_roast.md` |
+| Full path | `www/recipes/pork/ribs/tjocka_revben-oven_roast.md` |
+
 ## Cut profile
 
-Oven roasting exposes the meat-covered front pork ribs to enclosed heat. The exact-cut Swedish recipe uses a hot oven and turns the slab before separating the ribs; other retained recipes use related ribs whose cutting lines are not established. Covering and glazing differ among those comparisons. Carryover after roasting is not measured by the cited sources.
+Oven roasting is the Swedish default route for tjocka revben: the thick, meat-covered front-rib slab goes into a domestic oven — open on a rack or in a roasting dish and basted with its own juices, or in a tray with a little liquid — until the heavy meat layer is tender, and most recipes then raise the heat for a short glaze. Because the front ribs carry a thick cover of muscle and connective tissue over the bone, the oven route needs far longer than thin spare ribs, and the Swedish sources end at 80–90 °C internal, not at the 70 °C safety floor. The cut form is *tjocka revben* / *tjocka revbensspjäll* / *tjockskuret revbensspjäll*, the Swedish front-rib cut with a thick meat cover. US spare ribs, St. Louis, baby back ribs and the named comparators *Dicke Rippe* and *revelsben* are not this cut: records 1, 7 and 8 are written for the Swedish cut by name, while records 2–6 are declared comparators kept from the earlier pass and re-formatted.
+
+**Boundary against `oven_bake`.** The sibling `oven_bake` leaf counts a covered or foil-wrapped low-temperature bake in a closed parcel with no liquid added. Counted here as `oven_roast`: open rack or tray roasts (records 1, 4, 5, 7 and 8), a foil-covered dish with liquid in it (record 3, cider under the foil; record 6, water in the tray under the foil), and record 2, a dry foil-sealed parcel carried from the earlier pass and declared as an inherited boundary record. A final high-heat glaze, grill or broiler step is a serving finish.
+
+**Groups.** D ×4 (records 1, 4, 7 and 8), B ×2 (records 2 and 3), A ×1 (record 5), C ×1 (record 6). Every record sits inside Groups A–D.
+
+**Numeric convention.** A numeric source states a pull (or core-check) figure and a separate served or rested temperature; a pull-only source is recorded as a pull or core figure. **Numeric: 0 of 8. Pull or core figures: 4** (record 1, 80 °C; record 5, 71 °C minimum near the bone, author's measured 80 °C; record 7, 90 °C; record 8, 85 °C). **Bath figures: 0. Records with no figure: 4** (records 2, 3, 4 and 6). Check: 0 + 4 + 0 + 4 = 8. With no numeric source, the leaf keeps `## Temperature evidence — the consensus gate is not met` and opens no `## Temperature consensus` section. Flagged: records 1, 5 and 8 print figures below the cut's 88–96 °C `pulled` band (80 °C; 71 °C minimum; 85 °C), while record 7's 90 °C sits inside the band. The figures are not averaged.
+
+**Overlaps.** All eight record URLs are tree-unique (tree-wide check on 2026-12-21). No duplicate URL inside the cut and no cross-cut overlap with any sibling rib leaf.
 
 ## Styckesprofil
 
@@ -19,8 +39,9 @@ Ugnen är den svenska standardmetoden för tjocka revben: en lång tid på låg 
 
 ## Source recipes
 
-### 1. Swedish (Svenskt Kött) — Tjocka revbensspjäll i ugn
+### 1. Tjocka revbensspjäll i ugn (Svenskt Kött, Sweden)
 **Inspired by**: Svenskt Kött ( Swedish meat industry association ); https://svensktkott.se/recept/grillade-revbensspjll/ (fetched 2026-10-31). *The national meat board's own recipe for this exact cut; oven with a homemade grill sauce; states an internal temperature of 80 °C. Rated 4/5, 22 ratings.*
+**Tradition**: Swedish home cooking — the national meat industry association's own recipe for this exact cut, roasted in a homemade grill sauce — **Culinary Group D** (Swedish). Named publication (Svenskt Kött, Swedish meat industry association).
 **Serves**: 4 · **Prep**: 15 min · **Cook**: ca 1 h 15 min · **Rest**: none stated
 
 **Ingredients**
@@ -40,8 +61,9 @@ Ugnen är den svenska standardmetoden för tjocka revben: en lång tid på låg 
 
 ---
 
-### 2. German (ChefKoch.de, "Bio-Bine") — Spareribs aus dem Backofen
+### 2. Spareribs aus dem Backofen (Bio-Bine, ChefKoch.de, Germany)
 **Inspired by**: ChefKoch.de user "Bio-Bine"; https://www.chefkoch.de/rezepte/3114391464375683/Spareribs-aus-dem-Backofen.html (fetched 2026-10-31). *Italo-Western BBQ marinade; foil-sealed at 150 °C, then grilled at 250 °C. Rated 4.62/5, 65 ratings.*
+**Tradition**: German home cooking, an Italo-Western BBQ marinade on *Spareribs* — **Culinary Group B** (German). Named author (ChefKoch.de user "Bio-Bine"). Boundary note: *Spareribs* is the German generic rib term, not *Dicke Rippe*; the page uses a dry foil-sealed parcel at 150 °C and is kept from the earlier pass as an inherited boundary record (see Cut profile).
 **Serves**: 2 · **Prep**: 30 min · **Cook**: 2 h 5 min · **Rest**: 10 min
 
 **Ingredients**
@@ -60,8 +82,9 @@ Ugnen är den svenska standardmetoden för tjocka revben: en lång tid på låg 
 
 ---
 
-### 3. Australian (RecipeTin Eats, Nagi Maehashi) — Oven Pork Ribs with Barbecue Sauce
+### 3. Oven Pork Ribs with Barbecue Sauce (Nagi Maehashi, RecipeTin Eats, Australia)
 **Inspired by**: Nagi Maehashi, RecipeTin Eats (AU); https://www.recipetineats.com/oven-baked-barbecue-pork-ribs/ (fetched 2026-10-31). *Cider-braised under foil at 160 °C, crust at 180 °C, then repeated sauce glazing. Rated 4.98/5, 290 ratings.*
+**Tradition**: Australian home cooking, cider-braised under foil at 160 °C, then crusted and glazed — **Culinary Group B** (Australian). Named author (Nagi Maehashi, RecipeTin Eats). Boundary note: the page says "pork ribs" without naming a cut (declared comparator); the cider sits in the tray under the foil.
 **Serves**: 6 · **Prep**: 15 min · **Cook**: 2 h 15 min · **Rest**: not stated
 
 **Ingredients**
@@ -83,8 +106,9 @@ Ugnen är den svenska standardmetoden för tjocka revben: en lång tid på låg 
 
 ---
 
-### 4. Russian (Edimdoma, "Апрель") — Свиные ребрышки со специями и яблочным соком
+### 4. Свиные ребрышки со специями и яблочным соком (Апрель, Edimdoma, Russia)
 **Inspired by**: Edimdoma.ru author "Апрель"; https://www.edimdoma.ru/retsepty/58048-svinye-rebryshki-so-spetsiyami (fetched 2026-10-31). *Dry spice rub with apple juice; stated for oven or grill; oven version 160 °C × 1.5 h. Rated 5/5, 34 ratings.*
+**Tradition**: Russian home cooking, a dry spice rub with apple juice, oven or coals — **Culinary Group D** (Russian). Named author (Edimdoma.ru user "Апрель"). Boundary note: *свиные ребра* is the generic Russian term for pork ribs (declared comparator).
 **Serves**: 4 · **Prep**: 10 min + 1 h marinating · **Cook**: 1 h 30 min · **Rest**: not stated
 
 **Ingredients**
@@ -103,8 +127,9 @@ Ugnen är den svenska standardmetoden för tjocka revben: en lång tid på låg 
 
 ---
 
-### 5. Japanese (Cookpad, きのこや) — ほりにしでシンプルなスペアリブ焼き
+### 5. ほりにしでシンプルなスペアリブ焼き (きのこや, Cookpad, Japan)
 **Inspired by**: Cookpad Japan, author きのこや; https://cookpad.com/jp/recipes/24935187 (read 2026-11-01). *Bone-in スペアリブ, dry-rubbed by salt percentage, seared then finished at 120 °C; the only Japanese rib recipe found that states a core temperature.*
+**Tradition**: Japanese home cooking, a salt-percentage dry rub on bone-in *スペアリブ*, seared then oven-finished at low heat — **Culinary Group A** (Japanese). Named author (Cookpad user きのこや). Boundary note: *スペアリブ* is the generic Japanese spare-rib term, not the front-cut *肩スペアリブ* (declared comparator).
 **Serves**: 2 · **Prep**: 15 min + overnight in the fridge · **Cook**: ca 1 h 15 min · **Rest**: not stated
 
 **Ingredients**
@@ -125,8 +150,9 @@ Ugnen är den svenska standardmetoden för tjocka revben: en lång tid på låg 
 
 ---
 
-### 6. South African (Food & Home Entertaining, recipe by SA Pork) — Sweet & sour BBQ pork ribs
+### 6. Sweet & sour BBQ pork ribs (SA Pork, Food & Home Entertaining, South Africa)
 **Inspired by**: Food & Home Entertaining (South Africa), recipe by SA Pork; https://www.foodandhome.co.za/recipes/sweet-sour-bbq-pork-ribs (read 2026-11-01). *Pork belly ribs, overnight rub, covered roast at 180 °C, then grilled or braaied to a charred glaze. No internal temperature is stated.*
+**Tradition**: South African home cooking, a sweet-and-sour BBQ glaze on pork belly ribs, roasted under foil and finished on the oven grill or braai — **Culinary Group C** (South African; recipe by SA Pork for Food & Home Entertaining). Named publication (Food & Home Entertaining, recipe by SA Pork). Boundary note: pork belly ribs, not the front cut (declared comparator).
 **Serves**: 4 · **Prep**: 30 min + overnight · **Cook**: 1½–2 h + 15–20 min · **Rest**: not stated
 
 **Ingredients**
@@ -147,8 +173,87 @@ Ugnen är den svenska standardmetoden för tjocka revben: en lång tid på låg 
 
 ---
 
+### 7. Tjocka revbenspjäll, klassiskt recept (Kakbitar, Kokaihop, Sweden)
+**Inspired by**: Kakbitar, "Tjocka revbenspjäll, klassiskt recept", Kokaihop, https://www.kokaihop.se/recept/tjocka-revbenspjall (published 9 February 2023; fetched 2026-12-21). *User-posted family recipe ("Mormors recept") on a Swedish recipe community; 4.0/5 from 1 rating. The cut term is "tjockskuret revbenspjäll" (thick-cut rib slab).*
+**Tradition**: Swedish home cooking for the julbord, a thick-cut rib slab roasted open on a roasting rack with a soy-ginger baste — **Culinary Group D** (Swedish site, Swedish cut name, Swedish home-cooking context). Named author (Kakbitar, Kokaihop user).
+**Serves**: 8 portions (1.5 kg ribs) · **Prep**: not stated · **Cook**: about 1 hr 30 min (total printed 1 hr 40 min) · **Rest**: not stated
+
+**Ingredients**
+- 1,5 kg tjockskuret revbenspjäll — 1.5 kg thick-cut pork rib slab
+- **Kryddblandningen** (baste): 3 msk matolja eller smält margarin — 3 tbsp cooking oil or melted margarine; 1,5 msk kinesisk soja — 1.5 tbsp Chinese soy sauce; 1,5 tsk salt — 1.5 tsp salt; 1 tsk svartpeppar — 1 tsp black pepper; 1 tsk ingefära, malen — 1 tsp ground ginger
+- About 2–2.5 dl hot water, to deglaze the pan (step 3); wheat flour, to thicken the gravy (optional)
+
+**Method**
+1. Set the oven to **175 °C**. Put the rib slab on a roasting rack in a roasting pan, brush both sides with the baste, turn the meat so the fatty side is up and put the pan in the middle of the oven.
+2. Turn the slab after about **45 minutes** and brush with any baste left. After another **45 minutes**, check whether the meat loosens easily from the bones; total roast time is about **1 hr 30 min**. The roasting thermometer should read **90 °C** in the middle of the meat.
+3. Take out the slab; add about **2–2.5 dl hot water** to the pan and dissolve the browned juices. Taste the gravy, or thicken it with wheat flour to a sauce.
+4. Cut the slab into pieces. Serve with boiled potatoes and, for example, Brussels sprouts, red cabbage or green beans, apple sauce and cooked prunes.
+
+**What the source publishes about temperature**: oven 175 °C for about 1 hr 30 min; the probe in the middle of the meat should read **90 °C**. **Pull or core figure: 90 °C. Served figure: not stated. Single pull/core, inside the cut's 88–96 °C `pulled` band.**
+
+---
+
+### 8. Tjocka revbensspjäll med asiatisk kålsallad (ICA, ICA.se, Sweden)
+**Inspired by**: ICA, "Tjocka revbensspjäll med asiatisk kålsallad", ICA.se, https://www.ica.se/recept/tjocka-revbensspjall-med-asiatisk-kalsallad-724402 (published 9 November 2018; fetched 2026-12-21). *Swedish supermarket recipe site; 4.6/5 from 14 ratings, 5 comments. The cut term is "tjocka revbensspjäll", cut into portion pieces. Two commenters report success; one commenter disputes the printed 85 °C as far too low.*
+**Tradition**: Swedish home cooking with an Asian-inspired honey, soy and ginger marinade, served with a cabbage salad — **Culinary Group D** (Swedish site and Swedish cut name). Named publication (ICA).
+**Serves**: 4 · **Prep**: not stated · **Cook**: about 1 hr 10 min (1 hr at 150 °C + about 10 min at 200 °C) · **Rest**: not stated
+
+**Ingredients**
+- **Revben**: 1 kg tjocka revbensspjäll — thick rib spareribs; 1 msk balsamvinäger — balsamic vinegar; 2 msk honung — honey; ½ dl soja — soy sauce; ½ dl olja — oil; 1 krm svartpeppar — black pepper; ½ tsk mald ingefära — ground ginger; 1 msk sesamfrö — sesame seeds
+- **Kålsallad** (cabbage salad): 1 salladskål — pointed cabbage; 1 röd chili — red chilli; 1 morot — carrot; 1 kruka koriander — coriander; 1 lime; 1 msk olja — oil; 2 msk sesamolja — sesame oil; 1 msk honung — honey; 1 tsk ättika (12%) — vinegar; 1 krm salt; 2 dl böngroddar — bean sprouts
+
+**Method**
+1. Set the oven to **150 °C**.
+2. **Revben:** Cut the rib slab into portion pieces. Mix a marinade of vinegar, honey, soy, oil, black pepper and ground ginger.
+3. Turn the rib pieces in the marinade, lift them out and place them on a baking tray; keep the rest of the marinade. Put the tray in the middle of the oven for about **1 hour**, turning the pieces now and then, until the internal temperature of the ribs is **85 °C**.
+4. **Kålsallad:** Trim and shred the cabbage; halve, deseed and finely shred the chilli; peel the carrot into long ribbons with a potato peeler; pick and shred the coriander leaves. Squeeze the lime and mix the juice with oil, sesame oil, honey, vinegar and salt to a dressing; toss the cabbage, carrot ribbons, coriander and bean sprouts in the dressing.
+5. **Revben:** Take out the tray, pour the rest of the marinade over the ribs and sprinkle with sesame seeds. Raise the oven to **200 °C** and return the ribs for about **10 minutes**, until nicely coloured.
+6. Serve the ribs with the salad.
+
+**What the source publishes about temperature**: oven 150 °C, then 200 °C; the page says the ribs are done when their internal temperature is **85 °C**. **Pull or core figure: 85 °C, flagged below the cut's 88–96 °C `pulled` band.** One commenter disputes the figure ("85 grader?!"); another reports taking the meat off at 85 °C with success. Served figure: not stated.
+
+---
+
+## Temperature evidence — the consensus gate is not met
+
+| # | Record | Group | Pull or core figure | Served or rested figure | Numeric source |
+|---|--------|-------|---------------------|-------------------------|----------------|
+| 1 | Svenskt Kött (Swedish) | D | 80 °C | not stated | no |
+| 2 | ChefKoch.de "Bio-Bine" (German) | B | not stated (150 °C, 1.5 hr, then 250 °C grill) | not stated | no |
+| 3 | RecipeTin Eats (Australian) | B | not stated (160 °C, 1.5 hr, then 180 °C crust) | not stated | no |
+| 4 | Edimdoma "Апрель" (Russian) | D | not stated (160 °C, 1.5 hr) | not stated | no |
+| 5 | Cookpad きのこや (Japanese) | A | 71 °C minimum near the bone (author's bake measured 80 °C) | not stated | no |
+| 6 | Food & Home Entertaining / SA Pork (South African) | C | not stated (180 °C, 1.5–2 hr, then grill) | not stated | no |
+| 7 | Kakbitar, Kokaihop (Swedish) | D | 90 °C in the middle of the meat | not stated | no |
+| 8 | ICA (Swedish) | D | 85 °C | not stated | no |
+
+**Numeric sources: 0. Pull or core figures: 4** (records 1, 5, 7 and 8). **Bath figures: 0. Records with no figure: 4** (records 2, 3, 4 and 6). Check: 0 + 4 + 0 + 4 = 8. No record pairs a pull figure with a separate served or rested figure, so the leaf keeps `## Temperature evidence — the consensus gate is not met` and opens no `## Temperature consensus` section.
+
+**What the figures say against the cut's band.** The cut's `pulled` band is 88–96 °C (target 93 °C / 200 °F), floor 63 °C. Record 7's 90 °C sits inside the band. Records 1 (80 °C), 5 (71 °C minimum near the bone) and 8 (85 °C) are below the band and are flagged: record 1 is the national meat board's own figure, record 5 is a low oven (120 °C) after a pan sear and measured 80 °C on the author's own bake, and record 8's 85 °C is disputed by one commenter on the page. Records 2, 3, 4 and 6 print no internal figure and judge doneness by time, foil, crust or texture. The cook should probe the thickest meat between the bones and use the cut's band.
+
+## What makes this method special
+
+Oven roasting is the method the Swedish sources treat as the standard for tjocka revben. The thick front-rib cover needs long moist heat, and these recipes get it in three ways: open on a roasting rack or tray with repeated basting (records 1, 4, 5, 7 and 8); under foil with liquid in the dish (records 3 and 6); or, as the inherited boundary record 2 does, in a dry sealed foil parcel. Four of the eight records raise the heat for a last glaze or colour step — record 1 turns the slab and fries the separated ribs in the dish, record 2 grills at 250 °C, record 3 crusts at 180 °C, and record 8 finishes 10 minutes at 200 °C. The Swedish records are the only ones written for this cut (records 1, 7 and 8); the Japanese record 5 adds a pan sear before a 120 °C oven finish, and the South African record 6 finishes on the oven grill or a braai.
+
+## Summary
+
+Eight fetched records cover oven-roasted tjocka revben and its declared rib comparators: **Group D** (4 — records 1, 4, 7 and 8: Swedish ×3, Russian ×1), **Group B** (2 — records 2 and 3: German, Australian), **Group A** (1 — record 5, Japanese) and **Group C** (1 — record 6, South African). Records 1, 7 and 8 are written for Swedish *tjocka revben* / *tjocka revbensspjäll* / *tjockskuret revbensspjäll* by name; records 2–6 are declared comparators on generic ribs. Records 1–6 are carried from the earlier pass and re-formatted (evidence kept as written); records 7 and 8 were fetched and read on 2026-12-21 on two distinct tree-unique URLs. **Numeric sources: 0; pull or core figures: 4; bath figures: 0; records with no figure: 4.** Consensus opens nowhere. All eight URLs are tree-unique; no cross-cut overlap.
+
 ## Collection status and search log
 
-> ⚠️ **COLLECTION COMPLETE (6 sources, Groups A/B/C/D) · ANALYSIS WITHHELD — 2 of 6 sources state a numeric endpoint; the analysis gate revised 2026-11-01 needs 3.**
->
-> Six attributed recipes are preserved above and all four culinary groups are present (Swedish and Russian = D, German and Australian = B, Japanese = A, South African = C). Only the Swedish cut page (80 °C) and the Japanese Cookpad recipe (75 °C) state a numeric core temperature; the German, Australian, Russian and South African sources judge doneness by time and texture and, under the revised gate, are kept as comparators in the collection rather than excluded from it. A third numeric source is owed — and, as on the grill leaf, this leaf is at its 6-source ceiling, so reaching the gate would mean replacing a source, which is not done without the user's approval. The non-Swedish cuts are generic spare or belly ribs, useful comparisons rather than proven equivalents.
+- **Leaf rebuilt (2026-12-21).** Eight records on eight distinct tree-unique URLs. Records 1–6 are carried from HEAD as written (not re-verified; headings and `**Tradition**` lines conformed to the current format) and records 7–8 were fetched and read on 2026-12-21.
+- **Assigned method:** `oven_roast` for `tjocka_revben`. Boundary applied: open rack or tray roasts and foil-covered dishes with liquid are counted here; a dry foil parcel with no liquid is `oven_bake` (sibling leaf). A final glaze, grill or broiler step is a serving finish. Record 2 is an inherited dry-foil boundary record, kept and declared.
+- **Search languages and terms (2026-12-21):** Swedish (*tjocka revben ugn*, *tjocka revbensspjäll i ugn*, *tjocka revbensspjäll recept*), German (*Dicke Rippe Backofen Rezept*, *Dicke Rippe Kerntemperatur*).
+- **Collected (2026-12-21):** record 7 (Kokaihop, *tjockskuret revbensspjäll*, 175 °C open on a rack, 90 °C probe) and record 8 (ICA, *tjocka revbensspjäll* in pieces, 150 °C open tray to 85 °C, then 200 °C glaze); each has full quantities and numbered steps.
+- **Examined and not used (2026-12-21):**
+  - ICA, *Tjocka revben i ugn med ingefärsglaze* (ica.se/recept/tjocka-revben-i-ugn-med-ingefarsglaze-724414) — pre-boiled (2½ hr simmer) then glazed in the oven; the oven is a finish after boiling, not `oven_roast`.
+  - Receptfavoriter, *Tjocka revbensspjäll i ugnen med senap och honung* (receptfavoriter.se) — open 30 min then covered with foil at 175 °C; already the record in the sibling `tjocka_revben-oven_bake.md` (record 3), not duplicated here.
+  - Hemmakoket, *Tjocka revben i ugn* (hemmakoket.se) — already examined and rejected by the sibling `oven_bake` leaf (foil only as an optional tip); not counted.
+  - Receptfavoriter, *Revbensspjäll till jul* — boiled 1 hr 15 min first, then 25 min in the oven; boil-led, not `oven_roast`.
+  - Fredriks Fika, *Tjocka revbensspjäll på låg temp med glögg* (fredriksfika.elle.se) — foil-covered dish with glögg at 150 °C, 70 °C minimum; a foil-covered liquid braise, left as a lead for a fresh pass rather than counted from a search snippet.
+- **Negative searches:** no German-language *Dicke Rippe* open oven roast with a printed core temperature was found in the fetched set; German oven pages read are covered or braised and belong to `oven_bake` or `braise`. No Group A or C oven-roast recipe written for the Swedish cut was found (records 5 and 6 are generic-rib comparators).
+- **Boundary notes:** records 1, 4, 5, 7 and 8 are open roasts; record 3 (cider under foil) and record 6 (water in the tray under foil) use foil with liquid; record 2 is the inherited dry-foil parcel. Records 1, 2, 3 and 8 have a final high-heat or grill/glaze step. Record 5 was seared in a pan before the oven stage.
+- **Verified language names:** Swedish *tjocka revben*, *tjocka revbensspjäll*, *tjockskuret revbensspjäll*, *revbensspjäll* (records 1, 7, 8); German *Spareribs* (record 2); Russian *свиные ребра* (record 4); Japanese *スペアリブ* (record 5); South African English *pork belly ribs* (record 6).
+- **The 4-record floor is met** with eight records on eight distinct URLs; Groups A, B, C and D are all present.
+
+> ✅ **CONFORMS TO TOR** — Verified 2026-12-21. Eight saved source recipes with full ingredients, numbered steps and honest temperature markers; Groups A ×1, B ×2, C ×1, D ×4; 0 numeric sources, 4 pull or core figures (records 1, 5, 7, 8), 0 bath figures, 4 records with no figure (0 + 4 + 0 + 4 = 8); `## Temperature evidence — the consensus gate is not met` and no consensus section; headings = Inspired by = Tradition = evidence rows = 8; Styckesprofil byte-identical to HEAD, label `Tjocka revben` first, no degrees; records 7–8 fetched 2026-12-21, 0 duplicates, 0 cross-cut overlaps.
