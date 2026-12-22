@@ -1,5 +1,7 @@
 package io.kitchen.meater.ui
 
+import android.os.Handler
+import android.os.Looper
 import android.webkit.JavascriptInterface
 import android.webkit.WebResourceRequest
 import android.webkit.WebResourceResponse
@@ -490,6 +492,12 @@ private fun buildCookPathHtml(language: String, probeIndex: Int): String {
  *   data_source         – "swedish" | "international"
  *   custom_target_temp_c – Int, present only when user moved the slider
  *   entity_id           – null in Android context (no HA entities) — ignored
+ *
+ * @JavascriptInterface methods run on the WebView's JavaBridge thread, not the
+ * main thread. The cook callback is posted to the main Looper so the ViewModel
+ * updates on the same thread as the BLE temperature updates; otherwise a
+ * concurrent BLE read-modify-write can overwrite the new session with the old
+ * cut and target (the same race fixed for BLE callbacks in v0.10.0.7).
  */
 class CutSelectionBridgeImpl(
     private val probeIndex: Int,
@@ -497,6 +505,8 @@ class CutSelectionBridgeImpl(
                                customTempC: Int?, cookingMethod: String, dataSource: String) -> Unit,
     private val onCancel: () -> Unit
 ) {
+    private val mainHandler = Handler(Looper.getMainLooper())
+
     @JavascriptInterface
     fun onCallService(service: String, dataJson: String) {
         if (service == "start_cook" || service == "start_simple_probe_cook") {
@@ -509,7 +519,9 @@ class CutSelectionBridgeImpl(
                 val customTempC  = if (data.has("custom_target_temp_c") &&
                     !data.isNull("custom_target_temp_c"))
                     data.getInt("custom_target_temp_c") else null
-                onStartCook(probeIndex, cutId, doneness, customTempC, method, dataSource)
+                mainHandler.post {
+                    onStartCook(probeIndex, cutId, doneness, customTempC, method, dataSource)
+                }
             } catch (_: Exception) { /* malformed JSON — ignore */ }
         }
     }

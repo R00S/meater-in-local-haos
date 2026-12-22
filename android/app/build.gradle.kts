@@ -21,8 +21,8 @@ android {
         applicationId = "io.kitchen.meater"
         minSdk = 29
         targetSdk = 35
-        versionCode = 26
-        versionName = "0.10.1.7"
+        versionCode = 27
+        versionName = "0.10.1.8"
 
         // GIT_BRANCH is injected by the build-apk.yml workflow so the version line in
         // the app shows which branch the APK was built from (e.g. "copilot/fix-…").
@@ -91,6 +91,9 @@ android {
             excludes += "/META-INF/{AL2.0,LGPL2.1}"
         }
     }
+    testOptions {
+        unitTests.isIncludeAndroidResources = true
+    }
 }
 
 dependencies {
@@ -109,4 +112,7 @@ dependencies {
 
     debugImplementation("androidx.compose.ui:ui-tooling")
     debugImplementation("androidx.compose.ui:ui-test-manifest")
+
+    testImplementation("junit:junit:4.13.2")
+    testImplementation("org.robolectric:robolectric:4.14.1")
 }
