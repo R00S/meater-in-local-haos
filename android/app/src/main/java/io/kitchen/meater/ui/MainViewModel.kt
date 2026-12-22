@@ -1,23 +1,18 @@
 package io.kitchen.meater.ui
 
 import android.content.Context
-import android.os.Handler
-import android.os.Looper
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateListOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import androidx.lifecycle.ViewModel
 import io.kitchen.meater.ble.MeaterBleScanner
-import io.kitchen.meater.ble.MeaterBleService
-import io.kitchen.meater.cooking.CookingEngine
+import io.kitchen.meater.cooking.CookingRuntimeState
 import io.kitchen.meater.cooking.CookingSession
-import io.kitchen.meater.cooking.CookingState
+import io.kitchen.meater.cooking.CookingSessionManager
 import io.kitchen.meater.data.ProbeRepository
-import io.kitchen.meater.data.SessionHistoryRepository
 import io.kitchen.meater.model.BleDevice
-import io.kitchen.meater.notification.NotificationHelper
-import kotlin.math.min
+import io.kitchen.meater.service.CookingService
 
 enum class AppScreen {
     PERMISSIONS,
@@ -72,36 +67,17 @@ class MainViewModel : ViewModel() {
     // binder thread (grgcmz/BLEScanner pattern: no Handler.post() needed).
     val scannedDevices = mutableStateListOf<BleDevice>()
 
-    private var notificationHelper: NotificationHelper? = null
-    private var historyRepository: SessionHistoryRepository? = null
     private var probeRepository: ProbeRepository? = null
-
-    // ── Auto-reconnect state ─────────────────────────────────────────────────
     private var appContext: Context? = null
-    private var isManualDisconnect = false
-    private var reconnectAttempts = 0
-    private val maxReconnectAttempts = 6
-    private var lastConnectedDevice: BleDevice? = null
-    private val reconnectHandler = Handler(Looper.getMainLooper())
-    private val reconnectRunnable = Runnable { attemptReconnect() }
+    private var manager: CookingSessionManager? = null
 
-    private fun attemptReconnect() {
-        val ctx = appContext ?: run { fallBackToScan(); return }
-        val device = lastConnectedDevice ?: run { fallBackToScan(); return }
-        reconnectAttempts++
-        uiState = uiState.copy(status = "Reconnecting… ($reconnectAttempts/$maxReconnectAttempts)")
-        bleService.connect(ctx, device.address)
-    }
+    // Cut-selection setup draft per probe (chosen cut, doneness, method and any adjusted
+    // target temperature). Held in the ViewModel so it survives rotation and leaving the
+    // cut screen; the WebView panel is recreated with it as its initial state.
+    private val cutDrafts = mutableMapOf<Int, String>()
 
-    private fun fallBackToScan() {
-        reconnectAttempts = 0
-        uiState = uiState.copy(
-            isConnected = false,
-            connectedDeviceAddress = null,
-            status = "Connection lost",
-            screen = AppScreen.SCAN,
-            activeCookingAlert = null
-        )
+    private val runtimeObserver: (CookingRuntimeState) -> Unit = { runtime ->
+        applyRuntime(runtime)
     }
 
     private val scanner = MeaterBleScanner(
@@ -136,75 +112,44 @@ class MainViewModel : ViewModel() {
         }
     )
 
-    private val bleService = MeaterBleService(
-        onStatus = { message -> uiState = uiState.copy(status = message) },
-        onConnected = {
-            // Fires when GATT services are discovered and subscriptions are ready.
-            // For an auto-reconnect this re-establishes isConnected without
-            // changing the screen — the user stays on DASHBOARD / CUT_SELECTION.
-            reconnectAttempts = 0
-            val addr = lastConnectedDevice?.address ?: uiState.connectedDeviceAddress
-            uiState = uiState.copy(
-                isConnected = true,
-                connectedDeviceAddress = addr,
-                status = "Connected"
-            )
-        },
-        onTemperature = { probeIndex, tipC, ambientC ->
-            handleTemperatureUpdate(probeIndex, tipC, ambientC)
-        },
-        onBattery = { probeIndex, percent ->
-            val sessions = uiState.sessions.toMutableMap()
-            val existing = sessions[probeIndex] ?: CookingSession(
-                probeIndex = probeIndex,
-                probeAddress = uiState.connectedDeviceAddress ?: ""
-            )
-            sessions[probeIndex] = existing.copy(batteryPercent = percent)
-            uiState = uiState.copy(sessions = sessions)
-        },
-        onDisconnected = {
-            reconnectHandler.removeCallbacks(reconnectRunnable)
-            if (isManualDisconnect) {
-                // User tapped Disconnect — clear everything and go to scan.
-                isManualDisconnect = false
-                reconnectAttempts = 0
-                uiState = uiState.copy(
-                    isConnected = false,
-                    connectedDeviceAddress = null,
-                    status = "Disconnected",
-                    screen = AppScreen.SCAN,
-                    activeCookingAlert = null
-                )
-            } else if (reconnectAttempts < maxReconnectAttempts && lastConnectedDevice != null) {
-                // Involuntary disconnect (a probe that dropped after its supervision
-                // timeout, a stalled link the watchdog tore down, or the Block
-                // reconnecting to the cloud). Keep the current screen and retry in the
-                // background with an escalating delay: a probe held by the phone app
-                // or its charger needs time to free its single connection slot, so
-                // hammering it every three seconds only adds failed attempts.
-                val delayMs = min(30_000L, 5_000L * (reconnectAttempts + 1))
-                uiState = uiState.copy(
-                    isConnected = false,
-                    connectedDeviceAddress = null,
-                    status = "Connection lost — retrying in ${delayMs / 1000} s " +
-                        "(${reconnectAttempts + 1}/$maxReconnectAttempts)"
-                )
-                reconnectHandler.postDelayed(reconnectRunnable, delayMs)
-            } else {
-                fallBackToScan()
-            }
-        },
-        onError = { message -> uiState = uiState.copy(status = message) }
-    )
-
     fun init(context: Context) {
-        appContext = context.applicationContext
-        notificationHelper = NotificationHelper(context)
-        historyRepository = SessionHistoryRepository(context)
-        probeRepository = ProbeRepository(context)
-        val lang = LanguagePreference.get(context)
-        val known = probeRepository!!.loadAll()
-        uiState = uiState.copy(language = lang, knownProbes = known)
+        val ctx = context.applicationContext
+        appContext = ctx
+        probeRepository = ProbeRepository(ctx)
+
+        val mgr = CookingSessionManager.get(ctx)
+        mgr.init()
+        if (manager !== mgr) {
+            manager?.removeObserver(runtimeObserver)
+            manager = mgr
+            mgr.addObserver(runtimeObserver)
+        }
+
+        val lang = LanguagePreference.get(ctx)
+        mgr.setLanguage(lang)
+        uiState = uiState.copy(
+            language = lang,
+            knownProbes = probeRepository!!.loadAll()
+        )
+        // Returning to the activity (or starting after a process restart) must show the
+        // cook that the foreground service still owns instead of a blank scan screen.
+        applyRuntime(mgr.state)
+    }
+
+    private fun applyRuntime(runtime: CookingRuntimeState) {
+        var next = uiState.copy(
+            sessions = runtime.sessions,
+            isConnected = runtime.isConnected,
+            connectedDeviceAddress = runtime.connectedDeviceAddress,
+            status = runtime.status,
+            activeCookingAlert = runtime.activeCookingAlert
+        )
+        if (runtime.hasLink() &&
+            (next.screen == AppScreen.PERMISSIONS || next.screen == AppScreen.SCAN)
+        ) {
+            next = next.copy(screen = AppScreen.DASHBOARD)
+        }
+        uiState = next
     }
 
     // ── Permission ──────────────────────────────────────────────────────────
@@ -217,6 +162,7 @@ class MainViewModel : ViewModel() {
 
     fun setLanguage(context: Context, lang: String) {
         LanguagePreference.set(context, lang)
+        manager?.setLanguage(lang)
         uiState = uiState.copy(language = lang)
     }
 
@@ -258,10 +204,12 @@ class MainViewModel : ViewModel() {
     // ── Connect ──────────────────────────────────────────────────────────────
 
     fun connectOrDisconnect(context: Context) {
-        if (uiState.isConnected) {
-            isManualDisconnect = true
-            reconnectHandler.removeCallbacks(reconnectRunnable)
-            bleService.disconnect()
+        // Manual disconnect is available both when connected and while a reconnect is
+        // waiting (the dashboard stays visible with the remembered cook).
+        if (uiState.isConnected || uiState.sessions.isNotEmpty()) {
+            init(context)
+            manager?.clearForManualDisconnect()
+            CookingService.disconnect(context.applicationContext)
             uiState = uiState.copy(
                 isConnected = false,
                 connectedDeviceAddress = null,
@@ -292,23 +240,18 @@ class MainViewModel : ViewModel() {
     }
 
     private fun connectToAddress(context: Context, device: BleDevice) {
-        reconnectHandler.removeCallbacks(reconnectRunnable)
-        reconnectAttempts = 0
-        lastConnectedDevice = device
         scanner.stop()
         init(context)
-        bleService.connect(context, device.address)
-        // Save as a known probe for future sessions
         probeRepository?.save(device)
-        // Seed probe slot 0 immediately so the user can set up a cut before
-        // the first temperature reading arrives.
-        val initialSession = CookingSession(probeIndex = 0, probeAddress = device.address)
+        // The foreground service owns the BLE link and reconnect loop. It keeps any
+        // existing cooking session: a reconnect must not replace it with a blank slot.
+        manager?.onConnectionIntent(device)
+        CookingService.connect(context.applicationContext, device)
         uiState = uiState.copy(
             isConnected = true,
             connectedDeviceAddress = device.address,
             selectedDeviceAddress = device.address,
             knownProbes = probeRepository?.loadAll() ?: uiState.knownProbes,
-            sessions = mapOf(0 to initialSession),
             status = "Connecting to ${device.name}…",
             screen = AppScreen.DASHBOARD
         )
@@ -316,11 +259,7 @@ class MainViewModel : ViewModel() {
 
     /** Add another probe slot so multi-probe users can set up a second cut. */
     fun addProbeSlot() {
-        val address = uiState.connectedDeviceAddress ?: return
-        val nextIndex = (0..3).firstOrNull { it !in uiState.sessions } ?: return
-        val sessions = uiState.sessions.toMutableMap()
-        sessions[nextIndex] = CookingSession(probeIndex = nextIndex, probeAddress = address)
-        uiState = uiState.copy(sessions = sessions)
+        manager?.addProbeSlot()
     }
 
     // ── Cut selection navigation ─────────────────────────────────────────────
@@ -332,6 +271,13 @@ class MainViewModel : ViewModel() {
     fun openWebViewPanel() {
         uiState = uiState.copy(screen = AppScreen.HISTORY)
     }
+
+    fun saveCutDraft(probeIndex: Int, draftJson: String) {
+        if (probeIndex < 0 || draftJson.isBlank()) return
+        cutDrafts[probeIndex] = draftJson
+    }
+
+    fun cutDraftFor(probeIndex: Int): String? = cutDrafts[probeIndex]
 
     fun backToDashboard() {
         uiState = uiState.copy(
@@ -362,7 +308,7 @@ class MainViewModel : ViewModel() {
         )
     }
 
-    // ── Cooking session management ───────────────────────────────────────────
+    // ── Cooking session management (owned by CookingSessionManager) ─────────
 
     fun startCooking(
         probeIndex: Int,
@@ -375,13 +321,11 @@ class MainViewModel : ViewModel() {
         restMinutes: Int = 5,
         cookingMethod: String = ""
     ) {
-        val sessions = uiState.sessions.toMutableMap()
-        val existing = sessions[probeIndex] ?: CookingSession(
+        val mgr = manager ?: return
+        // The cook now owns the adjusted target temperature, so drop the setup draft.
+        cutDrafts.remove(probeIndex)
+        mgr.startCooking(
             probeIndex = probeIndex,
-            probeAddress = uiState.connectedDeviceAddress ?: ""
-        )
-        val started = CookingEngine.startSession(
-            session = existing,
             proteinCategory = proteinCategory,
             cutId = cutId,
             cutDisplayName = cutDisplayName,
@@ -391,139 +335,40 @@ class MainViewModel : ViewModel() {
             restMinutes = restMinutes,
             cookingMethod = cookingMethod
         )
-        sessions[probeIndex] = started
-        notificationHelper?.notifyCookingStarted(started, uiState.language == "sv")
+        // Keep the foreground service alive for the whole cook (also covers the case
+        // where the cook was started while the service was not yet running).
+        appContext?.let { CookingService.keepAlive(it) }
         uiState = uiState.copy(
-            sessions = sessions,
             screen = AppScreen.DASHBOARD,
-            cutSelectionProbeIndex = -1,
-            activeCookingAlert = InAppCookingAlert(probeIndex, CookingAlertKind.STARTED)
+            cutSelectionProbeIndex = -1
         )
     }
 
     fun stopCooking(context: Context, probeIndex: Int) {
-        val sessions = uiState.sessions.toMutableMap()
-        val session = sessions[probeIndex] ?: return
-        saveSessionToHistory(session)
-        sessions[probeIndex] = session.copy(state = CookingState.IDLE)
-        uiState = uiState.copy(sessions = sessions)
+        manager?.stopCooking(probeIndex)
     }
 
     fun updateNotes(probeIndex: Int, notes: String) {
-        val sessions = uiState.sessions.toMutableMap()
-        sessions[probeIndex] = sessions[probeIndex]?.copy(notes = notes) ?: return
-        uiState = uiState.copy(sessions = sessions)
+        manager?.updateNotes(probeIndex, notes)
     }
 
     fun dismissCookingAlert() {
-        uiState = uiState.copy(activeCookingAlert = null)
+        manager?.dismissCookingAlert()
     }
 
     fun acknowledgeRest(probeIndex: Int) {
-        val sessions = uiState.sessions.toMutableMap()
-        val session = sessions[probeIndex] ?: return
-        val updated = CookingEngine.acknowledgeRest(session)
-        sessions[probeIndex] = updated
-        uiState = uiState.copy(
-            sessions = sessions,
-            activeCookingAlert = uiState.activeCookingAlert
-                ?.takeUnless { it.probeIndex == probeIndex && it.kind == CookingAlertKind.REST_ACK_REQUIRED }
-        )
+        manager?.acknowledgeRest(probeIndex)
     }
 
     fun acknowledgeDone(probeIndex: Int) {
-        val sessions = uiState.sessions.toMutableMap()
-        val session = sessions[probeIndex] ?: return
-        val updated = CookingEngine.acknowledgeDone(session)
-        sessions[probeIndex] = updated
-        if (updated.state == CookingState.DONE && session.state != CookingState.DONE) {
-            saveSessionToHistory(updated)
-        }
-        uiState = uiState.copy(
-            sessions = sessions,
-            activeCookingAlert = uiState.activeCookingAlert
-                ?.takeUnless { it.probeIndex == probeIndex && it.kind == CookingAlertKind.DONE_ACK_REQUIRED }
-        )
-    }
-
-    private fun handleTemperatureUpdate(probeIndex: Int, tipC: Float, ambientC: Float) {
-        val sessions = uiState.sessions.toMutableMap()
-        val existing = sessions[probeIndex] ?: CookingSession(
-            probeIndex = probeIndex,
-            probeAddress = uiState.connectedDeviceAddress ?: ""
-        )
-
-        val prevState = existing.state
-        var updated = CookingEngine.update(existing, tipC, ambientC)
-        sessions[probeIndex] = updated
-
-        val helper = notificationHelper
-        var activeAlert = uiState.activeCookingAlert
-        if (helper != null) {
-            if (!updated.fiveMinuteRemainingNotified &&
-                (updated.state == CookingState.COOKING || updated.state == CookingState.APPROACHING) &&
-                (updated.etaMinutes ?: Int.MAX_VALUE) <= 5
-            ) {
-                helper.notifyFiveMinutesRemaining(updated, uiState.language == "sv")
-                updated = updated.copy(fiveMinuteRemainingNotified = true)
-                sessions[probeIndex] = updated
-                activeAlert = InAppCookingAlert(probeIndex, CookingAlertKind.FIVE_MINUTES_REMAINING)
-            }
-
-            when {
-                prevState != CookingState.WAITING_FOR_REST_ACK &&
-                    updated.state == CookingState.WAITING_FOR_REST_ACK -> {
-                    helper.notifyRestRequired(updated, uiState.language == "sv")
-                    activeAlert = InAppCookingAlert(probeIndex, CookingAlertKind.REST_ACK_REQUIRED)
-                }
-                prevState != CookingState.WAITING_FOR_DONE_ACK &&
-                    updated.state == CookingState.WAITING_FOR_DONE_ACK -> {
-                    helper.notifyDoneRequired(updated, uiState.language == "sv")
-                    activeAlert = InAppCookingAlert(probeIndex, CookingAlertKind.DONE_ACK_REQUIRED)
-                }
-            }
-        }
-
-        if (updated.state == CookingState.RESTING &&
-            activeAlert?.probeIndex == probeIndex &&
-            activeAlert.kind == CookingAlertKind.REST_ACK_REQUIRED
-        ) {
-            activeAlert = null
-        }
-        if (updated.state == CookingState.DONE &&
-            activeAlert?.probeIndex == probeIndex &&
-            activeAlert.kind == CookingAlertKind.DONE_ACK_REQUIRED
-        ) {
-            activeAlert = null
-        }
-
-        if (updated.state == CookingState.DONE && prevState != CookingState.DONE) {
-            saveSessionToHistory(updated)
-        }
-
-        uiState = uiState.copy(sessions = sessions, activeCookingAlert = activeAlert)
-    }
-
-    private fun saveSessionToHistory(session: CookingSession) {
-        val repo = historyRepository ?: return
-        repo.saveSession(
-            SessionHistoryRepository.SessionRecord(
-                id = "${session.probeAddress}_${session.cookStartedAt?.epochSecond ?: 0}",
-                cutDisplayName = session.cutDisplayName,
-                doneness = session.doneness,
-                targetTempC = session.targetTempC,
-                finalTipC = session.tipCelsius,
-                cookStartedAt = session.cookStartedAt?.toString(),
-                restMinutes = session.restMinutes,
-                notes = session.notes
-            )
-        )
+        manager?.acknowledgeDone(probeIndex)
     }
 
     override fun onCleared() {
-        reconnectHandler.removeCallbacks(reconnectRunnable)
+        // Do NOT disconnect the BLE link or clear the cook here: the foreground service
+        // owns them so the cook continues while the user is in another app.
         scanner.stop()
-        bleService.disconnect()
+        manager?.removeObserver(runtimeObserver)
         super.onCleared()
     }
 }
