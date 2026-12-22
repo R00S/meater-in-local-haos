@@ -27,9 +27,26 @@ class LeafIndexTests(unittest.TestCase):
 
 class DigestTests(unittest.TestCase):
     def test_real_leaf_gives_researched_temperatures(self):
+        # pork_chop-grill was rebuilt on 2026-12-21 in the new leaf format. Its first
+        # printed figure is 145 °F / 63 °C (Hungry Huy); the old adapted 62 °C record
+        # was removed because the source does not print it.
         digest = method_digest("pork_chop", "grill")
-        self.assertIn("62", digest)
+        self.assertIn("63", digest)
         self.assertIn("°C", digest)
+        self.assertLessEqual(len(digest), MAX_DIGEST_CHARS)
+
+    def test_evidence_table_leaf_gives_printed_figures_only(self):
+        digest = method_digest("pork_chop", "grill")
+        self.assertIn("145 °F / 63 °C", digest)
+        self.assertIn("DadCooksDinner", digest)
+        # Records that print no figure, and earlier-pass readings, stay out.
+        self.assertNotIn("not printed", digest.lower())
+        self.assertNotIn("not stated", digest.lower())
+
+    def test_consensus_leaf_gives_published_core_temperatures(self):
+        digest = method_digest("goose_leg", "braise")
+        self.assertIn("80–85 °C", digest)
+        self.assertTrue(any(line.startswith("Source:") for line in digest.splitlines()))
         self.assertLessEqual(len(digest), MAX_DIGEST_CHARS)
 
     def test_source_line_is_clean(self):

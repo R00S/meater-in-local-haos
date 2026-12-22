@@ -45,6 +45,7 @@ cooking_methods_researched: 1 # Surveyed 2026-12-14, then swept 2026-12-20 in En
 rest_time_min: 15
 rest_time_max: 30
 carryover_temp_c: 5
+-->
 # Mutton Shoulder — Cut Overview
 
 ## Cut profile
