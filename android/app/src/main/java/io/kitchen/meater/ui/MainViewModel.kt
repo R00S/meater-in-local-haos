@@ -71,6 +71,11 @@ class MainViewModel : ViewModel() {
     private var appContext: Context? = null
     private var manager: CookingSessionManager? = null
 
+    // Cut-selection setup draft per probe (chosen cut, doneness, method and any adjusted
+    // target temperature). Held in the ViewModel so it survives rotation and leaving the
+    // cut screen; the WebView panel is recreated with it as its initial state.
+    private val cutDrafts = mutableMapOf<Int, String>()
+
     private val runtimeObserver: (CookingRuntimeState) -> Unit = { runtime ->
         applyRuntime(runtime)
     }
@@ -267,6 +272,13 @@ class MainViewModel : ViewModel() {
         uiState = uiState.copy(screen = AppScreen.HISTORY)
     }
 
+    fun saveCutDraft(probeIndex: Int, draftJson: String) {
+        if (probeIndex < 0 || draftJson.isBlank()) return
+        cutDrafts[probeIndex] = draftJson
+    }
+
+    fun cutDraftFor(probeIndex: Int): String? = cutDrafts[probeIndex]
+
     fun backToDashboard() {
         uiState = uiState.copy(
             screen = AppScreen.DASHBOARD,
@@ -310,6 +322,8 @@ class MainViewModel : ViewModel() {
         cookingMethod: String = ""
     ) {
         val mgr = manager ?: return
+        // The cook now owns the adjusted target temperature, so drop the setup draft.
+        cutDrafts.remove(probeIndex)
         mgr.startCooking(
             probeIndex = probeIndex,
             proteinCategory = proteinCategory,

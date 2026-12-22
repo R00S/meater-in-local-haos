@@ -175,6 +175,8 @@ fun WebViewCutSelectionScreen(
     onStartCook: (probeIndex: Int, cutId: String, doneness: String,
                   customTempC: Int?, cookingMethod: String, dataSource: String) -> Unit,
     onCancel: () -> Unit,
+    initialDraftJson: String? = null,
+    onDraftChanged: (String) -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val useSv = language == "sv"
@@ -269,7 +271,8 @@ fun WebViewCutSelectionScreen(
                             CutSelectionBridgeImpl(
                                 probeIndex = probeIndex,
                                 onStartCook = onStartCook,
-                                onCancel = onCancel
+                                onCancel = onCancel,
+                                onDraftChanged = onDraftChanged
                             ),
                             "KceAndroid"
                         )
@@ -277,7 +280,7 @@ fun WebViewCutSelectionScreen(
                         // resolves kitchen-cooking-panel.js via shouldInterceptRequest.
                         wv.loadDataWithBaseURL(
                             "https://appassets.androidplatform.net/assets/",
-                            buildCookPathHtml(language, probeIndex),
+                            buildCookPathHtml(language, probeIndex, initialDraftJson),
                             "text/html",
                             "utf-8",
                             null
@@ -297,10 +300,14 @@ fun WebViewCutSelectionScreen(
  *    *before* appending to DOM so the very first LitElement render goes straight
  *    to the MEATER cook path — no flash of the welcome/appliance screen.
  */
-private fun buildCookPathHtml(language: String, probeIndex: Int): String {
+internal fun buildCookPathHtml(language: String, probeIndex: Int, initialDraftJson: String? = null): String {
     // Escape for JS string literal — language is always "en" or "sv" so this is safe,
     // but being explicit avoids any future surprise.
     val langJs = language.replace("'", "\\'")
+    // Re-serialise through JSONObject so only valid JSON/JS literal text reaches the page.
+    val draftLiteral = initialDraftJson
+        ?.let { runCatching { JSONObject(it).toString() }.getOrNull() }
+        ?: "null"
     return """
 <!DOCTYPE html>
 <html>
@@ -360,6 +367,7 @@ private fun buildCookPathHtml(language: String, probeIndex: Int): String {
   (function() {
     var _lang = '$langJs';
     var _probeIndex = $probeIndex;
+    var _androidDraft = $draftLiteral;
 
     // ── ha-button shim ────────────────────────────────────────────────────
     // KCE renders <ha-button> in several places (Start cooking, Stop, Start
@@ -459,6 +467,24 @@ private fun buildCookPathHtml(language: String, probeIndex: Int): String {
         panel._currentPath      = 'meater_experimental';
         panel._showMeaterCooking = true;
 
+        // Restore the setup draft (chosen cut, doneness, method and any adjusted
+        // target temperature) saved by the native ViewModel before rotation or
+        // after leaving and reopening the cut screen.
+        if (_androidDraft && _androidDraft.cut_id !== null && _androidDraft.cut_id !== undefined) {
+          panel._selectedCategory = _androidDraft.category;
+          panel._selectedMeat = _androidDraft.meat;
+          panel._selectedCutType = _androidDraft.cut_type;
+          panel._selectedCut = _androidDraft.cut_id;
+          panel._selectedDoneness = _androidDraft.doneness;
+          if (_androidDraft.cooking_method) {
+            panel._selectedMethod = _androidDraft.cooking_method;
+          }
+          if (_androidDraft.custom_target_temp_c !== null && _androidDraft.custom_target_temp_c !== undefined) {
+            panel._customTargetTempC = _androidDraft.custom_target_temp_c;
+            panel._showTempAdjust = true;
+          }
+        }
+
         document.body.appendChild(panel);
         // connectedCallback fires here — requestUpdate() batches with above.
       });
@@ -503,9 +529,21 @@ class CutSelectionBridgeImpl(
     private val probeIndex: Int,
     private val onStartCook: (probeIndex: Int, cutId: String, doneness: String,
                                customTempC: Int?, cookingMethod: String, dataSource: String) -> Unit,
-    private val onCancel: () -> Unit
+    private val onCancel: () -> Unit,
+    private val onDraftChanged: (String) -> Unit = {}
 ) {
     private val mainHandler = Handler(Looper.getMainLooper())
+
+    /**
+     * The panel reports its setup draft (including an adjusted target temperature) after
+     * changes. Post to the main thread like start_cook so the ViewModel state is only
+     * touched on the main thread.
+     */
+    @JavascriptInterface
+    fun saveCutDraft(draftJson: String) {
+        if (draftJson.isBlank()) return
+        mainHandler.post { onDraftChanged(draftJson) }
+    }
 
     @JavascriptInterface
     fun onCallService(service: String, dataJson: String) {

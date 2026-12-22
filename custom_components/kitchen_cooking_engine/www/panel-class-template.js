@@ -341,6 +341,39 @@ class KitchenCookingPanel extends LitElement {
     // Run generate_frontend_data.py after modifying cooking_data.py or swedish_cooking_data.py
   }
 
+  updated(changedProperties) {
+    super.updated(changedProperties);
+    const draftKeys = [
+      '_selectedCategory', '_selectedMeat', '_selectedCutType', '_selectedCut',
+      '_selectedDoneness', '_selectedMethod', '_customTargetTempC'
+    ];
+    if (draftKeys.some(k => changedProperties.has(k))) {
+      this._notifyAndroidDraft();
+    }
+  }
+
+  // Android standalone app only: report the setup draft so the native ViewModel can
+  // restore the chosen cut and adjusted temperature after rotation or leaving the screen.
+  _notifyAndroidDraft() {
+    if (typeof window === 'undefined' || !window.KceAndroid ||
+        typeof window.KceAndroid.saveCutDraft !== 'function') {
+      return;
+    }
+    try {
+      window.KceAndroid.saveCutDraft(JSON.stringify({
+        category: this._selectedCategory,
+        meat: this._selectedMeat,
+        cut_type: this._selectedCutType,
+        cut_id: this._selectedCut,
+        doneness: this._selectedDoneness,
+        cooking_method: this._selectedMethod,
+        custom_target_temp_c: this._customTargetTempC ?? null,
+      }));
+    } catch (e) {
+      // Bridge unavailable — nothing to persist.
+    }
+  }
+
   connectedCallback() {
     super.connectedCallback();
 
@@ -1475,15 +1508,17 @@ class KitchenCookingPanel extends LitElement {
 
   _toggleTempAdjust() {
     this._showTempAdjust = !this._showTempAdjust;
-    if (!this._showTempAdjust) {
-      this._customTargetTempC = null;
-    } else {
-      // Initialize with current doneness temp
-      const temps = this._getTargetTempForDoneness(this._selectedDoneness);
-      if (temps) {
-        this._customTargetTempC = temps.c;
+    if (this._showTempAdjust) {
+      // Initialize with current doneness temp only when no adjustment is set yet.
+      if (this._customTargetTempC === null || this._customTargetTempC === undefined) {
+        const temps = this._getTargetTempForDoneness(this._selectedDoneness);
+        if (temps) {
+          this._customTargetTempC = temps.c;
+        }
       }
     }
+    // Closing the adjust panel ("Done adjusting") keeps the adjusted temperature:
+    // it stays displayed on the cut screen and is sent as custom_target_temp_c on start.
   }
 
   _updateCustomTemp(tempC) {

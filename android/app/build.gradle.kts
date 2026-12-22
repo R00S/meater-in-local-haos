@@ -21,8 +21,8 @@ android {
         applicationId = "io.kitchen.meater"
         minSdk = 29
         targetSdk = 35
-        versionCode = 28
-        versionName = "0.10.1.9"
+        versionCode = 29
+        versionName = "0.10.1.10"
 
         // GIT_BRANCH is injected by the build-apk.yml workflow so the version line in
         // the app shows which branch the APK was built from (e.g. "copilot/fix-…").
