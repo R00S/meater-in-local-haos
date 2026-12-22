@@ -199,7 +199,7 @@ A standalone Android app is available for controlling your MEATER+ from your pho
 
 > ⚠️ **Alpha stage** — core features work but the app has not yet been tested on real hardware end-to-end. Expect rough edges. See [Section 15 of the User Guide](docs/USER_GUIDE.md#15-standalone-android-app-v01015-alpha) for known gaps.
 
-**[⬇️ Download latest APK](https://github.com/R00S/meater-in-local-haos/raw/freebuff/9439458c96b03511cc8fe1e3/android/apk/meater-kitchen-latest.apk)** — <!--APK_VERSION-->v0.10.1.10<!--/APK_VERSION-->
+**[⬇️ Download latest APK](https://github.com/R00S/meater-in-local-haos/raw/main/android/apk/meater-kitchen-latest.apk)** — <!--APK_VERSION-->v0.10.1.10<!--/APK_VERSION-->
 
 > Tip: GitHub caches the `meater-kitchen-latest.apk` URL aggressively. If your download still shows an older version, force-refresh or use the versioned link: `android/apk/meater-kitchen-<!--APK_VERSION_PATH-->0.10.1.10<!--/APK_VERSION_PATH-->.apk`.
 
