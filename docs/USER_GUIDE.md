@@ -1,6 +1,6 @@
 # Kitchen Cooking Engine — User Guide
 
-> **Version:** 0.11.1.5 · Home Assistant 2024.1.0+
+> **Version:** 0.11.1.6 · Home Assistant 2024.1.0+
 >
 > This guide covers every feature of the Kitchen Cooking Engine from first installation
 > through advanced use. Use the table of contents to jump to the section you need.
@@ -811,6 +811,7 @@ mutton shoulder 1815, lamb loin roast 2655.
 0.11.1.3 runs a second IMPROVE_CUT_FILES pass on beef shank, brisket and chuck roast with fresh Planner, Researcher and Reviewer agents in relay mode and Reviewer sign-off. Beef shank gained a steam leaf and new records; brisket gained new records and corrected citations; chuck roast gained records across all four leaves, aligned cut_type and profile ranges, and recorded appliance, contradiction and waiver notes. `cooking_methods_researched` remains 0 where method sweeps are still open.
 0.11.1.4 runs a third IMPROVE_CUT_FILES pass on beef_burger and ground_beef with fresh Planner, Researcher and Reviewer agents in relay mode and Reviewer sign-off. Beef burger gained a rewritten air-fryer record and a new air-fryer record, Group C and D charcoal-grill and pan-fry records, an aligned grill leaf and updated counts (22 records). Ground beef gained oven_bake, air_fryer and smoker leaves (32 records across six methods), Group D grill records, all analysis sections, and a structured cut file; non-recipe source rows were removed on review. `cooking_methods_researched` remains 0 where method sweeps are still open; no User Guide heading used by a GUI help anchor changed.
 0.11.1.5 continues the IMPROVE_CUT_FILES passes on the oldest-updated cuts across lamb, game, pork, beef, fish, poultry and vegetables, ending with whole_chicken (22 method leaves, 243 records). Sparse leaves were rebuilt to at least four fetched records and new methods were registered. The fish tree is split into salmonids, gadoids, flatfish, other sea fish, freshwater fish, oily fish, tuna and shellfish; trout is named Brown Trout (Öring), rainbow_trout is a new cut, and the Swedish salmonids label is Ädelfiskar. The panel Fahrenheit range conversion is fixed, LitElement is bundled locally so the panel works offline, and the integration registers once and unregisters on the last unload. Hassfest and test CI workflows were added. No User Guide heading used by a GUI help anchor changed.
+0.11.1.6 fixes four issues in the standalone Android app (APK 0.10.1.10, versionCode 29): changing the cut in the WebView cut-selection path now replaces the active cook instead of racing the BLE updates; a running cook is owned by a connectedDevice foreground service with an ongoing notification, an indefinite reconnect loop and persisted session state, so it keeps going when the user opens another app or turns the screen off; "Done adjusting" keeps the adjusted target temperature, the cut-selection draft survives rotation and leaving the cut screen, and the cook starts at the adjusted temperature; the root content applies status-bar, navigation-bar and IME window insets so buttons stay visible above gesture and 3-button navigation bars and the keyboard. No User Guide heading used by a GUI help anchor changed.
 
 
 #### Example
@@ -1947,6 +1948,16 @@ described in `docs/ANDROID_APP_TOR.md`.
     Resting → Ready to serve → Done
   - if the user does not acknowledge the cook→rest or rest→done transition immediately, the
     APK falls back to ambient + inner-temperature heuristics to auto-advance safely
+- **Background cooking** — a running cook is owned by a foreground service with an ongoing
+  notification (cut, tip → target, state, ETA, reconnect status). The service owns the BLE link
+  and reconnect loop, retries indefinitely, persists the session and shows the running cook again
+  when the app returns. Manual Disconnect still clears the session and returns to the scan screen.
+- **Adjusted target temperature** — fine-tune the target temperature and tap **Done adjusting**:
+  the adjusted value stays on screen and is used by Start cook. The cut-selection draft survives
+  screen rotation and leaving and reopening the cut screen.
+- **Window insets** — the app draws edge-to-edge and pads its content below the status bar, above
+  the navigation bar (gesture or 3-button) and above the keyboard. The WebView screens sit inside
+  the same padded area, so buttons such as Start cook stay visible.
 - **Android notifications** at key milestones per probe:
   - Cooking started
   - 5 minutes remaining (ETA-based)

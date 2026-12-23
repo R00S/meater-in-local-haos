@@ -107,7 +107,9 @@ fun MainScreen(
             Spacer(modifier = Modifier.height(12.dp))
 
             // ── Not connected ─────────────────────────────────────────────────
-            if (!state.isConnected) {
+            // While a reconnect is waiting, keep the dashboard (with the remembered
+            // cook) on screen instead of throwing the user back to the scan UI.
+            if (!state.isConnected && state.sessions.isEmpty()) {
 
                 // 1. Scan button — the primary action
                 Button(
@@ -189,7 +191,7 @@ fun MainScreen(
             }
 
             // ── Connected / Dashboard ─────────────────────────────────────────
-            if (state.isConnected) {
+            if (state.isConnected || state.sessions.isNotEmpty()) {
                 Spacer(modifier = Modifier.height(8.dp))
                 Row(modifier = Modifier.fillMaxWidth(), horizontalArrangement = Arrangement.SpaceBetween) {
                     Button(onClick = onConnectToggle) { Text(strDisconnect) }
