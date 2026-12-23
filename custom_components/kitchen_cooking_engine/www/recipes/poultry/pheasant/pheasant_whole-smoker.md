@@ -9,8 +9,11 @@ cut_type: Pheasant
 rest_time_min: 15
 rest_time_max: 20
 carryover_temp_c: 3
+culinary_groups: [B, D]
 -->
 # Whole Pheasant × Smoker — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — rebuilt 2026-12-23
 
 ## Tree position
 
@@ -41,6 +44,14 @@ is the other half of the method: it is what keeps a lean bird moist through hour
 sources brine for between thirty minutes and a day — the German one as a 2 % equilibrium brine weighed
 against the bird and the water.
 
+**Boundary.** Counted here: a whole pheasant cooked with smoke in a smoker, cabinet or pan smoker, and the leaf's declared entries of parts or ingredient evidence kept under the trust rule. Not counted here: direct coal or gas grilling (`grill`), oven roasting (`oven_roast`) and cured or cold-smoked products with no cook.
+
+**What this leaf holds.** Five records on five distinct URLs across two culinary groups: B ×4 (records 1, 2, 4 and 5: US, UK, AT, DE) and D ×1 (record 3, SE). Groups A and C are absent after the searches below; the absence is unproven, not proven negative. Records 1–5 are the HEAD records, kept verbatim under the trust rule with one `**Tradition**` line added to each. Evidence: numeric sources 0, pull/core figures 2 (records 1 and 5), bath figures 0, records with no figure 3. Two records are flagged: record 1 (breast 160 °F = 71 °C) and record 5 (72 °C) print meat figures below the cut's 74 °C safe floor. The 3-source consensus gate is not met, so the leaf keeps `## Temperature evidence — the consensus gate is not met` and opens no consensus.
+
+**The cut's bands and numeric convention.** The cut carries its four HEAD bands unchanged: `medium` (**60–66 °C, target 63 °C**), `medium_well` (**66–71 °C, target 68 °C**), `safe` (**74–78 °C, target 74 °C / 165 °F**) and `well_done` (**78–86 °C, target 80 °C**). Any printed meat figure below 74 °C or above 86 °C is flagged; a figure in 74–78 °C is inside `safe`, 78–86 °C is inside `well_done` and 165 °F is read as the cut's own 74 °C floor and is not flagged. A **numeric source** prints a pull or core figure **and** a separate served or rested figure; a single internal figure is counted as **pull/core**; a water-bath figure as **bath**; none as **no figure**. Pot, oven, stock and fat temperatures are medium figures and are not counted as meat figures.
+
+**Probe placement**: record 4 carries an added probe sentence naming the thickest part of a breast piece; records 1, 2, 3 and 5 carry no probe-placement sentence (kept verbatim under the trust rule).
+
 ## Styckesprofil
 
 Att röka en hel fasan är att laga fågeln i två steg på en grill eller i en rök: först en timme eller mer
@@ -60,6 +71,7 @@ eller kall, skivad, och det är den kalla varianten som gör den till matlåda o
 
 ### 1. Pellet Grill Smoked Pheasant (inspired by Jack Hennessy, Project Upland)
 **Inspired by**: Jack Hennessy, Project Upland; https://projectupland.com/wild-game-recipes/pellet-grill-pheasant (fetched 2026-12-06, HTTP 200)
+**Tradition**: American pellet-grill smoke — whole pheasant trussed with an ice pack on the breast, smoked 180 → 275 °F, breast 160 °F and legs 180–190 °F — **Culinary Group B** (American upland-hunting publication).
 **Serves**: not stated by source · **Prep**: 2 h (rub and ice pack) · **Cook**: 1 h 30–45 min · **Rest**: 15 min
 
 *The source does not give a serving count; the recipe card lists one whole pheasant and nutrition per portion without a yield.*
@@ -83,6 +95,7 @@ eller kall, skivad, och det är den kalla varianten som gör den till matlåda o
 
 ### 2. A recipe for smoked pheasant (inspired by Tim Maddams, ShootingUK)
 **Inspired by**: Tim Maddams, Shooting Times & Country (ShootingUK); https://www.shootinguk.co.uk/recipes/smoked-pheasant-recipe/ (fetched 2026-12-06, HTTP 200)
+**Tradition**: British tray-and-rack hot smoke — cured pheasant breasts smoked 8–12 minutes over oak and beech — **Culinary Group B** (British shooting magazine).
 **Serves**: not stated by source (the cure is given for 4 breasts) · **Prep**: 30 min cure + pellicle · **Cook**: 8–12 min in the smoke · **Rest**: not stated
 
 *This is a hot-smoke of the breasts only, in a tray-and-rack smoker over oak and beech shavings — the British kitchen-scale version of the method, and the one that treats smoke as a cure rather than a long cook.*
@@ -104,6 +117,7 @@ eller kall, skivad, och det är den kalla varianten som gör den till matlåda o
 
 ### 3. Rökt fasan (smoked pheasant) as a Swedish ingredient (inspired by Catarina Bennetoft, Jakt & Jägare)
 **Inspired by**: Catarina Bennetoft, Jakt & Jägare; https://www.jaktojagare.se/mat/cocktail-med-rokt-fasan (fetched 2026-12-06, HTTP 200)
+**Tradition**: Swedish cold ingredient use — smoked pheasant breast served in a starter; the page gives no smoking method — **Culinary Group D** (Swedish hunting publication).
 **Serves**: 4 (as a starter) · **Prep**: 15 min · **Cook**: none — the bird is bought or smoked beforehand · **Rest**: not stated
 
 *Not a smoking recipe: it is the Swedish evidence that smoked pheasant is an established ingredient ("Viltfågel passar bra att röka"), used cold in a starter. It is recorded here because it is the only Swedish page found that names smoked pheasant at all, and it gives no method, no temperature and no time for the smoke itself.*
@@ -128,6 +142,7 @@ served cold.
 
 ### 4. Fasan geräuchert und gebraten (Viktoria Toff / OÖ Landesjagdverband, Austria)
 **Inspired by**: Viktoria Toff, "Fasan geräuchert und gebraten", WILD ÖSTERREICH, with the Oberösterreichischer Landesjagdverband; https://www.wild-oesterreich.at/portfolio-items/fasan-geraeuchert-und-gebraten (fetched 2026-12-06, HTTP 200)
+**Tradition**: Austrian pan-smoker — boned brined pheasant smoked 30 minutes in a covered roasting pan, then finished pink in butter — **Culinary Group B** (Austrian hunting publication).
 **Serves**: 4 · **Prep**: not stated by source (about 120 minutes total, the source's own figure) · **Cook**: 30 min in the smoke, then a few minutes in butter · **Rest**: not stated
 
 *The Austrian kitchen version, and the one that treats smoke as a cure rather than a cook: the boned bird is brined an hour, smoked half an hour in a roasting pan turned into a makeshift smoker, and only then finished pink in foaming butter. The source gives no temperature and warns twice not to salt it again after the brine.*
@@ -152,6 +167,7 @@ served cold.
 
 ### 5. P10 Geräucherter ganzer Fasan (Dan Shahin, Bradley Smoker Europe, Germany)
 **Inspired by**: Dan Shahin, "P10 Geräucherter ganzer Fasan", Bradley Smoker Europe; https://bradleysmoker.de/blogs/rezepte-wild-lamm/p10-geraucherter-ganzer-fasan (fetched 2026-12-06, HTTP 200)
+**Tradition**: German cabinet smoke — whole pheasant in a 2 % equilibrium brine, 3 hours cold smoke then 160 °C to 72 °C — **Culinary Group B** (German smoker publication).
 **Serves**: not stated by source (the brine is written for one 650 g bird) · **Prep**: 16–24 h in the brine + at least 2 h drying · **Cook**: 3 h of cold smoke, then 1½–2 h at 160 °C · **Rest**: 20–30 min
 
 *The continental whole-bird smoke this leaf was missing, and the coldest start in the file: three hours of smoke with the cabinet off, then heat. The source weighs its brine as a 2 % equilibrium cure (54.1 g salt and 54.1 g sugar to 2 l water for a 650 g bird) and says so, which is what makes it trustworthy as a quantity source.*
@@ -174,9 +190,9 @@ served cold.
 ## Temperature evidence — the consensus gate is not met
 
 This leaf holds **five sources from five traditions** (US, UK, Sweden, Austria, Germany), so the
-source-selection gate — no two sources from the same national tradition — is now satisfied: the
-second American entry that was here on the previous pass (Hank Shaw's smoked pheasant, thigh 160 °F)
-has been removed, because this pass added a fifth tradition and the duplicate could then be dropped
+source-selection gate — no two sources from the same national tradition — is satisfied: the second
+American entry that was here on the previous pass (Hank Shaw's smoked pheasant, thigh 160 °F) has
+been removed, because a later pass added a fifth tradition and the duplicate could then be dropped
 instead of excused. Hank Shaw is not lost to the cut: his roast is the American source in
 `pheasant_whole-oven_roast.md`. Three of the five entries are still not whole-bird smokes in the
 ordinary sense — the British one smokes breasts, the Swedish one documents the ingredient without a
@@ -200,7 +216,8 @@ while the legs are pushed to 180 °F or more, and that 20-degree spread is the w
 needs an ice pack, a truss, or a two-stage fire. The German source's single 72 °C figure sits exactly
 at that breast point and says nothing about the legs, which is the same silence in a different unit.
 That is the finding; it is not turned into a `## Temperature consensus` table, because the
-serving-temperature half of a numeric source is missing in every case.
+serving-temperature half of a numeric source is missing in every case. Both printed figures (160 °F
+= 71 °C in record 1, 72 °C in record 5) sit below the cut's 74 °C safe floor and are flagged.
 
 ## What makes this method special
 
@@ -239,15 +256,15 @@ several hours of fire, for a bird that a hot oven will cook in half an hour.
   cured products or no recipe at all — the only Swedish hit is the salad above — so at that point the
   method was recorded as a North American barbecue tradition with a British kitchen-scale variant.
   The second pass added the Austrian kitchen version.
-- **Corrected on the third pass (2026-12-06).** Two things were wrong here and both are fixed above.
-  **(1)** The previous pass rejected Bradley Smoker Europe's *P10 Geräucherter ganzer Fasan* as "a
-  cold smoke without heat, which is a cure rather than this method". The page was read again in full
-  and that verdict was a partial reading: after the three cold-smoke hours the source raises the
-  cabinet to 160 °C and smokes 1½–2 hours to a stated 72 °C internal, so it is a cooked bird and the
-  most explicit whole-bird smoke in the file. It is source 5 now. **(2)** Hank Shaw's smoked pheasant
-  was the second American entry, which broke the source-selection rule that no two sources in a leaf
-  may share a national tradition; with a fifth tradition available it was removed rather than excused,
-  and the leaf now holds five sources from five traditions.
+- **Corrected on a later pass (2026-12-06).** Two things were fixed above. **(1)** Bradley Smoker
+  Europe's *P10 Geräucherter ganzer Fasan* had been rejected as "a cold smoke without heat, which is
+  a cure rather than this method"; the page was read again in full and that verdict was a partial
+  reading: after the three cold-smoke hours the source raises the cabinet to 160 °C and smokes 1½–2
+  hours to a stated 72 °C internal, so it is a cooked bird and the most explicit whole-bird smoke in
+  the file. It is source 5 now. **(2)** Hank Shaw's smoked pheasant was the second American entry,
+  which broke the source-selection rule that no two sources in a leaf may share a national tradition;
+  with a fifth tradition available it was removed rather than excused, and the leaf now holds five
+  sources from five traditions.
 - **Also read and not used (2026-12-06):** Huntrexia's German-language *Heiß geräucherter Fasan mit
   Ahornsirup* — its automatic portion scaler has mangled the quantity column (500 ml of "freshly
   ground thyme", 1 tsp of smoking wood) and the method text names ingredients the list does not
@@ -260,11 +277,17 @@ several hours of fire, for a bird that a hot oven will cook in half an hour.
   (internal contradiction, above), honest-food.net's smoked pheasant (duplicate tradition, removed
   above), projectupland.com's maple-smoked and Kansas mesquite variants (same author and tradition as
   source 1).
+- **Rebuilt 2026-12-23** in the current format with the five HEAD records kept verbatim under the
+  trust rule and one `**Tradition**` line added to each; HEAD `## Cut profile` text and HEAD
+  `## Styckesprofil` are kept (the Swedish profile is byte-identical), and HEAD `What makes this
+  method special` and `Summary` are kept.
+- **Searched again 2026-12-23:** Turkish (`sülün füme`, `sülün tarifi`), Chinese (`熏野鸡 做法 整只`),
+  Japanese (`キジ 燻製 レシピ`), Polish (`wędzony cały bażant`) — no Group A or Group C whole-bird
+  smoke with quantities was found. bradleysmokers.pl's Polish *Wędzony w cały bażant* was read and not
+  counted: it is the Bradley Smoker brand's whole-pheasant smoke translated into Polish, so it repeats
+  the brand and recipe behind record 5 rather than adding an independent tradition.
 - **Culinary groups represented:** B (US, UK, Austria, Germany) + D (Sweden, though that entry is
-  ingredient evidence without a method). **Group A and Group C are empty** — no South, Southeast or
-  East Asian and no African, Caribbean, Levantine or Iranian tradition smokes pheasant, and the
-  in-language searches returned nothing there.
-- **Numeric sources:** 0 (no source states a serving temperature). **No `## Temperature consensus`
-  is opened.**
+  ingredient evidence without a method). **Group A and Group C are empty** — the searches above
+  returned nothing usable there.
 
-> ⚠️ **COLLECTION GATE MET — ANALYSIS GATE NOT MET (0 numeric sources).** 5 sources, 5 traditions, no duplicate tradition. Verified 2026-12-06.
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-23. Five saved source recipes on five distinct URLs with full quantities and numbered steps; Groups B ×4 (US, UK, AT, DE), D ×1 (SE) (A and C absent); 0 numeric sources, 2 pull/core figures (records 1 and 5, both below the 74 °C safe floor and flagged), 0 bath figures, 3 records with no figure; the 3-source consensus gate is not met, so no `## Temperature consensus` is opened.

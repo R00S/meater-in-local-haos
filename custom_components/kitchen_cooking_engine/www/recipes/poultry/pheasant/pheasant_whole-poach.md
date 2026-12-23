@@ -9,8 +9,11 @@ cut_type: Pheasant
 rest_time_min: 10
 rest_time_max: 15
 carryover_temp_c: 1
+culinary_groups: [B, D]
 -->
 # Whole Pheasant × Poach — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — rebuilt 2026-12-23
 
 ## Tree position
 
@@ -45,6 +48,14 @@ fifty minutes of heat and a bird that is sliced rather than pulled, the American
 the pot boil for more than two minutes, and the Hungarian one by cooking the bird three times as long
 as the others and accepting that the meat will be served as broth-meat rather than as a joint.
 
+**Boundary.** Counted here: a whole pheasant submerged in liquid held at or below a simmer, served as carved meat, pulled meat or broth-meat. Not counted here: a covered pot braise with a sauce (`braise`), roasting (`oven_roast`) and cooking by smoke (`smoker`).
+
+**What this leaf holds.** Four records on four distinct URLs across two culinary groups: B ×3 (records 1–3: UK, US, FR) and D ×1 (record 4, HU). Groups A and C are absent after the searches below; the absence is unproven, not proven negative. Records 1–4 are the HEAD records, kept verbatim under the trust rule with one `**Tradition**` line added to each. Evidence: numeric sources 0, pull/core figures 0, bath figures 0, records with no figure 4. No record is flagged. The 3-source consensus gate is not met, so the leaf keeps `## Temperature evidence — the consensus gate is not met` and opens no consensus.
+
+**The cut's bands and numeric convention.** The cut carries its four HEAD bands unchanged: `medium` (**60–66 °C, target 63 °C**), `medium_well` (**66–71 °C, target 68 °C**), `safe` (**74–78 °C, target 74 °C / 165 °F**) and `well_done` (**78–86 °C, target 80 °C**). Any printed meat figure below 74 °C or above 86 °C is flagged; a figure in 74–78 °C is inside `safe`, 78–86 °C is inside `well_done` and 165 °F is read as the cut's own 74 °C floor and is not flagged. A **numeric source** prints a pull or core figure **and** a separate served or rested figure; a single internal figure is counted as **pull/core**; a water-bath figure as **bath**; none as **no figure**. Pot, oven, stock and fat temperatures are medium figures and are not counted as meat figures.
+
+**Probe placement**: no record in this leaf prints a probe placement; the four HEAD records carry no probe step at all (kept verbatim under the trust rule) and each states its pull gap in a note.
+
 ## Styckesprofil
 
 Pochering är det mildaste man kan göra med en hel fasan, och den finns för ett problem som
@@ -70,6 +81,7 @@ serveras som buljongkött snarare än som stek.
 
 ### 1. Delia Smith — Poached pheasant with celery (British)
 **Inspired by**: Delia Smith, *Delia's Winter Collection*, published on deliaonline.com; https://www.deliaonline.com/recipes/collections/fair-game/poached-pheasant-with-celery (fetched 2026-12-06)
+**Tradition**: British country-house poaching — pheasant gently simmered in celery stock and the liquid made into a cream sauce — **Culinary Group B** (British cookery publication).
 **Serves**: 2 · **Prep**: 20 min · **Cook**: 50 min poaching + 30 min stock · **Rest**: 10 min under foil
 
 **Ingredients**
@@ -93,6 +105,7 @@ serveras som buljongkött snarare än som stek.
 
 ### 2. Janie Hibler — Poached pheasant (American)
 **Inspired by**: Janie Hibler, *Wild about Game*, excerpted by the Portland Press Herald / centralmaine.com; https://www.centralmaine.com/2016/11/09/add-a-pleasant-flair-to-the-table-with-roasted-pheasant (fetched 2026-12-06)
+**Tradition**: American residual-heat poach — pheasant boiled two minutes then left in the cooling stock — **Culinary Group B** (American game cookery book, newspaper excerpt).
 **Serves**: about 3 cups of picked meat · **Prep**: 5 min · **Cook**: 2 min at a boil, then cooling in the pot · **Rest**: until the pot is cool
 
 **Ingredients**
@@ -111,6 +124,7 @@ serveras som buljongkött snarare än som stek.
 
 ### 3. Faisan au pot (Les recettes de l'Épicurien, published by the Fédération des chasseurs des Deux-Sèvres, France)
 **Inspired by**: "Faisan au pot", Les recettes de l'Épicurien (epicurien.be), published as a recipe card by the Fédération Départementale des Chasseurs des Deux-Sèvres; https://www.chasse-79.com/recettes-autour-du-gibier/faisan-au-pot (fetched 2026-12-06, HTTP 200)
+**Tradition**: French pot-au-feu poach — whole pheasant at a bare simmer in pot-au-feu bouillon, reduced and mounted with cream — **Culinary Group B** (French recipe card, Belgian original).
 **Serves**: 2 · **Prep**: 15 min · **Cook**: 25–30 min · **Rest**: none stated — the bird is carved straight away
 
 *The French pot-au-feu answer to the whole bird: no browning, no aromatics beyond the bouillon itself, and a sauce made of the cooking liquid and an equal volume of cream. It is the shortest cook in this leaf and the one that treats the pheasant as a small boiling fowl.*
@@ -133,6 +147,7 @@ serveras som buljongkött snarare än som stek.
 
 ### 4. Fácánleves — pheasant broth with the whole birds poached in it (Street Kitchen, Hungary)
 **Inspired by**: Hidegh András, "Fácánleves", Street Kitchen; https://streetkitchen.hu/receptek/facanleves (fetched 2026-12-06, HTTP 200)
+**Tradition**: Hungarian pheasant broth — whole pheasants simmered at least three hours with root vegetables and served with the strained broth — **Culinary Group D** (Hungarian food site).
 **Serves**: 6 · **Prep**: not stated by source (the page's total is 3 h 20 min) · **Cook**: at least 3 h at a bare simmer · **Rest**: none — the birds come out and are served with the broth
 
 *The Hungarian answer, and the longest cook in the leaf: the birds are not the dish but one ingredient in a broth, simmered whole until the meat gives itself to the liquid. The source offers an optional blanch — pour off the first water and start again — to blunt the strong game aroma, and says explicitly that pheasant makes a better broth than a hen because it is more savoury and less fatty.*
@@ -226,8 +241,20 @@ time rather than by a thermometer — which is why this leaf cannot open a conse
 - **Read and not used:** The Field / Philippa Davis, "Poached pheasant with ginger, garlic, chilli and
   lime" and House & Garden's poached pheasant broth (both British, duplicate tradition); Great British
   Chefs' "poached and roasted pheasant" (crowns, not a whole bird, and a different method).
+- **Rebuilt 2026-12-23** in the current format with the four HEAD records kept verbatim under the
+  trust rule and one `**Tradition**` line added to each; HEAD `## Cut profile` text and HEAD
+  `## Styckesprofil` are kept (the Swedish profile is byte-identical), and HEAD `What makes this
+  method special` and `Summary` are kept.
+- **Searched again 2026-12-23:** Japanese (`キジ 水炊き レシピ 一羽`, `キジ 煮込み レシピ 一羽`), Korean
+  (`꿩 다리 조림`), Chinese (`雉鸡 整只 炖 做法`), Turkish (`sülün çorba haşlama tarifi`). No new
+  qualifying whole-bird poach was found: a 10000recipe Korean medicinal hot pot uses half a pheasant
+  (*キジ半羽*), agri.mynavi.jp's Japanese *kiji-nabe* uses one bird's worth of cut-up meat and gives
+  only rough quantities, and The Atlantic's description of Hunan Dong'an pheasant simmers whole birds
+  for broth but then shreds and stir-fries the meat, so the dish is a stir-fry rather than a poach.
 - **Culinary groups represented:** B (UK, US, France) + D (Hungary). **Group A and Group C are empty**
   for this method, and the in-language searches above are the evidence behind that rather than an
   assumption.
 - **Why the leaf is still short of a numeric source:** every source judges the bird by time or by the
   broth, which is what a poached bird is. The collection floor is met; the analysis gate is not.
+
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-23. Four saved source recipes on four distinct URLs with full quantities and numbered steps; Groups B ×3 (UK, US, FR), D ×1 (HU) (A and C absent); 0 numeric sources, 0 pull/core figures, 0 bath figures, 4 records with no figure; no record flagged; the 3-source consensus gate is not met, so no `## Temperature consensus` is opened.

@@ -9,8 +9,11 @@ cut_type: Pheasant
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 1
+culinary_groups: [B]
 -->
 # Whole Pheasant × Sous Vide — Recipe Temperature Research
+
+> ⚠️ **STATUS: PARTIAL — COLLECTION FLOOR NOT MET (2 of 4–6 recipes)** — rebuilt 2026-12-23
 
 ## Tree position
 
@@ -38,6 +41,14 @@ rather than at the level a breast alone would take; the American source runs a p
 German one cooks hotter and shorter. Neither can brown
 anything, so a bird that comes out of the bag looks pale and limp until it meets dry heat.
 
+**Boundary.** Counted here: a whole pheasant (or, for record 2, its two lengthwise halves, kept as a HEAD record under the trust rule) cooked in a sealed bag in a water bath, with or without a finishing step. Not counted here: separated breasts or legs (`pheasant_breast-sous_vide`, `pheasant_leg-sous_vide`), a boned and rolled ballotine, and any bath-cooked dish with no whole bird.
+
+**What this leaf holds.** Two records on two distinct URLs across one culinary group: B ×2 (records 1 and 2: US, DE). Groups A, C and D are absent after the searches below; the absence is unproven, not proven negative. Records 1–2 are the HEAD records, kept verbatim under the trust rule with one `**Tradition**` line added to each. Evidence: numeric sources 0, pull/core figures 0, bath figures 2 (records 1 and 2), records with no figure 0. No record is flagged (bath figures are counted as bath, not as meat figures). The collection floor is not met, so the leaf keeps its partial warning and opens no consensus.
+
+**The cut's bands and numeric convention.** The cut carries its four HEAD bands unchanged: `medium` (**60–66 °C, target 63 °C**), `medium_well` (**66–71 °C, target 68 °C**), `safe` (**74–78 °C, target 74 °C / 165 °F**) and `well_done` (**78–86 °C, target 80 °C**). Any printed meat figure below 74 °C or above 86 °C is flagged; a figure in 74–78 °C is inside `safe`, 78–86 °C is inside `well_done` and 165 °F is read as the cut's own 74 °C floor and is not flagged. A **numeric source** prints a pull or core figure **and** a separate served or rested figure; a single internal figure is counted as **pull/core**; a water-bath figure as **bath**; none as **no figure**. Pot, oven, stock and fat temperatures are medium figures and are not counted as meat figures.
+
+**Probe placement**: no record in this leaf prints a probe placement; record 1 states that no probe can be inserted into a sealed bag, and record 2 gives no probe step.
+
 ## Styckesprofil
 
 Sous vide är den enda metoden i den här filen som skiljer på två saker en hel fasan inte klarar samtidigt: vattenbadet bestämmer kärntemperaturen exakt, och ugnen eller grillen efteråt arbetar bara med skinnet. Därför använder båda helfågelkällorna här påsen som tillagning och den torra värmen som avslutning — den amerikanska viltversionen håller fågeln i timmar och ger den sedan en halvtimmes rök eller grill för skinnet, den tyska lagar hetare och kortare i badet och ger halvorna färg i en het ugn.
@@ -48,6 +59,7 @@ Badets temperatur är metodens hela argument, och de två siffrorna står i evid
 
 ### 1. Pheasants Forever — Gamebird Gourmet: sous vide pheasant (American)
 **Inspired by**: Pheasants Forever, "Gamebird Gourmet // Sous Vide Pheasant", 30 January 2020; https://pheasantsforever.org/upland-news-media/recipes/gamebird-gourmet-sous-vide-pheasant/ (fetched 2026-12-06)
+**Tradition**: American game-bird sous vide — whole injected pheasant sealed and held at 160 °F (71 °C) for 2–3½ hours, then 30 minutes of dry heat — **Culinary Group B** (American conservation publication).
 **Serves**: not stated by source · **Prep**: about 2 h including a 2-hour rest after injecting · **Cook**: 2–3½ h in the bath + 30 min dry heat · **Rest**: 10 min
 
 **Ingredients**
@@ -69,6 +81,7 @@ Badets temperatur är metodens hela argument, och de två siffrorna står i evid
 
 ### 2. kochtagebuch.de — Fasan sous vide (German)
 **Inspired by**: kochtagebuch.de, "Fasan Sous Vide", recipe no. 1829; http://www.kochtagebuch.de/index.php?id=1829&inhalt=rezept_ankucken&title=Fasan%20Sous%20Vide (fetched 2026-12-06)
+**Tradition**: German sous vide — pheasant halved, bagged and held at 82 °C for 3 hours, then 20 minutes at 220 °C for colour — **Culinary Group B** (German recipe diary).
 **Serves**: 2 · **Prep**: 20 min · **Cook**: 3 h in the bath + 20 min at 220 °C · **Rest**: not stated by source
 
 **Ingredients**
@@ -143,10 +156,24 @@ it is marked partial and its searches are logged below.
   a ballotine, so it answers a question about a boned bird rather than about a whole one, and the dish
   itself is Escoffier's, published on a Russian-cuisine blog. It is a real and careful source, and it
   is logged here rather than dressed up as a third tradition.
+- **Rebuilt 2026-12-23** in the current format with the two HEAD records kept verbatim under the
+  trust rule and one `**Tradition**` line added to each; HEAD `## Cut profile` text and HEAD
+  `## Styckesprofil` are kept (the Swedish profile is byte-identical), and HEAD `What makes this
+  method special` and `Summary` are kept.
+- **Searched again 2026-12-23:** English (`whole pheasant sous vide recipe`, `sous vide pheasant`),
+  French (`faisan sous vide entier recette`), German and Japanese (`キジ 低温調理 丸ごと`). One new
+  whole-bird page was found: keepitsimpleannasue.com's *How to Sous Vide Pheasant* (2 whole bone-in
+  pheasants, each in its own bag, 145 °F / 63 °C for 90 minutes, then a skillet sear). It is an
+  American home blog, so it duplicates the US tradition already held by Pheasants Forever; it is
+  logged and not counted. sousvidemagazine.com's *Pheasant A L'Orange* was read again and confirmed to
+  remove the breasts and legs from the whole birds and bag them separately, so it belongs to the
+  breast and leg cuts. No whole-bird sous-vide page in a third tradition was found.
 - **Culinary groups represented:** B (US) + B (DE). By the project's own definitions both are Group B,
   so this leaf is **B only**. **Groups A, C and D are empty**, and the searches above are the evidence.
-- **Why the leaf is still partial:** two sources where the collection rule wants four to six, after two
-  passes of searching. The whole-bird sous-vide corpus is genuinely thin — almost every published
+- **Why the leaf is still partial:** two sources where the collection rule wants four to six, after
+  three passes of searching. The whole-bird sous-vide corpus is genuinely thin — almost every published
   pheasant sous-vide recipe is done on separated breasts and legs, which is `pheasant_breast` or
   `pheasant_leg` — so the leaf is marked rather than padded. It is now the only leaf on this cut below
   the floor.
+
+> ⚠️ **PARTIAL — COLLECTION FLOOR NOT MET (2 sources, 2 traditions; floor is 4–6).** Verified 2026-12-23. Two saved source recipes on two distinct URLs with full quantities and numbered steps; Groups B ×2 (US, DE) (A, C and D absent); 0 numeric sources, 0 pull/core figures, 2 bath figures, 0 records with no figure; no record flagged; no `## Temperature consensus` is opened.

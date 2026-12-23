@@ -9,8 +9,11 @@ cut_type: Pheasant
 rest_time_min: 10
 rest_time_max: 15
 carryover_temp_c: 2
+culinary_groups: [A, B, D]
 -->
 # Whole Pheasant × Braise — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — rebuilt 2026-12-23
 
 ## Tree position
 
@@ -38,6 +41,14 @@ the part to watch — the French source takes it out after twenty minutes and le
 the cabbage, the others simply accept that it will be more cooked than a roasted breast, because the
 legs are what the dish is for.
 
+**Boundary.** Counted here: a whole pheasant browned and then cooked in a covered pot or clay pot with liquid until tender — stovetop pot roasts, oven casseroles and a Chinese red-braised clay-pot bird. Not counted here: poaching in stock (`poach`), roasting (`oven_roast`) and cooking by smoke (`smoker`).
+
+**What this leaf holds.** Five records on five distinct URLs across three culinary groups: A ×1 (record 5, Chinese), B ×3 (records 2, 3 and 4: UK, FR, IT) and D ×1 (record 1, DK). Group C is absent after the searches below; the absence is unproven, not proven negative. Records 1–4 are the HEAD records, kept verbatim under the trust rule with one `**Tradition**` line added to each; record 5 was fetched on 2026-12-23. Evidence: numeric sources 0, pull/core figures 0, bath figures 0, records with no figure 5. No record is flagged. The 3-source consensus gate is not met, so the leaf keeps `## Temperature evidence — the consensus gate is not met` and opens no consensus.
+
+**The cut's bands and numeric convention.** The cut carries its four HEAD bands unchanged: `medium` (**60–66 °C, target 63 °C**), `medium_well` (**66–71 °C, target 68 °C**), `safe` (**74–78 °C, target 74 °C / 165 °F**) and `well_done` (**78–86 °C, target 80 °C**). Any printed meat figure below 74 °C or above 86 °C is flagged; a figure in 74–78 °C is inside `safe`, 78–86 °C is inside `well_done` and 165 °F is read as the cut's own 74 °C floor and is not flagged. A **numeric source** prints a pull or core figure **and** a separate served or rested figure; a single internal figure is counted as **pull/core**; a water-bath figure as **bath**; none as **no figure**. Pot, oven, stock and fat temperatures are medium figures and are not counted as meat figures.
+
+**Probe placement**: records 1–4 carry no probe step at all (kept verbatim under the trust rule); record 5 carries an added probe sentence naming the thickest part of a thigh, away from the bone.
+
 ## Styckesprofil
 
 Brasserad fasan är det gamla europeiska svaret på fågelns centrala problem: i en gryta med lock hinner
@@ -57,6 +68,7 @@ handlar om.
 
 ### 1. Grydestegt fasan med bacon og vildtsovs (inspired by Holger Rørby Madsen, Madens Verden)
 **Inspired by**: Holger Rørby Madsen, Madens Verden; https://madensverden.dk/grydestegt-fasan/ (fetched 2026-12-04, HTTP 200)
+**Tradition**: Danish pot-roast — pheasant filled with parsley butter, wrapped in bacon and simmered with port and stock, sauce finished with cream and redcurrant jelly — **Culinary Group D** (Danish publication).
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 1 h · **Rest**: not stated
 
 *The Danish pot roast: parsley butter inside, bacon around, port and stock in the pot, and a sauce finished with cream, redcurrant jelly and a little apple vinegar.*
@@ -82,6 +94,7 @@ handlar om.
 
 ### 2. Pot-roasted pheasant with cider, apples and celeriac (inspired by Countryside Alliance)
 **Inspired by**: Countryside Alliance; https://www.countryside-alliance.org/library/pot-roasted-pheasant-with-cider-apples-and-celeri (fetched 2026-12-04, HTTP 200)
+**Tradition**: British cider pot-roast — pheasants sealed in a casserole with cider, apples and celeriac and finished with a buttered reduced sauce — **Culinary Group B** (British countryside publication).
 **Serves**: 4 · **Prep**: 25 min · **Cook**: 50 min · **Rest**: birds rested before carving
 
 *The British cider version, with the sauce reduced by half and finished with butter.*
@@ -106,6 +119,7 @@ handlar om.
 
 ### 3. Faisan au chou (inspired by Emilie, 750g)
 **Inspired by**: Emilie, 750g.com; https://www.750g.com/faisan-au-chou-r5251.htm (fetched 2026-12-04, HTTP 200)
+**Tradition**: French pot-au-chou braise — pheasant browned in duck fat with cabbage, juniper and crème fraîche, breasts removed early — **Culinary Group B** (French recipe site).
 **Serves**: 4 · **Prep**: 25 min · **Cook**: about 1 h · **Rest**: not stated
 
 *The clearest statement of split cooking in any source here: the breasts leave the pot after twenty minutes and the legs finish in the cabbage and cream.*
@@ -129,6 +143,7 @@ handlar om.
 
 ### 4. Fagiano in umido (inspired by IoCaccio.it)
 **Inspired by**: IoCaccio.it; https://iocaccio.it/fagiano-in-umido (fetched 2026-12-06, HTTP 200)
+**Tradition**: Italian *fagiano in umido* — jointed pheasant marinated in white wine with battuto and herbs, then simmered in its marinade — **Culinary Group B** (Italian hunting-kitchen site).
 **Serves**: not stated by source · **Prep**: 20 min + 2 h marinade · **Cook**: about 30 min · **Rest**: not stated
 
 *The Italian hunting-kitchen version: the bird is jointed, marinated two hours in white wine with the battuto and herbs, then cooked down in its own marinade and finished with chicken stock — the shortest cook of the four.*
@@ -153,9 +168,44 @@ handlar om.
 
 ---
 
+---
+
+### 5. 紅扒野雞 — Red-braised pheasant (大廚網 / dachu.co, Chinese)
+**Inspired by**: 大廚網 (dachu.co), "紅扒野雞" (red-braised pheasant); https://zh.dachu.co/recipe/79299 (fetched 2026-12-23, HTTP 200)
+**Tradition**: Chinese red-braise — a whole pheasant blanched and then simmered in chicken stock with Shaoxing wine, soy, sugar and star anise over pork belly and shiitake, the clay pot lined with cabbage stalks — **Culinary Group A** (Chinese-language recipe publication; classic cookbook-style text, no individual author named on the page).
+**Serves**: not stated by source (one 750 g bird, with 520 g pork belly) · **Prep**: not stated by source · **Cook**: not stated by source — simmered at low heat until cooked and tender (the source's note says the time depends on the bird's age) · **Rest**: not stated
+
+*The leaf's first Group A source, and a banquet-style braise rather than a country pot roast: the bird is blanched, then gently stewed with pork belly and shiitake in a clay pot lined with cabbage, and finally glazed with its own thickened, sesame-oiled sauce.*
+
+**Ingredients**
+- 1 cleaned pheasant, about 750 g (*凈野雞1隻約750克*)
+- 520 g pork belly (*豬五花肉*)
+- 100 g Chinese cabbage stalks (*大白菜幫*)
+- 25 g rehydrated shiitake mushrooms (*水發香菇*)
+- 25 g scallion knot (*蔥結*) and 25 g ginger piece (*姜塊*) — the source gives 25 g of each
+- 75 g soy sauce
+- 20 g sugar
+- 50 g Shaoxing rice wine (*紹酒*)
+- 2 g fine salt
+- 2 g star anise
+- 750 g chicken stock
+- 10 g wet starch (*濕澱粉*) slurry, to thicken
+- 10 g sesame oil
+- MSG (*味精*), to season the sauce (named in the method)
+
+**Method**
+1. Slice the pork belly. Open the pheasant from the back, remove the innards and wash it; tuck the feet into the belly, pass one wing through the mouth and tuck the other behind the back.
+2. Blanch the pheasant in boiling water to remove blood and impurities, then lift it out.
+3. Put the chicken stock, Shaoxing wine, sugar, salt, star anise, scallion and ginger in a pan, bring to the boil and add the pheasant.
+4. Add the pork belly and the rehydrated shiitake, bring to the boil and skim the foam.
+5. Line a clay pot with the cabbage stalks, pour in the pheasant and its liquid, and simmer over low heat until the pheasant is cooked and tender and the meat comes away from the bone — the source gives no time, and its note says the time depends on the age of the bird.
+6. Remove the cabbage and the spent aromatics, lift the pheasant out and set it on a serving plate.
+7. Bring the strained sauce to the boil in a wok, season with MSG, thicken with the wet starch, sprinkle with sesame oil and pour over the pheasant.
+8. Insert the probe into the thickest part of a thigh, away from the bone. **Pull temperature: not stated by source** — the cue is "燜至野雞熟爛" (simmered until the pheasant is cooked and tender, falling from the bone). Final serving temperature: **not stated by source**; serve hot with the sauce.
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **four source recipes from four traditions** (DK, UK, FR, IT), so the collection floor
+This leaf holds **five source recipes from five traditions** (DK, UK, FR, IT, CN), so the collection floor
 and the diversity rule are satisfied. The analysis gate is not: no source states a pull temperature
 and none states a numeric serving temperature, so the leaf holds **zero numeric sources** and no
 `## Temperature consensus` is opened. What the sources state is pot heat and time:
@@ -166,12 +216,15 @@ and none states a numeric serving temperature, so the leaf holds **zero numeric 
 | Countryside Alliance | UK | oven 160 °C | 30–40 min | not stated | the time under a lid |
 | 750g | FR | covered cocotte | about 1 h | not stated | breasts out after 20 min, legs finish in the cabbage |
 | IoCaccio.it | IT | gentle stovetop heat | about 30 min | not stated | the half hour |
+| 大廚網 (dachu.co) | CN | clay pot, low simmer | not stated (depends on the bird's age) | not stated | "燜至野雞熟爛", tender and falling from the bone |
 
 The spread — 30 minutes in Italy against an hour in Denmark and France — tracks the bird and the
 cutting, not doneness: the Italian recipe joints the bird small and marinates it, the Danish one
-cooks two whole birds. The finding is the staging: three of the four sources separate the breast
-from the legs in time or in space, and the one that does not (Countryside Alliance) cooks small
-birds hot and short and relies on the rest.
+cooks two whole birds. The Chinese source gives no clock at all and leaves the cue to the meat. The
+finding is the staging: three of the four European sources separate the breast from the legs in
+time or in space, the one that does not (Countryside Alliance) cooks small birds hot and short and
+relies on the rest, and the Chinese pot keeps the whole bird in liquid under a lid and judges it by
+texture.
 
 ## What makes this method special
 
@@ -209,10 +262,24 @@ that needs nothing but bread.
   (`fagiano in umido`), German (`Fasan geschmort`). The Swedish searches found no whole-bird braise
   with a method; the closest Swedish page (kristins.biz) braises the breasts only and belongs to the
   leg cut's business.
-- **Culinary groups represented:** B (DK is Group D by the project's definition; UK, FR, IT are B).
-  So this leaf is **B + D**. **Group A and Group C are empty** — no South, Southeast or East Asian
-  and no African, Caribbean, Levantine or Iranian tradition braises a whole pheasant in a form that
+- **Rebuilt 2026-12-23** in the current format with the four HEAD records kept verbatim under the
+  trust rule and one `**Tradition**` line added to each; HEAD `## Cut profile` text and HEAD
+  `## Styckesprofil` are kept (the Swedish profile is byte-identical), and HEAD `What makes this
+  method special` and `Summary` are kept.
+- **Added 2026-12-23:** record 5, 紅扒野雞 (dachu.co, fetched 2026-12-23), the leaf's first Group A
+  source — a whole pheasant red-braised in a clay pot with pork belly, shiitake, Shaoxing wine and
+  star anise. **Searched 2026-12-23:** Chinese (`红烧野鸡 做法 整只`, `雉鸡 整只 炖 做法`, `红扒野鸡`),
+  Japanese (`キジ 煮込み レシピ 一羽`, `キジ 丸焼き レシピ`), Turkish (`sülün güveç tarifi`,
+  `sülün tarifi tencere`), Korean (`꿩 다리 조림`) — the Chinese search found record 5; the Japanese
+  and Korean results were cut-up or half-bird preparations, and no Turkish whole-bird braise with
+  quantities was found. Also read and not used: home.meishichina.com's *炖山鸡* (pheasant chopped into
+  pieces, so not a whole-bird braise), pheasantsforever.org's *One-Pot Chinese Pheasant* (American
+  publication, bird broken into five pieces) and The Atlantic's description of Hunan Dong'an pheasant
+  (whole birds simmered for broth, then shredded and stir-fried — the dish is a stir-fry).
+- **Culinary groups represented:** A (CN, record 5), B (UK, FR, IT), D (DK). **Group C is empty** — the
+  Turkish-language searches above returned no whole-bird braise with quantities; no African,
+  Caribbean, Arabic, Levantine, Iranian or Turkish tradition braises a whole pheasant in a form that
   was found.
 - **Numeric sources:** 0. **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-23. Five saved source recipes on five distinct URLs with full quantities and numbered steps; Groups A ×1 (Chinese), B ×3 (UK, FR, IT), D ×1 (DK) (C absent); 0 numeric sources, 0 pull/core figures, 0 bath figures, 5 records with no figure; no record flagged; the 3-source consensus gate is not met, so no `## Temperature consensus` is opened.

@@ -51,11 +51,12 @@ doneness:
   max_c: 86
   max_f: 187
   usda_safe: true
-cooking_methods_researched: 1 # Surveyed 2026-12-04, 2026-12-06 and again 2026-12-06 in English, German, Austrian, Swedish, Danish, French, Italian, Greek, Czech, Hungarian, Finnish and Japanese. Leaves: braise, oven_roast, smoker, grill, poach and sous_vide. Pan sear belongs to the breast cut and confit to pheasant_leg, which was split out of this one. Searched and not registered: steam (no published whole-bird recipe found in any language), slow_cooker (four American crockpot recipes found, all one tradition, so no leaf can meet the diversity rule), pressure_cooker (the French cocotte-minute pages give a time only and the American page joints the bird first) and charcoal_grill (no whole-bird source with its own coal schedule). Third pass, 2026-12-06: Hungarian (fácánleves, füstölt egész fácán), French (faisan au pot), Russian (фазан на мангале), Polish, Czech and Turkish (sülün) added to the survey; poach gained the French pot-au-feu and the Hungarian broth, smoker gained a German whole-bird smoke and lost its duplicate American entry.
-quality_assessed: 2026-12-06
+cooking_methods_researched: 1 # Surveyed 2026-12-04, 2026-12-06 and again 2026-12-06 in English, German, Austrian, Swedish, Danish, French, Italian, Greek, Czech, Hungarian, Finnish and Japanese. Leaves: braise, oven_roast, smoker, grill, poach and sous_vide. Pan sear belongs to the breast cut and confit to pheasant_leg, which was split out of this one. Searched and not registered: steam (no published whole-bird recipe found in any language), slow_cooker (four American crockpot recipes found, all one tradition, so no leaf can meet the diversity rule), pressure_cooker (the French cocotte-minute pages give a time only and the American page joints the bird first) and charcoal_grill (no whole-bird source with its own coal schedule). Third pass, 2026-12-06: Hungarian (fácánleves, füstölt egész fácán), French (faisan au pot), Russian (фазан на мангале), Polish, Czech and Turkish (sülün) added to the survey; poach gained the French pot-au-feu and the Hungarian broth, smoker gained a German whole-bird smoke and lost its duplicate American entry. Fourth pass, 2026-12-23: all six leaves rebuilt in the current format; new whole-bird records added for braise (Chinese, Group A), grill (Russian, Group D) and oven_roast (Czech and Turkish, Groups D and C); sous_vide stays a two-source partial. Searched and not registered: air_fryer, boil, charcoal_grill, cure, deep_fry, oven_bake, oven_broil, pressure_cooker, salt_bake, saute, simmer, slow_cooker, steam, stir_fry, whole_roast.
+quality_assessed: 2026-12-23
 rest_time_min: 10
 rest_time_max: 15
 carryover_temp_c: 3
+culinary_groups: [A, B, C, D]
 -->
 # Whole Pheasant — Cut Overview
 
@@ -109,18 +110,24 @@ pull temperature and a numeric final serving temperature, so the analysis gate i
 |---|---|---|---|
 | BBC Food, roast pheasant | UK | breast 63 °C cock / 60 °C hen; leg 80–82 °C | 190 °C roast |
 | Hank Shaw, roast | US | thigh 68–71 °C | Brined, 260 → 175 °C roast |
+| Eduard Láska, roast | CZ | thigh 74 °C | 180 °C roast under foil, then uncovered |
 | OÖ Landesjagdverband, grilled | AT | breast 60 °C, a stated maximum | indirect grill, finished in foil |
 | FIRE&FOOD, grilled | DE | core 72 °C | 160 °C indirect, beer-can stand |
 | Project Upland, smoked | US | breast 160 °F; legs 180–190 °F | 180 → 275 °F smoker |
 | Bradley Smoker Europe, smoked | DE | core 72 °C | cold smoke 3 h, then 160 °C |
 | Waldemar Thomas, roast | DE | no figure; fixed 10 + 10 + 20 minutes | 220 °C roast |
 | Martina Willmann, roast | AT | no figure; about 45 minutes | 200 °C roast |
+| vardar, roast | TR | no figure; 45 minutes | 190 °C oven after browning |
+| 大廚網 (dachu.co), red-braised | CN | no figure; simmer until tender | clay pot, low heat |
+| мисс, grilled | RU | no figure; about 20 minutes | burnt-down coals, butterflied bird |
 | Danish pot-roast sources (Madens Verden, Arla) | DK | no figure; time and "slightly pink is ideal" | Pot roast, cream |
 | USDA FSIS | US | 74 °C | Safety minimum |
 
 The sources agree that the breast is served in the 60s and the legs either pushed past 80 °C or
-braised separately. That is the documented structural conflict of the cut, not a range to average;
-the app recommends the 74 °C safe band for the breast.
+braised separately; the new Czech record probes the thigh to 74 °C, the cut's own safe floor, and the
+new Chinese, Turkish and Russian records give a time or a texture cue only. That is the documented
+structural conflict of the cut, not a range to average; the app recommends the 74 °C safe band for
+the breast.
 
 ## Safety
 
@@ -170,6 +177,9 @@ a little apple vinegar.
 | Greek | φασιανός; *fasianos sti skhara* (φασιανός στη σχάρα), grilled pheasant | Greek Boston — "Greek Grilled Pheasant (Fasianos sti Skhara)"; https://www.greekboston.com/food/grilled-pheasant-recipe |
 | Swedish | helstekt fylld fasan (whole, stuffed) | slimminge.eu — "Helstekt fylld Fasan"; http://www.slimminge.eu/jakt/recept/r_fasan1.html |
 | Japanese | キジ (kiji), 雉肉 (kijiniku) — the bird and its meat | note.com, けもの道の狩猟ノート — "キジ肉の和風レシピ" and "キジ鍋"; https://note.com/kemono_hunters/n/nb91f720db1d9 |
+| Chinese | 野雞 (traditional; 野鸡 simplified) — wild pheasant; the braised dish 紅扒野雞 | 大廚網 (dachu.co) — "紅扒野雞"; https://zh.dachu.co/recipe/79299 |
+| Turkish | sülün — pheasant; the dish sülün fırında (pheasant in the oven) | Lezzetler.com (vardar) — "Sülün Fırında"; https://lezzetler.com/sulun-firinda-tarif-12283 |
+| Russian | фазан — pheasant; фазан на гриле (grilled pheasant) | Povarenok.ru (мисс) — "Фазан на гриле"; https://www.povarenok.ru/recipes/show/140948 |
 
 The exact Danish retail string "hel fasan" was **not** verified; the sources say "hel fugl" and
 "Fasan plukket", so those are what is recorded. That Danish reference is also weaker than it looks:
@@ -178,61 +188,77 @@ statement of the Danish wording and never as a recipe source.
 
 ## Research files by cooking method
 
-- [Braise](./pheasant_whole-braise.md)
-- [Grill](./pheasant_whole-grill.md)
-- [Oven Roast](./pheasant_whole-oven_roast.md)
-- [Poach](./pheasant_whole-poach.md)
-- [Smoker](./pheasant_whole-smoker.md)
-- [Sous Vide](./pheasant_whole-sous_vide.md)
+| Method | Leaf | Records | Traditions | Groups | Numeric sources | Status |
+|--------|------|---------|------------|--------|-----------------|--------|
+| Braise | [Braise](./pheasant_whole-braise.md) | 5 | DK, UK, FR, IT, CN | A, B, D | 0 | complete |
+| Grill | [Grill](./pheasant_whole-grill.md) | 5 | AT, DE, US, GR, RU | B, D | 0 | complete |
+| Oven Roast | [Oven Roast](./pheasant_whole-oven_roast.md) | 6 | UK, US, DE, AT, CZ, TR | B, C, D | 0 | complete |
+| Poach | [Poach](./pheasant_whole-poach.md) | 4 | UK, US, FR, HU | B, D | 0 | complete |
+| Smoker | [Smoker](./pheasant_whole-smoker.md) | 5 | US, UK, SE, AT, DE | B, D | 0 | complete |
+| Sous Vide | [Sous Vide](./pheasant_whole-sous_vide.md) | 2 | US, DE | B | 0 | PARTIAL — below the 4-record floor |
+
+Searched and not registered as methods (15, 2026-12-06 and again 2026-12-23): `air_fryer` (no
+whole-bird recipe; a whole bird does not fit domestic air-fryer baskets), `boil` (no whole-bird boiled
+pheasant recipe; the liquid whole-bird cooks are in `poach` and `braise`), `charcoal_grill` (no
+whole-bird source publishes its own coal schedule; ember and indirect heat are in `grill`), `cure`
+(smoking brines live in `smoker`; no cured whole-pheasant dish as its own method found), `deep_fry`
+(no whole-bird recipe in any language searched; fried pheasant is a breast-cut method), `oven_bake`
+(no whole-bird bake distinct from `oven_roast` found), `oven_broil` (no whole-bird broil recipe
+published; radiant heat on the whole bird is in `grill`), `pressure_cooker` (the French
+cocotte-minute pages give a time only and the American page joints the bird first), `salt_bake` (no
+whole-bird recipe found), `saute` (a whole bird cannot be sautéed; pan-searing belongs to
+`pheasant_breast`), `simmer` (covered by `poach` and `braise`), `slow_cooker` (four American crockpot
+recipes, one tradition only), `steam` (no published whole-bird recipe in any language), `stir_fry`
+(whole-bird stir-fries are simmer-then-shred hybrids such as Hunan Dong'an pheasant; stir-fried
+pheasant belongs to `pheasant_breast`), `whole_roast` (this cut's whole-bird roast is `oven_roast`).
 
 ## Open gaps
 
-### Improvement priorities
+### State of the cut — 2026-12-23 (fourth pass)
 
-1. The grill leaf holds four traditions and **all four are Group B** — Austrian, German, American and
-   Greek, the last listed in Group B by the project's own definition. Groups A, C and D were searched
-   again on 2026-12-06 in Russian (фазан на мангале, фазан на гриле), Polish (bażant z grilla), Czech
-   (bažant na grilu), Turkish (sülün) and Hungarian and returned no grilled whole bird with
-   quantities. This is now the cut's biggest structural gap and it is a search result, not a wall.
-2. **The smoker leaf's duplicate tradition is gone** (third pass, 2026-12-06): Bradley Smoker
-   Europe's German whole-bird smoke was re-read, the earlier "cold smoke only" verdict was a partial
-   reading of a page that does go on to 160 °C and 72 °C, and with a fifth tradition in hand the
-   second American entry was removed rather than excused. Five sources, five traditions. What is still
-   thin there is shape rather than diversity: the Swedish entry documents the ingredient without a
-   method, and the British one smokes breasts. A Swedish or Danish page that actually smokes a whole
-   bird would finish that leaf.
-3. No leaf states a numeric source that gives both a pull temperature and a numeric serving
-   temperature, so none opens a `## Temperature consensus`. The measured figures the cut does hold —
-   60 °C for a boned grilled bird, 72 °C for a German beer-can bird and 72 °C in the German smoke,
-   160/180–190 °F in the American smoker and 68–71 °C in Hank Shaw's thigh — are pulls, not serving
-   temperatures, and are not averaged here.
-4. Culinary Groups A and C are empty in all six leaves, with the in-language searches that found
-   nothing logged in each rather than presented as a wall.
-5. **`poach` cleared its collection floor on the third pass** — the French *faisan au pot* and the
-   Hungarian *fácánleves* took it from two sources to four, from two traditions to four and added
-   Culinary Group D. **`sous_vide` is still a two-source partial** (US, DE) and is the one leaf below
-   the floor. Everything checked on 2026-12-06 cooks parts rather than the bird: Forsmag and gastromad
-   (DK), sousvide20 (DK), Feeders (SE), Stefan Gourmet (NL), sousvidetools and Great British Chefs
-   (UK) all bag breasts or breasts-and-legs; Food Perestroika's *Pheasant Galitzin* bags two whole
-   birds, but boned, stuffed and rolled, which is a ballotine rather than a whole bird under this
-   leaf's question, so it is logged rather than counted. A genuine whole-bird sous-vide page in any
-   language remains the cheapest single improvement on this cut.
-6. **Searched and deliberately not registered (2026-12-06):** `slow_cooker` (four American crockpot
-   whole-bird recipes, one tradition only), `pressure_cooker` (the French cocotte-minute pages give a
-   time with no recipe, and the American pressure-cooker page joints the bird before cooking) and
-   `charcoal_grill` (no whole-bird source publishes its own coal schedule; the grill leaf already
-   covers the ember-and-indirect-heat traditions). A Hungarian whole-bird smoke on a kamado
-   (grillreceptek.hu, 120–130 °C then 200 °C to 74 °C breast / 80 °C leg) was read today and not
-   used: its author is a content brand on an affiliate shop site rather than a named cook, which does
-   not clearly clear the source-selection bar, and the leaf it would have entered had one free slot
-   that the German source filled.
+Six leaves, six methods, and `methods:` still equals the leaves exactly. This pass rebuilt all six
+leaves in the current format, added one `**Tradition**` line to every HEAD record, added the
+`culinary_groups` field to the cut and the leaves, and added four new whole-bird records:
 
-### State of the cut — 2026-12-06 (third pass)
+1. `braise` gained its first Group A source, the Chinese red-braised 紅扒野雞 (大廚網 / dachu.co) —
+   five records, Groups A ×1, B ×3, D ×1. Group C is still empty.
+2. `grill` gained its first Group D source, the Russian butterflied charcoal grill (Povarenok.ru) —
+   five records, Groups B ×4, D ×1. Groups A and C are still empty.
+3. `oven_roast` reached its six-record ceiling with a Czech roast (Eduard Láska, Receptovna.cz) that
+   probes the thigh to 74 °C — its first Group D record and its first figure inside the cut's safe
+   band — and a Turkish oven roast (vardar, Lezzetler.com), its first Group C record. Groups B ×4,
+   C ×1, D ×1; Group A is still empty.
+4. `poach` (UK, US, FR, HU), `smoker` (US, UK, SE, AT, DE) and `sous_vide` (US, DE) received no new
+   record this pass; their in-language searches are logged in each leaf.
 
-Six leaves, six methods, and `methods:` still equals the leaves exactly. Two real moves this pass:
-`poach` is no longer a partial (4 sources / 4 traditions, Group B+D), and `smoker` lost a
-same-tradition duplicate and gained the German whole-bird smoke that the previous pass had rejected on
-an incomplete reading. What did not move: the grill leaf is still four Group B traditions, Groups A and
-C are still empty everywhere, no leaf can open a temperature consensus, and `sous_vide` is still a
-two-source partial. Those four are search results recorded with the searches behind them, not
-assertions.
+Still open, as search results rather than assertions:
+
+1. **`sous_vide` remains the only partial leaf**: two whole-bird sources where the floor is four.
+   The 2026-12-23 search found one new whole-bird page (keepitsimpleannasue.com, US home blog), but it
+   duplicates the US tradition, and the other whole-bird lead (sousvidemagazine.com's *Pheasant
+   A L'Orange*) removes the breasts and legs and bags them separately.
+2. **Groups A and C are still empty in `grill`, `poach` and `smoker`**, Group C is empty in `braise`,
+   and Group A is empty in `oven_roast` and `sous_vide`. In-language searches in Chinese, Japanese,
+   Korean, Turkish, Russian, Polish, Czech and English were logged in each leaf; the absence is
+   unproven, not proven negative.
+3. **No leaf meets the consensus gate**: no source states both a pull temperature and a numeric
+   serving temperature, so no `## Temperature consensus` is opened. The measured meat figures the cut
+   holds are pull/core figures: 60 °C (grill r1), 72 °C (grill r2), 63/60 °C breast and 80–82 °C leg
+   (oven_roast r1), 68–71 °C thigh (oven_roast r2), 74 °C thigh (oven_roast r5), 160 °F breast and
+   180–190 °F legs (smoker r1) and 72 °C (smoker r5), plus two bath figures (sous_vide r1 and r2). Six
+   records print a meat figure below the 74 °C safe floor and are flagged in their leaves (grill r1
+   and r2, oven_roast r1 and r2, smoker r1 and r5).
+4. **No new method leaf qualified**, and 15 methods are logged as honest negatives in the
+   Research-files section above.
+5. **Leads logged and not counted (2026-12-23):** povar.ru's Russian whole roast (Group D, no meat
+   figure; `oven_roast` had already reached its six-record ceiling), keepitsimpleannasue.com and
+   sousvidemagazine.com (`sous_vide`), bradleysmokers.pl's Polish translation of the Bradley Smoker
+   whole-bird smoke (it repeats the brand and recipe behind smoker record 5), as well as the rejected
+   or non-whole-bird pages listed in each leaf's search log.
+
+### Cross-cut URL overlaps
+
+Two record URLs are shared with other cuts and are declared here: `grill` record 1 (ooeljv.at) is also
+`pheasant_breast-grill.md` record 1, and `oven_roast` record 3 (frankfurt-tipp.de) is also cited in
+`pheasant_leg.md`. The four URLs added on 2026-12-23 (dachu.co, povarenok.ru, receptovna.cz and
+lezzetler.com) were checked tree-wide in `recipes/` and appear in no other file.

@@ -9,8 +9,11 @@ cut_type: Pheasant
 rest_time_min: 10
 rest_time_max: 15
 carryover_temp_c: 3
+culinary_groups: [B, D]
 -->
 # Whole Pheasant × Grill — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — rebuilt 2026-12-23
 
 ## Tree position
 
@@ -39,6 +42,14 @@ cannot give it, and what it costs is margin: there is no pan sauce to rescue a b
 too long. Carryover is small, two or three degrees, because the bird is lean and loses heat quickly
 once it leaves the fire.
 
+**Boundary.** Counted here: a whole pheasant cooked over a grill or coals, including one butterflied flat from the breast (record 5, declared boundary call). Not counted here: charcoal smoking in a smoker cabinet (`smoker`), oven roasting (`oven_roast`) and cooking breast pieces alone (`pheasant_breast-grill`).
+
+**What this leaf holds.** Five records on five distinct URLs across two culinary groups: B ×4 (records 1–4: AT, DE, US, GR) and D ×1 (record 5, RU). Groups A and C are absent after the searches below; the absence is unproven, not proven negative. Records 1–4 are the HEAD records, kept verbatim under the trust rule with one `**Tradition**` line added to each; record 5 was fetched on 2026-12-23. Evidence: numeric sources 0, pull/core figures 2 (records 1 and 2), bath figures 0, records with no figure 3. Two records are flagged: record 1 (60 °C) and record 2 (72 °C) both print a meat figure below the cut's 74 °C safe floor. The 3-source consensus gate is not met, so the leaf keeps `## Temperature evidence — the consensus gate is not met` and opens no consensus.
+
+**The cut's bands and numeric convention.** The cut carries its four HEAD bands unchanged: `medium` (**60–66 °C, target 63 °C**), `medium_well` (**66–71 °C, target 68 °C**), `safe` (**74–78 °C, target 74 °C / 165 °F**) and `well_done` (**78–86 °C, target 80 °C**). Any printed meat figure below 74 °C or above 86 °C is flagged; a figure in 74–78 °C is inside `safe`, 78–86 °C is inside `well_done` and 165 °F is read as the cut's own 74 °C floor and is not flagged. A **numeric source** prints a pull or core figure **and** a separate served or rested figure; a single internal figure is counted as **pull/core**; a water-bath figure as **bath**; none as **no figure**. Pot, oven, stock and fat temperatures are medium figures and are not counted as meat figures.
+
+**Probe placement**: all five records carry a probe sentence. Record 1 names the thickest part of a breast piece, record 2 the thickest part of the bird, record 3 the breast away from the bone, and records 4 and 5 the thickest part of a thigh, away from the bone.
+
 ## Styckesprofil
 
 En hel fasan på grillen får strålande värme underifrån, och då blir fågelns dubbla natur tydligare
@@ -58,6 +69,7 @@ eftersom fågeln är mager och snabbt lämnar ifrån sig värme.
 
 ### 1. Ausgelöster Fasan vom Grill (Rupert J. Pferzinger, OÖ Landesjagdverband, Austria)
 **Inspired by**: Rupert J. Pferzinger, Schlosskoch des OÖ Landesjagdverbandes, "Ausgelöster Fasan vom Grill"; https://www.ooeljv.at/home/rund-um-die-jagd/wildbret-rezepte/rezepte-von-fasan-rebhuhn/ausgeloester-fasan-vom-grill (fetched 2026-12-06, HTTP 200)
+**Tradition**: Austrian hunting-association grill — boned pheasant brined, seared and finished wrapped in foil over indirect heat, with a 60 °C ceiling — **Culinary Group B** (Austrian hunting association).
 **Serves**: 4 · **Prep**: about 1 h (boning, brine, stock) · **Cook**: about 45 min · **Rest**: not stated
 
 *The Austrian hunting association's own kitchen recipe: the bird is taken off the bone exactly like a chicken, the leg tendons pulled out with pliers, and the pieces brined before they ever see the fire. The source's ceiling of 60 °C is the lowest figure in this leaf and is stated as a hard limit, not a preference.*
@@ -84,6 +96,7 @@ eftersom fågeln är mager och snabbt lämnar ifrån sig värme.
 
 ### 2. Sitzender Fasan vom Grill (Freddy Boetzelen, FIRE&FOOD, Germany)
 **Inspired by**: Freddy Boetzelen, "Sitzender Fasan vom Grill mit Kürbisstampf und glasierten Maronen", FIRE&FOOD Magazin 04/2023; https://www.fire-food.com/blogs/grillrezepte/sitzenderfasanvomgrill (fetched 2026-12-06, HTTP 200)
+**Tradition**: German barbecue-magazine indirect grill — whole pheasant on a beer-can stand at 160 °C with the lid down, pulled at 72 °C — **Culinary Group B** (German barbecue magazine).
 **Serves**: about 4 · **Prep**: not stated by source · **Cook**: about 30 min on the grill · **Rest**: none stated
 
 *The German barbecue-magazine reading: the bird is sat upright on an empty beer-can stand in the indirect zone and cooked with the lid down, which lets the legs — at the bottom, nearer the fire — run ahead of the breast. The source's one number is a core temperature of 72 °C and its own warning that game birds are easily dried.*
@@ -104,6 +117,7 @@ eftersom fågeln är mager och snabbt lämnar ifrån sig värme.
 
 ### 3. Charcoal-Roasted Stuffed Pheasant (Jack Logue and Bryce Shuman, Betony, US)
 **Inspired by**: Nick Milanes, "The Dish: Charcoal-Grilled Pheasant", Gear Patrol — recipe by Jack Logue (executive sous chef) and Bryce Shuman (head chef), Betony; https://www.gearpatrol.com/food/a117242/recipe-charcoal-grilled-pheasant (fetched 2026-12-06, HTTP 200)
+**Tradition**: American restaurant hibachi grill — aged whole bird with foie gras and truffle under the breast skin, basted with brown butter — **Culinary Group B** (US magazine article; US chefs).
 **Serves**: 2 · **Prep**: not stated by source (the bird is aged about a week before this point) · **Cook**: 10 min on the grill · **Rest**: 5 min
 
 *A restaurant recipe on a hibachi: the whole bird is aged, the breasts are lifted away from the bone with foie gras and truffle pushed underneath, and it is grilled hot and fast with brown butter. The source states no internal temperature at all — the cue is time and basting.*
@@ -129,6 +143,7 @@ eftersom fågeln är mager och snabbt lämnar ifrån sig värme.
 
 ### 4. Fasianos sti Skhara (Greek Boston, Greece)
 **Inspired by**: Greek Boston, "Recipe for Greek Style Grilled Pheasant (Fasianos sti Skhara)"; https://www.greekboston.com/food/grilled-pheasant-recipe (fetched 2026-12-06, HTTP 200)
+**Tradition**: Greek direct-coal grill — young whole pheasants oiled, vinegar-dressed and turned every 5 minutes over the coals — **Culinary Group B** (Greek-American recipe site; Greek tradition).
 **Serves**: 4 · **Prep**: not stated by source · **Cook**: about 50 min · **Rest**: none stated
 
 *The Greek home version and the only source here that keeps the bird over the coals for the whole cook: four young birds, an oil-and-vinegar dressing with oregano, turned and brushed every five minutes until they are done through.*
@@ -152,10 +167,42 @@ eftersom fågeln är mager och snabbt lämnar ifrån sig värme.
 
 ---
 
+---
+
+### 5. Фазан на гриле — Grilled pheasant (мисс, Povarenok.ru, Russian)
+**Inspired by**: мисс, "Фазан на гриле" (grilled pheasant), Povarenok.ru; https://www.povarenok.ru/recipes/show/140948 (posted 11 May 2017; fetched 2026-12-23, HTTP 200)
+**Tradition**: Russian home charcoal-grill — a whole pheasant butterflied from the breast, marinated in teriyaki soy, honey, olive oil and dried herbs with curry and paprika, then grilled over burnt-down coals — **Culinary Group D** (Russian-language recipe publication; author account мисс).
+**Serves**: 4 · **Prep**: 20 min (the source's stated time) plus marinating, ideally 24 h · **Cook**: about 20 min over the coals · **Rest**: not stated
+
+*The leaf's first Group D source, and a home picnic recipe rather than a competition or restaurant grill: the bird is butterflied flat, given a sweet-soy herb marinade, and turned over burnt-down charcoal for about twenty minutes.*
+
+**Ingredients**
+- 1 pheasant (*фазан*)
+- 50 ml soy sauce (the source uses Kikkoman Teriyaki marinade soy)
+- 1 tsp honey
+- 1 tbsp olive oil
+- 1/3 tsp curry powder
+- 1/2 tsp dried oregano
+- 1 tsp sweet paprika
+- 1/2 tsp dried mint
+- 1/2 tsp dried thyme
+- 2 garlic cloves
+- 1/4 tsp freshly ground mixed pepper
+- Salt, not listed — the soy sauce is the only seasoning named
+
+**Method**
+1. Dress the pheasant, cut it from the breast side and flatten it out on a board.
+2. Pour the soy sauce over the bird.
+3. Press in the garlic and sprinkle with the sweet paprika, curry powder and mixed pepper; pour over the olive oil and honey and add the dried mint, oregano and thyme.
+4. Rub the pheasant well all over, put it in a bag and marinate in the refrigerator, ideally for a day, because wild bird has a strong taste and smell and is tougher than chicken.
+5. At the picnic, when the coals in the mangal have burnt down, lay the pheasant on the grill grate and set the grate over the coals.
+6. Turn the grate from time to time so the bird roasts evenly; the source's total is about 20 minutes.
+7. Insert the probe into the thickest part of a thigh, away from the bone. **Pull temperature: not stated by source** — the cue is about 20 minutes over burnt-down coals, turned regularly. Final serving temperature: **not stated by source**; serve with herbs and vegetables.
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **four source recipes from four traditions** (Austrian, German, American, Greek), so
-the collection floor of 4–6 recipes is met. The analysis gate is not: `RECIPE_ANALYSIS_TOR.md` opens
+This leaf holds **five source recipes from five traditions** (AT, DE, US, Greek, RU), so the collection
+floor of 4–6 recipes is met. The analysis gate is not: `RECIPE_ANALYSIS_TOR.md` opens
 `## Temperature consensus` only with three numeric sources, and a numeric source must state a bolded
 pull temperature *and* a numeric final serving temperature. Two sources here state a pull, none states
 a serving temperature:
@@ -166,13 +213,15 @@ a serving temperature:
 | FIRE&FOOD (Boetzelen) | German | 72 °C | not stated | 160 °C indirect on a beer-can stand, 30 min |
 | Gear Patrol (Betony) | American | not stated | not stated | hibachi, 5 + 5 min, basted |
 | Greek Boston | Greek | not stated | not stated | direct, 350 °F, about 50 min |
+| Povarenok.ru (мисс) | Russian | not stated | not stated | burnt-down coals, about 20 min, turned |
 
 **What the sources agree on, in their own terms:** the bird comes off the fire as soon as it has
-colour and is finished where the heat is gentler — in foil, on a stand in the indirect zone, or by
-turning it every five minutes. The two figures that do exist are nine degrees apart (60 and 72 °C)
-and they measure different things: the Austrian one is a ceiling for a boned bird finished pink, the
-German one is a core reading for a whole bird on the bone. Neither is a serving temperature, so no
-range is computed here.
+colour and is finished where the heat is gentler — in foil, on a stand in the indirect zone, by
+turning it every five minutes, or over coals already burnt down. The two figures that do exist are
+nine degrees apart (60 and 72 °C) and they measure different things: the Austrian one is a ceiling
+for a boned bird finished pink, the German one is a core reading for a whole bird on the bone.
+Neither is a serving temperature, so no range is computed here. Both printed figures sit below the
+cut's 74 °C safe floor and are flagged in the leaf's `What this leaf holds` paragraph.
 
 ## What makes this method special
 
@@ -213,13 +262,25 @@ the fire for the whole cook.
   recipes; Arteflame's "Danish Grilled Pheasant" was rejected because the author states his recipes
   are made "with help from AI", and altomjagt.dk's grilled pheasant was rejected because the site
   discloses that its texts are largely AI-written — neither is a human-created recipe.
-- **Culinary groups represented:** B only. Austrian, German, American and Greek are all Group B
-  under the project's own definitions (Greek is listed there explicitly). **Groups A, C and D are
-  empty and were searched**: no South, Southeast or East Asian, African, Caribbean, Levantine or
-  Iranian tradition grills a whole pheasant, and the Nordic and Central European searches in Swedish,
-  Danish, Czech, Hungarian and Finnish returned only oven and pot recipes, which belong to the other
-  two leaves.
-- **Numeric sources:** 0 (no serving temperature anywhere). **No `## Temperature consensus` is
-  opened.**
+- **Rebuilt 2026-12-23** in the current format with the four HEAD records kept verbatim under the
+  trust rule and one `**Tradition**` line added to each; HEAD `## Cut profile` text and HEAD
+  `## Styckesprofil` are kept (the Swedish profile is byte-identical), and HEAD `What makes this
+  method special` and `Summary` are kept.
+- **Added 2026-12-23:** record 5, мисс's *Фазан на гриле* (povarenok.ru, posted 2017-05-11, fetched
+  2026-12-23), the leaf's first Group D source — a butterflied whole pheasant marinated in teriyaki
+  soy, honey, oil and dried herbs and grilled over burnt-down coals; declared boundary call, the
+  bird is spatchcocked flat but remains one whole bird. **Searched 2026-12-23:** Russian (`фазан
+  целиком на мангале гриле рецепт`, `фазан на гриле`), Polish (`bażant z grilla cały przepis`),
+  Chinese (`烤野鸡`, `红烧野鸡`), Japanese (`キジ 丸焼き レシピ`) — the Russian search found record 5;
+  the Polish, Chinese and Japanese searches returned oven or pot dishes, cut-up birds or no
+  quantities. Also read and not used: eathealthy365.com's whole grilled pheasant (no named author
+  and no publication date, so it fails the source rule), pheasantsforever.org's *Grilled Pheasant
+  with Mojo* (American, duplicate tradition, and the same spatchcock technique), dvo.com's *Tuscan
+  Grilled Pheasant* (cookbook excerpt on an app page, no named author or book title shown), and
+  Arteflame's and Project Upland's grilled pheasant pages (duplicate US tradition or unknown
+  authorship).
+- **Culinary groups represented:** B (AT, DE, US, Greek) + D (RU, record 5). **Groups A and C are
+  empty** — the Chinese, Japanese and Turkish searches above returned no whole pheasant grilled
+  with quantities.
 
-> ⚠️ **COLLECTION FLOOR MET (4 sources, 4 traditions) — GROUP DIVERSITY IS GROUP B ONLY AND THE ANALYSIS GATE IS NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-23. Five saved source recipes on five distinct URLs with full quantities and numbered steps; Groups B ×4 (AT, DE, US, Greek), D ×1 (RU) (A and C absent); 0 numeric sources, 2 pull/core figures (records 1 and 2, both below the 74 °C safe floor and flagged), 0 bath figures, 3 records with no figure; no record meets the numeric-source definition and the 3-source consensus gate is not met, so no `## Temperature consensus` is opened.
