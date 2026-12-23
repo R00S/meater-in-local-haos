@@ -9,8 +9,11 @@ cut_type: Pheasant
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
+culinary_groups: [B, D]
 -->
 # Pheasant Breast × Grill — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — rebuilt 2026-12-23
 
 ## Tree position
 
@@ -37,6 +40,37 @@ the British one cuts it into 1 cm pieces so a sugar-and-soy glaze can caramelise
 dry. Carryover is 2–3 °C and the rest is 5–10 minutes; a breast left on the bars one minute too long
 goes from juicy to chalky, and no sauce applied afterwards brings it back.
 
+**Boundary.** Counted here: a pheasant breast cooked on a grill or barbecue over direct or indirect
+heat — a deboned bird quartered and grilled, a pounded breast, a rubbed breast smoked briefly on the
+grill, and skewered pieces. Not counted here: a whole bird on the grill (`pheasant_whole`), an oven
+roast (`oven_roast`), a pan-fry or pan-sear (`pan_fry`, `pan_sear`), and sous-vide or poached breast
+(`sous_vide`, `poach`). Declared boundary calls: record 1 is a deboned whole pheasant (breasts and
+legs) grilled and finished in foil at indirect heat; record 3 uses a short indirect smoke on the
+grill before a direct sear; record 4 is a yakitori-style skewer cook.
+
+**What this leaf holds.** Four records on four distinct URLs across two culinary groups: B ×3
+(records 1, 2 and 4: Austrian, American, British) and D ×1 (record 3, Swedish). Groups A and C are
+absent after the searches below; the absence is unproven, not proven negative. Records 1–4 are the
+HEAD records, kept verbatim under the trust rule with one `**Tradition**` line added to each; their
+pages were not re-fetched on 2026-12-23. Evidence: numeric sources 0, pull/core figures 3 (records 1,
+2, 4), bath figures 0, records with no figure 1 (record 3). Two records are flagged: record 1's 60 °C
+core ceiling and record 2's 68 °C pull (both below the 74 °C floor); record 4's 75 °C sits inside
+`safe`. The 3-source consensus gate is not met, so the leaf keeps
+`## Temperature evidence — the consensus gate is not met` and opens no consensus.
+
+**The cut's bands and numeric convention.** The cut carries its four HEAD bands unchanged: `medium`
+(**60–66 °C, target 63 °C**), `medium_well` (**66–71 °C, target 68 °C**), `safe` (**74–78 °C, target
+74 °C / 165 °F**) and `well_done` (**78–82 °C, target 80 °C**). Any printed meat figure below 74 °C or
+above 82 °C is flagged; a figure in 74–78 °C is inside `safe`, 78–82 °C is inside `well_done` and
+165 °F is read as the cut's own 74 °C floor and is not flagged. A **numeric source** prints a pull or
+core figure **and** a separate served or rested figure; a single internal figure is counted as
+**pull/core**; a water-bath figure as **bath**; none as **no figure**. Grill and oven settings are
+appliance settings and are not counted as meat figures.
+
+**Probe placement**: no record prints a probe placement; record 1 gives a core ceiling, record 2 a
+pull when the breast is pounded thin, record 4 a finish at the end of the skewer cook, and record 3 no
+figure. Rest: records 1 and 3 state no rest; record 2 rests 5 minutes; record 4 states no rest.
+
 ## Styckesprofil
 
 På grillen är fasanbröstet antingen ett helt bröst med ben som får gå över direkt värme några minuter
@@ -56,6 +90,7 @@ ingen sås efteråt räddar det.
 
 ### 1. Ausgelöster Fasan vom Grill (Oberösterreichischer Landesjagdverband, Austria)
 **Inspired by**: Rupert J. Pferzinger, Schlosskoch des OÖ Landesjagdverbandes, "Ausgelöster Fasan vom Grill"; https://www.ooeljv.at/home/rund-um-die-jagd/wildbret-rezepte/rezepte-von-fasan-rebhuhn/ausgeloester-fasan-vom-grill (fetched 2026-12-06, HTTP 200)
+**Tradition**: Austrian hunting-kitchen grilling — a deboned pheasant brined one hour, seared hard on the grill and finished wrapped in foil at indirect heat with a hard rule that the core should never exceed 60 °C — **Culinary Group B** (Austrian hunting association).
 **Serves**: 4 · **Prep**: about 1 h (deboning, brine, stock) · **Cook**: about 45 min including the sides · **Rest**: not stated
 
 *The Austrian hunting-kitchen reading of the whole method: brine first, grill hot for colour, then finish in foil at indirect heat, with one hard rule — the core "should never exceed 60 °C".*
@@ -79,6 +114,7 @@ ingen sås efteråt räddar det.
 
 ### 2. Grilled Pheasant with Creamy Polenta and Gremolata (Jack Hennessy / Project Upland, US)
 **Inspired by**: Jack Hennessy, Project Upland, "Grilled Pheasant with Creamy Polenta and Gremolata Sauce"; https://projectupland.com/wild-game-recipes/grilled-pheasant-with-creamy-polenta-and-gremolata-sauce (fetched 2026-12-06, HTTP 200)
+**Tradition**: American wild-game grilling — a pounded pheasant breast held at room temperature, grilled at 500 °F (260 °C) 2–3 minutes a side and pulled at 155 °F (68 °C) — **Culinary Group B** (American wild-game publication).
 **Serves**: 2 · **Prep**: 1 h (mostly resting at room temperature) · **Cook**: about 15 min at the grill · **Rest**: 5 min
 
 *A hot American grill and a pounded fillet: 260 °C at the grate, two to three minutes a side, pulled at 155 °F and rested.*
@@ -102,6 +138,7 @@ ingen sås efteråt räddar det.
 
 ### 3. Fasanbröst med rub och glaze (Weber, Sweden)
 **Inspired by**: Weber Sverige, "Fasanbröst med rub och glaze", from *Jagtsäsongens bästa recept*; https://www.weber.com/SE/sv/grillrecept/fasanbröst-med-rub-och-glaze/weber-72646.html (fetched 2026-12-06, HTTP 200)
+**Tradition**: Swedish grill-school cooking — a rubbed pheasant breast smoked about 5 minutes on a 150 °C grill with wood chips, glazed with honey and Dijon and seared 1 minute a side over direct heat — **Culinary Group D** (Swedish Weber recipe page).
 **Serves**: 2 · **Prep**: 15 min · **Cook**: 6 min · **Rest**: not stated
 
 *The Swedish grill-school version: two short stages, first smoke at indirect heat, then a one-minute sear a side over direct heat with a honey-mustard glaze.*
@@ -123,6 +160,7 @@ ingen sås efteråt räddar det.
 
 ### 4. Pheasant Yakitori skewers (Cai Ap Bryn / ShootingUK, UK)
 **Inspired by**: Cai Ap Bryn, ShootingUK, "Pheasant Yakitori skewers"; https://www.shootinguk.co.uk/recipes/pheasant-yakitori-skewers/ (fetched 2026-12-06, HTTP 200)
+**Tradition**: British take on Japanese yakitori — pheasant breast cut into 1 cm pieces, marinated overnight in soy, mirin, sake and brown sugar, skewered and grilled to an internal 75 °C — **Culinary Group B** (British shooting publication).
 **Serves**: not stated by source (4 breasts) · **Prep**: 15 min + at least 8 h marinade · **Cook**: 15 min · **Rest**: not stated
 
 *The British take on a Japanese glaze: the breast is cut into 1 cm pieces so the sugar-soy marinade can caramelise on a medium grill without the meat drying first.*
@@ -143,7 +181,7 @@ ingen sås efteråt räddar det.
 
 ---
 
-## Temperature evidence — the analysis gate is not met
+## Temperature evidence — the consensus gate is not met
 
 This leaf holds **four source recipes from four traditions** (Austrian, American, Swedish, British),
 so the collection gate is satisfied. The analysis gate is not: **no source states both a bolded pull
@@ -158,11 +196,14 @@ Project Upland a pull (155 °F), ShootingUK a finish (75 °C) and Weber no figur
 | ShootingUK | British | 75 °C | at the end of the skewer cook |
 | Weber | Swedish | none — grill 150 °C, 1 min/side direct | grill and time only |
 
+**Numeric sources: 0. Pull or core figures: 3. Bath figures: 0. Records with no figure: 1** (0 + 3 + 0 + 1 = 4; each record counted once). Two records are flagged: record 1 (60 °C core ceiling) and record 2 (155 °F / 68 °C pull), both below the 74 °C floor. Record 4's 75 °C sits inside `safe`; no figure sits above 82 °C.
+
 The three numbers that exist are not a disagreement about the same question: the Austrian 60 °C is a
 ceiling for a brined, foil-wrapped whole breast at indirect heat, the American 68 °C is a pull from the
 hottest fire in the set, and the British 75 °C is a finish on small skewered pieces where the glaze has
-to caramelise. Converted to the cut's bands, the Austrian source sits below `medium`, the American lands
-between `medium` and `medium_well`, and the British one at `safe`.
+to caramelise. Converted to the cut's bands, the Austrian source sits below `medium`, the American
+lands between `medium` and `medium_well`, and the British one at `safe`. No numeric source and no
+`## Temperature consensus` is opened.
 
 ## What makes this method special
 
@@ -183,25 +224,23 @@ Grilled, a pheasant breast comes out with a dark, slightly charred crust and a c
 pink if the cook pulls it in time — and chalk if they do not. It suits the cut when something is done
 about the surface first, whether a brine, a rub or a glaze, and it punishes a plain fillet left on the
 bars. The cook gains smoke and caramel and loses the pan's butter and the oven's buffer, so the
-thermometer and the rest matter more here than in either of those methods.
+thermometer and the rest matter more here than in either of those methods. Four records on four
+distinct URLs: Austrian (OÖ LJV, 60 °C ceiling), American (Project Upland, pull 155 °F / 68 °C),
+Swedish (Weber, no figure) and British (ShootingUK, 75 °C); groups B ×3, D ×1.
+
+## Verified language names
+
+- German: Fasan (pheasant — record 1 title and steps); ausgelöster Fasan vom Grill (deboned pheasant from the grill — record 1 title); indirekte Hitze (indirect heat — record 1 step 4, printed "indirekt").
+- English: grilled pheasant (record 2 title); pheasant yakitori (record 4 title).
+- Swedish: Fasanbröst med rub och glaze (pheasant breast with rub and glaze — record 3 title); grill (record 3 steps).
+- The cut's `name_sv` is `Fasanbröst` and `name_da` is `Fasanbryst`; no printed Swedish or Danish dish name appears outside record 3's Swedish title.
 
 ## Collection status and search log
 
-- **Created 2026-12-06.** The cut file's priority list had recorded a Swedish Weber recipe as a lead
-  but not registered the method; three more were found in-language.
-- **Searched in-language (2026-12-06):** German (`Fasanenbrust grillen`), Swedish (`grillad
-  fasanbröst`, `fasanbröst rub glaze`), Austrian (`Fasan vom Grill`), British (`barbecued pheasant
-  breast`, `pheasant yakitori`), American (`grilled pheasant breast`), Japanese (`キジ 胸肉`).
-- **Fetched and read in full (HTTP 200, 2026-12-06):** ooeljv.at, projectupland.com, weber.com/SE,
-  shootinguk.co.uk.
-- **Examined and not used:** Grid Iron Meat's grilled pheasant breast (UK) states 4–5 minutes a side
-  to 74 °C but gives no quantities and no servings, so it is a retailer's note rather than a
-  collectable recipe; Gozney's wood-oven breast, Eat Game's spatchcocked whole bird and the Project
-  Upland pellet-grill recipes are whole-bird or oven methods and belong to `pheasant_whole`.
-- **Culinary groups represented**: B (Austrian, American, British) and D (Swedish). **Groups A and C
-  are empty**: a Japanese grilled pheasant search returned whole-bird and pan recipes, no grilled
-  breast card, and no Chinese, Turkish or North African grilled pheasant breast recipe was found. Both
-  rows are recorded as searched rather than claimed as a wall.
-- **Numeric sources:** 0. **No `## Temperature consensus` is opened.**
+- **Rebuilt 2026-12-23** in the current format: the four HEAD records are kept verbatim under the trust rule with one `**Tradition**` line added to each; HEAD `## Cut profile` text is kept and extended; HEAD `## Styckesprofil` is kept byte-identical; HEAD `What makes this method special` and `Summary` are kept. The old evidence section is retitled to the consensus gate and its counts are stated.
+- **Searched in-language (2026-12-06, earlier pass):** German (`Fasanenbrust grillen`), Swedish (`grillad fasanbröst`, `fasanbröst rub glaze`), Austrian (`Fasan vom Grill`), British (`barbecued pheasant breast`, `pheasant yakitori`), American (`grilled pheasant breast`), Japanese (`キジ 胸肉`).
+- **Searched 2026-12-23 for Groups A and C:** Turkish (`sülün tarifi göğüs sülün eti`, `fırında sülün tarifi sülün göğüs`) — only whole-bird and oven-pot recipes (klasiktatlar.com, lezzet.com.tr, yemeksozluk.com), no grilled breast card; Japanese (`キジ胸肉 ソテー`, `キジ 胸肉 フライ`) — pan-fried and fried cards, no grilled breast card. No Group A or C record found; the absence is declared, not assumed.
+- **Examined and not used (earlier pass):** Grid Iron Meat's grilled pheasant breast (UK) states 4–5 minutes a side to 74 °C but gives no quantities and no servings, so it is a retailer's note rather than a collectable recipe; Gozney's wood-oven breast, Eat Game's spatchcocked whole bird and the Project Upland pellet-grill recipes are whole-bird or oven methods and belong to `pheasant_whole`.
+- **Uncertainty notes and limits:** records 1–4 are HEAD records kept as written under the trust rule; their pages were not re-fetched on 2026-12-23 and their `**Tradition**` lines are derived from the credited authors and publications already in the records. Record 1 is a deboned whole bird, not breast alone (declared boundary); records 1 and 2 print figures below the 74 °C floor and are flagged. Groups A and C remain absent after the searches; the absence is unproven.
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-23. Four saved source recipes on four distinct URLs with quantities, numbered steps and honest temperature markers; Groups B ×3 (AT, US, UK) and D ×1 (SE); 0 numeric sources, 3 pull/core figures, 0 bath figures, 1 record with no figure; 2 flagged (records 1 and 2); the 3-source consensus gate is not met, so no `## Temperature consensus` is opened; 4-record floor met.

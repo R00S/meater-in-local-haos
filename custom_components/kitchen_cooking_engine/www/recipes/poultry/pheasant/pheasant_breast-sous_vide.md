@@ -9,8 +9,11 @@ cut_type: Pheasant
 rest_time_min: 4
 rest_time_max: 10
 carryover_temp_c: 2
+culinary_groups: [A, B, D]
 -->
 # Pheasant Breast × Sous Vide — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — rebuilt 2026-12-23
 
 ## Tree position
 
@@ -39,6 +42,36 @@ methods do not: 55 °C for the pinkest centre (with a three-hour hold for safety
 home version, and 60–62 °C for a firmer, whiter breast. That spread is the finding, and it maps
 directly onto the cut's bands rather than being an error to average.
 
+**Boundary.** Counted here: a pheasant breast vacuum-sealed with seasonings and cooked in a
+temperature-controlled water bath (a circulator), with or without a final sear. Not counted here: an
+oven-bag or foil-bag cook in an oven (`oven_bake`, `oven_roast`), a fat poach in a pot or oven without
+a circulator (`poach`), a breaded fry (`pan_fry`, `deep_fry`) and a grill or oven cook (`grill`,
+`oven_roast`). Declared boundary calls: record 5 is a cure-then-cook ham in a sealed bag at 60 °C and
+is counted because the sealed-bag water bath is the cooking step; record 4 includes a leg confit on the
+same page, but only its breast cook is recorded here.
+
+**What this leaf holds.** Five records on five distinct URLs across three culinary groups: A ×1
+(record 5, Japanese), B ×3 (records 1–3: American, British, Dutch) and D ×1 (record 4, Danish). Group C
+is absent after the searches below; the absence is unproven, not proven negative. Records 1–5 are the
+HEAD records, kept verbatim under the trust rule with one `**Tradition**` line added to each; their
+pages were not re-fetched on 2026-12-23. Every record prints a bath temperature and no meat figure:
+numeric sources 0, pull/core figures 0, bath figures 5, records with no figure 0. No record is flagged,
+because a bath temperature is a medium figure, not a meat figure. The 3-source consensus gate is not
+met, so the leaf keeps `## Temperature evidence — the consensus gate is not met` and opens no
+consensus.
+
+**The cut's bands and numeric convention.** The cut carries its four HEAD bands unchanged: `medium`
+(**60–66 °C, target 63 °C**), `medium_well` (**66–71 °C, target 68 °C**), `safe` (**74–78 °C, target
+74 °C / 165 °F**) and `well_done` (**78–82 °C, target 80 °C**). Any printed meat figure below 74 °C or
+above 82 °C is flagged; a figure in 74–78 °C is inside `safe` and 165 °F is read as the cut's own
+74 °C floor and is not flagged. A **numeric source** prints a pull or core figure **and** a separate
+served or rested figure; a single internal figure is counted as **pull/core**; a water-bath figure as
+**bath**; none as **no figure**. Bath temperatures are cooking-medium figures: the bath figure is the
+number each record prints, and it is counted as **bath**, not as a meat figure.
+
+**Probe placement**: no record names a probe spot or prints a core reading; the water bath temperature
+is the only figure. Rest: record 2 rests 4–5 minutes; records 1, 3, 4 and 5 state no rest.
+
 ## Styckesprofil
 
 Sous vide är den enda metoden som tar bort fasanbröstets huvudproblem: i ett vattenbad på 55–62 grader
@@ -60,6 +93,7 @@ medelvärdesbilda bort.
 
 ### 1. Sous Vide Pheasant Breast (Emily Farris & Jeff Akin / Anova Culinary, US)
 **Inspired by**: Emily Farris and Jeff Akin, Anova Culinary, "Sous Vide Pheasant Breast"; https://recipes.anovaculinary.com/recipe/sous-vide-pheasant-breast (fetched 2026-12-06, HTTP 200)
+**Tradition**: American sous-vide cooking — bone-in pheasant breasts bagged with butter and thyme and cooked 45 minutes at 145 °F (62 °C), then seared skin-side down about two minutes — **Culinary Group B** (American manufacturer recipe).
 **Serves**: 2 · **Prep**: 15 min · **Cook**: 45 min · **Rest**: none stated (served from the pan)
 
 *The manufacturer's own recipe, and the most conservative of the bath temperatures: 62 °C for 45 minutes, then a two-minute sear on the skin.*
@@ -84,6 +118,7 @@ medelvärdesbilda bort.
 
 ### 2. How to cook pheasant breast sous vide (Great British Chefs, UK)
 **Inspired by**: Great British Chefs, "How to cook pheasant breast sous vide"; https://www.greatbritishchefs.com/how-to-cook/how-to-cook-pheasant-breast-sous-vide (fetched 2026-12-06, HTTP 200)
+**Tradition**: British restaurant sous-vide cooking — skinless pheasant breasts cooked 35 minutes at 62 °C, the skin crisped in a pan and a 4–5 minute rest — **Culinary Group B** (British food site).
 **Serves**: not stated by source · **Prep**: 10 min · **Cook**: 35 min · **Rest**: 4–5 min
 
 *The restaurant side of the same technique: 62 °C for 35 minutes, crisp skin in a pan and a four-to-five-minute rest.*
@@ -108,6 +143,7 @@ medelvärdesbilda bort.
 
 ### 3. Fasanbryst Sous Vide (Søren Willadsen / gastromad.dk, Denmark)
 **Inspired by**: Søren Willadsen, gastromad.dk, "Fasanbryst Sous Vide"; https://gastromad.dk/fasanbryst-sous-vide (fetched 2026-12-06, HTTP 200)
+**Tradition**: Danish home cooking — pheasant breasts bagged with a Nordic spice bag of juniper, allspice and lemon peel and cooked 2 hours at 58 °C — **Culinary Group D** (Danish named cook and site).
 **Serves**: 2 · **Prep**: 40 min · **Cook**: 2 h · **Rest**: not stated
 
 *The Danish home version with a Nordic spice bag — juniper, allspice and lemon peel — at 58 °C for two hours, and a comment thread under it where a reader argues the time is too long.*
@@ -136,6 +172,7 @@ medelvärdesbilda bort.
 
 ### 4. Pheasant Sous-Vide (Stefan's Gourmet Blog, Netherlands)
 **Inspired by**: Stefan, Stefan's Gourmet Blog, "Pheasant Sous-Vide (Breast, Leg Confit And Its Own Jus)"; https://stefangourmet.com/2016/12/14/pheasant-sous-vide-breast-leg-confit-and-its-own-jus (fetched 2026-12-06, HTTP 200)
+**Tradition**: Dutch home sous-vide cooking — pheasant breasts cooked 3 hours at 55 °C (131 °F) to pasteurise while keeping the centre pink, then finished in a pan — **Culinary Group B** (Dutch cooking blog, declared: author given as a first name).
 **Serves**: not stated by source · **Prep**: not stated · **Cook**: 3 h for the breast · **Rest**: not stated
 
 *The most explicit reasoning in the set: the breast would be tender after an hour at 55 °C, but because pheasant is wild game the author holds it three hours at that temperature to pasteurise it.*
@@ -157,6 +194,7 @@ medelvärdesbilda bort.
 
 ### 5. 胸肉の和風ハム — Japanese-style ham from pheasant breast (けもの道の狩猟ノート, Japan)
 **Inspired by**: けもの道の狩猟ノート, "【レッツ鳥獣肉】ニッポンの鳥キジを楽しむ和風レシピ", note.com; https://note.com/kemono_hunters/n/nb91f720db1d9 (fetched 2026-12-06, HTTP 200)
+**Tradition**: Japanese home cooking — pheasant breast cured in soy, mirin, sake and oil, vacuum-bagged and held in 60 °C water for about an hour, chilled and sliced as ham — **Culinary Group A** (Japanese author and site).
 **Serves**: not stated by source · **Prep**: 3–4 h marinade · **Cook**: about 1 h · **Rest**: chilled before slicing
 
 *The Japanese reading: the breast is cured in soy, mirin, sake and oil, vacuum-bagged and held in 60 °C water for an hour, then chilled and sliced as ham — a low-temperature cook used as a preserve rather than as a hot main.*
@@ -177,12 +215,12 @@ medelvärdesbilda bort.
 
 ---
 
-## Temperature evidence — the analysis gate is not met
+## Temperature evidence — the consensus gate is not met
 
-This leaf holds **five source recipes from five traditions** (American, British, Danish, Dutch,
-Japanese), so the collection gate is satisfied and Groups A, B and D are all represented. The analysis
-gate is not: **no source states both a bolded pull temperature and a numeric final serving
-temperature**, because in sous vide the bath temperature is the only number and the serving figure is
+This leaf holds **five source recipes from five national kitchens across three culinary groups**
+(American, British, Danish, Dutch, Japanese — groups A, B and D), so the collection gate is satisfied.
+The analysis gate is not: **no source states a pull temperature and a separate served or rested
+figure**, because in sous vide the bath temperature is the only number and the serving figure is
 whatever the sear leaves. A `## Temperature consensus` table therefore cannot be opened.
 
 | Source | Tradition | Bath temperature | Time | Serving figure |
@@ -193,11 +231,14 @@ whatever the sear leaves. A `## Temperature consensus` table therefore cannot be
 | Stefan's Gourmet Blog | Dutch | 55 °C (131 °F) | 3 h | not stated |
 | note.com (Japan) | Japanese | 60 °C | about 1 h | served cold |
 
-The range in the bath is 55–62 °C across four countries, and the two ends are not a disagreement about
-doneness so much as about what the cook is trying to achieve: the Dutch 55 °C with a three-hour hold is
-pasteurisation chosen to keep the centre pink, the Japanese 60 °C is a cure-then-cook ham served cold,
-and the American and British 62 °C is the hot main-course version. Mapped onto the cut's bands, 55 °C
-is below `medium`, 58–60 °C is `medium`, and 62 °C sits at `medium_well`.
+**Numeric sources: 0. Pull or core figures: 0. Bath figures: 5. Records with no figure: 0** (0 + 0 + 5 + 0 = 5; each record counted once). No record is flagged: the five figures are bath temperatures (cooking-medium figures), and no meat figure is printed. The 3-source numeric gate is not met, so no `## Temperature consensus` is opened.
+
+The range in the bath is 55–62 °C across five national kitchens (four culinary-group traditions), and
+the two ends are not a disagreement about doneness so much as about what the cook is trying to achieve:
+the Dutch 55 °C with a three-hour hold is pasteurisation chosen to keep the centre pink, the Japanese
+60 °C is a cure-then-cook ham served cold, and the American and British 62 °C is the hot main-course
+version. Mapped onto the cut's bands, 55 °C is below `medium`, 58–60 °C is `medium`, and 62 °C sits at
+`medium_well`.
 
 ## What makes this method special
 
@@ -215,28 +256,21 @@ still be ruined.
 ## Summary
 
 Sous vide gives a pheasant breast an even, juicy centre with no gradient and a texture that stays the
-same from edge to middle, at the cost of a pale skin that must be seared separately. It suits this cut
-better than any other method here because the breast's failure mode is overshooting by a few degrees,
-and a water bath cannot overshoot. The cook trades the roasted skin and the smell of the pan for
-control, and gains the ability to hold the meat at a chosen doneness for hours before serving.
+same from edge to middle, at the cost of a pale skin that must be seared separately. It suits this cut better than any other method here because the breast's failure mode is overshooting by a few degrees, and a water bath cannot overshoot. The cook trades the roasted skin and the smell of the pan for control, and gains the ability to hold the meat at a chosen doneness for hours before serving. Five records on five distinct URLs: Anova Culinary (US; 62 °C, 45 min), Great British Chefs (UK; 62 °C, 35 min), Søren Willadsen on gastromad.dk (Denmark; 58 °C, 2 h), Stefan's Gourmet Blog (Netherlands; 55 °C, 3 h) and けもの道の狩猟ノート on note.com (Japan; 60 °C, about 1 h). Groups: A ×1, B ×3, D ×1.
+
+## Verified language names
+
+- English: sous vide pheasant breast (records 1, 2 and 4 titles); pheasant sous-vide (record 4 title).
+- Danish: Fasanbryst Sous Vide (pheasant breast sous vide — record 3 title); enebær (juniper — record 3 ingredients), allehånde (allspice — record 3 ingredients).
+- Japanese: 胸肉 (breast — record 5 ingredients and title); 和風ハム (Japanese-style ham — record 5 title); 低温調理 (low-temperature cooking — record 5 search log term).
+- The cut's `name_sv` is `Fasanbröst` and `name_da` is `Fasanbryst`; no printed Swedish dish name appears in these records.
 
 ## Collection status and search log
 
-- **Created 2026-12-06.** The cut file had recorded The Field's 65 °C oven-bag method as a lead but not
-  registered the method; four more sources, including the cut's first Group A source, were found.
-- **Searched in-language (2026-12-06):** English (`sous vide pheasant breast`), Danish (`fasanbryst
-  sous vide`), Swedish (`fasanbröst sous vide`), German (`Fasanenbrust sous vide`), Japanese
-  (`キジ 胸肉 低温調理`), Dutch (Stefan's blog), French (`faisan sous vide`).
-- **Fetched and read in full (HTTP 200, 2026-12-06):** recipes.anovaculinary.com,
-  greatbritishchefs.com, gastromad.dk, stefangourmet.com, note.com.
-- **Examined and not used:** The Field's 65 °C bag-in-oven method is already cited in the pan-sear leaf
-  and is an oven technique rather than a circulator; Petersen's Hunting (160 °F, two hours),
-  Pheasants Forever (160 °F), Project Upland's dumpling soup (150 °F) and chefmimiblog (135 °F) would
-  all have been American duplicates; Falstaff's 56 °C bath is Austrian but the recipe's second stage is
-  a Big Green Egg smoke and it is a restaurant card without quantities in the fetched text.
-- **Culinary groups represented**: A (Japanese), B (American, British, Dutch) and D (Danish).
-  **Group C is empty**: no North African, Levantine or Turkish sous vide pheasant breast recipe was
-  found; the row is recorded as searched.
-- **Numeric sources:** 0. **No `## Temperature consensus` is opened.**
+- **Rebuilt 2026-12-23** in the current format: the five HEAD records are kept verbatim under the trust rule with one `**Tradition**` line added to each; HEAD `## Cut profile` text is kept and extended; HEAD `## Styckesprofil` is kept byte-identical; `What makes this method special` and `Summary` are kept and updated. The old "five traditions" wording was corrected to "five national kitchens across three culinary groups (A, B, D)".
+- **Searched in-language (2026-12-06, earlier pass):** English (`sous vide pheasant breast`), Danish (`fasanbryst sous vide`), Swedish (`fasanbröst sous vide`), German (`Fasanenbrust sous vide`), Japanese (`キジ 胸肉 低温調理`), Dutch (Stefan's blog), French (`faisan sous vide`).
+- **Searched 2026-12-23 for Groups C and others:** Turkish (`sülün tarifi göğüs sülün eti`) — no sous-vide pheasant breast card found; Japanese and Chinese queries returned no new sous-vide breast record; no Group C record found.
+- **Examined and not used:** The Field's 65 °C bag-in-oven method is already cited in the pan-sear leaf and is an oven technique rather than a circulator; Petersen's Hunting (160 °F, two hours), Pheasants Forever (160 °F), Project Upland's dumpling soup (150 °F) and chefmimiblog (135 °F) would all have been American duplicates; Falstaff's 56 °C bath is Austrian but the recipe's second stage is a Big Green Egg smoke and it is a restaurant card without quantities in the fetched text.
+- **Uncertainty notes and limits:** records 1–5 are HEAD records kept as written under the trust rule; their pages were not re-fetched on 2026-12-23 and their `**Tradition**` lines are derived from the credited authors and publications already in the records. Record 5 is a cold-served cure-then-cook ham in a sealed bag at 60 °C (declared boundary); the HEAD note correcting Austria to Group B (Germany and Austria are Group B) is retained. No record prints a probe step, an internal temperature or a rested/served figure; all five figures are bath temperatures. Group C remains absent after the searches; the absence is unproven.
 
-> ⚠️ **COLLECTION GATE MET (5 sources, 5 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-23. Five saved source recipes on five distinct URLs with quantities, numbered steps and honest temperature markers; Groups A ×1, B ×3, D ×1 (C absent); 0 numeric sources, 0 pull/core figures, 5 bath figures, 0 records with no figure; no flagged figure; the 3-source consensus gate is not met, so no `## Temperature consensus` is opened.
