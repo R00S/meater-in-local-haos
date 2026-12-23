@@ -9,8 +9,11 @@ cut_type: Pheasant
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 1
+culinary_groups: [B, D]
 -->
 # Pheasant Leg × Sous Vide — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — rebuilt 2026-12-23
 
 ## Tree position
 
@@ -36,6 +39,34 @@ grill or in hot fat for a few minutes, and the skin is the reason. Times run fro
 fastest restaurant-style version to eighteen or twenty-four hours in the versions that want the meat
 to leave the bone.
 
+**Boundary.** Counted here: a pheasant leg sealed in a bag and cooked in a temperature-controlled
+water bath, with a cure or fat in the bag. Not counted here: a leg poached in fat in an oven dish
+(`confit`), a pressure-cooker leg (`pressure_cooker`), an oven low-temperature roast (recorded as a
+lead, no quantities) and a bagged breast preparation for the same bird (belongs to the breast cut).
+
+**What this leaf holds.** Five records on five distinct URLs across two culinary groups: B ×4
+(records 1, 2, 3 and 4: Dutch, British, US ×2) and D ×1 (record 5, Danish). Groups A and C are
+absent after the searches below; the absence is unproven, not proven negative. Records 1–5 are the
+HEAD records, kept verbatim under the trust rule with one `**Tradition**` line added to each; their
+pages were not re-fetched on 2026-12-23. Evidence: numeric sources 0, pull/core figures 0, bath
+figures 5 (all records), records with no figure 0. No record is flagged. The 3-source consensus gate
+is not met, so the leaf keeps `## Temperature evidence — the consensus gate is not met` and opens no
+consensus. Cross-cut URL overlap (declared, carried from HEAD): record 1
+(stefangourmet.com/2016/12/14) is also counted in `pheasant_breast-sous_vide.md`.
+
+**The cut's bands and numeric convention.** The cut carries its four HEAD bands unchanged: `medium`
+(**60–66 °C, target 63 °C**), `medium_well` (**66–71 °C, target 68 °C**), `safe` (**74–78 °C, target
+74 °C / 165 °F**) and `well_done` (**78–86 °C, target 80 °C**). Any printed meat figure below 74 °C or
+above 86 °C is flagged; a figure in 74–78 °C is inside `safe`, 78–86 °C is inside `well_done` and
+165 °F is read as the cut's own 74 °C floor and is not flagged. A **numeric source** prints a pull or
+core figure **and** a separate served or rested figure; a single internal figure is counted as
+**pull/core**; a water-bath figure as **bath**; none as **no figure**. Bath temperatures are medium
+figures and are not counted as meat figures.
+
+**Probe placement**: no record in this leaf prints a source probe placement; each record carries a
+probe sentence naming the thickest part of a leg after the bath, added as the format's probe step,
+and all give no internal figure.
+
 ## Styckesprofil
 
 Sous vide ger fasanlåret det ingen ugn kan ge: en fast temperatur som hålls så länge senorna behöver.
@@ -53,6 +84,7 @@ benet.
 
 ### 1. Stefan's Gourmet Blog — Pheasant Sous-Vide: leg confit and its own jus (Dutch)
 **Inspired by**: Stefan's Gourmet Blog, "Pheasant Sous-Vide (Breast, Leg Confit And Its Own Jus)"; https://stefangourmet.com/2016/12/14/pheasant-sous-vide-breast-leg-confit-and-its-own-jus (fetched 2026-12-06, HTTP 200)
+**Tradition**: Dutch home sous vide — pheasant legs and thighs bagged with salt, pepper and thyme and cooked 18 hours at 74 °C (165 °F), then seared in pheasant fat and served with a carcass jus — **Culinary Group B** (Dutch author's blog; shared URL with `pheasant_breast-sous_vide.md`, declared).
 **Serves**: 4 · **Prep**: not stated by source · **Cook**: 18 h · **Rest**: not stated
 
 *The source's own comparison is the useful part: the breast needs an hour at 55 °C but the legs need eighteen hours at 74 °C to become tender — the same bird, two cuts, two entirely different schedules.*
@@ -77,6 +109,7 @@ benet.
 
 ### 2. Campbell Brothers — Roasted pheasant breast, confit leg (British)
 **Inspired by**: Campbell Brothers (UK game supplier), "Roasted pheasant breast, confit leg, creamed sprouts, chestnuts, pheasant and port jus with blackberries"; https://www.campbellbrothers.co.uk/recipes/pheasant-recipe (fetched 2026-12-06, HTTP 200)
+**Tradition**: British chef's preparation written for a game supplier — legs bagged with butter and cooked in a water bath at 90 °C for 4–6 hours (longer for old wild birds), then the thigh bone pulled free — **Culinary Group B** (British game supplier, chef's preparation).
 **Serves**: 2 · **Prep**: within the 1 h 30 min total · **Cook**: 4–6 h · **Rest**: chilled before the bone is pulled
 
 *A chef's preparation written for a game supplier: the legs go in a bag with butter at 90 °C, and the source says plainly that old wild birds take much longer than young farmed ones because they use their legs.*
@@ -101,6 +134,7 @@ benet.
 
 ### 3. Anova Culinary (Emily Farris and Jeff Akin) — Sous Vide Pheasant Confit (American)
 **Inspired by**: Emily Farris and Jeff Akin, Anova Culinary, "Sous Vide Pheasant Confit"; https://recipes.anovaculinary.com/recipe/sous-vide-pheasant-confit (fetched 2026-12-06, HTTP 200)
+**Tradition**: American consumer-machine sous vide — pheasant legs salted 24 hours, bagged with duck fat and bay and cooked 12 hours at 170 °F (76.7 °C), then seared 5 minutes — **Culinary Group B** (US appliance-company recipe publication).
 **Serves**: 2 · **Prep**: 24 h cure + 25 min · **Cook**: 12 h · **Rest**: not stated
 
 *The consumer-machine version, and the only source here that gives the bath temperature as a hard number on the appliance: 170 °F for twelve hours with duck fat and bay, then a five-minute sear.*
@@ -126,6 +160,7 @@ benet.
 
 ### 4. SOUS-VIDE Magazine — Pheasant à l'Orange (American)
 **Inspired by**: SOUS-VIDE Magazine, "Pheasant A L'Orange With Saffron Fennel Purée and Sake-Infused Asian Pear"; https://www.sousvidemagazine.com/recipes/poultry/sous-vide-pheasant (fetched 2026-12-06, HTTP 200)
+**Tradition**: American restaurant-style sous vide (French à l'orange dish) — deboned thighs stuffed with a cream mousse, bagged with butter and thyme and cooked 1 hour at 165.2 °F (74 °C), then seared — **Culinary Group B** (US sous-vide publication).
 **Serves**: 4 · **Prep**: 1 h · **Cook**: 1 h for the legs (10 min of it at the stove) · **Rest**: "a few minutes"
 
 *The fastest leg in the leaf and the exception that proves the rule: stuffed with a mousse and cooked one hour at 74 °C, the leg is treated as a tender cut rather than a collagen one — a restaurant portion, not a pot.*
@@ -152,6 +187,7 @@ benet.
 
 ### 5. Mikkel Bækgaard — Fasan med jordskokkepure (Danish)
 **Inspired by**: Mikkel Bækgaards Madblog, "Fasan med jorskokke-asparges-pure, grønne asparges og ærter"; https://www.mikkelsmadblog.dk/fasan-med-jorskokke-asparges-pure-groenne-asparges-og-aerter (fetched 2026-12-06, HTTP 200)
+**Tradition**: Danish home sous vide — pheasant legs and wings bagged with butter, salt and thyme and cooked 4–5 hours at 75 °C (breasts 45 minutes at 60 °C), then browned in hot oil — **Culinary Group D** (Danish food blog).
 **Serves**: 4 · **Prep**: not stated by source · **Cook**: 4–5 h at 75 °C · **Rest**: chilled if not served at once
 
 *The Danish home-cook version, and the clearest statement in the leaf of why the two halves of the
@@ -218,7 +254,7 @@ waiting and gains a leg that can be eaten off the bone or shredded with the fing
 
 ## Collection status and search log
 
-- **Created 2026-12-06** with the cut's fourth method, from four fetched recipes.
+- **Created 2026-12-06** with the cut's fourth method, from four fetched recipes; **rebuilt 2026-12-23** in the current format with the five HEAD records kept verbatim under the trust rule and one `**Tradition**` line added to each; HEAD `## Cut profile` text is kept and extended, HEAD `## Styckesprofil` is kept byte-identical, and HEAD `What makes this method special` and `Summary` are kept. Cross-cut URL overlap (declared, carried from HEAD): record 1 (stefangourmet.com/2016/12/14) is also counted in `pheasant_breast-sous_vide.md`.
 - **Lifted 2026-12-06:** Mikkel Bækgaards Madblog added as the fifth source and the first Danish one,
   so the leaf now meets the diversity rule (four traditions, two groups) rather than only the count.
 - **Searched in-language (2026-12-06):** English (`sous vide pheasant legs`, `sous vide pheasant
@@ -234,6 +270,7 @@ waiting and gains a leg that can be eaten off the bone or shredded with the fing
   the two UK/US sources already here, kept as a duplicate rather than a fourth tradition;
   honest-food.net, outdoors-international.com and sportingroad.com all reproduce Hank Shaw's
   sous-vide-bag confit, which is the confit leaf's business and not a second tradition.
+- **Searched 2026-12-23 for Groups A and C and for a numeric source:** Japanese (`キジ もも肉 低温調理 レシピ`), Turkish (`sülün but tarifi`) — no sous-vide pheasant leg recipe from Group A or C; the Japanese hunter's magazine page (note.com/kemono_hunters) gives a low-temperature oven roast at 65 °C internal and a 60 °C water-bath ham for the breast, neither a sous-vide leg recipe with quantities; Stefan's Gourmet Blog's 2021 pasta-sugo page (sous-vide legs) repeats the same author and tradition as record 1 and was not added.
 - **Culinary groups represented:** B (Dutch, British, Danish, American). **Group A and Group C are
   empty** — no South, Southeast or East Asian and no African, Caribbean, Levantine or Iranian
   sous-vide pheasant leg recipe was found; the Japanese pheasant material located is hot-pot and
@@ -242,4 +279,4 @@ waiting and gains a leg that can be eaten off the bone or shredded with the fing
 - **Numeric sources:** 0 — the bath temperatures are numeric, the internal ones are not stated.
   **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION GATE MET (5 sources, 4 traditions, Groups B + D) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-23. Five saved source recipes on five distinct URLs with quantities and numbered steps; Groups B ×4 (NL, UK, US ×2) and D ×1 (DK) (A and C absent); 0 numeric sources, 0 pull/core figures, 5 bath figures, 0 records with no figure; 4-record floor met; the 3-source consensus gate is not met, so no `## Temperature consensus` is opened.

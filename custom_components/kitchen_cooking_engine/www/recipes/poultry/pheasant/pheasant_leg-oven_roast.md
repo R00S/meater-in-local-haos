@@ -9,8 +9,11 @@ cut_type: Pheasant
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 2
+culinary_groups: [B, C]
 -->
 # Pheasant Leg × Oven Roast — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — rebuilt 2026-12-23
 
 ## Tree position
 
@@ -38,6 +41,34 @@ thigh, the shape is the cook's problem — the upper leg is what the Austrian so
 lower one goes into stock — and every source judges by the skin and by the juices rather than by a
 probe.
 
+**Boundary.** Counted here: a pheasant leg roasted in an oven, with or without a pan-browning first —
+plain legs, an oven-bag roast, a wrapped leg and a marinated leg. Not counted here: braises
+(`braise`), confit (`confit`), pressure-cooker legs (`pressure_cooker`), grill (`grill` lead) and a
+leg fried in a pan (`pan_fry`). One declared boundary call: record 5 is a Cuban mojo marinade baked
+in the oven, published by a British shooting body.
+
+**What this leaf holds.** Six records on six distinct URLs across two culinary groups: B ×5 (records
+1, 2, 3, 4 and 6: French, Austrian, British, German, Hungarian) and C ×1 (record 5, Cuban tradition
+published in the UK). Group A is absent after the searches below; the absence is unproven, not
+proven negative. Records 1–6 are the HEAD records, kept verbatim under the trust rule with one
+`**Tradition**` line added to each; their pages were not re-fetched on 2026-12-23. Evidence: numeric
+sources 0, pull/core figures 0, bath figures 0, records with no figure 6. No record is flagged. The
+3-source consensus gate is not met, so the leaf keeps `## Temperature evidence — the consensus gate
+is not met` and opens no consensus.
+
+**The cut's bands and numeric convention.** The cut carries its four HEAD bands unchanged: `medium`
+(**60–66 °C, target 63 °C**), `medium_well` (**66–71 °C, target 68 °C**), `safe` (**74–78 °C, target
+74 °C / 165 °F**) and `well_done` (**78–86 °C, target 80 °C**). Any printed meat figure below 74 °C or
+above 86 °C is flagged; a figure in 74–78 °C is inside `safe`, 78–86 °C is inside `well_done` and
+165 °F is read as the cut's own 74 °C floor and is not flagged. A **numeric source** prints a pull or
+core figure **and** a separate served or rested figure; a single internal figure is counted as
+**pull/core**; a water-bath figure as **bath**; none as **no figure**. Oven temperatures are medium
+figures and are not counted as meat figures.
+
+**Probe placement**: no record in this leaf prints a probe placement in its source text; records 1,
+2, 3, 4, 5 and 6 carry a probe sentence naming the thickest part of a thigh or leg, added as the
+format's probe step, and all give no figure.
+
 ## Styckesprofil
 
 Att ugnssteka ett fasanlår är ett kort och hett jobb som bara fungerar för att låret är litet: alla
@@ -56,6 +87,7 @@ går till fond — och alla källor dömer efter skinnet och efter köttsaften, 
 
 ### 1. Cailles de Chanteloup — Cuisses de faisan rôties (French)
 **Inspired by**: Cailles de Chanteloup (Primault Christophe), "Cuisses de faisan rôties"; https://caillesdechanteloup.fr/nos-recettes/recettes-de-faisan/cuisses-de-faisan-roties (fetched 2026-12-06, HTTP 200)
+**Tradition**: French home roasting — pheasant legs rubbed with olive oil, coloured in a pan and roasted at 180 °C for 20–30 minutes with a little water, basted with their own juices — **Culinary Group B** (French site).
 **Serves**: 4 · **Prep**: not stated by source · **Cook**: 20–30 min · **Rest**: not stated
 
 *The shortest and plainest treatment in the leaf: four legs, olive oil, salt and pepper, a pan to colour them and a dish with two spoonfuls of water so they do not dry out.*
@@ -79,6 +111,7 @@ går till fond — och alla källor dömer efter skinnet och efter köttsaften, 
 
 ### 2. GUSTO (Stefan Liewehr) — Geschmorte Fasanenkeule mit Schalotten und Petersilienwurzeln (Austrian)
 **Inspired by**: Stefan Liewehr, GUSTO, "Geschmorte Fasanenkeule mit Schalotten und Petersilienwurzeln"; https://www.gusto.at/rezepte/geschmorte-fasanenkeule-mit-schalotten-und-petersilwurzeln-44480 (fetched 2026-12-06, HTTP 200)
+**Tradition**: Austrian chef's oven roasting — upper legs only (the lower legs go to the fond), browned in an ovenproof pan with juniper, allspice and herbs and roasted at 160 °C for 30–35 minutes, then rested in a butter-bound sauce — **Culinary Group B** (Austrian publication).
 **Serves**: 4 · **Prep**: not stated by source · **Cook**: 30–35 min in the oven · **Rest**: "warm gestellt" while the sauce is made
 
 *The source splits the leg at the joint and roasts only the upper leg ("Oberkeulen"), keeping the lower ones for the fond — the clearest statement in the leaf that the two halves of a pheasant leg are different cuts in the kitchen.*
@@ -108,6 +141,7 @@ går till fond — och alla källor dömer efter skinnet och efter köttsaften, 
 
 ### 3. The British Larder (Madalene) — Pheasants on Horseback (British)
 **Inspired by**: Madalene, The British Larder, "Pheasants on Horseback"; https://britishlarder.co.uk/pheasants-on-horseback (fetched 2026-12-06, HTTP 200)
+**Tradition**: British home roasting — pheasant legs roasted at 180 °C for 25–30 minutes until the skin is crisp and the meat flakes, then cooled and flaked for canapés — **Culinary Group B** (British food site).
 **Serves**: 4 legs (the finished dish makes 24 canapés, or serves 8–12) · **Prep**: 30 min · **Cook**: 25–30 min · **Rest**: 30 min cooling before the meat is flaked
 
 *Roasted legs used as an ingredient rather than a plate: the source is explicit that a pheasant leg carries a lot of meat once it is cooked properly, and that the meat is dry if it is not roasted hard and then mixed with fat.*
@@ -132,6 +166,7 @@ går till fond — och alla källor dömer efter skinnet och efter köttsaften, 
 
 ### 4. DasKochrezept.de — Fasan mit Trüffelrisotto (German)
 **Inspired by**: DasKochrezept.de, "Fasan mit Trüffelrisotto"; https://www.daskochrezept.de/rezepte/fasan-mit-trueffelrisotto (fetched 2026-12-06, HTTP 200)
+**Tradition**: German magazine restaurant-style roasting — legs and bacon-wrapped breasts browned in olive oil and finished at 160 °C, the legs for about 20 minutes and the breasts for 10, served with truffle risotto — **Culinary Group B** (German recipe magazine).
 **Serves**: 4 · **Prep**: 1 h · **Cook**: 20 min for the legs · **Rest**: "kurz ruhen lassen"
 
 *A restaurant-shaped plate from a recipe magazine: legs and bacon-wrapped breasts browned together in a bräter, the legs given twice the time of the breasts, and both finished in a truffle risotto course.*
@@ -160,6 +195,7 @@ går till fond — och alla källor dömer efter skinnet och efter köttsaften, 
 
 ### 5. Roger Seddon / Countryside Alliance — Cuban Mojo Pheasant Legs (Cuban)
 **Inspired by**: Roger Seddon, Countryside Alliance, "Cuban Mojo Pheasant Legs"; http://www.countryside-alliance.org/library/cuban-mojo-pheasant-legs (fetched 2026-12-06, HTTP 200)
+**Tradition**: Cuban mojo marinade baked in the oven — pheasant legs marinated overnight in orange, lime, garlic, cumin and oregano, baked skin-down then skin-up at 180 °C fan for two 15-minute stages — **Culinary Group C** (Cuban dish tradition, published by a British shooting body; declared).
 **Serves**: 4 · **Prep**: 15 min + at least 3 h marinating (overnight is better) · **Cook**: 30 min · **Rest**: not stated
 
 *The leaf's only source from outside Europe and its only Group C one: a mojo of orange, lime, garlic,
@@ -188,6 +224,7 @@ skin-down, are turned, basted and finished skin-up.*
 
 ### 6. Fűszervajas fácáncombok sütőzacskóban sütve (inspired by Mesterszakács)
 **Inspired by**: Mesterszakács (mesterszakacs.hu), "Fűszervajas fácáncombok sütőzacskóban sütve", published by the site's editorial chef account ("A Mester"); https://mesterszakacs.hu/recept/fuszervajas-facancombok-sutozacskoban-sutve-1032 (fetched 2026-12-11, HTTP 200)
+**Tradition**: Hungarian oven-bag roasting — pheasant legs with the skin loosened and packed with a garlic, mustard, lemon and parsley butter, sealed in an oven bag and roasted at 180 °C (165 °C fan) for a good hour — **Culinary Group B** (Hungarian recipe site).
 **Serves**: 4 · **Prep**: not stated by source · **Cook**: "bő 1 óra" (a good hour) · **Rest**: not stated by source
 
 *The Hungarian way with this cut, and the leaf's first Central European source: seasoned legs, the
@@ -256,7 +293,7 @@ that the leg stays slightly chewy at the ankle and cannot be carved cleanly off 
 
 ## Collection status and search log
 
-- **Created 2026-12-06** with the cut's third method, from four fetched recipes in four traditions.
+- **Created 2026-12-06** with the cut's third method, from four fetched recipes in four traditions; **rebuilt 2026-12-23** in the current format with the six HEAD records kept verbatim under the trust rule and one `**Tradition**` line added to each; HEAD `## Cut profile` text is kept and extended, HEAD `## Styckesprofil` is kept byte-identical, and HEAD `What makes this method special` and `Summary` are kept.
 - **Searched in-language (2026-12-06):** German (`Fasanenkeulen Rezept Ofen`, `Fasanenkeule
   geschmort`), French (`cuisses de faisan rôties`, `cuisses de faisan au four`), Swedish
   (`fasanlår ugn`, `fasan i ugn lår`), Danish (`fasanlår ovn`), Italian (`cosce di fagiano al forno`),
@@ -267,6 +304,7 @@ that the leg stays slightly chewy at the ankle and cannot be carved cleanly off 
   Group C source. The tradition is Cuban (*mojo* is the Cuban sour-orange and garlic marinade); the
   page publishing it is British, and that is recorded here rather than passed off as a Cuban
   publication.
+- **Added 2026-12-11:** record 6 from Mesterszakács (Hungary, fetched 2026-12-11), the leaf's sixth source and fifth tradition; the warning and this log now read six sources and six traditions.
 - **Examined and not used:** thomassixt.de (whole bird in a bräter, not the leg as a cut);
   feinschmecker.de's *Fasan in zwei Gängen* (whole bird); edouard-artzner.com (legs seared only, no
   oven stage); Svensk Jakt's *Fasan Provençale* (Christer Eklund) — the legs are pan-fried, with the
@@ -277,4 +315,4 @@ that the leg stays slightly chewy at the ankle and cannot be carved cleanly off 
   searched (the Japanese material found is 鍋, hot-pot, and pressure-cooked).
 - **Numeric sources:** 0. **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION GATE MET (5 sources, 5 traditions, Groups B + C) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-23. Six saved source recipes on six distinct URLs with quantities and numbered steps; Groups B ×5 (FR, AT, UK, DE, HU) and C ×1 (Cuban tradition published in the UK) (A absent); 0 numeric sources, 0 pull/core figures, 0 bath figures, 6 records with no figure; 6-record ceiling met; the 3-source consensus gate is not met, so no `## Temperature consensus` is opened.

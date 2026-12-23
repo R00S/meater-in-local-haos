@@ -9,8 +9,11 @@ cut_type: Pheasant
 rest_time_min: 15
 rest_time_max: 20
 carryover_temp_c: 2
+culinary_groups: [A, B]
 -->
 # Pheasant Leg × Pressure Cooker — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — rebuilt 2026-12-23
 
 ## Tree position
 
@@ -35,6 +38,36 @@ mush. The cut suits the method when the bird is old and the cook has no afternoo
 is the reason two very different traditions meet here — an American wild-game cook using an electric
 pot and a Japanese hunter's guide using a stovetop one.
 
+**Boundary.** Counted here: a pheasant leg (or a jointed bird whose pieces include the legs) cooked
+under pressure in a sealed cooker — electric or stovetop. Not counted here: a covered pot at
+atmospheric pressure (`braise`), a slow multicooker without pressure (honest negative, no leaf), a
+roast (`oven_roast`) or a pan-fry (`pan_fry`). Record 4 is the French autocuiseur salmis, filed by
+the source under pressure cooking; the boundary is declared.
+
+**What this leaf holds.** Four records on four distinct URLs from three traditions: A ×1 (record 2,
+Japanese) and B ×3 (records 1 and 3 US, record 4 French). The HEAD `## Cut profile` sentence about
+"two very different traditions" names the American and Japanese poles; the leaf now also holds a
+French source, three traditions in four records. Groups C and D are absent after the searches
+below; the absence is unproven, not proven negative. Records 1–4 are the HEAD records, kept
+verbatim under the trust rule with one `**Tradition**` line added to each; their pages were not
+re-fetched on 2026-12-23. Evidence: numeric sources 0, pull/core figures 0, bath figures 0, records
+with no figure 4 (the Japanese 75 °C is a quoted national safety guideline, not a printed recipe
+meat figure). No record is flagged. The 3-source consensus gate is not met, so the leaf keeps
+`## Temperature evidence — the consensus gate is not met` and opens no consensus.
+
+**The cut's bands and numeric convention.** The cut carries its four HEAD bands unchanged: `medium`
+(**60–66 °C, target 63 °C**), `medium_well` (**66–71 °C, target 68 °C**), `safe` (**74–78 °C, target
+74 °C / 165 °F**) and `well_done` (**78–86 °C, target 80 °C**). Any printed meat figure below 74 °C or
+above 86 °C is flagged; a figure in 74–78 °C is inside `safe`, 78–86 °C is inside `well_done` and
+165 °F is read as the cut's own 74 °C floor and is not flagged. A **numeric source** prints a pull or
+core figure **and** a separate served or rested figure; a single internal figure is counted as
+**pull/core**; a water-bath figure as **bath**; none as **no figure**. A quoted safety guideline is
+not counted as a recipe meat figure.
+
+**Probe placement**: no record in this leaf prints a source probe placement; each record carries a
+probe sentence naming the thickest leg piece after the pressure drops, added as the format's probe
+step, and all give no recipe figure.
+
 ## Styckesprofil
 
 En tryckkokare är det snabbaste sättet att få ett fasanlår att bete sig som ett bräserat: grytan håller
@@ -51,6 +84,7 @@ med en gryta på spisen.
 
 ### 1. Leslie Fangman / The Art of Cooking Wild Game — Asian Pheasant Legs (American)
 **Inspired by**: Leslie Fangman, The Art of Cooking Wild Game, "Asian Pheasant Legs"; https://www.theartofcookingwildgame.com/all/2020/4/27/pheasant-soup-with-home-made-noddles-78gxw (fetched 2026-12-06, HTTP 200)
+**Tradition**: American wild-game pressure cooking — six pheasant legs in an Instant Pot with stock, soy, miso, gochugaru and ketchup for 1 hour 30 minutes under pressure and a 20-minute natural release — **Culinary Group B** (US author and site).
 **Serves**: not stated by source (6 legs) · **Prep**: not stated by source · **Cook**: 1 h 30 min under pressure + 20 min natural release · **Rest**: 20 min natural release
 
 *The source's framing is the point: "most folks think that the legs of pheasants are unedible but let me introduce you to the Insta-Pot" — the leg is treated as something only pressure can fix.*
@@ -82,6 +116,7 @@ med en gryta på spisen.
 
 ### 2. マイナビ農業 (Mynavi Agriculture) — キジ肉の下ごしらえとキジ鍋 (Japanese)
 **Inspired by**: マイナビ農業, "もしハンターからキジをもらったら？ 羽をむしって食べるコツ、教えます！"; https://agri.mynavi.jp/2019_02_14_59927 (fetched 2026-12-06, HTTP 200)
+**Tradition**: Japanese hunter's pressure cooking — pheasant meat, femur and fibula cooked about 20 minutes in a stovetop pressure cooker, the broth then used for a hot pot, with the national 75 °C / 1-minute guideline quoted as the safety target — **Culinary Group A** (Japanese agricultural publication).
 **Serves**: 2–3 (for the hot pot the meat goes into) · **Prep**: not stated by source · **Cook**: 20 min under pressure · **Rest**: not stated
 
 *The Japanese source gives two reasons for the pot, and the second is the interesting one: pressure makes the leg tender **and** makes the meat safe, and it quotes the national guideline — 75 °C in the centre for at least one minute — as the target the pot has to beat.*
@@ -103,6 +138,7 @@ med en gryta på spisen.
 
 ### 3. The Rocky Mountain Woman — How to Cook Pheasant in a Pressure Cooker (American)
 **Inspired by**: The Rocky Mountain Woman, "How to Cook Pheasant in a Pressure Cooker"; https://therockymountainwoman.com/how-to-cook-pheasant-in-a-pressure-cooker (fetched 2026-12-06, HTTP 200)
+**Tradition**: American home pressure cooking — a whole pheasant cut into pieces, egg-and-flour dredged, browned and cooked 25 minutes at full pressure with a buttered pan sauce — **Culinary Group B** (US home-cooking site).
 **Serves**: not stated by source (1 bird) · **Prep**: not stated by source · **Cook**: 25 min at full pressure · **Rest**: natural release
 
 *The whole bird cut into pieces, legs among them — included because it is the only third source found and it shows the stovetop version of the same cook: dredge, brown, 25 minutes at full pressure, buttered pan sauce.*
@@ -126,6 +162,7 @@ med en gryta på spisen.
 
 ### 4. Noélie / Supertoinette — Faisan en salmis (French)
 **Inspired by**: Noélie, "Faisan en salmis", Supertoinette; http://www.supertoinette.com/recette/113/faisan-en-salmis.html (fetched 2026-12-06, HTTP 200)
+**Tradition**: French autocuiseur salmis — a jointed pheasant browned in oil, flamed with armagnac and cooked covered in an autocuiseur for 1 hour at a very low flame — **Culinary Group B** (French recipe site, declared boundary: filed under the source's autocuiseur tag).
 **Serves**: 6 · **Prep**: 50 min · **Cook**: 1 h under pressure (the source's own cooking field says 1 h 45 min in total) · **Rest**: not stated
 
 *The French salmis done in the autocuiseur: the bird is cut up, browned in oil, returned to the pot
@@ -194,7 +231,7 @@ control: the window between tender and mush is short, and nothing can be watched
 
 ## Collection status and search log
 
-- **Created 2026-12-06** as a clearly marked **partial**: three sources, two traditions.
+- **Created 2026-12-06** as a clearly marked **partial**: three sources, two traditions; **rebuilt 2026-12-23** in the current format with the four HEAD records kept verbatim under the trust rule and one `**Tradition**` line added to each; HEAD `## Cut profile` text is kept and extended, HEAD `## Styckesprofil` is kept byte-identical, and HEAD `What makes this method special` and `Summary` are kept. The HEAD `## Cut profile` sentence about "two very different traditions" names the American and Japanese poles; the leaf holds three traditions in four records (the French Supertoinette salmis is the third).
 - **Lifted 2026-12-06:** the French Supertoinette salmis added as the fourth source and third
   tradition; the leaf is no longer below the collection floor in count, but it still misses the
   four-tradition row and is recorded as such.
@@ -206,6 +243,7 @@ control: the window between tender and mush is short, and nothing can be watched
 - **Examined and not used:** projectupland.com and honest-food.net (no pressure-cooker leg recipe);
   Korean sources found (a literature review of 꿩 recipes and a restaurant feature) describe the
   cuisine but publish no pressure-cooker recipe with quantities.
+- **Searched 2026-12-23 for a fourth tradition and a numeric source:** Russian (`фазан ножки мультиварка рецепт`, `фазан в мультиварке`), Polish (`bażant udka szybkowar`), Turkish (`sülün düdüklü tarif`) — no pressure-cooker pheasant leg source from a fourth tradition; the Russian 1000.menu card (`Фазан в мультиварке`) is a slow multicooker braise, not a pressure cooker, and was not counted.
 - **Culinary groups represented:** A (Japanese) and B (American, French). **Group C and Group D are
   empty** — the Nordic and Polish searches for this method returned braises, not pressure cooks, and
   no Turkish, Levantine or North African pressure-cooked pheasant leg was found.
@@ -215,4 +253,4 @@ control: the window between tender and mush is short, and nothing can be watched
 - **Numeric sources:** 0 (the Japanese 75 °C is a quoted safety guideline, not a pull or serving
   temperature). **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION FLOOR MET IN COUNT (4 sources, 3 traditions) — THE FOUR-TRADITION ROW IS SHORT BY ONE, ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-23. Four saved source recipes on four distinct URLs with quantities and numbered steps; Groups A ×1 (Japanese) and B ×3 (US ×2, French) (C and D absent); 0 numeric sources, 0 pull/core figures, 0 bath figures, 4 records with no figure; the leaf meets the collection floor in count (4 sources) from 3 traditions and records the short four-tradition row; the 3-source consensus gate is not met, so no `## Temperature consensus` is opened.

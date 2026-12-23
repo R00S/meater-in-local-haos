@@ -9,8 +9,11 @@ cut_type: Pheasant
 rest_time_min: 10
 rest_time_max: 15
 carryover_temp_c: 2
+culinary_groups: [B, D]
 -->
 # Pheasant Leg × Confit — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — rebuilt 2026-12-23
 
 ## Tree position
 
@@ -36,6 +39,32 @@ the only method in either leaf that makes pheasant leg luxurious rather than mer
 the cook the legs are chilled in their fat, where they keep for weeks, and finished crisp in a hot
 oven or pan before serving.
 
+**Boundary.** Counted here: a pheasant leg salt-cured for hours or overnight and then poached slowly
+in fat (duck or goose fat, olive oil, or a bag poached in a water bath) until tender, then crisped
+before serving. Not counted here: a leg braised in stock or wine (`braise`), a pressure-cooker leg
+(`pressure_cooker`), and a leg held in a sous-vide bath without a cure (`sous_vide` — the bagged cure
+of record 1 is counted here as confit because the cure is the defining step).
+
+**What this leaf holds.** Four records on four distinct URLs across two culinary groups: B ×3
+(records 1, 2 and 4: US, UK, FR) and D ×1 (record 3, DK). Groups A and C are absent after the
+searches below; the absence is unproven, not proven negative. Records 1–4 are the HEAD records, kept
+verbatim under the trust rule with one `**Tradition**` line added to each; their pages were not
+re-fetched on 2026-12-23. Evidence: numeric sources 0, pull/core figures 0, bath figures 0, records
+with no figure 4. No record is flagged. The 3-source consensus gate is not met, so the leaf keeps
+`## Temperature evidence — the consensus gate is not met` and opens no consensus.
+
+**The cut's bands and numeric convention.** The cut carries its four HEAD bands unchanged: `medium`
+(**60–66 °C, target 63 °C**), `medium_well` (**66–71 °C, target 68 °C**), `safe` (**74–78 °C, target
+74 °C / 165 °F**) and `well_done` (**78–86 °C, target 80 °C**). Any printed meat figure below 74 °C or
+above 86 °C is flagged; a figure in 74–78 °C is inside `safe`, 78–86 °C is inside `well_done` and
+165 °F is read as the cut's own 74 °C floor and is not flagged. A **numeric source** prints a pull or
+core figure **and** a separate served or rested figure; a single internal figure is counted as
+**pull/core**; a water-bath figure as **bath**; none as **no figure**. Fat, oven and water-bath
+temperatures are medium figures and are not counted as meat figures.
+
+**Probe placement**: no record in this leaf prints a probe placement. None of the four HEAD records
+carries a probe step; they are kept verbatim under the trust rule and the gap is recorded here.
+
 ## Styckesprofil
 
 Confit är metoden fasanlåret väntat på: först saltas det i timmar eller över natten, sedan får det
@@ -53,6 +82,7 @@ ugn eller panna först strax före servering.
 
 ### 1. Pheasant Confit (inspired by Hank Shaw, Hunter Angler Gardener Cook)
 **Inspired by**: Hank Shaw, Hunter Angler Gardener Cook; https://honest-food.net/pheasant-confit-recipe (fetched 2026-12-06, HTTP 200)
+**Tradition**: American wild-game confit — pheasant legs and thighs salt-cured 6 hours to 3 days, bagged with fat and poached at 170–180 °F (77–82 °C) for 4–8 hours — **Culinary Group B** (US author and publication).
 **Serves**: 4 · **Prep**: 10 min + 6 h to 3 days cure · **Cook**: 4–8 h · **Rest**: chilled in the bags
 
 *The source's own verdict matters for this cut: done this way, "the legs and thighs of a ringneck are far better eating than the breast meat".*
@@ -79,6 +109,7 @@ ugn eller panna först strax före servering.
 
 ### 2. Pheasant-leg confit with bay and juniper (inspired by Philippa Davis, The Field)
 **Inspired by**: Philippa Davis, The Field; https://www.thefield.co.uk/food/recipes/game/pheasant-leg-confit-with-bay-and-juniper-53732 (fetched 2026-12-06, HTTP 200)
+**Tradition**: British shooting-kitchen confit — a batch of pheasant legs cured four hours in a bay, juniper and orange salt and cooked in duck or goose fat at 120 °C fan for 3–4 hours — **Culinary Group B** (British magazine).
 **Serves**: 4 · **Prep**: not stated by source + 4 h cure · **Cook**: 3–4 h · **Rest**: cools in the fat
 
 *A batch recipe: the legs are saved up over the season and confited together, which is how a shoot kitchen actually uses them.*
@@ -100,6 +131,7 @@ ugn eller panna först strax före servering.
 
 ### 3. Confit af fasanlår (inspired by Madentusiasten)
 **Inspired by**: Madentusiasten; https://madentusiasten.dk/fasan-med-portvinssauce (fetched 2026-12-06, HTTP 200)
+**Tradition**: Danish home confit — legs salted 3–6 hours and cooked covered in duck fat at 150 °C or on the lowest stovetop setting for 2–2½ hours, served with port sauce — **Culinary Group D** (Danish site).
 **Serves**: 2 · **Prep**: 30 min + 3–6 h cure · **Cook**: 2–2½ h · **Rest**: not stated
 
 *The Danish home version: no vacuum bags and no thermometer, just a small pot or an oven dish, enough fat to cover, and the lowest setting the cooker has.*
@@ -121,6 +153,7 @@ ugn eller panna först strax före servering.
 
 ### 4. Faisan du Pithivier — the leg confit (inspired by Raymond Blanc, via The Nosey Chef)
 **Inspired by**: Raymond Blanc, as published by Nigel Eastmond, The Nosey Chef; https://noseychef.com/2018/12/08/faisan-du-pithivier-raymond-blanc (fetched 2026-12-06, HTTP 200)
+**Tradition**: French chef's confit — pheasant legs cured overnight and poached gently in duck or goose fat held at 80–90 °C for 1 hour 30 minutes, then flaked for a pithivier — **Culinary Group B** (French chef, English publication).
 **Serves**: 4 · **Prep**: not stated by source + 6 h or overnight cure · **Cook**: 1 h 30 min · **Rest**: cooled in the fat
 
 *The one source here that gives a fat temperature, and the only one that gives a time short enough to be a weeknight confit: 80–90 °C for an hour and a half.*
@@ -186,7 +219,7 @@ hours in the oven or pot, and a final crisping step that cannot be skipped.
 
 ## Collection status and search log
 
-- **Created 2026-12-06** with the cut file, from four fetched recipes in four traditions.
+- **Created 2026-12-06** with the cut file, from four fetched recipes in four traditions; **rebuilt 2026-12-23** in the current format with the four HEAD records kept verbatim under the trust rule and one `**Tradition**` line added to each; HEAD `## Cut profile` text is kept and extended, HEAD `## Styckesprofil` is kept byte-identical, and HEAD `What makes this method special` and `Summary` are kept. None of the HEAD records prints a probe step and none was added (kept verbatim).
 - **Searched in-language (2026-12-06):** English (`pheasant leg confit`, `confit pheasant legs`),
   French (`confit de faisan`, `cuisses de faisan confites`), Danish (`konfiteret fasanlår`,
   `confit af fasanlår`), Swedish (`confiterad fasan`, `fasanlår confit`), German
@@ -200,10 +233,11 @@ hours in the oven or pot, and a final crisping step that cannot be skipped.
   source; campbellbrothers.co.uk (sous vide at 90 °C, 4–6 h) and georgiapellegrini.com (200 °F,
   4–6 h) were read and left out for the same reason of duplicate tradition (UK and US
   respectively). elevatedwild.com and sportingroad.com repeat Hank Shaw's method.
+- **Searched 2026-12-23 for Groups A and C and for a numeric source:** Japanese (`キジ もも肉 低温調理 レシピ`), Turkish (`sülün but tarifi`), Chinese (`雉鸡腿 红烧 做法`) and Korean (`꿩 다리 조림 레시피`) — no confit of pheasant legs outside the European tradition; the confit leads found (Elevated Wild, US; Newlyns and beebrecipes, UK) repeat traditions already in the leaf and were not added.
 - **Culinary groups represented:** B (US, UK, FR), D (DK). **Group A and Group C are empty** —
   confit is a French technique that spread through European game cooking, and the in-language
   searches in South, Southeast and East Asian and in North African, Levantine and Iranian
   traditions returned no confit of pheasant legs.
 - **Numeric sources:** 0. **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-23. Four saved source recipes on four distinct URLs with quantities and numbered steps; Groups B ×3 (US, UK, FR) and D ×1 (DK) (A and C absent); 0 numeric sources, 0 pull/core figures, 0 bath figures, 4 records with no figure; 4-record floor met; the 3-source consensus gate is not met, so no `## Temperature consensus` is opened.
