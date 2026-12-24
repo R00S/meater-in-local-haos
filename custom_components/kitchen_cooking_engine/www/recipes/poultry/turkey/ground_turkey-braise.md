@@ -9,8 +9,11 @@ cut_type: Ground
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 2
+culinary_groups: [A, B, C, D]
 -->
 # Ground Turkey × Braise — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — rebuilt 2026-12-24
 
 ## Tree position
 
@@ -37,6 +40,12 @@ and keeps the pot at a bare simmer rather than a boil. Carryover is a couple of 
 the dish is served in its sauce, so the pot temperature rather than the meat's is what the cook
 actually controls.
 
+**What this leaf holds.** Five records on five distinct URLs across all four culinary groups: A ×1 (record 5, Taiwanese), B ×2 (record 2 Italian, record 4 US), C ×1 (record 1, Turkish) and D ×1 (record 3, Swedish). All five are the HEAD records, kept verbatim under the trust rule with one `**Tradition**` line added to each; no record was added on 2026-12-24. Evidence: numeric sources 0 (no pull-and-served pair), pull/core figures 1 (record 4), bath figures 0, records with no figure 4. No record is flagged. The 3-source consensus gate is not met, so the leaf keeps `## Temperature evidence — the analysis gate is not met` and opens no consensus.
+
+**The cut's bands and numeric convention.** The cut carries its HEAD band unchanged: `safe` (**74–77 °C, target 74 °C / 165 °F**, USDA safe). Any printed meat figure below 74 °C or above 77 °C is flagged, except a **pull figure that the same source pairs with a rest to 165 °F (74 °C)**: that is recorded as the source's carryover instruction, not a safety claim, and is not flagged. A **numeric source** prints a pull or core figure **and** a separate served or rested figure; a single internal figure is counted as **pull/core**; a water-bath figure as **bath**; none as **no figure**. Pot, oven, air-fryer, stock and fat temperatures are medium figures and are not counted as meat figures.
+
+**Probe placement**: all five records carry a probe sentence. Without a printed placement in the source, the probe is directed into the centre of the thickest meatball, köfte or clump of mince, as stated in each record.
+
 ## Styckesprofil
 
 Att bräsera kalkonfärs betyder att först bryna färsen eller formerna av den och sedan låta den
@@ -55,6 +64,7 @@ egentligen styr.
 
 ### 1. Ayşegül Uslu / Yemek.com — Hindi Köfte (Turkish)
 **Inspired by**: Ayşegül Uslu (yemek.com editor), "Hindi Köfte"; https://yemek.com/tarif/hindi-kofte (fetched 2026-12-06, HTTP 200)
+**Tradition**: Turkish home braise — turkey köfte fried in olive oil then steamed covered with a little water — **Culinary Group C** (Turkish).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 10 min · **Rest**: not stated
 
 *The Turkish home technique that gives this leaf its shape: the köfte are fried first, then a little water goes into the pan, the lid goes on, and the meat finishes in its own steam — a braise in miniature, eight to ten minutes long.*
@@ -84,6 +94,7 @@ egentligen styr.
 
 ### 2. Lulù Gargari / GialloZafferano — Lemon turkey meatballs (Italian)
 **Inspired by**: Lulù Gargari, GialloZafferano, "Lemon turkey meatballs" (*polpette di tacchino al limone*); https://www.giallozafferano.com/recipes/Lemon-turkey-meatballs.html (fetched 2026-12-06, HTTP 200)
+**Tradition**: Italian braise — floured turkey meatballs browned, deglazed with lemon juice and wine, then finished covered on low heat — **Culinary Group B** (Italian).
 **Serves**: 8 (32 meatballs) · **Prep**: 20 min · **Cook**: 25 min · **Rest**: not stated
 
 *The Italian reading: floured meatballs sealed in oil, deglazed with lemon juice and white wine, then covered and finished on low heat — the sauce is the deglazing liquid, reduced by the meat rather than by the clock.*
@@ -115,6 +126,7 @@ egentligen styr.
 
 ### 3. Ingelsta Kalkon — Familjens godaste kalkonbolognese (Swedish)
 **Inspired by**: Ingelsta Kalkon (Swedish turkey producer), "Familjens godaste kalkonbolognese"; https://ingelstakalkon.se/recept/familjens-godaste-kalkonbolognese/ (fetched 2026-12-06, HTTP 200)
+**Tradition**: Swedish open-pot bolognese — turkey mince and bacon browned then reduced uncovered for at least 30 min — **Culinary Group D** (Swedish).
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 45 min in total (the source's total time) · **Rest**: not stated
 
 *The one uncovered source in the leaf, and the counter-example worth having: the Swedish bolognese is the same sauce cook with the lid off, reducing for at least thirty minutes. It is recorded here as the open-pot variant rather than as a different method.*
@@ -143,6 +155,7 @@ egentligen styr.
 
 ### 4. Jennifer Segal / Once Upon a Chef — Turkey Meatballs in Marinara (American)
 **Inspired by**: Jennifer Segal, Once Upon a Chef, "Turkey Meatballs"; https://www.onceuponachef.com/recipes/turkey-meatballs-in-marinara-sauce.html (fetched 2026-12-06, HTTP 200)
+**Tradition**: American braise — turkey meatballs browned and simmered covered in marinara to 165 °F — **Culinary Group B** (US).
 **Serves**: 4–6 (18 meatballs) · **Prep**: 20 min · **Cook**: 25 min · **Rest**: not stated
 
 *The numeric source of the leaf: browned in a single layer, then covered in marinara and simmered to 165 °F in the centre. The author also gives an oven version of the same meatballs; that variant belongs to the oven-bake leaf, not this one.*
@@ -177,6 +190,7 @@ egentligen styr.
 
 ### 5. 一安妈妈的乡间厨房（Lucia）/ Cookpad 台灣 — 萝卜炖·火鸡肉丸 (Taiwanese)
 **Inspired by**: 一安妈妈的乡间厨房 (Lucia_1202), Cookpad 台灣, "萝卜炖 · 火鸡肉丸（鸡肉丸也好吃哦）"; https://cookpad.com/tw/食譜/17130835 (fetched 2026-12-06, HTTP 200)
+**Tradition**: Taiwanese home braise — turkey meatballs bound with sweet-potato starch, fried for colour and braised with daikon — **Culinary Group A** (Taiwanese).
 **Serves**: 2 · **Prep**: not stated · **Cook**: about 1 h in total · **Rest**: none
 
 *The Chinese-language reading of the cut, and the leaf's first Group A source: turkey meatballs bound with sweet-potato starch and scallion-ginger water, fried for colour and then braised with daikon until the radish takes the sauce.*
@@ -207,8 +221,8 @@ egentligen styr.
 
 ## Temperature evidence — the analysis gate is not met
 
-This leaf holds **five source recipes from four traditions** (Turkish, Italian, Swedish,
-American, Taiwanese), so the collection gate is satisfied and all four culinary groups are now
+This leaf holds **five source recipes from five traditions** (Turkish, Italian, Swedish,
+American, Taiwanese), so the collection gate is satisfied and all four culinary groups are
 represented. The analysis gate is not: **one** source
 (Once Upon a Chef) states an internal temperature, and it gives a pull figure inside the sauce
 with no numeric serving temperature. `RECIPE_ANALYSIS_TOR.md` opens `## Temperature consensus`
@@ -222,11 +236,12 @@ only with three numeric sources, so none is opened here.
 | Once Upon a Chef | American | 165 °F (74 °C) in the centre | about 15 min covered in marinara |
 | Cookpad 台灣 (Lucia) | Taiwanese | not stated | 20–30 min simmering after the boil, judged on the sauce |
 
-What the four record instead of a temperature is a **time-and-lid grammar** that is remarkably
+What the four non-numeric sources record instead of a temperature is a **time-and-lid grammar** that is remarkably
 consistent: brown first, add liquid, cover, and hold the pot just below a boil for a quarter of
 an hour or more. The Swedish source is the exception that proves the rule — it reduces without
 a lid for half an hour, which concentrates the sauce and firms the meat instead of protecting
-it. None of the four gives a serving temperature, because the dish is served in its sauce.
+it. None of the five gives a serving temperature, because the dish is served in its sauce.
+
 
 ## What makes this method special
 
@@ -275,4 +290,24 @@ way to spoil it is to boil rather than simmer.
 - **Numeric sources:** 1. **No `## Temperature consensus` is opened.** Four of the five sources
   judge by time and lid, which is what the method is.
 
-> ⚠️ **COLLECTION GATE MET (5 sources, 4 traditions, all four groups) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-06.
+- **Rebuilt 2026-12-24** in the current format: all five HEAD records kept verbatim under the
+  trust rule with one `**Tradition**` line added to each; HEAD `## Cut profile`,
+  `## Styckesprofil` (byte-identical) and `## What makes this method special` kept; no new record
+  was added because the leaf already holds five sources across all four groups and the one
+  available slot was searched for a numeric source without success.
+- **Searched in-language (2026-12-24):** Turkish (`hindi kıyma tavada köfte tarifi lezzet`,
+  `hindi köfte yahni`), Swedish (`kalkonfärssås`, `kalkonfärsbiffar sås`), Korean
+  (`칠면조 미트볼 레시피`), English (`turkey meatballs braised internal temperature 165`,
+  `turkey meatballs in sauce 165°F`). No numeric source from a tradition not already in the
+  leaf was found: the braised-turkey pages that print 165 °F are American (duplicate
+  tradition), and the Turkish, Italian and Swedish braises state no probe figure.
+- **Examined and not used:** Lezzet's *Sebzeli Çanak Tavuk/Hindi Köfte* (Turkish, baked in a
+  çanak dish, not a stovetop braise); elele.com.tr's *Hindili hamburger* (Turkish magazine,
+  köfte fried then simmered 15 minutes with tomato — a braise-pan hybrid whose probe step and
+  quantities are thin); canadianturkey.ca's *Turkey Tefteli* and *Healthy Turkey Chili*
+  (Canadian and a bean pot rather than a cook of this cut; chili is the one-pot dish the
+  2026-12-06 sweep already excluded); aboutamom.com's and kjandcompany.co's *Swedish Turkey
+  Meatballs* (American blogs, duplicate tradition; the meatballs bake or fry and then simmer).
+- **Culinary groups represented:** A (Taiwanese) + B (Italian, American) + C (Turkish) +
+  D (Swedish) — all four groups present.
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-24. Five saved source recipes on five distinct URLs with quantities and numbered steps; Groups A ×1 (Taiwanese), B ×2 (Italian, US), C ×1 (Turkish), D ×1 (Swedish); 0 numeric sources, 1 pull/core figure (record 4), 0 bath figures, 4 records with no figure; 0 flagged; the 3-source consensus gate is not met, so no `## Temperature consensus` is opened.

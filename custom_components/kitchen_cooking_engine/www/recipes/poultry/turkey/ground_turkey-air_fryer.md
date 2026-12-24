@@ -9,8 +9,11 @@ cut_type: Ground
 rest_time_min: 5
 rest_time_max: 5
 carryover_temp_c: 4
+culinary_groups: [A, B]
 -->
 # Ground Turkey × Air Fryer — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — rebuilt 2026-12-24
 
 ## Tree position
 
@@ -35,6 +38,12 @@ Every source here preheats, every one turns the patty once, and every one pulls 
 the safety figure and lets the rest finish the job — which is the opposite of the older habit of
 cooking poultry mince to 74 °C in the basket and eating it dry.
 
+**What this leaf holds.** Six records on six distinct URLs across two culinary groups: A ×1 (record 6, Indian) and B ×5 (records 1–4 US, record 5 British). Records 1–5 are the HEAD records, kept verbatim under the trust rule with one `**Tradition**` line added to each; record 6 was fetched on 2026-12-24. Evidence: numeric sources 4 (pull-and-served pairs), pull/core figures 2 (records 3 and 5), bath figures 0, records with no figure 0. No record is flagged. The one-source-per-tradition rule is still breached — four American cards out of six — and is stated, not hidden. The 3-source consensus gate is met, so `## Temperature consensus` is open on four pairs, of which three are American and one Indian. Record 6's URL also appears in `turkey_burger-air_fryer.md`; that cross-cut overlap is declared in the cut file.
+
+**The cut's bands and numeric convention.** The cut carries its HEAD band unchanged: `safe` (**74–77 °C, target 74 °C / 165 °F**, USDA safe). Any printed meat figure below 74 °C or above 77 °C is flagged, except a **pull figure that the same source pairs with a rest to 165 °F (74 °C)**: that is recorded as the source's carryover instruction, not a safety claim, and is not flagged. A **numeric source** prints a pull or core figure **and** a separate served or rested figure; a single internal figure is counted as **pull/core**; a water-bath figure as **bath**; none as **no figure**. Pot, oven, air-fryer, stock and fat temperatures are medium figures and are not counted as meat figures.
+
+**Probe placement**: all six records carry a probe sentence. Without a printed placement in the source, the probe is directed into the centre of a patty from the side, away from the crust, as stated in each record.
+
 ## Styckesprofil
 
 I en varmluftsfritös tillagas kalkonfärsen av en fläkt som blåser torr hetta genom en korg, så
@@ -51,6 +60,7 @@ land, inte korgen.
 
 ### 1. Louise / The Salted Pepper — Air Fryer Southwest Turkey Burgers (American)
 **Inspired by**: Louise, The Salted Pepper, "Air Fryer Southwest Turkey Burgers"; https://thesaltedpepper.com/southwest-turkey-burgers/ (fetched 2026-12-06, HTTP 200)
+**Tradition**: American air-fryer turkey burger — lean mince with corn and green/red pepper, a two-stage basket schedule and a rest below the safety figure — **Culinary Group B** (US).
 **Serves**: 6 burgers · **Prep**: 10 min (+ 30 min chilling) · **Cook**: 10–12 min · **Rest**: 5 min
 
 *The only source here that gives the machine's full two-stage schedule: the hottest setting for five minutes, then down to 175 °C. It states the rest-to-safety logic three times, in the method, in the tips and in the stovetop alternative.*
@@ -82,6 +92,7 @@ land, inte korgen.
 
 ### 2. The Simple Parent — Air Fryer Turkey Burgers (American)
 **Inspired by**: The Simple Parent, "Air Fryer Turkey Burgers"; https://thesimpleparent.com/air-fryer-turkey-burgers (fetched 2026-12-06, HTTP 200)
+**Tradition**: American air-fryer turkey patty — three ingredients, 375 °F basket, pulled at 160 °F to rest to 165 °F — **Culinary Group B** (US).
 **Serves**: 4 burgers · **Prep**: 5 min · **Cook**: 6–8 min · **Rest**: a few minutes
 
 *The plainest version in the leaf — three ingredients and no binder — and the one that shows how fast the method is: eight minutes in the basket for a one-pound batch.*
@@ -103,6 +114,7 @@ land, inte korgen.
 
 ### 3. Julia / JZ Eats — Air Fryer Turkey Burgers (American)
 **Inspired by**: Julia, JZ Eats, "Air Fryer Turkey Burgers"; https://jz-eats.com/air-fryer-turkey-burgers (fetched 2026-12-06, HTTP 200)
+**Tradition**: American air-fryer turkey patty — feta, spinach and oregano, 165 °F at the basket with 160 °F noted as an option — **Culinary Group B** (US).
 **Serves**: 4 patties · **Prep**: not stated · **Cook**: 12–13 min · **Rest**: a few minutes
 
 *The feta-and-spinach patty, and the only source here that states the safety figure at the basket rather than the pull: it cooks to 165 °F and then notes, in the FAQ, that the patty can come out at 160 °F if carryover is allowed for.*
@@ -133,6 +145,7 @@ land, inte korgen.
 
 ### 4. Nourish and Nestle — Turkey Burgers, Moist + Flavorful (American)
 **Inspired by**: Nourish and Nestle, "Turkey Burgers – Moist + Flavorful"; https://nourishandnestle.com/turkey-burgers-moist-flavorful (fetched 2026-12-06, HTTP 200)
+**Tradition**: American air-fryer turkey patty — moisture-bound with grated onion, mayonnaise, Dijon and milk-soaked panko, pulled at 160 °F to rest to 165 °F — **Culinary Group B** (US).
 **Serves**: 8 patties · **Prep**: not stated · **Cook**: 12–14 min in the air fryer · **Rest**: 5 min under foil
 
 *The moisture-engineering version: grated onion with its juice, mayonnaise, Dijon and milk-soaked panko, with one page covering the air fryer, the skillet, the oven and the grill on the same 160 → 165 logic.*
@@ -161,6 +174,7 @@ land, inte korgen.
 
 ### 5. Mimi Harrison / Beat the Budget — Air Fryer Turkey Burgers (British)
 **Inspired by**: Mimi Harrison, Beat the Budget, "Air Fryer Turkey Burgers (Healthy & Easy to Make)", filed by the site as British; https://beatthebudget.com/recipe/air-fryer-turkey-burgers (fetched 2026-12-06, HTTP 200)
+**Tradition**: British air-fryer turkey burger — grated courgette, panko and egg, 200 °C in two batches to a single 165 °F figure — **Culinary Group B** (British).
 **Serves**: 6 · **Prep**: 10 min · **Cook**: 12–15 min · **Rest**: not stated
 
 *The leaf's first non-American card, and the only one that cooks the patties in two batches: grated courgette squeezed dry in a tea-towel, panko and an egg, 200 °C for 12–15 minutes, and a single 165 °F (74 °C) figure taken in the basket with no pull-and-rest pair.*
@@ -189,21 +203,56 @@ land, inte korgen.
 
 ---
 
+### 6. Alonna / MyIndianStove — Air-Fryer Turkey Burger with Indian Masala (English-language; Indian recipe site)
+**Inspired by**: Alonna (MyIndianStove), "Air-Fryer Turkey Burger with Indian Masala"; https://myindianstove.com/air-fryer-turkey-burgers (published 2022-08-05, fetched 2026-12-24)
+**Tradition**: Indian-spiced air-fryer turkey burger — a Parsi-inspired masala patty with onion, ginger-garlic, cumin, coriander and garam masala, pulled at 160 °F to rest to 165 °F — **Culinary Group A** (Indian; an English-language Indian recipe site, recipe-card cuisine label "Indian-ish").
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 25 min (two batches of 5 + 5 min) · **Rest**: 5 min
+
+*The leaf's first Group A source, and its only non-American source that prints a pull-and-rest pair: a masala patty the author credits to Niloufer King's Parsi burgers, seasoned with cumin, coriander, garam masala and Kashmiri chilli, air-fried at 350 °F (180 °C) and rested under foil. The source is an English-language Indian recipe site; the recipe card's own cuisine label is "Indian-ish".*
+
+**Ingredients**
+- 1 lb (450 g) ground turkey (ideally dark meat)
+- ½ cup onion, finely minced
+- 1 tsp ground cumin
+- 1 tsp ground coriander
+- 1 tsp garam masala
+- 1½ tsp Kashmiri ground red chilli (or ½ tsp cayenne)
+- 1½ tbsp ginger garlic paste
+- 2 tsp small green chilli, finely chopped
+- ½ cup cilantro, chopped
+- 1 large egg (or 2 tbsp thick plain yoghurt)
+- 1 scant tsp sea salt
+- 2 tbsp ghee or oil
+- 2 tsp Worcestershire sauce (optional)
+- 4 burger buns (optional)
+
+**Method**
+1. Mix all the ingredients thoroughly in a large bowl; the mixture is soft, and the author warns not to overwork it.
+2. Divide into four equal portions and shape into ½-inch (1.3 cm) patties, pressing a ¼-inch depression in the centre of each.
+3. Put the patties in the air-fryer basket (the author's 5.8-quart GoWise takes two at a time) and cook at 350 °F (180 °C) for 5 minutes.
+4. Rotate and turn the patties over and cook another 5 minutes. Insert the probe into the centre of a patty: **Pull at 160 °F (70 °C)** — the source's figure, printed as 160 °F (70 °C), with the note that a minute or two more may be needed.
+5. Rest under foil for 5 minutes. Final serving temperature: **165 °F (74 °C)** — printed by the source as "165°F (75°C)" in its "The Best Way to Store and Reheat" section (cooking from frozen); 165 °F is 74 °C. The method's own rest note says the internal temperature rises about 5 degrees.
+
+---
+
 ## Temperature consensus
 
-Three of the five sources state both a pull figure and a served figure, and they agree exactly:
-pull at **160 °F (71 °C)**, rest, serve at **165 °F (74 °C)**. The other two take the patty to
-165 °F in the basket: JZ Eats mentions the 160 °F pull only as an option, and Beat the Budget —
-the leaf's British card — prints 165 °F as its single figure and no rest at all. That is the
-three-source gate met inside one leaf, so the consensus is opened, with the caveat that the three
-agreeing sources are all American; that is a collection-gate matter, recorded in the collection
-status below.
+Four of the six sources state both a pull figure and a served figure, and they agree on the
+same pair: pull at **160 °F**, rest, serve at **165 °F (74 °C)**. The three American pairs
+print 160 °F (71 °C) → 165 °F (74 °C); the Indian pair prints 160 °F (70 °C) → 165 °F and
+gives the served figure once as "75 °C", where 165 °F is 74 °C. The other two sources take
+the patty to 165 °F in the basket: JZ Eats mentions the 160 °F pull only as an option, and
+Beat the Budget — the leaf's British card — prints 165 °F as its single figure and no rest
+at all. That is the three-source gate met inside one leaf, so the consensus is opened, with
+the caveat that three of the four numeric sources are American and one is Indian; that is a
+collection-gate matter, recorded in the collection status below.
 
 | Source | Tradition | Pull | Served | Rest |
 |--------|-----------|------|--------|------|
 | The Salted Pepper | American | 160 °F (71 °C) | 165 °F (74 °C) | a few minutes |
 | The Simple Parent | American | 160 °F (71 °C) | 165 °F (74 °C) | a few minutes |
 | Nourish and Nestle | American | 160 °F (71 °C) | 165 °F (74 °C) | 5 min under foil |
+| MyIndianStove | Indian | 160 °F (70 °C) | 165 °F (74 °C; source prints 75 °C) | 5 min under foil |
 | JZ Eats | American | 165 °F (74 °C) at the basket | not stated (160 °F pull noted as an option) | a few minutes |
 | Beat the Budget | British | 165 °F (74 °C) at the basket | not stated — no rest given | — |
 
@@ -212,6 +261,7 @@ allows for a roast, and that is not an inconsistency to smooth over: a 2 cm patt
 loses heat fast but keeps cooking in its own steam under foil, and the American sources are
 describing that rest rather than a thick joint's. The safe figure is the served figure in every
 case; the pull figure is a cooking instruction, not a safety claim.
+
 
 ## What makes this method special
 
@@ -267,4 +317,30 @@ punishes lean mince packed too firmly or cooked in an overcrowded basket.
 - **`## Temperature consensus` is open** on those three, with the single-tradition caveat stated
   above.
 
-> ⚠️ **COLLECTION GATE MET (5 sources, 2 traditions) — ONE-SOURCE-PER-TRADITION STILL BREACHED (4 American cards); ANALYSIS GATE MET (3 numeric pull-and-served pairs).** Verified 2026-12-06.
+- **Rebuilt 2026-12-24** in the current format: all five HEAD records kept verbatim under the
+  trust rule with one `**Tradition**` line added to each; HEAD `## Cut profile`,
+  `## Styckesprofil` (byte-identical) and `## What makes this method special` kept; the
+  consensus table extended with the Indian pair.
+- **Added 2026-12-24:** record 6, Alonna's *Air-Fryer Turkey Burger with Indian Masala*
+  (MyIndianStove, published 2022-08-05), the leaf's first Group A source and its only
+  non-American pull-and-rest pair — 350 °F (180 °C) for 5 + 5 minutes, pulled at 160 °F and
+  rested 5 minutes to 165 °F. The URL also appears in `turkey_burger-air_fryer.md`; that
+  cross-cut overlap is declared in the cut file.
+- **Searched in-language (2026-12-24):** Turkish (`hindi kıyma air fryer tarifi`), Swedish
+  (`kalkonfärs airfryer recept`, `kalkonfärs varmluftsfritös luftfritös recept`), Danish
+  (`airfryerkogebogen`), Korean (`에어프라이어 칠면조 미트볼 레시피`), Japanese
+  (`ターキー エアフライヤー レシピ ひき肉`), Chinese (`火鸡肉末 空气炸锅 食谱`). The Indian
+  English-language search found record 6; the Korean, Japanese and Chinese searches returned
+  whole birds, translated Western recipes or no ground-turkey air-fryer dish.
+- **Examined and not used:** Karaca's *Airfryer'da Sulu Hindi Köfte* (Turkish brand blog,
+  180 °C for 12–15 minutes, Group C) — held as a next-pass lead because the leaf reached its
+  six-record ceiling and the Group A gap was the named one; airfryeruk.com's *Air Fryer Turkey
+  Kofta* and thehappyfoodie.co.uk's turkey kofta traybake (Clare Andrews, British; duplicate
+  tradition, no printed core figure); canadianturkey.ca's *Airfryer Swedish Turkey Meatballs*
+  (Canadian, 390 °F for 17 minutes, no printed core figure — duplicate Group B and a new
+  tradition only); crumbtopbaking.com and Preppy Kitchen air-fryer meatball pages (single
+  165 °F basket figure, American where the leaf already holds four cards).
+- **Culinary groups represented:** A (Indian, record 6) + B (US, records 1–4; British, record 5).
+  The four-American-card breach of the one-source-per-tradition rule is still present and
+  declared; Groups C and D remain open.
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-24. Six saved source recipes on six distinct URLs with quantities and numbered steps; Groups A ×1 (Indian), B ×5 (US ×4, British); 4 numeric sources (pull-and-served pairs), 2 pull/core figures, 0 bath figures, 0 records with no figure; 0 flagged; the one-source-per-tradition rule is still breached (4 American cards), declared; the 3-source consensus gate is met and `## Temperature consensus` is open on four pairs (three American, one Indian).

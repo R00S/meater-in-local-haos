@@ -9,8 +9,11 @@ cut_type: Ground
 rest_time_min: 3
 rest_time_max: 5
 carryover_temp_c: 2
+culinary_groups: [B, C, D]
 -->
 # Ground Turkey × Grill — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — rebuilt 2026-12-24
 
 ## Tree position
 
@@ -36,6 +39,12 @@ long and dries further. Carryover is small, two or three degrees, because a patt
 loses heat quickly once it leaves the bars — but the rest matters for juice rather than for
 temperature rise, and every source here serves the patty as soon as it has rested.
 
+**What this leaf holds.** Six records on six distinct URLs across three culinary groups: B ×4 (records 1, 5 and 6 US; record 2 Canadian), C ×1 (record 4, Turkish) and D ×1 (record 3, Swedish). All six are the HEAD records, kept verbatim under the trust rule with one `**Tradition**` line added to each; no record was added on 2026-12-24 because the leaf is at its six-record ceiling. Evidence: numeric sources 3 (pull-and-served pairs), pull/core figures 1 (record 2), bath figures 0, records with no figure 2. No record is flagged. The 3-source consensus gate is met, so `## Temperature consensus` is open on three pairs, all American. Group A is absent; the in-language searches made on 2026-12-24 are logged below.
+
+**The cut's bands and numeric convention.** The cut carries its HEAD band unchanged: `safe` (**74–77 °C, target 74 °C / 165 °F**, USDA safe). Any printed meat figure below 74 °C or above 77 °C is flagged, except a **pull figure that the same source pairs with a rest to 165 °F (74 °C)**: that is recorded as the source's carryover instruction, not a safety claim, and is not flagged. A **numeric source** prints a pull or core figure **and** a separate served or rested figure; a single internal figure is counted as **pull/core**; a water-bath figure as **bath**; none as **no figure**. Pot, oven, air-fryer, stock and fat temperatures are medium figures and are not counted as meat figures.
+
+**Probe placement**: all six records carry a probe sentence. Without a printed placement in the source, the probe is directed into the thickest part of a patty or kebab, away from the skewer, as stated in each record.
+
 ## Styckesprofil
 
 På grillen formas kalkonfärsen till biffar eller lindas runt platta spett och tillagas över
@@ -53,6 +62,7 @@ den vilat klart. Pensla spetten med olja och lägg dem aldrig på kalla rostret.
 
 ### 1. Jennifer Segal / Once Upon a Chef — Grilled Turkey Burgers (American)
 **Inspired by**: Jennifer Segal, Once Upon a Chef, "Grilled Turkey Burgers"; https://www.onceuponachef.com/recipes/turkey-burgers.html (fetched 2026-12-06, HTTP 200)
+**Tradition**: American covered-gas grill — turkey and Italian sausage patties, pulled at 160 °F and rested to 165 °F — **Culinary Group B** (US).
 **Serves**: 8 burgers · **Prep**: not stated (total time 20 min) · **Cook**: 8–10 min · **Rest**: 5 min
 
 *The only source in this leaf that states both a pull temperature and a serving temperature, and the only one that pulls below the safety figure on purpose: 160 °F off the grill, 165 °F after five minutes' rest.*
@@ -77,6 +87,7 @@ den vilat klart. Pensla spetten med olja och lägg dem aldrig på kalla rostret.
 
 ### 2. Tanya Bates / Think Turkey (Canadian Turkey) — Turkey Kofta Mezze Platter (Canadian)
 **Inspired by**: Tanya Bates for Think Turkey (Canadian Turkey Marketing Agency), "Turkey Kofta Mezze Platter"; https://www.canadianturkey.ca/en/recipe/turkey-kofta-mezze-platter (fetched 2026-12-06, HTTP 200)
+**Tradition**: Canadian skewered kofta — turkey processed with garlic, mint, parsley and za'atar, grilled and pulled at 165 °F — **Culinary Group B** (Canadian).
 **Serves**: 6 · **Prep**: 20 min · **Cook**: 15 min · **Rest**: 10 min in the refrigerator before grilling (the source's only rest)
 
 *The Canadian version processes the aromatics into the mince and grills it on skewers — za'atar, mint and parsley, no binder beyond what the food processor does.*
@@ -102,6 +113,7 @@ den vilat klart. Pensla spetten med olja och lägg dem aldrig på kalla rostret.
 
 ### 3. Ingelsta Kalkon — Grillad kalkonkebab med baba ganoush (Swedish)
 **Inspired by**: Ingelsta Kalkon (Swedish turkey producer), "Grillad kalkonkebab med baba ganoush"; https://ingelstakalkon.se/recept/grillad-kalkonkebab-med-baba-ganoush/ (fetched 2026-12-06, HTTP 200)
+**Tradition**: Swedish charcoal kebab — turkey mince with cinnamon, cumin and paprika moulded on skewers over fine embers — **Culinary Group D** (Swedish).
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 60 min in total including the baba ganoush (the source's total time) · **Rest**: chilled while the sides are made
 
 *The Swedish kebab: the mince is worked with cinnamon, cumin and paprika and grilled over fine embers — the spice set is the same one Swedish kebab shops use, and the warning against overworking the mince is the source's own.*
@@ -132,6 +144,7 @@ den vilat klart. Pensla spetten med olja och lägg dem aldrig på kalla rostret.
 
 ### 4. Çitra / Çitra's Home Diary — Tavuk / Hindi Köfte Kebabı (Turkish)
 **Inspired by**: Çitra's Home Diary (a cook writing in Turkey), "Tavuk / Hindi Köfte Kebabı"; https://myhomediaryinturkey.blogspot.com/2020/01/tavuk-hindi-kofte-kebab-turkish-style.html (fetched 2026-12-06, HTTP 200)
+**Tradition**: Turkish charcoal köfte kebab — turkey mince with added minced fat, breadcrumbs and baking soda wrapped on skewers — **Culinary Group C** (Turkish).
 **Serves**: not stated · **Prep**: 30 min rest in the refrigerator · **Cook**: until cooked through over charcoal, about 20 min in a 200 °C oven · **Rest**: 30 min before shaping
 
 *The Turkish reading of the cut, and the only source here that adds fat back deliberately: 100 g of minced turkey (or other) fat to 800 g of lean mince, plus baking soda for the bouncy köfte texture.*
@@ -161,6 +174,7 @@ den vilat klart. Pensla spetten med olja och lägg dem aldrig på kalla rostret.
 
 ### 5. Dana Sandonato / Killing Thyme — Tender Greek Turkey Burgers (American)
 **Inspired by**: Dana Sandonato, Killing Thyme, "Tender Greek Turkey Burgers"; https://www.killingthyme.net/tender-greek-turkey-burgers (fetched 2026-12-06, HTTP 200)
+**Tradition**: Greek-flavoured American covered-gas grill — feta, olive and caper turkey burgers, pulled at 160 °F and rested to 165 °F — **Culinary Group B** (US).
 **Serves**: 4 · **Prep**: 15 min (+ 30 min chilling) · **Cook**: 8–10 min · **Rest**: 5 min
 
 *The Greek-flavoured patty — olives, feta, capers, oregano — and the second source in the leaf that states the pull-and-rest pair. Its grill instruction is explicit that the patties are pulled at 160 °F and finished by carryover.*
@@ -195,6 +209,7 @@ den vilat klart. Pensla spetten med olja och lägg dem aldrig på kalla rostret.
 
 ### 6. Mayo Clinic Diet (Chef Jen) — Turkey Burgers (American)
 **Inspired by**: Mayo Clinic Diet, "Turkey burgers" (Chef Jen's Favorites, from *Cook Smart, Eat Well*); https://diet.mayoclinic.org/turkey-burgers (fetched 2026-12-06, HTTP 200)
+**Tradition**: American clinic grill or pan — very lean turkey patty, pulled at 160 °F and rested to 165 °F — **Culinary Group B** (US).
 **Serves**: 2 · **Prep**: not stated · **Cook**: about 10 min · **Rest**: a few minutes
 
 *The clinical version: extremely lean ground turkey breast, no added fat but the cooking spray, and a method written for a grill or a non-stick pan with the 160 → 165 logic spelled out as an instruction rather than a preference.*
@@ -242,6 +257,7 @@ Canadian agency takes the kofta straight to 165 °F instead. The Swedish and Tur
 judge by colour and by time, which is what a charcoal grill gives you — the coals have no dial.
 The pair itself is the USDA ground-poultry figure reached by carryover rather than at the
 grate, and that is a cooking instruction, not a reduction of the safe temperature.
+
 
 ## What makes this method special
 
@@ -294,4 +310,26 @@ all three numeric sources agree on.
 - **Numeric sources:** 4 (3 with a pull-and-served pair, 1 with the served figure only).
   **`## Temperature consensus` is open** on the three pairs.
 
-> ✅ **CONFORMS TO TOR — COLLECTION GATE MET (6 sources, 4 traditions), ANALYSIS GATE MET (3 pull-and-served pairs).** Verified 2026-12-06.
+- **Rebuilt 2026-12-24** in the current format: all six HEAD records kept verbatim under the
+  trust rule with one `**Tradition**` line added to each; HEAD `## Cut profile`,
+  `## Styckesprofil` (byte-identical), `## Temperature consensus` and
+  `## What makes this method special` kept; no new record was added because the leaf is at its
+  six-record ceiling and all six records are HEAD records the trust rule keeps.
+- **Searched in-language (2026-12-24):** Korean (`칠면조 미트볼 구이 레시피`,
+  `칠면조 다짐육 구이 한국 레시피`), Japanese (`七面鳥 つくね 焼き レシピ`,
+  `七面鳥 ひき肉 レシピ 焼き ハンバーグ`), Chinese (`火鸡肉串 烤箱 食谱`), and for a non-American
+  numeric pair (`turkey burger 160 rest 165` outside the US). No Group A grilled
+  ground-turkey recipe with quantities and numbered steps was found: the Korean and Japanese
+  searches returned whole-bird roasts, translated Western pages (wukihow, topcook) or
+  chicken tsukune; the Chinese search returned chicken skewers and brand recipes for other cuts.
+- **Examined and not used:** eatturkey.org's *Turkey Tsukune Yakitori* (US National Turkey
+  Federation, Japanese-style; Group B by publication and no printed core figure); 10000recipe
+  and Naver Korean-language posts (whole-bird turkey roasts, not ground turkey); the Korean
+  translation of Food Network's butterflied grill turkey (whole bird); canadianturkey.ca's
+  *Spicy Cumin Turkey Burgers* and *Teriyaki Turkey Burgers* (Canadian, duplicate tradition,
+  no printed core figure).
+- **Culinary groups represented:** B (US, records 1, 5, 6; Canadian, record 2) + C (Turkish,
+  record 4) + D (Swedish, record 3). Group A is empty; the search above is the in-language
+  evidence, and the six-record ceiling is the reason no row could be added even if one had
+  been found.
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-24. Six saved source recipes on six distinct URLs with quantities and numbered steps; Groups B ×4 (US ×3, Canadian), C ×1 (Turkish), D ×1 (Swedish); Group A absent (in-language searches logged); 3 numeric sources (pull-and-served pairs), 1 pull/core figure (record 2), 0 bath figures, 2 records with no figure; 0 flagged; the 3-source consensus gate is met and `## Temperature consensus` is open on three pairs, all American.

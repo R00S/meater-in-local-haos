@@ -9,8 +9,11 @@ cut_type: Ground
 rest_time_min: 5
 rest_time_max: 10
 carryover_temp_c: 3
+culinary_groups: [A, B, C, D]
 -->
 # Ground Turkey × Oven Bake — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — rebuilt 2026-12-24
 
 ## Tree position
 
@@ -36,6 +39,12 @@ thickness is also why the carryover is larger here than in any other leaf of thi
 degrees or so, and the reason all four sources rest the shape before serving, from eight minutes
 for a biff to ten for a two-pound loaf.
 
+**What this leaf holds.** Six records on six distinct URLs across all four culinary groups: A ×1 (record 5, Chinese-language brand kitchen), B ×3 (record 1 US, record 2 British, record 6 Canadian), C ×1 (record 3, Turkish) and D ×1 (record 4, Swedish). Records 1–5 are the HEAD records, kept verbatim under the trust rule with one `**Tradition**` line added to each; record 6 was fetched on 2026-12-24. Evidence: numeric sources 0 (no pull-and-served pair), pull/core figures 2 (records 1 and 6), bath figures 0, records with no figure 4. No record is flagged. The 3-source consensus gate is not met, so the leaf keeps `## Temperature evidence — the analysis gate is not met` and opens no consensus.
+
+**The cut's bands and numeric convention.** The cut carries its HEAD band unchanged: `safe` (**74–77 °C, target 74 °C / 165 °F**, USDA safe). Any printed meat figure below 74 °C or above 77 °C is flagged, except a **pull figure that the same source pairs with a rest to 165 °F (74 °C)**: that is recorded as the source's carryover instruction, not a safety claim, and is not flagged. A **numeric source** prints a pull or core figure **and** a separate served or rested figure; a single internal figure is counted as **pull/core**; a water-bath figure as **bath**; none as **no figure**. Pot, oven, air-fryer, stock and fat temperatures are medium figures and are not counted as meat figures.
+
+**Probe placement**: all six records carry a probe sentence. Without a printed placement in the source, the probe is directed into the centre of the loaf, biff, burger or meatball, as stated in each record.
+
 ## Styckesprofil
 
 Ugnsbakning är det sätt på vilket kalkonfärs blir en färslimpa, en plåt med biffar eller en
@@ -54,6 +63,7 @@ minuter för en biff till tio för en limpa på nästan ett kilo. Ställ formen 
 
 ### 1. Holly Erickson & Natalie Mortimer / The Modern Proper — Turkey Meatloaf (American)
 **Inspired by**: Holly Erickson and Natalie Mortimer, The Modern Proper, "Turkey Meatloaf"; https://themodernproper.com/turkey-meatloaf (fetched 2026-12-06, HTTP 200)
+**Tradition**: American oven-baked free-form turkey meatloaf — glazed loaf baked at 350 °F to 165 °F in the centre — **Culinary Group B** (US).
 **Serves**: 6 · **Prep**: 20 min · **Cook**: 50 min · **Rest**: 10 min
 
 *The numeric source of the leaf, and the only free-form loaf of the four: no loaf pan, a brown-sugar and Worcestershire glaze, and a stated 165 °F in the centre. The page's own tip section quotes 160 °F at the 50-minute mark; the recipe card, which is what is recorded here, says 165 °F.*
@@ -88,6 +98,7 @@ minuter för en biff till tio för en limpa på nästan ett kilo. Ställ formen 
 
 ### 2. Tom Kerridge / BBC Food — Turkey burgers with coleslaw (British)
 **Inspired by**: Tom Kerridge, BBC Food, "Turkey burgers with coleslaw", from *Tom Kerridge's Lose Weight For Good*; https://www.bbc.co.uk/food/recipes/turkey_and_courgette_65781 (fetched 2026-12-06, HTTP 200)
+**Tradition**: British oven-baked turkey burgers — grated courgette and capers, 240 °C top shelf, judged by colour — **Culinary Group B** (British).
 **Serves**: 4 · **Prep**: under 30 min · **Cook**: 10–30 min · **Rest**: 20 min in the fridge before baking
 
 *The British restaurant chef's version bakes the patties at 240 °C on the top shelf — the hottest oven in the leaf, and the reason they are only in for twelve minutes. Grated courgette and bicarbonate of soda are the moisture trick.*
@@ -116,6 +127,7 @@ minuter för en biff till tio för en limpa på nästan ett kilo. Ställ formen 
 
 ### 3. Lezzet — Hindi Köftesi (Turkish)
 **Inspired by**: Lezzet (Turkish food magazine), "Hindi Köftesi"; https://www.lezzet.com.tr/yemek-tarifleri/et-yemekleri/hindi-yemekleri-tarifleri/hindi-koftesi (fetched 2026-12-06, HTTP 200)
+**Tradition**: Turkish two-stage oven köfte — flash-fried then finished on the oven rack at 180 °C — **Culinary Group C** (Turkish).
 **Serves**: 4 · **Prep**: 15 min (+20 min chilling) · **Cook**: 20 min · **Rest**: 20 min in the refrigerator
 
 *The Turkish oven version: the köfte are flashed in hot oil and then finished on the oven rack — a two-stage bake that gives crust from the pan and even heat from the oven.*
@@ -146,6 +158,7 @@ minuter för en biff till tio för en limpa på nästan ett kilo. Ställ formen 
 
 ### 4. Linas Matkasse — Kalkonfärsbiffar med löksky (Swedish)
 **Inspired by**: Linas Matkasse (Swedish meal-kit company), "Kalkonfärsbiffar med löksky och kokt potatis"; https://www.linasmatkasse.se/recept/53299/kalkonfarsbiffar-med-loksky-och-kokt-potatis (fetched 2026-12-06, HTTP 200)
+**Tradition**: Swedish oven-finished biffar — pan-browned biffar finished 8 min in a 200 °C oven with onion gravy — **Culinary Group D** (Swedish).
 **Serves**: 2 · **Prep**: not stated · **Cook**: 30–40 min in total (the source's total time) · **Rest**: not stated
 
 *The Swedish weeknight version, and the smallest shape in the leaf: two biffar bound with breadcrumbs, milk and Dijon, browned three minutes a side and finished eight minutes in a 200 °C oven while the onion gravy is made in the same pan.*
@@ -171,6 +184,7 @@ minuter för en biff till tio för en limpa på nästan ett kilo. Ställ formen 
 
 ### 5. Lee Kum Kee test kitchen — 火雞肉丸 (Turkey Meatballs) (Chinese-language)
 **Inspired by**: Lee Kum Kee USA recipe collection, "火雞肉丸 / Turkey Meatballs", tagged 無國界料理 ("cuisine without borders"); https://usa.lkk.com/zh-hk/recipes/turkey-meatballs (fetched 2026-12-06, HTTP 200)
+**Tradition**: Chinese-language brand-kitchen bake — oyster-sauce turkey meatballs rolled in a soy glaze, 400 °F — **Culinary Group A** (Chinese-language; brand kitchen self-tagged 無國界料理).
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 15 min · **Rest**: none
 
 *The leaf's first Group A card: a Chinese-language brand kitchen bakes ten to twelve oyster-sauce meatballs on parchment at 400 °F and rolls them in a soy-and-brown-sugar glaze, served in butter lettuce. The page states no internal temperature — "直至完全熟透", until completely cooked — and carries its own fusion tag, so it is recorded as a Group A language source rather than as evidence about a regional Chinese tradition.*
@@ -194,14 +208,44 @@ minuter för en biff till tio för en limpa på nästan ett kilo. Ställ formen 
 
 ---
 
+### 6. Emily Richards / Health Canada — Spaghetti and turkey meatballs (Canadian)
+**Inspired by**: Emily Richards, P.H. Ec., for Health Canada and the Heart and Stroke Foundation, "Spaghetti and turkey meatballs", Canada's food guide; https://www.canada.ca/en/health-canada/services/food-guide/eating-support/kitchen/recipes/spaghetti-turkey-meatballs.html (fetched 2026-12-24)
+**Tradition**: Canadian home-kitchen bake — turkey meatballs baked at 180 °C until the centre reads 74 °C (165 °F), then finished simmering in tomato sauce — **Culinary Group B** (Canadian).
+**Serves**: 6 · **Prep**: 20 min · **Cook**: 40 min · **Rest**: not stated
+
+*The leaf's first Canadian source and its second source that prints an internal figure: 24 small meatballs baked at 180 °C until the centre reads 74 °C (165 °F), then simmered 30 minutes in a tomato sauce to finish the dish. Boundary note: the meatballs reach their printed core figure in the oven and are probed there; the covered sauce simmer that follows is a serving step, so the record is filed under oven_bake.*
+
+**Ingredients**
+- 1 pkg (450 g) lean ground turkey
+- 45 mL (3 tbsp) seasoned whole grain breadcrumbs
+- 90 mL (6 tbsp) freshly grated Parmesan cheese, divided
+- 30 mL (2 tbsp) chopped fresh parsley
+- 1 mL (¼ tsp) ground pepper
+- 1 can (796 mL / 28 oz) no-salt-added tomatoes, pureed
+- 1 carrot, grated
+- 1 small onion, finely chopped
+- 2 cloves garlic, minced
+- 2 sprigs fresh basil
+- 1 mL (¼ tsp) hot pepper flakes
+- 1 pkg (375 g) whole grain spaghetti
+
+**Method**
+1. Preheat the oven to 180 °C (350 °F) and line a baking sheet with parchment paper.
+2. Combine the turkey, breadcrumbs, 3 tbsp of the cheese, parsley and pepper; roll into 24 meatballs with a 1 tbsp measure and place on the sheet.
+3. Bake for 10 minutes. Insert the probe into the centre of a meatball: **Pull at 74 °C (165 °F)** — the source's figure, taken in the oven step before the sauce.
+4. Meanwhile bring the pureed tomatoes, carrot, onion, garlic, basil and pepper flakes to a simmer; add the meatballs, cover the saucepan slightly and simmer about 30 minutes until thickened.
+5. Cook the spaghetti; toss with the sauce and meatballs and sprinkle with the remaining cheese. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature evidence — the analysis gate is not met
 
-This leaf holds **five source recipes from five traditions** (American, British, Turkish,
-Swedish, Chinese-language), so the collection gate is satisfied and **all four culinary groups
-are now represented**. The analysis gate is not: **one** source (The Modern Proper) states an
-internal temperature, and it gives a pull figure with no numeric serving temperature.
-`RECIPE_ANALYSIS_TOR.md` opens `## Temperature consensus` only with three numeric sources, so
-none is opened here.
+This leaf holds **six source recipes from six traditions** (American, British, Turkish,
+Swedish, Chinese-language, Canadian), so the collection gate is satisfied and all four
+culinary groups are represented. The analysis gate is not: **two** sources (The Modern Proper
+and Health Canada) state an internal temperature, and both give a single core figure with no
+numeric serving temperature. `RECIPE_ANALYSIS_TOR.md` opens `## Temperature consensus` only
+with three numeric sources, so none is opened here.
 
 | Source | Tradition | Internal temperature | Done cue the source gives |
 |--------|-----------|----------------------|---------------------------|
@@ -210,21 +254,23 @@ none is opened here.
 | Lezzet | Turkish | not stated | 10–15 min on the rack after frying, oven at 180 °C |
 | Linas Matkasse | Swedish | not stated | about 8 min at 200 °C, "helt genomstekta" |
 | Lee Kum Kee | Chinese-language (Group A) | not stated | about 15 min at 400 °F (204 °C), "直至完全熟透" |
+| Health Canada (Emily Richards) | Canadian | 74 °C (165 °F) in the centre | 10 min at 180 °C (350 °F), before the sauce simmer |
 
-What the five agree on is that the oven is never asked to do the whole job alone except for the
+What the sources agree on is that the oven is never asked to do the whole job alone except for the
 loaf: the burgers and köfte are either rested in the fridge first or browned in a pan first, and
-the oven finishes them — while the Chinese-language card and the American loaf both bake from raw.
+the oven finishes them — while the Chinese-language card, the Canadian meatballs and the American loaf all bake from raw.
 The oven temperatures span 175–240 °C and the times 8–50 minutes, which is the spread between a
 two-centimetre biff and a two-pound loaf rather than a disagreement about doneness, and the
 Chinese-language card sits in the middle of both ranges at 204 °C and 15 minutes.
 
-A second finding is worth recording: four of the five sources state a time range and an
-appearance cue and nothing else, and the one that states a figure (165 °F) gives it as the
-*served* temperature with no pull below it. In an oven that is the opposite of the air-fryer and
+A second finding is worth recording: four of the six sources state a time range and an
+appearance cue and nothing else, and the two that state a figure give it as a single core
+figure with no pull below it. In an oven that is the opposite of the air-fryer and
 grill leaves, where the American sources pull at 160 °F and let the rest finish the job; a loaf
 or a tray of meatballs has enough thermal mass for the two-stage trick to pay, and a thin patty
 browned in a pan first does not. No source in this leaf budgets carryover at all, which is why
 the cut file's 2 °C allowance is the only thing said about it here.
+
 
 ## What makes this method special
 
@@ -282,4 +328,32 @@ and its resting time for the impression of richness.
   regional Chinese kitchen treats ground turkey, and the leaf says so rather than implying it.
 - **Numeric sources:** 1. **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION GATE MET (5 sources, 5 traditions, all four groups) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-06.
+- **Rebuilt 2026-12-24** in the current format: all five HEAD records kept verbatim under the
+  trust rule with one `**Tradition**` line added to each; HEAD `## Cut profile`,
+  `## Styckesprofil` (byte-identical) and `## What makes this method special` kept.
+- **Added 2026-12-24:** record 6, Emily Richards's *Spaghetti and turkey meatballs* for Health
+  Canada and the Heart and Stroke Foundation (Canada's food guide), the leaf's first Canadian
+  source and its second source that prints an internal figure — baked at 180 °C to 74 °C
+  (165 °F) in the centre, then finished in the sauce. Boundary note: the printed core figure
+  is taken in the oven step, before the covered sauce simmer, so the record is filed here.
+- **Searched in-language (2026-12-24):** Korean (`칠면조 미트로프 오븐 레시피`,
+  `칠면조 미트볼 오븐 165도 레시피`), Japanese (`七面鳥 ひき肉 オーブン レシピ`), Swedish
+  (`kalkonfärslimpa recept innertemperatur 70 grader`), English
+  (`turkey meatloaf recipe 165°F British Australian`, `turkey meatballs oven recipe internal
+  temperature 165`). The Canadian English-language search found record 6; the Korean and
+  Japanese searches returned whole-bird roasts or translated Western pages (wukihow), and the
+  Swedish results were personal blogs citing other blogs, which the earlier pass already
+  rejected as a source.
+- **Examined and not used:** canadianturkey.ca's *Giant Turkey Meatballs* (Canadian, 190 °C
+  for 30 + 10 minutes, no printed core figure); foodnetwork.co.uk's *Turkey Meatloaf* (Ina
+  Garten's US recipe republished, 70 °C; duplicate US tradition); myfoodbook.com.au's Steggles
+  Mediterranean turkey meatloaf (Australian, no printed figure); chiselandfork.com's and
+  chefsavvy.com's "Asian turkey meatballs" (US authors cooking Asian-flavoured meatballs —
+  Group B, not a Group A tradition); mensfitnessonline.com.au's turkey meatballs (75 °C, trade
+  magazine page with no named author, rejected); nyttigmatskavaragod.wordpress.com,
+  michiesmatochtraning.blogspot.com and braberg.se's kalkonfärslimpa (personal blogs, no
+  publisher; one cites another blog).
+- **Culinary groups represented:** A (Chinese-language brand kitchen, record 5) + B (US,
+  British, Canadian; records 1, 2, 6) + C (Turkish, record 3) + D (Swedish, record 4) — all
+  four groups present. The Group A row is still a brand kitchen, as the earlier pass stated.
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-24. Six saved source recipes on six distinct URLs with quantities and numbered steps; Groups A ×1 (Chinese-language brand kitchen), B ×3 (US, British, Canadian), C ×1 (Turkish), D ×1 (Swedish); 0 numeric sources, 2 pull/core figures (records 1 and 6), 0 bath figures, 4 records with no figure; 0 flagged; the 3-source consensus gate is not met, so no `## Temperature consensus` is opened.

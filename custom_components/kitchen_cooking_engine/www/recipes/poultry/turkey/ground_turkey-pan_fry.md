@@ -9,8 +9,11 @@ cut_type: Ground
 rest_time_min: 2
 rest_time_max: 3
 carryover_temp_c: 2
+culinary_groups: [A, B, C, D]
 -->
 # Ground Turkey × Pan Fry — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — rebuilt 2026-12-24
 
 ## Tree position
 
@@ -37,6 +40,12 @@ is small but real, a couple of degrees, because a thin patty loses heat to the p
 than a roast does; the patty is also thin enough that the centre and the edge are never far
 apart, so the window between raw and dry is narrow.
 
+**What this leaf holds.** Six records on six distinct URLs across all four culinary groups: A ×1 (record 5, Japanese), B ×3 (record 2 US, record 3 British, record 4 Australian), C ×1 (record 6, Turkish) and D ×1 (record 1, Swedish). Records 1–4 are the HEAD records, kept verbatim under the trust rule with one `**Tradition**` line added to each; records 5 and 6 were fetched on 2026-12-24. Evidence: numeric sources 0 (no pull-and-served pair), pull/core figures 1 (record 2), bath figures 0, records with no figure 5. One record is flagged: record 2 prints a single 160 °F (71 °C) pull with no rest pair, below the cut's 74 °C safe floor. The 3-source consensus gate is not met, so the leaf keeps `## Temperature evidence — the analysis gate is not met` and opens no consensus.
+
+**The cut's bands and numeric convention.** The cut carries its HEAD band unchanged: `safe` (**74–77 °C, target 74 °C / 165 °F**, USDA safe). Any printed meat figure below 74 °C or above 77 °C is flagged, except a **pull figure that the same source pairs with a rest to 165 °F (74 °C)**: that is recorded as the source's carryover instruction, not a safety claim, and is not flagged. A **numeric source** prints a pull or core figure **and** a separate served or rested figure; a single internal figure is counted as **pull/core**; a water-bath figure as **bath**; none as **no figure**. Pot, oven, air-fryer, stock and fat temperatures are medium figures and are not counted as meat figures.
+
+**Probe placement**: all six records carry a probe sentence. Without a printed placement in the source, the probe is directed into the centre of a patty or köfte from the side, as stated in each record.
+
 ## Styckesprofil
 
 Pannstekning är det svenska vardagsköket med kalkonfärs: färsen formas till biffar och läggs i
@@ -54,6 +63,7 @@ biff snabbt lämnar ifrån sig värme till tallriken.
 
 ### 1. Ingelsta Kalkon — Kalkonfärsbiffar med blomkål och kalkonbacon (Swedish)
 **Inspired by**: Ingelsta Kalkon (Swedish turkey producer), "Kalkonfärsbiffar med blomkål & kalkonbacon"; https://www.ingelstakalkon.se/recept/kalkonfarsbiffar-med-blomkal-kalkonbacon (fetched 2026-12-06, HTTP 200)
+**Tradition**: Swedish pan-fried biffar — turkey mince with cauliflower and turkey bacon, fried in a stekjärn — **Culinary Group D** (Swedish).
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 30 min in total (the source's total time) · **Rest**: not stated
 
 *The Swedish producer's own weeknight version: boiled cauliflower and sliced turkey bacon worked into the mince, fried in a stekjärn — the cast-iron griddle pan Swedish home cooks use for biffar.*
@@ -77,6 +87,7 @@ biff snabbt lämnar ifrån sig värme till tallriken.
 
 ### 2. Jennifer Segal / Once Upon a Chef — Skillet Turkey Burgers (American)
 **Inspired by**: Jennifer Segal, Once Upon a Chef, "Skillet Turkey Burgers", modestly adapted by the author from Cook's Illustrated; https://www.onceuponachef.com/recipes/skillet-turkey-burgers.html (fetched 2026-12-06, HTTP 200)
+**Tradition**: American pan-seared then oven-finished turkey burger — ricotta-bound patty pulled at 160 °F in the centre — **Culinary Group B** (US).
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 15 min · **Rest**: none stated (served immediately)
 
 *The only numeric source in this leaf, and the only one that finishes the pan-seared patty in the oven — the ricotta is the author's moisture binder for lean turkey.*
@@ -105,6 +116,7 @@ biff snabbt lämnar ifrån sig värme till tallriken.
 
 ### 3. BBC Good Food — Spiced turkey burgers (British)
 **Inspired by**: BBC Good Food, "Spiced turkey burgers"; https://www.bbcgoodfood.com/recipes/spiced-turkey-burgers (fetched 2026-12-06, HTTP 200)
+**Tradition**: British pan-fried spiced turkey burger — Madras curry powder, onion and egg yolk, five minutes a side — **Culinary Group B** (British).
 **Serves**: 4 · **Prep**: not stated · **Cook**: about 10 min · **Rest**: not stated
 
 *The British home version: Madras curry powder and mango chutney or lime pickle, fried hard in a frying pan for five minutes a side — no binder at all, only an egg yolk.*
@@ -130,6 +142,7 @@ biff snabbt lämnar ifrån sig värme till tallriken.
 
 ### 4. Chrissy Freer / taste.com.au — No-bun burgers (Australian)
 **Inspired by**: Chrissy Freer (nutrition editor, taste.com.au), "No-bun burgers"; https://www.taste.com.au/recipes/no-bun-burgers-recipe/et421hmv (fetched 2026-12-06, HTTP 200)
+**Tradition**: Australian pan-fried no-bun turkey burger — zucchini and feta bound, four minutes a side — **Culinary Group B** (Australian).
 **Serves**: 4 · **Prep**: 20 min · **Cook**: 10 min · **Rest**: not stated
 
 *The leanest of the four: grated zucchini squeezed dry and feta do the binding, and the patties are cooked four minutes a side in a non-stick pan — the Australian light-lunch reading of the cut.*
@@ -156,27 +169,82 @@ biff snabbt lämnar ifrån sig värme till tallriken.
 
 ---
 
+### 5. Mooming65 / Cookpad Japan — 鶏（ターキー）ひき肉の照り焼きハンバーグ (Turkey Teriyaki Hamburg) (Japanese)
+**Inspired by**: Mooming65, Cookpad Japan, "鶏（ターキー）ひき肉の照り焼きハンバーグ" (Teriyaki turkey-mince hamburg); https://cookpad.com/jp/recipes/18453630 (published 2012-02-13, fetched 2026-12-24)
+**Tradition**: Japanese home pan-fry — turkey mince teriyaki hamburg with spring onion and shichimi togarashi, pan-fried covered and glazed in the same pan — **Culinary Group A** (Japanese; Cookpad home recipe).
+**Serves**: 2 (8 small patties) · **Prep**: not stated · **Cook**: not stated · **Rest**: none stated
+
+*The leaf's first Group A source, written in Japanese: a home cook's teriyaki hamburg made from turkey mince bound with panko soaked in milk, pan-fried covered, then glazed in the same pan with mentsuyu, mirin and sushi vinegar. The author is a Japanese cook living in the United States who writes in Japanese; the doneness cue is a chopstick pushed into the centre giving clear juices.*
+
+**Ingredients**
+- ターキー（あれば鶏）ひき肉 (turkey mince, or chicken) 400 g
+- 万能ねぎ（青ネギ）(spring onion) 5–6 stalks
+- パン粉 (panko) 大さじ3 (3 tbsp)
+- 牛乳 (milk) 大さじ3 (3 tbsp)
+- 七味唐辛子 (shichimi togarashi) 大さじ2–3 (2–3 tbsp, to taste)
+- *照り焼きたれ (teriyaki glaze)*: 麺つゆ (mentsuyu, 4× concentrate) 大さじ2 (2 tbsp), みりん (mirin) 大さじ1 (1 tbsp), すし酢 (sushi vinegar) 大さじ1 (1 tbsp)
+- サラダ油 (cooking oil, quantity not stated), for the pan
+
+**Method**
+1. Take the mince out of the fridge; slice the spring onion thinly; mix the panko and milk (※) and leave until the panko is soaked and little liquid remains.
+2. Add the spring onion and shichimi togarashi to the mince and mix well by hand.
+3. Heat oil in a frying pan; add the mixture divided into 8 portions and fry. Cook one side over medium heat, turn when coloured and cook the other side with a lid on.
+4. Insert the probe into the centre of a patty: **Pull temperature: not stated by source** — the source's cue is a chopstick inserted in the centre yielding clear ("透き通った") juices; if the juices are cloudy, cook a little longer.
+5. Remove the patties; put the glaze ingredients into the empty pan and reduce over medium heat, return the patties and turn them in the glaze.
+6. Plate the patties and spoon the thickened glaze over.
+
+---
+
+### 6. Mutfak Sırları — Hindi Köftesi (Turkey Köfte) (Turkish)
+**Inspired by**: Mutfak Sırları, "Hindi Köftesi"; https://mutfaksirlari.com/hindi-koftesi.html (published 2022-11-16, updated 2024-07-29, fetched 2026-12-24)
+**Tradition**: Turkish pan-fry — turkey köfte bound with egg, breadcrumbs, onion and garlic, fried in a lightly oiled pan — **Culinary Group C** (Turkish).
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 10 min · **Rest**: none stated (the shaped köfte chill in the fridge, time not stated)
+
+*The leaf's first Group C source and the purest pan-fry of the set: turkey breast with onion, garlic, egg and breadcrumbs, shaped and fried in a lightly oiled pan on both sides. The site gives no core temperature; the cue is golden colour on both faces.*
+
+**Ingredients**
+- 500 g hindi göğsü (turkey breast), cubed and minced
+- 1 egg
+- 1 medium onion
+- 1 garlic clove
+- 4 tbsp galeta unu (breadcrumbs)
+- Salt, black pepper and cumin, to taste (quantities not stated)
+- Oil, for lightly greasing the pan (quantity not stated)
+
+**Method**
+1. Put the cubed turkey breast, onion, garlic, egg, breadcrumbs and spices in a blender and process to a mince.
+2. With oiled hands, shape the köfte to the size you want, put them on a plate and refrigerate until needed.
+3. Fry in a lightly oiled frying pan on both sides and serve.
+4. Insert the probe into the centre of a köfte before the first turn: **Pull temperature: not stated by source** — the source's cue is that the köfte are browned on both sides ("önlü arkalı kızartarak"). Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature evidence — the analysis gate is not met
 
-This leaf holds **four source recipes from four traditions** (Swedish, American, British,
-Australian), so the collection gate is satisfied. The analysis gate is not: only **one**
+This leaf holds **six source recipes from six traditions** (Swedish, American, British,
+Australian, Japanese, Turkish), so the collection gate is satisfied and all four culinary
+groups are represented. The analysis gate is not: only **one**
 source (Once Upon a Chef) states a numeric internal temperature at all, and it gives a pull
 figure in the centre of the patty with no numeric final serving temperature, because the
-source serves the burger straight from the pan. `RECIPE_ANALYSIS_TOR.md` opens
+source serves the burger straight from the pan. That single figure sits below the cut's 74 °C
+safe floor and the source pairs it with no rest, so record 2 is flagged. `RECIPE_ANALYSIS_TOR.md` opens
 `## Temperature consensus` only with three numeric sources, so none is opened here.
 
 | Source | Tradition | Internal temperature | Done cue the source gives |
 |--------|-----------|----------------------|---------------------------|
 | Ingelsta Kalkon | Swedish | not stated | "genomstekta", about 3 min per side after a hot start |
-| Once Upon a Chef | American | 160 °F (71 °C) in the centre, from the side | 7–8 min in a 175 °C oven after the pan sear |
+| Once Upon a Chef | American | 160 °F (71 °C) in the centre, from the side — **flagged** (single figure, no rest pair; below the 74 °C floor) | 7–8 min in a 175 °C oven after the pan sear |
 | BBC Good Food | British | not stated | "until cooked through", 5 min per side |
 | taste.com.au | Australian | not stated | "golden and cooked through", 4 min per side |
+| Cookpad Japan (Mooming65) | Japanese | not stated | clear juices at the centre ("透き通った肉汁") |
+| Mutfak Sırları | Turkish | not stated | browned on both sides ("önlü arkalı kızartarak") |
 
-The four agree on the shape of the cook and disagree on nothing measurable: a patty of
-roughly 2 cm, a hot pan, a turn, and a total of 8–15 minutes depending on thickness and on
-whether the pan is finished in the oven. The three non-numeric sources judge the patty by
-colour and by time, which is the normal practice for a thin, lean patty where a probe is
-harder to place than in a roast.
+The six agree on the shape of the cook and disagree on nothing measurable: a patty of
+roughly 2 cm (the köfte smaller), a hot pan, a turn, and a total of 8–15 minutes depending on
+thickness and on whether the pan is finished in the oven. The five non-numeric sources judge
+the patty by colour, by time or by the juice that runs from the centre, which is the normal
+practice for a thin, lean patty where a probe is harder to place than in a roast.
+
 
 ## What makes this method special
 
@@ -225,4 +293,28 @@ here either binds the meat or finishes it gently.
   gaps, not walls.
 - **Numeric sources:** 1. **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION GATE MET (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-06.
+- **Rebuilt 2026-12-24** in the current format: all four HEAD records kept verbatim under the
+  trust rule with one `**Tradition**` line added to each; HEAD `## Cut profile`,
+  `## Styckesprofil` (byte-identical) and `## What makes this method special` kept.
+- **Added 2026-12-24:** record 5, Mooming65's *鶏（ターキー）ひき肉の照り焼きハンバーグ*
+  (Cookpad Japan, published 2012-02-13), the leaf's first Group A source — Japanese-language
+  teriyaki turkey hamburg, pan-fried covered and glazed in the same pan. Record 6, Mutfak
+  Sırları's *Hindi Köftesi* (published 2022-11-16), the leaf's first Group C source — Turkish
+  turkey köfte fried in a lightly oiled pan on both sides.
+- **Searched in-language (2026-12-24):** Turkish (`hindi kıyma tavada köfte tarifi lezzet`,
+  `hindi köfte tavada`), Japanese (`七面鳥 ひき肉 レシピ 焼き ハンバーグ`), Korean
+  (`칠면조 다짐육 레시피`), Chinese (`火鸡肉末 空气炸锅 食谱`). The Turkish and Japanese
+  searches found records 6 and 5; the Korean search returned whole-bird roasts and translated
+  Western pages; the Chinese search returned air-fryer results for other cuts. No numeric
+  source from a new tradition was found.
+- **Examined and not used:** hangarbc.net's *Tavada hindi köfte* (Turkish, 400 g hindi kıyma,
+  editorial-team byline, no named author — rejected in favour of the named publication);
+  lezzet.com.tr's *Hindi Köftesi* (Turkish, flash-fried then finished in the oven — an
+  oven_bake method, and the same recipe the oven_bake leaf already holds from Antep Sofrası);
+  elele.com.tr's *Hindili hamburger* (Turkish, fried köfte then simmered 15 minutes with
+  tomato — a braise-pan hybrid); gabyskitchen.net's turkey gapao (Japanese-language blog,
+  Thai stir-fry rather than a patty); rakuten themeatguy's turkey burger (Japanese retailer
+  page; spoonful quantities, no temperature).
+- **Culinary groups represented:** A (Japanese, record 5) + B (US, British, Australian; records
+  2, 3, 4) + C (Turkish, record 6) + D (Swedish, record 1) — all four groups present.
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-24. Six saved source recipes on six distinct URLs with quantities and numbered steps; Groups A ×1 (Japanese), B ×3 (US, British, Australian), C ×1 (Turkish), D ×1 (Swedish); 0 numeric sources, 1 pull/core figure (record 2), 0 bath figures, 5 records with no figure; 1 flagged (record 2: 160 °F / 71 °C single pull, no rest pair); the 3-source consensus gate is not met, so no `## Temperature consensus` is opened.
