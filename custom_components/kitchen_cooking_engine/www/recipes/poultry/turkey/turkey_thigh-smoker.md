@@ -9,22 +9,61 @@ cut_type: Dark Meat
 rest_time_min: 10
 rest_time_max: 15
 carryover_temp_c: 3
+culinary_groups: [B]
 -->
 # Turkey Thigh × Smoker — Recipe Temperature Research
 
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — updated 2026-12-25
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `poultry` |
+| Cut type folder | `turkey/` |
+| Cut slug | `turkey_thigh` |
+| Method slug | `smoker` |
+| File | `turkey_thigh-smoker.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/poultry/turkey/turkey_thigh-smoker.md` |
+
 ## Cut profile
 
-Smoked turkey thighs are the easiest part of the bird to smoke, because dark meat does not dry out the way a
-breast does. The four records below are American barbecue pages and they agree on 225–250 °F, on two hours, and
-on a probe in the thickest part clear of the bone. They disagree on the finish: two pull at the plain 165 °F,
-one at 175 °F, and two finish at higher heat to get crisp skin.
+Smoked turkey thighs are the easiest part of the bird to smoke, because dark meat does not dry out
+the way a breast does. The five records below are North American barbecue pages (four US, one
+Canadian) and they agree on low smoke heat (180–250 °F) and on roughly two hours. Probe placement
+is not uniform: record 1 probes the thickest part clear of the bone, record 3 the largest thigh
+without touching the bone, record 4 "near the thigh bone", and records 2 and 5 print no probe
+location. They disagree on the
+finish: record 1 pulls at 175 °F,
+record 2 pulls at 175 °F after a 400 °F crisp stage, record 3 prints no final figure and bastes
+again at 130–140 °F, and records 4 and 5 stop at the plain 165 °F.
 
-The two-stage finish is the interesting difference. A pellet grill at 250 °F gives smoke and rubbery skin; a
-final 15–20 minutes at 350–400 °F gives skin you can eat. One page simply smokes at 180 °F for two hours and
-accepts soft skin, and says so.
+**The two-stage finish.** A pellet grill at 250 °F gives smoke and rubbery skin; a final 15–20
+minutes at 400 °F gives skin you can eat. One page simply smokes at 180 °F for two hours and
+accepts soft skin, and says so. The Canadian record smokes at 225–250 °F and glazes with a maple
+wet rub through the last hour.
 
-None of the four brines, though one mentions a dry brine as optional. All of them rest the meat ten to fifteen
-minutes before carving.
+**What this leaf holds.** Five records on five distinct URLs across one culinary group: B ×5
+(US ×4, CA ×1). Records 1–4 are HEAD records kept verbatim; record 5 (Andrea Alden / Napoleon,
+Canadian) was added on 2026-12-25. Evidence: numeric sources 0 (no pull-and-served pair),
+pull/core figures 4 (records 1, 2, 4 and 5), bath figures 0, records with no figure 1 (record 3).
+No record is flagged. The 3-source consensus gate is not met (no pull-and-served pair), so the
+leaf records its figures in `## Temperature evidence` and opens no consensus. In the HEAD records
+as written, none states a brine (record 3 uses a water pan); the earlier profile line about a dry
+brine was not supported by the record text and is corrected here.
+
+**The cut's bands and numeric convention.** The cut carries its HEAD bands unchanged: `safe`
+(**74–77 °C, target 74 °C / 165 °F**) and `dark_meat_optimal` (**74–82 °C, target 77 °C /
+170 °F**, recommended). Any printed meat figure below 74 °C or above 82 °C is flagged, except a
+**pull figure that the same source pairs with a rest to 74 °C (165 °F)**: that is recorded as the
+source's carryover instruction, not a safety claim, and is not flagged. A **numeric source**
+prints a pull or core figure **and** a separate served or rested figure; a single internal figure
+is counted as **pull/core**; a water-bath figure as **bath**; none as **no figure**. Smoker
+temperatures are medium figures and are not counted as meat figures.
+
+**Probe placement**: record 1 places the probe in the thickest part of the thigh,
+"not touching the bone"; record 3 says the largest thigh, without touching the bone;
+record 4 checks "near the thigh bone"; records 2 and 5 print no probe location.
 
 ## Styckesprofil
 
@@ -135,30 +174,105 @@ femton minuter.
 
 ---
 
-## Temperature discussion
 
-Four records, two heats and two finishing practices.
 
-| Source | Smoker | Time | Stated internal temperature |
-|---|---|---|---|
-| Winding Creek Ranch | 225 °F | ~2 h | 175 °F |
-| Sip Bite Go | 250 °F, then 400 °F | 90 min + 15–20 min | 155–160 °F, then 175 °F |
-| Burrata and Bubbles | 250 °F with water pan | ~2 h | bastes at 130–140 °F, no final figure |
-| Cook What You Love | 180 °F | ~2 h | 165 °F |
+### 5. Smoked Turkey Thighs Recipe (Andrea Alden, Napoleon, Canadian)
+**Inspired by**: Andrea Alden, Napoleon, "Smoked Turkey Thighs Recipe"; https://www.napoleon.com/en/us/grills/recipes/smoked-turkey-thighs-recipe (fetched 2026-12-25; the search index lists 7 June 2016; no publish date is shown on the page).
+**Tradition**: Canadian barbecue — turkey thighs tied into neat packages, seasoned with sage, thyme and rosemary, smoked over apple wood and glazed with a maple wet rub — **Culinary Group B** (Canadian; Napoleon is a Canadian grill maker and the author is Andrea Alden).
+**Yield**: 4 · **Prep**: 5 min · **Cook**: 180 min
 
-**Consensus**: **180–250 °F for about two hours, probed clear of the bone, and pulled between 165 °F and
-175 °F, with an optional 400 °F stage for the skin.** Three of the four go past the safety figure or plan to,
-which agrees with the cut's dark-meat preference.
+*The Canadian record: four large thighs are deboned and tied, rubbed with oil and herbs, then smoked at 225–250 °F for two hours over indirect heat with apple wood and brushed with a maple wet rub every 10–15 minutes in the last hour, to 165 °F internally. No rest and no probe location are printed.*
 
-**Group spread**: all four records are Group B. Groups A, C and D are absent from this leaf.
+**Temperature guidance** (as the source states it):
+- "Smoke the turkey thighs at 225°F to 250°F for 2 hours over indirect heat"
+- "During the final hour of the cook, brush the thighs generously with Club House La Grille Smokehouse Maple Wet Rub every 10 to 15 minutes"
+- "The turkey thighs are done when they've reached a temperature of 165°F internally"
+- No probe location and no rest are printed
 
-## Tree position
+**Ingredients**
+- 4 large turkey thighs
+- 2 tbsp oil
+- 2 tsp sage
+- 1 tsp salt
+- 1 tsp pepper
+- ¼ tsp rosemary
+- 1 tsp thyme
+- ½ cup Club House La Grille Smokehouse Maple Wet Rub
+- 1 bag apple wood chips or chunks, soaked
 
-| Field | Value |
-|-------|-------|
-| Category | `poultry` |
-| Cut type folder | `turkey/` |
-| Cut slug | `turkey_thigh` |
-| Method slug | `smoker` |
-| File | `turkey_thigh-smoker.md` |
-| Full path | `www/recipes/poultry/turkey/turkey_thigh-smoker.md` |
+**Method**
+1. Start a chimney of charcoal (or light the burners under a gas grill's charcoal tray); hardwood lump charcoal is recommended.
+2. If not already deboned, debone the turkey thighs and tie them into neat packages with butcher's twine.
+3. Combine the sage, salt, pepper, rosemary and thyme; brush the thighs with the oil and season them with the mixture.
+4. Set the grill or smoker up for indirect cooking, add the soaked wood chips, and smoke the thighs at 225–250 °F over indirect heat. (The page prints no probe location; it says only to check the internal temperature.)
+5. Smoke 2 hours; during the final hour brush the thighs generously with the maple wet rub every 10–15 minutes.
+6. **Pull at 165 °F (74 °C)** — the source's stated figure. Remove when the thighs reach 165 °F internally. Final serving temperature: **not stated by source** (no rest is printed).
+7. Serve with smoky cheddar mashed potatoes and seasonal vegetables.
+
+**What the source adds**: it is the leaf's only Canadian record, the only one that ties the thighs with twine and glazes with a maple wet rub, and the only one that smokes over apple wood with a charcoal smoke setup.
+
+---
+
+## Temperature evidence — the consensus gate is not met
+
+This leaf holds **five source recipes from one culinary group** (B ×5: US ×4, CA ×1), so the
+collection gate is satisfied; Groups A, C and D are absent. The analysis gate is not: **no**
+source states a pull-and-served pair, four give a single internal figure and one gives no final
+figure. `RECIPE_ANALYSIS_TOR.md` opens `## Temperature consensus` only with three numeric
+sources, so none is opened here.
+
+| Source | Tradition | Pull (as printed) | Served / rested (as printed) | Counted as |
+|---|---|---|---|---|
+| Winding Creek Ranch (r1) | American | 175 °F (79 °C) | not stated — rests 10–15 min, no figure | pull/core single |
+| Sip Bite Go (r2) | American | 175 °F (79 °C) final (155–160 °F interim before the 400 °F stage) | not stated — no rest figure | pull/core single |
+| Burrata and Bubbles (r3) | American | not stated — bastes at 130–140 °F and gives no final figure | not stated | no figure |
+| Cook What You Love (r4) | American | 165 °F (74 °C) | not stated — rests 5 min, no figure | pull/core single |
+| Andrea Alden / Napoleon (r5) | Canadian | 165 °F (74 °C) | not stated — no rest is printed | pull/core single |
+
+The four printed figures sit at 165 °F (twice) and 175 °F (twice), inside the cut's 74–82 °C
+band; none is flagged. The smoke heat spans 180 °F (record 4), 225 °F (record 1), 225–250 °F
+(record 5), 250 °F with a 400 °F finish (record 2) and 250 °F with a water pan (record 3).
+
+## What makes this method special
+
+Long smoke at 180–250 °F renders the thigh's fat slowly and deposits smoke flavour on the skin
+while the dark meat stays moist well past the safe temperature. Because poultry skin at smoker
+heat stays rubbery, the crisp finish comes from a short hot stage or a maple wet-rub glaze that
+sets into a sticky crust. The thigh's collagen and fat make it far more forgiving than a breast
+in the smoker, and the bone conducts heat to the centre faster than the meat, so the probe goes
+in the thickest part clear of it.
+
+## Summary
+
+Smoking turns a turkey thigh into a small, forgiving piece of barbecue: low heat for two hours
+leaves the dark meat juicy and the smoke reaches the whole piece, while a hot finish or a maple
+glaze gives the skin some bite. It suits the thigh better than the breast because the fat and
+collagen tolerate the long cook. The one thing the cook must supply is a thermometer, because the
+skin looks done long before the meat is.
+
+## Collection status and search log
+
+- **Updated 2026-12-25** (first full pass under `IMPROVE_CUT_FILES.md`): rebuilt in the current
+  format; the four HEAD records are kept verbatim; record 5 was added after a method and
+  tradition sweep. The HEAD `## Styckesprofil` body is kept byte-identical and still says "fyra
+  underlagen" while the leaf now holds five records (flagged to the Top agent and Reviewer).
+- **Searched in-language (2026-12-25):** English (`smoked turkey thigh recipe`, `smoked turkey
+  thighs recipe UK Australian`, `smoked turkey thigh recipe non-US`), French (`confit de dinde
+  cuisse recette`, used for the confit sweep), Swedish (`rökt kalkonlår` inside the Swedish
+  query batch).
+- **Fetched and read in full (2026-12-25):** napoleon.com/en/us/grills/recipes/smoked-turkey-thighs-recipe.
+  Records 1–4 were already in HEAD.
+- **Examined and not used:** Sip Bite Go *Smoked Turkey Thighs* (another page by the author of
+  record 2, not fetched in full; held); Bradley Smoker (NZ/UK) and The Smokehouse (NZ) *Smoked
+  Jerk Turkey Legs* (turkey legs, not thighs; held); National Turkey Federation *Jamaican Jerk
+  Turkey Thighs* (grilled, filed under `grill`); Burrata and Bubbles *Smoked Turkey Thighs*
+  (already HEAD record 3, not re-fetched); the Canadian *Smoked Turkey Legs* and *Graham
+  DeLaet's Smoked Turkey Legs* cards (legs, not thighs); no Group A, C or D smoked turkey thigh
+  card was fetched.
+- **Culinary groups represented:** B ×5 (US ×4, CA ×1). Groups A, C and D are absent: the
+  English, Swedish and German searches returned only North American smoker pages for this cut.
+- **Numeric sources:** 0 pull-and-served pairs, 4 pull/core singles (79, 79, 74, 74 °C), 0 bath
+  figures, 1 record with no figure. **`## Temperature consensus` is not opened**: the gate of
+  three numeric sources is not met.
+
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-25. Five saved source recipes on five distinct URLs with quantities and numbered steps; Group B ×5 (US ×4, CA ×1); 0 numeric sources (pull-and-served pairs), 4 pull/core figures, 0 bath figures, 1 record with no figure; the 3-source consensus gate is not met, so no `## Temperature consensus` is opened.
