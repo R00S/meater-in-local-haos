@@ -6,8 +6,22 @@ name: Eggplant / Aubergine × Oven Roast
 category: vegetables
 meat: eggplant
 cut_type: Eggplant
+culinary_groups: [A, B, C, D]
 -->
 # Eggplant × Oven Roast — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — updated 2026-12-27
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `vegetables` |
+| Cut type folder | `eggplant/` |
+| Cut slug | `eggplant` |
+| Method slug | `oven_roast` |
+| File | `eggplant-oven_roast.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/vegetables/eggplant/eggplant-oven_roast.md` |
 
 ## Cut profile
 Eggplant (*Solanum melongena*) oven-roasted develops rich, caramelised surfaces across the cut faces of slices, halves, or cubes, while the interior transitions from dense and spongy to silky and almost melting. Unlike pan-frying, the dry oven heat draws moisture outward without submersion in oil, producing a less greasy result; the sacrifice is a slower and less intense browning than stovetop contact. The technique suits whole eggplants destined for mashing (baked at 200–220 °C until skin chars and flesh collapses), thick slices or halves (roasted at 200–220 °C cut-face-down on an oiled sheet pan), and cubes or batons (tossed in oil and roasted at 220 °C until deeply golden). A MEATER probe inserted into the thickest part of the flesh monitors the interior: the target for slices or cubes is 85–90 °C (185–194 °F); for a whole eggplant intended for mashing, 90–95 °C is the pull point. Carryover is minimal for vegetables at this degree of doneness.
@@ -20,6 +34,7 @@ Ugnsrostad aubergine får rika, karamelliserade ytor på skivornas, halvornas el
 
 ### 1. 好吃到连皮都不剩的烤茄子 (Chinese Oven Roasted Eggplant with Garlic-Cumin Sauce) (inspired by 小麦芽15)
 **Inspired by**: Home cook "小麦芽15" (Xiaomaiya15), Xiachufang.com (China's largest recipe platform); https://m.xiachufang.com/recipe/104415647/ (fetched 2026-04-24, language: Chinese — ingredients and method translated below).
+**Tradition**: Chinese home cooking — whole aubergines roasted at 200 °C, split open and topped with a garlic, cumin and oyster-sauce mixture, then returned to the oven (*kǎo qiézi*) — **Culinary Group A** (Chinese).
 **Serves**: 2–3 · **Prep**: 10 min · **Cook**: 25 min · **Rest**: 3 min
 
 **Ingredients** *(translated from Chinese)*
@@ -48,6 +63,7 @@ Ugnsrostad aubergine får rika, karamelliserade ytor på skivornas, halvornas el
 
 ### 2. Baingan Bharta — Oven Method (inspired by Swasthi Shreekanth)
 **Inspired by**: Swasthi Shreekanth, IndianHealthyRecipes.com; https://www.indianhealthyrecipes.com/baingan-bharta/ (fetched 2026-04-24).
+**Tradition**: Indian home cooking — aubergine halves stuffed with garlic and chillies, broiled until charred and soft, then mashed into a spiced tomato masala (*baingan bharta*) — **Culinary Group A** (Indian).
 **Serves**: 3–4 · **Prep**: 10 min · **Cook**: 16–20 min broil + 12 min masala · **Rest**: 5 min (cooling)
 
 **Ingredients**
@@ -71,6 +87,7 @@ Ugnsrostad aubergine får rika, karamelliserade ytor på skivornas, halvornas el
 
 ### 3. Patlıcan Kizartması (inspired by Claudia Roden)
 **Inspired by**: Claudia Roden, *Arabesque: A Taste of Morocco, Turkey and Lebanon* (Alfred A. Knopf, 2005)
+**Tradition**: Turkish home cooking (recorded by Claudia Roden) — salted aubergine rounds roasted in the oven and served with a spiced tomato sauce and crumbled white cheese (*patlıcan kızartması*) — **Culinary Group C** (Turkish).
 **Serves**: 4 · **Prep**: 20 min (+ 30 min salting) · **Cook**: 25–30 min · **Rest**: 5 min
 
 **Ingredients**
@@ -99,6 +116,7 @@ Ugnsrostad aubergine får rika, karamelliserade ytor på skivornas, halvornas el
 
 ### 4. Melanzane al Forno con Aglio e Prezzemolo (inspired by Marcella Hazan)
 **Inspired by**: Marcella Hazan, *Essentials of Classic Italian Cooking* (Alfred A. Knopf, 1992)
+**Tradition**: Italian home cooking — salted aubergine rounds roasted in a hot oven with olive oil and finished with garlic and parsley (*melanzane al forno con aglio e prezzemolo*) — **Culinary Group B** (Italian).
 **Serves**: 4 · **Prep**: 15 min (+ 30 min salting) · **Cook**: 20–25 min · **Rest**: 5 min
 
 **Ingredients**
@@ -121,13 +139,78 @@ Ugnsrostad aubergine får rika, karamelliserade ytor på skivornas, halvornas el
 
 ---
 
-## Tree position
+### 5. Ugnsrostad aubergine (Joel Åhlin, Harald Wachtmeister & Jason Diakité, Koket.se / Nyhetsmorgon, Swedish)
 
-| Field | Value |
-|-------|-------|
-| Category | `vegetables` |
-| Cut type folder | `eggplant/` |
-| Cut slug | `eggplant` |
-| Method slug | `oven_roast` |
-| File | `eggplant-oven_roast.md` |
-| Full path | `docs/recipe_research/vegetables/eggplant/eggplant-oven_roast.md` |
+**Inspired by**: Joel Åhlin, Harald Wachtmeister and Jason Diakité, Koket.se (TV4 "Nyhetsmorgon"), "Ugnsrostad aubergine" (aubergine wedges turned in olive oil and roasted at 220 °C until evenly coloured); https://www.koket.se/ugnsrostad-aubergine (no publication date shown on the page; fetched 2026-12-27).
+**Tradition**: Swedish home cooking — aubergine wedges turned in olive oil and roasted at 220 °C (200 °C fan) until deep, even colour and salted at the end — **Culinary Group D** (Swedish).
+**Serves**: 4 · **Prep**: not stated · **Cook**: about 17 min · **Rest**: none stated
+
+**Temperature guidance** (as the source states it):
+- **Probe step: the source prints none.** **Pull temperature: not stated by source** (cue: roast 12 minutes, vent the steam, then roast about 5 minutes more until the wedges have a nice even colour).
+- Final serving temperature: **not stated by source** (salt well and serve).
+
+**Ingredients**
+- 1 aubergine
+- About 1 dl olive oil
+- Salt
+
+**Method**
+1. Set the oven to 220 °C; a good fan oven needs 200 °C.
+2. Cut the aubergine lengthwise, then into lengthwise wedges — eight long wedges in total.
+3. Pour the olive oil onto a baking tray and turn the wedges one at a time in the oil.
+5. Place the wedges skin-side down on the tray. Put them in the oven for 12 minutes, then release the steam quickly by opening the oven door for two seconds. *(Step numbering follows the source, which skips 4.)*
+6. Continue roasting until the pieces have a nice, even colour, about 5 minutes more. **Probe step: the source prints none.** **Pull temperature: not stated by source** (cue: even colour after about 17 minutes at 220 °C). Take out, salt well and serve. Final serving temperature: **not stated by source**.
+
+**What the source adds**: it is the leaf's only Group D record and its only Swedish card; it roasts aubergine wedges skin-side down at 220 °C (200 °C fan) for 12 + about 5 minutes with a quick steam release, and prints no internal temperature. The recipe uses only three ingredients and the source's step list skips number 4.
+
+---
+
+## Temperature evidence
+
+The leaf holds five records on five distinct citations: records 1–4 are HEAD records kept verbatim (each with one added `**Tradition**` line), record 5 was fetched on 2026-12-27.
+
+| Source | Tradition | Pull (as printed) | Served / rested (as printed) | Counted as |
+|---|---|---|---|---|
+| 小麦芽15 / Xiachufang (r1, HEAD) | Chinese | 88–92 °C (190–198 °F) | 88–92 °C / 190–198 °F | numeric pair |
+| Swasthi Shreekanth (r2, HEAD) | Indian | 88–92 °C (190–198 °F) | 75–80 °C / 167–176 °F | numeric pair |
+| Claudia Roden (r3, HEAD) | Turkish | 86–90 °C (187–194 °F) | 86–90 °C / 187–194 °F | numeric pair |
+| Marcella Hazan (r4, HEAD) | Italian | 85–88 °C (185–190 °F) | 85–88 °C / 185–190 °F | numeric pair |
+| Joel Åhlin et al. (r5) | Swedish | not stated by source | not stated by source | medium figure (oven 220 °C / 200 °C fan) |
+
+**Numeric sources: 4** (records 1–4, each printing a pull figure and a numeric serving figure). **Pull-only comparator: 0.** **Medium figure: 1** (r5, oven 220 °C / 200 °C fan). **No figure: 0.** The 3-source gate is met, so the consensus below rests on records 1–4; r5 is a medium comparator and is excluded from the range.
+
+**Convention and ceiling.** The cut's HEAD `doneness` blocks are kept byte-identical: `tender` (target 95 °C / 203 °F, band 90–100 °C / 195–212 °F, `usda_safe: true`, `recommended: true`) and `charred` (target 200 °C / 390 °F, band 175–230 °C / 350–450 °F, `usda_safe: true`). The cut's highest declared ceiling is 230 °C (the `charred` band). The four printed probe figures (85–92 °C) sit below the `tender` 100 °C ceiling; the highest, 92 °C (r1, r2), is 8 °C below it, and the lowest, 85 °C (r4), sits 5 °C under the `tender` 90 °C floor. The one medium setting, r5's 220 °C oven (200 °C fan), sits inside the declared `charred` band (175–230 °C) and is an oven air setting, not a probe reading; it is not above the ceiling, so **no record is flagged**. No regulator (USDA or Livsmedelsverket) sets an internal-temperature safety floor for eggplant; the `usda_safe` flag on the bands is the HEAD value. **Flagged records: 0.**
+
+## Temperature consensus
+
+| Tradition | Preferred doneness name | Pull temp | Final serving temp |
+|-----------|------------------------|-----------|--------------------|
+| Chinese (r1, HEAD) | tender (soft through the skin, garlicky-cumin) | 88–92 °C / 190–198 °F | 88–92 °C / 190–198 °F |
+| Indian (r2, HEAD) | tender (fork-soft, smoky mash) | 88–92 °C / 190–198 °F | 75–80 °C / 167–176 °F |
+| Turkish (r3, HEAD) | tender (golden, soft, yielding) | 86–90 °C / 187–194 °F | 86–90 °C / 187–194 °F |
+| Italian (r4, HEAD) | tender (yielding and caramelised, never collapsing) | 85–88 °C / 185–190 °F | 85–88 °C / 185–190 °F |
+
+Four numeric sources run from **85 °C to 92 °C** pull temperature (r1 and r2 at 88–92 °C, r3 at 86–90 °C, r4 at 85–88 °C). Mapped to the cut's `KCE:CUT` block, all four aim at the `tender` level (band 90–100 °C, target 95 °C, `recommended: true`): the figures sit 3–10 °C under the 95 °C target, and 85–88 °C sits just under the band's 90 °C floor, because oven-roasted aubergine is taken to the point where the flesh is yielding and the cut faces caramelise, not to boiling. The Chinese and Indian recipes, which mash or split the whole aubergine, pull slightly higher (88–92 °C) than the Italian rounds (85–88 °C). The broadest common use is the **tender** key — the cut's own `recommended: true` level — with no strong tradition outside it. The medium comparator (r5, 220 °C oven setting, no probe figure) is excluded from this range.
+
+### Non-numeric comparator
+
+- **r5, Joel Åhlin et al. (Swedish)**: no inner figure; medium oven setting 220 °C (200 °C fan). Cue: roast wedges skin-side down 12 minutes, vent steam, then roast about 5 minutes more until evenly coloured.
+
+### What makes this method special
+
+The oven roasts aubergine without the direct contact of a pan or flame: the dry air pulls moisture from the cut faces so they caramelise, while the interior steams in its own moisture. The four numeric cards cover whole split aubergines with a garlic sauce, broiled halves for baingan bharta, salted rounds with a spiced tomato sauce, and garlic-parsley rounds, plus a Swedish wedge roast. A probe in the thickest flesh shows the interior when the faces are browned; the method suits both mashed and intact textures, depending on how far the cook takes it.
+
+## Summary
+
+Oven-roasting aubergine gives a caramelised surface and a silky interior in 20–30 minutes at 200–220 °C. The fetched recipes roast whole aubergines for mashing or splitting, broil halves, and roast salted rounds with tomato sauce or garlic and parsley, and a Swedish card adds plain oiled wedges at 220 °C. The four numeric HEAD records pull at 85–92 °C and serve at 75–92 °C or room temperature; the new Swedish card prints no core temperature and judges by even colour.
+
+## Collection status and search log
+
+- **Rebuilt 2026-12-27** from the HEAD leaf: records 1–4 kept verbatim (each with one added `**Tradition**` line); the HEAD `## Cut profile` and `## Styckesprofil` are byte-identical; the Tree position table path is corrected from `docs/recipe_research/` to the current recipes tree; `culinary_groups: [A, B, C, D]` added; one new fetched record added (r5 Swedish, Group D) to fill the missing Group D; **`## Temperature consensus` opened** because four HEAD records are numeric sources on the 3-source gate (range 85–92 °C).
+- **Culinary-group coverage:** A ×2 (Chinese, Indian), B ×1 (Italian), C ×1 (Turkish), D ×1 (Swedish). All four groups A–D are covered. No record declared outside A–D.
+- **Searched in-language (2026-12-27):** Swedish (*ugnrostad aubergine recept*, *aubergine i ugn*), Danish (*aubergine i ugn opskrift*), Polish (*pieczona bakłażan przepis autorka*).
+- **Fetched and read in full (2026-12-27):** koket.se/ugnsrostad-aubergine.
+- **Examined and not used:** swedeats.se *Aubergine i Ugn Recept* (no named author byline); ekoladan.se *Ugnsstekt aubergine med linssallad* and *Aubergine på smördeg* (Ingela Persson, Swedish — held; the koket.se card was chosen); ica.se *Rostad aubergine* (ICA "Söndagspreppen" editorial, no named author); arstiderna.com *Aubergine i ugn* (site card, no named author); nutrilett.se *Grillad aubergine* (oven grill function, held); madensverden.dk *Grillet aubergine med feta* (Rakel Seneca — oven-baked 35 min, held; the koket.se card was chosen); tine.no *Ovnsbakt aubergine med hvit geitost og beter* (Tine brand card with other vegetables — rejected); veganhotstuff.com *Roasted aubergine slices* (site card, no named author); recipetineats.com *Oven Roasted Eggplant* (RecipeTin Eats — Australian, Group B, held; the leaf already has B and needed D).
+- **Numeric sources:** 4 numeric pairs (r1–r4, gate met), 0 pull-only, 1 medium figure (r5, 220 °C oven setting inside the declared `charred` band, not flagged), 0 no figure. **`## Temperature consensus` is opened** (range 85–92 °C). **Flagged records: 0.**
+
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-27. Five saved source recipes on five distinct citations; four HEAD records kept verbatim with one added `**Tradition**` line each; one new fetched record with full URL and fetch date; groups A ×2, B ×1, C ×1, D ×1; 4 numeric sources (gate met), 1 medium comparator (not flagged); consensus opened.
