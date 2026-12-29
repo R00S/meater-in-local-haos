@@ -42,8 +42,8 @@ The ball and socket side is strict; inside each role the work follows the pull.
 
 | Edge | Rule inputs | Artifact in | Artifact out | Contract |
 |---|---|---|---|---|
-| Roos and Buffy | `USE_CASES.md`, template | request | use-case file | Each UC names device and medium; date and status agreed; user terms |
-| Buffy to Planner | role file, ritual file, `USE_CASES.md`, template | use-case file, review file, branch build, branch timeline file | spec, branch timeline file | Tests per UC with device and method; locked UCs untouched; branch timeline line each round |
+| Roos and Buffy | use case format in `framework/roles/roos.md` and `framework/roles/orchestrator.md` | request | use-case file | Each UC names device and medium; date and status agreed; user terms |
+| Buffy to Planner | role file, ritual file, use case format in `framework/roles/roos.md` and `framework/roles/orchestrator.md` | use-case file, review file, branch build, branch timeline file | spec, branch timeline file | Tests per UC with device and method; locked UCs untouched; branch timeline line each round |
 | Buffy to Coder | role file, ritual file | spec, use-case file, review file, test protocol, branch timeline file | branch build, evidence, branch timeline file | Builds every UC; unit tests; upstream rule; no device names or ids; branch timeline line each round |
 | Buffy to Debugger | role file, ritual file | use-case file, spec, review file, test protocol, branch build, branch timeline file | cause report, branch timeline file | Bug reproduced; causes tested; ruled out stated; every attempt in branch timeline |
 | Buffy to Reviewer | role file, ritual file | use-case file, spec, branch build, branch timeline file | test protocol, review file | Every UC tested on named device and method; evidence; upstream scan; FAIL names spec or build error; new agent per FAIL; 20-round stop |
@@ -53,7 +53,7 @@ The ball and socket side is strict; inside each role the work follows the pull.
 
 A. **Request.** Roos reports a bug or asks for a feature.
 
-B. **Use cases.** Buffy proposes use cases (UC) in one file per feature, for example `tcl-voice/use-cases.md`, following `USE_CASES.md` and `templates/use-case-template.md`.
+B. **Use cases.** Buffy proposes use cases (UC) in one file per feature, for example `tcl-voice/use-cases.md`, following the use case format in `framework/roles/roos.md` and `framework/roles/orchestrator.md`.
 
 C. **Agreement.** Roos and Buffy discuss the use cases until they agree. The file gets a date and status `agreed`.
 
@@ -74,13 +74,13 @@ Roos -> request -> Buffy and Roos -> agreed use-case file -> Planner -> spec -> 
 ## Gates
 
 - Use cases are written and agreed before any coding starts.
-- Reported bug rule: see `USE_CASES.md` section Reported bugs.
+- Reported bug rule: see the use case format in `framework/roles/roos.md` and `framework/roles/orchestrator.md`.
 - Bring work back to Roos when a decision is truly his: money, access, his taste, a new device, or a change to agreed use cases.
 - Every UC must name the device and the medium, for example "on the kitchen tablet, by voice". A text-pipeline test only counts when the UC explicitly is about text.
 - Any change to a shared automation, script or integration needs a regression UC for the other devices it serves. A fix for one device must not silently break another.
 - Every UC must have its own tests.
 - Test descriptions and the test protocol are saved with the work (for example `test-protocol-<feature>.md` next to the spec and use cases). Buffy and the next Planner and Coder iteration can read them directly.
-- Essential Outline rule: see `USE_CASES.md` section Role split.
+- Essential Outline rule: see the use case format in `framework/roles/roos.md` and `framework/roles/orchestrator.md`.
 - Upstream-ready code rules: see `BUILD_LOOP.md` section Upstream-ready code.
 - Use cases are locked once agreed; the shared rule is in `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.2.
 - The build review file save place is open in Topic 58.

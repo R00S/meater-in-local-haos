@@ -2,7 +2,7 @@
 
 ## Kitchen Cooking Engine – Use Case Document
 
-This document captures real-world use cases derived from project discussions. Each use case represents a scenario the system should support.
+The use case format lives in `framework/roles/roos.md` and `framework/roles/orchestrator.md` in `R00S/buffy-partnership`. This file holds the agreed KCE use cases only.
 
 ---
 
