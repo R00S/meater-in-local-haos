@@ -8,9 +8,11 @@ The KCE bug-fix flow, built only from what the KCE repo records. Where the repo 
 
 ## Roles used
 
-No KCE role file records a bug-fix role. There is no KCE file that assigns bug fixing to a named agent or a Debugger role.
+No KCE role file records a bug-fix role. No KCE file records a Debugger role or a debug step, and no KCE file assigns bug fixing to a named agent.
 
-Open: Does KCE use a Debugger role, and when does a bug go to it?
+Open: Does KCE use a Debugger role, and when does a bug go to it? The Open item under Debugger use is the same item.
+
+Recommendation for Roos: Use the branch timeline as the debug step: record each discovery and failed attempt there, and hand the bug to a fresh agent when the cause is still unclear. Add a Debugger role only if that step fails.
 
 Role additions: none. The ritual uses no KCE role, so it has no role addition files.
 
@@ -59,7 +61,11 @@ The ball and socket side is strict; inside each role the work follows the pull.
 
 Open: What must a bug report contain before work starts, and who decides whether it is accepted?
 
+Recommendation for Roos: Treat the issue checklist above as the entry gate: version, steps, expected vs actual, and console output or workflow run URL. Let the owner (Roos) accept the issue.
+
 Open: How are bug reports triaged or prioritised? No KCE file records a triage or priority rule.
+
+Recommendation for Roos: Work issues in the order filed unless Roos marks one urgent, and record the chosen issue number in the branch timeline.
 
 ### 3. Find the cause
 
@@ -71,6 +77,8 @@ Open: How are bug reports triaged or prioritised? No KCE file records a triage o
 - Record each discovery, failed attempt and implemented fix in the branch timeline (`.github/copilot-instructions.md:53`).
 
 Open: What evidence must a root-cause record contain, and when is a bug's cause considered found? KCE records the branch timeline root-cause sections and the source-reading rules above, but no separate evidence bar.
+
+Recommendation for Roos: Require the branch timeline to name the source file, the faulty line and the reproduction, and treat the cause as found when that source explains the reported symptom.
 
 ### 4. Fix the source of truth
 
@@ -90,7 +98,11 @@ Open: What evidence must a root-cause record contain, and when is a bug's cause 
 
 Open: Must a bug fix add a new test or regression test? No KCE file records that rule.
 
+Recommendation for Roos: Add one regression test under `tests/` for each bug fix, or state in the branch timeline why a test is not practical.
+
 Open: Which device, probe or Home Assistant setup must a bug fix be tested on before release? KCE records the owner's HAOS verification steps and manual user testing via HACS, but no per-bug test-target rule.
+
+Recommendation for Roos: Test every integration bug on the owner's HAOS instance, and name in the branch timeline the probe and the device from the bug report.
 
 ### 6. Version bump and branch record
 
@@ -114,9 +126,7 @@ Reporter -> bug report -> bug-fix agent (role Open) -> branch timeline file, sou
 
 ## Debugger use
 
-No KCE file records a Debugger role, a Debugger handoff or a rule for when to call one.
-
-Open: Does KCE use a Debugger role, and if so, when does a bug go to it?
+Same item as the Open item in Roles used (line 13). No KCE file records a Debugger role, a Debugger handoff or a rule for when to call one.
 
 The closest recorded practice is the branch-timeline rule that prevents debug loops (`.github/copilot-instructions.md:50-54`) and the root-cause record in the branch timeline (`docs/fix-issue-85-0.7.0.x.md:7-10`).
 
