@@ -6,11 +6,14 @@ name: Button/Cremini Mushrooms × Sauté
 category: vegetables
 meat: mushrooms
 cut_type: Mushrooms
+culinary_groups: [A, B, C, D]
 rest_time_min: 0
 rest_time_max: 1
 carryover_temp_c: 1
 -->
 # Button Mushrooms × Saute — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — updated 2026-12-29
 
 ## Tree position
 
@@ -35,6 +38,7 @@ Champinjonen är en svampkropp och ingen muskel: cellerna har kitin i väggarna 
 
 ### 1. ICA (Buffé 1/2020) — Vitlöksstekta champinjoner (Swedish)
 **Inspired by**: ICA, "Vitlöksstekta champinjoner", Buffé nr 1, 2020; https://www.ica.se/recept/vitloksstekta-champinjoner-726436 (fetched 2026-12-06, HTTP 200)
+**Tradition**: Swedish home cooking — mushrooms fried hard in oil, then finished with butter, garlic and a little soy — **Culinary Group D** (Swedish).
 **Serves**: 8 (as a prepped component) · **Prep**: 5 min · **Cook**: 7–12 min · **Rest**: none
 
 *The Swedish home-kitchen version: oil first for heat, butter and garlic only once the colour is there, and a teaspoon of soy for salt — a preparation for the week rather than a finished dish.*
@@ -58,6 +62,7 @@ Champinjonen är en svampkropp och ingen muskel: cellerna har kitin i väggarna 
 
 ### 2. GialloZafferano — Funghi trifolati (Italian)
 **Inspired by**: GialloZafferano, "Funghi trifolati"; https://ricette.giallozafferano.it/Funghi-trifolati.html (fetched 2026-12-06, HTTP 200)
+**Tradition**: Italian home cooking — mushrooms trifolati with garlic, parsley, butter and oil — **Culinary Group B** (Italian).
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 5 min · **Rest**: none
 
 *The Piedmontese treatment: butter and oil together, garlic halved rather than chopped, the firmest mushrooms in first, and a total cooking time of about five minutes — the source warns that longer turns them into "una specie di poltiglia".*
@@ -82,6 +87,7 @@ Champinjonen är en svampkropp och ingen muskel: cellerna har kitin i väggarna 
 
 ### 3. Green Bowl 2 Soul — Mushroom pepper fry, Kerala style (Indian, South Indian)
 **Inspired by**: Green Bowl 2 Soul, "Mushroom pepper fry – Kerala style"; https://greenbowl2soul.com/kerala-style-pepper-mushroom (fetched 2026-12-06, HTTP 200)
+**Tradition**: South Indian home cooking — Kerala-style mushroom pepper fry with fennel, curry leaves and crushed pepper — **Culinary Group A** (Indian, South Indian).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 20 min · **Rest**: none
 
 *A Kerala pepper fry built on the masala logic of pepper chicken: fennel and curry leaves first, crushed peppercorns and coriander on the mushrooms, and a high flame until the water they release has gone — the leaf's only Group A source.*
@@ -114,6 +120,7 @@ Champinjonen är en svampkropp och ingen muskel: cellerna har kitin i väggarna 
 
 ### 4. The Hairy Bikers — Garlic mushrooms (British)
 **Inspired by**: The Hairy Bikers, "Garlic mushrooms", BBC Food, from *Hairy Bikers' Mediterranean Adventure*; https://www.bbc.co.uk/food/recipes/garlic_mushrooms_with_91490 (fetched 2026-12-06, HTTP 200)
+**Tradition**: British pub cooking — garlic mushrooms fried hard and finished with sherry vinegar — **Culinary Group B** (British).
 **Serves**: 6 · **Prep**: under 30 min · **Cook**: 10–30 min · **Rest**: none
 
 *The British pub treatment: garlic fried in the oil first, the mushrooms then added at the highest heat the pan has — the source's own test of the pan is that they give out no liquid at all — and sherry vinegar to finish.*
@@ -139,72 +146,75 @@ Champinjonen är en svampkropp och ingen muskel: cellerna har kitin i väggarna 
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+---
 
-This leaf holds **4 source recipes from four national traditions** (Swedish, Italian, South Indian,
-British) covering **three culinary groups** (A, B, D), so the collection gate is satisfied. The
-analysis gate is not: a numeric source must state both a pull temperature and a numeric final
-serving temperature, and **not one of the four states either**. All four finish on a colour or a
-dry pan, which is how this food is actually cooked — a mushroom is mostly water and has no core
-temperature worth quoting.
+### 5. Mantar Sote (Selin Hıdır, Lezzet, Turkish)
+
+**Inspired by**: Selin Hıdır, Lezzet, "Mantar Sote Tarifi" (cultivated button mushrooms sautéed with onion, green and kapya pepper, garlic and tomato paste); https://www.lezzet.com.tr/yemek-tarifleri/sebze-yemekleri/diger-sebze-yemekleri/mantar-sote-tarifi (page updated 26 November 2026; fetched 2026-12-29).
+**Tradition**: Turkish home cooking — button mushrooms sautéed with onion, peppers, garlic and tomato paste until their own water has evaporated — **Culinary Group C** (Turkish).
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 20 min
+
+**Temperature guidance** (as the source states it):
+- **Probe step: the source prints none.** **Pull temperature: not stated by source** (cue: cook the mushrooms over medium heat until they release their water and it evaporates, then 5–7 minutes more with the tomato).
+- Final serving temperature: **not stated by source** (served hot with chopped parsley).
+
+**Ingredients**
+- 300–400 g cultivated button mushrooms (*kültür mantarı*), roughly chopped
+- 1 onion, finely chopped
+- 1 tbsp liquid oil
+- 1 tbsp butter
+- 1 large tomato, chopped or grated
+- 1 green pepper, chopped
+- 1 kapya pepper (optional), chopped
+- 2–3 garlic cloves, crushed
+- 1 tbsp tomato or pepper paste (*salça*)
+- 1 tsp salt
+- ½ tsp pul biber
+- A pinch of black pepper
+- A pinch of chopped parsley, to serve
+
+**Method**
+1. Heat the oil and butter together in a medium pan.
+2. Add the onion and chopped peppers and sauté for 2–3 minutes until the onion is translucent.
+3. Add the crushed garlic and the paste and fry for about 1 minute, until the raw smell of the paste has gone.
+4. Add the chopped mushrooms and cook over medium heat until they release their own water and it evaporates. **Probe step: the source prints none.** **Pull temperature: not stated by source** (cue: the water the mushrooms release has cooked away).
+5. Add the chopped tomato, season with salt, pul biber and black pepper, and cook for 5–7 minutes more, stirring.
+6. Take off the heat, scatter with chopped parsley and serve hot. Final serving temperature: **not stated by source**.
+
+**What the source adds**: it is the leaf's only Group C record and a named Turkish food writer's card; it waits for the mushrooms' own water to evaporate before the tomato goes in, the same water rule the Swedish and British cards state. It prints no internal temperature and no degree.
+
+---
+
+## Temperature evidence
+
+The leaf holds five records: four HEAD records on four distinct URLs and one new record fetched 2026-12-29. No record prints an internal temperature or any degree.
 
 | Source | Tradition (group) | Heat | Time given | Pull stated | Final temperature |
 |--------|-------------------|------|-----------|-------------|-------------------|
-| ICA | Swedish (D) | medium-high, then lowered | 5–10 min + about 2 min | not stated | not stated |
-| GialloZafferano | Italian (B) | high flame throughout | 5 min total | not stated | not stated |
-| Green Bowl 2 Soul | South Indian (A) | medium, then high | 20 min | not stated | not stated |
-| Hairy Bikers | British (B) | high | 10–30 min | not stated | not stated |
+| ICA (HEAD r1) | Swedish (D) | medium-high, then lowered | 5–10 min + about 2 min | not stated | not stated |
+| GialloZafferano (HEAD r2) | Italian (B) | high flame throughout | 5 min total | not stated | not stated |
+| Green Bowl 2 Soul (HEAD r3) | South Indian (A) | medium, then high | 20 min | not stated | not stated |
+| Hairy Bikers (HEAD r4) | British (B) | high | 10–30 min | not stated | not stated |
+| Selin Hıdır (r5) | Turkish (C) | medium | 20 min total | not stated | not stated |
 
-The real disagreement in the leaf is the pan, not a degree: the Italian card insists on a total of
-five minutes over a high flame so the slices keep their shape, the Swedish one gives the mushrooms
-five to ten minutes at medium-high before the butter goes in, and the British one treats any liquid
-in the pan as a fault to be cooked away. The South Indian source is the one that deliberately lets
-the mushrooms sit in their own juices for a while before the water is driven off, because the spices
-need that moisture to coat them.
+**Numeric sources: 0. Pull-only comparator: 0. Medium figures: 0. No figure: 5.** The 3-source consensus gate is not met because there are no numeric probe sources, so the leaf has no `## Temperature consensus` table.
+
+**Convention and ceiling.** The cut's HEAD `doneness` block is kept byte-identical: `caramelized` (target 160 °C / 320 °F, band 150–175 °C / 300–350 °F, `usda_safe: true`). The cut's highest declared ceiling is 175 °C. No record prints a probe figure or a medium degree. No regulator sets an internal-temperature safety floor for button mushrooms; the `usda_safe` flag on the band is the HEAD value. **Flagged records: 0.**
 
 ## What makes this method special
 
-Sautéing is conduction through a hot metal face plus whatever fat sits between the two, and its
-whole value on this cut is speed of water removal: the pan floor is far hotter than an oven's air,
-so the water that leaves the cells is flashed off instead of accumulating, and the surface can then
-carry on past the boiling point of water into browning. That is a physical threshold, not a
-preference — the same mushroom in the same fat at a lower heat spends its time boiling in its own
-juice and never browns. The fat does a second job: it dissolves the flavour compounds that browning
-creates and carries them back onto the surface, and it supplies the richness the mushroom does not
-have. Acid at the end is the third lever, cutting the fat and lifting the savoury notes that the
-browning produced.
+Sautéing is conduction through a hot metal face plus whatever fat sits between the two, and its whole value on this cut is speed of water removal: the pan floor is far hotter than an oven's air, so the water that leaves the cells is flashed off instead of accumulating, and the surface can then carry on past the boiling point of water into browning. The fat dissolves the flavour compounds that browning creates and supplies the richness the mushroom does not have; acid at the end cuts it. The Turkish card sits on the same rule: it lets the mushrooms cook in their own juice until the water is gone and only then adds tomato.
 
 ## Summary
 
-Sautéing gives button mushrooms a browned, firm outside and a juicy interior in minutes, and it is
-the method that makes the mushroom taste of itself rather than of the sauce it sits in. It is the
-best choice for a quick side or a component for pasta, toast or a sauce, and the worst choice for a
-cook with a small pan and a large punnet, because crowding turns the same ingredients grey and
-slippery. The cook gains speed and a crust; what is given up is the deep, even dehydration that an
-oven or an air fryer gives a whole tray at once.
+Sautéing gives button mushrooms a browned, firm outside and a juicy interior in minutes, and it is the method that makes the mushroom taste of itself rather than of the sauce it sits in. It is the best choice for a quick side or a component for pasta, toast or a sauce, and the worst choice for a cook with a small pan and a large punnet, because crowding turns the same ingredients grey and slippery. The leaf now holds five traditions (Swedish, Italian, South Indian, British, Turkish) covering all four culinary groups.
 
 ## Collection status and search log
 
-- **Rebuilt 2026-12-06.** The previous version cited four named cookbooks (Dunlop, Child, Jaffrey,
-  Ottolenghi) and gave pull temperatures of 78–85 °C that no source states; it was replaced
-  entirely rather than repaired. Every recipe above was fetched and read on 2026-12-06.
-- **Languages and terms searched**: Swedish (`stekta champinjoner`, `vitlöksstekta champinjoner`),
-  Danish (`stegte champignon`, `flødechampignon`), Polish (`pieczarki smażone`), Italian
-  (`funghi trifolati`), Turkish (`mantar sote`), Indian English and South Indian dish names
-  (`mushroom pepper fry`, `kalan milugu varuval`), English (`sauteed button mushrooms`,
-  `garlic mushrooms`).
-- **Fetched and read in full (HTTP 200, 2026-12-06)**: ica.se, ricette.giallozafferano.it,
-  greenbowl2soul.com, bbc.co.uk/food.
-- **Examined and not used**: seriouseats.com (only the article header was served, no recipe text,
-  so it is not cited), bbcgoodfood.com *Garlic mushrooms* (a second British card would break the
-  one-tradition-per-leaf rule), ica.se *Basilikastekta kastanjechampinjoner* (same tradition as the
-  ICA card already used), myfoodstory.com and kannammacooks.com (both South Indian, same tradition
-  as the Kerala source), acouplecooks.com and veenaazmanov.com (both US/English-language food
-  blogs of the same tradition as the British source).
-- **Culinary groups represented**: A (South Indian), B (Italian, British), D (Swedish). **Group C
-  is absent from this leaf** — no North African, Levantine, Arabic or Caribbean sautéed button
-  mushroom recipe was fetched; the Turkish *mantar sote* found in search is Group C and belongs in
-  this leaf on a later pass with the page read in full.
-- **Numeric sources**: 0. No `## Temperature consensus` is opened.
+- **Rebuilt 2026-12-29** in the current format; the four HEAD records from 2026-12-06 are kept verbatim with one added `**Tradition**` line and one new record added.
+- **Culinary-group coverage:** A ×1 (South Indian), B ×2 (Italian, British), C ×1 (Turkish), D ×1 (Swedish). All four groups present. `culinary_groups: [A, B, C, D]`.
+- **Searched in-language (2026-12-29):** Turkish (*mantar sote tarifi*), which returned named-author cards; Lezzet (Selin Hıdır) was fetched and used. Other Turkish results (yemek.com, leziztarifler.com, hasmantar.com, ferishtah.com) repeat the same tradition as r5 and were held.
+- **Fetched and read in full (2026-12-29):** lezzet.com.tr/yemek-tarifleri/sebze-yemekleri/diger-sebze-yemekleri/mantar-sote-tarifi.
+- **Numeric sources:** 0 numeric, 0 pull-only, 0 medium figures, 5 no figure (r1–r5). **No consensus table** (gate not met). **Flagged records: 0.**
 
-> ⚠️ **COLLECTION COMPLETE (4 sources, four national traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-29. Five saved source recipes on five distinct citations; one new record with full URL and fetch date; groups A ×1, B ×2, C ×1, D ×1; 0 numeric, 0 medium, 5 no figure, 0 flagged; no consensus table.

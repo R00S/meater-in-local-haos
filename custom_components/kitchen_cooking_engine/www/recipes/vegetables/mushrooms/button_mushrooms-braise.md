@@ -6,11 +6,14 @@ name: Button/Cremini Mushrooms × Braise
 category: vegetables
 meat: mushrooms
 cut_type: Mushrooms
+culinary_groups: [A, B, D]
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 1
 -->
 # Button Mushrooms × Braise — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — updated 2026-12-29
 
 ## Tree position
 
@@ -57,6 +60,7 @@ en grå skiva.
 
 ### 1. Akis Petretzikis (Greece) — Μανιτάρια στιφάδο (Greek)
 **Inspired by**: Άκης Πετρετζίκης, "Μανιτάρια στιφάδο", akispetretzikis.com; https://akispetretzikis.com/recipe/manitaria-stifado (fetched 2026-12-06, HTTP 200)
+**Tradition**: Greek home cooking — mushroom stifado with pearl onions, wine, tomato and warm spices — **Culinary Group B** (Greek).
 **Serves**: 4–6 · **Prep**: 15 min · **Cook**: 40 min · **Rest**: none
 
 *The Greek stifado made with cultivated champignons instead of meat: pearl onions caramelised first, the mushrooms browned after them, then wine, tomato and a spice bundle, covered and cooked low for half an hour to forty minutes. The source serves it with basmati rice and finishes the pot with a teaspoon of honey off the heat.*
@@ -94,6 +98,7 @@ en grå skiva.
 
 ### 2. Sóbors / Kapitány Beáta (Hungary) — Gombapörkölt (Hungarian)
 **Inspired by**: Kapitány Beáta, "Klasszikus gombapörkölt", Sóbors; https://sobors.hu/receptek/gombaporkolt-recept (fetched 2026-12-06, HTTP 200)
+**Tradition**: Hungarian home cooking — mushroom pörkölt with paprika, marjoram and sour cream or yoghurt — **Culinary Group B** (Hungarian).
 **Serves**: 4 · **Prep**: 15 min · **Cook**: 30 min · **Rest**: a few minutes
 
 *A vegan gombapörkölt built on the paprika-and-water logic of the Hungarian pörkölt: onions sweated, garlic and peppers in, the sliced csiperke turned through them, then paprika, marjoram and 300 ml of water under a lid for ten minutes, thickened with starch stirred into coconut yoghurt (or tejföl) and soured at the end with a teaspoon of vinegar.*
@@ -129,6 +134,7 @@ en grå skiva.
 
 ### 3. Smaki.pl / Anna Rokicka-Żuk (Poland) — Pieczarki duszone jak z PRL (Polish)
 **Inspired by**: Anna Rokicka-Żuk, "Duszone pieczarki jak z PRL", Smaki.pl; https://smaki.pl/przepisy/obiady/10984417/pieczarki-duszone-jak-z-prl-stary-przepis-na-delikatne-grzyby-w-sosie.html (fetched 2026-12-06, HTTP 200)
+**Tradition**: Polish home cooking — pieczarki duszone braised with a little water, finished with cream and egg yolk — **Culinary Group D** (Polish).
 **Serves**: 4 · **Prep**: 5 min · **Cook**: 25 min · **Rest**: none
 
 *A railway-restaurant recipe from a grandmother's notebook, and a braise in the strictest Polish sense (*duszone*): the mushrooms are not browned hard but put in with two or three tablespoons of water and cooked under a lid for about fifteen minutes, then bound with cream and egg yolk. The author's point is that cooking them in the sauce keeps their structure, which is the opposite of the high-heat school in the sauté leaf.*
@@ -153,6 +159,7 @@ en grå skiva.
 
 ### 4. Gastronom.ru / Юлия Синица (Russia) — Тушёные шампиньоны в сметане (Russian)
 **Inspired by**: Юлия Синица, "Тушеные шампиньоны в сметане", Gastronom.ru; https://www.gastronom.ru/recipe/63712/tushenye-shampinony-v-smetane (fetched 2026-12-06, HTTP 200)
+**Tradition**: Russian home cooking — mushrooms fried dry, then finished briefly in a sour-cream sauce — **Culinary Group D** (Russian).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 30 min · **Rest**: none
 
 *The Russian sour-cream braise, and the shortest one here: the source says outright that champignons need no long stewing (в продолжительном тушении шампиньоны не нуждаются), so the slices are fried dry for ten minutes, the onion follows, and the sour-cream sauce is only brought to the boil and simmered two minutes to thicken. The mushroom is cooked before the braising begins.*
@@ -180,67 +187,77 @@ en grå skiva.
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+---
 
-This leaf holds **4 source recipes from four national traditions** (Greek, Hungarian, Polish, Russian)
-covering **two culinary groups** (B, D), so the collection gate is satisfied. The analysis gate is not,
-and for the same reason as in every other leaf on this cut: a braised mushroom is judged by softness
-and by the thickness of the sauce, and not one of these four sources writes a core temperature down.
+### 5. Braised Mushrooms, Chinese-Style (Bill Leung, The Woks of Life, Chinese)
+
+**Inspired by**: Bill Leung, The Woks of Life, "Braised Mushrooms (Chinese-Style!)" (button mushrooms cooked with Shaoxing wine then braised covered in stock, oyster sauce and soy until the sauce coats them); https://thewoksoflife.com/braised-mushrooms (published 23 September 2024; updated 24 September 2024; fetched 2026-12-29).
+**Tradition**: Chinese home cooking — white button or cremini mushrooms seared with Shaoxing wine and braised under a lid in stock, oyster sauce and soy until glossy — **Culinary Group A** (Chinese).
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 25 min · **Total**: 45 min
+
+**Temperature guidance** (as the source states it):
+- **Probe step: the source prints none.** **Pull temperature: not stated by source** (cue: 5 minutes covered, then about 10 minutes uncovered until the sauce reduces and coats the mushrooms, thickened with a cornstarch slurry).
+- Final serving temperature: **not stated by source** (plated and served hot).
+
+**Ingredients**
+- 2 tbsp neutral oil (vegetable, canola or avocado oil)
+- ½ tsp minced ginger
+- 1½ tsp chopped garlic
+- 2 tbsp chopped shallots (or red onion)
+- 20 oz (about 565 g) white button or cremini mushrooms, cut in half or quarters
+- 1½ tbsp Shaoxing wine
+- 1¼ cup low-sodium vegetable stock (or mushroom or chicken stock)
+- 1 tbsp vegetarian oyster sauce (or regular oyster sauce)
+- 2 tsp soy sauce
+- ½ tsp dark soy sauce
+- 1 tsp sesame oil
+- 1 pinch sugar
+- ⅛ tsp ground white pepper
+- 1 tsp cornstarch mixed into a slurry with 2 tsp water
+- 1 scallion, chopped
+
+**Method**
+1. Heat a wok or skillet over medium heat. Add the neutral oil and swirl to coat. Add the ginger and fry for 30 seconds, then add the garlic and shallots.
+2. When the garlic and shallots are fragrant and slightly softened (about 30 seconds), add the mushrooms and toss until lightly coated. Add the Shaoxing wine and cook 2–3 minutes, stirring occasionally, until the mushrooms start to brown slightly.
+3. Stir in the stock, oyster sauce, soy sauce, dark soy sauce, sesame oil, sugar and white pepper. Bring to a simmer, cover, and cook for about **5 minutes**.
+4. Uncover and continue to cook, stirring occasionally, for another **10 minutes**, until the sauce begins to reduce and coat the mushrooms. **Probe step: the source prints none.** **Pull temperature: not stated by source** (cue: the sauce reduces and coats the mushrooms after about 5 covered + 10 uncovered minutes).
+5. Add the cornstarch slurry to thicken the sauce to your liking; turn up the heat to reduce excess liquid if desired.
+6. Toss in the chopped scallions, reserving some green portions, plate and serve garnished with the reserved scallion greens. Final serving temperature: **not stated by source**.
+
+**What the source adds**: it is the leaf's only Group A record and a named Chinese-American cookbook author's card; it sears with Shaoxing wine, then braises covered for only 5 minutes and uncovered for 10, and thickens with cornstarch so the sauce coats the mushrooms. It prints no internal temperature and no degree.
+
+---
+
+## Temperature evidence
+
+The leaf holds five records: four HEAD records on four distinct URLs and one new record fetched 2026-12-29. No record prints an internal temperature or any degree.
 
 | Source | Tradition (group) | Liquid | Mushroom in liquid | Pull stated | Final temperature |
 |--------|-------------------|--------|--------------------|-------------|-------------------|
-| Akis Petretzikis | Greek (B) | wine, chopped tomato, water, stock | 30–40 min covered, low | not stated | not stated |
-| Sóbors | Hungarian (B) | 300 ml water, yoghurt or tejföl | 10 min covered + 1 min | not stated | not stated |
-| Smaki.pl | Polish (D) | 2–3 tbsp water, cream, yolk | about 15 min covered | not stated | not stated |
-| Gastronom.ru | Russian (D) | sour cream, flour, stock | about 2 min after boiling | not stated | not stated |
+| Akis Petretzikis (HEAD r1) | Greek (B) | wine, chopped tomato, water, stock | 30–40 min covered, low | not stated | not stated |
+| Sóbors (HEAD r2) | Hungarian (B) | 300 ml water, yoghurt or tejföl | 10 min covered + 1 min | not stated | not stated |
+| Smaki.pl (HEAD r3) | Polish (D) | 2–3 tbsp water, cream, yolk | about 15 min covered | not stated | not stated |
+| Gastronom.ru (HEAD r4) | Russian (D) | sour cream, flour, stock | about 2 min after boiling | not stated | not stated |
+| Bill Leung (r5) | Chinese (A) | Shaoxing wine, stock, oyster sauce, soy | 5 min covered + 10 min uncovered | not stated | not stated |
 
-The disagreement is in how long the mushroom is allowed to live in the liquid, and it spans a factor of
-twenty: the Russian card cooks the mushroom dry for ten minutes and gives it two minutes in the sauce,
-while the Greek one gives it half an hour under a lid in wine and tomato. The Polish card sits closest
-to the Russian in intent — keep the structure — but reaches it from the other direction, by never
-browning hard in the first place.
+**Numeric sources: 0. Pull-only comparator: 0. Medium figures: 0. No figure: 5.** The 3-source consensus gate is not met because there are no numeric probe sources, so the leaf has no `## Temperature consensus` table.
+
+**Convention and ceiling.** The cut's HEAD `doneness` block is kept byte-identical: `caramelized` (target 160 °C / 320 °F, band 150–175 °C / 300–350 °F, `usda_safe: true`). The cut's highest declared ceiling is 175 °C. No record prints a probe figure or a medium degree. No regulator sets an internal-temperature safety floor for button mushrooms; the `usda_safe` flag on the band is the HEAD value. **Flagged records: 0.**
 
 ## What makes this method special
 
-Braising is the only method on this cut where the pan is closed, and closing it changes what the water
-in the mushroom is for. In the sauté and grill leaves the water is the enemy: it has to leave before
-anything can brown. Here a measured amount of liquid is added on purpose and the lid keeps the
-environment wet, so the cap softens in a sauce instead of collapsing in dry heat — and because the
-liquid is seasoned, the mushroom takes flavour in rather than only giving it out. That is why the
-Polish source can claim the structure survives: nothing is driving water out of the cap at full heat.
-The cost is the crust, and the trade the cook makes is texture and sauce for browning. It is also the
-only method here where the mushroom is a complete dish rather than a component — pörkölt, stifado and
-duszone pieczarki are all served as the main thing, over pasta, rice or bread.
+Braising is the only method on this cut where the pan is closed, and closing it changes what the water in the mushroom is for. In the sauté and grill leaves the water is the enemy: it has to leave before anything can brown. Here a measured amount of liquid is added on purpose and the lid keeps the environment wet, so the cap softens in a sauce instead of collapsing in dry heat — and because the liquid is seasoned, the mushroom takes flavour in rather than only giving it out. The cost is the crust, and the trade the cook makes is texture and sauce for browning. The Chinese card reduces the sauce to a glaze so the coating, not the crust, carries the flavour.
 
 ## Summary
 
-Braising turns button mushrooms into a soft, sauce-coated main dish, and the four traditions agree on
-the shape of the method — brown, add a little liquid, cover, finish in minutes — while disagreeing on
-everything that gives it character: paprika and sour cream, wine and cinnamon, butter and egg yolk,
-sour cream and nutmeg. Nothing here needs a thermometer, and nothing here is improved by one: the cook
-reads the pan. What the method demands is restraint with the liquid at the start, because a wet pan
-before the lid goes on is the one way to end up with the grey slice that the sauté leaf spends its
-whole length avoiding.
+Braising turns button mushrooms into a soft, sauce-coated main dish, and the traditions agree on the shape of the method — brown, add a little liquid, cover, finish in minutes — while disagreeing on everything that gives it character: paprika and sour cream, wine and cinnamon, butter and egg yolk, sour cream and nutmeg, soy and oyster sauce. Nothing here needs a thermometer, and nothing here is improved by one: the cook reads the pan. The leaf now holds five traditions (Greek, Hungarian, Polish, Russian, Chinese); Group C is still absent.
 
 ## Collection status and search log
 
-- **Created 2026-12-06.** The method was not in the cut's `methods:` list, though the cut's own
-  improvement list had named Polish *pieczarki duszone* and the French fricassée as seen-in-passing.
-  It is registered now because four independent traditions publish a covered, liquid-finished mushroom
-  dish for this exact cut, and each of the four was fetched and read on 2026-12-06.
-- **Languages and terms searched**: Greek (`μανιτάρια στιφάδο`), Hungarian (`gomba pörkölt`,
-  `gombapörkölt`), Polish (`pieczarki duszone`), Russian (`тушёные шампиньоны`), French
-  (`fricassée de champignons`), Turkish (`mantar yahni`).
-- **Fetched and read in full (HTTP 200, 2026-12-06)**: akispetretzikis.com, sobors.hu, smaki.pl,
-  gastronom.ru.
-- **Examined and not used**: the French *fricassée de champignons* pages (regal.fr, marmiton.org,
-  cuisineaz.com, 750g.com, lacuisinedemichel.net) — most are user-recipe aggregators, and the others
-  describe a pan sauté finished with cream rather than a covered braise, which the sauté leaf already
-  covers; the Turkish search returned *mantar kavurma* and *mantar sote* (sautés) and *mantar tava*
-  (an oven dish), not a *yahni*, so Group C is absent from this leaf rather than invented.
-- **Culinary groups represented**: B (Greek, Hungarian), D (Polish, Russian). **Groups A and C are
-  absent**; the Chinese and Japanese braised-mushroom dishes found in search are built on other species
-  (shiitake, enoki) and were not imported.
-- **Numeric sources**: 0. No `## Temperature consensus` is opened.
+- **Rebuilt 2026-12-29** in the current format; the four HEAD records from 2026-12-06 are kept verbatim with one added `**Tradition**` line and one new record added.
+- **Culinary-group coverage:** A ×1 (Chinese), B ×2 (Greek, Hungarian), D ×2 (Polish, Russian). **Group C is absent** (honest negative). `culinary_groups: [A, B, D]`.
+- **Searched in-language (2026-12-29):** Chinese (*红烧口蘑 做法 家常*), which returned a mushroom-company page (裕灌集团, no named author, held) and the named Woks of Life card, which was fetched and used; Turkish (*mantar yahni tarifi*) returned meat yahnisi and wild-mushroom (acı mantar) yahnisi rather than a button-mushroom *mantar yahni*, so no Group C record was added.
+- **Fetched and read in full (2026-12-29):** thewoksoflife.com/braised-mushrooms.
+- **Numeric sources:** 0 numeric, 0 pull-only, 0 medium figures, 5 no figure (r1–r5). **No consensus table** (gate not met). **Flagged records: 0.**
 
-> ⚠️ **COLLECTION COMPLETE (4 sources, four national traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-29. Five saved source recipes on five distinct citations; one new record with full URL and fetch date; groups A ×1, B ×2, D ×2; 0 numeric, 0 medium, 5 no figure, 0 flagged; no consensus table; Group C absent (honest negative).

@@ -6,11 +6,14 @@ name: Button/Cremini Mushrooms × Oven Roast
 category: vegetables
 meat: mushrooms
 cut_type: Mushrooms
+culinary_groups: [A, B, D]
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 1
 -->
 # Button Mushrooms × Oven Roast — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — updated 2026-12-29
 
 ## Tree position
 
@@ -53,6 +56,7 @@ plåten lämnar ugnen, och den konsistens den har då är den som serveras.
 
 ### 1. Ingela Persson / Ekolådan — Gratinerade champinjoner med bröd och parmesan (Swedish)
 **Inspired by**: Ingela Persson, "Gratinerade champinjoner med bröd och parmesan", Ekolådan; https://ekoladan.se/recept/gratinerade-champinjoner-med-brod-och-parmesan (fetched 2026-12-06, HTTP 200)
+**Tradition**: Swedish home cooking — pan-browned mushrooms finished under torn sourdough, parsley and parmesan — **Culinary Group D** (Swedish).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: about 10 min · **Rest**: none
 
 *The Swedish gratin: the mushrooms are browned in a pan first, then finished in the oven under torn sourdough and parmesan — ten minutes of oven work in two stages.*
@@ -82,6 +86,7 @@ plåten lämnar ugnen, och den konsistens den har då är den som serveras.
 
 ### 2. Magazyn Kuchnia — Pieczarki faszerowane z piekarnika (Polish)
 **Inspired by**: Magazyn Kuchnia, "Pieczarki faszerowane z piekarnika"; https://magazyn-kuchnia.pl/magazyn-kuchnia/7,137782,31667401,pieczarki-faszerowane-z-piekarnika.html (fetched 2026-12-06, HTTP 200)
+**Tradition**: Polish home cooking — stems, onion and garlic fried with breadcrumb and packed back into caps baked at 180 °C with cheese — **Culinary Group D** (Polish).
 **Serves**: 2–4 · **Prep**: about 20 min · **Cook**: 20–27 min · **Rest**: none
 
 *The Polish stuffed version, built for Wigilia: the chopped stems and gills are fried with onion and garlic, bound with breadcrumbs, packed back into the caps and baked at 180 °C, with the cheese added only for the last few minutes.*
@@ -114,6 +119,7 @@ plåten lämnar ugnen, och den konsistens den har då är den som serveras.
 
 ### 3. Nagi / RecipeTin Eats — Garlic Butter Roasted Mushrooms (Australian)
 **Inspired by**: Nagi, "Garlic Butter Roasted Mushrooms", RecipeTin Eats; https://www.recipetineats.com/garlic-butter-roasted-mushrooms (fetched 2026-12-06, HTTP 200)
+**Tradition**: Australian home cooking — garlic-butter mushrooms roasted at 220 °C in one layer without turning — **Culinary Group B** (Australian).
 **Serves**: 2 as a main, 4–5 as a side · **Prep**: 5 min · **Cook**: 25 min · **Rest**: none
 
 *The Australian card is the plainest and hottest of the four: 220 °C, one layer, no turning at all, because opening the oven costs colour.*
@@ -141,6 +147,7 @@ plåten lämnar ugnen, och den konsistens den har då är den som serveras.
 
 ### 4. Michele Urvater / Food Network — Oven Roasted Mushrooms (American)
 **Inspired by**: Michele Urvater, "Oven Roasted Mushrooms", Food Network; https://www.foodnetwork.com/recipes/oven-roasted-mushrooms-recipe-1912890 (fetched 2026-12-06, HTTP 200)
+**Tradition**: American home cooking — halved mushrooms roasted at 450 °F with garlic and an occasional stir — **Culinary Group B** (American).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 20 min · **Rest**: none
 
 *The American chef's version roasts at 450 °F for twenty minutes and stirs once or twice — the one source here that turns the tray, and the shortest, hottest bake of the four.*
@@ -162,65 +169,66 @@ plåten lämnar ugnen, och den konsistens den har då är den som serveras.
 
 ---
 
-## Temperature evidence — the consensus gate is not met
+---
 
-This leaf holds **4 source recipes from four national traditions** (Swedish, Polish, Australian,
-American) covering **two culinary groups** (B, D), so the collection gate is satisfied. The analysis
-gate is not: not one of the four states a pull temperature or a final serving temperature. The
-oven is given in degrees because that is the only number a mushroom recipe contains.
+### 5. マッシュルームのオーブン焼き松の実風味 (Hasegawa Nosan, Japanese)
+
+**Inspired by**: 長谷川農産 (Hasegawa Nosan, mushroom farm), "マッシュルームのオーブン焼き松の実風味" (button mushrooms oven-roasted gills up with garlic, pine nuts, olive oil and lemon); https://www.hasegawa-nosan.co.jp/diary-detail/6 (published 1 July 2024; fetched 2026-12-29). The page carries no human byline; it is a recipe page of the Hasegawa Nosan mushroom farm.
+**Tradition**: Japanese home cooking — button mushroom caps roasted gills up with garlic, pine nuts, olive oil and lemon — **Culinary Group A** (Japanese).
+**Serves**: not stated (12 mushrooms) · **Prep**: not stated · **Cook**: 12 min
+
+**Temperature guidance** (as the source states it):
+- **Probe step: the source prints none.** **Pull temperature: not stated by source** (cue: 12 minutes in an oven preheated to 200 °C).
+- Final serving temperature: **not stated by source** (brought straight to the table).
+
+**Ingredients**
+- 12 button mushrooms
+- 2 garlic cloves
+- 1 lemon
+- Salt and black pepper, as needed
+- 4 tbsp olive oil (*オリーブ油*)
+- 30 g pine nuts
+
+**Method**
+1. Heat the oven to **200 °C**.
+2. Remove the stems from the mushrooms, wash the caps well in water, drain, and rub the tops with the cut face of the lemon.
+3. Oil a shallow baking dish, arrange the caps gill side up, and scatter over the finely chopped garlic, the pine nuts and the rest of the olive oil; season with salt and black pepper. **Probe step: the source prints none.** **Pull temperature: not stated by source** (cue: the 12-minute bake at 200 °C).
+4. Put the dish in the oven and bake for **12 minutes**, then take it out and serve. Final serving temperature: **not stated by source**.
+
+**What the source adds**: it is the leaf's only Group A record and a Japanese mushroom farm's card; it roasts the caps bare, gill side up, with lemon rubbed on the skin and no stuffing, at a lower oven than the Australian and American cards. It prints no internal temperature; the 200 °C setting is counted as one medium figure (flagged, above the cut's declared 175 °C ceiling, not a probe reading).
+
+---
+
+## Temperature evidence
+
+The leaf holds five records: four HEAD records on four distinct URLs and one new record fetched 2026-12-29. No record prints an internal temperature. **Medium figures: 5** — one oven setting per record, all oven settings, flagged (above the declared 175 °C ceiling, not probe readings).
 
 | Source | Tradition (group) | Oven | Time given | Pull stated | Final temperature |
 |--------|-------------------|------|-----------|-------------|-------------------|
-| Ekolådan (Persson) | Swedish (D) | 200 °C | about 5 + 5 min | not stated | not stated |
-| Magazyn Kuchnia | Polish (D) | 180 °C | 15–20 + 5–7 min | not stated | not stated |
-| RecipeTin Eats (Nagi) | Australian (B) | 220 °C / 200 °C fan | 25 min | not stated | not stated |
-| Food Network (Urvater) | American (B) | 450 °F (about 230 °C) | 20 min | not stated | not stated |
+| Ekolådan (HEAD r1) | Swedish (D) | 200 °C (flagged) | about 5 + 5 min | not stated | not stated |
+| Magazyn Kuchnia (HEAD r2) | Polish (D) | 180 °C (flagged) | 15–20 + 5–7 min | not stated | not stated |
+| RecipeTin Eats (HEAD r3) | Australian (B) | 220 °C / 200 °C fan (flagged) | 25 min | not stated | not stated |
+| Food Network (HEAD r4) | American (B) | 450 °F / about 230 °C (flagged) | 20 min | not stated | not stated |
+| Hasegawa Nosan (r5) | Japanese (A) | 200 °C (flagged) | 12 min | not stated | not stated |
 
-The spread is 180 °C to about 230 °C for a bare tray, and that spread is the finding: the Polish
-card bakes at the lowest heat because its caps are stuffed and would dry out empty, the Swedish one
-splits the work between a pan and a short gratin, and the two bare-tray recipes go hot and fast
-because colour is the whole point. Time moves inversely with heat in exactly the way that suggests
-the cook is watching the surface, not the clock.
+**Numeric sources: 0. Pull-only comparator: 0. Medium figures: 5 (r1–r5, all flagged). No figure: 0.** The 3-source consensus gate is not met because there are no numeric probe sources, so the leaf has no `## Temperature consensus` table.
+
+**Convention and ceiling.** The cut's HEAD `doneness` block is kept byte-identical: `caramelized` (target 160 °C / 320 °F, band 150–175 °C / 300–350 °F, `usda_safe: true`). The cut's highest declared ceiling is 175 °C. All five oven settings (180–230 °C) are medium settings above that ceiling; they are flagged for visibility and are not probe readings. No regulator sets an internal-temperature safety floor for button mushrooms; the `usda_safe` flag on the band is the HEAD value. **Flagged records: 5** (r1–r5).
 
 ## What makes this method special
 
-The oven's contribution is bulk drying: a whole tray loses its surface water at once, and the air
-keeps replacing itself so the vapour does not sit on the caps the way it does in a pan. That makes
-roasting the most even of the dry methods for a mixed punnet, and it is also the only one here that
-can brown a mushroom while something else — breadcrumbs, cheese, a filling — sits on top of it.
-Where the pan rewards a hot floor, the oven rewards space and patience: the same tray piled up
-steams exactly like a crowded pan. The two-stage gratins show the trade-off plainly — browning
-first in a pan and finishing under a topping keeps the mushroom's own crust, while stuffing it raw
-protects the interior and gives up the crust.
+The oven's contribution is bulk drying: a whole tray loses its surface water at once, and the air keeps replacing itself so the vapour does not sit on the caps the way it does in a pan. That makes roasting the most even of the dry methods for a mixed punnet, and it is also the only one here that can brown a mushroom while something else — breadcrumbs, cheese, a filling — sits on top of it. Where the pan rewards a hot floor, the oven rewards space and patience: the same tray piled up steams exactly like a crowded pan. The spread from 180 °C to about 230 °C shows the cook is watching the surface, not the clock.
 
 ## Summary
 
-Oven roasting turns button mushrooms into shrunken, deeply savoury caps with a browned tray side and
-a firm, drier bite than the pan gives, and it does it without the cook standing over them. It is the
-right method for a large quantity, for a mixed punnet and for stuffed caps; it is the wrong one when
-the mushrooms are an afterthought to a steak that is already resting. The cook gains evenness, volume
-and hands-off time, and gives up the speed and the continuous control of the pan.
+Oven roasting turns button mushrooms into shrunken, deeply savoury caps with a browned tray side and a firm, drier bite than the pan gives, and it does it without the cook standing over them. It is the right method for a large quantity, for a mixed punnet and for stuffed caps; it is the wrong one when the mushrooms are an afterthought to a steak that is already resting. The leaf now holds five traditions (Swedish, Polish, Australian, American, Japanese); Group C is still absent.
 
 ## Collection status and search log
 
-- **Rebuilt 2026-12-06.** The previous version attributed four recipes to cookbooks (Kurihara,
-  Jaffrey, Roden, Hazan) with pull temperatures of 82–86 °C that no source states; it was replaced
-  entirely. Every recipe above was fetched and read on 2026-12-06.
-- **Languages and terms searched**: Swedish (`rostade champinjoner`, `champinjoner i ugnen`,
-  `gratinerade champinjoner`), Polish (`pieczarki z piekarnika`, `pieczarki faszerowane`), German
-  (`Champignons aus dem Ofen`), English (`roasted mushrooms`, `garlic butter roasted mushrooms`).
-- **Fetched and read in full (HTTP 200, 2026-12-06)**: ekoladan.se, magazyn-kuchnia.pl,
-  recipetineats.com, foodnetwork.com.
-- **Examined and not used**: arla.se *Rostad pumpa med champinjoner* and tasteline.com
-  *Ugnsgratinerade champinjoner* and receptfavoriter.se *Fyllda champinjoner* (all Swedish — a
-  second Swedish card would break the one-tradition-per-leaf rule), seriouseats.com (article text
-  only, no method returned), bbc.co.uk/food *How to cook mushrooms* (one page carrying three
-  methods, so it cannot stand as one method's source recipe), greatbritishchefs.com (a how-to, not a
-  recipe with quantities).
-- **Culinary groups represented**: B (Australian, American), D (Swedish, Polish). **Group A and
-  Group C are absent from this leaf** — nothing East or South Asian, Arabic or North African was
-  fetched for oven-roasted button mushrooms, and the Turkish *fırında kaşarlı mantar* seen in search
-  results was not read.
-- **Numeric sources**: 0. No `## Temperature consensus` is opened.
+- **Rebuilt 2026-12-29** in the current format; the four HEAD records from 2026-12-06 are kept verbatim with one added `**Tradition**` line and one new record added.
+- **Culinary-group coverage:** A ×1 (Japanese), B ×2 (Australian, American), D ×2 (Swedish, Polish). **Group C is absent** (honest negative). `culinary_groups: [A, B, D]`.
+- **Searched in-language (2026-12-29):** Japanese (*焼きマッシュルーム レシピ オーブン*), which returned the Hasegawa Nosan card and several stuffed-cap cards (Ontama Kitchen oven-roasted 200 °C, held as a Japanese-language blog that labels its cuisine 北米料理/エスニック, so its group was left doubtful rather than claimed; 栗原はるみ and 髙城順子 stuffed caps, oven-bake method; Cookpad user cards, not named publications); Turkish (*fırında kaşarlı mantar tarifi*), which returned only stuffed kaşar cards that belong to `oven_bake`, so no Group C oven-roast record was added.
+- **Fetched and read in full (2026-12-29):** hasegawa-nosan.co.jp/diary-detail/6.
+- **Numeric sources:** 0 numeric, 0 pull-only, 5 medium figures (all flagged), 0 no figure. **No consensus table** (gate not met). **Flagged records: 5.**
 
-> ⚠️ **COLLECTION COMPLETE (4 sources, four national traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-29. Five saved source recipes on five distinct citations; one new record with full URL and fetch date; groups A ×1, B ×2, D ×2; 0 numeric, 5 medium (all flagged), 0 no figure; no consensus table; Group C absent (honest negative).
