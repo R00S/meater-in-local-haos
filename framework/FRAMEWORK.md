@@ -129,6 +129,8 @@ These are choices taken from the Topic 58 proposal where a gap was open. Each is
 
 ## Available roles
 
+General role files live only in `R00S/buffy-partnership` under `framework/roles/`. The paths below are partnership paths.
+
 - `framework/roles/orchestrator.md` — orchestrator between the steps (today `roles/buffy.md`).
 - `framework/roles/planner.md` — build and self-research planner.
 - `framework/roles/coder.md` — build and evidence.
@@ -140,9 +142,10 @@ These are choices taken from the Topic 58 proposal where a gap was open. Each is
 
 ## Available rituals
 
-- `framework/rituals/self-research.md` — the cyclic self-research and chore loop.
-- `framework/rituals/build.md` — the always-used coding flow.
-- Cut ritual: lives in the KCE repo in `IMPROVE_CUT_FILES.md`. This repo holds no cut rules.
+- `framework/rituals/self-research/ritual.md` — the cyclic self-research and chore loop (copy at v0.1.0.155).
+- `framework/rituals/build/ritual.md` — the always-used coding flow (copy at v0.1.0.155).
+- `framework/rituals/cut/ritual.md` — KCE's own cut ritual.
+- `framework/rituals/bugfix/ritual.md` — KCE's own bug-fix ritual.
 
 ## Outside the framework
 

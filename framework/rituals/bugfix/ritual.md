@@ -1,5 +1,9 @@
 # Bug-fix ritual
 
+Framework version: v0.1.0.155 from R00S/buffy-partnership.
+
+Home: `meater-in-local-haos`.
+
 The KCE bug-fix flow, built only from what the KCE repo records. Where the repo records no rule, the gap is written as `Open: <question>` instead of an invented step.
 
 ## Roles used
@@ -7,6 +11,36 @@ The KCE bug-fix flow, built only from what the KCE repo records. Where the repo 
 No KCE role file records a bug-fix role. There is no KCE file that assigns bug fixing to a named agent or a Debugger role.
 
 Open: Does KCE use a Debugger role, and when does a bug go to it?
+
+Role additions: none. The ritual uses no KCE role, so it has no role addition files.
+
+## Purpose
+
+Turn a reported bug into a source fix, a matching version bump, and a verified release, with the branch timeline as the record.
+
+## Interface diagram
+
+```mermaid
+flowchart LR
+  R["Reporter"]
+  D["Bug-fix agent (role Open)"]
+  G["repo"]
+  H["Owner's Home Assistant"]
+  R --- BR(("bug report<br/>Issue number and version; workflow run URL or console output, steps, expected vs actual")) -.- S1(["bug report"]) --- D
+  D --- TL(("branch timeline file<br/>Goal, root cause, fix plan, session log, generator run and version bump recorded")) -.- S2(["branch timeline file"]) --- G
+  D --- FX(("source fix, version bump<br/>Edit source of truth only; generator run; Swedish profile check 0 errors; version strings match")) -.- S3(["source fix, version bump"]) --- G
+  G --- RL(("release, live verification result<br/>Tests workflow result and live check reported honestly; if a step cannot be done, say so and stop")) -.- S4(["release, live verification result"]) --- H
+```
+
+The ball and socket side is strict; inside each role the work follows the pull.
+
+## Interfaces
+
+| Edge | Rule inputs | Artifact in | Artifact out | Contract |
+|---|---|---|---|---|
+| Reporter to bug-fix agent (role Open) | GitHub issue guidance, testing guide | bug report | bug report | Issue number and version; workflow run URL or console output, screenshot, steps, expected vs actual |
+| Bug-fix agent to repo | source files, `CHORES.md` | bug report | branch timeline file, source fix, version bump | Timeline records goal, root cause, fix plan, session log, generator run and version bump; edit source of truth only; generator run; Swedish profile check 0 errors; version strings match |
+| repo to Owner's Home Assistant | release workflow, `AGENTS.md` | source fix, version bump | release, live verification result | Tests workflow result and live check reported honestly; if a step cannot be done, say so and stop |
 
 ## Order
 
@@ -74,6 +108,10 @@ Open: Which device, probe or Home Assistant setup must a bug fix be tested on be
 - Install and verify the release on the owner's Home Assistant as in step 5 (`AGENTS.md:18-26`; `.github/copilot-instructions.md:199-208`).
 - The release workflow runs `generate_frontend_data.py` automatically, so the panel is built for the release zip even when the developer did not run the generator locally (`README.md:934`; `.github/workflows/create-test-release.yml:121-125`).
 
+## Flow
+
+Reporter -> bug report -> bug-fix agent (role Open) -> branch timeline file, source fix, version bump -> repo -> release, live verification result -> Owner's Home Assistant.
+
 ## Debugger use
 
 No KCE file records a Debugger role, a Debugger handoff or a rule for when to call one.
@@ -91,3 +129,14 @@ The closest recorded practice is the branch-timeline rule that prevents debug lo
 - Version strings match in all required locations (`.github/copilot-instructions.md:151-175`).
 - The branch timeline records each discovery, failed attempt and implemented fix (`.github/copilot-instructions.md:53`).
 - Tests workflow result and live verification result are reported honestly; if a step cannot be done, say so and stop (`.github/copilot-instructions.md:270-275`; `.github/workflows/tests.yml:1-47`; `AGENTS.md:18-26`).
+
+## Folder layout
+
+```text
+framework/rituals/bugfix/
+  ritual.md
+  roles/
+    (none: KCE records no bug-fix role; see Open in Roles used)
+```
+
+One role addition file per role the ritual uses. General role files live in `R00S/buffy-partnership` under `framework/roles/`.

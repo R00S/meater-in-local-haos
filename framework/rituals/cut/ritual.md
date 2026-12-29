@@ -1,19 +1,49 @@
 # Cut ritual
 
+Framework version: v0.1.0.155 from R00S/buffy-partnership.
+
+Home: `meater-in-local-haos`.
+
 The KCE cycle for improving cut files and their cut-method leaves with sourced research. Every rule below names the KCE line it comes from. The detailed research protocol stays in `custom_components/kitchen_cooking_engine/www/recipes/`; this file writes the cycle as a ritual.
 
 ## Roles used
 
-- Top agent — runs the cut cycle and keeps the instruction files unchanged unless the user approves a change (`AGENTS.md:7`; `RESEARCH_PROTOCOL_V2.md:17-22`; `RESEARCH_ROLES/TOP_AGENT.md:7-22`).
-- Planner — fixed instruction file `RESEARCH_ROLES/PLANNER.md` (`AGENTS.md:7`; `IMPROVE_CUT_FILES.md:10`).
-- Researcher — fixed instruction file `RESEARCH_ROLES/RESEARCHER.md` (`AGENTS.md:7`; `IMPROVE_CUT_FILES.md:10`).
-- Reviewer — fixed instruction file `RESEARCH_ROLES/REVIEWER.md` (`AGENTS.md:7`; `IMPROVE_CUT_FILES.md:10`).
+- Top agent — general role file `framework/roles/orchestrator.md` in the partnership copy, and role addition `framework/rituals/cut/roles/orchestrator.md`. Runs the cut cycle and keeps the instruction files unchanged unless the user approves a change (`AGENTS.md:7`; `RESEARCH_PROTOCOL_V2.md:17-22`; `RESEARCH_ROLES/TOP_AGENT.md:7-22`).
+- Planner — general role file `framework/roles/planner.md` in the partnership copy, and role addition `framework/rituals/cut/roles/planner.md`. Fixed instruction file `RESEARCH_ROLES/PLANNER.md` (`AGENTS.md:7`; `IMPROVE_CUT_FILES.md:10`).
+- Researcher — general role file `framework/roles/researcher.md` in the partnership copy, and role addition `framework/rituals/cut/roles/researcher.md`. Fixed instruction file `RESEARCH_ROLES/RESEARCHER.md` (`AGENTS.md:7`; `IMPROVE_CUT_FILES.md:10`).
+- Reviewer — general role file `framework/roles/reviewer.md` in the partnership copy, and role addition `framework/rituals/cut/roles/reviewer.md`. Fixed instruction file `RESEARCH_ROLES/REVIEWER.md` (`AGENTS.md:7`; `IMPROVE_CUT_FILES.md:10`).
 
 Paths are from `custom_components/kitchen_cooking_engine/www/recipes/` unless named otherwise. Start a fresh subagent for every role and every round (`RESEARCH_ROLES/TOP_AGENT.md:78`). Do not combine two roles in one subagent (`RESEARCH_PROTOCOL_V2.md:181`). Use one fresh Reviewer per cut file (`RESEARCH_ROLES/TOP_AGENT.md:113-116`; `RESEARCH_PROTOCOL_V2.md:31`). The cut records state one agent per cut, each owning only that cut file (`docs/22f5f8cd174ece44c9d712fd-0.11.0.x.md:50`) and one agent per leaf (`docs/4ad4d8bb716f8075aba3722e-0.11.1.x.md:6088`).
 
 ## Purpose
 
 Improve the cut files that have waited longest since their last update, with real fetched sources. Improve the child cut-method leaves and register confirmed methods. Do not chase a score or make a cut look finished (`IMPROVE_CUT_FILES.md:4`; `CUT_FILE_RESEARCH_TOR.md:61`; `AGENTS.md:5`).
+
+## Interface diagram
+
+```mermaid
+flowchart LR
+  T["Top agent (orchestrator)"]
+  P["Planner"]
+  RS["Researcher"]
+  V["Reviewer"]
+  G["repo"]
+  T --- PL(("temporary plan `/tmp/<slug>-plan.md`<br/>Planner analyzes only; writes plan with cut_file and path match; no research or repo edits")) -.- S1(["temporary plan `/tmp/<slug>-plan.md`"]) --- P
+  T --- RSV((("cut file and cut-method leaf files<br/>Follows plan task by task; real fetched sources; full records; no self-review"))) -.- S2(["cut file and cut-method leaf files"]) --- RS
+  T --- RV(("reviewer feedback (correction list)<br/>Every new or changed source opened; sign-off or withheld with numbered items; never edits")) -.- S3(["reviewer feedback (correction list)"]) --- V
+  T --- CM(("commit<br/>Branch timeline file current; Swedish profile check passes; plan and worksheet stay in `/tmp`; finished cut and leaves committed")) -.- S4(["commit"]) --- G
+```
+
+The ball and socket side is strict; inside each role the work follows the pull.
+
+## Interfaces
+
+| Edge | Rule inputs | Artifact in | Artifact out | Contract |
+|---|---|---|---|---|
+| Top agent to Planner | role file, ritual file, role addition file, `RESEARCH_PROTOCOL_V2.md` | cut file path, cut file and leaf files | temporary plan `/tmp/<slug>-plan.md` | Planner analyzes only; writes plan with `cut_file` and matching exact path; no research or repo edits |
+| Top agent to Researcher | role file, ritual file, role addition file, plan | temporary plan, cut file and leaf files | cut file and cut-method leaf files | Follows plan task by task; real fetched sources; full records; no self-review |
+| Top agent to Reviewer | role file, ritual file, role addition file, plan | cut file and leaf files, temporary plan | reviewer feedback (correction list) | Every new or changed source opened; sign-off or withheld with numbered items; never edits |
+| Top agent to repo | none | record update, branch timeline file | commit | Branch timeline file current; Swedish profile check passes; plan and worksheet stay in `/tmp`; finished cut and leaves committed |
 
 ## Artifacts
 
@@ -88,6 +118,10 @@ Improve the cut files that have waited longest since their last update, with rea
 - Validation workflows: HACS validation runs on push, pull request, manual and daily schedule; hassfest runs on push/PR to `main`, manual and nightly (`.github/workflows/hacs-validation.yml:1-12`; `.github/workflows/hassfest.yml:1-14`; `.github/workflows/README.md:13, 395`).
 - Test releases are for bug fix verification and are deleted after the fix is merged and verified or after the test is complete (`.github/workflows/README.md:410-444`). The cleanup workflow runs in dry-run mode first, then for real (`scripts/README.md:45-57`; `.github/workflows/cleanup-prereleases.yml:1-25`).
 
+## Flow
+
+Top agent -> cut file path -> Planner -> temporary plan -> Researcher -> cut file and cut-method leaf files -> Reviewer -> reviewer feedback -> Top agent -> record update -> commit. A withheld review goes back to a fresh Researcher or to the Top agent for a small mechanical fix, then to a fresh Reviewer.
+
 ## Daily checkpoint
 
 What the KCE repo records as recurring checks:
@@ -110,3 +144,17 @@ Open: No KCE file in this repo records a rule named "daily checkpoint", its sche
 - Reviewer sign-off is required before recount and close (`RESEARCH_ROLES/TOP_AGENT.md:143-154`; `RESEARCH_PROTOCOL_V2.md:159-177`).
 - The Swedish profile gate must pass with 0 errors before a cut-file commit (`AGENTS.md:44-46`).
 - Role instruction files and `RESEARCH_PROTOCOL_V2.md` stay unchanged unless the user approves a change (`RESEARCH_PROTOCOL_V2.md:19-22`; `AGENTS.md:7`).
+
+## Folder layout
+
+```text
+framework/rituals/cut/
+  ritual.md
+  roles/
+    orchestrator.md
+    planner.md
+    researcher.md
+    reviewer.md
+```
+
+One role addition file per role the ritual uses. General role files live in `R00S/buffy-partnership` under `framework/roles/`.

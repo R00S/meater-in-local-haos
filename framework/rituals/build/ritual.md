@@ -1,5 +1,7 @@
 # Build ritual
 
+Framework version: v0.1.0.155 from R00S/buffy-partnership.
+
 The always-used structure for all coding work, the same way the self-research ritual is used for research.
 
 ## Roles used
@@ -14,6 +16,25 @@ The always-used structure for all coding work, the same way the self-research ri
 ## Purpose
 
 Turn a request into a use case that works on the real device, and keep the evidence that proves it.
+
+```mermaid
+flowchart LR
+  R["Roos"]
+  B["Buffy (orchestrator)"]
+  P["Planner"]
+  C["Coder"]
+  D["Debugger"]
+  V["Reviewer"]
+  G["repo"]
+  B --- UC(("use-case file<br/>Each UC names device and medium; date and status agreed; user terms")) -.- S1(["use-case file"]) --- R
+  P --- SP(("spec, stint timeline file<br/>Tests per UC with device and method; locked UCs untouched; timeline line each round")) -.- S2(["spec, stint timeline file"]) --- B
+  C --- CB(("branch build, evidence, stint timeline file<br/>Builds every UC; unit tests; upstream rule; no device names or ids; timeline line each round")) -.- S3(["branch build, evidence, stint timeline file"]) --- B
+  D --- CR(("cause report, stint timeline file<br/>Bug reproduced; causes tested; ruled out stated; every attempt in timeline")) -.- S4(["cause report, stint timeline file"]) --- B
+  V --- RV(("test protocol, review file<br/>Every UC tested on named device and method; evidence; upstream scan; FAIL names spec or build error; new agent per FAIL; 20-round stop")) -.- S5(["test protocol, review file"]) --- B
+  G --- CM(("commit<br/>Files saved with work; timeline updated every round")) -.- S6(["commit"]) --- B
+```
+
+The ball and socket side is strict; inside each role the work follows the pull.
 
 ## Interfaces
 

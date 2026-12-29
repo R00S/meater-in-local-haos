@@ -1,5 +1,7 @@
 # Self-research ritual
 
+Framework version: v0.1.0.155 from R00S/buffy-partnership.
+
 The cyclic loop between cuts.
 
 ## Roles used
@@ -14,6 +16,25 @@ The cyclic loop between cuts.
 ## Purpose
 
 Keep the partnership learning and the repo current in small, honest steps that fit between cuts.
+
+```mermaid
+flowchart LR
+  R["Roos"]
+  B["Buffy (orchestrator)"]
+  P["Planner"]
+  RS["Researcher"]
+  V["Reviewer"]
+  T["Task Doer"]
+  G["repo"]
+  B --- TK(("task (one chore)<br/>One chore; source and needs recorded")) -.- S1(["task (one chore)"]) --- R
+  P --- PL(("plan<br/>One question; known, unknown, done, cheapest source")) -.- S2(["plan"]) --- B
+  RS --- NT(("note under research/<br/>Sources, date, facts, guesses, open questions, labels")) -.- S3(["note under research/"]) --- B
+  V --- RV(("review file under research/<br/>Claims checked; first pass and 7 classes; sign-off or short fix list; stop rule")) -.- S4(["review file under research/"]) --- B
+  T --- RP(("report<br/>Task read back; smallest action; done, partly done or stuck; money rule; record changes when asked")) -.- S5(["report"]) --- B
+  G --- CM(("commit<br/>Read back; text matches; questions to BACKLOG.md; needs-yes to research/open-questions-for-roos.md")) -.- S6(["commit"]) --- B
+```
+
+The ball and socket side is strict; inside each role the work follows the pull.
 
 ## Interfaces
 
