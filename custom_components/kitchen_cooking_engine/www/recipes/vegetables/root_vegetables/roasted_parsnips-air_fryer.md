@@ -6,6 +6,7 @@ name: Roasted Parsnips × Air Fryer
 category: vegetables
 meat: root_vegetables
 cut_type: Root Vegetables
+culinary_groups: [B]
 -->
 # Roasted Parsnips × Air Fryer — Recipe Temperature Research
 
@@ -145,6 +146,40 @@ Att air-frya palsternackor gör att rotens naturliga socker bildar en gyllene, k
 
 ---
 
-## Collection status
+## Temperature evidence: the consensus gate is not met
 
-Six fetched UK, US and Canadian air-fryer recipes replace the four earlier cookbook adaptations. All six are Group B. None publishes a core temperature; all judge by golden crispness or a fork. No consensus table is drawn.
+This leaf holds **6 source recipes from UK, US and Canadian traditions** (four British, one Canadian, one American, all **Culinary Group B**). The analysis gate is not met: none of the six states a pull temperature or a numeric final serving temperature. The 160 to 200 °C in the table are basket settings, not readings of the parsnip.
+
+| Source | Tradition (group) | Air-fryer temperature | Time | Pull stated | Final temperature |
+|--------|-------------------|----------------------|------|-------------|-------------------|
+| Katykicker | British (B) | 160 °C then 200 °C | 10 + 10 + 2 min (20–22 min total) | not stated | not stated |
+| Tin and Thyme | British (B) | 190 °C | 15–20 min | not stated | not stated |
+| Evergreen Kitchen | Canadian (B) | 193 °C / 380 °F | about 15 min | not stated | not stated |
+| Feast Glorious Feast | British (B) | 200 °C | 10 + 10 min after 20 min boil | not stated | not stated |
+| Love Food Not Cooking | British/American (B) | 200 °C / 400 °F | 8–12 min | not stated | not stated |
+| Bites of Wellness | American (B) | 199 °C / 390 °F | 13–16 min | not stated | not stated |
+
+What the six establish is the shape of the cook, not an internal temperature. The basket temperature stays in a narrow band (160 to 200 °C) while time runs from 8 to 22 minutes; the short end belongs to thin fries and batons, and the long end belongs to whole quartered roots or a parboiled batch. Two cards change the temperature inside one cook (Katykicker drops to 160 °C first, then rises to 200 °C; Bites of Wellness holds near 199 °C), and three add honey or a glaze at a different stage, so the leaf records the disagreement instead of averaging it. No `## Temperature consensus` is opened below three numeric sources.
+
+## What makes this method special
+
+The air fryer moves heat by forced convection, so the boundary layer of moist air around a parsnip baton is torn away continuously and water leaves the surface faster than in a still oven. That lets the high natural sugar in parsnips brown and caramelise in a short time, which is why the fetched cards finish in about 15 minutes where oven cards take 25 to 35 minutes. The cost is control: the same fast air dries and scorches a honey-coated piece, so the cards disagree on whether the glaze goes on before the basket, part-way through or after. Cup crowding decides whether the batch roasts or steams, and a parboiled batch browns faster because its interior is already soft.
+
+## Summary
+
+The air fryer turns parsnip batons golden and crisp in about half the oven time, with every face browned by moving air instead of a hot tray. It suits even batons, fries and small batches, and punishes thick pieces or a crowded basket by drying the outside before the core softens. The cook gains speed and even colour, and gives up the deep tray-side caramelisation and the tolerance for a large batch; when the honey goes on is where the sources disagree.
+
+## Collection status and search log
+
+- **Rebuilt 2026-12-15.** Six fetched UK, US and Canadian air-fryer recipes replace the four earlier cookbook adaptations. All six are Group B. None publishes a core temperature; all judge by golden crispness or a fork. No consensus table is drawn.
+- **Records:** 6 full source recipes. **Numeric sources: 0.** Analysis sections for the consensus stay closed (gate: 3 numeric sources). At the 4 to 6 record target.
+- **Culinary groups present:** B only (British, Canadian, American). Group A, C and D remain open.
+- **Fetch note (2026-12-29):** the `web_search` and `read_url` tools were down. Searches ran with `curl` against site search pages and sitemaps; search engines returned blocks or unrelated results.
+- **Searches run (2026-12-29), in-language:**
+  - English (`air fryer parsnips internal temperature`, `parsnips internal temperature`, site searches on BBC Food, Love Food Not Cooking, Feast Glorious Feast): **rejected/held** other air-fryer parsnip cards from the same Group B traditions; no page states an internal or serving temperature.
+  - Turkish (`yemek.com` recipe sitemaps, `lezzet.com.tr` recipe sitemaps, `nefisyemektarifleri.com` post sitemaps, terms `yaban havucu`, `yabani havuç`, `airfryer`): **no** Turkish air-fryer parsnip recipe found; the only `yabani havuç` pages on Nefis are a soup and a baby purée, neither air-fried. Group C stays open.
+  - Arabic, Moroccan and Persian terms for parsnip were tried through sitemaps and site searches; no air-fryer parsnip recipe found and no Group C record was added.
+- **Method boundary check:** all six records air-fry parsnip pieces; the boiling step in Katykicker and Feast Glorious Feast is a parboil inside the air-fryer card, not a separate boil leaf card.
+- **Open gaps for this leaf:** 6 records, all Group B; no Group C record; 0 numeric sources so the analysis gate stays closed; no source states an internal temperature.
+
+> ⚠️ **COLLECTION COMPLETE (6 sources, all Group B) - ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-15; searched again 2026-12-29.

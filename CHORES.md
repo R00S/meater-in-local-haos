@@ -8,7 +8,7 @@
 
 ### Tasks:
 
-* Bump version according to the framework rule (v0.1.2): KCE uses three-part versions `a.b.c`. Bump the third part for every change; the next version after `0.11.5` is `0.11.6`.
+* Bump version according to the framework rule (v0.1.2): KCE uses three-part versions `a.b.c`. Bump the third part for every change; the next version after `0.11.6` is `0.11.7`.
 * Update the branch history file with any missing information about what has been done in this branch  
 * Update the user guide with changes made in this branch, and update any GUI help button anchors in `panel-class-template.js` that link to sections whose headings have changed (anchors are in `_openHelp(...)` calls)
 

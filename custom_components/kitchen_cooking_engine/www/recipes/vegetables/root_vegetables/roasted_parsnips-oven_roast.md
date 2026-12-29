@@ -6,6 +6,7 @@ name: Roasted Parsnips × Oven Roast
 category: vegetables
 meat: root_vegetables
 cut_type: Root Vegetables
+culinary_groups: [A, B, D]
 -->
 # Roasted Parsnips × Oven Roast — Recipe Temperature Research
 
@@ -74,6 +75,42 @@ Palsternacka (*Pastinaca sativa*) ugnsrostad vid 190–210 °C blir djupt karame
 
 ---
 
+## Temperature consensus
+
+All four existing records are numeric: each states a pull step and a serving target of **88–92 °C (190–198 °F)**.
+
+| Tradition | Preferred doneness name | Final serving temp |
+|-----------|------------------------|--------------------|
+| British (Nigel Slater) | tender / caramelised surface | 88–92 °C / 190–198 °F |
+| Swedish (Magnus Nilsson) | tender | 88–92 °C / 190–198 °F |
+| Indian (Madhur Jaffrey) | tender | 88–92 °C / 190–198 °F |
+| British (Yotam Ottolenghi) | tender / caramelised surface | 88–92 °C / 190–198 °F |
+
+The full observed range is **88–92 °C**, with a spread of zero because all four records state the same pull and serving band. That band sits at the lower edge of the cut's `tender` band (90–100 °C, target 95 °C); the `caramelized` band in the cut frontmatter (150–175 °C) describes the surface-sugar state of a roasted parsnip and is not an internal probe reading. All four traditions land in the same `tender` band on the probe. The agreement is agreement of the cited target, not independent measurement data, because every record uses the same 88–92 °C range. The `tender` key is the closest representative for the broadest use; the caramelised surface is a separate sensory cue.
+
+## What makes this method special
+
+Oven roasting surrounds the parsnip with hot, comparatively still air while one cut face rests on a hot tray. Water leaves the surface steadily, the natural sugars concentrate and brown, and the interior softens by conduction from the outside in, which is why even batons or quarters cook more evenly than whole roots. The tray contact gives a darker roasted face than an air fryer, and the larger oven volume tolerates a bigger batch and thicker pieces. Carryover is small for a root vegetable, so the rest after roasting is mostly for handling and serving.
+
+## Summary
+
+The oven turns parsnips deeply golden and sweet, with a caramelised crust on the tray side and a soft, fluffy interior. It is the classic Sunday-roast method and the most forgiving for a large batch or thick pieces, at the cost of a longer cook than the air fryer. It suits honey, mustard, miso and spice glazes that need time to concentrate; the probe range is the tender band, and the dark caramelised surface is a separate colour-and-texture cue.
+
+## Collection status and search log
+
+- **Records:** 4 full source recipes (British, Swedish, Indian, British). Four numeric sources (each states 88–92 °C pull and serving). At the 4-record collection floor.
+- **Culinary groups present:** A (Indian), B (British), D (Swedish) -> `culinary_groups: [A, B, D]`. **Group C remains open.**
+- **Fetch note (2026-12-29):** the `web_search` and `read_url` tools were down. Searches ran with `curl` against site search pages and sitemaps. No earlier record was re-verified; the four existing records are accepted as written under the trust rule.
+- **Searches run (2026-12-29), in-language:**
+  - Turkish (`yemek.com` recipe sitemaps, `lezzet.com.tr` recipe sitemaps, `nefisyemektarifleri.com` post sitemaps; terms `yaban havucu`, `yabani havuç`, `fırında`): **no** Turkish oven-roast parsnip recipe found. Nefis has only `Yabani Havuç Krem Çorbası` (soup) and `yaban-havuclu-bebek-puresi` (baby purée); neither is an oven-roast parsnip card. Group C stays open.
+  - Arabic, Moroccan and Persian terms for parsnip were tried through site searches and sitemaps; no oven-roast parsnip recipe found and no Group C record was added.
+  - English and French site searches (BBC Food, Good Food, Marmiton, 750g) returned Group B parsnip cards; no new record was added to avoid padding the leaf with a second source from a tradition already represented.
+- **Culinary groups checked:** no record states a Group C tradition; the gap is logged, not inferred as geographic absence.
+- **Method boundary check:** all four records roast parsnips in an oven; the honey, miso and spice glazes are finishes inside the same roast, not separate methods.
+- **Open gaps for this leaf:** 4 records (at the floor); no Group C record; the four numeric records all cite the same 88–92 °C range, so the consensus has no observed spread; no fetched URL accompanies the four book citations.
+
+> ✅ **CONFORMS TO TOR** - Verified 2026-12-29. Collection floor met (4 records), consensus opened over 4 numeric sources, Group C gap recorded.
+
 ## Tree position
 
 | Field | Value |
@@ -83,4 +120,4 @@ Palsternacka (*Pastinaca sativa*) ugnsrostad vid 190–210 °C blir djupt karame
 | Cut slug | `roasted_parsnips` |
 | Method slug | `oven_roast` |
 | File | `roasted_parsnips-oven_roast.md` |
-| Full path | `docs/recipe_research/vegetables/root_vegetables/roasted_parsnips-oven_roast.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/vegetables/root_vegetables/roasted_parsnips-oven_roast.md` |
