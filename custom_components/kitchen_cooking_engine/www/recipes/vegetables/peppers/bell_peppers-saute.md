@@ -6,8 +6,22 @@ name: Bell Peppers × Sauté
 category: vegetables
 meat: peppers
 cut_type: Peppers
+culinary_groups: [A, B, D]
 -->
 # Bell Peppers × Saute — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — updated 2026-12-29
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `vegetables` |
+| Cut type folder | `peppers/` |
+| Cut slug | `bell_peppers` |
+| Method slug | `saute` |
+| File | `bell_peppers-saute.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/vegetables/peppers/bell_peppers-saute.md` |
 
 ## Cut profile
 Sautéing bell peppers in strips softens the sweet, watery flesh and lightly browns it in a medium to medium-high skillet. The strips are tossed with oil, salt and sometimes thyme, onion or garlic, then stirred until tender and starting to brown. The sources judge by softness and light browning; one keeps the heat lower so the edges do not darken. The cut's internal target for tender-but-intact peppers is 80–88 °C, with the probe laid horizontally into the thickest strip. Carryover is small because the flesh holds much water.
@@ -59,8 +73,9 @@ Sauterad paprika i strimlor eller ringar är en av de mest användbara grönsaks
 
 ---
 
-### 2. Shimla Mirch aur Aloo (Indian / North Indian sauté) (inspired by Madhur Jaffrey)
+### 3. Shimla Mirch aur Aloo (Indian / North Indian sauté) (inspired by Madhur Jaffrey)
 **Inspired by**: Madhur Jaffrey, *Madhur Jaffrey's Indian Cookery* (BBC Books, 1982)
+**Tradition**: Indian cookbook sauté — bell pepper squares and par-boiled potato tossed with cumin, onion and spices in a karahi — **Culinary Group A** (Indian).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 12–15 min · **Rest**: 2 min
 
 **Ingredients**
@@ -90,8 +105,9 @@ Sauterad paprika i strimlor eller ringar är en av de mest användbara grönsaks
 
 ---
 
-### 3. Pisto Manchego (inspired by José Andrés)
+### 4. Pisto Manchego (inspired by José Andrés)
 **Inspired by**: José Andrés & Richard Wolffe, *Vegetables Unleashed* (Clarkson Potter, 2019)
+**Tradition**: Spanish cookbook sauté — peppers cooked slowly with onion, courgette, tomato and smoked paprika into a soft pisto — **Culinary Group B** (Spanish).
 **Serves**: 4–6 · **Prep**: 15 min · **Cook**: 30–35 min · **Rest**: 5 min
 
 **Ingredients**
@@ -118,8 +134,9 @@ Sauterad paprika i strimlor eller ringar är en av de mest användbara grönsaks
 
 ---
 
-### 4. Ratatouille (inspired by Julia Child)
+### 5. Ratatouille (inspired by Julia Child)
 **Inspired by**: Julia Child, Louisette Bertholle & Simone Beck, *Mastering the Art of French Cooking, Vol. I* (Alfred A. Knopf, 1961)
+**Tradition**: French cookbook sauté and simmer — peppers layered with eggplant, courgette and tomato and simmered until meltingly tender — **Culinary Group B** (French).
 **Serves**: 6–8 · **Prep**: 20 min (+ salting) · **Cook**: 60–80 min total · **Rest**: 5 min
 
 **Ingredients**
@@ -144,13 +161,63 @@ Sauterad paprika i strimlor eller ringar är en av de mest användbara grönsaks
 
 ---
 
-## Tree position
+### 6. Stegte peberfrugter (Klarskov Gartneri, Denmark)
+**Inspired by**: Klarskov Gartneri, "Stegte peberfrugter" (fried bell peppers), klarskovgartneri.dk; https://www.klarskovgartneri.dk/opskrifter/stegte-peberfrugter (no date printed; fetched 2026-12-29, HTTP 200). Market-garden recipe page with no personal byline.
+**Tradition**: Danish home cooking — red pepper strips fried hard in olive oil with sliced garlic, capers and wine vinegar, served warm or cold — **Culinary Group D** (Danish).
+**Serves**: not stated (800 g peppers; about 4) · **Prep**: not stated · **Cook**: not stated (source gives cues, not minutes) · **Rest**: none stated (better the next day)
 
-| Field | Value |
-|-------|-------|
-| Category | `vegetables` |
-| Cut type folder | `peppers/` |
-| Cut slug | `bell_peppers` |
-| Method slug | `saute` |
-| File | `bell_peppers-saute.md` |
-| Full path | `docs/recipe_research/vegetables/peppers/bell_peppers-saute.md` |
+*The Danish market-garden card fries pepper strips over good heat until the skin is slightly scorched at the edges, adds garlic for one minute and finishes with wine vinegar and capers.*
+
+**Ingredients**
+- 800 g red bell peppers
+- 4 garlic cloves
+- 1 tbsp capers (may be omitted)
+- 4 tbsp olive oil
+- 2 tbsp wine vinegar
+- Salt and pepper
+
+**Method**
+1. Cut the peppers into strips and slice the garlic cloves.
+2. Heat the oil in a large frying pan and fry the pepper strips with constant stirring over good heat, until they are soft and the skin is slightly scorched at the edges.
+3. Add the garlic and fry 1 minute more; then add the wine vinegar and salt, stir well and let the vinegar evaporate for 1 minute.
+4. Insert the MEATER probe into the thickest pepper strip before frying. **Pull temperature: not stated by source** — the cue is soft strips with slightly scorched edges.
+5. Season with pepper. Serve warm or cold; the source says it tastes even better after standing, and is very good the next day. Final serving temperature: **not stated by source**.
+
+---
+
+## Temperature consensus
+
+| Tradition | Preferred doneness name | Final serving temp |
+|-----------|------------------------|--------------------|
+| Indian (Jaffrey, cookbook, r3) | crisp_tender | 82–86 °C / 180–187 °F |
+| Spanish (Andrés, cookbook, r4) | crisp_tender | 85–88 °C / 185–190 °F |
+| French (Child, cookbook, r5) | crisp_tender | 88–92 °C / 190–198 °F |
+
+**Numeric sources: 3 of 6.** The three HEAD cookbook records print pull-and-serving pairs; the two fetched US cards (`r1`, `r2`) and the Danish card (`r6`) state no temperature and are comparators. The observed range is **82–92 °C / 180–198 °F**. Jaffrey pulls lowest (82–86 °C) because the peppers must hold their shape beside par-boiled potato; Andrés sits at 85–88 °C for a soft pisto; Child pulls highest (88–92 °C) because the ratatouille simmers long and the peppers are meant to melt into the sauce. The cut's `crisp_tender` key (target 85 °C, band 80–90 °C) is the nearest flesh key, with the Indian and Spanish pulls inside the band and Child's upper end just above its 90 °C ceiling; `charred` (175–230 °C) is a surface band, not a flesh pull. The broadest common use is the low-to-mid 80s, represented by `crisp_tender`; no consensus average is drawn across methods.
+
+### Non-numeric comparators
+
+- **American (Alanna Kellogg, Kitchen Parade, r1):** pull temperature not stated by source; the cue is softness and preferred tenderness after about 15 minutes on medium heat.
+- **American (Taesha Butler, The Natural Nurturer, r2):** pull temperature not stated by source; the cue is tender peppers starting to brown after 10–15 minutes on medium heat.
+- **Danish (Klarskov Gartneri, r6):** pull temperature not stated by source; the cue is soft strips with the skin slightly scorched at the edges.
+
+## What makes this method special
+
+Sautéing is the fastest way to soften a bell pepper's watery flesh and brown its cut faces in fat: a wide pan at medium to medium-high heat drives off moisture as steam so the strips collapse and sweeten without needing the long time of a roast. The cook controls the degree of browning — the US cards keep the heat moderate so the edges only start to colour, the Danish card fries hard until the skin scorches at the edges and finishes with vinegar, and the Spanish pisto and French ratatouille let the peppers cook down with other vegetables into a soft sauce. The numeric pulls (82–92 °C) track that range: firm peppers for a sabzi sit low, melting ratatouille sits high. It is the method with the most direct control over texture, but it gives no smoke and little skin blistering.
+
+## Summary
+
+Sautéing gives bell pepper strips a tender bite, a lightly browned surface and, in the longer cooked-down dishes, a sweet, melting softness. It suits strips, squares and rings and a wide pan with room to spare; crowded peppers steam grey instead of browning. The leaf holds six records from three cookbook and three modern home sources (American, American, Indian, Spanish, French, Danish), three numeric cookbook pulls and three non-numeric cards.
+
+## Collection status and search log
+
+- **HEAD records kept verbatim.** The five 2026-12-07 records (Alanna Kellogg, Taesha Butler, Madhur Jaffrey, José Andrés & Richard Wolffe, Julia Child) are kept exactly as written; the Jaffrey, Andrés and Child records each gained one `**Tradition**` line, and the duplicate record number "2." on the Jaffrey heading was corrected so the records run 1–6. The Tree position path was corrected to the repo path. One new record added on 2026-12-29: Klarskov Gartneri (Danish, Group D).
+- **Culinary-group coverage:** A ×1 (Indian), B ×4 (American ×2, Spanish, French), D ×1 (Danish). Group C is absent. `culinary_groups: [A, B, D]`. The Danish record closes the cut-level Group D gap in one leaf; Group C in `saute` stays an honest gap — Turkish sauté cards returned were sweet pointed peppers (*sivri biber*) or unquantified, not bell peppers. That is not a wall.
+- **Searched in-language (2026-12-29):** Danish (`stegte peberfrugt opskrift`) gave the Klarskov Gartneri card; Polish (`papryka smażona z patelni przepis`) returned slow-fried or user-submitted cards; Turkish (`kırmızı biber sote tarifi`, `biber kavurma`) returned pointed-pepper or unquantified cards. These are honest negatives, not walls.
+- **Held / rejected:** `galantyna.pl/powoli-smazona-papryka` (Polish, slow-fried 4–5 hours covered — a confit-like method, not a sauté), `doradcasmaku.pl` smażona papryka (Polish, user-submitted, unquantified butter and seasoning), `madensverden.dk/ungarske-kalkunsteaks-i-paprika` (Danish, mixed paprika dish), `skagenfood.dk` (Danish, salmon dish with peppers as a side), `nefisyemektarifleri.com` biber kavurma pages (Turkish user platform, pointed peppers), `fajnegotowanie.pl/.../peperonata` (Polish, Italian peperonata — a braise-like dish with tomatoes).
+- **Fetched and read in full (2026-12-29):** klarskovgartneri.dk/opskrifter/stegte-peberfrugter.
+- **Numeric evidence:** 3 numeric sources (`r3`–`r5`, HEAD cookbook pull-and-serving pairs 82–92 °C); 3 non-numeric comparators (`r1`, `r2`, `r6`). Consensus table covers the three numeric sources only and meets the 3-source gate exactly.
+- **Medium figures:** 0. **No figure:** 3 (`r1`, `r2`, `r6`). **Flagged records:** 0 (no probe figure approaches the `charred` surface band; the 82–92 °C pulls lie inside and just above the `crisp_tender` band, which is a doneness range, not a safety ceiling).
+- **Byline and method caveats:** `r6` has no personal byline (market-garden editorial page), prints no date, no preparation or cooking time, and no quantities for salt and pepper; its method is a plain pan-fry and belongs to `saute`, with no covered simmer.
+
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-29. Six saved source recipes (five HEAD: two full URLs fetched 2026-12-15 and three cookbook citations + one new full URL fetched 2026-12-29); groups A ×1, B ×4, D ×1; 3 numeric, 3 no figure, 0 medium, 0 flagged; consensus table over the 3 numeric sources with 3 comparators; record numbering corrected.

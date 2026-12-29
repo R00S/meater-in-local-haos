@@ -6,8 +6,22 @@ name: Bell Peppers × Air Fryer
 category: vegetables
 meat: peppers
 cut_type: Peppers
+culinary_groups: [B]
 -->
 # Bell Peppers × Air Fryer — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — updated 2026-12-29
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `vegetables` |
+| Cut type folder | `peppers/` |
+| Cut slug | `bell_peppers` |
+| Method slug | `air_fryer` |
+| File | `bell_peppers-air_fryer.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/vegetables/peppers/bell_peppers-air_fryer.md` |
 
 ## Cut profile
 
@@ -152,6 +166,13 @@ Att air-frya paprika tillagar strimlor, klyftor, halvor eller hela fyllda paprik
 
 ---
 
-## Collection status
+## Collection status and search log
 
-Six fetched air-fryer recipes replace the four earlier cookbook adaptations. All six are Group B. One source states 160 °F / 74 °C for the beef filling; no source gives a core temperature for the pepper itself. No consensus table is drawn.
+- **HEAD records kept verbatim.** The six fetched records from 2026-12-15 (Aimee / Food Banjo, Betty Davies / Bite On The Side, Samantha Erb / Everyday Family Cooking, Christine Pittman / TheCookful, Diana / Little Sunny Kitchen, Molly Thompson / What Molly Made) replace the four earlier cookbook adaptations and are kept exactly as written; this pass added only `culinary_groups`, the Tree position table, the status marker and this log. No new record was added because the leaf already holds the 6-record collection ceiling and the HEAD records may not be removed to make room.
+- **Culinary-group coverage:** B ×6 (all American or American/UK). Groups A, C and D are absent. `culinary_groups: [B]`. This is an honest gap: air-fryer bell-pepper cards were seen in the 2026-12-29 search in Swedish (`airfryer-receptbok.se`, Redaktionen — Group D), Turkish (`airfryertarifler.blogspot.com`, a user blog; `yemeklerle.com` and `sofrasihri.com`, no quantities for oil, salt and spices) and Chinese (only a safety-guide page, no recipe), but none could be added without breaching the 6-record ceiling. The gap stays recorded for a future pass that is allowed to replace a HEAD record with a documented reason.
+- **Searched in-language (2026-12-29):** `airfryer biber tarifi fırın` (Turkish), `空气炸锅 甜椒 食谱` (Chinese) and `airfryer paprika recept` (Swedish). The Swedish page `airfryer-receptbok.se/paprika-i-airfryer` (Redaktionen) is a full recipe and would have been the Group D record; it was held only because the leaf is at six records. The Turkish pages were user blogs or unquantified; the Chinese results were a safety guide, not a recipe. These are honest negatives, not walls.
+- **New records fetched (2026-12-29):** none; the leaf stays at its six HEAD records, and no new source was opened for it.
+- **Numeric evidence:** 0 numeric probe sources. One source states 160 °F / 74 °C for the beef filling in stuffed peppers (r6), not for the pepper flesh. **No `## Temperature consensus` table** (3-source numeric gate not met).
+- **Medium figures:** 6 air-fryer settings (r1 204 °C / 400 °F, r2 200 °C / 400 °F, r3 204 °C / 400 °F, r4 182 °C / 360 °F, r5 180 °C / 350 °F, r6 204 °C / 400 °F), each counted once even where the page prints both scales. All six sit above the `crisp_tender` flesh band (80–90 °C); they are oven/basket settings, not probe readings. **Flagged records:** 6 (medium settings, not probe breaches). **No printed degree at all:** 0.
+
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-29. Six saved source recipes on six distinct URLs (all HEAD, fetched 2026-12-15); groups B ×6; 0 numeric, 6 medium (flagged), 0 no figure; no consensus table; gap for A/C/D recorded.

@@ -6,8 +6,22 @@ name: Bell Peppers × Oven Roast
 category: vegetables
 meat: peppers
 cut_type: Peppers
+culinary_groups: [A, B, C, D]
 -->
 # Bell Peppers × Oven Roast — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — updated 2026-12-29
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `vegetables` |
+| Cut type folder | `peppers/` |
+| Cut slug | `bell_peppers` |
+| Method slug | `oven_roast` |
+| File | `bell_peppers-oven_roast.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/vegetables/peppers/bell_peppers-oven_roast.md` |
 
 ## Cut profile
 Bell peppers (*Capsicum annuum*) oven-roasted at 220–230 °C follow the same skin-blistering trajectory as grilled peppers but with slower, more even heat penetration, and the option to roast slices or strips at lower temperatures for a tender-but-intact result. Whole peppers roasted at high heat until blackened are the classic preparation for peeling (identical to grilled, just slower); sliced peppers at 200–220 °C caramelise across their cut surfaces as their natural sugars concentrate. The internal temperature of a whole pepper when it is fully soft and the skin releases is 88–95 °C (190–203 °F); sliced peppers for eating as a dish (not for peeling) are done at 82–90 °C (180–194 °F). A MEATER probe is inserted through the shoulder of a whole pepper or into the thickest part of a slice.
@@ -20,6 +34,7 @@ Ugnsrostad paprika vid 220–230 °C följer samma väg som den grillade — hud
 
 ### 1. Pimientos Asados (inspired by José Andrés)
 **Inspired by**: José Andrés & Richard Wolffe, *Vegetables Unleashed* (Clarkson Potter, 2019)
+**Tradition**: Spanish cookbook oven-roasting — whole bell peppers roasted at high heat, peeled and dressed with sherry vinegar, garlic and olive oil — **Culinary Group B** (Spanish).
 **Serves**: 4–6 · **Prep**: 5 min · **Cook**: 40–45 min · **Rest**: 20 min (steaming)
 
 **Ingredients**
@@ -42,6 +57,7 @@ Ugnsrostad paprika vid 220–230 °C följer samma väg som den grillade — hud
 
 ### 2. Roasted Peppers with Feta & Capers (inspired by Yotam Ottolenghi)
 **Inspired by**: Yotam Ottolenghi, *Ottolenghi: The Cookbook* (Ebury Press, 2008)
+**Tradition**: British/Mediterranean cookbook oven-roasting — pepper halves roasted with feta, capers, olives and oregano — **Culinary Group B** (British/Mediterranean).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 35–40 min · **Rest**: 5 min
 
 **Ingredients**
@@ -67,6 +83,7 @@ Ugnsrostad paprika vid 220–230 °C följer samma väg som den grillade — hud
 
 ### 3. Shimla Mirch Masala (inspired by Madhur Jaffrey)
 **Inspired by**: Madhur Jaffrey, *At Home with Madhur Jaffrey* (Alfred A. Knopf, 2010)
+**Tradition**: Indian cookbook oven-roasting — bell pepper halves roasted and filled with a spiced onion-tomato masala — **Culinary Group A** (Indian).
 **Serves**: 4 · **Prep**: 10 min · **Cook**: 25–30 min · **Rest**: 3 min
 
 **Ingredients**
@@ -96,6 +113,7 @@ Ugnsrostad paprika vid 220–230 °C följer samma väg som den grillade — hud
 
 ### 4. Chiles / Pimientos Asados (inspired by Diana Kennedy)
 **Inspired by**: Diana Kennedy, *The Art of Mexican Cooking* (Bantam Books, 1989)
+**Tradition**: Mexican cookbook oven-roasting — whole peppers roasted black, sweated in a bag, peeled and dressed with lime and epazote — **Culinary Group B** (Mexican).
 **Serves**: 4 · **Prep**: 5 min · **Cook**: 30–35 min · **Rest**: 15 min (sweating)
 
 **Ingredients**
@@ -117,13 +135,92 @@ Ugnsrostad paprika vid 220–230 °C följer samma väg som den grillade — hud
 
 ---
 
-## Tree position
+### 5. Roasted Pepper Salad / سلطة الفلفل المشوي (Cooking With Alia, Morocco)
+**Inspired by**: Cooking With Alia (Alia's kitchen), "Roasted Pepper Salad / سلطة الفلفل المشوي", Cooking With Alia; https://www.cookingwithalia.com/580-roasted-pepper-salad (published 2017-09-24; fetched 2026-12-29, HTTP 200). The page is preserved from the original Cooking With Alia collection and carries a first-name byline only.
+**Tradition**: Moroccan home cooking — whole bell peppers roasted in the oven until charred and soft, rested to steam, peeled and dressed with olive oil, lemon juice and cumin — **Culinary Group C** (Moroccan).
+**Serves**: 4 (450 g / 1 lb of peppers) · **Prep**: not stated · **Cook**: 40 min (20 + 20 min) · **Rest**: 10 min (steam)
 
-| Field | Value |
-|-------|-------|
-| Category | `vegetables` |
-| Cut type folder | `peppers/` |
-| Cut slug | `bell_peppers` |
-| Method slug | `oven_roast` |
-| File | `bell_peppers-oven_roast.md` |
-| Full path | `docs/recipe_research/vegetables/peppers/bell_peppers-oven_roast.md` |
+*The Moroccan card roasts whole bell peppers at 200 °C for 20 minutes, turns them and roasts 20 minutes more, then steams them in a closed container and dresses the peeled strips with olive oil, lemon and cumin.*
+
+**Ingredients**
+- 4 medium bell peppers, green, red, yellow or mixed (450 g / 1 lb)
+- 2 tbsp olive oil
+- 2 tbsp fresh lemon juice
+- ¼ tsp ground cumin
+- ½ tsp salt, to taste
+
+**Method**
+1. Place the whole bell peppers on a baking pan lined with parchment paper and insert the MEATER probe through the shoulder into the thickest flesh wall.
+2. Roast in a preheated oven at **200 °C / 400 °F** for around **20 minutes**; turn the peppers and roast another **20 minutes**, until the skin is charred and the peppers are soft. Place them in an airtight container.
+3. **Pull temperature: not stated by source** — the cue is charred skin and soft peppers after 20 + 20 minutes at 200 °C.
+4. Let the peppers rest around **10 minutes** so they steam; remove one at a time and seed and peel them.
+5. Slice the peppers into strips and place them in a bowl. Add the olive oil, lemon juice, salt and ground cumin and mix. Serve warm or cold with crusty bread. Final serving temperature: **not stated by source**.
+
+---
+
+### 6. Ugnsrostad paprika med risonisallad, fetaost och pinjenötter (Petra Lindstrand, Allt om Mat, Sweden)
+**Inspired by**: Petra Lindstrand, "Ugnsrostad paprika med risonisallad, fetaost och pinjenötter" (oven-roasted peppers with risoni salad, feta and pine nuts), Allt om Mat / Expressen; https://alltommat.expressen.se/recept/ugnsrostad-paprika-med-risonisallad-fetaost-och-pinjenotter (published 2024-08-19; fetched 2026-12-29, HTTP 200).
+**Tradition**: Swedish magazine cookery — pepper halves roasted cut-side up at 225 °C, then filled with a risoni, cherry-tomato, basil and feta salad and flashed under the oven heat — **Culinary Group D** (Swedish).
+**Serves**: 4 · **Prep**: not stated (source total 30 min) · **Cook**: about 23 min (20 + 3 min) · **Rest**: none stated
+
+*The Allt om Mat card roasts halved, cored peppers cut-side up for 20 minutes at 225 °C, then fills them with a dressed risoni salad and gratinates them for about 3 minutes high in the oven.*
+
+**Ingredients**
+- 4 bell peppers, red and yellow
+- 200 g risoni
+- 3 tbsp pine nuts
+- 400 g cherry tomatoes
+- 1 bunch basil
+- 150 g feta
+- 2 garlic cloves
+- Olive oil
+- White balsamic vinegar
+- Salt and freshly ground black pepper
+- To serve: 70 g salad mix
+
+**Method**
+1. Heat the oven to **225 °C**. Halve and core the peppers, rub them with 1 tbsp oil and place them cut-side up on a tray. Insert the MEATER probe into the thickest flesh wall of one pepper half.
+2. Roast in the middle of the oven about **20 minutes** until soft and coloured.
+3. **Pull temperature: not stated by source** — the cue is soft, coloured flesh after 20 minutes at 225 °C.
+4. Cook the risoni in salted water, rinse in cold water and drain. Toast the pine nuts in a dry hot pan and chop them. Slice the cherry tomatoes, tear the basil and crumble the feta.
+5. Press the garlic and whisk it with 2 tbsp vinegar, 2 tbsp oil, ½ tsp salt and 2 pinches (2 krm) pepper. Toss the dressing, tomatoes, basil and cheese into the risoni.
+6. Fill the warm peppers with the risoni mixture and gratinise high in the oven for about **3 minutes**. Serve with the salad. Final serving temperature: **not stated by source**.
+
+---
+
+## Temperature consensus
+
+| Tradition | Preferred doneness name | Final serving temp |
+|-----------|------------------------|--------------------|
+| Spanish (Andrés, cookbook, r1) | charred | 90–95 °C / 194–203 °F |
+| British/Mediterranean (Ottolenghi, cookbook, r2) | crisp_tender | 88–92 °C / 190–198 °F |
+| Indian (Jaffrey, cookbook, r3) | crisp_tender | 86–90 °C / 187–194 °F |
+| Mexican (Kennedy, cookbook, r4) | charred | 90–95 °C / 194–203 °F |
+
+**Numeric sources: 4 of 6.** The four HEAD cookbook records print pull-and-serving pairs; the two fetched cards (`r5`, `r6`) state no temperature and are comparators. The observed range is **86–95 °C / 187–203 °F**. Jaffrey pulls lowest (86–90 °C) because the masala goes into the halves only for the last 5 minutes and the flesh must still hold its shape; Ottolenghi sits at 88–92 °C with feta in the halves, and Andrés and Kennedy at 90–95 °C for whole peppers that must be soft enough to peel. The cut's `crisp_tender` key (target 85 °C, band 80–90 °C) is the nearest flesh key, although three of the four pulls sit at or above its 90 °C ceiling; `charred` (target 200 °C, band 175–230 °C) names the blistered skin of whole peppers and is not a flesh pull. The broadest common use is 90–95 °C (two of four numeric sources), at the top of `crisp_tender`; no consensus average is drawn across methods.
+
+### Non-numeric comparators
+
+- **Moroccan (Cooking With Alia, r5):** pull temperature not stated by source; the cue is charred skin and soft peppers after 20 + 20 minutes at 200 °C.
+- **Swedish (Petra Lindstrand, Allt om Mat, r6):** pull temperature not stated by source; the cue is soft, coloured flesh after 20 minutes at 225 °C.
+
+## What makes this method special
+
+Oven-roasting gives bell peppers dry, even heat on all sides without the direct flame of a grill: whole peppers blister and collapse slowly enough that the flesh steams in its own juice, while halved or sliced peppers caramelise their cut faces and concentrate their sugars. The four cookbook records pull between 86 and 95 °C, a narrower spread than the raw ingredients suggest, because the pepper wall is mostly water and every source stops when the flesh is soft enough to peel or hold a filling. The two fetched cards show why the oven is also the most flexible method: the Moroccan card roasts whole peppers to peel and dress, while the Swedish card roasts halves, fills them and flashes them under the heat — the same oven, two different ends. The cooked flesh is sweet and silky, and its skin slips off easily after a short steam in a covered container.
+
+## Summary
+
+Oven-roasting gives bell peppers a sweet, silky flesh and a blistered skin that peels away after a short steam, and it can handle whole peppers for peeling or halves for filling. It suits a tray and a hot oven; unlike the grill it needs no turning over a flame, but it is slower and gives less smoke. The leaf holds six traditions (Spanish, British/Mediterranean, Indian, Mexican, Moroccan, Swedish), four numeric cookbook pulls and two non-numeric magazine cards.
+
+## Collection status and search log
+
+- **HEAD records kept verbatim.** The four 2026-12-07 cookbook records (José Andrés & Richard Wolffe, Yotam Ottolenghi, Madhur Jaffrey, Diana Kennedy) are kept exactly as written, each with one added `**Tradition**` line; the Tree position path was corrected to the repo path. Two new records added on 2026-12-29: Cooking With Alia (Moroccan, Group C) and Petra Lindstrand / Allt om Mat (Swedish, Group D).
+- **Culinary-group coverage:** A ×1 (Indian), B ×3 (Spanish, British/Mediterranean, Mexican), C ×1 (Moroccan), D ×1 (Swedish). All four groups present. `culinary_groups: [A, B, C, D]`.
+- **Searched in-language (2026-12-29):** Moroccan/English (`Moroccan roasted bell peppers recipe oven`) gave the Cooking With Alia card; Swedish (`ugnsrostad paprika recept ugn 200 grader`) gave the Allt om Mat card. Turkish searches (`fırında közlenmiş biber tarifi`, `lezzet.com.tr közlenmiş biber fırında`) returned either kapya or salçalık peppers rather than bell peppers, or steps without an oven temperature; those pages were held. That is an honest negative, not a wall.
+- **Held / rejected:** `yemek.com/tarif/kozlenmis-biber-mezesi` (Turkish, 250 °C 30 min, but uses kapya peppers, not bell peppers), `lezzet.com.tr/.../kozlenmis-biber-salatasi` (Turkish, dolmalık biber but no oven time or temperature; `ocakta ya da fırında`), `mutfaksirlari.com/kozlenmis-kirmizi-biber.html` (Turkish, no quantities for oil, vinegar or salt), `alltommat.expressen.se/blogg/madameedith/.../rostad-paprika-i-ugn` (Swedish, same tradition as the accepted Swedish record; held because the leaf reached six records), `ekoladan.se` roasted paprika (Swedish, Ingela Persson; same tradition as the accepted Swedish record).
+- **Fetched and read in full (2026-12-29):** cookingwithalia.com/580-roasted-pepper-salad; alltommat.expressen.se/recept/ugnsrostad-paprika-med-risonisallad-fetaost-och-pinjenotter.
+- **Numeric evidence:** 4 numeric sources (`r1`–`r4`, all HEAD cookbook records, pull-and-serving pairs 86–95 °C); 2 non-numeric comparators (`r5`, `r6`). No source fetched on 2026-12-29 prints a probe figure for the pepper. A `## Temperature consensus` table is drawn over the four numeric sources only; the two fetched cards are listed as comparators and are not averaged in.
+- **Medium figures:** 2 oven settings (`r5` 200 °C / 400 °F; `r6` 225 °C), recorded as medium settings, not probe readings; both sit above the `crisp_tender` flesh band and inside the `charred` surface band. **Flagged records:** 2 (medium settings, not probe breaches). **No printed degree at all:** 0.
+- **Byline and method caveats:** `r5` carries a first-name byline only ("Alia's kitchen") and is preserved from an earlier collection; its 40 minutes for whole peppers is long for an oven roast and is recorded as printed. `r6` comes from a named author and magazine but prints no publication date on the page metadata fetched; its 20 + 3 minutes is a two-stage roast-then-fill method, and the 3-minute gratinade is recorded as part of the same record.
+
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-29. Six saved source recipes (four HEAD cookbook citations + two new full URLs fetched 2026-12-29); groups A ×1, B ×3, C ×1, D ×1; 4 numeric, 2 no figure, 2 medium (flagged); consensus table over the 4 numeric sources with 2 comparators.
