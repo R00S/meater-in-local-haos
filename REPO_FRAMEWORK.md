@@ -1,6 +1,6 @@
 # Repo framework
 
-Global framework: `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.1.
+Global framework: `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.2.
 
 KCE additions only:
 

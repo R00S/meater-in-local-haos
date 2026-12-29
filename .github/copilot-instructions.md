@@ -37,9 +37,10 @@
 █   🛑 READ THE BRANCH TIMELINE BEFORE DOING ANYTHING 🛑                      █
 █                                                                              █
 █   Every branch has a timeline file:                                         █
-█     docs/<branch-name-without-prefix>-<A.B.C.x>.md                         █
+█     docs/<branch-name>-<A.B.C.x>.md                                         █
+█     Branch name without prefix; three-part manifest version then .x.       █
 █                                                                              █
-█   Example: branch copilot/implement-branch-history-system, version 0.6.0.01 █
+█   Example: branch copilot/implement-branch-history-system, version 0.6.0    █
 █     → docs/implement-branch-history-system-0.6.0.x.md                      █
 █                                                                              █
 █   HOW TO FIND IT:                                                            █
@@ -48,13 +49,15 @@
 █     FILE="docs/${BRANCH}-${VERSION}.x.md"                                   █
 █                                                                              █
 █   RULES:                                                                     █
-█     1. Read it FIRST — before reading any other file or writing code.        █
+█     1. Read it FIRST: before reading any other file or writing code.         █
 █     2. If it does not exist, CREATE it before doing anything else.           █
-█     3. After each discovery, failed attempt, or implemented fix — UPDATE it. █
+█     3. After each discovery, failed attempt, or implemented fix: UPDATE it.  █
 █     4. This prevents debug loops and lost discoveries across agent sessions. █
 █                                                                              █
 ████████████████████████████████████████████████████████████████████████████████
 ```
+
+This repo follows the global framework `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.2. KCE's own parts are in `REPO_FRAMEWORK.md`.
 
 ## Quick Commands
 
@@ -142,23 +145,19 @@ without the artifact ever being written into the repo.
 
 ## Version Numbering
 
-Format: `v0.1.X.YY`
-- `0` = Beta
-- `1` = First feature batch
-- `X` = Agent number (increments when a new agent takes over)
-- `YY` = Release number with current agent
+KCE uses three-part versions `a.b.c` (framework v0.1.2, Version numbers). The fourth digit is not used. A change bumps the third part; the next version after `0.11.2` is `0.11.3`.
 
 ### 🛑 MANDATORY: Version Update Checklist
 
-**Every release MUST update ALL 4 version locations.** Mismatches cause broken releases.
+**Every change MUST update ALL 4 version locations.** Mismatches cause broken releases.
 
-When bumping the version (e.g. from `0.5.1.0` to `0.5.1.1`):
+When bumping the version (for example from `0.11.2` to `0.11.3`):
 
 ```
-□ 1. manifest.json        → "version": "0.5.1.1"
-□ 2. __init__.py           → __version__ = "0.5.1.1"
-□ 3. __init__.py           → Last Change: v0.5.1.1 - <description>
-□ 4. const.py              → Last Change: v0.5.1.1 - <description>
+□ 1. manifest.json        → "version": "0.11.3"
+□ 2. __init__.py           → __version__ = "0.11.3"
+□ 3. __init__.py           → Last Change: v0.11.3 - <description>
+□ 4. const.py              → Last Change: v0.11.3 - <description>
      (PANEL_VERSION is a hash of the generated panel, written by the generator)
 ```
 
@@ -171,8 +170,7 @@ grep 'PANEL_VERSION' custom_components/kitchen_cooking_engine/const.py
 
 **All 3 version strings MUST match.** If they don't, fix them before committing.
 
-This has caused failed releases multiple times (v0.5.0.72, v0.5.1.0) where code
-changes were committed but version numbers were left stale or inconsistent.
+This has caused failed releases when code changes were committed but version numbers were left stale or inconsistent.
 
 ---
 

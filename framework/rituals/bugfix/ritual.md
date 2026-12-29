@@ -1,6 +1,6 @@
 # Bug-fix ritual
 
-Framework version: v0.1.1 from R00S/buffy-partnership.
+Framework version: v0.1.2 from R00S/buffy-partnership.
 
 Home: `meater-in-local-haos`.
 
@@ -92,9 +92,9 @@ The ball and socket side is strict; inside each role the work follows the pull.
 
 ### 6. Version bump and branch record
 
-- Version format is `v0.1.X.YY` (`.github/copilot-instructions.md:143-149`). The fourth digit is the agent's and the third is the owner's: increment the fourth digit for every change, never touch the third digit or reset the fourth to 0 unless the owner approves (`CHORES.md:11-13`).
+- Version format is three parts `a.b.c` (`.github/copilot-instructions.md:143-149`). A change bumps the third part; the next version after `0.11.2` is `0.11.3` (`CHORES.md:11-13`).
 - Every release updates all four version locations: `manifest.json` version, `__init__.py` `__version__`, `__init__.py` Last Change line, and `const.py` Last Change line. All three version strings must match. `PANEL_VERSION` is a hash of the generated panel, written by the generator (`.github/copilot-instructions.md:151-175`).
-- Update the branch history file with missing information about the branch, and update the user guide and any GUI help anchors in `panel-class-template.js` whose headings changed (`CHORES.md:14-15`).
+- Update the branch timeline file with missing information about the branch, and update the user guide and any GUI help anchors in `panel-class-template.js` whose headings changed (`CHORES.md:14-15`).
 - Bug-fix branches record the version bump and generator run in the timeline (`docs/fix-issue-85-0.7.0.x.md:60-69`; `docs/fix-hover-long-press-notes-0.8.2.x.md:17-32`; `docs/fix-meater-cook-error-0.8.2.x.md:15-21`).
 
 ### 7. Release and verify

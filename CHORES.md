@@ -8,9 +8,7 @@
 
 ### Tasks:
 
-* Bump version according to the version bumping scheme — **the fourth digit is the agent's, the third is the owner's**:
-  increment the fourth digit (`0.10.x.N` → `0.10.x.N+1`) for every change you make, and never touch the
-  third digit or reset the fourth to 0 unless the owner has explicitly approved opening a new line.  
+* Bump version according to the framework rule (v0.1.2): KCE uses three-part versions `a.b.c`. Bump the third part for every change; the next version after `0.11.2` is `0.11.3`.
 * Update the branch history file with any missing information about what has been done in this branch  
 * Update the user guide with changes made in this branch, and update any GUI help button anchors in `panel-class-template.js` that link to sections whose headings have changed (anchors are in `_openHelp(...)` calls)
 

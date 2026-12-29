@@ -1,6 +1,6 @@
 # Cut ritual
 
-Framework version: v0.1.1 from R00S/buffy-partnership.
+Framework version: v0.1.2 from R00S/buffy-partnership.
 
 Home: `meater-in-local-haos`.
 
@@ -109,8 +109,8 @@ The ball and socket side is strict; inside each role the work follows the pull.
 ### 8. After the requested cuts: chores and release
 
 - Do `CHORES.md` only after the requested cuts are complete, not before (`android/app/src/main/assets/recipes/IMPROVE_CUT_FILES.md:18`; `CUT_FILE_RESEARCH_TOR.md:77`).
-- Chores: bump the version by the fourth digit only; the fourth digit is the agent's and the third is the owner's. Never touch the third digit or reset the fourth unless the owner approves. Update the branch history file. Update the user guide and any GUI help anchors in `panel-class-template.js` whose headings changed (`CHORES.md:11-15`).
-- Version format is `v0.1.X.YY`. Every release updates all four version locations: `manifest.json` version, `__init__.py` `__version__`, `__init__.py` Last Change line, `const.py` Last Change line. All three version strings must match. `PANEL_VERSION` is the generated panel hash (`.github/copilot-instructions.md:143-175`).
+- Chores: bump the third part of the version (`a.b.c`, for example `0.11.2` to `0.11.3`). Update the branch timeline file. Update the user guide and any GUI help anchors in `panel-class-template.js` whose headings changed (`CHORES.md:11-15`).
+- Version format is three parts `a.b.c`. Every release updates all four version locations: `manifest.json` version, `__init__.py` `__version__`, `__init__.py` Last Change line, `const.py` Last Change line. All three version strings must match. `PANEL_VERSION` is the generated panel hash (`.github/copilot-instructions.md:143-175`).
 - Run `python3 generate_frontend_data.py` after editing `panel-class-template.js` or `www/recipes/*.md`, and commit the source files only (`.github/copilot-instructions.md:22-27, 61-69`).
 - Release: use the manual `create-test-release` workflow with a pushed branch and a release type `test`, `beta`, `rc` or `stable`. `stable` uses the manifest version and marks the release latest; other types are prereleases unless `make_latest` is true. The workflow regenerates the panel, writes the release version into `manifest.json`, builds the integration zip, writes the release notes and creates the GitHub Release (`.github/workflows/README.md:16-53, 183-237`; `.github/workflows/create-test-release.yml:7-25, 56-111, 121-136, 216-228`).
 - Verify the published release on the owner's Home Assistant: reload the Marketplace config entry, refresh `update.kitchen_cooking_engine_update`, call `update/install`, restart Home Assistant, poll `/api/config` for `RUNNING`, and check `manifest/get` version, the panel asset and one `start_cook` → `stop_cook` cycle, and zero `kitchen_cooking_engine` entries in `system_log/list` (`AGENTS.md:9-26`; `.github/copilot-instructions.md:179-208`).
