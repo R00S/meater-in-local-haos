@@ -9,7 +9,8 @@ meat: root_vegetables
 cut_type: Root Vegetables
 methods:
 - oven_roast
-culinary_groups: []
+- boil
+culinary_groups: [A, B, C, D]
 doneness:
 - name: tender
   target_c: 95
@@ -20,7 +21,7 @@ doneness:
   max_f: 212
   usda_safe: true
   recommended: true
-cooking_methods_researched: 0 # Method sweep still open: only oven_roast is listed and researched; other common methods for this cut have not been swept, so the value stays 0 (see Open gaps).
+cooking_methods_researched: 0 # Method sweep still open: only oven_roast and boil are listed and researched; other common methods for this cut have not been swept, so the value stays 0 (see Open gaps).
 quality_assessed: 2026-04-26
 rest_time_min: 5
 rest_time_max: 10
@@ -41,6 +42,7 @@ Rödbetan säljs i svensk butik hela året, med svensk skörd från sensommaren,
 | Method | Leaf | Records | Numeric | Non-numeric | Groups | Status |
 |--------|------|---------|---------|-------------|--------|--------|
 | `oven_roast` | [Oven Roast](./roasted_beets-oven_roast.md) | 6 | 4 | 2 | A, B, C, D | ⚠️ COLLECTION INCOMPLETE — Reviewer sign-off 2026-12-16 |
+| `boil` | [Boil](./roasted_beets-boil.md) | 3 | 0 | 3 | C, D | ⚠️ COLLECTION INCOMPLETE — 3 records (below floor), 0 numeric |
 
 ## Temperature consensus
 
@@ -65,33 +67,33 @@ Every record falls within the cut's single doneness key **tender** (90–100 °C
 
 ## Summary
 
-- **Records:** 6 in **1** method leaf (`oven_roast`) — 4 numeric (records 1–4), 2 non-numeric (records 5–6).
-- **Leaves:** 1 (`oven_roast`); `methods:` lists only `oven_roast`.
-- **Culinary groups present in the leaf:** **A, B, C, D** — matching the leaf's `culinary_groups: [A, B, C, D]`; this cut file has no recipes of its own, so its `culinary_groups` is `[]`.
-- **Traditions (6, none repeated):** Japanese (A), American (B), British (B), Nordic / Swedish (D), Persian (C), Jerusalem / Levantine (C).
-- **Numeric sources:** 4 (records 1–4), which meets the ≥3 analysis gate; the range they give is one identical figure repeated and carries the attribution doubt recorded above.
-- **Negative searches:** 5 logged (Japanese internal-temperature, Chinese, Korean, Hindi, Thai), plus an English `"internal temperature"` query that returned no source stating an internal temperature. Stop rule met.
-- **Sources accepted this stint:** 2 — 小堀紀代美, *dancyu* (record 5) and Antony Worrall Thompson, BBC Food (record 6), both fetched 2026-12-16. Records 1–4 are earlier records, accepted as written and not re-verified.
-- **Reviewer sign-off:** 2026-12-16; the leaf keeps the `COLLECTION INCOMPLETE` marker for the open gaps listed below.
+- **Records:** 9 in **2** method leaves — `oven_roast` 6 (4 numeric, 2 non-numeric) and `boil` 3 (0 numeric, 3 non-numeric).
+- **Leaves:** 2 (`oven_roast`, `boil`); `methods:` lists both. The method sweep is still open: `air_fryer` candidates were logged 2026-12-29 but no leaf was written, and `steam` and `pressure_cooker` were not swept to records.
+- **Culinary groups present:** **A, B, C, D** — the cut file carries `culinary_groups: [A, B, C, D]`, the union of its leaves. `oven_roast` covers A, B, C, D; `boil` covers C and D only (no Group A or Group B boiled-beet record found).
+- **Traditions (8, none repeated within a leaf):** `oven_roast` — Japanese (A), American (B), British (B), Nordic / Swedish (D), Persian (C), Jerusalem / Levantine (C); `boil` — Turkish (C), Swedish (D), Polish (D).
+- **Numeric sources:** 4 (all in `oven_roast`, records 1–4), which meets the ≥3 analysis gate for that leaf; the range they give is one identical figure repeated and carries the attribution doubt recorded above. The `boil` leaf has 0 numeric sources, so its analysis gate stays closed.
+- **Negative searches:** 5 logged in `oven_roast` (2026-12-16: Japanese internal-temperature, Chinese, Korean, Hindi, Thai), plus the 2026-12-29 English internal-temperature re-search (no source-stated internal temperature; search engines blocked to curl) and the `boil` leaf's in-language search log (2026-12-29).
+- **Sources accepted this stint (2026-12-29):** 3 `boil` records — Yemek.com Kırmızı Pancar Salatası (Turkish), Köket.se Färska rödbetor kokta med svarta vinbär (Swedish), CookinPolish Ćwikła (Polish), all fetched 2026-12-29 with curl while the web search tools were down. The 2026-12-16 sources are earlier records, accepted as written.
+- **Reviewer sign-off:** `oven_roast` 2026-12-16; the `boil` leaf has not been reviewed yet. Both leaves keep the `COLLECTION INCOMPLETE` marker for the open gaps listed below.
 
 ## Collection status
 
 | Field | Value |
 |-------|-------|
-| Records | 6 (4 numeric, 2 non-numeric) |
-| Method leaves | 1 (`oven_roast`) |
-| Culinary groups | A, B, C, D |
-| Traditions | 6 (Japanese, American, British, Nordic/Swedish, Persian, Jerusalem/Levantine) |
-| Numeric sources | 4 |
-| Negative searches | 5 logged, plus one English internal-temperature query with no result |
-| `cooking_methods_researched` | 0 — method sweep still open (only `oven_roast` listed and researched) |
-| Leaf warning marker | ⚠️ COLLECTION INCOMPLETE |
-| Reviewer sign-off | 2026-12-16 |
+| Records | 9 (4 numeric, 5 non-numeric) |
+| Method leaves | 2 (`oven_roast`, `boil`) |
+| Culinary groups | cut `[A, B, C, D]`; `oven_roast` A–D; `boil` C, D |
+| Traditions | 8 (oven_roast: Japanese, American, British, Nordic/Swedish, Persian, Jerusalem/Levantine; boil: Turkish, Swedish, Polish) |
+| Numeric sources | 4 (all in `oven_roast`; `boil` has 0) |
+| Negative searches | 5 logged (oven_roast, 2026-12-16), plus the 2026-12-29 internal-temperature re-search and the `boil` leaf log |
+| `cooking_methods_researched` | 0 — method sweep still open (2 leaves; air_fryer candidates logged, steam and pressure_cooker not swept to records) |
+| Leaf warning marker | ⚠️ COLLECTION INCOMPLETE (both leaves) |
+| Reviewer sign-off | `oven_roast` 2026-12-16; `boil` not yet reviewed |
 
 ## Open gaps
 
-1. **No source-stated internal temperature.** No source in any language searched (Japanese, Chinese, Korean, Hindi, Thai, English) states an internal or probe temperature for roasted beet. The 92–96 °C (198–205 °F) range rests on records 1–4, which all carry the same figure as this cut's `doneness` block (target 95 °C, 90–100 °C) without quoting the cited books; records 5 and 6 give only a skewer/squeeze cue. A source that states its own probe or internal figure is still needed, in any tradition.
-2. **Record 4** (Madison) has three numbered steps and no probe-insert step; recorded in the leaf as a collection gap and not rewritten.
-3. **Method sweep open.** `methods:` holds only `oven_roast` and only that method was researched; other common methods for this cut were not swept, no source was fetched for them, no new method was registered and no leaf was created, so `cooking_methods_researched` stays 0.
-4. **Single leaf.** Groups A–D are covered in the oven-roast leaf only; coverage in one leaf does not establish coverage for any other method, and any other method leaf has no records yet.
-5. **Group balance in the one leaf.** Group B holds two records (American, British) and Group C two (Persian, Jerusalem/Levantine); no tradition repeats, and no additional tradition is recorded.
+1. **No source-stated internal temperature.** No source in any language searched (Japanese, Chinese, Korean, Hindi, Thai, English) states an internal or probe temperature for roasted beet. Re-checked 2026-12-29 with the web search tools down and pages read by curl: still none found. The 92–96 °C (198–205 °F) range in `oven_roast` rests on records 1–4, which all carry the same figure as this cut's `doneness` block (target 95 °C, 90–100 °C) without quoting the cited books; records 5 and 6, and all 3 `boil` records, give only a skewer or texture cue. A source that states its own probe or internal figure is still needed, in any tradition.
+2. **Record 4 (Madison) probe step.** Record 4 has three numbered steps; its step 1 now carries the project probe protocol note (2026-12-29) and the pull figure in step 2 is marked as the cut's target, not quoted from the source. The attribution doubt for records 1–4 stays.
+3. **Method sweep open.** `methods:` holds `oven_roast` and `boil`; `boil` has 3 records (below the 4-record floor), 0 numeric sources, and groups C and D only. `air_fryer` candidates were logged in the `boil` leaf search log (Indian, Indian-American, British-Nigerian sites) but no leaf was written this pass; `steam` and `pressure_cooker` were not swept to records. `cooking_methods_researched` stays 0.
+4. **Method coverage per leaf.** `oven_roast` covers A–D; `boil` covers C and D only — no Group A or Group B boiled-beet record was found in the 2026-12-29 searches. Coverage in one leaf does not establish coverage for another.
+5. **Group balance in the `oven_roast` leaf.** Group B holds two records (American, British) and Group C two (Persian, Jerusalem/Levantine); no tradition repeats, and no additional tradition is recorded.

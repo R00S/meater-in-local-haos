@@ -145,19 +145,19 @@ without the artifact ever being written into the repo.
 
 ## Version Numbering
 
-KCE uses three-part versions `a.b.c` (framework v0.1.2, Version numbers). The fourth digit is not used. A change bumps the third part; the next version after `0.11.3` is `0.11.4`.
+KCE uses three-part versions `a.b.c` (framework v0.1.2, Version numbers). The fourth digit is not used. A change bumps the third part; the next version after `0.11.4` is `0.11.5`.
 
 ### 🛑 MANDATORY: Version Update Checklist
 
 **Every change MUST update ALL 4 version locations.** Mismatches cause broken releases.
 
-When bumping the version (for example from `0.11.3` to `0.11.4`):
+When bumping the version (for example from `0.11.4` to `0.11.5`):
 
 ```
-□ 1. manifest.json        → "version": "0.11.4"
-□ 2. __init__.py           → __version__ = "0.11.4"
-□ 3. __init__.py           → Last Change: v0.11.4 - <description>
-□ 4. const.py              → Last Change: v0.11.4 - <description>
+□ 1. manifest.json        → "version": "0.11.5"
+□ 2. __init__.py           → __version__ = "0.11.5"
+□ 3. __init__.py           → Last Change: v0.11.5 - <description>
+□ 4. const.py              → Last Change: v0.11.5 - <description>
      (PANEL_VERSION is a hash of the generated panel, written by the generator)
 ```
 

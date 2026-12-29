@@ -13,11 +13,12 @@ numeric_source_count: 4
 # Roasted Beets × Oven Roast — Recipe Temperature Research
 
 > ⚠️ COLLECTION INCOMPLETE — 6 source records (4 numeric, 2 non-numeric) across groups A, B, C and D
-> (Japanese, American, British, Nordic/Swedish, Persian, Jerusalem/Levantine). Still open: record 4 has
-> three numbered steps and carries no probe-insert step; records 1–4 all carry the same pull figure
-> (92–96 °C) as the cut's `doneness` block and none of them quotes its cited source for that figure;
-> no source found in any language states an internal/probe temperature for roasted beet. This marker is
-> kept for the gaps listed in the cut's Open gaps; Reviewer sign-off recorded 2026-12-16.
+> (Japanese, American, British, Nordic/Swedish, Persian, Jerusalem/Levantine). Still open: records 1–4 all
+> carry the same pull figure (92–96 °C) as the cut's `doneness` block and none of them quotes its cited
+> source for that figure; no source found in any language states an internal/probe temperature for
+> roasted beet (re-checked 2026-12-29 with web search tools down, none found). Record 4's probe-insert
+> step now carries the project probe protocol note (2026-12-29). This marker is kept for the gaps listed
+> in the cut's Open gaps; Reviewer sign-off recorded 2026-12-16.
 
 ## Cut profile
 Oven-roasting whole beets in their skins at 190–200 °C keeps the sweet juices and red-purple colour inside. The skin protects the flesh from direct heat; washing the beets and wrapping them in foil makes the skins slip off easily afterwards. Small to medium beets take 50–70 minutes, larger beets 70–90 minutes. The sources judge doneness by a skewer sliding in with no resistance; the cut's probe target is 92–96 °C at the thickest centre, inserted through the root end.
@@ -82,7 +83,7 @@ Hel rödbeta (*Beta vulgaris*) ugnsrostad fortfarande i skalet vid 190–200 °C
 - 4 medium mixed beetroots (red and golden if available); 1 tbsp olive oil; *dressing:* 2 tbsp aged balsamic vinegar; 2 tbsp extra-virgin olive oil; salt and pepper; 80 g soft goat cheese; 30 g toasted walnuts; 15 g flat-leaf parsley or fresh thyme
 
 **Method**
-1. Preheat oven to 200 °C. Wrap individual beets in foil; roast on a sheet pan. Insert MEATER probe into largest beet through root end.
+1. Preheat oven to 200 °C. Wrap individual beets in foil; roast on a sheet pan. Insert MEATER probe into largest beet through root end (project probe protocol — the source gives no probe step; the pull figure in step 2 is the cut's target, not quoted from the source).
 2. Roast 60–75 min. **Pull at 92–96 °C (198–205 °F).** Cool; peel; slice into wedges.
 3. Drizzle balsamic and olive oil; season. Crumble goat cheese over; scatter walnuts and herbs. Final serving: **warm to room temperature** (earthy, balsamic-sweet, creamy goat cheese, American).
 
@@ -167,10 +168,10 @@ The cook's only real sacrifice is time — whole beets take an hour or more — 
 
 - Records: **6** (4 numeric, 2 non-numeric). Culinary groups present: **A, B, C, D**. Traditions: Japanese, American, British, Nordic/Swedish, Persian, Jerusalem/Levantine — no tradition repeats.
 - Numeric sources: **4** (records 1–4) — analysis gate (≥3) met, so `## Temperature consensus` is opened. Attribution doubt recorded above: records 1–4 carry one identical pull figure that also appears in the cut's `doneness` block, with no source quotation for it.
-- Record 4 has three numbered steps and **no probe-insert step**; recorded here as a collection gap and not rewritten in this stint.
-- Fetch dates: all new web sources fetched **2026-12-16**. Earlier records were not re-verified.
+- Record 4 has three numbered steps; its step 1 now carries the project probe protocol note (added 2026-12-29) and the cut's pull figure in step 2 is marked as the cut's target, not quoted from the source.
+- Fetch dates: web sources fetched **2026-12-16** (records 5–6) and **2026-12-29** (re-search only, no record added). Earlier records were not re-verified.
 - **Method boundary check:** records 5 and 6 both roast whole, unpeeled beetroots in the oven (`oven_roast`) — record 5 foil-wrapped, record 6 unwrapped in a roasting tray, matching the foil/unwrapped variants already described in the leaf profile. Neither uses a different method, so no leaf was split.
-- **Method sweep still open:** the cut's `methods:` list holds only `oven_roast`; other methods for this cut were not researched in this stint and no source was fetched for any of them, so no new method was registered and no leaf was created.
+- **Method sweep still open (updated 2026-12-29):** the cut's `methods:` list now holds `oven_roast` and `boil` (the `boil` leaf was added 2026-12-29 with 3 records). `air_fryer` candidates were logged in the `boil` leaf search log; `steam` and `pressure_cooker` were not swept to records. `cooking_methods_researched` stays 0.
 
 **Search log (language · terms · result)**
 
@@ -183,8 +184,9 @@ The cook's only real sacrifice is time — whole beets take an hour or more — 
 | Hindi | चुकंदर को ओवन में भूनने की विधि रेसिपी | **Negative** — no Hindi-language whole-beet oven-roast recipe with quantities returned. |
 | Thai | บีทรูท อบ โฮล เรซิปี้ | **Negative** — no Thai-language source returned. |
 | English | roast beetroot "internal temperature" 200°F until tender recipe | **No internal-temperature source found** in any tradition; all sources give time + tenderness cue. **Accepted:** BBC Food, Antony Worrall Thompson (record 6). **Rejected:** thespruceeats.com (blocked, HTTP 402 per SOURCE_SURVEY), bbc.co.uk/food/recipes/how_to_cook_beetroot_24214 (how-to compendium, not a single named recipe), various American food blogs (repeat of the leaf's American tradition, or multiple traditions already present). |
+| English | roast beetroot "internal temperature"; fetched air-fryer and how-to beet pages checked for the phrase (2026-12-29) | **Negative (2026-12-29)** — `web_search` and `read_url` tools were down; Bing, DuckDuckGo, Mojeek and Startpage returned blocks or unrelated pages to curl. Pages fetched with curl (pipingpotcurry.com, indianveggiedelight.com, recipesfromapantry.com, spendwithpennies.com how-to) state no internal or probe temperature for beet. No new record accepted for this leaf. |
 
-Stop rule met: after the accepted Japanese and British sources, four further in-language searches (Chinese, Korean, Hindi, Thai) and one English internal-temperature search returned no new acceptable source.
+Stop rule met (2026-12-16). Re-search on 2026-12-29 found no source-stated internal temperature.
 
 ## Tree position
 
