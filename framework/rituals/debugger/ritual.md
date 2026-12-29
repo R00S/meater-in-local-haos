@@ -1,6 +1,6 @@
 # Debugger ritual
 
-Framework version: v0.1.2 from R00S/buffy-partnership.
+Framework version: v0.1.4 from R00S/buffy-partnership.
 
 Home: `meater-in-local-haos`.
 
@@ -41,8 +41,8 @@ The ball and socket side is strict; inside each role the work follows the pull.
 ### 1. Start and timeline
 
 - Read the branch timeline first. Create it if it does not exist (`.github/copilot-instructions.md:39-54`).
-- Read the stint timeline before you start. Add one line for each discovery and failed attempt during the stint (Roos decision, 2026-12-29; `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.2 > Timeline).
-- Every stint ends with a branch timeline entry (Roos decision, 2026-12-29; `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.2 > Timeline).
+- Read the stint timeline before you start. Add one line for each discovery and failed attempt during the stint (Roos decision, 2026-12-29; `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.4 > Timeline).
+- Every stint ends with a branch timeline entry (Roos decision, 2026-12-29; `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.4 > Timeline).
 
 ### 2. Reproduce and stop when the cause is unclear
 
@@ -52,14 +52,14 @@ The ball and socket side is strict; inside each role the work follows the pull.
 
 ### 3. Hand off
 
-- Hand the bug to a fresh agent with the cause report and the timelines (Roos decision, 2026-12-29; `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.2 > Timeline).
+- Hand the bug to a fresh agent with the cause report and the timelines (Roos decision, 2026-12-29; `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.4 > Timeline).
 - The Debugger edits no source file. If the cause is found, the fix goes back to the bug-fix flow (`framework/rituals/bugfix/ritual.md`; Roos decision, 2026-12-29).
 - The branch timeline names the source file, the faulty line and the reproduction when the cause is found (`framework/rituals/bugfix/ritual.md`; Roos decision, 2026-12-29).
 
 ## Gates
 
-- The branch timeline is read before any work, and each discovery and failed attempt is in the stint timeline (`.github/copilot-instructions.md:39-54`; Roos decision, 2026-12-29; `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.2 > Timeline).
-- The stint ends with a branch timeline entry (Roos decision, 2026-12-29; `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.2 > Timeline).
+- The branch timeline is read before any work, and each discovery and failed attempt is in the stint timeline (`.github/copilot-instructions.md:39-54`; Roos decision, 2026-12-29; `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.4 > Timeline).
+- The stint ends with a branch timeline entry (Roos decision, 2026-12-29; `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.4 > Timeline).
 - An unclear cause stops plainly with what was ruled out and what could not be checked (`framework/roles/debugger.md` > Method).
 - The bug is handed to a fresh agent, and the Debugger edits no source file (Roos decision, 2026-12-29).
 

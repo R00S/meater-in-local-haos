@@ -1,6 +1,6 @@
 # Bug-fix ritual
 
-Framework version: v0.1.2 from R00S/buffy-partnership.
+Framework version: v0.1.4 from R00S/buffy-partnership.
 
 Home: `meater-in-local-haos`.
 
