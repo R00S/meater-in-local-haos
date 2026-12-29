@@ -107,8 +107,6 @@ Ugnsstekning är den klassiska och mest använda metoden för rostade potatisar.
 
 ---
 
----
-
 ### 6. Fırında Patates (Neşe Ümit Tan, Yemek.com, Turkey)
 **Inspired by**: Neşe Ümit Tan, Yemek.com, https://yemek.com/tarif/firinda-patates/ (published 2026-10-22; modified 2026-10-22; fetched 2026-12-29). Turkish - **Culinary Group C**.
 **Serves**: 1 tray · **Prep**: 5 min · **Cook**: 25 min · **Rest**: not stated

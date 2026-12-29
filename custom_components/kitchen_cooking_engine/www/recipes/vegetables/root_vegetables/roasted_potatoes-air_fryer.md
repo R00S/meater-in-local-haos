@@ -156,7 +156,7 @@ This leaf holds **6 source recipes**: five from UK and US traditions and one Dan
 | Well Plated | American (B) | 177 °C then 204 °C / 350 then 400 °F | 25 min | not stated | not stated |
 | Madensverden.dk | Danish (D) | 180 °C | 20 min | not stated | not stated |
 
-What the six establish is the shape of the cook, not an internal temperature. The basket temperature stays in a narrow band (177 to 204 °C) while time runs from 20 to 30 minutes; raw pieces take the longer end, while a parboiled batch takes the shorter end. Three cards change the temperature inside one cook, and the Danish card judges the potato with a skewer instead of colour. No `## Temperature consensus` is opened below three numeric sources.
+What the six establish is the shape of the cook, not an internal temperature. The basket temperature stays in a narrow band (177 to 204 °C) while time runs from 20 to 30 minutes; raw pieces take the longer end, while a parboiled batch takes the shorter end. Two cards change the temperature inside one cook, and the Danish card judges the potato with a skewer instead of colour. No `## Temperature consensus` is opened below three numeric sources.
 
 ## What makes this method special
 
