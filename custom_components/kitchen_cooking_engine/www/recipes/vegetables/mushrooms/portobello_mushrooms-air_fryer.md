@@ -6,8 +6,22 @@ name: Portobello Mushrooms × Air Fryer
 category: vegetables
 meat: mushrooms
 cut_type: Mushrooms
+culinary_groups: [B]
 -->
 # Portobello Mushrooms × Air Fryer — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — updated 2026-12-29
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `vegetables` |
+| Cut type folder | `mushrooms/` |
+| Cut slug | `portobello_mushrooms` |
+| Method slug | `air_fryer` |
+| File | `portobello_mushrooms-air_fryer.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/vegetables/mushrooms/portobello_mushrooms-air_fryer.md` |
 
 ## Cut profile
 
@@ -150,6 +164,13 @@ Att air-frya portobellohättor tillagar dem på 6–15 minuter vid 180–200 °C
 
 ---
 
-## Collection status
+## Collection status and search log
 
-Six fetched air-fryer recipes replace the four earlier cookbook adaptations. All six are Group B. None publishes a core temperature; all judge by browning, tenderness or a fork. No consensus table is drawn.
+- **HEAD records kept verbatim.** The six records from 2026-12-15 (Joy Shull, Harry & Johan, Samantha Rowland, Lisa Wychopen, Rachna Parmar, Annie) are kept exactly as written; this pass added only `culinary_groups`, the Tree position table, the status marker and this log. No new record was added because the leaf already holds the 6-record collection ceiling and the HEAD records may not be removed to make room.
+- **Culinary-group coverage:** B ×6 (all American). Group A, C and D are absent. `culinary_groups: [B]`. This is an honest gap: a Turkish query (`portobello air fryer tarifi`) returned no qualifying card, and no other air-fryer search was run because a seventh record would exceed the 4–6-record collection ceiling. The gap stays recorded for a future pass that is allowed to replace a HEAD record with a documented reason.
+- **Numeric evidence:** 0 numeric probe sources. All six records explicitly state that the source gives no internal temperature and judges by browning, tenderness, a fork or a stem press. **No consensus table** (3-source gate not met).
+- **Medium figures:** 6 air-fryer settings (r1–r6: 204, 200, 199, 193, 180 and 188 °C / 400, 400, 390, 380, 360 and 370 °F). All six sit above the cut's declared 175 °C ceiling and are flagged as cooking-medium settings, not probe readings.
+- **Flagged records:** 6 (all on the medium setting, not as probe breaches).
+- **Searches (2026-12-29):** `portobello air fryer tarifi` (Turkish) returned no qualifying card; because the leaf is already at six records, no further air-fryer search was run.
+
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-29. Six saved source recipes on six distinct URLs (all HEAD); groups B ×6; 0 numeric, 6 medium (all flagged), 0 no figure; no consensus table.
