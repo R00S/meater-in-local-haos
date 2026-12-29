@@ -10,9 +10,9 @@ The KCE bug-fix flow, built only from what the KCE repo records. Where the repo 
 
 No KCE role file records a bug-fix role. No KCE file records a Debugger role or a debug step, and no KCE file assigns bug fixing to a named agent.
 
-Open: Does KCE use a Debugger role, and when does a bug go to it? The Open item under Debugger use is the same item.
+Open: Does KCE get a Debugger ritual, and when does a bug go to it? No KCE file records a Debugger role or a debug step. Each stint ends with a timeline entry; the stint timeline holds the detail during the stint. The Open item under Debugger use is the same item.
 
-Recommendation for Roos: Use the branch timeline as the debug step: record each discovery and failed attempt there, and hand the bug to a fresh agent when the cause is still unclear. Add a Debugger role only if that step fails.
+Recommendation for Roos: Add a small KCE-owned Debugger ritual when a bug's cause stays unclear after the source files are read. Make the stint timeline rule global in `framework/FRAMEWORK.md` so every ritual uses it.
 
 Role additions: none. The ritual uses no KCE role, so it has no role addition files.
 
@@ -59,13 +59,8 @@ The ball and socket side is strict; inside each role the work follows the pull.
 - The testing guide asks for the browser console output, a screenshot, the appliance clicked, the panel version and a hard refresh (`docs/PHASE_1_TESTING_GUIDE.md:278-286`).
 - Bug fixes are recorded against issue numbers in branch timelines, for example issues #83, #84 and #85 (`docs/old-branch-timelines/remove-placeholder-meatloaf-recipe-0.6.2.x.md:3-4`; `docs/fix-issue-85-0.7.0.x.md:1-5`).
 
-Open: What must a bug report contain before work starts, and who decides whether it is accepted?
-
-Recommendation for Roos: Treat the issue checklist above as the entry gate: version, steps, expected vs actual, and console output or workflow run URL. Let the owner (Roos) accept the issue.
-
-Open: How are bug reports triaged or prioritised? No KCE file records a triage or priority rule.
-
-Recommendation for Roos: Work issues in the order filed unless Roos marks one urgent, and record the chosen issue number in the branch timeline.
+- Roos decision (2026-12-29): A bug report is accepted when it has the issue details above and the fix looks doable. The agent checks the GitHub issue tracker daily and starts a bug-fix stint without asking when an issue looks doable. For a new feature bigger than very small, ask Roos first.
+- Roos decision (2026-12-29): Work issues in the order filed unless Roos marks one urgent. Record the chosen issue number in the branch timeline.
 
 ### 3. Find the cause
 
@@ -76,9 +71,7 @@ Recommendation for Roos: Work issues in the order filed unless Roos marks one ur
 - Be honest about what is not known. Do not write a partial fix and present it as complete, add placeholder code, move on while the current task is broken, or leave syntax errors (`.github/copilot-instructions.md:236-275`).
 - Record each discovery, failed attempt and implemented fix in the branch timeline (`.github/copilot-instructions.md:53`).
 
-Open: What evidence must a root-cause record contain, and when is a bug's cause considered found? KCE records the branch timeline root-cause sections and the source-reading rules above, but no separate evidence bar.
-
-Recommendation for Roos: Require the branch timeline to name the source file, the faulty line and the reproduction, and treat the cause as found when that source explains the reported symptom.
+- Roos decision (2026-12-29): The branch timeline names the source file, the faulty line and the reproduction. The cause is considered found when that source explains the reported symptom.
 
 ### 4. Fix the source of truth
 
@@ -96,13 +89,8 @@ Recommendation for Roos: Require the branch timeline to name the source file, th
 - Verify a published release on the owner's Home Assistant: reload the Marketplace config entry, refresh `update.kitchen_cooking_engine_update`, call `update/install`, restart Home Assistant, poll `/api/config` until `state` is `RUNNING` (`AGENTS.md:18-21`; `.github/copilot-instructions.md:199-203`). Then check `manifest/get` version, the panel asset `/kitchen_cooking_engine_panel/kitchen-cooking-panel.js`, one `start_cook` → `stop_cook` cycle on the session sensor, and `system_log/list` filtered for `kitchen_cooking_engine` — expect zero entries (`AGENTS.md:22-26`; `.github/copilot-instructions.md:204-208`).
 - HACS validation runs on push, pull request, manual and daily schedule; hassfest runs on push/PR to `main`, manual and nightly (`.github/workflows/hacs-validation.yml:1-12`; `.github/workflows/hassfest.yml:1-14`).
 
-Open: Must a bug fix add a new test or regression test? No KCE file records that rule.
-
-Recommendation for Roos: Add one regression test under `tests/` for each bug fix, or state in the branch timeline why a test is not practical.
-
-Open: Which device, probe or Home Assistant setup must a bug fix be tested on before release? KCE records the owner's HAOS verification steps and manual user testing via HACS, but no per-bug test-target rule.
-
-Recommendation for Roos: Test every integration bug on the owner's HAOS instance, and name in the branch timeline the probe and the device from the bug report.
+- Roos decision (2026-12-29): Add one regression test under `tests/` for each bug fix. If a test is not practical, state why in the branch timeline.
+- Roos decision (2026-12-29): Test every integration bug on the owner's HAOS instance. Name in the branch timeline the probe and the device from the bug report.
 
 ### 6. Version bump and branch record
 

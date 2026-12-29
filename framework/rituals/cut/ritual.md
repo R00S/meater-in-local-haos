@@ -132,9 +132,7 @@ What the KCE repo records as recurring checks:
 - The daily CI checks are HACS validation by schedule and hassfest nightly (`.github/workflows/hacs-validation.yml:4-7`; `.github/workflows/hassfest.yml:8-10`; `.github/workflows/README.md:13, 395`).
 - Release and live verification follow steps 8 above (`AGENTS.md:9-26`; `.github/workflows/README.md:16-53`).
 
-Open: What is the daily checkpoint, when does it run, and where is its result recorded? No KCE file in this repo records a rule named "daily checkpoint", its schedule, its owner or what it must check. The partnership repo records that "The daily dev release ran on 898d4a57" (`buffy-partnership/CONTEXT.md:58`), but no KCE file says when it runs, who runs it or what it checks.
-
-Recommendation for Roos: Make the daily checkpoint a short check of the nightly hassfest and HACS results plus new bug issues, and record the result in the branch timeline or a daily note in the repo.
+- Roos decision (2026-12-29): The daily checkpoint is a short daily check of the nightly hassfest and HACS results and new issues in the GitHub issue tracker. Record the result in the branch timeline or a daily note in the repo. Start a bug-fix stint without asking when an issue looks doable; ask Roos first for a new feature bigger than very small.
 
 ## Gates
 
