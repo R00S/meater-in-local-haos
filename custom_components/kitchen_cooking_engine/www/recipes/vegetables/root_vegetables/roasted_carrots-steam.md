@@ -290,4 +290,6 @@ same method with a glaze built in.
   numeric sources a consensus table needs.
 - **Negative searches (2026-12-15)**: Turkish `buğulama havuç` and Moroccan steamed-carrot searches returned no further qualifying recipe beyond the Moroccan card; no additional numeric steamed-carrot source was found.
 
+- **Negative searches (2026-12-29)**: `web_search` and `read_url` tools were down; searches ran by curl against site search pages and the `referentiel-restauration-collective.fr` carrot recipe list (`carottes-vapeur-nature`, `carottes-a-la-vapeur`, `carottes-blanchies-nature` and others). No source states a numeric serving temperature and no additional numeric steamed-carrot source was found. Search terms included English (`steamed carrots internal temperature probe`), Danish, French and Chinese; general search engines returned no relevant pages. Still 1 numeric source.
+
 > ⚠️ **COLLECTION GATE MET (7 sources, six national traditions, four groups) — ANALYSIS GATE NOT MET (1 numeric source).** Verified 2026-12-06; Moroccan card added 2026-12-15.

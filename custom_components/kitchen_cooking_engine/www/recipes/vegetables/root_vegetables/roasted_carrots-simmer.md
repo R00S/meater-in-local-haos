@@ -9,7 +9,7 @@ cut_type: Root Vegetables
 rest_time_min: 0
 rest_time_max: 1
 carryover_temp_c: 1
-culinary_groups: [B, D]
+culinary_groups: [A, B, D]
 -->
 # Roasted Carrots × Simmer — Recipe Temperature Research
 
@@ -36,10 +36,12 @@ browned") and what separates this leaf from the roast and grill leaves.
 
 The sugar is what makes the finish delicate: it is what turns the last of the water into a glaze, and
 it is also what burns if the pan is left alone at the end, so every source here tells the cook to
-watch the pan and stir in the final minutes. Three of the four cover the pan — one with a lid, one
+watch the pan and stir in the final minutes. Three of the five cover the pan — one with a lid, one
 with a paper cartouche laid on the carrots — and the difference shows in the time: the covered French
-version takes thirty minutes, the cartouche version fifteen, and the Danish restaurant version, which
-simmers in carrot juice instead of water, eight to ten before the lid comes off for the reduction.
+version takes thirty minutes, the cartouche version fifteen, the Danish restaurant version, which
+simmers in carrot juice instead of water, eight to ten before the lid comes off for the reduction,
+and the Japanese glacé simmers open in butter, sugar and water for ten to fifteen minutes before the
+liquid is boiled down to a glaze.
 
 ## Styckesprofil
 
@@ -53,12 +55,13 @@ skiljer den här filen från ugns- och grillfilerna.
 
 Sockret är det som gör avslutningen känslig: det är sockret som förvandlar det sista vattnet till en
 glasyr, och det är samma socker som bränns om pannan lämnas utan tillsyn på slutet, och därför säger
-alla källor här åt kocken att hålla koll och röra de sista minuterna. Tre av fyra lägger lock över
+alla källor här åt kocken att hålla koll och röra de sista minuterna. Tre av fem lägger lock över
 pannan — ett med lock, ett med en papperskartusch som läggs direkt på morötterna — och skillnaden syns
-i tiden: den franska lockversionen tar trettio minuter, kartuschversionen femton, och den danska
+i tiden: den franska lockversionen tar trettio minuter, kartuschversionen femton, den danska
 restaurangversionen, som sjuder i morotsjuice i stället för vatten, åtta till tio innan locket åker av
-för reduceringen. I Sverige är det här glacerade morötter eller "vichy", och de serveras som
-tillbehör till stekt kött och fisk, inte som egen rätt.
+för reduceringen, och den japanska glacén sjuder öppet i smör, socker och vatten i tio till femton
+minuter innan vätskan kokas in till en glasyr. I Sverige är det här glacerade morötter eller "vichy",
+och de serveras som tillbehör till stekt kött och fisk, inte som egen rätt.
 
 ## Source recipes
 
@@ -91,7 +94,7 @@ tillbehör till stekt kött och fisk, inte som egen rätt.
 **Inspired by**: Nagi and Jean-Baptiste Alexandre, "French Glazed Carrots (Carottes Vichy)", RecipeTin Eats; https://www.recipetineats.com/french-glazed-carrots-carottes-vichy-recipe/ (fetched 2026-12-06, HTTP 200)
 **Serves**: 6 · **Prep**: 10 min · **Cook**: 15 min · **Rest**: none
 
-*The most precise of the four: a paper cartouche is laid on the carrots instead of a lid, "so they cook quickly and evenly while allowing just enough liquid to evaporate" — and the source states the target texture twice, very soft all the way through and not browned at all.*
+*The most precise of the five: a paper cartouche is laid on the carrots instead of a lid, "so they cook quickly and evenly while allowing just enough liquid to evaporate" — and the source states the target texture twice, very soft all the way through and not browned at all.*
 
 **Ingredients**
 - 800 g carrots, peeled and sliced into 6 mm rounds
@@ -162,12 +165,37 @@ tillbehör till stekt kött och fisk, inte som egen rätt.
 
 ---
 
+### 5. デリッシュキッチン (Delish Kitchen) — 基本のにんじんグラッセ (Japanese)
+**Inspired by**: デリッシュキッチン (Delish Kitchen, 株式会社エブリー), "基本のにんじんグラッセ" (Basic Carrot Glacé), recipe supervised by a registered dietitian; https://delishkitchen.tv/recipes/198342474576429414 (fetched 2026-12-29, HTTP 200; published 2018-05-31, updated 2026-08-31)
+**Source**: https://delishkitchen.tv/recipes/198342474576429414 · **Fetched**: 2026-12-29 · **Source strength**: named publication (Delish Kitchen, 株式会社エブリー), recipe supervised by a registered dietitian
+**Tradition**: Japanese · **Culinary group**: A · **Cut name used by source**: にんじん (carrot) · **Method**: carrot batons simmered open in butter, sugar, salt and water until the liquid reduces to a glaze
+**Serves**: 2 · **Prep**: not stated · **Cook**: about 15 min · **Rest**: none
+
+*The Japanese Western-style side (洋食の付け合わせ): carrot batons simmered open in butter, sugar, salt and water until the liquid reduces to a glaze. It is the only Group A card in this leaf and the simplest construction of the five — no lid, no cartouche and no stock, just the four glaze ingredients and 200 ml water.*
+
+**Ingredients**
+- 1 carrot (150 g)
+- 1 tbsp sugar
+- ⅓ tsp salt
+- 20 g salted butter
+- 200 ml water
+
+**Method**
+1. Cut the carrot into 5 cm lengths; quarter the thick parts lengthwise and halve the thin parts lengthwise, then bevel the corners (*mentori*, 面取り) so the edges do not crumble.
+2. Put the carrot, sugar, salt, butter and water in a saucepan and heat; cook over low heat for 10–15 minutes.
+3. If any water remains, raise the heat to high and stir until the liquid is gone and the carrots are glossy.
+4. Insert the probe into the centre of the thickest carrot piece in the pan. **Pull temperature: not stated by source** — the test is 10–15 minutes at low heat, then a glossy surface once the water has been cooked away.
+5. Serve as a side dish. Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature evidence — the consensus gate is not met
 
-This leaf holds **four source recipes from four national traditions** (France, Australia, Denmark,
-Britain) and **two culinary groups** (B for France, Australia and Britain; D for Denmark), so the
-collection gate is satisfied and the group row for A and C is recorded below as searched and empty.
-The analysis gate is not met: no source states a pull temperature or a numeric serving temperature.
+This leaf holds **five source recipes from five national traditions** (France, Australia, Denmark,
+Britain, Japan) and **three culinary groups** (A for Japan; B for France, Australia and Britain; D for
+Denmark), so the collection gate is satisfied and the group row for C is recorded below as searched
+and empty. The analysis gate is not met: no source states a pull temperature or a numeric serving
+temperature.
 
 | Source | Tradition (group) | Liquid | Cover | Time | Doneness cue |
 |--------|-------------------|--------|-------|------|--------------|
@@ -175,12 +203,15 @@ The analysis gate is not met: no source states a pull temperature or a numeric s
 | RecipeTin Eats | Australian (B) | 180 ml water + 30 g butter + 4 tsp sugar | cartouche | 15 min | very soft through, no browning, syrupy glaze |
 | Aamanns | Danish (D) | 100 ml pressed carrot juice + 50 g butter, no sugar | lid, then open | 8–10 min + reduction | knife tip: tender but not mushy |
 | Feast Glorious Feast | British (B) | water to cover + 30 g butter + 2 tbsp sugar | none | about 20 min | water gone, glaze formed, not caramel |
+| Delish Kitchen | Japanese (A) | 200 ml water + 20 g salted butter + 1 tbsp sugar | none | 10–15 min + reduction | liquid cooked away, glossy surface |
 
 The disagreement worth keeping is structural rather than numeric. The two French-derived versions
 cook slowly in a shallow liquid and reduce it; the Danish one uses no water and no sugar and gets its
 glaze from the carrots' own juice; the British one uses the most sugar and the least liquid and warns
 about the moment the glaze turns to caramel — which is the failure mode this method has instead of an
-overcooked centre. None of them probes, and the closest any of them comes to a number is a time.
+overcooked centre; the Japanese glacé is the barest form of the glaze cook, simmering open in water,
+butter, sugar and salt and reducing the liquid at the end. None of them probes, and the closest any of
+them comes to a number is a time.
 
 ## What makes this method special
 
@@ -209,17 +240,28 @@ gets evenness: no raw core, no burnt tip, and a sauce made from the cooking liqu
   English (`vichy carrots`, `glazed carrots`, `french glazed carrots`), Swedish (`glacerade morötter`,
   `morötter vichyvatten`), Danish (`glaserede gulerødder`, `honningglaserede gulerødder`).
 - **Fetched and read in full (HTTP 200, 2026-12-06)**: cuisineculinaire.com, recipetineats.com,
-  aamanns.dk, feastgloriousfeast.com.
+  aamanns.dk, feastgloriousfeast.com; and on 2026-12-29: delishkitchen.tv.
 - **Examined and not used**: NYT Cooking's *Vichy Carrots* (subscriber wall — the indexed excerpt was
   not enough to cite a full ingredient list), lacuisinedannie.20minutes.fr, cuisineaz.com,
   750g.com, academiedugout.fr, papillesetpupilles.fr (all French duplicates of the French card),
   culinaryhill.com and americastestkitchen.com (US, and ATK's *Buttered Carrots* is a covered-skillet
   butter-steam rather than a liquid simmer), mandekogebogen.dk and ztove.com (Danish duplicates),
-  meyers.dk (glazed carrots as a component of a pork dish, not a carrot recipe of its own).
-- **Culinary groups represented**: B (French, Australian, British) and D (Danish). **Groups A and C
-  are empty and were searched**: the glaze family is a French and Northern European construction;
-  Turkish and South Asian carrot cookery found in this pass is fried, stewed in a masala or cooked in
-  milk as a dessert, and none of the pages read presents a liquid-simmered glazed carrot.
+  meyers.dk (glazed carrots as a component of a pork dish, not a carrot recipe of its own);
+  marmiton.org *Carottes à la marocaine* (2026-12-29; raw grated carrots with cumin and lemon, not a
+  cooked simmer).
+- **Culinary groups represented**: A (Japanese), B (French, Australian, British) and D (Danish).
+  **Group C is empty and was searched**: the glaze family is a French and Northern European
+  construction; Turkish and South Asian carrot cookery found in earlier passes is fried, stewed in a
+  masala or cooked in milk as a dessert, and none of the pages read presents a liquid-simmered glazed
+  carrot. The 2026-12-29 pass added Group A with the Japanese Delish Kitchen glacé card.
+- **Negative and later searches (2026-12-29)**: `web_search` and `read_url` tools were down; searches
+  were run with curl against site sitemaps and search pages, and search engines returned no relevant
+  pages. Japanese (`にんじん 煮物 レシピ`, Delish Kitchen search `にんじん`, sirogohan.com sitemap)
+  found the Delish Kitchen にんじんグラッセ card (accepted, record 5). Turkish (yemek.com recipe
+  sitemap, 423 `havuç` slugs) offered only `balli-havuc` (oven roast at 220 °C, not simmer) and
+  `havuc-kavurma` (sauté); no Turkish simmered-carrot recipe found. Moroccan searches (marmiton.org
+  `carottes marocaines`) returned only a raw grated-carrot salad, not a cooked simmer. No Group C
+  simmer record and no numeric source were found.
 - **Numeric sources:** 0. **No `## Temperature consensus` is opened.**
 
-> ⚠️ **COLLECTION COMPLETE (4 sources, 4 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06.
+> ⚠️ **COLLECTION COMPLETE (5 sources, 5 traditions) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06; Japanese card added 2026-12-29.

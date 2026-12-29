@@ -248,4 +248,6 @@ the pieces that colour too fast. Four of the five cards work by fork and colour;
 - **Numeric sources:** 1 (pull only). **No `## Temperature consensus` is opened.**
 - **Negative searches (2026-12-15)**: US and UK grilled-carrot searches found the Hey Grill Hey card; no source gave a numeric serving temperature; no additional numeric Group A or C grilled-carrot source was found.
 
+- **Negative searches (2026-12-29)**: `web_search` and `read_url` tools were down; searches ran by curl against site search pages and recipe lists. Searched English (`grilled carrots internal temperature`), Swedish and Turkish terms; no second numeric grilled-carrot source and no numeric serving temperature were found. Still 1 numeric source.
+
 > ⚠️ **COLLECTION COMPLETE (5 sources, four groups) — ANALYSIS GATE NOT MET (1 numeric source, no numeric serving temperature).** Verified 2026-12-06; US card added 2026-12-15.

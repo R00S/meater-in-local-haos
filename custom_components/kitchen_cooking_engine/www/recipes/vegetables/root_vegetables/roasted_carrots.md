@@ -108,7 +108,7 @@ Rostade morötter ska därför skäras jämnt och kontrolleras med kniv, inte me
 | Air Fryer | `roasted_carrots-air_fryer.md` | ✅ 6 sources (FR, UK, CA, NO, TR, IN) — groups A/B/C/D, 0 numeric (TR 2026-12-06, IN 2026-12-15) |
 | Sauté | `roasted_carrots-saute.md` | ✅ 4 sources (IN, TR, SE, UK) — groups A/B/C/D, 0 numeric (rebuilt 2026-12-05) |
 | Grill | `roasted_carrots-grill.md` | ✅ 5 sources (IN, US ×2, LB, SE) — groups A/B/C/D, **1 numeric** (195–200 °F pull, Hey Grill Hey) (new 2026-12-06, US card 2026-12-15) |
-| Simmer | `roasted_carrots-simmer.md` | ✅ 4 sources (FR, AU, DK, UK) — groups B/D, 0 numeric (new 2026-12-06) |
+| Simmer | `roasted_carrots-simmer.md` | ✅ 5 sources (FR, AU, DK, UK, JP) — groups A/B/D, 0 numeric (new 2026-12-06, JP 2026-12-29) |
 | Steam | `roasted_carrots-steam.md` | ✅ 7 sources (DK, SE, US, FR, CN ×2, MA) — groups A/B/C/D, **1 numeric** (85 °C probe) (new 2026-12-06, MA 2026-12-15) |
 
 ## Method survey (2026-12-05, closed 2026-12-06)
@@ -188,8 +188,28 @@ name the vegetable and then the dish (*rostade morötter*, *ovnsbakte gulrøtter
 the vegetable with the dish named after the pair (*gajar matar ki sabzi*). English is the outlier: its
 recipe vocabulary is about the cut shape (halves, batons, diagonals) rather than about the vegetable.
 
+## Summary
+
+- **Records:** 33 in **6** method leaves — `oven_roast` 6, `air_fryer` 6, `saute` 4, `grill` 5, `simmer` 5, `steam` 7.
+- **Leaves:** 6; `methods:` lists all six. `cooking_methods_researched: 1` (method survey closed 2026-12-06).
+- **Culinary groups present:** **A, B, C, D** in the cut file. Five leaves (`oven_roast`, `air_fryer`, `saute`, `grill`, `steam`) cover A–D; `simmer` covers A, B and D only (no Group C record found).
+- **Numeric sources:** 2 total — the French catering card in `steam` (85 °C core, probe) and the American grill card in `grill` (195–200 °F / 90.6–93.3 °C pull). No leaf has the three numeric sources needed to open a `## Temperature consensus`, and no source states a numeric serving temperature.
+- **Negative searches:** logged in each leaf. The 2026-12-29 pass found no source-stated internal or serving temperature for any carrot method and no Group C simmered-carrot source.
+
+## Collection status
+
+| Field | Value |
+|-------|-------|
+| Records | 33 (2 numeric: 1 pull, 1 core; 31 non-numeric) |
+| Method leaves | 6 (`oven_roast`, `air_fryer`, `saute`, `grill`, `simmer`, `steam`) |
+| Culinary groups | cut `[A, B, C, D]`; all leaves A–D except `simmer` (A, B, D) |
+| Numeric sources | 2 (`grill` 1, `steam` 1); no leaf reaches 3 |
+| `cooking_methods_researched` | 1 — method survey closed 2026-12-06 |
+| Leaf warning marker | No leaf carries `COLLECTION INCOMPLETE`; all six leaves carry `ANALYSIS GATE NOT MET` (the two numeric leaves `grill` and `steam` each hold fewer than three numeric sources) |
+
 ## Open gaps
 
-- All six leaves cover Groups A–D. The steam leaf carries the only source-stated core figure (85 °C); the grill leaf adds a home-cook pull of 195–200 °F (90.6–93.3 °C). The other leaves remain time-plus-colour.
+- Five of the six leaves cover Groups A–D; the `simmer` leaf covers A, B and D only, with Group C recorded as searched and empty. The `steam` leaf carries the only source-stated core figure (85 °C); the `grill` leaf adds a home-cook pull of 195–200 °F (90.6–93.3 °C). The other leaves remain time-plus-colour.
+- No leaf reaches the three numeric sources needed for a `## Temperature consensus`, and no source states a numeric serving temperature. The 2026-12-29 pass found no new numeric carrot source in Swedish, German, French, English, Japanese, Turkish or Moroccan searches.
 - `boil` is not a separate leaf: no fetched source boils carrots as a dish in its own right; boiling appears only as a parboiling step inside the grill and oven cards.
 - `name_da` *Bagte gulerødder* is still not attested by any Danish page read; it remains a label rather than a quoted retail term.

@@ -267,4 +267,6 @@ and the worst for whole thick carrots, which brown before they soften. The cook 
   Chinese-language searches (`烤胡萝卜 烤箱`) still return pages that block this sandbox.
   On 2026-12-15 the American card by Jessica Gavin was fetched and added as the sixth source.
 
+- **Negative searches (2026-12-29)**: `web_search` and `read_url` tools were down; searches ran by curl against site search pages and the `referentiel-restauration-collective.fr` carrot recipe list (`carottes-roties-au-four-au-miel`, `carottes-roties-au-four`, `carottes-fondantes-basse-temperature-miel-thym` and others). No source states a pull/core temperature or numeric serving temperature. Search terms included Swedish (`morötter ugn innertemperatur`), German (`Möhren Kerntemperatur`), French (`carottes rôties au four température à coeur sonde`) and English (`roasted carrots internal temperature`); general search engines returned no relevant pages. Still 0 numeric sources.
+
 > ⚠️ **COLLECTION COMPLETE (6 sources, six national traditions, four groups) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06; US card added 2026-12-15.

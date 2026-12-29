@@ -6,15 +6,16 @@ name: Roasted Beets × Boil
 category: vegetables
 meat: root_vegetables
 cut_type: Root Vegetables
-culinary_groups: [C, D]
-record_count: 3
+culinary_groups: [A, C, D]
+record_count: 4
 numeric_source_count: 0
 -->
 # Roasted Beets × Boil — Recipe Temperature Research
 
-> ⚠️ COLLECTION INCOMPLETE — 3 source records (0 numeric) across groups C and D
-> (Turkish, Swedish, Polish), all fetched 2026-12-29. Below the 4-record floor; open
-> gaps are listed in the cut file. No source states an internal or probe temperature.
+> ⚠️ COLLECTION INCOMPLETE — 4 source records (0 numeric) across groups A, C and D
+> (Japanese, Turkish, Swedish, Polish), all fetched 2026-12-29. Collection floor met
+> (4 records); the analysis gate stays closed (0 numeric sources). No source states an
+> internal or probe temperature; open gaps are listed in the cut file.
 
 ## Cut profile
 Beetroot (*Beta vulgaris*) is a dense storage root that cooks evenly in simmering water. Boiling softens the pectin in the cell walls until the flesh goes tender and lets the skin slip off afterwards. Some cooks peel before boiling and others keep the skin on so the red betalain colour stays inside the root. Because the water buffers the heat, carryover after the pot comes off the heat is small; the wait after boiling is for handling and peeling, not for cooking through.
@@ -96,33 +97,58 @@ Rödbeta (*Beta vulgaris*) i kokande vatten är den enkla vardagsmetoden: roten 
 
 ---
 
+### 4. ビーツのマリネ (Beet Marinade), Japan
+**Inspired by**: デリッシュキッチン (Delish Kitchen, 株式会社エブリー), "ビーツのマリネ" (Beet Marinade), recipe supervised by a registered dietitian, https://delishkitchen.tv/recipes/224445622642541021 (fetched 2026-12-29, HTTP 200; published 2018-11-27 per the page metadata, updated 2026-02-03)
+**Source**: https://delishkitchen.tv/recipes/224445622642541021 · **Fetched**: 2026-12-29 · **Source strength**: named publication (Delish Kitchen, 株式会社エブリー), recipe supervised by a registered dietitian
+**Tradition**: Japanese · **Culinary group**: A · **Cut name used by source**: ビーツ (*bītsu*, beet) · **Method**: whole unpeeled beets boiled in water with vinegar and salt, then marinated and served cold
+**Serves**: 2 · **Prep**: not stated · **Cook**: 30 min boiling plus 2–3 h chilling (total time on page 180 min) · **Rest**: 2–3 h in the refrigerator
+
+**Ingredients**
+- 1 beetroot (ビーツ), whole and unpeeled
+- 8 pitted black olives (ブラックオリーブ, 種なし)
+- 1 tbsp vinegar (酢)
+- ⅓ tsp salt (塩)
+- Chopped parsley (パセリ, 刻み), a little
+- *Marinade*: 3 tbsp olive oil; 1½ tbsp lemon juice; ⅓ tsp salt; a little pepper
+
+**Method**
+1. Put the whole unpeeled beet, vinegar, salt and enough water to cover the beet in a pot and heat. When it boils, cover and lower the heat; boil gently for about 30 minutes, then turn off the heat and let the beet cool in the pot. Insert the MEATER probe through the root end into the geometric centre of the beet before it goes in (project probe protocol — the source gives no probe step and no temperature).
+2. **Pull temperature: not stated by source.** The source's own cue: the page's cooking note says to pierce with a bamboo skewer (竹串) and boil until it slides straight through, because the time depends on the size of the beet.
+3. Put the cooked beet on a board lined with cling film, peel it, halve it lengthwise and cut each half into 6 radial wedges.
+4. Mix the marinade ingredients in a bowl, add the beets and olives and toss, then cover loosely and chill in the refrigerator for 2–3 hours.
+5. Serve on a plate and scatter with chopped parsley. Final serving temperature: **not stated by source** (served cold as a marinade; no figure given in the source).
+
+---
+
 ## Temperature consensus — not opened (0 numeric sources)
 
-> ⚠️ **ANALYSIS GATE NOT MET.** This leaf holds 3 full source recipes and **0 numeric sources**: none of the three pages states an internal or pull temperature. Under `RECIPE_ANALYSIS_TOR.md` (Purpose; Verification Step 2) the `## Temperature consensus` table and its °C range stay unwritten below 3 numeric sources, and no figure is estimated, converted or back-filled from a time. The leaf is also below the 4-record collection floor. Both gaps are corpus facts about boiled beet, not a research failure.
+> ⚠️ **ANALYSIS GATE NOT MET.** This leaf holds 4 full source recipes and **0 numeric sources**: none of the four pages states an internal or pull temperature. Under `RECIPE_ANALYSIS_TOR.md` (Purpose; Verification Step 2) the `## Temperature consensus` table and its °C range stay unwritten below 3 numeric sources, and no figure is estimated, converted or back-filled from a time. The leaf is at the 4-record collection floor. Both gaps are corpus facts about boiled beet, not a research failure.
 
 ### Non-numeric comparators (source's own cue, verbatim sense)
 
 | Tradition | Cut name used | Method | Source-stated doneness cue | Internal temp |
 |---|---|---|---|---|
+| Japanese (Delish Kitchen) | ビーツ | whole unpeeled beet boiled covered in water with vinegar and salt, then marinated | "竹串などを刺してすっと通るまで" (until a bamboo skewer slides straight through), about 30 min | not stated |
 | Turkish (Yemek.com) | kırmızı pancar | peeled whole beets boiled in water | "yumuşayana kadar" (until soft), about 15 min for small beets; page note gives 35–45 min as the average and says time depends on size | not stated |
 | Swedish (Köket.se) | rödbeta | peeled beets boiled gently under a lid with blackcurrants in lightly salted water | "tills de är nätt och jämnt mjuka" (until just tender), 20–30 min | not stated |
 | Polish (CookinPolish) | beets / ćwikła | whole unpeeled beets boiled in a small amount of water (bake option also given) | "depending on the beets size – for about an hour" | not stated |
 
-What the three do agree on is that the cook judges doneness by feel and by the size of the beet, not by a thermometer: the small-beet figure is about 15 minutes, the Swedish medium beets take 20–30 minutes, and the Polish source gives about an hour for whole unpeeled beets. They disagree on peeling: the Turkish and Swedish sources peel before boiling, while the Polish source keeps the skin on and boils the beets whole. None of the three gives a probe or internal figure, so the cut file's `doneness` target (95 °C, range 90–100 °C) is not supported by this leaf.
+What the four do agree on is that the cook judges doneness by feel and by the size of the beet, not by a thermometer: the Japanese source gives about 30 minutes and a bamboo-skewer test, the Turkish small-beet figure is about 15 minutes, the Swedish medium beets take 20–30 minutes, and the Polish source gives about an hour for whole unpeeled beets. They disagree on peeling: the Turkish and Swedish sources peel before boiling, while the Polish and Japanese sources keep the skin on and boil the beets whole; the Japanese source adds vinegar to the water to hold the colour. None of the four gives a probe or internal figure, so the cut file's `doneness` target (95 °C, range 90–100 °C) is not supported by this leaf.
 
 ## What makes this method special
 Boiling submerges the beetroot in water that never exceeds the local boiling point, so the root heats evenly by conduction and convection with no dry surface and no Maillard browning. The heat dissolves the pectin that glues the cells together, which is what turns a hard root soft and what lets the skin slide off after cooking. Beet pigments (betalains) and sugars are water-soluble: a peeled or cut beet leaches colour and sweetness into the cooking water, which is why the Polish source boils the beets whole and unpeeled and why the Swedish source keeps the cooking liquid to make the blackcurrant sauce. The water also buffers the temperature, so carryover after the pot leaves the heat is minimal — the rest after boiling is for handling and peeling.
 
 ## Summary
-Boiling turns beetroot soft, juicy and mild, and leaves the cooking water tinted with the colour and sugar that left the root. It is the simplest way to cook beets and the one most traditions use for salads, relishes and cold sides, but it gives up the concentrated sweetness and caramelised surface that roasting produces, and peeling or cutting before boiling loses colour. Choose it when you want plain tender beets for a salad or a relish, or when you want to keep the cooking liquid for a sauce.
+Boiling turns beetroot soft, juicy and mild, and leaves the cooking water tinted with the colour and sugar that left the root. It is the simplest way to cook beets and the one most traditions use for salads, relishes and cold sides; the Japanese source adds vinegar to the water to keep the red colour. It gives up the concentrated sweetness and caramelised surface that roasting produces, and peeling or cutting before boiling loses colour. Choose it when you want plain tender beets for a salad or a relish, or when you want to keep the cooking liquid for a sauce.
 
 ## Collection status and search log
 
-- **Records**: 3 full source recipes. **Numeric sources: 0.** Analysis sections not opened (gate: 3 numeric sources). Below the 4-record collection floor.
-- **Culinary groups present**: C (Turkish), D (Swedish, Polish) → `culinary_groups: [C, D]`. No Group A or Group B record was found this pass.
-- **Traditions**: Turkish, Swedish, Polish — no two from the same national tradition.
+- **Records**: 4 full source recipes. **Numeric sources: 0.** Analysis sections not opened (gate: 3 numeric sources). At the 4-record collection floor.
+- **Culinary groups present**: A (Japanese), C (Turkish), D (Swedish, Polish) → `culinary_groups: [A, C, D]`. Group B remains open.
+- **Traditions**: Japanese, Turkish, Swedish, Polish — no two from the same national tradition.
 - **Fetch note (2026-12-29)**: the `web_search` and `read_url` tools were down. Search engines reached by `curl` (Bing, DuckDuckGo, Mojeek, Startpage) returned blocks or unrelated pages. All records and rejected pages below were found through site search pages and sitemaps fetched by `curl` and read in the fetched HTML.
 - **Searches run (2026-12-29), in-language**:
+  - Japanese (Delish Kitchen `delishkitchen.tv/search?q=ビーツ`, 2026-12-29, curl, HTTP 200): **accepted** ビーツのマリネ (record 4, whole unpeeled beets boiled 30 min with vinegar and salt, bamboo-skewer cue, 0 internal temperature). **Rejected/held**: ビーツの下処理 (a prep guide, not a single dish recipe); ビーツのポタージュ, ビーツのビシソワーズ, ビーツのミネストローネ (soups, boiled beets are a sub-step); ビーツと豚肉のロースト (oven roast, method boundary); ビーツのピクルス (beets are not boiled, only the pickling liquid is heated); ビーツのフムス, ビーツパスタ, ビーツのヨーグルトサラダ (use canned/pre-boiled beets or are not boiled as the method).
   - Turkish (`yemek.com` slugs `kirmizi-pancar-salatasi`, `pancar-salatasi`; `/arama/` returned 404): **accepted** Kırmızı Pancar Salatası (record 1). **Rejected/held**: Yemek.com Pancar Salatası (boiled beets, less detail, same tradition); NefisYemekTarifleri search returned no recipe links (JS-rendered).
   - Swedish (Köket.se sitemap; its search endpoints returned 404/403): **accepted** Färska rödbetor kokta med svarta vinbär (record 2). **Rejected**: Julens bästa rödbetssallad (uses jarred pickled beets, not a boil); the other rödbeta slugs in the sitemap are roasts, bakes and salads.
   - Polish (`cookinpolish.com/?s=beet`): **accepted** Ćwikła (record 3). Other Polish beet recipes on the same site are salads and soups, not boiled whole beets.
@@ -135,8 +161,8 @@ Boiling turns beetroot soft, juicy and mild, and leaves the cooking water tinted
   - British (`bbcgoodfood.com/search` `beetroot`, `boiled beetroot`, `steamed beetroot`, `beetroot salad`): **rejected** `pickled-beetroot` (beets roasted at 200 °C), `hot-beetroot-salad` (raw matchsticks pan-fried). No British boiled-beet recipe found.
   - English/US: **rejected** `spendwithpennies.com/how-to-cook-beets/` (how-to article covering boil, steam and roast — not a single source recipe) and `fitfoodiefinds.com/how-to-cook-beets/` (how-to article). `madensverden.dk/roedbede` also gives a boil-time guide but is not a recipe. Web search for "roast beetroot internal temperature" returned no relevant results.
   - Air fryer sweep (this pass, not written into this leaf): `pipingpotcurry.com/air-fryer-beets/` (Indian, Group A — full recipe, 380 °F 17–20 min, fork cue), `indianveggiedelight.com/air-fryer-beets/` (Indian, Group A — full recipe, 375 °F 14–16 min), `recipesfromapantry.com/air-fryer-beets/` (Bintu Hardy, Recipes from a Pantry — full recipe, 400 °F 16–18 min; tradition British-Nigerian, group unclear). These are air-fryer candidates, logged here for the method sweep; no air-fryer leaf was written this pass. `pipingpotcurry.com/beetroot-poriyal/` uses an Instant Pot (pressure cooker), not a boil.
-- **Method boundary check:** all three records boil whole beetroot in water. Record 3 also offers a bake alternative; it is recorded for its boil method and no baked recipe was added.
-- **Open gaps for this leaf:** 3 records (below the 4-record floor); no Group A or Group B record; 0 numeric sources so the analysis gate stays closed; no source states an internal temperature.
+- **Method boundary check:** all four records boil whole beetroot in water. Record 3 also offers a bake alternative; it is recorded for its boil method and no baked recipe was added.
+- **Open gaps for this leaf:** 4 records (at the floor); no Group B record; 0 numeric sources so the analysis gate stays closed; no source states an internal temperature.
 
 ## Tree position
 

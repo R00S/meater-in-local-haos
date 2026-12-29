@@ -263,4 +263,6 @@ batch; whether the honey goes on before or after the basket is where the sources
 - **Numeric sources**: 0 — no source states an internal temperature, so the consensus table stays
   closed.
 
+- **Negative searches (2026-12-29)**: `web_search` and `read_url` tools were down; searches ran by curl against site search pages and recipe lists. Searched English (`air fryer carrots internal temperature`), French, Norwegian and Turkish terms; no source states a pull/core temperature or numeric serving temperature, and no qualifying new Group B/C/D air-fryer card was fetched. Still 0 numeric sources.
+
 > ⚠️ **COLLECTION COMPLETE (6 sources, six national traditions, four groups) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-06; Group A card added 2026-12-15.

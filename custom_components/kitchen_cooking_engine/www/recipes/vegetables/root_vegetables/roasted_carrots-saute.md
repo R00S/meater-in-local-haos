@@ -231,4 +231,6 @@ short and nothing in the pan will tell you the core is done but a knife.
 - **Culinary groups represented**: A (Indian), B (British), C (Turkish), D (Swedish) — all four.
 - **Numeric sources**: 0, so the consensus table stays closed.
 
+- **Negative searches (2026-12-29)**: `web_search` and `read_url` tools were down; searches ran by curl against site search pages and the `referentiel-restauration-collective.fr` carrot recipe list (`carottes-sautees-a-lhuile-dolive-et-herbes`, `des-de-carottes-sautees-au-beurre`). No source states a pull/core temperature or numeric serving temperature. Search terms included English (`sauteed carrots internal temperature`), Hindi/Indian, Turkish and German; general search engines returned no relevant pages. Still 0 numeric sources and still 4 records.
+
 > ⚠️ **COLLECTION COMPLETE (4 sources, four groups) — ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-05.
