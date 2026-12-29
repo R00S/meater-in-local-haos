@@ -6,10 +6,10 @@ This file adds only the duties that are true in this ritual alone.
 
 ## Duties in this ritual
 
-- Uses the fixed instruction file `RESEARCH_ROLES/RESEARCHER.md` (`AGENTS.md:7`; `IMPROVE_CUT_FILES.md:10`).
-- Starts fresh with the plan path, follows the plan task by task, does the research and writes the cut and leaf files, and does not review its own work (`AGENTS.md:7`; `IMPROVE_CUT_FILES.md:10`; `RESEARCH_PROTOCOL_V2.md:26, 181`; `RESEARCH_ROLES/RESEARCHER.md:1-10, 29-57`).
-- Reads the plan, the cut file named in the plan, every leaf of that cut, `RESEARCH_PROTOCOL_V2.md`, `RECIPE_COLLECTION_TOR.md`, `RECIPE_ANALYSIS_TOR.md`, `SOURCE_SURVEY.md` and `HOW_I_INFLATE_CUT_FILES_AND_WHY.md` (`RESEARCH_ROLES/RESEARCHER.md:17-24`; `IMPROVE_CUT_FILES.md:12`; `CUT_FILE_RESEARCH_TOR.md:61`).
-- Improves every owed cut-method leaf. Four leaves is rock bottom, not a target. Registers every confirmed method and writes its leaf in the same pass, and updates the cut's `methods:` list (`CUT_FILE_RESEARCH_TOR.md:61`; `IMPROVE_CUT_FILES.md:10, 12`).
+- Uses the fixed instruction file `RESEARCH_ROLES/RESEARCHER.md` (`AGENTS.md:7`; `android/app/src/main/assets/recipes/IMPROVE_CUT_FILES.md:10`).
+- Starts fresh with the plan path, follows the plan task by task, does the research and writes the cut and leaf files, and does not review its own work (`AGENTS.md:7`; `android/app/src/main/assets/recipes/IMPROVE_CUT_FILES.md:10`; `RESEARCH_PROTOCOL_V2.md:26, 181`; `RESEARCH_ROLES/RESEARCHER.md:1-10, 29-57`).
+- Reads the plan, the cut file named in the plan, every leaf of that cut, `RESEARCH_PROTOCOL_V2.md`, `RECIPE_COLLECTION_TOR.md`, `RECIPE_ANALYSIS_TOR.md`, `SOURCE_SURVEY.md` and `HOW_I_INFLATE_CUT_FILES_AND_WHY.md` (`RESEARCH_ROLES/RESEARCHER.md:17-24`; `android/app/src/main/assets/recipes/IMPROVE_CUT_FILES.md:12`; `CUT_FILE_RESEARCH_TOR.md:61`).
+- Improves every owed cut-method leaf. Four leaves is rock bottom, not a target. Registers every confirmed method and writes its leaf in the same pass, and updates the cut's `methods:` list (`CUT_FILE_RESEARCH_TOR.md:61`; `android/app/src/main/assets/recipes/IMPROVE_CUT_FILES.md:10, 12`).
 - For every new record collects URL, fetch date, author or publication, tradition, group A–D, cut name, method, temperature or doneness cue, source strength, ingredients with quantities, and numbered steps. A temperature chart, regulator safety page, link-out stub or page without quantities and numbered steps is not a recipe record (`RESEARCH_ROLES/RESEARCHER.md:46-53`; `RESEARCH_PROTOCOL_V2.md:112-135`).
 - Researches in the language the cuisine is written in, and logs negative searches with language, terms and what was not found (`RESEARCH_ROLES/RESEARCHER.md:44-45`; `RESEARCH_PROTOCOL_V2.md:36-40`).
 - Stops when three new searches in the target language return no new relevant source or when the session ends, and does not stop at four (`RESEARCH_PROTOCOL_V2.md:153-157`).
