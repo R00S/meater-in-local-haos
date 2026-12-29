@@ -1,6 +1,6 @@
 # Bug-fix ritual
 
-Framework version: v0.1.0.155 from R00S/buffy-partnership.
+Framework version: v0.1.1 from R00S/buffy-partnership.
 
 Home: `meater-in-local-haos`.
 
@@ -8,9 +8,11 @@ The KCE bug-fix flow, built only from what the KCE repo records. Where the repo 
 
 ## Roles used
 
-No KCE role file records a bug-fix role. No KCE file assigns bug fixing to a named agent. When the cause stays unclear after the source files are read, or a fix failed, use the debugger ritual `framework/rituals/debugger/ritual.md` (Roos decision, 2026-12-29).
+- Bug-fix agent (orchestrator): general role file `framework/roles/orchestrator.md` in the partnership copy. There is no separate bug-fix role. When the cause stays unclear after the source files are read, or a fix failed, use the debugger ritual `framework/rituals/debugger/ritual.md` (Roos decision, 2026-12-29).
 
-Role additions: none. The ritual uses no KCE role, so it has no role addition files.
+Roles with no local addition in this copy: orchestrator.
+
+Role additions: none. The ritual uses the orchestrator role with no local addition.
 
 ## Purpose
 
@@ -21,7 +23,7 @@ Turn a reported bug into a source fix, a matching version bump, and a verified r
 ```mermaid
 flowchart LR
   R["Reporter"]
-  D["Bug-fix agent (role Open)"]
+  D["Bug-fix agent (orchestrator, framework/roles/orchestrator.md)"]
   G["repo"]
   H["Owner's Home Assistant"]
   R --- BR(("bug report<br/>Issue number and version; workflow run URL or console output, steps, expected vs actual")) -.- S1(["bug report"]) --- D
@@ -36,15 +38,15 @@ The ball and socket side is strict; inside each role the work follows the pull.
 
 | Edge | Rule inputs | Artifact in | Artifact out | Contract |
 |---|---|---|---|---|
-| Reporter to bug-fix agent (role Open) | GitHub issue guidance, testing guide | bug report | bug report | Issue number and version; workflow run URL or console output, screenshot, steps, expected vs actual |
-| Bug-fix agent to repo | source files, `CHORES.md` | bug report | branch timeline file, source fix, version bump | Timeline records goal, root cause, fix plan, session log, generator run and version bump; edit source of truth only; generator run; Swedish profile check 0 errors; version strings match |
+| Reporter to bug-fix agent (orchestrator role, `framework/roles/orchestrator.md`) | GitHub issue guidance, testing guide | bug report | bug report | Issue number and version; workflow run URL or console output, screenshot, steps, expected vs actual |
+| Bug-fix agent (orchestrator) to repo | source files, `CHORES.md` | bug report | branch timeline file, source fix, version bump | Timeline records goal, root cause, fix plan, session log, generator run and version bump; edit source of truth only; generator run; Swedish profile check 0 errors; version strings match |
 | repo to Owner's Home Assistant | release workflow, `AGENTS.md` | source fix, version bump | release, live verification result | Tests workflow result and live check reported honestly; if a step cannot be done, say so and stop |
 
 ## Order
 
 ### 1. Branch timeline first
 
-- Every branch has a timeline file `docs/<branch-name-without-prefix>-<A.B.C.x>.md` (`.github/copilot-instructions.md:39-43`).
+- Every branch has a timeline file `docs/<branch-name>-<A.B.C.x>.md` (`.github/copilot-instructions.md:39-43`).
 - Read it FIRST before reading any other file or writing code. If it does not exist, CREATE it before doing anything else. After each discovery, failed attempt or implemented fix, UPDATE it. This prevents debug loops and lost discoveries (`.github/copilot-instructions.md:50-54`).
 - Bug-fix branch timelines record the goal or problem, root cause, fix plan or checklist, session log, generator run and version bump (`docs/fix-issue-85-0.7.0.x.md:3-69`; `docs/fix-hover-long-press-notes-0.8.2.x.md:3-32`; `docs/fix-meater-cook-error-0.8.2.x.md:3-27`; `docs/fix-meater-plus-discovery-0.10.0.x.md:3-22`).
 
@@ -106,7 +108,7 @@ The ball and socket side is strict; inside each role the work follows the pull.
 
 ## Flow
 
-Reporter -> bug report -> bug-fix agent (role Open) -> branch timeline file, source fix, version bump -> repo -> release, live verification result -> Owner's Home Assistant.
+Reporter -> bug report -> bug-fix agent (orchestrator, framework/roles/orchestrator.md) -> branch timeline file, source fix, version bump -> repo -> release, live verification result -> Owner's Home Assistant.
 
 ## Debugger use
 
@@ -128,7 +130,7 @@ Use the debugger ritual `framework/rituals/debugger/ritual.md` when the cause st
 framework/rituals/bugfix/
   ritual.md
   roles/
-    (none: KCE records no bug-fix role; see Open in Roles used)
+    (none: the ritual uses the orchestrator role with no local addition)
 ```
 
 One role addition file per role the ritual uses. General role files live in `R00S/buffy-partnership` under `framework/roles/`.

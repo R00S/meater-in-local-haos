@@ -1,6 +1,6 @@
 # Cut ritual
 
-Framework version: v0.1.0.155 from R00S/buffy-partnership.
+Framework version: v0.1.1 from R00S/buffy-partnership.
 
 Home: `meater-in-local-haos`.
 
@@ -47,7 +47,7 @@ The ball and socket side is strict; inside each role the work follows the pull.
 
 ## Artifacts
 
-- Branch timeline file `docs/<branch-name-without-prefix>-<A.B.C.x>.md` with the `## Session start` gate, session summaries and data-delta tables (`CUT_FILE_RESEARCH_TOR.md:6-8`; `.github/copilot-instructions.md:39-54`; `RESEARCH_PROTOCOL_V2.md:103-110`).
+- Branch timeline file `docs/<branch-name>-<A.B.C.x>.md` with the `## Session start` gate, session summaries and data-delta tables (`CUT_FILE_RESEARCH_TOR.md:6-8`; `.github/copilot-instructions.md:39-54`; `RESEARCH_PROTOCOL_V2.md:103-110`).
 - Temporary plan `/tmp/<slug>-plan.md` and worksheet. They stay in `/tmp` and never go into the repo or timeline (`RESEARCH_PROTOCOL_V2.md:41-42, 100-105`; `RESEARCH_ROLES/TOP_AGENT.md:154`).
 - Cut files and cut-method leaf files under `custom_components/kitchen_cooking_engine/www/recipes/` (`android/app/src/main/assets/recipes/IMPROVE_CUT_FILES.md:12`; `CUT_FILE_RESEARCH_TOR.md:61`; `AGENTS.md:50-54`).
 - Reviewer feedback to the Top agent, and the correction list appended verbatim under `## Reviewer corrections` in the plan (`RESEARCH_ROLES/TOP_AGENT.md:127-139`; `RESEARCH_ROLES/REVIEWER.md:17-20`).

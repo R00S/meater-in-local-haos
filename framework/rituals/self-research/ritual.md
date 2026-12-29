@@ -1,6 +1,6 @@
 # Self-research ritual
 
-Framework version: v0.1.0.155 from R00S/buffy-partnership.
+Framework version: v0.1.1 from R00S/buffy-partnership.
 
 The cyclic loop between cuts.
 
@@ -57,7 +57,7 @@ Do the steps in order. Take the first step that has something open to do. If a s
 2. **Plan.** Pick one small question from `BACKLOG.md` and write a short one-question plan with the Planner role.
 3. **Research.** A fresh Researcher role looks into the question, writes notes with sources, and saves the findings in the repo under `research/`.
 4. **Review.** A fresh Reviewer role checks the work for honesty, usefulness and unsupported claims, and checks that the findings file is in the repo. Use the named-copy gate below.
-5. **Record.** Write the result and any new questions in `BACKLOG.md`, add a line to `TIMELINE.md`, bump the last number in `VERSION_TRACKER.md`, mark the chore done in `LOG.md` or the entry place. When a note recommends one change, apply it after its review, or add one line under `Ready for a yes` in `research/open-questions-for-roos.md` when the change needs Roos's yes (money, access, names, taste, hard to undo). Then read back each file changed in that save from GitHub at the commit ID the save returned; check that the text is the text that was meant to be saved (see the Proof of save rule in `framework/FRAMEWORK.md`); when it matches, the loop starts again at step 1.
+5. **Record.** Write the result and any new questions in `BACKLOG.md`, add a line to `TIMELINE.md`, bump the last number in `VERSION_TRACKER.md`, mark the chore done in `LOG.md` or the entry place. When a note recommends one change, apply it after its review, or add one line under `Ready for a yes` in `research/open-questions-for-roos.md` when the change needs Roos's yes (money, access, names, taste, hard to undo). Then read back each file changed in that save from GitHub at the commit ID the save returned; check that the text is the text that was meant to be saved (see the Proof of save rule in `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.1); when it matches, the loop starts again at step 1.
 
 ## Flow
 
@@ -81,7 +81,7 @@ Roos and Buffy -> task -> Planner -> plan -> Researcher -> note under `research/
 
 ### Named-copy gate
 
-**Named copy for the review.** The brief names the latest repo commit ID (the commit from the last step 5 record save) and the version. The note under review stays a file in the review project until it is saved and is attached from there. Buffy reads the rule and record files the review checks from GitHub at that commit and attaches copies made at that commit: `framework/FRAMEWORK.md`, `framework/rituals/self-research.md`, `framework/roles/reviewer.md`, `MORALE.md`, `VERSION_TRACKER.md`, and any other file the review needs. The Reviewer reports visible text from the attached copies at the top of its report: the note's own date and status line, the item count of the Ways of working list in `framework/FRAMEWORK.md`, and the latest version line in `VERSION_TRACKER.md`. An old copy attached under the new commit label then shows itself.
+**Named copy for the review.** The brief names the latest repo commit ID (the commit from the last step 5 record save) and the version. The note under review stays a file in the review project until it is saved and is attached from there. Buffy reads the rule and record files the review checks from GitHub at that commit and attaches copies made at that commit: `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.1, `framework/rituals/self-research.md`, `framework/roles/reviewer.md`, `MORALE.md`, `VERSION_TRACKER.md`, and any other file the review needs. The Reviewer reports visible text from the attached copies at the top of its report: the note's own date and status line, the item count of the Ways of working list in `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.1, and the latest version line in `VERSION_TRACKER.md`. An old copy attached under the new commit label then shows itself.
 
 ### Stop rule
 

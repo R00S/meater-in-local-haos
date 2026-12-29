@@ -1,6 +1,6 @@
 # Build ritual
 
-Framework version: v0.1.0.155 from R00S/buffy-partnership.
+Framework version: v0.1.1 from R00S/buffy-partnership.
 
 The always-used structure for all coding work, the same way the self-research ritual is used for research.
 
@@ -29,11 +29,11 @@ flowchart LR
   V["Reviewer"]
   G["repo"]
   B --- UC(("use-case file<br/>Each UC names device and medium; date and status agreed; user terms")) -.- S1(["use-case file"]) --- R
-  P --- SP(("spec, stint timeline file<br/>Tests per UC with device and method; locked UCs untouched; timeline line each round")) -.- S2(["spec, stint timeline file"]) --- B
-  C --- CB(("branch build, evidence, stint timeline file<br/>Builds every UC; unit tests; upstream rule; no device names or ids; timeline line each round")) -.- S3(["branch build, evidence, stint timeline file"]) --- B
-  D --- CR(("cause report, stint timeline file<br/>Bug reproduced; causes tested; ruled out stated; every attempt in timeline")) -.- S4(["cause report, stint timeline file"]) --- B
+  P --- SP(("spec, branch timeline file<br/>Tests per UC with device and method; locked UCs untouched; branch timeline line each round")) -.- S2(["spec, branch timeline file"]) --- B
+  C --- CB(("branch build, evidence, branch timeline file<br/>Builds every UC; unit tests; upstream rule; no device names or ids; branch timeline line each round")) -.- S3(["branch build, evidence, branch timeline file"]) --- B
+  D --- CR(("cause report, branch timeline file<br/>Bug reproduced; causes tested; ruled out stated; every attempt in branch timeline")) -.- S4(["cause report, branch timeline file"]) --- B
   V --- RV(("test protocol, review file<br/>Every UC tested on named device and method; evidence; upstream scan; FAIL names spec or build error; new agent per FAIL; 20-round stop")) -.- S5(["test protocol, review file"]) --- B
-  G --- CM(("commit<br/>Files saved with work; timeline updated every round")) -.- S6(["commit"]) --- B
+  G --- CM(("commit<br/>Files saved with work; branch timeline updated each round")) -.- S6(["commit"]) --- B
 ```
 
 The ball and socket side is strict; inside each role the work follows the pull.
@@ -43,11 +43,11 @@ The ball and socket side is strict; inside each role the work follows the pull.
 | Edge | Rule inputs | Artifact in | Artifact out | Contract |
 |---|---|---|---|---|
 | Roos and Buffy | `USE_CASES.md`, template | request | use-case file | Each UC names device and medium; date and status agreed; user terms |
-| Buffy to Planner | role file, ritual file, `USE_CASES.md`, template | use-case file, review file, branch build, stint timeline file | spec, stint timeline file | Tests per UC with device and method; locked UCs untouched; timeline line each round |
-| Buffy to Coder | role file, ritual file | spec, use-case file, review file, test protocol, stint timeline file | branch build, evidence, stint timeline file | Builds every UC; unit tests; upstream rule; no device names or ids; timeline line each round |
-| Buffy to Debugger | role file, ritual file | use-case file, spec, review file, test protocol, branch build, stint timeline file | cause report, stint timeline file | Bug reproduced; causes tested; ruled out stated; every attempt in timeline |
-| Buffy to Reviewer | role file, ritual file | use-case file, spec, branch build, stint timeline file | test protocol, review file | Every UC tested on named device and method; evidence; upstream scan; FAIL names spec or build error; new agent per FAIL; 20-round stop |
-| Buffy to repo | none | record update | commit | Files saved with work; timeline updated every round |
+| Buffy to Planner | role file, ritual file, `USE_CASES.md`, template | use-case file, review file, branch build, branch timeline file | spec, branch timeline file | Tests per UC with device and method; locked UCs untouched; branch timeline line each round |
+| Buffy to Coder | role file, ritual file | spec, use-case file, review file, test protocol, branch timeline file | branch build, evidence, branch timeline file | Builds every UC; unit tests; upstream rule; no device names or ids; branch timeline line each round |
+| Buffy to Debugger | role file, ritual file | use-case file, spec, review file, test protocol, branch build, branch timeline file | cause report, branch timeline file | Bug reproduced; causes tested; ruled out stated; every attempt in branch timeline |
+| Buffy to Reviewer | role file, ritual file | use-case file, spec, branch build, branch timeline file | test protocol, review file | Every UC tested on named device and method; evidence; upstream scan; FAIL names spec or build error; new agent per FAIL; 20-round stop |
+| Buffy to repo | none | record update | commit | Files saved with work; branch timeline updated each round |
 
 ## Order
 
@@ -82,6 +82,6 @@ Roos -> request -> Buffy and Roos -> agreed use-case file -> Planner -> spec -> 
 - Test descriptions and the test protocol are saved with the work (for example `test-protocol-<feature>.md` next to the spec and use cases). Buffy and the next Planner and Coder iteration can read them directly.
 - Essential Outline rule: see `USE_CASES.md` section Role split.
 - Upstream-ready code rules: see `BUILD_LOOP.md` section Upstream-ready code.
-- Use cases are locked once agreed; the shared rule is in `framework/FRAMEWORK.md`.
+- Use cases are locked once agreed; the shared rule is in `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.1.
 - The build review file save place is open in Topic 58.
 - Briefs name the working folder, `framework/roles/<role>.md` and this ritual file, say what to ignore, and do not repeat their steps.

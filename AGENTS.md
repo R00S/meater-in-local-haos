@@ -1,5 +1,7 @@
 # Agent notes
 
+First read the branch timeline file for the current branch: `docs/<branch-name>-<A.B.C.x>.md`. If it does not exist, create it before any other work. Then read the global framework `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.1, then `REPO_FRAMEWORK.md`.
+
 ## Research selection
 
 There is no score or improvement-potential number. Choose cut files that have waited the longest since their last update. Run `python3 scripts/oldest_cuts.py` to list them, oldest first. Commit each finished cut and its leaves so its last-update date moves forward.
