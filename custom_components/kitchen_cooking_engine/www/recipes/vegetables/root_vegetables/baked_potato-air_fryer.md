@@ -6,8 +6,11 @@ name: Baked Potato × Air Fryer
 category: vegetables
 meat: root_vegetables
 cut_type: Root Vegetables
+culinary_groups: [B, C, D]
 -->
 # Baked Potato × Air Fryer — Recipe Temperature Research
+
+> ✅ **STATUS: CONFORMS TO RECIPE_COLLECTION_TOR.md** — updated 2026-12-29
 
 ## Cut profile
 
@@ -134,6 +137,122 @@ Att air-frya en hel bakpotatis ger ett knaprigt, oljat skal och ett fluffigt inr
 
 ---
 
-## Collection status
+### 7. Air Fryer'da Kumpir (Lezzet.com.tr, Turkish)
 
-Six fetched air-fryer recipes replace the four earlier cookbook adaptations. All six are Group B. Serious Eats publishes a 205–210 °F / 96–99 °C centre target; the other five judge by tenderness. No consensus table is drawn.
+**Inspired by**: Lezzet.com.tr (editorial), "Air Fryer'da Kumpir"; https://www.lezzet.com.tr/yemek-tarifleri/pratik-yemekler/pratik-yemek-tarifleri/air-fryerda-kumpir (updated 15 September 2024; fetched 2026-12-29).
+**Tradition**: Turkish home cooking — whole medium potatoes wrapped first in baking paper and then in aluminum foil, air-fried at 200 °C for 40 minutes, split and seasoned with butter, salt and pepper and filled with boiled garnish, ketchup and mayonnaise — **Culinary Group C** (Turkish).
+**Serves**: 2 · **Prep**: 10 min · **Cook**: 40 min · **Rest**: not stated by source
+
+**Temperature guidance** (as the source states it):
+- Air fryer: "200 dereceye ayarlı air fryer’da 40 dakika pişirilir."
+- **Probe step: the source prints none.** **Pull temperature: not stated by source** (cue: cooking time varies with potato size — "Patatesin büyüklüğüne göre pişme süresi değişiklik gösterebilir").
+- Final serving temperature: **not stated by source** ("Afiyet olsun").
+
+**Ingredients**
+- 2 medium potatoes
+- 1 tbsp ketchup
+- 1 tbsp mayonnaise
+- 3 tbsp boiled garnish (mixed vegetables)
+- Salt
+- Black pepper
+- 2 tsp butter
+
+**Method**
+1. Wash and dry the potatoes.
+2. Wrap them first in baking paper and then in aluminum foil.
+3. Cook in the air fryer set to 200 °C for 40 minutes.
+4. Open the cooked potatoes down the middle.
+5. Season with butter, salt and pepper.
+6. Add the garnish and serve with ketchup and mayonnaise. **Probe step: the source prints none.** **Pull temperature: not stated by source** (cue: size-dependent time). Final serving temperature: **not stated by source**.
+
+**What the source adds**: it is the leaf's only Turkish card and its only kumpir made in an air fryer, wrapping the whole potatoes in baking paper and foil so the interior steams while the skin cooks.
+
+---
+
+### 8. Bakad potatis i airfryer (Redaktionen, Airfryer Receptbok, Swedish)
+
+**Inspired by**: Redaktionen bakom Airfryer Receptbok, "Bakad potatis i airfryer – krispigt skal på 45 minuter"; https://airfryer-receptbok.se/bakad-potatis-i-airfryer/ (published 14 July 2024; updated 7 October 2026; fetched 2026-12-29).
+**Tradition**: Swedish home cooking — whole floury baking potatoes pricked, rubbed with rapeseed oil and flaky salt, air-fried at 200 °C for 45 minutes and turned once, then split and filled with sour cream and chives — **Culinary Group D** (Swedish).
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 45 min · **Rest**: not stated by source
+
+**Temperature guidance** (as the source states it):
+- Air fryer: preheat at 200 °C for 3 minutes; bake 45 minutes and turn after 25 minutes. Smaller 150–200 g potatoes take 30–35 minutes; 400 g potatoes take 55–60 minutes.
+- **Probe step: the source prints none.** **Pull temperature: not stated by source** (cue: a skewer or thin knife slides into the centre without resistance; hard centre needs 5–10 minutes more).
+- Final serving temperature: **not stated by source**.
+
+**Ingredients**
+- 4 baking potatoes (about 250–300 g each)
+- 2 tsp rapeseed oil
+- 1 tsp flaky salt
+- 4 tbsp sour cream, to serve
+- 1 tbsp chopped chives, to serve
+
+**Method**
+1. Scrub and dry the potatoes: scrub under cold water and dry well with kitchen paper. A dry skin turns crisp, a wet skin turns leathery.
+2. Prick a few holes in each potato with a fork so steam can escape. Rub the skins with oil and sprinkle with flaky salt.
+3. Preheat the air fryer at 200 °C for 3 minutes.
+4. Put the potatoes in the basket with space between them. Bake for 45 minutes, turning them after 25 minutes so the skin crisps evenly. Smaller 150–200 g potatoes are ready after 30–35 minutes.
+5. The potato is ready when a skewer or thin knife slides into the centre without resistance. If the centre feels hard, give it 5–10 minutes more.
+6. Cut a cross in the top, squeeze the potato from the sides so it opens, and fill with sour cream, chives or any filling. **Probe step: the source prints none.** **Pull temperature: not stated by source** (cue: skewer slides in without resistance). Final serving temperature: **not stated by source**.
+
+**What the source adds**: it is the leaf's only Swedish card and its only air-fryer record with weighed ingredient quantities and per-size times, and it advises leaving the potato free in the basket for a crisp skin.
+
+---
+
+## Temperature evidence — the consensus gate is not met
+
+The leaf holds eight records on eight citations: six HEAD records fetched 2026-12-15 (all Group B) and two new fetched records fetched 2026-12-29 (Turkish and Swedish). **Numeric sources: 1** — Serious Eats (r1) states a bolded pull figure of 205–210 °F / 96–99 °C and the same final serving figure. **Non-numeric sources: 7** — the other five HEAD records and both new records print no internal temperature. One numeric source is below the 3-source gate, so no `## Temperature consensus` is opened and no range is computed.
+
+| Source | Tradition | Pull (as printed) | Served / rested (as printed) | Counted as |
+|---|---|---|---|---|
+| Jasmine Smith / Serious Eats (r1) | American | 205–210 °F / 96–99 °C | 205–210 °F / 96–99 °C | numeric source |
+| Jeanine Donofrio & Phoebe Moore / Love and Lemons (r2) | American | not stated by source | not stated by source | no figure |
+| Sara Welch / Dinner at the Zoo (r3) | American | not stated by source | not stated by source | no figure |
+| Nicky Corbishley / Nicky's Kitchen Sanctuary (r4) | British | not stated by source | not stated by source | no figure |
+| Sarah Rossi / Taming Twins (r5) | British | not stated by source | not stated by source | no figure |
+| Jamie Oliver (r6) | British | not stated by source | not stated by source | no figure |
+| Lezzet.com.tr (r7) | Turkish | not stated by source | not stated by source | no figure (air-fryer setting 200 °C) |
+| Redaktionen / Airfryer Receptbok (r8) | Swedish | not stated by source | not stated by source | no figure (air-fryer setting 200 °C) |
+
+**Convention and ceiling.** The cut's HEAD `doneness` block is kept byte-identical: `tender` (target 95 °C / 203 °F, band 90–100 °C / 195–212 °F, `usda_safe: true`, `recommended: true`). The cut's declared ceiling is 100 °C. The one printed probe figure (96–99 °C) sits inside the `tender` band and within 5 °C of its top, so it is recorded as printed and not flagged. Air-fryer settings are medium figures and not flagged. No regulator sets an internal-temperature safety floor for potato. **Flagged records: 0.**
+
+### Non-numeric comparators
+
+- **r2, Love and Lemons (American)**: no figure. Cue: fork-tender and crisp skin after 40–60 minutes at 400 °F / 204 °C.
+- **r3, Dinner at the Zoo (American)**: no figure. Cue: tender inside, crisp outside after 40–45 minutes at 400 °F / 204 °C.
+- **r4, Nicky's Kitchen Sanctuary (British)**: no figure. Cue: 45–50 minutes at 200 °C / 400 °F, judge by tenderness.
+- **r5, Taming Twins (British)**: no figure. Cue: soft centre after 45–55 minutes at 180 °C / 356 °F.
+- **r6, Jamie Oliver (British)**: no figure. Cue: soft after 40 minutes at 180 °C / 356 °F.
+- **r7, Lezzet.com.tr (Turkish)**: no figure. Cue: 200 °C for 40 minutes wrapped in baking paper and foil; time varies with potato size.
+- **r8, Redaktionen / Airfryer Receptbok (Swedish)**: no figure. Cue: 200 °C for 45 minutes (turn after 25 minutes), or 30–35 minutes for smaller potatoes; skewer slides in without resistance.
+
+## What makes this method special
+
+Air-frying a whole potato moves hot air fast around a small basket, so the skin dries and crisps in less time than an oven bake while the inside steams in its own moisture. The compact cooking space means no long oven preheat and a shorter cook, and the skin can be oiled and salted directly. Wrapping the potato in paper and foil, as the Turkish kumpir card does, trades the crisp skin for a soft, steamy interior; leaving it bare in the basket, as the Swedish card advises, gives the crispest skin.
+
+## Summary
+
+Air-frying gives a baked potato a crisp, oiled skin and a fluffy centre in roughly 30–60 minutes without heating a whole oven. It is a strong match for this cut when a faster bake or a small portion is wanted, and it suits both a plain potato with butter and a loaded potato with bacon, cheese or kumpir fillings. It asks for a dry, pricked, oiled potato in a single layer; the main risk is uneven cooking on large potatoes, so equal sizes and a mid-cook turn help.
+
+## Collection status and search log
+
+Six fetched air-fryer recipes from earlier work are kept verbatim (all Group B, fetched 2026-12-15). Two new fetched records added on 2026-12-29: Lezzet.com.tr air-fryer kumpir (Turkish, Group C) and Airfryer Receptbok baked potato (Swedish, Group D). A 10000recipe Korean card was removed in the same pass as a user-generated aggregator handle with no named author or publication; no qualifying Korean replacement could be fetched because web access was unavailable. `culinary_groups: [B, C, D]`.
+
+- **Searched in-language (2026-12-29):** Turkish (airfryer patates, airfryer kumpir, bütün patates), Korean (에어프라이어 감자, 에어프라이어 통감자, 통감자구이), Swedish (bakad potatis i airfryer, bakad potatis), Japanese (エアフライヤー じゃがいも, ベイクドポテト), Chinese (空气炸锅 烤土豆, 烤土豆).
+- **Fetched and read in full (2026-12-29):** the two new cited pages; the earlier six pages were accepted as written and not re-verified. Held and not stored: the 10000recipe bacon-cheddar potato card (user handle 메이플대니얼, no named author or publication, removed under the source rubric). Web fetch and search were unavailable on 2026-12-29 when a qualifying Korean replacement was sought.
+- **Negative and blocked searches (2026-12-29):** Turkish "airfryer kumpir tarifi" returned no indexed results on Bing; Lezzet search for "airfryer patates" returned no whole-potato cards, while its kumpir search led to the cited air-fryer kumpir card; Xiachufang and Meishichina returned a verification gate or Cloudflare challenge; Cookpad Japan returned a client challenge; Nefis Yemek Tarifleri search returned a Cloudflare challenge; Kurashiru searches for Japanese baked-potato terms returned boiled-then-toasted or mashed potato cards, not a whole air-fried potato; Japanese "エアフライヤー じゃがいも" returned no result cards. These are verification limits, not proof that no source exists.
+- **Culinary groups represented in this leaf:** A ×0, B ×6 (HEAD r1–r6), C ×1 (Turkish r7), D ×1 (Swedish r8). **Numeric sources:** 1 (Serious Eats r1); **non-numeric:** 7. `## Temperature consensus` is not opened because the 3-source numeric gate is not met.
+- **Method boundary:** all eight records cook a whole or halved potato in an air fryer; none is a fried, boiled or mashed-only dish.
+
+> ✅ **CONFORMS TO RECIPE_COLLECTION_TOR.md** — Verified 2026-12-29. Eight saved records on eight full URLs (six fetched 2026-12-15, two fetched 2026-12-29); groups B, C, D; 1 numeric source (gate not met, no consensus opened), 7 non-numeric comparators; 0 flagged records.
+
+## Tree position
+
+| Field | Value |
+|-------|-------|
+| Category | `vegetables` |
+| Cut type folder | `root_vegetables/` |
+| Cut slug | `baked_potato` |
+| Method slug | `air_fryer` |
+| File | `baked_potato-air_fryer.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/vegetables/root_vegetables/baked_potato-air_fryer.md` |
