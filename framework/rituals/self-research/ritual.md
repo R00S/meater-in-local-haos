@@ -13,6 +13,8 @@ The cyclic loop between cuts.
 - `framework/roles/task-doer.md`
 - `framework/roles/roos.md`
 
+Roles with no local addition in this copy: orchestrator, planner, researcher, reviewer, roos, task-doer.
+
 ## Purpose
 
 Keep the partnership learning and the repo current in small, honest steps that fit between cuts.

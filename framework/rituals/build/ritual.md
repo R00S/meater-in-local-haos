@@ -13,6 +13,8 @@ The always-used structure for all coding work, the same way the self-research ri
 - `framework/roles/debugger.md`
 - `framework/roles/reviewer.md`
 
+Roles with no local addition in this copy: coder, debugger, orchestrator, planner, reviewer, roos.
+
 ## Purpose
 
 Turn a request into a use case that works on the real device, and keep the evidence that proves it.
