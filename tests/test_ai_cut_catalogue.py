@@ -115,7 +115,7 @@ class TechniqueTests(unittest.TestCase):
         slices = catalogue_cuts(["Älgstek", "Potatis"], {"slug": "moose_roast"}, "sv")
         directive = technique_directive(slices)
         self.assertIn("CATALOGUE TECHNIQUE", directive)
-        self.assertIn("published methods: air_fryer, oven_roast", directive)
+        self.assertIn("published methods: air_fryer, boil, oven_roast", directive)
         self.assertIn("do not promise a surface", directive)
         self.assertLessEqual(len(directive), _MODULE.MAX_DIRECTIVE_CHARS)
 

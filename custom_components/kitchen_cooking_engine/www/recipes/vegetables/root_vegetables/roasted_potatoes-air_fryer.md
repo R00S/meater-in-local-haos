@@ -6,6 +6,7 @@ name: Roasted Potatoes × Air Fryer
 category: vegetables
 meat: root_vegetables
 cut_type: Root Vegetables
+culinary_groups: [B, D]
 -->
 # Roasted Potatoes × Air Fryer — Recipe Temperature Research
 
@@ -124,6 +125,58 @@ Att air-frya rostpotatis ger en gyllene, krispig yta på 20–30 minuter vid 190
 
 ---
 
-## Collection status
+### 6. Kartofler i airfryer (Holger Rørby Madsen, Madensverden.dk, Denmark)
+**Inspired by**: Holger Rørby Madsen, Madensverden.dk, https://madensverden.dk/kartofler-i-airfryer/ (published 2023-04-27; updated 2025-11-17; fetched 2026-12-29). Danish - **Culinary Group D**.
+**Serves**: 4 · **Prep**: 5 min · **Cook**: 20 min · **Rest**: not stated
 
-Five fetched UK and US air-fryer recipes replace the four earlier cookbook adaptations. All five are Group B. None publishes a core temperature; all judge by crispness or a skewer. No consensus table is drawn.
+**Ingredients**
+- 750 g small potatoes, scrubbed, skin on
+- 1 tbsp flaky salt
+- Oil spray (Lurpak spray or another oil), or a little olive oil
+
+**Method**
+1. Put the small potatoes in the air-fryer rack.
+2. Spray with oil or turn them in a little olive oil, then sprinkle with flaky salt.
+3. Cook at **180 °C for 20 minutes**, shaking the rack a few times. The time depends on potato size; pierce with a meat skewer to check they are tender.
+4. Insert the MEATER probe into the thickest potato. **Pull temperature: not stated by source**; the source uses the skewer test.
+5. Final serving temperature: **not stated by source**. Serve hot.
+
+---
+
+## Temperature evidence: the consensus gate is not met
+
+This leaf holds **6 source recipes**: five from UK and US traditions and one Danish. Groups: B and D. The analysis gate is not met: none of the six states a pull temperature or a numeric final serving temperature. The 177 to 204 °C in the table are basket settings, not readings of the potato.
+
+| Source | Tradition (group) | Air-fryer temperature | Time | Pull stated | Final temperature |
+|--------|-------------------|----------------------|------|-------------|-------------------|
+| Nicky's Kitchen Sanctuary | British (B) | 200 °C / 400 °F | 20 min | not stated | not stated |
+| Taming Twins | British (B) | 190 °C then 200 °C / 375 then 400 °F | 25-30 min | not stated | not stated |
+| Something Sweet Something Savoury | British (B) | 190 °C / 375 °F | 20-25 min | not stated | not stated |
+| Feel Good Foodie | American (B) | 193 °C / 380 °F | 20-25 min | not stated | not stated |
+| Well Plated | American (B) | 177 °C then 204 °C / 350 then 400 °F | 25 min | not stated | not stated |
+| Madensverden.dk | Danish (D) | 180 °C | 20 min | not stated | not stated |
+
+What the six establish is the shape of the cook, not an internal temperature. The basket temperature stays in a narrow band (177 to 204 °C) while time runs from 20 to 30 minutes; raw pieces take the longer end, while a parboiled batch takes the shorter end. Three cards change the temperature inside one cook, and the Danish card judges the potato with a skewer instead of colour. No `## Temperature consensus` is opened below three numeric sources.
+
+## What makes this method special
+
+The air fryer moves heat by forced convection, so the moist air layer around each potato piece is torn away continuously and the surface dries faster than in a still oven. That lets the surface brown and crisp in about 20 to 30 minutes, roughly half the oven time. The interior still softens by conduction from the hot surface inward, so thick chunks or a crowded basket can dry outside before the centre turns fluffy. Parboiling or roughing the edges gives a starchy surface that catches fat and crisps faster, which is why the fetched cards disagree on whether to parboil, flour or bash the pieces.
+
+## Summary
+
+The air fryer turns potato chunks and wedges golden and crisp in about half the oven time, with every face exposed to moving hot air. It suits even 3 to 4 cm pieces and small batches, and punishes thick pieces or a crowded basket by drying the outside before the centre softens. The cook gains speed and even colour, and gives up the deep tray-side caramelisation and the tolerance for a large batch that oven roasting allows.
+
+## Collection status and search log
+
+- **Records:** 6 full source recipes (British x3, American x2, Danish). **Numeric sources: 0.** Analysis sections for the consensus stay closed (gate: 3 numeric sources). At the 4 to 6 record target.
+- **Culinary groups present:** B (British, American) and D (Danish) -> `culinary_groups: [B, D]`. Groups A and C remain open.
+- **Fetch note (2026-12-29):** the `web_search` and `read_url` tools were down. Searches ran with `curl` against real site pages, site search pages and sitemaps; search engines returned blocks or unrelated results.
+- **Searches run (2026-12-29), in-language:**
+  - Danish (`madensverden.dk` sitemaps; terms `kartofler i airfryer`, `kartoffelbåde i airfryer`): accepted `Kartofler i airfryer` (Holger Rørby Madsen, 750 g, 180 °C, 20 min). A second Danish air-fryer card (`Kartoffelbåde i airfryer`) was held back to avoid a second source from the same tradition.
+  - Greek (`argiro.gr` recipe sitemaps; term `πατάτες στο air fryer`): found `Πατάτες στο air fryer` (Αργυρώ Μπαρμπαρίγου, Group B), held back because the leaf already holds Group B records and had reached the 6-record target.
+  - English (site pages and sitemaps for UK and US air-fryer cards): held; no page states an internal temperature.
+  - Turkish (`yemek.com` recipe sitemaps, terms `airfryer patates`, `fırında patates`): no Turkish air-fryer potato recipe; the `fırında` card is oven-roasted. Group C stays open.
+- **Method boundary check:** all six records air-fry potato pieces; the parboil steps in Kitchen Sanctuary, Something Sweet Something Savoury and the held Greek card are parboils inside the air-fryer cook, not separate boil leaf records.
+- **Open gaps for this leaf:** 6 records; Groups A and C still missing; 0 numeric sources so the analysis gate stays closed; no source states an internal temperature.
+
+> ⚠️ **COLLECTION COMPLETE (6 sources; Groups B, D) - ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-29.

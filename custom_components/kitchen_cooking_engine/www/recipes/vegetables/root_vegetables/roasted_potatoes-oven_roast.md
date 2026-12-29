@@ -6,6 +6,7 @@ name: Roasted Potatoes × Oven Roast
 category: vegetables
 meat: root_vegetables
 cut_type: Root Vegetables
+culinary_groups: [A, B, C, D]
 -->
 # Roasted Potatoes × Oven Roast — Recipe Temperature Research
 
@@ -106,6 +107,92 @@ Ugnsstekning är den klassiska och mest använda metoden för rostade potatisar.
 
 ---
 
+---
+
+### 6. Fırında Patates (Neşe Ümit Tan, Yemek.com, Turkey)
+**Inspired by**: Neşe Ümit Tan, Yemek.com, https://yemek.com/tarif/firinda-patates/ (published 2026-10-22; modified 2026-10-22; fetched 2026-12-29). Turkish - **Culinary Group C**.
+**Serves**: 1 tray · **Prep**: 5 min · **Cook**: 25 min · **Rest**: not stated
+
+**Ingredients**
+- 4 medium potatoes
+- ½ tea glass olive oil
+- 3 sprigs fresh thyme, optional
+- 1 tsp salt
+- 1 tsp black pepper
+
+**Method**
+1. Wash and peel the potatoes; cut into apple wedges.
+2. Add the thyme, salt, pepper and olive oil; mix well.
+3. Arrange the wedges on a parchment-lined baking tray with space between them.
+4. Bake in a preheated **190 °C** oven for **25 to 30 minutes**. The card lists 25 minutes cook time and the steps give 25 to 30 minutes.
+5. Insert the MEATER probe into the thickest wedge. **Pull temperature: not stated by source**; the source gives oven temperature and time only.
+6. Final serving temperature: **not stated by source**. Serve with sauces or beside a meal.
+
+---
+
+### 7. Kartoffelbåde (Holger Rørby Madsen, Madensverden.dk, Denmark)
+**Inspired by**: Holger Rørby Madsen, Madensverden.dk, https://madensverden.dk/kartoffelbaade-timian-groft-salt/ (published 2022-01-14; updated 2025-10-30; fetched 2026-12-29). Danish - **Culinary Group D**.
+**Serves**: 4 · **Prep**: 15 min · **Cook**: 40 min · **Rest**: not stated
+
+**Ingredients**
+- 4 large baking potatoes, cut into wedges
+- 4 tbsp olive oil
+- 2 tbsp fresh thyme, or 1 tbsp dried thyme
+- Flaky salt
+
+**Method**
+1. Wash the baking potatoes; do not peel. Pat dry.
+2. Cut into wedges, about 8 to 10 per potato.
+3. Mix in a bowl with olive oil, chopped thyme and flaky salt.
+4. Spread on a parchment-lined baking dish or tray; sprinkle with extra thyme and a little salt.
+5. Bake in a preheated **200 °C fan (varmluft)** oven for **40 to 45 minutes**. The time depends on potato size and the oven.
+6. Insert the MEATER probe into the thickest wedge. **Pull temperature: not stated by source**; the source gives time and oven temperature, no core temperature.
+7. Final serving temperature: **not stated by source**. Serve hot.
+
+---
+
+## Temperature consensus
+
+The leaf holds 7 source recipes: 3 numeric sources and 4 non-numeric comparators. The numeric records are Nigel Slater (British, Group B), José Andrés (Spanish, Group B) and Madhur Jaffrey (Indian, Group A). All three are book citations accepted as written.
+
+| Tradition | Preferred doneness name | Final serving temp |
+|-----------|------------------------|--------------------|
+| British (Nigel Slater) | golden, crispy, fluffy | 92-96 °C / 198-205 °F |
+| Spanish (José Andrés) | golden, rosemary-fragrant | 92-95 °C / 198-203 °F |
+| Indian (Madhur Jaffrey) | crispy, spiced, golden | 92-95 °C / 198-203 °F |
+
+The full observed range across the numeric sources is **92-96 °C**, a spread of 4 °C. The records target a soft, fluffy interior with a crisp surface, and the small difference comes from how each author writes the pull and serving band rather than from a different doneness goal. The cut frontmatter has only the `caramelized` doneness key (150-175 °C), which describes surface sugar browning rather than a core reading; the 92-96 °C probe band matches the tender, starch-gelatinised interior reached before or as the surface caramelises. `caramelized` stays the closest cut key for the surface state, while 92-96 °C is the probe reading the numeric records support. The range has no large spread because all three records state nearly the same band; this is agreement of the cited targets, not independent measurement data.
+
+### Non-numeric comparators
+
+- Poppy O'Toole, BBC Food (British, Group B): **Pull temperature: not stated by source.** Source judges by knife tenderness and colour; final serving temperature not stated by source.
+- Nagi Maehashi, RecipeTin Eats (Australian, Group B): **Pull temperature: not stated by source.** Source judges by deep golden colour; final serving temperature not stated by source.
+- Neşe Ümit Tan, Yemek.com (Turkish, Group C): **Pull temperature: not stated by source.** Source gives 190 °C for 25 to 30 minutes; final serving temperature not stated by source.
+- Holger Rørby Madsen, Madensverden.dk (Danish, Group D): **Pull temperature: not stated by source.** Source gives 200 °C fan for 40 to 45 minutes; final serving temperature not stated by source.
+
+## What makes this method special
+
+Oven roasting surrounds the potato pieces with hot, comparatively still air while the tray side sits on hot metal, so water leaves the surface steadily and the natural sugars brown into a deep crust. The interior softens by conduction from the outside in, which is why even chunks or wedges cook more evenly than whole roots. Tray contact gives a darker roasted face than an air fryer, and the larger oven volume tolerates a bigger batch and thicker pieces. Parboiling and roughening the surface adds a starchy layer that holds fat and crisps more deeply. Carryover is small for a potato, so the rest after roasting is mostly for handling and serving.
+
+## Summary
+
+The oven turns potato chunks, wedges and slices deeply golden and crisp, with a caramelised crust on the tray side and a fluffy interior. It is the classic Sunday-roast method and the most forgiving for a large batch or thick pieces, at the cost of a longer cook than the air fryer. It suits fat, herbs and spice coatings that need time to set and brown, and the probe measures the tender interior while the dark surface is a separate colour-and-texture cue.
+
+## Collection status and search log
+
+- **Records:** 7 full source recipes (British x2, Spanish, Indian, Australian, Turkish, Danish). **Numeric sources: 3** (Slater, Andrés, Jaffrey) plus **4 non-numeric comparators** (BBC Food, RecipeTin Eats, Yemek.com, Madensverden.dk). Above the 4-record collection floor.
+- **Culinary groups present:** A (Indian), B (British, Spanish, Australian), C (Turkish), D (Danish) -> `culinary_groups: [A, B, C, D]`. All four groups are present.
+- **Fetch note (2026-12-29):** the `web_search` and `read_url` tools were down. Searches ran with `curl` against real site pages, site search pages and sitemaps. No earlier record was re-verified; the five earlier records are accepted as written under the trust rule.
+- **Searches run (2026-12-29), in-language:**
+  - Turkish (`yemek.com` sitemaps and `/tarif/firinda-patates/`; terms `fırında patates`, `patates`): accepted `Fırında Patates` by Neşe Ümit Tan (Group C).
+  - Danish (`madensverden.dk` sitemaps and pages; terms `kartoffelbåde`, `kartoffelskiver i ovn`, `ovnstegte kartofler`): accepted `Kartoffelbåde` by Holger Rørby Madsen (Group D). The slice card `Kartoffelskiver i ovn` was held back to avoid a second record from the same tradition.
+  - Greek (`argiro.gr` recipe sitemaps; terms `πατάτες`, `πατάτες λεμονάτες`, `πατάτες φούρνου`): found lemon and oven potato cards, held back because Group B was already covered and the leaf had 7 records.
+  - English and French site searches: held; no new Group A, C or D record was added beyond the Turkish and Danish cards.
+- **Method boundary check:** all seven records roast potato pieces in an oven; herb, spice and vinegar finishes in the same roast are not separate methods. The Turkish card is baked in the oven and is not an air-fryer record.
+- **Open gaps for this leaf:** all four groups are now present; 4 comparators state no core temperature; the 3 numeric records all cite the 92-96 °C band, so the spread is narrow; the 3 book citations have no fetched URL.
+
+> ✅ **CONFORMS TO TOR** - Verified 2026-12-29. Collection floor met (7 records), consensus opened over 3 numeric sources, Groups A-D present.
+
 ## Tree position
 
 | Field | Value |
@@ -115,4 +202,4 @@ Ugnsstekning är den klassiska och mest använda metoden för rostade potatisar.
 | Cut slug | `roasted_potatoes` |
 | Method slug | `oven_roast` |
 | File | `roasted_potatoes-oven_roast.md` |
-| Full path | `docs/recipe_research/vegetables/root_vegetables/roasted_potatoes-oven_roast.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/vegetables/root_vegetables/roasted_potatoes-oven_roast.md` |
