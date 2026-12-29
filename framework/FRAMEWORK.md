@@ -96,7 +96,7 @@ Edge rows: each Buffy-to-role row carries the role file and the ritual file; the
 
 ### Timeline
 
-Each piece of work keeps `stint-timeline-<feature>.md` next to the use cases and spec. Every round in a loop adds one line: date, role, what was tried, the result, and why it failed or passed. Every role reads the timeline before it starts, so nobody repeats a solution that already failed. The Debugger, Coder and Planner write to it; Buffy keeps it up to date. Save the file with the work.
+Each piece of work keeps `stint-timeline-<feature>.md` next to the use cases and spec. Every round in a loop adds one line: date, role, what was tried, the result, and why it failed or passed. Every role reads the timeline before it starts, so nobody repeats a solution that already failed. The Debugger, Coder and Planner write to it; Buffy keeps it up to date. Save the file with the work. Every stint ends with a branch timeline entry. During the stint, write each discovery and failed attempt in the stint timeline. *(Set by Roos 2026-12-29.)*
 
 *(Choice: placed in the framework as proposed by Topic 58; placement is open in Topic 58.)*
 
@@ -146,6 +146,7 @@ General role files live only in `R00S/buffy-partnership` under `framework/roles/
 - `framework/rituals/build/ritual.md` — the always-used coding flow (copy at v0.1.0.155).
 - `framework/rituals/cut/ritual.md` — KCE's own cut ritual.
 - `framework/rituals/bugfix/ritual.md` — KCE's own bug-fix ritual.
+- `framework/rituals/debugger/ritual.md` - KCE's own debugger ritual.
 
 ## Outside the framework
 

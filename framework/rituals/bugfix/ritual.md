@@ -8,11 +8,7 @@ The KCE bug-fix flow, built only from what the KCE repo records. Where the repo 
 
 ## Roles used
 
-No KCE role file records a bug-fix role. No KCE file records a Debugger role or a debug step, and no KCE file assigns bug fixing to a named agent.
-
-Open: Does KCE get a Debugger ritual, and when does a bug go to it? No KCE file records a Debugger role or a debug step. Each stint ends with a timeline entry; the stint timeline holds the detail during the stint. The Open item under Debugger use is the same item.
-
-Recommendation for Roos: Add a small KCE-owned Debugger ritual when a bug's cause stays unclear after the source files are read. Make the stint timeline rule global in `framework/FRAMEWORK.md` so every ritual uses it.
+No KCE role file records a bug-fix role. No KCE file assigns bug fixing to a named agent. When the cause stays unclear after the source files are read, or a fix failed, use the debugger ritual `framework/rituals/debugger/ritual.md` (Roos decision, 2026-12-29).
 
 Role additions: none. The ritual uses no KCE role, so it has no role addition files.
 
@@ -114,9 +110,7 @@ Reporter -> bug report -> bug-fix agent (role Open) -> branch timeline file, sou
 
 ## Debugger use
 
-Same item as the Open item in Roles used (line 13). No KCE file records a Debugger role, a Debugger handoff or a rule for when to call one.
-
-The closest recorded practice is the branch-timeline rule that prevents debug loops (`.github/copilot-instructions.md:50-54`) and the root-cause record in the branch timeline (`docs/fix-issue-85-0.7.0.x.md:7-10`).
+Use the debugger ritual `framework/rituals/debugger/ritual.md` when the cause stays unclear after the source files are read, or a fix failed (Roos decision, 2026-12-29). The closest recorded practice is the branch-timeline rule that prevents debug loops (`.github/copilot-instructions.md:50-54`) and the root-cause record in the branch timeline (`docs/fix-issue-85-0.7.0.x.md:7-10`).
 
 ## Gates
 
