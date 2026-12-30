@@ -1,6 +1,6 @@
 # Cut ritual
 
-Framework version: v0.1.4 from R00S/buffy-partnership.
+Framework version: v0.1.11 from R00S/buffy-partnership.
 
 Home: `meater-in-local-haos`.
 
@@ -8,7 +8,7 @@ The KCE cycle for improving cut files and their cut-method leaves with sourced r
 
 ## Roles used
 
-- Top agent — general role file `framework/roles/orchestrator.md` in the partnership copy, and role addition `framework/rituals/cut/roles/orchestrator.md`. Runs the cut cycle and keeps the instruction files unchanged unless the user approves a change (`AGENTS.md:7`; `RESEARCH_PROTOCOL_V2.md:17-22`; `RESEARCH_ROLES/TOP_AGENT.md:7-22`).
+- Orchestrator (Buffy, the KCE Top agent) - general role file `framework/roles/orchestrator.md` in the partnership copy, and role addition `framework/rituals/cut/roles/orchestrator.md`. Runs the cut cycle and keeps the instruction files unchanged unless the user approves a change (`AGENTS.md:7`; `RESEARCH_PROTOCOL_V2.md:17-22`; `RESEARCH_ROLES/TOP_AGENT.md:7-22`).
 - Planner — general role file `framework/roles/planner.md` in the partnership copy, and role addition `framework/rituals/cut/roles/planner.md`. Fixed instruction file `RESEARCH_ROLES/PLANNER.md` (`AGENTS.md:7`; `android/app/src/main/assets/recipes/IMPROVE_CUT_FILES.md:10`).
 - Researcher — general role file `framework/roles/researcher.md` in the partnership copy, and role addition `framework/rituals/cut/roles/researcher.md`. Fixed instruction file `RESEARCH_ROLES/RESEARCHER.md` (`AGENTS.md:7`; `android/app/src/main/assets/recipes/IMPROVE_CUT_FILES.md:10`).
 - Reviewer — general role file `framework/roles/reviewer.md` in the partnership copy, and role addition `framework/rituals/cut/roles/reviewer.md`. Fixed instruction file `RESEARCH_ROLES/REVIEWER.md` (`AGENTS.md:7`; `android/app/src/main/assets/recipes/IMPROVE_CUT_FILES.md:10`).
@@ -23,7 +23,7 @@ Improve the cut files that have waited longest since their last update, with rea
 
 ```mermaid
 flowchart LR
-  T["Top agent (orchestrator)"]
+  T["Orchestrator (Buffy, the KCE Top agent)"]
   P["Planner"]
   RS["Researcher"]
   V["Reviewer"]
@@ -40,10 +40,10 @@ The ball and socket side is strict; inside each role the work follows the pull.
 
 | Edge | Rule inputs | Artifact in | Artifact out | Contract |
 |---|---|---|---|---|
-| Top agent to Planner | role file, ritual file, role addition file, `RESEARCH_PROTOCOL_V2.md` | cut file path, cut file and leaf files | temporary plan `/tmp/<slug>-plan.md` | Planner analyzes only; writes plan with `cut_file` and matching exact path; no research or repo edits |
-| Top agent to Researcher | role file, ritual file, role addition file, plan | temporary plan, cut file and leaf files | cut file and cut-method leaf files | Follows plan task by task; real fetched sources; full records; no self-review |
-| Top agent to Reviewer | role file, ritual file, role addition file, plan | cut file and leaf files, temporary plan | reviewer feedback (correction list) | Every new or changed source opened; sign-off or withheld with numbered items; never edits |
-| Top agent to repo | none | record update, branch timeline file | commit | Branch timeline file current; Swedish profile check passes; plan and worksheet stay in `/tmp`; finished cut and leaves committed |
+| Orchestrator (Buffy) to Planner | role file, ritual file, role addition file, `RESEARCH_PROTOCOL_V2.md` | cut file path, cut file and leaf files | temporary plan `/tmp/<slug>-plan.md` | Planner analyzes only; writes plan with `cut_file` and matching exact path; no research or repo edits |
+| Orchestrator (Buffy) to Researcher | role file, ritual file, role addition file, plan | temporary plan, cut file and leaf files | cut file and cut-method leaf files | Follows plan task by task; real fetched sources; full records; no self-review |
+| Orchestrator (Buffy) to Reviewer | role file, ritual file, role addition file, plan | cut file and leaf files, temporary plan | reviewer feedback (correction list) | Every new or changed source opened; sign-off or withheld with numbered items; never edits |
+| Orchestrator (Buffy) to repo | none | record update, branch timeline file | commit | Branch timeline file current; Swedish profile check passes; plan and worksheet stay in `/tmp`; finished cut and leaves committed |
 
 ## Artifacts
 
@@ -120,7 +120,7 @@ The ball and socket side is strict; inside each role the work follows the pull.
 
 ## Flow
 
-Top agent -> cut file path -> Planner -> temporary plan -> Researcher -> cut file and cut-method leaf files -> Reviewer -> reviewer feedback -> Top agent -> record update -> commit. A withheld review goes back to a fresh Researcher or to the Top agent for a small mechanical fix, then to a fresh Reviewer.
+Orchestrator (Buffy) -> cut file path -> Planner -> temporary plan -> Researcher -> cut file and cut-method leaf files -> Reviewer -> reviewer feedback -> Orchestrator (Buffy) -> record update -> commit. A withheld review goes back to a fresh Researcher or to the Top agent for a small mechanical fix, then to a fresh Reviewer.
 
 ## Daily checkpoint
 
@@ -144,6 +144,15 @@ What the KCE repo records as recurring checks:
 - Reviewer sign-off is required before recount and close (`RESEARCH_ROLES/TOP_AGENT.md:143-154`; `RESEARCH_PROTOCOL_V2.md:159-177`).
 - The Swedish profile gate must pass with 0 errors before a cut-file commit (`AGENTS.md:44-46`).
 - Role instruction files and `RESEARCH_PROTOCOL_V2.md` stay unchanged unless the user approves a change (`RESEARCH_PROTOCOL_V2.md:19-22`; `AGENTS.md:7`).
+
+## Resources
+
+- The repo.
+- The branch timeline file, `docs/<branch-name>-<A.B.C.x>.md`.
+- The KCE research protocol files under `custom_components/kitchen_cooking_engine/www/recipes/`.
+- The cut files, leaf files, plan and reviewer feedback.
+- The role files and the local role additions for this flow.
+- The full shared resource list is in `framework/roles/orchestrator.md`.
 
 ## Folder layout
 

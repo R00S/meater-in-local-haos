@@ -1,6 +1,6 @@
 # Bug-fix ritual
 
-Framework version: v0.1.4 from R00S/buffy-partnership.
+Framework version: v0.1.11 from R00S/buffy-partnership.
 
 Home: `meater-in-local-haos`.
 
@@ -8,7 +8,7 @@ The KCE bug-fix flow, built only from what the KCE repo records. Where the repo 
 
 ## Roles used
 
-- Bug-fix agent (orchestrator): general role file `framework/roles/orchestrator.md` in the partnership copy. There is no separate bug-fix role. When the cause stays unclear after the source files are read, or a fix failed, use the debugger ritual `framework/rituals/debugger/ritual.md` (Roos decision, 2026-12-29).
+- Orchestrator (Buffy): general role file `framework/roles/orchestrator.md` in the partnership copy. There is no separate bug-fix role. When the cause stays unclear after the source files are read, or a fix failed, use the debugger ritual `framework/rituals/debugger/ritual.md` (Roos decision, 2026-12-29).
 
 Roles with no local addition in this copy: orchestrator.
 
@@ -23,7 +23,7 @@ Turn a reported bug into a source fix, a matching version bump, and a verified r
 ```mermaid
 flowchart LR
   R["Reporter"]
-  D["Bug-fix agent (orchestrator, framework/roles/orchestrator.md)"]
+  D["Orchestrator (Buffy, framework/roles/orchestrator.md)"]
   G["repo"]
   H["Owner's Home Assistant"]
   R --- BR(("bug report<br/>Issue number and version; workflow run URL or console output, steps, expected vs actual")) -.- S1(["bug report"]) --- D
@@ -38,8 +38,8 @@ The ball and socket side is strict; inside each role the work follows the pull.
 
 | Edge | Rule inputs | Artifact in | Artifact out | Contract |
 |---|---|---|---|---|
-| Reporter to bug-fix agent (orchestrator role, `framework/roles/orchestrator.md`) | GitHub issue guidance, testing guide | bug report | bug report | Issue number and version; workflow run URL or console output, screenshot, steps, expected vs actual |
-| Bug-fix agent (orchestrator) to repo | source files, `CHORES.md` | bug report | branch timeline file, source fix, version bump | Timeline records goal, root cause, fix plan, session log, generator run and version bump; edit source of truth only; generator run; Swedish profile check 0 errors; version strings match |
+| Reporter to Orchestrator (Buffy, `framework/roles/orchestrator.md`) | GitHub issue guidance, testing guide | bug report | bug report | Issue number and version; workflow run URL or console output, screenshot, steps, expected vs actual |
+| Orchestrator (Buffy) to repo | source files, `CHORES.md` | bug report | branch timeline file, source fix, version bump | Timeline records goal, root cause, fix plan, session log, generator run and version bump; edit source of truth only; generator run; Swedish profile check 0 errors; version strings match |
 | repo to Owner's Home Assistant | release workflow, `AGENTS.md` | source fix, version bump | release, live verification result | Tests workflow result and live check reported honestly; if a step cannot be done, say so and stop |
 
 ## Order
@@ -108,7 +108,7 @@ The ball and socket side is strict; inside each role the work follows the pull.
 
 ## Flow
 
-Reporter -> bug report -> bug-fix agent (orchestrator, framework/roles/orchestrator.md) -> branch timeline file, source fix, version bump -> repo -> release, live verification result -> Owner's Home Assistant.
+Reporter -> bug report -> Orchestrator (Buffy, framework/roles/orchestrator.md) -> branch timeline file, source fix, version bump -> repo -> release, live verification result -> Owner's Home Assistant.
 
 ## Debugger use
 
@@ -123,6 +123,14 @@ Use the debugger ritual `framework/rituals/debugger/ritual.md` when the cause st
 - Version strings match in all required locations (`.github/copilot-instructions.md:151-175`).
 - The branch timeline records each discovery, failed attempt and implemented fix (`.github/copilot-instructions.md:53`).
 - Tests workflow result and live verification result are reported honestly; if a step cannot be done, say so and stop (`.github/copilot-instructions.md:270-275`; `.github/workflows/tests.yml:1-47`; `AGENTS.md:18-26`).
+
+## Resources
+
+- The repo.
+- The branch timeline file, `docs/<branch-name>-<A.B.C.x>.md`.
+- The bug report, source files, `CHORES.md` and `.github/copilot-instructions.md`.
+- The ritual file for this flow.
+- The full shared resource list is in `framework/roles/orchestrator.md`.
 
 ## Folder layout
 

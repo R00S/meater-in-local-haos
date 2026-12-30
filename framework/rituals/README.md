@@ -1,7 +1,7 @@
 # Rituals
 
-- `build/`: copy of `framework/rituals/build.md` from `R00S/buffy-partnership` at v0.1.4.
-- `self-research/`: copy of `framework/rituals/self-research.md` from `R00S/buffy-partnership` at v0.1.4.
+- `build/`: copy of `framework/rituals/build.md` from `R00S/buffy-partnership` at v0.1.11.
+- `self-research/`: copy of `framework/rituals/self-research.md` from `R00S/buffy-partnership` at v0.1.11.
 - `cut/` — KCE's own ritual.
 - `bugfix/` — KCE's own ritual.
 - `debugger/` - KCE's own ritual.

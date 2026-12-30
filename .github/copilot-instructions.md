@@ -57,7 +57,7 @@
 ████████████████████████████████████████████████████████████████████████████████
 ```
 
-This repo follows the global framework `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.2. KCE's own parts are in `REPO_FRAMEWORK.md`.
+This repo follows the global framework `framework/FRAMEWORK.md` and `framework/PHILOSOPHY.md` in `R00S/buffy-partnership` at v0.1.11. KCE's own parts are in `REPO_FRAMEWORK.md`.
 
 ## Quick Commands
 
@@ -145,19 +145,19 @@ without the artifact ever being written into the repo.
 
 ## Version Numbering
 
-KCE uses three-part versions `a.b.c` (framework v0.1.2, Version numbers). The fourth digit is not used. A change bumps the third part; the next version after `0.11.8` is `0.11.9`.
+KCE uses three-part versions `a.b.c` (framework v0.1.11, Version numbers). The fourth digit is not used. A change bumps the third part; the next version after `0.11.9` is `0.11.10`.
 
 ### 🛑 MANDATORY: Version Update Checklist
 
 **Every change MUST update ALL 4 version locations.** Mismatches cause broken releases.
 
-When bumping the version (for example from `0.11.8` to `0.11.9`):
+When bumping the version (for example from `0.11.9` to `0.11.10`):
 
 ```
-□ 1. manifest.json        → "version": "0.11.9"
-□ 2. __init__.py           → __version__ = "0.11.9"
-□ 3. __init__.py           → Last Change: v0.11.9 - <description>
-□ 4. const.py              → Last Change: v0.11.9 - <description>
+□ 1. manifest.json        → "version": "0.11.10"
+□ 2. __init__.py           → __version__ = "0.11.10"
+□ 3. __init__.py           → Last Change: v0.11.10 - <description>
+□ 4. const.py              → Last Change: v0.11.10 - <description>
      (PANEL_VERSION is a hash of the generated panel, written by the generator)
 ```
 

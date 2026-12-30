@@ -1,6 +1,6 @@
 # Agent notes
 
-First read the branch timeline file for the current branch: `docs/<branch-name>-<A.B.C.x>.md`. If it does not exist, create it before any other work. Then read the global framework `framework/FRAMEWORK.md` in `R00S/buffy-partnership` at v0.1.4, then `REPO_FRAMEWORK.md`.
+First read the branch timeline file for the current branch: `docs/<branch-name>-<A.B.C.x>.md`. If it does not exist, create it before any other work. Then read the global framework `framework/FRAMEWORK.md` and `framework/PHILOSOPHY.md` in `R00S/buffy-partnership` at v0.1.11, then `REPO_FRAMEWORK.md`.
 
 ## Research selection
 
