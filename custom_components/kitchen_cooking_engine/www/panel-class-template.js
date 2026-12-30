@@ -341,39 +341,6 @@ class KitchenCookingPanel extends LitElement {
     // Run generate_frontend_data.py after modifying cooking_data.py or swedish_cooking_data.py
   }
 
-  updated(changedProperties) {
-    super.updated(changedProperties);
-    const draftKeys = [
-      '_selectedCategory', '_selectedMeat', '_selectedCutType', '_selectedCut',
-      '_selectedDoneness', '_selectedMethod', '_customTargetTempC'
-    ];
-    if (draftKeys.some(k => changedProperties.has(k))) {
-      this._notifyAndroidDraft();
-    }
-  }
-
-  // Android standalone app only: report the setup draft so the native ViewModel can
-  // restore the chosen cut and adjusted temperature after rotation or leaving the screen.
-  _notifyAndroidDraft() {
-    if (typeof window === 'undefined' || !window.KceAndroid ||
-        typeof window.KceAndroid.saveCutDraft !== 'function') {
-      return;
-    }
-    try {
-      window.KceAndroid.saveCutDraft(JSON.stringify({
-        category: this._selectedCategory,
-        meat: this._selectedMeat,
-        cut_type: this._selectedCutType,
-        cut_id: this._selectedCut,
-        doneness: this._selectedDoneness,
-        cooking_method: this._selectedMethod,
-        custom_target_temp_c: this._customTargetTempC ?? null,
-      }));
-    } catch (e) {
-      // Bridge unavailable — nothing to persist.
-    }
-  }
-
   connectedCallback() {
     super.connectedCallback();
 
@@ -647,6 +614,40 @@ class KitchenCookingPanel extends LitElement {
    * Convert a temperature in °C for display in the user's measurement system.
    * SE/DK/UK → "70°C", US → "158°F (70°C)".
    */
+  _customTempUsesFahrenheit() {
+    const sys = (typeof MEASUREMENT_SYSTEMS !== 'undefined')
+      ? MEASUREMENT_SYSTEMS[this._measurementSystem || 'se'] : null;
+    return !!sys && sys.temp_unit === 'F';
+  }
+
+  _tempControlValue(tempC) {
+    return Math.round(this._customTempUsesFahrenheit() ? tempC * 9 / 5 + 32 : tempC);
+  }
+
+  _tempControlToC(value) {
+    if (!Number.isFinite(value)) return null;
+    return Math.max(30, Math.min(100, this._customTempUsesFahrenheit() ? (value - 32) * 5 / 9 : value));
+  }
+
+  _customTempControlValue() { return this._tempControlValue(this._customProfileTempC); }
+  _setCustomTempControlValue(value) {
+    const c = this._tempControlToC(value);
+    if (c !== null) this._customProfileTempC = c;
+  }
+  _activeTempControlValue(targetC) { return this._tempControlValue(this._activeTempAdjustC ?? targetC); }
+  _setActiveTempControlValue(value) {
+    const c = this._tempControlToC(value);
+    if (c !== null) this._activeTempAdjustC = c;
+  }
+
+  _formatCookTemp(tempC) {
+    if (tempC === null || tempC === undefined || !Number.isFinite(Number(tempC))) return '--';
+    const value = Number(tempC);
+    return this._customTempUsesFahrenheit()
+      ? `${(value * 9 / 5 + 32).toFixed(1)}°F`
+      : `${value.toFixed(1)}°C`;
+  }
+
   _convertTemp(tempC) {
     const sysId = this._measurementSystem || 'se';
     const sys = (typeof MEASUREMENT_SYSTEMS !== 'undefined') ? MEASUREMENT_SYSTEMS[sysId] : null;
@@ -1205,7 +1206,7 @@ class KitchenCookingPanel extends LitElement {
   }
 
   _applyActiveTempAdjust() {
-    const temp = parseInt(this._activeTempAdjustC);
+    const temp = Number(this._activeTempAdjustC);
     if (isNaN(temp) || temp < 30 || temp > 100) return;
     this._callService('set_target', { target_temp: temp });
     this._showActiveTempAdjust = false;
@@ -1508,17 +1509,14 @@ class KitchenCookingPanel extends LitElement {
 
   _toggleTempAdjust() {
     this._showTempAdjust = !this._showTempAdjust;
-    if (this._showTempAdjust) {
-      // Initialize with current doneness temp only when no adjustment is set yet.
-      if (this._customTargetTempC === null || this._customTargetTempC === undefined) {
-        const temps = this._getTargetTempForDoneness(this._selectedDoneness);
-        if (temps) {
-          this._customTargetTempC = temps.c;
-        }
+    // Only initialize when opening for the first time. Closing or reopening
+    // must not discard a manually adjusted target temperature.
+    if (this._showTempAdjust && this._customTargetTempC == null) {
+      const temps = this._getTargetTempForDoneness(this._selectedDoneness);
+      if (temps) {
+        this._customTargetTempC = temps.c;
       }
     }
-    // Closing the adjust panel ("Done adjusting") keeps the adjusted temperature:
-    // it stays displayed on the cut screen and is sent as custom_target_temp_c on start.
   }
 
   _updateCustomTemp(tempC) {
@@ -3402,11 +3400,11 @@ class KitchenCookingPanel extends LitElement {
         <div class="card-content">
           <div class="temp-display">
             <div class="temp-current">
-              <div class="value">${currentTemp !== null && currentTemp !== undefined ? currentTemp + '°C' : '--'}</div>
+              <div class="value">${currentTemp !== null && currentTemp !== undefined ? this._formatCookTemp(currentTemp) : '--'}</div>
               <div class="label">${this._t('meater.tip_temp')}</div>
             </div>
             <div class="temp-target">
-              <div class="value">${targetTemp}°C</div>
+              <div class="value">${this._formatCookTemp(targetTemp)}</div>
               <div class="label">${this._t('common.target')}</div>
             </div>
           </div>
@@ -3425,29 +3423,26 @@ class KitchenCookingPanel extends LitElement {
             </div>
             ${this._showActiveTempAdjust ? html`
               <div class="temp-adjust-section">
-                <input
-                  type="range"
-                  min="30"
-                  max="100"
+                <input type="range"
+                  min=${this._customTempUsesFahrenheit() ? 86 : 30}
+                  max=${this._customTempUsesFahrenheit() ? 212 : 100}
                   step="1"
-                  .value="${this._activeTempAdjustC ?? targetTemp}"
-                  @input=${(e) => { this._activeTempAdjustC = parseInt(e.target.value); }}
-                  class="temp-slider"
-                />
+                  .value=${String(this._activeTempControlValue(targetTemp))}
+                  @input=${(e) => this._setActiveTempControlValue(Number(e.target.value))}
+                  class="temp-slider" />
                 <div class="temp-adjust-controls">
-                  <button class="temp-btn" @click=${() => { this._activeTempAdjustC = Math.max(30, (this._activeTempAdjustC ?? targetTemp) - 1); }}>-1°C</button>
-                  <input
-                    type="number"
-                    min="30"
-                    max="100"
-                    .value="${this._activeTempAdjustC ?? targetTemp}"
-                    @change=${(e) => { const v = parseInt(e.target.value); if (v >= 30 && v <= 100) this._activeTempAdjustC = v; }}
-                    class="temp-input"
-                  />
-                  <button class="temp-btn" @click=${() => { this._activeTempAdjustC = Math.min(100, (this._activeTempAdjustC ?? targetTemp) + 1); }}>+1°C</button>
+                  <button class="temp-btn" @click=${() => this._setActiveTempControlValue(this._activeTempControlValue(targetTemp) - 1)}>-1°${this._customTempUsesFahrenheit() ? 'F' : 'C'}</button>
+                  <input type="number"
+                    min=${this._customTempUsesFahrenheit() ? 86 : 30}
+                    max=${this._customTempUsesFahrenheit() ? 212 : 100}
+                    step="1"
+                    .value=${String(this._activeTempControlValue(targetTemp))}
+                    @change=${(e) => this._setActiveTempControlValue(Number(e.target.value))}
+                    class="temp-input" />
+                  <button class="temp-btn" @click=${() => this._setActiveTempControlValue(this._activeTempControlValue(targetTemp) + 1)}>+1°${this._customTempUsesFahrenheit() ? 'F' : 'C'}</button>
                 </div>
                 <button class="secondary-btn" style="margin-top:8px;" @click=${() => this._applyActiveTempAdjust()}>
-                  ${this._t('meater.set_target_btn')} ${this._activeTempAdjustC ?? targetTemp}°C
+                  ${this._t('meater.set_target_btn')} ${this._formatCookTemp(this._activeTempAdjustC ?? targetTemp)}
                 </button>
               </div>
             ` : ''}
@@ -3456,7 +3451,7 @@ class KitchenCookingPanel extends LitElement {
           ${ambientTemp !== null && ambientTemp !== undefined ? html`
             <div class="ambient-temp-display">
               <span class="ambient-label">${this._t('meater.ambient_label')}</span>
-              <span class="ambient-value">${ambientTemp}°C</span>
+              <span class="ambient-value">${this._formatCookTemp(ambientTemp)}</span>
             </div>
           ` : ''}
           
@@ -3635,7 +3630,7 @@ class KitchenCookingPanel extends LitElement {
         ${targetTemp ? html`
           <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 8px; padding: 6px 10px; background: rgba(76, 175, 80, 0.1); border-left: 3px solid #4caf50; border-radius: 0 4px 4px 0;">
             <span style="font-size: 12px; color: var(--secondary-text-color);">🎯 Target:</span>
-            <span style="font-size: 14px; font-weight: 600; color: #4caf50;">${targetTemp}°C</span>
+            <span style="font-size: 14px; font-weight: 600; color: #4caf50;">${this._formatCookTemp(targetTemp)}</span>
           </div>
         ` : ''}
         <div id="temp-graph-holder" style="min-height: 150px; background: var(--card-background-color); border-radius: 4px;">
@@ -3701,7 +3696,7 @@ class KitchenCookingPanel extends LitElement {
                       <div class="cook-protein">${protein}</div>
                       ${currentTemp && targetTemp ? html`
                         <div class="cook-temp">
-                          🌡️ ${currentTemp}°C / ${targetTemp}°C
+                          🌡️ ${this._formatCookTemp(currentTemp)} / ${this._formatCookTemp(targetTemp)}
                         </div>
                       ` : ''}
                       ${progress > 0 ? html`
@@ -3772,7 +3767,7 @@ class KitchenCookingPanel extends LitElement {
                     <div style="flex:1;min-width:0;">
                       <div style="font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">${label}</div>
                       <div style="font-size:0.85em;color:var(--secondary-text-color);">
-                        ${currentTemp != null && targetTemp ? html`${currentTemp}°C / ${targetTemp}°C` : cookState}
+                        ${currentTemp != null && targetTemp ? html`${this._formatCookTemp(currentTemp)} / ${this._formatCookTemp(targetTemp)}` : cookState}
                       </div>
                     </div>
                     ${progress > 0 ? html`
@@ -4373,27 +4368,23 @@ class KitchenCookingPanel extends LitElement {
                   <span class="temp-value">${this._convertTemp(this._customProfileTempC)}</span>
                 </div>
               </div>
-              <input 
-                type="range" 
-                min="30" 
-                max="100" 
+              <input type="range"
+                min=${this._customTempUsesFahrenheit() ? 86 : 30}
+                max=${this._customTempUsesFahrenheit() ? 212 : 100}
                 step="1"
-                .value="${this._customProfileTempC}"
-                @input=${(e) => { this._customProfileTempC = parseInt(e.target.value); }}
-                class="temp-slider"
-                style="width: 100%; margin: 12px 0;"
-              />
+                .value=${String(this._customTempControlValue())}
+                @input=${(e) => this._setCustomTempControlValue(Number(e.target.value))}
+                class="temp-slider" style="width: 100%; margin: 12px 0;" />
               <div class="temp-adjust-controls">
-                <button class="temp-btn" @click=${() => { this._customProfileTempC = Math.max(30, this._customProfileTempC - 1); }}>-1°C</button>
-                <input 
-                  type="number" 
-                  min="30" 
-                  max="100" 
-                  .value="${this._customProfileTempC}"
-                  @change=${(e) => { const v = parseInt(e.target.value); if (v >= 30 && v <= 100) this._customProfileTempC = v; }}
-                  class="temp-input"
-                />
-                <button class="temp-btn" @click=${() => { this._customProfileTempC = Math.min(100, this._customProfileTempC + 1); }}>+1°C</button>
+                <button class="temp-btn" @click=${() => this._setCustomTempControlValue(this._customTempControlValue() - 1)}>-1°${this._customTempUsesFahrenheit() ? 'F' : 'C'}</button>
+                <input type="number"
+                  min=${this._customTempUsesFahrenheit() ? 86 : 30}
+                  max=${this._customTempUsesFahrenheit() ? 212 : 100}
+                  step="1"
+                  .value=${String(this._customTempControlValue())}
+                  @change=${(e) => this._setCustomTempControlValue(Number(e.target.value))}
+                  class="temp-input" />
+                <button class="temp-btn" @click=${() => this._setCustomTempControlValue(this._customTempControlValue() + 1)}>+1°${this._customTempUsesFahrenheit() ? 'F' : 'C'}</button>
               </div>
             </div>
           </div>
@@ -9145,12 +9136,12 @@ class KitchenCookingPanel extends LitElement {
 
     const entityState = this.hass?.states?.[sub.entityId];
     const currentTemp = entityState?.attributes?.current_temp;
-    const tempDisplay = (currentTemp !== null && currentTemp !== undefined) ? `${currentTemp}°C` : '--';
+    const tempDisplay = (currentTemp !== null && currentTemp !== undefined) ? this._formatCookTemp(currentTemp) : '--';
 
     return html`
       <div class="meater-probe-info">
         <span class="probe-temp">🌡️ ${tempDisplay}</span>
-        <span class="probe-status">${sub.targetTempC}°C ${this._t('common.target')}</span>
+        <span class="probe-status">${this._formatCookTemp(sub.targetTempC)} ${this._t('common.target')}</span>
         <button class="secondary-btn" style="padding:4px 10px;font-size:0.8em;" @click=${() => this._stopMeaterSubprocess()} title="${this._t('recipe_cook.meater_detach_hint')}">✕</button>
       </div>
     `;
@@ -9466,7 +9457,7 @@ class KitchenCookingPanel extends LitElement {
   }
 
   _startCustomCook() {
-    const tempC = parseInt(this._customProfileTempC);
+    const tempC = Number(this._customProfileTempC);
     if (isNaN(tempC) || tempC < 30 || tempC > 100) {
       this._showMessage(this._t('messages.invalid_temp_title'), this._t('messages.invalid_temp'), true);
       return;

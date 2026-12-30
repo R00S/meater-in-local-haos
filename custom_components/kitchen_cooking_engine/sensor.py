@@ -285,10 +285,21 @@ class CookingSessionSensor(SensorEntity, RestoreEntity):
             sw_version="0.1.2.9",
         )
 
+    def _sensor_temp_c(self, state) -> float:
+        """Normalize a source sensor reading to Celsius using its own unit."""
+        value = float(state.state)
+        unit = state.attributes.get("unit_of_measurement")
+        if unit in ("°F", "F", "degF"):
+            return (value - 32) * 5 / 9
+        if unit in ("°C", "C", "degC"):
+            return value
+        # Only fall back to the KCE setting when the source has no unit metadata.
+        if not unit:
+            return (value - 32) * 5 / 9 if self._temp_unit != TEMP_CELSIUS else value
+        raise ValueError(f"Unsupported temperature unit {unit!r}")
+
     def _to_celsius(self, temp: float) -> float:
-        """Convert temperature to Celsius if needed."""
-        if self._temp_unit != TEMP_CELSIUS:
-            return (temp - 32) * 5 / 9
+        """Session readings are already normalized to Celsius on ingestion."""
         return temp
 
     @property
@@ -405,6 +416,7 @@ class CookingSessionSensor(SensorEntity, RestoreEntity):
                 "five_min_alert_fired": self._five_min_alert_fired,
                 "light_original_state": self._light_original_state,
                 "temp_history": self._full_cook_history[-TEMP_HISTORY_MAX_SAMPLES:],
+                "history_unit": "C",
                 "multi_cook_session_id": self._multi_cook_session_id,
                 "active_appliances": self._active_appliances,
                 "primary_appliance": self._primary_appliance,
@@ -469,7 +481,7 @@ class CookingSessionSensor(SensorEntity, RestoreEntity):
             return
 
         try:
-            new_temp = float(new_state.state)
+            new_temp = self._sensor_temp_c(new_state)
             self._current_temp = new_temp
             
             # Track peak temperature during cook
@@ -507,7 +519,7 @@ class CookingSessionSensor(SensorEntity, RestoreEntity):
             return
 
         try:
-            self._ambient_temp = float(new_state.state)
+            self._ambient_temp = self._sensor_temp_c(new_state)
             self.async_write_ha_state()
         except ValueError:
             _LOGGER.warning("Invalid ambient temperature: %s", new_state.state)
@@ -531,7 +543,7 @@ class CookingSessionSensor(SensorEntity, RestoreEntity):
             state = self._hass.states.get(self._temp_sensor)
             if state and state.state not in ("unknown", "unavailable"):
                 try:
-                    self._current_temp = float(state.state)
+                    self._current_temp = self._sensor_temp_c(state)
                 except ValueError:
                     pass
 
@@ -539,7 +551,7 @@ class CookingSessionSensor(SensorEntity, RestoreEntity):
             state = self._hass.states.get(self._ambient_sensor)
             if state and state.state not in ("unknown", "unavailable"):
                 try:
-                    self._ambient_temp = float(state.state)
+                    self._ambient_temp = self._sensor_temp_c(state)
                 except ValueError:
                     pass
 
@@ -617,7 +629,8 @@ class CookingSessionSensor(SensorEntity, RestoreEntity):
         # Rebuild the temperature history used for ETA and the temperature graph
         self._temp_history.clear()
         self._full_cook_history.clear()
-        for entry in data.get("temp_history") or []:
+        # Legacy snapshots stored raw sensor units, so their history cannot be trusted.
+        for entry in (data.get("temp_history") or []) if data.get("history_unit") == "C" else []:
             if not isinstance(entry, dict):
                 continue
             entry_time = _as_datetime(entry.get("time"), aware=False)
