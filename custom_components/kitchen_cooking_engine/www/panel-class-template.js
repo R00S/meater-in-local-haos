@@ -1509,10 +1509,9 @@ class KitchenCookingPanel extends LitElement {
 
   _toggleTempAdjust() {
     this._showTempAdjust = !this._showTempAdjust;
-    if (!this._showTempAdjust) {
-      this._customTargetTempC = null;
-    } else {
-      // Initialize with current doneness temp
+    // Only initialize when opening for the first time. Closing or reopening
+    // must not discard a manually adjusted target temperature.
+    if (this._showTempAdjust && this._customTargetTempC == null) {
       const temps = this._getTargetTempForDoneness(this._selectedDoneness);
       if (temps) {
         this._customTargetTempC = temps.c;
