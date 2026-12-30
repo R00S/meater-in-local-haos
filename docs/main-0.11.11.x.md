@@ -1,0 +1,51 @@
+# main (0.11.11.x)
+
+## Goal
+
+Run one cut-file cycle on the next-oldest waiting cut (`roasted_sweet_potato`) and bump the version to `0.11.11`.
+
+## Session start
+
+### Output 1 - Culinary group definitions (verbatim from `RECIPE_COLLECTION_TOR.md`)
+
+|-----------|---------|
+| **Culinary Group A** | South Asian, Southeast Asian, East Asian, Mongolian (e.g. Japanese, Chinese, Korean, Thai, Vietnamese, Bengali, Ceylon, Indian, Indonesian, Filipino) |
+| **Culinary Group B** | North American, Western/Southern/Central European, Australasian (e.g. American, British, French, German, Italian, Spanish, Australian, Greek) |
+| **Culinary Group C** | African, Caribbean (with African diaspora influence), Arabic, Levant, Persian/Iranian, non-western Pacific Islands (e.g. Nigerian, Ethiopian, Moroccan, Egyptian, Lebanese, Caribbean, Creole, Turkish) |
+| **Culinary Group D** | Scandinavian, Baltic, Slavic, Estern europe, Russia, Ukraine, Caucasus region, Kazakstan, Siberia, Sami, Inuit (e.g. Swedish, Norwegian, Danish, Finnish, Icelandic, Russian, Polish, Georgian, Latvian, Lithuanian, Estonian, Sami, Inuit) |
+
+### Output 2 - Analysis gate rule (verbatim from `RECIPE_ANALYSIS_TOR.md`)
+
+> Analysis begins only after the collection phase (4–6 fully saved source recipes per leaf) is complete. Drawing conclusions from a leaf with incomplete source recipes produces invalid data.
+
+### Output 3 - Source integrity rule (verbatim from `SOURCE_SURVEY.md`)
+
+> The rule in this project is: **do not write content you cannot cite to a real URL or a real published book**. Training-data recall of "what a recipe roughly contains" is not an acceptable source. Use web_fetch to verify you can actually read the content.
+
+### Output 4 - My understanding of this file
+
+My primary task is to improve the cut files that have waited longest since their last update, oldest first by `scripts/oldest_cuts.py`, with real fetched sources: research cooking methods across culinary traditions, create and improve the cut-method leaf files (four is a floor, not a target), and update the cut file summary, counts, groups and open gaps. This is not a race: quality comes before speed, a small improvement counts, hard files are not abandoned, and I use as much time and as many checks as the data needs. After the requested cut is complete and committed I run CHORES.md, which bumps the version, updates the branch timeline and updates the user guide.
+
+## 2026-12-29
+
+- Buffy: Created this file for 0.11.11. Moved `docs/main-0.11.8.x.md` untouched to `docs/old-branch-timelines/main-0.11.8.x.md`.
+- Buffy: Selected roasted_sweet_potato as the next cut in the queue (`scripts/oldest_cuts.py`, oldest last-update 2026-12-16, tie broken by path). The cut has three leaves (`air_fryer`, `oven_bake`, `oven_roast`) and `cooking_methods_researched: 1`; open gaps name the Group B only air-fryer leaf, missing temperature consensus tables, and the oven-bake profile. Web tools (`web_search`, `read_url`) were down; curl against real site pages used instead.
+- Top agent: the subagent tool was not available in this session, so the Planner analysis was written directly to `/tmp/roasted_sweet_potato-plan.md`, the Researcher edits were applied by the Top agent, and no independent Reviewer round ran. Relay mode recorded here.
+- Researcher (relay, Top agent applied): fetched real pages with `curl` (site pages, site search pages and sitemaps). Added one Korean air-fryer record (10000recipe, Group A), one Danish oven-bake record (Valdemarsro, Group D), one Italian and one Turkish oven-roast record (GialloZafferano Group B, Yemek.com Group C), opened the Temperature consensus tables in `oven_bake` and `oven_roast` over their 4 numeric book records each, and registered and wrote a new `pressure_cooker` leaf on four fetched recipes (Japanese Delish Kitchen, Korean 10000recipe, US Well Plated, Indian Veggie Delight; Groups A and B). Added `culinary_groups` to the cut and all leaves, a 7-row language index, Summary, Collection status and open gaps. `cooking_methods_researched` set to 0 because the sweep is open.
+- Top agent (close): roasted_sweet_potato cut cycle completed and recounted. 21 records across 4 leaves (air_fryer 6, oven_bake 5, oven_roast 6, pressure_cooker 4). Numeric sources 8, all book citations (oven_bake 4, oven_roast 4); air_fryer and pressure_cooker 0 numeric. Culinary groups: cut [A, B, C, D]; air_fryer [A, B]; oven_bake [A, B, C, D]; oven_roast [A, B, C, D]; pressure_cooker [A, B]. 7 language-index rows with fetched URLs. Temporary plan deleted. Swedish profile check: 0 errors, 5 pre-existing warnings. Version bumped to 0.11.11. User guide version and changelog updated; no GUI help anchor heading changed. Test run: 253 passed, 1460 subtests passed.
+
+| Measure | Before | After |
+|---|---|---|
+| roasted_sweet_potato records | 13 | 21 |
+| roasted_sweet_potato leaves | 3 | 4 |
+| roasted_sweet_potato numeric sources | 8 book | 8 book |
+| roasted_sweet_potato leaves with temperature consensus | 0 | 2 |
+| roasted_sweet_potato language index rows | 0 | 7 |
+| roasted_sweet_potato new record URLs | 0 | 6 |
+| roasted_sweet_potato culinary_groups field | none | cut [A, B, C, D]; air_fryer [A, B]; oven_bake [A, B, C, D]; oven_roast [A, B, C, D]; pressure_cooker [A, B] |
+| Reviewer rounds | 0 | 0 (subagent tool unavailable; relay mode recorded) |
+
+
+## 2026-12-30
+
+- Orchestrator (Buffy): Brought the roasted_sweet_potato work onto current main as 0.11.11 from saved branch wip/kce-local-2026-12-30. Left out the 0.11.8 timeline rename and research/APPLIANCE_DATA_ninja_combi.md because they already exist upstream, and did not restore the old 0.11.9 version lines. Version bumped to 0.11.11. Result: pass.

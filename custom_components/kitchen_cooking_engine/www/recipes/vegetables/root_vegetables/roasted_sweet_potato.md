@@ -11,6 +11,7 @@ methods:
 - air_fryer
 - oven_bake
 - oven_roast
+- pressure_cooker
 doneness:
 - name: tender
   target_c: 95
@@ -29,11 +30,12 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-cooking_methods_researched: 1 # Set only to '1' after proper research is done on common cooking methods for this cut conducted, that is not yet in the cut file!
+cooking_methods_researched: 0 # Sweep open: steam, grill and boil have no leaf yet; pressure_cooker added 2026-12-29.
 quality_assessed: 2026-04-26
 rest_time_min: 0
 rest_time_max: 5
 carryover_temp_c: 2
+culinary_groups: [A, B, C, D]
 -->
 # Roasted Sweet Potato — Cut Overview
 
@@ -47,13 +49,50 @@ Sötpotatisen är inte släkt med potatisen utan en vindeväxt från varmare lä
 
 ## Research files by cooking method
 
-- [Air Fryer](./roasted_sweet_potato-air_fryer.md)
-- [Oven Bake](./roasted_sweet_potato-oven_bake.md)
-- [Oven Roast](./roasted_sweet_potato-oven_roast.md)
+| Method | Leaf file | Status |
+|--------|-----------|--------|
+| Air Fryer | `roasted_sweet_potato-air_fryer.md` | 6 sources (US, DK, UA, KR) - groups A, B, 0 numeric |
+| Oven Bake | `roasted_sweet_potato-oven_bake.md` | 5 sources (JP, KR, MX, MA, DK) - groups A, B, C, D, 4 numeric (consensus opened) |
+| Oven Roast | `roasted_sweet_potato-oven_roast.md` | 6 sources (IL, MA, IN, SE, IT, TR) - groups A, B, C, D, 4 numeric (consensus opened) |
+| Pressure Cooker | `roasted_sweet_potato-pressure_cooker.md` | 4 sources (JP, KR, US, IN) - groups A, B, 0 numeric |
+
+## Names for this cut in other languages - reference index
+
+| Group | Language / region | Name | What the source says it is | Status |
+|-------|-------------------|------|----------------------------|--------|
+| A | Japanese | さつまいも | Delish Kitchen, "基本のふかし芋": ingredient "さつまいも 3本(900g)" | this cut |
+| A | Japanese | ふかし芋 | Delish Kitchen recipe title for steamed sweet potato | this cut |
+| A | Korean | 고구마 | 10000recipe, "고구마 찌는법": ingredient "고구마 6개" | this cut |
+| A | Korean | 군고구마 | 10000recipe, "군고구마 만들기": title for roasted sweet potato | this cut |
+| B | Italian | patate dolci | GialloZafferano, "Patate dolci al forno": ingredient "Patate dolci (o americane) 800 g" | this cut |
+| C | Turkish | tatlı patates | Yemek.com, "Fırında Tatlı Patates": ingredient "2 adet tatlı patates" | this cut |
+| D | Danish | sød kartoffel | Valdemarsro, "Bagte søde kartofler med fyld": ingredient "4 sød kartoffel" | this cut |
+
+**Evidence and caveats.** Every name above comes from a real page fetched with `curl` on 2026-12-29; the URLs are logged in the leaves (`delishkitchen.tv/recipes/297507637883306394`, `delishkitchen.tv/recipes/383566974069769411`, `10000recipe.com/recipe/6860160`, `10000recipe.com/recipe/7084567`, `ricette.giallozafferano.it/Patate-dolci-al-forno.html`, `yemek.com/tarif/firinda-tatli-patates/`, `valdemarsro.dk/bagte-soede-kartofler/`). The rows are single-vegetable or dish names with no butchery distinction; each source uses the name for the sweet potato itself, so all are marked `this cut`.
+
+## Summary
+
+- **Records:** 21 in **4** method leaves - `air_fryer` 6, `oven_bake` 5, `oven_roast` 6, `pressure_cooker` 4.
+- **Leaves:** 4; `methods:` lists `air_fryer`, `oven_bake`, `oven_roast` and `pressure_cooker`. `cooking_methods_researched: 0` because the method sweep is open.
+- **Culinary groups present:** **A, B, C, D** in the cut file. `air_fryer` covers A and B; `oven_bake` covers A, B, C and D; `oven_roast` covers A, B, C and D; `pressure_cooker` covers A and B.
+- **Numeric sources:** 8 in total, all book citations: `oven_bake` 4 and `oven_roast` 4. `air_fryer` and `pressure_cooker` have 0 numeric sources. Only `oven_bake` and `oven_roast` open a `## Temperature consensus`; `air_fryer` and `pressure_cooker` stay on comparator or evidence tables.
+- **Negative searches:** logged in each leaf. The 2026-12-29 pass added one Korean air-fryer record, one Danish oven-bake record, one Italian and one Turkish oven-roast record, and a new pressure_cooker leaf on four fetched recipes. No qualifying Group C or D air-fryer sweet potato recipe was found; the steam sweep found Japanese and Korean sources but not a four-tradition set.
+
+## Collection status
+
+| Field | Value |
+|-------|-------|
+| Records | 21 (8 numeric, all book citations; 13 non-numeric) |
+| Method leaves | 4 (`air_fryer`, `oven_bake`, `oven_roast`, `pressure_cooker`) |
+| Culinary groups | cut `[A, B, C, D]`; `air_fryer` [A, B]; `oven_bake` [A, B, C, D]; `oven_roast` [A, B, C, D]; `pressure_cooker` [A, B] |
+| Numeric sources | 8 (`oven_bake` 4, `oven_roast` 4); `air_fryer` 0; `pressure_cooker` 0 |
+| `cooking_methods_researched` | 0 - method sweep open |
+| Leaf warning marker | `air_fryer` and `pressure_cooker` carry `ANALYSIS GATE NOT MET`; `oven_bake` and `oven_roast` carry `CONFORMS TO TOR` |
+
 ## Open gaps
 
-### Improvement priorities
-
-1. The air-fryer leaf was rebuilt on five fetched US recipes. It is Group B only, although the two oven leaves cover Groups A, B, C and D.
-2. No leaf has a temperature consensus table.
-3. The oven-bake leaf's English profile was rewritten from the cut's to the method's.
+- `air_fryer` has 6 records covering Groups A and B; Groups C and D are missing and all sources state no internal temperature, so the consensus table stays closed.
+- `oven_bake` has 5 records covering Groups A, B, C and D; 4 numeric book citations all state 96-98 °C, and the fetched Danish record states no internal temperature.
+- `oven_roast` has 6 records covering Groups A, B, C and D; 4 numeric book citations all state 90-95 °C, and the two fetched records state no internal temperature.
+- `pressure_cooker` has 4 records covering Groups A and B; none states an internal temperature, so the consensus table stays closed.
+- Method sweep is open: `pressure_cooker` was added 2026-12-29. `steam` has fetched Japanese and Korean candidates but not a four-tradition set; `grill` and `boil` have no confirmed leaf source yet. `cooking_methods_researched` stays 0.

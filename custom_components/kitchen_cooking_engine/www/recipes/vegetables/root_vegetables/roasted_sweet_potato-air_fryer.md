@@ -6,6 +6,7 @@ name: Roasted Sweet Potato × Air Fryer
 category: vegetables
 meat: root_vegetables
 cut_type: Root Vegetables
+culinary_groups: [A, B]
 -->
 # Roasted Sweet Potato × Air Fryer — Recipe Temperature Research
 
@@ -118,6 +119,54 @@ Att air-frya sötpotatis fungerar för hela rötter, tärningar och klyftor. Det
 
 ---
 
-## Collection status
+### 6. 군고구마 만들기 달고 촉촉하게 고구마 에어프라이어 굽기 (눈히, 10000recipe, Korea)
+**Inspired by**: 눈히, 10000recipe, https://www.10000recipe.com/recipe/7084567 (published 2026-10-11; fetched 2026-12-29). Korean - **Culinary Group A**.
+**Serves**: 2 · **Prep**: not stated · **Cook**: 60 min · **Rest**: not stated
 
-Five fetched US recipes replace the four earlier cookbook adaptations. All five are Group B. None publishes a core temperature; all judge by fork tenderness or colour. No consensus table is drawn.
+**Ingredients**
+- 6 medium sweet potatoes, 150-160 g each
+
+**Method**
+1. Wash the sweet potatoes under running water and cut off both ends.
+2. Arrange them on the air-fryer tray without overlapping. Air fry at **160 °C for 30 minutes**; the source says no preheating is needed.
+3. Raise the air-fryer temperature to **200 °C** and bake for **another 30 minutes**, turning once halfway so both sides brown evenly.
+4. The source checks the thick part with a chopstick; larger sweet potatoes may need more than 1 hour.
+5. Insert the MEATER probe into the thickest sweet potato. **Pull temperature: not stated by source**; the source uses the chopstick test.
+6. Final serving temperature: **not stated by source**. Serve hot.
+
+---
+
+## Temperature evidence: the consensus gate is not met
+
+This leaf holds **6 source recipes** from US/Ukrainian, US, Korean and other traditions. Groups: A and B. The analysis gate is not met: none of the six states a pull temperature or a numeric final serving temperature. Air-fryer temperature and time figures are cooking settings, not readings of the sweet potato.
+
+| Source | Tradition (group) | Air-fryer setting | Time | Pull stated | Final temperature |
+|--------|-------------------|-------------------|------|-------------|-------------------|
+| Savas Kitchen | US/Ukrainian (B) | 375 °F / 191 °C | 40 min | not stated | not stated |
+| Laura Fuentes | US (B) | 400 °F / 204 °C | 10-14 min | not stated | not stated |
+| Everyday Family Cooking | US (B) | 400 °F / 204 °C | 8-10 min | not stated | not stated |
+| Air Frying Foodie | US (B) | 350 °F / 177 °C | 8 min | not stated | not stated |
+| The Nessy Kitchen | US (B) | 370 °F / 188 °C | 16-22 min | not stated | not stated |
+| 10000recipe | Korean (A) | 160 °C then 200 °C | 30 + 30 min | not stated | not stated |
+
+What the six establish is the range of air-fryer settings and shapes, not an internal temperature. Whole sweet potatoes cook low and long while cubes and wedges cook hot and short; all judge doneness by fork tenderness, colour or a chopstick. No `## Temperature consensus` is opened below three numeric sources.
+
+## Summary
+
+Air-frying sweet potato gives a soft, sweet interior and browned, slightly crisp edges in much less time than the oven. It suits wedges, cubes and whole small roots, and the basket keeps the surface dry so the edges caramelise. The cook gains speed and crisp edges, and gives up the deep oven browning of a long bake; the sources judge doneness by tenderness, not by a probe reading.
+
+## Collection status and search log
+
+- **Records:** 6 full source recipes (US/Ukrainian x1, US x4, Korean x1). **Numeric sources: 0.** Analysis sections for the consensus stay closed (gate: 3 numeric sources). At the 6-record collection ceiling.
+- **Culinary groups present:** A (Korean), B (US/Ukrainian, US) -> `culinary_groups: [A, B]`. Groups C and D remain open.
+- **Fetch note (2026-12-29):** the `web_search` and `read_url` tools were down. Searches ran with `curl` against real site pages, site search pages and sitemaps; search engines returned blocks or unrelated results.
+- **Searches run (2026-12-29), in-language:**
+  - Korean (`10000recipe.com` recipe search; terms `고구마 에어프라이어`, `찐고구마`): accepted `군고구마 만들기 달고 촉촉하게 고구마 에어프라이어 굽기` by 눈히 (Group A).
+  - Japanese (`delishkitchen.tv` search; terms `さつまいも エアフライヤー`, `焼き芋 エアフライヤー`): no air-fryer sweet potato card found.
+  - Turkish (`yemek.com` sitemaps and recipe pages; terms `tatlı patates`, `airfryer tatlı patates`): found oven, fried and soup cards, no air-fryer card.
+  - Danish and Polish (`madensverden.dk`, `valdemarsro.dk`, `kwestiasmaku.com`, `aniagotuje.pl`; terms `søde kartofler airfryer`, `bataty air fryer`): no qualifying Group D air-fryer sweet potato recipe found.
+  - Italian (`giallozafferano.it`; term `patate dolci friggitrice ad aria`): one Group B air-fryer card found and held back because Group B already has five records.
+- **Method boundary check:** all six records cook the sweet potato in an air-fryer basket as the primary heat; oil and seasoning coatings are not separate methods.
+- **Open gaps for this leaf:** Groups C and D missing; 0 numeric sources so the analysis gate stays closed; no source states an internal temperature.
+
+> ⚠️ **COLLECTION COMPLETE (6 sources; Groups A, B) - ANALYSIS GATE NOT MET (0 numeric sources).** Verified 2026-12-29.
