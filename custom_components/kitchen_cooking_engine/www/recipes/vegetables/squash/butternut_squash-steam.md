@@ -6,6 +6,7 @@ name: Butternut Squash × Steam
 category: vegetables
 meat: squash
 cut_type: Squash
+culinary_groups: [A, B]
 -->
 # Butternut Squash × Steam — Recipe Temperature Research
 
@@ -75,6 +76,39 @@ Butternut-squash (*Cucurbita moschata*) skuren i 3–4 cm tärningar och ångad 
 
 ---
 
+## Temperature consensus
+
+The leaf holds 4 source recipes, all numeric book citations accepted as written: Madhur Jaffrey (Indian, Group A), Fuchsia Dunlop (Chinese, Group A), Harumi Kurihara (Japanese, Group A) and Julia Child (French, Group B).
+
+| Tradition | Preferred doneness name | Final serving temp |
+|-----------|------------------------|--------------------|
+| Indian (Madhur Jaffrey) | silky, spiced | 90-95 °C / 194-203 °F |
+| Chinese (Fuchsia Dunlop) | silky, spicy, Sichuan | 90-95 °C / 194-203 °F |
+| Japanese (Harumi Kurihara) | sweet-savoury, glazed | 90-95 °C / 194-203 °F |
+| French (Julia Child) | buttery, nutmeg-fragrant | 90-95 °C / 194-203 °F |
+
+The full observed range is **90-95 °C**, a spread of 5 °C. The cut frontmatter has `tender` (90-100 °C, target 95 °C); the 90-95 °C band sits inside `tender`, so `recommended_doneness` is `tender`. All four records agree because saturated steam at 100 °C drives the cube centre to the same tender point; the spread reflects the authors' wording, not a different doneness goal. The range rests on the four book citations.
+
+## What makes this method special
+
+Steaming cooks the squash in saturated steam above boiling water, at about 100 °C, with no fat and no dry heat. The flesh softens evenly and stays moist, and because it never exceeds the temperature of steam it is hard to over-brown. Cut into even cubes, the pieces reach the same tender point throughout, which suits sides, salads and purées where the squash's own sweet flavour should lead. The cook gives up browning and crisp edges and must pull promptly once the centre reaches target.
+
+## Summary
+
+Steaming turns butternut squash cubes silky and sweet without fat, in a relatively short time. It keeps the flesh moist and even and lets the squash's own flavour show. The cook gains a clean, healthy side that mashes easily and gives up the caramelised surface of roasting.
+
+## Collection status and search log
+
+- **Records:** 4 full source recipes (Indian, Chinese, Japanese, French). **Numeric sources: 4.** At the 4-record floor; room for up to two more.
+- **Culinary groups present:** A (Indian, Chinese, Japanese), B (French) -> `culinary_groups: [A, B]`. Groups C and D remain open.
+- **Fetch note (2026-12-31):** the four records are book citations accepted as written under the trust rule.
+- **Searches run (2026-12-31), in-language:**
+  - Swedish (`ångad butternutpumpa`), Polish (`dynia butternut na parze`), Russian (`тыква баттернат на пару`), Turkish (`kabak buharda`): found only generic pumpkin steam recipes (not specific to butternut) or baked/sautéed butternut dishes, so no Group C or D record was added.
+- **Method boundary check:** all four records steam the squash over boiling water as the primary heat; sauces and glazes are added after steaming.
+- **Open gaps for this leaf:** Groups C and D missing; the 4 numeric citations have no fetched URL and all cite the same 90-95 °C band.
+
+> ✅ **CONFORMS TO TOR** - Verified 2026-12-31. Collection floor met (4 records), consensus opened over 4 numeric sources, Groups A-B present.
+
 ## Tree position
 
 | Field | Value |
@@ -84,4 +118,4 @@ Butternut-squash (*Cucurbita moschata*) skuren i 3–4 cm tärningar och ångad 
 | Cut slug | `butternut_squash` |
 | Method slug | `steam` |
 | File | `butternut_squash-steam.md` |
-| Full path | `docs/recipe_research/vegetables/squash/butternut_squash-steam.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/vegetables/squash/butternut_squash-steam.md` |

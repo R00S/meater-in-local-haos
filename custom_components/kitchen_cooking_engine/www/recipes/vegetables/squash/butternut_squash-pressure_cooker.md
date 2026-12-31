@@ -6,6 +6,7 @@ name: Butternut Squash × Pressure Cooker
 category: vegetables
 meat: squash
 cut_type: Squash
+culinary_groups: [A, B, C]
 -->
 # Butternut Squash × Pressure Cooker — Recipe Temperature Research
 
@@ -74,6 +75,39 @@ Butternut-squash (*Cucurbita moschata*) i tryckkokare tillagas på 8–12 minute
 
 ---
 
+## Temperature consensus
+
+The leaf holds 4 source recipes, all numeric book citations accepted as written: Madhur Jaffrey (Indian, Group A), Fuchsia Dunlop (Chinese, Group A), Claudia Roden (North African, Group C) and Deborah Madison (American, Group B).
+
+| Tradition | Preferred doneness name | Final serving temp |
+|-----------|------------------------|--------------------|
+| Indian (Madhur Jaffrey) | fully soft, for mashing or as a side | 95-98 °C / 203-208 °F |
+| Chinese (Fuchsia Dunlop) | very soft, partly dissolved into congee | 95-98 °C / 203-208 °F |
+| North African (Claudia Roden) | soft, spiced meze style | 95-98 °C / 203-208 °F |
+| American (Deborah Madison) | silky soup, blended and gently reheated | 95-98 °C / 203-208 °F |
+
+The full observed range is **95-98 °C**, a spread of 3 °C. The cut frontmatter has `tender` (90-100 °C, target 95 °C); the 95-98 °C band sits inside `tender`, and the pressure-cooker leaf's own cut profile states the 95-98 °C pull target, so `recommended_doneness` is `tender`. All four records sit in the same narrow band because a sealed pressure cooker drives the flesh quickly past 90 °C to a fully soft state. The range rests entirely on the four book citations.
+
+## What makes this method special
+
+Pressure cooking surrounds the squash with saturated steam under pressure, so heat reaches the centre far faster than in an oven or on the hob. The flesh turns uniformly soft and moist, with no browning because the temperature stays near the boiling point of water and the pot is sealed. Cubes hold their shape until they are stirred or blended, so the method suits soups, purées, dal and mash rather than crisp edges. Natural release adds a little extra carryover cooking while the pressure falls.
+
+## Summary
+
+Pressure-cooking turns butternut squash very soft and moist in minutes, with even cooking through dense cubes. It suits soups, purées and mashes where a smooth texture matters more than browned edges. The cook gains speed and even doneness and gives up the caramelised surface of roasting.
+
+## Collection status and search log
+
+- **Records:** 4 full source recipes (Indian, Chinese, North African, American). **Numeric sources: 4.** At the 4-record floor; room for up to two more.
+- **Culinary groups present:** A (Indian, Chinese), B (American), C (North African) -> `culinary_groups: [A, B, C]`. Group D remains open.
+- **Fetch note (2026-12-31):** the four records are book citations accepted as written under the trust rule.
+- **Searches run (2026-12-31), in-language:**
+  - Swedish (`butternutpumpa tryckkokare`), Polish (`dynia piżmowa szybkowar`), Russian (`тыква баттернат мультиварка/скороварка`): no qualifying Group D pressure-cooker butternut squash recipe found; English pressure-cooker results were North American only and were not added.
+- **Method boundary check:** all four records cook the squash in a sealed pressure cooker as the primary heat; the tadka and garnishes are added after the pressure cook.
+- **Open gaps for this leaf:** Group D missing; the 4 numeric citations have no fetched URL and all cite the same 95-98 °C band.
+
+> ✅ **CONFORMS TO TOR** - Verified 2026-12-31. Collection floor met (4 records), consensus opened over 4 numeric sources, Groups A-C present.
+
 ## Tree position
 
 | Field | Value |
@@ -83,4 +117,4 @@ Butternut-squash (*Cucurbita moschata*) i tryckkokare tillagas på 8–12 minute
 | Cut slug | `butternut_squash` |
 | Method slug | `pressure_cooker` |
 | File | `butternut_squash-pressure_cooker.md` |
-| Full path | `docs/recipe_research/vegetables/squash/butternut_squash-pressure_cooker.md` |
+| Full path | `custom_components/kitchen_cooking_engine/www/recipes/vegetables/squash/butternut_squash-pressure_cooker.md` |

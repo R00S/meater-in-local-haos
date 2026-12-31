@@ -88,3 +88,42 @@ My primary task is to improve the cut files that have waited longest since their
 | acorn_squash new fetched record URLs | 0 | 8 |
 | acorn_squash culinary_groups field | none | cut [A, B, C, D]; air_fryer [B]; oven_bake [A, B, C, D]; oven_roast [A, B, C, D] |
 | Reviewer rounds | 0 | 2 (round 1 withheld on 1 small mechanical item, round 2 sign-off) |
+
+## 2026-12-31 (butternut_squash)
+
+## Session start
+
+### Output 1 - Culinary group definitions (verbatim from `RECIPE_COLLECTION_TOR.md`)
+
+|-----------|---------|
+| **Culinary Group A** | South Asian, Southeast Asian, East Asian, Mongolian (e.g. Japanese, Chinese, Korean, Thai, Vietnamese, Bengali, Ceylon, Indian, Indonesian, Filipino) |
+| **Culinary Group B** | North American, Western/Southern/Central European, Australasian (e.g. American, British, French, German, Italian, Spanish, Australian, Greek) |
+| **Culinary Group C** | African, Caribbean (with African diaspora influence), Arabic, Levant, Persian/Iranian, non-western Pacific Islands (e.g. Nigerian, Ethiopian, Moroccan, Egyptian, Lebanese, Caribbean, Creole, Turkish) |
+| **Culinary Group D** | Scandinavian, Baltic, Slavic, Estern europe, Russia, Ukraine, Caucasus region, Kazakstan, Siberia, Sami, Inuit (e.g. Swedish, Norwegian, Danish, Finnish, Icelandic, Russian, Polish, Georgian, Latvian, Lithuanian, Estonian, Sami, Inuit) |
+
+### Output 2 - Analysis gate rule (verbatim from `RECIPE_ANALYSIS_TOR.md`)
+
+> Analysis begins only after the collection phase (4–6 fully saved source recipes per leaf) is complete. Drawing conclusions from a leaf with incomplete source recipes produces invalid data.
+
+### Output 3 - Source integrity rule (verbatim from `SOURCE_SURVEY.md`)
+
+> The rule in this project is: **do not write content you cannot cite to a real URL or a real published book**. Training-data recall of "what a recipe roughly contains" is not an acceptable source. Use web_fetch to verify you can actually read the content.
+
+### Output 4 - My understanding of this file
+
+My primary task is to improve the cut files that have waited longest since their last update, oldest first by `scripts/oldest_cuts.py`, with real fetched sources: research cooking methods across culinary traditions, create and improve the cut-method leaf files (four is a floor, not a target), and update the cut file summary, counts, groups and open gaps. This is not a race: quality comes before speed, a small improvement counts, hard files are not abandoned, and I use as much time and as many checks as the data needs. After the requested cut is complete and committed I run CHORES.md only when the user asks for it. In this stint the user asked for no version bump.
+
+- Orchestrator (Buffy): Selected butternut_squash as the oldest-waiting cut (scripts/oldest_cuts.py, 2026-12-16, tie broken by path). Normal mode: fresh Planner wrote /tmp/butternut_squash-plan.md (5 tasks); fresh Researcher edited the cut, three leaves and created the air_fryer leaf; fresh Reviewer signed off with 0 items. Temporary plan deleted.
+- Researcher: added fetched Group D oven-roast records - Kockums Jernverk (Sweden) and Facet i Kuchnia (Poland) - and new air_fryer leaf with 5 fetched records (ATK, The Kitchn, Crumb Top Baking, Simply Made Eats, Bites with Bri; Group B). Added culinary_groups to cut and all leaves, 3-row language index (fetched URLs), Research files status table, Summary, Collection status, open gaps, consensus tables over 4 numeric book citations in oven_roast, pressure_cooker and steam. Registered air_fryer in methods:; cooking_methods_researched set to 0 (sweep open). No version bump (user request).
+- Recount: 19 records across 4 leaves (air_fryer 5, oven_roast 6, pressure_cooker 4, steam 4). Numeric sources 12, all book citations (oven_roast 4, pressure_cooker 4, steam 4); air_fryer 0 numeric. Culinary groups: cut [A, B, C, D]; air_fryer [B]; oven_roast [A, B, C, D]; pressure_cooker [A, B, C]; steam [A, B]. 3 language-index rows. Swedish profile check: 0 errors, 5 pre-existing warnings. Tests: 253 passed, 1460 subtests passed.
+
+| Measure | Before | After |
+|---|---|---|
+| butternut_squash records | 12 | 19 |
+| butternut_squash leaves | 3 | 4 |
+| butternut_squash numeric sources | 12 book | 12 book |
+| butternut_squash leaves with temperature consensus | 0 | 3 |
+| butternut_squash language index rows | 0 | 3 |
+| butternut_squash new fetched record URLs | 0 | 7 |
+| butternut_squash culinary_groups field | none | cut [A, B, C, D]; air_fryer [B]; oven_roast [A, B, C, D]; pressure_cooker [A, B, C]; steam [A, B] |
+| Reviewer rounds | 0 | 1 (sign-off) |
