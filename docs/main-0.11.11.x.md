@@ -166,3 +166,41 @@ My primary task is to improve the cut files that have waited longest since their
 | spaghetti_squash new fetched record URLs | 0 | 9 |
 | spaghetti_squash culinary_groups field | none | cut [A, B, C, D]; air_fryer [B]; oven_bake [A, B, C, D]; oven_roast [A, B, C, D] |
 | Reviewer rounds | 0 | 2 (round 1 withheld on 2 small mechanical items, round 2 sign-off) |
+
+## 2026-12-31 (zucchini)
+
+## Session start
+
+### Output 1 - Culinary group definitions (verbatim from `RECIPE_COLLECTION_TOR.md`)
+
+|-----------|---------|
+| **Culinary Group A** | South Asian, Southeast Asian, East Asian, Mongolian (e.g. Japanese, Chinese, Korean, Thai, Vietnamese, Bengali, Ceylon, Indian, Indonesian, Filipino) |
+| **Culinary Group B** | North American, Western/Southern/Central European, Australasian (e.g. American, British, French, German, Italian, Spanish, Australian, Greek) |
+| **Culinary Group C** | African, Caribbean (with African diaspora influence), Arabic, Levant, Persian/Iranian, non-western Pacific Islands (e.g. Nigerian, Ethiopian, Moroccan, Egyptian, Lebanese, Caribbean, Creole, Turkish) |
+| **Culinary Group D** | Scandinavian, Baltic, Slavic, Estern europe, Russia, Ukraine, Caucasus region, Kazakstan, Siberia, Sami, Inuit (e.g. Swedish, Norwegian, Danish, Finnish, Icelandic, Russian, Polish, Georgian, Latvian, Lithuanian, Estonian, Sami, Inuit) |
+
+### Output 2 - Analysis gate rule (verbatim from `RECIPE_ANALYSIS_TOR.md`)
+
+> Analysis begins only after the collection phase (4–6 fully saved source recipes per leaf) is complete. Drawing conclusions from a leaf with incomplete source recipes produces invalid data.
+
+### Output 3 - Source integrity rule (verbatim from `SOURCE_SURVEY.md`)
+
+> The rule in this project is: **do not write content you cannot cite to a real URL or a real published book**. Training-data recall of "what a recipe roughly contains" is not an acceptable source. Use web_fetch to verify you can actually read the content.
+
+### Output 4 - My understanding of this file
+
+My primary task is to improve the cut files that have waited longest since their last update, oldest first by `scripts/oldest_cuts.py`, with real fetched sources: research cooking methods across culinary traditions, create and improve the cut-method leaf files (four is a floor, not a target), and update the cut file summary, counts, groups and open gaps. This is not a race: quality comes before speed, a small improvement counts, hard files are not abandoned, and I use as much time and as many checks as the data needs. After the requested cut is complete and committed I run CHORES.md only when the user asks for it. In this stint the user asked for no version bump.
+- Orchestrator (Buffy): Selected zucchini as the oldest-waiting cut (scripts/oldest_cuts.py, 2026-12-16, tie broken by path). Normal mode: fresh Planner wrote /tmp/zucchini-plan.md (5 tasks); fresh Researcher edited the cut and its four leaves; fresh Reviewer round 1 signed off with 0 items. Temporary plan deleted.
+- Researcher: added fetched Group D (Sweden) and Group C (Turkey) records to each leaf (air_fryer, grill, oven_roast, saute), 8 new records in total. Added culinary_groups [A, B, C, D] to the cut and all four leaves, opened Temperature consensus in all four leaves over the 4 numeric book citations each (82-85 °C, all book citations), added a 2-row language index (Swedish, Turkish with fetched URLs), Research files status table, Summary, Collection status and open gaps. No new leaf was created; cooking_methods_researched set to 0 because the method sweep is open. No version bump (user request).
+- Recount: 24 records across 4 leaves (6 each). Numeric sources 16, all book citations (4 per leaf); 8 fetched records added 2026-12-31 (2 per leaf) state no internal temperature. Culinary groups: cut [A, B, C, D]; all four leaves [A, B, C, D]. 2 language-index rows. Swedish profile check: 0 errors, 5 pre-existing warnings. Tests: 253 passed, 1460 subtests passed.
+
+| Measure | Before | After |
+|---|---|---|
+| zucchini records | 16 | 24 |
+| zucchini leaves | 4 | 4 |
+| zucchini numeric sources | 16 book | 16 book |
+| zucchini leaves with temperature consensus | 0 | 4 |
+| zucchini language index rows | 0 | 2 |
+| zucchini new fetched record URLs | 0 | 8 |
+| zucchini culinary_groups field | none | cut [A, B, C, D]; air_fryer [A, B, C, D]; grill [A, B, C, D]; oven_roast [A, B, C, D]; saute [A, B, C, D] |
+| Reviewer rounds | 0 | 1 (sign-off, 0 items) |
