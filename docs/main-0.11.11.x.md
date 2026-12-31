@@ -49,3 +49,42 @@ My primary task is to improve the cut files that have waited longest since their
 ## 2026-12-30
 
 - Orchestrator (Buffy): Brought the roasted_sweet_potato work onto current main as 0.11.11 from saved branch wip/kce-local-2026-12-30. Left out the 0.11.8 timeline rename and research/APPLIANCE_DATA_ninja_combi.md because they already exist upstream, and did not restore the old 0.11.9 version lines. Version bumped to 0.11.11. Result: pass.
+
+## 2026-12-31
+
+## Session start
+
+### Output 1 - Culinary group definitions (verbatim from `RECIPE_COLLECTION_TOR.md`)
+
+|-----------|---------|
+| **Culinary Group A** | South Asian, Southeast Asian, East Asian, Mongolian (e.g. Japanese, Chinese, Korean, Thai, Vietnamese, Bengali, Ceylon, Indian, Indonesian, Filipino) |
+| **Culinary Group B** | North American, Western/Southern/Central European, Australasian (e.g. American, British, French, German, Italian, Spanish, Australian, Greek) |
+| **Culinary Group C** | African, Caribbean (with African diaspora influence), Arabic, Levant, Persian/Iranian, non-western Pacific Islands (e.g. Nigerian, Ethiopian, Moroccan, Egyptian, Lebanese, Caribbean, Creole, Turkish) |
+| **Culinary Group D** | Scandinavian, Baltic, Slavic, Estern europe, Russia, Ukraine, Caucasus region, Kazakstan, Siberia, Sami, Inuit (e.g. Swedish, Norwegian, Danish, Finnish, Icelandic, Russian, Polish, Georgian, Latvian, Lithuanian, Estonian, Sami, Inuit) |
+
+### Output 2 - Analysis gate rule (verbatim from `RECIPE_ANALYSIS_TOR.md`)
+
+> Analysis begins only after the collection phase (4–6 fully saved source recipes per leaf) is complete. Drawing conclusions from a leaf with incomplete source recipes produces invalid data.
+
+### Output 3 - Source integrity rule (verbatim from `SOURCE_SURVEY.md`)
+
+> The rule in this project is: **do not write content you cannot cite to a real URL or a real published book**. Training-data recall of "what a recipe roughly contains" is not an acceptable source. Use web_fetch to verify you can actually read the content.
+
+### Output 4 - My understanding of this file
+
+My primary task is to improve the cut files that have waited longest since their last update, oldest first by `scripts/oldest_cuts.py`, with real fetched sources: research cooking methods across culinary traditions, create and improve the cut-method leaf files (four is a floor, not a target), and update the cut file summary, counts, groups and open gaps. This is not a race: quality comes before speed, a small improvement counts, hard files are not abandoned, and I use as much time and as many checks as the data needs. After the requested cut is complete and committed I run CHORES.md only when the user asks for it. In this stint the user asked for no version bump.
+
+- Orchestrator (Buffy): Selected acorn_squash as the oldest-waiting cut (scripts/oldest_cuts.py, 2026-12-16, tie broken by path). Normal mode: fresh Planner wrote /tmp/acorn_squash-plan.md (4 tasks); fresh Researcher edited the cut, both oven leaves and created the air_fryer leaf; fresh Reviewer round 1 withheld on 1 small mechanical item (uncited Japanese name in the language index), Top agent fixed it, fresh Reviewer round 2 signed off with 0 items. Temporary plan deleted.
+- Researcher: added fetched records - Xiachufang (China, Group A) and Facet i Kuchnia (Poland, Group D) to oven_bake; Borough Market (UK, Group B) to oven_roast; new air_fryer leaf with 5 fetched records (ATK, Vegan Punks, TheCookful, Simply Air Fryer, Food Network Kitchen, Group B). Added culinary_groups to cut and all leaves, language index (6 rows, fetched URLs), Summary, Collection status, open gaps, consensus tables over 4 numeric book citations in each oven leaf, air_fryer registered in methods:, cooking_methods_researched stays 0 (sweep open). No version bump (user request).
+- Recount: 16 records across 3 leaves (air_fryer 5, oven_bake 6, oven_roast 5). Numeric sources 8, all book citations (oven_bake 4, oven_roast 4); air_fryer 0 numeric. Culinary groups: cut [A, B, C, D]; air_fryer [B]; oven_bake [A, B, C, D]; oven_roast [A, B, C, D]. 6 language-index rows. Swedish profile check: 0 errors, 5 pre-existing warnings. Tests: 253 passed, 1460 subtests passed.
+
+| Measure | Before | After |
+|---|---|---|
+| acorn_squash records | 8 | 16 |
+| acorn_squash leaves | 2 | 3 |
+| acorn_squash numeric sources | 8 book | 8 book |
+| acorn_squash leaves with temperature consensus | 0 | 2 |
+| acorn_squash language index rows | 0 | 6 |
+| acorn_squash new fetched record URLs | 0 | 8 |
+| acorn_squash culinary_groups field | none | cut [A, B, C, D]; air_fryer [B]; oven_bake [A, B, C, D]; oven_roast [A, B, C, D] |
+| Reviewer rounds | 0 | 2 (round 1 withheld on 1 small mechanical item, round 2 sign-off) |
