@@ -6,7 +6,7 @@ name: Beef Burger / Ground Beef Patty × Grill
 category: beef
 meat: cow
 cut_type: Ground
-culinary_groups: [A, B, C]
+culinary_groups: [A, B, C, D]
 -->
 # Beef Burger × Grill — Recipe Temperature Research
 
@@ -166,6 +166,33 @@ braai.com pages state "Pure mince binds perfectly for a great patty – don't ad
 
 ---
 
+### 6. Hamburgare – recept på den perfekta burgaren (Allt om Mat, Gunilla von Heland)
+**Inspired by**: Gunilla von Heland, "Hamburgare – recept på den perfekta burgaren", Allt om Mat / Expressen, published 22 April 2022, https://alltommat.expressen.se/recept/hamburgare-recept-pa-den-perfekta-burgaren-/ (fetched 2027-01-01).
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
+**Serves**: 4 · **Prep**: 20 min · **Cook**: 6–12 min · **Rest**: 1 min
+
+**Ingredients**
+- 500 g högrevsfärs (beef chuck mince)
+- 1.5 tsp salt
+- 2 krm freshly ground black pepper
+- 2 tsp rapeseed oil
+- 4 slices cheese (cheddar or grevé)
+- 4 hamburger buns
+- 100 g pickled cucumber (inlagd gurka)
+- 1 head lettuce, 2 large tomatoes, 1 red or silver onion, to serve
+- Dressing: 1 dl mayonnaise, 1 dl light crème fraîche, 2 tsp mustard, 2 tsp white wine vinegar, 2 tsp paprika, 1 tsp onion powder, 1 krm garlic powder, 1 krm salt, 2 tbsp chopped pickled cucumber
+
+**Method**
+1. Mix all the dressing ingredients and let it stand for an hour if possible.
+2. Season the beef mince with salt and pepper and work it briefly — do not overwork it or it will crumble on the grill.
+3. Shape the mince into patties by hand or in a burger press, about 1.5 cm thick and about 2 cm wider in diameter than the buns. Make them slightly thinner in the centre. Keep the raw patties chilled until they go on the grill.
+4. Brush the patties lightly with oil and place them on the well-oiled, very hot grate directly over the coals. Grill 3–6 minutes per side, turning a few times for even cooking.
+5. Insert the MEATER probe horizontally from the edge of a patty to its geometric centre — the source's own cue is "totaltiden på grillen är mellan 6–12 min till 68°, innertemperaturen går upp några grader till 70° och då är burgaren färdig" (total grill time is 6–12 minutes to 68 °C, then the internal temperature rises a few degrees to 70 °C and the burger is done).
+6. **Pull at 68 °C** (154 °F), carryover to 70 °C (158 °F). The source takes the patty off at 68 °C and lets carryover bring it to 70 °C.
+7. Add the cheese about 1 minute before the end and close the lid to melt it. Rest the burgers about 1 minute before assembling. Final serving temperature: **70 °C / 158 °F** (genomstekt / well done).
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -174,16 +201,17 @@ braai.com pages state "Pure mince binds perfectly for a great patty – don't ad
 | British classic (Henderson) | Medium | 62–65 °C (144–149 °F) |
 | Japanese-Californian (Nobu) | Medium-rare (Wagyu) | 57–60 °C (135–140 °F) |
 | Argentine (Mallmann) | *Jugoso* / medium-well | 65–70 °C (149–158 °F) |
+| Swedish (Allt om Mat) | Well done / genomstekt | 70 °C (158 °F) |
 
 ### Non-numeric comparators
 
 - **South African braai (Jan Braai, Group C)** — `**Pull temperature: not stated by source.**` The page gives clock times only: "Aim for 8 minutes' braai time in total, only turning once." No internal figure and no doneness name.
 
-The leaf holds five source recipes and four of them are numeric — each states a pull temperature and a final serving temperature — so the range rests on those four: **57–70 °C (135–158 °F)**. The fifth, the South African braai record, states no internal temperature on its fetched page and contributes no figure; the analysis gate (≥3 numeric sources) is still met.
+The leaf holds six source recipes and five of them are numeric — each states a pull temperature and a final serving temperature — so the range rests on those five: **57–70 °C (135–158 °F)**. The sixth, the South African braai record, states no internal temperature on its fetched page and contributes no figure; the analysis gate (≥3 numeric sources) is still met.
 The cut file's `KCE:CUT` block lists one doneness level, `well_done` at 71 °C (160 °F, USDA), and no record in this leaf reaches it — the highest final serving temperature here is 70 °C — so the leaf and the cut file disagree by one degree, and the disagreement is written down rather than averaged.
 What drives the spread is how each tradition treats the meat rather than the method: Nobu's Wagyu medium-rare (57–60 °C) extends whole-muscle steak norms to premium single-source ground beef, the American and British records sit at medium (60–65 °C), and the Argentine *jugoso* (65–70 °C) record cooks the
 patty through to medium-well because that tradition judges a burger by whether it is cooked rather than by how pink it is. The South African braai record carries no figure at all, so it is outside the spread.
-The broadest common use across the four numeric records is medium at 60–65 °C, which is the key this leaf would carry as `recommended_doneness`; the cut file carries `well_done`, and the two are recorded as a disagreement, not reconciled. The USDA 71 °C and Livsmedelsverket 70 °C ground-beef figures sit at or above the top of this range and are absent from the chef sources, which work below them deliberately.
+The largest single doneness label across the five numeric records is medium at 60–65 °C (two records), with the Argentine record at 65–70 °C and the Swedish record at 70 °C; medium is the key this leaf would carry as `recommended_doneness`; the cut file carries `well_done`, and the two are recorded as a disagreement, not reconciled. The USDA 71 °C and Livsmedelsverket 70 °C ground-beef figures sit at or above the top of this range and are absent from the chef sources, which work below them deliberately.
 
 ## What makes this method special
 The direct-heat grill is the highest-heat cooking surface available to most cooks, producing intense Maillard browning on both flat faces of the patty simultaneously during the cook — no other method generates quite the same combination of charred exterior crust and smoky fat drip-flare flavour. The gaps in the grill grate allow fat to drip and ignite momentarily, creating brief flame contact that deposits aromatic pyrolysis products on the patty surface (the characteristic "grilled" flavour). The open-air environment means moisture escapes freely, concentrating exterior flavour. The patty geometry — thin relative to surface area — means both the Maillard crust and the internal temperature are reached in minutes, making the grill uniquely efficient for ground beef.
@@ -193,10 +221,10 @@ The grill is the method that gives a ground-beef patty its two defining surfaces
 
 ## Collection status and search log
 
-**Collection status**: 5 source recipes, 4 numeric (each states a pull temperature and a final serving
-temperature); the fifth, the South African braai record, states no internal temperature on its fetched
+**Collection status**: 6 source recipes, 5 numeric (each states a pull temperature and a final serving
+temperature); the sixth, the South African braai record, states no internal temperature on its fetched
 page and is kept as a record that states the gap. The analysis gate (≥3 numeric sources) is met. Culinary groups present in this file:
-**A** (Japanese-Californian), **B** (American, British), **C** (South African braai). The Argentine
+**A** (Japanese-Californian), **B** (American, British), **C** (South African braai), **D** (Swedish). The Argentine
 record is left without a group — see the doubt below.
 
 **Searches run 2026-12-12**
@@ -240,13 +268,17 @@ record is left without a group — see the doubt below.
 - No South African source found that states an internal temperature for a grilled beef burger.
   braai.com's burger pages give clock times only ("8 minutes' braai time in total, only turning
   once") and no °C or °F figure. Searched in English. The South African record in this leaf therefore
-  carries no temperature figure and the leaf's numeric count is 4 of 5.
+  carries no temperature figure and the leaf's numeric count is 5 of 6.
 - No new Group A (East Asian) or Group C (African) grilled beef burger source was added. The leaf
   already carries one of each — Nobu (Japanese-Californian, Group A) and Jan Braai (South African,
   Group C) — so the cut file's note that Groups A and C are missing from all four leaves is out of
   date for this leaf and needs correcting in the cut file.
 - No online recipe page was found for the three book-only records (Henderson, Nobu, Mallmann);
   publisher pages verified the editions only.
+
+**Search run 2027-01-01 (Swedish)**
+
+- `grillad hamburgare recept nötfärs innertemperatur svensk`; `kolgrill hamburgare recept innertemperatur 70 grader`. Fetched Allt om Mat / Expressen, Gunilla von Heland, "Hamburgare – recept på den perfekta burgaren" (published 22 April 2022): 500 g högrevsfärs, quantities and numbered steps, pulls at 68 °C with carryover to 70 °C. Accepted as record 6 (Swedish, Group D, numeric). Rejected for this leaf: SwedEats "Grilla Hamburgare Recept" (Gustav Hassert, 2024-02-26; Swedish, but states no internal temperature and the leaf reached its 6-record cap); recepten.se "Grillade burgare" (Swedish, 70 °C, but no named author); Grillklar.se and BBQLife.se (guides rather than full recipes); Elsa's Kantin (Swedish, 70–72 °C, but the page is a blog recipe with no named author).
 
 **Verification limits**
 
@@ -271,8 +303,8 @@ states the opposite rule: "Pure mince binds perfectly for a great patty – don'
 - The four group definitions in `RESEARCH_PROTOCOL_V2.md` name North America, Europe, Australasia,
   Asia, Africa, the Caribbean, the Arab world, Persia/Iran and the non-western Pacific. South America
   is not named, so the Argentine (Mallmann) record is left without a group rather than guessed, and
-  `culinary_groups` lists `[A, B, C]`.
+  `culinary_groups` lists `[A, B, C, D]`.
 
 > ✅ **CONFORMS TO TOR** — Verified 2026-12-12T00:00:00Z.
-All mandatory sections present in correct order. Five source recipes from distinct culinary traditions (USA, British classic, South African braai, Japanese-Californian, Argentine), each labelled with its tradition; four carry a culinary group and the Argentine record is left without a group (doubt recorded). Each recipe has full ingredients with quantities, numbered method steps and an explicit probe insert instruction; four of the five carry a bolded pull temperature in °C and a bolded final serving temperature, and the South African braai record states its temperature gap explicitly (its fetched page gives clock times only).
-Cut profile contains no temperatures. Temperature consensus table has one row per numeric record and covers all four numeric sources; the non-numeric braai record is listed in a `### Non-numeric comparators` block beneath the table with its source-stated cue verbatim and marked `not stated by source`, cultural divergence and the disagreement with the cut file's `recommended_doneness` stated explicitly. What makes this method special addresses physics and flavour chemistry. Summary ≤4 sentences. This file has no `Data applied` section and none is claimed here.
+All mandatory sections present in correct order. Six source recipes from distinct culinary traditions (USA, British classic, South African braai, Japanese-Californian, Argentine, Swedish), each labelled with its tradition; five carry a culinary group and the Argentine record is left without a group (doubt recorded). Each recipe has full ingredients with quantities, numbered method steps and an explicit probe insert instruction; five of the six carry a bolded pull temperature in °C and a bolded final serving temperature, and the South African braai record states its temperature gap explicitly (its fetched page gives clock times only).
+Cut profile contains no temperatures. Temperature consensus table has one row per numeric record and covers all five numeric sources; the non-numeric braai record is listed in a `### Non-numeric comparators` block beneath the table with its source-stated cue verbatim and marked `not stated by source`, cultural divergence and the disagreement with the cut file's `recommended_doneness` stated explicitly. What makes this method special addresses physics and flavour chemistry. Summary ≤4 sentences. This file has no `Data applied` section and none is claimed here.

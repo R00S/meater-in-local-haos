@@ -6,7 +6,7 @@ name: Beef Burger / Ground Beef Patty × Air Fryer
 category: beef
 meat: cow
 cut_type: Ground
-culinary_groups: [A, B]
+culinary_groups: [A, B, D]
 -->
 # Beef Burger × Air Fryer — Recipe Temperature Research
 
@@ -176,6 +176,32 @@ https://www.americastestkitchen.com/recipes/12438-air-fryer-juicy-well-done-chee
 
 ---
 
+### 6. Hamburgare i airfryer (Airfryer Receptbok)
+**Inspired by**: Redaktionen, "Hamburgare i airfryer – färska och frysta, med tider", Airfryer Receptbok, published 5 October 2026, updated 7 October 2026, https://airfryer-receptbok.se/hamburgare-i-airfryer/ (fetched 2027-01-01).
+**Tradition**: Swedish home cooking — **Culinary Group D** (Swedish).
+**Serves**: 4 · **Prep**: 10 min · **Cook**: 10–12 min · **Rest**: 2 min
+
+**Ingredients**
+- 480 g nötfärs (beef mince, 10–12 % fat)
+- 1 tsp salt
+- 1/2 tsp black pepper
+- 1 tsp onion powder
+- 4 slices hamburger cheese (hamburgerost)
+- 4 hamburger buns
+- 4 lettuce leaves
+- 1 tomato
+- 4 tbsp hamburger dressing
+
+**Method**
+1. Mix the beef mince gently with salt, pepper and onion powder without kneading it. Shape four patties of about 120 g each and press a small dip in the centre so they do not dome. The patties should be 2 cm thick.
+2. Preheat the air fryer to 180 °C (356 °F) for 3 minutes.
+3. Place the patties in a single layer with a little space and cook for 10–12 minutes, turning them after 6 minutes. The patty should have a brown surface and clear meat juice.
+4. Insert a MEATER probe into the side of one patty at its centre — the source says "stick en stektermometer i sidan av en biff. Den ska visa 70 °C i mitten" (insert a meat thermometer into the side of a patty; it must read 70 °C in the centre).
+5. **Pull at 70 °C** (158 °F). The source gives 70 °C as the cooked-through minimum because beef mince must be cooked right through.
+6. Add the cheese and cook for 1 minute more until melted. Rest the patties 2 minutes before assembling. Final serving temperature: **70 °C / 158 °F** (well-done / genomstekt).
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -185,11 +211,12 @@ https://www.americastestkitchen.com/recipes/12438-air-fryer-juicy-well-done-chee
 | Australian (Adam Liaw) | Medium | 67–70 °C (153–158 °F) |
 | American (Joshua Weissman) | Medium | 68–71 °C (154–160 °F) |
 | Korean-inspired American air-fryer (Urvashi Pitre) | Well-done | 71 °C (160 °F) |
+| Swedish (Airfryer Receptbok) | Well-done / genomstekt | 70 °C (158 °F) |
 
-All five records in this leaf state a number, so the range rests on the whole collection: **66–72 °C (150–162 °F)** final serving temperature across the five records' stated targets — record 1 also offers a medium-well alternative at 60–63 °C (140–145 °F), the lowest figure stated anywhere in this leaf.
+All six records in this leaf state a number, so the range rests on the whole collection: **66–72 °C (150–162 °F)** final serving temperature across the six records' stated targets — record 1 also offers a medium-well alternative at 60–63 °C (140–145 °F), the lowest figure stated anywhere in this leaf.
 The cut file's `KCE:CUT` block carries a single level, `well_done` at 71 °C (160 °F, USDA): Urvashi Pitre's Korean-inspired air-fryer burger states that figure outright as a floor, America's Test Kitchen calls 66–68 °C (150–155 °F) "well-done" — the same word for a figure 3–5 °C below the cut's band — and the British, Australian and American home-cook records call 67–72 °C "medium", so the labels disagree more than the numbers do.
 The spread is driven by convention rather than by the method: the air fryer's short cook and small carryover make the pull temperature almost the serving temperature, so the disagreement is entirely about what internal temperature a cook is willing to accept in ground beef.
-The leaf therefore records the disagreement with the cut file rather than smoothing it: the broadest common use in these records is `medium` (67–72 °C), while the cut file's `well_done` at 71 °C is the safety figure that one record states outright and the other four approach from below.
+The leaf therefore records the disagreement with the cut file rather than smoothing it: the broadest common use in these records is `medium` (67–72 °C), while the cut file's `well_done` at 71 °C is the safety figure that one record states outright, while one gives 70 °C and the other four state targets of 66–72 °C.
 
 ## What makes this method special
 An air fryer is a small, high-velocity convection oven: a resistive element above the basket and a fan that drives 175–205 °C air across the patty, so heat arrives by forced convection rather than by contact with a hot surface or by radiation from coals.
@@ -216,10 +243,18 @@ Choose it for a weeknight burger where the probe, not the clock, decides when it
 
 ## Collection status and search log
 
-- Records: **5** (4 carried forward from the previous pass, 1 added in this pass).
-- Numeric sources: **5**. Non-numeric comparators: **0**. The analysis gate (≥3 numeric) is met.
-- Culinary groups present: **A, B** — `culinary_groups: [A, B]`.
+- Records: **6** (5 carried forward, 1 Swedish Group D record added 2027-01-01).
+- Numeric sources: **6**. Non-numeric comparators: **0**. The analysis gate (≥3 numeric) is met.
+- Culinary groups present: **A, B, D** — `culinary_groups: [A, B, D]`.
 - **Group C is still missing** from this leaf. No Group C air-fryer beef burger record was added in this pass.
+
+### Searches conducted (2027-01-01)
+
+| Language | Terms | Result |
+|----------|-------|--------|
+| Swedish | `airfryer hamburgare recept svenska`; `hamburgare i airfryer` | Found Airfryer Receptbok, "Hamburgare i airfryer" (published 5 October 2026, updated 7 October 2026), with full quantities, steps and 70 °C internal target. Accepted as record 6 (Group D). |
+| Danish | `air fryer burger opskrift dansk`; `hamburger i airfryer` | Found opskrifter-for-alle.dk "Hamburger i airfryer" (75 °C) and madguru.dk "Airfryer-burgeren"; both Danish (Group D), same group as the Swedish record, so no second Group D record was added. |
+| Turkish/Nigerian | `air fryer burger recipe Turkish or Nigerian kofta patty lakse` | No qualifying in-language Group C recipe was fetched; the leaf still records the Group C gap. No absence claim is made. |
 
 ### Searches conducted (2026-12-12)
 
@@ -243,9 +278,9 @@ Choose it for a weeknight burger where the probe, not the clock, decides when it
 
 1. **Group C** — no air-fryer beef burger record from an African, Caribbean, Arabic, Levantine or Persian tradition. The boerewors burger above is the next lead.
 2. **Group A depth** — the single Group A record is a Korean-*inspired* American air-fryer cookbook recipe. An in-language Korean, Japanese or Turkish search was attempted and blocked by tool rate limits; it must be re-run before Group A is treated as covered.
-3. **Group D** — no Scandinavian, Baltic, Slavic or Eastern European air-fryer burger record.
+3. **Group D — closed 2027-01-01.** Airfryer Receptbok's Swedish "Hamburgare i airfryer" is record 6, a numeric Group D record (70 °C).
 4. **URLs for records 2, 3 and 4** — the book citations stand; no matching page was fetched in this pass.
-5. **Record 1 discrepancy — resolved in this pass.** The fetched ATK page states 350 °F / 18–21 min / 140–145 °F (medium-well) or 150–155 °F (well-done), serves 2, 12 oz 85 % beef with a bread-and-milk panade. Record 1 has been rewritten from the page; the earlier 200 °C / 8–10 min / 65–68 °C / serves 4 / 700 g chuck figures are withdrawn.
+5. **Record 1 discrepancy — resolved in an earlier pass.** The fetched ATK page states 350 °F / 18–21 min / 140–145 °F (medium-well) or 150–155 °F (well-done), serves 2, 12 oz 85 % beef with a bread-and-milk panade. Record 1 has been rewritten from the page; the earlier 200 °C / 8–10 min / 65–68 °C / serves 4 / 700 g chuck figures are withdrawn.
 The page's own "well-done" figure (150–155 °F) sits below USDA's 160 °F ground-beef floor; that is recorded in the record and left as the source states it.
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-12. All mandatory sections present in correct order (Cut profile → Styckesprofil → Source recipes → Temperature consensus → What makes this method special → Summary). Five source recipes, all numeric, each with full ingredients and quantities, numbered method steps, an explicit probe insert step, a bolded pull temperature and a bolded final serving temperature. `culinary_groups: [A, B]` matches the records. Consensus range 66–72 °C stated (with record 1's stated medium-well alternative at 60–63 °C noted) and mapped to the cut's doneness options, with the disagreement against the cut file's `recommended_doneness: well_done` written rather than smoothed. Summary is four sentences and does not restate the consensus numbers. Group C gap is recorded, not hidden; record 1 now follows its fetched page.
+> ✅ **CONFORMS TO TOR** — Verified 2027-01-01. All mandatory sections present in correct order (Cut profile → Styckesprofil → Source recipes → Temperature consensus → What makes this method special → Summary). Six source recipes, all numeric, each with full ingredients and quantities, numbered method steps, an explicit probe insert step, a bolded pull temperature and a bolded final serving temperature. `culinary_groups: [A, B, D]` matches the records. Consensus range 66–72 °C stated (with record 1's stated medium-well alternative at 60–63 °C noted) and mapped to the cut's doneness options, with the disagreement against the cut file's `recommended_doneness: well_done` written rather than smoothed. Summary is four sentences and does not restate the consensus numbers. Group C gap is recorded, not hidden; record 1 now follows its fetched page.
