@@ -6,6 +6,7 @@ name: Roasted Tomatoes × Air Fryer
 category: vegetables
 meat: tomatoes
 cut_type: Tomatoes
+culinary_groups: [A, B, C, D]
 -->
 # Roasted Tomatoes × Air Fryer — Recipe Temperature Research
 
@@ -131,6 +132,64 @@ Airfryern är en liten ugn med hård luftcirkulation: den blåser bort gränsski
 
 ---
 
+### 5. Grillade tomater i airfryer (Redaktionen, Airfryer Receptbok, Sweden)
+**Inspired by**: Redaktionen, Airfryer Receptbok, "Grillade tomater i airfryer", https://airfryer-receptbok.se/grillade-tomater-i-airfryer (published 2025-03-15; updated 2026-10-07; fetched 2027-01-01). Swedish air-fryer recipe publication - **Culinary Group D**.
+**Serves**: 2 · **Prep**: 5 min · **Cook**: 12 min (+ 3 min preheat) · **Rest**: not stated
+
+**Ingredients**
+- 4 medium tomatoes (about 480 g)
+- 1½ tbsp olive oil
+- ½ tsp flaky salt
+- 1 garlic clove, finely grated
+- 1 tsp fresh thyme leaves or ½ tsp dried thyme
+- Black pepper to taste
+
+**Method**
+1. Rinse the tomatoes and halve them across the equator. Cut a thin slice from the rounded base so the halves stand flat. Insert the MEATER probe through the cut face of the largest half into the thick flesh, not the seed gel.
+2. Stir the olive oil, garlic and thyme together. Place the tomato halves cut side up, brush or drizzle over the oil and season with salt and pepper.
+3. Preheat the air fryer at **180 °C** for 3 minutes.
+4. Place the halves cut side up in the basket with a little space between them and cook for **12 minutes**. Do not turn them.
+5. **Pull temperature: not stated by source.** The source judges the halves ready when they are soft, the skin has begun to wrinkle and the cut faces have brown edges.
+6. Lift the halves out gently with a spatula, because they are soft and juicy, and serve. The same page gives cherry tomatoes 8–10 minutes and vine tomatoes 10 minutes at 180 °C. Final serving temperature: **not stated by source**.
+
+---
+
+## Temperature consensus
+
+| Tradition | Preferred doneness name | Final serving temp |
+|-----------|------------------------|--------------------|
+| Thai (book) | tender (cut band tender) | 86–90 °C / 187–194 °F |
+| Indian (book) | tender (cut band tender) | 90–95 °C / 194–203 °F |
+| Turkish (book) | tender (cut band tender) | 88–92 °C / 190–198 °F |
+| American (book) | just under the tender band | 84–88 °C / 183–190 °F |
+
+The four numeric sources are book citations and span 84–95 °C at the final serving point. The Thai and American records sit just below the cut's `tender` band (90–100 °C), the Indian and Turkish records reach into it, and none approaches `caramelized` (150–175 °C). The spread follows how far the tomato is collapsed: burst cherry tomatoes for a chilli paste are pulled lower, collapsed halves for a chutney higher. `tender` is the best representative key for the leaf. The fetched Swedish record states no internal temperature and uses 180 °C for 12 minutes with the endpoint "mjuka, skalet har börjat skrynkla sig och snittytan har fått bruna kanter".
+
+### Non-numeric comparators
+
+- **Sweden (Redaktionen, Airfryer Receptbok):** "Tomaterna är klara när de är mjuka, skalet har börjat skrynkla sig och snittytan har fått bruna kanter" (180 °C, 12 min) - **not stated by source**.
+
+## What makes this method special
+
+The air-fried tomato dries and browns its cut face in minutes while the water inside still holds the half together. A hot basket with fast moving air concentrates the pericarp sugar before the locule gel boils out, so the result is a sweet, slightly wrinkled half rather than a watery stew. The tomato is a berry with a thin skin and high water content, so the window is short and the halves should not be turned, or they break and lose their juice.
+
+## Summary
+
+Air-frying tomatoes gives soft, sweet halves with browned cut edges in about 12 minutes without heating an oven. It suits this cut because the dry moving heat removes surface water and concentrates the flavour before the fruit collapses. The cook gains speed and a concentrated, low-oil side for breakfast, grilled meat or pasta; the sacrifice is the jammy, all-round collapse of a long oven roast.
+
+## Collection status and search log
+
+- **Records:** 5 full source recipes (Thailand book, India book, Turkey book, USA book, Sweden fetched). **Numeric sources: 4** (all book citations) -> `## Temperature consensus` opened.
+- **Culinary groups present:** A (Thailand, India), B (USA), C (Turkey), D (Sweden) -> `culinary_groups: [A, B, C, D]`.
+- **Fetch note (2027-01-01):** Swedish page read in full; earlier book records were left as written.
+- **Searches run (2027-01-01), in-language:**
+  - Swedish (`airfryer rostade tomater recept`, `airfryer grillade tomater`): accepted Airfryer Receptbok (Redaktionen). Rejected Typhur Swedish page (unbranded appliance content), Breville tomato soup (soup, not roasted halves) and airfryer-recipes.co.uk (Group B).
+  - Russian (`томаты в аэрогриле`, `вяленые томаты в аэрогриле`): found only drying recipes (80 °C for 2–3 hours), which belong to dehydration, not roasting; not used.
+- **Method boundary check:** all five records cook the tomatoes in an air-fryer basket as the primary heat.
+- **Open gaps for this leaf:** Groups A, B, C and D present; all numeric evidence is book citations without fetched URLs; the fetched Swedish record states no internal temperature. Method sweep is open.
+
+> ✅ **CONFORMS TO TOR** — Verified 2027-01-01. 5 records, 4 numeric sources, consensus over the numeric sources, groups A–D, method boundary checked, search log recorded.
+
 ## Tree position
 
 | Field | Value |
@@ -140,4 +199,4 @@ Airfryern är en liten ugn med hård luftcirkulation: den blåser bort gränsski
 | Cut slug | `roasted_tomatoes` |
 | Method slug | `air_fryer` |
 | File | `roasted_tomatoes-air_fryer.md` |
-| Full path | `docs/recipe_research/vegetables/tomatoes/roasted_tomatoes-air_fryer.md` |
+| Full path | `www/recipes/vegetables/tomatoes/roasted_tomatoes-air_fryer.md` |

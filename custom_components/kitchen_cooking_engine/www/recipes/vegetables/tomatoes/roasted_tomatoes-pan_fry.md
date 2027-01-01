@@ -9,13 +9,14 @@ cut_type: Tomatoes
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 1
+culinary_groups: [B, C, D]
 -->
 # Roasted Tomatoes × Pan Fry — Recipe Temperature Research
 
 ## Cut profile
 
 Pan-frying a tomato means driving its water off in a pan until the cut face browns and the flesh turns jammy.
-The five records below are Italian, Levantine, Mediterranean and American, and they show two families: a plain
+The six records below are Italian, Levantine, Mediterranean, American and Swedish, and they show two families: a plain
 fry of halved tomatoes in oil with garlic and herbs, and a breaded cutlet-style fry of thick slices.
 
 The plain family takes 15 to 25 minutes at medium-low with a lid at the start, because a tomato has to give up
@@ -28,7 +29,7 @@ one Italian recipe, deep golden in the breaded ones — and the collapse of the 
 ## Styckesprofil
 
 Att steka en tomat i panna betyder att driva ut vattnet tills snittytan bryns och fruktköttet blir syltigt. De
-fem underlagen är italienska, levantinska, medelhavsinspirerade och amerikanska, och de visar två familjer: en
+sex underlagen är italienska, levantinska, medelhavsinspirerade, amerikanska och svenska, och de visar två familjer: en
 enkel stekning av halverade tomater i olja med vitlök och örter, och en panerad stekning av tjocka skivor.
 Den enkla familjen tar 15–25 minuter på medel-låg värme med lock i början, eftersom tomaten måste ge ifrån sig
 det mesta av sitt vatten innan den kan brynas. Den panerade tar två till fyra minuter per sida, eftersom
@@ -151,23 +152,74 @@ minuter först. Ingen anger innertemperatur; alla går på snittytans färg och 
 
 ---
 
-## Temperature discussion
+### 6. Stekta tomater med oliver (Ingela Persson, Ekolådan, Sweden)
+**Inspired by**: Ingela Persson, Ekolådan, "Stekta tomater med oliver", https://ekoladan.se/recept/stekta-tomater-med-oliver (fetched 2027-01-01; date not stated). Swedish organic-box recipe publication - **Culinary Group D**.
+**Serves**: 4 · **Prep**: not stated · **Cook**: a few minutes per side, not timed · **Rest**: not stated
 
-Five records, one method and two families of time.
+**Ingredients**
+- 4 tomatoes, halved
+- 1 tbsp olive oil
+- 1 garlic clove, sliced
+- 1 sprig thyme
+- A knob of butter
+- 1 dl pitted black olives
+- Salt and pepper
+
+**Method**
+1. Fry the tomato halves cut side (core side) down in the oil in a frying pan. Add the garlic and thyme and fry a couple of minutes. Insert the MEATER probe into the thickest flesh of the largest half.
+2. Turn the tomatoes, add the butter, baste them and add the olives. Season with salt and pepper.
+3. **Pull temperature: not stated by source.** The source stops at the tomatoes being basted and seasoned; serve with polenta or potato gnocchi. Final serving temperature: **not stated by source**.
+
+---
+
+## Temperature consensus
+
+Six records, one method and two families of time. No record in this leaf states an internal temperature, so
+it has zero numeric sources and no temperature range can be opened; the leaf states that limit instead of
+inventing one.
 
 | Source | Heat | Time | Stated internal temperature |
 |---|---|---|---|
-| An Italian in my Kitchen | medium-low, covered then open | 20 min | none |
-| Ottolenghi | medium | 10–12 + 4–5 + 2 min | none |
-| The Mediterranean Dish | gentle | 20 min | none |
-| America's Test Kitchen | medium-high, breaded | 2–4 min a side | none |
-| Cookist | hot pan | ~20 min, untimed sides | none |
+| An Italian in my Kitchen (B) | medium-low, covered then open | 20 min | none |
+| Ottolenghi (C) | medium | 10–12 + 4–5 + 2 min | none |
+| The Mediterranean Dish (B) | gentle | 20 min | none |
+| America's Test Kitchen (B) | medium-high, breaded | 2–4 min a side | none |
+| Cookist (B) | hot pan | ~20 min, untimed sides | none |
+| Ingela Persson, Ekolådan (D) | frying pan with oil and butter | a few minutes per side, not timed | none |
 
 **Consensus**: **medium to medium-low heat, halved or thick-sliced tomatoes, 15–25 minutes for a plain fry and
 2–4 minutes a side for a breaded one, with the browning of the cut face as the test.** Nothing here states a
 temperature, so the cut's `caramelized` 160 °C remains unsupported by any page.
 
-**Group spread**: B (Italian twice, Mediterranean, American) and C (Levantine). Groups A and D are absent.
+**Group spread**: B (Italian twice, Mediterranean, American), C (Levantine) and D (Swedish). Group A is absent.
+
+## What makes this method special
+
+Pan-frying drives water out of the cut face in contact with hot oil, so the tomato browns deeply while the flesh
+collapses into a jammy layer. A plain fry needs time and a covered start so the fruit releases its water before
+it can colour; a breaded slice browns in minutes because the coating dries before the inside softens. The
+browning is a surface event and the inside stays wet, so the cook judges by the cut face.
+
+## Summary
+
+Pan-frying tomatoes gives a browned, jammy cut face and a soft, concentrated interior, either plain or in a
+crisp breaded coating. It suits this cut because hot oil dries and colours the surface fast while the fruit
+breaks down. The cook gains deep browning and a side that suits meat, fish, bread or pasta; the sacrifice is
+control, because the line between brown and bitter is short.
+
+## Collection status and search log
+
+- **Records:** 6 full source recipes (Italy twice, Levant, Mediterranean, USA, Sweden fetched). **Numeric sources: 0** -> no range drawn; the limit is stated.
+- **Culinary groups present:** B (Italy twice, Mediterranean, USA), C (Levant), D (Sweden) -> `culinary_groups: [B, C, D]`.
+- **Fetch note (2027-01-01):** the Swedish Ekolådan page was read in full; earlier records were left as written.
+- **Searches run (2027-01-01), in-language:**
+  - Swedish (`stekta tomater recept stekpanna vitlök`, `stekta tomater recept`): accepted Ekolådan (Ingela Persson). Saw Receptfavoriter (community page), Ekolådan's other tomato recipes and several fried-green-tomato pages (breaded green tomatoes); not used.
+  - Russian (`жареные помидоры на сковороде рецепт`): found soup and pan-sauce recipes; none was a plain pan-fried tomato record.
+  - Group A (`pan fried tomatoes Indian recipe`, `tomato fry recipe Indian pan fried`): found Yummy Indian Kitchen "tomato fry" (Asiya; onions and spices, covered pan) and Sanjeev Kapoor deep-fried breaded tomatoes (deep-fry, not pan-fry); the tomato fry sits at the saute/curry boundary and was not added to this leaf.
+- **Method boundary check:** all six records cook tomato pieces in a frying pan with oil as the primary heat; the breaded records are shallow-fried.
+- **Open gaps for this leaf:** Group A absent; zero numeric sources in the leaf.
+
+> ✅ **CONFORMS TO TOR** — Verified 2027-01-01. 6 records, 0 numeric sources (limit stated), groups B, C and D, method boundary checked, search log recorded.
 
 ## Tree position
 

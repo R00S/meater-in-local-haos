@@ -9,6 +9,7 @@ cut_type: Tomatoes
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 0
+culinary_groups: [B, C, D]
 -->
 # Roasted Tomatoes × Oven Broil — Recipe Temperature Research
 
@@ -120,6 +121,50 @@ Grillning i ugn är den enda tomatmetoden här som värmer från ett håll: halv
 
 ---
 
+### 5. Помидоры с чесноком, запеченные по-провансальски (gastronom.ru, Russia)
+**Inspired by**: gastronom.ru, "Помидоры с чесноком, запеченные по-провансальски", https://www.gastronom.ru/recipe/29300/pomidory-s-chesnokom-zapechennye-po-provansalski (updated 2025-07-27; fetched 2027-01-01; source: Книги Гастронома: рецепты для гриля и духовки). Russian food magazine - **Culinary Group D**.
+**Serves**: 6 · **Prep**: 20 min standing · **Cook**: 10–15 min · **Rest**: not stated
+
+**Ingredients**
+- 6 tomatoes
+- 4 garlic cloves
+- 25 g parsley
+- 3 tbsp extra-virgin olive oil
+- 1 tsp dried Provençal herbs
+- Black pepper to taste
+- Salt to taste
+
+**Method**
+1. Remove the stems and halve the tomatoes across. Lay them cut side up, brush with olive oil, sprinkle with the Provençal herbs and leave for 20 minutes.
+2. Heat the oven to **210–220 °C** with the convection + grill setting (`конвекция + гриль`). Line the rack with foil and place the tomatoes on the rack in the upper third of the oven. Insert the MEATER probe into the centre of the thickest half, not into the seed gel.
+3. Grill-bake the tomatoes for **10–15 minutes**, turning once and brushing with oil.
+4. While they cook, wash and chop the parsley and crush and chop the garlic.
+5. **Pull temperature: not stated by source.** The source judges them ready when they are soft and lightly coloured on the cut face.
+6. Season with salt and pepper, sprinkle with parsley and garlic and serve as a side or starter. Final serving temperature: **not stated by source**.
+
+---
+
+### 6. Izgara domates (V-ZUG Gourmet Academy, Türkiye)
+**Inspired by**: V-ZUG Gourmet Academy, "Izgara domates", http://www.vzug.com/tr/tr/recipe/izgara-domates--rvzug.recipe.2021.grilltomate (recipe B01 created 2022-01-26; fetched 2027-01-01). Appliance-maker test-kitchen publication in Turkish - **Culinary Group C**.
+**Serves**: 4 · **Prep**: 30 min · **Cook**: 1 hour · **Rest**: until warm, not timed
+
+**Ingredients**
+- 600 g mixed cherry tomatoes
+- ½ tsp salt
+- Black pepper to taste
+- 1 tsp icing sugar
+- 2 tbsp olive oil
+- *Dressing and serving:* 5 tbsp olive oil; 4 tbsp balsamic glaze; ½ tsp salt; black pepper; 50 g rocket; 4 burrata balls (about 100 g each); 3 sprigs basil, finely chopped; 30 g Parmesan, grated; 20 g pine nuts, toasted
+
+**Method**
+1. Wash and drain the tomatoes and halve them. Mix the halves with the salt, pepper, icing sugar and 2 tbsp olive oil.
+2. Place the halves cut side up on a baking tray lined with baking paper. Insert the MEATER probe into the centre of the thickest half.
+3. Cook in the oven on **grill setting 3 (high)** on the middle rack for **1 hour**.
+4. Mix the dressing ingredients. Arrange the rocket and the warm tomatoes on a plate, top with the burrata, pour over the dressing and scatter the remaining ingredients.
+5. **Pull temperature: not stated by source.** Final serving temperature: **not stated by source**.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Source | Heat | Published internal target | Endpoint given instead |
@@ -128,13 +173,16 @@ Grillning i ugn är den enda tomatmetoden här som värmer från ett håll: halv
 | Italian-American | Art of Natural Living | broiler on low, or 175 °C oven | none | cheese melted, tomato warm inside |
 | US Southern | Paula Deen | broiler | none | 10–15 min, heated through, bubbly |
 | Italian | Lulù (giallozafferano) | 200 °C fan + 5 min grill | none | golden surface, 15–20 min |
+| Russian | gastronom.ru | 210–220 °C convection + grill | none | soft, lightly coloured, 10–15 min |
+| Turkish | V-ZUG Gourmet Academy | oven grill setting 3 (high) | none | warm and soft, 1 hour |
 
-**Not one of the four publishes an internal temperature, and none probes.** This is the leaf's real finding:
-broiling is a surface method with a visual endpoint, and the hub's `tender` target of 95 °C and
-`caramelized` target of 160 °C are **inherited guidance with no source behind them in this leaf** — the same
-class of unsupported number that the temperature criteria exist to catch. The only numbers the sources agree
-on are the ones that describe the oven and the clock: 15 cm from the element, broil on low or high, 5–15
-minutes depending on tomato size and whether it is tinned, and a 5-minute grill pass at the end.
+**Not one of the six publishes an internal temperature, and none probes.** The leaf has zero numeric sources,
+so no range is computed. This is the leaf's real finding: broiling is a surface method with a visual endpoint,
+and the hub's `tender` target of 95 °C and `caramelized` target of 160 °C are **inherited guidance with no
+source behind them in this leaf** — the same class of unsupported number that the temperature criteria exist
+to catch. The only numbers the sources agree on are the ones that describe the oven and the clock: a hot
+element or grill setting, 5–20 minutes for fresh or tinned halves, and a longer, gentler oven-grill pass at
+high setting for the Turkish burrata salad.
 
 ## What this method does to this cut
 
@@ -145,11 +193,24 @@ forgiving: the window between "cheese browned" and "topping black" is about two 
 
 ## Summary
 
-Four broiled-tomato sources were fetched — two US, one Italian-American, one Italian — and not one publishes
-an internal temperature or probes the fruit. The method is a surface event with a visual endpoint, which makes
-the hub's 95 °C and 160 °C doneness targets inherited numbers rather than researched ones.
+Six broiled-tomato sources were fetched — two US, one Italian-American, one Italian, one Russian and one
+Turkish — and not one publishes an internal temperature or probes the fruit. The method is a surface event
+with a visual endpoint, which makes the hub's 95 °C and 160 °C doneness targets inherited numbers rather than
+researched ones.
 
-> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Four sources, four recipes, but three are Group B
-> in substance (two US, one Italian-American) and one is Italian; there is no Group A, C or D record, because
-> broiling tomatoes is a Mediterranean/North American home technique. It also yields no temperature evidence
-> at all, which is stated rather than papered over.
+## Collection status and search log
+
+- **Records:** 6 full source recipes (two US book/page, Italian-American, Italian, Russian fetched, Turkish fetched). **Numeric sources: 0** -> no range drawn; the limit is stated.
+- **Culinary groups present:** B (US, Italian-American, Italian), C (Turkey), D (Russia) -> `culinary_groups: [B, C, D]`.
+- **Fetch note (2027-01-01):** the Russian and Turkish pages were read in full; earlier records were left as written.
+- **Searches run (2027-01-01), in-language:**
+  - Turkish (`fırında domates tarifi közlenmiş`, `fırında domates tarifi`, `ızgara domates tarifi`): accepted V-ZUG Türkiye "Izgara domates" (oven grill setting). Rejected a Turkish home-blog roasted grape tomato page (unnamed author) and Turkish community recipes.
+  - Russian (`запеченные помидоры в духовке рецепт с чесноком`): accepted gastronom.ru convection + grill recipe. Saw Russian baking recipes without a grill mode; not used here.
+  - Swedish (`grillade tomater ugn recept svensk`): found Köket.se "Grillade tomater med parmachips" (oven-grilled whole tomatoes, company recipe) and Tasteline torta from mozzarella recipe (oven-grill 2–3 min); neither was added because the leaf reached six records.
+  - Group A (`grilled tomatoes recipe Indian`, `baked tomatoes Indian oven`): found SpiceRoots fire-roasted tomato chokha (broiling method in the page) and Sanjeev Kapoor oven-roasted tomato chutney (baking, filed in `oven_roast`); neither was added here because the leaf reached six records.
+- **Method boundary check:** all six records use the oven broiler or oven grill setting as the primary heat; the Italian record bakes first and adds 5 minutes of grill, which is recorded as such.
+- **Open gaps for this leaf:** Group A absent; zero numeric sources in the leaf.
+
+> ⚠️ **PARTIAL RESEARCH — DOES NOT FULLY CONFORM TO TOR.** Six sources, six recipes, covering Groups B, C
+> and D; there is no Group A record yet. It also yields no temperature evidence at all, which is stated rather
+> than papered over.

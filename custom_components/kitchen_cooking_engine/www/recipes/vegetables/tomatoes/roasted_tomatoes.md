@@ -31,11 +31,12 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-cooking_methods_researched: 5
+cooking_methods_researched: 0 # Sweep open: deep-fry, smoke and steam have not been researched to a leaf.
 quality_assessed: 2026-10-27
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 1
+culinary_groups: [A, B, C, D]
 -->
 # Roasted Tomatoes — Cut Overview
 
@@ -61,31 +62,60 @@ Rostade tomater är en beredning av tomater, och i svensk handel är det oftast 
 
 | Method | Leaf file | Status |
 |--------|-----------|--------|
-| Air fryer | [roasted_tomatoes-air_fryer.md](./roasted_tomatoes-air_fryer.md) | ✅ 4 records, 3 traditions |
-| Grill | [roasted_tomatoes-grill.md](./roasted_tomatoes-grill.md) | ✅ 5 records, Group B |
-| Oven broil | [roasted_tomatoes-oven_broil.md](./roasted_tomatoes-oven_broil.md) | ⚠️ 4 records, no internal temperature |
-| Oven roast | [roasted_tomatoes-oven_roast.md](./roasted_tomatoes-oven_roast.md) | ✅ 4 records (Mexican, Italian, Levantine) |
-| Pan fry | [roasted_tomatoes-pan_fry.md](./roasted_tomatoes-pan_fry.md) | ✅ 5 records, Groups B and C |
+| Air fryer | [roasted_tomatoes-air_fryer.md](./roasted_tomatoes-air_fryer.md) | ✅ 5 records (Thai, Indian, Turkish, US, Swedish) - groups A, B, C, D, 4 numeric (consensus opened) |
+| Grill | [roasted_tomatoes-grill.md](./roasted_tomatoes-grill.md) | ✅ 6 records (five US, one Swedish) - groups B, D, 0 numeric |
+| Oven broil | [roasted_tomatoes-oven_broil.md](./roasted_tomatoes-oven_broil.md) | ⚠️ 6 records (US, Italian, Russian, Turkish) - groups B, C, D, 0 numeric, no internal temperature |
+| Oven roast | [roasted_tomatoes-oven_roast.md](./roasted_tomatoes-oven_roast.md) | ✅ 6 records (Mexican, Italian, Levantine, Israeli, Swedish, Indian) - groups A, B, C, D, 4 numeric (consensus opened) |
+| Pan fry | [roasted_tomatoes-pan_fry.md](./roasted_tomatoes-pan_fry.md) | ✅ 6 records (Italian, Levantine, Mediterranean, US, Swedish) - groups B, C, D, 0 numeric |
+
+## Names for this cut in other languages - reference index
+
+| Group | Language / region | Name | What the source says it is | Status |
+|-------|-------------------|------|----------------------------|--------|
+| D | Swedish | grillade tomater; ugnsrostade tomater | Airfryer Receptbok, "Grillade tomater i airfryer": air-fried tomato halves; ICA, "Ugnsrostade tomater": cherry tomatoes on the vine roasted in the oven; Land, "Grillade tomater med pesto": cherry tomatoes grilled in a basket | this cut |
+| D | Russian | запеченные помидоры | gastronom.ru, "Помидоры с чесноком, запеченные по-провансальски": halved tomatoes baked with herbs and garlic in an oven grill mode | this cut |
+| C | Turkish | ızgara domates | V-ZUG Türkiye, "Izgara domates": halved cherry tomatoes cooked on the oven grill setting, served with burrata (“Kavrulmuş domatesli caprese salatası”) | this cut |
+
+**Evidence and caveats.** All names come from pages fetched 2027-01-01: Airfryer Receptbok (`https://airfryer-receptbok.se/grillade-tomater-i-airfryer`), ICA (`https://www.ica.se/recept/ugnsrostade-tomater-714789`) and Land (`https://www.land.se/recept/a/grillade-tomater-med-pesto`) for Swedish, gastronom.ru (`https://www.gastronom.ru/recipe/29300/pomidory-s-chesnokom-zapechennye-po-provansalski`) for Russian and V-ZUG Türkiye (`http://www.vzug.com/tr/tr/recipe/izgara-domates--rvzug.recipe.2021.grilltomate`) for Turkish. Earlier book-citation records name the cut as Italian *pomodori*, Mexican *jitomates* and Levantine *tomates*, but those names were not looked up in a fetched page this pass and are not listed as index rows.
+
+## Summary
+
+- **Records:** 29 in **5** method leaves - `air_fryer` 5, `grill` 6, `oven_broil` 6, `oven_roast` 6, `pan_fry` 6.
+- **Leaves:** 5; `methods:` lists `air_fryer`, `oven_broil`, `oven_roast`, `grill` and `pan_fry`. `cooking_methods_researched: 0` because the method sweep is open.
+- **Culinary groups present:** **A, B, C, D** in the cut file: `air_fryer` [A, B, C, D]; `grill` [B, D]; `oven_broil` [B, C, D]; `oven_roast` [A, B, C, D]; `pan_fry` [B, C, D].
+- **Numeric sources:** 8 in total, all book citations: 4 in `air_fryer` (84–95 °C) and 4 in `oven_roast` (86–96 °C). Those two leaves open a `## Temperature consensus` over their numeric sources. The 7 fetched records added 2027-01-01 (four Swedish, one Russian, one Turkish, one Indian) state no internal temperature and appear as non-numeric comparators.
+- **Method sweep:** no new leaf was created this pass. Search results show deep-fried breaded tomato slices (Sanjeev Kapoor), and a smoke or steam method has not been checked to a fetched source; the sweep stays open and `cooking_methods_researched` is 0.
+- **Negative searches:** logged in each leaf. Group A was not found in qualifying form for `grill`, `oven_broil` and `pan_fry`; Group C was not found for `grill`. Rejected candidates were user/community pages, unnamed authors, appliances or drying recipes.
+
+## Collection status
+
+| Field | Value |
+|-------|-------|
+| Records | 29 (8 numeric, all book citations; 7 fetched non-numeric added 2027-01-01) |
+| Method leaves | 5 (`air_fryer`, `grill`, `oven_broil`, `oven_roast`, `pan_fry`) |
+| Culinary groups | cut `[A, B, C, D]`; leaves vary as listed in Summary |
+| Numeric sources | 8 (4 in `air_fryer`, 4 in `oven_roast`), all book citations |
+| `cooking_methods_researched` | 0 - method sweep open |
+| Leaf conformance | four leaves carry `CONFORMS TO TOR`; `oven_broil` carries the PARTIAL warning (Group A absent, 0 numeric) |
 
 ## Open gaps
 
-### Improvement priorities
+- **Numeric evidence:** 8 of 29 records state an internal temperature, and all 8 are book citations with no fetched URL (`air_fryer` 4, `oven_roast` 4). `grill`, `oven_broil` and `pan_fry` have zero numeric sources. No fetched source confirms an internal temperature.
+- **Group coverage:** Group D is now present in all five leaves and Group C in `air_fryer`, `oven_broil`, `oven_roast` and `pan_fry`. Group A is still absent from `grill`, `oven_broil` and `pan_fry`; Group C is absent from `grill`.
+- **Doneness:** the cut's `tender` 95 °C and `caramelized` 160 °C are still unsupported by any record. The two consensus ranges (84–95 °C in `air_fryer`, 86–96 °C in `oven_roast`) sit at or below the `tender` band and do not approach `caramelized`.
+- **Method sweep:** open. No new leaf was created; deep-fried breaded tomato slices were seen in search, and smoke and steam were not checked to a fetched source.
+- **Warnings:** `oven_broil` still carries the PARTIAL warning (Group A absent, zero numeric sources).
 
-1. `no_internal_temperatures` — nine new records, zero probe figures. Every tomato page tests by look. A
-   restaurant or test-kitchen page that probes a tomato would be the single most valuable find for this cut.
-2. `inherited_doneness` — the hub's `tender` 95 °C and `caramelized` 160 °C are still unsupported by any of the
-   twenty-two records.
-3. `group_D_absent` — no Swedish or Russian record in any leaf, and the searches for one have now failed twice.
-4. `oven_broil` — still the only leaf with no numbers at all.
 ## Data state and gaps
 
-<!-- ledger-state: leaves=5 sources=22 silent=0 silent_leaves=0 methods=air_fryer,grill,oven_broil,oven_roast,pan_fry -->
+<!-- ledger-state: leaves=5 sources=29 silent=0 silent_leaves=0 methods=air_fryer,grill,oven_broil,oven_roast,pan_fry -->
 
-State on 2026-12-12: five leaves, twenty-two records, no record anywhere that states an internal temperature.
+State on 2027-01-01: five leaves, twenty-nine records. Eight records state an internal temperature (all book citations: four in `air_fryer`, four in `oven_roast`); the fetched records state none.
 
 | gap | status | evidence | effort | yield |
 |---|---|---|---|---|
-| `no_internal_temperatures` | open | 0 of 22 records probe the fruit | L | a probing source would change the whole cut |
+| `no_internal_temperatures` | partly open | 8 of 29 records probe the fruit; all are book citations, none fetched | L | a fetched probing source would change the whole cut |
 | `inherited_doneness` | open | 95 °C and 160 °C are coding values with no source | M | decide in `cooking_data.py` |
-| `group_D_absent` | searched-negative twice | Swedish and Russian searches found no distinct technique | — | none found |
-| `groups_unlabelled` (air fryer, oven roast) | open | those leaves name no `Culinary Group` | S | relabel from the pages |
+| `group_D_absent` | closed | Swedish and Russian fetched records added to all leaves | — | done |
+| `groups_unlabelled` (air fryer, oven roast) | closed | new and old records carry `Culinary Group` labels | — | done |
+| `zero_numeric_leaves` | open | `grill`, `oven_broil` and `pan_fry` have 0 numeric sources | L | needs a probing source |

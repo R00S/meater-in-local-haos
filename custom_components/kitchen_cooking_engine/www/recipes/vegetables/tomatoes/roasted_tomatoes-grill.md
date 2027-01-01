@@ -9,28 +9,30 @@ cut_type: Tomatoes
 rest_time_min: 0
 rest_time_max: 2
 carryover_temp_c: 1
+culinary_groups: [B, D]
 -->
 # Roasted Tomatoes × Grill — Recipe Temperature Research
 
 ## Cut profile
 
 A grilled tomato is a four-minute cook: halve it, oil the cut face, put it cut side down over direct heat, and
-take it off when the face is blistered and the flesh has softened but not collapsed. The five records below are
-American and agree on that shape and on four to five minutes a side, and disagree only on whether to turn it at
-all.
+take it off when the face is blistered and the flesh has softened but not collapsed. The six records below are
+five American and one Swedish. The five American records agree on that shape and on four to five minutes a
+side, and disagree only on whether to turn it at all. The Swedish record gives no timing.
 
 The one that does not turn is the useful record. Food52 grills half-inch slabs on one side only and says why:
 a tomato that is turned twice falls apart, and the contrast between a blistered face and a raw back is the
 point of the dish. The others turn once, and one starts cut side up for two minutes before flipping.
 
-None of the five states an internal temperature. Every one tests by look — blistered, opaque at the edges,
+None of the six states an internal temperature. Every one tests by look — blistered, opaque at the edges,
 soft but not mushy — and two warn that a very ripe tomato will collapse before it chars.
 
 ## Styckesprofil
 
 En grillad tomat är fyra minuters tillagning: halvera, olja snittytan, lägg den nedåt över direkt värme och ta
-av den när ytan fått blåsor och fruktköttet mjuknat men inte fallit ihop. De fem underlagen är amerikanska och
-är överens om formen och om fyra till fem minuter per sida, och skiljer sig bara om man vänder den alls. Den som
+av den när ytan fått blåsor och fruktköttet mjuknat men inte fallit ihop. Sex underlag: fem amerikanska och ett
+svenskt. De fem amerikanska är överens om formen och om fyra till fem minuter per sida, och skiljer sig bara om
+man vänder den alls. Det svenska underlaget anger ingen tid. Den som
 inte vänder är det användbara underlaget: Food52 grillar halvtumstjocka skivor på en sida och förklarar varför —
 en tomat som vänds två gånger faller sönder, och kontrasten mellan den blåsiga ytan och den råa baksidan är
 poängen. De andra vänder en gång. Ingen anger innertemperatur; alla provar med synen, och två varnar för att en
@@ -150,23 +152,60 @@ mogen tomat faller ihop innan den får färg.
 
 ---
 
-## Temperature discussion
+### 6. Grillade tomater med pesto (Katarina Ekeström, Land, Sweden)
+**Inspired by**: Katarina Ekeström, Land, "Grillade tomater med pesto", https://www.land.se/recept/a/grillade-tomater-med-pesto (published 2026-08-08; fetched 2027-01-01). Swedish rural magazine - **Culinary Group D**.
+**Serves**: 4–6 · **Prep**: not stated · **Cook**: not stated (on the grill) · **Rest**: not stated
 
-Five records, one heat, and times that cluster between four and ten minutes.
+**Ingredients**
+- 800 g cherry tomatoes, on the vine
+- *Pesto:* 2 pots fresh basil; 2 garlic cloves; 1 dl grated Parmesan; 1 dl pine or cashew nuts; 1 dl olive oil; salt
+- *Serving:* 2 packs burrata; 8–10 thick slices sourdough bread
+
+**Method**
+1. Clamp the tomatoes in a grill basket and wait for a hot, grey bed of embers. Insert the MEATER probe through the skin of one of the largest tomatoes into its centre.
+2. Put all the pesto ingredients in a food processor and run to a bright green, fragrant paste.
+3. Grill the tomatoes, turning the basket now and then and switching between direct and indirect heat. Take them off when they have coloured and softened without going mushy.
+4. Brush the bread with oil and grill briefly. Drain the burrata and tear it over the tomatoes with spoonfuls of pesto; serve with the bread.
+5. **Pull temperature: not stated by source.** Final serving temperature: **not stated by source**.
+
+---
+
+## Temperature consensus
 
 | Source | Heat | Time | Stated internal temperature |
 |---|---|---|---|
-| The Kitchn | direct | ~4 min, cut side down | none |
-| Food52 | direct | 3–6 min, one side only | none |
-| The Spruce Eats | direct, lid closed | 5 + 5 min | none |
-| Alex Guarnaschelli | hot side | 2 min cut up + 2–3 min cut down | none |
-| Allrecipes | medium-high | 4 min cut up + 3 min | none |
+| The Kitchn (B) | direct | ~4 min, cut side down | none |
+| Food52 (B) | direct | 3–6 min, one side only | none |
+| The Spruce Eats (B) | direct, lid closed | 5 + 5 min | none |
+| Alex Guarnaschelli (B) | hot side | 2 min cut up + 2–3 min cut down | none |
+| Allrecipes (B) | medium-high | 4 min cut up + 3 min | none |
+| Katarina Ekeström, Land (D) | direct and indirect, grill basket | until coloured and softened, not timed | none |
 
-**Consensus**: **direct heat, four to ten minutes in total, halved or in half-inch slabs, and a blistered face as
-the test.** No record gives a temperature, so this leaf cannot supply one; the cut's `tender` 95 °C stays an
-inherited value.
+No record in this leaf states an internal temperature, so it has zero numeric sources and no-temperature consensus can be opened; the leaf states that limit instead of inventing a range. All sources agree on **direct or direct-plus-indirect heat, halved or whole on the vine, a few minutes to a quarter of an hour, and colour with softening as the test**. The cut's `tender` 95 °C stays an inherited value.
 
-**Group spread**: all five records are Group B. Groups A, C and D are absent from this leaf.
+**Group spread**: B (five US records) and D (one Swedish record). Groups A and C are absent from this leaf.
+
+## What makes this method special
+
+Direct grill heat chars the cut face and the skin in minutes while the inside steams in its own juice. The tomato's thin skin blisters and lifts before the pericarp collapses, so the result is a smoky, slightly firm half with a blistered face and a raw back if it is cooked on one side only. The window is narrow because a very ripe tomato falls apart before it colours.
+
+## Summary
+
+Grilling a tomato gives a blistered, smoky face and a warm, juicy interior in four to ten minutes. It suits this cut as a fast side because high heat firms the skin and concentrates the surface while the inside stays soft. The cook gains smoke and speed; the sacrifice is control, because the difference between charred and collapsed is a minute or two.
+
+## Collection status and search log
+
+- **Records:** 6 full source recipes (five US, one Sweden fetched). **Numeric sources: 0** -> no temperature range is drawn; the limit is stated.
+- **Culinary groups present:** B (five US), D (Sweden) -> `culinary_groups: [B, D]`.
+- **Fetch note (2027-01-01):** Swedish page read in full; earlier records were left as written.
+- **Searches run (2027-01-01), in-language:**
+  - Swedish (`grillade tomater recept svensk grill`, `grillade tomater recept`): accepted Land (Katarina Ekeström). Saw ICA "Grillade tomater" (company recipe, indirect heat), Receptfavoriter and Fab Foodie Swede (user/community style), Vinsider (author recipe but no timing or heat) and KitchenLivingDining (Danish machine translation); not used.
+  - Turkish (`közlenmiş domates tarifi ızgara`, `ızgara domates tarifi`): found V-ZUG Türkiye "Izgara domates" (oven grill setting, filed in `oven_broil`) and a few community or compound dishes; no qualifying direct-grill record was added here.
+  - Group A (`grilled tomatoes recipe Indian`, `tandoori tomatoes recipe`): found SpiceRoots fire-roasted tomato chokha (grill method, quantity list is not fully quantified for every item) and Maayeka bhune tamatar chutney (open-flame, no quantities); none was added because the leaf reached six records.
+- **Method boundary check:** all six records cook the tomato on an open grill; the Swedish record uses a grill basket over embers.
+- **Open gaps for this leaf:** Groups A and C absent; zero numeric sources in the leaf; entries reached six records.
+
+> ✅ **CONFORMS TO TOR** — Verified 2027-01-01. 6 records, 0 numeric sources (limit stated), groups B and D, method boundary checked, search log recorded.
 
 ## Tree position
 

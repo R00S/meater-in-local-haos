@@ -6,6 +6,7 @@ name: Roasted Tomatoes × Oven Roast
 category: vegetables
 meat: tomatoes
 cut_type: Tomatoes
+culinary_groups: [A, B, C, D]
 -->
 # Roasted Tomatoes × Oven Roast — Recipe Temperature Research
 
@@ -112,6 +113,97 @@ Ugnsrostade tomater genomgår en påtaglig förvandling: vattnet i den saftiga f
 
 ---
 
+### 5. Ugnsrostade tomater (ICA, Buffé, Sweden)
+**Inspired by**: ICA, "Ugnsrostade tomater", https://www.ica.se/recept/ugnsrostade-tomater-714789 (published in Buffé nr 3, 2012; fetched 2027-01-01). Swedish supermarket food magazine - **Culinary Group D**.
+**Serves**: 10 · **Prep**: not stated · **Cook**: 15–20 min · **Rest**: cool before storage
+
+**Ingredients**
+- 400 g cherry tomatoes on the vine
+- 2 tbsp olive oil
+- 1 tbsp balsamic vinegar
+- Salt
+- Pepper
+
+**Method**
+1. Set the oven to **200 °C**.
+2. Place the cherry tomatoes on the vine in an ovenproof dish. Drizzle over the olive oil and balsamic vinegar and season with salt and pepper. Insert the MEATER probe into the centre of the largest tomato.
+3. Roast in the oven for **15–20 minutes**, until the tomatoes have softened.
+4. Let cool and store in the fridge; take out in good time before serving.
+5. **Pull temperature: not stated by source.** Final serving temperature: **not stated by source**.
+
+---
+
+### 6. Oven Roasted Tomato Chutney (Sanjeev Kapoor, India)
+**Inspired by**: Sanjeev Kapoor, "Oven Roasted Tomato Chutney", https://www.sanjeevkapoor.com/Recipe/Oven-Roasted-Tomato-Chutney.html (published 2019-03-04; fetched 2027-01-01). Indian chef and food publication - **Culinary Group A**.
+**Serves**: 4 · **Prep**: 16–20 min · **Cook**: 26–30 min · **Rest**: to room temperature
+
+**Ingredients**
+- 8 medium tomatoes, quartered
+- Sea salt to taste
+- 2 tbsp olive oil
+- 4–5 garlic cloves
+- 1 inch ginger, roughly chopped
+- ½ cup chopped fresh coriander leaves
+- 1 tsp tamarind pulp
+
+**Method**
+1. Preheat the oven to **200 °C**. Combine the tomatoes, sea salt, olive oil, garlic and ginger in a baking dish. Insert the MEATER probe into one of the thickest tomato quarters.
+2. Place the dish in the oven and roast for **20–25 minutes**, or until dry.
+3. Remove from the oven and cool to room temperature. Blend the roasted tomato mixture with the coriander leaves and tamarind pulp until smooth.
+4. Serve as an accompaniment with bread.
+5. **Pull temperature: not stated by source.** Final serving temperature: **not stated by source**.
+
+---
+
+## Temperature consensus
+
+| Tradition | Preferred doneness name | Final serving temp |
+|-----------|------------------------|--------------------|
+| Mexican (book) | tender (cut band tender) | 90–95 °C / 194–203 °F |
+| Italian (book) | tender (cut band tender) | 88–92 °C / 190–198 °F |
+| Levantine (book) | tender (cut band tender) | 90–96 °C / 194–205 °F |
+| Israeli (book) | tender (cut band tender) | 86–90 °C / 187–194 °F |
+
+The four numeric sources are book citations and span 86–96 °C at the final serving point, all inside the cut's
+`tender` band (90–100 °C) or just under it, and none approaches `caramelized` (150–175 °C). The spread tracks
+the collapse of the fruit: burst cherry tomatoes are pulled near 86–90 °C, jammy slow-roasted halves near
+90–96 °C. `tender` is the best representative key. The two fetched records from Sweden and India state no
+internal temperature: the Swedish recipe uses 200 °C for 15–20 minutes and judges by softened tomatoes, the
+Indian recipe uses 200 °C for 20–25 minutes and judges by the roasted mixture being dry.
+
+### Non-numeric comparators
+
+- **Sweden (ICA, Buffé):** "Rosta i ugnen 15–20 minuter, tills tomaterna mjuknat" (200 °C) - **not stated by source**.
+- **India (Sanjeev Kapoor):** "roast for twenty to twenty-five minutes or till dry" (200 °C) - **not stated by source**.
+
+## What makes this method special
+
+Oven roasting surrounds the tomato with steady heat, so water leaves from every side and the pericarp slowly
+concentrates into a sweet, jammy flesh while the skin blisters and lifts. A low oven gives almost-dried, intense
+halves; a hot oven gives quick blistering with a juicy interior. Because the tomato is mostly water, the probe
+sits in the thick pericarp and the result is a tender, collapsing half rather than a crisp surface.
+
+## Summary
+
+Oven roasting turns tomatoes into soft, sweet, concentrated halves with blistered skins and a jammy centre. It
+suits this cut because gentle all-round heat removes water steadily and develops the glutamate-rich flesh
+without burning the surface. The cook gains a deep, versatile base for sauces, pasta and sides; the sacrifice
+is time, from twenty minutes at high heat to two hours at low heat.
+
+## Collection status and search log
+
+- **Records:** 6 full source recipes (Mexico, Italy, Morocco/Turkey/Lebanon, Israel, Sweden fetched, India fetched). **Numeric sources: 4** (all book citations) -> `## Temperature consensus` opened.
+- **Culinary groups present:** A (India), B (Mexico, Italy), C (Levant), D (Sweden) -> `culinary_groups: [A, B, C, D]`.
+- **Fetch note (2027-01-01):** the Swedish ICA and Indian Sanjeev Kapoor pages were read in full; earlier book records were left as written.
+- **Searches run (2027-01-01), in-language:**
+  - Swedish (`ugnsrostade tomater recept`, `ugnrostade tomater`): accepted ICA "Ugnsrostade tomater" (Buffé). Saw Sara Bäckmo (named Swedish blogger, 200 °C 20–30 min), Ekolådan (named recipe author) and Receptfavoriter/Kokaihop (user or community pages); not used because the leaf reached six records.
+  - Russian (`запеченные помидоры в духовке рецепт с чесноком`, `запеченные помидоры в духовке`): found gastronom.ru and Lifehacker Russia recipes; the gastronom.ru convection + grill recipe was filed in `oven_broil`; others were not added because the leaf reached six records.
+  - Group A (`oven roasted tomatoes Indian recipe`, `oven roasted tomato chutney`): accepted Sanjeev Kapoor. Saw SpiceRoots and other Indian pages that roast over flame or in a pan; not used here.
+- **Method boundary check:** all six records roast in a closed oven with all-round heat; the Italian record's breadcrumb topping is baked, not broiled.
+- **Open gaps for this leaf:** Groups A, B, C and D present; all numeric evidence is book citations without fetched URLs; the fetched Swedish and Indian records state no internal temperature. Method sweep is open.
+
+> ✅ **CONFORMS TO TOR** — Verified 2027-01-01. 6 records, 4 numeric sources, consensus over the numeric sources, groups A–D, method boundary checked, search log recorded.
+
 ## Tree position
 
 | Field | Value |
@@ -121,4 +213,4 @@ Ugnsrostade tomater genomgår en påtaglig förvandling: vattnet i den saftiga f
 | Cut slug | `roasted_tomatoes` |
 | Method slug | `oven_roast` |
 | File | `roasted_tomatoes-oven_roast.md` |
-| Full path | `docs/recipe_research/vegetables/tomatoes/roasted_tomatoes-oven_roast.md` |
+| Full path | `www/recipes/vegetables/tomatoes/roasted_tomatoes-oven_roast.md` |
