@@ -225,6 +225,43 @@ it is also the only record whose endpoint is pulled beef with no probe figure at
 
 ---
 
+### 7. Braised Beef Brisket, Southern Italian Style (America's Test Kitchen)
+**Inspired by**: America's Test Kitchen, "Braised Beef Brisket, Southern Italian Style";
+https://www.americastestkitchen.com/recipes/952-braised-beef-brisket-southern-italian-style (fetched 2027-01-01; published 22 August 2007; also in Cook's Illustrated, March/April 1995; no named author shown on the page).
+**Tradition**: American test kitchen, Italian-American braise — **Culinary Group B** (American).
+**Serves**: 8 to 10 · **Prep**: not stated · **Cook**: 3¼ to 4¼ h
+
+**Temperature guidance** (as the source states it):
+- "Heat oven to 500 degrees"
+- "Put roasting pan in oven and cook, stirring vegetables occasionally to avoid burning, until thickest part of brisket reaches an internal temperature of around 130 degrees, about 20 minutes"
+- "Remove pan from oven; reduce oven temperature to 250 degrees. Do not return brisket to oven until temperature drops to 250 degrees"
+- "Braise brisket, basting and turning every 1/2 hour or so, until meat just gives when pierced with meat thermometer and brisket's internal temperature registers around 175 degrees, 1 1/2 to 2 1/2 hours"
+- No rest time is stated; the meat is wrapped in foil while the sauce is finished
+
+**Ingredients**
+- 1 tbsp black peppercorns; 2 tsp fennel seeds; 1 tsp red pepper flakes
+- 1 beef brisket, about 5 lb, surface fat retained
+- 3 tbsp vegetable oil
+- ¼ cup dry red wine
+- 2 to 4 cups low-sodium chicken broth
+- 1 can (28 oz) diced tomatoes
+- Kosher salt; 2 tsp dried rosemary; 2 tsp dried oregano
+- 3 medium onions, quartered; 1 head garlic, halved crosswise
+- 4 oz pancetta (or bacon), chopped; ½ cup pitted kalamata olives
+- Fresh parsley leaves, for garnish
+
+**Method**
+1. Heat the oven to 500 °F. Crush the peppercorns, fennel seeds and red pepper flakes and press them into the brisket.
+2. Brown the brisket in oil in a large roasting pan over medium-high heat, turning once, about 10 minutes; set aside. Add the wine, scrape the pan and reduce by half; add the broth and tomatoes and bring to a simmer. Season the brisket with salt, rosemary and oregano and return it to the pan with the onions, garlic and pancetta.
+3. Put the pan in the oven until the thickest part of the brisket reaches about 130 °F, about 20 minutes. Add enough broth to come halfway up the meat.
+4. Remove the pan and reduce the oven to 250 °F; do not return the brisket until the oven has dropped. Add more broth to halfway up the meat, baste and return to the oven.
+5. **Pull temperature: around 175 °F (79 °C) per the source**, when the meat just gives when pierced and the internal temperature registers around 175 °F, 1½ to 2½ hours.
+6. Wrap the brisket in foil. Strain the braising liquid, skim the fat, puree the vegetables with ½ cup liquid, add the olives and puree, and simmer to a thin sauce, 15 to 20 minutes.
+7. Cut the brisket across the grain into ⅛-inch slices and serve with the sauce and parsley. Final serving temperature: **not stated by source**.
+**What the source adds**: it is the leaf's second probe-staged-oven record (500 °F down to 250 °F at 130 °F internal) and the only one that starts the oven at 500 °F; it ends at 175 °F, a sliceable Italian-American braise, not the pulled band. It comes from the same test kitchen as record 1.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Group | Preferred doneness name | Final serving temp |
@@ -235,17 +272,18 @@ it is also the only record whose endpoint is pulled beef with no probe figure at
 | Korean (Maangchi) | A | Chopstick-tender | 88–91 °C (190–196 °F) |
 | Middle Eastern (Ottolenghi) | C | Pull-apart tender | 89–92 °C (192–198 °F) |
 | Swedish (Henrik Mattsson) | D | Pulled with two forks | none — fork; no internal temperature stated |
+| Southern Italian style (America's Test Kitchen) | B | Thin-sliced braise | 79 °C (175 °F) |
 
-The observed range across the five numeric records is **88–93 °C (190–200 °F)**, all in the `pulled` band
-(≥ 90 °C / 194 °F for pull-apart beef; the sliceable records sit at its lower edge). There is no meaningful
-disagreement about the endpoint; the 5 °C spread reflects textural preference between sliceable (88–90 °C) and
-pull-apart (91–93 °C), not cultural divergence on doneness. The collagen-conversion threshold driving this band is
+The observed range across the seven records is **79–93 °C (175–200 °F)**. Five of the six numeric records sit in
+**88–93 °C (190–200 °F)**, all in the `pulled` band (≥ 90 °C / 194 °F for pull-apart beef; the sliceable records sit at its lower edge). There is no meaningful
+disagreement among those five; the 5 °C spread reflects textural preference between sliceable (88–90 °C) and
+pull-apart (91–93 °C), not cultural divergence on doneness. The sixth numeric record, the Southern Italian-style braise (record 7), ends at **175 °F (79 °C)**; the source's own instruction is to slice it ⅛ inch thick and serve it with sauce, so it is a different doneness (a sliceable braise, not pulled), not a challenge to the band. The collagen-conversion threshold driving this band is
 physics, not tradition: type I collagen in connective tissue begins to solubilise above ~70 °C but needs sustained
-time at 85–95 °C to convert fully to gelatin. `recommended_doneness` is `pulled` for the numeric records and is not
-asserted for the Swedish record, which states no internal temperature.
+time at 85–95 °C to convert fully to gelatin. `recommended_doneness` is `pulled` for the five band records and is not
+asserted for the Swedish record or for the 175 °F Italian-style record.
 
-**Numeric probe line**: 5 of the 6 records state an internal temperature (all five numeric records are Groups A, B
-and C); 1 states none (Group D, Swedish). The analysis gate of three numeric sources is met.
+**Numeric probe line**: 6 of the 7 records state an internal temperature (five in the 88–93 °C band across Groups A, B
+and C, one Italian-American at 175 °F); 1 states none (Group D, Swedish). The analysis gate of three numeric sources is met.
 
 ## What makes this method special
 
@@ -260,15 +298,17 @@ cooker reaches too fast and the slow cooker reaches without browning.
 
 Oven roasting is the most forgiving way to cook brisket: steady low heat and a covered pot turn this
 collagen-dense cut into a tender, gelatinous joint that slices or pulls apart. Five numeric sources across
-American, Jewish-American, British, Korean and Middle Eastern traditions sit in one narrow band, and the physics
-of collagen conversion — not culture — sets that endpoint. The Swedish record finishes on the fork instead, which
-is the same visual test the numeric sources use alongside their probes.
+American, Jewish-American, British, Korean and Middle Eastern traditions sit in the pulled band,
+and one Italian-American thin-sliced Southern Italian-style braise ends at 175 °F by design, and the physics of collagen conversion, not
+culture, sets the pulled endpoint. The Swedish record finishes on the fork instead, which is the same visual test
+the numeric sources use alongside their probes.
 
 ## Collection status and search log
 
-- **Records**: 6 — Group A: 1 (Korean, Maangchi); Group B: 3 (Serious Eats, Joan Nathan, Felicity Cloake);
-  Group C: 1 (Middle Eastern, Ottolenghi); Group D: 1 (Swedish, Henrik Mattsson). **Numeric**: 5 (all except the
+- **Records**: 7 — Group A: 1 (Korean, Maangchi); Group B: 4 (Serious Eats, Joan Nathan, Felicity Cloake, America's Test Kitchen Southern Italian style);
+  Group C: 1 (Middle Eastern, Ottolenghi); Group D: 1 (Swedish, Henrik Mattsson). **Numeric**: 6 (all except the
   Swedish record, whose source states no internal temperature); **Non-numeric**: 1 (Group D).
+- **Records added in the 2027-01-01 pass**: record 7, America's Test Kitchen, "Braised Beef Brisket, Southern Italian Style", fetched 2027-01-01 (published 22 August 2007). It is the leaf's second probe-staged-oven record, from the same test kitchen as record 1; the shared-kitchen limit is recorded. No other record was changed.
 - **Records added in this pass**: record 6, Henrik Mattsson, "Pulled oxbringa", Receptfavoriter, fetched
   2026-12-13 (published 16 May 2016, updated 1 June 2020). The braise leaf rejects the same URL on method grounds (oven roast, not braise), not on
   authorship; the page carries a named author, Henrik Mattsson, and a publication and update date, so it is accepted
@@ -307,6 +347,14 @@ is the same visual test the numeric sources use alongside their probes.
     would mean re-verifying URLs, which the plan forbids, so they stay a verification limit.
   - **No search terms were run this pass** (0 accepted, 0 rejected); the plan's acceptance criterion
     forbids re-researching any record.
+- **Searched 2027-01-01**:
+  - English: `brisket recipe reduce oven temperature when internal temperature reaches`,
+    `brisket lower oven temp at 180 internal temperature recipe`, and `braised brisket oven turned down internal temp 170`.
+    Accepted: America's Test Kitchen, "Braised Beef Brisket, Southern Italian Style" (500 °F to 250 °F at 130 °F
+    internal). America's Test Kitchen's Oaxacan-style recipe uses the same staging and was not added separately.
+  - Several blogs that wrap or uncover on a probe but do not change the oven setting were rejected on method grounds.
+  - No probe-staged oven record from a publication other than America's Test Kitchen was found; the shared-kitchen
+    limit is recorded in the record and in the cut file's Open gaps.
 
 ## Tree position
 

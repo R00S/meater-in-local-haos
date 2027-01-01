@@ -337,6 +337,12 @@ at the end, and the Creole record adds the only ceiling, no more than 10 hours o
 
 ## Collection status and search log
 
+- **Searched 2027-01-01**: `slow cooker brisket internal temperature 200°F recipe` (English),
+  `slow cooker oksebryst kjernetemperatur oppskrift` (Norwegian/Danish),
+  `慢炖锅 牛腩 内部温度 食谱` (Chinese) and `slow cooker mostek wołowy temperatura wewnętrzna przepis` (Polish).
+  The Scandinavian and Polish pages returned (Nordmad, Matgleden) give time-only slow-cooker brisket with no
+  internal temperature; no qualifying Group A, C or D numeric record was found. No record was added; the
+  Group B numeric gap stays open and the warning marker stays.
 - **Records**: 8 — five Group B (Little Sunny Kitchen, Simply Recipes, Taste of Home, Southern Living, Meat
   Supermarket), one Group A (Oh Snap! Let's Eat!, Chinese), one Group C (Immaculate Bites, West African
   publishing), one Group D (MadGuru, Denmark). Recorded, not hidden: the earlier leaf held six records with the

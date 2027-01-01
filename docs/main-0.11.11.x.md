@@ -306,3 +306,19 @@ My primary task is to improve the cut files that have waited longest since their
 ### Output 4 - My understanding of this file
 
 My primary task is to improve the cut files that have waited longest since their last update, oldest first by `scripts/oldest_cuts.py`, with real fetched sources: research cooking methods across culinary traditions, create and improve the cut-method leaf files (four is a floor, not a target), and update the cut file summary, counts, groups and open gaps. This is not a race: quality comes before speed, a small improvement counts, hard files are not abandoned, and I use as much time and as many checks as the data needs. After the requested cut is complete and committed I run CHORES.md only when the user asks for it. In this stint the user asked for one cut and no version bump.
+
+- Orchestrator (Buffy): Selected brisket as the oldest-waiting cut (scripts/oldest_cuts.py, 2026-12-17, tie broken by path). Normal mode: fresh Planner wrote /tmp/brisket-plan.md (5 tasks); fresh Researcher edited the cut and its leaves and created 3 new leaves; fresh Reviewer round 1 withheld on 7 small mechanical items (record total 38 vs 42, "four leaves" vs seven, stale braise counts, "Three/Tre" non-probing records vs seven, oven_roast summary wording, unsupportable "first" claim in sous_vide, false "none sears" line in pressure_cooker); Top agent fixed all 7; fresh Reviewer round 2 signed off with 0 items. Temporary plan deleted.
+- Researcher: added braise record 10 (Chef Gianluca, Zafferano and Co, Italian Group B, oven braise at 325 °F / 165 °C with 200 °F / 93 °C pull) so the braise three-numeric gate is met and its consensus table is opened; added oven_roast record 7 (America's Test Kitchen, Southern Italian Style, 500 °F to 250 °F at 130 °F, ends at 175 °F; same test kitchen as record 1, doubt recorded); surveyed and registered pressure_cooker, sous_vide and boil and wrote 3 new leaves (4 Group B records each for pressure_cooker and sous_vide, 4 Group D Swedish records for boil); added 5 language-index rows (Japanese, German, French, Italian, Russian); logged 2027-01-01 negative searches in slow_cooker (numeric outside Group B not found) and the new leaves; set cooking_methods_researched to 0 (air_fryer, grill, pan_fry, steam, oven_broil, oven_bake not confirmed). No version bump (user request).
+- Recount: 42 records across 7 leaves (oven_roast 7, braise 10, slow_cooker 8, smoker 5, pressure_cooker 4, sous_vide 4, boil 4). Numeric sources 23 (oven_roast 6, braise 3, slow_cooker 3, smoker 5, pressure_cooker 2, sous_vide 4 bath targets, boil 0). Culinary groups: cut []; oven_roast, braise, slow_cooker, smoker [A, B, C, D]; pressure_cooker, sous_vide [B]; boil [D]. 11 language-index rows. Swedish profile check: 0 errors, 5 pre-existing warnings. Tests: 253 passed, 1460 subtests passed.
+
+| Measure | Before | After |
+|---|---|---|
+| brisket records | 28 | 42 |
+| brisket leaves | 4 | 7 |
+| brisket numeric sources | 15 (oven_roast 5, braise 2, slow_cooker 3, smoker 5) | 23 (oven_roast 6, braise 3, slow_cooker 3, smoker 5, pressure_cooker 2, sous_vide 4 bath targets, boil 0) |
+| brisket leaves with temperature consensus | 2 | 3 (braise opened; pressure_cooker and boil stay below gate) |
+| brisket language index rows | 6 | 11 |
+| brisket new fetched record URLs | 0 | 14 (1 braise, 1 oven_roast, 4 pressure_cooker, 4 sous_vide, 4 boil) |
+| brisket culinary_groups field | cut [] | cut []; leaves oven_roast/braise/slow_cooker/smoker [A, B, C, D], pressure_cooker/sous_vide [B], boil [D] |
+| brisket cooking_methods_researched | 1 (stale) | 0 (sweep open) |
+| Reviewer rounds | 0 | 2 (round 1 withheld on 7 small mechanical items, round 2 sign-off) |
