@@ -346,3 +346,18 @@ My primary task is to improve the cut files that have waited longest since their
 ### Output 4 - My understanding of this file
 
 My primary task is to improve the cut files that have waited longest since their last update, oldest first by `scripts/oldest_cuts.py`, with real fetched sources: research cooking methods across culinary traditions, create and improve the cut-method leaf files (four is a floor, not a target), and update the cut file summary, counts, groups and open gaps. This is not a race: quality comes before speed, a small improvement counts, hard files are not abandoned, and I use as much time and as many checks as the data needs. After the requested cut is complete and committed I run CHORES.md only when the user asks for it. In this stint the user asked for one cut and no version bump.
+- Orchestrator (Buffy): Selected chuck_roast as the oldest-waiting cut (`scripts/oldest_cuts.py`, 2026-12-17, tie broken by path). Normal mode: fresh Planner wrote `/tmp/chuck_roast-plan.md` (6 tasks); fresh Researcher edited the cut and its four leaves and created three new leaves; fresh Reviewer round 1 withheld on 8 items (2 research, 6 small mechanical); Top agent fixed 6 mechanical items, fresh Researcher fixed 2 research items; fresh Reviewer round 2 signed off with 0 items. Temporary plan deleted.
+- Researcher: added fetched Group C (borrowed, Noovo Moi) record to braise and Group A (Lettuce Club, Japanese) record to oven_roast; logged 2027-01-01 negative searches in slow_cooker and smoker; registered pressure_cooker, sous_vide and boil in `methods:` and wrote three new leaves (pressure_cooker 4 Group B records, 0 numeric; sous_vide 4 Group B records, 4 numeric bath targets; boil 5 records, Groups B and D, 1 numeric at 75 °C). No steam leaf (no qualifying source). Added 2 language-index rows (Japanese, French). `cooking_methods_researched` stays 0.
+- Recount: 44 records across 7 leaves (braise 8, oven_roast 9, slow_cooker 8, smoker 6, pressure_cooker 4, sous_vide 4, boil 5). Numeric 22 (braise 5, oven_roast 4, slow_cooker 3, smoker 5, pressure_cooker 0, sous_vide 4 bath targets, boil 1). Culinary groups: cut []; braise [A, B, C, D], oven_roast [A, B, C, D], slow_cooker [A, B, C, D], smoker [A, B, D], pressure_cooker [B], sous_vide [B], boil [B, D]. 15 new fetched record URLs. Swedish profile check: 0 errors, 5 pre-existing warnings. Tests: 253 passed, 1460 subtests passed.
+
+| Measure | Before | After |
+|---|---|---|
+| chuck_roast records | 29 | 44 |
+| chuck_roast leaves | 4 | 7 |
+| chuck_roast numeric sources | 17 (braise 5, oven_roast 4, slow_cooker 3, smoker 5) | 22 (braise 5, oven_roast 4, slow_cooker 3, smoker 5, pressure_cooker 0, sous_vide 4 bath targets, boil 1) |
+| chuck_roast leaves with temperature consensus | 4 | 5 (sous_vide opened; pressure_cooker and boil stay below gate) |
+| chuck_roast language index rows | 4 | 6 |
+| chuck_roast new fetched record URLs | 0 | 15 (braise 1, oven_roast 1, pressure_cooker 4, sous_vide 4, boil 5) |
+| chuck_roast culinary_groups field | cut [] | cut []; leaves braise/oven_roast/slow_cooker [A, B, C, D], smoker [A, B, D], pressure_cooker/sous_vide [B], boil [B, D] |
+| chuck_roast cooking_methods_researched | 0 | 0 (sweep open) |
+| Reviewer rounds | 0 | 2 (round 1 withheld on 8 items, round 2 sign-off) |

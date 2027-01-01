@@ -9,7 +9,7 @@ cut_type: Braising Cuts
 rest_time_min: 10
 rest_time_max: 30
 carryover_temp_c: 3
-culinary_groups: [B, C, D]
+culinary_groups: [A, B, C, D]
 -->
 # Chuck Roast × Oven Roast — Recipe Temperature Research
 
@@ -283,6 +283,45 @@ Högrev kommer från bogen, revben 1–5 och ned mot halsen, där musklerna arbe
 
 ---
 
+### 9. ビーフシチュー (Beef Stew) (脇雅世, Lettuce Club)
+**Inspired by**: 脇雅世 (Masayo Waki), "ビーフシチュー", Lettuce Club (レタスクラブ), オーブン活用レシピ; https://www.lettuceclub.net/recipe/dish/14995 (fetched 2027-01-01; published 6 August 2014).
+**Tradition**: Japanese home cooking (the author trained in France; the site lists the genre as 洋食, Western-style home cooking) — **Culinary Group A** (Japanese). Cut name used by the source: 牛肩ロースかたまり肉 (beef shoulder-loin block), cut into large bite-size pieces.
+**Serves**: 4 · **Prep**: not stated by source (plus about 1 h to bake the browned-flour powder beforehand) · **Cook**: about 1 h 30 min in the oven (45 min + 45 min) · **Rest**: not stated by source
+
+**Temperature guidance** (as the source states it):
+- "オーブンを190℃に予熱する。" (preheat the oven to 190 °C)
+- "アルミホイルでふたをしてオーブンで約45分焼く。" (cover with aluminium foil and bake about 45 minutes)
+- "小玉ねぎ、マッシュルーム、にんじん、ブラウンパウダー大さじ3を加え、さらに約45分焼く。" (add the onions, mushrooms, carrot and 3 tbsp browned powder, bake about 45 minutes more)
+- No internal temperature is stated, and the source gives no doneness test (no skewer, fork or probe cue).
+
+**Ingredients**
+- 牛肩ロースかたまり肉 (beef shoulder-loin block) 400 g, cut into large bite-size pieces
+- ベーコン (bacon) 30 g, cut 1 cm wide
+- 玉ねぎ (onion) 1/2, thinly sliced
+- マッシュルーム (mushrooms) 8, halved
+- にんじん (carrot) 1, cut into 2 cm pieces
+- 小玉ねぎ (small onions) 8
+- にんにく (garlic) 2 cloves, halved and crushed
+- イタリアンパセリ (flat-leaf parsley), chopped, if available, as needed
+- 赤ワイン (red wine) 1 1/2 cups
+- ローリエ (bay leaf) 1
+- ブラウンパウダー (browned-flour powder) 4 tbsp, made from 150 g plain flour baked on a paper-lined tray at 200 °C for 30 min, stirred, then 30 min more until dark brown and dry
+- サラダ油 (salad oil), 塩 (salt), こしょう (pepper), 小麦粉 (flour), 砂糖 (sugar), as needed
+- Hot water, enough to cover the meat
+
+**Method**
+1. Preheat the oven to 190 °C. Cut the beef into large bite-size pieces, the bacon into 1 cm strips, the onion into thin slices, the mushrooms in half, the carrot into 2 cm pieces and halve the garlic, removing the core.
+2. Heat 1 tbsp oil in a frying pan, cook the bacon until its fat renders, and transfer it to a deep heatproof dish.
+3. Season the beef lightly with salt and pepper, dust with flour and shake off the excess. Heat 1 tbsp oil in the frying pan and brown the beef on all sides; add it to the dish. Cook the sliced onion in the same pan until soft and add it to the dish.
+4. Add the wine, bay leaf, garlic, 1 tsp sugar, 1 tsp salt and a little pepper; bring to a boil until the alcohol evaporates, pour into the dish, add hot water to just cover the meat, cover with aluminium foil and bake in the oven about 45 minutes.
+5. Add the small onions, mushrooms, carrot and 3 tbsp browned-flour powder, and bake about 45 minutes more. If the sauce is thin, add the remaining browned powder, stir with chopsticks and return to the oven to dry off the excess water. Insert the MEATER probe into the centre of the largest beef piece from the side, clear of bacon and fat seams (KCE probe step; the source gives no probe instruction).
+6. **Pull temperature: not stated by source.** The source gives no doneness test; it states only the 190 °C oven and about 1 h 30 min total (45 min + 45 min) in the foil-covered dish.
+7. Remove from the oven, plate and sprinkle with parsley. Final serving temperature: **not stated by source**.
+
+**What the source adds**: it is the leaf's first Group A record and its only Japanese-language source; it browns the beef with bacon, thickens the sauce with oven-browned flour powder (ブラウンパウダー), and bakes the covered dish at 190 °C for about 1 h 30 min in two stages.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -292,10 +331,10 @@ Högrev kommer från bogen, revben 1–5 och ned mot halsen, där musklerna arbe
 | German (Emmi *Rinderbraten*) | Leicht rosa bis durch | 65–75 °C / 149–167 °F |
 | American home cooking (The Stay At Home Chef) | Shredded, fork-tender, 202 °F | 94.4 °C / 202 °F |
 
-The leaf holds eight sources: four numeric and four non-numeric. The numeric range is **63–94.4 °C (145–202 °F)**.
+The leaf holds nine sources: four numeric and five non-numeric. The numeric range is **63–94.4 °C (145–202 °F)**.
 Records 3, 5 and 6 are slicing roasts cooked to medium or well done, not pulled beef; the Swedish and German records pull as soon as the probe reaches the slicing target, and the Allrecipes record rests at 145 °F.
-The fall-apart finish described by the four non-numeric sources belongs to the cut's `pulled` option. Record 7 (The Stay At Home Chef) is the one numeric oven source inside the cut's `pulled` band of 88–96 °C: it pulls at 202 °F / 94.4 °C and shreds with a fork, and the source ties the figure to chuck's connective tissue melting once the meat passes about 195 °F. The divergence is the finding: oven roasting is used for two distinct dishes, a sliceable roast and a shreddable pot roast, and the leaf keeps both rather than averaging them.
-`recommended_doneness: pulled` at cut level comes from the fall-apart records and the braise leaf; in this leaf record 7 supports that band numerically at its lower end, while records 1, 2, 4 and 8 support it by texture only.
+The fall-apart finish described by the five non-numeric sources belongs to the cut's `pulled` option. Record 7 (The Stay At Home Chef) is the one numeric oven source inside the cut's `pulled` band of 88–96 °C: it pulls at 202 °F / 94.4 °C and shreds with a fork, and the source ties the figure to chuck's connective tissue melting once the meat passes about 195 °F. The divergence is the finding: oven roasting is used for two distinct dishes, a sliceable roast and a shreddable pot roast, and the leaf keeps both rather than averaging them.
+`recommended_doneness: pulled` at cut level comes from the fall-apart records and the braise leaf; in this leaf record 7 supports that band numerically at its lower end, while records 1, 2, 4, 8 and 9 support it by texture only.
 
 ### Non-numeric comparators
 
@@ -303,6 +342,7 @@ The fall-apart finish described by the four non-numeric sources belongs to the c
 - **Ree Drummond, Food Network** — "The roast is ready when it's fall-apart tender"; internal temperature not stated by source.
 - **Serious Eats** — "braise in oven until roast is fork-tender, 2 hours 45 minutes to 3 hours"; internal temperature not stated by source.
 - **FalasteeniFoodie (Fatimah Alghweir)** — "Allow the roast to braise for 3-4 hours ... Mine was pretty fork tender at the 3 hour mark"; "If it pulls apart easily, its done"; internal temperature not stated by source.
+- **脇雅世 (Masayo Waki), Lettuce Club** — the recipe states no doneness test and no internal temperature; it gives only 190 °C and a foil-covered dish for 45 min plus 45 min (about 1 h 30 min total).
 
 ## What makes this method special
 
@@ -312,15 +352,16 @@ Record 7 puts a number on the upper endpoint: the source names about 195 °F as 
 ## Summary
 
 Oven roasting turns chuck into either a sliceable Sunday roast or a fork-tender pot roast, depending on how long it stays in the covered pot. The closed vessel holds steam around the collagen-rich shoulder, so the meat softens evenly and the braising liquid becomes a ready-made sauce. It is a strong match for this cut because the same pot handles both the slicing and the shredding finish, and the cook gives up a crisp crust in exchange for moist, tender beef.
-Eight sources cover both finishes, four of them with a probe figure.
+Nine sources cover both finishes, four of them with a probe figure.
 
 ## Collection status and search log
 
-- **Records**: 8 total (4 existing American records completed; 4 new). **Numeric sources**: 4 (Allrecipes, Köket.se, Emmi, The Stay At Home Chef).
-**Non-numeric sources**: 4 (America's Test Kitchen, Ree Drummond, Serious Eats, FalasteeniFoodie).
+- **Records**: 9 total (4 existing American records completed; 5 new). **Numeric sources**: 4 (Allrecipes, Köket.se, Emmi, The Stay At Home Chef).
+**Non-numeric sources**: 5 (America's Test Kitchen, Ree Drummond, Serious Eats, FalasteeniFoodie, 脇雅世/Lettuce Club).
 - **Searches (2026-12-17)**: Accepted The Stay At Home Chef "Classic Sunday Pot Roast" (American, Group B; 202 °F / 94.4 °C, shredded) and FalasteeniFoodie "Middle Eastern Chuck Roast (Oven Braised)" (Palestinian / Levantine, Group C; fork-tender, no internal temperature).
 - **Searches (2026-12-16)**: Swedish `högrev ugn`, `helstekt högrev`, `ugnsgryta högrev`; German `Rinderschulter Braten Ofen Kerntemperatur`, `Rinderbraten Backofen`. Accepted Köket.se "Helstekt högrev" (Swedish, Group D) and Emmi "Rinderbraten im Backofen – klassisch" (German, Group B). Rejected Paleosverige (unnamed author), Recepten.se temperature guide (no recipe) and Grillfuerst Rinderbraten (German numeric recipe, skipped because Emmi already covers the German tradition and the leaf reached six records).
-- **Negative search**: no accessible Group A or Group C oven-roasted whole-chuck recipe with quantities, numbered steps and a temperature was found in the 2026-12-16 session; the Group C gap is now closed by the FalasteeniFoodie record (record 8), which has quantities and numbered steps but no internal temperature. The Group A gap remains open.
+- **Searches (2027-01-01)**: Japanese `牛肩 かたまり 煮込み オーブン レシピ`, `牛すね 赤ワイン煮 オーブン レシピ 栗原`, `牛かたまり肉 オーブン 煮込み`. Accepted 脇雅世 (Masayo Waki), "ビーフシチュー", Lettuce Club (Group A, Japanese; 牛肩ロースかたまり肉, covered dish at 190 °C for 45 min + 45 min, no stated doneness test or internal temperature), filed as record 9. Other results used beef shank (牛すね肉) or non-chuck blocks (ランプ, サーロイン), so they were rejected as wrong cut; 栗原はるみ's tomato braise is already in the braise leaf. The Group A gap is closed by record 9; no numeric Group C or Group A oven source was found.
+- **Negative search (2026-12-16)**: no accessible Group A or Group C oven-roasted whole-chuck recipe with quantities, numbered steps and a temperature was found in that session; the Group C gap was closed by the FalasteeniFoodie record (record 8), which has quantities and numbered steps but no internal temperature. The Group A gap is now closed by record 9.
 - **Verification limits**: Serious Eats blocks direct fetch (403/Datadome), so its record was completed from indexed excerpts; those excerpts list gelatin, garlic, dill, pepperoncini and buttermilk, not the ranch and au jus packets in the earlier condensed line. Allrecipes now lists seven ingredients (oil, chuck roast, onion, garlic, bay leaves, salt, pepper), not the cream of mushroom soup, water and herbs in the earlier line. Both contradictions are recorded for the Reviewer. America's Test Kitchen's note mentions 210 °F; the page, fetched again 2026-12-17, shows that figure only in its "Why This Recipe Works" section as a development target-and-hold note, above the cut's `pulled` band. Its recipe steps state no temperature, so record 1 stays non-numeric and the 210 °F figure is recorded here as a verification limit.
 
 ## Tree position
@@ -334,5 +375,5 @@ Eight sources cover both finishes, four of them with a probe figure.
 | File | `chuck_roast-oven_roast.md` |
 | Full path | `www/recipes/beef/braising/chuck_roast-oven_roast.md` |
 
-> ⚠️ **CONFORMS TO TOR, with recorded Top waiver** — (record count above the 4–6 band and shared culinary-group traditions retained by Top decision in plan; see Collection status). Verified 2026-12-17.
-All mandatory sections present in order; eight records with full ingredients, numbered steps, probe placement, pull and final serving lines; four numeric sources and four non-numeric comparators; culinary groups B, C and D; Temperature consensus, What makes this method special and Summary complete; search log records contradictions and verification limits.
+> ⚠️ **CONFORMS TO TOR, with recorded Top waiver** — (record count above the 4–6 band and shared culinary-group traditions retained by Top decision in plan; see Collection status). Verified 2027-01-01.
+All mandatory sections present in order; nine records with full ingredients, numbered steps, probe placement, pull and final serving lines; four numeric sources and five non-numeric comparators; culinary groups A, B, C and D; Temperature consensus, What makes this method special and Summary complete; search log records contradictions and verification limits.

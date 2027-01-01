@@ -9,7 +9,7 @@ cut_type: Braising Cuts
 rest_time_min: 5
 rest_time_max: 15
 carryover_temp_c: 2
-culinary_groups: [A, B, D]
+culinary_groups: [A, B, C, D]
 -->
 # Chuck Roast × Braise — Recipe Temperature Research
 
@@ -257,6 +257,49 @@ Bräsering är grytbiffens metod: fuktig värme vid 150–165 °C hydrolyserar b
 
 ---
 
+### 8. Bœuf braisé à la marocaine (Noovo Moi)
+**Inspired by**: Noovo Moi (noovomoi.ca), "Boeuf braisé à la marocaine"; https://www.noovomoi.ca/cuisiner/recettes/recette.boeuf-braise-a-la-marocaine.1.1072922.html (fetched 2027-01-01; published 17 June 2019).
+**Tradition**: Moroccan-spiced braise published by a Canadian French-language media outlet (Noovo Moi, Bell Media) — **Culinary Group C** (Moroccan), **borrowed**. Doubt recorded: the publication is Québécois/Canadian French (Group B); the cumin, coriander, ginger, turmeric, cinnamon, honey and dried-apricot profile is Moroccan. Cut name used by the source: *épaule ou palette de boeuf* (beef shoulder or blade), cut into large pieces.
+**Serves**: 8 · **Prep**: 20 min · **Cook**: about 3 h (the page's summary row prints "Cuisson 0 min" but step 7 specifies about 3 hours in the oven) · **Rest**: not stated by source
+
+**Temperature guidance** (as the source states it):
+- "Préchauffer le four à 325 °F."
+- "Porter à ébullition et cuire au four à couvert pendant environ 3 heures ou jusqu'à ce que la viande soit tendre."
+- No internal temperature is stated
+
+**Ingredients**
+- 1/4 cup (60 ml) all-purpose flour
+- 3 lb (1.36 kg) beef shoulder or blade (*épaule ou palette de boeuf*), cut into large pieces
+- 2 tbsp (30 ml) oil
+- 2 onions, roughly chopped
+- 3 large carrots, cut into chunks
+- 3 parsnips, cut into chunks
+- 3 garlic cloves, chopped
+- 2 tsp ground cumin
+- 2 tsp ground coriander
+- 1 tsp ground ginger
+- 1/2 tsp turmeric
+- 1 cinnamon stick
+- 3 to 4 cups (720–960 ml) beef broth
+- 1 tbsp honey
+- 1 cup dried apricots, cut in four
+- Salt and pepper, to taste
+
+**Method**
+1. Preheat the oven to 325 °F.
+2. Put the flour on a large plate and coat the beef pieces well; shake off the excess and set aside.
+3. In a Dutch oven over high heat, brown the beef pieces in the oil, a few at a time; set them aside on another plate.
+4. Cook the vegetables in the pot about 5 minutes, add the garlic, spices and remaining flour, and cook 1 minute more, stirring.
+5. Deglaze with enough broth to cover the vegetables, then add the honey and apricots.
+6. Season and lay the meat on top of the vegetables.
+7. Bring to a boil and cook covered in the oven about 3 hours, or until the meat is tender. Insert the MEATER probe into the geometric centre of the largest beef piece from the side, clear of fat seams (KCE probe step; the source gives no probe instruction).
+8. **Pull temperature: not stated by source.** The source's cue is texture only: "jusqu'à ce que la viande soit tendre" (until the meat is tender) after about 3 hours covered in the oven.
+9. Adjust the seasoning. Final serving temperature: **not stated by source**.
+
+**What the source adds**: it is the leaf's first Group C record (borrowed) and its only French-language source, and the only braise here that pairs cumin, coriander, ginger, turmeric and cinnamon with honey and dried apricots.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -267,29 +310,33 @@ Bräsering är grytbiffens metod: fuktig värme vid 150–165 °C hydrolyserar b
 | Korean (Maangchi) | Strand-pullable (*jangjorim*) | 88–92 °C (190–198 °F) |
 | France — Provençal (Claiborne) | Spoon-tender (*daube*) | 90–93 °C (194–200 °F) |
 
-**Numeric sources: 5 of 7.** The five records above carry both a bolded pull figure and a numeric final serving temperature, so the stated range rests on them: **88–96 °C (190–205 °F)**. Records 6 and 7 state no internal temperature and are carried as non-numeric comparators; they neither widen nor shift the range. Every numeric source sits inside the cut's `pulled` band (min 88, target 93, max 96 °C in `chuck_roast.md`). The spread reflects textural intent rather than disagreement about doneness: the American pot roast runs to 96 °C for maximum tenderness, while the French and Korean traditions stop slightly lower so the meat remains cohesive. `recommended_doneness` is **pulled**, which covers the full range; the Korean *jangjorim* at 88–92 °C sits at the lower edge. Sources were not averaged.
+**Numeric sources: 5 of 8.** The five records above carry both a bolded pull figure and a numeric final serving temperature, so the stated range rests on them: **88–96 °C (190–205 °F)**. Records 6, 7 and 8 state no internal temperature and are carried as non-numeric comparators; they neither widen nor shift the range. Every numeric source sits inside the cut's `pulled` band (min 88, target 93, max 96 °C in `chuck_roast.md`). The spread reflects textural intent rather than disagreement about doneness: the American pot roast runs to 96 °C for maximum tenderness, while the French and Korean traditions stop slightly lower so the meat remains cohesive. `recommended_doneness` is **pulled**, which covers the full range; the Korean *jangjorim* at 88–92 °C sits at the lower edge. Sources were not averaged.
 
 ### Non-numeric comparators
 - **Swedish (Köket.se *kalops*)** — `Pull temperature: not stated by source.` The source cue is "ca 1 timme eller tills köttet är mört" (about 1 hour or until the meat is tender). `Final serving temperature: not stated by source.` An earlier pass recorded a ~90–93 °C equivalent; that figure is not a source reading and is excluded from the numeric range.
 - **Japanese (Harumi Kurihara, 牛かたまり肉のトマト煮込み)** — `Pull temperature: not stated by source.` The source cue is "牛肉がやわらかくなったら" (when the beef becomes tender) after the first ~60-minute covered simmer, then a further 20–30 minutes once the beef returns to the tomato sauce; no fork or probe reading is given. `Final serving temperature: not stated by source.` Record 7 is a covered stovetop braise (*nikomi*, 蓋をして弱火) of beef block cut into 4 pieces, with 肩ロース (shoulder/chuck) named first among the allowed cuts; no temperature is inferred, so it stays outside the numeric range.
+- **Moroccan-spiced, Canadian French-language publication (Noovo Moi, Bœuf braisé à la marocaine)** — `Pull temperature: not stated by source.` The source cue is "jusqu'à ce que la viande soit tendre" (until the meat is tender) after about 3 hours covered at 325 °F. `Final serving temperature: not stated by source.` Record 8 is a 325 °F covered oven braise of *épaule ou palette de boeuf* in large pieces; the publication is Québécois (Group B) and the spiced profile is Moroccan, so it is filed as a borrowed Group C record with the doubt recorded.
 
 ## What makes this method special
 Braising submerges or partially immerses the chuck in liquid throughout the cook, keeping the surrounding temperature exactly at the boiling point of water (~100 °C) regardless of oven temperature — making it almost impossible to overcook the exterior while waiting for the interior to reach target, unlike dry-heat methods. The liquid carries dissolved gelatin and fat droplets continuously past the meat's surface, basting it internally and building the sauce simultaneously; no dry method produces this self-thickening effect. The Maillard crust formed in the initial sear contributes a depth of flavour that survives dissolution into the braise liquid, emerging as the umami backbone of the finished sauce. Braising also suppresses the Maillard reaction on the meat's surface during the long cook (steam and liquid prevent browning), so all the flavour formed at the start is preserved rather than driven off. The same physics holds when the covered pot stays on the stovetop instead of going into the oven: three records here (Korean *jangjorim*, Swedish *kalops*, Japanese tomato braise) hold the liquid at a bare simmer in a lidded saucepan or heavy pot, so the oven-versus-stove choice changes the sauce and aromatic profile more than the target internal temperature.
 
 ## Summary
-Chuck roast is the quintessential braising cut: its extraordinary collagen content, which makes it unchewably tough when roasted quickly, becomes its greatest asset when submerged in liquid and held at high internal temperature for hours. Every major culinary tradition that uses chuck arrives at the same tender destination, varying only in whether the final texture should be spoonable, strand-pullable, or fully shredded. Braising is uniquely suited to this cut because the liquid environment solves the dry-heat problem of achieving uniform heat penetration through a dense, fat-seamed muscle. The records now span oven braises at 150–165 °C (records 1–3, 5) and covered stovetop braises (records 4, 6, 7); the Japanese record adds a further tradition's variant — a beef block cut into four pieces, seared hard, then simmered covered in white wine, stock and tomato until "牛肉がやわらかくなったら" — with no internal temperature stated, so it joins the non-numeric comparators rather than the range.
+Chuck roast is the quintessential braising cut: its extraordinary collagen content, which makes it unchewably tough when roasted quickly, becomes its greatest asset when submerged in liquid and held at high internal temperature for hours. Every major culinary tradition that uses chuck arrives at the same tender destination, varying only in whether the final texture should be spoonable, strand-pullable, or fully shredded. Braising is uniquely suited to this cut because the liquid environment solves the dry-heat problem of achieving uniform heat penetration through a dense, fat-seamed muscle. The records now span oven braises at 150–165 °C (records 1–3, 5), a covered 325 °F oven braise (record 8), and covered stovetop braises (records 4, 6, 7); the Japanese record adds a further tradition's variant — a beef block cut into four pieces, seared hard, then simmered covered in white wine, stock and tomato until "牛肉がやわらかくなったら" — with no internal temperature stated, so it joins the non-numeric comparators rather than the range.
 
 ## Collection status and search log
 
-- **Records**: 7 — five numeric sources (records 1–5) and two non-numeric comparators (record 6, Köket.se *kalops*; record 7, Harumi Kurihara 牛かたまり肉のトマト煮込み). **Culinary groups**: A, B, D. **Group C**: still absent — open, no qualifying record found.
-- **Fetch dates**: records 1–5 carried no per-record fetch date when this pass began. They are dated 2026-04-28, the date of the leaf's earlier pass and of record 6, and were not re-fetched (trust earlier agents). Record 6 was fetched 2026-04-28. Record 7 was fetched 2026-12-17 (栗原はるみ vol.6 via https://www.yutori.co.jp/shop/rp/rp231782/).
+- **Records**: 8 — five numeric sources (records 1–5) and three non-numeric comparators (record 6, Köket.se *kalops*; record 7, Harumi Kurihara 牛かたまり肉のトマト煮込み; record 8, Noovo Moi *Bœuf braisé à la marocaine*). **Culinary groups**: A, B, C (borrowed), D. **Group C**: present as one borrowed Moroccan-spiced record published by a Canadian French-language outlet (record 8, doubt recorded); no Group C braise from a Moroccan, Arabic or Turkish home-cook publication was found.
+- **Fetch dates**: records 1–5 carried no per-record fetch date when this pass began. They are dated 2026-04-28, the date of the leaf's earlier pass and of record 6, and were not re-fetched (trust earlier agents). Record 6 was fetched 2026-04-28. Record 7 was fetched 2026-12-17 (栗原はるみ vol.6 via https://www.yutori.co.jp/shop/rp/rp231782/). Record 8 was fetched 2027-01-01 (Noovo Moi).
 - **Searches run 2026-12-16, Group C (Turkish and Moroccan in their own languages)**:
   - Turkish: `dana kol eti fırında tarif bütün`, `"dana kol" bütün fırında tarif`, `tandırda dana kol tarifi bütün`, `dana kol tandır tarifi Hürriyet Sabah Milliyet`, `dana kol bütün fırında 160 derece tarif`. Results were mostly cubed *dana kol* (GZT Yemek Tarifleri "Fırın Poşetinde Dana Kol" and "Güveçte Dana Kol"; Gündem Türkiye "Dana Kavurma"), or whole roasts from the loin (*dana nuar*: Sofra and Mutfak Sırları "Dana Rosto"), not chuck. V-ZUG Türkiye's "Ağır ateşte dana kol" is a whole 1.5 kg *dana kol* cooked at 160 °C for 2 h 30, but it is a Swiss appliance manufacturer's translated recipe with no named author and no internal temperature; it is not a Turkish-tradition source, so it is rejected for Group C and not filed as a record.
   - Moroccan (French and Arabic): `recette épaule de bœuf braisée marocaine`, `épaule de boeuf entière braisée four recette`, `"épaule de bœuf" entière mijotée recette marocaine`, `"whole beef shoulder" braised Moroccan recipe`. Results were cubed chuck tagines/braises (Noovo "Bœuf braisé à la marocaine"; Blue Kitchen; Bon Appétit; Taste of Home) or a whole lamb shoulder (Panier de Saison "Tajine d'épaule d'agneau entière"); no whole beef shoulder/chuck braise from a named Moroccan source was found.
   - **Conclusion**: no Group C braised whole-piece chuck record was found. The Group C gap stays open; no group or temperature was inferred.
 - **Negative searches 2026-12-17, Group C pass (Persian, Arabic, Turkish, Moroccan in French)**: no whole-piece Group C braised beef shoulder/chuck source was found. The Group C gap therefore remains open; no group or temperature was inferred.
+- **Searches run 2027-01-01, Group C (Turkish, Moroccan in French)**:
+  - Turkish: `fırında dana kol bütün tarif`, `dana kol but fırında tarifi`, `fırın poşetinde dana kol`. Results were cubed *dana kol* in oven bags (Yeni Şafak, GZT), beef shank, lamb shoulder and whole roasts from the loin; no whole-piece chuck braise from a named Turkish author. V-ZUG Türkiye's translated appliance recipe was still rejected.
+  - Moroccan French: `épaule de boeuf braisée entière four recette marocaine`, `dana kol tandır bütün tarif`. Results included Noovo Moi's *Bœuf braisé à la marocaine* (3 lb *épaule ou palette de boeuf* in large pieces, covered pot at 325 °F for about 3 hours), accepted as record 8 with the borrowed-publication doubt recorded. No Group C braise from a Moroccan, Arabic or Turkish home-cook publication was found; the gap for a named Group C source stays open.
 - **Method boundary check**: passed — records 1–7 are liquid braises in a covered vessel (Dutch oven, casserole, saucepan or heavy lidded pot). Record 7 is a covered-pot stovetop simmer (*nikomi*, 蓋をして弱火) and was accepted as a liquid braise even though it is not an oven braise. Turkish *kavurma* / *tandır* recipes that cook cubed meat dry on the stovetop or in a bag are not simmered-in-liquid braises and were not filed.
-- **Uncertainty**: records 1–5 remain URL/book-inspired and were not re-verified. Record 6's source states no probe figure; its earlier ~90–93 °C equivalent has been removed as an unsourced inference. Record 7's source likewise states no probe or fork reading; only its texture cue and step times were usable.
+- **Uncertainty**: records 1–5 remain URL/book-inspired and were not re-verified. Record 6's source states no probe figure; its earlier ~90–93 °C equivalent has been removed as an unsourced inference. Record 7's source likewise states no probe or fork reading; only its texture cue and step times were usable. Record 8's source states no probe or fork reading and gives no rest; the page's summary row prints "Cuisson 0 min" while its own step 7 gives about 3 hours, which is recorded as printed and used. Record 8's Group C placement is borrowed: the publication is Canadian French, the spice profile Moroccan.
 
 ## Tree position
 
@@ -302,4 +349,4 @@ Chuck roast is the quintessential braising cut: its extraordinary collagen conte
 | File | `chuck_roast-braise.md` |
 | Full path | `www/recipes/beef/braising/chuck_roast-braise.md` |
 
-> ⚠️ **CONFORMS TO TOR, with recorded Top waiver** — (record count above the 4–6 band and shared culinary-group traditions retained by Top decision in plan; see Collection status). Counts refreshed 2026-12-17 after record 7 (earlier verification 2026-12-16T23:30:00Z; Reviewer re-sign-off pending). All mandatory sections present in order; seven records across Culinary Groups A, B and D; five numeric sources and two non-numeric comparators with source cues; full ingredients with quantities, numbered method steps, probe instructions and bolded pull/serving lines where stated, with `not stated by source` on both comparators; single temperature consensus table; summary explains cut-method fit; Group C gap and negative searches logged (2026-12-16 Turkish/Moroccan; 2026-12-17 Persian/Arabic/Turkish/Moroccan).
+> ⚠️ **CONFORMS TO TOR, with recorded Top waiver** — (record count above the 4–6 band and shared culinary-group traditions retained by Top decision in plan; see Collection status). Counts refreshed 2027-01-01 after record 8 (Reviewer signed off 2027-01-01, round 2, 0 items). All mandatory sections present in order; eight records across Culinary Groups A, B, C (borrowed) and D; five numeric sources and three non-numeric comparators with source cues; full ingredients with quantities, numbered method steps, probe instructions and bolded pull/serving lines where stated, with `not stated by source` on all three comparators; single temperature consensus table; summary explains cut-method fit; Group C gap and negative searches logged (2026-12-16 Turkish/Moroccan; 2026-12-17 Persian/Arabic/Turkish/Moroccan; 2027-01-01 Turkish/Moroccan French).
