@@ -20,6 +20,7 @@ methods:
 - sous_vide
 - grill
 - pan_fry
+- air_fryer
 doneness:
 - name: pulled
   target_c: 93
@@ -30,12 +31,12 @@ doneness:
   max_f: 205
   usda_safe: true
   recommended: true
-cooking_methods_researched: 0  # Method sweep still open: pan_fry is now leafed but partial (Groups C and D missing, no numeric source); the remaining enum methods are unswept
+cooking_methods_researched: 0  # Method sweep still open: pan_fry and air_fryer are leafed but partial (Groups C and D missing); the remaining enum methods are unswept
 quality_assessed: 2026-11-01
 rest_time_min: 10
 rest_time_max: 20
 carryover_temp_c: 3
-culinary_groups: []  # cut has no recipes of its own; leaves carry A, B, C, D except oven_broil (A, B, C) and pan_fry (A, B)
+culinary_groups: []  # cut has no recipes of its own; leaves carry A, B, C, D except oven_broil (A, B, C), pan_fry (A, B) and air_fryer (A, B)
 -->
 # Short Ribs — Cut Overview
 
@@ -64,8 +65,9 @@ Revbensstek är de köttiga revbenen från nöt, skurna ur den nedre delen av re
 | Sous vide | [short_ribs-sous_vide.md](./short_ribs-sous_vide.md) | 5 | 0 | A, B, C, D | ⚠️ PARTIAL (collection gate met, analysis gate not met) |
 | Grill | [short_ribs-grill.md](./short_ribs-grill.md) | 5 | 3 pull figures | A, B, C, D | ✅ COLLECTED (consensus opened) |
 | Pan fry | [short_ribs-pan_fry.md](./short_ribs-pan_fry.md) | 4 | 0 | A, B | ⚠️ PARTIAL (Groups C and D missing, no numeric source) |
+| Air fryer | [short_ribs-air_fryer.md](./short_ribs-air_fryer.md) | 5 | 4 (3 fall-apart + 1 steak-style) | A, B | ⚠️ PARTIAL (Groups C and D missing; four records American) |
 
-47 recipes across 9 methods.
+52 recipes across 10 methods.
 
 ## Names for this cut in other languages — reference index
 
@@ -91,7 +93,7 @@ Both are shop pages and are used only to corroborate the cutting line, not as re
 
 ## Temperature consensus
 
-Derived from the records in the nine leaves. No figures are averaged, and the cut's own probe target is shown separately from source-stated temperatures.
+Derived from the records in the ten leaves. No figures are averaged, and the cut's own probe target is shown separately from source-stated temperatures.
 
 - **Braise:** 88–94 °C (190–201 °F) pull across five numeric records (Group A Chinese-American, Group B Australian and Mediterranean/American, Group D Swedish ×2); the Group C Turkish-Australian record states no internal temperature.
 - **Grill:** 52–93 °C (125–199 °F) across three numeric records, but the range spans two geometries: thin flanken strips are pulled at 52–54 °C (125–130 °F) medium-rare and 63 °C (145 °F) conditional on thickness, while the thick Danish plate rib is pulled at 92–93 °C (198–199 °F). The Korean and South African records state no internal temperature.
@@ -102,31 +104,32 @@ Derived from the records in the nine leaves. No figures are averaged, and the cu
 - **Sous vide:** 0 numeric sources; five records across Groups A–D give bath or oven settings from 56 to 85 °C (133–185 °F) and no pull or served figure.
 - **Oven broil:** 0 numeric sources; four records (A Korean, B American/British, C Zimbabwean, Group D absent) judge by surface browning.
 - **Pan fry:** 0 numeric sources; four records (A Korean, A Japanese, A Chinese/Hong Kong, B American) judge the thin cross-cut strip by surface browning and time, the American record giving only "4–5 minutes per side for medium-rare"; Groups C and D are absent.
+- **Air fryer:** 54–96 °C (130–205 °F) across four numeric records, but the range spans two endpoints: bone-in English-cut or beef short ribs at 180–204 °C are pulled at 88–96 °C (190–205 °F) for a fall-apart result (Group B American ×3), while one Group B test-kitchen record cooks boneless chuck short ribs at 121 °C and pulls at 54–57 °C (130–135 °F) for a rosy medium. The Group A Taiwanese-American record gives a time-only cue (9–10 min at 160 °C) and states no internal temperature; Groups C and D are absent.
 
-The cut's `pulled` probe band (88–96 °C / 190–205 °F, target 93 °C / 200 °F) is supported by the braise, oven-roast, smoker and thick grill numeric records. Thin flanken records in the grill and smoker leaves sit below it because they describe a steak-style slicing finish; the pan-fry records work the same thin cross-cut strip and state no figure at all; the sous-vide bath settings top out at 85 °C, below the band, and no source there states a core reading. The leaves with no numeric source are not assigned a figure.
+The cut's `pulled` probe band (88–96 °C / 190–205 °F, target 93 °C / 200 °F) is supported by the braise, oven-roast, smoker and thick grill numeric records. Thin flanken records in the grill and smoker leaves sit below it because they describe a steak-style slicing finish; the air-fryer test-kitchen record at 54–57 °C is the same steak-style endpoint for boneless chuck ribs; the pan-fry records work the thin cross-cut strip and state no figure at all; the sous-vide bath settings top out at 85 °C, below the band, and no source there states a core reading. The leaves with no numeric source are not assigned a figure.
 
 ## Summary
 
-- **Records:** 47 in **9** method leaves — `braise` 6, `oven_roast` 6, `oven_broil` 4, `pan_fry` 4, `slow_cooker` 5, `smoker` 6, `pressure_cooker` 6, `sous_vide` 5, `grill` 5.
-- **Leaves:** 9; `methods:` lists all nine methods, and all nine hold records. The `pan_fry` leaf was written new in this pass from four records (Groups A and B, no numeric source) and is marked ⚠️ PARTIAL; the `grill` leaf was written new in the previous pass from five records; `oven_broil` was corrected by removing an aggregator transcription and adding Tom Kerridge's BBC Good Food recipe.
-- **Culinary groups present in the leaves:** A, B, C, D in `braise`, `grill`, `oven_roast`, `slow_cooker`, `smoker`, `pressure_cooker` and `sous_vide`; A, B, C in `oven_broil` (Group D searched negative); A, B in `pan_fry` (Groups C and D searched negative). This cut file has no recipes of its own, so its `culinary_groups` is `[]`.
-- **Numeric sources:** 15 total — 5 in `braise`, 3 in `grill`, 3 in `oven_roast`, 4 in `smoker` (3 English-cut + 1 flanken); 0 in `oven_broil`, `pan_fry`, `slow_cooker`, `pressure_cooker` and `sous_vide`.
+- **Records:** 52 in **10** method leaves — `braise` 6, `oven_roast` 6, `oven_broil` 4, `pan_fry` 4, `slow_cooker` 5, `smoker` 6, `pressure_cooker` 6, `sous_vide` 5, `grill` 5, `air_fryer` 5.
+- **Leaves:** 10; `methods:` lists all ten methods, and all ten hold records. The `air_fryer` leaf was written new in this pass from five records (Groups A and B, four numeric) and is marked ⚠️ PARTIAL; the `pan_fry` leaf was written new in the previous pass from four records (Groups A and B, no numeric source) and is marked ⚠️ PARTIAL; the `grill` leaf was written new in the pass before that from five records; `oven_broil` was corrected by removing an aggregator transcription and adding Tom Kerridge's BBC Good Food recipe.
+- **Culinary groups present in the leaves:** A, B, C, D in `braise`, `grill`, `oven_roast`, `slow_cooker`, `smoker`, `pressure_cooker` and `sous_vide`; A, B, C in `oven_broil` (Group D searched negative); A, B in `pan_fry` (Groups C and D searched negative); A, B in `air_fryer` (Groups C and D searched negative). This cut file has no recipes of its own, so its `culinary_groups` is `[]`.
+- **Numeric sources:** 19 total — 5 in `braise`, 3 in `grill`, 3 in `oven_roast`, 4 in `smoker` (3 English-cut + 1 flanken), 4 in `air_fryer` (3 fall-apart + 1 steak-style); 0 in `oven_broil`, `pan_fry`, `slow_cooker`, `pressure_cooker` and `sous_vide`.
 - **Aggregator removals:** the pressure-cooker leaf's two user-generated cards (10000recipe, Smaker.pl) and the sous-vide leaf's 10000recipe card were replaced by named sources; `oven_broil` replaced its aggregator transcription with BBC Good Food.
-- **Negative searches:** logged in eight leaves — the `pan_fry` leaf adds in-language searches for Groups C and D (Turkish, Arabic, Hebrew, Russian, Polish, Czech/Slovak, Swedish, Norwegian, Danish) and an English named-author search for the numeric gap; the `oven_roast` leaf ran no new web searches in this pass and records only its earlier Turkish-language search. Missing groups and missing numeric sources are recorded in each leaf.
-- **Reviewer sign-off:** 2026-12-17 (round 2, 0 items).
+- **Negative searches:** logged in nine leaves — the `air_fryer` leaf adds English named-author searches and in-language searches for Groups C and D (Korean, Japanese, Chinese, Turkish, Swedish, Norwegian, Danish, Russian, German) on 2027-01-01; the `pan_fry` leaf adds in-language searches for Groups C and D (Turkish, Arabic, Hebrew, Russian, Polish, Czech/Slovak, Swedish, Norwegian, Danish) and an English named-author search for the numeric gap; the `oven_roast` leaf ran no new web searches in this pass and records only its earlier Turkish-language search. Missing groups and missing numeric sources are recorded in each leaf.
+- **Reviewer sign-off:** 2027-01-01 (round 1, 0 items).
 
 ## Collection status
 
 | Field | Value |
 |-------|-------|
-| Records | 47 (`braise` 6, `oven_roast` 6, `oven_broil` 4, `pan_fry` 4, `slow_cooker` 5, `smoker` 6, `pressure_cooker` 6, `sous_vide` 5, `grill` 5) |
-| Method leaves | 9 (`braise`, `oven_roast`, `oven_broil`, `pan_fry`, `slow_cooker`, `smoker`, `pressure_cooker`, `sous_vide`, `grill`) |
-| Culinary groups | A, B, C, D in seven leaves; A, B, C in `oven_broil`; A, B in `pan_fry` |
-| Numeric sources | `braise` 5; `grill` 3; `oven_roast` 3; `smoker` 4; `oven_broil` 0; `pan_fry` 0; `slow_cooker` 0; `pressure_cooker` 0; `sous_vide` 0 |
-| Negative searches | logged in eight leaves (including `pan_fry`, 2026-12-17); `oven_roast` records only its earlier (2026-12-06) search, no new search this pass |
-| `cooking_methods_researched` | 0 — method sweep still open (`pan_fry` leafed but partial; the remaining enum methods are unswept) |
-| Leaf warning markers | `oven_broil` partial; `pan_fry` partial; `pressure_cooker` partial; `sous_vide` collection gate met / analysis gate not met |
-| Reviewer sign-off | 2026-12-17 (round 2, 0 items) |
+| Records | 52 (`braise` 6, `oven_roast` 6, `oven_broil` 4, `pan_fry` 4, `slow_cooker` 5, `smoker` 6, `pressure_cooker` 6, `sous_vide` 5, `grill` 5, `air_fryer` 5) |
+| Method leaves | 10 (`braise`, `oven_roast`, `oven_broil`, `pan_fry`, `slow_cooker`, `smoker`, `pressure_cooker`, `sous_vide`, `grill`, `air_fryer`) |
+| Culinary groups | A, B, C, D in seven leaves; A, B, C in `oven_broil`; A, B in `pan_fry`; A, B in `air_fryer` |
+| Numeric sources | `braise` 5; `grill` 3; `oven_roast` 3; `smoker` 4; `air_fryer` 4; `oven_broil` 0; `pan_fry` 0; `slow_cooker` 0; `pressure_cooker` 0; `sous_vide` 0 |
+| Negative searches | logged in nine leaves (including `pan_fry`, 2026-12-17, and `air_fryer`, 2027-01-01); `oven_roast` records only its earlier (2026-12-06) search, no new search this pass |
+| `cooking_methods_researched` | 0 — method sweep still open (`pan_fry` and `air_fryer` leafed but partial; the remaining enum methods are unswept) |
+| Leaf warning markers | `oven_broil` partial; `pan_fry` partial; `air_fryer` partial; `pressure_cooker` partial; `sous_vide` collection gate met / analysis gate not met |
+| Reviewer sign-off | 2027-01-01 (round 1, 0 items) |
 
 ## Open gaps
 
@@ -136,6 +139,6 @@ What is open, and where the next pass would gain most:
 2. **Five leaves have 0 numeric sources.** `oven_broil` (4 records), `pan_fry` (4), `slow_cooker` (5), `pressure_cooker` (6) and `sous_vide` (5) carry no source that states a pull or served figure. The numeric-source searches in each leaf are recorded as negatives; a source in any tradition with both figures would close the analysis gate.
 3. **`sous_vide` settings sit below the cut's `pulled` band.** Five sources give bath or oven settings from 56 to 85 °C (133–185 °F), and the highest, 85 °C, is still below 88–96 °C. None states a pull or served figure; the leaf records the divergence between a sliceable low-set rib and a braise-like high-set rib instead of inventing a band.
 4. **Thin flanken versus thick English-cut targets are not one range.** The grill leaf's 52–63 °C flanken slicing figures and the smoker's 52 °C Norwegian flanken figure are deliberate steak-style endpoints; the braise, oven-roast, smoker and Danish grill records at 88–98 °C describe the thick cut. The cut's `recommended_doneness: pulled` rests on the thick-cut records.
-5. **`pan_fry` is leafed but partial, and the rest of the enum is unswept.** The 2026-12-17 pass followed the cut's own lead (Korean Bapsang's pan-fry section for LA-cut ribs, the page behind oven_broil record 3) and wrote `short_ribs-pan_fry.md` with four records from four distinct national traditions — Korean (A), Japanese (A), Chinese/Hong Kong (A) and American (B) — so `pan_fry` is now in `methods:` and leafed. It is marked ⚠️ PARTIAL: Culinary Groups C and D are absent after in-language searches (Turkish, Arabic, Hebrew, Russian, Polish, Czech/Slovak and the Scandinavian languages, where the Group C and D hits were all sear-then-cover braises rejected at the method boundary) and no record states an internal temperature. The remaining enum methods have no leaf and were not surveyed in a leafed pass — `air_fryer`, `charcoal_grill`, `pan_sear`, `oven_bake`, `saute`, `steam` and `boil`. A quick English check on 2026-12-17 surfaced air-fryer short-rib pages with named authors that state pull figures (iheartumami.com, ChihYu Smith; kicking-carbs.com, Wendy Polisi) as `air_fryer` leads, and showed that most `pan_sear` / `oven_bake` hits are sear-then-cover braises that belong in the `braise` leaf; these are leads only — no source was accepted and no leaf was written. This gap, plus the unswept enum methods, keeps `cooking_methods_researched` at 0.
+5. **`pan_fry` and `air_fryer` are leafed but partial, and the rest of the enum is unswept.** The 2026-12-17 pass followed the cut's own lead (Korean Bapsang's pan-fry section for LA-cut ribs, the page behind oven_broil record 3) and wrote `short_ribs-pan_fry.md` with four records from four distinct national traditions — Korean (A), Japanese (A), Chinese/Hong Kong (A) and American (B) — so `pan_fry` is now in `methods:` and leafed. It is marked ⚠️ PARTIAL: Culinary Groups C and D are absent after in-language searches (Turkish, Arabic, Hebrew, Russian, Polish, Czech/Slovak and the Scandinavian languages, where the Group C and D hits were all sear-then-cover braises rejected at the method boundary) and no record states an internal temperature. The 2027-01-01 pass followed the cut's `air_fryer` leads (iheartumami.com, ChihYu Chiang/Smith; kicking-carbs.com, Wendy Polisi), confirmed both live and wrote `short_ribs-air_fryer.md` with five records — Taiwanese-American (A) and American (B) ×4 — so `air_fryer` is now in `methods:` and leafed. It is marked ⚠️ PARTIAL: Culinary Groups C and D are absent after in-language searches (Korean, Japanese, Chinese, Turkish, Swedish, Norwegian, Danish, Russian and German) and four of its five records are American, though four records state internal temperatures (88–96 °C for bone-in/English-cut ribs; 54–57 °C for the America's Test Kitchen boneless chuck-rib recipe). The remaining enum methods have no leaf and were not surveyed in a leafed pass — `charcoal_grill`, `pan_sear`, `oven_bake`, `saute`, `steam` and `boil`. Earlier English checks showed that most `pan_sear` / `oven_bake` hits are sear-then-cover braises that belong in the `braise` leaf. This gap, plus the unswept enum methods, keeps `cooking_methods_researched` at 0.
 6. **Duplicate traditions recorded as debt.** The braise leaf holds two Swedish records from koket.se (Kicki Malmö and Erik Videgård, records 4 and 5); the slow-cooker leaf holds two Korean records (Korean Bapsang, Instant Pot Culinary Team); the smoker leaf holds two American records (AmazingRibs, Texas Beef Company). The records stay under the trust rule; the duplicates are recorded as debt in the leaves and here. Across leaves, Korean Bapsang's LA galbi page is the source of both `oven_broil` record 3 and `pan_fry` record 1; the two leaves record different cooking sections of the same published recipe, and the `pan_fry` leaf logs the overlap as debt.
 7. **Source contradictions and uncertainties are logged per leaf.** The grill Mexican source gives conflicting times (about 3 minutes vs about 8 minutes per side); the sous-vide South African source states 70 °C in the bath step and "At 74 °C" later; the pressure-cooker Danish source is Danish-published and Danish-language but labels itself "American dinner"; the slow-cooker South African source's site labels itself British; the smoker Japanese record gives soy sauce and sugar in the ingredient list without stating where the steps use them. In the `pan_fry` leaf, the American Bon Appétit record rests on indexed page excerpts plus the identical patient.info reprint because bonappetit.com is listed as blocked in `SOURCE_SURVEY.md`, and the Japanese record attributes the recipe to the creator its このレシピの作成者 block names — 荒谷未来, a フードコーディネーター and Delish Kitchen フードスタイリスト (profile https://delishkitchen.tv/food-stylists/664) — alongside the publication behind the site, Every, Inc.'s Delish Kitchen; the earlier note that the record named only the publication was corrected on the Reviewer's 2026-12-17 round.

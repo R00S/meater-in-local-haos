@@ -386,3 +386,16 @@ My primary task is to improve the cut files that have waited longest since their
 
 My primary task is to improve the cut files that have waited longest since their last update, oldest first by `scripts/oldest_cuts.py`, with real fetched sources: research cooking methods across culinary traditions, create and improve the cut-method leaf files (four is a floor, not a target), and update the cut file summary, counts, groups and open gaps. This is not a race: quality comes before speed, a small improvement counts, hard files are not abandoned, and I use as much time and as many checks as the data needs. After the requested cut is complete and committed I run CHORES.md only when the user asks for it. In this stint the user asked for one small cut and no version bump.
 - Orchestrator (Buffy): Selected short_ribs as the oldest-waiting cut (`scripts/oldest_cuts.py`, 2026-12-17, tie broken by path). Small pass: one new leaf from the cut's own open gaps and lead, then Reviewer rounds.
+- Reviewer (round 1): signed off with 0 items after opening all five new sources live. Fresh Reviewer round 2 not needed.
+- Recount: 52 records across 10 leaves (braise 6, oven_roast 6, oven_broil 4, slow_cooker 5, smoker 6, pressure_cooker 6, sous_vide 5, grill 5, pan_fry 4, air_fryer 5). Numeric 19 (braise 5, oven_roast 3, smoker 4, grill 3, air_fryer 4). Culinary groups: cut []; braise, grill, oven_roast, slow_cooker, smoker, pressure_cooker, sous_vide [A, B, C, D]; oven_broil [A, B, C]; pan_fry [A, B]; air_fryer [A, B]. 5 new fetched record URLs (all 2027-01-01). Swedish profile check: 0 errors, 5 pre-existing warnings. Tests: 253 passed, 1460 subtests passed.
+
+| Measure | Before | After |
+|---|---|---|
+| short_ribs records | 47 | 52 |
+| short_ribs leaves | 9 | 10 |
+| short_ribs numeric sources | 15 (braise 5, oven_roast 3, smoker 4, grill 3) | 19 (adds air_fryer 4) |
+| short_ribs language index rows | 9 | 9 (unchanged) |
+| short_ribs new fetched record URLs | 0 | 5 (air_fryer 5) |
+| short_ribs culinary_groups field | cut [] | cut []; adds air_fryer [A, B], other leaves unchanged |
+| short_ribs cooking_methods_researched | 0 | 0 (sweep open) |
+| Reviewer rounds | 0 | 1 (round 1 sign-off, 0 items) |
