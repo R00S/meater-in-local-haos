@@ -357,6 +357,9 @@ The slow cooker turns cross-cut beef shank into spoon-tender, gelatin-rich meat 
 
 **Status (2026-12-16)**: `## Temperature consensus` and `## What makes this method special` are now written from the figures already in this leaf. No record was added, replaced or removed, so the counts above stand (7 records, 6 numeric, 1 non-numeric comparator, groups A, B, C, D) and `culinary_groups: [A, B, C, D]` is unchanged. The Group C numeric gap is kept as a recorded uncertainty — searched in English, Arabic and Turkish this pass, not filled by invention. The leaf's warning marker matches the cut file's `⚠️ COLLECTION INCOMPLETE` row: this leaf is still incomplete for Group C numeric evidence.
 
+**Searches run 2027-01-01** — plan gap: a Group C numeric internal temperature.
+- EN `slow cooker beef shank Moroccan recipe internal temperature`, `slow cooker beef shank recipe 195°F 200°F tested`; TR `dana incik yavaş pişirici tarif sıcaklık` — no Moroccan, Arabic or Turkish slow-cooker beef shank recipe stating an internal temperature was returned. Returns were American or Italian pages with no internal temperature (Taste of Home, Fit Slow Cooker Queen, Healthy Recipes Blog, Serious Eats), a generic guide page (Savory Life Recipes, USDA 145 °F floor only), or the already-held Group C page (Chef Ali, Whitt's Place, record 7 — no temperature). No record was added; the Group C numeric gap stays open.
+
 ## Tree position
 
 | Field | Value |

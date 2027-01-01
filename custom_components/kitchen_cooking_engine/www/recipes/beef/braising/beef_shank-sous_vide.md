@@ -295,8 +295,10 @@ ahead; choose a braise when you want a darker, deeper sauce and don't mind the p
   is retired. The leaf still holds six records (the 4–6 target is met) and six numeric bath
   targets; what stays open is group coverage — **Group C has no record**, and two of the six
   records state veal shank as the cut. The cut file lists `sous_vide` in `methods:` and in its
-  method table, and now counts 39 recipes across six leaves (braise 7, slow_cooker 7,
-  pressure_cooker 10, sous_vide 6, boil 7, steam 2); the Top agent recounts after this pass.
+  method table, and now counts 40 recipes across six leaves (braise 7, slow_cooker 7,
+  pressure_cooker 10, sous_vide 6, boil 7, steam 3); the Top agent recounts after this pass.
+
+**Searches run 2027-01-01** — Group C re-search: `sous vide dana incik tarifi derece saat`, `sous vide ماهیچه گوساله دما ساعت`, `sous vide jarret de boeuf marocain température` and Persian variants. Fetched and rejected: taimeta.co.il, "אוסובוקו בסו ויד ברוטב עשיר" (Hebrew, 2026-02-23) — a full sous-vide beef shank recipe at 68 °C for 24 hours with quantities and numbered steps, but the site footer states "המתכונים באתר נכתבים בסיוע בינה מלאכותית" (the recipes on the site are written with the help of artificial intelligence) and no named author is given, so it is rejected under the source rubric as AI-assisted content. Also seen and not filed: sous-vide.cooking "Glazed beef shank" (80 °C, 16 h), a Group B Spanish brand page with no Group C tradition. Group C stays open; no record was added, and `culinary_groups` stays `[A, B, D]`.
 
 ## Tree position
 ```

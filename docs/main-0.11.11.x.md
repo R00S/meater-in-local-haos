@@ -267,3 +267,18 @@ My primary task is to improve the cut files that have waited longest since their
 ### Output 4 - My understanding of this file
 
 My primary task is to improve the cut files that have waited longest since their last update, oldest first by `scripts/oldest_cuts.py`, with real fetched sources: research cooking methods across culinary traditions, create and improve the cut-method leaf files (four is a floor, not a target), and update the cut file summary, counts, groups and open gaps. This is not a race: quality comes before speed, a small improvement counts, hard files are not abandoned, and I use as much time and as many checks as the data needs. After the requested cut is complete and committed I run CHORES.md only when the user asks for it. In this stint the user asked for one cut and no version bump.
+
+- Orchestrator (Buffy): Selected beef_shank as the oldest-waiting cut (scripts/oldest_cuts.py, 2026-12-17, tie broken by path). Normal mode: fresh Planner wrote /tmp/beef_shank-plan.md (7 tasks); fresh Researcher edited the cut and its leaves; fresh Reviewer round 1 withheld on 4 small mechanical items (2 stale record counts in boil and sous_vide, 2 uncited names in the cut names index: gîte and Hesse); Top agent fixed the counts, a fresh Researcher removed the uncited names; fresh Reviewer round 2 signed off with 0 items. Temporary plan deleted.
+- Researcher: added 1 fetched steam record (Hong Kong Cantonese, 韋太 / Irene Chan, etnet 經濟通, 陳皮雲耳蒸牛腱, 300 g beef shank, steam 7 min over high heat, no internal temperature). Added the Names for this cut in other languages reference index to the cut (11 rows, groups A–D, fetched URLs) with evidence prose. Added 2027-01-01 negative-search logs to braise, slow_cooker, pressure_cooker, sous_vide, boil and steam; no additional records, groups or numeric figures were added. cooking_methods_researched stays 0; no new leaf; no version bump (user request).
+- Recount: 40 records across 6 leaves (braise 7, slow_cooker 7, pressure_cooker 10, sous_vide 6, boil 7, steam 3). Numeric sources unchanged: braise 5 pull figures, slow_cooker 6, pressure_cooker 1, sous_vide 6 bath targets, boil 0, steam 0. Culinary groups: cut []; braise, slow_cooker, pressure_cooker, boil [A, B, C, D]; sous_vide [A, B, D]; steam [A]. 11 language-index rows. Swedish profile check: 0 errors, 5 pre-existing warnings. Tests: 253 passed, 1460 subtests passed.
+
+| Measure | Before | After |
+|---|---|---|
+| beef_shank records | 39 | 40 |
+| beef_shank leaves | 6 | 6 |
+| beef_shank numeric sources | 18 (5 braise, 6 slow_cooker, 1 pressure_cooker, 6 sous_vide) | 18 (unchanged) |
+| beef_shank language index rows | 0 | 11 |
+| beef_shank new fetched record URLs | 0 | 1 |
+| beef_shank culinary_groups field | cut [] | cut []; leaves unchanged ([A, B, C, D], [A, B, C, D], [A, B, C, D], [A, B, D], [A, B, C, D], [A]) |
+| beef_shank leaves with 2027-01-01 negative-search logs | 0 | 6 |
+| Reviewer rounds | 0 | 2 (round 1 withheld on 4 small mechanical items, round 2 sign-off) |
