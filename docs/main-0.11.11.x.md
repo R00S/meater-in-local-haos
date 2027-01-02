@@ -399,3 +399,43 @@ My primary task is to improve the cut files that have waited longest since their
 | short_ribs culinary_groups field | cut [] | cut []; adds air_fryer [A, B], other leaves unchanged |
 | short_ribs cooking_methods_researched | 0 | 0 (sweep open) |
 | Reviewer rounds | 0 | 1 (round 1 sign-off, 0 items) |
+
+## 2027-01-02 (ground_beef)
+
+## Session start
+
+### Output 1 - Culinary group definitions (verbatim from `RECIPE_COLLECTION_TOR.md`)
+
+|-----------|---------|
+| **Culinary Group A** | South Asian, Southeast Asian, East Asian, Mongolian (e.g. Japanese, Chinese, Korean, Thai, Vietnamese, Bengali, Ceylon, Indian, Indonesian, Filipino) |
+| **Culinary Group B** | North American, Western/Southern/Central European, Australasian (e.g. American, British, French, German, Italian, Spanish, Australian, Greek) |
+| **Culinary Group C** | African, Caribbean (with African diaspora influence), Arabic, Levant, Persian/Iranian, non-western Pacific Islands (e.g. Nigerian, Ethiopian, Moroccan, Egyptian, Lebanese, Caribbean, Creole, Turkish) |
+| **Culinary Group D** | Scandinavian, Baltic, Slavic, Estern europe, Russia, Ukraine, Caucasus region, Kazakstan, Siberia, Sami, Inuit (e.g. Swedish, Norwegian, Danish, Finnish, Icelandic, Russian, Polish, Georgian, Latvian, Lithuanian, Estonian, Sami, Inuit) |
+
+### Output 2 - Analysis gate rule (verbatim from `RECIPE_ANALYSIS_TOR.md`)
+
+> Analysis begins only after the collection phase (4–6 fully saved source recipes per leaf) is complete. Drawing conclusions from a leaf with incomplete source recipes produces invalid data.
+
+### Output 3 - Source integrity rule (verbatim from `SOURCE_SURVEY.md`)
+
+> The rule in this project is: **do not write content you cannot cite to a real URL or a real published book**. Training-data recall of "what a recipe roughly contains" is not an acceptable source. Use web_fetch to verify you can actually read the content.
+
+### Output 4 - My understanding of this file
+
+My primary task is to improve the cut files that have waited longest since their last update, oldest first by `scripts/oldest_cuts.py`, with real fetched sources: research cooking methods across culinary traditions, create and improve the cut-method leaf files (four is a floor, not a target), and update the cut file summary, counts, groups and open gaps. This is not a race: quality comes before speed, a small improvement counts, hard files are not abandoned, and I use as much time and as many checks as the data needs. After the requested cut is complete I close it and leave it uncommitted as the user asked; CHORES.md is not part of this request (no version bump). In this stint the user asked for one cut.
+
+- Orchestrator (Buffy): Selected ground_beef as the oldest-waiting cut (scripts/oldest_cuts.py, 2026-12-17, tie broken by path). Normal mode: fresh Planner wrote /tmp/ground_beef-plan.md (7 tasks); fresh Researcher added 3 records and searched the 5 open method leads; fresh Reviewer round 1 withheld on 7 items (4 research: method-lead outcome, missing air_fryer/braise/grill in-language search logs; 3 mechanical: record totals 35/9, smoker prose counts, language index), round 2 withheld on 2 mechanical items (Collection status wording, Persian language-index row), Top agent fixed all 5 mechanical items, round 3 signed off with 0 items. Temporary plan deleted.
+- Researcher: added oven_bake record 5 (Qashang, Chili to Choc, Pakistani oven-baked seekh kebab, Group A, non-numeric), pan_fry record 7 (Hami Sharafi, Persian kotlet, Group C, numeric 75 °C / 165 °F as printed), smoker record 6 (吉川愛歩, Sotorecipe, Japanese smoked hamburg, Group A, non-numeric); searched broil, sous_vide, pressure_cooker, deep_fry and steam leads and logged the exact searches and ToR reason each has no leaf (fewer than 4 distinct-tradition qualifying recipes); added 2027-01-02 Korean/Chinese/Persian/Nigerian air-fryer, Arabic/Persian/African braise, and Ukrainian/Baltic/Persian/Arabic/Nigerian/Caribbean grill negative searches; added Japanese 牛ひき肉 to the language index. No new leaf, methods unchanged, cooking_methods_researched stays 0. No version bump (user request).
+- Recount: 35 records across 6 leaves (air_fryer 5, braise 6, grill 6, oven_bake 5, pan_fry 7, smoker 6). Numeric sources 26 (air_fryer 4, braise 5, grill 4, oven_bake 3, pan_fry 5, smoker 5); non-numeric 9. Culinary groups: cut [A, B, C, D]; air_fryer, braise, grill, oven_bake, pan_fry [A, B, C, D]; smoker [A, B, D]. 3 new fetched record URLs (all 2027-01-02). Language index rows: 11. Swedish profile check: 0 errors, 5 pre-existing warnings. Working tree left uncommitted per user request.
+
+| Measure | Before | After |
+|---|---|---|
+| ground_beef records | 32 | 35 |
+| ground_beef leaves | 6 | 6 |
+| ground_beef numeric sources | 25 | 26 |
+| ground_beef non-numeric comparators | 7 | 9 |
+| ground_beef culinary_groups field | cut [A, B, C, D] | cut [A, B, C, D]; smoker [A, B, D], other leaves unchanged |
+| ground_beef language index rows | 10 | 11 |
+| ground_beef new fetched record URLs | 0 | 3 (oven_bake 1, pan_fry 1, smoker 1) |
+| ground_beef cooking_methods_researched | 0 | 0 (sweep open; 5 leads searched, each under the 4-tradition gate) |
+| Reviewer rounds | 0 | 3 (round 1 withheld 7 items, round 2 withheld 2 mechanical items, round 3 sign-off 0 items) |

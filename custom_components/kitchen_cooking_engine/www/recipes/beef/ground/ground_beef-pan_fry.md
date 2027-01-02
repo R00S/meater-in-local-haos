@@ -203,6 +203,42 @@ Final serving temperature: **not stated by source**.
 
 ---
 
+### 7. Kotlet — Persian Meat and Potato Patties — Hami Sharafi
+**Inspired by**: Hami Sharafi, "Kotlet – Persian Meat and Potato Patties", hamisharafi.com; https://www.hamisharafi.com/free-recipes/kotlete-goosht — published 1 December 2023; fetched 2027-01-02.
+**Tradition**: Persian / Iranian (kotlet-e goosht) — **Culinary Group C**.
+**Serves**: 6–8 portions (12–16 patties) · **Prep**: 30 min (+1–2 h rest) · **Cook**: about 1 h (boiling potatoes and frying) · **Rest**: 1–2 h (mixture)
+
+**Temperature guidance** (as the source states it):
+- "Heat 5–10mm / ¼–½ inch of oil in a large frying pan over medium heat."
+- "Allow about 4–6 minutes a side, until cooked through (75°C / 165°F in the centre)."
+- Note: the page's bracket "75°C / 165°F" is internally inconsistent — 75 °C is 167 °F and 165 °F is 74 °C. Recorded as published, not corrected.
+
+**Ingredients**
+- 750 g ground beef (15 % fat)
+- 4 small to medium potatoes (400–520 g): 3 boiled, 1 raw
+- 2 small onions
+- 2–3 garlic cloves
+- 6–7 sprigs fresh tarragon, leaves only, finely chopped
+- 4 tbsp fine breadcrumbs
+- 1 tsp turmeric
+- ½ tsp freshly ground black pepper
+- about 1½ tsp fine salt
+- vegetable or sunflower oil, for shallow-frying
+
+**Method**
+1. Boil three of the potatoes in their skins 20–30 minutes until a knife slides through; drain, steam-dry in the warm empty pan, peel and cool completely. Finely grate the onions and squeeze out (discard) the juice; grate the garlic on the finest holes into the onions. Peel the fourth raw potato and grate finely, squeezing gently. Grate the cooled boiled potatoes coarsely into the bowl.
+2. Add the beef and knead by hand until it comes together; add the breadcrumbs, tarragon, turmeric, pepper and salt and knead again until soft and slightly sticky.
+3. Cover and refrigerate at least 1 hour, ideally 2, or overnight; shape straight from the fridge.
+4. Heat 5–10 mm (¼–½ inch) oil in a large frying pan over medium heat; fry a small test piece until golden and cooked through and taste for seasoning.
+5. With wet hands roll a portion between the palms and flatten into an oval about 1–1.5 cm thick.
+6. Fry in batches over medium to medium-high heat, about 4–6 minutes a side, until golden and cooked through. Insert the probe into the centre of the thickest patty; the source's figure is "cooked through (75°C / 165°F in the centre)".
+7. **Pull at 75 °C (167 °F)** as the source's 75 °C figure is printed — the page's bracket "75°C / 165°F" is internally inconsistent (165 °F is 74 °C); recorded as published, not corrected.
+8. Drain on kitchen paper. Final serving temperature: **75 °C / 167 °F** as printed (crisp golden crust, tender centre; served warm or cold in bread with tomato, herbs and pickles).
+
+**What the source adds**: it is the leaf's first numeric Group C record, and the first Persian record — a shallow-fried, potato-bound patty rather than a loose crumble.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -211,12 +247,13 @@ Final serving temperature: **not stated by source**.
 | Italian (Hazan, *Essentials of Classic Italian Cooking*) | well done | 72–75 °C / 162–167 °F |
 | Indian (Jaffrey, *Madhur Jaffrey's Indian Cookery*) | well done | 72–75 °C / 162–167 °F |
 | Swedish (Nordström, *Tina i köket*) | well done | 72–75 °C / 162–167 °F |
+| Persian (Hami Sharafi, hamisharafi.com) | well done | 75 °C / 167 °F (printed "75°C / 165°F") |
 
-The leaf holds **six records, four of them numeric**; the range below rests on the four numeric ones only. The full observed range is **71–75 °C (160–167 °F)**, and every numeric source lands inside the cut's single `well_done` band (min 68 / target 71 / max 77 °C) without any of them reaching 77 °C, so `recommended_doneness: well_done` is confirmed by the pan-fry evidence rather than assumed. The four-degree spread is a texture choice, not a safety disagreement: López-Alt stops earliest (71–74 °C) so beef bound for sauces is not over-rendered and chalky, while Hazan, Jaffrey and Nordström carry the meat to 72–75 °C as it takes up milk, tomato or cream. There is no medium-rare option here because grinding puts surface bacteria through the whole mass, and the Swedish `## Styckesprofil` follows Livsmedelsverket's 70 °C core figure while the frontmatter keeps USDA's 71 °C for the temperature model.
+The leaf holds **seven records, five of them numeric**; the range below rests on the five numeric ones only. The full observed range is **71–75 °C (160–167 °F)**, and every numeric source lands inside the cut's single `well_done` band (min 68 / target 71 / max 77 °C) without any of them reaching 77 °C, so `recommended_doneness: well_done` is confirmed by the pan-fry evidence rather than assumed. The four-degree spread is a texture choice, not a safety disagreement: López-Alt stops earliest (71–74 °C) so beef bound for sauces is not over-rendered and chalky, while Hazan, Jaffrey, Nordström and Sharafi carry the meat to 72–75 °C; Sharafi (Persian kotlet, 75 °C as printed) adds the leaf's first numeric Group C figure. There is no medium-rare option here because grinding puts surface bacteria through the whole mass, and the Swedish `## Styckesprofil` follows Livsmedelsverket's 70 °C core figure while the frontmatter keeps USDA's 71 °C for the temperature model.
 
 ### Non-numeric comparators
 
-Neither Group C record states a temperature; both are kept as full records for their method evidence and their cues are quoted in the source's own words, never converted.
+The Turkish and Arabic/Levantine Group C records still state no temperature; both are kept as full records for their method evidence and their cues are quoted in the source's own words, never converted. The Persian kotlet (record 7) supplies the leaf's first numeric Group C figure.
 
 | Tradition | Source | Source-stated doneness cue (verbatim) | Internal temperature |
 |---|---|---|---|
@@ -225,7 +262,7 @@ Neither Group C record states a temperature; both are kept as full records for t
 
 ### Pan surface temperature — verification limit (no figure in the records)
 
-No recipe in this leaf — neither the four numeric book records nor the two Group C records — states a pan surface temperature or any measurable pan-heat figure. The book records give heat levels only in words: "highest heat" (López-Alt); "medium heat" for the soffritto then "medium-high" (Hazan); "medium-high" (Jaffrey); "medium-high" (Nordström). In the record's own wording the Turkish source heats a `döküm tava` "iyice ısıtıp" and continues over `orta ateş`, and the Arabic source puts a large pan over "نار عالية … حتى تسخن جيداً". None of the six reads the pan with an instrument, and none gives a step that reads both a probe and a pan.
+No recipe in this leaf — neither the four numeric book records nor the two Group C records — states a pan surface temperature or any measurable pan-heat figure. The book records give heat levels only in words: "highest heat" (López-Alt); "medium heat" for the soffritto then "medium-high" (Hazan); "medium-high" (Jaffrey); "medium-high" (Nordström). In the record's own wording the Turkish source heats a `döküm tava` "iyice ısıtıp" and continues over `orta ateş`, and the Arabic source puts a large pan over "نار عالية … حتى تسخن جيداً". None of the seven reads the pan with an instrument, and none gives a step that reads both a probe and a pan (the Persian kotlet record gives "medium to medium-high heat" in words only).
 
 A sear band of roughly **204–232 °C (400–450 °F)** for a seared ground-beef crust appears in general heat guidance, but that guidance is a temperature reference with no pan-fry ground-beef recipe (no quantities, no numbered steps), so it was rejected under the source rubric and is **not carried in this leaf** — the figure is a worksheet note only and is not evidence here. What is still missing is a *recipe* from any tradition that both probes the beef and reads the pan; if one appears it becomes record 7.
 
@@ -239,15 +276,15 @@ Pan frying is what turns ground beef into the small browned clumps or seared pat
 
 ## Collection status and search log
 
-- **Status**: 6 records (4 numeric, 2 non-numeric). Numeric gate cleared (≥3 numeric → `## Temperature consensus` opened). Groups present: **A, B, C, D**.
-- **Traditions in this leaf**: American (B), Italian (B), Indian (A), Swedish (D), Turkish (C), Arabic/Levantine (C). No tradition is repeated.
+- **Status**: 7 records (5 numeric, 2 non-numeric). Numeric gate cleared (≥3 numeric → `## Temperature consensus` opened). Groups present: **A, B, C, D**.
+- **Traditions in this leaf**: American (B), Italian (B), Indian (A), Swedish (D), Turkish (C), Arabic/Levantine (C), Persian (C). No tradition is repeated.
 - **Searches (all logged with language and terms)**:
   - **Turkish (tr)** — "tavada köfte tarifi kıyma malzemeleri adım adım", "tavada köfte iç sıcaklık 70 derece termometre", "Refika Birgül tavada köfte tarifi kıyma", "Arda'nın Mutfağı tavada köfte tarifi", "tavada köfte kızartma yağı 180 derece". **Accepted**: Refika Birgül, *Refika'nın Mutfağı*, "Köfte Tarifi" (named chef, in-language, quantities + numbered steps, cast-iron pan). **Rejected**: yemek.com "Tavada Köfte" and "Rüveyda'nın Tarifi: Tavada Köfte" (site-editor byline, not a named author); nefisyemektarifleri.com (two user-submitted entries — recipe platform, unquantified seasoning "isteğe göre tuz"); kolaypogacatarifleri.com and papillashop.com (anonymous blog / retailer blog, spices unquantified); almostnordic.com "Kofta" and whereismyspoon.co "Turkish Beef Kofta" (English-language blogs about a Turkish dish — not in-language, per the in-language rule); Arda'nın Mutfağı köfte pages (named chef, but deep-fried *kuru köfte* / *kadınbudu* or finished in a sauce or oven — method boundary, not pan-fry).
   - **Arabic (ar)** — "كفتة مفرومة مقلية في المقلاة زيت ساخن درجة حرارة". **Accepted**: مطبخ ليالينا Yummy (Layalina), "كفتة المقلاة" (in-language, quantities + 7 numbered steps, large pan over high heat; publication byline, no individual author — limitation recorded). **Rejected**: teb21.com "كفتة بالطحينية" and elmqal.com "صينية كفتة بالفرن" (oven-baked, wrong method; aggregator content), Layalina's own oven-tray and grilled kofta pages (wrong method).
-  - **Persian (fa)** — "کتلت گوشت چرخ کرده دستور پخت", "کتلت گوشت چرخ کرده سرخ کردن روغن داغ دستور". **Negative**: kotlet (pan-fried minced beef) is the right dish and the right method, but the pages returned (kalleh.com, beytoote.com, parssteel.com, okolo/okala blog, snapp.market mag, navabebrahimi.com) give salt and spices as "به مقدار لازم" (as needed) and/or are anonymous editorial aggregators, so none met the quantities gate. Persian (Group C) stays open for a future pass with a named Iranian author who quantifies.
+  - **Persian (fa)** — "کتلت گوشت چرخ کرده دستور پخت", "کتلت گوشت چرخ کرده سرخ کردن روغن داغ دستور", "کتلت گوشت چرخ کرده دستور پخت هامی شرفی". **Accepted (2027-01-02)**: Hami Sharafi, "Kotlet – Persian Meat and Potato Patties", https://www.hamisharafi.com/free-recipes/kotlete-goosht (named Iranian cook and author, quantities for every ingredient, numbered steps, shallow-fried, states "75°C / 165°F in the centre") — stored as record 7. The earlier Persian pages (kalleh.com, beytoote.com, parssteel.com, okolo/okala blog, snapp.market mag, navabebrahimi.com) remain rejected: salt and spices were given as "به مقدار لازم" (as needed) and/or the pages are anonymous editorial aggregators.
     - **Heat cue (en)** — "skillet surface temperature ground beef infrared thermometer degrees", "ThermoWorks skillet surface temperature pan frying", "pan surface temperature 375°F smash burger cast iron griddle". **Negative for a recipe record**: no returned page pairs a pan surface temperature with a pan-fried ground-beef recipe that gives quantities and numbered steps. **Rejected as non-recipe heat guidance** (a temperature chart with no recipe — not carried in this leaf; only the rough 204–232 °C / 400–450 °F sear band is retained as a worksheet note): three thermometer-maker article pages on pan surface temperatures and smash-burger griddle temps; plus kitchenpanguide.com pages (unnamed "Staff Writer" AI-style content — not acceptable) and mashed.com chef round-up (not a recipe, no quantities).
   - **French / Moroccan** — "Choumicha kefta poêlée viande hachée recette" was included in the query batch; no Moroccan pan-fried kefta page surfaced in the returned results, so Moroccan (Group C) is logged as not searched to a conclusion in this pass.
-- **Open gaps in this leaf**: (1) no recipe record states a pan surface temperature or a measurable pan-heat cue — the 204–232 °C / 400–450 °F sear band is rejected non-recipe heat guidance and exists only as a worksheet note, not as evidence in this leaf; (2) both Group C records are non-numeric, so the numeric range still rests on the four Group A/B/D books; (3) no African, Caribbean or Persian recipe yet — the three open Group C directions for the next pass; (4) the earlier book figures were not re-verified against the printed pages in this pass.
+- **Open gaps in this leaf**: (1) no recipe record states a pan surface temperature or a measurable pan-heat cue — the 204–232 °C / 400–450 °F sear band is rejected non-recipe heat guidance and exists only as a worksheet note, not as evidence in this leaf; (2) the Turkish and Arabic/Levantine Group C records are non-numeric, while the Persian kotlet adds one numeric Group C figure (75 °C / 165 °F as printed); (3) no African or Caribbean recipe yet; (4) the earlier book figures were not re-verified against the printed pages.
 
 ## Tree position
 
@@ -259,4 +296,4 @@ Pan frying is what turns ground beef into the small browned clumps or seared pat
 | Method slug | `pan_fry` |
 | File | `ground_beef-pan_fry.md` |
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-17T12:00:00Z. 6 records (4 numeric, 2 non-numeric); `## Cut profile`, `## Styckesprofil`, `## Source recipes`, `## Temperature consensus` (numeric-only, with `### Non-numeric comparators`), `## What makes this method special`, `## Summary`, `## Collection status and search log`, `## Tree position`; every record has provenance, quantities, numbered steps, probe step, bolded pull and serving lines and a closing `---`; frontmatter aligns with the cut and sibling leaves (`culinary_groups: [A, B, C, D]`, `rest_time_min: 2`, `rest_time_max: 5`, `carryover_temp_c: 2`).
+> ✅ **CONFORMS TO TOR** — Verified 2027-01-02T12:00:00Z. 7 records (5 numeric, 2 non-numeric); `## Cut profile`, `## Styckesprofil`, `## Source recipes`, `## Temperature consensus` (numeric-only, with `### Non-numeric comparators`), `## What makes this method special`, `## Summary`, `## Collection status and search log`, `## Tree position`; every record has provenance, quantities, numbered steps, probe step, bolded pull and serving lines and a closing `---`; frontmatter aligns with the cut and sibling leaves (`culinary_groups: [A, B, C, D]`, `rest_time_min: 2`, `rest_time_max: 5`, `carryover_temp_c: 2`).

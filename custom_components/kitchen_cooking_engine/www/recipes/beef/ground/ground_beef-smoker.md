@@ -6,7 +6,7 @@ name: Ground Beef × Smoker
 category: beef
 meat: cow
 cut_type: Ground
-culinary_groups: [B, D]
+culinary_groups: [A, B, D]
 rest_time_min: 2
 rest_time_max: 5
 carryover_temp_c: 2
@@ -16,7 +16,7 @@ carryover_temp_c: 2
 ## Cut profile
 Ground beef is smoked as a shaped mass of fine-ground meat — a patty, a loaf (meatloaf / Hackbraten) or a
 meatball — never as a loose crumble, because loose mince falls through the grate and dries out before it
-browns. The smoker cooks by convection at a low pit temperature (the five records below run 107–145 °C), so
+browns. The smoker cooks by convection at a low pit temperature (the five numeric records below run 107–145 °C), so
 the surface dehydrates and takes on a bark while the centre warms slowly and evenly. Two things separate this
 method from every other method in this cut: the smoke itself is a surface chemistry event — nitrogen dioxide
 and carbon monoxide in the wood smoke bind the myoglobin in the outer few millimetres and leave a pink ring
@@ -31,7 +31,7 @@ Rökt nötfärs är formad färs — en biff, en köttfärslimpa eller en köttb
 färs faller genom gallret och torkar innan den får yta. Röken är en kemisk händelse i ytan: kvävedioxid och
 kolmonoxid i vedröken binder myoglobinet i de yttersta millimetrarna och lämnar en rosa rand som finns kvar
 även när färsen är helt genomstekt. Därför går färgen inte att lita på när man röker; det är termometern som
-avgör. Den låga temperaturen i kammaren — mellan 107 och 145 °C i de fem recepten nedan — ger också fettet tid
+avgör. Den låga temperaturen i kammaren — mellan 107 och 145 °C i de fem numeriska recepten nedan — ger också fettet tid
 att smälta ut utan att färsen steker i någon panna, och den som vill ha en skiva som håller ihop låter limpan
 gå till 72–75 °C medan den som vill ha maximal saftighet i det svenska receptet stannar vid 65 °C.
 
@@ -269,6 +269,38 @@ source in the whole cut that pulls ground beef below the safety floor.
 
 ---
 
+### 6. 燻製ハンバーグ (Smoked Hamburg Steak) — 吉川愛歩 (Ayumi Yoshikawa), Sotorecipe
+**Inspired by**: 吉川愛歩 (Ayumi Yoshikawa), "燻製ハンバーグ", Sotorecipe, https://sotorecipe.com/recipes/831 — published 17 August 2023; recipe credited to *決定版 キャンプレシピ大全* (Shin-Sei Publishing); fetched 2027-01-02.
+**Tradition**: Japanese (smoked hamburg steak, camp smoker) — **Culinary Group A**.
+**Attribution note**: named author (a writer and food coordinator) and a published cookbook source; the page states no pit temperature and no internal temperature.
+**Serves**: 2 · **Prep**: not stated · **Cook**: 20 min smoking · **Rest**: n/a
+
+**Temperature guidance** (as the source states it):
+- "スモーカーにチップを入れて網の上にハンバーグをのせ、蓋をして20分程燻す。" (put chips in the smoker, set the patties on the rack, close the lid and smoke about 20 minutes)
+- No internal temperature and no pit temperature are stated.
+
+**Ingredients**
+- 200 g 牛ひき肉 (ground beef)
+- 1/4 玉ねぎ (onion), grated
+- 1 にんにく (garlic clove), grated
+- 5 g しょうが (ginger), grated
+- 1 卵 (egg)
+- ナツメグ (nutmeg), a pinch
+- 塩こしょう (salt and pepper), a pinch
+- 大根おろし (grated daikon), to serve
+- しょうゆ (soy sauce), to serve
+
+**Method**
+1. Squeeze the water from the grated onion; knead the beef, onion, garlic, ginger, egg, nutmeg, salt and pepper together and form 2 patties.
+2. Put smoking chips in the smoker, set the patties on the rack, close the lid and smoke about 20 minutes.
+3. Insert the probe into the centre of the thickest patty; the source gives no internal temperature.
+4. **Pull temperature: not stated by source.** The only cue is the 20-minute smoke ("20分程燻す"); no probe or pit figure is given.
+5. Serve with grated daikon and soy sauce if desired. Final serving temperature: **not stated by source** (crisp outside, springy inside, smoke aroma).
+
+**What the source adds**: it is the leaf's first Group A record and only Japanese record, and the only one credited to a published cookbook; it is also the recipe found when the 2026-12-17 cut-off Japanese search was completed.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -279,9 +311,8 @@ source in the whole cut that pulls ground beef below the safety floor.
 | German (Benny, Grillfürst) | well done ("sicher durchgegart") | 72 °C / 162 °F |
 | Swedish (Hank's True BBQ) | "klar" — no doneness word used | 65 °C / 149 °F |
 
-The leaf holds **five records, all five of them numeric**; there is no non-numeric comparator in this leaf,
-so the range rests on the whole corpus. The full observed range is **65–75 °C (149–167 °F)**, and four of
-the five sources (71, 72, 74 and 75 °C) land inside the cut's single `well_done` band
+The leaf holds **six records, five of them numeric**; one record (the Japanese smoked hamburg, record 6) states no internal temperature, so the range rests on the five numeric ones. The full observed range is **65–75 °C (149–167 °F)**, and four of
+the five numeric sources (71, 72, 74 and 75 °C) land inside the cut's single `well_done` band
 (min 68 / target 71 / max 77 °C), which confirms `recommended_doneness: well_done` for this method as it
 does for the pan-fry leaf. The five-degree spread across the four conforming records is a texture decision,
 not a safety argument: the two loaves (Black Peppercorn 71 °C, Grillfürst 72 °C) stop as soon as the crumb
@@ -293,19 +324,20 @@ the leaf records the disagreement and does not average it into the range.
 
 ### Non-numeric comparators
 
-None. All five records state a numeric internal temperature and a numeric serving temperature, which is
-unusual for this cut and reflects the corpus: smoking ground beef is documented almost entirely by
-equipment-driven BBQ publications, which are thermometer-first by convention.
+One record states no internal temperature; it is kept as a full record for its method evidence, and its cue is quoted in the source's own words, never converted.
 
-### Pit temperature range (from the five records in this leaf)
+| Tradition | Source | Source-stated doneness cue (verbatim) | Internal temperature |
+|---|---|---|---|
+| Japanese (吉川愛歩, Sotorecipe) | "燻製ハンバーグ" | "スモーカーにチップを入れて網の上にハンバーグをのせ、蓋をして20分程燻す" (smoke about 20 minutes) | not stated by source |
 
-The five records above fix the pit band themselves: **107–145 °C (225–293 °F)**, with the American
+### Pit temperature range (from the five numeric records in this leaf)
+
+The five numeric records above fix the pit band themselves: **107–145 °C (225–293 °F)**, with the American
 two-stage record briefly going to 400 °F (204 °C) for the sear. The band rests on the recipe records in
 this leaf and on nothing else. No source row, reference table or temperature chart is stored here: a
 chart without ingredients and numbered steps is not a recipe record, so the one industry-body guide found
 is logged below as a rejected, non-recipe source and is not carried as data in this leaf.
-What is still missing is a *recipe* from a Group A or Group C tradition that both probes the beef and reads
-the pit; if one appears it becomes record 6.
+The six records now include one Group A record (Japanese, non-numeric); what is still missing is a *recipe* from a Group A or Group C tradition that both probes the beef and reads the pit (record 6 gives neither), and a Group C smoker record of any kind.
 
 ## What makes this method special
 
@@ -335,9 +367,9 @@ decides when it leaves the smoker, and the safe floor applies exactly as it does
 
 ## Collection status and search log
 
-- **Status**: 5 records (5 numeric, 0 non-numeric). Numeric gate cleared (≥3 numeric → `## Temperature consensus` opened).
-  Groups present: **B, D**. No source row, reference table or temperature chart is stored in this leaf: every entry under `## Source recipes` is a full recipe record with ingredients and numbered steps.
-- **Traditions in this leaf**: American (B), Canadian (B), Australian (B), German (B), Swedish (D). No tradition is repeated.
+- **Status**: 6 records (5 numeric, 1 non-numeric). Numeric gate cleared (≥3 numeric → `## Temperature consensus` opened).
+  Groups present: **A, B, D**. No source row, reference table or temperature chart is stored in this leaf: every entry under `## Source recipes` is a full recipe record with ingredients and numbered steps.
+- **Traditions in this leaf**: American (B), Canadian (B), Australian (B), German (B), Swedish (D), Japanese (A). No tradition is repeated.
 - **Searches (all logged with language and terms)**:
   - **English (en)** — "smoked ground beef burgers recipe internal temperature 160°F", "smoked meatballs smoker recipe ground beef internal temperature", "smoked kofta recipe smoker ground beef internal temperature", "Marcus Bawdon Countrywoodsmoke smoked meatloaf beef mince recipe", "smoked meatloaf British recipe smoker beef mince", "Meathead Goldwyn smoked burgers amazingribs ground beef", "Hey Grill Hey smoked burgers ground beef recipe temperature".
     **Accepted**: Hey Grill Hey, "Smoked Hamburgers" (named author, quantities, 6 numbered steps, two numeric end points); The Black Peppercorn, "Smoked Meatloaf" (named Canadian author, quantities, numbered steps, 160 °F); The Que Club, "The Best Smoked Meatloaf" (Australian, publication byline, quantities, 6 numbered steps, 75 °C — limitation recorded). **Rejected as a non-recipe source (not stored as a row)**: Australian Beef (Meat & Livestock Australia), "Smokin' hot — the greatest smoked beef" — an industry-body guide chart that gives a ground-beef smoking figure but no ingredient quantities and no numbered steps, so it is neither a recipe record nor a stored source row; it cannot serve as an independent cross-check on the pit band. **Rejected**: America's Test Kitchen, "Smoked Burgers" (ingredient list visible in the result excerpt, but the page body and its internal temperature could not be read in this pass — left out rather than guessed); theonlinegrill.com "Smoked Meatballs" (Ben Isham-Smith, named and numeric at 160 °F, but repeats the American tradition already in the leaf); binkysculinarycarnival, perrysplate, gimmesomegrilling, holmescooks, windycreekranch, kitchendivas, dishnthekitchen, burrataandbubbles, cravethegood, simplywhisked, grillseeker, thebarbecuelab, thewoodenskillet, 4sonrus, bbqingwiththenolands, summeryule, fantabulosity — all North American and therefore tradition repeats, and several give salt and pepper only "to taste"/"as desired" (fantabulosity, kitchendivas, 4sonrus) so they also fail the quantities gate; inkbird.com recipe blogs (appliance-retailer content).
@@ -345,12 +377,12 @@ decides when it leaves the smoker, and the safe floor applies exactly as it does
     **Accepted**: Grillfürst, "Halloween Hackbraten" (named author Benny, 1.5 kg mince, 7 numbered steps, 72 °C core, explicit smoke-ring warning). **Rejected**: schwarzwaldhof.de / EDEKA Südwest, "Hackbraten im Schinkenmantel" (butchery leaflet with no named author, and it finishes at 80–85 °C core after a smoke-chip stage — outside the band); bbq-county.de, "COBB Hackbraten" (indirect grill with no smoke stage, no core temperature); inkbird.com/de (appliance blog, translated US meatloaf); gourmetfleisch.de "Beef Hammer" (whole cut, not ground beef).
   - **Swedish (sv)** — "rökt köttfärslimpa smoker recept innertemperatur".
     **Accepted**: Hank's True BBQ, "Rökt köttfärslimpa med Cumberland-glaze" (in-language, quantified, explicit pit and internal figures — with the below-floor end point flagged). **Rejected**: kokaihop.se "Köttfärslimpa" (user-submitted oven loaf, no smoking, no internal temperature).
-  - **Japanese (ja)** — "スモークハンバーグ 作り方 合いびき肉 スモーカー", "スモークハンバーグ 燻製 作り方 合いびき肉 中心温度" (the second query returned a rate-limit error and produced no results; logged as incomplete).
-    **Negative**: the returned Japanese smoked-hamburg pages are donabe/stovetop smoking (長谷園 igamono.jp — 250 g beef, 8 patties, quantities given but no internal temperature and no named author; kunsei.livedoor.biz and tecstaff.jp — personal blogs; the tecstaff.jp version uses pork mince). None is a named-author source with a temperature, so Group A has no smoker record in this pass.
+  - **Japanese (ja)** — "スモークハンバーグ 作り方 合いびき肉 スモーカー", "スモークハンバーグ 燻製 作り方 合いびき肉 中心温度", "スモークハンバーグ 燻製 合いびき肉 中心温度 レシピ スモーカー" (completed 2027-01-02).
+    **Accepted (2027-01-02)**: 吉川愛歩 (Ayumi Yoshikawa), "燻製ハンバーグ", Sotorecipe, https://sotorecipe.com/recipes/831 (published 17 August 2023; credited to *決定版 キャンプレシピ大全*, Shin-Sei Publishing; 200 g ground beef, quantities and 3 numbered steps, 20 min in a smoker; no internal temperature) — stored as record 6 (non-numeric comparator, Group A). **Rejected**: 長谷園 igamono.jp "スモークハンバーグ" (donabe/stovetop smoking, no named author, no internal temperature); kunsei.livedoor.biz and tecstaff.jp (personal blogs; the tecstaff.jp version uses pork mince); group-home-meals.shigeyuki.net (TV-recap blog, pan-fries first then smokes, no recipe source of its own).
   - **Indian / Pakistani — dum ka keema (en/ur)** — "smoked keema dhungar coal smoke minced beef recipe", "smoked beef keema smoker recipe Indian".
     **Method-boundary rejection, logged as a lead not a record**: Tea for Turmeric "Dum Ka Keema" (Shadi HasanzadeNemati), Flour & Spice "Pakistani Dum ka Keema", Stew with Saba "Special Dum ka Keema", Untold Recipes by Nosheen "Dum Ka Keema", Sumayya Usmani "Dam ka Keema", and Hardie Grant's *Dum Keema* extract. Every one of them skillet-cooks the mince and then traps a lit charcoal in the pot for 5–10 minutes. That is dhungar/dum smoke-finishing, not cooking in a smoker, so none belongs in this leaf (rule: do not mix methods). They are the strongest Group A/C candidates found and should be picked up as a separate smoke-finish method in a later pass.
-  - **Open gaps in this leaf**: (1) **no Group A and no Group C record** — the only credible smoked ground beef in those traditions is pot-coal-smoked keema, which is a different method; the only independent industry-body figure found is a guide chart with no recipe, logged as a rejected non-recipe source and not stored; (2) **record 5 (Swedish) pulls at 65 °C, below Livsmedelsverket's 70 °C and USDA's 71 °C** — kept as evidence of what the page says, flagged as a safety contradiction and not adopted; the Reviewer should decide how it is presented; (3) two of the five records (Grillfürst, The Que Club) use mixed beef-and-pork mince rather than pure beef, and two (The Que Club, Hank's True BBQ) carry publication bylines with no individual author; (4) the Que Club's printed bracket "75 °C (165 °F)" is internally inconsistent and is reproduced as printed; (5) America's Test Kitchen "Smoked Burgers" could not be read in full in this pass and remains an open candidate for record 6; (6) no record states a pit temperature in °F and °C both, and no record gives a thermometer-verified pull before 160 °F except the Hey Grill Hey 135 °F smoke stage and the Grillfürst 65 °C cue.
-  - **Stop rule**: the English and German search sets returned three consecutive rounds of already-covered traditions before the pass ended; the Japanese set was cut short by a rate limit and is reported as incomplete rather than as a conclusion.
+  - **Open gaps in this leaf**: (1) **no Group C record; Group A is now present as a non-numeric Japanese record** — the credible smoked ground beef in Group A/C traditions is still mostly pot-coal-smoked keema, which is a different method; the only independent industry-body figure found is a guide chart with no recipe, logged as a rejected non-recipe source and not stored; (2) **record 5 (Swedish) pulls at 65 °C, below Livsmedelsverket's 70 °C and USDA's 71 °C** — kept as evidence of what the page says, flagged as a safety contradiction and not adopted; the Reviewer should decide how it is presented; (3) two of the six records (Grillfürst, The Que Club) use mixed beef-and-pork mince rather than pure beef, and two (The Que Club, Hank's True BBQ) carry publication bylines with no individual author; (4) the Que Club's printed bracket "75 °C (165 °F)" is internally inconsistent and is reproduced as printed; (5) America's Test Kitchen "Smoked Burgers" could not be read in full in this pass and remains an open candidate for a later record; (6) no record states a pit temperature in °F and °C both, and no record gives a thermometer-verified pull before 160 °F except the Hey Grill Hey 135 °F smoke stage and the Grillfürst 65 °C cue.
+  - **Stop rule**: the English and German search sets returned three consecutive rounds of already-covered traditions before the pass ended; the Japanese set, cut short by a rate limit on 2026-12-17, was completed on 2027-01-02 (one accepted record, the rest rejected).
 
 ## Tree position
 
@@ -363,4 +395,4 @@ decides when it leaves the smoker, and the safe floor applies exactly as it does
 | File | `ground_beef-smoker.md` |
 | Full path | `www/recipes/beef/ground/ground_beef-smoker.md` |
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-17T16:30:00Z. 5 records (5 numeric, 0 non-numeric); `## Cut profile`, `## Styckesprofil`, `## Swedish safety temperature — Livsmedelsverket`, `## Source recipes`, `## Temperature consensus` (numeric-only, with `### Non-numeric comparators` and a pit-band paragraph drawn only from the five records), `## What makes this method special`, `## Summary` (3 sentences, no table numbers), `## Collection status and search log`, `## Tree position`; every record has provenance, tradition, quantities, numbered steps, probe step, bolded pull and serving lines and a closing `---`; frontmatter aligns with the cut and sibling leaves (`culinary_groups: [B, D]`, `rest_time_min: 2`, `rest_time_max: 5`, `carryover_temp_c: 2`).
+> ✅ **CONFORMS TO TOR** — Verified 2027-01-02T12:00:00Z. 6 records (5 numeric, 1 non-numeric); `## Cut profile`, `## Styckesprofil`, `## Swedish safety temperature — Livsmedelsverket`, `## Source recipes`, `## Temperature consensus` (numeric-only, with `### Non-numeric comparators` and a pit-band paragraph drawn only from the numeric records), `## What makes this method special`, `## Summary` (3 sentences, no table numbers), `## Collection status and search log`, `## Tree position`; every record has provenance, tradition, quantities, numbered steps, probe step, bolded pull and serving lines and a closing `---`; frontmatter aligns with the cut and sibling leaves (`culinary_groups: [A, B, D]`, `rest_time_min: 2`, `rest_time_max: 5`, `carryover_temp_c: 2`).

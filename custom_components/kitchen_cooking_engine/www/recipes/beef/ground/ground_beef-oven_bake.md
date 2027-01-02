@@ -6,7 +6,7 @@ name: Ground Beef × Oven Bake
 category: beef
 meat: cow
 cut_type: Ground
-culinary_groups: [B, C, D]
+culinary_groups: [A, B, C, D]
 rest_time_min: 2
 rest_time_max: 5
 carryover_temp_c: 2
@@ -205,6 +205,51 @@ Final serving temperature: **not stated by source** (served hot from the oven).
 
 ---
 
+### 5. Pakistani Seekh Kebab (Ground Beef Skewers) — Qashang (Chili to Choc)
+**Inspired by**: Qashang, "Pakistani Seekh Kebab (Ground Beef Skewers)", Chili to Choc; https://www.chilitochoc.com/baked-seekh-kabab — published 20 February 2019, updated 9 January 2025; fetched 2027-01-02.
+**Tradition**: Pakistani (South Asian skewer kebab, oven-baked) — **Culinary Group A**.
+**Attribution note**: named individual author (Qashang, a home cook based in Germany); page in English, filed under Pakistani cuisine. Single-author blog source, recorded as a limitation.
+**Serves**: 15 seekh kebabs · **Prep**: 3–4 h chilling (active ~15 min) · **Cook**: 20–30 min · **Rest**: n/a
+
+**Temperature guidance** (as the source states it):
+- "Preheat the oven at 220 C."
+- "Put in the oven on the middle rack and bake for 20-30 minutes."
+- "Rotate sides half way through. Also brush with oil so that the kababs don't dry."
+- No internal temperature is stated.
+
+**Ingredients**
+- 500 g mince beef
+- 1 small onion, finely chopped
+- ¼ cup fresh coriander, chopped
+- 2 tbsp mint leaves, chopped
+- 2 green chillies, chopped
+- 2 tsp ginger garlic paste
+- 2–3 tbsp melted butter
+- 1 tsp or to taste salt
+- 1 tsp red chili powder
+- 1½ tsp cumin powder
+- 1½ tsp coriander powder
+- 1 egg
+- 1 slice bread (white or brown)
+- 2 tbsp milk (to mash the bread)
+- 1 tbsp seekh kabab spice mix (optional)
+
+**Method**
+1. Break the bread slice into a small bowl, add 2 tbsp milk and mash with a fork.
+2. Mix all the ingredients including the mashed bread by hand; if using a food processor, pulse 2–3 times for smoothness.
+3. Leave the mixture 3–4 hours in the fridge.
+4. Put the mince onto skewers in a long kebab shape (soak wooden skewers in water 4 hours first so they do not burn).
+5. Preheat the oven to 220 °C (428 °F); set an oiled oven grill/rack over a foil-lined tray to catch drips.
+6. Put the skewers on the rack, brush with oil, and bake on the middle rack 20–30 minutes.
+7. Rotate sides halfway through and brush with oil again so the kebabs do not dry. Insert the probe into the centre of the thickest kebab from the end, parallel to the skewer; the source gives no internal temperature.
+8. **Pull temperature: not stated by source.** The only cue is the oven time (20–30 minutes at 220 °C) and the browned surface; no internal figure is given.
+9. Take the baked kebabs out into a lidded pan and give them coal smoke (optional traditional finish), then serve hot with lemon wedges, mint chutney and kachumber salad. Final serving temperature: **not stated by source**.
+
+**Method boundary note**: the main recipe is oven-baked; the page also lists pan-fry, air-fryer and charcoal-grill alternatives. Those stay as cross-method notes in this oven-bake record and are not filed as separate records here.
+**What the source adds**: it is the leaf's first Group A record and its only baked skewer kebab; it is also the recipe named as the lead in the 2026-12-17 open gaps.
+
+---
+
 ## Temperature consensus
 
 | Tradition | Preferred doneness name | Final serving temp |
@@ -213,7 +258,7 @@ Final serving temperature: **not stated by source** (served hot from the oven).
 | German (Jenny Böhme, Familienkost) | well done | 70 °C / 158 °F (source states 70 °C only) |
 | Swedish (Sara Lindberg, Koktips) | well done | 70 °C / 158 °F (source states 70 °C only) |
 
-The leaf holds **four records, three of them numeric**; the range below rests on the three numeric ones only.
+The leaf holds **five records, three of them numeric**; the range below rests on the three numeric ones only. Two records state no temperature: the Arabic Group C tray and the Pakistani Group A seekh kebab (record 5), the leaf's first Group A record.
 The full observed range is **70–71 °C (158–160 °F)** — a one-degree band that is a unit conversion, not a disagreement: the two European pages state the Swedish/German 70 °C core figure and the US test kitchen states 160 °F. Every numeric source lands inside the cut's single `well_done` band (min 68 / target 71 / max 77 °C) and none comes near the 77 °C top, so `recommended_doneness: well_done` is confirmed by the oven-bake evidence rather than assumed.
 What drives the variation here is the shape and the safety floor, not texture preference: the oven pages that give a number treat 70 °C as the point at which mince is "durch" or "klar", and the German page adds colour plus escaping meat juice as the everyday cue. The source-stated **oven settings** spread much wider than the meat figures — 175 °C (350 °F) at America's Test Kitchen, 200 °C at Familienkost and at Koktips, and the 425 °F (218 °C) oven route already logged in the grill leaf's record 2 (A Cedar Spoon, "425°F for 15 to 18 minutes", same 160 °F target) — but an oven setting is an appliance figure, not a meat end point, and it sits next to a 70–71 °C core in every case, so it is reported here as context and not as a temperature range.
 Compared with the other leaves of this cut, oven bake has neither the pan-fry spread (71–75 °C, where the meat keeps cooking in milk, tomato or cream) nor the braise's 86–92 °C sauce-simmer figures: dry oven air gives no liquid to overshoot in, so all three numeric sources stop on the floor and the corpus gets a tighter band than any other method in the tree.
@@ -225,6 +270,7 @@ The Arabic Group C record states no temperature; it is kept as a full record for
 | Tradition | Source | Source-stated doneness cue (verbatim) | Internal temperature |
 |---|---|---|---|
 | Arabic (مطبخ سيدتي / Sayidaty Kitchen) | kitchen.sayidaty.net, "صينية كفتة بالطحينة في الفرن" | "حمّي الفرن على درجة حرارة 200 مئوية … أدخليها إلى الفرن لمدة 30 دقيقة … ثم أدخلي الصينية مجدداً إلى الفرن لمدة 30 دقيقة حتى تنضج الكفتة" (oven at 200 °C; 30 minutes, then sauce, then 30 minutes more until the kofta is done) | not stated by source |
+| Pakistani (Qashang, Chili to Choc) | "Pakistani Seekh Kebab (Ground Beef Skewers)" | "Preheat the oven at 220 C … bake for 20-30 minutes … Rotate sides half way through. Also brush with oil so that the kababs don't dry" (220 °C, 20–30 min; rotate and oil halfway) | not stated by source |
 
 ## What makes this method special
 
@@ -236,16 +282,16 @@ Oven baking turns ground beef into a bound, shaped mass — a meatloaf, a tray o
 
 ## Collection status and search log
 
-- **Status**: 4 records (3 numeric, 1 non-numeric). Numeric gate cleared (≥3 numeric → `## Temperature consensus` opened). Groups present: **B, C, D**.
-- **Traditions in this leaf**: American (B), German (B), Swedish (D), Arabic (C). No tradition is repeated.
+- **Status**: 5 records (3 numeric, 2 non-numeric). Numeric gate cleared (≥3 numeric → `## Temperature consensus` opened). Groups present: **A, B, C, D**.
+- **Traditions in this leaf**: American (B), German (B), Swedish (D), Arabic (C), Pakistani (A). No tradition is repeated.
 - **Searches (all logged with language and terms)**:
   - **English (en)** — "oven baked ground beef meatloaf 160°F internal temperature recipe named author", "ground beef oven bake 160 degrees recipe". **Accepted**: Christie Morrison, America's Test Kitchen, "Meatloaf Burgers" (named author, named publication, quantities, numbered steps, 350 °F oven, 160 °F probe figure). **Rejected**: Taste of Home, "Easy Oven-Baked Burgers" (Lindsay D. Mattison / Taste of Home Test Kitchen, 160 °F — accepted in substance but set aside because American is already represented by ATK and the plan fixed this leaf at four records); 101cookingfortwo, foodlovinfamily, eatingonadime, dinnerthendessert, simplywhisked, lilluna, healthyrecipesblogs, kitchendivas (blog or platform pages, unnamed or single-author blogs duplicating the American tradition; several give no probe figure at all).
   - **German (de)** — "Frikadellen im Ofen Kerntemperatur 70 Grad Rezept Hackfleisch". **Accepted**: Jenny Böhme, Familienkost, "Frikadellen im Backofen" (named author, 200 °C oven, "Kerntemperatur … sollte bei Hackfleisch 70°C betragen", quantities + 4 numbered steps). **Rejected**: epischerezepte.de, simplyrezept.com, reiseschmaus.de, leckerabnehmen.com, azafran.de, einfachkochen.de, die-frau-am-grill.de, grillfuerst.de, herzelieb.de (unnamed or AI-style blogs; herzelieb's 70–72 °C figure sits in a pan-fry recipe with an oven aside, so the method boundary fails; simplyrezept and reiseschmaus give no core temperature).
   - **Swedish (sv)** — "färsbiffar i ugn recept 200 grader nötfärs", "färslimpa i ugn nötfärs stektermometer 70 grader recept 200 grader", "köttfärslimpa ugn 70 grader innertemperatur recept". **Accepted**: Sara Lindberg, Koktips, "Baconlindad färslimpa med klyftpotatis och morötter" (named author, 200 °C, 70 grader i innertemperatur, quantities + 6 numbered steps). **Noted as comparators, not records**: ICA "Köttfärslimpa i ugn" (800 g nötfärs, 200 °C, "tills den är genomstekt" — no figure), ICA "Köttfärslimpa med gräddsås" (72 °C innertemperatur, blandfärs) and ICA "Fylld köttfärslimpa" (72 °C), Land.se "Köttfärslimpa" (72 °C, 70 % nöt / 30 % gris), Arla "Köttfärslimpa" (200 °C, ~35 min, no figure) — all retail or magazine recipes that repeat the Swedish tradition already in the leaf. The Swedish retail figures (70–72 °C) bracket this leaf's 70 °C and show the national convention, and are logged here rather than promoted, because the leaf is capped at four records.
   - **Arabic (ar)** — "صينية كفتة بالفرن لحم مفروم وصفة خطوات درجة حرارة الفرن". **Accepted**: مطبخ سيدتي (Sayidaty Kitchen), "صينية كفتة بالطحينة في الفرن" (in-language, quantities for meat and sauce, 6 numbered steps, 200 °C, 30 + 30 min; publication byline, no individual author — limitation recorded). **Rejected**: atyabtabkha and elmqal and mawdoo3 and justfood.tv (aggregator or reader-submitted kofta trays, several with lamb mince rather than beef, no author); Layalina "صينية كفتة بالفرن" (same publication already used in this cut's pan-fry leaf, and 250 °C for 75 min without any doneness check).
-  - **Group A (en/ur)** — "seekh kebab recipe oven baked 200°C minced beef Swasthi", "oven baked keema recipe minced beef Indian blogger 200C", "baked beef embutido 350F 160 degrees Filipino recipe". **No Group A record in this leaf.** A Pakistani oven-baked candidate was fetched and is a lead for the next pass: Qashang, "Pakistani Seekh Kebab (Ground Beef Skewers)", Chili to Choc, https://www.chilitochoc.com/baked-seekh-kabab (20 February 2019, updated 9 January 2025; 500 g mince beef; bake at 220 °C for 20–30 minutes, rotate and brush with oil halfway; no internal temperature) — it qualifies on author, quantities and steps but has no number, and the four-record delivery limit for this leaf left it out. **Rejected**: The Sassy Foodie beef seekh kebab (broiler, not oven bake — method boundary), Untold Recipes by Nosheen (par-bake then broil — method boundary), BBC Food seekh kebabs (lamb mince), PinoyBites oven-baked embutido (ground pork, not beef — cut boundary).
+  - **Group A (en/ur)** — "seekh kebab recipe oven baked 200°C minced beef Swasthi", "oven baked keema recipe minced beef Indian blogger 200C", "baked beef embutido 350F 160 degrees Filipino recipe". **Accepted (2027-01-02)**: Qashang, "Pakistani Seekh Kebab (Ground Beef Skewers)", Chili to Choc, https://www.chilitochoc.com/baked-seekh-kabab (published 20 February 2019, updated 9 January 2025; 500 g mince beef; bake at 220 °C for 20–30 minutes, rotate and brush with oil halfway; no internal temperature) — named author, quantities and numbered steps, Group A; stored as record 5 (non-numeric comparator). **Rejected**: The Sassy Foodie beef seekh kebab (broiler, not oven bake — method boundary), Untold Recipes by Nosheen (par-bake then broil — method boundary), BBC Food seekh kebabs (lamb mince), PinoyBites oven-baked embutido (ground pork, not beef — cut boundary).
   - **Italian (it)** — "polpette al forno ricetta temperatura interna 70 gradi". **Negative**: Italian polpette al forno pages were found with named authors (Sonia Peronaci, https://www.soniaperonaci.it/polpette-al-forno, 29 February 2024; GialloZafferano; cookist; robadadonne) but none states an internal temperature — they give 180–220 °C and 15–40 minutes only, and most mix beef with sausage. Logged as an open lead for a numeric Group B Italian record.
-- **Open gaps in this leaf**: (1) no Group A record — the Pakistani oven-baked seekh kebab named above is the ready lead; (2) the Arabic record is non-numeric, so the 70–71 °C band rests on three Western sources only; (3) no Italian, Greek, Japanese, Chinese, African, Caribbean or Persian oven-bake recipe yet; (4) the Swedish and German records use blended or optionally blended mince and both state Celsius only, so no independent Fahrenheit figure exists outside the American record; (5) the grill leaf's record 2 (A Cedar Spoon) already carried an oven route (425 °F, 15–18 minutes, 160 °F) that belongs to this leaf — it is cited in the consensus above and the grill leaf's open gap can be closed on that point.
+- **Open gaps in this leaf**: (1) the Group A record (Qashang, Pakistani oven-baked seekh kebab) is non-numeric, so Group A has no numeric figure yet; (2) the Arabic record is non-numeric, so the 70–71 °C band rests on three Western sources only; (3) no Italian, Greek, Japanese, Chinese, African, Caribbean or Persian oven-bake recipe yet; (4) the Swedish and German records use blended or optionally blended mince and both state Celsius only, so no independent Fahrenheit figure exists outside the American record; (5) the grill leaf's record 2 (A Cedar Spoon) already carried an oven route (425 °F, 15–18 minutes, 160 °F) that belongs to this leaf — it is cited in the consensus above and the grill leaf's open gap can be closed on that point.
 
 ## Tree position
 
@@ -258,4 +304,4 @@ Oven baking turns ground beef into a bound, shaped mass — a meatloaf, a tray o
 | File | `ground_beef-oven_bake.md` |
 | Full path | `www/recipes/beef/ground/ground_beef-oven_bake.md` |
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-17T14:30:00Z. 4 records (3 numeric, 1 non-numeric); `## Cut profile`, `## Styckesprofil`, `## Source recipes`, `## Temperature consensus` (numeric-only, with `### Non-numeric comparators`), `## What makes this method special`, `## Summary`, `## Collection status and search log`, `## Tree position`; every record has provenance, quantities, numbered steps, probe step, bolded pull and serving lines and a closing `---`; frontmatter sets `method: oven_bake` and `culinary_groups: [B, C, D]`, aligning with the cut and sibling leaves (`rest_time_min: 2`, `rest_time_max: 5`, `carryover_temp_c: 2`).
+> ✅ **CONFORMS TO TOR** — Verified 2027-01-02T12:00:00Z. 5 records (3 numeric, 2 non-numeric); `## Cut profile`, `## Styckesprofil`, `## Source recipes`, `## Temperature consensus` (numeric-only, with `### Non-numeric comparators`), `## What makes this method special`, `## Summary`, `## Collection status and search log`, `## Tree position`; every record has provenance, quantities, numbered steps, probe step, bolded pull and serving lines and a closing `---`; frontmatter sets `method: oven_bake` and `culinary_groups: [A, B, C, D]`, aligning with the cut and sibling leaves (`rest_time_min: 2`, `rest_time_max: 5`, `carryover_temp_c: 2`).
