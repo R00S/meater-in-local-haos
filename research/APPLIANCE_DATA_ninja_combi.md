@@ -205,7 +205,7 @@ Status key: `CONFIRMED` = matches manual/guide; `CONTRADICTED` = manual/guide sa
 | Recipes 1004 `Combi-Roast Whole Chicken`, 1005 `Combi-Roast Pork Loin` | **CONTRADICTED** | Use non-existent mode Combi-Roast and middle tray. |
 | Recipes using `CONVECTION` mode (1003, 1004, 1005, 1028, 1029, 1030, 1032) | **CONTRADICTED** (mode name) | Manual function is `BAKE`, not `CONVECTION` (`EU-PHOTO`, `UK-IB`). |
 | Recipes using `TrayPosition.UPPER` (1010, 1011) or `MIDDLE` (1003-1006, 1008, 1010, 1011, 1017, 1023-1026) | **CONTRADICTED** (tray naming) | Manual has Level 1 and Level 2 only; UPPER/MIDDLE/LOWER are not manual names (`UK-IB` p6). |
-| Recipes 1018-1030 attributed to "Ninja Combi User Manual" pages | **UNKNOWN / partly CONTRADICTED** | The US Inspiration Guide pages differ (e.g. loaded deep-dish pizza uses 400 °F/204 °C and no Proof phase in `US-IG` p54-55; code adds Proof 40 min). Verify each recipe against its cited page before use. |
+| Recipes 1018-1031 attributed to "Ninja Combi User Manual" pages | **CHECKED 2027-01-02; many were CONTRADICTED** | Several recipes did not match the manual/guide (for example quiche was Combi Bake 177 °C 25 min, but the UK guide says Combi Meals 175 °C 30 min). All 32 recipes were checked and fixed or marked; see section 9. |
 | Converted Speedi recipes 2001-2005 | **UNKNOWN** | Generated from Speedi recipes, not from Ninja Combi manual. Conversion names (`Combi-Meal`, `Combi-Crisp`) differ from panel words. |
 
 ### 5.3 Existing Ninja Combi recipe list in `ninja_combi_data.py`
@@ -308,3 +308,52 @@ All read on **2026-12-30**.
 - **Decision 5 (Crisper Plate level): explained in section 7.1 and below.** Both cases are valid: Crisper Tray inside the pan is Level 1; food on Bake Tray above the water pan is Level 2. The manual is not explicit for every Crisper Tray variant, so this stays an UNKNOWN.
 - **Decision 6 (Prove): `PROVE`.** Used as the KCE function name. The UK booklet page 9 `PROOF` text remains noted as a manual wording conflict.
 - **Decision 7 (copyright check): do not add the EU manual PDF to the public repo without permission.** The manuals read carry SharkNinja copyright notices (UK booklet `© 2024 SharkNinja Operating LLC`, India booklet `© 2025 SharkNinja Operating LLC`, US guide `© 2023 SharkNinja`). The repo BSD license covers code only, not third-party manuals. Existing tracked third-party PDFs are `docs/SFP700Series_IG_QSG_REV_Mv4.pdf` and `docs/delongi_multifry.pdf`; the EU manual was not added. Keep manual links in the sources list and, if needed, keep the PDF local only until SharkNinja permission is confirmed.
+
+## 9. Recipe check (2027-01-02)
+
+All 32 built-in recipes (IDs 1001-1032) in `ninja_combi_data.py` were checked against two official sources:
+
+- `UK-IG`: UK `SFP700 Series` Inspiration Guide, `SFP700UK_IG_QSG_MP_240321_Mv1`, © 2024 SharkNinja, 12-function SFP700UK (functions Grill, Prove, no Pizza). Read from `https://www.hbh-woolacotts.co.uk/rpfiles/SFP700UK-QS.pdf` on 2027-01-02. PDF not added to the repo.
+- `EU-RB`: official EU recipe book for SFP700EU, 12-function, SharkNinja France, 2024. Read from `https://res.cloudinary.com/sharkninja/image/upload/v1728406400/France/Ninja/Products/SFP700EU/Livret%20de%20recettes/Livre_de_recettes_Ninja_-_Combi_SFP700EU_1.pdf` on 2027-01-02. PDF not added to the repo.
+- `US-IG`: US `docs/SFP700Series_IG_QSG_REV_Mv4.pdf` (2023), used only where the UK guide has no same recipe (US recipe mapped to EU/UK names).
+
+Result: 21 recipes verified against a Ninja source; 11 recipes are not official Ninja recipes and are marked `verified=False` with an `UNVERIFIED` note. Each recipe now has `verified` (bool) and `source` (text) fields.
+
+Main fixes: Combi Crisp recipes now use one Combi Crisp phase (not Steam + Air Fry phases); Steam, Sear/Sauté, Slow Cook, Rice/Pasta and Grill phases no longer show a made-up °C value; Slow Cook uses HI/LO only; EU/UK temperatures use the UK guide values (for example Quiche is Combi Meals 175°C 30 min, not Combi Bake 177°C 25 min; Focaccia Combi Crisp is 175°C; Cheesecake is 175°C 10 min; Mac & Cheese is 200°C 20 min; Deep-Dish Pizza uses BAKE 205°C because the EU/UK model has no PIZZA function); recipe 1019 is the official UK Sweet & Sour Prawns with "Fried" Rice.
+
+| ID | Name | Result | Source |
+| --- | --- | --- | --- |
+| 1001 | Combi Crisp Chicken Thighs | Fixed (205°C, 12-15 min, Bake Tray L2, 240 ml water) | `UK-IG` p36 |
+| 1002 | Combi Crisp Root Vegetables | Fixed (205°C, 20 min, Bake Tray L2, 120 ml water) | `UK-IG` p34-35 |
+| 1003 | Combi Bake Artisan Bread | Fixed (Combi Bake 180°C, 20 min, 500 ml water) | `EU-RB` p97 |
+| 1004 | Combi Crisp Whole Chicken | Fixed (200°C, 35-40 min, 2-2.3 kg, 240 ml water) | `UK-IG` p30, p36 |
+| 1005 | Combi Crisp Pork Loin | UNVERIFIED (no official recipe; 180°C 45 min) | none |
+| 1006 | Combi Meals: Salmon with Vegetables and Rice | Fixed (Combi Meals 175°C, 15 min; broccoli last 5-7 min) | `UK-IG` p13 |
+| 1007 | Air Fryer Chicken Wings | Fixed (200°C, 24-28 min, flip halfway; add 5 min preheat) | `UK-IG` p58; UK booklet p10 |
+| 1008 | Steam Broccoli and Carrots | UNVERIFIED time; Steam has no temperature setting | none |
+| 1009 | Oven-Seared Ribeye Steak | UNVERIFIED time; Sear/Sauté has no °C or time setting | none |
+| 1010 | Grilled Vegetable Platter | UNVERIFIED; Grill temperature range not printed | none |
+| 1011 | Grilled Lamb Chops | UNVERIFIED; Grill temperature range not printed | none |
+| 1012 | Perfect Japanese Rice | UNVERIFIED time; RICE is automatic; ratio fixed | `UK-IG` p16 (ratio only) |
+| 1013 | One-Pot Pasta Primavera | UNVERIFIED time; PASTA is automatic | none |
+| 1014 | Slow-Cooked Beef Stew | UNVERIFIED; Slow Cook HI, 5 h (no °C) | none |
+| 1015 | Slow-Cooked Pulled Pork | UNVERIFIED; Slow Cook HI, 6 h (no °C) | none |
+| 1016 | Combi Crisp Roasted Potatoes | Fixed (205°C, 15-20 min, 120 ml water) | `UK-IG` p34 |
+| 1017 | Soft Dinner Rolls | UNVERIFIED; Prove 35°C, Bake 180°C are in range | none |
+| 1018 | Spinach & Cheddar Quiche with Garlic Baby Potatoes | Fixed (Combi Meals 175°C, 30 min; rewritten to UK recipe) | `UK-IG` p22 |
+| 1019 | Sweet & Sour Prawns with "Fried" Rice | Fixed (rewritten to UK recipe; Combi Meals 175°C, 15 min) | `UK-IG` p24 |
+| 1020 | Bacon-Wrapped Pork Chops with Brussels Sprouts & Couscous | Fixed (Combi Meals 175°C, 22 min; probe target 70°C) | `US-IG` p25 |
+| 1021 | Beef Roast with Root Vegetables & Red Wine Pan Sauce | Checked (Combi Crisp 182°C, 65 min; steam about 6 min) | `US-IG` p28-29 |
+| 1022 | Garlic & Herb Focaccia | Fixed (Prove 35°C 40 min; Combi Crisp 175°C 20 min) | `UK-IG` p30 |
+| 1023 | Twice-Baked Loaded Potatoes | Fixed (Combi Crisp 205°C 30 min, 400 ml water; Grill 10 min) | `UK-IG` p31 |
+| 1024 | Flakey Chocolate Croissants | Fixed (Combi Bake 180°C, 12 min) | `UK-IG` p42 |
+| 1025 | Apple Tart | Checked (Combi Bake 177°C, 17 min); UK guide has Apple Cake instead | `US-IG` p44 |
+| 1026 | Chocolate Cheesecake | Fixed (Combi Bake 175°C, 10 min; 180 ml water) | `UK-IG` p45 |
+| 1027 | Crispy Parmesan Brussels Sprouts | Fixed (Air Fry 200°C, 5 min preheat + 15 min cook) | `US-IG` p50; `UK-IG` p58 |
+| 1028 | Chicken Pot "Pie" with Biscuits | Fixed (Sear/Sauté HI, then Bake 175°C, 12 min) | `US-IG` p53 |
+| 1029 | Classic Mac & Cheese Bake | Fixed (Bake 200°C, 20 min; Grill 4 min; UK quantities) | `UK-IG` p51 |
+| 1030 | Loaded Deep-Dish Pizza | Fixed (Prove 35°C 40 min; Bake 205°C, 18 min; no PIZZA on EU/UK) | `UK-IG` p54 |
+| 1031 | Slow-Cooked Bolognese Sauce | Fixed (Sear/Sauté HI, then Slow Cook HI 4 h; UK quantities) | `UK-IG` p63 |
+| 1032 | Kåldolmar (Swedish Cabbage Rolls) | UNVERIFIED (home recipe; Steam has no temperature setting) | none |
+
+Converted recipes 2001-2005 were not changed; they stay unverified.

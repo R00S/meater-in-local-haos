@@ -39,7 +39,9 @@ Quick reference for the EU/UK **12-function** Ninja Combi SFP700EU / SFP700UK in
 ## Recipes in KCE
 
 - 32 built-in recipes (IDs 1001-1032) plus 5 converted recipes (IDs 2001-2005).
-- These are legacy adaptations, not official Ninja recipes. Their times, temperatures and quantities are not verified.
+- Each recipe has a `verified` flag and a `source` field.
+- 21 recipes were checked and fixed against the UK Inspiration Guide and the EU recipe book. 11 recipes are not official Ninja recipes and are marked `UNVERIFIED`.
+- The 5 converted recipes (IDs 2001-2005) are still unverified legacy adaptations.
 - The recipe data uses the 12 EU/UK functions and Level 1 / Level 2 only.
 
 ## Example usage

@@ -216,6 +216,8 @@ def get_recipe_summary(recipe: NinjaCombiRecipe) -> dict:
         "needs_water_in_pan": needs_water_in_pan(recipe.mode),
         "tray_position": recipe.tray_position.name,
         "num_phases": len(recipe.phases),
+        "verified": recipe.verified,
+        "source": recipe.source,
     }
 
 

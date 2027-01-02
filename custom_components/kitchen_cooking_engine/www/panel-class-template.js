@@ -2014,7 +2014,9 @@ class KitchenCookingPanel extends LitElement {
                 <strong>${this._t('ninja.phase')} ${idx + 1}:</strong> ${phase.description}<br>
                 ${phase.mode === 'steam'
                   ? html`♨️ ${this._t('ninja.steam_no_temp')}<br>`
-                  : html`🌡️ ${phase.temperature_c}°C (${phase.temperature_f}°F)<br>`}
+                  : phase.temperature_c != null
+                    ? html`🌡️ ${phase.temperature_c}°C (${phase.temperature_f}°F)<br>`
+                    : ''}
                 ⏱️ ${phase.duration_minutes} ${this._t('common.minutes')}<br>
                 ${phase.steam_enabled ? this._t('ninja.steam_enabled') : ''}
               </div>

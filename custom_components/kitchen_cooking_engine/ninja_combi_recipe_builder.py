@@ -1924,8 +1924,11 @@ def modify_recipe_ingredient(
             output.append(f"\n**Phase {i}: {phase.description}**")
             
             # Use adjusted temp if available, otherwise original
-            phase_temp = new_temp_f if new_temp_f and i == len(original.phases) else phase.temperature_f
-            output.append(f"- Temperature: {phase_temp}°F ({phase.temperature_c}°C)")
+            if phase.temperature_f is None:
+                output.append("- Temperature: no temperature setting")
+            else:
+                phase_temp = new_temp_f if new_temp_f and i == len(original.phases) else phase.temperature_f
+                output.append(f"- Temperature: {phase_temp}°F ({phase.temperature_c}°C)")
             output.append(f"- Duration: {phase.duration_minutes} minutes")
             if phase.steam_enabled:
                 output.append(f"- Steam: Enabled")

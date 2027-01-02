@@ -118,6 +118,8 @@ def recipe_to_js(recipe):
         "difficulty": recipe.difficulty,
         "tips": recipe.tips,
         "notes": recipe.notes,
+        "verified": recipe.verified,
+        "source": recipe.source,
     }
     
     if recipe.target_temp_c:

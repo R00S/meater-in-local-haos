@@ -90,11 +90,18 @@ The manuals do not list a probe or state MEATER compatibility. An external probe
 
 ## Recipes in KCE
 
-`ninja_combi_data.py` has 32 built-in recipes (IDs 1001-1032) and 5 converted recipes (IDs 2001-2005). These are legacy adaptations, not official Ninja recipes. Their mode, tray and temperature ranges are aligned with the manual where known, but times, temperatures and quantities are not verified. Check each recipe against the manual or a reliable source before use.
+`ninja_combi_data.py` has 32 built-in recipes (IDs 1001-1032) and 5 converted recipes (IDs 2001-2005). The 32 recipes were checked on 2027-01-02 against the UK Inspiration Guide (2024) and the official EU recipe book (2024).
+
+- Each recipe has a `verified` flag and a `source` field.
+- `verified=True` means the mode, time, temperature and key steps match a Ninja source. Ingredient quantities can be adapted.
+- `verified=False` recipes are not official Ninja recipes. Their note starts with `UNVERIFIED`. Check them before use.
+- The 5 converted recipes (IDs 2001-2005) are still unverified legacy adaptations.
 
 ## Sources
 
 - UK SFP700 Series Instruction booklet, `SFP700UK_Series_IB_MP_240301_Mv1` (2024)
+- UK Inspiration Guide `SFP700UK_IG_QSG_MP_240321_Mv1` (2024)
+- Official EU SFP700EU recipe book (2024)
 - US SFP700 Series Inspiration Guide, `docs/SFP700Series_IG_QSG_REV_Mv4.pdf` (2023)
 - EU SFP700EU panel photo and SharkNinja EU product pages
 - Full source list: [research/APPLIANCE_DATA_ninja_combi.md](../research/APPLIANCE_DATA_ninja_combi.md)
