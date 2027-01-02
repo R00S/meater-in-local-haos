@@ -9,6 +9,7 @@ meat: root_vegetables
 cut_type: Root Vegetables
 methods:
 - air_fryer
+- grill
 - oven_bake
 - oven_roast
 - pressure_cooker
@@ -30,7 +31,7 @@ doneness:
   max_c: 175
   max_f: 350
   usda_safe: true
-cooking_methods_researched: 0 # Sweep open: steam, grill and boil have no leaf yet; pressure_cooker added 2026-12-29.
+cooking_methods_researched: 0 # Sweep open: steam and boil have no leaf yet; grill and pressure_cooker added.
 quality_assessed: 2026-04-26
 rest_time_min: 0
 rest_time_max: 5
@@ -52,6 +53,7 @@ Sötpotatisen är inte släkt med potatisen utan en vindeväxt från varmare lä
 | Method | Leaf file | Status |
 |--------|-----------|--------|
 | Air Fryer | `roasted_sweet_potato-air_fryer.md` | 6 sources (US, DK, UA, KR) - groups A, B, 0 numeric |
+| Grill | `roasted_sweet_potato-grill.md` | 4 sources (JP, US, TR, SE) - groups A, B, C, D, 0 numeric |
 | Oven Bake | `roasted_sweet_potato-oven_bake.md` | 5 sources (JP, KR, MX, MA, DK) - groups A, B, C, D, 4 numeric (consensus opened) |
 | Oven Roast | `roasted_sweet_potato-oven_roast.md` | 6 sources (IL, MA, IN, SE, IT, TR) - groups A, B, C, D, 4 numeric (consensus opened) |
 | Pressure Cooker | `roasted_sweet_potato-pressure_cooker.md` | 4 sources (JP, KR, US, IN) - groups A, B, 0 numeric |
@@ -72,27 +74,28 @@ Sötpotatisen är inte släkt med potatisen utan en vindeväxt från varmare lä
 
 ## Summary
 
-- **Records:** 21 in **4** method leaves - `air_fryer` 6, `oven_bake` 5, `oven_roast` 6, `pressure_cooker` 4.
-- **Leaves:** 4; `methods:` lists `air_fryer`, `oven_bake`, `oven_roast` and `pressure_cooker`. `cooking_methods_researched: 0` because the method sweep is open.
-- **Culinary groups present:** **A, B, C, D** in the cut file. `air_fryer` covers A and B; `oven_bake` covers A, B, C and D; `oven_roast` covers A, B, C and D; `pressure_cooker` covers A and B.
-- **Numeric sources:** 8 in total, all book citations: `oven_bake` 4 and `oven_roast` 4. `air_fryer` and `pressure_cooker` have 0 numeric sources. Only `oven_bake` and `oven_roast` open a `## Temperature consensus`; `air_fryer` and `pressure_cooker` stay on comparator or evidence tables.
-- **Negative searches:** logged in each leaf. The 2026-12-29 pass added one Korean air-fryer record, one Danish oven-bake record, one Italian and one Turkish oven-roast record, and a new pressure_cooker leaf on four fetched recipes. No qualifying Group C or D air-fryer sweet potato recipe was found; the steam sweep found Japanese and Korean sources but not a four-tradition set.
+- **Records:** 25 in **5** method leaves - `air_fryer` 6, `grill` 4, `oven_bake` 5, `oven_roast` 6, `pressure_cooker` 4.
+- **Leaves:** 5; `methods:` lists `air_fryer`, `grill`, `oven_bake`, `oven_roast` and `pressure_cooker`. `cooking_methods_researched: 0` because the method sweep is open.
+- **Culinary groups present:** **A, B, C, D** in the cut file. `air_fryer` covers A and B; `grill` covers A, B, C and D; `oven_bake` covers A, B, C and D; `oven_roast` covers A, B, C and D; `pressure_cooker` covers A and B.
+- **Numeric sources:** 8 in total, all book citations: `oven_bake` 4 and `oven_roast` 4. `air_fryer`, `grill` and `pressure_cooker` have 0 numeric sources. Only `oven_bake` and `oven_roast` open a `## Temperature consensus`; the others stay on comparator or evidence tables.
+- **Negative searches:** logged in each leaf. The 2026-12-29 pass added one Korean air-fryer record, one Danish oven-bake record, one Italian and one Turkish oven-roast record, and a new pressure_cooker leaf on four fetched recipes. The 2027-01-02 pass added the grill leaf on four fetched recipes (Japanese, American, Turkish, Swedish; Groups A–D, 0 numeric). No qualifying Group C or D air-fryer sweet potato recipe was found; the steam sweep found Japanese and Korean sources but not a four-tradition set.
 
 ## Collection status
 
 | Field | Value |
 |-------|-------|
-| Records | 21 (8 numeric, all book citations; 13 non-numeric) |
-| Method leaves | 4 (`air_fryer`, `oven_bake`, `oven_roast`, `pressure_cooker`) |
-| Culinary groups | cut `[A, B, C, D]`; `air_fryer` [A, B]; `oven_bake` [A, B, C, D]; `oven_roast` [A, B, C, D]; `pressure_cooker` [A, B] |
-| Numeric sources | 8 (`oven_bake` 4, `oven_roast` 4); `air_fryer` 0; `pressure_cooker` 0 |
+| Records | 25 (8 numeric, all book citations; 17 non-numeric) |
+| Method leaves | 5 (`air_fryer`, `grill`, `oven_bake`, `oven_roast`, `pressure_cooker`) |
+| Culinary groups | cut `[A, B, C, D]`; `air_fryer` [A, B]; `grill` [A, B, C, D]; `oven_bake` [A, B, C, D]; `oven_roast` [A, B, C, D]; `pressure_cooker` [A, B] |
+| Numeric sources | 8 (`oven_bake` 4, `oven_roast` 4); `air_fryer` 0; `grill` 0; `pressure_cooker` 0 |
 | `cooking_methods_researched` | 0 - method sweep open |
-| Leaf warning marker | `air_fryer` and `pressure_cooker` carry `ANALYSIS GATE NOT MET`; `oven_bake` and `oven_roast` carry `CONFORMS TO TOR` |
+| Leaf warning marker | `air_fryer`, `grill` and `pressure_cooker` carry `ANALYSIS GATE NOT MET`; `oven_bake` and `oven_roast` carry `CONFORMS TO TOR` |
 
 ## Open gaps
 
 - `air_fryer` has 6 records covering Groups A and B; Groups C and D are missing and all sources state no internal temperature, so the consensus table stays closed.
 - `oven_bake` has 5 records covering Groups A, B, C and D; 4 numeric book citations all state 96-98 °C, and the fetched Danish record states no internal temperature.
 - `oven_roast` has 6 records covering Groups A, B, C and D; 4 numeric book citations all state 90-95 °C, and the two fetched records state no internal temperature.
+- `grill` has 4 records covering Groups A, B, C and D; none states an internal temperature, so the consensus table stays closed.
 - `pressure_cooker` has 4 records covering Groups A and B; none states an internal temperature, so the consensus table stays closed.
-- Method sweep is open: `pressure_cooker` was added 2026-12-29. `steam` has fetched Japanese and Korean candidates but not a four-tradition set; `grill` and `boil` have no confirmed leaf source yet. `cooking_methods_researched` stays 0.
+- Method sweep is open: `pressure_cooker` was added 2026-12-29 and `grill` was added 2027-01-02. `steam` has fetched Japanese and Korean candidates but not a four-tradition set; `boil` has no confirmed leaf source yet. `cooking_methods_researched` stays 0.
