@@ -439,3 +439,45 @@ My primary task is to improve the cut files that have waited longest since their
 | ground_beef new fetched record URLs | 0 | 3 (oven_bake 1, pan_fry 1, smoker 1) |
 | ground_beef cooking_methods_researched | 0 | 0 (sweep open; 5 leads searched, each under the 4-tradition gate) |
 | Reviewer rounds | 0 | 3 (round 1 withheld 7 items, round 2 withheld 2 mechanical items, round 3 sign-off 0 items) |
+
+## 2027-01-02 (meatloaf)
+
+## Session start
+
+### Output 1 - Culinary group definitions (verbatim from `RECIPE_COLLECTION_TOR.md`)
+
+|-----------|---------|
+| **Culinary Group A** | South Asian, Southeast Asian, East Asian, Mongolian (e.g. Japanese, Chinese, Korean, Thai, Vietnamese, Bengali, Ceylon, Indian, Indonesian, Filipino) |
+| **Culinary Group B** | North American, Western/Southern/Central European, Australasian (e.g. American, British, French, German, Italian, Spanish, Australian, Greek) |
+| **Culinary Group C** | African, Caribbean (with African diaspora influence), Arabic, Levant, Persian/Iranian, non-western Pacific Islands (e.g. Nigerian, Ethiopian, Moroccan, Egyptian, Lebanese, Caribbean, Creole, Turkish) |
+| **Culinary Group D** | Scandinavian, Baltic, Slavic, Estern europe, Russia, Ukraine, Caucasus region, Kazakstan, Siberia, Sami, Inuit (e.g. Swedish, Norwegian, Danish, Finnish, Icelandic, Russian, Polish, Georgian, Latvian, Lithuanian, Estonian, Sami, Inuit) |
+
+### Output 2 - Analysis gate rule (verbatim from `RECIPE_ANALYSIS_TOR.md`)
+
+> Analysis begins only after the collection phase (4–6 fully saved source recipes per leaf) is complete. Drawing conclusions from a leaf with incomplete source recipes produces invalid data.
+
+### Output 3 - Source integrity rule (verbatim from `SOURCE_SURVEY.md`)
+
+> The rule in this project is: **do not write content you cannot cite to a real URL or a real published book**. Training-data recall of "what a recipe roughly contains" is not an acceptable source. Use web_fetch to verify you can actually read the content.
+
+### Output 4 - My understanding of this file
+
+My primary task is to improve the cut files that have waited longest since their last update, oldest first by `scripts/oldest_cuts.py`, with real fetched sources: research cooking methods across culinary traditions, create and improve the cut-method leaf files (four is a floor, not a target), and update the cut file summary, counts, groups and open gaps. This is not a race: quality comes before speed, a small improvement counts, hard files are not abandoned, and I use as much time and as many checks as the data needs. After the requested cut is complete I close it and leave it uncommitted as the user asked; CHORES.md is not part of this request (no version bump). In this stint the user asked for one cut.
+
+- Orchestrator (Buffy): Selected meatloaf as the oldest-waiting cut (scripts/oldest_cuts.py, 2026-12-17, tie broken by path). Normal mode: fresh Planner wrote /tmp/meatloaf-plan.md (5 tasks). Run started 2027-01-02.
+- Orchestrator (Buffy), 2027-01-02 pass: Normal mode for the Planner (wrote /tmp/meatloaf-plan.md, 5 tasks); role subagent tools were unavailable for the Researcher and Reviewer, so the Top agent did the plan research directly and no independent Reviewer round ran. A self-check by the Top agent found 0 issues. Temporary plan deleted.
+- Orchestrator (Buffy), 2027-01-02 review: This earlier sentence is superseded as history. Rounds 1 and 2 of the review ran in separate fresh Reviewer chats today: round 1 was WITHHELD with 2 small mechanical items (`research/2027-01-02-meatloaf-cut-review.md`) and round 2 signed off with PASS, 0 items, both round 1 items closed (`research/2027-01-02-meatloaf-cut-review-2.md`).
+- Researcher work done in Top agent: closed the steam method lead by registering `steam` in `methods:` and writing `meatloaf-steam.md` (5 fetched records: Filipino Panlasang Pinoy and Saveur, Chinese A Dash of Soy, Vietnamese Diversivore, Indonesian ResepKoki; Groups A only; 4 numeric all at 71 °C / 160 °F, 1 non-numeric). Added oven_roast record 7 (ICA Swedish köttfärslimpa, Group D, numeric 72 °C). Logged 2027-01-02 negative searches in air_fryer, oven_roast, slow_cooker and smoker; searched sous_vide, pressure_cooker, grill and braise leads, each below the four-distinct-tradition gate. Added 3 language-index rows (Chinese, Vietnamese, Indonesian). `cooking_methods_researched` stays 0.
+- Recount: 30 records across 5 leaves (air_fryer 7, oven_roast 7, slow_cooker 6, smoker 5, steam 5). Numeric 27 (air_fryer 7, oven_roast 6, slow_cooker 5, smoker 5, steam 4); non-numeric 3. Culinary groups: cut [A, B, C, D]; air_fryer/slow_cooker [A, B], oven_roast [A, B, C, D], smoker [B], steam [A]. New fetched record URLs: 6 (oven_roast 1, steam 5). Language index rows: 13. Swedish profile check: 0 errors (5 pre-existing warnings). Tests: 253 passed, 1460 subtests passed. Working tree left uncommitted per user request.
+
+| Measure | Before | After |
+|---|---|---|
+| meatloaf records | 24 | 30 |
+| meatloaf leaves | 4 | 5 |
+| meatloaf numeric sources | 22 | 27 |
+| meatloaf non-numeric comparators | 2 | 3 |
+| meatloaf culinary_groups field | cut [] | cut [A, B, C, D]; steam [A] |
+| meatloaf language index rows | 10 | 13 |
+| meatloaf new fetched record URLs | 0 | 6 (oven_roast 1, steam 5) |
+| meatloaf cooking_methods_researched | 0 | 0 (sweep open; steam leaf closed, four leads below gate) |
+| Reviewer rounds | 0 | 2 (round 1 by a fresh Reviewer chat: WITHHELD on 2 small mechanical items, research/2027-01-02-meatloaf-cut-review.md; round 2 by a separate fresh Reviewer chat: PASS, 0 items, both round 1 items closed, research/2027-01-02-meatloaf-cut-review-2.md, 2027-01-02) |

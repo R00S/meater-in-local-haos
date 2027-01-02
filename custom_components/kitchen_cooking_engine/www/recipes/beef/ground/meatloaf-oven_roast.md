@@ -250,6 +250,33 @@ follow Livsmedelsverket rather than USDA.
 
 ---
 
+### 7. Köttfärslimpa med gräddsås — ICA
+**Inspired by**: ICA, "Köttfärslimpa med gräddsås", ICA.se; https://www.ica.se/recept/kottfarslimpa-med-graddsas-723129 (published 27 November 2017; fetched 2027-01-02).
+**Tradition**: Swedish — **Culinary Group D**.
+**Serves**: 4 · **Cook**: about 25 min
+
+**Temperature guidance** (as the source states it):
+- "Sätt på ugnen på 225°C, över- och undervärme." (Set the oven to 225 °C, top and bottom heat.)
+- "Sätt in den mitt i ugnen tills limpornas innertemperatur är 72°C, ca 25 minuter." (Bake in the middle of the oven until the loaves' internal temperature is 72 °C, about 25 minutes.)
+- "Tillaga köttfärslimpan i ugn till en innertemperatur på 72°C." (Cook the meatloaf in the oven to an internal temperature of 72 °C.)
+- No rest time is stated.
+
+**Ingredients**
+- **Köttfärslimpa**: 1/2 dl breadcrumbs (ströbröd), 1 dl milk, 1 egg, 1 tbsp Dijon mustard, 1/2 tsp salt, 1 pinch pepper, ca 500 g blandfärs (beef-pork mince) or hushållsfärs
+- **Sauce**: 1/2 red onion, 1 tsp oil, 2 1/2 dl cooking cream, 1 dl milk, 1/2 tsp rosemary, 1 meat stock cube or equivalent fond, 1 tsp cornstarch, 1/2 pack fresh chives (about 20 g), 3 tomatoes
+
+**Method**
+1. Set the oven to 225 °C, top and bottom heat. Boil the potatoes for serving.
+2. Mix the breadcrumbs, milk, egg, mustard, salt and pepper; let swell for a few minutes.
+3. Mix the mince with the breadcrumb mixture. Divide into two parts and shape into two thin loaves (about 7 cm in diameter) in an oven-safe dish.
+4. Bake in the middle of the oven until the loaves reach **72 °C (162 °F)** internally, about 25 minutes.
+5. Meanwhile make the sauce: fry the chopped onion in oil, add cream, milk, rosemary and crumbled stock cube, whisk in cornstarch mixed with cold water and simmer about 3 minutes; season.
+6. Top with chopped chives and tomato pieces. Final serving temperature: **72 °C / 162 °F** (sliceable, classic Swedish home cooking).
+
+**What the source adds**: a fetched Swedish magazine/retail recipe with a numeric 72 °C centre target, and the leaf's second Group D record; it bakes two thin loaves at a high 225 °C oven in about 25 minutes.
+
+---
+
 ## Temperature consensus
 
 | Record | Tradition | Group | Stated pull | Stated serve |
@@ -260,8 +287,9 @@ follow Livsmedelsverket rather than USDA.
 | Garten, *Barefoot Contessa Back to Basics* | American | B | 68–70 °C | 72–74 °C |
 | Manalo, Kawaling Pinoy | Filipino | A | 71 °C (160 °F) | 71 °C (160 °F) |
 | Warren, Ozlem's Turkish Table | Turkish | C | not stated by source | not stated by source |
+| ICA, ica.se | Swedish | D | 72 °C | 72 °C |
 
-The leaf holds **six records, five of them numeric**; the range below rests on the five numeric ones only. The numeric pull band is **68–72 °C (155–162 °F)**, and the numeric final serving range is **71–77 °C (160–170 °F)**, widening at the plate because the four book records carry different carryover figures (5–7 °C) and the Filipino embutido serves at its pull temperature of 71 °C. All five numeric records' final serving ranges sit in the cut's `done` band (min 71 / target 71 / max 77 °C), and the pull end of ATK/Garten (68–70 °C) sits below the target by design before carryover; `recommended_doneness: done` remains the match. The Turkish dalyan köfte is non-numeric and is listed as a comparator, not counted in the range.
+The leaf holds **seven records, six of them numeric**; the range below rests on the six numeric ones only. The numeric pull band is **68–72 °C (155–162 °F)**, and the numeric final serving range is **71–77 °C (160–170 °F)**, widening at the plate because the four book records carry different carryover figures (5–7 °C), the Filipino embutido serves at its pull temperature of 71 °C and the ICA loaves serve at their pull 72 °C. All six numeric records' final serving ranges sit in the cut's `done` band (min 71 / target 71 / max 77 °C), and the pull end of ATK/Garten (68–70 °C) sits below the target by design before carryover; `recommended_doneness: done` remains the match. The Turkish dalyan köfte is non-numeric and is listed as a comparator, not counted in the range.
 
 ### Non-numeric comparators
 
@@ -269,7 +297,7 @@ The leaf holds **six records, five of them numeric**; the range below rests on t
 |---|---|---|---|
 | Turkish (Ozlem Warren) | Ozlem's Turkish Table, "Dalyan Köfte – Meatloaf with boiled eggs, peas and carrots" | "Bake in the preheated oven for 45-50 minutes, until lightly browned at top and the meat is cooked." | not stated by source |
 
-**Groups: A, B, C, D.** Six records across five traditions — American (two), Swedish, British, Filipino and Turkish. The numeric pull band is 68–72 °C and the plate range 71–77 °C; the Turkish dalyan köfte states no internal temperature, so it sits outside the numeric range.
+**Groups: A, B, C, D.** Seven records across five traditions — American (two), Swedish (two), British, Filipino and Turkish. The numeric pull band is 68–72 °C and the plate range 71–77 °C; the Turkish dalyan köfte states no internal temperature, so it sits outside the numeric range.
 
 **The disagreement worth keeping**: ATK and Garten both pull at 68–70 °C and both warn that going higher gives a
 chalky slice; Nigella pulls two degrees higher and says the Parmesan and sun-dried tomato hold the moisture that
@@ -277,7 +305,7 @@ makes it safe. The Filipino embutido probes at 160 °F (71 °C) and serves at th
 book range. The loaf, not the number, decides.
 
 **Caveat**: records 1–4 cite published books; their figures are as the earlier pass recorded them and were not
-re-verified against the printed pages in this pass. Records 5–6 were fetched on 2026-12-17.
+re-verified against the printed pages in this pass. Records 5–6 were fetched on 2026-12-17; record 7 was fetched on 2027-01-02.
 
 ## What makes this method special
 
@@ -289,12 +317,14 @@ An oven-roasted meatloaf is a browned, firm loaf with a set crust and a moist, s
 
 ## Collection status and search log
 
-- **Status**: 6 records (5 numeric, 1 non-numeric). Numeric gate cleared (≥3 numeric → `## Temperature consensus` opened). Groups present: **A, B, C, D**.
-- **Traditions in this leaf**: American (two book records, B), Swedish (book, D), British (book, B), Filipino (fetched, A), Turkish (fetched, C).
+- **Status**: 7 records (6 numeric, 1 non-numeric). Numeric gate cleared (≥3 numeric → `## Temperature consensus` opened). Groups present: **A, B, C, D**.
+- **Traditions in this leaf**: American (two book records, B), Swedish (one book and one fetched ICA record, D), British (book, B), Filipino (fetched, A), Turkish (fetched, C).
 - **Searches (2026-12-17, logged with language and terms)**:
   - **English / Filipino (en)** — "filipino embutido recipe baked meatloaf oven temperature", "embutido recipe Filipino style meatloaf", "Pork Embutido Filipino-style Meatloaf". **Accepted**: Lalaine Manalo, Kawaling Pinoy, "Pork Embutido (Filipino-style Meatloaf)" (named author, full quantities and steps, 375 °F, 160 °F centre). **Rejected/not stored**: Serious Eats, "Embutido (Filipino-Style Meatloaf)" by Yana Gilbuena (page fetch returned only partial ingredient text; not used), NYT Cooking, Bon Appétit, Epicurious, The Spruce Eats, Manila Spoon and Panlasang Pinoy embutido pages (returned in results but not needed once the leaf reached six records; the Kawaling Pinoy page was the complete named-author fetch).
   - **Turkish (tr)** — `dalyan köfte tarifi fırında iç malzeme havuç yumurta`, `site:nefisyemektarifleri.com dalyan köfte`, `site:yemek.com dalyan köfte`. **Accepted**: Ozlem Warren, Ozlem's Turkish Table, "Dalyan Köfte – Meatloaf with boiled eggs, peas and carrots" (named author, full quantities and numbered steps, oven 180 °C fan 45–50 min, no internal temperature). **Rejected/not stored**: yemek.com "Dalyan Köfte" (chef Yasemin Gürsürer; full recipe, 190 °C fan 45 + 15 min, no internal temperature), TahtaKepçe, Kevser'in Mutfağı, Gastromanya, Bidokunuş and Petit Gourmets dalyan köfte pages (not needed once the leaf reached six records; Ozlem Warren's page was selected for its English-language notes and explicit rest step).
-- **Open gaps in this leaf**: (1) Group C rests on one non-numeric Turkish record; no second Group C oven record; (2) Group D rests on one book record (Swedish) not re-verified in this pass; (3) records 1–4 are book citations without URLs or fetch dates; (4) the Turkish record states no internal temperature, so the leaf's numeric range still rests on five records.
+- **Searches (2027-01-02, logged with language and terms)**:
+  - **Swedish (sv)** — `köttfärslimpa recept innertemperatur 70 grader`, `ICA köttfärslimpa recept ugnstemperatur`, `Arla köttfärslimpa recept`. **Accepted**: ICA, "Köttfärslimpa med gräddsås" (named publication, full quantities and steps, 225 °C oven, 72 °C centre in about 25 min). **Rejected**: Arla and Coop köttfärslimpa and ICA's other köttfärslimpa pages (alternates; one ICA record was enough for this pass). **Negative for Group C**: searches for Turkish dalyan köfte and Persian/Arabic oven meatloaf returned the same non-numeric Ozlem Warren page and no numeric Group C oven meatloaf.
+- **Open gaps in this leaf**: (1) Group C rests on one non-numeric Turkish record; no second Group C oven record and no numeric Group C oven record; (2) Group D now has one book record and one fetched ICA record with a numeric 72 °C target; (3) records 1–4 are book citations without URLs or fetch dates; (4) the Turkish record states no internal temperature, so the leaf's numeric range rests on six records.
 
 ## Tree position
 
@@ -306,4 +336,4 @@ An oven-roasted meatloaf is a browned, firm loaf with a set crust and a moist, s
 | Method slug | `oven_roast` |
 | File | `meatloaf-oven_roast.md` |
 
-> ✅ **CONFORMS TO TOR** — Verified 2026-12-17. 6 records (5 numeric, 1 non-numeric); `## Cut profile`, `## Styckesprofil`, `## Source recipes`, `## Temperature consensus` (with non-numeric comparator block), `## What makes this method special`, `## Summary`, `## Collection status and search log`, `## Tree position`; every new record has URL, fetch date, tradition and group, quantities, numbered steps, probe step, bolded pull and serving lines, and closing `---`; `culinary_groups: [A, B, C, D]` matches the records.
+> ✅ **CONFORMS TO TOR** — Verified 2027-01-02. 7 records (6 numeric, 1 non-numeric); `## Cut profile`, `## Styckesprofil`, `## Source recipes`, `## Temperature consensus` (with non-numeric comparator block), `## What makes this method special`, `## Summary`, `## Collection status and search log`, `## Tree position`; every new record has URL, fetch date, tradition and group, quantities, numbered steps, probe step, bolded pull and serving lines, and closing `---`; `culinary_groups: [A, B, C, D]` matches the records.
