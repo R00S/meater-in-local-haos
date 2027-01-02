@@ -292,14 +292,14 @@ class CombiMealRecipe:
             output.append("")
         
         # Protein (top level)
-        output.append("Protein (Cook & Crisp Tray - Top):")
+        output.append("Protein (Bake Tray - Level 2):")
         output.append(f"• {self.protein.quantity}")
         output.append(f"• Seasoning")
         output.append("")
         
         # Crispy vegetables
         if self.crispy_veggies:
-            output.append("Additional Vegetables (Cook & Crisp Tray):")
+            output.append("Additional Vegetables (Bake Tray - Level 2):")
             for veggie in self.crispy_veggies:
                 output.append(f"• {veggie}")
             output.append("")
@@ -333,13 +333,13 @@ class CombiMealRecipe:
             output.append(f"3. Mix {veggie_list} with the {self.base.name.lower()}.")
             if self.crispy_veggies:
                 output.append(f"   (Alternatively vegetables can be cooked to tender in a foil packet")
-                output.append(f"   placed on the Cook & Crisp tray with the {self.protein.name.lower()})")
+                output.append(f"   placed on the Bake Tray at Level 2 with the {self.protein.name.lower()})")
             output.append("")
             
             # Tip: Crispy vegetables
             if self.crispy_veggies:
                 output.append(f"   💡 TIP: For extra crispy results, add vegetables directly to the")
-                output.append(f"   Cook & Crisp tray with the {self.protein.name.lower()}. Delicate vegetables")
+                output.append(f"   Bake Tray at Level 2 with the {self.protein.name.lower()}. Delicate vegetables")
                 output.append(f"   should be added for the remaining 5-7 minutes.")
                 output.append("")
             step_num = 4
@@ -359,8 +359,7 @@ class CombiMealRecipe:
         step_num += 1
         
         # Step: Place protein on tray
-        output.append(f"{step_num}. Place your {self.protein.name.lower()} on the Cook & Crisp tray in the")
-        output.append(f"   top position")
+        output.append(f"{step_num}. Place your {self.protein.name.lower()} on the Bake Tray at Level 2")
         output.append("")
         
         step_num += 1
@@ -936,9 +935,9 @@ def build_air_fry_recipe(ingredient: AirFryIngredient, use_meater_probe: bool = 
     if guide.use_probe and use_meater_probe and guide.probe_temp_c:
         output.append("4. Insert MEATER+ probe into thickest part")
     
-    output.append(f"5. Place on Crisper Plate in Combi Cooker Pan")
+    output.append(f"5. Place on Crisper Tray in Combi Cooker Pan")
     output.append("6. Slide into Level 1")
-    output.append("7. Close door and flip SmartSwitch to AIR FRY/STOVETOP")
+    output.append("7. Close door and flip SmartSwitch to AIR FRY/HOB")
     output.append("8. Select AIR FRY")
     output.append(f"9. Set temperature to {guide.temp_f}°F")
     output.append(f"10. Set time to {guide.cook_time_max} minutes (includes 5 min preheat)")
@@ -1065,7 +1064,7 @@ class CombiCrispGuide:
     use_probe: bool = False
     probe_temp_c: Optional[int] = None
     probe_temp_f: Optional[int] = None
-    accessory: str = "Combi Cooker Pan, Crisper Plate"
+    accessory: str = "Combi Cooker Pan, Crisper Tray"
     notes: str = ""
 
 
@@ -1627,7 +1626,7 @@ def build_combi_bake_recipe(
     
     output.append("\n## SETUP")
     if params.water_cups > 0:
-        output.append(f"1. Fill water tank with {params.water_cups} cups water")
+        output.append(f"1. Add {params.water_cups} cups water to the Combi Cooker Pan")
     else:
         output.append("1. No water needed for this recipe")
     output.append(f"2. Position tray in {params.tray_position} position")

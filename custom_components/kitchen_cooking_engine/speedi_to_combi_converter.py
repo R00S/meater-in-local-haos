@@ -7,18 +7,20 @@ Last Change: Added CET timestamp for HACS release
 This module converts recipes from the Ninja Speedi/Crispi format to Ninja Combi format,
 translating mode names, button labels, and cooking parameters.
 
-Mode Name Translation:
-- Speedi Meals → Combi-Meal
-- Steam Air Fry → Combi-Crisp  
-- Steam & Bake → Combi-Bake
+Mode Name Translation (EU/UK 12-function panel words):
+- Speedi Meals → Combi Meals
+- Steam Air Fry → Combi Crisp
+- Steam & Bake → Combi Bake
 - Steam → Steam
 - Air Fry → Air Fry
 - Slow Cook → Slow Cook
 
 Hardware Translation:
 - SmartSwitch: RAPID COOKER → SmartSwitch: COMBI COOKER
-- Cook & Crisp Tray → Crisper Tray (Lower Position)
-- Combi Cooker Pan → Combi Pan (Lower Position)
+- Cook & Crisp Tray → Crisper Tray (Level 1)
+- Combi Pan → Combi Cooker Pan (Level 1)
+
+Converted recipes 2001-2005 are unverified legacy adaptations.
 """
 
 from dataclasses import dataclass
@@ -39,22 +41,37 @@ SPEEDI_TO_COMBI_MODES = {
 
 # Terminology replacements for instructions
 SPEEDI_TO_COMBI_TERMS = {
-    "SPEEDI MEALS": "COMBI-MEAL",
-    "Speedi Meals": "Combi-Meal",
-    "speedi meals": "combi-meal",
-    "STEAM AIR FRY": "COMBI-CRISP",
-    "Steam Air Fry": "Combi-Crisp",
-    "steam air fry": "combi-crisp",
-    "STEAM & BAKE": "COMBI-BAKE",
-    "Steam & Bake": "Combi-Bake",
-    "steam & bake": "combi-bake",
+    "SPEEDI MEALS": "COMBI MEALS",
+    "Speedi Meals": "Combi Meals",
+    "speedi meals": "combi meals",
+    "COMBI-MEAL": "COMBI MEALS",
+    "Combi-Meal": "Combi Meals",
+    "combi-meal": "combi meals",
+    "STEAM AIR FRY": "COMBI CRISP",
+    "Steam Air Fry": "Combi Crisp",
+    "steam air fry": "combi crisp",
+    "STEAM & BAKE": "COMBI BAKE",
+    "Steam & Bake": "Combi Bake",
+    "steam & bake": "combi bake",
+    "COMBI-CRISP": "COMBI CRISP",
+    "Combi-Crisp": "Combi Crisp",
+    "combi-crisp": "combi crisp",
+    "COMBI-BAKE": "COMBI BAKE",
+    "Combi-Bake": "Combi Bake",
+    "combi-bake": "combi bake",
     "RAPID COOKER": "COMBI COOKER",
     "Rapid Cooker": "Combi Cooker",
     "rapid cooker": "combi cooker",
     "Cook & Crisp Tray": "Crisper Tray",
     "cook & crisp tray": "crisper tray",
-    "Combi Cooker Pan": "Combi Pan",
-    "combi cooker pan": "combi pan",
+    "Crisper Plate": "Crisper Tray",
+    "crisper plate": "crisper tray",
+    "Combi Cooker Pan": "Combi Cooker Pan",
+    "combi cooker pan": "Combi Cooker Pan",
+    "Combi Pan": "Combi Cooker Pan",
+    "combi pan": "Combi Cooker Pan",
+    "in the lower position": "at Level 1",
+    "lower position": "Level 1",
 }
 
 
@@ -120,14 +137,10 @@ def convert_speedi_recipe_to_combi(
     translated_notes = translate_speedi_text(notes)
     
     # Determine tray position based on mode
-    if combi_mode == NinjaCombiMode.COMBI_MEAL:
-        tray_position = TrayPosition.LOWER  # Multi-level cooking
-    elif combi_mode == NinjaCombiMode.COMBI_CRISP:
-        tray_position = TrayPosition.LOWER  # Crisper tray
-    elif combi_mode == NinjaCombiMode.COMBI_BAKE:
-        tray_position = TrayPosition.MIDDLE  # Even baking
+    if combi_mode in (NinjaCombiMode.COMBI_MEAL, NinjaCombiMode.COMBI_CRISP, NinjaCombiMode.COMBI_BAKE):
+        tray_position = TrayPosition.LEVEL_2  # Food on Bake Tray / accessory; water in pan at Level 1
     else:
-        tray_position = TrayPosition.MIDDLE  # Default
+        tray_position = TrayPosition.LEVEL_1  # Combi Cooker Pan
     
     # Create cooking phase
     # For Combi modes, assume steam phase first (typical pattern)

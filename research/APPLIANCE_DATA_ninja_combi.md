@@ -298,3 +298,13 @@ All read on **2026-12-30**.
 5. **Decide how to show Combi Crisp/Combi Bake level when the guide diagram and the step text differ** (Level 2 food accessory vs Crisper Plate in pan).
 6. **Check the UK `PROVE`/`PROOF` print on a real UK unit or corrected manual** before printing UK panel words.
 7. **Decide whether to add the EU instruction booklet PDF to `docs/`** so future notes can cite EU-manual page text directly.
+
+## 8. Decisions and changes (2027-01-02)
+
+- **Decision 1 (fix KCE data): done.** `ninja_combi_data.py` now has the 12 EU/UK functions only, Level 1 / Level 2 only, no water tank/steamer tray/drip tray, Crisper Tray naming, Prove naming, correct ranges and settings for the modes, and water in the Combi Cooker Pan. `appliances/ninja_combi.py`, `config_flow.py`, `ninja_combi_helper.py`, `ninja_combi_recipe_builder.py`, `speedi_to_combi_converter.py`, the panel template and the Ninja Combi docs were aligned. Recipes 1001-1032 and 2001-2005 remain legacy, unverified adaptations.
+- **Decision 2 (accessory name): Crisper Tray.** Used in KCE code and docs and in the cookbook machine facts. US `Crisper Plate` is noted only as the US name.
+- **Decision 3 (scope): 12-function EU/UK first.** KCE appliance data, config defaults and docs use the 12 EU/UK functions. US SFP701 additions are not exposed yet.
+- **Decision 4 (cookbook Level 3): removed.** `combi-cookbook/data/combi/ninja-combi-models.yaml` and the review `machine-facts.yaml` copies now list Level 1 and Level 2 only; Sear/Sauté note says Level 1 with door open. Air-side names changed to Grill and Prove for the 12-function scope; accessory name changed to crisper tray.
+- **Decision 5 (Crisper Plate level): explained in section 7.1 and below.** Both cases are valid: Crisper Tray inside the pan is Level 1; food on Bake Tray above the water pan is Level 2. The manual is not explicit for every Crisper Tray variant, so this stays an UNKNOWN.
+- **Decision 6 (Prove): `PROVE`.** Used as the KCE function name. The UK booklet page 9 `PROOF` text remains noted as a manual wording conflict.
+- **Decision 7 (copyright check): do not add the EU manual PDF to the public repo without permission.** The manuals read carry SharkNinja copyright notices (UK booklet `© 2024 SharkNinja Operating LLC`, India booklet `© 2025 SharkNinja Operating LLC`, US guide `© 2023 SharkNinja`). The repo BSD license covers code only, not third-party manuals. Existing tracked third-party PDFs are `docs/SFP700Series_IG_QSG_REV_Mv4.pdf` and `docs/delongi_multifry.pdf`; the EU manual was not added. Keep manual links in the sources list and, if needed, keep the PDF local only until SharkNinja permission is confirmed.

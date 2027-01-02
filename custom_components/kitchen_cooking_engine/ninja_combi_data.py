@@ -7,18 +7,22 @@ Last Change: Added frontend integration and recipe display in cooking panel
 This module contains cooking modes, recipes, and guidelines specific to the
 Ninja Combi (SFP700EU) multi-function oven.
 
-The Ninja Combi combines multiple cooking methods:
-- Convection oven
-- Air fryer
-- Steamer
-- Proving oven
-- Special combi modes (steam + another method)
+This file covers the EU/UK 12-function SFP700EU / SFP700UK first.
+Machine data comes from the Ninja Combi SFP700 Series manuals:
+- UK instruction booklet SFP700UK_Series_IB_MP_240301_Mv1 (2024)
+- US SFP700 Series Inspiration Guide SFP700Series_IG_QSG_REV_Mv4 (2023)
+- EU SFP700EU panel photo and SharkNinja EU product pages
+Facts are recorded in research/APPLIANCE_DATA_ninja_combi.md.
 
-DATA SOURCES:
-- Ninja Combi SFP700EU official manual and recipe book
-- Ninja Crispi recipes (compatible appliance)
-- Professional chef adaptations for combi cooking
-- Community-tested recipes
+The 12 EU/UK functions are: Combi Meals, Combi Crisp, Combi Bake, Steam,
+Rice/Pasta, Prove, Grill, Air Fry, Bake, Reheat, Slow Cook and Sear/Sauté.
+There are only two levels: Level 1 (Combi Cooker Pan) and Level 2 (Bake Tray).
+Water goes in the Combi Cooker Pan. There is no separate water tank.
+
+Recipes 1001-1032 and the converted recipes 2001-2005 are legacy recipe
+adaptations. Their mode, tray and temperature ranges are aligned with the
+manual where known, but their times, temperatures and ingredient quantities
+are NOT verified against an official Ninja recipe. Treat them as unverified.
 """
 
 from dataclasses import dataclass, field
@@ -27,34 +31,30 @@ from typing import Optional
 
 
 class NinjaCombiMode(Enum):
-    """Cooking modes available on the Ninja Combi SFP700EU."""
-    
-    # Standard modes (use existing recipes)
-    CONVECTION = "convection"
-    AIR_FRY = "air_fry"
-    STEAM = "steam"
-    PROVE = "prove"
-    
-    # Modified recipe modes
-    SEAR = "sear"
-    GRILL = "grill"
-    RICE_PASTA = "rice_pasta"
-    SLOW_COOK = "slow_cook"
-    
-    # Combi modes (signature features)
-    COMBI_CRISP = "combi_crisp"  # Steam + Air Fry
-    COMBI_BAKE = "combi_bake"    # Steam + Convection
-    COMBI_ROAST = "combi_roast"  # Steam + Roast
-    COMBI_MEAL = "combi_meal"    # Multi-tray cooking
+    """The 12 cooking functions on the EU/UK Ninja Combi SFP700EU / SFP700UK."""
+
+    # Combi Cooker functions
+    COMBI_MEAL = "combi_meal"     # Panel word: Combi Meals
+    COMBI_CRISP = "combi_crisp"   # Panel word: Combi Crisp
+    COMBI_BAKE = "combi_bake"     # Panel word: Combi Bake
+    STEAM = "steam"               # Panel word: Steam
+    RICE_PASTA = "rice_pasta"     # Panel word: Rice/Pasta
+    PROVE = "prove"               # Panel word: Prove
+
+    # Air Fry / Hob functions
+    GRILL = "grill"               # Panel word: Grill
+    AIR_FRY = "air_fry"           # Panel word: Air Fry
+    BAKE = "bake"                 # Panel word: Bake
+    REHEAT = "reheat"             # Panel word: Reheat
+    SLOW_COOK = "slow_cook"       # Panel word: Slow Cook
+    SEAR = "sear"                 # Panel word: Sear/Sauté
 
 
 class TrayPosition(Enum):
-    """Tray positions in the Ninja Combi oven."""
-    
-    UPPER = 3   # Direct high heat, close to top element
-    MIDDLE = 2  # Even heat distribution, most versatile
-    LOWER = 1   # Maximum air circulation, crisper tray
-    DRIP = 0    # Bottom drip tray (not for cooking)
+    """The two cooking levels in the Ninja Combi."""
+
+    LEVEL_1 = 1  # Combi Cooker Pan, bottom
+    LEVEL_2 = 2  # Bake Tray, top
 
 
 @dataclass
@@ -107,13 +107,13 @@ class NinjaCombiModeInfo:
     mode: NinjaCombiMode
     name: str
     description: str
-    typical_temp_range_c: tuple[int, int]
-    typical_temp_range_f: tuple[int, int]
+    typical_temp_range_c: Optional[tuple[int, int]]
+    typical_temp_range_f: Optional[tuple[int, int]]
     typical_tray_positions: list[TrayPosition]
     use_standard_recipes: bool  # True if can use existing recipes
     requires_adaptation: bool   # True if recipes need modification
     is_combi_mode: bool        # True for signature combi modes
-    water_tank_required: bool  # True if steam is involved
+    water_in_pan_required: bool  # True if water goes in the Combi Cooker Pan
     preheat_required: bool
     instructions: str
     best_for: list[str] = field(default_factory=list)
@@ -124,131 +124,131 @@ class NinjaCombiModeInfo:
 # ============================================================================
 
 NINJA_COMBI_MODES = {
-    NinjaCombiMode.CONVECTION: NinjaCombiModeInfo(
-        mode=NinjaCombiMode.CONVECTION,
-        name="Convection Oven",
-        description="Fan-assisted oven cooking, works like standard convection oven",
-        typical_temp_range_c=(150, 220),
-        typical_temp_range_f=(300, 428),
-        typical_tray_positions=[TrayPosition.MIDDLE],
-        use_standard_recipes=True,
-        requires_adaptation=False,
+    NinjaCombiMode.BAKE: NinjaCombiModeInfo(
+        mode=NinjaCombiMode.BAKE,
+        name="Bake",
+        description="Dry heat baking without steam",
+        typical_temp_range_c=(120, 210),
+        typical_temp_range_f=(248, 410),
+        typical_tray_positions=[TrayPosition.LEVEL_1, TrayPosition.LEVEL_2],
+        use_standard_recipes=False,
+        requires_adaptation=True,
         is_combi_mode=False,
-        water_tank_required=False,
+        water_in_pan_required=False,
         preheat_required=True,
-        instructions="Use any standard oven recipe. Reduce temp by 10-20°C from conventional oven recipes.",
-        best_for=["Roasting meats", "Baking", "General oven cooking", "Casseroles"],
+        instructions="Use the guide level and accessory. The unit preheats for 3 minutes before the timer starts. Time up to 4 hours.",
+        best_for=["Baking", "Roasting", "General oven cooking"],
     ),
     
     NinjaCombiMode.AIR_FRY: NinjaCombiModeInfo(
         mode=NinjaCombiMode.AIR_FRY,
-        name="Air Fryer",
-        description="Rapid hot air circulation for crispy results without oil",
-        typical_temp_range_c=(175, 200),
-        typical_temp_range_f=(347, 392),
-        typical_tray_positions=[TrayPosition.LOWER],
-        use_standard_recipes=True,
-        requires_adaptation=False,
+        name="Air Fry",
+        description="Rapid cyclonic air for crispy results without oil",
+        typical_temp_range_c=(150, 240),
+        typical_temp_range_f=(302, 464),
+        typical_tray_positions=[TrayPosition.LEVEL_1],
+        use_standard_recipes=False,
+        requires_adaptation=True,
         is_combi_mode=False,
-        water_tank_required=False,
-        preheat_required=False,
-        instructions="Use crisper tray for best air circulation. Don't overcrowd. Works exactly like standalone air fryers.",
+        water_in_pan_required=False,
+        preheat_required=True,
+        instructions="Put the Crisper Tray in the Combi Cooker Pan at Level 1. Add 5 minutes to the suggested cook time for preheat. Open the door to toss with silicone-tipped tongs.",
         best_for=["Fries", "Wings", "Crispy vegetables", "Frozen foods", "Breaded items"],
     ),
     
     NinjaCombiMode.STEAM: NinjaCombiModeInfo(
         mode=NinjaCombiMode.STEAM,
         name="Steam",
-        description="Pure steam cooking for healthy, moist results",
-        typical_temp_range_c=(100, 100),
-        typical_temp_range_f=(212, 212),
-        typical_tray_positions=[TrayPosition.MIDDLE],
-        use_standard_recipes=True,
-        requires_adaptation=False,
+        description="Steam from water in the Combi Cooker Pan",
+        typical_temp_range_c=None,
+        typical_temp_range_f=None,
+        typical_tray_positions=[TrayPosition.LEVEL_1],
+        use_standard_recipes=False,
+        requires_adaptation=True,
         is_combi_mode=False,
-        water_tank_required=True,
+        water_in_pan_required=True,
         preheat_required=False,
-        instructions="Fill water tank to indicated level. Use steamer tray. Can add herbs to water for flavor.",
-        best_for=["Vegetables", "Fish", "Dumplings", "Rice", "Seafood"],
+        instructions="Add water to the Combi Cooker Pan at Level 1. Put the Crisper Tray in the pan and food on top. There is no temperature adjustment. Time is 1 minute to 1 hour 15 minutes.",
+        best_for=["Vegetables", "Fish", "Dumplings", "Seafood"],
     ),
     
     NinjaCombiMode.PROVE: NinjaCombiModeInfo(
         mode=NinjaCombiMode.PROVE,
-        name="Proving",
+        name="Prove",
         description="Low-temperature environment for dough rising",
-        typical_temp_range_c=(30, 40),
-        typical_temp_range_f=(86, 104),
-        typical_tray_positions=[TrayPosition.MIDDLE],
-        use_standard_recipes=True,
-        requires_adaptation=False,
+        typical_temp_range_c=(20, 35),
+        typical_temp_range_f=(68, 95),
+        typical_tray_positions=[TrayPosition.LEVEL_1],
+        use_standard_recipes=False,
+        requires_adaptation=True,
         is_combi_mode=False,
-        water_tank_required=False,
+        water_in_pan_required=False,
         preheat_required=False,
-        instructions="Place dough in bowl on middle rack. Maintains consistent warm temperature.",
+        instructions="Put the Crisper Tray in the Combi Cooker Pan at Level 1. Put the dough on top. Set 20-35°C in 5°C steps and 15 minutes to 4 hours in 5-minute steps.",
         best_for=["Bread dough", "Pizza dough", "Pastry dough", "Yeast activation"],
     ),
     
     NinjaCombiMode.SEAR: NinjaCombiModeInfo(
         mode=NinjaCombiMode.SEAR,
         name="Sear/Sauté",
-        description="High-heat searing in oven-safe pan",
-        typical_temp_range_c=(230, 260),
-        typical_temp_range_f=(446, 500),
-        typical_tray_positions=[TrayPosition.LOWER],
+        description="Bottom heat in the Combi Cooker Pan with the door open",
+        typical_temp_range_c=None,
+        typical_temp_range_f=None,
+        typical_tray_positions=[TrayPosition.LEVEL_1],
         use_standard_recipes=False,
         requires_adaptation=True,
         is_combi_mode=False,
-        water_tank_required=False,
+        water_in_pan_required=False,
         preheat_required=True,
-        instructions="Use oven-safe pan on crisper tray. Preheat 5 minutes. Higher temp than stovetop, shorter time.",
+        instructions="Use the Combi Cooker Pan only at Level 1. Keep the door open at all times. Select Lo1 to Hi5; there is no time setting. Preheat 2-5 minutes. Auto off after 1 hour on 4/Hi5 or 4 hours on Lo1-3.",
         best_for=["Searing steaks", "Browning meat", "Quick vegetable sauté"],
     ),
     
     NinjaCombiMode.GRILL: NinjaCombiModeInfo(
         mode=NinjaCombiMode.GRILL,
         name="Grill",
-        description="Direct high heat from top element for charring",
-        typical_temp_range_c=(230, 260),
-        typical_temp_range_f=(446, 500),
-        typical_tray_positions=[TrayPosition.UPPER],
+        description="High heat from above for charring",
+        typical_temp_range_c=None,
+        typical_temp_range_f=None,
+        typical_tray_positions=[TrayPosition.LEVEL_2],
         use_standard_recipes=False,
         requires_adaptation=True,
         is_combi_mode=False,
-        water_tank_required=False,
-        preheat_required=True,
-        instructions="Position food close to top element. Flip halfway. Watch carefully to prevent burning.",
+        water_in_pan_required=False,
+        preheat_required=False,
+        instructions="Use the Bake Tray at Level 2. Temperature is adjustable; the manual does not print the range. Flip halfway and watch carefully.",
         best_for=["Steaks with char", "Burgers", "Vegetables with char marks", "Browning tops"],
     ),
     
     NinjaCombiMode.RICE_PASTA: NinjaCombiModeInfo(
         mode=NinjaCombiMode.RICE_PASTA,
-        name="Rice/Pasta Cooker",
-        description="Sealed pot cooking for grains and pasta",
-        typical_temp_range_c=(100, 100),
-        typical_temp_range_f=(212, 212),
-        typical_tray_positions=[TrayPosition.MIDDLE],
+        name="Rice/Pasta",
+        description="Automatic rice or pasta cooking in liquid in the Combi Cooker Pan",
+        typical_temp_range_c=None,
+        typical_temp_range_f=None,
+        typical_tray_positions=[TrayPosition.LEVEL_1],
         use_standard_recipes=False,
         requires_adaptation=True,
         is_combi_mode=False,
-        water_tank_required=False,
+        water_in_pan_required=True,
         preheat_required=False,
-        instructions="Use sealed oven-safe pot with lid. Water ratios differ from stovetop. No stirring needed.",
-        best_for=["Rice", "Pasta", "Quinoa", "Grains"],
+        instructions="Put liquid and rice or pasta in the Combi Cooker Pan at Level 1. Select RICE or PASTA. There is no temperature setting.",
+        best_for=["Rice", "Pasta"],
     ),
     
     NinjaCombiMode.SLOW_COOK: NinjaCombiModeInfo(
         mode=NinjaCombiMode.SLOW_COOK,
         name="Slow Cook",
-        description="Low-temperature braising and stewing",
-        typical_temp_range_c=(85, 95),
-        typical_temp_range_f=(185, 203),
-        typical_tray_positions=[TrayPosition.LOWER],
+        description="Low and slow cooking in the Combi Cooker Pan",
+        typical_temp_range_c=None,
+        typical_temp_range_f=None,
+        typical_tray_positions=[TrayPosition.LEVEL_1],
         use_standard_recipes=False,
         requires_adaptation=True,
         is_combi_mode=False,
-        water_tank_required=False,
+        water_in_pan_required=False,
         preheat_required=False,
-        instructions="Use covered pot or Dutch oven. Less evaporation than stovetop. Extended cook times 4-8 hours.",
+        instructions="Use the Combi Cooker Pan only at Level 1, with no Crisper Tray. Add food and liquid; never use empty. Always keep the door closed. Settings Hi/Lo: LO 6-12 hours, HI 4-12 hours. Temperature in °C is not printed.",
         best_for=["Stews", "Braised meats", "Pot roasts", "Pulled pork"],
     ),
     
@@ -256,65 +256,65 @@ NINJA_COMBI_MODES = {
     
     NinjaCombiMode.COMBI_CRISP: NinjaCombiModeInfo(
         mode=NinjaCombiMode.COMBI_CRISP,
-        name="Combi-Crisp (Steam + Air Fry)",
-        description="Steams first for moist interior, then air fries for crispy exterior",
-        typical_temp_range_c=(100, 200),
-        typical_temp_range_f=(212, 392),
-        typical_tray_positions=[TrayPosition.LOWER],
+        name="Combi Crisp",
+        description="Steam builds in the pan, then cyclonic air crisps the food",
+        typical_temp_range_c=(150, 240),
+        typical_temp_range_f=(302, 464),
+        typical_tray_positions=[TrayPosition.LEVEL_1, TrayPosition.LEVEL_2],
         use_standard_recipes=False,
         requires_adaptation=True,
         is_combi_mode=True,
-        water_tank_required=True,
+        water_in_pan_required=True,
         preheat_required=False,
-        instructions="Phase 1: Steam 100°C for 10-15 min. Phase 2: Air Fry 200°C for 8-12 min. Use crisper tray.",
+        instructions="Put water in the Combi Cooker Pan at Level 1. Put food on the Bake Tray at Level 2 or on the Crisper Tray in the pan. Set 150-240°C and 1-45 minutes. Do not open the door while steam builds. The timer starts when steam is up.",
         best_for=["Chicken thighs", "Root vegetables", "Fish with crispy skin", "Frozen foods"],
     ),
     
     NinjaCombiMode.COMBI_BAKE: NinjaCombiModeInfo(
         mode=NinjaCombiMode.COMBI_BAKE,
-        name="Combi-Bake (Steam + Convection)",
-        description="Adds steam during baking for professional bakery results",
-        typical_temp_range_c=(180, 220),
-        typical_temp_range_f=(356, 428),
-        typical_tray_positions=[TrayPosition.MIDDLE],
+        name="Combi Bake",
+        description="Steam and cyclonic air for baking",
+        typical_temp_range_c=(105, 210),
+        typical_temp_range_f=(221, 410),
+        typical_tray_positions=[TrayPosition.LEVEL_1, TrayPosition.LEVEL_2],
         use_standard_recipes=False,
         requires_adaptation=True,
         is_combi_mode=True,
-        water_tank_required=True,
-        preheat_required=True,
-        instructions="Phase 1: Steam + Bake for initial rise. Phase 2: Bake only for browning. Creates better crust.",
+        water_in_pan_required=True,
+        preheat_required=False,
+        instructions="Put water in the Combi Cooker Pan: 1/2 cup for 15 minutes or less, 1 cup above 15 minutes unless the recipe says otherwise. Put food on the Crisper Tray or baking accessory. Set 105-210°C. Steam builds for about 20 minutes before the timer starts. Do not open the door while steam builds.",
         best_for=["Artisan bread", "Dinner rolls", "Pastries", "Crusty baked goods"],
     ),
     
-    NinjaCombiMode.COMBI_ROAST: NinjaCombiModeInfo(
-        mode=NinjaCombiMode.COMBI_ROAST,
-        name="Combi-Roast (Steam + Roast)",
-        description="Steam keeps meat moist while roasting creates browning",
-        typical_temp_range_c=(160, 200),
-        typical_temp_range_f=(320, 392),
-        typical_tray_positions=[TrayPosition.MIDDLE],
+    NinjaCombiMode.REHEAT: NinjaCombiModeInfo(
+        mode=NinjaCombiMode.REHEAT,
+        name="Reheat",
+        description="Reheat food with adjustable temperature and time",
+        typical_temp_range_c=None,
+        typical_temp_range_f=None,
+        typical_tray_positions=[TrayPosition.LEVEL_1],
         use_standard_recipes=False,
         requires_adaptation=True,
-        is_combi_mode=True,
-        water_tank_required=True,
+        is_combi_mode=False,
+        water_in_pan_required=False,
         preheat_required=False,
-        instructions="Phase 1: Steam + Roast for main cook. Phase 2: Roast only for final browning. Keeps meat juicy.",
-        best_for=["Pork roasts", "Whole chicken", "Beef roasts", "Turkey breast"],
+        instructions="Temperature and time are adjustable. The UK booklet says 'Cook & Crisp tray in the bottom of the pot'; the exact accessory name is not clear. Normally use the Combi Cooker Pan at Level 1.",
+        best_for=["Leftovers", "Meal prep portions"],
     ),
     
     NinjaCombiMode.COMBI_MEAL: NinjaCombiModeInfo(
         mode=NinjaCombiMode.COMBI_MEAL,
-        name="Combi-Meal (Multi-Layer)",
-        description="Cook complete meals on multiple trays simultaneously",
-        typical_temp_range_c=(100, 200),
-        typical_temp_range_f=(212, 392),
-        typical_tray_positions=[TrayPosition.LOWER, TrayPosition.MIDDLE, TrayPosition.UPPER],
+        name="Combi Meals",
+        description="Cook a base, protein and vegetables together on two levels",
+        typical_temp_range_c=(150, 240),
+        typical_temp_range_f=(302, 464),
+        typical_tray_positions=[TrayPosition.LEVEL_1, TrayPosition.LEVEL_2],
         use_standard_recipes=False,
         requires_adaptation=True,
         is_combi_mode=True,
-        water_tank_required=True,
+        water_in_pan_required=True,
         preheat_required=False,
-        instructions="Multi-phase program. Protein on middle, vegetables on upper, grains on lower. Everything ready together.",
+        instructions="Put the base and water in the Combi Cooker Pan at Level 1. Put protein and crispy vegetables on the Bake Tray at Level 2. Set 150-240°C; time to 60 minutes. Steam builds before the timer starts.",
         best_for=["One-pan dinners", "Protein + sides", "Complete meals", "Meal prep"],
     ),
 }
@@ -325,13 +325,13 @@ NINJA_COMBI_MODES = {
 # ============================================================================
 
 NINJA_COMBI_RECIPES = [
-    # Combi-Crisp recipes
+    # Combi Crisp recipes
     NinjaCombiRecipe(
         id=1001,
-        name="Combi-Crisp Chicken Thighs",
+        name="Combi Crisp Chicken Thighs",
         description="Juicy chicken with perfectly crispy skin using steam then air fry",
         mode=NinjaCombiMode.COMBI_CRISP,
-        tray_position=TrayPosition.LOWER,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.STEAM,
@@ -364,9 +364,9 @@ NINJA_COMBI_RECIPES = [
             "Pat chicken thighs dry with paper towel",
             "Season both sides with spices, salt, and pepper",
             "Brush skin lightly with olive oil",
-            "Place skin-side up on crisper tray",
-            "Fill water tank",
-            "Run Combi-Crisp program",
+            "Place skin-side up on Crisper Tray",
+            "Add water to the Combi Cooker Pan",
+            "Run Combi Crisp program",
             "Check internal temperature reaches 74°C (165°F)",
             "Let rest 5 minutes before serving",
         ],
@@ -384,10 +384,10 @@ NINJA_COMBI_RECIPES = [
     
     NinjaCombiRecipe(
         id=1002,
-        name="Combi-Crisp Root Vegetables",
+        name="Combi Crisp Root Vegetables",
         description="Tender inside, caramelized outside root vegetables",
         mode=NinjaCombiMode.COMBI_CRISP,
-        tray_position=TrayPosition.LOWER,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.STEAM,
@@ -417,9 +417,9 @@ NINJA_COMBI_RECIPES = [
         instructions=[
             "Cut vegetables into 2-3 cm chunks (similar sizes)",
             "Toss with olive oil, garlic, thyme, salt, and pepper",
-            "Spread in single layer on crisper tray",
-            "Fill water tank",
-            "Run Combi-Crisp program",
+            "Spread in single layer on Crisper Tray",
+            "Add water to the Combi Cooker Pan",
+            "Run Combi Crisp program",
             "Shake tray halfway through air fry phase",
         ],
         prep_time_minutes=15,
@@ -433,16 +433,16 @@ NINJA_COMBI_RECIPES = [
         ],
     ),
     
-    # Combi-Bake recipes
+    # Combi Bake recipes
     NinjaCombiRecipe(
         id=1003,
-        name="Combi-Bake Artisan Bread",
+        name="Combi Bake Artisan Bread",
         description="Professional crusty bread with steam injection",
         mode=NinjaCombiMode.COMBI_BAKE,
-        tray_position=TrayPosition.MIDDLE,
+        tray_position=TrayPosition.LEVEL_2,
         phases=[
             CookingPhase(
-                mode=NinjaCombiMode.CONVECTION,
+                mode=NinjaCombiMode.BAKE,
                 temperature_c=220,
                 temperature_f=428,
                 duration_minutes=15,
@@ -450,7 +450,7 @@ NINJA_COMBI_RECIPES = [
                 steam_enabled=True,
             ),
             CookingPhase(
-                mode=NinjaCombiMode.CONVECTION,
+                mode=NinjaCombiMode.BAKE,
                 temperature_c=200,
                 temperature_f=392,
                 duration_minutes=20,
@@ -472,8 +472,8 @@ NINJA_COMBI_RECIPES = [
             "Let rise in Prove mode (35°C) for 1 hour until doubled",
             "Shape into loaf and score top",
             "Preheat oven with steam",
-            "Place loaf on middle rack",
-            "Run Combi-Bake program",
+            "Place loaf on the Bake Tray at Level 2 and add water to the Combi Cooker Pan at Level 1",
+            "Run Combi Bake program",
             "Bread should sound hollow when tapped",
             "Cool on wire rack before slicing",
         ],
@@ -489,24 +489,24 @@ NINJA_COMBI_RECIPES = [
         notes="The steam phase mimics professional bread ovens, creating artisan-quality results at home.",
     ),
     
-    # Combi-Roast recipes
+    # Combi Crisp whole chicken and pork recipes (legacy, unverified)
     NinjaCombiRecipe(
         id=1004,
-        name="Combi-Roast Whole Chicken",
+        name="Combi Crisp Whole Chicken",
         description="Moist, evenly cooked chicken with golden skin",
-        mode=NinjaCombiMode.COMBI_ROAST,
-        tray_position=TrayPosition.MIDDLE,
+        mode=NinjaCombiMode.COMBI_CRISP,
+        tray_position=TrayPosition.LEVEL_2,
         phases=[
             CookingPhase(
-                mode=NinjaCombiMode.CONVECTION,
-                temperature_c=160,
-                temperature_f=320,
+                mode=NinjaCombiMode.BAKE,
+                temperature_c=180,
+                temperature_f=356,
                 duration_minutes=50,
-                description="Steam + roast for moist, even cooking",
-                steam_enabled=True,
+                description="Unverified legacy phase; check against the Combi Crisp manual guidance",
+                steam_enabled=False,
             ),
             CookingPhase(
-                mode=NinjaCombiMode.CONVECTION,
+                mode=NinjaCombiMode.BAKE,
                 temperature_c=200,
                 temperature_f=392,
                 duration_minutes=10,
@@ -531,9 +531,9 @@ NINJA_COMBI_RECIPES = [
             "Rub butter mixture under and over skin",
             "Stuff cavity with lemon and herbs",
             "Truss legs with kitchen string",
-            "Place on middle rack with drip tray below",
-            "Fill water tank",
-            "Run Combi-Roast program",
+            "Place on the Bake Tray at Level 2",
+            "Add water to the Combi Cooker Pan",
+            "Run Combi Crisp",
             "Check thickest part of thigh reaches 74°C (165°F)",
             "Rest 15 minutes before carving",
         ],
@@ -544,20 +544,20 @@ NINJA_COMBI_RECIPES = [
         tips=[
             "Use a meat thermometer to ensure doneness",
             "Don't skip the resting time - juices redistribute",
-            "Save drippings from drip tray for gravy",
+            "Save the cooking juices for gravy",
         ],
         notes="The steam phase keeps the breast meat moist while ensuring the dark meat cooks through.",
     ),
     
     NinjaCombiRecipe(
         id=1005,
-        name="Combi-Roast Pork Loin",
+        name="Combi Crisp Pork Loin",
         description="Tender pork loin that stays juicy",
-        mode=NinjaCombiMode.COMBI_ROAST,
-        tray_position=TrayPosition.MIDDLE,
+        mode=NinjaCombiMode.COMBI_CRISP,
+        tray_position=TrayPosition.LEVEL_2,
         phases=[
             CookingPhase(
-                mode=NinjaCombiMode.CONVECTION,
+                mode=NinjaCombiMode.BAKE,
                 temperature_c=160,
                 temperature_f=320,
                 duration_minutes=40,
@@ -565,7 +565,7 @@ NINJA_COMBI_RECIPES = [
                 steam_enabled=True,
             ),
             CookingPhase(
-                mode=NinjaCombiMode.CONVECTION,
+                mode=NinjaCombiMode.BAKE,
                 temperature_c=200,
                 temperature_f=392,
                 duration_minutes=10,
@@ -588,9 +588,9 @@ NINJA_COMBI_RECIPES = [
             "Make small cuts in pork and insert garlic slices",
             "Rub with olive oil, rosemary, fennel, salt, and pepper",
             "Let sit 30 minutes at room temperature",
-            "Place on middle rack with drip tray below",
-            "Fill water tank",
-            "Run Combi-Roast program",
+            "Place on the Bake Tray at Level 2",
+            "Add water to the Combi Cooker Pan",
+            "Run Combi Crisp",
             "Check internal temperature reaches 63°C (145°F)",
             "Rest 10 minutes before slicing",
         ],
@@ -605,13 +605,13 @@ NINJA_COMBI_RECIPES = [
         ],
     ),
     
-    # Combi-Meal recipes
+    # Combi Meals recipes
     NinjaCombiRecipe(
         id=1006,
-        name="Combi-Meal: Salmon with Vegetables and Rice",
+        name="Combi Meals: Salmon with Vegetables and Rice",
         description="Complete meal cooked simultaneously on multiple trays",
         mode=NinjaCombiMode.COMBI_MEAL,
-        tray_position=TrayPosition.MIDDLE,
+        tray_position=TrayPosition.LEVEL_2,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.STEAM,
@@ -644,11 +644,10 @@ NINJA_COMBI_RECIPES = [
             "Salt, pepper, dill",
         ],
         instructions=[
-            "Lower rack: Place rice and water in covered oven-safe pot",
-            "Middle rack: Season salmon with salt, pepper, and dill",
-            "Upper rack: Toss vegetables with olive oil, salt, and pepper",
-            "Fill water tank",
-            "Run Combi-Meal program",
+            "Level 1: Put rice and water in the Combi Cooker Pan",
+            "Level 2: Put seasoned salmon on the Bake Tray",
+            "Level 2: Put vegetables on the Bake Tray next to the salmon",
+            "Run Combi Meals",
             "Check salmon internal temp reaches 54°C (130°F) for medium",
             "Serve with lemon wedges",
         ],
@@ -657,7 +656,7 @@ NINJA_COMBI_RECIPES = [
         servings=4,
         difficulty="medium",
         tips=[
-            "Use a covered pot for rice to trap steam",
+            "Put the rice and its water in the Combi Cooker Pan at Level 1",
             "Don't overcrowd vegetable tray",
             "Salmon can be cooked to 60°C (140°F) if preferred well-done",
         ],
@@ -670,7 +669,7 @@ NINJA_COMBI_RECIPES = [
         name="Air Fryer Chicken Wings",
         description="Crispy wings without deep frying",
         mode=NinjaCombiMode.AIR_FRY,
-        tray_position=TrayPosition.LOWER,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.AIR_FRY,
@@ -695,7 +694,7 @@ NINJA_COMBI_RECIPES = [
         instructions=[
             "Pat wings completely dry",
             "Toss with baking powder and spices",
-            "Arrange in single layer on crisper tray",
+            "Arrange in single layer on Crisper Tray",
             "Air fry 200°C for 25 minutes",
             "Flip wings halfway through",
             "Toss with sauce after cooking",
@@ -716,7 +715,7 @@ NINJA_COMBI_RECIPES = [
         name="Steam Broccoli and Carrots",
         description="Perfectly steamed vegetables that retain nutrients",
         mode=NinjaCombiMode.STEAM,
-        tray_position=TrayPosition.MIDDLE,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.STEAM,
@@ -737,8 +736,8 @@ NINJA_COMBI_RECIPES = [
         ],
         instructions=[
             "Cut broccoli and carrots to similar sizes",
-            "Place on steamer tray",
-            "Fill water tank",
+            "Put the Crisper Tray in the Combi Cooker Pan and place the vegetables on top",
+            "Add water to the Combi Cooker Pan",
             "Steam for 12 minutes",
             "Toss with butter, salt, pepper, and lemon juice",
         ],
@@ -749,7 +748,7 @@ NINJA_COMBI_RECIPES = [
         tips=[
             "Don't overcook - vegetables should still have bite",
             "Add fresh herbs after steaming",
-            "Can add garlic or ginger to water tank for flavor",
+            "Can add garlic or ginger to the water in the Combi Cooker Pan for flavor",
         ],
     ),
     
@@ -759,7 +758,7 @@ NINJA_COMBI_RECIPES = [
         name="Oven-Seared Ribeye Steak",
         description="Perfect sear in the oven without stovetop",
         mode=NinjaCombiMode.SEAR,
-        tray_position=TrayPosition.LOWER,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.SEAR,
@@ -785,9 +784,9 @@ NINJA_COMBI_RECIPES = [
             "Pat steaks completely dry",
             "Season generously with salt and pepper",
             "Let sit at room temperature for 30 minutes",
-            "Preheat oven in Sear mode to 260°C for 5 minutes",
-            "Add oil to oven-safe cast iron pan",
-            "Place pan on crisper tray in lower position",
+            "With the door open, select SEAR/SAUTÉ and set HI5",
+            "Add oil to the Combi Cooker Pan",
+            "Preheat the pan for 2-5 minutes",
             "Sear steaks 3-4 minutes first side",
             "Flip, add butter, garlic, and rosemary",
             "Sear 3-4 minutes second side",
@@ -799,7 +798,7 @@ NINJA_COMBI_RECIPES = [
         servings=2,
         difficulty="medium",
         tips=[
-            "Cast iron pan works best for even heat",
+            "Use only the Combi Cooker Pan for Sear/Sauté",
             "Don't move steaks while searing - let crust develop",
             "Add 1-2 minutes per side for medium (60°C)",
             "Baste with butter in last minute for extra flavor",
@@ -813,7 +812,7 @@ NINJA_COMBI_RECIPES = [
         name="Grilled Vegetable Platter",
         description="Charred vegetables with smoky flavor",
         mode=NinjaCombiMode.GRILL,
-        tray_position=TrayPosition.UPPER,
+        tray_position=TrayPosition.LEVEL_2,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.GRILL,
@@ -840,7 +839,7 @@ NINJA_COMBI_RECIPES = [
             "Preheat grill mode to 240°C",
             "Mix oil, garlic, vinegar, herbs, salt, and pepper",
             "Brush vegetables with oil mixture",
-            "Arrange on grill tray in upper position",
+            "Arrange on the Bake Tray at Level 2",
             "Grill 8 minutes",
             "Flip vegetables",
             "Grill 7 more minutes until charred",
@@ -863,7 +862,7 @@ NINJA_COMBI_RECIPES = [
         name="Grilled Lamb Chops",
         description="Juicy lamb chops with grill marks",
         mode=NinjaCombiMode.GRILL,
-        tray_position=TrayPosition.UPPER,
+        tray_position=TrayPosition.LEVEL_2,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.GRILL,
@@ -892,7 +891,7 @@ NINJA_COMBI_RECIPES = [
             "Let come to room temperature 30 minutes before cooking",
             "Preheat grill mode to 250°C",
             "Pat chops dry (leave marinade herbs)",
-            "Place on grill tray in upper position",
+            "Place on the Bake Tray at Level 2",
             "Grill 6 minutes first side",
             "Flip and grill 6 minutes second side",
             "Check internal temp 54°C for medium-rare",
@@ -914,9 +913,9 @@ NINJA_COMBI_RECIPES = [
     NinjaCombiRecipe(
         id=1012,
         name="Perfect Japanese Rice",
-        description="Fluffy rice cooked in sealed pot",
+        description="Fluffy rice cooked in the Combi Cooker Pan",
         mode=NinjaCombiMode.RICE_PASTA,
-        tray_position=TrayPosition.MIDDLE,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.RICE_PASTA,
@@ -936,11 +935,9 @@ NINJA_COMBI_RECIPES = [
         ],
         instructions=[
             "Rinse rice 3-4 times until water runs clear",
-            "Place rice and water in oven-safe pot with tight-fitting lid",
-            "Add vinegar and salt if using",
-            "Place covered pot on middle rack",
-            "Cook at 100°C for 25 minutes",
-            "Let rest covered for 10 minutes (don't open lid!)",
+            "Put rice, water, vinegar and salt in the Combi Cooker Pan at Level 1",
+            "Select RICE and set 25 minutes",
+            "Let rest for 10 minutes after the cycle",
             "Fluff with rice paddle before serving",
         ],
         prep_time_minutes=10,
@@ -949,11 +946,11 @@ NINJA_COMBI_RECIPES = [
         difficulty="easy",
         tips=[
             "Rinsing removes excess starch for fluffy rice",
-            "Don't open lid during cooking - steam escapes",
+            "Keep the door closed during cooking",
             "Ratio is 1:1.25 rice to water (different from stovetop)",
             "Works for any short or medium grain rice",
         ],
-        notes="The sealed pot method in the oven gives perfectly cooked rice every time.",
+        notes="The Rice/Pasta function cooks the rice in the Combi Cooker Pan.",
     ),
     
     NinjaCombiRecipe(
@@ -961,7 +958,7 @@ NINJA_COMBI_RECIPES = [
         name="One-Pot Pasta Primavera",
         description="Pasta cooked with vegetables in one pot",
         mode=NinjaCombiMode.RICE_PASTA,
-        tray_position=TrayPosition.MIDDLE,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.RICE_PASTA,
@@ -987,13 +984,10 @@ NINJA_COMBI_RECIPES = [
             "Salt and pepper",
         ],
         instructions=[
-            "Combine pasta, broth, tomatoes, zucchini, pepper, and garlic in large oven-safe pot",
+            "Combine pasta, broth, tomatoes, zucchini, pepper, and garlic in the Combi Cooker Pan at Level 1",
             "Drizzle with olive oil, season with salt and pepper",
-            "Cover tightly with lid or foil",
-            "Place on middle rack",
-            "Cook at 100°C for 20 minutes",
-            "Remove from oven, stir in peas",
-            "Let sit covered 2 minutes",
+            "Select PASTA and set 20 minutes",
+            "After the cycle, stir in peas and let sit 2 minutes",
             "Stir in Parmesan and basil",
             "Adjust seasoning and serve",
         ],
@@ -1002,8 +996,8 @@ NINJA_COMBI_RECIPES = [
         servings=4,
         difficulty="easy",
         tips=[
-            "Use oven-safe pot with tight lid",
-            "Don't peek during cooking",
+            "Use the Combi Cooker Pan at Level 1",
+            "Keep the door closed during cooking",
             "Pasta will absorb liquid and create creamy sauce",
             "Add more broth if needed for saucier result",
         ],
@@ -1015,7 +1009,7 @@ NINJA_COMBI_RECIPES = [
         name="Slow-Cooked Beef Stew",
         description="Tender beef stew with vegetables",
         mode=NinjaCombiMode.SLOW_COOK,
-        tray_position=TrayPosition.LOWER,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.SLOW_COOK,
@@ -1047,10 +1041,10 @@ NINJA_COMBI_RECIPES = [
         instructions=[
             "Season beef with salt, pepper, and flour",
             "Brown beef in pan on stovetop (optional but recommended)",
-            "Place beef in large Dutch oven or covered pot",
+            "Place beef in the Combi Cooker Pan",
             "Add vegetables, garlic, tomato paste, broth, wine, bay leaves, and thyme",
-            "Cover tightly with lid",
-            "Place on lower rack",
+            "Close the door and keep it closed",
+            "Place at Level 1",
             "Slow cook at 90°C for 5 hours",
             "Check beef is fork-tender",
             "Remove bay leaves and adjust seasoning",
@@ -1074,7 +1068,7 @@ NINJA_COMBI_RECIPES = [
         name="Slow-Cooked Pulled Pork",
         description="Fall-apart tender pork shoulder",
         mode=NinjaCombiMode.SLOW_COOK,
-        tray_position=TrayPosition.LOWER,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.SLOW_COOK,
@@ -1105,11 +1099,11 @@ NINJA_COMBI_RECIPES = [
         instructions=[
             "Mix dry spices (paprika, garlic powder, onion powder, cumin, chili, salt, pepper)",
             "Rub spice mix all over pork shoulder",
-            "Place onions in bottom of Dutch oven",
+            "Place onions in the bottom of the Combi Cooker Pan",
             "Place pork on top of onions",
             "Mix vinegar, broth, and brown sugar, pour around pork",
-            "Cover tightly with lid",
-            "Place on lower rack",
+            "Close the door and keep it closed",
+            "Place at Level 1",
             "Slow cook at 95°C for 6 hours",
             "Pork should be fall-apart tender (93°C internal temp)",
             "Remove from pot, shred with forks",
@@ -1127,13 +1121,13 @@ NINJA_COMBI_RECIPES = [
         ],
     ),
     
-    # Combi-Crisp roasted potatoes recipe
+    # Combi Crisp roasted potatoes recipe
     NinjaCombiRecipe(
         id=1016,
-        name="Combi-Crisp Roasted Potatoes",
+        name="Combi Crisp Roasted Potatoes",
         description="Perfectly tender inside with ultra-crispy outside using steam then air fry",
         mode=NinjaCombiMode.COMBI_CRISP,
-        tray_position=TrayPosition.LOWER,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.STEAM,
@@ -1164,10 +1158,10 @@ NINJA_COMBI_RECIPES = [
         instructions=[
             "Peel and cut potatoes into 3-4cm chunks",
             "Toss potatoes with oil, garlic, rosemary, salt, and pepper",
-            "Spread in single layer on crisper tray",
-            "Place on lower rack",
-            "Fill water tank",
-            "Run Combi-Crisp program (Steam 15 min → Air Fry 20 min)",
+            "Spread in single layer on Crisper Tray",
+            "Place at Level 1",
+            "Add water to the Combi Cooker Pan",
+            "Select COMBI CRISP, 200°C, 35 minutes",
             "Shake tray once during air fry phase for even crisping",
             "Potatoes will be fluffy inside with ultra-crispy exterior",
         ],
@@ -1177,12 +1171,12 @@ NINJA_COMBI_RECIPES = [
         difficulty="easy",
         tips=[
             "No parboiling needed - steam phase handles it perfectly",
-            "Combi-Crisp gives better results than traditional roasting",
+            "Combi Crisp gives better results than traditional roasting",
             "Cut potatoes uniform size for even cooking",
-            "Use crisper tray for maximum air circulation",
+            "Use Crisper Tray for maximum air circulation",
             "These are crispier than traditional oven-roasted potatoes",
         ],
-        notes="Combi-Crisp mode makes these significantly better than traditional roasting - the steam phase ensures fluffy interiors while air fry creates unmatched crispiness.",
+        notes="Combi Crisp mode makes these significantly better than traditional roasting - the steam phase ensures fluffy interiors while air fry creates unmatched crispiness.",
     ),
     
     # Prove mode recipe
@@ -1191,7 +1185,7 @@ NINJA_COMBI_RECIPES = [
         name="Soft Dinner Rolls",
         description="Fluffy dinner rolls with perfect rise",
         mode=NinjaCombiMode.PROVE,
-        tray_position=TrayPosition.MIDDLE,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.PROVE,
@@ -1224,7 +1218,7 @@ NINJA_COMBI_RECIPES = [
             "Shape into rolls and place in baking dish",
             "Prove again for 30 minutes (or room temp covered)",
             "Brush with egg wash",
-            "Bake in Convection mode at 180°C for 20 minutes",
+            "Bake in Bake mode at 180°C for 20 minutes",
             "Brush with melted butter while warm",
         ],
         prep_time_minutes=30,
@@ -1250,7 +1244,7 @@ NINJA_COMBI_RECIPES = [
         name="Spinach & Cheddar Quiche",
         description="Creamy egg custard with spinach and cheese in flaky crust",
         mode=NinjaCombiMode.COMBI_BAKE,
-        tray_position=TrayPosition.MIDDLE,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.COMBI_BAKE,
@@ -1276,13 +1270,13 @@ NINJA_COMBI_RECIPES = [
         ],
         instructions=[
             "Pour 1/2 cup (1.2 dl) water in Combi Cooker Pan for steaming",
-            "Place Crisper Plate on top of water",
+            "Place Crisper Tray on top of water",
             "Press refrigerated pie crust into 9-inch pie dish",
             "In a bowl, whisk eggs, cream, milk, salt, pepper, and nutmeg",
             "Add spinach and 1 cup (2.4 dl) cheddar to egg mixture",
             "Pour mixture into pie crust",
             "Top with remaining 1/2 cup (1.2 dl) cheddar",
-            "Place pie dish on Crisper Plate",
+            "Place pie dish on Crisper Tray",
             "Slide pan into Level 1",
             "Select COMBI BAKE, 350°F (177°C), 25 minutes",
             "Unit will steam for 20 minutes before baking",
@@ -1299,7 +1293,7 @@ NINJA_COMBI_RECIPES = [
             "Can substitute any cheese or vegetables",
             "Great for breakfast, brunch, or dinner",
         ],
-        notes="Combi-Bake creates restaurant-quality quiche with perfect texture.",
+        notes="Combi Bake creates restaurant-quality quiche with perfect texture.",
     ),
     
     # "Fried" Rice (Page 11)
@@ -1308,7 +1302,7 @@ NINJA_COMBI_RECIPES = [
         name='"Fried" Rice',
         description="Quick fried rice without a wok",
         mode=NinjaCombiMode.SEAR,
-        tray_position=TrayPosition.LOWER,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.SEAR,
@@ -1364,7 +1358,7 @@ NINJA_COMBI_RECIPES = [
         name="Bacon-Wrapped Pork Chops with Brussels Sprouts & Couscous",
         description="Complete one-pan meal with protein, grain, and veggies",
         mode=NinjaCombiMode.COMBI_MEAL,
-        tray_position=TrayPosition.MIDDLE,
+        tray_position=TrayPosition.LEVEL_2,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.COMBI_MEAL,
@@ -1431,7 +1425,7 @@ NINJA_COMBI_RECIPES = [
         name="Beef Roast with Root Vegetables & Red Wine Pan Sauce",
         description="Perfect roast with vegetables and rich pan sauce",
         mode=NinjaCombiMode.COMBI_CRISP,
-        tray_position=TrayPosition.LOWER,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.COMBI_CRISP,
@@ -1459,10 +1453,10 @@ NINJA_COMBI_RECIPES = [
         ],
         instructions=[
             "Place beef stock, red wine, herbs, 1 tsp salt, 2 tsp pepper in Combi Cooker Pan",
-            "Stir to combine, place Crisper Plate on top",
+            "Stir to combine, place Crisper Tray on top",
             "Toss vegetables with 1 tbsp oil, salt, and pepper",
             "Rub remaining oil on roast, season generously",
-            "Place roast on Crisper Plate with vegetables around it",
+            "Place roast on Crisper Tray with vegetables around it",
             "Insert MEATER+ probe into center of roast",
             "Slide into Level 1",
             "Select COMBI CRISP, 360°F (182°C), 65 minutes",
@@ -1485,7 +1479,7 @@ NINJA_COMBI_RECIPES = [
             "Let roast rest before slicing for juicy results",
             "Pan sauce uses flavorful drippings",
         ],
-        notes="Combi-Crisp creates steakhouse-quality roast at home.",
+        notes="Combi Crisp creates steakhouse-quality roast at home.",
     ),
     
     # Garlic & Herb Focaccia (Page 16)
@@ -1494,7 +1488,7 @@ NINJA_COMBI_RECIPES = [
         name="Garlic & Herb Focaccia",
         description="Artisan-style focaccia with crispy crust",
         mode=NinjaCombiMode.COMBI_CRISP,
-        tray_position=TrayPosition.LOWER,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.PROVE,
@@ -1526,10 +1520,10 @@ NINJA_COMBI_RECIPES = [
         ],
         instructions=[
             "Pour 1 cup (2.4 dl) water in Combi Cooker Pan",
-            "Place Crisper Plate on top",
+            "Place Crisper Tray on top",
             "Spray 8-inch round pan with cooking spray",
             "Form dough into ball, place in pan",
-            "Place pan on Crisper Plate, slide into Level 1",
+            "Place pan on Crisper Tray, slide into Level 1",
             "Select PROOF, 95°F (35°C), 40 minutes",
             "While proofing, mix oil, garlic, parsley, thyme, and salt",
             "When proofing complete, dimple dough all over with fingers",
@@ -1558,7 +1552,7 @@ NINJA_COMBI_RECIPES = [
         name="Twice-Baked Loaded Potatoes",
         description="Fluffy stuffed potatoes with crispy tops",
         mode=NinjaCombiMode.COMBI_CRISP,
-        tray_position=TrayPosition.MIDDLE,
+        tray_position=TrayPosition.LEVEL_2,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.COMBI_CRISP,
@@ -1573,7 +1567,7 @@ NINJA_COMBI_RECIPES = [
                 temperature_c=260,
                 temperature_f=500,
                 duration_minutes=10,
-                description="Broil for golden tops",
+                description="Grill for golden tops",
                 steam_enabled=False,
             ),
         ],
@@ -1594,8 +1588,8 @@ NINJA_COMBI_RECIPES = [
         ],
         instructions=[
             "Pour 1.5 cups (3.6 dl) water in Combi Cooker Pan",
-            "Place Crisper Plate on top",
-            "Place potatoes on Crisper Plate",
+            "Place Crisper Tray on top",
+            "Place potatoes on Crisper Tray",
             "Slide pan into Level 1",
             "Select COMBI CRISP, 400°F (204°C), 30 minutes",
             "Unit will steam for 10 minutes",
@@ -1605,9 +1599,8 @@ NINJA_COMBI_RECIPES = [
             "Add 1/2 cup (1.2 dl) cheddar, milk, sour cream, salt, pepper to bowl",
             "Mix until smooth",
             "Fill potato skins with mixture",
-            "Return to Crisper Plate on pan",
-            "Slide pan into Level 2",
-            "Select BROIL, 10 minutes",
+            "Return potato skins to the Bake Tray at Level 2",
+            "Select GRILL for about 10 minutes",
             "When done, top with cheese, bacon, sour cream, chives",
         ],
         prep_time_minutes=10,
@@ -1617,7 +1610,7 @@ NINJA_COMBI_RECIPES = [
         tips=[
             "Steam phase cooks potatoes perfectly fluffy",
             "Keep potato skins intact for structure",
-            "Broil creates golden, crispy tops",
+            "Grill creates golden, crispy tops",
             "Customize toppings to your preference",
         ],
         notes="Two-phase cooking creates steakhouse-quality loaded potatoes.",
@@ -1629,7 +1622,7 @@ NINJA_COMBI_RECIPES = [
         name="Flakey Chocolate Croissants",
         description="Buttery croissants with melted chocolate filling",
         mode=NinjaCombiMode.COMBI_BAKE,
-        tray_position=TrayPosition.MIDDLE,
+        tray_position=TrayPosition.LEVEL_2,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.COMBI_BAKE,
@@ -1677,7 +1670,7 @@ NINJA_COMBI_RECIPES = [
             "Swap chocolate for jam or custard for variety",
             "Best served warm with melted chocolate",
         ],
-        notes="Combi-Bake produces bakery-quality croissants at home.",
+        notes="Combi Bake produces bakery-quality croissants at home.",
     ),
     
     # Apple Tart (Page 23)
@@ -1686,7 +1679,7 @@ NINJA_COMBI_RECIPES = [
         name="Apple Tart",
         description="Rustic French-style apple tart with caramelized apples",
         mode=NinjaCombiMode.COMBI_BAKE,
-        tray_position=TrayPosition.LOWER,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.COMBI_BAKE,
@@ -1711,8 +1704,8 @@ NINJA_COMBI_RECIPES = [
         ],
         instructions=[
             "Pour 1/2 cup (1.2 dl) water in Combi Cooker Pan",
-            "Place Crisper Plate on top",
-            "Cut parchment to fit on Crisper Plate",
+            "Place Crisper Tray on top",
+            "Cut parchment to fit on Crisper Tray",
             "Stretch puff pastry to fit on parchment",
             "Press pastry against edges",
             "Poke entire surface with fork",
@@ -1736,7 +1729,7 @@ NINJA_COMBI_RECIPES = [
             "Green apples (Granny Smith) hold shape best",
             "Serve warm for best flavor",
         ],
-        notes="Combi-Bake creates French patisserie-quality tart.",
+        notes="Combi Bake creates French patisserie-quality tart.",
     ),
     
     # Chocolate Cheesecake (Page 24)
@@ -1745,7 +1738,7 @@ NINJA_COMBI_RECIPES = [
         name="Chocolate Cheesecake",
         description="Rich, creamy chocolate cheesecake",
         mode=NinjaCombiMode.COMBI_BAKE,
-        tray_position=TrayPosition.LOWER,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.COMBI_BAKE,
@@ -1771,7 +1764,7 @@ NINJA_COMBI_RECIPES = [
         ],
         instructions=[
             "Pour 3/4 cup (1.8 dl) water in Combi Cooker Pan",
-            "Place Crisper Plate on top",
+            "Place Crisper Tray on top",
             "Place prepared chocolate crust (in foil dish) on plate",
             "In microwave-safe bowl, combine chocolate chips and cream",
             "Microwave 1 minute, stir until smooth, set aside",
@@ -1798,7 +1791,7 @@ NINJA_COMBI_RECIPES = [
             "Slight jiggle means perfect doneness",
             "Must chill overnight for best texture",
         ],
-        notes="Combi-Bake creates restaurant-quality cheesecake without water bath.",
+        notes="Combi Bake creates restaurant-quality cheesecake without water bath.",
     ),
     
     # Crispy Parmesan Brussels Sprouts (Page 26)
@@ -1807,7 +1800,7 @@ NINJA_COMBI_RECIPES = [
         name="Crispy Parmesan Brussels Sprouts",
         description="Ultra-crispy Brussels sprouts with Parmesan",
         mode=NinjaCombiMode.AIR_FRY,
-        tray_position=TrayPosition.LOWER,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.AIR_FRY,
@@ -1829,7 +1822,7 @@ NINJA_COMBI_RECIPES = [
             "Ground black pepper",
         ],
         instructions=[
-            "Place Crisper Plate in Combi Cooker Pan",
+            "Place Crisper Tray in Combi Cooker Pan",
             "Select AIR FRY, 390°F (199°C), 20 minutes to preheat",
             "Unit will preheat for 5 minutes",
             "While preheating, toss Brussels sprouts with 1/2 cup (1.2 dl) Parmesan and all other ingredients",
@@ -1857,8 +1850,8 @@ NINJA_COMBI_RECIPES = [
         id=1028,
         name='Chicken Pot "Pie" with Biscuits',
         description="Creamy chicken pot pie filling with fluffy biscuit topping",
-        mode=NinjaCombiMode.CONVECTION,
-        tray_position=TrayPosition.MIDDLE,
+        mode=NinjaCombiMode.BAKE,
+        tray_position=TrayPosition.LEVEL_2,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.SEAR,
@@ -1869,7 +1862,7 @@ NINJA_COMBI_RECIPES = [
                 steam_enabled=False,
             ),
             CookingPhase(
-                mode=NinjaCombiMode.CONVECTION,
+                mode=NinjaCombiMode.BAKE,
                 temperature_c=177,
                 temperature_f=350,
                 duration_minutes=12,
@@ -1930,11 +1923,11 @@ NINJA_COMBI_RECIPES = [
         id=1029,
         name="Classic Mac & Cheese Bake",
         description="Ultra-creamy baked mac and cheese with crispy topping",
-        mode=NinjaCombiMode.CONVECTION,
-        tray_position=TrayPosition.LOWER,
+        mode=NinjaCombiMode.BAKE,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
-                mode=NinjaCombiMode.CONVECTION,
+                mode=NinjaCombiMode.BAKE,
                 temperature_c=204,
                 temperature_f=400,
                 duration_minutes=20,
@@ -1946,7 +1939,7 @@ NINJA_COMBI_RECIPES = [
                 temperature_c=260,
                 temperature_f=500,
                 duration_minutes=4,
-                description="Broil for golden crispy top",
+                description="Grill for golden crispy top",
                 steam_enabled=False,
             ),
         ],
@@ -1976,7 +1969,7 @@ NINJA_COMBI_RECIPES = [
             "When baking complete, pull pan out and stir mac & cheese",
             "Sprinkle panko mixture evenly on top",
             "Slide pan back into Level 1",
-            "Select BROIL, 4 minutes",
+            "Select GRILL for about 4 minutes",
             "When done, let cool 5 minutes before serving",
         ],
         prep_time_minutes=5,
@@ -1986,7 +1979,7 @@ NINJA_COMBI_RECIPES = [
         tips=[
             "Three cheese blend creates ultimate creaminess",
             "Stir before adding topping for even consistency",
-            "Broil creates golden crispy crust",
+            "Grill creates golden crispy crust",
             "Let rest 5 minutes for best texture",
         ],
         notes="One-pan baked mac and cheese rivals stovetop version with better texture.",
@@ -1997,8 +1990,8 @@ NINJA_COMBI_RECIPES = [
         id=1030,
         name="Loaded Deep-Dish Pizza",
         description="Chicago-style deep-dish pizza with thick crust",
-        mode=NinjaCombiMode.CONVECTION,
-        tray_position=TrayPosition.LOWER,
+        mode=NinjaCombiMode.BAKE,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.PROVE,
@@ -2009,7 +2002,7 @@ NINJA_COMBI_RECIPES = [
                 steam_enabled=True,
             ),
             CookingPhase(
-                mode=NinjaCombiMode.CONVECTION,
+                mode=NinjaCombiMode.BAKE,
                 temperature_c=204,
                 temperature_f=400,
                 duration_minutes=18,
@@ -2033,7 +2026,7 @@ NINJA_COMBI_RECIPES = [
         ],
         instructions=[
             "Pour 1 cup (2.4 dl) water in Combi Cooker Pan",
-            "Place Crisper Plate on top",
+            "Place Crisper Tray on top",
             "Spray plate with cooking spray",
             "Form dough into ball, place on plate",
             "Slide pan into Level 1",
@@ -2070,7 +2063,7 @@ NINJA_COMBI_RECIPES = [
         name="Slow-Cooked Bolognese Sauce",
         description="Rich, authentic Italian meat sauce",
         mode=NinjaCombiMode.SLOW_COOK,
-        tray_position=TrayPosition.LOWER,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.SEAR,
@@ -2147,7 +2140,7 @@ NINJA_COMBI_RECIPES = [
             "cabbage-stem jus. Pork, rice and a European soffritto, glazed with honey butter."
         ),
         mode=NinjaCombiMode.COMBI_CRISP,
-        tray_position=TrayPosition.LOWER,
+        tray_position=TrayPosition.LEVEL_1,
         phases=[
             CookingPhase(
                 mode=NinjaCombiMode.STEAM,
@@ -2162,11 +2155,11 @@ NINJA_COMBI_RECIPES = [
                 temperature_c=200,
                 temperature_f=392,
                 duration_minutes=10,
-                description="Crisp one side of the rolls on the Crisper Plate",
+                description="Crisp one side of the rolls on the Crisper Tray",
                 steam_enabled=True,
             ),
             CookingPhase(
-                mode=NinjaCombiMode.CONVECTION,
+                mode=NinjaCombiMode.BAKE,
                 temperature_c=150,
                 temperature_f=302,
                 duration_minutes=35,
@@ -2209,20 +2202,20 @@ NINJA_COMBI_RECIPES = [
         ],
         instructions=[
             "Cut out the cabbage core. Carefully work the leaves loose from the head before steaming — or leave the head whole and steam it much longer, until the leaves pull away without tearing.",
-            "Put 5 dl water in the Combi Cooker Pan, set the Crisper Plate in, and stand the cabbage core-side down on the plate. Slide into Level 1.",
+            "Put 5 dl water in the Combi Cooker Pan, set the Crisper Tray in, and stand the cabbage core-side down on the plate. Slide into Level 1.",
             "Select STEAM — there is no temperature setting on this mode, only time. Steam 15 minutes if the leaves are loosened. For a whole intact head, set 45 minutes and check; a large 1.5–2 kg head can take 60 minutes. If the outer leaves come away easily before the centre is soft, peel them off, return the head to the pan, and keep steaming.",
-            "Lift the cabbage out and cool until handleable. Keep the steaming water in the pan. Peel off 18–22 whole leaves; if the inner leaves are still tight, return the head to the pan for another 10–15 minutes. Trim the thick stems and drop the trimmings back into the hot water under the Crisper Plate — this is the base of the jus.",
+            "Lift the cabbage out and cool until handleable. Keep the steaming water in the pan. Peel off 18–22 whole leaves; if the inner leaves are still tight, return the head to the pan for another 10–15 minutes. Trim the thick stems and drop the trimmings back into the hot water under the Crisper Tray — this is the base of the jus.",
             "Cook the rice: simmer 1 dl short-grain rice in salted water for 8 minutes, drain, and cool. You want 2 dl, still firm in the middle.",
             "Make the European soffritto: finely chop the onion, carrot and celery. Sweat in 1 tbsp olive oil for 10 minutes without colouring; add the garlic for the last minute; season with a pinch of salt; cool. No tomato, no peppers, no cilantro.",
             "Mix the pork, rice, soffritto, lamb tallow, fresh thyme (or fresh curly-leaf parsley), allspice, white pepper and 2 tsp salt. Mix until just combined; it should be loose and spoonable, between a roux and a batter. Add a little stock if very lean, or a little more rice if runny. No egg needed; if the pork is very lean and it won't hold, one egg is the Swedish fallback.",
             "Rest the filling 10 minutes.",
             "Lay a leaf flat, thick stem end toward you. Put 2 tbsp filling in the centre. Fold the sides in, roll tightly from the stem end, and secure with 1–2 toothpicks. Repeat — 18–22 rolls.",
             "Warm the honey and butter. Brush the rolls all over with half of it.",
-            "Put the Crisper Plate back in the pan and oil it lightly. Arrange the rolls seam-side down, not touching. If using a probe, insert it into the centre of the thickest roll from the end, away from the toothpick.",
+            "Put the Crisper Tray back in the pan and oil it lightly. Arrange the rolls seam-side down, not touching. If using a probe, insert it into the centre of the thickest roll from the end, away from the toothpick.",
             "Select COMBI CRISP, 200°C, 10 minutes (12 for thick rolls). Cook one side only, until browned. The inside will still be slightly under — the bake finishes it.",
-            "Lift the rolls out. Remove the Crisper Plate. Blitz the pan contents (water + stems) with 4 dl chicken stock until smooth; pour back into the pan and scrape up the browned bits. Season with salt and white pepper.",
+            "Lift the rolls out. Remove the Crisper Tray. Blitz the pan contents (water + stems) with 4 dl chicken stock until smooth; pour back into the pan and scrape up the browned bits. Season with salt and white pepper.",
             "Remove the toothpicks. Put the rolls into the jus, browned side down — almost submerged. Brush with the remaining honey butter.",
-            "Select BAKE (Convection), 150°C, 35 minutes. The rolls are already browned; this is a gentle braise to set the filling and finish the cabbage. Check at 30 minutes: the centre of the thickest roll should be 70°C and the jus should be mostly absorbed. If the jus is still loose, lift the rolls out and reduce it on the stove — don't raise the oven. If the glaze darkens too fast, cover with foil.",
+            "Select BAKE, 150°C, 35 minutes. The rolls are already browned; this is a gentle braise to set the filling and finish the cabbage. Check at 30 minutes: the centre of the thickest roll should be 70°C and the jus should be mostly absorbed. If the jus is still loose, lift the rolls out and reduce it on the stove — don't raise the oven. If the glaze darkens too fast, cover with foil.",
             "Check the centre of the thickest roll: 70°C (158°F) is Livsmedelsverket's safe temperature for minced meat. Rest 10 minutes in the pan.",
             "Serve with boiled floury potatoes and lingonberry jam. The jus is the sauce — no cream sauce needed.",
         ],
@@ -2244,7 +2237,7 @@ NINJA_COMBI_RECIPES = [
         ],
         notes=(
             "Swedish husmanskost adapted to the Ninja Combi. Steam softens the leaves, "
-            "Combi-Crisp browns one side, and a gentle 150°C bake in the cabbage-stem jus "
+            "Combi Crisp browns one side, and a gentle 150°C bake in the cabbage-stem jus "
             "finishes the rolls. STEAM has no temperature setting; set time only. "
             "The jus is the sauce; no cream sauce."
         ),
@@ -2293,10 +2286,14 @@ def is_combi_mode(mode: NinjaCombiMode) -> bool:
     return mode_info.is_combi_mode if mode_info else False
 
 
-def requires_water_tank(mode: NinjaCombiMode) -> bool:
-    """Check if a mode requires the water tank to be filled."""
+def requires_water_in_pan(mode: NinjaCombiMode) -> bool:
+    """Check if a mode needs water in the Combi Cooker Pan."""
     mode_info = NINJA_COMBI_MODES.get(mode)
-    return mode_info.water_tank_required if mode_info else False
+    return mode_info.water_in_pan_required if mode_info else False
+
+
+# Legacy name kept for existing callers. There is no separate water tank.
+requires_water_tank = requires_water_in_pan
 
 
 def get_standard_modes() -> list[NinjaCombiMode]:

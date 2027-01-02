@@ -944,8 +944,8 @@ async def _async_register_services(hass: HomeAssistant) -> None:
         recipe = None
         if recipe_id:
             try:
-                from .ninja_combi_data import NINJA_COMBI_RECIPES
-                ninja_recipe = NINJA_COMBI_RECIPES.get(recipe_id)
+                from .ninja_combi_data import get_ninja_combi_recipe_by_id
+                ninja_recipe = get_ninja_combi_recipe_by_id(int(recipe_id))
                 if ninja_recipe:
                     recipe = {
                         "id": ninja_recipe.id,

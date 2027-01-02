@@ -129,7 +129,7 @@ for phase in recipe.phases:
 
 ```python
 mode = NinjaCombiMode.STEAM
-needs_water = nch.needs_water_tank(mode)
+needs_water = nch.needs_water_in_pan(mode)
 print(f"Water tank needed: {needs_water}")
 
 mode_info = nch.get_ninja_combi_mode_info(mode)

@@ -87,7 +87,7 @@ def main():
     print("-" * 80)
     modes = get_all_ninja_combi_modes()
     for mode_info in modes:
-        water_marker = "💧" if mode_info.water_tank_required else "  "
+        water_marker = "💧" if mode_info.water_in_pan_required else "  "
         combi_marker = "⭐" if mode_info.is_combi_mode else "  "
         print(f"{combi_marker}{water_marker} {mode_info.name}")
         print(f"       {mode_info.description}")

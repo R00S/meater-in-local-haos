@@ -17,8 +17,8 @@ Example usage:
     # Get recipes suitable for a specific ingredient
     chicken_recipes = ninja_combi_helper.search_recipes("chicken")
     
-    # Check if a mode requires water tank
-    needs_water = ninja_combi_helper.needs_water_tank(NinjaCombiMode.STEAM)
+    # Check if a mode needs water in the Combi Cooker Pan
+    needs_water = ninja_combi_helper.needs_water_in_pan(NinjaCombiMode.STEAM)
 """
 
 from typing import Optional
@@ -32,7 +32,7 @@ from .ninja_combi_data import (
     get_ninja_combi_recipes,
     get_ninja_combi_recipe_by_id,
     is_combi_mode,
-    requires_water_tank,
+    requires_water_in_pan,
     get_standard_modes,
     get_adapted_modes,
     get_combi_modes,
@@ -126,17 +126,21 @@ def get_recipes_for_tray_position(position: TrayPosition) -> list[NinjaCombiReci
     return [r for r in all_recipes if r.tray_position == position]
 
 
-def needs_water_tank(mode: NinjaCombiMode) -> bool:
+def needs_water_in_pan(mode: NinjaCombiMode) -> bool:
     """
-    Check if a cooking mode requires the water tank to be filled.
+    Check if a cooking mode needs water in the Combi Cooker Pan.
     
     Args:
         mode: NinjaCombiMode enum value
     
     Returns:
-        True if water tank is required
+        True if water goes in the Combi Cooker Pan
     """
-    return requires_water_tank(mode)
+    return requires_water_in_pan(mode)
+
+
+# Legacy name kept for existing callers. There is no separate water tank.
+needs_water_tank = needs_water_in_pan
 
 
 def get_mode_display_name(mode: NinjaCombiMode) -> str:
@@ -209,7 +213,7 @@ def get_recipe_summary(recipe: NinjaCombiRecipe) -> dict:
         "total_time": format_cook_time(get_total_cook_time(recipe)),
         "servings": recipe.servings,
         "uses_probe": recipe.use_probe,
-        "needs_water_tank": needs_water_tank(recipe.mode),
+        "needs_water_in_pan": needs_water_in_pan(recipe.mode),
         "tray_position": recipe.tray_position.name,
         "num_phases": len(recipe.phases),
     }
@@ -326,6 +330,7 @@ __all__ = [
     "get_recipes_by_cook_time",
     "get_probe_recipes",
     "get_recipes_for_tray_position",
+    "needs_water_in_pan",
     "needs_water_tank",
     "get_mode_display_name",
     "get_total_cook_time",

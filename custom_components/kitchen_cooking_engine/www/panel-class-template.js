@@ -1850,33 +1850,33 @@ class KitchenCookingPanel extends LitElement {
     });
 
     const modeIcons = {
+      'combi_meal': '🍱',
       'combi_crisp': '🔥',
       'combi_bake': '🥖',
-      'combi_meal': '🍱',
-      'combi_roast': '🍖',
-      'convection': '🔥',
-      'air_fry': '🍟',
       'steam': '💨',
-      'prove': '🫓',
-      'sear': '🥩',
-      'grill': '🍢',
       'rice_pasta': '🍚',
+      'prove': '🫓',
+      'grill': '🍢',
+      'air_fry': '🍟',
+      'bake': '🔥',
+      'reheat': '♨️',
       'slow_cook': '🍲',
+      'sear': '🥩',
     };
 
     const modeNames = {
-      'combi_crisp': 'Combi-Crisp (Steam + Air Fry)',
-      'combi_bake': 'Combi-Bake (Steam + Bake)',
-      'combi_meal': 'Combi-Meal (Multi-tray)',
-      'combi_roast': 'Combi-Roast (Steam + Roast)',
-      'convection': 'Convection Oven',
-      'air_fry': 'Air Fry',
+      'combi_meal': 'Combi Meals',
+      'combi_crisp': 'Combi Crisp',
+      'combi_bake': 'Combi Bake',
       'steam': 'Steam',
-      'prove': 'Prove/Proof',
-      'sear': 'Sear',
-      'grill': 'Grill',
       'rice_pasta': 'Rice/Pasta',
+      'prove': 'Prove',
+      'grill': 'Grill',
+      'air_fry': 'Air Fry',
+      'bake': 'Bake',
+      'reheat': 'Reheat',
       'slow_cook': 'Slow Cook',
+      'sear': 'Sear/Sauté',
     };
 
     if (this._showRecipeBuilder) {
